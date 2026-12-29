@@ -1,0 +1,398 @@
+{
+  "unitId": "ks1_toys_homes_seaside",
+  "unitTitle": "KS1: Toys, Homes & Holidays in Living Memory (1950s–Today)",
+  "keyStage": "KS1",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "th_l01",
+      "index": 0,
+      "title": "Lesson 1: How Have I Changed?",
+      "enquiry": "How have I changed since I was a baby?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How have I changed since I was a baby?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "When We Were Babies",
+          "question": "What can a baby do?",
+          "digest": "Everyone starts life as a tiny baby. Babies sleep a lot and drink milk. They cannot walk or ride a bike yet. That time is in your past."
+        },
+        {
+          "step": 2,
+          "title": "Growing Into Year One",
+          "question": "What can you do now in Year 1?",
+          "digest": "Now you are five or six years old. You can run, jump, and play with friends. You learn new words at school every day. That is your life now."
+        },
+        {
+          "step": 3,
+          "title": "Older Grown-Ups Remember",
+          "question": "What is living memory?",
+          "digest": "Older grown-ups were once six years old too! They remember their old toys, songs, and schools. Because they still remember it, we call that living memory."
+        },
+        {
+          "step": 4,
+          "title": "Our Class Timeline",
+          "question": "How do we put times in order?",
+          "digest": "A timeline puts events in order from old to new. First comes long ago. Next comes when older grown-ups were young. Right at the end is now."
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Old Baby Picture Card",
+          "provenance": "Metropolitan Museum of Art Open Access CC0",
+          "summary": "An old picture card from a museum collection."
+        },
+        {
+          "letter": "B",
+          "title": "Old Teddy Bear",
+          "provenance": "Wikimedia Commons CC BY-SA 4.0",
+          "summary": "A replica of an early 1903 teddy bear."
+        }
+      ],
+      "vocab": [
+        "past",
+        "now",
+        "Margarete Steiff",
+        "Alexander Graham Bell",
+        "John Logie Baird",
+        "Clockwork Toy Makers",
+        "Beach Donkey Keepers",
+        "Steam Train Drivers"
+      ]
+    },
+    {
+      "id": "th_l02",
+      "index": 1,
+      "title": "Lesson 2: Toys From Long Ago",
+      "enquiry": "What toys did children play with in the past?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "What toys did children play with in the past?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Wooden Rocking Horses",
+          "question": "What were rocking horses made from?",
+          "digest": "Many old toys were wooden and built by hand. Carpenters carved rocking horses from strong wood. Children rocked back and forth for hours inside the house."
+        },
+        {
+          "step": 2,
+          "title": "Spinning Tops & Blocks",
+          "question": "How did a spinning top move?",
+          "digest": "Children loved spinning tops and letter blocks. You twisted the top with your fingers to make it whirl. You did not need any batteries at all."
+        },
+        {
+          "step": 3,
+          "title": "Wind-Up Tin Cars",
+          "question": "How did old tin cars zoom?",
+          "digest": "Toy makers bent thin metal into shiny tin cars. You turned a small key on the side. Inside, a spring wound up tight and zoomed the car away!"
+        },
+        {
+          "step": 4,
+          "title": "Early Teddy Bears",
+          "question": "Who helped make early teddy bears?",
+          "digest": "Over one hundred years ago, Margarete Steiff helped make soft teddy bears. Children loved cuddling them at night. Kids still love teddy bears today!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Wind-Up Red Toy Racer",
+          "provenance": "Wikimedia Commons CC0",
+          "summary": "A vintage wind-up tin racer inside a toy museum."
+        },
+        {
+          "letter": "B",
+          "title": "Pull-String Wooden Top",
+          "provenance": "Wikimedia Commons CC BY-SA 3.0",
+          "summary": "Pull the cord and watch the wooden top whirl!"
+        }
+      ],
+      "vocab": [
+        "wooden",
+        "material",
+        "Margarete Steiff",
+        "Alexander Graham Bell",
+        "John Logie Baird",
+        "Clockwork Toy Makers",
+        "Beach Donkey Keepers",
+        "Steam Train Drivers"
+      ]
+    },
+    {
+      "id": "th_l03",
+      "index": 2,
+      "title": "Lesson 3: Wood, Tin & Plastic",
+      "enquiry": "How are new toys made differently from old toys?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How are new toys made differently from old toys?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Strong Wooden Blocks",
+          "question": "How does a wooden block feel?",
+          "digest": "Long ago, toy blocks were mostly wooden. Wood feels warm, solid, and heavy in your hands. A good wooden train set can last for many years."
+        },
+        {
+          "step": 2,
+          "title": "Tracks Made of Wood",
+          "question": "Are wooden toys still made today?",
+          "digest": "Some old toys stay fun! Kids still build wood train tracks now. Smooth bits click shut by hand. No wires or screens are needed."
+        },
+        {
+          "step": 3,
+          "title": "Smooth, Bright Plastic",
+          "question": "Why did makers start using plastic?",
+          "digest": "After 1950, plastic toys filled shops. Plastic is light and smooth. It is easy to wash. Shops sold bright red, blue, and green toys."
+        },
+        {
+          "step": 4,
+          "title": "Toys With Screens",
+          "question": "What is brand new about modern toys?",
+          "digest": "Many toys today use batteries or electric plugs. Children can play games on a flat tablet screen. Older grown-ups never had tablets when they were six!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Playing With Plastic Bricks",
+          "provenance": "Wikimedia Commons CC BY 2.0",
+          "summary": "Plastic building toys are light and easy to wipe clean."
+        },
+        {
+          "letter": "B",
+          "title": "Wooden Spinning Top",
+          "provenance": "Wikimedia Commons Public Domain",
+          "summary": "Real wood shows natural grain lines and feels warm."
+        }
+      ],
+      "vocab": [
+        "plastic",
+        "wooden",
+        "Margarete Steiff",
+        "Alexander Graham Bell",
+        "John Logie Baird",
+        "Clockwork Toy Makers",
+        "Beach Donkey Keepers",
+        "Steam Train Drivers"
+      ]
+    },
+    {
+      "id": "th_l04",
+      "index": 3,
+      "title": "Lesson 4: Inside Old Homes",
+      "enquiry": "How were homes in the past different from now?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How were homes in the past different from now?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Phones With Spinning Dials",
+          "question": "How did people dial a phone long ago?",
+          "digest": "Old phones sat on a table. You spun a round dial to call. Alexander Bell helped make the first phone."
+        },
+        {
+          "step": 2,
+          "title": "Small Black & White TVs",
+          "question": "What were 1950s TVs like?",
+          "digest": "In the 1950s, TVs were small. They were black and white. John Logie Baird helped make early TV. Families sat close to watch!"
+        },
+        {
+          "step": 3,
+          "title": "Kettles & Washboards",
+          "question": "How did families wash clothes and boil water?",
+          "digest": "Long ago, chores took hard work. Families scrubbed wet clothes on a washboard. Heavy pots sat on hot fires to boil water."
+        },
+        {
+          "step": 4,
+          "title": "Sleek Kitchens Today",
+          "question": "What machines help in kitchens now?",
+          "digest": "New kitchens have bright lights. A fridge keeps food cold. Machines wash clothes fast. That saves grown-ups lots of time now!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Early Wireless Radio",
+          "provenance": "Library of Congress Public Domain",
+          "summary": "Early home radios had dials and a big horn speaker."
+        },
+        {
+          "letter": "B",
+          "title": "Hand Scrubbing Washboard",
+          "provenance": "Wikimedia Commons Public Domain",
+          "summary": "Bumpy ridges helped scrub soapy clothes clean by hand."
+        }
+      ],
+      "vocab": [
+        "living memory",
+        "past",
+        "Margarete Steiff",
+        "Alexander Graham Bell",
+        "John Logie Baird",
+        "Clockwork Toy Makers",
+        "Beach Donkey Keepers",
+        "Steam Train Drivers"
+      ]
+    },
+    {
+      "id": "th_l05",
+      "index": 4,
+      "title": "Lesson 5: Seaside Holidays!",
+      "enquiry": "What were seaside holidays like in the past?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "What were seaside holidays like in the past?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Steam Trains to the Sea",
+          "question": "How did families travel to the beach in the 1950s?",
+          "digest": "Long ago, few homes had a car. Crowds rode steam trains to the sea. Kids pressed their nose to the glass!"
+        },
+        {
+          "step": 2,
+          "title": "Piers & Beach Huts",
+          "question": "What could you visit at the British seaside?",
+          "digest": "British seaside towns built long piers out over the waves. Families painted bright wooden beach huts by the sand. People sat in deckchairs eating ice cream."
+        },
+        {
+          "step": 3,
+          "title": "Donkeys, Buckets & Spades",
+          "question": "What beach fun stayed the same?",
+          "digest": "Some beach fun never ends! Kids rode kind donkeys on the sand. They dug sandcastles with buckets and spades. Kids still do that now!"
+        },
+        {
+          "step": 4,
+          "title": "Classic Cars & Postcards",
+          "question": "How do holidays today feel different?",
+          "digest": "By the 1960s, more families drove to the beach in small cars. They mailed paper postcards home to friends. Today many families also fly to sunny beaches abroad!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Old Blackpool Postcard",
+          "provenance": "Wikimedia Commons Public Domain",
+          "summary": "A real seaside postcard sent from Blackpool."
+        },
+        {
+          "letter": "B",
+          "title": "Buckets & Spades Shop",
+          "provenance": "Geograph CC BY-SA 2.0",
+          "summary": "Colourful plastic buckets and spades at Brighton beach."
+        }
+      ],
+      "vocab": [
+        "seaside",
+        "now",
+        "Margarete Steiff",
+        "Alexander Graham Bell",
+        "John Logie Baird",
+        "Clockwork Toy Makers",
+        "Beach Donkey Keepers",
+        "Steam Train Drivers"
+      ]
+    },
+    {
+      "id": "th_l06",
+      "index": 5,
+      "title": "Lesson 6: Living-Memory Detective!",
+      "enquiry": "How do we find out about life in the past?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How do we find out about life in the past?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Asking Kind Questions",
+          "question": "How can older grown-ups help us?",
+          "digest": "We can ask older grown-ups about the past. They tell true tales of old games. It is fun to listen and learn!"
+        },
+        {
+          "step": 2,
+          "title": "Old Photos & Postcards",
+          "question": "What clues hide in old photos?",
+          "digest": "Old photos and postcards act like tiny time windows. Many old pictures are black and white. We spot old clothes, steam trains, and boxy TVs."
+        },
+        {
+          "step": 3,
+          "title": "Real Objects in Museums",
+          "question": "Why do museums keep old toys?",
+          "digest": "Museums keep old toys, radios, and tin cars safe. When we look closely, we spot what they are made from. Wood and metal tell stories from the past!"
+        },
+        {
+          "step": 4,
+          "title": "Same & Different Together",
+          "question": "What changed and what stayed the same?",
+          "digest": "Toys and TVs changed a lot. Yet kids still hug soft bears and play on the sand. The past and now link us all!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Blackpool Old Seafront",
+          "provenance": "Wikimedia Commons Public Domain",
+          "summary": "A black-and-white clue from Blackpool seafront."
+        },
+        {
+          "letter": "B",
+          "title": "Early TV Inventor Clue",
+          "provenance": "Wikimedia Commons Public Domain",
+          "summary": "John Logie Baird testing an early television in 1926."
+        }
+      ],
+      "vocab": [
+        "living memory",
+        "past",
+        "Margarete Steiff",
+        "Alexander Graham Bell",
+        "John Logie Baird",
+        "Clockwork Toy Makers",
+        "Beach Donkey Keepers",
+        "Steam Train Drivers"
+      ]
+    }
+  ]
+}

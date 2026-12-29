@@ -139,9 +139,9 @@ const GCSE_EXAM_GUIDES = {
     items: [
       {
         q: 'Q1 &amp; Q2',
-        tariff: '4m + 12m &bull; 20 mins',
+        tariff: '4m + 12m &bull; 23 mins',
         title: 'Source Inference &amp; Explain',
-        tip: 'Support two inferences from Source A, then write three causation PEELs.',
+        tip: 'Support two inferences from Source A, then write three linked causal paragraphs.',
       },
       {
         q: 'Q3(a)',
@@ -151,7 +151,7 @@ const GCSE_EXAM_GUIDES = {
       },
       {
         q: 'Q3(b&ndash;d)',
-        tariff: '4 + 4 + 16+4 &bull; 40 mins',
+        tariff: '4 + 4 + 16+4 &bull; 52 mins',
         title: 'Historical Interpretations',
         tip: 'Identify the main difference, explain why views differ, then evaluate using knowledge.',
       },

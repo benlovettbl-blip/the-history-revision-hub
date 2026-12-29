@@ -1,0 +1,1423 @@
+{
+  "unitId": "aqa_conflict_asia",
+  "unitTitle": "Conflict & Tension in Asia, 1950–1975",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "KT 1.1: Origins of the Korean War: Division, Containment & the 1950 Invasion",
+      "enquiry": "Why did the division of Korea at the 38th parallel erupt into war in June 1950?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks",
+          "prompt": "Study Sources C and D. How useful are Sources C and D to an historian studying the reasons why North Korea invaded South Korea in 1950? Explain your answer using Sources C and D and your contextual knowledge. [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Write an account of how events in Korea and Asia between 1945 and June 1950 led to an international crisis. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Source A supports the idea that the USA shaped South Korean politics before the Korean War. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Partition at the 38th Parallel",
+          "question": "How did Japan’s defeat split Korea in 1945?",
+          "digest": "Japan’s surrender in August 1945 ended decades of harsh colonial rule in Korea and shaped the early Cold War background in Asia. Soviet forces marched into the northern half while US troops occupied the south. To…"
+        },
+        {
+          "step": 2,
+          "title": "Kim Il Sung Versus Syngman Rhee",
+          "question": "Why did Kim Il Sung and Syngman Rhee clash before 1950?",
+          "digest": "North of the line, Soviet officers backed former anti-Japanese rebel Kim Il Sung as leader in Pyongyang. He built a strict communist state, purged political opponents and trained a large army with Soviet weapons. South…"
+        },
+        {
+          "step": 3,
+          "title": "Chinese Revolution and Domino Theory",
+          "question": "How did 1949 events in China reshape US policy in Asia?",
+          "digest": "In October 1949, Mao Zedong led the Chinese Communist Revolution to victory and founded the People’s Republic of China. Only weeks earlier, the Soviet Union had tested its very first atomic bomb. Together, those sudden…"
+        },
+        {
+          "step": 4,
+          "title": "Stalin and Mao Back Kim’s Plan",
+          "question": "Why did Stalin and Mao back Kim Il Sung’s attack in 1950?",
+          "digest": "Throughout 1949, Joseph Stalin barred Kim Il Sung from invading South Korea because he feared direct war with the USA. Early in 1950, Stalin changed course after signing a new friendship pact with communist China. Dean…"
+        },
+        {
+          "step": 5,
+          "title": "June 1950 Invasion Across the Line",
+          "question": "What happened when North Korea invaded South Korea on 25 June 1950?",
+          "digest": "Before dawn on 25 June 1950 , 90,000 North Korean soldiers and 150 Soviet T-34 tanks smashed across the 38th parallel through heavy rain. American intelligence services had missed the northern build-up completely. Taken…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Syngman Rhee Speaking at a Nationalist Rally in Seoul (October 1945)",
+          "provenance": "US Army Signal Corps photograph of Syngman Rhee addressing crowds in Seoul beside US commanders, October 1945.",
+          "summary": "Archival US Army photograph showing 70-year-old Korean nationalist Syngman Rhee speaking in Seoul before becoming President of South Korea with US backing."
+        },
+        {
+          "letter": "B",
+          "title": "Portrait of North Korean Leader Kim Il Sung (c. 1946)",
+          "provenance": "Archival photograph of Kim Il Sung in Pyongyang during early post-war division.",
+          "summary": "North Korean photograph of former anti-Japanese fighter Kim Il Sung speaking beneath Korean banners in the northern zone."
+        },
+        {
+          "letter": "C",
+          "title": "President Harry S. Truman’s “Truman Doctrine” Address to Congress (12 March 1947)",
+          "provenance": "Official printed House Document No. 171 of President Truman’s address to Congress, 12 March 1947.",
+          "summary": "“I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.”"
+        },
+        {
+          "letter": "D",
+          "title": "Soviet Ambassador Shtykov’s Coded Cable to Stalin Reporting Kim Il Sung’s Pleas (19 January 1950)",
+          "provenance": "Declassified Russian Presidential Archive record from Soviet envoy Terentii Shtykov in Pyongyang.",
+          "summary": "“Kim Il Sung said that now, when China is completing its liberation, the turn has come to liberate the people of South Korea. The people of the South trust him and wait for our armed liberation.”"
+        },
+        {
+          "letter": "E",
+          "title": "Testimony of Lee Yong-su, a Teenager Fleeing Seoul in June 1950",
+          "provenance": "Korean oral history recalling the sudden fall of Seoul and blown Han River bridges, late June 1950.",
+          "summary": "“Before dawn on Sunday we heard thunder north of Seoul, though the sky was clear. By Tuesday the Han River bridge blew apart while civilians were still crossing, trapping families behind tank columns.”"
+        }
+      ],
+      "vocab": [
+        "38th parallel",
+        "Kim Il Sung",
+        "Syngman Rhee",
+        "Containment",
+        "Domino Theory",
+        "Pyongyang",
+        "Seoul",
+        "T-34 tanks",
+        "President Harry S. Truman",
+        "General Douglas MacArthur",
+        "Mao Zedong",
+        "Marshal Peng Dehuai",
+        "Ho Chi Minh",
+        "General Vo Nguyen Giap",
+        "President Ngo Dinh Diem",
+        "President John F. Kennedy",
+        "President Lyndon B. Johnson",
+        "General William Westmoreland",
+        "Dr Đặng Thùy Trâm",
+        "Warrant Officer Hugh Thompson Jr",
+        "Muhammad Ali",
+        "President Richard Nixon",
+        "Henry Kissinger & Le Duc Tho",
+        "Nguyễn Thị Bình"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "KT 1.2: UN Intervention, the Inchon Landings & the Push to the Yalu River (1950)",
+      "enquiry": "How did the United Nations turn near-defeat at Pusan into an advance to the Yalu River?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "12 marks",
+          "prompt": "Study Sources B and C. How useful are Sources B and C to an historian studying UN intervention and General MacArthur’s leadership in Korea in 1950? Explain your answer using Sources B and C and your contextual knowledge. [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write an account of how the Inchon landings changed the course of the Korean War after September 1950. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "Source A suggests UN troops struggled to hold their defensive line in August 1950. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Truman and the Soviet UN Boycott",
+          "question": "How did Truman send a UN force to Korea in June 1950?",
+          "digest": "News of the invasion reached President Harry S. Truman in June 1950 as Washington scrambled to respond. Remembering how failed appeasement of Hitler had sparked world war, Truman vowed South Korea would not fall to…"
+        },
+        {
+          "step": 2,
+          "title": "Holdout Behind the Pusan Perimeter",
+          "question": "How did the US-led UN coalition defend Pusan in 1950?",
+          "digest": "During summer 1950, relentless North Korean attacks drove battered southern and American units into a shrinking corner around Pusan . Inside this desperate Pusan Perimeter , a US-led UN coalition dug into steep hills…"
+        },
+        {
+          "step": 3,
+          "title": "MacArthur’s Gamble at Inchon",
+          "question": "Why was MacArthur’s landing at Inchon in September 1950 decisive?",
+          "digest": "As northern armies exhausted themselves around Pusan, UN commander General Douglas MacArthur planned a daring amphibious counter-stroke far behind enemy lines. Naval experts warned that Inchon , near Seoul, looked like…"
+        },
+        {
+          "step": 4,
+          "title": "Civilian Hardship and Crossing North",
+          "question": "How did 1950 fighting bring severe hardship to Korean civilians?",
+          "digest": "Sweeping back-and-forth battles across 1950 inflicted severe hardship on millions of ordinary Korean civilians caught between armies. Retreating northern troops executed local political rivals, while Syngman Rhee’s…"
+        },
+        {
+          "step": 5,
+          "title": "Pushing North to the Yalu River",
+          "question": "Why were UN troops exposed near the Yalu River in October 1950?",
+          "digest": "Later in October 1950, MacArthur dangerously split UN armies to race up both flanks of Korea’s snowy mountain spine. His stretched columns pushed rapidly northwards towards the Yalu River along China’s sensitive border.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "5th Regimental Combat Team Crossing the Naktong River on Assault Boats (August 1950)",
+          "provenance": "Official US Army Signal Corps photograph during defence of the Pusan Perimeter, August 1950.",
+          "summary": "US infantry soldiers paddling small canvas assault boats across the wide Naktong River to plug gaps along the Pusan Perimeter."
+        },
+        {
+          "letter": "B",
+          "title": "United Nations Security Council Resolution 83 (27 June 1950)",
+          "provenance": "Passed by the UN Security Council during the Soviet boycott, 27 June 1950.",
+          "summary": "“Having determined that the armed attack upon the Republic of Korea by forces from North Korea constitutes a breach of the peace… recommends that the Members of the United Nations furnish such assistance to the Republic of Korea as may be necessary to repel…"
+        },
+        {
+          "letter": "C",
+          "title": "General Douglas MacArthur Aboard USS Mount McKinley off Inchon (15 September 1950)",
+          "provenance": "Official US Navy photograph taken aboard USS Mount McKinley during Operation Chromite, September 1950.",
+          "summary": "Douglas MacArthur smiling in his leather jacket with binoculars aboard the command flagship off Inchon beside staff officers."
+        },
+        {
+          "letter": "D",
+          "title": "Chinese Premier Zhou Enlai’s Midnight Warning Delivered via the Indian Ambassador (3 October 1950)",
+          "provenance": "Diplomatic message given by Premier Zhou Enlai to Indian Ambassador K. M. Panikkar in Beijing, 3 October 1950.",
+          "summary": "“The American forces are intent on crossing the 38th parallel and expanding the war. If US troops enter North Korea, China must take matters into its own hands and will not sit back with folded arms.”"
+        },
+        {
+          "letter": "E",
+          "title": "Recollection of Kim Sung-ok, Displaced Korean Child Crossing the Taedong River (December 1950)",
+          "provenance": "Oral history from Korean refugees forced south by moving front lines in winter 1950.",
+          "summary": "“In the freezing dark we scrambled over twisted steel girders above the icy river because bombs had broken the bridge. Half a million neighbours trudged south without coats or rice as armies came and went.”"
+        }
+      ],
+      "vocab": [
+        "Resolution 83",
+        "Soviet boycott",
+        "Pusan Perimeter",
+        "Douglas MacArthur",
+        "Inchon landings",
+        "Rollback",
+        "Yalu River",
+        "Zhou Enlai",
+        "Kim Il Sung",
+        "Syngman Rhee",
+        "President Harry S. Truman",
+        "General Douglas MacArthur",
+        "Mao Zedong",
+        "Marshal Peng Dehuai",
+        "Ho Chi Minh",
+        "General Vo Nguyen Giap",
+        "President Ngo Dinh Diem",
+        "President John F. Kennedy",
+        "President Lyndon B. Johnson",
+        "General William Westmoreland",
+        "Dr Đặng Thùy Trâm",
+        "Warrant Officer Hugh Thompson Jr",
+        "Muhammad Ali",
+        "President Richard Nixon",
+        "Henry Kissinger & Le Duc Tho"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "KT 1.3: China Enters the War & the Dismissal of General MacArthur (1950–1951)",
+      "enquiry": "Why did Chinese entry reverse the war and lead Truman to dismiss MacArthur?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks",
+          "prompt": "Study Sources A and C. How useful are Sources A and C to an historian studying why China intervened and fought effectively in Korea in late 1950? [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Write an account of how Chinese intervention in late 1950 caused an international and political crisis for the USA by April 1951. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Source E opposes General MacArthur’s proposals for expanding the Korean War. How do you know? Explain your answer using Source E and your contextual knowledge. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Why Mao Sent China Into Korea",
+          "question": "Why did Mao Zedong send China’s troops to Korea in 1950?",
+          "digest": "As UN columns approached the Yalu River in October 1950, Mao Zedong feared American bases would threaten Manchuria, China’s vital industrial belt. Fresh from victory in China’s civil war, Mao dreaded a hostile foreign…"
+        },
+        {
+          "step": 2,
+          "title": "Bugles at Chosin and UN Retreat",
+          "question": "How did Chinese forces break UN lines at Chosin Reservoir?",
+          "digest": "Marching only at night along icy mountain tracks, 300,000 Chinese soldiers crept unseen around divided UN columns. By day, troops hid beneath white cotton sheets to dodge patrolling American aircraft. Late in November…"
+        },
+        {
+          "step": 3,
+          "title": "Limited War Versus Total Escalation",
+          "question": "Why did Truman and MacArthur clash over war aims in 1951?",
+          "digest": "In March 1951, General Matthew Ridgway rallied shaken UN troops, recaptured Seoul and stabilised the front near the 38th parallel. Yet fierce disagreements quickly broke out between Truman’s White House and MacArthur’s…"
+        },
+        {
+          "step": 4,
+          "title": "MacArthur Goes Over Truman’s Head",
+          "question": "How did MacArthur’s public letters spark a crisis in 1951?",
+          "digest": "Earlier, Truman and MacArthur had met at Wake Island in October 1950, where the general confidently promised China would stay out. Humiliated by China’s winter offensive, MacArthur openly defied strict White House…"
+        },
+        {
+          "step": 5,
+          "title": "Truman Sacks MacArthur in April 1951",
+          "question": "Why did President Truman sack General MacArthur in April 1951?",
+          "digest": "Backed unanimously by the Joint Chiefs of Staff, President Truman sacked General MacArthur on 11 April 1951 for repeated insubordination. America exploded in fury as the famous war hero returned home to roaring…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Mao Zedong’s Telegram Explaining Chinese Entry to Zhou Enlai (13 October 1950)",
+          "provenance": "Translated from Chinese Foreign Ministry archives, 13 October 1950.",
+          "summary": "“If the US forces advance right up to the Yalu River, international and domestic reactionaries will grow arrogant. We conclude that to enter the war is greatly advantageous to China, to Korea, and to the East.”"
+        },
+        {
+          "letter": "B",
+          "title": "Reference Map: Chosin Reservoir, the Yalu River & the Winter Retreat (1950–1951)",
+          "provenance": "HistoryStep GIS Atlas using Natural Earth coasts and 1950–1951 campaign fronts.",
+          "summary": "Reference map showing Korea’s mountain terrain between the Yalu River, Chosin Reservoir, Pyongyang and Seoul."
+        },
+        {
+          "letter": "C",
+          "title": "Portrait of General Douglas MacArthur in Five-Star Command Uniform (Korea Sector, 1950–1951)",
+          "provenance": "US Army archival portrait of General Douglas MacArthur with sunglasses and corncob pipe.",
+          "summary": "Official US portrait celebrating MacArthur’s battlefield image prior to his April 1951 dismissal."
+        },
+        {
+          "letter": "D",
+          "title": "Account of a Chinese People’s Volunteer Army Scout at Chosin (November 1950)",
+          "provenance": "Edited oral history of a 20th Army Group PVA scout, Chosin sector, November 1950.",
+          "summary": "“Each man carried five days of fried flour and millet in a cloth sock. We lay frozen in white sheets on snowy ridges all day without lighting fires so US planes could not spot us, then attacked with grenades at midnight.”"
+        },
+        {
+          "letter": "E",
+          "title": "President Harry S. Truman’s Radio Address Explaining MacArthur’s Dismissal (11 April 1951)",
+          "provenance": "President Truman’s nationwide broadcast from the White House, 11 April 1951.",
+          "summary": "“We do not want to see the conflict in Korea extended. We are trying to prevent a world war—not to start one. I could not let a military commander publicly oppose the policy of his own government.”"
+        }
+      ],
+      "vocab": [
+        "People’s Volunteer Army",
+        "Peng Dehuai",
+        "Chosin Reservoir",
+        "Limited war",
+        "Wake Island",
+        "Manchuria",
+        "Civilian supremacy",
+        "Atomic weapons",
+        "Kim Il Sung",
+        "Syngman Rhee",
+        "President Harry S. Truman",
+        "General Douglas MacArthur",
+        "Mao Zedong",
+        "Marshal Peng Dehuai",
+        "Ho Chi Minh",
+        "General Vo Nguyen Giap",
+        "President Ngo Dinh Diem",
+        "President John F. Kennedy",
+        "President Lyndon B. Johnson",
+        "General William Westmoreland",
+        "Dr Đặng Thùy Trâm",
+        "Warrant Officer Hugh Thompson Jr",
+        "Muhammad Ali",
+        "President Richard Nixon",
+        "Henry Kissinger & Le Duc Tho"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "KT 1.4: Trench Stalemate, Peace Talks & the Impact of the Korean War (1951–1953)",
+      "enquiry": "Why did the Korean War drag on until 1953 and what impact did it leave on the world?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "16 marks",
+          "prompt": "“Stalin’s death in March 1953 was the main reason why the Korean War ended in July 1953.” How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write an account of how the Korean War affected superpower relations across Asia between 1951 and 1954. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "Source A shows that the Korean Armistice was an agreement involving China as well as Korea. How do you know? [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Grinding Stalemate and Air Devastation",
+          "question": "Why did Korea freeze into stalemate near the 38th parallel?",
+          "digest": "From July 1951, mobile warfare ground to a halt as neither army could break through without appalling losses. Both sides carved deep bunkers, sandbag trenches and minefields across rocky ridges like Pork Chop Hill near…"
+        },
+        {
+          "step": 2,
+          "title": "Deadlock at Panmunjom Over POWs",
+          "question": "Why did peace talks at Panmunjom stall for two years?",
+          "digest": "Armistice negotiations opened in July 1951 and soon moved into wooden huts and tents at Panmunjom near the front line. Envoys quickly accepted a ceasefire border close to existing trench lines. Despite that early step,…"
+        },
+        {
+          "step": 3,
+          "title": "Eisenhower and the Death of Stalin",
+          "question": "How did Eisenhower and Stalin’s death unlock peace in 1953?",
+          "digest": "In November 1952, war-weary American voters elected Second World War hero Dwight D. Eisenhower as the new president. Keeping his campaign pledge, he flew to Korea and quietly hinted at widened bombing or atomic strikes…"
+        },
+        {
+          "step": 4,
+          "title": "The July 1953 Armistice at Panmunjom",
+          "question": "What did the July 1953 Armistice agree along the DMZ?",
+          "digest": "On 27 July 1953 , UN, North Korean and Chinese commanders signed the July 1953 Armistice inside the village of Panmunjom. Syngman Rhee furiously refused to sign because Korea remained bitterly divided along the front…"
+        },
+        {
+          "step": 5,
+          "title": "Human Cost and Cold War Impact",
+          "question": "How did the Korean War affect Korea, China and the USA?",
+          "digest": "The Korean people paid a terrible human price, with roughly three million dead, the vast majority ordinary civilians. Around 36,000 US troops, roughly 1,100 British soldiers and huge numbers of Chinese fighters also…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Signature Page of the Korean Armistice Agreement (27 July 1953)",
+          "provenance": "Authenticated Panmunjom truce text signed by Kim Il Sung, Peng Dehuai and Mark W. Clark, 27 July 1953.",
+          "summary": "Official 27 July 1953 Panmunjom truce page printed in English, Korean and Chinese and signed by North Korean, Chinese and UN representatives."
+        },
+        {
+          "letter": "B",
+          "title": "Statement by US General Emmett O’Donnell Jr on Air Operations in Korea (1951)",
+          "provenance": "Testimony to the US Senate Armed Services Committee reviewing MacArthur’s dismissal, June 1951.",
+          "summary": "“I would say that the entire, almost the entire Korean peninsula is just a terrible mess. Everything is destroyed. There is nothing standing worthy of the name… Just before the Chinese came in we were grounded; there were no more targets in Korea.”"
+        },
+        {
+          "letter": "C",
+          "title": "Dwight D. Eisenhower’s Campaign Pledge: “I Shall Go to Korea” (24 October 1952)",
+          "provenance": "Election speech delivered in Detroit, Michigan, two weeks before the 1952 US election.",
+          "summary": "“The first task of a new Administration will be to review and re-examine every course of action open to us with one goal in view: to bring the Korean War to an early and honourable end. That job requires a personal trip to Korea. I shall go to Korea.”"
+        },
+        {
+          "letter": "D",
+          "title": "Pak Wan-so’s Account of Wartime Survival and Family Division in Korea (1950–1953)",
+          "provenance": "Adapted from Korean writer Pak Wan-so’s wartime memoirs recording civilian life in divided Seoul.",
+          "summary": "“Each time Seoul changed hands, we hid behind false walls in terror of both armies’ police. After the 1953 ceasefire silenced the guns, my brother and millions of relatives remained vanished behind barbed wire nobody could cross.”"
+        },
+        {
+          "letter": "E",
+          "title": "Excerpt from President Truman’s Final State of the Union Address (7 January 1953)",
+          "provenance": "Official address sent by President Truman to Congress shortly before leaving office, January 1953.",
+          "summary": "“We have blocked the Soviet design in Korea, proved the collective strength of the United Nations, and woken the free world to rearm against Communist aggression across Europe and Asia.”"
+        }
+      ],
+      "vocab": [
+        "Stalemate",
+        "Panmunjom",
+        "Voluntary repatriation",
+        "Dwight D. Eisenhower",
+        "Joseph Stalin",
+        "Armistice",
+        "Demilitarised Zone",
+        "SEATO",
+        "Kim Il Sung",
+        "Syngman Rhee",
+        "President Harry S. Truman",
+        "General Douglas MacArthur",
+        "Mao Zedong",
+        "Marshal Peng Dehuai",
+        "Ho Chi Minh",
+        "General Vo Nguyen Giap",
+        "President Ngo Dinh Diem",
+        "President John F. Kennedy",
+        "President Lyndon B. Johnson",
+        "General William Westmoreland",
+        "Dr Đặng Thùy Trâm",
+        "Warrant Officer Hugh Thompson Jr",
+        "Muhammad Ali",
+        "President Richard Nixon",
+        "Henry Kissinger & Le Duc Tho"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "KT 2.1: Dien Bien Phu, the Geneva Accords & Diem’s South Vietnam (1954–1960)",
+      "enquiry": "Why did the end of French rule in 1954 fail to bring lasting peace to Vietnam?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks",
+          "prompt": "Study Sources C and D. How useful are Sources C and D to an historian studying why conflict resumed in South Vietnam between 1954 and 1960? [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Write an account of how events in Vietnam between 1954 and 1960 led to the formation of the Vietcong insurgency. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Source B supports American involvement in Indochina to stop communism spreading. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "French Defeat at Dien Bien Phu",
+          "question": "How did the Viet Minh beat France at Dien Bien Phu in 1954?",
+          "digest": "Since 1946, Ho Chi Minh had fought to end harsh French colonial rule in Indochina. Even though the USA paid eighty per cent of France’s war costs after Korea, French troops struggled against mobile Viet Minh fighters.…"
+        },
+        {
+          "step": 2,
+          "title": "The 1954 Geneva Conference Split",
+          "question": "What did the 1954 Geneva Accords agree for Vietnam?",
+          "digest": "World powers gathered at the Geneva Conference in July 1954 to settle the future of Indochina. Pressed by China and the USSR to accept a compromise, Ho Chi Minh agreed to move Viet Minh forces northwards. French troops…"
+        },
+        {
+          "step": 3,
+          "title": "Domino Theory and Cancelled Elections",
+          "question": "Why did Eisenhower and Diem block the 1956 national vote?",
+          "digest": "Earlier in April 1954, President Dwight D. Eisenhower warned that communism could topple Asia like falling blocks. Under this Domino Theory , losing Vietnam would soon threaten Burma, Thailand and India next. Washington…"
+        },
+        {
+          "step": 4,
+          "title": "Diem’s Unpopular Regime in the South",
+          "question": "Why was Ngo Dinh Diem’s rule unpopular in South Vietnam?",
+          "digest": "Supported by one billion dollars in US financial aid and nine hundred US military advisers , Diem built an unpopular regime in Saigon. His government relied on rigged votes, harsh censorship and brutal repression. His…"
+        },
+        {
+          "step": 5,
+          "title": "Birth of the Vietcong in 1960",
+          "question": "Why did southern resistance grow into the Vietcong in 1960?",
+          "digest": "Diem’s crackdown jailed thousands of political critics under harsh laws, pushing desperate survivors deep underground. In 1959, leaders in Hanoi quietly reopened rugged mountain trails through neighbouring Laos . Supply…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Viet Minh Soldiers Raising Their Flag Over the Captured French Command Bunker at Dien Bien Phu (7 May 1954)",
+          "provenance": "Archival Vietnamese photograph captured on 7 May 1954 at Dien Bien Phu.",
+          "summary": "Viet Minh troops waving their gold-star red flag atop General de Castries’ battered command bunker."
+        },
+        {
+          "letter": "B",
+          "title": "President Eisenhower Explaining the “Falling Domino” Principle (7 April 1954)",
+          "provenance": "White House press transcript and portrait of President Eisenhower, spring 1954.",
+          "summary": "“You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly… Asia, after all, has already lost some 450 million of its peoples to the Communist dictatorship.”"
+        },
+        {
+          "letter": "C",
+          "title": "Final Declaration of the Geneva Conference on Indochina (21 July 1954)",
+          "provenance": "Joint declaration published by powers at Geneva, 21 July 1954.",
+          "summary": "“The Conference recognizes that the essential purpose of the agreement relating to Viet-Nam is to settle military questions… and that the military demarcation line is provisional and should not in any way be interpreted as constituting a political or…"
+        },
+        {
+          "letter": "D",
+          "title": "Memoir of Nguyen Thi Dinh Describing Peasant Grievances in Ben Tre Under Diem (1959)",
+          "provenance": "Adapted from memoir of Nguyen Thi Dinh, southern organiser and future NLF deputy commander.",
+          "summary": "“Diem’s district chiefs marched in with landowners’ deeds, demanding three years of back-rent for rice fields villagers had farmed since the French left. When women petitioned peacefully at the town gate, troops arrested husbands and beat village elders.”"
+        },
+        {
+          "letter": "E",
+          "title": "Reference Map: Dien Bien Phu, the 17th Parallel & Early Supply Corridors (1954–1960)",
+          "provenance": "HistoryStep GIS Atlas using Natural Earth borders and 1954 Geneva lines.",
+          "summary": "Map showing Dien Bien Phu, Hanoi, the 17th parallel DMZ, the Ho Chi Minh Trail through Laos and Cambodia, and Saigon."
+        }
+      ],
+      "vocab": [
+        "Ho Chi Minh",
+        "Vo Nguyen Giap",
+        "Dien Bien Phu",
+        "Geneva Accords",
+        "17th parallel",
+        "Ngo Dinh Diem",
+        "Vietcong",
+        "Advisers",
+        "Kim Il Sung",
+        "Syngman Rhee",
+        "President Harry S. Truman",
+        "General Douglas MacArthur",
+        "Mao Zedong",
+        "Marshal Peng Dehuai",
+        "General Vo Nguyen Giap",
+        "President Ngo Dinh Diem",
+        "President John F. Kennedy",
+        "President Lyndon B. Johnson",
+        "General William Westmoreland",
+        "Dr Đặng Thùy Trâm",
+        "Warrant Officer Hugh Thompson Jr",
+        "Muhammad Ali",
+        "President Richard Nixon",
+        "Henry Kissinger & Le Duc Tho",
+        "Nguyễn Thị Bình"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "KT 2.2: Kennedy, Strategic Hamlets & the Gulf of Tonkin Escalation (1961–1965)",
+      "enquiry": "How did Kennedy’s advisers and Johnson’s Tonkin Resolution turn South Vietnam into a US war?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "12 marks",
+          "prompt": "Study Sources A and C. How useful are Sources A and C to an historian studying why US involvement in Vietnam escalated between 1963 and 1965? Explain your answer using Sources A and C and your contextual knowledge. [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write an account of how US policy in Vietnam escalated from advisers in 1961 to combat troops in March 1965. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "Source B shows US leaders treated the Gulf of Tonkin as an urgent crisis in August 1964. How do you know? [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Kennedy’s Advisers and Strategic Hamlets",
+          "question": "Why did Kennedy expand US advisers and Strategic Hamlets?",
+          "digest": "Young Cold War president John F. Kennedy feared looking weak after tense stand-offs over Berlin and Cuba. He ordered a steep expansion of US military advisers in South Vietnam, raising numbers from 900 to 16,000 by…"
+        },
+        {
+          "step": 2,
+          "title": "The 1963 Buddhist Crisis and Diem’s Fall",
+          "question": "How did the 1963 Buddhist Crisis lead to Diem’s overthrow?",
+          "digest": "Anger exploded in May 1963 when Diem’s troops shot unarmed Buddhists protesting in Hue. During this 1963 Buddhist Crisis , elderly monk Thich Quang Duc burned himself to death on a crowded Saigon street. News cameras…"
+        },
+        {
+          "step": 3,
+          "title": "The August 1964 Gulf of Tonkin Incident",
+          "question": "What happened in the Gulf of Tonkin in August 1964?",
+          "digest": "Taking office after Kennedy’s murder, President Lyndon B. Johnson vowed he would not lose Vietnam. On 2 August 1964, North Vietnamese torpedo boats attacked US destroyer USS Maddox in the Gulf of Tonkin . The ship had…"
+        },
+        {
+          "step": 4,
+          "title": "The Gulf of Tonkin Resolution",
+          "question": "Why was the 1964 Gulf of Tonkin Resolution a turning point?",
+          "digest": "Fighting hawkish rival Barry Goldwater in the 1964 election, Johnson sought broad war powers to project strength. On 7 August 1964 , Congress passed the Gulf of Tonkin Resolution after barely any debate in Washington.…"
+        },
+        {
+          "step": 5,
+          "title": "Rolling Thunder and Da Nang Marines",
+          "question": "How did US forces escalate sharply at Da Nang in March 1965?",
+          "digest": "In February 1965, Vietcong sappers struck the US base at Pleiku as Saigon’s government tottered near collapse. Johnson responded in March 1965 with Operation Rolling Thunder , launching three and a half years of heavy…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Statement From the Buddhist Committee in Hue Protesting Diem’s Pagoda Repression (May 1963)",
+          "provenance": "Adapted from petitions issued by Buddhist monks and students in Hue after the 8 May 1963 Vesak shootings.",
+          "summary": "“On the Buddha’s sacred birthday our peaceful flags were torn down while armoured cars fired into chanting crowds outside Hue radio station. How can a government claiming to protect freedom persecute the faith of seven in ten citizens?”"
+        },
+        {
+          "letter": "B",
+          "title": "US State Department Telegram No. 243 to Ambassador Lodge in Saigon (24 August 1963)",
+          "provenance": "Declassified Department of State telegram, Record Group 59, 24 August 1963.",
+          "summary": "“The US Government cannot tolerate situation in which power lies in Nhu’s hands. Diem must be given chance remove Nhu… If Diem remains obdurate and refuses, then we must face the possibility that Diem himself cannot be preserved.”"
+        },
+        {
+          "letter": "C",
+          "title": "Robert McNamara and General Wheeler Briefing on the Gulf of Tonkin (August 1964)",
+          "provenance": "NARA archival photograph of Secretary of Defense Robert McNamara briefing reporters, August 1964.",
+          "summary": "Pentagon chief Robert McNamara and General Earle Wheeler seated intently during tense Gulf of Tonkin briefings in August 1964."
+        },
+        {
+          "letter": "D",
+          "title": "The Gulf of Tonkin Resolution — Public Law 88-408 (10 August 1964)",
+          "provenance": "Joint resolution of the 88th US Congress approved by President Johnson on 10 August 1964.",
+          "summary": "“Resolved by the Senate and House of Representatives… That the Congress approves and supports the determination of the President, as Commander in Chief, to take all necessary measures to repel any armed attack against the forces of the United States and to…"
+        },
+        {
+          "letter": "E",
+          "title": "Diary Entry of a US Marine Landing at Red Beach, Da Nang (8 March 1965)",
+          "provenance": "Adapted from US Marine 9th Brigade personal accounts during the March 1965 Da Nang landing.",
+          "summary": "“We splashed ashore in full combat gear expecting mortar fire on Red Beach, only to find South Vietnamese girls waving and placing flower garlands round our necks. Nobody realised we had just stepped into an endless jungle war.”"
+        }
+      ],
+      "vocab": [
+        "John F. Kennedy",
+        "Strategic Hamlet Program",
+        "Buddhist Crisis",
+        "Cable 243",
+        "Lyndon B. Johnson",
+        "Gulf of Tonkin Resolution",
+        "Operation Rolling Thunder",
+        "Da Nang",
+        "Kim Il Sung",
+        "Syngman Rhee",
+        "President Harry S. Truman",
+        "General Douglas MacArthur",
+        "Mao Zedong",
+        "Marshal Peng Dehuai",
+        "Ho Chi Minh",
+        "General Vo Nguyen Giap",
+        "President Ngo Dinh Diem",
+        "President John F. Kennedy",
+        "President Lyndon B. Johnson",
+        "General William Westmoreland",
+        "Dr Đặng Thùy Trâm",
+        "Warrant Officer Hugh Thompson Jr",
+        "Muhammad Ali",
+        "President Richard Nixon",
+        "Henry Kissinger & Le Duc Tho"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "KT 2.3: Guerrilla Warfare Versus US High-Tech Tactics in Vietnam (1965–1968)",
+      "enquiry": "Why did overwhelming US firepower fail to defeat Vietcong guerrilla warfare (1965–1968)?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "16 marks",
+          "prompt": "“Vietcong guerrilla tactics were the main reason why the USA struggled to win control in Vietnam between 1965 and 1968.” How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write an account of how the Vietcong maintained their resistance against US forces between 1965 and 1968. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "Source A shows the USA relied on massive aerial firepower in Vietnam. How do you know? [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Vietcong Guerrilla Warfare and Tunnels",
+          "question": "How did Vietcong guerrillas use tunnels and booby traps?",
+          "digest": "Outgunned by US jets and helicopters, the Vietcong relied on patient guerrilla tactics rather than pitched battles. Fighters wore everyday peasant black clothes without uniforms, blending easily into rural paddy fields.…"
+        },
+        {
+          "step": 2,
+          "title": "Peasant Support and the Ho Chi Minh Trail",
+          "question": "Why could US bombs never close the Ho Chi Minh Trail?",
+          "digest": "Vietcong fighters obeyed strict codes of village respect, helping harvest rice while targeting hated Saigon tax collectors. Ho Chi Minh described guerrillas as fish swimming within a sea of peasant support . Sympathetic…"
+        },
+        {
+          "step": 3,
+          "title": "Search and Destroy and Zippo Raids",
+          "question": "Why did Search and Destroy anger South Vietnamese civilians?",
+          "digest": "US commander General William Westmoreland waged a war of attrition measured strictly through enemy body counts. Fleets of Huey helicopters dropped troops onto suspected South Vietnamese hamlets in aggressive Search and…"
+        },
+        {
+          "step": 4,
+          "title": "Rolling Thunder, Napalm and Agent Orange",
+          "question": "Why did Rolling Thunder, napalm and Agent Orange fail?",
+          "digest": "During Operation Rolling Thunder from 1965 to 1968, US bombers dropped immense explosive tonnage on North Vietnam. That payload exceeded every bomb Allied aircraft dropped throughout World War Two. Yet agricultural…"
+        },
+        {
+          "step": 5,
+          "title": "Dr Đặng Thùy Trâm and Lived Endurance",
+          "question": "What does Dr Đặng Thùy Trâm’s diary show about wartime resolve?",
+          "digest": "Lived medical and civilian experience along the trail reveals why American firepower could not break Vietnam. Twenty-five-year-old Hanoi doctor Dr Đặng Thùy Trâm ran a hidden jungle clinic in Quang Ngai from 1968 to…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "US Air Force B-52 Stratofortress Dropping Bombs During Operation Rolling Thunder",
+          "provenance": "Official US Air Force photograph of B-52 bombing operations over Indochina.",
+          "summary": "A giant eight-engine US B-52 bomber releasing dozens of heavy bombs from high above clouds."
+        },
+        {
+          "letter": "B",
+          "title": "Diary of Hanoi Surgeon Dr Đặng Thùy Trâm in Quang Ngai Province (April–May 1968)",
+          "provenance": "Translated from wartime clinic notebooks of Dr Đặng Thùy Trâm, preserved in Quang Ngai and published in 2005.",
+          "summary": "“The bombs shake the dirt floor of our clinic every night while we operate without painkillers on eighteen-year-old boys with shattered legs. Yet though helicopters hunt us over every ridge, our villagers still carry rice through darkness so the clinic stays…"
+        },
+        {
+          "letter": "C",
+          "title": "Vietcong Political Cadre Instructions on Village Conduct (c. 1965)",
+          "provenance": "Translated NLF guerrilla code of conduct captured in South Vietnam, c. 1965.",
+          "summary": "“Remember that peasants are our eyes and shield. Pay fairly for every grain of rice borrowed, treat elders politely, and repair bamboo fences broken during marches. Never fire inside a hamlet unless villagers are safe or victory is certain.”"
+        },
+        {
+          "letter": "D",
+          "title": "Field Medical Treatment of a Wounded Soldier in South Vietnam (1966)",
+          "provenance": "Official US photograph showing a Black combat medic bandaging a wounded infantryman in tall grass, 1966.",
+          "summary": "A US Army medic treating a wounded comrade’s knee in dense grass amid hidden dangers."
+        },
+        {
+          "letter": "E",
+          "title": "Assessment by General William Westmoreland on Attrition Strategy (Late 1967)",
+          "provenance": "Adapted from General William Westmoreland’s public progress reports in late 1967.",
+          "summary": "“Our Search and Destroy operations and superior firepower are grinding the enemy down faster than Hanoi can replace them. We have reached the point where the end begins to come into view—there is light at the end of the tunnel.”"
+        }
+      ],
+      "vocab": [
+        "Guerrilla warfare",
+        "Cu Chi tunnels",
+        "Booby traps",
+        "Ho Chi Minh Trail",
+        "Search and Destroy",
+        "Zippo raids",
+        "Napalm",
+        "Agent Orange",
+        "Kim Il Sung",
+        "Syngman Rhee",
+        "President Harry S. Truman",
+        "General Douglas MacArthur",
+        "Mao Zedong",
+        "Marshal Peng Dehuai",
+        "Ho Chi Minh",
+        "General Vo Nguyen Giap",
+        "President Ngo Dinh Diem",
+        "President John F. Kennedy",
+        "President Lyndon B. Johnson",
+        "General William Westmoreland",
+        "Dr Đặng Thùy Trâm",
+        "Warrant Officer Hugh Thompson Jr",
+        "Muhammad Ali",
+        "President Richard Nixon",
+        "Henry Kissinger & Le Duc Tho"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "KT 2.4: The Tet Offensive & the My Lai Massacre: Turning Points of 1968",
+      "enquiry": "Why did the 1968 Tet Offensive and My Lai Massacre shatter US belief in victory?",
+      "vivaPolicy": "solemn_analytical",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "12 marks",
+          "prompt": "Study Sources A and C. How useful are Sources A and C to an historian studying why American public support for the Vietnam War collapsed between 1968 and 1969? Explain your answer using Sources A and C and your contextual knowledge. [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write an account of how the Tet Offensive became a major political turning point for the USA between January and March 1968. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "Source D shows that American soldiers at My Lai faced moral choices rather than acting under blind unavoidable panic. How do you know? [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Surprise Attacks Across South Vietnam",
+          "question": "What happened when the Tet Offensive began in January 1968?",
+          "digest": "Before dawn on 31 January 1968 , US optimism shattered across South Vietnam’s cities. Earlier, General Vo Nguyen Giap besieged remote Khe Sanh to draw American forces away from populated centres. Breaking the lunar New…"
+        },
+        {
+          "step": 2,
+          "title": "Heavy Vietcong Losses Yet Media Shockwave",
+          "question": "Why did the Tet Offensive shock the USA despite NLF losses?",
+          "digest": "In combat terms, the Tet Offensive caused heavy Vietcong losses and failed to spark a southern mass rising. US and ARVN troops killed roughly 40,000 NLF fighters, leaving Hanoi’s regular army to shoulder future battles.…"
+        },
+        {
+          "step": 3,
+          "title": "Walter Cronkite and Johnson Steps Down",
+          "question": "How did Walter Cronkite and 1968 pressure change Johnson’s rule?",
+          "digest": "After visiting ruined Hue, trusted CBS anchor Walter Cronkite delivered a stark broadcast on 27 February 1968. He warned millions that the war seemed “mired in stalemate” and urged negotiated peace. Watching anxiously,…"
+        },
+        {
+          "step": 4,
+          "title": "Tragedy at My Lai on 16 March 1968",
+          "question": "What happened at the village of My Lai in March 1968?",
+          "digest": "Days before Johnson’s speech, US Charlie Company entered the hamlet of My Lai on 16 March 1968 . Exhausted by deadly mines and told every resident backed the Vietcong, soldiers braced for fierce combat. Instead, they…"
+        },
+        {
+          "step": 5,
+          "title": "Hugh Thompson’s Rescue and 1969 Exposure",
+          "question": "How did Hugh Thompson stop My Lai and how was it exposed?",
+          "digest": "Flying overhead in a scout chopper, Warrant Officer Hugh Thompson spotted ditches crammed with bleeding bodies. Landing between trapped villagers and US troops, he ordered his gunner to shoot Americans who kept firing.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "CBS News Anchor Walter Cronkite’s Editorial From Vietnam (27 February 1968)",
+          "provenance": "Excerpt from Walter Cronkite’s CBS Television broadcast after visiting Hue, 27 February 1968.",
+          "summary": "“To say that we are close to victory today is to believe, in the face of the evidence, the optimists who have been wrong in the past… It seems now more certain than ever that the bloody experience of Vietnam is to end in a stalemate.”"
+        },
+        {
+          "letter": "B",
+          "title": "Testimony of Pham Thi Thuan, a Survivor of My Lai (Son My Village, 1968)",
+          "provenance": "Adapted from Vietnamese survivor testimony recorded for the Son My Memorial.",
+          "summary": "“We ran from our cooking fires believing the soldiers had come only to search houses. They drove everyone—grandmothers, mothers and toddlers—into the muddy ditch. When bullets erupted, my mother fell on top of me to shield me, and I lay silent under bodies…"
+        },
+        {
+          "letter": "C",
+          "title": "US Army Combat Photographer Ronald Haeberle’s Picture of Burning Homes at My Lai (16 March 1968)",
+          "provenance": "Taken by US Army photographer Sgt Ronald Haeberle on 16 March 1968; entered as evidence in 1969.",
+          "summary": "Official US Army black-and-white print showing a US soldier setting fire to a villager’s thatched hut during the 16 March 1968 My Lai sweep."
+        },
+        {
+          "letter": "D",
+          "title": "US Helicopter Pilot Warrant Officer Hugh Thompson’s Account of Stopping the Massacre (16 March 1968)",
+          "provenance": "Adapted from Warrant Officer Hugh Thompson’s testimonies to Army inquiries, 1969–1970.",
+          "summary": "“When I saw a ditch choked with bleeding children and women and an officer firing at wounded survivors, I set my helicopter right down between my own countrymen and a bunker of civilians. I told my crew chief if any American shot at those villagers while we…"
+        },
+        {
+          "letter": "E",
+          "title": "Aerial Helicopter Evidence Photograph From the Peers Inquiry Into My Lai (March 1968 / 1970 Inquiry)",
+          "provenance": "Declassified US Army / Peers Commission Inquiry aerial photograph from 16 March 1968 examining the My Lai assault and…",
+          "summary": "Colour aerial photograph entered in the 1970 Peers Commission Inquiry, viewed from inside a US Army helicopter looking over flooded paddies toward smoke rising from burning My Lai hamlet."
+        }
+      ],
+      "vocab": [
+        "Tet Offensive",
+        "Hue",
+        "Credibility gap",
+        "Walter Cronkite",
+        "My Lai Massacre",
+        "William Calley",
+        "Hugh Thompson",
+        "Seymour Hersh",
+        "Kim Il Sung",
+        "Syngman Rhee",
+        "President Harry S. Truman",
+        "General Douglas MacArthur",
+        "Mao Zedong",
+        "Marshal Peng Dehuai",
+        "Ho Chi Minh",
+        "General Vo Nguyen Giap",
+        "President Ngo Dinh Diem",
+        "President John F. Kennedy",
+        "President Lyndon B. Johnson",
+        "General William Westmoreland",
+        "Dr Đặng Thùy Trâm",
+        "Warrant Officer Hugh Thompson Jr",
+        "Muhammad Ali",
+        "President Richard Nixon",
+        "Henry Kissinger & Le Duc Tho"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "KT 3.1: Nixon, Vietnamisation & Expansion Into Cambodia and Laos (1969–1972)",
+      "enquiry": "Why did President Nixon widen the war into Cambodia and Laos while withdrawing US troops?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks",
+          "prompt": "Study Sources A and C. How useful are Sources A and C to an historian studying the aims and consequences of Nixon’s actions in Cambodia (1969–1973)? [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Write an account of how Nixon’s policies between 1969 and 1972 widened the Vietnam conflict into neighbouring countries even while US troops withdrew. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Source B supports the view that President Nixon used Cold War superpower diplomacy to strengthen America’s position in Vietnam by 1972. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Nixon, Kissinger and Peace With Honour",
+          "question": "What did Nixon and Kissinger mean by Peace with Honour?",
+          "digest": "In November 1968, Richard Nixon won the presidency promising “Peace with Honour” in Vietnam. Aided by adviser Henry Kissinger , Nixon refused a sudden pullout that might damage American standing in the Cold War. Both…"
+        },
+        {
+          "step": 2,
+          "title": "Vietnamisation: Drawdown and ARVN Buildup",
+          "question": "How did Vietnamisation change US troop numbers and ARVN?",
+          "digest": "Nixon and Kissinger launched their policy of Vietnamisation , pulling US troops home while training South Vietnam’s army ( ARVN ) to fight alone. US troop levels fell sharply from 536,000 in 1968 to under 30,000 by late…"
+        },
+        {
+          "step": 3,
+          "title": "Secret Bombing of Cambodia",
+          "question": "Why did Nixon bomb Cambodia in secret from 1969?",
+          "digest": "Even as Nixon brought US troops home, he ordered secret bombing to scare Hanoi and disrupt enemy supplies. Believing Vietcong bases hid inside neutral Cambodia , he approved Operation Menu in March 1969. Waves of B-52…"
+        },
+        {
+          "step": 4,
+          "title": "Invasions of Cambodia and Laos",
+          "question": "Why did the 1970 Cambodia and 1971 Laos incursions fail?",
+          "digest": "In April 1970, Nixon stunned TV viewers by sending US and ARVN troops into Cambodia to smash border camps. Those raids failed to seal the Ho Chi Minh Trail for long. Worse, news of the wider war sparked furious college…"
+        },
+        {
+          "step": 5,
+          "title": "Madman Theory, China, USSR and Linebacker",
+          "question": "How did 1972 diplomacy and Linebacker bombing force talks?",
+          "digest": "Nixon practised Madman Theory , making Hanoi wonder if he might strike with extreme force. Using détente and Ping-Pong Diplomacy, he advanced diplomacy with China by meeting Zhou Enlai and Mao Zedong in Beijing in…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "President Nixon’s Speech Announcing the Cambodia Incursion (30 April 1970)",
+          "provenance": "Televised Oval Office speech by President Nixon on Cambodia, 30 April 1970.",
+          "summary": "“If, when the chips are down, the world’s most powerful nation acts like a pitiful, helpless giant, the forces of totalitarianism and anarchy will threaten free nations everywhere… We take this action not for the purpose of expanding the war into Cambodia,…"
+        },
+        {
+          "letter": "B",
+          "title": "President Nixon Shaking Hands With Chairman Mao Zedong in Beijing (February 1972)",
+          "provenance": "Official White House photo during Nixon’s visit to China, February 1972.",
+          "summary": "White House photo showing President Richard Nixon shaking hands warmly with Chinese Chairman Mao Zedong in Beijing (February 1972)."
+        },
+        {
+          "letter": "C",
+          "title": "Recollection of Cambodian Villager Sophal Leng on US B-52 Bombing (1970–1973)",
+          "provenance": "Adapted from Cambodian civilian oral testimonies during Operation Menu and later air raids.",
+          "summary": "“We never saw an American soldier in our rice village, only tiny silver dots so high in the sky we heard nothing until the earth erupted and blew cattle and grandparents into craters. Soon black-clad Khmer Rouge recruits walked into terrified villages…"
+        },
+        {
+          "letter": "D",
+          "title": "South Vietnamese Officer’s Reflection on Operation Lam Son 719 in Laos (February–March 1971)",
+          "provenance": "Adapted from ARVN combat accounts after the 1971 cross-border raid into Laos.",
+          "summary": "“Without US ground troops beside us, North Vietnamese tanks and anti-aircraft guns cut our supply road quickly. Television crews filmed frightened ARVN soldiers clinging to US helicopter skids to escape Laos—proving our army was not yet ready to stand alone.”"
+        },
+        {
+          "letter": "E",
+          "title": "Reference Map: Cambodia, Laos, Linebacker II & the Endgame in Indochina (1969–1975)",
+          "provenance": "HistoryStep GIS Atlas using Natural Earth coastlines and 1969–1975 campaign records.",
+          "summary": "Map showing 1969–1970 Cambodia zones, 1971 Laos incursions along the Trail, 1972 Linebacker II raids, and 1975 collapse."
+        }
+      ],
+      "vocab": [
+        "Vietnamisation",
+        "ARVN",
+        "Peace with Honour",
+        "Operation Menu",
+        "Cambodia incursion",
+        "Lam Son 719",
+        "Madman Theory",
+        "Operation Linebacker",
+        "Kim Il Sung",
+        "Syngman Rhee",
+        "President Harry S. Truman",
+        "General Douglas MacArthur",
+        "Mao Zedong",
+        "Marshal Peng Dehuai",
+        "Ho Chi Minh",
+        "General Vo Nguyen Giap",
+        "President Ngo Dinh Diem",
+        "President John F. Kennedy",
+        "President Lyndon B. Johnson",
+        "General William Westmoreland",
+        "Dr Đặng Thùy Trâm",
+        "Warrant Officer Hugh Thompson Jr",
+        "Muhammad Ali",
+        "President Richard Nixon",
+        "Henry Kissinger & Le Duc Tho"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "KT 3.2: US Media Coverage, the Anti-War Movement & Kent State (1965–1971)",
+      "enquiry": "How deeply did media coverage and anti-war protests weaken the US war effort?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "16 marks",
+          "prompt": "“Media coverage and anti-war protests were the main reason why the USA withdrew from Vietnam.” How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write an account of how opposition to the Vietnam War inside the USA grew into a major political crisis between 1967 and 1971. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "Source B opposes the claim that American working-class citizens united behind anti-war student protests in 1970–1972. How do you know? [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Television and the Fulbright Hearings",
+          "question": "How did television and the Fulbright Hearings weaken war support?",
+          "digest": "Unlike World War Two, reporters in Vietnam faced no official censorship and rode choppers straight into battle zones. Nightly television news broadcast burning huts and wounded troops into family homes, creating…"
+        },
+        {
+          "step": 2,
+          "title": "Draft Inequality, Civil Rights and Muhammad Ali",
+          "question": "Why did the US draft spark protest from students and Black youth?",
+          "digest": "Opposition to the war grew fierce over draft inequality and rising draft resistance . College deferments shielded wealthier students, while working-class and Black youth fought and died at far higher rates. In 1967,…"
+        },
+        {
+          "step": 3,
+          "title": "Kent State University Shootings (May 1970)",
+          "question": "What happened at Kent State University on 4 May 1970?",
+          "digest": "Angered by Nixon’s April 1970 Cambodia raid, student strikes closed four hundred colleges across the USA. After protesters torched the army training hut at Ohio’s Kent State University , the state governor deployed…"
+        },
+        {
+          "step": 4,
+          "title": "The Pentagon Papers Expose Decades of Deceit",
+          "question": "Why did the 1971 Pentagon Papers shock US voters?",
+          "digest": "Public trust cracked deeper in June 1971 when analyst Daniel Ellsberg leaked a secret forty-seven-volume study from the US Department of Defense. Newspapers printed the Pentagon Papers , proving four presidents had…"
+        },
+        {
+          "step": 5,
+          "title": "The Silent Majority Divide",
+          "question": "How well did Nixon’s Silent Majority counter protests?",
+          "digest": "Yet not every voter cheered anti-war campus strikes or loud street demonstrations. Many blue-collar families grew deeply angry when small militant groups waved Vietcong flags or insulted returning drafted US soldiers.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Selective Service Drawing Birth-Date Capsules in the First Vietnam Draft Lottery (1 December 1969)",
+          "provenance": "Library of Congress photo of officials drawing draft lottery capsules in Washington, 1 December 1969.",
+          "summary": "Drawing blue birth-date capsules out of a glass bowl on live TV to set army call-up order."
+        },
+        {
+          "letter": "B",
+          "title": "Hard-Hat Shipyard Workers Greeting President Nixon in San Diego (4 January 1972)",
+          "provenance": "NARA White House Photo Office photograph (NAID 194751) by Ollie Atkins showing President Nixon shaking hands with…",
+          "summary": "Hard-hat shipyard workers leaning from scaffolding to shake hands warmly with President Richard Nixon at National Steel and Shipbuilding in San Diego, 4 January 1972 (NARA NAID 194751)."
+        },
+        {
+          "letter": "C",
+          "title": "National Student Strike Poster Calling for Action on 4 May After Kent State (May 1970)",
+          "provenance": "Contemporary poster distributed across US campuses after the 4 May 1970 Kent State shootings.",
+          "summary": "Hand-lettered poster showing raised fists beneath the slogan: “Dare to Struggle, Dare to Win! Strike May 4th.”"
+        },
+        {
+          "letter": "D",
+          "title": "Scranton Commission Official Investigation Map of the Kent State Shootings (September 1970)",
+          "provenance": "Official map in the Scranton Commission Report on Campus Unrest, 1970.",
+          "summary": "Crime-scene diagram mapping Ohio National Guard movements, bullet strikes, and where four students died."
+        },
+        {
+          "letter": "E",
+          "title": "President Nixon Seated Behind Stacks of “Silent Majority” Telegrams (4 November 1969)",
+          "provenance": "Library of Congress photo taken in the Oval Office after Nixon’s 3 November 1969 speech.",
+          "summary": "Richard Nixon smiling behind high stacks of letters cheering his 3 November 1969 Silent Majority speech."
+        }
+      ],
+      "vocab": [
+        "Living-room war",
+        "Fulbright Hearings",
+        "Draft inequality",
+        "Muhammad Ali",
+        "Kent State",
+        "Pentagon Papers",
+        "Daniel Ellsberg",
+        "Silent Majority",
+        "Kim Il Sung",
+        "Syngman Rhee",
+        "President Harry S. Truman",
+        "General Douglas MacArthur",
+        "Mao Zedong",
+        "Marshal Peng Dehuai",
+        "Ho Chi Minh",
+        "General Vo Nguyen Giap",
+        "President Ngo Dinh Diem",
+        "President John F. Kennedy",
+        "President Lyndon B. Johnson",
+        "General William Westmoreland",
+        "Dr Đặng Thùy Trâm",
+        "Warrant Officer Hugh Thompson Jr",
+        "President Richard Nixon",
+        "Henry Kissinger & Le Duc Tho",
+        "Nguyễn Thị Bình"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "KT 3.3: The Paris Peace Accords & the Fall of Saigon (1973–1975)",
+      "enquiry": "Why did South Vietnam collapse so rapidly after the 1973 Paris Peace Accords?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "12 marks",
+          "prompt": "Study Sources B and C. How useful are Sources B and C to an historian studying why the USA failed to prevent the Fall of Saigon between 1973 and 1975? [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Write an account of how the January 1973 Paris Peace Accords were followed by the rapid Fall of Saigon in April 1975. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Source D supports the view that Vietnamese anti-Saigon negotiators saw the 1973 Paris Peace Accords as a victory for Vietnamese independence rather than US aims. How do you know? Explain your answer using Source D and your contextual knowledge. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Four-Party Peace Signing in Paris",
+          "question": "What did the 1973 Paris Peace Accords agree?",
+          "digest": "After the Linebacker II bombing, Henry Kissinger negotiated secretly alongside Hanoi’s Le Duc Tho . Together with southern PRG diplomat Nguyễn Thị Bình , they signed the Paris Peace Accords on 27 January 1973. Saigon…"
+        },
+        {
+          "step": 2,
+          "title": "Withdrawal of US Forces and Homecoming",
+          "question": "How did direct US combat involvement end in March 1973?",
+          "digest": "Following the Paris treaty, American bases shut down quickly across the south. The final withdrawal of US forces finished on 29 March 1973 , when the last combat units boarded planes out of Saigon. Only a tiny squad of…"
+        },
+        {
+          "step": 3,
+          "title": "Watergate and Congress Cuts the Purse",
+          "question": "Why could the US not rescue South Vietnam in 1973–1975?",
+          "digest": "Nixon’s secret pledge to resume bombing soon collapsed under the Watergate scandal . Disgraced by White House cover-ups, Nixon resigned in August 1974 and Vice President Gerald Ford took office. Lawmakers determined to…"
+        },
+        {
+          "step": 4,
+          "title": "The 1975 North Vietnamese Spring Offensive",
+          "question": "Why did ARVN collapse inside eight weeks in spring 1975?",
+          "digest": "Testing Washington’s nerve after Nixon quit, North Vietnamese general Van Tien Dung seized Phuoc Long near Saigon in January 1975. Not a single US bomber flew in response. Seeing America would stay out, Hanoi launched…"
+        },
+        {
+          "step": 5,
+          "title": "Operation Frequent Wind and Fall of Saigon",
+          "question": "What happened during the April 1975 Fall of Saigon?",
+          "digest": "As northern shells slammed into Saigon’s airport, US aircrews launched Operation Frequent Wind on 29 April 1975. Over eighteen frantic hours, helicopters lifted more than seven thousand Americans and threatened South…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Signing of the Paris Peace Accords Ending Direct US Involvement (27 January 1973)",
+          "provenance": "NARA photo of US Secretary of State William Rogers signing the Paris Accords, 27 January 1973.",
+          "summary": "US Secretary of State William Rogers signing the Paris Peace Accords on 27 January 1973."
+        },
+        {
+          "letter": "B",
+          "title": "Freed US Prisoners of War Cheering Aboard an Operation Homecoming Plane (February 1973)",
+          "provenance": "Official USAF photograph of freed US POWs flying out of Hanoi, early 1973.",
+          "summary": "Cheering American POWs throwing arms aloft aboard a transport jet leaving Hanoi during Operation Homecoming."
+        },
+        {
+          "letter": "C",
+          "title": "The War Powers Resolution — Public Law 93-148 (7 November 1973)",
+          "provenance": "Act of the 93rd US Congress passed over Nixon’s veto, 7 November 1973.",
+          "summary": "“It is the purpose of this joint resolution to fulfill the intent of the framers of the Constitution… and insure that the collective judgment of both the Congress and the President will apply to the introduction of United States Armed Forces into hostilities…”"
+        },
+        {
+          "letter": "D",
+          "title": "Statement and Paris Signature of Foreign Minister Nguyễn Thị Bình (27 January 1973)",
+          "provenance": "Paris Peace Accords signature and statement by Nguyễn Thị Bình, PRG Foreign Minister.",
+          "summary": "Official signature of Nguyễn Thị Bình on the 1973 Paris Accords alongside her statement: “We have fought for decades only for basic independence, sovereignty and peace so foreign armies leave our soil.”"
+        },
+        {
+          "letter": "E",
+          "title": "Account of a South Vietnamese Teacher Evacuated During Operation Frequent Wind (29 April 1975)",
+          "provenance": "Adapted from Vietnamese refugee oral stories aboard US Navy ships in April 1975.",
+          "summary": "“We heard Bing Crosby’s ‘White Christmas’ over US Armed Forces Radio—the secret signal to hurry towards roof pickup points. Waiting amid tear gas and panicked crowds outside the embassy wall, we clutched single bags as helicopters lifted us out to sea…"
+        }
+      ],
+      "vocab": [
+        "Paris Peace Accords",
+        "Le Duc Tho",
+        "Nguyễn Thị Bình",
+        "Operation Homecoming",
+        "Watergate scandal",
+        "War Powers Act",
+        "Spring Offensive",
+        "Operation Frequent Wind",
+        "Kim Il Sung",
+        "Syngman Rhee",
+        "President Harry S. Truman",
+        "General Douglas MacArthur",
+        "Mao Zedong",
+        "Marshal Peng Dehuai",
+        "Ho Chi Minh",
+        "General Vo Nguyen Giap",
+        "President Ngo Dinh Diem",
+        "President John F. Kennedy",
+        "President Lyndon B. Johnson",
+        "General William Westmoreland",
+        "Dr Đặng Thùy Trâm",
+        "Warrant Officer Hugh Thompson Jr",
+        "Muhammad Ali",
+        "President Richard Nixon",
+        "Henry Kissinger & Le Duc Tho"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "KT 3.4: Why the USA Failed in Vietnam: Factors & Legacy (1954–1975)",
+      "enquiry": "Why was the world’s mightiest superpower unable to win in Vietnam between 1954 and 1975?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "“Weakness and corruption in South Vietnam’s own government was the main reason why the USA failed in Vietnam by 1975.” How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "12 marks",
+          "prompt": "Study Sources B and C. How useful are Sources B and C to an historian studying why the USA failed to win the Vietnam War between 1965 and 1975? Explain your answer using Sources B and C and your contextual knowledge. [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "Source A shows the USA relied on overwhelming aerial firepower that struggled to defeat North Vietnam. How do you know? [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Vietcong Willpower and Communist Backing",
+          "question": "How did Vietnamese resolve and Soviet and Chinese aid beat US power?",
+          "digest": "Weighing the conflict, For Washington, Vietnam was a limited Cold War test of containment. For Ho Chi Minh, Giap and crews along the Ho Chi Minh Trail , fighting meant national survival. Deep nationalist commitment…"
+        },
+        {
+          "step": 2,
+          "title": "Flawed US Tactics and Fragile Saigon Allies",
+          "question": "How did US tactics and weak South Vietnamese allies reinforce failure?",
+          "digest": "US tactical weaknesses tried to win a complex political war through massive firepower. Search and Destroy missions, body counts, burned huts, napalm, Agent Orange and atrocities like My Lai terrified rural villagers.…"
+        },
+        {
+          "step": 3,
+          "title": "Media Opposition, Protests and Economic Strain",
+          "question": "How did US TV, protest and cost weaken the war effort?",
+          "digest": "Fighting Vietnam drained $168 billion from the US budget, fuelling inflation while starving vital social reforms at home. Unfair draft rules angered ordinary families, drawing fierce protests from civil rights leaders,…"
+        },
+        {
+          "step": 4,
+          "title": "Weighing the Main Factors for Failure",
+          "question": "Which factor best explains why US policy failed in Vietnam?",
+          "digest": "Historians debate which single factor broke American policy, yet these different causes locked tightly together. Protests at home gained decisive force because US troops failed to win decisively inside Vietnam.…"
+        },
+        {
+          "step": 5,
+          "title": "Human Legacy and the Vietnam Syndrome",
+          "question": "What lasting human and political legacy did Vietnam leave?",
+          "digest": "Indochina paid a grim human and economic toll, with roughly 2–3 million Indochinese people killed across Vietnam, Cambodia and Laos. Millions more fled ruined villages as boat people refugees across dangerous open seas.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "US Air Force F-105 Thunderchief Bombers Dropping Heavy Bombs Over North Vietnam",
+          "provenance": "Official USAF photo of Operation Rolling Thunder strikes over North Vietnam, c. 1966.",
+          "summary": "Four supersonic US F-105 Thunderchief jets dropping strings of heavy bombs across hazy hills."
+        },
+        {
+          "letter": "B",
+          "title": "Former Defense Secretary Robert McNamara Reflecting on US Mistakes in Vietnam (1995)",
+          "provenance": "From Robert S. McNamara’s memoir In Retrospect (1995), former US Secretary of Defense.",
+          "summary": "“We of the Kennedy and Johnson administrations acted according to what we thought were the principles of the Cold War… Yet we underestimated the power of nationalism to motivate a people to fight and die for their beliefs and values.”"
+        },
+        {
+          "letter": "C",
+          "title": "Testimony of Vietnamese Writer Le Ly Hayslip on Villages Caught Between Two Sides (1960s–1975)",
+          "provenance": "Adapted from Vietnamese rural survivor stories reflecting village life and flight.",
+          "summary": "“American helicopters bombed us by day to destroy the Vietcong; Vietcong cadres taxed us by night to fight the Americans. In the middle stood the farmers whose ancestral rice paddies were poisoned, until surviving families fled across cities and oceans to…"
+        },
+        {
+          "letter": "D",
+          "title": "North Vietnamese Diplomat Le Duc Tho and US Negotiators Conferring in Paris (1973)",
+          "provenance": "Official archive photo of Henry Kissinger, Le Duc Tho and delegates across the Paris table in 1973.",
+          "summary": "US and North Vietnamese diplomats facing one another across a green conference table during 1973 Paris talks."
+        },
+        {
+          "letter": "E",
+          "title": "President Gerald Ford’s Remarks on the Ending of US Involvement in Vietnam (23 April 1975)",
+          "provenance": "Speech by President Gerald Ford at Tulane University one week before Saigon fell, 23 April 1975.",
+          "summary": "“Today, America can regain the sense of pride that existed before Vietnam. But it cannot be achieved by re-fighting a war that is finished as far as America is concerned.”"
+        }
+      ],
+      "vocab": [
+        "Nationalist revolution",
+        "Attrition",
+        "ARVN desertion",
+        "$168 billion",
+        "58,000 US dead",
+        "Boat people",
+        "Vietnam Syndrome",
+        "Credibility",
+        "Kim Il Sung",
+        "Syngman Rhee",
+        "President Harry S. Truman",
+        "General Douglas MacArthur",
+        "Mao Zedong",
+        "Marshal Peng Dehuai",
+        "Ho Chi Minh",
+        "General Vo Nguyen Giap",
+        "President Ngo Dinh Diem",
+        "President John F. Kennedy",
+        "President Lyndon B. Johnson",
+        "General William Westmoreland",
+        "Dr Đặng Thùy Trâm",
+        "Warrant Officer Hugh Thompson Jr",
+        "Muhammad Ali",
+        "President Richard Nixon",
+        "Henry Kissinger & Le Duc Tho"
+      ]
+    }
+  ]
+}

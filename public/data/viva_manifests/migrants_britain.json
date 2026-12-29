@@ -62,33 +62,33 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Silver Penny Struck for Viking King Cnut of Jorvik (c895–903)",
-          "provenance": "Silver penny minted in Viking-ruled York (Jorvik) around c895–903 for Scandinavian ruler Cnut, excavated in the…",
-          "summary": "Silver penny of Viking King Cnut of York (c895–903), bearing a Christian cross and Latin inscription (York Museums Trust, CC BY-SA 4.0)."
-        },
-        {
-          "letter": "B",
-          "title": "Source B: The Anglo-Saxon Chronicle Records Viking Ploughing (876)",
+          "title": "Source A: The Anglo-Saxon Chronicle Records Viking Ploughing (876)",
           "provenance": "Entry for the year 876 in the Anglo-Saxon Chronicle, compiled by West Saxon monastic scribes during the reign of King…",
           "summary": "And that year Halfdan shared out the land of the Northumbrians, and from that time they proceeded to plough and to support themselves."
         },
         {
+          "letter": "B",
+          "title": "Source B: Silver Penny Struck for Viking King Cnut of Jorvik (c895–903)",
+          "provenance": "Silver penny minted in Viking-ruled York (Jorvik) around c895–903 for Scandinavian ruler Cnut, excavated in the…",
+          "summary": "Silver penny of Viking King Cnut of York (c895–903), bearing a Christian cross and Latin inscription (York Museums Trust, CC BY-SA 4.0)."
+        },
+        {
           "letter": "C",
-          "title": "Source C: Conquered English Voices in the Peterborough Chronicle (1087)",
+          "title": "Source C: King William I’s Charter to the Citizens of London (1067)",
+          "provenance": "Royal writ-charter issued in Old English by King William I to the Bishop, Portreeve, and citizens of London shortly…",
+          "summary": "William the King greets William the Bishop and Gosfrith the Portreeve, and all the burgesses within London, French and English, friendly. And I let you know that I will that both of you be worthy of all the laws that you were worthy of in King Edward’s day."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Conquered English Voices in the Peterborough Chronicle (1087)",
           "provenance": "Obituary of King William I written in Old English by an English monk at Peterborough Abbey in the Anglo-Saxon Chronicle…",
           "summary": "Castles King William caused to be made, and poor men to be greatly oppressed... He gave away every man’s land as heavily as he could. Truly in his time people had much distress and very many sorrows."
         },
         {
-          "letter": "D",
-          "title": "Source D: Great Domesday Book Latin Survey Entry for Surrey (1086)",
+          "letter": "E",
+          "title": "Source E: Great Domesday Book Latin Survey Entry for Surrey (1086)",
           "provenance": "Latin survey entry from Great Domesday Book (1086) for Wallington Hundred in Surrey, compiled on the orders of King…",
           "summary": "Great Domesday Book entry (1086) recording Italian-Norman Archbishop Lanfranc’s manor of Croydon in Surrey (The National Archives E 31/2, OGL / Public Domain)."
-        },
-        {
-          "letter": "E",
-          "title": "Source E: King William I’s Charter to the Citizens of London (1067)",
-          "provenance": "Royal writ-charter issued in Old English by King William I to the Bishop, Portreeve, and citizens of London shortly…",
-          "summary": "William the King greets William the Bishop and Gosfrith the Portreeve, and all the burgesses within London, French and English, friendly. And I let you know that I will that both of you be worthy of all the laws that you were worthy of in King Edward’s day."
         }
       ],
       "vocab": [
@@ -138,7 +138,7 @@
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "3. Explain one way in which the reasons why monarchs welcomed Jewish migrants (c1070–1200) were similar to the reasons why monarchs welcomed Lombard and Hanseatic merchants (c1270–1500). [4 marks]",
+          "prompt": "3. Explain one way in which the reasons why monarchs welcomed Jewish migrants (c1070–1200) were similar to the reasons why monarchs welcomed other European traders and craftsmen (c1270–1500). [4 marks]",
           "stimulus": []
         }
       ],
@@ -177,21 +177,21 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: King Edward III’s Letter of Protection to John Kempe (1331)",
-          "provenance": "Royal Letter Patent issued by King Edward III at Lincoln on 22 July 1331 (Calendar of Patent Rolls, The National…",
-          "summary": "Know that whereas John Kempe of Flanders, weaver of woollen cloths, has come to dwell within our realm of England to exercise his craft and to instruct and inform those of our people who wish to learn therefrom, we have taken the said John, his men, servants,…"
-        },
-        {
-          "letter": "B",
-          "title": "Source B: Clifford’s Tower on the Royal Castle Mound at York",
+          "title": "Source A: Clifford’s Tower on the Royal Castle Mound at York",
           "provenance": "Thirteenth-century quatrefoil stone keep of Clifford’s Tower at York Castle, standing on the site of the timber royal…",
           "summary": "Clifford’s Tower in York, rebuilt in stone under Henry III on the royal castle mound where York’s Jewish community sought royal refuge in March 1190 (Public Domain)."
         },
         {
-          "letter": "C",
-          "title": "Source C: Royal Grant Rewarding Licoricia of Winchester’s Finance (1250s)",
+          "letter": "B",
+          "title": "Source B: Royal Grant Rewarding Licoricia of Winchester’s Finance (1250s)",
           "provenance": "Adapted from Close and Fine Rolls of King Henry III (1250s, The National Archives), recording payments and tallages…",
           "summary": "The King to the keepers of the works at Westminster, greeting. Know that Licoricia, Jewess of Winchester, has paid into our wardrobe two thousand five hundred marks [over £1,660] towards the new shrine and church of the Blessed Edward at Westminster,…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: King Edward III’s Letter of Protection to John Kempe (1331)",
+          "provenance": "Royal Letter Patent issued by King Edward III at Lincoln on 22 July 1331 (Calendar of Patent Rolls, The National…",
+          "summary": "Know that whereas John Kempe of Flanders, weaver of woollen cloths, has come to dwell within our realm of England to exercise his craft and to instruct and inform those of our people who wish to learn therefrom, we have taken the said John, his men, servants,…"
         },
         {
           "letter": "D",
@@ -253,7 +253,7 @@
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "3. Explain one way in which the experience of Jewish migrants in the thirteenth century was different from the experience of Hanseatic merchants in the fifteenth century. [4 marks]",
+          "prompt": "3. Explain one way in which the experience of Jewish migrants in the thirteenth century was different from the experience of other European traders and craftsmen in the fourteenth and fifteenth centuries. [4 marks]",
           "stimulus": []
         }
       ],
@@ -292,9 +292,9 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Reference Map — Medieval Settlement Zones & Urban Centres",
-          "provenance": "Cartographic Reference Map showing medieval Scandinavian Danelaw boundaries alongside urban Jewish, Flemish, Lombard,…",
-          "summary": "Reference Map: The Danelaw, York, Lincoln, Norwich, and London’s Steelyard (HistoryStep / Natural Earth Public Domain)."
+          "title": "Source A: King Edward I’s Writ to Sheriffs Ordering the Expulsion of Jews (18 July 1290)",
+          "provenance": "Royal writ issued by King Edward I to English county sheriffs on 18 July 1290 enforcing the Edict of Expulsion (Close…",
+          "summary": "Because we have fixed a certain term for all the Jews of our realm universally to depart out of our kingdom before the Feast of All Saints [1 November] next coming... we command you by public proclamation that no man within your shire do them injury, harm, or…"
         },
         {
           "letter": "B",
@@ -304,21 +304,21 @@
         },
         {
           "letter": "C",
-          "title": "Source C: Painted Westminster Retable Panel (c1270s)",
-          "provenance": "Medieval devotional artwork at Westminster Abbey (thirteenth century), produced in an international court workshop…",
-          "summary": "Thirteenth-century painted ecclesiastical artwork at Westminster Abbey reflecting French and Italian artistic mastery brought to the English royal court (Public Domain)."
-        },
-        {
-          "letter": "D",
-          "title": "Source D: Petition of Widow Katherine Duchewoman for Fair Treatment (c1440s)",
+          "title": "Source C: Petition of Widow Katherine Duchewoman for Fair Treatment (c1440s)",
           "provenance": "Adapted from fifteenth-century Chancery and Alien Subsidy petitions submitted by Low Countries female brewers in…",
           "summary": "Humbly shows your poor suppliant Katherine, widow of Godfrey Van der Mere, beer-brewer of Southwark, born in Holland, who has dwelt peaceably in this realm thirty-two years paying lot and scot with her neighbours, that collectors now distrain her brewing…"
         },
         {
+          "letter": "D",
+          "title": "Source D: Apocalypse Wall Painting in the Chapter House, Westminster Abbey (late 14th century)",
+          "provenance": "Medieval Apocalypse wall painting inside the Chapter House at Westminster Abbey, depicting the Lamb of God, crowned…",
+          "summary": "Medieval Apocalypse wall painting in the Chapter House of Westminster Abbey reflecting continental European Gothic artistic mastery patronised by the English Crown (Public Domain)."
+        },
+        {
           "letter": "E",
-          "title": "Source E: King Edward I’s Writ to Sheriffs Ordering the Expulsion of Jews (18 July 1290)",
-          "provenance": "Royal writ issued by King Edward I to English county sheriffs on 18 July 1290 enforcing the Edict of Expulsion (Close…",
-          "summary": "Because we have fixed a certain term for all the Jews of our realm universally to depart out of our kingdom before the Feast of All Saints [1 November] next coming... we command you by public proclamation that no man within your shire do them injury, harm, or…"
+          "title": "Source E: Reference Map — Medieval Settlement Zones & Urban Centres",
+          "provenance": "Cartographic Reference Map showing medieval Scandinavian Danelaw boundaries alongside urban Jewish, Flemish, Lombard,…",
+          "summary": "Reference Map: The Danelaw, York, Lincoln, Norwich, and London’s Steelyard (HistoryStep / Natural Earth Public Domain)."
         }
       ],
       "vocab": [
@@ -359,10 +359,19 @@
         {
           "id": "ep_2",
           "tariff": "16 marks + 4 SPaG",
-          "prompt": "5. ‘Economic opportunity was the main reason why Viking migrants settled in York and made Jorvik a success between 866 and 1066.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "prompt": "5. ‘Economic opportunity was the main reason why Viking migrants settled in the city of York between 866 and 1066.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
           "stimulus": [
             "rivers, farmland, and Coppergate trade",
             "Northumbrian civil war and religious cooperation"
+          ]
+        },
+        {
+          "id": "ep_6",
+          "tariff": "12 marks",
+          "prompt": "Explain why the city of York grew into such an important centre of migration and trade under the Vikings (c866–954). [12 marks]",
+          "stimulus": [
+            "rivers Ouse and Foss and North Sea trade",
+            "craft workshops at Coppergate"
           ]
         },
         {
@@ -387,7 +396,7 @@
         },
         {
           "step": 3,
-          "title": "Global Trade Links from Dublin to Samarkand",
+          "title": "Global Trade Links from Jorvik to Samarkand",
           "question": "What Coppergate finds prove Jorvik traded from Norway to Samarkand?",
           "digest": "Jorvik’s workshops did not merely serve local villages; they plugged Yorkshire into an international trade network. Down the Ouse sailed wool, hides, grain, and black Whitby jet jewellery. Returning merchant ships…"
         },
@@ -407,33 +416,33 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Excavated Viking-Age Pottery & Domestic Finds in the Yorkshire Museum",
-          "provenance": "Archaeological assemblage from tenth- and eleventh-century Jorvik (Coppergate and York excavations), Yorkshire Museum,…",
-          "summary": "Excavated Viking-Age domestic ceramics, Rhineland red-painted Pingsdorf ware, turned wooden bowls, and leatherwork from York in the Yorkshire Museum (CC BY-SA 4.0)."
-        },
-        {
-          "letter": "B",
-          "title": "Source B: Byrhtferth of Ramsey Describes Thriving Anglo-Danish York (c995–1005)",
-          "provenance": "Monk Byrhtferth of Ramsey Abbey, Life of St Oswald (written c995–1005; St Oswald served concurrently as Archbishop of…",
-          "summary": "The metropolitan city of York is nobly built and crowded with an untold number of folk, not counting infants and youths, of no fewer than thirty thousand men and women; and this city is enriched beyond words with the treasures of merchants who come from all…"
-        },
-        {
-          "letter": "C",
-          "title": "Source C: Simeon of Durham on the 866 Viking Seizure of York",
+          "title": "Source A: Simeon of Durham on the 866 Viking Seizure of York",
           "provenance": "Northern chronicler Simeon of Durham (early twelfth century, drawing on lost ninth-century Northumbrian annals).",
           "summary": "In the year 866 the army of the pagans sailed from East Anglia to the city of York, which stands at the foot of the hills beside the River Ouse; and because the Northumbrians had lately cast out their rightful King Osberht and set up Aella, discord prevented…"
         },
         {
+          "letter": "B",
+          "title": "Source B: Excavated Viking-Age Pottery & Domestic Finds in the Yorkshire Museum",
+          "provenance": "Archaeological assemblage from tenth- and eleventh-century Jorvik (Coppergate and York excavations), Yorkshire Museum,…",
+          "summary": "Excavated Viking-Age domestic ceramics, Rhineland red-painted Pingsdorf ware, turned wooden bowls, and leatherwork from York in the Yorkshire Museum (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Coppergate Coin-Die & Moneyers’ Inscriptions from Tenth-Century Jorvik",
+          "provenance": "Catalogued inscriptions and iron coin-dies excavated at 16–22 Coppergate, York (c919–954, York Archaeological Trust /…",
+          "summary": "Obverse inscription: + SCI PETRI MO [‘St Peter’s Money’] framed around a Viking sword and Thor’s hammer emblem. Reverse moneyers recorded on tenth-century York dies: Arnketill, Grimr, Thorfast, Ulf, Farman, and Ingolf."
+        },
+        {
           "letter": "D",
-          "title": "Source D: Medieval Limestone Ruins of St Mary’s Abbey Beside the River Ouse, York",
-          "provenance": "Medieval limestone abbey ruins at Museum Gardens, York, built over Earl Siward’s 1055 church dedicated to Norwegian St…",
-          "summary": "Ruins of St Mary’s Abbey in York, re-founded in 1088 on the site of the Anglo-Danish church of St Olaf built for Earl Siward of Northumbria in 1055 (CC BY-SA 2.0)."
+          "title": "Source D: Byrhtferth of Ramsey Describes Thriving Anglo-Danish York (c995–1005)",
+          "provenance": "Monk Byrhtferth of Ramsey Abbey, Life of St Oswald (written c995–1005; St Oswald served concurrently as Archbishop of…",
+          "summary": "The metropolitan city of York is nobly built and crowded with an untold number of folk, not counting infants and youths, of no fewer than thirty thousand men and women; and this city is enriched beyond words with the treasures of merchants who come from all…"
         },
         {
           "letter": "E",
-          "title": "Source E: Coppergate Coin-Die & Moneyers’ Inscriptions from Tenth-Century Jorvik",
-          "provenance": "Catalogued inscriptions and iron coin-dies excavated at 16–22 Coppergate, York (c919–954, York Archaeological Trust /…",
-          "summary": "Obverse inscription: + SCI PETRI MO [‘St Peter’s Money’] framed around a Viking sword and Thor’s hammer emblem. Reverse moneyers recorded on tenth-century York dies: Arnketill, Grimr, Thorfast, Ulf, Farman, and Ingolf."
+          "title": "Source E: Medieval Limestone Ruins of St Mary’s Abbey Beside the River Ouse, York",
+          "provenance": "Medieval limestone abbey ruins at Museum Gardens, York, built over Earl Siward’s 1055 church dedicated to Norwegian St…",
+          "summary": "Ruins of St Mary’s Abbey in York, re-founded in 1088 on the site of the Anglo-Danish church of St Olaf built for Earl Siward of Northumbria in 1055 (CC BY-SA 2.0)."
         }
       ],
       "vocab": [
@@ -540,15 +549,15 @@
         },
         {
           "letter": "D",
-          "title": "Source D: Rabbi Menasseh ben Israel’s Humble Addresses to Oliver Cromwell (1655)",
-          "provenance": "Rabbi Menasseh ben Israel of Amsterdam, To His Highnesse the Lord Protector of the Commonwealth of England, Scotland,…",
-          "summary": "Profit is a most powerful motive, and one which all the world prefers before all other things... Where the Jews are once kindly received, they by their traffic and correspondence with their brethren dispersed across all parts of the world bring great wealth,…"
+          "title": "Source D: Preamble to Henry VIII’s Egyptians Act Targeting Romani Travellers (1530)",
+          "provenance": "An Act Concerning Outlandish People Calling Themselves Egyptians (22 Henry VIII, c. 10, Parliament of 1530).",
+          "summary": "Forasmuch as afore this time diverse and many outlandish people calling themselves Egyptians, using no craft nor feat of merchandise, have come into this realm and gone from shire to shire and place to place in great company, using great subtle and crafty…"
         },
         {
           "letter": "E",
-          "title": "Source E: Preamble to Henry VIII’s Egyptians Act Targeting Romani Travellers (1530)",
-          "provenance": "An Act Concerning Outlandish People Calling Themselves Egyptians (22 Henry VIII, c. 10, Parliament of 1530).",
-          "summary": "Forasmuch as afore this time diverse and many outlandish people calling themselves Egyptians, using no craft nor feat of merchandise, have come into this realm and gone from shire to shire and place to place in great company, using great subtle and crafty…"
+          "title": "Source E: Rabbi Menasseh ben Israel’s Humble Addresses to Oliver Cromwell (1655)",
+          "provenance": "Rabbi Menasseh ben Israel of Amsterdam, To His Highnesse the Lord Protector of the Commonwealth of England, Scotland,…",
+          "summary": "Profit is a most powerful motive, and one which all the world prefers before all other things... Where the Jews are once kindly received, they by their traffic and correspondence with their brethren dispersed across all parts of the world bring great wealth,…"
         }
       ],
       "vocab": [
@@ -637,33 +646,33 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: The Dutch Church at Austin Friars in the City of London",
-          "provenance": "Site of the Dutch Protestant Stranger Church at Austin Friars, City of London, chartered by King Edward VI on 24 July…",
-          "summary": "The Dutch Church at Austin Friars in the City of London, granted by Royal Charter of King Edward VI in July 1550 to Low Countries Protestant refugees (CC BY 2.0; rebuilt after 1940 Blitz on its 1550 site)."
-        },
-        {
-          "letter": "B",
-          "title": "Source B: Edward Hall’s Chronicle on London’s Evil May Day Riot (1517)",
+          "title": "Source A: Edward Hall’s Chronicle on London’s Evil May Day Riot (1517)",
           "provenance": "Tudor lawyer and MP Edward Hall, The Union of the Two Noble and Illustre Famelies of Lancastre and Yorke (published…",
           "summary": "There was a broker called John Lincoln who moved Doctor Bell, preaching at St Mary Spital on Easter Tuesday, to read out a bill declaring how all strangers took the living away from artificers and bought up all wool and tin... And on May Eve apprentices cried…"
         },
         {
+          "letter": "B",
+          "title": "Source B: The Dutch Church at Austin Friars in the City of London",
+          "provenance": "Site of the Dutch Protestant Stranger Church at Austin Friars, City of London, chartered by King Edward VI on 24 July…",
+          "summary": "The Dutch Church at Austin Friars in the City of London, granted by Royal Charter of King Edward VI in July 1550 to Low Countries Protestant refugees (CC BY 2.0; rebuilt after 1940 Blitz on its 1550 site)."
+        },
+        {
           "letter": "C",
-          "title": "Source C: Protest Ballad of the ‘Powte’s Complaint’ Against Fen Drainage (c1630s)",
+          "title": "Source C: Samuel Pepys Visits the Synagogue at Creechurch Lane (14 October 1663)",
+          "provenance": "Diary of naval administrator Samuel Pepys, entry for 14 October 1663, describing a peaceful public visit to Creechurch…",
+          "summary": "After dinner my wife and I, by Mr Rawlinson’s conduct, to the Jewish Synagogue: where the men and boys in their veils [prayer shawls], and the women behind a lattice out of sight; and some things stand up, which I believe is their Law, in a press to which all…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Protest Ballad of the ‘Powte’s Complaint’ Against Fen Drainage (c1630s)",
           "provenance": "Anonymous seventeenth-century Fenland protest ballad, ‘The Powte’s [Eel-Pout Fish’s] Complaint’, preserved in Sir…",
           "summary": "Come Brethren of the water, and let us all assemble, / To treat upon this matter, which makes us quake and tremble; / For we shall rue, if it be true, that Fens be undertaken, / And where we feed in Fen and Reed, they’ll feed both Beef and Bacon. / Behold the…"
         },
         {
-          "letter": "D",
-          "title": "Source D: Claes Jansz Visscher’s Engraved Panorama of Thames Shipping (1616)",
+          "letter": "E",
+          "title": "Source E: Claes Jansz Visscher’s Engraved Panorama of Thames Shipping (1616)",
           "provenance": "Four-sheet copperplate etching of London published in Amsterdam by Claes Jansz Visscher in 1616.",
           "summary": "Claes Jansz Visscher’s 1616 panorama of London across the River Thames (‘Thamesis Fluvius’), swarming with Dutch, French, and English merchant vessels (Public Domain)."
-        },
-        {
-          "letter": "E",
-          "title": "Source E: Samuel Pepys Visits the Synagogue at Creechurch Lane (14 October 1663)",
-          "provenance": "Diary of naval administrator Samuel Pepys, entry for 14 October 1663, describing a peaceful public visit to Creechurch…",
-          "summary": "After dinner my wife and I, by Mr Rawlinson’s conduct, to the Jewish Synagogue: where the men and boys in their veils [prayer shawls], and the women behind a lattice out of sight; and some things stand up, which I believe is their Law, in a press to which all…"
         }
       ],
       "vocab": [
@@ -758,27 +767,27 @@
         },
         {
           "letter": "B",
-          "title": "Source B: Sixteenth-Century Flemish Brickwork Along King Street, Sandwich",
-          "provenance": "Surviving sixteenth-century Flemish-influenced brick town house on King Street, Sandwich, Kent.",
-          "summary": "The Old Dutch House on King Street in Sandwich, displaying Low Countries moulded brick strapwork and tall weaver-lit windows (CC BY-SA 2.0)."
-        },
-        {
-          "letter": "C",
-          "title": "Source C: Canterbury’s 1575 Articles Granting Privileges to Walloon Refugees",
-          "provenance": "Articles agreed between the Mayor and Commonalty of Canterbury and the Walloon Elders led by Hector Hamon (1575,…",
-          "summary": "First, the Mayor and Aldermen grant that the said strangers may freely dwell in empty houses within Canterbury at reasonable rents... Secondly, they shall have a place assigned for the exercise of their religion in the French tongue and a schoolmaster to…"
-        },
-        {
-          "letter": "D",
-          "title": "Source D: Letter from Flemish Refugee Jan Govertsen in Sandwich to Relatives in Ypres (1567)",
+          "title": "Source B: Letter from Flemish Refugee Jan Govertsen in Sandwich to Relatives in Ypres (1567)",
           "provenance": "Adapted from surviving ‘Stranger letters’ intercepted by Spanish officials in West Flanders (1567–68, published in…",
           "summary": "Here in Sandwich we sing the Psalms openly in our own church without fear of inquisitors or faggots... A good weaver of bays earns steady silver every week, and the English townsfolk deal civilly with us in the market so long as we meddle not in their petty…"
         },
         {
-          "letter": "E",
-          "title": "Source E: Historic Timber-Framed Weavers’ Houses Beside the River Stour, Canterbury",
+          "letter": "C",
+          "title": "Source C: Historic Timber-Framed Weavers’ Houses Beside the River Stour, Canterbury",
           "provenance": "Sixteenth-century riverside weavers’ tenements along St Peter’s Street / King’s Bridge on the River Great Stour,…",
           "summary": "Tall gabled sixteenth-century weavers’ houses directly flanking the River Stour in Canterbury, built with wide upper-floor casement windows to light silk and worsted looms (CC BY 2.0)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Canterbury’s 1575 Articles Granting Privileges to Walloon Refugees",
+          "provenance": "Articles agreed between the Mayor and Commonalty of Canterbury and the Walloon Elders led by Hector Hamon (1575,…",
+          "summary": "First, the Mayor and Aldermen grant that the said strangers may freely dwell in empty houses within Canterbury at reasonable rents... Secondly, they shall have a place assigned for the exercise of their religion in the French tongue and a schoolmaster to…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Sixteenth-Century Flemish Brickwork Along King Street, Sandwich",
+          "provenance": "Surviving sixteenth-century Flemish-influenced brick town house on King Street, Sandwich, Kent.",
+          "summary": "The Old Dutch House on King Street in Sandwich, displaying Low Countries moulded brick pilasters, oval medallions, and curved scroll ornaments behind multi-pane sash windows (CC BY-SA 2.0)."
         }
       ],
       "vocab": [
@@ -819,10 +828,19 @@
         {
           "id": "ep_2",
           "tariff": "16 marks + 4 SPaG",
-          "prompt": "5. ‘Shared Protestant religion was the main reason why Huguenot migrants were welcomed so positively in seventeenth-century England.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "prompt": "5. ‘Protestant sympathy was the main reason why Huguenot migrants were welcomed so positively in seventeenth-century England.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
           "stimulus": [
             "sympathy after the 1685 Revocation and the Royal Bounty",
             "silk weaving and luxury craft skills"
+          ]
+        },
+        {
+          "id": "ep_6",
+          "tariff": "12 marks",
+          "prompt": "Explain why Huguenot migrants made such a major impact on English industry, finance, and society in the late seventeenth century. [12 marks]",
+          "stimulus": [
+            "Spitalfields silk weaving and luxury crafts",
+            "Royal Briefs and Protestant sympathy"
           ]
         },
         {
@@ -982,9 +1000,9 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Reference Map: Industrial Britain, Imperial Shipping Lanes & Migrant Settlement Hubs (c1700–c1900)",
-          "provenance": "HistoryStep Cartographic Studio (WGS84 / Natural Earth vectors mapped to 1851–1901 Census & Port Records).",
-          "summary": "Reference Map: Major migrant entry ports, northern industrial mill cities, and maritime dockland settlements (c1700–c1900)."
+          "title": "Source A: Newspaper Report on Destitute Irish Famine Families Landing on the Mersey (1847)",
+          "provenance": "Report in The Liverpool Mercury describing steamer arrivals at Clarence Dock during Black ’47 (February 1847).",
+          "summary": "Every tide brings across from Dublin, Drogheda, and Cork steamers crowded to the rails with shivering men, women, and barefoot children fleeing the blighted potato fields. Many possess only the rags upon their backs, crowding straight into dark cellar rooms…"
         },
         {
           "letter": "B",
@@ -994,21 +1012,21 @@
         },
         {
           "letter": "C",
-          "title": "Source C: South Asian Nannies Photographed at the Hackney Ayahs’ Home (c1900–20)",
-          "provenance": "Group portrait published by the London City Mission showing resident South Asian ayahs outside the Ayahs’ Home in…",
-          "summary": "Resident South Asian ayahs photographed at the London City Mission’s Ayahs’ Home in Hackney, where nannies stayed while securing return passages as travelling companions (Public Domain)."
-        },
-        {
-          "letter": "D",
-          "title": "Source D: Lord Chief Justice Mansfield’s Ruling in Somerset v Stewart (22 June 1772)",
+          "title": "Source C: Lord Chief Justice Mansfield’s Ruling in Somerset v Stewart (22 June 1772)",
           "provenance": "Judgment of William Murray, 1st Earl of Mansfield, Court of King’s Bench, Westminster Hall, in Somerset v Stewart (22…",
           "summary": "The state of slavery is of such a nature that it is incapable of being introduced on any reasons, moral or political, but only by positive statute law. Whatever inconveniences, therefore, may follow from the decision, I cannot say this case is allowed or…"
         },
         {
+          "letter": "D",
+          "title": "Source D: South Asian Nannies Photographed at the Hackney Ayahs’ Home (c1900–20)",
+          "provenance": "Group portrait published by the London City Mission showing resident South Asian ayahs outside the Ayahs’ Home in…",
+          "summary": "Resident South Asian ayahs photographed at the London City Mission’s Ayahs’ Home in Hackney, where nannies stayed while securing return passages as travelling companions (Public Domain)."
+        },
+        {
           "letter": "E",
-          "title": "Source E: Newspaper Report on Destitute Irish Famine Families Landing on the Mersey (1847)",
-          "provenance": "Report in The Liverpool Mercury describing steamer arrivals at Clarence Dock during Black ’47 (February 1847).",
-          "summary": "Every tide brings across from Dublin, Drogheda, and Cork steamers crowded to the rails with shivering men, women, and barefoot children fleeing the blighted potato fields. Many possess only the rags upon their backs, crowding straight into dark cellar rooms…"
+          "title": "Reference Map: Industrial Britain, Imperial Shipping Lanes & Migrant Settlement Hubs (c1700–c1900)",
+          "provenance": "HistoryStep Cartographic Studio (WGS84 / Natural Earth vectors mapped to 1851–1901 Census & Port Records).",
+          "summary": "Reference Map: Global imperial shipping routes, Irish Sea crossings to Liverpool, and nineteenth-century settlement hubs including Glasgow, Cardiff (Tiger Bay), and East End London (c1700–c1900)."
         }
       ],
       "vocab": [
@@ -1067,7 +1085,7 @@
           "step": 1,
           "title": "Hostile Press, Anti-Irish Riots & Imperial Orientalism",
           "question": "How did print media and Orientalism shape Victorian views of migrants?",
-          "digest": "Across Victorian cities, the experience of migrants in Britain mixed open-border laws with sharp street and legal inequality. While relations with the authorities avoided border checks until 1905, the 1823 Merchant…"
+          "digest": "Across Victorian cities, the experience of migrants in Britain mixed open-border laws with sharp street and legal inequality. While relations with the authorities loosened after the wartime 1793 Aliens Act until 1905,…"
         },
         {
           "step": 2,
@@ -1097,9 +1115,9 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Mary Seacole Recalls War Office Rejection & Opening the ‘British Hotel’ (1857)",
-          "provenance": "Mary Seacole, Wonderful Adventures of Mrs. Seacole in Many Lands (London: James Blackwood, 1857).",
-          "summary": "Did these ladies shrink from accepting my aid because my blood flowed beneath a somewhat duskier skin than theirs? Tears streamed down my cheeks in the London street; yet the next morning I resolved to travel to the Crimea upon my own resources, where…"
+          "title": "Source A: William Cuffay’s Speech Before Sentencing at the Old Bailey (September 1848)",
+          "provenance": "Trial of William Cuffay at the Central Criminal Court (Old Bailey), London, 30 September 1848.",
+          "summary": "The press of this country has done everything to ridicule me as “the Black man and his party” so as to prejudice a middle-class jury against me. Yet as an Englishman and an honest working tailor, I ask no pity: you may transport me to the far side of the…"
         },
         {
           "letter": "B",
@@ -1109,15 +1127,15 @@
         },
         {
           "letter": "C",
-          "title": "Source C: William Cuffay’s Speech Before Sentencing at the Old Bailey (September 1848)",
-          "provenance": "Trial of William Cuffay at the Central Criminal Court (Old Bailey), London, 30 September 1848.",
-          "summary": "The press of this country has done everything to ridicule me as “the Black man and his party” so as to prejudice a middle-class jury against me. Yet as an Englishman and an honest working tailor, I ask no pity: you may transport me to the far side of the…"
+          "title": "Source C: Friedrich Engels Describes ‘Little Ireland’ in Industrial Manchester (1845)",
+          "provenance": "Friedrich Engels, The Condition of the Working Class in England (1845, based on 1842–44 Manchester fieldwork).",
+          "summary": "In a deep hollow along the foul River Medlock lies “Little Ireland”, where four thousand mostly Irish cotton and building workers crowd into damp, unpaved courts and flooded cellars without drains. Employers gladly hire these newcomers for the roughest,…"
         },
         {
           "letter": "D",
-          "title": "Source D: Friedrich Engels Describes ‘Little Ireland’ in Industrial Manchester (1845)",
-          "provenance": "Friedrich Engels, The Condition of the Working Class in England (1845, based on 1842–44 Manchester fieldwork).",
-          "summary": "In a deep hollow along the foul River Medlock lies “Little Ireland”, where four thousand mostly Irish cotton and building workers crowd into damp, unpaved courts and flooded cellars without drains. Employers gladly hire these newcomers for the roughest,…"
+          "title": "Source D: Mary Seacole Recalls War Office Rejection & Opening the ‘British Hotel’ (1857)",
+          "provenance": "Mary Seacole, Wonderful Adventures of Mrs. Seacole in Many Lands (London: James Blackwood, 1857).",
+          "summary": "Did these ladies shrink from accepting my aid because my blood flowed beneath a somewhat duskier skin than theirs? Tears streamed down my cheeks in the London street; yet the next morning I resolved to travel to the Crimea upon my own resources, where…"
         },
         {
           "letter": "E",
@@ -1173,7 +1191,7 @@
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "3. Explain one way in which the experience of migrants in nineteenth-century Liverpool was different from the experience of Viking migrants in medieval York (Jorvik). [4 marks]",
+          "prompt": "3. Explain one way in which the experience of migrants in nineteenth-century Liverpool was different from the experience of Viking migrants in the city of York (c866–c1066). [4 marks]",
           "stimulus": []
         }
       ],
@@ -1218,9 +1236,9 @@
         },
         {
           "letter": "B",
-          "title": "Source B: Dr William Henry Duncan Reports on Vauxhall Cellar Dwellings (1847)",
-          "provenance": "Report of Dr William Henry Duncan, Medical Officer of Health for the Borough of Liverpool, to the Health Committee…",
-          "summary": "In the cellar courts off Vauxhall Road and Lace Street, thirty or more recently landed Irish men, women, and children lie packed together upon damp straw on earthen floors ten feet below street level, without window, privy, or clean water. Under such…"
+          "title": "Reference Map: Liverpool’s Irish Sea, Atlantic & Imperial Maritime Network (c1700–c1900)",
+          "provenance": "HistoryStep Cartographic Studio (WGS84 / Natural Earth vectors).",
+          "summary": "Reference Map: Liverpool’s maritime position facing Dublin and Cork across the Irish Sea with access to the Atlantic Ocean and Lancashire’s industrial hinterland."
         },
         {
           "letter": "C",
@@ -1230,9 +1248,9 @@
         },
         {
           "letter": "D",
-          "title": "Reference Map: Liverpool’s Irish Sea, Atlantic & Imperial Maritime Network (c1700–c1900)",
-          "provenance": "HistoryStep Cartographic Studio (WGS84 / Natural Earth vectors).",
-          "summary": "Reference Map: Liverpool’s geographical position facing Dublin and the Atlantic Ocean while linked inland by canal and rail to Manchester and Yorkshire."
+          "title": "Source D: Dr William Henry Duncan Reports on Vauxhall Cellar Dwellings (1847)",
+          "provenance": "Report of Dr William Henry Duncan, Medical Officer of Health for the Borough of Liverpool, to the Health Committee…",
+          "summary": "In the cellar courts off Vauxhall Road and Lace Street, thirty or more recently landed Irish men, women, and children lie packed together upon damp straw on earthen floors ten feet below street level, without window, privy, or clean water. Under such…"
         },
         {
           "letter": "E",
@@ -1286,6 +1304,15 @@
           ]
         },
         {
+          "id": "ep_6",
+          "tariff": "12 marks",
+          "prompt": "Explain why Liverpool grew into such a major and diverse centre of migration during the nineteenth century. [12 marks]",
+          "stimulus": [
+            "the Great Famine in Ireland (1845–52)",
+            "transatlantic and imperial steamship trade"
+          ]
+        },
+        {
           "id": "ep_1",
           "tariff": "4 marks",
           "prompt": "3. Explain one way in which the experience of Jewish migrants in late-nineteenth-century East London was different from the experience of Jewish communities in thirteenth-century medieval England. [4 marks]",
@@ -1327,21 +1354,21 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Social Investigator Beatrice Potter Works Undercover in an East End Coat Workshop (1888)",
+          "title": "Source A: Inspectors’ Report on the Jews’ Free School (JFS), Bell Lane, Spitalfields (1895)",
+          "provenance": "Annual Report of the Jews’ Free School, Bell Lane, Spitalfields, London (1895).",
+          "summary": "Over one-third of the four thousand boys and girls upon our rolls arrived direct from Russia or Poland knowing not a word of the English tongue. Within twelve months of entering our preparatory classes they read, write, and recite English with clear…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Social Investigator Beatrice Potter Works Undercover in an East End Coat Workshop (1888)",
           "provenance": "Beatrice Potter (later Beatrice Webb), ‘East London Labour: The Jewish Community’, The Nineteenth Century (August…",
           "summary": "In a top-floor room twelve feet by ten off Commercial Street, the master coat-maker works side by side with two machinists, a presser at his glowing stove, and two young basting girls. During Thursday night before the Friday Sabbath rush, needles fly for…"
         },
         {
-          "letter": "B",
-          "title": "Source B: Interior Wash Drawing of the Pavilion Theatre, 85 Whitechapel Road",
+          "letter": "C",
+          "title": "Source C: Interior Wash Drawing of the Pavilion Theatre, 85 Whitechapel Road",
           "provenance": "Nineteenth-century architectural interior wash drawing of the auditorium of the Pavilion Theatre on Whitechapel Road,…",
           "summary": "Interior of the Pavilion Theatre at 85 Whitechapel Road—celebrated home of London Yiddish drama where garment workers filled the galleries on Saturday nights after Shabbat ended (Public Domain)."
-        },
-        {
-          "letter": "C",
-          "title": "Source C: Inspectors’ Report on the Jews’ Free School (JFS), Bell Lane, Spitalfields (1895)",
-          "provenance": "Annual Report of the Jews’ Free School, Bell Lane, Spitalfields, London (1895).",
-          "summary": "Over one-third of the four thousand boys and girls upon our rolls arrived direct from Russia or Poland knowing not a word of the English tongue. Within twelve months of entering our preparatory classes they read, write, and recite English with clear…"
         },
         {
           "letter": "D",
@@ -1441,27 +1468,27 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Jewish Refugee Children Disembarking at Harwich on the Kindertransport (December 1938)",
-          "provenance": "Press photograph showing first Kindertransport refugee children from Berlin and Vienna arriving by steamer at Parkeston…",
-          "summary": "Jewish children carrying numbered labels and small suitcases down the gangplank at Harwich on 2 December 1938—the first of nearly 10,000 children rescued before war broke out in September 1939 (Public Domain)."
-        },
-        {
-          "letter": "B",
-          "title": "Source B: Definition of an ‘Undesirable Immigrant’ in the Aliens Act (11 August 1905)",
+          "title": "Source A: Definition of an ‘Undesirable Immigrant’ in the Aliens Act (11 August 1905)",
           "provenance": "Aliens Act 1905 (5 Edw. 7, c. 13), Section 1(3), Statute Law of the United Kingdom (Open Government Licence / Public…",
           "summary": "An immigrant shall be considered an undesirable immigrant if he cannot show that he has in his possession the means of decently supporting himself and his dependants; yet leave to land shall NOT be withheld in the case of an immigrant who proves that he is…"
         },
         {
+          "letter": "B",
+          "title": "Source B: Jewish Refugee Children Disembarking at Harwich on the Kindertransport (December 1938)",
+          "provenance": "Press photograph showing first Kindertransport refugee children from Berlin and Vienna arriving by steamer at Parkeston…",
+          "summary": "Jewish children walking down the ship’s gangplank in winter coats and hats carrying small suitcases and bags at Harwich on 2 December 1938—the first of nearly 10,000 children rescued before war broke out in September 1939 (Public Domain)."
+        },
+        {
           "letter": "C",
-          "title": "Source C: Official Board of Trade Passenger List for M.V. Empire Windrush at Tilbury (22 June 1948)",
-          "provenance": "Board of Trade Inwards Passenger List, M.V. Empire Windrush from Kingston, Jamaica to London (Tilbury), June 1948, The…",
-          "summary": "Board of Trade passenger manifest for M.V. Empire Windrush (June 1948, TNA BT 26/1237), recording passengers’ British nationality alongside skilled trades such as mechanic, carpenter, tailor, nurse, and musician (OGL v3.0)."
+          "title": "Source C: Polish RAF Veteran Recalls Settling Under the Polish Resettlement Act (1947)",
+          "provenance": "Recorded recollection of a Polish Air Force ground-crew corporal demobilised into the Polish Resettlement Corps in…",
+          "summary": "Having flown beside the RAF since 1940, returning to a Soviet-controlled Poland meant arrest. Under the 1947 Resettlement Act we lived at first in chilly former RAF Nissen huts while learning English and taking coal-mining and Bradford wool-mill shifts;…"
         },
         {
           "letter": "D",
-          "title": "Source D: Polish RAF Veteran Recalls Settling Under the Polish Resettlement Act (1947)",
-          "provenance": "Recorded recollection of a Polish Air Force ground-crew corporal demobilised into the Polish Resettlement Corps in…",
-          "summary": "Having flown beside the RAF since 1940, returning to a Soviet-controlled Poland meant arrest. Under the 1947 Resettlement Act we lived at first in chilly former RAF Nissen huts while learning English and taking coal-mining and Bradford wool-mill shifts;…"
+          "title": "Source D: Official Board of Trade Passenger List for M.V. Empire Windrush at Tilbury (22 June 1948)",
+          "provenance": "Board of Trade Inwards Passenger List, M.V. Empire Windrush from Kingston, Jamaica to London (Tilbury), June 1948, The…",
+          "summary": "Board of Trade passenger manifest for M.V. Empire Windrush (June 1948, TNA BT 26/1237), recording passengers’ British nationality alongside skilled trades such as mechanic, carpenter, tailor, nurse, and musician (OGL v3.0)."
         },
         {
           "letter": "E",
@@ -1508,7 +1535,7 @@
         {
           "id": "ep_2",
           "tariff": "16 marks + 4 SPaG",
-          "prompt": "5. ‘The passing of the Race Relations Acts (1965, 1968 and 1976) solved the problem of racism for migrants in modern Britain.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "prompt": "5. ‘The passing of the Race Relations Acts of 1965, 1968 and 1976 solved the problem of racism for migrants in modern Britain.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
           "stimulus": [
             "ending the legal colour bar in public places, housing and employment",
             "policing, institutional racism and the Windrush Scandal"
@@ -1517,7 +1544,7 @@
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "3. Explain one way in which migrant campaigns for equal rights in modern Britain (c1945–present) were similar to migrant political campaigns in eighteenth- and nineteenth-century Britain (c1700–c1900). [4 marks]",
+          "prompt": "3. Explain one way in which migrant campaigns for equal rights in modern Britain in the period c1945–present were similar to migrant political campaigns in eighteenth- and nineteenth-century Britain (c1700–c1900). [4 marks]",
           "stimulus": []
         }
       ],
@@ -1556,27 +1583,27 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Convalescent Indian Soldiers in Wheelchairs at Brighton Royal Pavilion (1915)",
-          "provenance": "Official 1915 press photograph showing wounded Indian Army sepoys attended by orderlies in the grounds of the Royal…",
-          "summary": "Wounded Indian soldiers recovering at Brighton Pavilion Hospital in 1915: over 12,000 wounded Indian troops were treated in Brighton, with separate Hindu, Muslim, and Sikh kitchens—though strict curfews limited mixing with local women (Public Domain)."
-        },
-        {
-          "letter": "B",
-          "title": "Source B: Barbadian Nurse Recalls Arriving to Train in an NHS Hospital (Late 1950s)",
+          "title": "Source A: Barbadian Nurse Recalls Arriving to Train in an NHS Hospital (Late 1950s)",
           "provenance": "Recorded oral history recollection of a Barbadian trainee nurse recruited to a northern English NHS hospital in 1958.",
           "summary": "Matron met us at the station in the November fog, proud that we spoke the Queen’s English. Yet some white patients pulled their arms back at first when we came to change dressings, and administrators steered Caribbean girls onto the two-year State Enrolled…"
         },
         {
+          "letter": "B",
+          "title": "Source B: Convalescent Indian Soldiers in Wheelchairs at Brighton Royal Pavilion (1915)",
+          "provenance": "Official 1915 press photograph showing wounded Indian Army sepoys attended by orderlies in the grounds of the Royal…",
+          "summary": "Wounded Indian soldiers recovering at Brighton Pavilion Hospital in 1915: over 12,000 wounded Indian troops were treated in Brighton, with separate Hindu, Muslim, and Sikh kitchens—though strict curfews limited mixing with local women (Public Domain)."
+        },
+        {
           "letter": "C",
-          "title": "Source C: Scope & Exemptions of the First Race Relations Act (8 November 1965)",
-          "provenance": "Race Relations Act 1965 (c. 73), Section 1(1)–(2), Statute Law of the United Kingdom (OGL v3.0).",
-          "summary": "It shall be unlawful for any proprietor or manager of any hotel, restaurant, café, public house, theatre, cinema, or public transport vehicle to practise discrimination on the ground of colour, race, or ethnic or national origins... Conciliation committees of…"
+          "title": "Source C: European Union & Union Flags Outside Westminster During Post-2016 Brexit Debates",
+          "provenance": "Photograph of European Union and Union flags held outside the Palace of Westminster during parliamentary debates over…",
+          "summary": "EU and Union flags outside Westminster: debates over EU free movement, public-service pressures, and national sovereignty stood at the centre of the June 2016 referendum (CC BY 2.0)."
         },
         {
           "letter": "D",
-          "title": "Source D: European Union & Union Flags Outside Westminster During Post-2016 Brexit Debates",
-          "provenance": "Photograph of European Union and Union flags held outside the Palace of Westminster during parliamentary debates over…",
-          "summary": "EU and Union flags outside Westminster: debates over EU free movement, public-service pressures, and national sovereignty stood at the centre of the June 2016 referendum (CC BY 2.0)."
+          "title": "Source D: Scope & Exemptions of the First Race Relations Act (8 November 1965)",
+          "provenance": "Race Relations Act 1965 (c. 73), Section 1(1)–(2), Statute Law of the United Kingdom (OGL v3.0).",
+          "summary": "It shall be unlawful for any proprietor or manager of any hotel, restaurant, café, public house, theatre, cinema, or public transport vehicle to practise discrimination on the ground of colour, race, or ethnic or national origins... Conciliation committees of…"
         },
         {
           "letter": "E",
@@ -1623,7 +1650,7 @@
         {
           "id": "ep_2",
           "tariff": "12 marks",
-          "prompt": "4. Explain why the Bristol Bus Boycott of 1963 succeeded in ending the colour bar. [12 marks]",
+          "prompt": "4. Explain why the equal rights campaign in Bristol in the mid-twentieth century (1963) succeeded in ending the colour bar. [12 marks]",
           "stimulus": [
             "Paul Stephenson, Guy Bailey and the West Indian Development Council",
             "support from students, politicians and the media"
@@ -1677,27 +1704,27 @@
         },
         {
           "letter": "B",
-          "title": "Source B: 50th-Anniversary Historical Inscription Plaque at Bristol Bus & Coach Station",
-          "provenance": "Inscribed commemorative plaque unveiled at Marlborough Street Bus Station, Bristol marking the 1963 Bristol Bus Boycott…",
-          "summary": "Historical inscription panel at Bristol Bus Station recording the four-month boycott led by WIDC and its role in inspiring the Race Relations Acts of 1965 and 1968 (CC BY-SA 4.0)."
-        },
-        {
-          "letter": "C",
-          "title": "Source C: Bristol South East MP Tony Benn Pledges Solidarity With the Boycott (May 1963)",
+          "title": "Source B: Bristol South East MP Tony Benn Pledges Solidarity With the Boycott (May 1963)",
           "provenance": "Statement by Anthony Wedgwood Benn (Tony Benn), Labour Campaign for Bristol South East, May 1963 (short critiqued…",
           "summary": "I shall stay off the buses, even if I have to find a bike! There can be no compromise whatever with a colour bar inside a public service in our city."
         },
         {
+          "letter": "C",
+          "title": "Source C: Guy Bailey Recalls the Moment His April 1963 Interview Was Cancelled",
+          "provenance": "Guy Bailey OBE recalling his April 1963 appointment at Bristol Omnibus headquarters, Lawrence Hill (short critiqued…",
+          "summary": "When I gave my name at the desk, the receptionist called through the hatch to her manager: “Your two o’clock appointment is here—and he’s Black.” Within two minutes they told me there were no vacancies left, even though the Evening Post that very afternoon…"
+        },
+        {
           "letter": "D",
-          "title": "Source D: Masquerade Float & Crowds at St Paul’s African-Caribbean Carnival, Bristol",
-          "provenance": "Street photograph of costumed performers and crowds celebrating along St Paul’s streets during St Paul’s Carnival,…",
-          "summary": "Performers and spectators at St Paul’s Carnival in Bristol—launched in 1968 as the St Paul’s Festival by Carmen Beckford, Roy Hackett, Owen Henry, and local community groups to foster neighbourhood unity (CC BY 2.0)."
+          "title": "Source D: 50th-Anniversary Historical Inscription Plaque at Bristol Bus & Coach Station",
+          "provenance": "Inscribed commemorative plaque unveiled at Marlborough Street Bus Station, Bristol marking the 1963 Bristol Bus Boycott…",
+          "summary": "Historical inscription panel at Bristol Bus Station recording how Paul Stephenson, Owen Henry, Roy Hackett, Guy Bailey, and Prince Brown led the campaign to overturn the colour bar in August 1963 and helped inspire the first Race Relations Act in 1965 (CC…"
         },
         {
           "letter": "E",
-          "title": "Source E: Guy Bailey Recalls the Moment His April 1963 Interview Was Cancelled",
-          "provenance": "Guy Bailey OBE recalling his April 1963 appointment at Bristol Omnibus headquarters, Lawrence Hill (short critiqued…",
-          "summary": "When I gave my name at the desk, the receptionist called through the hatch to her manager: “Your two o’clock appointment is here—and he’s Black.” Within two minutes they told me there were no vacancies left, even though the Evening Post that very afternoon…"
+          "title": "Source E: Masquerade Float & Crowds at St Paul’s African-Caribbean Carnival, Bristol",
+          "provenance": "Street photograph of costumed performers and crowds celebrating along St Paul’s streets during St Paul’s Carnival,…",
+          "summary": "Performers and spectators at St Paul’s Carnival in Bristol—launched in 1968 as the St Paul’s Festival by Carmen Beckford, Roy Hackett, Owen Henry, and local community groups to foster neighbourhood unity (CC BY 2.0)."
         }
       ],
       "vocab": [
@@ -1745,9 +1772,18 @@
           ]
         },
         {
+          "id": "ep_6",
+          "tariff": "12 marks",
+          "prompt": "Explain why Asian migrants were able to establish a thriving, influential community in Leicester from 1945 onward. [12 marks]",
+          "stimulus": [
+            "arrival of Ugandan Asians in 1972",
+            "hosiery factories and Belgrave Road businesses"
+          ]
+        },
+        {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "3. Explain one way in which the experience of Ugandan Asian migrants in 1970s Leicester was similar to the experience of Huguenot migrants in late-seventeenth-century Spitalfields. [4 marks]",
+          "prompt": "3. Explain one way in which the experience of Asian migrants in Leicester from 1945 was similar to the experience of Huguenot migrants in seventeenth-century England. [4 marks]",
           "stimulus": []
         }
       ],
@@ -1792,9 +1828,9 @@
         },
         {
           "letter": "B",
-          "title": "Source B: Belgrave Neighbourhood Centre Illuminated for Diwali With Hindu Om & Sikh Khanda Symbols",
-          "provenance": "Evening photograph of Belgrave Neighbourhood Centre on Belgrave Road, Leicester illuminated with Hindu Om, Sikh Khanda,…",
-          "summary": "Belgrave Neighbourhood Centre glowing with Hindu and Sikh symbols during Leicester’s official Diwali illuminations—co-funded by the same council that had placed the 1972 Uganda Argus notice (CC BY 2.0)."
+          "title": "Source B: Street Mural Celebrating East African Asian Trade-Union Leader Jayaben Desai",
+          "provenance": "Outdoor painted brick mural honouring East African Asian women’s labour leadership, inscribed ‘ONE STRUGGLE / STAND…",
+          "summary": "Commemorative mural celebrating East African Asian women’s workplace leadership: women forced out of Kenya, Tanzania, and Uganda spearheaded 1970s factory struggles from Leicester’s Imperial Typewriters (1974) to Willesden’s Grunwick (1976–78) (CC BY-SA 4.0)."
         },
         {
           "letter": "C",
@@ -1804,15 +1840,15 @@
         },
         {
           "letter": "D",
-          "title": "Source D: Street Mural Celebrating East African Asian Trade-Union Leader Jayaben Desai",
-          "provenance": "Outdoor painted brick mural honouring East African Asian women’s labour leadership, inscribed ‘ONE STRUGGLE / STAND…",
-          "summary": "Commemorative mural celebrating East African Asian women’s workplace leadership: women forced out of Kenya, Tanzania, and Uganda spearheaded 1970s factory struggles from Leicester’s Imperial Typewriters (1974) to Willesden’s Grunwick (1976–78) (CC BY-SA 4.0)."
+          "title": "Source D: Ugandan Asian Entrepreneur Recalls Buying a Boarded-Up Shop on Belgrave Road (c1974)",
+          "provenance": "Recorded oral history of a Kampala-born Gujarati retailer who settled in Belgrave, Leicester in late 1972.",
+          "summary": "We landed at Stansted in thin tropical coats with fifty pounds between six of us. Within two years three brothers worked factory night shifts, lived under one roof to save rent, and pooled deposits on a boarded-up butcher’s shop on Belgrave Road that the…"
         },
         {
           "letter": "E",
-          "title": "Source E: Ugandan Asian Entrepreneur Recalls Buying a Boarded-Up Shop on Belgrave Road (c1974)",
-          "provenance": "Recorded oral history of a Kampala-born Gujarati retailer who settled in Belgrave, Leicester in late 1972.",
-          "summary": "We landed at Stansted in thin tropical coats with fifty pounds between six of us. Within two years three brothers worked factory night shifts, lived under one roof to save rent, and pooled deposits on a boarded-up butcher’s shop on Belgrave Road that the…"
+          "title": "Source E: Belgrave Neighbourhood Centre Illuminated for Diwali With Hindu Om & Sikh Khanda Symbols",
+          "provenance": "Evening photograph of Belgrave Neighbourhood Centre on Belgrave Road, Leicester illuminated with Hindu Om, Sikh Khanda,…",
+          "summary": "Belgrave Neighbourhood Centre glowing with Hindu and Sikh symbols during Leicester’s official Diwali illuminations—co-funded by the same council that had placed the 1972 Uganda Argus notice (CC BY 2.0)."
         }
       ],
       "vocab": [
@@ -1851,21 +1887,21 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "ep_2",
+          "id": "ep_3",
           "tariff": "8 marks",
           "prompt": "2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into the housing problems faced by Caribbean migrants in Notting Hill in the 1950s and early 1960s? Explain your answer, using Sources A and B and your knowledge of the historical…",
           "stimulus": []
         },
         {
-          "id": "ep_1",
-          "tariff": "4 marks",
-          "prompt": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of Houses in Multiple Occupation (HMOs) in Notting Hill. [2 marks] (b) Describe one feature of the Notting Hill Housing Trust (NHHT). [2 marks]",
+          "id": "ep_2",
+          "tariff": "2 Marks (3 Mins)",
+          "prompt": "1(a) Describe one feature of Portobello Road market in Notting Hill during the 1950s and 1960s. [2 marks]",
           "stimulus": []
         },
         {
-          "id": "ep_3",
-          "tariff": "4 marks",
-          "prompt": "2(b). Study Source B. How could you follow up Source B to find out more about housing problems faced by Caribbean migrants in Notting Hill in the 1950s and early 1960s? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I…",
+          "id": "ep_1",
+          "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+          "prompt": "1(a) Describe one feature of Houses in Multiple Occupation (HMOs) in Notting Hill. [2 marks] 1(b) Describe one feature of the Notting Hill Housing Trust. [2 marks]",
           "stimulus": []
         }
       ],
@@ -1905,7 +1941,7 @@
         {
           "letter": "A",
           "title": "Source A: Brick Entrance of Ladbroke Grove Underground Station at the Heart of Notting Hill (W11)",
-          "provenance": "Tiled brick facade of Ladbroke Grove Underground Station (Hammersmith & City Line, formerly Notting Hill & Ladbroke…",
+          "provenance": "Modernised red-brown brick entrance facade of Ladbroke Grove Underground Station (Hammersmith & City Line, formerly…",
           "summary": "Ladbroke Grove Underground Station on Ladbroke Grove, W11: two stops west of Paddington Station and minutes from Westbourne Park bus garage, making Notting Hill a prime base for Caribbean rail and transport recruits (CC BY-SA 2.0)."
         },
         {
@@ -1916,21 +1952,21 @@
         },
         {
           "letter": "C",
-          "title": "Source C: Multi-Storey Victorian Terraces & Street Market Along Portobello Road, Notting Hill (W11)",
-          "provenance": "Street view of pastel-stuccoed four-storey Victorian shop-and-tenement terraces along Portobello Road Market, Notting…",
-          "summary": "Victorian shopfronts and upper storeys along Portobello Road, W11: ground-floor barrows and grocers sold yams, saltfish, and antiques while upper rooms housed working families (CC BY-SA 2.0)."
-        },
-        {
-          "letter": "D",
-          "title": "Source D: Trinidadian Tenant Recalls Renting a Room From Peter Rachman in St Stephen’s Gardens (c1958)",
+          "title": "Source C: Trinidadian Tenant Recalls Renting a Room From Peter Rachman in St Stephen’s Gardens (c1958)",
           "provenance": "Oral history recollection of a Trinidadian railway worker living in St Stephen’s Gardens, W2/W11 in the late 1950s…",
           "summary": "Every window in Bayswater and Hammersmith had a card saying “No Coloureds”. When you knocked at Rachman’s office on Westbourne Grove, he never cared what colour you were so long as Friday’s five pounds was in his hand; yet the ceiling leaked onto our baby’s…"
         },
         {
-          "letter": "E",
-          "title": "Source E: Reverend Bruce Kenrick’s Founding Appeal for the Notting Hill Housing Trust (December 1963)",
+          "letter": "D",
+          "title": "Source D: Reverend Bruce Kenrick’s Founding Appeal for the Notting Hill Housing Trust (December 1963)",
           "provenance": "Fundraising leaflet issued by Revd Bruce Kenrick for the newly established Notting Hill Housing Trust, Kensington,…",
           "summary": "Within sight of Kensington’s richest squares, mothers nurse children in damp basements where rats gnaw through floorboards and a third of a bus conductor’s weekly wage vanishes on a single room. For five hundred pounds in gifts, boosted by council mortgage…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Multi-Storey Victorian Stucco Terraces in Notting Hill (W11)",
+          "provenance": "Street view of pastel-stuccoed four-storey Victorian townhouse terraces in Notting Hill, W11 (CC BY-SA 2.0).",
+          "summary": "Pastel-painted four-storey Victorian stucco terraces in Notting Hill, W11: grand nineteenth-century townhouses subdivided into crowded multi-occupied bedsits in the 1950s before later gentrification (CC BY-SA 2.0)."
         }
       ],
       "vocab": [
@@ -1969,21 +2005,21 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "ep_2",
+          "id": "ep_3",
           "tariff": "8 marks",
           "prompt": "2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into the influence of Caribbean culture and self-help on life in Notting Hill, c1948–c1970? Explain your answer, using Sources A and B and your knowledge of the historical context. [8…",
           "stimulus": []
         },
         {
-          "id": "ep_1",
-          "tariff": "4 marks",
-          "prompt": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of All Saints Road in Notting Hill during the 1960s. [2 marks] (b) Describe one feature of ‘pardner’ schemes in the Caribbean community. [2 marks]",
+          "id": "ep_2",
+          "tariff": "2 Marks (3 Mins)",
+          "prompt": "1(a) Describe one feature of Caribbean cafes, social clubs, or barbershops in Notting Hill during the 1960s. [2 marks]",
           "stimulus": []
         },
         {
-          "id": "ep_3",
-          "tariff": "4 marks",
-          "prompt": "2(b). Study Source B. How could you follow up Source B to find out more about the policing of Caribbean cafes, shebeens, and clubs in Notting Hill in the 1960s? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask;…",
+          "id": "ep_1",
+          "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+          "prompt": "1(a) Describe one feature of All Saints Road in Notting Hill during the 1960s. [2 marks] 1(b) Describe one feature of ‘pardner’ schemes in the Caribbean community. [2 marks]",
           "stimulus": []
         }
       ],
@@ -2028,9 +2064,9 @@
         },
         {
           "letter": "B",
-          "title": "Source B: All Saints Church Viewed From Portobello Road & All Saints Road Junction, W11",
-          "provenance": "Gothic Revival tower of All Saints Notting Hill viewed across the Portobello Road / Talbot Road / All Saints Road…",
-          "summary": "All Saints Church in Notting Hill, standing beside Clydesdale Road, Powis Square, and All Saints Road—where Black-led Pentecostal congregations and community halls flourished alongside established churches (CC BY-SA 2.0)."
+          "title": "Source B: Platforms of Westbourne Park Underground Station Serving All Saints Road & Bus Garage",
+          "provenance": "Open-air platforms and modern station building of Westbourne Park Station (opened 1866/71) at the northern head of…",
+          "summary": "Westbourne Park Station, situated at the top of All Saints Road beside Westbourne Park Bus Garage—explaining why late-shift bus and Tube crews gathered at El Rio and the Mangrove after midnight (CC BY-SA 2.0)."
         },
         {
           "letter": "C",
@@ -2040,15 +2076,15 @@
         },
         {
           "letter": "D",
-          "title": "Source D: Platforms of Westbourne Park Underground Station Serving All Saints Road & Bus Garage",
-          "provenance": "Platforms and canopy of Westbourne Park Station (opened 1866/71) at the northern head of Great Western Road / All…",
-          "summary": "Westbourne Park Station, situated at the top of All Saints Road beside Westbourne Park Bus Garage—explaining why late-shift bus and Tube crews gathered at El Rio and the Mangrove after midnight (CC BY-SA 2.0)."
+          "title": "Source D: Musician Russ Henderson Recalls Leading the Spontaneous 1966 Portobello Street Parade",
+          "provenance": "Trinidadian jazz pianist and steelband pioneer Russ Henderson MBE recalling Rhaune Laslett’s Notting Hill Fayre,…",
+          "summary": "Sterling Betancourt, Ralph Cherrie, and I hung our steel pans round our necks outside Tavistock Square and struck up a Trinidad road-march rhythm down Portobello Road. Windows flew open on every tenement floor—West Indians, Irish mothers, English kids all…"
         },
         {
           "letter": "E",
-          "title": "Source E: Musician Russ Henderson Recalls Leading the Spontaneous 1966 Portobello Street Parade",
-          "provenance": "Trinidadian jazz pianist and steelband pioneer Russ Henderson MBE recalling Rhaune Laslett’s Notting Hill Fayre,…",
-          "summary": "Sterling Betancourt, Ralph Cherrie, and I hung our steel pans round our necks outside Tavistock Square and struck up a Trinidad road-march rhythm down Portobello Road. Windows flew open on every tenement floor—West Indians, Irish mothers, English kids all…"
+          "title": "Source E: All Saints Church Viewed From Portobello Road & All Saints Road Junction, W11",
+          "provenance": "Gothic Revival tower of All Saints Notting Hill viewed across the Portobello Road / Talbot Road / All Saints Road…",
+          "summary": "All Saints Church in Notting Hill, standing beside Clydesdale Road, Powis Square, and All Saints Road—where Black-led Pentecostal congregations and community halls flourished alongside established churches (CC BY-SA 2.0)."
         }
       ],
       "vocab": [
@@ -2087,21 +2123,21 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "ep_2",
+          "id": "ep_3",
           "tariff": "8 marks",
           "prompt": "2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into racism, policing, and community responses in Notting Hill in 1958–59? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
           "stimulus": []
         },
         {
-          "id": "ep_1",
-          "tariff": "4 marks",
-          "prompt": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of the Notting Hill Riots (August–September 1958). [2 marks] (b) Describe one feature of the community reaction to the murder of Kelso Cochrane (May–June 1959). [2 marks]",
+          "id": "ep_2",
+          "tariff": "2 Marks (3 Mins)",
+          "prompt": "1(a) Describe one feature of Oswald Mosley’s 1959 election campaign in Notting Hill. [2 marks]",
           "stimulus": []
         },
         {
-          "id": "ep_3",
-          "tariff": "4 marks",
-          "prompt": "2(b). Study Source B. How could you follow up Source B to find out more about how police investigated racial violence and the murder of Kelso Cochrane in Notting Hill in 1958–59? Complete all four parts: (i) Detail in Source B that I would follow up; (ii)…",
+          "id": "ep_1",
+          "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+          "prompt": "1(a) Describe one feature of the Notting Hill Riots (1958). [2 marks] 1(b) Describe one feature of the murder of Kelso Cochrane and the reaction of the local community (1959). [2 marks]",
           "stimulus": []
         }
       ],
@@ -2140,21 +2176,21 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Mr Justice Cyril Salmon’s Sentencing Remarks at the Old Bailey (15 September 1958)",
-          "provenance": "Sentencing address of Mr Justice Cyril Salmon at the Central Criminal Court (Old Bailey), London, R versus Nine Youths,…",
-          "summary": "You are a minute and insignificant section of the population who have brought shame upon the district in which you live and have filled the whole nation with horror, indignation, and disgust. Everyone, irrespective of the colour of their skin, is entitled to…"
+          "title": "Source A: Internal Police Report vs West Indian Gazette on Kelso Cochrane’s Murder (May–June 1959)",
+          "provenance": "Detective Superintendent’s press briefing (18 May 1959, MEPO 2/9854, OGL v3.0) contrasted with Claudia Jones’s…",
+          "summary": "Police Statement (18 May 1959): “We are satisfied this was an attempt at robbery by a group of youths and had nothing whatever to do with racial animosity.” | West Indian Gazette (June 1959): “Kelso Cochrane had empty pockets, his wallet and clothes were…"
         },
         {
           "letter": "B",
-          "title": "Source B: Post-War Council Redevelopment at Trellick Tower & Kensal Town Replacing Southam Street Slums",
-          "provenance": "Entrance of the post-war Kensal Town / Golborne Road council estate (Trellick Tower, designed 1966–72 by Ernő…",
-          "summary": "Golborne Road redevelopment at Trellick Tower (commissioned 1966): built directly beside Southam Street, whose overcrowded slums had been photographed by Roger Mayne and witnessed Kelso Cochrane’s murder on 17 May 1959 (CC BY-SA 4.0)."
+          "title": "Reference Map: Street-Level Historic Environment Plan of Notting Hill (W11 / W10, c1948–c1970)",
+          "provenance": "HistoryStep Cartographic Studio (WGS84 street plan plotting key 1948–70 Notting Hill sites).",
+          "summary": "Reference Map: Street-level plan of Notting Hill (c1948–c1970) showing how housing slums, vibrant Caribbean hubs, fascist offices, and 1958–59 flashpoints sat within one square mile."
         },
         {
           "letter": "C",
-          "title": "Source C: Internal Police Report vs West Indian Gazette on Kelso Cochrane’s Murder (May–June 1959)",
-          "provenance": "Detective Superintendent’s press briefing (18 May 1959, MEPO 2/9854, OGL v3.0) contrasted with Claudia Jones’s…",
-          "summary": "Police Statement (18 May 1959): “We are satisfied this was an attempt at robbery by a group of youths and had nothing whatever to do with racial animosity.” | West Indian Gazette (June 1959): “Kelso Cochrane had empty pockets, his wallet and clothes were…"
+          "title": "Source C: Mr Justice Cyril Salmon’s Sentencing Remarks at the Old Bailey (15 September 1958)",
+          "provenance": "Sentencing address of Mr Justice Cyril Salmon at the Central Criminal Court (Old Bailey), London, R versus Nine Youths,…",
+          "summary": "You are a minute and insignificant section of the population who have brought shame upon the district in which you live and have filled the whole nation with horror, indignation, and disgust. Everyone, irrespective of the colour of their skin, is entitled to…"
         },
         {
           "letter": "D",
@@ -2164,9 +2200,9 @@
         },
         {
           "letter": "E",
-          "title": "Reference Map: Street-Level Historic Environment Plan of Notting Hill (W11 / W10, c1948–c1970)",
-          "provenance": "HistoryStep Cartographic Studio (WGS84 street plan plotting key 1948–70 Notting Hill sites).",
-          "summary": "Reference Map: Street-level plan of Notting Hill (c1948–c1970) showing how housing slums, vibrant Caribbean hubs, fascist offices, and 1958–59 flashpoints sat within one square mile."
+          "title": "Source E: Post-War Council Redevelopment at Trellick Tower & Kensal Town Replacing Southam Street Slums",
+          "provenance": "Entrance of the post-war Kensal Town / Golborne Road council estate (Trellick Tower, designed 1966–72 by Ernő…",
+          "summary": "Golborne Road redevelopment at Trellick Tower (commissioned 1966): built directly beside Southam Street, whose overcrowded slums had been photographed by Roger Mayne and witnessed Kelso Cochrane’s murder on 17 May 1959 (CC BY-SA 4.0)."
         }
       ],
       "vocab": [
@@ -2205,21 +2241,21 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "ep_2",
+          "id": "ep_3",
           "tariff": "8 marks",
           "prompt": "2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into Black activism against racism and police harassment in Notting Hill, 1959–70? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
           "stimulus": []
         },
         {
-          "id": "ep_1",
-          "tariff": "4 marks",
-          "prompt": "1. Describe two features of Notting Hill, c1948–c1970: (a) Describe one feature of Claudia Jones and the 1959 Caribbean Carnival. [2 marks] (b) Describe one feature of the trial of the ‘Mangrove Nine’ (1970). [2 marks]",
+          "id": "ep_2",
+          "tariff": "2 Marks (3 Mins)",
+          "prompt": "1(a) Describe one feature of the later development of the Notting Hill Carnival in the 1960s. [2 marks]",
           "stimulus": []
         },
         {
-          "id": "ep_3",
-          "tariff": "4 marks",
-          "prompt": "2(b). Study Source B. How could you follow up Source B to find out more about Black activism and police harassment of the Mangrove Restaurant in Notting Hill, 1968–70? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I…",
+          "id": "ep_1",
+          "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+          "prompt": "1(a) Describe one feature of Claudia Jones and the 1959 Caribbean Carnival. [2 marks] 1(b) Describe one feature of the trial of the ‘Mangrove Nine’ (1971). [2 marks]",
           "stimulus": []
         }
       ],
@@ -2244,8 +2280,8 @@
         },
         {
           "step": 4,
-          "title": "The Trial of the ‘Mangrove Nine’ at the Old Bailey (1970)",
-          "question": "Why was the 1970 Old Bailey trial of the ‘Mangrove Nine’ a landmark legal victory?",
+          "title": "The Trial of the ‘Mangrove Nine’ at the Old Bailey (1971)",
+          "question": "Why was the 1971 Old Bailey trial of the ‘Mangrove Nine’ a landmark legal victory?",
           "digest": "A Marylebone magistrate dismissed the initial riot charge for lack of evidence. Yet national prosecutors reinstated incitement to riot at the Old Bailey against Crichlow, Howe, Jones-LeCointe, Beese, and five…"
         },
         {
@@ -2258,25 +2294,25 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Evidentiary Photograph From the 9 August 1970 ‘Hands Off the Mangrove’ March (TNA CRIM 1/5261)",
-          "provenance": "Evidentiary street photograph preserved in Central Criminal Court trial file R v Boyce and Others (‘Mangrove Nine’), 9…",
-          "summary": "Demonstrators carrying Black Panther Movement banners flanked by uniformed police officers during the 9 August 1970 march defending the Mangrove Restaurant (The National Archives, CRIM 1/5261, OGL v3.0)."
+          "title": "Source A: Black Panther Movement Leaflet Mobilising Support Outside the Old Bailey (December 1971)",
+          "provenance": "Printed Black Panther Movement solidarity flyer preserved in The National Archives, Kew (CRIM 1/5261 / HO 325, OGL…",
+          "summary": "Original 10 December 1971 Black Panther Movement campaign leaflet rallying public solidarity for the Mangrove Nine during their 55-day Old Bailey trial (The National Archives, OGL v3.0)."
         },
         {
           "letter": "B",
-          "title": "Source B: Black Panther Movement Leaflet Mobilising Support Outside the Old Bailey (Autumn 1970)",
-          "provenance": "Printed Black Panther Movement solidarity flyer preserved in The National Archives, Kew (CRIM 1/5261 / HO 325, OGL…",
-          "summary": "Original 1970 Black Panther Movement campaign leaflet rallying public solidarity for the Mangrove Nine during their 55-day Old Bailey trial (The National Archives, OGL v3.0)."
-        },
-        {
-          "letter": "C",
-          "title": "Source C: Claudia Jones Explains Why She Organised the 1959 Caribbean Carnival",
+          "title": "Source B: Claudia Jones Explains Why She Organised the 1959 Caribbean Carnival",
           "provenance": "Claudia Jones, Foreword to the 1959 Caribbean Carnival Souvenir Brochure, St Pancras Town Hall / West Indian Gazette…",
           "summary": "If then, this Caribbean Carnival has evoked the wholehearted response from the peoples from all the Islands of the Caribbean in the new West Indies Federation, this is itself testament to the role of the arts in bringing people together for common combat…"
         },
         {
+          "letter": "C",
+          "title": "Source C: Evidentiary Photograph From the 9 August 1970 ‘Hands Off the Mangrove’ March (TNA CRIM 1/5261)",
+          "provenance": "Evidentiary street photograph preserved in Central Criminal Court trial file R v Boyce and Others (‘Mangrove Nine’), 9…",
+          "summary": "Demonstrators carrying Black Panther Movement banners flanked by uniformed police officers during the 9 August 1970 march defending the Mangrove Restaurant (The National Archives, CRIM 1/5261, OGL v3.0)."
+        },
+        {
           "letter": "D",
-          "title": "Source D: Confidential Home Office / Metropolitan Police Assessment After Judge Clarke’s Summing-Up (December 1970)",
+          "title": "Source D: Confidential Home Office / Metropolitan Police Assessment After Judge Clarke’s Summing-Up (December 1971)",
           "provenance": "Confidential Home Office / Metropolitan Police memorandum regarding Judge Edward Clarke QC’s summing-up in the Mangrove…",
           "summary": "The learned Judge’s observation in summing up that the evidence had “regrettably shown evidence of racial hatred on both sides” has caused grave concern at New Scotland Yard, since militant groups will inevitably cite this judicial remark as official…"
         },

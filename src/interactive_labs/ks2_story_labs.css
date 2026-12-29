@@ -1,7 +1,7 @@
 /**
  * KS2 Interactive Storybook Classroom Labs — Shared Zero-Jump (`CLS = 0`) Stylesheet
  * Powers:
- *  1. `ks2_must_farm_lab.js`   — Embers Over the Fen: Must Farm Bronze Age Detective Lab (c. 850 BC)
+ *  1. `ks2_must_farm_lab.js`   — Embers Over the Fen: Must Farm Bronze Age Detective Lab (c. 900–850 BC)
  *  2. `ks2_vindolanda_lab.js`  — Ink on the Frontier: Vindolanda Roman Postbag Lab (c. AD 100)
  *  3. `ks2_tutankhamun_lab.js` — Candlelight in the Valley: Opening Tomb KV62 (November 1922)
  *
@@ -89,6 +89,59 @@
 /* SVG print & headless safety invariant */
 .ks2lab-shell svg g {
   opacity: 1 !important;
+}
+
+/* Allow pupils to type and copy inside debrief, revision card, and code cards */
+.ks2lab-shell input,
+.ks2lab-shell textarea,
+.ks2lab-shell select,
+.ks2lab-shell .hh-er-revision-card,
+.ks2lab-shell .hh-er-workbook-code-phrase,
+.ks2lab-shell .hh-er-model-text {
+  user-select: text;
+}
+
+/* Calm KS2 spacing & integration for shared v4 brand, hint, cooldown & debrief blocks */
+.ks2lab-shell .hh-er-hint-desk {
+  margin-top: 2px;
+}
+
+.ks2lab-shell .hh-er-cooldown-box {
+  margin-top: 2px;
+}
+
+.ks2lab-shell .hh-er-debrief-shell {
+  margin-top: 14px;
+}
+
+.ks2lab-shell .hh-er-hint-ask-btn,
+.ks2lab-shell .hh-er-hint-guided-btn,
+.ks2lab-shell .hh-er-debrief-submit-btn,
+.ks2lab-shell .hh-er-debrief-action-btn,
+.ks2lab-shell .hh-er-bridge-btn,
+.ks2lab-shell .hh-er-a11y-btn {
+  font-family: inherit;
+  touch-action: manipulation;
+}
+
+.ks2lab-debrief-pending {
+  margin-top: 14px;
+  padding: 13px 16px;
+  border-radius: 13px;
+  border: 1.5px dashed var(--ks2-border);
+  background: rgba(15, 23, 42, 0.72);
+  color: #fde68a;
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.48;
+  text-align: left;
+}
+
+.ks2lab-cert-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
 }
 
 .ks2lab-shell.ks2lab-is-fullscreen,
@@ -1105,18 +1158,17 @@
    PINNED BOTTOM NEXT / BACK NAVIGATION BAR (`CLS = 0`)
    ========================================================================= */
 .ks2lab-bottom-nav {
-  position: sticky;
-  bottom: 0;
+  position: static;
   z-index: 42;
   flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding: 10px max(14px, env(safe-area-inset-right, 0px)) max(10px, env(safe-area-inset-bottom, 0px)) max(14px, env(safe-area-inset-left, 0px));
+  padding: 12px max(16px, env(safe-area-inset-right, 0px)) max(12px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
   background: rgba(9, 13, 24, 0.96);
-  backdrop-filter: blur(8px);
   border-top: 1.5px solid var(--ks2-border);
+  margin-top: 8px;
 }
 
 .ks2lab-nav-btn {
@@ -1188,6 +1240,12 @@
     min-height: 44px;
     padding: 6px 10px;
   }
+  .ks2lab-bottom-nav {
+    position: sticky;
+    bottom: 0;
+    backdrop-filter: blur(8px);
+    margin-top: 0;
+  }
 }
 
 @media (max-width: 768px) {
@@ -1247,4 +1305,983 @@
     padding: 8px 12px;
     font-size: 0.82rem;
   }
+}
+
+/* =========================================================================
+   COMPACT MOBILE CHROME (<= 640px) — <= 150px TOTAL HEADER STACK, 0px OVERFLOW
+   ========================================================================= */
+@media (max-width: 640px) {
+  .ks2lab-shell .hh-er-brand-bar {
+    padding: 4px 8px;
+    gap: 4px 6px;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+  }
+  .ks2lab-shell .hh-er-brand-left {
+    gap: 5px;
+    flex-wrap: nowrap;
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+  .ks2lab-shell .hh-er-brand-divider,
+  .ks2lab-shell .hh-er-hub-name,
+  .ks2lab-shell .hh-er-series-sub,
+  .ks2lab-shell .hh-er-era-pill,
+  .ks2lab-shell .hh-er-lock-pips {
+    display: none;
+  }
+  .ks2lab-shell .hh-er-crest {
+    width: 24px;
+    height: 24px;
+    font-size: 0.74rem;
+  }
+  .ks2lab-shell .hh-er-hub-name {
+    font-size: 0.78rem;
+    white-space: nowrap;
+  }
+  .ks2lab-shell .hh-er-brand-right {
+    width: auto;
+    flex-wrap: nowrap;
+    gap: 4px;
+    justify-content: flex-end;
+    min-width: 0;
+  }
+  .ks2lab-shell .hh-er-a11y-bar {
+    flex-wrap: nowrap;
+    gap: 3px;
+  }
+  .ks2lab-shell .hh-er-a11y-btn {
+    min-height: 36px;
+    padding: 3px 7px;
+    font-size: 0.65rem;
+    gap: 3px;
+    white-space: nowrap;
+  }
+  .ks2lab-shell .hh-er-lock-meter {
+    min-height: 30px;
+    padding: 2px 7px;
+    font-size: 0.63rem;
+    white-space: nowrap;
+    gap: 3px;
+  }
+
+  .ks2lab-topbar {
+    flex-wrap: nowrap;
+    gap: 4px;
+    padding: max(4px, env(safe-area-inset-top, 0px)) max(8px, env(safe-area-inset-right, 0px)) 4px max(8px, env(safe-area-inset-left, 0px));
+    overflow: hidden;
+  }
+  .ks2lab-mobile-nav {
+    gap: 4px;
+    min-width: 0;
+    flex: 1 1 auto;
+  }
+  .ks2lab-mob-arrow {
+    min-width: 34px;
+    min-height: 44px;
+    padding: 0;
+    font-size: 0.78rem;
+  }
+  .ks2lab-mobile-select {
+    min-width: 0;
+    width: 100%;
+    min-height: 44px;
+    padding: 0 5px;
+    font-size: 16px !important;
+  }
+  .ks2lab-ctrl-group {
+    flex-wrap: nowrap;
+    gap: 3px;
+    flex-shrink: 0;
+  }
+  .ks2lab-score-chip {
+    display: none;
+  }
+  .ks2lab-ctrl-btn {
+    min-width: 36px;
+    min-height: 44px;
+    padding: 4px 6px;
+    font-size: 0.78rem;
+  }
+  .ks2lab-shell .hh-er-glossary-wrap.is-open .hh-er-glossary-pop {
+    position: fixed;
+    left: 14px;
+    right: 14px;
+    bottom: 72px;
+    top: auto;
+    min-width: 0;
+    max-width: none;
+    z-index: 120;
+  }
+  .ks2lab-shell .hh-er-cinema-canvas {
+    padding: 14px 12px;
+  }
+  .ks2lab-shell .hh-er-cinema-heading {
+    font-size: 1.32rem;
+  }
+  .ks2lab-shell .hh-er-letterbox-bar {
+    height: auto;
+    min-height: 30px;
+    padding: 5px 10px;
+    gap: 6px;
+    flex-wrap: wrap;
+    font-size: 0.62rem;
+  }
+}
+
+/* =========================================================================
+   BDA (2023) EASY READ HIGH-CONTRAST CREAM/SLATE MODE (.hh-er-bda-mode)
+   ========================================================================= */
+.ks2lab-shell.hh-er-bda-mode {
+  background: #fdfbf4 !important;
+  color: #1e293b !important;
+  border-color: #64748b !important;
+  font-family: 'Inter', Arial, Verdana, sans-serif !important;
+  text-align: left !important;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.14);
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-topbar,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-bottom-nav,
+.ks2lab-shell.hh-er-bda-mode .hh-er-brand-bar {
+  background: #f5f0e1 !important;
+  border-color: #64748b !important;
+  color: #0f172a !important;
+  backdrop-filter: none;
+}
+
+.ks2lab-shell.hh-er-bda-mode .hh-er-hub-name,
+.ks2lab-shell.hh-er-bda-mode .hh-er-series-sub,
+.ks2lab-shell.hh-er-bda-mode .hh-er-era-pill,
+.ks2lab-shell.hh-er-bda-mode .hh-er-lock-meter,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-nav-status,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-nav-status strong {
+  color: #0f172a !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .hh-er-era-pill,
+.ks2lab-shell.hh-er-bda-mode .hh-er-lock-meter,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-score-chip {
+  background: #ffffff !important;
+  border-color: #64748b !important;
+  color: #0f172a !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .hh-er-lock-meter.is-complete {
+  background: #dcfce7 !important;
+  border-color: #15803d !important;
+  color: #14532d !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-cover-card,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-card,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-quiz-card,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-detail-box,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-plate-card,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-sorter-prompt,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-debrief-pending,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-quiz-feedback,
+.ks2lab-shell.hh-er-bda-mode .hh-er-workbook-code-card,
+.ks2lab-shell.hh-er-bda-mode .hh-er-workbook-code-phrase {
+  background: #fdfbf4 !important;
+  color: #1e293b !important;
+  border-color: #64748b !important;
+  box-shadow: none !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-speech-bar {
+  background: #fffbeb !important;
+  border-color: #92400e !important;
+  color: #1e293b !important;
+  box-shadow: none !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-hero-title,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-card-title,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-detail-title,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-quiz-q,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-speaker-name,
+.ks2lab-shell.hh-er-bda-mode .hh-er-workbook-code-kicker,
+.ks2lab-shell.hh-er-bda-mode .hh-er-workbook-code-phrase {
+  color: #0f172a !important;
+  font-family: 'Inter', Arial, Verdana, sans-serif !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-kicker,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-card-kicker,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-plate-kicker {
+  color: #92400e !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-hero-sub,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-card-prose,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-detail-text,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-plate-caption,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-speech-quote,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-quiz-feedback,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-debrief-pending,
+.ks2lab-shell.hh-er-bda-mode .hh-er-workbook-code-note,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-task-callout,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-unlock-ready {
+  font-family: 'Inter', Arial, Verdana, sans-serif !important;
+  font-size: max(16px, 1rem) !important;
+  line-height: 1.58 !important;
+  text-align: left !important;
+  color: #1e293b !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-task-callout {
+  background: #fef3c7 !important;
+  border-color: #b45309 !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-unlock-ready,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-cert-banner {
+  background: #dcfce7 !important;
+  border-color: #15803d !important;
+  color: #14532d !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-badge,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-cert-pill,
+.ks2lab-shell.hh-er-bda-mode .hh-er-cover-seal {
+  background: #f1f5f9 !important;
+  border-color: #475569 !important;
+  color: #0f172a !important;
+  box-shadow: none !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-step-pill,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-ctrl-btn,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-nav-btn,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-mob-arrow,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-mobile-select,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-spot-chip,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-sim-btn,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-opt-btn,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-bucket-btn,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-trench-tile,
+.ks2lab-shell.hh-er-bda-mode .hh-er-cover-secondary-cta,
+.ks2lab-shell.hh-er-bda-mode .hh-er-a11y-btn {
+  background: #ffffff !important;
+  border-color: #475569 !important;
+  color: #0f172a !important;
+  box-shadow: none !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-step-pill.is-active,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-ctrl-btn.is-active,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-spot-chip.is-active,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-sim-btn.is-active,
+.ks2lab-shell.hh-er-bda-mode .hh-er-a11y-btn.is-active {
+  background: #fef3c7 !important;
+  border-color: #92400e !important;
+  color: #0f172a !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-step-pill.is-done,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-spot-chip.is-found,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-sim-btn.is-done,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-opt-btn.is-correct,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-trench-tile.is-dug,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-quiz-card.is-solved {
+  background: #dcfce7 !important;
+  border-color: #15803d !important;
+  color: #14532d !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-opt-btn.is-wrong,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-sim-btn.is-wrong,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-ctrl-btn.is-warn,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-ctrl-btn.is-close {
+  background: #fee2e2 !important;
+  border-color: #b91c1c !important;
+  color: #7f1d1d !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-spot-status {
+  background: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-cta-primary,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-nav-btn.is-primary,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-unlock-btn,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-print-btn {
+  background: #92400e !important;
+  border-color: #78350f !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode button:disabled,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-nav-btn:disabled,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-mob-arrow:disabled {
+  background: #e2e8f0 !important;
+  border-color: #94a3b8 !important;
+  color: #475569 !important;
+  opacity: 0.72;
+}
+
+.ks2lab-shell.hh-er-bda-mode .hh-er-letterbox-bar {
+  background: #ede7d5 !important;
+  border-color: #64748b !important;
+  color: #0f172a !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .hh-er-cinema-caption {
+  background: #f5f0e1 !important;
+  color: #0f172a !important;
+  border-color: #64748b !important;
+}
+
+/* =========================================================================
+   ADHD LINE FOCUS MODE (.hh-er-line-focus)
+   ========================================================================= */
+.ks2lab-shell.hh-er-line-focus .ks2lab-card,
+.ks2lab-shell.hh-er-line-focus .ks2lab-quiz-card,
+.ks2lab-shell.hh-er-line-focus .ks2lab-detail-box,
+.ks2lab-shell.hh-er-line-focus .ks2lab-speech-bar {
+  transition: opacity 0.18s ease, border-left-color 0.18s ease;
+}
+
+.ks2lab-shell.hh-er-line-focus:has(.ks2lab-card:hover) .ks2lab-card:not(:hover),
+.ks2lab-shell.hh-er-line-focus:has(.ks2lab-quiz-card:hover) .ks2lab-quiz-card:not(:hover) {
+  opacity: 0.62;
+}
+
+.ks2lab-shell.hh-er-line-focus .ks2lab-card:hover,
+.ks2lab-shell.hh-er-line-focus .ks2lab-quiz-card:hover,
+.ks2lab-shell.hh-er-line-focus .ks2lab-detail-box:hover,
+.ks2lab-shell.hh-er-line-focus .ks2lab-speech-bar:hover {
+  border-left: 4px solid #f59e0b !important;
+  opacity: 1 !important;
+}
+
+/* =========================================================================
+   AUTHENTIC ARCHIVAL PHOTO-PLATE COMPONENTS (ZERO DRAWN SCENE SVGs)
+   ========================================================================= */
+.ks2lab-photo-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1.5px solid var(--ks2-border);
+  background: #0c1018;
+  box-shadow: inset 0 0 0 1px rgba(245, 224, 163, 0.14);
+}
+
+.ks2lab-photo-stage.is-tablet {
+  aspect-ratio: 16 / 9;
+  background: #14120f;
+}
+
+.ks2lab-photo-stage-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.ks2lab-photo-cartouche {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  max-width: calc(100% - 20px);
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(229, 188, 91, 0.65);
+  background: rgba(12, 16, 24, 0.88);
+  color: #f5e3b3;
+  font-family: Georgia, serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.25;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.ks2lab-photo-caption-bar {
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  padding: 6px 10px;
+  border-radius: 7px;
+  border: 1px solid rgba(229, 188, 91, 0.45);
+  background: rgba(12, 16, 24, 0.9);
+  color: #f8fafc;
+  font-size: 0.74rem;
+  font-weight: 700;
+  line-height: 1.32;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ks2lab-photo-readout-bar {
+  margin-top: 8px;
+  padding: 8px 11px;
+  border-radius: 10px;
+  border: 1.5px solid #334155;
+  background: rgba(15, 23, 42, 0.92);
+  color: #e2e8f0;
+  font-size: 0.76rem;
+  font-weight: 700;
+  line-height: 1.4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ks2lab-photo-readout-bar.is-wet {
+  border-color: rgba(52, 211, 153, 0.6);
+  background: rgba(6, 78, 59, 0.36);
+  color: #d1fae5;
+}
+
+.ks2lab-photo-readout-bar.is-dry {
+  border-color: rgba(248, 113, 113, 0.6);
+  background: rgba(127, 29, 29, 0.36);
+  color: #fee2e2;
+}
+
+.ks2lab-hotspot-pin {
+  appearance: none;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  min-width: 34px;
+  min-height: 34px;
+  padding: 0 8px;
+  border-radius: 999px;
+  border: 2px solid #f5e3b3;
+  background: rgba(15, 23, 42, 0.9);
+  color: #fef3c7;
+  font-family: inherit;
+  font-size: 0.76rem;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+  z-index: 5;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.65);
+  touch-action: manipulation;
+  transition: transform 0.14s ease, border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.ks2lab-hotspot-pin:hover,
+.ks2lab-hotspot-pin:focus-visible {
+  transform: translate(-50%, -50%) scale(1.09);
+  border-color: #fde047;
+  outline: none;
+}
+
+.ks2lab-hotspot-pin.is-found {
+  border-color: #4ade80;
+  background: rgba(20, 83, 45, 0.94);
+  color: #dcfce7;
+}
+
+.ks2lab-hotspot-pin.is-active {
+  border-color: #fde047;
+  background: rgba(180, 83, 9, 0.96);
+  color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(253, 224, 71, 0.32), 0 4px 14px rgba(0, 0, 0, 0.65);
+}
+
+.ks2lab-station-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  margin-top: 8px;
+}
+
+@media (max-width: 520px) {
+  .ks2lab-station-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.ks2lab-station-tab {
+  appearance: none;
+  min-height: 38px;
+  padding: 5px 8px;
+  border-radius: 8px;
+  border: 1.5px solid #475569;
+  background: rgba(15, 23, 42, 0.92);
+  color: #e2e8f0;
+  font-family: inherit;
+  font-size: 0.7rem;
+  font-weight: 800;
+  line-height: 1.25;
+  text-align: center;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.ks2lab-station-tab.is-active {
+  border-color: #fde047;
+  background: rgba(180, 83, 9, 0.48);
+  color: #ffffff;
+}
+
+.ks2lab-station-tab.is-found {
+  border-color: #4ade80;
+  color: #bbf7d0;
+}
+
+/* Must Farm Stage 3 — Real Excavation Grid Over Authentic Dig Photograph */
+.ks2lab-trench-stage {
+  position: relative;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1.5px solid var(--ks2-border);
+  background: #14110c;
+}
+
+.ks2lab-trench-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.44) saturate(0.82);
+  pointer-events: none;
+}
+
+.ks2lab-trench-head {
+  position: relative;
+  z-index: 2;
+  padding: 7px 12px;
+  background: rgba(12, 16, 24, 0.88);
+  border-bottom: 1px solid rgba(229, 188, 91, 0.42);
+  color: #f5e3b3;
+  font-family: Georgia, serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.ks2lab-trench-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  padding: 10px;
+}
+
+@media (max-width: 520px) {
+  .ks2lab-trench-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.ks2lab-trench-cell {
+  appearance: none;
+  min-height: 112px;
+  padding: 6px;
+  border-radius: 8px;
+  border: 1.5px dashed rgba(245, 224, 163, 0.72);
+  background: rgba(31, 24, 18, 0.74);
+  color: #f5e3b3;
+  font-family: inherit;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  text-align: center;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.ks2lab-trench-cell:hover,
+.ks2lab-trench-cell:focus-visible {
+  border-color: #fde047;
+  background: rgba(58, 43, 28, 0.85);
+  outline: none;
+}
+
+.ks2lab-trench-cell.is-dug {
+  border-style: solid;
+  border-color: #4ade80;
+  background: rgba(12, 22, 18, 0.92);
+  justify-content: flex-start;
+}
+
+.ks2lab-trench-cell.is-active {
+  box-shadow: 0 0 0 2px #fde047;
+}
+
+.ks2lab-trench-cell-img {
+  width: 100%;
+  height: 68px;
+  object-fit: contain;
+  background: #0a0d12;
+  border-radius: 5px;
+}
+
+.ks2lab-trench-cell-coord {
+  font-size: 0.65rem;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  color: #fde68a;
+  text-transform: uppercase;
+}
+
+.ks2lab-trench-cell-title {
+  font-size: 0.69rem;
+  font-weight: 800;
+  line-height: 1.24;
+  color: #f8fafc;
+}
+
+/* Vindolanda Stage 2 — Real Tablet 291 Ink Hotspots */
+.ks2lab-tablet-hotspot {
+  appearance: none;
+  position: absolute;
+  border: 2px dashed rgba(251, 191, 36, 0.72);
+  background: rgba(245, 158, 11, 0.08);
+  border-radius: 8px;
+  cursor: pointer;
+  z-index: 5;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 5px;
+  touch-action: manipulation;
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.ks2lab-tablet-hotspot:hover,
+.ks2lab-tablet-hotspot:focus-visible {
+  border-color: #fde047;
+  background: rgba(245, 158, 11, 0.18);
+  outline: none;
+}
+
+.ks2lab-tablet-hotspot.is-active {
+  border-style: solid;
+  border-color: #fde047;
+  background: rgba(245, 158, 11, 0.22);
+}
+
+.ks2lab-tablet-hotspot.is-decoded {
+  border-style: solid;
+  border-color: #4ade80;
+  background: rgba(34, 197, 94, 0.14);
+}
+
+.ks2lab-tablet-tag {
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid rgba(253, 224, 71, 0.7);
+  color: #fef3c7;
+  font-size: 0.65rem;
+  font-weight: 800;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.ks2lab-tablet-hotspot.is-decoded .ks2lab-tablet-tag {
+  border-color: #4ade80;
+  color: #bbf7d0;
+}
+
+/* Vindolanda Stage 3 — Museum Curatorial Specimen Case */
+.ks2lab-kit-case {
+  border-radius: 12px;
+  border: 1.5px solid var(--ks2-border);
+  background: #10151e;
+  overflow: hidden;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ks2lab-kit-banner-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.ks2lab-kit-plate {
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(229, 188, 91, 0.35);
+  background: #0a0d12;
+}
+
+.ks2lab-kit-plate img {
+  width: 100%;
+  height: 92px;
+  object-fit: contain;
+  background: #0a0d12;
+  display: block;
+}
+
+.ks2lab-kit-plate span {
+  padding: 4px 6px;
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: #f5e3b3;
+  text-align: center;
+  background: rgba(15, 23, 42, 0.94);
+  border-top: 1px solid rgba(229, 188, 91, 0.22);
+}
+
+.ks2lab-specimen-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.ks2lab-specimen-card {
+  appearance: none;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1.5px dashed #64748b;
+  background: rgba(15, 23, 42, 0.9);
+  color: #e2e8f0;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  touch-action: manipulation;
+}
+
+.ks2lab-specimen-card.is-packed {
+  border-style: solid;
+  border-color: #4ade80;
+  background: rgba(20, 83, 45, 0.42);
+}
+
+.ks2lab-specimen-card strong {
+  font-size: 0.74rem;
+  color: #f8fafc;
+}
+
+.ks2lab-specimen-card small {
+  font-size: 0.66rem;
+  color: #cbd5e1;
+}
+
+/* Tutankhamun Stage 2 — 2x2 Authentic KV62 Gallery Behind Candlelight Mask */
+.ks2lab-peephole-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+  padding: 6px;
+  background: #0d0a09;
+  aspect-ratio: 16 / 10;
+  width: 100%;
+}
+
+.ks2lab-peep-cell {
+  position: relative;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(202, 138, 4, 0.45);
+  background: #09070a;
+}
+
+.ks2lab-peep-cell img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.ks2lab-peep-label {
+  position: absolute;
+  left: 5px;
+  right: 5px;
+  bottom: 4px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(12, 10, 8, 0.88);
+  color: #f5e0a3;
+  font-family: Georgia, serif;
+  font-size: 0.64rem;
+  font-weight: 700;
+  text-align: center;
+  pointer-events: none;
+}
+
+/* Tutankhamun Stage 3 — Conservation Folio */
+.ks2lab-conserve-folio {
+  border-radius: 12px;
+  border: 1.5px solid var(--ks2-border);
+  background: #10151f;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ks2lab-conserve-plates {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.ks2lab-conserve-plate {
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(229, 188, 91, 0.42);
+  background: #090d14;
+}
+
+.ks2lab-conserve-plate img {
+  width: 100%;
+  height: 170px;
+  object-fit: contain;
+  background: #090d14;
+  display: block;
+}
+
+.ks2lab-conserve-plate span {
+  padding: 5px 8px;
+  font-size: 0.67rem;
+  font-weight: 700;
+  color: #f5e3b3;
+  background: rgba(15, 23, 42, 0.94);
+  border-top: 1px solid rgba(229, 188, 91, 0.25);
+  line-height: 1.3;
+}
+
+.ks2lab-conserve-ledger {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+
+@media (max-width: 560px) {
+  .ks2lab-conserve-ledger {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.ks2lab-ledger-step {
+  padding: 6px 7px;
+  border-radius: 7px;
+  border: 1px solid #475569;
+  background: rgba(15, 23, 42, 0.85);
+  color: #94a3b8;
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-align: center;
+  line-height: 1.25;
+}
+
+.ks2lab-ledger-step.is-done {
+  border-color: #4ade80;
+  background: rgba(20, 83, 45, 0.45);
+  color: #dcfce7;
+}
+
+/* Tutankhamun Stage 4 — Nested Layers Museum Viewer */
+.ks2lab-layers-viewer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ks2lab-layer-strip {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 5px;
+}
+
+@media (max-width: 520px) {
+  .ks2lab-layer-strip {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.ks2lab-layer-pill {
+  appearance: none;
+  min-height: 36px;
+  padding: 4px 5px;
+  border-radius: 7px;
+  border: 1.5px solid #475569;
+  background: rgba(15, 23, 42, 0.9);
+  color: #cbd5e1;
+  font-family: inherit;
+  font-size: 0.65rem;
+  font-weight: 800;
+  text-align: center;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.ks2lab-layer-pill.is-unlocked {
+  border-color: rgba(229, 188, 91, 0.65);
+  color: #fef3c7;
+}
+
+.ks2lab-layer-pill.is-active {
+  border-color: #4ade80;
+  background: rgba(20, 83, 45, 0.62);
+  color: #dcfce7;
+}
+
+/* Easy Read (.hh-er-bda-mode) overrides for new archival plate UI */
+.ks2lab-shell.hh-er-bda-mode .ks2lab-photo-readout-bar,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-kit-case,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-conserve-folio,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-specimen-card,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-station-tab,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-layer-pill,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-ledger-step {
+  background: #fdfbf4 !important;
+  color: #0f172a !important;
+  border-color: #64748b !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-specimen-card strong,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-specimen-card small {
+  color: #0f172a !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-photo-readout-bar.is-wet,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-specimen-card.is-packed,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-ledger-step.is-done,
+.ks2lab-shell.hh-er-bda-mode .ks2lab-layer-pill.is-active {
+  background: #dcfce7 !important;
+  border-color: #15803d !important;
+  color: #14532d !important;
+}
+
+.ks2lab-shell.hh-er-bda-mode .ks2lab-photo-readout-bar.is-dry {
+  background: #fee2e2 !important;
+  border-color: #b91c1c !important;
+  color: #7f1d1d !important;
 }

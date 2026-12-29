@@ -1,13 +1,13 @@
 /**
- * Dedicated "Escape Rooms & Missions" Branded Front-Cover Gallery
- * Commercial-ready showcase with verified archival front covers, official HistoryStep
- * brand seal, multi-board GCSE/KS3/KS2 topic search & filters, and 1-click Share Links.
+ * Dedicated "History Escape Rooms & Archival Labs" Branded Front-Cover Gallery
+ * Clean, age-first showcase (KS2 / KS3 / GCSE) with verified archival covers,
+ * zero prototype framing, 1-click Share Links, and direct bridges into full
+ * HistoryStep revision units.
  */
 
 import './arcade/escape_rooms_gallery.css';
 import {
   isUnitAllowedForSchool,
-  isGamesHubEnabledForSchool,
   isEscapeRoomsEnabledForSchool,
 } from './engine/school_config.js';
 import {
@@ -60,6 +60,15 @@ export async function copyEscapeRoomShareLink(item, unitIdOverride = '', trigger
   });
 }
 
+function getAgeBadgeText(item) {
+  const stages = Array.isArray(item.keyStages) ? item.keyStages : [];
+  if (stages.includes('KS2') && stages.includes('KS3')) return 'KS2–KS3 (Ages 9–14)';
+  if (stages.includes('KS2')) return 'KS2 (Ages 7–11)';
+  if (stages.includes('KS3') && stages.includes('GCSE')) return 'KS3 & GCSE (Ages 11–16)';
+  if (stages.includes('GCSE')) return 'GCSE (Ages 14–16)';
+  return stages.join(' • ') || 'All Ages';
+}
+
 export function renderEscapeRoomsGallery(options = {}) {
   const container = document.getElementById('main-content');
   if (!container) return;
@@ -68,6 +77,7 @@ export function renderEscapeRoomsGallery(options = {}) {
     !isStaffModeActive() &&
       (isKs2ActiveContext() ||
         document.body?.classList.contains('ks2-mode') ||
+        document.body?.classList.contains('ks2-mode-active') ||
         new URLSearchParams(window.location.search).get('portal') === 'ks2'),
   );
 
@@ -85,9 +95,9 @@ export function renderEscapeRoomsGallery(options = {}) {
         <div style="width:52px;height:52px;border-radius:14px;background:#fef3c7;color:#d97706;display:inline-flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:12px;">
           <i class="fa-solid fa-key"></i>
         </div>
-        <h2 style="margin:0 0 8px 0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.35rem;color:#0f172a;">Escape Rooms Paused for Your School</h2>
+        <h2 style="margin:0 0 8px 0;font-family:var(--font-display,'Outfit','Inter',sans-serif);font-size:1.35rem;color:#0f172a;">Escape Rooms Paused for Your School</h2>
         <p style="margin:0 0 18px 0;font-size:0.9rem;color:#475569;line-height:1.5;">
-          Your school has turned off Escape Rooms &amp; Missions for now. Ask your History teacher or head back to your lessons.
+          Your school has turned off Escape Rooms &amp; Labs for now. Ask your History teacher or head back to your lessons.
         </p>
         <button type="button" onclick="window.switchView && window.switchView('dashboard')" style="padding:10px 18px;font-size:0.88rem;font-weight:700;background:#0f172a;color:#ffffff;border:none;border-radius:9px;cursor:pointer;">
           Back to Dashboard
@@ -97,15 +107,15 @@ export function renderEscapeRoomsGallery(options = {}) {
     return;
   }
 
-  let activeCategory = options.category || 'all'; // all | escape | simulation | lab
-  let activeStage = isKs2Fenced ? 'KS2' : options.stage || 'all'; // all | GCSE | KS3 | KS2
+  let activeCategory = options.category || 'all'; // all | escape | lab | simulation
+  let activeStage = isKs2Fenced ? 'KS2' : options.stage || 'all'; // all | KS2 | KS3 | GCSE
   let searchQuery = '';
 
   const counts = {
     all: visibleCatalog.length,
     escape: visibleCatalog.filter((x) => x.category === 'escape').length,
-    simulation: visibleCatalog.filter((x) => x.category === 'simulation').length,
     lab: visibleCatalog.filter((x) => x.category === 'lab').length,
+    simulation: visibleCatalog.filter((x) => x.category === 'simulation').length,
   };
 
   function getFilteredItems() {
@@ -139,16 +149,16 @@ export function renderEscapeRoomsGallery(options = {}) {
 
     const list = getFilteredItems();
     if (countEl) {
-      countEl.textContent = `Showing ${list.length} of ${visibleCatalog.length} ${visibleCatalog.length === 1 ? 'mission' : 'missions'}`;
+      countEl.textContent = `${list.length} of ${visibleCatalog.length} interactive ${visibleCatalog.length === 1 ? 'experience' : 'experiences'} ready to play`;
     }
 
     if (list.length === 0) {
       gridEl.innerHTML = `
         <div class="er-empty-state">
           <i class="fa-solid fa-compass"></i>
-          <strong>No missions match "${escHtml(searchQuery)}"</strong>
-          <p>Try searching by exam board or topic — e.g. <em>Elizabeth</em>, <em>American West</em>, <em>Middle East</em>, <em>1086 Domesday</em>, or <em>WW2</em>.</p>
-          <button type="button" class="er-btn-secondary" id="er-clear-filters-btn">Reset Filters</button>
+          <strong>No rooms match "${escHtml(searchQuery)}"</strong>
+          <p>Try searching by topic or exam board — e.g. <em>Elizabeth</em>, <em>American West</em>, <em>1086 Domesday</em>, <em>Medicine</em>, <em>Weimar</em>, or <em>WW2</em>.</p>
+          <button type="button" class="er-btn-secondary" id="er-clear-filters-btn">Show All Rooms</button>
         </div>
       `;
       gridEl.querySelector('#er-clear-filters-btn')?.addEventListener('click', () => {
@@ -178,43 +188,38 @@ export function renderEscapeRoomsGallery(options = {}) {
             <div class="er-cover-vignette"></div>
             <div class="er-cover-top-bar">
               <span class="er-cover-brand">
-                <i class="fa-solid fa-graduation-cap"></i>
-                <span>HistoryStep</span>
+                <i class="fa-solid ${item.category === 'lab' ? 'fa-landmark' : item.category === 'simulation' ? 'fa-scale-balanced' : 'fa-key'}"></i>
+                <span>${escHtml(item.categoryLabel)}</span>
               </span>
-              <span class="er-cover-era">${escHtml(item.categoryLabel)} &bull; ${escHtml(item.era)}</span>
+              <span class="er-cover-era">${escHtml(getAgeBadgeText(item))} &bull; ${escHtml(item.playtime)}</span>
             </div>
             <div class="er-cover-title-lockup">
               <h3>${escHtml(item.title)}</h3>
-              <p class="er-cover-sub">${escHtml(item.subtitle)}</p>
+              <p class="er-cover-sub">${escHtml(item.era)} &bull; ${escHtml(item.subtitle)}</p>
             </div>
           </div>
 
           <div class="er-cover-body">
             <div class="er-board-tags">
               ${item.boardTags
+                .slice(0, 3)
                 .map((tag) => `<span class="er-board-chip">${escHtml(tag)}</span>`)
                 .join('')}
             </div>
 
-            <div class="er-curriculum-row">
-              <span><i class="fa-solid fa-book-open"></i> <strong>Covers:</strong> ${escHtml(item.curriculumFocus)}</span>
-            </div>
-
             <p class="er-cover-desc">${escHtml(item.desc)}</p>
-
-            <div class="er-cover-meta-line">
-              <span><i class="fa-regular fa-clock"></i> ${escHtml(item.playtime)}</span>
-              <span><i class="fa-solid fa-shield-halved"></i> Zero Login Required</span>
-            </div>
 
             <div class="er-cover-actions">
               <button type="button" class="er-btn-primary" data-play-id="${escHtml(item.id)}">
-                <i class="fa-solid fa-play"></i> <span>Play Mission</span>
+                <i class="fa-solid fa-play"></i> <span>Play Now</span>
               </button>
               <button type="button" class="er-btn-share" data-share-id="${escHtml(item.id)}" title="Copy direct link to share with pupils or colleagues">
-                <i class="fa-solid fa-share-nodes"></i> <span>Share Link</span>
+                <i class="fa-solid fa-share-nodes"></i> <span>Share</span>
               </button>
             </div>
+            <button type="button" class="er-btn-unit-link" data-unit-id="${escHtml(item.defaultUnitId)}">
+              <i class="fa-solid fa-book-open"></i> <span>Explore Full Unit Lessons &rarr;</span>
+            </button>
           </div>
         </article>
       `,
@@ -252,6 +257,16 @@ export function renderEscapeRoomsGallery(options = {}) {
       });
     });
 
+    gridEl.querySelectorAll('[data-unit-id]').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const targetUnit = btn.dataset.unitId;
+        if (targetUnit && typeof window.switchView === 'function') {
+          window.switchView('lessons', targetUnit);
+        }
+      });
+    });
+
     gridEl.querySelectorAll('.er-cover-card').forEach((card) => {
       card.addEventListener('click', () => {
         launchMissionItem(visibleCatalog.find((x) => x.id === card.dataset.launchId));
@@ -270,66 +285,73 @@ export function renderEscapeRoomsGallery(options = {}) {
 
   container.innerHTML = `
     <div class="er-shell">
-      <header class="er-hero">
+      <header class="er-hero is-compact">
         <div class="er-hero-copy">
           <div class="er-brand-seal">
-            <i class="fa-solid fa-graduation-cap"></i>
-            <span>HistoryStep Research Labs &bull; In Testing</span>
+            <i class="fa-solid fa-key"></i>
+            <span>HistoryStep &bull; Free History Escape Rooms &amp; Labs</span>
           </div>
-          <h1>${isKs2Fenced ? 'Primary History Escape Rooms &amp; Archaeology Labs' : 'History Escape Rooms &amp; Archival Missions'}</h1>
+          <h1>${isKs2Fenced ? 'Primary History Escape Rooms &amp; Archaeology Labs' : 'History Escape Rooms &amp; Archival Labs'}</h1>
           <p>
             ${
               isKs2Fenced
-                ? 'Step inside real wartime archives, decode Enigma ciphers, and pack an evacuee suitcase — ready to play straight away with zero logins.'
-                : 'Museum-grade, curriculum-locked escape rooms &amp; archival documentary missions for GCSE (Edexcel &amp; AQA), KS3, and KS2. Project on your classroom board or paste a direct share link into Google Classroom or Teams.'
+                ? 'Explore real wartime archives and hands-on archaeology digs — zero login, Easy Read support, and built for ages 7–11.'
+                : 'Zero login &bull; Works on Chromebooks, tablets &amp; phones &bull; Built for KS2, KS3 &amp; GCSE with Easy Read, Studio audio hints, and instant revision takeaways.'
             }
           </p>
-          <div class="er-hero-pills">
-            <span><i class="fa-solid fa-key"></i> ${visibleCatalog.length} Prototypes in Testing</span>
-            <span><i class="fa-solid fa-user-shield"></i> Zero Student Logins</span>
-            <span><i class="fa-solid fa-link"></i> 1-Click Share Links</span>
-          </div>
         </div>
         <div class="er-hero-actions">
           <button type="button" class="er-btn-secondary" id="er-open-games-hub-btn">
-            <i class="fa-solid fa-gamepad"></i> <span>Games Hub</span>
+            <i class="fa-solid fa-puzzle-piece"></i> <span>Revision Games</span>
           </button>
         </div>
       </header>
 
-      <section class="er-toolbar" aria-label="Filter Escape Rooms and Missions">
-        <div class="er-search-wrap">
-          <i class="fa-solid fa-magnifying-glass"></i>
-          <input
-            type="search"
-            id="er-search-input"
-            class="er-search-input"
-            placeholder="${isKs2Fenced ? 'Search topics (e.g. WW2, Blitz, Bletchley, Rationing)…' : 'Search by topic or exam board (e.g. Elizabeth, AQA, American West, Middle East, 1086, WW2)…'}"
-            aria-label="Search Escape Rooms by topic or exam board"
-          />
-        </div>
-
+      <section class="er-toolbar is-compact" aria-label="Filter Escape Rooms and Labs">
         <div class="er-filter-groups">
-          <div class="er-pill-group" role="group" aria-label="Filter by mission format">
-            <button type="button" class="er-filter-pill is-active" data-er-cat="all">All (${counts.all})</button>
-            ${counts.escape > 0 ? `<button type="button" class="er-filter-pill" data-er-cat="escape">🔐 Escape Rooms (${counts.escape})</button>` : ''}
-            ${counts.simulation > 0 ? `<button type="button" class="er-filter-pill" data-er-cat="simulation">🏛️ Crisis Simulations (${counts.simulation})</button>` : ''}
-            ${counts.lab > 0 ? `<button type="button" class="er-filter-pill" data-er-cat="lab">🏺 Archaeology Labs (${counts.lab})</button>` : ''}
-          </div>
-
           ${
             !isKs2Fenced
               ? `
-            <div class="er-pill-group" role="group" aria-label="Filter by Key Stage">
-              <button type="button" class="er-filter-pill is-active" data-er-stage="all">All Stages</button>
-              <button type="button" class="er-filter-pill" data-er-stage="GCSE">GCSE</button>
-              <button type="button" class="er-filter-pill" data-er-stage="KS3">KS3</button>
-              <button type="button" class="er-filter-pill" data-er-stage="KS2">KS2</button>
+            <div class="er-pill-group" role="group" aria-label="Choose age group">
+              <button type="button" class="er-filter-pill is-active" data-er-stage="all">All Ages (${counts.all})</button>
+              <button type="button" class="er-filter-pill" data-er-stage="KS2">KS2 (Ages 7–11)</button>
+              <button type="button" class="er-filter-pill" data-er-stage="KS3">KS3 (Ages 11–14)</button>
+              <button type="button" class="er-filter-pill" data-er-stage="GCSE">GCSE (Ages 14–16)</button>
             </div>
           `
-              : ''
+              : `
+            <div class="er-pill-group" role="group" aria-label="Primary History formats">
+              <button type="button" class="er-filter-pill is-active" data-er-cat="all">All KS2 (${counts.all})</button>
+              ${counts.escape > 0 ? `<button type="button" class="er-filter-pill" data-er-cat="escape">Escape Rooms (${counts.escape})</button>` : ''}
+              ${counts.lab > 0 ? `<button type="button" class="er-filter-pill" data-er-cat="lab">Archaeology Labs (${counts.lab})</button>` : ''}
+            </div>
+          `
           }
+
+          <div class="er-search-wrap er-search-inline">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+              type="search"
+              id="er-search-input"
+              class="er-search-input"
+              placeholder="${isKs2Fenced ? 'Search WW2, Romans, Egypt, Bronze Age…' : 'Search topic or exam board…'}"
+              aria-label="Search Escape Rooms by topic or exam board"
+            />
+          </div>
         </div>
+
+        ${
+          !isKs2Fenced && (counts.lab > 0 || counts.simulation > 0)
+            ? `
+          <div class="er-pill-group er-format-row" role="group" aria-label="Filter by format">
+            <button type="button" class="er-filter-pill is-active" data-er-cat="all">All Formats</button>
+            ${counts.escape > 0 ? `<button type="button" class="er-filter-pill" data-er-cat="escape">Escape Rooms (${counts.escape})</button>` : ''}
+            ${counts.lab > 0 ? `<button type="button" class="er-filter-pill" data-er-cat="lab">Archaeology Labs (${counts.lab})</button>` : ''}
+            ${counts.simulation > 0 ? `<button type="button" class="er-filter-pill" data-er-cat="simulation">Crisis Simulations (${counts.simulation})</button>` : ''}
+          </div>
+        `
+            : ''
+        }
       </section>
 
       <div class="er-results-bar">
@@ -344,7 +366,10 @@ export function renderEscapeRoomsGallery(options = {}) {
     if (typeof window.openGlobalGamesHub === 'function') {
       window.openGlobalGamesHub();
     } else if (typeof window.switchView === 'function') {
-      window.switchView('arcade', 'edexcel_medicine', false, { game: 'lobby', lessonScope: 'all' });
+      window.switchView('arcade', isKs2Fenced ? 'ks2_ww2' : 'edexcel_medicine', false, {
+        game: 'lobby',
+        lessonScope: 'all',
+      });
     }
   });
 

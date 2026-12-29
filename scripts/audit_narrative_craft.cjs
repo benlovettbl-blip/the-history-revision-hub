@@ -54,14 +54,23 @@ function getFloorForUnit(unitId) {
 
 const SLIP_PATTERNS = [
   ['why_meta_opener', /^Why (do|did|does)\b/i],
-  ['present_2p_slip', /\b(walk down|you find|now is|now stands|do not explain|notes prove|bone tests show)\b/i],
+  ['present_2p_slip', /\b(walk down|you find|you will|you reach|Watch the clock|now is|now stands|do not explain|notes prove|bone tests show)\b/i],
   ['colloquial_dignity', /\b(1290 Jewish exit|kids|for ages|rail hills|for want|rough jokes|jokes mocked)\b/i],
   ['uk_abbrev', /\bUK\b/],
   ['ampersand', /&/],
   ['gloss_dash', /—[^—]{3,40}—/],
-  ['imperative_prose_opener', /(?:^|[.!?]\s+)(?:Stress|Add|Compare|Notice|Consider|Remember|Picture|Imagine)\s+[A-Z]/],
+  ['imperative_prose_opener', /(?:^|[.!?]\s+)(?:Stress|Add|Compare|Notice|Consider|Remember|Picture|Imagine|Step through|Follow (?:that|one|this|the)|Forget memorising|Ask two|Look at the map)\b/i],
+  ['awkward_shorthand', /\b(sky readings|hidden pages|dry legal label|(?:London|Paris|Berlin|Moscow|Washington) told (?:him|her|them))\b/i],
   ['figurative_compression', /\b(carried voices|told a richer human tale|carried a sharp price|met doubt at the door|pages turned every|stone,\s*soil,\s*and\s*ink)\b/i],
 ];
+
+function stripQuotedSpeech(text) {
+  return String(text || '').replace(/["\u201c][^"\u201d]*["\u201d]/g, ' ');
+}
+
+const SENSORY_SCENE_NOUN_RE = /^(?:[A-Z][a-z]+(?:-[a-z]+)?\s+){0,2}(?:wax|ink|parchment|vellum|paper|quill|quills|seal|seals|chest|sea-chest|hulls|sails|oars|anchors|campfires|smoke|soot|ash|embers|woodsmoke|steam|mist|fog|rain|snow|frost|wind|winds|surf|mud|muck|filth|dust|bells|drums|boots|hooves|wheels|rails|looms|axes|chains|muskets|spears|torches|candles|candlelight|lamps|lanterns|silk|rope|canvas|pens)\b/i;
+const SENSORY_SCENE_VERB_RE = /\b(sealed|splashed|curled|clanged|tolled|rang|drummed|flickered|creaked|groaned|hissed|roared|cracked|shattered|rattled|thundered|pounded|hammered|scraped|scratched|dripped|seeped|oozed|poured|swept|whipped|howled|choked|glowed|gleamed|glinted|glittered|shimmered|blazed|drifted|hung|clung|stained|rotted|snapped|echoed|boomed|crept|slipped|lay|rose|swung|flapped|ripped|sucked|rustled|stretched|bound|bumped|lit)\b/i;
+const BACKTRACK_COVER_S2_RE = /^(?:Outwardly|Publicly|Officially|On paper|To outsiders|To the public),?\s+/i;
 
 const VERB_HINT_RX = /\b(was|were|is|are|had|have|has|did|came|went|made|built|wrote|read|left|turned|grew|rose|fell|drove|kept|held|sent|paid|lived|died|took|gave|fled|met|showed|proved|shaped|forced|pushed|pulled|passed|ruled|struck|won|lost|used|began|ended|stayed|stood|worked|carried|moved|signed|named|called|helped|fought|brought|found|opened|closed|broke|killed|saved|stopped|started|became|remained|reached|crossed|settled|created|claimed|argued|focused|depended|warned|joked|traced|pointed|stressed|seized|traded|granted|produced|challenged|sailed|steamed|captured|burned|carved|stitched|farmed|married|spoke|borrowed|invited|locked|arrested|operated|transformed|bought|rented|discharged|escaped|unloaded|relied|waited|sacked|sliced|dug|laid|packed|bent|learned|warmed|filled|buzzed|blamed|ignored|changed|explained|allowed|could|would|should|can|will|may|might)\b/i;
 
@@ -74,10 +83,16 @@ function isVerblessSloganOpener(s1) {
 
 function isAdjNounPastVerbOpener(s1) {
   const words = s1.split(/\s+/).filter(Boolean);
-  if (words.length < 10) return false;
-  // Sensory/object noun opener heuristic: 3-4 words ending in a past-tense -ed verb or lay/swept/rang/stood/flooded/rose
-  return /^(Damp|Sleek|Brass|Iron|Black|Heavy|Fire|Steaming|Cold|Warm|Thick|Grey|Bright|Pale|Deep|Soft|Loud|Quiet|Harsh|Salt|Tall|Red|Green|Dark|White|Wet|Dry)\b/i.test(s1)
-    && /\b(lay|slipped|rang|rattled|rotted|swept|warmed|rose|curled|snapped|splashed|pounded|seeped|crept|glittered|stretched|flew)\b/i.test(words.slice(0, 7).join(' '));
+  if (words.length < 7) return false;
+  const lead = words.slice(0, 9).join(' ');
+  const legacyHit = /^(Damp|Sleek|Brass|Iron|Black|Heavy|Fire|Steaming|Cold|Warm|Thick|Grey|Bright|Pale|Deep|Soft|Loud|Quiet|Harsh|Salt|Tall|Red|Green|Dark|White|Wet|Dry|Wooden|Shallow|Cheap|Secret|Empty)\b/i.test(s1)
+    && SENSORY_SCENE_VERB_RE.test(lead);
+  const broadHit = SENSORY_SCENE_NOUN_RE.test(s1) && SENSORY_SCENE_VERB_RE.test(lead);
+  return legacyHit || broadHit;
+}
+
+function hasDateAnchor(s) {
+  return /\b(1\d{3}|20\d{2}|\d{2,4}\s*(?:BC|BCE|AD|CE)|AD\s+\d+|century|1[5-9]00s)\b/i.test(s);
 }
 
 function auditUnit(unitId, { strict = false } = {}) {
@@ -123,7 +138,10 @@ function auditUnit(unitId, { strict = false } = {}) {
       }
 
       const ps = ((textStr || contentStr || '').match(/<p[^>]*>.*?<\/p>/g) || [textStr || contentStr || '']).map(stripProse);
-      const s1 = ((ps[0] || '').match(/^[^.!?]+[.!?]/) || [ps[0] || ''])[0].trim();
+      const p1 = ps[0] || '';
+      const s1 = (p1.match(/^[^.!?]+[.!?]/) || [p1])[0].trim();
+      const s1Rest = p1.slice(s1.length).trim();
+      const s2 = (s1Rest.match(/^[^.!?]+[.!?]/) || [s1Rest])[0].trim();
       const s1w = s1.split(/\s+/).filter(Boolean).length;
       if (s1w > 0 && s1w <= 8) shortHooks++;
 
@@ -133,6 +151,8 @@ function auditUnit(unitId, { strict = false } = {}) {
       }
 
       if (/[“”"]/.test(plain)) primaryQuotes++;
+      const unquotedPlain = stripQuotedSpeech(plain);
+      const isPrimary = KS1_UNITS.has(unitId) || KS2_UNITS.has(unitId);
 
       // 3. Opener & wording checks
       if (isVerblessSloganOpener(s1)) {
@@ -140,22 +160,37 @@ function auditUnit(unitId, { strict = false } = {}) {
         if (strict) errors.push(msg);
         else warnings.push(msg);
       }
+      if (!isPrimary && isAdjNounPastVerbOpener(s1) && li === 0 && bi === 0 && !hasDateAnchor(s1)) {
+        const msg = `${bLabel}: Flag [cold_sensory_unit_opener] -> "${s1}"`;
+        if (strict) errors.push(msg);
+        else warnings.push(msg);
+      }
+      if (!isPrimary && BACKTRACK_COVER_S2_RE.test(s2) && isAdjNounPastVerbOpener(s1)) {
+        const msg = `${bLabel}: Flag [inverted_reveal_backtrack] -> S1="${s1}" | S2="${s2.slice(0, 70)}"`;
+        if (strict) errors.push(msg);
+        else warnings.push(msg);
+      }
       for (const [tag, rx] of SLIP_PATTERNS) {
         if (tag === 'why_meta_opener') {
           if (rx.test(s1)) errors.push(`${bLabel}: Rhetorical "${s1.slice(0, 48)}" opener banned`);
-        } else if (rx.test(plain)) {
-          const hit = plain.match(rx)[0];
-          const msg = `${bLabel}: Flag [${tag}] -> "${hit}"`;
-          if (strict || tag === 'colloquial_dignity' || tag === 'ampersand') errors.push(msg);
-          else warnings.push(msg);
+        } else {
+          const targetText = (tag === 'present_2p_slip' || tag === 'imperative_prose_opener')
+            ? (isPrimary ? '' : unquotedPlain)
+            : plain;
+          if (targetText && rx.test(targetText)) {
+            const hit = targetText.match(rx)[0];
+            const msg = `${bLabel}: Flag [${tag}] -> "${hit}"`;
+            if (strict || tag === 'colloquial_dignity' || tag === 'ampersand') errors.push(msg);
+            else warnings.push(msg);
+          }
         }
       }
 
       // 4. Consecutive opener repetition
-      if (isAdjNounPastVerbOpener(s1)) {
+      if (!isPrimary && isAdjNounPastVerbOpener(s1)) {
         consecAdjNoun++;
-        if (consecAdjNoun >= 3) {
-          const msg = `${bLabel}: ${consecAdjNoun} consecutive [Adj+Noun]+[PastVerb] openers`;
+        if (consecAdjNoun >= 2) {
+          const msg = `${bLabel}: ${consecAdjNoun} consecutive synthetic sensory/object openers`;
           if (strict) errors.push(msg);
           else warnings.push(msg);
         }

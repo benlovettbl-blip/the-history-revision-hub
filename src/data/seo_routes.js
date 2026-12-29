@@ -103,9 +103,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'Cambridge IGCSE History (0470/0977 • Option B Core)',
     heading: 'The Twentieth Century: International Relations since 1919',
     seoTitle:
-      'Cambridge IGCSE History (0470/0977): 20th Century Core 1919–1989 | HistoryStep',
+      'Cambridge IGCSE 20th Century Core (1919–89) | Notes & PDFs',
     metaDescription:
-      'Complete Cambridge IGCSE History (0470/0977) Option B Core revision and classroom lessons covering 1919–c.1989: Treaty of Versailles, League of Nations, Hitler’s foreign policy, Cold War origins, Korea, Cuba, Vietnam, and Soviet control of Eastern Europe (1948–1989). Zero SPaG marks.',
+      'Free Cambridge IGCSE 0470/0977 revision notes, studio audio, quizzes & PDFs for 1919–89: Versailles, League of Nations, Cold War, Cuba & Vietnam.',
     priority: '0.9',
   },
   {
@@ -116,9 +116,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'Pearson Edexcel International GCSE History (4HI1/01 • Option 3)',
     heading: 'Germany: development of dictatorship, 1918–45',
     seoTitle:
-      'Pearson Edexcel International GCSE (4HI1) History: Germany 1918–45 | HistoryStep',
+      'Edexcel IGCSE Germany (1918–45) | Free Notes, Audio & PDFs',
     metaDescription:
-      'Complete Pearson Edexcel International GCSE History (4HI1/01 Option 3) revision and classroom lessons covering Germany 1918–45: Weimar Republic, Stresemann recovery, rise of Hitler, Nazi dictatorship, persecution, opposition, occupied territories, and WWII collapse. Zero SPaG marks.',
+      'Free Edexcel IGCSE 4HI1 revision notes, studio audio, quizzes & PDFs for Germany 1918–45: Weimar Republic, Hitler’s rise, Nazi rule & WWII collapse.',
     priority: '0.9',
   },
   {
@@ -129,9 +129,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'Pearson Edexcel International GCSE History (4HI1/01 • Option 6)',
     heading: 'A world divided: superpower relations, 1943–72',
     seoTitle:
-      'Pearson Edexcel International GCSE (4HI1) History: Superpower Relations 1943–72 | HistoryStep',
+      'Edexcel IGCSE Superpower Relations (1943–72) | Notes & PDFs',
     metaDescription:
-      'Complete Pearson Edexcel International GCSE History (4HI1/01 Option 6) revision and classroom lessons covering 1943–72: Tehran, Yalta, Potsdam, Truman Doctrine, Marshall Plan, Berlin Blockade, Hungary 1956, Berlin Wall, Cuba 1962, Prague Spring, Hotline, Test Ban, Nixon in China, and SALT 1. Zero SPaG marks.',
+      'Free Edexcel IGCSE 4HI1 revision notes, studio audio, quizzes & PDFs for 1943–72: Yalta, Berlin Wall, Hungary 1956, Cuban Missile Crisis & SALT 1.',
     priority: '0.9',
   },
   {
@@ -142,9 +142,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'Pearson Edexcel International GCSE History (4HI1/01 • Option 5)',
     heading: 'Dictatorship and conflict in the USSR, 1924–53',
     seoTitle:
-      'Pearson Edexcel International GCSE (4HI1) History: USSR 1924–53 | HistoryStep',
+      'Edexcel IGCSE USSR (1924–53) | Free Notes, Audio & PDFs',
     metaDescription:
-      'Complete Pearson Edexcel International GCSE History (4HI1/01 Option 5) revision and classroom lessons covering 1924–53: leadership struggle, Five-Year Plans, collectivisation, Great Purges, Cult of Stalin, Soviet life, Operation Barbarossa, Stalingrad, post-war rebuilding, and Stalin’s death. Zero SPaG marks.',
+      'Free Edexcel IGCSE 4HI1 revision notes, studio audio, quizzes & PDFs for USSR 1924–53: Stalin’s rise, Five-Year Plans, Great Purges & World War II.',
     priority: '0.9',
   },
   {
@@ -155,9 +155,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'Pearson Edexcel International GCSE History (4HI1/02 • Option A3)',
     heading: 'The USA, 1918–41',
     seoTitle:
-      'Pearson Edexcel International GCSE (4HI1) History: The USA 1918–41 | HistoryStep',
+      'Edexcel IGCSE USA (1918–41) | Free Notes, Audio & PDFs',
     metaDescription:
-      'Complete Pearson Edexcel International GCSE History (4HI1/02 Option A3) revision and classroom lessons covering 1918–41: Roaring Twenties boom, flappers, Prohibition, KKK, Wall Street Crash, Dust Bowl, First and Second New Deals, and New Deal opposition. Zero SPaG marks.',
+      'Free Edexcel IGCSE 4HI1 revision notes, studio audio, quizzes & PDFs for USA 1918–41: Roaring Twenties, Prohibition, Wall Street Crash & New Deal.',
     priority: '0.9',
   },
   {
@@ -168,9 +168,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'Pearson Edexcel International GCSE History (4HI1/02 • Option B2)',
     heading: 'Changes in medicine, c1848–c1948',
     seoTitle:
-      'Pearson Edexcel International GCSE (4HI1) History: Changes in medicine, c1848–c1948 | HistoryStep',
+      'Edexcel IGCSE Changes in Medicine (1848–1948) | Notes & PDFs',
     metaDescription:
-      'Complete Pearson Edexcel International GCSE History (4HI1/02 Option B2) revision and classroom lessons covering c1848–c1948: Simpson, Nightingale, Chadwick, John Snow, Pasteur, Koch, Lister, Ehrlich, 1875 Act, Liberal reforms, WWI surgery, penicillin, immunisation, and the 1948 NHS. Zero SPaG marks.',
+      'Free Edexcel IGCSE 4HI1 revision notes, studio audio, quizzes & PDFs for Medicine 1848–1948: Nightingale, Pasteur, Lister, WWI surgery & the NHS.',
     priority: '0.9',
   },
   {
@@ -181,9 +181,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'Pearson Edexcel International GCSE History (4HI1/02 • Option A1)',
     heading: 'The origins and course of the First World War, 1905–18',
     seoTitle:
-      'Pearson Edexcel International GCSE (4HI1) History: First World War 1905–18 | HistoryStep',
+      'Edexcel IGCSE First World War (1905–18) | Notes & PDFs',
     metaDescription:
-      'Complete Pearson Edexcel International GCSE History (4HI1/02 Option A1) revision and classroom lessons covering 1905–18: alliances, naval race, Morocco, Balkans, Sarajevo, Schlieffen Plan, trench stalemate, Verdun, Somme, Passchendaele, Jutland, U-boats, convoys, blockade, US entry, Hundred Days, and Armistice. Zero SPaG marks.',
+      'Free Edexcel IGCSE 4HI1 revision notes, studio audio, quizzes & PDFs for WWI 1905–18: alliances, trenches, Somme, Jutland, US entry & Armistice.',
     priority: '0.9',
   },
   {
@@ -194,9 +194,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'Cambridge IGCSE History (0470/0977 • Depth Study B)',
     heading: 'Germany, 1918–45',
     seoTitle:
-      'Cambridge IGCSE History (0470/0977): Germany 1918–45 | HistoryStep',
+      'Cambridge IGCSE Germany (1918–45) | Notes, Audio & PDFs',
     metaDescription:
-      'Complete Cambridge IGCSE History (0470/0977) Depth Study B revision and classroom lessons covering Germany 1918–45: Weimar Republic, Stresemann, Great Depression, Hitler’s rise and dictatorship, police state, Holocaust, resistance, daily life, and Total War collapse. Zero SPaG marks.',
+      'Free Cambridge IGCSE 0470/0977 revision notes, studio audio, quizzes & PDFs for Germany 1918–45: Weimar, Great Depression, Nazi control & collapse.',
     priority: '0.9',
   },
   {
@@ -207,9 +207,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'Cambridge IGCSE History (0470/0977 • Depth Study C)',
     heading: 'Russia, 1905–41',
     seoTitle:
-      'Cambridge IGCSE History (0470/0977): Russia 1905–41 | HistoryStep',
+      'Cambridge IGCSE Russia (1905–41) | Notes, Audio & PDFs',
     metaDescription:
-      'Complete Cambridge IGCSE History (0470/0977) Depth Study C revision and classroom lessons covering Russia 1905–41: Tsarist autocracy, 1905 Revolution, 1917 revolutions, Civil War, NEP, Stalin’s rise, Great Purges, Gulags, collectivisation, Holodomor, Five-Year Plans, and daily life. Zero SPaG marks.',
+      'Free Cambridge IGCSE 0470/0977 revision notes, studio audio, quizzes & PDFs for Russia 1905–41: Tsars, 1917 revolutions, Lenin, Stalin & Purges.',
     priority: '0.9',
   },
   {
@@ -220,9 +220,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'Cambridge IGCSE History (0470/0977 • Depth Study D)',
     heading: 'The United States, 1919–41',
     seoTitle:
-      'Cambridge IGCSE History (0470/0977): The USA 1919–41 | HistoryStep',
+      'Cambridge IGCSE USA (1919–41) | Free Notes, Audio & PDFs',
     metaDescription:
-      'Complete Cambridge IGCSE History (0470/0977) Depth Study D revision and classroom lessons covering The USA 1919–41: 1920s boom, Henry Ford, Roaring Twenties, Prohibition, intolerance, Wall Street Crash, Great Depression, Dust Bowl, Hoover, and FDR’s New Deal. Zero SPaG marks.',
+      'Free Cambridge IGCSE 0470/0977 revision notes, studio audio, quizzes & PDFs for USA 1919–41: 1920s boom, Prohibition, Crash, Depression & New Deal.',
     priority: '0.9',
   },
   {
@@ -233,9 +233,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'Cambridge IGCSE History (0470/0977 • Depth Study A)',
     heading: 'The First World War, 1914–18',
     seoTitle:
-      'Cambridge IGCSE History (0470/0977): First World War 1914–18 | HistoryStep',
+      'Cambridge IGCSE First World War (1914–18) | Notes & PDFs',
     metaDescription:
-      'Complete Cambridge IGCSE History (0470/0977) Depth Study A revision and classroom lessons covering The First World War 1914–18: Schlieffen Plan, trenches, Verdun, Somme, Passchendaele, Eastern Front, Gallipoli, Jutland, convoys, British & German home fronts, US entry, Hundred Days, and the 11 November 1918 Armistice. Zero SPaG marks.',
+      'Free Cambridge IGCSE 0470/0977 revision notes, studio audio, quizzes & PDFs for WWI 1914–18: trenches, Somme, Gallipoli, home fronts & Armistice.',
     priority: '0.9',
   },
   {
@@ -330,9 +330,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'Pearson Edexcel GCSE History (Paper 1 • Option 13)',
     heading: 'Migrants in Britain, c800–present & Notting Hill, c1948–c1970',
     seoTitle:
-      'Migrants in Britain (c800–Present) & Notting Hill | Edexcel GCSE History Paper 1 | HistoryStep',
+      'Edexcel GCSE Migrants in Britain & Notting Hill | Notes',
     metaDescription:
-      'Complete Pearson Edexcel GCSE (9–1) History Paper 1 Option 13 revision and classroom lessons for Migrants in Britain, c800–present and Notting Hill, c1948–c1970: Viking York, Flemish & Walloon weavers, Huguenots, Irish Liverpool, Jewish East End, Bristol Bus Boycott, Leicester, Windrush, Claudia Jones, and the Mangrove Nine.',
+      'Free Edexcel GCSE 1HI0/13 revision notes, studio audio, quizzes & PDFs for Migrants in Britain c800–present & Notting Hill c1948–70.',
     priority: '0.9',
   },
   {
@@ -343,9 +343,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'Pearson Edexcel GCSE History (Paper 1 • Option 12)',
     heading: 'Warfare and British society, c1250–present & London and the Second World War, 1939–45',
     seoTitle:
-      'Warfare and British Society (c1250–Present) & London WWII | Edexcel GCSE History Paper 1 | HistoryStep',
+      'Edexcel GCSE Warfare & London WWII | Free Notes & PDFs',
     metaDescription:
-      'Complete Pearson Edexcel GCSE (9–1) History Paper 1 Option 12 revision and classroom lessons for Warfare and British society, c1250–present and London and the Second World War, 1939–45: Falkirk, Agincourt, New Model Army, Naseby, Waterloo, Balaclava, Cardwell, the Somme, Iraq 2003, and the London Blitz.',
+      'Free Edexcel GCSE 1HI0/12 revision notes, studio audio, quizzes & PDFs for Warfare c1250–present & London in the Second World War 1939–45.',
     priority: '0.9',
   },
   {
@@ -356,9 +356,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'Pearson Edexcel GCSE History (Paper 2 • Option B3)',
     heading: 'Henry VIII and his Ministers, 1509–40',
     seoTitle:
-      'Henry VIII & his Ministers (1509–40) | Edexcel GCSE History Paper 2 | HistoryStep',
+      'Edexcel GCSE Henry VIII & Ministers (1509–40) | Notes & PDFs',
     metaDescription:
-      'Complete Pearson Edexcel GCSE (9–1) History Paper 2 Option B3 revision and classroom lessons for Henry VIII and his Ministers, 1509–40: Cardinal Wolsey, Amicable Grant, Treaty of London, Catherine of Aragon, Break with Rome, Thomas Cromwell, Dissolution of the Monasteries, and Pilgrimage of Grace.',
+      'Free Edexcel GCSE revision notes, studio audio, quizzes & PDFs for Henry VIII 1509–40: Wolsey, Break with Rome, Cromwell & Dissolution.',
     priority: '0.9',
   },
   {
@@ -369,9 +369,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'Pearson Edexcel GCSE History (Paper 2 • Option B2)',
     heading: 'The reigns of King Richard I and King John, 1189–1216',
     seoTitle:
-      'King Richard I & King John (1189–1216) | Edexcel GCSE History Paper 2 | HistoryStep',
+      'Edexcel GCSE Richard & John (1189–1216) | Notes & PDFs',
     metaDescription:
-      'Complete Pearson Edexcel GCSE (9–1) History Paper 2 Option B2 revision and classroom lessons for King Richard I and King John, 1189–1216: feudal society, medieval towns, antisemitism, Third Crusade, Richard’s ransom, loss of Normandy, Papal Interdict, Battle of Bouvines, Magna Carta, and the First Barons’ War.',
+      'Free Edexcel GCSE revision notes, studio audio, quizzes & PDFs for Richard I & John 1189–1216: Third Crusade, Normandy, Magna Carta & Barons’ War.',
     priority: '0.9',
   },
   {
@@ -504,9 +504,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'Cambridge OCR GCSE Ancient History (J198/01 • Section A)',
     heading: 'The Persian Empire, 559–465 BC',
     seoTitle:
-      'The Persian Empire (559–465 BC) | OCR GCSE Ancient History J198/01 Revision | HistoryStep',
+      'OCR GCSE Ancient History: Persian Empire | Notes & Sources',
     metaDescription:
-      'Accessible Cambridge OCR GCSE (9–1) Ancient History J198/01 revision and lessons for The Persian Empire, 559–465 BC: Cyrus the Great, Cambyses II, Darius I, Xerxes I, unseen passage drills, and green-quoted full-mark model answers.',
+      'Free OCR GCSE J198/01 revision for The Persian Empire (559–465 BC): Cyrus, Cambyses, Darius, Xerxes, prescribed sources, audio & model answers.',
     priority: '0.9',
   },
   {
@@ -517,9 +517,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'Cambridge OCR GCSE Ancient History (J198/01 • Section D)',
     heading: 'Alexander the Great, 356–323 BC',
     seoTitle:
-      'Alexander the Great (356–323 BC) | OCR GCSE Ancient History J198 Prescribed Sources & Revision | HistoryStep',
+      'OCR GCSE Ancient History: Alexander the Great | Notes',
     metaDescription:
-      'Interactive Cambridge OCR GCSE (9–1) Ancient History J198/01 Depth Study for Alexander the Great, 356–323 BC—modern-English prescribed set sources (Plutarch, Arrian, Diodorus), 3D coin hotspots, and green-quoted WAGOLLs.',
+      'Free OCR GCSE J198/01 revision for Alexander the Great (356–323 BC): set sources (Plutarch, Arrian, Diodorus), studio audio, quizzes & model answers.',
     priority: '0.9',
   },
   {
@@ -530,9 +530,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'Cambridge OCR GCSE Ancient History (J198/02 • Section A)',
     heading: 'The Foundations of Rome: From Kingship to Republic, 753–440 BC',
     seoTitle:
-      'The Foundations of Rome (753–440 BC) | OCR GCSE Ancient History J198/02 Revision | HistoryStep',
+      'OCR GCSE Ancient History: Foundations of Rome | Notes',
     metaDescription:
-      'Complete Cambridge OCR GCSE (9–1) Ancient History J198/02 Longer Period Study for The Foundations of Rome, 753–440 BC: Legendary Kings, Etruscan Tarquins, Early Republic, Conflict of the Orders, and Myth vs Archaeology.',
+      'Free OCR GCSE J198/02 revision for Foundations of Rome (753–440 BC): Kings, Tarquins, Early Republic, Conflict of the Orders, sources & audio.',
     priority: '0.9',
   },
   {
@@ -543,9 +543,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'Cambridge OCR GCSE Ancient History (J198/02 • Section C)',
     heading: 'Cleopatra: Rome and Egypt, 69–30 BC',
     seoTitle:
-      'Cleopatra: Rome & Egypt (69–30 BC) | OCR GCSE Ancient History J198 Prescribed Sources & Revision | HistoryStep',
+      'OCR GCSE Ancient History: Cleopatra (69–30 BC) | Notes',
     metaDescription:
-      'Interactive Cambridge OCR GCSE (9–1) Ancient History J198/02 Depth Study for Cleopatra: Rome and Egypt, 69–30 BC—modern-English prescribed set sources, Ptolemaic & Roman coinage hotspots, and green-quoted WAGOLLs.',
+      'Free OCR GCSE J198/02 revision for Cleopatra: Rome & Egypt (69–30 BC): prescribed sources, coins, studio audio, quizzes & full-mark model answers.',
     priority: '0.9',
   },
 
@@ -582,9 +582,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 3 Thematic Study',
     heading: 'Water, Public Health & Sanitation Through Time',
     seoTitle:
-      'Water and Sanitation Through Time | KS3 Thematic History Lessons & Revision | HistoryStep',
+      'KS3 Water & Sanitation Through Time | Lessons & Quizzes',
     metaDescription:
-      'Interactive UK Key Stage 3 thematic History unit tracing water and public health from Roman aqueducts and medieval monasteries to John Snow’s 1854 cholera map, the Great Stink, and Joseph Bazalgette’s London sewers.',
+      'Free KS3 History lessons, studio audio, primary sources & quizzes on public health: Roman aqueducts, John Snow’s cholera map & Bazalgette’s sewers.',
     priority: '0.85',
   },
   {
@@ -600,9 +600,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 3 History',
     heading: 'The First British Empire: Slavery, Resistance & Abolition (1600–1838)',
     seoTitle:
-      'First British Empire: Slavery, Resistance & Abolition (1600–1838) | KS3 History | HistoryStep',
+      'KS3 First British Empire & Abolition (1600–1838) | Lessons',
     metaDescription:
-      'Interactive UK Key Stage 3 History lessons, archival sources, audio read-alouds, and retrieval quizzes on the First British Empire (1600–1838): Mughal Bengal, the Transatlantic Slave Trade & Zong Trial, Queen Nanny’s Maroons, the American Revolution, the Haitian Revolution, 1807 Abolition, and 1833–1838 Emancipation.',
+      'Free KS3 History lessons, primary sources, audio & quizzes on the First British Empire (1600–1838): slavery, resistance, Haiti & 1807–38 abolition.',
     priority: '0.85',
   },
   {
@@ -613,9 +613,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 3 History',
     heading: 'The Industrial Revolution: Steam, Labour & Protest (1750–1872)',
     seoTitle:
-      'The Industrial Revolution (1750–1872) | KS3 History Lessons & Revision | HistoryStep',
+      'KS3 Industrial Revolution (1750–1872) | Lessons & Quizzes',
     metaDescription:
-      'Interactive UK Key Stage 3 History lessons, primary sources, studio audio read-alouds, and retrieval quizzes on Britain’s Industrial Revolution (1750–1872): steam power, factory conditions, Peterloo, Chartism, and democratic reform.',
+      'Free KS3 History lessons, studio audio, primary sources & quizzes on Britain’s Industrial Revolution: steam power, factories, Peterloo & Chartism.',
     priority: '0.85',
   },
   {
@@ -626,9 +626,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 3 History',
     heading: 'The Second British Empire & Decolonisation (1783–1965)',
     seoTitle:
-      'The Second British Empire & Decolonisation (1783–1965) | KS3 History | HistoryStep',
+      'KS3 Second British Empire & Decolonisation | Lessons',
     metaDescription:
-      'Interactive UK Key Stage 3 History lessons, primary sources, and retrieval quizzes on the Second British Empire and Decolonisation (1783–1965): Portsmouth naval supremacy, Indian de-industrialisation, the 1857 Rebellion, the Scramble for Africa, Naoroji’s Drain of Wealth, India 1947 Partition, the 1956 Suez Crisis, and Africa’s Wind of Change.',
+      'Free KS3 History lessons, primary sources, audio & quizzes on Empire & Decolonisation (1783–1965): India 1857, Scramble for Africa, Partition & Suez.',
     priority: '0.85',
   },
   {
@@ -675,9 +675,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 3 History',
     heading: 'Interwar Dictatorships & The Second World War (1919–1945)',
     seoTitle:
-      'Interwar Dictatorships & WWII (1919–1945) | KS3 History Lessons, Sources & Revision | HistoryStep',
+      'KS3 Interwar Dictatorships & WWII (1919–45) | Lessons',
     metaDescription:
-      'Interactive UK Key Stage 3 History lessons, primary sources, audio read-alouds, and retrieval quizzes on Interwar Dictatorships and the Second World War (1919–1945): collapse of democracy, appeasement, 1940 survival, Stalingrad, El Alamein, D-Day, Commonwealth forces, and Pacific 1945.',
+      'Free KS3 History lessons, primary sources, audio & quizzes on Interwar Europe & WWII: dictatorships, appeasement, 1940, Stalingrad, D-Day & Pacific.',
     priority: '0.85',
   },
   {
@@ -688,9 +688,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 3 History',
     heading: 'Migration to Britain Through Time (c. AD 43–1905)',
     seoTitle:
-      'Migration to Britain (c. AD 43–1905) | KS3 History Lessons & Sources | HistoryStep',
+      'KS3 Migration to Britain (AD 43–1905) | Lessons & Sources',
     metaDescription:
-      'Interactive Year 7 UK Key Stage 3 History lessons, primary sources, Natural Earth GIS maps, and Core KS3 workbooks covering Roman frontier diversity, medieval arrivals, Black Tudors, Huguenots, Equiano, Sancho, Ayahs, Lascars, Irish Famine, East End Jewish refugees, and the 1905 Aliens Act.',
+      'Free KS3 History lessons, primary sources, audio & workbooks on Migration to Britain: Romans, Black Tudors, Huguenots, Irish Famine & East End.',
     priority: '0.85',
   },
   {
@@ -701,9 +701,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 3 History',
     heading: 'A World Turned Upside Down: Stuarts, Civil War, Witchcraft & 1689 (1603–1689)',
     seoTitle:
-      'Stuarts, Civil War, Witchcraft & 1689 | KS3 History Lessons & Sources | HistoryStep',
+      'KS3 Stuarts, English Civil War & 1689 | Lessons & Sources',
     metaDescription:
-      'Interactive Year 8 UK Key Stage 3 History lessons, primary sources, and Natural Earth GIS maps across the Three Kingdoms (Scotland, Ireland, and England): James VI & I, Gunpowder Plot, Civil War, Levellers, Witchcraft Trials, Cromwell in Ireland, Plague, Fire, and the 1689 Bill of Rights.',
+      'Free KS3 History lessons, primary sources, audio & quizzes on 1603–1689: Gunpowder Plot, English Civil War, witchcraft, Cromwell, Plague & Fire.',
     priority: '0.85',
   },
   {
@@ -714,9 +714,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 3 History',
     heading: 'Local History Detective Toolkit: Landscapes, Archives & Public Memory',
     seoTitle:
-      'KS3 Local History Detective Toolkit | Maps, Census, Oral History & Monuments | HistoryStep',
+      'KS3 Local History Detective Toolkit | Maps, Census & Audio',
     metaDescription:
-      'Modular Years 7–9 KS3 local history toolkit using five real UK regional exemplars — Milton Keynes, Dundee, Belfast, Cardiff’s Butetown, and Bristol alongside Edinburgh — paired with zero-server ?town=/?school= customisation and free five-minute UK archive tools.',
+      'Free KS3 local history toolkit using real UK town studies, historic maps, census records, oral history & monuments — customisable for any area.',
     priority: '0.85',
   },
   {
@@ -727,9 +727,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 3 History',
     heading: 'Before 1066: Thinking Like a Historian & Early Britain',
     seoTitle:
-      'Before 1066 | KS3 Year 7 History Induction, Iron Age, Romans, Anglo-Saxons & Vikings | HistoryStep',
+      'KS3 Before 1066: Iron Age, Romans & Vikings | Lessons',
     metaDescription:
-      'Year 7 Autumn 1 KS3 History induction teaching chronology, provenance, inference, interpretations, and significance through the Battersea Shield, Bath curse tablets, Sutton Hoo, Offa’s gold dinar, Alfred and Æthelflæd, Cnut’s North Sea Empire, and Emma of Normandy’s England on 5 January 1066.',
+      'Free Year 7 KS3 History lessons, primary sources, audio & quizzes on early Britain: Iron Age, Roman Bath, Sutton Hoo, Alfred, Æthelflæd & Cnut.',
     priority: '0.85',
   },
   {
@@ -740,9 +740,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 3 History',
     heading: 'Medieval Lives, Faith, Women & Divided Kingdoms (1100–1485)',
     seoTitle:
-      'Medieval Lives & Wars (1100–1485) | KS3 Year 7 Faith, Women, Four Nations & Bosworth | HistoryStep',
+      'KS3 Medieval Lives & Wars (1100–1485) | Lessons & Sources',
     metaDescription:
-      'Year 7 KS3 History closing Ofsted’s missing 15th century: parish calendars and church-ales, Eleanor of Aquitaine, Margery Kempe and Margaret Paston, Wales and Scotland (Cyfraith Hywel, Bannockburn, Arbroath, Glyndŵr), Agincourt and Joan of Arc, and Bosworth 1485 archaeology.',
+      'Free Year 7 KS3 History lessons, primary sources, audio & quizzes: medieval faith, women, Wales & Scotland, Agincourt, Joan of Arc & Bosworth 1485.',
     priority: '0.85',
   },
   {
@@ -753,9 +753,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 3 History',
     heading: 'Gunpowder & Oceanic Empires (c. 1450–1750)',
     seoTitle:
-      'Gunpowder & Oceanic Empires (c. 1450–1750) | KS3 Year 8 Ottomans, Mughals, Ming–Qing & Americas | HistoryStep',
+      'KS3 Gunpowder & Oceanic Empires (1450–1750) | Lessons',
     metaDescription:
-      'Year 8 KS3 History global depth unit: Ottoman Istanbul & Hurrem Sultan, Mughal India under Akbar & Nur Jahan before British rule, Ming–Qing China & silver flows, Gutenberg’s press & Islamic-to-European science, Aztec & Inca worlds, and why Asia led world output in 1700.',
+      'Free Year 8 KS3 History global lessons, sources & quizzes: Ottoman Istanbul, Mughal India, Ming–Qing China, Gutenberg’s press & Aztec/Inca empires.',
     priority: '0.85',
   },
   {
@@ -766,9 +766,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 3 History',
     heading: 'Revolutions of the East: Russia & China (1900–1976)',
     seoTitle:
-      'Revolutions of the East: Russia & China (1900–1976) | KS3 Year 9 Russian & Chinese Revolutions | HistoryStep',
+      'KS3 Russian & Chinese Revolutions (1900–76) | Lessons',
     metaDescription:
-      'Year 9 KS3 History comparative depth unit: 1917 Russian Revolutions, Stalin’s Five-Year Plans, collectivisation & the Holodomor, fall of the Qing & Mao’s 1949 victory, China’s 1950 Marriage Law & Great Leap Forward, Cultural Revolution youth, and comparing revolution from above and below.',
+      'Free Year 9 KS3 History comparative lessons, sources & quizzes: 1917 Russia, Stalin’s USSR, Mao’s 1949 China, Great Leap Forward & Cultural Revolution.',
     priority: '0.85',
   },
   {
@@ -779,9 +779,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 3 History',
     heading: 'The Medieval World Connected: Baghdad, Silk Roads, Crusades & Mali (c. 900–1500)',
     seoTitle:
-      'The Medieval World Connected (c. 900–1500) | KS3 History Lessons & Sources | HistoryStep',
+      'KS3 The Medieval World Connected (900–1500) | Lessons',
     metaDescription:
-      'Interactive UK Key Stage 3 History enquiries, primary sources, audio read-alouds, and Core KS3 workbooks on Baghdad, Cairo & Córdoba, Silk Roads & Monsoon Seas, the Crusades & Outremer, Mansa Musa’s Mali, Songhai, Benin, and Great Zimbabwe.',
+      'Free KS3 History lessons, primary sources, audio & workbooks on Baghdad, Silk Roads, the Crusades, Mansa Musa’s Mali, Benin & Great Zimbabwe.',
     priority: '0.85',
   },
   {
@@ -792,9 +792,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 3 History',
     heading: 'Age of Revolutions & Votes for Women (1789–1928)',
     seoTitle:
-      'Age of Revolutions & Votes for Women (1789–1928) | KS3 History Lessons & Sources | HistoryStep',
+      'KS3 Age of Revolutions & Suffragettes (1789–1928) | Lessons',
     metaDescription:
-      'Interactive UK Key Stage 3 History enquiries, primary sources, audio tours, and Core KS3 workbooks on the French Revolution, 1794 Abolition, Napoleon, 1830–1848 barricades, Chartism, Suffragists, Suffragettes, and Equal Franchise 1928.',
+      'Free KS3 History lessons, primary sources, audio & workbooks: French Revolution, Napoleon, 1848, Chartism, Suffragists, Suffragettes & 1928 vote.',
     priority: '0.85',
   },
   {
@@ -805,9 +805,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 3 Mandatory Study',
     heading: 'The Shoah (The Holocaust, 1933–1945)',
     seoTitle:
-      'The Shoah (The Holocaust, 1933–1945) | KS3 History Lessons & Primary Sources | HistoryStep',
+      'KS3 The Shoah (Holocaust, 1933–45) | Lessons & Sources',
     metaDescription:
-      'Historical enquiry for UK Key Stage 3 History on the Shoah (Holocaust): pre-war Jewish life across Europe, Nazi persecution, ghettoisation, the Final Solution, Jewish resistance, liberation, and survivor testimony.',
+      'Free KS3 History lessons & primary sources on the Shoah (Holocaust): pre-war Jewish life, persecution, ghettos, resistance, liberation & testimony.',
     priority: '0.85',
   },
   {
@@ -830,9 +830,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 3 History',
     heading: 'Rights, Protest & Post-War Britain (1900–Present)',
     seoTitle:
-      'Rights, Protest & Post-War Britain (1900–Present) | KS3 History Revision | HistoryStep',
+      'KS3 Rights, Protest & Post-War Britain | Lessons & Quizzes',
     metaDescription:
-      'Interactive UK Key Stage 3 History lessons, primary sources, audio read-alouds, and retrieval quizzes on Modern & Post-War Britain: Suffragettes, creation of the Welfare State and NHS, the Windrush generation, and civil rights.',
+      'Free KS3 History lessons, studio audio, primary sources & quizzes on Modern Britain: Suffragettes, Welfare State, NHS, Windrush & civil rights.',
     priority: '0.85',
   },
   {
@@ -843,9 +843,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 3 History (Year 9)',
     heading: 'US Civil Rights & Global Protest (1954–1968)',
     seoTitle:
-      'US Civil Rights & Global Protest (1954–1968) | KS3 History Revision | HistoryStep',
+      'KS3 US Civil Rights & Global Protest (1954–68) | Lessons',
     metaDescription:
-      'Interactive Year 9 KS3 History lessons, primary sources, Edge Neural audio, and retrieval quizzes on US Civil Rights (1954–1968): Jim Crow, Brown v. Board, Montgomery Bus Boycott, Sit-Ins, Birmingham, Selma, Black Power, and Britain’s 1963 Bristol Bus Boycott.',
+      'Free Year 9 KS3 History lessons, audio, primary sources & quizzes: Jim Crow, Montgomery, Sit-Ins, Selma, Black Power & the Bristol Bus Boycott.',
     priority: '0.85',
   },
 
@@ -938,9 +938,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 2 Primary History',
     heading: 'Stone Age to Iron Age Britain — Hunter-Gatherers to Hillforts (c. 800,000 BC–AD 43)',
     seoTitle:
-      'KS2 Stone Age to Iron Age Britain | Skara Brae, Stonehenge, Must Farm & Hillforts | HistoryStep',
+      'KS2 Stone Age to Iron Age Britain | Lessons, Audio & Quiz',
     metaDescription:
-      'Age-calibrated UK Key Stage 2 Primary History lessons, classroom textbook, pupil workbook, and retrieval quizzes for Stone Age to Iron Age Britain: Doggerland, Star Carr, Skara Brae, Stonehenge, the Amesbury Archer, Must Farm, and Maiden Castle.',
+      'Free KS2 Primary History lessons, audio stories, textbook & quizzes for Stone Age to Iron Age Britain: Skara Brae, Stonehenge, Must Farm & hillforts.',
     priority: '0.85',
   },
   {
@@ -951,9 +951,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 2 Primary History',
     heading: 'The Romans in Britain: Invasion, Resistance & Legacy (55 BC–AD 410)',
     seoTitle:
-      'KS2 Romans in Britain | Primary History Lessons, Artefacts & Quizzes | HistoryStep',
+      'KS2 Romans in Britain | Free Primary Lessons, Audio & Quiz',
     metaDescription:
-      'Age-calibrated UK Key Stage 2 Primary History lessons, commercial-safe museum artefacts, dual-scaffolded worksheets, and retrieval quizzes for Roman Britain: Iron Age Celts, Claudius AD 43, Boudicca, Hadrian\'s Wall, Vindolanda, Roman Baths, and Roman Legacy.',
+      'Free KS2 Primary History lessons, audio stories, museum sources & quizzes for Roman Britain: Claudius AD 43, Boudicca, Hadrian’s Wall & Roman Baths.',
     priority: '0.85',
   },
   {
@@ -964,9 +964,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 2 Primary History',
     heading: 'Anglo-Saxons & Vikings — Struggle for the Kingdom of England (AD 410–1066)',
     seoTitle:
-      'KS2 Anglo-Saxons & Vikings (AD 410–1066) | Sutton Hoo, Lindisfarne, Alfred the Great & 1066 | HistoryStep',
+      'KS2 Anglo-Saxons & Vikings (410–1066) | Lessons & Quizzes',
     metaDescription:
-      'Complete UK Key Stage 2 Primary History lessons, classroom textbook, pupil workbook, and retrieval quizzes for Anglo-Saxons and Vikings (AD 410–1066): West Stow, Sutton Hoo, Lindisfarne AD 793, Alfred the Great, Jorvik, Athelstan, Cnut, and 1066.',
+      'Free KS2 Primary History lessons, audio stories, textbook & quizzes for Anglo-Saxons & Vikings: Sutton Hoo, Lindisfarne, Alfred the Great & 1066.',
     priority: '0.85',
   },
   {
@@ -977,9 +977,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 2 Primary History',
     heading: 'World War II & The Home Front (1939–1945)',
     seoTitle:
-      'KS2 World War II & The Home Front | Primary History Lessons, Audio & Quizzes | HistoryStep',
+      'KS2 World War II & The Home Front | Lessons, Audio & Quiz',
     metaDescription:
-      'Age-calibrated UK Key Stage 2 Primary History lessons, studio audio read-aloud stories, authentic visual sources, and retrieval quizzes for World War II: Evacuation, the Blitz, Rationing, Battle of Britain, Kindertransport, and VE Day.',
+      'Free KS2 Primary History lessons, studio audio stories, real wartime sources & quizzes for WWII: Evacuation, the Blitz, Rationing & VE Day.',
     priority: '0.85',
   },
   {
@@ -990,9 +990,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 2 Primary History',
     heading: 'Ancient Egypt — The River Nile, Pyramids, Pharaohs & The Afterlife (c. 3100–30 BC)',
     seoTitle:
-      'KS2 Ancient Egypt | River Nile, Giza Pyramids, Hieroglyphs & Tutankhamun | HistoryStep',
+      'KS2 Ancient Egypt | Free Primary Lessons, Audio & Quizzes',
     metaDescription:
-      'Complete UK Key Stage 2 Primary History lessons, classroom textbook, pupil workbook, and retrieval quizzes for Ancient Egypt (c. 3100–30 BC): River Nile, Giza Pyramids, Rosetta Stone, Mummies, Hatshepsut, Ramesses II, Tutankhamun, and Cleopatra.',
+      'Free KS2 Primary History lessons, audio stories, textbook & quizzes for Ancient Egypt: River Nile, Giza Pyramids, hieroglyphs, mummies & Tutankhamun.',
     priority: '0.85',
   },
   {
@@ -1003,9 +1003,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 2 Primary History',
     heading: 'Ancient Greece — City-States, Democracy, Myths & Lasting Legacy (c. 800–146 BC)',
     seoTitle:
-      'KS2 Ancient Greece | Athens vs Sparta, Olympic Games, Myths & Legacy | HistoryStep',
+      'KS2 Ancient Greece | Free Primary Lessons, Audio & Quizzes',
     metaDescription:
-      'Complete UK Key Stage 2 Primary History lessons, classroom textbook, pupil workbook, and retrieval quizzes for Ancient Greece (c. 800–146 BC): Poleis, Athens vs Sparta, 776 BC Olympics, Marathon, Salamis, Socrates, Hippocrates, and Alexander the Great.',
+      'Free KS2 Primary History lessons, audio stories, textbook & quizzes for Ancient Greece: Athens vs Sparta, Olympic Games, Marathon, myths & legacy.',
     priority: '0.85',
   },
   {
@@ -1016,9 +1016,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 2 Primary History',
     heading: 'Early Islamic Civilisation — Round City of Baghdad, Silk Roads & House of Wisdom (c. AD 750–1258)',
     seoTitle:
-      'KS2 Early Islamic Civilisation (Baghdad c. AD 900) | House of Wisdom & Silk Roads | HistoryStep',
+      'KS2 Early Islamic Civilisation (Baghdad) | Lessons & Quiz',
     metaDescription:
-      'Complete UK Key Stage 2 Primary History lessons, classroom textbook, pupil workbook, and retrieval quizzes for Early Islamic Civilisation c. AD 900: Round City of Baghdad, House of Wisdom, al-Khwarizmi, Astrolabes, Silk Roads, and Viking Dirhams.',
+      'Free KS2 Primary History lessons, audio stories, textbook & quizzes for Baghdad c. AD 900: Round City, House of Wisdom, al-Khwarizmi & Silk Roads.',
     priority: '0.85',
   },
   {
@@ -1029,9 +1029,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 2 Primary History',
     heading: 'The Ancient Maya — Rainforest Cities, Calendar Maths, Cacao & Pok-ta-Pok (c. 2000 BC–AD 1500)',
     seoTitle:
-      'KS2 Ancient Maya Civilisation | Tikal, Palenque, Glyphs, Cacao & Chichén Itzá | HistoryStep',
+      'KS2 Ancient Maya Civilisation | Lessons, Audio & Quizzes',
     metaDescription:
-      'Complete UK Key Stage 2 Primary History lessons, classroom textbook, pupil workbook, and retrieval quizzes for the Ancient Maya: Rainforest Cenotes, King Pakal, Maya Glyphs & Zero, Cacao, Pok-ta-Pok, Chichén Itzá, and Living Maya Today.',
+      'Free KS2 Primary History lessons, audio stories, textbook & quizzes for the Ancient Maya: Tikal, King Pakal, glyphs & zero, cacao & Chichén Itzá.',
     priority: '0.85',
   },
   {
@@ -1042,9 +1042,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 2 Primary History',
     heading: 'Crime and Punishment Through Time — Roman Courts to Modern Forensics (AD 43–Present)',
     seoTitle:
-      'KS2 Crime & Punishment Through Time | Roman Law, Saxon Wergild, 1829 Peelers & DNA | HistoryStep',
+      'KS2 Crime & Punishment Through Time | Lessons & Quizzes',
     metaDescription:
-      'Complete UK Key Stage 2 Primary History lessons, classroom textbook, pupil workbook, and retrieval quizzes for Crime and Punishment Through Time (AD 43–Present): Roman Bath curse tablets, Anglo-Saxon wergild, 1215 Magna Carta, Guy Fawkes, the Bloody Code, Elizabeth Fry, 1829 Peelers, and 1984 DNA.',
+      'Free KS2 Primary History lessons, audio stories, textbook & quizzes: Roman law, Saxon wergild, Magna Carta, Bloody Code, 1829 Peelers & DNA.',
     priority: '0.85',
   },
   {
@@ -1055,9 +1055,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 2 Primary History',
     heading: 'The Kingdom of Benin — Rainforest Earthworks, Royal Oba Court & Master Bronzes (c. AD 900–1897)',
     seoTitle:
-      'KS2 Kingdom of Benin (c. AD 900–1897) | Oba Ewuare, Benin Bronzes & Queen Idia | HistoryStep',
+      'KS2 Kingdom of Benin (AD 900–1897) | Lessons & Quizzes',
     metaDescription:
-      'Complete UK Key Stage 2 Primary History lessons, classroom textbook, pupil workbook, and retrieval quizzes for the Kingdom of Benin (southern Nigeria): Ogiso earthworks, Oba Ewuare, Igun lost-wax brass plaques, Queen Mother Idia, Portuguese trade, 1897 invasion, and modern restitution.',
+      'Free KS2 Primary History lessons, audio stories, textbook & quizzes for the Kingdom of Benin: Oba Ewuare, Benin Bronzes, Queen Idia & 1897.',
     priority: '0.85',
   },
   {
@@ -1068,9 +1068,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 2 Primary History',
     heading: 'Victorian Britain — Steam Railways, Factories, Workhouses & Classrooms (1837–1901)',
     seoTitle:
-      'KS2 Victorian Britain (1837–1901) | Railways, Child Labour, Workhouses & Schools | HistoryStep',
+      'KS2 Victorian Britain (1837–1901) | Lessons, Audio & Quiz',
     metaDescription:
-      'Complete UK Key Stage 2 Primary History lessons, classroom textbook, pupil workbook, and retrieval quizzes for Victorian Britain (1837–1901): Queen Victoria, Brunel’s railways, Penny Black, cotton mills, coal mines, Workhouses, Lord Shaftesbury, Dr Barnardo, Board Schools, and the 1851 Great Exhibition.',
+      'Free KS2 Primary History lessons, audio stories, textbook & quizzes for Victorian Britain: railways, child labour, workhouses, schools & 1851.',
     priority: '0.85',
   },
   {
@@ -1081,9 +1081,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 2 Primary & KS2–KS3 Bridge Local History',
     heading: 'History on Our Doorstep — Local History Detective Toolkit (Roman Towns to Living Memory)',
     seoTitle:
-      'KS2 & KS3-Bridge Local History Study | Place-Names, OS Maps, High Streets, Census & War Memorials | HistoryStep',
+      'KS2 Local History Study Toolkit | Maps, Census & Quizzes',
     metaDescription:
-      'Complete UK Key Stage 2 & KS3-Bridge Local History Toolkit, classroom textbook, pupil workbook (incl. B&W Structured Spine KS3-Bridge edition), and retrieval quizzes: Roman, Saxon & Viking place-names, 1880s Ordnance Survey maps, Tudor to Victorian High Streets, 1881 Census & School Logbooks, canals & stations, CWGC War Memorials, and oral history.',
+      'Free KS2 local history lessons, textbook & quizzes: place-names, 1880s OS maps, Victorian High Streets, 1881 Census, war memorials & oral history.',
     priority: '0.85',
   },
 ];
@@ -1514,7 +1514,7 @@ export function resolveReadingPathname(pathname, dbMap = null) {
 export const LIBRARY_HUB_SEO = {
   slug: 'library',
   priority: '0.90',
-  seoTitle: 'The Library — KS2 & KS3 History Read-Aloud Stories & Audio Companions | HistoryStep',
+  seoTitle: 'The Library: KS2 & KS3 History Audio Stories | HistoryStep',
   heading: 'The Library — Stories & Voices Through Time',
   metaDescription:
     'Browse 173 British-voiced KS2 & KS3 history read-aloud stories and 28 printable Anthology PDFs from Prehistory to the 20th Century — zero login required.',

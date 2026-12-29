@@ -29,6 +29,7 @@ function escapeHtml(value = '') {
 
 export function renderEscapeBrandBarHTML({
   eraTag = 'HISTORY ESCAPE ROOM',
+  seriesLabel = 'Official Escape Room',
   locksCracked = 0,
   totalLocks = 4,
   extraBadge = '',
@@ -49,7 +50,7 @@ export function renderEscapeBrandBarHTML({
         <span class="hh-er-crest" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></span>
         <div class="hh-er-wordmark-wrap">
           <span class="hh-er-hub-name">HistoryStep</span>
-          <span class="hh-er-series-sub">Research Labs &bull; In Testing</span>
+          <span class="hh-er-series-sub">${escapeHtml(seriesLabel)}</span>
         </div>
         <span class="hh-er-brand-divider" aria-hidden="true"></span>
         <span class="hh-er-era-pill"><i class="fa-solid fa-key" aria-hidden="true"></i> ${eraTag}</span>
@@ -67,7 +68,7 @@ export function renderEscapeBrandBarHTML({
   `;
 }
 
-export function renderEscapeCoverSealHTML(seriesLabel = 'HISTORYSTEP RESEARCH LABS • IN TESTING') {
+export function renderEscapeCoverSealHTML(seriesLabel = 'HISTORYSTEP • OFFICIAL ESCAPE ROOM') {
   return `
     <div class="hh-er-cover-seal">
       <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
@@ -683,6 +684,10 @@ export function bindEscapeA11yDelegation(
       if (wrap) {
         const willOpen = !wrap.classList.contains('is-open');
         closeGlossaries(wrap);
+        if (willOpen) {
+          const rect = wrap.getBoundingClientRect();
+          wrap.classList.toggle('is-align-right', rect.left + 310 > window.innerWidth - 12);
+        }
         wrap.classList.toggle('is-open', willOpen);
         glossaryBtn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
       }
@@ -1182,6 +1187,7 @@ const COMPLETION_LABELS = {
   nudge: { text: 'Archivist Nudge', cls: 'is-nudge' },
   modelled: { text: 'Worked Example', cls: 'is-modelled' },
   guided: { text: 'Guided Walkthrough', cls: 'is-guided' },
+  pending: { text: 'Not Completed Yet', cls: 'is-pending' },
 };
 
 export function renderAutomatedSelfDebriefHTML({
@@ -1194,17 +1200,24 @@ export function renderAutomatedSelfDebriefHTML({
   revisionCard = {},
   verificationPhrase = '',
   verificationSlotLabel = 'OFFICIAL ESCAPE VERIFICATION PHRASE',
+  unitBridge = null,
   savedResponse = '',
   selectedChoice = '',
   submitted = false,
   selfChecks = [],
 } = {}) {
-  const isGcse = String(stageMode).toLowerCase() !== 'ks3';
+  const isGcse = !['ks1', 'ks2', 'ks3'].includes(String(stageMode).toLowerCase());
   const stageRows = Array.isArray(telemetry.stages) ? telemetry.stages : [];
+  const completedRows = stageRows.filter((s) => s.completed);
+  const allComplete = stageRows.length > 0 && completedRows.length === stageRows.length;
   const strengthsText =
     Array.isArray(telemetry.strengths) && telemetry.strengths.length > 0
       ? `Strong independent/scaffolded reasoning on: ${telemetry.strengths.join(', ')}.`
-      : 'Completed the full historical investigation and reviewed every evidence file.';
+      : allComplete
+        ? 'Completed the full historical investigation and reviewed every evidence file.'
+        : completedRows.length > 0
+          ? `Progress saved on ${completedRows.length} of ${stageRows.length} stages — finish the remaining locks to earn your full report.`
+          : 'No locks completed yet — return to any stage above to investigate and unlock it.';
   const misconceptionText = telemetry.topMisconception
     ? `Check again: ${telemetry.topMisconception}`
     : 'No repeated misconception flags recorded across your investigation.';
@@ -1214,7 +1227,9 @@ export function renderAutomatedSelfDebriefHTML({
       <div class="hh-er-mastery-strip">
         ${stageRows
           .map((s) => {
-            const meta = COMPLETION_LABELS[s.completionMode] || COMPLETION_LABELS.independent;
+            const meta = !s.completed
+              ? COMPLETION_LABELS.pending
+              : COMPLETION_LABELS[s.completionMode] || COMPLETION_LABELS.independent;
             return `
               <div class="hh-er-mastery-chip ${meta.cls}">
                 <span class="hh-er-mastery-stage">${escapeHtml(s.label || s.stageId)}</span>
@@ -1325,6 +1340,28 @@ export function renderAutomatedSelfDebriefHTML({
       })
     : '';
 
+  const bridgeHTML =
+    unitBridge && unitBridge.unitId
+      ? `
+      <div class="hh-er-unit-bridge" role="region" aria-label="Continue revising this topic">
+        <div class="hh-er-unit-bridge-copy">
+          <strong>Keep Learning This Topic</strong>
+          <span>Jump straight into the full ${escapeHtml(unitBridge.unitLabel || 'HistoryStep')} lessons or test yourself with a quick quiz.</span>
+        </div>
+        <div class="hh-er-unit-bridge-actions">
+          <button type="button" class="hh-er-bridge-btn is-primary" data-hh-bridge-unit="${escapeHtml(unitBridge.unitId)}">
+            <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+            <span>Revise Full ${escapeHtml(unitBridge.unitLabel || 'Unit')} Lessons &rarr;</span>
+          </button>
+          <button type="button" class="hh-er-bridge-btn" data-hh-bridge-quiz="${escapeHtml(unitBridge.unitId)}">
+            <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+            <span>${escapeHtml(unitBridge.quizLabel || 'Play Quick Unit Quiz')}</span>
+          </button>
+        </div>
+      </div>
+    `
+      : '';
+
   return `
     <section class="hh-er-debrief-shell" aria-label="${escapeHtml(title)}">
       <div class="hh-er-debrief-banner">
@@ -1383,13 +1420,24 @@ export function renderAutomatedSelfDebriefHTML({
               ? `<div class="hh-er-revision-rule"><strong>Key Historical Rule:</strong> ${escapeHtml(revisionCard.disciplinaryRule)}</div>`
               : ''
           }
-          ${
-            savedResponse || selectedChoice
-              ? `<div class="hh-er-revision-pupil"><strong>Your Takeaway:</strong> ${escapeHtml(
-                  [selectedChoice, savedResponse].filter(Boolean).join(' — '),
-                )}</div>`
-              : ''
-          }
+          ${(() => {
+            if (!savedResponse && !selectedChoice) return '';
+            const opts = Array.isArray(coldTransfer.options) ? coldTransfer.options : [];
+            const matchedOpt = opts.find((o) => (typeof o === 'string' ? o : o.value) === selectedChoice);
+            const friendlyChoice = matchedOpt
+              ? typeof matchedOpt === 'string'
+                ? matchedOpt
+                : matchedOpt.label || matchedOpt.value
+              : selectedChoice && !/^[a-z0-9_]+$/i.test(selectedChoice)
+                ? selectedChoice
+                : selectedChoice
+                  ? String(selectedChoice).replace(/_/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase())
+                  : '';
+            const parts = [];
+            if (friendlyChoice) parts.push(`Selected: ${friendlyChoice}`);
+            if (savedResponse) parts.push(`Notes: ${savedResponse}`);
+            return `<div class="hh-er-revision-pupil"><strong>Your Draft Response:</strong> ${escapeHtml(parts.join(' • '))}</div>`;
+          })()}
         </div>
         ${codeCardHTML}
         <div class="hh-er-revision-actions">
@@ -1402,6 +1450,7 @@ export function renderAutomatedSelfDebriefHTML({
             <span>Print Revision Card</span>
           </button>
         </div>
+        ${bridgeHTML}
       </div>
     </section>
   `;
@@ -1481,6 +1530,26 @@ export function bindAutomatedSelfDebrief(
         win.document.open();
         win.document.write(html);
         win.document.close();
+      }
+      return;
+    }
+
+    const bridgeUnitBtn = e.target.closest('[data-hh-bridge-unit]');
+    if (bridgeUnitBtn) {
+      const targetUnit = bridgeUnitBtn.getAttribute('data-hh-bridge-unit');
+      if (targetUnit && typeof window.switchView === 'function') {
+        stopAllEscapeCinemaVoices();
+        window.switchView('lessons', targetUnit);
+      }
+      return;
+    }
+
+    const bridgeQuizBtn = e.target.closest('[data-hh-bridge-quiz]');
+    if (bridgeQuizBtn) {
+      const targetUnit = bridgeQuizBtn.getAttribute('data-hh-bridge-quiz');
+      if (targetUnit && typeof window.switchView === 'function') {
+        stopAllEscapeCinemaVoices();
+        window.switchView('quiz', targetUnit);
       }
     }
   });

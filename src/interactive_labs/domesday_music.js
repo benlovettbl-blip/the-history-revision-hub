@@ -760,15 +760,7 @@ export class DomesdayAudioDirector {
 
       audio.onended = finish;
       audio.onerror = finish;
-      audio.play().catch(() => {
-        if (!triedStudioFallback && DOMESDAY_VO_CLIPS.has(clipId)) {
-          triedStudioFallback = true;
-          audio.src = studioUrl;
-          audio.play().catch(finish);
-          return;
-        }
-        finish();
-      });
+      audio.play().catch(finish);
     } catch (_) {
       this.isDucked = false;
       this.syncGains();

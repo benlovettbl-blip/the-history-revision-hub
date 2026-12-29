@@ -7,10 +7,11 @@
  *  - Stage 2: Decode Claudia Severa's Birthday Invitation — Tab. Vindol. 291 (Earliest Latin handwriting by a woman)
  *  - Stage 3: Quartermaster's Frontier Kit Bag (Pack woollen socks, sandals, underpants + fort grain & pepper stores)
  *  - Stage 4: Who Lived Beside the Wall? (Batavian cohorts, Syrian archers, North African soldiers, Romano-British traders)
- *  - Stage 5: Frontier Archivist's Dispatch and Roman Frontier Epigrapher Certificate
+ *  - Stage 5: Frontier Archivist's Dispatch and Ancient Writing Detective Certificate
  */
 
 import './ks2_story_labs.css';
+import { VINDOLANDA_EMPIRE_GIS } from './ks2_ancient_atlas_paths.js';
 import {
   isCoarseTouchUI,
   createScrollLockManager,
@@ -22,14 +23,24 @@ import { saveArcadePersonalBest } from '../arcade/arcade_audio.js';
 import {
   renderEscapeBrandBarHTML,
   renderEscapeCoverSealHTML,
+  renderEscapeA11yToolbarHTML,
+  bindEscapeA11yDelegation,
+  renderGlossaryTermHTML,
+  createThreeTierHintController,
+  renderThreeTierHintPanelHTML,
+  createDiagnosticCooldown,
+  renderDiagnosticCooldownHTML,
+  renderAutomatedSelfDebriefHTML,
+  bindAutomatedSelfDebrief,
   renderAtmosphericCinemaHTML,
-  renderWorkbookCodeCardHTML,
   createEscapeCinemaVoicePlayer,
+  stopEscapeReadAloud,
 } from './escape_room_brand.js';
 
 const SESSION_KEY = 'hh_ks2_vindolanda_lab_v1';
 const UNIT_ID = 'ks2_romans';
 const LAB_ID = 'ks2_vindolanda_lab';
+const VERIFICATION_PHRASE = 'INK TABLETS REVEALED MULTICULTURAL ROMAN BRITAIN';
 
 const ASSETS = {
   tablet291: '/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg',
@@ -39,6 +50,11 @@ const ASSETS = {
   pepperPot: '/units/ks2_romans/assets/hoxne_hoard_empress_pepper_pot.jpg',
   arbeiaGate: '/units/ks2_romans/assets/arbeia_roman_gatehouse.jpg',
   reginaStone: '/units/ks2_romans/assets/regina_tombstone_south_shields.jpg',
+  pilae: '/units/ks2_romans/assets/chedworth_hypocaust_pilae.jpg',
+  baths: '/units/ks2_romans/assets/great_bath_aquae_sulis.jpg',
+  waxTablet: '/images/ks2_romans/museum/museum_05_londinium_wax_tablet_stylus.jpg',
+  enamelledCup: '/images/ks2_romans/museum/museum_04_hadrians_wall_enamelled_cup.jpg',
+  armour: '/units/ks2_romans/assets/roman_legionary_armour.jpg',
 };
 
 const preloadStageAssets = createStageAssetPreloader({
@@ -68,9 +84,9 @@ const VINDOLANDA_PROLOGUE = [
     heading: 'The Windy Roman Frontier',
     img: ASSETS.fortRuins,
     alt: 'Stone wall foundations of Vindolanda Roman Fort in Northumberland',
-    caption: 'Vindolanda Fort, Northumberland • Guarding the Stanegate road even before stone Hadrian’s Wall was built',
+    caption: 'Vindolanda Fort • Guarding northern Britain before Hadrian’s Wall (AD 122)',
     narration:
-      'Along the windswept northern edge of the Roman Empire stands Vindolanda—guarded by auxiliary troops from Belgium, Gaul, Syria, and North Africa.',
+      'Around AD 100, Roman soldiers guarded windy Vindolanda Fort in the north. Troops came from Europe, Syria in the Middle East, and North Africa.',
   },
   {
     voClip: 'vindolanda_pro_2',
@@ -78,9 +94,9 @@ const VINDOLANDA_PROLOGUE = [
     heading: 'Voices Written in Real Roman Ink',
     img: ASSETS.tablet291,
     alt: 'Claudia Severa wooden ink birthday invitation tablet Tab. Vindol. 291',
-    caption: 'British Museum (Tab. Vindol. 291) • The oldest surviving Latin handwriting by a woman in Britain',
+    caption: 'Tab. Vindol. 291 • The oldest Latin handwriting by a woman in Britain',
     narration:
-      'Beneath the wet clay fort ditches lie wafer-thin birch-wood postcards written in carbon ink—from chilly soldiers asking for woollen socks to Claudia Severa’s warm birthday invitation!',
+      'Wet, airless ditch mud saved thin birch-wood ink postcards. Soldiers asked for warm socks, and Claudia Severa sent a birthday note to her friend!',
   },
 ];
 
@@ -91,9 +107,9 @@ const VINDOLANDA_EPILOGUE = [
     heading: 'Everyday Voices Rescued From Time',
     img: ASSETS.tablet291,
     alt: 'Claudia Severa wooden ink birthday invitation tablet',
-    caption: 'Vindolanda Ink Tablets • Preserved without oxygen in wet Northumberland soil for nearly nineteen centuries',
+    caption: 'Vindolanda Ink Tablets • Saved in wet Northumberland soil for 1,900 years',
     narration:
-      'Stone temples record emperors and generals—yet Vindolanda’s wooden ink tablets rescued the warm friendships, birthday parties, and chilly toes of real families!',
+      'Stone walls remember emperors and generals. Yet wooden ink tablets saved warm friendships, birthday parties, and chilly toes of real families!',
   },
   {
     voClip: 'vindolanda_end_2',
@@ -101,23 +117,56 @@ const VINDOLANDA_EPILOGUE = [
     heading: 'From Syria & North Africa to Tyneside',
     img: ASSETS.reginaStone,
     alt: 'Tombstone of Regina at Arbeia South Shields Roman Fort carved with Latin and Palmyrene script',
-    caption: 'Arbeia Roman Fort (South Shields) • Tombstone of British-born Regina erected by Barates of Palmyra (Syria)',
+    caption: 'Arbeia Fort • Tombstone of British-born Regina by Barates of Palmyra',
     narration:
-      'Together with carved frontier stones along Hadrian’s Wall, Vindolanda proves Roman Britain’s northern border was a vibrant, multicultural community spanning three continents!',
+      'Later, Hadrian’s Wall stretched 73 miles from Wallsend to Bowness-on-Solway. Carved stones show families from three continents living side by side!',
   },
 ];
+
+const VINDOLANDA_HINTS = {
+  stage1: {
+    label: 'Stage 1: Frontier Fort',
+    tier1: 'Tap all 4 numbered places on the fort map (1 to 4). Then check what keeps grain dry and fires safe.',
+    tier2: 'Stone pillars let cool air flow under the wheat store. Hot bath fires belonged outside the fort walls.',
+    tier3: 'Pillars kept wheat dry, and outside baths lowered fire risk. Click Confirm to log the fort zones.',
+  },
+  stage2: {
+    label: 'Stage 2: Birthday Tablet',
+    tier1: 'Click each ink section (1 to 3) on the wooden tablet. Spot words like Septembres, natalem, and soror.',
+    tier2: 'Natalem means birthday, and soror means sister. Claudia took the pen herself for the farewell lines!',
+    tier3: 'Tablet 291 invites Sulpicia Lepidina to a birthday on 11 September. Click Confirm to finish decoding.',
+  },
+  stage3: {
+    label: 'Stage 3: Soldier’s Kit',
+    tier1: 'Tap the 4 real winter items on the list. Then tap the bare-legged summer tunic to bust the myth.',
+    tier2: 'Northern hills were cold and wet! Tablet 346 lists wool socks, sandals, and underpants.',
+    tier3: 'Soldiers wore warm layers and ate wheat and pepper. Click Confirm to finish packing the parcel.',
+  },
+  stage4: {
+    label: 'Stage 4: Empire Voices',
+    tier1: 'Look closely for place words and names like Hama, Mauretania, Palmyra, and Prefect Cerialis.',
+    tier2: 'Batavians came from the Rhine. Hamians came from Syria, Moors from North Africa, and Regina from southern Britain.',
+    tier3: 'Troops and families from three continents guarded the Wall. Click Confirm to match the last profiles.',
+  },
+  stage5: {
+    label: 'Stage 5: Dispatch',
+    tier1: 'Match each question to a tablet or tombstone clue from Stages 1 to 4.',
+    tier2: 'Wet mud stopped rot, Tablet 291 shows Claudia’s hand, Tablet 346 lists socks, and stones show three continents.',
+    tier3: 'Ready to file your Frontier Case Report! Click Confirm to verify the final dispatch.',
+  },
+};
 
 const FORT_ZONES = [
   {
     id: 'principia',
     label: 'Principia Headquarters',
     icon: '🏛️',
-    speaker: 'Prefect Flavius Cerialis • Garrison Commander',
+    speaker: 'Prefect Flavius Cerialis • Fort Commander',
     quote:
-      'At the exact crossroads of Vindolanda stands our stone Principia! Here clerks write daily strength reports, guard the silver pay chest, and honour our cohort standards.',
+      'At the heart of Vindolanda stands the Principia! Clerks write reports here and guard the soldiers’ pay.',
     detailTitle: 'Principia (Fort Headquarters)',
     detailText:
-      'Built at the T-junction of the main fort streets, the Principia housed offices, a courtyard parade hall, and a strongroom for soldiers’ wages.',
+      'Built where the main fort streets met, the Principia held offices, a parade hall, and a strongroom for pay.',
   },
   {
     id: 'granary',
@@ -125,32 +174,32 @@ const FORT_ZONES = [
     icon: '🌾',
     speaker: 'Optio Marcus • Fort Quartermaster',
     quote:
-      'Touch these short stone pillars underneath the granary floor! Lifting the floor kept a full year’s wheat cool, dry, and safe from hungry frontier mice.',
+      'Short stone pillars hold the wheat floor off the ground. That keeps grain dry and safe from mice!',
     detailTitle: 'Horreum (Raised Stone Granary)',
     detailText:
-      'Thick buttressed walls and ventilated under-floor pillars stopped grain going mouldy during damp Northumberland winters.',
+      'Thick walls and stone pillars kept cool air moving underneath so grain stayed dry in rainy winters.',
   },
   {
     id: 'bathhouse',
     label: 'Bathhouse Outside the Walls',
     icon: '♨️',
-    speaker: 'Sulpicia Lepidina • Commander’s Wife at Vindolanda',
+    speaker: 'Sulpicia Lepidina • Commander’s Wife',
     quote:
-      'After chilly border patrols, everyone visits the warm bathhouse outside the fort gates—wearing wooden bath clogs so hot underfloor tiles do not scorch our feet!',
+      'After cold patrols, people visit the warm bathhouse outside the fort. Wooden clogs keep feet off hot tiles!',
     detailTitle: 'Thermae (Heated Frontier Bathhouse)',
     detailText:
-      'Built outside the main ramparts to lower fire risk, the bathhouse offered hot steam rooms, cold plunge pools, and social chat.',
+      'Built outside the walls to stop fires spreading, the bathhouse had steam rooms, cold pools, and friendly chat.',
   },
   {
     id: 'ditch',
     label: 'Waterlogged Fort Ditch',
     icon: '📜',
-    speaker: 'Dr Hannah Ross • Roman Epigrapher',
+    speaker: 'Dr Hannah Ross • Frontier Guide',
     quote:
-      'Bingo! When soldiers rebuilt timber forts around AD 100, wet clay and waterlogged ditch mud sealed hundreds of wafer-thin birch-wood ink letters without oxygen!',
+      'Wet clay ditch mud sealed thin birch-wood ink letters around AD 100. With no air, the wood did not rot!',
     detailTitle: 'Waterlogged Ditch (Tablet Time Capsule)',
     detailText:
-      'Postcard-sized shavings of birch, alder, and oak written in carbon ink survived in oxygen-free wet soil for nearly 1,900 years.',
+      'Thin shavings of birch, alder, and oak written in ink survived in wet, airless soil for 1,900 years.',
   },
 ];
 
@@ -163,16 +212,16 @@ const TABLET_PASSAGES = [
     options: [
       {
         id: 'bday',
-        label: 'Claudia Severa warmly invites Sulpicia Lepidina to her birthday on 11 September.',
+        label: 'Claudia Severa invites Sulpicia Lepidina to her birthday on 11 September.',
         correct: true,
       },
       {
         id: 'tax',
-        label: 'Emperor Hadrian orders every border soldier to pay three silver coins in September.',
+        label: 'A fort commander asks another fort to send extra wooden shields and spears.',
         correct: false,
       },
     ],
-    note: 'Claudia Severa lived at a nearby fort (Briga) and dictated the main invitation to a professional military scribe.',
+    note: 'Claudia Severa lived at nearby fort Briga and dictated the main note to a scribe.',
   },
   {
     id: 'p2',
@@ -182,16 +231,16 @@ const TABLET_PASSAGES = [
     options: [
       {
         id: 'war',
-        label: 'Send fifty bronze catapults at once because northern warriors surround the granary.',
+        label: 'Send fifty catapults because northern warriors are around the granary.',
         correct: false,
       },
       {
         id: 'friend',
-        label: '“Your arrival will make my day delightful. Send my greetings to your Cerialis!”',
+        label: '“You will make my day joyful. Send my greetings to your Cerialis!”',
         correct: true,
       },
     ],
-    note: 'This proves senior Roman officers’ wives and young children lived vibrant social lives right along the northern frontier!',
+    note: 'This proves officers’ wives and children lived friendly lives beside the northern forts!',
   },
   {
     id: 'p3',
@@ -201,16 +250,16 @@ const TABLET_PASSAGES = [
     options: [
       {
         id: 'handwriting',
-        label: '“I shall expect you, sister. Farewell, dearest soul!”—in Claudia’s own handwriting!',
+        label: '“I expect you, sister. Farewell, dearest soul!”—in Claudia’s own handwriting!',
         correct: true,
       },
       {
         id: 'stamp',
-        label: '“Checked, stamped, and approved by the Imperial Brickworks office in Roman Londinium.”',
+        label: '“Checked and stamped by the Imperial Brickworks office in Londinium.”',
         correct: false,
       },
     ],
-    note: 'Claudia took the reed pen herself to add those four tender lines—the earliest surviving Latin handwriting by a woman anywhere in the world!',
+    note: 'Claudia picked up the pen herself. It is the oldest Latin handwriting by a woman in the world!',
   },
 ];
 
@@ -218,42 +267,42 @@ const KIT_ITEMS = [
   {
     id: 'socks',
     name: 'Warm Woollen Socks (Udones)',
-    icon: '🧦',
+    icon: '🧵',
     authentic: true,
     detail:
-      'Real Vindolanda clue (Tab. Vindol. 346)! A friend sent a frontier soldier pairs of warm socks from Sattua to beat chilly northern winds.',
+      'Real Vindolanda clue (Tab. Vindol. 346)! A parcel sent warm wool socks to beat chilly northern winds.',
   },
   {
     id: 'sandals',
     name: 'Two Pairs of Sandals (Soleae)',
-    icon: '👞',
+    icon: '🥾',
     authentic: true,
     detail:
-      'Listed in the exact same Vindolanda parcel! Hundreds of real leather shoes—from baby boots to hobnailed marching boots—came out of the wet ditch.',
+      'Listed on the same ink tablet! Hundreds of leather shoes, even tiny baby boots, survived in the wet ditch.',
   },
   {
     id: 'underpants',
     name: 'Two Pairs of Underpants (Subligaria)',
-    icon: '🩲',
+    icon: '📜',
     authentic: true,
     detail:
-      'Recorded verbatim on Tab. Vindol. 346 alongside socks and sandals—essential wool and linen layers under armour on windy crags!',
+      'Listed beside socks and sandals on Tab. Vindol. 346. Warm wool and linen layers helped on windy hills!',
   },
   {
     id: 'pepper',
     name: 'Fort Wheat and Imported Black Pepper',
-    icon: '🌶️',
+    icon: '🌾',
     authentic: true,
     detail:
-      'Vindolanda accounts record huge wheat stores, Celtic beer (cervesa), fish sauce, and even luxury black pepper shipped all the way from India via Rome!',
+      'Tablets list wheat stores, Celtic beer, fish sauce, and even black pepper shipped all the way from India!',
   },
   {
     id: 'myth_tunic',
     name: 'Thin Summer Tunic with Bare Legs in Snow',
-    icon: '🥶',
+    icon: '❄️',
     authentic: false,
     detail:
-      'Myth busted! Film costumes often show bare-legged Mediterranean tunics, but frontier troops in northern Britain wore thick wool cloaks, socks, and riding trousers!',
+      'Historical Myth Corrected — northern frontier troops wore wool cloaks, socks, and trousers in cold northern winters.',
   },
 ];
 
@@ -261,38 +310,38 @@ const FRONTIER_PROFILES = [
   {
     id: 'batavian',
     person: 'Ninth Cohort of Batavians (Vindolanda Garrison)',
-    clue: 'Auxiliary infantry and cavalry recruited from the marshy Rhine delta who wrote many of the Vindolanda ink tablets under Prefect Cerialis.',
+    clue: 'Auxiliary troops who guarded Vindolanda and wrote many ink tablets under Prefect Cerialis.',
     originId: 'europe',
     originLabel: 'Lower Rhine • Northern Europe (Modern Netherlands)',
     explain:
-      'Matched! Batavian auxiliaries from the Lower Rhine guarded Vindolanda around AD 100 before moving east to fight in Dacia.',
+      'Matched! Batavian auxiliaries from the Lower Rhine guarded Vindolanda around AD 100.',
   },
   {
     id: 'hamian',
     person: 'First Cohort of Hamian Archers',
-    clue: 'The only specialized regiment of composite-bow archers stationed in Roman Britain, patrolling the windy crags near Carvoran and Housesteads.',
+    clue: 'Skilled bow archers who patrolled the windy crags along Hadrian’s Wall.',
     originId: 'syria',
     originLabel: 'Hama • Roman Syria (Middle East)',
     explain:
-      'Matched! Recruited from Hama in Syria, these skilled Middle Eastern archers served along Hadrian’s Wall for generations.',
+      'Matched! These Middle Eastern archers came from Hama in Syria to guard Britain’s northern wall.',
   },
   {
     id: 'moors',
     person: 'Aurelian Moors and Young Victor',
-    clue: 'Auxiliary unit stationed at Aballava (Burgh-by-Sands) on the western Wall, alongside freedmen like 20-year-old Victor honoured on an Arbeia tombstone.',
+    clue: 'Unit stationed at Burgh-by-Sands on the Wall, plus freedman Victor honoured on an Arbeia stone.',
     originId: 'africa',
     originLabel: 'Mauretania • North Africa',
     explain:
-      'Matched! North African soldiers and residents lived and served along Hadrian’s Wall from Cumbria across to the River Tyne.',
+      'Matched! North African soldiers and residents lived from Cumbria across to the River Tyne.',
   },
   {
     id: 'regina',
     person: 'Regina and Her Husband Barates (Vicus Town)',
-    clue: 'Honoured on a famous carved stone monument at Arbeia Fort with inscriptions in BOTH Latin and Palmyrene Aramaic.',
+    clue: 'Honoured on a carved tombstone at Arbeia Fort in both Latin and Palmyrene script.',
     originId: 'brit_syria',
     originLabel: 'Southern British Catuvellauni Tribe and Palmyra (Syria)',
     explain:
-      'Matched! Regina came from southern Britain and married Barates, a standard-maker or trader from Palmyra in Syria, in the bustling civilian town outside Arbeia.',
+      'Matched! British-born Regina married Barates from Palmyra in Syria and lived outside Arbeia Fort.',
   },
 ];
 
@@ -306,75 +355,75 @@ const ORIGIN_CHOICES = [
 const DISPATCH_QUESTIONS = [
   {
     id: 'dq1',
-    question: '1. Why did thin birch-wood ink letters from around AD 100 survive at Vindolanda instead of rotting away?',
+    question: '1. Why did thin wooden ink letters from c. AD 100 survive at Vindolanda?',
     options: [
       {
         id: 'a',
-        label: 'Wet, oxygen-free mud beneath rebuilt forts stopped rot-microbes living.',
+        label: 'Wet, oxygen-free mud beneath forts stopped rot-germs living.',
         correct: true,
       },
       {
         id: 'b',
-        label: 'Roman military clerks carved every birthday invite onto heavy blocks of granite.',
+        label: 'Roman scribes copied every letter onto fired clay roof tiles.',
         correct: false,
       },
     ],
     feedback:
-      'Confirmed! Just like Must Farm in the Fens, Vindolanda’s waterlogged soil sealed thin wooden shavings away from air for nearly 1,900 years.',
+      'Right! Wet, airless soil kept thin wooden tablets safe for nearly 1,900 years.',
   },
   {
     id: 'dq2',
-    question: '2. Why is Claudia Severa’s birthday tablet (Tab. Vindol. 291) treasured across the whole world?',
+    question: '2. Why is Claudia Severa’s birthday tablet (Tab. Vindol. 291) so special?',
     options: [
       {
         id: 'a',
-        label: 'It sets out the full building plans for all eighty stone milecastles on Hadrian’s Wall.',
+        label: 'It lists building plans for all 80 milecastles on Hadrian’s Wall.',
         correct: false,
       },
       {
         id: 'b',
-        label: 'Its greeting holds the oldest Latin handwriting by a woman and shows family life.',
+        label: 'It holds the oldest Latin handwriting by a woman and shows family life.',
         correct: true,
       },
     ],
     feedback:
-      'Spot-on! Claudia’s affectionate handwritten postscript to Sulpicia Lepidina brings real Roman women’s voices vividly to life.',
+      'Spot-on! Claudia’s warm handwritten note to Sulpicia Lepidina brings women’s voices to life.',
   },
   {
     id: 'dq3',
-    question: '3. How does Vindolanda Tablet 346 overturn popular myths about Roman soldiers in northern Britain?',
+    question: '3. How does Tablet 346 bust myths about Roman soldiers in Britain?',
     options: [
       {
         id: 'a',
-        label: 'A parcel of woollen socks, sandals, and underpants shows warm winter kit.',
+        label: 'A parcel of wool socks, sandals, and underpants shows warm winter kit.',
         correct: true,
       },
       {
         id: 'b',
-        label: 'It proves frontier guards marched barefoot through winter snow without wool cloaks.',
+        label: 'It proves auxiliary troops bought thin linen sandals meant for Egypt.',
         correct: false,
       },
     ],
     feedback:
-      'Exactly right! Auxiliary troops adapted sensibly to rainy northern hills with woollen socks, thick cloaks, and leather boots.',
+      'Exactly! Frontier troops wore warm wool socks, cloaks, and leather boots in cold rain.',
   },
   {
     id: 'dq4',
-    question: '4. What do Vindolanda tablets and carved tombstones at Arbeia reveal about who lived along Hadrian’s Wall?',
+    question: '4. What do Vindolanda tablets and Arbeia tombstones show about Hadrian’s Wall?',
     options: [
       {
         id: 'a',
-        label: 'Every soldier and market trader came solely from the city of Rome in central Italy.',
+        label: 'Only citizens born in northern Italy were allowed to guard the Wall.',
         correct: false,
       },
       {
         id: 'b',
-        label: 'People from Europe, Syria, North Africa, and Britain lived side by side in forts.',
+        label: 'People from Europe, Syria, North Africa, and Britain lived side by side.',
         correct: true,
       },
     ],
     feedback:
-      'Verified! Hadrian’s Wall was a truly multi-continental frontier connecting Britain to the wider Roman Empire.',
+      'Verified! Hadrian’s Wall was a busy border shared by people from three continents.',
   },
 ];
 
@@ -468,8 +517,10 @@ function normalizeMountOpts(opts = {}, legacyCtx = {}) {
     ...(opts && typeof opts === 'object' ? opts : {}),
     ...(legacyCtx && typeof legacyCtx === 'object' ? legacyCtx : {}),
   };
+  const embeddedInArcade = Boolean(merged.embeddedInArcade);
   return {
-    preferFullscreen: Boolean(merged.preferFullscreen ?? merged.autoFullscreen ?? false),
+    embeddedInArcade,
+    preferFullscreen: !embeddedInArcade && Boolean(merged.preferFullscreen ?? merged.autoFullscreen ?? false),
     onClose: merged.onClose || merged.onCloseModal || null,
     onToggleWindowMode: merged.onToggleWindowMode || merged.onFullscreenChange || null,
   };
@@ -486,18 +537,31 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
   let shellEl = null;
   let unmounted = false;
   let resetArmTimer = null;
+  let hintTickTimer = null;
 
   const scrollLock = createScrollLockManager(() => shellEl);
 
+  const hints = createThreeTierHintController({
+    stages: Object.fromEntries(Object.entries(VINDOLANDA_HINTS).map(([k, v]) => [k, { label: v.label }])),
+    waitGateSeconds: 30,
+  });
+
+  const cooldown = createDiagnosticCooldown({
+    cooldownSeconds: 5,
+    onTick: () => updateCooldownSlot(),
+    onReady: () => updateCooldownSlot(),
+  });
+
   const state = {
     step: 'cover',
+    cinemaIdx: 0,
     isFullscreen: mountCfg.preferFullscreen,
     resetArmed: false,
     score: 0,
     speakerIcon: '🪶',
-    speakerName: 'Dr Hannah Ross • Roman Frontier Epigrapher',
+    speakerName: 'Dr Hannah Ross • Frontier Guide',
     speechText:
-      'Salve! Welcome to Vindolanda Fort on the windy northern frontier around AD 100, where wet mud preserved real wooden ink postcards from across the Roman Empire!',
+      'Welcome to Vindolanda Fort (c. AD 100)! Wet mud saved real wooden ink postcards from across the Roman Empire.',
 
     // Stage 1: Fort zones
     fortZonesFound: new Set(),
@@ -519,16 +583,21 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     profileFeedback: '',
     profileFeedbackWrong: false,
 
-    // Stage 5: 4-Question Dispatch
+    // Stage 5: 4-Question Dispatch + Self-Debrief
     dispatchAnswers: {},
     dispatchCredited: new Set(),
     dispatchHadWrong: new Set(),
+    debriefResponse: '',
+    debriefChoice: '',
+    debriefSubmitted: false,
+    debriefSelfChecks: [false, false],
   };
 
   function hydrate() {
     const saved = persistence.load();
     if (!saved || typeof saved !== 'object') return;
     if (STEPS.some((s) => s.id === saved.step)) state.step = saved.step;
+    if (typeof saved.cinemaIdx === 'number') state.cinemaIdx = saved.cinemaIdx;
     if (typeof saved.score === 'number') state.score = saved.score;
     if (Array.isArray(saved.fortZonesFound)) state.fortZonesFound = new Set(saved.fortZonesFound);
     if (typeof saved.activeFortZone === 'string') state.activeFortZone = saved.activeFortZone;
@@ -544,11 +613,23 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     }
     if (Array.isArray(saved.dispatchCredited)) state.dispatchCredited = new Set(saved.dispatchCredited);
     if (Array.isArray(saved.dispatchHadWrong)) state.dispatchHadWrong = new Set(saved.dispatchHadWrong);
+    if (typeof saved.debriefResponse === 'string') state.debriefResponse = saved.debriefResponse;
+    if (typeof saved.debriefChoice === 'string') state.debriefChoice = saved.debriefChoice;
+    state.debriefSubmitted = Boolean(saved.debriefSubmitted);
+    if (Array.isArray(saved.debriefSelfChecks)) state.debriefSelfChecks = saved.debriefSelfChecks.slice(0, 2);
+    if (saved.hintSnapshots && typeof saved.hintSnapshots === 'object') {
+      Object.entries(saved.hintSnapshots).forEach(([id, snap]) => hints.restoreStage(id, snap));
+    }
   }
 
   function save() {
+    const hintSnapshots = {};
+    Object.keys(VINDOLANDA_HINTS).forEach((id) => {
+      hintSnapshots[id] = hints.getStageState(id);
+    });
     persistence.save({
       step: state.step,
+      cinemaIdx: state.cinemaIdx,
       score: state.score,
       fortZonesFound: [...state.fortZonesFound],
       activeFortZone: state.activeFortZone,
@@ -562,6 +643,11 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
       dispatchAnswers: state.dispatchAnswers,
       dispatchCredited: [...state.dispatchCredited],
       dispatchHadWrong: [...state.dispatchHadWrong],
+      debriefResponse: state.debriefResponse,
+      debriefChoice: state.debriefChoice,
+      debriefSubmitted: state.debriefSubmitted,
+      debriefSelfChecks: state.debriefSelfChecks,
+      hintSnapshots,
     });
   }
 
@@ -608,6 +694,14 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     return false;
   }
 
+  function getLocksCount() {
+    return ['stage1', 'stage2', 'stage3', 'stage4'].filter((id) => isStageComplete(id)).length;
+  }
+
+  function isLabFullyComplete() {
+    return getLocksCount() === 4 && isStageComplete('stage5');
+  }
+
   function renderTaskCalloutHTML(stepId, instructionText, nextStepId, nextLabel) {
     if (isStageComplete(stepId)) {
       return `
@@ -624,12 +718,153 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     return `<div class="ks2lab-task-callout">🎯 <strong>Your Task:</strong> ${instructionText}</div>`;
   }
 
+  function renderHintSlotHTML(stageId) {
+    const cfg = VINDOLANDA_HINTS[stageId];
+    if (!cfg || isStageComplete(stageId)) return '';
+    return renderThreeTierHintPanelHTML({
+      stageId,
+      npcName: 'Dr Hannah Ross',
+      npcRole: 'Frontier Guide',
+      stageState: hints.getStageState(stageId),
+      tiers: cfg,
+      guidedActionLabel: 'Guide Me Through This Stage',
+    });
+  }
+
+  function updateHintSlot() {
+    if (unmounted || !shellEl) return;
+    const slot = shellEl.querySelector('#ks2-vin-hint-slot');
+    if (slot) slot.innerHTML = renderHintSlotHTML(state.step);
+  }
+
+  function updateCooldownSlot() {
+    if (unmounted || !shellEl) return;
+    const slot = shellEl.querySelector('#ks2-vin-cooldown-slot');
+    if (!slot) return;
+    slot.innerHTML = renderDiagnosticCooldownHTML({
+      remainingSec: cooldown.getRemainingSeconds(),
+      feedbackMessage: cooldown.getFeedback(),
+      heading: 'Pause & Check the Clue',
+    });
+  }
+
+  function applyGuidedUnlock(stageId) {
+    if (stageId === 'stage1') {
+      FORT_ZONES.forEach((z) => state.fortZonesFound.add(z.id));
+      state.stage1Check = 'correct';
+      say('🏛️', 'Dr Hannah Ross • Frontier Guide', 'We checked all four fort zones together. Raised pillars kept wheat dry!');
+    } else if (stageId === 'stage2') {
+      TABLET_PASSAGES.forEach((p) => state.decodedPassages.add(p.id));
+      state.wrongPassageChoice = '';
+      say('💌', 'Dr Hannah Ross • Frontier Guide', 'Claudia Severa’s birthday tablet is decoded in full!');
+    } else if (stageId === 'stage3') {
+      KIT_ITEMS.forEach((k) => {
+        if (k.authentic) state.packedKit.add(k.id);
+      });
+      state.mythSpotted = true;
+      say('🧵', 'Dr Hannah Ross • Frontier Guide', 'Warm winter kit packed, and the unsuitable bare-legged summer myth has been corrected.');
+    } else if (stageId === 'stage4') {
+      FRONTIER_PROFILES.forEach((p) => state.matchedProfiles.add(p.id));
+      state.profileFeedback = '✓ Matched together: Europe, Syria, North Africa, and Britain met along the Wall.';
+      state.profileFeedbackWrong = false;
+      say('🌍', 'Dr Hannah Ross • Frontier Guide', 'Every soldier and family profile is now matched!');
+    } else if (stageId === 'stage5') {
+      DISPATCH_QUESTIONS.forEach((q) => {
+        const right = q.options.find((o) => o.correct);
+        if (right) state.dispatchAnswers[q.id] = right.id;
+        state.dispatchCredited.add(q.id);
+      });
+      say('🏅', 'Dr Hannah Ross • Frontier Guide', 'Dispatch verified! Scroll down to file your Historian’s Case Report.');
+    }
+    hints.markSolved(stageId);
+    cooldown.reset();
+    sound.success();
+    save();
+    render(false);
+  }
+
+  function buildDebriefConfig() {
+    const telemetry = hints.getTelemetrySummary();
+    return {
+      title: 'Vindolanda Frontier Case Report',
+      stageMode: 'ks3',
+      telemetry,
+      evidenceLocker: [
+        {
+          stageLabel: 'Stage 1: Frontier Fort',
+          substantive: 'Vindolanda Fort (c. AD 100) kept grain dry on stone pillars and sealed tablets in wet mud.',
+          disciplinary: 'Buildings show how people stayed fed, dry, and safe.',
+        },
+        {
+          stageLabel: 'Stage 2: Birthday Tablet',
+          substantive: 'Claudia Severa invited Sulpicia Lepidina to a birthday in her own Latin hand.',
+          disciplinary: 'Personal letters reveal everyday lives beyond kings and battles.',
+        },
+        {
+          stageLabel: 'Stage 3: Soldier’s Kit',
+          substantive: 'Tablet 346 listed wool socks, two pairs of sandals, and two pairs of underpants.',
+          disciplinary: 'Primary evidence tests and busts modern film myths.',
+        },
+        {
+          stageLabel: 'Stage 4: Empire Voices',
+          substantive: 'Batavians, Syrian archers, Aurelian Moors, and British-Syrian families lived on the frontier.',
+          disciplinary: 'Checking names and stone carvings shows who really lived there.',
+        },
+      ],
+      beyondTheRoom:
+        'In AD 122, Emperor Hadrian built Hadrian’s Wall across 73 miles (80 Roman miles) from Wallsend to Bowness-on-Solway. It split Roman Britain from Caledonia, with 16 forts like Housesteads and busy vici towns outside the gates.',
+      coldTransfer: {
+        type: 'rank_justify',
+        prompt: 'Which clue best shows ordinary families lived warm lives on the Roman frontier?',
+        options: [
+          'A stone rule telling soldiers to guard the north gate.',
+          'Claudia Severa’s handwritten birthday invite to her friend.',
+          'A sharp iron spearhead found beside the fort wall.',
+        ],
+        sentenceStarters: ['Claudia Severa’s letter shows family life because', 'Unlike a weapon, the birthday note'],
+        modelAnswer:
+          'Claudia Severa’s birthday invite best shows family life because it records warm friendship between two women. She even added affectionate words in her own handwriting.',
+        selfCheckPrompts: [
+          'Did I pick the clue written by a real family member?',
+          'Did I explain what that clue reveals about everyday life?',
+        ],
+      },
+      revisionCard: {
+        facts: [
+          'Vindolanda Fort (c. AD 100): wet, oxygen-free mud saved wooden ink tablets.',
+          'Claudia Severa’s birthday note (Tab. Vindol. 291) holds the oldest Latin handwriting by a woman.',
+          'Tab. Vindol. 346 lists wool socks, two pairs of sandals, and two pairs of underpants.',
+          'Hadrian’s Wall (AD 122) ran 73 miles (80 Roman miles) from Wallsend to Bowness-on-Solway.',
+          'Batavians, Syrian archers, Aurelian Moors, Regina, Barates, and Victor lived on the frontier.',
+        ],
+        disciplinaryRule: 'Read personal letters and stones to hear everyday voices.',
+      },
+      verificationPhrase: isLabFullyComplete() ? VERIFICATION_PHRASE : '',
+      verificationSlotLabel: 'ROMANS IN BRITAIN • VERDICT PHRASE',
+      unitBridge: {
+        unitId: UNIT_ID,
+        unitLabel: 'Romans in Britain',
+        quizLabel: 'Play Quick Unit Quiz',
+      },
+      savedResponse: state.debriefResponse,
+      selectedChoice: state.debriefChoice,
+      submitted: state.debriefSubmitted,
+      selfChecks: state.debriefSelfChecks,
+    };
+  }
+
   function goToStep(nextStep) {
     if (!STEPS.some((s) => s.id === nextStep)) return;
     cinemaVoice.stop();
     sound.stopSpeech();
+    cooldown.reset();
     state.step = nextStep;
     state.resetArmed = false;
+
+    if (VINDOLANDA_HINTS[nextStep]) {
+      hints.enterStage(nextStep, VINDOLANDA_HINTS[nextStep].label);
+      if (isStageComplete(nextStep)) hints.markSolved(nextStep);
+    }
 
     if (nextStep === 'prologue' || nextStep === 'epilogue') {
       const idx = state.cinemaIdx || 0;
@@ -642,40 +877,40 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     if (nextStep === 'cover') {
       say(
         '🪶',
-        'Dr Hannah Ross • Roman Frontier Epigrapher',
-        'Open the Vindolanda postbag from around AD 100! Press Open Roman Postbag below to step onto the northern frontier.',
+        'Dr Hannah Ross • Frontier Guide',
+        'Open the Vindolanda postbag from around AD 100! Press the button below to begin.',
       );
     } else if (nextStep === 'stage1') {
       say(
         '🏛️',
         'Prefect Flavius Cerialis • Vindolanda Commander',
         isCoarseTouchUI()
-          ? 'Tap all 4 buildings and ditches across Vindolanda Fort to see how our garrison survived on the Stanegate frontier!'
-          : 'Click all 4 buildings and ditches on our Vindolanda Fort map to inspect Roman frontier engineering!',
+          ? 'Tap all 4 places on Vindolanda Fort to see how soldiers lived!'
+          : 'Click all 4 places on our fort map to explore Vindolanda!',
       );
     } else if (nextStep === 'stage2') {
       say(
         '💌',
-        'Claudia Severa • Sender of Tablet 291 (c. AD 100)',
-        'Help Sulpicia Lepidina read all 3 ink sections on my folded birch-wood birthday invitation—especially my own handwriting at the bottom!',
+        'Claudia Severa • Tablet 291 (c. AD 100)',
+        'Help Sulpicia Lepidina read all 3 ink sections on this wooden letter!',
       );
     } else if (nextStep === 'stage3') {
       say(
         '🧦',
-        'Optio Marcus • Frontier Quartermaster',
-        'Chilly rain is blowing across Northumberland! Pack all 4 real frontier supplies into the kit bag—and tap the summer-costume myth to bust it!',
+        'Optio Marcus • Fort Quartermaster',
+        'Check all 5 items! Pack the 4 real winter supplies and spot the 1 unsuitable item.',
       );
     } else if (nextStep === 'stage4') {
       say(
         '🌍',
-        'Barates of Palmyra • Trader at Arbeia Vicus',
-        'People from three continents lived along Hadrian’s Wall! Match all 4 regiments and families to their true homelands across the Empire.',
+        'Barates of Palmyra • Trader at Arbeia',
+        'Match all 4 regiments and families to their true homelands across the Empire.',
       );
     } else if (nextStep === 'stage5') {
       say(
         '🏅',
-        'Dr Hannah Ross • Frontier Archive Dispatch',
-        'Verify all 4 primary-evidence findings below to claim and print your Roman Frontier Epigrapher Certificate!',
+        'Dr Hannah Ross • Frontier Guide',
+        'Answer all 4 quick checks below to unlock your Case Report and certificate!',
       );
     }
 
@@ -687,8 +922,11 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
   function resetLab() {
     cinemaVoice.stop();
     sound.stopSpeech();
+    cooldown.reset();
+    hints.reset();
     persistence.clear();
     state.step = 'cover';
+    state.cinemaIdx = 0;
     state.resetArmed = false;
     state.score = 0;
     state.fortZonesFound.clear();
@@ -706,10 +944,14 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     state.dispatchAnswers = {};
     state.dispatchCredited.clear();
     state.dispatchHadWrong.clear();
+    state.debriefResponse = '';
+    state.debriefChoice = '';
+    state.debriefSubmitted = false;
+    state.debriefSelfChecks = [false, false];
     say(
       '🪶',
-      'Dr Hannah Ross • Roman Frontier Epigrapher',
-      'Vindolanda wax and ink tablets reset! Ready for a fresh frontier investigation.',
+      'Dr Hannah Ross • Frontier Guide',
+      'Ink tablets reset! Ready for a fresh Vindolanda frontier dig.',
     );
     render(true);
   }
@@ -724,7 +966,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
       year: 'numeric',
     });
     win.document.write(`<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Roman Frontier Epigrapher Certificate</title>
+<html lang="en"><head><meta charset="utf-8"><title>Ancient Writing Detective Certificate</title>
 <style>
   body { font-family: Georgia, serif; background: #f8fafc; margin: 0; padding: 28px; text-align: center; color: #0f172a; }
   .cert { max-width: 720px; margin: 0 auto; padding: 36px 40px; background: #fffbeb; border: 6px double #dc2626; border-radius: 16px; }
@@ -739,9 +981,9 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
   <div class="cert">
     <div class="kicker">HistoryStep • Key Stage 2 Roman Britain (c. AD 100–122)</div>
     <div style="font-size:44px;margin:8px 0;">🪶</div>
-    <h1>Roman Frontier Epigrapher Certificate</h1>
+    <h1>Ancient Writing Detective Certificate</h1>
     <p class="sub">Awarded for decoding primary ink tablets and frontier archaeology in <em>Ink on the Frontier: The Vindolanda Roman Postbag Lab</em></p>
-    <div><span class="line"></span><div style="font-size:12px;color:#475569;">Epigrapher’s Name</div></div>
+    <div><span class="line"></span><div style="font-size:12px;color:#475569;">Detective’s Name</div></div>
     <div class="pills">
       <span class="pill">✓ Vindolanda Garrison Plan</span>
       <span class="pill">✓ Tab. Vindol. 291 Decoded</span>
@@ -759,207 +1001,223 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
   }
 
   function renderFortMapSVG() {
-    const active = state.activeFortZone;
-    const strokeFor = (id) => (active === id ? '#fde047' : state.fortZonesFound.has(id) ? '#4ade80' : '#cbd5e1');
-
+    const active = state.activeFortZone || 'principia';
+    const plates = {
+      principia: {
+        src: ASSETS.fortRuins,
+        alt: 'Low stone wall foundations of Vindolanda Roman Fort headquarters set against green Northumberland hills',
+        cartouche: '1. VINDOLANDA PRINCIPIA • NORTHUMBERLAND',
+        caption: 'Stone wall foundations where clerks kept fort orders, reports, and soldiers’ pay.',
+      },
+      granary: {
+        src: ASSETS.pilae,
+        alt: 'Rows of raised Roman stone pilae pillars supporting a suspended floor at Chedworth Roman Villa',
+        cartouche: '2. RAISED STONE PILAE • DRY GRAIN FLOOR',
+        caption: 'Short stone pillars (pilae) lifted floors so air flowed underneath — keeping grain dry and mouse-free.',
+      },
+      bathhouse: {
+        src: ASSETS.baths,
+        alt: 'Steaming mineral pool surrounded by colonnaded arches at the Roman Baths, Aquae Sulis (Bath)',
+        cartouche: '3. ROMAN BATHHOUSE (THERMAE) • AQUAE SULIS',
+        caption: 'Built outside fort walls to reduce fire risk, baths offered warm pools, steam rooms, and friendship.',
+      },
+      ditch: {
+        src: ASSETS.tablet291,
+        alt: 'Original thin wooden Vindolanda ink leaf tablet Tab. Vindol. 291 preserved in wet ditch clay',
+        cartouche: '4. WATERLOGGED DITCH • PRESERVED WOOD',
+        caption: 'Airless wet ditch clay sealed thin birch-wood ink letters around AD 100 for 1,900 years.',
+      },
+    };
+    const cur = plates[active] || plates.principia;
+    const tabs = [
+      { id: 'principia', short: '1. Principia' },
+      { id: 'granary', short: '2. Pilae Pillars' },
+      { id: 'bathhouse', short: '3. Bathhouse' },
+      { id: 'ditch', short: '4. Wet Ditch' },
+    ];
     return `
-      <svg viewBox="0 0 640 400" class="ks2lab-svg-scene" role="img" aria-label="Interactive bird's-eye diagram of Vindolanda Roman frontier fort showing Principia, Granary on stone pillars, Bathhouse outside the walls, and waterlogged ditch">
-        <!-- Northumberland green crags & Stanegate road -->
-        <rect x="0" y="0" width="640" height="400" fill="#1e3528" />
-        <path d="M0 78 Q180 52 360 72 T640 60 L640 0 L0 0 Z" fill="#1e293b" />
-        <text x="515" y="34" text-anchor="middle" fill="#94a3b8" font-size="11" font-weight="800">Windy Crags (Future Hadrian’s Wall Zone)</text>
-
-        <!-- Roman Stanegate Military Road -->
-        <rect x="0" y="192" width="640" height="22" fill="#78716c" stroke="#a8a29e" stroke-width="1.5" />
-        <text x="58" y="207" fill="#fef3c7" font-size="10.5" font-weight="800">STANEGATE ROAD</text>
-
-        <!-- Zone 4: Waterlogged Outer Fort Ditch -->
-        <g class="ks2lab-svg-hit" data-fort-zone="ditch">
-          <rect x="86" y="86" width="356" height="248" rx="28" fill="#0f3d4c" stroke="${strokeFor('ditch')}" stroke-width="4" />
-          <rect x="108" y="106" width="312" height="208" rx="18" fill="#2d4436" stroke="#94a3b8" stroke-width="5" />
-          <circle cx="102" cy="316" r="13" fill="#0f172a" stroke="${strokeFor('ditch')}" stroke-width="2.5" />
-          <text x="102" y="320" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="900">4</text>
-          <text x="264" y="329" text-anchor="middle" fill="#bae6fd" font-size="11" font-weight="800">Waterlogged Ditch Mud (Ink Tablets Preserved!)</text>
-        </g>
-
-        <!-- Internal Fort Cross-Streets -->
-        <rect x="112" y="196" width="304" height="14" fill="#a8a29e" />
-        <rect x="257" y="110" width="14" height="200" fill="#a8a29e" />
-
-        <!-- Zone 1: Principia Headquarters -->
-        <g class="ks2lab-svg-hit" data-fort-zone="principia">
-          <rect x="214" y="132" width="100" height="62" rx="6" fill="#991b1b" stroke="${strokeFor('principia')}" stroke-width="3" />
-          <rect x="234" y="150" width="60" height="32" rx="3" fill="#1e293b" />
-          <text x="264" y="146" text-anchor="middle" fill="#fef08a" font-size="10.5" font-weight="900">1. PRINCIPIA</text>
-        </g>
-
-        <!-- Zone 2: Raised Granary on Stone Pillars -->
-        <g class="ks2lab-svg-hit" data-fort-zone="granary">
-          <rect x="132" y="222" width="110" height="66" rx="6" fill="#b45309" stroke="${strokeFor('granary')}" stroke-width="3" />
-          <circle cx="150" cy="274" r="4" fill="#fde68a" />
-          <circle cx="175" cy="274" r="4" fill="#fde68a" />
-          <circle cx="200" cy="274" r="4" fill="#fde68a" />
-          <circle cx="225" cy="274" r="4" fill="#fde68a" />
-          <text x="187" y="252" text-anchor="middle" fill="#fffbeb" font-size="10.5" font-weight="900">2. GRANARY</text>
-          <text x="187" y="265" text-anchor="middle" fill="#fde68a" font-size="9.5" font-weight="700">(Stone Pillars)</text>
-        </g>
-
-        <!-- Barracks blocks (context) -->
-        <rect x="286" y="222" width="112" height="26" rx="4" fill="#475569" />
-        <rect x="286" y="258" width="112" height="26" rx="4" fill="#475569" />
-        <text x="342" y="239" text-anchor="middle" fill="#e2e8f0" font-size="9.5" font-weight="700">Cohort Barracks</text>
-
-        <!-- Zone 3: Bathhouse Outside the Ramparts (Vicus zone) -->
-        <g class="ks2lab-svg-hit" data-fort-zone="bathhouse">
-          <rect x="472" y="232" width="136" height="90" rx="10" fill="#c2410c" stroke="${strokeFor('bathhouse')}" stroke-width="3" />
-          <ellipse cx="540" cy="286" rx="38" ry="18" fill="#0ea5e9" stroke="#bae6fd" stroke-width="2" />
-          <text x="540" y="254" text-anchor="middle" fill="#fffbeb" font-size="10.5" font-weight="900">3. BATHHOUSE</text>
-          <text x="540" y="315" text-anchor="middle" fill="#fed7aa" font-size="9.5" font-weight="800">(Outside Fort Walls)</text>
-        </g>
-      </svg>
+      <div>
+        <div class="ks2lab-photo-stage" role="img" aria-label="${cur.alt}">
+          <img src="${cur.src}" alt="${cur.alt}" class="ks2lab-photo-stage-img archival-image" />
+          <div class="ks2lab-photo-cartouche">${cur.cartouche}</div>
+          <div class="ks2lab-photo-caption-bar">
+            <span>${cur.caption}</span>
+          </div>
+        </div>
+        <div class="ks2lab-station-strip" role="group" aria-label="Switch Roman fort evidence photo">
+          ${tabs
+            .map((t) => {
+              const found = state.fortZonesFound.has(t.id);
+              const isAct = active === t.id;
+              return `<button type="button" class="ks2lab-station-tab ${isAct ? 'is-active' : ''} ${found ? 'is-found' : ''}" data-fort-zone="${t.id}">${found ? '✓ ' : ''}${t.short}</button>`;
+            })
+            .join('')}
+        </div>
+      </div>
     `;
   }
 
   function renderBirchTabletSVG() {
     const pIdx = state.activePassageIdx;
+    const regions = [
+      { idx: 0, id: 'p1', left: '3%', top: '25%', width: '43%', height: '35%', label: '1. Scribe’s Opening' },
+      { idx: 1, id: 'p2', left: '3%', top: '61%', width: '43%', height: '35%', label: '2. Middle Lines' },
+      { idx: 2, id: 'p3', left: '51%', top: '47%', width: '45%', height: '47%', label: '3. Claudia’s Own Hand' },
+    ];
     return `
-      <svg viewBox="0 0 640 400" class="ks2lab-svg-scene" role="img" aria-label="Folded wooden Vindolanda leaf tablet Tab. Vindol. 291 showing scribal invitation and Claudia Severa's personal farewell handwriting">
-        <rect x="0" y="0" width="640" height="400" fill="#171311" />
-        <!-- Diptych Birch-Wood Leaf Tablet -->
-        <rect x="34" y="42" width="276" height="316" rx="10" fill="#c89d6c" stroke="#78350f" stroke-width="3" />
-        <rect x="330" y="42" width="276" height="316" rx="10" fill="#c29563" stroke="#78350f" stroke-width="3" />
-        <!-- Center fold crease & tie notches -->
-        <line x1="320" y1="38" x2="320" y2="362" stroke="#451a03" stroke-width="5" stroke-dasharray="10 6" />
-        <circle cx="52" cy="110" r="5" fill="#171311" />
-        <circle cx="52" cy="290" r="5" fill="#171311" />
-        <circle cx="588" cy="110" r="5" fill="#171311" />
-        <circle cx="588" cy="290" r="5" fill="#171311" />
-
-        <!-- Section 1: Left Leaf Opening -->
-        <g class="ks2lab-svg-hit" data-pick-passage="0">
-          <rect x="52" y="64" width="242" height="132" rx="8"
-                fill="${pIdx === 0 ? 'rgba(254, 240, 138, 0.34)' : 'rgba(120, 53, 15, 0.1)'}"
-                stroke="${state.decodedPassages.has('p1') ? '#15803d' : pIdx === 0 ? '#b91c1c' : '#78350f'}"
-                stroke-width="2.5" />
-          <text x="66" y="88" fill="#451a03" font-size="11" font-weight="900">1. SCRIBE’S OPENING (11 SEPT)</text>
-          <text x="66" y="114" fill="#1c1917" font-family="Georgia, serif" font-style="italic" font-size="13">Cl. Severa Lepidinae suae</text>
-          <text x="66" y="136" fill="#1c1917" font-family="Georgia, serif" font-style="italic" font-size="13">III Idus Septembres, soror,</text>
-          <text x="66" y="158" fill="#1c1917" font-family="Georgia, serif" font-style="italic" font-size="13">ad diem sollemnem natalem...</text>
-          <text x="66" y="183" fill="${state.decodedPassages.has('p1') ? '#14532d' : '#7c2d12'}" font-size="10.5" font-weight="900">
-            ${state.decodedPassages.has('p1') ? '✓ Decoded: Birthday Party on 11 September' : 'Tap to Decode Passage 1'}
-          </text>
-        </g>
-
-        <!-- Section 2: Warm Friendship Message -->
-        <g class="ks2lab-svg-hit" data-pick-passage="1">
-          <rect x="52" y="210" width="242" height="126" rx="8"
-                fill="${pIdx === 1 ? 'rgba(254, 240, 138, 0.34)' : 'rgba(120, 53, 15, 0.1)'}"
-                stroke="${state.decodedPassages.has('p2') ? '#15803d' : pIdx === 1 ? '#b91c1c' : '#78350f'}"
-                stroke-width="2.5" />
-          <text x="66" y="234" fill="#451a03" font-size="11" font-weight="900">2. FRONTIER FRIENDSHIP</text>
-          <text x="66" y="260" fill="#1c1917" font-family="Georgia, serif" font-style="italic" font-size="13">...iucundiorem mihi diem</text>
-          <text x="66" y="282" fill="#1c1917" font-family="Georgia, serif" font-style="italic" font-size="13">interventu tuo facturus...</text>
-          <text x="66" y="304" fill="#1c1917" font-family="Georgia, serif" font-style="italic" font-size="13">Cerialem tuum saluta!</text>
-          <text x="66" y="325" fill="${state.decodedPassages.has('p2') ? '#14532d' : '#7c2d12'}" font-size="10.5" font-weight="900">
-            ${state.decodedPassages.has('p2') ? '✓ Decoded: Officers’ Families on the Wall' : 'Tap to Decode Passage 2'}
-          </text>
-        </g>
-
-        <!-- Section 3: Claudia Severa's Personal Cursive Hand! -->
-        <g class="ks2lab-svg-hit" data-pick-passage="2">
-          <rect x="348" y="168" width="242" height="168" rx="8"
-                fill="${pIdx === 2 ? 'rgba(254, 240, 138, 0.42)' : 'rgba(120, 53, 15, 0.14)'}"
-                stroke="${state.decodedPassages.has('p3') ? '#15803d' : pIdx === 2 ? '#b91c1c' : '#78350f'}"
-                stroke-width="3" />
-          <text x="362" y="192" fill="#7f1d1d" font-size="11" font-weight="900">3. SECOND HAND (CLAUDIA’S PEN!)</text>
-          <text x="362" y="222" fill="#0f172a" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="14">Sperabo te, soror.</text>
-          <text x="362" y="246" fill="#0f172a" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="14">Vale, soror, anima mea,</text>
-          <text x="362" y="270" fill="#0f172a" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="14">ita valeam karissima et have!</text>
-          <text x="362" y="314" fill="${state.decodedPassages.has('p3') ? '#14532d' : '#991b1b'}" font-size="10.5" font-weight="900">
-            ${state.decodedPassages.has('p3') ? '✓ Oldest Latin Writing by a Woman!' : 'Tap to Decode Claudia’s Own Hand'}
-          </text>
-        </g>
-
-        <text x="469" y="96" text-anchor="middle" fill="#451a03" font-size="11.5" font-weight="900">Address on Back:</text>
-        <text x="469" y="116" text-anchor="middle" fill="#292524" font-family="Georgia, serif" font-size="12.5">“To Sulpicia Lepidina, wife of Cerialis”</text>
-      </svg>
+      <div class="ks2lab-photo-stage is-tablet" role="group" aria-label="Real British Museum photograph of Vindolanda wooden birthday invitation Tab. Vindol. 291 with three clickable Latin ink passages">
+        <img src="${ASSETS.tablet291}" alt="Genuine British Museum photograph of Vindolanda wooden ink leaf tablet Tab. Vindol. 291 written in cursive Latin around AD 100" class="ks2lab-photo-stage-img archival-image" />
+        <div class="ks2lab-photo-cartouche">BRITISH MUSEUM • TAB. VINDOL. 291 (c. AD 100)</div>
+        ${regions
+          .map((r) => {
+            const decoded = state.decodedPassages.has(r.id);
+            const active = pIdx === r.idx;
+            return `<button type="button"
+                            class="ks2lab-tablet-hotspot ${active ? 'is-active' : ''} ${decoded ? 'is-decoded' : ''}"
+                            data-pick-passage="${r.idx}"
+                            style="left:${r.left};top:${r.top};width:${r.width};height:${r.height};"
+                            aria-label="${r.label}${decoded ? ' (decoded)' : ''}">
+                      <span class="ks2lab-tablet-tag">${decoded ? '✓ ' : ''}${r.label}</span>
+                    </button>`;
+          })
+          .join('')}
+      </div>
     `;
   }
 
   function renderKitBagSVG() {
+    const cards = [
+      { id: 'socks', name: 'Woollen Socks (Udones)', sub: 'Tab. Vindol. 346 winter parcel' },
+      { id: 'sandals', name: 'Leather Sandals (Soleae)', sub: 'Two pairs sent to the fort' },
+      { id: 'underpants', name: 'Linen Layers (Subligaria)', sub: 'Warm under-layers in rain' },
+      { id: 'pepper', name: 'Wheat &amp; Imported Pepper', sub: 'Trade across the Roman Empire' },
+    ];
     return `
-      <svg viewBox="0 0 640 400" class="ks2lab-svg-scene" role="img" aria-label="Roman frontier auxiliary soldier's leather kit bag and supply chest in chilly Northumberland">
-        <rect x="0" y="0" width="640" height="400" fill="#131c2e" />
-        <!-- Falling Northumberland rain streaks -->
-        <line x1="80" y1="20" x2="62" y2="75" stroke="#60a5fa" stroke-width="2" opacity="0.4" />
-        <line x1="210" y1="30" x2="192" y2="85" stroke="#60a5fa" stroke-width="2" opacity="0.4" />
-        <line x1="460" y1="24" x2="442" y2="79" stroke="#60a5fa" stroke-width="2" opacity="0.4" />
-        <line x1="560" y1="36" x2="542" y2="91" stroke="#60a5fa" stroke-width="2" opacity="0.4" />
-
-        <!-- Leather Satchel / Kit Chest -->
-        <rect x="110" y="92" width="420" height="256" rx="22" fill="#6b3410" stroke="#f59e0b" stroke-width="3.5" />
-        <rect x="134" y="122" width="372" height="202" rx="14" fill="#291d18" stroke="#b45309" stroke-width="2" />
-        <text x="320" y="62" text-anchor="middle" fill="#fde68a" font-size="15.5" font-weight="900">FRONTIER PARCEL (TAB. VINDOL. 346) AND FORT STORES</text>
-
-        ${KIT_ITEMS.filter((k) => k.authentic)
-          .map((k, idx) => {
-            const packed = state.packedKit.has(k.id);
-            const col = idx % 2;
-            const row = Math.floor(idx / 2);
-            const x = 154 + col * 172;
-            const y = 140 + row * 86;
-            return `
-              <g class="ks2lab-svg-hit" data-kit-pick="${k.id}">
-                <rect x="${x}" y="${y}" width="158" height="72" rx="10"
-                      fill="${packed ? '#14532d' : '#1e293b'}"
-                      stroke="${packed ? '#4ade80' : '#64748b'}" stroke-width="2" />
-                <text x="${x + 26}" y="${y + 43}" text-anchor="middle" font-size="24">${k.icon}</text>
-                <text x="${x + 48}" y="${y + 34}" fill="#f8fafc" font-size="10.5" font-weight="800">${packed ? '✓ Packed' : 'Tap to Pack'}</text>
-                <text x="${x + 48}" y="${y + 51}" fill="#fde68a" font-size="9.5" font-weight="700">${k.name.split(' (')[0]}</text>
-              </g>
-            `;
-          })
-          .join('')}
-
-        <text x="320" y="376" text-anchor="middle" fill="${state.mythSpotted ? '#86efac' : '#fca5a5'}" font-size="12" font-weight="800">
-          ${state.mythSpotted ? '✓ Summer-Tunic Myth Busted! Frontier Soldiers Wore Wool Socks and Cloaks' : 'Remember to tap the Bare-Legged Summer Tunic Myth on the right to bust it!'}
-        </text>
-      </svg>
+      <div class="ks2lab-kit-case" role="group" aria-label="Roman frontier curatorial evidence case displaying museum artefacts and Tab. Vindol. 346 accession tags">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding:0 2px;">
+          <strong style="font-family:Georgia,serif;font-size:0.78rem;color:#f5e3b3;letter-spacing:0.04em;">ROMAN FRONTIER CURATORIAL CASE • TAB. VINDOL. 346</strong>
+          <span style="font-size:0.7rem;font-weight:800;color:${state.mythSpotted ? '#86efac' : '#fde68a'};">${state.packedKit.size}/4 Packed${state.mythSpotted ? ' • ✓ Myth Checked' : ''}</span>
+        </div>
+        <div class="ks2lab-kit-banner-row">
+          <div class="ks2lab-kit-plate">
+            <img src="${ASSETS.pepperPot}" alt="Roman silver pepper pot shaped like an empress from the Hoxne Hoard" class="archival-image" />
+            <span>Silver Pepper Pot</span>
+          </div>
+          <div class="ks2lab-kit-plate">
+            <img src="${ASSETS.enamelledCup}" alt="Enamelled Roman bronze cup naming forts along Hadrian's Wall" class="archival-image" />
+            <span>Wall Souvenir Cup</span>
+          </div>
+          <div class="ks2lab-kit-plate">
+            <img src="${ASSETS.armour}" alt="Replica Roman iron strip armour (lorica segmentata) worn with warm tunics underneath" class="archival-image" />
+            <span>Iron Plate Armour</span>
+          </div>
+        </div>
+        <div class="ks2lab-specimen-grid">
+          ${cards
+            .map((c) => {
+              const packed = state.packedKit.has(c.id);
+              return `<button type="button" class="ks2lab-specimen-card ${packed ? 'is-packed' : ''}" data-kit-pick="${c.id}">
+                        <strong>${packed ? '✓ ' : ''}${c.name}</strong>
+                        <small>${c.sub}</small>
+                      </button>`;
+            })
+            .join('')}
+        </div>
+      </div>
     `;
   }
 
   function renderEmpireFrontierSVG() {
+    const { wallWest, wallEast, vindolanda, catuvellauni, batavia, syria, mauretania, rome } =
+      VINDOLANDA_EMPIRE_GIS.points;
+
     return `
-      <svg viewBox="0 0 640 400" class="ks2lab-svg-scene" role="img" aria-label="Map connecting Hadrian's Wall in northern Britain with the Lower Rhine, Syria in the Middle East, and Mauretania in North Africa">
-        <rect x="0" y="0" width="640" height="400" fill="#0d2238" />
-        <!-- Stylised Britain, Europe, Mediterranean, Syria & North Africa landmasses -->
-        <path d="M96 42 L166 42 L182 118 L112 126 Z" fill="#365314" stroke="#bef264" stroke-width="2" />
-        <line x1="112" y1="68" x2="168" y2="68" stroke="#ef4444" stroke-width="4" />
-        <text x="140" y="32" text-anchor="middle" fill="#fef08a" font-size="11.5" font-weight="900">HADRIAN’S WALL</text>
+      <svg viewBox="0 0 640 400" class="ks2lab-svg-scene" role="img" aria-label="Natural Earth map of the Roman Empire connecting Hadrian's Wall in northern Britain with Batavia, Syria, Mauretania, and southern Britain">
+        <defs>
+          <linearGradient id="vin-sea" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#11263b" />
+            <stop offset="52%" stop-color="#173550" />
+            <stop offset="100%" stop-color="#0d1e2f" />
+          </linearGradient>
+          <linearGradient id="vin-land" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#efe3ca" />
+            <stop offset="100%" stop-color="#d2bc93" />
+          </linearGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#vin-sea)" />
+        <path d="${VINDOLANDA_EMPIRE_GIS.graticule}" fill="none" stroke="rgba(214,196,158,0.11)" stroke-width="0.8" stroke-dasharray="3 4" pointer-events="none" />
 
-        <!-- Continental Europe / Lower Rhine -->
-        <path d="M210 92 L455 88 L495 210 L215 215 Z" fill="#3f6212" stroke="#a3e635" stroke-width="1.5" />
-        <!-- Syria / Middle East -->
-        <path d="M495 170 L612 170 L612 292 L505 280 Z" fill="#78350f" stroke="#fcd34d" stroke-width="1.5" />
-        <!-- North Africa / Mauretania -->
-        <path d="M125 272 L475 282 L495 384 L105 384 Z" fill="#92400e" stroke="#fde68a" stroke-width="1.5" />
+        <!-- Bathymetric coastal shelf + Natural Earth 1:50m Roman Empire landmass -->
+        <path d="${VINDOLANDA_EMPIRE_GIS.land}" fill="none" stroke="#9ed0e8" stroke-width="5" stroke-opacity="0.13" stroke-linejoin="round" pointer-events="none" />
+        <path d="${VINDOLANDA_EMPIRE_GIS.land}" fill="url(#vin-land)" stroke="#614122" stroke-width="0.9" stroke-opacity="0.8" stroke-linejoin="round" pointer-events="none" />
+        <path d="${VINDOLANDA_EMPIRE_GIS.britain}" fill="#e2d5b5" stroke="#4d3117" stroke-width="1.2" stroke-linejoin="round" pointer-events="none" />
 
-        <!-- Route arcs into Northern Britain -->
-        <path d="M255 126 Q205 92 152 72" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="6 4" />
-        <path d="M548 228 Q360 150 156 72" fill="none" stroke="#fb923c" stroke-width="3" stroke-dasharray="6 4" />
-        <path d="M215 322 Q150 210 140 74" fill="none" stroke="#4ade80" stroke-width="3" stroke-dasharray="6 4" />
+        <!-- Sea labels -->
+        <g font-family="Georgia, serif" font-style="italic" fill="#bcd8ea" fill-opacity="0.58" pointer-events="none">
+          <text x="64" y="182" text-anchor="middle" font-size="9.5" letter-spacing="1.2">ATLANTIC</text>
+          <text x="342" y="302" text-anchor="middle" font-size="9.5" letter-spacing="1.6">MARE NOSTRUM</text>
+        </g>
 
-        <circle cx="255" cy="126" r="8" fill="#38bdf8" stroke="#fff" stroke-width="2" />
-        <text x="268" y="130" fill="#e0f2fe" font-size="11" font-weight="800">Batavia (Lower Rhine)</text>
+        <!-- Provincial journey arcs converging on Vindolanda -->
+        <g fill="none" stroke-linecap="round" pointer-events="none">
+          <path d="M ${batavia[0]},${batavia[1]} Q 214,98 ${vindolanda[0]},${vindolanda[1]}" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="5 3" />
+          <path d="M ${syria[0]},${syria[1]} Q 396,196 ${vindolanda[0]},${vindolanda[1]}" stroke="#e89448" stroke-width="2.2" stroke-dasharray="6 4" />
+          <path d="M ${mauretania[0]},${mauretania[1]} Q 108,210 ${vindolanda[0]},${vindolanda[1]}" stroke="#5bc48a" stroke-width="2.2" stroke-dasharray="6 4" />
+          <path d="M ${catuvellauni[0]},${catuvellauni[1]} L ${vindolanda[0]},${vindolanda[1]}" stroke="#e8a1bd" stroke-width="1.8" stroke-dasharray="4 3" />
+        </g>
 
-        <circle cx="548" cy="228" r="8" fill="#fb923c" stroke="#fff" stroke-width="2" />
-        <text x="548" y="252" text-anchor="middle" fill="#ffedd5" font-size="11" font-weight="800">Hama and Palmyra (Syria)</text>
+        <!-- Hadrian's Wall frontier line -->
+        <line x1="${wallWest[0]}" y1="${wallWest[1]}" x2="${wallEast[0]}" y2="${wallEast[1]}" stroke="#b91c1c" stroke-width="3.6" stroke-linecap="round" />
+        <g transform="translate(${vindolanda[0] - 60}, ${vindolanda[1] - 32})" pointer-events="none">
+          <rect width="120" height="19" rx="3" fill="#121822" fill-opacity="0.93" stroke="#e5bc5b" stroke-width="1.1" />
+          <text x="60" y="12.5" text-anchor="middle" fill="#f5e3b3" font-family="Georgia, serif" font-size="8.6" font-weight="700">HADRIAN’S WALL</text>
+        </g>
 
-        <circle cx="215" cy="322" r="8" fill="#4ade80" stroke="#fff" stroke-width="2" />
-        <text x="215" y="346" text-anchor="middle" fill="#dcfce7" font-size="11" font-weight="800">Mauretania (North Africa)</text>
+        <!-- Rome subtle reference dot -->
+        <circle cx="${rome[0]}" cy="${rome[1]}" r="3.4" fill="#7c2824" stroke="#f5e3b3" stroke-width="1" />
+        <text x="${rome[0] + 7}" y="${rome[1] + 3}" fill="#3a2815" font-family="Georgia, serif" font-size="8" font-style="italic" font-weight="700">Roma</text>
 
-        <circle cx="152" cy="108" r="7" fill="#f472b6" stroke="#fff" stroke-width="2" />
-        <text x="166" y="114" fill="#fce7f3" font-size="10.5" font-weight="800">Catuvellauni (Southern Britain)</text>
+        <!-- Projected frontier origin pins & dark-slate serif callout pills -->
+        <circle cx="${batavia[0]}" cy="${batavia[1]}" r="5.5" fill="#0284c7" stroke="#f5e3b3" stroke-width="1.5" />
+        <g transform="translate(${batavia[0] + 10}, ${batavia[1] - 9})" pointer-events="none">
+          <rect width="134" height="18" rx="3" fill="#121822" fill-opacity="0.92" stroke="#38bdf8" stroke-width="1" />
+          <text x="67" y="12" text-anchor="middle" fill="#e0f2fe" font-family="Georgia, serif" font-size="8.2" font-weight="700">Batavia (Lower Rhine)</text>
+        </g>
+
+        <circle cx="${catuvellauni[0]}" cy="${catuvellauni[1]}" r="5.2" fill="#be185d" stroke="#f5e3b3" stroke-width="1.4" />
+        <g transform="translate(${catuvellauni[0] - 134}, ${catuvellauni[1] + 8})" pointer-events="none">
+          <rect width="144" height="18" rx="3" fill="#121822" fill-opacity="0.92" stroke="#e8a1bd" stroke-width="1" />
+          <text x="72" y="12" text-anchor="middle" fill="#fce7f3" font-family="Georgia, serif" font-size="8.1" font-weight="700">Catuvellauni (S. Britain)</text>
+        </g>
+
+        <circle cx="${syria[0]}" cy="${syria[1]}" r="5.8" fill="#c2410c" stroke="#f5e3b3" stroke-width="1.5" />
+        <g transform="translate(${syria[0] - 122}, ${syria[1] + 11})" pointer-events="none">
+          <rect width="150" height="18" rx="3" fill="#121822" fill-opacity="0.92" stroke="#e89448" stroke-width="1" />
+          <text x="75" y="12" text-anchor="middle" fill="#ffedd5" font-family="Georgia, serif" font-size="8.2" font-weight="700">Hama &amp; Palmyra (Syria)</text>
+        </g>
+
+        <circle cx="${mauretania[0]}" cy="${mauretania[1]}" r="5.8" fill="#15803d" stroke="#f5e3b3" stroke-width="1.5" />
+        <g transform="translate(${mauretania[0] - 62}, ${mauretania[1] + 11})" pointer-events="none">
+          <rect width="148" height="18" rx="3" fill="#121822" fill-opacity="0.92" stroke="#5bc48a" stroke-width="1" />
+          <text x="74" y="12" text-anchor="middle" fill="#dcfce7" font-family="Georgia, serif" font-size="8.2" font-weight="700">Mauretania (N. Africa)</text>
+        </g>
+
+        <!-- Cartouche & Compass Rose -->
+        <g transform="translate(412, 16)" pointer-events="none">
+          <rect width="212" height="32" rx="3" fill="#f7efe0" fill-opacity="0.94" stroke="#5c3a1e" stroke-width="1.3" />
+          <text x="106" y="15" text-anchor="middle" fill="#2e1d0f" font-family="Georgia, serif" font-size="9.2" font-weight="700" letter-spacing="0.5">ROMAN EMPIRE FRONTIER</text>
+          <text x="106" y="26" text-anchor="middle" fill="#6b4423" font-family="Georgia, serif" font-size="7.6" font-style="italic">c. AD 100–122 • Natural Earth Coastlines</text>
+        </g>
+        <g transform="translate(44, 344)" pointer-events="none">
+          <circle r="17" fill="#0d1e2f" fill-opacity="0.86" stroke="#c59f56" stroke-width="1.3" />
+          <polygon points="0,-12 3,-2.2 0,-4.5 -3,-2.2" fill="#e5bc5b" />
+          <polygon points="0,12 3,2.2 0,4.5 -3,2.2" fill="#cbd5e1" />
+          <polygon points="-12,0 -2.2,-3 -4.5,0 -2.2,3" fill="#cbd5e1" />
+          <polygon points="12,0 2.2,-3 4.5,0 2.2,3" fill="#cbd5e1" />
+          <text y="-20" text-anchor="middle" fill="#e5bc5b" font-family="Georgia, serif" font-size="8.2" font-weight="700">N</text>
+        </g>
+        <rect x="6" y="6" width="628" height="388" fill="none" stroke="#c59f56" stroke-width="1.4" pointer-events="none" />
+        <rect x="10" y="10" width="620" height="380" fill="none" stroke="#c59f56" stroke-width="0.6" stroke-opacity="0.65" pointer-events="none" />
       </svg>
     `;
   }
@@ -990,7 +1248,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
       </div>
 
       <div class="ks2lab-ctrl-group">
-        <span class="ks2lab-score-chip" title="Frontier Epigrapher Points">🪶 ${state.score} pts</span>
+        <span class="ks2lab-score-chip" title="Ancient Writing Detective Points">🪶 ${state.score} pts</span>
         <button type="button" class="ks2lab-ctrl-btn ${!sound.muted ? 'is-active' : ''}" data-action="toggle-sound" title="Toggle Studio Audio and Sound Effects">
           <span>${sound.muted ? '🔇' : '🔊'}</span>
           <span class="ks2lab-btn-label">${sound.muted ? 'Muted' : 'Sound On'}</span>
@@ -999,13 +1257,17 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
           <span>↺</span>
           <span class="ks2lab-btn-label">${state.resetArmed ? 'Sure?' : 'Reset'}</span>
         </button>
-        <button type="button" class="ks2lab-ctrl-btn ${state.isFullscreen ? 'is-active' : ''}" data-action="toggle-fs" title="${state.isFullscreen ? 'Switch to Windowed View' : 'Switch to Full-Screen View'}">
-          <span>${state.isFullscreen ? '🗗' : '⛶'}</span>
-          <span class="ks2lab-btn-label">${state.isFullscreen ? 'Windowed' : 'Full-Screen'}</span>
-        </button>
         ${
-          mountCfg.onClose
-            ? `<button type="button" class="ks2lab-ctrl-btn is-close" data-action="close-lab" aria-label="Close Interactive Lab" title="Close Lab">✕</button>`
+          !mountCfg.embeddedInArcade
+            ? `<button type="button" class="ks2lab-ctrl-btn ${state.isFullscreen ? 'is-active' : ''}" data-action="toggle-fs" title="${state.isFullscreen ? 'Switch to Windowed View' : 'Switch to Full-Screen View'}">
+                 <span>${state.isFullscreen ? '🗗' : '⛶'}</span>
+                 <span class="ks2lab-btn-label">${state.isFullscreen ? 'Windowed' : 'Full-Screen'}</span>
+               </button>`
+            : ''
+        }
+        ${
+          !mountCfg.embeddedInArcade && mountCfg.onClose
+            ? `<button type="button" class="ks2lab-ctrl-btn is-close" data-action="close-lab" aria-label="Close Lab" title="Close Lab">✕</button>`
             : ''
         }
       </div>
@@ -1039,26 +1301,26 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
 
           <div class="ks2lab-cover-info">
             <div>
-              ${renderEscapeCoverSealHTML('HISTORYSTEP • OFFICIAL ESCAPE LAB')}
-              <div class="ks2lab-kicker">🪶 VOICED KS2 FRONTIER ESCAPE LAB • ROMAN BRITAIN (c. AD 100)</div>
+              ${renderEscapeCoverSealHTML('HISTORYSTEP • KS2 ARCHAEOLOGY LAB')}
+              <div class="ks2lab-kicker">🪶 KS2 ARCHAEOLOGY LAB • ROMAN BRITAIN (c. AD 100–122)</div>
               <h2 class="ks2lab-hero-title">Ink on the Frontier: The Vindolanda Postbag Lab</h2>
               <p class="ks2lab-hero-sub">
-                Watch the <strong>Studio-voiced AD 100 frontier opening</strong>, inspect Vindolanda’s granaries and wet ditch, decode Claudia Severa’s birthday invitation, pack a soldier’s winter socks, and meet families from across the Roman Empire!
+                Explore Vindolanda Fort (c. AD 100), where wet ${renderGlossaryTermHTML('oxygen-free', 'With no air inside, so tiny germs cannot rot wood or leather.')} mud saved thin ink letters. Meet families from across the Roman Empire!
               </p>
               <div class="ks2lab-badge-row">
-                <span class="ks2lab-badge">🎬 Voiced AD 100 Cinema</span>
-                <span class="ks2lab-badge">🔒 Lock 1: Fort Map</span>
-                <span class="ks2lab-badge">🔒 Lock 2: Tablet 291</span>
-                <span class="ks2lab-badge">🔒 Lock 3: Winter Parcel</span>
-                <span class="ks2lab-badge">🔒 Lock 4: Empire Voices</span>
+                <span class="ks2lab-badge">🎬 Voiced Opening</span>
+                <span class="ks2lab-badge">🔒 1. Fort Map</span>
+                <span class="ks2lab-badge">🔒 2. Tablet 291</span>
+                <span class="ks2lab-badge">🔒 3. Winter Parcel</span>
+                <span class="ks2lab-badge">🔒 4. Empire Voices</span>
               </div>
             </div>
             <div style="display:flex;flex-direction:column;gap:8px;">
               <button type="button" class="ks2lab-cta-primary" data-cinema-start="prologue">
-                <span>🎬 Watch Voiced AD 100 Opening &amp; Open Postbag</span>
+                <span>🎬 Watch Voiced Opening &amp; Open Postbag</span>
               </button>
               <button type="button" class="hh-er-cover-secondary-cta" data-step-go="stage1">
-                ⚡ Skip Opening → Jump Straight to Stage 1 (Vindolanda Fort)
+                ⚡ Skip Opening → Go to Stage 1 (Vindolanda Fort)
               </button>
             </div>
           </div>
@@ -1145,11 +1407,11 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
             </div>
             <div class="ks2lab-plate-card">
               <div class="ks2lab-plate-frame">
-                <img src="${ASSETS.fortRuins}" alt="Low stone wall foundations and room layouts of Vindolanda Roman Fort set against green Northumberland hills" class="archival-image" />
+                <img src="${ASSETS.milecastle}" alt="Stone remains of Milecastle 39 along Hadrian's Wall in Northumberland hills" class="archival-image" />
               </div>
               <div>
-                <div class="ks2lab-plate-kicker">Fieldwork Plate • Vindolanda Fort, Northumberland</div>
-                <p class="ks2lab-plate-caption">Stone foundations of Vindolanda along the Stanegate frontier, beneath which earlier timber forts and ink tablets lay sealed in wet mud.</p>
+                <div class="ks2lab-plate-kicker">Hadrian’s Wall Frontier • Milecastle 39</div>
+                <p class="ks2lab-plate-caption">A guarded stone milecastle built every Roman mile along the 73-mile frontier wall just north of Vindolanda.</p>
               </div>
             </div>
           </div>
@@ -1165,7 +1427,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
               <span class="ks2lab-card-kicker">Stage 1 of 5 • Garrison Inspector (${state.fortZonesFound.size}/4 Zones)</span>
               <h3 class="ks2lab-card-title">Garrison on the Northern Frontier</h3>
               <p class="ks2lab-card-prose">
-                Before Emperor Hadrian began his 73-mile stone Wall in AD 122, forts like Vindolanda guarded the northern road. Inspect all four numbered zones!
+                In AD 122, Hadrian’s Wall ran 73 miles (80 Roman miles) from Wallsend to Bowness-on-Solway. It split Roman Britain from Caledonia (Scotland), with a ${renderGlossaryTermHTML('milecastle', 'A small guarded stone gate built every Roman mile along Hadrian’s Wall.')} every Roman mile and 16 forts like Housesteads!
               </p>
               <div class="ks2lab-detail-box">
                 <h4 class="ks2lab-detail-title">${zone.icon} ${zone.detailTitle}</h4>
@@ -1175,16 +1437,18 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
 
             <div class="ks2lab-card">
               <span class="ks2lab-card-kicker">Quick Check • Unlock Stage 1 Completion</span>
-              <p class="ks2lab-quiz-q">Why did Roman engineers raise Vindolanda’s granary floor on short stone pillars AND build the bathhouse outside the walls?</p>
+              <p class="ks2lab-quiz-q">Why did engineers raise the granary on pillars AND put the bathhouse outside the walls?</p>
               <div class="ks2lab-opt-stack">
                 <button type="button" class="ks2lab-opt-btn ${state.stage1Check === 'correct' ? 'is-correct' : ''}" data-s1-check="correct">
-                  Pillars kept wheat dry and mouse-free, while outside baths prevented fort fires!
+                  Pillars kept wheat dry and mouse-free, while outside baths lowered fire risk.
                 </button>
                 <button type="button" class="ks2lab-opt-btn ${state.stage1Check === 'wrong' ? 'is-wrong' : ''}" data-s1-check="wrong">
-                  Roman border laws banned soldiers from eating wheat bread or washing in Britain.
+                  Roman laws banned soldiers from eating wheat bread or washing in Britain.
                 </button>
               </div>
             </div>
+            <div id="ks2-vin-cooldown-slot"></div>
+            <div id="ks2-vin-hint-slot">${renderHintSlotHTML('stage1')}</div>
           </div>
         </div>
       `;
@@ -1200,11 +1464,11 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
             <div class="ks2lab-svg-frame">${renderBirchTabletSVG()}</div>
             <div class="ks2lab-plate-card">
               <div class="ks2lab-plate-frame">
-                <img src="${ASSETS.tablet291}" alt="Real Vindolanda wooden birthday invitation Tab. Vindol. 291 showing Claudia Severa's cursive Latin ink postscript in the lower right corner" class="archival-image" />
+                <img src="${ASSETS.waxTablet}" alt="Excavated Roman wooden writing tablet paired with a pointed iron stylus from Londinium" class="archival-image" />
               </div>
               <div>
-                <div class="ks2lab-plate-kicker">Primary Ink Evidence • Tab. Vindol. 291</div>
-                <p class="ks2lab-plate-caption">Notice how the neat scribe’s handwriting on the left changes in the lower right corner where Claudia Severa took the pen herself!</p>
+                <div class="ks2lab-plate-kicker">Comparative Evidence • Roman Writing Tablet &amp; Stylus</div>
+                <p class="ks2lab-plate-caption">Most Roman letters scratched wax with an iron stylus (like this Londinium find). Vindolanda’s wet ditch uniquely preserved thin birch-wood ink leaves like Tab. Vindol. 291 above!</p>
               </div>
             </div>
           </div>
@@ -1253,6 +1517,8 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
 
               ${isSolved ? `<p class="ks2lab-quiz-feedback">✓ ${passage.note}</p>` : ''}
             </div>
+            <div id="ks2-vin-cooldown-slot"></div>
+            <div id="ks2-vin-hint-slot">${renderHintSlotHTML('stage2')}</div>
           </div>
         </div>
       `;
@@ -1279,15 +1545,15 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
           <div class="ks2lab-panel-col">
             ${renderTaskCalloutHTML(
               'stage3',
-              'Tap all 4 real Vindolanda winter supplies to pack the satchel AND tap the bare-legged summer tunic to bust the myth and unlock Stage 4.',
+              'Test all 5 kit items on the list: pack the 4 real winter supplies and spot the 1 item that did not fit cold northern weather.',
               'stage4',
               'Next: Empire Voices',
             )}
             <div class="ks2lab-card">
-              <span class="ks2lab-card-kicker">Stage 3 of 5 • Quartermaster’s Kit (${state.packedKit.size}/4 Packed + ${state.mythSpotted ? '1/1' : '0/1'} Myth Busted)</span>
+              <span class="ks2lab-card-kicker">Stage 3 of 5 • Quartermaster’s Kit (${state.packedKit.size}/4 Packed + ${state.mythSpotted ? '1/1' : '0/1'} Check)</span>
               <h3 class="ks2lab-card-title">Pack a Chilly Frontier Soldier’s Parcel</h3>
               <p class="ks2lab-card-prose">
-                Tap all four real items recorded on Vindolanda tablets to pack the winter satchel—and tap the Hollywood summer-tunic myth to bust it!
+                Check all five items below. Four were real Vindolanda winter supplies, while one does not fit cold northern winters!
               </p>
 
               <div class="ks2lab-sim-steps">
@@ -1301,7 +1567,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
                         isDone
                           ? item.authentic
                             ? '✓ Packed'
-                            : '✗ Myth Busted!'
+                            : '✓ Unsuitable Kit Spotted'
                           : 'Inspect'
                       }</span>
                     </button>
@@ -1314,6 +1580,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
                 <p class="ks2lab-detail-text">${selItem.detail}</p>
               </div>
             </div>
+            <div id="ks2-vin-hint-slot">${renderHintSlotHTML('stage3')}</div>
           </div>
         </div>
       `;
@@ -1351,7 +1618,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
               <span class="ks2lab-card-kicker">Stage 4 of 5 • Diverse Frontier Matcher (${state.matchedProfiles.size}/${FRONTIER_PROFILES.length} Matched)</span>
               <h3 class="ks2lab-card-title">Who Lived Beside Hadrian’s Wall?</h3>
               <p class="ks2lab-card-prose">
-                Match each real regiment or frontier family to their homeland across the Roman Empire!
+                Non-citizen ${renderGlossaryTermHTML('auxiliary', 'Soldiers from across the Roman Empire who guarded the borders.')} troops formed each fort’s ${renderGlossaryTermHTML('garrison', 'The group of soldiers who live in and guard a fort.')}. Families also lived in busy ${renderGlossaryTermHTML('vicus', 'A town of families and shops just outside a Roman fort gate.')} towns!
               </p>
 
               ${
@@ -1360,7 +1627,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
                 <div class="ks2lab-detail-box" style="border-left-color:#22c55e;">
                   <h4 class="ks2lab-detail-title">✓ All 4 Frontier Profiles Matched!</h4>
                   <p class="ks2lab-detail-text">
-                    From Batavian horsemen and Syrian archers to North African Moors and British-Syrian families in the vicus towns, Hadrian’s Wall brought three continents together!
+                    Batavians, Syrian archers, Aurelian Moors, and British-Syrian families shared the frontier across three continents!
                   </p>
                 </div>
               `
@@ -1387,6 +1654,8 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
                   : ''
               }
             </div>
+            <div id="ks2-vin-cooldown-slot"></div>
+            <div id="ks2-vin-hint-slot">${renderHintSlotHTML('stage4')}</div>
           </div>
         </div>
       `;
@@ -1394,6 +1663,9 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
 
     // Stage 5: Frontier Archivist's Dispatch
     const allSolved = isStageComplete('stage5');
+    const locksCount = getLocksCount();
+    const remainingLocks = 4 - locksCount;
+    const fullyComplete = isLabFullyComplete();
     return `
       <div>
         <div class="ks2lab-card" style="margin-bottom:14px;">
@@ -1403,7 +1675,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
           </div>
           <h3 class="ks2lab-card-title">Seal Your Vindolanda Frontier Report</h3>
           <p class="ks2lab-card-prose">
-            Verify all four primary-evidence conclusions from Vindolanda and Hadrian’s Wall to earn your Roman Frontier Epigrapher Certificate!
+            Verify all four primary-evidence conclusions from Vindolanda and Hadrian’s Wall to earn your Ancient Writing Detective Certificate!
           </p>
         </div>
 
@@ -1433,39 +1705,53 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
           }).join('')}
         </div>
 
-        ${renderWorkbookCodeCardHTML({
-          slotLabel: 'OFFICIAL HISTORICAL VERDICT PHRASE • ROMANS IN BRITAIN',
-          phrase: 'INK TABLETS REVEALED MULTICULTURAL ROMAN BRITAIN',
-          instruction:
-            'Record this unlocked Historical Verdict Phrase in your planner, exercise book, or digital class assignment (Teams / Google Classroom) to verify completion!',
-        })}
+        <div id="ks2-vin-cooldown-slot"></div>
+        <div id="ks2-vin-hint-slot">${renderHintSlotHTML('stage5')}</div>
 
         <div style="margin:10px 0;display:flex;gap:8px;flex-wrap:wrap;">
           <button type="button" class="ks2lab-cta-primary" style="width:auto;padding:10px 18px;" data-cinema-start="epilogue">
-            🎬 Watch 2-Scene Voiced Vindolanda Cinematic Ending
+            🎬 Watch 2-Scene Voiced Vindolanda Ending
           </button>
         </div>
 
         ${
-          allSolved
+          fullyComplete
             ? `
           <div class="ks2lab-cert-banner">
             <div>
               <div class="ks2lab-kicker" style="color:#fde047;">🏅 IMPERIAL FRONTIER ARCHIVE • HISTORYSTEP</div>
-              <h3 class="ks2lab-card-title" style="font-size:1.35rem;">Roman Frontier Epigrapher Certificate Unlocked!</h3>
+              <h3 class="ks2lab-card-title" style="font-size:1.35rem;">Ancient Writing Detective Certificate Unlocked!</h3>
               <div class="ks2lab-cert-pillars">
-                <span class="ks2lab-cert-pill">✓ Vindolanda Garrison Engineering</span>
+                <span class="ks2lab-cert-pill">✓ Vindolanda Fort (c. AD 100)</span>
                 <span class="ks2lab-cert-pill">✓ Claudia Severa’s Birthday Tablet</span>
                 <span class="ks2lab-cert-pill">✓ Tab. Vindol. 346 Winter Parcel</span>
-                <span class="ks2lab-cert-pill">✓ Multi-Continental Frontier Life</span>
+                <span class="ks2lab-cert-pill">✓ Hadrian’s Wall (AD 122)</span>
               </div>
             </div>
-            <button type="button" class="ks2lab-print-btn" data-action="print-cert">
-              🖨️ Print Epigrapher Certificate
-            </button>
+            <div class="ks2lab-cert-actions">
+              <button type="button" class="ks2lab-print-btn" data-action="print-cert">
+                🖨️ Print Detective Certificate
+              </button>
+            </div>
+          </div>
+          ${renderAutomatedSelfDebriefHTML(buildDebriefConfig())}
+        `
+            : allSolved
+              ? `
+          <div class="ks2lab-debrief-pending">
+            🔒 <strong>${remainingLocks} of 4 locks still open</strong> — finish them to unlock your full Certificate and Homework Code.
+          </div>
+          ${renderAutomatedSelfDebriefHTML(buildDebriefConfig())}
+        `
+              : `
+          <div class="ks2lab-debrief-pending">
+            📋 ${
+              remainingLocks > 0
+                ? `${remainingLocks} of 4 locks still open — finish them and all 4 quick checks above to unlock your full Certificate and Homework Code.`
+                : 'Complete all 4 quick checks above to unlock your <strong>Ancient Writing Detective Certificate</strong>, <strong>Historian’s Case Report</strong>, and Homework Code.'
+            }
           </div>
         `
-            : ''
         }
       </div>
     `;
@@ -1489,17 +1775,21 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     } else if (state.step === 'stage3') {
       statusMsg = curDone
         ? '<strong>✓ Stage 3 Complete!</strong> Winter kit packed & myth busted'
-        : `<strong>Stage 3 of 5</strong> • Packed ${state.packedKit.size}/4 supplies + ${state.mythSpotted ? '1/1' : '0/1'} myth check`;
+        : `<strong>Stage 3 of 5</strong> • Packed ${state.packedKit.size}/4 supplies + ${state.mythSpotted ? '1/1' : '0/1'} winter check`;
     } else if (state.step === 'stage4') {
       statusMsg = curDone
         ? '<strong>✓ Stage 4 Complete!</strong> Empire voices matched'
         : `<strong>Stage 4 of 5</strong> • Matched ${state.matchedProfiles.size}/${FRONTIER_PROFILES.length} frontier profiles`;
     } else if (state.step === 'stage5') {
-      statusMsg = curDone
+      const remainingLocks = 4 - getLocksCount();
+      statusMsg = isLabFullyComplete()
         ? `<strong>🏆 Lab Complete!</strong> Final Score: ${state.score} pts`
-        : `<strong>Stage 5 of 5</strong> • Verified ${state.dispatchCredited.size}/4 dispatch questions`;
+        : curDone
+          ? `<strong>${remainingLocks} of 4 locks still open</strong> — finish them to unlock your full Certificate and Homework Code.`
+          : `<strong>Stage 5 of 5</strong> • Verified ${state.dispatchCredited.size}/4 dispatch questions`;
     }
 
+    const canPrintCert = isLabFullyComplete();
     return `
       <button type="button" class="ks2lab-nav-btn" data-step-go="${prev ? prev.id : ''}" ${!prev ? 'disabled' : ''}>
         ← Back
@@ -1510,7 +1800,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
           ? `<button type="button" class="ks2lab-nav-btn ${curDone ? 'is-primary' : ''}" data-step-go="${next.id}">
                ${state.step === 'cover' ? 'Start Stage 1 →' : 'Next Stage →'}
              </button>`
-          : `<button type="button" class="ks2lab-nav-btn ${curDone ? 'is-primary' : ''}" data-action="${curDone ? 'print-cert' : ''}" ${!curDone ? 'disabled' : ''}>
+          : `<button type="button" class="ks2lab-nav-btn ${canPrintCert ? 'is-primary' : ''}" data-action="${canPrintCert ? 'print-cert' : ''}" ${!canPrintCert ? 'disabled' : ''}>
                🖨️ Certificate
              </button>`
       }
@@ -1519,10 +1809,18 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
 
   function renderBrandBarHTML() {
     const locks = ['stage1', 'stage2', 'stage3', 'stage4'].filter((id) => isStageComplete(id)).length;
+    const bdaMode = Boolean(shellEl?.classList.contains('hh-er-bda-mode'));
+    const lineFocus = Boolean(shellEl?.classList.contains('hh-er-line-focus'));
     return renderEscapeBrandBarHTML({
-      eraTag: 'KS2 • ROMAN FRONTIER (c. AD 100)',
+      seriesLabel: 'KS2 Archaeology Lab',
+      eraTag: 'ROMAN BRITAIN • c. AD 100–122',
       locksCracked: locks,
       totalLocks: 4,
+      a11yControlsHTML: renderEscapeA11yToolbarHTML({
+        bdaMode,
+        lineFocus,
+        showTimerToggle: false,
+      }),
     });
   }
 
@@ -1545,6 +1843,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
       }
       if (bodyEl) bodyEl.innerHTML = renderStageBodyHTML();
       if (navEl) navEl.innerHTML = renderBottomNavHTML();
+      updateCooldownSlot();
     };
 
     if (scrollToTop) {
@@ -1567,6 +1866,35 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
 
   shellEl = container.querySelector('.ks2lab-shell');
   scrollLock.bindShellPointerGuards(shellEl);
+  bindEscapeA11yDelegation(shellEl);
+  bindAutomatedSelfDebrief(shellEl, {
+    onSubmitColdTransfer: ({ responseText, selectedChoice }) => {
+      state.debriefResponse = responseText || '';
+      state.debriefChoice = selectedChoice || '';
+      state.debriefSubmitted = true;
+      sound.success();
+      save();
+      render(false);
+    },
+    onToggleSelfCheck: (idx, checked) => {
+      state.debriefSelfChecks[idx] = Boolean(checked);
+      save();
+    },
+    buildRevisionCardText: () => {
+      const cfg = buildDebriefConfig();
+      return [
+        'HistoryStep — Vindolanda & Hadrian’s Wall Case File (c. AD 100–122)',
+        ...cfg.revisionCard.facts.map((f) => `- ${f}`),
+        `Key Historical Rule: ${cfg.revisionCard.disciplinaryRule}`,
+        state.debriefChoice || state.debriefResponse
+          ? `My Takeaway: ${[state.debriefChoice, state.debriefResponse].filter(Boolean).join(' — ')}`
+          : '',
+        cfg.verificationPhrase ? `Verdict Phrase: ${cfg.verificationPhrase}` : '',
+      ]
+        .filter(Boolean)
+        .join('\n');
+    },
+  });
 
   shellEl.addEventListener('change', (e) => {
     const sel = e.target.closest('#ks2-vin-mob-select');
@@ -1620,6 +1948,22 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
       return;
     }
 
+    const hintRevealBtn = e.target.closest('[data-hh-hint-reveal]');
+    if (hintRevealBtn) {
+      const stageId = hintRevealBtn.getAttribute('data-hh-hint-reveal');
+      hints.revealNextTier(stageId);
+      sound.click();
+      save();
+      updateHintSlot();
+      return;
+    }
+
+    const guidedBtn = e.target.closest('[data-hh-guided-unlock]');
+    if (guidedBtn) {
+      applyGuidedUnlock(guidedBtn.getAttribute('data-hh-guided-unlock'));
+      return;
+    }
+
     const actionEl = e.target.closest('[data-action]');
     if (actionEl) {
       const act = actionEl.getAttribute('data-action');
@@ -1644,6 +1988,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
           resetLab();
         }
       } else if (act === 'toggle-fs') {
+        if (mountCfg.embeddedInArcade) return;
         state.isFullscreen = !state.isFullscreen;
         if (state.isFullscreen) fsSync.requestFs();
         else fsSync.exitFs();
@@ -1669,6 +2014,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
         state.fortZonesFound.add(z.id);
         addScore(10);
       }
+      if (isStageComplete('stage1')) hints.markSolved('stage1');
       sound.click();
       say(z.icon, z.speaker, z.quote, !sound.muted);
       save();
@@ -1678,24 +2024,29 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
 
     const s1Btn = e.target.closest('[data-s1-check]');
     if (s1Btn) {
+      if (cooldown.isCoolingDown()) return;
       const v = s1Btn.getAttribute('data-s1-check');
       if (v === 'correct') {
         if (state.stage1Check !== 'correct') addScore(15);
         state.stage1Check = 'correct';
+        cooldown.reset();
+        if (isStageComplete('stage1')) hints.markSolved('stage1');
         sound.success();
         say(
           '🌾',
           'Optio Marcus • Fort Quartermaster',
-          'Exactement—or as we say in Latin, optime! Dry grain inside the walls and safe bath furnaces outside kept every frontier fort running.',
+          'Spot-on! Dry grain inside the fort and hot baths outside kept everyone safe.',
           !sound.muted,
         );
       } else {
         state.stage1Check = 'wrong';
+        hints.recordWrongAttempt('stage1', 'Granary pillars stopped damp air and mice; outside baths stopped fires.');
+        cooldown.trigger('Pause and check: soldiers needed dry bread and safe bath fires!');
         sound.warn();
         say(
           '🏛️',
           'Prefect Flavius Cerialis',
-          'Check our granary pillars and bathhouse again—soldiers relied on daily bread rations and hot baths!',
+          'Check the granary pillars and bathhouse again—soldiers needed bread and hot baths!',
           !sound.muted,
         );
       }
@@ -1715,7 +2066,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
         say(
           '💌',
           'Claudia Severa • Tablet 291',
-          `Inspecting ${TABLET_PASSAGES[idx].sectionLabel}—choose the matching English translation on the right!`,
+          `Reading ${TABLET_PASSAGES[idx].sectionLabel}. Pick the matching meaning!`,
           !sound.muted,
         );
         save();
@@ -1726,16 +2077,19 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
 
     const decBtn = e.target.closest('[data-decode-opt]');
     if (decBtn) {
+      if (cooldown.isCoolingDown()) return;
       const optId = decBtn.getAttribute('data-decode-opt');
       const passage = TABLET_PASSAGES[state.activePassageIdx];
       const chosen = passage?.options.find((o) => o.id === optId);
       if (!passage || !chosen) return;
       if (chosen.correct) {
         state.wrongPassageChoice = '';
+        cooldown.reset();
         if (!state.decodedPassages.has(passage.id)) {
           state.decodedPassages.add(passage.id);
           addScore(15);
         }
+        if (isStageComplete('stage2')) hints.markSolved('stage2');
         sound.success();
         say('💌', 'Claudia Severa • Decoded!', passage.note, !sound.muted);
         if (state.activePassageIdx < TABLET_PASSAGES.length - 1) {
@@ -1744,11 +2098,13 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
         }
       } else {
         state.wrongPassageChoice = `${passage.id}:${optId}`;
+        hints.recordWrongAttempt('stage2', 'Check Latin words like Septembres, natalem (birthday), and soror (sister).');
+        cooldown.trigger('Pause and look for natalem (birthday), Cerialem, and soror (sister)!');
         sound.warn();
         say(
           '🪶',
-          'Dr Hannah Ross • Latin Clue',
-          'Look closely at words like Septembres, natalem (birthday), Cerialem, and soror (sister)!',
+          'Dr Hannah Ross • Frontier Guide',
+          'Look closely at Septembres, natalem (birthday), and soror (sister)!',
           !sound.muted,
         );
       }
@@ -1777,8 +2133,9 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
           addScore(15);
         }
         sound.warn();
-        say('🥶', 'Myth Busted • Chilly Northumberland!', item.detail, !sound.muted);
+        say('🥶', 'Myth Busted • Chilly Frontier!', item.detail, !sound.muted);
       }
+      if (isStageComplete('stage3')) hints.markSolved('stage3');
       save();
       render(false);
       return;
@@ -1787,6 +2144,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     // Stage 4: Empire Voices Matcher
     const matchBtn = e.target.closest('[data-match-origin]');
     if (matchBtn) {
+      if (cooldown.isCoolingDown()) return;
       const originId = matchBtn.getAttribute('data-match-origin');
       const curProfile = FRONTIER_PROFILES.find((p) => !state.matchedProfiles.has(p.id));
       if (!curProfile) return;
@@ -1794,17 +2152,21 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
         state.matchedProfiles.add(curProfile.id);
         state.profileFeedback = `✓ ${curProfile.explain}`;
         state.profileFeedbackWrong = false;
+        cooldown.reset();
         addScore(14);
+        if (isStageComplete('stage4')) hints.markSolved('stage4');
         sound.success();
         say('🌍', curProfile.person, curProfile.explain, !sound.muted);
       } else {
-        state.profileFeedback = `Not quite! Re-read the inscription clue for ${curProfile.person}.`;
+        state.profileFeedback = `Not quite! Re-read the clue for ${curProfile.person}.`;
         state.profileFeedbackWrong = true;
+        hints.recordWrongAttempt('stage4', `Look for homeland words in the clue for ${curProfile.person}.`);
+        cooldown.trigger(`Pause and check the homeland clue for ${curProfile.person}.`);
         sound.warn();
         say(
           '🔎',
           'Barates of Palmyra',
-          `Check the clue carefully for ${curProfile.person}—look for Rhine delta, Syrian archers, Mauretania, or Palmyra + Catuvellauni!`,
+          'Look for Rhine, Syria, Mauretania, or Palmyra in the clue!',
           !sound.muted,
         );
       }
@@ -1816,6 +2178,7 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     // Stage 5: Dispatch Questions
     const dispBtn = e.target.closest('[data-dispatch-q]');
     if (dispBtn) {
+      if (cooldown.isCoolingDown()) return;
       const qId = dispBtn.getAttribute('data-dispatch-q');
       const optId = dispBtn.getAttribute('data-dispatch-opt');
       const q = DISPATCH_QUESTIONS.find((item) => item.id === qId);
@@ -1823,16 +2186,20 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
       if (!q || !opt) return;
       state.dispatchAnswers[qId] = optId;
       if (opt.correct) {
+        cooldown.reset();
         if (!state.dispatchCredited.has(qId)) {
           state.dispatchCredited.add(qId);
           addScore(state.dispatchHadWrong.has(qId) ? 8 : 15);
         }
+        if (isStageComplete('stage5')) hints.markSolved('stage5');
         sound.success();
-        say('🏅', 'Dr Hannah Ross • Dispatch Verified', q.feedback, !sound.muted);
+        say('🏅', 'Dr Hannah Ross • Frontier Guide', q.feedback, !sound.muted);
       } else {
         state.dispatchHadWrong.add(qId);
+        hints.recordWrongAttempt('stage5', q.question);
+        cooldown.trigger('Pause and check your Vindolanda tablet clues before trying again.');
         sound.warn();
-        say('🔎', 'Dr Hannah Ross • Check Your Tablets', 'Re-check your Vindolanda evidence and try the other statement!', !sound.muted);
+        say('🔎', 'Dr Hannah Ross • Frontier Guide', 'Check your tablet clues and try the other answer!', !sound.muted);
       }
       save();
       render(false);
@@ -1848,7 +2215,10 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
       disconnectObserver = null;
     }
     if (resetArmTimer) clearTimeout(resetArmTimer);
-    if (state.isFullscreen) fsSync.exitFs();
+    if (hintTickTimer) clearInterval(hintTickTimer);
+    cooldown.destroy();
+    stopEscapeReadAloud();
+    if (!mountCfg.embeddedInArcade && state.isFullscreen) fsSync.exitFs();
     scrollLock.dispose();
     fsSync.dispose();
     cinemaVoice.destroy();
@@ -1864,6 +2234,13 @@ export function mountKs2VindolandaLab(container, opts = {}, legacyCtx = {}) {
     disconnectObserver.observe(document.body, { childList: true, subtree: true });
   }
 
+  hintTickTimer = setInterval(() => {
+    if (unmounted || !VINDOLANDA_HINTS[state.step] || isStageComplete(state.step)) return;
+    const st = hints.getStageState(state.step);
+    if (st.nextTier) updateHintSlot();
+  }, 1000);
+
+  if (VINDOLANDA_HINTS[state.step]) hints.enterStage(state.step, VINDOLANDA_HINTS[state.step].label);
   preloadStageAssets(state.step);
   render(false);
 

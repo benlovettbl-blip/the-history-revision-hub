@@ -663,10 +663,11 @@ export default {
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Long-term unfairness boiled over in 1789 because France’s Ancien Régime forced the Third Estate to carry the kingdom while sparing the rich. Clergy and nobles avoided direct taxes, leaving ninety-eight in every hundred citizens paying salt taxes, tithes, and lordly dues. When American war debts bankrupted the crown and 1788 hailstorms ruined crops, bread took four fifths of a worker’s wage. As a result, anger built quickly. Crucially, political deadlock turned hunger into revolution. At the May 1789 Estates-General, clergy and nobles outvoted commoners two to one, prompting deputies to swear the Tennis Court Oath. Paris crowds stormed the Bastille on 14 July, rural riots ended feudal dues, and seven thousand women marched to Versailles on 5 October to bring Louis XVI to Paris. Therefore, street pressure shattered royal control.",
+              "text": "Long-term unfairness boiled over in 1789 because France’s Ancien Régime forced the Third Estate to carry the kingdom while sparing the rich. Clergy and nobles avoided direct taxes, leaving ninety-eight in every hundred citizens paying salt taxes, tithes, and lordly dues. When American war debts bankrupted the crown and 1788 hailstorms ruined crops, bread took four fifths of a worker’s wage. As a result, anger built quickly.\n\nCrucially, political deadlock turned hunger into revolution. At the May 1789 Estates-General, clergy and nobles outvoted commoners two to one, prompting deputies to swear the Tennis Court Oath. Paris crowds stormed the Bastille on 14 July, rural riots ended feudal dues, and seven thousand women marched to Versailles on 5 October to bring Louis XVI to Paris. Therefore, street pressure shattered royal control.",
               "verdict": "Two focused analytical paragraphs linking structural tax unfairness, harvest crisis, political stalemate, and decisive crowd action."
             }
-          }
+          },
+          "model": "Long-term unfairness boiled over in 1789 because France’s Ancien Régime forced the Third Estate to carry the kingdom while sparing the rich. Clergy and nobles avoided direct taxes, leaving ninety-eight in every hundred citizens paying salt taxes, tithes, and lordly dues. When American war debts bankrupted the crown and 1788 hailstorms ruined crops, bread took four fifths of a worker’s wage. As a result, anger built quickly.\n\nCrucially, political deadlock turned hunger into revolution. At the May 1789 Estates-General, clergy and nobles outvoted commoners two to one, prompting deputies to swear the Tennis Court Oath. Paris crowds stormed the Bastille on 14 July, rural riots ended feudal dues, and seven thousand women marched to Versailles on 5 October to bring Louis XVI to Paris. Therefore, street pressure shattered royal control."
         }
       ],
       "quiz": [
@@ -1553,7 +1554,7 @@ export default {
           "act": 1,
           "title": "Flight, War & Olympe de Gouges (1791–1792)",
           "theme_heading": "Flight, War & Olympe de Gouges (1791–1792)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Late on a warm June night in 1791, a heavy coach slipped out of Paris toward Austrian-held borders. Inside rode Louis XVI dressed as a servant. Guards spotted him at <strong>Varennes</strong>, so many townsfolk viewed the king as a traitor.</p><p class=\"prose-p\">In September 1791, writer <strong>Olympe de Gouges</strong> published the bold <em>Rights of Woman</em>. She urged MPs to give women equal votes and fair courts. War with Austria and Prussia began in April 1792, gripping Paris with fear.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Late on a warm June night in 1791, a heavy coach slipped out of Paris towards Austrian-held borders. Inside rode Louis XVI dressed as a servant. Guards spotted him at <strong>Varennes</strong>, so many townsfolk viewed the king as a traitor.</p><p class=\"prose-p\">In September 1791, writer <strong>Olympe de Gouges</strong> published the bold <em>Rights of Woman</em>. She urged deputies to give women equal votes and fair courts. War with Austria and Prussia began in April 1792, gripping Paris with fear.</p>",
           "isReversed": false,
           "sources": [
             {
@@ -1581,7 +1582,7 @@ export default {
               "story_bridge": "Published three months after Varennes, Olympe de Gouges’s charter exposes the Republic’s double standard in demanding women’s loyalty while refusing them the vote."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Late on a warm June night in 1791, a heavy coach slipped out of Paris toward Austrian-held borders. Inside rode Louis XVI dressed as a servant. Guards spotted him at <strong>Varennes</strong>, so many townsfolk viewed the king as a traitor.</p><p class=\"prose-p\">In September 1791, writer <strong>Olympe de Gouges</strong> published the bold <em>Rights of Woman</em>. She urged MPs to give women equal votes and fair courts. War with Austria and Prussia began in April 1792, gripping Paris with fear.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Late on a warm June night in 1791, a heavy coach slipped out of Paris towards Austrian-held borders. Inside rode Louis XVI dressed as a servant. Guards spotted him at <strong>Varennes</strong>, so many townsfolk viewed the king as a traitor.</p><p class=\"prose-p\">In September 1791, writer <strong>Olympe de Gouges</strong> published the bold <em>Rights of Woman</em>. She urged deputies to give women equal votes and fair courts. War with Austria and Prussia began in April 1792, gripping Paris with fear.</p>",
           "stage_hook_map": {
             "id": "aor-l2-terror-haiti-map",
             "image": "/images/age_of_revolutions/maps/aor_map_l2_terror_and_haiti_1791_1794.svg",
@@ -1766,7 +1767,7 @@ export default {
           "act": 4,
           "title": "Marat’s Murder & Mass Trials (1793–July 1794)",
           "theme_heading": "Marat’s Murder & Mass Trials (1793–July 1794)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Charlotte Corday slipped beside fiery writer <strong>Jean-Paul Marat</strong> in his bath on 13 July 1793, stabbing him to stop the bloodshed. Artist Jacques-Louis David quickly painted Marat like a calm saint, sparking wild fury across Paris.</p><p class=\"prose-p\">Over twelve dark months, Paris courts sent around seventeen thousand people to the blade. Queen Marie Antoinette, feminist <strong>Olympe de Gouges</strong>, and rival Jacobins all died. Fearful MPs finally turned and executed <strong>Robespierre</strong> himself in <strong>July 1794</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Charlotte Corday slipped beside fiery writer <strong>Jean-Paul Marat</strong> in his bath on 13 July 1793, stabbing him to stop the bloodshed. Artist Jacques-Louis David quickly painted Marat like a calm saint, sparking wild fury across Paris.</p><p class=\"prose-p\">Over twelve dark months, Paris courts sent around seventeen thousand people to the blade. Queen Marie Antoinette, feminist <strong>Olympe de Gouges</strong>, and rival Jacobins all died. Fearful deputies finally turned and executed <strong>Robespierre</strong> himself in <strong>July 1794</strong>.</p>",
           "isReversed": true,
           "sources": [
             {
@@ -1797,7 +1798,7 @@ export default {
           "image": "/images/age_of_revolutions/l02_b4_death_of_marat_1793.jpg",
           "image_alt": "Jacques-Louis David 1793 oil painting The Death of Marat showing Marat slumped in his draped wooden bath",
           "caption": "Jacques-Louis David, The Death of Marat (1793, oil on canvas, Royal Museums of Fine Arts of Belgium, Brussels, Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Charlotte Corday slipped beside fiery writer <strong>Jean-Paul Marat</strong> in his bath on 13 July 1793, stabbing him to stop the bloodshed. Artist Jacques-Louis David quickly painted Marat like a calm saint, sparking wild fury across Paris.</p><p class=\"prose-p\">Over twelve dark months, Paris courts sent around seventeen thousand people to the blade. Queen Marie Antoinette, feminist <strong>Olympe de Gouges</strong>, and rival Jacobins all died. Fearful MPs finally turned and executed <strong>Robespierre</strong> himself in <strong>July 1794</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Charlotte Corday slipped beside fiery writer <strong>Jean-Paul Marat</strong> in his bath on 13 July 1793, stabbing him to stop the bloodshed. Artist Jacques-Louis David quickly painted Marat like a calm saint, sparking wild fury across Paris.</p><p class=\"prose-p\">Over twelve dark months, Paris courts sent around seventeen thousand people to the blade. Queen Marie Antoinette, feminist <strong>Olympe de Gouges</strong>, and rival Jacobins all died. Fearful deputies finally turned and executed <strong>Robespierre</strong> himself in <strong>July 1794</strong>.</p>",
           "plate_tabs": [
             {
               "label": "Death of Marat",
@@ -1853,7 +1854,7 @@ export default {
           ],
           "image": "/images/age_of_revolutions/l02_b5_abolition_decree_1794.jpg",
           "image_alt": "Print of the 4 February 1794 Abolition Decree in Paris with Black delegates cheered by the National Convention",
-          "caption": "Engraving commemorating the National Convention’s Abolition Decree of 16 Pluviôse Year II (4 February 1794), Musée Carnavalet / Wikimedia Commons (Public Domain).",
+          "caption": "Engraving commemorating the National Convention’s Abolition Decree of 16 Pluviôse Year II (4 February 1794), Musée Carnavalet.",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Across Caribbean sugar plains, enslaved families in <strong>Saint-Domingue</strong> refused to wait for speeches in Paris. Rising from 1791 in a huge revolt, Black troops led by <strong>Toussaint Louverture</strong> beat colonial armies and forced France to act.</p><p class=\"prose-p\">On <strong>4 February 1794</strong>, three colonial envoys entered the hall, including freed soldier <strong>Jean-Baptiste Belley</strong>. Deputies leaped up cheering as they voted to end slavery across every French land, making all Black people equal citizens.</p><p class=\"prose-p\">Foreign invasion and panic had pushed the revolution far past 1789’s mild dreams, breeding both bloody Terror and daring freedom across the sea. Yet with Robespierre dead and wars still raging, bruised citizens wondered who could hold liberty and order together.</p>",
           "concept_widget": {
             "layout": "domino",
@@ -1886,7 +1887,7 @@ export default {
               }
             ],
             "discussion_prompt": "Could the French Republic have survived foreign invasion in 1793 without turning to the Terror?",
-            "prose_hash": "bd381bbb46da"
+            "prose_hash": "010d620915a3"
           }
         }
       ],
@@ -2115,28 +2116,29 @@ export default {
             "Law of Suspects",
             "Robespierre"
           ],
-          "model_answer": "Primary clues from 1791 to 1793 reveal how fear of betrayal turned hopeful reform into deadly suspicion. Louis XVI’s attempted flight to Varennes in June 1791 convinced Parisians he wanted foreign armies to crush them, empowering armed sans-culottes workers to storm the Tuileries Palace. After Charlotte Corday stabbed Jean-Paul Marat in July 1793, Jacques-Louis David painted him like a calm martyr—evidence of how propaganda stirred public fury and helped justify Robespierre’s mass Terror trials.\n\nOther records show that radical choices were also forced by crisis beyond Paris. Facing attack from Britain, Spain, and Austria plus civil war in the Vendée, leaders passed harsh emergency laws. Even the February 1794 decree abolishing slavery did not come solely from calm debates: it revealed how Toussaint Louverture’s armed revolt in Saint-Domingue forced a threatened French Republic to ally with formerly enslaved fighters. Together, the sources show radicalisation driven by fear, propaganda, and survival.",
+          "model_answer": "Primary clues from 1791 to 1794 show fear of betrayal and invasion drove the Revolution into radicalism. Louis XVI’s flight in June 1791 shattered trust, while war with Austria and Prussia in 1792 led to the Republic and the king’s execution. David’s painting of murdered Marat and Vendée civil war records show how panic fuelled the Committee of Public Safety’s Law of Suspects, sending roughly seventeen thousand people to the guillotine. Radical politics also pushed abolition in 1794, proving crisis drove both terror and sweeping equality.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "The Revolution turned violent because Louis XVI tried to escape France in 1791 and foreign kings went to war with the new government. People became frightened of traitors hiding inside their own towns. As a result, Robespierre’s leaders arrested suspects and sent enemies, including the king, queen, and Olympe de Gouges, to the guillotine during 1793 and 1794.",
+              "text": "The Revolution turned radical because Louis XVI tried to flee in June 1791 and war with Austria and Prussia started in 1792. Fearing traitors and defeat, Robespierre’s government arrested suspects and sent thousands, including the king, to the guillotine.",
               "verdict": "Accurate core points; weave in sans-culottes, Vendée civil war, Law of Suspects, and how emergency rule bred fear among lawmakers."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "After Louis XVI was caught fleeing at Varennes in June 1791 and war with Austria and Prussia began in 1792, trust in the monarchy collapsed. Armed sans-culottes stormed the palace, set up a Republic, and executed the king in January 1793. With foreign armies invading and civil war breaking out in the Vendée, Robespierre’s Committee of Public Safety passed the Law of Suspects. After Marat’s murder in July 1793, mass trials sent thousands to the guillotine until frightened lawmakers arrested Robespierre himself in July 1794. Therefore, fear of defeat turned emergency defence into violent purges.",
+              "text": "After Louis XVI fled to Varennes in June 1791 and war began in 1792, trust collapsed and France became a Republic. Facing invasion, the Vendée civil war, and Marat’s murder in July 1793, Robespierre’s Committee of Public Safety used the Law of Suspects. Fear of defeat therefore turned wartime defence into the Reign of Terror.",
               "verdict": "Solid factual chain across 1791–1794; highlight how fear of traitors inside France blurred emergency defence into political purges."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Moderate reform collapsed after 1791 largely because royal betrayal and foreign invasion made survival seem impossible without force. When Louis XVI fled in disguise toward Austria in June 1791, trust vanished. Once war with Austria and Prussia began in April 1792, Paris sans-culottes stormed the palace, declared a Republic, and executed the king in January 1793. Therefore, fear pushed politics toward extreme action. Under wartime pressure in 1793, emergency defence slipped into the Reign of Terror. Facing invasion, the Vendée civil war, and Charlotte Corday’s murder of Marat, Robespierre’s Committee of Public Safety used the Law of Suspects to jail anyone seen as disloyal. Roughly seventeen thousand people went to the guillotine, including Olympe de Gouges, before lawmakers arrested Robespierre in July 1794. As a result, suspicion turned the Revolution violent.",
+              "text": "Primary clues from 1791 to 1794 show fear of betrayal and invasion drove the Revolution into radicalism. Louis XVI’s flight in June 1791 shattered trust, while war with Austria and Prussia in 1792 led to the Republic and the king’s execution. David’s painting of murdered Marat and Vendée civil war records show how panic fuelled the Committee of Public Safety’s Law of Suspects, sending roughly seventeen thousand people to the guillotine. Radical politics also pushed abolition in 1794, proving crisis drove both terror and sweeping equality.",
               "verdict": "Exemplary KS3 causal explanation pairing external war crisis with internal suspicion and Committee machinery."
             }
           },
-          "disciplinary_focus": "evidence"
+          "disciplinary_focus": "evidence",
+          "model": "Primary clues from 1791 to 1794 show fear of betrayal and invasion drove the Revolution into radicalism. Louis XVI’s flight in June 1791 shattered trust, while war with Austria and Prussia in 1792 led to the Republic and the king’s execution. David’s painting of murdered Marat and Vendée civil war records show how panic fuelled the Committee of Public Safety’s Law of Suspects, sending roughly seventeen thousand people to the guillotine. Radical politics also pushed abolition in 1794, proving crisis drove both terror and sweeping equality."
         }
       ],
       "quiz": [
@@ -2503,7 +2505,7 @@ export default {
           "focusClue": "How did the king’s 1791 escape attempt and foreign war shatter trust in 1791–1792?",
           "para_ref": "[2.1]",
           "paraRef": "[2.1]",
-          "prose_hash": "9d79f312d2",
+          "prose_hash": "6570086ebd",
           "heading": "How did the king’s 1791 escape attempt and foreign war shatter trust in 1791–1792?",
           "date": "1791–1792"
         },
@@ -2542,7 +2544,7 @@ export default {
           "focusClue": "Why did Paris courts turn against Marat, feminists, and Robespierre?",
           "para_ref": "[2.4]",
           "paraRef": "[2.4]",
-          "prose_hash": "e3894b5a61",
+          "prose_hash": "7a3cb379ea",
           "heading": "Why did Paris courts turn against Marat, feminists, and Robespierre?",
           "date": "1793–1794"
         },
@@ -2573,7 +2575,7 @@ export default {
             "desc": "Caught fleeing toward Austria in June 1791, Louis XVI lost public trust; by 1792 war with Austria and Prussia turned fear of traitors violent while playwright Olympe de Gouges demanded equal women’s rights.",
             "connective": "As foreign armies closed on Paris, working crowds toppled the monarchy altogether.",
             "question": "How did the king’s 1791 escape attempt and foreign war shatter trust in 1791–1792?",
-            "prose_hash": "9d79f312d2"
+            "prose_hash": "6570086ebd"
           },
           {
             "step": 2,
@@ -2612,7 +2614,7 @@ export default {
             "desc": "After Charlotte Corday stabbed Marat in July 1793, mass trials killed Queen Marie Antoinette, Olympe de Gouges, and fellow Jacobins until lawmakers arrested Robespierre in July 1794.",
             "connective": "Yet even amidst the Terror, radical delegates in Paris passed one breathtaking law of freedom.",
             "question": "Why did Paris courts turn against Marat, feminists, and Robespierre?",
-            "prose_hash": "e3894b5a61"
+            "prose_hash": "7a3cb379ea"
           },
           {
             "step": 5,
@@ -3243,7 +3245,7 @@ export default {
           ],
           "image": "/images/age_of_revolutions/l03_b4_retreat_from_moscow_1812.jpg",
           "image_alt": "Adolph Northen painting of Napoleon’s ragged soldiers trudging through deep snow in the 1812 Russian retreat",
-          "caption": "Adolph Northen, Napoleon’s Retreat from Moscow in 1812 (19th-century oil painting, Wikimedia Commons, Public Domain).",
+          "caption": "Adolph Northen, Napoleon’s Retreat from Moscow in 1812 (19th-century oil painting).",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> When Tsar Alexander I quit France’s British trade ban, Napoleon gambled everything on invading Russia in June 1812. Over <strong>600,000 soldiers</strong> speaking twenty languages marched eastward beneath blistering summer sun, expecting one swift battle to force peace.</p><p class=\"prose-p\">Russian armies pulled back across empty plains, burned grain barns, and left golden <strong>Moscow</strong> ablaze. Freezing without food or winter coats, Napoleon turned home in October through biting blizzards. Frost, starvation, and sudden raids killed over half a million soldiers.</p>"
         },
         {
@@ -3280,7 +3282,7 @@ export default {
           ],
           "image": "/images/age_of_revolutions/l03_b5_battle_of_waterloo_1815.jpg",
           "image_alt": "William Sadler 1815 painting of dense squares of infantry and smoke at the Battle of Waterloo",
-          "caption": "William Sadler II, The Battle of Waterloo, 18 June 1815 (oil on canvas, Wikimedia Commons, Public Domain).",
+          "caption": "William Sadler II, The Battle of Waterloo, 18 June 1815 (oil on canvas).",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Exiled to tiny Elba island after allied armies took Paris in 1814, Napoleon slipped past British ships in March 1815. Cheering veterans soon rallied to his eagle banners for one last Hundred Days gamble.</p><p class=\"prose-p\">Muddy fields near <strong>Waterloo</strong> ended that dream on <strong>18 June 1815</strong>. There, the <strong>Duke of Wellington</strong> held firm until <strong>Blücher’s Prussians</strong> crushed the French flank, banishing Napoleon to remote Saint Helena until 1821.</p><p class=\"prose-p\">Even on that lonely rock, Napoleon claimed he had saved 1789’s equal courts and merit schools through his <em>Code Civil</em>. Yet millions across Europe and Haiti saw a tyrant who ended free votes, restored slavery, and bled Europe dry.</p>",
           "concept_widget": {
             "layout": "clash",
@@ -3561,10 +3563,11 @@ export default {
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "There is strong evidence that Napoleon governed as a tyrant who rolled back key revolutionary freedoms. He seized power by armed force in 1799 and crowned himself hereditary Emperor in 1804, ending elected democracy. Under his rule, married women lost independent legal rights, and in May 1802 he betrayed Haiti’s freedom by restoring colonial slavery. Abroad, his Continental System dragged France into bloody occupation in Spain and killed half a million men on the 1812 Moscow retreat. On the other hand, Napoleon safeguarded crucial social reforms first won in 1789. His 1804 Code Civil swept away feudal birth privileges across France and much of western Europe, guaranteeing legal equality for men, religious toleration, and state promotion by talent rather than noble title. Overall, I largely agree that Napoleon became an authoritarian tyrant, yet a selective heir to 1789: he kept male legal order and merit while crushing free politics, women’s rights, and colonial emancipation.",
+              "text": "There is strong evidence that Napoleon governed as a tyrant who rolled back key revolutionary freedoms. He seized power by armed force in 1799 and crowned himself hereditary Emperor in 1804, ending elected democracy. Under his rule, married women lost independent legal rights, and in May 1802 he betrayed Haiti’s freedom by restoring colonial slavery. Abroad, his Continental System dragged France into bloody occupation in Spain and killed half a million men on the 1812 Moscow retreat.\n\nOn the other hand, Napoleon safeguarded crucial social reforms first won in 1789. His 1804 Code Civil swept away feudal birth privileges across France and much of western Europe, guaranteeing legal equality for men, religious toleration, and state promotion by talent rather than noble title.\n\nOverall, I largely agree that Napoleon became an authoritarian tyrant, yet a selective heir to 1789: he kept male legal order and merit while crushing free politics, women’s rights, and colonial emancipation.",
               "verdict": "Sharp two-sided evaluation resolving Napoleon’s paradox across law, gender, empire, and warfare."
             }
-          }
+          },
+          "model": "There is strong evidence that Napoleon governed as a tyrant who rolled back key revolutionary freedoms. He seized power by armed force in 1799 and crowned himself hereditary Emperor in 1804, ending elected democracy. Under his rule, married women lost independent legal rights, and in May 1802 he betrayed Haiti’s freedom by restoring colonial slavery. Abroad, his Continental System dragged France into bloody occupation in Spain and killed half a million men on the 1812 Moscow retreat.\n\nOn the other hand, Napoleon safeguarded crucial social reforms first won in 1789. His 1804 Code Civil swept away feudal birth privileges across France and much of western Europe, guaranteeing legal equality for men, religious toleration, and state promotion by talent rather than noble title.\n\nOverall, I largely agree that Napoleon became an authoritarian tyrant, yet a selective heir to 1789: he kept male legal order and merit while crushing free politics, women’s rights, and colonial emancipation."
         }
       ],
       "quiz": [
@@ -4944,28 +4947,29 @@ export default {
             "Kennington Common",
             "Corn Laws"
           ],
-          "model_answer": "British evidence proves that reform did not mean calm agreement. Mary Wollstonecraft’s 1792 book demanded equal schooling and rights for women, while in August 1819 cavalry charged 60,000 peaceful families at Peterloo in Manchester. After the 1832 Reform Act shut working-class people out, millions signed Chartist petitions around the 1838 People’s Charter, showing intense pressure for fairer votes.\n\nYet comparing 1848 sources reveals why Britain avoided the violent regime collapses seen across Europe’s Springtime of Peoples. While crop failures and rigid kings sparked armed barricades in France, Germany, and Austria, British Chartists gathered peacefully at Kennington Common. Passing limited reforms step by step—starting in 1832 and expanding later through 1884—convinced enough middle-class voters to back stability rather than revolution.",
+          "model_answer": "Sources from 1819 to 1848 reveal Britain avoided revolution by offering cautious compromise where European monarchs chose repression. When French King Charles X censored newspapers in 1830 and Austrian and Prussian kings blocked parliaments during 1848 potato blight, angry citizens raised barricades in Paris, Vienna, and Berlin.\n\nBy contrast, shocked by the 1819 Peterloo Massacre, British MPs passed the 1832 Great Reform Act for middle-class men and repealed the Corn Laws in 1846 to lower bread prices. Yet Wollstonecraft’s warnings and 1832’s phrase “male person” show women stayed excluded, while Chartists rallied peacefully at Kennington Common in 1848 rather than launching armed revolt.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Continental Europe had revolutions in 1830 and 1848 because kings banned newspapers, refused free parliaments, and ignored hungry workers. Without a vote or a way to protest, people built barricades in the streets. Britain avoided revolution because Parliament passed the 1832 Great Reform Act to share power slowly, and Chartists protested peacefully at Kennington Common in 1848.",
+              "text": "European kings banned newspapers, refused real parliaments, and ignored hungry workers, so people built barricades in 1830 and 1848. Britain avoided revolution by passing the 1832 Great Reform Act and allowing peaceful Chartist protests in 1848.",
               "verdict": "Clear comparison; sharpen with specific facts (Charles X, Vienna/Berlin, Peterloo, Corn Laws, and \"male person\")."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "Continental monarchs triggered barricades in 1830 and 1848 by refusing political change. King Charles X censored Paris newspapers in 1830, while Austria and Prussia blocked real parliaments until 1848 potato blight and job losses drove angry citizens onto the streets of Vienna and Berlin. Britain chose gradual safety valves instead. Fearing riots after Peterloo in 1819, MPs passed the 1832 Great Reform Act to win over middle-class men, though its words “male person” shut women out. Repealing the Corn Laws in 1846 eased food prices, and Chartists rallied peacefully in 1848. Therefore, timed compromise kept Britain calmer.",
+              "text": "Sources reveal continental Europe erupted in 1830 and 1848 because rulers left no peaceful outlet. Charles X censored Paris papers, while Austria and Prussia refused parliaments until potato blight sparked barricades in Vienna and Berlin. In Britain, MPs feared repeat riots after Peterloo in 1819 and chose compromise: the 1832 Great Reform Act won over middle-class men, while the 1846 Corn Law repeal eased food prices.",
               "verdict": "Strong comparative structure with good dates; add how 1832 locked women out cleanly to bridge to Enquiry 5."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Revolutions rocked continental Europe in 1830 and 1848 because rigid rulers left citizens no peaceful valve for anger. In July 1830, French King Charles X shut newspapers and cut votes, uniting workers behind Paris barricades. By 1848, potato blight and joblessness struck Austria and Prussia where kings still blocked real parliaments. Therefore, uprisings exploded in Vienna and Berlin. By contrast, British ministers avoided barricades by yielding limited reform at key moments while Chartists stayed peaceful. Shocked by the 1819 Peterloo massacre, Parliament passed the 1832 Great Reform Act for middle-class men, then lowered food costs by repealing the Corn Laws in 1846. At Kennington Common in April 1848, Chartists relied on orderly petitions, though 1832’s words “male person” left women excluded. As a result, Britain chose gradual reform over violent revolution.",
+              "text": "Sources from 1819 to 1848 reveal Britain avoided revolution by offering cautious compromise where European monarchs chose repression. When French King Charles X censored newspapers in 1830 and Austrian and Prussian kings blocked parliaments during 1848 potato blight, angry citizens raised barricades in Paris, Vienna, and Berlin.\n\nBy contrast, shocked by the 1819 Peterloo Massacre, British MPs passed the 1832 Great Reform Act for middle-class men and repealed the Corn Laws in 1846 to lower bread prices. Yet Wollstonecraft’s warnings and 1832’s phrase “male person” show women stayed excluded, while Chartists rallied peacefully at Kennington Common in 1848 rather than launching armed revolt.",
               "verdict": "Crisp two-paragraph comparison explaining both European structural rigidity and Britain’s gendered compromise."
             }
           },
-          "disciplinary_focus": "evidence"
+          "disciplinary_focus": "evidence",
+          "model": "Sources from 1819 to 1848 reveal Britain avoided revolution by offering cautious compromise where European monarchs chose repression. When French King Charles X censored newspapers in 1830 and Austrian and Prussian kings blocked parliaments during 1848 potato blight, angry citizens raised barricades in Paris, Vienna, and Berlin.\n\nBy contrast, shocked by the 1819 Peterloo Massacre, British MPs passed the 1832 Great Reform Act for middle-class men and repealed the Corn Laws in 1846 to lower bread prices. Yet Wollstonecraft’s warnings and 1832’s phrase “male person” show women stayed excluded, while Chartists rallied peacefully at Kennington Common in 1848 rather than launching armed revolt."
         }
       ],
       "quiz": [
@@ -5862,7 +5866,7 @@ export default {
           ],
           "image": "/images/age_of_revolutions/l05_b1_john_stuart_mill.jpg",
           "image_alt": "Portrait photograph of philosopher and MP John Stuart Mill seated with book, c. 1870",
-          "caption": "John Stuart Mill (c. 1870 portrait, London Stereoscopic Company), who presented the 1866 Ladies’ Petition to the House of Commons (Wikimedia Commons, Public Domain).",
+          "caption": "John Stuart Mill (c. 1870 portrait, London Stereoscopic Company), who presented the 1866 Ladies’ Petition to the House of Commons.",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> One thick scroll tied with ribbon carried 1,499 women’s signatures into Parliament in 1866 via MP <strong>John Stuart Mill</strong>. MPs chuckled and voted his motion down, even while broadening male votes in 1867 and 1884.</p><p class=\"prose-p\">Manchester botanist <strong>Lydia Becker</strong> helped unmarried women ratepayers win town council votes in 1869 and school-board seats in 1870. Back in Westminster, however, polite speeches hit a brick wall. Opponents talked out every national women’s bill year after year.</p>",
           "stage_hook_map": {
             "id": "aor-l5-suffrage-britain-map",
@@ -6018,14 +6022,14 @@ export default {
           ],
           "image": "/images/age_of_revolutions/l05_b3_kenney_pankhurst_1906.jpg",
           "image_alt": "1906 portrait of cotton-mill worker Annie Kenney alongside Christabel Pankhurst holding a WSPU Votes for Women banner",
-          "caption": "Annie Kenney and Christabel Pankhurst holding a “Votes for Women” banner, c. 1906 (LSE Women’s Library / Wikimedia Commons, Public Domain).",
+          "caption": "Annie Kenney and Christabel Pankhurst holding a “Votes for Women” banner, c. 1906 (LSE Women’s Library).",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> In a Manchester parlour on 10 October 1903, widow <strong>Emmeline Pankhurst</strong> launched the women-only <strong>WSPU</strong>. Sick of forty quiet years with zero laws passed, her group cried: <strong>“Deeds, not words.”</strong> Words alone had failed.</p><p class=\"prose-p\">Her bold <strong>Suffragettes</strong> soon shattered Westminster’s silence. In October 1905, cotton worker <strong>Annie Kenney</strong> and Christabel Pankhurst disrupted a Liberal talk in Manchester, welcoming arrest. Both chose cold prison cells over fines, winning national front-page shock overnight.</p>",
           "plate_tabs": [
             {
               "label": "1906 Banner",
               "image": "/images/age_of_revolutions/l05_b3_kenney_pankhurst_1906.jpg",
               "image_alt": "1906 portrait of cotton-mill worker Annie Kenney alongside Christabel Pankhurst holding a WSPU Votes for Women banner",
-              "caption": "Annie Kenney and Christabel Pankhurst holding a “Votes for Women” banner, c. 1906 (LSE Women’s Library / Wikimedia Commons, Public Domain)."
+              "caption": "Annie Kenney and Christabel Pankhurst holding a “Votes for Women” banner, c. 1906 (LSE Women’s Library)."
             },
             {
               "label": "E. Pankhurst",
@@ -6109,7 +6113,7 @@ export default {
           "sources": [],
           "image": "/images/age_of_revolutions/l05_b5_black_friday_1910.jpg",
           "image_alt": "Newspaper photograph from 18 November 1910 showing policemen grabbing suffragette Ada Wright on the ground outside Parliament",
-          "caption": "Police officers overpowering suffragette Ada Wright outside Parliament on Black Friday, 18 November 1910 (Daily Mirror / Wikimedia Commons, Public Domain).",
+          "caption": "Police officers overpowering suffragette Ada Wright outside Parliament on Black Friday, 18 November 1910 (Daily Mirror).",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Suffragettes paused protests through 1910, hoping cross-party MPs would pass a compromise <strong>Conciliation Bill</strong>. Instead, Prime Minister <strong>Herbert Asquith</strong> dropped the bill and called an election, crushing hopes in one afternoon.</p><p class=\"prose-p\">On <strong>18 November 1910</strong>, three hundred angry women marched to Parliament on <strong>Black Friday</strong>. Police and hostile men battered marchers for six brutal hours. Trust snapped that night, driving militants to attack property next.</p><p class=\"prose-p\">Forty years of unanswered petitions had already split lawful Suffragists from impatient Suffragettes. Now, after Asquith’s broken promise and Black Friday’s police blows, militants turned toward smashed windows, prison fasts, and fiercer clashes ahead.</p>",
           "concept_widget": {
             "layout": "clash",
@@ -6368,28 +6372,29 @@ export default {
             "Women’s Sunday",
             "Black Friday"
           ],
-          "model_answer": "For over thirty years after the 1866 petition scroll carrying 1,499 women’s signatures, peaceful, lawful lobbying remained the steady core of the campaign. Millicent Fawcett united seventeen groups inside the NUWSS in 1897, insisting that only calm argument would persuade MPs. Even after the split, massive peaceful spectacle continued, such as the colourful Women’s Sunday pageant in June 1908 supported by figures including Princess Sophia Duleep Singh.\n\nAt the same time, impatience caused a decisive shift after 1903. Frustrated by nearly forty years with zero parliamentary votes passed, Emmeline Pankhurst founded the women-only WSPU under the slogan “Deeds, Not Words.” That split ended tactical unity: while Suffragists stayed strictly peaceful, Suffragettes confronted ministers directly, culminating in violent police clashes on Black Friday in 1910 when Parliament stalled yet again.",
+          "model_answer": "From 1866 to 1897, the campaign moved slowly through calm, lawful pressure. Following John Stuart Mill’s 1866 petition and Lydia Becker’s local clubs, women won school-board and town votes, yet MPs passed the 1867 and 1884 Reform Acts strictly for men while talking out every Women’s Bill. Millicent Fawcett’s 1897 NUWSS kept building respectful alliances with MPs, assuming polite argument would eventually prevail.\n\nAfter 1903, however, tactics and pace shifted sharply. Frustrated by nearly forty years of stalling, Emmeline Pankhurst launched the militant WSPU under the slogan “Deeds, not words.” Cotton worker Annie Kenney’s 1905 arrest pushed women’s votes onto national front pages, replacing quiet committee halls with loud public disruption.\n\nOverall, unity gave way to a deep split by 1910. When Prime Minister Asquith dropped the Conciliation Bill and police battered marchers on Black Friday, militants abandoned peaceful marches for direct confrontation. Therefore, although both wings still shared the same goal, tactics had changed dramatically from patient persuasion to fierce defiance, dividing Suffragists and Suffragettes permanently.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "The votes for women movement split because polite groups like Millicent Fawcett’s Suffragists waited decades after 1866 without winning parliamentary votes for women, even while more men gained the vote. So Emmeline Pankhurst started the WSPU Suffragettes in 1903 using loud disruption and arrests like Annie Kenney in 1905, especially after Black Friday in 1910.",
+              "text": "Early campaigns stayed polite after 1866, using petitions led by Millicent Fawcett’s Suffragists, yet Parliament kept refusing women the vote even as more men gained it. In 1903, Emmeline Pankhurst started the militant WSPU Suffragettes to win headlines through loud disruption. Over time, arrests like Annie Kenney in 1905 and police violence on Black Friday in 1910 pushed the movement further apart into two rival wings.",
               "verdict": "Clear grasp of NUWSS vs WSPU; add 1867/1884 male bills, 1897 NUWSS founding, and Asquith dropping the 1910 Conciliation Bill."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "Women’s groups divided because polite petitions from 1866 onwards only won local town and school-board votes, while the 1867 and 1884 Reform Acts gave parliamentary votes solely to men. Millicent Fawcett’s 1897 NUWSS insisted that calm, lawful persuasion was the best way to win MPs over. Impatient campaigners disagreed. In 1903, Emmeline Pankhurst founded the WSPU to take bold, headline-grabbing action instead. Cotton worker Annie Kenney’s 1905 arrest brought national news coverage, and after Asquith dropped the 1910 Conciliation Bill before Black Friday police violence, the two wings moved permanently apart.",
+              "text": "Between 1866 and 1910, tactics moved from patient petitions to militant disruption. After John Stuart Mill’s 1866 petition and Lydia Becker’s clubs, women won local school-board and town votes, yet the 1867 and 1884 Reform Acts gave parliamentary votes solely to men while Millicent Fawcett’s 1897 NUWSS stuck to peaceful lobbying.\n\nImpatience sharply changed the pace in 1903 when Emmeline Pankhurst founded the WSPU under “Deeds, not words.” Cotton worker Annie Kenney’s 1905 arrest brought national newspaper coverage, and when Prime Minister Asquith dropped the 1910 Conciliation Bill before Black Friday police violence battered marchers, the two wings split permanently over how fiercely to fight for the vote.",
               "verdict": "Well argued with exact dates and figures; briefly note why both tactics initially competed yet drew headlines."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Deep frustration split the suffrage campaign because nearly forty years of polite lobbying failed to move Westminster. After John Stuart Mill’s 1866 petition and Lydia Becker’s clubs, women won local votes, yet MPs passed the 1867 and 1884 Reform Acts for men while talking out every Women’s Bill. Millicent Fawcett’s 1897 NUWSS kept to calm speeches. Therefore, impatient women felt politeness was simply being ignored. Breaking away in 1903, Emmeline Pankhurst launched the militant WSPU under “Deeds, not words.” When Annie Kenney went to prison in 1905, newspapers printed women’s demands nationwide. After Prime Minister Asquith dropped the 1910 Conciliation Bill and police battered marchers on Black Friday, militants rejected gentle marches. As a result, the campaign permanently split into two rival wings.",
+              "text": "From 1866 to 1897, the campaign moved slowly through calm, lawful pressure. Following John Stuart Mill’s 1866 petition and Lydia Becker’s local clubs, women won school-board and town votes, yet MPs passed the 1867 and 1884 Reform Acts strictly for men while talking out every Women’s Bill. Millicent Fawcett’s 1897 NUWSS kept building respectful alliances with MPs, assuming polite argument would eventually prevail.\n\nAfter 1903, however, tactics and pace shifted sharply. Frustrated by nearly forty years of stalling, Emmeline Pankhurst launched the militant WSPU under the slogan “Deeds, not words.” Cotton worker Annie Kenney’s 1905 arrest pushed women’s votes onto national front pages, replacing quiet committee halls with loud public disruption.\n\nOverall, unity gave way to a deep split by 1910. When Prime Minister Asquith dropped the Conciliation Bill and police battered marchers on Black Friday, militants abandoned peaceful marches for direct confrontation. Therefore, although both wings still shared the same goal, tactics had changed dramatically from patient persuasion to fierce defiance, dividing Suffragists and Suffragettes permanently.",
               "verdict": "Crisp analytical comparison uniting forty years of parliamentary stalemate with 1903–1910 tactical escalation."
             }
           },
-          "disciplinary_focus": "change_continuity"
+          "disciplinary_focus": "change_continuity",
+          "model": "From 1866 to 1897, the campaign moved slowly through calm, lawful pressure. Following John Stuart Mill’s 1866 petition and Lydia Becker’s local clubs, women won school-board and town votes, yet MPs passed the 1867 and 1884 Reform Acts strictly for men while talking out every Women’s Bill. Millicent Fawcett’s 1897 NUWSS kept building respectful alliances with MPs, assuming polite argument would eventually prevail.\n\nAfter 1903, however, tactics and pace shifted sharply. Frustrated by nearly forty years of stalling, Emmeline Pankhurst launched the militant WSPU under the slogan “Deeds, not words.” Cotton worker Annie Kenney’s 1905 arrest pushed women’s votes onto national front pages, replacing quiet committee halls with loud public disruption.\n\nOverall, unity gave way to a deep split by 1910. When Prime Minister Asquith dropped the Conciliation Bill and police battered marchers on Black Friday, militants abandoned peaceful marches for direct confrontation. Therefore, although both wings still shared the same goal, tactics had changed dramatically from patient persuasion to fierce defiance, dividing Suffragists and Suffragettes permanently."
         }
       ],
       "quiz": [
@@ -7458,14 +7463,14 @@ export default {
           "sources": [],
           "image": "/images/age_of_revolutions/l06_b3_cat_and_mouse_poster_1914.jpg",
           "image_alt": "1914 WSPU poster showing an enraged black Liberal cat holding a bruised suffragette in its jaws",
-          "caption": "WSPU poster, The Cat and Mouse Act Passed by the Liberal Government (1914, Museum of London / Wikimedia Commons, Public Domain).",
+          "caption": "WSPU poster, The Cat and Mouse Act Passed by the Liberal Government (1914, Museum of London).",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Fearing deaths in jail would make martyrs, MPs passed the April 1913 <strong>Cat and Mouse Act</strong>. Weakened prisoners went home temporarily on licence just long enough to eat, wash, and walk again.</p><p class=\"prose-p\">Once strong enough, waiting police seized them again to finish jail terms. Clever WSPU posters showed a fierce black cat gripping a limp woman in bloody jaws. Public pity swung sharply against Liberal ministers.</p>",
           "plate_tabs": [
             {
               "label": "1914 Poster",
               "image": "/images/age_of_revolutions/l06_b3_cat_and_mouse_poster_1914.jpg",
               "image_alt": "1914 WSPU poster showing an enraged black Liberal cat holding a bruised suffragette in its jaws",
-              "caption": "WSPU poster, The Cat and Mouse Act Passed by the Liberal Government (1914, Museum of London / Wikimedia Commons, Public Domain)."
+              "caption": "WSPU poster, The Cat and Mouse Act Passed by the Liberal Government (1914, Museum of London)."
             },
             {
               "label": "Holloway Brooch",
@@ -7515,7 +7520,7 @@ export default {
           ],
           "image": "/images/age_of_revolutions/l06_b4_davison_funeral_1913.jpg",
           "image_alt": "14 June 1913 London funeral procession of Emily Wilding Davison with thousands of women marching in white and black",
-          "caption": "Six thousand women marching through London at Emily Wilding Davison’s funeral, 14 June 1913 (Library of Congress / Wikimedia Commons, Public Domain).",
+          "caption": "Six thousand women marching through London at Emily Wilding Davison’s funeral, 14 June 1913 (Library of Congress).",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Under roaring hooves on <strong>4 June 1913</strong>, veteran Suffragette <strong>Emily Wilding Davison</strong> ducked beneath the crowd rail at the <strong>Epsom Derby</strong>. She stepped right into the path of King George V’s galloping horse, <em>Anmer</em>.</p><p class=\"prose-p\">Caught on newsreel film, she died four days later while six thousand mourners marched behind her coffin. Clues in her purse—an unused <strong>return train ticket</strong> and rolled WSPU flags—suggest she meant to pin flags rather than die.</p>"
         },
         {
@@ -7833,7 +7838,7 @@ export default {
             "Arson",
             "Backlash"
           ],
-          "model_answer": "Primary records show clearly that militancy made ignoring women’s votes impossible. Non-violent defiance like the 1911 Census Boycott proved widespread determination, while Marion Wallace Dunlop’s 1909 hunger strike and horrific reports of prison force-feeding drew sharp public sympathy. Even the dramatic death of Emily Wilding Davison beneath racing hooves at the June 1913 Epsom Derby kept the suffrage campaign at the top of newspapers worldwide.\n\nYet official and press evidence also exposes serious backlash. Arson and smashed windows gave anti-suffrage MPs an easy excuse to claim women were unfit for civic responsibility. Rather than grant the vote, Parliament answered hunger strikes with the April 1913 Cat and Mouse Act, releasing weakened women only to arrest them again—showing the government would fight militancy rather than reward it before 1914.\n\nTaken together, the sources reveal a double-edged record: militancy succeeded in forcing unstoppable public attention, yet failed to break parliamentary resistance on its own before the First World War changed political reality.",
+          "model_answer": "There is strong evidence that violent militancy harmed immediate voting bills before 1914. After Asquith dropped the Conciliation Bill, 1912–1913 campaigns turned to smashing shop windows, burning pavilions, and pouring acid into letterboxes. That property damage disgusted swing MPs who might otherwise have voted yes, handed easy slogans to Anti-Suffrage posters, and saw parliamentary bills defeated in both 1912 and 1913.\n\nOn the other hand, militancy kept women’s demands alive when quiet petitions had spent forty years being ignored. Creative stunts like the 1911 Census Boycott drew wide support, while public shock at prison force-feeding, the 1913 Cat and Mouse Act, and six thousand white-clad marchers at Emily Wilding Davison’s funeral proved women would not back down.\n\nOverall, I partly agree: short-term arson alienated Westminster MPs by 1914, yet militant headlines ensured politicians knew they could never bury the vote issue quietly once the Great War ended.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
@@ -7850,11 +7855,12 @@ export default {
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "There is strong evidence that violent militancy harmed immediate voting bills before 1914. After Asquith dropped the Conciliation Bill, 1912–1913 campaigns turned to smashing shop windows, burning pavilions, and pouring acid into letterboxes. That property damage disgusted swing MPs who might otherwise have voted yes, handed easy slogans to Anti-Suffrage posters, and saw parliamentary bills defeated in both 1912 and 1913. On the other hand, militancy kept women’s demands alive when quiet petitions had spent forty years being ignored. Creative stunts like the 1911 Census Boycott drew wide support, while public shock at prison force-feeding, the 1913 Cat and Mouse Act, and six thousand white-clad marchers at Emily Wilding Davison’s funeral proved women would not back down. Overall, I partly agree: short-term arson alienated Westminster MPs by 1914, yet militant headlines ensured politicians knew they could never bury the vote issue quietly once the Great War ended.",
+              "text": "There is strong evidence that violent militancy harmed immediate voting bills before 1914. After Asquith dropped the Conciliation Bill, 1912–1913 campaigns turned to smashing shop windows, burning pavilions, and pouring acid into letterboxes. That property damage disgusted swing MPs who might otherwise have voted yes, handed easy slogans to Anti-Suffrage posters, and saw parliamentary bills defeated in both 1912 and 1913.\n\nOn the other hand, militancy kept women’s demands alive when quiet petitions had spent forty years being ignored. Creative stunts like the 1911 Census Boycott drew wide support, while public shock at prison force-feeding, the 1913 Cat and Mouse Act, and six thousand white-clad marchers at Emily Wilding Davison’s funeral proved women would not back down.\n\nOverall, I partly agree: short-term arson alienated Westminster MPs by 1914, yet militant headlines ensured politicians knew they could never bury the vote issue quietly once the Great War ended.",
               "verdict": "Balanced KS3 judgement distinguishing short-term Commons backlash from long-term agenda setting."
             }
           },
-          "disciplinary_focus": "evidence"
+          "disciplinary_focus": "evidence",
+          "model": "There is strong evidence that violent militancy harmed immediate voting bills before 1914. After Asquith dropped the Conciliation Bill, 1912–1913 campaigns turned to smashing shop windows, burning pavilions, and pouring acid into letterboxes. That property damage disgusted swing MPs who might otherwise have voted yes, handed easy slogans to Anti-Suffrage posters, and saw parliamentary bills defeated in both 1912 and 1913.\n\nOn the other hand, militancy kept women’s demands alive when quiet petitions had spent forty years being ignored. Creative stunts like the 1911 Census Boycott drew wide support, while public shock at prison force-feeding, the 1913 Cat and Mouse Act, and six thousand white-clad marchers at Emily Wilding Davison’s funeral proved women would not back down.\n\nOverall, I partly agree: short-term arson alienated Westminster MPs by 1914, yet militant headlines ensured politicians knew they could never bury the vote issue quietly once the Great War ended."
         }
       ],
       "quiz": [
@@ -8532,7 +8538,7 @@ export default {
       "enquiry": "Did Suffragette militancy help or harm the fight for the vote?",
       "enquiry_question": "Did Suffragette militancy help or harm the fight for the vote?",
       "enquiryQuestion": "Did Suffragette militancy help or harm the fight for the vote?",
-      "banner_caption": "Women’s Coronation Procession passing Trafalgar Square, 17 June 1911 (LSE Women’s Library / Wikimedia Commons, Public Domain).",
+      "banner_caption": "Women’s Coronation Procession passing Trafalgar Square, 17 June 1911 (LSE Women’s Library).",
       "workbook_recto": {
         "archetype": "centrepiece_source_halo",
         "kicker": "Enquiry 6 • Poster Halo & 1913 Forensic Clues",
@@ -8759,7 +8765,7 @@ export default {
           ],
           "image": "/images/age_of_revolutions/l07_b1_canary_girls_1917.jpg",
           "image_alt": "World War One photograph of British women munitions workers assembling shells in rows inside a large factory",
-          "caption": "British female munitions workers inspecting shells at a First World War factory, 1917 (Imperial War Museums / Wikimedia Commons, Public Domain).",
+          "caption": "British female munitions workers inspecting shells at a First World War factory, 1917 (Imperial War Museums).",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.1]</span> Within days of war breaking out in August 1914, both <strong>NUWSS</strong> and <strong>WSPU</strong> leaders called a calm truce. Ministers emptied prison cells and freed jailed suffragettes across Britain.</p><p class=\"prose-p\">As millions of men left for the front, over <strong>900,000 women</strong> stepped onto buses, farms, banks, and noisy shell floors. Toxic TNT powder dyed shell workers’ skin bright yellow as <strong>“Canary Girls”</strong>, shattering claims women were too weak for public life.</p>",
           "stage_hook_map": {
             "id": "aor-l7-war-1918-1928-map",
@@ -8952,7 +8958,7 @@ export default {
           "sources": [],
           "image": "/images/age_of_revolutions/l07_b4_nancy_astor_mp.jpg",
           "image_alt": "Photograph of Lady Nancy Astor smiling in Plymouth around 1919, the first female MP to sit in Westminster",
-          "caption": "Lady Nancy Astor in Plymouth, 1919 — the first woman MP to take her seat inside the House of Commons (Wikimedia Commons, Public Domain).",
+          "caption": "Lady Nancy Astor in Plymouth, 1919 — the first woman MP to take her seat inside the House of Commons.",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.4]</span> Half-won freedom did not close campaign offices. In 1918, <strong>Constance Markievicz</strong> became the first woman elected to Parliament, yet refused her seat for Irish freedom. In December 1919, <strong>Nancy Astor</strong> took her seat inside the Commons.</p><p class=\"prose-p\">Alongside Fawcett’s renamed group <strong>NUSEC</strong>, women spent ten more patient years tackling the unfair age-thirty rule. During those quiet post-war years, women also won jury duty and university degrees.</p>"
         },
         {
@@ -8989,7 +8995,7 @@ export default {
           ],
           "image": "/images/age_of_revolutions/l07_b5_equal_franchise_postcard_1928.jpg",
           "image_alt": "Suffrage illustration showing a woman reaching the summit inscribed Votes for Women and 1928 Victory",
-          "caption": "Equal Franchise victory postcard celebrating Votes for Women achieved on equal terms with men in 1928 (LSE Women’s Library / Wikimedia Commons, Public Domain).",
+          "caption": "Equal Franchise victory postcard celebrating Votes for Women achieved on equal terms with men in 1928 (LSE Women’s Library).",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.5]</span> Ten calm years of female ballots silenced old claims that young women would ruin British politics. On <strong>2 July 1928</strong>, Prime Minister <strong>Stanley Baldwin</strong> finally signed the <strong>Equal Franchise Act</strong> into law.</p><p class=\"prose-p\">Every woman aged twenty-one gained equal voting rights with men, adding <strong>5.2 million new voters</strong> at last. Emmeline Pankhurst had died eighteen days earlier. Aged eighty-one, <strong>Millicent Fawcett</strong> sat in the Lords gallery watching final victory pass.</p><p class=\"prose-p\">War needs and fear of unrest unlocked partial votes in 1918, yet ten steady years finally broke the age-thirty bar. Almost a century after 1832 shut women out, every adult citizen could now vote on equal terms.</p>",
           "concept_widget": {
             "layout": "scale",
@@ -9266,10 +9272,11 @@ export default {
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Women won partial votes in 1918 through wartime proof, fifty years of campaigning, and urgent law changes for soldiers. Over 900,000 women built shells as “Canary Girls,” drove buses, and worked farms, shattering claims they lacked responsibility. Meanwhile, MPs had to rewrite residence rules for returning soldiers, giving opponents like Asquith a face-saving exit amid 1917 fears of unrest. Therefore, Parliament finally granted votes to some women. However, equal votes waited until July 1928 because MPs set an age-thirty and property rule in 1918 so young women would not outnumber men. That excluded many munitions workers supported by Sylvia Pankhurst. Only after Nancy Astor and Fawcett’s NUSEC proved female voters caused no chaos did Baldwin’s 1928 Equal Franchise Act add 5.2 million women at twenty-one. As a result, full equality took ten more years.",
+              "text": "Women won partial votes in 1918 through wartime proof, fifty years of campaigning, and urgent law changes for soldiers. Over 900,000 women built shells as “Canary Girls,” drove buses, and worked farms, shattering claims they lacked responsibility. Meanwhile, MPs had to rewrite residence rules for returning soldiers, giving opponents like Asquith a face-saving exit amid 1917 fears of unrest. Therefore, Parliament finally granted votes to some women.\n\nHowever, equal votes waited until July 1928 because MPs set an age-thirty and property rule in 1918 so young women would not outnumber men. That excluded many munitions workers supported by Sylvia Pankhurst. Only after Nancy Astor and Fawcett’s NUSEC proved female voters caused no chaos did Baldwin’s 1928 Equal Franchise Act add 5.2 million women at twenty-one. As a result, full equality took ten more years.",
               "verdict": "Outstanding synthesis pairing war work with soldier-franchise mechanics and explaining the ten-year 1918–1928 delay."
             }
-          }
+          },
+          "model": "Women won partial votes in 1918 through wartime proof, fifty years of campaigning, and urgent law changes for soldiers. Over 900,000 women built shells as “Canary Girls,” drove buses, and worked farms, shattering claims they lacked responsibility. Meanwhile, MPs had to rewrite residence rules for returning soldiers, giving opponents like Asquith a face-saving exit amid 1917 fears of unrest. Therefore, Parliament finally granted votes to some women.\n\nHowever, equal votes waited until July 1928 because MPs set an age-thirty and property rule in 1918 so young women would not outnumber men. That excluded many munitions workers supported by Sylvia Pankhurst. Only after Nancy Astor and Fawcett’s NUSEC proved female voters caused no chaos did Baldwin’s 1928 Equal Franchise Act add 5.2 million women at twenty-one. As a result, full equality took ten more years."
         }
       ],
       "quiz": [
@@ -9955,7 +9962,7 @@ export default {
       "enquiry": "Why did women win partial votes in 1918 before gaining equal votes in 1928?",
       "enquiry_question": "Why did women win partial votes in 1918 before gaining equal votes in 1928?",
       "enquiryQuestion": "Why did women win partial votes in 1918 before gaining equal votes in 1928?",
-      "banner_caption": "Women casting ballots for Parliament on equal terms with men (LSE Women’s Library / Wikimedia Commons, Public Domain).",
+      "banner_caption": "Women casting ballots for Parliament on equal terms with men (LSE Women’s Library).",
       "workbook_recto": {
         "archetype": "three_arena_interaction_map",
         "kicker": "Enquiry 7 • Historians’ Debate & Statute Synthesis",

@@ -1115,7 +1115,7 @@ const WEIMAR_ENQUIRY_CONFIGS = {
       "specAnchor": "Policies Towards the Young: Hitler Youth and League of German Girls (BDM); education policies (curriculum, textbooks); control of teachers (NSLB); elite schools (Napolas).",
       "tariff": "Question 2: Explain Why [12 marks &bull; 15 mins]",
       "scoreMax": "12",
-      "examStem": "Explain why the Nazi regime placed such high importance on controlling the youth in the years 1933–1939. [12 marks]",
+      "examStem": "Explain why the Nazi regime was able to control the youth in the years 1933–1939. [12 marks]",
       "stimulus": [
         "The Hitler Youth and BDM",
         "Changes to the school curriculum"

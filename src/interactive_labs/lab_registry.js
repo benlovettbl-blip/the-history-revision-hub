@@ -16,9 +16,9 @@ const LAB_CATALOG = {
     kicker: '🔐 HISTORY ESCAPE ROOM • NORMAN HAMPSHIRE (1086)',
     title: 'Escape the 1086 Domesday Audit: Stubitone & Fareham',
     subtitle:
-      'Travel back 940 years with peasant guide Bennet Luvet: reassemble a torn Bayeux charter, crack Reeve Odo’s 3-dial tax vault, solve the 1066 land-wipeout map, and decode Folio 46v Latin.',
+      'Step into Norman Hampshire as a Winchester Exchequer Archivist: authenticate a 1086 Royal Writ, crack Reeve Odo’s 3-dial tax vault, map the 1066 land dispossession across the Solent, and decode Folio 46v Latin.',
     coverImg: '/images/medieval_england/tres_riches_heures_ox_plough_f3v.jpg',
-    badges: ['Official Escape Room', '4 Historical Locks', '11 Acted Voices', 'Folio 46v Primary Data'],
+    badges: ['Official Escape Room', '4 Historical Locks', 'Acted Studio Voices', 'Folio 46v Primary Data'],
     loadMount: () => import('./domesday_stubitone.js').then((m) => m.mountDomesdayStubitone),
   },
   'ks2_ww2:lesson_2:2': {
@@ -30,7 +30,7 @@ const LAB_CATALOG = {
     kicker: '🔐 HISTORY ESCAPE ROOM • BRITAIN’S HOME FRONT (1939–1945)',
     title: 'The Home Front Escape (1939–1945)',
     subtitle:
-      'Crack four historical locks from Platform Four to VE Day 1945: pack an official evacuee suitcase, pass the Blitz shelter inspection, dial the 1941 Ration Vault (1–2–4–8), and crack Bletchley Park Enigma Rotors (B–R–K).',
+      'Crack four historical locks from Platform Four to VE Day 1945: pack an official evacuee suitcase, pass the Blitz shelter inspection, unlock the 1941 Ration Vault, and set Bletchley Park Enigma Rotors.',
     coverImg: '/units/ks2_ww2/assets/banner_unit_hero.jpg',
     badges: ['Official Escape Room', '4 Historical Locks', 'IWM Archival Plates', 'Acted Studio Voices'],
     loadMount: () => import('./ww2_homefront.js').then((m) => m.mountWw2HomeFront),
@@ -66,22 +66,22 @@ const LAB_CATALOG = {
     loadMount: () => import('./elizabeth_mary_escape.js').then((m) => m.mountElizabethMaryEscape),
   },
   'ks2_stone_to_iron_age:lesson_5:2': {
-    published: false,
+    published: true,
     labId: 'ks2_must_farm_lab',
     unitId: 'ks2_stone_to_iron_age',
     lessonIndex: 4,
     launcherIcon: 'fa-fire-flame-curved',
     launcherLabel: 'Must Farm Detective Lab',
-    kicker: '🔥 KS2 INTERACTIVE ARCHAEOLOGY LAB • CAMBRIDGESHIRE FENS (c. 850 BC)',
-    title: 'Embers Over the Fen: The Must Farm Bronze Age Detective Lab (c. 850 BC)',
+    kicker: '🔥 KS2 INTERACTIVE ARCHAEOLOGY LAB • CAMBRIDGESHIRE FENS (c. 900–850 BC)',
+    title: 'Embers Over the Fen: The Must Farm Bronze Age Detective Lab (c. 900–850 BC)',
     subtitle:
       'Step inside a Bronze Age roundhouse on oak stilts, test why waterlogged river mud froze wooden bowls and porridge in time, excavate six real trench finds including Britain’s oldest complete wheel, and sort overseas trade clues!',
     coverImg: '/units/ks2_stone_to_iron_age/assets/must_farm_stilt_village_dig.jpg',
-    badges: ['KS2 Ages 9–11', '60 FPS Cutaway Scenes', 'Read-Aloud Narration', 'Real Must Farm Finds'],
+    badges: ['KS2 Ages 9–11', 'Cutaway Scenes', 'Easy Read & Hints', 'Real Must Farm Finds'],
     loadMount: () => import('./ks2_must_farm_lab.js').then((m) => m.mountKs2MustFarmLab),
   },
   'ks2_romans:lesson_4:2': {
-    published: false,
+    published: true,
     labId: 'ks2_vindolanda_lab',
     unitId: 'ks2_romans',
     lessonIndex: 3,
@@ -92,11 +92,11 @@ const LAB_CATALOG = {
     subtitle:
       'Inspect a northern Roman frontier fort, decode Claudia Severa’s real birch-wood birthday invitation, pack a chilly soldier’s parcel of woollen socks and sandals, and meet families from Syria, North Africa, and Europe!',
     coverImg: '/units/ks2_romans/assets/vindolanda_birthday_tablet_291.jpg',
-    badges: ['KS2 Ages 9–11', '60 FPS Frontier Scenes', 'Read-Aloud Narration', 'Real Tab. Vindol. 291'],
+    badges: ['KS2 Ages 9–11', 'Frontier Scenes', 'Easy Read & Hints', 'Real Tab. Vindol. 291'],
     loadMount: () => import('./ks2_vindolanda_lab.js').then((m) => m.mountKs2VindolandaLab),
   },
   'ks2_ancient_egypt:lesson_6:1': {
-    published: false,
+    published: true,
     labId: 'ks2_tutankhamun_lab',
     unitId: 'ks2_ancient_egypt',
     lessonIndex: 5,
@@ -107,7 +107,7 @@ const LAB_CATALOG = {
     subtitle:
       'Uncover sixteen buried limestone steps with Hussein Abdel Rassoul and Howard Carter, pan a flickering candle across the dark Antechamber, conserve fragile 3,300-year-old treasures, and peel back four golden shrines!',
     coverImg: '/units/ks2_ancient_egypt/assets/tutankhamun_painted_chariot_chest.jpg',
-    badges: ['KS2 Ages 9–11', '60 FPS Candle Peephole', 'Read-Aloud Narration', 'Ten-Year Conservation'],
+    badges: ['KS2 Ages 9–11', 'Candle Peephole', 'Easy Read & Hints', 'Ten-Year Conservation'],
     loadMount: () => import('./ks2_tutankhamun_lab.js').then((m) => m.mountKs2TutankhamunLab),
   },
 };

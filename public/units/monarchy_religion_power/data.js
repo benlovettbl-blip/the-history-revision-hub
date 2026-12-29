@@ -482,7 +482,7 @@ export default {
               "context": "In October 1517, Martin Luther attacked papal corruption by circulating his 95 Theses in Wittenberg, sparking the Protestant Reformation across Europe.",
               "teacher_notes": {
                 "hinge_question": "Why was the invention of printing crucial for turning Luther's local protest into an unstoppable European revolution?",
-                "source_context": "Luther's 95 Theses attacked papal indulgence sales in 1517, sparking the European Protestant Reformation. **Hinge Question:** Why was the invention of printing crucial for turning Luther's local protest into an unstoppable European revolution?"
+                "source_context": "Luther's 95 Theses attacked papal indulgence sales in 1517, sparking the European Protestant Reformation. **Class Discussion:** Why was the invention of printing crucial for turning Luther's local protest into an unstoppable European revolution?"
               },
               "source_context": "In October 1517, Martin Luther attacked papal corruption by circulating his 95 Theses in Wittenberg, sparking the Protestant Reformation across Europe.",
               "image_alt": "1529 oil panel portrait by Lucas Cranach the Elder and workshop (Uffizi Gallery, Florence) signed with Cranach's winged serpent cipher and dated 1529, depicting Martin Luther in black academic doctor's robe and beret against a bright blue ground.",
@@ -617,7 +617,7 @@ export default {
               "context": "In 1538, Cromwell ordered every parish church in England to purchase a copy of the English Great Bible, placing vernacular scripture under royal oversight.",
               "teacher_notes": {
                 "hinge_question": "Why did Henry VIII allow the Bible in English while brutally burning Protestants who challenged Catholic doctrine?",
-                "source_context": "In 1539, the Great Bible placed English scripture under royal authority, bypassing Rome. **Hinge Question:** Why did Henry VIII allow the Bible in English while brutally burning Protestants who challenged Catholic doctrine?"
+                "source_context": "In 1539, the Great Bible placed English scripture under royal authority, bypassing Rome. **Class Discussion:** Why did Henry VIII allow the Bible in English while brutally burning Protestants who challenged Catholic doctrine?"
               },
               "source_context": "In 1538, Cromwell ordered every parish church in England to purchase a copy of the English Great Bible, placing vernacular scripture under royal oversight.",
               "image_alt": "Hand-coloured 1539 woodcut title page inscribed The Byble in Englyshe (Great Bible), showing King Henry VIII enthroned at the top handing Verbum Dei Bibles to Archbishop Thomas Cranmer and Thomas Cromwell above English subjects crying Vivat Rex and God Save the Kynge.",
@@ -676,7 +676,7 @@ export default {
               "context": "Between 1536 and 1540, Thomas Cromwell dissolved over 800 monasteries, confiscating monastic revenues and redistributing vast estates to royal loyalists.",
               "teacher_notes": {
                 "hinge_question": "Was the Dissolution of the Monasteries primarily a religious reform or an act of financial plunder?",
-                "source_context": "Between 1536 and 1540, Cromwell dissolved over 800 monasteries, enriching the Crown. **Hinge Question:** Was the Dissolution of the Monasteries primarily a religious reform or an act of financial plunder?"
+                "source_context": "Between 1536 and 1540, Cromwell dissolved over 800 monasteries, enriching the Crown. **Class Discussion:** Was the Dissolution of the Monasteries primarily a religious reform or an act of financial plunder?"
               },
               "source_context": "Between 1536 and 1540, Thomas Cromwell dissolved over 800 monasteries, confiscating monastic revenues and redistributing vast estates to royal loyalists.",
               "target_stage": 5,
@@ -728,7 +728,7 @@ export default {
           "context": "In October 1517, Martin Luther attacked papal corruption by circulating his 95 Theses in Wittenberg, sparking the Protestant Reformation across Europe.",
           "teacher_notes": {
             "hinge_question": "Why was the invention of printing crucial for turning Luther's local protest into an unstoppable European revolution?",
-            "source_context": "Luther's 95 Theses attacked papal indulgence sales in 1517, sparking the European Protestant Reformation. **Hinge Question:** Why was the invention of printing crucial for turning Luther's local protest into an unstoppable European revolution?"
+            "source_context": "Luther's 95 Theses attacked papal indulgence sales in 1517, sparking the European Protestant Reformation. **Class Discussion:** Why was the invention of printing crucial for turning Luther's local protest into an unstoppable European revolution?"
           },
           "source_context": "In October 1517, Martin Luther attacked papal corruption by circulating his 95 Theses in Wittenberg, sparking the Protestant Reformation across Europe.",
           "image_alt": "1529 oil panel portrait by Lucas Cranach the Elder and workshop (Uffizi Gallery, Florence) signed with Cranach's winged serpent cipher and dated 1529, depicting Martin Luther in black academic doctor's robe and beret against a bright blue ground.",
@@ -778,7 +778,7 @@ export default {
           "context": "In 1538, Cromwell ordered every parish church in England to purchase a copy of the English Great Bible, placing vernacular scripture under royal oversight.",
           "teacher_notes": {
             "hinge_question": "Why did Henry VIII allow the Bible in English while brutally burning Protestants who challenged Catholic doctrine?",
-            "source_context": "In 1539, the Great Bible placed English scripture under royal authority, bypassing Rome. **Hinge Question:** Why did Henry VIII allow the Bible in English while brutally burning Protestants who challenged Catholic doctrine?"
+            "source_context": "In 1539, the Great Bible placed English scripture under royal authority, bypassing Rome. **Class Discussion:** Why did Henry VIII allow the Bible in English while brutally burning Protestants who challenged Catholic doctrine?"
           },
           "source_context": "In 1538, Cromwell ordered every parish church in England to purchase a copy of the English Great Bible, placing vernacular scripture under royal oversight.",
           "image_alt": "Hand-coloured 1539 woodcut title page inscribed The Byble in Englyshe (Great Bible), showing King Henry VIII enthroned at the top handing Verbum Dei Bibles to Archbishop Thomas Cranmer and Thomas Cromwell above English subjects crying Vivat Rex and God Save the Kynge.",
@@ -828,7 +828,7 @@ export default {
           "context": "Between 1536 and 1540, Thomas Cromwell dissolved over 800 monasteries, confiscating monastic revenues and redistributing vast estates to royal loyalists.",
           "teacher_notes": {
             "hinge_question": "Was the Dissolution of the Monasteries primarily a religious reform or an act of financial plunder?",
-            "source_context": "Between 1536 and 1540, Cromwell dissolved over 800 monasteries, enriching the Crown. **Hinge Question:** Was the Dissolution of the Monasteries primarily a religious reform or an act of financial plunder?"
+            "source_context": "Between 1536 and 1540, Cromwell dissolved over 800 monasteries, enriching the Crown. **Class Discussion:** Was the Dissolution of the Monasteries primarily a religious reform or an act of financial plunder?"
           },
           "source_context": "Between 1536 and 1540, Thomas Cromwell dissolved over 800 monasteries, confiscating monastic revenues and redistributing vast estates to royal loyalists.",
           "target_stage": 5,
@@ -839,11 +839,11 @@ export default {
       "teacher_notes": {
         "primer": "This enquiry investigates the multi-causal catalysts behind Henry VIII’s Break with Rome. Students must evaluate how religious ideology (Lutheran anti-papalism), dynastic anxiety (lack of a male heir with Catherine of Aragon), international geopolitics (the Sack of Rome by Charles V), and legislative statecraft (Thomas Cromwell’s use of Parliament) converged to create the Royal Supremacy.",
         "source_context": {
-          "Source A": "In October 1517, Martin Luther attacked papal corruption by circulating his 95 Theses in Wittenberg, sparking the Protestant Reformation across Europe. **Hinge Question:** Why was the invention of printing crucial for turning Luther's local protest into an unstoppable European revolution?",
+          "Source A": "In October 1517, Martin Luther attacked papal corruption by circulating his 95 Theses in Wittenberg, sparking the Protestant Reformation across Europe. **Class Discussion:** Why was the invention of printing crucial for turning Luther's local protest into an unstoppable European revolution?",
           "Source D": "Lesson 1 previously had zero written voices; Anne Askew provides an unforgettable first-person female Protestant testimony alongside Henry VIII’s state break with Rome. **Class Discussion:** Why were Henry VIII’s ministers so desperate to make Anne Askew name \"ladies or gentlewomen\" at court?",
           "Source B": "Pairing Anne Askew (Protestant martyr) with the Pilgrimage of Grace Oath (Catholic popular uprising) shows pupils that ordinary English people resisted Henry VIII’s religious settlement from both sides. **Class Discussion:** How does the Pilgrimage of Grace Oath challenge the claim that ordinary English people eagerly welcomed the Break with Rome?",
-          "Source C": "In 1538, Cromwell ordered every parish church in England to purchase a copy of the English Great Bible, placing vernacular scripture under royal oversight. **Hinge Question:** Why did Henry VIII allow the Bible in English while brutally burning Protestants who challenged Catholic doctrine?",
-          "Source E": "Between 1536 and 1540, Thomas Cromwell dissolved over 800 monasteries, confiscating monastic revenues and redistributing vast estates to royal loyalists. **Hinge Question:** Was the Dissolution of the Monasteries primarily a religious reform or an act of financial plunder?"
+          "Source C": "In 1538, Cromwell ordered every parish church in England to purchase a copy of the English Great Bible, placing vernacular scripture under royal oversight. **Class Discussion:** Why did Henry VIII allow the Bible in English while brutally burning Protestants who challenged Catholic doctrine?",
+          "Source E": "Between 1536 and 1540, Thomas Cromwell dissolved over 800 monasteries, confiscating monastic revenues and redistributing vast estates to royal loyalists. **Class Discussion:** Was the Dissolution of the Monasteries primarily a religious reform or an act of financial plunder?"
         },
         "objectives": [
           {
@@ -2120,7 +2120,7 @@ export default {
             "trigger": "Mary I’s execution of nearly 300 Protestant martyrs at the stake created bitter religious trauma, while Protestants returning from exile under Queen Mary I demanded radical Calvinist reform.",
             "connective": "Confronted the young Queen Elizabeth with a deeply polarised realm on the brink of sectarian rebellion and foreign Catholic intervention.",
             "question": "Why was England bitterly divided by religion when Elizabeth became Queen?",
-            "prose_hash": "45fc6cd62a"
+            "prose_hash": "b075a4e674"
           },
           {
             "step": 2,
@@ -2247,12 +2247,12 @@ export default {
         {
           "act": 1,
           "title": "A Fractured Kingdom (1558–1559)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In November 1558, twenty-five-year-old Elizabeth Tudor took the throne of a split England. Her Catholic half-sister, Queen Mary I, had brought back papal rule and burned almost three hundred Protestants as heretics. Each <strong>martyr</strong> died bravely, leaving deep anger behind.</p><p class=\"prose-p\">Strict Calvinist Protestants called <strong>Puritans</strong> now came home from exile in Europe. They urged Elizabeth to sweep out Catholic rites, Latin prayers, and bishops. At the same time, devout Catholics looked to Elizabeth’s cousin, Mary, Queen of Scots, who fled Scotland in 1568.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In November 1558, twenty-five-year-old Elizabeth Tudor took the throne of a split England. Her Catholic half-sister, Queen Mary I, had brought back papal rule and burned almost three hundred Protestants as heretics. Each <strong>martyr</strong> died bravely, leaving deep anger behind.</p><p class=\"prose-p\">Strict Calvinist Protestants called <strong>Puritans</strong> now came home from exile in Europe. They urged Elizabeth to sweep out Catholic rites, Latin prayers, and bishops. At the same time, devout Catholics looked to Elizabeth’s cousin, Mary, Queen of Scots, as the rightful Catholic heir.</p>",
           "image": "/images/book_of_common_prayer_1559.jpg",
           "image_alt": "Title page of Queen Elizabeth I's 1559 Book of Common Prayer",
           "caption": "Title page of Queen Elizabeth I's 1559 Book of Common Prayer, establishing standardised uniform liturgy across all English parish churches under the Act of Uniformity (British Library, C.25.m.7).",
           "sources": [],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In November 1558, twenty-five-year-old Elizabeth Tudor took the throne of a split England. Her Catholic half-sister, Queen Mary I, had brought back papal rule and burned almost three hundred Protestants as heretics. Each <strong>martyr</strong> died bravely, leaving deep anger behind.</p><p class=\"prose-p\">Strict Calvinist Protestants called <strong>Puritans</strong> now came home from exile in Europe. They urged Elizabeth to sweep out Catholic rites, Latin prayers, and bishops. At the same time, devout Catholics looked to Elizabeth’s cousin, Mary, Queen of Scots, who fled Scotland in 1568.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> In November 1558, twenty-five-year-old Elizabeth Tudor took the throne of a split England. Her Catholic half-sister, Queen Mary I, had brought back papal rule and burned almost three hundred Protestants as heretics. Each <strong>martyr</strong> died bravely, leaving deep anger behind.</p><p class=\"prose-p\">Strict Calvinist Protestants called <strong>Puritans</strong> now came home from exile in Europe. They urged Elizabeth to sweep out Catholic rites, Latin prayers, and bishops. At the same time, devout Catholics looked to Elizabeth’s cousin, Mary, Queen of Scots, as the rightful Catholic heir.</p>"
         },
         {
           "act": 2,
@@ -2276,7 +2276,7 @@ export default {
               "context": "In 1559, Parliament passed the Acts of Supremacy and Uniformity, creating the Elizabethan Religious Settlement (the Via Media).",
               "teacher_notes": {
                 "hinge_question": "Did the compromise title of 'Supreme Governor' reflect genuine moderation or cunning political pragmatism?",
-                "source_context": "In 1559, Elizabeth adopted the title 'Supreme Governor' to calm Catholics and Puritans. **Hinge Question:** Did the compromise title of 'Supreme Governor' reflect genuine moderation or cunning political pragmatism?"
+                "source_context": "In 1559, Elizabeth adopted the title 'Supreme Governor' to calm Catholics and Puritans. **Class Discussion:** Did the compromise title of 'Supreme Governor' reflect genuine moderation or cunning political pragmatism?"
               },
               "source_context": "In 1559, Parliament passed the Acts of Supremacy and Uniformity, creating the Elizabethan Religious Settlement (the Via Media).",
               "studio_audio": "/audio/sources/monarchy_religion_power/lesson_2_sA.mp3",
@@ -2333,7 +2333,7 @@ export default {
               "context": "The 1559 Book of Common Prayer was designed to encompass as many moderate believers as possible, penalising non-attendance with small 12d recusancy fines.",
               "teacher_notes": {
                 "hinge_question": "Can an intentionally ambiguous religious service maintain long-term peace in a deeply divided country?",
-                "source_context": "The 1559 Prayer Book blended Catholic and Protestant wording to achieve broad conformity. **Hinge Question:** Can an intentionally ambiguous religious service maintain long-term peace in a deeply divided country?"
+                "source_context": "The 1559 Prayer Book blended Catholic and Protestant wording to achieve broad conformity. **Class Discussion:** Can an intentionally ambiguous religious service maintain long-term peace in a deeply divided country?"
               },
               "source_context": "The 1559 Book of Common Prayer was designed to encompass as many moderate believers as possible, penalising non-attendance with small 12d recusancy fines.",
               "studio_audio": "/audio/sources/monarchy_religion_power/lesson_2_sB.mp3",
@@ -2400,7 +2400,7 @@ export default {
               "context": "Following the 1569 Northern Rebellion, Pius V issued Regnans in Excelsis, inciting assassination plots and ushering in Walsingham's surveillance network.",
               "teacher_notes": {
                 "hinge_question": "Did the Pope's bull protect English Catholics or seal their doom as suspected traitors?",
-                "source_context": "In 1570, Pope Pius V excommunicated Elizabeth, absolving English subjects of loyalty. **Hinge Question:** Did the Pope's bull protect English Catholics or seal their doom as suspected traitors?"
+                "source_context": "In 1570, Pope Pius V excommunicated Elizabeth, absolving English subjects of loyalty. **Class Discussion:** Did the Pope's bull protect English Catholics or seal their doom as suspected traitors?"
               },
               "source_context": "Following the 1569 Northern Rebellion, Pius V issued Regnans in Excelsis, inciting assassination plots and ushering in Walsingham's surveillance network.",
               "studio_audio": "/audio/sources/monarchy_religion_power/lesson_2_sC.mp3",
@@ -2459,7 +2459,7 @@ export default {
               "context": "In 1586, Sir Francis Walsingham unmasked the Babington Plot to assassinate Elizabeth and install Mary on the English throne, leading to Mary's execution in February 1587.",
               "teacher_notes": {
                 "hinge_question": "Was the execution of Mary Queen of Scots necessary for Elizabeth's survival or an act of illegal regicide?",
-                "source_context": "In February 1587, Mary Queen of Scots was beheaded following the Babington Plot. **Hinge Question:** Was the execution of Mary Queen of Scots necessary for Elizabeth's survival or an act of illegal regicide?"
+                "source_context": "In February 1587, Mary Queen of Scots was beheaded following the Babington Plot. **Class Discussion:** Was the execution of Mary Queen of Scots necessary for Elizabeth's survival or an act of illegal regicide?"
               },
               "source_context": "In 1586, Sir Francis Walsingham unmasked the Babington Plot to assassinate Elizabeth and install Mary on the English throne, leading to Mary's execution in February 1587.",
               "target_stage": 5,
@@ -2492,7 +2492,7 @@ export default {
           "context": "In 1559, Parliament passed the Acts of Supremacy and Uniformity, creating the Elizabethan Religious Settlement (the Via Media).",
           "teacher_notes": {
             "hinge_question": "Did the compromise title of 'Supreme Governor' reflect genuine moderation or cunning political pragmatism?",
-            "source_context": "In 1559, Elizabeth adopted the title 'Supreme Governor' to calm Catholics and Puritans. **Hinge Question:** Did the compromise title of 'Supreme Governor' reflect genuine moderation or cunning political pragmatism?"
+            "source_context": "In 1559, Elizabeth adopted the title 'Supreme Governor' to calm Catholics and Puritans. **Class Discussion:** Did the compromise title of 'Supreme Governor' reflect genuine moderation or cunning political pragmatism?"
           },
           "source_context": "In 1559, Parliament passed the Acts of Supremacy and Uniformity, creating the Elizabethan Religious Settlement (the Via Media).",
           "studio_audio": "/audio/sources/monarchy_religion_power/lesson_2_sA.mp3",
@@ -2518,7 +2518,7 @@ export default {
           "context": "The 1559 Book of Common Prayer was designed to encompass as many moderate believers as possible, penalising non-attendance with small 12d recusancy fines.",
           "teacher_notes": {
             "hinge_question": "Can an intentionally ambiguous religious service maintain long-term peace in a deeply divided country?",
-            "source_context": "The 1559 Prayer Book blended Catholic and Protestant wording to achieve broad conformity. **Hinge Question:** Can an intentionally ambiguous religious service maintain long-term peace in a deeply divided country?"
+            "source_context": "The 1559 Prayer Book blended Catholic and Protestant wording to achieve broad conformity. **Class Discussion:** Can an intentionally ambiguous religious service maintain long-term peace in a deeply divided country?"
           },
           "source_context": "The 1559 Book of Common Prayer was designed to encompass as many moderate believers as possible, penalising non-attendance with small 12d recusancy fines.",
           "studio_audio": "/audio/sources/monarchy_religion_power/lesson_2_sB.mp3",
@@ -2544,7 +2544,7 @@ export default {
           "context": "Following the 1569 Northern Rebellion, Pius V issued Regnans in Excelsis, inciting assassination plots and ushering in Walsingham's surveillance network.",
           "teacher_notes": {
             "hinge_question": "Did the Pope's bull protect English Catholics or seal their doom as suspected traitors?",
-            "source_context": "In 1570, Pope Pius V excommunicated Elizabeth, absolving English subjects of loyalty. **Hinge Question:** Did the Pope's bull protect English Catholics or seal their doom as suspected traitors?"
+            "source_context": "In 1570, Pope Pius V excommunicated Elizabeth, absolving English subjects of loyalty. **Class Discussion:** Did the Pope's bull protect English Catholics or seal their doom as suspected traitors?"
           },
           "source_context": "Following the 1569 Northern Rebellion, Pius V issued Regnans in Excelsis, inciting assassination plots and ushering in Walsingham's surveillance network.",
           "studio_audio": "/audio/sources/monarchy_religion_power/lesson_2_sC.mp3",
@@ -2595,7 +2595,7 @@ export default {
           "context": "In 1586, Sir Francis Walsingham unmasked the Babington Plot to assassinate Elizabeth and install Mary on the English throne, leading to Mary's execution in February 1587.",
           "teacher_notes": {
             "hinge_question": "Was the execution of Mary Queen of Scots necessary for Elizabeth's survival or an act of illegal regicide?",
-            "source_context": "In February 1587, Mary Queen of Scots was beheaded following the Babington Plot. **Hinge Question:** Was the execution of Mary Queen of Scots necessary for Elizabeth's survival or an act of illegal regicide?"
+            "source_context": "In February 1587, Mary Queen of Scots was beheaded following the Babington Plot. **Class Discussion:** Was the execution of Mary Queen of Scots necessary for Elizabeth's survival or an act of illegal regicide?"
           },
           "source_context": "In 1586, Sir Francis Walsingham unmasked the Babington Plot to assassinate Elizabeth and install Mary on the English throne, leading to Mary's execution in February 1587.",
           "target_stage": 5,
@@ -2607,10 +2607,10 @@ export default {
         "primer": "This enquiry analyses Elizabeth I’s pragmatic statecraft in surviving the \"Tudor Rollercoaster.\" Students must understand the mechanics of the 1559 Religious Settlement (the Via Media), how legislative compromise defused immediate civil rebellion, and how external Catholic hostility (the 1570 Papal Bull, Mary Queen of Scots, and Spanish espionage) forged a fiercely unified Protestant national identity.",
         "source_context": {
           "Source D": "Note provenance for pupils: John Mush was Clitherow’s Catholic confessor writing to honour her as a martyr, yet the legal fact of her pressing to death in York is confirmed by court records. **Class Discussion:** Why did Elizabeth’s officials execute a York butcher’s wife so publicly in 1586, just a year before Mary, Queen of Scots?",
-          "Source A": "In 1559, Parliament passed the Acts of Supremacy and Uniformity, creating the Elizabethan Religious Settlement (the Via Media). **Hinge Question:** Did the compromise title of 'Supreme Governor' reflect genuine moderation or cunning political pragmatism?",
-          "Source B": "The 1559 Book of Common Prayer was designed to encompass as many moderate believers as possible, penalising non-attendance with small 12d recusancy fines. **Hinge Question:** Can an intentionally ambiguous religious service maintain long-term peace in a deeply divided country?",
-          "Source C": "Following the 1569 Northern Rebellion, Pius V issued Regnans in Excelsis, inciting assassination plots and ushering in Walsingham's surveillance network. **Hinge Question:** Did the Pope's bull protect English Catholics or seal their doom as suspected traitors?",
-          "Source E": "In 1586, Sir Francis Walsingham unmasked the Babington Plot to assassinate Elizabeth and install Mary on the English throne, leading to Mary's execution in February 1587. **Hinge Question:** Was the execution of Mary Queen of Scots necessary for Elizabeth's survival or an act of illegal regicide?"
+          "Source A": "In 1559, Parliament passed the Acts of Supremacy and Uniformity, creating the Elizabethan Religious Settlement (the Via Media). **Class Discussion:** Did the compromise title of 'Supreme Governor' reflect genuine moderation or cunning political pragmatism?",
+          "Source B": "The 1559 Book of Common Prayer was designed to encompass as many moderate believers as possible, penalising non-attendance with small 12d recusancy fines. **Class Discussion:** Can an intentionally ambiguous religious service maintain long-term peace in a deeply divided country?",
+          "Source C": "Following the 1569 Northern Rebellion, Pius V issued Regnans in Excelsis, inciting assassination plots and ushering in Walsingham's surveillance network. **Class Discussion:** Did the Pope's bull protect English Catholics or seal their doom as suspected traitors?",
+          "Source E": "In 1586, Sir Francis Walsingham unmasked the Babington Plot to assassinate Elizabeth and install Mary on the English throne, leading to Mary's execution in February 1587. **Class Discussion:** Was the execution of Mary Queen of Scots necessary for Elizabeth's survival or an act of illegal regicide?"
         },
         "objectives": [
           {
@@ -3491,7 +3491,7 @@ export default {
           "focusClue": "Why was England bitterly divided by religion when Elizabeth became Queen?",
           "para_ref": "[2.1]",
           "paraRef": "[2.1]",
-          "prose_hash": "45fc6cd62a"
+          "prose_hash": "b075a4e674"
         },
         {
           "step": 2,
@@ -4046,7 +4046,7 @@ export default {
               "context": "Following the execution of Mary Stuart and Elizabeth's Treaty of Nonsuch aiding Dutch rebels, Philip II assembled the Armada with papal blessing.",
               "teacher_notes": {
                 "hinge_question": "Did Philip II launch the Armada out of genuine religious duty or strategic imperial ambition?",
-                "source_context": "Pope Sixtus V pledged 1,000,000 gold ducats to support Philip II's Armada. **Hinge Question:** Did Philip II launch the Armada out of genuine religious duty or strategic imperial ambition?"
+                "source_context": "Pope Sixtus V pledged 1,000,000 gold ducats to support Philip II's Armada. **Class Discussion:** Did Philip II launch the Armada out of genuine religious duty or strategic imperial ambition?"
               },
               "source_context": "Following the execution of Mary Stuart and Elizabeth's Treaty of Nonsuch aiding Dutch rebels, Philip II assembled the Armada with papal blessing.",
               "studio_audio": "/audio/sources/monarchy_religion_power/lesson_3_sA.mp3",
@@ -4079,7 +4079,7 @@ export default {
               "context": "In April 1587, Elizabeth dispatched Drake to 'singe the King of Spain's beard'. His tactical triumph delayed the invasion until the summer of 1588.",
               "teacher_notes": {
                 "hinge_question": "Why do logistics, food, and water barrels matter just as much as cannons in winning naval campaigns?",
-                "source_context": "In April 1587, Drake attacked Cadiz, destroying supplies and delaying the Armada for a year. **Hinge Question:** Why do logistics, food, and water barrels matter just as much as cannons in winning naval campaigns?"
+                "source_context": "In April 1587, Drake attacked Cadiz, destroying supplies and delaying the Armada for a year. **Class Discussion:** Why do logistics, food, and water barrels matter just as much as cannons in winning naval campaigns?"
               },
               "source_context": "In April 1587, Elizabeth dispatched Drake to 'singe the King of Spain's beard'. His tactical triumph delayed the invasion until the summer of 1588.",
               "image_alt": "Detailed naval engraving by Matthew White Ridley depicting Sir Francis Drake's English galleons firing broadsides at close range into towering Spanish ships inside Cadiz Harbour during the April 1587 raid.",
@@ -4117,7 +4117,7 @@ export default {
               "context": "Under John Hawkins, English shipwrights stripped tall forecastles off warships, creating sleek, fast galleons equipped for stand-off broadside gunnery.",
               "teacher_notes": {
                 "hinge_question": "Why was naval artillery technology more decisive than fleet size in the Channel fighting?",
-                "source_context": "Adams and Ryther's 1590 chart illustrates English broadside gunnery breaking the Spanish crescent. **Hinge Question:** Why was naval artillery technology more decisive than fleet size in the Channel fighting?"
+                "source_context": "Adams and Ryther's 1590 chart illustrates English broadside gunnery breaking the Spanish crescent. **Class Discussion:** Why was naval artillery technology more decisive than fleet size in the Channel fighting?"
               },
               "source_context": "Under John Hawkins, English shipwrights stripped tall forecastles off warships, creating sleek, fast galleons equipped for stand-off broadside gunnery.",
               "target_stage": 3,
@@ -4274,7 +4274,7 @@ export default {
               "context": "At midnight on 7 August 1588, Lord Howard and Drake launched eight loaded fireships towards Calais roads, scattering the Spanish fleet into open waters.",
               "teacher_notes": {
                 "hinge_question": "Why was panic in the dark more dangerous to the Armada than a pitched battle by day?",
-                "source_context": "At midnight on 7–8 August 1588, English fireships scattered the Armada off Calais. **Hinge Question:** Why was panic in the dark more dangerous to the Armada than a pitched battle by day?"
+                "source_context": "At midnight on 7–8 August 1588, English fireships scattered the Armada off Calais. **Class Discussion:** Why was panic in the dark more dangerous to the Armada than a pitched battle by day?"
               },
               "source_context": "At midnight on 7 August 1588, Lord Howard and Drake launched eight loaded fireships towards Calais roads, scattering the Spanish fleet into open waters.",
               "target_stage": 4,
@@ -4393,7 +4393,7 @@ export default {
           "context": "Following the execution of Mary Stuart and Elizabeth's Treaty of Nonsuch aiding Dutch rebels, Philip II assembled the Armada with papal blessing.",
           "teacher_notes": {
             "hinge_question": "Did Philip II launch the Armada out of genuine religious duty or strategic imperial ambition?",
-            "source_context": "Pope Sixtus V pledged 1,000,000 gold ducats to support Philip II's Armada. **Hinge Question:** Did Philip II launch the Armada out of genuine religious duty or strategic imperial ambition?"
+            "source_context": "Pope Sixtus V pledged 1,000,000 gold ducats to support Philip II's Armada. **Class Discussion:** Did Philip II launch the Armada out of genuine religious duty or strategic imperial ambition?"
           },
           "source_context": "Following the execution of Mary Stuart and Elizabeth's Treaty of Nonsuch aiding Dutch rebels, Philip II assembled the Armada with papal blessing.",
           "studio_audio": "/audio/sources/monarchy_religion_power/lesson_3_sA.mp3",
@@ -4418,7 +4418,7 @@ export default {
           "context": "In April 1587, Elizabeth dispatched Drake to 'singe the King of Spain's beard'. His tactical triumph delayed the invasion until the summer of 1588.",
           "teacher_notes": {
             "hinge_question": "Why do logistics, food, and water barrels matter just as much as cannons in winning naval campaigns?",
-            "source_context": "In April 1587, Drake attacked Cadiz, destroying supplies and delaying the Armada for a year. **Hinge Question:** Why do logistics, food, and water barrels matter just as much as cannons in winning naval campaigns?"
+            "source_context": "In April 1587, Drake attacked Cadiz, destroying supplies and delaying the Armada for a year. **Class Discussion:** Why do logistics, food, and water barrels matter just as much as cannons in winning naval campaigns?"
           },
           "source_context": "In April 1587, Elizabeth dispatched Drake to 'singe the King of Spain's beard'. His tactical triumph delayed the invasion until the summer of 1588.",
           "image_alt": "Detailed naval engraving by Matthew White Ridley depicting Sir Francis Drake's English galleons firing broadsides at close range into towering Spanish ships inside Cadiz Harbour during the April 1587 raid.",
@@ -4442,7 +4442,7 @@ export default {
           "context": "Under John Hawkins, English shipwrights stripped tall forecastles off warships, creating sleek, fast galleons equipped for stand-off broadside gunnery.",
           "teacher_notes": {
             "hinge_question": "Why was naval artillery technology more decisive than fleet size in the Channel fighting?",
-            "source_context": "Adams and Ryther's 1590 chart illustrates English broadside gunnery breaking the Spanish crescent. **Hinge Question:** Why was naval artillery technology more decisive than fleet size in the Channel fighting?"
+            "source_context": "Adams and Ryther's 1590 chart illustrates English broadside gunnery breaking the Spanish crescent. **Class Discussion:** Why was naval artillery technology more decisive than fleet size in the Channel fighting?"
           },
           "source_context": "Under John Hawkins, English shipwrights stripped tall forecastles off warships, creating sleek, fast galleons equipped for stand-off broadside gunnery.",
           "target_stage": 3,
@@ -4465,7 +4465,7 @@ export default {
           "context": "At midnight on 7 August 1588, Lord Howard and Drake launched eight loaded fireships towards Calais roads, scattering the Spanish fleet into open waters.",
           "teacher_notes": {
             "hinge_question": "Why was panic in the dark more dangerous to the Armada than a pitched battle by day?",
-            "source_context": "At midnight on 7–8 August 1588, English fireships scattered the Armada off Calais. **Hinge Question:** Why was panic in the dark more dangerous to the Armada than a pitched battle by day?"
+            "source_context": "At midnight on 7–8 August 1588, English fireships scattered the Armada off Calais. **Class Discussion:** Why was panic in the dark more dangerous to the Armada than a pitched battle by day?"
           },
           "source_context": "At midnight on 7 August 1588, Lord Howard and Drake launched eight loaded fireships towards Calais roads, scattering the Spanish fleet into open waters.",
           "target_stage": 4,
@@ -4502,10 +4502,10 @@ export default {
       "teacher_notes": {
         "primer": "This enquiry moves beyond patriotic myth to evaluate the tactical, technological, and logistical reasons behind the Spanish Armada’s defeat. Students must weigh three competing factors: English naval innovation (race-built galleons and culverins), Spanish logistical and strategic errors (unseasoned barrels, lack of a deep-water port, and fireship panic), and meteorological fortune (the \"Protestant Wind\").",
         "source_context": {
-          "Source A": "Following the execution of Mary Stuart and Elizabeth's Treaty of Nonsuch aiding Dutch rebels, Philip II assembled the Armada with papal blessing. **Hinge Question:** Did Philip II launch the Armada out of genuine religious duty or strategic imperial ambition?",
-          "Source B": "In April 1587, Elizabeth dispatched Drake to 'singe the King of Spain's beard'. His tactical triumph delayed the invasion until the summer of 1588. **Hinge Question:** Why do logistics, food, and water barrels matter just as much as cannons in winning naval campaigns?",
-          "Source C": "Under John Hawkins, English shipwrights stripped tall forecastles off warships, creating sleek, fast galleons equipped for stand-off broadside gunnery. **Hinge Question:** Why was naval artillery technology more decisive than fleet size in the Channel fighting?",
-          "Source D": "At midnight on 7 August 1588, Lord Howard and Drake launched eight loaded fireships towards Calais roads, scattering the Spanish fleet into open waters. **Hinge Question:** Why was panic in the dark more dangerous to the Armada than a pitched battle by day?",
+          "Source A": "Following the execution of Mary Stuart and Elizabeth's Treaty of Nonsuch aiding Dutch rebels, Philip II assembled the Armada with papal blessing. **Class Discussion:** Did Philip II launch the Armada out of genuine religious duty or strategic imperial ambition?",
+          "Source B": "In April 1587, Elizabeth dispatched Drake to 'singe the King of Spain's beard'. His tactical triumph delayed the invasion until the summer of 1588. **Class Discussion:** Why do logistics, food, and water barrels matter just as much as cannons in winning naval campaigns?",
+          "Source C": "Under John Hawkins, English shipwrights stripped tall forecastles off warships, creating sleek, fast galleons equipped for stand-off broadside gunnery. **Class Discussion:** Why was naval artillery technology more decisive than fleet size in the Channel fighting?",
+          "Source D": "At midnight on 7 August 1588, Lord Howard and Drake launched eight loaded fireships towards Calais roads, scattering the Spanish fleet into open waters. **Class Discussion:** Why was panic in the dark more dangerous to the Armada than a pitched battle by day?",
           "Source E": "Howard’s private dispatch to Burghley is a goldmine for reliability: as the Crown’s own admiral, he had no reason to exaggerate the suffering of his own victorious fleet. **Class Discussion:** Why did Elizabeth’s government spend money on victory medals and celebrations while delaying wages for the sailors who fought at Gravelines?"
         },
         "objectives": [
@@ -5943,7 +5943,7 @@ export default {
               "context": "Passed by only 11 votes in November 1641, the Grand Remonstrance split Parliament and provoked Charles into his failed attempt to arrest the Five Members in January 1642.",
               "teacher_notes": {
                 "hinge_question": "Was the Grand Remonstrance a reasonable safeguard of English liberties or an unconstitutional coup by Parliament?",
-                "source_context": "In December 1641, Parliament presented the Grand Remonstrance, precipitating the Civil War. **Hinge Question:** Was the Grand Remonstrance a reasonable safeguard of English liberties or an unconstitutional coup by Parliament?"
+                "source_context": "In December 1641, Parliament presented the Grand Remonstrance, precipitating the Civil War. **Class Discussion:** Was the Grand Remonstrance a reasonable safeguard of English liberties or an unconstitutional coup by Parliament?"
               },
               "source_context": "Passed by only 11 votes in November 1641, the Grand Remonstrance split Parliament and provoked Charles into his failed attempt to arrest the Five Members in January 1642.",
               "studio_audio": "/audio/sources/monarchy_religion_power/lesson_4_sA.mp3",
@@ -6059,7 +6059,7 @@ export default {
               "context": "Following Charles's secret alliance with the Scots in the Second Civil War, the Army purged Parliament (Pride's Purge) and tried the King for treason.",
               "teacher_notes": {
                 "hinge_question": "Was the execution of Charles I a lawful trial of a traitor or an armed military coup?",
-                "source_context": "On 29 January 1649, 59 commissioners signed the death warrant of King Charles I. **Hinge Question:** Was the execution of Charles I a lawful trial of a traitor or an armed military coup?"
+                "source_context": "On 29 January 1649, 59 commissioners signed the death warrant of King Charles I. **Class Discussion:** Was the execution of Charles I a lawful trial of a traitor or an armed military coup?"
               },
               "source_context": "Following Charles's secret alliance with the Scots in the Second Civil War, the Army purged Parliament (Pride's Purge) and tried the King for treason.",
               "target_stage": 4,
@@ -6111,7 +6111,7 @@ export default {
               "context": "Following the Glorious Revolution of 1688 which ousted the Catholic James II, Parliament presented the Declaration of Rights to William III and Mary II.",
               "teacher_notes": {
                 "hinge_question": "Did the Bill of Rights give power to ordinary British people or merely to wealthy aristocratic landowners?",
-                "source_context": "The 1689 Bill of Rights permanently established parliamentary supremacy over the British Crown. **Hinge Question:** Did the Bill of Rights give power to ordinary British people or merely to wealthy aristocratic landowners?"
+                "source_context": "The 1689 Bill of Rights permanently established parliamentary supremacy over the British Crown. **Class Discussion:** Did the Bill of Rights give power to ordinary British people or merely to wealthy aristocratic landowners?"
               },
               "source_context": "Following the Glorious Revolution of 1688 which ousted the Catholic James II, Parliament presented the Declaration of Rights to William III and Mary II.",
               "target_stage": 5,
@@ -6184,7 +6184,7 @@ export default {
           "context": "Passed by only 11 votes in November 1641, the Grand Remonstrance split Parliament and provoked Charles into his failed attempt to arrest the Five Members in January 1642.",
           "teacher_notes": {
             "hinge_question": "Was the Grand Remonstrance a reasonable safeguard of English liberties or an unconstitutional coup by Parliament?",
-            "source_context": "In December 1641, Parliament presented the Grand Remonstrance, precipitating the Civil War. **Hinge Question:** Was the Grand Remonstrance a reasonable safeguard of English liberties or an unconstitutional coup by Parliament?"
+            "source_context": "In December 1641, Parliament presented the Grand Remonstrance, precipitating the Civil War. **Class Discussion:** Was the Grand Remonstrance a reasonable safeguard of English liberties or an unconstitutional coup by Parliament?"
           },
           "source_context": "Passed by only 11 votes in November 1641, the Grand Remonstrance split Parliament and provoked Charles into his failed attempt to arrest the Five Members in January 1642.",
           "studio_audio": "/audio/sources/monarchy_religion_power/lesson_4_sA.mp3",
@@ -6261,7 +6261,7 @@ export default {
           "context": "Following Charles's secret alliance with the Scots in the Second Civil War, the Army purged Parliament (Pride's Purge) and tried the King for treason.",
           "teacher_notes": {
             "hinge_question": "Was the execution of Charles I a lawful trial of a traitor or an armed military coup?",
-            "source_context": "On 29 January 1649, 59 commissioners signed the death warrant of King Charles I. **Hinge Question:** Was the execution of Charles I a lawful trial of a traitor or an armed military coup?"
+            "source_context": "On 29 January 1649, 59 commissioners signed the death warrant of King Charles I. **Class Discussion:** Was the execution of Charles I a lawful trial of a traitor or an armed military coup?"
           },
           "source_context": "Following Charles's secret alliance with the Scots in the Second Civil War, the Army purged Parliament (Pride's Purge) and tried the King for treason.",
           "target_stage": 4,
@@ -6284,7 +6284,7 @@ export default {
           "context": "Following the Glorious Revolution of 1688 which ousted the Catholic James II, Parliament presented the Declaration of Rights to William III and Mary II.",
           "teacher_notes": {
             "hinge_question": "Did the Bill of Rights give power to ordinary British people or merely to wealthy aristocratic landowners?",
-            "source_context": "The 1689 Bill of Rights permanently established parliamentary supremacy over the British Crown. **Hinge Question:** Did the Bill of Rights give power to ordinary British people or merely to wealthy aristocratic landowners?"
+            "source_context": "The 1689 Bill of Rights permanently established parliamentary supremacy over the British Crown. **Class Discussion:** Did the Bill of Rights give power to ordinary British people or merely to wealthy aristocratic landowners?"
           },
           "source_context": "Following the Glorious Revolution of 1688 which ousted the Catholic James II, Parliament presented the Declaration of Rights to William III and Mary II.",
           "target_stage": 5,
@@ -6296,10 +6296,10 @@ export default {
         "primer": "This enquiry examines the constitutional breakdown that culminated in the trial and public execution of Charles I. Students must trace the collision between the Stuart doctrine of the Divine Right of Kings and Parliament’s control over taxation. Emphasise that the regicide in 1649 was not inevitable, but resulted from Charles’s obstinate duplicity, the radicalisation of the New Model Army, and the failure of negotiated compromises.",
         "source_context": {
           "Source C": "Pairing Rainsborough’s Putney speech with the 1649 Leveller Women’s Petition transforms Lesson 4 from a purely elite King-vs-MPs quarrel into a genuine revolution of ideas. **Class Discussion:** Why did Parliament’s senior generals like Henry Ireton and Oliver Cromwell strongly reject Rainsborough’s call to let propertyless men vote?",
-          "Source A": "Passed by only 11 votes in November 1641, the Grand Remonstrance split Parliament and provoked Charles into his failed attempt to arrest the Five Members in January 1642. **Hinge Question:** Was the Grand Remonstrance a reasonable safeguard of English liberties or an unconstitutional coup by Parliament?",
+          "Source A": "Passed by only 11 votes in November 1641, the Grand Remonstrance split Parliament and provoked Charles into his failed attempt to arrest the Five Members in January 1642. **Class Discussion:** Was the Grand Remonstrance a reasonable safeguard of English liberties or an unconstitutional coup by Parliament?",
           "Source B": "Directly contrasts with Colonel Thomas Rainsborough’s 1647 Putney speech on the \"poorest he\", showing pupils how women pushed Civil War radicalism even further than male Levellers.",
-          "Source D": "Following Charles's secret alliance with the Scots in the Second Civil War, the Army purged Parliament (Pride's Purge) and tried the King for treason. **Hinge Question:** Was the execution of Charles I a lawful trial of a traitor or an armed military coup?",
-          "Source E": "Following the Glorious Revolution of 1688 which ousted the Catholic James II, Parliament presented the Declaration of Rights to William III and Mary II. **Hinge Question:** Did the Bill of Rights give power to ordinary British people or merely to wealthy aristocratic landowners?"
+          "Source D": "Following Charles's secret alliance with the Scots in the Second Civil War, the Army purged Parliament (Pride's Purge) and tried the King for treason. **Class Discussion:** Was the execution of Charles I a lawful trial of a traitor or an armed military coup?",
+          "Source E": "Following the Glorious Revolution of 1688 which ousted the Catholic James II, Parliament presented the Declaration of Rights to William III and Mary II. **Class Discussion:** Did the Bill of Rights give power to ordinary British people or merely to wealthy aristocratic landowners?"
         },
         "objectives": [
           {
@@ -7653,7 +7653,7 @@ export default {
             "trigger": "The 1689 Bill of Rights formally made the Crown subject to the rule of law, stripping kings of the power to raise money or suspend statutes without MPs.",
             "connective": "Concluded the 170-year struggle by firmly enthroning Parliamentary Supremacy and establishing the foundation of Britain’s modern democracy.",
             "question": "How did the 1689 Bill of Rights shift power from Crown to Parliament?",
-            "prose_hash": "c5ce76b648"
+            "prose_hash": "57431059ac"
           }
         ]
       },
@@ -7754,7 +7754,7 @@ export default {
               "context": "In 1534, Parliament passed the Act of Supremacy, officially severing England from the Roman Catholic Church and vesting supreme church power in the monarch.",
               "teacher_notes": {
                 "hinge_question": "Looking back across 1517–1689, was Henry VIII the creator of royal power or the accidental spark of its ultimate downfall?",
-                "source_context": "Passed in 1534, the Act of Supremacy inaugurated English royal church sovereignty. **Hinge Question:** Looking back across 1517–1689, was Henry VIII the creator of royal power or the accidental spark of its ultimate downfall?"
+                "source_context": "Passed in 1534, the Act of Supremacy inaugurated English royal church sovereignty. **Class Discussion:** Looking back across 1517–1689, was Henry VIII the creator of royal power or the accidental spark of its ultimate downfall?"
               },
               "source_context": "In 1534, Parliament passed the Act of Supremacy, officially severing England from the Roman Catholic Church and vesting supreme church power in the monarch.",
               "studio_audio": "/audio/sources/monarchy_religion_power/lesson_5_sA.mp3",
@@ -7801,7 +7801,7 @@ export default {
               "context": "The accession of the Scottish Stuart dynasty in 1603 imported absolutist political theories that caused escalating constitutional conflict with Parliament.",
               "teacher_notes": {
                 "hinge_question": "Why did the Stuart belief in Divine Right lead to civil war under Charles I, while the Tudors ruled without rebellion?",
-                "source_context": "In 1610, James I told Parliament that questioning the King's prerogative was blasphemy. **Hinge Question:** Why did the Stuart belief in Divine Right lead to civil war under Charles I, while the Tudors ruled without rebellion?"
+                "source_context": "In 1610, James I told Parliament that questioning the King's prerogative was blasphemy. **Class Discussion:** Why did the Stuart belief in Divine Right lead to civil war under Charles I, while the Tudors ruled without rebellion?"
               },
               "source_context": "The accession of the Scottish Stuart dynasty in 1603 imported absolutist political theories that caused escalating constitutional conflict with Parliament.",
               "studio_audio": "/audio/sources/monarchy_religion_power/lesson_5_sB.mp3",
@@ -7834,7 +7834,7 @@ export default {
               "context": "Published in 1651 during the Cromwellian Commonwealth, Leviathan founded modern political philosophy by arguing that government authority rests on a social contract to prevent anarchy.",
               "teacher_notes": {
                 "hinge_question": "Did the shock of Charles I's execution prove that England required an absolute ruler or constitutional checks?",
-                "source_context": "Published in 1651, Hobbes' Leviathan examined how sovereign authority prevents civil chaos. **Hinge Question:** Did the shock of Charles I's execution prove that England required an absolute ruler or constitutional checks?"
+                "source_context": "Published in 1651, Hobbes' Leviathan examined how sovereign authority prevents civil chaos. **Class Discussion:** Did the shock of Charles I's execution prove that England required an absolute ruler or constitutional checks?"
               },
               "source_context": "Published in 1651 during the Cromwellian Commonwealth, Leviathan founded modern political philosophy by arguing that government authority rests on a social contract to prevent anarchy.",
               "target_stage": 4,
@@ -7850,7 +7850,7 @@ export default {
         {
           "act": 5,
           "title": "The 1689 Bill of Rights: Parliamentary Supremacy (1689)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> The <strong>1688 Glorious Revolution</strong> ended Stuart hopes of ruling without Parliament for good. Offering the crown to William III and Mary II under the <strong>1689 Bill of Rights</strong> built a <strong>constitutional monarchy</strong> in Britain. By using statute law to alter the succession years before, Henry VIII had turned Parliament into a permanent pillar of national law.</p><p class=\"prose-p\">The 1689 settlement shifted real power from the Crown to Parliament, ending royal <strong>vetoes</strong> and unapproved taxes. After 170 years of struggle since 1517, Britain was ruled by King-in-Parliament, not by one monarch’s will.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> The <strong>1688 Glorious Revolution</strong> ended Stuart hopes of ruling without Parliament for good. Offering the crown to William III and Mary II under the <strong>1689 Bill of Rights</strong> built a <strong>constitutional monarchy</strong> in Britain. By using statute law to alter the succession years before, Henry VIII had turned Parliament into a permanent pillar of national law.</p><p class=\"prose-p\">The 1689 settlement shifted real power from the Crown to Parliament, banning kings from <strong>suspending laws</strong> or levying unapproved taxes. After 170 years of struggle since 1517, Britain was ruled by King-in-Parliament, not by one monarch’s will.</p>",
           "sources": [
             {
               "id": "monarchy_religion_power_l5_src_d",
@@ -7894,7 +7894,7 @@ export default {
               "context": "On 13 February 1689, the Convention Parliament formally offered the joint crown to William of Orange and Mary Stuart on condition of upholding parliamentary supremacy.",
               "teacher_notes": {
                 "hinge_question": "By 1689, who held supreme power in Britain: the Crown, the Church, or Parliament?",
-                "source_context": "In February 1689, William and Mary accepted the Crown on condition of parliamentary rights. **Hinge Question:** By 1689, who held supreme power in Britain: the Crown, the Church, or Parliament?"
+                "source_context": "In February 1689, William and Mary accepted the Crown on condition of parliamentary rights. **Class Discussion:** By 1689, who held supreme power in Britain: the Crown, the Church, or Parliament?"
               },
               "source_context": "On 13 February 1689, the Convention Parliament formally offered the joint crown to William of Orange and Mary Stuart on condition of upholding parliamentary supremacy.",
               "target_stage": 5,
@@ -7902,7 +7902,7 @@ export default {
               "story_bridge": "Staged inside the very Whitehall hall where Charles I died, this ceremony pictures MPs handing William and Mary the Crown only upon obeying the Declaration of Rights."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> The <strong>1688 Glorious Revolution</strong> ended Stuart hopes of ruling without Parliament for good. Offering the crown to William III and Mary II under the <strong>1689 Bill of Rights</strong> built a <strong>constitutional monarchy</strong> in Britain. By using statute law to alter the succession years before, Henry VIII had turned Parliament into a permanent pillar of national law.</p><p class=\"prose-p\">The 1689 settlement shifted real power from the Crown to Parliament, ending royal <strong>vetoes</strong> and unapproved taxes. After 170 years of struggle since 1517, Britain was ruled by King-in-Parliament, not by one monarch’s will.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> The <strong>1688 Glorious Revolution</strong> ended Stuart hopes of ruling without Parliament for good. Offering the crown to William III and Mary II under the <strong>1689 Bill of Rights</strong> built a <strong>constitutional monarchy</strong> in Britain. By using statute law to alter the succession years before, Henry VIII had turned Parliament into a permanent pillar of national law.</p><p class=\"prose-p\">The 1689 settlement shifted real power from the Crown to Parliament, banning kings from <strong>suspending laws</strong> or levying unapproved taxes. After 170 years of struggle since 1517, Britain was ruled by King-in-Parliament, not by one monarch’s will.</p>",
           "concept_widget": {
             "discussion_prompt": "How did Henry VIII’s 1530s laws help Parliament win supreme power by 1689?",
             "continuity_anchor": "Statute law turned Parliament into a permanent pillar of sovereign national law.",
@@ -7937,7 +7937,7 @@ export default {
             "placement": "post_stage_5",
             "eyebrow": "Constitutional Shift (1517–1689)",
             "title": "Who Ruled? Crown, Church and Parliament",
-            "prose_hash": "68da054d9a55"
+            "prose_hash": "52c2d7a009a1"
           },
           "pair_bridge": "Astell’s feminist critique vs conditional 1689 throne"
         }
@@ -7960,7 +7960,7 @@ export default {
           "context": "In 1534, Parliament passed the Act of Supremacy, officially severing England from the Roman Catholic Church and vesting supreme church power in the monarch.",
           "teacher_notes": {
             "hinge_question": "Looking back across 1517–1689, was Henry VIII the creator of royal power or the accidental spark of its ultimate downfall?",
-            "source_context": "Passed in 1534, the Act of Supremacy inaugurated English royal church sovereignty. **Hinge Question:** Looking back across 1517–1689, was Henry VIII the creator of royal power or the accidental spark of its ultimate downfall?"
+            "source_context": "Passed in 1534, the Act of Supremacy inaugurated English royal church sovereignty. **Class Discussion:** Looking back across 1517–1689, was Henry VIII the creator of royal power or the accidental spark of its ultimate downfall?"
           },
           "source_context": "In 1534, Parliament passed the Act of Supremacy, officially severing England from the Roman Catholic Church and vesting supreme church power in the monarch.",
           "studio_audio": "/audio/sources/monarchy_religion_power/lesson_5_sA.mp3",
@@ -7986,7 +7986,7 @@ export default {
           "context": "The accession of the Scottish Stuart dynasty in 1603 imported absolutist political theories that caused escalating constitutional conflict with Parliament.",
           "teacher_notes": {
             "hinge_question": "Why did the Stuart belief in Divine Right lead to civil war under Charles I, while the Tudors ruled without rebellion?",
-            "source_context": "In 1610, James I told Parliament that questioning the King's prerogative was blasphemy. **Hinge Question:** Why did the Stuart belief in Divine Right lead to civil war under Charles I, while the Tudors ruled without rebellion?"
+            "source_context": "In 1610, James I told Parliament that questioning the King's prerogative was blasphemy. **Class Discussion:** Why did the Stuart belief in Divine Right lead to civil war under Charles I, while the Tudors ruled without rebellion?"
           },
           "source_context": "The accession of the Scottish Stuart dynasty in 1603 imported absolutist political theories that caused escalating constitutional conflict with Parliament.",
           "studio_audio": "/audio/sources/monarchy_religion_power/lesson_5_sB.mp3",
@@ -8011,7 +8011,7 @@ export default {
           "context": "Published in 1651 during the Cromwellian Commonwealth, Leviathan founded modern political philosophy by arguing that government authority rests on a social contract to prevent anarchy.",
           "teacher_notes": {
             "hinge_question": "Did the shock of Charles I's execution prove that England required an absolute ruler or constitutional checks?",
-            "source_context": "Published in 1651, Hobbes' Leviathan examined how sovereign authority prevents civil chaos. **Hinge Question:** Did the shock of Charles I's execution prove that England required an absolute ruler or constitutional checks?"
+            "source_context": "Published in 1651, Hobbes' Leviathan examined how sovereign authority prevents civil chaos. **Class Discussion:** Did the shock of Charles I's execution prove that England required an absolute ruler or constitutional checks?"
           },
           "source_context": "Published in 1651 during the Cromwellian Commonwealth, Leviathan founded modern political philosophy by arguing that government authority rests on a social contract to prevent anarchy.",
           "target_stage": 4,
@@ -8060,7 +8060,7 @@ export default {
           "context": "On 13 February 1689, the Convention Parliament formally offered the joint crown to William of Orange and Mary Stuart on condition of upholding parliamentary supremacy.",
           "teacher_notes": {
             "hinge_question": "By 1689, who held supreme power in Britain: the Crown, the Church, or Parliament?",
-            "source_context": "In February 1689, William and Mary accepted the Crown on condition of parliamentary rights. **Hinge Question:** By 1689, who held supreme power in Britain: the Crown, the Church, or Parliament?"
+            "source_context": "In February 1689, William and Mary accepted the Crown on condition of parliamentary rights. **Class Discussion:** By 1689, who held supreme power in Britain: the Crown, the Church, or Parliament?"
           },
           "source_context": "On 13 February 1689, the Convention Parliament formally offered the joint crown to William of Orange and Mary Stuart on condition of upholding parliamentary supremacy.",
           "target_stage": 5,
@@ -8071,11 +8071,11 @@ export default {
       "teacher_notes": {
         "primer": "This synoptic capstone enquiry brings together the entire 170-year arc from 1517 to 1689. Students must evaluate the changing balance of power across three distinct institutions: the Crown (monarchy), the Church (papal authority vs national church), and Parliament (from tax-granting assembly to supreme law-maker). Push pupils to weigh which turning point was most transformative: Henry VIII’s Break with Rome (1534), the Regicide of Charles I (1649), or the Bill of Rights (1689).",
         "source_context": {
-          "Source A": "In 1534, Parliament passed the Act of Supremacy, officially severing England from the Roman Catholic Church and vesting supreme church power in the monarch. **Hinge Question:** Looking back across 1517–1689, was Henry VIII the creator of royal power or the accidental spark of its ultimate downfall?",
+          "Source A": "In 1534, Parliament passed the Act of Supremacy, officially severing England from the Roman Catholic Church and vesting supreme church power in the monarch. **Class Discussion:** Looking back across 1517–1689, was Henry VIII the creator of royal power or the accidental spark of its ultimate downfall?",
           "Source D": "Replacing the duplicate Armada Portrait in Lesson 5 with Mary Astell provides a brilliant synoptic capstone asking pupils: \"Whose power actually shifted between 1517 and 1689?\" **Class Discussion:** If a historian claims Britain became a \"free constitutional nation\" in 1689, how would Mary Astell reply?",
-          "Source B": "The accession of the Scottish Stuart dynasty in 1603 imported absolutist political theories that caused escalating constitutional conflict with Parliament. **Hinge Question:** Why did the Stuart belief in Divine Right lead to civil war under Charles I, while the Tudors ruled without rebellion?",
-          "Source C": "Published in 1651 during the Cromwellian Commonwealth, Leviathan founded modern political philosophy by arguing that government authority rests on a social contract to prevent anarchy. **Hinge Question:** Did the shock of Charles I's execution prove that England required an absolute ruler or constitutional checks?",
-          "Source E": "On 13 February 1689, the Convention Parliament formally offered the joint crown to William of Orange and Mary Stuart on condition of upholding parliamentary supremacy. **Hinge Question:** By 1689, who held supreme power in Britain: the Crown, the Church, or Parliament?"
+          "Source B": "The accession of the Scottish Stuart dynasty in 1603 imported absolutist political theories that caused escalating constitutional conflict with Parliament. **Class Discussion:** Why did the Stuart belief in Divine Right lead to civil war under Charles I, while the Tudors ruled without rebellion?",
+          "Source C": "Published in 1651 during the Cromwellian Commonwealth, Leviathan founded modern political philosophy by arguing that government authority rests on a social contract to prevent anarchy. **Class Discussion:** Did the shock of Charles I's execution prove that England required an absolute ruler or constitutional checks?",
+          "Source E": "On 13 February 1689, the Convention Parliament formally offered the joint crown to William of Orange and Mary Stuart on condition of upholding parliamentary supremacy. **Class Discussion:** By 1689, who held supreme power in Britain: the Crown, the Church, or Parliament?"
         },
         "objectives": [
           {
@@ -9045,7 +9045,7 @@ export default {
           "focusClue": "How did the 1689 Bill of Rights shift power from Crown to Parliament?",
           "para_ref": "[5.5]",
           "paraRef": "[5.5]",
-          "prose_hash": "c5ce76b648"
+          "prose_hash": "57431059ac"
         }
       ],
       "visual_story_sheet": {

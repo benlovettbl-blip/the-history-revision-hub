@@ -702,7 +702,7 @@ export default {
               "context": "Upon Edward the Confessor's death in January 1066, the Witan unanimously elected Harold Godwinson. Royal moneyers immediately struck coins asserting his legitimate kingship.",
               "teacher_notes": {
                 "hinge_question": "How did coinage serve as the most powerful mass communication technology in eleventh-century England?",
-                "source_context": "Upon Edward the Confessor's death, royal moneyers immediately struck coins asserting Harold's legitimate kingship. **Hinge Question:** How did coinage serve as the most powerful mass communication technology in eleventh-century England?"
+                "source_context": "Upon Edward the Confessor's death, royal moneyers immediately struck coins asserting Harold's legitimate kingship. **Class Discussion:** How did coinage serve as the most powerful mass communication technology in eleventh-century England?"
               },
               "source_context": "Upon Edward the Confessor's death in January 1066, the Witan unanimously elected Harold Godwinson. Royal moneyers immediately struck coins asserting his legitimate kingship.",
               "target_stage": 1,
@@ -801,7 +801,7 @@ export default {
               "context": "In 1064, Harold Godwinson travelled to Normandy, where Norman accounts allege he swore an oath supporting William's claim to the English crown upon Edward the Confessor's death.",
               "teacher_notes": {
                 "hinge_question": "Why did Norman chroniclers place so much emphasis on Harold's oath rather than William's military strength?",
-                "source_context": "In 1064, Harold Godwinson travelled to Normandy, where Norman accounts allege he swore an oath supporting William's claim to the English crown. **Hinge Question:** Why did Norman chroniclers place so much emphasis on Harold's oath rather than William's military strength?"
+                "source_context": "In 1064, Harold Godwinson travelled to Normandy, where Norman accounts allege he swore an oath supporting William's claim to the English crown. **Class Discussion:** Why did Norman chroniclers place so much emphasis on Harold's oath rather than William's military strength?"
               },
               "source_context": "In 1064, Harold Godwinson travelled to Normandy, where Norman accounts allege he swore an oath supporting William's claim to the English crown upon Edward the Confessor's death.",
               "target_stage": 2,
@@ -853,7 +853,7 @@ export default {
               "context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge. Although a stunning Saxon victory, Harold lost many of his finest troops and faced immediate invasion from the south.",
               "teacher_notes": {
                 "hinge_question": "Would Harold have won at Hastings if Harald Hardrada had not invaded Yorkshire three weeks earlier?",
-                "source_context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge, winning a total victory but exhausting his elite troops. **Hinge Question:** Would Harold have won at Hastings if Harald Hardrada had not invaded Yorkshire three weeks earlier?"
+                "source_context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge, winning a total victory but exhausting his elite troops. **Class Discussion:** Would Harold have won at Hastings if Harald Hardrada had not invaded Yorkshire three weeks earlier?"
               },
               "source_context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge. Although a stunning Saxon victory, Harold lost many of his finest troops and faced immediate invasion from the south.",
               "studio_audio": "/audio/sources/medieval_england/lesson_1_sC.mp3",
@@ -1082,7 +1082,7 @@ export default {
               "context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance, handing William total tactical victory.",
               "teacher_notes": {
                 "hinge_question": "If Harold had survived the arrow volley, could the Saxon shield wall have held until nightfall?",
-                "source_context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance. **Hinge Question:** If Harold had survived the arrow volley, could the Saxon shield wall have held until nightfall?"
+                "source_context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance. **Class Discussion:** If Harold had survived the arrow volley, could the Saxon shield wall have held until nightfall?"
               },
               "source_context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance, handing William total tactical victory.",
               "image_alt": "High-resolution detail of Bayeux Tapestry Scene 57 inscribed HAROLD REX INTERFECTVS EST showing a Saxon figure pulling an arrow from his eye beside a mounted Norman knight cutting down a falling warrior holding a battleaxe",
@@ -1171,11 +1171,11 @@ export default {
           }
         ],
         "source_context": {
-          "Source A": "In 1064, Harold Godwinson traveled to Normandy, where Norman accounts allege he swore an oath supporting William's claim to the English crown upon Edward the Confessor's death. **Hinge Question:** Why did Norman chroniclers place so much emphasis on Harold's oath rather than William's military strength?",
-          "Source B": "Upon Edward the Confessor's death in January 1066, the Witan unanimously elected Harold Godwinson. Royal moneyers immediately struck coins asserting his legitimate kingship. **Hinge Question:** How did coinage serve as the most powerful mass communication technology in eleventh-century England?",
-          "Source C": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge. Although a stunning Saxon victory, Harold lost many of his finest troops and faced immediate invasion from the south. **Hinge Question:** Would Harold have won at Hastings if Harald Hardrada had not invaded Yorkshire three weeks earlier?",
+          "Source A": "In 1064, Harold Godwinson traveled to Normandy, where Norman accounts allege he swore an oath supporting William's claim to the English crown upon Edward the Confessor's death. **Class Discussion:** Why did Norman chroniclers place so much emphasis on Harold's oath rather than William's military strength?",
+          "Source B": "Upon Edward the Confessor's death in January 1066, the Witan unanimously elected Harold Godwinson. Royal moneyers immediately struck coins asserting his legitimate kingship. **Class Discussion:** How did coinage serve as the most powerful mass communication technology in eleventh-century England?",
+          "Source C": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge. Although a stunning Saxon victory, Harold lost many of his finest troops and faced immediate invasion from the south. **Class Discussion:** Would Harold have won at Hastings if Harald Hardrada had not invaded Yorkshire three weeks earlier?",
           "Source D": "Replacing a third Bayeux Tapestry plate with William of Malmesbury introduces Gytha Thorkelsdóttir’s grief and shows that Norman and English chroniclers remembered the aftermath of Hastings very differently from triumphant embroidery. **Class Discussion:** Why did Duke William punish the soldier who slashed Harold’s body, yet still keep a firm grip on how Harold was buried?",
-          "Source E": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance, handing William total tactical victory. **Hinge Question:** If Harold had survived the arrow volley, could the Saxon shield wall have held until nightfall?"
+          "Source E": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance, handing William total tactical victory. **Class Discussion:** If Harold had survived the arrow volley, could the Saxon shield wall have held until nightfall?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -1609,7 +1609,7 @@ export default {
           "context": "Upon Edward the Confessor's death in January 1066, the Witan unanimously elected Harold Godwinson. Royal moneyers immediately struck coins asserting his legitimate kingship.",
           "teacher_notes": {
             "hinge_question": "How did coinage serve as the most powerful mass communication technology in eleventh-century England?",
-            "source_context": "Upon Edward the Confessor's death, royal moneyers immediately struck coins asserting Harold's legitimate kingship. **Hinge Question:** How did coinage serve as the most powerful mass communication technology in eleventh-century England?"
+            "source_context": "Upon Edward the Confessor's death, royal moneyers immediately struck coins asserting Harold's legitimate kingship. **Class Discussion:** How did coinage serve as the most powerful mass communication technology in eleventh-century England?"
           },
           "source_context": "Upon Edward the Confessor's death in January 1066, the Witan unanimously elected Harold Godwinson. Royal moneyers immediately struck coins asserting his legitimate kingship.",
           "target_stage": 1,
@@ -1632,7 +1632,7 @@ export default {
           "context": "In 1064, Harold Godwinson travelled to Normandy, where Norman accounts allege he swore an oath supporting William's claim to the English crown upon Edward the Confessor's death.",
           "teacher_notes": {
             "hinge_question": "Why did Norman chroniclers place so much emphasis on Harold's oath rather than William's military strength?",
-            "source_context": "In 1064, Harold Godwinson travelled to Normandy, where Norman accounts allege he swore an oath supporting William's claim to the English crown. **Hinge Question:** Why did Norman chroniclers place so much emphasis on Harold's oath rather than William's military strength?"
+            "source_context": "In 1064, Harold Godwinson travelled to Normandy, where Norman accounts allege he swore an oath supporting William's claim to the English crown. **Class Discussion:** Why did Norman chroniclers place so much emphasis on Harold's oath rather than William's military strength?"
           },
           "source_context": "In 1064, Harold Godwinson travelled to Normandy, where Norman accounts allege he swore an oath supporting William's claim to the English crown upon Edward the Confessor's death.",
           "target_stage": 2,
@@ -1656,7 +1656,7 @@ export default {
           "context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge. Although a stunning Saxon victory, Harold lost many of his finest troops and faced immediate invasion from the south.",
           "teacher_notes": {
             "hinge_question": "Would Harold have won at Hastings if Harald Hardrada had not invaded Yorkshire three weeks earlier?",
-            "source_context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge, winning a total victory but exhausting his elite troops. **Hinge Question:** Would Harold have won at Hastings if Harald Hardrada had not invaded Yorkshire three weeks earlier?"
+            "source_context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge, winning a total victory but exhausting his elite troops. **Class Discussion:** Would Harold have won at Hastings if Harald Hardrada had not invaded Yorkshire three weeks earlier?"
           },
           "source_context": "On 25 September 1066, Harold surprised Hardrada's army at Stamford Bridge. Although a stunning Saxon victory, Harold lost many of his finest troops and faced immediate invasion from the south.",
           "studio_audio": "/audio/sources/medieval_england/lesson_1_sC.mp3",
@@ -1707,7 +1707,7 @@ export default {
           "context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance, handing William total tactical victory.",
           "teacher_notes": {
             "hinge_question": "If Harold had survived the arrow volley, could the Saxon shield wall have held until nightfall?",
-            "source_context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance. **Hinge Question:** If Harold had survived the arrow volley, could the Saxon shield wall have held until nightfall?"
+            "source_context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance. **Class Discussion:** If Harold had survived the arrow volley, could the Saxon shield wall have held until nightfall?"
           },
           "source_context": "Late in the afternoon of 14 October 1066, Harold was killed. His death shattered Anglo-Saxon resistance, handing William total tactical victory.",
           "image_alt": "High-resolution detail of Bayeux Tapestry Scene 57 inscribed HAROLD REX INTERFECTVS EST showing a Saxon figure pulling an arrow from his eye beside a mounted Norman knight cutting down a falling warrior holding a battleaxe",
@@ -2517,7 +2517,7 @@ export default {
             "question": "Why did King William order the brutal destruction of Yorkshire in 1069?",
             "para_ref": "[2.2]",
             "paraRef": "[2.2]",
-            "prose_hash": "1721cda0c2"
+            "prose_hash": "c4ad528746"
           },
           {
             "step": 3,
@@ -2694,7 +2694,7 @@ export default {
               "context": "Within two decades of Hastings, the Normans constructed over 500 motte-and-bailey timber castles across England, placing one every 20 miles to crush Saxon resistance.",
               "teacher_notes": {
                 "hinge_question": "Why were earth-and-timber motte-and-bailey castles superior to rapid conquest?",
-                "source_context": "Normans built over 500 motte-and-bailey castles to dominate Saxon England. **Hinge Question:** Why were earth-and-timber motte-and-bailey castles superior to stone fortresses for rapid invasion?"
+                "source_context": "Normans built over 500 motte-and-bailey castles to dominate Saxon England. **Class Discussion:** Why were earth-and-timber motte-and-bailey castles superior to stone fortresses for rapid invasion?"
               },
               "source_context": "Within two decades of Hastings, the Normans constructed over 500 motte-and-bailey timber castles across England, placing one every 20 miles to crush Saxon resistance.",
               "target_stage": 1,
@@ -2708,7 +2708,7 @@ export default {
           "id": "block_2",
           "decimal": "[2.2]",
           "title": "The Scorched-Earth Harrying of the North (1069–1070)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Timber forts alone could not hold the north. In 1069, English rebels and Danish allies took **York** and killed its Norman garrison. Marching north that winter, William ordered the **Harrying of the North** across Yorkshire.</p><p class=\"prose-p\">Norman troops burned barns and crops, killed farm beasts, smashed ploughs, and salted the fields. Monk **Orderic Vitalis** wrote that over **100,000 people** starved to death in the winter famine. Hunger broke northern resistance for decades.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Timber forts alone could not hold the north. In 1069, English rebels and Danish allies took **York** and killed its Norman garrison. Marching north that winter, William ordered the **Harrying of the North** across Yorkshire.</p><p class=\"prose-p\">Norman troops burned barns and crops, killed farm beasts, and destroyed ploughs and seed stores. Monk **Orderic Vitalis** wrote that over **100,000 people** starved to death in the winter famine. Hunger broke northern resistance for decades.</p>",
           "image_alt": "Clifford’s Tower perched atop William the Conqueror’s steep Norman earth motte overlooking York",
           "caption": "Clifford’s Tower on William the Conqueror’s York Motte (motte raised 1068; stone keep c. 1245): William built twin timber mottes at York to crush northern resistance before unleashing the Harrying of the North across Yorkshire.",
           "theme_heading": "The Scorched-Earth Harrying of the North (1069–1070)",
@@ -2768,7 +2768,7 @@ export default {
               "story_bridge": "Broadening Stage 2’s view of Norman repression beyond Yorkshire, the native Peterborough Chronicle links William’s castle blitz with relentless gold taxes and poor villagers’ fear."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Timber forts alone could not hold the north. In 1069, English rebels and Danish allies took **York** and killed its Norman garrison. Marching north that winter, William ordered the **Harrying of the North** across Yorkshire.</p><p class=\"prose-p\">Norman troops burned barns and crops, killed farm beasts, smashed ploughs, and salted the fields. Monk **Orderic Vitalis** wrote that over **100,000 people** starved to death in the winter famine. Hunger broke northern resistance for decades.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Timber forts alone could not hold the north. In 1069, English rebels and Danish allies took **York** and killed its Norman garrison. Marching north that winter, William ordered the **Harrying of the North** across Yorkshire.</p><p class=\"prose-p\">Norman troops burned barns and crops, killed farm beasts, and destroyed ploughs and seed stores. Monk **Orderic Vitalis** wrote that over **100,000 people** starved to death in the winter famine. Hunger broke northern resistance for decades.</p>",
           "image": "/images/ks3_med7/med7_l2_card_cliffords_tower_york_motte.jpg",
           "stage_hook_map": {
             "id": "med7-l2-norman-conquest-harrying-domesday-map",
@@ -3127,7 +3127,7 @@ export default {
           }
         ],
         "source_context": {
-          "Source A": "Normans built over 500 motte-and-bailey castles to dominate Saxon England. **Hinge Question:** Why were earth-and-timber motte-and-bailey castles superior to stone fortresses for rapid invasion?",
+          "Source A": "Normans built over 500 motte-and-bailey castles to dominate Saxon England. **Class Discussion:** Why were earth-and-timber motte-and-bailey castles superior to stone fortresses for rapid invasion?",
           "Source B": "In the winter of 1069–1070, following northern English revolts, William ravaged Yorkshire between the Humber and the Tees, causing widespread starvation deaths.",
           "Source C": "Orderic’s mixed English and Norman parentage makes him an ideal provenance case study for KS3 pupils weighing genuine historical atrocities against dramatic medieval speech-writing. **Class Discussion:** Even if William never spoke these exact words on his deathbed, why is Orderic’s account still valuable evidence about the Harrying of the North?",
           "Source D": "Commissioned by William at Christmas 1085 and compiled by August 1086, the Domesday survey gave the king complete administrative control over English land and wealth across every shire.",
@@ -3566,7 +3566,7 @@ export default {
           "context": "Within two decades of Hastings, the Normans constructed over 500 motte-and-bailey timber castles across England, placing one every 20 miles to crush Saxon resistance.",
           "teacher_notes": {
             "hinge_question": "Why were earth-and-timber motte-and-bailey castles superior to rapid conquest?",
-            "source_context": "Normans built over 500 motte-and-bailey castles to dominate Saxon England. **Hinge Question:** Why were earth-and-timber motte-and-bailey castles superior to stone fortresses for rapid invasion?"
+            "source_context": "Normans built over 500 motte-and-bailey castles to dominate Saxon England. **Class Discussion:** Why were earth-and-timber motte-and-bailey castles superior to stone fortresses for rapid invasion?"
           },
           "source_context": "Within two decades of Hastings, the Normans constructed over 500 motte-and-bailey timber castles across England, placing one every 20 miles to crush Saxon resistance.",
           "target_stage": 1,
@@ -4048,7 +4048,7 @@ export default {
           "model_sentence": "When northern rebels attacked York in 1069, William launched the brutal Harrying of the North, burning crops and salting fields so over 100,000 starved to death.",
           "modelSentence": "When northern rebels attacked York in 1069, William launched the brutal Harrying of the North, burning crops and salting fields so over 100,000 starved to death.",
           "question": "Why did King William order the brutal destruction of Yorkshire in 1069?",
-          "prose_hash": "1721cda0c2"
+          "prose_hash": "c4ad528746"
         },
         {
           "stage": 3,
@@ -4658,7 +4658,7 @@ export default {
               "context": "In 1162, Henry forced Becket's election as Archbishop of Canterbury. Immediately upon consecration, Becket resigned the chancellorship and embraced strict religious devotion.",
               "teacher_notes": {
                 "hinge_question": "Was Becket's transformation genuine religious conviction or calculated institutional defiance?",
-                "source_context": "In 1162, Becket embraced strict self-denial and severed ties with royal governance. **Hinge Question:** Was Becket's transformation genuine religious conviction or calculated institutional defiance?"
+                "source_context": "In 1162, Becket embraced strict self-denial and severed ties with royal governance. **Class Discussion:** Was Becket's transformation genuine religious conviction or calculated institutional defiance?"
               },
               "source_context": "In 1162, Henry forced Becket's election as Archbishop of Canterbury. Immediately upon consecration, Becket resigned the chancellorship and embraced strict religious devotion.",
               "studio_audio": "/audio/sources/medieval_england/lesson_3_sA.mp3",
@@ -4694,7 +4694,7 @@ export default {
               "context": "In January 1164, Henry II convened nobles and bishops at Clarendon to codify royal customs and strip clergy of exemption from secular criminal law.",
               "teacher_notes": {
                 "hinge_question": "Can a kingdom function effectively when a large portion of the population is immune from the monarch's criminal courts?",
-                "source_context": "Clause 3 demanded that criminal clergy face royal punishment rather than church penance. **Hinge Question:** Can a kingdom function effectively when a large portion of the population is immune from the monarch's criminal courts?"
+                "source_context": "Clause 3 demanded that criminal clergy face royal punishment rather than church penance. **Class Discussion:** Can a kingdom function effectively when a large portion of the population is immune from the monarch's criminal courts?"
               },
               "source_context": "In January 1164, Henry II convened nobles and bishops at Clarendon to codify royal customs and strip clergy of exemption from secular criminal law.",
               "studio_audio": "/audio/sources/medieval_england/lesson_3_sB.mp3",
@@ -4761,7 +4761,7 @@ export default {
               "context": "While exiled at Pontigny Abbey in France, Becket repeatedly excommunicated Henry's closest advisers, including the bishops who crowned the young King Henry.",
               "teacher_notes": {
                 "hinge_question": "Why was excommunication such a terrifying weapon for medieval kings and nobility?",
-                "source_context": "In exile, Becket used excommunication against Henry's bishops and ministers. **Hinge Question:** Why was excommunication such a terrifying weapon for medieval kings and nobility?"
+                "source_context": "In exile, Becket used excommunication against Henry's bishops and ministers. **Class Discussion:** Why was excommunication such a terrifying weapon for medieval kings and nobility?"
               },
               "source_context": "While exiled at Pontigny Abbey in France, Becket repeatedly excommunicated Henry's closest advisers, including the bishops who crowned the young King Henry.",
               "target_stage": 4,
@@ -4784,7 +4784,7 @@ export default {
               "context": "On 29 December 1170, knights Reginald FitzUrse, Hugh de Moreville, William de Tracy, and Richard le Breton murdered Becket inside Canterbury Cathedral.",
               "teacher_notes": {
                 "hinge_question": "Did Henry II's famous outburst ('Will no one rid me of this turbulent priest?') make him morally guilty of murder?",
-                "source_context": "On 29 December 1170, four royal knights butchered Becket inside Canterbury Cathedral. **Hinge Question:** Did Henry II's famous outburst ('Will no one rid me of this turbulent priest?') make him morally guilty of murder?"
+                "source_context": "On 29 December 1170, four royal knights butchered Becket inside Canterbury Cathedral. **Class Discussion:** Did Henry II's famous outburst ('Will no one rid me of this turbulent priest?') make him morally guilty of murder?"
               },
               "source_context": "On 29 December 1170, knights Reginald FitzUrse, Hugh de Moreville, William de Tracy, and Richard le Breton murdered Becket inside Canterbury Cathedral.",
               "image_alt": "Full-folio early thirteenth-century illumination from British Library Harley MS 5102 f. 32 showing four mail-clad knights striking kneeling Archbishop Thomas Becket on the head with swords before the altar while clerk Edward Grim holds the cross",
@@ -4945,10 +4945,10 @@ export default {
         ],
         "source_context": {
           "Source C": "Introducing the Miracula shifts Lesson 3 beyond the high-politics clash of Henry II and Becket to show why ordinary medieval laypeople flocked to Becket’s shrine. **Class Discussion:** Why did the sudden popularity of Becket’s shrine among ordinary people make it even harder for Henry II to defend his actions?",
-          "Source A": "In 1162, Henry forced Becket's election as Archbishop of Canterbury. Immediately upon consecration, Becket resigned the chancellorship and embraced strict religious devotion. **Hinge Question:** Was Becket's transformation genuine religious conviction or calculated institutional defiance?",
-          "Source B": "In January 1164, Henry II convened nobles and bishops at Clarendon to codify royal customs and strip clergy of exemption from secular criminal law. **Hinge Question:** Can a kingdom function effectively when a large portion of the population is immune from the monarch's criminal courts?",
-          "Source D": "While exiled at Pontigny Abbey in France, Becket repeatedly excommunicated Henry's closest advisers, including the bishops who crowned the young King Henry. **Hinge Question:** Why was excommunication such a terrifying weapon for medieval kings and nobility?",
-          "Source E": "On 29 December 1170, knights Reginald FitzUrse, Hugh de Moreville, William de Tracy, and Richard le Breton murdered Becket inside Canterbury Cathedral. **Hinge Question:** Did Henry II's famous outburst ('Will no one rid me of this turbulent priest?') make him morally guilty of murder?"
+          "Source A": "In 1162, Henry forced Becket's election as Archbishop of Canterbury. Immediately upon consecration, Becket resigned the chancellorship and embraced strict religious devotion. **Class Discussion:** Was Becket's transformation genuine religious conviction or calculated institutional defiance?",
+          "Source B": "In January 1164, Henry II convened nobles and bishops at Clarendon to codify royal customs and strip clergy of exemption from secular criminal law. **Class Discussion:** Can a kingdom function effectively when a large portion of the population is immune from the monarch's criminal courts?",
+          "Source D": "While exiled at Pontigny Abbey in France, Becket repeatedly excommunicated Henry's closest advisers, including the bishops who crowned the young King Henry. **Class Discussion:** Why was excommunication such a terrifying weapon for medieval kings and nobility?",
+          "Source E": "On 29 December 1170, knights Reginald FitzUrse, Hugh de Moreville, William de Tracy, and Richard le Breton murdered Becket inside Canterbury Cathedral. **Class Discussion:** Did Henry II's famous outburst ('Will no one rid me of this turbulent priest?') make him morally guilty of murder?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -5359,7 +5359,7 @@ export default {
           "context": "In 1162, Henry forced Becket's election as Archbishop of Canterbury. Immediately upon consecration, Becket resigned the chancellorship and embraced strict religious devotion.",
           "teacher_notes": {
             "hinge_question": "Was Becket's transformation genuine religious conviction or calculated institutional defiance?",
-            "source_context": "In 1162, Becket embraced strict self-denial and severed ties with royal governance. **Hinge Question:** Was Becket's transformation genuine religious conviction or calculated institutional defiance?"
+            "source_context": "In 1162, Becket embraced strict self-denial and severed ties with royal governance. **Class Discussion:** Was Becket's transformation genuine religious conviction or calculated institutional defiance?"
           },
           "source_context": "In 1162, Henry forced Becket's election as Archbishop of Canterbury. Immediately upon consecration, Becket resigned the chancellorship and embraced strict religious devotion.",
           "studio_audio": "/audio/sources/medieval_england/lesson_3_sA.mp3",
@@ -5385,7 +5385,7 @@ export default {
           "context": "In January 1164, Henry II convened nobles and bishops at Clarendon to codify royal customs and strip clergy of exemption from secular criminal law.",
           "teacher_notes": {
             "hinge_question": "Can a kingdom function effectively when a large portion of the population is immune from the monarch's criminal courts?",
-            "source_context": "Clause 3 demanded that criminal clergy face royal punishment rather than church penance. **Hinge Question:** Can a kingdom function effectively when a large portion of the population is immune from the monarch's criminal courts?"
+            "source_context": "Clause 3 demanded that criminal clergy face royal punishment rather than church penance. **Class Discussion:** Can a kingdom function effectively when a large portion of the population is immune from the monarch's criminal courts?"
           },
           "source_context": "In January 1164, Henry II convened nobles and bishops at Clarendon to codify royal customs and strip clergy of exemption from secular criminal law.",
           "studio_audio": "/audio/sources/medieval_england/lesson_3_sB.mp3",
@@ -5410,7 +5410,7 @@ export default {
           "context": "While exiled at Pontigny Abbey in France, Becket repeatedly excommunicated Henry's closest advisers, including the bishops who crowned the young King Henry.",
           "teacher_notes": {
             "hinge_question": "Why was excommunication such a terrifying weapon for medieval kings and nobility?",
-            "source_context": "In exile, Becket used excommunication against Henry's bishops and ministers. **Hinge Question:** Why was excommunication such a terrifying weapon for medieval kings and nobility?"
+            "source_context": "In exile, Becket used excommunication against Henry's bishops and ministers. **Class Discussion:** Why was excommunication such a terrifying weapon for medieval kings and nobility?"
           },
           "source_context": "While exiled at Pontigny Abbey in France, Becket repeatedly excommunicated Henry's closest advisers, including the bishops who crowned the young King Henry.",
           "target_stage": 4,
@@ -5433,7 +5433,7 @@ export default {
           "context": "On 29 December 1170, knights Reginald FitzUrse, Hugh de Moreville, William de Tracy, and Richard le Breton murdered Becket inside Canterbury Cathedral.",
           "teacher_notes": {
             "hinge_question": "Did Henry II's famous outburst ('Will no one rid me of this turbulent priest?') make him morally guilty of murder?",
-            "source_context": "On 29 December 1170, four royal knights butchered Becket inside Canterbury Cathedral. **Hinge Question:** Did Henry II's famous outburst ('Will no one rid me of this turbulent priest?') make him morally guilty of murder?"
+            "source_context": "On 29 December 1170, four royal knights butchered Becket inside Canterbury Cathedral. **Class Discussion:** Did Henry II's famous outburst ('Will no one rid me of this turbulent priest?') make him morally guilty of murder?"
           },
           "source_context": "On 29 December 1170, knights Reginald FitzUrse, Hugh de Moreville, William de Tracy, and Richard le Breton murdered Becket inside Canterbury Cathedral.",
           "image_alt": "Full-folio early thirteenth-century illumination from British Library Harley MS 5102 f. 32 showing four mail-clad knights striking kneeling Archbishop Thomas Becket on the head with swords before the altar while clerk Edward Grim holds the cross",
@@ -6471,7 +6471,7 @@ export default {
               "context": "In May 1215, rebel barons captured London, forcing King John to negotiate on the watermeadows of Runnymede and affix his seal to their charter of liberties.",
               "teacher_notes": {
                 "hinge_question": "Can an agreement signed under military force ever be considered legally binding?",
-                "source_context": "John affixed his Great Seal to the Articles of the Barons at Runnymede under military duress. **Hinge Question:** Can an agreement signed under military force ever be considered legally binding?"
+                "source_context": "John affixed his Great Seal to the Articles of the Barons at Runnymede under military duress. **Class Discussion:** Can an agreement signed under military force ever be considered legally binding?"
               },
               "source_context": "In May 1215, rebel barons captured London, forcing King John to negotiate on the watermeadows of Runnymede and affix his seal to their charter of liberties.",
               "target_stage": 3,
@@ -6523,7 +6523,7 @@ export default {
               "context": "Issued at Runnymede on 15 June 1215, Magna Carta contained 63 clauses restricting royal feudal extortion and establishing trial by jury of peers.",
               "teacher_notes": {
                 "hinge_question": "Was Magna Carta a selfish power-grab by wealthy barons or a genuine foundation of universal liberty?",
-                "source_context": "Clauses 39 and 40 established that the King is bound by the law and due process. **Hinge Question:** Was Magna Carta a selfish power-grab by wealthy barons or a genuine foundation of universal liberty?"
+                "source_context": "Clauses 39 and 40 established that the King is bound by the law and due process. **Class Discussion:** Was Magna Carta a selfish power-grab by wealthy barons or a genuine foundation of universal liberty?"
               },
               "source_context": "Issued at Runnymede on 15 June 1215, Magna Carta contained 63 clauses restricting royal feudal extortion and establishing trial by jury of peers.",
               "image_alt": "High-resolution photograph of the original 15 June 1215 Latin sheepskin parchment exemplar of Magna Carta (British Library Cotton MS Augustus II.106) densely inscribed in iron-gall chancery script",
@@ -6602,7 +6602,7 @@ export default {
               "context": "In autumn 1215, rebel barons occupied Rochester Castle. John besieged it for seven weeks, mining beneath the south-east tower and starving the garrison into surrender.",
               "teacher_notes": {
                 "hinge_question": "Why did Magna Carta immediately plunge England into civil war rather than establishing peace?",
-                "source_context": "Within months of Runnymede, John mined Rochester Castle, triggering the First Barons' War. **Hinge Question:** Why did Magna Carta immediately plunge England into civil war rather than establishing peace?"
+                "source_context": "Within months of Runnymede, John mined Rochester Castle, triggering the First Barons' War. **Class Discussion:** Why did Magna Carta immediately plunge England into civil war rather than establishing peace?"
               },
               "source_context": "In autumn 1215, rebel barons occupied Rochester Castle. John besieged it for seven weeks, mining beneath the south-east tower and starving the garrison into surrender.",
               "image_alt": "Exterior view from the north-west of the towering twelfth-century stone Great Keep of Rochester Castle in Kent showing its square Norman corner turrets and forebuilding staircase",
@@ -6721,9 +6721,9 @@ export default {
         "source_context": {
           "Source C": "Lesson 4 previously had zero written sources; pairing Clause 7 with the Cotton MS parchment helps pupils see that Magna Carta addressed concrete abuses against medieval women as well as barons. **Class Discussion:** Which groups of medieval women were protected by Clause 7, and which women were still left out of Magna Carta?",
           "Source A": "Roger of Wendover was a hostile monastic critic of King John, giving pupils a rich chance to discuss both genuine parish trauma and clerical bias. **Class Discussion:** Why was shutting parish churches such a powerful weapon for a medieval Pope to use against an English king?",
-          "Source B": "In May 1215, rebel barons captured London, forcing King John to negotiate on the watermeadows of Runnymede and affix his seal to their charter of liberties. **Hinge Question:** Can an agreement signed under military force ever be considered legally binding?",
-          "Source D": "Issued at Runnymede on 15 June 1215, Magna Carta contained 63 clauses restricting royal feudal extortion and establishing trial by jury of peers. **Hinge Question:** Was Magna Carta a selfish power-grab by wealthy barons or a genuine foundation of universal liberty?",
-          "Source E": "In autumn 1215, rebel barons occupied Rochester Castle. John besieged it for seven weeks, mining beneath the south-east tower and starving the garrison into surrender. **Hinge Question:** Why did Magna Carta immediately plunge England into civil war rather than establishing peace?"
+          "Source B": "In May 1215, rebel barons captured London, forcing King John to negotiate on the watermeadows of Runnymede and affix his seal to their charter of liberties. **Class Discussion:** Can an agreement signed under military force ever be considered legally binding?",
+          "Source D": "Issued at Runnymede on 15 June 1215, Magna Carta contained 63 clauses restricting royal feudal extortion and establishing trial by jury of peers. **Class Discussion:** Was Magna Carta a selfish power-grab by wealthy barons or a genuine foundation of universal liberty?",
+          "Source E": "In autumn 1215, rebel barons occupied Rochester Castle. John besieged it for seven weeks, mining beneath the south-east tower and starving the garrison into surrender. **Class Discussion:** Why did Magna Carta immediately plunge England into civil war rather than establishing peace?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -7157,7 +7157,7 @@ export default {
           "context": "In May 1215, rebel barons captured London, forcing King John to negotiate on the watermeadows of Runnymede and affix his seal to their charter of liberties.",
           "teacher_notes": {
             "hinge_question": "Can an agreement signed under military force ever be considered legally binding?",
-            "source_context": "John affixed his Great Seal to the Articles of the Barons at Runnymede under military duress. **Hinge Question:** Can an agreement signed under military force ever be considered legally binding?"
+            "source_context": "John affixed his Great Seal to the Articles of the Barons at Runnymede under military duress. **Class Discussion:** Can an agreement signed under military force ever be considered legally binding?"
           },
           "source_context": "In May 1215, rebel barons captured London, forcing King John to negotiate on the watermeadows of Runnymede and affix his seal to their charter of liberties.",
           "target_stage": 3,
@@ -7180,7 +7180,7 @@ export default {
           "context": "Issued at Runnymede on 15 June 1215, Magna Carta contained 63 clauses restricting royal feudal extortion and establishing trial by jury of peers.",
           "teacher_notes": {
             "hinge_question": "Was Magna Carta a selfish power-grab by wealthy barons or a genuine foundation of universal liberty?",
-            "source_context": "Clauses 39 and 40 established that the King is bound by the law and due process. **Hinge Question:** Was Magna Carta a selfish power-grab by wealthy barons or a genuine foundation of universal liberty?"
+            "source_context": "Clauses 39 and 40 established that the King is bound by the law and due process. **Class Discussion:** Was Magna Carta a selfish power-grab by wealthy barons or a genuine foundation of universal liberty?"
           },
           "source_context": "Issued at Runnymede on 15 June 1215, Magna Carta contained 63 clauses restricting royal feudal extortion and establishing trial by jury of peers.",
           "image_alt": "High-resolution photograph of the original 15 June 1215 Latin sheepskin parchment exemplar of Magna Carta (British Library Cotton MS Augustus II.106) densely inscribed in iron-gall chancery script",
@@ -7230,7 +7230,7 @@ export default {
           "context": "In autumn 1215, rebel barons occupied Rochester Castle. John besieged it for seven weeks, mining beneath the south-east tower and starving the garrison into surrender.",
           "teacher_notes": {
             "hinge_question": "Why did Magna Carta immediately plunge England into civil war rather than establishing peace?",
-            "source_context": "Within months of Runnymede, John mined Rochester Castle, triggering the First Barons' War. **Hinge Question:** Why did Magna Carta immediately plunge England into civil war rather than establishing peace?"
+            "source_context": "Within months of Runnymede, John mined Rochester Castle, triggering the First Barons' War. **Class Discussion:** Why did Magna Carta immediately plunge England into civil war rather than establishing peace?"
           },
           "source_context": "In autumn 1215, rebel barons occupied Rochester Castle. John besieged it for seven weeks, mining beneath the south-east tower and starving the garrison into surrender.",
           "image_alt": "Exterior view from the north-west of the towering twelfth-century stone Great Keep of Rochester Castle in Kent showing its square Norman corner turrets and forebuilding staircase",
@@ -8382,7 +8382,7 @@ export default {
               "context": "In 1348–1350, the Black Death swept across England, killing an estimated 30–50% of the population and triggering a massive structural labour shortage.",
               "teacher_notes": {
                 "hinge_question": "Why did a biological disaster like the plague create economic empowerment for ordinary peasants?",
-                "source_context": "In 1348–1350, the Black Death destroyed half the population, enabling surviving labourers to demand higher wages. **Hinge Question:** Why did a biological disaster like the plague create economic empowerment for ordinary peasants?"
+                "source_context": "In 1348–1350, the Black Death destroyed half the population, enabling surviving labourers to demand higher wages. **Class Discussion:** Why did a biological disaster like the plague create economic empowerment for ordinary peasants?"
               },
               "source_context": "In 1348–1350, the Black Death swept across England, killing an estimated 30–50% of the population and triggering a massive structural labour shortage.",
               "image_alt": "Fourteenth-century English illuminated initial from James le Palmer’s Omne Bonum (BL Royal MS 6 E VI f. 301r, c. 1360–1375) showing four plague victims covered in red-spotted buboes standing before a mitred bishop",
@@ -8434,7 +8434,7 @@ export default {
               "context": "Following the Black Death, Edward III passed the Ordinance of Labourers (1349) and Parliament enacted the Statute of Labourers (1351) to prevent market wages from rising.",
               "teacher_notes": {
                 "hinge_question": "Can any government law successfully stop the economic laws of supply and demand during an acute labour shortage?",
-                "source_context": "In 1351, Parliament tried to freeze wages at pre-plague levels, angering peasants for 30 years. **Hinge Question:** Can any government law successfully stop the economic laws of supply and demand during an acute labour shortage?"
+                "source_context": "In 1351, Parliament tried to freeze wages at pre-plague levels, angering peasants for 30 years. **Class Discussion:** Can any government law successfully stop the economic laws of supply and demand during an acute labour shortage?"
               },
               "source_context": "Following the Black Death, Edward III passed the Ordinance of Labourers (1349) and Parliament enacted the Statute of Labourers (1351) to prevent market wages from rising.",
               "studio_audio": "/audio/sources/medieval_england/lesson_5_sB.mp3",
@@ -8505,7 +8505,7 @@ export default {
               "context": "In June 1381, radical priest John Ball addressed over 30,000 peasant rebels at Blackheath outside London, urging them to cast off serfdom and demand total equality before the King.",
               "teacher_notes": {
                 "hinge_question": "Why was religious scripture the most effective tool for justifying political revolution in the medieval world?",
-                "source_context": "John Ball preached that all people were created equal before God, urging the destruction of serfdom. **Hinge Question:** Why was religious scripture the most effective tool for justifying political revolution in the medieval world?"
+                "source_context": "John Ball preached that all people were created equal before God, urging the destruction of serfdom. **Class Discussion:** Why was religious scripture the most effective tool for justifying political revolution in the medieval world?"
               },
               "source_context": "In June 1381, radical priest John Ball addressed over 30,000 peasant rebels at Blackheath outside London, urging them to cast off serfdom and demand total equality before the King.",
               "target_stage": 4,
@@ -8580,7 +8580,7 @@ export default {
               "context": "On 15 June 1381, negotiations at Smithfield turned violent. Lord Mayor Walworth slashed Tyler, mortally wounding him and breaking the momentum of the revolt.",
               "teacher_notes": {
                 "hinge_question": "Did the Peasants' Revolt fail completely, or did it make feudal lords permanently fearful of demanding heavy taxes?",
-                "source_context": "On 15 June 1381, Wat Tyler was killed at Smithfield, shattering the rebellion. **Hinge Question:** Did the Peasants' Revolt fail completely, or did it make feudal lords permanently fearful of demanding heavy taxes?"
+                "source_context": "On 15 June 1381, Wat Tyler was killed at Smithfield, shattering the rebellion. **Class Discussion:** Did the Peasants' Revolt fail completely, or did it make feudal lords permanently fearful of demanding heavy taxes?"
               },
               "source_context": "On 15 June 1381, negotiations at Smithfield turned violent. Lord Mayor Walworth slashed Tyler, mortally wounding him and breaking the momentum of the revolt.",
               "image_alt": "Full-folio illuminated miniature from Jean Froissart’s Chroniques (BL Royal MS 18 E I f. 175v, c. 1475–1483) showing Mayor William Walworth striking Wat Tyler with a sword on the left while fourteen-year-old King Richard II rides in blue robes on the right to address the massed peasant archers",
@@ -8671,11 +8671,11 @@ export default {
           }
         ],
         "source_context": {
-          "Source A": "In 1348–1350, the Black Death swept across England, killing an estimated 30–50% of the population and triggering a massive structural labour shortage. **Hinge Question:** Why did a biological disaster like the plague create economic empowerment for ordinary peasants?",
-          "Source C": "Following the Black Death, Edward III passed the Ordinance of Labourers (1349) and Parliament enacted the Statute of Labourers (1351) to prevent market wages from rising. **Hinge Question:** Can any government law successfully stop the economic laws of supply and demand during an acute labour shortage?",
-          "Source B": "In June 1381, radical priest John Ball addressed over 30,000 peasant rebels at Blackheath outside London, urging them to cast off serfdom and demand total equality before the King. **Hinge Question:** Why was religious scripture the most effective tool for justifying political revolution in the medieval world?",
+          "Source A": "In 1348–1350, the Black Death swept across England, killing an estimated 30–50% of the population and triggering a massive structural labour shortage. **Class Discussion:** Why did a biological disaster like the plague create economic empowerment for ordinary peasants?",
+          "Source C": "Following the Black Death, Edward III passed the Ordinance of Labourers (1349) and Parliament enacted the Statute of Labourers (1351) to prevent market wages from rising. **Class Discussion:** Can any government law successfully stop the economic laws of supply and demand during an acute labour shortage?",
+          "Source B": "In June 1381, radical priest John Ball addressed over 30,000 peasant rebels at Blackheath outside London, urging them to cast off serfdom and demand total equality before the King. **Class Discussion:** Why was religious scripture the most effective tool for justifying political revolution in the medieval world?",
           "Source D": "Replacing a second aristocratic Froissart miniature with John Ball’s actual sermon brings the rebels’ own ideological challenge directly into Lesson 5. **Class Discussion:** Why was attacking serfdom with a Bible story so threatening to medieval kings and wealthy abbots?",
-          "Source E": "On 15 June 1381, negotiations at Smithfield turned violent. Lord Mayor Walworth slashed Tyler, mortally wounding him and breaking the momentum of the revolt. **Hinge Question:** Did the Peasants' Revolt fail completely, or did it make feudal lords permanently fearful of demanding heavy taxes?"
+          "Source E": "On 15 June 1381, negotiations at Smithfield turned violent. Lord Mayor Walworth slashed Tyler, mortally wounding him and breaking the momentum of the revolt. **Class Discussion:** Did the Peasants' Revolt fail completely, or did it make feudal lords permanently fearful of demanding heavy taxes?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -9099,7 +9099,7 @@ export default {
           "context": "In 1348–1350, the Black Death swept across England, killing an estimated 30–50% of the population and triggering a massive structural labour shortage.",
           "teacher_notes": {
             "hinge_question": "Why did a biological disaster like the plague create economic empowerment for ordinary peasants?",
-            "source_context": "In 1348–1350, the Black Death destroyed half the population, enabling surviving labourers to demand higher wages. **Hinge Question:** Why did a biological disaster like the plague create economic empowerment for ordinary peasants?"
+            "source_context": "In 1348–1350, the Black Death destroyed half the population, enabling surviving labourers to demand higher wages. **Class Discussion:** Why did a biological disaster like the plague create economic empowerment for ordinary peasants?"
           },
           "source_context": "In 1348–1350, the Black Death swept across England, killing an estimated 30–50% of the population and triggering a massive structural labour shortage.",
           "image_alt": "Fourteenth-century English illuminated initial from James le Palmer’s Omne Bonum (BL Royal MS 6 E VI f. 301r, c. 1360–1375) showing four plague victims covered in red-spotted buboes standing before a mitred bishop",
@@ -9126,7 +9126,7 @@ export default {
           "context": "Following the Black Death, Edward III passed the Ordinance of Labourers (1349) and Parliament enacted the Statute of Labourers (1351) to prevent market wages from rising.",
           "teacher_notes": {
             "hinge_question": "Can any government law successfully stop the economic laws of supply and demand during an acute labour shortage?",
-            "source_context": "In 1351, Parliament tried to freeze wages at pre-plague levels, angering peasants for 30 years. **Hinge Question:** Can any government law successfully stop the economic laws of supply and demand during an acute labour shortage?"
+            "source_context": "In 1351, Parliament tried to freeze wages at pre-plague levels, angering peasants for 30 years. **Class Discussion:** Can any government law successfully stop the economic laws of supply and demand during an acute labour shortage?"
           },
           "source_context": "Following the Black Death, Edward III passed the Ordinance of Labourers (1349) and Parliament enacted the Statute of Labourers (1351) to prevent market wages from rising.",
           "studio_audio": "/audio/sources/medieval_england/lesson_5_sB.mp3",
@@ -9151,7 +9151,7 @@ export default {
           "context": "In June 1381, radical priest John Ball addressed over 30,000 peasant rebels at Blackheath outside London, urging them to cast off serfdom and demand total equality before the King.",
           "teacher_notes": {
             "hinge_question": "Why was religious scripture the most effective tool for justifying political revolution in the medieval world?",
-            "source_context": "John Ball preached that all people were created equal before God, urging the destruction of serfdom. **Hinge Question:** Why was religious scripture the most effective tool for justifying political revolution in the medieval world?"
+            "source_context": "John Ball preached that all people were created equal before God, urging the destruction of serfdom. **Class Discussion:** Why was religious scripture the most effective tool for justifying political revolution in the medieval world?"
           },
           "source_context": "In June 1381, radical priest John Ball addressed over 30,000 peasant rebels at Blackheath outside London, urging them to cast off serfdom and demand total equality before the King.",
           "target_stage": 4,
@@ -9200,7 +9200,7 @@ export default {
           "context": "On 15 June 1381, negotiations at Smithfield turned violent. Lord Mayor Walworth slashed Tyler, mortally wounding him and breaking the momentum of the revolt.",
           "teacher_notes": {
             "hinge_question": "Did the Peasants' Revolt fail completely, or did it make feudal lords permanently fearful of demanding heavy taxes?",
-            "source_context": "On 15 June 1381, Wat Tyler was killed at Smithfield, shattering the rebellion. **Hinge Question:** Did the Peasants' Revolt fail completely, or did it make feudal lords permanently fearful of demanding heavy taxes?"
+            "source_context": "On 15 June 1381, Wat Tyler was killed at Smithfield, shattering the rebellion. **Class Discussion:** Did the Peasants' Revolt fail completely, or did it make feudal lords permanently fearful of demanding heavy taxes?"
           },
           "source_context": "On 15 June 1381, negotiations at Smithfield turned violent. Lord Mayor Walworth slashed Tyler, mortally wounding him and breaking the momentum of the revolt.",
           "image_alt": "Full-folio illuminated miniature from Jean Froissart’s Chroniques (BL Royal MS 18 E I f. 175v, c. 1475–1483) showing Mayor William Walworth striking Wat Tyler with a sword on the left while fourteen-year-old King Richard II rides in blue robes on the right to address the massed peasant archers",

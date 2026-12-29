@@ -275,16 +275,14 @@
   color: #ffffff;
 }
 
-/* Single-Row Lab Switcher (shown inside individual labs) */
+/* Lab Switcher (wraps cleanly on desktop; horizontal scroll strip on mobile <= 768px) */
 .hh-rlab-lab-tabs {
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   align-items: center;
   gap: 8px;
   margin-bottom: 14px;
-  overflow-x: auto;
   padding-bottom: 2px;
-  scrollbar-width: none;
 }
 
 .hh-rlab-lab-tabs::-webkit-scrollbar {

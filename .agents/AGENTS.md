@@ -28,7 +28,7 @@ STRICT RULE: NEVER use the user's school name ("Meoncross", "Meoncross School") 
 ---
 
 ## 3. Specialized Skill Routing (`.agents/skills/`)
-- **New Units (KS1–KS5 Master Blueprint):** `new-unit-master-engine/SKILL.md`
+- **New Units & Narrative Prose (KS1–KS5):** `new-unit-master-engine/SKILL.md`, `historical-narrative-prose-engine/SKILL.md`
 - **KS2 Textbooks & Safeguarding:** `ks2-classroom-textbook-engine/SKILL.md`
 - **KS3 Textbooks (`8p/12p`) & Sync:** `ks3-classroom-textbook-engine/SKILL.md` & `ks3-publishing-engine/SKILL.md`
 - **GCSE Textbooks (28p Pure / 80p Colour):** `gcse-classroom-textbook-engine/SKILL.md`, `student-textbook-engine/SKILL.md`
@@ -53,14 +53,14 @@ STRICT RULE: NEVER use the user's school name ("Meoncross", "Meoncross School") 
 3. **Age-Calibrated Ceilings & Universal Finished-Unit Prose Lock (`audit_readability.cjs <unit_id> --strict --language-strict`):**
    - **KS2 Lower (Y3–4: `ks2_stone_to_iron_age`, `ks2_ancient_egypt`, `ks2_romans`):** `50–75w`/blk (`<= 85w`); avg `10–13` w/s (`<= 22w`); **FK `<= 12.0` (Prose FK `<= 11.5`, 3+syl `<= 10.5%`)**.
    - **KS2 Upper (Y4–6, other 9 `ks2_*` units):** `<= 92w`/blk; avg `11–15` w/s (`<= 22w`); **FK `<= 13.2` (Prose FK `<= 12.6`, 3+syl `<= 13.5%`)**.
-   - **KS3 (11–14):** `65–90w`/blk (cap `105w`; Block 5 `<= 120w`), `>= 2` `<p>`/blk (`3` max Block 5); avg `12–15` w/s (`<= 25w`); **FK `<= 14.0` (Prose FK `<= 13.5`, 3+syl `<= 13.0%`)**; *"The Traditional View"* vs *"The Modern View"*.
-   - **GCSE (14–16):** `75–100w`/blk (cap `115w`, zero padding floor), `>= 2` `<p>`/blk; avg `14–17` w/s (`<= 28w`; zero semicolon/em-dash marathons); **FK `<= 17.5` (Prose FK `<= 16.8`)**.
+   - **KS3 (11–14):** `85–105w`/blk (cap `105w`; Stage 1 `<= 115w`, Stage 5 `<= 120w`; lesson `430–505w`), `>= 2` `<p>`/blk (`3` max, vary splits); avg `12–16` w/s (`<= 25w`); **FK `<= 14.0` (Prose FK `<= 13.5`, 3+syl `<= 13.0%`)**; *"The Traditional View"* vs *"The Modern View"*.
+   - **GCSE (14–16):** `90–115w`/blk (cap `115w`; Stage 1/5 `<= 125w`; lesson `475–575w`), `>= 2` `<p>`/blk; avg `14–18` w/s (`<= 28w`; zero semicolon/em-dash marathons); **FK `<= 17.5` (Prose FK `<= 16.8`)**.
    - **Exam-Success vs. Prose Lock:** Never rewrite voiced `narrative_blocks` *solely* for cosmetic FK/3+syl metrics. **Exam success overrides audio:** fix real past-paper gaps, under-weight blocks, or factual/safeguarding errors, then run delta Studio TTS + R2 + print syncs.
    - **Student-Writable Law & Jargon Ban:** Ban off-spec Latin binomials/clinical jargon (*Clostridium*, *Bartonella quintana*, *hypovolaemic shock*, *femoral/brachial arteries*, *Pyrexia of Unknown Origin*, *manganese steel*, *steam autoclaves*). Introduce people, places, titles & time-jumps on first mention. Teach spec Tier-3 terms in context; ban decorative Tier-2 bloat (*syndicate, bullion, enclaves, bastions, pamphleteers, clamour, outsourcing, fiscal, austerity, titulary, supine, corvée, grandees, remission*) & US `-ize`.
    - **Oral Rhythm & Bolding Cap:** Never splice mid-sentence `—dictionary gloss—` / `, or ...,` speed bumps; keep authentic period words and let `disciplinary_glossary.js` define them. Cap bolding at `1–3` spans/paragraph (hard cap `<= 4`; `<= 5w`/span unless proper-noun title/act; never bold clauses).
 4. **Counsell Storytelling & Zero AI/Edutainment Jargon:**
    - Ban corporate AI phrasing (*"Specification Mastery & Synthesis"*, *"Holistic Framework"*) and NEVER display **"Hinge"** in visible UI/print labels (use **`"Class Discussion"`** or **`"Quick Check"`**).
-   - **Narrative Craft & Block-5 Landings:** Open inside concrete scenes/dilemmas in past tense (zero *"X illuminates..."*, present shifts, `&`, or flippancy on atrocities). Story enquiries advance forward Block 1→5 (zero flashbacks, out-of-period objects, or pre-chewed *"Historians argue..."* Block 5s; use thematic badges on thematic lessons). Close Block 5 (`<= 120w`) with a natural 1–2 sentence landing (*full-circle echo*, *aftermath*, *forward hinge*, or *unresolved tension*).
+   - **Narrative Craft & Block-5 Landings (`historical-narrative-prose-engine/SKILL.md`):** Match 5 enquiry arcs, 6 block modes & 6 natural openers to the history in past tense (zero invented sensory filler, backtrack `Outwardly/Publicly` reveals, 2nd-person/rubric leaks, `&`, or pre-chewed *"Historians argue..."* Block 5s). Close Block 5 with a natural landing (*full-circle echo*, *aftermath*, *forward hinge*, or *unresolved tension*).
 5. **Spec Word-Lock, Day-1 Calibration & Proactive Prompts:**
    - Register exam units in `public/data/specifications/` + `data/specifications/spec_unit_registry.json` at Step 0; match spec wording verbatim across `narrative_blocks`, `spec_trees`, and `mindmaps`, passing `audit_gcse_spec_word_lock.cjs <unit_id> --strict` before `sync_unit_studio_media.mjs`.
    - Author GCSE/KS3 models on Day 1 from `data/calibration/examiner_memory_bank.json`, enforced by `sync_unit.cjs` (`audit_model_calibration.cjs <unit_id> --strict`); treat `data/<unit>.json` as source of truth. Proactively ask/remind the user upfront if a new board/spec (Eduqas, OCR B, iGCSE, A-Level) lacks Deep Research, mark schemes, or memory-bank rules.

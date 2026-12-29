@@ -84,6 +84,30 @@ const CLIPS = [
     style: 'resonant, authoritative British documentary narrator concluding with historys great ironic twist',
     text: "Mary's execution outraged Catholic Europe and gave King Philip the Second of Spain the final spark to launch the fifteen eighty-eight Spanish Armada. Yet sixteen years later, when Elizabeth died childless, it was Mary's own son—King James the Sixth of Scotland—who inherited the English crown.",
   },
+  {
+    id: 'read_room1',
+    voiceKey: 'female_historian',
+    style: 'clear, calm, measured British documentary historian reading an archival dossier aloud for students',
+    text: "Fifteen sixty-eight Witness Dossier. Forced to abdicate in fifteen sixty-seven while a Protestant regent ruled Scotland, Mary Stuart was held on Lochleven island. Inspect both sources to trace her escape—which led straight to English captivity and the fifteen sixty-eight York Inquiry into the Silver Casket Letters.",
+  },
+  {
+    id: 'read_room2',
+    voiceKey: 'male_historian',
+    style: 'clear, calm, measured British documentary historian reading an archival dossier aloud for students',
+    text: "Privy Council Plot Dossier. Catholic nobles in northern England first marched without Rome's official backing. Soon after, Pope Pius the Fifth issued a Papal Bull to excommunicate Elizabeth—whose Latin date is stamped on his portrait. A subsequent cipher plot linked banker Roberto Ridolfi, Spain, and the Duke of Norfolk.",
+  },
+  {
+    id: 'read_room3',
+    voiceKey: 'female_historian',
+    style: 'clear, calm, measured British documentary historian reading an archival dossier aloud for students',
+    text: "Fifteen eighty-three to fifteen eighty-five Privy Council Intercept. Following Francis Throckmorton's arrest, investigators seized harbour lists for a French Guise landing funded by Spain. Parliament followed the fifteen eighty-four Bond of Association with the fifteen eighty-five Act for the Preservation of the Queen's Safety. Cross-check Saxton's fifteen seventy-nine map to verify the target coast and spot the planted forgery.",
+  },
+  {
+    id: 'read_room4',
+    voiceKey: 'male_historian',
+    style: 'clear, calm, measured British documentary historian reading an archival dossier aloud for students',
+    text: "July fifteen eighty-six Archival Record, SP twelve, slash one hundred and ninety-three. Anthony Babington proposed murdering Elizabeth to rescue Mary. Courier Gilbert Gifford secretly passed every beer-barrel letter to Thomas Phelippes, who stripped out meaningless Nullos so Walsingham could await Mary's written reply—securing proof of treason under the fifteen eighty-four Bond of Association and the fifteen eighty-five Act for the Preservation of the Queen's Safety.",
+  },
 ];
 
 function sha256(s) {

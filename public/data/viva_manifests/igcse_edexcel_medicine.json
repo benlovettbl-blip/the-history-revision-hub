@@ -1,0 +1,1445 @@
+{
+  "unitId": "igcse_edexcel_medicine",
+  "unitTitle": "Changes in medicine, c1848–c1948",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "KT 1.1: Barriers to Progress, Miasma & Simpson’s Chloroform (1847–1860)",
+      "enquiry": "Why did miasma, pain, and sepsis hold surgery back before Simpson’s chloroform?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘James Simpson’s discovery of chloroform was the main breakthrough in mid-nineteenth-century surgery.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Miasma and barriers to progress",
+            "Chloroform and infection during surgery"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two causes of the barriers to medical progress around 1848. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Explain two ways surgery in 1848 was different from surgery in 1875. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Three Surgical Barriers & Early Anaesthetics",
+          "question": "Why did early anaesthetics like nitrous oxide and ether have major flaws?",
+          "digest": "In 1800, surgery remained a grim race against three killers: pain, blood loss, and infection. Scottish speed-surgeon Robert Liston could saw off a leg in under thirty seconds while assistants pinned down screaming…"
+        },
+        {
+          "step": 2,
+          "title": "Simpson, Chloroform, Greener & Victoria",
+          "question": "How did Simpson, Snow, and Queen Victoria establish chloroform, and what followed?",
+          "digest": "In November 1847, Edinburgh professor James Simpson sniffed chemicals after dinner and woke under the table, discovering chloroform . Smooth and non-flammable, chloroform spread quickly. Yet fierce opposition followed…"
+        },
+        {
+          "step": 3,
+          "title": "Joseph Lister & Carbolic Acid Antiseptics",
+          "question": "Why did pain-free surgery trigger the deadly Black Period of Surgery?",
+          "digest": "Strangely, solving pain triggered the deadly Black Period of Surgery between 1847 and 1865. With unconscious patients lying still, surgeons attempted longer operations inside the abdomen and chest. They used bare,…"
+        },
+        {
+          "step": 4,
+          "title": "Opposition to Joseph Lister’s Methods",
+          "question": "Which barriers slowed early Victorian medicine?",
+          "digest": "Early Victorian medicine struggled against stubborn barriers to progress . Most physicians still blamed sickness on miasma (foul smells rising from rotting waste) rather than unseen germs, while weak microscopes…"
+        },
+        {
+          "step": 5,
+          "title": "Aseptic Operating Theatres & Women Doctors",
+          "question": "How did Elizabeth Garrett Anderson and Sophia Jex-Blake open medicine to women?",
+          "digest": "Despite expanding hospitals, Victorian society largely shut women out of formal medical degrees. Pioneer Elizabeth Garrett Anderson bypassed reluctant universities by earning the Society of Apothecaries licence in 1865.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Royal Portrait of Queen Victoria (Franz Xaver Winterhalter)",
+          "provenance": "Official Victorian royal portrait of Queen Victoria (c. 1859, after Winterhalter).",
+          "summary": "Queen Victoria (reigned 1837–1901), whose public praise of \"blessed chloroform\" during the 1853 birth of Prince Leopold ended religious and social opposition to anaesthetics (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Dr John Hall Opposes Chloroform in the Crimean War (1854)",
+          "provenance": "Adapted from a medical directive issued by Dr John Hall, Chief of Medical Staff of the British Army in the Crimea, 1854.",
+          "summary": "Without John Snow’s metered inhaler on chaotic Crimean battlefields, rough handkerchief dosing risked fatal overdoses."
+        },
+        {
+          "letter": "C",
+          "title": "Joseph Lister Reports His First Carbolic Acid Breakthrough in The Lancet (1867)",
+          "provenance": "Adapted from Joseph Lister’s landmark article \"On a New Method of Treating Compound Fracture\", published in The Lancet,…",
+          "summary": "Publishing in Britain’s leading weekly medical journal, The Lancet, allowed Lister to share exact case notes of eleven-year-old Jamie Greenlees and other Glasgow patients nationwide."
+        },
+        {
+          "letter": "D",
+          "title": "Portrait of Dr Elizabeth Garrett Anderson (Britain’s First Female Doctor, 1865)",
+          "provenance": "Victorian studio portrait photograph of Elizabeth Garrett Anderson, c. 1870s (Wikimedia Commons / Public Domain).",
+          "summary": "Dr Elizabeth Garrett Anderson (1836–1917), who qualified through the Society of Apothecaries in 1865 after male medical schools barred women, and founded London’s New Hospital for Women (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "A British Surgeon Recalls Operating Before and After Aseptic Theatres (1902)",
+          "provenance": "Adapted from a retirement speech by a senior London hospital surgeon recalling surgical change between 1864 and 1902.",
+          "summary": "The shift from Lister’s chemical antiseptic sprays (1865) to Bergmann’s steam-sterilised aseptic theatres (1886–1900) eliminated hospital gangrene."
+        }
+      ],
+      "vocab": [
+        "Anaesthetics",
+        "Chloroform",
+        "Black Period of Surgery",
+        "Antiseptic surgery",
+        "Carbolic acid",
+        "Aseptic surgery",
+        "Autoclave",
+        "Elizabeth Garrett Anderson",
+        "James Young Simpson",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "Edwin Chadwick",
+        "John Snow",
+        "Joseph Bazalgette",
+        "Louis Pasteur",
+        "Robert Koch",
+        "Joseph Lister",
+        "Paul Ehrlich",
+        "Harold Gillies",
+        "Archibald McIndoe",
+        "Alexander Fleming",
+        "Howard Florey & Ernst Chain",
+        "William Beveridge",
+        "Aneurin Bevan",
+        "Sophia Jex-Blake"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "KT 1.2: Florence Nightingale, Nursing & Chadwick’s Early Reforms (1848–1860s)",
+      "enquiry": "How did Florence Nightingale and Edwin Chadwick begin transforming hospitals and public health?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘Florence Nightingale was more important than Edwin Chadwick in improving health between 1848 and 1860.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Florence Nightingale and nursing reform",
+            "Edwin Chadwick and the 1848 Public Health Act"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two causes of the 1848 Public Health Act. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Explain two ways hospital care in 1848 was different from hospital care in 1875. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Pauper Hospital Squalor and Pre-Modern Nursing (c1700–1850)",
+          "question": "Why were early Victorian hospital wards notorious death traps?",
+          "digest": "In early nineteenth-century Britain, cramped hospitals offered poor standards of care and treatment inside stuffy wards that bred deadly fevers. Sick patients shared dirty sheets on crowded wooden beds. Ward doctors…"
+        },
+        {
+          "step": 2,
+          "title": "Florence Nightingale at Scutari: The Sanitary Revolution (1854–1856)",
+          "question": "How did Nightingale use her 1854–56 experience to push hospital reform in Britain?",
+          "digest": "Pressure to reform hospital care grew after Britain entered the Crimean War in 1854 and press reports exposed filthy army wards at Scutari. War Minister Sidney Herbert sent Florence Nightingale there with thirty-eight…"
+        },
+        {
+          "step": 3,
+          "title": "Notes on Nursing and Statistical Reform (1859)",
+          "question": "Why did Nightingale’s belief in miasma still produce effective hygiene?",
+          "digest": "Returning home a national hero, Nightingale shaped nursing and hospitals in Britain for decades. In 1859 , she wrote Notes on Nursing for everyday homes. It called for five daily basics: fresh air, clean water, good…"
+        },
+        {
+          "step": 4,
+          "title": "The Pavilion Plan: Revolutionising Hospital Architecture (1860s)",
+          "question": "How did the pavilion plan prevent cross-infection between wards?",
+          "digest": "In 1859, Nightingale's second book, Notes on Hospitals , reshaped hospital design around her pavilion plan , used at St Thomas' Hospital beside the Thames. Instead of one cramped block, builders placed detached…"
+        },
+        {
+          "step": 5,
+          "title": "Professional Nurse Training and Mary Seacole (1860–1890s)",
+          "question": "How did the Nightingale School transform nursing and hospitals across Britain?",
+          "digest": "In 1860, Nightingale turned nursing into a respected career by opening the Nightingale Training School at St Thomas’ Hospital in London, funded by £44,000 from public donations. Trained matrons spread strict ward…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Written Extract): Hospital Physician’s Testimony on Pre-Reform Voluntary Wards & Untrained Nurses (1848)",
+          "provenance": "Mid-19th-century medical testimony describing overcrowded London hospital wards and untrained domestic ward-maids…",
+          "summary": "Florence Nightingale's 'Coxcomb' Diagram of Crimean War Mortality (1858). Nightingale was an expert statistician and the first female fellow of the Royal Statistical Society. She invented this 'rose' or 'coxcomb'…"
+        },
+        {
+          "letter": "B",
+          "title": "Florence Nightingale, Letter from the Barrack Hospital, Scutari (November 1854)",
+          "provenance": "Florence Nightingale, Letter to Dr William Bowman, 14 November 1854, British Library Add. MS 43402.",
+          "summary": "Florence Nightingale, Letter from the Barrack Hospital, Scutari (November 1854). Nightingale arrived at Scutari with thirty-eight nurses following shocking dispatches in The Times by war correspondent William Howard…"
+        },
+        {
+          "letter": "C",
+          "title": "Florence Nightingale's 'Coxcomb' Diagram of Crimean War Mortality (1858)",
+          "provenance": "National Army Museum, London, Accession NAM. 1975-03-61 / Wellcome Collection (Public Domain).",
+          "summary": "Diagram of the Causes of Mortality in the Army in the East (Florence Nightingale, 1858, Wellcome Collection L0041105): Vast blue wedges of deaths from preventable \"zymotic\" diseases (typhus, cholera, dysentery) dwarf red battle-wound slices in 1854–55 before…"
+        },
+        {
+          "letter": "D",
+          "title": "Florence Nightingale, 'Notes on Hospitals' (1859)",
+          "provenance": "Florence Nightingale, Notes on Hospitals: Being Two Papers Read Before the National Association for the Promotion of…",
+          "summary": "Mary Seacole, 'Wonderful Adventures of Mrs. Seacole in Many Lands' (1857). Seacole possessed extensive experience treating cholera outbreaks in Panama and yellow fever in Jamaica before travelling to London. Her…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Written Extract): Nightingale Fund Training School Regulations for Probationer Nurses, St Thomas’ Hospital, London (1860)",
+          "provenance": "Official institutional regulations governing the admission, discipline, and clinical duties of trainee nurses at the…",
+          "summary": "Backed by £44,000 in public donations, Nightingale’s Training School at St Thomas’ Hospital admitted probationers onto supervised wards from June 1860. Graduates became senior matrons across England and Scotland."
+        }
+      ],
+      "vocab": [
+        "Hospitalism",
+        "Scutari Barrack Hospital",
+        "Coxcomb (Polar Area Chart)",
+        "Pavilion Hospital Plan",
+        "Nightingale Training School (1860)",
+        "James Young Simpson",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "Edwin Chadwick",
+        "John Snow",
+        "Joseph Bazalgette",
+        "Louis Pasteur",
+        "Robert Koch",
+        "Joseph Lister",
+        "Elizabeth Garrett Anderson",
+        "Paul Ehrlich",
+        "Harold Gillies",
+        "Archibald McIndoe",
+        "Alexander Fleming",
+        "Howard Florey & Ernst Chain",
+        "William Beveridge",
+        "Aneurin Bevan",
+        "Sophia Jex-Blake"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "KT 1.3: Cholera, the 1848 Act & John Snow’s Broad Street Pump (1848–1854)",
+      "enquiry": "Why did John Snow’s 1854 cholera breakthrough face fierce resistance from officials?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘John Snow’s discovery in 1854 was the main turning point in tackling cholera between 1848 and 1875.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "John Snow and the Broad Street pump",
+            "1848 Public Health Act and 1875 reforms"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two causes of the slow acceptance of John Snow’s findings after 1854. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Explain two ways explanations of cholera in 1854 were different from explanations in 1875. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Overcrowding & Back-to-Back Housing",
+          "question": "Why did public health worsen sharply in Britain’s 19th-century industrial towns?",
+          "digest": "Between 1800 and 1850, Britain’s Industrial Revolution packed millions of rural workers into factory towns like Manchester, Leeds, Liverpool, and London. Seeking quick profits near mills, builders crammed rows of cheap…"
+        },
+        {
+          "step": 2,
+          "title": "Cholera Epidemics & Laissez-Faire Attitudes",
+          "question": "Why did laissez-faire attitudes block action against Britain’s cholera epidemics?",
+          "digest": "In October 1831, a terrifying new killer landed at Sunderland and swept across Britain: cholera . Violent diarrhoea and vomiting thickened patients’ blood and turned skin ghostly blue, often killing within twenty-four…"
+        },
+        {
+          "step": 3,
+          "title": "Edwin Chadwick’s 1842 Sanitary Report",
+          "question": "What did Edwin Chadwick argue in his 1842 Report, and why was it persuasive?",
+          "digest": "The first blow against laissez-faire came from civil servant Edwin Chadwick . Sending doctors into slums, Chadwick used grim statistics in his bestselling 1842 Report to prove dirty slums caused disease and early deaths…"
+        },
+        {
+          "step": 4,
+          "title": "The 1848 Public Health Act & Its Limits",
+          "question": "Why did the 1848 Public Health Act have only limited impact across Britain?",
+          "digest": "Parliament ignored Chadwick’s 1842 Report until a second deadly cholera wave killed 53,000 Britons in 1848. Panicked MPs passed the 1848 Public Health Act , setting up a Central Board of Health led by Chadwick. Councils…"
+        },
+        {
+          "step": 5,
+          "title": "John Snow & the Broad Street Pump (1854)",
+          "question": "How did John Snow prove cholera was waterborne in 1854, and why was he ignored?",
+          "digest": "In August 1854, cholera killed over 500 Soho neighbours in ten days, sparking John Snow’s landmark 1854 discovery. Doctor John Snow doubted miasma and mapped every victim on a spot map around Soho’s Broad Street water…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Microscopic Examination of Polluted London Water (Dr Arthur Hassall, 1854)",
+          "provenance": "Microscopic water analysis published in London during the 1854 cholera investigation (Wellcome Collection).",
+          "summary": "Dr Arthur Hill Hassall’s 1854 microscopic plate of contaminated London drinking water, teeming with organic filth and tiny creatures (Wellcome Collection, CC BY 4.0)."
+        },
+        {
+          "letter": "B",
+          "title": "1831 Contemporary Map Tracing Cholera’s March from India to Europe",
+          "provenance": "Contemporary map published in Paris by F. Gigault d’Olincourt in 1831 as cholera reached Britain.",
+          "summary": "1831 European map tracing Asiatic cholera’s rapid advance along global trade routes from India towards Britain (Bibliothèque nationale de France, Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Edwin Chadwick’s 1842 Sanitary Report Compares Life Expectancy",
+          "provenance": "Adapted from Edwin Chadwick’s Report on the Sanitary Condition of the Labouring Population of Great Britain, 1842.",
+          "summary": "Chadwick compiled detailed parish death figures gathered by Britain’s newly created Registrar-General’s office (established 1837)."
+        },
+        {
+          "letter": "D",
+          "title": "The Times Newspaper Attacks Edwin Chadwick’s Board of Health (1 August 1854)",
+          "provenance": "Adapted from an editorial published in The Times newspaper, London, 1 August 1854, shortly before Parliament abolished…",
+          "summary": "Ironically, The Times printed this furious attack on Chadwick just four weeks before the deadly August 1854 Soho cholera outbreak began."
+        },
+        {
+          "letter": "E",
+          "title": "Dr John Snow’s \"Grand Experiment\" Water Company Table (1855)",
+          "provenance": "Statistical table from Dr John Snow, On the Mode of Communication of Cholera (2nd edition, 1855).",
+          "summary": "Dr John Snow’s 1855 statistical table proving Southwark & Vauxhall customers suffered 315 cholera deaths per 10,000 houses compared with just 37 for Lambeth Water (Wellcome Collection, Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Back-to-back housing",
+        "Cholera",
+        "Laissez-faire",
+        "Edwin Chadwick",
+        "1848 Public Health Act",
+        "Dirty Party",
+        "John Snow",
+        "Broad Street pump",
+        "James Young Simpson",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "Joseph Bazalgette",
+        "Louis Pasteur",
+        "Robert Koch",
+        "Joseph Lister",
+        "Elizabeth Garrett Anderson",
+        "Paul Ehrlich",
+        "Harold Gillies",
+        "Archibald McIndoe",
+        "Alexander Fleming",
+        "Howard Florey & Ernst Chain",
+        "William Beveridge",
+        "Aneurin Bevan",
+        "Sophia Jex-Blake"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "KT 2.1: Louis Pasteur’s Germ Theory & Robert Koch’s Bacteriology (1861–1883)",
+      "enquiry": "How did Pasteur’s Germ Theory and Koch’s bacteriology overturn centuries of miasma?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘Louis Pasteur contributed more than Robert Koch to medical progress between 1860 and 1905.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Louis Pasteur’s Germ Theory and vaccines",
+            "Robert Koch’s bacteriology and technology"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two causes of the breakthroughs in bacteriology between 1860 and 1875. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Explain two ways understanding the cause of disease in 1860 was different from 1875. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Spontaneous Generation and Miasma Orthodoxy (c1700–1850s)",
+          "question": "Why did doctors believe disease created germs, rather than vice versa?",
+          "digest": "Into the 1800s, doctors in Britain still struggled to explain disease and illness . Before 1861 , most doctors backed spontaneous generation . Because tiny germs appeared inside rotting food or flesh, doctors thought…"
+        },
+        {
+          "step": 2,
+          "title": "Louis Pasteur and the Germ Theory Breakthrough (1861)",
+          "question": "How did the swan-neck flask disprove spontaneous generation?",
+          "digest": "That old idea collapsed in 1861 thanks to French chemist Louis Pasteur . Asked by brewers in Lille why vats of beetroot drink turned sour, Pasteur used microscopes to spot living yeast and spoilage germs growing in the…"
+        },
+        {
+          "step": 3,
+          "title": "British Medical Scepticism and John Tyndall (1867–1876)",
+          "question": "Why did British doctors refuse to believe germs caused human illness?",
+          "digest": "Even so, Pasteur's Germ Theory met stubborn resistance for over a decade in Britain. Leading London doctor Charlton Bastian defended spontaneous generation, arguing diseases grew inside human tissue. Old-school doctors…"
+        },
+        {
+          "step": 4,
+          "title": "Robert Koch: The Father of Modern Bacteriology (1876–1882)",
+          "question": "How did Koch’s staining and culture methods prove specificity?",
+          "digest": "While Pasteur proved germs caused rot, Koch's work on microbes linked specific germs to human illnesses. In 1876 , German country doctor Robert Koch tracked anthrax in sheep. Taking pure anthrax germs from dead sheep…"
+        },
+        {
+          "step": 5,
+          "title": "Isolating Specific Pathogens: Tuberculosis and Cholera (1882–1883)",
+          "question": "How did Koch’s discovery of TB (1882) and cholera (1883) end miasma?",
+          "digest": "Armed with solid jelly plates and bright stains, Koch's Berlin team tracked down Europe's deadliest killers. In 1882 , Koch found the germ causing tuberculosis , proving a lung disease that killed one in seven people…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Written Extract): Early Victorian Medical Textbook on \"Spontaneous Generation\" & Atmospheric Miasma (c.1852)",
+          "provenance": "Representative mid-19th-century British pathology summary describing how rotting matter was thought to generate…",
+          "summary": "Dr Henry Charlton Bastian, Leading British Physician, 'The Lancet' (1875). Dr Henry Charlton Bastian was a respected professor at University College London who fought a bitter ten-year intellectual duel in the medical…"
+        },
+        {
+          "letter": "B",
+          "title": "Louis Pasteur, Address to the Sorbonne University, Paris (7 April 1864)",
+          "provenance": "Louis Pasteur, 'Des particules organisées qui existent dans l'atmosphère', Sorbonne Public Lecture, Paris, 1864.",
+          "summary": "Louis Pasteur, Address to the Sorbonne University, Paris (7 April 1864). Pasteur delivered this triumphant public address before France's scientific elite, brandishing his swan-neck flasks to refute Felix Pouchet's…"
+        },
+        {
+          "letter": "C",
+          "title": "Two Clashing Views in Britain — Dr Henry Charlton Bastian (1875) vs Physicist John Tyndall (1876)",
+          "provenance": "Comparison of Dr Henry Charlton Bastian in The Lancet (1875) and Royal Institution physicist John Tyndall’s Lectures on…",
+          "summary": "Louis Pasteur in his Laboratory (1885) by Albert Edelfelt. Edelfelt's celebrated 1885 portrait captures Pasteur at the height of his prestige, surrounded by specialised chemical flasks, measuring cylinders, and…"
+        },
+        {
+          "letter": "D",
+          "title": "Robert Koch’s Solid Culture & Microscopic Plate of Tuberculosis Bacilli (1884)",
+          "provenance": "Published in Robert Koch, \"Die Aetiologie der Tuberkulose\", Mittheilungen aus dem Kaiserlichen Gesundheitsamte, vol. 2,…",
+          "summary": "Culturing & Staining the Tuberculosis Bacillus by Robert Koch’s Method (Wellcome Collection M0012591): Pure single-species Mycobacterium tuberculosis colonies grown on solid sloped medium (Fig. 1) and a flat glass Petri capsule (Fig. 2) alongside dye-stained…"
+        },
+        {
+          "letter": "E",
+          "title": "Robert Koch, Address to the Berlin Physiological Society (24 March 1882)",
+          "provenance": "Robert Koch’s address \"Die Aetiologie der Tuberkulose\" delivered to the Physiological Society of Berlin, 24 March 1882,…",
+          "summary": "High-magnification photomicrograph of Mycobacterium tuberculosis bacilli stained bright crimson using acid-fast aniline dye against a blue counterstain—demonstrating how chemical staining made specific invisible pathogens visible under the microscope."
+        }
+      ],
+      "vocab": [
+        "Spontaneous Generation",
+        "Germ Theory (1861)",
+        "Agar Jelly",
+        "Aniline Dyes",
+        "Koch’s Postulates (1882)",
+        "James Young Simpson",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "Edwin Chadwick",
+        "John Snow",
+        "Joseph Bazalgette",
+        "Louis Pasteur",
+        "Robert Koch",
+        "Joseph Lister",
+        "Elizabeth Garrett Anderson",
+        "Paul Ehrlich",
+        "Harold Gillies",
+        "Archibald McIndoe",
+        "Alexander Fleming",
+        "Howard Florey & Ernst Chain",
+        "William Beveridge",
+        "Aneurin Bevan",
+        "Sophia Jex-Blake"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "KT 2.2: Joseph Lister, Carbolic Acid & the Surgical Revolution (1846–1890s)",
+      "enquiry": "Why did Joseph Lister’s carbolic acid antiseptics turn surgery into safer modern care?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘Joseph Lister’s carbolic acid was the most important factor making surgery safer between 1848 and 1905.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Joseph Lister and carbolic acid antiseptics",
+            "Anaesthetics and aseptic surgery"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two causes of Joseph Lister’s success reducing surgical deaths after 1865. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Explain two ways surgical care in 1860 was different from surgical care in 1890. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Pre-Anaesthetic Surgery: Raw Speed and Agony (c1700–1846)",
+          "question": "Why was surgical speed essential before the discovery of anaesthetics?",
+          "digest": "Before 1846, surgery remained a brutal race against agonising pain and fatal shock while strong assistants pinned conscious patients to stained tables. Introducing ether in December 1846 proved unconscious surgery…"
+        },
+        {
+          "step": 2,
+          "title": "James Simpson and the Discovery of Chloroform (1847)",
+          "question": "How did Simpson (1847) and Queen Victoria (1853) popularise chloroform?",
+          "digest": "Smooth pain relief arrived in November 1847 , when Edinburgh doctor James Young Simpson hunted a gentler gas for childbirth. Testing bottled liquids after dinner with two friends, Simpson breathed chloroform fumes and…"
+        },
+        {
+          "step": 3,
+          "title": "The Black Period of Surgery: Sepsis and Gangrene (1847–1865)",
+          "question": "Why did conquering surgical pain lead to higher patient death rates?",
+          "digest": "Strangely, anaesthetics triggered the Black Period of Surgery between 1847 and 1865. Freed from patients screaming in agony, surgeons attempted longer, deeper operations inside bodies without washing hands or boiling…"
+        },
+        {
+          "step": 4,
+          "title": "Joseph Lister and the Carbolic Acid Spray (1865–1870s)",
+          "question": "How did Lister apply Germ Theory to solve hospital gangrene?",
+          "digest": "In 1865 Glasgow surgeon Joseph Lister connected Louis Pasteur’s 1861 Germ Theory with carbolic acid used to deodorise town sewage. Wrapping eleven-year-old Jamie Greenlees’s crushed compound fracture in carbolic-soaked…"
+        },
+        {
+          "step": 5,
+          "title": "From Antiseptic to Aseptic Surgery (1880s–1890s)",
+          "question": "What is the crucial difference between antiseptic and aseptic surgery?",
+          "digest": "Many doctors still hated Lister's harsh carbolic spray because it cracked hands, stung lungs, and made knives slippery. From the late 1880s, pioneers moved beyond antiseptics to aseptic surgery . Instead of spraying…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Contemporary Medical Account of Pre-Anaesthetic Surgery under Robert Liston (c.1840s)",
+          "provenance": "Wellcome Collection Archives, London, Surgical Memoirs.",
+          "summary": "Before 1846, surgical operations were severely limited by unbearable pain, requiring rapid limb amputations that often caused fatal cardiovascular shock."
+        },
+        {
+          "letter": "B",
+          "title": "Two Clashing Views on Chloroform Anaesthesia — Prof. James Young Simpson (1847) vs Dr John Hall (Crimea, 1854)",
+          "provenance": "Comparison of James Young Simpson’s Account of a New Anaesthetic Agent (Edinburgh, Nov 1847) and Principal Medical…",
+          "summary": "Discovery of Chloroform Anaesthesia in Edinburgh (4 November 1847, Wellcome Collection M0003274): Professor James Young Simpson regains consciousness beside Drs George Keith and Matthews Duncan after inhaling chloroform—sparking intense debate with…"
+        },
+        {
+          "letter": "C",
+          "title": "John Eric Erichsen, Professor of Surgery, on \"Hospitalism\" and Post-Operative Mortality (1874)",
+          "provenance": "John Eric Erichsen, On Hospitalism and the Causes of Death after Operations, Longmans, London, 1874.",
+          "summary": "Following the introduction of anaesthesia, surgeons attempted longer, deeper operations in unsterilised conditions, wearing blood-encrusted coats, causing sepsis rates to soar during the \"Black Period\"."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Surgical Engraving): Operating Under Joseph Lister’s Steam Carbolic Spray, Antiseptic Surgery (1882)",
+          "provenance": "Published surgical manual illustration in William Watson Cheyne, Antiseptic Surgery: Its Principles, Practice, History,…",
+          "summary": "Surgical engraving (\"FIG. 23\") from Antiseptic Surgery (1882, Wellcome Collection M0003436) by Joseph Lister’s chief assistant William Watson Cheyne, illustrating a steam spray enveloping the surgeon’s hands, instruments, and incision in a continuous cloud of…"
+        },
+        {
+          "letter": "E",
+          "title": "Robert Lawson Tait, Address to the British Medical Association, 'British Medical Journal' (1880)",
+          "provenance": "Robert Lawson Tait, 'On the Treatment of Pelvic Peritonitis and the Fallacies of the Carbolic Spray', British Medical…",
+          "summary": "Robert Lawson Tait, Address to the British Medical Association, 'British Medical Journal' (1880). Robert Lawson Tait was a brilliant Birmingham gynaecological surgeon who achieved world-record low mortality rates…"
+        }
+      ],
+      "vocab": [
+        "Chloroform (1847)",
+        "The \"Black Period\" of Surgery",
+        "Antiseptic Surgery",
+        "Aseptic Surgery",
+        "steam steriliser (1881)",
+        "James Young Simpson",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "Edwin Chadwick",
+        "John Snow",
+        "Joseph Bazalgette",
+        "Louis Pasteur",
+        "Robert Koch",
+        "Joseph Lister",
+        "Elizabeth Garrett Anderson",
+        "Paul Ehrlich",
+        "Harold Gillies",
+        "Archibald McIndoe",
+        "Alexander Fleming",
+        "Howard Florey & Ernst Chain",
+        "William Beveridge",
+        "Aneurin Bevan",
+        "Sophia Jex-Blake"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "KT 3.1: Vaccines, Paul Ehrlich & Magic Bullets (1875–1909)",
+      "enquiry": "How did new vaccines and Paul Ehrlich’s magic bullets move medicine toward cures?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘Paul Ehrlich and magic bullets were the biggest advance in medicine between 1875 and 1905.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Vaccines and germ-specific research",
+            "Paul Ehrlich and Salvarsan 606"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two causes of the discovery of Paul Ehrlich’s magic bullets. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Explain two ways treatments for infectious disease in 1848 were different from 1905. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Louis Pasteur’s Germ Theory (1861)",
+          "question": "How did Pasteur and Almroth Wright turn weak microbes into vaccines?",
+          "digest": "Once Pasteur’s Germ Theory and Koch’s bacteriology revealed specific microbes, rival French and German teams raced to stop disease before infection struck. In 1879, Pasteur’s assistant Charles Chamberland accidentally…"
+        },
+        {
+          "step": 2,
+          "title": "Robert Koch’s Microbe Hunting (Anthrax, TB, Cholera)",
+          "question": "How did Röntgen’s X-rays and Landsteiner’s blood groups transform surgery?",
+          "digest": "Physics and laboratory biology solved two more barriers beside germs. In 1895, German physicist Wilhelm Röntgen discovered mysterious rays capable of photographing human bones inside living flesh without cutting skin.…"
+        },
+        {
+          "step": 3,
+          "title": "New Vaccines & Acceptance in Britain",
+          "question": "How did Pasteur develop new vaccines, and how did Britain react?",
+          "digest": "Spurred by Koch, Pasteur raced to turn microbe hunting into cures while state rivalry funded both labs. In 1879, assistant Charles Chamberland left chicken cholera germs out over summer. Aged, weakened microbes trained…"
+        },
+        {
+          "step": 4,
+          "title": "Paul Ehrlich & the First Magic Bullet",
+          "question": "How did Paul Ehrlich and Sahachiro Hata create the first magic bullet (1909)?",
+          "digest": "Vaccines stopped future illness, yet doctors still lacked medicines to cure patients already infected. German scientist Paul Ehrlich , a former colleague of Robert Koch, saw industrial dyes latch onto specific microbes…"
+        },
+        {
+          "step": 5,
+          "title": "Why Germ Theory Was a Turning Point — & Its Limits",
+          "question": "Why was Germ Theory a major turning point, yet still limited in cures?",
+          "digest": "Germ Theory was the biggest scientific turning point in British medical history. Within forty years, Pasteur, Koch, and Ehrlich overturned two thousand years of Four Humours, bad smells, and spontaneous generation.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Microscopic Plate of Robert Koch’s Cholera Bacilli (W. Gummelt, 1897)",
+          "provenance": "Nineteenth-century scientific bacteriological plate showing stained cholera bacilli discovered by Robert Koch in 1883.",
+          "summary": "Stained microscopic plate illustrating the comma-shaped cholera bacteria (Bacilli Kochii) isolated by Robert Koch in 1883 (Wellcome Collection, CC BY 4.0)."
+        },
+        {
+          "letter": "B",
+          "title": "Robert Koch’s Pure Tuberculosis Culture Plate (1882–1884)",
+          "provenance": "Plate from Robert Koch’s published bacteriological treatise on the cause of tuberculosis (1882–1884).",
+          "summary": "Robert Koch’s solid-culture serum dish and magnified tuberculosis bacilli—proving the exact microbial cause of Europe’s biggest Victorian killer (Wellcome Collection, CC BY 4.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Louis Pasteur in His Laboratory Examining a Rabies Flask (Albert Edelfelt, 1885)",
+          "provenance": "Oil painting by Finnish artist Albert Edelfelt painted from life in Louis Pasteur’s Paris laboratory, 1885.",
+          "summary": "Albert Edelfelt’s 1885 painting of Louis Pasteur inspecting a glass jar used to develop his breakthrough human rabies vaccine (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Dr Henry Bastian Defends Spontaneous Generation in London (1872)",
+          "provenance": "Adapted from writings by Dr Henry Charlton Bastian, Professor at University College London and Britain’s leading critic…",
+          "summary": "Bastian’s flawed experiments failed to boil bacterial spores hot enough; physicist John Tyndall later exposed his errors publicly at the Royal Institution."
+        },
+        {
+          "letter": "E",
+          "title": "Paul Ehrlich Explains the Concept of \"Magic Bullets\" (1908 Nobel Lecture)",
+          "provenance": "Adapted from Paul Ehrlich’s scientific lectures on targeted chemotherapy, 1908–1909.",
+          "summary": "Only a year after this lecture, Ehrlich and Sahachiro Hata identified compound 606 (Salvarsan) to cure syphilis, launching the modern pharmaceutical quest that later produced Prontosil and antibiotics."
+        }
+      ],
+      "vocab": [
+        "Germ Theory",
+        "Spontaneous generation",
+        "Swan-neck flask",
+        "Robert Koch",
+        "Agar",
+        "Paul Ehrlich",
+        "Magic bullets",
+        "Salvarsan 606",
+        "James Young Simpson",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "Edwin Chadwick",
+        "John Snow",
+        "Joseph Bazalgette",
+        "Louis Pasteur",
+        "Joseph Lister",
+        "Elizabeth Garrett Anderson",
+        "Harold Gillies",
+        "Archibald McIndoe",
+        "Alexander Fleming",
+        "Howard Florey & Ernst Chain",
+        "William Beveridge",
+        "Aneurin Bevan",
+        "Sophia Jex-Blake"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "KT 3.2: Great Stink, Clean Water & the 1875 Public Health Act (1858–1905)",
+      "enquiry": "What finally forced Parliament to deliver clean water, sewers, and slum clearance by 1875?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘The 1875 Public Health Act was the main reason urban health improved between 1858 and 1905.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Clean water, sewers, and 1875 Act",
+            "Slum clearance and scientific discoveries"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two causes of the 1875 Public Health Act. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Explain two ways public health in 1848 was different from public health in 1875. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Great Stink of London (1858)",
+          "question": "Why did the Great Stink of 1858 force Parliament to act after years of delay?",
+          "digest": "What fifty thousand poor cholera deaths failed to achieve, one scorching London summer forced in days. By 1858, new flushing toilets had poured millions of gallons of raw sewage straight into the River Thames. In July’s…"
+        },
+        {
+          "step": 2,
+          "title": "Joseph Bazalgette’s London Sewer Network",
+          "question": "How did Joseph Bazalgette’s London sewer network transform the capital’s health?",
+          "digest": "Parliament handed the project to chief engineer Joseph Bazalgette of the Metropolitan Board of Works. Bazalgette built a gravity-fed London sewer network using 318 million bricks and Portland cement. Navvies dug 1,100…"
+        },
+        {
+          "step": 3,
+          "title": "Germ Theory & the 1867 Reform Act",
+          "question": "How did Germ Theory and the 1867 Reform Act transform public health politics?",
+          "digest": "Even as Bazalgette transformed London, most northern industrial towns lacked compulsory hygiene rules. Two major forces broke the deadlock in the 1860s. First, Louis Pasteur’s Germ Theory (1861) proved sewage carried…"
+        },
+        {
+          "step": 4,
+          "title": "The Compulsory 1875 Public Health Act",
+          "question": "What did the compulsory 1875 Public Health Act force British councils to provide?",
+          "digest": "Winning the 1874 election on sanitary reform, Conservative Prime Minister Benjamin Disraeli passed the compulsory 1875 Public Health Act . Unlike 1848’s voluntary rules, this Act was legally compulsory on every British…"
+        },
+        {
+          "step": 5,
+          "title": "The End of Laissez-Faire & Turning Point",
+          "question": "Why did the 1875 Public Health Act mark the end of laissez-faire in Britain?",
+          "digest": "Together, Disraeli’s 1875 laws marked the decisive end of laissez-faire in public health. Parliament accepted that protecting citizens from deadly disease mattered more than landlords’ freedom to rent slums or dodge…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Punch Cartoon: \"Faraday Giving His Card to Father Thames\" (21 July 1855)",
+          "provenance": "Political cartoon published in Punch magazine, 21 July 1855, after physicist Michael Faraday wrote to The Times about…",
+          "summary": "Punch cartoon (21 July 1855) depicting scientist Michael Faraday pinching his nose as he drops white cards into the opaque sewage of the River Thames (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Opening of Crossness Main Drainage Works by the Prince of Wales (April 1865)",
+          "provenance": "Engraving published in the Illustrated London News, 15 April 1865.",
+          "summary": "The Prince of Wales opening Bazalgette’s Crossness Sewage Pumping Station (Illustrated London News, 15 April 1865; Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Benjamin Disraeli’s \"Sanitas Sanitatum\" Speech in Manchester (3 April 1872)",
+          "provenance": "Adapted from Conservative leader Benjamin Disraeli’s public campaign speech at the Free Trade Hall, Manchester, 3 April…",
+          "summary": "Disraeli’s rivals mocked his \"policy of sewage,\" yet his victory in the 1874 general election delivered Britain’s decisive 1875 sanitary laws."
+        },
+        {
+          "letter": "D",
+          "title": "Extracts from the Compulsory Public Health Act (1875)",
+          "provenance": "Adapted from the statutory clauses of the Public Health Act, passed by Parliament in August 1875.",
+          "summary": "The 1875 Act consolidated over a hundred scattered Victorian health rules into one enforceable national code."
+        },
+        {
+          "letter": "E",
+          "title": "The Illustrated London News Describes the Great Stink at Westminster (June 1858)",
+          "provenance": "Adapted from a report in the Illustrated London News, London, June 1858.",
+          "summary": "Because MPs still believed miasma carried cholera in 1858, smelling raw sewage directly under Parliament convinced them their own lives were in danger."
+        }
+      ],
+      "vocab": [
+        "Great Stink",
+        "Joseph Bazalgette",
+        "Interceptor sewers",
+        "1867 Reform Act",
+        "1875 Public Health Act",
+        "Medical Officer of Health",
+        "Artisans’ Dwellings Act",
+        "End of laissez-faire",
+        "James Young Simpson",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "Edwin Chadwick",
+        "John Snow",
+        "Louis Pasteur",
+        "Robert Koch",
+        "Joseph Lister",
+        "Elizabeth Garrett Anderson",
+        "Paul Ehrlich",
+        "Harold Gillies",
+        "Archibald McIndoe",
+        "Alexander Fleming",
+        "Howard Florey & Ernst Chain",
+        "William Beveridge",
+        "Aneurin Bevan",
+        "Sophia Jex-Blake"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "KT 4.1: Liberal Social Reforms (1906–14) & the Origins of Welfare (1900–1942)",
+      "enquiry": "Why did the Liberal government introduce school meals, pensions, and health insurance?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘The 1911 National Insurance Act was the most important Liberal social reform (1906–14).’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "School meals and old-age pensions",
+            "National Insurance Act (1911)"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two causes of the Liberal social reforms (1906–14). [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Explain two ways government help for health in 1875 was different from 1914. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Booth, Rowntree & the Boer War Crisis",
+          "question": "Why did Booth, Rowntree, and the Boer War push politicians to welfare reform?",
+          "digest": "By 1900, clean sewers had ended cholera, yet rich Britons still blamed poverty on laziness or drink. Two careful surveys broke that myth. From 1889 to 1903, shipowner Charles Booth colour-coded London maps, proving…"
+        },
+        {
+          "step": 2,
+          "title": "Liberal Reforms: School Meals & Pensions",
+          "question": "How did the 1906–1909 Liberal Reforms help poor children and older Britons?",
+          "digest": "Winning a 1906 election landslide amid rising Labour pressure, New Liberals David Lloyd George and Winston Churchill passed the Liberal Social Reforms (1906–11) . First they helped children. The 1906 Free School Meals…"
+        },
+        {
+          "step": 3,
+          "title": "The 1911 National Insurance Act & Its Limits",
+          "question": "What did 1911 National Insurance achieve, and who did it still exclude?",
+          "digest": "In 1911, Lloyd George launched his boldest measure: the 1911 National Insurance Act . Promoted as \"ninepence for fourpence,\" it covered workers earning under £160 yearly. Each week the worker paid 4d, the employer 3d,…"
+        },
+        {
+          "step": 4,
+          "title": "Impact of the Second World War on Welfare",
+          "question": "How did the Second World War transform British attitudes towards state welfare?",
+          "digest": "The Second World War (1939–1945) weakened old class divisions and reshaped changing expectations of state welfare . In September 1939, over 1.5 million city children were evacuated to rural villages. Wealthier country…"
+        },
+        {
+          "step": 5,
+          "title": "The 1942 Beveridge Report & the Five Giants",
+          "question": "What did the 1942 Beveridge Report propose, and why did voters welcome it?",
+          "digest": "In December 1942, civil servant Sir William Beveridge published the 1942 Beveridge Report . Queuing Britons bought over 600,000 copies, and summaries were read to Allied soldiers overseas. Beveridge declared Britain…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Seebohm Rowntree’s Poverty Survey of York (1901)",
+          "provenance": "Adapted from B. Seebohm Rowntree, Poverty: A Study of Town Life, published in London, 1901.",
+          "summary": "Politicians had dismissed Charles Booth’s earlier London survey as unique to the giant capital; Rowntree’s York study proved poverty was a nationwide crisis."
+        },
+        {
+          "letter": "B",
+          "title": "British Soldiers Awaiting Medical Aid During the Boer War (Lance Calkin, 1900)",
+          "provenance": "Contemporary monochrome wash illustration by Lance Calkin depicting British soldiers in the Second Boer War, 1900.",
+          "summary": "British soldiers during the Second Boer War (1899–1902)—when 40% of working-class British recruits failed army medicals, shocking Parliament into welfare reform (Wellcome Collection, CC BY 4.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Unemployed Shipbuilders on the Jarrow March to Westminster (October 1936)",
+          "provenance": "Archival news photograph of the Jarrow March from County Durham to London, October 1936.",
+          "summary": "Unemployed Tyneside shipbuilders on the 1936 Jarrow Crusade—highlighting the severe limits of pre-WWII welfare during the 1930s Depression (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "A Country Host Mother Recalls Wartime Evacuees Arriving in September 1939",
+          "provenance": "Adapted from a Women’s Voluntary Service (WVS) host-family recollection recorded during the 1939 evacuation.",
+          "summary": "Over 1.5 million children and mothers were evacuated from industrial towns in September 1939, bringing Britain’s hidden class health gap into public view."
+        },
+        {
+          "letter": "E",
+          "title": "Sir William Beveridge Preparing His Broadcast at Oxford (1943)",
+          "provenance": "Official Ministry of Information photograph of Sir William Beveridge at Oxford, 1943 (Imperial War Museum, D 13008).",
+          "summary": "Sir William Beveridge at University College, Oxford (1943)—his December 1942 report sold 600,000 copies and defined Britain’s post-war Welfare State (IWM D 13008, Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Charles Booth",
+        "Seebohm Rowntree",
+        "Boer War fitness crisis",
+        "Liberal Social Reforms",
+        "Old Age Pensions Act",
+        "1911 National Insurance",
+        "Emergency Medical Service",
+        "Beveridge Report",
+        "James Young Simpson",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "Edwin Chadwick",
+        "John Snow",
+        "Joseph Bazalgette",
+        "Louis Pasteur",
+        "Robert Koch",
+        "Joseph Lister",
+        "Elizabeth Garrett Anderson",
+        "Paul Ehrlich",
+        "Harold Gillies",
+        "Archibald McIndoe",
+        "Alexander Fleming",
+        "Howard Florey & Ernst Chain",
+        "William Beveridge",
+        "Aneurin Bevan"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "KT 4.2: WWI Surgery: Thomas Splint, Debridement & Mobile X-Rays (1914–1918)",
+      "enquiry": "How did the Western Front drive rapid breakthroughs in mobile X-rays and the Thomas splint?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘X-rays were the most important surgical breakthrough of the First World War (1914–18).’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "X-rays and the Thomas splint",
+            "Blood transfusions and plastic surgery"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two causes of improvements in surgery during the First World War (1914–18). [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Explain two ways surgery in 1905 was different from surgery in 1918. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Wound Debridement & Surgical Excision (1914–1918)",
+          "question": "Why was surgical excision of dead tissue more effective than chemical antiseptics?",
+          "digest": "By the early twentieth century , city hospitals understood germs and had moved toward aseptic surgery , yet clean peacetime habits broke down in Flanders mud. In 1914 , harsh carbolic acid burned healthy flesh, and…"
+        },
+        {
+          "step": 2,
+          "title": "The Carrel-Dakin Antiseptic Irrigation Method (1915–1918)",
+          "question": "How did continuous chemical irrigation solve the problem of deep wound infection?",
+          "digest": "Deep, ragged wounds sitting right beside major blood vessels risked fatal bleeding if surgeons cut too widely, so doctors needed a gentle liquid wash instead. In 1915 , French surgeon Alexis Carrel and English chemist…"
+        },
+        {
+          "step": 3,
+          "title": "The Thomas Splint Revolution (Dec 1915–1916)",
+          "question": "How did the Thomas splint stop broken thigh bones causing fatal blood loss?",
+          "digest": "Broken thigh bones were terribly deadly early in the war: eighty percent of British troops with shattered thigh bones died in 1914–1915 from blood loss and shock. On bumpy stretcher carries down narrow trenches,…"
+        },
+        {
+          "step": 4,
+          "title": "Mobile X-Ray Units & Radiology (1914–1918)",
+          "question": "Why was locating shrapnel on an X-ray vital before operating on gas gangrene?",
+          "digest": "Building on Wilhelm Röntgen’s 1895 discovery of X-rays , wartime doctors stopped probing blindly inside ragged wounds with metal rods that risked tearing arteries or pushing soil germs deeper. Instead, the RAMC deployed…"
+        },
+        {
+          "step": 5,
+          "title": "Tactical Limits of Battlefield X-Rays (1914–1918)",
+          "question": "Why did undetected cloth fragments remain the primary cause of post-op gangrene?",
+          "digest": "Under heavy Somme and Passchendaele casualty surges, however, battlefield X-rays hit frustrating practical limits. Busy operators had to stop scans repeatedly to cool fragile glass X-ray tubes that overheated quickly…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Photograph): Prefabricated Operating Theatre Hut at No. 23 Casualty Clearing Station, Lozinghem (July 1916)",
+          "provenance": "Official British War Office photograph, No. 23 Casualty Clearing Station, Lozinghem, France (Imperial War Museum, IWM Q…",
+          "summary": "Official British photograph of the interior of the prefabricated wooden operating theatre hut at No. 23 Casualty Clearing Station at Lozinghem behind the Western Front (IWM Q 33441), equipped with multiple parallel operating tables, electric ceiling lights,…"
+        },
+        {
+          "letter": "B",
+          "title": "From a Paper by Dr Alexis Carrel and Dr Henry Dakin on Wound Treatment (1916)",
+          "provenance": "The Lancet / British Medical Journal (Public Domain).",
+          "summary": "From a Paper by Dr Alexis Carrel and Dr Henry Dakin on Wound Treatment (1916). Carrel and Dakin, The Treatment of Infected Wounds, 1916. Sodium hypochlorite was unstable and had to be freshly prepared every 24 hours."
+        },
+        {
+          "letter": "C",
+          "title": "From an Official Report by Sir Robert Jones on the Use of the Thomas Splint (1917)",
+          "provenance": "British Medical Journal / RAMC Historical Records (Public Domain).",
+          "summary": "From an Official Report by Sir Robert Jones on the Use of the Thomas Splint (1917). Sir Robert Jones, report on the Thomas Splint, 1917. Jones was Inspector of Military Orthopaedics."
+        },
+        {
+          "letter": "D",
+          "title": "Allied Mobile Field Radiography Van (\"Voiture Radiologique\" / \"Petite Curie\") on the Western Front (1914–1915)",
+          "provenance": "Curie Institute Archive / Wellcome Collection (Public Domain).",
+          "summary": "Allied Mobile Field Radiography Van (\"Voiture Radiologique\" / \"Petite Curie\", Agence Rol / Bibliothèque nationale de France, 1914–1915): Organised on the Western Front by Marie Curie alongside six British Sector mobile X-ray lorries, these petrol-dynamo vans…"
+        },
+        {
+          "letter": "E",
+          "title": "From the Memoir of a British Army Surgeon at CCS No. 44 near Poperinghe (1917)",
+          "provenance": "Wellcome Collection, London (RAMC Historical Archives / Educational Use).",
+          "summary": "From the Memoir of a British Army Surgeon at CCS No. 44 near Poperinghe (1917). Memoir of a CCS surgeon, Poperinghe, 1917. Poperinghe was the primary hospital railhead behind Ypres."
+        }
+      ],
+      "vocab": [
+        "Compound Fracture",
+        "Thomas Splint",
+        "Traction",
+        "Wound Debridement",
+        "Carrel-Dakin Method",
+        "James Young Simpson",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "Edwin Chadwick",
+        "John Snow",
+        "Joseph Bazalgette",
+        "Louis Pasteur",
+        "Robert Koch",
+        "Joseph Lister",
+        "Elizabeth Garrett Anderson",
+        "Paul Ehrlich",
+        "Harold Gillies",
+        "Archibald McIndoe",
+        "Alexander Fleming",
+        "Howard Florey & Ernst Chain",
+        "William Beveridge",
+        "Aneurin Bevan",
+        "Sophia Jex-Blake"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "KT 4.3: WWI Blood Transfusions, Brain Surgery & Plastic Surgery (1914–1918)",
+      "enquiry": "How did blood storage, neurosurgery, and plastic surgery save thousands of soldiers by 1918?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘The First World War did more to advance surgery than any peacetime decade between 1848 and 1914.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Blood transfusions and plastic surgery",
+            "Lister, Pasteur, and pre-war breakthroughs"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two causes of the development of plastic surgery during the First World War (1914–18). [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Explain two ways blood transfusions in 1905 were different from 1918. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Haemorrhagic Shock & Sodium Citrate (1914–1915)",
+          "question": "How did sodium citrate liberate blood transfusion from donor-to-patient tubing?",
+          "digest": "Heavy bleeding killed thousands of Western Front soldiers from sudden shock before surgery could begin. In 1914 , early blood transfusions were rare because doctors used direct tubes linking a live donor beside the…"
+        },
+        {
+          "step": 2,
+          "title": "Glucose Refrigeration & Extended Blood Storage (1916–1917)",
+          "question": "Why was glucose addition essential to prevent red blood cell breakdown?",
+          "digest": "Also in 1915 , New York doctor Richard Weil proved citrated blood kept safely inside a fridge for two days before spoiling. That forty-eight-hour window helped nearby operating huts. However, Casualty Clearing Stations…"
+        },
+        {
+          "step": 3,
+          "title": "Captain Oswald Robertson & The Cambrai Blood Depot (Nov 1917)",
+          "question": "Why did pre-stored blood transform surgical survival during surprise assaults?",
+          "digest": "In autumn 1917 , RAMC officer Captain Oswald Robertson combined Lewisohn's sodium citrate and Rous-Turner's sugar mix. He led the creation of a blood bank for the Battle of Cambrai . Working ahead of November's surprise…"
+        },
+        {
+          "step": 4,
+          "title": "Harvey Cushing & Specialised Brain Surgery (1917–1918)",
+          "question": "Why did Cushing use local anaesthetic and magnets in 1917 brain surgery?",
+          "digest": "Deep skull and brain wounds killed over half of brain-injured soldiers in 1914 and were widely seen as hopeless. Operating near Passchendaele in 1917 , American brain surgeon Harvey Cushing transformed survival. Instead…"
+        },
+        {
+          "step": 5,
+          "title": "Harold Gillies & Plastic Reconstruction (1917–1918)",
+          "question": "How did the tubed pedicle technique prevent skin grafts from rotting and dying?",
+          "digest": "Bullets and shrapnel also tore away jaws, noses, and cheeks whenever soldiers peered above trench tops. In 1917 , New Zealand surgeon Harold Gillies opened Queen's Hospital in Sidcup, Kent. There he led over eleven…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Dr. Richard Lewisohn, Clinical Report on the Use of Sodium Citrate in Blood Transfusion (1915)",
+          "provenance": "Annals of Surgery, Vol. 62, New York, July 1915.",
+          "summary": "In 1914–1915, doctors discovered that adding sodium citrate prevented blood from clotting, allowing blood to be collected in bottles and stored away from donors."
+        },
+        {
+          "letter": "B",
+          "title": "Dr. Francis Peyton Rous and Dr. Joseph Turner, Research on Preserving Human Blood Cells (1916)",
+          "provenance": "Journal of Experimental Medicine, Vol. 23, Rockefeller Institute, New York, 1916.",
+          "summary": "In 1916, Rous and Turner proved that adding glucose to citrated blood and chilling it allowed red blood cells to survive for up to 4 weeks, laying the scientific foundation for blood banks."
+        },
+        {
+          "letter": "C",
+          "title": "From a Report by Captain Oswald H. Robertson on Stored Blood Transfusions at the Battle of Cambrai (1917)",
+          "provenance": "British Medical Journal (June 1918) / Wellcome Collection (Public Domain).",
+          "summary": "From a Report by Captain Oswald H. Robertson on Stored Blood Transfusions at the Battle of Cambrai (1917). Captain Oswald Robertson, BMJ report on stored blood, 1918. Robertson was an American doctor working with the…"
+        },
+        {
+          "letter": "D",
+          "title": "From the Western Front War Diary of Major Harvey Cushing at CCS No. 46, Mendinghem (August 1917)",
+          "provenance": "Harvey Cushing, 'From a Surgeon's Journal: 1915–1918' (Little, Brown and Company / Public Domain).",
+          "summary": "From the Western Front War Diary of Major Harvey Cushing at CCS No. 46, Mendinghem (August 1917). Major Harvey Cushing, From a Surgeon's Journal, 1917. Cushing was an American pioneer considered the father of modern…"
+        },
+        {
+          "letter": "E",
+          "title": "From an Account by Sir Harold Gillies on the Foundation of Queen's Hospital, Sidcup (1920)",
+          "provenance": "Sir Harold Gillies, Plastic Surgery of the Face (Oxford University Press / Hodder & Stoughton, 1920, Public Domain).",
+          "summary": "Title page of Sir Harold Gillies’s landmark treatise Plastic Surgery of the Face: Based on Selected Cases of War Injuries of the Face Including Burns (Oxford University Press, 1920), documenting over 11,000 reconstructive operations performed at Queen’s…"
+        }
+      ],
+      "vocab": [
+        "Sodium Citrate",
+        "Blood Depot",
+        "Harvey Cushing",
+        "Harold Gillies",
+        "Tubed Pedicle",
+        "James Young Simpson",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "Edwin Chadwick",
+        "John Snow",
+        "Joseph Bazalgette",
+        "Louis Pasteur",
+        "Robert Koch",
+        "Joseph Lister",
+        "Elizabeth Garrett Anderson",
+        "Paul Ehrlich",
+        "Archibald McIndoe",
+        "Alexander Fleming",
+        "Howard Florey & Ernst Chain",
+        "William Beveridge",
+        "Aneurin Bevan",
+        "Sophia Jex-Blake"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "KT 5.1: Penicillin: Fleming, Florey, Chain & WWII Mass Production (1928–1945)",
+      "enquiry": "Why did penicillin need Florey, Chain, and Second World War funding to save millions?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘Fleming was the main reason penicillin became a life-saving drug by 1948.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Fleming’s 1928 discovery",
+            "Florey, Chain, and WWII mass production"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two causes of the mass production of penicillin during WWII. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Explain two ways fighting infection in 1920 was different from 1948. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Alexander Fleming’s Accidental Discovery (1928–1929)",
+          "question": "Why could Fleming not turn mould into a clinical medicine?",
+          "digest": "Treating wounded soldiers in the First World War showed Scottish doctor Alexander Fleming how badly harsh washes failed inside deep cuts. Strong carbolic acid killed helpful white blood cells without reaching deep…"
+        },
+        {
+          "step": 2,
+          "title": "Florey, Chain & The Oxford Team (1938–1940)",
+          "question": "How did Norman Heatley solve the purification challenge?",
+          "digest": "In 1938, Australian scientist Howard Florey and German-Jewish chemist Ernst Chain took up Fleming's forgotten discovery at Oxford University. Together their Oxford team had the chemistry skills Fleming lacked to turn…"
+        },
+        {
+          "step": 3,
+          "title": "Mice Trials & The Tragic Case of Albert Alexander (1940–1941)",
+          "question": "Why was Alexander’s trial both a success and a tragedy?",
+          "digest": "In May 1940 , Florey and Chain's Oxford team ran a key mouse trial: eight mice caught deadly blood germs, and four got penicillin . Within one day, all four treated mice bounced back healthy while the four untreated…"
+        },
+        {
+          "step": 4,
+          "title": "Peoria & US Industrial Mass Production (1941–1944)",
+          "question": "How did US industrial fermentation enable mass production?",
+          "digest": "Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July 1941 with mould spores hidden in their coats. In Illinois, corn-steep liquid and a mouldy melon boosted yields…"
+        },
+        {
+          "step": 5,
+          "title": "D-Day Allied Victory & Post-War Penicillin (1944–1948)",
+          "question": "How did D-Day penicillin save lives and what did Fleming warn in 1945?",
+          "digest": "By June 1944, American factories shipped 2.3 million doses of pure penicillin directly to Allied troops landing in Normandy on D-Day. Treating shattered limbs quickly stopped deadly wound gangrene, cutting amputations…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Alexander Fleming’s Penicillium Culture Plate & Paper in the British Journal of Experimental Pathology (1928–1929)",
+          "provenance": "Preserved culture plate (St Mary’s Hospital / Wellcome Collection) alongside Fleming’s paper \"On the Antibacterial…",
+          "summary": "Fleming’s famous staphylococcal culture dish showing the clear bacterial inhibition halo around a stray colony of Penicillium notatum, paired with his 1929 report."
+        },
+        {
+          "letter": "B",
+          "title": "Dr Norman Heatley’s Recollection of Improvised Penicillin Extraction at Oxford (1940)",
+          "provenance": "Account by biochemist Dr Norman Heatley, Sir William Dunn School of Pathology, University of Oxford (recorded in Oxford…",
+          "summary": "Dr Norman Heatley’s Recollection of Improvised Penicillin Extraction at Oxford (1940). Working under Howard Florey alongside Ernst Chain and six women laboratory technicians, biochemist Norman Heatley devised ceramic…"
+        },
+        {
+          "letter": "C",
+          "title": "Howard Florey, Ernst Chain, and Norman Heatley, 'Further Observations on Penicillin', 'The Lancet' (16 August 1941)",
+          "provenance": "H. W. Florey, E. Chain, et al., 'Further Observations on Penicillin', The Lancet, vol. 238, no. 6155, 1941, pp. 177–189.",
+          "summary": "Allied Wartime Penicillin Motivational Poster: 'Penicillin Saves Soldiers' Lives!' (1944). By D-Day in June 1944, Allied pharmaceutical plants were producing 300 billion units of penicillin a month—enough to treat every…"
+        },
+        {
+          "letter": "D",
+          "title": "Allied Wartime Penicillin Motivational Poster: 'Penicillin Saves Soldiers' Lives!' (1944)",
+          "provenance": "National Library of Medicine, Bethesda, NLM ID 101454641 (Public Domain).",
+          "summary": "'Penicillin Saves Soldiers' Lives!' (1944) — Official US wartime industrial motivational poster urging pharmaceutical plant workers to maximise deep-tank fermentation output so wounded Allied servicemen on the fighting fronts would survive bacterial infection…"
+        },
+        {
+          "letter": "E",
+          "title": "Sir Alexander Fleming, Nobel Prize Acceptance Lecture, Stockholm (11 December 1945)",
+          "provenance": "Alexander Fleming, 'Penicillin', Nobel Lecture in Physiology or Medicine, Stockholm, 11 December 1945.",
+          "summary": "Sir Alexander Fleming, Nobel Prize Acceptance Lecture, Stockholm (11 December 1945). Fleming's 1945 warning proved remarkably prescient: by the late twentieth century, over-prescription of antibiotics and widespread…"
+        }
+      ],
+      "vocab": [
+        "Penicillin",
+        "Antibiotic",
+        "Freeze-Drying",
+        "Deep-Tank Fermentation",
+        "Antibiotic Resistance",
+        "James Young Simpson",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "Edwin Chadwick",
+        "John Snow",
+        "Joseph Bazalgette",
+        "Louis Pasteur",
+        "Robert Koch",
+        "Joseph Lister",
+        "Elizabeth Garrett Anderson",
+        "Paul Ehrlich",
+        "Harold Gillies",
+        "Archibald McIndoe",
+        "Alexander Fleming",
+        "Howard Florey & Ernst Chain",
+        "William Beveridge",
+        "Aneurin Bevan",
+        "Sophia Jex-Blake"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "KT 5.2: WWII Surgery, Interwar Public Health & the NHS (1918–48)",
+      "enquiry": "How did immunisation drives and Aneurin Bevan’s 1948 NHS reshape British health?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘Government action was the main reason medicine and public health improved between 1848 and 1948.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Science: Germ Theory, magic bullets, and penicillin",
+            "Government action: Public Health Acts, Liberal reforms, and NHS"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two causes of the founding of the NHS in 1948. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Explain two ways healthcare in 1848 was different from healthcare in 1948. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Paul Ehrlich & Salvarsan 606 (1906–1909)",
+          "question": "How did Archibald McIndoe and freeze-dried plasma transform WWII surgery?",
+          "digest": "Second World War surgery jumped sharply beyond First World War limits. Building on Harold Gillies’s work, New Zealand surgeon Archibald McIndoe treated badly burned RAF pilots at East Grinstead. Replacing harsh tannic…"
+        },
+        {
+          "step": 2,
+          "title": "Gerhard Domagk & Prontosil (1932–1935)",
+          "question": "How did Prontosil prove synthetic drugs could kill microbes?",
+          "digest": "Following Paul Ehrlich’s 1909 Salvarsan 606 magic bullet, German chemist Gerhard Domagk tested hundreds of red Bayer industrial dyes. In 1932, he proved Prontosil cured deadly blood-poisoning streptococcus germs in…"
+        },
+        {
+          "step": 3,
+          "title": "Unequal Access & The Wartime Emergency Medical Service (1911–1945)",
+          "question": "How did interwar health and housing acts widen state care after 1918?",
+          "digest": "After 1918, peacetime governments widened public health responsibility decisively. The 1918 Maternity and Child Welfare Act trained midwives and Health Visitors to lower infant deaths. Parliament also created the…"
+        },
+        {
+          "step": 4,
+          "title": "Aneurin Bevan & The Launch of the NHS (1945–1948)",
+          "question": "How did Bevan compromise to persuade resistant doctors?",
+          "digest": "Following the 1942 Beveridge Report and Labour’s 1945 victory, Health Minister Aneurin Bevan pushed the National Health Service Act 1946 through Parliament. Over ninety per cent of doctors initially resisted through the…"
+        },
+        {
+          "step": 5,
+          "title": "Immunisation Campaigns & Universal Care by 1948 (1920–1948)",
+          "question": "How did immunisation drives and the 1948 NHS transform British health?",
+          "digest": "Alongside Bevan’s hospitals, national immunisation campaigns transformed childhood survival between 1920 and 1948. During WWII, posters urged parents to vaccinate children against deadly diphtheria , slashing deaths…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Paul Ehrlich, Address to the 17th International Medical Congress, London (August 1913)",
+          "provenance": "Paul Ehrlich, 'Chemotherapy: Scientific Principles and Practical Results', British Medical Journal, vol. 2, no. 2746,…",
+          "summary": "Paul Ehrlich, Address to the 17th International Medical Congress, London (August 1913). Ehrlich had worked with Robert Koch on staining bacterial cells with chemical dyes, noticing that certain dyes only bound to…"
+        },
+        {
+          "letter": "B",
+          "title": "Gerhard Domagk, \"A Contribution to the Chemotherapy of Bacterial Infections\" (15 February 1935)",
+          "provenance": "Published by Dr Gerhard Domagk (Bayer Laboratories, Elberfeld) in Deutsche Medizinische Wochenschrift, 15 February 1935.",
+          "summary": "Gerhard Domagk, Discoverer of Prontosil (c.1935). Domagk famously tested Prontosil on his own six-year-old daughter Hildegard when she developed a severe, life-threatening streptococcal blood infection from an…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Official Leaflet): UK Government Household Information Leaflet, \"The New National Health Service\" (July 1948)",
+          "provenance": "Official British Ministry of Health leaflet distributed to every household across Britain ahead of the NHS launch on 5…",
+          "summary": "Ministry of Health household leaflet (July 1948) informing every British family—rich or poor, man, woman, or child—of universal tax-funded care."
+        },
+        {
+          "letter": "D",
+          "title": "The Battle Over the NHS (1946–1948) — Aneurin Bevan vs The British Medical Association (BMA)",
+          "provenance": "Comparison of Health Minister Aneurin Bevan’s NHS Bill speech (30 April 1946) & 1948 Ministry of Health Leaflet…",
+          "summary": "Health Minister Aneurin Bevan Defending the New NHS (February 1949): Photographed by Geoff Charles at Corwen Pavilion shortly after launching the National Health Service, Bevan had overcome fierce British Medical Association plebiscite resistance by…"
+        },
+        {
+          "letter": "E",
+          "title": "Ministry of Health Diphtheria Immunisation Leaflet (1941)",
+          "provenance": "UK Ministry of Health wartime public-health leaflet, 1941 (Open Government / Public Domain).",
+          "summary": "By 1941, wartime fear of overcrowded air-raid shelters pushed the Ministry of Health into Britain’s first major nationwide diphtheria immunisation campaign."
+        }
+      ],
+      "vocab": [
+        "Magic Bullet",
+        "Salvarsan 606",
+        "Prontosil",
+        "National Health Service (NHS)",
+        "Emergency Medical Service",
+        "Immunisation",
+        "NHS",
+        "James Young Simpson",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "Edwin Chadwick",
+        "John Snow",
+        "Joseph Bazalgette",
+        "Louis Pasteur",
+        "Robert Koch",
+        "Joseph Lister",
+        "Elizabeth Garrett Anderson",
+        "Paul Ehrlich",
+        "Harold Gillies",
+        "Archibald McIndoe",
+        "Alexander Fleming",
+        "Howard Florey & Ernst Chain",
+        "William Beveridge",
+        "Aneurin Bevan",
+        "Sophia Jex-Blake"
+      ]
+    }
+  ]
+}

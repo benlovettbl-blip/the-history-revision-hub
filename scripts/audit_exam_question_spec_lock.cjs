@@ -62,6 +62,9 @@ const OCR_STOPWORDS = new Set([
 ]);
 
 const EXACT_DAY_RX = /\b(?:\d{1,2}(?:st|nd|rd|th)?(?:\s*[-–]\s*\d{1,2})?\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)|(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}(?:st|nd|rd|th)?)\b/i;
+const BANNED_EDITORIAL_MOTIVE_RX = /\bplaced\s+such\s+(?:high|great)\s+importance\b/i;
+const EDITORIAL_INTENSIFIER_RX = /\b(such\s+(?:high|great|deep|strong|bitter|a\s+severe)|so\s+(?:bitterly|deeply|strongly|heavily|greatly|fiercely|dramatically)|dramatically|catastrophically|enormously|hugely|tremendously)\b/i;
+const CLUNKY_DOUBLE_NOUN_RX = /\b(?:events\s+and\s+nature|nature\s+and\s+events|causes\s+and\s+nature|nature\s+and\s+causes)\s+of\b/i;
 
 function decodeHtml(str) {
   return String(str || '')
@@ -183,13 +186,38 @@ function checkStem(stemRaw, specText, isSourceInference, options = {}) {
       issues.push(`exact calendar-day date [${m[0]}]`);
     }
   }
+  if (/\bexplain\s+why\b/i.test(stem)) {
+    if (BANNED_EDITORIAL_MOTIVE_RX.test(stem)) {
+      const m = stem.match(BANNED_EDITORIAL_MOTIVE_RX);
+      issues.push(`banned motive-stem intensifier [${m[0]}]`);
+    } else if (EDITORIAL_INTENSIFIER_RX.test(stem)) {
+      const m = stem.match(EDITORIAL_INTENSIFIER_RX);
+      const msg = `editorial intensifier [${m[0]}]`;
+      if (options.stemStrict) {
+        issues.push(msg);
+      } else if (Array.isArray(options.warnings)) {
+        options.warnings.push(`${msg} :: ${stem}`);
+      }
+    }
+  }
+  if (!isSourceInference && CLUNKY_DOUBLE_NOUN_RX.test(stem)) {
+    const m = stem.match(CLUNKY_DOUBLE_NOUN_RX);
+    const msg = `clunky double-noun phrasing [${m[0]}]`;
+    if (options.stemStrict) {
+      issues.push(msg);
+    } else if (Array.isArray(options.warnings)) {
+      options.warnings.push(`${msg} :: ${stem}`);
+    }
+  }
   return issues;
 }
 
-function auditUnit(unitId, reg, mockBanks) {
+function auditUnit(unitId, reg, mockBanks, options = {}) {
   const specText = loadSpecText(reg.specFile);
   const isOcr = /OCR/i.test(reg.examBoard || '');
   const findings = [];
+  const warnings = [];
+  const stemOpts = { isOcr, stemStrict: !!options.stemStrict, warnings };
 
   // 1. data/<unit_id>.json exam_practice
   const dataPath = path.join(ROOT, 'data', `${unitId}.json`);
@@ -200,7 +228,7 @@ function auditUnit(unitId, reg, mockBanks) {
       for (const q of qs) {
         const stem = q.question || q.prompt || q.questionText || '';
         const isInfer = /\binfer\b/i.test(stem) || String(q.type || '').includes('infer');
-        const issues = checkStem(stem, specText, isInfer, { isOcr });
+        const issues = checkStem(stem, specText, isInfer, stemOpts);
         if (issues.length) {
           findings.push({ source: `data/${unitId}.json [${l.id}]`, issues, stem: stripStimulusSuffix(stem) });
         }
@@ -216,7 +244,7 @@ function auditUnit(unitId, reg, mockBanks) {
       for (const q of qs) {
         const stem = q.questionText || q.question || '';
         const isInfer = /\binfer\b/i.test(stem) || String(q.type || '').includes('infer');
-        const issues = checkStem(stem, specText, isInfer, { isOcr });
+        const issues = checkStem(stem, specText, isInfer, stemOpts);
         if (issues.length) {
           findings.push({ source: `mock_exam_bank [${lid}]`, issues, stem: stripStimulusSuffix(stem) });
         }
@@ -242,7 +270,7 @@ function auditUnit(unitId, reg, mockBanks) {
   }
   for (const hp of htmlPaths) {
     for (const stem of extractHtmlMockQuestions(hp)) {
-      const issues = checkStem(stem, specText, false, { isOcr });
+      const issues = checkStem(stem, specText, false, stemOpts);
       if (issues.length) {
         findings.push({
           source: path.relative(ROOT, hp).replace(/\\/g, '/'),
@@ -261,7 +289,7 @@ function auditUnit(unitId, reg, mockBanks) {
     let m;
     while ((m = rx.exec(txt)) !== null) {
       const stem = m[2];
-      const issues = checkStem(stem, specText, /\binfer\b/i.test(stem), { isOcr });
+      const issues = checkStem(stem, specText, /\binfer\b/i.test(stem), stemOpts);
       if (issues.length) {
         findings.push({
           source: `scripts/${unitId}_workbook_master_data.cjs`,
@@ -272,12 +300,13 @@ function auditUnit(unitId, reg, mockBanks) {
     }
   }
 
-  return findings;
+  return { findings, warnings };
 }
 
 function main() {
   const args = process.argv.slice(2);
   const strict = args.includes('--strict');
+  const stemStrict = args.includes('--stem-strict');
   const unitArg = args.find((a) => !a.startsWith('--'));
   const registry = JSON.parse(fs.readFileSync(REGISTRY_PATH, 'utf8')).units;
   const mockBanks = loadMockBanks();
@@ -293,7 +322,7 @@ function main() {
 
   let totalFindings = 0;
   for (const uid of targetUnits) {
-    const findings = auditUnit(uid, registry[uid], mockBanks);
+    const { findings, warnings } = auditUnit(uid, registry[uid], mockBanks, { stemStrict });
     totalFindings += findings.length;
     if (findings.length === 0) {
       console.log(`✅ ${uid} [${registry[uid].code}] — 0 off-spec exam question stems`);
@@ -302,6 +331,10 @@ function main() {
       findings.forEach((f) => {
         console.log(`   - (${f.source}) ${f.issues.join(' + ')} :: ${f.stem}`);
       });
+    }
+    if (warnings.length > 0) {
+      console.log(`   ℹ️  ${warnings.length} advisory editorial-intensifier stem warning(s) (re-run with --stem-strict to hard-fail):`);
+      warnings.forEach((w) => console.log(`      • ${w}`));
     }
   }
 

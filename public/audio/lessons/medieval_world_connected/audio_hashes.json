@@ -99,16 +99,16 @@
       "updatedAt": "2026-12-13T10:30:19.308Z"
     },
     "l1_baghdad_cairo_cordoba_b2": {
-      "hash": "b97977e5fe6e4534",
-      "bytes": 158924,
-      "words": 77,
-      "updatedAt": "2026-12-13T10:30:19.705Z"
+      "hash": "b3a984cc4ff12696",
+      "bytes": 172077,
+      "words": 81,
+      "updatedAt": "2026-12-28T22:18:45.829Z"
     },
     "l1_baghdad_cairo_cordoba_b3": {
-      "hash": "7036ba16bab1cdb7",
-      "bytes": 156236,
-      "words": 77,
-      "updatedAt": "2026-12-13T10:30:20.280Z"
+      "hash": "eb18756e127099cb",
+      "bytes": 188877,
+      "words": 81,
+      "updatedAt": "2026-12-28T22:18:46.154Z"
     },
     "l4_crusader_states_coexistence_b4": {
       "hash": "eb1897ed2cb650c6",
@@ -159,10 +159,10 @@
       "updatedAt": "2026-12-18T09:35:21.866Z"
     },
     "l6_connected_worlds_before_1500_b2": {
-      "hash": "6292068f2bbb3d81",
-      "bytes": 177068,
-      "words": 82,
-      "updatedAt": "2026-12-18T09:35:28.387Z"
+      "hash": "42ea44313b7f805c",
+      "bytes": 185805,
+      "words": 83,
+      "updatedAt": "2026-12-28T22:18:46.449Z"
     },
     "l6_connected_worlds_before_1500_b3": {
       "hash": "cd2450b7f9963ab2",

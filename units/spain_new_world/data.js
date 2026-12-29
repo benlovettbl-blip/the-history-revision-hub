@@ -18,7 +18,7 @@ export default {
   "color": "#9a3412",
   "bg": "rgba(154, 52, 18, 0.1)",
   "cover_image": "/images/spain_new_world/unit_cover_spain_new_world.jpg",
-  "cover_caption": "Reconstruction view of the Aztec island capital Tenochtitlan rising across Lake Texcoco before 1521 (Wikimedia Commons, CC BY 4.0), linked by wide causeways, aqueducts, and temples.",
+  "cover_caption": "Reconstruction view of the Aztec island capital Tenochtitlan rising across Lake Texcoco before 1521 (Illustration: Thomas Kole, CC BY 4.0), linked by wide causeways, aqueducts, and temples.",
   "cover_image_position": "center 35%",
   "homepage_background": "/images/spain_new_world/l01_banner_granada_1492.jpg",
   "thematic_strands": [

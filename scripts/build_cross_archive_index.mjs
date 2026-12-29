@@ -69,6 +69,30 @@ function truncateText(str, maxLen = 220) {
   return `${(lastSpace > 80 ? slice.slice(0, lastSpace) : slice).trim()}…`;
 }
 
+function extractSourceText(source) {
+  if (!source) return '';
+  const direct = source.text || source.content || source.quote || source.extract || source.excerpt || '';
+  if (direct) return stripHtml(direct);
+  if (source.perspective_pair && typeof source.perspective_pair === 'object') {
+    const parts = [source.perspective_pair.side_a, source.perspective_pair.side_b]
+      .filter(Boolean)
+      .map((side) => {
+        const body = stripHtml(side.text || side.quote || side.content || '');
+        if (!body) return '';
+        const label = stripHtml(side.actor_badge || side.title || '');
+        return label ? `${label}: ${body}` : body;
+      })
+      .filter(Boolean);
+    if (parts.length > 0) return parts.join(' | ');
+  }
+  return '';
+}
+
+function extractSourceImage(source) {
+  if (!source) return '';
+  return source.image || source.src || source.image_url || source.obverse_image || '';
+}
+
 // ---------------------------------------------------------------------------
 // 1. Missing-Voices ("Who Spoke?") Classifier
 // ---------------------------------------------------------------------------
@@ -133,9 +157,9 @@ function classifyVoice(source, unitId) {
   const title = stripHtml(source.title || '');
   const caption = stripHtml(source.caption || '');
   const provenance = stripHtml(source.provenance || source.attribution || source.citation || '');
-  const text = stripHtml(source.text || source.content || source.extract || '').slice(0, 500);
+  const text = extractSourceText(source).slice(0, 500);
   const type = String(source.type || '').toLowerCase();
-  const img = String(source.image || source.src || '').toLowerCase();
+  const img = String(extractSourceImage(source)).toLowerCase();
 
   const headerText = `${title} ${caption} ${provenance}`.toLowerCase();
   const fullText = `${headerText} ${text.toLowerCase()}`;
@@ -370,7 +394,7 @@ function extractYearAndDisplay(source, lessonTitle, unitMeta) {
   const dateField = stripHtml(source.date || '');
   const caption = stripHtml(source.caption || '');
   const provenance = stripHtml(source.provenance || source.attribution || source.citation || '');
-  const extract = stripHtml(source.text || source.content || source.extract || '').slice(0, 360);
+  const extract = extractSourceText(source).slice(0, 360);
 
   const found =
     parseYearFromText(`${dateField} ${title}`, unitMeta) ||
@@ -393,7 +417,7 @@ function classifyMedium(source, vc) {
   const caption = stripHtml(source.caption || '');
   const provenance = stripHtml(source.provenance || source.attribution || source.citation || '');
   const type = String(source.type || '').toLowerCase();
-  const img = String(source.image || source.src || '').toLowerCase();
+  const img = String(extractSourceImage(source)).toLowerCase();
   const header = `${title} ${caption} ${provenance} ${type}`.toLowerCase();
 
   if (/\b(diary|journal|memoir|recollection|autobiography)\b/.test(header)) {
@@ -467,7 +491,7 @@ function classifyMedium(source, vc) {
 }
 
 function assignThemes(source, unitId, lessonTitle) {
-  const rawBlob = `${unitId} ${lessonTitle} ${stripHtml(source.title)} ${stripHtml(source.caption)} ${stripHtml(source.text || source.content || '').slice(0, 400)}`.toLowerCase();
+  const rawBlob = `${unitId} ${lessonTitle} ${stripHtml(source.title)} ${stripHtml(source.caption)} ${extractSourceText(source).slice(0, 400)}`.toLowerCase();
   const healthBlob = rawBlob.replace(/\bmedicine\s+(?:lodge|man|men|bundle|wheel|pipe|dance)\b/g, 'spiritual_ceremony');
   const themes = [];
   if (/cholera|plague|black death|vaccin|smallpox|germ|sewer|sanitat|hospital|penicillin|surgeon|surgery|nhs|\bmedicine\b|health|disease|miasma|humour|cancer|trench foot|\bmedical\b/.test(healthBlob)) {
@@ -752,10 +776,10 @@ async function main() {
         const uid = `${unitId}::${lessonIdx}::${letter}`;
         const title = stripHtml(src.title || src.caption || `Source ${letter}`);
         const caption = stripHtml(src.caption || '');
-        const extract = stripHtml(src.text || src.content || src.extract || '');
+        const extract = extractSourceText(src);
         const context = stripHtml(src.source_context || src.context || src.intro || '');
         const provenance = stripHtml(src.provenance || src.attribution || src.citation || '');
-        const imgPath = src.image || src.src || '';
+        const imgPath = extractSourceImage(src);
         const resolvedImg = resolveImageFile(imgPath);
 
         const vc = classifyVoice(src, unitId);

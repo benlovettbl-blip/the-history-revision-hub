@@ -419,12 +419,17 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
 
   const matCardCount = matCards.length || 6;
   const cleanTopicTitle = String(cinemaLesson.shortTitle || sheet.title || '').trim();
+  const canonicalFileBase = String(
+    meta.fileName || `lesson_${String(sheet.num || stepNum).padStart(2, '0')}_visual_story`,
+  ).replace(/\.html$/i, '');
+  const canonicalUrl = `https://historystep.co.uk/units/${encodeURIComponent(unitId)}/visual_sheets/${encodeURIComponent(canonicalFileBase)}`;
 
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="canonical" href="${escHtml(canonicalUrl)}" />
   <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
   <title>${escHtml(sheet.ktBadge)}: ${escHtml(cleanTopicTitle)} | HistoryStep</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">

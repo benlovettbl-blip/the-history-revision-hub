@@ -1,6 +1,6 @@
 {
   "unitId": "american_west",
-  "unitTitle": "Paper 2: The American West, c1835–c1895",
+  "unitTitle": "Paper 2: The American West, c. 1835–1895",
   "keyStage": "GCSE",
   "unitPolicy": "standard",
   "lessons": [
@@ -59,33 +59,33 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: George Catlin’s Painting Inside a Mandan Medicine Lodge (1832)",
-          "provenance": "Oil painting from life by American artist George Catlin on the Upper Missouri River, 1832 (Smithsonian American Art…",
-          "summary": "George Catlin painting inside a Mandan medicine lodge during the O-kee-pa spiritual ceremony (1832, Smithsonian American Art Museum)."
-        },
-        {
-          "letter": "B",
-          "title": "Source B: Luther Standing Bear (Oglala Lakota) on Kinship with the Earth",
-          "provenance": "Recorded in Luther Standing Bear (Oglala Lakota), Land of the Spotted Eagle (1933), recalling traditional…",
-          "summary": "The Lakota was a true naturist—a lover of nature. He loved the earth and all things of the earth... Kinship with all creatures of the earth, sky, and water was a real and active principle. For the animal and bird world there existed a brotherly feeling that…"
-        },
-        {
-          "letter": "C",
-          "title": "Source C: Francis Parkman Observing a Lakota Buffalo Hunt on the Plains (1846)",
+          "title": "Source A: Francis Parkman Observing a Lakota Buffalo Hunt on the Plains (1846)",
           "provenance": "Adapted from Francis Parkman, The Oregon Trail: Sketches of Prairie and Rocky-Mountain Life (first published 1849,…",
           "summary": "No sooner were the horsemen in the midst of the herd than the scene changed to furious confusion... Each hunter selected his victim, rode close beside the flying bull, and drove the arrow to the feather behind the shoulder. Not a shot was wasted; when the…"
         },
         {
+          "letter": "B",
+          "title": "Source B: Chief Ten Bears (Comanche) at the Medicine Lodge Council (October 1867)",
+          "provenance": "Verbatim speech by Comanche chief Parry-wah-say-men (Ten Bears) to US Peace Commissioners at Medicine Lodge Creek,…",
+          "summary": "I was born upon the prairie, where the wind blew free and there was nothing to break the light of the sun. I was born where there were no enclosures and where everything drew a free breath. I want to die there and not within walls. Why do you ask us to leave…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: George Catlin’s Painting Inside a Mandan Medicine Lodge (1832)",
+          "provenance": "Oil painting from life by American artist George Catlin on the Upper Missouri River, 1832 (Smithsonian American Art…",
+          "summary": "George Catlin painting inside a Mandan medicine lodge during the O-kee-pa spiritual ceremony (1832, Smithsonian American Art Museum)."
+        },
+        {
           "letter": "D",
-          "title": "Source D: Southern Plains Kiowa Ledger Art Depicting Mounted Warfare (1874)",
-          "provenance": "Indigenous ledger drawing in coloured pencil on lined account paper by a Southern Plains Kiowa warrior-artist, 1874…",
-          "summary": "1874 Kiowa ledger art drawing depicting mounted Plains warfare, feathered war bonnets, and close-quarter bravery."
+          "title": "Source D: Luther Standing Bear (Oglala Lakota) on Kinship with the Earth",
+          "provenance": "Recorded in Luther Standing Bear (Oglala Lakota), Land of the Spotted Eagle (1933), recalling traditional…",
+          "summary": "The Lakota was a true naturist—a lover of nature. He loved the earth and all things of the earth... Kinship with all creatures of the earth, sky, and water was a real and active principle. For the animal and bird world there existed a brotherly feeling that…"
         },
         {
           "letter": "E",
-          "title": "Source E: Chief Ten Bears (Comanche) at the Medicine Lodge Council (October 1867)",
-          "provenance": "Verbatim speech by Comanche chief Parry-wah-say-men (Ten Bears) to US Peace Commissioners at Medicine Lodge Creek,…",
-          "summary": "I was born upon the prairie, where the wind blew free and there was nothing to break the light of the sun. I was born where there were no enclosures and where everything drew a free breath. I want to die there and not within walls. Why do you ask us to leave…"
+          "title": "Source E: Southern Plains Kiowa Ledger Art Depicting Mounted Warfare (1874)",
+          "provenance": "Indigenous ledger drawing in coloured pencil on lined account paper by a Southern Plains Kiowa warrior-artist, 1874…",
+          "summary": "1874 Kiowa ledger art drawing depicting mounted Plains warfare, feathered war bonnets, and close-quarter bravery."
         }
       ],
       "vocab": [
@@ -133,6 +133,12 @@
             "Winter Quarters (1846–47)",
             "The Great Salt Lake Valley"
           ]
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write a narrative account analysing the key events of the Donner Party expedition in 1846–47. You may use: • a shortcut • snow blizzards. [8 marks]",
+          "stimulus": []
         }
       ],
       "stages": [
@@ -176,27 +182,27 @@
         },
         {
           "letter": "B",
-          "title": "Source B: Clipper Ship Advertising Card for California Gold Rush Forty-Niners (c.1850)",
-          "provenance": "Printed merchant clipper broadside by G. F. Nesbitt & Co., New York, c.1850 (California Digital Library / Public…",
-          "summary": "c.1850 sailing card for the clipper ship California advertising rapid passage to San Francisco for Gold Rush Forty-Niners (Bancroft Library / Public Domain)."
-        },
-        {
-          "letter": "C",
-          "title": "Source C: Thirteen-Year-Old Virginia Reed’s Letter After Surviving Donner Pass (May 1847)",
+          "title": "Source B: Thirteen-Year-Old Virginia Reed’s Letter After Surviving Donner Pass (May 1847)",
           "provenance": "Letter from Donner Party survivor Virginia Elizabeth Backenstoe Reed (aged 13) to her cousin Mary Keyes in Illinois, 16…",
           "summary": "O Mary I have not wrote you half of the trouble we have had, but I have wrote you enough to let you know what trouble is... We had to live on raw hides and there was so snow-bound a camp that many died of starvation. Never take no cut-offs and hurry along as…"
         },
         {
-          "letter": "D",
-          "title": "Source D: Amelia Stewart Knight’s Oregon Trail Diary (Summer 1853)",
+          "letter": "C",
+          "title": "Source C: Amelia Stewart Knight’s Oregon Trail Diary (Summer 1853)",
           "provenance": "Adapted from Diary of Mrs. Amelia Stewart Knight, An Oregon Pioneer of 1853, travelling with seven children from Iowa…",
           "summary": "Friday, June 10 — Passed ten graves today, all fresh made from cholera... My eighth child was born beside the trail, and yet we must yoke the oxen at daybreak or miss the grass ahead. Dust so thick I cannot see the lead team; no wood to cook supper save wet…"
         },
         {
-          "letter": "E",
-          "title": "Source E: Early Salt Lake City & Construction of the Mormon Temple (1880s)",
+          "letter": "D",
+          "title": "Source D: Early Salt Lake City & Construction of the Mormon Temple (1880s)",
           "provenance": "19th-century archival photograph of Salt Lake Temple under construction, Utah Territory (Public Domain).",
           "summary": "Early Salt Lake City with wooden cranes raising the granite Mormon Temple at the centre of Brigham Young’s planned grid city."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Clipper Ship Advertising Card for California Gold Rush Forty-Niners (c.1850)",
+          "provenance": "Printed merchant clipper broadside by G. F. Nesbitt & Co., New York, c.1850 (California Digital Library / Public…",
+          "summary": "c.1850 sailing card for the clipper ship California advertising rapid passage to San Francisco for Gold Rush Forty-Niners (Bancroft Library / Public Domain)."
         }
       ],
       "vocab": [
@@ -237,8 +243,17 @@
         {
           "id": "ep_2",
           "tariff": "4 marks",
-          "prompt": "1(b). Explain one consequence of the setting up of Vigilance Committees in the 1850s. [4 marks]",
+          "prompt": "1(b). Explain one consequence of setting up vigilance committees in the 1850s. [4 marks]",
           "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write a narrative account analysing the key events in the growth of lawlessness and vigilance committees in California in the years 1848–56. [8 marks]",
+          "stimulus": [
+            "the California Gold Rush (1848–49)",
+            "the San Francisco Vigilance Committee (1851)"
+          ]
         }
       ],
       "stages": [
@@ -246,7 +261,7 @@
           "step": 1,
           "title": "Boomtown Growth, Claim Jumping & Camp Violence",
           "question": "What caused intense lawlessness in early California mining camps?",
-          "digest": "When the 1849 Gold Rush transformed sleepy valleys into instant tent cities, lawlessness in early towns and settlements erupted almost overnight. Tens of thousands of young, armed, unmarried men crowded into isolated…"
+          "digest": "When the 1849 Gold Rush turned quiet valleys into instant tent towns, lawlessness in early towns and settlements broke out almost overnight. Tens of thousands of young, armed, unmarried men crowded into isolated mining…"
         },
         {
           "step": 2,
@@ -282,27 +297,27 @@
         },
         {
           "letter": "B",
-          "title": "Source B: Louise Clappe (\"Dame Shirley\") on a Miners’ Court Trial at Rich Bar (1852)",
-          "provenance": "Adapted from Louise Amelia Knapp Smith Clappe (\"Dame Shirley\"), The Shirley Letters from California Mines in 1851–52…",
-          "summary": "We have had no sheriff, no alcalde, and no jail; so the miners rang the dinner-bell at the Empire Hotel, chose a president and jury on the spot, and tried a man accused of stealing three hundred dollars of gold dust. Within two hours he was sentenced to…"
-        },
-        {
-          "letter": "C",
-          "title": "Source C: Norman Asing’s Open Letter Protesting Anti-Chinese Persecution in California (1852)",
+          "title": "Source B: Norman Asing’s Open Letter Protesting Anti-Chinese Persecution in California (1852)",
           "provenance": "Verbatim extract from San Francisco Chinese community leader Norman Asing’s open letter to Governor John Bigler, Daily…",
           "summary": "Sir: I am a Chinaman, a republican, and a lover of free institutions... When your people needed labourers and tradesmen in this new state, you welcomed us; now that gold grows harder to find, your Governor proposes taxes and laws to drive us from the mines…"
         },
         {
+          "letter": "C",
+          "title": "Source C: Louise Clappe (\"Dame Shirley\") on a Miners’ Court Trial at Rich Bar (1852)",
+          "provenance": "Adapted from Louise Amelia Knapp Smith Clappe (\"Dame Shirley\"), The Shirley Letters from California Mines in 1851–52…",
+          "summary": "We have had no sheriff, no alcalde, and no jail; so the miners rang the dinner-bell at the Empire Hotel, chose a president and jury on the spot, and tried a man accused of stealing three hundred dollars of gold dust. Within two hours he was sentenced to…"
+        },
+        {
           "letter": "D",
-          "title": "Source D: Membership Certificate of the San Francisco Committee of Vigilance (June 1851)",
-          "provenance": "Lithograph by Alex Zakreski & Co. for the Committee of Vigilance of San Francisco, organised 9 June 1851 (California…",
-          "summary": "Official June 1851 membership certificate of the San Francisco Committee of Vigilance (vigilante movement), featuring the watchful eye symbol (California Historical Society, Vault B-040)."
+          "title": "Source D: Constitution of the San Francisco Committee of Vigilance (9 June 1851)",
+          "provenance": "Opening articles of the Constitution of the Committee of Vigilance of San Francisco, signed 9 June 1851 (Public Domain).",
+          "summary": "Whereas it has become apparent to the citizens of San Francisco that there is no security for life and property, either under the regulations of society as it at present exists, or under the laws as now administered; therefore the citizens whose names are…"
         },
         {
           "letter": "E",
-          "title": "Source E: Constitution of the San Francisco Committee of Vigilance (9 June 1851)",
-          "provenance": "Opening articles of the Constitution of the Committee of Vigilance of San Francisco, signed 9 June 1851 (Public Domain).",
-          "summary": "Whereas it has become apparent to the citizens of San Francisco that there is no security for life and property, either under the regulations of society as it at present exists, or under the laws as now administered; therefore the citizens whose names are…"
+          "title": "Source E: Membership Certificate of the San Francisco Committee of Vigilance (June 1851)",
+          "provenance": "Lithograph by Alex Zakreski & Co. for the Committee of Vigilance of San Francisco, organised 9 June 1851 (California…",
+          "summary": "Official June 1851 membership certificate of the San Francisco Committee of Vigilance (vigilante movement), featuring the watchful eye symbol (California Historical Society, Vault B-040)."
         }
       ],
       "vocab": [
@@ -345,6 +360,12 @@
           "id": "ep_2",
           "tariff": "8 marks",
           "prompt": "3. Explain the importance of the first Fort Laramie Treaty (1851) for the ways of life of Indigenous peoples of the Plains. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "4 marks",
+          "prompt": "Explain one consequence of the belief in Manifest Destiny in the 1840s. [4 marks]",
           "stimulus": []
         }
       ],
@@ -389,27 +410,27 @@
         },
         {
           "letter": "B",
-          "title": "Source B: Articles 2, 5, and 7 of the First Fort Laramie Treaty (17 September 1851)",
-          "provenance": "Official text of the Treaty of Fort Laramie with the Sioux, Cheyenne, Arapaho, Crow, Assiniboine, Gros Ventre, Mandan,…",
-          "summary": "Article 2: The aforesaid nations do hereby recognize the right of the United States Government to establish roads, military and other posts, within their respective territories. Article 5: The aforesaid Indian nations do hereby recognize and acknowledge the…"
-        },
-        {
-          "letter": "C",
-          "title": "Source C: Lakota Council Protest Over Appointing a Single \"Head Chief\" at Horse Creek (September 1851)",
-          "provenance": "Recorded Lakota council statement (attributed to Black Hawk / Conquering Bear’s council discussions) to Commissioner…",
-          "summary": "You have split my land and I don’t like it. These lands once belonged to the Kiowas and the Crows, but we whipped these nations out of them, and in this we did what the white men do when they want the lands of the Indians... You ask us to name one chief for…"
-        },
-        {
-          "letter": "D",
-          "title": "Source D: Commissioner of Indian Affairs Luke Lea Advocating Reservations (November 1850)",
+          "title": "Source B: Commissioner of Indian Affairs Luke Lea Advocating Reservations (November 1850)",
           "provenance": "Annual Report of the Commissioner of Indian Affairs Luke Lea to Congress, 27 November 1850, preceding the February 1851…",
           "summary": "There should be assigned to each tribe, for a permanent home, a country adapted to agriculture, of limited extent and well-defined boundaries; within which all, with occasional exceptions, should be compelled constantly to remain until such time as their…"
         },
         {
-          "letter": "E",
-          "title": "Source E: Distribution of Government Agency Annuity Food Rations to Indigenous Families",
+          "letter": "C",
+          "title": "Source C: Distribution of Government Agency Annuity Food Rations to Indigenous Families",
           "provenance": "Archival photograph by Edward A. Bromley, White Earth Indian Agency (Hennepin County Library / DPLA / Public Domain).",
           "summary": "Distribution of government agency annuity food rations (flour and potatoes) outside Indian agency buildings (Digital Public Library of America / Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Articles 2, 5, and 7 of the First Fort Laramie Treaty (17 September 1851)",
+          "provenance": "Official text of the Treaty of Fort Laramie with the Sioux, Cheyenne, Arapaho, Crow, Assiniboine, Gros Ventre, Mandan,…",
+          "summary": "Article 2: The aforesaid nations do hereby recognize the right of the United States Government to establish roads, military and other posts, within their respective territories. Article 5: The aforesaid Indian nations do hereby recognize and acknowledge the…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Lakota Council Protest Over Appointing a Single \"Head Chief\" at Horse Creek (September 1851)",
+          "provenance": "Recorded Lakota council statement (attributed to Black Hawk / Conquering Bear’s council discussions) to Commissioner…",
+          "summary": "You have split my land and I don’t like it. These lands once belonged to the Kiowas and the Crows, but we whipped these nations out of them, and in this we did what the white men do when they want the lands of the Indians... You ask us to name one chief for…"
         }
       ],
       "vocab": [
@@ -453,6 +474,12 @@
           "tariff": "8 marks",
           "prompt": "3. Explain the importance of the Pacific Railroad Act (1862) and the First Transcontinental Railroad (1869) for the settlement of the West. [8 marks]",
           "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write a narrative account analysing the developments in the spread of the railroad network in the years c1862–75. You may use: • the Pacific Railroad Act (1862) • immigration. [8 marks]",
+          "stimulus": []
         }
       ],
       "stages": [
@@ -472,7 +499,7 @@
           "step": 3,
           "title": "Living on the Plains & the Timber Culture Act (1873)",
           "question": "How did homesteaders adapt housing and use the 1873 Timber Culture Act?",
-          "digest": "Arriving on treeless prairies, pioneer families cut thick bricks of matted grass roots to build insulated sod houses, burning twisted hay or dried buffalo chips for cooking fuel. Although warm in winter blizzards,…"
+          "digest": "Arriving on treeless prairies, pioneer families cut thick grass-root bricks to build sod houses. They burned twisted hay or dried buffalo chips for fuel. Warm in blizzards, earthen roofs still leaked muddy water after…"
         },
         {
           "step": 4,
@@ -561,7 +588,13 @@
         {
           "id": "ep_2",
           "tariff": "8 marks",
-          "prompt": "3. Explain the importance of Joseph McCoy for the development of the cattle industry. [8 marks]",
+          "prompt": "3. Explain the importance of McCoy for the development of the cattle industry. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "4 marks",
+          "prompt": "Explain one consequence of McCoy’s establishment of Abilene as a railhead cow town in 1867. [4 marks]",
           "stimulus": []
         }
       ],
@@ -576,7 +609,7 @@
           "step": 2,
           "title": "Goodnight-Loving (1866), Joseph McCoy & Abilene (1867)",
           "question": "How did Goodnight, Loving, and McCoy unlock new cattle markets?",
-          "digest": "Three entrepreneurs pioneered the roles of Iliff, McCoy and Goodnight alongside the increasing use of the railroad network. In 1866, Charles Goodnight and Oliver Loving bypassed eastern farmers altogether by blazing the…"
+          "digest": "Three entrepreneurs shaped the roles of Iliff, McCoy and Goodnight alongside the increasing use of the railroad network. In 1866, Charles Goodnight and Oliver Loving bypassed hostile eastern farmers by blazing the…"
         },
         {
           "step": 3,
@@ -588,7 +621,7 @@
           "step": 4,
           "title": "The Changing Role of the Cowboy: From Long Drive to Ranch Hand",
           "question": "How did cowboys’ work change as open-range ranches replaced long drives?",
-          "digest": "During the heyday of the long drive from 1866 to 1876, twelve-man crews guided 2,500 cattle for three exhausting months along the Chisholm Trail. Around a quarter of trail riders were Black cowboys like Nat Love working…"
+          "digest": "During the heyday of the long drive from 1866 to 1876, twelve-man crews guided 2,500 cattle for three exhausting months along the Chisholm Trail. Cowboys relied on tough saddle horses ( remudas ) to swim rivers and cut…"
         },
         {
           "step": 5,
@@ -606,27 +639,27 @@
         },
         {
           "letter": "B",
-          "title": "Source B: African American Cowboy Nat Love (\"Deadwood Dick\") in Trail Gear",
-          "provenance": "Studio photograph from Nat Love’s 1907 autobiography (University of California, San Diego / Public Domain).",
-          "summary": "African American cowboy Nat Love (1854–1921) photographed in full trail gear with coiled lariat, chaps, and Winchester rifle (UC San Diego / Public Domain)."
-        },
-        {
-          "letter": "C",
-          "title": "Source C: Nat Love’s Memoir of a Midnight Stampede on the Long Drive (1907)",
-          "provenance": "Adapted from Nat Love, The Life and Adventures of Nat Love, Better Known in the Cattle Country as \"Deadwood Dick\" (Los…",
-          "summary": "Nothing on earth is more terrifying than a midnight stampede of two thousand longhorn steers in a thunderstorm. Lightning flashed from horn to horn; in an instant the whole herd was thundering blind across gullies where a stumble meant horse and rider crushed…"
-        },
-        {
-          "letter": "D",
-          "title": "Source D: Colorado Newspaper Tribute to John Wesley Iliff’s Open-Range Empire (1878)",
+          "title": "Source B: Colorado Newspaper Tribute to John Wesley Iliff’s Open-Range Empire (1878)",
           "provenance": "Adapted from Rocky Mountain News / Colorado livestock obituary report on John Wesley Iliff, February 1878 (Public…",
           "summary": "Mr. Iliff owned scarcely fifteen thousand acres in fee simple, yet by purchasing strategic strips along the South Platte River and Bijou Creek he controlled the grazing of more than six hundred thousand acres of public plains from Julesburg to Greeley,…"
         },
         {
-          "letter": "E",
-          "title": "Source E: Iron Cattle Branding Irons From the Grant-Kohrs Open-Range Ranch, Montana",
+          "letter": "C",
+          "title": "Source C: Iron Cattle Branding Irons From the Grant-Kohrs Open-Range Ranch, Montana",
           "provenance": "Grant-Kohrs Ranch National Historic Site Museum Collection, Montana (NPS / Public Domain).",
           "summary": "Historic wrought-iron ranch branding irons (\"Dutch K\", \"c\", and \"k\") used on the open range at Grant-Kohrs Ranch, Montana (US National Park Service / Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: African American Cowboy Nat Love (\"Deadwood Dick\") in Trail Gear",
+          "provenance": "Studio photograph from Nat Love’s 1907 autobiography (University of California, San Diego / Public Domain).",
+          "summary": "African American cowboy Nat Love (1854–1921) photographed in full trail gear with coiled lariat, chaps, and Winchester rifle (UC San Diego / Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Nat Love’s Memoir of a Midnight Stampede on the Long Drive (1907)",
+          "provenance": "Adapted from Nat Love, The Life and Adventures of Nat Love, Better Known in the Cattle Country as \"Deadwood Dick\" (Los…",
+          "summary": "Nothing on earth is more terrifying than a midnight stampede of two thousand longhorn steers in a thunderstorm. Lightning flashed from horn to horn; in an instant the whole herd was thundering blind across gullies where a stumble meant horse and rider crushed…"
         }
       ],
       "vocab": [
@@ -671,6 +704,15 @@
           "tariff": "4 marks",
           "prompt": "1(b). Explain one consequence of increases in federal government influence on law and order in the West by 1876. [4 marks]",
           "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write a narrative account analysing the key events in attempts to establish law and order in Abilene in the years 1870–72. [8 marks]",
+          "stimulus": [
+            "Marshal Thomas \"Bear River\" Smith (1870)",
+            "banning Texas cattle drives (1872)"
+          ]
         }
       ],
       "stages": [
@@ -782,6 +824,12 @@
           "tariff": "8 marks",
           "prompt": "3. Explain the importance of the Sand Creek Massacre (1864) for relations between the US government and Indigenous peoples of the Plains. [8 marks]",
           "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "4 marks",
+          "prompt": "Explain one consequence of gold prospecting in 1874 for Indigenous peoples of the Plains. [4 marks]",
+          "stimulus": []
         }
       ],
       "stages": [
@@ -789,7 +837,7 @@
           "step": 1,
           "title": "Railroads, Cattle & Gold Prospecting Disrupt Plains Life",
           "question": "How did railroads, cattle, and gold rushes threaten Plains nations?",
-          "digest": "Between 1862 and 1875, the impact of railroads, the cattle industry and gold prospecting on Indigenous peoples shattered traditional self-sufficiency. Transcontinental tracks sliced right through buffalo migration…"
+          "digest": "Between 1862 and 1875, the impact of railroads, the cattle industry and gold prospecting on Indigenous peoples broke traditional Plains life. Trains sliced through buffalo migration routes, scared herds away, and…"
         },
         {
           "step": 2,
@@ -825,21 +873,21 @@
         },
         {
           "letter": "B",
-          "title": "Source B: Reference Map: The Great Sioux Reservation Established Under the Second Fort Laramie Treaty (1868)",
-          "provenance": "Cartographic treaty boundary map compiled from US National Atlas and 1868 Treaty Articles 2, 11 & 16 (Wikimedia Commons…",
-          "summary": "Reference Map: Boundaries of the Great Sioux Reservation (including sacred Pahá Sápa / Black Hills) and unceded Powder River hunting territory agreed in the 1868 Second Fort Laramie Treaty (CC BY-SA 2.5)."
-        },
-        {
-          "letter": "C",
-          "title": "Source C: Captain Silas Soule’s Eyewitness Letter Condemning the Sand Creek Massacre (14 December 1864)",
+          "title": "Source B: Captain Silas Soule’s Eyewitness Letter Condemning the Sand Creek Massacre (14 December 1864)",
           "provenance": "Verbatim letter from Captain Silas S. Soule (1st Colorado Cavalry) to Major Edward Wynkoop, Denver, 14 December 1864…",
           "summary": "I refused to fire, and swore that none but a coward would, for by this time hundreds of women and children were coming towards us, and getting on their knees for mercy. I tell you Ned it was hard to see little children on their knees have their brains beat…"
         },
         {
-          "letter": "D",
-          "title": "Source D: Chief Red Cloud’s Speech at Cooper Union, New York City (16 July 1870)",
+          "letter": "C",
+          "title": "Source C: Chief Red Cloud’s Speech at Cooper Union, New York City (16 July 1870)",
           "provenance": "Verbatim report of Oglala Lakota chief Red Cloud’s public address at Cooper Union, New York, New York Times, 17 July…",
           "summary": "Look at me: I was born on the plains where the sun sees everything, and I want nothing hidden. In 1868 men came out and brought papers. We could not read them, and they did not tell us truly what was in them... When they told us we were to trade at the forts…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Reference Map: The Great Sioux Reservation Established Under the Second Fort Laramie Treaty (1868)",
+          "provenance": "Cartographic treaty boundary map compiled from USGS / Natural Earth and 1868 Fort Laramie Treaty boundaries (Carl Sack,…",
+          "summary": "Reference Map: Boundaries of the Great Sioux Reservation (encompassing sacred Pahá Sápa / Black Hills), Unceded Territory across Wyoming and Montana, and South Hunting Grounds agreed in the 1868 Second Fort Laramie Treaty (Carl Sack, CC BY 4.0)."
         },
         {
           "letter": "E",
@@ -896,13 +944,13 @@
           "step": 1,
           "title": "Mass-Produced Farm Technology & New Methods After 1876",
           "question": "How did improved machines and methods transform Plains farming after 1876?",
-          "digest": "After 1876, changes in farming: the impact of new technology and new farming methods turned struggling sod plots into vast commercial wheat farms. Factory mass production slashed the price of all-metal wind pumps whose…"
+          "digest": "After 1876, changes in farming, driven by the impact of new technology and new farming methods, turned struggling sod plots into big commercial wheat farms. Factory production slashed the price of all-metal wind pumps…"
         },
         {
           "step": 2,
           "title": "Overstocking, the Winter of 1886–87 & the End of the Open Range",
           "question": "Why did the winter of 1886–87 end open-range cattle ranching?",
-          "digest": "Meanwhile, dramatic changes in the cattle industry destroyed the unfenced Beef Bonanza. Between 1880 and 1885, greedy eastern and British investors overstocked northern pastures so heavily that grass eroded and beef…"
+          "digest": "Meanwhile, dramatic changes in the cattle industry broke the unfenced Beef Bonanza. Between 1880 and 1885, eastern and British investors overstocked northern pastures so heavily that grass eroded and beef prices fell. A…"
         },
         {
           "step": 3,
@@ -926,27 +974,27 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Benjamin \"Pap\" Singleton’s \"Ho for Kansas!\" Exoduster Handbill (March 1878)",
-          "provenance": "Historic American Buildings Survey / Prints and Photographs Division, Library of Congress (Public Domain).",
-          "summary": "Original printed Exoduster handbill (\"Ho for Kansas!\", March–April 1878) organised by Benjamin \"Pap\" Singleton’s Real Estate and Homestead Association (Library of Congress, HABS KS-49-14)."
-        },
-        {
-          "letter": "B",
-          "title": "Source B: Benjamin \"Pap\" Singleton’s Testimony Before the US Senate (April 1880)",
-          "provenance": "Adapted from Testimony of Benjamin \"Pap\" Singleton before the Select Committee of the US Senate to Investigate the…",
-          "summary": "Senator Windom: Tell the committee what caused your people to leave the South for Kansas. Singleton: Well, my people, for the want of land—we needed land for our children! Down South they worked the cotton from sun to sun and ended every Christmas deeper in…"
-        },
-        {
-          "letter": "C",
-          "title": "Source C: Montana Rancher Granville Stuart on the Winter of 1886–87 (\"The Great Die-Up\")",
+          "title": "Source A: Montana Rancher Granville Stuart on the Winter of 1886–87 (\"The Great Die-Up\")",
           "provenance": "Adapted from Granville Stuart, Forty Years on the Frontier (recording the Montana winter of 1886–87, Public Domain).",
           "summary": "A business that had been fascinating to me before, suddenly became distasteful. I never wanted to own again an animal that I could not feed and shelter. In November the snow fell deep, thawed an inch, and froze into sheet iron; for weeks the thermometer stood…"
         },
         {
-          "letter": "D",
-          "title": "Source D: Twisted Double-Strand Steel Barbed Wire Enclosing Plains Pasture",
+          "letter": "B",
+          "title": "Source B: Twisted Double-Strand Steel Barbed Wire Enclosing Plains Pasture",
           "provenance": "Close-up material photograph by Fir0002 (Wikimedia Commons, CC BY-SA 3.0).",
           "summary": "Close-up of twisted double-strand steel barbed wire (CC BY-SA 3.0); after 1887 even cattle ranchers adopted barbed wire to fence winter hay meadows and pedigree bulls."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Benjamin \"Pap\" Singleton’s Testimony Before the US Senate (April 1880)",
+          "provenance": "Adapted from Testimony of Benjamin \"Pap\" Singleton before the Select Committee of the US Senate to Investigate the…",
+          "summary": "Senator Windom: Tell the committee what caused your people to leave the South for Kansas. Singleton: Well, my people, for the want of land—we needed land for our children! Down South they worked the cotton from sun to sun and ended every Christmas deeper in…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Benjamin \"Pap\" Singleton’s \"Ho for Kansas!\" Exoduster Handbill (March 1878)",
+          "provenance": "Historic American Buildings Survey / Prints and Photographs Division, Library of Congress (Public Domain).",
+          "summary": "Original printed Exoduster handbill (\"Ho for Kansas!\", March–April 1878) organised by Benjamin \"Pap\" Singleton’s Real Estate and Homestead Association (Library of Congress, HABS KS-49-14)."
         },
         {
           "letter": "E",
@@ -998,6 +1046,12 @@
             "Ella Watson and Jim Averell (1889)",
             "The siege at the TA Ranch (April 1892)"
           ]
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Explain the importance of Billy the Kid and western lawlessness for law and order in the West. [8 marks]",
+          "stimulus": []
         }
       ],
       "stages": [
@@ -1035,15 +1089,15 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Billy the Kid’s Handwritten Letter to Governor Lew Wallace Offering Testimony (13 March 1879)",
-          "provenance": "Verbatim letter written by William H. Bonney (Billy the Kid) at Lincoln, New Mexico to Territorial Governor Lew…",
-          "summary": "To His Excellency Lew Wallace, Gov. of New Mexico — Dear Sir: I have heard that you will give one thousand dollars for my body, which as I can understand it means alive as a witness. I know it is as a witness against those that murdered Mr. Chapman [and Mr.…"
+          "title": "Source A: The Old Lincoln County Courthouse (Former Murphy-Dolan Store), Lincoln, New Mexico",
+          "provenance": "Historic American Buildings Survey photograph, Library of Congress (nm0288 / Public Domain).",
+          "summary": "The Lincoln County Courthouse in Lincoln, New Mexico—originally built as the Murphy-Dolan \"House\" monopoly store, and site of Billy the Kid’s dramatic April 1881 escape (Library of Congress, HABS NM-216-1)."
         },
         {
           "letter": "B",
-          "title": "Source B: The Old Lincoln County Courthouse (Former Murphy-Dolan Store), Lincoln, New Mexico",
-          "provenance": "Historic American Buildings Survey photograph, Library of Congress (nm0288 / Public Domain).",
-          "summary": "The Lincoln County Courthouse in Lincoln, New Mexico—originally built as the Murphy-Dolan \"House\" monopoly store, and site of Billy the Kid’s dramatic April 1881 escape (Library of Congress, HABS NM-216-1)."
+          "title": "Source B: Billy the Kid’s Handwritten Letter to Governor Lew Wallace Offering Testimony (13 March 1879)",
+          "provenance": "Verbatim letter written by William H. Bonney (Billy the Kid) at Lincoln, New Mexico to Territorial Governor Lew…",
+          "summary": "To His Excellency Lew Wallace, Gov. of New Mexico — Dear Sir: I have heard that you will give one thousand dollars for my body, which as I can understand it means alive as a witness. I know it is as a witness against those that murdered Mr. Chapman [and Mr.…"
         },
         {
           "letter": "C",
@@ -1053,15 +1107,15 @@
         },
         {
           "letter": "D",
-          "title": "Source D: Nate Champion’s Blood-Stained Pocket Diary Written Under Siege at KC Ranch (9 April 1892)",
-          "provenance": "Final entries found in small rancher Nathan D. Champion’s blood-stained pocket notebook beside his body outside KC…",
-          "summary": "Me and Nick was getting breakfast when the attack took place... Nick is shot, but not dead yet. Boys, there is bullets coming in like hail. Them fellows is in such shape I can’t get at them. They are shooting from the stable and the river bank... Well, they…"
+          "title": "Source D: Portrait of Virgil Earp, Tombstone City Marshal & Deputy US Marshal (1881)",
+          "provenance": "19th-century studio cabinet portrait (Public Domain).",
+          "summary": "Virgil Walter Earp (1843–1905), who simultaneously held badges as Tombstone City Marshal and Deputy US Marshal at the OK Corral in October 1881 (Public Domain)."
         },
         {
           "letter": "E",
-          "title": "Source E: Portrait of Virgil Earp, Tombstone City Marshal & Deputy US Marshal (1881)",
-          "provenance": "19th-century studio cabinet portrait (Public Domain).",
-          "summary": "Virgil Walter Earp (1843–1905), who simultaneously held badges as Tombstone City Marshal and Deputy US Marshal at the OK Corral in October 1881 (Public Domain)."
+          "title": "Source E: Nate Champion’s Blood-Stained Pocket Diary Written Under Siege at KC Ranch (9 April 1892)",
+          "provenance": "Final entries found in small rancher Nathan D. Champion’s blood-stained pocket notebook beside his body outside KC…",
+          "summary": "Me and Nick was getting breakfast when the attack took place... Nick is shot, but not dead yet. Boys, there is bullets coming in like hail. Them fellows is in such shape I can’t get at them. They are shooting from the stable and the river bank... Well, they…"
         }
       ],
       "vocab": [
@@ -1136,33 +1190,33 @@
           "step": 5,
           "title": "Čhaŋkpé Ópi: The Wounded Knee Massacre (29 December 1890)",
           "question": "What happened at Wounded Knee on 29 December 1890?",
-          "digest": "Fleeing Standing Rock in terror after Sitting Bull’s killing. Survivors joined sick Miniconjou chief Spotted Elk (called Big Foot by soldiers) heading through freezing snow toward Red Cloud at Pine Ridge for protection.…"
+          "digest": "Terrified bands fled Standing Rock after Sitting Bull’s killing. Survivors joined sick Miniconjou chief Spotted Elk (called Big Foot by soldiers) heading through freezing snow toward Red Cloud at Pine Ridge for…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Miniconjou Chief Red Horse’s Pictographic Account of Little Bighorn (1881)",
-          "provenance": "Graphite, coloured pencil, and ink ledger drawing by Chief Red Horse at Cheyenne River Agency, 1881 (Smithsonian…",
-          "summary": "Miniconjou Lakota chief Red Horse’s 1881 ledger drawing recording close-quarter mounted fighting at Greasy Grass / Little Bighorn (Smithsonian National Anthropological Archives, MS 2367A)."
-        },
-        {
-          "letter": "B",
-          "title": "Source B: Moving Robe Woman (*Tashenamani*, Hunkpapa Lakota) Recalling Greasy Grass (25 June 1876)",
+          "title": "Source A: Moving Robe Woman (Tashenamani, Hunkpapa Lakota) Recalling Greasy Grass (25 June 1876)",
           "provenance": "Adapted from Hunkpapa Lakota combatant Moving Robe Woman’s (Mary Crawler’s) eyewitness interview recorded in Walter…",
           "summary": "I was chopping wild turnips with the women when dust rose by Reno’s creek and mothers cried, \"The soldiers are firing into our tipis!\" My brother One Hawk had just been killed; I painted my face crimson, braided my hair, mounted my black horse, and sang a…"
         },
         {
+          "letter": "B",
+          "title": "Source B: Miniconjou Chief Red Horse’s Pictographic Account of Little Bighorn (1881)",
+          "provenance": "Graphite, coloured pencil, and ink ledger drawing by Chief Red Horse at Cheyenne River Agency, 1881 (Plate 8900,…",
+          "summary": "Miniconjou Lakota chief Red Horse’s 1881 ledger drawing recording close-quarter mounted fighting at Greasy Grass / Little Bighorn (Smithsonian National Anthropological Archives, MS 2367A)."
+        },
+        {
           "letter": "C",
-          "title": "Source C: Paiute Prophet Wovoka’s \"Messiah Letter\" to Cheyenne & Arapaho Delegates (1890)",
-          "provenance": "Verbatim \"Messiah Letter\" dictated by Paiute prophet Wovoka (Jack Wilson) in Nevada to Cheyenne/Arapaho delegates and…",
-          "summary": "When you get home you must make a dance to continue five days... Grandchildren, when your friends die you must not cry; you must not hurt anybody or do harm to anyone. You must not fight. Do right always. It will give you satisfaction in life... Do not refuse…"
+          "title": "Source C: 1890 Lithograph Depicting the Arrest and Killing of Sitting Bull (15 December 1890)",
+          "provenance": "Chromolithograph by Kurz & Allison, Chicago, December 1890 (Public Domain).",
+          "summary": "Chicago printmakers Kurz & Allison’s 1890 lithograph of the arrest and killing of Hunkpapa leader Sitting Bull at Standing Rock on 15 December 1890 (Public Domain)."
         },
         {
           "letter": "D",
-          "title": "Source D: 1890 Lithograph Depicting the Arrest and Killing of Sitting Bull (15 December 1890)",
-          "provenance": "Chromolithograph by Kurz & Allison, Chicago, December 1890 (Public Domain).",
-          "summary": "Chicago printmakers Kurz & Allison’s 1890 lithograph of the arrest and killing of Hunkpapa leader Sitting Bull at Standing Rock on 15 December 1890 (Public Domain)."
+          "title": "Source D: Paiute Prophet Wovoka’s \"Messiah Letter\" to Cheyenne & Arapaho Delegates (1890)",
+          "provenance": "Verbatim \"Messiah Letter\" dictated by Paiute prophet Wovoka (Jack Wilson) in Nevada to Cheyenne/Arapaho delegates and…",
+          "summary": "When you get home you must make a dance to continue five days... Grandchildren, when your friends die you must not cry; you must not hurt anybody or do harm to anyone. You must not fight. Do right always. It will give you satisfaction in life... Do not refuse…"
         },
         {
           "letter": "E",
@@ -1212,6 +1266,12 @@
           "tariff": "8 marks",
           "prompt": "3(b). Explain the importance of the Dawes Act (1887) for Indigenous peoples of the Plains. [8 marks]",
           "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "4 marks",
+          "prompt": "Explain one consequence of off-reservation boarding schools and reservation courts in the 1880s for Indigenous peoples. [4 marks]",
+          "stimulus": []
         }
       ],
       "stages": [
@@ -1237,7 +1297,7 @@
           "step": 4,
           "title": "Changing Government Attitudes & the Dawes Act (8 February 1887)",
           "question": "What did the 1887 Dawes Act aim to achieve—and what went wrong?",
-          "digest": "By the mid-1880s, significance: changing government attitudes to Indigenous peoples united land-hungry westerners with eastern Christian reformers (\"Friends of the Indians\") who argued communal reservations bred poverty…"
+          "digest": "By the mid-1880s, shifting ideas showed the significance of changing government attitudes to Indigenous peoples. Land-hungry westerners joined eastern Christian reformers who claimed shared reservations caused poverty…"
         },
         {
           "step": 5,
@@ -1261,15 +1321,15 @@
         },
         {
           "letter": "C",
-          "title": "Source C: Zitkála-Šá (Yankton Dakota) Remembering Having Her Hair Cut at Boarding School (1900)",
-          "provenance": "Verbatim extract from Zitkála-Šá (Gertrude Simmons Bonnin), \"The School Days of an Indian Girl\", Atlantic Monthly,…",
-          "summary": "I cried aloud, shaking my head all the while until I felt the cold blades of the scissors against my neck, and heard them gnaw off one of my thick braids. Then I lost my spirit. Since the day I was taken from my mother I had suffered extreme indignities...…"
+          "title": "Source C: Carlisle School \"Before and After\" Propaganda Photographs of Tom Torlino (1882 & 1885)",
+          "provenance": "Richard Henry Pratt Papers, Beinecke Rare Book & Manuscript Library, Yale University (Public Domain).",
+          "summary": "Studio photographer John N. Choate’s side-by-side \"before and after\" portraits of Navajo student Tom Torlino at Carlisle Indian Industrial School in 1882 and 1885 (Beinecke Library, Yale University / Public Domain)."
         },
         {
           "letter": "D",
-          "title": "Source D: Carlisle School \"Before and After\" Propaganda Photographs of Tom Torlino (1882 & 1885)",
-          "provenance": "Richard Henry Pratt Papers, Beinecke Rare Book & Manuscript Library, Yale University (Public Domain).",
-          "summary": "Studio photographer John N. Choate’s side-by-side \"before and after\" portraits of Navajo student Tom Torlino at Carlisle Indian Industrial School in 1882 and 1885 (Beinecke Library, Yale University / Public Domain)."
+          "title": "Source D: Zitkála-Šá (Yankton Dakota) Remembering Having Her Hair Cut at Boarding School (1900)",
+          "provenance": "Verbatim extract from Zitkála-Šá (Gertrude Simmons Bonnin), \"The School Days of an Indian Girl\", Atlantic Monthly,…",
+          "summary": "I cried aloud, shaking my head all the while until I felt the cold blades of the scissors against my neck, and heard them gnaw off one of my thick braids. Then I lost my spirit. Since the day I was taken from my mother I had suffered extreme indignities...…"
         },
         {
           "letter": "E",

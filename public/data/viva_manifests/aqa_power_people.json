@@ -1,0 +1,1872 @@
+{
+  "unitId": "aqa_power_people",
+  "unitTitle": "Britain: Power and the people: c1170 to the present day",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "Feudal Kingship, King John & the Road to Runnymede (c1170–1215)",
+      "enquiry": "Why did baronial dissatisfaction with King John’s rule bring England to civil rebellion by June 1215?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+          "prompt": "How useful is Source A to a historian studying King John’s authority and relationship with his barons?",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+          "prompt": "Explain the significance of the barons’ dissatisfaction with King John (1214–1215) in the challenge to royal authority.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+          "prompt": "Explain two ways in which the challenges to Henry II (c1170) and King John (1215) were similar.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Feudalism & Kingship",
+          "question": "How did feudalism and early royal clashes test power from c1170?",
+          "digest": "Medieval England ran on feudalism . From around c1170 , the monarch claimed every acre of land by right and lent estates to roughly two hundred leading barons. In return, barons swore solemn oaths to supply armed…"
+        },
+        {
+          "step": 2,
+          "title": "Normandy & John’s Rule",
+          "question": "Why did Normandy’s loss and scutage provoke barons against John?",
+          "digest": "When John became king in 1199, barons already distrusted his loyalty to his brother King Richard the First. Within five years, Philip II of France overran Normandy, Anjou, and Maine in 1204, earning John the bitter…"
+        },
+        {
+          "step": 3,
+          "title": "Interdict & Bouvines",
+          "question": "How did papal Interdict and Bouvines leave John cornered?",
+          "digest": "Quarrels with the Church widened John’s isolation. When John rejected Stephen Langton as Archbishop of Canterbury, Pope Innocent III placed England under a punishing Interdict in 1208, halting regular church burials,…"
+        },
+        {
+          "step": 4,
+          "title": "Army of God Rebels",
+          "question": "How did armed rebels force John toward written reform in 1215?",
+          "digest": "By January 1215, armed barons gathered in London. They demanded John restore the 1100 coronation charter of King Henry I. Archbishop Langton steered noble anger away from private revenge toward written reform. Instead…"
+        },
+        {
+          "step": 5,
+          "title": "Runnymede Resolution",
+          "question": "How was the crisis resolved at Runnymede in June 1215?",
+          "digest": "Trapped militarily between rebel London and loyal Windsor Castle, John rode out to the water-meadows of Runnymede in June 1215. For five tense days, Langton shuttled between royal tents and the armed barons while clerks…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Manorial Customary Roll Entry for a Village Villein Household (Early 13th Century)",
+          "provenance": "Translated extract from a Midland manor court roll recording servile labour dues under feudalism.",
+          "summary": "“Hugh of Elton holds one virgate of land in bondage. Every week from Michaelmas to Lammas he shall work three days with his ox-team for the lord, pay two hens at Christmas, give merchet silver when his daughter marries, and never quit the manor without the…"
+        },
+        {
+          "letter": "B",
+          "title": "King John’s Great Seal of England (Wax Impression, c.1200)",
+          "provenance": "Double-sided royal beeswax Great Seal attached to King John’s official charters, c.1200.",
+          "summary": "Reverse (equestrian) side of King John’s wax Great Seal showing the king riding armed on horseback (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Roger of Wendover’s Chronicle on Northern Barons’ Complaints (1214–1215)",
+          "provenance": "Written by St Albans monk Roger of Wendover in Flores Historiarum around 1220–1235.",
+          "summary": "“The king took his barons’ castles, demanded vast sums for heirs to inherit their fathers’ lands, and starved Matilda de Braose and her son in Windsor dungeon. After returning in disgrace from France, he demanded heavy scutage from those who had not crossed…"
+        },
+        {
+          "letter": "D",
+          "title": "Stone Effigy Tomb of King John in Worcester Cathedral (c.1230)",
+          "provenance": "Purbeck marble funeral effigy placed above King John’s burial in Worcester Cathedral during Henry III’s reign.",
+          "summary": "Purbeck marble tomb effigy of King John at Worcester Cathedral, sculpted after his death in 1216 (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Lincoln Cathedral Cloister & Polygonal Chapter House (Sanctuary of Magna Carta, 1215)",
+          "provenance": "Aerial photograph looking down across Lincoln Cathedral’s Gothic cloister and polygonal Chapter House, home to one of…",
+          "summary": "Lincoln Cathedral’s medieval cloister and Chapter House precinct—sanctuary guarding one of four surviving 1215 Magna Carta copies (Public Domain / CC)."
+        }
+      ],
+      "vocab": [
+        "Feudalism",
+        "Serfdom",
+        "Scutage",
+        "Interdict",
+        "Stephen Langton",
+        "Battle of Bouvines",
+        "Army of God",
+        "Runnymede",
+        "King John (John Lackland)",
+        "Archbishop Stephen Langton",
+        "Simon de Montfort, Earl of Leicester",
+        "Wat Tyler",
+        "John Ball",
+        "Robert Aske",
+        "King Charles I",
+        "Oliver Cromwell",
+        "John Lilburne (\"Freeborn John\")",
+        "Phillis Wheatley",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "Mary Prince",
+        "William Lovett",
+        "William Cuffay",
+        "Richard Cobden MP",
+        "Sarah Chapman",
+        "Ben Tillett"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "Magna Carta: Terms, War & Short- and Long-Term Impact (1215–1225)",
+      "enquiry": "Why did Magna Carta fail in 1215 yet grow into a lasting constitutional symbol?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+          "prompt": "Explain the significance of Magna Carta (1215) in the development of British rights and governance.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+          "prompt": "How useful is Source C to a historian studying why Magna Carta survived after 1215?",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+          "prompt": "Explain two ways in which Magna Carta (1215) and Henry III’s reissued charters (1217–1225) were different.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Terms of Magna Carta",
+          "question": "What core protections did Magna Carta’s terms grant in 1215?",
+          "digest": "Sealed in June 1215, Magna Carta contained sixty-three clauses written in clipped medieval Latin. The charter first guaranteed freedom for the English Church before turning to concrete feudal grievances. Relief fees for…"
+        },
+        {
+          "step": 2,
+          "title": "Clause 61 & Exclusion",
+          "question": "Who did Magna Carta exclude, and why did Clause 61 anger John?",
+          "digest": "In truth, Magna Carta served a narrow social circle in 1215. Because Clause 39 explicitly protected only free men , roughly three-quarters of England’s rural population living under unfree serfdom remained outside royal…"
+        },
+        {
+          "step": 3,
+          "title": "First Barons’ War",
+          "question": "Why did Magna Carta collapse into the First Barons’ War in 1215?",
+          "digest": "Within weeks of Runnymede, King John sent secret envoys urging Pope Innocent III to cancel the settlement. On 24 August 1215, Innocent issued a papal bull declaring Magna Carta null and void because it was extracted…"
+        },
+        {
+          "step": 4,
+          "title": "Reissued Under Henry III",
+          "question": "How did William Marshal and Henry III save Magna Carta after 1216?",
+          "digest": "John’s death left his nine-year-old son, Henry III , on a shaky throne managed by loyal knight William Marshal . Marshal’s regency immediately reissued Magna Carta in November 1216 to win moderate rebels away from…"
+        },
+        {
+          "step": 5,
+          "title": "Short & Long-Term Impact",
+          "question": "How do Magna Carta’s short and long-term impacts contrast?",
+          "digest": "Weighing Magna Carta’s short and long-term impact reveals a striking paradox. In the short term, the 1215 charter lasted barely nine weeks before igniting bloody civil war and French invasion, leaving unfree serfs…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Clauses 39, 40 & 61 of Magna Carta (15 June 1215)",
+          "provenance": "Translated clauses from the original 1215 charter issued at Runnymede under the Great Seal of King John.",
+          "summary": "“(39) No free man shall be seized or imprisoned, or stripped of his rights or possessions, or outlawed or exiled, except by the lawful judgement of his equals or by the law of the land. (40) To no one will we sell, to no one deny or delay right or justice.…"
+        },
+        {
+          "letter": "B",
+          "title": "Classical Stone Magna Carta Memorial Rotunda Overlooking Runnymede Meadow (1957)",
+          "provenance": "Portland stone pillar rotunda erected overlooking Runnymede Meadow, Surrey, in 1957 by international lawyers to…",
+          "summary": "Magna Carta Memorial rotunda erected in 1957 overlooking Runnymede Meadow, Surrey, honouring the 1215 charter across centuries (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Stone Keep & Outer Northern Ramparts of Dover Castle (1216 Siege)",
+          "provenance": "Photograph looking across Dover Castle’s medieval stone keep and outer northern gatehouse ramparts, defended against…",
+          "summary": "Dover Castle’s stone keep and northern ramparts—fortified and defended against French Prince Louis in 1216 during the First Barons’ War (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Matthew Paris Illustration of the Battle of Lincoln (1217)",
+          "provenance": "Ink-and-wash chronicle illustration drawn at St Albans Abbey by historian Matthew Paris, c.1240–1250.",
+          "summary": "Matthew Paris’s drawing of William Marshal’s 1217 victory at Lincoln, which secured Henry III’s reissued Magna Carta (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "1217 Charter of the Forest: Commoners’ Wood, Grazing & Swine Rights",
+          "provenance": "Clauses from Henry III’s November 1217 Charter of the Forest issued alongside Magna Carta’s second reissue.",
+          "summary": "“Every freeman may drive his pigs through our royal woods without payment and keep pasture and honey on his own land. From henceforth no man shall lose life or limb for taking our deer; instead any convicted offender shall pay a fine or spend one year in…"
+        }
+      ],
+      "vocab": [
+        "Clause 39",
+        "Clause 61",
+        "Common Counsel",
+        "Papal Bull",
+        "First Barons’ War",
+        "William Marshal",
+        "Charter of the Forest",
+        "Rule of Law",
+        "King John (John Lackland)",
+        "Archbishop Stephen Langton",
+        "Simon de Montfort, Earl of Leicester",
+        "Wat Tyler",
+        "John Ball",
+        "Robert Aske",
+        "King Charles I",
+        "Oliver Cromwell",
+        "John Lilburne (\"Freeborn John\")",
+        "Phillis Wheatley",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "Mary Prince",
+        "William Lovett",
+        "William Cuffay",
+        "Richard Cobden MP",
+        "Sarah Chapman",
+        "Ben Tillett"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "Henry III, Simon de Montfort & the Origins of Parliament (1258–1265)",
+      "enquiry": "Why was Simon de Montfort’s 1265 Parliament a turning point even after he died at Evesham?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+          "prompt": "Explain the significance of Simon de Montfort and the Parliament of 1265 in the development of the British political system.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+          "prompt": "How useful is Source C to a historian studying the collapse of Simon de Montfort’s rebellion in 1265?",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+          "prompt": "Explain two ways in which the barons’ challenge to King John (1215) and Simon de Montfort’s challenge to Henry III (1258–1265) were similar.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Henry III & Baronial Anger",
+          "question": "Why did serious issues break out between Henry III and his barons?",
+          "digest": "Although Henry III reissued Magna Carta in 1225, deep issues between King Henry III and his barons erupted once he ruled personally. English lords resented Henry filling lucrative castles and bishoprics with his French…"
+        },
+        {
+          "step": 2,
+          "title": "Provisions of Oxford",
+          "question": "How did the 1258 Provisions of Oxford curb Henry III’s rule?",
+          "digest": "Cornered, Henry III swore to obey the Provisions of Oxford in June 1258, drafted by twenty-four reformers including his French-born brother-in-law Simon de Montfort , Earl of Leicester. Going far beyond Magna Carta,…"
+        },
+        {
+          "step": 3,
+          "title": "Montfort Rules at Lewes",
+          "question": "How did the Battle of Lewes elevate Simon de Montfort in 1264?",
+          "digest": "Civil war broke out in 1263 after French King Louis IX declared the Provisions of Oxford invalid in the Mise of Amiens. Armed barons, London citizens, and Oxford students rallied behind Simon de Montfort ’s leadership.…"
+        },
+        {
+          "step": 4,
+          "title": "Parliament of 1265",
+          "question": "Why was Montfort’s Parliament of 1265 unique in English history?",
+          "digest": "Facing baronial desertions, Montfort summoned the landmark Parliament of 1265 to Westminster Hall in January. Only five earls and eighteen barons supported him, so he cast his net wider across England. Writs ordered…"
+        },
+        {
+          "step": 5,
+          "title": "Evesham & Long-Term Impact",
+          "question": "What was the short and long-term impact of Montfort’s 1265 Parliament?",
+          "digest": "Months later, Prince Edward escaped captivity and cornered Montfort’s outnumbered force at the Battle of Evesham on 4 August 1265. A brutal twelve-man royalist hit squad killed and mutilated Montfort during a summer…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "The Song of Lewes (Popular Latin Protest Verse, c.1264)",
+          "provenance": "968-line Latin poem written by an anonymous Franciscan friar supporting Simon de Montfort after Lewes (1264).",
+          "summary": "“Let the community of the realm also be consulted, and let it be known what the whole body thinks, for they know best what concerns them all. The King thinks nothing is lawful except what pleases his own will—yet whoever truly acts as king does not rule alone…"
+        },
+        {
+          "letter": "B",
+          "title": "Provisions of Oxford: Royal Council & Parliament Decree (June 1258)",
+          "provenance": "Official bilingual proclamation drafted in Latin, French, and English by Henry III’s 1258 reform council.",
+          "summary": "“Let it be remembered that the commune of England chose twelve good men, and the King another twelve, to reform the realm. Fifteen councillors shall counsel the King in good faith, without whom he shall do nothing great. And there shall be three Parliaments…"
+        },
+        {
+          "letter": "C",
+          "title": "Battlefield Map of the Battle of Lewes (14 May 1264)",
+          "provenance": "Historical cartographic plan reconstructing Montfort’s Sussex Downs downhill charge on Henry III’s lines at Lewes…",
+          "summary": "Historical tactical plan of the Battle of Lewes (14 May 1264), where Montfort captured Henry III and Prince Edward (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Montfort’s Royal Writ Summoning Urban Burgesses to Westminster (Dec 1264)",
+          "provenance": "Parliamentary writ sealed in captive Henry III’s name on 14 December 1264 summoning representatives to London for…",
+          "summary": "“We command the citizens of York, of Lincoln, and other boroughs of England to send two of the discreetest, most lawful, and most trustworthy citizens or burgesses, so that they be with us at London on the octave of St Hilary to treat with our prelates and…"
+        },
+        {
+          "letter": "E",
+          "title": "Chronicle Illustration of Simon de Montfort’s Death at Evesham (1265)",
+          "provenance": "Fourteenth-century English chronicle drawing (BL Cotton MS Nero D II) showing royalist knights dismembering Montfort at…",
+          "summary": "Fourteenth-century chronicle illustration of Simon de Montfort’s brutal killing at the Battle of Evesham, August 1265 (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Henry III",
+        "Simon de Montfort",
+        "Provisions of Oxford",
+        "Battle of Lewes",
+        "Knights of the Shire",
+        "Burgesses",
+        "Battle of Evesham",
+        "Model Parliament",
+        "King John (John Lackland)",
+        "Archbishop Stephen Langton",
+        "Simon de Montfort, Earl of Leicester",
+        "Wat Tyler",
+        "John Ball",
+        "Robert Aske",
+        "King Charles I",
+        "Oliver Cromwell",
+        "John Lilburne (\"Freeborn John\")",
+        "Phillis Wheatley",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "Mary Prince",
+        "William Lovett",
+        "William Cuffay",
+        "Richard Cobden MP",
+        "Sarah Chapman",
+        "Ben Tillett"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "The Peasants’ Revolt: Causes, Rebellion & Impact (1348–1381)",
+      "enquiry": "How close did ordinary rebels come to shattering feudal serfdom during the 1381 Peasants’ Revolt?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks + 4 SPaG · 25 mins (AQA Paper 2A Q4)",
+          "prompt": "Has the economy been the main factor in causing medieval challenges to royal authority between c1170 and 1381? Explain your answer with reference to the economy and other factors.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+          "prompt": "Compare the barons’ rebellion against King John (1215) with the Peasants’ Revolt (1381). In what ways were they similar?",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+          "prompt": "How useful is Source A to a historian studying the 1381 Peasants’ Revolt?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Plague & Wage Freeze",
+          "question": "How did the Black Death and Statute of Labourers create rural tension?",
+          "digest": "Until 1348, unfree villeins endured rigid manor dues quietly because land was scarce and labour plentiful. Then the Black Death killed roughly forty percent of England’s people within two years, suddenly leaving…"
+        },
+        {
+          "step": 2,
+          "title": "Poll Tax & John Ball",
+          "question": "Why did the 1381 Poll Tax and John Ball ignite open rebellion?",
+          "digest": "Explaining the social, economic and political causes of the Peasants Revolt means linking wage caps to war taxes and preaching. Losing war against France pushed young Richard II ’s council, led by unpopular uncle John…"
+        },
+        {
+          "step": 3,
+          "title": "London & Mile End",
+          "question": "How did rebels and Richard II act in London and at Mile End?",
+          "digest": "Coordinated actions by rebels and government unfolded with breathtaking discipline. Choosing veteran soldier Wat Tyler as captain and freeing John Ball from Maidstone jail, tens of thousands from Kent and Essex…"
+        },
+        {
+          "step": 4,
+          "title": "Smithfield & Tyler’s Death",
+          "question": "How did Richard II and Walworth break the revolt at Smithfield?",
+          "digest": "Wait at Smithfield the next day brought the crisis to a knife-edge. Riding out to confront Richard II before thousands of armed villagers, Wat Tyler escalated demands boldly—calling for church wealth redistribution, one…"
+        },
+        {
+          "step": 5,
+          "title": "Impact of the Revolt",
+          "question": "What were the short and long-term impacts of the Peasants’ Revolt?",
+          "digest": "Assessing the impact of the Peasants’ Revolt reveals sharp short-term betrayal alongside quiet longer victory. Within weeks, Richard II tore up every Mile End charter, telling Essex petitioners: \"Villeins you are, and…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Westminster Abbey Coronation Portrait of King Richard II (c.1390)",
+          "provenance": "Large tempera and gold-leaf panel portrait of King Richard II enthroned, painted around 1390 for Westminster Abbey.",
+          "summary": "Richard II enthroned in Westminster Abbey (c.1390)—asserting divine majesty after revoking the 1381 peasant charters (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "John Ball’s Sermon & Rebel Verse at Blackheath (June 1381)",
+          "provenance": "Recorded by contemporary St Albans chronicler Thomas Walsingham from reports of John Ball’s open-air sermon on 12 June…",
+          "summary": "“When Adam delved and Eve span, who was then the gentleman? From the beginning all men by nature were created alike, and bondage was introduced by unjust oppression of wicked men against God’s will. Now is the time given you by God to cast off the yoke of…"
+        },
+        {
+          "letter": "C",
+          "title": "Froissart Chronicle Miniature of Richard II Meeting Rebels by Boat (1381)",
+          "provenance": "Fifteenth-century illuminated manuscript of Jean Froissart’s Chronicles, depicting young Richard II in a royal barge on…",
+          "summary": "Froissart illumination of King Richard II’s tense Thames parley with armed rebels on the river bank (June 1381, Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "1784 Engraved Portrait of Lord Mayor Sir William Walworth Holding His Dagger",
+          "provenance": "Copperplate portrait engraving published in 1784 (\"Engraved from the Original Picture in the Collection of Richard Bull…",
+          "summary": "1784 portrait engraving of Lord Mayor Sir William Walworth holding the dagger linked to Wat Tyler’s death at Smithfield (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Suffolk & Essex Royal Trial Roll Recording Burnt Manor Records (Late 1381)",
+          "provenance": "Official King’s Bench commission indictment from autumn 1381 listing villagers’ actions in East Anglia.",
+          "summary": "“Thomas Sampson and neighbours of Harkstead broke into the manor house, seized every parchment court roll and tax ledger proving bond-work and tallage dues, and burned them publicly in the churchyard—forbidding any clerk to write down villein names ever…"
+        }
+      ],
+      "vocab": [
+        "Statute of Labourers",
+        "Poll Tax",
+        "John Ball",
+        "Wat Tyler",
+        "Mile End",
+        "Smithfield",
+        "William Walworth",
+        "Manorial Court Rolls",
+        "King John (John Lackland)",
+        "Archbishop Stephen Langton",
+        "Simon de Montfort, Earl of Leicester",
+        "Robert Aske",
+        "King Charles I",
+        "Oliver Cromwell",
+        "John Lilburne (\"Freeborn John\")",
+        "Phillis Wheatley",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "Mary Prince",
+        "William Lovett",
+        "William Cuffay",
+        "Richard Cobden MP",
+        "Sarah Chapman",
+        "Ben Tillett",
+        "Princess Sophia Duleep Singh",
+        "Sylvia Pankhurst"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "The Pilgrimage of Grace: Causes, Rising & Royal Reaction (1536–1537)",
+      "enquiry": "Why did the 1536 Pilgrimage of Grace frighten Henry VIII so deeply before ending in execution?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+          "prompt": "How useful is Source C to a historian studying the nature and support of the 1536 Pilgrimage of Grace?",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+          "prompt": "Explain the significance of the Pilgrimage of Grace (1536) for royal authority and the Crown.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+          "prompt": "Explain two ways in which the Peasants’ Revolt (1381) and the Pilgrimage of Grace (1536) were different.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Religious Anger in the North",
+          "question": "Why did closing smaller monasteries anger northern communities in 1536?",
+          "digest": "In 1536, northern England erupted into the largest Tudor rebellion, exposing fierce popular uprisings against the Crown . Two years earlier, King Henry VIII had broken with Rome and declared himself Supreme Head of the…"
+        },
+        {
+          "step": 2,
+          "title": "Mixed Causes & Aske’s Oath",
+          "question": "Which economic, social and political grievances united rebels under Aske?",
+          "digest": "Alongside faith, deep economic, social, and political frustrations drove the rising. Poor harvests in 1535–1536 pushed bread prices up just as Cromwell raised peacetime subsidies and banned several holy days. Tenants…"
+        },
+        {
+          "step": 3,
+          "title": "Implications for Royal Authority",
+          "question": "Why did the 30,000-strong Pilgrimage frighten royal authority in October 1536?",
+          "digest": "Calling their march the Pilgrimage of Grace , rebels wore badges and carried the banner of the Five Wounds of Christ —explicitly echoing medieval crusading piety. Aske enforced strict military discipline: every man paid…"
+        },
+        {
+          "step": 4,
+          "title": "Henry VIII’s Deceit",
+          "question": "How did Henry VIII and Norfolk persuade 30,000 pilgrims to disband?",
+          "digest": "Outnumbered, Henry VIII and his government’s reaction relied carefully on tactical deceit. Instructed secretly to buy winter time, the Duke of Norfolk met Aske at Doncaster Bridge and urged rebels to draft written…"
+        },
+        {
+          "step": 5,
+          "title": "Retaliation & Impact",
+          "question": "What was Henry’s retaliation and impact after Bigod’s 1537 revolt?",
+          "digest": "Henry never intended to honour promises wrung from him by armed subjects. When impatient Catholic zealot Sir Francis Bigod staged a tiny fresh rising in Cumberland in January 1537, Henry declared the December truce…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "St James’s Church, Louth (Lincolnshire): Starting Point of the Oct 1536 Rising",
+          "provenance": "Photograph of St James’s Parish Church in Louth, Lincolnshire, where parishioners rose on 1 October 1536 to guard…",
+          "summary": "St James’s Church, Louth, where ordinary parishioners rang the alarm bells on 1 October 1536 against Tudor commissioners (CC BY-SA)."
+        },
+        {
+          "letter": "B",
+          "title": "The Pilgrims’ Oath Drafted by Robert Aske (October 1536)",
+          "provenance": "Contemporary sworn oath administered to all gentlemen and commons joining the Yorkshire host under Robert Aske.",
+          "summary": "“You shall enter into this Pilgrimage of Grace for the love of Almighty God, for preservation of the King’s royal person and his issue, and the purifying of the nobility—to expel all villain-blood and evil counsellors against the commonwealth of this realm,…"
+        },
+        {
+          "letter": "C",
+          "title": "Charles Ricketts’ Illustration of Pilgrims Marching with Monastic Banners (1536)",
+          "provenance": "Historical pen-and-ink illustration by Charles Ricketts depicting northern monks, priests, banners of Christ’s Five…",
+          "summary": "Illustration by Charles Ricketts depicting monks, gentry, and commons carrying Five Wounds banners in 1536 (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Robert Aske’s Tower Interrogation Testimony & Henry VIII’s Norfolk Orders (1537)",
+          "provenance": "Combined 1537 State Papers recording Aske’s Tower of London defence and Henry VIII’s personal letter ordering the Duke…",
+          "summary": "Aske: “Abbeys gave great alms to poor men and kept hospitality... the commons trusted the King’s pardon.” / Henry VIII to Norfolk: “You shall cause such dreadful execution to be done upon a good number of inhabitants of every town, village and hamlet...…"
+        },
+        {
+          "letter": "E",
+          "title": "Ruins of Jervaulx Abbey, Yorkshire (Dissolved 1537)",
+          "provenance": "Archaeological site photograph of Jervaulx Abbey, whose abbot Adam Sedbar joined the Pilgrimage of Grace under pressure…",
+          "summary": "Ruins of Jervaulx Abbey, Yorkshire—whose abbot was executed in 1537 as Henry VIII crushed northern resistance (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Dissolution of the Monasteries",
+        "Pilgrimage of Grace",
+        "Robert Aske",
+        "Thomas Cromwell",
+        "Five Wounds of Christ",
+        "Statute of Uses",
+        "Pontefract Articles",
+        "Council of the North",
+        "King John (John Lackland)",
+        "Archbishop Stephen Langton",
+        "Simon de Montfort, Earl of Leicester",
+        "Wat Tyler",
+        "John Ball",
+        "King Charles I",
+        "Oliver Cromwell",
+        "John Lilburne (\"Freeborn John\")",
+        "Phillis Wheatley",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "Mary Prince",
+        "William Lovett",
+        "William Cuffay",
+        "Richard Cobden MP",
+        "Sarah Chapman",
+        "Ben Tillett",
+        "Princess Sophia Duleep Singh"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "Causes of the English Revolution & Civil War (1603–1646)",
+      "enquiry": "How did Charles I’s Divine Right spark Civil War and forge the New Model Army?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+          "prompt": "Explain the significance of the New Model Army in shifting the balance of power in Britain between 1645 and 1660.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+          "prompt": "How useful is Source A to a historian studying Charles I’s view of monarchy before 1642?",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+          "prompt": "Explain two ways in which barons’ challenges to King John (1215) and Parliament’s challenge to Charles I (1642) were different.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Divine Right vs Parliament",
+          "question": "Why did Charles I lock Parliament out in 1629 over Divine Right?",
+          "digest": "King James I and his son Charles I passionately preached the Divine Right of Kings , believing God alone appointed monarchs and Parliament owed silent obedience. MPs disagreed sharply. Growing wealthier as merchants and…"
+        },
+        {
+          "step": 2,
+          "title": "Ship Money & Religion",
+          "question": "How did Ship Money and Laud’s Scottish war wreck Charles’s personal rule?",
+          "digest": "Understanding the causes of the English Revolution means examining both money and faith during Charles’s personal rule. Blocked from parliamentary grants, Charles revived archaic medieval levies like Ship Money ,…"
+        },
+        {
+          "step": 3,
+          "title": "Grand Remonstrance & Raid",
+          "question": "How did the 1641 Grand Remonstrance and Five Members raid start war?",
+          "digest": "Parliament’s leader John Pym seized control in 1641, executing minister Strafford and banning Ship Money and Star Chamber. Yet MPs split bitterly that autumn after an Irish Catholic rebellion broke out. Pym’s narrow…"
+        },
+        {
+          "step": 4,
+          "title": "The New Model Army",
+          "question": "What made Parliament’s 1645 New Model Army revolutionary?",
+          "digest": "Three years of indecisive battles between amateur county militias frustrated energetic Parliamentarian commanders like Oliver Cromwell . Amateur aristocratic generals hesitated to crush their own king decisively. In…"
+        },
+        {
+          "step": 5,
+          "title": "Naseby Breaks Charles I",
+          "question": "How did victory at Naseby (1645) reshape power by 1646?",
+          "digest": "Four months after formation, the New Model Army faced Charles I’s veteran Cavaliers at the Battle of Naseby on 14 June 1645. While Prince Rupert’s horse rode off plundering baggage wagons, Cromwell’s disciplined…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "King Charles I in Robes of State by Anthony van Dyck (1636)",
+          "provenance": "Full-length court portrait by royal painter Sir Anthony van Dyck during Charles I’s Eleven Years’ Personal Rule,…",
+          "summary": "Anthony van Dyck’s full-length portrait of Charles I in Robes of State (1636), with the crown and orb beside him to project Divine Right majesty (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Archbishop William Laud by Anthony van Dyck (c.1636)",
+          "provenance": "Contemporary oil portrait of Archbishop William Laud in ecclesiastical rochet, painted at Lambeth Palace.",
+          "summary": "Archbishop William Laud (c.1636)—whose \"Beauty of Holiness\" and Scottish Prayer Book provoked war and Parliament’s 1640 return (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Parliamentary Ordinance for Raising & Paying the New Model Army (15 February 1645)",
+          "provenance": "Official ordinance passed by the Lords and Commons imposing regular monthly parish taxation across every Parliamentary…",
+          "summary": "“For the raising and maintaining of an Army of 22,000 horse and foot under Sir Thomas Fairfax: Be it Ordained that monthly sums be taxed and assessed upon every County, City, and parish according to true real estates and personal wealth, to provide constant…"
+        },
+        {
+          "letter": "D",
+          "title": "Captain-General Sir Thomas Fairfax Portrait (c.1645)",
+          "provenance": "Early nineteenth-century equestrian line engraving by Francis Engleheart (after a seventeenth-century painting by…",
+          "summary": "Sir Thomas Fairfax, commander of the 1645 New Model Army under the meritocratic Self-Denying Ordinance (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Parliamentary Petition of Gloucestershire Clubmen & Ordinary Soldiers (1645)",
+          "provenance": "Representative mid-1645 declaration by ordinary west-country farmers (\"Clubmen\") alongside New Model troopers demanding…",
+          "summary": "Clubmen Banner: “If you offer to plunder or take our cattle, be assured we will bid you battle.” / Oliver Cromwell on his New Model troopers (1643–45): “I had rather have a plain russet-coated captain that knows what he fights for, and loves what he knows,…"
+        }
+      ],
+      "vocab": [
+        "Divine Right of Kings",
+        "Ship Money",
+        "John Hampden",
+        "William Laud",
+        "Grand Remonstrance",
+        "Five Members",
+        "New Model Army",
+        "Battle of Naseby",
+        "King John (John Lackland)",
+        "Archbishop Stephen Langton",
+        "Simon de Montfort, Earl of Leicester",
+        "Wat Tyler",
+        "John Ball",
+        "Robert Aske",
+        "King Charles I",
+        "Oliver Cromwell",
+        "John Lilburne (\"Freeborn John\")",
+        "Phillis Wheatley",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "Mary Prince",
+        "William Lovett",
+        "William Cuffay",
+        "Richard Cobden MP",
+        "Sarah Chapman",
+        "Ben Tillett"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "Political Radicalism, Charles I’s Trial & Cromwell’s Commonwealth (1646–1660)",
+      "enquiry": "Why did the English Revolution execute a monarch and spark Leveller democracy—yet end with Restoration in 1660?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+          "prompt": "Explain the significance of the trial and execution of Charles I (1649) in the changing relationship between monarch and people.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+          "prompt": "How useful is Source B to a historian studying why and how Charles I lost his throne and life in 1649?",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+          "prompt": "Explain two ways in which the Peasants’ Revolt (1381) and political radicalism during the Civil War era (1647–1649) were similar.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Putney Debates & Levellers",
+          "question": "What democratic ideas did Levellers argue at the 1647 Putney Debates?",
+          "digest": "Victory in 1646 unleashed the New Model Army and the growth of political radicalism during the Civil War era. Unpaid soldiers elected trooper Agitators and backed London writer John Lilburne and his radical Levellers .…"
+        },
+        {
+          "step": 2,
+          "title": "Diggers & Radical Backlash",
+          "question": "How far did Diggers go in 1649, and why did Cromwell crush them?",
+          "digest": "Even bolder groups blossomed while war raged. In April 1649, former cloth merchant Gerrard Winstanley led peaceful Diggers onto common land at St George’s Hill, Surrey, farming crops without landlords or rent.…"
+        },
+        {
+          "step": 3,
+          "title": "Trial of Charles I",
+          "question": "Why was Charles I put on trial and executed in January 1649?",
+          "digest": "Meanwhile, imprisoned Charles I sparked a brief Second Civil War in 1648 by secretly enlisting Scottish troops. Calling him \"that man of blood\", Colonel Thomas Pride barred conservative MPs in Pride’s Purge (December…"
+        },
+        {
+          "step": 4,
+          "title": "Oliver Cromwell’s Republic",
+          "question": "How did Oliver Cromwell govern Britain during the Commonwealth?",
+          "digest": "Abolishing monarchy and the House of Lords, England became a Commonwealth republic under Oliver Cromwell . After crushing royalists ruthlessly in Ireland and Scotland, Cromwell dismissed corrupt Rump MPs at gunpoint in…"
+        },
+        {
+          "step": 5,
+          "title": "Short & Long-Term Impact",
+          "question": "What was the short and long-term impact of the English Revolution?",
+          "digest": "Weighing the short and long-term impact of the English Revolution exposes sharp contrasts. In the short term, 1660 Restoration brought back bishops, nobles, and King Charles II; regicides were dug up and hanged, and…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "The Putney Debates Transcript: Rainborough vs Ireton (29 October 1647)",
+          "provenance": "Shorthand minutes taken by army secretary William Clarke during the General Council of the Army debate at St Mary’s…",
+          "summary": "Colonel Rainborough: “Really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear that every man that is to live under a government ought first by his own consent to put himself…"
+        },
+        {
+          "letter": "B",
+          "title": "Gerrard Winstanley & The Diggers Memorial at St George’s Hill (1649 / Modern)",
+          "provenance": "Commemorative stone monument on St George’s Hill, Surrey, bearing Gerrard Winstanley’s actual 1649 True Leveller slogan.",
+          "summary": "Memorial bearing Gerrard Winstanley’s 1649 True Leveller (Digger) slogan at St George’s Hill, Surrey (CC BY-SA 2.0)."
+        },
+        {
+          "letter": "C",
+          "title": "The Women’s Petition to the Rump Parliament on Behalf of Imprisoned Levellers (April–May 1649)",
+          "provenance": "Printed petition delivered to Westminster doors by over 10,000 women led by Elizabeth Lilburne and Katherine Chidley…",
+          "summary": "“Have we not an equal share and interest with men in the Commonwealth? We are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionate share in the freedoms of this Commonwealth... Can you think to…"
+        },
+        {
+          "letter": "D",
+          "title": "Oliver Cromwell Leading Cavalry at the Battle of Dunbar (1650)",
+          "provenance": "Victorian oil painting by Andrew Carrick Gow portraying Lord General Oliver Cromwell rallying Commonwealth regiments at…",
+          "summary": "Oliver Cromwell at Dunbar (painted 1886)—military success underpinned his authority as Commonwealth Lord Protector (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Death Warrant of King Charles I (29 January 1649)",
+          "provenance": "Original vellum execution warrant ordered by the High Court of Justice, bearing 59 commissioners’ ink signatures and…",
+          "summary": "Original Death Warrant of Charles I (29 January 1649) bearing fifty-nine judges’ signatures and wax seals (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Levellers",
+        "Putney Debates",
+        "Diggers",
+        "Pride’s Purge",
+        "Commonwealth",
+        "Lord Protector",
+        "Restoration",
+        "Bill of Rights",
+        "King John (John Lackland)",
+        "Archbishop Stephen Langton",
+        "Simon de Montfort, Earl of Leicester",
+        "Wat Tyler",
+        "John Ball",
+        "Robert Aske",
+        "King Charles I",
+        "Oliver Cromwell",
+        "John Lilburne (\"Freeborn John\")",
+        "Phillis Wheatley",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "Mary Prince",
+        "William Lovett",
+        "William Cuffay",
+        "Richard Cobden MP",
+        "Sarah Chapman",
+        "Ben Tillett"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "The American Revolution & Right to Representation (1763–1783)",
+      "enquiry": "Why did British colonists rebel over representation in 1776, and how did losing America reshape reform in Britain?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks + 4 SPaG · 25 mins (AQA Paper 2A Q4)",
+          "prompt": "Has the factor of ideas, including equality, democracy and representation, been the main factor in challenging royal authority between c1170 and 1783? Explain your answer with reference to ideas and other factors.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+          "prompt": "Explain two ways in which the causes of the English Revolution (1642) and the American Revolution (1776) were similar.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+          "prompt": "How useful is Source B to a historian studying relationships between Britain and its American colonies in 1774?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Taxation Without MPs",
+          "question": "Why did the 1765 Stamp Act trigger anger over representation?",
+          "digest": "Victory over France in the 1763 Seven Years’ War left King George III ’s government with staggering £140 million debts. Believing American colonists owed fair payment for British redcoat protection, Parliament passed…"
+        },
+        {
+          "step": 2,
+          "title": "Boston Clashes Escalate",
+          "question": "How did the Boston Massacre and Tea Party wreck relations with Britain?",
+          "digest": "Parliament repealed stamp duties only while passing the Declaratory Act insisting London still held absolute authority to tax America. New import tariffs poisoned the relationship between the government and people even…"
+        },
+        {
+          "step": 3,
+          "title": "From Protest to War",
+          "question": "How did Lexington and Thomas Paine’s Common Sense spark independence?",
+          "digest": "Fighting broke out in April 1775 at Lexington and Concord when redcoats marched to seize colonial gunpowder stores. Yet even then, most American leaders hoped to reconcile with George III while ditching Parliament’s…"
+        },
+        {
+          "step": 4,
+          "title": "Independence & Paris Treaty",
+          "question": "How did the colonies win independence by the 1783 Treaty of Paris?",
+          "digest": "On 4 July 1776 , Congress adopted Thomas Jefferson’s Declaration of Independence . It proclaimed unalienable rights to \"Life, Liberty, and the Pursuit of Happiness\" even while southern slavery survived. General George…"
+        },
+        {
+          "step": 5,
+          "title": "Impact on Britain",
+          "question": "What was the impact and significance of the American Revolution for Britain?",
+          "digest": "Assessing the impact and significance of the American Revolution highlights fierce shockwaves inside Britain itself. Humiliated in Parliament, King George III abandoned direct personal meddling in choosing prime…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Colonial Newspaper Woodcut: 'This is the Place to affix the STAMP' (1765)",
+          "provenance": "Front-page satirical emblem printed by William Bradford in The Pennsylvania Journal (31 October 1765) mocking the…",
+          "summary": "William Bradford’s October 1765 skull-and-crossbones emblem printed in The Pennsylvania Journal where the British Stamp Act tax stamp belonged (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "\"The Able Doctor, or America Swallowing the Bitter Draught\" Cartoon (1774)",
+          "provenance": "London satirical etching engraved by Paul Revere / The London Magazine (May 1774) criticising Lord North’s Intolerable…",
+          "summary": "1774 London satire condemning Lord North’s Intolerable Acts against Boston as violent tyranny (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Phillis Wheatley’s Letter to Samson Occom on Liberty & Slavery (11 February 1774)",
+          "provenance": "Published letter by enslaved Boston African poet Phillis Wheatley (freed shortly before; first published Black author…",
+          "summary": "“I must ask you, Reverend Sir, how well those Patriots act who preach liberty with one breath while holding human brothers in chains! How well the Cry for Liberty, and the reverse Disposition for the Exercise of oppressive Power over others agree—in every…"
+        },
+        {
+          "letter": "D",
+          "title": "Official Signed Parchment & Wax Seals of the Definitive Treaty of Paris (3 September 1783)",
+          "provenance": "Original final signature page (Article 10th) of the Definitive Treaty of Peace signed and stamped with crimson wax…",
+          "summary": "Signed final parchment leaf of the 1783 Treaty of Paris with red wax seals of David Hartley, John Adams, Benjamin Franklin, and John Jay (US National Archives, PD)."
+        },
+        {
+          "letter": "E",
+          "title": "Stamp Act Repeal Commemorative Teapot (\"Stamp Act Repeal’d\", c.1766)",
+          "provenance": "Lead-glazed Staffordshire creamware teapot exported to America after Parliament repealed the Stamp Act in March 1766…",
+          "summary": "1766 Staffordshire teapot celebrating Stamp Act repeal—proving British industrialists pressed Parliament to retreat (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Stamp Act",
+        "Representation",
+        "Boston Massacre",
+        "Boston Tea Party",
+        "Thomas Paine",
+        "Declaration of Independence",
+        "Yorktown",
+        "Treaty of Paris",
+        "King John (John Lackland)",
+        "Archbishop Stephen Langton",
+        "Simon de Montfort, Earl of Leicester",
+        "Wat Tyler",
+        "John Ball",
+        "Robert Aske",
+        "King Charles I",
+        "Oliver Cromwell",
+        "John Lilburne (\"Freeborn John\")",
+        "Phillis Wheatley",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "Mary Prince",
+        "William Lovett",
+        "William Cuffay",
+        "Richard Cobden MP",
+        "Sarah Chapman",
+        "Ben Tillett"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "Radical Protest & the Great Reform Act of 1832 (1789–1867)",
+      "enquiry": "Did the 1832 Great Reform Act bring genuine democracy to Britain, or merely protect wealthy elites from revolution?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+          "prompt": "Explain the significance of the Great Reform Act (1832) in the development of parliamentary democracy in Britain.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+          "prompt": "How useful is Source A to a historian studying radical protest and government reactions in 1819?",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+          "prompt": "Explain two ways in which radical protest before the Great Reform Act (1832) and the Peasants’ Revolt (1381) were similar.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Old Corruption & War Fear",
+          "question": "Why did Britain’s pre-1832 Parliament spark anger after 1789?",
+          "digest": "Before 1832, Britain’s Parliament looked frozen inside the Middle Ages. Fewer than four hundred thousand wealthy landowners could vote, casting ballots openly in public without a secret ballot. Notorious rotten boroughs…"
+        },
+        {
+          "step": 2,
+          "title": "Peterloo Massacre",
+          "question": "What happened at Peterloo in 1819, and how did government react?",
+          "digest": "Hunger and banned assemblies fuelled waves of peaceful radical protest after 1815. Journalist William Cobbett slashed his Political Register price to two pence, reaching thousands of cottages, while popular speakers…"
+        },
+        {
+          "step": 3,
+          "title": "Reform Crisis & Bristol",
+          "question": "How did Political Unions and 1831 riots push Earl Grey to reform?",
+          "digest": "Pressure returned irresistibly in 1830 after France toppled its king cleanly and Earl Grey formed Britain’s first Whig government committed to reform. Thomas Attwood’s Birmingham Political Union deliberately united rich…"
+        },
+        {
+          "step": 4,
+          "title": "Great Reform Act Terms",
+          "question": "Who gained and who missed out under the 1832 Great Reform Act?",
+          "digest": "Passed in June 1832, the Great Reform Act, causes and impact permanently broke aristocratic control over rotten boroughs. Fifty-six tiny seats like Old Sarum lost every MP, and thirty small boroughs lost one seat. In…"
+        },
+        {
+          "step": 5,
+          "title": "Further Reform & 1867 Act",
+          "question": "Why did 1832 make further reform culminating in 1867 inevitable?",
+          "digest": "Whig leaders hoped 1832 would be a \"final\" boundary locking workers out permanently. Instead, it shattered the myth that Parliament could never be rebuilt—making further reform inevitable. Once middle-class merchants…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "William Cobbett, Author of the Political Register (Contemporary Satire / Portrait)",
+          "provenance": "Contemporary etching of radical journalist William Cobbett seated calmly with his signature after launching the…",
+          "summary": "William Cobbett, publisher of the twopenny Political Register and newly elected MP for Oldham in 1832 (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Archival Engraving: \"A Dreadful Scene at Manchester, 16 August 1819\" (Peterloo)",
+          "provenance": "Contemporary broadside print published in London (1819) showing Manchester Yeomanry attacking women, children, and…",
+          "summary": "1819 broadside engraving of the Peterloo Massacre showing women protesters alongside mounted cavalry (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "1831 Ordnance Survey Boundary Map of Newly Created Birmingham Borough",
+          "provenance": "Official Boundary Commission map surveyed by Lt. Robert Dawson RE in 1831 to carve out Birmingham’s new two-MP…",
+          "summary": "Official 1831 Boundary Commission map carving out Birmingham’s first parliamentary constituency (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Sheffield Typographical Society Broadside Celebrating the 1832 Reform Act (June 1832)",
+          "provenance": "Decorative printed broadside struck during Sheffield’s public procession on 18 June 1832 celebrating Sheffield winning…",
+          "summary": "Sheffield Typographical Society broadside printed live during Sheffield’s June 1832 Reform Bill parade (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Mary Fildes’s Eyewitness Account of the Manchester Female Reform Society at Peterloo (1819)",
+          "provenance": "Eyewitness statement and courtroom record by Mary Fildes, President of the Manchester Female Reform Society, who stood…",
+          "summary": "“We came in our white dresses bearing silk banners reading ‘Annual Parliaments, Universal Suffrage’ to show peaceful mothers stood with our husbands for bread and liberty. Without warning, the yeomanry cavalry slashed my silk dress and struck women and…"
+        }
+      ],
+      "vocab": [
+        "Rotten Boroughs",
+        "Corn Laws",
+        "Peterloo Massacre",
+        "William Cobbett",
+        "Six Acts",
+        "Birmingham Political Union",
+        "Great Reform Act",
+        "Second Reform Act",
+        "King John (John Lackland)",
+        "Archbishop Stephen Langton",
+        "Simon de Montfort, Earl of Leicester",
+        "Wat Tyler",
+        "John Ball",
+        "Robert Aske",
+        "King Charles I",
+        "Oliver Cromwell",
+        "John Lilburne (\"Freeborn John\")",
+        "Phillis Wheatley",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "Mary Prince",
+        "William Lovett",
+        "William Cuffay",
+        "Richard Cobden MP",
+        "Sarah Chapman",
+        "Ben Tillett"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "Chartism: Causes, Actions & Democratic Legacy (1836–1850s)",
+      "enquiry": "Why did Chartism fail by 1848 yet see five of its Six Points become British law?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+          "prompt": "How useful is Source B to a historian studying the nature and scale of Chartism in 1848?",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+          "prompt": "Explain the significance of Chartism in the development of democracy in Britain.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+          "prompt": "Explain two ways in which the Peasants’ Revolt (1381) and Chartism (1838–1848) were similar.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Why Workers Turned Chartist",
+          "question": "Which economic and political frustrations drove Chartism’s rise by 1838?",
+          "digest": "Tracing Chartism, causes, actions and impact begins with sharp working-class betrayal after 1832. Once £10 middle-class voters entered Parliament, Whig MPs passed the hated 1834 Poor Law Amendment Act , shutting outdoor…"
+        },
+        {
+          "step": 2,
+          "title": "Moral vs Physical Force",
+          "question": "What were the Six Points, and how did Chartists split on tactics?",
+          "digest": "Mass support surged behind the Charter’s Six Points : universal male votes, secret ballots, ending MP property rules, paying MPs, equal seats, and annual Parliaments. Crucially, Chartist leaders split furiously over…"
+        },
+        {
+          "step": 3,
+          "title": "Petitions & Newport Rising",
+          "question": "Why did the 1839 Newport Rising and 1842 Petition fail to move MPs?",
+          "digest": "In July 1839, Chartists wheeled a massive scroll bearing 1.28 million signatures into Parliament—only for MPs to laugh and vote it down 235–46. Days later, frustration exploded into armed insurrection when John Frost…"
+        },
+        {
+          "step": 4,
+          "title": "Kennington Common 1848",
+          "question": "What happened at Kennington Common and to William Cuffay in 1848?",
+          "digest": "As democratic revolutions toppled kings across Europe in 1848, Chartism staged one final dramatic surge. Feargus O’Connor summoned supporters to Kennington Common in London on 10 April 1848 to carry a third petition…"
+        },
+        {
+          "step": 5,
+          "title": "Short & Long-Term Impact",
+          "question": "Why did Chartism fail by 1850 yet win five of six points by 1918?",
+          "digest": "In the short term, Chartism collapsed quickly after 1848. Divided tactics between Moral and Physical Force combined with 1850s Victorian prosperity and O’Connor’s failed Land Plan to sap energy. Peel and Russell’s…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Engraved Stone Memorial Carving the 1838 People’s Charter Points (Newport)",
+          "provenance": "Public monument stone steps in Newport, South Wales, inscribing Points 1 and 2 of William Lovett’s 1838 People’s…",
+          "summary": "Chartist memorial in Newport carving Points 1 and 2 of the 1838 People’s Charter (CC BY-SA 3.0)."
+        },
+        {
+          "letter": "B",
+          "title": "Feargus O’Connor & The Northern Star Perspective (1847–1848)",
+          "provenance": "Engraved portrait of Irish Chartist leader Feargus O’Connor MP—elected to Parliament for Nottingham in 1847 as…",
+          "summary": "Feargus O’Connor MP (1794–1855)—fiery Northern Star editor whose Physical Force rhetoric thrilled crowds yet split Chartism (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Female Chartists of Sheffield & Yorkshire Mill Workers’ Petition Statement (1839–1851)",
+          "provenance": "Joint working-class voice from the Manchester Female Chartists (1839) and the 1851 Sheffield Female Political…",
+          "summary": "“Fellow Countrywomen: Are we not half the nation, taxed on our bread, sugar, and soap? We demand universal suffrage not only for our husbands and sons, but the day will come when women too shall claim equal political citizenship alongside working men.”"
+        },
+        {
+          "letter": "D",
+          "title": "Early Daguerreotype Photograph of the Kennington Common Chartist Rally (10 April 1848)",
+          "provenance": "One of the earliest political crowd photographs ever taken—captured by William Kilburn on Kennington Common, South…",
+          "summary": "William Kilburn’s 10 April 1848 daguerreotype of the Kennington Common Chartist meeting—world’s first crowd protest photo (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "William Cuffay’s Courtroom Defence Speech at the Old Bailey (September 1848)",
+          "provenance": "Recorded speech to the Central Criminal Court, Old Bailey, by Black London tailor William Cuffay (son of an enslaved St…",
+          "summary": "“I ask no pity of you; I demand only justice. I say you have packed this jury against me to crush the cause of the working man. My father was a slave, and I have stood alongside my fellow English tradesmen for the People’s Charter; I am not ashamed to suffer…"
+        }
+      ],
+      "vocab": [
+        "Poor Law Amendment Act",
+        "People’s Charter",
+        "Moral Force",
+        "Physical Force",
+        "Newport Rising",
+        "Kennington Common",
+        "William Cuffay",
+        "Secret Ballot",
+        "King John (John Lackland)",
+        "Archbishop Stephen Langton",
+        "Simon de Montfort, Earl of Leicester",
+        "Wat Tyler",
+        "John Ball",
+        "Robert Aske",
+        "King Charles I",
+        "Oliver Cromwell",
+        "John Lilburne (\"Freeborn John\")",
+        "Phillis Wheatley",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "Mary Prince",
+        "William Lovett",
+        "Richard Cobden MP",
+        "Sarah Chapman",
+        "Ben Tillett",
+        "Princess Sophia Duleep Singh"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "Campaigning Groups: Anti-Slavery, Anti-Corn Law & Social Reform (1787–1875)",
+      "enquiry": "Why did single-issue campaigning groups succeed where violent protests often failed in nineteenth-century Britain?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+          "prompt": "Explain two ways in which the Anti-Slavery movement (1787–1833) and the Anti-Corn Law League (1838–1846) were similar.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+          "prompt": "How useful is Source A to a historian studying the methods and public impact of the Anti-Slavery movement?",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+          "prompt": "Explain the significance of the factory reformers in improving working conditions in Britain.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Anti-Slavery Movement",
+          "question": "Which methods helped the Anti-Slavery movement win 1807 and 1833 Acts?",
+          "digest": "Between 1787 and 1875, peaceful campaigning groups reshaped Britain through focused protest and lasting change. First came the Anti-Slavery movement , led jointly by Black survivors and British Quakers. Formerly…"
+        },
+        {
+          "step": 2,
+          "title": "Anti-Corn Law League",
+          "question": "Why did Cobden and Bright’s Anti-Corn Law League succeed in 1846?",
+          "digest": "While Chartists battled rejection in London, Manchester mill owners Richard Cobden and John Bright launched the Anti-Corn Law League in 1838. Their clear single goal was repealing 1815 grain tariffs that kept bread…"
+        },
+        {
+          "step": 3,
+          "title": "Factory Reformers",
+          "question": "How did Lord Shaftesbury and factory reformers protect women and children?",
+          "digest": "Ironically, some anti-Corn Law mill bosses fought stubbornly against factory reformers trying to shorten sixteen-hour textile shifts for young children. Yorkshire Tory activist Richard Oastler shocked newspapers by…"
+        },
+        {
+          "step": 4,
+          "title": "Social Reformers",
+          "question": "How did Elizabeth Fry and Edwin Chadwick change prisons and public health?",
+          "digest": "Driven by Christian charity and empirical evidence, nineteenth-century social reformers reshaped daily urban life. Visiting London’s filthy Newgate Gaol in 1813, Quaker Elizabeth Fry found three hundred ragged women and…"
+        },
+        {
+          "step": 5,
+          "title": "Why Campaigns Won",
+          "question": "Why did focused campaigning groups win change where Chartism stalled?",
+          "digest": "Comparing all four campaigning groups highlights both their shared methods and their wide impact across Victorian Britain. Unlike 1839 Newport Chartists who threatened MPs with revolution, these reformers relied on…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Title Page of The History of Mary Prince, A West Indian Slave (London, 1831)",
+          "provenance": "First British narrative of an enslaved Black woman published in London in 1831, dictated by Mary Prince while working…",
+          "summary": "1831 London title page of Mary Prince’s narrative—whose eyewitness testimony shattered pro-slavery defences before 1833 emancipation (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "James Gillray Cartoon: \"The Anti-Saccharrites, or John Bull and his Family leaving off Sugar\" (1792)",
+          "provenance": "London satirical hand-coloured etching by James Gillray (27 March 1792) poking fun at King George III’s family drinking…",
+          "summary": "Gillray’s 1792 Anti-Saccharrites cartoon—proving the anti-slavery sugar boycott hit top royal circles (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Elizabeth Cooper’s Testimony to Sadler’s Parliamentary Factory Committee (1832)",
+          "provenance": "Official parliamentary Select Committee evidence given by a young Yorkshire textile worker to MP Michael Sadler and…",
+          "summary": "Question: “At what age did you begin working in a flax mill?” / Elizabeth Cooper: “At ten years old. We went at five in the morning and worked till nine at night, with only forty minutes for dinner—sixteen hours standing, strapped with a leather belt if we…"
+        },
+        {
+          "letter": "D",
+          "title": "Elizabeth Fry Reading to Women Prisoners in Newgate Gaol (Engraving after Jerry Barrett)",
+          "provenance": "Historical engraving after Jerry Barrett’s painting depicting Quaker reformer Elizabeth Fry visiting overcrowded…",
+          "summary": "Elizabeth Fry visiting Newgate Gaol—whose calm grassroots model inspired Britain’s 1823 Gaols Act (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Elizabeth Heyrick, Immediate, Not Gradual Abolition (1824 Pamphlet Cover)",
+          "provenance": "1824 first edition pamphlet published anonymously in London by Leicester Quaker campaigner Elizabeth Heyrick…",
+          "summary": "Elizabeth Heyrick’s 1824 pamphlet Immediate, Not Gradual Abolition—challenging gradualist male MPs to end slavery immediately (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Olaudah Equiano",
+        "Mary Prince",
+        "Elizabeth Heyrick",
+        "Anti-Corn Law League",
+        "Lord Shaftesbury",
+        "1833 Factory Act",
+        "Elizabeth Fry",
+        "Edwin Chadwick",
+        "King John (John Lackland)",
+        "Archbishop Stephen Langton",
+        "Simon de Montfort, Earl of Leicester",
+        "Wat Tyler",
+        "John Ball",
+        "Robert Aske",
+        "King Charles I",
+        "Oliver Cromwell",
+        "John Lilburne (\"Freeborn John\")",
+        "Phillis Wheatley",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "William Lovett",
+        "William Cuffay",
+        "Richard Cobden MP",
+        "Sarah Chapman",
+        "Ben Tillett",
+        "Princess Sophia Duleep Singh"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "Workers’ Movements & Trade Unionism (1824–1900)",
+      "enquiry": "How did trade unionism survive Tolpuddle’s defeat to win national recognition through Matchgirls and Dockers by 1889?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks + 4 SPaG · 25 mins (AQA Paper 2A Q4)",
+          "prompt": "Has communication been the main factor in the development of protest and workers’ rights between c1789 and 1900? Explain your answer with reference to communication and other factors.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+          "prompt": "Explain the significance of New Unionism, including the match girls’ and dockers’ strikes, in the development of workers’ rights.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+          "prompt": "How useful is Source E to a historian studying why the 1889 Great Dock Strike succeeded?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Early Unions & GNCTU",
+          "question": "Why did Robert Owen launch the GNCTU in 1834, and why did it fail?",
+          "digest": "Tracing Workers movements reveals how hard ordinary labourers fought merely to bargain collectively. Fearing French revolution, Tory MPs banned all unions via the 1799–1800 Combination Acts . Following Francis Place’s…"
+        },
+        {
+          "step": 2,
+          "title": "Tolpuddle Martyrs",
+          "question": "Why were the Tolpuddle Martyrs transported, and how did unions win pardons?",
+          "digest": "Days after Owen formed the GNCTU, rural despair struck in Dorset. Having had weekly pay cut from nine shillings down to seven, Methodist preacher George Loveless and five Tolpuddle farm labourers formed the Friendly…"
+        },
+        {
+          "step": 3,
+          "title": "New Model Unions",
+          "question": "How did New Model Unions win legal rights by 1875, yet who missed out?",
+          "digest": "Learning from 1834 defeats, skilled engineers, carpenters, and printers pivoted toward cautious New Model Unions after 1850, led by the Amalgamated Society of Engineers (ASE) in 1851. Instead of planning general…"
+        },
+        {
+          "step": 4,
+          "title": "Match Girls & Dockers’ Strikes",
+          "question": "How did the 1888 match girls’ and 1889 dockers’ strikes launch New Unionism?",
+          "digest": "Everything burst open in the late 1880s through militant new unionism —specifically the famous match girls’ and dockers’ strikes . In July 1888, 1,400 young women at Bow’s Bryant & May match factory walked out led by…"
+        },
+        {
+          "step": 5,
+          "title": "Impact of Trade Unionism",
+          "question": "What impact did late nineteenth-century trade unionism have by 1900?",
+          "digest": "Assessing the development of trade unionism and its impact by 1900 reveals a dramatic leap in working-class confidence. Within three years of the 1888–89 strikes, national union membership doubled toward two million as…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "George Loveless’s Courtroom Address & Convict Ship Poem (March 1834)",
+          "provenance": "Written notes dropped in court and recorded in George Loveless’s 1837 memoir The Victims of Whiggery after returning…",
+          "summary": "“My Lord, if we have violated any law, it was not done intentionally: we have injured no man’s reputation, character, person or property; we were uniting together to preserve ourselves, our wives, and our children from utter degradation and starvation. / God…"
+        },
+        {
+          "letter": "B",
+          "title": "Gravestone Memorial of Tolpuddle Martyrs’ Leader George Loveless & Wife Elizabeth (1874)",
+          "provenance": "Carved marble twin-oval headstone at Siloam Cemetery, London, Ontario, recording George Loveless (died 6 May 1874, aged…",
+          "summary": "Gravestone of George Loveless (d. 1874) and Elizabeth Loveless at Siloam Cemetery, Ontario—blacklisted Dorset unionists who emigrated after 1836 pardons (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Original 1888 Bryant & May Matchgirls Strike Register Ledger (Bow, East London)",
+          "provenance": "Handwritten strike-fund ledger compiled in July 1888 recording Bow matchgirls’ names, addresses, marital status, and…",
+          "summary": "Handwritten July 1888 Bryant & May Matchgirls strike register showing actual weekly wages of 4s 8d–7s 1d (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Bryant & May \"Pearl\" & \"Special Safety Match\" Boxes (Wellcome Collection, c.1890)",
+          "provenance": "Surviving nineteenth-century London matchboxes manufactured by Bryant & May distinguishing cheap toxic white-phosphorus…",
+          "summary": "Bryant & May matchboxes (Wellcome, CC BY 4.0)—showing safe non-poisonous matches existed while workers suffered phossy jaw."
+        },
+        {
+          "letter": "E",
+          "title": "South Side Central Strike Committee General Manifesto (London Dock Strike, 10 September 1889)",
+          "provenance": "Original printed strike poster issued from Deptford on 10 September 1889 setting out dockers’, stevedores’, and…",
+          "summary": "South Side Central Strike Committee Manifesto (10 Sept 1889) signed by Ben Tillett, John Burns, and Tom Mann (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Combination Acts",
+        "Grand National Consolidation Trades Union (GNCTU)",
+        "Tolpuddle Martyrs",
+        "New Model Unions",
+        "1871 Trade Union Act",
+        "New Unionism",
+        "Dockers’ Tanner",
+        "Labour Representation Committee",
+        "King John (John Lackland)",
+        "Archbishop Stephen Langton",
+        "Simon de Montfort, Earl of Leicester",
+        "Wat Tyler",
+        "John Ball",
+        "Robert Aske",
+        "King Charles I",
+        "Oliver Cromwell",
+        "John Lilburne (\"Freeborn John\")",
+        "Phillis Wheatley",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "Mary Prince",
+        "William Lovett",
+        "William Cuffay",
+        "Richard Cobden MP",
+        "Sarah Chapman",
+        "Ben Tillett"
+      ]
+    },
+    {
+      "id": "lesson_13",
+      "index": 12,
+      "title": "Women’s Rights: Suffragists, Suffragettes & the Vote (1897–1928)",
+      "enquiry": "Why did women finally win equal voting rights by 1928 after decades of peaceful and militant protest?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+          "prompt": "How useful is Source A to a historian studying opposition and reactions to the campaign for women’s suffrage before 1914?",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+          "prompt": "Explain the significance of the Pankhursts in the development of women’s rights in Britain.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Why Women Wanted the Vote",
+          "question": "What legal and workplace inequalities pushed women to demand the vote by 1900?",
+          "digest": "By 1900, British law treated women as second-class citizens inside the home and workplace. Even after the 1882 Married Women’s Property Act allowed wives to keep their own earnings, women still could not vote in general…"
+        },
+        {
+          "step": 2,
+          "title": "Peaceful NUWSS Suffragist Methods",
+          "question": "How did Millicent Fawcett’s NUWSS campaign for women’s suffrage?",
+          "digest": "In 1897, Millicent Garrett Fawcett united local societies into the National Union of Women’s Suffrage Societies (NUWSS) , known as the Suffragists . Rejecting violence, Fawcett relied on patient constitutional lobbying…"
+        },
+        {
+          "step": 3,
+          "title": "Pankhursts & Militant Suffragettes",
+          "question": "Why did the Pankhursts launch militant \"Deeds, not words\" tactics?",
+          "digest": "Frustrated by forty years of polite failure, Emmeline Pankhurst and daughters Christabel and Sylvia founded the Women’s Social and Political Union (WSPU) in Manchester in 1903. Adopting the sharp motto \"Deeds, not…"
+        },
+        {
+          "step": 4,
+          "title": "Police Repression & Hunger Strikes",
+          "question": "How did the government respond to Suffragette protests and hunger strikes?",
+          "digest": "Parliament and police responses hardened fiercely against WSPU unrest. On \"Black Friday\" in November 1910, mounted officers battered protesting women outside Parliament for six hours. Inside Holloway Prison,…"
+        },
+        {
+          "step": 5,
+          "title": "War Effort, 1918 & 1928 Acts",
+          "question": "Why did women finally win the vote in 1918 and full equality in 1928?",
+          "digest": "When the First World War erupted in August 1914, key individuals like Fawcett and Emmeline Pankhurst paused suffrage campaigns to back Britain’s war effort. Close to one million women replaced conscripted men inside…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Punch Magazine Cartoon: \"The Suffragette that Knew Jiu-Jitsu. The Arrest\" (6 July 1910)",
+          "provenance": "Satirical cartoon drawn by Arthur Wallis Mills for Punch (6 July 1910), portraying a lone suffragette flinging…",
+          "summary": "Punch cartoon by Arthur Wallis Mills (6 July 1910) ridiculing Suffragette self-defence clashes with London police (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "London Funeral Cortege of Emily Wilding Davison Carrying \"Fight On\" Banner (14 June 1913)",
+          "provenance": "Press photograph showing five thousand white-clad suffragettes marching behind Emily Davison’s hearse through central…",
+          "summary": "Funeral cortege of Emily Wilding Davison in London (14 June 1913) flanked by five thousand white-clad suffragettes (IWM / PD)."
+        },
+        {
+          "letter": "C",
+          "title": "Lancashire Seamstress & Suffragette Hannah Mitchell on Working-Class Protest (1906)",
+          "provenance": "Extract from the autobiography of Lancashire tailoress and Ashton-under-Lyne WSPU organiser Hannah Mitchell, recalling…",
+          "summary": "I soon found that a lot of the talk about \"no sex war\" and equal comradeship fell heavily upon working women. Rich ladies could pay servants to cook Sunday dinner while they went to prison; for me, coming out of Strangeways Gaol meant scrubbing floors, baking…"
+        },
+        {
+          "letter": "D",
+          "title": "Silver WSPU Hunger Strike Medal Awarded to Helen MacRae (\"For Valour\", 1912)",
+          "provenance": "Original silver-and-enamel medal struck by Toye and Co. for the WSPU in 1912, engraved \"Fed by Force 1912\" on the…",
+          "summary": "Helen MacRae’s 1912 WSPU Hunger Strike Medal in silk presentation box, engraved \"Fed by Force 1912\" (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Official Ministry of Munitions Photograph: \"Canary Girls\" Filling Artillery Shells at Chilwell (1917)",
+          "provenance": "Official wartime British government photograph at National Shell Filling Factory No. 6, Chilwell, Nottinghamshire…",
+          "summary": "Female munitions workers guiding heavy artillery shells at Chilwell Filling Factory, 1917 (Imperial War Museum, Public Domain)."
+        }
+      ],
+      "vocab": [
+        "NUWSS (Suffragists)",
+        "WSPU (Suffragettes)",
+        "Millicent Garrett Fawcett",
+        "Emmeline Pankhurst",
+        "Cat and Mouse Act",
+        "Emily Wilding Davison",
+        "1918 Representation of the People Act",
+        "1928 Equal Franchise Act",
+        "King John (John Lackland)",
+        "Archbishop Stephen Langton",
+        "Simon de Montfort, Earl of Leicester",
+        "Wat Tyler",
+        "John Ball",
+        "Robert Aske",
+        "King Charles I",
+        "Oliver Cromwell",
+        "John Lilburne (\"Freeborn John\")",
+        "Phillis Wheatley",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "Mary Prince",
+        "William Lovett",
+        "William Cuffay",
+        "Richard Cobden MP",
+        "Sarah Chapman",
+        "Ben Tillett"
+      ]
+    },
+    {
+      "id": "lesson_14",
+      "index": 13,
+      "title": "Women’s Rights: Progress Towards Equality (1945–Present)",
+      "enquiry": "How far did women achieve equality during the second half of the 20th century?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+          "prompt": "Explain the significance of the 1968 Ford strike in progress towards equality for women in Britain.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+          "prompt": "Compare the campaigns for women’s suffrage between 1897 and 1928 with the campaigns for women’s equality from the 1960s to the 1980s. In what ways were they similar?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Post-War Legal & Workplace Gaps",
+          "question": "Why did winning votes fail to give British women economic equality by the 1960s?",
+          "digest": "Winning equal voting rights in 1928 did not give British women equal treatment at work, bank counters, or home after 1945. During the Second World War, women again ran farms, anti-aircraft batteries, and aircraft…"
+        },
+        {
+          "step": 2,
+          "title": "Ford Dagenham Sewing Machinists Strike",
+          "question": "How did 187 Ford Dagenham sewing machinists trigger national equal-pay reform?",
+          "digest": "Everything sharpened in June 1968 when 187 female sewing machinists at Ford’s giant car plant in Dagenham walked out on strike. Ford had regraded their demanding car-seat upholstery stitching as \"unskilled\" Grade B…"
+        },
+        {
+          "step": 3,
+          "title": "Landmark 1970s Equality Laws",
+          "question": "What rights did the 1970 Equal Pay and 1975 Sex Discrimination Acts guarantee?",
+          "digest": "Shocked into urgency by Dagenham, Barbara Castle steered Parliament’s landmark Equal Pay Act (1970) onto the statute book, coming fully into force in 1975. For the first time in British history, employers were legally…"
+        },
+        {
+          "step": 4,
+          "title": "Grassroots Feminist Protest Movements",
+          "question": "How did Women’s Liberation, refuges, and Greenham Common widen equality?",
+          "digest": "Outside Parliament, the Women’s Liberation Movement turned private struggles into political action. Over six hundred activists attended its 1970 Oxford conference to launch four bold demands: equal pay, equal education…"
+        },
+        {
+          "step": 5,
+          "title": "Top Offices & Remaining Gaps",
+          "question": "Why do historians judge female equality by 2000 as progress yet unfinished?",
+          "digest": "Political milestones accelerated rapidly after 1979. Margaret Thatcher became Britain’s first female Prime Minister in 1979, and Betty Boothroyd became the first female Commons Speaker in 1992. Hundreds of women MPs…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Ford Dagenham Manufacturing Complex Exterior, East London (May 1973)",
+          "provenance": "Contemporary architectural photograph showing Ford Motor Company’s massive Thameside car factory at Dagenham in May…",
+          "summary": "Ford Motor Company complex at Dagenham (1973), flagship plant brought to a standstill by 187 female machinists in June 1968 (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "1968 Ford Dagenham Sewing Machinists Strike Testimony (Rose Boland & Shop Stewards)",
+          "provenance": "Collective account recorded from Ford Dagenham sewing machinists and shop steward Rose Boland describing their June…",
+          "summary": "For years we stitched heavy car-seat covers requiring real training and speed, yet the company dumped us in Grade B alongside unskilled sweepers on fifteen percent less pay than men nearby. Nobody took notices seriously until our sewing machines stopped.…"
+        },
+        {
+          "letter": "C",
+          "title": "Key Clauses of the Sex Discrimination Act 1975 (Statute Extract)",
+          "provenance": "Official Parliamentary statute enacted on 12 November 1975 alongside the full enforcement of the 1970 Equal Pay Act.",
+          "summary": "Section 1 & 6 (Summary): A person discriminates against a woman if, on the ground of her sex, he treats her less favourably than he treats or would treat a man, or treats a married person less favourably than an unmarried person of the same sex in hiring,…"
+        },
+        {
+          "letter": "D",
+          "title": "\"Embrace the Base\" Peace Chain at RAF Greenham Common (12 December 1982)",
+          "provenance": "Photograph taken on 12 December 1982 along the perimeter fence of RAF Greenham Common, Berkshire, during the…",
+          "summary": "Women protesters in heavy winter coats gathered beside the muddy barbed-wire perimeter fence with wool strands strung across at RAF Greenham Common, 12 Dec 1982 (Geograph, CC BY-SA 2.0)."
+        },
+        {
+          "letter": "E",
+          "title": "Founding Manifesto: Women’s Liberation Conference Four Demands (Oxford, 1970)",
+          "provenance": "Statement adopted by over six hundred activists at Britain’s first National Women’s Liberation Conference at Ruskin…",
+          "summary": "We demand: 1. Equal pay now. 2. Equal education and job opportunities. 3. Free contraception and abortion on demand. 4. Free 24-hour nurseries. Even with equal pay laws on paper, how can a mother enter an equal career if every workplace assumes only women…"
+        }
+      ],
+      "vocab": [
+        "Ford Dagenham Strike",
+        "Barbara Castle",
+        "Equal Pay Act (1970)",
+        "Sex Discrimination Act (1975)",
+        "Women’s Liberation Movement",
+        "Erin Pizzey",
+        "Greenham Common",
+        "Betty Boothroyd",
+        "King John (John Lackland)",
+        "Archbishop Stephen Langton",
+        "Simon de Montfort, Earl of Leicester",
+        "Wat Tyler",
+        "John Ball",
+        "Robert Aske",
+        "King Charles I",
+        "Oliver Cromwell",
+        "John Lilburne (\"Freeborn John\")",
+        "Phillis Wheatley",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "Mary Prince",
+        "William Lovett",
+        "William Cuffay",
+        "Richard Cobden MP",
+        "Sarah Chapman",
+        "Ben Tillett"
+      ]
+    },
+    {
+      "id": "lesson_15",
+      "index": 14,
+      "title": "Workers’ Rights: The 1926 General Strike & Trade Union Reform",
+      "enquiry": "Why did the 1926 General Strike fail before Margaret Thatcher’s late 20th-century union reforms?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q1)",
+          "prompt": "How useful is Source A to a historian studying why the 1926 General Strike failed?",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q3)",
+          "prompt": "Compare the 1926 General Strike with late 20th-century trade union disputes. In what ways were they similar?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Coal Crisis & Red Friday",
+          "question": "Why did coal disputes trigger the 1926 General Strike despite Red Friday?",
+          "digest": "By 1925, Britain’s traditional coal industry faced falling exports and bitter industrial conflict. Mine owners insisted that staying competitive meant slashing miners’ pay by thirteen percent and lengthening shifts.…"
+        },
+        {
+          "step": 2,
+          "title": "Nine Days of National Stoppage",
+          "question": "What actions took place during the nine days of the 1926 General Strike?",
+          "digest": "On 4 May 1926, over 1.7 million railwaymen, dockers, bus crews, steelworkers, and printers struck in solidarity with locked-out coal miners. Britain’s trains, ports, and newspapers halted overnight. Anxious to avoid…"
+        },
+        {
+          "step": 3,
+          "title": "Propaganda & 1927 Union Limits",
+          "question": "How did the government react to defeat unions in 1926–1927?",
+          "digest": "Control over news and communications proved decisive during the nine-day showdown. Chancellor Winston Churchill edited the government’s strident daily newspaper, The British Gazette , branding strikers constitutional…"
+        },
+        {
+          "step": 4,
+          "title": "1970s Militancy & Grunwick Strike",
+          "question": "How did 1970s strikes—from miners to Grunwick—shape public views of unions?",
+          "digest": "Between 1945 and 1978, British union power peaked as membership reached thirteen million. National strikes by Arthur Scargill’s Yorkshire miners toppled Conservative Prime Minister Edward Heath’s power-sharing…"
+        },
+        {
+          "step": 5,
+          "title": "Thatcher Reforms & 1984–85 Miners",
+          "question": "How did Thatcher’s reforms and the 1984–85 Miners’ Strike change workers’ rights?",
+          "digest": "Elected in 1979, Conservative Prime Minister Margaret Thatcher launched systematic trade union reform in the late 20th century. Her 1980, 1982, and 1984 Employment Acts banned secondary \"flying\" picketing and ended…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "TUC \"The British Worker\" Appeal & Durham Miner Account (May–November 1926)",
+          "provenance": "Statement from TUC strike paper The British Worker (5 May 1926) paired with Durham miner Wilf Anderson’s memory of…",
+          "summary": "The British Worker (5 May 1926): \"This is purely an industrial dispute about wages and food for miners’ families—NOT an attack upon Britain’s Constitution.\" / Wilf Anderson (Durham miner): \"When the TUC surrendered on 12 May, we stayed out six hungry months…"
+        },
+        {
+          "letter": "B",
+          "title": "LMS Railway Volunteer Medallion Issued After the May 1926 General Strike",
+          "provenance": "Commemorative bronze medallion awarded by the London, Midland and Scottish Railway Company to middle-class volunteers…",
+          "summary": "London, Midland and Scottish Railway medallion presented to volunteer strikebreakers after the May 1926 General Strike (CC BY-SA)."
+        },
+        {
+          "letter": "C",
+          "title": "Trade Union Veteran Ben Tillett and Labour MP Ellen Wilkinson (1926)",
+          "provenance": "Press photograph showing veteran dockers’ leader Ben Tillett and Labour MP Ellen Wilkinson together during the 1926…",
+          "summary": "1926 portrait of 1889 Dock Strike veteran Ben Tillett standing beside Labour MP Ellen Wilkinson (Library of Congress, Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "West Midlands Police Officers Deployed at a Colliery Yard (1984–85 Miners’ Strike)",
+          "provenance": "Contemporary West Midlands Police documentary photograph showing four officers in greatcoats and helmets on duty beside…",
+          "summary": "Four uniformed West Midlands Police officers stationed at a colliery railway yard during the 1984–85 UK Miners’ Strike (West Midlands Police, CC / OGL)."
+        },
+        {
+          "letter": "E",
+          "title": "NUM President Arthur Scargill Addressing a Strike Support Rally in Islington (1984)",
+          "provenance": "Photograph taken by Julia Manning-Morton at a 1984 London solidarity rally as NUM leader Arthur Scargill appealed for…",
+          "summary": "NUM leader Arthur Scargill speaking at a 1984 strike solidarity rally in Islington, London (Julia Manning-Morton, CC BY-SA 4.0)."
+        }
+      ],
+      "vocab": [
+        "Red Friday (1925)",
+        "General Strike (1926)",
+        "Organisation for the Maintenance of Supplies",
+        "1927 Trade Disputes Act",
+        "Jayaben Desai (Grunwick)",
+        "Winter of Discontent",
+        "Employment Acts (1980–1984)",
+        "Arthur Scargill",
+        "King John (John Lackland)",
+        "Archbishop Stephen Langton",
+        "Simon de Montfort, Earl of Leicester",
+        "Wat Tyler",
+        "John Ball",
+        "Robert Aske",
+        "King Charles I",
+        "Oliver Cromwell",
+        "John Lilburne (\"Freeborn John\")",
+        "Phillis Wheatley",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "Mary Prince",
+        "William Lovett",
+        "William Cuffay",
+        "Richard Cobden MP",
+        "Sarah Chapman",
+        "Ben Tillett"
+      ]
+    },
+    {
+      "id": "lesson_16",
+      "index": 15,
+      "title": "Minority Rights: Multi-Racial Society, Brixton & Scarman (1948–Present)",
+      "enquiry": "How did discrimination, grassroots protest, and the 1981 Brixton Riots drive minority rights reform across post-war Britain?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG · 20 mins (AQA Paper 2A Q4)",
+          "prompt": "Has the role of the individual been the main factor in the development of democracy and rights in Britain since c1170? Explain your answer with reference to individuals and other factors.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "8 marks · 10 mins (AQA Paper 2A Q2)",
+          "prompt": "Explain the significance of the 1981 Brixton Riots and Scarman Report in the development of minority rights in Britain.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Windrush & Multi-Racial Society",
+          "question": "Why did Commonwealth migration grow after 1948 despite early racism?",
+          "digest": "Faced with severe postwar labour shortages across hospitals, London buses, and factories, Parliament passed the 1948 British Nationality Act confirming Commonwealth citizens’ equal right to live and work in Britain. On…"
+        },
+        {
+          "step": 2,
+          "title": "Boycotts & Race Relations Acts",
+          "question": "How did the 1963 Bristol Bus Boycott spark Race Relations Acts?",
+          "digest": "Grassroots protests forced Westminster politicians to act against open discrimination. In 1963, the Bristol Omnibus Company banned Black and Asian crews despite staffing shortages. Inspired by US boycotts, youth worker…"
+        },
+        {
+          "step": 3,
+          "title": "Sus Law & Mangrove Nine",
+          "question": "How did Olive Morris and the Mangrove Nine resist unfair policing?",
+          "digest": "Even after the 1968 Act, Black communities across Notting Hill, Brixton, and Chapeltown faced heavy police harassment. Using an outdated 1824 \"Sus Law\" (suspected person), officers stopped and searched young Black men…"
+        },
+        {
+          "step": 4,
+          "title": "Operation Swamp & Brixton Riots",
+          "question": "What caused the April 1981 Brixton Riots and why did unrest spread nationwide?",
+          "digest": "Deep frustration exploded in Brixton, South London, between 10 and 12 April 1981. Youth unemployment among Black Brixton residents soared above fifty percent amidst recession and decaying housing. Without consulting…"
+        },
+        {
+          "step": 5,
+          "title": "Scarman Report & Later Reform",
+          "question": "What did the Scarman Report recommend, and what racial gaps persisted after 1981?",
+          "digest": "Published in November 1981, the Scarman Report transformed official debate over minority rights . Judge Lord Scarman rejected conspiracy myths and pinned blame squarely on terrible unemployment, housing poverty, and…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Claudia Jones Founding Editorial in the West Indian Gazette (1958)",
+          "provenance": "Journalistic manifesto by Trinidadian-born activist Claudia Jones after launching London’s West Indian Gazette amidst…",
+          "summary": "Our people came to Britain as legal citizens invited to rebuild war-shattered buses, clinics, and railways. Yet teddy-boy thugs roam Notting Hill unpunished while landladies slam doors with cruel signs. We will not hang our heads in quiet shame. Through this…"
+        },
+        {
+          "letter": "B",
+          "title": "Official Board of Trade Passenger List Header, M.V. Empire Windrush (Tilbury, 22 June 1948)",
+          "provenance": "Original Board of Trade inward passenger manifest stamped by Immigration Officer London at Tilbury Docks on 22 June…",
+          "summary": "Official Board of Trade passenger list for M.V. Empire Windrush stamped at Tilbury on 22 June 1948 (TNA BT 26/1237)."
+        },
+        {
+          "letter": "C",
+          "title": "Solidarity Flyer Published by the Black Panther Movement for the Mangrove Nine (10 December 1971)",
+          "provenance": "Contemporary protest leaflet distributed across London in 1971 rallying supporters to attend the Old Bailey trial of…",
+          "summary": "1971 Mangrove Nine campaign flyer kept in court files, rallying public support before historic acquittals (TNA, OGL)."
+        },
+        {
+          "letter": "D",
+          "title": "National Archives Evidence Photograph: Mangrove Protest March in Notting Hill (1970)",
+          "provenance": "Metropolitan Police surveillance/prosecution photograph entered into court evidence during the 1971 Old Bailey trial of…",
+          "summary": "1970 Old Bailey court evidence photograph from the Mangrove Nine trial (The National Archives CRIM 1/5532)."
+        },
+        {
+          "letter": "E",
+          "title": "Lord Scarman’s Judicial Inquiry Report on the Brixton Disorders (November 1981)",
+          "provenance": "Official Parliamentary inquiry chaired by Lord Scarman, presented to Home Secretary William Whitelaw in November 1981…",
+          "summary": "The riots were an outburst of anger and resentment by young Black people against the police. Operation Swamp ’81 was launched without consultation and caused deep offence amidst shocking youth unemployment and poor housing. While I reject claims that the…"
+        }
+      ],
+      "vocab": [
+        "Empire Windrush",
+        "Claudia Jones",
+        "Bristol Bus Boycott",
+        "Race Relations Acts",
+        "Mangrove Nine",
+        "Operation Swamp ’81",
+        "Brixton Riots",
+        "Scarman Report",
+        "King John (John Lackland)",
+        "Archbishop Stephen Langton",
+        "Simon de Montfort, Earl of Leicester",
+        "Wat Tyler",
+        "John Ball",
+        "Robert Aske",
+        "King Charles I",
+        "Oliver Cromwell",
+        "John Lilburne (\"Freeborn John\")",
+        "Phillis Wheatley",
+        "Olaudah Equiano (Gustavus Vassa)",
+        "Mary Prince",
+        "William Lovett",
+        "William Cuffay",
+        "Richard Cobden MP",
+        "Sarah Chapman",
+        "Ben Tillett"
+      ]
+    }
+  ]
+}

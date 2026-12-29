@@ -43,8 +43,8 @@
           }
         ],
         "watch_out": "Iron Age Britons were not dirtier than Romans—their tiny, scattered villages simply kept human waste far away from drinking streams.",
-        "prose_hash": "9e4b252af8",
-        "prose_fp": "e6f760f7",
+        "prose_hash": "bf69507556",
+        "prose_fp": "5906d3d1",
         "question_hash": "7c9f2d7c11"
       },
       {
@@ -88,8 +88,8 @@
           }
         ],
         "watch_out": "Roman aqueducts did not pump water uphill with engines—they relied entirely on gravity along a carefully measured downward slope.",
-        "prose_hash": "a2c2b6faff",
-        "prose_fp": "bd7d2c58",
+        "prose_hash": "12c4e59097",
+        "prose_fp": "8409e513",
         "question_hash": "bde876d83b"
       },
       {
@@ -321,7 +321,7 @@
       },
       {
         "stage": 3,
-        "prose_hash": "480835b1c5",
+        "prose_hash": "81448b491b",
         "question_hash": "9d926d2258",
         "passage": [
           {
@@ -362,7 +362,7 @@
           }
         ],
         "watch_out": "Medieval builders did know how to engineer clean water—monasteries had better hygiene than towns mainly because the Church could afford it.",
-        "prose_fp": "6d162d86"
+        "prose_fp": "483bdb96"
       },
       {
         "stage": 4,

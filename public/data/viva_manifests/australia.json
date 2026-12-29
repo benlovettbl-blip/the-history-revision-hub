@@ -13,7 +13,7 @@
       "targetPrompts": [
         {
           "id": "aus_l1_explain_why_terra_nullius",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Analytical…",
           "prompt": "Explain why the British Empire claimed eastern Australia and declared it terra nullius between 1768 and 1788.",
           "stimulus": [
             "Secret Admiralty instructions to locate the Great Southern Land",
@@ -26,31 +26,31 @@
           "step": 1,
           "title": "The Secret Admiralty Orders (1768–1769)",
           "question": "What secret orders did James Cook carry aboard HMS Endeavour in 1768?",
-          "digest": "In August 1768, Royal Navy officer Lieutenant James Cook sailed from Plymouth aboard HMS Endeavour . Publicly, London’s scientific Royal Society funded the voyage to the South Pacific island of Tahiti. There, wealthy…"
+          "digest": "Red wax sealed the Admiralty’s secret orders inside James Cook’s oak sea-chest. Outwardly, London’s Royal Society sent Joseph Banks aboard HMS Endeavour to Tahiti in August 1768. There, crews watched the rare transit of…"
         },
         {
           "step": 2,
           "title": "Tupaia and Polynesian Star Navigation (1769–1770)",
           "question": "How did Tupaia’s star navigation and chart guide Cook’s Pacific voyage?",
-          "digest": "At Tahiti in 1769, Cook welcomed aboard Tupaia, an exiled Arioi high priest and master navigator from nearby Ra’iatea. Eighteenth-century European sea charts left most of the South Pacific completely blank. Cook relied…"
+          "digest": "European maps left most of the South Pacific blank when Cook reached Tahiti in 1769. On deck stood Tupaia , an exiled Ra’iatean priest and master sea-guide. Using ancient non-instrument navigation, he steered across…"
         },
         {
           "step": 3,
           "title": "The Gweagal Encounter at Botany Bay (April 1770)",
           "question": "What happened when Gweagal warriors met Cook’s boats at Botany Bay?",
-          "digest": "In April 1770, HMS Endeavour dropped anchor on Australia’s east coast inside Kamay, which Cook renamed Botany Bay. Two Gweagal warriors of the First Nations Dharawal nation stepped onto the rocky shore carrying bark…"
+          "digest": "Wooden hulls splashed into calm water inside Kamay , called Botany Bay by Cook, in April 1770. Two Gweagal men of the Dharawal nation strode down the rocky shore lifting bark shields and spears. By ancient law,…"
         },
         {
           "step": 4,
           "title": "Possession Island & The Royal Claim (August 1770)",
           "question": "How did Cook break his Admiralty orders on Possession Island in 1770?",
-          "digest": "For four months after Botany Bay, Cook sailed north past coastal campfires and communities that proved the continent was inhabited. In August 1770, he landed on a rocky Torres Strait island off Cape York that he named…"
+          "digest": "Campfires curled up from beaches all along the eastern coast during Cook’s four-month sail north. Proof of life was everywhere. Yet on 22 August 1770, he climbed a rocky Torres Strait islet, named it Possession Island ,…"
         },
         {
           "step": 5,
           "title": "The Legal Fiction of Terra Nullius (1770–1788)",
           "question": "How did the claim of terra nullius strip First Nations of land rights?",
-          "digest": "Back in London, eighteenth-century European property law judged land ownership by iron ploughs, stone walls, fences and permanent towns. Relying on Cook’s misleading journal notes calling First Nations peoples primitive…"
+          "digest": "Across the globe in London, English judges measured land rights strictly by iron ploughs, stone walls, fences, and towns. Relying on Cook’s claims of wandering nomads, British lawyers ruled eastern Australia terra…"
         }
       ],
       "sources": [
@@ -68,21 +68,21 @@
         },
         {
           "letter": "C",
-          "title": "Source C (Visual Record): Sydney Parkinson, Eyewitness Sketches of Gweagal Warriors and Material Culture at Botany Bay (April 1770)",
+          "title": "Source C (Oral History): Dharawal Oral History of the 1770 Endeavour Arrival, recounted by Dr Shayne Williams (2020)",
+          "provenance": "",
+          "summary": "Aboriginal people further south of here arrived here with a message stick to let us know that the Endeavour was on its way. They just didn't want them to land so our people through [threw] gurrabungs [stones] at them, and then spears and they were saying to…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Visual Record): Sydney Parkinson, Eyewitness Sketches of Gweagal Warriors and Material Culture at Botany Bay (April 1770)",
           "provenance": "",
           "summary": "Sydney Parkinson, Pencil sketches of Gweagal men, tied bark canoes (nawi), gunyahs (bark dwellings), and carved hardwood shields at Botany Bay, April 1770 (British Library Add MS 9345)."
         },
         {
-          "letter": "D",
-          "title": "Source D (Visual Record): Manuscript Journal of Lieutenant James Cook Claiming New South Wales (22 August 1770)",
+          "letter": "E",
+          "title": "Source E (Visual Record): Lieutenant James Cook’s Endeavour Journal on the Peoples of New Holland (August 1770)",
           "provenance": "",
           "summary": "Original holograph page (folio 299 / p. 125, August 1770) from Lieutenant James Cook's Endeavour journal written as he concluded his survey of eastern Australia at Possession Island and Cape York, recording his observations on the First Nations peoples of New…"
-        },
-        {
-          "letter": "E",
-          "title": "Source E (Written Document): Sir William Blackstone on the Legal Classification of Overseas Colonies (1765)",
-          "provenance": "",
-          "summary": "\"Plantations or colonies in distant countries are either such where the lands are claimed by right of occupancy only, by finding them desert and uncultivated, and peopling them from the mother-country; or where, when already cultivated, they have been either…"
         }
       ],
       "vocab": [
@@ -112,16 +112,13 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "aus_l2_source_utility_sydney_cove",
-          "tariff": "Primary Source Enquiry • Content, Context & Provenance (2…",
-          "prompt": "How useful are Sources A and B for an enquiry into the challenges faced by convicts and colonial authorities during the founding of Sydney Cove (1780–1792)?",
-          "stimulus": []
-        },
-        {
-          "id": "aus_l2_two_features_prison_hulks",
-          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences •…",
-          "prompt": "Describe two features of life on board the Thames prison hulks in the 1780s.",
-          "stimulus": []
+          "id": "aus_l2_explain_why_first_fleet_survival",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Analytical…",
+          "prompt": "Evaluate the historical significance of the 1788 First Fleet landing at Sydney Cove from both British convict-colony and Gadigal/Eora First Nations perspectives.",
+          "stimulus": [
+            "Overcrowded Thames prison hulks after Britain lost the American colonies in 1783",
+            "Poor soils, broken tools, wrecked stores on HMS Guardian, and ration cuts at…"
+          ]
         }
       ],
       "stages": [
@@ -129,31 +126,31 @@
           "step": 1,
           "title": "The American Crisis & The Thames Prison Hulks (1783–1786)",
           "question": "Why did losing America in 1783 lead Britain to send convicts to Botany Bay?",
-          "digest": "For decades, British courts punished convicted offenders by shipping them across the Atlantic to work on North American plantations. That outlet slammed shut in 1783 with the loss of American colonies after the War of…"
+          "digest": "Damp river mist seeped through old warships moored along the Thames in 1783. Britain’s harsh Bloody Code hanged or exiled people for over two hundred minor thefts. Meanwhile, the loss of American colonies shut Britain’s…"
         },
         {
           "step": 2,
           "title": "Outfitting the First Fleet (May 1787 – Jan 1788)",
           "question": "How did Arthur Phillip keep convict deaths low on the First Fleet voyage?",
-          "digest": "Appointed founding Governor of New South Wales, Royal Navy officer Captain Arthur Phillip assembled his First Fleet at Portsmouth in May 1787. His convoy of 11 sailing ships carried roughly 750 convicts and 250 marines…"
+          "digest": "Salt wind snapped at Portsmouth sails in May 1787 as Captain Arthur Phillip mustered his First Fleet . Eleven wooden ships carried around 750 convicts and 250 marines across 15,000 miles of sea with two years of rations…"
         },
         {
           "step": 3,
           "title": "Founding Sydney Cove (January 1788)",
           "question": "Why did Phillip move the 1788 settlement from Botany Bay to Sydney Cove?",
-          "digest": "Dropping anchor at Botany Bay in January 1788, Phillip saw immediately that glowing London reports were dangerously wrong. Exposed to heavy ocean surf and shallow water, Botany Bay had sandy soil, swampy marshes and no…"
+          "digest": "Shallow surf pounded sandy shoals when Phillip’s fleet entered Kamay , Botany Bay, in January 1788. London reports proved dangerously wrong: swampy marshes surrounded dry sand with no river to slake a thousand thirsty…"
         },
         {
           "step": 4,
           "title": "The Starvation Years (1788–1790)",
           "question": "Why did the new penal colony nearly starve during its first two years?",
-          "digest": "Between 1788 and 1790, the isolated penal settlement tottered on the brink of starvation. Most urban convicts lacked farming skills, while cheap iron hoes and axes snapped against dense Australian hardwood tree roots.…"
+          "digest": "Cheap iron axes bent and snapped against gnarled gumwood around Sydney Cove between 1788 and 1790. Few city-bred convicts knew how to plough, and damp English wheat seed rotted inside thin sandy soil while supply ships…"
         },
         {
           "step": 5,
           "title": "Convict Labour, The Lash & Emancipists (1788–1792)",
           "question": "How did Phillip combine harsh punishments with land grants for convicts?",
-          "digest": "Sydney Cove had no stone prison walls, so harsh physical punishments enforced order in the open air. Convicts quarried stone and cleared bush all day to build early roads and storehouses. Guards flogged offenders with…"
+          "digest": "No stone prison wall ringed Sydney Cove, so raw force kept order out in the open. Convicts hewed sandstone and cleared scrub from dawn till dusk while guards used the cat-o’-nine-tails lash to whip theft, drink, or…"
         }
       ],
       "sources": [
@@ -177,15 +174,15 @@
         },
         {
           "letter": "D",
-          "title": "Source D (Written Document): Captain Watkin Tench on the Desperation of the Starvation Years (1789–1790)",
+          "title": "Source D (Convict Letter): Anonymous Letter from a Female Convict at Port Jackson (14 November 1788)",
           "provenance": "",
-          "summary": "\"Our flour was now nearly expended, and the meat was so rancid and decayed that it could hardly be eaten... The daily ration was reduced to two pounds of pork, two pounds and a half of flour, and two pounds of rice for seven days. Emaciation and debility were…"
+          "summary": "I take the first opportunity that has been given us to acquaint you with our disconsolate situation in this solitary waste of the creation. Our passage, you may have heard by the first ships, was tolerably favourable; but the inconveniences since suffered for…"
         },
         {
           "letter": "E",
-          "title": "Source E (Written Document): Colonial Bench of Magistrates Record on Convict Discipline and Emancipist Land (1789–1791)",
+          "title": "Source E (Convict Letter): Thomas Watling, Letters from an Exile at Botany-Bay (1794)",
           "provenance": "",
-          "summary": "\"At a Court of Criminal Jurisdiction... Prisoner John Caesar, convict, found guilty of absconding into the woods and stealing provisions from the public store. Ordered to receive 300 lashes with the cat-o'-nine-tails... By His Excellency Arthur Phillip Esq...…"
+          "summary": "My Dearest Aunt, Your loved Watling is at liberty! to say ought else is almost unnecessary, as I am conscious your amiable, tender heart, will now hope every thing. Indeed I am very incapable to write more at present; nor will I ever be master of sufficient…"
         }
       ],
       "vocab": [
@@ -217,13 +214,7 @@
         {
           "id": "aus_l3_narrative_account_resistance",
           "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3…",
-          "prompt": "Write a narrative account analysing the key events of Indigenous resistance and frontier conflict in New South Wales between 1788 and 1802.",
-          "stimulus": []
-        },
-        {
-          "id": "aus_l3_q2_importance",
-          "tariff": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs…",
-          "prompt": "Explain the importance of Pemulwuy’s guerrilla campaign (1790–1802) for Indigenous resistance against British colonisation.",
+          "prompt": "What do early Sydney Cove accounts—of the 1789 smallpox outbreak, Bennelong, and Pemulwuy—reveal about why Britain’s claim of “amity and kindness” broke down?",
           "stimulus": []
         }
       ],
@@ -232,45 +223,45 @@
           "step": 1,
           "title": "First Nations Custodianship (Pre-1788)",
           "question": "How did First Nations peoples care for country for over 65,000 years?",
-          "digest": "When British officers admired the open, park-like grasslands around Sydney Harbour, they mistook careful human management for wild nature. For over 65,000 years, First Nations peoples sustained the world’s oldest…"
+          "digest": "British officers strolling past Sydney Cove thought wide grassy glades looked like wild English parkland. In truth, skilled hands had shaped them over 65,000 years . More than 250 First Nations lived on cared-for…"
         },
         {
           "step": 2,
           "title": "The 1789 Smallpox Catastrophe",
           "question": "How did the 1789 smallpox outbreak devastate Sydney’s Eora clans?",
-          "digest": "In April 1789, British boat crews rowing into quiet coves around Sydney Harbour found bark canoes drifting empty. A catastrophic outbreak of smallpox—called gal-galla by Sydney’s Eora clans—swept through communities…"
+          "digest": "Empty bark canoes drifted silently across calm Sydney coves in April 1789 as smallpox swept the shore. Known as gal-galla among Eora clans, the deadly rash struck a people with zero past resistance to European germs.…"
         },
         {
           "step": 3,
           "title": "Bennelong: The Tragic Intermediary",
           "question": "Why did Bennelong end up trapped between British and Indigenous worlds?",
-          "digest": "In November 1789, Governor Phillip ordered marines to kidnap Wangal warrior Woollarawarre Bennelong from Manly beach. Held under guard at Sydney’s Government House, Bennelong quickly mastered English before escaping…"
+          "digest": "Marines dragged Wangal warrior Woollarawarre Bennelong off Manly beach on Governor Phillip’s orders in November 1789. Kept in chains at Government House to teach his tongue to strangers, he learned fast and escaped to…"
         },
         {
           "step": 4,
           "title": "Pemulwuy: The Rainbow Warrior (1790–1797)",
           "question": "How did Pemulwuy lead Bidjigal warriors against British farms by 1797?",
-          "digest": "Other Eora leaders answered invasion with armed resistance rather than negotiation. From 1790, Bidjigal warrior and elder Pemulwuy united Bidjigal, Eora, and Dharug clans across the Sydney Basin in twelve years of…"
+          "digest": "While Bennelong talked inside brick walls, Bidjigal warrior Pemulwuy struck back in the bush. From 1790, united Bidjigal, Eora, and Dharug clans waged twelve years of guerrilla war . Across the Sydney Basin, fighters…"
         },
         {
           "step": 5,
           "title": "The Hawkesbury River Frontier War (1795–1802)",
           "question": "How did fighting along the Hawkesbury River end in 1802?",
-          "digest": "After 1795, expanding settler fences along the fertile Hawkesbury River cut Dharug families off from riverside yam beds and fishing grounds. Faced with hunger on their own ancestral land, Dharug and Bidjigal warriors…"
+          "digest": "Timber fences along Dyarubbin , named the Hawkesbury River by colonists, barred Dharug families from riverside yam beds after 1795. Hungry clans raided cornfields to feed their children, sending grey woodsmoke curling…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A (Written Document): Watkin Tench on Eora Custodianship and Marine Ecology (1789)",
+          "title": "Source A (Written Document): Surgeon John White's Journal on the 1789 Smallpox Epidemic (April 1789)",
           "provenance": "",
-          "summary": "\"Their dexterity in spearing fish is astonishing... They glide along the rocks with the stealth of cats, and strike their fish with an unerring aim. They never kill more than suffices for the immediate wants of the clan, and possess an intimate knowledge of…"
+          "summary": "\"In the mouths of the coves, and on the beaches around the harbour, numbers of dead natives were discovered, lying unburied... Many were found dead in their canoes, and others crawling on all fours to drink fresh water, incapable of standing. It was the…"
         },
         {
           "letter": "B",
-          "title": "Source B (Written Document): Surgeon John White's Journal on the 1789 Smallpox Epidemic (April 1789)",
+          "title": "Source B (Manuscript Letter): Woollarawarre Bennelong’s Letter to Mr Phillips (29 August 1796)",
           "provenance": "",
-          "summary": "\"In the mouths of the coves, and on the beaches around the harbour, numbers of dead natives were discovered, lying unburied... Many were found dead in their canoes, and others crawling on all fours to drink fresh water, incapable of standing. It was the…"
+          "summary": "Sir, I am very well. I hope you are very well. I live at the Governor's. I have every day dinner there. I have not my wife: another black man took her away: we have had muray doings: he speard me in the back, but I better now: his name is now farroway, all my…"
         },
         {
           "letter": "C",
@@ -280,9 +271,9 @@
         },
         {
           "letter": "D",
-          "title": "Source D (Visual Record): Contemporary Engraving of Bidjigal Warrior in Bark Canoe (c. 1798)",
+          "title": "Source D (Linguistic Dialogue): Patyegarang’s Words in William Dawes’s Sydney Language Notebooks (1790–1791)",
           "provenance": "",
-          "summary": "Contemporary engraving of an Indigenous Bidjigal/Eora man spearfishing from a tied bark canoe (nawi) on Port Jackson, published in Judge-Advocate David Collins's An Account of the English Colony in New South Wales (London, 1798)."
+          "summary": "In Book B, page 34, when Lieutenant William Dawes asked Patyegarang why Aboriginal people (\"black men\") were angry and why a white man had been wounded between Parramatta (Kadi) and Sydney (Waráŋ), Patyegarang replied: \"Inyám ŋal wí̇ w. m.\" — translated by…"
         },
         {
           "letter": "E",
@@ -318,21 +309,12 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "aus_l4_q1_interp_diff",
-          "tariff": "Comparing Interpretations • Contrasting Views (1 Paragraph…",
-          "prompt": "Explain how Interpretations 1 and 2 differ on the nature and scale of frontier conflict in Australia.",
+          "id": "aus_l4_judgement_frontier_warfare",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (15 mins)",
+          "prompt": "‘British colonisation of Van Diemen’s Land and the Australian interior between 1803 and 1840 was peaceful settlement rather than frontier warfare.’ How far do you agree? Explain your answer.",
           "stimulus": [
-            "Interpretation 1 • Historian Henry Reynolds, The Other Side of the Frontier…",
-            "Interpretation 2 • Historian Keith Windschuttle, The Fabrication of Aboriginal…"
-          ]
-        },
-        {
-          "id": "aus_l4_q2_interp_why",
-          "tariff": "Comparing Interpretations • Why Views Differ (1 Paragraph •…",
-          "prompt": "Suggest one reason why Interpretations 1 and 2 differ on the reality of the Frontier Wars.",
-          "stimulus": [
-            "Interpretation 1 • Historian Henry Reynolds, The Other Side of the Frontier…",
-            "Interpretation 2 • Historian Keith Windschuttle, The Fabrication of Aboriginal…"
+            "Governor Arthur’s 1828 martial law, the 1830 Black Line, and 1838 Myall Creek…",
+            "Truganini’s peace diplomacy, Wybalenna relocation, and Keith Windschuttle’s…"
           ]
         }
       ],
@@ -341,31 +323,31 @@
           "step": 1,
           "title": "The Invasion of Van Diemen’s Land (1803–1824)",
           "question": "Why did British settlement in Van Diemen’s Land spark war with Palawa clans?",
-          "digest": "In 1803, Britain founded a second convict colony on Tasmania—then called Van Diemen’s Land—homeland of 6,000 Palawa people. On 3 May 1804 at Risdon Cove, 300 peaceful Palawa men, women, and children drove kangaroos down…"
+          "digest": "Muskets and naval grapeshot ripped through mist at Risdon Cove on 3 May 1804. Britain had founded a second penal camp on Lutruwita , called Van Diemen’s Land , where six thousand Palawa people lived. Soldiers shot 300…"
         },
         {
           "step": 2,
           "title": "The Black War & Governor Arthur’s Martial Law (1826–1830)",
           "question": "Why did Governor Arthur’s 1830 Black Line fail to capture Palawa warriors?",
-          "digest": "As Tasmanian frontier fighting intensified in 1828, Governor George Arthur placed settled districts under martial law. Painted boards nailed to gum trees authorised British troops to shoot Palawa people on sight. In…"
+          "digest": "Nailed onto gum trees in 1828, painted boards threatened hanging for killings by either side. Yet Governor George Arthur’s harsh martial law let British soldiers shoot Palawa people on sight as the Black War grew…"
         },
         {
           "step": 3,
           "title": "Truganini and the Exile to Wybalenna (1830–1835)",
           "question": "What happened to the 200 Palawa people exiled to Wybalenna camp?",
-          "digest": "Between 1830 and 1835, British missionary George Augustus Robinson trekked through the Tasmanian bush seeking a truce. Travelling beside him as diplomat was Truganini, a Nuenonne Palawa woman whose mother, uncle, and…"
+          "digest": "Truganini , a Nuenonne Palawa woman whose mother, uncle, and partner had been murdered, walked hundreds of miles beside English missionary George Augustus Robinson after 1830. Trusting British pledges of safety and…"
         },
         {
           "step": 4,
           "title": "Squatters and the Great Merino Land Grab (1835–1838)",
           "question": "How did the Merino wool boom drive squatters onto Indigenous lands?",
-          "digest": "Across the sea on the Australian mainland, factory mills twelve thousand miles away reshaped inland Country during the 1830s. Driven by soaring wool demand from Yorkshire cloth mills in northern England, wealthy British…"
+          "digest": "Weaving looms in Yorkshire mills 12,000 miles away sparked a land rush across inland Australia during the 1830s. Chasing top wool prices, settlers called squatters drove millions of Merino sheep across the Blue…"
         },
         {
           "step": 5,
           "title": "The Myall Creek Reckoning (1838)",
           "question": "Why was the 1838 Myall Creek murder verdict a landmark in colonial law?",
-          "digest": "On 10 June 1838 at Myall Creek station in New South Wales, eleven armed white stockmen rode into a peaceful camp. Tying up unarmed elders, women, and children, the gang murdered 28 Wirrayaraay people before burning…"
+          "digest": "Rope bound twenty-eight Wirrayaraay elders, women, and children inside a peaceful camp at Myall Creek on 10 June 1838. Eleven armed white stockmen murdered them in cold blood and burned the bodies to hide their guilt.…"
         }
       ],
       "sources": [
@@ -379,13 +361,13 @@
           "letter": "B",
           "title": "Source B (Visual Record): Governor George Arthur's Pictorial Proclamation Board (c. 1829)",
           "provenance": "",
-          "summary": "Governor George Arthur's Proclamation Board (c. 1829): Pictorial broadsheet issued during the Black War in Van Diemen's Land, designed to communicate through pictures that British law offered equal justice and punishment to both races (Tasmanian Museum and…"
+          "summary": "Governor George Arthur’s Proclamation Board (c. 1829): Pictorial broadsheet issued during the Black War in Van Diemen’s Land, designed to communicate through pictures that British law offered equal justice and punishment to both races (Tasmanian Museum and…"
         },
         {
           "letter": "C",
-          "title": "Source C (Written Document): George Augustus Robinson, Tasmanian Journals on the Exile to Wybalenna (1831–1835)",
+          "title": "Source C (Petition): The Wybalenna (Flinders Island) Petition to Queen Victoria (17 February 1846)",
           "provenance": "",
-          "summary": "\"I told them that the Governor was good, and that if they accompanied me across the waters to the islands, they should have houses built, clothes given them, and plenty of food, and that no white man should ever harm them again... But when they arrived at…"
+          "summary": "The Humble Petition of the Free Aborigines Inhabitants of Van Diemens who live upon Flinders Island in Bass Strait. …. we your Majestys Petitioners are your Free Children, that we were not taken Prisoners but freely gave up our Country to Colonel Arthur then…"
         },
         {
           "letter": "D",
@@ -428,8 +410,8 @@
       "targetPrompts": [
         {
           "id": "aus_l5_evaluative_essay_eureka",
-          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs +…",
-          "prompt": "‘The discovery of gold and the Eureka Stockade were the most important turning points in 19th-century Australian history.’ How far do you agree? Explain your answer.",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (15 mins)",
+          "prompt": "Compare how the 1851 Gold Rush, the Eureka Stockade (1854), and Federation (1901) changed rights differently for European miners, Chinese miners, and First Nations peoples.",
           "stimulus": [
             "The Ballarat gold rush, democratic manhood suffrage, and the Southern Cross flag",
             "Pastoral wool expansion, the Frontier Wars, and First Nations dispossession"
@@ -441,39 +423,39 @@
           "step": 1,
           "title": "Gold Fever: Ballarat & Bendigo (1851–1853)",
           "question": "How did the 1851 gold rush transform Australia’s population and wealth?",
-          "digest": "In February 1851, prospector Edward Hargraves washed gravel in a creek near Bathurst and found specks of payable gold. Within months, far richer gold strikes at Ballarat and Bendigo in Victoria ended convict shipments…"
+          "digest": "Bright gold specks glittered inside Edward Hargraves’s tin pan near Bathurst in February 1851. Far richer reefs soon opened at Ballarat and Bendigo on Wadawurrung and Dja Dja Wurrung Country. London refused prisoners…"
         },
         {
           "step": 2,
           "title": "The Gold Commission & Licence Hunts (1853–1854)",
           "question": "Why did the 30-shilling monthly licence fee anger Ballarat gold diggers?",
-          "digest": "Around Ballarat’s muddy tent camps, colonial officials charged every gold miner a steep 30-shilling monthly licence fee. Miners owed that flat tax even when they hauled buckets from empty shafts without finding a speck…"
+          "digest": "Canvas tents stretched for miles around Ballarat’s muddy creeks while armed troopers staged digger hunts twice a week. Every miner owed a flat 30-shilling monthly licence fee even when weeks of deep digging yielded no…"
         },
         {
           "step": 3,
           "title": "The Eureka Stockade (3 December 1854)",
           "question": "How did the 1854 Eureka Stockade clash lead to democratic voting reforms?",
-          "digest": "In late November 1854 at Eureka near Ballarat, Irish-born engineer Peter Lalor led miners behind a rough wooden fence. Raising their right hands beneath a blue-and-white Southern Cross flag, diggers swore to defend…"
+          "digest": "Irish miner Peter Lalor stood beneath a blue-and-white Southern Cross flag near Ballarat in November 1854. Behind a timber wall, diggers swore to defend their rights. Before dawn on 3 December 1854 , nearly three…"
         },
         {
           "step": 4,
           "title": "Chinese Miners & The White Australia Policy (1855–1901)",
           "question": "How did goldfield racism lead to the 1901 White Australia Policy?",
-          "digest": "Colonial democracy had sharp racial limits when over 40,000 Chinese miners arrived to work on Australia’s goldfields. Working patiently in cooperative teams, Chinese diggers re-washed abandoned claims that European…"
+          "digest": "Over 40,000 Chinese miners worked side by side through Ballarat and Bendigo sludge, sifting gold dust from waste piles white crews had quit. Jealous white diggers blamed Chinese teams for scarce water and low pay,…"
         },
         {
           "step": 5,
           "title": "First Nations Survival & The Mabo Legacy (1901–Present)",
           "question": "How did the 1992 Mabo ruling overturn the myth of terra nullius?",
-          "digest": "After 1901 Federation, laws denied First Nations peoples full citizenship rights in their own homelands. State boards also forcibly removed Indigenous children from their families, creating the lifelong trauma of the…"
+          "digest": "Yet the new nation shut First Nations peoples out of citizenship and wages across their own lands. State boards seized Indigenous children from families, creating the pain of the Stolen Generations . On 26 January 1938…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A (Written Document): Edward Hargraves, Letter to the Colonial Secretary Announcing Payable Gold (May 1851)",
+          "title": "Source A (Goldfields Memoir): Ellen Clacy, A Lady’s Visit to the Gold Diggings of Australia in 1852–53 (1853)",
           "provenance": "",
-          "summary": "\"Sir, having discovered payable gold over an extensive tract of country in the Bathurst district, I have the honour to state that I am ready to point out the localities to any officer the Government may appoint, upon the assurance that a suitable reward will…"
+          "summary": "Tin plates and pannicans, the same as are used for camping up, compose the breakfast, dinner, and tea service, which meals usually consist of the same dishes—mutton, damper, and tea. In some tents the soft influence of our sex is pleasingly apparent: the tins…"
         },
         {
           "letter": "B",

@@ -295,6 +295,9 @@ async function syncUnitLessonAudio(apiKey, unitId, opts = {}) {
   const jobs = [];
   let cached = 0;
 
+  const r2Files = opts.r2Files || {};
+  const onlySet = opts.only instanceof Set && opts.only.size > 0 ? opts.only : null;
+
   for (const lesson of lessons) {
     const nBlocks = Array.isArray(lesson.narrative_blocks) ? lesson.narrative_blocks : [];
     nBlocks.forEach((block, idx) => {
@@ -303,12 +306,20 @@ async function syncUnitLessonAudio(apiKey, unitId, opts = {}) {
       if (!spokenText || spokenText.length < 15) return;
 
       const blockKey = `${lesson.id}_b${idx + 1}`;
+      const scopedKey = `${unitId}/${blockKey}`;
+      if (onlySet && !onlySet.has(blockKey) && !onlySet.has(scopedKey)) {
+        cached++;
+        return;
+      }
+
       const outMp3Path = path.join(audioDir, `${blockKey}.mp3`);
       const contentHash = sha256(`${persona.key}::${spokenText}`);
       const prev = manifest.blocks[blockKey];
       const mp3Exists = fs.existsSync(outMp3Path) && fs.statSync(outMp3Path).size > 1500;
+      const r2Key = `audio/lessons/${unitId}/${blockKey}.mp3`;
+      const inR2 = Boolean(r2Files[r2Key] || r2Files[`public/${r2Key}`]);
 
-      if (!opts.force && mp3Exists && prev && prev.hash === contentHash) {
+      if (!opts.force && (mp3Exists || inR2) && prev && prev.hash === contentHash) {
         cached++;
         return;
       }
@@ -369,10 +380,24 @@ async function main() {
     targetUnits = Object.keys(UNIT_VOICE_ASSIGNMENTS);
   }
 
+  const onlyArg = args.find((a) => a.startsWith('--only='));
+  const only = onlyArg
+    ? new Set(onlyArg.slice('--only='.length).split(',').map((s) => s.trim()).filter(Boolean))
+    : null;
+
+  let r2Files = {};
+  const r2ManifestPath = path.join(ROOT, 'data', 'r2_audio_sync_manifest.json');
+  if (fs.existsSync(r2ManifestPath)) {
+    try {
+      const parsed = JSON.parse(fs.readFileSync(r2ManifestPath, 'utf8'));
+      r2Files = parsed.files || parsed || {};
+    } catch {}
+  }
+
   let totalSynth = 0;
   let totalCached = 0;
   for (const u of targetUnits) {
-    const r = await syncUnitLessonAudio(apiKey, u, { dryRun, force });
+    const r = await syncUnitLessonAudio(apiKey, u, { dryRun, force, r2Files, only });
     totalSynth += r.synthesized;
     totalCached += r.cached;
   }

@@ -517,7 +517,7 @@ export default {
             "connective": "Guaranteed that colonial raw materials flowed directly into British factories, accumulating massive national gold and silver reserves.",
             "question": "How did Navigation Acts enrich British ports through colonial trade?",
             "para_ref": "[1.1]",
-            "prose_hash": "7ef53e1621"
+            "prose_hash": "c3291766d3"
           },
           {
             "step": 2,
@@ -525,11 +525,11 @@ export default {
             "title": "Trafalgar & Global Naval Supremacy",
             "actor": "Admiral Lord Nelson & Royal Navy",
             "tag": "⚓ NAVAL SUPREMACY",
-            "trigger": "Nelson annihilated the combined Franco-Spanish fleet at Trafalgar without losing a single ship, eliminating European naval competition for a century.",
+            "trigger": "Nelson shattered the combined Franco-Spanish fleet at Trafalgar without losing a single British ship, ending Napoleon’s invasion threat and securing Royal Navy command of global sea lanes.",
             "connective": "Established the Pax Britannica, allowing the Royal Navy to police global sea lanes and enforce gunboat diplomacy unhindered.",
             "question": "How did Admiral Nelson’s tactics win sea control at Trafalgar in 1805?",
             "para_ref": "[1.2]",
-            "prose_hash": "aed6cac449"
+            "prose_hash": "a5dbe1f20f"
           },
           {
             "step": 3,
@@ -594,11 +594,11 @@ export default {
       "narrative_blocks": [
         {
           "theme_heading": "Mercantilism & The Closed Imperial Economy (1783–1815)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Shock waves hit London when Britain lost the Thirteen American Colonies in 1783. Ministers pivoted east toward India while guarding Caribbean sugar islands through a closed system called <strong>mercantilism</strong>. Strict <strong>Navigation Acts</strong> forced colonies to ship raw sugar, cotton, and timber only to British ports on British-built ships.</p>\n<p class=\"prose-p\">Royal Navy patrols seized Dutch or French ships caught trading directly with British colonies. Cheap colonial crops fed British workshops and left as costly finished goods. Locking out foreign rivals let merchants and bankers pile up gold coins and reserves.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Losing the Thirteen American Colonies in 1783 forced British ministers to rebuild imperial trade. Turning east towards India while guarding slave-grown Caribbean sugar islands, Britain leaned on a closed system called <strong>mercantilism</strong>. First passed in the 1650s, the <strong>Navigation Acts</strong> forced colonies to ship raw sugar, cotton, and timber only to British ports. Goods travelled on British-built or British-owned ships.</p>\n<p class=\"prose-p\">Royal Navy patrols seized Dutch or French ships caught trading directly with British colonies. Cheap colonial crops fed British workshops, which sold costly finished goods back overseas. Locking out foreign rivals let London merchants and bankers build up vast <strong>gold coins</strong> and reserves.</p>",
           "title": "Mercantilism & The Closed Imperial Economy (1783–1815)",
           "heading": "Mercantilism & The Closed Imperial Economy (1783–1815)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Shock waves hit London when Britain lost the Thirteen American Colonies in 1783. Ministers pivoted east toward India while guarding Caribbean sugar islands through a closed system called <strong>mercantilism</strong>. Strict <strong>Navigation Acts</strong> forced colonies to ship raw sugar, cotton, and timber only to British ports on British-built ships.</p>\n<p class=\"prose-p\">Royal Navy patrols seized Dutch or French ships caught trading directly with British colonies. Cheap colonial crops fed British workshops and left as costly finished goods. Locking out foreign rivals let merchants and bankers pile up gold coins and reserves.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Shock waves hit London when Britain lost the Thirteen American Colonies in 1783. Ministers pivoted east toward India while guarding Caribbean sugar islands through a closed system called <strong>mercantilism</strong>. Strict <strong>Navigation Acts</strong> forced colonies to ship raw sugar, cotton, and timber only to British ports on British-built ships.</p>\n<p class=\"prose-p\">Royal Navy patrols seized Dutch or French ships caught trading directly with British colonies. Cheap colonial crops fed British workshops and left as costly finished goods. Locking out foreign rivals let merchants and bankers pile up gold coins and reserves.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Losing the Thirteen American Colonies in 1783 forced British ministers to rebuild imperial trade. Turning east towards India while guarding slave-grown Caribbean sugar islands, Britain leaned on a closed system called <strong>mercantilism</strong>. First passed in the 1650s, the <strong>Navigation Acts</strong> forced colonies to ship raw sugar, cotton, and timber only to British ports. Goods travelled on British-built or British-owned ships.</p>\n<p class=\"prose-p\">Royal Navy patrols seized Dutch or French ships caught trading directly with British colonies. Cheap colonial crops fed British workshops, which sold costly finished goods back overseas. Locking out foreign rivals let London merchants and bankers build up vast <strong>gold coins</strong> and reserves.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Losing the Thirteen American Colonies in 1783 forced British ministers to rebuild imperial trade. Turning east towards India while guarding slave-grown Caribbean sugar islands, Britain leaned on a closed system called <strong>mercantilism</strong>. First passed in the 1650s, the <strong>Navigation Acts</strong> forced colonies to ship raw sugar, cotton, and timber only to British ports. Goods travelled on British-built or British-owned ships.</p>\n<p class=\"prose-p\">Royal Navy patrols seized Dutch or French ships caught trading directly with British colonies. Cheap colonial crops fed British workshops, which sold costly finished goods back overseas. Locking out foreign rivals let London merchants and bankers build up vast <strong>gold coins</strong> and reserves.</p>",
           "concept_widget": {
             "layout": "domino",
             "placement": "stage",
@@ -625,13 +625,13 @@ export default {
               }
             ],
             "discussion_prompt": "Who gained the most from the Navigation Acts, and why did colonial merchants resent them?",
-            "prose_hash": "7ef53e1621e3"
+            "prose_hash": "c3291766d36b"
           },
           "sources": [
             {
               "letter": "A",
               "title": "Source A (Parliamentary Statute): The Navigation Act (1660)",
-              "context": "Robert Clive's private letter to the East India Company directors following the acquisition of the Diwani in 1765. This marked the transformation of a trading corporation into a sovereign colonial ruler extracting millions in taxation.",
+              "context": "Enacted in 1660 and reinforced throughout the eighteenth century, the Navigation Acts formed the legal backbone of British mercantilism by banning foreign ships from colonial trade.",
               "text": "For the increase of shipping and encouragement of the navigation of this nation... no goods or commodities whatsoever shall be imported into or exported out of any lands, islands, plantations, or territories to His Majesty belonging in Asia, Africa, or America, in any other ship or vessel whatsoever, but in such ships or vessels as do truly and without fraud belong only to the people of England... and whereof the master and three-fourths of the mariners at least are English.",
               "caption": "Statutory text of the Navigation Act compelling all colonial raw materials to travel in English-owned, English-crewed merchant vessels.",
               "id": "sbe_l1_src_a",
@@ -642,7 +642,7 @@ export default {
               "citation": "Statutes of the Realm, Parliamentary Archives, Westminster.",
               "source_context": "Enacted in 1660 and reinforced throughout the eighteenth century, the Navigation Acts formed the legal backbone of British mercantilism by banning foreign ships from colonial trade.",
               "teacher_notes": {
-                "source_context": "Robert Clive's private letter to the East India Company directors following the acquisition of the Diwani in 1765. This marked the transformation of a trading corporation into a sovereign colonial ruler extracting millions in taxation. **Hinge Question:** How does Clive's letter demonstrate that British imperialism in India was driven primarily by corporate financial plunder?",
+                "source_context": "Enacted in 1660 and reinforced throughout the eighteenth century, the Navigation Acts formed the legal backbone of British mercantilism by banning foreign ships from colonial trade. **Class Discussion:** How did forcing colonies to use only British ships help fund the growth of the Royal Navy?",
                 "hinge_question": "How did forcing colonies to use only British ships help fund the growth of the Royal Navy?"
               },
               "type": "written",
@@ -659,11 +659,11 @@ export default {
         },
         {
           "theme_heading": "The Battle of Trafalgar & Ocean Dominance (21 October 1805)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Admiral <strong>Lord Nelson</strong> broke the rules of sea warfare off Cape Trafalgar on 21 October 1805. Outnumbered twenty-seven battleships to thirty-three French and Spanish warships, he refused to fight in neat parallel lines. Instead, Nelson steered HMS <em>Victory</em> straight through the enemy fleet in two attacking columns.</p>\n<p class=\"prose-p\">Point-blank broadsides shattered rival flagships. British crews captured nineteen ships without losing one vessel of their own. A French musket ball killed Nelson on deck, yet Trafalgar ended European sea rivalry for a century and launched the global <em>Pax Britannica</em>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Admiral <strong>Lord Nelson</strong> broke the rules of sea warfare off Cape Trafalgar on 21 October 1805. Outnumbered twenty-seven battleships to thirty-three French and Spanish warships, he refused to fight in neat parallel lines. Instead, Nelson split his fleet into two attacking columns, steering HMS <em>Victory</em> straight through the enemy line.</p>\n<p class=\"prose-p\">Point-blank broadsides shattered rival flagships. British crews captured or destroyed eighteen enemy ships without losing a single vessel of their own. A French sniper killed Nelson on deck, yet Trafalgar ended Napoleon’s invasion threat. It secured the Royal Navy’s global sea command, later called the <em>Pax Britannica</em>.</p>",
           "title": "The Battle of Trafalgar & Ocean Dominance (21 October 1805)",
           "heading": "The Battle of Trafalgar & Ocean Dominance (21 October 1805)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Admiral <strong>Lord Nelson</strong> broke the rules of sea warfare off Cape Trafalgar on 21 October 1805. Outnumbered twenty-seven battleships to thirty-three French and Spanish warships, he refused to fight in neat parallel lines. Instead, Nelson steered HMS <em>Victory</em> straight through the enemy fleet in two attacking columns.</p>\n<p class=\"prose-p\">Point-blank broadsides shattered rival flagships. British crews captured nineteen ships without losing one vessel of their own. A French musket ball killed Nelson on deck, yet Trafalgar ended European sea rivalry for a century and launched the global <em>Pax Britannica</em>.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Admiral <strong>Lord Nelson</strong> broke the rules of sea warfare off Cape Trafalgar on 21 October 1805. Outnumbered twenty-seven battleships to thirty-three French and Spanish warships, he refused to fight in neat parallel lines. Instead, Nelson steered HMS <em>Victory</em> straight through the enemy fleet in two attacking columns.</p>\n<p class=\"prose-p\">Point-blank broadsides shattered rival flagships. British crews captured nineteen ships without losing one vessel of their own. A French musket ball killed Nelson on deck, yet Trafalgar ended European sea rivalry for a century and launched the global <em>Pax Britannica</em>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Admiral <strong>Lord Nelson</strong> broke the rules of sea warfare off Cape Trafalgar on 21 October 1805. Outnumbered twenty-seven battleships to thirty-three French and Spanish warships, he refused to fight in neat parallel lines. Instead, Nelson split his fleet into two attacking columns, steering HMS <em>Victory</em> straight through the enemy line.</p>\n<p class=\"prose-p\">Point-blank broadsides shattered rival flagships. British crews captured or destroyed eighteen enemy ships without losing a single vessel of their own. A French sniper killed Nelson on deck, yet Trafalgar ended Napoleon’s invasion threat. It secured the Royal Navy’s global sea command, later called the <em>Pax Britannica</em>.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Admiral <strong>Lord Nelson</strong> broke the rules of sea warfare off Cape Trafalgar on 21 October 1805. Outnumbered twenty-seven battleships to thirty-three French and Spanish warships, he refused to fight in neat parallel lines. Instead, Nelson split his fleet into two attacking columns, steering HMS <em>Victory</em> straight through the enemy line.</p>\n<p class=\"prose-p\">Point-blank broadsides shattered rival flagships. British crews captured or destroyed eighteen enemy ships without losing a single vessel of their own. A French sniper killed Nelson on deck, yet Trafalgar ended Napoleon’s invasion threat. It secured the Royal Navy’s global sea command, later called the <em>Pax Britannica</em>.</p>",
           "image": "/images/battle_of_trafalgar_turner.jpg",
           "caption": "J. M. W. Turner, The Battle of Trafalgar, 21 October 1805 (1822–1824, National Maritime Museum BHC0565): Admiral Lord Nelson’s flagship HMS Victory pierces the Franco-Spanish battle line, securing over a century of Royal Navy mastery across global trade routes.",
           "image_alt": "J. M. W. Turner’s oil painting The Battle of Trafalgar, 21 October 1805 showing Admiral Lord Nelson’s three-deck flagship HMS Victory towering amid cannon smoke, torn sails, and sailors in lifeboats",
@@ -671,7 +671,7 @@ export default {
             {
               "letter": "B",
               "title": "Source B (Official Naval Dispatch): Vice-Admiral Cuthbert Collingwood’s Trafalgar Dispatch (22 October 1805)",
-              "context": "Robert Clive's private letter to the East India Company directors following the acquisition of the Diwani in 1765. This marked the transformation of a trading corporation into a sovereign colonial ruler extracting millions in taxation.",
+              "context": "Written the morning after Nelson’s death off Cape Trafalgar, Vice-Admiral Collingwood’s dispatch announced the destruction of Napoleon’s combined invasion fleet.",
               "text": "The ever-to-be-lamented death of Vice-Admiral Lord Viscount Nelson, who, in the late conflict with the enemy, fell in the hour of victory, leaves to me the duty of informing my Lords Commissioners of the Admiralty, that on the nineteenth instant the combined fleets of France and Spain put to sea from Cadiz... On Monday the twenty-first instant, off Cape Trafalgar, the Commander-in-Chief made the signal to bear up in two columns, breaking the enemy’s line with irresistible fury; nineteen ships of the line struck their colours to His Majesty’s fleet.",
               "caption": "Official Admiralty battle report written the day after Trafalgar recording Nelson’s two-column breakthrough against the combined Franco-Spanish fleet.",
               "id": "sbe_l1_src_b",
@@ -682,8 +682,8 @@ export default {
               "citation": "The National Archives, Kew (ADM 1/509) / The London Gazette.",
               "source_context": "Written the morning after Nelson’s death off Cape Trafalgar, Vice-Admiral Collingwood’s dispatch announced the destruction of Napoleon’s combined invasion fleet.",
               "teacher_notes": {
-                "source_context": "Robert Clive's private letter to the East India Company directors following the acquisition of the Diwani in 1765. This marked the transformation of a trading corporation into a sovereign colonial ruler extracting millions in taxation. **Hinge Question:** How does Clive's letter demonstrate that British imperialism in India was driven primarily by corporate financial plunder?",
-                "hinge_question": "Why did smashing both the French and Spanish fleets in a single battle usher in a century of \"Pax Britannica\"?"
+                "source_context": "Written the morning after Nelson’s death off Cape Trafalgar, Vice-Admiral Collingwood’s dispatch announced the destruction of Napoleon’s combined invasion fleet. **Class Discussion:** Why did smashing both the French and Spanish fleets in a single battle help secure British command of global sea lanes, later called the Pax Britannica?",
+                "hinge_question": "Why did smashing both the French and Spanish fleets in a single battle help secure British command of global sea lanes, later called the Pax Britannica?"
               },
               "type": "written",
               "provenance": "Vice-Admiral Cuthbert Collingwood aboard HMS Euryalus off Cape Trafalgar, Official Dispatch to the Admiralty, published in The London Gazette Extraordinary (6 November 1805).",
@@ -754,7 +754,7 @@ export default {
               "citation": "Walter Crane • Published in The Graphic, 1886 / British Library.",
               "source_context": "Walter Crane's magnificent 1886 map celebrated Queen Victoria's global empire. Britain sits at the meridian centre, connected by steamship lanes to colonies across five continents.",
               "teacher_notes": {
-                "source_context": "Walter Crane's magnificent 1886 map celebrated Queen Victoria's global empire. Britain sits at the meridian centre, connected by steamship lanes to colonies across five continents. **Hinge Question:** Why did Victorian cartographers place Britain at the physical centre of world maps, and how did this shape British imperial identity?",
+                "source_context": "Walter Crane's magnificent 1886 map celebrated Queen Victoria's global empire. Britain sits at the meridian centre, connected by steamship lanes to colonies across five continents. **Class Discussion:** Why did Victorian cartographers place Britain at the physical centre of world maps, and how did this shape British imperial identity?",
                 "hinge_question": "Why did Victorian cartographers place Britain at the physical centre of world maps, and how did this shape British imperial identity?"
               },
               "type": "visual",
@@ -778,7 +778,7 @@ export default {
               "citation": "Portsmouth Royal Naval Dockyard / National Museum of the Royal Navy.",
               "source_context": "Launched in 1860 to counter French naval expansion, HMS Warrior was the ultimate weapon of Victorian industrial supremacy. Featuring a 4.5-inch wrought iron armour belt and steam engines, Warrior made all wooden warships obsolete overnight.",
               "teacher_notes": {
-                "source_context": "Launched in 1860 to counter French naval expansion, HMS Warrior was the ultimate weapon of Victorian industrial supremacy. Featuring a 4.5-inch wrought iron armour belt and steam engines, Warrior made all wooden warships obsolete overnight. **Hinge Question:** How did industrial iron and steam technology convert the Royal Navy from an armed sailing fleet into an invincible instrument of global military force?",
+                "source_context": "Launched in 1860 to counter French naval expansion, HMS Warrior was the ultimate weapon of Victorian industrial supremacy. Featuring a 4.5-inch wrought iron armour belt and steam engines, Warrior made all wooden warships obsolete overnight. **Class Discussion:** How did industrial iron and steam technology convert the Royal Navy from an armed sailing fleet into an invincible instrument of global military force?",
                 "hinge_question": "How did industrial iron and steam technology convert the Royal Navy from an armed sailing fleet into an invincible instrument of global military force?"
               },
               "type": "visual",
@@ -1169,7 +1169,7 @@ export default {
         {
           "letter": "A",
           "title": "Source A (Parliamentary Statute): The Navigation Act (1660)",
-          "context": "Robert Clive's private letter to the East India Company directors following the acquisition of the Diwani in 1765. This marked the transformation of a trading corporation into a sovereign colonial ruler extracting millions in taxation.",
+          "context": "Enacted in 1660 and reinforced throughout the eighteenth century, the Navigation Acts formed the legal backbone of British mercantilism by banning foreign ships from colonial trade.",
           "text": "For the increase of shipping and encouragement of the navigation of this nation... no goods or commodities whatsoever shall be imported into or exported out of any lands, islands, plantations, or territories to His Majesty belonging in Asia, Africa, or America, in any other ship or vessel whatsoever, but in such ships or vessels as do truly and without fraud belong only to the people of England... and whereof the master and three-fourths of the mariners at least are English.",
           "caption": "Statutory text of the Navigation Act compelling all colonial raw materials to travel in English-owned, English-crewed merchant vessels.",
           "id": "sbe_l1_src_a",
@@ -1180,7 +1180,7 @@ export default {
           "citation": "Statutes of the Realm, Parliamentary Archives, Westminster.",
           "source_context": "Enacted in 1660 and reinforced throughout the eighteenth century, the Navigation Acts formed the legal backbone of British mercantilism by banning foreign ships from colonial trade.",
           "teacher_notes": {
-            "source_context": "Robert Clive's private letter to the East India Company directors following the acquisition of the Diwani in 1765. This marked the transformation of a trading corporation into a sovereign colonial ruler extracting millions in taxation. **Hinge Question:** How does Clive's letter demonstrate that British imperialism in India was driven primarily by corporate financial plunder?",
+            "source_context": "Enacted in 1660 and reinforced throughout the eighteenth century, the Navigation Acts formed the legal backbone of British mercantilism by banning foreign ships from colonial trade. **Class Discussion:** How did forcing colonies to use only British ships help fund the growth of the Royal Navy?",
             "hinge_question": "How did forcing colonies to use only British ships help fund the growth of the Royal Navy?"
           },
           "type": "written",
@@ -1196,7 +1196,7 @@ export default {
         {
           "letter": "B",
           "title": "Source B (Official Naval Dispatch): Vice-Admiral Cuthbert Collingwood’s Trafalgar Dispatch (22 October 1805)",
-          "context": "Robert Clive's private letter to the East India Company directors following the acquisition of the Diwani in 1765. This marked the transformation of a trading corporation into a sovereign colonial ruler extracting millions in taxation.",
+          "context": "Written the morning after Nelson’s death off Cape Trafalgar, Vice-Admiral Collingwood’s dispatch announced the destruction of Napoleon’s combined invasion fleet.",
           "text": "The ever-to-be-lamented death of Vice-Admiral Lord Viscount Nelson, who, in the late conflict with the enemy, fell in the hour of victory, leaves to me the duty of informing my Lords Commissioners of the Admiralty, that on the nineteenth instant the combined fleets of France and Spain put to sea from Cadiz... On Monday the twenty-first instant, off Cape Trafalgar, the Commander-in-Chief made the signal to bear up in two columns, breaking the enemy’s line with irresistible fury; nineteen ships of the line struck their colours to His Majesty’s fleet.",
           "caption": "Official Admiralty battle report written the day after Trafalgar recording Nelson’s two-column breakthrough against the combined Franco-Spanish fleet.",
           "id": "sbe_l1_src_b",
@@ -1207,8 +1207,8 @@ export default {
           "citation": "The National Archives, Kew (ADM 1/509) / The London Gazette.",
           "source_context": "Written the morning after Nelson’s death off Cape Trafalgar, Vice-Admiral Collingwood’s dispatch announced the destruction of Napoleon’s combined invasion fleet.",
           "teacher_notes": {
-            "source_context": "Robert Clive's private letter to the East India Company directors following the acquisition of the Diwani in 1765. This marked the transformation of a trading corporation into a sovereign colonial ruler extracting millions in taxation. **Hinge Question:** How does Clive's letter demonstrate that British imperialism in India was driven primarily by corporate financial plunder?",
-            "hinge_question": "Why did smashing both the French and Spanish fleets in a single battle usher in a century of \"Pax Britannica\"?"
+            "source_context": "Written the morning after Nelson’s death off Cape Trafalgar, Vice-Admiral Collingwood’s dispatch announced the destruction of Napoleon’s combined invasion fleet. **Class Discussion:** Why did smashing both the French and Spanish fleets in a single battle help secure British command of global sea lanes, later called the Pax Britannica?",
+            "hinge_question": "Why did smashing both the French and Spanish fleets in a single battle help secure British command of global sea lanes, later called the Pax Britannica?"
           },
           "type": "written",
           "provenance": "Vice-Admiral Cuthbert Collingwood aboard HMS Euryalus off Cape Trafalgar, Official Dispatch to the Admiralty, published in The London Gazette Extraordinary (6 November 1805).",
@@ -1234,7 +1234,7 @@ export default {
           "citation": "Walter Crane • Published in The Graphic, 1886 / British Library.",
           "source_context": "Walter Crane's magnificent 1886 map celebrated Queen Victoria's global empire. Britain sits at the meridian centre, connected by steamship lanes to colonies across five continents.",
           "teacher_notes": {
-            "source_context": "Walter Crane's magnificent 1886 map celebrated Queen Victoria's global empire. Britain sits at the meridian centre, connected by steamship lanes to colonies across five continents. **Hinge Question:** Why did Victorian cartographers place Britain at the physical centre of world maps, and how did this shape British imperial identity?",
+            "source_context": "Walter Crane's magnificent 1886 map celebrated Queen Victoria's global empire. Britain sits at the meridian centre, connected by steamship lanes to colonies across five continents. **Class Discussion:** Why did Victorian cartographers place Britain at the physical centre of world maps, and how did this shape British imperial identity?",
             "hinge_question": "Why did Victorian cartographers place Britain at the physical centre of world maps, and how did this shape British imperial identity?"
           },
           "type": "visual",
@@ -1258,7 +1258,7 @@ export default {
           "citation": "Portsmouth Royal Naval Dockyard / National Museum of the Royal Navy.",
           "source_context": "Launched in 1860 to counter French naval expansion, HMS Warrior was the ultimate weapon of Victorian industrial supremacy. Featuring a 4.5-inch wrought iron armour belt and steam engines, Warrior made all wooden warships obsolete overnight.",
           "teacher_notes": {
-            "source_context": "Launched in 1860 to counter French naval expansion, HMS Warrior was the ultimate weapon of Victorian industrial supremacy. Featuring a 4.5-inch wrought iron armour belt and steam engines, Warrior made all wooden warships obsolete overnight. **Hinge Question:** How did industrial iron and steam technology convert the Royal Navy from an armed sailing fleet into an invincible instrument of global military force?",
+            "source_context": "Launched in 1860 to counter French naval expansion, HMS Warrior was the ultimate weapon of Victorian industrial supremacy. Featuring a 4.5-inch wrought iron armour belt and steam engines, Warrior made all wooden warships obsolete overnight. **Class Discussion:** How did industrial iron and steam technology convert the Royal Navy from an armed sailing fleet into an invincible instrument of global military force?",
             "hinge_question": "How did industrial iron and steam technology convert the Royal Navy from an armed sailing fleet into an invincible instrument of global military force?"
           },
           "type": "visual",
@@ -1349,7 +1349,7 @@ export default {
             ],
             "oracy_prompt": "Tell your partner how naval bases and industrial dockyards worked together to protect global trade."
           },
-          "model_answer": "One reason maritime naval supremacy sustained the British Empire was that it guarded global trade routes. After Admiral Lord Nelson defeated the Franco-Spanish fleet at Trafalgar in 1805, the Royal Navy ruled the oceans for a century. Warships enforced the Navigation Acts so Caribbean sugar and colonial cotton sailed safely to British ports, while the 1889 Two-Power Standard kept Britain’s fleet equal to two rivals combined. As a result, naval supremacy was vital for protecting the trade that sustained the empire.\n\nAnother reason was that industrial dockyards gave Britain modern ships no rival could match. Over ten thousand workers at Portsmouth Royal Dockyard used Marc Brunel’s 1803 steam block mills to mass-produce rigging pulleys quickly. Later, the 1860 ironclad HMS Warrior combined steam engines with thick iron armour, making wooden warships outdated overnight. Consequently, industrial dockyards were vital for keeping the Royal Navy strong enough to sustain the empire.",
+          "model_answer": "One reason maritime naval supremacy sustained the British Empire was that it guarded global trade routes. After Admiral Lord Nelson defeated the Franco-Spanish fleet at Trafalgar in 1805, the Royal Navy secured command of global sea lanes. Warships enforced the Navigation Acts so Caribbean sugar and colonial cotton sailed safely to British ports, while the 1889 Two-Power Standard kept Britain’s fleet equal to two rivals combined. As a result, naval supremacy was vital for protecting the trade that sustained the empire.\n\nAnother reason was that industrial dockyards gave Britain modern ships no rival could match. Over ten thousand workers at Portsmouth Royal Dockyard used Marc Brunel’s 1803 steam block mills to mass-produce rigging pulleys quickly. Later, the 1860 ironclad HMS Warrior combined steam engines with thick iron armour, making wooden warships outdated overnight. Consequently, industrial dockyards were vital for keeping the Royal Navy strong enough to sustain the empire.",
           "topic": "Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)",
           "model_tiers": {
             "tier_building": {
@@ -1367,11 +1367,12 @@ export default {
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One reason maritime naval supremacy sustained the British Empire was that it guarded global trade routes. After Admiral Lord Nelson defeated the Franco-Spanish fleet at Trafalgar in 1805, the Royal Navy ruled the oceans for a century. Warships enforced the Navigation Acts so Caribbean sugar and colonial cotton sailed safely to British ports, while the 1889 Two-Power Standard kept Britain’s fleet equal to two rivals combined. As a result, naval supremacy was vital for protecting the trade that sustained the empire. Another reason was that industrial dockyards gave Britain modern ships no rival could match. Over ten thousand workers at Portsmouth Royal Dockyard used Marc Brunel’s 1803 steam block mills to mass-produce rigging pulleys quickly. Later, the 1860 ironclad HMS Warrior combined steam engines with thick iron armour, making wooden warships outdated overnight. Consequently, industrial dockyards were vital for keeping the Royal Navy strong enough to sustain the empire.",
+              "text": "One reason maritime naval supremacy sustained the British Empire was that it guarded global trade routes. After Admiral Lord Nelson defeated the Franco-Spanish fleet at Trafalgar in 1805, the Royal Navy secured command of global sea lanes. Warships enforced the Navigation Acts so Caribbean sugar and colonial cotton sailed safely to British ports, while the 1889 Two-Power Standard kept Britain’s fleet equal to two rivals combined. As a result, naval supremacy was vital for protecting the trade that sustained the empire.\n\nAnother reason was that industrial dockyards gave Britain modern ships no rival could match. Over ten thousand workers at Portsmouth Royal Dockyard used Marc Brunel’s 1803 steam block mills to mass-produce rigging pulleys quickly. Later, the 1860 ironclad HMS Warrior combined steam engines with thick iron armour, making wooden warships outdated overnight. Consequently, industrial dockyards were vital for keeping the Royal Navy strong enough to sustain the empire.",
               "verdict": "Develops two clear explanation paragraphs packed with exact lesson evidence (Trafalgar 1805, Navigation Acts, Two-Power Standard, Portsmouth, Brunel, HMS Warrior) and closes both with explicit causal links."
             }
           },
-          "inWorkbook": false
+          "inWorkbook": false,
+          "model": "One reason maritime naval supremacy sustained the British Empire was that it guarded global trade routes. After Admiral Lord Nelson defeated the Franco-Spanish fleet at Trafalgar in 1805, the Royal Navy secured command of global sea lanes. Warships enforced the Navigation Acts so Caribbean sugar and colonial cotton sailed safely to British ports, while the 1889 Two-Power Standard kept Britain’s fleet equal to two rivals combined. As a result, naval supremacy was vital for protecting the trade that sustained the empire.\n\nAnother reason was that industrial dockyards gave Britain modern ships no rival could match. Over ten thousand workers at Portsmouth Royal Dockyard used Marc Brunel’s 1803 steam block mills to mass-produce rigging pulleys quickly. Later, the 1860 ironclad HMS Warrior combined steam engines with thick iron armour, making wooden warships outdated overnight. Consequently, industrial dockyards were vital for keeping the Royal Navy strong enough to sustain the empire."
         }
       ],
       "workbook_recto": {
@@ -1437,7 +1438,7 @@ export default {
           "question": "How did Navigation Acts enrich British ports through colonial trade?",
           "heading": "How did Navigation Acts enrich British ports through colonial trade?",
           "focus_clue": "How did Navigation Acts enrich British ports through colonial trade?",
-          "prose_hash": "7ef53e1621",
+          "prose_hash": "c3291766d3",
           "para_ref": "[1.1]"
         },
         {
@@ -1471,7 +1472,7 @@ export default {
           "question": "How did Admiral Nelson’s tactics win sea control at Trafalgar in 1805?",
           "heading": "How did Admiral Nelson’s tactics win sea control at Trafalgar in 1805?",
           "focus_clue": "How did Admiral Nelson’s tactics win sea control at Trafalgar in 1805?",
-          "prose_hash": "aed6cac449",
+          "prose_hash": "a5dbe1f20f",
           "para_ref": "[1.2]"
         },
         {
@@ -2912,30 +2913,31 @@ export default {
             ],
             "oracy_prompt": "Compare Bengal cloth before 1750 with 1800–1835 tariffs aloud: why was steam alone not the whole story?"
           },
-          "model_answer": "Before 1750, Mughal India led the world in fine cotton production rather than importing foreign cloth. Bengali weavers produced muslin prized as “woven air,” out-competing European makers on price and quality alike. English wool and silk weavers grew so alarmed that Parliament passed the protectionist Calico Acts (1700–1721) to block Indian cotton from domestic shops.\n\nAfter the 1765 Treaty of Allahabad handed Bengal’s taxes to the East India Company, trade conditions turned upside down. Westminster taxed Indian cloth entering Britain at seventy percent while forcing cheap, steam-powered Lancashire cotton into India with minimal duties. Skilled weavers could not survive rigged rules alongside machines, triggering sharp de-industrialisation in which Dhaka plunged from 150,000 people to under 30,000. Comparing both eras proves political power—not steam alone—broke India’s textile lead.",
+          "model_answer": "Trade conditions reversed sharply between 1750 and 1850. Before 1750, skilled Bengali handloom weavers supplied global markets freely, yet after the 1765 Diwani the East India Company forced weavers into low-paid contracts backed by local tax money. Parliament then imposed a 70% import tariff on Indian cottons while letting Lancashire steam-mill cloth enter India almost tax-free. As a result, cheap machine cotton undercut Indian bazaars and shrank Dhaka from 150,000 people to under 30,000, speeding up rapid de-industrialisation.",
           "topic": "Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Indian cloth makers lost their jobs because British factories started making cotton much faster with steam machines. British cloth was sold very cheaply in India, so handloom weavers could not compete. Britain also put taxes on Indian cloth coming into Britain, which made it too expensive for people in Europe to buy.",
+              "text": "Before 1750, Bengali handloom weavers sold prized cloth worldwide. After 1765, East India Company tax rules and cheap British factory cotton left weavers unable to compete, driving them out of work.",
               "verdict": "Identifies factory competition and taxes in simple terms, but misses specific dates, places like Lancashire and Dhaka, and clear causal explanation."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason the Indian textile industry declined was unfair British laws and taxes. After gaining the Diwani of Bengal in 1765, the East India Company used local taxes to buy Indian cloth cheaply. Parliament also placed a 70% import tax on Indian cottons entering Britain while letting British cloth enter India almost tax-free. Another reason was new machine competition from northern England. Between 1800 and 1835, steam-powered mills in Lancashire produced millions of yards of cheap cloth, undercutting Indian handloom weavers in places like Dhaka.",
+              "text": "Before 1750, Bengal exported fine handloom textiles freely. After the 1765 Diwani, however, the East India Company used local taxes to buy cloth cheaply while Parliament placed a 70% tariff on Indian cottons entering Britain. At the same time, Lancashire steam mills flooded India almost tax-free, undercutting weavers across cities like Dhaka.",
               "verdict": "Covers both unfair tariffs and Lancashire steam mills with good factual detail, but leaves the impact on Dhaka and explicit question links underdeveloped."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One reason the Indian textile industry experienced rapid de-industrialisation between 1757 and 1850 was unfair British tariffs and Company control. After the 1765 Diwani of Bengal, the East India Company bought cloth using local taxes and forced weavers into low-paid contracts. Britain then put a 70% import tariff on Indian cottons, while British cloth entered India almost tax-free. Therefore, unfair tariffs blocked Indian sales and caused rapid de-industrialisation. Another reason was cheap factory cloth from Lancashire’s steam-powered mills. Between 1800 and 1835, Lancashire mills flooded Indian bazaars with low-priced machine cotton that village handlooms could not match. Bustling weaving cities like Dhaka shrank from 150,000 people to under 30,000, prompting Governor-General William Bentinck to warn in 1834 of starving weavers. Consequently, Lancashire’s steam mills ruined local cloth makers and sped up de-industrialisation by 1850.",
+              "text": "Trade conditions reversed sharply between 1750 and 1850. Before 1750, skilled Bengali handloom weavers supplied global markets freely, yet after the 1765 Diwani the East India Company forced weavers into low-paid contracts backed by local tax money. Parliament then imposed a 70% import tariff on Indian cottons while letting Lancashire steam-mill cloth enter India almost tax-free. As a result, cheap machine cotton undercut Indian bazaars and shrank Dhaka from 150,000 people to under 30,000, speeding up rapid de-industrialisation.",
               "verdict": "Pairs two clear explanation paragraphs with exact evidence (1765 Diwani, 70% tariff, Lancashire mills, Dhaka population drop, Bentinck 1834) and explicit wrap-up links to de-industrialisation."
             }
           },
           "inWorkbook": false,
-          "disciplinary_focus": "similarity_difference"
+          "disciplinary_focus": "similarity_difference",
+          "model": "Trade conditions reversed sharply between 1750 and 1850. Before 1750, skilled Bengali handloom weavers supplied global markets freely, yet after the 1765 Diwani the East India Company forced weavers into low-paid contracts backed by local tax money. Parliament then imposed a 70% import tariff on Indian cottons while letting Lancashire steam-mill cloth enter India almost tax-free. As a result, cheap machine cotton undercut Indian bazaars and shrank Dhaka from 150,000 people to under 30,000, speeding up rapid de-industrialisation."
         }
       ],
       "workbook_recto": {
@@ -4632,7 +4634,7 @@ export default {
             ],
             "oracy_prompt": "Share one clue pointing to a cartridge mutiny and one proving wider royal rebellion in 1857."
           },
-          "model_answer": "Military records from early 1857 make it easy to see why British officials tried to label the conflict a limited “sepoy mutiny.” Issuing the Pattern 1853 Enfield rifle with greased paper cartridges sparked fierce religious alarm among Hindu and Muslim soldiers. When British officers chained eighty-five sepoys in irons at Meerut, comrades broke free on 10 May 1857 and began an armed revolt inside the army.\n\nYet wider political evidence proves the crisis went far beyond rifle grease. Lord Dalhousie’s Doctrine of Lapse had seized Indian states by banning traditional adoption of heirs, pushing rulers and communities alike toward defiance. Rebel troops marched on Delhi to rally around the Mughal throne, while twenty-two-year-old widowed queen Rani Lakshmibai fought to defend Jhansi from British siege.\n\nCombining both sets of voices reveals that rifle cartridges lit the fuse, but years of Company annexation turned a mutiny into a major northern uprising—so severe that Parliament passed the Government of India Act 1858 to establish direct British Raj rule.",
+          "model_answer": "On the one hand, 1857 did begin inside army camps as a military mutiny over rifle cartridges. When officers issued the Pattern 1853 Enfield rifle, sepoys had to bite paper tubes rumoured to be greased with cow and pig fat, offending both Hindu and Muslim beliefs. After eighty-five soldiers at Meerut were jailed in May 1857 for refusing them, fellow sepoys freed their comrades and shot their British officers.\n\nOn the other hand, deep political anger turned this mutiny into a far wider uprising. Since 1848, Governor-General Lord Dalhousie had used the Doctrine of Lapse to take Jhansi, Satara, and Nagpur, and annexed wealthy Awadh in 1856, angering 75,000 Awadh-born sepoys. Rebels marched to Delhi to hail Mughal Emperor Bahadur Shah Zafar as India’s ruler, while Rani Lakshmibai led brave cavalry resistance at Jhansi until June 1858, and the Azamgarh Proclamation rallied landlords and artisans alike.\n\nOverall, I mostly disagree with the statement. Although fighting stayed mainly in northern and central India, cartridges were only the spark on years of resentment, forcing Britain to pass the 1858 Government of India Act and end Company rule.",
           "topic": "Enquiry Writing • Judgement Essay (Agree / Disagree / Verdict • 15 mins)",
           "model_tiers": {
             "tier_building": {
@@ -4650,12 +4652,13 @@ export default {
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "On the one hand, 1857 did begin inside army camps as a military mutiny over rifle cartridges. When officers issued the Pattern 1853 Enfield rifle, sepoys had to bite paper tubes rumoured to be greased with cow and pig fat, offending both Hindu and Muslim beliefs. After eighty-five soldiers at Meerut were jailed in May 1857 for refusing them, fellow sepoys freed their comrades and shot their British officers. On the other hand, deep political anger turned this mutiny into a far wider uprising. Since 1848, Governor-General Lord Dalhousie had used the Doctrine of Lapse to take Jhansi, Satara, and Nagpur, and annexed wealthy Awadh in 1856, angering 75,000 Awadh-born sepoys. Rebels marched to Delhi to hail Mughal Emperor Bahadur Shah Zafar as India’s ruler, while Rani Lakshmibai led brave cavalry resistance at Jhansi until June 1858, and the Azamgarh Proclamation rallied landlords and artisans alike. Overall, I mostly disagree with the statement. Although fighting stayed mainly in northern and central India, cartridges were only the spark on years of resentment, forcing Britain to pass the 1858 Government of India Act and end Company rule.",
+              "text": "On the one hand, 1857 did begin inside army camps as a military mutiny over rifle cartridges. When officers issued the Pattern 1853 Enfield rifle, sepoys had to bite paper tubes rumoured to be greased with cow and pig fat, offending both Hindu and Muslim beliefs. After eighty-five soldiers at Meerut were jailed in May 1857 for refusing them, fellow sepoys freed their comrades and shot their British officers.\n\nOn the other hand, deep political anger turned this mutiny into a far wider uprising. Since 1848, Governor-General Lord Dalhousie had used the Doctrine of Lapse to take Jhansi, Satara, and Nagpur, and annexed wealthy Awadh in 1856, angering 75,000 Awadh-born sepoys. Rebels marched to Delhi to hail Mughal Emperor Bahadur Shah Zafar as India’s ruler, while Rani Lakshmibai led brave cavalry resistance at Jhansi until June 1858, and the Azamgarh Proclamation rallied landlords and artisans alike.\n\nOverall, I mostly disagree with the statement. Although fighting stayed mainly in northern and central India, cartridges were only the spark on years of resentment, forcing Britain to pass the 1858 Government of India Act and end Company rule.",
               "verdict": "Delivers a balanced, evidence-rich essay weighing the Enfield cartridge spark against wider political annexations and resistance, ending with a nuanced judgement."
             }
           },
           "inWorkbook": false,
-          "disciplinary_focus": "evidence"
+          "disciplinary_focus": "evidence",
+          "model": "On the one hand, 1857 did begin inside army camps as a military mutiny over rifle cartridges. When officers issued the Pattern 1853 Enfield rifle, sepoys had to bite paper tubes rumoured to be greased with cow and pig fat, offending both Hindu and Muslim beliefs. After eighty-five soldiers at Meerut were jailed in May 1857 for refusing them, fellow sepoys freed their comrades and shot their British officers.\n\nOn the other hand, deep political anger turned this mutiny into a far wider uprising. Since 1848, Governor-General Lord Dalhousie had used the Doctrine of Lapse to take Jhansi, Satara, and Nagpur, and annexed wealthy Awadh in 1856, angering 75,000 Awadh-born sepoys. Rebels marched to Delhi to hail Mughal Emperor Bahadur Shah Zafar as India’s ruler, while Rani Lakshmibai led brave cavalry resistance at Jhansi until June 1858, and the Azamgarh Proclamation rallied landlords and artisans alike.\n\nOverall, I mostly disagree with the statement. Although fighting stayed mainly in northern and central India, cartridges were only the spark on years of resentment, forcing Britain to pass the 1858 Government of India Act and end Company rule."
         }
       ],
       "workbook_recto": {
@@ -5427,7 +5430,7 @@ export default {
               "citation": "Adalbert von Rößler (1884) • Bundesarchiv, Koblenz.",
               "source_context": "Contemporary 1884–1885 German illustration by Adalbert von Rößler showing Imperial Chancellor Otto von Bismarck inside the Radziwill Palace in Berlin addressing plenipotentiaries from fourteen Western powers gathered before a wall map of Central Africa.",
               "teacher_notes": {
-                "source_context": "Contemporary engraving by Adalbert von Rößler depicting German Chancellor Otto von Bismarck presiding over the opening of the Berlin Conference in November 1884. Bismarck addresses ambassadors from fourteen European powers in front of a giant wall map of Africa. Not a single African representative was invited. **Hinge Question:** How does Source A illustrate that the partition of Africa was an act of European diplomatic power that completely excluded African voices?",
+                "source_context": "Contemporary engraving by Adalbert von Rößler depicting German Chancellor Otto von Bismarck presiding over the opening of the Berlin Conference in November 1884. Bismarck addresses ambassadors from fourteen European powers in front of a giant wall map of Africa. Not a single African representative was invited. **Class Discussion:** How does Source A illustrate that the partition of Africa was an act of European diplomatic power that completely excluded African voices?",
                 "hinge_question": "How does Source A illustrate that the partition of Africa was an act of European diplomatic power that completely excluded African voices?"
               },
               "type": "visual",
@@ -5614,7 +5617,7 @@ export default {
               "citation": "Letter dictated by King Lobengula of the Matabele to Queen Victoria, Bulawayo, November 1888 / National Archives of Zimbabwe.",
               "source_context": "In 1888, agents representing diamond magnate Cecil Rhodes secured the \"Rudd Concession\" from King Lobengula of the Ndebele (Matabele) nation in southern Africa. While Lobengula believed he had merely granted limited digging rights to a few miners, Rhodes used the English text to claim all mineral rights across Zimbabwe and secure a royal charter for the British South Africa Company. Upon discovering the deception, Lobengula dispatched an urgent diplomatic petition directly to Queen Victoria.",
               "teacher_notes": {
-                "source_context": "In 1888, agents representing diamond magnate Cecil Rhodes secured the \"Rudd Concession\" from King Lobengula of the Ndebele (Matabele) nation in southern Africa. While Lobengula believed he had merely granted limited digging rights to a few miners, Rhodes used the English text to claim all mineral rights across Zimbabwe and secure a royal charter for the British South Africa Company. Upon discovering the deception, Lobengula dispatched an urgent diplomatic petition directly to Queen Victoria. **Hinge Question:** Why did Cecil Rhodes and European imperialists rely on deceptive legal contracts alongside Maxim guns to seize African territories?",
+                "source_context": "In 1888, agents representing diamond magnate Cecil Rhodes secured the \"Rudd Concession\" from King Lobengula of the Ndebele (Matabele) nation in southern Africa. While Lobengula believed he had merely granted limited digging rights to a few miners, Rhodes used the English text to claim all mineral rights across Zimbabwe and secure a royal charter for the British South Africa Company. Upon discovering the deception, Lobengula dispatched an urgent diplomatic petition directly to Queen Victoria. **Class Discussion:** Why did Cecil Rhodes and European imperialists rely on deceptive legal contracts alongside Maxim guns to seize African territories?",
                 "hinge_question": "Why did Cecil Rhodes and European imperialists rely on deceptive legal contracts alongside Maxim guns to seize African territories?"
               },
               "type": "written",
@@ -5653,7 +5656,7 @@ export default {
               "citation": "Imperial War Museums / Royal Armouries, Leeds.",
               "source_context": "The world’s first fully automatic recoil-operated machine gun, invented by Hiram Maxim in 1884, firing 600 rounds per minute. British colonial forces deployed Maxim guns across Africa, including General Kitchener’s army at Omdurman in 1898.",
               "teacher_notes": {
-                "source_context": "The world’s first fully automatic recoil-operated machine gun, invented by Hiram Maxim in 1884, firing 600 rounds per minute. British colonial forces deployed Maxim guns across Africa, including General Kitchener’s army at Omdurman in 1898. **Hinge Question:** Why did Victorian imperialists celebrate the Maxim gun as a \"humanitarian\" weapon of rapid pacification, while African historians view it as an instrument of mechanised slaughter?",
+                "source_context": "The world’s first fully automatic recoil-operated machine gun, invented by Hiram Maxim in 1884, firing 600 rounds per minute. British colonial forces deployed Maxim guns across Africa, including General Kitchener’s army at Omdurman in 1898. **Class Discussion:** Why did Victorian imperialists celebrate the Maxim gun as a \"humanitarian\" weapon of rapid pacification, while African historians view it as an instrument of mechanised slaughter?",
                 "hinge_question": "Why did Victorian imperialists celebrate the Maxim gun as a \"humanitarian\" weapon of rapid pacification, while African historians view it as an instrument of mechanised slaughter?"
               },
               "type": "visual",
@@ -5704,7 +5707,7 @@ export default {
               "citation": "Rudyard Kipling • McClure's Magazine, February 1899.",
               "source_context": "Poem published in 1899 urging imperial powers to colonise and rule foreign societies as a moral obligation.",
               "teacher_notes": {
-                "source_context": "Poem published in 1899 urging imperial powers to colonise and rule foreign societies as a moral obligation. **Hinge Question:** What phrase reveals Kipling’s paternalistic belief that colonised peoples were incapable of governing themselves?",
+                "source_context": "Poem published in 1899 urging imperial powers to colonise and rule foreign societies as a moral obligation. **Class Discussion:** What phrase reveals Kipling’s paternalistic belief that colonised peoples were incapable of governing themselves?",
                 "hinge_question": "What phrase reveals Kipling’s paternalistic belief that colonised peoples were incapable of governing themselves?"
               },
               "type": "written",
@@ -6152,7 +6155,7 @@ export default {
           "citation": "Adalbert von Rößler (1884) • Bundesarchiv, Koblenz.",
           "source_context": "Contemporary 1884–1885 German illustration by Adalbert von Rößler showing Imperial Chancellor Otto von Bismarck inside the Radziwill Palace in Berlin addressing plenipotentiaries from fourteen Western powers gathered before a wall map of Central Africa.",
           "teacher_notes": {
-            "source_context": "Contemporary engraving by Adalbert von Rößler depicting German Chancellor Otto von Bismarck presiding over the opening of the Berlin Conference in November 1884. Bismarck addresses ambassadors from fourteen European powers in front of a giant wall map of Africa. Not a single African representative was invited. **Hinge Question:** How does Source A illustrate that the partition of Africa was an act of European diplomatic power that completely excluded African voices?",
+            "source_context": "Contemporary engraving by Adalbert von Rößler depicting German Chancellor Otto von Bismarck presiding over the opening of the Berlin Conference in November 1884. Bismarck addresses ambassadors from fourteen European powers in front of a giant wall map of Africa. Not a single African representative was invited. **Class Discussion:** How does Source A illustrate that the partition of Africa was an act of European diplomatic power that completely excluded African voices?",
             "hinge_question": "How does Source A illustrate that the partition of Africa was an act of European diplomatic power that completely excluded African voices?"
           },
           "type": "visual",
@@ -6176,7 +6179,7 @@ export default {
           "citation": "Letter dictated by King Lobengula of the Matabele to Queen Victoria, Bulawayo, November 1888 / National Archives of Zimbabwe.",
           "source_context": "In 1888, agents representing diamond magnate Cecil Rhodes secured the \"Rudd Concession\" from King Lobengula of the Ndebele (Matabele) nation in southern Africa. While Lobengula believed he had merely granted limited digging rights to a few miners, Rhodes used the English text to claim all mineral rights across Zimbabwe and secure a royal charter for the British South Africa Company. Upon discovering the deception, Lobengula dispatched an urgent diplomatic petition directly to Queen Victoria.",
           "teacher_notes": {
-            "source_context": "In 1888, agents representing diamond magnate Cecil Rhodes secured the \"Rudd Concession\" from King Lobengula of the Ndebele (Matabele) nation in southern Africa. While Lobengula believed he had merely granted limited digging rights to a few miners, Rhodes used the English text to claim all mineral rights across Zimbabwe and secure a royal charter for the British South Africa Company. Upon discovering the deception, Lobengula dispatched an urgent diplomatic petition directly to Queen Victoria. **Hinge Question:** Why did Cecil Rhodes and European imperialists rely on deceptive legal contracts alongside Maxim guns to seize African territories?",
+            "source_context": "In 1888, agents representing diamond magnate Cecil Rhodes secured the \"Rudd Concession\" from King Lobengula of the Ndebele (Matabele) nation in southern Africa. While Lobengula believed he had merely granted limited digging rights to a few miners, Rhodes used the English text to claim all mineral rights across Zimbabwe and secure a royal charter for the British South Africa Company. Upon discovering the deception, Lobengula dispatched an urgent diplomatic petition directly to Queen Victoria. **Class Discussion:** Why did Cecil Rhodes and European imperialists rely on deceptive legal contracts alongside Maxim guns to seize African territories?",
             "hinge_question": "Why did Cecil Rhodes and European imperialists rely on deceptive legal contracts alongside Maxim guns to seize African territories?"
           },
           "type": "written",
@@ -6202,7 +6205,7 @@ export default {
           "citation": "Imperial War Museums / Royal Armouries, Leeds.",
           "source_context": "The world’s first fully automatic recoil-operated machine gun, invented by Hiram Maxim in 1884, firing 600 rounds per minute. British colonial forces deployed Maxim guns across Africa, including General Kitchener’s army at Omdurman in 1898.",
           "teacher_notes": {
-            "source_context": "The world’s first fully automatic recoil-operated machine gun, invented by Hiram Maxim in 1884, firing 600 rounds per minute. British colonial forces deployed Maxim guns across Africa, including General Kitchener’s army at Omdurman in 1898. **Hinge Question:** Why did Victorian imperialists celebrate the Maxim gun as a \"humanitarian\" weapon of rapid pacification, while African historians view it as an instrument of mechanised slaughter?",
+            "source_context": "The world’s first fully automatic recoil-operated machine gun, invented by Hiram Maxim in 1884, firing 600 rounds per minute. British colonial forces deployed Maxim guns across Africa, including General Kitchener’s army at Omdurman in 1898. **Class Discussion:** Why did Victorian imperialists celebrate the Maxim gun as a \"humanitarian\" weapon of rapid pacification, while African historians view it as an instrument of mechanised slaughter?",
             "hinge_question": "Why did Victorian imperialists celebrate the Maxim gun as a \"humanitarian\" weapon of rapid pacification, while African historians view it as an instrument of mechanised slaughter?"
           },
           "type": "visual",
@@ -6226,7 +6229,7 @@ export default {
           "citation": "Rudyard Kipling • McClure's Magazine, February 1899.",
           "source_context": "Poem published in 1899 urging imperial powers to colonise and rule foreign societies as a moral obligation.",
           "teacher_notes": {
-            "source_context": "Poem published in 1899 urging imperial powers to colonise and rule foreign societies as a moral obligation. **Hinge Question:** What phrase reveals Kipling’s paternalistic belief that colonised peoples were incapable of governing themselves?",
+            "source_context": "Poem published in 1899 urging imperial powers to colonise and rule foreign societies as a moral obligation. **Class Discussion:** What phrase reveals Kipling’s paternalistic belief that colonised peoples were incapable of governing themselves?",
             "hinge_question": "What phrase reveals Kipling’s paternalistic belief that colonised peoples were incapable of governing themselves?"
           },
           "type": "written",
@@ -6315,30 +6318,31 @@ export default {
             ],
             "oracy_prompt": "Explain to your partner how Berlin’s rules, quinine, and Maxim guns combined to speed African conquest."
           },
-          "model_answer": "The 1884–1885 Berlin Conference and new industrial tools were decisively significant in accelerating conquest. Fourteen Western envoys carved Africa on paper without inviting a single African ruler, setting the rule of “Effective Occupation” that pushed rivals inland. Daily quinine stripped malaria of its role as Africa’s natural shield, while the Maxim machine gun created brutal firepower imbalance over kingdoms that had previously resisted coastal traders.\n\nImperial ideology mattered nearly as much because voters back home needed moral cover for violent plunder. Rudyard Kipling’s 1899 poem “The White Man’s Burden” framed invasion as noble duty rather than greed. Yet Antwerp clerk E. D. Morel’s cargo ledgers around 1900 exposed the stark reality in King Leopold II’s Congo Free State—rubber and ivory streaming out while only guns and chains sailed back.",
+          "model_answer": "Three forces combined to partition 90% of Africa by 1914. Quinine medicine kept European troops alive against malaria, while Hiram Maxim’s machine gun fired six hundred rounds a minute, killing over ten thousand Sudanese warriors for forty-eight British deaths at Omdurman in 1898. Bismarck’s 1884–85 Berlin Conference—with zero Africans invited—turned conquest into a race through effective occupation rules, while imperial ideology wrongly framed European conquest as a civilising duty. Together, weapons, rules, and ideology enabled rapid takeover.",
           "topic": "Enquiry Writing • Causal Explanation (2 Paragraphs • 12 mins)",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "European countries conquered most of Africa because they had much stronger weapons, like the Maxim machine gun, which could shoot far faster than African spears and older guns. European leaders also met in Berlin in 1884 to share out African land on a map so they could take over countries without fighting each other.",
+              "text": "The Scramble for Africa happened quickly because European armies carried fast Maxim machine guns and used quinine medicine against malaria. Leaders also divided Africa at the 1884 Berlin Conference so empires rushed inland before rivals arrived.",
               "verdict": "Identifies the Maxim gun and the 1884 Berlin meeting simply, without medical factors, specific battles, effective occupation, or explicit question links."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason European powers conquered 90% of Africa was superior weapons and medicine. Hiram Maxim’s machine gun fired six hundred rounds a minute, which helped British troops defeat over ten thousand Sudanese warriors at Omdurman in 1898. Doctors also used quinine medicine to protect European soldiers from catching deadly malaria. Another reason was the 1884–85 Berlin Conference organised by German Chancellor Bismarck. Fourteen Western nations drew borders across Africa and agreed to the rule of effective occupation, meaning empires had to send troops inland to claim land before rivals did.",
+              "text": "Modern technology and European diplomacy worked together to speed conquest. Daily quinine protected soldiers from malaria while Hiram Maxim’s machine gun fired six hundred rounds a minute, crushing defenders at Omdurman in 1898. Meanwhile, Bismarck’s 1884–85 Berlin Conference set the Principle of Effective Occupation, pushing empires to claim inland territory rapidly before rivals could.",
               "verdict": "Explains both technology and the Berlin Conference with exact facts from the lesson, though each paragraph needs an explicit wrap-up link back to the question."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One reason European powers could partition and conquer 90% of Africa between 1884 and 1914 was superior medicine and weapons. Daily doses of quinine protected European troops from deadly malaria inland. Columns also carried Hiram Maxim’s machine gun, firing six hundred rounds per minute; at Omdurman in 1898, British Maxim guns killed over ten thousand Sudanese warriors for just forty-eight British deaths. Therefore, quinine and machine guns let small European armies conquer African lands rapidly. Another reason was the 1884–85 Berlin Conference hosted by German Chancellor Otto von Bismarck. Fourteen Western nations drew borders with zero Africans invited and set the Principle of Effective Occupation, requiring real troops, flags, and tax posts inland to claim territory. As a result, Berlin’s rules sparked an armed race that partitioned 90% of Africa by 1914.",
+              "text": "Three forces combined to partition 90% of Africa by 1914. Quinine medicine kept European troops alive against malaria, while Hiram Maxim’s machine gun fired six hundred rounds a minute, killing over ten thousand Sudanese warriors for forty-eight British deaths at Omdurman in 1898. Bismarck’s 1884–85 Berlin Conference—with zero Africans invited—turned conquest into a race through effective occupation rules, while imperial ideology wrongly framed European conquest as a civilising duty. Together, weapons, rules, and ideology enabled rapid takeover.",
               "verdict": "Develops two tight explanation paragraphs using exact evidence (quinine, Maxim gun, Omdurman 1898, Bismarck, Effective Occupation) and closes both with explicit causal links."
             }
           },
           "inWorkbook": false,
-          "disciplinary_focus": "significance"
+          "disciplinary_focus": "significance",
+          "model": "Three forces combined to partition 90% of Africa by 1914. Quinine medicine kept European troops alive against malaria, while Hiram Maxim’s machine gun fired six hundred rounds a minute, killing over ten thousand Sudanese warriors for forty-eight British deaths at Omdurman in 1898. Bismarck’s 1884–85 Berlin Conference—with zero Africans invited—turned conquest into a race through effective occupation rules, while imperial ideology wrongly framed European conquest as a civilising duty. Together, weapons, rules, and ideology enabled rapid takeover."
         }
       ],
       "workbook_recto": {
@@ -7574,7 +7578,7 @@ export default {
           "citation": "British Board of Trade & Historical Statistics of the United Kingdom / Office for National Statistics Archive.",
           "source_context": "Economic data frequently cited by Optimist historians like Sir John Clapham and T.S. Ashton to demonstrate that the second half of the 19th century witnessed a substantial rise in working-class material living standards.",
           "teacher_notes": {
-            "source_context": "Economic data frequently cited by Optimist historians like Sir John Clapham and T.S. Ashton to demonstrate that the second half of the 19th century witnessed a substantial rise in working-class material living standards. **Hinge Question:** Why do statistical increases in sugar and tea consumption not necessarily prove that workers were happier or healthier?",
+            "source_context": "Economic data frequently cited by Optimist historians like Sir John Clapham and T.S. Ashton to demonstrate that the second half of the 19th century witnessed a substantial rise in working-class material living standards. **Class Discussion:** Why do statistical increases in sugar and tea consumption not necessarily prove that workers were happier or healthier?",
             "hinge_question": "Why do statistical increases in sugar and tea consumption not necessarily prove that workers were happier or healthier?"
           },
           "type": "written",
@@ -7627,7 +7631,7 @@ export default {
           "citation": "John Leech • Punch, or the London Charivari, Volume 5, 1843 / British Library.",
           "source_context": "John Leech's celebrated 1843 engraving visually divided Victorian society into two distinct worlds: the gilded, lavish salon of the capitalist bourgeoisie above, and the dark, subterranean pit of working-class toil below.",
           "teacher_notes": {
-            "source_context": "John Leech's celebrated 1843 engraving visually divided Victorian society into two distinct worlds: the gilded, lavish salon of the capitalist bourgeoisie above, and the dark, subterranean pit of working-class toil below. **Hinge Question:** How does Leech use visual contrast in Source C to challenge the Victorian narrative of universal industrial progress?",
+            "source_context": "John Leech's celebrated 1843 engraving visually divided Victorian society into two distinct worlds: the gilded, lavish salon of the capitalist bourgeoisie above, and the dark, subterranean pit of working-class toil below. **Class Discussion:** How does Leech use visual contrast in Source C to challenge the Victorian narrative of universal industrial progress?",
             "hinge_question": "How does Leech use visual contrast in Source C to challenge the Victorian narrative of universal industrial progress?"
           },
           "type": "visual",
@@ -7651,7 +7655,7 @@ export default {
           "citation": "Dadabhai Naoroji • Swan Sonnenschein & Co., London, 1901 / London School of Economics Library.",
           "source_context": "Dadabhai Naoroji's pioneering 'Drain Theory' provided the scientific economic critique that underpinned the Indian National Congress, proving that British prosperity was subsidised by colonial impoverishment.",
           "teacher_notes": {
-            "source_context": "Dadabhai Naoroji's pioneering 'Drain Theory' provided the scientific economic critique that underpinned the Indian National Congress, proving that British prosperity was subsidised by colonial impoverishment. **Hinge Question:** What evidence does Source D provide that Victorian British wealth was directly dependent upon the systematic underdevelopment of India?",
+            "source_context": "Dadabhai Naoroji's pioneering 'Drain Theory' provided the scientific economic critique that underpinned the Indian National Congress, proving that British prosperity was subsidised by colonial impoverishment. **Class Discussion:** What evidence does Source D provide that Victorian British wealth was directly dependent upon the systematic underdevelopment of India?",
             "hinge_question": "What evidence does Source D provide that Victorian British wealth was directly dependent upon the systematic underdevelopment of India?"
           },
           "type": "written",
@@ -7677,7 +7681,7 @@ export default {
           "citation": "Lord Curzon of Kedleston, Address at the Byculla Club, Bombay, November 1901 / Speeches by Lord Curzon of Kedleston, Vol. II.",
           "source_context": "Lord Curzon served as Viceroy of India from 1899 to 1905, presiding over the British Raj at its zenith. Curzon firmly believed in the \"civilising mission\", arguing that British imperial governance was a selfless moral duty that brought peace, impartial courts of law, irrigation canals, and modern railway infrastructure to millions of subjects.",
           "teacher_notes": {
-            "source_context": "Lord Curzon served as Viceroy of India from 1899 to 1905, presiding over the British Raj at its zenith. Curzon firmly believed in the \"civilising mission\", arguing that British imperial governance was a selfless moral duty that brought peace, impartial courts of law, irrigation canals, and modern railway infrastructure to millions of subjects. **Hinge Question:** Why did Victorian imperial administrators like Curzon view British rule as a \"providential instrument for good\", while Indian nationalists viewed it as systematic economic exploitation?",
+            "source_context": "Lord Curzon served as Viceroy of India from 1899 to 1905, presiding over the British Raj at its zenith. Curzon firmly believed in the \"civilising mission\", arguing that British imperial governance was a selfless moral duty that brought peace, impartial courts of law, irrigation canals, and modern railway infrastructure to millions of subjects. **Class Discussion:** Why did Victorian imperial administrators like Curzon view British rule as a \"providential instrument for good\", while Indian nationalists viewed it as systematic economic exploitation?",
             "hinge_question": "Why did Victorian imperial administrators like Curzon view British rule as a \"providential instrument for good\", while Indian nationalists viewed it as systematic economic exploitation?"
           },
           "type": "written",
@@ -7764,11 +7768,12 @@ export default {
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "On the one hand, defenders of the Empire claimed British rule brought real modern progress between 1851 and 1914. At the 1851 Great Exhibition inside London’s Crystal Palace, six million visitors saw steam machinery celebrating Britain as the workshop of the world. In India, engineers and Indian workers built over 25,000 miles of railway lines, large irrigation canals, and telegraph wires that supporters like Lord Curzon claimed brought order and faster trade. On the other hand, strong evidence shows this infrastructure served colonial extraction over local welfare. Railway tracks ran from farms to ports to ship out cotton and wheat and rush troops inland. During the 1876–1878 Great Famines, Viceroy Lytton refused to halt grain exports or cap food prices while around ten million people starved. Later, Indian MP Dadabhai Naoroji proved through his Drain of Wealth theory that Britain siphoned millions in Indian taxes to London, sparking the 1905 Swadeshi boycotts of British cloth. Overall, I agree to only a very small extent. Even the 1851 Great Exhibition displayed the seized Koh-i-Noor diamond beside British steam looms, proving that railways and trade mainly carried profits to Britain while millions paid the human price.",
+              "text": "On the one hand, defenders of the Empire claimed British rule brought real modern progress between 1851 and 1914. At the 1851 Great Exhibition inside London’s Crystal Palace, six million visitors saw steam machinery celebrating Britain as the workshop of the world. In India, engineers and Indian workers built over 25,000 miles of railway lines, large irrigation canals, and telegraph wires that supporters like Lord Curzon claimed brought order and faster trade.\n\nOn the other hand, strong evidence shows this infrastructure served colonial extraction over local welfare. Railway tracks ran from farms to ports to ship out cotton and wheat and rush troops inland. During the 1876–1878 Great Famines, Viceroy Lytton refused to halt grain exports or cap food prices while around ten million people starved. Later, Indian MP Dadabhai Naoroji proved through his Drain of Wealth theory that Britain siphoned millions in Indian taxes to London, sparking the 1905 Swadeshi boycotts of British cloth.\n\nOverall, I agree to only a very small extent. Even the 1851 Great Exhibition displayed the seized Koh-i-Noor diamond beside British steam looms, proving that railways and trade mainly carried profits to Britain while millions paid the human price.",
               "verdict": "Weighs engineering achievements against famine policy, Naoroji’s Drain of Wealth, and Swadeshi boycotts in clear Year 8 prose, finishing with a sharp, sustained verdict."
             }
           },
-          "inWorkbook": false
+          "inWorkbook": false,
+          "model": "On the one hand, defenders of the Empire claimed British rule brought real modern progress between 1851 and 1914. At the 1851 Great Exhibition inside London’s Crystal Palace, six million visitors saw steam machinery celebrating Britain as the workshop of the world. In India, engineers and Indian workers built over 25,000 miles of railway lines, large irrigation canals, and telegraph wires that supporters like Lord Curzon claimed brought order and faster trade.\n\nOn the other hand, strong evidence shows this infrastructure served colonial extraction over local welfare. Railway tracks ran from farms to ports to ship out cotton and wheat and rush troops inland. During the 1876–1878 Great Famines, Viceroy Lytton refused to halt grain exports or cap food prices while around ten million people starved. Later, Indian MP Dadabhai Naoroji proved through his Drain of Wealth theory that Britain siphoned millions in Indian taxes to London, sparking the 1905 Swadeshi boycotts of British cloth.\n\nOverall, I agree to only a very small extent. Even the 1851 Great Exhibition displayed the seized Koh-i-Noor diamond beside British steam looms, proving that railways and trade mainly carried profits to Britain while millions paid the human price."
         }
       ],
       "workbook_recto": {
@@ -9333,30 +9338,31 @@ export default {
             ],
             "oracy_prompt": "Compare India’s 1947 exit with Ghana’s 1957 transition aloud: what similarity linked both?"
           },
-          "model_answer": "Britain’s exits from India in 1947 and Egypt in 1956 looked very different on the surface, yet exposed the same underlying reality. Years of mass resistance led by figures like Mahatma Gandhi, combined with wartime debt, forced Mountbatten into a rushed five-week Partition line leaving tragic upheaval. Nine years later, Egypt’s President Nasser seized the Suez Canal, and Britain’s failed attempt to intervene ended any lingering illusion that London could command global power alone.\n\nAcross Africa’s “Wind of Change,” colonies shared unstoppable momentum toward freedom while travelling distinct paths. In March 1957, Kwame Nkrumah won self-rule for Ghana as Britain’s first Black African colony to become independent through political campaigning, whereas other territories such as Kenya faced intense conflict before independence. By 1965, most former colonies lowered the Union flag and joined the Commonwealth as equal states.",
+          "model_answer": "Internal resistance shattered colonial consent while post-war weakness removed Britain’s ability to fight back. In India, Gandhi’s mass protests made rule unsustainable for nearly bankrupt Britain by August 1947. In Africa, Kwame Nkrumah led Ghana to independence in March 1957, and the 1952–1960 Kenya Emergency forced negotiations with Jomo Kenyatta by 1963. Meanwhile, Eisenhower’s threat to crash the pound during the 1956 Suez Crisis exposed Britain’s decline, leading Macmillan to accept Africa’s “wind of change” in 1960.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Britain’s empire ended quickly after 1945 because people in India and Africa protested for independence. Mahatma Gandhi led the Salt March in 1930, and India won freedom in 1947 alongside Pakistan. Britain was also nearly bankrupt after the Second World War. In 1956, the United States forced Britain to retreat from the Suez Canal crisis, showing it could no longer rule colonies by force.",
+              "text": "British decolonisation happened quickly because people in India and Africa protested strongly for freedom. At the same time, Britain was weak and nearly bankrupt after 1945, and the 1956 Suez Crisis forced a humiliating retreat.",
               "verdict": "Identifies anti-colonial protest and post-war economic weakness simply with accurate dates, though detail on Ghana, Kenya, and causal links is brief."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason the empire ended rapidly was determined resistance from colonised peoples. Gandhi’s 1930 Salt March and cloth boycotts united millions across India, while Kwame Nkrumah led Ghana to independence in 1957 and resistance during the 1952–1960 Kenya Emergency pressured Britain to negotiate with Jomo Kenyatta. Another reason was Britain’s war debt and the 1956 Suez Crisis. Nearly bankrupt in 1945, Clement Attlee left India in August 1947. When Anthony Eden invaded Egypt in 1956, President Eisenhower threatened the pound, forcing a retreat that led to Macmillan’s 1960 “Wind of Change” speech.",
+              "text": "Anti-colonial resistance and British weakness reinforced each other after 1945. Gandhi’s protests led India to freedom in 1947, Kwame Nkrumah freed Ghana in 1957, and Kenyan resistance pressured Britain to negotiate with Jomo Kenyatta. Meanwhile, post-war bankruptcy and US pressure over the 1956 Suez Crisis proved Britain could no longer hold colonies by force.",
               "verdict": "Explains both anti-colonial pressure and British economic/diplomatic limits with accurate Year 8 evidence across India, Suez, Ghana, and Kenya."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One reason Britain’s empire ended so rapidly between 1947 and 1965 was mass anti-colonial resistance that destroyed colonial consent. In India, Mahatma Gandhi’s 1930 Salt March and cloth boycotts united millions alongside Congress, while over 2.5 million Indian troops served in WWII. Across Africa, Kwame Nkrumah led Ghana to freedom in March 1957, and fierce Kenyan resistance forced negotiations with Jomo Kenyatta by 1963. This meant Britain could no longer hold colonies cheaply or peacefully. A second factor was Britain’s post-war bankruptcy and the 1956 Suez Crisis. Nearly bankrupt in 1945, Clement Attlee rushed Britain’s 1947 exit from India amid Partition violence. Later, when Nasser seized the Suez Canal in 1956, US President Eisenhower threatened to crash the British pound, forcing Eden to retreat. Consequently, Harold Macmillan acknowledged Africa’s “wind of change” in 1960 as colonies joined the voluntary Commonwealth.",
+              "text": "Internal resistance shattered colonial consent while post-war weakness removed Britain’s ability to fight back. In India, Gandhi’s mass protests made rule unsustainable for nearly bankrupt Britain by August 1947. In Africa, Kwame Nkrumah led Ghana to independence in March 1957, and the 1952–1960 Kenya Emergency forced negotiations with Jomo Kenyatta by 1963. Meanwhile, Eisenhower’s threat to crash the pound during the 1956 Suez Crisis exposed Britain’s decline, leading Macmillan to accept Africa’s “wind of change” in 1960.",
               "verdict": "Develops two tight analytical paragraphs connecting Gandhi, Nkrumah, and Kenyatta with Attlee’s 1945 debt and US financial pressure at Suez."
             }
           },
           "topic": "Decolonisation (1947–1965)",
           "inWorkbook": false,
-          "disciplinary_focus": "similarity_difference"
+          "disciplinary_focus": "similarity_difference",
+          "model": "Internal resistance shattered colonial consent while post-war weakness removed Britain’s ability to fight back. In India, Gandhi’s mass protests made rule unsustainable for nearly bankrupt Britain by August 1947. In Africa, Kwame Nkrumah led Ghana to independence in March 1957, and the 1952–1960 Kenya Emergency forced negotiations with Jomo Kenyatta by 1963. Meanwhile, Eisenhower’s threat to crash the pound during the 1956 Suez Crisis exposed Britain’s decline, leading Macmillan to accept Africa’s “wind of change” in 1960."
         }
       ],
       "workbook_recto": {

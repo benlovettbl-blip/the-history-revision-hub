@@ -278,7 +278,7 @@ export default {
             "trigger": "Emperor Claudius invaded Britain in AD 43 with four Roman legions and packed thousands into walled cities like Londinium and Eboracum.",
             "connective": "Replaced small Celtic roundhouses and shallow field cesspits, risking deadly outbreaks without town drains.",
             "question": "Why did the Roman conquest of AD 43 create new town health problems?",
-            "prose_hash": "e829c2a7c9"
+            "prose_hash": "0b63016e27"
           },
           {
             "step": 2,
@@ -290,7 +290,7 @@ export default {
             "trigger": "Engineers surveyed distant hill springs and built monumental stone aqueducts maintaining a gradual downward gradient of inches per hundred yards over miles.",
             "connective": "Channeled millions of gallons of pristine spring water directly into castella water towers, supplying street fountains, public baths, and elite villas.",
             "question": "How did Roman engineers use aqueducts and pipes to bring clean water?",
-            "prose_hash": "c0ec3560d8"
+            "prose_hash": "1a1a11f8ce"
           },
           {
             "step": 3,
@@ -363,7 +363,7 @@ export default {
           "title": "Celtic Iron Age Settlement vs Imperial Urban Shock",
           "dates": "AD 43",
           "question": "Why did the Roman conquest of AD 43 create new town health problems?",
-          "prose_hash": "e829c2a7c9"
+          "prose_hash": "0b63016e27"
         },
         {
           "step": 2,
@@ -397,7 +397,7 @@ export default {
           "title": "The Gravity Revolution: Aqueducts & Conduits",
           "dates": "c.AD 43–100",
           "question": "How did Roman engineers use aqueducts and pipes to bring clean water?",
-          "prose_hash": "c0ec3560d8"
+          "prose_hash": "1a1a11f8ce"
         },
         {
           "step": 3,
@@ -632,9 +632,9 @@ export default {
           "act": 1,
           "title": "Celtic Settlement and the Roman Conquest (AD 43)",
           "theme_heading": "Celtic Settlement and the Roman Conquest (AD 43)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Woodsmoke drifted over small <strong>Celtic roundhouses</strong> set far apart across green pastures. Few people shared one village, so families dug shallow field <strong>cesspits</strong>. Human waste soaked safely into soil far from clear streams.</p><p class=\"prose-p\">Then AD 43 arrived. <strong>Emperor Claudius</strong> invaded Britain with <strong>four Roman legions</strong> and built packed walled cities like <strong>Londinium</strong> and <strong>Eboracum</strong>. Cramming thousands behind stone walls without drains risked swift, deadly outbreaks.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before AD 43, Iron Age Britons lived in small <strong>timber roundhouses</strong> set far apart across green pastures. Because few families shared one village, villagers dug shallow field <strong>cesspits</strong>. Human waste soaked safely into the soil far away from clear streams.</p><p class=\"prose-p\">Roman invasion changed that balance overnight. In AD 43, <strong>Emperor Claudius</strong> landed in Britain with <strong>four Roman legions</strong> and built crowded walled cities such as <strong>Londinium</strong> and Eboracum. Packing thousands of people behind stone walls without clean water or drains risked swift, deadly outbreaks.</p>",
           "sources": [],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Woodsmoke drifted over small <strong>Celtic roundhouses</strong> set far apart across green pastures. Few people shared one village, so families dug shallow field <strong>cesspits</strong>. Human waste soaked safely into soil far from clear streams.</p><p class=\"prose-p\">Then AD 43 arrived. <strong>Emperor Claudius</strong> invaded Britain with <strong>four Roman legions</strong> and built packed walled cities like <strong>Londinium</strong> and <strong>Eboracum</strong>. Cramming thousands behind stone walls without drains risked swift, deadly outbreaks.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before AD 43, Iron Age Britons lived in small <strong>timber roundhouses</strong> set far apart across green pastures. Because few families shared one village, villagers dug shallow field <strong>cesspits</strong>. Human waste soaked safely into the soil far away from clear streams.</p><p class=\"prose-p\">Roman invasion changed that balance overnight. In AD 43, <strong>Emperor Claudius</strong> landed in Britain with <strong>four Roman legions</strong> and built crowded walled cities such as <strong>Londinium</strong> and Eboracum. Packing thousands of people behind stone walls without clean water or drains risked swift, deadly outbreaks.</p>",
           "image": "/images/ks3_was/was_l1_cameo_emperor_claudius_bust.jpg",
           "image_alt": "First-century Roman marble bust of Emperor Claudius (Antikensammlung Berlin)",
           "caption": "Marble bust of Emperor Claudius (c. AD 41–54, Antikensammlung Berlin): Claudius ordered the AD 43 invasion of Britain, launching the urban expansion that brought gravity-fed aqueducts, public bathhouses, and stone sewers to Britannia.",
@@ -765,7 +765,7 @@ export default {
           "act": 2,
           "title": "Gravity Hydraulics: Aqueducts and Water Towers",
           "theme_heading": "Gravity Hydraulics: Aqueducts and Water Towers",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Soon, local rivers turned brown with city filth. Roman army builders hiked into clean hills to tap pure upland springs. Without steam engines, engineers at <strong>Lindum</strong> in Lincoln used gentle <strong>gravity</strong> instead.</p><p class=\"prose-p\">They laid stone <strong>aqueducts</strong> along a steady downward slope toward each town. Arched channels poured fresh spring water into high storage tanks called <strong>castella</strong>. From there, clay and <strong>lead pipes</strong> fed street fountains, public baths, and rich villas.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Inside these growing Roman towns, local rivers soon turned brown with city filth. Roman army builders marched into clean hills to tap pure distant springs. Without steam engines, engineers at <strong>Lindum</strong> in Lincoln relied on steady <strong>gravity</strong> instead.</p><p class=\"prose-p\">They laid stone <strong>aqueducts</strong> along a gentle downward slope toward each town. Arched channels poured fresh spring water into high distribution towers called <strong>castella</strong>. From there, clay and <strong>lead pipes</strong> fed street fountains, public baths, and rich villas.</p>",
           "sources": [
             {
               "id": "water_l1_src_a",
@@ -783,7 +783,7 @@ export default {
               "context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain.",
               "teacher_notes": {
                 "hinge_question": "Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?",
-                "source_context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain. **Hinge Question:** Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?",
+                "source_context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain. **Class Discussion:** Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?",
                 "provenance_breakdown": {
                   "author": "Excavation survey team recording in situ mosaics at Fishbourne Roman Palace.",
                   "audience": "Archaeologists, historians, and visitors studying Roman Britain.",
@@ -812,7 +812,7 @@ export default {
               "context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. Thousands of miles of lead pipe carried pressurised water beneath Roman streets across the Empire.",
               "teacher_notes": {
                 "hinge_question": "Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
-                "source_context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. **Hinge Question:** Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
+                "source_context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. **Class Discussion:** Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
                 "provenance_breakdown": {
                   "author": "Imperial Roman foundry craftsmen casting plumbing infrastructure.",
                   "audience": "Municipal engineers and imperial administrative overseers.",
@@ -829,7 +829,7 @@ export default {
           "image_alt": "Three-tiered Roman limestone arch bridge of the Pont du Gard aqueduct spanning the River Gardon valley in southern France",
           "caption": "The Roman Pont du Gard Aqueduct (1st century AD): Gravity-fed stone conduits engineered along a gentle downward slope to carry millions of gallons of pure upland spring water daily into Roman castella water towers, street fountains, and bathhouses.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Soon, local rivers turned brown with city filth. Roman army builders hiked into clean hills to tap pure upland springs. Without steam engines, engineers at <strong>Lindum</strong> in Lincoln used gentle <strong>gravity</strong> instead.</p><p class=\"prose-p\">They laid stone <strong>aqueducts</strong> along a steady downward slope toward each town. Arched channels poured fresh spring water into high storage tanks called <strong>castella</strong>. From there, clay and <strong>lead pipes</strong> fed street fountains, public baths, and rich villas.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Inside these growing Roman towns, local rivers soon turned brown with city filth. Roman army builders marched into clean hills to tap pure distant springs. Without steam engines, engineers at <strong>Lindum</strong> in Lincoln relied on steady <strong>gravity</strong> instead.</p><p class=\"prose-p\">They laid stone <strong>aqueducts</strong> along a gentle downward slope toward each town. Arched channels poured fresh spring water into high distribution towers called <strong>castella</strong>. From there, clay and <strong>lead pipes</strong> fed street fountains, public baths, and rich villas.</p>",
           "pair_bridge": "Elite villa mosaic vs soldered lead pipe"
         },
         {
@@ -854,7 +854,7 @@ export default {
               "context": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing. Underfloor cavities (suspensurae) circulated hot air and smoke up hollow wall tiles (tubuli) to heat entire chambers evenly.",
               "teacher_notes": {
                 "hinge_question": "Did public bathhouses genuinely improve Roman public health, or did unchlorinated, shared bathwater spread infectious skin and eye diseases?",
-                "source_context": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing. **Hinge Question:** Did public bathhouses genuinely improve Roman public health, or did unchlorinated, shared bathwater spread infectious skin and eye diseases?",
+                "source_context": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing. **Class Discussion:** Did public bathhouses genuinely improve Roman public health, or did unchlorinated, shared bathwater spread infectious skin and eye diseases?",
                 "provenance_breakdown": {
                   "author": "Archaeological architectural illustrator reconstructing Roman technology.",
                   "audience": "Historians, students, and museum visitors.",
@@ -949,7 +949,7 @@ export default {
               "context": "Seneca lived in rented lodgings directly above public baths in Rome. His vivid letter captures how public baths served as communal meeting places filled with fast-food sellers, thieves, masseurs, and noise.",
               "teacher_notes": {
                 "hinge_question": "Does Seneca's account suggest that Romans visited bathhouses primarily for physical hygiene or for social entertainment?",
-                "source_context": "Seneca lived in rented lodgings directly above public baths in Rome. **Hinge Question:** Does Seneca's account suggest that Romans visited bathhouses primarily for physical hygiene or for social entertainment?",
+                "source_context": "Seneca lived in rented lodgings directly above public baths in Rome. **Class Discussion:** Does Seneca's account suggest that Romans visited bathhouses primarily for physical hygiene or for social entertainment?",
                 "provenance_breakdown": {
                   "author": "Seneca, wealthy Stoic philosopher and imperial advisor.",
                   "audience": "His friend Lucilius and educated Roman elite readers.",
@@ -1062,13 +1062,13 @@ export default {
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason the Romans built good water systems in Britain after AD 43 was to keep crowded new towns and army forts healthy. In busy places like Londinium and Housesteads fort, engineers used stone aqueducts and lead pipes to feed public fountains, bathhouses, and flushing toilets, which helped stop diseases like dysentery. Another reason was to show off Roman power and culture, known as Romanitas. Grand heated bathhouses at Aquae Sulis and luxury villas like Fishbourne Palace impressed local Celtic leaders and encouraged them to live like Romans.",
+              "text": "One reason the Romans built good water systems in Britain after AD 43 was to keep crowded new towns and army forts healthy. In busy places like Londinium and Housesteads fort, engineers used stone aqueducts and lead pipes to feed public fountains, bathhouses, and flushing toilets, which helped stop diseases like dysentery.\n\nAnother reason was to show off Roman power and culture, known as Romanitas. Grand heated bathhouses at Aquae Sulis and luxury villas like Fishbourne Palace impressed local Celtic leaders and encouraged them to live like Romans.",
               "verdict": "Explains two clear reasons with good lesson facts from Londinium, Housesteads, and Fishbourne, but needs explicit wrap-up links at the end of both paragraphs."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One key reason the Romans built advanced water and sanitation systems after AD 43 was to keep crowded new towns and army forts healthy. Unlike small Celtic villages, busy walled cities like Londinium and forts like Housesteads packed thousands of people together, risking deadly diseases such as dysentery. Roman engineers used gravity to build stone aqueducts from clean upland springs to supply public fountains, flushing multi-seat latrines, and bathhouses. Therefore, protecting busy towns from illness directly explains why the Romans built reliable water systems across Britain. Another vital reason was to display imperial power and spread Roman culture, known as Romanitas. Grand public thermae at Aquae Sulis with underfloor hypocaust heating, alongside lead pipes at Fishbourne Palace, showed off Roman wealth and engineering skill to Celtic elites. As a result, impressing conquered Britons explains why the Romans built such impressive water and bathing systems after AD 43.",
+              "text": "One key reason the Romans built advanced water and sanitation systems after AD 43 was to keep crowded new towns and army forts healthy. Unlike small Celtic villages, busy walled cities like Londinium and forts like Housesteads packed thousands of people together, risking deadly diseases such as dysentery. Roman engineers used gravity to build stone aqueducts from clean upland springs to supply public fountains, flushing multi-seat latrines, and bathhouses. Therefore, protecting busy towns from illness directly explains why the Romans built reliable water systems across Britain.\n\nAnother vital reason was to display imperial power and spread Roman culture, known as Romanitas. Grand public thermae at Aquae Sulis with underfloor hypocaust heating, alongside lead pipes at Fishbourne Palace, showed off Roman wealth and engineering skill to Celtic elites. As a result, impressing conquered Britons explains why the Romans built such impressive water and bathing systems after AD 43.",
               "verdict": "Two crisp analytical paragraphs with grounded evidence from Londinium, Housesteads, Aquae Sulis, and Fishbourne, each closing with a direct question link."
             }
           },
@@ -1090,11 +1090,11 @@ export default {
           }
         ],
         "source_context": {
-          "Source A": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. **Hinge Question:** Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
-          "Source B": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing. **Hinge Question:** Did public bathhouses genuinely improve Roman public health, or did unchlorinated, shared bathwater spread infectious skin and eye diseases?",
+          "Source A": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. **Class Discussion:** Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
+          "Source B": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing. **Class Discussion:** Did public bathhouses genuinely improve Roman public health, or did unchlorinated, shared bathwater spread infectious skin and eye diseases?",
           "Source C": "Replacing the strigils photo with Tab. Sulis 10 brings an authentic ordinary Romano-British voice into Lesson 1 alongside elite Roman engineering. **Class Discussion:** Why did so many ordinary visitors to Aquae Sulis write curses on lead sheets about stolen cloaks and gloves?",
-          "Source D": "Seneca lived in rented lodgings directly above public baths in Rome. **Hinge Question:** Does Seneca's account suggest that Romans visited bathhouses primarily for physical hygiene or for social entertainment?",
-          "Source E": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain. **Hinge Question:** Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?"
+          "Source D": "Seneca lived in rented lodgings directly above public baths in Rome. **Class Discussion:** Does Seneca's account suggest that Romans visited bathhouses primarily for physical hygiene or for social entertainment?",
+          "Source E": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain. **Class Discussion:** Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -1796,7 +1796,7 @@ export default {
           "context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain.",
           "teacher_notes": {
             "hinge_question": "Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?",
-            "source_context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain. **Hinge Question:** Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?",
+            "source_context": "Fishbourne Roman Palace was built shortly after the Roman invasion, likely for client king Tiberius Claudius Cogidubnus. It features one of the earliest and most elaborate private Roman bath suites discovered in Britain. **Class Discussion:** Why did wealthy Romanised elites invest fortunes in private luxury bath suites while ordinary Celtic Britons continued drawing water from outdoor wells?",
             "provenance_breakdown": {
               "author": "Excavation survey team recording in situ mosaics at Fishbourne Roman Palace.",
               "audience": "Archaeologists, historians, and visitors studying Roman Britain.",
@@ -1825,7 +1825,7 @@ export default {
           "context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. Thousands of miles of lead pipe carried pressurised water beneath Roman streets across the Empire.",
           "teacher_notes": {
             "hinge_question": "Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
-            "source_context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. **Hinge Question:** Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
+            "source_context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. **Class Discussion:** Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
             "provenance_breakdown": {
               "author": "Imperial Roman foundry craftsmen casting plumbing infrastructure.",
               "audience": "Municipal engineers and imperial administrative overseers.",
@@ -1853,7 +1853,7 @@ export default {
           "context": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing. Underfloor cavities (suspensurae) circulated hot air and smoke up hollow wall tiles (tubuli) to heat entire chambers evenly.",
           "teacher_notes": {
             "hinge_question": "Did public bathhouses genuinely improve Roman public health, or did unchlorinated, shared bathwater spread infectious skin and eye diseases?",
-            "source_context": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing. **Hinge Question:** Did public bathhouses genuinely improve Roman public health, or did unchlorinated, shared bathwater spread infectious skin and eye diseases?",
+            "source_context": "Roman thermae were civic palaces designed for progressive sweating, scraping, and bathing. **Class Discussion:** Did public bathhouses genuinely improve Roman public health, or did unchlorinated, shared bathwater spread infectious skin and eye diseases?",
             "provenance_breakdown": {
               "author": "Archaeological architectural illustrator reconstructing Roman technology.",
               "audience": "Historians, students, and museum visitors.",
@@ -1909,7 +1909,7 @@ export default {
           "context": "Seneca lived in rented lodgings directly above public baths in Rome. His vivid letter captures how public baths served as communal meeting places filled with fast-food sellers, thieves, masseurs, and noise.",
           "teacher_notes": {
             "hinge_question": "Does Seneca's account suggest that Romans visited bathhouses primarily for physical hygiene or for social entertainment?",
-            "source_context": "Seneca lived in rented lodgings directly above public baths in Rome. **Hinge Question:** Does Seneca's account suggest that Romans visited bathhouses primarily for physical hygiene or for social entertainment?",
+            "source_context": "Seneca lived in rented lodgings directly above public baths in Rome. **Class Discussion:** Does Seneca's account suggest that Romans visited bathhouses primarily for physical hygiene or for social entertainment?",
             "provenance_breakdown": {
               "author": "Seneca, wealthy Stoic philosopher and imperial advisor.",
               "audience": "His friend Lucilius and educated Roman elite readers.",
@@ -1953,9 +1953,9 @@ export default {
             "stat": "4 Roman Legions Build Busy Walled Cities",
             "html": "In <strong>AD 43</strong>, Roman legions conquered Britain and built crowded walled towns like <strong>Londinium</strong>. Packing thousands together soon fouled local rivers and risked deadly <strong>disease</strong>.",
             "spoken": "How much progress did the Romans make in public health? <short pause> In AD 43 , Roman legions conquered Britain and built crowded walled towns like Londinium . Packing thousands together soon fouled local rivers and risked deadly disease .",
-            "paired_prose_hash": "7aea8f6911",
+            "paired_prose_hash": "0b63016e27",
             "connective": "How much progress did the Romans make in public health?",
-            "prose_hash": "9febd4f482",
+            "prose_hash": "0b63016e27",
             "svgConfig": {
               "type": "flow",
               "ariaLabel": "AD 43 Roman urban growth fouling local rivers in Britain",
@@ -1995,9 +1995,9 @@ export default {
             "stat": "Millions of Gallons Flow Downhill Daily",
             "html": "Roman engineers built giant stone <strong>aqueducts</strong> on a gentle downhill slope. Gravity carried pure mountain spring water into <strong>water towers</strong>, street fountains, and <strong>public baths</strong>.",
             "spoken": "Clever Roman engineers solved water shortages using gravity. <short pause> Roman engineers built giant stone aqueducts on a gentle downhill slope. Gravity carried pure mountain spring water into water towers , street fountains, and public baths .",
-            "paired_prose_hash": "694394df60",
+            "paired_prose_hash": "1a1a11f8ce",
             "connective": "Clever Roman engineers solved water shortages using gravity.",
-            "prose_hash": "8cf881d5bd"
+            "prose_hash": "1a1a11f8ce"
           },
           {
             "badge": "Stage 3",
@@ -2232,7 +2232,7 @@ export default {
             "trigger": "Wealthy monastic foundations engineered private five-stage settling tanks, lead pipes, and fresh spring water conduits feeding lavatorium washing basins.",
             "connective": "Enabled monks to live far healthier, longer lives than townspeople, proving clean water was achievable when funded by religious endowments.",
             "question": "Why did medieval monasteries have much cleaner water than busy towns?",
-            "prose_hash": "67c944f0a4"
+            "prose_hash": "c47645e720"
           },
           {
             "step": 4,
@@ -2361,7 +2361,7 @@ export default {
           "title": "Monastic Hydraulics: Canterbury & Medieval Abbeys",
           "dates": "c.1165–1300",
           "question": "Why did medieval monasteries have much cleaner water than busy towns?",
-          "prose_hash": "67c944f0a4"
+          "prose_hash": "c47645e720"
         },
         {
           "step": 4,
@@ -2598,7 +2598,7 @@ export default {
               "context": "Medieval towns held Court Leet hearings twice a year where neighbours sworn on oath reported sanitation offences. Fines ranged from 2d for uncleaned gutters to 40d for contaminating drinking streams.",
               "teacher_notes": {
                 "hinge_question": "Why were small municipal fines of 6d or 12d ineffective at permanently keeping medieval streets clean?",
-                "source_context": "Medieval towns held Court Leet hearings twice a year where neighbours reported sanitation offences. **Hinge Question:** Why were small municipal fines of 6d or 12d ineffective at permanently keeping medieval streets clean?",
+                "source_context": "Medieval towns held Court Leet hearings twice a year where neighbours reported sanitation offences. **Class Discussion:** Why were small municipal fines of 6d or 12d ineffective at permanently keeping medieval streets clean?",
                 "provenance_breakdown": {
                   "author": "Winchester borough jurors recording local legal violations.",
                   "audience": "Town bailiffs, magistrates, and the borough community.",
@@ -2646,7 +2646,7 @@ export default {
           "act": 3,
           "title": "Monastic Hydraulics: Christchurch Priory and Five Settling Tanks (c.1165)",
           "theme_heading": "Monastic Hydraulics: Christchurch Priory and Five Settling Tanks (c.1165)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Step through the high stone gate of <strong>Christchurch Priory</strong> in Canterbury around 1165, and the air smelled far cleaner. Pure hillside spring water travelled underground through monastic lead pipes. Five stone <strong>settling tanks</strong> slowed the flow so grit sank before water reached the kitchens.</p><p class=\"prose-p\">Monks also set stone toilets above diverted streams so rushing water carried waste straight out. Wealthy houses like <strong>Fountains Abbey</strong> in Yorkshire kept clean fishponds too. Medieval builders knew high hygiene, whenever Church wealth paid the bill.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Behind the high stone gates of <strong>Christchurch Priory</strong> in Canterbury around 1165, the air smelled far cleaner than in town alleys. Pure hillside spring water travelled underground into the cloisters through monastic <strong>lead pipes</strong>. Five stone <strong>settling tanks</strong> slowed the flow so sand and grit sank before water reached the kitchens.</p><p class=\"prose-p\">Monks also built stone toilets above <strong>diverted streams</strong> so rushing water carried waste straight out. Wealthy houses like <strong>Fountains Abbey</strong> in Yorkshire kept clean fishponds too. Medieval builders understood good hygiene whenever Church wealth paid the bill.</p>",
           "sources": [
             {
               "id": "water_l2_src_c",
@@ -2664,7 +2664,7 @@ export default {
               "context": "Created around 1165, this Canterbury drawing is Europe's earliest surviving civil engineering diagram. It shows lead pipes bringing spring water from outside the city walls, distributing clean water by gravity to monastic buildings.",
               "teacher_notes": {
                 "hinge_question": "Why were monastic water supply systems so much cleaner and more advanced than town water systems?",
-                "source_context": "Created around 1165, this Canterbury drawing is Europe's earliest surviving civil engineering diagram. **Hinge Question:** Why were monastic water supply systems so much cleaner and more advanced than town water systems?",
+                "source_context": "Created around 1165, this Canterbury drawing is Europe's earliest surviving civil engineering diagram. **Class Discussion:** Why were monastic water supply systems so much cleaner and more advanced than town water systems?",
                 "provenance_breakdown": {
                   "author": "Prior Wibert of Canterbury Priory documenting his engineering works.",
                   "audience": "Benedictine monks of Christ Church and future priory custodians.",
@@ -2677,7 +2677,7 @@ export default {
               "story_bridge": "Drawn around 1165, this Canterbury Priory plan maps the hillside pipes and five settling tanks built when Church wealth funded clean water."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Step through the high stone gate of <strong>Christchurch Priory</strong> in Canterbury around 1165, and the air smelled far cleaner. Pure hillside spring water travelled underground through monastic lead pipes. Five stone <strong>settling tanks</strong> slowed the flow so grit sank before water reached the kitchens.</p><p class=\"prose-p\">Monks also set stone toilets above diverted streams so rushing water carried waste straight out. Wealthy houses like <strong>Fountains Abbey</strong> in Yorkshire kept clean fishponds too. Medieval builders knew high hygiene, whenever Church wealth paid the bill.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Behind the high stone gates of <strong>Christchurch Priory</strong> in Canterbury around 1165, the air smelled far cleaner than in town alleys. Pure hillside spring water travelled underground into the cloisters through monastic <strong>lead pipes</strong>. Five stone <strong>settling tanks</strong> slowed the flow so sand and grit sank before water reached the kitchens.</p><p class=\"prose-p\">Monks also built stone toilets above <strong>diverted streams</strong> so rushing water carried waste straight out. Wealthy houses like <strong>Fountains Abbey</strong> in Yorkshire kept clean fishponds too. Medieval builders understood good hygiene whenever Church wealth paid the bill.</p>",
           "image": "/images/ks3_was/was_l2_b2_canterbury_priory_water_tower.jpg",
           "image_alt": "Twelfth-century two-storey Norman stone and flint Water Tower and lavatorium washhouse standing beside the cloister walls of Christ Church Priory at Canterbury Cathedral",
           "caption": "Prior Wibert’s Norman Water Tower (Lavatorium) at Christ Church Priory, Canterbury Cathedral (c. 1160): Clean hilltop spring water passed through five settling tanks before feeding monastic washbasins, kitchens, and running-water latrines.",
@@ -2728,7 +2728,7 @@ export default {
               "context": "Medieval medical theory believed the body contained four humours. When the Black Death struck, doctors attempted bloodletting and lancing buboes to let out the corrupted humour, often speeding up blood poisoning.",
               "teacher_notes": {
                 "hinge_question": "Why did medieval doctors believe foul-smelling air (miasma) was the primary cause of plague rather than fleas and rats?",
-                "source_context": "Medieval medical theory believed the body contained four humours. **Hinge Question:** Why did medieval doctors believe foul-smelling air (miasma) was the primary cause of plague rather than fleas and rats?",
+                "source_context": "Medieval medical theory believed the body contained four humours. **Class Discussion:** Why did medieval doctors believe foul-smelling air (miasma) was the primary cause of plague rather than fleas and rats?",
                 "provenance_breakdown": {
                   "author": "Manuscript illuminator creating religious and medical scenes.",
                   "audience": "Wealthy noble patrons and church scholars.",
@@ -2765,7 +2765,7 @@ export default {
               "context": "Following recurring outbreaks of pestilence after 1348, the English Parliament enacted the 1388 Statute of Cambridge. It imposed an enormous £20 fine on anyone who dumped butchery entrails or dung into rivers or ditches.",
               "teacher_notes": {
                 "hinge_question": "Why was a national law from Parliament nearly impossible to enforce in distant provincial towns without a modern police force?",
-                "source_context": "Following recurring outbreaks of pestilence after 1348, Parliament enacted the 1388 Statute of Cambridge. **Hinge Question:** Why was a national law from Parliament nearly impossible to enforce in distant provincial towns without a modern police force?",
+                "source_context": "Following recurring outbreaks of pestilence after 1348, Parliament enacted the 1388 Statute of Cambridge. **Class Discussion:** Why was a national law from Parliament nearly impossible to enforce in distant provincial towns without a modern police force?",
                 "provenance_breakdown": {
                   "author": "English Crown and Parliament under King Richard II.",
                   "audience": "Town mayors, sheriffs, bailiffs, and urban citizens throughout England.",
@@ -2868,26 +2868,26 @@ export default {
             "Explain (E): Use \"because / this meant that\" to explain HOW those facts caused the outcome.",
             "Link (L): Finish each of your 2 paragraphs by linking back to the question wording (no intro or conclusion needed)."
           ],
-          "model_answer": "One traditional view argues that medieval towns were dirty and dangerous because crowded boroughs lacked modern drains. Behind packed timber homes in London, York, and Coventry, leaking cesspits soaked near wells while narrow lanes filled with household waste. When the Black Death struck in 1348, people blamed bad smells, known as miasma, rather than fleas and germs, which limited how effectively they could stop epidemics.\n\nHowever, modern historians challenge the idea that medieval people simply ignored filth. Towns hired rakers and night-workers called gong farmers to clear waste, while court leets fined neighbours who dumped rubbish into shared streets. Wealthy monasteries like Christchurch Priory in Canterbury (c. 1165) engineered underground spring-fed pipes and five settling tanks, and Parliament passed the 1388 Statute of Cambridge to stop dumping into rivers.\n\nOverall, medieval towns clearly did not ignore public health. Instead, they made organised civic efforts using the wealth and knowledge available, even though overcrowding and missing germ science kept town streets far dirtier than wealthy monasteries.",
-          "model": "One reason medieval towns suffered worse public health was rapid, unplanned crowding paired with weak local funding. By 1200, growing boroughs like London and Coventry squeezed timber homes beside porous cesspits that leaked into drinking wells, while butchers and tanners fouled rivers. Even with gong farmers, Court Leet fines, and the 1388 Statute of Cambridge, councils lacked tax money and inspectors to enforce cleanliness. Consequently, overcrowding and poor funding explain why town living conditions stayed far worse than in monasteries.\n\nIn contrast, rich Church land gifts and strict religious rules gave monasteries clean water systems. Around 1165, Christchurch Priory in Canterbury piped pure hillside spring water through lead pipes into five settling tanks to trap grit, while diverted streams flushed stone toilets at Fountains Abbey. Therefore, Church wealth and careful planning explain why monasteries achieved much better public health than medieval towns.",
+          "model_answer": "One traditional view argues that medieval towns were dirty and dangerous because crowded boroughs lacked modern drains. Behind packed timber homes in London, York, and Coventry, leaking cesspits soaked near wells while narrow lanes filled with waste from butchers, tanners, and dyers. When the Black Death struck in 1348, people blamed bad smells, known as miasma, rather than fleas and germs, which limited how well they stopped epidemics.\n\nHowever, modern historians challenge the idea that medieval people simply ignored filth. Towns hired rakers and night-workers called gong farmers to clear cesspits, while court leets fined neighbours who dumped rubbish into shared streets. Parliament even passed the 1388 Statute of Cambridge to ban dumping in rivers, and wealthy monasteries like Christchurch Priory in Canterbury engineered spring-fed lead pipes and five settling tanks around 1165.\n\nOverall, I largely agree with the modern view that medieval councils made genuine civic efforts. Town leaders acted actively using the wealth and knowledge available, even though rapid crowding and missing germ science kept streets far dirtier than wealthy monasteries.",
+          "model": "One traditional view argues that medieval towns were dirty and dangerous because crowded boroughs lacked modern drains. Behind packed timber homes in London, York, and Coventry, leaking cesspits soaked near wells while narrow lanes filled with waste from butchers, tanners, and dyers. When the Black Death struck in 1348, people blamed bad smells, known as miasma, rather than fleas and germs, which limited how well they stopped epidemics.\n\nHowever, modern historians challenge the idea that medieval people simply ignored filth. Towns hired rakers and night-workers called gong farmers to clear cesspits, while court leets fined neighbours who dumped rubbish into shared streets. Parliament even passed the 1388 Statute of Cambridge to ban dumping in rivers, and wealthy monasteries like Christchurch Priory in Canterbury engineered spring-fed lead pipes and five settling tanks around 1165.\n\nOverall, I largely agree with the modern view that medieval councils made genuine civic efforts. Town leaders acted actively using the wealth and knowledge available, even though rapid crowding and missing germ science kept streets far dirtier than wealthy monasteries.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Medieval towns were much dirtier than monasteries because too many people lived in narrow, muddy streets with no proper drains. Butchers threw animal waste into the gutters and backyard toilets leaked into drinking wells. Monasteries like Canterbury had clean spring water brought in through lead pipes so the monks stayed much cleaner.",
-              "verdict": "Identifies key differences between dirty towns and cleaner monasteries, but needs stronger explanation of why towns lacked money and how monastic tanks worked."
+              "text": "Some historians say medieval towns were filthy because narrow streets had leaking toilets near wells and no modern drains. When the Black Death came in 1348, people blamed bad smells instead of germs.\n\nOther historians say towns did try to keep clean by hiring gong farmers and fining people who dumped rubbish. Overall, I partly agree because towns made real efforts, even without modern money or science.",
+              "verdict": "Shows both views clearly using leaking toilets, 1348, and gong farmers, but needs named towns, the 1388 Statute of Cambridge, and Christchurch Priory."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason medieval towns had worse public health was rapid crowding without proper drains or taxes. By 1200, towns like London and Coventry packed wooden houses along narrow lanes where porous cesspits leaked into shallow wells. Butchers, tanners, and dyers dumped waste into rivers, and councils lacked full-time inspectors or money to stop them. In contrast, wealthy monasteries like Christchurch Priory in Canterbury were carefully planned using Church money. Around 1165, monks piped hillside spring water through underground lead pipes into five settling tanks and built toilets over diverted streams to wash waste away.",
-              "verdict": "Compares towns and monasteries clearly with solid evidence like Canterbury, settling tanks, and town trades, but misses explicit wrap-up links to the question."
+              "text": "On the one hand, medieval towns looked very dirty because crowded boroughs like London and Coventry squeezed wooden houses beside leaking cesspits and open gutters. When the Black Death struck in 1348, people blamed bad smells called miasma rather than fleas and germs.\n\nOn the other hand, modern historians show councils made genuine efforts. Towns hired street rakers and gong farmers to clear waste, court leets fined polluters, and Parliament passed the 1388 Statute of Cambridge. Wealthy monasteries like Christchurch Priory in Canterbury even built spring-fed lead pipes.\n\nOverall, I largely agree with the modern view. Medieval towns lacked germ science and rich taxes, yet councils still organised practical rules to protect public health.",
+              "verdict": "Balanced two-sided answer using London, Coventry, 1348, gong farmers, the 1388 Statute, and Canterbury. Explaining why money limited town efforts will sharpen the verdict."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One reason medieval towns suffered worse public health was rapid, unplanned crowding paired with weak local funding. By 1200, growing boroughs like London and Coventry squeezed timber homes beside porous cesspits that leaked into drinking wells, while butchers and tanners fouled rivers. Even with gong farmers, Court Leet fines, and the 1388 Statute of Cambridge, councils lacked tax money and inspectors to enforce cleanliness. Consequently, overcrowding and poor funding explain why town living conditions stayed far worse than in monasteries. In contrast, rich Church land gifts and strict religious rules gave monasteries clean water systems. Around 1165, Christchurch Priory in Canterbury piped pure hillside spring water through lead pipes into five settling tanks to trap grit, while diverted streams flushed stone toilets at Fountains Abbey. Therefore, Church wealth and careful planning explain why monasteries achieved much better public health than medieval towns.",
-              "verdict": "Balances urban crowding and weak funding against monastic wealth and hydraulic planning, finishing both analytical paragraphs with explicit question links."
+              "text": "One traditional view argues that medieval towns were dirty and dangerous because crowded boroughs lacked modern drains. Behind packed timber homes in London, York, and Coventry, leaking cesspits soaked near wells while narrow lanes filled with waste from butchers, tanners, and dyers. When the Black Death struck in 1348, people blamed bad smells, known as miasma, rather than fleas and germs, which limited how well they stopped epidemics.\n\nHowever, modern historians challenge the idea that medieval people simply ignored filth. Towns hired rakers and night-workers called gong farmers to clear cesspits, while court leets fined neighbours who dumped rubbish into shared streets. Parliament even passed the 1388 Statute of Cambridge to ban dumping in rivers, and wealthy monasteries like Christchurch Priory in Canterbury engineered spring-fed lead pipes and five settling tanks around 1165.\n\nOverall, I largely agree with the modern view that medieval councils made genuine civic efforts. Town leaders acted actively using the wealth and knowledge available, even though rapid crowding and missing germ science kept streets far dirtier than wealthy monasteries.",
+              "verdict": "Weighs traditional and modern interpretations fairly with exact medieval evidence from London, Coventry, 1348, gong farmers, the 1388 Statute, and Canterbury."
             }
           },
           "inWorkbook": false,
@@ -2909,11 +2909,11 @@ export default {
           }
         ],
         "source_context": {
-          "Source A": "Medieval towns held Court Leet hearings twice a year where neighbours reported sanitation offences. **Hinge Question:** Why were small municipal fines of 6d or 12d ineffective at permanently keeping medieval streets clean?",
-          "Source B": "Created around 1165, this Canterbury drawing is Europe's earliest surviving civil engineering diagram. **Hinge Question:** Why were monastic water supply systems so much cleaner and more advanced than town water systems?",
+          "Source A": "Medieval towns held Court Leet hearings twice a year where neighbours reported sanitation offences. **Class Discussion:** Why were small municipal fines of 6d or 12d ineffective at permanently keeping medieval streets clean?",
+          "Source B": "Created around 1165, this Canterbury drawing is Europe's earliest surviving civil engineering diagram. **Class Discussion:** Why were monastic water supply systems so much cleaner and more advanced than town water systems?",
           "Source C": "Alice Wade’s 1314 case introduces a named medieval London woman and shows pupils the practical clash between private convenience and public sanitation. **Class Discussion:** Why did medieval Londoners worry so much about bad smells (\"stench\") even though they had never heard of germs?",
-          "Source D": "Medieval medical theory believed the body contained four humours. **Hinge Question:** Why did medieval doctors believe foul-smelling air (miasma) was the primary cause of plague rather than fleas and rats?",
-          "Source E": "Following recurring outbreaks of pestilence after 1348, Parliament enacted the 1388 Statute of Cambridge. **Hinge Question:** Why was a national law from Parliament nearly impossible to enforce in distant provincial towns without a modern police force?"
+          "Source D": "Medieval medical theory believed the body contained four humours. **Class Discussion:** Why did medieval doctors believe foul-smelling air (miasma) was the primary cause of plague rather than fleas and rats?",
+          "Source E": "Following recurring outbreaks of pestilence after 1348, Parliament enacted the 1388 Statute of Cambridge. **Class Discussion:** Why was a national law from Parliament nearly impossible to enforce in distant provincial towns without a modern police force?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -3615,7 +3615,7 @@ export default {
           "context": "Medieval towns held Court Leet hearings twice a year where neighbours sworn on oath reported sanitation offences. Fines ranged from 2d for uncleaned gutters to 40d for contaminating drinking streams.",
           "teacher_notes": {
             "hinge_question": "Why were small municipal fines of 6d or 12d ineffective at permanently keeping medieval streets clean?",
-            "source_context": "Medieval towns held Court Leet hearings twice a year where neighbours reported sanitation offences. **Hinge Question:** Why were small municipal fines of 6d or 12d ineffective at permanently keeping medieval streets clean?",
+            "source_context": "Medieval towns held Court Leet hearings twice a year where neighbours reported sanitation offences. **Class Discussion:** Why were small municipal fines of 6d or 12d ineffective at permanently keeping medieval streets clean?",
             "provenance_breakdown": {
               "author": "Winchester borough jurors recording local legal violations.",
               "audience": "Town bailiffs, magistrates, and the borough community.",
@@ -3671,7 +3671,7 @@ export default {
           "context": "Created around 1165, this Canterbury drawing is Europe's earliest surviving civil engineering diagram. It shows lead pipes bringing spring water from outside the city walls, distributing clean water by gravity to monastic buildings.",
           "teacher_notes": {
             "hinge_question": "Why were monastic water supply systems so much cleaner and more advanced than town water systems?",
-            "source_context": "Created around 1165, this Canterbury drawing is Europe's earliest surviving civil engineering diagram. **Hinge Question:** Why were monastic water supply systems so much cleaner and more advanced than town water systems?",
+            "source_context": "Created around 1165, this Canterbury drawing is Europe's earliest surviving civil engineering diagram. **Class Discussion:** Why were monastic water supply systems so much cleaner and more advanced than town water systems?",
             "provenance_breakdown": {
               "author": "Prior Wibert of Canterbury Priory documenting his engineering works.",
               "audience": "Benedictine monks of Christ Church and future priory custodians.",
@@ -3699,7 +3699,7 @@ export default {
           "context": "Medieval medical theory believed the body contained four humours. When the Black Death struck, doctors attempted bloodletting and lancing buboes to let out the corrupted humour, often speeding up blood poisoning.",
           "teacher_notes": {
             "hinge_question": "Why did medieval doctors believe foul-smelling air (miasma) was the primary cause of plague rather than fleas and rats?",
-            "source_context": "Medieval medical theory believed the body contained four humours. **Hinge Question:** Why did medieval doctors believe foul-smelling air (miasma) was the primary cause of plague rather than fleas and rats?",
+            "source_context": "Medieval medical theory believed the body contained four humours. **Class Discussion:** Why did medieval doctors believe foul-smelling air (miasma) was the primary cause of plague rather than fleas and rats?",
             "provenance_breakdown": {
               "author": "Manuscript illuminator creating religious and medical scenes.",
               "audience": "Wealthy noble patrons and church scholars.",
@@ -3727,7 +3727,7 @@ export default {
           "context": "Following recurring outbreaks of pestilence after 1348, the English Parliament enacted the 1388 Statute of Cambridge. It imposed an enormous £20 fine on anyone who dumped butchery entrails or dung into rivers or ditches.",
           "teacher_notes": {
             "hinge_question": "Why was a national law from Parliament nearly impossible to enforce in distant provincial towns without a modern police force?",
-            "source_context": "Following recurring outbreaks of pestilence after 1348, Parliament enacted the 1388 Statute of Cambridge. **Hinge Question:** Why was a national law from Parliament nearly impossible to enforce in distant provincial towns without a modern police force?",
+            "source_context": "Following recurring outbreaks of pestilence after 1348, Parliament enacted the 1388 Statute of Cambridge. **Class Discussion:** Why was a national law from Parliament nearly impossible to enforce in distant provincial towns without a modern police force?",
             "provenance_breakdown": {
               "author": "English Crown and Parliament under King Richard II.",
               "audience": "Town mayors, sheriffs, bailiffs, and urban citizens throughout England.",
@@ -3836,9 +3836,9 @@ export default {
             "stat": "5 Settling Tanks Purified Canterbury Water",
             "html": "Wealthy monasteries stayed far cleaner than towns. At <strong>Canterbury Priory</strong>, lead pipes and five <strong>settling tanks</strong> delivered pure spring water before flushing stone <strong>latrines</strong>.",
             "spoken": "Behind high stone walls, rich monasteries enjoyed far cleaner water. <short pause> Wealthy monasteries stayed far cleaner than towns. At Canterbury Priory , lead pipes and five settling tanks delivered pure spring water before flushing stone latrines .",
-            "paired_prose_hash": "fcd00eb008",
+            "paired_prose_hash": "c47645e720",
             "connective": "Behind high stone walls, rich monasteries enjoyed far cleaner water.",
-            "prose_hash": "b26166850c"
+            "prose_hash": "c47645e720"
           },
           {
             "badge": "Stage 4",
@@ -4477,7 +4477,7 @@ export default {
               "context": "Harington described his water closet in a satirical pamphlet punning on 'a jakes' (privy). He built one prototype at his Kelston country house and another for Queen Elizabeth I at Richmond Palace.",
               "teacher_notes": {
                 "hinge_question": "Why did Harington's flush toilet fail to catch on widely across Britain for nearly 200 years after 1596?",
-                "source_context": "Harington described his water closet in a satirical pamphlet. **Hinge Question:** Why did Harington's flush toilet fail to catch on widely across Britain for nearly 200 years after 1596?",
+                "source_context": "Harington described his water closet in a satirical pamphlet. **Class Discussion:** Why did Harington's flush toilet fail to catch on widely across Britain for nearly 200 years after 1596?",
                 "provenance_breakdown": {
                   "author": "Sir John Harington, Elizabethan courtier and inventor.",
                   "audience": "Educated Elizabethan nobility and court society.",
@@ -4551,7 +4551,7 @@ export default {
               "context": "London townhouses had brick or timber cesspools beneath basements or backyards. Nightsoil collectors emptied them when they overflowed, carrying human waste out to market gardens outside the city.",
               "teacher_notes": {
                 "hinge_question": "How does Pepys' casual reaction show that sewage leaks were seen as an annoying everyday inconvenience rather than a medical danger?",
-                "source_context": "London townhouses had brick or timber cesspools beneath basements. **Hinge Question:** How does Pepys' casual reaction show that sewage leaks were seen as an annoying everyday inconvenience rather than a medical danger?",
+                "source_context": "London townhouses had brick or timber cesspools beneath basements. **Class Discussion:** How does Pepys' casual reaction show that sewage leaks were seen as an annoying everyday inconvenience rather than a medical danger?",
                 "provenance_breakdown": {
                   "author": "Samuel Pepys, senior civil servant in the Navy Office.",
                   "audience": "Private personal diary written in secret Shelton shorthand.",
@@ -4596,7 +4596,7 @@ export default {
               "context": "London Bills of Mortality were compiled weekly from parish church wardens. During the peak in September 1665, deaths outstripped births by nearly 50 to 1, causing mass burials in giant plague pits.",
               "teacher_notes": {
                 "hinge_question": "Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?",
-                "source_context": "London Bills of Mortality were compiled weekly from parish church wardens. **Hinge Question:** Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?",
+                "source_context": "London Bills of Mortality were compiled weekly from parish church wardens. **Class Discussion:** Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?",
                 "provenance_breakdown": {
                   "author": "Parish searchers and clerks surveying London churches.",
                   "audience": "Citizens of London, city magistrates, and the Crown.",
@@ -4734,26 +4734,26 @@ export default {
             "Counter-Argument (2 — ): Challenge the statement with a strong counter-factor or alternative view.",
             "Final Verdict (2–3 Sentences): Come off the fence (\"Overall, I mostly agree / mostly disagree...\") and give one clear reason WHY one side outweighs the other."
           ],
-          "model_answer": "Sources linked to the royal court and wealthy investors reveal that Early Modern England did not lack clever engineering ideas. Sir John Harington built a working flush toilet for Queen Elizabeth I inside Richmond Palace in 1596, while Hugh Myddelton’s New River brought fresher spring water into London with King James I’s backing. These records prove that skilled builders could supply clean water when powerful patrons paid for it.\n\nYet everyday Stuart sources expose how sharply rich palaces differed from ordinary streets as England’s population doubled from 2.5 million to over five million between 1500 and 1700. In 1660, navy clerk Samuel Pepys discovered leaking filth pouring into his own cellar from a neighbour’s pit, and the 1665 Great Plague swept crowded alleys marked with red crosses. Together, the evidence reveals a steep divide between clever elite gadgets and city-wide sanitation.",
-          "model": "On the one hand, clever private water projects appeared in Early Modern London between 1500 and 1700. In 1596, Sir John Harington designed an early flushing water closet, the Ajax, with an overhead tank and brass valve for Queen Elizabeth I. Even bigger was Sir Hugh Myddelton’s 38-mile New River, opened in 1613 with backing from King James I, which carried fresh Hertfordshire spring water through hollowed elm pipes into London.\n\nOn the other hand, everyday sanitation for most people got worse as London swelled past 500,000 residents. Only wealthy households paying yearly fees received piped New River water, while poorer families drank dirty river water or used leaky backyard cesspits—like the cracked vault that flooded Samuel Pepys’s cellar in October 1660. Worse still, doctors blamed bad air rather than germs, leaving the 1665 Great Plague to kill nearly 100,000 Londoners.\n\nOverall, I mostly disagree with the statement. Although private inventors proved clean water could be piped over long distances, high fees, overcrowding, and miasma beliefs meant ordinary Early Modern towns saw very little real progress.",
+          "model_answer": "Sources linked to the royal court reveal that Early Modern England did not lack clever engineering ideas. Sir John Harington built a working flush toilet for Queen Elizabeth I inside Richmond Palace in 1596, while Sir Hugh Myddelton’s 1613 New River piped fresh spring water into London for wealthy paying homes.\n\nYet everyday Stuart sources expose how sharply rich palaces differed from ordinary streets as England’s population doubled from 2.5 million to over five million between 1500 and 1700. In October 1660, Samuel Pepys recorded leaking sewage pouring into his cellar from a neighbour’s pit, and the 1665 Great Plague swept crowded alleys marked with red crosses.",
+          "model": "Sources linked to the royal court reveal that Early Modern England did not lack clever engineering ideas. Sir John Harington built a working flush toilet for Queen Elizabeth I inside Richmond Palace in 1596, while Sir Hugh Myddelton’s 1613 New River piped fresh spring water into London for wealthy paying homes.\n\nYet everyday Stuart sources expose how sharply rich palaces differed from ordinary streets as England’s population doubled from 2.5 million to over five million between 1500 and 1700. In October 1660, Samuel Pepys recorded leaking sewage pouring into his cellar from a neighbour’s pit, and the 1665 Great Plague swept crowded alleys marked with red crosses.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "I partly agree because some clever inventions were made in Early Modern London. In 1596, Sir John Harington invented a flushing toilet for Queen Elizabeth I. Later, in 1613, Sir Hugh Myddelton built the New River to bring fresh spring water from Hertfordshire into London. However, I mostly disagree because most ordinary people still lived in filthy streets. Samuel Pepys wrote in 1660 about sewage leaking into his cellar from a neighbour’s cesspit, and the 1665 Great Plague killed around 100,000 people. Overall, I disagree because only rich people got clean piped water while most streets stayed dirty.",
-              "verdict": "Uses named examples on both sides and reaches a simple verdict, though the explanation of why inventions had limited reach needs more development."
+              "text": "Tudor and Stuart sources show rich palaces had clever water inventions, like Sir John Harington’s flush toilet for Elizabeth I in 1596. Yet Samuel Pepys’s diary shows sewage still leaked into cellars, proving ordinary London streets stayed dirty.",
+              "verdict": "Correctly contrasts Harington’s toilet with Pepys’s diary, though adding the 1613 New River and the 1665 Great Plague will strengthen the answer."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "On the one hand, there were clever new ideas for clean water between 1500 and 1700. Sir John Harington built an early flush toilet called the Ajax at Richmond Palace in 1596, and Sir Hugh Myddelton opened the 38-mile New River in 1613 to pipe Hertfordshire spring water into North London through elm trunks. On the other hand, sanitation for ordinary townsfolk stayed dangerous as London grew past 500,000 people. Only rich fee-paying homes received New River pipes, while most families shared cracked brick cesspits, as Samuel Pepys discovered when sewage flooded his cellar in 1660. Doctors still blamed bad air, and the 1665 Great Plague killed nearly 100,000 Londoners. Overall, I mostly disagree because new pipes only helped wealthy homes while most ordinary streets stayed overcrowded and unhealthy.",
-              "verdict": "Clear two-sided essay with strong factual detail from Harington, Myddelton, Pepys, and 1665, though the verdict could weigh both sides more closely."
+              "text": "Sources from royal courts show England did have clever engineering ideas. Sir John Harington built a flush toilet for Elizabeth I in 1596, and Hugh Myddelton’s 1613 New River piped fresh spring water into London for paying homes.\n\nYet ordinary streets told a grimmer story. Samuel Pepys recorded sewage flooding his cellar in 1660, and the 1665 Great Plague spread quickly through crowded, dirty lanes.",
+              "verdict": "Clear comparison across palace inventions and urban filth using dated sources. Mentioning population doubling and miasma beliefs will raise this to Top Model."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "On the one hand, clever private water projects appeared in Early Modern London between 1500 and 1700. In 1596, Sir John Harington designed an early flushing water closet, the Ajax, with an overhead tank and brass valve for Queen Elizabeth I. Even bigger was Sir Hugh Myddelton’s 38-mile New River, opened in 1613 with backing from King James I, which carried fresh Hertfordshire spring water through hollowed elm pipes into London. On the other hand, everyday sanitation for most people got worse as London swelled past 500,000 residents. Only wealthy households paying yearly fees received piped New River water, while poorer families drank dirty river water or used leaky backyard cesspits—like the cracked vault that flooded Samuel Pepys’s cellar in October 1660. Worse still, doctors blamed bad air rather than germs, leaving the 1665 Great Plague to kill nearly 100,000 Londoners. Overall, I mostly disagree with the statement. Although private inventors proved clean water could be piped over long distances, high fees, overcrowding, and miasma beliefs meant ordinary Early Modern towns saw very little real progress.",
-              "verdict": "Balanced Year 7 judgement essay weighing elite inventions against everyday slum reality, reaching a sharp, well-supported final verdict."
+              "text": "Sources linked to the royal court reveal that Early Modern England did not lack clever engineering ideas. Sir John Harington built a working flush toilet for Queen Elizabeth I inside Richmond Palace in 1596, while Sir Hugh Myddelton’s 1613 New River piped fresh spring water into London for wealthy paying homes.\n\nYet everyday Stuart sources expose how sharply rich palaces differed from ordinary streets as England’s population doubled from 2.5 million to over five million between 1500 and 1700. In October 1660, Samuel Pepys recorded leaking sewage pouring into his cellar from a neighbour’s pit, and the 1665 Great Plague swept crowded alleys marked with red crosses.",
+              "verdict": "Crisp two-paragraph source evaluation contrasting royal engineering with everyday London filth and rapid population growth."
             }
           },
           "inWorkbook": false,
@@ -4776,10 +4776,10 @@ export default {
         ],
         "source_context": {
           "Source D": "Pairing the Lord Mayor’s Orders with the 1665 Bill of Mortality reveals the hidden female labour behind early modern public health statistics. **Class Discussion:** Why might a poor family in 1665 try to stop a Woman Searcher from reporting a plague death in their house?",
-          "Source B": "Harington described his water closet in a satirical pamphlet. **Hinge Question:** Why did Harington's flush toilet fail to catch on widely across Britain for nearly 200 years after 1596?",
+          "Source B": "Harington described his water closet in a satirical pamphlet. **Class Discussion:** Why did Harington's flush toilet fail to catch on widely across Britain for nearly 200 years after 1596?",
           "Source A": "Note Dekker’s early modern spelling (\"vsde\", \"wiues\", \"graue\") and dramatic pamphlet style—great for contrasting emotional journalism with dry statistical tables. **Class Discussion:** What does Dekker’s phrase \"poore men vsde poorely, but not pittifully\" suggest about how class shaped survival during a London plague?",
-          "Source C": "London townhouses had brick or timber cesspools beneath basements. **Hinge Question:** How does Pepys' casual reaction show that sewage leaks were seen as an annoying everyday inconvenience rather than a medical danger?",
-          "Source E": "London Bills of Mortality were compiled weekly from parish church wardens. **Hinge Question:** Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?"
+          "Source C": "London townhouses had brick or timber cesspools beneath basements. **Class Discussion:** How does Pepys' casual reaction show that sewage leaks were seen as an annoying everyday inconvenience rather than a medical danger?",
+          "Source E": "London Bills of Mortality were compiled weekly from parish church wardens. **Class Discussion:** Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -5484,7 +5484,7 @@ export default {
           "context": "Harington described his water closet in a satirical pamphlet punning on 'a jakes' (privy). He built one prototype at his Kelston country house and another for Queen Elizabeth I at Richmond Palace.",
           "teacher_notes": {
             "hinge_question": "Why did Harington's flush toilet fail to catch on widely across Britain for nearly 200 years after 1596?",
-            "source_context": "Harington described his water closet in a satirical pamphlet. **Hinge Question:** Why did Harington's flush toilet fail to catch on widely across Britain for nearly 200 years after 1596?",
+            "source_context": "Harington described his water closet in a satirical pamphlet. **Class Discussion:** Why did Harington's flush toilet fail to catch on widely across Britain for nearly 200 years after 1596?",
             "provenance_breakdown": {
               "author": "Sir John Harington, Elizabethan courtier and inventor.",
               "audience": "Educated Elizabethan nobility and court society.",
@@ -5514,7 +5514,7 @@ export default {
           "context": "London townhouses had brick or timber cesspools beneath basements or backyards. Nightsoil collectors emptied them when they overflowed, carrying human waste out to market gardens outside the city.",
           "teacher_notes": {
             "hinge_question": "How does Pepys' casual reaction show that sewage leaks were seen as an annoying everyday inconvenience rather than a medical danger?",
-            "source_context": "London townhouses had brick or timber cesspools beneath basements. **Hinge Question:** How does Pepys' casual reaction show that sewage leaks were seen as an annoying everyday inconvenience rather than a medical danger?",
+            "source_context": "London townhouses had brick or timber cesspools beneath basements. **Class Discussion:** How does Pepys' casual reaction show that sewage leaks were seen as an annoying everyday inconvenience rather than a medical danger?",
             "provenance_breakdown": {
               "author": "Samuel Pepys, senior civil servant in the Navy Office.",
               "audience": "Private personal diary written in secret Shelton shorthand.",
@@ -5546,7 +5546,7 @@ export default {
           "context": "London Bills of Mortality were compiled weekly from parish church wardens. During the peak in September 1665, deaths outstripped births by nearly 50 to 1, causing mass burials in giant plague pits.",
           "teacher_notes": {
             "hinge_question": "Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?",
-            "source_context": "London Bills of Mortality were compiled weekly from parish church wardens. **Hinge Question:** Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?",
+            "source_context": "London Bills of Mortality were compiled weekly from parish church wardens. **Class Discussion:** Why were mortality rates so much higher in crowded out-parishes like Whitechapel and Stepney than inside the city walls?",
             "provenance_breakdown": {
               "author": "Parish searchers and clerks surveying London churches.",
               "audience": "Citizens of London, city magistrates, and the Crown.",
@@ -6388,8 +6388,8 @@ export default {
             ],
             "oracy_prompt": "Ask your partner: why did Parliament stay cautious for decades after 1831, then fund huge sewers in 1858?"
           },
-          "model_answer": "Between 1800 and 1848, continuity outweighed real improvement across industrial boomtowns. Crowded back-to-back houses forced dozens of families to share overflowing courtyard privies, and Asiatic cholera struck Sunderland in 1831 before sweeping Britain. Even after Edwin Chadwick’s 1842 Sanitary Report proved dirty drains drove illness and death, the permissive 1848 Public Health Act failed to force unwilling town councils to spend money, because laissez-faire MPs resisted interfering.\n\nA dramatic shift came in summer 1858 when the hot, toxic Thames overwhelmed Westminster during the Great Stink. With sewage smell pouring through Parliament’s own windows, MPs finally voted massive funds for Joseph Bazalgette’s intercepting sewer network using 318 million bricks. Change between 1800 and 1858 was therefore dangerously slow at first, then abruptly accelerated once crisis struck lawmakers directly.",
-          "model": "One major reason living conditions worsened in British boomtowns was rapid factory growth paired with cheap, cramped housing. Between 1780 and 1850, millions moved to cities like Manchester and Leeds, where landlords packed families into damp cellars and airless back-to-back houses with zero piped water. Up to sixty people shared one overflowing privy, poisoning local pumps and cutting working-class life expectancy in Manchester to just nineteen years. As a result, overcrowding and leaking waste directly caused living conditions and public health to worsen dramatically.\n\nAnother reason was wrong miasma beliefs and the government’s laissez-faire attitude. When Asiatic cholera arrived in 1831 and killed over 52,000 Britons, doctors blamed foul air rather than dirty water, while councils refused to raise taxes under the optional 1848 Public Health Act. Consequently, government inaction before the 1858 Great Stink allowed deadly epidemics to worsen public health across industrial boomtowns.",
+          "model_answer": "Between 1800 and 1848, continuity outweighed real improvement across industrial boomtowns. Rapid factory growth packed families into damp back-to-back houses in cities like Manchester and Leeds, forcing up to sixty people to share one overflowing courtyard privy. When Asiatic cholera struck Sunderland in 1831 and killed over 52,000 Britons, doctors blamed miasma rather than dirty water. Even after Edwin Chadwick’s 1842 Sanitary Report proved filthy drains drove illness and poverty, laissez-faire MPs refused to force councils to act, leaving the 1848 Public Health Act weak and optional.\n\nA dramatic turning point came in the hot summer of 1858, when raw sewage baking in the River Thames created the Great Stink. With unbearable smells pouring straight through Westminster’s windows, Parliament finally voted massive public funds for engineer Joseph Bazalgette to build 82 miles of brick intercepting sewers using 318 million bricks.\n\nOverall, public health changed dangerously slowly between 1800 and 1858, then shifted suddenly once pollution hit lawmakers directly. The Great Stink broke laissez-faire hesitation, though nationwide progress still awaited later science and compulsory laws.",
+          "model": "Between 1800 and 1848, continuity outweighed real improvement across industrial boomtowns. Rapid factory growth packed families into damp back-to-back houses in cities like Manchester and Leeds, forcing up to sixty people to share one overflowing courtyard privy. When Asiatic cholera struck Sunderland in 1831 and killed over 52,000 Britons, doctors blamed miasma rather than dirty water. Even after Edwin Chadwick’s 1842 Sanitary Report proved filthy drains drove illness and poverty, laissez-faire MPs refused to force councils to act, leaving the 1848 Public Health Act weak and optional.\n\nA dramatic turning point came in the hot summer of 1858, when raw sewage baking in the River Thames created the Great Stink. With unbearable smells pouring straight through Westminster’s windows, Parliament finally voted massive public funds for engineer Joseph Bazalgette to build 82 miles of brick intercepting sewers using 318 million bricks.\n\nOverall, public health changed dangerously slowly between 1800 and 1858, then shifted suddenly once pollution hit lawmakers directly. The Great Stink broke laissez-faire hesitation, though nationwide progress still awaited later science and compulsory laws.",
           "hints": [
             "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
             "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
@@ -6400,20 +6400,20 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Living conditions got worse because factories brought lots of workers into towns like Manchester and Leeds. Landlords built cramped back-to-back houses with no taps or drains, and up to sixty people shared one overflowing toilet. Sewage leaked into street pumps and made people very ill. Cholera also arrived in 1831 and killed thousands of people because doctors thought bad smells caused disease and the government refused to spend tax money on sewers.",
-              "verdict": "Covers housing and cholera clearly in two paragraphs, though it needs specific dates, figures, and explicit links explaining how these factors worsened public health."
+              "text": "Between 1800 and 1848, life stayed very bad in factory towns like Manchester. Families shared crowded toilets, and cholera arrived in 1831, killing thousands while councils refused to pay for sewers.\n\nA big change came in 1858 during the Great Stink, when smelly river waste hit Parliament and MPs paid for new London sewers. Overall, change was very slow at first and then sped up suddenly in 1858.",
+              "verdict": "Clearly contrasts slow change before 1848 with action in 1858, but needs Chadwick’s 1842 Report, laissez-faire, the optional 1848 Act, and Joseph Bazalgette."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason living conditions worsened in Industrial Revolution boomtowns was rapid crowding in cheap housing. Between 1780 and 1850, workers flooded into Manchester and Leeds, where landlords crammed families into damp cellars and airless back-to-back houses with no taps. Up to sixty people shared one privy, poisoning pumps and cutting Manchester workers’ average lifespan to nineteen years. Another reason was wrong medical ideas and a hands-off government attitude called laissez-faire. When cholera struck in 1831, killing over 52,000 people, doctors burned tar against bad air instead of cleaning water, and councils ignored Edwin Chadwick’s 1848 optional Public Health Act.",
-              "verdict": "Strong factual knowledge from Manchester, 1831 cholera, and the 1848 Act across two paragraphs, missing only explicit wrap-up links to the question."
+              "text": "Between 1800 and 1848, public health changed very slowly in industrial boomtowns. Crowded back-to-back houses in Manchester forced dozens of families to share overflowing privies, cutting workers’ average lifespan to nineteen years, and cholera struck Sunderland in 1831. Even after Edwin Chadwick’s 1842 Sanitary Report proved filth bred sickness, laissez-faire MPs made the 1848 Public Health Act optional, so councils ignored it.\n\nChange jumped sharply in summer 1858 during the Great Stink, when sewage smell from the River Thames poured through Parliament’s own windows. MPs finally voted huge funds for Joseph Bazalgette to build 82 miles of brick sewers across London.\n\nOverall, continuity dominated until 1858, when fear at Westminster forced sudden government action.",
+              "verdict": "Strong chronology linking Manchester, 1831 cholera, Chadwick, laissez-faire, and Bazalgette. Expanding the brick-sewer scale and weighing continuity against change will hit Top Model."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One major reason living conditions worsened in British boomtowns was rapid factory growth paired with cheap, cramped housing. Between 1780 and 1850, millions moved to cities like Manchester and Leeds, where landlords packed families into damp cellars and airless back-to-back houses with zero piped water. Up to sixty people shared one overflowing privy, poisoning local pumps and cutting working-class life expectancy in Manchester to just nineteen years. As a result, overcrowding and leaking waste directly caused living conditions and public health to worsen dramatically. Another reason was wrong miasma beliefs and the government’s laissez-faire attitude. When Asiatic cholera arrived in 1831 and killed over 52,000 Britons, doctors blamed foul air rather than dirty water, while councils refused to raise taxes under the optional 1848 Public Health Act. Consequently, government inaction before the 1858 Great Stink allowed deadly epidemics to worsen public health across industrial boomtowns.",
-              "verdict": "Two focused analytical paragraphs integrating Manchester life expectancy, cholera deaths, miasma, and laissez-faire, closing both with clear question links."
+              "text": "Between 1800 and 1848, continuity outweighed real improvement across industrial boomtowns. Rapid factory growth packed families into damp back-to-back houses in cities like Manchester and Leeds, forcing up to sixty people to share one overflowing courtyard privy. When Asiatic cholera struck Sunderland in 1831 and killed over 52,000 Britons, doctors blamed miasma rather than dirty water. Even after Edwin Chadwick’s 1842 Sanitary Report proved filthy drains drove illness and poverty, laissez-faire MPs refused to force councils to act, leaving the 1848 Public Health Act weak and optional.\n\nA dramatic turning point came in the hot summer of 1858, when raw sewage baking in the River Thames created the Great Stink. With unbearable smells pouring straight through Westminster’s windows, Parliament finally voted massive public funds for engineer Joseph Bazalgette to build 82 miles of brick intercepting sewers using 318 million bricks.\n\nOverall, public health changed dangerously slowly between 1800 and 1858, then shifted suddenly once pollution hit lawmakers directly. The Great Stink broke laissez-faire hesitation, though nationwide progress still awaited later science and compulsory laws.",
+              "verdict": "Balanced three-paragraph judgement contrasting 1800–1848 continuity and laissez-faire delay against the decisive 1858 Great Stink turning point."
             }
           },
           "inWorkbook": false,
@@ -6450,11 +6450,11 @@ export default {
           }
         ],
         "source_context": {
-          "Source Source A": "Published in Kay-Shuttleworth’s groundbreaking investigation, The Moral and Physical Condition of the Working Classes in Manchester (1832). Investigating Manchester cotton districts during the 1832 cholera outbreak, Kay-Shuttleworth was among the first physicians to demonstrate that unregulated boomtown construction and overflowing privies condemned industrial workers to chronic disease. **Hinge Question:** Why were speculative landlords permitted to construct unventilated back-to-backs and cellars without any legal sanitary regulations before 1848?",
-          "Source Source B": "Published by British satirist John Leech in the reformist middle-class magazine Punch following London’s second cholera pandemic of 1848–49. The cartoon depicts an unpaved slum court dominated by a coffin merchant, a child playing on a dungheap, and raw sewage seeping from broken privies. **Hinge Question:** Did mid-Victorian cartoonists like Leech believe cholera was spread by bad smells (miasma) or by contaminated water?",
-          "Source Source C": "Written by barrister and Poor Law commissioner Edwin Chadwick in 1842 after surveying over 2,000 local doctors across England, Wales, and Scotland. Chadwick compiled death rates, wage levels, and drainage conditions to show that filth caused premature death and cost taxpayers millions in poor relief. **Hinge Question:** Why did Chadwick believe that spending public taxes on sewers would actually make Britain richer rather than poorer?",
-          "Source Source D": "Published in Punch magazine at the peak of the Great Stink in July 1858. The cartoon personifies the River Thames as a decrepit, slime-covered old man presenting his deadly children—Diphtheria, Scrofula, and Cholera—to the female embodiment of the City of London. **Hinge Question:** Why did the stench of the Thames in 1858 succeed in forcing Parliament to act when thirty years of cholera deaths in the slums had failed?",
-          "Source Source E": "Published in The Illustrated London News during the peak construction of Bazalgette's 82-mile sewer system. Navvies excavated deep trenches through London streets, laying egg-shaped brick tunnels that used natural gravity gradients to carry waste away from the Thames. **Hinge Question:** Why was the egg-shaped cross-section of Bazalgette's brick sewers essential for preventing blockages during dry summer spells?",
+          "Source Source A": "Published in Kay-Shuttleworth’s groundbreaking investigation, The Moral and Physical Condition of the Working Classes in Manchester (1832). Investigating Manchester cotton districts during the 1832 cholera outbreak, Kay-Shuttleworth was among the first physicians to demonstrate that unregulated boomtown construction and overflowing privies condemned industrial workers to chronic disease. **Class Discussion:** Why were speculative landlords permitted to construct unventilated back-to-backs and cellars without any legal sanitary regulations before 1848?",
+          "Source Source B": "Published by British satirist John Leech in the reformist middle-class magazine Punch following London’s second cholera pandemic of 1848–49. The cartoon depicts an unpaved slum court dominated by a coffin merchant, a child playing on a dungheap, and raw sewage seeping from broken privies. **Class Discussion:** Did mid-Victorian cartoonists like Leech believe cholera was spread by bad smells (miasma) or by contaminated water?",
+          "Source Source C": "Written by barrister and Poor Law commissioner Edwin Chadwick in 1842 after surveying over 2,000 local doctors across England, Wales, and Scotland. Chadwick compiled death rates, wage levels, and drainage conditions to show that filth caused premature death and cost taxpayers millions in poor relief. **Class Discussion:** Why did Chadwick believe that spending public taxes on sewers would actually make Britain richer rather than poorer?",
+          "Source Source D": "Published in Punch magazine at the peak of the Great Stink in July 1858. The cartoon personifies the River Thames as a decrepit, slime-covered old man presenting his deadly children—Diphtheria, Scrofula, and Cholera—to the female embodiment of the City of London. **Class Discussion:** Why did the stench of the Thames in 1858 succeed in forcing Parliament to act when thirty years of cholera deaths in the slums had failed?",
+          "Source Source E": "Published in The Illustrated London News during the peak construction of Bazalgette's 82-mile sewer system. Navvies excavated deep trenches through London streets, laying egg-shaped brick tunnels that used natural gravity gradients to carry waste away from the Thames. **Class Discussion:** Why was the egg-shaped cross-section of Bazalgette's brick sewers essential for preventing blockages during dry summer spells?",
           "Source D": "Replacing the cross-unit duplicate Punch \"Father Thames\" cartoon with Mayhew’s 1849 Bermondsey report gives pupils direct on-the-ground evidence of slum drinking water. **Class Discussion:** Why did middle-class readers of The Morning Chronicle react so strongly to Mayhew comparing Bermondsey’s water to \"strong green tea\"?"
         },
         "delivery_plan": {
@@ -8195,8 +8195,8 @@ export default {
             ],
             "oracy_prompt": "Debate with your partner which mattered more to defeating cholera: John Snow’s map or the 1875 law."
           },
-          "model_answer": "John Snow’s 1854 Broad Street spot map was a vital turning point because it offered hard local proof that cholera spread through polluted water rather than bad air. Tracking five hundred Soho deaths around one pump and removing its handle on 8 September 1854 cut cases rapidly. Even so, officials resisted until Louis Pasteur’s 1861 Germ Theory and Robert Koch’s 1884 identification of the cholera microbe finally proved tiny living germs caused disease.\n\nThe 1875 Public Health Act was equally significant because science needed legal force to protect whole towns. Once working-class men won the vote in 1867, MPs had to answer to families living beside open drains. Benjamin Disraeli’s compulsory 1875 Act forced every council to supply clean water, covered sewers, and proper waste removal—turning medical proof into lasting nationwide survival.",
-          "model": "One key reason public health transformed after 1854 was scientific proof that dirty water, not bad air, spread deadly disease. During Soho’s 1854 cholera outbreak, Dr John Snow mapped over 500 deaths around the Broad Street pump, proved 70 beer-drinking Lion Brewery workers survived, and stopped the crisis by removing the pump handle. Soon after, Louis Pasteur’s 1861 Germ Theory and Robert Koch isolating the cholera microbe in 1884 gave hard laboratory proof. Therefore, defeating miasma theory explains why British public health transformed dramatically between 1854 and 1900.\n\nAnother vital reason was the shift to compulsory government laws. After the 1858 Great Stink pushed Joseph Bazalgette to build 82 miles of London sewers, working-class men won the vote in 1867 and Prime Minister Disraeli passed the compulsory 1875 Public Health Act. Consequently, forcing every council to supply clean water and sewers transformed public health nationwide.",
+          "model_answer": "John Snow’s 1854 Broad Street spot map was a vital turning point because it gave hard local proof that cholera spread in polluted water, not bad air. Removing the pump handle cut cases rapidly, and Louis Pasteur’s 1861 Germ Theory plus Robert Koch’s 1884 cholera microbe proof finally ended miasma theory.\n\nYet science needed legal force to protect whole towns. After working-class men won the vote in 1867, Benjamin Disraeli’s compulsory 1875 Public Health Act forced every council to supply clean water and covered sewers, turning proof into lasting survival.",
+          "model": "John Snow’s 1854 Broad Street spot map was a vital turning point because it gave hard local proof that cholera spread in polluted water, not bad air. Removing the pump handle cut cases rapidly, and Louis Pasteur’s 1861 Germ Theory plus Robert Koch’s 1884 cholera microbe proof finally ended miasma theory.\n\nYet science needed legal force to protect whole towns. After working-class men won the vote in 1867, Benjamin Disraeli’s compulsory 1875 Public Health Act forced every council to supply clean water and covered sewers, turning proof into lasting survival.",
           "hints": [
             "Point (P): Open each paragraph by naming one clear factor that directly answers the question.",
             "Evidence (E): Back up your point with 2–3 specific names, dates, or facts from the lesson.",
@@ -8207,20 +8207,20 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Public health improved because Dr John Snow proved dirty water caused cholera in 1854. He made a map of Soho deaths around the Broad Street pump and got the handle taken off so the deaths stopped. Later, Louis Pasteur discovered Germ Theory in 1861, showing tiny germs caused illness. The government also passed the 1875 Public Health Act, which forced councils to provide clean piped water and build proper sewers for everyone.",
-              "verdict": "Correctly identifies John Snow, Germ Theory, and the 1875 Act, though it needs fuller detail on how each proof worked and explicit links back to the question."
+              "text": "Dr John Snow’s 1854 map proved dirty water spread cholera from the Broad Street pump. Pasteur’s 1861 Germ Theory explained why, and the 1875 Public Health Act made councils supply clean water.",
+              "verdict": "Names all three breakthroughs accurately, but needs fuller dates, Koch’s 1884 proof, and the 1867 voting reform."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason public health changed after 1854 was scientific proof that dirty water spread disease. During the 1854 Soho cholera outbreak, Dr John Snow mapped over 500 deaths around the Broad Street pump and noticed that 70 beer-drinking Lion Brewery workers stayed healthy. Removing the pump handle stopped the outbreak, and Louis Pasteur’s 1861 Germ Theory plus Robert Koch isolating the cholera germ in 1884 proved miasma theory wrong. Another reason was strong government action after the 1858 Great Stink. Joseph Bazalgette built 82 miles of brick sewers in London, and Disraeli’s compulsory 1875 Public Health Act forced every town council to supply clean water and drains.",
-              "verdict": "Well-grounded across Snow, Pasteur, Koch, Bazalgette, and the 1875 Act, lacking only explicit end-of-paragraph links back to the question."
+              "text": "John Snow’s 1854 Soho spot map gave hard local proof that the Broad Street pump spread cholera through dirty water. Later, Louis Pasteur’s 1861 Germ Theory and Robert Koch’s 1884 proof ended doubts about miasma. Finally, after working-class men won votes in 1867, Disraeli’s compulsory 1875 Public Health Act forced every council to supply clean water and sewers.",
+              "verdict": "Clear and concise across Snow, Pasteur, Koch, and the 1875 Act. Explaining why science needed legal force will sharpen the link to defeating cholera."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One key reason public health transformed after 1854 was scientific proof that dirty water, not bad air, spread deadly disease. During Soho’s 1854 cholera outbreak, Dr John Snow mapped over 500 deaths around the Broad Street pump, proved 70 beer-drinking Lion Brewery workers survived, and stopped the crisis by removing the pump handle. Soon after, Louis Pasteur’s 1861 Germ Theory and Robert Koch isolating the cholera microbe in 1884 gave hard laboratory proof. Therefore, defeating miasma theory explains why British public health transformed dramatically between 1854 and 1900. Another vital reason was the shift to compulsory government laws. After the 1858 Great Stink pushed Joseph Bazalgette to build 82 miles of London sewers, working-class men won the vote in 1867 and Prime Minister Disraeli passed the compulsory 1875 Public Health Act. Consequently, forcing every council to supply clean water and sewers transformed public health nationwide.",
-              "verdict": "Two crisp analytical paragraphs uniting detective epidemiology, germ science, Bazalgette, the 1867 vote, and the compulsory 1875 Act with strong question links."
+              "text": "John Snow’s 1854 Broad Street spot map was a vital turning point because it gave hard local proof that cholera spread in polluted water, not bad air. Removing the pump handle cut cases rapidly, and Louis Pasteur’s 1861 Germ Theory plus Robert Koch’s 1884 cholera microbe proof finally ended miasma theory.\n\nYet science needed legal force to protect whole towns. After working-class men won the vote in 1867, Benjamin Disraeli’s compulsory 1875 Public Health Act forced every council to supply clean water and covered sewers, turning proof into lasting survival.",
+              "verdict": "Tight two-paragraph significance evaluation uniting Snow’s 1854 map, Pasteur and Koch’s germ proof, and the compulsory 1875 Act."
             }
           },
           "inWorkbook": false,
@@ -9684,7 +9684,7 @@ export default {
           "context": "Dr Arthur Hill Hassall was commissioned to analyse water samples from Soho during the outbreak. His microscope revealed that Soho residents were drinking diluted sewage from a cesspit four feet from the well.",
           "teacher_notes": {
             "hinge_question": "Why did Victorian officials initially dismiss microscopic particles in drinking water as 'harmless vegetable matter'?",
-            "source_context": "Dr Arthur Hill Hassall analysed water samples from Soho during the outbreak. **Hinge Question:** Why did Victorian officials initially dismiss microscopic particles in drinking water as 'harmless vegetable matter'?",
+            "source_context": "Dr Arthur Hill Hassall analysed water samples from Soho during the outbreak. **Class Discussion:** Why did Victorian officials initially dismiss microscopic particles in drinking water as 'harmless vegetable matter'?",
             "provenance_breakdown": {
               "author": "Dr Arthur Hill Hassall, pioneer of food and water microscopy.",
               "audience": "General Board of Health and London magistrates.",
@@ -9738,7 +9738,7 @@ export default {
           "context": "Pasteur's flasks proved that microbes do not generate spontaneously from nothing. By proving that living germs cause fermentation and putrefaction, Pasteur established the biological basis for antiseptic surgery and water purification.",
           "teacher_notes": {
             "hinge_question": "How did Germ Theory change the focus of public health from cleaning bad smells to destroying invisible microscopic organisms?",
-            "source_context": "Pasteur's flasks proved microbes do not generate spontaneously. **Hinge Question:** How did Germ Theory change the focus of public health from cleaning bad smells to destroying invisible microscopic organisms?",
+            "source_context": "Pasteur's flasks proved microbes do not generate spontaneously. **Class Discussion:** How did Germ Theory change the focus of public health from cleaning bad smells to destroying invisible microscopic organisms?",
             "provenance_breakdown": {
               "author": "Institut Pasteur Museum photography.",
               "audience": "Historians, scientists, and students worldwide.",
@@ -9793,7 +9793,7 @@ export default {
           "context": "Passed by Disraeli's government under the slogan 'Sanitas sanitatum', the 1875 Act was the turning point in British public health, completely replacing laissez-faire with enforceable state duties.",
           "teacher_notes": {
             "hinge_question": "Looking across the entire 19th century, which factor was most decisive in transforming public health: science, engineering, or government laws?",
-            "source_context": "Passed by Disraeli's government, the 1875 Act was the turning point in British public health, completely replacing laissez-faire with enforceable state duties. **Hinge Question:** Looking across the entire 19th century, which factor was most decisive in transforming public health: science, engineering, or government laws?",
+            "source_context": "Passed by Disraeli's government, the 1875 Act was the turning point in British public health, completely replacing laissez-faire with enforceable state duties. **Class Discussion:** Looking across the entire 19th century, which factor was most decisive in transforming public health: science, engineering, or government laws?",
             "provenance_breakdown": {
               "author": "British Parliament under Prime Minister Benjamin Disraeli.",
               "audience": "Municipal corporations, town councils, and local sanitary authorities nationwide.",
@@ -9868,19 +9868,19 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "There was rapid progress in public health because scientists discovered what really caused disease. In 1854, Dr John Snow mapped cholera deaths in Soho and showed the Broad Street pump was spreading illness through dirty water. Then in 1861, Louis Pasteur proved Germ Theory. Also, the government stopped ignoring the problem. Joseph Bazalgette built huge sewers in London after the Great Stink, and the 1875 Public Health Act made all councils provide clean water.",
+              "text": "There was rapid progress in public health because scientists discovered what really caused disease. In 1854, Dr John Snow mapped cholera deaths in Soho and showed the Broad Street pump was spreading illness through dirty water. Then in 1861, Louis Pasteur proved Germ Theory.\n\nAlso, the government stopped ignoring the problem. Joseph Bazalgette built huge sewers in London after the Great Stink, and the 1875 Public Health Act made all councils provide clean water.",
               "verdict": "Covers both science and government action clearly, though it needs sharper factual detail and explicit explanations of how these breakthroughs sped up change."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason for rapid progress between 1800 and 1900 was scientific proof against miasma theory. In 1854, Dr John Snow mapped 616 Soho cholera deaths around the Broad Street pump and showed beer-drinking brewery workers stayed safe, proving cholera came from polluted water. Louis Pasteur’s 1861 Germ Theory and Robert Koch’s 1884 microscope discovery of the cholera germ removed any excuse to delay clean water. Another reason was giant engineering and compulsory laws. After the 1858 Great Stink, Joseph Bazalgette built 82 miles of brick sewers across London, and the 1875 Public Health Act forced every council to pave streets, collect rubbish, and supply pure water.",
+              "text": "One reason for rapid progress between 1800 and 1900 was scientific proof against miasma theory. In 1854, Dr John Snow mapped 616 Soho cholera deaths around the Broad Street pump and showed beer-drinking brewery workers stayed safe, proving cholera came from polluted water. Louis Pasteur’s 1861 Germ Theory and Robert Koch’s 1884 microscope discovery of the cholera germ removed any excuse to delay clean water.\n\nAnother reason was giant engineering and compulsory laws. After the 1858 Great Stink, Joseph Bazalgette built 82 miles of brick sewers across London, and the 1875 Public Health Act forced every council to pave streets, collect rubbish, and supply pure water.",
               "verdict": "Strong factual overview matching Lesson 6 details (616 deaths, Lion Brewery, Pasteur, Koch, Bazalgette, 1875 Act), needing explicit wrap-up links."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One crucial reason there was rapid progress in public health between 1800 and 1900 was scientific proof replacing miasma beliefs. In 1854, Dr John Snow plotted 616 Soho deaths on a spot map around the Broad Street pump while Lion Brewery workers stayed healthy, proving cholera travelled in dirty water. Later, Louis Pasteur’s 1861 swan-neck flasks proved Germ Theory, and Robert Koch isolated the cholera bacterium in 1884. Therefore, clear scientific evidence left councils with no excuse and drove rapid progress in public health. Another major reason was massive civil engineering backed by compulsory law. After the 1858 Great Stink, Joseph Bazalgette built 82 miles of brick intercepting sewers carrying 420 million gallons daily past central London. Following the 1867 voting reform, Disraeli’s compulsory 1875 Public Health Act forced every town to hire health officers and supply clean water. As a result, state laws and engineering created rapid progress across Britain by 1900.",
+              "text": "One crucial reason there was rapid progress in public health between 1800 and 1900 was scientific proof replacing miasma beliefs. In 1854, Dr John Snow plotted 616 Soho deaths on a spot map around the Broad Street pump while Lion Brewery workers stayed healthy, proving cholera travelled in dirty water. Later, Louis Pasteur’s 1861 swan-neck flasks proved Germ Theory, and Robert Koch isolated the cholera bacterium in 1884. Therefore, clear scientific evidence left councils with no excuse and drove rapid progress in public health.\n\nAnother major reason was massive civil engineering backed by compulsory law. After the 1858 Great Stink, Joseph Bazalgette built 82 miles of brick intercepting sewers carrying 420 million gallons daily past central London. Following the 1867 voting reform, Disraeli’s compulsory 1875 Public Health Act forced every town to hire health officers and supply clean water. As a result, state laws and engineering created rapid progress across Britain by 1900.",
               "verdict": "Two crisp analytical paragraphs combining Snow, Pasteur, Koch, Bazalgette, and the compulsory 1875 Act, each closing with a direct question link."
             }
           }
@@ -9907,10 +9907,10 @@ export default {
         ],
         "source_context": {
           "Source D": "Replacing the duplicate Chadwick portrait in Lesson 6 with Octavia Hill removes intra-unit duplication and highlights female leadership in Victorian urban reform. **Class Discussion:** How does Octavia Hill’s hands-on work in London tenements compare with national laws like the 1875 Public Health Act?",
-          "Source A": "Dr Arthur Hill Hassall analysed water samples from Soho during the outbreak. **Hinge Question:** Why did Victorian officials initially dismiss microscopic particles in drinking water as 'harmless vegetable matter'?",
+          "Source A": "Dr Arthur Hill Hassall analysed water samples from Soho during the outbreak. **Class Discussion:** Why did Victorian officials initially dismiss microscopic particles in drinking water as 'harmless vegetable matter'?",
           "Source B": "Replacing the duplicate Bazalgette sewer plate in Lesson 6 with Mary Seacole eliminates duplication and brings a Black British/Jamaican female medical voice into the synoptic masterclass. **Class Discussion:** Why did elite European doctors in the 1850s often dismiss practical medical knowledge from women and colonised practitioners like Mary Seacole?",
-          "Source C": "Pasteur's flasks proved microbes do not generate spontaneously. **Hinge Question:** How did Germ Theory change the focus of public health from cleaning bad smells to destroying invisible microscopic organisms?",
-          "Source E": "Passed by Disraeli's government, the 1875 Act was the turning point in British public health, completely replacing laissez-faire with enforceable state duties. **Hinge Question:** Looking across the entire 19th century, which factor was most decisive in transforming public health: science, engineering, or government laws?"
+          "Source C": "Pasteur's flasks proved microbes do not generate spontaneously. **Class Discussion:** How did Germ Theory change the focus of public health from cleaning bad smells to destroying invisible microscopic organisms?",
+          "Source E": "Passed by Disraeli's government, the 1875 Act was the turning point in British public health, completely replacing laissez-faire with enforceable state duties. **Class Discussion:** Looking across the entire 19th century, which factor was most decisive in transforming public health: science, engineering, or government laws?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",

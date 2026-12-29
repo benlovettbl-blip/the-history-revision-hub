@@ -274,7 +274,7 @@ const ROOM1_SOURCES = [
   {
     loupeId: 'r1-painting',
     imgSrc: '/images/eee/kt1/mary_escaping_lochleven_shirreff.jpg',
-    imgAlt: 'Painting of Mary, Queen of Scots guided onto a boat plank by young Willie Douglas',
+    imgAlt: 'Painting of Mary, Queen of Scots guided onto a boat plank by a young page in tartan',
     caption: 'Source B • Escape from Lochleven (2 May 1568)',
     showCompass: false,
     zones: [
@@ -372,6 +372,13 @@ const ROOM2_SOURCES = [
 
 const ROOM2_CAUSAL_EVENTS = [
   {
+    id: 'ridolfi',
+    title: 'Ridolfi & Norfolk’s Spanish Plot',
+    sub: 'Italian banker Roberto Ridolfi carried ciphers linking Philip II of Spain, Norfolk, and Mary.',
+    correctYear: '1571',
+    correctRole: 'foreign_invasion',
+  },
+  {
     id: 'earls',
     title: 'Revolt of the Northern Earls',
     sub: 'Earls of Northumberland and Westmorland marched to restore Catholicism and free Mary.',
@@ -385,20 +392,13 @@ const ROOM2_CAUSAL_EVENTS = [
     correctYear: '1570',
     correctRole: 'catalyst',
   },
-  {
-    id: 'ridolfi',
-    title: 'Ridolfi & Norfolk’s Spanish Plot',
-    sub: 'Italian banker Roberto Ridolfi carried ciphers linking Philip II of Spain, Norfolk, and Mary.',
-    correctYear: '1571',
-    correctRole: 'foreign_invasion',
-  },
 ];
 
 const ROOM2_YEARS = ['1569', '1570', '1571'];
 const ROOM2_ROLES = [
-  { id: 'early_rising', label: 'Early rising — failed without Papal support' },
   { id: 'catalyst', label: 'Turning-point catalyst — freed English Catholics from loyalty to Elizabeth' },
   { id: 'foreign_invasion', label: 'Foreign invasion plot — first direct Spanish conspiracy to replace Elizabeth' },
+  { id: 'early_rising', label: 'Early rising — failed without Papal support' },
 ];
 
 const ROOM3_SOURCES = [
@@ -444,14 +444,14 @@ const ROOM3_DISPATCH_SLIPS = [
   {
     id: 'guise',
     label: 'Slip A',
-    text: 'Mary’s French cousin, the Duke of Guise, is preparing to sail his Catholic army across the Channel to Sussex.',
+    text: 'Mary’s French cousin, the Duke of Guise, is preparing to sail his Catholic army across the Channel to England’s coast.',
     isForgery: false,
     nudge: 'Slip A is genuine 1583 intelligence corroborated by Throckmorton’s confession. Look for the slip that contradicts Room 2’s 1570 Papal Bull.',
   },
   {
     id: 'mendoza',
     label: 'Slip B',
-    text: 'Spanish Ambassador Bernardino de Mendoza is secretly funding the southern invasion landing.',
+    text: 'Spanish Ambassador Bernardino de Mendoza is secretly funding the planned invasion landing.',
     isForgery: false,
     nudge: 'Slip B is genuine (Elizabeth expelled Mendoza in January 1584). Check Slip C’s claim about the Pope.',
   },
@@ -502,8 +502,8 @@ const ROOM4_SOURCES = [
         customHit: (px, py) => py >= 84 && px >= 12 && px <= 78,
         unlocksNulls: false,
         sourceHeader: 'BOTTOM SIGNATURE → ENGLISH',
-        englishTranslation: '🪶 Signed Confession: "Anthonie Babington — 1 Sept 1586" (arrested AFTER Mary replied in writing)',
-        chipLabel: '🪶 Signed Confession: "Anthonie Babington — 1 Sept 1586" (arrested AFTER Mary replied in writing)',
+        englishTranslation: '🪶 Signed Confession: "Anthonie Babington — August 1586" (arrested AFTER Mary replied in writing)',
+        chipLabel: '🪶 Signed Confession: "Anthonie Babington — August 1586" (arrested AFTER Mary replied in writing)',
       },
     ],
   },
@@ -588,18 +588,18 @@ function getRoomExtractHTML(roomStep, stageMode) {
 
   if (roomStep === 'room2') {
     return isGcse
-      ? `<p><strong>Privy Council Plot Dossier:</strong> Catholic nobles in northern England first marched without Rome’s official backing. Soon after, Pope Pius V issued a ${g('Papal Bull', 'an official public decree issued by the Pope')} to ${g('excommunicate', 'expel someone from the Catholic Church and cancel subjects’ duty to obey them')} Elizabeth—whose Latin date is stamped on his portrait. A subsequent cipher plot linked banker Roberto Ridolfi, Spain, and the Duke of Norfolk.</p>`
-      : `<p><strong>Catholic Plot Summary:</strong> First, northern English earls rose in rebellion before Rome acted. Next, Pope Pius V sent a ${g('Papal Bull', 'an official order from the Pope')} to ${g('excommunicate', 'cut a ruler off from the Catholic Church')} Elizabeth, using Roman numerals on his portrait. One year later, Roberto Ridolfi plotted with the Duke of Norfolk for a Spanish invasion.</p>`;
+      ? `<p><strong>Privy Council Plot Dossier (1569–1571):</strong> Three Catholic threats alarmed Elizabeth’s council: Ridolfi’s coded scheme with Norfolk and Spain, the northern earls’ revolt, and Pope Pius V’s ${g('Papal Bull', 'an official public decree issued by the Pope')} to ${g('excommunicate', 'expel someone from the Catholic Church')} her. Use the portrait date and dispatch notes to place each event in the right year and match its role.</p>`
+      : `<p><strong>Catholic Plot Summary (1569–1571):</strong> Three Catholic threats worried Elizabeth’s council: Ridolfi’s secret plan with Norfolk and Spain, the northern earls’ revolt, and Pope Pius V’s ${g('Papal Bull', 'an official order from the Pope')} to ${g('excommunicate', 'cut someone off from the Catholic Church')} her. Check the portrait date and dispatch notes to match each event’s year and role.</p>`;
   }
 
   if (roomStep === 'room3') {
     return isGcse
-      ? `<p><strong>1583–1584 Privy Council Intercept:</strong> Following Francis Throckmorton’s arrest, investigators seized harbour lists for a French Guise landing funded by Spain. With the earlier Papal decree still shaping Catholic loyalty, Parliament passed the 1584 ${g('Bond of Association', 'a law stating anyone who plotted—or would benefit from a plot—against Elizabeth could be executed')} against ${g('treason', 'the crime of betraying one’s monarch or plotting their overthrow')}. Cross-check Saxton’s 1579 map to verify the target coast and spot the planted forgery.</p>`
-      : `<p><strong>1583–1584 Council File:</strong> Walsingham’s spies arrested Francis Throckmorton and found harbour plans for a French Catholic army funded by Spain. Parliament feared ${g('treason', 'plotting to overthrow or harm the monarch')} and passed the 1584 ${g('Bond of Association', 'a strict law allowing Mary to be executed if any plot threatened Elizabeth')}. Use Saxton’s 1579 map to locate the landing coast and spot the fake slip.</p>`;
+      ? `<p><strong>1583–1585 Privy Council Intercept:</strong> Following Francis Throckmorton’s arrest, investigators seized harbour lists for a French Guise landing funded by Spain. With the earlier Papal decree still shaping Catholic loyalty, Parliament backed the 1584 ${g('Bond of Association', 'a sworn pledge stating anyone who plotted—or would benefit from a plot—against Elizabeth could be executed')} with the 1585 ${g('Act for the Preservation of the Queen’s Safety', 'the statute making Mary legally liable for execution if any Catholic plot aimed to benefit her')} against ${g('treason', 'the crime of betraying one’s monarch or plotting their overthrow')}. Cross-check Saxton’s 1579 map to verify the target coast and spot the planted forgery.</p>`
+      : `<p><strong>1583–1585 Council File:</strong> Walsingham’s spies arrested Francis Throckmorton and found harbour plans for a French Catholic army funded by Spain. Parliament feared ${g('treason', 'plotting to overthrow or harm the monarch')} and passed the 1584 ${g('Bond of Association', 'a strict pledge allowing Mary to be executed if any plot threatened Elizabeth')} followed by a 1585 safety law. Use Saxton’s 1579 map to locate the landing coast and spot the fake slip.</p>`;
   }
 
   return isGcse
-    ? `<p><strong>July 1586 Archival Record (SP 12/193):</strong> Anthony Babington proposed murdering Elizabeth to rescue Mary. Courier Gilbert Gifford secretly passed every beer-barrel letter to Thomas Phelippes, who stripped out meaningless ${g('Nullos', 'dummy cipher symbols added to confuse codebreakers')} so Walsingham could await Mary’s written reply—securing proof of ${g('treason', 'the crime of plotting to overthrow or kill the monarch')} under the 1584 Bond of Association.</p>`
+    ? `<p><strong>July 1586 Archival Record (SP 12/193):</strong> Anthony Babington proposed murdering Elizabeth to rescue Mary. Courier Gilbert Gifford secretly passed every beer-barrel letter to Thomas Phelippes, who stripped out meaningless ${g('Nullos', 'dummy cipher symbols added to confuse codebreakers')} so Walsingham could await Mary’s written reply—securing proof of ${g('treason', 'the crime of plotting to overthrow or kill the monarch')} under the 1584 Bond of Association and 1585 Act for the Preservation of the Queen’s Safety.</p>`
     : `<p><strong>July 1586 Codebreaking File (SP 12/193):</strong> Anthony Babington wrote to Mary in secret code inside beer barrels, unaware courier Gilbert Gifford worked for Walsingham. Codebreaker Thomas Phelippes removed fake ${g('Nullos', 'blank trap symbols hidden in a code to trick spies')} so Walsingham could prove ${g('treason', 'plotting against the monarch')} from Mary’s written reply.</p>`;
 }
 
@@ -1077,12 +1077,12 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
           'Exposed Ridolfi and Norfolk’s Spanish invasion plot. Norfolk was executed (1572), yet Elizabeth spared her cousin Mary.',
       },
       {
-        title: 'Exhibit III • 1584 Bond of Association Act',
-        lockedLabel: '1584 Parliamentary Trap',
+        title: 'Exhibit III • 1584 Bond & 1585 Safety Act',
+        lockedLabel: '1584–85 Parliamentary Trap',
         lockedHint: 'Verify Saxton’s 1579 map & redact the forgery in File 3.',
         collected: state.r3Solved,
         summary:
-          'Passed after the 1583 Throckmorton Plot: declared Mary could be executed if ANY plot threatened Elizabeth’s life.',
+          'After the 1583 Throckmorton Plot, the 1584 Bond of Association and 1585 Act for the Preservation of the Queen’s Safety declared Mary could be executed if any plot threatened Elizabeth.',
       },
       {
         title: 'Exhibit IV • 17 July 1586 Beer-Barrel Reply (SP 12/193)',
@@ -1288,7 +1288,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
     return `
       <div class="elz-logged-head">
         <span>📜 Logged Lens Translations</span>
-        <span style="color:${foundList.length === allZones.length ? '#6ee7b7' : '#fbbf24'};">
+        <span class="elz-logged-count ${foundList.length === allZones.length ? 'is-complete' : ''}" style="color:${foundList.length === allZones.length ? '#6ee7b7' : '#fbbf24'};">
           ${foundList.length} / ${allZones.length} Discovered
         </span>
       </div>
@@ -1396,13 +1396,15 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
   }
 
   function renderChamberExtractCardHTML(roomStep) {
+    const audioUrl = `/audio/labs/elizabeth_mary_escape/read_${roomStep}.mp3`;
     return `
       <div class="elz-source-extract-card">
         <div class="elz-source-extract-head">
           <span class="elz-source-extract-kicker">📄 LIVE ARCHIVAL BRIEFING (${state.stageMode.toUpperCase()} MODE)</span>
           ${renderSourceReadAloudButtonHTML({
             targetSelector: `#elz-extract-body-${roomStep}`,
-            label: 'Read Source Aloud',
+            audioUrl,
+            label: 'Read Aloud',
           })}
         </div>
         <div class="elz-source-extract-body" id="elz-extract-body-${roomStep}">
@@ -1440,17 +1442,17 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
         🔑 Tudor Cipher Key ${
           state.r4NullsRevealed
             ? '(✓ Fake Nullos † &amp; ¤ Unmasked — Tap cipher tokens below in order #1 → #6!)'
-            : '(Inspect middle Nullos line on the 1586 Cipher Sheet to unmask † &amp; ¤)'
+            : '(Inspect the middle Nullos line on the 1586 Cipher Sheet to unlock the key)'
         }:
       </div>
       <div class="elz-cipher-key-grid">
         ${SCRAMBLED_CIPHER_KEY.map((k) => {
-          if (k.isNull && !state.r4NullsRevealed) {
+          if (!state.r4NullsRevealed) {
             return `
-              <div class="elz-cipher-key-tile elz-null-tile-masked" title="Inspect the middle Nullos line on the 1586 Cipher Sheet to translate">
+              <button type="button" class="elz-cipher-key-tile" data-r4-key-locked="1" title="Inspect the middle Nullos line on the 1586 Cipher Sheet first">
                 <span class="elz-cipher-sym">${k.sym}</span>
-                <span class="elz-cipher-let" style="color:#fbbf24;">= ? Inspect sheet</span>
-              </div>
+                <span class="elz-cipher-let">= ?</span>
+              </button>
             `;
           }
           if (k.isNull) {
@@ -1730,6 +1732,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
     return `
       ${renderEscapeBrandBarHTML({
         eraTag,
+        seriesLabel: 'Official Escape Room',
         locksCracked: countLocksCracked(),
         totalLocks: 4,
         a11yControlsHTML: renderEscapeA11yToolbarHTML({
@@ -2148,7 +2151,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
                 !state.r3Solved
                   ? `
                 <div>
-                  <div class="elz-section-label">1. Select Planned Channel Landing Coast (Nearest France &amp; London):</div>
+                  <div class="elz-section-label">1. According to Saxton’s 1579 map, which English coast lies closest to France’s invasion army?</div>
                   <div class="elz-bolt-options">
                     ${coasts
                       .map((c) => {
@@ -2188,7 +2191,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
                         id="elz-r3-test-btn"
                         data-elz-submit="1"
                         ${cooling ? 'disabled' : ''}>
-                  🔥 VERIFY MAP COAST &amp; REDACT FORGERY
+                  🗺️ VERIFY MAP COAST &amp; REDACT FORGERY
                 </button>
               `
                   : `
@@ -2320,16 +2323,20 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
                     ? `
                   <div class="elz-audit-compound">
                     <div class="elz-section-label">
-                      1. Legal Mechanism: Why did Walsingham wait until AFTER Mary replied in writing before arresting Babington on 1 Sept 1586?
+                      1. Legal Mechanism: Why did Walsingham wait until AFTER Mary replied in writing before arresting Babington in August 1586?
                     </div>
                     <div style="display:flex;flex-direction:column;gap:6px;">
+                      <button type="button" class="elz-option-btn ${state.r4WaitAnswer === 'foreign_fleet' ? 'is-selected-choice' : ''}" data-r4-wait="foreign_fleet">
+                        <span>⛵</span>
+                        <span>He hoped to wait until a Spanish invasion fleet landed in England so Parliament could accuse Mary of leading a foreign attack.</span>
+                      </button>
                       <button type="button" class="elz-option-btn ${state.r4WaitAnswer === 'written_proof' ? 'is-selected-choice' : ''}" data-r4-wait="written_proof">
                         <span>⚖️</span>
-                        <span>Written proof that Mary approved Elizabeth’s murder triggered the <strong>1584 Bond of Association</strong>—forcing Elizabeth to sign her death warrant.</span>
+                        <span>He needed written proof that Mary approved the murder plot to trigger the 1584 Bond of Association and legally justify her trial.</span>
                       </button>
-                      <button type="button" class="elz-option-btn ${state.r4WaitAnswer === 'forgot' ? 'is-selected-choice' : ''}" data-r4-wait="forgot">
-                        <span>⏳</span>
-                        <span>Walsingham had no codebreakers in London and could not read Tudor ciphers until September.</span>
+                      <button type="button" class="elz-option-btn ${state.r4WaitAnswer === 'secret_key' ? 'is-selected-choice' : ''}" data-r4-wait="secret_key">
+                        <span>🗝️</span>
+                        <span>He delayed arresting the plotters because Mary’s cipher remained unread until Babington surrendered the missing key during questioning.</span>
                       </button>
                     </div>
 
@@ -2337,13 +2344,17 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
                       2. Source Utility Audit (${state.stageMode === 'gcse' ? 'GCSE AO3' : 'Evaluating Evidence'}): Walsingham’s team compiled SP 12/193 to prosecute Mary. Is this archive still useful to a historian?
                     </div>
                     <div style="display:flex;flex-direction:column;gap:6px;">
-                      <button type="button" class="elz-option-btn ${state.r4UtilityAnswer === 'useful_provenance' ? 'is-selected-choice' : ''}" data-r4-utility="useful_provenance">
-                        <span>🔎</span>
-                        <span><strong>Yes — highly useful:</strong> Its provenance reveals the exact surveillance methods, legal standards, and evidence Elizabeth’s government needed to justify executing a rival queen.</span>
-                      </button>
                       <button type="button" class="elz-option-btn ${state.r4UtilityAnswer === 'biased_useless' ? 'is-selected-choice' : ''}" data-r4-utility="biased_useless">
                         <span>🚫</span>
-                        <span><strong>No — completely useless:</strong> Because Walsingham was biased against Mary, nothing in SP 12/193 tells historians anything reliable.</span>
+                        <span>Limited value — because Walsingham directed the spy network against Mary, the prosecution file reflects government bias and tells historians little reliable about 1586.</span>
+                      </button>
+                      <button type="button" class="elz-option-btn ${state.r4UtilityAnswer === 'objective_proof' ? 'is-selected-choice' : ''}" data-r4-utility="objective_proof">
+                        <span>📜</span>
+                        <span>Completely objective — because SP 12/193 is preserved as an original state manuscript with Babington’s signature, historians can accept every note inside it as neutral fact.</span>
+                      </button>
+                      <button type="button" class="elz-option-btn ${state.r4UtilityAnswer === 'useful_provenance' ? 'is-selected-choice' : ''}" data-r4-utility="useful_provenance">
+                        <span>🔎</span>
+                        <span>Highly useful — despite its prosecution purpose, its provenance reveals the surveillance methods and legal proof Elizabeth’s council needed to bring a rival queen to trial.</span>
                       </button>
                     </div>
 
@@ -2496,7 +2507,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
         stageLabel: 'File 3 • Throckmorton (1583–84)',
         aoTag: 'AO1 & AO2 Consequences',
         substantive:
-          'Throckmorton’s 1583 Sussex landing plans led Parliament to pass the 1584 Bond of Association.',
+          'Throckmorton’s 1583 Sussex landing plans led Parliament to pass the 1584 Bond of Association and 1585 Act for the Preservation of the Queen’s Safety.',
         disciplinary:
           'Cross-referencing Saxton’s 1579 map with period chronology to detect and reject a forged claim.',
       },
@@ -2504,7 +2515,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
         stageLabel: 'File 4 • Babington Cipher (1586)',
         aoTag: 'AO3 Source Utility',
         substantive:
-          'Phelippes removed fake Nullos (†, ¤) to decode SIXMEN, providing the written consent needed under the 1584 Bond.',
+          'Phelippes removed fake Nullos (†, ¤) to decode SIXMEN, providing the written consent needed under the 1584 Bond and 1585 Act for the Preservation of the Queen’s Safety.',
         disciplinary:
           'Evaluating what a prosecution spy archive reveals through its provenance rather than dismissing it as biased.',
       },
@@ -2521,7 +2532,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
             'Anchored in the 1584 Bond of Association,',
           ],
           modelAnswer:
-            'Although Walsingham’s agents compiled SP 12/193 to secure a conviction, the dossier is highly useful because its provenance reveals the exact surveillance methods and legal threshold Elizabeth’s government needed after the 1584 Bond of Association. Anchored in 1586 political context, Phelippes’s cipher notes and marked gallows show how the state constructed indisputable written proof before signing Mary’s death warrant.',
+            'Although Walsingham’s agents compiled SP 12/193 to secure a conviction, the dossier is highly useful because its provenance reveals the exact surveillance methods and legal threshold Elizabeth’s government needed after the 1584 Bond of Association and 1585 Act for the Preservation of the Queen’s Safety. Anchored in 1586 political context, Phelippes’s cipher notes and marked gallows show how the state constructed indisputable written proof before signing Mary’s death warrant.',
           selfCheckPrompts: [
             'Did you explain what SP 12/193 is useful for because of its provenance/purpose (not merely dismiss it as biased)?',
             'Did you anchor your answer in period context (such as the 1584 Bond of Association or Elizabeth’s need for written proof)?',
@@ -2573,14 +2584,22 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
             facts: [
               '1568: Mary escaped Lochleven Castle (2 May) and was held in England after the York Silver Casket Letters inquiry.',
               '1569–1571: Northern Earls (1569) → Pope Pius V’s Papal Bull MDLXX (1570) → Ridolfi & Norfolk Plot (1571).',
-              '1583–1584: Throckmorton Plot targeted Sussex from France; Parliament passed the 1584 Bond of Association.',
-              '1586–1587: Babington cipher (SIXMEN) decoded by Thomas Phelippes; Mary executed at Fotheringhay (8 Feb 1587).',
+              '1583–1585: Throckmorton Plot targeted Sussex from France; Parliament backed the 1584 Bond of Association with the 1585 Act for the Preservation of the Queen’s Safety.',
+              '1586–1587: Babington cipher (SIXMEN) decoded by Thomas Phelippes; Mary tried in Oct 1586 and executed at Fotheringhay (8 Feb 1587).',
             ],
             disciplinaryRule:
               'Never dismiss a primary source as "useless" just because it comes from a rival or government prosecutor—interrogate its provenance to see what legal fears, methods, and priorities it reveals.',
           },
           verificationPhrase: allSolved ? VERDICT_PHRASE : '',
           verificationSlotLabel: 'OFFICIAL HISTORICAL VERDICT PHRASE',
+          unitBridge: {
+            unitId: state.stageMode === 'ks3' ? 'monarchy_religion_power' : 'eee',
+            unitLabel:
+              state.stageMode === 'ks3'
+                ? 'KS3 Crown, Church & Parliament'
+                : 'GCSE Early Elizabethan England',
+            quizLabel: 'Play Unit Quiz',
+          },
           savedResponse: state.debriefResponse,
           selectedChoice: state.debriefChoice,
           submitted: state.debriefSubmitted,
@@ -2828,8 +2847,8 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
         hintCtrl.reset();
         cooldown.reset();
         softTimer.reset();
-        clearPersistedRoomState();
         goToStep('cover');
+        clearPersistedRoomState();
         return;
       }
 
@@ -3094,6 +3113,16 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
         return;
       }
 
+      const lockedKeyBtn = e.target.closest('[data-r4-key-locked]');
+      if (lockedKeyBtn && !state.r4CipherUnlocked) {
+        audio.lockClick();
+        cooldown.trigger(
+          'Inspect the middle "Nullos" line on the 1586 Cipher Sheet (or open the Keyboard Source Notes) first to unlock the cipher key.',
+        );
+        render();
+        return;
+      }
+
       const keyTileBtn = e.target.closest('[data-r4-key-letter]');
       if (keyTileBtn && !state.r4CipherUnlocked) {
         const ch = keyTileBtn.getAttribute('data-r4-key-letter');
@@ -3128,7 +3157,7 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
         if (cooldown.isCoolingDown()) return;
         if (!state.r4NullsRevealed) {
           audio.lockClick();
-          cooldown.trigger('Inspect the middle "Nullos" line on the 1586 Cipher Sheet first to unmask † and ¤.');
+          cooldown.trigger('Inspect the middle "Nullos" line on the 1586 Cipher Sheet first to unmask the 2 fake trap symbols.');
           render();
           return;
         }
@@ -3193,9 +3222,11 @@ export function mountElizabethMaryEscape(stageEl, _pools = {}, ctx = {}) {
         } else {
           const msg =
             state.r4UtilityAnswer === 'biased_useless'
-              ? 'Avoid the "biased = useless" trap: even a prosecution dossier reveals the government’s surveillance methods and legal threshold under the 1584 Bond of Association.'
-              : 'Remember File 3’s 1584 Bond of Association—Walsingham needed written consent from Mary before arresting Babington.';
-          recordDiagnosticMistake('room4', '1584 Bond legal threshold or AO3 "biased = useless" misconception', msg);
+              ? 'Avoid dismissing a biased source: even a prosecution dossier reveals the government’s surveillance methods and legal threshold under the 1584 Bond of Association.'
+              : state.r4UtilityAnswer === 'objective_proof'
+                ? 'Avoid treating an original state archive as neutral fact: Walsingham’s team compiled SP 12/193 to prosecute Mary, so historians weigh its provenance rather than reading it uncritically.'
+                : 'Remember File 3’s 1584 Bond of Association—Walsingham needed written consent from Mary before arresting Babington.';
+          recordDiagnosticMistake('room4', '1584 Bond legal threshold or AO3 source utility misconception', msg);
         }
         render();
         return;

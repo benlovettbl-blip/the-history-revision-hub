@@ -1,0 +1,398 @@
+{
+  "unitId": "ks1_nurses_who_changed_history",
+  "unitTitle": "KS1: Nurses & Healers: Florence Nightingale & Mary Seacole (1854–1860)",
+  "keyStage": "KS1",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "nh_l01",
+      "index": 0,
+      "title": "Lesson 1: Old & New Hospitals",
+      "enquiry": "How were old hospitals different from today?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How were old hospitals different from today?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Dark, Crowded Old Wards",
+          "question": "What were old 1850s hospitals like?",
+          "digest": "Over 170 years ago, old hospitals were dark and full. Floors were dusty. Windows stayed shut. Few beds had soap or clean sheets. Sick men often felt even worse."
+        },
+        {
+          "step": 2,
+          "title": "No Modern Rules Yet",
+          "question": "What did people NOT know in 1854?",
+          "digest": "In 1854, doctors did not know how tiny germs spread. Wards lacked good drains and clean taps. Bright lamps were rare. Nurses got very little training."
+        },
+        {
+          "step": 3,
+          "title": "Tools Doctors Use",
+          "question": "What tools help nurses check patients?",
+          "digest": "Caring helpers used simple tools to check sick people. A stethoscope helped doctors listen to heartbeats and breathing. Warm blankets, clean water, and kindness mattered every single day."
+        },
+        {
+          "step": 4,
+          "title": "Bright Modern Hospitals",
+          "question": "How are hospitals safer today?",
+          "digest": "Today, NHS hospitals are bright and clean. Beds have fresh sheets and trained nurses. Soap and warm rooms help sick people feel safe."
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Scutari Hospital Painting (1857)",
+          "provenance": "Public Domain oil painting",
+          "summary": "Jerry Barrett painted Florence Nightingale at Scutari in 1857."
+        },
+        {
+          "letter": "B",
+          "title": "St Thomas’ Hospital Today",
+          "provenance": "Geograph CC BY-SA 2.0",
+          "summary": "St Thomas’ Hospital stands beside the River Thames in London today."
+        }
+      ],
+      "vocab": [
+        "hospital",
+        "clean",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "Sidney Herbert",
+        "Queen Victoria",
+        "The Scutari Nurses",
+        "St Thomas’ Nurses"
+      ]
+    },
+    {
+      "id": "nh_l02",
+      "index": 1,
+      "title": "Lesson 2: Meet Florence Nightingale",
+      "enquiry": "Who was Florence Nightingale and why did she travel?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "Who was Florence Nightingale and why did she travel?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "A Brave Choice",
+          "question": "Why did Florence surprise her family?",
+          "digest": "Florence Nightingale was born in 1820 to a wealthy family. Her parents wanted her to marry and host fine parties. Florence said no! She wanted to train as a nurse and become a healer."
+        },
+        {
+          "step": 2,
+          "title": "A Letter Asking for Help",
+          "question": "Who asked Florence to go to Scutari?",
+          "digest": "In 1854, a war started far away in the Crimea. News reached London that sick soldiers needed help fast. Minister Sidney Herbert asked Florence to lead a team of nurses across the sea."
+        },
+        {
+          "step": 3,
+          "title": "Sailing With 38 Nurses",
+          "question": "How did Florence travel to Scutari?",
+          "digest": "Florence picked 38 nurses to travel with her by ship. They packed clean clothes, soap, and helpful tools. After a long sea voyage, they reached the big stone hospital at Scutari."
+        },
+        {
+          "step": 4,
+          "title": "The Queen Says Thank You",
+          "question": "Who ruled Britain in 1854?",
+          "digest": "Back in Britain, Queen Victoria read reports about Florence’s brave care. The Queen sent a kind letter and thanked Florence and her nurses. People called Florence the soldier’s friend!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Florence’s Tribute Print (1910)",
+          "provenance": "Wikimedia Commons CC BY-SA 4.0",
+          "summary": "A 1910 print remembering Florence as \"The Soldier’s Friend\"."
+        },
+        {
+          "letter": "B",
+          "title": "St Thomas’ Nurse Portrait",
+          "provenance": "Wikimedia Commons Public Domain",
+          "summary": "Florence wearing Victorian dress and white cap in the 1850s."
+        }
+      ],
+      "vocab": [
+        "healer",
+        "hospital",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "Sidney Herbert",
+        "Queen Victoria",
+        "The Scutari Nurses",
+        "St Thomas’ Nurses"
+      ]
+    },
+    {
+      "id": "nh_l03",
+      "index": 2,
+      "title": "Lesson 3: The Lamp at Scutari",
+      "enquiry": "How did Florence make Scutari hospital better?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How did Florence make Scutari hospital better?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Scrubbing Floors & Sheets",
+          "question": "What did Florence clean first at Scutari?",
+          "digest": "First, Florence made the hospital clean. Her nurses scrubbed dirty floors and unblocked drains. They washed blankets in hot water and opened windows for fresh air. Good hot meals helped weak soldiers grow stronger."
+        },
+        {
+          "step": 2,
+          "title": "The Lady With the Lamp",
+          "question": "Why did Florence carry a lamp at night?",
+          "digest": "There were no electric switches in 1854. Every night, Florence walked softly down the long beds carrying a small lamp. She checked on sleepy soldiers and wrote letters home for them."
+        },
+        {
+          "step": 3,
+          "title": "Counting Every Clue",
+          "question": "Why did Florence draw colourful charts?",
+          "digest": "Florence loved maths! She wrote down careful numbers every day. Then she drew a famous rose chart. The shrinking blue shapes proved that clean air and soap saved hundreds of lives."
+        },
+        {
+          "step": 4,
+          "title": "Teaching New Nurses",
+          "question": "What did Florence build after the war?",
+          "digest": "Back in London, Florence opened a training school at St Thomas’ Hospital. New nurses learned how to keep wards spotless. Many clean hospital rules today started with her ideas!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Florence Nightingale Portrait",
+          "provenance": "Wikimedia Commons Public Domain",
+          "summary": "Florence Nightingale kept calm nightly rounds beside sick soldiers."
+        },
+        {
+          "letter": "B",
+          "title": "St Thomas’ Hospital Ward Plan (1871)",
+          "provenance": "Wikimedia Commons Public Domain",
+          "summary": "Florence designed wide, airy hospital wards so daylight reached every bed."
+        }
+      ],
+      "vocab": [
+        "lamp",
+        "clean",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "Sidney Herbert",
+        "Queen Victoria",
+        "The Scutari Nurses",
+        "St Thomas’ Nurses"
+      ]
+    },
+    {
+      "id": "nh_l04",
+      "index": 3,
+      "title": "Lesson 4: Meet Mary Seacole",
+      "enquiry": "Who was Mary Seacole and where did she travel?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "Who was Mary Seacole and where did she travel?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Growing Up in Jamaica",
+          "question": "Where was Mary Seacole born?",
+          "digest": "Mary was born in 1805 in Kingston, Jamaica. Her mother was a kind doctress. Her dad was a Scottish soldier. As a girl, Mary nursed her dolls!"
+        },
+        {
+          "step": 2,
+          "title": "Learning Herbal Medicine",
+          "question": "Who taught Mary how to care for sick people?",
+          "digest": "Mary’s mother ran a boarding house for sick travellers and soldiers. She taught Mary how to mix gentle herbs, plants, and warm soups. Mary became a trusted healer all across Jamaica and Panama."
+        },
+        {
+          "step": 3,
+          "title": "Sailing to London",
+          "question": "Why did Mary travel to London in 1854?",
+          "digest": "News came from the Crimea. Sick men needed help fast! Mary sailed to London to join Florence. Sad to say, leaders told her no."
+        },
+        {
+          "step": 4,
+          "title": "Never Giving Up!",
+          "question": "What did Mary do after London officials said no?",
+          "digest": "Did Mary sail home? No! She used her own money to buy a ticket on a ship to the Crimea. She was determined to help soldiers using her own brave plan!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Victorian Medicine Case",
+          "provenance": "Wikimedia Commons CC BY 4.0",
+          "summary": "Victorian healers carried neat medicine cases on long sea voyages."
+        },
+        {
+          "letter": "B",
+          "title": "Map of the Crimea (1854)",
+          "provenance": "Wikimedia Commons Public Domain",
+          "summary": "Mary sailed across the ocean to reach Balaklava in the Crimea."
+        }
+      ],
+      "vocab": [
+        "doctress",
+        "healer",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "Sidney Herbert",
+        "Queen Victoria",
+        "The Scutari Nurses",
+        "St Thomas’ Nurses"
+      ]
+    },
+    {
+      "id": "nh_l05",
+      "index": 4,
+      "title": "Lesson 5: The British Hotel",
+      "enquiry": "How did Mary Seacole help soldiers in her own way?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How did Mary Seacole help soldiers in her own way?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Building the British Hotel",
+          "question": "What was Mary’s building called?",
+          "digest": "Mary did NOT work inside Florence’s hospital at Scutari. Instead, she built her own wooden home near Balaklava. She named it the British Hotel. It opened its doors in 1855."
+        },
+        {
+          "step": 2,
+          "title": "Hot Soup & Herbal Care",
+          "question": "How did Mary help tired, sick soldiers?",
+          "digest": "At the British Hotel, Mary sold food and supplies to stay open. She cooked hot soup, baked bread, and mixed soothing herbs for sick men. Poor soldiers got her care gently too."
+        },
+        {
+          "step": 3,
+          "title": "Mother Seacole’s Kindness",
+          "question": "What nickname did soldiers give Mary?",
+          "digest": "Mary even walked out with food and soft cloth. She helped hurt men resting near her hut. Soldiers loved her smile. They called her Mother Seacole!"
+        },
+        {
+          "step": 4,
+          "title": "Two Different Paths",
+          "question": "How were Florence and Mary different?",
+          "digest": "Florence worked inside a huge stone hospital scrubbing wards and drawing charts. Mary built her own cosy hotel using herbs and hot food. Both women worked hard to save lives!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Victorian Medicine Case",
+          "provenance": "Wikimedia Commons CC BY 4.0",
+          "summary": "Careful measuring and clean supplies mattered in Mary’s British Hotel."
+        },
+        {
+          "letter": "B",
+          "title": "Balaklava Supply Ships (1855)",
+          "provenance": "Library of Congress / Wikimedia Commons Public Domain",
+          "summary": "Balaklava Harbour in 1855 — busy with supply ships."
+        }
+      ],
+      "vocab": [
+        "healer",
+        "doctress",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "Sidney Herbert",
+        "Queen Victoria",
+        "The Scutari Nurses",
+        "St Thomas’ Nurses"
+      ]
+    },
+    {
+      "id": "nh_l06",
+      "index": 5,
+      "title": "Lesson 6: Two Ways to Remember",
+      "enquiry": "How do we remember Florence and Mary today?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How do we remember Florence and Mary today?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Florence’s Statue & School",
+          "question": "How does London remember Florence Nightingale?",
+          "digest": "A tall bronze statue of Florence stands in London. She holds her lamp high. Her school trained skilled nurses. People remember her kind work every year!"
+        },
+        {
+          "step": 2,
+          "title": "Mary’s Book & Statue",
+          "question": "How do we remember Mary Seacole today?",
+          "digest": "In 1857, Mary wrote a book about her life. People loved her story! Later, people built her statue right outside St Thomas’ Hospital in London."
+        },
+        {
+          "step": 3,
+          "title": "Clean Hospitals Forever",
+          "question": "How did both women change life today?",
+          "digest": "Brave healers like Florence and Mary showed what matters. Clean rooms, good food, soap, and kind care help people heal. NHS wards still use those rules today."
+        },
+        {
+          "step": 4,
+          "title": "Two Brave Heroes!",
+          "question": "Why should we remember BOTH women?",
+          "digest": "Florence and Mary lived long ago. They worked in two different places. Both women were brave and kind. We remember both of them together!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Crimean War Blue Plaque",
+          "provenance": "Geograph CC BY-SA 2.0",
+          "summary": "Blue plaques and statues keep stories from 1854–1856 alive across Britain."
+        },
+        {
+          "letter": "B",
+          "title": "Florence Nightingale Photo",
+          "provenance": "Wikimedia Commons Public Domain",
+          "summary": "Florence Nightingale is remembered in photos, books, and public statues."
+        }
+      ],
+      "vocab": [
+        "statue",
+        "remember",
+        "Florence Nightingale",
+        "Mary Seacole",
+        "Sidney Herbert",
+        "Queen Victoria",
+        "The Scutari Nurses",
+        "St Thomas’ Nurses"
+      ]
+    }
+  ]
+}

@@ -12,13 +12,10 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "gw2_l1_q2_explain_why",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
+          "id": "task_1",
+          "tariff": "12 mins",
           "prompt": "Explain why young British men volunteered in such massive numbers in the autumn of 1914.",
-          "stimulus": [
-            "The moral outrage surrounding the German invasion of Belgium (1914)",
-            "The creation of civic Pals Battalions (e.g. Pompey Pals)"
-          ]
+          "stimulus": []
         }
       ],
       "stages": [
@@ -38,7 +35,7 @@
           "step": 3,
           "title": "The Invention of Pals Battalions: Comrades in Arms",
           "question": "What were the strengths and dangers of joining a local Pals Battalion?",
-          "digest": "Long queues snaked past Portsmouth Guildhall’s oak tables as dockyard apprentices signed enlistment papers together in September 1914. To organise the flood of recruits, the War Office approved local Pals Battalions.…"
+          "digest": "Long queues snaked past town hall oak tables across Britain as factory workers, clerks, and apprentices signed enlistment papers together in September 1914. To organise the flood of recruits, the War Office approved…"
         },
         {
           "step": 4,
@@ -56,33 +53,33 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A (State Treaty & Propaganda): Parliamentary Recruiting Committee Poster No. 15, 'The Scrap of Paper' (1914)",
-          "provenance": "Imperial War Museum, London (IWM Art.IWM PST 0308).",
-          "summary": "Parliamentary Recruiting Committee Poster No. 15, 'The Scrap of Paper' (late 1914), displaying the 1839 Treaty of London's wax seals and Palmerston’s signature. British propaganda galvanised national outrage against Germany's illegal invasion of neutral…"
-        },
-        {
-          "letter": "B",
-          "title": "Source B (State Address): Lord Kitchener's Speech at the Guildhall (4 September 1914)",
+          "title": "Source A (State Address): Lord Kitchener's Speech at the Guildhall (4 September 1914)",
           "provenance": "The Times Archive / Parliamentary Debates, Official Report (Hansard), Sept 1914.",
           "summary": "A large addition to the present forces is urgently required... We want more men, and still more men, until the enemy is crushed. The terms of enlistment are for three years or the duration of the war... Every man who has the physical power, and is not engaged…"
         },
         {
+          "letter": "B",
+          "title": "Source B (State Treaty & Propaganda): Parliamentary Recruiting Committee Poster No. 15, 'The Scrap of Paper' (1914)",
+          "provenance": "Imperial War Museum, London (IWM Art.IWM PST 0308).",
+          "summary": "Parliamentary Recruiting Committee Poster No. 15, 'The Scrap of Paper' (late 1914), displaying the 1839 Treaty of London's wax seals and Palmerston’s signature. British propaganda galvanised national outrage against Germany's illegal invasion of neutral…"
+        },
+        {
           "letter": "C",
-          "title": "Source C (Military Directive): War Office Circular on Local Battalions ('Pals Battalions') (September 1914)",
-          "provenance": "The National Archives (TNA), Kew, WO 32/4831.",
-          "summary": "Sanction is hereby given to the raising of locally recruited infantry battalions, provided that the municipal authorities or local committees undertake the preliminary recruitment, equipment, and housing... Recruits joining together from the same firm,…"
+          "title": "Source C (Anti-War Suffragette Press): Sylvia Pankhurst in The Woman’s Dreadnought (August 1914)",
+          "provenance": "Sylvia Pankhurst, The Woman’s Dreadnought, Vol. 1 (1 & 8 August 1914); Warwick University Archives / Marxists Internet…",
+          "summary": "“All the women of the world need votes. They need a powerful voice in moulding the policy of nations. Today all the women’s organisations of the World call for peace, but the men-made Governments of Europe rush heedless on to war. [...] Every war of modern…"
         },
         {
           "letter": "D",
-          "title": "Source D (Propaganda Verse): Jessie Pope, 'Who’s for the Game?' (1915)",
-          "provenance": "Jessie Pope, War Poems (Grant Richards Ltd, London, 1915) / British Library.",
-          "summary": "Who's for the game, the biggest that's played, The red crashing game of a fight? Who'll grip and tackle the job unafraid, And who thinks he'd rather sit tight? Who'll toe the line for the signal to 'Go!'? Who'll give his country a hand? Who would rather look…"
+          "title": "Source D (Oral Testimony): Private Arthur Savage, 20th King's Royal Rifle Corps (Recollections of August 1914)",
+          "provenance": "Imperial War Museum Sound Archive, London (IWM SR 846/4).",
+          "summary": "I was only seventeen, working twelve hours a day in a bottling plant for a few shillings a week. When Kitchener’s posters went up, everybody said it was a chance to see the world, get three square meals a day, and wear a smart uniform. We thought it would be…"
         },
         {
           "letter": "E",
-          "title": "Source E (Oral Testimony): Private Arthur Savage, 20th King's Royal Rifle Corps (Recollections of August 1914)",
-          "provenance": "Imperial War Museum Sound Archive, London (IWM SR 846/4).",
-          "summary": "I was only seventeen, working twelve hours a day in a bottling plant for a few shillings a week. When Kitchener’s posters went up, everybody said it was a chance to see the world, get three square meals a day, and wear a smart uniform. We thought it would be…"
+          "title": "Source E (Propaganda Verse): Jessie Pope, 'Who’s for the Game?' (1915)",
+          "provenance": "Jessie Pope, War Poems (Grant Richards Ltd, London, 1915) / British Library.",
+          "summary": "Who's for the game, the biggest that's played, The red crashing game of a fight? Who'll grip and tackle the job unafraid, And who thinks he'd rather sit tight? Who'll toe the line for the signal to 'Go!'? Who'll give his country a hand? Who would rather look…"
         }
       ],
       "vocab": [
@@ -113,18 +110,9 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "gw2_l2_q2_explain_why_somme",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
-          "prompt": "Explain why attacking trenches on the Western Front was so deadly, using 1 July 1916 as a key example.",
-          "stimulus": [
-            "Three-tier zig-zag trenches, barbed wire belts, and Maxim machine guns",
-            "The failed 7-day bombardment and deep German dugouts on 1 July 1916"
-          ]
-        },
-        {
-          "id": "gw2_l2_q1_describe_two_features",
-          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences •…",
-          "prompt": "Describe two features of the trench defensive systems on the Western Front.",
+          "id": "task_1",
+          "tariff": "15 mins",
+          "prompt": "Historians disagree over whether Field Marshal Haig was an inflexible commander who wasted lives on the Somme (A. J. P. Taylor) or a leader who oversaw a vital learning curve to victory in 1918 (Gary Sheffield). How far do you agree that Haig deserves the…",
           "stimulus": []
         }
       ],
@@ -169,21 +157,21 @@
         },
         {
           "letter": "B",
-          "title": "Source B (Medical Field Report): Royal Army Medical Corps (RAMC) Inspection of Trench Foot & Shell Shock (1916)",
-          "provenance": "Wellcome Collection, London / RAMC Historical Archives (RAMC 466/2).",
-          "summary": "Case 14: Private J. Henderson. Feet cold, blackened, and entirely insensate due to continuous standing in freezing waterlogged sludge for 96 hours without relief. Gangrenous infection established; bilateral amputation below the knee required... Case 22:…"
+          "title": "Source B (Frontline Nurse Account): Ellen N. La Motte, The Backwash of War (September 1916)",
+          "provenance": "Ellen N. La Motte, The Backwash of War (New York: G.P. Putnam’s Sons, 1916); Project Gutenberg EBook #57138 (UK CDPA…",
+          "summary": "“Undoubtedly, up and down the long reaching kilometers of ‘Front’ there was action, and ‘moments of intense fright’ which produced fine deeds of valor, courage and nobility. But where there is little or no action there is a stagnant place, and in that…"
         },
         {
           "letter": "C",
-          "title": "Source C (High Command Directive): Fourth Army Operational Plan for the Somme Offensive (June 1916)",
-          "provenance": "The National Archives (TNA), Kew, WO 158/17.",
-          "summary": "General Headquarters Operational Directive (Fourth Army): 'The preliminary bombardment will be so intense, prolonged, and effective that all hostile wire will be cut and enemy trenches completely pulverized... The infantry will advance with fixed bayonets in…"
+          "title": "Source C (Eyewitness Memoir): Private George Coppard, Machine Gun Corps (The Somme, 1 July 1916)",
+          "provenance": "Imperial War Museum, London / Cassell & Co., 1969.",
+          "summary": "The enemy wire had not been cut by the bombardment; it stood in tangled coils twenty yards wide. As our boys climbed out of the trenches, German machine-gun crews who had waited safely thirty feet underground in concrete dugouts hauled their Maxim guns up the…"
         },
         {
           "letter": "D",
-          "title": "Source D (Eyewitness Memoir): Private George Coppard, Machine Gun Corps (The Somme, 1 July 1916)",
-          "provenance": "Imperial War Museum, London / Cassell & Co., 1969.",
-          "summary": "The enemy wire had not been cut by the bombardment; it stood in tangled coils twenty yards wide. As our boys climbed out of the trenches, German machine-gun crews who had waited safely thirty feet underground in concrete dugouts hauled their Maxim guns up the…"
+          "title": "Source D (High Command Directive): Fourth Army Operational Plan for the Somme Offensive (June 1916)",
+          "provenance": "The National Archives (TNA), Kew, WO 158/17.",
+          "summary": "General Headquarters Operational Directive (Fourth Army): 'The preliminary bombardment will be so intense, prolonged, and effective that all hostile wire will be cut and enemy trenches completely pulverized... The infantry will advance with fixed bayonets in…"
         },
         {
           "letter": "E",
@@ -222,22 +210,10 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "gw2_l3_task_a_interp_diff",
-          "tariff": "Comparing Interpretations • Contrasting Views (1 Paragraph…",
-          "prompt": "Explain how Interpretations 1 and 2 differ about the experiences of colonial troops.",
-          "stimulus": [
-            "Interpretation 1 • Lord Curzon, British War Cabinet Minister, Speech at Royal…",
-            "Interpretation 2 • David Olusoga, Modern British Historian, The World’s War…"
-          ]
-        },
-        {
-          "id": "gw2_l3_task_b_interp_why",
-          "tariff": "Comparing Interpretations • Why Views Differ (1 Paragraph •…",
-          "prompt": "Suggest one reason why Interpretations 1 and 2 differ about the role of empire soldiers.",
-          "stimulus": [
-            "Interpretation 1 • Lord Curzon, British War Cabinet Minister, Speech at Royal…",
-            "Interpretation 2 • David Olusoga, Modern British Historian, The World’s War…"
-          ]
+          "id": "task_1",
+          "tariff": "12 mins",
+          "prompt": "Compare the roles, treatment, and post-war remembrance of Indian troops, ANZAC and Caribbean soldiers, and Chinese and African labourers during the First World War.",
+          "stimulus": []
         }
       ],
       "stages": [
@@ -261,7 +237,7 @@
         },
         {
           "step": 4,
-          "title": "Sustaining the Frontlines: The Chinese Labour Corps & African Carriers",
+          "title": "Chinese Labour Corps & African Carriers",
           "question": "How were 140,000 Chinese Labour Corps workers treated behind the lines?",
           "digest": "Beneath overcast skies at Boulogne docks, Chinese Labour Corps crews hoisted heavy 9.2-inch artillery shells from swaying cargo nets. Behind Allied lines, roughly 140,000 Chinese labourers worked alongside African…"
         },
@@ -269,15 +245,15 @@
           "step": 5,
           "title": "Post-War Injustice, Denied Pensions & Unmarked Graves",
           "question": "How were African and Asian war dead treated unfairly after the war?",
-          "digest": "Tall elephant grass swayed quietly across former East African battlefields where no stone crosses marked fallen porters. In East Africa alone, over one million African porters hauled military supplies, and over 100,000…"
+          "digest": "Tall elephant grass swayed across former East African battlefields where no stone crosses marked fallen porters. Over one million African porters hauled supplies in East Africa, and over 100,000 died. Many were buried…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A (Imperial Recruitment Appeal): Parliamentary Recruiting Committee Poster No. 58, 'The Empire Needs Men!' (1915)",
-          "provenance": "Imperial War Museum, London (IWM Art.IWM PST 5110).",
-          "summary": "Arthur Wardle, Parliamentary Recruiting Committee Poster No. 58 (March 1915), 'The Empire Needs Men! The Old Lion Defies His Foes', calling on the Dominions and colonies to support Great Britain."
+          "title": "Source A (Indian Sepoy Letter): Censored Letter from a Wounded Punjabi Rajput Soldier (29 January 1915)",
+          "provenance": "Reports of the Censor of Indian Mails in France, British Library India Office Records (IOR/L/MIL/5/825–827); Europeana…",
+          "summary": "“Do not think that this is war. This is not war. It is the ending of the world. This is just such a war as was related in the Mahabharata about our forefathers.”"
         },
         {
           "letter": "B",
@@ -299,9 +275,9 @@
         },
         {
           "letter": "E",
-          "title": "Source E (Official Inquiry): War Office Report into the Taranto Mutiny, British West Indies Regiment (December 1918)",
-          "provenance": "The National Archives (TNA), Kew, WO 32/5482.",
-          "summary": "The mutinous conduct of the 8th and 9th Battalions BWIR at Taranto camp was provoked by severe grievances: men were ordered to clean latrines for white South African soldiers, denied the pay rise granted to British troops, and subjected to insulting abuse by…"
+          "title": "Source E (Oral Testimony): Final Address of Reverend Isaac Wauchope Dyobha on SS Mendi (21 February 1917)",
+          "provenance": "South African History Online (SAHA); early transcription in J.S.M. Simpson, South African Fights (1941) (Public Domain,…",
+          "summary": "“Be quiet and calm, my countrymen. What is happening now is what you came to do... you are going to die, but that is what you came to do. Brothers, we are drilling the death drill. I, a Xhosa, say you are my brothers... Swazis, Pondos, Basotho... so let us…"
         }
       ],
       "vocab": [
@@ -334,22 +310,10 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "gw2_l4_q2_narrative_account",
-          "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3…",
-          "prompt": "Write a narrative account analysing the key events leading from the Shell Crisis of 1915 to the introduction of compulsory conscription in 1916.",
-          "stimulus": [
-            "The 1915 Shell Crisis and the Daily Mail headlines",
-            "The passing of the Military Service Act in January 1916"
-          ]
-        },
-        {
-          "id": "gw2_l4_q3_explain_importance",
-          "tariff": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs…",
-          "prompt": "Explain the importance of female munitions workers to the British war effort in the period 1915–1918.",
-          "stimulus": [
-            "The production of 80% of all British weaponry and shells",
-            "The dangerous working conditions and toxic jaundice (\"Canary Girls\")"
-          ]
+          "id": "task_1",
+          "tariff": "15 mins",
+          "prompt": "How far did the First World War transform everyday life, state power, and women’s work on Britain’s Home Front between 1914 and 1918?",
+          "stimulus": []
         }
       ],
       "stages": [
@@ -393,27 +357,27 @@
         },
         {
           "letter": "B",
-          "title": "Source B (Archival Artifact): Ministry of Food Child's Ration Book, Weymouth Rural (October 1918)",
-          "provenance": "HistoryStep Archive / Ministry of Food, Form N.1 (Nov 1918).",
-          "summary": "Front cover of an original Ministry of Food Child's Ration Book (A), issued by the Weymouth Rural Food Office on 28 October 1918 to Gwendoline M. E. Bourne."
+          "title": "Source B (Archival Photograph & Inscription): The Richmond Castle Cells of the 'Richmond Sixteen' (1916)",
+          "provenance": "Richmond Castle, North Yorkshire (Historic England Listed Building 1318398 / Wikimedia Commons CC BY-SA 4.0).",
+          "summary": "Inscription on cell wall by Norman Gaudie: 'You might just as well try to dry a floor by throwing water on it, as try to end war by fighting.' The Richmond Sixteen refused all military orders in Richmond Castle, were transported to France in chains, and…"
         },
         {
           "letter": "C",
-          "title": "Source C (Personal Diary): Lilian Miles, Munitionette at Chilwell National Shell Factory (1917)",
-          "provenance": "Nottinghamshire Archives / Imperial War Museum Documents Collection.",
-          "summary": "We worked twelve-hour shifts six days a week, standing over vats of molten amatol and powdered cordite. Within three weeks, my hair turned a greenish yellow, my face turned the colour of a lemon, and my teeth began to crumble. That is why they call us 'Canary…"
-        },
-        {
-          "letter": "D",
-          "title": "Source D (Tribunal Hearing Minutes): Southwark Military Service Tribunal (April 1916)",
+          "title": "Source C (Tribunal Hearing Minutes): Southwark Military Service Tribunal (April 1916)",
           "provenance": "London Metropolitan Archives (LMA) / Southwark Local Studies Library.",
           "summary": "Chairman to Applicant (a 22-year-old clerk claiming moral objection): 'You say taking human life is contrary to Christian teaching. If you saw a German soldier attempting to murder your mother or ravish your sister, would you not strike him down?' Applicant:…"
         },
         {
+          "letter": "D",
+          "title": "Source D (Personal Diary): Lilian Miles, Munitionette at Chilwell National Shell Factory (1917)",
+          "provenance": "Nottinghamshire Archives / Imperial War Museum Documents Collection.",
+          "summary": "We worked twelve-hour shifts six days a week, standing over vats of molten amatol and powdered cordite. Within three weeks, my hair turned a greenish yellow, my face turned the colour of a lemon, and my teeth began to crumble. That is why they call us 'Canary…"
+        },
+        {
           "letter": "E",
-          "title": "Source E (Archival Photograph & Inscription): The Richmond Castle Cells of the 'Richmond Sixteen' (1916)",
-          "provenance": "Richmond Castle, North Yorkshire (Historic England Listed Building 1318398 / Wikimedia Commons CC BY-SA 4.0).",
-          "summary": "Inscription on cell wall by Norman Gaudie: 'You might just as well try to dry a floor by throwing water on it, as try to end war by fighting.' The Richmond Sixteen refused all military orders in Richmond Castle, were transported to France in chains, and…"
+          "title": "Source E (Archival Artifact): Ministry of Food Child's Ration Book, Weymouth Rural (October 1918)",
+          "provenance": "HistoryStep Archive / Ministry of Food, Form N.1 (Nov 1918).",
+          "summary": "Front cover of an original Ministry of Food Child's Ration Book (A), issued by the Weymouth Rural Food Office on 28 October 1918 to Gwendoline M. E. Bourne."
         }
       ],
       "vocab": [
@@ -446,13 +410,10 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "gw2_l5_q5_evaluative_essay",
-          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs +…",
-          "prompt": "‘The Treaty of Versailles was so harsh that it made another European war inevitable.’ How far do you agree with this statement?",
-          "stimulus": [
-            "Article 231 (the War Guilt Clause), £6.6 billion reparations, and lost territory",
-            "Compromise between the Big Three and Allied divisions (Marshal Foch & US Senate…"
-          ]
+          "id": "task_1",
+          "tariff": "12 mins",
+          "prompt": "What do primary sources from 1918–1919—Treaty of Versailles Article 231, Will Dyson’s ‘1940 Class’ cartoon, and contemporary reactions from Keynes, Blücher, and Ho Chi Minh—reveal about why the 1919 peace proved so fragile?",
+          "stimulus": []
         }
       ],
       "stages": [
@@ -496,15 +457,15 @@
         },
         {
           "letter": "B",
-          "title": "Source B (Armistice Convention): The Military Conditions of the 11 November 1918 Armistice",
-          "provenance": "The National Archives, Kew (FO 371/3448).",
-          "summary": "Terms of the Armistice (11 November 1918): 'Cessation of hostilities by land and in the air six hours after signing... Immediate evacuation of invaded countries: Belgium, France, Alsace-Lorraine, Luxembourg... Surrender by the German Army of 5,000 guns,…"
+          "title": "Source B (Civilian Diary): Evelyn Blücher, An English Wife in Berlin (12 November 1918)",
+          "provenance": "Evelyn Blücher, An English Wife in Berlin (New York: E.P. Dutton & Co., 1920), p. 292; Project Gutenberg EBook #62259…",
+          "summary": "“The few people I have already spoken to were depressed and horrified at the terms of the armistice, especially that the blockade is not to be raised, which means for so many people a gradual death from exhaustion.”"
         },
         {
           "letter": "C",
-          "title": "Source C (Archival Photograph): The 'Big Four' at the Paris Peace Conference (27 May 1919)",
-          "provenance": "U.S. National Archives and Records Administration (U.S. Signal Corps 111-SC-45625).",
-          "summary": "Official U.S. Army Signal Corps photograph of the \"Council of Four\" outside President Wilson’s residence at 11 Place des États-Unis, Paris (27 May 1919, Capt. Edward N. Jackson, NARA 111-SC-45625): David Lloyd George (Britain), Vittorio Emanuele Orlando…"
+          "title": "Source C (Anti-Colonial Petition): Nguyen Ai Quoc (Ho Chi Minh), Claims of the Annamite People (18 June 1919)",
+          "provenance": "US National Archives (NARA), Record Group 256, Records of the American Commission to Negotiate Peace; DocsTeach (Public…",
+          "summary": "“While waiting for the principle of national self-determination to pass from ideal to reality through the effective recognition of the sacred right of all peoples to decide their own destiny, the inhabitants of the ancient Empire of Annam, at the present time…"
         },
         {
           "letter": "D",

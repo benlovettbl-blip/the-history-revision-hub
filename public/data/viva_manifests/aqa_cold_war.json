@@ -20,7 +20,7 @@
         {
           "id": "ep_2",
           "tariff": "8 marks",
-          "prompt": "Q3. Write an account of how the Yalta and Potsdam Conferences and the atomic bomb led to a breakdown in superpower trust in 1945. [8 marks]",
+          "prompt": "Q3. Write an account of how the Yalta Conference, the Potsdam Conference, and the atomic bomb led to a breakdown in superpower trust in 1945. [8 marks]",
           "stimulus": []
         },
         {
@@ -65,27 +65,27 @@
       "sources": [
         {
           "letter": "A",
+          "title": "Ruined Reichstag & Brandenburg Gate in Divided Berlin (July 1945)",
+          "provenance": "Archival press photograph of central Berlin following the May 1945 German surrender.",
+          "summary": "Shattered central Berlin in July 1945, shortly before Allied troops partitioned the ruined capital into four occupation zones (Public Domain)."
+        },
+        {
+          "letter": "B",
           "title": "Top Secret Yalta Far East Agreement (11 February 1945)",
           "provenance": "Official typed treaty signed by Joseph Stalin, Franklin D. Roosevelt, and Winston Churchill at Yalta, 11 February 1945.",
           "summary": "Top Secret Yalta agreement signed by Stalin, Roosevelt, and Churchill on 11 February 1945 (NARA / Public Domain)."
         },
         {
-          "letter": "B",
+          "letter": "C",
           "title": "Winston Churchill’s Private Warning to Truman on Poland (May 1945)",
           "provenance": "Adapted from a private telegram sent by Prime Minister Winston Churchill to President Harry Truman, 12 May 1945.",
           "summary": "An iron curtain is drawn down upon their front. We do not know what is going on behind. There seems little doubt that the whole of the regions east of the line Lübeck–Trieste will soon be completely in their hands."
         },
         {
-          "letter": "C",
-          "title": "Truman, Stalin and Molotov at the Potsdam Table (July 1945)",
-          "provenance": "Official US Army Signal Corps photograph taken inside Cecilienhof Palace, Potsdam, July 1945.",
-          "summary": "Truman, Secretary of State Byrnes, Stalin, and Foreign Minister Molotov facing each other at Cecilienhof Palace, July 1945 (NARA / Public Domain)."
-        },
-        {
           "letter": "D",
-          "title": "Ruined Reichstag & Brandenburg Gate in Divided Berlin (July 1945)",
-          "provenance": "Archival press photograph of central Berlin following the May 1945 German surrender.",
-          "summary": "Shattered central Berlin in July 1945, shortly before Allied troops partitioned the ruined capital into four occupation zones (Public Domain)."
+          "title": "Truman, Stalin and Molotov at Potsdam (July 1945)",
+          "provenance": "Official US Army Signal Corps photograph taken inside Cecilienhof Palace, Potsdam, July 1945.",
+          "summary": "James Byrnes, Harry Truman, Joseph Stalin, and Vyacheslav Molotov standing together on a balcony during the Potsdam Conference, July 1945 (NARA / Public Domain)."
         },
         {
           "letter": "E",
@@ -132,19 +132,19 @@
         {
           "id": "ep_3",
           "tariff": "16 marks + 4 SPaG",
-          "prompt": "Q4. \"Stalin expanded Soviet control in Eastern Europe between 1945 and 1948 mainly to protect the USSR from future invasion.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "prompt": "Q4. \"Stalin expanded Soviet control in Eastern Europe between 1945 and 1948 mainly to protect the Soviet Union from future invasion.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
           "stimulus": []
         },
         {
-          "id": "ep_2",
+          "id": "ep_1",
           "tariff": "12 marks",
           "prompt": "Q2. How useful are Sources B and C to a historian studying Soviet expansion in Eastern Europe between 1945 and 1948? Explain your answer using Sources B and C and your contextual knowledge. [12 marks]",
           "stimulus": []
         },
         {
-          "id": "ep_1",
+          "id": "ep_2",
           "tariff": "4 marks",
-          "prompt": "Q1. Source A supports Winston Churchill’s view of Soviet control in Eastern Europe. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]",
+          "prompt": "Q1. Source A supports Churchill’s warning that an “Iron Curtain” was dividing Europe. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]",
           "stimulus": []
         }
       ],
@@ -183,27 +183,27 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Leslie Illingworth Cartoon: \"...A Peep Under the Iron Curtain\" (6 March 1946)",
-          "provenance": "Political cartoon by Leslie Illingworth published in the British Daily Mail newspaper on 6 March 1946, one day after…",
-          "summary": "Leslie Illingworth, \"...A peep under the Iron Curtain\" (Daily Mail, 6 March 1946) (Public Domain)."
-        },
-        {
-          "letter": "B",
           "title": "Joseph Stalin’s Interview in Pravda Replying to Churchill (13 March 1946)",
           "provenance": "Adapted from Joseph Stalin’s published reply to Churchill’s Fulton speech in the Soviet Communist Party newspaper…",
           "summary": "Mr Churchill now stands as a firebrand of war. The Soviet Union’s loss of life was several times greater than that of Britain and the United States put together. Can anyone wonder that the Soviet Union, anxious for its future safety, seeks governments in…"
         },
         {
-          "letter": "C",
-          "title": "Official Soviet Election Poster (February 1946)",
-          "provenance": "State propaganda poster issued in the USSR for Supreme Soviet elections, February 1946.",
-          "summary": "Official Soviet state election poster (February 1946) presenting single-list Soviet voting as united popular democracy (Public Domain)."
+          "letter": "B",
+          "title": "Soviet State Poster Glorifying Joseph Stalin (1946)",
+          "provenance": "Official Soviet state propaganda poster (Iskusstvo, 1946) bearing the Russian slogan: \"Long live our teacher, our…",
+          "summary": "1946 Soviet state propaganda poster hailing Stalin as \"our teacher, our father, our leader\" — part of the ideological cult that underpinned one-party rule across the Eastern Bloc (Public Domain)."
         },
         {
-          "letter": "D",
+          "letter": "C",
           "title": "US Embassy Telegram Reporting the Prague Coup (26 February 1948)",
           "provenance": "Adapted from a confidential US State Department cable from Prague to Washington, February 1948.",
           "summary": "Communist action committees and armed workers’ militia now control every ministry, radio station, and newspaper in Prague. Democratic resistance has been paralysed without a single Soviet tank crossing the frontier, though the Red Army shadow hangs over every…"
+        },
+        {
+          "letter": "D",
+          "title": "Inner-German Border Photograph: Mödlareuth Divided Village (July 1949)",
+          "provenance": "Documentary photograph taken by Otto Donath in the village of Mödlareuth on the Soviet–US zonal border, July 1949…",
+          "summary": "The divided village of Mödlareuth (“Little Berlin”) on the Soviet–US zonal boundary, July 1949 (Photo: Otto Donath, Bundesarchiv Bild 183-N0415-363, CC BY-SA 3.0 DE)."
         },
         {
           "letter": "E",
@@ -319,15 +319,15 @@
         },
         {
           "letter": "D",
-          "title": "Andrei Zhdanov’s \"Two Camps\" Speech Launching Cominform (September 1947)",
-          "provenance": "Adapted from senior Soviet official Andrei Zhdanov’s keynote speech at the founding conference of Cominform in Poland,…",
-          "summary": "The Marshall Plan is nothing more than a plan for the economic enslavement of European countries by American monopoly capital. The world is now divided into two irreconcilable camps: the imperialist, anti-democratic camp led by the United States, and the…"
-        },
-        {
-          "letter": "E",
           "title": "Founding Communiqué of Comecon (January 1949)",
           "provenance": "Adapted from the official founding announcement published in Moscow upon the launch of Comecon, 25 January 1949.",
           "summary": "Since the governments of the United States and Britain have boycotted trade with the people’s democracies because those nations refuse to submit to the dictates of the Marshall Plan, the USSR, Poland, Czechoslovakia, Hungary, Romania, and Bulgaria have formed…"
+        },
+        {
+          "letter": "E",
+          "title": "Andrei Zhdanov’s \"Two Camps\" Speech Launching Cominform (September 1947)",
+          "provenance": "Adapted from senior Soviet official Andrei Zhdanov’s keynote speech at the founding conference of Cominform in Poland,…",
+          "summary": "The Marshall Plan is nothing more than a plan for the economic enslavement of European countries by American monopoly capital. The world is now divided into two irreconcilable camps: the imperialist, anti-democratic camp led by the United States, and the…"
         }
       ],
       "vocab": [
@@ -374,13 +374,13 @@
         {
           "id": "ep_1",
           "tariff": "12 marks",
-          "prompt": "Q2. How useful are Sources B and D to a historian studying the impact of the Berlin Blockade on West-East relations in 1948–1949? Explain your answer using Sources B and D and your contextual knowledge. [12 marks]",
+          "prompt": "Q2. How useful are Sources B and D to a historian studying the impact of the Berlin Blockade on East-West relations in 1948–1949? Explain your answer using Sources B and D and your contextual knowledge. [12 marks]",
           "stimulus": []
         },
         {
           "id": "ep_2",
           "tariff": "8 marks",
-          "prompt": "Q3. Write an account of how the introduction of the Deutschmark in June 1948 led to an international crisis in Berlin and the permanent division of Germany. [8 marks]",
+          "prompt": "Q3. Write an account of how the Berlin Blockade in June 1948 led to an international crisis and the division of Germany. [8 marks]",
           "stimulus": []
         }
       ],
@@ -425,21 +425,21 @@
         },
         {
           "letter": "B",
+          "title": "President Truman Signing the NATO Proclamation in the Oval Office (24 August 1949)",
+          "provenance": "Official White House photograph by Abbie Rowe of President Harry S. Truman signing the Presidential Proclamation…",
+          "summary": "President Truman seated at his White House Oval Office desk signing the proclamation bringing the North Atlantic Treaty into effect on 24 August 1949, flanked by Secretary of State Dean Acheson and Allied diplomats (NARA / Public Domain)."
+        },
+        {
+          "letter": "C",
           "title": "Lieutenant Gail Halvorsen, \"The Candy Bomber\" (1948)",
           "provenance": "Official US Air Force publicity photograph taken during Operation Little Vittles, 1948.",
           "summary": "Lieutenant Gail Halvorsen tying miniature handkerchief parachutes to sweets for West Berlin children during the 1948–49 Airlift (USAF / Public Domain)."
         },
         {
-          "letter": "C",
+          "letter": "D",
           "title": "Mayor Ernst Reuter’s Speech to 300,000 West Berliners (9 September 1948)",
           "provenance": "Adapted from West Berlin Mayor Ernst Reuter’s speech outside the ruined Reichstag before 300,000 Berliners, 9 September…",
           "summary": "Peoples of the world, look upon this city! Recognise that you cannot and must not abandon this city and these people. Only one power threatens Berlin today, and we stand firm for freedom against tyranny."
-        },
-        {
-          "letter": "D",
-          "title": "Signing Ceremony of the North Atlantic Treaty (4 April 1949)",
-          "provenance": "Official US Department of State photograph taken in the Departmental Auditorium, Washington, D.C., 4 April 1949.",
-          "summary": "Foreign ministers signing the North Atlantic Treaty in Washington on 4 April 1949, watched by President Truman (NARA / Public Domain)."
         },
         {
           "letter": "E",
@@ -480,7 +480,7 @@
       "id": "lesson_5",
       "index": 4,
       "title": "KT 2.1: Cold War in Asia (I): Mao’s 1949 Communist Victory in China, Sino-Soviet Relations & the Korean War (1950–53)",
-      "enquiry": "How did Mao Zedong’s 1949 victory and the Korean War turn East Asia into a hot Cold War battlefield?",
+      "enquiry": "How did Mao’s 1949 victory and the Korean War turn East Asia into a Cold War battlefield?",
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
@@ -490,9 +490,15 @@
           "stimulus": []
         },
         {
-          "id": "ep_1",
+          "id": "ep_3",
           "tariff": "8 marks",
           "prompt": "Q3. Write an account of how events in Korea between 1950 and 1953 became a major international Cold War crisis. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q1. Source A supports friendship between Communist China and the Soviet Union. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]",
           "stimulus": []
         }
       ],
@@ -549,15 +555,15 @@
         },
         {
           "letter": "D",
-          "title": "Front Page of National Security Council Directive NSC-68 (April 1950)",
-          "provenance": "Declassified US Executive Record: NSC-68 report presented to President Truman, 14 April 1950.",
-          "summary": "Declassified cover of NSC-68 (14 April 1950), the secret US strategy paper calling for massive global military expansion (NARA / Public Domain)."
-        },
-        {
-          "letter": "E",
           "title": "Korean Civilian Survivor Account of the Winter Retreat (January 1951)",
           "provenance": "Adapted from a South Korean civilian refugee testimony recorded by UN relief workers, winter 1951.",
           "summary": "We walked south on frozen roads with our children strapped to our backs while artillery shells flashed behind the hills. Every town between Seoul and the river had been bombed twice—once going north, once coming back south."
+        },
+        {
+          "letter": "E",
+          "title": "Front Page of National Security Council Directive NSC-68 (April 1950)",
+          "provenance": "Declassified US Executive Record: NSC-68 report presented to President Truman, 14 April 1950.",
+          "summary": "Declassified cover of NSC-68 (14 April 1950), the secret US strategy paper calling for massive global military expansion (NARA / Public Domain)."
         }
       ],
       "vocab": [
@@ -596,15 +602,21 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "ep_2",
+          "id": "ep_3",
           "tariff": "16 marks + 4 SPaG",
-          "prompt": "Q4. \"The main reason the United States became increasingly involved in Vietnam between 1954 and 1963 was fear of the Domino Theory.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "prompt": "Q4. \"The spread of communism in Asia was the main reason for growing US involvement in Vietnam between 1954 and 1963.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q3. Write an account of how French defeat at Dien Bien Phu in 1954 led to growing US involvement in Vietnam by 1963. [8 marks]",
           "stimulus": []
         },
         {
           "id": "ep_1",
-          "tariff": "8 marks",
-          "prompt": "Q3. Write an account of how French defeat at Dien Bien Phu in 1954 led to growing US involvement in Vietnam by 1963. [8 marks]",
+          "tariff": "4 marks",
+          "prompt": "Q1. Source A is critical of growing US involvement in Vietnam. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]",
           "stimulus": []
         }
       ],
@@ -643,15 +655,15 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Ho Chi Minh’s Vietnamese Declaration of Independence (2 September 1945)",
-          "provenance": "Adapted from Ho Chi Minh’s independence speech in Hanoi, deliberately quoting the 1776 US Declaration of Independence,…",
-          "summary": "All men are created equal; they are endowed by their Creator with certain inalienable rights: life, liberty, and the pursuit of happiness. Vietnam has the right to be a free and independent country—and in fact it is so already."
-        },
-        {
-          "letter": "B",
           "title": "President Eisenhower Explains the \"Domino Theory\" (7 April 1954)",
           "provenance": "Adapted from President Dwight D. Eisenhower’s press conference remarks in Washington as Dien Bien Phu faced siege, 7…",
           "summary": "You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly. So you could have a beginning of a disintegration across Asia that would have the most profound…"
+        },
+        {
+          "letter": "B",
+          "title": "Ho Chi Minh’s Vietnamese Declaration of Independence (2 September 1945)",
+          "provenance": "Adapted from Ho Chi Minh’s independence speech in Hanoi, deliberately quoting the 1776 US Declaration of Independence,…",
+          "summary": "All men are created equal; they are endowed by their Creator with certain inalienable rights: life, liberty, and the pursuit of happiness. Vietnam has the right to be a free and independent country—and in fact it is so already."
         },
         {
           "letter": "C",
@@ -661,15 +673,15 @@
         },
         {
           "letter": "D",
-          "title": "US Army Combat Engineer Entering a Vietcong Tunnel Complex",
-          "provenance": "Official US Army photograph documenting Vietcong underground fortifications in South Vietnam.",
-          "summary": "A US combat engineer descending into a hidden Vietcong tunnel network in South Vietnam (US Army / Public Domain)."
-        },
-        {
-          "letter": "E",
           "title": "US Combat Medic Treating a Wounded Soldier in Vietnam",
           "provenance": "Official US Army Signal Corps photograph from jungle operations in South Vietnam.",
           "summary": "An American combat medic treating a wounded soldier during jungle operations in South Vietnam (US Army / Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "US Army Combat Engineers at a Vietcong Tunnel Shaft",
+          "provenance": "Official US Army photograph documenting Vietcong underground fortifications in South Vietnam.",
+          "summary": "US combat engineers hauling canvas demolition packs and firing wire from a narrow Vietcong tunnel shaft in South Vietnam (US Army / NARA, Public Domain)."
         }
       ],
       "vocab": [
@@ -708,15 +720,21 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "ep_2",
+          "id": "ep_3",
           "tariff": "16 marks + 4 SPaG",
           "prompt": "Q4. \"The main consequence of the nuclear Arms Race and Space Race between 1949 and 1969 was an increase in Cold War tension.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
           "stimulus": []
         },
         {
-          "id": "ep_1",
+          "id": "ep_2",
           "tariff": "12 marks",
           "prompt": "Q2. How useful are Sources C and D to a historian studying military and technological rivalry between East and West from 1955 to the 1960s? Explain your answer using Sources C and D and your contextual knowledge. [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Q1. Source A shows fear and rivalry in the Space Race. How do you know? Explain your answer using Source A and your contextual knowledge. [4 marks]",
           "stimulus": []
         }
       ],
@@ -755,9 +773,9 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Herblock Cold War Political Cartoon: \"White Is Black. Black Is White.\" (1951)",
-          "provenance": "Political cartoon by Herbert Block (\"Herblock\") reproduced in U.S. Department of State Publication 4107, 1951.",
-          "summary": "Herblock political cartoon depicting Soviet global propaganda (U.S. Department of State Publication 4107, 1951) (Public Domain)."
+          "title": "Nuclear Test Photograph: Operation Upshot-Knothole, Shot Badger (18 April 1953)",
+          "provenance": "Official US Federal Government photograph taken by the Atomic Energy Commission / National Nuclear Security…",
+          "summary": "Operation Upshot-Knothole (Shot Badger, 23 kilotons), Nevada Proving Ground, 18 April 1953 (U.S. Department of Energy / NNSA — Public Domain)."
         },
         {
           "letter": "B",
@@ -773,15 +791,15 @@
         },
         {
           "letter": "D",
-          "title": "Cosmonaut Yuri Gagarin in Spacesuit Before Vostok 1 (12 April 1961)",
-          "provenance": "Archival Soviet space programme photograph of Major Yuri Gagarin, April 1961.",
-          "summary": "Major Yuri Gagarin wearing his orange spacesuit and CCCP helmet before becoming the first human in space on 12 April 1961 (Public Domain)."
+          "title": "Portrait of Cosmonaut Yuri Gagarin in Soviet Air Force Dress Uniform (1961)",
+          "provenance": "Official Soviet publicity portrait of Yuri Gagarin wearing his Air Force dress uniform and Hero of the Soviet Union…",
+          "summary": "Yuri Gagarin smiling in his decorated Soviet Air Force dress uniform after becoming the first human in space on 12 April 1961 (Public Domain)."
         },
         {
           "letter": "E",
-          "title": "Subterranean Blast Doors of a Civil Defence Cold War Bunker (1961)",
+          "title": "Surface Entrance of the York Royal Observer Corps Nuclear Bunker (Built 1961)",
           "provenance": "Archival architectural record of the 1961 York Royal Observer Corps nuclear monitoring bunker.",
-          "summary": "Heavy steel blast doors at the York Cold War Royal Observer Corps bunker built in 1961 to monitor nuclear fallout (Public Domain)."
+          "summary": "Exterior surface entrance, radio mast, and grassy blast mound of the 1961 York Royal Observer Corps Cold War bunker built beside ordinary suburban housing to monitor nuclear fallout (Public Domain)."
         }
       ],
       "vocab": [
@@ -991,9 +1009,9 @@
       "sources": [
         {
           "letter": "A",
-          "title": "East German Border Militia Sealing the Brandenburg Gate (August 1961)",
-          "provenance": "Official East German press photograph showing armed workers’ militia (Kampfgruppen) blocking the Brandenburg Gate,…",
-          "summary": "Armed East German Kampfgruppen militia locking down the sector border at the Brandenburg Gate in August 1961 (Bundesarchiv / CC BY-SA 3.0 DE)."
+          "title": "East German Government Decree Establishing the Berlin Border (13 August 1961)",
+          "provenance": "Adapted from the Council of Ministers Decree issued in East Berlin by Walter Ulbricht’s government on 13 August 1961.",
+          "summary": "To put a stop to hostile espionage and the systematic recruitment of our citizens by Western warmongers, effective border controls comparable to any sovereign state are hereby established around West Berlin."
         },
         {
           "letter": "B",
@@ -1003,15 +1021,15 @@
         },
         {
           "letter": "C",
-          "title": "President Kennedy’s Televised Address on the Berlin Crisis (25 July 1961)",
-          "provenance": "Adapted from President John F. Kennedy’s national radio and television broadcast to Americans on Berlin, 25 July 1961.",
-          "summary": "We cannot and will not permit the Communists to drive us out of Berlin, either gradually or by force. We do not want to fight—but we have fought before. The solemn pledge we have given to West Berlin cannot be broken."
+          "title": "East German Border Militia Sealing the Brandenburg Gate (August 1961)",
+          "provenance": "Official East German press photograph showing armed workers’ militia (Kampfgruppen) blocking the Brandenburg Gate,…",
+          "summary": "Armed East German Kampfgruppen militia locking down the sector border at the Brandenburg Gate in August 1961 (Bundesarchiv / CC BY-SA 3.0 DE)."
         },
         {
           "letter": "D",
-          "title": "East German Government Decree Establishing the Berlin Border (13 August 1961)",
-          "provenance": "Adapted from the Council of Ministers Decree issued in East Berlin by Walter Ulbricht’s government on 13 August 1961.",
-          "summary": "To put a stop to hostile espionage and the systematic recruitment of our citizens by Western warmongers, effective border controls comparable to any sovereign state are hereby established around West Berlin."
+          "title": "President Kennedy’s Televised Address on the Berlin Crisis (25 July 1961)",
+          "provenance": "Adapted from President John F. Kennedy’s national radio and television broadcast to Americans on Berlin, 25 July 1961.",
+          "summary": "We cannot and will not permit the Communists to drive us out of Berlin, either gradually or by force. We do not want to fight—but we have fought before. The solemn pledge we have given to West Berlin cannot be broken."
         },
         {
           "letter": "E",
@@ -1052,7 +1070,7 @@
       "id": "lesson_10",
       "index": 9,
       "title": "KT 3.2: Tensions Over Cuba: Castro’s Revolution, Bay of Pigs (1961) & the Cuban Missile Crisis (October 1962)",
-      "enquiry": "How close did the October 1962 Cuban Missile Crisis push the world to nuclear war—and why did peace prevail?",
+      "enquiry": "How close did the October 1962 Cuban Missile Crisis push the world to nuclear war?",
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
@@ -1109,9 +1127,9 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Leslie Illingworth Cartoon: Superpower Arm-Wrestle on H-Bombs (29 October 1962)",
-          "provenance": "Cartoon by British artist Leslie Illingworth published in the Daily Mail, London, 29 October 1962.",
-          "summary": "Leslie Illingworth’s famous Daily Mail cartoon published on 29 October 1962 as the Cuban Missile Crisis ended (Public Domain)."
+          "title": "US Navy Verification Photo: USS Barry & Soviet Freighter Metallurg Anosov (10 November 1962)",
+          "provenance": "Official U.S. Navy aerial photograph (Patrol Squadron VP-44), showing a P-3A Orion patrol aircraft and destroyer USS…",
+          "summary": "US Navy P-3A Orion (VP-44) and destroyer USS Barry (DD-933) inspecting the departing Soviet freighter Metallurg Anosov carrying missiles out of Cuba, 10 November 1962 (US Navy — Public Domain)."
         },
         {
           "letter": "B",
@@ -1123,7 +1141,7 @@
           "letter": "C",
           "title": "Ambassador Adlai Stevenson Confronting the USSR at the UN (25 October 1962)",
           "provenance": "United Nations Security Council chamber photograph, New York, 25 October 1962.",
-          "summary": "US Ambassador Adlai Stevenson displaying enlarged U-2 missile photographs before the UN Security Council on 25 October 1962 (US Gov / Public Domain)."
+          "summary": "Enlarged U-2 missile photographs displayed on an easel inside the UN Security Council chamber on 25 October 1962 as US Ambassador Adlai Stevenson (seated at the UNITED STATES desk) confronted the Soviet delegation (US Gov / Public Domain)."
         },
         {
           "letter": "D",
@@ -1245,15 +1263,15 @@
         },
         {
           "letter": "D",
-          "title": "Romanian Leader Nicolae Ceaușescu Condemning the Invasion in Bucharest (21 August 1968)",
-          "provenance": "Official Romanian press photograph from Republic Square, Bucharest, 21 August 1968.",
-          "summary": "Romania’s communist ruler Nicolae Ceaușescu addressing over 100,000 citizens in Bucharest on 21 August 1968 to denounce the Prague invasion (Public Domain)."
-        },
-        {
-          "letter": "E",
           "title": "Leonid Brezhnev Explains the \"Brezhnev Doctrine\" in Warsaw (12 November 1968)",
           "provenance": "Adapted from Soviet General Secretary Leonid Brezhnev’s speech to the Fifth Congress of the Polish United Workers’…",
           "summary": "When forces hostile to socialism try to turn the development of any socialist country toward capitalism, it becomes not only a problem of that country, but a common problem and concern of all socialist countries. Sovereignty cannot be opposed to the interests…"
+        },
+        {
+          "letter": "E",
+          "title": "Romanian Leader Nicolae Ceaușescu Condemning the Invasion in Bucharest (21 August 1968)",
+          "provenance": "Official Romanian press photograph from Republic Square, Bucharest, 21 August 1968.",
+          "summary": "Romania’s communist ruler Nicolae Ceaușescu addressing over 100,000 citizens in Bucharest on 21 August 1968 to denounce the Prague invasion (Public Domain)."
         }
       ],
       "vocab": [
@@ -1288,13 +1306,13 @@
       "id": "lesson_12",
       "index": 11,
       "title": "KT 3.4: Sources of Tension, Soviet Human Rights & the Road to Détente and SALT I (1968–1972)",
-      "enquiry": "Why did Cold War superpowers shift from human-rights friction and crisis toward Détente and SALT I by May 1972?",
+      "enquiry": "Why did superpowers shift from human-rights tension toward Détente and SALT I by May 1972?",
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
           "id": "ep_3",
           "tariff": "16 marks + 4 SPaG",
-          "prompt": "Q4. \"Economic problems in the USA and USSR were the main reason for Détente and SALT I in May 1972.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "prompt": "Q4. \"Economic problems in the USA and the Soviet Union were the main reason for Détente and SALT I in May 1972.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
           "stimulus": []
         },
         {
@@ -1345,27 +1363,27 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Soviet Dissident Author Aleksandr Solzhenitsyn (1970 Nobel Prize Laureate)",
-          "provenance": "Archival portrait of Soviet dissident writer Aleksandr Solzhenitsyn, banned in the USSR despite winning the 1970 Nobel…",
-          "summary": "Aleksandr Solzhenitsyn, whose samizdat novels exposed Soviet prison camps and won the 1970 Nobel Prize for Literature (Public Domain)."
-        },
-        {
-          "letter": "B",
           "title": "Poet Natalya Gorbanevskaya’s Account of the Red Square Protest (25 August 1968)",
           "provenance": "Adapted from dissident poet Natalya Gorbanevskaya’s samizdat account of the seven-person demonstration in Moscow on 25…",
           "summary": "At noon we sat around the Lobnoye Mesto in Red Square and unfurled our banners: \"For Your Freedom and Ours\" and \"Long Live Free Czechoslovakia.\" Within three minutes plain-clothes KGB men ran up shouting, \"They are all Jews! Beat the anti-Soviets!\" and…"
         },
         {
-          "letter": "C",
-          "title": "Apollo 8 \"Earthrise\" Photograph From Lunar Orbit (24 December 1968)",
-          "provenance": "Official NASA photograph taken by astronaut William Anders aboard Apollo 8 orbiting the Moon, 24 December 1968.",
-          "summary": "Apollo 8’s iconic \"Earthrise\" photograph captured on 24 December 1968, illustrating a single shared planet amid Cold War nuclear danger (NASA / Public Domain)."
+          "letter": "B",
+          "title": "Soviet Dissident Author Aleksandr Solzhenitsyn (1970 Nobel Prize Laureate)",
+          "provenance": "Archival portrait of Soviet dissident writer Aleksandr Solzhenitsyn, banned in the USSR despite winning the 1970 Nobel…",
+          "summary": "Aleksandr Solzhenitsyn, whose samizdat novels exposed Soviet prison camps and won the 1970 Nobel Prize for Literature (Public Domain)."
         },
         {
-          "letter": "D",
+          "letter": "C",
           "title": "President Nixon and Adviser Henry Kissinger Planning Détente at Camp David (1972)",
           "provenance": "Official White House photograph of President Richard Nixon and Henry Kissinger at Camp David, 1972.",
           "summary": "Richard Nixon and Henry Kissinger strategising on foreign policy at Camp David in 1972 before the Moscow SALT I summit (White House / Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Apollo 8 \"Earthrise\" Photograph From Lunar Orbit (24 December 1968)",
+          "provenance": "Official NASA photograph taken by astronaut William Anders aboard Apollo 8 orbiting the Moon, 24 December 1968.",
+          "summary": "Apollo 8’s iconic \"Earthrise\" photograph captured on 24 December 1968, illustrating a single shared planet amid Cold War nuclear danger (NASA / Public Domain)."
         },
         {
           "letter": "E",

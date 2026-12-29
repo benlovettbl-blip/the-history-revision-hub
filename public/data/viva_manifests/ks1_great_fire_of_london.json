@@ -1,0 +1,400 @@
+{
+  "unitId": "ks1_great_fire_of_london",
+  "unitTitle": "KS1: The Great Fire of London (1666)",
+  "keyStage": "KS1",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "gf_l01",
+      "index": 0,
+      "title": "Lesson 1: London Long Ago (1666)",
+      "enquiry": "What was London like before the fire?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "What was London like before the fire?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Jumping Back 360 Years",
+          "question": "What was London like 360 years ago?",
+          "digest": "Long ago, in the year 1666, London looked very different from today. There were no cars, no buses, and no tall glass towers. People walked along bumpy lanes or rode wooden carts pulled by horses. No one alive today…"
+        },
+        {
+          "step": 2,
+          "title": "A Busy River City",
+          "question": "Why was the River Thames so busy?",
+          "digest": "The wide River Thames ran right through the heart of London. Hundreds of little wooden boats carried fish, flour, and firewood to the docks. One huge stone bridge crossed the water. People even built tall shops and…"
+        },
+        {
+          "step": 3,
+          "title": "Narrow Wooden Streets",
+          "question": "What were London streets like in 1666?",
+          "digest": "Most houses in 1666 London were built with timber frames and tarred wooden roofs. The streets were tiny and crowded. Top floors leaned out across the lane until neighbours could almost touch hands! People cooked over…"
+        },
+        {
+          "step": 4,
+          "title": "A Very Hot, Dry Summer",
+          "question": "Why was summer 1666 extra risky?",
+          "digest": "The summer of 1666 was long, hot, and dry. Very little rain fell for weeks. Every wooden wall and hayloft felt crisp and dry like twigs. The crowded city sat waiting for one tiny spark."
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Old Drawing of London (1647)",
+          "provenance": "Public domain 1647 etching via Wikimedia Commons",
+          "summary": "Old London seen across the River Thames in 1647, nineteen years before the Great Fire."
+        },
+        {
+          "letter": "B",
+          "title": "London Today Across the River",
+          "provenance": "CC BY 3.0 via Wikimedia Commons",
+          "summary": "London today — spot the electric lights, steel bridges, and tall glass buildings."
+        }
+      ],
+      "vocab": [
+        "timber",
+        "spread",
+        "bakery",
+        "Thomas Farriner",
+        "Sir Thomas Bludworth",
+        "Samuel Pepys",
+        "John Evelyn",
+        "King Charles II",
+        "Sir Christopher Wren"
+      ]
+    },
+    {
+      "id": "gf_l02",
+      "index": 1,
+      "title": "Lesson 2: A Spark in Pudding Lane",
+      "enquiry": "Why did the fire spread so fast?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "Why did the fire spread so fast?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Midnight on Pudding Lane",
+          "question": "Where and how did the Great Fire begin?",
+          "digest": "Just after midnight on Sunday 2 September 1666, the city lay asleep. On narrow Pudding Lane, baker Thomas Farriner went to bed above his shop. Hot logs still glowed inside his bread oven. Soon a tiny spark landed on dry…"
+        },
+        {
+          "step": 2,
+          "title": "A Family Escapes",
+          "question": "How did Thomas Farriner’s family escape?",
+          "digest": "Thick smoke filled the bakery downstairs. Thomas Farriner woke up fast. He led his family out of a top window onto a roof. They escaped to safety. The flames jumped straight into dry hay and wooden sheds next door."
+        },
+        {
+          "step": 3,
+          "title": "Three Big Causes Together",
+          "question": "Which three things made the fire spread fast?",
+          "digest": "Why did one bakery fire spread so far? Three things worked together. First, houses were dry wood. Second, narrow lanes meant roofs almost touched. Third, a strong east wind blew sparks. Flames hopped from roof to roof."
+        },
+        {
+          "step": 4,
+          "title": "The Lord Mayor Waits",
+          "question": "What did the Lord Mayor do when woken up?",
+          "digest": "Helpers woke Sir Thomas Bludworth, the Lord Mayor. They asked if men should pull down houses. Bludworth thought the fire looked tiny. He went back to bed! By sunrise, it was far too big to stop."
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Modern Plaque on Pudding Lane",
+          "provenance": "CC BY-SA 2.0 via Geograph Britain & Ireland / Wikimedia Commons",
+          "summary": "The real plaque on Pudding Lane today marking where the King’s baker worked in 1666."
+        },
+        {
+          "letter": "B",
+          "title": "Overhanging Wooden Street",
+          "provenance": "CC BY-SA 2.0 via Geograph Britain & Ireland / Wikimedia Commons",
+          "summary": "Spot how close the upper wooden storeys lean — almost touching over the narrow lane!"
+        }
+      ],
+      "vocab": [
+        "bakery",
+        "spread",
+        "timber",
+        "Thomas Farriner",
+        "Sir Thomas Bludworth",
+        "Samuel Pepys",
+        "John Evelyn",
+        "King Charles II",
+        "Sir Christopher Wren"
+      ]
+    },
+    {
+      "id": "gf_l03",
+      "index": 2,
+      "title": "Lesson 3: Samuel Pepys’s Secret Diary",
+      "enquiry": "How do we know what happened in 1666?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How do we know what happened in 1666?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Woken Up at Three in the Morning",
+          "question": "Who woke Samuel Pepys up on Sunday?",
+          "digest": "A man named Samuel Pepys lived near the fire. At three a.m., his maid Jane woke him up. She showed him an orange glow. Pepys looked out and went back to sleep! By morning, Jane told him homes had burned. Pepys ran out…"
+        },
+        {
+          "step": 2,
+          "title": "A Secret Code Diary",
+          "question": "How did Samuel Pepys keep his diary secret?",
+          "digest": "Pepys loved keeping a diary. He wrote with a feather pen in a secret code called shorthand. No one could read his private words! He was not a TV camera. He wrote what he saw and heard. John Evelyn kept a diary too."
+        },
+        {
+          "step": 3,
+          "title": "Boats on the River Thames",
+          "question": "What did Pepys see families doing on the river?",
+          "digest": "Pepys walked up a high hill and saw smoke in the sky. On the River Thames, families loaded beds and pots into wooden boats. Pepys saw one boat carrying a small piano called a spinet!"
+        },
+        {
+          "step": 4,
+          "title": "Cheese in the Garden!",
+          "question": "What did Samuel Pepys bury in his garden?",
+          "digest": "The flames crept closer to Pepys’s home. He worried about his best things. He dug a deep hole in his garden. He buried his wine and a huge Parmesan cheese! The fire stopped in time. He dug them back up safely."
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Old Painting of the Great Fire",
+          "provenance": "Public domain painting via Wikimedia Commons",
+          "summary": "Painted a few years after the fire. Look closely at the carts, horses, and boats by the river."
+        },
+        {
+          "letter": "B",
+          "title": "Hollar’s Drawing of Old St Paul’s",
+          "provenance": "Yale Center for British Art CC0 Open Access",
+          "summary": "A second clue from 1666! Look for Hollar’s signature in the bottom-left corner."
+        }
+      ],
+      "vocab": [
+        "diary",
+        "spread",
+        "Thomas Farriner",
+        "Sir Thomas Bludworth",
+        "Samuel Pepys",
+        "John Evelyn",
+        "King Charles II",
+        "Sir Christopher Wren"
+      ]
+    },
+    {
+      "id": "gf_l04",
+      "index": 3,
+      "title": "Lesson 4: Buckets, Hooks & Firebreaks!",
+      "enquiry": "How did people try to stop the Great Fire?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How did people try to stop the Great Fire?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Leather Buckets in a Line",
+          "question": "How did Londoners carry water from the river?",
+          "digest": "Londoners had no red fire engines in 1666. People lined up by the River Thames. They passed heavy leather buckets of water hand to hand. Men also used brass water squirts. Sadly, the water jets were tiny."
+        },
+        {
+          "step": 2,
+          "title": "Early Pumps and Hoses",
+          "question": "What tools did 1600s firefighters pump by hand?",
+          "digest": "Helpers dipped big brass squirts into buckets and squeezed water by hand. Each squirt held very little water! Hand-pumped water boxes helped, yet teams worked slowly with no motors. Still the flames roared higher."
+        },
+        {
+          "step": 3,
+          "title": "Pulling Down Houses",
+          "question": "How did fire hooks help make firebreaks?",
+          "digest": "On Monday and Tuesday, King Charles II rode out to help. He saw buckets were not enough. He told men to pull down houses with iron fire hooks. They also cleared gaps using gunpowder. Those wide empty gaps were called…"
+        },
+        {
+          "step": 4,
+          "title": "Wednesday: The Wind Drops!",
+          "question": "When and why did the Great Fire slow down?",
+          "digest": "By Wednesday 5 September, the strong east wind stopped! The firebreaks worked. The flames slowed right down. About 13,200 homes were gone. Yet most people escaped safely by boat. Very few deaths were recorded."
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Hand-Pumped Fire Engine (1780)",
+          "provenance": "CC BY-SA 3.0 via Wikimedia Commons",
+          "summary": "An early 1780 English hand-pumped fire engine — built over 100 years after the Great Fire!"
+        },
+        {
+          "letter": "B",
+          "title": "London Fire Brigade Engine Today",
+          "provenance": "CC BY 2.0 via Wikimedia Commons",
+          "summary": "A modern London Fire Brigade engine — fast, bright, and carrying a smoke-alarm safety sign!"
+        }
+      ],
+      "vocab": [
+        "firebreak",
+        "spread",
+        "Thomas Farriner",
+        "Sir Thomas Bludworth",
+        "Samuel Pepys",
+        "John Evelyn",
+        "King Charles II",
+        "Sir Christopher Wren"
+      ]
+    },
+    {
+      "id": "gf_l05",
+      "index": 4,
+      "title": "Lesson 5: Rebuilding a Brick City",
+      "enquiry": "How did London change after the fire?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How did London change after the fire?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Reading the Burn Map",
+          "question": "What does the white space on Hollar’s map show?",
+          "digest": "Soon after the fire, Wenceslaus Hollar drew a clever map. The dark shaded edges showed houses left standing. The big white blank space in the middle showed every lane burned down. Over 13,200 homes and 87 churches had…"
+        },
+        {
+          "step": 2,
+          "title": "New Rules: Brick and Stone!",
+          "question": "What new building rules did King Charles II make?",
+          "digest": "King Charles II made strict new building rules in 1667. No more overhanging wooden streets! Every new London house had to be built with brick or stone. Streets were made wider and straighter so flames could never leap…"
+        },
+        {
+          "step": 3,
+          "title": "Meet Sir Christopher Wren",
+          "question": "Who designed the new St Paul’s Cathedral?",
+          "digest": "A clever builder named Sir Christopher Wren helped plan the new city. He drew plans for 51 stone churches! His best work was the new St Paul’s Cathedral. It has a giant round dome you can see today."
+        },
+        {
+          "step": 4,
+          "title": "A Safer City Rises",
+          "question": "How did London stay safer after 1666?",
+          "digest": "Rebuilding took many years of hard work. Families moved back into stronger brick homes. After 1666, Londoners also started the first fire brigades. That way, no spark could burn the whole city again."
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Old St Paul’s Before the Fire",
+          "provenance": "The Metropolitan Museum of Art CC0 Open Access (detail crop)",
+          "summary": "Before 1666: spot the boxy square tower of Old St Paul’s before the fire!"
+        },
+        {
+          "letter": "B",
+          "title": "London Built Strong Today",
+          "provenance": "CC BY 3.0 via Wikimedia Commons",
+          "summary": "London rebuilt stronger with brick, stone, and steel — far safer than 1666 wooden lanes."
+        }
+      ],
+      "vocab": [
+        "brick",
+        "timber",
+        "Thomas Farriner",
+        "Sir Thomas Bludworth",
+        "Samuel Pepys",
+        "John Evelyn",
+        "King Charles II",
+        "Sir Christopher Wren"
+      ]
+    },
+    {
+      "id": "gf_l06",
+      "index": 5,
+      "title": "Lesson 6: Remembering 1666",
+      "enquiry": "How do we remember the Great Fire today?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How do we remember the Great Fire today?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Tall Stone Monument",
+          "question": "Why was The Monument built 202 feet tall?",
+          "digest": "To remember 1666, Sir Christopher Wren helped build a tall stone tower. It is called The Monument. It stands 202 feet tall, the exact distance to Pudding Lane! Visitors can climb 311 steps right to the top."
+        },
+        {
+          "step": 2,
+          "title": "Visiting Pudding Lane Today",
+          "question": "What marks Pudding Lane today?",
+          "digest": "Walk near The Monument today to find Pudding Lane. The wooden bakery is gone. Brick and glass offices stand there now. A metal plaque on the wall shows where the Great Fire began."
+        },
+        {
+          "step": 3,
+          "title": "How Homes Stay Safer Today",
+          "question": "What keeps our homes safer from fire today?",
+          "digest": "Our world is far safer than 1666! Today we build with brick, concrete, and safe materials. We fit smoke alarms in our homes that beep loudly if there is smoke. Trained firefighters arrive in minutes in fast red fire…"
+        },
+        {
+          "step": 4,
+          "title": "Answering Our Big Question",
+          "question": "How did the Great Fire change London for good?",
+          "digest": "Why did one bakery spark change London? Dry timber houses and strong winds let the fire spread fast. Slow buckets could not stop it for four days. After 1666, brick streets, Wren’s St Paul’s, and The Monument changed…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "St Paul’s Cathedral Today",
+          "provenance": "CC BY-SA 3.0 via Wikimedia Commons",
+          "summary": "One of London’s greatest landmarks — built after the Great Fire of 1666."
+        },
+        {
+          "letter": "B",
+          "title": "Hollar’s 1666 Map Memory",
+          "provenance": "Public domain map via Wikimedia Commons",
+          "summary": "One last look at Hollar’s map — a priceless puzzle piece from 1666!"
+        }
+      ],
+      "vocab": [
+        "monument",
+        "brick",
+        "Thomas Farriner",
+        "Sir Thomas Bludworth",
+        "Samuel Pepys",
+        "John Evelyn",
+        "King Charles II",
+        "Sir Christopher Wren"
+      ]
+    }
+  ]
+}

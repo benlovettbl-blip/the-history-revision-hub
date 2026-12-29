@@ -7,8 +7,8 @@
  *  - True task-based stage completion (`isStepTrulyComplete`) — green checkmarks reflect real mastery, never mere tab visits.
  *  - Score-farming guards + partial recovery credit (+6 pts) & crisp red `.is-wrong` badge on Stage 6 Fact Checks.
  *  - 7-Region Accurate All-UK Evacuation Map (`uk_homefront_svg_map.js` v2 — England, Scotland, Wales & Belfast NI + moving train).
- *  - Tactile 3-Dial Brass Enigma Rotor Puzzle (`B - R - K`) on Stage 5 Bletchley Park Hut 8.
- *  - Stage 6 VE Day Confetti Panorama + 6-Pillar Junior Home Front Historian Certificate (with printable certificate view).
+ *  - Tactile 3-Dial Brass Enigma Rotor Puzzle deduced from a 6:00 AM Weather-Crib Clue Card on Stage 5.
+ *  - Stage 6 Dignified VE Day Panorama + 4-Step Automated Self-Debrief + Printable Historian Certificate.
  *  - 2-tap `"↺ Sure?"` reset confirmation guard so primary pupils never wipe progress by accident.
  */
 
@@ -36,8 +36,18 @@ import {
   renderEscapeCoverSealHTML,
   renderTaskDirectiveBannerHTML,
   renderAtmosphericCinemaHTML,
-  renderWorkbookCodeCardHTML,
   createEscapeCinemaVoicePlayer,
+  renderEscapeA11yToolbarHTML,
+  bindEscapeA11yDelegation,
+  renderGlossaryTermHTML,
+  createSoftPacingTimer,
+  renderSoftPacingClockHTML,
+  createDiagnosticCooldown,
+  renderDiagnosticCooldownHTML,
+  createThreeTierHintController,
+  renderThreeTierHintPanelHTML,
+  renderAutomatedSelfDebriefHTML,
+  bindAutomatedSelfDebrief,
 } from './escape_room_brand.js';
 
 const SESSION_SAVE_KEY = 'hh_ww2_homefront_session_v2';
@@ -165,6 +175,62 @@ const ROTOR_WHEELS = [
 ];
 const TARGET_ROTORS = ['B', 'R', 'K'];
 
+const WEATHER_CRIB_CLUES = [
+  { rotor: 1, initial: 'B', rest: 'altic Sea fog' },
+  { rotor: 2, initial: 'R', rest: 'ain at dawn' },
+  { rotor: 3, initial: 'K', rest: 'iel harbour clear' },
+];
+
+const WW2_HINT_CONFIG = {
+  beat0: {
+    label: 'Lock 1 • Platform & Map',
+    tier1:
+      'Check the official 1939 packing list. Every ten-year-old had to carry their own suitcase alone.',
+    tier2:
+      'Pack the gas-mask box, spare clothes, sandwiches, and small toy. Leave the heavy gramophone out, then click 2 UK cities on the map.',
+    tier3:
+      'Operation Pied Piper moved 1.5 million people in three days. Click below to confirm the 4 items and 2 routes and unlock Lock 1.',
+  },
+  beat1: {
+    label: 'Stage 2 • Billet & Kindertransport',
+    tier1:
+      'Compare Source A and Source B on the left. Look closely at who travelled alone without parents.',
+    tier2:
+      'British evacuees stayed inside Britain during the quiet Phoney War. Kindertransport children fled Nazi danger alone.',
+    tier3:
+      'Both journeys were very different. Click below to confirm both answers and continue to the Blitz shelter stage.',
+  },
+  beat2: {
+    label: 'Lock 2 • Blitz Shelters',
+    tier1:
+      'Complete all four night-safety checks in Step 1. For Step 2, switch to Source B on the left.',
+    tier2:
+      'Homes with gardens used steel Anderson shelters outside. Flats with no garden used indoor steel Morrison table shelters.',
+    tier3:
+      'After Black Saturday (7 September 1940), over 2 million Anderson shelters, Morrison cages, and Tube stations saved lives. Click below to unlock Lock 2.',
+  },
+  beat3: {
+    label: 'Lock 3 • Ration Vault',
+    tier1:
+      'Stamp all four food shares in Step 1. Read the weekly adult limits shown on Source A.',
+    tier2:
+      'Home-grown vegetables needed zero coupons. Set the dials to 1 egg, 2 oz butter, 4 oz bacon, and 8 oz sugar.',
+    tier3:
+      'Britain imported over 70% of its food by ship, so ration books lasted from 1940 to 1954. Click below to unlock the Ration Vault.',
+  },
+  beat4: {
+    label: 'Lock 4 • Enigma Rotors',
+    tier1:
+      'Read the 6:00 AM Weather-Crib Clue Card above the brass rotors. Focus on each bold first letter.',
+    tier2:
+      'Baltic starts with B, Rain starts with R, and Kiel starts with K. Spin Rotors 1, 2, and 3 to match.',
+    tier3:
+      'Polish codebreakers and Alan Turing helped Hut 8 crack Enigma, and staff kept silent for ~30 years. Click below to unlock Lock 4.',
+  },
+};
+
+const WW2_VERIFICATION_PHRASE = 'MILLIONS EVACUATED SHARED RATIONS AND BROKE ENIGMA';
+
 // Wartime Enamel Character Medallions (zero AI cartoon faces — AGENTS.md §6.2)
 const SPEAKER_AVATARS = {
   clara: { icon: '🧳', bg: 'radial-gradient(circle at 30% 30%, #1d4ed8, #172554)', border: '#93c5fd' },
@@ -214,6 +280,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
   let unmounted = false;
   let shimmerTimeout = null;
   let resetArmTimeout = null;
+  let hintPollInterval = null;
   let mountedSceneSignature = '';
 
   const scrollLock = createScrollLockManager(() => shellEl);
@@ -221,6 +288,9 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
   const state = {
     step: ctx.startAtBeat0 ? 'beat0' : 'cover',
     isFullscreen: Boolean(ctx.autoFullscreen),
+    bdaMode: false,
+    lineFocus: false,
+    timerHidden: true,
     hintShimmer: false,
     resetArmed: false,
     score: 0,
@@ -240,6 +310,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
 
     // Beat 0: Platform Suitcase Packing + 7-Region All-UK Evacuation Map
     beat0Tab: 'pack', // 'pack' | 'map'
+    b0MapVisited: false,
     packedItems: new Set(),
     gramophoneTried: false,
     stationExtrasFound: new Set(),
@@ -271,13 +342,124 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     rotors: ['A', 'P', 'M'],
     rotorsRewarded: false,
 
-    // Beat 5: VE Day 1945 Truth Check & Live Imperial War Museums Archive Quest
+    // Beat 5: VE Day 1945 Truth Check, Self-Debrief & Live Imperial War Museums Archive Quest
     factAnswers: {}, // { fc1: true/false, ... }
     fcCredited: new Set(),
     fcHadWrong: new Set(),
     iwmBounty1: null, // '1.5m' | '50k'
     iwmBounty2: null, // '1954' | '1945'
+    debriefResponse: '',
+    debriefChoice: '',
+    debriefSubmitted: false,
+    debriefSelfChecks: [false, false],
   };
+
+  function renderClockSlotInnerHTML() {
+    if (state.step === 'cover' || state.step === 'prologue') return '';
+    const snap = pacingTimer.getSnapshot();
+    if (snap.hidden) return '';
+    return renderSoftPacingClockHTML(snap, { allowExtraTimeToggle: true });
+  }
+
+  function renderCooldownInnerHTML() {
+    const sec = diagCooldown.getRemainingSeconds();
+    const msg = diagCooldown.getFeedback();
+    if (sec <= 0 && !msg) return '';
+    return renderDiagnosticCooldownHTML({
+      remainingSec: sec,
+      feedbackMessage: msg,
+      heading: 'Pause & Check the Clues',
+    });
+  }
+
+  function updateCooldownSlotsOnly() {
+    if (unmounted || !shellEl) return;
+    const html = renderCooldownInnerHTML();
+    shellEl.querySelectorAll('.ww2-cooldown-slot').forEach((slot) => {
+      slot.innerHTML = html;
+    });
+  }
+
+  function renderHintSlotInnerHTML() {
+    if (!WW2_HINT_CONFIG[state.step] || isStepTrulyComplete(state.step)) return '';
+    const cfg = WW2_HINT_CONFIG[state.step];
+    const stageState = hintCtrl.getStageState(state.step);
+    return renderThreeTierHintPanelHTML({
+      stageId: state.step,
+      npcName: 'Museum Archivist',
+      npcRole: 'Home Front Guide',
+      stageState,
+      tiers: cfg,
+      guidedActionLabel: 'Confirm Guided Answer & Unlock Step',
+      guidedBypassAttr: 'data-hh-guided-unlock',
+    });
+  }
+
+  function updateHintSlotOnly() {
+    if (unmounted || !shellEl) return;
+    const slot = shellEl.querySelector('#ww2-hint-slot');
+    if (slot) slot.innerHTML = renderHintSlotInnerHTML();
+  }
+
+  function updateBrandBarOnly() {
+    if (unmounted || !shellEl) return;
+    const brandSlot = shellEl.querySelector('#ww2-brandbar-slot');
+    if (brandSlot) brandSlot.innerHTML = renderWw2BrandBarHTML();
+  }
+
+  const pacingTimer = createSoftPacingTimer({
+    targetMinutes: 18,
+    mode: 'countup',
+    startHidden: true,
+    onTick: (snap) => {
+      if (unmounted || !shellEl) return;
+      const clockSlot = shellEl.querySelector('#ww2-clock-slot');
+      if (clockSlot) {
+        clockSlot.innerHTML =
+          state.step === 'cover' || state.step === 'prologue' || snap.hidden
+            ? ''
+            : renderSoftPacingClockHTML(snap, { allowExtraTimeToggle: true });
+      }
+    },
+    onTargetReached: () => {
+      if (unmounted || state.step === 'beat5' || state.step === 'epilogue') return;
+      setStep('beat5');
+    },
+  });
+
+  const diagCooldown = createDiagnosticCooldown({
+    cooldownSeconds: 5,
+    onTick: () => updateCooldownSlotsOnly(),
+    onReady: () => updateCooldownSlotsOnly(),
+  });
+
+  const hintCtrl = createThreeTierHintController({
+    stages: WW2_HINT_CONFIG,
+    waitGateSeconds: 45,
+    onUpdate: () => updateHintSlotOnly(),
+  });
+
+  function syncHintCompletion(stepId) {
+    if (WW2_HINT_CONFIG[stepId] && isStepTrulyComplete(stepId)) {
+      hintCtrl.markSolved(stepId);
+    }
+  }
+
+  function triggerGentleCooldown(stepId, feedbackMsg, misconceptionMsg) {
+    if (WW2_HINT_CONFIG[stepId]) {
+      hintCtrl.recordWrongAttempt(stepId, misconceptionMsg || feedbackMsg);
+    }
+    diagCooldown.trigger(feedbackMsg);
+    updateCooldownSlotsOnly();
+  }
+
+  function syncPacingTimerForStep(stepId) {
+    if (stepId === 'cover' || stepId === 'prologue' || stepId === 'beat5' || stepId === 'epilogue') {
+      pacingTimer.pause();
+    } else {
+      pacingTimer.start();
+    }
+  }
 
   function areRotorsLocked() {
     return (
@@ -305,11 +487,26 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     return n;
   }
 
+  function isVerificationPhraseUnlocked() {
+    if (!data) return false;
+    const allFactChecksCorrect = data.factChecks.every((fc) => state.factAnswers[fc.id] === fc.isTrue);
+    const allArchiveChecksCorrect = state.iwmBounty1 === '1.5m' && state.iwmBounty2 === '1954';
+    return countWw2LocksCracked() >= 4 && allFactChecksCorrect && allArchiveChecksCorrect;
+  }
+
   function renderWw2BrandBarHTML() {
     return renderEscapeBrandBarHTML({
       eraTag: 'KS2 • BRITAIN 1939–1945',
+      seriesLabel: 'KS2 Escape Room',
       locksCracked: countWw2LocksCracked(),
       totalLocks: 4,
+      timerHTML: `<span id="ww2-clock-slot">${renderClockSlotInnerHTML()}</span>`,
+      a11yControlsHTML: renderEscapeA11yToolbarHTML({
+        bdaMode: state.bdaMode,
+        lineFocus: state.lineFocus,
+        timerHidden: state.timerHidden,
+        showTimerToggle: true,
+      }),
     });
   }
 
@@ -346,6 +543,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       xpAwarded: state.xpAwarded,
       coverSpotsFound: [...state.coverSpotsFound],
       beat0Tab: state.beat0Tab,
+      b0MapVisited: state.b0MapVisited,
       packedItems: [...state.packedItems],
       gramophoneTried: state.gramophoneTried,
       stationExtrasFound: [...state.stationExtrasFound],
@@ -372,6 +570,21 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       fcHadWrong: [...state.fcHadWrong],
       iwmBounty1: state.iwmBounty1,
       iwmBounty2: state.iwmBounty2,
+      debriefResponse: state.debriefResponse,
+      debriefChoice: state.debriefChoice,
+      debriefSubmitted: state.debriefSubmitted,
+      debriefSelfChecks: state.debriefSelfChecks,
+      hintTelemetry: hintCtrl.getTelemetrySummary().stages.map((s) => ({
+        stageId: s.stageId,
+        label: s.label,
+        startedAt: s.startedAt,
+        lastRevealAt: s.lastRevealAt,
+        wrongAttempts: s.wrongAttempts,
+        revealedTier: s.revealedTier,
+        completed: s.completed,
+        completionMode: s.completionMode,
+        misconceptions: s.misconceptions,
+      })),
     });
   }
 
@@ -383,6 +596,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     state.xpAwarded = Boolean(saved.xpAwarded);
     if (Array.isArray(saved.coverSpotsFound)) state.coverSpotsFound = new Set(saved.coverSpotsFound);
     if (saved.beat0Tab === 'pack' || saved.beat0Tab === 'map') state.beat0Tab = saved.beat0Tab;
+    state.b0MapVisited = Boolean(saved.b0MapVisited);
     if (Array.isArray(saved.packedItems)) state.packedItems = new Set(saved.packedItems);
     state.gramophoneTried = Boolean(saved.gramophoneTried);
     if (Array.isArray(saved.stationExtrasFound)) state.stationExtrasFound = new Set(saved.stationExtrasFound);
@@ -411,9 +625,64 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     if (Array.isArray(saved.fcHadWrong)) state.fcHadWrong = new Set(saved.fcHadWrong);
     if (saved.iwmBounty1) state.iwmBounty1 = saved.iwmBounty1;
     if (saved.iwmBounty2) state.iwmBounty2 = saved.iwmBounty2;
+    if (typeof saved.debriefResponse === 'string') state.debriefResponse = saved.debriefResponse;
+    if (typeof saved.debriefChoice === 'string') state.debriefChoice = saved.debriefChoice;
+    state.debriefSubmitted = Boolean(saved.debriefSubmitted);
+    if (Array.isArray(saved.debriefSelfChecks)) {
+      state.debriefSelfChecks = [Boolean(saved.debriefSelfChecks[0]), Boolean(saved.debriefSelfChecks[1])];
+    }
+    if (Array.isArray(saved.hintTelemetry)) {
+      saved.hintTelemetry.forEach((snap) => {
+        if (snap && snap.stageId && WW2_HINT_CONFIG[snap.stageId]) {
+          hintCtrl.restoreStage(snap.stageId, snap);
+        }
+      });
+    }
   }
 
   hydrateSession();
+  if (state.step === 'beat0') {
+    state.avatarKey = 'guard';
+    state.speakerName = 'Mr Higgins • Platform Four Railway Guard';
+    state.speechText =
+      'Welcome to Platform Four! Complete Step 1 (pack the 4 official evacuee items on the right) and Step 2 (trace 2 UK train routes on the map) to unlock Lock #1!';
+    state.lastVoClipId = 'beat0_guard_suitcase';
+  } else if (state.step === 'beat1') {
+    state.avatarKey = 'farmer';
+    state.speakerName = 'Mr Oakley • Meadowbrook Farm Host';
+    state.speechText =
+      'Welcome to the countryside! Compare Source A (Devon Farm) and Source B (Kindertransport) on the left, then answer both questions on the right!';
+    state.lastVoClipId = 'beat1_farmer_welcome';
+  } else if (state.step === 'beat2') {
+    state.avatarKey = 'warden';
+    state.speakerName = 'ARP Warden Miller • Night Patrol (1940)';
+    state.speechText = state.blackoutShut
+      ? 'Blackout curtain sealed! Finish checking all 4 Blitz safety items and answer Step 2 about indoor shelters to unlock Lock #2!'
+      : 'Air-raid patrol! Follow Step 1 on the right to seal the blackout and check all 4 Blitz protections, then solve Step 2 to unlock Lock #2!';
+    state.lastVoClipId = state.blackoutShut ? 'beat2_blackout_shut' : 'beat2_warden_blackout';
+  } else if (state.step === 'beat3') {
+    state.avatarKey = 'grocer';
+    state.speakerName = 'Mrs Wilkins • Village Grocer (1941)';
+    state.speechText =
+      'Morning, my dears! Stamp all 4 weekly food shares on the right, answer the Dig for Victory check, then check Source A to dial the 1941 Ration Vault!';
+    state.lastVoClipId = 'beat3_grocer_welcome';
+  } else if (state.step === 'beat4') {
+    state.avatarKey = 'wren';
+    state.speakerName = 'Leading Wren Miss Bennett • Bletchley Park Hut 8';
+    state.speechText =
+      'Hush—Official Secrets Act! Over three-quarters of Bletchley Park staff are women. Follow the 3 Enigma steps on the right to unlock Lock #4!';
+    state.lastVoClipId = 'beat4_wren_welcome';
+  } else if (state.step === 'beat5') {
+    state.avatarKey = 'clara';
+    state.speakerName = 'Clara • VE Day (8 May 1945)';
+    state.speechText =
+      '8 May 1945 brought joy mixed with sorrow. Complete your Historian’s Report and the Imperial War Museums archive checks below.';
+    state.lastVoClipId = 'beat5_veday_bells';
+  }
+  if (WW2_HINT_CONFIG[state.step]) {
+    hintCtrl.enterStage(state.step);
+  }
+  syncPacingTimerForStep(state.step);
 
   const fsController = bindNativeFullscreenSync({
     getShellEl: () => shellEl,
@@ -474,6 +743,11 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
   function setStep(nextStep) {
     state.step = nextStep;
     state.resetArmed = false;
+    diagCooldown.reset();
+    if (WW2_HINT_CONFIG[nextStep]) {
+      hintCtrl.enterStage(nextStep);
+    }
+    syncPacingTimerForStep(nextStep);
 
     if (nextStep === 'prologue') {
       audio.stopVoice();
@@ -538,7 +812,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       say(
         'grocer',
         'Mrs Wilkins • Village Grocer (1941)',
-        'Morning, my dears! Stamp all 4 weekly food shares on the right, answer the Dig for Victory check, then dial 1–2–4–8 on the Ration Vault!',
+        'Morning, my dears! Stamp all 4 weekly food shares on the right, answer the Dig for Victory check, then check Source A to dial the 1941 Ration Vault!',
         'beat3_grocer_welcome',
       );
     } else if (nextStep === 'beat4') {
@@ -552,7 +826,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       say(
         'clara',
         'Clara • VE Day (8 May 1945)',
-        '8 May 1945—Victory in Europe Day! Solve the 3 wartime myth checks and 2 Imperial War Museums archive questions below to earn your Medal!',
+        '8 May 1945 brought joy mixed with sorrow—celebrating peace while remembering over 380,000 British forces and 67,000 civilians killed. File your report below.',
         'beat5_veday_bells',
       );
       if (!state.xpAwarded) {
@@ -581,6 +855,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     state.deskPlateIdx = { beat1: 0, beat2: 0, beat3: 0, beat4: 0 };
     state.reviewStep1Open = { beat2: false, beat3: false };
     state.beat0Tab = 'pack';
+    state.b0MapVisited = false;
     state.packedItems.clear();
     state.gramophoneTried = false;
     state.stationExtrasFound.clear();
@@ -608,6 +883,14 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     state.fcHadWrong.clear();
     state.iwmBounty1 = null;
     state.iwmBounty2 = null;
+    state.debriefResponse = '';
+    state.debriefChoice = '';
+    state.debriefSubmitted = false;
+    state.debriefSelfChecks = [false, false];
+    diagCooldown.reset();
+    hintCtrl.reset();
+    pacingTimer.reset();
+    pacingTimer.pause();
     syncMusicMode();
     say(
       'clara',
@@ -714,10 +997,14 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
                </button>`
             : ''
         }
-        <button type="button" class="ww2-icon-btn ${state.isFullscreen ? 'is-active' : ''}" id="ww2-fs-btn" title="${state.isFullscreen ? 'Exit Full-Screen' : 'Full-Screen'}">
-          <i class="fa-solid ${state.isFullscreen ? 'fa-compress' : 'fa-expand'}"></i>
-          <span class="ww2-btn-lbl">${state.isFullscreen ? 'Exit' : 'Full-Screen'}</span>
-        </button>
+        ${
+          ctx.embeddedInArcade
+            ? ''
+            : `<button type="button" class="ww2-icon-btn ${state.isFullscreen ? 'is-active' : ''}" id="ww2-fs-btn" title="${state.isFullscreen ? 'Exit Full-Screen' : 'Full-Screen'}">
+                 <i class="fa-solid ${state.isFullscreen ? 'fa-compress' : 'fa-expand'}"></i>
+                 <span class="ww2-btn-lbl">${state.isFullscreen ? 'Exit' : 'Full-Screen'}</span>
+               </button>`
+        }
         ${
           ctx.onCloseModal
             ? `<button type="button" class="ww2-icon-btn" id="ww2-close-modal-btn" style="border-color:#ef4444;color:#fecaca;" title="Return to Lesson">
@@ -738,7 +1025,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     }
     if (state.step === 'beat1') return '🤝 Compare Source A & B → Answer 2 Questions';
     if (state.step === 'beat2') return '🔦 Complete Step 1 & Step 2 on the right';
-    if (state.step === 'beat3') return '📔 Stamp Rations → Dial 1–2–4–8 Vault';
+    if (state.step === 'beat3') return '📔 Stamp Rations → Crack Ration Vault';
     if (state.step === 'beat4') return `🔐 Decode Enigma (${state.solvedCipherIds.size}/3 Steps)`;
     if (state.step === 'beat5') return '🏅 Solve Part 1 & Part 2 below';
     return '🎯 Follow Your Task on the right';
@@ -808,14 +1095,14 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
               <div class="ww2-cover-kicker">🔐 VOICED 4-LOCK HOME FRONT ESCAPE ROOM • BRITAIN 1939–1945</div>
               <h2 class="ww2-cover-title">THE HOME FRONT ESCAPE (1939–1945)</h2>
               <p class="ww2-cover-sub">
-                Watch the <strong>Studio-voiced 1939–1945 archival opening</strong>, then step onto Platform Four and crack <strong>four real historical locks</strong>: pack an official evacuee suitcase, pass the Blitz shelter inspection, dial the <strong>1941 Ration Vault (1–2–4–8)</strong>, and unlock <strong>Bletchley Park’s Enigma Rotors (B–R–K)</strong>!
+                Watch the <strong>Studio-voiced 1939–1945 archival opening</strong>, then step onto Platform Four and crack <strong>four real historical locks</strong>: pack an official evacuee suitcase, pass the Blitz shelter inspection, unlock the <strong>1941 Ration Vault</strong>, and set <strong>Bletchley Park’s Enigma Rotors</strong>!
               </p>
               <div class="ww2-cover-pills-row">
                 <span class="ww2-cover-pill">🎬 Voiced 1939 Cinema</span>
                 <span class="ww2-cover-pill">🔒 Lock 1: Platform &amp; Map</span>
                 <span class="ww2-cover-pill">🔒 Lock 2: Blitz Shelter</span>
                 <span class="ww2-cover-pill">🔒 Lock 3: Ration Vault</span>
-                <span class="ww2-cover-pill">🔒 Lock 4: Enigma B–R–K</span>
+                <span class="ww2-cover-pill">🔒 Lock 4: Enigma Rotors</span>
                 <span class="ww2-cover-pill">🎊 Voiced VE Day Ending</span>
               </div>
             </div>
@@ -838,9 +1125,9 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           <span class="ww2-trail-arrow" aria-hidden="true">→</span>
           <span class="ww2-trail-node"><strong>🔒 Lock 2:</strong> 1940 Blitz Shelters</span>
           <span class="ww2-trail-arrow" aria-hidden="true">→</span>
-          <span class="ww2-trail-node"><strong>🔒 Lock 3:</strong> 1941 Ration Vault (1–2–4–8)</span>
+          <span class="ww2-trail-node"><strong>🔒 Lock 3:</strong> 1941 Ration Vault</span>
           <span class="ww2-trail-arrow" aria-hidden="true">→</span>
-          <span class="ww2-trail-node"><strong>🔒 Lock 4:</strong> Bletchley Rotors (B–R–K)</span>
+          <span class="ww2-trail-node"><strong>🔒 Lock 4:</strong> Bletchley Enigma Rotors</span>
           <span class="ww2-trail-arrow" aria-hidden="true">→</span>
           <span class="ww2-trail-node is-finale"><strong>🏅 Finale:</strong> VE Day 1945 Medal</span>
         </div>
@@ -926,17 +1213,18 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     if (state.beat0Tab === 'pack') {
       return `
         <div class="ww2-card-panel">
-          ${renderTaskDirectiveBannerHTML({
-            kicker: officialDone
-              ? '✅ STEP 1 OF 2 COMPLETE!'
-              : `🎯 YOUR TASK • STEP 1 OF 2 (${state.packedItems.size}/4 PACKED)`,
-            whatToDo: officialDone
-              ? 'All 4 official suitcase items are packed! Click the orange button below for Step 2: Trace 2 UK Evacuation Routes.'
-              : 'Click the 4 official wartime items below to pack Clara’s 1939 suitcase. Leave the heavy item behind!',
-            whyItMatters:
-              'Every ten-year-old evacuee had to carry their own luggage from the steam train to the village Billeting Hall.',
-            solved: officialDone,
-          })}
+        ${renderTaskDirectiveBannerHTML({
+          kicker: officialDone
+            ? '✅ STEP 1 OF 2 COMPLETE!'
+            : `🎯 YOUR TASK • STEP 1 OF 2 (${state.packedItems.size}/4 PACKED)`,
+          whatToDo: officialDone
+            ? 'All 4 official suitcase items are packed! Click the orange button below for Step 2: Trace 2 UK Evacuation Routes.'
+            : 'Pack the 4 essential items children carried — leave the unsuitable item behind.',
+          whyItMatters: `Under ${renderGlossaryTermHTML('Operation Pied Piper', 'The plan that moved 1.5 million children, mothers, and teachers out of cities in September 1939.')}, every ten-year-old had to carry their own bag to the village ${renderGlossaryTermHTML('billeting', 'Finding a safe village home for an evacuee child to stay in during the war.')} hall.`,
+          solved: officialDone,
+        })}
+
+        <div class="ww2-cooldown-slot" id="ww2-cooldown-slot">${renderCooldownInnerHTML()}</div>
 
           <div style="margin-top:10px;">
             ${data.suitcaseItems
@@ -968,7 +1256,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           ${
             officialDone
               ? `<button type="button" class="ww2-next-btn" data-b0-switch="map">
-                   🗺️ Go to Step 2 of 2: Trace UK Evacuation Map (${Math.min(2, state.visitedRoutes.size)}/2 Cities) <i class="fa-solid fa-arrow-right"></i>
+                   🗺️ Go to Step 2 of 2: Trace UK Evacuation Map${state.b0MapVisited || state.visitedRoutes.size >= 2 ? ` (${Math.min(2, state.visitedRoutes.size)}/2 Cities)` : ''} <i class="fa-solid fa-arrow-right"></i>
                  </button>`
               : `<div class="ww2-lock-progress-foot">🔒 Pack ${4 - state.packedItems.size} more official item${4 - state.packedItems.size === 1 ? '' : 's'} to unlock Step 2 (UK Evacuation Map).</div>`
           }
@@ -1068,18 +1356,19 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
             : 'Use the Source A and Source B tabs on the left to compare British farm evacuees with Kindertransport refugees, then answer Questions 1 and 2 below.',
           solved: bothDone,
         })}
+        <div class="ww2-cooldown-slot" id="ww2-cooldown-slot">${renderCooldownInnerHTML()}</div>
 
         <div style="margin-top:10px;margin-bottom:10px;">
           <div style="font-size:0.8rem;font-weight:800;color:#fef3c7;margin-bottom:6px;">
-            <span style="color:#fbbf24;">QUESTION 1 OF 2:</span> How was Lotte’s <em>Kindertransport</em> journey (Source B) different from Clara’s British evacuation (Source A)?
+            <span style="color:#fbbf24;">QUESTION 1 OF 2:</span> How was Lotte’s ${renderGlossaryTermHTML('Kindertransport', 'Rescue trains (Dec 1938 – Sept 1939) that brought nearly 10,000 mostly Jewish children to safety in Britain alone.')} journey (Source B) different from Clara’s British evacuation (Source A)?
           </div>
           <button type="button" class="ww2-choice-btn ${q1Right ? 'is-correct' : ''}" data-kinder-q1="refugee">
             <span>${q1Right ? '✅' : '🕊️'}</span>
             <span>Nearly 10,000 child refugees escaped Nazi persecution in Europe alone without their parents—and could not return home.</span>
           </button>
           <button type="button" class="ww2-choice-btn ${state.kinderQ1 === 'holiday' ? 'is-selected-wrong' : ''}" data-kinder-q1="holiday">
-            <span>🏖️</span>
-            <span>It was a short two-week summer seaside holiday with their schoolteachers.</span>
+            <span>🏫</span>
+            <span>They were sent by British families on a short school trip.</span>
           </button>
         </div>
 
@@ -1092,8 +1381,8 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
             <span>During the quiet ‘Phoney War’ winter, heavy bombing hadn’t started yet and many missed home!</span>
           </button>
           <button type="button" class="ww2-choice-btn ${state.kinderQ2 === 'stayed6' ? 'is-selected-wrong' : ''}" data-kinder-q2="stayed6">
-            <span>📜</span>
-            <span>World War II ended by Christmas 1939 so nobody needed shelters anymore.</span>
+            <span>⚓</span>
+            <span>Fighting only happened at sea during the whole war, so British cities were never bombed.</span>
           </button>
         </div>
 
@@ -1140,9 +1429,9 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     let whatToDo =
       'Click all 4 Blitz night-safety checks below to seal the blackout and secure the garden shelter.';
     if (step1Done && !step2Done) {
-      kicker = '🎯 YOUR TASK • STEP 2 OF 2 (INDOOR SHELTER CHECK)';
+      kicker = '🎯 YOUR TASK • STEP 2 OF 2 (HOME SHELTER CHOICE)';
       whatToDo =
-        'Step 1 complete! Check Source B (Indoor Morrison Diagram) on the left, then answer Step 2 below to unlock Lock #2.';
+        'Step 1 complete! Check Source B (Home Shelter Choice) on the left, then answer Step 2 below to unlock Lock #2.';
     } else if (allDone) {
       kicker = '✅ LOCK #2 UNLOCKED!';
       whatToDo =
@@ -1154,8 +1443,10 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         ${renderTaskDirectiveBannerHTML({
           kicker,
           whatToDo,
+          whyItMatters: `After Black Saturday (7 September 1940), councils gave out over 2 million Anderson shelters while each ${renderGlossaryTermHTML('ARP Warden', 'Air Raid Precautions volunteer who checked blackout curtains and helped keep streets safe during air raids.')} patrolled at night.`,
           solved: allDone,
         })}
+        <div class="ww2-cooldown-slot" id="ww2-cooldown-slot">${renderCooldownInnerHTML()}</div>
 
         <div style="margin-top:10px;">
           ${
@@ -1207,8 +1498,8 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
             <span>They slept inside a heavy steel-topped indoor <strong>Morrison Shelter</strong> (or on Underground Tube platforms)!</span>
           </button>
           <button type="button" class="ww2-choice-btn ${state.morrisonAnswer === 'tent' ? 'is-selected-wrong' : ''}" data-morrison-opt="tent">
-            <span>⛺</span>
-            <span>They pitched a canvas camping tent on top of the chimney roof.</span>
+            <span>🪟</span>
+            <span>Wait beside the front glass windows so you can watch the sky.</span>
           </button>
         </div>
 
@@ -1240,17 +1531,17 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     } else if (step1Done && step2Done && !step3Done) {
       kicker = '🎯 YOUR TASK • STEP 3 OF 3 (UNLOCK 1941 RATION VAULT)';
       whatToDo =
-        'Now dial the 4 weekly adult limits from Step 1 (1 Egg • 2 oz Butter • 4 oz Bacon • 8 oz Sugar) and press UNLOCK RATION VAULT!';
+        'Check Source A on the left to dial the 4 weekly adult ration limits, then press UNLOCK RATION VAULT!';
     } else if (stageReady) {
       kicker = '✅ LOCK #3 UNLOCKED!';
       whatToDo =
-        '1941 Ration Book stamped and Vault Lock (1–2–4–8) cracked! Click below to enter Bletchley Park.';
+        '1941 Ration Book stamped and Vault Lock cracked! Click below to enter Bletchley Park.';
     }
 
     const weightPillMap = {
-      egg: '1 egg / wk',
-      butter_bacon: '2 oz butter • 4 oz bacon',
-      sugar_tea: '8 oz sugar • 2 oz tea',
+      egg: 'Coupons needed',
+      butter_bacon: 'Coupons needed',
+      sugar_tea: 'Coupons needed',
       woolton_veg: 'UNRATIONED (0 coupons)',
     };
 
@@ -1259,15 +1550,17 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         ${renderTaskDirectiveBannerHTML({
           kicker,
           whatToDo,
+          whyItMatters: `Britain imported over 70% of its food by ship, so every citizen used a ${renderGlossaryTermHTML('ration book', 'A small paper booklet of coupons that gave each person a fair weekly share of scarce food.')} from Jan 1940 to July 1954.`,
           solved: stageReady,
         })}
+        <div class="ww2-cooldown-slot" id="ww2-cooldown-slot">${renderCooldownInnerHTML()}</div>
 
         <div style="margin-top:10px;">
           ${
             step1Done && !showStep1List
               ? `
               <div class="ww2-compact-step-done">
-                <span>✅ <strong>Step 1 Stamped:</strong> <strong>1</strong> Egg • <strong>2 oz</strong> Butter • <strong>4 oz</strong> Bacon • <strong>8 oz</strong> Sugar (+ Unrationed Veg)</span>
+                <span>✅ <strong>Step 1 Stamped:</strong> All 4 food shares logged! Check <strong>Source A</strong> for the weekly adult limits.</span>
                 <button type="button" class="ww2-mini-link-btn" data-toggle-review="beat3">Review</button>
               </div>
             `
@@ -1320,8 +1613,8 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
                 <span>Fresh home-grown vegetables were <strong>never rationed</strong>—families grew them in ‘Dig for Victory’ gardens!</span>
               </button>
               <button type="button" class="ww2-choice-btn ${state.unrationedQuiz === 'bacon' ? 'is-selected-wrong' : ''}" data-ration-quiz="bacon">
-                <span>🚢</span>
-                <span>Carrots were imported by submarine from South America every Tuesday.</span>
+                <span>🥔</span>
+                <span>Bread and potatoes were banned completely during the war.</span>
               </button>
             `
           }
@@ -1331,7 +1624,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           <div class="hh-er-dial-vault-head">
             <span class="hh-er-dial-title">🔐 STEP 3 OF 3 • LOCK #3: 1941 RATION VAULT</span>
             <span style="font-size:0.72rem;font-weight:900;color:${step3Done ? '#86efac' : '#fde68a'};">
-              ${step3Done ? '🔓 UNLOCKED (1–2–4–8)!' : 'Dial weekly limits: 1 • 2 • 4 • 8'}
+              ${step3Done ? '🔓 UNLOCKED (1–2–4–8)!' : 'Check Source A for weekly adult limits'}
             </span>
           </div>
           <div class="hh-er-dial-grid">
@@ -1343,12 +1636,13 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
             ]
               .map((d) => {
                 const val = state.rationDials[d.idx];
+                const metricCue = d.unit === 'oz' ? ` (~${Math.round(val * 28.35)}g)` : '';
                 return `
                   <div class="hh-er-dial-cell ${step3Done ? 'is-locked-right' : ''}">
                     <span class="hh-er-dial-label">${d.label}</span>
                     <div class="hh-er-dial-controls">
                       <button type="button" class="hh-er-dial-btn" data-ration-dial="${d.idx}" data-ration-dir="-1" aria-label="Decrease ${d.label}">−</button>
-                      <span class="hh-er-dial-readout">${val} ${d.unit}</span>
+                      <span class="hh-er-dial-readout">${val} ${d.unit}${metricCue}</span>
                       <button type="button" class="hh-er-dial-btn" data-ration-dial="${d.idx}" data-ration-dir="1" aria-label="Increase ${d.label}">+</button>
                     </div>
                   </div>
@@ -1382,14 +1676,28 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     const statusText = locked
       ? '🟢 ROTORS LOCKED (B – R – K)!'
       : isStep2
-        ? '🔴 SPIN ▲ / ▼ TO SET: B – R – K'
+        ? '🔴 MATCH THE 3 WEATHER CLUES'
         : '🟢 ROTORS VERIFIED';
     const statusCol = locked ? '#86efac' : '#fde047';
     return `
       <div class="ww2-rotor-cabinet" style="${isStep2 && !locked ? 'border-color:#fbbf24;box-shadow:0 0 14px rgba(251,191,36,0.28);' : ''}">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:0.72rem;font-weight:900;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;font-size:0.72rem;font-weight:900;">
           <span style="color:#fde047;">⚙️ BRASS ENIGMA ROTOR DIALS</span>
           <span style="color:${statusCol};">${statusText}</span>
+        </div>
+        <div class="ww2-weather-crib-card" aria-label="6:00 AM Weather-Crib Clue Card">
+          <div class="ww2-weather-crib-title">🌦️ 6:00 AM Weather-Crib Clue Card</div>
+          <div class="ww2-weather-crib-note">Use the <strong>bold first letter</strong> of each weather clue to set Rotors 1, 2, and 3!</div>
+          <div class="ww2-weather-crib-grid">
+            ${WEATHER_CRIB_CLUES.map(
+              (c) => `
+              <div class="ww2-weather-crib-item">
+                <span class="ww2-crib-rotor-tag">Rotor ${c.rotor}</span>
+                <span class="ww2-crib-phrase"><strong class="ww2-crib-initial">${c.initial}</strong>${c.rest}</span>
+              </div>
+            `,
+            ).join('')}
+          </div>
         </div>
         <div class="ww2-rotor-grid">
           ${state.rotors
@@ -1397,7 +1705,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
               const ok = letter === TARGET_ROTORS[idx];
               return `
                 <div class="ww2-rotor-slot ${ok ? 'is-locked' : ''}">
-                  <div style="font-size:0.65rem;color:#cbd5e1;font-weight:800;">ROTOR ${idx + 1} (Target: ${TARGET_ROTORS[idx]})</div>
+                  <div style="font-size:0.65rem;color:#cbd5e1;font-weight:800;">ROTOR ${idx + 1}</div>
                   <button type="button" class="ww2-rotor-step-btn" data-rotor-idx="${idx}" data-rotor-dir="1" aria-label="Spin Rotor ${idx + 1} Up">▲</button>
                   <div class="ww2-rotor-letter">${letter}</div>
                   <button type="button" class="ww2-rotor-step-btn" data-rotor-idx="${idx}" data-rotor-dir="-1" aria-label="Spin Rotor ${idx + 1} Down">▼</button>
@@ -1417,26 +1725,34 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     const rotorsLocked = areRotorsLocked();
     const isStep2 = activeClue?.id === 'bc2';
     const stepNum = Math.min(state.cipherStepIdx + 1, 3);
+    const displayCipherLine =
+      isStep2 && !rotorsLocked
+        ? String(activeClue.cipherLine || '').replace(/\s*\(Setting:[^)]*\)/i, '   (Setting: ? – ? – ?)')
+        : activeClue?.cipherLine || '';
+    const displayQuestion =
+      activeClue?.id === 'bc3'
+        ? `Every Wren and codebreaker signed the ${renderGlossaryTermHTML('Official Secrets Act', 'A strict British law banning workers from telling anyone—even family—about secret war jobs.')}. How long did Bletchley Park staff keep their wartime work secret?`
+        : activeClue?.question || '';
 
     let kicker = `🎯 YOUR TASK • ENIGMA STEP ${stepNum} OF 3 (LOCK #4)`;
     let whatToDo =
-      'Step 1: Read the 6:00 AM German radio intercept below and choose the predictable daily phrase (‘crib’) codebreakers used.';
+      `Step 1: Read the 6:00 AM German radio ${renderGlossaryTermHTML('intercept', 'A secret enemy radio message picked up and copied down by British listeners.')} below and choose the daily ${renderGlossaryTermHTML('crib', 'A guessed everyday phrase that codebreakers expected to find inside a secret message.')} codebreakers used.`;
     if (allCracked) {
       kicker = '✅ LOCK #4 UNLOCKED • ALL 4 ESCAPE LOCKS CRACKED!';
       whatToDo =
-        'Ultra intelligence decoded and Atlantic food convoy saved! Click below to celebrate VE Day 1945.';
+        'Ultra intelligence decoded and Atlantic food convoy saved! Click below for VE Day 1945 & your Historian’s Report.';
     } else if (isStep2 && !rotorsLocked) {
-      kicker = '🎯 YOUR TASK • STEP 2A OF 3 (SPIN ROTORS TO B – R – K)';
+      kicker = '🎯 YOUR TASK • STEP 2A OF 3 (DECODE THE 3 ROTORS)';
       whatToDo =
-        'First, click ▲ / ▼ on the 3 Brass Rotor Dials below to set B – R – K until all three slots turn green!';
+        'Read the 6:00 AM Weather-Crib Clue Card below. Spin ▲ / ▼ on each rotor to match the bold first letter of each clue!';
     } else if (isStep2 && rotorsLocked) {
       kicker = '🎯 YOUR TASK • STEP 2B OF 3 (SELECT DECODED TARGET)';
       whatToDo =
-        'Rotors locked on B – R – K! Now click which secret messages Hut 8 can read below.';
+        'Rotors locked! Now click which secret messages Hut 8 can read below.';
     } else if (activeClue?.id === 'bc3') {
       kicker = '🎯 YOUR TASK • STEP 3 OF 3 (OFFICIAL SECRETS ACT)';
       whatToDo =
-        'Final question! Check Source A on the left: How long did Bletchley Park’s women and codebreakers keep their work secret?';
+        'Final question! Check Source A on the left: how long did Bletchley Park’s staff keep their work secret?';
     }
 
     return `
@@ -1444,8 +1760,10 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         ${renderTaskDirectiveBannerHTML({
           kicker,
           whatToDo,
+          whyItMatters: `Polish codebreakers and Alan Turing helped Hut 8 crack ${renderGlossaryTermHTML('Enigma', 'A German machine that scrambled radio messages into secret codes with rotating wheels.')}. Around 75% (7,500) of 10,000 staff were women.`,
           solved: allCracked,
         })}
+        <div class="ww2-cooldown-slot" id="ww2-cooldown-slot">${renderCooldownInnerHTML()}</div>
 
         ${
           !allCracked
@@ -1459,15 +1777,15 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
               })
               .join('')}
           </div>
-          <div class="ww2-cipher-strip">${activeClue.cipherLine}</div>
+          <div class="ww2-cipher-strip">${displayCipherLine}</div>
           ${isStep2 ? renderRotorCabinetHTML(activeClue.id) : ''}
           <p style="margin:0 0 9px;font-size:0.83rem;color:#f1f5f9;font-weight:700;line-height:1.36;">
-            ${activeClue.question}
+            ${displayQuestion}
           </p>
           ${
             isStep2 && !rotorsLocked
               ? `<div class="ww2-lock-progress-foot" style="margin-bottom:8px;border-color:#f59e0b;color:#fde68a;">
-                   ⚙️ Spin Rotor 1 → <strong>B</strong>, Rotor 2 → <strong>R</strong>, Rotor 3 → <strong>K</strong> above to unlock the answer choices!
+                   ⚙️ Match each rotor above to the bold first letter of its weather clue to unlock the answers!
                  </div>`
               : ''
           }
@@ -1494,15 +1812,128 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
             ✅ ULTRA ALERT SENT: ATLANTIC FOOD CONVOY SAFELY REROUTED AROUND U-BOATS!
           </div>
           <p style="margin:0 0 10px;font-size:0.83rem;color:#dcfce7;line-height:1.42;">
-            Brilliant work! Over <strong>75% of Bletchley Park’s 10,000 staff were women</strong>—and they kept their life-saving work secret until the 1970s! Listen: parish church bells are ringing outside for <strong>8 May 1945</strong>!
+            Brilliant work! Polish codebreakers and Alan Turing’s team helped crack Enigma. Around <strong>75% (7,500) of Bletchley Park’s 10,000 staff were women</strong>—and they kept silent for roughly 30 years until the 1970s.
           </p>
           <button type="button" class="ww2-next-btn" data-step-jump="beat5">
-            🎉 Enter Final Stage: VE Day 1945 &amp; Claim Your Medal! <i class="fa-solid fa-arrow-right"></i>
+            🕊️ Enter Final Stage: VE Day 1945 &amp; Historian’s Report <i class="fa-solid fa-arrow-right"></i>
           </button>
         `
         }
       </div>
     `;
+  }
+
+  function renderDebriefInnerHTML() {
+    const phraseUnlocked = isVerificationPhraseUnlocked();
+    const html = renderAutomatedSelfDebriefHTML({
+      title: 'Home Front Historian’s Report (1939–1945)',
+      stageMode: 'ks3',
+      telemetry: hintCtrl.getTelemetrySummary(),
+      evidenceLocker: [
+        {
+          stageLabel: '1. Operation Pied Piper (1939)',
+          substantive:
+            'From 1 September 1939, around 1.5 million children, mothers, and teachers left target cities in three days.',
+          disciplinary:
+            'Tracing maps and packing lists shows how families prepared for sudden evacuation.',
+        },
+        {
+          stageLabel: '2. Kindertransport (1938–1939)',
+          substantive:
+            'Nearly 10,000 mostly Jewish child refugees arrived in Britain alone without their parents.',
+          disciplinary:
+            'Comparing two sources shows similar suitcases can hide very different journeys.',
+        },
+        {
+          stageLabel: '3. The Blitz & Shelters (1940–1941)',
+          substantive:
+            'After Black Saturday (7 September 1940), over 2 million Anderson shelters, indoor Morrison cages, and Tube stations saved lives.',
+          disciplinary:
+            'Photos and diagrams reveal why houses and flats needed different shelters.',
+        },
+        {
+          stageLabel: '4. Rationing & Dig for Victory',
+          substantive:
+            'Over 70% of Britain’s food came by ship. Ration books ran from Jan 1940 to July 1954 (1 egg, 2 oz butter, 4 oz bacon, 8 oz sugar).',
+          disciplinary:
+            'Real food rules and posters show how fair shares helped everyone eat.',
+        },
+        {
+          stageLabel: '5. Bletchley Park (1941–1945)',
+          substantive:
+            'Polish codebreakers and Alan Turing helped build the Bombe. Around 75% (7,500) of 10,000 staff were women who kept silent until the 1970s.',
+          disciplinary:
+            'Spotting daily habits like morning weather reports helped crack secret codes.',
+        },
+      ],
+      beyondTheRoom:
+        'VE Day (8 May 1945) brought joy mixed with sorrow. Over 380,000 British forces and 67,000 civilians were killed. War in Asia lasted until August 1945, and food rationing ended in July 1954.',
+      coldTransfer: {
+        type: 'rank_justify',
+        prompt:
+          'Which Home Front effort kept Britain’s families going strongest during the war? Pick one and write one clear sentence explaining why.',
+        options: [
+          {
+            value: 'Air-raid shelters & blackout',
+            label: 'Air-raid shelters & blackout checks (protecting families during bombing raids)',
+          },
+          {
+            value: 'Rationing & Dig for Victory',
+            label: 'Rationing & Dig for Victory (sharing scarce imported food fairly)',
+          },
+          {
+            value: 'Bletchley Park codebreaking',
+            label: 'Bletchley Park codebreaking (guiding food ships safely past U-boats)',
+          },
+        ],
+        sentenceStarters: [
+          'I chose this because',
+          'This mattered most because',
+          'Without this, families would have',
+        ],
+        modelAnswer:
+          'I chose rationing and Dig for Victory because over 70% of Britain’s food arrived by ship. Fair weekly shares and unrationed garden vegetables helped rich and poor families stay fed until rationing ended in July 1954.',
+        selfCheckPrompts: [
+          'Did you pick one Home Front effort and explain the wartime problem it solved?',
+          'Did you back up your choice with one real number, date, or shelter name?',
+        ],
+      },
+      revisionCard: {
+        facts: [
+          '1 Sept 1939: Operation Pied Piper moved 1.5 million people in three days.',
+          'Dec 1938 – Sept 1939: Nearly 10,000 Kindertransport child refugees arrived alone.',
+          '7 Sept 1940 (Black Saturday): The Blitz began; over 2 million Anderson shelters were handed out.',
+          'Jan 1940 – July 1954: Ration books shared food (1 egg, 2 oz butter, 4 oz bacon, 8 oz sugar).',
+          'Bletchley Park: Polish codebreakers, Alan Turing & Bombe machine; ~75% (7,500) of 10,000 staff were women.',
+          '8 May 1945 (VE Day): Joy mixed with sorrow — remembering over 380,000 British forces and 67,000 civilians killed.',
+        ],
+        disciplinaryRule:
+          'Historians compare two sources side by side—photos, diagrams, and posters each reveal different clues about the past.',
+      },
+      verificationPhrase: phraseUnlocked ? WW2_VERIFICATION_PHRASE : '',
+      verificationSlotLabel: 'KS2 WW2 ESCAPE VERIFICATION PHRASE',
+      unitBridge: {
+        unitId: 'ks2_ww2',
+        unitLabel: 'KS2 World War II & The Home Front',
+        quizLabel: 'Play KS2 Quiz',
+      },
+      savedResponse: state.debriefResponse,
+      selectedChoice: state.debriefChoice,
+      submitted: state.debriefSubmitted,
+      selfChecks: state.debriefSelfChecks,
+    });
+    if (phraseUnlocked) return html;
+    const gateNote = `<div class="ww2-clue-note" style="margin:0 0 10px;" data-hh-verification-gate="locked">🔒 Complete all 4 locks and the VE Day checks above to unlock your Homework Verification Phrase.</div>`;
+    return html.replace(
+      /(<div class="hh-er-debrief-step">\s*<div class="hh-er-debrief-step-head">Step 4)/,
+      `${gateNote}$1`,
+    );
+  }
+
+  function updateDebriefSlotOnly() {
+    if (unmounted || !shellEl) return;
+    const slot = shellEl.querySelector('#ww2-debrief-slot');
+    if (slot) slot.innerHTML = renderDebriefInnerHTML();
   }
 
   function renderBeat5InnerHTML() {
@@ -1531,19 +1962,22 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         ${renderTaskDirectiveBannerHTML({
           kicker: medalUnlocked
             ? '🏅 JUNIOR HOME FRONT HISTORIAN MEDAL UNLOCKED!'
-            : `🎯 FINAL STAGE TASK • ${totalFinalSolved} OF 5 CHECKS SOLVED`,
+            : `🎯 FINAL STAGE TASK • ${totalFinalSolved} OF 5 ARCHIVE CHECKS SOLVED`,
           whatToDo: medalUnlocked
-            ? 'All 5 VE Day and Imperial War Museums checks solved! Print your Historian Certificate or watch the Voiced 1945 Cinematic Ending below.'
-            : 'Complete Part 1 (stamp TRUE or MYTH on 3 wartime statements) and Part 2 (answer 2 Imperial War Museums archive questions) below!',
+            ? 'All 5 VE Day and Imperial War Museums checks solved! Complete your Historian’s Report above, print your Certificate, or watch the Voiced 1945 Ending.'
+            : 'Complete the 4-step Historian’s Report above, then finish Part 1 (TRUE or MYTH) and Part 2 (2 Imperial War Museums checks) below.',
+          whyItMatters:
+            '8 May 1945 brought joy mixed with sorrow: families cheered peace in Europe while remembering over 380,000 British forces and 67,000 civilians killed.',
           solved: medalUnlocked,
         })}
+        <div class="ww2-cooldown-slot" id="ww2-cooldown-slot">${renderCooldownInnerHTML()}</div>
       </div>
 
       <!-- PART 1: 3-CARD WARTIME FACT OR MYTH CHECK -->
       <div class="ww2-card-panel" style="margin-bottom:14px;">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
           <span style="font-size:0.78rem;font-weight:900;color:#fbbf24;text-transform:uppercase;letter-spacing:0.5px;">
-            🎉 PART 1 OF 2: VE DAY (8 MAY 1945) — TRUE OR WARTIME MYTH?
+            🕊️ PART 1 OF 2: VE DAY (8 MAY 1945) — TRUE OR WARTIME MYTH?
           </span>
           <span style="font-size:0.75rem;font-weight:800;color:#86efac;">
             Verified: ${factsSolvedCount} / ${data.factChecks.length}
@@ -1551,7 +1985,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         </div>
 
         <div class="ww2-clue-note" style="margin-bottom:10px;">
-          🎊 <strong>8 May 1945 Clue:</strong> Street parties celebrated the end of war in Europe (though war in Asia continued until August 1945)—and because ships and farms were badly damaged, <strong>British food rationing did NOT end on VE Day</strong>; families still used ration books until July 1954!
+          🕊️ <strong>Joy Mixed with Sorrow (8 May 1945):</strong> Families celebrated peace in Europe while remembering <strong>over 380,000 British forces and 67,000 civilians killed</strong>. War in Asia continued until August 1945—and food rationing lasted until July 1954.
         </div>
 
         <div class="ww2-stamp-grid">
@@ -1650,17 +2084,10 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
               <span>🥩</span> <span><strong>1954</strong> (nine whole years after VE Day!)</span>
             </button>
             <button type="button" class="ww2-choice-btn ${state.iwmBounty2 === '1945' ? 'is-selected-wrong' : ''}" data-bounty2="1945">
-              <span>🎉</span> <span><strong>May 1945</strong> (the morning after VE Day)</span>
+              <span>🕊️</span> <span><strong>May 1945</strong> (the morning after VE Day)</span>
             </button>
           </div>
         </div>
-
-        ${renderWorkbookCodeCardHTML({
-          slotLabel: 'KS2 WW2 ESCAPE VERIFICATION PHRASE',
-          phrase: 'MILLIONS EVACUATED SHARED RATIONS AND BROKE ENIGMA',
-          instruction:
-            'Record this unlocked historical verdict in your exercise book, planner, or digital class assignment to verify completion!',
-        })}
 
         <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
           <button type="button" class="ww2-start-cta" id="ww2-watch-ending-btn" style="flex:1;">
@@ -1742,16 +2169,20 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           <div class="ww2-speech-box" id="ww2-speech-slot">${renderSpeechInnerHTML()}</div>
           <div class="ww2-veday-banner" id="ww2-fx-stage">
             <img src="/images/upgraded/ks2-ww2/l10_banner_ve_day_whitehall_colour_tr2876.jpg"
-                 alt="Imperial War Museums colour photograph (TR 2876) of 8 May 1945 VE Day crowds celebrating in Whitehall waving Union flags" />
+                 alt="Imperial War Museums colour photograph (TR 2876) of 8 May 1945 VE Day crowds in Whitehall" />
             <div class="ww2-veday-banner-overlay">
               <div style="font-size:0.7rem;font-weight:900;color:#fde047;letter-spacing:1px;text-transform:uppercase;">
-                🎊 8 MAY 1945 • VICTORY IN EUROPE DAY &amp; ARCHIVE FINALE
+                🕊️ 8 MAY 1945 • VICTORY IN EUROPE DAY
               </div>
-              <div style="font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.05rem,2.2vw,1.45rem);font-weight:900;color:#ffffff;">
-                Six Years After Platform Four: What Happened Next?
+              <div style="font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.02rem,2.1vw,1.4rem);font-weight:900;color:#ffffff;">
+                Joy Mixed with Sorrow: Six Years After Platform Four
+              </div>
+              <div style="font-size:0.74rem;color:#e2e8f0;margin-top:2px;">
+                Remembering over 380,000 British forces and 67,000 civilians killed alongside the return of peace.
               </div>
             </div>
           </div>
+          <div id="ww2-debrief-slot" style="margin-bottom:14px;">${renderDebriefInnerHTML()}</div>
           <div id="ww2-beat5-slot">${renderBeat5InnerHTML()}</div>
         </div>
       `;
@@ -1850,7 +2281,10 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         ${subtabBarHTML}
         <div class="ww2-split">
           ${leftWorkspaceHTML}
-          <div id="ww2-right-slot">${renderRightSlotHTML()}</div>
+          <div class="ww2-right-col">
+            <div id="ww2-right-slot">${renderRightSlotHTML()}</div>
+            <div id="ww2-hint-slot">${renderHintSlotInnerHTML()}</div>
+          </div>
         </div>
       </div>
     `;
@@ -1859,14 +2293,15 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
   function renderBeat0SubtabInnerHTML() {
     const step1Done = state.packedItems.size >= 4;
     const step2Done = state.visitedRoutes.size >= 2;
+    const showMapCount = state.b0MapVisited || state.visitedRoutes.size >= 2;
     return `
       <button type="button" class="ww2-step-pill ${state.beat0Tab === 'pack' ? 'is-active' : step1Done ? 'is-done' : ''}" data-b0-switch="pack">
         <span class="ww2-lbl-full">${step1Done ? '✓ ' : ''}🧳 Step 1 of 2: Pack 1939 Suitcase (${state.packedItems.size}/4)</span>
         <span class="ww2-lbl-short">${step1Done ? '✓ ' : ''}🧳 Step 1: Suitcase (${state.packedItems.size}/4)</span>
       </button>
       <button type="button" class="ww2-step-pill ${state.beat0Tab === 'map' ? 'is-active' : step2Done ? 'is-done' : ''}" data-b0-switch="map">
-        <span class="ww2-lbl-full">${step2Done ? '✓ ' : ''}🗺️ Step 2 of 2: UK Evacuation Map (${Math.min(2, state.visitedRoutes.size)}/2 Cities)</span>
-        <span class="ww2-lbl-short">${step2Done ? '✓ ' : ''}🗺️ Step 2: UK Map (${Math.min(2, state.visitedRoutes.size)}/2)</span>
+        <span class="ww2-lbl-full">${step2Done ? '✓ ' : ''}🗺️ Step 2 of 2: UK Evacuation Map${showMapCount ? ` (${Math.min(2, state.visitedRoutes.size)}/2 Cities)` : ''}</span>
+        <span class="ww2-lbl-short">${step2Done ? '✓ ' : ''}🗺️ Step 2: UK Map${showMapCount ? ` (${Math.min(2, state.visitedRoutes.size)}/2)` : ''}</span>
       </button>
     `;
   }
@@ -2063,8 +2498,14 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         const rightSlot = shellEl.querySelector('#ww2-right-slot');
         if (rightSlot) rightSlot.innerHTML = renderRightSlotHTML();
 
+        const hintSlot = shellEl.querySelector('#ww2-hint-slot');
+        if (hintSlot) hintSlot.innerHTML = renderHintSlotInnerHTML();
+
         const captionSlot = shellEl.querySelector('#ww2-caption-slot');
         if (captionSlot) captionSlot.innerHTML = renderCaptionInnerHTML();
+
+        const debriefSlot = shellEl.querySelector('#ww2-debrief-slot');
+        if (debriefSlot) debriefSlot.innerHTML = renderDebriefInnerHTML();
 
         const beat5Slot = shellEl.querySelector('#ww2-beat5-slot');
         if (beat5Slot) beat5Slot.innerHTML = renderBeat5InnerHTML();
@@ -2094,6 +2535,69 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
   cinemaVoice.bindHost(shellEl);
   scrollLock.bindShellPointerGuards(shellEl);
 
+  bindEscapeA11yDelegation(shellEl, {
+    onToggleBda: (next) => {
+      state.bdaMode = next;
+    },
+    onToggleLineFocus: (next) => {
+      state.lineFocus = next;
+    },
+    onToggleTimer: (nextHidden) => {
+      state.timerHidden = nextHidden;
+      pacingTimer.setHidden(nextHidden);
+      const clockSlot = shellEl.querySelector('#ww2-clock-slot');
+      if (clockSlot) clockSlot.innerHTML = renderClockSlotInnerHTML();
+    },
+  });
+  state.bdaMode = shellEl.classList.contains('hh-er-bda-mode');
+  state.lineFocus = shellEl.classList.contains('hh-er-line-focus');
+  state.timerHidden = pacingTimer.getSnapshot().hidden;
+
+  bindAutomatedSelfDebrief(shellEl, {
+    onSubmitColdTransfer: ({ responseText, selectedChoice }) => {
+      state.debriefResponse = responseText;
+      state.debriefChoice = selectedChoice;
+      state.debriefSubmitted = true;
+      saveSession();
+      updateDebriefSlotOnly();
+    },
+    onToggleSelfCheck: (idx, checked) => {
+      if (idx >= 0 && idx < 2) {
+        state.debriefSelfChecks[idx] = checked;
+        saveSession();
+      }
+    },
+    buildRevisionCardText: () =>
+      [
+        'HistoryStep — Home Front Revision Card (1939–1945)',
+        '• 1 Sept 1939: Operation Pied Piper moved 1.5 million people in 3 days.',
+        '• Dec 1938 – Sept 1939: Nearly 10,000 Kindertransport child refugees arrived alone.',
+        '• 7 Sept 1940 (Black Saturday): The Blitz began; over 2 million Anderson shelters issued.',
+        '• Jan 1940 – July 1954: Ration books shared scarce food (1 egg, 2 oz butter, 4 oz bacon, 8 oz sugar).',
+        '• Bletchley Park: Polish codebreakers, Alan Turing & Bombe machine; ~75% (7,500) of 10,000 staff were women.',
+        '• 8 May 1945 (VE Day): Joy mixed with sorrow — remembering over 380,000 forces & 67,000 civilians killed.',
+        state.debriefChoice || state.debriefResponse
+          ? `My takeaway: ${[state.debriefChoice, state.debriefResponse].filter(Boolean).join(' — ')}`
+          : '',
+        isVerificationPhraseUnlocked() ? `Verification Phrase: ${WW2_VERIFICATION_PHRASE}` : '',
+      ]
+        .filter(Boolean)
+        .join('\n'),
+  });
+
+  hintPollInterval = setInterval(() => {
+    if (unmounted || !shellEl || !WW2_HINT_CONFIG[state.step] || isStepTrulyComplete(state.step)) {
+      return;
+    }
+    const snap = hintCtrl.getStageState(state.step);
+    if (snap.nextTier && !snap.canRevealNext) {
+      updateHintSlotOnly();
+    } else if (snap.nextTier && snap.canRevealNext) {
+      const btn = shellEl.querySelector('#ww2-hint-slot [data-hh-hint-reveal]');
+      if (!btn) updateHintSlotOnly();
+    }
+  }, 1000);
+
   let hostDisconnectObserver = null;
   const teardownLab = () => {
     if (unmounted) return;
@@ -2104,6 +2608,12 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     }
     if (shimmerTimeout) clearTimeout(shimmerTimeout);
     if (resetArmTimeout) clearTimeout(resetArmTimeout);
+    if (hintPollInterval) {
+      clearInterval(hintPollInterval);
+      hintPollInterval = null;
+    }
+    pacingTimer.destroy();
+    diagCooldown.destroy();
     scrollLock.dispose();
     fsController.dispose();
     destroyFx();
@@ -2145,6 +2655,90 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
 
   shellEl.addEventListener('click', (e) => {
     if (!data) return;
+
+    // Extra Time toggle inside soft pacing clock pill
+    if (e.target.closest('[data-hh-timer-extra]')) {
+      pacingTimer.toggleExtraTime();
+      return;
+    }
+
+    // 3-Tier Non-Punitive NPC Hint Ladder reveal
+    const hintRevealBtn = e.target.closest('[data-hh-hint-reveal]');
+    if (hintRevealBtn) {
+      const sId = hintRevealBtn.getAttribute('data-hh-hint-reveal');
+      if (sId && WW2_HINT_CONFIG[sId]) {
+        audio.suitcaseClick();
+        hintCtrl.revealNextTier(sId);
+        saveSession();
+      }
+      return;
+    }
+
+    // Tier 3 Guided Unlock Bypass (zero penalties, no deadlocks across beat0–beat4)
+    const guidedBtn = e.target.closest('[data-hh-guided-unlock]');
+    if (guidedBtn) {
+      const sId = guidedBtn.getAttribute('data-hh-guided-unlock');
+      if (!sId || !WW2_HINT_CONFIG[sId]) return;
+      diagCooldown.reset();
+      if (sId === 'beat0') {
+        ['gasmask', 'clothes_wash', 'sandwiches', 'teddy'].forEach((id) => state.packedItems.add(id));
+        state.visitedRoutes.add('london');
+        state.visitedRoutes.add('midlands');
+        state.b0MapVisited = true;
+        state.beat0Tab = 'map';
+        say(
+          'guard',
+          'Museum Archivist • Guided Unlock Complete',
+          'You confirmed the 4 official suitcase items and 2 UK evacuation routes. Lock #1 is open whenever you are ready.',
+        );
+      } else if (sId === 'beat1') {
+        state.kinderQ1 = 'refugee';
+        state.kinderQ2 = 'phoney';
+        say(
+          'lotte',
+          'Museum Archivist • Guided Unlock Complete',
+          'You linked the Kindertransport rescue trains and the quiet Phoney War winter. Stage 2 is complete.',
+        );
+      } else if (sId === 'beat2') {
+        ['blackout', 'tape', 'stirrup', 'anderson'].forEach((id) => state.blitzChecks.add(id));
+        state.blackoutShut = true;
+        state.morrisonAnswer = 'morrison';
+        syncMusicMode();
+        say(
+          'warden',
+          'Museum Archivist • Guided Unlock Complete',
+          'Blackout, window tape, stirrup-pump, Anderson shelter, and indoor Morrison shelter confirmed. Lock #2 is open.',
+        );
+      } else if (sId === 'beat3') {
+        ['egg', 'butter_bacon', 'sugar_tea', 'woolton_veg'].forEach((id) =>
+          state.rationBasket.add(id),
+        );
+        state.unrationedQuiz = 'veg';
+        state.rationDials = [1, 2, 4, 8];
+        state.rationVaultUnlocked = true;
+        say(
+          'grocer',
+          'Museum Archivist • Guided Unlock Complete',
+          'All four rations stamped and the 1–2–4–8 weekly adult shares confirmed. Lock #3 is open.',
+        );
+      } else if (sId === 'beat4') {
+        state.rotors = ['B', 'R', 'K'];
+        state.rotorsRewarded = true;
+        data.bletchleyClues.forEach((c) => state.solvedCipherIds.add(c.id));
+        state.cipherStepIdx = data.bletchleyClues.length - 1;
+        syncMusicMode();
+        say(
+          'wren',
+          'Museum Archivist • Guided Unlock Complete',
+          'Weather crib matched (B–R–K), Bombe unlocked, and the ~30-year secrecy confirmed. Lock #4 is open.',
+        );
+      }
+      hintCtrl.markSolved(sId);
+      audio.chimeSuccess();
+      saveSession();
+      updateLab(false);
+      return;
+    }
 
     // Replay current voice clip
     if (e.target.closest('[data-replay-vo]')) {
@@ -2374,6 +2968,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       state.beat0Tab = nextTab;
       syncMusicMode();
       if (nextTab === 'map') {
+        state.b0MapVisited = true;
         audio.trainWhistle();
         say(
           'guard',
@@ -2425,16 +3020,23 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       if (!item) return;
 
       if (!item.isOfficial) {
+        if (diagCooldown.isCoolingDown()) return;
         state.gramophoneTried = true;
         audio.softWarn();
         activeFx?.burst(88, 76, 'gold');
+        triggerGentleCooldown(
+          'beat0',
+          'Too heavy to carry! Ten-year-olds had to carry their own bags from the train to the village billeting hall.',
+          'Remember children had to carry their own suitcase alone.',
+        );
         say(
           'guard',
           'Mr Higgins • Too Heavy!',
-          'Whoa there! You can’t lug a heavy brass gramophone to the village Billeting Hall—every ten-year-old must carry their own suitcase!',
+          'Too heavy to carry! A brass gramophone could not be carried to the village Billeting Hall—every ten-year-old had to carry their own suitcase.',
           'beat0_gramophone_heavy',
         );
       } else {
+        diagCooldown.reset();
         const wasNew = !state.packedItems.has(item.id);
         state.packedItems.add(item.id);
         if (wasNew) addPoints(10);
@@ -2459,6 +3061,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         } else {
           say('clara', `Packed: ${item.label}`, item.note, itemVoMap[item.id] || null);
         }
+        syncHintCompletion('beat0');
       }
       saveSession();
       updateLab(false);
@@ -2481,6 +3084,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           `${route.city} ➔ ${route.destName}`,
           `${route.evacuees.toUpperCase()}: ${route.receptionNote}`,
         );
+        syncHintCompletion('beat0');
         saveSession();
         updateLab(false);
       }
@@ -2546,6 +3150,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     if (kQ1) {
       const v = kQ1.getAttribute('data-kinder-q1');
       if (v === 'refugee') {
+        diagCooldown.reset();
         if (state.kinderQ1 !== 'refugee') addPoints(15);
         state.kinderQ1 = 'refugee';
         audio.chimeSuccess();
@@ -2555,13 +3160,20 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           'Spot-on. Operation Pied Piper moved children inside Britain away from bombs, whereas the Kindertransport rescued Jewish children from Nazi persecution.',
           'beat1_lotte_story',
         );
+        syncHintCompletion('beat1');
       } else {
+        if (diagCooldown.isCoolingDown()) return;
         state.kinderQ1 = 'holiday';
         audio.softWarn();
+        triggerGentleCooldown(
+          'beat1',
+          'Check Source B: Kindertransport children fled Nazi danger alone without parents—not on a school trip.',
+          'Kindertransport refugees were not on a school trip.',
+        );
         say(
           'lotte',
           'Think Carefully...',
-          'Remember: Kindertransport children were refugees escaping persecution in Germany, Austria, and Czechoslovakia—not on a short holiday.',
+          'Remember: Kindertransport children were refugees escaping persecution in Germany, Austria, and Czechoslovakia—not on a school trip.',
         );
       }
       saveSession();
@@ -2573,6 +3185,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     if (kQ2) {
       const v = kQ2.getAttribute('data-kinder-q2');
       if (v === 'phoney') {
+        diagCooldown.reset();
         if (state.kinderQ2 !== 'phoney') addPoints(15);
         state.kinderQ2 = 'phoney';
         audio.chimeSuccess();
@@ -2581,10 +3194,17 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           'Mr Oakley • The Phoney War (Autumn 1939 – Spring 1940)',
           'Exactly right! Few bombs fell on British cities during the first winter, so thousands drifted home—until the Blitz began in September 1940!',
         );
+        syncHintCompletion('beat1');
       } else {
+        if (diagCooldown.isCoolingDown()) return;
         state.kinderQ2 = 'stayed6';
         audio.softWarn();
-        say('farmer', 'Not Quite!', 'World War II lasted six long years (1939–1945)—try the Phoney War answer!');
+        triggerGentleCooldown(
+          'beat1',
+          'Remember: The Blitz bombed British cities heavily from September 1940! Few bombs fell in winter 1939, which people called the Phoney War.',
+          'British cities were bombed during the Blitz—the quiet winter of 1939 was the Phoney War.',
+        );
+        say('farmer', 'Not Quite!', 'British cities were heavily bombed during the Blitz from September 1940—try the Phoney War answer!');
       }
       saveSession();
       updateLab(false);
@@ -2608,7 +3228,9 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     }
 
     if (e.target.closest('#ww2-test-ration-vault-btn')) {
+      if (diagCooldown.isCoolingDown()) return;
       if (areRationDialsCorrect()) {
+        diagCooldown.reset();
         state.rationVaultUnlocked = true;
         addPoints(20);
         audio.chimeSuccess();
@@ -2617,8 +3239,14 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           'Mrs Wilkins • Lock #3 Cracked (1–2–4–8)!',
           'Brilliant! 1 fresh egg, 2 oz butter, 4 oz bacon, and 8 oz sugar per week—Lock #3 is open and Bletchley Park awaits!',
         );
+        syncHintCompletion('beat3');
       } else {
         audio.buzzerWrong();
+        triggerGentleCooldown(
+          'beat3',
+          'Check Source A or your stamped Step 1 shares: Eggs (1), Butter (2 oz), Bacon (4 oz), and Sugar (8 oz).',
+          'Match the four adult weekly ration weights on Source A.',
+        );
         say(
           'grocer',
           'Mrs Wilkins • Check Your Weekly Weights!',
@@ -2679,6 +3307,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       if (state.blitzChecks.size >= 4 && state.morrisonAnswer !== 'morrison') {
         state.deskPlateIdx.beat2 = 1;
       }
+      syncHintCompletion('beat2');
       saveSession();
       updateLab(false);
       return;
@@ -2688,6 +3317,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     if (morBtn) {
       const v = morBtn.getAttribute('data-morrison-opt');
       if (v === 'morrison') {
+        diagCooldown.reset();
         if (state.morrisonAnswer !== 'morrison') addPoints(15);
         state.morrisonAnswer = 'morrison';
         audio.chimeSuccess();
@@ -2696,10 +3326,17 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           'Indoor Morrison Table Shelter (1941)',
           'Spot-on! Families without gardens used a heavy steel-topped Morrison cage in the living room—it doubled as a dinner table by day!',
         );
+        syncHintCompletion('beat2');
       } else {
+        if (diagCooldown.isCoolingDown()) return;
         state.morrisonAnswer = 'tent';
         audio.softWarn();
-        say('warden', 'ARP Warden Miller', 'Definitely not on the roof! City flat-dwellers used indoor steel Morrison table-cages or Underground stations.');
+        triggerGentleCooldown(
+          'beat2',
+          'Never wait by glass windows during an air raid—flying glass was dangerous! Check Source B for how families in flats stayed safe.',
+          'Glass windows were dangerous during bombings; flats used indoor Morrison shelters.',
+        );
+        say('warden', 'ARP Warden Miller', 'Step away from those glass windows! City flat-dwellers used indoor steel Morrison table-cages or Underground stations.');
       }
       saveSession();
       updateLab(false);
@@ -2758,6 +3395,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       if (state.rationBasket.size >= 4 && state.unrationedQuiz !== 'veg') {
         state.deskPlateIdx.beat3 = 1;
       }
+      syncHintCompletion('beat3');
       saveSession();
       updateLab(false);
       return;
@@ -2767,6 +3405,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     if (ratQuiz) {
       const v = ratQuiz.getAttribute('data-ration-quiz');
       if (v === 'veg') {
+        diagCooldown.reset();
         if (state.unrationedQuiz !== 'veg') addPoints(15);
         state.unrationedQuiz = 'veg';
         audio.chimeSuccess();
@@ -2776,10 +3415,17 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           'Spot-on! School playing fields, railway embankments, and even the dry moat at the Tower of London were dug up to grow unrationed vegetables!',
           'beat3_woolton_pie',
         );
+        syncHintCompletion('beat3');
       } else {
+        if (diagCooldown.isCoolingDown()) return;
         state.unrationedQuiz = 'bacon';
         audio.softWarn();
-        say('grocer', 'Mrs Wilkins Chuckles!', 'Submarine carrots?! Never! Fresh British garden vegetables needed zero coupons because families grew them at home!');
+        triggerGentleCooldown(
+          'beat3',
+          'Bread and potatoes were not banned! Check Source B: home-grown vegetables needed zero coupons in Dig for Victory plots.',
+          'Bread and potatoes were never banned—British vegetables were grown at home.',
+        );
+        say('grocer', 'Mrs Wilkins Smiles!', 'Bread and potatoes were never banned! Families grew fresh vegetables at home so they needed zero coupons.');
       }
       saveSession();
       updateLab(false);
@@ -2825,8 +3471,8 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         activeFx?.burst(18, 46, 'gold');
         say(
           'wren',
-          'Electromechanical Bombe Machine',
-          'Designed by Alan Turing and Gordon Welchman, these spinning brass drums hunted through thousands of Enigma settings every hour!',
+          'Polish Codebreakers, Alan Turing & the Bombe',
+          'Before war began, Polish codebreakers gave vital Enigma clues to Britain. Alan Turing and Gordon Welchman built the Bombe machine to test settings fast!',
           'beat4_bombe_drums',
         );
       } else if (s === 'wren' || s === 'cipher') {
@@ -2838,11 +3484,10 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           'beat4_wren_welcome',
         );
       } else {
-        activeFx?.burst(81, 52, 'veday');
         say(
           'clara',
           'Through the Hut Doors • 8 May 1945',
-          'Red, white, and blue bunting is going up in the sunshine! Crack our 3-step convoy alert so we can celebrate Victory in Europe Day!',
+          'Crack our 3-step convoy alert so food ships stay safe and you can reach the VE Day 1945 Historian’s Report!',
           'beat4_veday_peek',
         );
       }
@@ -2860,18 +3505,18 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       if (!chosen) return;
 
       if (clue.id === 'bc2' && chosen.correct && !areRotorsLocked()) {
-        // Auto-snap rotors if pupil clicks answer directly, or prompt gently? Let's require spinning the rotors first so they engage with the tactile dial!
         audio.softWarn();
         say(
           'wren',
           'Spin the 3 Brass Rotor Dials First!',
-          'Almost there! Use the ▲ / ▼ buttons on the Brass Rotor Dials above to lock B - R - K until the light turns green, then select the U-boat answer!',
+          'Read the 6:00 AM Weather-Crib Clue Card above. Match each bold first letter on Rotors 1, 2, and 3 until all three glow green!',
         );
         updateLab(false);
         return;
       }
 
       if (chosen.correct) {
+        diagCooldown.reset();
         state.wrongCipherOpt = '';
         const wasNew = !state.solvedCipherIds.has(clue.id);
         state.solvedCipherIds.add(clue.id);
@@ -2887,9 +3532,16 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           syncMusicMode();
           say('wren', 'Enigma Convoy Alert Decoded!', clue.explain, 'beat4_code_cracked');
         }
+        syncHintCompletion('beat4');
       } else {
+        if (diagCooldown.isCoolingDown()) return;
         state.wrongCipherOpt = `${clue.id}:${optId}`;
         audio.softWarn();
+        triggerGentleCooldown(
+          'beat4',
+          'Check Sources A & B: think what routine report German ships sent at 6:00 AM and how long staff kept silent.',
+          'Check the daily 6:00 AM weather crib and the 30-year secrecy rule.',
+        );
         say('wren', 'Try the Other Rotor Match!', 'Think what routine report naval ships needed at 6:00 AM every morning—and why Atlantic convoys mattered!');
       }
       saveSession();
@@ -2904,8 +3556,10 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
       const val = fcBtn.getAttribute('data-fc-val') === 'true';
       const item = data.factChecks.find((x) => x.id === fcId);
       if (item) {
+        if (val !== item.isTrue && diagCooldown.isCoolingDown()) return;
         state.factAnswers[fcId] = val;
         if (val === item.isTrue) {
+          diagCooldown.reset();
           if (!state.fcCredited.has(fcId)) {
             state.fcCredited.add(fcId);
             addPoints(state.fcHadWrong.has(fcId) ? 6 : 12);
@@ -2914,6 +3568,11 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
         } else {
           state.fcHadWrong.add(fcId);
           audio.softWarn();
+          triggerGentleCooldown(
+            'beat5',
+            item.note,
+            'Double-check the VE Day and rationing timeline.',
+          );
         }
         say('clara', 'VE Day Historian Check', item.note);
         saveSession();
@@ -2926,6 +3585,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     if (b1Btn) {
       const v = b1Btn.getAttribute('data-bounty1');
       if (v === '1.5m') {
+        diagCooldown.reset();
         if (state.iwmBounty1 !== '1.5m') addPoints(25);
         state.iwmBounty1 = '1.5m';
         audio.chimeSuccess();
@@ -2936,8 +3596,14 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           state.iwmBounty2 === '1954' ? 'beat5_iwm_quest' : null,
         );
       } else {
+        if (diagCooldown.isCoolingDown()) return;
         state.iwmBounty1 = '50k';
         audio.softWarn();
+        triggerGentleCooldown(
+          'beat5',
+          'Check the IWM Evacuated Children extract above — Operation Pied Piper moved far more than 50,000 people in three days!',
+          'Operation Pied Piper evacuated 1.5 million people in three days.',
+        );
         say('guard', 'Check the IWM Evacuated Children File!', 'Look at the opening paragraph on the IWM page—it was far larger than 50,000!');
       }
       saveSession();
@@ -2949,6 +3615,7 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
     if (b2Btn) {
       const v = b2Btn.getAttribute('data-bounty2');
       if (v === '1954') {
+        diagCooldown.reset();
         if (state.iwmBounty2 !== '1954') addPoints(25);
         state.iwmBounty2 = '1954';
         audio.chimeSuccess();
@@ -2959,8 +3626,14 @@ export function mountWw2HomeFront(stageEl, _pools = {}, ctx = {}) {
           'beat5_iwm_quest',
         );
       } else {
+        if (diagCooldown.isCoolingDown()) return;
         state.iwmBounty2 = '1945';
         audio.softWarn();
+        triggerGentleCooldown(
+          'beat5',
+          'Check the IWM Rationing extract above — food rationing continued nine years after VE Day, until July 1954!',
+          'Rationing ended in July 1954, not May 1945.',
+        );
         say('grocer', 'Check the IWM Rationing File!', 'Have a peek at the IWM Rationing guide—rationing lasted several years into the 1950s!');
       }
       saveSession();

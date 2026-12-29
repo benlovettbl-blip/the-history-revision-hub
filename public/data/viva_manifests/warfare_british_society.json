@@ -1,0 +1,2524 @@
+{
+  "unitId": "warfare_british_society",
+  "unitTitle": "Warfare and British society, c1250–present & London and the Second World War, 1939–45",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "KT 1.1: Medieval Army Composition, Weaponry & Decline of the Knight, c1250–c1500",
+      "enquiry": "Why did infantry and longbowmen rise while the mounted knight declined between 1250 and 1500?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "5. ‘New weapons were the main reason why the composition of English armies changed in the years c1250–c1500.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "the longbow",
+            "gunpowder and cannon"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which weapons and tactics in battle were different in c1250 compared with c1500. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Social Structure & Army Command",
+          "question": "How did medieval social structure shape army composition and command?",
+          "digest": "Across medieval England, war mirrored everyday society. The composition of the army split into aristocratic cavalry, peasant infantry , and foot archers. Top army command went to barons, earls, and the king by noble…"
+        },
+        {
+          "step": 2,
+          "title": "Infantry, the Longbow & Scottish Schiltrons",
+          "question": "Why did the longbow and schiltrons transform medieval battle tactics?",
+          "digest": "Before 1300, most medieval generals relied on a thundering cavalry charge to shatter enemy morale. Yet two tactical shifts overturned old strategy , tight formations , and hand-to-hand combat . First, Scottish armies…"
+        },
+        {
+          "step": 3,
+          "title": "Gunpowder & the Development of Cannon",
+          "question": "How did gunpowder and early cannon affect medieval siege warfare?",
+          "digest": "While bows ruled fields, gunpowder —a mix of saltpetre, charcoal, and sulphur—launched the development of cannon across England after 1320. Early pots fired bolts inaccurately, and cast-iron hoops could burst and kill…"
+        },
+        {
+          "step": 4,
+          "title": "Decline of the Mounted Knight in Combat",
+          "question": "Why did English generals dismount knights to fight on foot after 1340?",
+          "digest": "By 1340, defeats in Scotland taught English leaders about cavalry vulnerability. Trained destriers cost years of peasant rent to replace, so generals stopped blind frontal charges. Instead, war saw the steady decline of…"
+        },
+        {
+          "step": 5,
+          "title": "Weighing Continuity & Change by 1500",
+          "question": "How far had English warfare genuinely changed between 1250 and 1500?",
+          "digest": "Across English warfare from 1250 to 1500, continuity sat beside sharp change. High social rank still determined army command as kings trusted wealthy landowners to lead retainers. Yet beneath royal banners, the actual…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Barbour’s Bruce on the Shock of Scottish Schiltrons at Bannockburn (1314)",
+          "provenance": "The Bruce, epic verse chronicle written c1375 by Scottish archdeacon John Barbour drawing on veterans’ memories.",
+          "summary": "They stood together so tightly with their long spears stretched out before them that when the English knights crashed upon the points, horses were pierced through the chest and tossed their riders into the mire."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Excavated Medieval Iron Bodkin Arrowhead",
+          "provenance": "Cast-iron medieval bodkin point recorded by the Portable Antiquities Scheme (FindID 79013), dating from the thirteenth…",
+          "summary": "Forged iron medieval bodkin arrowhead (13th–15th century) designed to slip through chainmail links (Portable Antiquities Scheme, CC BY-SA 4.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Royal Tower Armourer’s Accounts for Gunpowder & Shot (1346)",
+          "provenance": "Privy Wardrobe Accounts of King Edward III at the Tower of London (The National Archives, E 101), Public Domain.",
+          "summary": "Paid to Thomas de Roldeston for 912 pounds of saltpetre and 886 pounds of quick sulphur for the King’s engines called ribauldequins, shipped to Calais to batter French walls."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Jean Froissart Describes English Longbows at Crécy (1346)",
+          "provenance": "Chronicles of Jean Froissart, compiled c1369–1400 from eyewitness testimony of knights fighting in the Hundred Years’…",
+          "summary": "The English archers stepped one pace forward and shot their arrows so thick and fast that it seemed as if it snowed. When the horses felt the barbed arrows, some refused to advance, others plunged sideways, and knights fell helpless under them."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Medieval Manuscript Illuminating Royal Siege Operations",
+          "provenance": "Fourteenth-century Anglo-Norman illuminated manuscript chronicle recording medieval royal siege diplomacy and…",
+          "summary": "Illuminated medieval chronicle showing kings accepting town surrender during formal siege operations (British Library, Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Composition of the army",
+        "Mounted knight",
+        "Longbow",
+        "Schiltrons",
+        "Bodkin arrowhead",
+        "Gunpowder",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "KT 1.2: Feudal Recruitment, Training & Impact on Civilians, c1250–c1500",
+      "enquiry": "How were medieval armies recruited and trained, and why did campaigns bring heavy burdens to civilians?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4. Explain why medieval recruitment shifted away from the feudal army after 1300. [12 marks]",
+          "stimulus": [
+            "forty-day service limits",
+            "paid indentures"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the training of ordinary combatants in c1350 was similar to civilian militia readiness in c1500. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Recruitment in the Medieval Feudal Army",
+          "question": "How did the medieval feudal army recruit soldiers, and what were its limits?",
+          "digest": "In 1250, raising a medieval feudal army rested on land duties. Under strict feudal duties , barons owed forty-day service limits with their knights each year. Meanwhile, Commissioners of Array under the Assize of Arms…"
+        },
+        {
+          "step": 2,
+          "title": "From Feudal Levy to Paid Indenture & Militia",
+          "question": "Why did paid contracts replace feudal recruitment after 1327?",
+          "digest": "Faced with French wars, traditional feudal summonses largely died out after 1327 in favour of paid contract armies and hired mercenaries . Royal clerks signed formal written indentures with noble captains promising…"
+        },
+        {
+          "step": 3,
+          "title": "Training Combatants Without Formal Boot Camps",
+          "question": "How were medieval knights and village archers trained without a standing army?",
+          "digest": "England had no barracks or drill sergeants between 1250 and 1500, so training of combatants took place in peacetime daily life. Noble sons entered great households at seven, serving as pages before training as squires.…"
+        },
+        {
+          "step": 4,
+          "title": "Purveyance, Taxation & Army Plunder on Civilians",
+          "question": "How did purveyance, taxes, and army plunder hurt medieval civilians?",
+          "digest": "Even civilians far from battle suffered heavy burdens from war taxes and compulsory purveyance. Parliament voted flat poll taxes—triggering the 1381 Peasants’ Revolt. Worse still, royal purveyors used compulsory…"
+        },
+        {
+          "step": 5,
+          "title": "Opportunities, Losses & Civic Defence",
+          "question": "Did every medieval civilian lose out from warfare between 1250 and 1500?",
+          "digest": "Between 1250 and 1500, not every civilian stood on the losing side. Guilds of bowyers, fletchers, armourers, and merchant mariners profited from royal war contracts. Towns collected a local market toll called murage…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Medieval Horsemen & Levy Mustering for Royal Service",
+          "provenance": "Thirteenth-century English monastic manuscript illumination drawn by Matthew Paris at St Albans Abbey, c1250.",
+          "summary": "Matthew Paris manuscript illumination showing mounted knights equipping in mail and helmets for royal service (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: King Edward III Orders Compulsory Sunday Archery (1363)",
+          "provenance": "Royal Proclamation of Edward III to County Sheriffs, 1 June 1363 (Rymer’s Foedera), Public Domain.",
+          "summary": "Every able-bodied man on feast days shall use in his games bows and arrows, and cease all throwing of stones, handball, football, and cockfighting, under pain of imprisonment."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Thomas Gray’s Account of Chevauchée Plunder in France (1355)",
+          "provenance": "Scalacronica, chronicle written c1355–63 by Northumberland knight Sir Thomas Gray while held prisoner in Edinburgh.",
+          "summary": "The Prince’s men rode through Languedoc fifty leagues wide, burning every town and windmill they passed, carrying off silver cups and cattle, so the smoke blackened the afternoon sky."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Northern English Villagers Petition Against Purveyance (1339)",
+          "provenance": "Parliamentary Petition from Yorkshire Freeholders to Edward III, c1339 (The National Archives, SC 8), Public Domain.",
+          "summary": "The King’s takers seize our corn, oxen, and carts for the Scottish war, giving us little wooden tallies worth nothing at the market, so our ploughs stand idle in the mud."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Medieval Walled Defences of Caernarfon (c1283–1330)",
+          "provenance": "Contemporary stone castle and town circuit fortifications constructed in Gwynedd between 1283 and 1330 under Edward I…",
+          "summary": "Caernarfon Castle and town circuit walls, built by Edward I to shelter garrisons and fortified civilian burghers against local revolts (CC BY 4.0)."
+        }
+      ],
+      "vocab": [
+        "Medieval feudal army",
+        "Feudal duties",
+        "Scutage",
+        "Indentures",
+        "Purveyance",
+        "Army plunder",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "KT 1.3: Case Study — The Battle of Falkirk (22 July 1298)",
+      "enquiry": "Why did Edward I’s English army defeat William Wallace at Falkirk in 1298?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4. Explain why Edward I won the Battle of Falkirk (1298). [12 marks]",
+          "stimulus": [
+            "Welsh longbowmen",
+            "William Wallace’s lack of cavalry"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the English use of cavalry at Falkirk (1298) was different from the Battle of Agincourt (1415). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Road to Falkirk & Opposing Forces",
+          "question": "Why did Edward I and William Wallace meet at Falkirk in July 1298?",
+          "digest": "In September 1297, Scottish leader William Wallace stunned England by crushing an English force crossing narrow Stirling Bridge. Furious, King Edward I marched north the following summer determined to crush Scottish…"
+        },
+        {
+          "step": 2,
+          "title": "Wallace’s Terrain & Defensive Schiltrons",
+          "question": "How did William Wallace deploy his smaller Scottish army to survive?",
+          "digest": "Knowing his horsemen could never match Edward’s chivalry, William Wallace chose defensive ground brilliantly. He arrayed his army along a rising hillside near Falkirk Wood, placing a treacherous boggy stream directly…"
+        },
+        {
+          "step": 3,
+          "title": "Impatient English Cavalry & Scottish Desertion",
+          "question": "What happened during the opening English cavalry attacks at Falkirk?",
+          "digest": "Before combat opened at Falkirk, King Edward wanted his men fed, yet rival earls feared cowardice and raced to gain glory first. Charging round both sides of the swamp, English knights immediately struck Scotland’s…"
+        },
+        {
+          "step": 4,
+          "title": "Edward I Commands Combined Longbows & Cavalry",
+          "question": "How did Edward I finally break the Scottish schiltrons?",
+          "digest": "At this stalemate, Edward I showed why he ranked among England’s ablest war kings. He pulled cavalry clear and brought up skilled Welsh longbows from conquered Wales (Gwent and Glamorgan) to thin the rings. Because the…"
+        },
+        {
+          "step": 5,
+          "title": "Outcome, Leadership Verdict & Wider Lesson",
+          "question": "Which factor mattered most in deciding the outcome of Falkirk (1298)?",
+          "digest": "Over two thousand Scots died at Falkirk; Wallace escaped into the woods and resigned as Guardian of Scotland before his 1305 capture. Even so, Wallace used terrain and schiltrons brilliantly before being undone by army…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Edward I’s English Wage Roll Before Falkirk (Summer 1298)",
+          "provenance": "Royal Wardrobe Campaign Book of Edward I, July 1298 (British Library Add MS 7965), Public Domain.",
+          "summary": "Pay to 10,900 Welsh and Northern footmen, including bowmen of Gwent and Glamorgan, paid 2 pence per day as the King marches from Berwick toward Stirling."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: John of Fordun Blames Scottish Noble Treachery (c1380)",
+          "provenance": "Chronica Gentis Scotorum, written c1380 by Scottish priest John of Fordun.",
+          "summary": "Because of bitter jealousy among Scottish lords who envied Sir William Wallace, their horsemen withdrew from the field before spears crossed, leaving the brave commoners abandoned to English shafts."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Walter of Guisborough’s Chronicle on Edward’s Strategy (c1300)",
+          "provenance": "Chronicle of Walter of Guisborough (Yorkshire Augustinian canon), compiled around 1300 from English veterans’ accounts.",
+          "summary": "The King ordered his knights to pull back and commanded his Welsh archers and crossbowmen to shoot into the dense circles of Scots until the spears wavered; then his horsemen charged inside the broken ranks."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Authentic English Six-Foot Yew Longbow",
+          "provenance": "Museum display of authentic English yew longbow staves recovered from the wreck of the Mary Rose (1545), showing…",
+          "summary": "Preserved English yew longbow staves and arrows, demonstrating the six-foot weapon design deployed by Edward I’s Welsh bowmen (Mary Rose collection, CC BY 4.0)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Memorial Statue of Guardian William Wallace",
+          "provenance": "Public bronze monument erected in Aberdeen (1888) by sculptor William Grant Stevenson.",
+          "summary": "Nineteenth-century bronze statue of William Wallace, sculpted centuries after 1298 to celebrate Scottish patriotism (CC BY-SA 2.0)."
+        }
+      ],
+      "vocab": [
+        "Battle of Falkirk (1298)",
+        "William Wallace",
+        "Edward I",
+        "Combined arms",
+        "Stalemate",
+        "Scorched earth",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "KT 1.4: Case Study — The Battle of Agincourt (25 October 1415)",
+      "enquiry": "How did Henry V’s smaller, exhausted English army crush France’s mighty host at Agincourt in 1415?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "5. ‘Henry V’s leadership was the most important reason for the English victory at the Battle of Agincourt in 1415.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "stakes and longbow tactics",
+            "French tactical mistakes"
+          ]
+        },
+        {
+          "id": "ep_6",
+          "tariff": "12 marks",
+          "prompt": "Explain why English armies won decisive victories against larger forces at Falkirk (1298) and Agincourt (1415). [12 marks]",
+          "stimulus": [
+            "Welsh and English longbowmen",
+            "commander leadership and terrain"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the role of the longbow at Falkirk (1298) was similar to its role at Agincourt (1415). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Harfleur Siege & the Exhausting March to Calais",
+          "question": "Why was Henry V’s army so weak and outnumbered before Agincourt?",
+          "digest": "To press English royal claims to French lands and the throne, King Henry V invaded Normandy in August 1415 with paid men and cannon. Taking Harfleur cost five miserable weeks as damp marshes spread deadly dysentery.…"
+        },
+        {
+          "step": 2,
+          "title": "Henry V’s Ground Selection & Sharpened Stakes",
+          "question": "How did Henry V turn terrain and wooden stakes into battle-winning weapons?",
+          "digest": "Facing three-to-one odds on crisp St Crispin’s morning at Agincourt, Henry V used terrain brilliantly. He squeezed his thin line between thick woods at Agincourt and Tramecourt, narrowing the battlefield so the huge…"
+        },
+        {
+          "step": 3,
+          "title": "Provoking the French Charge & Longbow Storms",
+          "question": "Why did France’s proud cavalry charge fail completely at Agincourt?",
+          "digest": "For three tense hours at Agincourt neither side moved, while hungry Englishmen hoped France would attack first. Suddenly, veteran commander Sir Thomas Erpingham gave the advance order under Henry’s orders, and archers…"
+        },
+        {
+          "step": 4,
+          "title": "Heavy Plate Armour, Overcrowding & Henry’s Fight",
+          "question": "Why did heavy French plate armour and foot numbers fail in close combat?",
+          "digest": "Trudging through mire churned by fleeing horses, French men-at-arms reached English lines exhausted inside roughly 60 to 80 pounds of plate armour. Woodland and flanking arrows crushed soldiers too tightly together in…"
+        },
+        {
+          "step": 5,
+          "title": "Casualties, Prisoner Order & Historical Verdict",
+          "question": "What were the main reasons for England’s victory and outcome at Agincourt?",
+          "digest": "Late in the afternoon at Agincourt, a raid on his baggage train made Henry V fear another attack freed captives inside English lines. He ruthlessly ordered most prisoners slain until danger passed. Final counts recorded…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Memorial Stone on the Narrow Agincourt Battlefield Plain",
+          "provenance": "Historical battlefield terrain at Azincourt, Pas-de-Calais, France, flanked by woods near Maisoncelle.",
+          "summary": "Modern memorial stone standing beside the flat cultivated plain of Azincourt flanked by surviving lines of trees (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: St Albans Chronicle Illumination of Agincourt (c1470s)",
+          "provenance": "Fifteenth-century chronicle painting in the St Albans Chronicle (Lambeth Palace MS 6, Bruges workshop), c1470s–80s.",
+          "summary": "Late fifteenth-century St Albans Chronicle illumination (Lambeth Palace MS 6, c1470s–80s) depicting armoured, helmeted English longbowmen firing alongside dismounted men-at-arms against French knights (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: French Eyewitness Jehan de Waurin on French Overcrowding (c1450)",
+          "provenance": "Recueil des Croniques d’Engleterre by Jehan de Waurin, a French knight aged fifteen at Agincourt who later served the…",
+          "summary": "Our nobles pushed eagerly to the front, crowding so closely inside the narrow clay field between the woods that scarcely any man could lift his arm to strike, while archers rained arrows upon our flanks."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Shakespeare’s St Crispin’s Day Speech (1599 Drama vs 1415 Fact)",
+          "provenance": "Henry V, Act IV Scene 3 by William Shakespeare (1599), written 184 years after Agincourt for Elizabethan theatregoers.",
+          "summary": "We few, we happy few, we band of brothers; for he today that sheds his blood with me shall be my brother."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Gesta Henrici Quinti on Executing French Prisoners (c1417)",
+          "provenance": "Deeds of Henry the Fifth (Gesta Henrici Quinti), written c1417 by an anonymous royal chaplain present with Henry’s…",
+          "summary": "A cry went up that the rear enemy battle was forming to attack us again; our King, fearing so great a multitude of prisoners inside our lines, commanded that every man slay his captive."
+        }
+      ],
+      "vocab": [
+        "Battle of Agincourt (1415)",
+        "Henry V",
+        "Harfleur",
+        "Sharpened stakes",
+        "Chivalry",
+        "Men-at-arms",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "KT 2.1: Early Modern Weapons, Pike-and-Shot & the Standing Army, c1500–c1700",
+      "enquiry": "How far did early modern weaponry and a standing army transform English warfare by 1700?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4. Explain why English armies changed significantly between c1500 and c1700. [12 marks]",
+          "stimulus": [
+            "new muskets and bayonets",
+            "the development of a standing army"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which infantry weapons changed between c1500 and c1700. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "From Longbow to Matchlock Musket & Reload Drill",
+          "question": "Why did early modern English armies replace the longbow with muskets?",
+          "digest": "Early in the sixteenth century, English kings prized the longbow, yet firearms crossed from Europe and altered warfare . In 1595, Queen Elizabeth ordered county militias to retire bows for new muskets . Archers needed…"
+        },
+        {
+          "step": 2,
+          "title": "Combined Tactics: Pikemen & Musketeers",
+          "question": "Why did musketeers still depend on pikemen in early modern battles?",
+          "digest": "Because a musketeer stood helpless while swabbing his barrel for a minute, infantry needed bodyguards. Generals therefore teamed musketeers with heavy squares of pikemen . Carrying ash spears sixteen to eighteen feet…"
+        },
+        {
+          "step": 3,
+          "title": "Continuity & Change: Cavalry & Dragoons",
+          "question": "How did dragoons and pistol-armed cavalry differ in seventeenth-century combat?",
+          "digest": "Horsemen changed almost as drastically as foot troops. Full steel slowed horses down, so seventeenth-century cavalry wore thick leather buff coats, breastplate, backplate, and open-faced lobster-pot helmets. Early…"
+        },
+        {
+          "step": 4,
+          "title": "Flintlock Muskets, Bayonets & the Standing Army",
+          "question": "How did the flintlock, bayonet, and standing army transform war after 1660?",
+          "digest": "Three shifts reshaped late Stuart armies after 1660. First, flintlock new muskets replaced glowing ropes. A spring hammer struck flint on steel in the pan, eliminating dangerous glowing ropes and firing three shots per…"
+        },
+        {
+          "step": 5,
+          "title": "Weighing Continuity & Change Across Two Centuries",
+          "question": "What showed the greatest change—and continuity—between 1500 and 1700?",
+          "digest": "Comparing 1500 with 1700 shows sharp change from seasonal medieval levies to bayonet-armed redcoats. Feudal bows and sixteen-foot pikes vanished as William III sustained 40,000+ regulars in 1697. Armies relied on…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Humfrey Barwick Explains Why Muskets Beat Longbows (1594)",
+          "provenance": "A Breefe Discourse Concerning the Force and Effect of all Manuall Weapons of Fire by English veteran Captain Humfrey…",
+          "summary": "Give me a man who has never drawn a bow in his life, and in twenty days’ training with a musket he shall shoot straight at eighty paces, whereas a weak, hungry, or cold archer cannot draw his bow to his ear."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Re-Enacted Seventeenth-Century Dragoon & Cavalry Charge",
+          "provenance": "Modern historical re-enactment reconstruction based on surviving English Civil War buff coats, lobster helmets, and…",
+          "summary": "Living-history demonstration illustrating buff-coat English Civil War cavalry and mobile horsemen in battle array (CC BY 2.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Parliament’s Army List Notes the Disappearance of the Pike (1699)",
+          "provenance": "Adapted summary from late-Stuart War Office regimental clothing and ordnance regulations, c1699 (The National Archives,…",
+          "summary": "Whereas bayonets fitted onto sockets round the fusil barrel enable every foot soldier both to fire cleanly and to repel charging horse, pike companies are hereby reduced across our regiments."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: King Charles II’s Royal Warrant for the Guards (1661)",
+          "provenance": "Royal Treasury Warrant of King Charles II, January 1661, retained on the establishment of the Coldstream Guards and…",
+          "summary": "We hold it necessary for the peace of our kingdoms and safety of our person to continue in pay our Horse and Foot Guards, disciplined constantly under royal commission."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Seventeenth-Century Siege Cannon & Artillery Carriage Woodcut",
+          "provenance": "Seventeenth-century European military handbook engraving illustrating wheeled artillery carriages and recoil geometry.",
+          "summary": "Early seventeenth-century artillery engraving showing stronger wheeled carriages and cast barrels replacing clunky medieval iron staves (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Musketeer",
+        "Pikemen",
+        "Dragoons",
+        "Flintlock musket",
+        "Standing army",
+        "Socket bayonet",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "KT 2.2: Recruitment, Training & the New Model Army (c1500–c1700)",
+      "enquiry": "Why was the New Model Army created, and how did it change recruitment and training?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4. Explain why the New Model Army was so successful between 1645 and 1651. [12 marks]",
+          "stimulus": [
+            "promotion on merit",
+            "regular pay and strict discipline"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the training of infantry soldiers in c1350 was different from the training of the New Model Army in 1645. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Elizabethan Musters & Stuart Trained Bands",
+          "question": "How did Tudor recruitment work before the English Civil Wars?",
+          "digest": "Under Tudor Queen Elizabeth’s Militia Act (1558), county Lords Lieutenant took charge of shire readiness. From 1573, the Crown picked sturdy locals for monthly drill inside elite Trained Bands . For foreign wars,…"
+        },
+        {
+          "step": 2,
+          "title": "Deadlock & Founding the New Model Army",
+          "question": "Why did Parliament establish the New Model Army in February 1645?",
+          "digest": "By late 1644, bloody draws proved noble Parliamentary generals lacked the ruthless will to beat King Charles. Parliament passed the Self-Denying Ordinance in 1645. This law forced MPs and Lords to resign military…"
+        },
+        {
+          "step": 3,
+          "title": "Promotion on Merit & Puritan Redcoat Discipline",
+          "question": "How did leadership, pay, and discipline make the New Model Army unique?",
+          "digest": "Under Cromwell’s promotion rule—choosing merit over birth—Parliament’s New Model Army put skilled yeomen and tradesmen into officer sashes. Cromwell promoted skilled, committed men on merit ahead of noble birth, valuing…"
+        },
+        {
+          "step": 4,
+          "title": "Printed Drill Books & Religious Commitment",
+          "question": "How were New Model soldiers trained to move and shoot together?",
+          "digest": "Modern war forced New Model training of combatants into strict collective teamwork. Using illustrated printed books like Jacob de Gheyn’s Exercise of Arms , sergeants drilled companies daily so troops advanced together,…"
+        },
+        {
+          "step": 5,
+          "title": "Political Radicals & Lasting Army Legacy",
+          "question": "What was the wider legacy of the New Model Army for British history?",
+          "digest": "Turning weavers and cobblers into full-time regulars brought political shocks. When MPs tried disbanding the army in 1647 without back wages, elected soldiers argued with Cromwell at Putney for democratic votes. Later,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Early Civil War Pressing Complaint from Somerset (1643)",
+          "provenance": "Adapted from Western Counties Quarter Sessions records, 1643–44.",
+          "summary": "Constables broke down poor weavers’ doors at night to press young men for the King’s service; many threw down their coats and slipped home through muddy lanes before crossing the county border."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Oliver Cromwell Defends Merit-Based Officers (September 1643)",
+          "provenance": "Letter written by Oliver Cromwell to Sir William Spring and Suffolk Parliamentarians defending his appointment of…",
+          "summary": "I had rather have a plain, russet-coated captain that knows what he fights for, and loves what he knows, than that which you call a gentleman and is nothing else."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: New Model Army Rules Against Swearing & Plundering (1645)",
+          "provenance": "Adapted extract from Parliamentary Articles of War enforced under Sir Thomas Fairfax, Spring 1645.",
+          "summary": "No soldier shall blaspheme, swear, steal sheep, break hedges, or take free food from any countryman upon pain of riding the wooden horse, boring of the tongue, or death by martial court."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: The Souldiers Pocket Bible Issued to Troops (1643)",
+          "provenance": "London printed pocket booklet compiled August 1643 and distributed among Parliamentary troops.",
+          "summary": "Title page of The Souldiers Pocket Bible (London, August 1643), buttoned inside soldiers’ coats to stiffen morale and strict behaviour (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: An Agreement of the People — Putney Soldier Demands (1647)",
+          "provenance": "Contemporary printed political manifesto drafted by Army Agitators and Levellers, October–November 1647.",
+          "summary": "Printed 1647 title page of An Agreement of the People, drafted with New Model Army soldier representatives during the Putney Debates (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "New Model Army",
+        "Trained Bands",
+        "Self-Denying Ordinance",
+        "Ironsides",
+        "Promotion on merit",
+        "Putney Debates",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "KT 2.3: Civil War’s Impact on Civilians — Taxes, Requisitioning & Sieges, c1500–c1700",
+      "enquiry": "Why did the Civil Wars inflict heavier taxes and requisitioning on civilians than earlier wars?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "5. ‘Requisitioning and free quarter caused greater suffering for English civilians in the years 1642–51 than recruitment did.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "requisitioning and free quarter",
+            "war taxes and recruitment"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the impact of war on civilians in c1350 was similar to civilian hardship in the 1640s. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Recruitment & Compulsory Disruption at Home",
+          "question": "Why did Civil War recruitment hit English families harder than Tudor wars?",
+          "digest": "Under Tudor monarchs Henry VIII and Elizabeth, foreign fighting took place overseas, sparing English farms direct pillage. After 1642, however, English Civil War armies marched directly across home shires. Roughly one…"
+        },
+        {
+          "step": 2,
+          "title": "Unprecedented Taxation: The Assessment & Excise",
+          "question": "How did new early modern taxes fund standing wars at civilian expense?",
+          "digest": "Maintaining 22,000 New Model soldiers plus Royalist armies cost vast sums, so Parliament held rich London banks, customs ports, and wool counties to raise regular cash. In 1643, Westminster launched a weekly property…"
+        },
+        {
+          "step": 3,
+          "title": "Requisitioning, Plunder & \"Free Quarter\"",
+          "question": "How did requisitioning and free quarter burden ordinary households?",
+          "digest": "Through military requisitioning , captains forced nearby parishes to hand over carts, sheep, horses, and church roof lead sheets melted down into musket bullets. Around Oxford, Charles’s troops burned crops to supply…"
+        },
+        {
+          "step": 4,
+          "title": "Siege Devastation, Town Ruin & Clubmen Revolts",
+          "question": "How did sieges destroy towns, and why did ordinary villagers form Clubmen bands?",
+          "digest": "Over 150 town sieges reduced historic suburbs to ashes when governors cleared outer houses to give gunners clear fields of fire and deny attackers close stone cover. During Colchester’s 1648 eleven-week starving siege,…"
+        },
+        {
+          "step": 5,
+          "title": "Post-1660 Relief, Widows & the Birth of Taxation War",
+          "question": "How did the civilian burden of war shift between 1650 and 1700?",
+          "digest": "After 1650, grief lingered: maimed soldiers and thousands of war widows straining parish poor relief begged along country roads. Fortunately, once fighting ended in 1651, pitched land combat left English villages behind…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Wenceslaus Hollar’s Panorama of London Under Wartime Fortification (1647)",
+          "provenance": "Long View of London from Bankside by Czech artist Wenceslaus Hollar, engraved in Antwerp in 1647 from sketches made…",
+          "summary": "Wenceslaus Hollar’s 1647 Long View of London: the capital mobilised tens of thousands of citizens in 1643 to ring itself in earthen forts (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Parliament’s Ordnance Establishing the Excise Tax (1643)",
+          "provenance": "Parliamentary Excise Ordinance passed by John Pym and Westminster Commons, July 1643.",
+          "summary": "For the speedy payment of our armies, every barrel of strong beer sold by brewers shall pay two shillings Excise, and every pound of soap, salt, and butcher’s beef its fixed due."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Mary Moore, Colchester Civilian Inside the 1648 Siege (1648)",
+          "provenance": "Adapted diary testimony of besieged residents in Colchester, Essex, July–August 1648.",
+          "summary": "All flesh is eaten up—horses, dogs, and cats—and a pound of butter costs five shillings; we crouch in damp cellars as mortar fire shakes down neighbours’ chimneys nightly."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Dorset Clubmen Petition Protesting Both Armies (1645)",
+          "provenance": "Resolutions of the Dorset and Wiltshire Clubmen Leaders at Shaftesbury, May 1645.",
+          "summary": "We are resolved to maintain our houses, goods, and cattle against all plundering forces, whether for King or Parliament, for our barns are stripped bare by endless free quarter and unpaid warrants."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Edward Bower’s Painting of King Charles I on Trial (1649)",
+          "provenance": "Contemporary painting by Edward Bower (1649) painted from sketches made inside Westminster Hall during the King’s trial.",
+          "summary": "Edward Bower’s painting of King Charles I at his January 1649 trial in Westminster Hall after seven years of devastating civil strife (All Souls College, Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Requisitioning",
+        "Free quarter",
+        "Assessment tax",
+        "Excise tax",
+        "Clubmen",
+        "Billeting",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "KT 2.4: Case Study — The Battle of Naseby (14 June 1645)",
+      "enquiry": "Why did Parliament’s New Model Army destroy Charles I’s main field army at Naseby in 1645?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "5. ‘Oliver Cromwell’s leadership of the cavalry was the most important reason for Parliament’s victory at the Battle of Naseby (1645).’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "Oliver Cromwell’s cavalry discipline",
+            "Prince Rupert’s errors"
+          ]
+        },
+        {
+          "id": "ep_6",
+          "tariff": "12 marks",
+          "prompt": "Explain why Parliament’s New Model Army won a decisive victory at the Battle of Naseby (1645). [12 marks]",
+          "stimulus": [
+            "Oliver Cromwell and disciplined Ironsides",
+            "Prince Rupert’s cavalry indiscipline"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which cavalry were used differently at Naseby (1645) compared with Waterloo (1815) or earlier medieval battles like Agincourt (1415). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Fairfax’s Ridge, Dragoons & Opposing Numbers",
+          "question": "What advantages did Parliament hold before battle opened at Naseby?",
+          "digest": "By June 1645, King Charles I needed one clear victory against Parliament’s new force. Near Naseby on 14 June, around 9,000 veteran Royalists faced 14,000 Parliamentary troops—nearly half cavalry on both sides. Fairfax…"
+        },
+        {
+          "step": 2,
+          "title": "Rupert’s Wild Charge & Baggage Train Mistake",
+          "question": "Why did Prince Rupert’s early charge turn into a disaster for King Charles?",
+          "digest": "Uphill Royalist advances brought Parliament’s field cannon shots overshooting harmlessly above enemy heads. On the Royalist right wing, dashing Prince Rupert charged boldly against Henry Ireton’s left-wing cavalry,…"
+        },
+        {
+          "step": 3,
+          "title": "Centre Infantry Salvo & \"Push of Pike\"",
+          "question": "Why did Parliament’s infantry struggle in the centre before cavalry arrived?",
+          "digest": "Across the central crest, battle swung violently on a knife-edge. A slight ridge hid lines until thirty paces apart, forcing one volley before close combat. Musketeers swung heavy wooden musket butts like clubs…"
+        },
+        {
+          "step": 4,
+          "title": "Oliver Cromwell’s Ironsides Decide Victory",
+          "question": "How did Oliver Cromwell’s discipline at Naseby win the battle for Parliament?",
+          "digest": "While Parliament rocked at the centre, Oliver Cromwell proved at Naseby why drill beat noble recklessness. With tight knee-to-knee riding and superior numbers, his Ironsides crushed Sir Marmaduke Langdale’s northern…"
+        },
+        {
+          "step": 5,
+          "title": "Destruction of Charles I’s Army & Captured Letters",
+          "question": "What were the long-term military and political consequences of Naseby?",
+          "digest": "King Charles I escaped Naseby alive, yet his army lay broken. Around 1,000 Royalists died and 5,000 veterans surrendered—almost every trained Royalist infantryman left in England. Fairfax’s troopers also seized…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Anthony van Dyck’s Portrait ‘Charles I in Robes of State’ (1636)",
+          "provenance": "Oil painting by Sir Anthony van Dyck, 1636 (Royal Collection Trust, Public Domain).",
+          "summary": "Antoon van Dyck’s court painting of King Charles I before war: royal majesty could not overcome weak funds and divided commanders at Naseby (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Joshua Sprigge’s Battle Plan Narrative (Anglia Rediviva, 1647)",
+          "provenance": "Anglia Rediviva (1647), history of the New Model Army compiled by Fairfax’s personal chaplain Joshua Sprigge.",
+          "summary": "Colonel Okey drew out his dragoons along the left hedge, galling Prince Rupert’s flank with shot, while General Fairfax rode bare-headed through all fire to bring on the reserves."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Sir Edward Walker (Royalist) on Hand-to-Hand Combat at Naseby (1645)",
+          "provenance": "Historical Discourses by Royalist Secretary at War Sir Edward Walker, eyewitness alongside King Charles I on 14 June…",
+          "summary": "The foot on either side hardly saw each other till they were within shot, and so only made one volley; our falling in with sword and butt end of the musket did notable execution until their horse fell upon our bare flanks."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Oliver Cromwell’s Victory Dispatch to Westminster (Evening of 14 June 1645)",
+          "provenance": "Letter written on the evening of 14 June 1645 from Oliver Cromwell at Harborough to Speaker William Lenthall in London.",
+          "summary": "Honest men served you faithfully in this action; we pursued them near Leicester, taking five thousand prisoners and all their cannon and carriages. I can say this: none can rob God of the glory."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: State Manuscript Letters — Analogous Evidence of Intercepted Intelligence",
+          "provenance": "Original seventeenth-century manuscript state letter (SP 14, The National Archives), showing contemporary cursive…",
+          "summary": "Seventeenth-century handwritten Stuart intelligence letter preserved by The National Archives—illustrating how paper correspondence captured at Naseby shaped politics (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Battle of Naseby (1645)",
+        "Oliver Cromwell",
+        "Prince Rupert",
+        "Baggage train",
+        "The King’s Cabinet Opened",
+        "Sir Thomas Fairfax",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "KT 3.1: Industrialisation, Rifled Weaponry & the Decline of the Cavalry, c1700–c1900",
+      "enquiry": "How did industrialisation transform weapons, transport, and the balance of armies between 1700 and 1900?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "5. ‘Industrialisation was the main reason why warfare changed in the years c1700–c1900.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "steam-powered transport",
+            "mass production of weapons"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which army transport and supply changed between c1700 and c1900. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Industrialisation & the Mass Production of Weapons",
+          "question": "How did industrialisation transform weapons between 1750 and 1870?",
+          "digest": "Before 1800, gunsmiths filed every Brown Bess lock by hand. No two gun locks matched, so broken parts could not be swapped across rifles. Between 1750 and 1870, the impact on warfare of industrialisation ended craft…"
+        },
+        {
+          "step": 2,
+          "title": "Rifles, Bullets & Breech-Loading Rapid Fire",
+          "question": "How did rifles, new bullets, and breech-loading transform infantry combat?",
+          "digest": "Until 1850, most British soldiers still fired inaccurate smoothbore Brown Bess muskets limited to eighty yards. Specialist Baker rifles were slow to load because hammering tight balls down spiral grooves took minutes.…"
+        },
+        {
+          "step": 3,
+          "title": "Rifled Field Guns & Heavy Artillery",
+          "question": "How did field guns and heavy artillery evolve between 1700 and 1900?",
+          "digest": "Between 1700 and 1900, the impact on warfare of changes in weaponry transformed cannons fastest. At Waterloo (1815), brass field guns fired barely 1,000 yards. From 1855, William Armstrong’s field gun combined rifled…"
+        },
+        {
+          "step": 4,
+          "title": "Steam-Powered Transport & Industrial Supply",
+          "question": "How did steam transport reshape military logistics in the nineteenth century?",
+          "digest": "Napoleon’s armies still marched on foot behind horse wagons, just like medieval soldiers. Between 1840 and 1900, coal-fired steam-powered transport shattered those ocean supply limits. Iron steamships carried troops…"
+        },
+        {
+          "step": 5,
+          "title": "Composition Shift & the Decline of the Cavalry",
+          "question": "Why did the cavalry steadily decline between 1700 and 1900?",
+          "digest": "Between 1700 and 1900, the composition of the army showed both continuity and change , with foot infantry still filling three-quarters of British forces. Back at Waterloo in 1815, heavy cavalry could still shatter…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: The Royal Small Arms Factory, Enfield Lock",
+          "provenance": "Historic Victorian brick machine-shop complex built in 1855–58 beside the River Lee Navigation at Enfield, north London.",
+          "summary": "The Royal Small Arms Factory at Enfield Lock: powered by steam engines and canal barges to churn out identical rifles on industrial assembly lines (CC BY-SA 2.0)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Sir William Howard Russell Reports Rifled Firepower at Balaclava (1854)",
+          "provenance": "Dispatch to The Times by war correspondent William Howard Russell, October 1854 (adapted).",
+          "summary": "The Highlanders stood in a thin red streak tipped with a line of steel, firing their new Minié rifles with calm steadiness at distances that struck Russian horses down before a sabre ever touched a kilt."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: British War Office Inquiry on Army Transport in Crimea (1855)",
+          "provenance": "Adapted from Parliamentary McNeill-Tulloch Commission Evidence on Crimean Logistics, 1855–56.",
+          "summary": "For want of a metalled track from Balaclava port, hundreds of horses dropped dead hauling single cannon barrels up freezing mud lanes until Mr Peto’s railway engines dragged thirty tons cleanly uphill before breakfast."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Engineering Diagram of Hiram Maxim’s Automatic Gun (c1884–1911)",
+          "provenance": "Encyclopaedia Britannica (1911 edition) technical mechanical illustration of the Victorian 1884–95 Maxim recoil machine…",
+          "summary": "Technical mechanism diagram of Hiram Maxim’s 1884 water-cooled automatic machine gun, capable of 500–600 rounds a minute (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: General Redvers Buller Reports Boer Smokeless Rifles in 1899",
+          "provenance": "Adapted from British Field Despatches during the Second Boer War, December 1899.",
+          "summary": "Our cavalry trotted across open veldt seeking smoke puffs to target; not a whiff of smoke rose anywhere, yet Boer Mauser bullets swept horses down at one thousand yards from hidden kopje rocks."
+        }
+      ],
+      "vocab": [
+        "Industrialisation",
+        "Mass production of weapons",
+        "Rifles",
+        "Minié bullet",
+        "Heavy artillery",
+        "Decline of the cavalry",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "KT 3.2: Cardwell’s Army Reforms, Civilians & War Reporting, c1700–c1900",
+      "enquiry": "How did Cardwell’s reforms, newspaper reporting, and photography transform the Victorian army and public attitudes?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4. Explain why Cardwell’s reforms transformed the British Army between 1868 and 1881. [12 marks]",
+          "stimulus": [
+            "ending commission purchase",
+            "short six-year service"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which public attitudes to war were shaped differently in c1700 compared with c1900. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Volunteer Recruitment, Harsh Discipline & Purchased Ranks",
+          "question": "Why did British recruitment and leadership face criticism before 1870?",
+          "digest": "Before 1870, Britain avoided conscription and relied on volunteer recruitment . Recruiting sergeants tricked poor men into twenty-one years (later twelve years) inside grim barracks, keeping redcoat conditions…"
+        },
+        {
+          "step": 2,
+          "title": "Cardwell’s Army Reforms & Professionalisation",
+          "question": "How did Cardwell’s reforms professionalise recruitment and officer training?",
+          "digest": "War Secretary Edward Cardwell launched Cardwell’s army reforms from 1868 to 1874. He banned peacetime flogging in 1868 and ended unfair ration stoppages. His 1870 Enlistment Act created short 6-year active service…"
+        },
+        {
+          "step": 3,
+          "title": "Impact on Civilians: Indirect Tax & Imperial Shield",
+          "question": "How did the civilian experience of war shift between 1700 and 1900?",
+          "digest": "Between 1700 and 1900, mainland Britons escaped direct battles after the Battle of Culloden (1746). Harsh domestic requisitioning of family beds or horses stopped after 1700. Paid contracts and barracks out on Aldershot…"
+        },
+        {
+          "step": 4,
+          "title": "Crimean War Reporting & Roger Fenton’s Camera",
+          "question": "How did war reporting and photography alter attitudes in the Crimean War?",
+          "digest": "The growth of newspaper reporting and photography in the nineteenth century reshaped public mood. Until 1850, Britons read polished official letters weeks late. During the Crimean War, telegraph wires carried The Times…"
+        },
+        {
+          "step": 5,
+          "title": "Jingoism to Shock: Newspaper Reporting in the Boer War",
+          "question": "How did Boer War press coverage turn celebration into moral outrage?",
+          "digest": "By the Crimean and Boer Wars (1899–1902), impact on popular attitudes ran wider still. Exemplified in cheap penny papers like the Daily Mail , early Boer reporting pumped up loud street jingoism as crowds cheered…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: House of Commons Debate on Abolishing Commission Purchase (1871)",
+          "provenance": "Adapted parliamentary speech by War Secretary Edward Cardwell introducing Army Regulation reform, March 1871.",
+          "summary": "No army led by wealth instead of science can endure modern warfare; let entry to command rest on examination, merit, and regimental service rather than rich fathers’ purses."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: British Infantry Digging Trenches During the Boer War (c1900)",
+          "provenance": "Contemporary South African War photograph taken c1900 with portable press camera (IWM Q 71942).",
+          "summary": "Hand-held camera photograph showing British soldiers in khaki uniforms and sun helmets inside dug South African trenches around 1900 (IWM Q 71942, Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: William Howard Russell Exposed Crimean Winter Neglect (Dec 1854)",
+          "provenance": "Dispatch printed in The Times, 23 December 1854, by war correspondent William Howard Russell.",
+          "summary": "The men are dying down to skeletons before our eyes in ragged trousers; mountains of warm woollen coats lie rotting untouched inside Balaclava store-ships while officials wrangle over signatures."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Recruitment Poster / Testimony on Unfit Urban Volunteers (1900)",
+          "provenance": "Official Army Inspector-General Recruitment Report figures cited to the Inter-Departmental Committee on Physical…",
+          "summary": "In Manchester recruitment rooms, out of eleven thousand eager young city volunteers coming forward to serve against the Boers, eight thousand failed the basic medical test for chest size, bad teeth, or stunted legs."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Emily Hobhouse’s Report on Bloemfontein Camp (1901)",
+          "provenance": "Report of a Visit to the Camps of Women and Children in the Cape and Orange River Colonies by English campaigner Emily…",
+          "summary": "In this scorching camp sit frightened women and babies crammed in torn bell tents with foul water and barely any soap; typhoid and measles sweep through them while London papers celebrate distant glory."
+        }
+      ],
+      "vocab": [
+        "Cardwell’s army reforms",
+        "Professionalisation",
+        "Purchase of commissions",
+        "William Howard Russell",
+        "Roger Fenton",
+        "Jingoism",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "KT 3.3: Case Study — The Battle of Waterloo (18 June 1815)",
+      "enquiry": "Why did the Duke of Wellington and Prussian allies defeat Napoleon at Waterloo in 1815?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "5. ‘The arrival of foreign allies was the main reason why the Duke of Wellington won the Battle of Waterloo (1815).’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "Marshal Blücher’s Prussian army",
+            "the Duke of Wellington’s tactics"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which defensive terrain tactics at Agincourt (1415) were similar to defensive terrain tactics at Waterloo (1815). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Wellington’s Ridge & Delay by Heavy Rain",
+          "question": "How did Wellington’s ground choice and weather aid the Allied defence?",
+          "digest": "Escaping Elba in March 1815, French Emperor Napoleon rushed into Belgium to split British and Prussian forces. At Waterloo on 18 June, roughly 72,000 French veterans faced 68,000 British, Dutch, Belgian, and German…"
+        },
+        {
+          "step": 2,
+          "title": "Hougoumont, Artillery & British Cavalry Counter-Charges",
+          "question": "Why were Hougoumont and the Scots Greys charge both crucial and costly?",
+          "digest": "Napoleon began by attacking walled farmhouses along Wellington’s front. Meant as a distraction, Château d’Hougoumont still soaked up thousands of French troops after Coldstream Guards slammed its timber gates shut.…"
+        },
+        {
+          "step": 3,
+          "title": "Infantry Squares Shatter Marshal Ney’s Cavalry",
+          "question": "Why couldn’t French cavalry break Wellington’s British infantry squares?",
+          "digest": "Seeing wounded carts move back at four o’clock, Marshal Michel Ney thought Wellington was retreating. Ney attacked without infantry or close horse-artillery to blast open the squares, hurling 9,000 horsemen blindly…"
+        },
+        {
+          "step": 4,
+          "title": "La Haye Sainte Crisis, Prussians & Imperial Guard",
+          "question": "How did Allied endurance and Prussian arrival defeat Napoleon’s Imperial Guard?",
+          "digest": "Crisis hit the Allied centre at 6pm when brave riflemen at La Haye Sainte farm ran out of ammunition and withdrew, bringing French cannon close. Yet Prussian Field Marshal Gebhard von Blücher slammed 48,000 troops into…"
+        },
+        {
+          "step": 5,
+          "title": "Wellington’s Verdict, Cost & Waterloo’s Place in History",
+          "question": "Which factors weighed heaviest in explaining the outcome of Waterloo (1815)?",
+          "digest": "Dawn after 18 June 1815 revealed roughly 50,000 total casualties killed or wounded across two square miles. Forced to abdicate and exiled permanently by Britain to distant St Helena, Napoleon left Europe at peace.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Jacques-Louis David’s Portrait of Emperor Napoleon Bonaparte",
+          "provenance": "Oil painting by French court artist Jacques-Louis David (1812), illustrating Emperor Napoleon prior to his final…",
+          "summary": "Jacques-Louis David’s portrait of Emperor Napoleon: tired, overconfident, and handicapped by sick generals at Waterloo in June 1815 (NGA, Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Ensign Rees Gronow Describes Life Inside a Waterloo Square (1815)",
+          "provenance": "Reminiscences of Captain Rees Howell Gronow of the First Foot Guards, fighting inside Wellington’s Waterloo squares on…",
+          "summary": "We formed square instantly; round and round rode those gigantic steel French cuirassiers shouting threats, yet not one man flinched or fired wildly before officers gave the order—when our volley cracked, horses and steel men went tumbling down together."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Elizabeth Butler’s Painting of the 28th Foot in Square at Quatre Bras (1875)",
+          "provenance": "Victorian historical oil painting by Elizabeth Thompson (Lady Butler), exhibited 1875 after careful interviews with…",
+          "summary": "Elizabeth Butler’s 1875 painting of the 28th Gloucestershire Regiment forming square during the Waterloo campaign in June 1815 (National Gallery of Victoria, Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Prussian Field Marshal Blücher’s Letter Pledging Support (17 June 1815)",
+          "provenance": "Message sent by Prussian Field Marshal Gebhard Leberecht von Blücher on night of 17 June 1815 following Ligny defeat…",
+          "summary": "I am coming—though bruised and seventy-two, I shall lead my Prussians tomorrow morning with not merely two corps, but my entire army through the mud to strike Bonaparte’s flank."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Duke of Wellington’s Immediate Letter to Lady Frances Webster (19 June 1815)",
+          "provenance": "Letter spoken and recorded from the Duke of Wellington on 19 June 1815 (and conversation with Thomas Creevey in…",
+          "summary": "I have never fought such a battle; the loss of poor friends weighs heavy upon me—it has been a damned serious business, a damned nice thing—the nearest-run thing you ever saw in your life."
+        }
+      ],
+      "vocab": [
+        "Battle of Waterloo (1815)",
+        "Duke of Wellington",
+        "Reverse slope",
+        "Infantry square",
+        "Hougoumont",
+        "Marshal Blücher",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "KT 3.4: Case Study — The Battle of Balaclava (25 October 1854)",
+      "enquiry": "Why did Balaclava (1854) bring both triumph and the tragic Charge of the Light Brigade?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "5. ‘Lord Raglan’s poor command was the main reason for the outcome of the Battle of Balaclava (1854).’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "Lord Raglan’s written orders",
+            "topography and rival commanders"
+          ]
+        },
+        {
+          "id": "ep_6",
+          "tariff": "12 marks",
+          "prompt": "Explain why Edward Cardwell’s army reforms (1868–74) transformed recruitment and training in the British army. [12 marks]",
+          "stimulus": [
+            "purchase of officer commissions",
+            "Crimean war reporting by W.H. Russell"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which cavalry fared differently at Naseby (1645) compared with the Battle of Balaclava (1854). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Supply Port Danger & Lord Raglan’s Divided High Ground",
+          "question": "Why was Balaclava vital, and how did terrain hamper Lord Raglan?",
+          "digest": "In 1854, Britain and France joined Turkey to besiege Russia’s naval base at Sevastopol. Balaclava was Britain’s narrow supply port feeding troops besieging Sevastopol with every biscuit and shell. On 25 October 1854,…"
+        },
+        {
+          "step": 2,
+          "title": "The \"Thin Red Line\" & Heavy Brigade Victories",
+          "question": "Why did British foot and Heavy Cavalry stop Russia’s morning attacks?",
+          "digest": "Morning fighting began badly when Russians overran Turkish redoubts atop Causeway Heights and began hauling away British naval guns. Charging toward Balaclava supply port came Russian horse, blocked by Campbell’s 93rd…"
+        },
+        {
+          "step": 3,
+          "title": "Lord Raglan’s Ambiguous Order & Rival Generals",
+          "question": "How did poor leadership and unclear orders cause the Charge?",
+          "digest": "The tragic Charge sprang from wealthy family purchase of aristocratic commissions rather than merit exams. Cavalry Chief Lord Lucan and Light Brigade leader Lord Cardigan were untrained brothers-in-law who hated each…"
+        },
+        {
+          "step": 4,
+          "title": "The Charge of the Light Brigade Into Russian Crossfire",
+          "question": "What happened during the Charge of the Light Brigade down North Valley?",
+          "digest": "Leading the Charge of the Light Brigade down North Valley, Lord Cardigan guided around 670 riders into a 1.25-mile crossfire gauntlet. Russian artillery and riflemen fired directly from both left and right ridges plus…"
+        },
+        {
+          "step": 5,
+          "title": "Outcome, Blame & Impact on Reform and Attitudes",
+          "question": "What was Balaclava’s outcome, and why did it shake old leadership?",
+          "digest": "Tactically, the Battle of Balaclava (1854) ended in stalemate. Britain saved Balaclava port to feed its army, while Russia held Causeway Heights and paved roads. Later, Alfred Tennyson immortalised troopers’ obedience…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Trooper George Loy Smith Remembers the Heavy Brigade Victory (1854)",
+          "provenance": "A Victorian Soldier’s Reminiscences by Sergeant George Loy Smith, 11th Hussars / Heavy Brigade witness (adapted).",
+          "summary": "When our Heavy Brigade bugles blew uphill into three times our weight of grey-coated Russians, the crash of steel on helmets roared loud as ironworks; in eight minutes their proud horsemen tumbled downhill broken."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Lord Raglan’s Exact Written Fourth Order (25 October 1854)",
+          "provenance": "Original handwritten order drafted by General Airey on Lord Raglan’s instruction atop Sapouné Ridge, 25 October 1854…",
+          "summary": "Lord Raglan wishes the cavalry to advance rapidly to the front, follow the enemy, and try to prevent the enemy carrying away the guns. Troop horse-artillery may accompany. French cavalry is on your left. Immediate."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Portrait of Light Brigade Leader Lord Cardigan",
+          "provenance": "Formal aristocratic portrait painted c1855 by Victorian society artist Sir Francis Grant.",
+          "summary": "Sir Francis Grant’s portrait of James Brudenell, 7th Earl of Cardigan, whose wealthy aristocratic status bought his command before Balaclava (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Times Dispatch Calling for Inquiry (14 November 1854)",
+          "provenance": "Editorial and report adapted from The Times following William Howard Russell’s Balaclava coverage, November 1854.",
+          "summary": "If only the splendid courage of British dragoons had been matched by staff heads above them; the nation weeps not for soldiers lacking heart, but asks sternly why no one spoke clear English from the ridge."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: William Simpson’s Lithograph ‘Embarkation of the Sick at Balaclava’ (1855)",
+          "provenance": "Contemporary lithograph drawn on location in Crimea by Scottish war artist William Simpson, published in London in 1855.",
+          "summary": "William Simpson’s eyewitness lithograph of sick and shivering soldiers awaiting ships at Balaclava docks after the autumn battles of 1854 (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Battle of Balaclava (1854)",
+        "Lord Raglan",
+        "Thin Red Line",
+        "Heavy Brigade",
+        "Charge of the Light Brigade",
+        "Purchase of commissions",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_13",
+      "index": 12,
+      "title": "KT 4.1: Modern Weapons, Specialised Corps & 21st-Century Guerrilla Warfare, c1900–present",
+      "enquiry": "How did new technology, specialised logistics, and 21st-century guerrilla enemies transform modern British warfare?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "5. ‘High-tech weaponry transformed warfare completely between 1900 and the present day.’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "aircraft and radar",
+            "twenty-first-century guerrilla warfare"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the composition of the British Army in c1900 was different from c2000. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Machine Guns, Tanks, Chemical Weapons & Aircraft",
+          "question": "How did machine guns, tanks, gas, and aircraft reshape modern battles?",
+          "digest": "By 1914, modern weapons turned open battlefields deadly. A single Vickers machine gun fired around 500 bullets a minute, scything upright footmen across no-man’s-land. From 1915, chemical weapons —chlorine and mustard…"
+        },
+        {
+          "step": 2,
+          "title": "Logistics Corps, Motor Transport & Bomb Disposal Units",
+          "question": "Why did army composition shift to logistics corps and bomb disposal?",
+          "digest": "Tracking composition of the army since 1900 shows horse cavalry vanished into tanks while support branches outnumber fighters. Motor vehicles, jets, and rapid artillery demand ceaseless fuel, spare parts, food, and…"
+        },
+        {
+          "step": 3,
+          "title": "Radar, Jet Aircraft & Nuclear Weapons",
+          "question": "How did radar and nuclear weapons reshape military strategy after 1939?",
+          "digest": "From 1939 onward, radio waves and jet engines altered battle strategy. Britain’s coastal Chain Home radar tracked incoming German bombers in 1940, letting outnumbered Spitfires intercept cleanly. Soon control of…"
+        },
+        {
+          "step": 4,
+          "title": "Computerised High-Tech Warfare & Unmanned Drones",
+          "question": "How has computerised high-tech warfare changed how Britain fights since 1990?",
+          "digest": "Since 1990, microprocessors revolutionised how Britain fights through computerised high-tech warfare . Night-vision optics, GPS maps, body armour, and live digital comms connect squads to HQ, while Stealth bombers’…"
+        },
+        {
+          "step": 5,
+          "title": "Limits of Tech: Dealing With 21st-Century Guerrilla Warfare",
+          "question": "Why did high-tech superpowers struggle with 21st-century guerrilla war?",
+          "digest": "Despite satellites and stealth jets, dealing with guerrilla warfare in the twenty-first century during post-invasion insurgencies blunted high-tech edge in urban streets. Open mass formations would be wiped out swiftly…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: British Mark IV Tank Engineer Reflects on 1917 Trench Trials",
+          "provenance": "Adapted memoir from a Royal Tank Corps driver attached to heavy tank trials on the Western Front, 1917.",
+          "summary": "Inside the roaring steel hull it reached fifty degrees Celsius, breathing petrol fumes and cordite smoke until crews vomited—yet German wire flattened like dry grass beneath our tracks and infantry walked cleanly behind us."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Allied Motor Supply Column Advancing in Normandy (1944)",
+          "provenance": "Official War Office photograph by British Army Film and Photographic Unit, Normandy, July 1944 (IWM B 8146).",
+          "summary": "British Army motor supply trucks rolling down French lanes beneath aerial support fighters in 1944, highlighting modern mechanised logistics (IWM B8146, Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Operation Trinity Atomic Test Fireball, July 1945",
+          "provenance": "Official United States Manhattan Project photograph taken 16 July 1945 during the Trinity atomic test.",
+          "summary": "First nuclear test fireball at Alamogordo, New Mexico (16 July 1945): unleashing energy that altered global deterrence for good (US Gov, Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: RAF Pilot Describes Channel Radar Guidance in 1940",
+          "provenance": "Adapted wartime recollection of an RAF Fighter Command squadron leader during the Battle of Britain, August–September…",
+          "summary": "Without Chain Home plots coming down the radio headset telling us exactly twenty thousand feet over Dover, our Spitfires would have patrolled empty mist till fuel ran dry while bombers flattened London unseen."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: British Army Bomb Disposal Officer in Helmand / Iraq (2007)",
+          "provenance": "Adapted eyewitness interview with a Royal Logistic Corps Ammunition Technical Officer serving on 21st-century EOD…",
+          "summary": "You sit sweating inside forty kilos of Kevlar suit crawling slowly toward an old Russian mortar shell wired to two Nokia phones under tarmac—high-tech stealth jets overhead cannot find what lies buried two inches under village dust."
+        }
+      ],
+      "vocab": [
+        "Logistics corps",
+        "Specialised bomb disposal units",
+        "Chemical weapons",
+        "Nuclear weapons",
+        "Radar",
+        "Guerrilla warfare",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_14",
+      "index": 13,
+      "title": "KT 4.2: Conscription, Women, Conscientious Objectors & Home Fronts, c1900–present",
+      "enquiry": "Why did twentieth-century \"Total War\" pull all British civilians—including women and Conscientious Objectors—directly into wartime life?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4. Explain why British civilians felt the impact of warfare so strongly during the years c1900–present. [12 marks]",
+          "stimulus": [
+            "conscription and Home Front organisation",
+            "fear of nuclear war post-1945"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which attitudes to Conscientious Objectors changed between the First World War and the Second World War. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Conscription, National Service & Back to a Professional Army",
+          "question": "Why did Britain use conscription, National Service, and end it in 1960?",
+          "digest": "Britain kept a traditional dislike of compulsory state drafts until volunteer recruiting dried up after heavy losses in 1915. Parliament reacted by introducing conscription in January 1916. Ahead of WWII in 1939,…"
+        },
+        {
+          "step": 2,
+          "title": "The Recruitment of Women in War & Combat",
+          "question": "How did the recruitment of women change British warfare between 1914 and today?",
+          "digest": "From 1914 onward, male frontline shortages transformed the recruitment of women cleanly across non-combat corps and munitions factories. Over 900,000 \"munitionettes\" filled artillery shells in dangerous TNT factories,…"
+        },
+        {
+          "step": 3,
+          "title": "Conscientious Objectors: Changing Public & Legal Attitudes",
+          "question": "How and why did attitudes to Conscientious Objectors change between WWI and WWII?",
+          "digest": "Attitudes to Conscientious Objectors shifted sharply between world wars. In 1916, around 16,500 \"conchies\" received white feathers in streets and faced hostile military tribunals. Unyielding \"absolutists\" were sent to…"
+        },
+        {
+          "step": 4,
+          "title": "Organising Home Fronts & Cold War Fear of Nuclear War",
+          "question": "How did Home Front rule and nuclear fear alter British life after 1914?",
+          "digest": "Total War blurred lines between troops and civilians. The organisation of a Home Front during the First and Second World Wars began with the 1914 Defence of the Realm Act (DORA). Food rationing arrived because German…"
+        },
+        {
+          "step": 5,
+          "title": "Propaganda, Censorship & Modern War Reporting",
+          "question": "How have war reporting, propaganda, and censorship shaped attitudes?",
+          "digest": "From 1914 to 1945, survival hardened the government use of censorship and propaganda in wartime. Officials withheld gloomy casualty totals and staged upbeat films and posters to stop panic and keep recruits flowing,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Munitions Worker Lilian Miles Recalls WWI Shell Filling (1917)",
+          "provenance": "Oral testimony collected from former Woolwich Arsenal and Chilwell munitions workers (Imperial War Museums Sound…",
+          "summary": "Our skin and hair turned bright yellow like canaries from handling poisonous TNT powder twelve hours a day; two girls went blind from chemical dust, yet my family needed the three pounds weekly wages badly."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: WWI Conscientious Objectors Breaking Granite at Dyce Work Camp (1916)",
+          "provenance": "1916 archival group photograph taken at Dyce Home Office Work Centre near Aberdeen where ~250 COs broke stone in harsh…",
+          "summary": "Group photograph of First World War Conscientious Objectors drafted into punitive stone-quarrying at Dyce Camp, Aberdeenshire, 1916 (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Cold War Civil Defence Booklet — Protect and Survive (1980)",
+          "provenance": "Central Office of Information pamphlet prepared 1976–80 for nationwide distribution if nuclear conflict threatened…",
+          "summary": "Cover of the British Government’s Cold War civil-defence booklet Protect and Survive (1980), intensifying deep post-1945 fear of nuclear war (OGL v3.0)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Defence Regulation 27 — WWI Home Front Censorship (1914)",
+          "provenance": "Regulation 27 of the Defence of the Realm Act (DORA), issued August 1914 (The National Archives / Statute Law).",
+          "summary": "No person shall by word of mouth or in writing spread false reports or publish statements likely to prejudice His Majesty’s forces, cause disaffection, or weaken recruiting across the realm."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Embedded Journalist Criticism During 2003 Iraq Reporting",
+          "provenance": "Adapted from a 2004 British Journalism Review analysis comparing 2003 Iraq War media coverage with 20th-century wars.",
+          "summary": "With satellite dishes beaming live green night-vision fire directly from Baghdad hotels while independent reporters share armoured vehicles with British soldiers, Downing Street cannot censor casualty grief as Churchill’s ministers once did."
+        }
+      ],
+      "vocab": [
+        "Conscription",
+        "National Service",
+        "Conscientious Objectors",
+        "Home Front",
+        "Censorship",
+        "Propaganda",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_15",
+      "index": 14,
+      "title": "KT 4.3: Case Study — The Western Front & Battle of the Somme (1916)",
+      "enquiry": "Why was the Battle of the Somme (1916) so deadly, and was General Haig to blame?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks + 4 SPaG",
+          "prompt": "5. ‘Failure to cut German barbed wire and dugouts was the main reason for the high British casualties on the first day of the Somme (1916).’ How far do you agree? Explain your answer. [16 marks + 4 marks SPaG]",
+          "stimulus": [
+            "the seven-day bombardment",
+            "General Haig’s tactics"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which the British experience of infantry battle at Waterloo (1815) was different from the Battle of the Somme (1916). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Western Front, Trench Warfare & War of Attrition",
+          "question": "Why had Western Front trench warfare settled into a war of attrition by 1916?",
+          "digest": "By late 1914, along the Western Front , machine guns and rapid artillery halted open movement, forcing armies underground into 400 miles of trenches. Strategy shifted into a war of attrition —slowly wearing away the…"
+        },
+        {
+          "step": 2,
+          "title": "Why the Week-Long Bombardment & Day One Failed",
+          "question": "Why did 1 July 1916 become the bloodiest day in British military history?",
+          "digest": "Confident his artillery would clear no-man’s-land before 1 July 1916, Haig ordered a seven-day barrage of 1.7 million shells. Yet roughly 30% were faulty duds, most were light shrapnel, and German bunkers sat 30ft…"
+        },
+        {
+          "step": 3,
+          "title": "Adapting Mid-Battle: Creeping Barrage & First Tanks",
+          "question": "How did British tactics and weaponry evolve during the later months of the Somme?",
+          "digest": "Shocked by July’s slaughter on the Somme, British commanders adapted tactics between July and November 1916. Instead of slow straight walking lines, assault platoons moved flexibly using light Lewis machine guns and…"
+        },
+        {
+          "step": 4,
+          "title": "The Role of General Haig at the Somme",
+          "question": "Why do historians disagree fiercely over the role of General Haig at the Somme?",
+          "digest": "With 420,000 British Somme casualties gained for barely six miles (approx 10 km) forward by November 1916, General Haig stirred fierce debate over the causes of outcome of the Somme. Critics say he maintained rigid…"
+        },
+        {
+          "step": 5,
+          "title": "Home Front Shock & Somme’s Strategic Legacy",
+          "question": "How did the Somme affect British civilians and later WWI warfare?",
+          "digest": "Shocking Pals lists and cinematic film tore innocent Edwardian myths to shreds after 1 July wiped out dozens of young men from single streets inside hometown Pals battalions. Around 20 million Britons saw real…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Captain A.J. Insall on the Hawthorn Ridge Mine (7:20am, 1 July 1916)",
+          "provenance": "Account of British front-line observer Captain A.J. Insall (filmed alongside Geoffrey Malins at Beaumont-Hamel on 1…",
+          "summary": "Ten whole minutes before zero hour the earth under Beaumont-Hamel rose like a black mountain; we cheered wildly, not realising that those ten wasted minutes let every German soldier below dash cleanly up to occupy the crater edge before our boys left trenches."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Sergeant Charles Bartram’s Letter on the First Minute Over the Top (July 1916)",
+          "provenance": "Adapted testimony of a British NCO serving in Kitchener’s New Army at Beaumont-Hamel / Serre sector on 1 July 1916.",
+          "summary": "We walked straight out into hell; our bombardment was supposed to have cut every wire strand, yet we found ten yards of untouched rusted barbs while German machine guns popped up fresh from thirty-foot caves."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Supply Water Cart & Fallen Horse in Western Front Mud (1917)",
+          "provenance": "Official Western Front photograph captured by British Army War Office photographers at St Eloi during the Third Battle…",
+          "summary": "British troops beside a horse-drawn water cart whose horse has slipped off a brushwood track into axle-deep mud at St Eloi (August 1917): mud crippled supply lines on both the Somme and Passchendaele (IWM Q 5943, Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: General Haig’s Diary Defending Somme Pressure (July–Nov 1916)",
+          "provenance": "Adapted from Field Marshal Sir Douglas Haig’s private field diary entries during the Battle of the Somme, 1916…",
+          "summary": "Our brave divisions must press forward steadily through autumn mud; the French cry bitterly at Verdun that every German cannon dragged north saves Paris, and captured German papers reveal enemy divisions are melting away."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Accrington Mother Reads Pals Telegrams in Local Paper (July 1916)",
+          "provenance": "Adapted from Lancashire local town testimonies recording the summer 1916 impact on the Accrington Pals community.",
+          "summary": "Up and down our terrace blinds were pulled shut at every fourth front door; mothers stood weeping on cobbles holding matching yellow War Office telegrams for boys who had volunteered together at the town hall."
+        }
+      ],
+      "vocab": [
+        "Western Front",
+        "War of attrition",
+        "Battle of the Somme (1916)",
+        "General Haig",
+        "Creeping barrage",
+        "Pals battalions",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_16",
+      "index": 15,
+      "title": "KT 4.4: Case Study — The Iraq War (2003)",
+      "enquiry": "How did high-tech warfare win the 2003 Iraq invasion swiftly yet struggle in occupation?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "4. Explain why British and allied forces achieved a rapid military outcome in the Iraq War (2003). [12 marks]",
+          "stimulus": [
+            "precision high-tech weaponry",
+            "surveillance techniques"
+          ]
+        },
+        {
+          "id": "ep_6",
+          "tariff": "12 marks",
+          "prompt": "Explain why British society was impacted so profoundly by warfare between 1914 and 1945. [12 marks]",
+          "stimulus": [
+            "recruitment of women",
+            "rationing and enemy air raids"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "3. Explain one way in which British command and communications at Balaclava (1854) were different from the Iraq War (2003). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Context & Britain’s Operation Telic Into Southern Iraq",
+          "question": "Why did Britain invade Iraq in 2003, and what role did British forces take?",
+          "digest": "In March 2003, US President Bush and Prime Minister Tony Blair invaded Iraq without a new UN vote. Claiming Saddam Hussein hid Weapons of Mass Destruction (WMD), allies deployed around 250,000 US troops and 46,000…"
+        },
+        {
+          "step": 2,
+          "title": "\"Shock and Awe\": Stealth, GPS Bombs & Precision Power",
+          "question": "How did high-tech weaponry produce \"Shock and Awe\" during March 2003?",
+          "digest": "Opening \"Shock and Awe\" on 20 March delivered intense opening precision strikes using stealth planes and Tomahawk missiles to blind Baghdad’s command. Over 65% of bombs dropped were laser- or GPS-guided, up sharply from…"
+        },
+        {
+          "step": 3,
+          "title": "Surveillance Satellites, Unmanned Drones & Real-Time Comms",
+          "question": "How did modern surveillance techniques secure Coalition dominance in 2003?",
+          "digest": "Coalition victory owed just as much to surveillance techniques . During raging sandstorms, radar and orbital sensors tracked Iraqi tank convoys straight through dust to direct GPS bombs. Above highways, unmanned…"
+        },
+        {
+          "step": 4,
+          "title": "Outcome Trap: Guerrilla Insurgency & Urban Strife",
+          "question": "Why did high-tech victory turn into bitter post-war insurgency after May 2003?",
+          "digest": "Securing peace after May 2003 proved far harder. Inspectors found zero active Weapons of Mass Destruction, ruining trust. Worse, US officials disbanded Iraq’s 400,000-man army overnight, turning angry armed soldiers…"
+        },
+        {
+          "step": 5,
+          "title": "Iraq 2003 Verdict & Lessons for Modern Warfare",
+          "question": "What were the main outcomes and lasting lessons of the 2003 Iraq War?",
+          "digest": "Weighing the reasons for its outcome splits the 2003 Iraq War cleanly: a brilliant 21-day high-tech conventional invasion victory followed by a messy 6-year guerrilla occupation. Precision high-tech weaponry and…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Stop the War Anti-Iraq Demonstration in Central London (15 Feb 2003)",
+          "provenance": "Contemporary protest photograph taken in central London on 15 February 2003 during the global anti-war demonstration.",
+          "summary": "Over one million citizens protesting in central London on 15 February 2003 ahead of the Iraq invasion—the largest public demonstration in British history (CC BY 2.0)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: US-UK Briefing on GPS-Guided Precision Strikes (March 2003)",
+          "provenance": "Adapted from US Central Command and UK Ministry of Defence Operations Briefings, Late March 2003.",
+          "summary": "Even through dense desert sandstorms blinding helicopter pilots, orbiting satellites transmitted coordinates cleanly to bombers dropping two-thousand-pound JDAM GPS weapons directly onto Republican Guard armour without hitting nearby mosques or schools."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Tracked Bomb-Disposal Robot Inspecting an Iraq Roadside IED (c2005)",
+          "provenance": "Official Coalition DoD field photograph showing tracked EOD robotics in Iraq, c2005.",
+          "summary": "Remote-controlled Explosive Ordnance Disposal (EOD) robot inspecting suspected IED traps: keeping human specialists safely clear during guerrilla insurgencies (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: British Sergeant Patrol Testimony in Basra City (2006)",
+          "provenance": "Adapted interview recollection from a British infantry NCO deployed on two tours in Basra Province, 2003–06.",
+          "summary": "Taking Basra took three weeks in Challenger tanks wearing soft berets; keeping order took years of sleepless patrols where every pile of rubbish beside cracked sewage drains could hide an armour-piercing roadside bomb."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Sir John Chilcot’s Inquiry Verdict on Post-War Planning (2016)",
+          "provenance": "Adapted summary from The Report of the Iraq Inquiry (Chilcot Report), published by UK Cabinet Office, July 2016 (OGL…",
+          "summary": "The Coalition possessed massive high-tech conventional military superiority to topple Saddam Hussein swiftly, yet preparations for post-conflict reconstruction, civilian order, and rising insurgency were wholly inadequate."
+        }
+      ],
+      "vocab": [
+        "Iraq War (2003)",
+        "Operation Telic",
+        "High-tech weaponry",
+        "Surveillance techniques",
+        "Shock and Awe",
+        "Chilcot Inquiry",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_17",
+      "index": 16,
+      "title": "KT 5.1: Target London — Capital Role, Docks & 1939 Preparations",
+      "enquiry": "Why was London a prime target in 1939, and how well did Britain prepare citizens?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "2(a). Study Sources B and C. How useful are Sources B and C for an enquiry into preparations to safeguard the population of London in 1939–40? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "2 Marks (3 Mins)",
+          "prompt": "1(a) Describe one feature that made East London docks especially vulnerable to air attack in 1940. [2 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+          "prompt": "1(a) Describe one feature of plans for evacuation from London in 1939. [2 marks] 1(b) Describe one feature of Anderson shelters and civil precautions issued before bombing hit London. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "National Government & Target Significance",
+          "question": "Why did London’s role in government make it a prime target?",
+          "digest": "On 3 September 1939, air-raid theorists warned bombers would always get through and destroy cities swiftly. Nowhere concentrated power like London. As the seat of national government , Westminster held Parliament,…"
+        },
+        {
+          "step": 2,
+          "title": "Port, Industrial Centre & Accessibility for German Bombers",
+          "question": "Why did East End industry heighten London’s exposure after June 1940?",
+          "digest": "East of Tower Bridge stretched East End docks (Stepney, Poplar, and West Ham), mills, and war factories. Handling 40%+ (nearly half of UK seaborne imports), London’s importance as a port and industrial centre fed the…"
+        },
+        {
+          "step": 3,
+          "title": "Implementation of Plans for Evacuation",
+          "question": "How well did Britain’s 1939 evacuation plans safeguard London’s children?",
+          "digest": "Officials launched the implementation of plans for evacuation (Operation Pied Piper) on 1 September 1939 as ongoing measures to safeguard the population. More than 600,000 Londoners (out of around 1.5 million…"
+        },
+        {
+          "step": 4,
+          "title": "Anderson Shelters, Gas Masks & Civil Precautions",
+          "question": "What were the strengths and limits of Anderson shelters and gas masks?",
+          "digest": "Alongside evacuation, Air Raid Precautions equipped those staying put. Councils issued 38 million rubber gas masks nationwide, though poison gas stayed unused. Overhead, barrage balloons blocked low dive-bombing planes…"
+        },
+        {
+          "step": 5,
+          "title": "London on the Eve of Black Saturday",
+          "question": "How ready was London when German bombers targeted docks in September 1940?",
+          "digest": "To guard gardenless streets, councils built brick pavement \"surface shelters,\" yet shoddy lime mortar cracked easily and looked fragile next to falling bombs. Strict Blackout darkness also caused fatal traffic accidents…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Wapping Boy \"Dead End Kids\" Resident Explains Why He Stayed (1940)",
+          "provenance": "Adapted testimony reflecting working-class East End teenagers (\"Dead End Kids\") interviewed by Mollie Panter-Downes in…",
+          "summary": "My mum wouldn’t let us go away to strangers down in Devon after my brother came back crying with chilblains; anyway, who would help Dad rescue our street furniture and put out small incendiaries along Wapping docks?"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Poplar Council Air Raid Precautions Report on Surface Shelters (Aug 1940)",
+          "provenance": "Adapted extract from Poplar Borough Council Civil Defence Committee Minutes, August 1940 (Tower Hamlets Local History…",
+          "summary": "Because clay soil beside Victoria Docks lies barely two feet above groundwater, three hundred Anderson shelters in South Poplar have filled knee-deep with water; meanwhile street surface shelters made with salty lime-mortar crumble easily."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Evacuee Peggy Terry Recalls Arrival in Rural Oxfordshire (Sept 1939)",
+          "provenance": "Personal oral account recalled decades later by London evacuee Peggy Terry (adapted from Imperial War Museums Sound…",
+          "summary": "We stood lined up along the village hall wall while rich ladies walked down eyeing us like cattle at market, choosing clean tall girls first while we little East End sisters clung tight together terrified we’d be split up."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: London Schoolchildren Wearing Gas Masks Outside a Blast-Damaged School (c1940)",
+          "provenance": "Wartime Civil Defence photograph documenting gas-mask drills at a London school after air-raid blast damage (Imperial…",
+          "summary": "London pupils and a teacher wearing full gas masks as they file out past shattered windows and a brick ground-floor blast wall during wartime drills (IWM, Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Ministry of Health \"Don’t Do It, Mother!\" Evacuation Poster (1940)",
+          "provenance": "Official UK Ministry of Health / Ministry of Information lithograph poster distributed across London, early 1940.",
+          "summary": "Ministry of Health propaganda poster begging parents not to bring evacuated children back into London once Phoney War boredom set in (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Evacuation",
+        "Phoney War",
+        "Anderson shelters",
+        "Gas masks",
+        "Port & industrial centre",
+        "Blackout",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_18",
+      "index": 17,
+      "title": "KT 5.2: Nature of Attacks — Black Saturday, Incendiaries & the Deptford V2 (1940–45)",
+      "enquiry": "How did bombing attacks on London evolve from Black Saturday (1940) to the Deptford V2 (1944)?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "2(a). Study Sources A and C. How useful are Sources A and C for an enquiry into the scale of devastation and public reaction to London bomb attacks between 1940 and 1945? Explain your answer, using Sources A and C and your knowledge of the historical context.…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "2 Marks (3 Mins)",
+          "prompt": "1(a) Describe one feature of the V2 attack on Deptford (1944). [2 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+          "prompt": "1(a) Describe one feature of the Black Saturday air raid on London (1940). [2 marks] 1(b) Describe one feature of the problems civilians faced dealing with incendiaries in London (1940–41). [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Black Saturday & Attacks on the East End Docks",
+          "question": "Why was Black Saturday (7 September 1940) such a turning point for East London?",
+          "digest": "Saturday 7 September 1940 dawned warm before changing London forever. Hermann Göring sent 348 German bombers and over 600 fighters straight onto the docks and industries of the East End, igniting blazing Stepney and…"
+        },
+        {
+          "step": 2,
+          "title": "Types of Bomb & Problems Dealing With Incendiaries",
+          "question": "Why did incendiary bombs prove especially hard to stop during 1940–41 raids?",
+          "digest": "German bombers paired two deadly types of bomb used in 1940–41. Huge high-explosive bombs and drifting parachute mines detonated right above rooftops, flattening whole streets via massive surface blast waves and…"
+        },
+        {
+          "step": 3,
+          "title": "The \"Baby Blitz\" & Unmanned V1 Flying Bombs",
+          "question": "Why did 1944 V1 flying bombs unnerve Londoners differently from 1940–41 raids?",
+          "digest": "After 1940–41 Blitz raids eased in May 1941, Hitler hit back with the early 1944 \"Little Blitz.\" One week after D-Day in June 1944, unmanned pilotless V1 \"Doodlebug\" flying bombs unnerved Londoners far differently from…"
+        },
+        {
+          "step": 4,
+          "title": "Supersonic V2 Rockets & the Deptford Attack (1944)",
+          "question": "Why were V2 rockets—like the 1944 Deptford attack—impossible to stop?",
+          "digest": "From 8 September 1944, V2 rockets plunged down vertically from space at 3,500 mph—faster than sound and fighter speed. No warning sirens sounded at all—impact happened silently before its boom arrived. Attacks ended…"
+        },
+        {
+          "step": 5,
+          "title": "Scale of Attack & Extent of Devastation Across London",
+          "question": "What was the total scale of physical devastation inflicted on London by 1945?",
+          "digest": "Across five years of raids from 1940 to 1945, the scale of attack and extent of devastation left over 30,000 Londoners dead and more than 50,000 injured. Bombs damaged over one million homes, demolishing around 116,000…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Auxiliary Firefighter Len Reynolds Recalls Black Saturday (7 Sept 1940)",
+          "provenance": "Adapted eyewitness memoir of Auxiliary Fire Service fireman at Surrey Commercial Docks on 7 September 1940.",
+          "summary": "The whole sky east of Tower Bridge glowed copper-red; Surrey Docks timber yards roared like volcanoes while burning pepper, boiling sugar, and flaming paint drums ran down gutters—we gripped hoses on bare brick walls with water pressure failing."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: London County Council Bomb Damage Statistics Summary (1945)",
+          "provenance": "Adapted from London County Council Chief Architect’s Official Bomb Damage Survey Statistics, 1945 (London Metropolitan…",
+          "summary": "Total high-explosive bombs recorded inside London Region: 29,890; V1 flying bombs hitting area: 2,419; V2 rockets recorded: 517; houses completely demolished or damaged beyond repair: over 116,000, with 1,000,000+ damaged less severely."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: South-East London ARP Workers Serving Tea After Night Raid (1940)",
+          "provenance": "Ministry of Information official photograph taken in a South-East London basement shelter, autumn 1940 (IWM D 1623).",
+          "summary": "ARP wardens handing tea and buns to South-East London shelterers inside a cellar after a 1940 raid, balancing night terror with neighbourly grit (IWM D1623, Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Thirteen-Year-Old June Gaida Remembers the Deptford V2 Strike (Nov 1944)",
+          "provenance": "Personal account recalled by thirteen-year-old Deptford resident June Gaida regarding 25 November 1944 (adapted from…",
+          "summary": "No siren sounded—just an awful tearing crack; dust choked New Cross Road and when we crept round Woolworths, whole walls had vanished into rubble where mothers had stood buying pots seconds before."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Aerial V2 Bomb Devastation Across East/South London Terraces (1945)",
+          "provenance": "Official RAF / War Office oblique aerial bomb-damage photograph over London, April 1945 (IWM CH 15115).",
+          "summary": "Oblique aerial War Office photograph taken in April 1945 showing cleared demolition plots and shattered terraced blocks across London after Blitz, V1, and V2 bombardment (IWM CH 15115, Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Black Saturday (7 September 1940)",
+        "Incendiaries",
+        "Second Great Fire of London",
+        "V1 flying bomb",
+        "V2 rocket",
+        "Deptford V2 attack (1944)",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_19",
+      "index": 18,
+      "title": "KT 5.3a: Blitz Shelters & Disasters — The Tube, ‘Mickey’s Shelter’, South Hallsville & Bethnal Green",
+      "enquiry": "How did Londoners shelter, and what changed after South Hallsville and Bethnal Green?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "2(a). Study Sources C and E. How useful are Sources C and E for an enquiry into why shelter tragedies happened in East London and how government censorship shaped morale? Explain your answer, using Sources C and E and your knowledge of the historical context.…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "2 Marks (3 Mins)",
+          "prompt": "1(a) Describe one feature of the Bethnal Green Underground shelter disaster (1943). [2 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+          "prompt": "1(a) Describe one feature of how underground stations were adapted as air-raid shelters in London during the Blitz. [2 marks] 1(b) Describe one feature of ‘Mickey’s shelter’ during the Blitz in London. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Air-Raid Precautions: Londoners Open the Underground Stations",
+          "question": "Why did Londoners open Underground stations, and how did policy react?",
+          "digest": "Days after Black Saturday blasted homes, Londoners forced open underground stations . Citizens bought cheap 1½d platform tickets calmly and stayed packed on platforms overnight inside Aldwych Underground station…"
+        },
+        {
+          "step": 2,
+          "title": "‘Mickey’s Shelter’: Community Self-Help in Stepney",
+          "question": "How did Mickey and Doris Davies transform ‘Mickey’s shelter’?",
+          "digest": "Before officials acted, Stepney locals organised the Fruit and Wool Exchange cellar—called ‘Mickey’s shelter’ . Up to 5,000 East Enders squeezed inside because they felt far safer under heavy concrete warehouse arches…"
+        },
+        {
+          "step": 3,
+          "title": "The South Hallsville School Disaster (1940)",
+          "question": "What happened at South Hallsville School in 1940, and what changed?",
+          "digest": "Tragedy struck South Hallsville School (1940) in West Ham when 600+ bombed-out residents were waiting overnight inside the school for promised evacuation buses that failed to arrive on time. A massive German parachute…"
+        },
+        {
+          "step": 4,
+          "title": "The Bethnal Green Tube Disaster (1943)",
+          "question": "How did the Bethnal Green (1943) crush happen, and why did it anger locals?",
+          "digest": "On 3 March 1943, a siren wailed as buses emptied crowds toward the unfinished Bethnal Green (1943) Tube shelter. Suddenly, a new anti-aircraft Z-rocket battery in Victoria Park boomed loudly. Crowds rushed onto wet…"
+        },
+        {
+          "step": 5,
+          "title": "Impact on Shelter Policy & East End Solidarity",
+          "question": "How did shelter activism and disasters reshape London’s air-raid policy by 1945?",
+          "digest": "Across London up to 1945, ordinary citizen activism and press critique drove vital government shelter reforms far faster than initial official plans. Tube sit-ins and Mickey’s shelter pushed Churchill to appoint Herbert…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: WVS Mobile Canteen Serving Tea to Londoners & Wardens (1941)",
+          "provenance": "Ministry of Information photograph documenting WVS mobile canteen welfare work on a London street, 1941 (IWM D 2152).",
+          "summary": "Women’s Voluntary Service (WVS) mobile canteen serving hot tea to adult Londoners and a civil defence warden in 1941 (IWM D 2152, Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Ministry of Health Progress Report on Poplar Shelters (Late 1940)",
+          "provenance": "Official Ministry of Health Investigator’s Report into Poplar Borough Shelters, late 1940 (adapted from Sources for…",
+          "summary": "Ventilation in most smaller shelters remains very deficient. Large warehouse basements are grossly overcrowded while brick trench shelters stand almost empty. Medical Aid Posts: Nil. No nurses available until council meets local doctors next week."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Daily Record Report on Bombed East London School (11 Sept 1940)",
+          "provenance": "Newspaper report printed in The Daily Record and Sunday Mail (Glasgow), 11 September 1940, describing the South…",
+          "summary": "Many bodies have so far been recovered from the school in East London wrecked by a direct hit during Monday night’s raids. Rescue squads found two babies, aged nine months and six months, alive beneath twisted girders and rushed them to hospital."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Mass Observation Diarist on Bethnal Green Rumours (23 March 1943)",
+          "provenance": "Mass Observation Report on Civilian Morale and Shelter Rumours, East London, 23 March 1943 (Mass Observation Archive).",
+          "summary": "Mrs B, aged 45 in Bethnal Green, says the Tube accident happened because ARP marshals locked outer barriers too late and hundreds died while newspapers pretend hardly anyone was hurt—everyone suspects authorities are hiding worse blunders."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Bethnal Green Underground Station Entrance Stairs Today (2009)",
+          "provenance": "Contemporary architectural photograph of the original street-level stairwell at Bethnal Green Central Line station,…",
+          "summary": "Narrow stairwell entrance into Bethnal Green Underground station: fitted post-1943 with central tubular steel crush barriers unlike the dark steps of March 1943 (CC BY-SA 2.0)."
+        }
+      ],
+      "vocab": [
+        "Underground stations",
+        "‘Mickey’s shelter’",
+        "South Hallsville School (1940)",
+        "Bethnal Green (1943)",
+        "Morrison shelter",
+        "Mass Observation reports",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_20",
+      "index": 19,
+      "title": "KT 5.3b: Everyday Survival — Work Disruption, Leisure & Morale (1939–45)",
+      "enquiry": "How far did London carry on work and leisure normally, and was morale really fragile?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "2(a). Study Sources A and C. How useful are Sources A and C for an enquiry into civilian morale and everyday life in London during the Blitz? Explain your answer, using Sources A and C and your knowledge of the historical context. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "2 Marks (3 Mins)",
+          "prompt": "1(a) Describe one feature of how work and sport continued in bombed London neighbourhoods. [2 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+          "prompt": "1(a) Describe one feature of everyday dangers and disruption in wartime London (1939–45). [2 marks] 1(b) Describe one feature of leisure activities in London continuing despite air raids (1939–45). [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Scale of Disruption to Transport, Businesses & Work",
+          "question": "How severely did the Blitz disrupt everyday travel, offices, and shops in London?",
+          "digest": "The scale of Blitz disruption to daily life and work transformed routines overnight. To protect Britain’s financial heart and gold reserves from threatened London destruction, the Bank of England moved staff to…"
+        },
+        {
+          "step": 2,
+          "title": "Ordinary Workers Carrying On: East End Adaptation",
+          "question": "Why and how did ordinary East London workers keep going despite constant bombing?",
+          "digest": "East London families worked doggedly to keep London going. In Wapping’s Duggan household, Dad gathered kitchen pig food, girls packed tea or farmed, and boys fought street fires at home docks. City clerks also dashed…"
+        },
+        {
+          "step": 3,
+          "title": "Continuance of Leisure: Cinemas, Theatres & Concerts",
+          "question": "Why did cinemas, theatres, and concerts remain vital in the Blitz?",
+          "digest": "Whitehall shut British cinemas and theatres briefly in 1939, yet reopened them on 12 September as cinemas recovered fastest during the Blitz. Soon the continuance of leisure activities in London filled cinemas showing…"
+        },
+        {
+          "step": 4,
+          "title": "Dancehalls, Pubs & Dangerous West End Nights",
+          "question": "Why were London’s dancehalls and pubs popular—and risky—in 1940–44?",
+          "digest": "Between 1940 and 1944, Londoners crowded buzzing dancehalls for emotional escape at Hammersmith Palais and Café de Paris. Yet peril struck on 8 March 1941 when a bomb shattered Café de Paris, killing bandleader Ken…"
+        },
+        {
+          "step": 5,
+          "title": "Government Concerns About Morale: Myth vs Reality",
+          "question": "Were government worries about London Blitz morale justified?",
+          "digest": "Secretly inside Whitehall, government concerns about morale ran deep. Pre-war experts feared mass hysterical panic collapsing factories and forcing Britain into instant surrender—which never happened. Even so, Home…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Bomb Damage at Holland House Library, Kensington (October 1940)",
+          "provenance": "Contemporary London press photograph taken inside blasted Holland House Library, Kensington, October 1940.",
+          "summary": "Famous 1940 photograph inside bombed-out Holland House library in Kensington showing Londoners calmly selecting books amidst ceiling beams (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Secret Woman Worker’s Diary on Walking Past Blitz Rubble (9 Sept 1940)",
+          "provenance": "Firsthand personal account of a City office worker trying to reach work on Monday 9 September 1940 (from N. Longmate,…",
+          "summary": "The Tube lay closed near Aldgate, so I hitched onto an army lorry and picked my way past Southwark Bridge because London Bridge was sealed. Rubble and glass covered roads, gas mains still belched flames, and exhausted firemen stood staring grey-faced."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Wartime Street Blackout Safety — Painted Kerbs in London (1941)",
+          "provenance": "Imperial War Museums official wartime civil-defence photograph documenting London street precautions, 1941.",
+          "summary": "White paint along London kerbs in 1941 helping commuters spot street edges safely during mandatory night blackouts (IWM, Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Observer Theatre & Entertainment Column (6 November 1941)",
+          "provenance": "Contemporary national newspaper column from The Observer (\"Theatre News\"), 6 November 1941.",
+          "summary": "London is to enjoy a full pantomime at the Coliseum this Christmas; Donald Wolfit starts Shakespeare at the Garrick, while the restored Hippodrome opens Wednesday with George Black’s musical revue Get a Load of This."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Ministry of Home Security Home Intelligence Morale Report (Oct 1940)",
+          "provenance": "Adapted summary from Ministry of Information / Home Intelligence Weekly Confidential Reports on London Morale, 1940 &…",
+          "summary": "Morale in Stepney and Poplar holds astonishingly stoic under sleep loss, though sharp resentment targets uneven West End hotel shelters and looting of bombed furniture shops. V1 attacks later in 1944 exhausted nerves even more deeply than 1940."
+        }
+      ],
+      "vocab": [
+        "Disruption to daily life & work",
+        "Balham Tube disaster (14 Oct 1940)",
+        "Leisure activities",
+        "Café de Paris (8 March 1941)",
+        "Morale",
+        "Home Intelligence",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_21",
+      "index": 20,
+      "title": "KT 5.4: London’s Response — The Royal Family, Cabinet War Rooms & ‘Dig for Victory’",
+      "enquiry": "How did the Royal Family, Cabinet War Rooms, and ‘Dig for Victory’ rally London’s response?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "2(a). Study Sources A and C. How useful are Sources A and C for an enquiry into how civilians and government leaders in London responded to the war between 1940 and 1945? Explain your answer, using Sources A and C and your knowledge of the historical context.…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "2 Marks (3 Mins)",
+          "prompt": "1(a) Describe one feature of the Dig for Victory campaign inside wartime London. [2 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+          "prompt": "1(a) Describe one feature of how the Royal Family and ministers responded to the London Blitz. [2 marks] 1(b) Describe one feature of London’s underground command or volunteer street defence (1940–45). [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Continued Presence of the Royal Family in London",
+          "question": "Why did the continued presence of the Royal Family strengthen London morale?",
+          "digest": "Pre-war clerks drafted 1938 plans to evacuate leaders, yet a chaotic 1938 test run proved separating ministries shattered vital wartime communication and hurt morale. Princesses Elizabeth and Margaret moved just outside…"
+        },
+        {
+          "step": 2,
+          "title": "Government Ministers & Secret Cabinet War Rooms",
+          "question": "How did ministers and the Cabinet War Rooms rule Britain under bombs?",
+          "digest": "Prime Minister Winston Churchill and Britain’s government ministers also stayed working in Westminster. After May 1941 bombs gutted the Commons chamber, MPs calmly shifted debates next door to Church House without…"
+        },
+        {
+          "step": 3,
+          "title": "‘Dig for Victory’: Turning Royal & Public Spaces Into Farms",
+          "question": "How did Victoria Park and the Tower moat serve ‘Dig for Victory’?",
+          "digest": "Because German U-boats sank Atlantic supply ships threatening starvation unless Britons grew home vegetables, Whitehall created allotments as part of the ‘Dig for Victory’ campaign. Plots doubled from 700,000 toward two…"
+        },
+        {
+          "step": 4,
+          "title": "Bomb Sites, School Gardens & Queen’s 1943 East End Tour",
+          "question": "How did East Enders lacking private gardens join in ‘Dig for Victory’?",
+          "digest": "Gardenless East Enders joined in creatively. Resourceful locals cleared bomb rubble off wrecked terrace rows with War Debris lorries to farm craters through the Bethnal Green Bombed Sites Producers Association. Growing…"
+        },
+        {
+          "step": 5,
+          "title": "Judging London’s Official & Grassroots Response",
+          "question": "How well did official leadership and citizen effort unite London?",
+          "digest": "Assessing London’s wartime response proves visible solidarity and practical action defeated invasion and blockade goals together. Symbolic leadership steadied morale while concrete logistics, secret bunker command in…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Sir John Colville’s Diary on Secret Abandonment of Royal Evacuation (1940)",
+          "provenance": "Adapted from memoirs/war diaries of Sir John Colville, Private Secretary working with Churchill inside the Cabinet War…",
+          "summary": "It was widely thought London would fall to rubble within minutes of war breaking out; civil servants drafted evacuation plans for King and Whitehall until a chaotic 1938 trial showed moving ministers snapped vital communications—so King George and the Queen…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Wartime Urban & National Food Cultivation Context (1942)",
+          "provenance": "Wartime watercolour painting by official war artist Mona Moore depicting Women’s Land Army harvest workers resting,…",
+          "summary": "Mona Moore’s 1941 watercolour painting of a Women’s Land Army team resting during Britain’s urgent home-grown wartime food drive complementing London’s urban park allotments (IWM, Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Ministry of Agriculture \"Dig for Victory\" Poster (c1941)",
+          "provenance": "Official wartime poster issued by HM Stationery Office / Ministry of Agriculture, adapted from Mary Tunbridge’s…",
+          "summary": "Ministry of Agriculture \"Dig for Victory\" colour poster (adapted from Mary Tunbridge’s design) urging every British household—down to the youngest children—to grow wartime food (Art.IWM PST 0696, Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Queen Elizabeth’s Letter to Bethnal Green Bombed Sites Gardeners (June 1943)",
+          "provenance": "Buckingham Palace Lady-in-Waiting letter printed inside the Second Annual Report of the Bethnal Green Bombed Sites…",
+          "summary": "The Queen will be grateful if you will thank all members who made her visit to your six Bethnal Green bombed-site plots so delightful, and congratulate all Allotment Holders and Farmers on the success of the National work they are doing."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Mass Observation Visit to Hyde Park Demonstration Garden (1942)",
+          "provenance": "Mass Observation Diarist #5098 report visiting Hyde Park demonstration allotment, London, c1942 (Mass Observation…",
+          "summary": "Went along to inspect the model Dig for Victory vegetable garden beside Hyde Park; rows of cabbages and leeks looked fine though no-one was digging while I watched—people complain seeds cost dearly and soil near old bricks takes backbreaking digging."
+        }
+      ],
+      "vocab": [
+        "Cabinet War Rooms",
+        "Buckingham Palace",
+        "‘Dig for Victory’",
+        "Victoria Park",
+        "Tower of London moat",
+        "Church House",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    },
+    {
+      "id": "lesson_22",
+      "index": 21,
+      "title": "KT 5.5: Blitz Purpose, Propaganda, Censorship & Section A Source Enquiries",
+      "enquiry": "What was the Blitz’s purpose, how did propaganda work, and how do sources reveal London?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "2(a). Study Sources B and C. How useful are Sources B and C for an enquiry into how accurately British propaganda, newsreels, and censorship shaped civilian attitudes about the Blitz? Explain your answer, using Sources B and C and your knowledge of the…",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "2 Marks (3 Mins)",
+          "prompt": "1(a) Describe one feature that makes local council records or Mass Observation reports valuable for an enquiry into London during the Blitz. [2 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+          "prompt": "1(a) Describe one feature of how the British government used propaganda during the Blitz. [2 marks] 1(b) Describe one feature of wartime censorship and how it affected civilians in London. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Historical Context: Nature & Purpose of the Blitz",
+          "question": "What was the strategic purpose behind Germany’s Blitz on London (1940–45)?",
+          "digest": "After the September 1940 Battle of Britain stalemate, Hitler replaced daylight RAF dogfights with city terror to force a British surrender. Hitler targeted London to wreck key docks and shatter civilian morale before…"
+        },
+        {
+          "step": 2,
+          "title": "Government Propaganda: Influencing Attitudes Positively",
+          "question": "How did government propaganda actively shape public attitudes about the Blitz?",
+          "digest": "Ministry of Information (MOI) uplift campaigns framed ordinary grit as patriotic duty through active slogans like \"London Can Take It\" and \"Your Courage, Your Cheerfulness, Your Resolution\". Photographer Fred Morley…"
+        },
+        {
+          "step": 3,
+          "title": "Wartime Censorship: Hiding Bad News & Protecting Secrets",
+          "question": "Why did ministers use press censorship alongside Blitz propaganda?",
+          "digest": "Alongside Blitz propaganda ran quiet censorship . Through confidential \"D-Notice\" requests and voluntary self-censorship, editors withheld real tolls inside South Hallsville School (1940) and 173 crushed victims at…"
+        },
+        {
+          "step": 4,
+          "title": "Local Source Types vs National Source Types for London Enquiries",
+          "question": "Which specific local and national source types help investigate London in 1939–45?",
+          "digest": "Investigating wartime London between 1939 and 1945 relies on cross-checking street records against national archives. Four local source types uncover street experiences: personal accounts, local photographs, local…"
+        },
+        {
+          "step": 5,
+          "title": "Mastering Section A Exam Technique: Q1, Q2(a) & Q2(b)",
+          "question": "How do historians test utility (Q2a) and build follow-ups (Q2b)?",
+          "digest": "To investigate wartime London thoroughly, historians test each source’s utility and build careful follow-ups . Weighing what a record states alongside Blitz context and its origin, audience, and purpose exposes its…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Goebbels / Luftwaffe Directive on Attacking London (Sept 1940)",
+          "provenance": "Adapted summary from German Luftwaffe / OKW Operational Directives shifting bombing to London, September 1940.",
+          "summary": "Relentless day and night assaults upon the British capital’s Thames warehouses, railways, and civilian nerves shall force Churchill’s stubborn populace into demanding immediate peace before our cross-Channel invasion barges assemble."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Mass Observation Report on Attitudes to Newsreel Propaganda (7 Oct 1940)",
+          "provenance": "Mass Observation Report on Cinema Newsreels and Morale, London, 7 October 1940 (Mass Observation Archive).",
+          "summary": "In August 1940, nobody objected to cinema newsreels being propaganda; by 7 October, seven per cent expressly praised them as good propaganda—suggesting bombed Londoners increasingly welcomed cheering reels that lifted bruised morale."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Former MOI Press Censor Memoirs on Voluntary Newspaper Rules (1962)",
+          "provenance": "Adapted from post-war memoir of a former senior Press Censorship official inside the Ministry of Information, 1962.",
+          "summary": "Britain ran the lightest censorship harness imaginable—editors knew exact D-Notice secrets never to print, such as exact V2 rocket streets or Bethnal Green crowd tolls, leaving front pages appearing fiercely independent while guarding defence."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: London Street Newspaper Seller Announcing War (September 1939)",
+          "provenance": "Imperial War Museums archival photograph of a London street newspaper vendor in September 1939 (IWM HU 36171).",
+          "summary": "London street newspaper seller wearing a \"DISPATCH — SPECIAL LATE NEWS — WAR - OFFICIAL\" placard in September 1939: print editions remained citizens’ primary link alongside BBC radio (IWM HU 36171, Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Wartime British Food & Public Information Broadsheet (1941)",
+          "provenance": "Official UK Ministry of Food / HMSO nationwide public leaflet published 1941.",
+          "summary": "1941 Ministry of Food public broadsheet balancing practical civilian food tips with reassuring home-front solidarity (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Nature & purpose of the Blitz",
+        "Ministry of Information (MOI)",
+        "Newsreels",
+        "Local council records",
+        "Memoirs",
+        "Self-censorship",
+        "King Edward I",
+        "Sir William Wallace",
+        "King Henry V",
+        "Oliver Cromwell",
+        "Arthur Wellesley, Duke of Wellington",
+        "Field Marshal Lord Raglan",
+        "Edward Cardwell, 1st Viscount Cardwell",
+        "Sir William Howard Russell",
+        "Roger Fenton",
+        "Emily Hobhouse",
+        "Field Marshal Sir Douglas Haig",
+        "King George VI & Queen Elizabeth",
+        "Sir Winston Churchill",
+        "Ellen Wilkinson MP (\"The Shelter Queen\")",
+        "Mickey & Doris Davies",
+        "London ARP Wardens & Auxiliary Firefighters"
+      ]
+    }
+  ]
+}

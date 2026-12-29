@@ -254,32 +254,40 @@ function ensureGamificationStyles() {
   style.textContent = `
     #hh-xp-toast {
       position: fixed;
-      left: 50%;
-      bottom: calc(74px + env(safe-area-inset-bottom, 0px));
-      transform: translate(-50%, 16px) scale(0.96);
+      top: auto;
+      bottom: max(18px, env(safe-area-inset-bottom, 0px));
+      right: 18px;
+      left: auto;
+      transform: translateY(10px) scale(0.96);
       z-index: 10075;
       background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
       color: #f8fafc;
       border: 1.5px solid #f59e0b;
       border-radius: 999px;
-      padding: 8px 16px;
+      padding: 6px 12px;
       font-family: 'Inter', system-ui, -apple-system, sans-serif;
-      font-size: 0.82rem;
+      font-size: 0.74rem;
       font-weight: 800;
       letter-spacing: -0.01em;
-      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.4);
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.36);
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       white-space: nowrap;
       max-width: calc(100vw - 24px);
       opacity: 0;
       pointer-events: none;
       transition: opacity 0.2s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
     }
+    @media (max-width: 900px) {
+      #hh-xp-toast {
+        bottom: max(76px, calc(env(safe-area-inset-bottom, 0px) + 68px));
+        right: 12px;
+      }
+    }
     #hh-xp-toast.is-visible {
       opacity: 1;
-      transform: translate(-50%, 0) scale(1);
+      transform: translateY(0) scale(1);
     }
     #hh-xp-toast .hh-xp-amt {
       color: #fde047;
@@ -655,8 +663,17 @@ function showXpFloatingToast({ amount, streak, rankUpTitle = '' }) {
     document.body.appendChild(toast);
   }
 
-  const rankBadgeHtml = rankUpTitle
-    ? `<span class="hh-xp-sep">&middot;</span><span style="color:#34d399;">Rank Up: ${escapeHtml(rankUpTitle)}!</span>`
+  const isKs2Surface =
+    document.body.classList.contains('ks2-mode') ||
+    document.body.classList.contains('ks2-mode-active') ||
+    /ks2|home-front|must-farm|vindolanda|tutankhamun/i.test(window.location.pathname || '');
+  const displayRankTitle = isKs2Surface
+    ? String(rankUpTitle || '')
+        .replace(/\bSpec Master\b/gi, 'Master Historian')
+        .replace(/\bGrade 9 Scholar\b/gi, 'Chief Archivist')
+    : rankUpTitle;
+  const rankBadgeHtml = displayRankTitle
+    ? `<span class="hh-xp-sep">&middot;</span><span style="color:#34d399;">Rank Up: ${escapeHtml(displayRankTitle)}!</span>`
     : '';
 
   toast.innerHTML = `

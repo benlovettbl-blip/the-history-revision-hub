@@ -288,7 +288,7 @@
           "pathway": "Starter Hook",
           "teacher_guidance": "Concise introductory overview from Yad Vashem defining the Holocaust as the state-sponsored, systematic persecution and murder of six million Jews by the Nazi regime and its collaborators. Recommended Watch Window: 00:00–00:55 (Full Clip) • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Solemn, dignified educational overview.",
           "viewing_task": "<ol><li><strong>[00:20] Quick Check:</strong> Approximately how many European Jewish men, women, and children were systematically murdered by Nazi Germany and its collaborators during the Holocaust?</li><li><strong>[00:45] Hinge Question:</strong> Why is it historically essential to understand who European Jews were and how they lived before 1939, rather than viewing them solely as passive victims of Nazi violence?</li></ol>",
-          "model_answer": "<ol><li><strong>Quick Check:</strong> Approximately six million Jews (representing two-thirds of European Jewry).</li><li><strong>Hinge Question:</strong> Defining European Jews solely by their destruction dehumanises them a second time, stripping them of centuries of cultural, artistic, religious, and scientific achievements. Understanding their rich pre-war lives makes students appreciate the immense human and civilizational void left by the genocide.</li></ol>",
+          "model_answer": "<ol><li><strong>Quick Check:</strong> Approximately six million Jews (representing two-thirds of European Jewry).</li><li><strong>Hinge Question:</strong> Defining European Jews solely by their destruction dehumanises them a second time, stripping them of centuries of cultural, artistic, religious, and scientific achievements. Understanding their rich pre-war lives makes students appreciate the immense human and civilisational void left by the genocide.</li></ol>",
           "channel": "Yad Vashem"
         },
         {
@@ -299,7 +299,7 @@
           "pathway": "Enquiry Evidence",
           "teacher_guidance": "Yad Vashem’s foundational documentary exploring the vibrant diversity of European Jewish life before 1939: religious, secular, Yiddish culture in the shtetls of Poland, and urban integration in Berlin, Vienna, and Paris. Recommended Watch Window: 00:30–04:45 • Lesson Phase: Guided Instruction & Historical Grounding. Tone Alert: Solemn, dignified educational documentary honouring pre-war Jewish culture and human dignity.",
           "viewing_task": "<ol><li><strong>[01:10] Recall:</strong> Approximately how many Jewish people lived in Europe prior to the Second World War in 1939, and in which country was the largest Jewish population concentrated?</li><li><strong>[02:40] Explain:</strong> Contrast the lifestyle of Jews living in the rural <em>shtetls</em> of Eastern Europe with that of integrated, secular Jewish communities in Western European capitals like Berlin, Vienna, and Paris.</li><li><strong>[04:15] Challenge:</strong> Why is it historically essential to study pre-war Jewish life, culture, and achievements before studying the Holocaust: why must victims not be defined solely by their destruction?</li></ol>",
-          "model_answer": "<ol><li><strong>Recall:</strong> Approximately 9.5 million Jewish people; the largest population was in Poland (over 3.3 million Jews, comprising 10% of the Polish population).</li><li><strong>Explain:</strong> In Eastern Europe, millions lived in small market towns (<em>shtetls</em>) where daily life was deeply steeped in traditional Orthodox Judaism, communal religious study, and vibrant Yiddish language and literature. In contrast, many German, Austrian, and French Jews were thoroughly assimilated, secular citizens who served decorated in WWI, worked as university professors, doctors, lawyers, artists, and viewed themselves proudly as patriotic Germans or Frenchmen first.</li><li><strong>Challenge:</strong> Defining European Jews solely as passive victims of Nazi murder dehumanises them a second time, stripping them of their rich agency, cultural complexity, and centuries of artistic, religious, and scientific contributions. Understanding the diverse richness of Jewish life before 1939 makes students comprehend the catastrophic, irreplaceable scale of the civilizational void left by the genocide.</li></ol>",
+          "model_answer": "<ol><li><strong>Recall:</strong> Approximately 9.5 million Jewish people; the largest population was in Poland (over 3.3 million Jews, comprising 10% of the Polish population).</li><li><strong>Explain:</strong> In Eastern Europe, millions lived in small market towns (<em>shtetls</em>) where daily life was deeply steeped in traditional Orthodox Judaism, communal religious study, and vibrant Yiddish language and literature. In contrast, many German, Austrian, and French Jews were thoroughly assimilated, secular citizens who served decorated in WWI, worked as university professors, doctors, lawyers, artists, and viewed themselves proudly as patriotic Germans or Frenchmen first.</li><li><strong>Challenge:</strong> Defining European Jews solely as passive victims of Nazi murder dehumanises them a second time, stripping them of their rich agency, cultural complexity, and centuries of artistic, religious, and scientific contributions. Understanding the diverse richness of Jewish life before 1939 makes students comprehend the catastrophic, irreplaceable scale of the civilisational void left by the genocide.</li></ol>",
           "channel": "Yad Vashem",
           "block_index": 1,
           "moment": "After Block 1"
@@ -532,7 +532,7 @@
           "title": "The European Mosaic: 9.5 Million Lives (c. 1930s)",
           "image": "/images/shoah_cover.jpg",
           "image_alt": "Pre-war outdoor portrait of the Kracowski family — nine relatives across three generations seated and standing together in a garden on 1 September 1935",
-          "caption": "The Kracowski Family Portrait (1 September 1935, Kracowski Family Collection / Wikimedia Commons): Before the Shoah, around 9.5 million Jewish men, women, and children lived rich, varied everyday lives across Europe as families, pupils, and citizens.",
+          "caption": "The Kracowski Family Portrait (1 September 1935, Kracowski Family Collection): Before the Shoah, around 9.5 million Jewish men, women, and children lived rich, varied everyday lives across Europe as families, pupils, and citizens.",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Around 9.5 million Jewish people lived across Europe in the early 1930s, under two percent of the continent’s total. Some kept strict religious faith, while others lived modern city lives. Their languages, dress, and daily work varied sharply from country to country.</p><p class=\"prose-p\">Over sixty percent lived in Central and Eastern Europe, above all in Poland, Hungary, Romania, and the Soviet Union. Millions spoke Yiddish at home as their daily tongue. Smaller groups in Germany, Britain, and France shaped science, literature, and public life.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Around 9.5 million Jewish people lived across Europe in the early 1930s, under two percent of the continent’s total. Some kept strict religious faith, while others lived modern city lives. Their languages, dress, and daily work varied sharply from country to country.</p><p class=\"prose-p\">Over sixty percent lived in Central and Eastern Europe, above all in Poland, Hungary, Romania, and the Soviet Union. Millions spoke Yiddish at home as their daily tongue. Smaller groups in Germany, Britain, and France shaped science, literature, and public life.</p>",
           "stage_hook_map": {
@@ -724,7 +724,7 @@
               "type": "visual",
               "title": "Source B (Archival Photograph & Cultural Record): Esther Gitlin at E. Gitlin’s Bookstore on Nalewki Street, Warsaw (1930s)",
               "text": "In Warsaw alone, over 350,000 Jews created an astonishing world of culture. On Nalewki and Zamenhof Streets, newsstands overflowed with more than twenty Yiddish daily newspapers, political weeklies, and literary monthlies. There were five professional Yiddish theatres playing to packed houses every evening, sports clubs like Makabi and Morgnshtern with thousands of youth, and publishing houses translating Shakespeare, Tolstoy, and modern science into the mama-loshn (mother tongue).",
-              "caption": "Esther (Stula) Gitlin holding an open Hebrew reader inside her father E. Gitlin’s famous bookshop and publishing house on Nalewki Street in the heart of Jewish Warsaw, 1930s (Wikimedia Commons, Public Domain).",
+              "caption": "Esther (Stula) Gitlin holding an open Hebrew reader inside her father E. Gitlin’s famous bookshop and publishing house on Nalewki Street in the heart of Jewish Warsaw, 1930s.",
               "citation": "E. Gitlin Bookstore Archival Photograph, Nalewki Street, Warsaw (Wikimedia Commons Public Domain) & Emanuel Ringelblum Jewish Historical Institute (ŻIH) Cultural Records.",
               "context": "Eastern European Jewry was not a static or isolated population, but a dynamic, highly literate, and politically diverse society that produced world-renowned literature, journalism, and science.",
               "question_badge": "Cultural Vitality",
@@ -987,7 +987,7 @@
           "type": "visual",
           "title": "Source B (Archival Photograph & Cultural Record): Esther Gitlin at E. Gitlin’s Bookstore on Nalewki Street, Warsaw (1930s)",
           "text": "In Warsaw alone, over 350,000 Jews created an astonishing world of culture. On Nalewki and Zamenhof Streets, newsstands overflowed with more than twenty Yiddish daily newspapers, political weeklies, and literary monthlies. There were five professional Yiddish theatres playing to packed houses every evening, sports clubs like Makabi and Morgnshtern with thousands of youth, and publishing houses translating Shakespeare, Tolstoy, and modern science into the mama-loshn (mother tongue).",
-          "caption": "Esther (Stula) Gitlin holding an open Hebrew reader inside her father E. Gitlin’s famous bookshop and publishing house on Nalewki Street in the heart of Jewish Warsaw, 1930s (Wikimedia Commons, Public Domain).",
+          "caption": "Esther (Stula) Gitlin holding an open Hebrew reader inside her father E. Gitlin’s famous bookshop and publishing house on Nalewki Street in the heart of Jewish Warsaw, 1930s.",
           "citation": "E. Gitlin Bookstore Archival Photograph, Nalewki Street, Warsaw (Wikimedia Commons Public Domain) & Emanuel Ringelblum Jewish Historical Institute (ŻIH) Cultural Records.",
           "context": "Eastern European Jewry was not a static or isolated population, but a dynamic, highly literate, and politically diverse society that produced world-renowned literature, journalism, and science.",
           "question_badge": "Cultural Vitality",
@@ -1125,7 +1125,7 @@
             ],
             "oracy_prompt": "Quiet partner reflection: share one detail showing pre-war Jewish diversity and one showing how racial antisemitism differed."
           },
-          "model_answer": "Before the Second World War, Europe’s roughly 9.5 million Jewish people formed a diverse mosaic rather than one single community. Across Eastern Europe’s Yiddishland, lively Yiddish theatres and daily papers thrived in cities like Warsaw and Kraków. In Central Europe, emancipated citizens such as Cologne shopkeeper Richard Stern wore German war medals with pride, while in southern Europe more than half of the Greek port of Thessaloniki observed the Sabbath together along the waterfront.\n\nLate nineteenth-century racial antisemitism introduced a far deadlier shift in prejudice. Medieval Christian anti-Judaism targeted religious belief, meaning baptism could in theory end exclusion. By contrast, newer racial antisemitism falsely cast Jews as a fixed biological threat—stripping away religious conversion or national loyalty as protection and creating the ideology Nazi leaders later weaponised.",
+          "model_answer": "One major consequence of 19th-century racial antisemitism was that hatred became inescapable for European Jews. Unlike older Christian anti-Judaism, where baptism and conversion could end religious persecution, writers such as Wilhelm Marr in 1879 used pseudo-scientific biological racism to claim Jewishness was fixed in the blood. Even after German Jews won legal emancipation in 1871 and fought loyally in the First World War, Adolf Hitler and the Nazi Party placed this racial lie at the centre of their worldview. Consequently, neither conversion nor loyalty could shield Jewish families from Nazi persecution.",
           "topic": "Short Explanation • One Consequence (1 Analytical Paragraph • 5 mins)",
           "model_tiers": {
             "tier_building": {
@@ -1147,7 +1147,8 @@
               "verdict": "Crisp analytical paragraph contrasting older religious hatred with Marr’s 1879 biological racism, citing 1871 emancipation and WWI service, and closing with a clear question link."
             }
           },
-          "disciplinary_focus": "change_continuity"
+          "disciplinary_focus": "change_continuity",
+          "model": "One major consequence of 19th-century racial antisemitism was that hatred became inescapable for European Jews. Unlike older Christian anti-Judaism, where baptism and conversion could end religious persecution, writers such as Wilhelm Marr in 1879 used pseudo-scientific biological racism to claim Jewishness was fixed in the blood. Even after German Jews won legal emancipation in 1871 and fought loyally in the First World War, Adolf Hitler and the Nazi Party placed this racial lie at the centre of their worldview. Consequently, neither conversion nor loyalty could shield Jewish families from Nazi persecution."
         }
       ],
       "quiz": [
@@ -2862,11 +2863,12 @@
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "First, soon after Adolf Hitler became Chancellor on 30 January 1933, Nazi persecution moved rapidly from street intimidation to legal exclusion. On 1 April 1933, SA stormtroopers picketed Jewish businesses, and on 7 April the Civil Service Law dismissed Jewish teachers, judges, and state officials from public life. This early exclusion led directly to formal racial segregation in September 1935 through the Nuremberg Laws. The Reich Citizenship Law stripped German Jews of citizenship, while a companion law banned marriage between Jews and non-Jewish Germans. Combined with over 400 local bans and forced Aryanisation of family businesses, these decrees inflicted what Dresden professor Victor Klemperer called gradual \"social death\". Consequently, once Jewish citizens were isolated, state violence erupted during Kristallnacht on 9–10 November 1938. Ordered by Joseph Goebbels, SA and SS mobs burned over 1,400 synagogues, murdered at least 91 Jews, and sent 30,000 men to camps alongside a one-billion-mark fine, forcing nearly 10,000 children to flee on the Kindertransport while foreign borders stayed largely closed.",
+              "text": "First, soon after Adolf Hitler became Chancellor on 30 January 1933, Nazi persecution moved rapidly from street intimidation to legal exclusion. On 1 April 1933, SA stormtroopers picketed Jewish businesses, and on 7 April the Civil Service Law dismissed Jewish teachers, judges, and state officials from public life.\n\nThis early exclusion led directly to formal racial segregation in September 1935 through the Nuremberg Laws. The Reich Citizenship Law stripped German Jews of citizenship, while a companion law banned marriage between Jews and non-Jewish Germans. Combined with over 400 local bans and forced Aryanisation of family businesses, these decrees inflicted what Dresden professor Victor Klemperer called gradual \"social death\".\n\nConsequently, once Jewish citizens were isolated, state violence erupted during Kristallnacht on 9–10 November 1938. Ordered by Joseph Goebbels, SA and SS mobs burned over 1,400 synagogues, murdered at least 91 Jews, and sent 30,000 men to camps alongside a one-billion-mark fine, forcing nearly 10,000 children to flee on the Kindertransport while foreign borders stayed largely closed.",
               "verdict": "Three tightly linked chronological paragraphs tracing 1933 boycotts, the 1935 Nuremberg Laws and \"social death\", and the 1938 Kristallnacht pogrom with exact lesson evidence."
             }
           },
-          "disciplinary_focus": "change_continuity"
+          "disciplinary_focus": "change_continuity",
+          "model": "First, soon after Adolf Hitler became Chancellor on 30 January 1933, Nazi persecution moved rapidly from street intimidation to legal exclusion. On 1 April 1933, SA stormtroopers picketed Jewish businesses, and on 7 April the Civil Service Law dismissed Jewish teachers, judges, and state officials from public life.\n\nThis early exclusion led directly to formal racial segregation in September 1935 through the Nuremberg Laws. The Reich Citizenship Law stripped German Jews of citizenship, while a companion law banned marriage between Jews and non-Jewish Germans. Combined with over 400 local bans and forced Aryanisation of family businesses, these decrees inflicted what Dresden professor Victor Klemperer called gradual \"social death\".\n\nConsequently, once Jewish citizens were isolated, state violence erupted during Kristallnacht on 9–10 November 1938. Ordered by Joseph Goebbels, SA and SS mobs burned over 1,400 synagogues, murdered at least 91 Jews, and sent 30,000 men to camps alongside a one-billion-mark fine, forcing nearly 10,000 children to flee on the Kindertransport while foreign borders stayed largely closed."
         }
       ],
       "quiz": [
@@ -8395,11 +8397,12 @@
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "One key reason Jewish fighters in the Warsaw Ghetto launched an armed uprising in April 1943 was the certainty that German deportation meant immediate death. Underground reports proved that trains leaving Warsaw were taking families straight to Treblinka’s gas chambers rather than work camps, leaving the ghetto’s last 60,000 residents with no illusion of survival. Consequently, fighters chose to launch an armed uprising in April 1943 rather than board the cattle trains. Another decisive reason was the determination of young Jews to defend human dignity on their own terms. Even knowing military rescue was impossible, 24-year-old Mordechai Anielewicz led the Jewish Combat Organisation (ŻOB), alongside the ŻZW, against German tanks using smuggled pistols, rifles, and homemade petrol bombs for 27 days until SS General Jürgen Stroop burned the ghetto down. Therefore, protecting Jewish honour in the face of extermination drove fighters to launch the April 1943 uprising.",
+              "text": "One key reason Jewish fighters in the Warsaw Ghetto launched an armed uprising in April 1943 was the certainty that German deportation meant immediate death. Underground reports proved that trains leaving Warsaw were taking families straight to Treblinka’s gas chambers rather than work camps, leaving the ghetto’s last 60,000 residents with no illusion of survival. Consequently, fighters chose to launch an armed uprising in April 1943 rather than board the cattle trains.\n\nAnother decisive reason was the determination of young Jews to defend human dignity on their own terms. Even knowing military rescue was impossible, 24-year-old Mordechai Anielewicz led the Jewish Combat Organisation (ŻOB), alongside the ŻZW, against German tanks using smuggled pistols, rifles, and homemade petrol bombs for 27 days until SS General Jürgen Stroop burned the ghetto down. Therefore, protecting Jewish honour in the face of extermination drove fighters to launch the April 1943 uprising.",
               "verdict": "Two crisp analytical paragraphs combining exact evidence (Treblinka, 60,000 residents, Anielewicz, ŻOB/ŻZW, 27 days, Stroop) with explicit causal links mirroring the question."
             }
           },
-          "disciplinary_focus": "causation"
+          "disciplinary_focus": "causation",
+          "model": "One key reason Jewish fighters in the Warsaw Ghetto launched an armed uprising in April 1943 was the certainty that German deportation meant immediate death. Underground reports proved that trains leaving Warsaw were taking families straight to Treblinka’s gas chambers rather than work camps, leaving the ghetto’s last 60,000 residents with no illusion of survival. Consequently, fighters chose to launch an armed uprising in April 1943 rather than board the cattle trains.\n\nAnother decisive reason was the determination of young Jews to defend human dignity on their own terms. Even knowing military rescue was impossible, 24-year-old Mordechai Anielewicz led the Jewish Combat Organisation (ŻOB), alongside the ŻZW, against German tanks using smuggled pistols, rifles, and homemade petrol bombs for 27 days until SS General Jürgen Stroop burned the ghetto down. Therefore, protecting Jewish honour in the face of extermination drove fighters to launch the April 1943 uprising."
         }
       ],
       "quiz": [
@@ -11633,7 +11636,7 @@
               "label": "Memorial Site",
               "image": "/images/the_shoah/shoah_gr6_holocaust_memorial_reichstag_2005.jpg",
               "image_alt": "Aerial photograph of the Memorial to the Murdered Jews of Europe in central Berlin showing the grid of 2,711 concrete stelae near the Tiergarten and Reichstag (2005)",
-              "caption": "Aerial View of the Memorial to the Murdered Jews of Europe, Berlin (2005, Wikimedia Commons): Placed at the heart of the German capital beside the Reichstag, the site and its underground Information Centre honour the six million murdered European Jews."
+              "caption": "Aerial View of the Memorial to the Murdered Jews of Europe, Berlin (2005): Placed at the heart of the German capital beside the Reichstag, the site and its underground Information Centre honour the six million murdered European Jews."
             }
           ]
         }
@@ -11903,11 +11906,12 @@
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "On the one hand, Allied liberation in early 1945 ended systematic Nazi murder and daily camp terror. When Soviet troops liberated around 7,000 survivors at Auschwitz on 27 January 1945 and Britain’s 11th Armoured Division entered Bergen-Belsen on 15 April 1945, they halted the death marches and brought urgent water, food, and medical care to tens of thousands of starving prisoners. On the other hand, deep physical and emotional suffering lasted far beyond 1945. At Bergen-Belsen, thousands remained too weak to survive typhus and malnutrition in those first spring weeks, while survivors across Europe discovered that their families and thousand-year communities were gone among six million murdered Jews. With foreign borders largely shut, over 250,000 stateless people lived in Displaced Persons camps across Germany and Austria, ships like the <em>SS Exodus</em> were turned back from Palestine in 1947, and survivors returning to Poland faced deadly attacks such as the July 1946 Kielce pogrom. Overall, I strongly disagree with the statement. Although 1945 ended Nazi extermination, bereavement, displacement, and lifelong trauma meant survivors’ suffering continued for decades.",
+              "text": "On the one hand, Allied liberation in early 1945 ended systematic Nazi murder and daily camp terror. When Soviet troops liberated around 7,000 survivors at Auschwitz on 27 January 1945 and Britain’s 11th Armoured Division entered Bergen-Belsen on 15 April 1945, they halted the death marches and brought urgent water, food, and medical care to tens of thousands of starving prisoners.\n\nOn the other hand, deep physical and emotional suffering lasted far beyond 1945. At Bergen-Belsen, thousands remained too weak to survive typhus and malnutrition in those first spring weeks, while survivors across Europe discovered that their families and thousand-year communities were gone among six million murdered Jews. With foreign borders largely shut, over 250,000 stateless people lived in Displaced Persons camps across Germany and Austria, ships like the <em>SS Exodus</em> were turned back from Palestine in 1947, and survivors returning to Poland faced deadly attacks such as the July 1946 Kielce pogrom.\n\nOverall, I strongly disagree with the statement. Although 1945 ended Nazi extermination, bereavement, displacement, and lifelong trauma meant survivors’ suffering continued for decades.",
               "verdict": "Solemn, well-balanced judgement essay pairing exact liberation details (27 Jan and 15 Apr 1945) with post-war realities (typhus, 250,000 in DP camps, SS Exodus, Kielce 1946) and a decisive verdict."
             }
           },
-          "disciplinary_focus": "significance"
+          "disciplinary_focus": "significance",
+          "model": "On the one hand, Allied liberation in early 1945 ended systematic Nazi murder and daily camp terror. When Soviet troops liberated around 7,000 survivors at Auschwitz on 27 January 1945 and Britain’s 11th Armoured Division entered Bergen-Belsen on 15 April 1945, they halted the death marches and brought urgent water, food, and medical care to tens of thousands of starving prisoners.\n\nOn the other hand, deep physical and emotional suffering lasted far beyond 1945. At Bergen-Belsen, thousands remained too weak to survive typhus and malnutrition in those first spring weeks, while survivors across Europe discovered that their families and thousand-year communities were gone among six million murdered Jews. With foreign borders largely shut, over 250,000 stateless people lived in Displaced Persons camps across Germany and Austria, ships like the <em>SS Exodus</em> were turned back from Palestine in 1947, and survivors returning to Poland faced deadly attacks such as the July 1946 Kielce pogrom.\n\nOverall, I strongly disagree with the statement. Although 1945 ended Nazi extermination, bereavement, displacement, and lifelong trauma meant survivors’ suffering continued for decades."
         }
       ],
       "quiz": [
@@ -13695,17 +13699,17 @@
       "lesson_index": 6,
       "lesson_id": "lesson_7",
       "lesson_label": "Enquiry 7",
-      "short_tab_title": "7. Dimbleby & Primo Levi",
-      "literary_mode": "intimate_eyewitness",
-      "provenance_tier": "verbatim_primary",
-      "source_type": "primary_testimony",
-      "source_type_label": "Liberation BBC Broadcast (1945) & Survivor Testimony",
-      "is_primary": true,
+      "short_tab_title": "7. Liberation & Nuremberg",
+      "literary_mode": "storied_micro_history",
+      "provenance_tier": "storied_micro_history",
+      "source_type": "micro_history",
+      "source_type_label": "Liberation Record & Nuremberg Opening (1945)",
+      "is_primary": false,
       "is_adapted": false,
-      "book_title": "Richard Dimbleby at Bergen-Belsen (April 1945) & Primo Levi’s Testament of Memory",
-      "author": "Richard Dimbleby (BBC Dispatch, April 1945) & Primo Levi (\"If This Is a Man\", 1947)",
-      "provenance_note": "Pairs BBC correspondent Richard Dimbleby’s verbatim April 1945 Bergen-Belsen dispatch with Auschwitz survivor Primo Levi’s warning on memory.",
-      "author_context": "As Soviet soldiers liberated Majdanek (July 1944) and Auschwitz (27 January 1945), and American and British troops entered Buchenwald, Dachau, and Bergen-Belsen in April 1945, the world confronted crimes Polish-Jewish lawyer Raphael Lemkin named 'genocide' in 1944. BBC reporter Richard Dimbleby wept recording his dispatch at Belsen—threatening to resign when London editors hesitated to broadcast it—while Auschwitz survivor Primo Levi wrote If This Is a Man (1947).",
+      "book_title": "Liberation at Bergen-Belsen & Justice at Nuremberg (1945–1946)",
+      "author": "HistoryStep (Grounded in 1945 British Medical Records & Justice Robert H. Jackson, IMT Nuremberg)",
+      "provenance_note": "Original solemn factual narrative grounded in British 11th Armoured Division medical records from Bergen-Belsen (April 1945) and US Chief Prosecutor Robert H. Jackson’s public-domain Nuremberg opening statement (21 November 1945).",
+      "author_context": "As Soviet soldiers liberated Majdanek (July 1944) and Auschwitz (27 January 1945), and American and British troops entered Buchenwald, Dachau, and Bergen-Belsen in April 1945, the world confronted crimes Polish-Jewish lawyer Raphael Lemkin named 'genocide' in 1944. British Army medical teams fought typhus and starvation at Bergen-Belsen while Allied film crews documented the evidence, leading directly to the historic 1945–1946 Nuremberg Trials.",
       "cover_image": "/images/the_shoah/shoah_gr6_holocaust_memorial_reichstag_2005.jpg",
       "cover_caption": "Aerial view of Peter Eisenman’s Memorial to the Murdered Jews of Europe (2,711 concrete stelae, opened 2005) in central Berlin, situated directly beside the Brandenburg Gate and the glass dome of the German Reichstag.",
       "vocabVault": [
@@ -13720,9 +13724,9 @@
           "def": "Polish-Jewish lawyer (who lost 49 relatives) who coined the legal word 'genocide' in 1944 and campaigned for the 1948 UN Genocide Convention."
         },
         {
-          "term": "Primo Levi",
-          "pronunciation": "PREE-moh LEH-vee",
-          "def": "Italian-Jewish chemist and Auschwitz survivor (1919–1987) whose memoir If This Is a Man warned future generations how hatred escalates."
+          "term": "Nuremberg Trials (1945–1946)",
+          "pronunciation": "NYOOR-em-burg",
+          "def": "Historic international courtroom proceedings where Allied judges prosecuted surviving Nazi leaders for war crimes and crimes against humanity."
         },
         {
           "term": "Displaced Persons (DPs)",
@@ -13730,24 +13734,24 @@
           "def": "Hundreds of thousands of liberated survivors living in Allied DP camps between 1945 and 1950 because their families and pre-war communities were gone."
         }
       ],
-      "extract": "In April 1945, BBC war correspondent Richard Dimbleby entered Bergen-Belsen concentration camp alongside British 11th Armoured Division medical teams. Fighting back tears, he spoke into his microphone.\n\n\"Here over an acre of ground lay dead and dying people. You could not see which was which, except perhaps by a convulsive movement, or the last hopeless look of a living eye looking out from a sunken socket. Babies had been born here, tiny wizened things that could not live. A mother, driven mad, screamed at a British sentry to give her milk for her child. This day at Belsen was the most horrible of my life. I must tell the exact truth of what I have seen with my own eyes, without a single word of exaggeration. No one in Britain or in the years to come must ever dare claim that these camps were wartime propaganda.\"\n\nLiberation did not instantly end the suffering. Nearly fourteen thousand prisoners died at Belsen even after British doctors arrived because typhus and starvation had wrecked their bodies. Across Europe, six million Jewish men, women, and children—including one and a half million children—had been murdered. Hundreds of thousands of lone survivors waited years in Displaced Persons camps because they had no homes or families left. Returning to Turin from Auschwitz, chemist Primo Levi wrote If This Is a Man in 1947. Later, he left humanity one enduring warning. \"It happened, therefore it can happen again: this is the core of what we have to say.\"",
+      "extract": "On 15 April 1945, British troops of the 11th Armoured Division drove through the gates of Bergen-Belsen in northern Germany. Inside the wire, soldiers found roughly 60,000 starving prisoners crowded in filthy huts without clean water, medicine, or enough food. Medical chief Brigadier Hugh Glyn Hughes sent urgent calls for field hospitals, blankets, and nursing teams. Reporters and Army film crews recorded every grim scene carefully, making sure no future liar could pretend the camps were only wartime rumours.\n\nLiberation brought relief, yet it could not instantly undo years of cruelty. Nearly fourteen thousand prisoners died at Bergen-Belsen even after British doctors arrived, because typhus and starvation had wrecked their bodies. Across Europe, six million Jewish men, women, and children had been murdered, including one and a half million children. Hundreds of thousands of lone survivors waited years in Displaced Persons camps because their homes and families were gone. A year earlier, in 1944, Polish-Jewish lawyer Raphael Lemkin had coined the word 'genocide' so the law could finally name this crime.\n\nIn November 1945, judges from four Allied nations opened the International Military Tribunal at Nuremberg. On 21 November, American Chief Prosecutor Robert H. Jackson rose to speak before the courtroom. \"The wrongs which we seek to condemn and punish have been so calculated, so malignant, and so devastating, that civilization cannot tolerate their being ignored, because it cannot survive their being repeated.\" Remembering the exact truth—and holding perpetrators to account—remains humanity’s strongest guard against denial.",
       "parent_discussion": [
         {
-          "question": "Entering Bergen-Belsen in April 1945 alongside British medical teams, why did BBC correspondent Richard Dimbleby insist on telling 'the exact truth... without a single word of exaggeration'?",
-          "answer": "Fighting back tears at the sight of dead and dying prisoners, Dimbleby wanted a plain, unexaggerated eyewitness record so no one in Britain or in the years to come could ever dare claim the camps were wartime propaganda."
+          "question": "When the British 11th Armoured Division entered Bergen-Belsen on 15 April 1945, what conditions did soldiers find—and why did Army film crews and reporters record every scene?",
+          "answer": "Soldiers found roughly 60,000 starving prisoners without clean water, medicine, or enough food; reporters and Army film crews recorded every grim scene carefully so no future liar could pretend the camps were only wartime rumours."
         },
         {
-          "question": "Why did liberation in April 1945 not bring a simple or instant end to suffering for survivors?",
-          "answer": "Nearly fourteen thousand prisoners still died at Belsen after British doctors arrived because typhus and starvation had wrecked their bodies, six million Jews (including one and a half million children) had been murdered, and hundreds of thousands of lone survivors waited years in Displaced Persons camps with no homes or families left."
+          "question": "Why did liberation not bring an instant end to suffering for survivors across Europe in 1945?",
+          "answer": "Nearly fourteen thousand prisoners still died at Bergen-Belsen after British doctors arrived due to typhus and starvation, six million Jews (including one and a half million children) had been murdered, and hundreds of thousands of lone survivors waited years in Displaced Persons camps with no homes or families left."
         },
         {
-          "question": "After surviving Auschwitz, chemist Primo Levi left one enduring warning: 'It happened, therefore it can happen again: this is the core of what we have to say.' Why is remembering the exact truth—as Dimbleby and Levi both urged—so important for every generation?",
-          "answer": "Remembering honestly that these crimes really happened guards against denial and reminds every new generation never to look away when hatred and persecution begin."
+          "question": "At Nuremberg on 21 November 1945, Robert H. Jackson warned that civilization cannot tolerate these wrongs being ignored because it 'cannot survive their being repeated.' Why does remembering exact truth matter alongside courtroom justice?",
+          "answer": "Accurate evidence and honest memory stand guard against denial and warn every generation to act early rather than ignore hatred and persecution."
         }
       ],
       "story_check": [
         {
-          "question": "Which Allied army liberated Bergen-Belsen in April 1945 when BBC reporter Richard Dimbleby recorded his dispatch?",
+          "question": "Which Allied unit liberated Bergen-Belsen on 15 April 1945, discovering roughly 60,000 starving prisoners?",
           "options": [
             "The British 11th Armoured Division",
             "The Soviet Red Army’s 1st Front",
@@ -13755,21 +13759,10 @@
             "United States Seventh Army troops"
           ],
           "correctIndex": 0,
-          "feedback": "British forces of the 11th Armoured Division entered Bergen-Belsen on 15 April 1945, accompanied by BBC correspondent Richard Dimbleby."
+          "feedback": "British forces of the 11th Armoured Division entered Bergen-Belsen on 15 April 1945, led medically by Brigadier Hugh Glyn Hughes."
         },
         {
-          "question": "Why did Dimbleby insist on speaking 'without a single word of exaggeration'?",
-          "options": [
-            "Because BBC editors limited wartime dispatches to short factual bulletins",
-            "Because Allied military censors banned reporters from naming camp locations",
-            "So no one could ever claim the camps were wartime propaganda",
-            "Because he feared emotional language would upset British radio listeners"
-          ],
-          "correctIndex": 2,
-          "feedback": "Dimbleby deliberately avoided exaggeration so his eyewitness testimony would stand forever against denial."
-        },
-        {
-          "question": "Why did nearly fourteen thousand prisoners still die at Bergen-Belsen even after British medical teams arrived in April 1945?",
+          "question": "Why did nearly fourteen thousand prisoners still die at Bergen-Belsen even after British doctors arrived in April 1945?",
           "options": [
             "British medical units arrived without emergency food or supplies",
             "Typhus and starvation had already wrecked their bodies",
@@ -13778,17 +13771,28 @@
           ],
           "correctIndex": 1,
           "feedback": "Liberation could not instantly undo years of abuse: typhus and starvation had already wrecked thousands of bodies, while hundreds of thousands of lone survivors waited years in Displaced Persons camps."
+        },
+        {
+          "question": "What warning did Chief Prosecutor Robert H. Jackson deliver at Nuremberg on 21 November 1945?",
+          "options": [
+            "That wartime film reels should be sealed away from future public view",
+            "That only lower-ranking soldiers should face trial in local German courts",
+            "That civilization cannot ignore these wrongs or survive them being repeated",
+            "That the camps had already been cleared safely before British troops arrived"
+          ],
+          "correctIndex": 2,
+          "feedback": "Robert H. Jackson warned that civilization cannot tolerate such calculated, devastating wrongs being ignored, because it cannot survive their being repeated."
         }
       ],
       "monday_cold_call": {
-        "question": "Why did BBC reporter Richard Dimbleby insist on telling 'the exact truth... without a single word of exaggeration' at Bergen-Belsen in April 1945, and what core warning did Primo Levi leave behind?",
-        "answer": "Dimbleby recorded plain eyewitness truth so no one could ever claim the camps were wartime propaganda, while Auschwitz survivor Primo Levi warned, 'It happened, therefore it can happen again: this is the core of what we have to say.'"
+        "question": "Why did British Army medical teams and film crews document Bergen-Belsen so carefully in April 1945—and what warning did Robert H. Jackson deliver at Nuremberg that November?",
+        "answer": "They recorded every detail so no future liar could pretend the camps were wartime rumours, and Jackson warned at Nuremberg that civilization cannot ignore such wrongs because it cannot survive their being repeated."
       },
       "hinge_question": "<strong>Think:</strong> Which lawyer coined the word \"genocide\" in 1944, and why is 27 January marked worldwide as Holocaust Memorial Day?<br><br><strong>Pair:</strong> What landmark legal principle did the 1945–1946 Nuremberg Trials establish whenever a perpetrator claimed \"I was only following orders\"?<br><br><strong>Share:</strong> Looking at the Berlin Memorial on the cover, why did modern democratic Germany place this memorial right beside its Parliament?",
       "questions": [
-        "Which concentration camp did British forces liberate on 15 April 1945 where Richard Dimbleby recorded his broadcast?",
-        "Why did Dimbleby say he had to tell \"the exact truth of what I have seen with my own eyes\"?",
-        "Who coined the legal term \"genocide\" in 1944, and what new offence was prosecuted at Nuremberg?"
+        "Which Allied division liberated Bergen-Belsen on 15 April 1945, and how many prisoners were found inside?",
+        "Why did nearly fourteen thousand prisoners still die at Bergen-Belsen after British doctors arrived?",
+        "Who coined the legal term \"genocide\" in 1944, and what did Robert H. Jackson warn at Nuremberg in November 1945?"
       ],
       "audio_file": "/audio/reading/the_shoah/r6.mp3",
       "studio_audio": "/audio/reading/the_shoah/r6.mp3",

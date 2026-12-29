@@ -1,0 +1,1423 @@
+{
+  "unitId": "cie_20c_core",
+  "unitTitle": "The Twentieth Century: International Relations since 1919",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "KT 1.1: The Paris Peace Conference & Terms of Versailles (1919)",
+      "enquiry": "Why did the Big Three compromise when drawing up the Treaty of Versailles?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "‘Clemenceau got most of what he wanted from the Treaty of Versailles.’ How far do you agree with this statement? [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Why did the Big Three disagree over how harshly to treat Germany at the Paris Peace Conference? [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe the main military terms of the Treaty of Versailles. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Aims of Woodrow Wilson & Georges Clemenceau",
+          "question": "Why did Wilson and Clemenceau clash at Paris in January 1919?",
+          "digest": "In January 1919, delegates from thirty-two nations gathered at the Paris Peace Conference to debate each leader’s motives. Defeated Germany was not invited. The main decisions fell to the Big Three : US President…"
+        },
+        {
+          "step": 2,
+          "title": "Lloyd George’s Balancing Act",
+          "question": "Why did David Lloyd George push for a moderate peace?",
+          "digest": "Between Wilson and Clemenceau stood David Lloyd George . Before the December 1918 British election, voters shouted slogans demanding harsh punishment for Germany. Lloyd George promised to make Germany pay, yet in…"
+        },
+        {
+          "step": 3,
+          "title": "Compromises Among the Victors",
+          "question": "Why did the victors not get everything they wanted?",
+          "digest": "Because no leader controlled the conference alone, the victors did not get everything they wanted and had to make compromises . Clemenceau wanted to split the Rhineland from Germany permanently and set reparations…"
+        },
+        {
+          "step": 4,
+          "title": "Territorial Losses & Military Limits",
+          "question": "What were the territorial and military terms of Versailles?",
+          "digest": "The Treaty of Versailles stripped Germany of severe territorial losses: around 13 per cent of its European land and six million people. Alsace-Lorraine returned to France. The Polish Corridor gave Poland sea access and…"
+        },
+        {
+          "step": 5,
+          "title": "War Guilt & Reparations",
+          "question": "Why did Article 231 and reparations anger Germany so deeply?",
+          "digest": "The most bitter clause was Article 231, known as War Guilt . It forced Germany to accept sole blame for starting the war and causing all Allied losses. That legal admission unlocked massive reparations , fixed in 1921…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Woodrow Wilson’s Fourteen Points (January 1918)",
+          "provenance": "President Woodrow Wilson, speech to US Congress, 8 January 1918.",
+          "summary": "Wilson’s idealism raised hopes across Germany for a moderate peace."
+        },
+        {
+          "letter": "B",
+          "title": "Georges Clemenceau at Paris (1919)",
+          "provenance": "Statement by French Prime Minister Georges Clemenceau during the 1919 conference.",
+          "summary": "France had been invaded by Germany in both 1870 and 1914."
+        },
+        {
+          "letter": "C",
+          "title": "British Election View (December 1918)",
+          "provenance": "Sir Eric Geddes, a senior British minister, speaking at Cambridge Guildhall, December 1918.",
+          "summary": "British politicians campaigned immediately after the Armistice."
+        },
+        {
+          "letter": "D",
+          "title": "The Signing of Peace in the Hall of Mirrors (1919)",
+          "provenance": "Official painting by Sir William Orpen, Imperial War Museum, 1919.",
+          "summary": "Germany was summoned only to sign the finished treaty text."
+        },
+        {
+          "letter": "E",
+          "title": "Article 231 of the Treaty of Versailles (June 1919)",
+          "provenance": "Extract from the Treaty of Versailles, Part VIII (Reparations), 28 June 1919.",
+          "summary": "Many Germans believed Russia, Austria-Hungary, and Britain shared blame for 1914."
+        }
+      ],
+      "vocab": [
+        "Big Three",
+        "Fourteen Points",
+        "Self-determination",
+        "Compromise",
+        "Demilitarised",
+        "Polish Corridor",
+        "War Guilt",
+        "Reparations",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Emperor Haile Selassie",
+        "Adolf Hitler",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Fidel Castro",
+        "Ho Chi Minh",
+        "Imre Nagy",
+        "Alexander Dubček",
+        "Lech Walesa"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "KT 1.2: Impact on Germany to 1923 & Fairness of the Treaty (1919–1923)",
+      "enquiry": "Could the Treaty of Versailles be justified given its impact on Germany up to 1923?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Why did the Treaty of Versailles weaken the Weimar Republic between 1919 and 1923? [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "9 marks",
+          "prompt": "Study Sources A to E. How far do these sources support the view that the Treaty of Versailles could not be justified? Use the sources and your knowledge to explain your answer. [9 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "What happened during the Ruhr crisis of 1923? [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Political Shock & Uprisings in Germany",
+          "question": "What was the political impact of Versailles on Germany in 1919–20?",
+          "digest": "News of Versailles unleashed fierce political anger inside Germany. Many citizens believed the new Weimar Republic had betrayed the army—a false rumour known as the stab-in-the-back myth. Right-wing nationalists…"
+        },
+        {
+          "step": 2,
+          "title": "Reparations Default & the Ruhr Crisis",
+          "question": "Why did the Ruhr crisis erupt in January 1923?",
+          "digest": "By late 1922, Germany struggled with heavy reparations payments. When it fell behind on timber and coal deliveries, French and Belgian troops marched into the Ruhr —Germany’s richest industrial valley—in January 1923.…"
+        },
+        {
+          "step": 3,
+          "title": "Hyperinflation & Social Suffering",
+          "question": "What was the social impact of hyperinflation in 1923?",
+          "digest": "To pay striking Ruhr workers without tax income from the valley, Germany printed billions of paper marks. Money lost value overnight, causing catastrophic hyperinflation . By November 1923, one loaf of bread cost 200…"
+        },
+        {
+          "step": 4,
+          "title": "Arguments That Versailles Was Unfair",
+          "question": "Why did critics argue the Treaty of Versailles could not be justified?",
+          "digest": "Many contemporary reactions condemned Versailles as harsh and shortsighted. British economist John Maynard Keynes warned in 1919 that demanding massive reparations would ruin Germany and drag down all of Europe. German…"
+        },
+        {
+          "step": 5,
+          "title": "Arguments That Versailles Was Justified",
+          "question": "Why did supporters believe the Treaty of Versailles was justified at the time?",
+          "digest": "Supporters argued over whether the Treaty of Versailles could be justified in 1919. They pointed to Germany’s harsh Treaty of Brest-Litovsk imposed on Russia in 1918, while Germany’s factories survived intact compared…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "German Newspaper Headline (7 May 1919)",
+          "provenance": "Deutsche Zeitung, a German nationalist newspaper, reacting to the draft Treaty of Versailles.",
+          "summary": "Many Germans expected a moderate settlement based on Wilson’s Fourteen Points."
+        },
+        {
+          "letter": "B",
+          "title": "French Defence of the Ruhr Occupation (January 1923)",
+          "provenance": "Speech by French Prime Minister Raymond Poincaré justifying troops entering the Ruhr.",
+          "summary": "France depended on German coal and cash repayments to repair war damage."
+        },
+        {
+          "letter": "C",
+          "title": "Hyperinflation Banknotes Used as Toys (1923)",
+          "provenance": "German archival photograph showing children stacking worthless bundles of paper marks, 1923.",
+          "summary": "By November 1923, one US dollar exchanged for over four trillion marks."
+        },
+        {
+          "letter": "D",
+          "title": "John Maynard Keynes, The Economic Consequences of the Peace (1919)",
+          "provenance": "Extract from Keynes’s book written after resigning from the British delegation at Paris.",
+          "summary": "Keynes’s book became a bestseller in Britain and the USA."
+        },
+        {
+          "letter": "E",
+          "title": "Comparing Versailles with Brest-Litovsk (1919)",
+          "provenance": "Contemporary British journalist writing in June 1919.",
+          "summary": "Under Brest-Litovsk, Russia lost 34% of its population and 54% of its industry."
+        }
+      ],
+      "vocab": [
+        "Stab-in-the-back myth",
+        "Kapp Putsch",
+        "Ruhr",
+        "Passive resistance",
+        "Hyperinflation",
+        "Rentenmark",
+        "Brest-Litovsk",
+        "Justified",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Emperor Haile Selassie",
+        "Adolf Hitler",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Fidel Castro",
+        "Ho Chi Minh",
+        "Imre Nagy",
+        "Alexander Dubček",
+        "Lech Walesa"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "KT 2.1: League Organisation, 1920s Peacekeeping & Humanitarian Work (1920–1929)",
+      "enquiry": "How successful was the League of Nations in peacekeeping and humanitarian work during the 1920s?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "‘The League of Nations was mostly a success in the 1920s.’ How far do you agree with this statement? [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Why was the absence of the USA a major weakness for the League of Nations? [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe the humanitarian work carried out by the League of Nations in the 1920s. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Organisation, Membership & Weaknesses",
+          "question": "Why did the League’s organisation and membership create serious weaknesses?",
+          "digest": "Founded in Geneva in January 1920, the League of Nations aimed to prevent war through collective security. Its main organisation included the Assembly (all members, voting once a year), the powerful Council (Britain,…"
+        },
+        {
+          "step": 2,
+          "title": "Vilna & the Aaland Islands",
+          "question": "Why did the League succeed in the Aaland Islands yet fail in Vilna?",
+          "digest": "Early peacekeeping showed sharp contrasts. In 1920, Polish troops seized Vilna , Lithuania’s capital; France backed Poland and Britain refused action, exposing great-power self-interest. By contrast, Sweden and Finland…"
+        },
+        {
+          "step": 3,
+          "title": "The Corfu Crisis",
+          "question": "How did the 1923 Corfu crisis damage the League’s authority?",
+          "digest": "In August 1923, Italian general Enrico Tellini was murdered on Greek soil while mapping Albania’s border. Italy’s fascist dictator Benito Mussolini furiously bombarded and occupied the Greek island of Corfu , killing…"
+        },
+        {
+          "step": 4,
+          "title": "The Bulgarian Crisis",
+          "question": "Why did the League succeed in Bulgaria in 1925?",
+          "digest": "In October 1925, Greek soldiers invaded Bulgaria after a deadly border shootout. Bulgaria obeyed the Covenant by refusing to fight back and telegraphing the League in Geneva immediately. Unanimously condemned by great…"
+        },
+        {
+          "step": 5,
+          "title": "Humanitarian Work & Commissions",
+          "question": "How important was the League’s humanitarian work in the 1920s?",
+          "digest": "Away from dramatic border crises, the League’s humanitarian work achieved lasting success. Fridtjof Nansen’s Commission returned over 400,000 prisoners of war home and issued Nansen Passports to stateless refugees . Its…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Punch Cartoon: \"The Gap in the Bridge\" (December 1919)",
+          "provenance": "Leonard Raven-Hill, Punch magazine, 10 December 1919.",
+          "summary": "The US Senate refused to ratify Versailles in November 1919."
+        },
+        {
+          "letter": "B",
+          "title": "Article 16 of the League Covenant (1919)",
+          "provenance": "Official text of the Covenant of the League of Nations, Article 16.",
+          "summary": "The League had no standing military force to compel obedience."
+        },
+        {
+          "letter": "C",
+          "title": "British Foreign Secretary on Vilna (1920)",
+          "provenance": "Private British Foreign Office memorandum regarding Polish seizure of Vilna, 1920.",
+          "summary": "Polish forces held Vilna throughout the interwar years."
+        },
+        {
+          "letter": "D",
+          "title": "Greek Reaction to the Bulgaria Verdict (1925)",
+          "provenance": "Comment reported in Athens newspapers after the League fined Greece in November 1925.",
+          "summary": "Mussolini forced Greece to pay 50 million lire two years earlier."
+        },
+        {
+          "letter": "E",
+          "title": "Fridtjof Nansen on Stateless Refugees (1922)",
+          "provenance": "Address by Dr Fridtjof Nansen, League High Commissioner for Refugees, 1922.",
+          "summary": "Over 450,000 Nansen Passports were eventually issued."
+        }
+      ],
+      "vocab": [
+        "Collective security",
+        "Unanimity",
+        "Vilna",
+        "Aaland Islands",
+        "Corfu",
+        "Bulgaria",
+        "Nansen Passport",
+        "ILO",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Emperor Haile Selassie",
+        "Adolf Hitler",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Fidel Castro",
+        "Ho Chi Minh",
+        "Imre Nagy",
+        "Alexander Dubček",
+        "Lech Walesa"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "KT 2.2: The Great Depression, Manchuria & Abyssinia (1929–1936)",
+      "enquiry": "Why did the League of Nations collapse under the crises of the 1930s?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "‘The Manchurian crisis was the main reason the League of Nations failed in the 1930s.’ How far do you agree with this statement? [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Why did the Great Depression make the work of the League of Nations harder in the 1930s? [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "What was the Hoare-Laval Pact of 1935? [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Impact of the Great Depression",
+          "question": "How did the Great Depression make the League’s work far harder?",
+          "digest": "In October 1929, the Wall Street Crash triggered the Great Depression across the 1930s. Factories closed, banks collapsed, and high tariffs shattered world trade. Britain and France refused to cut precious exports by…"
+        },
+        {
+          "step": 2,
+          "title": "Causes & Events of the Manchurian Crisis",
+          "question": "Why did Japan invade Manchuria in September 1931?",
+          "digest": "The Depression devastated Japan’s silk exports and left millions hungry. Army generals argued Japan needed land, coal, and food—and targeted Manchuria in north-east China. In September 1931, Japanese officers blew up…"
+        },
+        {
+          "step": 3,
+          "title": "Consequences of the Manchurian Crisis",
+          "question": "What were the consequences of the Manchurian crisis for the League?",
+          "digest": "In October 1932, the Lytton Report condemned Japan and ordered it to return Manchuria to China. The League Assembly voted 42 to 1 against Japan. In February 1933, Japanese envoy Matsuoka simply walked out, and Japan…"
+        },
+        {
+          "step": 4,
+          "title": "Mussolini’s Invasion of Abyssinia",
+          "question": "Why did Mussolini invade Abyssinia and how did Britain and France respond?",
+          "digest": "In October 1935, the Abyssinian crisis began when Italy invaded Abyssinia (Ethiopia), an independent League member in East Africa. Mussolini wanted empire, revenge for Italy’s 1896 defeat at Adowa, and distraction from…"
+        },
+        {
+          "step": 5,
+          "title": "Hoare-Laval Pact & Death of the League",
+          "question": "Why did the Abyssinian crisis kill the League of Nations as a peacekeeper?",
+          "digest": "In December 1935, newspapers leaked the secret Hoare-Laval Pact . British and French ministers had offered to hand two-thirds of Abyssinia to Mussolini behind the League’s back to end the war quickly. Furious public…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Extracts from the Lytton Report (October 1932)",
+          "provenance": "Official report of the League Commission chaired by Lord Lytton, October 1932.",
+          "summary": "Japan ignored the report and left the League in March 1933."
+        },
+        {
+          "letter": "B",
+          "title": "David Low Cartoon: \"The Doormat\" (1933)",
+          "provenance": "Political cartoon published in the British press reacting to League weakness over Japan and China.",
+          "summary": "Japan ignored the 42–1 Assembly vote and kept Manchuria."
+        },
+        {
+          "letter": "C",
+          "title": "British Cabinet Fear of Closing the Suez Canal (1935)",
+          "provenance": "Minute from British Cabinet discussions on Abyssinia, autumn 1935.",
+          "summary": "British ships kept the Suez Canal open to Italian troop transports throughout 1935."
+        },
+        {
+          "letter": "D",
+          "title": "Emperor Haile Selassie’s Speech to the League (30 June 1936)",
+          "provenance": "Emperor Haile Selassie of Abyssinia addressing the League Assembly in Geneva, 30 June 1936.",
+          "summary": "Italian fascists shouted during his speech before delegates sat silently."
+        },
+        {
+          "letter": "E",
+          "title": "British Newspaper Condemnation of the Hoare-Laval Pact (December 1935)",
+          "provenance": "Editorial in a British national newspaper, December 1935.",
+          "summary": "Only weeks earlier Britain’s government had won an election promising to back the League."
+        }
+      ],
+      "vocab": [
+        "Great Depression",
+        "Manchuria",
+        "Mukden Incident",
+        "Lytton Report",
+        "Abyssinia",
+        "Suez Canal",
+        "Hoare-Laval Pact",
+        "Rome-Berlin Axis",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Emperor Haile Selassie",
+        "Adolf Hitler",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Fidel Castro",
+        "Ho Chi Minh",
+        "Imre Nagy",
+        "Alexander Dubček",
+        "Lech Walesa"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "KT 3.1: Hitler’s Aims, Rearmament, Rhineland & Anschluss (1933–1938)",
+      "enquiry": "Why did Britain and France fail to stop Hitler overturning Versailles between 1933 and 1938?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "7 marks",
+          "prompt": "Study Source C. How useful is this ballot paper to a historian studying Austrian support for the Anschluss in 1938? Explain using Source C and your own knowledge. [7 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Why was Hitler able to remilitarise the Rhineland in 1936 without facing opposition? [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "What were Hitler’s main foreign policy aims in the 1930s? [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Versailles Legacy, League Failures & Hitler’s Aims",
+          "question": "What were Hitler’s main foreign policy aims when he took power in 1933?",
+          "digest": "Adolf Hitler exploited the long-term consequences of the Treaty of Versailles and the failures of the League of Nations . Bitter German resentment over land losses and weak Allied action in Manchuria convinced him…"
+        },
+        {
+          "step": 2,
+          "title": "Rearmament & the Saar Plebiscite",
+          "question": "How did Hitler rebuild German power through rearmament and the Saar vote?",
+          "digest": "In October 1933, Hitler quit the League’s Disarmament Conference and secretly expanded factories and pilot training. By March 1935, he unveiled open rearmament : revealing the Luftwaffe air force and bringing back…"
+        },
+        {
+          "step": 3,
+          "title": "Remilitarisation of the Rhineland",
+          "question": "Why was the remilitarisation of the Rhineland a major turning point?",
+          "digest": "On 7 March 1936, Hitler ordered 22,000 lightly armed troops into the demilitarised Rhineland. This remilitarisation boldly broke both Versailles and Locarno. Privately, Hitler admitted his soldiers held orders to…"
+        },
+        {
+          "step": 4,
+          "title": "Alliances & the Spanish Civil War",
+          "question": "How did new alliances strengthen Hitler before 1938?",
+          "digest": "Between 1936 and 1937, Hitler escaped diplomatic isolation. He sent Luftwaffe planes and weapons to aid Franco’s nationalists during the Spanish Civil War, testing dive-bombing tactics on towns like Guernica while…"
+        },
+        {
+          "step": 5,
+          "title": "Anschluss with Austria",
+          "question": "How did Hitler achieve Anschluss with Austria in March 1938?",
+          "digest": "In 1934, Mussolini had stopped Hitler seizing Austria. By March 1938, Italy was Germany’s ally, giving Hitler a free hand. Austrian Nazis rioted inside Vienna, and Hitler bullied Austrian Chancellor Kurt Schuschnigg…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Hitler’s Mein Kampf on Lebensraum (1925)",
+          "provenance": "Extract from Adolf Hitler’s political book Mein Kampf, published in 1925.",
+          "summary": "Western leaders often underestimated how literally Hitler meant his book."
+        },
+        {
+          "letter": "B",
+          "title": "British Cartoon on Rearmament & the Rhineland (1936)",
+          "provenance": "Contemporary political cartoon mocking Hitler’s defiance of Versailles and the Rhineland zone.",
+          "summary": "In March 1936 Germany violated both Versailles and Locarno."
+        },
+        {
+          "letter": "C",
+          "title": "Hitler’s Reflection on the 1936 Rhineland Gamble",
+          "provenance": "Adolf Hitler speaking privately to his interpreter Paul Schmidt after March 1936.",
+          "summary": "German troops carried sealed orders to withdraw if opposed."
+        },
+        {
+          "letter": "D",
+          "title": "Lord Lothian on the Rhineland (1936)",
+          "provenance": "British peer Lord Lothian commenting in March 1936 on German troops entering the Rhineland.",
+          "summary": "Britain also faced military weakness and fear of another Somme."
+        },
+        {
+          "letter": "E",
+          "title": "Staged Anschluss Plebiscite Ballot Paper (April 1938)",
+          "provenance": "Official ballot paper issued in Austria and Germany on 10 April 1938.",
+          "summary": "Official Nazi figures claimed 99.7% voted Yes."
+        }
+      ],
+      "vocab": [
+        "Lebensraum",
+        "Rearmament",
+        "Luftwaffe",
+        "Saar plebiscite",
+        "Remilitarisation",
+        "Anti-Comintern Pact",
+        "Anschluss",
+        "Guernica",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Emperor Haile Selassie",
+        "Adolf Hitler",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Fidel Castro",
+        "Ho Chi Minh",
+        "Imre Nagy",
+        "Alexander Dubček",
+        "Lech Walesa"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "KT 3.2: Appeasement, Munich, Nazi–Soviet Pact & Outbreak of War (1938–1939)",
+      "enquiry": "Was appeasement justified, and why did war break out in September 1939?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "‘Hitler’s foreign policy was the main reason war broke out in Europe in 1939.’ How far do you agree with this statement? [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Why did Stalin sign the Nazi–Soviet Pact with Hitler in 1939? [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "What was agreed in the Nazi–Soviet Pact of 1939? [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Appeasement: Arguments For & Against",
+          "question": "Why did Neville Chamberlain follow the policy of appeasement?",
+          "digest": "British Prime Minister Neville Chamberlain defended appeasement —granting Hitler’s seemingly reasonable demands to avoid war. Supporters argued Britain was not yet ready to fight, remembering the horrors of 1914–18,…"
+        },
+        {
+          "step": 2,
+          "title": "The Sudetenland Crisis & Munich Agreement",
+          "question": "What was decided at the Munich Conference in September 1938?",
+          "digest": "Three million German-speakers lived in Czechoslovakia’s fortified border region, the Sudetenland . Hitler demanded the land, threatening European war. On 29 September 1938, Britain, France, Germany, and Italy held the…"
+        },
+        {
+          "step": 3,
+          "title": "Invasion of Czechoslovakia & End of Appeasement",
+          "question": "Why did the March 1939 invasion of Czechoslovakia end appeasement?",
+          "digest": "On 15 March 1939, German troops rolled into Prague and seized the rest of Czechoslovakia . This invasion crossed a decisive moral line: unlike Austria or the Sudetenland, most Czechs were not German-speaking, shattering…"
+        },
+        {
+          "step": 4,
+          "title": "The Nazi–Soviet Pact",
+          "question": "Why did bitter enemies Hitler and Stalin sign the Nazi–Soviet Pact?",
+          "digest": "On 23 August 1939, mortal enemies Nazi Germany and the communist USSR stunned the globe by signing the Nazi–Soviet Pact . Publicly, both pledged ten years of peace. Secretly, they agreed to invade and divide Poland…"
+        },
+        {
+          "step": 5,
+          "title": "Invasion of Poland & Declarations of War",
+          "question": "Why did Britain and France declare war on Germany in September 1939?",
+          "digest": "Convinced Britain and France would back down once again after Munich, Hitler ordered the invasion of Poland on 1 September 1939. German tanks and bombers struck without warning, and Soviet troops entered eastern Poland…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Churchill’s Speech on the Munich Agreement (5 October 1938)",
+          "provenance": "Winston Churchill speaking in the House of Commons after Munich.",
+          "summary": "Churchill was a backbench MP opposing Chamberlain’s cabinet policy."
+        },
+        {
+          "letter": "B",
+          "title": "British Chiefs of Staff Warning (September 1938)",
+          "provenance": "Secret British military briefing to Prime Minister Chamberlain before Munich.",
+          "summary": "Between September 1938 and September 1939, British fighter output soared."
+        },
+        {
+          "letter": "C",
+          "title": "Berryman Cartoon on Appeasement & Czechoslovakia (1938)",
+          "provenance": "Political cartoon published in the United States in 1938 commenting on European appeasement.",
+          "summary": "Czechoslovakia was excluded from the Munich talks over its own border."
+        },
+        {
+          "letter": "D",
+          "title": "Clifford Berryman Cartoon: \"Rendezvous\" / Honeymoon (1939)",
+          "provenance": "American cartoonist Clifford Berryman, Washington Evening Star, August 1939.",
+          "summary": "Hitler and Stalin had spent years denouncing each other’s ideologies."
+        },
+        {
+          "letter": "E",
+          "title": "Britain Declares War Radio Broadcast (3 September 1939)",
+          "provenance": "Archival photograph of British citizens listening to the declaration of war, 3 September 1939.",
+          "summary": "Chamberlain told listeners \"everything that I have worked for has crashed into ruins.\""
+        }
+      ],
+      "vocab": [
+        "Appeasement",
+        "Sudetenland",
+        "Munich Agreement",
+        "Prague",
+        "Guarantee to Poland",
+        "Nazi–Soviet Pact",
+        "Two-front war",
+        "Ultimatum",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Emperor Haile Selassie",
+        "Adolf Hitler",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Fidel Castro",
+        "Ho Chi Minh",
+        "Imre Nagy",
+        "Alexander Dubček",
+        "Lech Walesa"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "KT 4.1: Wartime Conferences & Soviet Control of Eastern Europe (1945–1948)",
+      "enquiry": "Why did the US–Soviet alliance collapse as the USSR took control of Eastern Europe?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Why did tension between the USA and USSR increase sharply between Yalta and Potsdam in 1945? [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "7 marks",
+          "prompt": "Study Sources A and B. How far do these two sources agree about Soviet actions in Eastern Europe? Explain using the sources and your own knowledge. [7 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "What was decided at the Yalta Conference of 1945? [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Ideology & the Tehran and Yalta Conferences",
+          "question": "Why were tensions already growing at Tehran and Yalta?",
+          "digest": "America’s capitalist democracy and the Soviet Union’s communist dictatorship united solely by hating Hitler. At the Tehran conference in November 1943, Stalin angrily pressed Britain and the USA to open a French second…"
+        },
+        {
+          "step": 2,
+          "title": "The Potsdam Conference & Atomic Shadow",
+          "question": "Why did the US–Soviet alliance break down further at Potsdam?",
+          "digest": "By the Potsdam conference (July 1945), Germany was defeated and the breakdown of the US–Soviet alliance began as Germany fell. Leaders changed too: Roosevelt had died and blunt anti-communist Harry Truman replaced him,…"
+        },
+        {
+          "step": 3,
+          "title": "Creating Soviet Satellite States",
+          "question": "How did the USSR gain control of Eastern Europe by 1948?",
+          "digest": "Having lost 27 million citizens defeating Nazi Germany, Stalin demanded loyal buffer states across Eastern Europe for the USSR. Wherever Red Army units remained, Soviet-backed communists dismantled rival parties step by…"
+        },
+        {
+          "step": 4,
+          "title": "The Iron Curtain & Kennan’s Telegram",
+          "question": "Why did the Iron Curtain speech and telegrams harden superpower suspicion?",
+          "digest": "In February 1946, US diplomat George Kennan sent the Long Telegram from Moscow, warning that Stalin was hostile and only understood firmness. Seven months later, in September 1946, Soviet ambassador Novikov sent an…"
+        },
+        {
+          "step": 5,
+          "title": "Two Europes & Yugoslavia’s Exception",
+          "question": "How complete was Soviet control over Eastern Europe by 1948?",
+          "digest": "By 1948, Europe stood starkly split down the middle. Behind the Iron Curtain, secret police crushed dissent while Moscow created Cominform in 1947 to discipline foreign communist parties and enforce strict Kremlin…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Truman and Stalin at Potsdam (July 1945)",
+          "provenance": "Official US photograph of President Harry Truman and Joseph Stalin shaking hands at Potsdam, July 1945.",
+          "summary": "Stalin already knew about the bomb via Soviet spies."
+        },
+        {
+          "letter": "B",
+          "title": "Joseph Stalin’s Reply to Churchill (March 1946)",
+          "provenance": "Interview given by Soviet leader Joseph Stalin to the newspaper Pravda, 14 March 1946.",
+          "summary": "The USSR lost around 27 million people during the Second World War."
+        },
+        {
+          "letter": "C",
+          "title": "Soviet Poster Promoting the 1946 Bloc Elections",
+          "provenance": "Archival 1946 Soviet-era political election poster promoting communist unity.",
+          "summary": "Western observers complained elections violated Yalta’s pledge of free votes."
+        },
+        {
+          "letter": "D",
+          "title": "Winston Churchill’s \"Iron Curtain\" Speech (5 March 1946)",
+          "provenance": "Speech delivered by former British Prime Minister Winston Churchill at Fulton, Missouri, USA.",
+          "summary": "President Truman sat applauding behind Churchill during the speech."
+        },
+        {
+          "letter": "E",
+          "title": "George Kennan’s Long Telegram (February 1946)",
+          "provenance": "Secret cable sent by US diplomat George Kennan from Moscow to Washington, 22 February 1946.",
+          "summary": "The 8,000-word telegram transformed Truman’s foreign policy."
+        }
+      ],
+      "vocab": [
+        "Tehran",
+        "Yalta",
+        "Potsdam",
+        "Satellite states",
+        "Salami tactics",
+        "Iron Curtain",
+        "Long Telegram",
+        "Cominform",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Emperor Haile Selassie",
+        "Adolf Hitler",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Fidel Castro",
+        "Ho Chi Minh",
+        "Imre Nagy",
+        "Alexander Dubček",
+        "Lech Walesa"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "KT 4.2: US Containment, Berlin Blockade & Cold War Blame (1947–1949)",
+      "enquiry": "Who was more to blame for starting the Cold War: the USA or the USSR?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "‘The USSR was more to blame than the USA for starting the Cold War.’ How far do you agree with this statement? [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "What were the main consequences of the Berlin Blockade (1948–49)? [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Why did the USA introduce the Marshall Plan in 1947? [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Containment: Truman Doctrine & Marshall Plan",
+          "question": "How did the Truman Doctrine and Marshall Plan put containment into action?",
+          "digest": "In March 1947, fearing communists would win civil war in Greece and pressure Turkey, President Truman launched the Truman Doctrine . America pledged money and arms to free nations resisting subjugation. This ended US…"
+        },
+        {
+          "step": 2,
+          "title": "The Berlin Blockade",
+          "question": "Why did Stalin blockade West Berlin in June 1948?",
+          "digest": "Western-run West Berlin sat deep inside the Soviet zone like a glowing capitalist showcase. In June 1948, Britain, France, and the USA merged their German zones and introduced a new currency—the Deutschmark —without…"
+        },
+        {
+          "step": 3,
+          "title": "The Berlin Airlift",
+          "question": "How did the Berlin Airlift defeat Stalin’s blockade without war?",
+          "digest": "Truman faced a stark choice: abandon Berlin or push tanks down blocked highways and risk war. Instead, US and British planes launched the Berlin Airlift . Around the clock for 324 days, cargo aircraft landed every…"
+        },
+        {
+          "step": 4,
+          "title": "Division of Germany, NATO & Warsaw Pact",
+          "question": "What were the long-term consequences of the Berlin Blockade?",
+          "digest": "The blockade’s consequences reshaped Europe for forty years. Days after the Berlin Blockade ended in 1949, the division of Germany became formal: Western zones formed capitalist West Germany (FRG), and Moscow created…"
+        },
+        {
+          "step": 5,
+          "title": "Assessing Cold War Responsibility",
+          "question": "How do historians weigh US versus Soviet blame for starting the Cold War?",
+          "digest": "Early Western historians blamed Stalin squarely: rigged elections, Communist satellite states, and the brutal Berlin Blockade looked like relentless expansion breaking Yalta’s free-election pledges. To Truman and…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Truman Doctrine Address to Congress (12 March 1947)",
+          "provenance": "President Harry Truman addressing the US Congress, 12 March 1947.",
+          "summary": "Truman requested $400 million for Greece and Turkey."
+        },
+        {
+          "letter": "B",
+          "title": "Clifford Berryman Cartoon on Greek Aid (1947)",
+          "provenance": "Clifford Berryman cartoon in the Washington Evening Star reacting to Truman’s Greek aid bill, 1947.",
+          "summary": "Many Americans hoped to retreat into isolationism after 1945."
+        },
+        {
+          "letter": "C",
+          "title": "Marshall Plan Poster in West Berlin (1949)",
+          "provenance": "Official Marshall Plan poster displayed in West Germany and West Berlin, 1949.",
+          "summary": "Over $13 billion rebuilt Western Europe’s factories and railways."
+        },
+        {
+          "letter": "D",
+          "title": "Vyshinsky’s UN Attack on the Marshall Plan (September 1947)",
+          "provenance": "Soviet delegate Andrei Vyshinsky addressing the United Nations General Assembly, 18 September 1947.",
+          "summary": "Moscow banned Czechoslovakia and Poland from attending Marshall talks."
+        },
+        {
+          "letter": "E",
+          "title": "The \"Candy Bomber\" Over West Berlin (1948–49)",
+          "provenance": "US Air Force photograph showing Colonel Gail Halvorsen’s candy parachutes dropped to Berlin children, 1948–49.",
+          "summary": "Over 2.3 million tons of supplies kept West Berlin alive for 324 days."
+        }
+      ],
+      "vocab": [
+        "Truman Doctrine",
+        "Containment",
+        "Marshall Plan",
+        "Comecon",
+        "Deutschmark",
+        "Berlin Airlift",
+        "NATO",
+        "Warsaw Pact",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Emperor Haile Selassie",
+        "Adolf Hitler",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Fidel Castro",
+        "Ho Chi Minh",
+        "Imre Nagy",
+        "Alexander Dubček",
+        "Lech Walesa"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "KT 5.1: US Containment in Korea (1950–53) & Cuba (1959–62)",
+      "enquiry": "How effectively did the USA contain communism in Korea and Cuba?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "‘Kennedy emerged as the clear winner of the Cuban Missile Crisis.’ How far do you agree with this statement? [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Why did the USA intervene in the Korean War in 1950? [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe the main events of the Bay of Pigs invasion (1961). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "North Korean Invasion & US/UN Intervention",
+          "question": "Why did the USA and the UN intervene in Korea in June 1950?",
+          "digest": "After 1945, Korea stood divided at the 38th Parallel between communist North Korea and US-backed South Korea. In June 1950, Kim Il Sung launched a North Korean invasion , driving South Korean troops back toward Pusan.…"
+        },
+        {
+          "step": 2,
+          "title": "MacArthur, China & the Korean Outcome",
+          "question": "What was the role of MacArthur and the outcome of the Korean War?",
+          "digest": "In September 1950, MacArthur executed daring landings at Inchon, pushing North Koreans back toward China’s Yalu River border. Alarmed, Mao Zedong sent over 250,000 Chinese troops into Korea, hurling UN forces southward.…"
+        },
+        {
+          "step": 3,
+          "title": "Castro’s Revolution & the Bay of Pigs",
+          "question": "Why did US–Cuban relations collapse between 1959 and 1961?",
+          "digest": "Just ninety miles from Florida, Fidel Castro toppled Cuba’s pro-US dictator Batista in January 1959. When Castro took over American-owned sugar farms and oil refineries, Washington cut sugar purchases and trade. Castro…"
+        },
+        {
+          "step": 4,
+          "title": "Soviet Missiles & Kennedy’s Blockade",
+          "question": "How did Kennedy’s blockade resolve the Cuban Missile Crisis without nuclear war?",
+          "digest": "On 14 October 1962, a U-2 spy plane photographed Soviet missiles in Cuba, triggering the Cuban Missile Crisis. Rejecting air strikes that risked immediate nuclear war, Kennedy’s blockade (officially a quarantine)…"
+        },
+        {
+          "step": 5,
+          "title": "Aftermath of Cuba & Comparing Containment",
+          "question": "What was the aftermath of the Cuban Missile Crisis for both superpowers?",
+          "digest": "The Cuban Missile Crisis aftermath transformed superpower diplomacy overnight. Publicly, Kennedy appeared triumphant while Khrushchev looked humiliated—helping trigger Khrushchev’s removal by rivals in 1964—yet Cuba…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "MacArthur Landing at Inchon (September 1950)",
+          "provenance": "Official US Navy photograph of UN forces landing at Inchon, 15 September 1950.",
+          "summary": "Inchon briefly looked like total victory before China entered the war."
+        },
+        {
+          "letter": "B",
+          "title": "Truman on Dismissing General MacArthur (April 1951)",
+          "provenance": "Radio address by President Harry Truman explaining his dismissal of MacArthur, 11 April 1951.",
+          "summary": "MacArthur had been wildly popular in the USA before his dismissal."
+        },
+        {
+          "letter": "C",
+          "title": "Korean Civilian Refugees (1951)",
+          "provenance": "Archival photograph of Korean families fleeing fighting southward in winter 1951.",
+          "summary": "Fighting swung across the peninsula four separate times."
+        },
+        {
+          "letter": "D",
+          "title": "Adlai Stevenson Confronting the USSR at the UN (October 1962)",
+          "provenance": "US ambassador Adlai Stevenson presenting U-2 missile photos at the UN Security Council, 25 October 1962.",
+          "summary": "Stevenson challenged Soviet envoy Zorin to answer \"yes or no\" while refusing to wait for translation."
+        },
+        {
+          "letter": "E",
+          "title": "Khrushchev’s Private Letter to Kennedy (26 October 1962)",
+          "provenance": "Extract from Premier Nikita Khrushchev’s first letter to President Kennedy during the Cuban Missile Crisis.",
+          "summary": "A second, tougher letter adding the Turkey missiles demand arrived the next morning."
+        }
+      ],
+      "vocab": [
+        "38th Parallel",
+        "UN intervention",
+        "MacArthur",
+        "Castro",
+        "Bay of Pigs",
+        "Quarantine",
+        "Hotline",
+        "Test Ban Treaty",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Emperor Haile Selassie",
+        "Adolf Hitler",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Fidel Castro",
+        "Ho Chi Minh",
+        "Imre Nagy",
+        "Alexander Dubček",
+        "Lech Walesa"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "KT 5.2: American Involvement in the Vietnam War (1955–75)",
+      "enquiry": "Why was the world’s strongest superpower unable to defeat communist forces in Vietnam?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "‘Vietcong guerrilla tactics were the main reason the USA failed in Vietnam.’ How far do you agree with this statement? [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Why did opposition to the Vietnam War grow so strongly inside the USA by 1970? [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe the guerrilla tactics used by the Vietcong during the Vietnam War. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Domino Theory & Escalation",
+          "question": "Why did the USA become increasingly involved in Vietnam?",
+          "digest": "After Vietnamese forces defeated France at Dien Bien Phu in 1954, Vietnam split into communist North Vietnam under Ho Chi Minh and US-backed South Vietnam. Fearing the domino theory —that if South Vietnam fell, Laos,…"
+        },
+        {
+          "step": 2,
+          "title": "Guerrilla Warfare vs US Technology",
+          "question": "Why did US high-tech tactics struggle against Vietcong guerrilla warfare?",
+          "digest": "Communist Vietcong fighters avoided open battles against superior US firepower. Instead, they mastered guerrilla warfare tactics : ambushes, booby traps, vanishing into villages, and hidden networks like the Củ Chi…"
+        },
+        {
+          "step": 3,
+          "title": "The Tet Offensive & My Lai Shock",
+          "question": "Why was 1968 the decisive turning point in the Vietnam War?",
+          "digest": "In January 1968, Vietcong and North Vietnamese troops launched the surprise Tet Offensive across over 100 cities, even attacking the US Embassy in Saigon. Militarily, US forces defeated the attackers with heavy…"
+        },
+        {
+          "step": 4,
+          "title": "Growing Opposition in the USA",
+          "question": "Why did opposition to the Vietnam War grow so strongly inside the USA?",
+          "digest": "Growing opposition to the Vietnam War swept the USA through the late 1960s. Students protested the compulsory draft, which sent working-class and Black Americans to fight far more heavily. Veterans joined anti-war…"
+        },
+        {
+          "step": 5,
+          "title": "Withdrawal, Fall of Saigon & Reasons for Defeat",
+          "question": "Why did the USA withdraw and fail to contain communism in Vietnam?",
+          "digest": "President Richard Nixon launched Vietnamisation —gradually withdrawing American troops while arming South Vietnamese forces—paired with heavy bombing plus new diplomacy with China and the USSR. In January 1973, the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "President Eisenhower’s \"Domino\" Press Conference (7 April 1954)",
+          "provenance": "President Dwight Eisenhower explaining the importance of Indochina, April 1954.",
+          "summary": "France was losing the Battle of Dien Bien Phu as Eisenhower spoke."
+        },
+        {
+          "letter": "B",
+          "title": "Ho Chi Minh Trail Supply Bicycles",
+          "provenance": "Archival photograph of Vietnamese supply bikes pushed along jungle tracks.",
+          "summary": "Over 2 million tons of supplies travelled south along the Trail."
+        },
+        {
+          "letter": "C",
+          "title": "Walter Cronkite Broadcast on Tet (February 1968)",
+          "provenance": "CBS news anchor Walter Cronkite reporting to millions of US viewers after Huế, 27 February 1968.",
+          "summary": "Days later Johnson announced he would not seek re-election."
+        },
+        {
+          "letter": "D",
+          "title": "Martin Luther King Jr. Opposing the War (April 1967)",
+          "provenance": "Extract from Dr King’s speech at Riverside Church, New York, 4 April 1967.",
+          "summary": "By 1967 war spending soared past $25 billion annually."
+        },
+        {
+          "letter": "E",
+          "title": "Vietnamese Peace Delegate Madame Nguyễn Thị Bình (1973)",
+          "provenance": "Archival photograph of Nguyễn Thị Bình signing the Paris Peace Accords, January 1973.",
+          "summary": "Nguyễn Thị Bình served as Foreign Minister of the Provisional Revolutionary Government."
+        }
+      ],
+      "vocab": [
+        "Domino theory",
+        "Guerrilla warfare",
+        "Ho Chi Minh Trail",
+        "Agent Orange",
+        "Tet Offensive",
+        "Draft",
+        "Vietnamisation",
+        "Paris Peace Accords",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Emperor Haile Selassie",
+        "Adolf Hitler",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Fidel Castro",
+        "Ho Chi Minh",
+        "Imre Nagy",
+        "Alexander Dubček",
+        "Lech Walesa"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "KT 6.1: Hungary (1956), Berlin Wall (1961) & Czechoslovakia (1968)",
+      "enquiry": "How did the USSR crush challenges to its control in Hungary, Berlin, and Czechoslovakia?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Why was the Berlin Wall built in 1961? [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "7 marks",
+          "prompt": "Study Source D. Why was this statement published in this Soviet newspaper in 1968? Explain using Source D and your own knowledge. [7 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe the reforms introduced by Alexander Dubček during the Prague Spring (1968). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Opposition in Hungary & Imre Nagy",
+          "question": "Why did the Hungarian Uprising erupt in 1956 and how did Moscow react?",
+          "digest": "By autumn 1956, anger boiled into the Hungarian Uprising against harsh Stalinist leader Mátyás Rákosi , low wages, censorship, and secret police terror. Inspired by Khrushchev’s denunciation of Stalin, Budapest students…"
+        },
+        {
+          "step": 2,
+          "title": "The Refugee Crisis & Construction of the Berlin Wall",
+          "question": "Why did Khrushchev approve building the Berlin Wall in August 1961?",
+          "digest": "Throughout the 1950s, wealthy West Berlin shone inside communist East Germany led by hardliner Walter Ulbricht . Facing low living standards and strict police controls, roughly 2.7 million East Germans fled west through…"
+        },
+        {
+          "step": 3,
+          "title": "Alexander Dubček & the Prague Spring",
+          "question": "What reforms did Alexander Dubček launch during the 1968 Prague Spring?",
+          "digest": "In January 1968, Slovak reformer Alexander Dubček (Dubcek) replaced Novotný in Czechoslovakia, launching the Prague Spring —calling it “socialism with a human face”. Censorship lifted, travel restrictions eased, small…"
+        },
+        {
+          "step": 4,
+          "title": "Warsaw Pact Invasion & Brezhnev Doctrine",
+          "question": "How did the Brezhnev Doctrine justify invading Czechoslovakia in August 1968?",
+          "digest": "On 20 August 1968, roughly 500,000 troops mounted a massive Warsaw Pact invasion of Czechoslovakia. Unlike Hungary’s armed street fighting, unarmed Czechs met tanks with peaceful resistance—painting slogans, shifting…"
+        },
+        {
+          "step": 5,
+          "title": "Comparing Hungary (1956) & Czechoslovakia (1968)",
+          "question": "How similar were the crises in Hungary (1956) and Czechoslovakia (1968)?",
+          "digest": "A comparison with Czechoslovakia (1968) shows Hungary shared clear roots: economic anger, hatred of censorship, reformist communist leaders, crushing tank invasions, and Western refusal to intervene militarily. Yet…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Hungarian Flag With Communist Crest Cut Out (1956)",
+          "provenance": "Archival photograph of Hungarian demonstrators carrying the tricolour flag with the Soviet emblem cut out, October 1956.",
+          "summary": "Thousands waved the holed flag across Budapest during October 1956."
+        },
+        {
+          "letter": "B",
+          "title": "Imre Nagy’s Final Radio Appeal (4 November 1956)",
+          "provenance": "Broadcast by Hungarian Prime Minister Imre Nagy as Soviet tanks attacked Budapest.",
+          "summary": "Nagy was arrested later and executed in June 1958."
+        },
+        {
+          "letter": "C",
+          "title": "Armed East German Kampfgruppen Militia at the Brandenburg Gate (August 1961)",
+          "provenance": "Official East German photograph showing uniformed Kampfgruppen factory militia with submachine guns and armoured trucks…",
+          "summary": "East German leaders called the barrier an 'Anti-Fascist Protective Rampart', even though the weapons pointed inward to stop citizens fleeing west."
+        },
+        {
+          "letter": "D",
+          "title": "Prague Street Protest Against Soviet Tanks (August 1968)",
+          "provenance": "Archival photograph of unarmed Prague residents confronting Warsaw Pact tanks, August 1968.",
+          "summary": "Around 100 civilians died in Czechoslovakia compared with 2,500+ in Hungary."
+        },
+        {
+          "letter": "E",
+          "title": "The Brezhnev Doctrine (Pravda, September 1968)",
+          "provenance": "Statement printed in Soviet newspaper Pravda justifying the invasion of Czechoslovakia.",
+          "summary": "Romania’s Nicolae Ceaușescu publicly condemned the invasion."
+        }
+      ],
+      "vocab": [
+        "Imre Nagy",
+        "Refugee crisis",
+        "Berlin Wall",
+        "Alexander Dubček",
+        "Prague Spring",
+        "Warsaw Pact invasion",
+        "Brezhnev Doctrine",
+        "Passive resistance",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Emperor Haile Selassie",
+        "Adolf Hitler",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Fidel Castro",
+        "Ho Chi Minh",
+        "Lech Walesa",
+        "Mikhail Gorbachev"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "KT 6.2: Solidarity in Poland & Collapse of Soviet Control (1980–1989)",
+      "enquiry": "How far was Gorbachev personally responsible for the collapse of Soviet control in Eastern Europe?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "10 marks",
+          "prompt": "‘Gorbachev was personally responsible for the collapse of Soviet control over Eastern Europe in late 1989.’ How far do you agree? [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "9 marks",
+          "prompt": "Study Sources A to E. How far do these sources support the view that Soviet policy alone ended control over Eastern Europe in 1989? Use the sources and your knowledge to explain your answer. [9 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe Gorbachev’s policies of Glasnost and Perestroika. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Solidarity in Poland & Lech Wałęsa",
+          "question": "Why was Solidarity in Poland so significant in 1980–81?",
+          "digest": "In August 1980, soaring food prices sparked strikes at the Lenin Shipyard in Gdańsk, Poland. Electrician Lech Walesa led workers to win the historic right to form Solidarity —the first independent trade union anywhere…"
+        },
+        {
+          "step": 2,
+          "title": "Gorbachev: Glasnost & Perestroika",
+          "question": "Why did Mikhail Gorbachev launch Glasnost and Perestroika in 1985?",
+          "digest": "Taking power in March 1985, Mikhail Gorbachev inherited a stagnant Soviet economy crippled by rigid central planning, costly losses in Afghanistan, and Reagan’s soaring arms race. Hoping to save rather than destroy…"
+        },
+        {
+          "step": 3,
+          "title": "Ending the Brezhnev Doctrine & Solidarity’s Resurgence",
+          "question": "How did ending the Brezhnev Doctrine transform Eastern Europe in 1989?",
+          "digest": "Facing virtual bankruptcy, Gorbachev could no longer afford to rescue unpopular allied regimes with Soviet tanks. He announced ending the Brezhnev Doctrine —jokingly nicknamed the “Sinatra Doctrine” because satellite…"
+        },
+        {
+          "step": 4,
+          "title": "Fall of the Berlin Wall & Collapse of Soviet Control",
+          "question": "How did the Berlin Wall fall and Soviet control collapse in late 1989?",
+          "digest": "When Hungary snipped open its Austrian border fence in May 1989, thousands of East German holidaymakers poured west into freedom. Giant peaceful Monday rallies soon filled Leipzig and Berlin demanding reform. On 9…"
+        },
+        {
+          "step": 5,
+          "title": "Gorbachev’s Role in the 1989 Collapse",
+          "question": "How far was Gorbachev personally responsible for the collapse of Soviet control?",
+          "digest": "Mikhail Gorbachev undeniably played a decisive personal role in 1989. Without Glasnost , Perestroika , and his refusal to send Soviet tanks, threatened communist leaders would likely have crushed protesters. Moscow had…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Gdańsk Shipyard Workers’ 21 Demands (August 1980)",
+          "provenance": "Opening demand written on wooden boards outside Lenin Shipyard, Gdańsk, August 1980.",
+          "summary": "Ten million Poles quickly joined Solidarity."
+        },
+        {
+          "letter": "B",
+          "title": "Gennady Gerasimov Explaining the \"Sinatra Doctrine\" (October 1989)",
+          "provenance": "Statement by Soviet Foreign Ministry spokesman Gennady Gerasimov on Eastern Europe, 25 October 1989.",
+          "summary": "Within sixteen days, the Berlin Wall fell."
+        },
+        {
+          "letter": "C",
+          "title": "Schabowski’s Handwritten Note (9 November 1989)",
+          "provenance": "Archival press briefing note used by East German spokesman Günter Schabowski, 9 November 1989.",
+          "summary": "By midnight, East German guards opened Bornholmer Street barrier rather than shoot."
+        },
+        {
+          "letter": "D",
+          "title": "East German Border Opening at Bornholmer Street (November 1989)",
+          "provenance": "Archival photograph showing East Germans streaming through the opened Bornholmer Street border crossing, 1989.",
+          "summary": "No orders arrived from Moscow to fire on the crowd."
+        },
+        {
+          "letter": "E",
+          "title": "President Reagan’s Berlin Wall Speech (12 June 1987)",
+          "provenance": "President Ronald Reagan speaking at the Brandenburg Gate, West Berlin, 12 June 1987.",
+          "summary": "Two years later, crowds tore the Wall down themselves."
+        }
+      ],
+      "vocab": [
+        "Solidarity",
+        "Lech Walesa",
+        "Martial law",
+        "Perestroika",
+        "Glasnost",
+        "Sinatra Doctrine",
+        "Velvet Revolution",
+        "Resurgence",
+        "Woodrow Wilson",
+        "Georges Clemenceau",
+        "David Lloyd George",
+        "John Maynard Keynes",
+        "Fridtjof Nansen",
+        "Dame Rachel Crowdy",
+        "Emperor Haile Selassie",
+        "Adolf Hitler",
+        "Neville Chamberlain",
+        "Winston Churchill",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Fidel Castro",
+        "Ho Chi Minh",
+        "Imre Nagy",
+        "Alexander Dubček",
+        "Mikhail Gorbachev"
+      ]
+    }
+  ]
+}

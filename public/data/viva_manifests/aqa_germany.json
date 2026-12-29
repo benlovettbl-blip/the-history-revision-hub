@@ -62,39 +62,39 @@
           "step": 5,
           "title": "Tirpitz & the Navy Laws",
           "question": "What were the domestic and foreign consequences of the Navy Laws?",
-          "digest": "The centrepiece of Weltpolitik was naval expansion driven by Grand Admiral Alfred von Tirpitz. Between 1898 and 1912, Tirpitz persuaded the Reichstag to pass five Navy Laws authorising dozens of battleships, cruisers,…"
+          "digest": "The centrepiece of Weltpolitik was Tirpitz’s naval build-up, known as Flottenpolitik . Beginning with the First Navy Law (1898) and Second Navy Law (1900), Grand Admiral Alfred von Tirpitz passed five laws by 1912…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Kaiser Wilhelm II on His \"Place in the Sun\" (1901)",
-          "provenance": "Adapted from speeches delivered by Kaiser Wilhelm II to German naval officers and Hamburg merchants (1898–1901).",
-          "summary": "We have fought for our place in the sun and won it. Our future lies upon the water. Every new German warship is a pledge of peace and a shield for German trade across the globe."
-        },
-        {
-          "letter": "B",
           "title": "Krupp Cast-Steel Siege Gun & Heavy Industry",
           "provenance": "Illustrated technical plate from Scientific American depicting Krupp armaments engineering (1870).",
           "summary": "Engraving of a massive Krupp breech-loading cast-steel cannon in Scientific American, illustrating the tight bond between Ruhr heavy industry and Prussian militarism (Public Domain)."
         },
         {
-          "letter": "C",
+          "letter": "B",
           "title": "August Bebel Addresses the Reichstag for the SPD (1911)",
           "provenance": "Adapted from speeches by Social Democratic Party (SPD) leader August Bebel opposing military and naval budgets in the…",
           "summary": "Millions of German workers pay indirect taxes on their bread, coffee, and salt so that battleships can be launched and Prussian generals can parade. Give the people real parliamentary government, not higher food prices."
         },
         {
-          "letter": "D",
-          "title": "Satirical Cartoon: \"No Limit\" Naval Arms Race (1909)",
-          "provenance": "Political cartoon published in the American satirical weekly Puck, 1909.",
-          "summary": "Louis M. Glackens, \"No Limit\" (Puck magazine, 1909), depicting Kaiser Wilhelm II and rival powers staking dreadnought battleships in a reckless high-stakes poker game (Public Domain)."
+          "letter": "C",
+          "title": "Kaiser Wilhelm II on His \"Place in the Sun\" (1901)",
+          "provenance": "Adapted from speeches delivered by Kaiser Wilhelm II to German naval officers and Hamburg merchants (1898–1901).",
+          "summary": "We have fought for our place in the sun and won it. Our future lies upon the water. Every new German warship is a pledge of peace and a shield for German trade across the globe."
         },
         {
-          "letter": "E",
+          "letter": "D",
           "title": "A Berliner Recalls the 1913 Zabern Affair",
           "provenance": "Adapted from contemporary liberal German newspaper commentary following the Zabern Affair (December 1913).",
           "summary": "When a young Prussian lieutenant insulted townspeople in Alsace and arrested citizens without a warrant, the Reichstag voted overwhelmingly to condemn the Chancellor—yet the Kaiser praised the army and nothing changed."
+        },
+        {
+          "letter": "E",
+          "title": "Satirical Cartoon: \"No Limit\" Naval Arms Race (1909)",
+          "provenance": "Political cartoon published in the American satirical weekly Puck, 1909.",
+          "summary": "Louis M. Glackens, \"No Limit\" (Puck magazine, 1909), depicting Kaiser Wilhelm II and rival powers staking dreadnought battleships in a reckless high-stakes poker game (Public Domain)."
         }
       ],
       "vocab": [
@@ -189,33 +189,33 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Proclamation of Kaiser Wilhelm II’s Abdication (9 Nov 1918)",
-          "provenance": "Official Reich Chancellery printed notice posted across Berlin, 9 November 1918.",
-          "summary": "Official Berlin proclamation of 9 November 1918 issued by Chancellor Prince Max von Baden announcing Kaiser Wilhelm II’s abdication (Public Domain)."
-        },
-        {
-          "letter": "B",
           "title": "A Berlin Mother’s Diary During the Turnip Winter (1917)",
           "provenance": "Adapted from wartime home-front accounts recorded by working-class mothers in Berlin during the 1916–17 Turnip Winter.",
           "summary": "We stood three hours in freezing rain for two shrivelled turnips and a handful of grey flour. My children’s ribs show through their coats. Everyone in the queue whispers that the war must end before we all starve."
         },
         {
+          "letter": "B",
+          "title": "Proclamation of Kaiser Wilhelm II’s Abdication (9 Nov 1918)",
+          "provenance": "Official announcement published in the evening edition of the government gazette Deutscher Reichsanzeiger und Königlich…",
+          "summary": "Front page of the evening edition of the Deutscher Reichsanzeiger (9 November 1918) carrying Chancellor Prince Max von Baden's official announcement of Kaiser Wilhelm II's abdication (Public Domain)."
+        },
+        {
           "letter": "C",
+          "title": "Nationalist \"Stab in the Back\" Postcard (1919)",
+          "provenance": "Right-wing nationalist postcard circulated across Austria and Germany, 1919.",
+          "summary": "1919 nationalist propaganda postcard illustrating the false \"stab in the back\" (Dolchstoss) myth used to blame socialists and Jews for Germany’s 1918 defeat (Public Domain)."
+        },
+        {
+          "letter": "D",
           "title": "Signing the Armistice at Compiègne (11 November 1918)",
           "provenance": "Contemporary French illustration of the Compiègne Armistice signing, November 1918.",
           "summary": "Contemporary depiction of German civilian and military delegates signing the Armistice inside Marshal Foch’s railway carriage at Compiègne on 11 November 1918 (Public Domain)."
         },
         {
-          "letter": "D",
+          "letter": "E",
           "title": "Marie Juchacz’s Historic Speech to the Weimar National Assembly (Feb 1919)",
           "provenance": "Adapted from SPD deputy Marie Juchacz’s opening address to the Weimar National Assembly, 19 February 1919.",
           "summary": "Gentlemen and Ladies! This is the first time a woman is allowed to speak to the German people as a free and equal citizen in parliament. Women did not receive the vote as a gift; we earned it through our work and sacrifice."
-        },
-        {
-          "letter": "E",
-          "title": "Nationalist \"Stab in the Back\" Postcard (1919)",
-          "provenance": "Right-wing nationalist postcard circulated across Austria and Germany, 1919.",
-          "summary": "1919 nationalist propaganda postcard illustrating the false \"stab in the back\" (Dolchstoss) myth used to blame socialists and Jews for Germany’s 1918 defeat (Public Domain)."
         }
       ],
       "vocab": [
@@ -310,15 +310,15 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Berlin Crowd Protesting the Treaty of Versailles (May 1919)",
-          "provenance": "Archival press photograph taken outside the Reichstag, Berlin, May 1919.",
-          "summary": "Vast crowd gathered outside the Reichstag in Berlin in May 1919 protesting the dictated terms of the Treaty of Versailles (Bundesarchiv CC BY-SA 3.0 DE)."
-        },
-        {
-          "letter": "B",
           "title": "Article 48 of the Weimar Constitution (11 August 1919)",
           "provenance": "Official English translation of Article 48 of the Constitution of the German Reich (11 August 1919).",
           "summary": "If public security and order are seriously disturbed or endangered within the German Reich, the President may take measures necessary for their restoration, intervening if need be with armed force, and may temporarily suspend fundamental civil rights."
+        },
+        {
+          "letter": "B",
+          "title": "Berlin Crowd Protesting the Treaty of Versailles (May 1919)",
+          "provenance": "Archival press photograph taken outside the Reichstag, Berlin, May 1919.",
+          "summary": "Vast crowd gathered outside the Reichstag in Berlin in May 1919 protesting the dictated terms of the Treaty of Versailles (Bundesarchiv CC BY-SA 3.0 DE)."
         },
         {
           "letter": "C",
@@ -437,15 +437,15 @@
         },
         {
           "letter": "B",
-          "title": "Stresemann Arriving in Paris for the Kellogg-Briand Pact (Aug 1928)",
-          "provenance": "Agence Rol press photograph taken in Paris, August 1928.",
-          "summary": "Gustav Stresemann arriving at the Quai d’Orsay in Paris in August 1928 to sign the Kellogg-Briand Pact alongside sixty-one other nations (Public Domain)."
+          "title": "Nationalist Anti-Young Plan Campaign Poster (1929)",
+          "provenance": "Right-wing referendum campaign poster issued by the DNVP–NSDAP alliance, 1929.",
+          "summary": "Right-wing nationalist campaign poster opposing the 1929 Young Plan, portraying continuing reparations as permanent bondage for German families (Public Domain)."
         },
         {
           "letter": "C",
-          "title": "A Conservative Critic Attacks Berlin Cabaret & Modernism (1927)",
-          "provenance": "Adapted from conservative German provincial newspaper commentary on Weimar metropolitan culture (c. 1927).",
-          "summary": "Go into Berlin’s glittering cabarets or stare at those cold glass boxes built by the Bauhaus, and ask what remains of honest German heritage. Foreign jazz and shameless fashions mock the values of our countryside."
+          "title": "Stresemann Arriving in Paris for the Kellogg-Briand Pact (Aug 1928)",
+          "provenance": "Agence Rol press photograph taken in Paris, August 1928.",
+          "summary": "Gustav Stresemann arriving at the Quai d’Orsay in Paris in August 1928 to sign the Kellogg-Briand Pact alongside sixty-one other nations (Public Domain)."
         },
         {
           "letter": "D",
@@ -455,9 +455,9 @@
         },
         {
           "letter": "E",
-          "title": "Nationalist Anti-Young Plan Campaign Poster (1929)",
-          "provenance": "Right-wing referendum campaign poster issued by the DNVP–NSDAP alliance, 1929.",
-          "summary": "Right-wing nationalist campaign poster opposing the 1929 Young Plan, portraying continuing reparations as permanent bondage for German families (Public Domain)."
+          "title": "A Conservative Critic Attacks Berlin Cabaret & Modernism (1927)",
+          "provenance": "Adapted from conservative German provincial newspaper commentary on Weimar metropolitan culture (c. 1927).",
+          "summary": "Go into Berlin’s glittering cabarets or stare at those cold glass boxes built by the Bauhaus, and ask what remains of honest German heritage. Foreign jazz and shameless fashions mock the values of our countryside."
         }
       ],
       "vocab": [
@@ -558,9 +558,9 @@
         },
         {
           "letter": "B",
-          "title": "Unemployed SA Men at a Berlin Nazi Soup Kitchen (1932)",
-          "provenance": "Archival Berlin photograph showing an NSDAP SA welfare kitchen, 1932.",
-          "summary": "Unemployed young men eating inside a Nazi SA soup kitchen and hostel in Berlin in 1932, showing how extremists exploited Depression poverty (Public Domain)."
+          "title": "An Unemployed Ruhr Miner Criticises Chancellor Brüning (1931)",
+          "provenance": "Adapted from working-class testimonies collected in the Ruhr coal belt during Brüning’s 1931 emergency benefit cuts.",
+          "summary": "Herr Brüning tells us we must tighten our belts to keep the mark safe. What belt is left to tighten when my dole money is cut again, my rent is unpaid, and the mines sit silent? If democracy means starvation, men will listen to anyone promising bread."
         },
         {
           "letter": "C",
@@ -576,9 +576,9 @@
         },
         {
           "letter": "E",
-          "title": "An Unemployed Ruhr Miner Criticises Chancellor Brüning (1931)",
-          "provenance": "Adapted from working-class testimonies collected in the Ruhr coal belt during Brüning’s 1931 emergency benefit cuts.",
-          "summary": "Herr Brüning tells us we must tighten our belts to keep the mark safe. What belt is left to tighten when my dole money is cut again, my rent is unpaid, and the mines sit silent? If democracy means starvation, men will listen to anyone promising bread."
+          "title": "Unemployed Men Reading Nazi Paper 'Der Angriff' on a Berlin Bench (1932)",
+          "provenance": "Archival Berlin photograph of unemployed men sitting on a park bench reading newspapers including the Nazi paper 'Der…",
+          "summary": "Unemployed men sitting on a Berlin park bench reading newspapers including the Nazi paper Der Angriff in 1932, showing how extremists reached jobless voters during the Depression (Bundesarchiv, Public Domain)."
         }
       ],
       "vocab": [
@@ -673,33 +673,33 @@
       "sources": [
         {
           "letter": "A",
+          "title": "Nazi Election Poster Column Promoting 'Hitler’s 13½ Million' (April 1932)",
+          "provenance": "Archival photograph of Berlin voters reading an NSDAP Prussian Landtag election poster on a street advertising column,…",
+          "summary": "1932 Nazi election poster on a Berlin street column celebrating \"Adolf Hitler’s 13½ million\" votes before the April Prussian elections, competing directly beside Communist posters (Bundesarchiv, Public Domain)."
+        },
+        {
+          "letter": "B",
           "title": "Nazi Election Poster: \"Our Last Hope: Hitler\" (1932)",
           "provenance": "NSDAP Reich Propaganda Office election poster designed by Hans Schweitzer (Mjölnir), 1932.",
           "summary": "1932 Nazi election poster \"Unsere letzte Hoffnung: Hitler\" (\"Our Last Hope: Hitler\"), targeting exhausted unemployed families with an emotional rescue appeal (Public Domain)."
         },
         {
-          "letter": "B",
+          "letter": "C",
+          "title": "A Berlin Shopkeeper Recalls Seeing an SA Parade (1932)",
+          "provenance": "Adapted from middle-class Berlin diary observations recorded during the street clashes of summer 1932.",
+          "summary": "Last Sunday a Communist gang smashed windows down our street while police stood outnumbered. This morning three hundred brownshirts marched past in crisp rows, boots striking in unison. Whatever their rough ways, they looked like men who could restore order."
+        },
+        {
+          "letter": "D",
           "title": "A North German Farmer Explains His Vote for Hitler (1932)",
           "provenance": "Adapted from rural voter accounts recorded in Schleswig-Holstein during the July 1932 election campaign.",
           "summary": "Three years of falling milk and rye prices have pushed my family farm to the edge of auction. The Berlin politicians only care for city bankers, and the Communists want to steal our land. Hitler promises to protect German farmers and cancel unfair debts."
         },
         {
-          "letter": "C",
-          "title": "Nazi Election Poster: \"Work, Freedom and Bread!\" (1932)",
-          "provenance": "NSDAP campaign poster issued during the 1932 Prussian and Reichstag elections.",
-          "summary": "1932 Nazi election poster in Prussia promising \"Work, Freedom and Bread\" while attacking Marxist parties (Public Domain)."
-        },
-        {
-          "letter": "D",
+          "letter": "E",
           "title": "A Communist Worker’s Leaflet Attacking the SPD (1932)",
           "provenance": "Adapted from German Communist Party (KPD) election leaflets distributed in Berlin industrial districts in 1932.",
           "summary": "Workers! Do not trust the Social Democrats—those \"social fascists\" who backed Brüning’s cuts and sent Freikorps against us in 1919! Only a Communist workers’ state can sweep away capitalism and fascism together."
-        },
-        {
-          "letter": "E",
-          "title": "A Berlin Shopkeeper Recalls Seeing an SA Parade (1932)",
-          "provenance": "Adapted from middle-class Berlin diary observations recorded during the street clashes of summer 1932.",
-          "summary": "Last Sunday a Communist gang smashed windows down our street while police stood outnumbered. This morning three hundred brownshirts marched past in crisp rows, boots striking in unison. Whatever their rough ways, they looked like men who could restore order."
         }
       ],
       "vocab": [
@@ -800,9 +800,9 @@
         },
         {
           "letter": "B",
-          "title": "British Cartoon: \"The Temporary Triangle\" (Punch, Feb 1933)",
-          "provenance": "British political cartoon published in Punch magazine, 8 February 1933.",
-          "summary": "Bernard Partridge, \"The Temporary Triangle\" (Punch, 8 February 1933), depicting President Hindenburg and Franz von Papen hoisting Adolf Hitler into power on their shoulders (Public Domain)."
+          "title": "Industrialists’ Petition Urging Hindenburg to Appoint Hitler (Nov 1932)",
+          "provenance": "Adapted from the Industrielleneingabe petition signed by nineteen leading German bankers, industrialists, and…",
+          "summary": "We recognise in the national movement a promising beginning to a time which can overcome class conflict and create the foundation for economic recovery. Transferring responsible leadership of a presidential cabinet to the leader of the largest national group…"
         },
         {
           "letter": "C",
@@ -818,9 +818,9 @@
         },
         {
           "letter": "E",
-          "title": "Industrialists’ Petition Urging Hindenburg to Appoint Hitler (Nov 1932)",
-          "provenance": "Adapted from the Industrielleneingabe petition signed by nineteen leading German bankers, industrialists, and…",
-          "summary": "We recognise in the national movement a promising beginning to a time which can overcome class conflict and create the foundation for economic recovery. Transferring responsible leadership of a presidential cabinet to the leader of the largest national group…"
+          "title": "British Cartoon: \"The Temporary Triangle\" (Punch, Feb 1933)",
+          "provenance": "British political cartoon published in Punch magazine, 8 February 1933.",
+          "summary": "Bernard Partridge, \"The Temporary Triangle\" (Punch, 8 February 1933), depicting President Hindenburg and Franz von Papen hoisting Adolf Hitler into power on their shoulders (Public Domain)."
         }
       ],
       "vocab": [
@@ -915,21 +915,21 @@
       "sources": [
         {
           "letter": "A",
+          "title": "Police Custody Photograph of Marinus van der Lubbe (1933)",
+          "provenance": "German police custody photograph of Dutch council communist Marinus van der Lubbe during the Reichstag Fire…",
+          "summary": "Police custody photograph of Marinus van der Lubbe during the 1933 Reichstag Fire investigation; at the subsequent Leipzig trial judges acquitted four accused senior Communists, angering Hitler into creating Nazi People’s Courts (Public Domain)."
+        },
+        {
+          "letter": "B",
           "title": "The Reichstag Fire Decree (Reichsgesetzblatt, 28 February 1933)",
           "provenance": "Official Reichsgesetzblatt statutory promulgation, Berlin, 28 February 1933.",
           "summary": "Front page of the Reichsgesetzblatt publishing the Reichstag Fire Decree of 28 February 1933, suspending Weimar civil freedoms indefinitely (Public Domain)."
         },
         {
-          "letter": "B",
+          "letter": "C",
           "title": "SPD Leader Otto Wels Defies the Enabling Act (23 March 1933)",
           "provenance": "Adapted from SPD Chairman Otto Wels’s speech inside the Kroll Opera House, 23 March 1933.",
           "summary": "You can take our freedom and our lives, but you cannot take our honour. We German Social Democrats pledge ourselves in this historic hour to the principles of humanity and justice, of freedom and socialism. No Enabling Act gives you the power to destroy ideas…"
-        },
-        {
-          "letter": "C",
-          "title": "Marinus van der Lubbe at the Leipzig Reichstag Fire Trial (1933)",
-          "provenance": "Archival press photograph from the Leipzig Supreme Court trial, autumn 1933.",
-          "summary": "Marinus van der Lubbe standing under police guard at the 1933 Leipzig trial; judges acquitted four accused senior Communists, angering Hitler into creating Nazi People’s Courts (Public Domain)."
         },
         {
           "letter": "D",
@@ -1006,7 +1006,7 @@
           "step": 1,
           "title": "Public Works, RAD & Schacht’s New Plan",
           "question": "How did public works, the RAD, and Schacht’s New Plan cut unemployment?",
-          "digest": "Promising \"Work and Bread\" to six million jobless Germans, early Nazi economic policies funded huge public works . Workers built schools, stadiums, and seven thousand kilometres of modern autobahns (motorways). From…"
+          "digest": "Promising \"Work and Bread\" to six million jobless Germans, Hitler launched the 1933 Reinhardt Programme to fund huge public works . Workers built schools, stadiums, and seven thousand kilometres of modern autobahns…"
         },
         {
           "step": 2,
@@ -1103,10 +1103,10 @@
         {
           "id": "ep_5",
           "tariff": "12 marks",
-          "prompt": "Q6. Which of the following was more successfully controlled by the Nazi regime between 1933 and 1945: • German youth and education • Christian churches and religion? Explain your answer with reference to both bullet points. [12 marks]",
+          "prompt": "Q6. Which of the following was more successfully controlled by the Nazi regime between 1933 and 1945: • German youth and education • the Catholic and Protestant churches and religion? Explain your answer with reference to both bullet points. [12 marks]",
           "stimulus": [
             "German youth and education",
-            "Christian churches and religion"
+            "the Catholic and Protestant churches and religion"
           ]
         },
         {
@@ -1159,7 +1159,7 @@
           "letter": "A",
           "title": "Nazi Welfare Poster: \"Mother and Child\" (1934)",
           "provenance": "National Socialist People’s Welfare (NSV) propaganda poster, Germany, 1934.",
-          "summary": "1934 Nazi welfare poster urging donations for \"Mother and Child\" so \"Germany must grow stronger\", idealising large rural \"Aryan\" families (Public Domain)."
+          "summary": "1934 Nazi welfare poster urging donations for \"Mother and Child\" so \"Germany must become strong\", idealising loyal \"Aryan\" motherhood (Public Domain)."
         },
         {
           "letter": "B",
@@ -1183,7 +1183,7 @@
           "letter": "E",
           "title": "Berlin-Dahlem Confessional Church \"Red Card\" (1934)",
           "provenance": "Original Berlin-Dahlem Confessional Church membership card, 1934.",
-          "summary": "Original 1934 red membership card of Pastor Martin Niemöller’s Confessional Church parish in Berlin-Dahlem, rejecting Nazi control of Protestant scripture (Public Domain)."
+          "summary": "Original 1934 cream-paper membership card (historically known as the Confessional Church \"Red Card\") of Pastor Martin Niemöller’s Berlin-Dahlem parish, rejecting Nazi control of Protestant scripture (Public Domain)."
         }
       ],
       "vocab": [
@@ -1224,7 +1224,7 @@
         {
           "id": "ep_3",
           "tariff": "12 marks",
-          "prompt": "Q6. Which of the following was the more important turning point in Nazi persecution of Jewish people between 1933 and 1945: • Kristallnacht (November 1938) • the outbreak and expansion of the Second World War (1939–1942)? Explain your answer with reference to…",
+          "prompt": "Q6. Which of the following was the more important turning point in Nazi persecution of Jews between 1933 and 1945: • Kristallnacht (November 1938) • the outbreak and expansion of the Second World War (1939–1942)? Explain your answer with reference to both…",
           "stimulus": [
             "Kristallnacht (November 1938)",
             "the outbreak and expansion of the Second World War (1939–1942)"
@@ -1233,13 +1233,13 @@
         {
           "id": "ep_2",
           "tariff": "8 marks",
-          "prompt": "Q5. In what ways did the lives of Jewish people under Nazi rule change between 1933 and 1945? [8 marks]",
+          "prompt": "Q5. In what ways were the lives of Jews under Nazi rule affected between 1933 and 1945? [8 marks]",
           "stimulus": []
         },
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "Q4. Describe two ways in which Nazi racial persecution affected non-Jewish minority groups between 1933 and 1945. [4 marks]",
+          "prompt": "Q4. Describe two ways in which Nazi racial persecution affected disabled people, Roma and Sinti, and gay men between 1933 and 1945. [4 marks]",
           "stimulus": []
         }
       ],
@@ -1345,22 +1345,25 @@
         {
           "id": "ep_5",
           "tariff": "12 marks",
-          "prompt": "Q6. Which of the following was the more important reason why opposition failed to overthrow Hitler between 1933 and 1945: • the Nazi police state (SS, Gestapo, camps, and courts) • the weaknesses and divisions within German opposition groups? Explain your…",
+          "prompt": "Q6. Which of the following was the more important reason why opposition failed to overthrow Hitler between 1933 and 1945: • the Nazi police state, including the SS, Gestapo, camps, and courts • the weaknesses and divisions within German opposition groups?…",
           "stimulus": [
             "the Nazi police state (SS, Gestapo, camps, and courts)",
             "the weaknesses and divisions within German opposition groups"
           ]
         },
         {
+          "id": "ep_8",
+          "tariff": "12 marks",
+          "prompt": "Which of the following was the more important reason why Adolf Hitler became Chancellor in January 1933: • the impact of the Great Depression (1929–32) • backstairs intrigue and the weaknesses of Weimar politicians (1932–33)? [12 marks]",
+          "stimulus": [
+            "the impact of the Great Depression (1929–32)",
+            "backstairs intrigue and the weaknesses of Weimar politicians (1932–33)?"
+          ]
+        },
+        {
           "id": "ep_3",
           "tariff": "8 marks",
           "prompt": "Q3. Which interpretation gives the more convincing opinion about how the Nazis kept control of Germany between 1933 and 1945? Explain your answer based on your contextual knowledge and what it says in Interpretations A and B. [8 marks]",
-          "stimulus": []
-        },
-        {
-          "id": "ep_1",
-          "tariff": "4 marks",
-          "prompt": "Q1. How does Interpretation B differ from Interpretation A about how the Nazis kept control of Germany between 1933 and 1945? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
           "stimulus": []
         }
       ],
@@ -1369,7 +1372,7 @@
           "step": 1,
           "title": "The Police State: SS, Gestapo, Camps & Nazi Courts",
           "question": "How did the SS, Gestapo, concentration camps, and Nazi courts enforce fear?",
-          "digest": "Maintaining dictatorship depended first on a ruthless police state led by Heinrich Himmler . At its core stood the black-uniformed SS , growing from Hitler’s bodyguard to over two hundred and forty thousand fanatical…"
+          "digest": "Maintaining dictatorship depended first on a ruthless police state led by Heinrich Himmler. At its core stood the black-uniformed SS , growing from Hitler’s bodyguard to over two hundred and forty thousand fanatical…"
         },
         {
           "step": 2,
@@ -1417,15 +1420,15 @@
         },
         {
           "letter": "D",
-          "title": "The Sixth Leaflet of the White Rose Group (Munich, Feb 1943)",
-          "provenance": "Original White Rose resistance leaflet printed in Munich, February 1943.",
-          "summary": "Original Sixth Leaflet of the White Rose (\"Fellow Students!\"), distributed at Munich University by Sophie and Hans Scholl in February 1943 right after Stalingrad (Public Domain)."
-        },
-        {
-          "letter": "E",
           "title": "Colonel Claus von Stauffenberg’s Motive Before the July Bomb Plot (1944)",
           "provenance": "Adapted from statements shared among Colonel Claus von Stauffenberg and Major Henning von Tresckow ahead of the 20 July…",
           "summary": "We have examined our consciences before God and our own nation. The monstrous crimes committed in the East have disgraced Germany’s honour forever. Even if our attempt fails, the German resistance movement must take the decisive step before the eyes of the…"
+        },
+        {
+          "letter": "E",
+          "title": "The Sixth Leaflet of the White Rose Group (Munich, Feb 1943)",
+          "provenance": "Original White Rose resistance leaflet printed in Munich, February 1943.",
+          "summary": "Original Sixth Leaflet of the White Rose (\"Fellow Students!\"), distributed at Munich University by Sophie and Hans Scholl in February 1943 right after Stalingrad (Public Domain)."
         }
       ],
       "vocab": [

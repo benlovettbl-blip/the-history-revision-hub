@@ -1,0 +1,398 @@
+{
+  "unitId": "ks1_pioneers_flight_exploration",
+  "unitTitle": "KS1: Up, Up & Away! Pioneers of Flight & Exploration (1903–1969)",
+  "keyStage": "KS1",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "pf_l01",
+      "index": 0,
+      "title": "Lesson 1: Dreaming of Wings (1783)",
+      "enquiry": "How did humans first float into the sky?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How did humans first float into the sky?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Watching Smoke Rise",
+          "question": "What gave the Montgolfier brothers their big idea?",
+          "digest": "Two French inventors watched smoke rise up a fire. Hot air rises! So the Montgolfier brothers sewed a huge cloth bag. They filled it with hot smoke."
+        },
+        {
+          "step": 2,
+          "title": "A Sheep, a Duck & a Rooster",
+          "question": "Who flew in the very first animal balloon ride?",
+          "digest": "First, they tested the balloon with animals! A sheep, a duck, and a rooster rode high for eight minutes. Crowds cheered when all three landed safe!"
+        },
+        {
+          "step": 3,
+          "title": "Floating, Not Steering",
+          "question": "Why was a balloon hard to steer?",
+          "digest": "Balloons gave humans their first taste of flight. Yet balloons had no engine or wings. They drifted wherever the wind blew! Inventors dreamed of a machine they could steer."
+        },
+        {
+          "step": 4,
+          "title": "Sky Dreams Grow Bigger",
+          "question": "How do modern planes look different from 1783 balloons?",
+          "digest": "Today, giant aeroplanes zoom high above the clouds with strong engines and wings. Yet every safe plane we fly started with brave dreamers watching smoke rise in 1783!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Early Bird-Wing Glider (1894)",
+          "provenance": "Wikimedia Commons Public Domain",
+          "summary": "After balloons, inventors like Otto Lilienthal tested cloth bird-wings."
+        },
+        {
+          "letter": "B",
+          "title": "1920s Biplane Propeller",
+          "provenance": "Wikimedia Commons CC BY 4.0",
+          "summary": "Later aeroplanes added spinning wooden propellers and strong wings."
+        }
+      ],
+      "vocab": [
+        "flight",
+        "inventor",
+        "Montgolfier Brothers",
+        "Orville & Wilbur Wright",
+        "Bessie Coleman",
+        "Amelia Earhart",
+        "Katherine Johnson",
+        "Apollo 11 Crew"
+      ]
+    },
+    {
+      "id": "pf_l02",
+      "index": 1,
+      "title": "Lesson 2: The Wright Brothers",
+      "enquiry": "How did the Wright brothers learn to build wings?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How did the Wright brothers learn to build wings?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "A Toy & A Bicycle Shop",
+          "question": "What job did Orville and Wilbur Wright do first?",
+          "digest": "As boys, Orville and Wilbur Wright loved a tiny spinning flying toy from their dad. When they grew up, they opened a bicycle shop. Fixing spokes and chains taught them how light machines balance!"
+        },
+        {
+          "step": 2,
+          "title": "Testing Wings Like Birds",
+          "question": "How did the brothers learn to steer in the air?",
+          "digest": "Orville and Wilbur watched birds twist their wing tips to turn smoothly. They built gliders out of light wood and cloth. They did not use an engine yet — just strong ocean wind!"
+        },
+        {
+          "step": 3,
+          "title": "Practice, Crashes & Fixes",
+          "question": "Why did they keep testing after mistakes?",
+          "digest": "Their first gliders dipped, wobbled, and crashed into soft sand! Did they quit? No! They measured every mistake in notebooks, bent wings better, and tried again hundreds of times."
+        },
+        {
+          "step": 4,
+          "title": "Ready for an Engine!",
+          "question": "Who were the two inventors?",
+          "digest": "Once their glider steered smoothly, they were ready for step two. They built a light engine and spinning wooden propellers. Now they were ready to try a real powered flight!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Early Bird-Wing Glider (1894)",
+          "provenance": "Wikimedia Commons Public Domain",
+          "summary": "Early glider pioneers studied birds long before engines were light enough."
+        },
+        {
+          "letter": "B",
+          "title": "Wilbur Wright Portrait (1905)",
+          "provenance": "Library of Congress Public Domain",
+          "summary": "Wilbur Wright (1867–1912) tested wings alongside Orville."
+        }
+      ],
+      "vocab": [
+        "glider",
+        "inventor",
+        "Montgolfier Brothers",
+        "Orville & Wilbur Wright",
+        "Bessie Coleman",
+        "Amelia Earhart",
+        "Katherine Johnson",
+        "Apollo 11 Crew"
+      ]
+    },
+    {
+      "id": "pf_l03",
+      "index": 2,
+      "title": "Lesson 3: Twelve Seconds in 1903!",
+      "enquiry": "What happened at Kitty Hawk in December 1903?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "What happened at Kitty Hawk in December 1903?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Cold Morning at Kitty Hawk",
+          "question": "When and where did the first plane fly?",
+          "digest": "On 17 December 1903, a cold wind blew at Kitty Hawk. Orville and Wilbur set their wood aeroplane on a launch track. Only five people watched!"
+        },
+        {
+          "step": 2,
+          "title": "Twelve Seconds in the Sky!",
+          "question": "How long did the very first powered flight last?",
+          "digest": "Orville lay flat as pilot inside the wing. The engine roared! The Wright Flyer rose into the air and flew for 12 seconds — about 120 feet! Later that day, Wilbur flew nearly a minute."
+        },
+        {
+          "step": 3,
+          "title": "Short Hop, Huge Change",
+          "question": "Why did a 12-second flight matter so much?",
+          "digest": "Twelve seconds sounds tiny today! Yet no human had ever steered a powered aeroplane before. Just like a baby’s first steps, it proved humans could truly fly wherever they chose."
+        },
+        {
+          "step": 4,
+          "title": "From Wood to Jets",
+          "question": "How fast did planes grow after 1903?",
+          "digest": "Once people saw the 1903 photo, inventors built faster, stronger planes every year. Soon cloth wings turned to metal wings. Just 66 years later, rockets flew all the way to the Moon!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Wright Flyer Engine (1903)",
+          "provenance": "Wikimedia Commons Public Domain",
+          "summary": "The brothers built their own light engine because shop engines were too heavy."
+        },
+        {
+          "letter": "B",
+          "title": "Orville Wright Portrait",
+          "provenance": "Library of Congress Public Domain",
+          "summary": "Orville Wright — the pilot of the first 12-second flight."
+        }
+      ],
+      "vocab": [
+        "aeroplane",
+        "pilot",
+        "Montgolfier Brothers",
+        "Orville & Wilbur Wright",
+        "Bessie Coleman",
+        "Amelia Earhart",
+        "Katherine Johnson",
+        "Apollo 11 Crew"
+      ]
+    },
+    {
+      "id": "pf_l04",
+      "index": 3,
+      "title": "Lesson 4: Bessie Coleman (1921)",
+      "enquiry": "How did Bessie Coleman break rules in the sky?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How did Bessie Coleman break rules in the sky?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "A Big Dream in Texas",
+          "question": "What did Bessie Coleman dream of becoming?",
+          "digest": "Bessie Coleman grew up working hard in Texas. She loved reading books and hearing stories of early pilots. Bessie wanted to soar above the clouds herself and explore the open sky!"
+        },
+        {
+          "step": 2,
+          "title": "Unfair Rules at Home",
+          "question": "Why did American flying schools say no to Bessie?",
+          "digest": "In 1920, unfair rules blocked Black learners and women. Every US school told Bessie no! She felt sad. Yet her big dream stayed strong."
+        },
+        {
+          "step": 3,
+          "title": "Learning French & Flying!",
+          "question": "How did Bessie earn her pilot’s licence?",
+          "digest": "Bessie did not quit! She learned French and sailed to France. In 1921, she passed her test! She was the first Black woman pilot with a world licence."
+        },
+        {
+          "step": 4,
+          "title": "Brave Bessie’s Sky Shows",
+          "question": "How did Bessie inspire other children?",
+          "digest": "Crowds cheered Brave Bessie as she looped in the sky! She wanted all fans to watch together. She showed kids the sky is for everyone."
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Wilbur Wright Portrait (1905)",
+          "provenance": "Library of Congress Public Domain",
+          "summary": "Earlier pioneers like the Wright brothers opened the sky just 18 years before Bessie."
+        },
+        {
+          "letter": "B",
+          "title": "Atlantic Crossing Map",
+          "provenance": "Wikimedia Commons Public Domain",
+          "summary": "Bessie crossed the wide Atlantic Ocean by ship to earn her licence."
+        }
+      ],
+      "vocab": [
+        "pilot",
+        "explore",
+        "Montgolfier Brothers",
+        "Orville & Wilbur Wright",
+        "Bessie Coleman",
+        "Amelia Earhart",
+        "Katherine Johnson",
+        "Apollo 11 Crew"
+      ]
+    },
+    {
+      "id": "pf_l05",
+      "index": 4,
+      "title": "Lesson 5: Amelia Earhart (1932)",
+      "enquiry": "How did Amelia Earhart fly across the ocean?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How did Amelia Earhart fly across the ocean?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Love for Adventure",
+          "question": "Who was Amelia Earhart?",
+          "digest": "Amelia Earhart loved adventure and wanted to explore the skies. After her very first plane ride in 1920, she said she knew she must fly! She worked hard and bought her own bright yellow biplane."
+        },
+        {
+          "step": 2,
+          "title": "A Stormy Ocean Night",
+          "question": "What made Amelia’s 1932 flight so tricky?",
+          "digest": "In May 1932, Amelia took off alone in her red aeroplane. Dark clouds and icy wind shook her wings. She had no screen map. She used a compass!"
+        },
+        {
+          "step": 3,
+          "title": "Landing in a Green Field!",
+          "question": "Where did Amelia land after 15 hours?",
+          "digest": "After nearly 15 hours alone, Amelia spotted land! She touched down safely in a green cow field in Northern Ireland. A surprised farmer ran over and asked where she had flown from!"
+        },
+        {
+          "step": 4,
+          "title": "Breaking Records Together",
+          "question": "How were Bessie and Amelia alike?",
+          "digest": "Both Bessie Coleman and Amelia Earhart showed women could be fearless pilots. Just 29 years after the Wright brothers’ 12-second hop, planes could cross entire oceans!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "1920s Biplane Propeller",
+          "provenance": "Wikimedia Commons CC BY 4.0",
+          "summary": "Early pilots trusted spinning wooden propellers over stormy seas."
+        },
+        {
+          "letter": "B",
+          "title": "Hot-Air Balloons Today",
+          "provenance": "Wikimedia Commons CC BY-SA 3.0",
+          "summary": "Just 149 years separated Montgolfier balloons from Amelia’s solo ocean flight!"
+        }
+      ],
+      "vocab": [
+        "explore",
+        "aeroplane",
+        "Montgolfier Brothers",
+        "Orville & Wilbur Wright",
+        "Bessie Coleman",
+        "Amelia Earhart",
+        "Katherine Johnson",
+        "Apollo 11 Crew"
+      ]
+    },
+    {
+      "id": "pf_l06",
+      "index": 5,
+      "title": "Lesson 6: Footprints on the Moon!",
+      "enquiry": "How did humans reach the Moon in 1969?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How did humans reach the Moon in 1969?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Maths Behind the Rocket",
+          "question": "How did Katherine Johnson help Apollo 11?",
+          "digest": "Sending a rocket took a huge team! NASA maths star Katherine Johnson checked exact sums by hand. Crews trusted her sums to fly safe and home."
+        },
+        {
+          "step": 2,
+          "title": "Blast Off! Saturn V",
+          "question": "What rocket lifted Apollo 11 off Earth?",
+          "digest": "In July 1969, a huge Saturn V rocket roared off the pad. Bright flames lifted three brave astronauts up to space! Neil Armstrong, Buzz Aldrin, and Michael Collins flew to the Moon."
+        },
+        {
+          "step": 3,
+          "title": "Eagle Lands on the Moon!",
+          "question": "What happened on 20 July 1969?",
+          "digest": "On 20 July 1969, the gold lander Eagle touched down softly on grey Moon dust. Neil Armstrong stepped out first, then Buzz Aldrin. Millions watched on TV as they bounced gently on the Moon!"
+        },
+        {
+          "step": 4,
+          "title": "One Amazing 66-Year Journey!",
+          "question": "What stays on the Moon even today?",
+          "digest": "No wind blows on the Moon. So their bootprint stays there today! It took just 66 years to go from wood wings to the Moon!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Buzz Aldrin on the Moon (1969)",
+          "provenance": "NASA Public Domain",
+          "summary": "Buzz Aldrin photographed on the Moon on 20 July 1969."
+        },
+        {
+          "letter": "B",
+          "title": "NASA Mission Control (1969)",
+          "provenance": "NASA Public Domain",
+          "summary": "Hundreds of engineers celebrated together at Mission Control in July 1969!"
+        }
+      ],
+      "vocab": [
+        "astronaut",
+        "explore",
+        "Montgolfier Brothers",
+        "Orville & Wilbur Wright",
+        "Bessie Coleman",
+        "Amelia Earhart",
+        "Katherine Johnson",
+        "Apollo 11 Crew"
+      ]
+    }
+  ]
+}

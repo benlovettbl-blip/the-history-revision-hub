@@ -1,0 +1,578 @@
+{
+  "unitId": "ks3_migration_britain",
+  "unitTitle": "Migration to Britain Through Time (c. AD 43–1905)",
+  "keyStage": "ks3",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "l1_roman_anglo_saxon_viking",
+      "index": 0,
+      "title": "Enquiry 1: Early Migrants to Britain (c. AD 43–1066)",
+      "enquiry": "What can frontier forts, grave finds, and chronicles reveal about early migrants to Britain?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "kmb_l1_task",
+          "tariff": "Enquiry Writing • Evidential Enquiry (2 Paragraphs • KS3)",
+          "prompt": "What can frontier forts, grave finds, and chronicles reveal about early migrants to Britain?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Soldiers From Across the Empire (AD 43–250)",
+          "question": "Where did soldiers guarding Hadrian’s Wall come from?",
+          "digest": "Damp wooden ink letters lay buried in the mud at Vindolanda fort near Hadrian’s Wall. Those thin birch notes proved Britain belonged to a vast, mixed empire after AD 43 . Rome sent soldiers from modern Germany, France,…"
+        },
+        {
+          "step": 2,
+          "title": "Love, Trade & Graves on the Tyne (2nd–4th Century)",
+          "question": "What do frontier graves at Arbeia and York show about families?",
+          "digest": "Syrian banner-maker Barates paid a mason at Arbeia port near the Tyne to carve a lasting limestone grave. His stone kept alive the name of Regina , his British wife who died at thirty after crossing borders inside one…"
+        },
+        {
+          "step": 3,
+          "title": "New Farms After Rome Left (c. AD 410–650)",
+          "question": "Why did Anglo-Saxons cross the North Sea after Roman troops left?",
+          "digest": "Roman troops pulled out around AD 410 . Legions marched south to defend a crumbling heartland in Italy. Within fifty years, wooden boats from Denmark and northern Germany carried Anglo-Saxon families across the grey…"
+        },
+        {
+          "step": 4,
+          "title": "Raiders Who Became Town Builders (793–950)",
+          "question": "How did Viking life in Jorvik differ from the 793 Lindisfarne raid?",
+          "digest": "Monks at Lindisfarne wrote of “plunder and slaughter” when Viking longships struck in 793 . Terrified writers painted Norse raiders as cruel enemies stealing silver and burning sacred books. Raids were never the whole…"
+        },
+        {
+          "step": 5,
+          "title": "Written Chronicles vs Buried Objects (c. AD 43–1066)",
+          "question": "Why must we read old objects beside written books?",
+          "digest": "Most surviving books from early Britain were written by monks inside monasteries. Because monks wrote their chronicle entries mainly during raids, written accounts often painted newcomers as violent enemies. Objects dug…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Roman Fort Site): Reconstructed Twin-Tower Gate at Arbeia, South Shields",
+          "provenance": "Arbeia Roman Fort west gate reconstruction, South Shields, Tyne and Wear (CC BY-SA 4.0).",
+          "summary": "Reconstructed stone gateway of Arbeia Roman supply fort overlooking the River Tyne. Near this fort stood the carved stone tombstone paid for by Barates, a Syrian banner seller, to remember his British wife Regina."
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Written Record): Fourth-Century Roman Army Register on the Aurelian Moors",
+          "provenance": "Adapted for Year 7 from the Notitia Dignitatum (late Roman official list of army posts, c. AD 400).",
+          "summary": "“At Aballava stands the troop of the Aurelian Moors, under the command of its tribune, guarding the western line of the Wall.”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Carved Stone): The Ninth-Century Lindisfarne Grave Marker",
+          "provenance": "Lindisfarne gravestone relief, 9th century, Northumberland (CC0 1.0 Public Domain Dedication).",
+          "summary": "Carved sandstone grave marker from Lindisfarne priory showing seven marching warriors raising swords and battle axes overhead."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Monastic Record): The Anglo-Saxon Chronicle on 793 and 876",
+          "provenance": "Adapted for Year 7 from the Anglo-Saxon Chronicle (compiled from the late ninth century).",
+          "summary": "“793: Dire warnings appeared over Northumbria... heathen men destroyed God’s church in Lindisfarne with plunder and slaughter.” | “876: In this year Halfdan shared out the lands of Northumbria; and they began to plough and support themselves.”"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Museum Ship): The Oak Hull of the Gokstad Ship (c. AD 890)",
+          "provenance": "The Gokstad ship, built c. AD 890, Viking Ship Museum, Oslo (CC BY-SA 2.0).",
+          "summary": "Overlapping oak planks bent into a light, fast hull about 23 metres long. Ships like this crossed the open North Sea for both fighting and carrying trade cargo."
+        }
+      ],
+      "vocab": [
+        "Garrison",
+        "Auxiliary",
+        "Archaeology",
+        "Chronicle",
+        "Danelaw",
+        "Jorvik",
+        "Regina of Arbeia",
+        "Aaron of Lincoln",
+        "John Blanke",
+        "Reasonable Blackman",
+        "Olaudah Equiano",
+        "Ignatius Sancho",
+        "South Asian Ayahs & Lascar Sailors",
+        "Israel Zangwill"
+      ]
+    },
+    {
+      "id": "l2_normans_jewish_flemish",
+      "index": 1,
+      "title": "Enquiry 2: Medieval Migrants in England (1066–1500)",
+      "enquiry": "How similar were the experiences of Norman, Jewish, and Flemish migrants in medieval England?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "kmb_l2_task",
+          "tariff": "Enquiry Writing • Similarity & Difference (2 Paragraphs •…",
+          "prompt": "How similar were the experiences of Norman, Jewish, and Flemish migrants in medieval England?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Norman Lords Take Over (1066–1100)",
+          "question": "How did Norman settlers gain land and power after 1066?",
+          "digest": "William of Normandy crossed the Channel with knights, archers, and masons in 1066 . Unlike poor families fleeing war, these French-speaking newcomers arrived as conquerors. They raised tall stone castles such as the…"
+        },
+        {
+          "step": 2,
+          "title": "Jewish Communities Invited by Kings (1070–1190)",
+          "question": "Why were Jewish families invited, and what hit York in 1190?",
+          "digest": "Medieval Church law barred Christians from charging interest on loans. Soon after 1066, King William invited Jewish families from Rouen in Normandy to settle in London, Lincoln, and York. A Jewish moneylender such as…"
+        },
+        {
+          "step": 3,
+          "title": "Rising Taxes & the 1290 Expulsion",
+          "question": "What forced England’s Jewish community to leave in 1290?",
+          "digest": "Royal taxmen knocked harder on Jewish doors as the thirteenth century wore on. Kings squeezed heavy tallage taxes from Jewish lenders to fund costly wars in France and Wales. New rules forced Jewish men and women to…"
+        },
+        {
+          "step": 4,
+          "title": "Flemish Weavers & German Traders (1300–1500)",
+          "question": "Why did kings welcome Flemish weavers and German traders?",
+          "digest": "In 1331 , Edward III granted Flemish weaver John Kempe a royal charter taking him “into our safe protection.” Raw English wool funded armies, yet skilled weavers across the sea turned fleece into fine cloth worth far…"
+        },
+        {
+          "step": 5,
+          "title": "Power, Wealth & Royal Need (1066–1500)",
+          "question": "What decided whether a medieval group stayed safe or lost support?",
+          "digest": "In medieval England, migrants stayed safe only while rulers needed them. Norman lords held power by force across conquered counties. By contrast, Jewish bankers and Flemish weavers kept royal protection only while kings…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Royal Survey): Entry From the Great Domesday Book (1086)",
+          "provenance": "Great Domesday Book facsimile folio, 1086 (The National Archives, Open Government Licence v3.0 / Public Domain).",
+          "summary": "Latin page from Great Domesday Book recording land held by Archbishop Lanfranc (originally from Italy and Normandy) after 1066, listing hides, ploughs, mills, and farm workers across Croydon and neighbouring manors."
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Chronicle Account): William of Newburgh on the 1190 York Attack",
+          "provenance": "Adapted for Year 7 from William of Newburgh, Historia Rerum Anglicarum (c. 1198).",
+          "summary": "“Those who owed money took the chance to destroy the records of their debts. They attacked the Jews inside the royal tower and burned the city’s chests of bonds.”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Manuscript Art): Medieval Sheep Shearing (Flemish Calendar Scene)",
+          "provenance": "Simon Bening, June shearing scene, Bruges workshop, early 16th century (Public Domain).",
+          "summary": "Painted calendar scene by Flemish artist Simon Bening showing workers shearing thick sheep fleeces in June and stuffing soft raw wool into woven baskets."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Royal Letter): Edward III’s Charter to John Kempe of Flanders (1331)",
+          "provenance": "Adapted for Year 7 from Patent Rolls of Edward III, 1331 (The National Archives).",
+          "summary": "“We take John Kempe of Flanders, weaver of woollen cloths, into our safe protection, along with all his servants and apprentices who come to teach their craft within our realm.”"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (City Engraving): London’s German Steelyard on the Thames",
+          "provenance": "Engraving of the German Stapelhof (Steelyard) in London after Matthäus Merian, 17th century (Public Domain).",
+          "summary": "Riverside engraving after Matthäus Merian showing the steep-roofed warehouses, docks, and trading boats of the Hanseatic League’s walled Steelyard base in London."
+        }
+      ],
+      "vocab": [
+        "Moneylender",
+        "Charter",
+        "Expulsion",
+        "Guild",
+        "Steelyard",
+        "Tallage",
+        "Regina of Arbeia",
+        "Aaron of Lincoln",
+        "John Blanke",
+        "Reasonable Blackman",
+        "Olaudah Equiano",
+        "Ignatius Sancho",
+        "South Asian Ayahs & Lascar Sailors",
+        "Israel Zangwill"
+      ]
+    },
+    {
+      "id": "l3_black_tudors_huguenots",
+      "index": 2,
+      "title": "Enquiry 3: Black Tudors, Strangers & Huguenots (1500–1700)",
+      "enquiry": "Why did Black Tudors, Dutch Strangers, and French Huguenots settle in early modern Britain?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "kmb_l3_task",
+          "tariff": "Enquiry Writing • Causation (2 Paragraphs • KS3)",
+          "prompt": "Why did Black Tudors, Dutch Strangers, and French Huguenots settle in early modern Britain?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Black Tudors at Court & in Workshops (1507–1592)",
+          "question": "What jobs and rights did John Blanke and Reasonable Blackman hold?",
+          "digest": "Royal trumpeter John Blanke wrote boldly to Henry VIII asking for “sixteen pence a day”—double his earlier pay. He had played for Henry VII in 1507 and rode in the grand 1511 tournament. He was one of over three hundred…"
+        },
+        {
+          "step": 2,
+          "title": "Religious Wars Push Out Protestants (1560–1580)",
+          "question": "What dangers pushed Protestant families to cross to England?",
+          "digest": "Religious war emptied whole Protestant towns. Across France and the Low Countries during the 1560s, Catholic rulers arrested families, burned books, and locked church doors. One crowded refugee boat after another…"
+        },
+        {
+          "step": 3,
+          "title": "Elizabeth I Invites the Strangers (1565–1600)",
+          "question": "Why did Elizabeth I welcome Dutch and Walloon Strangers to Norwich?",
+          "digest": "Because Norwich had “fallen into decay,” Queen Elizabeth I invited thirty Dutch and Walloon master weavers there in 1565 . Her order rescued worried town leaders after years of poor wool trade. Townsfolk called these…"
+        },
+        {
+          "step": 4,
+          "title": "1685: Huguenots & Spitalfields Silk",
+          "question": "Why did French Huguenots flee in 1685 and reshape Spitalfields?",
+          "digest": "Tall attic windows caught every scrap of winter daylight above London’s Spitalfields lanes. Those workshops rose after 1685 , when France’s King Louis XIV ended legal safety for Protestants. Nearly fifty thousand…"
+        },
+        {
+          "step": 5,
+          "title": "Push Factors Meet Pull Factors (1500–1700)",
+          "question": "How did push factors and royal pull factors combine by 1700?",
+          "digest": "Danger forced many migrants to leave Europe, while royal plans encouraged them to settle in Britain. Between 1500 and 1700 , sea trade brought free Black Tudors to royal courts and workshops, while religious persecution…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Court Petition): John Blanke Asks Henry VIII for Higher Pay (1509)",
+          "provenance": "Adapted for Year 7 from the original signed petition in The National Archives, SP 1/1 (1509).",
+          "summary": "“To the King our Sovereign Lord: your humble servant John Blanke, the Black trumpeter, asks that your Grace grant him the same sixteen pence a day paid to the late trumpeter Dominic.”"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Royal Order): Elizabeth I’s Letters Patent for Norwich (1565)",
+          "provenance": "Adapted for Year 7 from Elizabeth I’s Letters Patent to Norwich, November 1565.",
+          "summary": "“Because our city of Norwich has fallen into decay, we allow thirty Dutch master weavers and their families to settle there, make bays and says, and sell freely without penalty.”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Dutch Print): Revocation of the Edict of Nantes (1685)",
+          "provenance": "Jan Luyken, Revocation of the Edict of Nantes, 1685 (Rijksmuseum, CC0 Public Domain).",
+          "summary": "Seventeenth-century etching by Jan Luyken depicting King Louis XIV sitting beneath a royal canopy as councillors revoke the Edict of Nantes, ending legal safety for French Protestants."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Street Evidence): Former Huguenot Weavers’ Houses, Fournier Street",
+          "provenance": "Fournier Street, Spitalfields, London (CC BY-SA 2.0).",
+          "summary": "Brick townhouses in Spitalfields near Christ Church built with long rows of wide top-floor windows to flood silk looms with daylight."
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Refugee Print): Protestant Print Showing Persecution in France (1686)",
+          "provenance": "Dutch etching on persecution of French Protestants, 1686 (Rijksmuseum, CC0 Public Domain).",
+          "summary": "Dutch broadsheet etching printed in 1686 illustrating soldiers breaking up Protestant worship, families fleeing to ships by night, and crowds gathering in exile."
+        }
+      ],
+      "vocab": [
+        "Petition",
+        "Strangers",
+        "Huguenot",
+        "Refugee",
+        "Silk Loom",
+        "Denizen",
+        "Regina of Arbeia",
+        "Aaron of Lincoln",
+        "John Blanke",
+        "Reasonable Blackman",
+        "Olaudah Equiano",
+        "Ignatius Sancho",
+        "South Asian Ayahs & Lascar Sailors",
+        "Israel Zangwill"
+      ]
+    },
+    {
+      "id": "l4_georgian_empire_ayahs_lascars",
+      "index": 3,
+      "title": "Enquiry 4: Black Georgians, Ayahs & Lascars (1700–1850)",
+      "enquiry": "How significant were Black Georgians, Ayahs, and Lascar sailors in shaping Britain’s ports and ideas of freedom?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "kmb_l4_task",
+          "tariff": "Enquiry Writing • Historical Significance (2 Paragraphs •…",
+          "prompt": "How significant were Black Georgians, Ayahs, and Lascar sailors in shaping Britain’s ports and ideas of freedom?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Olaudah Equiano Challenges Slavery (1745–1797)",
+          "question": "How did Olaudah Equiano challenge the slave trade?",
+          "digest": "Olaudah Equiano bought his own freedom after years enslaved at sea, then took his fight straight to London’s bookshops. By 1770, roughly ten thousand Black people lived in busy Georgian London, Bristol, and Liverpool.…"
+        },
+        {
+          "step": 2,
+          "title": "Ignatius Sancho: Shopkeeper & Voter (1729–1780)",
+          "question": "Why was Ignatius Sancho’s life in Westminster so unusual?",
+          "digest": "Born aboard an Atlantic slave ship, Ignatius Sancho grew into a witty Westminster grocer, composer, and writer. Tea chests sat beside sheet music behind his shop counter. Friends even paid Thomas Gainsborough to paint…"
+        },
+        {
+          "step": 3,
+          "title": "1772: The Somerset Court Case",
+          "question": "What did Lord Mansfield’s 1772 Somerset judgement actually decide?",
+          "digest": "“The black must be discharged,” ruled Judge Lord Mansfield inside a packed London courtroom in 1772 . Weeks earlier, an enslaved man named James Somerset had been seized on the Thames. He had escaped his master before…"
+        },
+        {
+          "step": 4,
+          "title": "Indian Lascars & Ayahs in London Docks",
+          "question": "Why did many Indian Lascars and Ayahs face hardship in London?",
+          "digest": "Ships of the East India Company unloaded Bengal tea and cloth along London’s foggy Thames docks. Each ship relied on dozens of South Asian sailors serving on a lascar crew. Paid far less than British seamen, many waited…"
+        },
+        {
+          "step": 5,
+          "title": "Why These Voices Mattered Long Term",
+          "question": "Why were these newcomers so significant to Britain before 1850?",
+          "digest": "Britain’s empire did not stay far away across distant oceans. Long before Victorian factories grew, South Asian lascar crews and Indian nannies kept East India Company ships and British households running between Bengal…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Autobiography): Olaudah Equiano Appeals to Readers (1789)",
+          "provenance": "Adapted lightly for Year 7 from The Interesting Narrative of Olaudah Equiano (London, 1789).",
+          "summary": "“Why are parents to lose their children, brothers their sisters, or husbands their wives? Surely this traffic is a new refinement in cruelty.”"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Published Book): Letters of the Late Ignatius Sancho (1784 Edition)",
+          "provenance": "Letters of the Late Ignatius Sancho, An African, 3rd edition, Dublin, 1784 (Public Domain).",
+          "summary": "Open 1784 printed edition of Ignatius Sancho’s letters, pairing his engraved portrait with his title “An African” — widely read across Britain after his death."
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Law Ruling): Lord Mansfield on Somerset v Stewart (1772)",
+          "provenance": "Lord Chief Justice Mansfield’s King’s Bench judgement, June 1772.",
+          "summary": "“So high an act of dominion must be recognised by the law of the country where it is used... The black must be discharged.”"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Missionary Booklet): Group of Ayahs at the Hackney Hostel",
+          "provenance": "Archival booklet photograph of residents at the Ayahs’ Home, Hackney, c. 1900 (Public Domain).",
+          "summary": "Printed photograph of South Asian ayahs standing beside British hostel staff in Hackney. The caption below describes them as “daughters of India... provided for during their stay in London.”"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Parliamentary Evidence): Inquiry on Lascar Sailors in London (1814)",
+          "provenance": "Adapted for Year 7 from the 1814 House of Commons Committee Report on Lascars and other Asiatic Seamen.",
+          "summary": "“Many Lascars remain long ashore without warm clothing, proper lodging, or clear knowledge of when their ships will sail back to India.”"
+        }
+      ],
+      "vocab": [
+        "Abolitionist",
+        "Ayah",
+        "Lascar",
+        "Plantation",
+        "East India Company",
+        "Voter",
+        "Regina of Arbeia",
+        "Aaron of Lincoln",
+        "John Blanke",
+        "Reasonable Blackman",
+        "Olaudah Equiano",
+        "Ignatius Sancho",
+        "South Asian Ayahs & Lascar Sailors",
+        "Israel Zangwill"
+      ]
+    },
+    {
+      "id": "l5_irish_east_end_jewish",
+      "index": 4,
+      "title": "Enquiry 5: Irish Famine, East End Jews & 1905 (1845–1905)",
+      "enquiry": "How far did Britain’s welcome for migrants change between the Irish Famine and the 1905 Aliens Act?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "kmb_l5_task",
+          "tariff": "Enquiry Writing • Change & Continuity (2 Paragraphs • KS3)",
+          "prompt": "How far did Britain’s welcome for migrants change between the Irish Famine and the 1905 Aliens Act?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "1845–1852: Fleeing Ireland’s Great Famine",
+          "question": "Why did huge crowds of Irish families land at Liverpool in 1847?",
+          "digest": "“Humanity forbids shutting the door,” warned Liverpool magistrate Edward Rushton in 1847 as starving Irish arrivals flooded his quays. Black potato blight had struck in 1845, sparking a deadly famine that killed about…"
+        },
+        {
+          "step": 2,
+          "title": "Irish Navvies Build Victorian Britain",
+          "question": "What work did Irish migrants do despite unfair prejudice?",
+          "digest": "Victorian Britain ran on Irish muscle. Working inside a tough navvy gang, Irish labourers sliced deep railway cuttings, dug wide stone docks, and laid brick city sewers. Without their hard work, Britain’s new transport…"
+        },
+        {
+          "step": 3,
+          "title": "1881: Fleeing Pogroms to the East End",
+          "question": "Why did Jewish families move to Whitechapel after 1881?",
+          "digest": "After 1881 , terror struck Jewish towns across the Russian Empire. Each violent pogrom wrecked homes, smashed shops, and drove frightened families west across Europe. Over 120,000 Jewish refugees reached Britain,…"
+        },
+        {
+          "step": 4,
+          "title": "Kindness, Culture & Rising Backlash",
+          "question": "How did older Jewish groups help arrivals while press backlash grew?",
+          "digest": "Steaming bowls of broth warmed cold hands at the free Brune Street soup kitchen, opened by older British Jews in freezing winters. Nearby, Yiddish plays filled the Pavilion Theatre, Sunday stalls buzzed, and writer…"
+        },
+        {
+          "step": 5,
+          "title": "1905: The Aliens Act Changes the Door",
+          "question": "How did the 1905 Aliens Act narrow entry while keeping asylum?",
+          "digest": "For centuries, Britain left its peacetime ports open without routine border guards. In 1905 , Prime Minister Arthur Balfour ’s government broke that old habit by passing the Aliens Act . Port officers gained power to…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Harbour Painting): Vessels Entering Newly Opened Albert Dock, Liverpool",
+          "provenance": "Oil painting of ships off Liverpool docks, c. 1846 (Public Domain).",
+          "summary": "Nineteenth-century oil painting showing tall sailing ships riding busy Mersey waters past the brick warehouses of Liverpool’s newly opened Albert Dock."
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Official Letter): Liverpool Magistrate Edward Rushton (1847)",
+          "provenance": "Adapted for Year 7 from Magistrate Edward Rushton’s letter to the Home Secretary, 1847.",
+          "summary": "“Between January and June nearly 300,000 starving people have landed upon our quays. We cannot feed all of them, yet humanity forbids shutting the door.”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Satire Cartoon): Phil May’s “Petticoat Lane” in Punch Almanack (1897)",
+          "provenance": "Phil May, “Scene I — Petticoat Lane”, Punch Almanack for 1898, drawn 1897 (Public Domain).",
+          "summary": "Victorian Punch cartoon showing a shouting Jewish clothes seller perched on a ladder in Petticoat Lane surrounded by grinning crowds and exaggerated caricatures."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Literature): Israel Zangwill, Children of the Ghetto (1892)",
+          "provenance": "Adapted lightly for Year 7 from Israel Zangwill, Children of the Ghetto (1892).",
+          "summary": "“In the crowded East End streets, tailors sang old songs above humming sewing machines, dreaming that their children would grow up free inside English schools.”"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Act of Parliament): Key Rules of the 1905 Aliens Act",
+          "provenance": "Adapted for Year 7 from the Aliens Act 1905 (5 Edw. 7. c. 13).",
+          "summary": "“Border officers may refuse entry to poor passengers who cannot support themselves... EXCEPT where the passenger proves they seek safety from religious or political punishment.”"
+        }
+      ],
+      "vocab": [
+        "Famine",
+        "Navvy",
+        "Pogrom",
+        "Sweatshop",
+        "Aliens Act",
+        "Asylum",
+        "Regina of Arbeia",
+        "Aaron of Lincoln",
+        "John Blanke",
+        "Reasonable Blackman",
+        "Olaudah Equiano",
+        "Ignatius Sancho",
+        "South Asian Ayahs & Lascar Sailors",
+        "Israel Zangwill"
+      ]
+    },
+    {
+      "id": "l6_island_of_migrants_debate",
+      "index": 5,
+      "title": "Enquiry 6: Welcoming or Hostile? The Big Debate (c. AD 43–1905)",
+      "enquiry": "Why do historians disagree about whether Britain was mostly welcoming or hostile to migrants before 1905?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "kmb_l6_task",
+          "tariff": "Enquiry Writing • Historical Interpretations (2 Paragraphs…",
+          "prompt": "Why do historians disagree about whether Britain was mostly welcoming or hostile to migrants before 1905?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "One Brick Building, Three Different Faiths",
+          "question": "How does Brick Lane’s 1743 building prove migration kept shaping Britain?",
+          "digest": "On the corner of Brick Lane in east London stood one brick hall that served three different faiths across two centuries. French Huguenot weavers raised its walls as a church in 1743 . Jewish refugees turned it into a…"
+        },
+        {
+          "step": 2,
+          "title": "The Traditional Celebration View",
+          "question": "Why does Robert Winder emphasise tolerance and mixing over time?",
+          "digest": "Back in 1701 , writer Daniel Defoe joked that “a true-born Englishman’s a contradiction,” mocking anyone who claimed English blood was unmixed. Later, in Bloody Foreigners , Robert Winder followed that bright thread…"
+        },
+        {
+          "step": 3,
+          "title": "The Harder Reality View",
+          "question": "What harsh evidence supports Panikos Panayi’s focus on hostility?",
+          "digest": "Warm stories of welcome hid bitter scars. Historian Panikos Panayi argued in An Immigration History of Britain that sharp hostility stood right beside kindness in every single century of British life. Panayi pointed…"
+        },
+        {
+          "step": 4,
+          "title": "Why Historians Reach Different Views",
+          "question": "How can two historians read the same centuries yet reach rival views?",
+          "digest": "Two historians can study the exact same two thousand years yet reach opposite conclusions. That happens because every historical interpretation depends on which evidence a writer chooses to put first. A historian who…"
+        },
+        {
+          "step": 5,
+          "title": "From Roman Forts to Windrush (1948)",
+          "question": "What balanced view links Hadrian’s Wall to Empire Windrush in 1948?",
+          "digest": "Neither pure welcome nor pure hostility explains Britain’s whole story before 1905. From Roman forts on Hadrian’s Wall to Tudor courts and Westminster shops, newcomers met suspicion alongside kindness. Even so, migrants…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Satire Poem): Daniel Defoe, The True-Born Englishman (1701)",
+          "provenance": "Daniel Defoe, The True-Born Englishman (London, 1701), mocking anti-Dutch criticism of King William III.",
+          "summary": "“Thus from a mixture of all kinds began that heterogeneous thing, an Englishman... A true-born Englishman’s a contradiction, in speech an irony, in fact a fiction.”"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Street Evidence): The Old Dutch House, King Street, Sandwich",
+          "provenance": "Old Dutch House, King Street, Sandwich, Kent (CC BY-SA 2.0).",
+          "summary": "Whitewashed brick townhouse in Kent bearing curved Dutch-style brick detailing built by Flemish and Dutch Stranger families who revived Sandwich’s weaving trade."
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Engraving): William Hogarth, “Noon” (1738)",
+          "provenance": "William Hogarth, Four Times of the Day: Noon, 1738 (Public Domain).",
+          "summary": "Eighteenth-century London print showing well-dressed French Huguenot worshippers leaving L’Église des Grecs church in Soho alongside lively local London crowds."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Theatre Drawing): The Pavilion Theatre, Whitechapel Road",
+          "provenance": "Interior of the Pavilion Theatre, 85 Whitechapel Road, London (CC0 Public Domain).",
+          "summary": "Archival drawing of the crowded interior of the Pavilion Theatre on Whitechapel Road, which became famous as the heart of Yiddish theatre for Jewish families in London’s East End."
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Parliamentary Debate): Debating the Aliens Bill (1905)",
+          "provenance": "Summary grounded in Hansard Parliamentary Debates on the Aliens Bill, May 1905.",
+          "summary": "Prime Minister Arthur Balfour argued that Britain had a right to check who entered during crowded times. Opponent Sir Charles Dilke replied that turning away real refugees broke Britain’s oldest proud tradition of offering shelter."
+        }
+      ],
+      "vocab": [
+        "Interpretation",
+        "Hostility",
+        "Integration",
+        "Tolerance",
+        "Heritage",
+        "Melting Pot",
+        "Regina of Arbeia",
+        "Aaron of Lincoln",
+        "John Blanke",
+        "Reasonable Blackman",
+        "Olaudah Equiano",
+        "Ignatius Sancho",
+        "South Asian Ayahs & Lascar Sailors",
+        "Israel Zangwill"
+      ]
+    }
+  ]
+}

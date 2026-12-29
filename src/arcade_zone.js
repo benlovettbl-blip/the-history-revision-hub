@@ -882,16 +882,23 @@ export async function renderArcadeView(options = {}) {
     `
       : '';
 
+    const activeEscapeIcon =
+      activeEscapeMeta?.category === 'lab'
+        ? 'fa-landmark'
+        : activeEscapeMeta?.category === 'simulation'
+          ? 'fa-scale-balanced'
+          : 'fa-key';
+
     const activeTheatreBarHtml = `
       <header class="arcade-theatre-bar" role="toolbar" aria-label="Game Theatre Controls">
         <div class="arcade-theatre-left">
-          <button type="button" class="arcade-tb-btn" id="arcade-lobby-btn" title="${activeEscapeMeta ? 'Back to Research Labs' : 'Back to Games Hub'}">
+          <button type="button" class="arcade-tb-btn" id="arcade-lobby-btn" title="${activeEscapeMeta ? 'Back to Escape Rooms' : 'Back to Games Hub'}">
             <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
-            <span>${activeEscapeMeta ? 'Research Labs' : 'Hub'}</span>
+            <span>${activeEscapeMeta ? 'Escape Rooms' : 'Hub'}</span>
           </button>
           <div class="arcade-tb-identity">
             <span class="arcade-tb-icon" aria-hidden="true">
-              <i class="fa-solid ${activeEscapeMeta ? 'fa-flask-vial' : activeDisplayMeta?.icon || 'fa-gamepad'}"></i>
+              <i class="fa-solid ${activeEscapeMeta ? activeEscapeIcon : activeDisplayMeta?.icon || 'fa-gamepad'}"></i>
             </span>
             <h1>${escHtml(activeEscapeMeta ? activeEscapeMeta.shortTitle : shortGameTitle)}</h1>
             <span class="arcade-tb-unit-pill" title="${escHtml(pools.unitTitle)}">${escHtml(pools.unitTitle)}</span>
@@ -907,21 +914,13 @@ export async function renderArcadeView(options = {}) {
           ${
             activeEscapeMeta
               ? `
-            ${
-              canRateActivePrototype
-                ? `<button type="button" class="arcade-tb-btn" id="arcade-prototype-feedback-btn" aria-expanded="false" title="Share anonymous tap-only feedback on this prototype">
-                     <i class="fa-solid fa-comment-dots" aria-hidden="true"></i>
-                     <span>Rate Prototype</span>
-                   </button>`
-                : ''
-            }
-            <button type="button" class="arcade-tb-btn is-gold" id="arcade-share-mission-btn" title="Copy direct link to share this prototype with pupils or colleagues">
+            <button type="button" class="arcade-tb-btn" id="arcade-study-unit-btn" title="Open the full ${escHtml(pools.unitTitle)} lessons">
+              <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+              <span>Study Unit</span>
+            </button>
+            <button type="button" class="arcade-tb-btn is-gold" id="arcade-share-mission-btn" title="Copy direct link to share this Escape Room with pupils or colleagues">
               <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
               <span>Share Link</span>
-            </button>
-            <button type="button" class="arcade-tb-btn" id="arcade-all-missions-btn">
-              <i class="fa-solid fa-flask-vial" aria-hidden="true"></i>
-              <span>All Labs</span>
             </button>
           `
               : `
@@ -963,9 +962,9 @@ export async function renderArcadeView(options = {}) {
             ? `
           <!-- Sleek 44px Mobile Game Bar (< 933px only; Desktop uses 48px Theatre Bar) -->
           <div class="arcade-mobile-gamebar" role="toolbar" aria-label="Active Game Controls">
-            <button type="button" class="arcade-mgb-back" id="arcade-mobile-lobby-btn" aria-label="${activeEscapeMeta ? 'Back to Research Labs' : 'Back to Games Hub'}">
+            <button type="button" class="arcade-mgb-back" id="arcade-mobile-lobby-btn" aria-label="${activeEscapeMeta ? 'Back to Escape Rooms' : 'Back to Games Hub'}">
               <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
-              <span>${activeEscapeMeta ? 'Labs' : 'Games'}</span>
+              <span>${activeEscapeMeta ? 'Rooms' : 'Games'}</span>
             </button>
             <div class="arcade-mgb-title" title="${escHtml(activeGameDef.title)}">
               <span>${activeGameDef.emoji}</span>
@@ -974,15 +973,11 @@ export async function renderArcadeView(options = {}) {
             ${
               activeEscapeMeta
                 ? `
-              ${
-                canRateActivePrototype
-                  ? `<button type="button" class="arcade-mgb-sfx" id="arcade-mobile-feedback-btn" aria-expanded="false" aria-label="Rate Prototype" title="Rate Prototype" style="width:auto;padding:0 9px;gap:4px;color:#c4b5fd;border-color:rgba(196,181,253,0.45);">
-                       <i class="fa-solid fa-comment-dots" aria-hidden="true"></i><span style="font-size:0.74rem;font-weight:800;">Rate</span>
-                     </button>`
-                  : ''
-              }
-              <button type="button" class="arcade-mgb-sfx" id="arcade-mobile-share-btn" aria-label="Copy Share Link" title="Copy Share Link" style="width:auto;padding:0 9px;gap:5px;color:#fde047;border-color:rgba(250,204,21,0.45);">
-                <i class="fa-solid fa-share-nodes" aria-hidden="true"></i><span style="font-size:0.74rem;font-weight:800;">Share</span>
+              <button type="button" class="arcade-mgb-sfx" id="arcade-mobile-study-btn" aria-label="Study Unit Lessons" title="Study Unit Lessons" style="width:auto;padding:0 8px;gap:4px;color:#93c5fd;border-color:rgba(96,165,250,0.45);">
+                <i class="fa-solid fa-book-open" aria-hidden="true"></i><span style="font-size:0.72rem;font-weight:800;">Unit</span>
+              </button>
+              <button type="button" class="arcade-mgb-sfx" id="arcade-mobile-share-btn" aria-label="Copy Share Link" title="Copy Share Link" style="width:auto;padding:0 8px;gap:4px;color:#fde047;border-color:rgba(250,204,21,0.45);">
+                <i class="fa-solid fa-share-nodes" aria-hidden="true"></i><span style="font-size:0.72rem;font-weight:800;">Share</span>
               </button>
             `
                 : `
@@ -1035,7 +1030,7 @@ export async function renderArcadeView(options = {}) {
     const returnToLobbyOrMissions = () => {
       if (activeEscapeMeta && typeof window.switchView === 'function') {
         cleanupArcadeZone();
-        window.switchView('research-labs', null, false, { lab: activeEscapeLabSlug || 'escape-rooms' });
+        window.switchView('escape-rooms', null, false);
         return;
       }
       currentGameId = 'lobby';
@@ -1081,15 +1076,17 @@ export async function renderArcadeView(options = {}) {
       document.addEventListener('fullscreenchange', arcadeFullscreenListener);
     }
 
+    const openStudyUnit = () => {
+      cleanupArcadeZone();
+      window.switchView?.('lessons', unitId);
+    };
+    container.querySelector('#arcade-study-unit-btn')?.addEventListener('click', openStudyUnit);
+    container.querySelector('#arcade-mobile-study-btn')?.addEventListener('click', openStudyUnit);
     container.querySelector('#arcade-share-mission-btn')?.addEventListener('click', (e) => {
       if (activeEscapeMeta) copyEscapeRoomShareLink(activeEscapeMeta, unitId, e.currentTarget);
     });
     container.querySelector('#arcade-mobile-share-btn')?.addEventListener('click', (e) => {
       if (activeEscapeMeta) copyEscapeRoomShareLink(activeEscapeMeta, unitId, e.currentTarget);
-    });
-    container.querySelector('#arcade-all-missions-btn')?.addEventListener('click', () => {
-      cleanupArcadeZone();
-      window.switchView?.('research-labs', null, false, { lab: activeEscapeLabSlug || 'escape-rooms' });
     });
 
     const protoFbPanel = container.querySelector('#arcade-prototype-feedback-panel');
@@ -1165,6 +1162,7 @@ export async function renderArcadeView(options = {}) {
           unitId,
           unitData,
           scope: currentScope,
+          embeddedInArcade: true,
           onRoundComplete: () => {
             if (!activeEscapeMeta) awardArcadeRoundXp(unitId);
           },
@@ -1346,11 +1344,17 @@ export async function renderArcadeView(options = {}) {
       const activeEscape = getEscapeRoomById(currentGameId);
 
       if (activeEscape && !isLockedSession) {
+        const prevPreview = url.searchParams.get('preview');
+        const prevUnlock = url.searchParams.get('unlock');
+        const prevRoom = url.searchParams.get('room');
         url.pathname = getEscapeRoomCleanPath(activeEscape);
         url.search = '';
         if (unitId && unitId !== activeEscape.defaultUnitId) {
           url.searchParams.set('unit', unitId);
         }
+        if (prevPreview) url.searchParams.set('preview', prevPreview);
+        if (prevUnlock) url.searchParams.set('unlock', prevUnlock);
+        if (prevRoom) url.searchParams.set('room', prevRoom);
         window.history.replaceState(window.history.state || {}, '', url);
         return;
       }

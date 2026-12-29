@@ -340,7 +340,7 @@
 .ww2-veday-banner-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(15, 23, 42, 0.9) 0%, rgba(15, 23, 42, 0.55) 56%, rgba(15, 23, 42, 0.18) 100%);
+  background: linear-gradient(90deg, rgba(15, 23, 42, 0.94) 0%, rgba(15, 23, 42, 0.8) 62%, rgba(15, 23, 42, 0.56) 100%);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -470,7 +470,8 @@
 .ww2-cover-art-box {
   position: relative;
   width: 100%;
-  aspect-ratio: 16 / 9.2;
+  display: flex;
+  flex-direction: column;
   border-radius: 14px;
   border: 2px solid #d97706;
   overflow: hidden;
@@ -478,18 +479,23 @@
   box-shadow: 0 10px 26px rgba(0, 0, 0, 0.5);
 }
 
+.ww2-cover-art-box .ww2-diorama-img {
+  width: 100%;
+  max-height: 300px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
 .ww2-cover-plate-badge {
-  position: absolute;
-  left: 10px;
-  bottom: 10px;
-  right: 10px;
-  padding: 5px 10px;
-  border-radius: 8px;
-  background: rgba(9, 13, 22, 0.88);
-  border: 1px solid rgba(245, 158, 11, 0.55);
+  position: static;
+  padding: 7px 11px;
+  background: rgba(9, 13, 22, 0.96);
+  border-top: 1px solid rgba(245, 158, 11, 0.45);
   color: #fde68a;
   font-size: 0.72rem;
   font-weight: 800;
+  line-height: 1.35;
 }
 
 .ww2-cast-strip-wrap {
@@ -1734,5 +1740,409 @@
   .ww2-diorama-frame {
     max-width: min(100%, calc((100dvh - 155px) * 16 / 9));
     margin: 0 auto;
+  }
+}
+
+/* =========================================================================
+   v4 GOLD STANDARD: WEATHER-CRIB CARD, RIGHT COLUMN, GLOSSARY SAFETY,
+   BDA (2023) EASY READ OVERRIDES, LINE FOCUS & COMPACT <= 150px MOBILE CHROME
+   ========================================================================= */
+.ww2-right-col {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.ww2-evidence-desk,
+.ww2-single-plate-meta {
+  overflow: visible;
+}
+
+.ww2-weather-crib-card {
+  margin: 8px 0 8px;
+  padding: 9px 10px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.94);
+  border: 1.5px solid #fbbf24;
+}
+
+.ww2-weather-crib-title {
+  font-size: 0.74rem;
+  font-weight: 900;
+  color: #fde047;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 3px;
+}
+
+.ww2-weather-crib-note {
+  font-size: 0.75rem;
+  color: #e2e8f0;
+  line-height: 1.35;
+  margin-bottom: 7px;
+}
+
+.ww2-weather-crib-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.ww2-weather-crib-item {
+  background: #1e293b;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  padding: 6px 7px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: center;
+}
+
+.ww2-crib-rotor-tag {
+  font-size: 0.62rem;
+  font-weight: 800;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.ww2-crib-phrase {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #f1f5f9;
+  line-height: 1.25;
+}
+
+.ww2-crib-initial {
+  display: inline-block;
+  padding: 0 3px;
+  margin-right: 1px;
+  border-radius: 4px;
+  background: #f59e0b;
+  color: #0f172a;
+  font-weight: 900;
+  font-size: 0.85em;
+}
+
+@media (max-width: 480px) {
+  .ww2-weather-crib-grid {
+    grid-template-columns: 1fr;
+  }
+  .ww2-weather-crib-item {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+
+/* Line Focus (ADHD Reading Aid) */
+.ww2-shell.hh-er-line-focus .ww2-card-panel,
+.ww2-shell.hh-er-line-focus .ww2-choice-btn,
+.ww2-shell.hh-er-line-focus .ww2-single-plate-meta {
+  transition: opacity 0.18s ease, border-left-color 0.18s ease;
+}
+
+.ww2-shell.hh-er-line-focus:has(.ww2-choice-btn:hover) .ww2-choice-btn:not(:hover) {
+  opacity: 0.62;
+}
+
+.ww2-shell.hh-er-line-focus .ww2-choice-btn:hover,
+.ww2-shell.hh-er-line-focus .ww2-choice-btn:focus-visible,
+.ww2-shell.hh-er-line-focus .ww2-single-plate-meta:hover {
+  border-left: 4px solid #f59e0b !important;
+  opacity: 1 !important;
+}
+
+/* BDA (2023) Easy Read Mode — High-Contrast Cream/Slate Overrides */
+.ww2-shell.hh-er-bda-mode,
+.ww2-shell.hh-er-bda-mode .ww2-body,
+.ww2-shell.hh-er-bda-mode .ww2-cover-wrap,
+.ww2-shell.hh-er-bda-mode .ww2-topbar,
+.ww2-shell.hh-er-bda-mode .hh-er-brand-bar {
+  background: #fdfbf4 !important;
+  color: #1e293b !important;
+  border-color: #94a3b8 !important;
+  font-family: 'Inter', Arial, Verdana, sans-serif !important;
+  text-align: left !important;
+}
+
+.ww2-shell.hh-er-bda-mode .hh-er-hub-name,
+.ww2-shell.hh-er-bda-mode .hh-er-series-sub,
+.ww2-shell.hh-er-bda-mode .hh-er-era-pill,
+.ww2-shell.hh-er-bda-mode .hh-er-lock-meter,
+.ww2-shell.hh-er-bda-mode .hh-er-soft-clock,
+.ww2-shell.hh-er-bda-mode .hh-er-a11y-btn {
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+  border-color: #64748b !important;
+}
+
+.ww2-shell.hh-er-bda-mode .hh-er-a11y-btn.is-active,
+.ww2-shell.hh-er-bda-mode .hh-er-soft-clock-btn.is-active {
+  background: #fde68a !important;
+  color: #0f172a !important;
+  border-color: #92400e !important;
+}
+
+.ww2-shell.hh-er-bda-mode .hh-er-soft-clock-btn {
+  background: #fef3c7 !important;
+  color: #0f172a !important;
+  border-color: #b45309 !important;
+}
+
+.ww2-shell.hh-er-bda-mode .ww2-card-panel,
+.ww2-shell.hh-er-bda-mode .ww2-cover-info-col,
+.ww2-shell.hh-er-bda-mode .ww2-cast-strip-wrap,
+.ww2-shell.hh-er-bda-mode .ww2-evidence-desk,
+.ww2-shell.hh-er-bda-mode .ww2-single-plate-meta,
+.ww2-shell.hh-er-bda-mode .ww2-route-info-card,
+.ww2-shell.hh-er-bda-mode .ww2-clue-note,
+.ww2-shell.hh-er-bda-mode .ww2-scene-caption-strip,
+.ww2-shell.hh-er-bda-mode .ww2-escape-trail-strip,
+.ww2-shell.hh-er-bda-mode .ww2-rotor-cabinet,
+.ww2-shell.hh-er-bda-mode .ww2-weather-crib-card,
+.ww2-shell.hh-er-bda-mode .ww2-weather-crib-item,
+.ww2-shell.hh-er-bda-mode .ww2-rotor-slot,
+.ww2-shell.hh-er-bda-mode .ww2-cipher-strip,
+.ww2-shell.hh-er-bda-mode .hh-er-dial-vault,
+.ww2-shell.hh-er-bda-mode .hh-er-dial-cell,
+.ww2-shell.hh-er-bda-mode .ww2-archive-quest-box,
+.ww2-shell.hh-er-bda-mode .ww2-archive-drawer,
+.ww2-shell.hh-er-bda-mode .ww2-debrief-col,
+.ww2-shell.hh-er-bda-mode .ww2-cert-card,
+.ww2-shell.hh-er-bda-mode .ww2-lock-progress-foot,
+.ww2-shell.hh-er-bda-mode .ww2-compact-step-done,
+.ww2-shell.hh-er-bda-mode .ww2-cover-plate-badge,
+.ww2-shell.hh-er-bda-mode .ww2-speech-box {
+  background: #fdfbf4 !important;
+  color: #1e293b !important;
+  border-color: #64748b !important;
+  box-shadow: none !important;
+}
+
+.ww2-shell.hh-er-bda-mode .ww2-archive-quest-box details,
+.ww2-shell.hh-er-bda-mode .ww2-stamp-grid > div {
+  background: #f8fafc !important;
+  color: #1e293b !important;
+  border-color: #64748b !important;
+}
+
+.ww2-shell.hh-er-bda-mode .ww2-veday-banner-overlay {
+  background: rgba(253, 251, 244, 0.92) !important;
+}
+
+.ww2-shell.hh-er-bda-mode .ww2-veday-banner-overlay *,
+.ww2-shell.hh-er-bda-mode .ww2-cover-title,
+.ww2-shell.hh-er-bda-mode .ww2-cover-sub,
+.ww2-shell.hh-er-bda-mode .ww2-speech-speaker,
+.ww2-shell.hh-er-bda-mode .ww2-speech-hint-chip,
+.ww2-shell.hh-er-bda-mode .ww2-speech-text,
+.ww2-shell.hh-er-bda-mode .ww2-single-plate-caption,
+.ww2-shell.hh-er-bda-mode .ww2-single-plate-caption strong,
+.ww2-shell.hh-er-bda-mode .ww2-clue-note,
+.ww2-shell.hh-er-bda-mode .ww2-clue-note strong,
+.ww2-shell.hh-er-bda-mode .ww2-trail-node,
+.ww2-shell.hh-er-bda-mode .ww2-trail-node strong,
+.ww2-shell.hh-er-bda-mode .ww2-weather-crib-title,
+.ww2-shell.hh-er-bda-mode .ww2-weather-crib-note,
+.ww2-shell.hh-er-bda-mode .ww2-crib-phrase,
+.ww2-shell.hh-er-bda-mode .ww2-crib-rotor-tag,
+.ww2-shell.hh-er-bda-mode .ww2-rotor-letter,
+.ww2-shell.hh-er-bda-mode .ww2-cipher-strip,
+.ww2-shell.hh-er-bda-mode .hh-er-dial-title,
+.ww2-shell.hh-er-bda-mode .hh-er-dial-label,
+.ww2-shell.hh-er-bda-mode .ww2-card-panel p,
+.ww2-shell.hh-er-bda-mode .ww2-card-panel div,
+.ww2-shell.hh-er-bda-mode .ww2-card-panel span,
+.ww2-shell.hh-er-bda-mode .ww2-archive-quest-box p,
+.ww2-shell.hh-er-bda-mode .ww2-archive-quest-box div,
+.ww2-shell.hh-er-bda-mode .ww2-archive-quest-box span,
+.ww2-shell.hh-er-bda-mode .ww2-archive-quest-box summary,
+.ww2-shell.hh-er-bda-mode .ww2-archive-drawer summary,
+.ww2-shell.hh-er-bda-mode .ww2-debrief-col h4,
+.ww2-shell.hh-er-bda-mode .ww2-debrief-col li,
+.ww2-shell.hh-er-bda-mode .ww2-cert-card div {
+  color: #1e293b !important;
+}
+
+.ww2-shell.hh-er-bda-mode .ww2-crib-initial {
+  background: #fde68a !important;
+  color: #0f172a !important;
+  border: 1px solid #92400e !important;
+}
+
+.ww2-shell.hh-er-bda-mode .ww2-choice-btn,
+.ww2-shell.hh-er-bda-mode .ww2-step-pill,
+.ww2-shell.hh-er-bda-mode .ww2-source-tab,
+.ww2-shell.hh-er-bda-mode .ww2-icon-btn,
+.ww2-shell.hh-er-bda-mode .ww2-mob-arrow-btn,
+.ww2-shell.hh-er-bda-mode .ww2-mobile-step-select,
+.ww2-shell.hh-er-bda-mode .ww2-cast-chip,
+.ww2-shell.hh-er-bda-mode .ww2-witness-btn,
+.ww2-shell.hh-er-bda-mode .ww2-rotor-step-btn,
+.ww2-shell.hh-er-bda-mode .hh-er-dial-btn,
+.ww2-shell.hh-er-bda-mode .ww2-ext-link-btn,
+.ww2-shell.hh-er-bda-mode .ww2-mini-link-btn,
+.ww2-shell.hh-er-bda-mode .ww2-mini-step-chip,
+.ww2-shell.hh-er-bda-mode .ww2-replay-vo-btn,
+.ww2-shell.hh-er-bda-mode .ww2-cover-pill,
+.ww2-shell.hh-er-bda-mode .ww2-cover-kicker,
+.ww2-shell.hh-er-bda-mode .ww2-desk-hero-badge,
+.ww2-shell.hh-er-bda-mode .ww2-desk-status-pill,
+.ww2-shell.hh-er-bda-mode .ww2-score-chip,
+.ww2-shell.hh-er-bda-mode .ww2-cert-pill,
+.ww2-shell.hh-er-bda-mode .ww2-num-badge,
+.ww2-shell.hh-er-bda-mode .ww2-action-tag,
+.ww2-shell.hh-er-bda-mode .hh-er-dial-readout,
+.ww2-shell.hh-er-bda-mode .hh-er-cover-secondary-cta {
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+  border-color: #475569 !important;
+  text-align: left;
+}
+
+.ww2-shell.hh-er-bda-mode .ww2-choice-btn.is-correct,
+.ww2-shell.hh-er-bda-mode .ww2-step-pill.is-done,
+.ww2-shell.hh-er-bda-mode .ww2-rotor-slot.is-locked,
+.ww2-shell.hh-er-bda-mode .hh-er-dial-cell.is-locked-right,
+.ww2-shell.hh-er-bda-mode .ww2-witness-btn.is-found,
+.ww2-shell.hh-er-bda-mode .ww2-mini-step-chip.is-done,
+.ww2-shell.hh-er-bda-mode .ww2-compact-step-done {
+  background: #dcfce7 !important;
+  color: #14532d !important;
+  border-color: #15803d !important;
+}
+
+.ww2-shell.hh-er-bda-mode .ww2-step-pill.is-active,
+.ww2-shell.hh-er-bda-mode .ww2-source-tab.is-active,
+.ww2-shell.hh-er-bda-mode .ww2-icon-btn.is-active,
+.ww2-shell.hh-er-bda-mode .ww2-mini-step-chip.is-cur {
+  background: #fde68a !important;
+  color: #0f172a !important;
+  border-color: #92400e !important;
+  box-shadow: none !important;
+}
+
+.ww2-shell.hh-er-bda-mode .ww2-choice-btn.is-selected-wrong,
+.ww2-shell.hh-er-bda-mode .ww2-step-pill.is-wrong {
+  background: #fee2e2 !important;
+  color: #7f1d1d !important;
+  border-color: #b91c1c !important;
+}
+
+.ww2-shell.hh-er-bda-mode .ww2-next-btn,
+.ww2-shell.hh-er-bda-mode .ww2-start-cta {
+  background: #92400e !important;
+  color: #fffbeb !important;
+  border-color: #451a03 !important;
+  box-shadow: none !important;
+}
+
+.ww2-shell.hh-er-bda-mode button:disabled,
+.ww2-shell.hh-er-bda-mode .ww2-choice-btn[style*='opacity:0.52'] {
+  opacity: 0.72 !important;
+  color: #334155 !important;
+  border-style: dashed !important;
+}
+
+.ww2-shell.hh-er-bda-mode .ww2-single-plate-caption,
+.ww2-shell.hh-er-bda-mode .ww2-speech-text,
+.ww2-shell.hh-er-bda-mode .ww2-choice-btn,
+.ww2-shell.hh-er-bda-mode .ww2-clue-note,
+.ww2-shell.hh-er-bda-mode .ww2-weather-crib-note {
+  font-size: max(16px, 1rem) !important;
+  line-height: 1.58 !important;
+  text-align: left !important;
+}
+
+/* Compact Mobile Header Stack (<= 150px total at 390px) & Safe Glossary Popovers */
+@media (max-width: 640px) {
+  .ww2-shell .hh-er-brand-bar {
+    padding: 4px 8px;
+    gap: 4px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .ww2-shell .hh-er-brand-left {
+    gap: 6px;
+  }
+  .ww2-shell .hh-er-crest {
+    width: 22px;
+    height: 22px;
+    font-size: 0.7rem;
+    border-radius: 6px;
+  }
+  .ww2-shell .hh-er-hub-name {
+    font-size: 0.76rem;
+    line-height: 1.1;
+  }
+  .ww2-shell .hh-er-series-sub {
+    font-size: 0.56rem;
+    letter-spacing: 0.06em;
+    line-height: 1.1;
+  }
+  .ww2-shell .hh-er-era-pill,
+  .ww2-shell .hh-er-lock-pips {
+    display: none !important;
+  }
+  .ww2-shell .hh-er-brand-right {
+    gap: 4px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  .ww2-shell .hh-er-a11y-bar {
+    gap: 3px;
+    flex-wrap: nowrap;
+  }
+  .ww2-shell .hh-er-a11y-btn {
+    padding: 2px 6px;
+    font-size: 0.62rem;
+    gap: 3px;
+    white-space: nowrap;
+  }
+  .ww2-shell .hh-er-lock-meter {
+    padding: 2px 6px;
+    font-size: 0.62rem;
+    white-space: nowrap;
+  }
+  .ww2-shell .hh-er-soft-clock {
+    padding: 2px 6px;
+    font-size: 0.6rem;
+    gap: 4px;
+  }
+  .ww2-shell .hh-er-soft-clock-btn {
+    padding: 1px 5px;
+    font-size: 0.58rem;
+  }
+  .ww2-topbar {
+    padding: 4px 8px;
+    min-height: 40px;
+  }
+  .ww2-mobile-step-select,
+  .ww2-mob-arrow-btn {
+    height: 32px;
+  }
+  .ww2-topbar .ww2-icon-btn {
+    min-height: 32px;
+  }
+  .ww2-shell .hh-er-glossary-pop {
+    position: fixed;
+    left: 12px;
+    right: 12px;
+    bottom: 14px;
+    top: auto;
+    min-width: 0;
+    max-width: none;
+    width: auto;
+    z-index: 999999;
+  }
+  .ww2-veday-banner {
+    height: auto;
+    min-height: 118px;
+  }
+  .ww2-veday-banner-overlay {
+    padding: 10px 12px;
   }
 }

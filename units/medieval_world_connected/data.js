@@ -227,7 +227,7 @@ export default {
           "act": 2,
           "title": "Fatimid Cairo: Rival Caliphate on the Nile (969–1100)",
           "theme_heading": "Fatimid Cairo: Rival Caliphate on the Nile (969–1100)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Spice ships bumped softly against busy Nile docks as night fell over a brand-new city in <strong>969</strong>. <strong>Fatimid</strong> conquerors from North Africa swept across Egypt and built walled <strong>Cairo</strong>, raising the grand <strong>Al-Azhar</strong> mosque and college.</p><p class=\"prose-p\">Cairo soon linked the Indian Ocean and Red Sea straight to Mediterranean harbours. Clever potters such as Muslim ibn al-Dahhan signed gold-shine <strong>lustreware</strong> bowls. Nearby, weavers stitched silk robes while Muslims, Christians, and Jewish traders worked side by side.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In 969, <strong>Fatimid</strong> conquerors from North Africa swept across Egypt and founded the walled city of <strong>Cairo</strong> beside the Nile. At its heart they raised the grand <strong>Al-Azhar</strong> mosque and college. Soon, busy spice ships crowded Cairo’s river docks.</p><p class=\"prose-p\">The new capital linked the <strong>Indian Ocean</strong> and <strong>Red Sea</strong> straight to Mediterranean harbours. Skilled potters such as Muslim ibn al-Dahhan signed gold-shine <strong>lustreware</strong> bowls with pride. Nearby, weavers stitched silk robes while Muslims, Christians, and Jewish traders worked side by side.</p>",
           "isReversed": true,
           "sources": [
             {
@@ -258,7 +258,7 @@ export default {
           "image": "/images/medieval_world_connected/l01_b2_al_azhar_cairo.jpg",
           "image_alt": "Courtyard and arches of Al-Azhar Mosque in Cairo, originally founded by the Fatimid dynasty in 970",
           "caption": "Al-Azhar Mosque in Cairo, founded shortly after the Fatimid conquest of Egypt in 969 as a centre of worship and scholarship (CC BY-SA 4.0).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Spice ships bumped softly against busy Nile docks as night fell over a brand-new city in <strong>969</strong>. <strong>Fatimid</strong> conquerors from North Africa swept across Egypt and built walled <strong>Cairo</strong>, raising the grand <strong>Al-Azhar</strong> mosque and college.</p><p class=\"prose-p\">Cairo soon linked the Indian Ocean and Red Sea straight to Mediterranean harbours. Clever potters such as Muslim ibn al-Dahhan signed gold-shine <strong>lustreware</strong> bowls. Nearby, weavers stitched silk robes while Muslims, Christians, and Jewish traders worked side by side.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In 969, <strong>Fatimid</strong> conquerors from North Africa swept across Egypt and founded the walled city of <strong>Cairo</strong> beside the Nile. At its heart they raised the grand <strong>Al-Azhar</strong> mosque and college. Soon, busy spice ships crowded Cairo’s river docks.</p><p class=\"prose-p\">The new capital linked the <strong>Indian Ocean</strong> and <strong>Red Sea</strong> straight to Mediterranean harbours. Skilled potters such as Muslim ibn al-Dahhan signed gold-shine <strong>lustreware</strong> bowls with pride. Nearby, weavers stitched silk robes while Muslims, Christians, and Jewish traders worked side by side.</p>",
           "plate_tabs": [
             {
               "label": "Al-Azhar Cairo",
@@ -284,7 +284,7 @@ export default {
           "act": 3,
           "title": "Umayyad Córdoba: Library City of Al-Andalus (929–1031)",
           "theme_heading": "Umayyad Córdoba: Library City of Al-Andalus (929–1031)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Warm evening oil lamps lit paved stone streets and warm baths in <strong>Córdoba</strong> while most towns in northern <strong>Europe</strong> held timber huts. In <strong>929</strong>, rulers in Spanish <strong>Al-Andalus</strong> turned this city into a proud western rival to Baghdad.</p><p class=\"prose-p\">Caliph al-Hakam II bought rare books from Baghdad and Cairo for his royal library. On his staff worked <strong>Lubna of Córdoba</strong>, a freed woman who died around <strong>984</strong>. Arabic records praised her writing, poetry, and maths.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> While most tenth-century northern European towns held simple timber huts, <strong>Córdoba</strong> shone with paved stone streets, public baths, and its soaring <strong>Great Mosque</strong>. In 929, rulers in Spanish <strong>Al-Andalus</strong> declared this city a proud western caliphate rivalling Baghdad.</p><p class=\"prose-p\">Caliph <strong>al-Hakam II</strong> bought thousands of rare books from Baghdad and Cairo for his royal libraries. On his palace staff worked <strong>Lubna of Córdoba</strong>, a freed woman who died around 984. Arabic records praised her skill in writing, poetry, and mathematics.</p>",
           "isReversed": false,
           "sources": [
             {
@@ -336,7 +336,7 @@ export default {
               "story_bridge": "Highlighting Stage 3’s thriving Al-Andalus capital alongside Lubna’s library, this carved African elephant-tusk pyxis proves royal Córdoba’s luxury depended on trans-Saharan trade."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Warm evening oil lamps lit paved stone streets and warm baths in <strong>Córdoba</strong> while most towns in northern <strong>Europe</strong> held timber huts. In <strong>929</strong>, rulers in Spanish <strong>Al-Andalus</strong> turned this city into a proud western rival to Baghdad.</p><p class=\"prose-p\">Caliph al-Hakam II bought rare books from Baghdad and Cairo for his royal library. On his staff worked <strong>Lubna of Córdoba</strong>, a freed woman who died around <strong>984</strong>. Arabic records praised her writing, poetry, and maths.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> While most tenth-century northern European towns held simple timber huts, <strong>Córdoba</strong> shone with paved stone streets, public baths, and its soaring <strong>Great Mosque</strong>. In 929, rulers in Spanish <strong>Al-Andalus</strong> declared this city a proud western caliphate rivalling Baghdad.</p><p class=\"prose-p\">Caliph <strong>al-Hakam II</strong> bought thousands of rare books from Baghdad and Cairo for his royal libraries. On his palace staff worked <strong>Lubna of Córdoba</strong>, a freed woman who died around 984. Arabic records praised her skill in writing, poetry, and mathematics.</p>",
           "pair_bridge": "Lubna’s scholar biography vs carved African ivory"
         },
         {
@@ -432,7 +432,7 @@ export default {
               }
             ],
             "discussion_prompt": "Why did shared Arabic scholarship and cheap rag paper keep ideas flowing even when rival caliphates split apart?",
-            "prose_hash": "c77fc2f14cb0"
+            "prose_hash": "dab725d5b8b9"
           }
         }
       ],
@@ -663,29 +663,30 @@ export default {
             "Arabic paper",
             "Cairo Genizah"
           ],
-          "model_answer": "Politically, Baghdad, Cairo, and Córdoba were rivals rather than provinces of one unified state. Between c. 900 and 1100, Abbasid caliphs in Baghdad, Fatimid rulers in Cairo, and Umayyad leaders in Córdoba competed fiercely for prestige, tax income, and religious leadership. Each court spent heavily on libraries, mosques, and scholars partly to outshine the others.\n\nYet beneath those political divisions, the three capitals operated within remarkably similar networks. Cheap paper technology, a shared written language in Arabic, and trusted merchant partnerships allowed books, medical knowledge, silk, and silver to travel smoothly from Spain across North Africa to Iraq. Their differences sparked rivalry, while their similarities kept learning and trade flourishing.",
+          "model_answer": "Politically, Baghdad, Cairo, and Córdoba were fierce rivals rather than one single empire. After 900, Buyid commanders held army power in Baghdad by 945, Fatimids founded Cairo in 969 around Al-Azhar college, and Umayyad Córdoba declared a western caliphate in 929, each funding scholars like Lubna of Córdoba to outshine rivals.\n\nYet beneath those borders, all three cities shared one connected network. Cheap rag paper, written Arabic, and Cairo Genizah merchant partnerships allowed books, maths, silk, and silver to cross seas safely between Muslim, Jewish, and Christian traders.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Baghdad, Cairo, and Córdoba were ruled by different leaders after 900, but they all loved books and trade. Baghdad had lots of bookshops, Cairo built Al-Azhar, and Córdoba had paved streets and libraries. People could still share ideas because they wrote in Arabic on paper and merchants traded goods across the Mediterranean Sea.",
-              "verdict": "Clear basic understanding of all three cities; add specific dates (945, 969, 929), named figures (Lubna, Al-Biruni), and the Cairo Genizah evidence."
+              "text": "Baghdad, Cairo, and Córdoba had different rival rulers after 900, but all three loved books and trade. Using Arabic writing and cheap paper, scholars and merchants shared ideas across borders.",
+              "verdict": "Clear comparison of political rivalry and shared trade; add dates (945, 969, 929), Lubna, Al-Azhar, and the Cairo Genizah."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "Even though Baghdad’s caliphs lost power to Buyid rulers in 945, rival dynasties in Fatimid Cairo, founded in 969, and Umayyad Córdoba in 929 spent generously on mosques, universities, and royal libraries to show their greatness. Scholars like Lubna of Córdoba worked on maths and poetry. Therefore, political rivalry encouraged rulers to support learning rather than destroy it. Trade and science also stayed connected across borders because scholars used cheap Arabic paper and tools like the astrolabe, while merchants stored business letters in the Cairo Genizah showing Jewish and Muslim partners trading together. As a result, shared networks kept ideas and goods moving freely.",
-              "verdict": "Good comparison with specific dates and evidence; deepen the analytical explanation of why competition and shared networks overcame division."
+              "text": "Politically, Baghdad, Cairo, and Córdoba were rivals: Buyid commanders took power in Baghdad in 945, Fatimids founded Cairo in 969 with Al-Azhar college, and Córdoba became a rival caliphate in 929. Yet beneath that split, cheap rag paper, shared Arabic, and Cairo Genizah trade networks let books, science, and merchants cross borders freely.",
+              "verdict": "Well-dated comparison linking political division to shared paper and trade networks. Adding Lubna of Córdoba and cross-faith traders will reach Top Model."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Although single-empire rule broke apart after 900, rival rulers across Baghdad, Cairo, and Córdoba competed to fund learning and luxury crafts rather than destroying them. In Baghdad, Buyid commanders took real power in 945, yet over a hundred paper bookshops kept scholars busy. Fatimid rulers founded Cairo in 969 with Al-Azhar college and lustreware workshops, while Umayyad Córdoba built great libraries employing gifted palace secretaries such as Lubna. Therefore, political rivalry meant three wealthy courts paid scholars and builders instead of just one. Just as importantly, shared tools and merchant trust linked traders and thinkers across borders. Cheap rag paper and one written Arabic language allowed scientist Al-Biruni to test Indian astronomy and Greek geometry around 1030. At sea, Cairo Genizah letters from the 1060s show Jewish, Muslim, and Christian merchants sharing ships and silver from Jerusalem to Sicily. As a result, ideas and trade flourished despite political division.",
-              "verdict": "Two crisp analytical paragraphs connecting court competition with shared paper, language, and cross-faith commercial trust."
+              "text": "Politically, Baghdad, Cairo, and Córdoba were fierce rivals rather than one single empire. After 900, Buyid commanders held army power in Baghdad by 945, Fatimids founded Cairo in 969 around Al-Azhar college, and Umayyad Córdoba declared a western caliphate in 929, each funding scholars like Lubna of Córdoba to outshine rivals.\n\nYet beneath those borders, all three cities shared one connected network. Cheap rag paper, written Arabic, and Cairo Genizah merchant partnerships allowed books, maths, silk, and silver to cross seas safely between Muslim, Jewish, and Christian traders.",
+              "verdict": "Concise two-paragraph comparison showing how court rivalry spurred scholarship while shared paper, language, and trust linked trade across borders."
             }
           },
           "inWorkbook": false,
-          "disciplinary_focus": "similarity_difference"
+          "disciplinary_focus": "similarity_difference",
+          "model": "Politically, Baghdad, Cairo, and Córdoba were fierce rivals rather than one single empire. After 900, Buyid commanders held army power in Baghdad by 945, Fatimids founded Cairo in 969 around Al-Azhar college, and Umayyad Córdoba declared a western caliphate in 929, each funding scholars like Lubna of Córdoba to outshine rivals.\n\nYet beneath those borders, all three cities shared one connected network. Cheap rag paper, written Arabic, and Cairo Genizah merchant partnerships allowed books, maths, silk, and silver to cross seas safely between Muslim, Jewish, and Christian traders."
         }
       ],
       "quiz": [
@@ -1037,7 +1038,7 @@ export default {
           "focusClue": "How did Fatimid Cairo turn North Africa and Egypt into a Mediterranean hub?",
           "para_ref": "[1.2]",
           "paraRef": "[1.2]",
-          "prose_hash": "a145d3ba87",
+          "prose_hash": "dc9d043e09",
           "heading": "How did Fatimid Cairo turn North Africa and Egypt into a Mediterranean hub?",
           "date": "969–1100"
         },
@@ -1050,7 +1051,7 @@ export default {
           "focusClue": "What made Córdoba unusual compared with towns in tenth-century northern Europe?",
           "para_ref": "[1.3]",
           "paraRef": "[1.3]",
-          "prose_hash": "80144cc622",
+          "prose_hash": "ed4acc2660",
           "heading": "What made Córdoba unusual compared with towns in tenth-century northern Europe?",
           "date": "929–1031"
         },
@@ -1107,7 +1108,7 @@ export default {
             "desc": "Founded in 969 by the Shia Fatimid dynasty, Cairo built al-Azhar mosque, luxury lustreware workshops, and Red Sea–Mediterranean shipping links.",
             "connective": "Across the western Mediterranean, a third rival caliphate arose in Muslim Spain.",
             "question": "How did Fatimid Cairo turn North Africa and Egypt into a Mediterranean hub?",
-            "prose_hash": "a145d3ba87"
+            "prose_hash": "dc9d043e09"
           },
           {
             "step": 3,
@@ -1120,7 +1121,7 @@ export default {
             "desc": "In Al-Andalus, Umayyad caliphs built paved streets, water pipes, royal libraries, and employed scholars such as Lubna of Córdoba.",
             "connective": "Though Córdoba’s caliphate collapsed in 1031, its books and scientists travelled across Dar al-Islam.",
             "question": "What made Córdoba unusual compared with towns in tenth-century northern Europe?",
-            "prose_hash": "80144cc622"
+            "prose_hash": "ed4acc2660"
           },
           {
             "step": 4,
@@ -1216,8 +1217,8 @@ export default {
             "stat": "969: Fatimid Cairo & Al-Azhar Founded",
             "html": "Founded in <strong>969</strong>, Fatimid <strong>Cairo</strong> built Al-Azhar college and linked Red Sea spice ships to Mediterranean ports.",
             "spoken": "Fatimid Cairo Founded (969). Founded in 969 , Fatimid Cairo built Al-Azhar college and linked Red Sea spice ships to Mediterranean ports.",
-            "paired_prose_hash": "cc268a4baa",
-            "prose_hash": "cc268a4baa",
+            "paired_prose_hash": "dc9d043e09",
+            "prose_hash": "dc9d043e09",
             "connective": "Across the western Mediterranean, a third rival caliphate arose in Muslim Spain.",
             "svgConfig": {
               "type": "pillars",
@@ -1247,8 +1248,8 @@ export default {
             "stat": "929–1031: Córdoba Rival Caliphate",
             "html": "Umayyad <strong>Córdoba</strong> paired paved streets and royal libraries with palace scholars such as <strong>Lubna of Córdoba</strong> (d. c. 984).",
             "spoken": "Umayyad Córdoba (929–1031). Umayyad Córdoba paired paved streets and royal libraries with palace scholars such as Lubna of Córdoba (d. c. 984).",
-            "paired_prose_hash": "3b3b1bf2ef",
-            "prose_hash": "3b3b1bf2ef",
+            "paired_prose_hash": "ed4acc2660",
+            "prose_hash": "ed4acc2660",
             "connective": "Though Córdoba’s caliphate collapsed in 1031, its books and scientists travelled across Dar al-Islam.",
             "svgConfig": {
               "type": "network",
@@ -2130,23 +2131,24 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Some people keep the name Silk Road because silk was carried by camel caravans across Central Asia and protected by Mongol rulers along busy desert stops. Yet it was not one single road. Merchants also moved spices, horses, porcelain, and medicine by ship across the Indian Ocean using seasonal monsoon winds. Overall, I think historians should change the name so pupils remember both the ocean ships and the wide mix of goods.",
+              "text": "Some people keep the name Silk Road because silk was carried by camel caravans across Central Asia and protected by Mongol rulers along busy desert stops.\n\nYet it was not one single road. Merchants also moved spices, horses, porcelain, and medicine by ship across the Indian Ocean using seasonal monsoon winds.\n\nOverall, I think historians should change the name so pupils remember both the ocean ships and the wide mix of goods.",
               "verdict": "Shows both sides clearly; add specific dates (1877, 1154, 1225, 1288) and named evidence like Zhao Rugua, paiza passes, and the Black Death."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One reason to keep the name is that white silk bolts worked like money on desert caravan routes across Central Asia. When coins ran short, merchants swapped silk at roadside inns, and Mongol silver paiza passes helped protect overland traders after 1260. However, the phrase “Silk Road” was only invented in 1877. Traders actually moved goods in short relay hops rather than one single road, and monsoon sea ships recorded by Al-Idrisi in 1154 and Zhao Rugua in 1225 carried heavy porcelain, spices, medicine, and eventually the Black Death. Overall, historians should use a broader name because sea routes and non-silk cargo mattered just as much as camel caravans carrying silk.",
+              "text": "One reason to keep the name is that white silk bolts worked like money on desert caravan routes across Central Asia. When coins ran short, merchants swapped silk at roadside inns, and Mongol silver paiza passes helped protect overland traders after 1260.\n\nHowever, the phrase “Silk Road” was only invented in 1877. Traders actually moved goods in short relay hops rather than one single road, and monsoon sea ships recorded by Al-Idrisi in 1154 and Zhao Rugua in 1225 carried heavy porcelain, spices, medicine, and eventually the Black Death.\n\nOverall, historians should use a broader name because sea routes and non-silk cargo mattered just as much as camel caravans carrying silk.",
               "verdict": "Well-balanced with accurate sources; sharpen the verdict by weighing land relays versus Indian Ocean scale."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "There is some reason to keep the familiar name because silk and overland camel trails truly helped connect Eurasia. Oasis documents show plain bolts of white silk acted like money across Central Asia when coins ran short, traded from one caravanserai inn to the next. After the 1258 siege of Baghdad, the Pax Mongolica united steppe and city routes, while silver-inlaid paiza passes protected merchants and envoys inland. However, historians like Valerie Hansen point out that the phrase “Silk Road” was only invented in 1877 and hides how the network really worked. Overland trade relied on short relay hops carrying horses, jade, spices, and paper rather than one road for silk alone. Meanwhile, sea routes carried far heavier cargo on monsoon winds, charted by Al-Idrisi in 1154 and Song official Zhao Rugua in 1225. Those corridors also carried Asian Christian diplomat Rabban Bar Sauma to Edward I in 1288, Greek-Arabic medicine, gunpowder, and the Black Death by 1348. Overall, calling the whole network “The Silk Road” is too narrow. A clearer title such as “The Afro-Eurasian Land and Sea Networks” reflects both ocean ships and the mix of goods, ideas, and microbes that reshaped the medieval world.",
+              "text": "There is some reason to keep the familiar name because silk and overland camel trails truly helped connect Eurasia. Oasis documents show plain bolts of white silk acted like money across Central Asia when coins ran short, traded from one caravanserai inn to the next. After the 1258 siege of Baghdad, the Pax Mongolica united steppe and city routes, while silver-inlaid paiza passes protected merchants and envoys inland.\n\nHowever, historians like Valerie Hansen point out that the phrase “Silk Road” was only invented in 1877 and hides how the network really worked. Overland trade relied on short relay hops carrying horses, jade, spices, and paper rather than one road for silk alone. Meanwhile, sea routes carried far heavier cargo on monsoon winds, charted by Al-Idrisi in 1154 and Song official Zhao Rugua in 1225. Those corridors also carried Asian Christian diplomat Rabban Bar Sauma to Edward I in 1288, Greek-Arabic medicine, gunpowder, and the Black Death by 1348.\n\nOverall, calling the whole network “The Silk Road” is too narrow. A clearer title such as “The Afro-Eurasian Land and Sea Networks” reflects both ocean ships and the mix of goods, ideas, and microbes that reshaped the medieval world.",
               "verdict": "Balanced, source-rich KS3 judgement dismantling the 1877 \"Silk Road\" label with maritime, Mongol, and unintended-cargo proof."
             }
           },
-          "inWorkbook": false
+          "inWorkbook": false,
+          "model": "There is some reason to keep the familiar name because silk and overland camel trails truly helped connect Eurasia. Oasis documents show plain bolts of white silk acted like money across Central Asia when coins ran short, traded from one caravanserai inn to the next. After the 1258 siege of Baghdad, the Pax Mongolica united steppe and city routes, while silver-inlaid paiza passes protected merchants and envoys inland.\n\nHowever, historians like Valerie Hansen point out that the phrase “Silk Road” was only invented in 1877 and hides how the network really worked. Overland trade relied on short relay hops carrying horses, jade, spices, and paper rather than one road for silk alone. Meanwhile, sea routes carried far heavier cargo on monsoon winds, charted by Al-Idrisi in 1154 and Song official Zhao Rugua in 1225. Those corridors also carried Asian Christian diplomat Rabban Bar Sauma to Edward I in 1288, Greek-Arabic medicine, gunpowder, and the Black Death by 1348.\n\nOverall, calling the whole network “The Silk Road” is too narrow. A clearer title such as “The Afro-Eurasian Land and Sea Networks” reflects both ocean ships and the mix of goods, ideas, and microbes that reshaped the medieval world."
         }
       ],
       "quiz": [
@@ -3607,24 +3609,25 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "The First Crusade felt like salvation to European knights because Pope Urban II told them in 1095 their sins would be forgiven if they captured Jerusalem. However, it was a catastrophe for Jews in Germany in 1096, for Byzantines who lost trust after Antioch, and for Muslims killed in Jerusalem in 1099.",
+              "text": "The First Crusade felt like salvation to European knights because Pope Urban II told them in 1095 their sins would be forgiven if they captured Jerusalem.\n\nHowever, it was a catastrophe for Jews in Germany in 1096, for Byzantines who lost trust after Antioch, and for Muslims killed in Jerusalem in 1099.",
               "verdict": "Hits both halves of the question; include named dates and people like Anna Komnene, Kalonymos at Mainz, and the 1100 Genizah letter."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "For Western Christians, the First Crusade promised salvation because Pope Urban II’s 1095 Clermont sermon offered complete forgiveness of sins alongside honour and new lands in the East. Their hard march ended with the capture of Jerusalem on 15 July 1099, which crusaders saw as God’s reward. By contrast, it brought catastrophe to others. Count Emicho’s mobs attacked Jews at Mainz in May 1096 where Kalonymos fought back, Frankish lords broke oaths to Emperor Alexios I at Antioch in 1098, and Jerusalem’s 1099 sack forced survivors to raise ransoms at Ascalon. As a result, one crusade held opposite meanings across different faiths.",
+              "text": "For Western Christians, the First Crusade promised salvation because Pope Urban II’s 1095 Clermont sermon offered complete forgiveness of sins alongside honour and new lands in the East. Their hard march ended with the capture of Jerusalem on 15 July 1099, which crusaders saw as God’s reward.\n\nBy contrast, it brought catastrophe to others. Count Emicho’s mobs attacked Jews at Mainz in May 1096 where Kalonymos fought back, Frankish lords broke oaths to Emperor Alexios I at Antioch in 1098, and Jerusalem’s 1099 sack forced survivors to raise ransoms at Ascalon. As a result, one crusade held opposite meanings across different faiths.",
               "verdict": "Strong two-paragraph contrast with precise 1095–1099 dates; deepen the comparison of Byzantine vs Islamic responses."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "For thousands of Western knights and pilgrims, the First Crusade promised spiritual salvation alongside honour and land. In November 1095, Pope Urban II preached at Clermont after Byzantine Emperor Alexios I asked for military help against Seljuk Turks. Urban promised complete forgiveness of sins to anyone marching east, easing deep medieval fears of Hell. Therefore, after surviving Antioch in 1098 and breaching Jerusalem on 15 July 1099, victorious Franks praised God for a sacred triumph. Yet that identical march brought catastrophe and betrayal to almost everyone else in its path. In May 1096, Count Emicho’s mobs attacked Rhineland Jewish towns, forcing Mainz leader Kalonymos ben Meshullam into desperate defence. At Constantinople in 1097, Anna Komnene watched Frankish armies with dread before lords broke oaths by keeping Antioch in 1098. As a result, the July 1099 sack of Jerusalem killed thousands and scattered captives to Ascalon, proving the crusade meant tragedy for non-Franks.",
+              "text": "For thousands of Western knights and pilgrims, the First Crusade promised spiritual salvation alongside honour and land. In November 1095, Pope Urban II preached at Clermont after Byzantine Emperor Alexios I asked for military help against Seljuk Turks. Urban promised complete forgiveness of sins to anyone marching east, easing deep medieval fears of Hell. Therefore, after surviving Antioch in 1098 and breaching Jerusalem on 15 July 1099, victorious Franks praised God for a sacred triumph.\n\nYet that identical march brought catastrophe and betrayal to almost everyone else in its path. In May 1096, Count Emicho’s mobs attacked Rhineland Jewish towns, forcing Mainz leader Kalonymos ben Meshullam into desperate defence. At Constantinople in 1097, Anna Komnene watched Frankish armies with dread before lords broke oaths by keeping Antioch in 1098. As a result, the July 1099 sack of Jerusalem killed thousands and scattered captives to Ascalon, proving the crusade meant tragedy for non-Franks.",
               "verdict": "Balanced, compassionate Year 7/8 analysis balancing knightly piety with Jewish, Byzantine, and Muslim experiences."
             }
           },
           "inWorkbook": false,
-          "disciplinary_focus": "causation"
+          "disciplinary_focus": "causation",
+          "model": "For thousands of Western knights and pilgrims, the First Crusade promised spiritual salvation alongside honour and land. In November 1095, Pope Urban II preached at Clermont after Byzantine Emperor Alexios I asked for military help against Seljuk Turks. Urban promised complete forgiveness of sins to anyone marching east, easing deep medieval fears of Hell. Therefore, after surviving Antioch in 1098 and breaching Jerusalem on 15 July 1099, victorious Franks praised God for a sacred triumph.\n\nYet that identical march brought catastrophe and betrayal to almost everyone else in its path. In May 1096, Count Emicho’s mobs attacked Rhineland Jewish towns, forcing Mainz leader Kalonymos ben Meshullam into desperate defence. At Constantinople in 1097, Anna Komnene watched Frankish armies with dread before lords broke oaths by keeping Antioch in 1098. As a result, the July 1099 sack of Jerusalem killed thousands and scattered captives to Ascalon, proving the crusade meant tragedy for non-Franks."
         }
       ],
       "quiz": [
@@ -5072,23 +5075,24 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "There was a lot of war in the Crusader States, like Saladin winning at Hattin in 1187, Richard I fighting at Acre in 1191, and the Mamluks taking Acre in 1291. At the same time, people also lived together peacefully. Queen Melisende liked mixed art, and Ibn Jubayr saw Muslim merchants trading safely in Acre in 1184. Overall, I think there was both war and peaceful trade.",
+              "text": "There was a lot of war in the Crusader States, like Saladin winning at Hattin in 1187, Richard I fighting at Acre in 1191, and the Mamluks taking Acre in 1291.\n\nAt the same time, people also lived together peacefully. Queen Melisende liked mixed art, and Ibn Jubayr saw Muslim merchants trading safely in Acre in 1184.\n\nOverall, I think there was both war and peaceful trade.",
               "verdict": "Presents both sides clearly; name the historians (Runciman vs Cobb), include Usama and the 1192 Jaffa hudna, and give a sharper verdict."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "Older historians like Steven Runciman focused on religious war between Christians and Muslims. Major battles clearly scarred the region, including Saladin’s victory at Hattin in 1187, Richard I’s executions at Acre in 1191, and the final Mamluk capture of Acre in 1291. However, modern historians like Paul M. Cobb prove coexistence was just as important to everyday life. Queen Melisende’s Psalter blended different artistic faiths, Usama ibn Munqidh made Frankish friends, and Ibn Jubayr saw Arabic customs records at Acre in 1184. Richard and Saladin even signed the 1192 Jaffa truce. Overall, I disagree with “eternal holy war” because serious fighting happened in sharp bursts while daily trade, diplomacy, and truces kept Outremer running.",
+              "text": "Older historians like Steven Runciman focused on religious war between Christians and Muslims. Major battles clearly scarred the region, including Saladin’s victory at Hattin in 1187, Richard I’s executions at Acre in 1191, and the final Mamluk capture of Acre in 1291.\n\nHowever, modern historians like Paul M. Cobb prove coexistence was just as important to everyday life. Queen Melisende’s Psalter blended different artistic faiths, Usama ibn Munqidh made Frankish friends, and Ibn Jubayr saw Arabic customs records at Acre in 1184. Richard and Saladin even signed the 1192 Jaffa truce.\n\nOverall, I disagree with “eternal holy war” because serious fighting happened in sharp bursts while daily trade, diplomacy, and truces kept Outremer running.",
               "verdict": "Well-argued comparison using both historians and rich primary evidence."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "There is clear evidence that brutal military conflict repeatedly shook the Crusader States across nearly two centuries. Older historian Steven Runciman framed the Crusades as a fierce clash of faiths, pointing to Saladin’s victory at Hattin in July 1187, Richard I’s execution of roughly 2,700 prisoners at Acre in August 1191, and Shajar al-Durr’s defeat of Louis IX in 1250 before Mamluk armies took Acre in 1291. Massive stone castles like Krak des Chevaliers show settlers braced for siege. However, modern historians such as Paul M. Cobb and Thomas Asbridge prove daily life in Outremer was shaped just as strongly by coexistence, cross-faith trade, and shifting alliances. Under Queen Melisende between 1131 and 1153, Jerusalem’s court blended Latin, Byzantine, and Islamic art. Arab noble Usama ibn Munqidh hunted beside Frankish friends, and traveller Ibn Jubayr admitted in 1184 that Muslim caravans moved safely through Acre under Arabic customs clerks. Saladin even signed the 1192 Jaffa hudna with Richard I. Overall, calling 1099 to 1291 an “eternal holy war” exaggerates one half of the story. Sharp bursts of religious warfare sat alongside nearly two hundred years of routine trade, diplomacy, and neighbourly exchange.",
+              "text": "There is clear evidence that brutal military conflict repeatedly shook the Crusader States across nearly two centuries. Older historian Steven Runciman framed the Crusades as a fierce clash of faiths, pointing to Saladin’s victory at Hattin in July 1187, Richard I’s execution of roughly 2,700 prisoners at Acre in August 1191, and Shajar al-Durr’s defeat of Louis IX in 1250 before Mamluk armies took Acre in 1291. Massive stone castles like Krak des Chevaliers show settlers braced for siege.\n\nHowever, modern historians such as Paul M. Cobb and Thomas Asbridge prove daily life in Outremer was shaped just as strongly by coexistence, cross-faith trade, and shifting alliances. Under Queen Melisende between 1131 and 1153, Jerusalem’s court blended Latin, Byzantine, and Islamic art. Arab noble Usama ibn Munqidh hunted beside Frankish friends, and traveller Ibn Jubayr admitted in 1184 that Muslim caravans moved safely through Acre under Arabic customs clerks. Saladin even signed the 1192 Jaffa hudna with Richard I.\n\nOverall, calling 1099 to 1291 an “eternal holy war” exaggerates one half of the story. Sharp bursts of religious warfare sat alongside nearly two hundred years of routine trade, diplomacy, and neighbourly exchange.",
               "verdict": "Top KS3 Interpretations essay weighing Runciman vs Cobb with precise evidence from Melisende to Shajar al-Durr."
             }
           },
-          "inWorkbook": false
+          "inWorkbook": false,
+          "model": "There is clear evidence that brutal military conflict repeatedly shook the Crusader States across nearly two centuries. Older historian Steven Runciman framed the Crusades as a fierce clash of faiths, pointing to Saladin’s victory at Hattin in July 1187, Richard I’s execution of roughly 2,700 prisoners at Acre in August 1191, and Shajar al-Durr’s defeat of Louis IX in 1250 before Mamluk armies took Acre in 1291. Massive stone castles like Krak des Chevaliers show settlers braced for siege.\n\nHowever, modern historians such as Paul M. Cobb and Thomas Asbridge prove daily life in Outremer was shaped just as strongly by coexistence, cross-faith trade, and shifting alliances. Under Queen Melisende between 1131 and 1153, Jerusalem’s court blended Latin, Byzantine, and Islamic art. Arab noble Usama ibn Munqidh hunted beside Frankish friends, and traveller Ibn Jubayr admitted in 1184 that Muslim caravans moved safely through Acre under Arabic customs clerks. Saladin even signed the 1192 Jaffa hudna with Richard I.\n\nOverall, calling 1099 to 1291 an “eternal holy war” exaggerates one half of the story. Sharp bursts of religious warfare sat alongside nearly two hundred years of routine trade, diplomacy, and neighbourly exchange."
         }
       ],
       "quiz": [
@@ -6560,23 +6564,24 @@ export default {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Mansa Musa’s Mali was a strong West African empire started by Sundiata Keita around 1235. It grew rich by taxing gold, salt, and copper trade across the Sahara. Mali was also famous for faith and learning. Mansa Musa went on Hajj in 1324, built Djinguereber Mosque in Timbuktu, and kept Arabic books safely in family libraries. Overall, Ibn Battuta’s praise and the 1375 Catalan Atlas prove Mali was rich, safe, and respected worldwide.",
+              "text": "Mansa Musa’s Mali was a strong West African empire started by Sundiata Keita around 1235. It grew rich by taxing gold, salt, and copper trade across the Sahara.\n\nMali was also famous for faith and learning. Mansa Musa went on Hajj in 1324, built Djinguereber Mosque in Timbuktu, and kept Arabic books safely in family libraries.\n\nOverall, Ibn Battuta’s praise and the 1375 Catalan Atlas prove Mali was rich, safe, and respected worldwide.",
               "verdict": "Covers power, faith, and connection accurately; expand on al-Umari’s Cairo details and why the al-Saheli and \"$400B\" myths fail."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "Mali’s power grew from Sundiata Keita’s 1235 federation and careful control of trade rather than one simple pile of gold. Rulers taxed Saharan salt from Taghaza, copper from Takedda, and gold caravans. This wealth supported safe roads and strong law, which judge Ibn Battuta praised during his visit in 1352 and 1353. Faith and global connections shone during Mansa Musa’s Hajj in 1324 and 1325, when al-Umari recorded his royal pride in Cairo. Back in Timbuktu, local earthen builders raised Djinguereber Mosque while family libraries cared for Arabic manuscripts dating from the eleventh century. Overall, Mali’s story reveals an organised, learned kingdom respected across the Mediterranean, as shown on the 1375 Catalan Atlas.",
+              "text": "Mali’s power grew from Sundiata Keita’s 1235 federation and careful control of trade rather than one simple pile of gold. Rulers taxed Saharan salt from Taghaza, copper from Takedda, and gold caravans. This wealth supported safe roads and strong law, which judge Ibn Battuta praised during his visit in 1352 and 1353.\n\nFaith and global connections shone during Mansa Musa’s Hajj in 1324 and 1325, when al-Umari recorded his royal pride in Cairo. Back in Timbuktu, local earthen builders raised Djinguereber Mosque while family libraries cared for Arabic manuscripts dating from the eleventh century.\n\nOverall, Mali’s story reveals an organised, learned kingdom respected across the Mediterranean, as shown on the 1375 Catalan Atlas.",
               "verdict": "Strong analysis challenging modern myths with exact sources."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Looking past internet myths about “$400 billion”, Mansa Musa’s Mali reveals a tightly organised West African empire built on law, tribute, and trade. Long before 1324, Sundiata Keita united Manden clans around 1235 into a federation remembered by griot oral historians. Mali taxed caravans moving Saharan salt from Taghaza, copper from Takedda, and gold dust across Bilad al-Sudan. Visiting in 1352 and 1353, judge Ibn Battuta praised Mali’s hatred of injustice and road security, while Middle Niger terracottas show lively local traditions alongside court Islam. Mali’s story also uncovers deep scholarship, local building skill, and diplomatic standing across the Mediterranean. On his 1324 to 1325 Hajj, al-Umari reported Mansa Musa refusing to bow to Cairo’s Sultan and shifting Egypt’s gold-silver rates. Back in Timbuktu, West African banco builders raised Djinguereber Mosque around 1325 to 1327, while family libraries preserved Arabic manuscripts from the eleventh century. Overall, Mali was neither a myth nor an isolated land. When mapmaker Abraham Cresques painted Mansa Musa crowned in gold on the Catalan Atlas around 1375, he recognised West Africa as a noble centre of faith, power, and global connection.",
+              "text": "Looking past internet myths about “$400 billion”, Mansa Musa’s Mali reveals a tightly organised West African empire built on law, tribute, and trade. Long before 1324, Sundiata Keita united Manden clans around 1235 into a federation remembered by griot oral historians. Mali taxed caravans moving Saharan salt from Taghaza, copper from Takedda, and gold dust across Bilad al-Sudan. Visiting in 1352 and 1353, judge Ibn Battuta praised Mali’s hatred of injustice and road security, while Middle Niger terracottas show lively local traditions alongside court Islam.\n\nMali’s story also uncovers deep scholarship, local building skill, and diplomatic standing across the Mediterranean. On his 1324 to 1325 Hajj, al-Umari reported Mansa Musa refusing to bow to Cairo’s Sultan and shifting Egypt’s gold-silver rates. Back in Timbuktu, West African banco builders raised Djinguereber Mosque around 1325 to 1327, while family libraries preserved Arabic manuscripts from the eleventh century.\n\nOverall, Mali was neither a myth nor an isolated land. When mapmaker Abraham Cresques painted Mansa Musa crowned in gold on the Catalan Atlas around 1375, he recognised West Africa as a noble centre of faith, power, and global connection.",
               "verdict": "Rich, myth-busting synthesis combining oral, Arabic, artistic, and cartographic evidence."
             }
           },
-          "inWorkbook": false
+          "inWorkbook": false,
+          "model": "Looking past internet myths about “$400 billion”, Mansa Musa’s Mali reveals a tightly organised West African empire built on law, tribute, and trade. Long before 1324, Sundiata Keita united Manden clans around 1235 into a federation remembered by griot oral historians. Mali taxed caravans moving Saharan salt from Taghaza, copper from Takedda, and gold dust across Bilad al-Sudan. Visiting in 1352 and 1353, judge Ibn Battuta praised Mali’s hatred of injustice and road security, while Middle Niger terracottas show lively local traditions alongside court Islam.\n\nMali’s story also uncovers deep scholarship, local building skill, and diplomatic standing across the Mediterranean. On his 1324 to 1325 Hajj, al-Umari reported Mansa Musa refusing to bow to Cairo’s Sultan and shifting Egypt’s gold-silver rates. Back in Timbuktu, West African banco builders raised Djinguereber Mosque around 1325 to 1327, while family libraries preserved Arabic manuscripts from the eleventh century.\n\nOverall, Mali was neither a myth nor an isolated land. When mapmaker Abraham Cresques painted Mansa Musa crowned in gold on the Catalan Atlas around 1375, he recognised West Africa as a noble centre of faith, power, and global connection."
         }
       ],
       "quiz": [
@@ -7602,8 +7607,8 @@ export default {
           "act": 2,
           "title": "Kilwa Kisiwani: Gold Coins on the Monsoon Ocean (c. 1310–1450)",
           "theme_heading": "Kilwa Kisiwani: Gold Coins on the Monsoon Ocean (c. 1310–1450)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Follow that highland gold east and you reach coral-stone towers beside the <strong>Indian Ocean</strong>. Catching seasonal monsoon winds, wooden dhows crowded Tanzania’s island port of <strong>Kilwa Kisiwani</strong>. Between 1310 and 1333, Sultan <strong>al-Hasan ibn Sulaiman</strong> built his cliffside palace, Husuni Kubwa, and struck gold and copper coins.</p><p class=\"prose-p\">Kilwa merchants bought ivory and Zimbabwe gold from inland traders. They swapped them for Indian glass beads and green Chinese <strong>celadon</strong> bowls. East Africa traded across Asian seas long before European ships arrived.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Follow that highland gold east and you reach coral-stone towers beside the <strong>Indian Ocean</strong>. Catching seasonal monsoon winds, wooden dhows crowded Tanzania’s island port of <strong>Kilwa Kisiwani</strong>. Between 1310 and 1333, Sultan <strong>al-Hasan ibn Sulaiman</strong> built his cliffside palace, Husuni Kubwa, and struck gold and copper coins.</p><p class=\"prose-p\">Kilwa merchants bought ivory and Zimbabwe gold from inland traders. They swapped them for Indian glass beads and green Chinese <strong>celadon</strong> bowls. East Africa traded across Asian seas long before European ships arrived.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Inland gold travelled east down trade routes to coral-stone ports beside the <strong>Indian Ocean</strong>. Catching seasonal <strong>monsoon winds</strong>, wooden dhows crowded Tanzania’s island port of <strong>Kilwa Kisiwani</strong>. Between 1310 and 1333, Sultan <strong>al-Hasan ibn Sulaiman</strong> built his cliffside palace, Husuni Kubwa, and struck gold and copper coins.</p><p class=\"prose-p\">Kilwa merchants bought ivory and Zimbabwe gold from inland traders. They swapped them for Indian glass beads and green Chinese <strong>celadon</strong> bowls. East Africa traded across Asian seas long before European ships arrived.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Inland gold travelled east down trade routes to coral-stone ports beside the <strong>Indian Ocean</strong>. Catching seasonal <strong>monsoon winds</strong>, wooden dhows crowded Tanzania’s island port of <strong>Kilwa Kisiwani</strong>. Between 1310 and 1333, Sultan <strong>al-Hasan ibn Sulaiman</strong> built his cliffside palace, Husuni Kubwa, and struck gold and copper coins.</p><p class=\"prose-p\">Kilwa merchants bought ivory and Zimbabwe gold from inland traders. They swapped them for Indian glass beads and green Chinese <strong>celadon</strong> bowls. East Africa traded across Asian seas long before European ships arrived.</p>",
           "isReversed": true,
           "sources": [
             {
@@ -7779,7 +7784,7 @@ export default {
               }
             ],
             "discussion_prompt": "What changes in our picture of 1450 when we look at Fra Mauro’s South-up map beside Great Zimbabwe, Kilwa, and Benin?",
-            "prose_hash": "ca786ba36ad4"
+            "prose_hash": "7e2050bf1f93"
           }
         }
       ],
@@ -8016,29 +8021,30 @@ export default {
             "Fra Mauro",
             "Eurocentrism"
           ],
-          "model_answer": "Before 1500, African and Asian centres possessed extraordinary economic, cultural, and political significance in their own right. Songhai commanded trans-Saharan trade and Timbuktu’s scholarship; the Kingdom of Benin built a planned capital celebrated for skilled brass casting; and Great Zimbabwe traded gold across the Indian Ocean for Chinese porcelain and Persian beads. Placing Europe at the centre ignores how deeply connected these societies already were.\n\nAt the same time, Western Europe was not completely cut off. Italian merchant cities linked European ports to Mediterranean spice routes, and by the late 1400s Iberian mariners were reaching the West African coast in pursuit of gold and sea passages to Asia. Those links grew quickly after 1500, but they began on the outer edge of older Afro-Eurasian networks.\n\nOverall, the statement captures an important historical truth. Before 1500, Western Europe was rising, yet Songhai, Benin, Great Zimbabwe, and major Asian trade hubs remained far more central engines of global wealth and craftsmanship.",
+          "model_answer": "Before 1500, African and Asian centres possessed extraordinary economic, cultural, and artistic significance in their own right. Under Sonni Ali from 1464 and Askia Muhammad after 1493, Songhai commanded trans-Saharan trade and Timbuktu’s scholarship. Meanwhile, Benin built vast earthen walls celebrated for thin-walled royal brass casting, and Great Zimbabwe traded inland gold through Kilwa’s monsoon port for Indian glass beads and green Chinese celadon bowls.\n\nAt the same time, Western Europe was not completely cut off. Italian merchant cities linked European ports to Mediterranean spice routes, and monk Fra Mauro’s 1450s world map looked eagerly toward Asian trade. By around 1485, Oba Ozolua of Benin sent his own ambassador to Lisbon as Iberian ships hugged West African coasts on African rulers’ terms.\n\nOverall, I strongly agree with the statement. Before 1500, Songhai, Benin, Great Zimbabwe, and Asian trade hubs remained far more central engines of global wealth and craftsmanship, while Western Europe sat on the outer edge of older networks until voyages after 1492 and 1498 slowly shifted that balance.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Before 1500, places outside Europe were deeply connected. Great Zimbabwe traded gold via Kilwa for Chinese porcelain, Songhai built a river empire, and Mali sent gold to Cairo. Europe was on the edge looking in, though kings traded with Africa and Oba Ozolua sent an envoy to Lisbon around 1485. Overall, Europe was not the centre of the medieval world until after 1492 and 1498.",
-              "verdict": "Clear structure covering Africa, Eurasia, and Europe; weave in named sources like Fra Mauro, Catalan Atlas, and Toby Green’s \"trade of equals\"."
+              "text": "Before 1500, African and Asian centres were huge hubs of trade and craft. Great Zimbabwe traded gold through Kilwa for Chinese porcelain, Songhai built a river empire, and Benin cast fine brass heads.\n\nWestern Europe still traded around the Mediterranean, and Benin sent an envoy to Lisbon around 1485. Overall, Europe stood on the outer edge until after 1492 and 1498.",
+              "verdict": "Covers Great Zimbabwe, Songhai, Benin, and Europe clearly; add Askia Muhammad, Timbuktu, Fra Mauro’s map, and named Indian Ocean links."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "I agree strongly that global trade centred across Africa and Eurasia before 1500. Great Zimbabwe’s stone city traded gold through Kilwa for Chinese Longquan celadon porcelain, showing lively Indian Ocean links. In West Africa, Songhai rulers Sonni Ali and Askia Muhammad after 1493 built on the earlier wealth of Mali, Baghdad, and Cairo. Even so, Europe was not completely cut off from this web. Sicilian King Roger II funded Al-Idrisi’s 1154 map, Edward I met diplomat Bar Sauma in 1288, and Benin’s 1485 embassy visited Lisbon, where African kings dictated a “trade of equals”. Overall, Western Europe stood on the western edge of a wider world until oceanic voyages after 1492 and 1498 slowly shifted global power.",
-              "verdict": "Strong synoptic answer connecting Enquiries 1–6 cleanly into Year 8."
+              "text": "Strong evidence shows global trade centred across Africa and Eurasia before 1500. Great Zimbabwe’s stone city sent gold through Kilwa’s sultans for Chinese celadon bowls, while Songhai rulers Sonni Ali and Askia Muhammad after 1493 protected Timbuktu scholarship and Sahara caravans. In West Africa, Benin built planned earthen walls and forged thin-walled brass heads.\n\nAt the same time, Western Europe was not cut off. Italian ports linked to spice routes, and Oba Ozolua of Benin sent an embassy to Lisbon around 1485 where African rulers set the terms of trade.\n\nOverall, I strongly agree that African and Asian hubs led global craftsmanship before 1500, with Europe joining from the outer edge.",
+              "verdict": "Strong synoptic answer connecting Enquiries 1–6. Adding Fra Mauro’s 1450s map and Iberian sea voyages will lift this to Top Model."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Strong evidence across six centuries shows the richest centres of trade, cities, and learning lay across the Islamic world, Asia, and Africa rather than Western Europe. After 900, Baghdad, Cairo, and Córdoba led science on cheap Arabic paper, while monsoon ships carried Chinese Longquan celadon to Kilwa’s sultans and Great Zimbabwe’s stone city. Across West Africa, Mansa Musa’s Mali, Sonni Ali’s Songhai fleet from 1468, and Askia Muhammad’s 1493 empire linked Timbuktu manuscripts and gold caravans into Cairo. At the same time, Western Europe remained tied into these currents even from the outer fringe. Roger II of Sicily funded Al-Idrisi’s 1154 map, Edward I welcomed Mongol envoy Rabban Bar Sauma in 1288, and Abraham Cresques honoured Mansa Musa on the 1375 Catalan Atlas. Yet around 1485 Portuguese ships traded strictly on African rulers’ terms, as Oba Ozolua of Benin sent his own ambassador to Lisbon and Fra Mauro’s 1450s map still chased Asian spices. Overall, I strongly agree that the medieval world held several thriving centres with Europe on its outer edge before 1500. Only after 1492 and 1498 did European empires slowly begin tipping that balance.",
-              "verdict": "Exemplary KS3 synoptic capstone dismantling Eurocentrism and bridging smoothly to Year 8 Empire and Slavery."
+              "text": "Before 1500, African and Asian centres possessed extraordinary economic, cultural, and artistic significance in their own right. Under Sonni Ali from 1464 and Askia Muhammad after 1493, Songhai commanded trans-Saharan trade and Timbuktu’s scholarship. Meanwhile, Benin built vast earthen walls celebrated for thin-walled royal brass casting, and Great Zimbabwe traded inland gold through Kilwa’s monsoon port for Indian glass beads and green Chinese celadon bowls.\n\nAt the same time, Western Europe was not completely cut off. Italian merchant cities linked European ports to Mediterranean spice routes, and monk Fra Mauro’s 1450s world map looked eagerly toward Asian trade. By around 1485, Oba Ozolua of Benin sent his own ambassador to Lisbon as Iberian ships hugged West African coasts on African rulers’ terms.\n\nOverall, I strongly agree with the statement. Before 1500, Songhai, Benin, Great Zimbabwe, and Asian trade hubs remained far more central engines of global wealth and craftsmanship, while Western Europe sat on the outer edge of older networks until voyages after 1492 and 1498 slowly shifted that balance.",
+              "verdict": "Balanced synoptic KS3 capstone weighing Songhai, Benin, and Great Zimbabwe against Europe’s outer-edge trade links before 1500."
             }
           },
           "inWorkbook": false,
-          "disciplinary_focus": "significance"
+          "disciplinary_focus": "significance",
+          "model": "Before 1500, African and Asian centres possessed extraordinary economic, cultural, and artistic significance in their own right. Under Sonni Ali from 1464 and Askia Muhammad after 1493, Songhai commanded trans-Saharan trade and Timbuktu’s scholarship. Meanwhile, Benin built vast earthen walls celebrated for thin-walled royal brass casting, and Great Zimbabwe traded inland gold through Kilwa’s monsoon port for Indian glass beads and green Chinese celadon bowls.\n\nAt the same time, Western Europe was not completely cut off. Italian merchant cities linked European ports to Mediterranean spice routes, and monk Fra Mauro’s 1450s world map looked eagerly toward Asian trade. By around 1485, Oba Ozolua of Benin sent his own ambassador to Lisbon as Iberian ships hugged West African coasts on African rulers’ terms.\n\nOverall, I strongly agree with the statement. Before 1500, Songhai, Benin, Great Zimbabwe, and Asian trade hubs remained far more central engines of global wealth and craftsmanship, while Western Europe sat on the outer edge of older networks until voyages after 1492 and 1498 slowly shifted that balance."
         }
       ],
       "quiz": [
@@ -8390,7 +8396,7 @@ export default {
           "focusClue": "How did Kilwa link inland gold to the Indian Ocean?",
           "para_ref": "[6.2]",
           "paraRef": "[6.2]",
-          "prose_hash": "c4c8604593",
+          "prose_hash": "efc653f3eb",
           "heading": "How did Kilwa link inland gold to the Indian Ocean?",
           "date": "c. 1310–1450"
         },
@@ -8460,7 +8466,7 @@ export default {
             "desc": "Kilwa’s Sultan al-Hasan ibn Sulaiman (c. 1310–1333) struck gold and copper coins as monsoon dhows exchanged inland Zimbabwe gold and ivory for Indian glass beads and Chinese celadon.",
             "connective": "Across the continent along West Africa’s Niger River, a new giant rose as Mali shrank.",
             "question": "How did Kilwa link inland gold to the Indian Ocean?",
-            "prose_hash": "c4c8604593"
+            "prose_hash": "efc653f3eb"
           },
           {
             "step": 3,
@@ -8561,8 +8567,8 @@ export default {
             "stat": "1310–33: Sultan Coins & Chinese Celadon",
             "html": "At <strong>Kilwa Kisiwani</strong>, Sultan <strong>al-Hasan</strong> minted coins while monsoon ships traded inland gold for Indian beads and Chinese <strong>celadon</strong>.",
             "spoken": "Kilwa Coins & Indian Ocean. At Kilwa Kisiwani , Sultan al-Hasan minted coins while monsoon ships traded inland gold for Indian beads and Chinese celadon .",
-            "paired_prose_hash": "8cad9e7ab1",
-            "prose_hash": "8cad9e7ab1",
+            "paired_prose_hash": "efc653f3eb",
+            "prose_hash": "efc653f3eb",
             "connective": "Across the continent along West Africa’s Niger River, a new giant rose as Mali shrank.",
             "svgConfig": {
               "type": "steps",

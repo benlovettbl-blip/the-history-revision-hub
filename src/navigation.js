@@ -2440,9 +2440,11 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         ? 'nav-schools'
         : viewName === 'library'
           ? 'nav-global-library'
-          : viewName === 'escape-rooms' || viewName === 'research-labs'
-          ? 'nav-global-research-labs'
-          : viewName === 'department-portal' || viewName === 'curriculum'
+          : viewName === 'escape-rooms'
+            ? 'nav-global-escape-rooms'
+            : viewName === 'research-labs'
+              ? 'nav-global-research-labs'
+              : viewName === 'department-portal' || viewName === 'curriculum'
             ? 'nav-department-portal'
             : viewName === 'masterpiece'
               ? 'nav-masterpiece'
@@ -2498,8 +2500,8 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     // Mothballed: always fall back to Home Dashboard (never dynamically load schools_showcase.js)
     renderDashboard();
   } else if (viewName === 'escape-rooms') {
-    const { renderResearchLabsGallery } = await import('./research_labs_gallery.js');
-    renderResearchLabsGallery({ ...(options || {}), lab: 'escape-rooms' });
+    const { renderEscapeRoomsGallery } = await import('./escape_rooms_gallery.js');
+    renderEscapeRoomsGallery(options || {});
   } else if (viewName === 'research-labs') {
     const { renderResearchLabsGallery } = await import('./research_labs_gallery.js');
     renderResearchLabsGallery(options || {});
@@ -2515,12 +2517,10 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     await loadUnit(targetUnit);
     if (isGlobalArcade) {
       if (!window._unitReturnOrigin && options?.game && getEscapeRoomById(options.game)) {
-        const escapeMeta = getEscapeRoomById(options.game);
         window._unitReturnOrigin = {
-          view: 'research-labs',
+          view: 'escape-rooms',
           unitId: null,
-          shortLabel: 'Research Labs',
-          opts: { lab: 'escape-rooms' },
+          shortLabel: 'Escape Rooms',
         };
       }
       const globalNav = document.getElementById('sidebar-global-nav');
@@ -2532,7 +2532,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         .forEach((el) => el.classList.remove('active'));
       const activeId =
         options?.game && getEscapeRoomById(options.game)
-          ? 'nav-global-research-labs'
+          ? 'nav-global-escape-rooms'
           : 'nav-global-games-hub';
       document.getElementById(activeId)?.classList.add('active');
       if (typeof window.syncStaffUiState === 'function') {
@@ -3981,7 +3981,7 @@ if (typeof window !== 'undefined') {
     const curView = window.currentView || appStore?.state?.currentView || state.currentView || 'dashboard';
     saveUnitReturnOrigin(
       curView === 'escape-rooms'
-        ? { view: 'escape-rooms', unitId: null, shortLabel: 'Research Labs' }
+        ? { view: 'escape-rooms', unitId: null, shortLabel: 'Escape Rooms' }
         : { view: 'dashboard', unitId: null, shortLabel: 'Dashboard' },
     );
     let pinned = [];

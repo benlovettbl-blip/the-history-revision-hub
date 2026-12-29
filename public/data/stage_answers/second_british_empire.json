@@ -4,7 +4,7 @@
     "lesson_1": [
       {
         "stage": 1,
-        "prose_hash": "ef240748f3",
+        "prose_hash": "644ed22e68",
         "question_hash": "77e736cdd2",
         "passage": [
           {
@@ -45,11 +45,11 @@
           }
         ],
         "watch_out": "Mercantilism used strict trade bans to protect British ports—do not mix it up with the free-trade policies Britain pushed later.",
-        "prose_fp": "e853fdbc"
+        "prose_fp": "0fd7ace7"
       },
       {
         "stage": 2,
-        "prose_hash": "cb803712af",
+        "prose_hash": "8c0e154799",
         "question_hash": "7f42424eb0",
         "passage": [
           {
@@ -90,7 +90,7 @@
           }
         ],
         "watch_out": "Nelson’s victory at Trafalgar did not end the war with Napoleon on land—it secured British control of the oceans for the next hundred years.",
-        "prose_fp": "069bdefd"
+        "prose_fp": "31066e92"
       },
       {
         "stage": 3,

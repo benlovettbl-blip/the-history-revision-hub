@@ -12,7 +12,7 @@
 import { UK_HOMEFRONT_GIS } from './uk_homefront_gis_paths.js';
 
 const RECEPTION_ZONE_SHAPES = {
-  london: { rx: 46, ry: 22, rot: -16, labelDx: -36, labelDy: 30, shortDest: 'Devon, Cornwall & Somerset' },
+  london: { rx: 46, ry: 22, rot: -16, labelDx: -68, labelDy: -26, shortDest: 'Devon, Cornwall & Somerset' },
   southcoast: { rx: 32, ry: 18, rot: -8, labelDx: -84, labelDy: -22, shortDest: 'Dorset, Wilts & Hants Downs' },
   midlands: { rx: 34, ry: 24, rot: 8, labelDx: -94, labelDy: 6, shortDest: 'Shropshire & Welsh Marches' },
   northwest: { rx: 34, ry: 20, rot: -14, labelDx: -92, labelDy: 22, shortDest: 'North Wales & Anglesey' },
@@ -71,7 +71,7 @@ export function renderUkHomeFrontMapSVG({
     : '';
 
   return `
-    <svg viewBox="0 0 900 540" class="uk-hf-svg" role="img" aria-label="1939 All-UK Operation Pied Piper Evacuation GIS Map" style="width:100%;height:100%;display:block;touch-action:manipulation;user-select:none;">
+    <svg viewBox="0 0 900 540" class="uk-hf-svg" role="img" aria-label="1939 All-UK Operation Pied Piper Evacuation Atlas" style="width:100%;height:100%;display:block;touch-action:manipulation;user-select:none;">
       <defs>
         <linearGradient id="${seaId}" x1="0" y1="0" x2="0.2" y2="1">
           <stop offset="0%" stop-color="#0b2239"/>
@@ -149,15 +149,16 @@ export function renderUkHomeFrontMapSVG({
           const isSel = activeRoute && activeRoute.id === r.id;
           const arc = buildQuadArc(r.x, r.y, r.destX, r.destY, lay.bend);
           return `
-            <g pointer-events="none" opacity="${isSel ? '1' : '0.42'}">
+            <g pointer-events="none">
               <ellipse cx="${r.destX}" cy="${r.destY}" rx="${z.rx}" ry="${z.ry}"
                        transform="rotate(${z.rot} ${r.destX} ${r.destY})"
-                       fill="${isSel ? 'rgba(34,197,94,0.28)' : 'rgba(34,197,94,0.14)'}"
+                       fill="${isSel ? 'rgba(34,197,94,0.28)' : 'rgba(34,197,94,0.08)'}"
                        stroke="${isSel ? '#22c55e' : '#15803d'}"
+                       stroke-opacity="${isSel ? '1' : '0.42'}"
                        stroke-width="${isSel ? '2.2' : '1.3'}" stroke-dasharray="4 3"/>
               ${
                 !isSel
-                  ? `<path d="${arc}" fill="none" stroke="#64748b" stroke-width="1.8" stroke-dasharray="3 4"/>`
+                  ? `<path d="${arc}" fill="none" stroke="#64748b" stroke-opacity="0.45" stroke-width="1.8" stroke-dasharray="3 4"/>`
                   : ''
               }
             </g>
@@ -168,9 +169,9 @@ export function renderUkHomeFrontMapSVG({
       <!-- Secondary East-Coast Port Marker for Hull (Paired with Route 5 Newcastle & Hull) -->
       ${
         UK_HOMEFRONT_GIS.hullPort
-          ? `<g transform="translate(${UK_HOMEFRONT_GIS.hullPort[0]}, ${UK_HOMEFRONT_GIS.hullPort[1]})" pointer-events="none" opacity="${activeRoute?.id === 'northeast' ? '1' : '0.78'}">
-               <circle r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
-               <text x="8" y="3.5" font-family="Inter, sans-serif" font-size="8.5" font-weight="800" fill="#fecaca" stroke="#0f172a" stroke-width="2.5" paint-order="stroke">Hull</text>
+          ? `<g transform="translate(${UK_HOMEFRONT_GIS.hullPort[0]}, ${UK_HOMEFRONT_GIS.hullPort[1]})" pointer-events="none">
+               <circle r="4.5" fill="#dc2626" fill-opacity="${activeRoute?.id === 'northeast' ? '1' : '0.78'}" stroke="#ffffff" stroke-opacity="${activeRoute?.id === 'northeast' ? '1' : '0.78'}" stroke-width="1.5"/>
+               <text x="8" y="3.5" font-family="Inter, sans-serif" font-size="8.5" font-weight="800" fill="#fecaca" fill-opacity="${activeRoute?.id === 'northeast' ? '1' : '0.78'}" stroke="#0f172a" stroke-width="2.5" paint-order="stroke">Hull</text>
              </g>`
           : ''
       }
@@ -240,7 +241,7 @@ export function renderUkHomeFrontMapSVG({
       <g transform="translate(14, 14)" pointer-events="none" filter="url(#${shadowId})">
         <rect width="236" height="114" rx="10" fill="rgba(15,23,42,0.93)" stroke="#f59e0b" stroke-width="1.5"/>
         <rect x="0" y="0" width="236" height="24" rx="10" fill="rgba(180,83,9,0.38)"/>
-        <text x="12" y="16" font-family="Inter, sans-serif" font-size="9.8" font-weight="900" fill="#fde047" letter-spacing="0.6">🗺️ 1939 PIED PIPER GIS ATLAS</text>
+        <text x="12" y="16" font-family="Inter, sans-serif" font-size="9.5" font-weight="900" fill="#fde047" letter-spacing="0.5">1939 EVACUATION ATLAS • BRITAIN</text>
         <circle cx="20" cy="40" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
         <text x="33" y="43.5" font-family="Inter, sans-serif" font-size="9.8" font-weight="700" fill="#f8fafc">Industrial / Port Target City (Tap!)</text>
         <ellipse cx="20" cy="61" rx="8" ry="5.5" fill="rgba(34,197,94,0.32)" stroke="#4ade80" stroke-width="1.5" stroke-dasharray="3 2"/>

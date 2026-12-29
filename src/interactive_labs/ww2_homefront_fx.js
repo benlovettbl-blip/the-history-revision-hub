@@ -1,11 +1,31 @@
 /**
- * WW2 Home Front Lightweight Burst & VE Day Celebration Controller
- * Zero idle CPU/GPU background loops or misaligned pillarbox overlays.
+ * WW2 Home Front Lightweight Feedback & Dignified VE Day Transition Controller
+ * Zero idle CPU/GPU background loops, zero celebratory confetti on Tier 2 warfare/VE Day screens.
  */
 
 export function mountWw2HomeFrontFX(hostEl, preset = 'cover') {
   if (!hostEl || typeof document === 'undefined') {
     return { burst() {}, destroy() {} };
+  }
+
+  // Tier 2 Ethics (SKILL.md §2): VE Day ("Joy Mixed with Sorrow") uses a calm,
+  // dignified warm fade with zero confetti or arcade spark bursts.
+  if (preset === 'veday_banner') {
+    const wash = document.createElement('div');
+    wash.className = 'ww2-veday-calm-wash';
+    wash.setAttribute('aria-hidden', 'true');
+    wash.style.cssText =
+      'position:absolute;inset:0;pointer-events:none;z-index:3;opacity:0;transition:opacity 0.9s ease;background:radial-gradient(circle at 75% 45%, rgba(254,243,199,0.14) 0%, rgba(15,23,42,0) 68%);';
+    hostEl.appendChild(wash);
+    requestAnimationFrame(() => {
+      if (wash.isConnected) wash.style.opacity = '1';
+    });
+    return {
+      burst() {},
+      destroy() {
+        wash.remove();
+      },
+    };
   }
 
   const canvas = document.createElement('canvas');
@@ -36,8 +56,8 @@ export function mountWw2HomeFrontFX(hostEl, preset = 'cover') {
     for (const p of particles) {
       p.x += p.vx;
       p.y += p.vy;
-      p.vy += 0.08;
-      p.alpha *= 0.94;
+      p.vy += 0.06;
+      p.alpha *= 0.93;
       ctx.globalAlpha = Math.max(0, p.alpha);
       ctx.fillStyle = p.color;
       ctx.beginPath();
@@ -53,33 +73,27 @@ export function mountWw2HomeFrontFX(hostEl, preset = 'cover') {
   }
 
   function burst(xPct = 50, yPct = 50, kind = 'gold') {
+    if (kind === 'bunting' || kind === 'veday') return;
     syncSize();
     const cx = (xPct / 100) * canvas.width;
     const cy = (yPct / 100) * canvas.height;
     const palette =
-      kind === 'bunting'
-        ? ['#ef4444', '#f8fafc', '#3b82f6', '#fde047']
-        : ['#fde047', '#f59e0b', '#4ade80'];
+      kind === 'green' ? ['#86efac', '#4ade80', '#fde68a'] : ['#fde047', '#f59e0b', '#fef3c7'];
 
-    for (let i = 0; i < 14; i++) {
-      const ang = (Math.PI * 2 * i) / 14 + Math.random() * 0.3;
-      const spd = 1.3 + Math.random() * 2.6;
+    for (let i = 0; i < 10; i++) {
+      const ang = (Math.PI * 2 * i) / 10 + Math.random() * 0.25;
+      const spd = 1.0 + Math.random() * 1.8;
       particles.push({
         x: cx,
         y: cy,
         vx: Math.cos(ang) * spd,
-        vy: Math.sin(ang) * spd - 1.0,
-        r: 2.5 + Math.random() * 2.2,
-        alpha: 0.92,
+        vy: Math.sin(ang) * spd - 0.6,
+        r: 2.0 + Math.random() * 1.8,
+        alpha: 0.78,
         color: palette[i % palette.length],
       });
     }
     if (!rafId) rafId = requestAnimationFrame(step);
-  }
-
-  if (preset === 'veday_banner') {
-    burst(25, 45, 'bunting');
-    burst(75, 45, 'bunting');
   }
 
   return {

@@ -23,46 +23,46 @@
         {
           "id": "ep_3",
           "tariff": "8 marks",
-          "prompt": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the collapse of the Kaiserreich and the proclamation of the German Republic in November 1918? Explain your answer, using Sources B and C and your knowledge of the…",
+          "prompt": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the abdication of the Kaiser and the new republic at the end of the War (1918)? Explain your answer, using Sources B and C and your knowledge of the historical context.…",
           "stimulus": []
         },
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "Give two things you can infer from Source A about the condition of Germany in November 1918.",
+          "prompt": "Give two things you can infer from Source A about the condition of Germany at the end of the War (1918).",
           "stimulus": []
         }
       ],
       "stages": [
         {
           "step": 1,
-          "title": "Mutiny on the High Seas: The Kiel Sailors' Revolt and Imperial Collapse (1918)",
+          "title": "Military Collapse & The Kiel Mutiny",
           "question": "How did naval mutiny and civilian starvation force military leaders to surrender?",
-          "digest": "By autumn 1918, Imperial Germany faced military collapse near the end of the First World War and bitter anger at home. Four years of the British Allied naval blockade had choked off food and fuel imports, causing severe…"
+          "digest": "By autumn 1918, Imperial Germany faced defeat in the First World War and bitter anger at home. Four years of the British Allied naval blockade had choked food and fuel imports. Severe shortages and ‘Turnip Winter’…"
         },
         {
           "step": 2,
-          "title": "Flight to the Border: The Abdication of Kaiser Wilhelm II and the Birth of the Republic (9 Nov 1918)",
+          "title": "Abdication of Kaiser Wilhelm II",
           "question": "Why did Scheidemann rush to proclaim a republic on 9 November 1918?",
-          "digest": "On 9 November 1918, general strikes paralysed Berlin as armed crowds surrounded government ministries. At army headquarters in Spa, Field Marshal Paul von Hindenburg warned Emperor Wilhelm II that front-line regiments…"
+          "digest": "On 9 November 1918, general strikes halted Berlin as armed crowds ringed ministries. At Spa headquarters, Field Marshal Paul von Hindenburg warned Emperor Wilhelm II that troops would no longer obey. Chancellor Prince…"
         },
         {
           "step": 3,
-          "title": "The Armistice & The Ebert-Groener Pact: Forging a Secret Alliance with the Old Army (Nov 1918)",
+          "title": "Armistice & Ebert-Groener Pact",
           "question": "Why did Ebert form a secret pact with the Imperial Army leadership?",
-          "digest": "Taking office amid armed marches in Berlin, moderate socialist Chancellor Friedrich Ebert moved fast to prevent total collapse. On the night of 10 November 1918, Ebert made a secret telephone deal with General Wilhelm…"
+          "digest": "Taking office amid Berlin marches, moderate socialist Chancellor Friedrich Ebert acted fast to stop total collapse. On 10 November 1918, Ebert made a secret phone deal with General Wilhelm Groener of the Imperial Army.…"
         },
         {
           "step": 4,
-          "title": "Flight from Berlin: The National Assembly Convened in Weimar (Jan–Feb 1919)",
+          "title": "The National Assembly at Weimar",
           "question": "Why was the constitutional assembly held in Weimar rather than Berlin?",
-          "digest": "In January 1919, nationwide elections for a constitutional convention drew a remarkable eighty-three percent voter turnout across Germany. Moderate pro-democratic parties won 76% of the ballots. Together they formed a…"
+          "digest": "In January 1919, national elections for a new assembly drew an impressive eighty-three percent turnout across Germany. Moderate pro-democratic parties won 76% of the vote. The SPD, Catholic Centre Party, and German…"
         },
         {
           "step": 5,
-          "title": "The Weimar Constitution: Progressive Universal Suffrage and Fatal Emergency Powers (Aug 1919)",
+          "title": "Weimar Constitution Architecture & Flaws",
           "question": "Why did proportional representation and Article 48 weaken Weimar?",
-          "digest": "Signed into law in August 1919, the new Weimar Constitution combined bold democratic strengths with hidden dangers. It guaranteed free speech, press freedom, and religious equality while granting universal secret voting…"
+          "digest": "Signed in August 1919, the Weimar Constitution promised free speech, press, and faith rights, giving secret votes to citizens aged twenty and over. Voters chose the Reich President every 7 years and elected Reichstag…"
         }
       ],
       "sources": [
@@ -74,15 +74,15 @@
         },
         {
           "letter": "B",
-          "title": "Source B: Chancellor Prince Max von Baden's Proclamation of Kaiser Wilhelm II's Abdication (9 November 1918)",
-          "provenance": "Imperial Chancellery, Berlin. Bundesarchiv R 43-I/1381, 9 November 1918.",
-          "summary": "\"The Kaiser and King has decided to renounce the throne. The Imperial Chancellor remains in office until the questions connected with the abdication of the Kaiser, the renouncing of the throne by the Crown Prince of the German Empire and of Prussia, and the…"
+          "title": "Source B: Proclamation of the Republic by Philipp Scheidemann (9 November 1918)",
+          "provenance": "Bundesarchiv Bild 146-1979-118-09, Berlin, 9 November 1918.",
+          "summary": "Workers and soldiers! The German people have won all along the line! What is old and rotten has collapsed; militarism is finished! The Hohenzollerns have abdicated! Prince Max of Baden has handed over the office of Reich Chancellor to Ebert. Our friend Ebert…"
         },
         {
           "letter": "C",
-          "title": "Source C: Proclamation of the Republic by Philipp Scheidemann (9 November 1918)",
-          "provenance": "Bundesarchiv Bild 146-1979-118-09, Berlin, 9 November 1918.",
-          "summary": "Workers and soldiers! The German people have won all along the line! What is old and rotten has collapsed; militarism is finished! The Hohenzollerns have abdicated! Prince Max of Baden has handed over the office of Reich Chancellor to Ebert. Our friend Ebert…"
+          "title": "Source C: Chancellor Prince Max von Baden's Proclamation of Kaiser Wilhelm II's Abdication (9 November 1918)",
+          "provenance": "Imperial Chancellery, Berlin. Bundesarchiv R 43-I/1381, 9 November 1918.",
+          "summary": "\"The Kaiser and King has decided to renounce the throne. The Imperial Chancellor remains in office until the questions connected with the abdication of the Kaiser, the renouncing of the throne by the Crown Prince of the German Empire and of Prussia, and the…"
         },
         {
           "letter": "D",
@@ -157,33 +157,33 @@
       "stages": [
         {
           "step": 1,
-          "title": "Red Flags in Berlin: The Spartacist Uprising and the Freikorps Bloodbath (Jan 1919)",
+          "title": "The Spartacist Uprising",
           "question": "Why did the government rely on right-wing paramilitaries to crush the Spartacists?",
-          "digest": "Violent challenges to the Republic from Left and Right began in January 1919, when revolutionary communists tried to topple Ebert’s government. Led by Rosa Luxemburg and Karl Liebknecht, the communist Spartacist League…"
+          "digest": "Violent attacks on the Republic from Left and Right began in January 1919, when far-left rebels tried to topple Ebert’s cabinet. Led by Rosa Luxemburg and Karl Liebknecht, the communist Spartacist League called a Berlin…"
         },
         {
           "step": 2,
-          "title": "The Diktat of Versailles: War Guilt, Reparations and the 'Stab in the Back' Legend (Jun 1919)",
+          "title": "The Treaty of Versailles (The Diktat)",
           "question": "How did the Versailles Treaty foster deep nationalist hatred of the Republic?",
-          "digest": "On 28 June 1919, Allied threats to resume the war forced German envoys to sign the Treaty of Versailles. Despised across Germany as a humiliating Diktat (dictated peace), its harsh terms fuelled the early unpopularity…"
+          "digest": "On 28 June 1919, Allied threats forced German envoys to sign the Treaty of Versailles. Hated as a Diktat (dictated peace), its terms fuelled early unpopularity of the Republic and imposed Article 231, blaming Germany…"
         },
         {
           "step": 3,
-          "title": "The Ehrhardt Brigade Marches: The Kapp Putsch and the General Strike (Mar 1920)",
+          "title": "The Kapp Putsch",
           "question": "Why did the army refuse to defend Ebert against the right-wing putsch?",
-          "digest": "In March 1920, violent backlash erupted on the right when Ebert’s cabinet tried to disband Freikorps brigades under Versailles troop limits. Led by nationalist official Wolfgang Kapp and General Walther von Lüttwitz,…"
+          "digest": "In March 1920, right-wing anger boiled over when Ebert tried to disband Freikorps brigades under Versailles troop limits. Led by nationalist official Wolfgang Kapp and General Walther von Lüttwitz, 5,000 armed troops…"
         },
         {
           "step": 4,
-          "title": "Bullets from the Shadows: The Assassinations of Erzberger and Rathenau (1921–1922)",
+          "title": "Political Assassinations & Judicial Bias",
           "question": "How did judicial bias protect right-wing nationalist assassins?",
-          "digest": "When open street coups failed to topple Weimar democracy, right-wing extremists turned to targeted murder through secret squads like Organisation Consul. Formed by ex-Freikorps officers sworn to destroy the Republic,…"
+          "digest": "When street coups failed to destroy Weimar democracy, right-wing killers turned to murder through secret gangs like Organisation Consul. Built by ex-Freikorps officers sworn to wreck the state, these terror squads…"
         },
         {
           "step": 5,
-          "title": "French Troops in the Ruhr & The Mark Collapses: The Nightmare of Hyperinflation (1923)",
+          "title": "Occupation of the Ruhr & Hyperinflation",
           "question": "How did passive resistance in the Ruhr trigger runaway hyperinflation?",
-          "digest": "Germany’s sharpest challenges of 1923 erupted in January because Germany had failed to pay its scheduled reparations of coal and timber toward its £6.6 billion bill. Sixty thousand soldiers launched the French…"
+          "digest": "Germany’s worst 1923 crisis erupted in January when Germany missed coal and timber payments toward its £6.6 billion bill. Sixty thousand French and Belgian troops launched the French occupation of the Ruhr, seizing…"
         }
       ],
       "sources": [
@@ -195,14 +195,14 @@
         },
         {
           "letter": "B",
-          "title": "Source B: The \"Stab in the Back\" (Dolchstoßlegende) Nationalist Postcard (1919)",
-          "provenance": "Austrian National Library / Imperial War Museum (Art.IWM PST 3266), Vienna/Berlin, 1919.",
+          "title": "Source B: The \"Stab in the Back\" (Dolchstoßlegende) Nationalist Poster (1924)",
+          "provenance": "Albrecht Georgi / DNVP Propaganda Poster, 1924 (LWL-Landesmuseum für Klosterkultur).",
           "summary": "Right-wing nationalist \"Stab in the Back\" (Dolchstoßlegende) propaganda illustration (Albrecht Georgi / DNVP, 1924, LWL-Landesmuseum für Klosterkultur), claiming undefeated German frontline soldiers were betrayed from behind by home-front socialists."
         },
         {
           "letter": "C",
           "title": "Source C: Freikorps Soldiers of Marinebrigade Ehrhardt during the Kapp Putsch in Berlin (March 1920)",
-          "provenance": "Bundesarchiv Bild 183-J0305-0600-001, Berlin, March 1920.",
+          "provenance": "Bibliothèque nationale de France (Gallica) / Agence Rol, Rol 58542 (ark:/12148/btv1b530365327), Berlin, 17 March 1920.",
           "summary": "Steel-helmeted Freikorps troops manning wheeled heavy machine guns and stacked rifles in central Berlin during the right-wing Kapp Putsch (17 March 1920, Bibliothèque nationale de France / Agence Rol)."
         },
         {
@@ -278,33 +278,33 @@
       "stages": [
         {
           "step": 1,
-          "title": "Burning the Trillion-Mark Notes: Stresemann and the Miracle of the Rentenmark (Nov 1923)",
+          "title": "Stresemann & The Rentenmark Currency",
           "question": "How did the Rentenmark restore basic confidence in the monetary system?",
-          "digest": "In August 1923, amid economic ruin, moderate People’s Party leader Gustav Stresemann became Chancellor of a broad coalition before serving as Foreign Minister until 1929. Driving Weimar’s economic recovery, Stresemann…"
+          "digest": "In August 1923, amid economic ruin, People’s Party chief Gustav Stresemann became Chancellor before serving as Foreign Minister until 1929. Leading Weimar’s economic recovery, Stresemann halted passive resistance in the…"
         },
         {
           "step": 2,
-          "title": "Wall Street Gold: The Dawes Plan and the Influx of American Loans (1924)",
+          "title": "The Dawes Plan & American Loans",
           "question": "Why did American loans provide temporary relief but leave Germany vulnerable?",
-          "digest": "Pursuing realistic diplomacy called Erfüllungspolitik (fulfilment)—complying with Allied terms to win peaceful revisions—Stresemann agreed the Dawes Plan with American banker Charles Dawes in 1924. Total reparations…"
+          "digest": "Following a realistic policy of fulfilment, meeting Allied treaty terms to win peaceful revisions, Stresemann agreed the Dawes Plan with American banker Charles Dawes in 1924. Total reparations stayed at £6.6 billion on…"
         },
         {
           "step": 3,
-          "title": "The Spirit of Reconciliation: The Locarno Treaties and Demilitarising the Rhineland (1925)",
+          "title": "The Locarno Treaties",
           "question": "How did the Locarno Treaties break Germany’s post-war diplomatic isolation?",
-          "digest": "Stresemann matched financial reform with patient diplomacy to win international acceptance for Germany abroad. In October 1925, he met British, French, Belgian, and Italian leaders in Switzerland to sign the Locarno…"
+          "digest": "Stresemann paired money reform with calm talks to win international acceptance for Germany abroad. In October 1925, he met British, French, Belgian, and Italian leaders in Switzerland to sign the Locarno Pact. Germany…"
         },
         {
           "step": 4,
-          "title": "Return to the World Stage: Germany Joins the League of Nations (Sep 1926)",
+          "title": "Entry into the League of Nations",
           "question": "Why was admission to the League of Nations a major victory for Stresemann?",
-          "digest": "Locarno’s trust paved the way for Stresemann’s greatest diplomatic triumph in September 1926: joining the League of Nations. Welcomed unanimously into the peacekeeping assembly at Geneva, Germany immediately received a…"
+          "digest": "Trust from Locarno led to Stresemann’s biggest diplomatic triumph in September 1926: joining the League of Nations. Welcomed by full vote into the peace assembly at Geneva, Germany gained a permanent seat on the League…"
         },
         {
           "step": 5,
-          "title": "Dancing on a Volcano: The Kellogg-Briand Pact, the Young Plan and Hidden Vulnerabilities (1928–1929)",
+          "title": "The Kellogg-Briand Pact & The Young Plan",
           "question": "Why did right-wing nationalists fiercely oppose the Young Plan?",
-          "digest": "In August 1928, Germany joined sixty-two nations in signing the Kellogg-Briand Pact, renouncing war as an instrument of national policy. Building on the Dawes settlement, Stresemann then negotiated the Young Plan in…"
+          "digest": "In August 1928, Germany joined sixty-two nations in signing the Kellogg-Briand Pact, pledging never to use war as state policy. Stresemann then agreed the Young Plan in August 1929. It cut total reparations from £6.6…"
         }
       ],
       "sources": [
@@ -399,40 +399,40 @@
       "stages": [
         {
           "step": 1,
-          "title": "Wages, Tenements and Pensions: Standard of Living and Unemployment Insurance in the Twenties (1924–1928)",
+          "title": "Rising Wages & The 1927 Unemployment Act",
           "question": "How did welfare legislation and real wage growth raise living standards?",
-          "digest": "Between 1924 and 1929, Weimar Germany saw welcome changes in the standard of living for industrial workers as factories reopened. Hourly real wages climbed steadily—rising 25% overall between 1925 and 1928—while working…"
+          "digest": "Between 1924 and 1929, reopened factories raised living standards for German workers. Hourly real wages climbed 25% between 1925 and 1928, and shifts moved toward an eight-hour day. Even so, debt-hit farmers and middle…"
         },
         {
           "step": 2,
-          "title": "The Bubikopf and the Vote: The Emancipation and Clashes of the 'New Woman' (1924–1929)",
+          "title": "The \"New Woman\" in Politics & Work",
           "question": "Why did urban women experience new freedoms while traditional roles persisted?",
-          "digest": "The Golden Years also brought bold changes in the position of women in work, politics, and leisure. Guaranteed equal voting rights under the Weimar Constitution, women turned out strongly at elections. As a result,…"
+          "digest": "The Golden Years also reshaped the place of women in work, politics, and leisure. Granted equal votes under the Weimar Charter, women turned out strongly on polling day. Germany soon held a higher share of female MPs…"
         },
         {
           "step": 3,
-          "title": "Glass, Steel and Functional Design: Walter Gropius and the Bauhaus Revolution (1925–1929)",
+          "title": "The Bauhaus Movement & Modernist Architecture",
           "question": "How did the Bauhaus school embody modern functionalist design?",
-          "digest": "Once imperial censorship vanished in 1918, bold cultural changes flourished across German cities, led by developments in architecture. Architect Walter Gropius had founded the Bauhaus school in 1919 to unite fine…"
+          "digest": "Once imperial censors vanished in 1918, bold cultural changes bloomed across German cities, led by developments in architecture. Architect Walter Gropius started the Bauhaus school in 1919 to unite artists, builders,…"
         },
         {
           "step": 4,
-          "title": "Neue Sachlichkeit & Weimar Cinema: Otto Dix, The Cabinet of Dr. Caligari and Modernist Irony (1924–1929)",
+          "title": "New Objectivity (Neue Sachlichkeit) in Art",
           "question": "Why did Neue Sachlichkeit painters reject traditional romantic art?",
-          "digest": "Equally daring innovation reshaped Weimar art as painters turned away from dreamy pre-war romanticism toward New Objectivity ( Neue Sachlichkeit ). Scarred by First World War trench slaughter and post-war street hunger,…"
+          "digest": "Daring change also swept Weimar art as painters turned away from dreamy pre-war romance toward New Objectivity ( Neue Sachlichkeit ). Scarred by trench slaughter and post-war street hunger, young artists refused to…"
         },
         {
           "step": 5,
-          "title": "The Conservative Backlash: Degeneracy Accusations and the Cultural Fault Lines of the Republic (1924–1929)",
+          "title": "Cultural Backlash & Societal Division",
           "question": "Why did conservative Germans view Berlin culture as degenerate?",
-          "digest": "Weimar cinema won world acclaim too, centred on Europe’s largest, best-equipped film stages at UFA film studios in Babelsberg near Berlin. Visionary director Fritz Lang amazed international audiences with his futuristic…"
+          "digest": "Weimar cinema won world fame too, centred on Europe’s biggest stages at UFA film studios near Berlin. Director Fritz Lang stunned global crowds with his silent sci-fi epic Metropolis (1927). Other landmarks included The…"
         }
       ],
       "sources": [
         {
           "letter": "A",
           "title": "Source A: The Horseshoe Estate (Hufeisensiedlung) in Berlin-Britz Designed by Bruno Taut (1925–1930)",
-          "provenance": "Landesarchiv Berlin / UNESCO World Heritage \"Berlin Modernism Housing Estates\", 1925.",
+          "provenance": "Modern aerial view of Bruno Taut & Martin Wagner's Hufeisensiedlung (built 1925–1930), UNESCO World Heritage 'Berlin…",
           "summary": "The Horseshoe Estate in Berlin-Britz, constructed between 1925 and 1930 by socialist architect Bruno Taut to provide affordable, sunlit municipal housing for working-class families."
         },
         {
@@ -455,8 +455,8 @@
         },
         {
           "letter": "E",
-          "title": "Source E: German National People's Party (DNVP) Campaign Insignia and Anti-Weimar Symbol (1928)",
-          "provenance": "Deutschnationale Volkspartei (DNVP) Archive / Deutsches Historisches Museum (DHM), Berlin, 1928.",
+          "title": "Source E: German National People's Party (DNVP) Election Campaign Lorry in Berlin (1928)",
+          "provenance": "Scherl Bilderdienst / German Federal Archives (Bundesarchiv Bild 183-2006-0329-504), Berlin, c. 1928.",
           "summary": "German National People’s Party (DNVP) election campaign float in Berlin flying Imperial black-white-red banners alongside Alfred Hugenberg’s nationalist slogan (\"Vorwärts mit Hugenberg — Deutschnational Liste 2\"), rallying traditionalists against Weimar…"
         }
       ],
@@ -498,7 +498,7 @@
         {
           "id": "ep_2",
           "tariff": "12 marks",
-          "prompt": "Explain why the Nazi Party (NSDAP) developed rapidly in the years 1920–1922. [12 marks]",
+          "prompt": "Explain why the Nazi Party developed rapidly in the years 1920–1922. [12 marks]",
           "stimulus": [
             "Hitler’s personal oratory and speeches",
             "The creation of the SA (Sturmabteilung)"
@@ -513,40 +513,40 @@
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "Give two things you can infer from Source A about Adolf Hitler's speechmaking in Munich beer halls in 1921.",
+          "prompt": "Give two things you can infer from Source A about Hitler’s speechmaking in Munich in 1921.",
           "stimulus": []
         }
       ],
       "stages": [
         {
           "step": 1,
-          "title": "The Furrier's Son in the Sterneckerbräu: Anton Drexler and the German Workers’ Party (Sep 1919)",
+          "title": "Anton Drexler & The German Workers' Party (DAP)",
           "question": "How did military surveillance lead directly to party membership?",
-          "digest": "Adolf Hitler’s early career in politics began in Munich, capital of Bavaria, amid post-war turmoil in 1919. Staying in uniform after Germany’s defeat, Corporal Hitler worked as an army intelligence agent lecturing…"
+          "digest": "Adolf Hitler’s political career began in Munich, capital of Bavaria, amid post-war turmoil in 1919. Kept in army uniform after defeat, Corporal Hitler worked as an intelligence agent lecturing soldiers against communism…"
         },
         {
           "step": 2,
-          "title": "The Twenty-Five Point Programme: Anti-Versailles Grievances and Populist Rhetoric (Feb 1920)",
+          "title": "The Twenty-Five Point Programme",
           "question": "How did the 25-Point Programme combine nationalist and socialist appeals?",
-          "digest": "In February 1920, before 2,000 listeners inside Munich’s Hofbräuhaus beer hall, Hitler and Drexler unveiled the Twenty-Five Point Programme while setting up the renamed Nazi Party. Mixing fierce nationalism with…"
+          "digest": "In February 1920, before 2,000 listeners in Munich’s Hofbräuhaus, Hitler and Drexler launched the Twenty-Five Point Programme for the renamed Nazi Party. Mixing fierce nationalism with crowd-pleasing pledges, the plan…"
         },
         {
           "step": 3,
-          "title": "The Hooked Cross: Rebranding the NSDAP, the Völkischer Beobachter and the Swastika Standard (1920–1921)",
+          "title": "Party Rebranding & The Swastika Banner",
           "question": "Why was visual branding crucial for attracting working-class recruits?",
-          "digest": "By summer 1920, Hitler renamed the German Workers’ Party (DAP) as the National Socialist German Workers’ Party (NSDAP, or ‘Nazi’). The new name deliberately combined nationalist pride with working-class appeal. Grasping…"
+          "digest": "By summer 1920, Hitler renamed the German Workers’ Party (DAP) the National Socialist German Workers’ Party (NSDAP, or ‘Nazi’). That title deliberately mixed nationalist pride with worker appeal. Skilled at visual…"
         },
         {
           "step": 4,
-          "title": "The Autocratic Dictator: Hitler Seizes the Führerprinzip and Ousts Drexler (Jul 1921)",
+          "title": "Hitler & Absolute Leadership (Führerprinzip)",
           "question": "How did personal oratory secure complete dominance over party rivals?",
-          "digest": "Rapid growth sparked a leadership crisis in July 1921 while Hitler was visiting Berlin. Alarmed by Hitler’s bossy temper, Anton Drexler and moderate committee members held talks to merge with rival southern nationalist…"
+          "digest": "Fast growth triggered a leadership clash in July 1921 while Hitler visited Berlin. Worried by Hitler’s bossy manner, Anton Drexler and moderate leaders held merger talks with rival southern groups. Furious, Hitler…"
         },
         {
           "step": 5,
-          "title": "The Brownshirt Brawlers: Ernst Röhm and the Formation of the Sturmabteilung (Aug 1921)",
+          "title": "Formation of the Sturmabteilung (SA)",
           "question": "What role did organised paramilitary violence play in protecting meetings?",
-          "digest": "To dominate Munich’s rowdy beer halls for the National Socialist German Workers’ Party (NSDAP), Hitler set up a paramilitary squad in August 1921. Officially named the Sturmabteilung (SA), it recruited jobless…"
+          "digest": "To guard Munich beer halls for the National Socialist German Workers’ Party (NSDAP), Hitler formed a storm squad in August 1921. Named the Sturmabteilung (SA), it drew jobless ex-soldiers, students, and ex-Freikorps…"
         }
       ],
       "sources": [
@@ -564,8 +564,8 @@
         },
         {
           "letter": "C",
-          "title": "Source C: Front Page of the Völkischer Beobachter (25 December 1920)",
-          "provenance": "Münchner Stadtmuseum / Völkischer Beobachter Archive, Munich, 25 December 1920.",
+          "title": "Source C: Front Page of the Völkischer Beobachter (10 March 1920)",
+          "provenance": "Völkischer Beobachter, Issue No. 20 (10 March 1920, Thierschstraße 15, Munich) / Münchner Stadtmuseum Archive.",
           "summary": "Full front page of the Munich völkisch newspaper Völkischer Beobachter (10 March 1920, Thierschstraße 15), acquired by the NSDAP in December 1920 with funds arranged by Dietrich Eckart and General Franz Ritter von Epp to serve as Hitler’s official party organ."
         },
         {
@@ -619,7 +619,7 @@
         {
           "id": "ep_2",
           "tariff": "12 marks",
-          "prompt": "Explain why the Nazi Party changed its strategy during the 'Lean Years' (1924–1929). [12 marks]",
+          "prompt": "Explain why the Nazi Party changed its strategy in the years 1924–28. [12 marks]",
           "stimulus": [
             "The failure of the Munich Putsch (1923)",
             "The Bamberg Conference (1926)"
@@ -628,7 +628,7 @@
         {
           "id": "ep_3",
           "tariff": "8 marks",
-          "prompt": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the Munich Putsch of November 1923 and its immediate consequences for Hitler and the Nazi Party? Explain your answer, using Sources B and C and your knowledge of the…",
+          "prompt": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the Munich Putsch (1923) and its consequences for Hitler and the Nazi Party? Explain your answer, using Sources B and C and your knowledge of the historical context. [8…",
           "stimulus": []
         },
         {
@@ -641,33 +641,33 @@
       "stages": [
         {
           "step": 1,
-          "title": "Pistol Shots in the Bürgerbräukeller: Von Kahr Held at Gunpoint in the Munich Putsch (8 Nov 1923)",
+          "title": "The Bürgerbräukeller Coup & Failed March",
           "question": "Why did Hitler’s November 1923 Munich Beer Hall coup collapse?",
-          "digest": "Support for an armed coup in Bavaria peaked in November 1923 as French troops held the Ruhr, hyperinflation ruined savers, and Stresemann ended passive resistance. Convinced the Republic was hated enough to fall like…"
+          "digest": "Backing for an armed coup in Bavaria peaked in November 1923. French troops held the Ruhr, hyperinflation wiped out savings, and Stresemann ended passive resistance. Convinced the Republic was hated enough to fall like…"
         },
         {
           "step": 2,
-          "title": "Bloodshed at the Feldherrnhalle: Bavarian Police Fire and the Collapse of the Coup (9 Nov 1923)",
+          "title": "The Munich Treason Trial Platform",
           "question": "How did Hitler turn his 1924 Munich treason trial into propaganda?",
-          "digest": "Remarkably, the consequences of the Munich Putsch rescued Hitler’s political career when he stood trial for High Treason in February 1924. Because the Weimar judges were right-wing and sympathised with his nationalist,…"
+          "digest": "Oddly, the fallout from the Munich Putsch rescued Hitler’s career at his February 1924 High Treason trial. Right-wing Bavarian judges shared his hatred of Weimar, so they let him speak freely. Across twenty-four days,…"
         },
         {
           "step": 3,
-          "title": "A Treason Trial as a Stage: Sympathetic Judges, Landsberg Fortress and Mein Kampf (1924)",
+          "title": "Landsberg Fortress & Mein Kampf",
           "question": "What core ideas and strategy did Hitler set out in Landsberg Fortress?",
-          "digest": "Held inside comfortable rooms at Landsberg Fortress in 1924, Hitler welcomed party visitors daily. There he dictated his political manifesto Mein Kampf (‘My Struggle’) to loyal deputy Rudolf Hess. Its pages set out his…"
+          "digest": "Held in bright rooms at Landsberg Fortress in 1924, Hitler welcomed visitors daily. There he dictated his political book Mein Kampf (‘My Struggle’) to deputy Rudolf Hess. Its pages laid out his core beliefs: Aryan…"
         },
         {
           "step": 4,
-          "title": "The Bamberg Conference: Crushing Strasser’s Left Wing and Pledging the Legal Path to Power (1925–1926)",
+          "title": "The Bamberg Conference & The Legal Path to Power",
           "question": "Why did the Führer demand absolute obedience and legal election tactics?",
-          "digest": "Freed in December 1924, Hitler persuaded Bavaria to lift the NSDAP ban in February 1925 and began nationwide party reorganisation. From Munich’s ‘Brown House’ headquarters, he created specialist sections for women,…"
+          "digest": "Freed in December 1924, Hitler got Bavaria to lift the NSDAP ban in February 1925 and began nationwide party reorganisation. From Munich’s ‘Brown House’ base, he set up special groups for women, students, teachers,…"
         },
         {
           "step": 5,
-          "title": "The Electoral Wilderness: 2.6% of the Reichstag Vote in the Golden Twenties (May 1928)",
+          "title": "Electoral Failure in the Golden Twenties",
           "question": "Why did Stresemann-era recovery reduce the Nazis to 2.6% in May 1928?",
-          "digest": "Despite energetic reorganisation, limited support for the Nazi Party persisted throughout Weimar’s Golden Years. Because Stresemann’s economic stabilisation and Dawes Plan loans brought Weimar prosperity, rising wages,…"
+          "digest": "Even after tight rebuilding, weak backing for the Nazi Party marked Weimar’s Golden Years. Stresemann’s currency reform, Dawes loans, rising pay, and Locarno peace kept ordinary voters away from violent fringes. In the…"
         }
       ],
       "sources": [
@@ -762,33 +762,33 @@
       "stages": [
         {
           "step": 1,
-          "title": "Black Thursday in New York: The Wall Street Crash and the Recall of American Loans (Oct 1929)",
+          "title": "The Wall Street Crash & Economic Meltdown",
           "question": "How did the American stock crash shatter Germany’s banking system?",
-          "digest": "In late October 1929, the Wall Street Crash on New York’s stock market sparked a global slump that hit Germany with devastating force. Weimar’s Golden Years boom had relied heavily on short-term American money.…"
+          "digest": "In late October 1929, the Wall Street Crash on New York’s stock market triggered a world slump that struck Germany hard. Weimar’s boom had leaned heavily on short-term American credit. Suddenly, worried US bankers…"
         },
         {
           "step": 2,
-          "title": "The 'Hunger Chancellor': Heinrich Brüning, Article 48 and Six Million Jobless (1930–1932)",
+          "title": "Mass Unemployment & The \"Hunger Chancellor\"",
           "question": "Why did Brüning’s harsh spending cuts deepen economic misery?",
-          "digest": "Industrial collapse caused a massive growth of unemployment across every German town. Jobless totals soared from 1.3 million in autumn 1929 to six million registered unemployed workers by winter 1932. Shivering…"
+          "digest": "Factory closures caused a massive growth of unemployment across every German town. Registered jobless totals jumped from 1.3 million in autumn 1929 to six million workers by winter 1932. Shivering parents queued outside…"
         },
         {
           "step": 3,
-          "title": "Street Warfare and the Red Threat: The KPD Surge and Middle-Class Panic (1930–1932)",
-          "question": "How did fear of a Communist revolution drive middle-class voters toward the Nazis?",
-          "digest": "Worsening poverty drove rapid growth of support for the Communist Party (KPD). By 1932, KPD backing neared six million votes and 100 Reichstag seats as desperate city workers demanded a Soviet Germany. Bloody street…"
+          "title": "The Communist Threat & Polarisation",
+          "question": "How did fear of a communist takeover drive middle-class voters right?",
+          "digest": "Deepening poverty boosted the Communist Party (KPD) led by Ernst Thälmann. By 1932, KPD support neared six million votes and 100 Reichstag seats as angry city workers urged a Soviet Germany. Bloody street fights between…"
         },
         {
           "step": 4,
-          "title": "Propaganda by Air and Loudspeaker: Joseph Goebbels Packages the Hitler Cult (1930–1932)",
+          "title": "Goebbels & Modern Propaganda Campaigns",
           "question": "How did Goebbels’ posters, radio, and flights project Nazi momentum?",
-          "digest": "While Chancellor Heinrich Brüning offered only grim spending cuts, modern propaganda directed by Joseph Goebbels gave the Nazis unmatched national reach. Goebbels crafted targeted promises for every social group.…"
+          "digest": "While Chancellor Heinrich Brüning offered only bleak cuts, modern propaganda led by Joseph Goebbels gave Nazis unmatched reach. Goebbels aimed tailored pledges at every voter group. Posters promised workers ‘Work and…"
         },
         {
           "step": 5,
-          "title": "The Electoral Breakthrough: 230 Seats and the Largest Party in the Reichstag (Jul 1932)",
+          "title": "The July Reichstag Breakthrough",
           "question": "Why did the Nazis become the largest party yet remain excluded from power?",
-          "digest": "Public anger at the ‘Hunger Chancellor’ and Versailles fuelled surging support for the Nazi Party at elections. Jumping from 12 deputies to 107 seats in September 1930, the Nazis hit their peacetime peak in July 1932.…"
+          "digest": "Fury over the Hunger Chancellor and Versailles lifted Nazi election totals fast. Jumping from 12 MPs to 107 seats in September 1930, Nazis hit their peacetime peak in July 1932. Winning 37.3% of votes and 230 seats,…"
         }
       ],
       "sources": [
@@ -806,9 +806,9 @@
         },
         {
           "letter": "C",
-          "title": "Source C: Nazi SA Paramilitary Parade Through Berlin-Spandau (1932)",
-          "provenance": "Bundesarchiv B 145 Bild-P049500, Berlin, 1932.",
-          "summary": "Columns of uniformed SA stormtroopers marching in military formation through Spandau in Berlin during the 1932 Reichstag election campaign."
+          "title": "Source C: Melita Maschmann, Account Rendered: Memoir of Middle-Class Youth in Berlin (1931–1932)",
+          "provenance": "Melita Maschmann, Account Rendered, London: Abelard-Schuman, 1964.",
+          "summary": "My parents belonged to the conservative Berlin middle class. By the winter of 1931, our dinner table conversations were dominated by one terrifying fear: Communist revolution. Every week there were bloody clashes outside our apartment between the Red Front…"
         },
         {
           "letter": "D",
@@ -818,9 +818,9 @@
         },
         {
           "letter": "E",
-          "title": "Source E: Melita Maschmann, Account Rendered: Memoir of Middle-Class Youth in Berlin (1931–1932)",
-          "provenance": "Melita Maschmann, Account Rendered, London: Abelard-Schuman, 1964.",
-          "summary": "My parents belonged to the conservative Berlin middle class. By the winter of 1931, our dinner table conversations were dominated by one terrifying fear: Communist revolution. Every week there were bloody clashes outside our apartment between the Red Front…"
+          "title": "Source E: Nazi SA Paramilitary Parade Through Berlin-Spandau (1932)",
+          "provenance": "Bundesarchiv B 145 Bild-P049500, Berlin, 1932.",
+          "summary": "Columns of uniformed SA stormtroopers marching in military formation through Spandau in Berlin during the 1932 Reichstag election campaign."
         }
       ],
       "vocab": [
@@ -861,13 +861,13 @@
         {
           "id": "ep_6",
           "tariff": "16 marks (+4 SPaG)",
-          "prompt": "Question 3(d): How far do you agree with Interpretation 2 about how Hitler became Chancellor in January 1933? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+          "prompt": "Question 3(d): How far do you agree with Interpretation 2 about how Hitler became Chancellor in 1933? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
           "stimulus": []
         },
         {
           "id": "ep_2",
           "tariff": "12 marks",
-          "prompt": "Explain why Adolf Hitler was appointed Chancellor of Germany in January 1933. [12 marks]",
+          "prompt": "Explain why Hitler became Chancellor of Germany in 1933. [12 marks]",
           "stimulus": [
             "The political intrigue of Franz von Papen",
             "The November 1932 election results"
@@ -876,40 +876,40 @@
         {
           "id": "ep_3",
           "tariff": "8 marks",
-          "prompt": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how Hitler became Chancellor in January 1933? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+          "prompt": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how Hitler became Chancellor in 1933? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
           "stimulus": []
         }
       ],
       "stages": [
         {
           "step": 1,
-          "title": "Cracks in the Brown Front: Strasser's Mutiny, Lost Seats and Party Bankruptcy (Nov 1932)",
+          "title": "The Nazi Setback & Financial Exhaustion",
           "question": "Why did the November 1932 election suggest Nazi momentum was fading?",
-          "digest": "During the Presidential and Reichstag elections of 1932, parliamentary rule broke down after President Hindenburg dismissed Brüning in May 1932. Real power shifted to eighty-four-year-old Hindenburg and his conservative…"
+          "digest": "During the Presidential and Reichstag elections of 1932, Reichstag rule broke down after President Hindenburg sacked Brüning in May 1932. Real power shifted to eighty-four-year-old Hindenburg and his close circle of…"
         },
         {
           "step": 2,
-          "title": "The Failed Political General: Kurt von Schleicher’s Divisive Chancellor Gamble (Dec 1932)",
+          "title": "General von Schleicher’s Failed Chancellor Gamble",
           "question": "Why did Schleicher’s policies alienate powerful conservative barons?",
-          "digest": "Back in May and June 1932, Hindenburg had appointed aristocratic schemer Franz von Papen to lead an unelected ‘Cabinet of Barons’. Hoping to buy Nazi cooperation in parliament, Papen lifted the ban on the SA, unleashing…"
+          "digest": "Back in May 1932, Hindenburg had named upper-class schemer Franz von Papen to lead an unelected ‘Cabinet of Barons’. Hoping to buy Nazi backing in parliament, Papen lifted the ban on the SA, sparking bloody summer…"
         },
         {
           "step": 3,
-          "title": "A Secret Meeting at Banker Schröder's Villa: Franz von Papen Plots His Revenge (Jan 1933)",
+          "title": "The Secret Schröder Villa Meeting",
           "question": "How did Papen’s personal rivalry with Schleicher lead to political collusion?",
-          "digest": "Named Chancellor on 2 December 1932, Kurt von Schleicher tried to split the Nazi Party by offering the Vice-Chancellorship to Gregor Strasser across a broad labour front. Furious, Hitler confronted Strasser before party…"
+          "digest": "Named Chancellor on 2 December 1932, Kurt von Schleicher tried to split the Nazi Party by offering the Vice-Chancellorship to Gregor Strasser inside a broad labour front. Furious, Hitler faced Strasser before party…"
         },
         {
           "step": 4,
-          "title": "The Backstairs Conspiracy: Tricking President Hindenburg into Squeezing Hitler into a Corner (Jan 1933)",
+          "title": "The Backstairs Plot & Hindenburg’s Capitulation",
           "question": "Why did conservative elites believe they could control and manipulate Hitler?",
-          "digest": "Having failed alone with his ‘Cabinet of Barons’, Franz von Papen spent January 1933 lobbying Hindenburg’s trusted household circle. Working through Presidential Secretary Otto Meissner and the President’s son Oskar,…"
+          "digest": "Having failed alone with his ‘Cabinet of Barons’, Franz von Papen spent January 1933 lobbying Hindenburg’s inner circle. Working through secretary Otto Meissner and the President’s son Oskar, Papen wore down the old…"
         },
         {
           "step": 5,
-          "title": "Torches Through the Brandenburg Gate: Adolf Hitler Appointed Chancellor (30 Jan 1933)",
+          "title": "Appointment as Chancellor & Torchlight Parade",
           "question": "How did the appointment mark both legal transition and triumphant celebration?",
-          "digest": "As Schleicher’s cabinet faltered in January 1933, leading bankers and industrialists like Hjalmar Schacht feared Schleicher’s economic plans. In November 1932, several had sent Hindenburg a formal petition urging him to…"
+          "digest": "As Schleicher’s cabinet sank in January 1933, top bankers and factory bosses like Hjalmar Schacht feared his farm plans. Back in November 1932, several had sent Hindenburg a petition urging him to name Hitler Chancellor…"
         }
       ],
       "sources": [
@@ -921,27 +921,27 @@
         },
         {
           "letter": "B",
-          "title": "Source B: General Kurt von Schleicher, Chancellor of Germany (December 1932–January 1933)",
-          "provenance": "Bundesarchiv Bild 183-B0527-0001-020, Berlin, December 1932.",
-          "summary": "Official press portrait of General Kurt von Schleicher (late 1932), the Reichswehr political strategist whose 57-day chancellorship collapsed in January 1933 after failing to split the Nazi Party."
-        },
-        {
-          "letter": "C",
-          "title": "Source C: Franz von Papen's Boast to Conservative Associates (Late January 1933)",
+          "title": "Source B: Franz von Papen's Boast to Conservative Associates (Late January 1933)",
           "provenance": "Recorded in Count Ewald von Kleist-Schmenzin, Memoirs; cited in Alan Bullock, Hitler: A Study in Tyranny, 1952.",
           "summary": "What do you want? I have Hindenburg's complete confidence! What harm can Hitler do? In my cabinet he is completely boxed in. He has only two of his party followers with him in the government: Frick in the Interior and Göring as minister without portfolio. All…"
         },
         {
+          "letter": "C",
+          "title": "Source C: General Kurt von Schleicher, Chancellor of Germany (December 1932–January 1933)",
+          "provenance": "Bundesarchiv Bild 183-B0527-0001-020, Berlin, December 1932.",
+          "summary": "Official press portrait of General Kurt von Schleicher (late 1932), the Reichswehr political strategist whose 57-day chancellorship collapsed in January 1933 after failing to split the Nazi Party."
+        },
+        {
           "letter": "D",
-          "title": "Source D: British Political Cartoon: \"The Temporary Triangle\" by Bernard Partridge (Punch, 8 February 1933)",
-          "provenance": "Bernard Partridge, Punch, or the London Charivari, London, 8 February 1933, Vol. 184, p. 155.",
-          "summary": "Cartoon by Bernard Partridge in Punch magazine (8 February 1933). German President Paul von Hindenburg and Vice-Chancellor Franz von Papen carry Adolf Hitler aloft on their shoulders, singing \"For he's a jolly good fellow\" while muttering \"(Aside: Confound…"
+          "title": "Source D: The First Cabinet of Adolf Hitler (30 January 1933)",
+          "provenance": "Robert Sennecke / Agence Mondial, BnF ark:/12148/btv1b90345589 (Mondial 7132), Berlin, 30 January 1933.",
+          "summary": "The First Hitler Cabinet in the Reich Chancellery on 30 January 1933 (BnF Gallica): Adolf Hitler sits conferring with Vice-Chancellor Franz von Papen while Hermann Göring (standing third from left), Wilhelm Frick, Alfred Hugenberg (standing far right), and…"
         },
         {
           "letter": "E",
-          "title": "Source E: The First Cabinet of Adolf Hitler (30 January 1933)",
-          "provenance": "Bundesarchiv Bild 183-H28422, Berlin, 30 January 1933.",
-          "summary": "The First Hitler Cabinet in the Reich Chancellery on 30 January 1933 (BnF Gallica): Adolf Hitler sits conferring with Vice-Chancellor Franz von Papen while Hermann Göring (standing third from left), Wilhelm Frick, Alfred Hugenberg (standing far right), and…"
+          "title": "Source E: British Political Cartoon: \"The Temporary Triangle\" by Bernard Partridge (Punch, 8 February 1933)",
+          "provenance": "Bernard Partridge, Punch, or the London Charivari, London, 8 February 1933, Vol. 184, p. 155.",
+          "summary": "Cartoon by Bernard Partridge in Punch magazine (8 February 1933). German President Paul von Hindenburg and Vice-Chancellor Franz von Papen carry Adolf Hitler aloft on their shoulders, singing \"For he's a jolly good fellow\" while muttering \"(Aside: Confound…"
         }
       ],
       "vocab": [
@@ -982,7 +982,7 @@
         {
           "id": "ep_2",
           "tariff": "12 marks",
-          "prompt": "Explain why the Nazi regime was able to establish a one-party dictatorship by August 1934. [12 marks]",
+          "prompt": "Explain why the Nazi regime was able to establish a dictatorship in the years 1933–34. [12 marks]",
           "stimulus": [
             "The Reichstag Fire (February 1933)",
             "The Night of the Long Knives (June 1934)"
@@ -997,60 +997,60 @@
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "Give two things you can infer from Source A about the effect of the Reichstag Fire Decree on German political life.",
+          "prompt": "Give two things you can infer from Source A about the effect of the Reichstag Fire on German political life.",
           "stimulus": []
         }
       ],
       "stages": [
         {
           "step": 1,
-          "title": "Flames Over the Reichstag Dome: Marinus van der Lubbe and the Arson Crisis (Feb 1933)",
+          "title": "The Reichstag Fire",
           "question": "How did Hitler exploit the February 1933 Reichstag Fire politically?",
-          "digest": "Four weeks after taking office—and six days before March elections—flames engulfed Germany’s parliament building on 27 February 1933 in the Reichstag Fire. Inside the burning hall, Berlin police arrested…"
+          "digest": "Four weeks after taking office, and six days before March elections, flames swept through Germany’s parliament building on 27 February 1933 in the Reichstag Fire. Inside the burning hall, Berlin police seized…"
         },
         {
           "step": 2,
-          "title": "The Emergency Decree: Suspending Civil Liberties and Mass Arrests (Feb 1933)",
+          "title": "The Reichstag Fire Decree & Mass Arrests",
           "question": "How did the Reichstag Fire Decree cripple Communist opposition?",
-          "digest": "Next morning, 28 February 1933, Hitler persuaded Hindenburg to sign the emergency Reichstag Fire Decree under Article 48. Sweeping away habeas corpus overnight, it suspended civil rights like freedom of speech and the…"
+          "digest": "Next morning, 28 February 1933, Hitler got Hindenburg to sign the emergency Reichstag Fire Decree under Article 48. Ending civil rights overnight, it suspended free speech and a free press. Police could now ban rival…"
         },
         {
           "step": 3,
-          "title": "The Kroll Opera House: The Enabling Act and the Death of the Republic (Mar 1933)",
+          "title": "The Enabling Act at Kroll Opera House",
           "question": "Why did the March 1933 Enabling Act end Weimar democracy?",
-          "digest": "Despite brownshirt street intimidation and muzzled newspapers, the Nazis won 43.9% of the vote on 5 March 1933—still short of a solo majority. Determined to end Weimar democracy permanently without relying on…"
+          "digest": "Even with street violence and muzzled presses, Nazis won 43.9% of the vote on 5 March 1933, short of a solo majority. Determined to end Weimar democracy without needing Hindenburg, Hitler brought the Enabling Act before…"
         },
         {
           "step": 4,
-          "title": "The Night of the Long Knives: Purging Ernst Röhm and the SA Leadership (Jun 1934)",
+          "title": "The Night of the Long Knives (Jun 1934)",
           "question": "Why did the Führer purge his own paramilitary commanders?",
-          "digest": "After abolishing regional state parliaments (the Länder ) in January 1934, Hitler faced a dangerous internal threat from Ernst Röhm and the SA. Commanding 3 million unruly stormtroopers by 1934, Röhm openly criticised…"
+          "digest": "After scrapping state parliaments (the Länder ) in January 1934, Hitler faced a fresh threat from Ernst Röhm and the SA. Leading 3 million rowdy stormtroopers by 1934, Röhm slammed big business and called for a ‘second…"
         },
         {
           "step": 5,
-          "title": "The Final Oath: Hindenburg's Death and the Soldier's Pledge to the Führer (Aug 1934)",
+          "title": "Death of Hindenburg & The Army Oath (Aug 1934)",
           "question": "How did the military oath cement total control over the armed forces?",
-          "digest": "Armed with the Enabling Act and unchallenged inside his party, Hitler awaited only the death of Hindenburg. On 2 August 1934, the eighty-six-year-old President died on his East Prussian estate. With his final…"
+          "digest": "Armed with the Enabling Act and unchallenged in his party, Hitler waited only for Hindenburg to die. On 2 August 1934, the eighty-six-year-old President died at his East Prussian estate. With his last legal check gone,…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: The Reichstag Fire Emergency Decree (28 February 1933)",
+          "title": "Source A: The Law Against the Establishment of Parties (Gesetz gegen die Neubildung von Parteien) (14 July 1933)",
+          "provenance": "Reichsgesetzblatt, Part I, No. 81, Berlin, 15 July 1933.",
+          "summary": "Article 1: The National Socialist German Workers’ Party constitutes the only political party in Germany. Article 2: Whoever undertakes to maintain the organisational structure of another political party, or to form a new political party, will be punished with…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: The Reichstag Fire Emergency Decree (28 February 1933)",
           "provenance": "Reichsgesetzblatt (Reich Law Gazette), Part I, No. 17, Berlin, 28 February 1933.",
           "summary": "On the basis of Article 48, Paragraph 2 of the Constitution of the German Reich, the following is decreed as a defence against Communist acts of violence endangering the state: § 1. Articles 114, 115, 117, 118, 123, 124, and 153 of the Constitution of the…"
         },
         {
-          "letter": "B",
-          "title": "Source B: Otto Wels, SPD Address Opposing the Enabling Act (23 March 1933)",
+          "letter": "C",
+          "title": "Source C: Otto Wels, SPD Address Opposing the Enabling Act (23 March 1933)",
           "provenance": "Verhandlungen des Reichstags, Stenographischer Bericht, Kroll Opera House, Berlin, 23 March 1933.",
           "summary": "No Enabling Act gives you the power to extinguish ideas that are eternal and indestructible. You yourselves have declared your allegiance to socialism... The Social Democratic Party has not shrunk from the severest trials; it has survived Bismarck's…"
-        },
-        {
-          "letter": "C",
-          "title": "Source C: The Law Against the Establishment of Parties (Gesetz gegen die Neubildung von Parteien) (14 July 1933)",
-          "provenance": "Reichsgesetzblatt, Part I, No. 81, Berlin, 15 July 1933.",
-          "summary": "Article 1: The National Socialist German Workers’ Party constitutes the only political party in Germany. Article 2: Whoever undertakes to maintain the organisational structure of another political party, or to form a new political party, will be punished with…"
         },
         {
           "letter": "D",
@@ -1125,33 +1125,33 @@
       "stages": [
         {
           "step": 1,
-          "title": "The Black Order: Heinrich Himmler and the Expansion of the SS (1933–1939)",
+          "title": "The SS & Heinrich Himmler’s Terror Empire",
           "question": "How did Heinrich Himmler transform the SS into a vast machinery of racial terror?",
-          "digest": "Behind Hitler’s legal façade stood a ruthless police state run by Heinrich Himmler. From 1929, Himmler expanded the SS ( Schutzstaffel ) from a small bodyguard into a fanatical black-uniformed force of over two hundred…"
+          "digest": "Behind Hitler’s legal front stood a harsh police state run by Heinrich Himmler. From 1929, Himmler grew the SS ( Schutzstaffel ) from a small guard into a black-shirted force of over two hundred thousand men (240,000 by…"
         },
         {
           "step": 2,
-          "title": "Terror from the Shadows: The Gestapo, Dachau and Protective Custody (1933–1939)",
+          "title": "The Gestapo & Informer Network",
           "question": "How did the Gestapo, Dachau camp, and protective custody enforce terror?",
-          "digest": "Everyday policing of political dissent rested with the Gestapo (Secret State Police), brought under Himmler and Heydrich nationwide by 1936. Numbering barely 30,000 plainclothes officers across a nation of nearly…"
+          "digest": "Daily policing of dissent fell to the Gestapo (Secret State Police), placed under Himmler and Heydrich nationwide by 1936. With barely 30,000 plainclothes agents across nearly seventy million Germans, the Gestapo relied…"
         },
         {
           "step": 3,
-          "title": "Swastika Robes: The Nazification of the Courts and Roland Freisler (1933–1934)",
+          "title": "Nazifying the Legal System & People’s Court",
           "question": "How did the abolition of independent courts undermine the rule of law?",
-          "digest": "Nazi control of the legal system stripped ordinary Germans of independent courtroom justice. Free lawyers’ guilds were closed, and Jewish or democratic magistrates were dismissed. Every remaining judge and lawyer had to…"
+          "digest": "Nazi control of the legal system robbed ordinary Germans of fair courtroom justice. Free lawyers’ guilds closed, and Jewish or democratic judges were sacked. Every remaining judge and lawyer had to join the National…"
         },
         {
           "step": 4,
-          "title": "The Vatican Concordat: Papal Compromise and Broken Promises (1933–1937)",
+          "title": "The Catholic Concordat & Papal Resistance",
           "question": "Why did the regime violate the Concordat and persecute Catholic youth groups?",
-          "digest": "Because almost every German belonged to a Christian church, Nazi attempts to control the Catholic and Protestant Churches began cautiously in July 1933. Negotiating through Franz von Papen, Hitler signed the Concordat (…"
+          "digest": "Since nearly all Germans belonged to a Christian church, Nazi bids to curb the Churches began carefully in July 1933. Talking through Franz von Papen, Hitler signed a Concordat ( Reichskonkordat ) with Pope Pius XI in…"
         },
         {
           "step": 5,
-          "title": "Pagan Altars vs Confessional Pulpits: The Protestant Church Struggle (1933–1939)",
+          "title": "The Reich Church & The Confessional Resistance",
           "question": "Why did the creation of the Reich Church spark theological rebellion?",
-          "digest": "Toward Germany’s forty million Protestants, Hitler backed fanatical ‘German Christians’ who wore brown uniforms and called themselves ‘stormtroopers of Christ’. In 1933, Hitler appointed army chaplain Ludwig Müller as…"
+          "digest": "Among Germany’s forty million Protestants, Hitler backed ‘German Christians’ who wore brown shirts and called themselves ‘stormtroopers of Christ’. In 1933, Hitler named army chaplain Ludwig Müller as Reich Bishop over…"
         }
       ],
       "sources": [
@@ -1246,33 +1246,33 @@
       "stages": [
         {
           "step": 1,
-          "title": "The Propaganda Machine: Joseph Goebbels and the Reich Chamber of Culture (1933)",
+          "title": "Goebbels & The Reich Chamber of Culture",
           "question": "How did the Ministry enforce strict ideological conformity across all media?",
-          "digest": "Police terror worked alongside relentless persuasion through Joseph Goebbels and the Ministry of Propaganda, established in March 1933. Goebbels believed simple, repeated slogans could mould every citizen’s thoughts,…"
+          "digest": "Police terror worked beside constant propaganda led by Joseph Goebbels and the Ministry of Propaganda, set up in March 1933. Goebbels believed short, repeated slogans could shape every citizen’s mind. He enforced tight…"
         },
         {
           "step": 2,
-          "title": "The People's Receiver: Radio Indoctrination and the Controlled Press (1933–1939)",
+          "title": "Radio (Volksempfänger) & The Daily Press",
           "question": "Why was the cheap Volksempfänger radio such a powerful propaganda tool?",
-          "digest": "Radio became Goebbels’ sharpest tool for bringing Hitler’s voice into private homes across Germany. State subsidies helped electrical factories mass-produce the Volksempfänger (People’s Receiver) for 76 marks—plus a…"
+          "digest": "Radio became Goebbels’ sharpest tool for bringing Hitler’s voice straight into German homes. State grants helped makers mass-produce the Volksempfänger (People’s Receiver) at 76 marks, alongside a 35-mark set, on cheap…"
         },
         {
           "step": 3,
-          "title": "Cathedrals of Light: The Nuremberg Rallies and the Cult of the Führer (1933–1938)",
+          "title": "Mass Rallies & The Cult of the Führer",
           "question": "How did choreographed mass rallies overwhelm individual critical thought?",
-          "digest": "Emotional loyalty was reinforced through theatrical mass rallies, peaking every September at the week-long Nazi Party Rally in Nuremberg. Hitler’s young chief architect Albert Speer designed the vast stone parade…"
+          "digest": "Deep loyalty was stoked at grand rallies, peaking each September at the week-long Nazi Rally in Nuremberg. Hitler’s young architect Albert Speer built vast stone parade grounds. Hundreds of thousands of uniformed SA,…"
         },
         {
           "step": 4,
-          "title": "A Facade of Normalcy: The 1936 Berlin Olympic Games and Jesse Owens (Aug 1936)",
+          "title": "The Berlin Olympic Games Showcase",
           "question": "Why were the 1936 Olympics staged as an international showcase of Nazi success?",
-          "digest": "Goebbels also used international sport as a glittering showcase during the Berlin Olympics in August 1936. Nazi builders erected a vast 100,000-seat marble stadium equipped with photo-finish timing and early television…"
+          "digest": "Goebbels also used world sport as a shiny showcase during the Berlin Olympics in August 1936. Nazi builders raised a huge 100,000-seat marble stadium with photo-finish timers and early TV cameras. To impress foreign…"
         },
         {
           "step": 5,
-          "title": "Purging the Arts: Book Burnings, Degenerate Art and Monumental Architecture (1933–1937)",
+          "title": "Degenerate Art vs Aryan Realism",
           "question": "Why did the regime denounce modern artistic expression as degenerate?",
-          "digest": "Across society, Nazi control of culture—spanning art, architecture, literature, and film—sought to erase Weimar modernism. On 10 May 1933, Nazi student leagues staged massive book burnings of works by Jewish and…"
+          "digest": "Across society, Nazi control of culture across art, buildings, books, and film aimed to wipe out Weimar modernism. On 10 May 1933, Nazi student groups held huge book burnings of Jewish and leftist authors in university…"
         }
       ],
       "sources": [
@@ -1284,8 +1284,8 @@
         },
         {
           "letter": "B",
-          "title": "Source B: The Volksempfänger VE301 \"People's Receiver\" Radio (1933)",
-          "provenance": "Deutsches Historisches Museum (DHM Inv. 1990/2841), Berlin, 1933.",
+          "title": "Source B: The Volksempfänger VE 301 Dyn 'People's Receiver' Radio (c. 1938)",
+          "provenance": "Rijksmuseum, Amsterdam (Inv. NG-2009-110), Volksempfänger VE 301 Dyn, c. 1938.",
           "summary": "The Volksempfänger VE 301 \"People’s Receiver\" (Rijksmuseum Collection): Mass-produced in dark Bakelite with Reich eagle emblems flanking its short-range German station dial, bringing Nazi broadcasts directly into working-class homes."
         },
         {
@@ -1367,47 +1367,47 @@
       "stages": [
         {
           "step": 1,
-          "title": "Everyday Grumbling and Silence: Popular Conformity and Terror (1933–1939)",
+          "title": "The Reality of Conformity & Everyday Grumbling",
           "question": "Why did the majority of German citizens conform rather than openly resist?",
-          "digest": "Measuring the scale of support for the Nazi regime between 1933 and 1939 reveals wide outward conformity rather than mass rebellion. Millions of working-class Germans showed genuine approval for economic recovery as…"
+          "digest": "Between 1933 and 1939, cheering crowds and packed parades showed wide support for the Nazi regime rather than mass revolt. Millions of working-class Germans genuinely backed recovery as unemployment fell sharply from…"
         },
         {
           "step": 2,
-          "title": "Underground Cells and Sabotage: Left-Wing Resistance and Sopade Couriers (1933–1938)",
+          "title": "Left-Wing Underground Workers’ Resistance",
           "question": "How did outlawed Communist and Socialist cells maintain clandestine resistance?",
-          "digest": "Determined underground political resistance came mainly from outlawed left-wing workers’ parties after 1933. Operating from exile offices in Prague, leaders of Sopade (SPD in Exile)—the exiled Social Democratic…"
+          "digest": "Determined political resistance came chiefly from banned left-wing workers’ parties after 1933. From Prague offices, Sopade (SPD in Exile) leaders collected secret mood reports carried across borders by brave couriers.…"
         },
         {
           "step": 3,
-          "title": "The Alpine Flower: The Edelweiss Pirates and Working-Class Youth Defiance (1936–1939)",
+          "title": "The Edelweiss Pirates",
           "question": "Why did the working-class Edelweiss Pirates defy Hitler Youth rules?",
-          "digest": "Opposition from the young grew sharper once the Hitler Youth became compulsory from 1936 and weekend freedom vanished into military drill. In working-class districts of Rhineland cities like Cologne, Düsseldorf, and…"
+          "digest": "Opposition from the young grew sharper once Hitler Youth membership became compulsory from 1936 and weekend freedom vanished into military drill. In working-class areas of Rhineland cities like Cologne, Düsseldorf, and…"
         },
         {
           "step": 4,
-          "title": "Jazz in the Underground: The Swing Youth and Bourgeois Rebellion (1937–1939)",
+          "title": "The Swing Youth",
           "question": "How did middle-class youth use foreign music to reject Nazi conformity?",
-          "digest": "A very different youth counter-culture—the Swing Youth—emerged in prosperous suburbs of Hamburg, Berlin, and Frankfurt to reject Nazi conformity. Unlike Rhineland street gangs, the Swing Youth were middle and upper…"
+          "digest": "A very different youth group, the Swing Youth, grew in rich suburbs of Hamburg, Berlin, and Frankfurt to reject Nazi rules. Unlike Rhineland street gangs, Swing Youth were middle and upper class, whereas Pirates were…"
         },
         {
           "step": 5,
-          "title": "Pulpit Defiance: Pastor Martin Niemöller, the Confessing Church and Pius XI (1933–1939)",
+          "title": "Niemöller, Confessing Church & Pius XI",
           "question": "Why did the regime hesitate to execute high-profile church critics?",
-          "digest": "Before 1939, the most visible public opposition from the Churches emerged whenever racial decrees crossed Christian conscience. In 1934, Protestant Pastor Martin Niemöller co-founded the Confessing Church alongside…"
+          "digest": "Before 1939, the boldest public opposition from the Churches came when racial laws crossed Christian faith. In 1934, Pastor Martin Niemöller co-founded the Confessing Church with Dietrich Bonhoeffer, who trained rebel…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Sopade (SPD in Exile) Underground Intelligence Report from Central Germany (1937)",
-          "provenance": "Social Democratic Party in Exile Archive, Friedrich Ebert Foundation (Archiv der sozialen Demokratie), Bonn, July 1937.",
-          "summary": "Deutschland-Berichte der Sopade (Reports of the Social Democratic Party in Exile), Prague, July 1937: From a confidential report by an underground trade union contact in the chemical works near Halle: \"Among the factory workers there is widespread bitterness…"
+          "title": "Source A: Camouflaged Anti-Nazi Pamphlet ('Tarnschrift') Disguised as a Reclam Classic (1935)",
+          "provenance": "Reclam-Museum Leipzig, Collection of Camouflaged Publications (Tarnschriften 1933–1945), 1935.",
+          "summary": "A 1935 anti-Nazi resistance publication (left) published by the underground opposition, disguised behind an authentic yellow cover mimicking Reclam's Universal-Bibliothek (\"Das Diktat von Versailles\", right) to evade Gestapo book inspectors."
         },
         {
           "letter": "B",
-          "title": "Source B: Camouflaged Anti-Nazi Pamphlet ('Tarnschrift') Disguised as a Reclam Classic (1935)",
-          "provenance": "Reclam-Museum Leipzig, Collection of Camouflaged Publications (Tarnschriften 1933–1945), 1935.",
-          "summary": "A 1935 anti-Nazi resistance publication (left) published by the underground opposition, disguised behind an authentic yellow cover mimicking Reclam's Universal-Bibliothek (\"Das Diktat von Versailles\", right) to evade Gestapo book inspectors."
+          "title": "Source B: Sopade (SPD in Exile) Underground Intelligence Report from Central Germany (1937)",
+          "provenance": "Social Democratic Party in Exile Archive, Friedrich Ebert Foundation (Archiv der sozialen Demokratie), Bonn, July 1937.",
+          "summary": "Deutschland-Berichte der Sopade (Reports of the Social Democratic Party in Exile), Prague, July 1937: From a confidential report by an underground trade union contact in the chemical works near Halle: \"Among the factory workers there is widespread bitterness…"
         },
         {
           "letter": "C",
@@ -1423,8 +1423,8 @@
         },
         {
           "letter": "E",
-          "title": "Source E: Dietrich Bonhoeffer at the Underground Confessing Church Seminary (1936)",
-          "provenance": "Dietrich Bonhoeffer Archive, Berlin State Library (Staatsbibliothek zu Berlin), c. 1936.",
+          "title": "Source E: Memorial Statue of Dietrich Bonhoeffer in Hamburg (Honouring the Underground Seminary, 1935–1937)",
+          "provenance": "Bronze memorial statue of Dietrich Bonhoeffer by Fritz Fleer (cast 1979), St Petri Church, Hamburg (Wikimedia Commons,…",
           "summary": "Pastor Dietrich Bonhoeffer (1906–1945): Memorial sculpture at St Petri Church, Hamburg, honouring the Protestant theologian who directed the illegal Confessing Church seminary at Finkenwalde before the Gestapo closed it in 1937."
         }
       ],
@@ -1488,33 +1488,33 @@
       "stages": [
         {
           "step": 1,
-          "title": "The Domestic Ideal: Kinder, Küche, Kirche and the Anti-Feminist Reaction (1933)",
+          "title": "Kinder, Küche, Kirche & Domestic Ideal",
           "question": "How did the regime attempt to remove women from public professions?",
-          "digest": "Nazi views on women and the family sharply reversed Weimar female independence. Party leaders taught that men belonged in politics and battle while women guarded the home. Slogans summed up female duty in three words:…"
+          "digest": "Nazi views on women and family life sharply reversed Weimar female freedom. Party chiefs taught that men belonged in politics and battle while women guarded the home. Slogans summed up female duty in three words:…"
         },
         {
           "step": 2,
-          "title": "The Law for the Encouragement of Marriage: Subsidies and Childbirth Loans (1933)",
+          "title": "The Law for the Encouragement of Marriage",
           "question": "How were financial loans used to encourage childbearing and lower unemployment?",
-          "digest": "Turning family ideals into marriage and family law, the cabinet passed the Law for the Encouragement of Marriage in June 1933. The statute aimed both to lift falling birth rates and free jobs for unemployed men.…"
+          "digest": "Turning family ideals into marriage law, the cabinet passed the Law for the Encouragement of Marriage in June 1933. The law aimed both to raise birth rates and free jobs for jobless men. Newlywed Aryan couples got…"
         },
         {
           "step": 3,
-          "title": "The Mother's Cross and the Lebensborn Racial Breeding Programme (1935–1938)",
+          "title": "The Mother's Cross & Lebensborn Programme",
           "question": "How did honours and breeding centres aim to expand the Aryan population?",
-          "digest": "Symbolic honours reinforced cash incentives from 1938 every 12 August—Hitler’s mother’s birthday—through the Cross of Honour of the German Mother ( Mutterkreuz ). Awarded by family size, mothers needed four for bronze…"
+          "digest": "Public medals backed up cash loans from 1938 each 12 August, Hitler’s mother’s birthday, via the Cross of Honour of the German Mother ( Mutterkreuz ). Mothers got four for bronze, six for silver, and Gold for eight or…"
         },
         {
           "step": 4,
-          "title": "Forced Sterilisation and Eugenic Hygiene: The Hereditary Health Law (1933)",
+          "title": "Forced Sterilisation & Hereditary Health Law",
           "question": "How did eugenics legislation enforce biological selection on German families?",
-          "digest": "Nazi motherhood policy had a cruel dark side for women judged ‘biologically unfit’ to bear children. Passed in July 1933, the Hereditary Health Law created over two hundred Genetic Health Courts staffed by Nazi doctors…"
+          "digest": "Nazi motherhood rules had a cruel dark side for women deemed ‘unfit’ to have children. Passed in July 1933, the Hereditary Health Law set up over two hundred Genetic Health Courts run by Nazi doctors and judges. These…"
         },
         {
           "step": 5,
-          "title": "The Policy Reversal: Four-Year Plan Rearmament and the Duty Year (1937–1939)",
+          "title": "Rearmament Demands & The Policy Reversal",
           "question": "Why did the Four-Year Plan force the regime to abandon its domestic ideology?",
-          "digest": "Regarding female employment, the Nazis began in 1933 by sacking thousands of female doctors, civil servants, and teachers while capping female university students at 10%. From 1936, however, Göring’s Four-Year Plan for…"
+          "digest": "On women’s jobs, Nazis started in 1933 by sacking thousands of female doctors, civil servants, and teachers and capping women students at 10%. From 1936, however, Göring’s Four-Year Plan for arms forced a sharp U-turn.…"
         }
       ],
       "sources": [
@@ -1609,65 +1609,65 @@
       "stages": [
         {
           "step": 1,
-          "title": "The Hitler Youth (Hitlerjugend): Military Drill and Battlefield Preparation (1933–1939)",
-          "question": "How did the Hitlerjugend train German boys for war and obedience?",
-          "digest": "Nazi aims and policies towards the young sought to mould German children outside the home from age ten into fearless soldiers and loyal mothers. Appointed Reich Youth Leader in 1933, Baldur von Schirach directed the…"
+          "title": "The Hitler Youth (Hitlerjugend) for Boys",
+          "question": "How did the Hitler Youth train German boys for war and obedience?",
+          "digest": "Nazi aims towards the young tried to shape German children from age ten into tough soldiers and loyal mothers. Named Reich Youth Leader in 1933, Baldur von Schirach expanded the Hitler Youth to drill boys aged fourteen…"
         },
         {
           "step": 2,
-          "title": "The League of German Maidens: Bund Deutscher Mädel and Motherhood Training (1933–1939)",
+          "title": "The League of German Maidens (BDM)",
           "question": "How did the BDM train adolescent girls for motherhood and domestic duty?",
-          "digest": "Boys aged ten to fourteen began inside the Deutsches Jungvolk (German Young People), learning marching, camping, and Hitler’s life story. Girls joined the Young Girls’ League at ten, before entering the League of German…"
+          "digest": "Boys aged ten to fourteen started in the Deutsches Jungvolk (German Young People), learning marching, camping, and Hitler’s life story. Girls joined the Young Girls’ League at ten before entering the League of German…"
         },
         {
           "step": 3,
-          "title": "Compulsory Indoctrination: The 1936 Youth Law and Banning Independent Clubs (1933–1939)",
+          "title": "Compulsory Youth Membership & Resistance",
           "question": "Why did the regime make youth group attendance legally compulsory in 1939?",
-          "digest": "At first, joining the Hitler Youth ( Hitlerjugend , or HJ) stayed formally voluntary, though school pressure pushed millions to enrol. Soon independent scouting groups, sports clubs, and Protestant youth leagues were…"
+          "digest": "At first, joining the Hitler Youth stayed open by choice, though fierce school pressure pushed millions to sign up. Soon independent scout troops, sports clubs, and Protestant youth groups were banned or folded in.…"
         },
         {
           "step": 4,
-          "title": "Purging the Staffroom: The National Socialist Teachers' League (1933–1939)",
+          "title": "Purging Teachers & The Nazi Teachers' League",
           "question": "How did the regime ensure that school teachers actively delivered propaganda?",
-          "digest": "Nazi control of the young through education started by weeding out teachers who might encourage critical thinking. Under the April 1933 Civil Service Law, authorities sacked Jewish teachers alongside socialist and…"
+          "digest": "Nazi control of young minds in schools began by sacking teachers who might prompt open debate. Under the April 1933 Civil Service Law, officials fired Jewish teachers alongside leftist and democratic staff. Remaining…"
         },
         {
           "step": 5,
-          "title": "The Nazified Curriculum: Racial Biology and the Napolas Elite Cadet Schools (1933–1939)",
+          "title": "Indoctrinating the Curriculum & Elite Schools",
           "question": "How were academic subjects rewritten to reinforce racial theory and militarism?",
-          "digest": "Education Minister Bernhard Rust rewrote the school curriculum across Germany so every subject reinforced racial pride, motherhood, and military readiness. Timetable hours for physical education doubled to 15%, while…"
+          "digest": "Education chief Bernhard Rust rewrote the school curriculum so every subject taught race pride, motherhood, and war readiness. Sport hours doubled to 15% of the week. Rewritten history painted Germany’s past as a…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: The First Decree for the Implementation of the Law on the Hitler Youth (25 March 1939)",
-          "provenance": "Reichsgesetzblatt, Part I, No. 56, Berlin, 28 March 1939.",
-          "summary": "“§ 1. All youths between the ages of 10 and 18 are obliged to serve in the Hitler Youth (boys in the Hitlerjugend, girls in the Bund Deutscher Mädel). Youth service is a service of honour to the German people. § 5. All legal guardians are obliged to register…"
-        },
-        {
-          "letter": "B",
-          "title": "Source B: Adolf Hitler Addressing 54,000 Boys at the Nuremberg Rally (14 September 1935)",
+          "title": "Source A: Adolf Hitler Addressing 54,000 Boys at the Nuremberg Rally (14 September 1935)",
           "provenance": "Der Parteitag der Freiheit: Offizieller Bericht über den Reichsparteitag der NSDAP 1935, Zentralverlag der NSDAP,…",
           "summary": "“In our eyes, the German boy of the future must not be an effeminate intellectual, but must be slim and slender, swift as a greyhound, tough as leather, and hard as Krupp steel! We must build a new human being so that our nation does not perish through moral…"
         },
         {
+          "letter": "B",
+          "title": "Source B: League of German Maidens (BDM) Performing Synchronised Physical Drill at Tübingen (4 July 1937)",
+          "provenance": "Wilhelm Kleinfeldt, Tübingen District Sports Festival (4 July 1937), Stadtarchiv Tübingen (TJiG17).",
+          "summary": "Teenage members of the League of German Maidens (Bund Deutscher Mädel) in matching white tops and dark shorts giving a synchronised salute beside boy drummers at the Tübingen district sports festival, 4 July 1937."
+        },
+        {
           "letter": "C",
-          "title": "Source C: League of German Maidens (BDM) Performing Synchronised Physical Drill (c. 1936)",
-          "provenance": "German Federal Archives (Bundesarchiv), Koblenz, Bild 183-H12148.",
-          "summary": "Teenage members of the League of German Maidens (Bund Deutscher Mädel) in matching white uniforms performing mass synchronised gymnastics in an outdoor display, c. 1936."
+          "title": "Source C: The First Decree for the Implementation of the Law on the Hitler Youth (25 March 1939)",
+          "provenance": "Reichsgesetzblatt, Part I, No. 56, Berlin, 28 March 1939.",
+          "summary": "“§ 1. All youths between the ages of 10 and 18 are obliged to serve in the Hitler Youth (boys in the Hitlerjugend, girls in the Bund Deutscher Mädel). Youth service is a service of honour to the German people. § 5. All legal guardians are obliged to register…"
         },
         {
           "letter": "D",
-          "title": "Source D: Nazi Mathematics Exercise Book for Secondary Schools (1935)",
-          "provenance": "Adolf Dorner, Mathematik im Dienste der nationalpolitischen Erziehung, Frankfurt am Main, 1935.",
-          "summary": "“Problem 95: The construction of an asylum for the mentally ill costs 6 million Reichsmarks. How many modern family housing units, costing 15,000 Reichsmarks each, could have been constructed for the same sum? Problem 96: A hereditary patient costs the state…"
+          "title": "Source D: Secret Sopade Report on Youth Dissatisfaction and Absenteeism (Autumn 1938)",
+          "provenance": "Sopade Deutschland-Berichte, Paris, September 1938.",
+          "summary": "“We must report that enthusiasm for the Hitler Youth is declining rapidly among working-class teenagers. Now that participation has become virtually compulsory, boys view the weekly meetings as a tedious chore rather than an exciting adventure. They resent…"
         },
         {
           "letter": "E",
-          "title": "Source E: Secret Sopade Report on Youth Dissatisfaction and Absenteeism (Autumn 1938)",
-          "provenance": "Sopade Deutschland-Berichte, Paris, September 1938.",
-          "summary": "“We must report that enthusiasm for the Hitler Youth is declining rapidly among working-class teenagers. Now that participation has become virtually compulsory, boys view the weekly meetings as a tedious chore rather than an exciting adventure. They resent…"
+          "title": "Source E: Nazi Mathematics Exercise Book for Secondary Schools (1935)",
+          "provenance": "Adolf Dorner, Mathematik im Dienste der nationalpolitischen Erziehung, Frankfurt am Main, 1935.",
+          "summary": "“Problem 95: The construction of an asylum for the mentally ill costs 6 million Reichsmarks. How many modern family housing units, costing 15,000 Reichsmarks each, could have been constructed for the same sum? Problem 96: A hereditary patient costs the state…"
         }
       ],
       "vocab": [
@@ -1730,47 +1730,47 @@
       "stages": [
         {
           "step": 1,
-          "title": "Smashed Unions: Robert Ley and the German Labour Front (DAF) (May 1933)",
+          "title": "Smashed Unions & The German Labour Front (DAF)",
           "question": "How did the DAF destroy independent collective bargaining for wages?",
-          "digest": "To tame German workers and prevent wage strikes during recovery, Hitler moved swiftly to smash independent labour representation. On 2 May 1933, SA and SS squads raided union headquarters nationwide, abolished…"
+          "digest": "To tame German workers and stop wage strikes during recovery, Hitler moved fast to crush free labour unions. On 2 May 1933, SA and SS squads raided union halls nationwide, banned independent Trade Unions, and jailed…"
         },
         {
           "step": 2,
-          "title": "The Labour Army: Konstantin Hierl and the Reich Labour Service (RAD) (1933–1935)",
+          "title": "The Reich Labour Service (RAD) & Public Works",
           "question": "How did compulsory RAD service and Autobahn works cut unemployment?",
-          "digest": "When Hitler took office in January 1933, Germany had over six million registered unemployed workers. By 1939, official Nazi policies to reduce unemployment cut that figure to under 300,000 unemployed workers. A flagship…"
+          "digest": "When Hitler took office in January 1933, over six million Germans were registered as jobless. By 1939, official Nazi policies to cut jobless queues dropped that total below 300,000 unemployed workers. A flagship scheme…"
         },
         {
           "step": 3,
-          "title": "Rearmament and Conscription: The Reality of 'Invisible Unemployment' (1935–1939)",
+          "title": "Conscription & 'Invisible Unemployment'",
           "question": "Why was the Nazi claim of full employment statistically misleading?",
-          "digest": "Far larger job growth came from massive rearmament once Hitler broke Versailles by reintroducing military conscription in March 1935. Peacetime army strength grew from 100,000 to 1.4 million soldiers by 1939. State arms…"
+          "digest": "Far bigger job growth came from rapid rearmament once Hitler broke Versailles by bringing back military conscription in March 1935. Peacetime army size jumped from 100,000 to 1.4 million troops by 1939. State arms…"
         },
         {
           "step": 4,
-          "title": "Strength Through Joy (KdF): Subsidised Leisure and the People's Car (1933–1939)",
+          "title": "Strength Through Joy (KdF) & Beauty of Labour (SdA)",
           "question": "How did leisure schemes compensate workers for lost political rights?",
-          "digest": "After banning Trade Unions inside the German Labour Front (DAF), Robert Ley launched two workplace bodies to keep workers compliant. These were Strength Through Joy ( Kraft durch Freude , KdF) and Beauty of Labour (…"
+          "digest": "After banning Trade Unions inside the German Labour Front (DAF), Robert Ley ran two schemes to keep workers loyal. Strength Through Joy gave out cheap theatre seats, hikes, and sports clubs. Around 130,000 workers took…"
         },
         {
           "step": 5,
-          "title": "Guns vs Butter: The Four-Year Plan and Falling Living Standards (1936–1939)",
+          "title": "Four-Year Plan & Guns vs Butter",
           "question": "How did total rearmament erode real worker purchasing power by 1939?",
-          "digest": "Measuring changes in the standard of living for German workers reveals sharp trade-offs as war approached. In 1936, Hitler appointed Air Force chief Hermann Göring to head the Four-Year Plan to prepare the German…"
+          "digest": "Living standards showed hard trade-offs as war neared. First, Hjalmar Schacht’s 1934 New Plan steered trade deals toward raw materials for rearmament. Then in 1936, Hermann Göring ran the Four-Year Plan, chasing Autarky…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: The Reich Labour Service Law (Reichsarbeitsdienstgesetz) (26 June 1935)",
-          "provenance": "Reichsgesetzblatt, Part I, No. 64, Berlin, 27 June 1935.",
-          "summary": "“§ 1. The Reich Labour Service is a service of honour to the German people. All young Germans of both sexes are obliged to serve their people in the Reich Labour Service (RAD). § 2. The RAD shall educate German youth in the spirit of National Socialism to…"
+          "title": "Source A: Robert Ley Proclamation on the Dissolution of Trade Unions (2 May 1933)",
+          "provenance": "Völkischer Beobachter, Munich Edition, 3 May 1933.",
+          "summary": "“German workers! Your institutions are sacred and inviolable to us National Socialists. I swear to you that we will not only preserve everything that exists, we will protect the rights of the worker and build them up further... But we must tear down the…"
         },
         {
           "letter": "B",
-          "title": "Source B: Dr. Fritz Todt, Official Progress Report on the Construction of the Reichsautobahn (1936)",
-          "provenance": "Fritz Todt, Die Reichsautobahnen: Stand der Arbeiten Ende 1936, Volk und Reich Verlag, Berlin, 1937.",
-          "summary": "The construction of the Reichsautobahnen is not merely a monumental feat of civil engineering; it is our primary weapon in conquering mass unemployment. Today, over 120,000 men are directly employed on the roadbeds, and an additional 130,000 are working in…"
+          "title": "Source B: The Reich Labour Service Law (Reichsarbeitsdienstgesetz) (26 June 1935)",
+          "provenance": "Reichsgesetzblatt, Part I, No. 64, Berlin, 27 June 1935.",
+          "summary": "“§ 1. The Reich Labour Service is a service of honour to the German people. All young Germans of both sexes are obliged to serve their people in the Reich Labour Service (RAD). § 2. The RAD shall educate German youth in the spirit of National Socialism to…"
         },
         {
           "letter": "C",
@@ -1780,15 +1780,15 @@
         },
         {
           "letter": "D",
-          "title": "Source D: Robert Ley Proclamation on the Dissolution of Trade Unions (2 May 1933)",
-          "provenance": "Völkischer Beobachter, Munich Edition, 3 May 1933.",
-          "summary": "“German workers! Your institutions are sacred and inviolable to us National Socialists. I swear to you that we will not only preserve everything that exists, we will protect the rights of the worker and build them up further... But we must tear down the…"
+          "title": "Source D: Official Emblem of the Strength Through Joy (Kraft durch Freude / KdF) Organisation (1938)",
+          "provenance": "German Federal Archives (Bundesarchiv), Koblenz, Bild 183-H27150.",
+          "summary": "The official emblem of the Kraft durch Freude (KdF) division of the German Labour Front, depicting a swastika enclosed within an industrial gearwheel surrounded by radiating sunburst rays, 1938."
         },
         {
           "letter": "E",
-          "title": "Source E: Official Emblem of the Strength Through Joy (Kraft durch Freude / KdF) Organisation (1938)",
-          "provenance": "German Federal Archives (Bundesarchiv), Koblenz, Bild 183-H27150.",
-          "summary": "The official emblem of the Kraft durch Freude (KdF) division of the German Labour Front, depicting a swastika enclosed within an industrial gearwheel surrounded by radiating sunburst rays, 1938."
+          "title": "Source E: Dr. Fritz Todt, Official Progress Report on the Construction of the Reichsautobahn (1936)",
+          "provenance": "Fritz Todt, Die Reichsautobahnen: Stand der Arbeiten Ende 1936, Volk und Reich Verlag, Berlin, 1937.",
+          "summary": "The construction of the Reichsautobahnen is not merely a monumental feat of civil engineering; it is our primary weapon in conquering mass unemployment. Today, over 120,000 men are directly employed on the roadbeds, and an additional 130,000 are working in…"
         }
       ],
       "vocab": [
@@ -1829,13 +1829,13 @@
         {
           "id": "ep_6",
           "tariff": "16 marks (+4 SPaG)",
-          "prompt": "Question 3(d): How far do you agree with Interpretation 2 about the events and nature of Kristallnacht in November 1938? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+          "prompt": "Question 3(d): How far do you agree with Interpretation 2 about the events and nature of ‘Kristallnacht’ (1938)? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
           "stimulus": []
         },
         {
           "id": "ep_2",
           "tariff": "12 marks",
-          "prompt": "Explain why the persecution of Jews and other minorities escalated in Nazi Germany in the years 1933–1939. [12 marks]",
+          "prompt": "Explain why the persecution of Jewish people and minority groups escalated in Nazi Germany in the years 1933–1939. [12 marks]",
           "stimulus": [
             "The Nuremberg Laws (1935)",
             "The events of Kristallnacht (1938)"
@@ -1844,54 +1844,54 @@
         {
           "id": "ep_3",
           "tariff": "8 marks",
-          "prompt": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the events and nature of Kristallnacht in November 1938? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+          "prompt": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the events and nature of ‘Kristallnacht’ (1938)? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
           "stimulus": []
         }
       ],
       "stages": [
         {
           "step": 1,
-          "title": "Racial Hierarchy, the April Boycott and the 1933 Sterilisation Law (1933)",
+          "title": "Aryan Supremacy, April Boycott & 1933 Law",
           "question": "How did Nazi boycotts, job purges, and sterilisation begin in 1933?",
-          "digest": "Nazi racial beliefs and policies twisted Social Darwinism into a rigid racial hierarchy placing Nordic Aryans—the Herrenvolk (‘master race’)—above ‘subhuman’ Untermenschen such as Jews, Slavs, and Roma. Party racial…"
+          "digest": "Nazi racial beliefs twisted Social Darwinism into a strict race ladder placing Nordic Aryans, the Herrenvolk (‘master race’), above ‘subhuman’ Untermenschen like Jews, Slavs, and Roma. Party theorists claimed Germany’s…"
         },
         {
           "step": 2,
-          "title": "Persecution of Minorities: Slavs, Roma and Sinti, Homosexuals and Disabled People (1933–1935)",
+          "title": "Slavs, Roma, Homosexuals & Disabled People",
           "question": "How did Nazi racial beliefs drive the treatment of minority groups?",
-          "digest": "Rooted in Social Darwinism, Nazi racial beliefs drove harsh treatment of minority groups excluded from the Aryan community. Schoolbooks portrayed Eastern European Slavs as inferior future labourers. Meanwhile, Germany’s…"
+          "digest": "Built on Social Darwinism, Nazi racial beliefs drove harsh treatment of minority groups outside the Aryan fold. Schoolbooks painted Eastern European Slavs as inferior future serfs. Meanwhile, Germany’s 30,000 Roma and…"
         },
         {
           "step": 3,
-          "title": "The Nuremberg Laws: Reich Citizenship and the Protection of German Blood (Sep 1935)",
+          "title": "The Nuremberg Laws (Citizenship & Blood Protection)",
           "question": "Why did the Nuremberg Laws turn antisemitism into legal statute?",
-          "digest": "Anti-Jewish persecution became permanent racial law at the September 1935 Party Rally through two Nuremberg Laws. First, the Reich Citizenship Law stripped Jewish people of their German citizenship and the right to vote…"
+          "digest": "Anti-Jewish hatred became lasting state law at the September 1935 Party Rally through two Nuremberg Laws. The Reich Citizenship Law stripped Jews of German citizenship and banned them from voting or state jobs. Even…"
         },
         {
           "step": 4,
-          "title": "Kristallnacht: The Night of Broken Glass and State-Sponsored Terror (Nov 1938)",
+          "title": "Kristallnacht (The Night of Broken Glass)",
           "question": "How did the November pogrom mark a decisive shift toward violent state terror?",
-          "digest": "After a brief propaganda pause during the 1936 Berlin Olympics, persecution exploded into nationwide violence on 9–10 November 1938 during ‘Kristallnacht’ (The Night of Broken Glass). After desperate Polish-Jewish…"
+          "digest": "After a brief pause for the 1936 Berlin Olympics, state violence erupted nationwide on 9–10 November 1938 in ‘Kristallnacht’ (Night of Broken Glass). After desperate Polish-Jewish teen Herschel Grynszpan shot a German…"
         },
         {
           "step": 5,
-          "title": "Economic Destruction: Aryanisation, Collective Fines and Forced Flight (1938–1939)",
+          "title": "Aryanisation, Fines & Forced Emigration",
           "question": "How did the regime eliminate all remaining Jewish participation in economic life?",
-          "digest": "Adding insult to terror, Hermann Göring blamed the Jewish community itself for the November damage. He seized their insurance payouts and imposed a 1 billion mark fine on German Jews. Fresh decrees expelled Jewish…"
+          "digest": "Adding insult to terror, Hermann Göring blamed Jews for November’s wreckage, seizing insurance payouts and imposing a 1 billion mark fine. New 1938 decrees forced middle names Israel and Sarah, stamped red ‘J’ marks…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Excerpt from an Official Secondary School Biology Textbook on Racial Hygiene (1935)",
-          "provenance": "Erich Meyer, Biologie für höhere Schulen, Vol. 4, Diesterweg Verlag, Frankfurt am Main, 1935.",
-          "summary": "Nature is governed by the eternal iron law of the struggle for survival. Just as weeds choke healthy crops if left unchecked, so the intermingling of foreign, inferior blood destroys the cultural and creative vitality of the Nordic master race. The biological…"
+          "title": "Source A: SA Stormtroopers Enforcing the Nationwide Anti-Jewish Boycott in Berlin (1 April 1933)",
+          "provenance": "German Federal Archives (Bundesarchiv), Koblenz, Bild 102-14468.",
+          "summary": "Uniformed SA stormtroopers picketing the N. Israel department store in Berlin, holding signs reading \"Deutsche! Wehrt Euch! Kauft nicht bei Juden!\" (Germans! Defend yourselves! Do not buy from Jews!), 1 April 1933."
         },
         {
           "letter": "B",
-          "title": "Source B: SA Stormtroopers Enforcing the Nationwide Anti-Jewish Boycott in Berlin (1 April 1933)",
-          "provenance": "German Federal Archives (Bundesarchiv), Koblenz, Bild 102-14468.",
-          "summary": "Uniformed SA stormtroopers picketing the N. Israel department store in Berlin, holding signs reading \"Deutsche! Wehrt Euch! Kauft nicht bei Juden!\" (Germans! Defend yourselves! Do not buy from Jews!), 1 April 1933."
+          "title": "Source B: Excerpt from an Official Secondary School Biology Textbook on Racial Hygiene (1935)",
+          "provenance": "Erich Meyer, Biologie für höhere Schulen, Vol. 4, Diesterweg Verlag, Frankfurt am Main, 1935.",
+          "summary": "Nature is governed by the eternal iron law of the struggle for survival. Just as weeds choke healthy crops if left unchecked, so the intermingling of foreign, inferior blood destroys the cultural and creative vitality of the Nordic master race. The biological…"
         },
         {
           "letter": "C",

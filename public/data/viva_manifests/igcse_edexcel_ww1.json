@@ -1,0 +1,1460 @@
+{
+  "unitId": "igcse_edexcel_ww1",
+  "unitTitle": "The origins and course of the First World War, 1905–18",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "KT 1.1: The Alliance System: Triple Alliance & Triple Entente (1905–14)",
+      "enquiry": "How did rival European alliances turn regional quarrels into continental danger by 1914?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that the alliance system alone made a major European war unavoidable by 1914. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: 1908 diplomat claiming alliances deterred rivals",
+            "Source B: 1911 editorial warning alliances risked spreading war"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about European alliances before 1914? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of the Triple Alliance and Triple Entente before 1914. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Triple Alliance & Franco-Russian Pact",
+          "question": "Why did the Triple Alliance and Franco-Russian pact raise tension in Europe?",
+          "digest": "By the 1890s, Europe’s great powers were bound together by the Alliance System . In 1882, Germany, Austria-Hungary, and Italy had signed the defensive Triple Alliance . Germany’s leaders wanted to keep France isolated…"
+        },
+        {
+          "step": 2,
+          "title": "Ending Splendid Isolation & the Entente Cordiale",
+          "question": "Why did Britain abandon Splendid Isolation and sign the Entente Cordiale in 1904?",
+          "digest": "Throughout the late nineteenth century, Britain had avoided European alliances under a policy called Splendid Isolation . Protected by the Royal Navy and its vast empire, Britain focused on trade rather than continental…"
+        },
+        {
+          "step": 3,
+          "title": "The Anglo-Russian Agreement & Triple Entente",
+          "question": "How did the 1907 Anglo-Russian Agreement complete the Triple Entente?",
+          "digest": "For decades, Britain and Russia had clashed over Central Asia, especially threats to British India. Yet Russia’s humiliating defeat by Japan in 1905 weakened Russian power and alarmed London about Germany’s rising…"
+        },
+        {
+          "step": 4,
+          "title": "Fear of Encirclement & Mutual Suspicion",
+          "question": "Why did German leaders fear encirclement by Britain, France, and Russia?",
+          "digest": "While London and Paris claimed their agreements were purely defensive, Berlin saw a deliberate trap. From Kaiser Wilhelm II’s viewpoint, France, Russia, and Britain were tightening an iron ring around Germany—what…"
+        },
+        {
+          "step": 5,
+          "title": "How Alliances Turned Local Crises Global",
+          "question": "How did rival alliances make a major war across Europe harder to contain?",
+          "digest": "Before 1914, many politicians claimed that two equal alliances deterred war through a balance of power. Yet in reality, alliances bred recklessness. Germany feared losing Austria-Hungary, its only reliable partner,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Jean-Jacques Henner, \"L’Alsace. Elle attend\" (\"Alsace: She Waits\", 1871)",
+          "provenance": "Oil painting by Alsatian-born French artist Jean-Jacques Henner, 1871 (Musée national Jean-Jacques Henner, Paris).",
+          "summary": "Jean-Jacques Henner, \"L’Alsace. Elle attend\" (\"Alsace: She Waits\", 1871), depicting Alsace in black mourning with a tiny French tricolour cockade under the words \"Elle attend\" (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Sir Eyre Crowe’s Foreign Office Memorandum on Britain and Germany (1 January 1907)",
+          "provenance": "Adapted from a confidential Foreign Office memorandum by senior British official Sir Eyre Crowe, January 1907.",
+          "summary": "Written eight months before the Anglo-Russian Agreement, Eyre Crowe’s memorandum shaped British Foreign Office thinking under Sir Edward Grey."
+        },
+        {
+          "letter": "C",
+          "title": "Terms of the Franco-Russian Military Convention (August 1892, ratified 1894)",
+          "provenance": "Adapted from the Franco-Russian Military Convention, drafted 1892 and ratified 1894.",
+          "summary": "Signed secretly in 1894, this convention ended Germany’s long effort under Bismarck to keep France isolated from eastern allies."
+        },
+        {
+          "letter": "D",
+          "title": "Kaiser Wilhelm II Complains of Encirclement (July 1908)",
+          "provenance": "Adapted from Kaiser Wilhelm II’s handwritten marginal note on a German diplomatic dispatch, July 1908.",
+          "summary": "Wilhelm II’s impulsive margin notes often exaggerated personal slights, yet German ministers and generals shared his anxiety over encirclement."
+        },
+        {
+          "letter": "E",
+          "title": "British Foreign Secretary Sir Edward Grey on the Entente (August 1914)",
+          "provenance": "Adapted from Sir Edward Grey’s memoirs recalling Britain’s position on the eve of war in 1914.",
+          "summary": "Grey’s 1912 naval arrangement left the Royal Navy guarding the English Channel while the French fleet moved to the Mediterranean."
+        }
+      ],
+      "vocab": [
+        "Alliance System",
+        "Triple Alliance",
+        "Franco-Russian Alliance",
+        "Splendid Isolation",
+        "Entente Cordiale",
+        "Triple Entente",
+        "Encirclement",
+        "Two-front war",
+        "Kaiser Wilhelm II",
+        "Alfred von Tirpitz",
+        "Admiral Jackie Fisher",
+        "Archduke Franz Ferdinand",
+        "Gavrilo Princip",
+        "Khudadad Khan",
+        "Walter Tull",
+        "Field Marshal Douglas Haig",
+        "Marshal Ferdinand Foch",
+        "Erich Ludendorff",
+        "President Woodrow Wilson",
+        "David Lloyd George",
+        "Edith Cavell",
+        "Dr Elsie Inglis",
+        "Vera Brittain",
+        "Siegfried Sassoon",
+        "Rosa Luxemburg"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "KT 1.2: Imperial Rivalry & the Anglo-German Naval Race (1905–14)",
+      "enquiry": "Why did imperial rivalry and Dreadnought battleships poison Anglo-German relations by 1914?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that the Anglo-German naval race was the main cause of tension between the great powers before 1914. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: 1909 German Navy League pamphlet defending fleet",
+            "Source B: 1909 British MP warning North Sea fleet threatened war"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about Anglo-German naval rivalry? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of the Anglo-German naval race between 1906 and 1914. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Kaiser Wilhelm II & Weltpolitik",
+          "question": "What did Kaiser Wilhelm II aim to achieve through Weltpolitik?",
+          "digest": "Until 1890, Chancellor Otto von Bismarck kept Germany focused on European security rather than overseas expansion. That caution ended when young Kaiser Wilhelm II dismissed Bismarck and took personal charge. Proud,…"
+        },
+        {
+          "step": 2,
+          "title": "Colonial Tensions & Imperial Competition",
+          "question": "Why did colonial tensions grow between Germany, Britain, and France?",
+          "digest": "Because Germany unified only in 1871, it arrived late to Europe’s scramble for empires. Britain and France already controlled vast, wealthy territories across Africa and Asia, leaving Germany with smaller, less…"
+        },
+        {
+          "step": 3,
+          "title": "Admiral Tirpitz & the German Naval Laws",
+          "question": "Why did Admiral Tirpitz’s German Naval Laws alarm Britain so deeply?",
+          "digest": "Nothing alarmed Britain more than Germany’s decision to challenge the seas. In 1898 and 1900, Admiral Tirpitz persuaded the German Reichstag to pass the German Naval Laws , ordering dozens of modern battleships. Tirpitz…"
+        },
+        {
+          "step": 4,
+          "title": "HMS Dreadnought & the Anglo-German Naval Race",
+          "question": "How did HMS Dreadnought intensify the Anglo-German naval race after 1906?",
+          "digest": "In February 1906 , Britain launched HMS Dreadnought , a revolutionary all-big-gun, turbine-powered battleship faster and deadlier than anything afloat. Yet Dreadnought unexpectedly wiped out Britain’s huge lead in older…"
+        },
+        {
+          "step": 5,
+          "title": "European Rearmament on Land & Sea",
+          "question": "How did European rearmament by 1914 increase the likelihood of war?",
+          "digest": "Alongside warships, European rearmament exploded across the continent on land. Between 1910 and 1914, military spending jumped by 73% in Germany and roughly 40% in Russia. France extended compulsory military service…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Kaiser Wilhelm II Demands \"A Place in the Sun\" (Hamburg, June 1901)",
+          "provenance": "Adapted from a public speech by Kaiser Wilhelm II to the North German Regatta Association in Hamburg, 18 June 1901.",
+          "summary": "Delivered a year after the 1900 German Naval Law, speeches like this convinced British politicians that Germany wanted to rival Britain’s global empire."
+        },
+        {
+          "letter": "B",
+          "title": "Bismarck Presiding Over the Berlin West Africa Conference (1884)",
+          "provenance": "Contemporary German engraving from Über Land und Meer depicting the Berlin Conference, 1884–85.",
+          "summary": "Engraving of European statesmen gathered at the 1884–85 Berlin Conference to carve up African colonies (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Admiral Tirpitz Defends the German Naval Laws (Memoirs, 1919)",
+          "provenance": "Adapted from Grand Admiral Alfred von Tirpitz’s post-war memoirs, My Memoirs, published 1919.",
+          "summary": "In practice, Tirpitz’s fleet failed to intimidate Britain into friendship—instead driving London directly into the 1904 and 1907 Ententes."
+        },
+        {
+          "letter": "D",
+          "title": "British Admiralty Argument for Eight Dreadnoughts (1909)",
+          "provenance": "Adapted from British Parliamentary and press arguments during the 1909 naval scare.",
+          "summary": "Britain abandoned its costly Two-Power Standard in favour of maintaining at least a 60% dreadnought lead over Germany."
+        },
+        {
+          "letter": "E",
+          "title": "Louis M. Glackens, \"No Limit\" (Puck Magazine, 22 September 1909)",
+          "provenance": "Cover cartoon by Louis M. Glackens in American satirical magazine Puck, 22 September 1909.",
+          "summary": "Louis M. Glackens, \"No Limit\" (Puck, 22 September 1909), depicting world powers gambling with dreadnought battleships (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Weltpolitik",
+        "German Naval Laws",
+        "Admiral Tirpitz",
+        "HMS Dreadnought",
+        "Anglo-German naval race",
+        "Rearmament",
+        "Risk Theory",
+        "Krupp",
+        "Kaiser Wilhelm II",
+        "Alfred von Tirpitz",
+        "Admiral Jackie Fisher",
+        "Archduke Franz Ferdinand",
+        "Gavrilo Princip",
+        "Khudadad Khan",
+        "Walter Tull",
+        "Field Marshal Douglas Haig",
+        "Marshal Ferdinand Foch",
+        "Erich Ludendorff",
+        "President Woodrow Wilson",
+        "David Lloyd George",
+        "Edith Cavell",
+        "Dr Elsie Inglis",
+        "Vera Brittain",
+        "Siegfried Sassoon",
+        "Rosa Luxemburg"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "KT 2.1: Moroccan Crises, Bosnian Crisis & Balkan Wars (1905–13)",
+      "enquiry": "How did the Moroccan crises, Bosnian annexation, and Balkan Wars raise war tension?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that the Balkan crises (1908–13) caused far greater danger of European war than the Moroccan crises (1905–11). How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16…",
+          "stimulus": [
+            "Source A: 1908 Austrian memo justifying Bosnian annexation",
+            "Source B: 1913 Russian press warning Balkans risked European explosion"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about the Balkan Crises (1908–13)? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of the Moroccan crises (1905 and 1911). [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "First Moroccan Crisis: Tangier & Algeciras",
+          "question": "Why did the First Moroccan Crisis (1905–06) backfire on Germany?",
+          "digest": "In 1905, Germany launched the first of two Moroccan Crises to test whether Britain would truly stand by France. Riding a white horse into the port of Tangier (1905) , Kaiser Wilhelm II declared Morocco an independent…"
+        },
+        {
+          "step": 2,
+          "title": "Second Moroccan Crisis: The Agadir Gunboat",
+          "question": "How did the 1911 Agadir crisis unite Britain and France against Germany?",
+          "digest": "Six years later, a revolt against Morocco’s Sultan saw French troops enter Fez. Germany immediately sent the gunboat SMS Panther to the Moroccan Atlantic port of Agadir (1911) , demanding huge chunks of the French Congo…"
+        },
+        {
+          "step": 3,
+          "title": "The Bosnian Crisis: Austria Annexes Bosnia",
+          "question": "Why did the Bosnian Crisis (1908–09) leave Russia and Serbia bitterly resentful?",
+          "digest": "While Morocco poisoned western Europe, explosive Balkan Crises tore at the south-east. As the old Ottoman Empire weakened, Austria-Hungary and Russia both coveted the Balkan crossroads. Meanwhile, independent Serbia…"
+        },
+        {
+          "step": 4,
+          "title": "First & Second Balkan Wars",
+          "question": "How did the Balkan Wars of 1912–13 alarm Austria-Hungary?",
+          "digest": "Chaos deepened during the First and Second Balkan Wars (1912–13) . First, Serbia, Greece, Bulgaria, and Montenegro formed the Balkan League and drove Ottoman forces from nearly all of Europe in 1912. Months later in…"
+        },
+        {
+          "step": 5,
+          "title": "Impact on International Relations by 1914",
+          "question": "How did the Moroccan and Balkan crises change relations from 1905 to 1913?",
+          "digest": "Looking back across 1905 to 1913, the impact on international relations was unmistakable. Germany’s Moroccan gambles failed to split Britain and France; instead, they accelerated joint British-French army and navy…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "French Diplomat Watches the 1906 Algeciras Conference",
+          "provenance": "Adapted from a private letter by a French diplomat attending the Algeciras Conference, March 1906.",
+          "summary": "Germany received only Austria-Hungary’s and Morocco’s support in key Algeciras votes, deepening Berlin’s fear of encirclement."
+        },
+        {
+          "letter": "B",
+          "title": "David Lloyd George’s Mansion House Speech (21 July 1911)",
+          "provenance": "Adapted from Chancellor David Lloyd George’s Mansion House speech in London during the Agadir Crisis, 21 July 1911.",
+          "summary": "Lloyd George had previously been seen as a peaceful Liberal reformer, so his tough warning shocked Berlin and forced Germany to settle for small Congo land."
+        },
+        {
+          "letter": "C",
+          "title": "Serbian Prime Minister Nikola Pašić After the Balkan Wars (1913)",
+          "provenance": "Adapted from remarks attributed to Serbian Prime Minister Nikola Pašić following the Second Balkan War, 1913.",
+          "summary": "Austria-Hungary’s blocking of Serbia’s Adriatic port and annexation of Bosnia turned Serbian-Austrian relations into a bitter feud."
+        },
+        {
+          "letter": "D",
+          "title": "Leonard Raven-Hill, \"The Boiling Point\" (Punch, 2 October 1912)",
+          "provenance": "Political cartoon by Leonard Raven-Hill in Punch, 2 October 1912, on the eve of the First Balkan War.",
+          "summary": "Leonard Raven-Hill, \"The Boiling Point\" (Punch, 2 October 1912), depicting Britain, Germany, Russia, France, and Austria trying to hold down the Balkan cauldron (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Austrian Foreign Minister Count Berchtold to German Ambassadors (1913)",
+          "provenance": "Adapted from Austro-Hungarian diplomatic correspondence reflecting Count Berchtold’s views after the Balkan Wars, 1913.",
+          "summary": "By late 1913, hawks in Vienna—led by Chief of Staff Conrad von Hötzendorf—were actively looking for an excuse to crush Serbia once and for all."
+        }
+      ],
+      "vocab": [
+        "Moroccan Crises",
+        "Tangier",
+        "Algeciras",
+        "Agadir",
+        "Bosnian Crisis",
+        "Balkan Wars",
+        "Slav nationalism",
+        "Mansion House speech",
+        "Kaiser Wilhelm II",
+        "Alfred von Tirpitz",
+        "Admiral Jackie Fisher",
+        "Archduke Franz Ferdinand",
+        "Gavrilo Princip",
+        "Khudadad Khan",
+        "Walter Tull",
+        "Field Marshal Douglas Haig",
+        "Marshal Ferdinand Foch",
+        "Erich Ludendorff",
+        "President Woodrow Wilson",
+        "David Lloyd George",
+        "Edith Cavell",
+        "Dr Elsie Inglis",
+        "Vera Brittain",
+        "Siegfried Sassoon",
+        "Rosa Luxemburg"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "KT 2.2: Sarajevo Assassination & the July Crisis (1914)",
+      "enquiry": "How did the Sarajevo assassination spiral through the July Crisis into world war?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that Germany’s blank cheque was the main reason the Sarajevo assassination exploded into world war in August 1914. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer.…",
+          "stimulus": [
+            "Source A: 28 July 1914 Austrian declaration blaming Serbia and Russia",
+            "Source B: August 1914 British dispatch highlighting blank cheque"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about the outbreak of war in July 1914? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of the assassination at Sarajevo and the July Crisis (1914). [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Sarajevo: Assassination of Franz Ferdinand",
+          "question": "Why did the Black Hand target Archduke Franz Ferdinand on 28 June 1914?",
+          "digest": "By 1914, Slav nationalism had poisoned relations between Serbia and Austria-Hungary. In Belgrade, Serbian officers secretly funded the Black Hand , sworn to tear Bosnia from Vienna. Heir to the Austrian throne Archduke…"
+        },
+        {
+          "step": 2,
+          "title": "The German Blank Cheque & Austrian Ultimatum",
+          "question": "How did the German Blank Cheque push Austria-Hungary into war with Serbia?",
+          "digest": "Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand. Yet Vienna delayed for nearly a month to secure German backing first. On 5 July, Kaiser Wilhelm II issued the famous Blank Cheque ,…"
+        },
+        {
+          "step": 3,
+          "title": "Mobilisation & Germany’s Two-Front Gamble",
+          "question": "Why did Russian mobilisation in July trigger German declarations of war?",
+          "digest": "Remembering its 1908 Bosnian humiliation, Russia refused to abandon Serbia. On 30 July, Tsar Nicholas II ordered full Russian mobilisation —calling millions of reservists to railway stations. In Berlin, generals…"
+        },
+        {
+          "step": 4,
+          "title": "The Schlieffen Plan & Neutral Belgium",
+          "question": "Why did Germany’s invasion of neutral Belgium bring Britain into the war?",
+          "digest": "Under the Schlieffen Plan , Germany aimed to defeat France in six weeks by bypassing heavy French border forts through neutral Belgium . On 2 August, Berlin demanded free passage for German troops. Brave King Albert I…"
+        },
+        {
+          "step": 5,
+          "title": "Britain’s Entry & Responsibility for War (4 Aug 1914)",
+          "question": "Why do historians still disagree over who was most to blame for war?",
+          "digest": "Within weeks of Sarajevo, five great powers and their global empires were locked in war. Historians still argue fiercely over blame. One school stresses German responsibility: issuing the Blank Cheque, declaring war on…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "The Black Hand Constitution & Oath (Belgrade, 1911)",
+          "provenance": "Adapted from the Constitution of Ujedinjenje ili Smrt (\"Unification or Death\", the Black Hand), 1911.",
+          "summary": "Headed by Serbian military intelligence chief Dragutin Dimitrijević (\"Apis\"), the Black Hand armed young Bosnian Serbs for the 28 June 1914 Sarajevo plot."
+        },
+        {
+          "letter": "B",
+          "title": "Serbia’s Official Reply to the Austrian Ultimatum (25 July 1914)",
+          "provenance": "Adapted from Serbia’s official written response to Austria-Hungary’s July Ultimatum, 25 July 1914.",
+          "summary": "Even Kaiser Wilhelm II remarked on reading Serbia’s reply that \"every reason for war drops away\", yet Austria declared war three days later."
+        },
+        {
+          "letter": "C",
+          "title": "F. H. Townsend, \"Bravo, Belgium!\" (Punch, 12 August 1914)",
+          "provenance": "Political cartoon by F. H. Townsend published in Punch magazine, 12 August 1914.",
+          "summary": "F. H. Townsend, \"Bravo, Belgium!\" (Punch, 12 August 1914), depicting tiny Belgium blocking giant Germany at the border gate (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "German Chancellor Bethmann-Hollweg Meets the British Ambassador (4 August 1914)",
+          "provenance": "Adapted from British Ambassador Sir Edward Goschen’s official dispatch to London reporting his final meeting with…",
+          "summary": "Bethmann-Hollweg’s \"scrap of paper\" phrase became Britain’s most famous wartime recruiting slogan."
+        },
+        {
+          "letter": "E",
+          "title": "Diary of a German Student in Berlin (1 August 1914)",
+          "provenance": "Adapted from contemporary Berlin eyewitness accounts and press diaries recorded on 1 August 1914.",
+          "summary": "Similar cheering crowds gathered outside Buckingham Palace and in Paris—governments on every side convinced citizens they were fighting a defensive war."
+        }
+      ],
+      "vocab": [
+        "Black Hand",
+        "Gavrilo Princip",
+        "July Crisis",
+        "Blank Cheque",
+        "Ultimatum",
+        "Mobilisation",
+        "Schlieffen Plan",
+        "1839 Treaty of London",
+        "Kaiser Wilhelm II",
+        "Alfred von Tirpitz",
+        "Admiral Jackie Fisher",
+        "Archduke Franz Ferdinand",
+        "Khudadad Khan",
+        "Walter Tull",
+        "Field Marshal Douglas Haig",
+        "Marshal Ferdinand Foch",
+        "Erich Ludendorff",
+        "President Woodrow Wilson",
+        "David Lloyd George",
+        "Edith Cavell",
+        "Dr Elsie Inglis",
+        "Vera Brittain",
+        "Siegfried Sassoon",
+        "Rosa Luxemburg",
+        "Tsar Nicholas II"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "KT 3.1: Schlieffen Plan, Belgian Resistance, Marne & Stalemate (1914)",
+      "enquiry": "Why did Germany’s Schlieffen Plan fail and lock Europe inside trench stalemate?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that the Battle of the Marne was the main reason the Schlieffen Plan failed in 1914. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: Belgian account praising forts delaying Germany",
+            "Source B: German officer citing exhaustion, shells, BEF & Marne"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about the failure of the Schlieffen Plan in 1914? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of Germany’s Schlieffen Plan in 1914. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Schlieffen Plan Assumptions",
+          "question": "What assumptions did Germany’s Schlieffen Plan rely upon?",
+          "digest": "Germany feared fighting a war on two fronts against France and Russia together. The Schlieffen Plan gambled on invading neutral Belgium to swing behind Paris, knocking France out in six weeks before rushing armies east.…"
+        },
+        {
+          "step": 2,
+          "title": "Belgian Resistance & the BEF",
+          "question": "How did Belgian resistance and the BEF slow the German advance?",
+          "digest": "German generals expected an easy march across Belgium, yet stubborn Belgian resistance at Liège delayed the invasion schedule decisively. Heavy siege guns eventually smashed the concrete forts, yet Belgian defenders…"
+        },
+        {
+          "step": 3,
+          "title": "Russian Rapid Mobilisation",
+          "question": "Why did Russian rapid mobilisation disrupt the German plan?",
+          "digest": "German planners had counted on Russia needing six slow weeks to gather peasant conscripts across weak railways. Instead, Russian rapid mobilisation pushed two huge armies across East Prussia’s border within ten days,…"
+        },
+        {
+          "step": 4,
+          "title": "Battle of the Marne & Retreat to the Aisne",
+          "question": "How did the Battle of the Marne lead to a retreat to the Aisne?",
+          "digest": "Marching through blistering August heat left German soldiers outrunning food carts and horse wagons, opening a dangerous gap between two armies nearing Paris. In early September, French and British forces…"
+        },
+        {
+          "step": 5,
+          "title": "Race to the Sea & Stalemate",
+          "question": "How did the Race to the Sea create stalemate across the Western Front?",
+          "digest": "Across autumn 1914, rival armies raced north attempting to outflank one another and seize vital Channel ports first. Remembered as the Race to the Sea , savage clashes around Ypres halted both sides. Experienced…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Ruin of Leuven University Library (August 1914)",
+          "provenance": "Photograph of the burned stone arches of Leuven (Louvain) University Library, Belgium, August 1914 (Public Domain).",
+          "summary": "Ruin of Leuven University Library (August 1914)"
+        },
+        {
+          "letter": "B",
+          "title": "British Volunteers Enlisting at a Racecourse (1914)",
+          "provenance": "Photograph of newly enlisted British civilian volunteers lining up in flat caps, late summer 1914 (Public Domain).",
+          "summary": "British Volunteers Enlisting at a Racecourse (1914)"
+        },
+        {
+          "letter": "C",
+          "title": "Belgian Nurse’s Letter From Liège (August 1914)",
+          "provenance": "Adapted composite reflecting eyewitness accounts of Belgian civilians and medical staff during the August 1914 siege.",
+          "summary": "King Albert I rejected Germany’s ultimatum demanding free passage through neutral Belgium."
+        },
+        {
+          "letter": "D",
+          "title": "Helmuth von Moltke’s Message to the Kaiser (September 1914)",
+          "provenance": "Attributed summary of German Chief of Staff Helmuth von Moltke’s tense report after the Battle of the Marne, September…",
+          "summary": "Moltke suffered a nervous collapse days after ordering the retreat to the Aisne and was replaced by Erich von Falkenhayn."
+        },
+        {
+          "letter": "E",
+          "title": "French Infantryman’s Diary on the Aisne (October 1914)",
+          "provenance": "Adapted composite reflecting diaries of ordinary French infantry soldiers digging in along the Aisne, autumn 1914.",
+          "summary": "By November 1914, over 400 miles of zig-zag earthworks stretched across northern France and Belgium."
+        }
+      ],
+      "vocab": [
+        "Schlieffen Plan",
+        "Two-front war",
+        "Belgian resistance",
+        "BEF",
+        "Mobilisation",
+        "Battle of the Marne",
+        "Race to the Sea",
+        "Stalemate",
+        "Kaiser Wilhelm II",
+        "Alfred von Tirpitz",
+        "Admiral Jackie Fisher",
+        "Archduke Franz Ferdinand",
+        "Gavrilo Princip",
+        "Khudadad Khan",
+        "Walter Tull",
+        "Field Marshal Douglas Haig",
+        "Marshal Ferdinand Foch",
+        "Erich Ludendorff",
+        "President Woodrow Wilson",
+        "David Lloyd George",
+        "Edith Cavell",
+        "Dr Elsie Inglis",
+        "Vera Brittain",
+        "Siegfried Sassoon",
+        "Rosa Luxemburg"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "KT 4.1: Trench Life, Conditions & Industrial Weapons (1914–17)",
+      "enquiry": "How did trench design and deadly new weapons shape daily survival on the Western Front?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that trench weapons like machine guns and poison gas were the main reason attacks failed before 1918. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: 1916 diary describing mud, rats, and camaraderie",
+            "Source B: 1917 poem stressing shells, cold, and fear"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about daily trench life? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of trench life and weapons (1914–17). [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Trench System Design & No-Man’s-Land",
+          "question": "How was a Western Front trench system built to protect soldiers?",
+          "digest": "Armies never dug straight trenches because one exploding shell could sweep an entire line. Instead, each trench system zig-zagged into front-line, support, and reserve rows connected by communication trenches. Sandbags…"
+        },
+        {
+          "step": 2,
+          "title": "Mud, Rats, Lice & Trench Foot",
+          "question": "What everyday hardships made trench life unbearable?",
+          "digest": "Endless Flanders rain turned churned clay into waist-deep mud swallowing mules, guns, and exhausted soldiers alike. Giant rats fed on discarded tins and unburied corpses, scuttling over sleeping men in darkness. Tiny…"
+        },
+        {
+          "step": 3,
+          "title": "Machine Guns, Wire & Heavy Artillery",
+          "question": "Why did defence beat attack in trench warfare?",
+          "digest": "Industrial weapons tipped the tactical balance firmly toward defence beating attack. One water-cooled machine gun fired 500 bullets each minute, scything down advancing lines faster than infantry could cross open…"
+        },
+        {
+          "step": 4,
+          "title": "Poison Gas & Flamethrowers",
+          "question": "Why did poison gas and flamethrowers fail to win decisive breakthroughs?",
+          "digest": "In April 1915 at Ypres, Germany unleashed choking clouds of green chlorine poison gas against unprepared Allied troops. Deadlier phosgene and blistering mustard gas followed, burning eyes, skin, and lungs cruelly. Yet…"
+        },
+        {
+          "step": 5,
+          "title": "Tanks, Aircraft & Limited Breakthroughs",
+          "question": "Why did early tanks and aircraft deliver only limited breakthroughs?",
+          "digest": "Britain unveiled armoured tanks on the Somme in September 1916 to crush barbed wire and cross wide muddy trenches. Yet early machines broke down constantly, sank inside deep shell craters, crawled slower than walking…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Private’s Letter on Rats and Trench Foot (Winter 1915)",
+          "provenance": "Adapted composite reflecting front-line letters written by British infantrymen during the wet winter of 1915–1916.",
+          "summary": "Officers inspected feet daily and issued whale-oil grease plus dry spare socks whenever supplies arrived."
+        },
+        {
+          "letter": "B",
+          "title": "British War Office Order on Barbed Wire & Machine Guns (1915)",
+          "provenance": "Adapted summary of British operational notes analysing failed daytime attacks, autumn 1915.",
+          "summary": "Shrapnel shells often failed to snap heavy twisted wire before an assault."
+        },
+        {
+          "letter": "C",
+          "title": "Nurse’s Account of Mustard Gas Victims (1917)",
+          "provenance": "Adapted composite reflecting diaries of Volunteer Aid Detachment (VAD) nurses treating gas casualties behind the front.",
+          "summary": "Britain suffered tens of thousands of mustard-gas casualties after its introduction at Ypres in July 1917."
+        },
+        {
+          "letter": "D",
+          "title": "German Soldier’s Warning on Poison Gas Winds (1915)",
+          "provenance": "Adapted account echoing German front-line notes on gas cylinder deployments in Flanders, spring 1915.",
+          "summary": "Allied forces soon copied poison gas, turning it into a brutal weapon used by both sides."
+        },
+        {
+          "letter": "E",
+          "title": "Tank Commander’s Report From the Somme (September 1916)",
+          "provenance": "Adapted composite reflecting early British tank crew logs during their debut attack, 15 September 1916.",
+          "summary": "Only 18 of 49 Mark I tanks deployed on 15 September 1916 reached their planned starting line."
+        }
+      ],
+      "vocab": [
+        "Trench system",
+        "No-man’s-land",
+        "Trench foot",
+        "Machine gun",
+        "Heavy artillery",
+        "Poison gas",
+        "Flamethrower",
+        "Tank",
+        "Kaiser Wilhelm II",
+        "Alfred von Tirpitz",
+        "Admiral Jackie Fisher",
+        "Archduke Franz Ferdinand",
+        "Gavrilo Princip",
+        "Khudadad Khan",
+        "Walter Tull",
+        "Field Marshal Douglas Haig",
+        "Marshal Ferdinand Foch",
+        "Erich Ludendorff",
+        "President Woodrow Wilson",
+        "David Lloyd George",
+        "Edith Cavell",
+        "Dr Elsie Inglis",
+        "Vera Brittain",
+        "Siegfried Sassoon",
+        "Rosa Luxemburg"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "KT 4.2: Attrition Battles: Verdun, the Somme & Passchendaele (1916–17)",
+      "enquiry": "Why did Verdun, the Somme, and Passchendaele cost hundreds of thousands for tiny gains?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that British leadership at the Somme and Passchendaele showed careless incompetence. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: 1916 GHQ report stressing relieving pressure at Verdun",
+            "Source B: 1916 corporal describing uncut wire and heavy losses"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about the Battle of the Somme (1916)? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of the Battle of the Somme (1916) or Passchendaele (1917). [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Verdun: Bleeding France White",
+          "question": "Why did Verdun become such a devastating battle of attrition?",
+          "digest": "In February 1916, German commander Erich von Falkenhayn attacked the historic fortress city of Verdun . Rather than chasing rapid breakthrough, Falkenhayn’s plan to bleed France white aimed to force proud French leaders…"
+        },
+        {
+          "step": 2,
+          "title": "The Battle of the Somme: Haig & First Day",
+          "question": "Why did the first day of the Somme produce mass casualties?",
+          "digest": "On 1 July 1916, British commander Sir Douglas Haig opened the Battle of the Somme largely to draw German guns off hard-pressed Verdun. A week-long bombardment fired 1.5 million shells meant to shred thick barbed wire…"
+        },
+        {
+          "step": 3,
+          "title": "Creeping Barrage, Tanks & Somme Verdict",
+          "question": "How did the creeping barrage and tanks change the Somme campaign?",
+          "digest": "Learning painfully from July’s disaster, Allied gunners refined the creeping barrage —moving a timed curtain of shellfire steadily ahead of advancing infantry so German defenders stayed pinned underground. In September…"
+        },
+        {
+          "step": 4,
+          "title": "Passchendaele: Third Ypres in Flooded Mud",
+          "question": "Why did Passchendaele become synonymous with mud and exhaustion?",
+          "digest": "In July 1917, Haig launched the Third Battle of Ypres, remembered forever as Passchendaele , aiming to capture Belgian U-boat ports along the North Sea coast. Intense preliminary shelling shattered ancient underground…"
+        },
+        {
+          "step": 5,
+          "title": "Price of Attrition & Remembering the Dead",
+          "question": "What did 1916–1917 attrition achieve for either alliance?",
+          "digest": "Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele shattered the Western Front openly. Yet relentless attrition hollowed out Germany’s experienced officer corps. It forced fresh imperial…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "French Soldier’s Account of the Sacred Way at Verdun (1916)",
+          "provenance": "Adapted composite reflecting diaries of French poilus rotating along the supply road to Verdun, spring 1916.",
+          "summary": "Over 75% of the entire French army fought at Verdun during 1916."
+        },
+        {
+          "letter": "B",
+          "title": "Private’s Diary From the First Day on the Somme (1 July 1916)",
+          "provenance": "Adapted composite reflecting surviving accounts of Pals battalion volunteers advancing on 1 July 1916.",
+          "summary": "Whole hometown streets lost dozens of sons in the same Pals battalion within minutes."
+        },
+        {
+          "letter": "C",
+          "title": "Field Marshal Haig’s Diary Defending the Somme (1916)",
+          "provenance": "Adapted summary of Sir Douglas Haig’s wartime diary entries justifying continued attrition, autumn 1916.",
+          "summary": "Critics later accused Haig of stubbornly repeating deadly frontal assaults."
+        },
+        {
+          "letter": "D",
+          "title": "British Artillerymen Hauling a Gun at Passchendaele (1917)",
+          "provenance": "Official British IWM photograph showing artillerymen dragging a gun out of deep mud onto duckboards near Chateau Wood,…",
+          "summary": "British Artillerymen Hauling a Gun at Passchendaele (1917)"
+        },
+        {
+          "letter": "E",
+          "title": "Thiepval Memorial to the Missing of the Somme",
+          "provenance": "Modern colour photograph of the Thiepval Memorial overlooking former Somme battlefields (CC BY-SA).",
+          "summary": "Thiepval Memorial to the Missing of the Somme"
+        }
+      ],
+      "vocab": [
+        "Attrition",
+        "Verdun",
+        "Erich von Falkenhayn",
+        "Sir Douglas Haig",
+        "Battle of the Somme",
+        "Creeping barrage",
+        "Passchendaele",
+        "Mass casualties",
+        "Kaiser Wilhelm II",
+        "Alfred von Tirpitz",
+        "Admiral Jackie Fisher",
+        "Archduke Franz Ferdinand",
+        "Gavrilo Princip",
+        "Khudadad Khan",
+        "Walter Tull",
+        "Field Marshal Douglas Haig",
+        "Marshal Ferdinand Foch",
+        "Erich Ludendorff",
+        "President Woodrow Wilson",
+        "David Lloyd George",
+        "Edith Cavell",
+        "Dr Elsie Inglis",
+        "Vera Brittain",
+        "Siegfried Sassoon",
+        "Rosa Luxemburg"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "KT 4.3: War at Sea & the Gallipoli Campaign (1914–18)",
+      "enquiry": "How did Jutland, U-boat warfare, and the convoy system decide control of the seas?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that the Allied convoy system was the decisive factor winning the war at sea in 1917–18. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: 1916 German claim praising Jutland ship losses",
+            "Source B: 1917 summary highlighting tight North Sea blockade"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about the Battle of Jutland (1916)? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of the war at sea (1914–18). [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The British Naval Blockade",
+          "question": "How did the British naval blockade slowly strangle Germany?",
+          "digest": "Controlling North Sea exits with its superior Grand Fleet, Britain enforced a ruthless British naval blockade from August 1914. Royal Navy cruisers intercepted even neutral merchant vessels bound for German ports,…"
+        },
+        {
+          "step": 2,
+          "title": "Battle of Jutland: Tactical Draw vs Strategic Control",
+          "question": "Why did the Battle of Jutland leave Britain with strategic sea control?",
+          "digest": "On 31 May 1916, Admiral Jellicoe’s Grand Fleet clashed with Admiral Scheer’s High Seas Fleet in the Battle of Jutland , the war’s only major Dreadnought duel. Germany sank fourteen British ships killing 6,094 sailors…"
+        },
+        {
+          "step": 3,
+          "title": "German U-Boats & Sinking of the Lusitania",
+          "question": "How did the convoy system defeat Germany’s U-boat campaign?",
+          "digest": "Stealthy German U-boats hunted Allied merchant vessels carrying wheat and shells across the Atlantic. In May 1915, submarine U-20 torpedoed the passenger liner Lusitania off Ireland, killing 1,198 civilians including…"
+        },
+        {
+          "step": 4,
+          "title": "Unrestricted Submarine Warfare",
+          "question": "Why did Churchill launch the 1915 Gallipoli campaign against Ottoman forces?",
+          "digest": "Seeking to bypass Western Front deadlock, Winston Churchill launched the 1915 Gallipoli campaign against the Ottoman Empire. Allied planners aimed to force the narrow Dardanelles strait, knock Ottoman forces out of the…"
+        },
+        {
+          "step": 5,
+          "title": "The Allied Convoy System",
+          "question": "Why did Suvla Bay stall and force evacuation by January 1916?",
+          "digest": "Determined commander Mustafa Kemal rallied Ottoman defence along the steep cliffs, ordering soldiers not to retreat a single step. Fresh British landings at Suvla Bay in August 1915 stalled rapidly through hesitant…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Royal Navy Seaman’s Account of Jutland (June 1916)",
+          "provenance": "Adapted composite echoing letters of British Grand Fleet sailors after the Battle of Jutland, 1916.",
+          "summary": "Weak magazine flash protection caused British battlecruisers Queen Mary, Indefatigable, and Invincible to blow up rapidly."
+        },
+        {
+          "letter": "B",
+          "title": "British Newspaper Headline vs Real Outcome (June 1916)",
+          "provenance": "Summary contrasting early press reactions to Jutland with long-term naval control statistics.",
+          "summary": "A famous US journalist quipped that “the German fleet assaulted its jailer, then went back to jail.”"
+        },
+        {
+          "letter": "C",
+          "title": "Lusitania Survivor’s Testimony (May 1915)",
+          "provenance": "Adapted composite reflecting eyewitness accounts of civilians rescued after U-20 sank the Lusitania off Kinsale, 7 May…",
+          "summary": "The ship also quietly carried rifle cartridges inside its cargo hold."
+        },
+        {
+          "letter": "D",
+          "title": "German Admiral’s Argument for U-Boats (January 1917)",
+          "provenance": "Adapted summary of German Admiralty memo urging unrestricted submarine warfare, January 1917.",
+          "summary": "Two months later, the United States declared war on Germany on 6 April 1917."
+        },
+        {
+          "letter": "E",
+          "title": "Merchant Ship Losses Table (1917)",
+          "provenance": "Compiled Allied shipping statistics showing monthly tons sunk before and after May 1917 convoys.",
+          "summary": "Lloyd George personally pressed reluctant admirals to try escorted convoys."
+        }
+      ],
+      "vocab": [
+        "British naval blockade",
+        "Battle of Jutland",
+        "Strategic sea control",
+        "German U-boats",
+        "Lusitania",
+        "Unrestricted warfare",
+        "Allied convoy system",
+        "Depth charges",
+        "Kaiser Wilhelm II",
+        "Alfred von Tirpitz",
+        "Admiral Jackie Fisher",
+        "Archduke Franz Ferdinand",
+        "Gavrilo Princip",
+        "Khudadad Khan",
+        "Walter Tull",
+        "Field Marshal Douglas Haig",
+        "Marshal Ferdinand Foch",
+        "Erich Ludendorff",
+        "President Woodrow Wilson",
+        "David Lloyd George",
+        "Edith Cavell",
+        "Dr Elsie Inglis",
+        "Vera Brittain",
+        "Siegfried Sassoon",
+        "Rosa Luxemburg"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "KT 5.1: German Home Front, Blockade & Turnip Winter (1916–18)",
+      "enquiry": "How severely did the Allied blockade and Turnip Winter weaken Germany’s home front?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that collapsing morale on the German home front was the main reason Germany lost the war in 1918. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: March 1917 Imperial Press claim of willing sacrifice",
+            "Source B: January 1918 Berlin mother exposing hunger & anger"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about life on the German home front in 1917–18? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of hardship on the German home front (1916–18). [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Allied Naval Blockade & Severe Civilian Hunger",
+          "question": "Why did the Allied naval blockade hit German civilians so brutally?",
+          "digest": "Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea. Once Britain’s Allied naval blockade sealed North Sea lanes, cutting imports of grain, fats, coffee, and raw materials…"
+        },
+        {
+          "step": 2,
+          "title": "The Turnip Winter & Ersatz Food",
+          "question": "What made the Turnip Winter of 1916–17 so devastating?",
+          "digest": "Wet blight ruined Germany’s autumn 1916 potato harvest right before bitter winter frost locked fields solid. Across the infamous Turnip Winter of 1916–17, hungry families ate coarse cattle turnips boiled in thin soup,…"
+        },
+        {
+          "step": 3,
+          "title": "Coal Shortages & Rising Civilian Deaths",
+          "question": "How did coal shortages compound rising civilian deaths?",
+          "digest": "Conscripting skilled miners and seizing railway engines for army fronts caused crippling coal shortages across freezing German cities between 1916 and 1918. Apartments stayed unheated through sub-zero nights, gas lamps…"
+        },
+        {
+          "step": 4,
+          "title": "Wartime Strikes & Spanish Flu",
+          "question": "How did wartime strikes and Spanish flu push Germany toward collapse?",
+          "digest": "Growing fury at starvation, unfair black markets, and endless bloodshed exploded into massive wartime strikes . In January 1918, roughly one million German metal and munitions workers walked out across Berlin and…"
+        },
+        {
+          "step": 5,
+          "title": "Crumbling Trust in Kaiser Wilhelm II",
+          "question": "Why did Germans lose trust in Kaiser Wilhelm II by autumn 1918?",
+          "digest": "Tightly censored newspapers kept insisting Germany stood moments from glorious victory, even as honest soldiers’ letters home described empty kitchens and crumbling trenches. By 1917, Generals Hindenburg and Ludendorff…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "German Weekly Urban Food Rations (1918)",
+          "provenance": "Compiled historical estimates comparing official German weekly rations against pre-war norms.",
+          "summary": "Wealthy citizens bypassed low rations through illegal rural black-market trading."
+        },
+        {
+          "letter": "B",
+          "title": "Berlin Mother’s Diary During the Turnip Winter (January 1917)",
+          "provenance": "Adapted composite reflecting surviving civilian diaries written in Berlin during the 1916–1917 winter.",
+          "summary": "Rations dropped to roughly 1,000 calories per day in urban centres—below starvation thresholds."
+        },
+        {
+          "letter": "C",
+          "title": "German Medical Officer’s Report on Blockade Deaths (1918)",
+          "provenance": "Adapted summary reflecting official German Reich Health Office assessments of wartime malnutrition.",
+          "summary": "Severe malnutrition weakened German civilians across every year of the 1914–1918 war."
+        },
+        {
+          "letter": "D",
+          "title": "Berlin Munitions Striker’s Leaflet (January 1918)",
+          "provenance": "Adapted composite reflecting underground socialist demands during the January 1918 strikes.",
+          "summary": "Police and troops crushed the strikes harshly, drafting ringleaders straight to front-line trenches."
+        },
+        {
+          "letter": "E",
+          "title": "Soldiers’ Letter Contrasting Censorship & Reality (1918)",
+          "provenance": "Adapted composite echoing German letters sent home contradicting optimistic press claims, spring 1918.",
+          "summary": "Hindenburg and Ludendorff blamed politicians later through the false “stab-in-the-back” myth."
+        }
+      ],
+      "vocab": [
+        "Allied naval blockade",
+        "Turnip Winter",
+        "Ersatz food",
+        "Coal shortages",
+        "Civilian deaths",
+        "Wartime strikes",
+        "Spanish flu",
+        "Kaiser Wilhelm II",
+        "Alfred von Tirpitz",
+        "Admiral Jackie Fisher",
+        "Archduke Franz Ferdinand",
+        "Gavrilo Princip",
+        "Khudadad Khan",
+        "Walter Tull",
+        "Field Marshal Douglas Haig",
+        "Marshal Ferdinand Foch",
+        "Erich Ludendorff",
+        "President Woodrow Wilson",
+        "David Lloyd George",
+        "Edith Cavell",
+        "Dr Elsie Inglis",
+        "Vera Brittain",
+        "Siegfried Sassoon",
+        "Rosa Luxemburg",
+        "Tsar Nicholas II"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "KT 5.2: Russian Withdrawal & US Entry into the War (1917–18)",
+      "enquiry": "Why did US entry outweigh Russia’s withdrawal as a decisive turning point in 1917–18?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that US entry in April 1917 was the single most important reason for the defeat of Germany in 1918. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: April 1917 Wilson speech on U-boats & Zimmermann Telegram",
+            "Source B: Autumn 1917 German memo fearing US troops & wealth"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about US entry into the war in 1917? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of the 1917 turning points (Russian withdrawal and US entry). [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Consequences of the Bolshevik Revolution",
+          "question": "What were the military consequences of the November 1917 Bolshevik Revolution?",
+          "digest": "Three years of staggering Eastern Front losses—including early disasters at Tannenberg , the 1916 Brusilov Offensive, hunger, and frozen transport—shattered Tsarist Russia. After Tsar Nicholas II abdicated in March…"
+        },
+        {
+          "step": 2,
+          "title": "The Harsh Treaty of Brest-Litovsk",
+          "question": "Why did the March 1918 Treaty of Brest-Litovsk alarm Britain and France?",
+          "digest": "When Russian delegates stalled talks, German armies marched deeper into Russia, forcing Lenin to accept the punishing Treaty of Brest-Litovsk (March 1918) . Under its terms, Russia lost Ukraine, Poland, Finland, and the…"
+        },
+        {
+          "step": 3,
+          "title": "Why the USA Entered the War: U-Boats & Zimmermann",
+          "question": "Why did the United States enter the war in April 1917?",
+          "digest": "For nearly three years, President Woodrow Wilson kept the United States neutral—winning re-election in 1916 as the man who \"kept us out of war\". Yet two German actions in early 1917 destroyed American neutrality. First,…"
+        },
+        {
+          "step": 4,
+          "title": "Impact of US Entry: Finance, Supplies & Manpower",
+          "question": "How did American finance, supplies, and manpower boost the Allied war effort?",
+          "digest": "America’s impact was felt in money and factories months before its troops reached France. By April 1917, Britain was running out of dollars to pay for American steel and shells. Immediately, Washington extended billions…"
+        },
+        {
+          "step": 5,
+          "title": "The Strategic Race Between East and West",
+          "question": "Why did Russia’s exit and US entry leave Germany facing a narrow 1918 deadline?",
+          "digest": "By January 1918, the war hung on a dramatic race against time. Russia’s collapse gave Germany a brief edge on the Western Front—about 192 German divisions facing 178 tired Allied divisions—before America’s main army…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Lenin’s Bolshevik Decree on Peace (8 November 1917)",
+          "provenance": "Adapted from Vladimir Lenin’s Decree on Peace adopted by the Second All-Russian Congress of Soviets, 8 November 1917.",
+          "summary": "Exhausted Russian peasants and mutinous soldiers backed the Bolsheviks largely because Lenin promised an instant exit from a devastating war."
+        },
+        {
+          "letter": "B",
+          "title": "British War Cabinet Memo on US Financial Aid (Spring 1917)",
+          "provenance": "Adapted from British Treasury and War Cabinet assessments of Allied finances in early 1917.",
+          "summary": "British and French war production depended heavily on American steel, explosives, oil, and grain bought on credit."
+        },
+        {
+          "letter": "C",
+          "title": "Text of the Zimmermann Telegram (16 January 1917)",
+          "provenance": "Decoded telegram from German Foreign Secretary Arthur Zimmermann to the German Minister in Mexico, 16 January 1917.",
+          "summary": "British naval intelligence (Room 40) passed the decoded telegram to President Wilson in February 1917, persuading hesitant Midwestern and Western Americans to back war."
+        },
+        {
+          "letter": "D",
+          "title": "President Woodrow Wilson Asking Congress to Declare War (2 April 1917)",
+          "provenance": "Contemporary archival print depicting President Woodrow Wilson addressing a Joint Session of Congress, 2 April 1917.",
+          "summary": "President Woodrow Wilson addressing Congress on 2 April 1917 to request a declaration of war on Germany (\"The world must be made safe for democracy\") (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "American Doughboy Letter After Arriving in France (Summer 1918)",
+          "provenance": "Adapted from letters home written by American Expeditionary Forces soldiers arriving in France, summer 1918.",
+          "summary": "Even before all US divisions were battle-hardened, their visible arrival—10,000 fresh men per day—proved Germany could never outlast the Allies."
+        }
+      ],
+      "vocab": [
+        "Bolshevik Revolution",
+        "Treaty of Brest-Litovsk",
+        "Unrestricted submarine warfare",
+        "Zimmermann Telegram",
+        "Woodrow Wilson",
+        "Doughboys",
+        "Allied morale",
+        "Manpower",
+        "Kaiser Wilhelm II",
+        "Alfred von Tirpitz",
+        "Admiral Jackie Fisher",
+        "Archduke Franz Ferdinand",
+        "Gavrilo Princip",
+        "Khudadad Khan",
+        "Walter Tull",
+        "Field Marshal Douglas Haig",
+        "Marshal Ferdinand Foch",
+        "Erich Ludendorff",
+        "President Woodrow Wilson",
+        "David Lloyd George",
+        "Edith Cavell",
+        "Dr Elsie Inglis",
+        "Vera Brittain",
+        "Siegfried Sassoon",
+        "Rosa Luxemburg"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "KT 5.3: Spring Offensive & Allied Hundred Days (1918)",
+      "enquiry": "How did Germany’s Spring Offensive stall before the Hundred Days smashed its lines?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that the Hundred Days was the main reason Germany’s 1918 Spring Offensive failed. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: April 1918 German diary showing exhaustion & ration crisis",
+            "Source B: August 1918 Canadian tank report at Amiens"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about the fighting in 1918? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of the 1918 Spring Offensive and Allied Hundred Days. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Germany’s Gamble Using Eastern Troops",
+          "question": "Why did Ludendorff launch his huge gamble in March 1918?",
+          "digest": "Once Russia exited under Brest-Litovsk, nearly one million eastern German troops raced west by train. General Erich Ludendorff faced a brutal ticking clock: Germany had to shatter Britain and France before millions of…"
+        },
+        {
+          "step": 2,
+          "title": "Early Breakthroughs & Overstretched Bulges",
+          "question": "How far did Germany’s early breakthroughs advance?",
+          "digest": "Allied lines reeled backwards as German stormtroopers carved dramatic early breakthroughs up to forty miles deep across France. Troops reclaimed shattered Somme ground and bombarded Paris from afar with giant long-range…"
+        },
+        {
+          "step": 3,
+          "title": "Exhausted Supplies & American Reinforcements",
+          "question": "What halted Germany’s Spring Offensive by July 1918?",
+          "digest": "Starving German soldiers overran captured Allied depots stacked with wine, chocolate, tinned meat, and sturdy boots, halting to loot instead of chasing retreating foes. By July 1918, exhausted supplies and irreplaceable…"
+        },
+        {
+          "step": 4,
+          "title": "Allied Hundred Days: Tanks, Aircraft & Artillery",
+          "question": "How did Allied combined-arms tactics win the Hundred Days?",
+          "digest": "On 8 August 1918—branded the “Black Day of the German Army” by Ludendorff—Allies launched the Allied Hundred Days counter-offensive at Amiens. Unlike slow 1916 infantry walks, commanders orchestrated tight combined-arms…"
+        },
+        {
+          "step": 5,
+          "title": "Breaching the Hindenburg Line",
+          "question": "Why did breaking the Hindenburg Line break German resistance?",
+          "digest": "Germany threw remaining exhausted divisions into the massive concrete bunkers and flooded canals of the Hindenburg Line , trusting thick defences would stall Allied tanks before winter. Yet backed by tireless…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "German Infantryman Looting a Captured British Depot (April 1918)",
+          "provenance": "Adapted composite reflecting German diaries written during the March–April 1918 advance.",
+          "summary": "Stormtrooper units suffered massive casualties that Germany could no longer replace."
+        },
+        {
+          "letter": "B",
+          "title": "Ludendorff on the “Black Day” at Amiens (8 August 1918)",
+          "provenance": "Recorded wartime memoir reflection of German General Erich Ludendorff describing 8 August 1918.",
+          "summary": "Over 15,000 German soldiers surrendered on the very first day of the Battle of Amiens."
+        },
+        {
+          "letter": "C",
+          "title": "Marshal Ferdinand Foch’s Combined-Arms Order (August 1918)",
+          "provenance": "Summary of Allied supreme commander Marshal Foch’s relentless 1918 offensive strategy.",
+          "summary": "Unified command placed British, French, and US armies under one coordinated strategy in spring 1918."
+        },
+        {
+          "letter": "D",
+          "title": "British Tank Crew Log at Amiens (August 1918)",
+          "provenance": "Adapted summary reflecting British Whippet and Mark V tank reports during August 1918.",
+          "summary": "Over 500 Allied tanks assaulted German lines together on 8 August 1918."
+        },
+        {
+          "letter": "E",
+          "title": "Chinese Labour Corps Worker Near the Front (1918)",
+          "provenance": "Adapted composite reflecting experiences of nearly 100,000 Chinese Labour Corps workers serving behind Allied lines.",
+          "summary": "Britain and France recruited workers largely from Shandong province; thousands died from shells, mines, and flu."
+        }
+      ],
+      "vocab": [
+        "Spring Offensive",
+        "Stormtroopers",
+        "Operation Michael",
+        "Second Battle of the Marne",
+        "Allied Hundred Days",
+        "Ferdinand Foch",
+        "Hindenburg Line",
+        "Chinese Labour Corps",
+        "Kaiser Wilhelm II",
+        "Alfred von Tirpitz",
+        "Admiral Jackie Fisher",
+        "Archduke Franz Ferdinand",
+        "Gavrilo Princip",
+        "Khudadad Khan",
+        "Walter Tull",
+        "Field Marshal Douglas Haig",
+        "Marshal Ferdinand Foch",
+        "Erich Ludendorff",
+        "President Woodrow Wilson",
+        "David Lloyd George",
+        "Edith Cavell",
+        "Dr Elsie Inglis",
+        "Vera Brittain",
+        "Siegfried Sassoon",
+        "Rosa Luxemburg"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "KT 5.4: Kiel Mutiny, Abdication & Armistice (November 1918)",
+      "enquiry": "Why did Germany collapse politically and sign the Armistice on 11 November 1918?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that unrest on the home front forced Germany’s leaders to sign the Armistice in 1918. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: 4 November 1918 Kiel sailors’ leaflet demanding peace",
+            "Source B: Early November German High Command admitting lines broke"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about Germany’s surrender in November 1918? [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of Germany’s collapse and the November 1918 Armistice. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Collapse of Bulgaria, Ottomans & Austria-Hungary",
+          "question": "How did the collapse of Germany’s allies leave Berlin completely isolated?",
+          "digest": "Between September and early November 1918, Germany’s entire wartime coalition collapsed like dominoes. Exhausted Bulgaria surrendered first in late September, exposing Germany’s southern flank across the Balkans. One…"
+        },
+        {
+          "step": 2,
+          "title": "The Kiel Mutiny & Nationwide Revolution",
+          "question": "How did the Kiel Mutiny trigger nationwide revolution across Germany?",
+          "digest": "Sensing total defeat approached, German admirals secretly plotted a hopeless final suicide battle against Britain’s superior Royal Navy. Furious sailors at Wilhelmshaven and Kiel flatly refused to sail out and die for…"
+        },
+        {
+          "step": 3,
+          "title": "Abdication of Kaiser Wilhelm II",
+          "question": "Why did Kaiser Wilhelm II abdicate on 9 November 1918?",
+          "digest": "With strikes paralysing Berlin and senior army commanders admitting frontline troops would no longer obey imperial orders, the abdication of Kaiser Wilhelm II was announced on 9 November 1918. He crossed the border…"
+        },
+        {
+          "step": 4,
+          "title": "Armistice Signed at Compiègne",
+          "question": "What ended inside the railway carriage at Compiègne on 11 November 1918?",
+          "digest": "Inside Marshal Foch’s parked railway carriage in the Forest of Compiègne , German civilian delegates signed the 11 November 1918 Armistice shortly after 5:00 a.m. Taking effect at eleven o’clock that morning, artillery…"
+        },
+        {
+          "step": 5,
+          "title": "Silence, Grief & the End of the First World War",
+          "question": "What immediate legacy did the end of the First World War leave behind?",
+          "digest": "Church bells peeled joyfully across London, Paris, and New York while stunned soldiers climbed slowly out of shattered trenches without dodging shells. Yet victory stood beside quiet grief: roughly ten million soldiers…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "German Sailor’s Account of the Kiel Mutiny (November 1918)",
+          "provenance": "Adapted composite reflecting eyewitness testimonies of sailors refusing final sailing orders at Kiel, early November…",
+          "summary": "Red sailors’ councils spread nationwide by railway within seventy-two hours."
+        },
+        {
+          "letter": "B",
+          "title": "Official Abdication Notice in Berlin Newspaper (9 November 1918)",
+          "provenance": "Front page of Deutscher Reichsanzeiger, Berlin, Saturday 9 November 1918 (Evening), printing Chancellor Max von Baden’s…",
+          "summary": "Official Abdication Notice in Berlin Newspaper (9 November 1918)"
+        },
+        {
+          "letter": "C",
+          "title": "Main Military Terms of the Compiègne Armistice (11 November 1918)",
+          "provenance": "Summary list of immediate surrender clauses handed to Germany inside Marshal Foch’s railway carriage.",
+          "summary": "Notice Germany signed an armistice (ceasefire), though harsh terms practically ensured total defeat."
+        },
+        {
+          "letter": "D",
+          "title": "Allied Soldier Remembering 11 a.m., 11 November 1918",
+          "provenance": "Adapted composite echoing British and French front-line memories of the moment the guns stopped.",
+          "summary": "Sadly, soldiers continued dying right up until 10:59 a.m. on 11 November 1918."
+        },
+        {
+          "letter": "E",
+          "title": "German Civilian’s Reaction to Exile & Armistice (November 1918)",
+          "provenance": "Adapted composite reflecting diaries of ordinary German civilians relieved yet fearful in November 1918.",
+          "summary": "Germany signed the Armistice on 11 November 1918 facing uncertainty over final Allied peace terms."
+        }
+      ],
+      "vocab": [
+        "Bulgaria & Ottoman collapse",
+        "Austria-Hungary",
+        "Kiel Mutiny",
+        "Nationwide revolution",
+        "Abdication",
+        "Philipp Scheidemann",
+        "Compiègne",
+        "Armistice",
+        "Kaiser Wilhelm II",
+        "Alfred von Tirpitz",
+        "Admiral Jackie Fisher",
+        "Archduke Franz Ferdinand",
+        "Gavrilo Princip",
+        "Khudadad Khan",
+        "Walter Tull",
+        "Field Marshal Douglas Haig",
+        "Marshal Ferdinand Foch",
+        "Erich Ludendorff",
+        "President Woodrow Wilson",
+        "David Lloyd George",
+        "Edith Cavell",
+        "Dr Elsie Inglis",
+        "Vera Brittain",
+        "Siegfried Sassoon",
+        "Rosa Luxemburg"
+      ]
+    }
+  ]
+}

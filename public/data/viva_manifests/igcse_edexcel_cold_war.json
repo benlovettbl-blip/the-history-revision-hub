@@ -1,0 +1,1458 @@
+{
+  "unitId": "igcse_edexcel_cold_war",
+  "unitTitle": "A world divided: superpower relations, 1943–72",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "KT 1.1: Ideology & the Tehran Conference (1943)",
+      "enquiry": "Why did ideological differences strain the Grand Alliance even during the Second World War?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘Ideological differences were the main reason for tension between the USA and the Soviet Union between 1943 and 1945.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "The Tehran Conference (1943)",
+            "Rival aims of Truman and Stalin"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of ideological differences between capitalism and communism on superpower relations by 1945. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about the wartime alliance between the USA, Britain, and the Soviet Union in 1943? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Ideological Rivals in a Marriage of Convenience",
+          "question": "Why did capitalism and communism clash even during wartime?",
+          "digest": "When Hitler’s tanks rolled into the USSR in June 1941, Winston Churchill vowed that if Hitler invaded Hell, Britain would back the Devil. Until then, deep ideological differences had split Britain and the USA from…"
+        },
+        {
+          "step": 2,
+          "title": "The Tehran Conference & Early Compromises",
+          "question": "What did Roosevelt, Churchill, and Stalin agree at Tehran in 1943?",
+          "digest": "Under heavy security in Iran in November 1943, Churchill, Roosevelt, and Stalin sat round one table for the first time at the Tehran Conference . Roosevelt quietly sidestepped Churchill’s warnings, making winning…"
+        },
+        {
+          "step": 3,
+          "title": "The Yalta Conference at the Peak of Unity",
+          "question": "How did the Yalta Conference show brief Allied unity?",
+          "digest": "In February 1945, an exhausted Roosevelt and Churchill flew to Crimea for the Yalta Conference , knowing Red Army troops already held Poland. With Nazi collapse near, the three men drew lines to split defeated Germany…"
+        },
+        {
+          "step": 4,
+          "title": "New Leaders & Clashes at Potsdam",
+          "question": "Why did new leaders clash sharply at Potsdam in July 1945?",
+          "digest": "Five months later, delegates picked through bombed-out Berlin for July 1945 ’s Potsdam Conference . The faces around the table had changed. Roosevelt had died in April, putting blunt, anti-communist Harry S. Truman in…"
+        },
+        {
+          "step": 5,
+          "title": "Atomic Diplomacy & The End of Trust",
+          "question": "What impact did atomic diplomacy have on Allied trust?",
+          "digest": "At dawn on 16 July 1945, on the eve of Potsdam, a blinding flash lit the New Mexico desert as US scientists tested the first atomic bomb . Certain America no longer needed Red Army troops against Japan, Truman casually…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Signed Secret Yalta Agreement on Soviet Entry Against Japan (11 February 1945)",
+          "provenance": "Top Secret Tripartite Agreement, Yalta Conference, 11 February 1945 (Franklin D. Roosevelt Presidential Library / NARA).",
+          "summary": "Top Secret Yalta Far East Agreement signed by Stalin, Roosevelt, and Churchill on 11 February 1945, promising the USSR the Kuril Islands and southern Sakhalin if it entered the war against Japan."
+        },
+        {
+          "letter": "B",
+          "title": "The Big Three at the Yalta Conference, Crimea (February 1945)",
+          "provenance": "Official US Army Signal Corps photograph, Livadia Palace, Yalta, Crimea, February 1945 (National Archives / Public…",
+          "summary": "Prime Minister Winston Churchill, President Franklin D. Roosevelt, and Marshal Joseph Stalin seated in the Livadia Palace courtyard during the Yalta Conference, February 1945."
+        },
+        {
+          "letter": "C",
+          "title": "The Ruined Brandenburg Gate and Reichstag in Divided Berlin (1945)",
+          "provenance": "German Federal Archives (Bundesarchiv, Bild 183-M1015-331, photograph by Otto Donath, 1945).",
+          "summary": "The shell-damaged Brandenburg Gate and gutted Reichstag in central Berlin in 1945 (Bundesarchiv Bild 183-M1015-331), where four Allied occupation sectors met deep inside the Soviet zone."
+        },
+        {
+          "letter": "D",
+          "title": "President Harry S. Truman’s Potsdam Diary Entry (25 July 1945)",
+          "provenance": "Private diary entry written by US President Harry S. Truman during the Potsdam Conference, 25 July 1945 (Harry S.…",
+          "summary": "Written privately by Truman at Potsdam the day after he hinted to Stalin about a new weapon of unusual destructive force."
+        },
+        {
+          "letter": "E",
+          "title": "USAAF Aerial Photograph of the Atomic Mushroom Cloud over Hiroshima (6 August 1945)",
+          "provenance": "United States Army Air Forces photograph 58189 A.C., 6 August 1945 (US National Archives / Public Domain).",
+          "summary": "Official US Army Air Forces aerial photograph (58189 A.C.) showing the atomic cloud towering above Hiroshima on 6 August 1945."
+        }
+      ],
+      "vocab": [
+        "Grand Alliance",
+        "Capitalism",
+        "Communism",
+        "Second Front",
+        "Declaration on Liberated Europe",
+        "Reparations",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Winston Churchill",
+        "Franklin D. Roosevelt",
+        "George F. Kennan",
+        "Nikita Khrushchev",
+        "Imre Nagy",
+        "Dwight D. Eisenhower",
+        "John F. Kennedy",
+        "Fidel Castro",
+        "Alexander Dubček",
+        "Leonid Brezhnev",
+        "Richard Nixon",
+        "Mao Zedong",
+        "George C. Marshall",
+        "Walter Ulbricht",
+        "Gustáv Husák",
+        "Josip Broz Tito"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "KT 1.2: Yalta, Potsdam & Rival Aims of Truman and Stalin (1945)",
+      "enquiry": "How did Yalta, Potsdam, and leadership changes turn wartime allies into rivals in 1945?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘The atomic bomb was the main reason relations worsened between Yalta and Potsdam in 1945.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Leadership changes after Yalta",
+            "Soviet control over Poland"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of the Yalta and Potsdam conferences on Germany in 1945. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about relations at the Potsdam Conference in July 1945? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Ideological Differences & the Grand Alliance",
+          "question": "Why was the wartime Grand Alliance built on fragile foundations?",
+          "digest": "In April 1945, American and Soviet soldiers clasped hands across a ruined bridge on Germany’s River Elbe. Since 1941, Britain, the United States, and the Soviet Union had fought Nazi Germany together as the Grand…"
+        },
+        {
+          "step": 2,
+          "title": "The Yalta Conference & Allied Agreements",
+          "question": "What did the Big Three agree and dispute at Yalta in February 1945?",
+          "digest": "In February 1945 , as Allied armies closed in on Berlin, the Big Three met at the Yalta Conference in Soviet Crimea. Franklin D. Roosevelt, Winston Churchill, and Stalin needed unity to finish the war. Stalin pledged to…"
+        },
+        {
+          "step": 3,
+          "title": "From Yalta to Potsdam: Changing Faces",
+          "question": "Why had superpower relations soured before the Potsdam Conference opened?",
+          "digest": "Five dramatic months separated Yalta from the Potsdam Conference in July 1945 . Germany surrendered on 8 May 1945, removing the shared Nazi enemy that had kept the allies together. Meanwhile, the Soviet Red Army…"
+        },
+        {
+          "step": 4,
+          "title": "Potsdam Disputes Over Germany & Poland",
+          "question": "Why did Germany and Poland cause fierce arguments at Potsdam?",
+          "digest": "Meeting at Potsdam inside Cecilienhof Palace near Berlin, the leaders finalised four occupation zones in Germany —run by Britain, France, the USA, and the USSR. Berlin itself, lying deep inside the Soviet zone, was also…"
+        },
+        {
+          "step": 5,
+          "title": "Hiroshima, Nagasaki & Atomic Mistrust",
+          "question": "How did the atomic bombs of August 1945 damage superpower trust?",
+          "digest": "During the Potsdam talks, Truman casually told Stalin that America had tested a \"new weapon of unusual destructive force\". Stalin calmly wished him luck, though Soviet spies had already alerted Moscow. On 6 and 9 August…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Ruined Reichstag & Brandenburg Gate in Divided Berlin (July 1945)",
+          "provenance": "Archival press photograph of central Berlin following the May 1945 German surrender.",
+          "summary": "Shattered central Berlin in July 1945, shortly before Allied troops partitioned the ruined capital into four occupation zones (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Top Secret Yalta Far East Agreement (11 February 1945)",
+          "provenance": "Official typed treaty signed by Joseph Stalin, Franklin D. Roosevelt, and Winston Churchill at Yalta, 11 February 1945.",
+          "summary": "Top Secret Yalta agreement signed by Stalin, Roosevelt, and Churchill on 11 February 1945 (NARA / Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Winston Churchill’s Private Warning to Truman on Poland (May 1945)",
+          "provenance": "Adapted from a private telegram sent by Prime Minister Winston Churchill to President Harry Truman, 12 May 1945.",
+          "summary": "Ten months before his famous public speech in Fulton, Churchill was already begging Truman not to pull American troops back from central Europe too quickly."
+        },
+        {
+          "letter": "D",
+          "title": "Truman, Stalin and Molotov at Potsdam (July 1945)",
+          "provenance": "Official US Army Signal Corps photograph taken inside Cecilienhof Palace, Potsdam, July 1945.",
+          "summary": "James Byrnes, Harry Truman, Joseph Stalin, and Vyacheslav Molotov standing together on a balcony during the Potsdam Conference, July 1945 (NARA / Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Atomic Cloud Rising Over Nagasaki (9 August 1945)",
+          "provenance": "Official US Army Air Forces photograph taken from a B-29 observation aircraft over Nagasaki, 9 August 1945.",
+          "summary": "The atomic cloud rising above Nagasaki on 9 August 1945, three days after Hiroshima (USAAF / Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Capitalism",
+        "Communism",
+        "Grand Alliance",
+        "Yalta Conference",
+        "Potsdam Conference",
+        "Occupation zones",
+        "Reparations",
+        "Atomic bomb",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Winston Churchill",
+        "Franklin D. Roosevelt",
+        "George F. Kennan",
+        "Nikita Khrushchev",
+        "Imre Nagy",
+        "Dwight D. Eisenhower",
+        "John F. Kennedy",
+        "Fidel Castro",
+        "Alexander Dubček",
+        "Leonid Brezhnev",
+        "Richard Nixon",
+        "Mao Zedong",
+        "George C. Marshall",
+        "Walter Ulbricht",
+        "Gustáv Husák"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "KT 2.1: Soviet Satellite States, Iron Curtain Speech & Cominform (1945–49)",
+      "enquiry": "How did Stalin tighten control over Eastern Europe behind the Iron Curtain?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘Soviet satellite states were created mainly to protect the Soviet Union from future invasion.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Cominform and Comecon",
+            "Ideological expansion"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of the Iron Curtain speech (March 1946) on superpower relations. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about Soviet control of Eastern Europe between 1945 and 1948? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Churchill’s Iron Curtain Speech",
+          "question": "Why did Churchill’s March 1946 Iron Curtain speech mark a turning point?",
+          "digest": "On 5 March 1946 , former British Prime Minister Winston Churchill stepped onto a college stage in Fulton, Missouri, with President Truman sitting quietly behind him. Speaking to forty thousand listeners and global radio…"
+        },
+        {
+          "step": 2,
+          "title": "Soviet Expansion in Eastern Europe",
+          "question": "How did Stalin carry out Soviet expansion in Eastern Europe?",
+          "digest": "Churchill’s warning reflected rapid Soviet expansion in Eastern Europe . Determined never again to let invaders cross Soviet borders, Stalin used the occupying Red Army to build a buffer zone of obedient satellite…"
+        },
+        {
+          "step": 3,
+          "title": "The Czechoslovak Coup Completes the Bloc",
+          "question": "Why did the February 1948 Prague coup shock Western governments so deeply?",
+          "digest": "By early 1948, only one country east of Germany still kept genuine democratic freedom: Czechoslovakia. Unlike its neighbours, Czechoslovakia had held fair 1946 elections and hoped to bridge East and West. Yet when…"
+        },
+        {
+          "step": 4,
+          "title": "Mapping Europe’s Divided Spheres",
+          "question": "How did the map of Europe reflect both Soviet strength and hidden cracks by 1948?",
+          "digest": "Look at the map of Europe in 1948. Seven countries—East Germany, Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and Albania—formed a solid Soviet buffer of satellite states along Russia’s western border. To Stalin,…"
+        },
+        {
+          "step": 5,
+          "title": "Tito’s Yugoslavia: Split With Stalin",
+          "question": "Why did Tito’s Yugoslavia split with Stalin in June 1948?",
+          "digest": "That rebel was Marshal Josip Broz Tito of Tito’s Yugoslavia . During the Second World War, Tito’s Partisan guerrillas had defeated German occupiers largely themselves, winning huge popular backing without relying on the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Joseph Stalin’s Interview in Pravda Replying to Churchill (13 March 1946)",
+          "provenance": "Adapted from Joseph Stalin’s published reply to Churchill’s Fulton speech in the Soviet Communist Party newspaper…",
+          "summary": "Because Pravda was the official state newspaper, Stalin’s words aimed both to rally Soviet citizens behind military vigilance and warn Western leaders off interfering in Eastern Europe."
+        },
+        {
+          "letter": "B",
+          "title": "Soviet State Poster Glorifying Joseph Stalin (1946)",
+          "provenance": "Official Soviet state propaganda poster (Iskusstvo, 1946) bearing the Russian slogan: \"Long live our teacher, our…",
+          "summary": "1946 Soviet state propaganda poster hailing Stalin as \"our teacher, our father, our leader\" — part of the ideological cult that underpinned one-party rule across the Eastern Bloc (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "US Embassy Telegram Reporting the Prague Coup (26 February 1948)",
+          "provenance": "Adapted from a confidential US State Department cable from Prague to Washington, February 1948.",
+          "summary": "The Prague coup alarmed the US Congress, directly persuading hesitant lawmakers to approve billions of dollars for the Marshall Plan weeks later."
+        },
+        {
+          "letter": "D",
+          "title": "Inner-German Border Photograph: Mödlareuth Divided Village (July 1949)",
+          "provenance": "Documentary photograph taken by Otto Donath in the village of Mödlareuth on the Soviet–US zonal border, July 1949…",
+          "summary": "The divided village of Mödlareuth (“Little Berlin”) on the Soviet–US zonal boundary, July 1949 (Photo: Otto Donath, Bundesarchiv Bild 183-N0415-363, CC BY-SA 3.0 DE)."
+        },
+        {
+          "letter": "E",
+          "title": "Marshal Tito Rejects Soviet Demands (May 1948)",
+          "provenance": "Adapted from Josip Broz Tito’s official reply from Belgrade to Stalin and Molotov, spring 1948.",
+          "summary": "Tito’s defiance proved that not all communist states were Soviet puppets, encouraging the USA to quietly send economic aid to Yugoslavia after 1948."
+        }
+      ],
+      "vocab": [
+        "Iron Curtain",
+        "Satellite states",
+        "Salami tactics",
+        "Buffer zone",
+        "Prague coup",
+        "Titoism",
+        "Coalition",
+        "Purges",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Winston Churchill",
+        "Franklin D. Roosevelt",
+        "George F. Kennan",
+        "Nikita Khrushchev",
+        "Imre Nagy",
+        "Dwight D. Eisenhower",
+        "John F. Kennedy",
+        "Fidel Castro",
+        "Alexander Dubček",
+        "Leonid Brezhnev",
+        "Richard Nixon",
+        "Mao Zedong",
+        "George C. Marshall",
+        "Walter Ulbricht",
+        "Gustáv Husák"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "KT 2.2: The Truman Doctrine & Marshall Plan (1947–48)",
+      "enquiry": "How did US containment through the Truman Doctrine and Marshall Plan deepen Cold War division?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘The Marshall Plan was more important than the Truman Doctrine in deepening the Cold War between 1947 and 1949.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Cominform and Comecon",
+            "Economic recovery in Western Europe"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of the Truman Doctrine (March 1947) on Cold War tensions. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about the Marshall Plan announced by the USA in 1947? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Kennan’s Long Telegram & Britain’s Crisis",
+          "question": "What triggered America’s dramatic shift toward US containment in early 1947?",
+          "digest": "Before 1947, many Americans hoped to avoid permanent European alliances. Moods hardened in February 1946 when US diplomat George Kennan sent his famous Long Telegram from Moscow, warning Stalin sought expansion yet…"
+        },
+        {
+          "step": 2,
+          "title": "The Truman Doctrine & Global Containment",
+          "question": "What did the 1947 Truman Doctrine commit the United States to do?",
+          "digest": "On 12 March 1947 , President Truman addressed Congress to unveil the Truman Doctrine . He framed the world as a stark choice between \"free peoples\" and \"totalitarian regimes\". Truman declared it must be United States…"
+        },
+        {
+          "step": 3,
+          "title": "The Marshall Plan Rebuilds Western Europe",
+          "question": "Why did the United States launch the Marshall Plan in June 1947?",
+          "digest": "Truman knew soldiers alone could not defeat communism when Western Europe lay hungry and broke. In 1947, rationing, coal shortages, and bombed railways left millions unemployed in France and Italy, where powerful local…"
+        },
+        {
+          "step": 4,
+          "title": "Soviet Retaliation: Cominform & Comecon",
+          "question": "How did Stalin retaliate against the Truman Doctrine and Marshall Plan?",
+          "digest": "Viewing the Truman Doctrine and Marshall Aid as dangerous traps, Stalin saw a deadly risk: American inspectors would examine Soviet budgets and lure satellites toward Western trade. Denouncing the Marshall Plan as…"
+        },
+        {
+          "step": 5,
+          "title": "Impact on Berlin & Divided Europe",
+          "question": "How did the Marshall Plan deepen the Cold War inside Germany by 1948?",
+          "digest": "Nowhere did the Cold War clash between Marshall Aid and Soviet control cut sharper than inside divided Germany. Britain, France, and the USA merged their western zones economically and poured Marshall dollars into…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Clifford Berryman Cartoon on Aid to Greece & Turkey (April 1947)",
+          "provenance": "Political cartoon by Clifford Berryman published in the Washington Evening Star, 24 April 1947, following Senate…",
+          "summary": "Clifford Berryman political cartoon celebrating Senate approval of $400 million Truman Doctrine aid (NARA / Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Harry S. Truman’s Address to Congress (12 March 1947)",
+          "provenance": "Adapted from President Harry S. Truman’s Special Message to the US Congress, 12 March 1947.",
+          "summary": "Truman’s advisors told him to \"scare the hell out of the country\" so tax-cutting lawmakers would approve foreign aid."
+        },
+        {
+          "letter": "C",
+          "title": "George Marshall’s Speech at Harvard University (5 June 1947)",
+          "provenance": "Adapted from US Secretary of State George C. Marshall’s commencement address at Harvard University, 5 June 1947.",
+          "summary": "Notice how Marshall’s speech was pitched carefully to sound open to all European nations—including the USSR—even though Washington expected Stalin to refuse American oversight."
+        },
+        {
+          "letter": "D",
+          "title": "Founding Communiqué of Comecon (January 1949)",
+          "provenance": "Adapted from the official founding announcement published in Moscow upon the launch of Comecon, 25 January 1949.",
+          "summary": "In practice, Comecon forced Eastern European states to buy Soviet machinery and sell coal, grain, and uranium to Moscow at fixed prices."
+        },
+        {
+          "letter": "E",
+          "title": "Andrei Zhdanov’s \"Two Camps\" Speech Launching Cominform (September 1947)",
+          "provenance": "Adapted from senior Soviet official Andrei Zhdanov’s keynote speech at the founding conference of Cominform in Poland,…",
+          "summary": "Zhdanov’s speech laid down strict discipline for all European communists, triggering violent strikes across France and Italy in late 1947."
+        }
+      ],
+      "vocab": [
+        "Containment",
+        "Truman Doctrine",
+        "Marshall Plan",
+        "Isolationism",
+        "Dollar imperialism",
+        "Cominform",
+        "Comecon",
+        "Long Telegram",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Winston Churchill",
+        "Franklin D. Roosevelt",
+        "George F. Kennan",
+        "Nikita Khrushchev",
+        "Imre Nagy",
+        "Dwight D. Eisenhower",
+        "John F. Kennedy",
+        "Fidel Castro",
+        "Alexander Dubček",
+        "Leonid Brezhnev",
+        "Richard Nixon",
+        "Mao Zedong",
+        "George C. Marshall",
+        "Walter Ulbricht",
+        "Gustáv Husák"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "KT 2.3: The Berlin Blockade, Airlift & Formation of NATO (1948–49)",
+      "enquiry": "Why did Stalin blockade Berlin—and how did the Airlift and NATO reshape Europe?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘The formation of NATO (1949) was the most important consequence of the Berlin Crisis of 1948–49.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "The division of Germany into West and East",
+            "The prestige victory of the Berlin Airlift"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of the Berlin Blockade and Airlift (1948–49) on Europe. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about the Allied Berlin Airlift of 1948–49? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Bizonia, the Deutschmark & Stalin’s Blockade",
+          "question": "Why did Stalin launch the Berlin Blockade in June 1948?",
+          "digest": "By early 1948, Allied plans to govern Germany together had completely collapsed. Britain, France, and the United States united their western zones—first as Bizonia, then Trizonia—to revive German industry under the…"
+        },
+        {
+          "step": 2,
+          "title": "The Allied Berlin Airlift Defies the Siege",
+          "question": "How did the Allied Berlin Airlift defeat Stalin’s blockade without starting a war?",
+          "digest": "President Truman faced an agonising dilemma: breaking the blockade with armoured tanks risked sparking a Third World War, yet abandoning Berlin would wreck Western credibility. Truman turned to a bold third…"
+        },
+        {
+          "step": 3,
+          "title": "Why Stalin Could Not Break the Airlift",
+          "question": "Why did the Berlin Airlift prove a propaganda disaster for Stalin?",
+          "digest": "Why did Stalin back down after 324 days? Written 1945 agreements guaranteed three twenty-mile air corridors during the Berlin Airlift. Shooting down unarmed cargo aircraft carrying flour and children’s medicine would…"
+        },
+        {
+          "step": 4,
+          "title": "Division of Germany Into East & West",
+          "question": "How did the Berlin crisis cement the division of Germany in 1949?",
+          "digest": "The Berlin Blockade destroyed the last fragile dream of reuniting Germany peacefully. Convinced Stalin could never be trusted with control of the whole country, the Western Allies pressed ahead immediately with founding…"
+        },
+        {
+          "step": 5,
+          "title": "Formation of NATO & Armed Containment",
+          "question": "Why was the formation of NATO in April 1949 a major escalation?",
+          "digest": "Even while cargo planes still roared over Berlin, Western leaders forged a permanent shield against Soviet power. On 4 April 1949 , twelve nations—including the United States, Canada, Britain, and France—signed the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Soviet Military Announcement Beginning the Berlin Blockade (24 June 1948)",
+          "provenance": "Adapted from the official Soviet Military Administration bulletin issued in Berlin, 24 June 1948.",
+          "summary": "Because rail tracks and bridges were suddenly closed on the exact night West Berlin received new currency, nobody in Washington or London believed the repair story."
+        },
+        {
+          "letter": "B",
+          "title": "President Truman Signing the NATO Proclamation in the Oval Office (24 August 1949)",
+          "provenance": "Official White House photograph by Abbie Rowe of President Harry S. Truman signing the Presidential Proclamation…",
+          "summary": "President Truman seated at his White House Oval Office desk signing the proclamation bringing the North Atlantic Treaty into effect on 24 August 1949, flanked by Secretary of State Dean Acheson and Allied diplomats (NARA / Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Lieutenant Gail Halvorsen, \"The Candy Bomber\" (1948)",
+          "provenance": "Official US Air Force publicity photograph taken during Operation Little Vittles, 1948.",
+          "summary": "Lieutenant Gail Halvorsen tying miniature handkerchief parachutes to sweets for West Berlin children during the 1948–49 Airlift (USAF / Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Mayor Ernst Reuter’s Speech to 300,000 West Berliners (9 September 1948)",
+          "provenance": "Adapted from West Berlin Mayor Ernst Reuter’s speech outside the ruined Reichstag before 300,000 Berliners, 9 September…",
+          "summary": "Only around two per cent of West Berliners crossed over to take Soviet food supplies during the entire eleven-month siege."
+        },
+        {
+          "letter": "E",
+          "title": "Article 5 of the North Atlantic Treaty (4 April 1949)",
+          "provenance": "Adapted from Article 5 of the North Atlantic Treaty signed in Washington, D.C., 4 April 1949.",
+          "summary": "When West Germany later joined NATO in May 1955, Moscow answered immediately by founding the rival Warsaw Pact."
+        }
+      ],
+      "vocab": [
+        "Deutschmark",
+        "Berlin Blockade",
+        "Berlin Airlift",
+        "Air corridors",
+        "FRG",
+        "GDR",
+        "NATO",
+        "Article 5",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Winston Churchill",
+        "Franklin D. Roosevelt",
+        "George F. Kennan",
+        "Nikita Khrushchev",
+        "Imre Nagy",
+        "Dwight D. Eisenhower",
+        "John F. Kennedy",
+        "Fidel Castro",
+        "Alexander Dubček",
+        "Leonid Brezhnev",
+        "Richard Nixon",
+        "Mao Zedong",
+        "George C. Marshall",
+        "Walter Ulbricht",
+        "Gustáv Husák"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "KT 3.1: The Nuclear Arms Race, Khrushchev & Peaceful Coexistence",
+      "enquiry": "How did hydrogen bombs, rockets, and Khrushchev’s peaceful coexistence shape the 1950s?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘Khrushchev’s policy of peaceful coexistence genuinely reduced Cold War tensions in the 1950s.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "The nuclear arms race",
+            "The Hungarian Uprising (1956)"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of the nuclear arms race on superpower relations in the 1950s. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about the nuclear arms race during the 1950s? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Escalation of the Nuclear Arms Race",
+          "question": "How did the nuclear Arms Race escalate dramatically between 1949 and 1954?",
+          "digest": "For four years after Hiroshima, America relied on its nuclear monopoly to deter Soviet armies in Europe. That shield vanished in August 1949 when the USSR tested its first atomic bomb. Fear gripped Washington,…"
+        },
+        {
+          "step": 2,
+          "title": "Formation of the Warsaw Pact (1955)",
+          "question": "Why did Moscow announce the formation of the Warsaw Pact in May 1955?",
+          "digest": "By 1955, nuclear rivalry had hardened Europe’s military alliances too. Fearing Soviet tank superiority, Western leaders invited democratic West Germany (FRG) to rearm and join NATO on 6 May 1955. Having lost 27 million…"
+        },
+        {
+          "step": 3,
+          "title": "ICBMs, Polaris & Mutually Assured Destruction",
+          "question": "How did peaceful coexistence clash with Eisenhower’s New Look strategy?",
+          "digest": "Stalin’s death in March 1953 opened brief hopes of thawing rivalry. Emerging leader Nikita Khrushchev promoted peaceful coexistence —arguing communism and capitalism could compete economically without suicidal nuclear…"
+        },
+        {
+          "step": 4,
+          "title": "The Space Race: Sputnik & Yuri Gagarin",
+          "question": "Why did Sputnik (1957) and Yuri Gagarin (1961) shock the Western world?",
+          "digest": "Rocket science slashed nuclear warning times overnight. In August 1957, Moscow tested the first Intercontinental Ballistic Missile (ICBM) crossing continents in thirty minutes. Washington answered with Minuteman silos…"
+        },
+        {
+          "step": 5,
+          "title": "Kennedy’s Challenge & the Apollo Programme",
+          "question": "Why did peaceful coexistence fail to stop competition or 1956 unrest?",
+          "digest": "Despite friendly summit smiles at Geneva in 1955 and Eisenhower’s nuclear restraint pledges, peaceful coexistence never stopped fierce superpower competition. Both capitals poured tens of billions into hydrogen bombs,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Nuclear Test Photograph: Operation Upshot-Knothole, Shot Badger (18 April 1953)",
+          "provenance": "Official US Federal Government photograph taken by the Atomic Energy Commission / National Nuclear Security…",
+          "summary": "Operation Upshot-Knothole (Shot Badger, 23 kilotons), Nevada Proving Ground, 18 April 1953 (U.S. Department of Energy / NNSA — Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Preamble & Article 4 of the Warsaw Pact Treaty (14 May 1955)",
+          "provenance": "Adapted from the Treaty of Friendship, Cooperation and Mutual Assistance signed in Warsaw, 14 May 1955.",
+          "summary": "While West Germany’s entry into NATO alarmed Moscow genuinely, the Warsaw Pact also gave Soviet generals permanent legal cover to keep Red Army troops inside Hungary and Czechoslovakia."
+        },
+        {
+          "letter": "C",
+          "title": "US Titan II ICBM Inside Underground Launch Silo (1960s)",
+          "provenance": "Official US Air Force photograph of a Titan II ICBM silo, 1960s.",
+          "summary": "A US Titan II Intercontinental Ballistic Missile inside its hardened concrete launch silo (US Air Force / CC0)."
+        },
+        {
+          "letter": "D",
+          "title": "Portrait of Cosmonaut Yuri Gagarin in Soviet Air Force Dress Uniform (1961)",
+          "provenance": "Official Soviet publicity portrait of Yuri Gagarin wearing his Air Force dress uniform and Hero of the Soviet Union…",
+          "summary": "Yuri Gagarin smiling in his decorated Soviet Air Force dress uniform after becoming the first human in space on 12 April 1961 (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Surface Entrance of the York Royal Observer Corps Nuclear Bunker (Built 1961)",
+          "provenance": "Archival architectural record of the 1961 York Royal Observer Corps nuclear monitoring bunker.",
+          "summary": "Exterior surface entrance, radio mast, and grassy blast mound of the 1961 York Royal Observer Corps Cold War bunker built beside ordinary suburban housing to monitor nuclear fallout (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Arms Race",
+        "Hydrogen bomb",
+        "Warsaw Pact",
+        "ICBM",
+        "Polaris",
+        "MAD",
+        "Sputnik",
+        "Apollo programme",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Winston Churchill",
+        "Franklin D. Roosevelt",
+        "George F. Kennan",
+        "Nikita Khrushchev",
+        "Imre Nagy",
+        "Dwight D. Eisenhower",
+        "John F. Kennedy",
+        "Fidel Castro",
+        "Alexander Dubček",
+        "Leonid Brezhnev",
+        "Richard Nixon",
+        "Mao Zedong",
+        "George C. Marshall",
+        "Walter Ulbricht",
+        "Gustáv Husák"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "KT 3.2: The Warsaw Pact & Hungarian Uprising (1955–56)",
+      "enquiry": "Why did Soviet tanks crush Hungary’s 1956 uprising—and how did the West react?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘Hungary’s decision to leave the Warsaw Pact was the main reason Khrushchev invaded Hungary in 1956.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Khrushchev’s de-Stalinisation and control of Eastern Europe",
+            "International reaction and the Suez Crisis"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of the Hungarian Uprising (1956) on Cold War relations. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about the Soviet suppression of the Hungarian Uprising in November 1956? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Rákosi’s Terror & Khrushchev’s \"Secret Speech\"",
+          "question": "How did Rákosi’s rule and Khrushchev’s Secret Speech spark unrest?",
+          "digest": "Late-night knocks haunted Budapest homes after 1949 under harsh Stalinist boss Mátyás Rákosi , who bragged of being \" Stalin’s best pupil \". His ÁVH secret police jailed over 380,000 people, executed thousands, silenced…"
+        },
+        {
+          "step": 2,
+          "title": "Imre Nagy’s Reforms & Leaving the Warsaw Pact",
+          "question": "Why did Imre Nagy’s Warsaw Pact withdrawal alarm Moscow?",
+          "digest": "Hoping a trusted face would quiet Budapest’s gunfire, Khrushchev named reformer Imre Nagy Prime Minister on 24 October 1956 and pulled Soviet tanks out. At first Moscow watched warily. Within days, though, Nagy swept…"
+        },
+        {
+          "step": 3,
+          "title": "Operation Whirlwind: Khrushchev’s Tank Invasion",
+          "question": "What happened when Soviet tanks entered Budapest in 1956?",
+          "digest": "Khrushchev could stomach mild home reforms, yet letting Hungary leave the Warsaw Pact would split Moscow’s defensive shield across Poland, East Germany, and Czechoslovakia. Pressed hard by Kremlin hawks and Chinese…"
+        },
+        {
+          "step": 4,
+          "title": "Western Inaction, Suez & Cold War Consequences",
+          "question": "Why did Western powers fail to intervene during Hungary’s uprising?",
+          "digest": "Huddled round wireless sets in 1956, Budapest fighters listened to Radio Free Europe , trusting Western talk of rolling back communism. Rescue never arrived from the USA or Britain. Eisenhower dared not send troops…"
+        },
+        {
+          "step": 5,
+          "title": "János Kádár’s Repression & Nagy’s Execution",
+          "question": "How did János Kádár restore Soviet control after November 1956?",
+          "digest": "In the smoking streets of defeated Budapest, Khrushchev installed loyal Communist János Kádár to restore Kremlin rule. Kádár’s 15-point plan clamped one-party control back on Hungary inside the Warsaw Pact . Courts…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Nikita Khrushchev’s \"Secret Speech\" to the 20th Party Congress (25 February 1956)",
+          "provenance": "Extract from Nikita Khrushchev’s closed-session report (\"On the Cult of Personality and Its Consequences\") to the 20th…",
+          "summary": "Delivered behind closed doors in Moscow in February 1956, then leaked to Western intelligence and broadcast back into Eastern Europe."
+        },
+        {
+          "letter": "B",
+          "title": "Sixteen Points of the Hungarian University Students of Budapest (22 October 1956)",
+          "provenance": "Manifesto adopted by students of the Building Industry Technological University in Budapest on the eve of the uprising,…",
+          "summary": "Hungarian national flags with the Rákosi-era Soviet coat-of-arms cut out (\"the flag with the hole\") flying from Budapest balconies in October 1956 alongside the student manifesto demands."
+        },
+        {
+          "letter": "C",
+          "title": "Prime Minister Imre Nagy’s Final Radio Broadcast from Budapest (05:20 am, 4 November 1956)",
+          "provenance": "Live emergency broadcast by Hungarian Prime Minister Imre Nagy over Free Kossuth Radio, Budapest, 05:20 am, 4 November…",
+          "summary": "Broadcast from the Hungarian Parliament building as 1,000+ Soviet tanks entered Budapest at dawn on 4 November 1956."
+        },
+        {
+          "letter": "D",
+          "title": "Wrecked Soviet T-34-85 Tank Outside a Shell-Damaged Budapest Apartment Block (November 1956)",
+          "provenance": "Fortepan Hungarian Photographic Archive, Budapest street fighting, November 1956 (Wikimedia Commons / CC BY-SA 4.0).",
+          "summary": "A knocked-out Soviet T-34-85 tank in front of a shell-shattered apartment building in Budapest during the November 1956 street fighting."
+        },
+        {
+          "letter": "E",
+          "title": "Sputnik 1 — The World’s First Artificial Earth Satellite Launched by the USSR (4 October 1957)",
+          "provenance": "National Air and Space Museum, Smithsonian Institution / NASA Archive (Public Domain / CC).",
+          "summary": "Replica of the Soviet Sputnik 1 satellite launched into orbit atop an R-7 ICBM rocket on 4 October 1957, escalating superpower missile rivalry."
+        }
+      ],
+      "vocab": [
+        "De-Stalinisation",
+        "ÁVH",
+        "Imre Nagy",
+        "Operation Whirlwind",
+        "János Kádár",
+        "Suez Crisis",
+        "Warsaw Pact",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Winston Churchill",
+        "Franklin D. Roosevelt",
+        "George F. Kennan",
+        "Nikita Khrushchev",
+        "Dwight D. Eisenhower",
+        "John F. Kennedy",
+        "Fidel Castro",
+        "Alexander Dubček",
+        "Leonid Brezhnev",
+        "Richard Nixon",
+        "Mao Zedong",
+        "George C. Marshall",
+        "Walter Ulbricht",
+        "Gustáv Husák",
+        "Josip Broz Tito"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "KT 4.1: Berlin Ultimatum, Vienna Summit & Berlin Wall (1958–61)",
+      "enquiry": "Why did Khrushchev order the Berlin Wall built in August 1961?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘The East German refugee crisis was the main reason Khrushchev ordered the Berlin Wall to be built in 1961.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "The Berlin Ultimatum (1958)",
+            "The Vienna Summit (1961)"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of the construction of the Berlin Wall (August 1961) on superpower relations. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about the construction of the Berlin Wall in August 1961? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The East German Refugee Crisis & Brain Drain",
+          "question": "Why did millions of East Germans flee through Berlin before 1961?",
+          "digest": "Each morning through the 1950s, East Berliners bought cheap U-Bahn tickets, crossed openly into West Berlin’s bright shopfronts, and never rode home. Unpopular leader Walter Ulbricht forced low pay, collective farms,…"
+        },
+        {
+          "step": 2,
+          "title": "Geneva, Camp David & The U-2 Crisis",
+          "question": "How did the 1960 U-2 crisis wreck superpower diplomacy?",
+          "digest": "Neither power wanted nuclear war over Berlin, opening two years of summit meetings from 1959 to 1961. Ministers made zero deal at Geneva in May 1959. Yet warm fireside talks at Eisenhower’s September 1959 Camp David…"
+        },
+        {
+          "step": 3,
+          "title": "Kennedy & Khrushchev at the Vienna Summit",
+          "question": "What happened when Kennedy and Khrushchev met in Vienna?",
+          "digest": "In June 1961, newly elected 44-year-old John F. Kennedy stepped into Vienna still bruised from America’s April Bay of Pigs fiasco in Cuba. Guessing the young president would fold under pressure, Khrushchev shouted…"
+        },
+        {
+          "step": 4,
+          "title": "Construction of the Berlin Wall & Checkpoint Charlie",
+          "question": "Why did East Germany build the Berlin Wall in August 1961?",
+          "digest": "After 40,000 fled in twelve days of August 1961, Ulbricht begged Khrushchev to act. Both gambled that sealing East Berlin, sparing West Berlin itself, would stop the flight without war. Past midnight on 13 August 1961,…"
+        },
+        {
+          "step": 5,
+          "title": "Impact on Superpower Relations & Kennedy in Berlin",
+          "question": "How did Kennedy respond to the Berlin Wall in 1963?",
+          "digest": "Strangely, concrete settled US–Soviet relations by ending Berlin as an instant spark for nuclear war. Sealing East Berlin stopped the \"brain drain\", calmed the GDR, and let Khrushchev drop his 1958 deadline. Relieved…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Nikita Khrushchev’s Berlin Ultimatum Note to the Western Powers (27 November 1958)",
+          "provenance": "Official Soviet diplomatic note delivered by Premier Nikita Khrushchev to the governments of the United States,…",
+          "summary": "Delivered to Washington, London, and Paris in November 1958 as East Germany’s skilled workforce drained rapidly through West Berlin."
+        },
+        {
+          "letter": "B",
+          "title": "President John F. Kennedy’s Private Reflection After the Vienna Summit (4 June 1961)",
+          "provenance": "President John F. Kennedy speaking privately to New York Times columnist James Reston at the US Embassy in Vienna…",
+          "summary": "Spoken candidly by Kennedy ten minutes after leaving his bruising Vienna talks where Khrushchev renewed the six-month Berlin Ultimatum."
+        },
+        {
+          "letter": "C",
+          "title": "West Berlin Mayor Willy Brandt’s Urgent Letter to President Kennedy (16 August 1961)",
+          "provenance": "Confidential letter sent by Governing Mayor of West Berlin Willy Brandt to US President John F. Kennedy, 16 August…",
+          "summary": "Written three days after 13 August 1961, when shocked West Berliners initially felt abandoned by Washington’s calm military response."
+        },
+        {
+          "letter": "D",
+          "title": "US and Soviet Tanks Facing Off at Checkpoint Charlie, Berlin (27 October 1961)",
+          "provenance": "US Army Signal Corps photograph, Friedrichstrasse (Checkpoint Charlie), Berlin, 27 October 1961 (US National Archives /…",
+          "summary": "US Army M48 Patton tanks (foreground) facing Soviet T-55 tanks across the Friedrichstrasse sector line at Checkpoint Charlie on 27–28 October 1961."
+        },
+        {
+          "letter": "E",
+          "title": "President Kennedy’s Motorcade Cheered Through West Berlin (26 June 1963)",
+          "provenance": "White House / German Federal Press Office photograph, West Berlin, 26 June 1963 (John F. Kennedy Presidential Library /…",
+          "summary": "Hundreds of thousands of West Berliners shower confetti over President John F. Kennedy’s motorcade alongside Mayor Willy Brandt and Chancellor Konrad Adenauer on 26 June 1963."
+        }
+      ],
+      "vocab": [
+        "Brain Drain",
+        "Berlin Ultimatum",
+        "Camp David Summit",
+        "U-2 Incident",
+        "Vienna Summit",
+        "Berlin Wall",
+        "Checkpoint Charlie",
+        "Ich bin ein Berliner",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Winston Churchill",
+        "Franklin D. Roosevelt",
+        "George F. Kennan",
+        "Nikita Khrushchev",
+        "Imre Nagy",
+        "Dwight D. Eisenhower",
+        "John F. Kennedy",
+        "Fidel Castro",
+        "Alexander Dubček",
+        "Leonid Brezhnev",
+        "Richard Nixon",
+        "Mao Zedong",
+        "George C. Marshall",
+        "Walter Ulbricht",
+        "Gustáv Husák"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "KT 4.2: Castro, Bay of Pigs & Cuban Missile Crisis (1959–62)",
+      "enquiry": "How close did the Cuban Missile Crisis bring nuclear war—and why did peace hold?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘The secret US missile deal was the main reason the Cuban Missile Crisis ended peacefully in 1962.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Kennedy’s naval quarantine",
+            "The Hotline and Test Ban Treaty"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of the Bay of Pigs invasion (April 1961) on Cold War relations. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about the Cuban Missile Crisis during October 1962? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Cuban Revolution & Castro’s Shift Toward Moscow",
+          "question": "Why did Castro turn from Washington toward the Soviet Union?",
+          "digest": "Ninety miles off Florida, US banks and sugar firms treated Cuba as their backyard under corrupt ruler Fulgencio Batista . That ended in January 1959. Bearded rebels led by Fidel Castro and Che Guevara rode into Havana…"
+        },
+        {
+          "step": 2,
+          "title": "The Bay of Pigs Invasion & Soviet Missiles",
+          "question": "What triggered Khrushchev to place Soviet missiles in Cuba?",
+          "digest": "Before dawn on 17 April 1961, 1,400 CIA-trained Cuban exiles (Brigade 2506) waded ashore onto Cuba’s Bay of Pigs under a covert plot inherited from Eisenhower. Kennedy had hoped exiles would spark a revolt without US…"
+        },
+        {
+          "step": 3,
+          "title": "U-2 Discovery & Kennedy’s Naval Quarantine",
+          "question": "How did Kennedy’s naval quarantine halt Soviet ships safely?",
+          "digest": "Over breakfast on 16 October 1962, aides laid U-2 spy photos from two days before on Kennedy’s desk. Soviet nuclear launch pads sat at San Cristóbal, sparking the Cuban Missile Crisis . Calling his top team, ExComm,…"
+        },
+        {
+          "step": 4,
+          "title": "The Thirteen Days Climax & Secret Turkey Deal",
+          "question": "Why did the crisis end peacefully on 28 October 1962?",
+          "digest": "Relief lasted hours because Soviet crews already on Cuba worked frantically to arm their pads. On 26 October, Khrushchev sent a worried note offering to pull missiles home if America vowed never to invade Cuba. Next…"
+        },
+        {
+          "step": 5,
+          "title": "The Hotline, Nuclear Treaties & Long-Term Consequences",
+          "question": "What new nuclear safeguards followed the Cuban Missile Crisis?",
+          "digest": "Having stared into nuclear war during the 1962 Cuban Missile Crisis, both capitals built safer crisis rails. In June 1963, engineers opened a direct Moscow–Washington \" hotline \" link so leaders could speak fast. That…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Cuban Revolutionary Leader Fidel Castro Speaking in Washington, D.C. (April 1959)",
+          "provenance": "Library of Congress / U.S. News & World Report Magazine Photograph Collection (Warren K. Leffler, April 1959, Public…",
+          "summary": "Fidel Castro addressing reporters during an unofficial goodwill visit to Washington, D.C. in April 1959, three months after toppling Fulgencio Batista."
+        },
+        {
+          "letter": "B",
+          "title": "US Navy P-2H Neptune Patrol Aircraft Intercepting a Soviet Freighter During the Quarantine (October 1962)",
+          "provenance": "Official United States Navy photograph, Atlantic Quarantine Zone, October 1962 (US Naval History and Heritage Command /…",
+          "summary": "A US Navy VP-18 P-2H Neptune aircraft shadowing the Soviet freighter Okhotsk at sea while enforcing Kennedy’s 500-mile naval quarantine around Cuba, October 1962."
+        },
+        {
+          "letter": "C",
+          "title": "Declassified USAF U-2 Reconnaissance Photograph of San Cristóbal Missile Site, Cuba (14 October 1962)",
+          "provenance": "United States Air Force / CIA National Photographic Interpretation Center (NPIC), 14 October 1962 (John F. Kennedy…",
+          "summary": "Declassified USAF U-2 surveillance plate (\"MRBM FIELD LAUNCH SITE, SAN CRISTOBAL NO 1, 14 OCTOBER 1962\") identifying eight Soviet R-12 nuclear missile trailers and launcher equipment."
+        },
+        {
+          "letter": "D",
+          "title": "Nikita Khrushchev’s First Urgent Letter to President Kennedy (26 October 1962)",
+          "provenance": "Confidential personal message transmitted from Soviet Premier Nikita Khrushchev to US President John F. Kennedy on the…",
+          "summary": "Sent via slow teletype channels on 26 October 1962—delays that directly inspired the June 1963 Moscow–Washington \"hotline\"."
+        },
+        {
+          "letter": "E",
+          "title": "Preamble & Article I of the Limited Test Ban Treaty Signed in Moscow (5 August 1963)",
+          "provenance": "Treaty Banning Nuclear Weapon Tests in the Atmosphere, in Outer Space and Under Water, signed in Moscow by the United…",
+          "summary": "Signed in Moscow on 5 August 1963, two months after the direct Moscow–Washington \"hotline\" was agreed in June 1963."
+        }
+      ],
+      "vocab": [
+        "Cuban Revolution",
+        "Bay of Pigs",
+        "ExComm",
+        "Naval Quarantine",
+        "Hotline",
+        "Limited Test Ban Treaty",
+        "Outer Space Treaty",
+        "Nuclear Non-Proliferation Treaty",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Winston Churchill",
+        "Franklin D. Roosevelt",
+        "George F. Kennan",
+        "Nikita Khrushchev",
+        "Imre Nagy",
+        "Dwight D. Eisenhower",
+        "John F. Kennedy",
+        "Fidel Castro",
+        "Alexander Dubček",
+        "Leonid Brezhnev",
+        "Richard Nixon",
+        "Mao Zedong",
+        "George C. Marshall",
+        "Walter Ulbricht",
+        "Gustáv Husák"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "KT 4.3: Prague Spring, Soviet Invasion & Brezhnev Doctrine (1968)",
+      "enquiry": "Why did the Warsaw Pact crush Czechoslovakia’s Prague Spring—and what changed afterwards?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘The Brezhnev Doctrine was the most important consequence of the Prague Spring of 1968.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Normalisation under Gustáv Husák",
+            "Splits in world communism and Western reaction"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of the Soviet invasion of Czechoslovakia (August 1968) on the Cold War. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about the Prague Spring and Warsaw Pact invasion of Czechoslovakia in 1968? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Economic Failure & Rise of Alexander Dubček",
+          "question": "Why was Alexander Dubček chosen to replace Antonín Novotný in January 1968?",
+          "digest": "Before communism, Czechoslovakia had boasted Central Europe’s strongest factories and proud democratic traditions. Yet twenty years of rigid Moscow-style central planning under harsh Stalinist leader Antonín Novotný had…"
+        },
+        {
+          "step": 2,
+          "title": "‘Socialism with a Human Face’ & the Prague Spring",
+          "question": "What were Dubček’s 1968 reforms (‘socialism with a human face’)?",
+          "digest": "Careful not to repeat Hungary’s 1956 walkout, Dubček stressed Czechoslovakia would stay inside the Warsaw Pact. Yet his April 1968 Prague Spring reforms promised ‘socialism with a human face’ , ending state censorship…"
+        },
+        {
+          "step": 3,
+          "title": "The Warsaw Pact Invasion (August 1968)",
+          "question": "How did the August 1968 Warsaw Pact invasion crush Dubček’s reforms?",
+          "digest": "After warnings failed to restore censorship, Brezhnev launched the Warsaw Pact invasion (August 1968) . Five hundred thousand troops from the USSR, Poland, Hungary, and Bulgaria crossed Czech borders late on 20 August,…"
+        },
+        {
+          "step": 4,
+          "title": "The Brezhnev Doctrine & \"Normalisation\"",
+          "question": "What was the Brezhnev Doctrine announced in November 1968?",
+          "digest": "To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping rule in November 1968: the Brezhnev Doctrine . Speaking in Warsaw, he warned that turning any socialist state toward…"
+        },
+        {
+          "step": 5,
+          "title": "Impact of the Invasion on Global Cold War Relations",
+          "question": "How did the August 1968 invasion affect global Cold War relations?",
+          "digest": "Western reaction followed the grim 1956 Hungarian pattern. Bogged down in the Vietnam War, US President Lyndon Johnson refused to risk nuclear combat inside Moscow’s sphere. He denounced the August 1968 attack at the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "The Czechoslovak Communist Party’s Action Programme (5 April 1968)",
+          "provenance": "Adapted from the official Action Programme published by Alexander Dubček’s Czechoslovak Communist Party, 5 April 1968.",
+          "summary": "Notice that unlike Hungary in 1956, Dubček never questioned Warsaw Pact membership, proving Moscow invaded over political reform itself."
+        },
+        {
+          "letter": "B",
+          "title": "Ludvík Vaculík’s \"Two Thousand Words\" Manifesto (27 June 1968)",
+          "provenance": "Adapted from writer Ludvík Vaculík’s democratic manifesto signed by seventy prominent Czechoslovak citizens and…",
+          "summary": "Soviet hardliners used the Two Thousand Words manifesto as proof of \"counter-revolution\" during summer negotiations with Dubček."
+        },
+        {
+          "letter": "C",
+          "title": "Unarmed Czech Protesters With National Flag Beside Burning Soviet Vehicle (August 1968)",
+          "provenance": "Contemporary press photograph taken in central Prague during resistance against the Warsaw Pact invasion, August 1968.",
+          "summary": "Unarmed Czechoslovak demonstrators carrying their national flag past a burning Soviet military vehicle in Prague, August 1968 (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Leonid Brezhnev Explains the \"Brezhnev Doctrine\" in Warsaw (12 November 1968)",
+          "provenance": "Adapted from Soviet General Secretary Leonid Brezhnev’s speech to the Fifth Congress of the Polish United Workers’…",
+          "summary": "Unlike Khrushchev’s earlier willingness to tolerate different national paths after 1956, the Brezhnev Doctrine hardened Moscow’s grip for two decades."
+        },
+        {
+          "letter": "E",
+          "title": "Romanian Leader Nicolae Ceaușescu Condemning the Invasion in Bucharest (21 August 1968)",
+          "provenance": "Official Romanian press photograph from Republic Square, Bucharest, 21 August 1968.",
+          "summary": "Romania’s communist ruler Nicolae Ceaușescu addressing over 100,000 citizens in Bucharest on 21 August 1968 to denounce the Prague invasion (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Alexander Dubček",
+        "Prague Spring",
+        "Socialism with a human face",
+        "Action Programme",
+        "Two Thousand Words",
+        "Warsaw Pact invasion",
+        "Brezhnev Doctrine",
+        "Normalisation",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Winston Churchill",
+        "Franklin D. Roosevelt",
+        "George F. Kennan",
+        "Nikita Khrushchev",
+        "Imre Nagy",
+        "Dwight D. Eisenhower",
+        "John F. Kennedy",
+        "Fidel Castro",
+        "Leonid Brezhnev",
+        "Richard Nixon",
+        "Mao Zedong",
+        "George C. Marshall",
+        "Walter Ulbricht",
+        "Gustáv Husák",
+        "Josip Broz Tito"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "KT 5.1: The Thaw & Pressures Behind Détente (1963–71)",
+      "enquiry": "How did the Hotline, Test Ban Treaty, and Non-Proliferation Treaty lower nuclear risk after Cuba?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘The Hotline (1963) was the most important step towards reducing superpower tension between 1963 and 1968.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "The Partial Test Ban Treaty (1963)",
+            "The Nuclear Non-Proliferation Treaty (1968)"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of the Test Ban Treaty (1963) and Non-Proliferation Treaty (1968) on Cold War relations. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about the Thaw agreements between 1963 and 1968? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Hotline, Test Ban Treaty & Early Thaw",
+          "question": "How did the Hotline and Test Ban Treaty lower nuclear risk in 1963?",
+          "digest": "Deeply shaken after staring into nuclear extinction during October 1962’s Cuban Missile Crisis, Kennedy and Khrushchev sought practical safety rails to stop accidental war. In June 1963, engineers activated a direct…"
+        },
+        {
+          "step": 2,
+          "title": "Nuclear Non-Proliferation Treaty (1968)",
+          "question": "Why did superpowers sign the 1968 Nuclear Non-Proliferation Treaty?",
+          "digest": "Building cautiously on 1963’s thaw, diplomats forged two further global safeguards. The January 1967 Outer Space Treaty barred nations from placing nuclear weapons in Earth orbit or claiming the Moon for military…"
+        },
+        {
+          "step": 3,
+          "title": "Reasons for Détente: Economic Strain, Vietnam & China",
+          "question": "How did nuclear parity and Apollo 8 boost demand for arms caps?",
+          "digest": "By the late 1960s, changing military arithmetic pushed both superpowers steadily toward talks. Decades of costly missile spending had delivered rough nuclear parity , meaning neither America nor the USSR could wipe out…"
+        },
+        {
+          "step": 4,
+          "title": "Ostpolitik & the Logic of Superpower Parity",
+          "question": "Why did Vietnam costs and Soviet farm shortages push leaders toward talks?",
+          "digest": "Hard domestic pressures pushed leaders harder than idealism. The United States was bleeding money, unity, and global trust inside the Vietnam War , paying $150 billion while losing 58,000 lives and facing surging…"
+        },
+        {
+          "step": 5,
+          "title": "SALT I & the May 1972 Moscow Summit",
+          "question": "How did the Sino-Soviet split unlock triangular diplomacy by 1971?",
+          "digest": "One decisive geopolitical crack unlocked dramatic diplomacy after 1969: the bitter Sino-Soviet split . Once communist allies, the USSR and Mao’s China clashed violently along their Asian river border, leaving Moscow…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Poet Natalya Gorbanevskaya’s Account of the Red Square Protest (25 August 1968)",
+          "provenance": "Adapted from dissident poet Natalya Gorbanevskaya’s samizdat account of the seven-person demonstration in Moscow on 25…",
+          "summary": "Gorbanevskaya pushed her baby in a pram to Red Square alongside six friends; her underground newsletter Chronicle of Current Events tracked human rights abuses."
+        },
+        {
+          "letter": "B",
+          "title": "Soviet Dissident Author Aleksandr Solzhenitsyn (1970 Nobel Prize Laureate)",
+          "provenance": "Archival portrait of Soviet dissident writer Aleksandr Solzhenitsyn, banned in the USSR despite winning the 1970 Nobel…",
+          "summary": "Aleksandr Solzhenitsyn, whose samizdat novels exposed Soviet prison camps and won the 1970 Nobel Prize for Literature (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "President Nixon and Adviser Henry Kissinger Planning Détente at Camp David (1972)",
+          "provenance": "Official White House photograph of President Richard Nixon and Henry Kissinger at Camp David, 1972.",
+          "summary": "Richard Nixon and Henry Kissinger strategising on foreign policy at Camp David in 1972 before the Moscow SALT I summit (White House / Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Apollo 8 \"Earthrise\" Photograph From Lunar Orbit (24 December 1968)",
+          "provenance": "Official NASA photograph taken by astronaut William Anders aboard Apollo 8 orbiting the Moon, 24 December 1968.",
+          "summary": "Apollo 8’s iconic \"Earthrise\" photograph captured on 24 December 1968, illustrating a single shared planet amid Cold War nuclear danger (NASA / Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "US–Soviet Joint Basic Principles Signed in Moscow (29 May 1972)",
+          "provenance": "Adapted from the \"Basic Principles of Relations\" statement signed by President Richard Nixon and General Secretary…",
+          "summary": "Notice how America’s first serving president in Moscow now endorsed the exact phrase \"peaceful coexistence\" Khrushchev had used in 1956."
+        }
+      ],
+      "vocab": [
+        "Détente",
+        "Dissidents",
+        "Samizdat",
+        "Andrei Sakharov",
+        "Nuclear parity",
+        "Ostpolitik",
+        "SALT I",
+        "ABM Treaty",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Winston Churchill",
+        "Franklin D. Roosevelt",
+        "George F. Kennan",
+        "Nikita Khrushchev",
+        "Imre Nagy",
+        "Dwight D. Eisenhower",
+        "John F. Kennedy",
+        "Fidel Castro",
+        "Alexander Dubček",
+        "Leonid Brezhnev",
+        "Richard Nixon",
+        "Mao Zedong",
+        "George C. Marshall",
+        "Walter Ulbricht",
+        "Gustáv Husák"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "KT 5.2: Ostpolitik, China & SALT 1 (1969–72)",
+      "enquiry": "Why did Nixon visit China and sign SALT 1 with Brezhnev in 1972?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘SALT 1 (1972) was the main achievement of Détente between 1969 and 1972.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Nixon’s visit to China (1972)",
+            "Economic and political pressures behind Détente"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of Nixon’s visit to China (February 1972) on superpower relations. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about Détente and the 1972 summit signing of SALT 1? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Superpower Pressures Behind Détente",
+          "question": "Why did both superpowers feel pressure toward Détente by 1970?",
+          "digest": "Before Washington and Moscow shook hands in 1972, European borders had to cool down. From 1969, West German Chancellor Willy Brandt championed Ostpolitik , pursuing warmer trade and diplomatic ties with communist…"
+        },
+        {
+          "step": 2,
+          "title": "The Moscow Summit & SALT 1 Agreements",
+          "question": "Why did Nixon’s February 1972 China visit push Brezhnev toward talks?",
+          "digest": "On 21 February 1972, President Richard Nixon stunned the entire world by landing in Beijing—ending twenty-two years of frozen hostility with communist China. Touring the Great Wall and meeting Chairman Mao Zedong ,…"
+        },
+        {
+          "step": 3,
+          "title": "Ostpolitik & European Relaxation (1969–72)",
+          "question": "What did the May 1972 SALT 1 and ABM treaties restrict?",
+          "digest": "In May 1972, Nixon became the first serving American president ever to visit Moscow. Inside the gilded Kremlin hall, Nixon and Brezhnev signed the historic SALT 1 agreements—the first treaties directly limiting…"
+        },
+        {
+          "step": 4,
+          "title": "Nixon’s Visit to China (February 1972)",
+          "question": "How did the Basic Principles Agreement and trade calm superpower ties?",
+          "digest": "Alongside nuclear limits, Nixon and Brezhnev signed the symbolic Basic Principles Agreement on 29 May 1972. Both powers pledged to negotiate disputes calmly, avoid dangerous military confrontations, and treat one…"
+        },
+        {
+          "step": 5,
+          "title": "Limits & Significance of Détente by 1972",
+          "question": "What limits remained despite the 1972 SALT 1 agreements?",
+          "digest": "Yet serious cracks lurked beneath May 1972’s smiling photographs. Above all, SALT 1 froze missile launcher tubes rather than total nuclear warheads. Single rockets carrying multiple warheads—known as MIRVs —stayed…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Official White House Portrait of US President Richard Nixon (c. 1971)",
+          "provenance": "Official White House presidential portrait of Richard M. Nixon, c. 1971 (Richard Nixon Presidential Library / NARA,…",
+          "summary": "US President Richard Nixon (1969–74), lifelong anti-communist Republican who visited both Beijing (February 1972) and Moscow (May 1972) to launch superpower Détente."
+        },
+        {
+          "letter": "B",
+          "title": "Extract from the Anti-Ballistic Missile (ABM) Treaty & Interim Agreement (SALT 1, 26 May 1972)",
+          "provenance": "Bilateral Strategic Arms Limitation Talks (SALT 1) treaties signed by Richard Nixon and Leonid Brezhnev in Moscow, 26…",
+          "summary": "Signed at the Moscow Summit on 26 May 1972 after two and a half years of complex technical negotiations."
+        },
+        {
+          "letter": "C",
+          "title": "Basic Treaty Between West and East Germany (21 December 1972)",
+          "provenance": "Treaty on the Basis of Relations signed by the Federal Republic of Germany and the German Democratic Republic, Berlin,…",
+          "summary": "A crowning achievement of West German Chancellor Willy Brandt’s Ostpolitik policy launched in 1969."
+        },
+        {
+          "letter": "D",
+          "title": "Shanghai Communiqué (27 February 1972)",
+          "provenance": "Joint US–Chinese diplomatic statement signed at the close of President Nixon’s visit to China, 27 February 1972.",
+          "summary": "The visit ended twenty-two years with no formal diplomatic contact between the USA and Communist China."
+        },
+        {
+          "letter": "E",
+          "title": "Basic Principles of US–Soviet Relations (29 May 1972)",
+          "provenance": "Joint declaration signed by Richard Nixon and Leonid Brezhnev at the Moscow Summit, 29 May 1972.",
+          "summary": "Signed alongside the ABM Treaty and Interim Agreement on offensive missiles (SALT 1)."
+        }
+      ],
+      "vocab": [
+        "Détente",
+        "Mutually Assured Destruction (MAD)",
+        "SALT 1",
+        "Anti-Ballistic Missile (ABM) Treaty",
+        "MIRV",
+        "Ostpolitik",
+        "Shanghai Communiqué",
+        "Basic Treaty",
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Winston Churchill",
+        "Franklin D. Roosevelt",
+        "George F. Kennan",
+        "Nikita Khrushchev",
+        "Imre Nagy",
+        "Dwight D. Eisenhower",
+        "John F. Kennedy",
+        "Fidel Castro",
+        "Alexander Dubček",
+        "Leonid Brezhnev",
+        "Richard Nixon",
+        "Mao Zedong",
+        "George C. Marshall",
+        "Walter Ulbricht",
+        "Gustáv Husák"
+      ]
+    }
+  ]
+}

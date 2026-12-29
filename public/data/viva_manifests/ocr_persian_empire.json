@@ -26,7 +26,7 @@
         {
           "id": "ep_2",
           "tariff": "6 marks",
-          "prompt": "Outline the main events of Cyrus’ rise to power and overthrow of the Median Empire between 559 and 550 BC. [6 marks]",
+          "prompt": "Outline the main events of Cyrus’ background, accession and rise to power between 559 and 550 BC. [6 marks]",
           "stimulus": []
         }
       ],
@@ -128,7 +128,7 @@
         {
           "id": "ep_3",
           "tariff": "10 marks",
-          "prompt": "Using details from Passage A, evaluate how accurate you think the Cyrus Cylinder’s account of Cyrus’ takeover of Babylon is. [10 marks]",
+          "prompt": "Using details from Passage A and your own knowledge, what can we learn about how Cyrus conquered and ruled Babylon? [10 marks]",
           "stimulus": []
         }
       ],
@@ -230,7 +230,7 @@
         {
           "id": "ep_3",
           "tariff": "10 marks",
-          "prompt": "Using details from Passage A, evaluate how accurate you think Herodotus’ account of the circumstances of Cyrus’ death is. [10 marks]",
+          "prompt": "Using details from Passage A and your own knowledge, what can we learn about the circumstances of Cyrus’ death? [10 marks]",
           "stimulus": []
         }
       ],
@@ -245,7 +245,7 @@
           "step": 2,
           "title": "Three Empires on One Doorway and the First \"Paradise\"",
           "question": "How did Gate R and the pairidaeza gardens express Cyrus’ multicultural rule?",
-          "digest": "Visitors walking through Gate R saw no cruel carvings of chained prisoners. Instead, a three-metre stone four-winged guardian greeted them peacefully. One single figure blended three conquered worlds: an Elamite fringed…"
+          "digest": "Visitors walking through Gate R saw no cruel carvings of chained prisoners. Instead, a three-metre stone four-winged guardian greeted them calmly. One single figure blended three conquered worlds: an Elamite fringed…"
         },
         {
           "step": 3,
@@ -325,7 +325,7 @@
         {
           "id": "ep_2",
           "tariff": "6 marks",
-          "prompt": "Outline the preparations Cambyses II made before fighting the Egyptians at Pelusium in 525 BC. [6 marks]",
+          "prompt": "Outline the preparations Cambyses II made for his conquest of Egypt in 525 BC. [6 marks]",
           "stimulus": []
         },
         {
@@ -458,13 +458,13 @@
         },
         {
           "step": 4,
-          "title": "Green Basalt Testimony: Udjahorresnet and Pharaoh \"Mesuti-Re\"",
+          "title": "Udjahorresnet & Pharaoh Mesuti-Re",
           "question": "What does Udjahorresnet’s statue reveal about Cambyses and Egyptian culture?",
           "digest": "A second Egyptian monument proves Cambyses actually copied Cyrus’ shrewd respect for local religion and Egyptian culture. In the Vatican stands the green basalt statue of Udjahorresnet, former admiral of Egypt’s royal…"
         },
         {
           "step": 5,
-          "title": "Follow the Silver: Why Egyptian Priests Hated Cambyses Anyway",
+          "title": "Temple Subsidy Cuts & Priestly Bias",
           "question": "Why did Egyptian priests portray Cambyses so bitterly to Herodotus later?",
           "digest": "If Cambyses buried the Apis bull in granite and bowed to Neith, why did priests tell Herodotus seventy-five years later that he was a madman? An Egyptian Demotic papyrus gives the answer. Needing money for his army,…"
         }
@@ -486,7 +486,7 @@
           "letter": "C",
           "title": "Source C: Green Basalt shrine-holding Statue of Udjahorresnet (Vatican Museum Inv. 22690, c. 519 BC)",
           "provenance": "Headless green basalt shrine-bearing statue inscribed in Egyptian hieroglyphs by former Saite fleet commander and Chief…",
-          "summary": "Green basalt statue of Udjahorresnet (Museo Gregoriano Egizio, Vatican, Inv. 22690): holding a shrine of Osiris while wearing Achaemenid Persian gold lion-bracelets."
+          "summary": "Green basalt statue of Udjahorresnet (Museo Gregoriano Egizio, Vatican, Inv. 22690): holding a shrine of Osiris while wearing a carved Achaemenid Persian lion-bracelet on his left wrist."
         }
       ],
       "vocab": [
@@ -523,19 +523,19 @@
         {
           "id": "ep_5",
           "tariff": "20 marks",
-          "prompt": "‘Cambyses II left the Persian Empire on the verge of collapse by 522 BC.’ How far do you agree with this view of Key Topic 2 (530–522 BC)? [20 marks + 5 SPaG]",
+          "prompt": "‘Cambyses II left the Persian Empire on the verge of collapse by 522 BC.’ How far do you agree with this view of the period 530–522 BC? [20 marks + 5 SPaG]",
           "stimulus": []
         },
         {
           "id": "ep_2",
           "tariff": "6 marks",
-          "prompt": "Outline the main events leading from the revolt of March 522 BC to Darius becoming king in September 522 BC. [6 marks]",
+          "prompt": "Outline the main events leading from the death of Cambyses to Darius’ overthrow of Smerdis/Bardiya/Gaumata in 522 BC. [6 marks]",
           "stimulus": []
         },
         {
           "id": "ep_3",
           "tariff": "10 marks",
-          "prompt": "Using details from Passage A, evaluate how convincing you find Darius’ account of how he came to the Persian throne in 522 BC. [10 marks]",
+          "prompt": "Using details from Passage A and your own knowledge, what can we learn about how Darius I gained the Persian throne in 522 BC? [10 marks]",
           "stimulus": []
         }
       ],
@@ -554,9 +554,9 @@
         },
         {
           "step": 3,
-          "title": "Feeling for Missing Ears in the Dark: Overthrowing Smerdis/Gaumata",
+          "title": "Overthrowing Smerdis/Gaumata",
           "question": "How did Darius and six nobles overthrow Smerdis/Bardiya/Gaumata?",
-          "digest": "Whoever ruled Persia from March to September 522 BC won wide popularity among conquered subjects. Herodotus (3.67) noted he granted every province a three-year break from taxes and military service, so all Asia mourned…"
+          "digest": "Whoever ruled Persia in 522 BC won wide popularity. Herodotus noted he granted every province a three-year break from taxes and military service, so all Asia mourned his fall. Why, then, did Darius launch the overthrow…"
         },
         {
           "step": 4,
@@ -580,15 +580,15 @@
         },
         {
           "letter": "B",
-          "title": "Source B: Darius I’s Bisitun (Behistun) Rock Relief & Inscription §12–14 (Kermanshah, Iran, c. 520 BC)",
-          "provenance": "Carved limestone cliff relief (6 m × 3.2 m) set 100 metres above the Babylon–Ecbatana Royal Road, flanked by Old…",
-          "summary": "Darius I’s monumental Bisitun Rock Relief in western Iran: Darius tramples pinned flat \"Gaumata the Magian\" beneath the winged figure of Ahuramazda while nine roped rebel \"liar-kings\" stand captive."
+          "title": "Source B: Herodotus, Histories 3.67–69 & 3.78 (Tax Cuts, Missing Ears & The Seven Conspirators)",
+          "provenance": "Herodotus of Halicarnassus (c. 440 BC), preserving oral traditions of the aristocratic families descended from the…",
+          "summary": "Notice the contradiction between Source C and Source B: at Bisitun (§14) Darius claims Gaumata *stole* people’s herds and houses, whereas Herodotus (3.67) admits every nation in Asia *mourned* him because he cancelled…"
         },
         {
           "letter": "C",
-          "title": "Source C: Herodotus, Histories 3.67–69 & 3.78 (Tax Cuts, Missing Ears & The Seven Conspirators)",
-          "provenance": "Herodotus of Halicarnassus (c. 440 BC), preserving oral traditions of the aristocratic families descended from the…",
-          "summary": "Notice the contradiction between Source B and Source C: at Bisitun (§14) Darius claims Gaumata *stole* people’s herds and houses, whereas Herodotus (3.67) admits every nation in Asia *mourned* him because he cancelled…"
+          "title": "Source C: Darius I’s Bisitun (Behistun) Rock Relief & Inscription §12–14 (Kermanshah, Iran, c. 520 BC)",
+          "provenance": "Carved limestone cliff relief (6 m × 3.2 m) set 100 metres above the Babylon–Ecbatana Royal Road, flanked by Old…",
+          "summary": "Darius I’s monumental Bisitun Rock Relief in western Iran: Darius tramples pinned flat \"Gaumata the Magian\" beneath the winged figure of Ahuramazda while nine roped rebel \"liar-kings\" stand captive."
         }
       ],
       "vocab": [
@@ -637,20 +637,20 @@
         {
           "id": "ep_3",
           "tariff": "10 marks",
-          "prompt": "Using details from Passage A, evaluate how accurate an impression this inscription gives of how Darius ruled the Persian Empire. [10 marks]",
+          "prompt": "Using details from Passage A and your own knowledge, what can we learn about how Darius I ruled and displayed his empire? [10 marks]",
           "stimulus": []
         }
       ],
       "stages": [
         {
           "step": 1,
-          "title": "Nineteen Battles in One Year: Restoring Control Over Babylon",
+          "title": "Crushing Rebels & Taking Babylon",
           "question": "How did Darius achieve pacification and the restoration of control over Babylon?",
-          "digest": "News of Darius’ palace coup in September 522 BC set the empire ablaze. Within weeks, nine rebel kings rose across Elam, Media, Armenia, Parthia, and Cyrus’ homeland of Persis under Vahyazdata. Darius’ Bisitun…"
+          "digest": "News of Darius’ palace coup in September 522 BC set the empire ablaze. Nine rebel kings rose across Elam, Media, Armenia, Parthia, and Cyrus’ homeland of Persis under Vahyazdata. Darius’ Bisitun Inscription boasted…"
         },
         {
           "step": 2,
-          "title": "Glazed Brick Lions and Red Sea Ships: Susa and the Egyptian Canal",
+          "title": "Rebuilding Susa & the Egyptian Canal",
           "question": "What was the purpose of the construction of Susa and the Egyptian canal?",
           "digest": "Once rebel blood dried, Darius built on a scale the Near East had never seen. Through the grand construction of Susa, Persepolis, and the Egyptian canal, he bound distant provinces together through work, trade, and…"
         },
@@ -792,7 +792,7 @@
           "letter": "C",
           "title": "Source C: Attic Red-Figure Kylix of a Greek Hoplite & Persian Warrior (c. 480 BC) & Herodotus 6.18–21, 6.42",
           "provenance": "Painted Athenian drinking-cup tondo by the Triptolemos Painter (National Museum of Scotland, Edinburgh) paired with…",
-          "summary": "Attic red-figure kylix tondo (c. 480 BC, National Museum of Scotland): a bronze-crested Greek hoplite carrying a Pegasus-blazoned round shield strikes down a patterned-trousered Persian archer."
+          "summary": "Attic red-figure kylix tondo (c. 480 BC, National Museum of Scotland): a Greek hoplite in a crested helmet carrying a Pegasus-blazoned round shield strikes at a patterned-trousered Persian warrior armed with a curved sword and hip bowcase."
         }
       ],
       "vocab": [
@@ -829,7 +829,7 @@
         {
           "id": "ep_5",
           "tariff": "20 marks",
-          "prompt": "‘Darius I left the Persian Empire far stronger at his death in 486 BC than when he seized the throne in 522 BC.’ How far do you agree with this view of Key Topic 3? [20 marks + 5 SPaG]",
+          "prompt": "‘Darius I left the Persian Empire far stronger at his death in 486 BC than when he seized the throne in 522 BC.’ How far do you agree with this view of his reign? [20 marks + 5 SPaG]",
           "stimulus": []
         },
         {
@@ -943,20 +943,20 @@
         {
           "id": "ep_3",
           "tariff": "10 marks",
-          "prompt": "Using details from Passage A, evaluate how accurate an impression this inscription gives of Xerxes’ actions and religious attitude early in his reign (486–484 BC). [10 marks]",
+          "prompt": "Using details from Passage A and your own knowledge, what can we learn about Xerxes’ actions and religious beliefs early in his reign? [10 marks]",
           "stimulus": []
         }
       ],
       "stages": [
         {
           "step": 1,
-          "title": "Born in the Purple: Death of Darius and Accession of Xerxes (486 BC)",
+          "title": "Death of Darius & Accession of Xerxes",
           "question": "How did Xerxes secure the throne ahead of Artobazanes in 486 BC?",
           "digest": "Before marching against rebellious Egypt or Athens, Persian custom required the ageing king to name his heir ahead of the death of Darius and accession of Xerxes. Two royal sons competed at Susa: Artobazanes was Darius’…"
         },
         {
           "step": 2,
-          "title": "Iron Grip on the Nile and Euphrates: Crushing Egypt and Babylon (486–484 BC)",
+          "title": "Suppressing Revolts in Egypt & Babylon",
           "question": "How did Xerxes handle the suppression of revolts in Babylonia and Egypt?",
           "digest": "Ignoring hot-headed courtiers who wanted Greece first, the new king prioritised the suppression of revolts in Babylonia and Egypt. Marching to the Nile in 485 BC, Xerxes swiftly crushed Egypt’s rebellion, linked to…"
         },
@@ -968,7 +968,7 @@
         },
         {
           "step": 4,
-          "title": "Clouds of Arrows and Fast Horsemen: Persian Fighting Techniques",
+          "title": "Spara Shields, Archers & Cavalry",
           "question": "What were the strengths and limits of Persian fighting techniques?",
           "digest": "Built for the wide plains of Mesopotamia and Iran, Persian military organisation and fighting techniques relied on speed, missile power, and encirclement. Front-rank foot soldiers planted tall woven wicker spara shields…"
         },
@@ -1033,7 +1033,7 @@
         {
           "id": "ep_5",
           "tariff": "20 marks",
-          "prompt": "‘Superior Persian engineering and planning mattered more than battlefield fighting in bringing Xerxes’ forces into Athens by September 480 BC.’ How far do you agree? [20 marks + 5 SPaG]",
+          "prompt": "‘Persian preparation and planning mattered more than battlefield fighting in bringing Xerxes’ forces into Athens in 480 BC.’ How far do you agree? [20 marks + 5 SPaG]",
           "stimulus": []
         },
         {
@@ -1045,7 +1045,7 @@
         {
           "id": "ep_3",
           "tariff": "10 marks",
-          "prompt": "Using details from Passage A, evaluate how fully this extract explains the course and outcome of the Battle of Thermopylae. [10 marks]",
+          "prompt": "Using details from Passage A and your own knowledge, what can we learn about the fighting and outcome of the Battle of Thermopylae in 480 BC? [10 marks]",
           "stimulus": []
         }
       ],
@@ -1076,7 +1076,7 @@
         },
         {
           "step": 5,
-          "title": "\"Wooden Walls\" and Burning the Acropolis: The Sack of Athens (September 480 BC)",
+          "title": "Evacuation & the Sack of Athens",
           "question": "How did Athens survive evacuation during Xerxes’ sack of Athens?",
           "digest": "With Peloponnesians fortifying the Isthmus of Corinth instead of Boeotia, Athens lay exposed. Themistocles persuaded citizens that Delphi’s prophecy trusting a \"wooden wall\" meant Athens’ 200 new trireme warships—not…"
         }
@@ -1139,15 +1139,15 @@
           "stimulus": []
         },
         {
-          "id": "ep_2",
-          "tariff": "6 marks",
-          "prompt": "Outline the main events and reasons for the Persian defeat at the Battle of Salamis in September 480 BC. [6 marks]",
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "Using details from Passage A and your own knowledge, what can we learn about the consequences of the Battle of Eurymedon for the Persian Empire? [10 marks]",
           "stimulus": []
         },
         {
-          "id": "ep_3",
-          "tariff": "10 marks",
-          "prompt": "Using details from Passage A, evaluate how convincing an account Plutarch gives of the impact of the Battle of Eurymedon on Xerxes and the Persian Empire. [10 marks]",
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Outline the main events and reasons for the Persian defeat at the Battle of Salamis in 480 BC. [6 marks]",
           "stimulus": []
         }
       ],

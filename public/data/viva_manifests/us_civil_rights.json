@@ -1,0 +1,715 @@
+{
+  "unitId": "us_civil_rights",
+  "unitTitle": "US Civil Rights & Global Protest (1954–1968)",
+  "keyStage": "KS3",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "l1_jim_crow_brown_till",
+      "index": 0,
+      "title": "Enquiry 1: Jim Crow, Brown v. Board and Emmett Till (1954–1955)",
+      "enquiry": "Why was segregation so hard to break, and why did 1954–55 spark mass anger?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "uscr_l1_task",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Analytical…",
+          "prompt": "What do primary clues from 1954–1955—segregation laws, the Brown v. Board ruling, and the killing of Emmett Till—reveal about why court wins alone could not protect Black Americans?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Jim Crow Laws & Everyday Fear (c. 1954)",
+          "question": "How did Jim Crow laws keep Black citizens powerless?",
+          "digest": "Across seventeen Southern states in 1954, Jim Crow Laws forced Black and white citizens into separate lives. White lawmakers claimed facilities were \"separate but equal\". In truth, Black schools got worn textbooks,…"
+        },
+        {
+          "step": 2,
+          "title": "Brown v. Board of Education (May 1954)",
+          "question": "Why was Brown v. Board a major win—yet slow to work?",
+          "digest": "Legal change began in America’s top court. Chief lawyer Thurgood Marshall led the NAACP team for nine-year-old Linda Brown of Topeka, Kansas. On 17 May 1954, Chief Justice Earl Warren ruled in Brown v. Board that…"
+        },
+        {
+          "step": 3,
+          "title": "White Citizens’ Councils & Political Defiance (1954–1956)",
+          "question": "How did White Citizens’ Councils and lawmakers fight back in 1956?",
+          "digest": "White resistance spread fast across the Deep South. Local businessmen formed White Citizens’ Councils to sack Black workers, stop bank loans, and evict farm tenants who backed change. At night, the violent Ku Klux Klan…"
+        },
+        {
+          "step": 4,
+          "title": "The Murder of Emmett Till (August 1955)",
+          "question": "How did Emmett Till’s murder and trial expose Southern injustice?",
+          "digest": "In August 1955, fourteen-year-old Emmett Till left Chicago to visit relatives in Money, Mississippi. White shopkeepers Roy Bryant and J. W. Milam claimed Till whistled at Carolyn Bryant. Both men dragged the boy out at…"
+        },
+        {
+          "step": 5,
+          "title": "Why 1954–1955 Marked a Turning Point",
+          "question": "Why did 1955 prove that courtrooms were not enough?",
+          "digest": "Together, Brown v. Board and Emmett Till’s killing taught a hard lesson. Winning a Supreme Court vote in Washington could not shield Black children in Mississippi. Local white juries, police, and governors simply…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Photograph): \"COLORED WAITING ROOM\" Sign at a Southern Station (c. 1950s)",
+          "provenance": "Library of Congress Prints and Photographs Division, c. 1950s (Public Domain).",
+          "summary": "Archival photograph of an overhead metal sign reading \"COLORED WAITING ROOM\" hanging above a brick railway building in the American South."
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Court Ruling): Chief Justice Earl Warren in Brown v. Board (17 May 1954)",
+          "provenance": "Unanimous US Supreme Court opinion, Brown v. Board of Education of Topeka, 17 May 1954.",
+          "summary": "\"We conclude that in the field of public education the doctrine of 'separate but equal' has no place. Separate educational facilities are inherently unequal.\""
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Portrait & Speech): Thurgood Marshall on Ending Segregation (July 1953)",
+          "provenance": "Adapted from Thurgood Marshall’s address as NAACP Chief Legal Counsel (1953); photograph from Library of Congress…",
+          "summary": "\"The only way to stop segregation is to attack it everywhere—in schools, in buses, and in the courts—until the law treats every American as an equal citizen.\""
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Courtroom Testimony): Mose Wright Identifies the Kidnappers (September 1955)",
+          "provenance": "Trial record, State of Mississippi v. Roy Bryant and J. W. Milam, Sumner, Mississippi, September 1955.",
+          "summary": "Asked in the Sumner courtroom if he could see the men who took his great-nephew Emmett Till, sixty-four-year-old sharecropper Mose Wright stood up, pointed at Roy Bryant and J. W. Milam, and said firmly: \"Dar he.\""
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Editorial): Mamie Till-Mobley Explains Why She Kept the Casket Open (1955)",
+          "provenance": "Adapted from Mamie Till-Mobley’s public statements during Emmett Till’s Chicago funeral, September 1955.",
+          "summary": "\"I wanted the world to see what they did to my baby. People needed to look at the truth with their own eyes so nobody could pretend this did not happen.\""
+        }
+      ],
+      "vocab": [
+        "Jim Crow Laws",
+        "Segregation",
+        "NAACP",
+        "Brown v. Board",
+        "Lynching",
+        "White Citizens’ Councils",
+        "Thurgood Marshall (1908–1993)",
+        "Mamie Till-Mobley (1921–2003)",
+        "Rosa Parks (1913–2005)",
+        "Martin Luther King Jr. (1929–1968)",
+        "Ella Baker (1903–1986)",
+        "Diane Nash (b. 1938)",
+        "Fred Shuttlesworth (1922–2011)",
+        "Lyndon B. Johnson (1908–1973)",
+        "Fannie Lou Hamer (1917–1977)",
+        "John Lewis (1940–2020)",
+        "Malcolm X (1925–1965)",
+        "Stokely Carmichael (1941–1998)",
+        "Claudia Jones (1915–1964)",
+        "Paul Stephenson (b. 1937)"
+      ]
+    },
+    {
+      "id": "l2_montgomery_little_rock",
+      "index": 1,
+      "title": "Enquiry 2: Montgomery and the Little Rock Nine (1955–1957)",
+      "enquiry": "How did a city bus boycott and nine teenagers force Washington to intervene?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "uscr_l2_task",
+          "tariff": "Enquiry Writing • Analytical Comparison (2 Analytical…",
+          "prompt": "“Rosa Parks acted alone on a whim, and the Little Rock Nine succeeded simply because President Eisenhower supported civil rights.” How far do you agree with this popular myth?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Rosa Parks & Jo Ann Robinson’s Overnight Plan (Dec 1955)",
+          "question": "Why did Rosa Parks’s arrest spark an instant boycott on 5 December?",
+          "digest": "On 1 December 1955 in Montgomery, Alabama, seamstress Rosa Parks refused to give up her seat on Bus 2857. She did not act on a sudden whim. Parks was a trained NAACP branch worker who had studied non-violent protest.…"
+        },
+        {
+          "step": 2,
+          "title": "Carpools, Endurance & Browder v. Gayle (1955–1956)",
+          "question": "How did Montgomery’s Black community sustain the boycott for 381 days?",
+          "digest": "Roughly 90 per cent of Black riders stayed off the buses, starving the bus firm of fares. Local leaders set up the Montgomery Improvement Association (MIA) under pastor Martin Luther King Jr. Volunteers ran a 300-car…"
+        },
+        {
+          "step": 3,
+          "title": "Governor Faubus Blocks the Little Rock Nine (Sept 1957)",
+          "question": "How did Governor Orval Faubus defy the federal court in Little Rock?",
+          "digest": "In September 1957, Little Rock’s school board agreed to admit nine Black teens to all-white Central High School. Seeking white votes, Governor Orval Faubus sent the Arkansas National Guard to block the Little Rock Nine…"
+        },
+        {
+          "step": 4,
+          "title": "Eisenhower Sends the 101st Airborne (24 Sept 1957)",
+          "question": "Why did President Eisenhower send the 101st Airborne to Central High?",
+          "digest": "President Eisenhower disliked stepping into racial fights, yet Faubus’s defiance challenged federal courts directly. A judge removed the Guard on 23 September. Moments later, an angry mob beat Black reporters outside…"
+        },
+        {
+          "step": 5,
+          "title": "What Montgomery & Little Rock Proved (1955–1957)",
+          "question": "What did Montgomery and Little Rock show about forcing a president to act?",
+          "digest": "Life inside Central High remained harsh. Even with soldier guards, white pupils kicked, spat on, and bullied the nine teens daily. Ernest Green became the school’s first Black graduate in May 1958, before Governor…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Leaflet): Women’s Political Council Boycott Flyer (2 December 1955)",
+          "provenance": "Mimeographed leaflet drafted by Jo Ann Robinson and the Women’s Political Council, Montgomery, 2 December 1955.",
+          "summary": "\"Don’t ride the bus to work, to town, to school, or any place Monday, December 5. Another Negro woman has been arrested and put in jail because she refused to give up her bus seat.\""
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Flyer): MIA Instructions for Riding Integrated Buses (December 1956)",
+          "provenance": "Montgomery Improvement Association broadside issued December 1956 after Browder v. Gayle took effect (Public Domain).",
+          "summary": "\"Negroes Can Now Sit Anywhere on Buses! Be good Americans—be calm, be quiet, be friendly, be prayerful, — but be FREE!\""
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Oral Memory): Elizabeth Eckford Faces the Mob Outside Central High (4 September 1957)",
+          "provenance": "Elizabeth Eckford’s later recollection of 4 September 1957 in Little Rock, Arkansas (from Daisy Bates, The Long Shadow…",
+          "summary": "\"I walked up to the guard who had let the white students in. He didn’t move. When I tried to squeeze past him, he raised his bayonet, and then the other guards closed their ranks.\""
+        },
+        {
+          "letter": "D",
+          "title": "Source D (TV Broadcast): President Dwight Eisenhower Explains Sending Troops (24 September 1957)",
+          "provenance": "President Dwight D. Eisenhower, Radio and Television Address to the American People, 24 September 1957.",
+          "summary": "\"Mob rule cannot be allowed to override the decisions of our courts. I have today issued an executive order directing the use of troops under federal authority to aid in the execution of federal law at Little Rock.\""
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Photograph): Rosa Parks Being Fingerprinted at Montgomery Police Station (22 February 1956)",
+          "provenance": "Montgomery County Sheriff’s Department photograph, 22 February 1956 (Library of Congress, Public Domain).",
+          "summary": "Archival police photograph showing seamstress Rosa Parks having her fingerprints recorded by Montgomery deputy sheriff D. H. Lackey during the mass boycott arrests."
+        }
+      ],
+      "vocab": [
+        "Bus Boycott",
+        "MIA",
+        "Browder v. Gayle",
+        "Little Rock Nine",
+        "National Guard",
+        "101st Airborne",
+        "Thurgood Marshall (1908–1993)",
+        "Mamie Till-Mobley (1921–2003)",
+        "Rosa Parks (1913–2005)",
+        "Martin Luther King Jr. (1929–1968)",
+        "Ella Baker (1903–1986)",
+        "Diane Nash (b. 1938)",
+        "Fred Shuttlesworth (1922–2011)",
+        "Lyndon B. Johnson (1908–1973)",
+        "Fannie Lou Hamer (1917–1977)",
+        "John Lewis (1940–2020)",
+        "Malcolm X (1925–1965)",
+        "Stokely Carmichael (1941–1998)",
+        "Claudia Jones (1915–1964)",
+        "Paul Stephenson (b. 1937)"
+      ]
+    },
+    {
+      "id": "l3_sit_ins_freedom_rides",
+      "index": 2,
+      "title": "Enquiry 3: Sit-Ins and Freedom Rides (1960–1961)",
+      "enquiry": "Why did students and young activists transform the pace of civil rights protest?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "uscr_l3_task",
+          "tariff": "Enquiry Writing • Analytical Narrative (3 Steps • Year 9)",
+          "prompt": "What do accounts from the Greensboro sit-ins, Ella Baker’s SNCC founding, and Diane Nash’s Freedom Rides reveal about how young activists accelerated desegregation?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Greensboro Four & Nashville Sit-Ins (Feb–May 1960)",
+          "question": "Why did four students in Greensboro trigger sit-ins across 55 cities?",
+          "digest": "On 1 February 1960, four Black freshmen sat at the whites-only lunch counter at Woolworth’s in Greensboro, North Carolina. Dressed in neat coats and ties, Ezell Blair Jr., Franklin McCain, Joseph McNeil, and David…"
+        },
+        {
+          "step": 2,
+          "title": "Ella Baker & the Founding of SNCC (April 1960)",
+          "question": "Why did Ella Baker encourage students to build SNCC independently?",
+          "digest": "Older pastors in Martin Luther King Jr.’s group hoped to fold the bold students into a youth wing. However, skilled leader Ella Baker saw the risk of depending too much on one famous male voice. At Easter 1960, Baker…"
+        },
+        {
+          "step": 3,
+          "title": "The Freedom Rides & Anniston Firebombing (May 1961)",
+          "question": "Why did CORE send interracial Freedom Riders to test Southern bus terminals?",
+          "digest": "In late 1960, the Supreme Court banned segregation in bus depots serving cross-state routes, yet Southern towns ignored the order. In May 1961, CORE chief James Farmer sent thirteen Black and white Freedom Riders south…"
+        },
+        {
+          "step": 4,
+          "title": "Filling the Jails & Parchman Farm (Summer 1961)",
+          "question": "How did SNCC riders turn Alabama beatings into a national crisis?",
+          "digest": "Pro-ban leaders hoped bloody attacks in Alabama would halt the campaign. Instead, Nashville leader Diane Nash refused to let mob fear kill peaceful protest. She sent fresh SNCC riders straight into Birmingham to keep…"
+        },
+        {
+          "step": 5,
+          "title": "The ICC Ban & Youth Transformation (Sept 1961)",
+          "question": "How did youth tactics change the speed of civil rights reform by late 1961?",
+          "digest": "Relentless student courage finally forced Washington to enforce its own rules. Pushed by Robert Kennedy, the Interstate Commerce Commission issued its September 1961 ICC Ruling . Every bus and rail depot had to strip…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Photograph): Student Sit-In at a Woolworth Counter in Durham, North Carolina (10 February 1960)",
+          "provenance": "Durham Herald-Sun / State Archives of North Carolina, 10 February 1960 (Public Domain).",
+          "summary": "Archival news photograph showing three young Black students seated neatly in coats at a lunch counter—one reading a book while another checks a camera beside a glass cake stand."
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Speech): Ella Baker Urges \"More Than a Hamburger\" (April 1960)",
+          "provenance": "Adapted from Ella Baker’s speech \"Bigger Than a Hamburger\" at the founding of SNCC, Raleigh, April 1960.",
+          "summary": "\"The student sit-ins are about something much bigger than a hamburger or even a giant-sized Coke. You are challenging the whole pattern of second-class citizenship—and you must keep your own voices independent.\""
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Eyewitness Account): Freedom Rider Jim Peck on the Birmingham Mob Attack (14 May 1961)",
+          "provenance": "Adapted from Jim Peck, Freedom Ride (1962), describing the Trailways bus attack in Birmingham, Alabama, 14 May 1961.",
+          "summary": "\"When we walked off the bus into the white waiting room, a crowd armed with iron pipes rushed us while not a single policeman stood in sight. Within seconds Walter Bergman and I were beaten to the floor.\""
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Rule Sheet): SNCC Statement of Purpose & Non-Violent Rules (1960)",
+          "provenance": "Adapted from SNCC founding statement and Nashville student sit-in code, 1960.",
+          "summary": "\"Do not strike back nor curse if abused. Do not block entrances. Remember love and non-violence. May God bless each of you.\""
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Federal Order): Interstate Commerce Commission Order No. MC-C-3358 (22 September 1961)",
+          "provenance": "Interstate Commerce Commission Order MC-C-3358, 22 September 1961 (effective 1 November 1961).",
+          "summary": "\"No motor common carrier of passengers shall operate any vehicle or terminal upon which seating or waiting-room facilities are separated by race, color, creed, or national origin.\""
+        }
+      ],
+      "vocab": [
+        "Sit-In",
+        "SNCC",
+        "Ella Baker",
+        "CORE",
+        "Freedom Rides",
+        "ICC Ruling",
+        "Thurgood Marshall (1908–1993)",
+        "Mamie Till-Mobley (1921–2003)",
+        "Rosa Parks (1913–2005)",
+        "Martin Luther King Jr. (1929–1968)",
+        "Ella Baker (1903–1986)",
+        "Diane Nash (b. 1938)",
+        "Fred Shuttlesworth (1922–2011)",
+        "Lyndon B. Johnson (1908–1973)",
+        "Fannie Lou Hamer (1917–1977)",
+        "John Lewis (1940–2020)",
+        "Malcolm X (1925–1965)",
+        "Stokely Carmichael (1941–1998)",
+        "Claudia Jones (1915–1964)",
+        "Paul Stephenson (b. 1937)"
+      ]
+    },
+    {
+      "id": "l4_birmingham_march_washington",
+      "index": 3,
+      "title": "Enquiry 4: Birmingham and the March on Washington (1963)",
+      "enquiry": "How did children, television, and 250,000 marchers force a federal Civil Rights Bill?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "uscr_l4_task",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Analytical…",
+          "prompt": "Explain why Birmingham and the March on Washington forced Congress to pass the 1964 Civil Rights Act.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Why Birmingham & \"Letter from Birmingham Jail\" (Apr 1963)",
+          "question": "Why did civil rights leaders target Birmingham, and what did King defend in jail?",
+          "digest": "Birmingham, Alabama was nicknamed \"Bombingham\" after eighteen unsolved blasts hit Black homes and churches in six years. With bold local pastor Fred Shuttlesworth, Martin Luther King Jr. launched Project C in April…"
+        },
+        {
+          "step": 2,
+          "title": "The Children’s Crusade & Television Shock (May 1963)",
+          "question": "How did the Children’s Crusade turn Bull Connor’s crackdown into victory?",
+          "digest": "By late April 1963, adult arrests were slowing because working parents feared losing their jobs. SCLC leader James Bevel trained over a thousand Black pupils to march calmly from church. On 2 May, the Children’s Crusade…"
+        },
+        {
+          "step": 3,
+          "title": "Kennedy Calls Civil Rights a Moral Issue (June 1963)",
+          "question": "Why did President Kennedy finally propose a strong Civil Rights Bill in June 1963?",
+          "digest": "Birmingham shook Washington awake. On 11 June 1963, Alabama Governor George Wallace stood in a college doorway to block two Black students until federal troops moved him aside. That night, President Kennedy spoke live…"
+        },
+        {
+          "step": 4,
+          "title": "The March on Washington for Jobs and Freedom (28 Aug 1963)",
+          "question": "Why did 250,000 marchers gather at the Lincoln Memorial in August 1963?",
+          "digest": "To push Congress to pass Kennedy’s bill and demand decent jobs, union veteran A. Philip Randolph and organiser Bayard Rustin united six rights groups. Together they planned the 28 August 1963 March on Washington for…"
+        },
+        {
+          "step": 5,
+          "title": "Birmingham Bombing & Passing the 1964 Civil Rights Act",
+          "question": "How did 1963 tragedy and Johnson turn a bill into law?",
+          "digest": "Progress carried a terrible price. Eighteen days after the August 1963 march, Ku Klux Klan bombers placed dynamite under Birmingham’s Sixteenth Street Baptist Church. The Sunday morning blast killed four young girls:…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Letter): Martin Luther King Jr., \"Letter from Birmingham Jail\" (16 April 1963)",
+          "provenance": "Martin Luther King Jr., Letter from Birmingham Jail, addressed to eight white Alabama clergymen, 16 April 1963.",
+          "summary": "\"For years now I have heard the word 'Wait!' This 'Wait' has almost always meant 'Never.' We must see with the legal scholar that justice too long delayed is justice denied.\""
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Oral Account): Teenager Audrey Faye Hendricks on Joining the Children’s Crusade (May 1963)",
+          "provenance": "Adapted from oral testimony of Audrey Faye Hendricks, youngest jailed child during the May 1963 Birmingham Children’s…",
+          "summary": "\"I was nine years old, and I wanted my freedom too. My parents worked and could be fired, so us children marched out of Sixteenth Street Church singing freedom songs—we stayed in jail five days so we could sit at a lunch counter.\""
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Photograph): The March on Washington Crowd Along the Reflecting Pool (28 August 1963)",
+          "provenance": "National Archives and Records Administration (NARA 542069), 28 August 1963 (Public Domain).",
+          "summary": "Wide archival photograph looking from the Lincoln Memorial across 250,000 Black and white demonstrators flanking the Reflecting Pool toward the Washington Monument."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Draft Speech): John Lewis’s SNCC Warning at the March on Washington (28 August 1963)",
+          "provenance": "John Lewis, Chairman of SNCC, address at the Lincoln Memorial, Washington D.C., 28 August 1963.",
+          "summary": "\"To those who have said, 'Be patient and wait,' we must say that we cannot be patient. We do not want our freedom gradually, but we want to be free now!\""
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Statute): Title II of the Civil Rights Act of 1964 (2 July 1964)",
+          "provenance": "Public Law 88-352, The Civil Rights Act of 1964, Section 201(a), signed 2 July 1964.",
+          "summary": "\"All persons shall be entitled to the full and equal enjoyment of the goods, services, facilities, privileges, advantages, and accommodations of any place of public accommodation... without discrimination or segregation on the ground of race, color, religion,…"
+        }
+      ],
+      "vocab": [
+        "Project C",
+        "Bull Connor",
+        "Children’s Crusade",
+        "Letter from Birmingham Jail",
+        "March on Washington",
+        "Civil Rights Bill",
+        "Thurgood Marshall (1908–1993)",
+        "Mamie Till-Mobley (1921–2003)",
+        "Rosa Parks (1913–2005)",
+        "Martin Luther King Jr. (1929–1968)",
+        "Ella Baker (1903–1986)",
+        "Diane Nash (b. 1938)",
+        "Fred Shuttlesworth (1922–2011)",
+        "Lyndon B. Johnson (1908–1973)",
+        "Fannie Lou Hamer (1917–1977)",
+        "John Lewis (1940–2020)",
+        "Malcolm X (1925–1965)",
+        "Stokely Carmichael (1941–1998)",
+        "Claudia Jones (1915–1964)",
+        "Paul Stephenson (b. 1937)"
+      ]
+    },
+    {
+      "id": "l5_selma_voting_rights",
+      "index": 4,
+      "title": "Enquiry 5: Freedom Summer, Selma and the Vote (1964–1965)",
+      "enquiry": "Why was winning the vote even harder than passing the 1964 Civil Rights Act?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "uscr_l5_task",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Analytical…",
+          "prompt": "Trace how legal victories changed alongside continuing resistance on the ground across Freedom Summer (1964), Selma’s Bloody Sunday (1965), and the Voting Rights Act.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Why the Vote Remained Locked in 1964",
+          "question": "Why did most Black adults still lack votes after July 1964?",
+          "digest": "The July 1964 Civil Rights Act opened cafes and parks, yet left white rule over local sheriffs and school boards intact. In 1964 Mississippi, only 6.7 per cent of Black adults held votes because state rules let white…"
+        },
+        {
+          "step": 2,
+          "title": "Freedom Summer & Fannie Lou Hamer (June–Aug 1964)",
+          "question": "How did Freedom Summer and Fannie Lou Hamer expose Mississippi voter terror?",
+          "digest": "To break Mississippi’s wall, SNCC leader Bob Moses launched Freedom Summer in June 1964. Roughly a thousand northern Black and white students came south to run Freedom Schools and enrol voters. Days in, Klan members and…"
+        },
+        {
+          "step": 3,
+          "title": "Selma & Bloody Sunday on Edmund Pettus Bridge (7 Mar 1965)",
+          "question": "What happened on Selma’s Edmund Pettus Bridge on Bloody Sunday?",
+          "digest": "In Dallas County, Alabama, roughly two per cent of Black residents held votes under Sheriff Jim Clark’s harsh rule. Local leader Amelia Boynton and SNCC called Martin Luther King Jr. to Selma in early 1965. During…"
+        },
+        {
+          "step": 4,
+          "title": "Turnaround Tuesday to Montgomery (March 1965)",
+          "question": "How did Bloody Sunday push President Lyndon Johnson to back the march?",
+          "digest": "Bloody Sunday backfired completely on Alabama’s pro-ban rulers. Hundreds of priests, nuns, and ordinary people flew to Selma in support. Klan violence continued, killing white minister James Reeb and volunteer driver…"
+        },
+        {
+          "step": 5,
+          "title": "The Voting Rights Act & Lasting Change (1965–1966)",
+          "question": "Why did the 1965 Voting Rights Act succeed where earlier laws failed?",
+          "digest": "The Voting Rights Act of 6 August 1965 gave federal staff power to end local blocks at once. Black citizens no longer had to sue county by county. Federal officials banned literacy tests immediately and enrolled voters…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Testimony): Fannie Lou Hamer Addresses the Democratic Credentials Committee (22 August 1964)",
+          "provenance": "Fannie Lou Hamer, televised testimony to the Democratic National Convention Credentials Committee, Atlantic City, 22…",
+          "summary": "\"All of this is on account we want to register, to become first-class citizens... I question America. Is this America, the land of the free and the home of the brave, where we have to sleep with our telephones off the hooks because our lives be threatened…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Interview): SNCC Organiser Bob Moses Explains Freedom Summer’s Risk (1964)",
+          "provenance": "Paraphrased from SNCC Mississippi project director Bob Moses explaining the 1964 Freedom Summer strategy.",
+          "summary": "\"When three Black civil rights workers disappear in Mississippi, hardly anybody outside reads about it. If northern white college students come down alongside us, the whole country watches what happens here.\""
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Eyewitness Account): John Lewis on Bloody Sunday (7 March 1965)",
+          "provenance": "Adapted from John Lewis’s eyewitness recollections of Bloody Sunday on Edmund Pettus Bridge, Selma, Alabama, 7 March…",
+          "summary": "\"The troopers started advancing, hitting us with nightsticks, trampling us with horses, and firing canisters of tear gas. I was hit on the head with a club and lost consciousness right on the bridge.\""
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Speech): President Lyndon B. Johnson Addresses Congress After Selma (15 March 1965)",
+          "provenance": "President Lyndon B. Johnson, Special Message to the Congress: The American Promise, 15 March 1965.",
+          "summary": "\"Every device of which human ingenuity is capable has been used to deny this right [to vote]... Their cause must be our cause too. Because it is not just Negroes, but really it is all of us, who must overcome the crippling legacy of bigotry and injustice. And…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Receipt): Alice Irby’s Selma Poll Tax Payment Certificate ($3.00, 29 January 1966)",
+          "provenance": "United States Civil Service Commission Poll Tax Payment Certificate for Alice Irby, Selma, Alabama, 29 January 1966…",
+          "summary": "Official US Civil Service Commission receipt (\"CSC Form 822\") recording that Alice Irby of 1119 Morgan Alley, Selma, Alabama paid $3.00 in cash as a state/local poll tax on 29 January 1966."
+        }
+      ],
+      "vocab": [
+        "Freedom Summer",
+        "Literacy Test",
+        "Fannie Lou Hamer",
+        "Bloody Sunday",
+        "Voting Rights Act",
+        "Poll Tax",
+        "Thurgood Marshall (1908–1993)",
+        "Mamie Till-Mobley (1921–2003)",
+        "Rosa Parks (1913–2005)",
+        "Martin Luther King Jr. (1929–1968)",
+        "Ella Baker (1903–1986)",
+        "Diane Nash (b. 1938)",
+        "Fred Shuttlesworth (1922–2011)",
+        "Lyndon B. Johnson (1908–1973)",
+        "Fannie Lou Hamer (1917–1977)",
+        "John Lewis (1940–2020)",
+        "Malcolm X (1925–1965)",
+        "Stokely Carmichael (1941–1998)",
+        "Claudia Jones (1915–1964)",
+        "Paul Stephenson (b. 1937)"
+      ]
+    },
+    {
+      "id": "l6_malcolm_x_black_power",
+      "index": 5,
+      "title": "Enquiry 6: Malcolm X, Black Power and the North (1964–1968)",
+      "enquiry": "Why did many Black Americans challenge non-violence after 1965?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "uscr_l6_task",
+          "tariff": "Enquiry Writing • Evaluative Essay (3 Boxes • Year 9)",
+          "prompt": "\"Northern poverty, not Malcolm X, explains why Black Americans turned away from non-violence after 1965.\" How far do you agree?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Malcolm X & the Challenge to Non-Violence (1964–1965)",
+          "question": "Why did Malcolm X argue that non-violence failed Black citizens?",
+          "digest": "While King campaigned in the South, former Nation of Islam speaker Malcolm X spoke fiercely in northern cities. He grew up facing racist terror in Michigan. Asking victims to stay peaceful while bombs hit churches left…"
+        },
+        {
+          "step": 2,
+          "title": "Northern De Facto Segregation & Urban Uprisings (1965–1967)",
+          "question": "Why did Watts, Newark, and Detroit erupt even after the 1964 and 1965 laws?",
+          "digest": "Outside the South, de facto segregation worked without written signs. Banks denied home loans to Black buyers, suburbs shut them out, and rough policing hit crowded slums. Neither the 1964 nor the 1965 law fixed…"
+        },
+        {
+          "step": 3,
+          "title": "Stokely Carmichael & \"Black Power\" (June 1966)",
+          "question": "Why did SNCC chief Stokely Carmichael turn toward Black Power in 1966?",
+          "digest": "Young Southern activists also lost patience with slow marches and broken federal promises. On 6 June 1966, a gunman shot James Meredith on Highway 51 while he walked alone to urge Black voters forward. Meredith had…"
+        },
+        {
+          "step": 4,
+          "title": "The Black Panther Party: Patrols & Survival (1966–1968)",
+          "question": "How did the Black Panthers combine armed patrols with community help?",
+          "digest": "In October 1966 in Oakland, students Huey Newton and Bobby Seale set up the Black Panther Party for Self-Defense. In black berets and leather coats, Panthers carried law books and legal unloaded guns to follow police…"
+        },
+        {
+          "step": 5,
+          "title": "King’s Poor People’s Campaign & Assassination (April 1968)",
+          "question": "How did King’s final year shift—and what followed his murder in April 1968?",
+          "digest": "Martin Luther King Jr. also saw that Southern laws were not enough. He moved into Chicago slums in 1966, spoke out against the Vietnam War, and planned a Poor People’s Campaign. In March 1968, he joined striking Memphis…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Speech): Malcolm X, \"The Ballot or the Bullet\" (3 April 1964)",
+          "provenance": "Malcolm X, \"The Ballot or the Bullet\", Cory Methodist Church, Cleveland, Ohio, 3 April 1964.",
+          "summary": "\"I am nonviolent with those who are nonviolent with me. But when you drop that violence on me, then you’ve made me go insane, and I’m not responsible for what I do.\""
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Photograph): Aerial View of the Watts Uprising, Los Angeles (August 1965)",
+          "provenance": "Los Angeles Times / UCLA Library Digital Collections, August 1965 (CC BY 4.0).",
+          "summary": "Aerial photograph looking across residential streets in Watts, Los Angeles, where thick black smoke rises from burning shops along Avalon Boulevard."
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Newspaper Front Page): Detroit Free Press Reports Federal Paratroopers (25 July 1967)",
+          "provenance": "Detroit Free Press front page, Tuesday 25 July 1967 (Public Domain).",
+          "summary": "Front page reading \"Paratroopers Roll into Riot Areas — As Gun Battles & Looting Spread; 14 Killed; Damage $150 Million — LBJ Approves All-Out Drive To End Strife.\""
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Manifesto): Black Panther Party Ten-Point Programme (15 October 1966)",
+          "provenance": "Huey P. Newton and Bobby Seale, The Black Panther Party Ten-Point Platform and Programme, Oakland, California, 15…",
+          "summary": "\"1. We want freedom. We want power to determine the destiny of our Black Community. 2. We want full employment for our people... 4. We want decent housing, fit for shelter of human beings. 5. We want education that teaches us our true history.\""
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Government Report): Summary of the Kerner Commission (29 February 1968)",
+          "provenance": "Report of the National Advisory Commission on Civil Disorders (The Kerner Commission), 29 February 1968.",
+          "summary": "\"Our nation is moving toward two societies, one black, one white—separate and unequal... White society is deeply implicated in the ghetto. White institutions created it, white institutions maintain it, and white society condones it.\""
+        }
+      ],
+      "vocab": [
+        "De Facto Segregation",
+        "Malcolm X",
+        "Kerner Commission",
+        "Black Power",
+        "Black Panther Party",
+        "Fair Housing Act",
+        "Thurgood Marshall (1908–1993)",
+        "Mamie Till-Mobley (1921–2003)",
+        "Rosa Parks (1913–2005)",
+        "Martin Luther King Jr. (1929–1968)",
+        "Ella Baker (1903–1986)",
+        "Diane Nash (b. 1938)",
+        "Fred Shuttlesworth (1922–2011)",
+        "Lyndon B. Johnson (1908–1973)",
+        "Fannie Lou Hamer (1917–1977)",
+        "John Lewis (1940–2020)",
+        "Malcolm X (1925–1965)",
+        "Stokely Carmichael (1941–1998)",
+        "Claudia Jones (1915–1964)",
+        "Paul Stephenson (b. 1937)"
+      ]
+    },
+    {
+      "id": "l7_global_protest_bristol_mexico",
+      "index": 6,
+      "title": "Enquiry 7: Global Protest — Bristol, Britain and Mexico City (1963–1968)",
+      "enquiry": "How far did US Civil Rights inspire—and connect with—protest beyond America?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "uscr_l7_task",
+          "tariff": "Enquiry Writing • Evaluative Essay (3 Boxes • Year 9)",
+          "prompt": "\"British and global protest in the 1960s simply copied the US Civil Rights Movement.\" How far do you agree?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Britain’s Unwritten Colour Bar & Claudia Jones (1948–1962)",
+          "question": "Why did Britain’s unwritten \"colour bar\" spark resistance in 1958–1959?",
+          "digest": "Unlike the American South, post-war Britain had no written Jim Crow laws. Every newcomer on 1948’s Empire Windrush held legal British citizenship. Yet an unwritten colour bar let landlords hang \"No Coloureds\" signs,…"
+        },
+        {
+          "step": 2,
+          "title": "The 1963 Bristol Bus Boycott (April–August 1963)",
+          "question": "How did the 1963 Bristol Bus Boycott directly echo Rosa Parks?",
+          "digest": "In Bristol, the bus firm and local white union workers quietly barred Black and Asian crews. In April 1963, Black British youth worker Paul Stephenson tested this ban. He booked skilled eighteen-year-old Guy Bailey an…"
+        },
+        {
+          "step": 3,
+          "title": "Britain’s Race Relations Acts (1965 & 1968)",
+          "question": "What pushed Harold Wilson to pass Britain’s 1965 Race Relations Act?",
+          "digest": "Bristol proved peaceful boycotts could beat hidden racism in Britain. In September 1963, Sikh conductor Raghbir Singh became Bristol’s first non-white bus crewman. Travelling for his Nobel Prize in December 1964, Martin…"
+        },
+        {
+          "step": 4,
+          "title": "Malcolm X in Britain & the 1968 Mexico City Olympics",
+          "question": "How did Malcolm X and the 1968 Olympics share human rights protest globally?",
+          "digest": "Ideas and support crossed the Atlantic in both directions. In February 1965, nine days before his murder, Malcolm X visited Smethwick near Birmingham where racist slogans stained an election. There he backed Indian and…"
+        },
+        {
+          "step": 5,
+          "title": "Two-Way Exchange: Inspiration or Home-Grown Agency?",
+          "question": "What balance explains US links versus proud anti-colonial British roots?",
+          "digest": "Historians still debate how deeply US Civil Rights shaped protest abroad. Clearly, Rosa Parks inspired Bristol, King’s 1964 visit sparked CARD, and Black Power symbols spread far. Those ideas echoed from Smethwick to…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Newspaper): Claudia Jones’s West Indian Gazette After Notting Hill (1959)",
+          "provenance": "Adapted from Claudia Jones’s editorial writing for the West Indian Gazette and the 1959 St Pancras Caribbean Carnival.",
+          "summary": "\"Our people are determined to stay in Britain and fight every racial insult—not by hiding indoors, but by showing our pride, our music, and our united demand for equal British citizenship.\""
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Recollection): Paul Stephenson Explains Testing Bristol’s Bus Ban (April 1963)",
+          "provenance": "Adapted from Paul Stephenson’s accounts of launching the 1963 Bristol Bus Boycott.",
+          "summary": "\"Guy Bailey was a good, clean, bright lad. When I phoned to say he was West Indian, the manager said, 'We don’t employ coloured people.' We remembered Montgomery and Rosa Parks, and said: we will boycott every bus in Bristol until this ban goes.\""
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Letter): Tony Benn MP Backs the Bristol Bus Boycott (May 1963)",
+          "provenance": "Adapted from Bristol South East MP Tony Benn’s public pledge supporting the 1963 boycott; portrait (CC BY-SA 3.0).",
+          "summary": "\"I shall stay off the buses even if I have to find a bike... The Colour Bar is an insult to every principle of human dignity in Britain.\""
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Interview): Tommie Smith Explains the 1968 Mexico City Podium Protest (1968)",
+          "provenance": "Adapted from Olympic gold medallist Tommie Smith’s 1968 explanations of the 16 October Mexico City victory-stand…",
+          "summary": "\"My raised right hand stood for the power in Black America. John’s raised left hand stood for unity. Our black socks without shoes stood for Black poverty—and Peter Norman wore our human rights badge because dignity belongs to everyone.\""
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Statute): UK Race Relations Act 1965, Section 1 (8 November 1965)",
+          "provenance": "Race Relations Act 1965 (c. 73), Section 1, Royal Assent 8 November 1965.",
+          "summary": "\"It shall be unlawful for any person, being the proprietor or manager of... any hotel, restaurant, cafe, public house, or place of public entertainment, to practise discrimination on the ground of colour, race, or ethnic or national origins.\""
+        }
+      ],
+      "vocab": [
+        "Colour Bar",
+        "Bristol Bus Boycott",
+        "Paul Stephenson",
+        "Claudia Jones",
+        "Race Relations Act 1965",
+        "Olympic Salute 1968",
+        "Thurgood Marshall (1908–1993)",
+        "Mamie Till-Mobley (1921–2003)",
+        "Rosa Parks (1913–2005)",
+        "Martin Luther King Jr. (1929–1968)",
+        "Ella Baker (1903–1986)",
+        "Diane Nash (b. 1938)",
+        "Fred Shuttlesworth (1922–2011)",
+        "Lyndon B. Johnson (1908–1973)",
+        "Fannie Lou Hamer (1917–1977)",
+        "John Lewis (1940–2020)",
+        "Malcolm X (1925–1965)",
+        "Stokely Carmichael (1941–1998)",
+        "Claudia Jones (1915–1964)",
+        "Paul Stephenson (b. 1937)"
+      ]
+    }
+  ]
+}

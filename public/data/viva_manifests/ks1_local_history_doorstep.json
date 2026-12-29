@@ -1,0 +1,398 @@
+{
+  "unitId": "ks1_local_history_doorstep",
+  "unitTitle": "KS1: History on Our Doorstep (Local Clues & Royal Postboxes)",
+  "keyStage": "KS1",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lh_l01",
+      "index": 0,
+      "title": "Lesson 1: Our Street Long Ago",
+      "enquiry": "What clues show our street changed over time?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "What clues show our street changed over time?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Right Outside Our Door",
+          "question": "Where can we look for old clues?",
+          "digest": "You do not need a plane to find history! Local history sits right outside our school. Old walls, shops, and bridges wait for sharp eyes."
+        },
+        {
+          "step": 2,
+          "title": "Old Brick Houses",
+          "question": "How do old houses look special?",
+          "digest": "Many old streets have tall brick houses. They often have chimneys for old coal fires. Families lived on these streets over 100 years ago!"
+        },
+        {
+          "step": 3,
+          "title": "Signs & Market Halls",
+          "question": "What big old buildings sit in town centres?",
+          "digest": "Many towns have an old market hall or clock tower. Long ago, people walked there to buy bread, apples, and warm wool clothes."
+        },
+        {
+          "step": 4,
+          "title": "Keeping Old Beside New",
+          "question": "Do old streets stay the same forever?",
+          "digest": "Streets change slowly over time. New signs and cars appear. Yet strong old stone bridges and brick walls still stand beside them today!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Old Brick Terrace Homes",
+          "provenance": "Geograph CC BY-SA 2.0",
+          "summary": "Tall chimneys are a classic clue from the 1800s."
+        },
+        {
+          "letter": "B",
+          "title": "Blue Plaque Wall Clue",
+          "provenance": "Wikimedia Commons CC BY-SA 2.0",
+          "summary": "Blue plaques share true stories from right on our street."
+        }
+      ],
+      "vocab": [
+        "local",
+        "change",
+        "Anthony Trollope",
+        "Queen Victoria (VR)",
+        "George & Robert Stephenson",
+        "King George (GR)",
+        "Orange Street Pupils",
+        "King Charles III (CIIIR)"
+      ]
+    },
+    {
+      "id": "lh_l02",
+      "index": 1,
+      "title": "Lesson 2: Royal Red Postboxes",
+      "enquiry": "How do red postboxes tell us their age?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How do red postboxes tell us their age?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Who Invented Pillar Boxes?",
+          "question": "Who helped put red postboxes on British streets?",
+          "digest": "Long ago, Anthony Trollope worked for the Post Office. In 1852, he put tall boxes on corners. People posted mail right there!"
+        },
+        {
+          "step": 2,
+          "title": "Oldest Box: VR!",
+          "question": "What does VR stand for on an old postbox?",
+          "digest": "Every postbox has a royal cypher. If you spot VR, it was made for Queen Victoria! Those boxes are over 125 years old!"
+        },
+        {
+          "step": 3,
+          "title": "GR & EIIR Boxes",
+          "question": "What letters mark 1900s postboxes?",
+          "digest": "Boxes marked GR came from King George. Later boxes marked EIIR came from Queen Elizabeth II. You can spot them all across Britain!"
+        },
+        {
+          "step": 4,
+          "title": "Newest Box: CIIIR!",
+          "question": "What letters sit on brand-new postboxes today?",
+          "digest": "Brand-new postboxes show CIIIR for King Charles III! Next time you walk to school, look closely at your local postbox!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Double EIIR Pillar Box",
+          "provenance": "Geograph CC BY-SA 2.0",
+          "summary": "EIIR boxes are the most common postboxes across Britain."
+        },
+        {
+          "letter": "B",
+          "title": "Old Street Shops",
+          "provenance": "Geograph CC BY-SA 2.0",
+          "summary": "Postboxes often stood right beside local corner shops."
+        }
+      ],
+      "vocab": [
+        "cypher",
+        "local",
+        "Anthony Trollope",
+        "Queen Victoria (VR)",
+        "George & Robert Stephenson",
+        "King George (GR)",
+        "Orange Street Pupils",
+        "King Charles III (CIIIR)"
+      ]
+    },
+    {
+      "id": "lh_l03",
+      "index": 2,
+      "title": "Lesson 3: Schools Long Ago",
+      "enquiry": "How was school different over 120 years ago?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How was school different over 120 years ago?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Tall Brick Schools",
+          "question": "What did Victorian school buildings look like?",
+          "digest": "Over 120 years ago, builders made tall brick schools. Windows sat high up on the wall. Pupils could not peek out!"
+        },
+        {
+          "step": 2,
+          "title": "School Children in 1894",
+          "question": "What did children wear to school in 1894?",
+          "digest": "This real 1894 photo shows a young class. Girls wore white aprons called pinafores. Boys wore wool coats and sturdy lace boots!"
+        },
+        {
+          "step": 3,
+          "title": "Writing on Stone Slates",
+          "question": "What did pupils write on before paper books?",
+          "digest": "Paper cost too much! Pupils wrote with chalk on a stone slate. Counting beads sat right along the bottom edge. Then they wiped it clean!"
+        },
+        {
+          "step": 4,
+          "title": "Happy Schools Today!",
+          "question": "How did schools change to today?",
+          "digest": "Schools saw huge change! Today we have cosy carpet spots, colourful books, playgrounds, and kindness rules. Learning is fun and bright!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Village Victorian School",
+          "provenance": "Geograph CC BY-SA 2.0",
+          "summary": "Many village school buildings from the 1800s are still used today!"
+        },
+        {
+          "letter": "B",
+          "title": "Old Schoolroom Plaque",
+          "provenance": "Geograph CC BY-SA 2.0",
+          "summary": "Old plaques record where generations of pupils learned to read."
+        }
+      ],
+      "vocab": [
+        "slate",
+        "change",
+        "Anthony Trollope",
+        "Queen Victoria (VR)",
+        "George & Robert Stephenson",
+        "King George (GR)",
+        "Orange Street Pupils",
+        "King Charles III (CIIIR)"
+      ]
+    },
+    {
+      "id": "lh_l04",
+      "index": 3,
+      "title": "Lesson 4: Maps & Stone Dates",
+      "enquiry": "How do old maps and stone dates tell stories?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How do old maps and stone dates tell stories?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Eyes Up for Stone Dates!",
+          "question": "What numbers hide high up on old walls?",
+          "digest": "Builders carved datestones right into stone walls! This stone says 1909. That tells us the building is over 115 years old!"
+        },
+        {
+          "step": 2,
+          "title": "Old Hand-Drawn Maps",
+          "question": "How did people draw maps before computers?",
+          "digest": "Long ago, map makers drew every map by hand with ink! Old maps show green fields where houses and playgrounds sit today."
+        },
+        {
+          "step": 3,
+          "title": "Hilltop Trig Pillars",
+          "question": "What are those short stone posts on hills?",
+          "digest": "Spot a short stone post on a hill? That is a trig pillar! Map makers stood on hills with tools to measure Britain carefully."
+        },
+        {
+          "step": 4,
+          "title": "Reading Town Clues",
+          "question": "How do maps and dates work together?",
+          "digest": "Spot a map? Spot a plaque or date? You are a real clue hunter! Each one shows how our town grew."
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Village Stone School",
+          "provenance": "Geograph CC BY-SA 2.0",
+          "summary": "Stone buildings like this village school have stood for over 130 years."
+        },
+        {
+          "letter": "B",
+          "title": "Historic Market Hall Arch",
+          "provenance": "Wikimedia Commons CC BY-SA 3.0",
+          "summary": "Carved crests and dates mark proud town landmarks."
+        }
+      ],
+      "vocab": [
+        "map",
+        "plaque",
+        "Anthony Trollope",
+        "Queen Victoria (VR)",
+        "George & Robert Stephenson",
+        "King George (GR)",
+        "Orange Street Pupils",
+        "King Charles III (CIIIR)"
+      ]
+    },
+    {
+      "id": "lh_l05",
+      "index": 4,
+      "title": "Lesson 5: Buses, Boats & Trains",
+      "enquiry": "How did travel around towns change over time?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How did travel around towns change over time?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Horse & Wooden Cart",
+          "question": "What pulled heavy loads on old roads?",
+          "digest": "Over 150 years ago, there were no cars or vans! Strong horses pulled wooden carts down bumpy lanes carrying milk, bread, and wood."
+        },
+        {
+          "step": 2,
+          "title": "Slow Boats on Canals",
+          "question": "Why did towns build flat canals?",
+          "digest": "Horses also pulled long boats down a flat canal! Narrowboats carried heavy coal and bricks safely past old arched brick bridges."
+        },
+        {
+          "step": 3,
+          "title": "Chug-Chug! Steam Trains",
+          "question": "What fast engine changed British travel?",
+          "digest": "Then came steam trains! In 1829, Stephenson’s Rocket zoomed along iron tracks. Suddenly families could reach seaside towns in hours!"
+        },
+        {
+          "step": 4,
+          "title": "Bright Red Buses Today",
+          "question": "How do buses look different today?",
+          "digest": "Big change brought smooth roads and red buses! Today buses and bikes are fast. They take kids to school safe and dry."
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Heritage Steam Train",
+          "provenance": "Geograph CC BY-SA 2.0",
+          "summary": "Preserved steam engines keep railway history alive today."
+        },
+        {
+          "letter": "B",
+          "title": "Old Stone River Bridge",
+          "provenance": "Geograph CC BY-SA 2.0",
+          "summary": "Old stone bridges link past travel straight to today."
+        }
+      ],
+      "vocab": [
+        "canal",
+        "change",
+        "Anthony Trollope",
+        "Queen Victoria (VR)",
+        "George & Robert Stephenson",
+        "King George (GR)",
+        "Orange Street Pupils",
+        "King Charles III (CIIIR)"
+      ]
+    },
+    {
+      "id": "lh_l06",
+      "index": 5,
+      "title": "Lesson 6: Our Town’s Story!",
+      "enquiry": "How can we share our town’s history story?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How can we share our town’s history story?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "We Are Local Detectives!",
+          "question": "What clues can you spot walking to school?",
+          "digest": "Now your eyes spot local clues everywhere! Look at postboxes and roofs. Check old stone dates too. Each clue tells a story."
+        },
+        {
+          "step": 2,
+          "title": "Celebrating Helpers on Walls",
+          "question": "Who gets remembered on a blue plaque?",
+          "digest": "A blue plaque sits on an old wall. It names kind folk who lived here. Nurses, writers, and teachers all helped our town."
+        },
+        {
+          "step": 3,
+          "title": "Old & New Side by Side",
+          "question": "How does our town keep old places safe?",
+          "digest": "Towns keep old halls, schools, and bridges safe. That way kids next can see them too. Old stones keep past days alive!"
+        },
+        {
+          "step": 4,
+          "title": "Your Own Doorstep Clue!",
+          "question": "What story will YOU tell a grown-up tonight?",
+          "digest": "History is right here! It starts at Our School and Our Town. Tell a grown-up tonight what you spotted!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Old High Street Clues",
+          "provenance": "Geograph CC BY-SA 2.0",
+          "summary": "Even an ordinary afternoon walk is full of real history clues."
+        },
+        {
+          "letter": "B",
+          "title": "Victorian Terraced Street",
+          "provenance": "Geograph CC BY-SA 2.0",
+          "summary": "Families live inside history every single day!"
+        }
+      ],
+      "vocab": [
+        "plaque",
+        "local",
+        "Anthony Trollope",
+        "Queen Victoria (VR)",
+        "George & Robert Stephenson",
+        "King George (GR)",
+        "Orange Street Pupils",
+        "King Charles III (CIIIR)"
+      ]
+    }
+  ]
+}

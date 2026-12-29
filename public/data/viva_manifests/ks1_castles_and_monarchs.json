@@ -1,0 +1,398 @@
+{
+  "unitId": "ks1_castles_and_monarchs",
+  "unitTitle": "KS1: Castles, Kings & Queens (1066–Today)",
+  "keyStage": "KS1",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "cm_l01",
+      "index": 0,
+      "title": "Lesson 1: Why Build a Castle?",
+      "enquiry": "Why did kings build castles long ago?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "Why did kings build castles long ago?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "A New King in 1066",
+          "question": "When did William build the first castles?",
+          "digest": "Long ago in 1066, King William came to England. People sewed his tale in wool cloth. He built strong new homes!"
+        },
+        {
+          "step": 2,
+          "title": "High Grassy Hills",
+          "question": "What is a motte?",
+          "digest": "First, men piled dirt into a hill. It was called a motte. A tall tower sat on top so guards saw far!"
+        },
+        {
+          "step": 3,
+          "title": "From Wood to Stone",
+          "question": "Why did builders switch to thick stone walls?",
+          "digest": "Wood could rot or burn. So William built a giant stone castle in London: the White Tower! Its walls stayed strong for over 900 years!"
+        },
+        {
+          "step": 4,
+          "title": "Homes for Many People",
+          "question": "Who lived inside a busy castle?",
+          "digest": "A castle was a big home too! Cooks, bakers, and kids lived inside. They worked side by side each day."
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Tower of London Guards",
+          "provenance": "Geograph CC BY-SA 2.0",
+          "summary": "Friendly Beefeaters guard and guide visitors at the Tower of London."
+        },
+        {
+          "letter": "B",
+          "title": "Conwy Castle Towers",
+          "provenance": "Geograph CC BY-SA 2.0",
+          "summary": "Conwy Castle sits right beside the water for ships and safety."
+        }
+      ],
+      "vocab": [
+        "castle",
+        "motte",
+        "King William I",
+        "King Edward I",
+        "Queen Elizabeth I",
+        "Queen Victoria",
+        "Queen Elizabeth II",
+        "King Charles III"
+      ]
+    },
+    {
+      "id": "cm_l02",
+      "index": 1,
+      "title": "Lesson 2: Moats & Tall Towers",
+      "enquiry": "What parts made a stone castle strong?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "What parts made a stone castle strong?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "A Watery Moat",
+          "question": "What ring of water surrounded Bodiam Castle?",
+          "digest": "Some stone castles had a wide moat. It was a ring of cool water. Swans swam outside the strong walls!"
+        },
+        {
+          "step": 2,
+          "title": "Gatehouse & Portcullis",
+          "question": "What heavy wooden gate slid down the doorway?",
+          "digest": "To get in, folks crossed a small bridge. A big iron gate slid down tight. That kept the home safe at night!"
+        },
+        {
+          "step": 3,
+          "title": "Winding Spiral Stairs",
+          "question": "Why did castle stairs twist round and round?",
+          "digest": "Tall towers had spiral stairs that spun up. Round steps saved space! Thin slits let cool air and light in."
+        },
+        {
+          "step": 4,
+          "title": "High Up on Battlements",
+          "question": "What bumpy walls topped every castle tower?",
+          "digest": "Bumpy stone walls sat on top. They were called battlements. Guards stood up high to watch the green hills!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "King Edward I Drawing",
+          "provenance": "Wikimedia Commons Public Domain",
+          "summary": "King Edward I ordered giant stone castles across Wales."
+        },
+        {
+          "letter": "B",
+          "title": "Conwy Castle Harbour",
+          "provenance": "Geograph CC BY-SA 2.0",
+          "summary": "Built over 700 years ago — and still standing strong!"
+        }
+      ],
+      "vocab": [
+        "moat",
+        "castle",
+        "King William I",
+        "King Edward I",
+        "Queen Elizabeth I",
+        "Queen Victoria",
+        "Queen Elizabeth II",
+        "King Charles III"
+      ]
+    },
+    {
+      "id": "cm_l03",
+      "index": 2,
+      "title": "Lesson 3: Inside a Castle Home",
+      "enquiry": "What was life like inside a busy castle?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "What was life like inside a busy castle?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Grand Great Hall",
+          "question": "Where did castle families eat and meet?",
+          "digest": "The biggest room was the Great Hall. Long wood desks sat in rows. Folks ate warm food by glow of wax."
+        },
+        {
+          "step": 2,
+          "title": "Warm Kitchen Hearth",
+          "question": "How did castle cooks make food without ovens?",
+          "digest": "No cookers sat there! Cooks worked by big hot fires. They made round bread and thick hot soup in iron pots!"
+        },
+        {
+          "step": 3,
+          "title": "Music & Happy Feasts",
+          "question": "What happened during a special castle feast?",
+          "digest": "On big days, guests came to a feast! They ate pies, fruit, and bread. Musicians played tunes and jesters told jokes."
+        },
+        {
+          "step": 4,
+          "title": "Shiny Metal Armour",
+          "question": "What heavy suits did guards wear on special days?",
+          "digest": "Guards wore strong suits of metal armour. Smiths made each shiny plate. It felt stiff and cold, not soft like socks!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Bodiam Castle Courtyard",
+          "provenance": "Geograph CC BY-SA 2.0",
+          "summary": "Green lawns outside castles made great play and picnic spaces."
+        },
+        {
+          "letter": "B",
+          "title": "Bayeux Tapestry Cloth",
+          "provenance": "Wikimedia Commons Public Domain",
+          "summary": "Bright stitched wool hangings warmed up cold stone rooms."
+        }
+      ],
+      "vocab": [
+        "feast",
+        "castle",
+        "King William I",
+        "King Edward I",
+        "Queen Elizabeth I",
+        "Queen Victoria",
+        "Queen Elizabeth II",
+        "King Charles III"
+      ]
+    },
+    {
+      "id": "cm_l04",
+      "index": 3,
+      "title": "Lesson 4: Queens Long Ago",
+      "enquiry": "Who were two famous Queens from long ago?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "Who were two famous Queens from long ago?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Queen Elizabeth I (1558)",
+          "question": "What did Tudor Queen Elizabeth I love to wear?",
+          "digest": "Long ago, Queen Elizabeth I ruled as monarch. She loved bright gowns and pearls. She liked plays and music too!"
+        },
+        {
+          "step": 2,
+          "title": "Paintings Before Cameras",
+          "question": "How do we know what Elizabeth I looked like?",
+          "digest": "No cameras were made yet! Painters drew her face in oil paint. Folks saw their Queen and her gold crown!"
+        },
+        {
+          "step": 3,
+          "title": "Queen Victoria (1837)",
+          "question": "How was Queen Victoria’s world different?",
+          "digest": "Later, young Queen Victoria took the throne! In her time, Britain got steam trains. It got VR postboxes and brick schools!"
+        },
+        {
+          "step": 4,
+          "title": "Two Strong Queens",
+          "question": "What stayed the same for both Queens?",
+          "digest": "Both monarchs lived long ago. Both wore shiny jewels and fine hats. Both led Britain in big times of change!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Royal Crown Illustration",
+          "provenance": "Wikimedia Commons Public Domain",
+          "summary": "The Imperial State Crown sparkles on special royal days."
+        },
+        {
+          "letter": "B",
+          "title": "King Edward I Print",
+          "provenance": "Wikimedia Commons Public Domain",
+          "summary": "Kings and queens were drawn in books as well as painted."
+        }
+      ],
+      "vocab": [
+        "monarch",
+        "crown",
+        "King William I",
+        "King Edward I",
+        "Queen Elizabeth I",
+        "Queen Victoria",
+        "Queen Elizabeth II",
+        "King Charles III"
+      ]
+    },
+    {
+      "id": "cm_l05",
+      "index": 4,
+      "title": "Lesson 5: Monarchs Today!",
+      "enquiry": "Who are our modern monarchs and how do we celebrate?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "Who are our modern monarchs and how do we celebrate?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Queen Elizabeth II (1952–2022)",
+          "question": "How long did Queen Elizabeth II serve Britain?",
+          "digest": "Queen Elizabeth II ruled for 70 years! She wore bright pink and blue coats. Crowds could spot her smile fast!"
+        },
+        {
+          "step": 2,
+          "title": "King Charles III Today",
+          "question": "Who became King in 2022?",
+          "digest": "Now King Charles III is our monarch! He wears a gold crown on big days. He loves green trees and parks!"
+        },
+        {
+          "step": 3,
+          "title": "The Sparkling Crown",
+          "question": "When does a monarch wear a crown?",
+          "digest": "The crown shines with bright gems. Kings do NOT wear it to bed or eat. They wear it on big days!"
+        },
+        {
+          "step": 4,
+          "title": "Street Parties & Crowns!",
+          "question": "How do families celebrate big royal days?",
+          "digest": "Towns hang bright flags and eat cake! Kids make paper crowns. Fun days like this make whole streets smile."
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Buckingham Palace Flags",
+          "provenance": "Wikimedia Commons CC BY-SA 3.0",
+          "summary": "Buckingham Palace is a busy royal home and workplace in London."
+        },
+        {
+          "letter": "B",
+          "title": "Beefeaters at the Tower",
+          "provenance": "Geograph CC BY-SA 2.0",
+          "summary": "The Crown Jewels live safely inside the Tower of London."
+        }
+      ],
+      "vocab": [
+        "crown",
+        "monarch",
+        "King William I",
+        "King Edward I",
+        "Queen Elizabeth I",
+        "Queen Victoria",
+        "Queen Elizabeth II",
+        "King Charles III"
+      ]
+    },
+    {
+      "id": "cm_l06",
+      "index": 5,
+      "title": "Lesson 6: Castles & Palaces",
+      "enquiry": "How do castles and palaces compare today?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "enquiry",
+          "tariff": "Lesson Enquiry",
+          "prompt": "How do castles and palaces compare today?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Both Castle & Home: Windsor",
+          "question": "Which famous home is both a castle AND a palace?",
+          "digest": "Windsor Castle is old and grand! It mixes thick stone walls with warm rooms. People still live there now!"
+        },
+        {
+          "step": 2,
+          "title": "Bright Modern Palaces",
+          "question": "How does Buckingham Palace look different from Bodiam?",
+          "digest": "Buckingham Palace has no moat or bridge! It has big glass lights and warm rooms. Many folk wave at the gate."
+        },
+        {
+          "step": 3,
+          "title": "Compare Old vs New!",
+          "question": "What changed over 900 years?",
+          "digest": "Old castles had tiny slits and warm fires. New palaces have big glass panes. Warm pipes keep each hall snug!"
+        },
+        {
+          "step": 4,
+          "title": "Ready to Explore!",
+          "question": "Why do we still visit old castles today?",
+          "digest": "Now families walk past calm moats and climb stone steps. Guides share old tales. Old halls keep our past close to you!"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Old Kitchen Hearth",
+          "provenance": "Wikimedia Commons CC0",
+          "summary": "Huge fireplaces heated food before electric ovens existed."
+        },
+        {
+          "letter": "B",
+          "title": "Modern Coronation Joy",
+          "provenance": "Wikimedia Commons CC0",
+          "summary": "Paper crowns link joyful kids today to almost 1,000 years of history!"
+        }
+      ],
+      "vocab": [
+        "palace",
+        "castle",
+        "King William I",
+        "King Edward I",
+        "Queen Elizabeth I",
+        "Queen Victoria",
+        "Queen Elizabeth II",
+        "King Charles III"
+      ]
+    }
+  ]
+}

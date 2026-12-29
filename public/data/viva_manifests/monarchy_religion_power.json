@@ -12,13 +12,10 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "mrp_l1_q1_explain_why",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
-          "prompt": "Explain why King Henry VIII broke with the Roman Catholic Church in the period 1527–1534.",
-          "stimulus": [
-            "The succession and Catherine of Aragon",
-            "Crown finances and monastic wealth"
-          ]
+          "id": "task_1",
+          "tariff": "12 mins",
+          "prompt": "Explain why King Henry VIII broke with the Roman Catholic Church and dissolved England’s monasteries between 1527 and 1540.",
+          "stimulus": []
         }
       ],
       "stages": [
@@ -62,21 +59,21 @@
         },
         {
           "letter": "B",
-          "title": "Source B (Dynastic Propaganda): The Family of Henry VIII: An Allegory of the Tudor Succession (c. 1545)",
-          "provenance": "",
-          "summary": "Allegorical dynastic painting (Royal Collection Trust) showing Henry VIII flanked by Jane Seymour and Prince Edward, with Mary and Philip (war) on the left and Elizabeth with Peace and Plenty on the right."
+          "title": "Source B (Rebel Oath): The Pilgrimage of Grace Oath (October 1536)",
+          "provenance": "Letters and Papers, Foreign and Domestic, Henry VIII, Vol. 11 (July–December 1536); British History Online (Public…",
+          "summary": "“Ye shall not enter into this our Pilgrimage of Grace for the Commonwealth, but only for the love that ye do bear unto Almighty God, his faith, and to Holy Church militant and the maintenance thereof, to the preservation of the King’s person and his issue, to…"
         },
         {
           "letter": "C",
-          "title": "Source C (Monarchical Supremacy): Portrait of King Henry VIII (Hans Holbein the Younger, c. 1537)",
+          "title": "Source C (Vernacular Scripture & Statecraft): Title Page of the Great Bible (Hans Holbein the Younger, 1539)",
           "provenance": "",
-          "summary": "Monumental full-length royal portrait of King Henry VIII after Hans Holbein the Younger's 1537 Whitehall Palace mural (Walker Art Gallery, Liverpool WAG 1350), projecting supreme monarchical majesty, broad-shouldered authority, and defiance of Rome."
+          "summary": "Hand-coloured 1539 woodcut title page of the Great Bible ('The Byble in Englyshe', National Library of Wales), showing King Henry VIII receiving the Word of God directly from heaven and handing Scripture downward to Archbishop Cranmer and Thomas Cromwell…"
         },
         {
           "letter": "D",
-          "title": "Source D (Vernacular Scripture & Statecraft): Title Page of the Great Bible (Hans Holbein the Younger, 1539)",
-          "provenance": "",
-          "summary": "Hand-coloured 1539 woodcut title page of the Great Bible ('The Byble in Englyshe', National Library of Wales), showing King Henry VIII receiving the Word of God directly from heaven and handing Scripture downward to Archbishop Cranmer and Thomas Cromwell…"
+          "title": "Source D (Prison Examination): The Latter Examination of Anne Askew (1547)",
+          "provenance": "John Bale (ed.), The lattre examinacion of Anne Askewe (1547); EEBO / Internet Archive (Public Domain, author died…",
+          "summary": "“Then they did put me on the rack, because I confessed no ladies or gentlewomen to be of my opinion, and thereon they kept me a long time; and because I lay still, and did not cry, my Lord Chancellor and Master Rich took pains to rack me with their own hands,…"
         },
         {
           "letter": "E",
@@ -120,15 +117,9 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "mrp_l2_q2_importance",
-          "tariff": "Enquiry Writing • Historical Importance (2 PEEL Paragraphs…",
-          "prompt": "Explain the importance of the Elizabethan Religious Settlement (1559) for religious stability in England.",
-          "stimulus": []
-        },
-        {
-          "id": "mrp_l2_q1_difference",
-          "tariff": "Short Comparison • Key Difference (1 PEEL Paragraph • 5…",
-          "prompt": "Explain one way in which Elizabeth I’s religious policy in 1559 was different from Mary I’s religious policy (1553–1558).",
+          "id": "task_1",
+          "tariff": "15 mins",
+          "prompt": "How far did Elizabeth I’s religious policy change from cautious compromise in 1559 to harsh confrontation by 1587?",
           "stimulus": []
         }
       ],
@@ -167,27 +158,27 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A (Civic Ceremonial): Queen Elizabeth I Carried in Royal Procession (Robert Peake the Elder, c. 1601)",
-          "provenance": "",
-          "summary": "Oil painting (Sherborne Castle) showing Queen Elizabeth I borne on an open litter by her courtiers through the streets, surrounded by loyal subjects and Knights of the Garter."
-        },
-        {
-          "letter": "B",
-          "title": "Source B (Statutory Reformation): The Act of Supremacy 1559 (1 Eliz. 1 c. 1) & The Oath of Supremacy",
+          "title": "Source A (Statutory Reformation): The Act of Supremacy 1559 (1 Eliz. 1 c. 1) & The Oath of Supremacy",
           "provenance": "",
           "summary": "The Queen’s highness is the only supreme governor of this realm, and of all other her highness’s dominions and countries, as well in all spiritual or ecclesiastical things or causes, as temporal... And that no foreign prince, person, prelate, state or…"
         },
         {
-          "letter": "C",
-          "title": "Source C (Liturgy & Via Media): The Book of Common Prayer (1559): The Ornaments Rubric and Communion Formula",
+          "letter": "B",
+          "title": "Source B (Liturgy & Via Media): The Book of Common Prayer (1559): The Ornaments Rubric and Communion Formula",
           "provenance": "",
           "summary": "The body of our Lord Jesus Christ, which was given for thee, preserve thy body and soul into everlasting life. Take and eat this in remembrance that Christ died for thee, and feed on him in thy heart by faith with thanksgiving."
         },
         {
-          "letter": "D",
-          "title": "Source D (Papal Excommunication): Pope Pius V, Papal Bull Regnans in Excelsis (25 February 1570)",
+          "letter": "C",
+          "title": "Source C (Papal Excommunication): Pope Pius V, Papal Bull Regnans in Excelsis (25 February 1570)",
           "provenance": "",
           "summary": "We do out of the fullness of our Apostolic power declare the aforesaid Elizabeth to be a heretic and an encourager of heretics, and her adherents in the matters aforesaid to have incurred the sentence of excommunication... And we do also declare her to be…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Recusant Account): The Execution of Margaret Clitherow in York (1586)",
+          "provenance": "John Mush, A True Report of the Life and Martyrdom of Mrs. Margaret Clitherow (1586), in John Morris (ed.), The…",
+          "summary": "“After this they laid weight upon her, which, when she first felt, she said, ‘Jesu! Jesu! Jesu! have mercy upon me!’ which were the last words which she was heard to speak. She was in dying one quarter of an hour. A sharp stone, as much as a man’s fist, was…"
         },
         {
           "letter": "E",
@@ -230,18 +221,9 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "mrp_l3_q2_narrative",
-          "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3…",
-          "prompt": "Write a narrative account analysing the key events of the Spanish Armada campaign in the summer of 1588.",
-          "stimulus": [
-            "The crescent formation in the Channel",
-            "The fireships at Calais"
-          ]
-        },
-        {
-          "id": "mrp_l3_q1_feature",
-          "tariff": "Short Historical Focus • Key Feature (1 Short Paragraph • 5…",
-          "prompt": "Describe one key feature of the English race-built warships designed by Sir John Hawkins.",
+          "id": "task_1",
+          "tariff": "12 mins",
+          "prompt": "Compare how English naval tactics, Spanish weaknesses, and Atlantic storms combined to defeat the Spanish Armada in 1588.",
           "stimulus": []
         }
       ],
@@ -304,9 +286,9 @@
         },
         {
           "letter": "E",
-          "title": "Source E (Providential Propaganda): Naval Reward Medal of Queen Elizabeth I: 'God Blew and They Were Scattered' (1588)",
-          "provenance": "",
-          "summary": "Silver victory medal (British Museum) struck to reward English naval officers, bearing the Latin inscription 'Flavit Jehovah et dissipati sunt' (God blew and they were scattered)."
+          "title": "Source E (Naval Dispatch): Lord Howard of Effingham on Starving English Sailors (10 August 1588)",
+          "provenance": "State Papers Domestic, Elizabeth, Vol. CCXIV, No. 66 (10 August 1588); J. K. Laughton (ed.), State Papers Relating to…",
+          "summary": "“Sickness and mortality begins wonderfully to grow amongst us; and it is a most pitiful sight to see, here at Margate, how the men, having no place to receive them into here, die in the streets. I am driven myself, of force, to come a-land, to see them…"
         }
       ],
       "vocab": [
@@ -341,13 +323,10 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "mrp_l4_q1_explain_why",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
-          "prompt": "Explain why Parliament put King Charles I on trial and executed him in January 1649.",
-          "stimulus": [
-            "Charles I’s refusal to accept constitutional limits",
-            "The outbreak of the Second Civil War (1648)"
-          ]
+          "id": "task_1",
+          "tariff": "15 mins",
+          "prompt": "Historians disagree over whether England’s 17th-century crisis was driven mainly by clashes over taxes, power, and rights (Christopher Hill) or by bitter religious fear (John Morrill). How far do you agree that religion was the main driver of the collapse of…",
+          "stimulus": []
         }
       ],
       "stages": [
@@ -385,21 +364,21 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A (Divine Monarchy): King Charles I in Three Positions (Sir Anthony van Dyck, 1635–1636)",
-          "provenance": "",
-          "summary": "Triple oil portrait Charles I in Three Positions painted by Sir Anthony van Dyck (1635–1636, Royal Collection Trust RCIN 404420) as a sculptor's model for Gian Lorenzo Bernini in Rome, capturing Charles I's serene conviction in his sacred Divine Right majesty."
-        },
-        {
-          "letter": "B",
-          "title": "Source B (Parliamentary Protest): The Grand Remonstrance (1 December 1641), Clauses 10 and 197",
+          "title": "Source A (Parliamentary Protest): The Grand Remonstrance (1 December 1641), Clauses 10 and 197",
           "provenance": "",
           "summary": "The root of all this mischief was a malignant and pernicious design of subverting the fundamental laws and principles of government, upon which the religion and justice of this kingdom are firmly established... That his Majesty may be pleased to employ such…"
         },
         {
+          "letter": "B",
+          "title": "Source B (Putney Debates): Colonel Thomas Rainsborough on Equal Voting Rights (29 October 1647)",
+          "provenance": "C. H. Firth (ed.), The Clarke Papers, Vol. 1 (London: Camden Society, 1891), p. 301; Internet Archive (Public Domain).",
+          "summary": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it’s clear, that every man that is to live under a government ought first by his own consent to put himself under that…"
+        },
+        {
           "letter": "C",
-          "title": "Source C (New Model Army Tactics): The Battle of Naseby (Edward Radclyffe, 14 June 1645)",
-          "provenance": "",
-          "summary": "Tactical battlefield panorama (National Army Museum) showing Sir Thomas Fairfax and Oliver Cromwell’s New Model Army crushing the Royalist army in Northamptonshire."
+          "title": "Source C (Women’s Petition): The Leveller Women’s Petition to Parliament (May 1649)",
+          "provenance": "To the Supream Authority of this Nation, the Commons assembled in Parliament (London, May 1649), British Library…",
+          "summary": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportionable share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes as…"
         },
         {
           "letter": "D",
@@ -409,7 +388,7 @@
         },
         {
           "letter": "E",
-          "title": "Source E (Constitutional Monarchy): The Bill of Rights Parchment Roll (16 December 1689)",
+          "title": "Source E (Constitutional Monarchy): The Bill of Rights Printed Statute Text (16 December 1689)",
           "provenance": "",
           "summary": "Printed statute text of the 1689 Bill of Rights ('An Act declaring the Rights and Liberties of the Subject, and settling the Succession of the Crown', 1 William & Mary Sess. 2 c. 2), establishing that monarchs cannot suspend laws, levy taxes, or raise…"
         }
@@ -446,15 +425,9 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "mrp_l5_q2_turning_point",
-          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs +…",
-          "prompt": "‘The execution of Charles I in 1649 was the most significant turning point in the struggle between Crown and Parliament.’ How far do you agree?",
-          "stimulus": []
-        },
-        {
-          "id": "mrp_l5_q1_consequence",
-          "tariff": "Short Explanation • One Consequence (1 PEEL Paragraph • 5…",
-          "prompt": "Explain one consequence of the Bill of Rights passed by Parliament in 1689.",
+          "id": "task_1",
+          "tariff": "12 mins",
+          "prompt": "What do primary sources from 1534 to 1700—the Act of Supremacy, James I’s 1610 speech, Hobbes’s 1651 Leviathan engraving, and Mary Astell’s critique—reveal about how power shifted between Crown, Church, and Parliament?",
           "stimulus": []
         }
       ],
@@ -499,27 +472,27 @@
         },
         {
           "letter": "B",
-          "title": "Source B (Imperial Protestant Identity): The Armada Portrait of Queen Elizabeth I (George Gower, 1588)",
-          "provenance": "",
-          "summary": "Monumental Armada Portrait of Queen Elizabeth I (c. 1588, Woburn Abbey / Royal Museums Greenwich ZBA7769), showing Elizabeth resting her hand upon the terrestrial globe beneath an imperial crown while English fireships scatter the wrecked Spanish Armada…"
-        },
-        {
-          "letter": "C",
-          "title": "Source C (Stuart Absolutism): King James I, Speech to Parliament on the Divine Right of Kings (21 March 1610)",
+          "title": "Source B (Stuart Absolutism): King James I, Speech to Parliament on the Divine Right of Kings (21 March 1610)",
           "provenance": "",
           "summary": "The state of monarchy is the supremest thing upon earth; for kings are not only God’s lieutenants upon earth, and sit upon God’s throne, but even by God himself they are called gods... As to dispute what God may do is blasphemy... so is it sedition in…"
         },
         {
-          "letter": "D",
-          "title": "Source D (Political Philosophy & Statecraft): Frontispiece of Thomas Hobbes’ Leviathan (Abraham Bosse, 1651)",
+          "letter": "C",
+          "title": "Source C (Political Philosophy & Statecraft): Frontispiece of Thomas Hobbes’ Leviathan (Abraham Bosse, 1651)",
           "provenance": "",
           "summary": "Etching by Abraham Bosse for Thomas Hobbes (British Library): A giant sovereign composed of hundreds of individual citizens rising above the landscape, holding sword and crosier."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Constitutional Critique): Mary Astell, Some Reflections upon Marriage (1700 / 1706)",
+          "provenance": "Mary Astell, Some Reflections upon Marriage (1700; 1706 Preface; 4th ed. London, 1730), p. 11; Project Gutenberg EBook…",
+          "summary": "“If all Men are born Free, how is it that all Women are born Slaves? As they must be, if the being subjected to the inconstant, uncertain, unknown, arbitrary Will of Men, be the perfect Condition of Slavery? And, if the Essence of Freedom consists, as our…"
         },
         {
           "letter": "E",
           "title": "Source E (Parliamentary Conditionality): Presentation of the Declaration of Rights to William and Mary (13 February 1689)",
           "provenance": "",
-          "summary": "Contemporary engraving (British Museum) showing the Speaker of the House of Commons presenting the Declaration of Rights to William III and Mary II in the Banqueting House at Whitehall."
+          "summary": "Nineteenth-century oil painting by Edward Matthew Ward (Palace of Westminster Collection, WOA 2588) depicting the Lords and Commons presenting the Declaration of Rights to William III and Mary II in the Banqueting House at Whitehall on 13 February 1689."
         }
       ],
       "vocab": [

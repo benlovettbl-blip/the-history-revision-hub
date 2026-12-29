@@ -1,0 +1,1362 @@
+{
+  "unitId": "cie_ww1",
+  "unitTitle": "The First World War, 1914–18",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "KT 1.1: Schlieffen Plan, Battle of the Marne & Race to the Sea (1914)",
+      "enquiry": "Why did the German Schlieffen Plan fail to win a quick victory in 1914?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "‘Belgian resistance was the main reason the Schlieffen Plan failed in 1914.’ How far do you agree? [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Why did the German advance stall at the Battle of the Marne? [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe the main features of the Schlieffen Plan. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Schlieffen Plan Assumptions",
+          "question": "What assumptions did Germany’s Schlieffen Plan rely upon?",
+          "digest": "Germany feared fighting a war on two fronts against France and Russia together. The Schlieffen Plan gambled on invading neutral Belgium to swing behind Paris, knocking France out in six weeks before moving east. Those…"
+        },
+        {
+          "step": 2,
+          "title": "Belgian Resistance & the BEF",
+          "question": "How did Belgian resistance and the BEF slow the German advance?",
+          "digest": "German troops expected a swift walk across Belgium, yet stubborn Belgian resistance at Liège delayed the timetable. Heavy siege guns smashed forts, yet Belgian soldiers blew up bridges and slowed vital supply wagons…"
+        },
+        {
+          "step": 3,
+          "title": "Russian Rapid Mobilisation",
+          "question": "Why did Russian rapid mobilisation disrupt the German plan?",
+          "digest": "Planners had counted on Russia needing six slow weeks to gather soldiers. Instead, Russian rapid mobilisation pushed two huge armies across East Prussia’s border within ten days, spreading panic among German landowners…"
+        },
+        {
+          "step": 4,
+          "title": "Battle of the Marne & Retreat to the Aisne",
+          "question": "How did the Battle of the Marne lead to a retreat to the Aisne?",
+          "digest": "Marching in blistering heat left German troops outrunning food and horse wagons, opening a wide gap between two armies near Paris. In early September, French and British troops counter-attacked during the Battle of the…"
+        },
+        {
+          "step": 5,
+          "title": "Race to the Sea & Stalemate",
+          "question": "How did the Race to the Sea create stalemate across the Western Front?",
+          "digest": "Through autumn 1914, each side marched north trying to outflank the other and reach Channel ports first. Known as the Race to the Sea , bloody clashes around Ypres halted both armies after terrible losses among early…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Ruin of Leuven University Library (August 1914)",
+          "provenance": "Photograph of the burned stone arches of Leuven (Louvain) University Library, Belgium, August 1914 (Public Domain).",
+          "summary": "Over 230,000 ancient books and manuscripts were destroyed when German troops burned parts of Leuven in August 1914."
+        },
+        {
+          "letter": "B",
+          "title": "British Volunteers Enlisting at a Racecourse (1914)",
+          "provenance": "Photograph of newly enlisted British civilian volunteers lining up in flat caps, late summer 1914 (Public Domain).",
+          "summary": "Hundreds of thousands rushed to volunteer believing the war would finish before Christmas 1914."
+        },
+        {
+          "letter": "C",
+          "title": "Belgian Nurse’s Letter From Liège (August 1914)",
+          "provenance": "Adapted composite reflecting eyewitness accounts of Belgian civilians and medical staff during the August 1914 siege.",
+          "summary": "King Albert I rejected Germany’s ultimatum demanding free passage through neutral Belgium."
+        },
+        {
+          "letter": "D",
+          "title": "Helmuth von Moltke’s Message to the Kaiser (September 1914)",
+          "provenance": "Attributed summary of German Chief of Staff Helmuth von Moltke’s tense report after the Battle of the Marne, September…",
+          "summary": "Moltke suffered a nervous collapse days after ordering the retreat to the Aisne and was replaced by Erich von Falkenhayn."
+        },
+        {
+          "letter": "E",
+          "title": "French Infantryman’s Diary on the Aisne (October 1914)",
+          "provenance": "Adapted composite reflecting diaries of ordinary French infantry soldiers digging in along the Aisne, autumn 1914.",
+          "summary": "By November 1914, over 400 miles of zig-zag earthworks stretched across northern France and Belgium."
+        }
+      ],
+      "vocab": [
+        "Schlieffen Plan",
+        "Two-front war",
+        "Belgian resistance",
+        "BEF",
+        "Mobilisation",
+        "Battle of the Marne",
+        "Race to the Sea",
+        "Stalemate",
+        "Sepoy Khudadad Khan",
+        "Second Lt Walter Tull",
+        "Edith Cavell",
+        "Vera Brittain",
+        "Rosa Luxemburg",
+        "Mustafa Kemal",
+        "Siegfried Sassoon",
+        "Sir Douglas Haig",
+        "Erich Ludendorff",
+        "Marshal Ferdinand Foch",
+        "David Lloyd George",
+        "Woodrow Wilson"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "KT 1.2: Trench Warfare, Daily Life & New Weapons (1914–1917)",
+      "enquiry": "Why did defence beat attack so consistently in Western Front trenches?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "‘New weapons solved the problem of trench stalemate by 1917.’ How far do you agree? [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Why did defence beat attack so consistently in the trenches? [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe the main features of a Western Front trench system. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Trench System Design & No-Man’s-Land",
+          "question": "How was a Western Front trench system built to protect soldiers?",
+          "digest": "Armies never dug straight lines because one blast could sweep an entire ditch. Instead, a trench system zig-zagged into front-line, support, and reserve rows joined by communication trenches. Sandbags topped front walls…"
+        },
+        {
+          "step": 2,
+          "title": "Mud, Rats, Lice & Trench Foot",
+          "question": "What everyday hardships made trench life unbearable?",
+          "digest": "Endless rain turned smashed clay into waist-deep mud swallowing mules, guns, and exhausted men. Giant rats fed on discarded tins and corpses, scuttling over sleeping faces in pitch dark. Tiny lice bred inside warm…"
+        },
+        {
+          "step": 3,
+          "title": "Machine Guns, Wire & Heavy Artillery",
+          "question": "Why did defence beat attack in trench warfare?",
+          "digest": "Modern weapons tipped the balance firmly toward defence beating attack . One water-cooled machine gun fired 500 bullets each minute, scything down advancing lines faster than riders or infantry could run. Tangled barbed…"
+        },
+        {
+          "step": 4,
+          "title": "Poison Gas & Flamethrowers",
+          "question": "Why did poison gas and flamethrowers fail to win decisive breakthroughs?",
+          "digest": "In April 1915 at Ypres, Germany unleashed chlorine poison gas , choking unprepared troops with blistering green clouds. Phosgene and mustard gas followed, burning eyes and lungs cruelly. Yet shifting winds blew gas back…"
+        },
+        {
+          "step": 5,
+          "title": "Tanks, Aircraft & Limited Breakthroughs",
+          "question": "Why did early tanks and aircraft deliver only limited breakthroughs?",
+          "digest": "Britain unveiled armoured tanks on the Somme in 1916 to crush barbed wire and cross trenches. Early models broke down constantly, sank in mud, crawled slower than walking speed, and choked crews inside baking engine…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Private’s Letter on Rats and Trench Foot (Winter 1915)",
+          "provenance": "Adapted composite reflecting front-line letters written by British infantrymen during the wet winter of 1915–1916.",
+          "summary": "Officers inspected feet daily and issued whale-oil grease plus dry spare socks whenever supplies arrived."
+        },
+        {
+          "letter": "B",
+          "title": "British War Office Order on Barbed Wire & Machine Guns (1915)",
+          "provenance": "Adapted summary of British operational notes analysing failed daytime attacks, autumn 1915.",
+          "summary": "Shrapnel shells often failed to snap heavy twisted wire before an assault."
+        },
+        {
+          "letter": "C",
+          "title": "Nurse’s Account of Mustard Gas Victims (1917)",
+          "provenance": "Adapted composite reflecting diaries of Volunteer Aid Detachment (VAD) nurses treating gas casualties behind the front.",
+          "summary": "Britain suffered tens of thousands of mustard-gas casualties after its introduction at Ypres in July 1917."
+        },
+        {
+          "letter": "D",
+          "title": "German Soldier’s Warning on Poison Gas Winds (1915)",
+          "provenance": "Adapted account echoing German front-line notes on gas cylinder deployments in Flanders, spring 1915.",
+          "summary": "Allied forces soon copied poison gas, turning it into a brutal weapon used by both sides."
+        },
+        {
+          "letter": "E",
+          "title": "Tank Commander’s Report From the Somme (September 1916)",
+          "provenance": "Adapted composite reflecting early British tank crew logs during their debut attack, 15 September 1916.",
+          "summary": "Only 18 of 49 Mark I tanks deployed on 15 September 1916 reached their planned starting line."
+        }
+      ],
+      "vocab": [
+        "Trench system",
+        "No-man’s-land",
+        "Trench foot",
+        "Machine gun",
+        "Heavy artillery",
+        "Poison gas",
+        "Flamethrower",
+        "Tank",
+        "Sepoy Khudadad Khan",
+        "Second Lt Walter Tull",
+        "Edith Cavell",
+        "Vera Brittain",
+        "Rosa Luxemburg",
+        "Mustafa Kemal",
+        "Siegfried Sassoon",
+        "Sir Douglas Haig",
+        "Erich Ludendorff",
+        "Marshal Ferdinand Foch",
+        "David Lloyd George",
+        "Woodrow Wilson"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "KT 1.3: Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917)",
+      "enquiry": "How costly were the great battles of attrition in 1916 and 1917?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "15 marks",
+          "prompt": "Write an account of how the Battle of Verdun, the Somme, and Passchendaele became battles of attrition in 1916–1917. [15 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "25 marks",
+          "prompt": "Discuss the extent to which new weapons caused the stalemate on the Western Front between 1914 and 1917. [25 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe what happened during the Battle of Passchendaele in 1917. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Verdun: Bleeding France White",
+          "question": "Why did Verdun become such a devastating battle of attrition?",
+          "digest": "In February 1916, German commander Erich von Falkenhayn targeted the historic fortress city of Verdun . He did not expect easy breakthrough; instead, Falkenhayn’s plan to bleed France white aimed to force proud French…"
+        },
+        {
+          "step": 2,
+          "title": "The Battle of the Somme: Haig & First Day",
+          "question": "Why did the first day of the Somme produce mass casualties?",
+          "digest": "On 1 July 1916, British commander Sir Douglas Haig opened the Battle of the Somme to relieve pressure on Verdun. A week-long bombardment fired 1.5 million shells meant to flatten German wire and silence bunkers. Many…"
+        },
+        {
+          "step": 3,
+          "title": "Creeping Barrage, Tanks & Somme Verdict",
+          "question": "How did the creeping barrage and tanks change the Somme campaign?",
+          "digest": "Learning painfully from July, Allied gunners adopted the creeping barrage —moving a curtain of shellfire slowly ahead of advancing infantry so defenders stayed pinned underground. In September, Britain also debuted…"
+        },
+        {
+          "step": 4,
+          "title": "Passchendaele: Third Ypres in Flooded Mud",
+          "question": "Why did Passchendaele become synonymous with mud and exhaustion?",
+          "digest": "In July 1917, Haig launched the Third Battle of Ypres, remembered forever as Passchendaele , aiming to capture Belgian U-boat ports on the coast. Heavy shelling shattered underground drainage pipes before weeks of…"
+        },
+        {
+          "step": 5,
+          "title": "Price of Attrition & Remembering the Dead",
+          "question": "What did 1916–1917 attrition achieve for either alliance?",
+          "digest": "Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele broke the trench deadlock openly. Yet relentless attrition hollowed out Germany’s experienced officer corps. Meanwhile, fresh imperial…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "French Soldier’s Account of the Sacred Way at Verdun (1916)",
+          "provenance": "Adapted composite reflecting diaries of French poilus rotating along the supply road to Verdun, spring 1916.",
+          "summary": "Over 75% of the entire French army fought at Verdun during 1916."
+        },
+        {
+          "letter": "B",
+          "title": "Private’s Diary From the First Day on the Somme (1 July 1916)",
+          "provenance": "Adapted composite reflecting surviving accounts of Pals battalion volunteers advancing on 1 July 1916.",
+          "summary": "Whole hometown streets lost dozens of sons in the same Pals battalion within minutes."
+        },
+        {
+          "letter": "C",
+          "title": "Field Marshal Haig’s Diary Defending the Somme (1916)",
+          "provenance": "Adapted summary of Sir Douglas Haig’s wartime diary entries justifying continued attrition, autumn 1916.",
+          "summary": "Critics later accused Haig of stubbornly repeating deadly frontal assaults."
+        },
+        {
+          "letter": "D",
+          "title": "British Artillerymen Hauling a Gun at Passchendaele (1917)",
+          "provenance": "Official British IWM photograph showing artillerymen dragging a gun out of deep mud onto duckboards near Chateau Wood,…",
+          "summary": "Shellfire smashed Flanders drainage ditches before the heaviest rains in thirty years struck."
+        },
+        {
+          "letter": "E",
+          "title": "Thiepval Memorial to the Missing of the Somme",
+          "provenance": "Modern colour photograph of the Thiepval Memorial overlooking former Somme battlefields (CC BY-SA).",
+          "summary": "Designed by Edwin Lutyens, the arch stands visible for miles across former farmland."
+        }
+      ],
+      "vocab": [
+        "Attrition",
+        "Verdun",
+        "Erich von Falkenhayn",
+        "Sir Douglas Haig",
+        "Battle of the Somme",
+        "Creeping barrage",
+        "Passchendaele",
+        "Mass casualties",
+        "Sepoy Khudadad Khan",
+        "Second Lt Walter Tull",
+        "Edith Cavell",
+        "Vera Brittain",
+        "Rosa Luxemburg",
+        "Mustafa Kemal",
+        "Siegfried Sassoon",
+        "Erich Ludendorff",
+        "Marshal Ferdinand Foch",
+        "David Lloyd George",
+        "Woodrow Wilson"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "KT 2.1: Eastern Front, Russian Collapse & Brest-Litovsk (1914–1918)",
+      "enquiry": "Why did Russia collapse out of the First World War by March 1918?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "‘Military defeat was the main reason Russia left the First World War in 1918.’ How far do you agree? [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Why did Russian morale collapse by 1917? [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe the main terms of the Treaty of Brest-Litovsk (March 1918). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "War of Movement: Tannenberg & Masurian Lakes",
+          "question": "Why did Russia suffer early disasters in this war of movement?",
+          "digest": "Unlike the narrow Western Front, the Eastern Front stretched over a thousand miles, allowing rapid sweeps in a war of movement . Russia possessed huge peasant armies yet terrible railways, uncoded radios, and rival…"
+        },
+        {
+          "step": 2,
+          "title": "Supply Collapse & the Brusilov Offensive",
+          "question": "How did the Brusilov Offensive and supply collapse weaken Russia?",
+          "digest": "Millions of Russian conscripts lacked rifles, winter boots, and basic shells, forcing unarmed men to seize weapons from fallen comrades. By 1915, grim supply breakdown stalled trains carrying bread and coal to freezing…"
+        },
+        {
+          "step": 3,
+          "title": "Declining Tsarist Morale",
+          "question": "Why did Tsarist morale collapse across soldiers and civilians?",
+          "digest": "Taking personal command in 1915 tied Tsar Nicholas II directly to every bloody retreat. Leaving Empress Alexandra and the unpopular mystic Rasputin guiding ministers in Petrograd deepened fury across nobles, workers,…"
+        },
+        {
+          "step": 4,
+          "title": "The 1917 Russian Revolution",
+          "question": "How did the 1917 Russian Revolution end Russia’s war effort?",
+          "digest": "In March 1917 (February old calendar), striking women textile workers and mutinying Petrograd soldiers toppled Tsar Nicholas II during the first 1917 Russian Revolution . Yet the new Provisional Government unwisely kept…"
+        },
+        {
+          "step": 5,
+          "title": "Treaty of Brest-Litovsk & Western Consequences",
+          "question": "Why did the March 1918 Treaty of Brest-Litovsk matter to the whole war?",
+          "digest": "On 3 March 1918, Bolshevik Russia signed the crippling Treaty of Brest-Litovsk with Germany. Lenin surrendered one-third of Russia’s population, rich Ukrainian farmland, major coal mines, and vast Baltic lands simply to…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Intercepted Radio Signal Warning Before Tannenberg (1914)",
+          "provenance": "Adapted summary illustrating Russian uncoded wireless traffic intercepted by German intelligence, August 1914.",
+          "summary": "Rival Russian generals Samsonov and Rennenkampf failed to coordinate support during the encirclement."
+        },
+        {
+          "letter": "B",
+          "title": "Russian Peasant Soldier’s Letter on Rifle Shortages (1915)",
+          "provenance": "Adapted composite reflecting letters sent home by Russian conscripts during the 1915 Great Retreat.",
+          "summary": "Nearly one-third of Russian recruits lacked working rifles during severe 1915 shortages."
+        },
+        {
+          "letter": "C",
+          "title": "Woman Textile Worker’s Account From Petrograd (March 1917)",
+          "provenance": "Adapted composite echoing eyewitness testimonies of Petrograd women sparking the March 1917 strike.",
+          "summary": "International Women’s Day marches on 23 February (8 March new calendar) ignited the uprising."
+        },
+        {
+          "letter": "D",
+          "title": "Lenin’s Appeal for Immediate Peace (November 1917)",
+          "provenance": "Adapted summary of Bolshevik Decree on Peace arguments issued immediately after taking power, November 1917.",
+          "summary": "Germany demanded harsh terms knowing Russia’s army had virtually stopped fighting."
+        },
+        {
+          "letter": "E",
+          "title": "Summary of Losses Under Brest-Litovsk (March 1918)",
+          "provenance": "Compiled figures showing major economic and territorial losses ceded by Russia, 3 March 1918.",
+          "summary": "Britain and France later cited Brest-Litovsk when imposing harsh terms on defeated Germany."
+        }
+      ],
+      "vocab": [
+        "War of movement",
+        "Tannenberg",
+        "Masurian Lakes",
+        "Brusilov Offensive",
+        "Supply collapse",
+        "Tsarist morale",
+        "Bolsheviks",
+        "Treaty of Brest-Litovsk",
+        "Sepoy Khudadad Khan",
+        "Second Lt Walter Tull",
+        "Edith Cavell",
+        "Vera Brittain",
+        "Rosa Luxemburg",
+        "Mustafa Kemal",
+        "Siegfried Sassoon",
+        "Sir Douglas Haig",
+        "Erich Ludendorff",
+        "Marshal Ferdinand Foch",
+        "David Lloyd George",
+        "Woodrow Wilson"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "KT 2.2: Gallipoli, Middle East, Colonies & Imperial Troops (1915–1918)",
+      "enquiry": "How did Gallipoli, the Middle East, and imperial troops widen the Great War?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "‘Other fronts outside Western Europe played only a minor part in Allied victory.’ How far do you agree? [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Why did the Gallipoli campaign fail in 1915? [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe how imperial troops and workers contributed to the Allied war effort. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Dardanelles Failure & Anzac Cove",
+          "question": "Why did the Gallipoli campaign stumble right from the start?",
+          "digest": "Seeking a way around Western Front deadlock in the Gallipoli campaign, Winston Churchill urged forcing the Dardanelles strait to knock out the Ottoman Empire and reopen supply routes to Russia. Yet hidden mines and…"
+        },
+        {
+          "step": 2,
+          "title": "Ottoman Defence & Evacuation",
+          "question": "How did Ottoman defence defeat the Gallipoli landings?",
+          "digest": "At Gallipoli, determined Ottoman commander Mustafa Kemal rallied defenders along steep cliffs, ordering troops not to retreat a single step. Fresh British landings at Suvla Bay in August 1915 stalled through hesitant…"
+        },
+        {
+          "step": 3,
+          "title": "Middle East, Arab Revolt & T. E. Lawrence",
+          "question": "How did the Arab Revolt and T. E. Lawrence weaken Ottoman rule?",
+          "digest": "Across the Middle East, British and Indian armies fought Ottoman forces defending Palestine and Mesopotamia—suffering a humiliating 1916 surrender at the Siege of Kut before regrouping. Britain also encouraged the 1916…"
+        },
+        {
+          "step": 4,
+          "title": "Fighting Across German Colonies",
+          "question": "What role did colonial battles play in making this a truly global war?",
+          "digest": "Within months of August 1914, fighting swept through German colonies in Togo, Cameroon, South-West Africa, East Africa, and the Pacific. Allied armies seized German radio stations and deep harbours rapidly to deny enemy…"
+        },
+        {
+          "step": 5,
+          "title": "Indian, African, Canadian, ANZAC & Caribbean Troops",
+          "question": "How vital were imperial troops and workers to the Allied victory?",
+          "digest": "Without empire support, Britain could never have held Europe’s trenches. Over 1.3 million Indian soldiers served across France, East Africa, and the Middle East—winning eleven Victoria Crosses. African , Canadian , and…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "ANZAC Soldier’s Diary at Anzac Cove (May 1915)",
+          "provenance": "Adapted composite echoing diaries of Australian infantry dug into Gallipoli slopes, spring 1915.",
+          "summary": "More than 11,000 Australian and New Zealand soldiers died during the eight-month campaign."
+        },
+        {
+          "letter": "B",
+          "title": "Mustafa Kemal’s Famous Order to Ottoman Troops (April 1915)",
+          "provenance": "Recorded battlefield order issued by Ottoman Lieutenant-Colonel Mustafa Kemal at Gallipoli, 25 April 1915.",
+          "summary": "Kemal later led Turkey’s War of Independence and became known as Atatürk."
+        },
+        {
+          "letter": "C",
+          "title": "T. E. Lawrence on Guerrilla Raids (1917)",
+          "provenance": "Adapted summary reflecting T. E. Lawrence’s wartime notes on Arab Revolt railway tactics, 1917.",
+          "summary": "Arab fighters later felt betrayed when secret Britain–France deals carved up the Middle East."
+        },
+        {
+          "letter": "D",
+          "title": "African Carrier Corps Porter Account (East Africa, 1917)",
+          "provenance": "Adapted composite reflecting testimonies of East African porters recruited for British supply columns.",
+          "summary": "Approximately 100,000 African carriers died during the East African campaign alone."
+        },
+        {
+          "letter": "E",
+          "title": "Indian Sepoy’s Letter From France (1915)",
+          "provenance": "Adapted extract reflecting censored letters sent by Indian Army soldiers serving in Flanders, early 1915.",
+          "summary": "Over 74,000 Indian soldiers died fighting for Britain across all fronts during the war."
+        }
+      ],
+      "vocab": [
+        "Dardanelles",
+        "Gallipoli",
+        "Anzac Cove",
+        "Ottoman defence",
+        "Arab Revolt",
+        "T. E. Lawrence",
+        "German colonies",
+        "Imperial troops",
+        "Sepoy Khudadad Khan",
+        "Second Lt Walter Tull",
+        "Edith Cavell",
+        "Vera Brittain",
+        "Rosa Luxemburg",
+        "Mustafa Kemal",
+        "Siegfried Sassoon",
+        "Sir Douglas Haig",
+        "Erich Ludendorff",
+        "Marshal Ferdinand Foch",
+        "David Lloyd George",
+        "Woodrow Wilson"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "KT 2.3: War at Sea: Jutland, Blockade & U-Boat Campaign (1914–1918)",
+      "enquiry": "Why did British sea control matter more than winning the Battle of Jutland?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "15 marks",
+          "prompt": "Write an account of the war at sea, including the British blockade, the Battle of Jutland, and the U-boat campaign. [15 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "25 marks",
+          "prompt": "Discuss how important fronts outside the Western Front were in determining the outcome of the First World War. [25 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe how the Allied convoy system protected merchant shipping. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The British Naval Blockade",
+          "question": "How did the British naval blockade slowly strangle Germany?",
+          "digest": "Controlling the North Sea exits with its superior Grand Fleet, Britain enforced a ruthless British naval blockade . Royal Navy cruisers stopped even neutral merchant ships bound for German ports, seizing wheat, meat,…"
+        },
+        {
+          "step": 2,
+          "title": "Battle of Jutland: Tactical Draw vs Strategic Control",
+          "question": "Why did the Battle of Jutland leave Britain with strategic sea control?",
+          "digest": "On 31 May 1916, Admiral John Jellicoe ’s Grand Fleet met Admiral Reinhard Scheer ’s High Seas Fleet. This Battle of Jutland became the war’s only major battleship duel. Britain lost fourteen ships and 6,094 sailors…"
+        },
+        {
+          "step": 3,
+          "title": "German U-Boats & Sinking of the Lusitania",
+          "question": "How did German U-boats and the Lusitania outrage world opinion?",
+          "digest": "Stealthy German U-boats hunted Allied merchant ships carrying wheat and munitions from North America. In May 1915, submarine U-20 torpedoed the British passenger liner Lusitania off Ireland without warning, killing…"
+        },
+        {
+          "step": 4,
+          "title": "Unrestricted Submarine Warfare",
+          "question": "Why did Germany restart unrestricted submarine warfare in February 1917?",
+          "digest": "Desperate to knock Britain out through hunger before American armies could arrive, Germany declared unrestricted warfare in February 1917—sinking every Allied or neutral ship around Britain without warning. By April,…"
+        },
+        {
+          "step": 5,
+          "title": "The Allied Convoy System",
+          "question": "How did the Allied convoy system defeat the U-boat threat?",
+          "digest": "Urged on by Prime Minister David Lloyd George, admirals adopted the Allied convoy system in May 1917. Instead of lone ships wandering helplessly, clusters of twenty or more merchant vessels sailed tightly guarded by…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Royal Navy Seaman’s Account of Jutland (June 1916)",
+          "provenance": "Adapted composite echoing letters of British Grand Fleet sailors after the Battle of Jutland, 1916.",
+          "summary": "Weak magazine flash protection caused British battlecruisers Queen Mary, Indefatigable, and Invincible to blow up rapidly."
+        },
+        {
+          "letter": "B",
+          "title": "British Newspaper Headline vs Real Outcome (June 1916)",
+          "provenance": "Summary contrasting early press reactions to Jutland with long-term naval control statistics.",
+          "summary": "A famous US journalist quipped that “the German fleet assaulted its jailer, then went back to jail.”"
+        },
+        {
+          "letter": "C",
+          "title": "Lusitania Survivor’s Testimony (May 1915)",
+          "provenance": "Adapted composite reflecting eyewitness accounts of civilians rescued after U-20 sank the Lusitania off Kinsale, 7 May…",
+          "summary": "The ship also quietly carried rifle cartridges inside its cargo hold."
+        },
+        {
+          "letter": "D",
+          "title": "German Admiral’s Argument for U-Boats (January 1917)",
+          "provenance": "Adapted summary of German Admiralty memo urging unrestricted submarine warfare, January 1917.",
+          "summary": "Two months later, the United States declared war on Germany on 6 April 1917."
+        },
+        {
+          "letter": "E",
+          "title": "Merchant Ship Losses Table (1917)",
+          "provenance": "Compiled Allied shipping statistics showing monthly tons sunk before and after May 1917 convoys.",
+          "summary": "Lloyd George personally pressed reluctant admirals to try escorted convoys."
+        }
+      ],
+      "vocab": [
+        "British naval blockade",
+        "Battle of Jutland",
+        "Strategic sea control",
+        "German U-boats",
+        "Lusitania",
+        "Unrestricted warfare",
+        "Allied convoy system",
+        "Depth charges",
+        "Sepoy Khudadad Khan",
+        "Second Lt Walter Tull",
+        "Edith Cavell",
+        "Vera Brittain",
+        "Rosa Luxemburg",
+        "Mustafa Kemal",
+        "Siegfried Sassoon",
+        "Sir Douglas Haig",
+        "Erich Ludendorff",
+        "Marshal Ferdinand Foch",
+        "David Lloyd George",
+        "Woodrow Wilson"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "KT 3.1: British Home Front: DORA, Conscription & Women’s Work",
+      "enquiry": "How deeply did total war reshape daily life on the British Home Front?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "‘Women’s wartime work permanently transformed women’s lives in Britain by 1918.’ How far do you agree? [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Why did Britain introduce compulsory conscription in 1916? [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe how DORA affected British civilians during the First World War. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "DORA Controls, Censorship & Zeppelin Raids",
+          "question": "How did DORA controls change everyday life in wartime Britain?",
+          "digest": "Days after war began, Parliament passed the Defence of the Realm Act, or DORA . Ministers gained sweeping DORA controls to seize factories, cut pub hours, enforce blackout curtains, and apply strict newspaper censorship…"
+        },
+        {
+          "step": 2,
+          "title": "Food Queues & Compulsory Rationing",
+          "question": "Why did food queues lead Britain to introduce compulsory rationing?",
+          "digest": "When unrestricted U-boat attacks sank grain ships in 1917, prices soared while long food queues coiled outside bakeries and butchers’ shops before dawn. Working families grew furious watching wealthy buyers hoard scarce…"
+        },
+        {
+          "step": 3,
+          "title": "Recruitment, Pals Battalions & 1916 Conscription",
+          "question": "Why did Britain move from Pals battalions to 1916 conscription?",
+          "digest": "Early voluntary recruitment brought hundreds of thousands of eager men into local Pals battalions , letting friends, football teams, and factory workmates serve together. Yet terrible Somme and Gallipoli losses…"
+        },
+        {
+          "step": 4,
+          "title": "The Shell Crisis & Munitions Factories",
+          "question": "How did Britain solve the 1915 shell crisis?",
+          "digest": "In spring 1915, newspapers revealed a shocking shell crisis : front-line gunners ran dangerously short of high-explosive shells. David Lloyd George became Minister of Munitions, building giant state workshops and…"
+        },
+        {
+          "step": 5,
+          "title": "Women in Transport, Farming, Nursing & 1918 Vote",
+          "question": "How did women’s war work lead toward the 1918 vote?",
+          "digest": "Across Britain, women drove buses and trams in transport , ploughed fields in the Women’s Land Army for vital farming , and saved thousands of lives through brave front-line nursing . Though paid less than men and often…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "DORA Regulations Notice (1915)",
+          "provenance": "Summary of typical Defence of the Realm Act restrictions posted in British towns and newspapers.",
+          "summary": "Critics complained DORA restricted free speech, though most citizens accepted measures as vital for victory."
+        },
+        {
+          "letter": "B",
+          "title": "London Mother’s Diary on Food Queues (January 1918)",
+          "provenance": "Adapted composite echoing working-class diary notes just before compulsory rationing began, early 1918.",
+          "summary": "Compulsory rationing began with sugar in January 1918 before extending to meat, butter, and jam."
+        },
+        {
+          "letter": "C",
+          "title": "Munitionette’s Letter on Yellow TNT Skin (1917)",
+          "provenance": "Adapted composite reflecting testimonies of British women shell-fillers at Woolwich and Gretna, 1917.",
+          "summary": "Over 600 British women died from munitions explosions and TNT poisoning during the war."
+        },
+        {
+          "letter": "D",
+          "title": "David Lloyd George on the Shell Crisis (1915)",
+          "provenance": "Adapted summary of Lloyd George’s parliamentary appeal establishing the Ministry of Munitions, spring 1915.",
+          "summary": "By 1918, British factories produced more shells each week than they had in all of 1914."
+        },
+        {
+          "letter": "E",
+          "title": "Representation of the People Act Summary (February 1918)",
+          "provenance": "Outline of voting reforms enacted by Parliament in February 1918.",
+          "summary": "The same Act finally gave the vote to all working-class men aged 21 and over."
+        }
+      ],
+      "vocab": [
+        "DORA",
+        "Censorship",
+        "Zeppelin raids",
+        "Rationing",
+        "Pals battalions",
+        "Conscription",
+        "Shell crisis",
+        "Munitions factories",
+        "Sepoy Khudadad Khan",
+        "Second Lt Walter Tull",
+        "Edith Cavell",
+        "Vera Brittain",
+        "Rosa Luxemburg",
+        "Mustafa Kemal",
+        "Siegfried Sassoon",
+        "Sir Douglas Haig",
+        "Erich Ludendorff",
+        "Marshal Ferdinand Foch",
+        "David Lloyd George",
+        "Woodrow Wilson"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "KT 3.2: German Home Front: Blockade, Turnip Winter & Hardship",
+      "enquiry": "How severely did the Allied blockade break the German Home Front?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "‘The British naval blockade was the most damaging hardship on the German Home Front.’ How far do you agree? [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Why did trust in Kaiser Wilhelm II collapse on the German Home Front by 1918? [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe hardships faced by German civilians during the Turnip Winter (1916–17). [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Allied Naval Blockade & Severe Civilian Hunger",
+          "question": "Why did the Allied naval blockade hit German civilians so brutally?",
+          "digest": "Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea. Once Britain’s Allied naval blockade sealed North Sea lanes, cutting imports of grain, fats, coffee, and raw materials…"
+        },
+        {
+          "step": 2,
+          "title": "The Turnip Winter & Ersatz Food",
+          "question": "What made the Turnip Winter of 1916–1917 so devastating?",
+          "digest": "Wet blight wiped out Germany’s autumn 1916 potato crop right before freezing frost hit. Through the infamous Turnip Winter (1916–1917) , families ate cattle turnips boiled for soup, mashed as potatoes, baked into soggy…"
+        },
+        {
+          "step": 3,
+          "title": "Coal Shortages & Rising Civilian Deaths",
+          "question": "How did coal shortages compound rising civilian deaths?",
+          "digest": "Conscripting miners and seizing trains for troops caused crippling coal shortages in freezing cities. Apartments went unheated, gas lights shut down early, and schools closed simply to save precious fuel for steelworks…"
+        },
+        {
+          "step": 4,
+          "title": "Wartime Strikes & Spanish Flu",
+          "question": "How did wartime strikes and Spanish flu push Germany toward collapse?",
+          "digest": "Anger at hunger, black markets, and endless war exploded into massive wartime strikes . In January 1918, roughly one million German metal and munitions workers walked out demanding peace without conquest, bread, and…"
+        },
+        {
+          "step": 5,
+          "title": "Crumbling Trust in Kaiser Wilhelm II",
+          "question": "Why did Germans lose trust in Kaiser Wilhelm II by autumn 1918?",
+          "digest": "Censored newspapers kept boasting Germany stood on the edge of victory, even while soldiers wrote home describing empty kitchens and crumbling trenches. By 1917, Generals Hindenburg and Ludendorff virtually ran the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "German Weekly Urban Food Rations (1918)",
+          "provenance": "Compiled historical estimates comparing official German weekly rations against pre-war norms.",
+          "summary": "Wealthy citizens bypassed low rations through illegal rural black-market trading."
+        },
+        {
+          "letter": "B",
+          "title": "Berlin Mother’s Diary During the Turnip Winter (January 1917)",
+          "provenance": "Adapted composite reflecting surviving civilian diaries written in Berlin during the 1916–1917 winter.",
+          "summary": "Rations dropped to roughly 1,000 calories per day in urban centres—below starvation thresholds."
+        },
+        {
+          "letter": "C",
+          "title": "German Medical Officer’s Report on Blockade Deaths (1918)",
+          "provenance": "Adapted summary reflecting official German Reich Health Office assessments of wartime malnutrition.",
+          "summary": "Severe malnutrition weakened German civilians across every year of the 1914–1918 war."
+        },
+        {
+          "letter": "D",
+          "title": "Berlin Munitions Striker’s Leaflet (January 1918)",
+          "provenance": "Adapted composite reflecting underground socialist demands during the January 1918 strikes.",
+          "summary": "Police and troops crushed the strikes harshly, drafting ringleaders straight to front-line trenches."
+        },
+        {
+          "letter": "E",
+          "title": "Soldiers’ Letter Contrasting Censorship & Reality (1918)",
+          "provenance": "Adapted composite echoing German letters sent home contradicting optimistic press claims, spring 1918.",
+          "summary": "Hindenburg and Ludendorff blamed politicians later through the false “stab-in-the-back” myth."
+        }
+      ],
+      "vocab": [
+        "Allied naval blockade",
+        "Turnip Winter",
+        "Ersatz food",
+        "Coal shortages",
+        "Civilian deaths",
+        "Wartime strikes",
+        "Spanish flu",
+        "Kaiser Wilhelm II",
+        "Sepoy Khudadad Khan",
+        "Second Lt Walter Tull",
+        "Edith Cavell",
+        "Vera Brittain",
+        "Rosa Luxemburg",
+        "Mustafa Kemal",
+        "Siegfried Sassoon",
+        "Sir Douglas Haig",
+        "Erich Ludendorff",
+        "Marshal Ferdinand Foch",
+        "David Lloyd George",
+        "Woodrow Wilson"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "KT 3.3: Propaganda, Censorship & Conscientious Objectors",
+      "enquiry": "How did governments control public opinion and punish war dissent?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "15 marks",
+          "prompt": "Write an account of how propaganda, censorship, and conscientious objection operated on the British home front during the First World War. [15 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "25 marks",
+          "prompt": "Discuss how important the British and German home fronts were in deciding the outcome of the First World War. [25 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe how conscientious objectors were treated in Britain during the war. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Posters, Newspapers & Official War Films",
+          "question": "How did propaganda win public support across wartime Britain?",
+          "digest": "Before radio or television, colourful propaganda posters carried powerful messages across every street corner, shaming men to enlist and demonising Germany after Belgium’s invasion. Patriotism also filled daily…"
+        },
+        {
+          "step": 2,
+          "title": "Censoring Battlefield Casualties",
+          "question": "How did governments censor battlefield casualties and bad news?",
+          "digest": "Controlling truth mattered just as much as inspiring pride. Under DORA, war offices practised strict censoring of battlefield casualties , delaying terrible loss lists, blurring photographs of corpses, and checking…"
+        },
+        {
+          "step": 3,
+          "title": "White Feathers & Anti-German Hostility",
+          "question": "How did patriotic pressure and anti-German hostility affect ordinary lives?",
+          "digest": "Neighbourhood scrutiny created intense patriotic pressure . Some women handed out white feathers as symbols of cowardice to young men out of uniform in public parks, accidentally shaming wounded veterans on leave or key…"
+        },
+        {
+          "step": 4,
+          "title": "Conscientious Objectors & Tribunals",
+          "question": "What happened to conscientious objectors before wartime tribunals?",
+          "digest": "Roughly 16,000 British men registered as conscientious objectors , refusing military service for religious beliefs (such as Quakers), moral horror at killing, or political opposition to war. Local tribunals questioned…"
+        },
+        {
+          "step": 5,
+          "title": "Prison & Resistance to Military Service",
+          "question": "How harshly were absolutist objectors punished for resistance?",
+          "digest": "Over 6,000 conscientious objectors were jailed in brutal prison cells under hard labour and strict silence rules, leaving dozens broken or dead from illness. Thirty-five objectors, including the Richmond Sixteen, were…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Viewer’s Memory of The Battle of the Somme Film (1916)",
+          "provenance": "Adapted composite reflecting British cinema reactions to the August 1916 official documentary.",
+          "summary": "Nearly twenty million Britons—almost half the population—watched the film within weeks."
+        },
+        {
+          "letter": "B",
+          "title": "Siegfried Sassoon’s Soldier’s Declaration (July 1917)",
+          "provenance": "Short excerpt from decorated officer Siegfried Sassoon’s public protest letter sent to his commanding officer, 1917.",
+          "summary": "Rather than court-martialling him publicly, officials declared Sassoon suffering from shell shock."
+        },
+        {
+          "letter": "C",
+          "title": "Wounded Veteran Receiving a White Feather (1915)",
+          "provenance": "Adapted eyewitness account echoing widespread wartime press stories of misplaced white-feather shaming.",
+          "summary": "King George V later issued small silver lapel badges so discharged wounded men could avoid harassment."
+        },
+        {
+          "letter": "D",
+          "title": "Quaker Witness Before a Local Tribunal (1916)",
+          "provenance": "Adapted composite echoing British local military service tribunal transcripts, spring 1916.",
+          "summary": "Men denied exemption were automatically handed over to the army where refusing orders became court-martial crime."
+        },
+        {
+          "letter": "E",
+          "title": "Richmond Sixteen Pencil Graffiti on Castle Cell Walls (1916)",
+          "provenance": "Adapted record of messages scratched onto stone walls inside Richmond Castle cells by imprisoned COs, May 1916.",
+          "summary": "Sixteen men were sent to Boulogne, France, where refusing orders carried the death penalty."
+        }
+      ],
+      "vocab": [
+        "Propaganda",
+        "Official war films",
+        "Battlefield casualties",
+        "White feathers",
+        "Anti-German hostility",
+        "Conscientious objectors",
+        "Tribunals",
+        "Absolutists",
+        "Sepoy Khudadad Khan",
+        "Second Lt Walter Tull",
+        "Edith Cavell",
+        "Vera Brittain",
+        "Rosa Luxemburg",
+        "Mustafa Kemal",
+        "Siegfried Sassoon",
+        "Sir Douglas Haig",
+        "Erich Ludendorff",
+        "Marshal Ferdinand Foch",
+        "David Lloyd George",
+        "Woodrow Wilson"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "KT 4.1: Entry of the United States (1917)",
+      "enquiry": "Why did the United States join the First World War in April 1917?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "‘The Zimmermann Telegram was the main reason the United States entered the war in 1917.’ How far do you agree? [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Why did the entry of the United States boost Allied morale so strongly? [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe what the Zimmermann Telegram offered Mexico in 1917. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Neutrality, Lusitania Outrage & Trade Ties",
+          "question": "Why did American trade ties and Lusitania outrage lean toward the Allies?",
+          "digest": "President Woodrow Wilson vowed to keep America neutral when Europe tore itself apart in 1914. Yet American trade ties pulled heavily toward the Allies, Britain and France: US banks lent billions of dollars while…"
+        },
+        {
+          "step": 2,
+          "title": "Unrestricted U-Boat Warfare Returns",
+          "question": "How did unrestricted U-boat warfare force Wilson’s hand?",
+          "digest": "Germany broke its promise to protect passenger ships on 1 February 1917, restarting unrestricted U-boat warfare around Britain. Berlin knew this risked US war entry yet gambled Britain would starve inside six months.…"
+        },
+        {
+          "step": 3,
+          "title": "The Zimmermann Telegram",
+          "question": "Why did the Zimmermann Telegram outrage the American public?",
+          "digest": "In January 1917, German Foreign Minister Arthur Zimmermann dispatched a secret coded telegram to Mexico. British naval intelligence swiftly decoded the Zimmermann Telegram and passed it directly to President Wilson, who…"
+        },
+        {
+          "step": 4,
+          "title": "Declaration of War, Loans & Ships",
+          "question": "What immediate financial and naval boost did US entry deliver?",
+          "digest": "Congress declared war on Germany on 6 April 1917, vowing to make the world safe for democracy. Even before big armies reached Europe, US entry delivered massive emergency loans saving exhausted Britain and France from…"
+        },
+        {
+          "step": 5,
+          "title": "Fresh American Troops & Allied Morale",
+          "question": "How did fresh American troops revive Allied morale in 1918?",
+          "digest": "Mobilising quickly, America shipped over two million fresh American troops (“Doughboys”) across the Atlantic by autumn 1918—arriving at 250,000 soldiers each month, healthy, well-fed, and eager to fight. Coming straight…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Allied Loans & Trade Table (1914–1917)",
+          "provenance": "Summary figures showing US private loans and export trade before US war entry.",
+          "summary": "Germany received only around $27 million in US loans during the same period."
+        },
+        {
+          "letter": "B",
+          "title": "Decoded Zimmermann Telegram Extract (January 1917)",
+          "provenance": "Translation of the secret German telegram decoded by British Room 40 and published in the USA, March 1917.",
+          "summary": "Mexico swiftly declined Zimmermann’s unrealistic offer, lacking weapons and strength to fight the USA."
+        },
+        {
+          "letter": "C",
+          "title": "Woodrow Wilson’s War Message to Congress (2 April 1917)",
+          "provenance": "Short excerpt from President Wilson’s address asking Congress to declare war on Germany.",
+          "summary": "Senate passed the war resolution 82–6 and the House 373–50 four days later."
+        },
+        {
+          "letter": "D",
+          "title": "French Soldier Watching US Doughboys Arrive (Spring 1918)",
+          "provenance": "Adapted composite reflecting French eyewitness reactions as American troops marched toward the front, 1918.",
+          "summary": "US troops fought key engagements at Château-Thierry, Belleau Wood, and the Meuse-Argonne."
+        },
+        {
+          "letter": "E",
+          "title": "German Soldier’s Letter on Seeing US Supplies (1918)",
+          "provenance": "Adapted account echoing captured German letters during 1918 offensives.",
+          "summary": "US production supplied food, lorries, horses, and steel on scales Germany could never match."
+        }
+      ],
+      "vocab": [
+        "Neutrality",
+        "Trade ties",
+        "Unrestricted U-boat warfare",
+        "Zimmermann Telegram",
+        "Woodrow Wilson",
+        "Doughboys",
+        "Allied morale",
+        "Emergency loans",
+        "Sepoy Khudadad Khan",
+        "Second Lt Walter Tull",
+        "Edith Cavell",
+        "Vera Brittain",
+        "Rosa Luxemburg",
+        "Mustafa Kemal",
+        "Siegfried Sassoon",
+        "Sir Douglas Haig",
+        "Erich Ludendorff",
+        "Marshal Ferdinand Foch",
+        "David Lloyd George"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "KT 4.2: Ludendorff Spring Offensive & Allied Hundred Days (1918)",
+      "enquiry": "How did the war swing from near-German victory to Allied triumph in 1918?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "10 marks",
+          "prompt": "‘American reinforcements were the main reason Allied armies defeated Germany on the battlefield in 1918.’ How far do you agree? [10 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "6 marks",
+          "prompt": "Why did Ludendorff’s Spring Offensive fail despite early gains? [6 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe how the Allied Hundred Days combined weapons to defeat Germany. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Germany’s Gamble Using Eastern Troops",
+          "question": "Why did Ludendorff launch his huge gamble in March 1918?",
+          "digest": "After Russia left the war, nearly one million eastern German troops raced west by train. General Erich Ludendorff knew Germany faced a ticking clock: he had to crush Britain and France before millions of fresh Americans…"
+        },
+        {
+          "step": 2,
+          "title": "Early Breakthroughs & Overstretched Bulges",
+          "question": "How far did Germany’s early breakthroughs advance?",
+          "digest": "Allied armies reeled backwards as stormtroopers drove early breakthroughs up to forty miles deep. They reclaimed shattered Somme ground and shelled Paris with giant long-range guns. Yet fast advances carved huge curved…"
+        },
+        {
+          "step": 3,
+          "title": "Exhausted Supplies & American Reinforcements",
+          "question": "What halted Germany’s Spring Offensive by July 1918?",
+          "digest": "Starving German soldiers overran captured Allied depots packed with wine, chocolate, tinned food, and sturdy boots, halting to loot instead of chasing retreating foes. By July 1918, exhausted supplies and heavy elite…"
+        },
+        {
+          "step": 4,
+          "title": "Allied Hundred Days: Tanks, Aircraft & Artillery",
+          "question": "How did Allied combined-arms tactics win the Hundred Days?",
+          "digest": "On 8 August 1918—called the “Black Day of the German Army” by Ludendorff—Allies launched the Allied Hundred Days counter-offensive at Amiens. Unlike slow 1916 walks, commanders planned tight teamwork combining tanks,…"
+        },
+        {
+          "step": 5,
+          "title": "Breaching the Hindenburg Line",
+          "question": "Why did breaking the Hindenburg Line break German resistance?",
+          "digest": "Germany poured remaining strength into the mighty concrete bunkers and flooded canals of the Hindenburg Line . Yet supported by vital behind-the-lines haulers including the Chinese Labour Corps , Allied troops blasted…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "German Infantryman Looting a Captured British Depot (April 1918)",
+          "provenance": "Adapted composite reflecting German diaries written during the March–April 1918 advance.",
+          "summary": "Stormtrooper units suffered massive casualties that Germany could no longer replace."
+        },
+        {
+          "letter": "B",
+          "title": "Ludendorff on the “Black Day” at Amiens (8 August 1918)",
+          "provenance": "Recorded wartime memoir reflection of German General Erich Ludendorff describing 8 August 1918.",
+          "summary": "Over 15,000 German soldiers surrendered on the very first day of the Battle of Amiens."
+        },
+        {
+          "letter": "C",
+          "title": "Marshal Ferdinand Foch’s Combined-Arms Order (August 1918)",
+          "provenance": "Summary of Allied supreme commander Marshal Foch’s relentless 1918 offensive strategy.",
+          "summary": "Unified command placed British, French, and US armies under one coordinated strategy in spring 1918."
+        },
+        {
+          "letter": "D",
+          "title": "British Tank Crew Log at Amiens (August 1918)",
+          "provenance": "Adapted summary reflecting British Whippet and Mark V tank reports during August 1918.",
+          "summary": "Over 500 Allied tanks assaulted German lines together on 8 August 1918."
+        },
+        {
+          "letter": "E",
+          "title": "Chinese Labour Corps Worker Near the Front (1918)",
+          "provenance": "Adapted composite reflecting experiences of nearly 100,000 Chinese Labour Corps workers serving behind Allied lines.",
+          "summary": "Britain and France recruited workers largely from Shandong province; thousands died from shells, mines, and flu."
+        }
+      ],
+      "vocab": [
+        "Spring Offensive",
+        "Stormtroopers",
+        "Operation Michael",
+        "Second Battle of the Marne",
+        "Allied Hundred Days",
+        "Ferdinand Foch",
+        "Hindenburg Line",
+        "Chinese Labour Corps",
+        "Sepoy Khudadad Khan",
+        "Second Lt Walter Tull",
+        "Edith Cavell",
+        "Vera Brittain",
+        "Rosa Luxemburg",
+        "Mustafa Kemal",
+        "Siegfried Sassoon",
+        "Sir Douglas Haig",
+        "Erich Ludendorff",
+        "Marshal Ferdinand Foch",
+        "David Lloyd George",
+        "Woodrow Wilson"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "KT 4.3: German Collapse, Kiel Mutiny & November Armistice (1918)",
+      "enquiry": "Why did Germany finally sign the Armistice on 11 November 1918?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "15 marks",
+          "prompt": "Write an account of the collapse of Germany and the signing of the Armistice between March and November 1918. [15 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "25 marks",
+          "prompt": "Discuss the extent to which the entry of the United States in 1917 was the main reason Germany asked for an armistice in November 1918. [25 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Describe the events of the Kiel Mutiny and November 1918 revolution in Germany. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Collapse of Bulgaria, Ottomans & Austria-Hungary",
+          "question": "How did the collapse of Germany’s allies leave Berlin completely isolated?",
+          "digest": "Between September and early November 1918, Germany’s entire wartime coalition crumbled like dominoes. Exhausted Bulgaria surrendered first in late September, exposing southern borders. One month later, defeated across…"
+        },
+        {
+          "step": 2,
+          "title": "The Kiel Mutiny & Nationwide Revolution",
+          "question": "How did the Kiel Mutiny trigger nationwide revolution across Germany?",
+          "digest": "Knowing defeat was near, German admirals secretly planned a final hopeless suicide battle against Britain’s Royal Navy. Sailors at Wilhelmshaven and Kiel flatly refused to die for officers’ pride, sparking the famous…"
+        },
+        {
+          "step": 3,
+          "title": "Abdication of Kaiser Wilhelm II",
+          "question": "Why did Kaiser Wilhelm II abdicate on 9 November 1918?",
+          "digest": "With revolution paralysing Berlin and army generals admitting troops would no longer obey him, the abdication of Kaiser Wilhelm II was announced on 9 November 1918. He fled quietly across the border into exile in the…"
+        },
+        {
+          "step": 4,
+          "title": "Armistice Signed at Compiègne",
+          "question": "What ended inside the railway carriage at Compiègne on 11 November 1918?",
+          "digest": "Inside Marshal Foch’s parked railway carriage in the Forest of Compiègne , German civilian delegates signed the 11 November 1918 Armistice shortly after 5:00 a.m. Taking effect at the eleventh hour of the eleventh day…"
+        },
+        {
+          "step": 5,
+          "title": "Silence, Grief & the End of the First World War",
+          "question": "What immediate legacy did the end of the First World War leave behind?",
+          "digest": "Church bells peeled joyfully across London, Paris, and New York while stunned soldiers climbed slowly out of shattered trenches without dodging shells. Yet celebrations stood beside quiet grief: roughly ten million…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "German Sailor’s Account of the Kiel Mutiny (November 1918)",
+          "provenance": "Adapted composite reflecting eyewitness testimonies of sailors refusing final sailing orders at Kiel, early November…",
+          "summary": "Red sailors’ councils spread nationwide by railway within seventy-two hours."
+        },
+        {
+          "letter": "B",
+          "title": "Official Abdication Notice in Berlin Newspaper (9 November 1918)",
+          "provenance": "Front page of Deutscher Reichsanzeiger, Berlin, Saturday 9 November 1918 (Evening), printing Chancellor Max von Baden’s…",
+          "summary": "Civilian Social Democrat Friedrich Ebert immediately took charge as temporary head of government."
+        },
+        {
+          "letter": "C",
+          "title": "Main Military Terms of the Compiègne Armistice (11 November 1918)",
+          "provenance": "Summary list of immediate surrender clauses handed to Germany inside Marshal Foch’s railway carriage.",
+          "summary": "Notice Germany signed an armistice (ceasefire), though harsh terms practically ensured total defeat."
+        },
+        {
+          "letter": "D",
+          "title": "Allied Soldier Remembering 11 a.m., 11 November 1918",
+          "provenance": "Adapted composite echoing British and French front-line memories of the moment the guns stopped.",
+          "summary": "Sadly, soldiers continued dying right up until 10:59 a.m. on 11 November 1918."
+        },
+        {
+          "letter": "E",
+          "title": "German Civilian’s Reaction to Exile & Armistice (November 1918)",
+          "provenance": "Adapted composite reflecting diaries of ordinary German civilians relieved yet fearful in November 1918.",
+          "summary": "Germany signed the Armistice on 11 November 1918 facing uncertainty over final Allied peace terms."
+        }
+      ],
+      "vocab": [
+        "Bulgaria & Ottoman collapse",
+        "Austria-Hungary",
+        "Kiel Mutiny",
+        "Nationwide revolution",
+        "Abdication",
+        "Philipp Scheidemann",
+        "Compiègne",
+        "Armistice",
+        "Sepoy Khudadad Khan",
+        "Second Lt Walter Tull",
+        "Edith Cavell",
+        "Vera Brittain",
+        "Rosa Luxemburg",
+        "Mustafa Kemal",
+        "Siegfried Sassoon",
+        "Sir Douglas Haig",
+        "Erich Ludendorff",
+        "Marshal Ferdinand Foch",
+        "David Lloyd George",
+        "Woodrow Wilson"
+      ]
+    }
+  ]
+}

@@ -1,10 +1,11 @@
 /* ==========================================================================
-   THE FRONTIER CHRONICLE (1849–1890) — Tactile Escape Room v2 Styles
-   - 106px Precision Pocket Magnifying Glass (zero auto-detect!)
-   - Live 2,000-Mile Wagon Simulator & Weight Gauge
-   - Clunking 2-Wheel Brass Safe & Interactive 160-Acre Homestead
-   - Tipping 4-Domino Track & Artwork Eyewitness Click
-   - Editor's Ink-Stamp Printing Press (1890 Special Edition)
+   THE FRONTIER CHRONICLE (1849–1890) — v4 Gold Standard Styles
+   - Zero penalty meters (retired v3 Pressure meter)
+   - 106px Precision Pocket Magnifying Glass (zero auto-detect)
+   - Live HTML Archive Briefings + Tier-3 Glossary + Studio Read Aloud
+   - 3-Tier Non-Punitive NPC Hint Desk + 6s Diagnostic Cooldown
+   - Full BDA (2023) Easy Read (.hh-er-bda-mode) & Line Focus (.hh-er-line-focus)
+   - Compact Act 1 desktop fold & <= 150px mobile header stack (0px overflow)
    ========================================================================== */
 
 .awf-shell {
@@ -18,7 +19,7 @@
   position: relative;
   display: flex;
   flex-direction: column;
-  min-height: 640px;
+  min-height: 620px;
   background:
     radial-gradient(1200px 500px at 15% -10%, rgba(180, 83, 9, 0.16), transparent 60%),
     linear-gradient(180deg, #0b1220 0%, #0a0f1b 100%);
@@ -29,6 +30,7 @@
   font-family: 'Inter', system-ui, sans-serif;
   box-sizing: border-box;
   max-width: 100%;
+  width: 100%;
 }
 
 .awf-shell *,
@@ -59,6 +61,12 @@
 }
 
 /* ---------------------------------------------------------------- TOP BAR */
+.awf-clock-slot {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
 .awf-music-pill {
   display: inline-flex;
   align-items: center;
@@ -73,50 +81,23 @@
   white-space: nowrap;
 }
 
-.awf-pressure-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding: 4px 10px;
-  border-radius: 999px;
-  border: 1px solid rgba(251, 146, 60, 0.55);
-  background: rgba(124, 45, 18, 0.42);
-  color: #fed7aa;
-  font-size: 0.69rem;
-  font-weight: 900;
-  white-space: nowrap;
-}
-
-.awf-pressure-track {
-  width: 52px;
-  height: 6px;
-  border-radius: 999px;
-  background: rgba(15, 23, 42, 0.8);
-  overflow: hidden;
-}
-
-.awf-pressure-fill {
-  display: block;
-  height: 100%;
-  background: linear-gradient(90deg, #f59e0b, #dc2626);
-  transition: width 0.3s ease;
-}
-
 .awf-topbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 8px;
   flex-wrap: wrap;
-  padding: 6px 12px;
+  padding: 5px 12px;
   border-bottom: 1px solid rgba(148, 163, 184, 0.14);
   background: rgba(8, 12, 22, 0.88);
+  min-width: 0;
 }
 
 .awf-nav-pills,
+.awf-steps,
 .awf-controls {
   display: flex;
-  gap: 6px;
+  gap: 5px;
   flex-wrap: wrap;
   align-items: center;
   min-width: 0;
@@ -124,15 +105,16 @@
 
 .awf-step-pill,
 .awf-ctrl-btn {
-  padding: 5px 10px;
+  padding: 4px 9px;
   border-radius: 8px;
   border: 1px solid rgba(148, 163, 184, 0.28);
   background: rgba(30, 41, 59, 0.72);
   color: #e2e8f0;
-  font-size: 0.74rem;
+  font-size: 0.73rem;
   font-weight: 800;
   cursor: pointer;
   line-height: 1.2;
+  white-space: nowrap;
 }
 
 .awf-step-pill:hover,
@@ -156,9 +138,10 @@
 }
 
 .awf-score {
-  font-size: 0.76rem;
+  font-size: 0.75rem;
   font-weight: 900;
   color: #fde047;
+  white-space: nowrap;
 }
 
 .awf-gate-toast {
@@ -182,13 +165,13 @@
 .awf-next-btn {
   display: block;
   width: 100%;
-  padding: 11px 16px;
+  padding: 10px 14px;
   border-radius: 11px;
   font-weight: 900;
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   cursor: pointer;
   text-align: center;
-  line-height: 1.3;
+  line-height: 1.28;
 }
 
 .awf-primary-cta,
@@ -201,9 +184,20 @@
   letter-spacing: 0.02em;
 }
 
-.awf-primary-cta:hover,
-.awf-next-btn:hover {
+.awf-primary-cta:hover:not(:disabled),
+.awf-next-btn:hover:not(:disabled) {
   filter: brightness(1.08);
+}
+
+.awf-primary-cta:disabled,
+.awf-choice:disabled,
+.awf-rubber-stamp:disabled,
+.awf-seg-btn:disabled,
+.awf-crate-btn:disabled,
+.is-cooling {
+  opacity: 0.52;
+  cursor: not-allowed;
+  filter: grayscale(0.28);
 }
 
 .awf-secondary-cta {
@@ -286,13 +280,13 @@
 }
 
 .awf-plate-caption {
-  padding: 8px 12px;
-  font-size: 0.75rem;
+  padding: 7px 11px;
+  font-size: 0.74rem;
   color: var(--awf-gold-soft);
   font-weight: 700;
   border-top: 1px solid rgba(245, 158, 11, 0.25);
   background: rgba(10, 15, 27, 0.96);
-  line-height: 1.4;
+  line-height: 1.38;
 }
 
 .awf-plate-frame > .awf-plate-caption {
@@ -303,31 +297,17 @@
 .awf-cover-info {
   display: flex;
   flex-direction: column;
-  gap: 11px;
+  gap: 10px;
   min-width: 0;
   max-width: 600px;
-}
-
-.awf-kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  width: fit-content;
-  padding: 4px 11px;
-  border-radius: 999px;
-  border: 1px solid rgba(251, 191, 36, 0.4);
-  background: rgba(120, 53, 15, 0.34);
-  font-size: 0.69rem;
-  font-weight: 900;
-  letter-spacing: 0.08em;
-  color: #fde68a;
+  align-items: flex-start;
 }
 
 .awf-title {
   margin: 0;
   font-family: 'Playfair Display', Georgia, serif;
-  font-size: clamp(1.85rem, 3.4vw, 2.85rem);
-  line-height: 1.05;
+  font-size: clamp(1.8rem, 3.3vw, 2.75rem);
+  line-height: 1.06;
   color: #fef3c7;
   font-weight: 900;
   text-shadow: 0 3px 18px rgba(0, 0, 0, 0.55);
@@ -343,16 +323,17 @@
 .awf-subtitle {
   font-family: 'Playfair Display', Georgia, serif;
   font-style: italic;
-  font-size: clamp(1.05rem, 1.4vw, 1.25rem);
+  font-size: clamp(1.02rem, 1.4vw, 1.22rem);
   color: #fcd34d;
-  padding-bottom: 6px;
+  padding-bottom: 5px;
   border-bottom: 1px solid rgba(245, 158, 11, 0.28);
+  width: 100%;
 }
 
 .awf-sub {
   margin: 0;
   font-size: clamp(0.92rem, 1.05vw, 1rem);
-  line-height: 1.6;
+  line-height: 1.56;
   color: #e2e8f0;
 }
 
@@ -364,7 +345,20 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
-  margin-top: 6px;
+  margin-top: 4px;
+  width: 100%;
+}
+
+.awf-reset-cover-btn {
+  padding: 7px 12px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  opacity: 0.86;
+}
+
+.awf-reset-cover-btn:hover {
+  opacity: 1;
+  border-color: var(--awf-gold);
 }
 
 /* ---------------------------------------------------------------- TRAIL STRIP */
@@ -386,7 +380,7 @@
   flex-direction: column;
   gap: 2px;
   text-align: left;
-  padding: 8px 10px;
+  padding: 7px 10px;
   border-radius: 10px;
   border: 1px solid rgba(148, 163, 184, 0.22);
   background: rgba(17, 26, 44, 0.9);
@@ -413,11 +407,11 @@
 .awf-trail-name {
   font-family: 'Playfair Display', Georgia, serif;
   font-weight: 800;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
 }
 
 .awf-trail-sub {
-  font-size: 0.7rem;
+  font-size: 0.69rem;
   color: var(--awf-muted);
 }
 
@@ -465,15 +459,22 @@
   flex-direction: column;
   justify-content: space-between;
   gap: 10px;
-  padding: 12px;
+  padding: 10px 12px;
+  min-width: 0;
+}
+
+.awf-debrief-wrap {
+  justify-content: flex-start;
+  gap: 12px;
 }
 
 .awf-room-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.05fr);
-  gap: 14px;
+  grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.08fr);
+  gap: 12px;
   align-items: start;
   flex: 1;
+  min-width: 0;
 }
 
 .awf-desk,
@@ -482,39 +483,43 @@
   border-radius: 14px;
   border: 1px solid var(--awf-line);
   background: rgba(17, 26, 44, 0.93);
-  overflow: hidden;
+  overflow: visible;
 }
 
 .awf-desk-head {
   display: flex;
   justify-content: space-between;
-  gap: 8px;
-  padding: 8px 12px;
-  font-size: 0.69rem;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  padding: 7px 11px;
+  font-size: 0.68rem;
   font-weight: 900;
   letter-spacing: 0.06em;
   color: #fbbf24;
   border-bottom: 1px solid rgba(245, 158, 11, 0.22);
+  border-radius: 13px 13px 0 0;
 }
 
 .awf-desk-count {
   color: #93c5fd;
+  white-space: nowrap;
 }
 
 .awf-src-tabs {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  padding: 8px 10px;
+  padding: 7px 10px;
 }
 
 .awf-src-tab {
-  padding: 6px 11px;
+  padding: 5px 10px;
   border-radius: 8px;
   border: 1px solid rgba(148, 163, 184, 0.28);
   background: rgba(30, 41, 59, 0.78);
   color: #e2e8f0;
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   font-weight: 800;
   cursor: pointer;
 }
@@ -530,6 +535,44 @@
   color: #a7f3d0;
 }
 
+/* ---------------------------------------------------------------- LIVE BRIEFING & GLOSSARY */
+.awf-briefing-card {
+  padding: 9px 12px 11px;
+  background: rgba(10, 16, 28, 0.92);
+  border-top: 1px solid rgba(245, 158, 11, 0.28);
+  border-radius: 0 0 13px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow: visible;
+  position: relative;
+}
+
+.awf-briefing-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  color: #fbbf24;
+}
+
+.awf-briefing-copy {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.54;
+  color: #e2e8f0;
+  text-align: left;
+}
+
+.awf-shell .hh-er-glossary-pop {
+  max-width: min(280px, 78vw);
+  z-index: 80;
+}
+
 /* ---------------------------------------------------------------- 106px POCKET GLASS */
 .awf-pocket-stage {
   position: relative;
@@ -538,7 +581,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 250px;
+  min-height: 220px;
   cursor: zoom-in;
   user-select: none;
   border-top: 1px solid rgba(148, 163, 184, 0.12);
@@ -555,14 +598,14 @@
 
 .awf-pocket-stage img {
   width: 100%;
-  max-height: clamp(250px, 47vh, 450px);
+  max-height: clamp(220px, 40vh, 380px);
   object-fit: contain;
   display: block;
   pointer-events: none;
 }
 
 .awf-shell.is-fullscreen .awf-pocket-stage img {
-  max-height: clamp(270px, 53vh, 540px);
+  max-height: clamp(250px, 46vh, 460px);
 }
 
 .awf-pocket-lens {
@@ -648,6 +691,54 @@
   color: #ecfdf5;
 }
 
+.awf-a11y-inspect-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 11px;
+  background: rgba(15, 23, 42, 0.94);
+  border-top: 1px solid rgba(251, 191, 36, 0.3);
+}
+
+.awf-a11y-inspect-label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #fde68a;
+}
+
+.awf-a11y-inspect-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.awf-a11y-inspect-btn {
+  padding: 5px 11px;
+  border-radius: 8px;
+  border: 1.5px solid rgba(251, 191, 36, 0.55);
+  background: rgba(180, 83, 9, 0.36);
+  color: #fef3c7;
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.awf-a11y-inspect-btn:hover,
+.awf-a11y-inspect-btn:focus-visible {
+  border-color: #fde047;
+  background: rgba(217, 119, 6, 0.58);
+  outline: 2px solid #fde047;
+  outline-offset: 1px;
+}
+
+.awf-a11y-inspect-btn.is-found {
+  border-color: #34d399;
+  background: rgba(6, 78, 59, 0.55);
+  color: #ecfdf5;
+}
+
 .awf-puzzle-card.is-shaking {
   animation: awfShake 0.44s ease-in-out;
 }
@@ -683,13 +774,13 @@
 }
 
 .awf-dilemma-card {
-  padding: 12px 14px;
+  padding: 11px 13px;
   border-radius: 12px;
   border: 1.5px solid rgba(251, 191, 36, 0.55);
   background: rgba(120, 53, 15, 0.25);
   display: flex;
   flex-direction: column;
-  gap: 9px;
+  gap: 8px;
 }
 
 .awf-wagon-sprite.is-rolling {
@@ -701,52 +792,166 @@
   to { margin-top: -3px; }
 }
 
-/* ---------------------------------------------------------------- ACT 2: INTERACTIVE SVG HOMESTEAD */
-.awf-svg-farm-wrap {
-  border-radius: 12px;
-  overflow: hidden;
-  border: 1.5px solid rgba(245, 158, 11, 0.48);
-  background: #0b1220;
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+/* ---------------------------------------------------------------- ACT 2: AUTHENTIC 3-PLATE HOMESTEAD BOARD */
+.awf-homestead-board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
 }
 
-.awf-svg-farm {
+@media (max-width: 680px) {
+  .awf-homestead-board {
+    grid-template-columns: 1fr;
+  }
+}
+
+.awf-photo-zone {
+  appearance: none;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  border-radius: 11px;
+  overflow: hidden;
+  border: 1.5px solid rgba(212, 180, 114, 0.45);
+  background: #14110c;
+  color: #f8fafc;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.18s ease, transform 0.15s ease, box-shadow 0.18s ease;
+}
+
+.awf-photo-zone:hover,
+.awf-photo-zone:focus-visible {
+  border-color: #fde047;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
+  outline: none;
+}
+
+.awf-photo-zone.is-alert:not(.is-built) {
+  border-color: rgba(201, 132, 104, 0.72);
+}
+
+.awf-photo-zone.is-built {
+  border-color: #34d399;
+  background: #102119;
+}
+
+.awf-photo-zone-frame {
+  position: relative;
   display: block;
   width: 100%;
-  height: auto;
+  aspect-ratio: 4 / 3;
+  background: #0d0a07;
+  overflow: hidden;
 }
 
-.awf-svg-farm g {
-  opacity: 1 !important;
+.awf-photo-zone-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transition: filter 0.25s ease, transform 0.25s ease;
 }
 
-.awf-svg-zone {
-  cursor: pointer;
+.awf-photo-zone:not(.is-built) .awf-photo-zone-img {
+  filter: grayscale(92%) brightness(0.42);
 }
 
-.awf-svg-zone:hover rect[stroke-dasharray] {
-  stroke: #fef08a;
-  fill: rgba(245, 158, 11, 0.22);
+.awf-photo-zone-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px;
+  text-align: center;
+  background: rgba(15, 11, 7, 0.42);
 }
 
-.awf-windmill-blades {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: awfWindSpin 4.5s linear infinite;
+.awf-photo-zone-kicker {
+  padding: 3px 8px;
+  border-radius: 4px;
+  border: 1px solid rgba(243, 223, 176, 0.65);
+  background: rgba(28, 22, 16, 0.9);
+  color: #fde68a;
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
 }
 
-@keyframes awfWindSpin {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
+.awf-photo-zone.is-alert:not(.is-built) .awf-photo-zone-kicker {
+  border-color: rgba(251, 146, 60, 0.8);
+  background: rgba(68, 25, 18, 0.92);
+  color: #fed7aa;
 }
 
-.awf-cattle-roam {
-  animation: awfCattleBob 1.4s ease-in-out infinite alternate;
+.awf-photo-zone-action {
+  color: #f8fafc;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
 }
 
-@keyframes awfCattleBob {
-  from { transform: translate(448px, 160px); }
-  to { transform: translate(432px, 158px); }
+.awf-photo-zone-foot {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 8px 9px 9px;
+  background: #14110c;
+  border-top: 1px solid rgba(212, 180, 114, 0.25);
+}
+
+.awf-photo-zone.is-built .awf-photo-zone-foot {
+  background: #11261c;
+  border-top-color: rgba(52, 211, 153, 0.4);
+}
+
+.awf-photo-zone-badge {
+  font-size: 0.65rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  color: #e2e8f0;
+  line-height: 1.25;
+}
+
+.awf-photo-zone.is-built .awf-photo-zone-badge {
+  color: #a7f3d0;
+}
+
+.awf-photo-zone-cap {
+  font-size: 0.69rem;
+  line-height: 1.32;
+  color: #cbd5e1;
+}
+
+.awf-shell.hh-er-bda-mode .awf-photo-zone {
+  background: #f5f0e1 !important;
+  border-color: #475569 !important;
+  color: #0f172a !important;
+}
+
+.awf-shell.hh-er-bda-mode .awf-photo-zone.is-built {
+  border-color: #15803d !important;
+}
+
+.awf-shell.hh-er-bda-mode .awf-photo-zone-foot {
+  background: #fdfbf4 !important;
+  border-top-color: #cbd5e1 !important;
+}
+
+.awf-shell.hh-er-bda-mode .awf-photo-zone-badge {
+  color: #0f172a !important;
+}
+
+.awf-shell.hh-er-bda-mode .awf-photo-zone.is-built .awf-photo-zone-badge {
+  color: #14532d !important;
+}
+
+.awf-shell.hh-er-bda-mode .awf-photo-zone-cap {
+  color: #334155 !important;
 }
 
 /* ---------------------------------------------------------------- ACT 4: PRESS THUD */
@@ -761,41 +966,27 @@
   100% { transform: scale(1); }
 }
 
-.awf-spot-badge {
-  position: absolute;
-  bottom: 10px;
-  left: 10px;
-  padding: 5px 10px;
-  border-radius: 999px;
-  background: rgba(6, 78, 59, 0.92);
-  border: 1px solid #34d399;
-  color: #ecfdf5;
-  font-size: 0.74rem;
-  font-weight: 800;
-  z-index: 6;
-}
-
 .awf-pocket-bar {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 8px;
   flex-wrap: wrap;
-  padding: 6px 11px;
+  padding: 5px 10px;
   background: rgba(15, 23, 42, 0.96);
   border-top: 1px solid rgba(245, 158, 11, 0.25);
 }
 
 .awf-pocket-hint {
-  font-size: 0.73rem;
+  font-size: 0.72rem;
   color: #cbd5e1;
 }
 
 .awf-plate-brief {
-  padding: 9px 12px;
+  padding: 8px 11px;
   background: rgba(15, 23, 42, 0.85);
   border-top: 1px solid rgba(245, 158, 11, 0.22);
-  font-size: 0.8rem;
+  font-size: 0.79rem;
   line-height: 1.45;
   color: #f1f5f9;
 }
@@ -806,10 +997,15 @@
 
 /* ---------------------------------------------------------------- PUZZLE CARD COMMON */
 .awf-puzzle-card {
-  padding: 12px 14px;
+  padding: 11px 13px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
+}
+
+.awf-puzzle-card.is-compact-act1 {
+  padding: 10px 12px;
+  gap: 7px;
 }
 
 .awf-room-header {
@@ -820,27 +1016,27 @@
 }
 
 .awf-room-kicker {
-  font-size: 0.68rem;
+  font-size: 0.67rem;
   font-weight: 900;
   letter-spacing: 0.08em;
   color: #fb923c;
 }
 
 .awf-room-title {
-  margin: 2px 0 0;
+  margin: 1px 0 0;
   font-family: 'Playfair Display', Georgia, serif;
-  font-size: clamp(1.2rem, 2.1vw, 1.5rem);
+  font-size: clamp(1.12rem, 1.9vw, 1.42rem);
   color: #fde68a;
 }
 
 .awf-lock-pill {
   flex-shrink: 0;
-  padding: 4px 10px;
+  padding: 3px 9px;
   border-radius: 999px;
   border: 1px solid rgba(248, 113, 113, 0.55);
   background: rgba(127, 29, 29, 0.45);
   color: #fecaca;
-  font-size: 0.69rem;
+  font-size: 0.68rem;
   font-weight: 900;
 }
 
@@ -858,47 +1054,47 @@
 }
 
 .awf-field-label {
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   font-weight: 800;
   color: #f1f5f9;
 }
 
 .awf-help {
   margin: 0;
-  font-size: 0.81rem;
-  line-height: 1.45;
+  font-size: 0.8rem;
+  line-height: 1.42;
   color: #cbd5e1;
 }
 
 .awf-choice-group {
   display: flex;
   flex-direction: column;
-  gap: 7px;
+  gap: 6px;
 }
 
 .awf-choice {
   text-align: left;
-  padding: 10px 12px;
+  padding: 9px 11px;
   border-radius: 10px;
   border: 1px solid rgba(251, 191, 36, 0.4);
   background: rgba(30, 41, 59, 0.82);
   color: #f8fafc;
-  font-size: 0.84rem;
+  font-size: 0.83rem;
   cursor: pointer;
-  line-height: 1.4;
+  line-height: 1.38;
 }
 
-.awf-choice:hover {
+.awf-choice:hover:not(:disabled) {
   border-color: #fbbf24;
   background: rgba(180, 83, 9, 0.35);
 }
 
 .awf-feedback {
-  padding: 9px 12px;
+  padding: 8px 11px;
   border-radius: 10px;
-  font-size: 0.82rem;
+  font-size: 0.81rem;
   font-weight: 700;
-  line-height: 1.45;
+  line-height: 1.42;
 }
 
 .awf-feedback.is-err {
@@ -914,19 +1110,29 @@
 }
 
 .awf-solved-chip {
-  padding: 9px 12px;
+  padding: 8px 11px;
   border-radius: 10px;
   border: 1px solid rgba(52, 211, 153, 0.55);
   background: rgba(6, 78, 59, 0.38);
   color: #ecfdf5;
-  font-size: 0.83rem;
-  line-height: 1.48;
+  font-size: 0.82rem;
+  line-height: 1.46;
 }
 
-/* ---------------------------------------------------------------- ACT 1: TRAIL SIMULATOR & WAGON */
+.awf-cooldown-slot:empty {
+  display: none;
+}
+
+.awf-hint-slot .hh-er-hint-desk {
+  margin-top: 2px;
+  padding: 9px 11px;
+  gap: 7px;
+}
+
+/* ---------------------------------------------------------------- ACT 1: TRAIL SIMULATOR & WAGON (TIGHT 1280×800 FOLD) */
 .awf-trail-sim {
-  padding: 10px 12px 14px;
-  border-radius: 12px;
+  padding: 7px 11px 9px;
+  border-radius: 11px;
   border: 1.5px solid rgba(251, 191, 36, 0.4);
   background: linear-gradient(180deg, rgba(15, 23, 42, 0.95), rgba(28, 25, 23, 0.9));
   position: relative;
@@ -941,20 +1147,22 @@
 .awf-trail-sim-head {
   display: flex;
   justify-content: space-between;
-  font-size: 0.68rem;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 0.67rem;
   font-weight: 900;
   color: #fde68a;
-  margin-bottom: 14px;
+  margin-bottom: 8px;
 }
 
 .awf-trail-track {
   position: relative;
-  height: 54px;
+  height: 46px;
 }
 
 .awf-trail-line {
   position: absolute;
-  top: 20px;
+  top: 17px;
   left: 6%;
   right: 6%;
   height: 4px;
@@ -964,20 +1172,20 @@
 
 .awf-landmark {
   position: absolute;
-  top: 6px;
+  top: 4px;
   transform: translateX(-50%);
   display: flex;
   flex-direction: column;
   align-items: center;
-  font-size: 1rem;
+  font-size: 0.92rem;
 }
 
 .awf-landmark small {
-  font-size: 0.65rem;
+  font-size: 0.63rem;
   color: #cbd5e1;
   font-weight: 700;
   white-space: nowrap;
-  margin-top: 4px;
+  margin-top: 2px;
 }
 
 .awf-wagon-sprite {
@@ -992,13 +1200,13 @@
 }
 
 .awf-wagon-svg {
-  width: 46px;
-  height: 28px;
+  width: 44px;
+  height: 26px;
   display: block;
 }
 
 .awf-wagon-flag {
-  font-size: 0.95rem;
+  font-size: 0.92rem;
 }
 
 .awf-wagon-sprite.is-rolling .awf-wood-wheel {
@@ -1014,29 +1222,29 @@
 .awf-sim-controls {
   display: flex;
   flex-direction: column;
-  gap: 9px;
+  gap: 7px;
 }
 
 .awf-sim-row {
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 4px;
 }
 
 .awf-seg-group {
   display: flex;
-  gap: 6px;
+  gap: 5px;
   flex-wrap: wrap;
 }
 
 .awf-seg-btn {
-  flex: 1 1 110px;
-  padding: 7px 10px;
-  border-radius: 9px;
+  flex: 1 1 95px;
+  padding: 5px 8px;
+  border-radius: 8px;
   border: 1px solid rgba(148, 163, 184, 0.3);
   background: rgba(30, 41, 59, 0.78);
   color: #e2e8f0;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 800;
   cursor: pointer;
 }
@@ -1048,8 +1256,8 @@
 }
 
 .awf-wagon-gauge-box {
-  padding: 8px 10px;
-  border-radius: 10px;
+  padding: 6px 9px;
+  border-radius: 9px;
   border: 1px solid rgba(251, 191, 36, 0.35);
   background: rgba(15, 23, 42, 0.75);
 }
@@ -1062,12 +1270,12 @@
 .awf-wagon-gauge-top {
   display: flex;
   justify-content: space-between;
-  font-size: 0.76rem;
-  margin-bottom: 5px;
+  font-size: 0.74rem;
+  margin-bottom: 4px;
 }
 
 .awf-wagon-gauge-bar {
-  height: 8px;
+  height: 7px;
   border-radius: 99px;
   background: rgba(30, 41, 59, 0.9);
   overflow: hidden;
@@ -1086,8 +1294,8 @@
 
 .awf-crate-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
-  gap: 6px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
 }
 
 .awf-crate-btn {
@@ -1095,12 +1303,13 @@
   flex-direction: column;
   gap: 2px;
   text-align: left;
-  padding: 8px 10px;
-  border-radius: 10px;
+  padding: 6px 8px;
+  border-radius: 9px;
   border: 1px solid rgba(148, 163, 184, 0.28);
   background: rgba(30, 41, 59, 0.72);
   color: #e2e8f0;
   cursor: pointer;
+  min-width: 0;
 }
 
 .awf-crate-btn.is-packed {
@@ -1112,22 +1321,26 @@
 .awf-crate-top {
   display: flex;
   justify-content: space-between;
-  font-size: 0.79rem;
+  gap: 4px;
+  font-size: 0.74rem;
   font-weight: 800;
+  line-height: 1.25;
 }
 
 .awf-crate-top strong {
   color: #fde68a;
+  white-space: nowrap;
 }
 
 .awf-crate-btn small {
-  font-size: 0.69rem;
+  font-size: 0.67rem;
   color: var(--awf-muted);
+  line-height: 1.25;
 }
 
 /* ---------------------------------------------------------------- ACT 2: BRASS SAFE & FARM */
 .awf-safe-vault {
-  padding: 14px;
+  padding: 12px 13px;
   border-radius: 13px;
   border: 2px solid rgba(245, 158, 11, 0.58);
   background:
@@ -1135,11 +1348,11 @@
     linear-gradient(180deg, #161e2e 0%, #090d16 100%);
   display: flex;
   flex-direction: column;
-  gap: 11px;
+  gap: 10px;
 }
 
 .awf-safe-title {
-  font-size: 0.74rem;
+  font-size: 0.73rem;
   font-weight: 900;
   letter-spacing: 0.08em;
   color: #fde047;
@@ -1152,7 +1365,7 @@
 }
 
 .awf-safe-wheel-card {
-  padding: 10px;
+  padding: 9px;
   border-radius: 11px;
   border: 1px solid rgba(251, 191, 36, 0.42);
   background: rgba(15, 23, 42, 0.88);
@@ -1164,7 +1377,7 @@
 }
 
 .awf-wheel-label {
-  font-size: 0.68rem;
+  font-size: 0.67rem;
   font-weight: 900;
   color: #fbbf24;
   letter-spacing: 0.05em;
@@ -1173,7 +1386,7 @@
 .awf-wheel-spinner {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 7px;
 }
 
 .awf-wheel-arrow {
@@ -1189,24 +1402,24 @@
 }
 
 .awf-wheel-readout {
-  min-width: 84px;
-  padding: 6px 10px;
+  min-width: 82px;
+  padding: 6px 8px;
   border-radius: 8px;
   border: 1.5px solid #fbbf24;
   background: #020617;
   color: #fde047;
   font-family: 'Playfair Display', Georgia, serif;
-  font-size: 1.25rem;
+  font-size: 1.2rem;
   font-weight: 900;
 }
 
 .awf-wheel-readout small {
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   color: #cbd5e1;
 }
 
 .awf-wheel-sub {
-  font-size: 0.68rem;
+  font-size: 0.67rem;
   color: var(--awf-muted);
 }
 
@@ -1217,13 +1430,13 @@
 }
 
 .awf-tool-chip {
-  flex: 1 1 130px;
-  padding: 8px 10px;
+  flex: 1 1 125px;
+  padding: 7px 9px;
   border-radius: 9px;
   border: 1px solid rgba(148, 163, 184, 0.32);
   background: rgba(30, 41, 59, 0.8);
   color: #f8fafc;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 800;
   cursor: pointer;
 }
@@ -1234,59 +1447,12 @@
   color: #fff;
 }
 
-.awf-farm-board {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.awf-farm-zone {
-  text-align: left;
-  padding: 10px 12px;
-  border-radius: 11px;
-  border: 1.5px dashed rgba(251, 146, 60, 0.55);
-  background: rgba(67, 20, 7, 0.28);
-  color: #ffedd5;
-  cursor: pointer;
-  transition: transform 0.16s ease, background 0.25s ease;
-}
-
-.awf-farm-zone:hover {
-  transform: translateY(-1px);
-  border-color: #fbbf24;
-}
-
-.awf-farm-zone.is-thriving {
-  border-style: solid;
-  border-color: #34d399;
-  background: rgba(6, 78, 59, 0.42);
-  color: #ecfdf5;
-}
-
-.awf-farm-zone-head {
-  display: flex;
-  justify-content: space-between;
-  font-size: 0.76rem;
-  margin-bottom: 4px;
-}
-
-.awf-farm-zone-head span {
-  font-size: 0.68rem;
-  color: #fde68a;
-  font-weight: 800;
-}
-
-.awf-farm-zone-body {
-  font-size: 0.84rem;
-  font-weight: 700;
-}
-
 /* ---------------------------------------------------------------- ACT 3: TIPPING DOMINOES */
 .awf-domino-track {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 8px;
-  padding: 8px 4px;
+  gap: 7px;
+  padding: 6px 2px;
 }
 
 .awf-domino-stand {
@@ -1294,14 +1460,14 @@
   flex-direction: column;
   gap: 4px;
   text-align: left;
-  padding: 9px;
-  min-height: 108px;
+  padding: 8px;
+  min-height: 98px;
   border-radius: 10px;
   border: 1.5px dashed rgba(251, 191, 36, 0.45);
   background: rgba(15, 23, 42, 0.7);
   color: #e2e8f0;
-  font-size: 0.74rem;
-  line-height: 1.35;
+  font-size: 0.73rem;
+  line-height: 1.32;
   cursor: pointer;
   transform-origin: bottom right;
   transition: transform 0.28s ease;
@@ -1321,7 +1487,7 @@
 }
 
 .awf-domino-num {
-  font-size: 0.63rem;
+  font-size: 0.62rem;
   font-weight: 900;
   color: #fbbf24;
   letter-spacing: 0.06em;
@@ -1334,7 +1500,7 @@
 
 .awf-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
   gap: 6px;
 }
 
@@ -1343,13 +1509,13 @@
   flex-direction: column;
   gap: 3px;
   text-align: left;
-  padding: 8px 10px;
+  padding: 7px 9px;
   border-radius: 10px;
   border: 1px solid rgba(148, 163, 184, 0.3);
   background: rgba(30, 41, 59, 0.82);
   color: #e2e8f0;
-  font-size: 0.77rem;
-  line-height: 1.35;
+  font-size: 0.76rem;
+  line-height: 1.32;
   cursor: pointer;
 }
 
@@ -1363,12 +1529,12 @@
 }
 
 .awf-detective-prompt {
-  padding: 12px 14px;
+  padding: 11px 13px;
   border-radius: 11px;
   border: 1.5px solid rgba(251, 191, 36, 0.5);
   background: rgba(120, 53, 15, 0.28);
-  font-size: 0.85rem;
-  line-height: 1.52;
+  font-size: 0.84rem;
+  line-height: 1.5;
   color: #fef3c7;
 }
 
@@ -1384,7 +1550,7 @@
 .awf-stamp-rack {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px;
+  gap: 7px;
 }
 
 .awf-rubber-stamp {
@@ -1392,7 +1558,7 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 2px;
-  padding: 9px 11px;
+  padding: 8px 10px;
   border-radius: 11px;
   border: 1.5px solid rgba(251, 191, 36, 0.5);
   background: linear-gradient(180deg, rgba(69, 26, 3, 0.65), rgba(28, 25, 23, 0.92));
@@ -1402,32 +1568,32 @@
   transition: transform 0.12s ease;
 }
 
-.awf-rubber-stamp:hover {
+.awf-rubber-stamp:hover:not(:disabled) {
   transform: translateY(-2px);
   border-color: #fde047;
 }
 
-.awf-rubber-stamp:active {
+.awf-rubber-stamp:active:not(:disabled) {
   transform: scale(0.96);
 }
 
 .awf-stamp-icon {
-  font-size: 1.1rem;
+  font-size: 1.08rem;
 }
 
 .awf-stamp-label {
-  font-size: 0.76rem;
+  font-size: 0.75rem;
   font-weight: 900;
   letter-spacing: 0.04em;
 }
 
 .awf-rubber-stamp small {
-  font-size: 0.68rem;
+  font-size: 0.67rem;
   color: #fed7aa;
 }
 
 .awf-newspaper-sheet {
-  padding: 10px 12px;
+  padding: 9px 11px;
   border-radius: 11px;
   border: 1.5px solid #d6d3d1;
   background: linear-gradient(180deg, #f5f0e1 0%, #e7dec8 100%);
@@ -1438,10 +1604,10 @@
   text-align: center;
   font-family: 'Playfair Display', Georgia, serif;
   font-weight: 900;
-  font-size: 0.86rem;
+  font-size: 0.84rem;
   letter-spacing: 0.08em;
-  padding-bottom: 6px;
-  margin-bottom: 8px;
+  padding-bottom: 5px;
+  margin-bottom: 7px;
   border-bottom: 2px double #44403c;
   color: #1c1917;
 }
@@ -1449,15 +1615,15 @@
 .awf-newspaper-cols {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 7px;
+  gap: 6px;
 }
 
 .awf-news-col {
-  padding: 7px 9px;
+  padding: 6px 8px;
   border-radius: 7px;
   border: 1px dashed #78716c;
   background: rgba(255, 255, 255, 0.55);
-  min-height: 58px;
+  min-height: 54px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -1475,13 +1641,13 @@
 }
 
 .awf-news-col-head {
-  font-size: 0.65rem;
+  font-size: 0.64rem;
   font-weight: 800;
   color: #44403c;
 }
 
 .awf-news-blank {
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-style: italic;
   color: #78716c;
 }
@@ -1493,35 +1659,14 @@
   border: 2px solid #991b1b;
   border-radius: 5px;
   color: #991b1b;
-  font-size: 0.69rem;
+  font-size: 0.68rem;
   font-weight: 900;
   letter-spacing: 0.04em;
   transform: rotate(-2.5deg);
   background: rgba(254, 226, 226, 0.55);
 }
 
-/* ---------------------------------------------------------------- MASTERY */
-.awf-summary-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 6px;
-}
-
-.awf-summary-grid > div {
-  padding: 8px 10px;
-  border-radius: 9px;
-  border: 1px solid rgba(251, 191, 36, 0.3);
-  background: rgba(15, 23, 42, 0.68);
-  font-size: 0.78rem;
-  line-height: 1.4;
-}
-
-.awf-summary-grid strong {
-  display: block;
-  color: #fbbf24;
-  margin-bottom: 2px;
-}
-
+/* ---------------------------------------------------------------- DEBRIEF ACTIONS */
 .awf-mastery-actions {
   display: flex;
   gap: 8px;
@@ -1533,17 +1678,215 @@
   width: auto;
 }
 
+/* ---------------------------------------------------------------- BDA (2023) EASY READ MODE */
+.awf-shell.hh-er-bda-mode {
+  background: #fdfbf4 !important;
+  color: #1e293b !important;
+  border-color: #94a3b8 !important;
+  font-family: 'Inter', Arial, Verdana, sans-serif !important;
+  text-align: left !important;
+}
+
+.awf-shell.hh-er-bda-mode .awf-cover-backdrop,
+.awf-shell.hh-er-bda-mode .awf-snow-layer {
+  display: none !important;
+  animation: none !important;
+}
+
+.awf-shell.hh-er-bda-mode .awf-cover-wrap,
+.awf-shell.hh-er-bda-mode .awf-topbar,
+.awf-shell.hh-er-bda-mode .awf-desk,
+.awf-shell.hh-er-bda-mode .awf-puzzle-card,
+.awf-shell.hh-er-bda-mode .awf-briefing-card,
+.awf-shell.hh-er-bda-mode .awf-trail-strip,
+.awf-shell.hh-er-bda-mode .awf-trail-node,
+.awf-shell.hh-er-bda-mode .awf-safe-vault,
+.awf-shell.hh-er-bda-mode .awf-safe-wheel-card,
+.awf-shell.hh-er-bda-mode .awf-dilemma-card,
+.awf-shell.hh-er-bda-mode .awf-detective-prompt,
+.awf-shell.hh-er-bda-mode .awf-clue-check,
+.awf-shell.hh-er-bda-mode .awf-a11y-inspect-bar,
+.awf-shell.hh-er-bda-mode .awf-plate-caption,
+.awf-shell.hh-er-bda-mode .awf-plate-brief,
+.awf-shell.hh-er-bda-mode .awf-pocket-bar,
+.awf-shell.hh-er-bda-mode .awf-trail-sim,
+.awf-shell.hh-er-bda-mode .awf-wagon-gauge-box,
+.awf-shell.hh-er-bda-mode .awf-solved-chip,
+.awf-shell.hh-er-bda-mode .awf-feedback {
+  background: #fdfbf4 !important;
+  color: #1e293b !important;
+  border-color: #64748b !important;
+  box-shadow: none !important;
+}
+
+.awf-shell.hh-er-bda-mode .awf-title,
+.awf-shell.hh-er-bda-mode .awf-title span,
+.awf-shell.hh-er-bda-mode .awf-subtitle,
+.awf-shell.hh-er-bda-mode .awf-sub,
+.awf-shell.hh-er-bda-mode .awf-sub strong,
+.awf-shell.hh-er-bda-mode .awf-room-title,
+.awf-shell.hh-er-bda-mode .awf-room-kicker,
+.awf-shell.hh-er-bda-mode .awf-step-label,
+.awf-shell.hh-er-bda-mode .awf-field-label,
+.awf-shell.hh-er-bda-mode .awf-help,
+.awf-shell.hh-er-bda-mode .awf-desk-head,
+.awf-shell.hh-er-bda-mode .awf-desk-count,
+.awf-shell.hh-er-bda-mode .awf-briefing-head,
+.awf-shell.hh-er-bda-mode .awf-briefing-copy,
+.awf-shell.hh-er-bda-mode .awf-pocket-hint,
+.awf-shell.hh-er-bda-mode .awf-trail-year,
+.awf-shell.hh-er-bda-mode .awf-trail-name,
+.awf-shell.hh-er-bda-mode .awf-trail-sub,
+.awf-shell.hh-er-bda-mode .awf-trail-sim-head,
+.awf-shell.hh-er-bda-mode .awf-landmark small,
+.awf-shell.hh-er-bda-mode .awf-safe-title,
+.awf-shell.hh-er-bda-mode .awf-wheel-label,
+.awf-shell.hh-er-bda-mode .awf-wheel-sub,
+.awf-shell.hh-er-bda-mode .awf-domino-num,
+.awf-shell.hh-er-bda-mode .awf-a11y-inspect-label,
+.awf-shell.hh-er-bda-mode .awf-card strong,
+.awf-shell.hh-er-bda-mode .awf-crate-top strong,
+.awf-shell.hh-er-bda-mode .awf-crate-btn small,
+.awf-shell.hh-er-bda-mode .awf-rubber-stamp small,
+.awf-shell.hh-er-bda-mode .awf-plate-brief strong,
+.awf-shell.hh-er-bda-mode .awf-score,
+.awf-shell.hh-er-bda-mode .awf-chain-empty {
+  color: #1e293b !important;
+  text-shadow: none !important;
+}
+
+.awf-shell.hh-er-bda-mode .awf-briefing-copy,
+.awf-shell.hh-er-bda-mode .awf-help,
+.awf-shell.hh-er-bda-mode .awf-sub,
+.awf-shell.hh-er-bda-mode .awf-narration,
+.awf-shell.hh-er-bda-mode .awf-choice,
+.awf-shell.hh-er-bda-mode .awf-solved-chip,
+.awf-shell.hh-er-bda-mode .awf-feedback,
+.awf-shell.hh-er-bda-mode .awf-clue-check {
+  font-family: 'Inter', Arial, Verdana, sans-serif !important;
+  font-size: max(16px, 1rem) !important;
+  line-height: 1.58 !important;
+  text-align: left !important;
+}
+
+.awf-shell.hh-er-bda-mode .awf-step-pill,
+.awf-shell.hh-er-bda-mode .awf-ctrl-btn,
+.awf-shell.hh-er-bda-mode .awf-src-tab,
+.awf-shell.hh-er-bda-mode .awf-seg-btn,
+.awf-shell.hh-er-bda-mode .awf-crate-btn,
+.awf-shell.hh-er-bda-mode .awf-tool-chip,
+.awf-shell.hh-er-bda-mode .awf-card,
+.awf-shell.hh-er-bda-mode .awf-domino-stand,
+.awf-shell.hh-er-bda-mode .awf-choice,
+.awf-shell.hh-er-bda-mode .awf-rubber-stamp,
+.awf-shell.hh-er-bda-mode .awf-wheel-arrow,
+.awf-shell.hh-er-bda-mode .awf-secondary-cta,
+.awf-shell.hh-er-bda-mode .awf-frame-pill,
+.awf-shell.hh-er-bda-mode .awf-a11y-inspect-btn,
+.awf-shell.hh-er-bda-mode .awf-music-pill {
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+  border: 1.5px solid #475569 !important;
+  box-shadow: none !important;
+}
+
+.awf-shell.hh-er-bda-mode .awf-step-pill.is-active,
+.awf-shell.hh-er-bda-mode .awf-src-tab.is-active,
+.awf-shell.hh-er-bda-mode .awf-seg-btn.is-active,
+.awf-shell.hh-er-bda-mode .awf-crate-btn.is-packed,
+.awf-shell.hh-er-bda-mode .awf-tool-chip.is-selected,
+.awf-shell.hh-er-bda-mode .awf-frame-pill.is-active,
+.awf-shell.hh-er-bda-mode .awf-primary-cta,
+.awf-shell.hh-er-bda-mode .awf-next-btn {
+  background: #1e293b !important;
+  color: #fdfbf4 !important;
+  border: 2px solid #0f172a !important;
+  box-shadow: none !important;
+}
+
+.awf-shell.hh-er-bda-mode .awf-primary-cta .awf-crate-top strong,
+.awf-shell.hh-er-bda-mode .awf-crate-btn.is-packed .awf-crate-top strong,
+.awf-shell.hh-er-bda-mode .awf-crate-btn.is-packed small {
+  color: #fdfbf4 !important;
+}
+
+.awf-shell.hh-er-bda-mode .awf-wheel-readout {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border: 2px solid #1e293b !important;
+}
+
+.awf-shell.hh-er-bda-mode .awf-wheel-readout small {
+  color: #334155 !important;
+}
+
+.awf-shell.hh-er-bda-mode .awf-lock-pill {
+  background: #fef2f2 !important;
+  color: #991b1b !important;
+  border-color: #991b1b !important;
+}
+
+.awf-shell.hh-er-bda-mode .awf-lock-pill.is-open,
+.awf-shell.hh-er-bda-mode .awf-step-pill.is-done,
+.awf-shell.hh-er-bda-mode .awf-src-tab.is-found:not(.is-active),
+.awf-shell.hh-er-bda-mode .awf-clue-check.is-found,
+.awf-shell.hh-er-bda-mode .awf-a11y-inspect-btn.is-found {
+  background: #ecfdf5 !important;
+  color: #065f46 !important;
+  border-color: #065f46 !important;
+}
+
+.awf-shell.hh-er-bda-mode button:disabled,
+.awf-shell.hh-er-bda-mode .is-cooling {
+  background: #e2e8f0 !important;
+  color: #475569 !important;
+  border: 1.5px dashed #64748b !important;
+  opacity: 0.9 !important;
+  filter: none !important;
+}
+
+.awf-shell.hh-er-bda-mode .awf-gate-toast {
+  background: #fffbeb !important;
+  color: #78350f !important;
+  border-color: #b45309 !important;
+}
+
+/* ---------------------------------------------------------------- ADHD LINE FOCUS */
+.awf-shell.hh-er-line-focus .awf-briefing-card,
+.awf-shell.hh-er-line-focus .awf-dilemma-card,
+.awf-shell.hh-er-line-focus .awf-detective-prompt,
+.awf-shell.hh-er-line-focus .awf-safe-vault,
+.awf-shell.hh-er-line-focus .awf-solved-chip {
+  transition: opacity 0.2s ease, border-left-color 0.2s ease;
+}
+
+.awf-shell.hh-er-line-focus .awf-briefing-card:hover,
+.awf-shell.hh-er-line-focus .awf-dilemma-card:hover,
+.awf-shell.hh-er-line-focus .awf-detective-prompt:hover,
+.awf-shell.hh-er-line-focus .awf-safe-vault:hover,
+.awf-shell.hh-er-line-focus .awf-solved-chip:hover {
+  border-left: 4px solid #f59e0b !important;
+}
+
+.awf-shell.hh-er-line-focus:has(.awf-briefing-card:hover) .awf-puzzle-card,
+.awf-shell.hh-er-line-focus:has(.awf-puzzle-card:hover) .awf-briefing-card {
+  opacity: 0.86;
+}
+
 /* ---------------------------------------------------------------- RESPONSIVE */
+@media (max-width: 1100px) {
+  .awf-crate-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 980px) {
   .awf-cover-grid,
   .awf-room-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .awf-trail-strip {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
+  .awf-trail-strip,
   .awf-domino-track {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1553,21 +1896,153 @@
   .awf-shell {
     border-radius: 0;
     min-height: 0;
+    border: none;
+  }
+
+  /* Compact <= 150px mobile header stack with 0px horizontal overflow */
+  .awf-shell .hh-er-brand-bar {
+    padding: 4px 8px;
+    gap: 4px;
+  }
+
+  .awf-shell .hh-er-brand-left {
+    gap: 6px;
+    flex-wrap: nowrap;
+    width: 100%;
+  }
+
+  .awf-shell .hh-er-crest {
+    width: 24px;
+    height: 24px;
+    font-size: 0.78rem;
+  }
+
+  .awf-shell .hh-er-hub-name {
+    font-size: 0.78rem;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
+
+  .awf-shell .hh-er-series-sub {
+    font-size: 0.56rem;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
+
+  .awf-shell .hh-er-era-pill,
+  .awf-shell .awf-music-pill {
+    display: none;
+  }
+
+  .awf-shell .hh-er-brand-right {
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    gap: 4px;
+    padding-bottom: 1px;
+  }
+
+  .awf-shell .hh-er-brand-right::-webkit-scrollbar {
+    display: none;
+  }
+
+  .awf-shell .hh-er-a11y-bar {
+    flex-wrap: nowrap;
+    gap: 3px;
+    flex-shrink: 0;
+  }
+
+  .awf-shell .hh-er-a11y-btn {
+    white-space: nowrap;
+    padding: 3px 6px;
+    font-size: 0.64rem;
+    flex-shrink: 0;
+  }
+
+  .awf-shell .hh-er-soft-clock {
+    white-space: nowrap;
+    padding: 2px 6px;
+    font-size: 0.63rem;
+    gap: 4px;
+    flex-shrink: 0;
+  }
+
+  .awf-shell .hh-er-soft-clock-btn {
+    white-space: nowrap;
+    padding: 1px 5px;
+    font-size: 0.6rem;
+  }
+
+  .awf-shell .hh-er-lock-meter {
+    white-space: nowrap;
+    flex-shrink: 0;
+    padding: 2px 6px;
+    font-size: 0.63rem;
+    flex-wrap: nowrap;
+  }
+
+  .awf-topbar {
+    padding: 4px 8px;
+    gap: 4px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .awf-nav-pills,
+  .awf-steps {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+    gap: 4px;
+  }
+
+  .awf-nav-pills::-webkit-scrollbar,
+  .awf-steps::-webkit-scrollbar,
+  .awf-controls::-webkit-scrollbar {
+    display: none;
+  }
+
+  .awf-step-pill {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    padding: 4px 8px;
+    font-size: 0.69rem;
+  }
+
+  .awf-controls {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    width: 100%;
+    justify-content: flex-start;
+    gap: 4px;
+  }
+
+  .awf-ctrl-btn {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    padding: 3px 7px;
+    font-size: 0.68rem;
+  }
+
+  .awf-room-wrap {
+    padding: 8px;
+  }
+
+  .awf-cover-wrap {
+    padding: 12px;
   }
 
   .awf-safe-wheels,
   .awf-stamp-rack,
   .awf-newspaper-cols,
-  .awf-summary-grid,
   .awf-trail-strip,
-  .awf-domino-track {
+  .awf-domino-track,
+  .awf-crate-grid {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .awf-music-pill,
-  .awf-pressure-pill {
-    white-space: normal;
-    max-width: 100%;
   }
 
   .awf-cta-auto {

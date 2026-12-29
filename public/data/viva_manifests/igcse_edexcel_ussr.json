@@ -1,0 +1,1457 @@
+{
+  "unitId": "igcse_edexcel_ussr",
+  "unitTitle": "Dictatorship and conflict in the USSR, 1924–53",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "KT 1.1: Lenin’s Legacy, Testament & the Rival Contenders (1924)",
+      "enquiry": "Why was the Soviet leadership struggle so bitterly contested after Lenin’s death in 1924?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘Trotsky’s mistakes were the main reason for Stalin’s victory in the leadership struggle by 1929.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Stalin’s control of party posts",
+            "Rivals: Kamenev, Zinoviev, and Bukharin"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of Stalin’s control of the party during the leadership struggle, 1924–29. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about Trotsky during the leadership struggle after 1924? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Lenin’s Testament & the Funeral Trick",
+          "question": "How did Lenin’s Testament and funeral give Stalin an early edge?",
+          "digest": "Suffering severe strokes from 1922, Bolshevik founder Vladimir Lenin died in January 1924 without naming a legal successor. Because the Communist Party tolerated zero rival parties or open elections, Lenin’s passing…"
+        },
+        {
+          "step": 2,
+          "title": "Stalin’s Power as General Secretary",
+          "question": "Why did senior Communist rivals underestimate Joseph Stalin?",
+          "digest": "Five senior leaders competed to inherit Lenin’s mantle. Leon Trotsky shone as Russia’s finest orator and Civil War hero, yet seemed arrogant and had joined the Bolsheviks only in 1917. Grigory Zinoviev led Leningrad and…"
+        },
+        {
+          "step": 3,
+          "title": "Socialism in One Country vs Permanent Revolution",
+          "question": "How did the General Secretary post and Lenin Enrolment boost Stalin?",
+          "digest": "Appointed General Secretary in 1922, Stalin commanded hiring, promoting, transferring, and expelling Communist Party officials across every city, republic, and factory branch. Whenever regional congresses met, delegates…"
+        },
+        {
+          "step": 4,
+          "title": "Defeating Trotsky, Zinoviev & Kamenev",
+          "question": "Why did Socialism in One Country beat Permanent Revolution?",
+          "digest": "Ideology sharpened personal rivalry into two competing visions of survival. Trotsky championed Permanent Revolution , arguing backward Soviet Russia could only endure by sparking workers’ revolutions quickly across…"
+        },
+        {
+          "step": 5,
+          "title": "Removing Bukharin & Total Politburo Control",
+          "question": "How did the 1921 Ban on Factions trap Stalin’s rivals?",
+          "digest": "Another hidden weapon sat inside Communist Party rules themselves. In March 1921, alarmed by Kronstadt unrest, Lenin had introduced a strict Ban on Factions forbidding members from grouping together against decisions…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Stalin and Lenin at Gorki (September 1922)",
+          "provenance": "Photograph taken by Lenin’s sister Maria at Gorki outside Moscow in September 1922, widely circulated by Stalin’s…",
+          "summary": "Stalin and Lenin at Gorki (September 1922)"
+        },
+        {
+          "letter": "B",
+          "title": "Extract from Lenin’s Testament (December 1922–January 1923)",
+          "provenance": "Private letter dictated by Vladimir Lenin warning the Communist Party Central Committee before his death.",
+          "summary": "Because Lenin also criticised Trotsky, Zinoviev, and Kamenev, the Politburo kept the note secret."
+        },
+        {
+          "letter": "C",
+          "title": "Young Communist Factory Worker on “Socialism in One Country” (1925)",
+          "provenance": "Adapted reflection typical of new party recruits enrolled during the 1924–25 Lenin Enrolment.",
+          "summary": "Over 240,000 workers joined the party during the Lenin Enrolment, mostly loyal to Stalin’s machine."
+        },
+        {
+          "letter": "D",
+          "title": "Nikolai Bukharin’s Warning Against Rapid Force (1928)",
+          "provenance": "Adapted summary of Bukharin’s protest to the Central Committee opposing forced grain seizures and Stalin’s policy…",
+          "summary": "Stalin quickly stripped Bukharin of his posts; years later, Bukharin was executed in the 1938 Show Trial."
+        },
+        {
+          "letter": "E",
+          "title": "Peasant Woman’s Letter on the Leadership Struggle (1927)",
+          "provenance": "Adapted rural letter reflecting ordinary villagers’ anxious reactions to Politburo disputes over the NEP and food…",
+          "summary": "Within a year of winning the power struggle, Stalin abandoned the NEP and launched collectivisation."
+        }
+      ],
+      "vocab": [
+        "Lenin’s Testament",
+        "General Secretary",
+        "Lenin Enrolment",
+        "Socialism in One Country",
+        "Permanent Revolution",
+        "Politburo",
+        "United Opposition",
+        "Factionalism",
+        "Joseph Stalin",
+        "Leon Trotsky",
+        "Nikolai Bukharin",
+        "Lev Kamenev",
+        "Grigory Zinoviev",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova",
+        "Aleksandra Kollontai",
+        "Vladimir Lenin",
+        "Georgy Zhukov",
+        "Andrei Zhdanov",
+        "Vyacheslav Molotov",
+        "Mikhail Tukhachevsky",
+        "Nikita Khrushchev",
+        "Pavlik Morozov"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "KT 1.2: Stalin’s Tactical Defeat of Left & Right (1924–29)",
+      "enquiry": "How did Stalin defeat Trotsky, Kamenev, Zinoviev, and Bukharin by 1929?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘Stalin’s control of the party was the most important reason Stalin defeated his rivals by 1929.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Socialism in One Country",
+            "Divisions among Kamenev, Zinoviev, and Bukharin"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of Stalin’s victory over his rivals during the leadership struggle, 1924–29. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about Stalin’s victory over rival leaders by 1929? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Lenin’s Death & His Suppressed Testament",
+          "question": "Why did Lenin’s death leave a bitter leadership struggle in 1924?",
+          "digest": "After suffering strokes from 1922, Vladimir Lenin died in January 1924 without a legal heir, sparking a fierce struggle for power . Earlier in his secret Political Testament, Lenin warned that Joseph Stalin held…"
+        },
+        {
+          "step": 2,
+          "title": "Stalin vs His Rivals: Strengths & Weaknesses",
+          "question": "How did Stalin compare with Trotsky, Zinoviev, Kamenev, and Bukharin?",
+          "digest": "Each Politburo rival brought sharp contrasts. Leon Trotsky was Russia’s finest speaker and Red Army hero, yet looked arrogant and joined the Bolsheviks only in 1917. Worse, Stalin gave him the wrong date for Lenin’s…"
+        },
+        {
+          "step": 3,
+          "title": "Isolating Trotsky: Permanent Revolution vs One Country",
+          "question": "Why did “Socialism in One Country” defeat Trotsky’s ideas?",
+          "digest": "To block Trotsky first, Stalin formed the \"Triumvirate\" with Kamenev and Zinoviev . While Trotsky demanded \"Permanent Revolution\"—arguing Soviet Russia could only survive by sparking revolutions abroad—Stalin unveiled…"
+        },
+        {
+          "step": 4,
+          "title": "Crushing the United Opposition",
+          "question": "How did Stalin defeat Zinoviev and Kamenev inside the United Opposition?",
+          "digest": "With Trotsky sidelined, Kamenev and Zinoviev grew alarmed by Stalin’s control over Moscow delegates. Joining their bitter enemy Trotsky in 1926, they formed the \"United Opposition\" demanding faster industry. Stalin…"
+        },
+        {
+          "step": 5,
+          "title": "Defeating Bukharin & Stalin’s Emergence as Leader",
+          "question": "What helped Stalin remove Bukharin by 1929?",
+          "digest": "In 1928, a serious grain procurement crisis struck as peasants hoarded harvests over low prices. Seizing the crisis, Stalin abandoned the NEP and stole Trotsky’s rapid industrialisation and forced grain policies. When…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Vladimir Lenin and Joseph Stalin at Gorki (1922)",
+          "provenance": "Photographed by Maria Ulyanova at Lenin’s Gorki country home, summer 1922.",
+          "summary": "Stalin visiting an unwell Lenin at Gorki in 1922—widely reproduced by Stalin after 1924 to prove close personal devotion (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Extracts from Lenin’s Secret Political Testament (December 1922 – January 1923)",
+          "provenance": "Dictated privately by Lenin for the Party Congress, December 1922–January 1923; suppressed from open publication until…",
+          "summary": "Had Nadezhda Krupskaya’s release of this document reached open Party members in May 1924, Stalin’s career might have ended overnight."
+        },
+        {
+          "letter": "C",
+          "title": "Stalin’s Speech Defending “Socialism in One Country” (December 1924)",
+          "provenance": "Published by Joseph Stalin in Pravda during his decisive ideological campaign against Trotsky, December 1924.",
+          "summary": "Ironically, Stalin had agreed with Lenin in early 1924 that socialism needed world revolution before reversing his line months later to isolate Trotsky."
+        },
+        {
+          "letter": "D",
+          "title": "Leon Trotsky’s Preserved Study in Exile (Coyoacán, Mexico)",
+          "provenance": "Contemporary photograph of exiled former War Commissar Leon Trotsky’s preserved study at the Leon Trotsky House Museum…",
+          "summary": "Leon Trotsky’s preserved exile study in Coyoacán, Mexico, showing his desk, books, walking cane, and a map of Mexico on the wall (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Nikolai Bukharin’s Secret Warning to Lev Kamenev (July 1928)",
+          "provenance": "Notes made by Lev Kamenev of a desperate private meeting with Nikolai Bukharin in Moscow, July 1928.",
+          "summary": "Ironically, Kamenev himself had helped Stalin silence Trotsky four years earlier before realising Bukharin’s grim warning was true."
+        }
+      ],
+      "vocab": [
+        "struggle for power",
+        "General Secretary",
+        "Lenin’s Testament",
+        "Socialism in One Country",
+        "United Opposition",
+        "emergence",
+        "Troika",
+        "Joseph Stalin",
+        "Leon Trotsky",
+        "Nikolai Bukharin",
+        "Lev Kamenev",
+        "Grigory Zinoviev",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova",
+        "Aleksandra Kollontai",
+        "Vladimir Lenin",
+        "Georgy Zhukov",
+        "Andrei Zhdanov",
+        "Vyacheslav Molotov",
+        "Mikhail Tukhachevsky",
+        "Nikita Khrushchev",
+        "Pavlik Morozov",
+        "Felix Dzerzhinsky"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "KT 2.1: Collectivisation, Kulaks, Kolkhoz & the Great Famine",
+      "enquiry": "Why did forced collectivisation lead to dekulakisation and the Great Famine?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘Economic modernisation was the main reason Stalin introduced collectivisation in 1929.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Kulaks and control of the countryside",
+            "The Great Famine and food supply for cities"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of collectivisation and the campaign against the kulaks (1928–34). [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about the impact of collectivisation on Soviet peasants? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Why Stalin Forced Collectivisation",
+          "question": "Why did Stalin force collectivisation in 1929?",
+          "digest": "By 1927–28, sharp grain crises alarmed Stalin, pushing him into collectivisation by 1929. Peasants refused to sell grain at low state prices when shops lacked tools and clothes to buy. Stalin feared hungry industrial…"
+        },
+        {
+          "step": 2,
+          "title": "Dekulakisation & Terror in the Villages",
+          "question": "How did dekulakisation shatter rural communities?",
+          "digest": "In December 1929, Stalin vowed to destroy the kulaks as a class. Armed squads of urban workers and OGPU police marched into villages enforcing dekulakisation . Anyone labelled a rich peasant—even families owning merely…"
+        },
+        {
+          "step": 3,
+          "title": "Kolkhoz Collective Farms & Peasant Resistance",
+          "question": "How did ordinary peasants resist forced entry into kolkhoz collective farms?",
+          "digest": "Forced into huge kolkhoz collective farms or state-owned sovkhoz estates, peasants lost personal land, horses, and harvest control. Party managers seized quotas first at rock-bottom prices, leaving villagers paid tiny…"
+        },
+        {
+          "step": 4,
+          "title": "The Holodomor & Catastrophic Soviet Famine",
+          "question": "Why was the 1932–33 famine across Ukraine, Kazakhstan, and southern Russia so?",
+          "digest": "Poor harvests followed chaos and lost horses—yet Stalin refused to cut state grain quotas. Armed brigades searched huts with iron rods, confiscating even seed grain and hidden crumbs. A terrible famine swept southern…"
+        },
+        {
+          "step": 5,
+          "title": "Collectivisation’s Economic & Human Legacy",
+          "question": "How far did collectivisation succeed economically despite its immense human cost?",
+          "digest": "Facing chaos and revolt in March 1930, Stalin briefly published “Dizzy with Success” , blaming local officials for moving too fast before resuming ruthless compulsion months later. By 1939 over 95 per cent of farmland…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "“No Place for Priests and Kulaks!” Collectivisation Poster (1930s)",
+          "provenance": "Ukrainian-language Soviet propaganda poster urging collective farmers to expel priests and kulaks from kolkhoz farms.",
+          "summary": "“No Place for Priests and Kulaks!” Collectivisation Poster (1930s)"
+        },
+        {
+          "letter": "B",
+          "title": "Stalin’s “Dizzy with Success” Article (March 1930)",
+          "provenance": "Adapted extract from Stalin’s article published in Pravda briefly pausing rapid collectivisation, 2 March 1930.",
+          "summary": "Peasants temporarily rushed out of kolkhozes in spring 1930 until grain taxes forced them back inside."
+        },
+        {
+          "letter": "C",
+          "title": "Ukrainian Survivor’s Account of Grain Seizures (1932–33)",
+          "provenance": "Adapted testimony reflecting documented survivor accounts of the Holodomor in rural Ukraine, winter 1932–33.",
+          "summary": "The infamous “Law of Spikelets” punished hungry villagers with ten years in camps or death for picking fallen wheat."
+        },
+        {
+          "letter": "D",
+          "title": "British Journalist Gareth Jones on the Soviet Famine (1933)",
+          "provenance": "Adapted summary of eyewitness dispatches published by Welsh journalist Gareth Jones after walking through Ukrainian…",
+          "summary": "Soviet officials fiercely denounced Jones as a liar, yet history proved his eyewitness dispatches accurate."
+        },
+        {
+          "letter": "E",
+          "title": "Kazakh Pastoralist Account of Lost Herds (Early 1930s)",
+          "provenance": "Adapted reflection drawn from documented impact of forced settlement and collectivisation across Kazakhstan, 1930–33.",
+          "summary": "Kazakhstan suffered one of the highest death rates per head of population anywhere in the USSR."
+        }
+      ],
+      "vocab": [
+        "Grain crisis",
+        "Collectivisation",
+        "Kolkhoz",
+        "Dekulakisation",
+        "Motor Tractor Stations",
+        "Holodomor",
+        "Law of Spikelets",
+        "Kazakhstan famine",
+        "Joseph Stalin",
+        "Leon Trotsky",
+        "Nikolai Bukharin",
+        "Lev Kamenev",
+        "Grigory Zinoviev",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova",
+        "Aleksandra Kollontai",
+        "Vladimir Lenin",
+        "Georgy Zhukov",
+        "Andrei Zhdanov",
+        "Vyacheslav Molotov",
+        "Mikhail Tukhachevsky",
+        "Nikita Khrushchev",
+        "Pavlik Morozov"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "KT 2.2: Gosplan, Five-Year Plans & Stakhanovites (1928–41)",
+      "enquiry": "How successful were Gosplan’s Five-Year Plans in industrialising the USSR?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘The Five-Year Plans were more of a success than a failure between 1928 and 1941.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Industrialisation and defence preparation",
+            "Living and working conditions for workers"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of Gosplan and the Five-Year Plans on Soviet industry, 1928–41. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about workers during the Five-Year Plans? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Reasons for Stalin’s Rapid Industrialisation Drive",
+          "question": "Why did Stalin push rapid industrialisation from 1928?",
+          "digest": "Stalin’s urgent motives for rapid industrialisation blended military survival with the failings of the NEP. By 1928 Soviet iron and coal lagged far behind Britain, Germany and the USA. In 1931 Stalin warned: \"We are…"
+        },
+        {
+          "step": 2,
+          "title": "Gosplan & the Three Five-Year Plans",
+          "question": "How did Gosplan set targets for the Five-Year Plans?",
+          "digest": "Rather than letting prices guide output, Moscow empowered central agency Gosplan to run three Five-Year Plans . Gosplan drafted mammoth books setting binding tonnage quotas for every coal mine and mill. Managers were…"
+        },
+        {
+          "step": 3,
+          "title": "Spectacular Industrial Successes",
+          "question": "What major industrial gains did the plans deliver by 1941?",
+          "digest": "By crude output, the Five-Year Plans achieved remarkable successes . Between 1928 and 1940, Soviet coal quadrupled from 35 million to 166 million tonnes while steel soared to 18 million tonnes. Electricity output grew…"
+        },
+        {
+          "step": 4,
+          "title": "Failures, Botched Quality & Forced Labour",
+          "question": "Why did poor quality and harsh quotas hurt industrial factories?",
+          "digest": "Yet behind booming Five-Year Plan totals lay major failures . Measuring output solely by weight encouraged brittle tractors and huge unusable metal bolts. Managers faked output books to dodge arrest, while ordinary…"
+        },
+        {
+          "step": 5,
+          "title": "The Stakhanovite Movement & Piece-Rate Pressure",
+          "question": "How did the Stakhanovite campaign increase pressure on workers?",
+          "digest": "In August 1935, Donbas miner Alexei Stakhanov allegedly cut 102 tonnes of coal in one six-hour shift—fourteen times his normal quota. Seizing this feat, Stalin launched the Stakhanovite Movement . Record-breakers won…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Joseph Stalin’s Warning to Factory Managers (February 1931)",
+          "provenance": "Speech delivered by Stalin to the First All-Union Conference of Socialist Industry Managers, 4 February 1931.",
+          "summary": "Remember this speech predated Hitler taking power in Germany in 1933, yet Stalin already feared capitalist encirclement by Britain, France and Japan."
+        },
+        {
+          "letter": "B",
+          "title": "“Stakhanovites of Socialist Production” Painting by Tikhov (1930s)",
+          "provenance": "1930s socialist realist canvas celebrating women shock workers in light Soviet industry.",
+          "summary": "Tikhov’s socialist realist painting of happy female factory Stakhanovites—official art celebrated women winning production awards (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Soviet Five-Year Plan Hydroelectric Turbine Construction (1930s)",
+          "provenance": "Archival Soviet industrial photograph documenting Five-Year Plan heavy engineering scale.",
+          "summary": "Installing a monumental hydroelectric turbine inside a 1930s Soviet plant—heavy machinery engineering soared alongside urgent rearmament (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "American Volunteer John Scott Describing Magnitogorsk Blast Furnaces (1932)",
+          "provenance": "Adapted from Behind the Urals by American welder John Scott, who worked at Magnitogorsk from 1932 to 1937.",
+          "summary": "Notice how foreign volunteers who later left the USSR could describe lethal safety failures forbidden in Pravda."
+        },
+        {
+          "letter": "E",
+          "title": "Anonymous Factory Worker’s Letter Complaining About Stakhanovite Quotas (1936)",
+          "provenance": "Intercepted shopfloor complaint typical of NKVD worker-morale summaries across Soviet mills, 1936.",
+          "summary": "NKVD reports show numerous incidents of Stakhanovite tools being smashed or activists assaulted during 1935–36."
+        }
+      ],
+      "vocab": [
+        "industrialisation",
+        "Gosplan",
+        "Five-Year Plans",
+        "successes and failures",
+        "Stakhanovite Movement",
+        "Magnitogorsk",
+        "Stakhanovites",
+        "Joseph Stalin",
+        "Leon Trotsky",
+        "Nikolai Bukharin",
+        "Lev Kamenev",
+        "Grigory Zinoviev",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova",
+        "Aleksandra Kollontai",
+        "Vladimir Lenin",
+        "Georgy Zhukov",
+        "Andrei Zhdanov",
+        "Vyacheslav Molotov",
+        "Mikhail Tukhachevsky",
+        "Nikita Khrushchev",
+        "Pavlik Morozov",
+        "Felix Dzerzhinsky"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "KT 3.1: Kirov Murder, Great Purges, Show Trials, NKVD & Gulags",
+      "enquiry": "Why did Stalin unleash the Great Purges and Moscow Show Trials in the 1930s?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘The Kirov murder of 1934 was the main cause of the Great Purges.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Stalin’s paranoia and desire for total control",
+            "Economic failures and scapegoating"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of the Great Purges and Show Trials on the Soviet Union, 1934–39. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about the Great Purges and NKVD terror during the 1930s? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Kirov’s Assassination & the Great Terror Begins",
+          "question": "How did the murder of Sergei Kirov in 1934 spark the Great Purges?",
+          "digest": "By 1934, Stalin’s harsh policies had bred quiet resentment even inside the Communist Party. At the Seventeenth Party Congress, popular Leningrad leader Sergei Kirov reportedly received more approval votes than Stalin.…"
+        },
+        {
+          "step": 2,
+          "title": "Moscow Show Trials & Old Bolsheviks",
+          "question": "Why did Stalin stage public Moscow Show Trials against Old Bolsheviks?",
+          "digest": "Stalin staged three Moscow Show Trials in 1936, 1937, and 1938. Former Lenin-era comrades (Zinoviev, Kamenev, and Bukharin) faced foreign journalists. They confessed to false plots of treason, sabotage, and spying for…"
+        },
+        {
+          "step": 3,
+          "title": "Purge of the Red Army",
+          "question": "How severely did the purge weaken the Red Army?",
+          "digest": "Terrified that army officers might stage a coup, Stalin purged the armed forces in 1937–38. Brilliant commander Marshal Tukhachevsky was tortured into signing a blood-stained confession and shot alongside top generals.…"
+        },
+        {
+          "step": 4,
+          "title": "Yezhov, NKVD Arrests & Everyday Suspicion",
+          "question": "How did Yezhov and the NKVD spread fear in daily life?",
+          "digest": "Early NKVD chief Genrikh Yagoda ran the first 1936 Show Trial before Stalin replaced and shot him for moving too slowly. Under successor Nikolai Yezhov , the NKVD enforced fixed regional arrest quotas, sweeping up…"
+        },
+        {
+          "step": 5,
+          "title": "Forced Labour Inside the Gulag System",
+          "question": "What was life like inside the Soviet Gulag camp system across Siberia?",
+          "digest": "Victims sentenced to ten or twenty years vanished into the Gulag —a vast network of forced-labour camps sprawling across freezing Siberia, Kolyma, and the Arctic north. Guarded by barbed wire, watchtowers, and sub-zero…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Bukharin’s Final Plea at the 1938 Show Trial",
+          "provenance": "Adapted extract from Nikolai Bukharin’s closing statement at the third Moscow Show Trial, March 1938.",
+          "summary": "Bukharin was shot days later, refusing to admit one specific claim: that he had plotted to kill Lenin."
+        },
+        {
+          "letter": "B",
+          "title": "Stalin & Nikolai Yezhov at the Volga Dam (April 1937)",
+          "provenance": "Original April 1937 photograph showing Joseph Stalin walking alongside NKVD chief Nikolai Yezhov along the Moscow–Volga…",
+          "summary": "Stalin & Nikolai Yezhov at the Volga Dam (April 1937)"
+        },
+        {
+          "letter": "C",
+          "title": "Family Waiting Outside a Leningrad Prison Gate (1937)",
+          "provenance": "Adapted eyewitness perspective echoing poet Anna Akhmatova’s account of mothers waiting in 1937 prison queues.",
+          "summary": "Even relatives of “enemies of the people” frequently lost jobs, homes, or university places."
+        },
+        {
+          "letter": "D",
+          "title": "NKVD Secret Order No. 00447 Arrest Quotas (July 1937)",
+          "provenance": "Summary of NKVD operational directive signed by Nikolai Yezhov setting regional arrest and execution targets, July 1937.",
+          "summary": "Local NKVD bosses even begged Moscow for permission to raise their execution quotas higher."
+        },
+        {
+          "letter": "E",
+          "title": "Survivor Account of Labour in a Kolyma Gulag Camp",
+          "provenance": "Adapted composite reflecting documented Gulag survivor memoirs from eastern Siberian gold mines, late 1930s.",
+          "summary": "Camp administrators tied extra bread slices strictly to meeting impossible daily digging quotas."
+        }
+      ],
+      "vocab": [
+        "Sergei Kirov",
+        "Great Purges",
+        "Moscow Show Trials",
+        "Old Bolsheviks",
+        "Marshal Tukhachevsky",
+        "NKVD",
+        "Nikolai Yezhov",
+        "Gulag",
+        "Joseph Stalin",
+        "Leon Trotsky",
+        "Nikolai Bukharin",
+        "Lev Kamenev",
+        "Grigory Zinoviev",
+        "Alexei Stakhanov",
+        "Anna Akhmatova",
+        "Aleksandra Kollontai",
+        "Vladimir Lenin",
+        "Georgy Zhukov",
+        "Andrei Zhdanov",
+        "Vyacheslav Molotov",
+        "Mikhail Tukhachevsky",
+        "Nikita Khrushchev",
+        "Pavlik Morozov",
+        "Felix Dzerzhinsky"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "KT 3.2: Cult of Stalin, Censorship & Rewriting History",
+      "enquiry": "How did the Cult of Stalin, censorship, and rewriting history sustain dictatorship?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘Propaganda and the Cult of Stalin were more important than NKVD terror in keeping Stalin in power during the 1930s.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Censorship and rewriting history",
+            "Great Purges and Gulag camps"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of censorship and the Cult of Stalin on Soviet society. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about the Cult of Stalin in Soviet propaganda? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Propaganda, Censorship & Control of the Media",
+          "question": "How did propaganda and censorship shape Soviet culture?",
+          "digest": "Propaganda , strict censorship and total state control over the media formed the persuasive twin to NKVD terror across Soviet life. State newspapers Pravda and Izvestia followed Moscow’s line, while Glavlit inspected…"
+        },
+        {
+          "step": 2,
+          "title": "Official Culture & Socialist Realism",
+          "question": "Why did the state control art, books, and newspapers?",
+          "digest": "Stalin ended 1920s avant-garde experimentation in April 1932, forcing creators into state-controlled Soviet unions. Official culture demanded strict obedience to socialist realism . Artists and writers had to depict…"
+        },
+        {
+          "step": 3,
+          "title": "Control over Religion: Churches, Mosques & Atheism",
+          "question": "What happened to churches and religion under Stalin?",
+          "digest": "Stalin increased Lenin’s drive against religion across the USSR, branding churches \"outposts of kulak opposition\". The League of the Militant Godless mocked Easter and turned churches into atheist museums. In December…"
+        },
+        {
+          "step": 4,
+          "title": "The New Constitution of 1936: Paper Democracy",
+          "question": "How did the 1936 Constitution hide real dictatorship?",
+          "digest": "Right as the Moscow Show Trials began in December 1936, Moscow unveiled the New Constitution of 1936 —nicknamed the \"Stalin Constitution\". Bukharin’s drafting committees promised universal suffrage and secret ballots…"
+        },
+        {
+          "step": 5,
+          "title": "The Cult of Stalin: Building a Secular God",
+          "question": "Why did the Cult of Stalin celebrate him as an infallible leader?",
+          "digest": "The true meaning of the Cult of Stalin lay in turning one dictator into an infallible father figure—hailed as \"Great Leader\" and \"Best Friend of Children\". Reasons for its introduction centred on unifying the nation:…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Planned Architectural Model of the Palace of Soviets (1930s)",
+          "provenance": "Official 1930s architectural model overseen by Boris Iofan and Stalin’s Moscow planning committee; left unbuilt due to…",
+          "summary": "Design for the colossal Palace of Soviets meant to replace Moscow’s demolished Cathedral of Christ the Saviour with a 415-metre Lenin tower (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Rules of Socialist Realism at the First Congress of Soviet Writers (1934)",
+          "provenance": "Issued in the Statute of the Union of Soviet Writers championed by Andrei Zhdanov and Maxim Gorky, August 1934.",
+          "summary": "Andrei Zhdanov personally reprimanded composer Dmitri Shostakovich in 1936 when Stalin walked out of his opera Lady Macbeth of Mtsensk, calling it \"muddle instead of music\"."
+        },
+        {
+          "letter": "C",
+          "title": "Anti-Religious Poster “The Triumph of Christianity” by Dmitry Moor (1930s)",
+          "provenance": "Published by Moscow’s League of the Militant Godless to undermine Christian belief among workers and peasants.",
+          "summary": "Dmitry Moor’s anti-religious poster attacking Christianity as a tool of wealthy exploitation keeping chained workers obedient, 1930s (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Article 125 & Article 126 of the New Constitution of the USSR (1936)",
+          "provenance": "Official text of the 1936 Constitution adopted by the Eighth Extraordinary Congress of Soviets, 5 December 1936.",
+          "summary": "Notice how the 1936 Constitution also falsely claimed \"exploiting classes\" no longer existed in the USSR even as NKVD purges targeted millions of \"class enemies\"."
+        },
+        {
+          "letter": "E",
+          "title": "Alexander Solzhenitsyn Describing Forced Standing Ovations (Late 1930s)",
+          "provenance": "Adapted from Alexander Solzhenitsyn’s The Gulag Archipelago recounting terror-driven applause rituals of the late 1930s.",
+          "summary": "Solzhenitsyn wrote decades later based on camp testimonies, though real-time diaries also confirm genuine admiration among some enthusiastic youths."
+        }
+      ],
+      "vocab": [
+        "propaganda",
+        "censorship",
+        "official culture",
+        "socialist realism",
+        "religion",
+        "New Constitution of 1936",
+        "Cult of Stalin",
+        "Joseph Stalin",
+        "Leon Trotsky",
+        "Nikolai Bukharin",
+        "Lev Kamenev",
+        "Grigory Zinoviev",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova",
+        "Aleksandra Kollontai",
+        "Vladimir Lenin",
+        "Georgy Zhukov",
+        "Andrei Zhdanov",
+        "Vyacheslav Molotov",
+        "Mikhail Tukhachevsky",
+        "Nikita Khrushchev",
+        "Pavlik Morozov",
+        "Felix Dzerzhinsky"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "KT 4.1: Living & Working Conditions: Towns vs Countryside",
+      "enquiry": "Did daily living and working conditions improve in towns or countryside by 1941?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘Life improved for most Soviet people in towns and countryside between 1924 and 1941.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Collectivisation and rural living conditions",
+            "Urban jobs, housing, and social welfare"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of industrialisation on living and working conditions in Soviet towns, 1928–41. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about housing and daily living conditions in Soviet towns during the 1930s? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Living Conditions in Booming Soviet Towns",
+          "question": "What were housing and living conditions like in Soviet towns?",
+          "digest": "Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding towns . Yet Gosplan poured concrete into steel mills rather than flats. In Moscow and Leningrad, families…"
+        },
+        {
+          "step": 2,
+          "title": "Working Conditions, Discipline & Internal Passports",
+          "question": "How did internal passports control Soviet workers?",
+          "digest": "Early working conditions mixed full employment with exhausting hours and strict control. High job-hopping alarmed planners, so Moscow imposed mandatory urban internal passports in December 1932. From 1938, bosses held…"
+        },
+        {
+          "step": 3,
+          "title": "Living & Working Conditions in the Countryside",
+          "question": "Why was village life harsh on collective farms?",
+          "digest": "Harsh as towns felt, life in the countryside remained far worse, leaving peasants second-class citizens. Collective farmers were denied 1932 internal passports, tying families legally to their kolkhoz unless granted…"
+        },
+        {
+          "step": 4,
+          "title": "Sharp Inequality Among Soviet Social Groups",
+          "question": "How did privileges divide party elites from ordinary workers?",
+          "digest": "Despite claiming classlessness in the 1936 Constitution, Stalinism brought starkly differing experiences across social groups after Stalin attacked equal pay in 1931. At the bottom lingered powerless collective farmers,…"
+        },
+        {
+          "step": 5,
+          "title": "Genuine Gains: Metro Palaces, Health & Welfare",
+          "question": "What everyday shortages frustrated Soviet families in the 1930s?",
+          "digest": "Balancing harsh shortages, Stalin’s regime delivered genuine public welfare gains in cities. Between 1928 and 1940, Soviet doctor numbers tripled and hospital beds doubled, sharply reducing typhus and cholera. Full…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Soviet Bilingual Identity and Residence Booklet (Post-War Example of the 1932 Passport Regime)",
+          "provenance": "Official bilingual (Russian and French) Soviet residence and identity booklet stamped by the USSR Ministry of Foreign…",
+          "summary": "Soviet bilingual identity and residence booklet stamped by the USSR Ministry of Foreign Affairs—illustrating the strict passport and movement-control bureaucracy that grew out of Stalin’s December 1932 internal passport decree (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Soviet Constructivist Workers’ Club Exterior (1930s)",
+          "provenance": "Archival photograph of an urban factory workers’ palace of culture in 1930s Moscow.",
+          "summary": "Serp i Molot (\"Hammer and Sickle\") Factory Workers’ Club in 1930s Moscow—offering cheap leisure, sports and cinema alongside exhausting shifts (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Children Outside a Snowy “Special Settlement” Exile Barrack (Early 1930s)",
+          "provenance": "Archival photograph documenting families deported to remote northern special-settlement barracks during the 1930s.",
+          "summary": "Deported peasant (\"kulak\") children photographed outside a timber barrack at an isolated northern special settlement—highlighting extreme inequality among 1930s social groups (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Resident’s Account of Life Inside a Moscow Kommunalka (Mid-1930s)",
+          "provenance": "Typical resident recollection collected from 1930s Moscow communal flat (\"kommunalka\") survivors.",
+          "summary": "On average, urban living space shrank to barely four square metres per person across major Soviet industrial hubs during the 1930s."
+        },
+        {
+          "letter": "E",
+          "title": "Supreme Soviet Work-Discipline Decree (26 June 1940)",
+          "provenance": "Issued by the Presidium of the Supreme Soviet on the eve of wartime mobilisation, 26 June 1940.",
+          "summary": "Millions of prosecutions occurred under the harsh 1940 decree as managers panicked about hitting wartime munitions goals."
+        }
+      ],
+      "vocab": [
+        "living",
+        "working conditions",
+        "towns",
+        "countryside",
+        "social groups",
+        "kommunalki",
+        "internal passport",
+        "Joseph Stalin",
+        "Leon Trotsky",
+        "Nikolai Bukharin",
+        "Lev Kamenev",
+        "Grigory Zinoviev",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova",
+        "Aleksandra Kollontai",
+        "Vladimir Lenin",
+        "Georgy Zhukov",
+        "Andrei Zhdanov",
+        "Vyacheslav Molotov",
+        "Mikhail Tukhachevsky",
+        "Nikita Khrushchev",
+        "Pavlik Morozov",
+        "Felix Dzerzhinsky"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "KT 4.2: Education, Youth & Rewriting the Past (1924–41)",
+      "enquiry": "How did Stalin use schools, textbooks, and youth groups to shape a loyal generation?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘Education policies between 1924 and 1941 mainly aimed to train loyal citizens.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Creating loyal citizens and youth groups",
+            "Training skilled workers for industrialisation"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of Stalin’s education and youth policies on the Soviet Union. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about education and youth organisations under Stalin? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Strict Discipline, Exams & Political Schools",
+          "question": "How did Stalin tighten discipline and exams in Soviet schools?",
+          "digest": "Stalin sharply overhauled Soviet education , reversing 1920s permissive classrooms to train reliable engineers and loyal citizens. From 1931–35, decrees restored strict teacher authority, exams, school uniforms and…"
+        },
+        {
+          "step": 2,
+          "title": "Pioneers, Komsomol & Pavlik Morozov",
+          "question": "Why did youth clubs promote loyalty to Stalin?",
+          "digest": "Outside school, children aged 10–15 wore red scarves inside the Young Pioneers . Older youths joined the Komsomol (Young Communist League), exceeding ten million members by 1940. Both clubs offered exciting sports camps…"
+        },
+        {
+          "step": 3,
+          "title": "Rewriting History & the 1938 Short Course",
+          "question": "How did rewritten textbooks change Soviet history?",
+          "digest": "Once Stalin arrested and shot most of Lenin’s 1917 Politburo, old schoolbooks and archival pictures suddenly looked embarrassing. Librarians received secret instructions to slice out names or pages praising Trotsky,…"
+        },
+        {
+          "step": 4,
+          "title": "Everyday Conformity, Private Doubts & Survival",
+          "question": "Why did ordinary people mix fear with loyalty during the 1930s?",
+          "digest": "Beneath roaring rallies, ordinary citizens learned careful self-censorship. Telling a political joke under Stalin risked ten years in the Gulag under Article 58. Families lowered voices behind communal kitchen walls and…"
+        },
+        {
+          "step": 5,
+          "title": "Synthesis: How Stalin’s Dictatorship Held Together",
+          "question": "What bound Soviet society together under Stalin by 1941?",
+          "digest": "By 1941, Stalin’s dictatorship stood unchallenged because fear, illusion and opportunity reinforced each other. Critics faced the NKVD police state and Gulag . Meanwhile, censorship, socialist realism and the Short…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Joseph Stalin Carrying Daughter Svetlana (1935)",
+          "provenance": "Released widely in Soviet press and school classrooms during the mid-1930s height of the \"Happy Childhood\" campaign.",
+          "summary": "Smiling Stalin holding his young daughter Svetlana in 1935—carefully curated fatherly images underpinned the Cult of Stalin in schools and homes (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Soviet Adult & Youth Literacy Propaganda Poster (Interwar Era)",
+          "provenance": "Interwar Soviet Agitprop educational poster promoting universal literacy across schools and workplaces.",
+          "summary": "Soviet anti-illiteracy poster urging citizens to master reading—expanding literacy opened technical careers yet bound citizens into Party newspapers and textbooks (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Extracts from Stalin’s Short Course Party History (1938)",
+          "provenance": "Printed in the official compulsory textbook History of the Communist Party (Short Course), 1938.",
+          "summary": "Students, officers and Party officials had to memorise Short Course passages to pass state examinations."
+        },
+        {
+          "letter": "D",
+          "title": "Moscow Student Nina Lugovskaya’s Secret Diary Entry (Mid-1930s)",
+          "provenance": "Adapted from secret teenage diary pages hidden by Moscow schoolgirl Nina Lugovskaya (discovered by NKVD searchers in…",
+          "summary": "Lugovskaya survived Kolyma camps and her diary was published decades later from NKVD case archives."
+        },
+        {
+          "letter": "E",
+          "title": "Teacher Instructions for Ink-Erasing Disgraced Officials from Schoolbooks (1937)",
+          "provenance": "Typical Commissariat of Education circular sent to Soviet schools during the 1937–38 Great Purges.",
+          "summary": "Some pupils remembered spending whole afternoons gluing paper strips or scribbling ink over generals’ faces in history books."
+        }
+      ],
+      "vocab": [
+        "Young Pioneers",
+        "Komsomol",
+        "Pavlik Morozov",
+        "Short Course",
+        "rewriting history",
+        "Stalin’s dictatorship",
+        "Joseph Stalin",
+        "Leon Trotsky",
+        "Nikolai Bukharin",
+        "Lev Kamenev",
+        "Grigory Zinoviev",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova",
+        "Aleksandra Kollontai",
+        "Vladimir Lenin",
+        "Georgy Zhukov",
+        "Andrei Zhdanov",
+        "Vyacheslav Molotov",
+        "Mikhail Tukhachevsky",
+        "Nikita Khrushchev",
+        "Felix Dzerzhinsky"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "KT 4.3: Women, Family Life, Religion & Ethnic Minorities",
+      "enquiry": "How did Stalin’s policies reshape women’s lives, religious faith, and ethnic minorities?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘Stalin’s policies brought genuine equality to women and ethnic minorities between 1924 and 1941.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "The Great Retreat and family policy",
+            "Religion and Russification"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of Stalin’s social policies on women, religion, and ethnic minorities, 1924–41. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about women’s lives in the Soviet Union during the 1930s? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The “Great Retreat” & 1936 Family Code",
+          "question": "Why did the 1936 Family Code restrict abortion and divorce?",
+          "digest": "By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged. Determined to build stable homes raising workers and soldiers, Stalin abolished…"
+        },
+        {
+          "step": 2,
+          "title": "Women’s Employment & the “Double Burden”",
+          "question": "How did industrialisation change women’s jobs by 1940?",
+          "digest": "Economically, Stalinism transformed women’s employment dramatically across every city. Five-Year Plan labour shortages swept women into formerly male trades, lifting female workers from under three million to over…"
+        },
+        {
+          "step": 3,
+          "title": "The Political Position of Women",
+          "question": "What limits kept women out of top Party power?",
+          "digest": "Despite posters hailing \"Soviet Women Equals\", the true political position of women stayed sharply restricted across the USSR. Closing Zhenotdel ended any dedicated Party lobby for female rights, while female Party…"
+        },
+        {
+          "step": 4,
+          "title": "From National Tolerance to Russification & Purges",
+          "question": "How did Stalin replace local languages with Russian rule?",
+          "digest": "During the 1920s, early Bolshevik policy briefly tolerated local languages, native schools, and national cultures inside non-Russian republics. Under Stalin, Moscow reversed course ruthlessly toward forced Russification…"
+        },
+        {
+          "step": 5,
+          "title": "Ethnic Operations & Mass Borderland Deportations",
+          "question": "Why did the NKVD deport borderland ethnic groups before 1941?",
+          "digest": "Between 1935 and 1941, growing fear of foreign spies turned Soviet terror directly against entire borderland ethnic groups. In 1937, the NKVD rounded up roughly 172,000 Soviet Koreans in the Far East, packing families…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Extracts from the Decree Protecting Motherhood and Childhood (27 June 1936)",
+          "provenance": "Issued by the Central Executive Committee and Sovnarkom as Stalin’s 1936 Family Code.",
+          "summary": "Interestingly, Pravda pretended Soviet citizens enthusiastically wrote in demanding the 1936 abortion ban, though private letters showed working mothers panicked over small kommunalka rooms."
+        },
+        {
+          "letter": "B",
+          "title": "Women Workers’ Dormitory Beneath “Cadres Decide Everything” Banner (1935)",
+          "provenance": "Photographed inside a Soviet textile or industrial hostel, 1935, showcasing women entering urban manufacturing jobs.",
+          "summary": "Young Soviet women workers in a 1935 factory dormitory underneath Stalin’s banner “Cadres Decide Everything”—capturing expanding female industrial recruitment (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Working Mother’s Complaint Printed in Rabotnitsa Magazine (Late 1930s)",
+          "provenance": "Letter highlighting everyday strain published in the Soviet women’s magazine Rabotnitsa (\"Woman Worker\"), 1937.",
+          "summary": "Letters in Rabotnitsa avoided attacking Stalin personally, instead blaming local factory bosses for neglecting creches."
+        },
+        {
+          "letter": "D",
+          "title": "Central Asian “Hujum” Campaign Meeting Calling Women to Discard Veils (Late 1920s)",
+          "provenance": "Archival photograph taken during the Communist Party’s Hujum (\"Assault\") campaign in Soviet Central Asia.",
+          "summary": "Soviet Hujum unveiling rally in Uzbekistan (1927–28): early Moscow campaigns challenged traditional Central Asian patriarchy alongside cultural tension (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "NKVD Secret Order Deporting Soviet Koreans from the Far East (August 1937)",
+          "provenance": "Adapted from Joint Sovnarkom and Central Committee Resolution No. 1428-326cc signed by Stalin and Molotov, 21 August…",
+          "summary": "Even decorated Korean Communist Red Army veterans and collective-farm leaders were loaded onto cattle trains alongside babies in autumn 1937."
+        }
+      ],
+      "vocab": [
+        "family life",
+        "employment",
+        "political position of women",
+        "persecution of ethnic minorities",
+        "Double burden",
+        "Koreans",
+        "Great Retreat",
+        "Russification",
+        "Joseph Stalin",
+        "Leon Trotsky",
+        "Nikolai Bukharin",
+        "Lev Kamenev",
+        "Grigory Zinoviev",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova",
+        "Aleksandra Kollontai",
+        "Vladimir Lenin",
+        "Georgy Zhukov",
+        "Andrei Zhdanov",
+        "Vyacheslav Molotov",
+        "Mikhail Tukhachevsky",
+        "Nikita Khrushchev",
+        "Pavlik Morozov"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "KT 5.1: German Invasion & the Great Patriotic War (1941–42)",
+      "enquiry": "How did the Soviet Union survive the shock of Germany’s June 1941 invasion?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘The harsh winter was the main reason the Soviet Union survived the German invasion of 1941.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Moving factories east of the Urals",
+            "Soviet patriotism and military mistakes by Hitler"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of the German invasion of the Soviet Union in 1941. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about the impact of the German invasion on the USSR in 1941? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "From the Nazi–Soviet Pact to Surprise Attack",
+          "question": "Why did the German invasion catch Stalin unprepared in June 1941?",
+          "digest": "In August 1939, Stalin signed the Nazi–Soviet Pact with Adolf Hitler to buy precious time and avoid an early war. Yet at dawn on 22 June 1941, Germany shattered the pact by launching Operation Barbarossa with over three…"
+        },
+        {
+          "step": 2,
+          "title": "Territorial Losses & the Siege of Leningrad",
+          "question": "What devastating losses hit Soviet forces during summer 1941?",
+          "digest": "Fast German panzer columns swept relentlessly across Belarus and Ukraine, capturing fertile grain belts, vital coal mines, and key railway hubs within weeks. Over three million Soviet troops were killed or captured…"
+        },
+        {
+          "step": 3,
+          "title": "Evacuating Factories East of the Urals",
+          "question": "How did evacuating factories east of the Urals save Soviet production?",
+          "digest": "Determined never to hand heavy steelworks intact to Hitler’s invaders, Stalin ordered a ruthless scorched-earth retreat alongside history’s largest industrial evacuation. Soviet engineering crews dismantled over 1,500…"
+        },
+        {
+          "step": 4,
+          "title": "Russian Winter & the Defence of Moscow",
+          "question": "How did harsh winter and Zhukov’s reserves halt Germany outside Moscow?",
+          "digest": "By October 1941, exhausted German armies drove within twenty miles of Moscow , sending panic waves across government offices. Yet Hitler had diverted armoured divisions south toward Kyiv earlier, delaying the final…"
+        },
+        {
+          "step": 5,
+          "title": "Patriotism & the Great Patriotic War",
+          "question": "Why did Stalin appeal to Russian patriotism and churches during wartime?",
+          "digest": "Calling the desperate struggle the Great Patriotic War , Stalin appealed directly to love of Mother Russia rather than Communist slogans alone. State radio revived tsarist heroes like Alexander Nevsky, and Stalin eased…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Allied Conference at Tehran (November 1943)",
+          "provenance": "Photograph of Joseph Stalin, Franklin D. Roosevelt, and Winston Churchill at Tehran, November 1943.",
+          "summary": "Big Three leaders at Tehran, November 1943 (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Siege of Leningrad Diary (Tanya Savicheva, 1941–42)",
+          "provenance": "Short diary entries by eleven-year-old Leningrad schoolgirl Tanya Savicheva during the 872-day siege.",
+          "summary": "Daily bread rations dropped as low as 125 grams for non-workers during winter 1941–42."
+        },
+        {
+          "letter": "C",
+          "title": "Factory Evacuation Worker’s Memory (Urals, Autumn 1941)",
+          "provenance": "Oral testimony of a relocated Kharkiv machinist working in the Urals, late 1941.",
+          "summary": "Over 1,500 industrial plants travelled east by rail during 1941."
+        },
+        {
+          "letter": "D",
+          "title": "German Soldier’s Letter Outside Moscow (November 1941)",
+          "provenance": "Extract from a Wehrmacht letter intercepted on the Moscow front, late November 1941.",
+          "summary": "Hitler had expected quick summer victory before winter struck."
+        },
+        {
+          "letter": "E",
+          "title": "Stalin’s Radio Broadcast to the Soviet People (3 July 1941)",
+          "provenance": "First public wartime address by Joseph Stalin, Moscow, 3 July 1941.",
+          "summary": "Delivered eleven days after Operation Barbarossa shattered Soviet borders."
+        }
+      ],
+      "vocab": [
+        "Operation Barbarossa",
+        "Nazi–Soviet Pact",
+        "Great Patriotic War",
+        "Siege of Leningrad",
+        "Ural Mountains",
+        "T-34 tank",
+        "Georgy Zhukov",
+        "Mother Russia",
+        "Joseph Stalin",
+        "Leon Trotsky",
+        "Nikolai Bukharin",
+        "Lev Kamenev",
+        "Grigory Zinoviev",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova",
+        "Aleksandra Kollontai",
+        "Vladimir Lenin",
+        "Andrei Zhdanov",
+        "Vyacheslav Molotov",
+        "Mikhail Tukhachevsky",
+        "Nikita Khrushchev",
+        "Pavlik Morozov",
+        "Felix Dzerzhinsky"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "KT 5.2: Stalingrad, Total War & Soviet Victory (1942–45)",
+      "enquiry": "Why did Stalingrad and Soviet total war production turn defeat into victory by 1945?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘Stalingrad was the main reason the Soviet Union defeated Germany by 1945.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Total war production and women’s labour",
+            "Allied Lend-Lease aid and the Western Front"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of total war and the victory at Stalingrad (1942–45). [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about Stalingrad during 1942–43? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Battle of Stalingrad",
+          "question": "How did Operation Uranus turn the Battle of Stalingrad into victory?",
+          "digest": "In summer 1942, Hitler struck south towards Caucasus oil fields and Stalin’s namesake city, Stalingrad . As German bombers reduced buildings to jagged rubble, Stalin issued Order No. 227 in July 1942—ordering “Not One…"
+        },
+        {
+          "step": 2,
+          "title": "Total War & Women’s Labour",
+          "question": "How did women and relocated factories power Soviet total war production?",
+          "digest": "Surviving Stalingrad demanded total war mobilisation across every Soviet household and factory floor. With millions of men at the front, women, pensioners, and teenagers ran workshops, smelters, mines, and farms. They…"
+        },
+        {
+          "step": 3,
+          "title": "Allied Lend-Lease & the Western Front",
+          "question": "How did Allied Lend-Lease aid and D-Day help the Red Army?",
+          "digest": "Soviet industrial endurance received vital acceleration from Western Allied Lend-Lease aid crossing Arctic convoys and Iran. Britain and America shipped over 400,000 rugged Studebaker trucks and jeeps, radios, boots,…"
+        },
+        {
+          "step": 4,
+          "title": "Kursk to the Fall of Berlin",
+          "question": "How did Soviet forces advance from Kursk to Berlin by May 1945?",
+          "digest": "In July 1943, Soviet armies crushed Hitler’s final major eastern offensive at Kursk , the largest tank battle in world history. One year later in June 1944, Zhukov unleashed massive Operation Bagration , shattering…"
+        },
+        {
+          "step": 5,
+          "title": "The Human Cost of Victory",
+          "question": "Why did 27 million Soviet dead shape post-war Soviet attitudes?",
+          "digest": "Victory came at staggering, almost unimaginable human sacrifice. Roughly 27 million Soviet soldiers and civilians perished between 1941 and 1945—more than Britain and America combined dozens of times over. Across…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Soviet Sniper’s Account of Stalingrad (Autumn 1942)",
+          "provenance": "Testimony of Red Army soldier fighting in the Stalingrad ruins, October 1942.",
+          "summary": "Over one million Axis and Soviet casualties occurred around Stalingrad."
+        },
+        {
+          "letter": "B",
+          "title": "Order No. 227 (“Not One Step Back”, 28 July 1942)",
+          "provenance": "Stalin’s strict military order issued during German summer advances, July 1942.",
+          "summary": "Enforced tightly during the dark summer ahead of Stalingrad."
+        },
+        {
+          "letter": "C",
+          "title": "Ural Tank Factory Woman Welder’s Memoir (1943)",
+          "provenance": "Recollection by a female welder working 12-hour shifts in Chelyabinsk, 1943.",
+          "summary": "By 1943, women made up over half of Soviet industrial labour."
+        },
+        {
+          "letter": "D",
+          "title": "Marshal Zhukov on Lend-Lease Trucks (Post-War Reflection)",
+          "provenance": "Comment by Marshal Georgy Zhukov recalling Allied wartime supplies.",
+          "summary": "Over 400,000 US trucks arrived via Lend-Lease routes."
+        },
+        {
+          "letter": "E",
+          "title": "Big Three Terrace Photograph at Potsdam (July 1945)",
+          "provenance": "Official Allied photograph of Churchill, Truman, and Stalin seated at Potsdam, July 1945.",
+          "summary": "Churchill, Truman, and Stalin at Potsdam, July 1945 (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Stalingrad",
+        "Operation Uranus",
+        "Sixth Army",
+        "Total war",
+        "Lend-Lease aid",
+        "Kursk",
+        "D-Day",
+        "Reichstag",
+        "Joseph Stalin",
+        "Leon Trotsky",
+        "Nikolai Bukharin",
+        "Lev Kamenev",
+        "Grigory Zinoviev",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova",
+        "Aleksandra Kollontai",
+        "Vladimir Lenin",
+        "Georgy Zhukov",
+        "Andrei Zhdanov",
+        "Vyacheslav Molotov",
+        "Mikhail Tukhachevsky",
+        "Nikita Khrushchev",
+        "Pavlik Morozov"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "KT 5.3: Post-War Reconstruction, Control & Stalin’s Death (1945–53)",
+      "enquiry": "Why did victory in 1945 bring renewed repression rather than freedom before Stalin’s death?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "‘Post-war reconstruction between 1945 and 1953 restored the Soviet Union’s strength more effectively than renewed terror kept control.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": [
+            "Fourth Five-Year Plan and nuclear power",
+            "Post-war censorship, Gulags, and control to 1953"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain two effects of post-war reconstruction and renewed repression (1945–53). [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "What impression does the author give about post-war life and Stalin’s control between 1945 and 1953? You must use Extract A to explain your answer. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Fourth Five-Year Plan & Heavy Recovery",
+          "question": "How did the Fourth Five-Year Plan rebuild heavy industry?",
+          "digest": "Launching the Fourth Five-Year Plan in 1946, Stalin poured reconstruction budgets strictly into coal, steel, railways, dams, and electricity—ignoring desperate shortages of homes, coats, and everyday food. Millions of…"
+        },
+        {
+          "step": 2,
+          "title": "Superpower Security & the Atomic Bomb",
+          "question": "Why did testing the 1949 atomic bomb boost Soviet security?",
+          "digest": "Determined to break America’s nuclear monopoly quickly, Stalin placed secret-police boss Lavrentiy Beria in charge of a colossal atomic project led scientifically by Igor Kurchatov. Drawing on forced uranium labour and…"
+        },
+        {
+          "step": 3,
+          "title": "Returning Prisoners & Gulag Expansion",
+          "question": "Why did Stalin send returning prisoners of war to Siberian Gulags?",
+          "digest": "Exhausted Soviet soldiers returning home from German prisoner-of-war camps and forced labour expected warm welcome as survivors of fascism. Instead, paranoid Stalin treated anyone who had surrendered—or merely glimpsed…"
+        },
+        {
+          "step": 4,
+          "title": "Zhdanovshchina & Late Stalin Purges",
+          "question": "How did Zhdanov’s censorship and fresh purges silence elites?",
+          "digest": "Ideology chief Andrei Zhdanov unleashed harsh cultural repression known as Zhdanovshchina from 1946, banning foreign music, attacking poet Anna Akhmatova, and censoring genetics and art as bourgeois corruption. Post-war…"
+        },
+        {
+          "step": 5,
+          "title": "The Death of Stalin",
+          "question": "What legacy did Stalin leave upon his death on 5 March 1953?",
+          "digest": "On 1 March 1953, Stalin suffered a catastrophic stroke alone inside his guarded Kuntsevo dacha outside Moscow. So completely had decades of terror paralysed his inner circle that fearful guards and Politburo chiefs…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Stalin’s Bolshoi Theatre Election Speech (9 February 1946)",
+          "provenance": "Public address by Joseph Stalin announcing post-war recovery priorities, Moscow, 1946.",
+          "summary": "Delivered six months after WWII ended amid severe housing ruin."
+        },
+        {
+          "letter": "B",
+          "title": "US–Soviet Potsdam Tension (July 1945)",
+          "provenance": "Photograph of President Truman and Joseph Stalin standing and talking on a balcony at Potsdam, July 1945.",
+          "summary": "Truman and Stalin standing and talking on a balcony at Potsdam, July 1945 (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Repatriated Soldier’s Account (1946)",
+          "provenance": "Memory of a surviving Soviet POW returning from Germany in late 1945.",
+          "summary": "Over 1.5 million returning citizens faced filtration camps after 1945."
+        },
+        {
+          "letter": "D",
+          "title": "Zhdanov Attack on Anna Akhmatova (August 1946)",
+          "provenance": "Party resolution directed by Andrei Zhdanov denouncing literary journals in Leningrad, 1946.",
+          "summary": "Part of the Zhdanovshchina campaign clamping down on Western influence."
+        },
+        {
+          "letter": "E",
+          "title": "Pravda Announcement of Stalin’s Death (6 March 1953)",
+          "provenance": "Front-page Communist Party announcement following Stalin’s stroke, March 1953.",
+          "summary": "Stalin lay unchecked at his dacha for hours before scared aides called doctors."
+        }
+      ],
+      "vocab": [
+        "Fourth Five-Year Plan",
+        "1946–47 famine",
+        "Atomic bomb",
+        "Igor Kurchatov",
+        "Zhdanovshchina",
+        "Leningrad Affair",
+        "Doctors’ Plot",
+        "5 March 1953",
+        "Joseph Stalin",
+        "Leon Trotsky",
+        "Nikolai Bukharin",
+        "Lev Kamenev",
+        "Grigory Zinoviev",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova",
+        "Aleksandra Kollontai",
+        "Vladimir Lenin",
+        "Georgy Zhukov",
+        "Andrei Zhdanov",
+        "Vyacheslav Molotov",
+        "Mikhail Tukhachevsky",
+        "Nikita Khrushchev",
+        "Pavlik Morozov"
+      ]
+    }
+  ]
+}

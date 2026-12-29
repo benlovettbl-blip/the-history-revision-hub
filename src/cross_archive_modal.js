@@ -73,6 +73,49 @@ function escHtml(val) {
     .replace(/'/g, '&#39;');
 }
 
+function formatSourcePlainText(raw) {
+  if (!raw) return '';
+  const decoded = String(raw)
+    .replace(/\r\n/g, '\n')
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<\/(?:p|div|tr|li|h[1-6])>/gi, '\n')
+    .replace(/<\/(?:td|th)>/gi, ' | ')
+    .replace(/<[^>]+>/g, '')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&amp;/gi, '&')
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&ndash;/gi, '–')
+    .replace(/&mdash;/gi, '—')
+    .replace(/&ldquo;/gi, '“')
+    .replace(/&rdquo;/gi, '”')
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;|&rsquo;/gi, '’')
+    .replace(/&lsquo;/gi, '‘');
+
+  return decoded
+    .split('\n')
+    .map((line) => line.replace(/[ \t\f\v]+/g, ' ').replace(/\s*\|\s*$/, '').trim())
+    .join('\n')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+}
+
+function formatPerspectivePairText(pair) {
+  if (!pair || typeof pair !== 'object') return '';
+  const parts = [];
+  for (const side of [pair.side_a, pair.side_b]) {
+    if (!side) continue;
+    const text = formatSourcePlainText(side.text || side.quote || side.content || '');
+    if (!text) continue;
+    const label = formatSourcePlainText(side.actor_badge || side.title || '');
+    const date = formatSourcePlainText(side.date || '');
+    const header = label ? `${label}${date ? ` (${date})` : ''}:\n` : '';
+    parts.push(`${header}“${text}”`);
+  }
+  return parts.join('\n\n');
+}
+
 function isAllowedCrossArchiveSource(src) {
   if (!src || !src.uid || !src.u) return false;
   if (String(src.u).startsWith('ks2_') || String(src.ks || '').toUpperCase() === 'KS2') {
@@ -214,11 +257,20 @@ function findSourceInUnitData(unitData, lessonIndex, letter) {
     if (idx >= 0 && sources[idx]) match = sources[idx];
   }
   if (!match) return null;
+  const rawText =
+    match.text ||
+    match.content ||
+    match.quote ||
+    match.extract ||
+    match.excerpt ||
+    (match.perspective_pair ? formatPerspectivePairText(match.perspective_pair) : '');
   return {
-    text: match.text || match.content || match.extract || '',
-    caption: match.caption || match.image_caption || match.context || '',
-    citation: match.citation || match.provenance || match.attribution || '',
-    image: match.image || match.src || match.source || match.image_url || '',
+    text: formatSourcePlainText(rawText),
+    caption: formatSourcePlainText(
+      match.caption || match.image_caption || match.context || match.perspective_pair?.framing_note || '',
+    ),
+    citation: formatSourcePlainText(match.citation || match.provenance || match.attribution || ''),
+    image: match.image || match.src || match.source || match.image_url || match.obverse_image || '',
   };
 }
 
@@ -345,8 +397,29 @@ if (typeof window !== 'undefined') {
 
 function cleanSourceTitle(raw) {
   return String(raw || '')
-    .replace(/^(?:Source|Reference\s+Map|Map|Diagram)\s+[A-G]\s*[:\-–—]?\s*/i, '')
+    .replace(/^(?:Source|Reference\s+Map|Map|Diagram)\s+[A-G]\s*(?:\([^)]{2,40}\))?\s*[:\-–—]?\s*/i, '')
+    .replace(/^\([^)]{2,40}\)\s*[:\-–—]\s*/, '')
     .trim();
+}
+
+const LONG_EXTRACT_CHARS = 380;
+
+function isLongSourceText(text) {
+  const s = String(text || '');
+  return s.length > LONG_EXTRACT_CHARS || s.split('\n').length > 4;
+}
+
+function dedupeCaption(caption, titleClean) {
+  const cap = String(caption || '').replace(/\s+/g, ' ').trim();
+  const title = String(titleClean || '').replace(/\s+/g, ' ').trim();
+  if (!cap || !title) return cap;
+  const normCap = cap.toLowerCase();
+  const normTitle = title.toLowerCase();
+  if (normCap.startsWith(normTitle)) {
+    const rest = cap.slice(title.length).replace(/^[\s.:–—-]+/, '').trim();
+    if (rest) return rest;
+  }
+  return cap;
 }
 
 function resolveMatchList(pairs, indexData) {
@@ -442,35 +515,36 @@ function buildVoiceStatsBlockHtml(title, metaLabel, statsObj, taxonomy) {
   `;
 }
 
-function renderSourceCardHtml(src, { roleLabel, roleClass, score, sharedThemes, hydrated, taxonomy, isAnchor, pulsePills = [] }) {
+function renderSourceCardHtml(src, { roleLabel, roleClass, score, hydrated, taxonomy, isAnchor, pulsePills = [], isExpanded = false }) {
   const imgPath = hydrated?.image || src.img || '';
   const imgUrl = imgPath ? getAssetUrl(imgPath, src.u) : '';
   const fullText = hydrated?.text || '';
-  const captionText = hydrated?.caption || src.sn || '';
+  const canExpand = Boolean(fullText && isLongSourceText(fullText));
+  const clamped = Boolean(canExpand && !isExpanded);
+  const rawCaption = hydrated
+    ? hydrated.caption || (!fullText ? src.sn || '' : '')
+    : src.sn || '';
   const citationText = hydrated?.citation || '';
   const ksTag = String(src.ks || 'KS3').toUpperCase();
   const titleClean = cleanSourceTitle(src.t) || src.t;
+  const captionText = dedupeCaption(rawCaption, titleClean);
   const sourceCode = isAnchor ? 'Source A' : 'Source B';
   const pulseSet = new Set(pulsePills);
   const dateDisplay = src.yd || src.era || 'Undated';
   const mediumDisplay = src.med || 'Archive Record';
 
-  const themesHtml = (src.th || [])
-    .map((th) => {
-      const shared = sharedThemes?.has(th);
-      return `<span class="hh-xarch-theme-tag ${shared ? 'is-shared' : ''}">${shared ? '★ ' : ''}${escHtml(th)}</span>`;
-    })
-    .join('');
-
   return `
     <article class="hh-xarch-source-card ${roleClass}">
       <div class="hh-xarch-card-top">
         <span class="hh-xarch-role-tag">${escHtml(sourceCode)} · ${escHtml(roleLabel)}</span>
-        ${
-          typeof score === 'number' && score > 0
-            ? `<span class="hh-xarch-score-pill">${Math.round(score * 100)}% Match</span>`
-            : `<span class="hh-xarch-meta-pill" style="background:#f1f5f9;color:#334155;">Lesson ${Number(src.li) + 1} · Source ${escHtml(src.ltr)}</span>`
-        }
+        <div class="hh-xarch-card-top-meta">
+          <span class="hh-xarch-ks-pill ${ksTag === 'GCSE' ? 'is-gcse' : 'is-ks3'}">${escHtml(ksTag)}</span>
+          ${
+            typeof score === 'number' && score > 0
+              ? `<span class="hh-xarch-score-pill">${Math.round(score * 100)}% Match</span>`
+              : ''
+          }
+        </div>
       </div>
 
       <!-- Pre-Tap Sourcing Cue: Provenance Pills elevated above Source Heading & Body -->
@@ -484,13 +558,11 @@ function renderSourceCardHtml(src, { roleLabel, roleClass, score, sharedThemes, 
           <i class="fa-solid ${getMediumIcon(mediumDisplay)}" aria-hidden="true"></i>
           ${escHtml(mediumDisplay)}
         </span>
-        <span class="hh-xarch-ks-pill ${ksTag === 'GCSE' ? 'is-gcse' : 'is-ks3'}">${escHtml(ksTag)}</span>
       </div>
 
-      <div>
-        <p class="hh-xarch-unit-title">${escHtml(src.ut)}</p>
-        <p class="hh-xarch-lesson-title">${escHtml(src.lt)} (Source ${escHtml(src.ltr)})</p>
-      </div>
+      <p class="hh-xarch-unit-line" title="${escHtml(`${src.ut} — ${src.lt}`)}">
+        <strong>${escHtml(src.ut)}</strong> · Lesson ${Number(src.li) + 1}, Source ${escHtml(src.ltr)}
+      </p>
 
       <h3 class="hh-xarch-source-heading">${escHtml(titleClean)}</h3>
 
@@ -504,14 +576,24 @@ function renderSourceCardHtml(src, { roleLabel, roleClass, score, sharedThemes, 
 
       ${
         fullText
-          ? `<blockquote class="hh-xarch-source-text">${escHtml(fullText)}</blockquote>`
+          ? `<div class="hh-xarch-source-text-wrap">
+               <div class="hh-xarch-source-text-box ${clamped ? 'is-clamped' : ''}">
+                 <blockquote class="hh-xarch-source-text">${escHtml(fullText)}</blockquote>
+               </div>
+               ${
+                 canExpand
+                   ? `<button type="button" class="hh-xarch-expand-btn" data-xarch-toggle-text="${escHtml(src.uid)}" aria-expanded="${isExpanded ? 'true' : 'false'}">
+                        <span>${isExpanded ? 'Show less' : 'Read full extract'}</span>
+                        <i class="fa-solid ${isExpanded ? 'fa-chevron-up' : 'fa-chevron-down'}" aria-hidden="true"></i>
+                      </button>`
+                   : ''
+               }
+             </div>`
           : ''
       }
 
       ${captionText ? `<p class="hh-xarch-source-caption">${escHtml(captionText)}</p>` : ''}
       ${citationText ? `<p class="hh-xarch-source-citation">${escHtml(citationText)}</p>` : ''}
-
-      ${themesHtml ? `<div class="hh-xarch-theme-row">${themesHtml}</div>` : ''}
 
       <div class="hh-xarch-card-actions">
         ${
@@ -546,9 +628,6 @@ function getActivePulsePills(state, indexData) {
 }
 
 function buildCompareGridHtml({ anchor, echo, state, hydratedMap, indexData }) {
-  const sharedThemes = new Set(
-    echo ? (anchor.th || []).filter((t) => (echo.th || []).includes(t)) : [],
-  );
   const anchorHydrated = hydratedMap.get(anchor.uid) || null;
   const echoHydrated = echo ? hydratedMap.get(echo.uid) || null : null;
   const pulsePills = getActivePulsePills(state, indexData);
@@ -565,11 +644,11 @@ function buildCompareGridHtml({ anchor, echo, state, hydratedMap, indexData }) {
       roleLabel: 'Anchor',
       roleClass: 'is-anchor',
       score: null,
-      sharedThemes,
       hydrated: anchorHydrated,
       taxonomy: indexData.voiceTaxonomy,
       isAnchor: true,
       pulsePills,
+      isExpanded: Boolean(state.expandedTexts?.has(anchor.uid)),
     })}
     ${
       echo
@@ -577,11 +656,11 @@ function buildCompareGridHtml({ anchor, echo, state, hydratedMap, indexData }) {
             roleLabel: echoRole,
             roleClass: 'is-echo',
             score: state.selectedScore,
-            sharedThemes,
             hydrated: echoHydrated,
             taxonomy: indexData.voiceTaxonomy,
             isAnchor: false,
             pulsePills,
+            isExpanded: Boolean(state.expandedTexts?.has(echo.uid)),
           })
         : `<div class="hh-xarch-empty-matches">Select a matched source on the right to compare side by side.</div>`
     }
@@ -1222,6 +1301,32 @@ function renderModal({ indexData, state, hydratedMap }) {
       return;
     }
 
+    const toggleTextBtn = e.target.closest('[data-xarch-toggle-text]');
+    if (toggleTextBtn) {
+      const uid = toggleTextBtn.dataset.xarchToggleText;
+      if (uid) {
+        if (!state.expandedTexts) state.expandedTexts = new Set();
+        if (state.expandedTexts.has(uid)) {
+          state.expandedTexts.delete(uid);
+        } else {
+          state.expandedTexts.add(uid);
+        }
+        const grid = dlg.querySelector('.hh-xarch-compare-grid');
+        if (grid) {
+          grid.innerHTML = buildCompareGridHtml({
+            anchor: state.anchor,
+            echo: state.selectedEcho,
+            state,
+            hydratedMap,
+            indexData,
+          });
+          const nextBtn = grid.querySelector(`[data-xarch-toggle-text="${CSS.escape(uid)}"]`);
+          if (nextBtn) nextBtn.focus({ preventScroll: true });
+        }
+      }
+      return;
+    }
+
     const zoomImg = e.target.closest('[data-xarch-zoom-src]');
     if (zoomImg) {
       openNestedImageZoom(
@@ -1392,6 +1497,7 @@ export async function openCrossArchiveExplorer(
       mode: 'across',
       mobilePane: 'compare',
       historyStack: [],
+      expandedTexts: new Set(),
       fromLesson: Boolean(fromLesson),
     };
 

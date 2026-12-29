@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paper 3 Section B Assessment Pack — Teacher Mark Scheme &amp; Grade 9 WAGOLLs (KT1&ndash;KT4)</title>
+  <style>
+    * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
+    .banner { background: linear-gradient(135deg, #0f172a 0%, #1e293b 65%, #334155 100%); color: #ffffff; padding: 20px 24px; border-radius: 10px; border-bottom: 4px solid #b45309; margin-bottom: 18px; }
+    .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 16px 18px; margin-bottom: 16px; }
+    .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+    .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 4px; }
+    .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
+    .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 5px; }
+    .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 10px; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.80rem; font-weight: 800; color: #047857; text-transform: uppercase; margin-bottom: 4px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
+    .stem-line { font-weight: 700; font-size: 0.92rem; color: #0f172a; margin-bottom: 7px; line-height: 1.38; }
+    .clue-box { background: #f0fdf4; border-left: 4px solid #059669; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-bottom: 8px; color: #1e293b; }
+    .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 11px 13px; border-radius: 6px; font-size: 0.87rem; line-height: 1.56; color: #0f172a; }
+    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #047857; margin-bottom: 4px; letter-spacing: 0.03em; }
+    .print-btn { background: #0f172a; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
+    
+    /* Shared GCSE NQT Print & Spacing Enhancement */
+    .gcse-p1-wrap { --p1-s: 1; }
+    .gcse-p1-wrap .banner { padding: calc(15px * var(--p1-s)) calc(20px * var(--p1-s)); margin-bottom: calc(12px * var(--p1-s)); }
+    .gcse-p1-wrap .banner h1 { font-size: calc(15.2pt * var(--p1-s)) !important; line-height: 1.22; }
+    .gcse-p1-wrap .gcse-overview-card { padding: calc(11px * var(--p1-s)) calc(15px * var(--p1-s)); margin-bottom: calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .overview-intro { font-size: calc(8.9pt * var(--p1-s)); line-height: 1.36; }
+    .gcse-p1-wrap .clue-box { font-size: calc(8.6pt * var(--p1-s)); padding: calc(6px * var(--p1-s)) calc(10px * var(--p1-s)); }
+    .gcse-p1-wrap .level-table { font-size: calc(8.6pt * var(--p1-s)); line-height: 1.30; }
+    .gcse-p1-wrap .level-table th, .gcse-p1-wrap .level-table td { padding: calc(3.8px * var(--p1-s)) calc(6px * var(--p1-s)); }
+    .sub-q-head-wrap { break-inside: avoid; page-break-inside: avoid; break-after: avoid; page-break-after: avoid; }
+    .wagoll-para { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3.5px solid #047857; border-radius: 5px; padding: 7px 10px; margin: 0 0 8px 0; break-inside: avoid; page-break-inside: avoid; }
+    .wagoll-para:last-child { margin-bottom: 0; }
+    .wagoll-para-tag { font-size: 0.69rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: #047857; margin-bottom: 3px; }
+    .wagoll-para p, .wagoll-single-p { margin: 0; line-height: 1.48; }
+    .model-box { font-size: 9.15pt !important; line-height: 1.45 !important; }
+    .stem-line { font-size: 9.5pt !important; line-height: 1.36 !important; }
+    .level-table { font-size: 8.95pt !important; line-height: 1.34 !important; }
+    .level-table th, .level-table td { padding: 4.5px 7px !important; }
+    @page { size: A4 portrait; margin: 10mm 11mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { padding: 0 !important; background: #ffffff !important; max-width: none !important; }
+      .q-card { box-shadow: none !important; }
+      .q-card.lesson-card, .q-card.break-page { break-before: page; page-break-before: always; break-inside: auto !important; page-break-inside: auto !important; border: none !important; padding: 0 !important; margin: 0 !important; }
+      .gcse-p1-wrap:not(:first-of-type) { break-before: page; page-break-before: always; }
+      .sub-q-block { break-inside: auto; page-break-inside: auto; }
+      .banner, .clue-box, .wagoll-para, .sub-q-head-wrap, tr, .level-table thead { break-inside: avoid; page-break-inside: avoid; }
+      .sub-q-header, .stem-line, .sub-q-head-wrap { break-after: avoid; page-break-after: avoid; }
+    }
+  
+  </style>
+</head>
+<body>
+  <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+    <a href="/?unit=weimar_nazi_germany&view=lessons" style="color: #047857; text-decoration: none; font-weight: 700; font-size: 0.9rem;">&larr; Back to Weimar &amp; Nazi Germany Hub</a>
+    <button class="print-btn" onclick="window.print()">Print Section B Mark Scheme &amp; WAGOLLs</button>
+  </div>
+  <div class="banner">
+    <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fcd34d; font-weight: 800;">
+      HistoryStep &bull; Companion Tier 3 Paper 3 Section B Assessment Pack &bull; Teacher Mark Scheme
+    </div>
+    <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
+      Weimar &amp; Nazi Germany (1918&ndash;1939): Key Topics 1&ndash;4 Section B Suites
+    </h1>
+    <div style="font-size: 0.88rem; color: #e2e8f0;">
+      Pearson Edexcel GCSE History Paper 3 Option 31 (1HI0/31) &bull; Matches 8p Loose Insert + 20p Answer Booklet Page-for-Page &bull; 16 Calibrated Grade 9 WAGOLLs &bull; 8 Studio Audio Tours
+    </div>
+  </div>
+  
+    <div class="q-card " style="border-color: #0f284e;">
+      <div class="page-pill-row">
+        <span class="page-pill" style="background: #0f284e;">Loose Insert pp. 1&ndash;2 &bull; Answer Booklet pp. 2&ndash;5</span>
+        <span class="spec-pill">Key Topic 1 (1918–1929) &bull; Digital Lesson: lesson_1_2</span>
+      </div>
+      <div class="q-title">Key Topic 1: The Weimar Republic, 1918–1929 &mdash; Section B Mark Scheme (32 Marks + 4 SPaG)</div>
+      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px; line-height: 1.45;">
+        <strong>Unified Enquiry Focus:</strong> The challenges facing the Weimar Republic in the years 1919–1923<br>
+        <strong>Studio Audio Tours (0% Overlap with 12p Workbook):</strong>
+        <a href="https://historystep.co.uk/?unit=weimar_nazi_germany&amp;lesson=lesson_1_2&amp;tour=wng_kt1_wb_src_b" target="_blank" style="color: #047857; font-weight: 700;">Source B Tour (wng_kt1_wb_src_b)</a>
+        &nbsp;&bull;&nbsp;
+        <a href="https://historystep.co.uk/?unit=weimar_nazi_germany&amp;lesson=lesson_1_2&amp;tour=wng_kt1_wb_src_c" target="_blank" style="color: #047857; font-weight: 700;">Source C Tour (wng_kt1_wb_src_c)</a>
+      </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>Insert p. 1 / Booklet p. 2 &bull; Question 3(a): Source Utility (Sources B &amp; C)</span>
+          <span class="tariff-chip">8 Marks (AO3 Source Evaluation)</span>
+        </div>
+        <div class="stem-line">Study Sources B and C. How useful are Sources B and C for an enquiry into the challenges facing the Weimar Republic in the years 1919–1923? [8 marks]</div>
+        <div style="font-size: 0.80rem; color: #475569; margin-bottom: 6px;">
+          <strong>Printed Sources:</strong> Source B (<em>Photograph of Freikorps Paramilitaries in Berlin during the Kapp Putsch (March 1920)</em>) &amp; Source C (<em>Photograph of German Children Stacking Worthless Banknotes in Berlin (Autumn 1923)</em>)
+        </div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(a) Utility Tariff (8 Marks &mdash; AO3):</strong><br>
+          &bull; <strong>Level 1 (1&ndash;2m):</strong> Simple judgements on utility from surface content or undeveloped provenance statements.<br>
+          &bull; <strong>Level 2 (3&ndash;5m):</strong> Reasoned judgements supported by content OR provenance evaluation with some contextual knowledge.<br>
+          &bull; <strong>Level 3 (6&ndash;8m):</strong> Sustained evaluation of <strong>BOTH Sources B and C</strong> separately for the enquiry, balancing Content + 1 specific Provenance point (Nature, Origin, or Purpose) + Contextual Knowledge. Do not compare sources or add an overall conclusion.
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source B is highly useful for showing the armed right-wing threat facing the Weimar Republic in 1920. The photograph captures steel-helmeted <em>Freikorps</em> soldiers of <em>Marinebrigade Ehrhardt</em> and mounted troopers openly parading the Imperial war ensign, the <em>Reichskriegsflagge</em>, before dense Berlin crowds. Contextual knowledge confirms that when Ebert&#39;s government tried to disband <em>Freikorps</em> units under Versailles&#39;s 100,000-man army cap, Wolfgang Kapp and 5,000 putschists seized Berlin while General von Seeckt refused to order regular troops against them, famously declaring that &quot;<em>Reichswehr</em> does not fire upon <em>Reichswehr</em>&quot;. Taken by a contemporary German press photographer in the government quarter, its candid origin proves both monarchist defiance and army disloyalty, though it cannot show the workers&#39; general strike that shut off water, gas, and trams to defeat Kapp after four days.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source C is equally useful because it illustrates the social devastation of Germany&#39;s 1923 economic crisis. The autumn 1923 Berlin photograph shows three children stacking tightly bound bundles of Reichsbank banknotes like toy blocks because paper money had lost all value. From my own knowledge, after Germany missed coal and timber deliveries toward its £6.6 billion reparations bill, 60,000 French and Belgian troops occupied the Ruhr in January 1923; printing money for passive resistance drove bread to 201 billion marks by November and wiped out middle-class life savings and pensions. Although likely arranged by a photographer to dramatise currency collapse for readers, that visual shock makes Source C valuable proof of why hyperinflation shattered middle-class faith in Weimar democracy.</p>
+      </div>
+        </div>
+      </div>
+
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header">
+          <span>Insert p. 2 / Booklet p. 3 &bull; Question 3(b): Main Difference Between Interpretations 1 &amp; 2</span>
+          <span class="tariff-chip">4 Marks (AO4)</span>
+        </div>
+        <div class="stem-line">Study Interpretations 1 and 2. They give different views about the challenges facing the Weimar Republic in the years 1919–1923. What is the main difference between these views? [4 marks]</div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(b) Tariff (4 Marks &mdash; AO4):</strong><br>
+          &bull; <strong>Level 1 (1&ndash;2m):</strong> Identifies a surface detail difference or supports only one interpretation.<br>
+          &bull; <strong>Level 2 (3&ndash;4m):</strong> Explains ONE fundamental difference in overall view/argument AND backs BOTH Interpretation 1 and Interpretation 2 with exact quotes or details. Zero provenance or own knowledge.
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
+          <p class="wagoll-single-p">The main difference is that Interpretation 1 argues political violence and military disloyalty posed the deadliest threat to Weimar, whereas Interpretation 2 argues economic catastrophe caused deeper, longer-lasting damage. Interpretation 1 identifies &quot;political violence, extremist insurrections, and the open disloyalty of the army&quot; as the &quot;gravest challenges&quot;, citing the 1920 Kapp Putsch and over three hundred murders. Conversely, Interpretation 2 argues Weimar was shaken &quot;far more profoundly by economic catastrophe&quot;, stressing how 1923 hyperinflation &quot;wiped out the life savings&quot; of the middle class.</p>
+        </div>
+      </div>
+
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header">
+          <span>Insert p. 2 / Booklet p. 3 &bull; Question 3(c): Why Interpretations 1 &amp; 2 Give Different Views</span>
+          <span class="tariff-chip">4 Marks (AO4)</span>
+        </div>
+        <div class="stem-line">Suggest one reason why Interpretations 1 and 2 give different views about the challenges facing the Weimar Republic in the years 1919–1923. You may use Sources B and C to help explain your answer. [4 marks]</div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(c) Tariff (4 Marks &mdash; AO4):</strong><br>
+          Valid reasons include: historians placed different weight on Sources B &amp; C (match Int 1 to one source and Int 2 to the other), asked different historical questions, or focused on different aspects. Back the link with brief quotes from both interpretations and sources for 4/4. Never guess author bias.
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
+          <p class="wagoll-single-p">One reason Interpretations 1 and 2 give different views is that the historians have given weight to different types of primary evidence—military-political records versus socio-economic evidence. Interpretation 1 focuses on evidence of armed rebellion and military disloyalty such as Source B, which shows armed <em>Freikorps</em> troops parading the Imperial war ensign in Berlin during the 1920 Kapp Putsch when the <em>Reichswehr</em> refused to defend the cabinet. Conversely, Interpretation 2 focuses on evidence of currency collapse like Source C, showing Berlin children stacking worthless banknotes during 1923 hyperinflation, which destroyed middle-class savings.</p>
+        </div>
+      </div>
+
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header">
+          <span>Insert p. 2 / Booklet pp. 4&ndash;5 &bull; Question 3(d): Evaluative Essay on Interpretations</span>
+          <span class="tariff-chip">16 Marks (AO4) + 4 SPaG = 20 Marks</span>
+        </div>
+        <div class="stem-line">How far do you agree with Interpretation 2 about the challenges facing the Weimar Republic in the years 1919–1923? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]</div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(d) Tariff (16 Marks + 4 SPaG):</strong><br>
+          &bull; <strong>Level 1 (1&ndash;4m):</strong> Simple agreement/disagreement using generalised statements.<br>
+          &bull; <strong>Level 2 (5&ndash;8m):</strong> Explains agreement/disagreement by selecting points from the extracts with limited own knowledge.<br>
+          &bull; <strong>Level 3 (9&ndash;12m):</strong> Evaluates both interpretations using accurate contextual knowledge to reach a supported judgement.<br>
+          &bull; <strong>Level 4 (13&ndash;16m):</strong> Sustained, criteria-led evaluation judging both interpretations side-by-side with precise own knowledge, showing <strong>how each historian conveys their view (tone, emphasis, or chosen details)</strong>, and delivering a justified verdict.<br>
+          &bull; <strong>SPaG (0&ndash;4m):</strong> Threshold (1m) &bull; Intermediate (2&ndash;3m) &bull; High performance with specialist historical terminology (4m).
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Evaluative Essay WAGOLL (16 / 16 + 4 SPaG):</div>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>I largely agree with Interpretation 2 that economic catastrophe inflicted deeper, more lasting damage on Weimar democracy than early coups, although Interpretation 1 rightly highlights acute political threats between 1919 and 1922.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>Interpretation 2 presents a strong argument that hyperinflation permanently alienated wide sections of society. The historian in Interpretation 2 contends Weimar &quot;was shaken far more profoundly by economic catastrophe than by right-wing putsches&quot;, driven by reparations and &quot;the French occupation of the Ruhr in January 1923&quot;. From my own knowledge, when Germany defaulted on coal and timber deliveries toward its £6.6 billion reparations debt, 60,000 French and Belgian troops seized Ruhr mines and steelworks. Chancellor Wilhelm Cuno backed passive resistance by printing paper banknotes, pushing bread to 201 billion marks by November 1923 as workers carried wages home in wheelbarrows twice daily. Crucially, unlike brief street rebellions, hyperinflation wiped out middle-class life savings and fixed pensions nationwide. The interpretation conveys this effectively through comparative language — &quot;far more profoundly&quot; — and strong verbs such as &quot;wiped out&quot; and &quot;alienated&quot; stressing how ruin broke faith in democracy — echoing Source C’s children stacking worthless banknotes.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Nevertheless, Interpretation 1 provides an essential challenge by showing that armed violence could have toppled the Republic before 1923. The historian in Interpretation 1 argues the &quot;gravest challenges&quot; were &quot;political violence, extremist insurrections, and the open disloyalty of the army.&quot; Contextual knowledge confirms repeated emergencies: Rosa Luxemburg and Karl Liebknecht&#39;s Spartacist Uprising in January 1919 forced Defence Minister Gustav Noske to deploy brutal <em>Freikorps</em> brigades, while the March 1920 Kapp Putsch forced Ebert&#39;s cabinet to flee to Stuttgart when General Hans von Seeckt refused to let the <em>Reichswehr</em> fire on fellow soldiers, saved only by a Berlin workers&#39; general strike. Meanwhile, Organisation Consul carried out over 350 political murders, including Matthias Erzberger in 1921 and Jewish Foreign Minister Walther Rathenau in 1922, while biased imperial judges gave right-wing killers light prison terms. The interpretation conveys urgency through dramatic crisis phrasing — &quot;assaulted&quot;, &quot;violent lawlessness&quot;, and &quot;verge of collapse&quot; — to foreground immediate physical overthrow.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Overall, judging by how widely and permanently the crisis damaged public loyalty, Interpretation 2 is more convincing. Every armed revolt between 1919 and 1922 failed within days, whereas 1923 hyperinflation scarred respectable middle-class savers across every region of Germany, leaving lasting cynicism towards Weimar democracy that extremists later exploited.</p>
+      </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-card break-page" style="border-color: #0f284e;">
+      <div class="page-pill-row">
+        <span class="page-pill" style="background: #0f284e;">Loose Insert pp. 3&ndash;4 &bull; Answer Booklet pp. 6&ndash;9</span>
+        <span class="spec-pill">Key Topic 2 (1919–1933) &bull; Digital Lesson: lesson_2_3</span>
+      </div>
+      <div class="q-title">Key Topic 2: Hitler’s Rise to Power, 1919–1933 &mdash; Section B Mark Scheme (32 Marks + 4 SPaG)</div>
+      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px; line-height: 1.45;">
+        <strong>Unified Enquiry Focus:</strong> The reasons for the growth in support for the Nazi Party in the years 1929–1932<br>
+        <strong>Studio Audio Tours (0% Overlap with 12p Workbook):</strong>
+        <a href="https://historystep.co.uk/?unit=weimar_nazi_germany&amp;lesson=lesson_2_3&amp;tour=wng_kt2_wb_src_b_note" target="_blank" style="color: #047857; font-weight: 700;">Source B Tour (wng_kt2_wb_src_b_note)</a>
+        &nbsp;&bull;&nbsp;
+        <a href="https://historystep.co.uk/?unit=weimar_nazi_germany&amp;lesson=lesson_2_3&amp;tour=wng_kt2_wb_src_c" target="_blank" style="color: #047857; font-weight: 700;">Source C Tour (wng_kt2_wb_src_c)</a>
+      </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>Insert p. 3 / Booklet p. 6 &bull; Question 3(a): Source Utility (Sources B &amp; C)</span>
+          <span class="tariff-chip">8 Marks (AO3 Source Evaluation)</span>
+        </div>
+        <div class="stem-line">Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the growth in support for the Nazi Party in the years 1929–1932? [8 marks]</div>
+        <div style="font-size: 0.80rem; color: #475569; margin-bottom: 6px;">
+          <strong>Printed Sources:</strong> Source B (<em>Chancellor Heinrich Brüning’s Emergency Decree on Budget Deficits (December 1931)</em>) &amp; Source C (<em>Photograph of a Nazi SA Paramilitary Parade Through Berlin-Spandau (1932)</em>)
+        </div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(a) Utility Tariff (8 Marks &mdash; AO3):</strong><br>
+          &bull; <strong>Level 1 (1&ndash;2m):</strong> Simple judgements on utility from surface content or undeveloped provenance statements.<br>
+          &bull; <strong>Level 2 (3&ndash;5m):</strong> Reasoned judgements supported by content OR provenance evaluation with some contextual knowledge.<br>
+          &bull; <strong>Level 3 (6&ndash;8m):</strong> Sustained evaluation of <strong>BOTH Sources B and C</strong> separately for the enquiry, balancing Content + 1 specific Provenance point (Nature, Origin, or Purpose) + Contextual Knowledge. Do not compare sources or add an overall conclusion.
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source B is highly useful for explaining why millions of German voters abandoned moderate parties during the Great Depression. Issued on 8 December 1931 &quot;On the basis of Article 48 of the Reich Constitution&quot;, Chancellor Heinrich Brüning&#39;s decree slashes &quot;civil service salaries, retirement pensions, and war disability allowances&quot; by &quot;nine percent&quot; and reduces &quot;unemployment insurance payments and crisis relief allowances&quot; by &quot;twelve percent&quot;, restricting aid to &quot;complete personal indigence.&quot; From my own knowledge, following the October 1929 Wall Street Crash and recall of American loans, 50,000 businesses failed and unemployment soared toward six million by winter 1932; bypassing parliament with Article 48 cuts earned Brüning hatred as the &#39;Hunger Chancellor&#39;. As an official statute in the <em>Reichsgesetzblatt</em>, its legal authority proves both democratic paralysis and harsh spending cuts, even though a decree cannot show voters&#39; anger directly.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source C is equally useful because it shows how the Nazis projected strength and order to win desperate voters in 1932. The Berlin-Spandau press photograph captures a disciplined column of uniformed SA stormtroopers marching behind a party banner past trams, police officers, and watching families. Contextual knowledge confirms that by 1932 Ernst Röhm&#39;s 400,000 SA men ran soup kitchens and battled Communist KPD squads—whose surge toward 100 seats terrified shopkeepers and farmers—while Goebbels flew Hitler to four or five cities daily promising &#39;Work and Bread&#39;, lifting Nazi support to 230 seats in July 1932. Taken as a contemporary press image of a public march, it captures the orderly image the Nazis sold, though it omits bloody street brawls.</p>
+      </div>
+        </div>
+      </div>
+
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header">
+          <span>Insert p. 4 / Booklet p. 7 &bull; Question 3(b): Main Difference Between Interpretations 1 &amp; 2</span>
+          <span class="tariff-chip">4 Marks (AO4)</span>
+        </div>
+        <div class="stem-line">Study Interpretations 1 and 2. They give different views about the reasons for the growth in support for the Nazi Party in the years 1929–1932. What is the main difference between these views? [4 marks]</div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(b) Tariff (4 Marks &mdash; AO4):</strong><br>
+          &bull; <strong>Level 1 (1&ndash;2m):</strong> Identifies a surface detail difference or supports only one interpretation.<br>
+          &bull; <strong>Level 2 (3&ndash;4m):</strong> Explains ONE fundamental difference in overall view/argument AND backs BOTH Interpretation 1 and Interpretation 2 with exact quotes or details. Zero provenance or own knowledge.
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
+          <p class="wagoll-single-p">The main difference is that Interpretation 1 argues Nazi growth was driven primarily by economic despair during the Great Depression, whereas Interpretation 2 argues modern Nazi propaganda, Hitler&#39;s charisma, and SA appeal were decisive. Interpretation 1 states growth happened &quot;primarily because the Great Depression shattered the economic and social foundations&quot;, citing &quot;six million Germans unemployed&quot; and &quot;Brüning&#39;s wage-cutting policies&quot;. Conversely, Interpretation 2 insists growth &quot;cannot be explained solely by economic distress&quot;, arguing &quot;brilliant modern electioneering and Hitler&#39;s magnetic personal appeal&quot; plus uniformed SA stormtroopers &quot;captivated voters.&quot;</p>
+        </div>
+      </div>
+
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header">
+          <span>Insert p. 4 / Booklet p. 7 &bull; Question 3(c): Why Interpretations 1 &amp; 2 Give Different Views</span>
+          <span class="tariff-chip">4 Marks (AO4)</span>
+        </div>
+        <div class="stem-line">Suggest one reason why Interpretations 1 and 2 give different views about the reasons for the growth in support for the Nazi Party in the years 1929–1932. You may use Sources B and C to help explain your answer. [4 marks]</div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(c) Tariff (4 Marks &mdash; AO4):</strong><br>
+          Valid reasons include: historians placed different weight on Sources B &amp; C (match Int 1 to one source and Int 2 to the other), asked different historical questions, or focused on different aspects. Back the link with brief quotes from both interpretations and sources for 4/4. Never guess author bias.
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
+          <p class="wagoll-single-p">One reason Interpretations 1 and 2 give different views is that the historians have given weight to different types of primary sources—economic spending cuts decrees versus visual evidence of Nazi street campaigning. Interpretation 1 places weight on socio-economic records like Source B, Brüning&#39;s December 1931 Article 48 decree cutting civil service salaries by &quot;nine percent&quot; and unemployment payments by &quot;twelve percent&quot;, which alienated struggling citizens. Conversely, Interpretation 2 places weight on campaign evidence like Source C, which shows uniformed SA stormtroopers marching in disciplined ranks through Berlin-Spandau in 1932 to attract anxious voters.</p>
+        </div>
+      </div>
+
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header">
+          <span>Insert p. 4 / Booklet pp. 8&ndash;9 &bull; Question 3(d): Evaluative Essay on Interpretations</span>
+          <span class="tariff-chip">16 Marks (AO4) + 4 SPaG = 20 Marks</span>
+        </div>
+        <div class="stem-line">How far do you agree with Interpretation 2 about the reasons for the growth in support for the Nazi Party in the years 1929–1932? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]</div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(d) Tariff (16 Marks + 4 SPaG):</strong><br>
+          &bull; <strong>Level 1 (1&ndash;4m):</strong> Simple agreement/disagreement using generalised statements.<br>
+          &bull; <strong>Level 2 (5&ndash;8m):</strong> Explains agreement/disagreement by selecting points from the extracts with limited own knowledge.<br>
+          &bull; <strong>Level 3 (9&ndash;12m):</strong> Evaluates both interpretations using accurate contextual knowledge to reach a supported judgement.<br>
+          &bull; <strong>Level 4 (13&ndash;16m):</strong> Sustained, criteria-led evaluation judging both interpretations side-by-side with precise own knowledge, showing <strong>how each historian conveys their view (tone, emphasis, or chosen details)</strong>, and delivering a justified verdict.<br>
+          &bull; <strong>SPaG (0&ndash;4m):</strong> Threshold (1m) &bull; Intermediate (2&ndash;3m) &bull; High performance with specialist historical terminology (4m).
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Evaluative Essay WAGOLL (16 / 16 + 4 SPaG):</div>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>I partly agree with Interpretation 2 that modern propaganda, Hitler&#39;s personal appeal, and the SA were vital in winning mass votes, though Interpretation 1 rightly identifies the Great Depression as the essential trigger.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>Interpretation 2 makes a persuasive point that economic hardship alone did not automatically create Nazi votes. The historian in Interpretation 1 rightly observes that &quot;other nations suffered mass unemployment without turning to fascism&quot; and stresses &quot;brilliant modern electioneering and Hitler&#39;s magnetic personal appeal.&quot; From my own knowledge, Joseph Goebbels crafted tailored pledges for every voter—&#39;Work and Bread&#39; for jobless labourers, food tariffs for indebted farmers, and curbs on giant department stores for small shopkeepers, the <em>Mittelstand</em>. In 1932, Goebbels flew Hitler to four or five cities daily, backing loudspeaker vans and mass rallies with 400,000 uniformed SA stormtroopers who ran soup kitchens and fought Communist squads—winning funds from industrialists like Fritz Thyssen and 13.4 million presidential votes. The interpretation conveys Nazi agency vividly through energetic, persuasive adjectives — &quot;brilliant&quot;, &quot;magnetic&quot;, &quot;dynamic&quot;, and &quot;intoxicating&quot; — spotlighting active NSDAP campaigning—Source C captures disciplined SA parades projecting street power.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>However, Interpretation 1 provides the decisive structural correction by proving Nazi propaganda fell flat until economic disaster struck. The historian in Interpretation 1 argues Nazi growth happened &quot;primarily because the Great Depression shattered the economic and social foundations of the Weimar Republic.&quot; Contextual knowledge proves this decisively: during Weimar&#39;s Golden Twenties in May 1928, Hitler&#39;s speeches and the SA won just 2.6 per cent of the vote and 12 seats. Only after the October 1929 Wall Street Crash recalled short-term US Dawes loans, closed 50,000 businesses, cut factory output by 40 per cent, and drove unemployment from 1.3 million to six million by winter 1932 did Nazi seats jump to 107 in 1930 and 230, or 37.3 per cent, in July 1932. Furthermore, after the Grand Coalition collapsed in 1930, &#39;Hunger Chancellor&#39; Heinrich Brüning used Article 48 to cut wages and benefits while KPD backing neared six million votes, terrifying middle-class voters. The interpretation conveys this systemic collapse through stark structural terms — &quot;shattered&quot;, &quot;economic paralysis&quot;, and &quot;despair&quot;.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Overall, distinguishing underlying cause from active catalyst, Interpretation 2 explains <em>why</em> protesters chose the Nazis over rival parties, yet Interpretation 1 is slightly stronger because without the 1929 Wall Street Crash and Brüning&#39;s spending cuts, Goebbels&#39;s propaganda could never have broken out of the 1928 wilderness.</p>
+      </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-card break-page" style="border-color: #0f284e;">
+      <div class="page-pill-row">
+        <span class="page-pill" style="background: #0f284e;">Loose Insert pp. 5&ndash;6 &bull; Answer Booklet pp. 10&ndash;13</span>
+        <span class="spec-pill">Key Topic 3 (1933–1939) &bull; Digital Lesson: lesson_3_3</span>
+      </div>
+      <div class="q-title">Key Topic 3: Nazi Control and Dictatorship, 1933–1939 &mdash; Section B Mark Scheme (32 Marks + 4 SPaG)</div>
+      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px; line-height: 1.45;">
+        <strong>Unified Enquiry Focus:</strong> Nazi methods of controlling and influencing attitudes in the years 1933–1939<br>
+        <strong>Studio Audio Tours (0% Overlap with 12p Workbook):</strong>
+        <a href="https://historystep.co.uk/?unit=weimar_nazi_germany&amp;lesson=lesson_3_3&amp;tour=wng_kt3_wb_src_b" target="_blank" style="color: #047857; font-weight: 700;">Source B Tour (wng_kt3_wb_src_b)</a>
+        &nbsp;&bull;&nbsp;
+        <a href="https://historystep.co.uk/?unit=weimar_nazi_germany&amp;lesson=lesson_3_3&amp;tour=wng_kt3_wb_src_c_note" target="_blank" style="color: #047857; font-weight: 700;">Source C Tour (wng_kt3_wb_src_c_note)</a>
+      </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>Insert p. 5 / Booklet p. 10 &bull; Question 3(a): Source Utility (Sources B &amp; C)</span>
+          <span class="tariff-chip">8 Marks (AO3 Source Evaluation)</span>
+        </div>
+        <div class="stem-line">Study Sources B and C. How useful are Sources B and C for an enquiry into Nazi methods of controlling and influencing attitudes in the years 1933–1939? [8 marks]</div>
+        <div style="font-size: 0.80rem; color: #475569; margin-bottom: 6px;">
+          <strong>Printed Sources:</strong> Source B (<em>Photograph of the Volksempfänger VE301 “People’s Receiver” Radio (1933)</em>) &amp; Source C (<em>Gestapo Investigation Dossier on a Neighbour’s Denunciation in Düsseldorf (14 May 1936)</em>)
+        </div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(a) Utility Tariff (8 Marks &mdash; AO3):</strong><br>
+          &bull; <strong>Level 1 (1&ndash;2m):</strong> Simple judgements on utility from surface content or undeveloped provenance statements.<br>
+          &bull; <strong>Level 2 (3&ndash;5m):</strong> Reasoned judgements supported by content OR provenance evaluation with some contextual knowledge.<br>
+          &bull; <strong>Level 3 (6&ndash;8m):</strong> Sustained evaluation of <strong>BOTH Sources B and C</strong> separately for the enquiry, balancing Content + 1 specific Provenance point (Nature, Origin, or Purpose) + Contextual Knowledge. Do not compare sources or add an overall conclusion.
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source B is highly useful for showing how the Nazis used affordable technology to carry state persuasion into private homes. The 1933 photograph depicts the brown Bakelite <em>Volksempfänger</em> VE301 radio bearing a Reich eagle and short-range dial, mass-produced at Goebbels&#39;s direction for 76 Reichsmarks. Contextual knowledge confirms that easy weekly payments—alongside a cheaper 35-mark set—lifted German household radio ownership past 70 per cent by 1939, the highest in Europe, while limited reception blocked distant stations like the BBC and 6,000 public loudspeakers broadcast Hitler&#39;s speeches in squares and cafés. Created as a state-subsidised consumer product to spread propaganda alongside light music, its physical design proves censorship was built into daily entertainment, even though the object alone cannot measure how sincerely listeners believed broadcasts.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source C is equally useful because it exposes the police terror that enforced conformity when persuasion failed. The 14 May 1936 Düsseldorf Gestapo report records neighbour Frau B. anonymously denouncing grocer Friedrich K. for not displaying a swastika banner on Hitler&#39;s birthday and muttering that &quot;brown bigwigs live off butter and meat while we must make sacrifices&quot;, causing immediate &quot;protective custody&quot;, known as <em>Schutzhaft</em>, in Esterwegen concentration camp. From my own knowledge, barely 30,000 Gestapo officers policed seventy million Germans by relying on Block Wardens and neighbours reporting casual grumbling, backed by SS concentration camps like Dachau. Preserved as a confidential internal police file rather than propaganda, its candid detail proves terror silenced open criticism.</p>
+      </div>
+        </div>
+      </div>
+
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header">
+          <span>Insert p. 6 / Booklet p. 11 &bull; Question 3(b): Main Difference Between Interpretations 1 &amp; 2</span>
+          <span class="tariff-chip">4 Marks (AO4)</span>
+        </div>
+        <div class="stem-line">Study Interpretations 1 and 2. They give different views about Nazi methods of controlling and influencing attitudes in the years 1933–1939. What is the main difference between these views? [4 marks]</div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(b) Tariff (4 Marks &mdash; AO4):</strong><br>
+          &bull; <strong>Level 1 (1&ndash;2m):</strong> Identifies a surface detail difference or supports only one interpretation.<br>
+          &bull; <strong>Level 2 (3&ndash;4m):</strong> Explains ONE fundamental difference in overall view/argument AND backs BOTH Interpretation 1 and Interpretation 2 with exact quotes or details. Zero provenance or own knowledge.
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
+          <p class="wagoll-single-p">The main difference is that Interpretation 1 argues Nazi control over attitudes rested on persuasive propaganda that created genuine popular enthusiasm, whereas Interpretation 2 argues apparent unity was an illusion enforced by Gestapo terror. Interpretation 1 claims Goebbels was &quot;remarkably successful in winning over the hearts and minds of the German people&quot;, resting on &quot;genuine enthusiasm and admiration for Hitler rather than state coercion.&quot; Conversely, Interpretation 2 dismisses unity as &quot;an illusion created by the omnipresence of the terror state&quot;, arguing Germans conformed because &quot;speaking out meant arrest, torture, and ruin.&quot;</p>
+        </div>
+      </div>
+
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header">
+          <span>Insert p. 6 / Booklet p. 11 &bull; Question 3(c): Why Interpretations 1 &amp; 2 Give Different Views</span>
+          <span class="tariff-chip">4 Marks (AO4)</span>
+        </div>
+        <div class="stem-line">Suggest one reason why Interpretations 1 and 2 give different views about Nazi methods of controlling and influencing attitudes in the years 1933–1939. You may use Sources B and C to help explain your answer. [4 marks]</div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(c) Tariff (4 Marks &mdash; AO4):</strong><br>
+          Valid reasons include: historians placed different weight on Sources B &amp; C (match Int 1 to one source and Int 2 to the other), asked different historical questions, or focused on different aspects. Back the link with brief quotes from both interpretations and sources for 4/4. Never guess author bias.
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
+          <p class="wagoll-single-p">One reason Interpretations 1 and 2 give different views is that the historians have given weight to different bodies of primary evidence—mass-media propaganda sources versus secret police repression files. Interpretation 1 focuses on cultural and media reach like Source B, the subsidised 76-Reichsmark <em>Volksempfänger</em> radio owned by over 70 per cent of German households by 1939 to broadcast entertainment and Hitler&#39;s speeches. Conversely, Interpretation 2 weights internal police records like Source C, a 1936 Düsseldorf Gestapo dossier showing a grocer sent to Esterwegen camp under <em>Schutzhaft</em> after a neighbour reported him for criticising rations.</p>
+        </div>
+      </div>
+
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header">
+          <span>Insert p. 6 / Booklet pp. 12&ndash;13 &bull; Question 3(d): Evaluative Essay on Interpretations</span>
+          <span class="tariff-chip">16 Marks (AO4) + 4 SPaG = 20 Marks</span>
+        </div>
+        <div class="stem-line">How far do you agree with Interpretation 2 about Nazi methods of controlling and influencing attitudes in the years 1933–1939? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]</div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(d) Tariff (16 Marks + 4 SPaG):</strong><br>
+          &bull; <strong>Level 1 (1&ndash;4m):</strong> Simple agreement/disagreement using generalised statements.<br>
+          &bull; <strong>Level 2 (5&ndash;8m):</strong> Explains agreement/disagreement by selecting points from the extracts with limited own knowledge.<br>
+          &bull; <strong>Level 3 (9&ndash;12m):</strong> Evaluates both interpretations using accurate contextual knowledge to reach a supported judgement.<br>
+          &bull; <strong>Level 4 (13&ndash;16m):</strong> Sustained, criteria-led evaluation judging both interpretations side-by-side with precise own knowledge, showing <strong>how each historian conveys their view (tone, emphasis, or chosen details)</strong>, and delivering a justified verdict.<br>
+          &bull; <strong>SPaG (0&ndash;4m):</strong> Threshold (1m) &bull; Intermediate (2&ndash;3m) &bull; High performance with specialist historical terminology (4m).
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Evaluative Essay WAGOLL (16 / 16 + 4 SPaG):</div>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>I partly agree with Interpretation 2 that Gestapo terror and surveillance underpinned outward conformity, yet Interpretation 1 provides a vital corrective by showing that Goebbels&#39;s propaganda also generated genuine enthusiasm for Hitler.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>Interpretation 2 makes a forceful case that Nazi control could not have held without pervasive intimidation. The historian in Interpretation 1 contends apparent unity was &quot;an illusion created by the omnipresence of the terror state&quot;, enforced through &quot;denunciation to the Gestapo, the pervasive network of SS surveillance, and the dread of protective custody in concentration camps like Dachau.&quot; From my own knowledge, Himmler expanded the SS beyond 200,000 men and ran camps like Dachau and Sachsenhausen, while Reinhard Heydrich&#39;s SD intelligence service kept files on suspected critics. Although barely 30,000 Gestapo officers policed seventy million citizens, neighbourhood Block Wardens and voluntary denunciations left people terrified to speak out beyond trusted circles, backed by the jury-free People&#39;s Court and Goebbels&#39;s strict censorship through the seven-branch Reich Chamber of Culture, daily Ministry headline orders, and May 1933 book burnings of Einstein and Freud. The interpretation conveys this grim reality through sceptical, unmasking language — &quot;illusion&quot;, &quot;loud and relentless&quot;, and &quot;arrest, torture, and ruin&quot; — stripping away official spectacle, backed by Source C’s Gestapo dossier on a neighbour’s denunciation.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>However, Interpretation 1 rightly warns against reducing all Nazi support to fear alone. The historian in Interpretation 1 argues Goebbels succeeded &quot;in winning over the hearts and minds of the German people&quot; by appealing &quot;to existing national traditions and pride&quot; through cheap radios, Leni Riefenstahl&#39;s films, and &quot;the euphoric pageantry of the Nuremberg rallies.&quot; Contextual knowledge supports this: subsidised 76-mark and 35-mark <em>Volksempfänger</em> radios reached over 70 per cent of homes by 1939 while blocking foreign stations like the BBC, alongside 6,000 public loudspeakers; Albert Speer&#39;s 152-searchlight &#39;Cathedral of Light&#39; and Riefenstahl&#39;s <em>Triumph of the Will</em> glorified Hitler; and the August 1936 Berlin Olympics saw Germany top the table with 33 gold medals—reinforcing pride in falling unemployment and national strength. The interpretation conveys this persuasive appeal through warm, celebratory phrasing — &quot;hearts and minds&quot;, &quot;euphoric pageantry&quot;, and &quot;genuine enthusiasm&quot;.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Overall, propaganda and terror operated together as two sides of Nazi control: Interpretation 1 explains why millions cheered economic recovery and spectacles sincerely, while Interpretation 2 proves that Gestapo terror and fear of Dachau crushed sceptics whenever propaganda failed.</p>
+      </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-card break-page" style="border-color: #0f284e;">
+      <div class="page-pill-row">
+        <span class="page-pill" style="background: #0f284e;">Loose Insert pp. 7&ndash;8 &bull; Answer Booklet pp. 14&ndash;17</span>
+        <span class="spec-pill">Key Topic 4 (1933–1939) &bull; Digital Lesson: lesson_4_3</span>
+      </div>
+      <div class="q-title">Key Topic 4: Life in Nazi Germany, 1933–1939 &mdash; Section B Mark Scheme (32 Marks + 4 SPaG)</div>
+      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px; line-height: 1.45;">
+        <strong>Unified Enquiry Focus:</strong> The standard of living of German workers in the years 1933–1939<br>
+        <strong>Studio Audio Tours (0% Overlap with 12p Workbook):</strong>
+        <a href="https://historystep.co.uk/?unit=weimar_nazi_germany&amp;lesson=lesson_4_3&amp;tour=wng_kt4_wb_src_b" target="_blank" style="color: #047857; font-weight: 700;">Source B Tour (wng_kt4_wb_src_b)</a>
+        &nbsp;&bull;&nbsp;
+        <a href="https://historystep.co.uk/?unit=weimar_nazi_germany&amp;lesson=lesson_4_3&amp;tour=wng_kt4_wb_src_c_note" target="_blank" style="color: #047857; font-weight: 700;">Source C Tour (wng_kt4_wb_src_c_note)</a>
+      </div>
+
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>Insert p. 7 / Booklet p. 14 &bull; Question 3(a): Source Utility (Sources B &amp; C)</span>
+          <span class="tariff-chip">8 Marks (AO3 Source Evaluation)</span>
+        </div>
+        <div class="stem-line">Study Sources B and C. How useful are Sources B and C for an enquiry into the standard of living of German workers in the years 1933–1939? [8 marks]</div>
+        <div style="font-size: 0.80rem; color: #475569; margin-bottom: 6px;">
+          <strong>Printed Sources:</strong> Source B (<em>Official German Labour Front (DAF) &amp; Strength Through Joy Report &amp; Emblem (November 1937)</em>) &amp; Source C (<em>Underground Sopade Report on German Factory Conditions and Wages (July 1937)</em>)
+        </div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(a) Utility Tariff (8 Marks &mdash; AO3):</strong><br>
+          &bull; <strong>Level 1 (1&ndash;2m):</strong> Simple judgements on utility from surface content or undeveloped provenance statements.<br>
+          &bull; <strong>Level 2 (3&ndash;5m):</strong> Reasoned judgements supported by content OR provenance evaluation with some contextual knowledge.<br>
+          &bull; <strong>Level 3 (6&ndash;8m):</strong> Sustained evaluation of <strong>BOTH Sources B and C</strong> separately for the enquiry, balancing Content + 1 specific Provenance point (Nature, Origin, or Purpose) + Contextual Knowledge. Do not compare sources or add an overall conclusion.
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source A — Content, Provenance &amp; Context</div>
+        <p>Source B is highly useful for showing how Nazi social policy improved perceived security and leisure for workers while masking hidden limits. Published in November 1937 alongside the KdF cogwheel-and-swastika emblem, Robert Ley&#39;s report boasts of ending &quot;six million unemployed&quot;, giving &quot;nine million comrades&quot; subsidised excursions and cruises to Madeira and Norway, and upgrading washrooms and canteens in &quot;more than 25,000 factories.&quot; From my own knowledge, public works building 3,500 kilometres of autobahns and rearmament cut official joblessness below 300,000 by 1939, giving desperate families steady income. However, published as fourth-anniversary propaganda in the <em>Völkischer Beobachter</em>, its celebratory purpose conceals that Beauty of Labour repairs often meant unpaid after-shift labour and none of the 336,000 workers paying 5 marks weekly for a Volkswagen received a car before war began.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Source B — Content, Provenance &amp; Context</div>
+        <p>Source C is equally useful because it exposes the loss of freedoms, deductions, and longer hours missing from official publicity. The July 1937 Sopade report states that with unions crushed, wages stay frozen while compulsory dues take &quot;twenty and thirty percent of gross earnings&quot;, armaments shifts hit &quot;forty-eight to fifty-four hours a week&quot;, and the <em>Arbeitsbuch</em> stops men leaving for better pay. Contextual knowledge confirms unions were smashed on 2 May 1933, average factory hours climbed toward forty-nine by 1939, and Göring&#39;s &#39;guns before butter&#39; Four-Year Plan restricted meat, butter, and fruit. Compiled secretly by exiled SPD agents inclined to highlight resentment, its shop-floor detail still proves rising workload and lost rights.</p>
+      </div>
+        </div>
+      </div>
+
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header">
+          <span>Insert p. 8 / Booklet p. 15 &bull; Question 3(b): Main Difference Between Interpretations 1 &amp; 2</span>
+          <span class="tariff-chip">4 Marks (AO4)</span>
+        </div>
+        <div class="stem-line">Study Interpretations 1 and 2. They give different views about the standard of living of German workers in the years 1933–1939. What is the main difference between these views? [4 marks]</div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(b) Tariff (4 Marks &mdash; AO4):</strong><br>
+          &bull; <strong>Level 1 (1&ndash;2m):</strong> Identifies a surface detail difference or supports only one interpretation.<br>
+          &bull; <strong>Level 2 (3&ndash;4m):</strong> Explains ONE fundamental difference in overall view/argument AND backs BOTH Interpretation 1 and Interpretation 2 with exact quotes or details. Zero provenance or own knowledge.
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
+          <p class="wagoll-single-p">The main difference is that Interpretation 1 argues German workers experienced real improvements in living standards through full employment and leisure schemes, whereas Interpretation 2 argues living standards declined due to lost rights, deductions, and longer hours. Interpretation 1 highlights &quot;tangible improvements in everyday life&quot;, citing &quot;guaranteed employment&quot;, subsidised KdF holidays, and renovated factory canteens. Conversely, Interpretation 2 dismisses this as &quot;thoroughly misleading&quot;, stressing that workers lost strikes, lost &quot;up to thirty percent of pay packets&quot; in deductions, worked &quot;forty-seven hours&quot;, and &quot;suffered declining living standards.&quot;</p>
+        </div>
+      </div>
+
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header">
+          <span>Insert p. 8 / Booklet p. 15 &bull; Question 3(c): Why Interpretations 1 &amp; 2 Give Different Views</span>
+          <span class="tariff-chip">4 Marks (AO4)</span>
+        </div>
+        <div class="stem-line">Suggest one reason why Interpretations 1 and 2 give different views about the standard of living of German workers in the years 1933–1939. You may use Sources B and C to help explain your answer. [4 marks]</div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(c) Tariff (4 Marks &mdash; AO4):</strong><br>
+          Valid reasons include: historians placed different weight on Sources B &amp; C (match Int 1 to one source and Int 2 to the other), asked different historical questions, or focused on different aspects. Back the link with brief quotes from both interpretations and sources for 4/4. Never guess author bias.
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
+          <p class="wagoll-single-p">One reason Interpretations 1 and 2 give different views is that the historians measure living standards using different criteria and weight contrasting primary sources—official Nazi job and leisure statistics versus underground shop-floor reports on rights and take-home pay. Interpretation 1 draws on official evidence like Source B, which emphasises ending six million unemployed, nine million KdF holiday excursions, and 25,000 renovated factories. Conversely, Interpretation 2 weights opposition evidence like Source C, a confidential 1937 Sopade report documenting banned strikes, frozen wages, 20–30 per cent deductions, 48–54-hour weeks, and the restrictive <em>Arbeitsbuch</em>.</p>
+        </div>
+      </div>
+
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header">
+          <span>Insert p. 8 / Booklet pp. 16&ndash;17 &bull; Question 3(d): Evaluative Essay on Interpretations</span>
+          <span class="tariff-chip">16 Marks (AO4) + 4 SPaG = 20 Marks</span>
+        </div>
+        <div class="stem-line">How far do you agree with Interpretation 2 about the standard of living of German workers in the years 1933–1939? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]</div>
+        <div class="clue-box">
+          <strong>Edexcel Paper 3 Q3(d) Tariff (16 Marks + 4 SPaG):</strong><br>
+          &bull; <strong>Level 1 (1&ndash;4m):</strong> Simple agreement/disagreement using generalised statements.<br>
+          &bull; <strong>Level 2 (5&ndash;8m):</strong> Explains agreement/disagreement by selecting points from the extracts with limited own knowledge.<br>
+          &bull; <strong>Level 3 (9&ndash;12m):</strong> Evaluates both interpretations using accurate contextual knowledge to reach a supported judgement.<br>
+          &bull; <strong>Level 4 (13&ndash;16m):</strong> Sustained, criteria-led evaluation judging both interpretations side-by-side with precise own knowledge, showing <strong>how each historian conveys their view (tone, emphasis, or chosen details)</strong>, and delivering a justified verdict.<br>
+          &bull; <strong>SPaG (0&ndash;4m):</strong> Threshold (1m) &bull; Intermediate (2&ndash;3m) &bull; High performance with specialist historical terminology (4m).
+        </div>
+        <div class="model-box">
+          <div class="wagoll-label">Grade 9 Evaluative Essay WAGOLL (16 / 16 + 4 SPaG):</div>
+          
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Introduction — Line of Argument</div>
+        <p>I largely agree with Interpretation 2 that workers paid a heavy price in lost rights, longer hours, and restricted consumption, although Interpretation 1 rightly shows why restoring steady jobs and subsidised leisure reconciled many families after the Depression.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 1 — Stated Factor</div>
+        <p>Interpretation 2 offers a convincing critique when measuring workers&#39; freedom and real purchasing power. The historian in Interpretation 2 dismisses Nazi boasts of higher living standards as &quot;thoroughly misleading&quot; because workers &quot;surrendered all basic rights&quot;, saw compulsory deductions take &quot;up to thirty percent of pay packets&quot;, and worked &quot;forty-seven hours in 1939&quot; while tied by the Labour Book. From my own knowledge, SA and SS squads abolished trade unions on 2 May 1933 and enrolled over twenty million workers in Robert Ley&#39;s DAF, which outlawed strikes and froze wage rates while 1935 employment workbooks blocked job mobility. Moreover, compulsory 5-mark weekly deductions for the <em>Volkswagen</em> savings scheme saw 336,000 workers receive zero cars when factories switched to military vehicles, while Göring&#39;s 1936 Four-Year Plan, promising &#39;guns before butter&#39;, pushed factory weeks towards forty-nine hours and rationed or curbed butter, meat, and fruit. The interpretation conveys this sharp critique through forceful, demythologising language — &quot;thoroughly misleading&quot;, &quot;surrendered&quot;, and &quot;stripped&quot; — exposing coercion behind Nazi propaganda, echoing Source C’s Sopade report on factory speedups.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 2 — Competing Factor</div>
+        <p>Nevertheless, Interpretation 1 supplies crucial balance by explaining why workers did not revolt. The historian in Interpretation 1 argues eliminating unemployment replaced &quot;the terror of the Great Depression with guaranteed employment and steady earnings&quot;, while Strength Through Joy, or KdF, and Beauty of Labour brought &quot;tangible improvements&quot;. Contextual knowledge confirms registered unemployment fell from over six million to under 300,000 by 1939 through 3,500 kilometres of autobahns, compulsory RAD service, conscription expanding the army to 1.4 million, and 26 billion marks in arms spending, though &#39;invisible unemployment&#39; excluded Jews and women. Meanwhile, KdF provided cheap theatre tickets, hikes, and Madeira or Norway cruises, and Beauty of Labour upgraded washrooms and canteens—even if workers often cleaned unpaid after shifts. The interpretation conveys this pragmatic perspective through positive, everyday phrasing — &quot;tangible improvements&quot; and &quot;steady earnings&quot;.</p>
+      </div>
+
+      <div class="wagoll-para" style="border-left-color: #047857;">
+        <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
+        <p>Overall, while steady jobs and KdF perks eased Depression misery, as Interpretation 1 argues, Interpretation 2 is stronger: losing trade unions, working nearly forty-nine hours a week under autarky shortages, and paying deductions for undelivered goods meant real working-class living standards declined.</p>
+      </div>
+        </div>
+      </div>
+    </div>
+  <footer style="margin-top: 22px; padding-top: 10px; border-top: 1px solid #cbd5e1; font-size: 0.73rem; color: #64748b; text-align: center; line-height: 1.5;">
+    Edexcel and Pearson Edexcel are registered trademarks of Pearson Education Limited. HistoryStep is an independent educational publisher and is not affiliated with, endorsed by, or approved by Pearson Education Limited. All practice questions, mark-scheme ladders, and model answers are original works authored by HistoryStep.
+  </footer>
+</body>
+</html>

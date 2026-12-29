@@ -1,0 +1,1460 @@
+{
+  "unitId": "igcse_edexcel_usa",
+  "unitTitle": "The USA, 1918–41",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "KT 1.1: The 1920s Economic Boom, Credit & Republican Policies",
+      "enquiry": "Why did the United States experience a booming consumer economy during the 1920s?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that the consumer boom and credit created lasting prosperity for America in the 1920s. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: 1927 business magazine celebrating credit",
+            "Source B: 1928 economist warning of rising debt"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about the consumer boom and credit in the 1920s? Explain your answer. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of the 1920s consumer boom and credit in the USA. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "War Boost & Rich Raw Materials",
+          "question": "How did the First World War and raw materials boost America?",
+          "digest": "America emerged from the First World War without bombed towns or wrecked factories. Selling food, steel, and munitions to Britain and France brought huge profits and turned New York into the world’s top lender. European…"
+        },
+        {
+          "step": 2,
+          "title": "Republican Laissez-Faire & Tariffs",
+          "question": "How did Republican laissez-faire policies and tariffs encourage growth?",
+          "digest": "Throughout the 1920s, Republican presidents Harding, Coolidge, and Hoover practised laissez-faire policies—leaving business largely free from federal regulation. Calvin Coolidge famously declared that the chief business…"
+        },
+        {
+          "step": 3,
+          "title": "Rugged Individualism & Big Business Confidence",
+          "question": "Why did rugged individualism boost big business confidence?",
+          "digest": "Republicans strongly championed rugged individualism —the belief citizens should prosper through hard work and thrift rather than government handouts. Strong big business confidence grew rapidly because owners trusted…"
+        },
+        {
+          "step": 4,
+          "title": "Mass Advertising & Mail-Order Catalogues",
+          "question": "How did mass advertising and mail-order catalogues lift sales?",
+          "digest": "Companies poured money into mass advertising across glossy magazines, huge billboards, and lively radio shows. Adverts turned luxury gadgets into urgent needs, promising happy families and modern social status. Giant…"
+        },
+        {
+          "step": 5,
+          "title": "Hire Purchase Credit & Consumer Spending",
+          "question": "How did hire purchase credit fuel consumer spending?",
+          "digest": "Shoppers no longer waited years to save full cash. Hire purchase credit let families “buy now and pay later” in small monthly chunks—funding nearly three-quarters of all cars and radios sold by 1929. Rising consumer…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Sears, Roebuck Advertising Appeal (1922)",
+          "provenance": "Adapted summary of Sears, Roebuck and Co. national catalogue marketing copy, early 1920s.",
+          "summary": "Stock trading and retail sales soared throughout the decade until October 1929."
+        },
+        {
+          "letter": "B",
+          "title": "President Coolidge’s Speech to Newspaper Editors (1925)",
+          "provenance": "Address by Republican President Calvin Coolidge praising American commerce, January 1925.",
+          "summary": "Coolidge cut federal taxes sharply and rarely regulated stock speculation."
+        },
+        {
+          "letter": "C",
+          "title": "Fordney-McCumber Tariff Act Rationale (1922)",
+          "provenance": "Summary of Republican arguments supporting raised import tariffs, September 1922.",
+          "summary": "Farmers suffered falling overseas sales throughout the 1920s."
+        },
+        {
+          "letter": "D",
+          "title": "Rural Wife Receiving the Sears, Roebuck Catalogue (1923)",
+          "provenance": "Adapted rural testimony reflecting how mail-order catalogues connected distant farms to modern consumer goods.",
+          "summary": "Millions of families kept thick Sears and Montgomery Ward catalogues beside the kitchen table."
+        },
+        {
+          "letter": "E",
+          "title": "Midwestern Homemaker on Buying on Credit (1926)",
+          "provenance": "Adapted composite reflecting middle-class household budgets using monthly instalment plans, mid-1920s.",
+          "summary": "By 1929, roughly 75 per cent of cars and 60 per cent of furniture were bought on credit."
+        }
+      ],
+      "vocab": [
+        "Laissez-faire",
+        "Fordney-McCumber tariff",
+        "Rugged individualism",
+        "Mass advertising",
+        "Mail-order catalogues",
+        "Hire purchase credit",
+        "Consumer spending",
+        "Raw materials",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Sacco & Vanzetti",
+        "Zitkala-Sa",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Dorothea Lange",
+        "Huey Long",
+        "Father Charles Coughlin",
+        "Francis Townsend",
+        "Eleanor Roosevelt",
+        "Langston Hughes",
+        "Marcus Garvey",
+        "Eliot Ness"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "KT 1.2: Henry Ford, Mass Production & the Car Industry",
+      "enquiry": "How did Henry Ford’s moving assembly line transform American manufacturing and daily life?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that mass production and the car industry brought purely positive change to American workers and society. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: Ford publicity sheet praising wages and cars",
+            "Source B: Detroit worker describing painful repetition"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about mass production inside the car industry? Explain your answer. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of mass production and the car industry in the 1920s. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Henry Ford & the Model T Car",
+          "question": "How did Henry Ford make the Model T car affordable for ordinary families?",
+          "digest": "Before Henry Ford , cars were expensive luxury toys handmade for millionaires. Ford dreamed of one sturdy, simple vehicle ordinary families could afford: the Model T car . Every chassis used identical parts so repairs…"
+        },
+        {
+          "step": 2,
+          "title": "The Moving Assembly Line",
+          "question": "How did the moving assembly line speed up mass production?",
+          "digest": "Inside Highland Park, Michigan, Ford invented the moving assembly line . Instead of craftsmen walking around one parked car, unfinished bodies glided past standing workers on electric belts. Each worker performed one…"
+        },
+        {
+          "step": 3,
+          "title": "Spin-Off Boom in Steel, Rubber, Glass & Oil",
+          "question": "How did cars spark a spin-off boom in steel, rubber, glass, and oil?",
+          "digest": "Mass car production sparked a massive spin-off boom across America. Building millions of vehicles soaked up huge shares of national steel , rubber tyres, plate glass , leather, and paint—creating millions of linked…"
+        },
+        {
+          "step": 4,
+          "title": "Road Building & Growing Suburbs",
+          "question": "How did road building and cars create modern suburbs?",
+          "digest": "Muddy country tracks could not carry millions of cars, forcing huge federally aided road building projects across every state. Paved highways stretched nationwide, linking isolated farms to town shops and holiday…"
+        },
+        {
+          "step": 5,
+          "title": "Five-Dollar Day vs Strict Anti-Union Control",
+          "question": "Why was Ford’s five-dollar day balanced by harsh factory rules?",
+          "digest": "Staring at the endless belt drove exhausted staff to quit quickly. In 1914, Ford shocked rivals by doubling pay to the famous five-dollar day —letting workers buy the very cars they built and slashing turnover. Yet high…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Henry Ford’s Justification for the Model T (1922)",
+          "provenance": "Adapted extract from Henry Ford’s autobiography My Life and Work , 1922.",
+          "summary": "Ford also lowered hours to eight per day so workers had energy and leisure to spend wages."
+        },
+        {
+          "letter": "B",
+          "title": "Model T Advertising Campaign (1920)",
+          "provenance": "Illustrated magazine advertisement promoting mass-market consumer technology, 1920 (Public Domain).",
+          "summary": "Model T Advertising Campaign (1920)"
+        },
+        {
+          "letter": "C",
+          "title": "Motor Industry Share of US Raw Materials (1928)",
+          "provenance": "Summary statistics compiled from 1920s US industrial production surveys.",
+          "summary": "Highway building also fuelled demand for concrete, gravel, and heavy trucks."
+        },
+        {
+          "letter": "D",
+          "title": "Suburban Mother on Owning a Family Model T (1926)",
+          "provenance": "Adapted reflection echoing household surveys of newly motorised US families, mid-1920s.",
+          "summary": "By 1929, over 26 million motor vehicles were registered on US roads."
+        },
+        {
+          "letter": "E",
+          "title": "Ford Worker’s Complaint About the Moving Belt (1925)",
+          "provenance": "Adapted composite reflecting testimonies of Detroit assembly-line workers in the mid-1920s.",
+          "summary": "Ford employed a private “Service Department” led by Harry Bennett to intimidate union activists."
+        }
+      ],
+      "vocab": [
+        "Model T car",
+        "Standardisation",
+        "Moving assembly line",
+        "Spin-off boom",
+        "Road building",
+        "Suburbs",
+        "Five-dollar day",
+        "Anti-union control",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Sacco & Vanzetti",
+        "Zitkala-Sa",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Dorothea Lange",
+        "Huey Long",
+        "Father Charles Coughlin",
+        "Francis Townsend",
+        "Eleanor Roosevelt",
+        "Langston Hughes",
+        "Marcus Garvey",
+        "Eliot Ness"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "KT 1.3: Changing Role of Women, Flappers, Jazz & Cinema",
+      "enquiry": "How far did flappers, jazz, and Hollywood cinema transform women’s lives in the 1920s?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that flappers and cinema transformed women’s lives completely across the USA in the 1920s. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: New York magazine celebrating flappers",
+            "Source B: Iowa farm wife diary stressing chores"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about the changing role of women and flappers in the 1920s? Explain your answer. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of the changing role of women, flappers, and cinema in the 1920s. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Jazz Age & Radio Revolution",
+          "question": "How did the Jazz Age and radio unite American popular culture?",
+          "digest": "Black musicians migrating north brought vibrant new music that named the decade the Jazz Age . Blues and jazz legends like Bessie Smith and Louis Armstrong filled Harlem clubs and Chicago dance halls, captivating young…"
+        },
+        {
+          "step": 2,
+          "title": "Hollywood Cinema, Talkies & Sport Heroes",
+          "question": "Why did Hollywood cinema, talkies, and Babe Ruth captivate millions?",
+          "digest": "Over ninety million tickets sold weekly at glittering Hollywood cinema palaces. Silent stars like Charlie Chaplin and Clara Bow dazzled crowds before 1927’s The Jazz Singer launched sound talkies , transforming film…"
+        },
+        {
+          "step": 3,
+          "title": "Women’s Vote, Jobs & Modern Appliances",
+          "question": "How did the 1920 vote, jobs, and appliances open new freedom for women?",
+          "digest": "In 1920, the Nineteenth Amendment finally secured the women’s vote nationwide. Expanding offices, department stores, and telephone exchanges opened millions of paid jobs, giving single women independent pay. Meanwhile,…"
+        },
+        {
+          "step": 4,
+          "title": "Flappers & Defying Old Rules",
+          "question": "Why did flappers symbolise bold new social freedom for young women?",
+          "digest": "Stylish young urban women called flappers cast aside ankle-length Victorian skirts and tight corsets. They cut hair into short bobs, wore knee-length dresses and lipstick, smoked in public, drove cars, and danced to…"
+        },
+        {
+          "step": 5,
+          "title": "Limits of Change: Rural Views & Lower Pay",
+          "question": "Why did traditional rural views and lower wages limit women’s progress?",
+          "digest": "Millions outside big cities held firm traditional rural views , condemning jazz, short skirts, and late nights as sinful. Most farm wives still lacked electricity, running water, or expensive appliances, working…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "April 1924 Radio Broadcast Listing (Indiana)",
+          "provenance": "April 1924 newspaper clipping from the South Bend Tribune listing daily jazz radio broadcasts (Public Domain).",
+          "summary": "April 1924 Radio Broadcast Listing (Indiana)"
+        },
+        {
+          "letter": "B",
+          "title": "Silent Movie Theatre Marquee (1920s)",
+          "provenance": "Archival exterior photograph of the Earle Theatre marquee, Washington D.C. (Public Domain).",
+          "summary": "Silent Movie Theatre Marquee (1920s)"
+        },
+        {
+          "letter": "C",
+          "title": "Charleston Dancers Outside the US Capitol (1920s)",
+          "provenance": "Archival photograph of two young women performing the Charleston dance near the US Capitol, 1920s (Public Domain).",
+          "summary": "Charleston Dancers Outside the US Capitol (1920s)"
+        },
+        {
+          "letter": "D",
+          "title": "Young Chicago Typist on Flapper Freedom (1925)",
+          "provenance": "Adapted composite reflecting working single women’s accounts in Chicago office districts, mid-1920s.",
+          "summary": "The number of women in paid jobs grew roughly 25 per cent across the decade."
+        },
+        {
+          "letter": "E",
+          "title": "Small-Town Farm Woman on Household Hardship (1926)",
+          "provenance": "Adapted rural account echoing 1920s farm surveys outside electrified cities.",
+          "summary": "Fewer than one in ten US farms had electricity by 1929."
+        }
+      ],
+      "vocab": [
+        "Jazz Age",
+        "Radio",
+        "Talkies",
+        "Babe Ruth",
+        "Nineteenth Amendment",
+        "Flappers",
+        "Modern household appliances",
+        "Traditional rural views",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Sacco & Vanzetti",
+        "Zitkala-Sa",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Dorothea Lange",
+        "Huey Long",
+        "Father Charles Coughlin",
+        "Francis Townsend",
+        "Eleanor Roosevelt",
+        "Langston Hughes",
+        "Marcus Garvey",
+        "Eliot Ness"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "KT 2.1: Farmers, Old Industries & Black Americans Left Behind",
+      "enquiry": "Why did farmers, older industries, and Black Americans miss out on 1920s prosperity?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that economic decline hit farmers more severely than social barriers hit Black Americans in the 1920s. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: Kansas farmer letter on foreclosures",
+            "Source B: Chicago Black worker on rent and wages"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about hardship facing farmers and Black Americans in the 1920s? Explain your answer. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of the problems faced by farmers and Black Americans in the 1920s. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Overproduction & Falling Crop Prices",
+          "question": "How did overproduction and European competition hurt US farmers?",
+          "digest": "During the war, American farmers bought new tractors and land to feed Europe. Once peace returned, European competition revived and high US tariffs caused foreign buyers to stop purchasing American wheat and cotton.…"
+        },
+        {
+          "step": 2,
+          "title": "Farm Bankruptcies & Rural Exodus",
+          "question": "Why did farm bankruptcies rise sharply across rural America?",
+          "digest": "Unable to repay wartime loans, over 600,000 families suffered farm bankruptcies during the 1920s. Rural banks folded too, wiping out local savings before the Wall Street Crash ever struck. Black sharecroppers in the…"
+        },
+        {
+          "step": 3,
+          "title": "Decline of Coal, Textiles & Railways",
+          "question": "Why did traditional coal, textiles, railways, and shipbuilding decline?",
+          "digest": "New fuels—oil, gas, and electricity—cut demand for traditional coal , throwing miners out of work and triggering bitter wage cuts and strikes. Older New England textiles suffered too as buyers switched to cheap rayon…"
+        },
+        {
+          "step": 4,
+          "title": "Unequal Wealth & Excluded Workers",
+          "question": "How did unequal wealth keep Black Americans and immigrants poor?",
+          "digest": "Beneath shiny adverts lay stark unequal wealth : the richest five per cent took one-third of national income. Two-fifths of families lived near poverty on barely $2,000 yearly. Racism and language barriers locked Black…"
+        },
+        {
+          "step": 5,
+          "title": "Native Americans & Forgotten Communities",
+          "question": "Why did Native Americans miss out on the 1920s boom?",
+          "digest": "Most Native Americans lived on poor, dry reservations stripped of rich hunting and farming lands decades earlier. Even after gaining US citizenship in 1924, families lacked schools, clean water, healthcare, and capital…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Iowa Wheat Farmer’s Letter on Falling Prices (1925)",
+          "provenance": "Adapted composite reflecting Midwestern farmers’ letters protesting falling crop prices and debt, mid-1920s.",
+          "summary": "Many banks foreclosed on family farms across Iowa, Kansas, and Oklahoma."
+        },
+        {
+          "letter": "B",
+          "title": "Appalachian Coal Miner’s Account (1925)",
+          "provenance": "Composite testimony reflecting falling coal wages and pit safety pressures in West Virginia, mid-1920s.",
+          "summary": "Bituminous coal wages tumbled throughout the 1920s, sparking violent Appalachian strikes."
+        },
+        {
+          "letter": "C",
+          "title": "Rural Farm Woman’s Laundry Chore (Archival Photo)",
+          "provenance": "Archival photograph of an African American woman washing laundry by hand in a zinc tub by oil lamp (Public Domain,…",
+          "summary": "Rural Farm Woman’s Laundry Chore (Archival Photo)"
+        },
+        {
+          "letter": "D",
+          "title": "US Income Distribution Summary (1929)",
+          "provenance": "Historical summary compiled from 1929 Brookings Institution income estimates.",
+          "summary": "The wealthiest 5 per cent earned roughly one-third of all American income."
+        },
+        {
+          "letter": "E",
+          "title": "Zitkala-Sa’s Warning on Reservation Poverty (1924)",
+          "provenance": "Adapted summary reflecting Lakota/Dakota reformer Zitkala-Sa’s advocacy exposing Indigenous neglect during the 1920s.",
+          "summary": "The 1928 Meriam Report later confirmed shocking poverty and disease rates across reservations."
+        }
+      ],
+      "vocab": [
+        "Overproduction",
+        "Falling crop prices",
+        "European competition",
+        "Farm bankruptcies",
+        "Traditional coal and textiles",
+        "Unequal wealth",
+        "Sharecroppers",
+        "Reservations",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Sacco & Vanzetti",
+        "Zitkala-Sa",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Dorothea Lange",
+        "Huey Long",
+        "Father Charles Coughlin",
+        "Francis Townsend",
+        "Eleanor Roosevelt",
+        "Langston Hughes",
+        "Marcus Garvey",
+        "Eliot Ness"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "KT 2.2: Prohibition, Speakeasies & Organised Crime",
+      "enquiry": "Why did Prohibition fail to stop drinking and end up fuelling organised crime?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that Prohibition failed completely and only made American society worse in the 1920s. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: Anti-Saloon League pamphlet (1923)",
+            "Source B: Chicago editorial on Capone (1929)"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about the impact of Prohibition on law and society in the 1920s? Explain your answer. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of Prohibition, speakeasies, and organised crime in the 1920s. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Eighteenth Amendment & Volstead Act",
+          "question": "Why did temperance groups introduce the 1920 alcohol ban?",
+          "digest": "Powerful religious temperance groups —led by the Anti-Saloon League and the Women’s Christian Temperance Union, or WCTU —blamed alcohol for poverty, street violence, and broken families. During the First World War,…"
+        },
+        {
+          "step": 2,
+          "title": "Bootleggers, Speakeasies & Moonshine",
+          "question": "How did bootleggers, speakeasies, and moonshine defeat the dry law?",
+          "digest": "Millions of ordinary Americans refused to stop drinking. Smugglers called bootleggers hauled Canadian whisky across vast borders and coastlines, while secret illegal bars called speakeasies opened behind locked doors…"
+        },
+        {
+          "step": 3,
+          "title": "Corrupt Police & Failure of Agents",
+          "question": "Why did corrupt police and Prohibition agents fail to enforce the ban?",
+          "digest": "Washington hired barely 1,500 to 3,000 poorly paid Prohibition agents to patrol 18,000 miles of borders, lakes, and coastlines against millions of thirsty drinkers. Bootleggers easily outran ageing patrol boats using…"
+        },
+        {
+          "step": 4,
+          "title": "Al Capone & Gang Warfare",
+          "question": "How did Al Capone profit from violent gang warfare?",
+          "digest": "In Chicago, ruthless gangster Al Capone built an empire worth $60 million a year controlling illegal breweries, speakeasies, gambling, and bribed city officials. Rival Italian and Irish gangs fought brutally in gang…"
+        },
+        {
+          "step": 5,
+          "title": "Capone Jailed & 1933 Repeal",
+          "question": "Why was the alcohol ban repealed in 1933?",
+          "digest": "Federal officers finally jailed Al Capone in 1931—not for murder, but for unpaid income tax. By then, the Great Depression had ruined budgets while gang violence shamed American law abroad. Campaigners argued legalising…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Seized Moonshine Still (1921)",
+          "provenance": "Archival photograph of an illegal moonshine still confiscated by Internal Revenue officers, 1921 (Public Domain).",
+          "summary": "Seized Moonshine Still (1921)"
+        },
+        {
+          "letter": "B",
+          "title": "Chicago Resident’s Letter on Bribery and Speakeasies (1927)",
+          "provenance": "Adapted testimony reflecting ordinary Chicago citizens’ frustration with gang bribery and crime, late 1920s.",
+          "summary": "Over 500 gang-related murders occurred in Chicago during the 1920s."
+        },
+        {
+          "letter": "C",
+          "title": "Chicago Police Raid on the Krazy Kat Speakeasy (1921)",
+          "provenance": "Archival photograph of police raiding the Krazy Kat speakeasy, 31 July 1921 (Public Domain).",
+          "summary": "Chicago Police Raid on the Krazy Kat Speakeasy (1921)"
+        },
+        {
+          "letter": "D",
+          "title": "Al Capone Police Mugshot & Record (1930)",
+          "provenance": "Chicago Detective Bureau photograph of gangster Al Capone, 1930 (Public Domain).",
+          "summary": "Al Capone Police Mugshot & Record (1930)"
+        },
+        {
+          "letter": "E",
+          "title": "Woman Campaigning for Repeal (1932)",
+          "provenance": "Adapted speech reflecting the Women’s Organization for National Prohibition Reform pushing repeal during the Depression.",
+          "summary": "Pauline Sabin’s women’s repeal group recruited over a million members."
+        }
+      ],
+      "vocab": [
+        "Eighteenth Amendment",
+        "Volstead Act",
+        "Temperance groups",
+        "Bootleggers",
+        "Speakeasies",
+        "Moonshine",
+        "Al Capone",
+        "St Valentine’s Day Massacre",
+        "Henry Ford",
+        "Bessie Smith",
+        "Sacco & Vanzetti",
+        "Zitkala-Sa",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Dorothea Lange",
+        "Huey Long",
+        "Father Charles Coughlin",
+        "Francis Townsend",
+        "Eleanor Roosevelt",
+        "Langston Hughes",
+        "Marcus Garvey",
+        "Eliot Ness",
+        "John Collier"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "KT 2.3: Red Scare, Ku Klux Klan & Immigration Quotas",
+      "enquiry": "What caused fierce intolerance toward immigrants, radicals, and Black Americans in the 1920s?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that immigration quotas and the Ku Klux Klan were caused mainly by fear of communism (the Red Scare). How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: Congressional speech backing 1924 quotas",
+            "Source B: Sacco–Vanzetti defence protest (1927)"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about the Red Scare and immigration quotas in 1920s America? Explain your answer. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of the Red Scare, Ku Klux Klan, and immigration quotas in the 1920s. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Red Scare, Palmer Raids & Sacco and Vanzetti",
+          "question": "How did the Red Scare and Palmer Raids lead to injustice?",
+          "digest": "After Russia’s 1917 revolution, fear of communism—the Red Scare —swept America during 1919 strikes and bombings. Attorney General Mitchell Palmer launched violent Palmer Raids , arresting thousands of suspected radicals…"
+        },
+        {
+          "step": 2,
+          "title": "Closing the Doors: 1921–24 Immigration Quotas",
+          "question": "How did the 1921–24 immigration quotas reshape who could enter America?",
+          "digest": "Ending centuries of open entry, Congress passed strict 1921–24 immigration quotas . The 1921 Emergency Quota Act capped newcomers at three per cent of each group’s 1910 US numbers. Then the 1924 National Origins Act…"
+        },
+        {
+          "step": 3,
+          "title": "Ku Klux Klan Revival",
+          "question": "Why did the Ku Klux Klan revive to five million members by 1925?",
+          "digest": "Glorified by the hit 1915 film The Birth of a Nation , the Ku Klux Klan revival exploded across small-town America. It swelled past four million members by 1925. Klan crowds marched openly down Washington’s Pennsylvania…"
+        },
+        {
+          "step": 4,
+          "title": "Jim Crow, Lynching & the Great Migration North",
+          "question": "Why did Jim Crow and lynching push the Great Migration north?",
+          "digest": "Southern states enforced ruthless Jim Crow segregation , trapping Black families in underfunded schools, separate buses, and barred voting booths while mob lynchings killed hundreds unpunished. Over one million Black…"
+        },
+        {
+          "step": 5,
+          "title": "The Monkey Trial (Scopes 1925)",
+          "question": "Why did the 1925 Monkey Trial divide religion versus science?",
+          "digest": "Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word. In the famous Monkey Trial ( Scopes 1925 ), teacher John Scopes broke the law to test freedom of teaching,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Bartolomeo Vanzetti & Nicola Sacco (1923)",
+          "provenance": "Archival photograph of Italian immigrant workers Bartolomeo Vanzetti and Nicola Sacco handcuffed in Dedham,…",
+          "summary": "Bartolomeo Vanzetti & Nicola Sacco (1923)"
+        },
+        {
+          "letter": "B",
+          "title": "Vanzetti’s Last Statement Before Execution (1927)",
+          "provenance": "Adapted extract from Bartolomeo Vanzetti’s courtroom statement before sentencing, April 1927.",
+          "summary": "Huge solidarity protests swept London, Paris, Rome, and New York."
+        },
+        {
+          "letter": "C",
+          "title": "Protest Against the 1924 Immigration Quota",
+          "provenance": "Adapted summary reflecting Jewish and Italian American protests against the National Origins Act, 1924.",
+          "summary": "Japanese and other Asian immigration was blocked completely under the same law."
+        },
+        {
+          "letter": "D",
+          "title": "Black Migrant’s Letter From Chicago (1922)",
+          "provenance": "Adapted composite reflecting letters published in the Chicago Defender encouraging Great Migration families north.",
+          "summary": "Over one million Black Americans moved north between 1915 and 1930."
+        },
+        {
+          "letter": "E",
+          "title": "Clarence Darrow & Bryan Clash at Dayton (1925)",
+          "provenance": "Adapted summary of courtroom testimony during the Scopes Monkey Trial, Tennessee, July 1925.",
+          "summary": "Tennessee’s anti-evolution law remained formally on the books until 1967."
+        }
+      ],
+      "vocab": [
+        "Red Scare",
+        "Palmer Raids",
+        "Sacco and Vanzetti",
+        "Immigration quotas",
+        "Ku Klux Klan",
+        "Jim Crow segregation",
+        "Lynching",
+        "Monkey Trial",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Sacco & Vanzetti",
+        "Zitkala-Sa",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Dorothea Lange",
+        "Huey Long",
+        "Father Charles Coughlin",
+        "Francis Townsend",
+        "Eleanor Roosevelt",
+        "Langston Hughes",
+        "Marcus Garvey",
+        "Eliot Ness"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "KT 3.1: Wall Street Crash: Causes & Immediate Effects (1929)",
+      "enquiry": "What caused the 1929 Wall Street Crash, and why did it wreck banks so fast?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that reckless share speculation alone caused the Wall Street Crash and Depression. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: Broker memoir blaming blind borrowing",
+            "Source B: Senate inquiry on overproduction"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about the causes of the Wall Street Crash in October 1929? Explain your answer. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of the causes and immediate effects of the Wall Street Crash (1929). [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Overproduction & Falling Farm Incomes",
+          "question": "How did overproduction and falling farm incomes weaken the US economy?",
+          "digest": "Long before October 1929, serious long-term weaknesses hid beneath America’s boom. Factories kept turning out more cars, radios, and fridges than ordinary families could afford to keep buying. That overproduction left…"
+        },
+        {
+          "step": 2,
+          "title": "Speculation Fever & Buying on the Margin",
+          "question": "Why did speculation fever and buying on the margin inflate share prices?",
+          "digest": "Millions of ordinary savers caught speculation fever —buying company shares purely to resell them quickly for easy profit. Newspapers celebrated stories of clerks and barbers doubling their money within weeks, pushing…"
+        },
+        {
+          "step": 3,
+          "title": "Uneven Trade & Global Warning Signs",
+          "question": "Why did weak exports and European tariff walls worry investors in 1929?",
+          "digest": "Car sales dipped in mid-1929 once most middle-class homes already owned a vehicle. Meanwhile, harsh European tariff walls blocked American grain and steel, leaving company profits much thinner than Wall Street tickers…"
+        },
+        {
+          "step": 4,
+          "title": "Black Thursday & Black Tuesday",
+          "question": "What happened on Black Thursday and Black Tuesday in October 1929?",
+          "digest": "On Black Thursday , 24 October 1929, frantic traders dumped nearly thirteen million shares on Wall Street. Major bankers briefly pooled cash to buy stocks and steady nerves, yet fear flared again once the weekend…"
+        },
+        {
+          "step": 5,
+          "title": "Instant Collapse of Fortunes",
+          "question": "How did the instant collapse of fortunes destroy banks and confidence?",
+          "digest": "The instant collapse of fortunes wiped out thirty billion dollars in market value within weeks. Ordinary margin buyers still owed brokers massive loans for shares now worth pennies, losing homes, cars, and lifetime…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Economist Warning Against Overproduction (Spring 1929)",
+          "provenance": "Summary of independent economic bulletins noting sluggish wages and stacked retail inventories, 1929.",
+          "summary": "Almost 42 per cent of US families lived below modest comfort levels in 1929."
+        },
+        {
+          "letter": "B",
+          "title": "New York Secretary’s Diary on Margin Buying (1929)",
+          "provenance": "Composite testimony reflecting clerical workers investing savings on margin prior to October 1929.",
+          "summary": "Many middle-income Americans treated shares like guaranteed savings accounts."
+        },
+        {
+          "letter": "C",
+          "title": "Commerce Secretary & President Herbert Hoover (Archival Portrait)",
+          "provenance": "Official portrait of President Herbert Hoover, who entered office in March 1929 months before the crash (Public Domain).",
+          "summary": "Commerce Secretary & President Herbert Hoover (Archival Portrait)"
+        },
+        {
+          "letter": "D",
+          "title": "Trading Floor Clerk on Black Tuesday (29 October 1929)",
+          "provenance": "Composite eyewitness account describing panic selling on the New York Stock Exchange, 29 October 1929.",
+          "summary": "By midday on Black Tuesday, prices of giants like General Electric had plunged sharply."
+        },
+        {
+          "letter": "E",
+          "title": "Small-Town Widow Losing Bank Deposits (December 1929)",
+          "provenance": "Composite rural account capturing how Wall Street losses destroyed local savers who never bought shares.",
+          "summary": "Federal deposit insurance did not exist until 1933."
+        }
+      ],
+      "vocab": [
+        "Overproduction",
+        "Speculation fever",
+        "Buying on the margin",
+        "Inflated share prices",
+        "Black Thursday",
+        "Black Tuesday",
+        "Panic selling",
+        "European tariff walls",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Sacco & Vanzetti",
+        "Zitkala-Sa",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Dorothea Lange",
+        "Huey Long",
+        "Father Charles Coughlin",
+        "Francis Townsend",
+        "Eleanor Roosevelt",
+        "Langston Hughes",
+        "Marcus Garvey",
+        "Eliot Ness"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "KT 3.2: Unemployment, Hoovervilles & the Dust Bowl",
+      "enquiry": "How did mass unemployment, Hoovervilles, and the Dust Bowl devastate ordinary Americans?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that local charities and communities kept suffering under control during the Depression, 1929–33. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: Seattle social worker on Hoovervilles (1932)",
+            "Source B: Town editor praising local charity (1931)"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about everyday suffering and Hoovervilles during the Depression, 1929–33? Explain your answer. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of unemployment and Hoovervilles during the Depression, 1929–33. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Bank Collapses & Wiped-Out Savings",
+          "question": "How did bank collapses and factory closures leave 12 million unemployed?",
+          "digest": "Between 1929 and 1933, over five thousand bank collapses swept America. With no government insurance guarding deposits, wiped-out savings left cautious pensioners and working families penniless overnight. Terrified…"
+        },
+        {
+          "step": 2,
+          "title": "Breadlines, Hoovervilles & Rising Poverty",
+          "question": "Why did breadlines, Hoovervilles, and hobos appear across American cities?",
+          "digest": "With federal welfare almost absent, desperate families queued in freezing breadlines run by churches and local charities. Thousands lost mortgaged homes and packed into scrap-wood shanty towns called Hoovervilles…"
+        },
+        {
+          "step": 3,
+          "title": "Hardship for Black Workers & Women",
+          "question": "Why did rising family poverty hit Black workers and women especially hard?",
+          "digest": "Discrimination sharpened every blow. Black workers were often “last hired, first fired,” pushing Black urban unemployment roughly double the white rate. In the South, plummeting cotton prices crushed sharecroppers…"
+        },
+        {
+          "step": 4,
+          "title": "Dust Bowl Drought on the Great Plains",
+          "question": "How did the Dust Bowl drought devastate the Great Plains?",
+          "digest": "Years of careless deep ploughing during the 1920s stripped wild grasses holding prairie topsoil together. When severe Dust Bowl drought struck the Great Plains from 1931, blistering winds whipped dry earth into towering…"
+        },
+        {
+          "step": 5,
+          "title": "Okie Migration to California",
+          "question": "Why did Okie migration to California bring disappointment for many?",
+          "digest": "Nearly three million ruined residents abandoned the parched Plains—many from Oklahoma, earning the nickname “Okies”. This massive Okie migration to California jammed Route 66 with rattling trucks piled high with…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Relief Bureau Survey of Unemployment (Early 1933)",
+          "provenance": "Summary of national labour figures compiled at the low point of the Great Depression, March 1933.",
+          "summary": "Industrial cities like Detroit and Cleveland saw joblessness exceed forty per cent."
+        },
+        {
+          "letter": "B",
+          "title": "Mother in a Chicago Breadline (1932)",
+          "provenance": "Composite account reflecting families relying on church soup kitchens during the Depression.",
+          "summary": "Many cities ran out of local charity funds by late 1931."
+        },
+        {
+          "letter": "C",
+          "title": "Black Sharecropper in Mississippi (1933)",
+          "provenance": "Composite testimony highlighting racial inequality inside the southern agricultural crash.",
+          "summary": "Southern relief committees frequently gave smaller rations to Black households."
+        },
+        {
+          "letter": "D",
+          "title": "1935 Archival Photograph of Dust Bowl Refugees",
+          "provenance": "FSA archival photograph showing Oklahoma Dust Bowl refugees camping beside packed belongings in California, 1935…",
+          "summary": "1935 Archival Photograph of Dust Bowl Refugees"
+        },
+        {
+          "letter": "E",
+          "title": "Oklahoma Tenant Farmer Leaving on Route 66 (1935)",
+          "provenance": "Composite testimony reflecting Dust Bowl families migrating west after bank foreclosures.",
+          "summary": "Over 300,000 migrants entered California during the 1930s."
+        }
+      ],
+      "vocab": [
+        "Bank collapses",
+        "12 million unemployed",
+        "Breadlines",
+        "Hoovervilles",
+        "Hobos",
+        "Dust Bowl drought",
+        "Great Plains",
+        "Okie migration",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Sacco & Vanzetti",
+        "Zitkala-Sa",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Dorothea Lange",
+        "Huey Long",
+        "Father Charles Coughlin",
+        "Francis Townsend",
+        "Eleanor Roosevelt",
+        "Langston Hughes",
+        "Marcus Garvey",
+        "Eliot Ness"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "KT 3.3: Hoover, Bonus Marchers & the 1932 Election",
+      "enquiry": "Why did Franklin D. Roosevelt defeat Herbert Hoover so decisively in November 1932?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that Hoover lost the 1932 election purely because of his treatment of the Bonus Marchers. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: Democratic flyer blaming tear gas",
+            "Source B: Republican review citing dams and loans"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about Hoover’s response to the Bonus Marchers and 1932 election? Explain your answer. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of the Bonus Marchers and the 1932 election in the USA. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Rugged Individualism & Voluntary Relief",
+          "question": "Why did Hoover’s rugged individualism limit voluntary relief early on?",
+          "digest": "President Hoover’s rugged individualism argued that federal handouts destroyed self-reliance and weakened national character. Insisting prosperity sat “just around the corner,” he relied on voluntary relief —asking…"
+        },
+        {
+          "step": 2,
+          "title": "Smoot-Hawley Tariff Backlash",
+          "question": "How did the Smoot-Hawley tariff backlash worsen global trade?",
+          "digest": "In 1930, Hoover signed the Smoot-Hawley tariff , raising US taxes on foreign imports to record highs to protect domestic factories and farms. Over a thousand economists begged him to veto the bill. The fierce…"
+        },
+        {
+          "step": 3,
+          "title": "RFC Loans & the Hoover Dam",
+          "question": "What did the Reconstruction Finance Corporation and Hoover Dam attempt to achieve?",
+          "digest": "Late in his term, Hoover launched the Reconstruction Finance Corporation (RFC), lending two billion dollars to rescue failing banks, railroads, and big businesses. He hoped helping firms at the top would trickle jobs…"
+        },
+        {
+          "step": 4,
+          "title": "Bonus Army March & MacArthur Crackdown",
+          "question": "Why did the Bonus Army march and MacArthur crackdown shock America?",
+          "digest": "In summer 1932, twenty thousand First World War veterans staged the Bonus Army march on Washington D.C. Families camped peacefully demanding early payment of war bonuses promised for 1945. When Congress refused,…"
+        },
+        {
+          "step": 5,
+          "title": "FDR’s Landslide Election Victory",
+          "question": "Why did Franklin Roosevelt win a landslide victory in 1932?",
+          "digest": "Democrat Franklin D. Roosevelt promised a bold “New Deal” for the forgotten man in 1932—active federal help, jobs, and real regulation of banks. Warm, confident, and tireless on whistle-stop trains, he radiated hope…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Hoover’s Defence of Rugged Individualism (1931)",
+          "provenance": "Summary of President Hoover’s public statements defending voluntary charity over federal dole, 1931.",
+          "summary": "Hoover believed Congress should protect balanced budgets rather than borrow heavily for welfare."
+        },
+        {
+          "letter": "B",
+          "title": "Economists’ Open Letter on Smoot-Hawley (May 1930)",
+          "provenance": "Summary of the petition signed by over 1,000 US economists warning against the Smoot-Hawley Tariff.",
+          "summary": "Global trade fell dramatically between 1929 and 1933 after foreign nations struck back."
+        },
+        {
+          "letter": "C",
+          "title": "Crowds Outside the American Union Bank (1930)",
+          "provenance": "Archival photograph of crowds outside the American Union Bank during the bank-failure crisis (Public Domain).",
+          "summary": "Crowds Outside the American Union Bank (1930)"
+        },
+        {
+          "letter": "D",
+          "title": "First World War Veteran at Anacostia Camp (July 1932)",
+          "provenance": "Composite testimony reflecting veterans displaced by the Bonus Army crackdown, July 1932.",
+          "summary": "Many newspapers printed dramatic photographs of burning veteran tents against the Capitol dome."
+        },
+        {
+          "letter": "E",
+          "title": "Democratic Voter Leaving a 1932 Rally",
+          "provenance": "Composite account explaining why former Republicans switched to Roosevelt in November 1932.",
+          "summary": "Roosevelt’s campaign song was “Happy Days Are Here Again.”"
+        }
+      ],
+      "vocab": [
+        "Voluntary relief",
+        "Too-little-too-late",
+        "Reconstruction Finance Corporation",
+        "Hoover Dam",
+        "Smoot-Hawley tariff",
+        "Bonus Army march",
+        "MacArthur crackdown",
+        "Landslide victory",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Sacco & Vanzetti",
+        "Zitkala-Sa",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Dorothea Lange",
+        "Huey Long",
+        "Father Charles Coughlin",
+        "Francis Townsend",
+        "Eleanor Roosevelt",
+        "Langston Hughes",
+        "Marcus Garvey",
+        "Eliot Ness"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "KT 4.1: Hundred Days & First New Deal (AAA, CCC, NRA, TVA)",
+      "enquiry": "How did Roosevelt’s Hundred Days and alphabet agencies restore hope in 1933–34?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that the Hundred Days and First New Deal (AAA, CCC, NRA, TVA) achieved clear success across America. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: New Deal report praising CCC and TVA",
+            "Source B: Tenant farmer attacking AAA evictions"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about First New Deal alphabet agencies (AAA, CCC, NRA, TVA)? Explain your answer. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of the Hundred Days and alphabet agencies (AAA, CCC, NRA, TVA). [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Fireside Chats & Emergency Banking Act",
+          "question": "How did Roosevelt’s fireside chats and Bank Holiday restore trust?",
+          "digest": "Telling fearful Americans they had nothing to fear but fear itself, Franklin D. Roosevelt immediately closed every US bank for a four-day Bank Holiday . Congress rushed through the Emergency Banking Act so inspectors…"
+        },
+        {
+          "step": 2,
+          "title": "CCC & AAA: Work & Farm Rescue",
+          "question": "How did the Alphabet Agencies CCC and AAA tackle youth and farm crisis?",
+          "digest": "To combat mass despair, FDR launched famous Alphabet Agencies . The Civilian Conservation Corps ( CCC ) gave three million jobless young men outdoor work planting trees, cutting fire trails, and building parks. Recruits…"
+        },
+        {
+          "step": 3,
+          "title": "NRA Codes & PWA Public Building",
+          "question": "How did the NRA and PWA aim to revive industry and construction?",
+          "digest": "The National Recovery Administration (NRA) set fair prices, maximum hours, minimum wages, and outlawed child labour. Over two million firms obeying its codes proudly displayed a bright Blue Eagle emblem under the slogan…"
+        },
+        {
+          "step": 4,
+          "title": "The Tennessee Valley Authority (TVA)",
+          "question": "Why was the Tennessee Valley Authority (TVA) praised across seven states?",
+          "digest": "Covering seven poverty-stricken states ruined by floods and barren farms, the Tennessee Valley Authority (TVA) built twenty-one giant hydroelectric dams. Dams tamed deadly floods, stopped soil erosion, and strung cheap…"
+        },
+        {
+          "step": 5,
+          "title": "Relief, Recovery & Reform Aims",
+          "question": "How did relief, recovery, and reform help millions find temporary work?",
+          "digest": "Together, the Hundred Days balanced three aims: relief, recovery, and reform . Urgent relief fed the hungry while helping millions find temporary work quickly. Recovery pumped money into shops and farms. Reform guarded…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Roosevelt’s First Fireside Chat (12 March 1933)",
+          "provenance": "Adapted excerpt from President Roosevelt’s national radio address reassuring depositors, March 1933.",
+          "summary": "Over sixty million Americans listened around living-room radios."
+        },
+        {
+          "letter": "B",
+          "title": "CCC Recruit Writing Home to Ohio (1934)",
+          "provenance": "Composite letter reflecting young men sending monthly wages home from Civilian Conservation Corps camps.",
+          "summary": "Most CCC camps remained racially segregated despite enrolling over 250,000 Black youths."
+        },
+        {
+          "letter": "C",
+          "title": "Sharecropper Family on the AAA (1934)",
+          "provenance": "Composite southern account exposing an unintended flaw inside Agricultural Adjustment Act payments.",
+          "summary": "Roughly 200,000 tenant farmers lost cabins and plots during the 1930s."
+        },
+        {
+          "letter": "D",
+          "title": "NRA Blue Eagle Emblem (1933)",
+          "provenance": "Stamped National Recovery Administration emblem reading “NRA MEMBER / U.S. / WE DO OUR PART” (Public Domain).",
+          "summary": "NRA Blue Eagle Emblem (1933)"
+        },
+        {
+          "letter": "E",
+          "title": "Tennessee Valley Farmer on Electric Light (1936)",
+          "provenance": "Composite account reflecting households connected to TVA hydroelectric power for the first time.",
+          "summary": "Before the TVA, nine out of ten rural homes in the valley had zero electricity."
+        }
+      ],
+      "vocab": [
+        "Fireside chats",
+        "Bank Holiday",
+        "Emergency Banking Act",
+        "CCC",
+        "AAA",
+        "NRA",
+        "PWA",
+        "Tennessee Valley Authority",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Sacco & Vanzetti",
+        "Zitkala-Sa",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Dorothea Lange",
+        "Huey Long",
+        "Father Charles Coughlin",
+        "Francis Townsend",
+        "Eleanor Roosevelt",
+        "Langston Hughes",
+        "Marcus Garvey",
+        "Eliot Ness"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "KT 4.2: Second New Deal, Unions, 1937 Recession & WWII (1935–41)",
+      "enquiry": "How far did the WPA, Social Security Act, and Second New Deal end the Great Depression?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that the WPA and Social Security Act achieved full economic recovery before 1941. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer. [16 marks]",
+          "stimulus": [
+            "Source A: Supporter pamphlet on WPA and Social Security",
+            "Source B: Economic historian summary on 1937 slump and wartime orders"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about the WPA, Social Security Act, and New Deal recovery by 1941? Explain your answer. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of the WPA, Social Security Act, and recovery under the Second New Deal. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Job Gains vs 1937 Recession & Slow Farms",
+          "question": "Why did the 1937 recession and slow farm recovery limit job gains?",
+          "digest": "Launching the 1935 Second New Deal , Roosevelt created the WPA hiring eight million workers on roads, schools, and arts—plus the NYA funding student jobs keeping youths in school. The Wagner Act protected trade unions,…"
+        },
+        {
+          "step": 2,
+          "title": "Women & African Americans: Mixed Impact",
+          "question": "What mixed impact did relief agencies have on women and African Americans?",
+          "digest": "For women , breakthroughs stood beside stubborn barriers. Frances Perkins became America’s first female Cabinet minister and Eleanor Roosevelt championed equal dignity, yet relief agencies hired men first and NRA codes…"
+        },
+        {
+          "step": 3,
+          "title": "Native Americans & Industrial Unions",
+          "question": "How did the New Deal affect Native Americans and industrial unions?",
+          "digest": "Commissioner John Collier’s 1934 Indian Reorganization Act ended forced allotment and encouraged Native Americans to revive tribal councils, languages, and schools—widely called the “Indian New Deal”. Yet acute…"
+        },
+        {
+          "step": 4,
+          "title": "Lend-Lease & Wartime Factory Orders",
+          "question": "How did Lend-Lease and war production transform US factories by 1941?",
+          "digest": "When war erupted in Europe in 1939, British and French orders immediately reopened idle US steel mills and aircraft lines. By March 1941, Roosevelt’s Lend-Lease Act sent billions in ships, tanks, and food to Allies…"
+        },
+        {
+          "step": 5,
+          "title": "Second World War Ends the Depression",
+          "question": "Why did the Second World War finally end the Great Depression?",
+          "digest": "On 7 December 1941, Japan bombed Pearl Harbor, pulling the United States directly into the Second World War . Total mobilisation erased every remaining trace of unemployment—absorbing idle workers into armed forces,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "US Unemployment Statistics (1929–1941)",
+          "provenance": "Summary of official US Bureau of Labor Statistics unemployment estimates, 1929–1941.",
+          "summary": "The 1937 recession briefly reversed four years of steady job recovery."
+        },
+        {
+          "letter": "B",
+          "title": "Mary McLeod Bethune on Black New Deal Gains (1936)",
+          "provenance": "Composite summary reflecting views of educator Mary McLeod Bethune, adviser in FDR’s informal “Black Cabinet.”",
+          "summary": "Over seventy per cent of northern Black voters backed FDR by 1936."
+        },
+        {
+          "letter": "C",
+          "title": "Female Office Worker on Lower NRA Codes (1934)",
+          "provenance": "Composite testimony reflecting women facing lower minimum wages inside New Deal codes.",
+          "summary": "Women gained roughly 25 per cent of WPA clerical roles yet few top building positions."
+        },
+        {
+          "letter": "D",
+          "title": "Navajo Council Member on the Indian New Deal (1936)",
+          "provenance": "Composite reflection capturing mixed Indigenous views on John Collier’s 1934 reforms.",
+          "summary": "Roughly two-thirds of tribes voted to accept the Act; several, including the Navajo, voted no over herd reductions."
+        },
+        {
+          "letter": "E",
+          "title": "Roosevelt’s “Arsenal of Democracy” Speech (December 1940)",
+          "provenance": "Adapted excerpt from FDR’s fireside chat urging rapid US industrial support for Britain, 29 December 1940.",
+          "summary": "Congress passed the Lend-Lease Act less than three months later in March 1941."
+        }
+      ],
+      "vocab": [
+        "1937 recession",
+        "Slow farm recovery",
+        "Indian Reorganization Act",
+        "Industrial unions",
+        "Lend-Lease",
+        "War production",
+        "Second World War",
+        "Social Security Act",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Sacco & Vanzetti",
+        "Zitkala-Sa",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Dorothea Lange",
+        "Huey Long",
+        "Father Charles Coughlin",
+        "Francis Townsend",
+        "Eleanor Roosevelt",
+        "Langston Hughes",
+        "Marcus Garvey",
+        "Eliot Ness"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "KT 5.1: Opposition & Limits: Critics & Supreme Court (1934–37)",
+      "enquiry": "Who posed the biggest threat to Roosevelt’s New Deal between 1934 and 1937?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Extract C suggests that the Supreme Court posed a greater threat to the New Deal than Huey Long, Father Coughlin, and Francis Townsend. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your…",
+          "stimulus": [
+            "Source A: Liberty League praising the Supreme Court",
+            "Source B: Townsend & Long populist rally speech"
+          ]
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "How far does Source B support the evidence of Source A about opposition to the New Deal from the Supreme Court and critics? Explain your answer. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "6 marks",
+          "prompt": "Describe two features of opposition to the New Deal from the Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend. [6 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "WPA Jobs, Wagner Act & Social Security",
+          "question": "Why did the American Liberty League attack Roosevelt’s spending and taxes?",
+          "digest": "Powerful right-wing critics fiercely opposed Roosevelt’s sweeping federal expansion. Conservative Republicans and wealthy industrialists inside the American Liberty League condemned higher taxes on corporations and rich…"
+        },
+        {
+          "step": 2,
+          "title": "Trade Unions & the Flint Sit-Down Strike",
+          "question": "Why did Huey Long’s Share Our Wealth movement alarm Roosevelt?",
+          "digest": "From the opposite side, radical critics argued the New Deal did far too little for starving families. Flamboyant Louisiana Senator Huey Long launched “Share Our Wealth” , promising to cap huge fortunes through taxes to…"
+        },
+        {
+          "step": 3,
+          "title": "Opposition from Republicans & Big Business",
+          "question": "How did Father Coughlin and Dr Francis Townsend challenge Roosevelt?",
+          "digest": "Equally forceful radio opposition came from Catholic priest Father Coughlin , broadcasting fiery weekly sermons to thirty million anxious listeners. Initially backing Roosevelt in 1933, Coughlin turned sharply hostile,…"
+        },
+        {
+          "step": 4,
+          "title": "Huey Long & Father Coughlin",
+          "question": "Why did the Supreme Court strike down the NRA and AAA?",
+          "digest": "Roosevelt’s sharpest institutional opposition came from nine conservative justices atop the Supreme Court . In May 1935’s famous Schechter case (the “Sick Chicken” case), justices unanimously ruled the NRA…"
+        },
+        {
+          "step": 5,
+          "title": "Supreme Court & Court-Packing Plan",
+          "question": "Why did Congress defeat Roosevelt’s 1937 court-packing plan?",
+          "digest": "In February 1937, Roosevelt floated his controversial court-packing plan , asking Congress to add one new younger judge for every Supreme Court justice over age seventy—up to six seats. Even loyal Democrats and ordinary…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Retired Widow Receiving Early Social Security (1940)",
+          "provenance": "Composite account reflecting early beneficiaries of the 1935 Social Security Act.",
+          "summary": "Crucial gaps persisted: domestic workers and farm labourers—disproportionately Black and female—were excluded initially."
+        },
+        {
+          "letter": "B",
+          "title": "Flint Sit-Down Striker on the Wagner Act (1937)",
+          "provenance": "Composite testimony reflecting General Motors car workers occupying Fisher Body Plant No. 1 during the 44-day Flint…",
+          "summary": "After 44 days, General Motors recognised the United Auto Workers—spurring union rolls past eight million."
+        },
+        {
+          "letter": "C",
+          "title": "American Liberty League Critique (1935)",
+          "provenance": "Summary of conservative big business arguments opposing Second New Deal taxes and the Wagner Act.",
+          "summary": "Despite Liberty League attacks, FDR swept 46 of 48 states in November 1936."
+        },
+        {
+          "letter": "D",
+          "title": "Huey Long’s “Share Our Wealth” Appeal (1935)",
+          "provenance": "Adapted excerpt from Senator Huey Long’s national radio broadcast, early 1935.",
+          "summary": "Over seven million Americans joined Share Our Wealth clubs before Long’s assassination."
+        },
+        {
+          "letter": "E",
+          "title": "Supreme Court Ruling on the Schechter Case (May 1935)",
+          "provenance": "Summary of the unanimous 9–0 Supreme Court decision striking down the NRA.",
+          "summary": "The Schechter brothers ran a tiny Brooklyn poultry business accused of selling an unhealthy chicken."
+        }
+      ],
+      "vocab": [
+        "WPA",
+        "Wagner Act",
+        "Social Security Act",
+        "Huey Long",
+        "Father Coughlin",
+        "Schechter case",
+        "Court-packing plan",
+        "American Liberty League",
+        "Henry Ford",
+        "Bessie Smith",
+        "Al Capone",
+        "Sacco & Vanzetti",
+        "Zitkala-Sa",
+        "Herbert Hoover",
+        "Franklin D. Roosevelt",
+        "Frances Perkins",
+        "Mary McLeod Bethune",
+        "Dorothea Lange",
+        "Father Charles Coughlin",
+        "Francis Townsend",
+        "Eleanor Roosevelt",
+        "Langston Hughes",
+        "Marcus Garvey",
+        "Eliot Ness",
+        "John Collier"
+      ]
+    }
+  ]
+}

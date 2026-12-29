@@ -13,14 +13,17 @@
       "targetPrompts": [
         {
           "id": "ep_3",
-          "tariff": "12 marks (0 SPaG)",
+          "tariff": "12 marks",
           "prompt": "Q6. Which of the following was the more important reason for the 1920s economic ‘boom’: • mass production and the motor industry • Republican government policies? Explain your answer with reference to both bullet points. [12 marks]",
-          "stimulus": []
+          "stimulus": [
+            "mass production and the motor industry",
+            "Republican government policies"
+          ]
         },
         {
           "id": "ep_2",
           "tariff": "8 marks",
-          "prompt": "Q5. In what ways were the lives of Americans affected by the 1920s economic ‘boom’? [8 marks]",
+          "prompt": "Q5. In what ways were the lives of Americans affected by the 1920s economic ‘boom’? Explain your answer. [8 marks]",
           "stimulus": []
         },
         {
@@ -59,27 +62,27 @@
           "step": 5,
           "title": "Deepening Inequalities of Wealth Across America",
           "question": "How deep were inequalities of wealth across the United States by 1929?",
-          "digest": "By 1929, glaring inequalities of wealth split the United States into two separate nations. While corporate profits jumped over sixty per cent, average industrial wages crept up far more slowly. The richest five per cent…"
+          "digest": "By 1929, uneven prosperity of the boom and glaring inequalities of wealth (alongside agricultural problems) split the United States into two separate nations. While corporate profits jumped over sixty per cent, average…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Sears, Roebuck & Co. \"Honor Bilt Modern Homes\" Catalogue (1922)",
-          "provenance": "Front cover of Sears, Roebuck and Co. \"Honor Bilt Modern Homes\" catalogue, Chicago, 1922.",
-          "summary": "Sears, Roebuck and Co. mail-order catalogue cover (1922), selling kit homes and consumer appliances nationwide via instalment credit (Public Domain)."
-        },
-        {
-          "letter": "B",
-          "title": "Source B: Henry Ford Explains the Moving Assembly Line (1922)",
+          "title": "Source A: Henry Ford Explains the Moving Assembly Line (1922)",
           "provenance": "Adapted from Henry Ford’s industrial memoir \"My Life and Work\", published in 1922.",
           "summary": "Ford’s Highland Park and River Rouge plants employed over 100,000 workers and spurred demand for 20% of US steel and 80% of rubber by 1929."
         },
         {
+          "letter": "B",
+          "title": "Source B: Sears, Roebuck & Co. \"Honor Bilt Modern Homes\" Catalogue (1922)",
+          "provenance": "Front cover of Sears, Roebuck and Co. \"Honor Bilt Modern Homes\" catalogue, Chicago, 1922.",
+          "summary": "Sears, Roebuck and Co. mail-order catalogue cover (1922), selling kit homes and consumer appliances nationwide via instalment credit (Public Domain)."
+        },
+        {
           "letter": "C",
-          "title": "Source C: Young Coal Mine Drivers Underground in West Virginia",
-          "provenance": "Documentary photograph by National Child Labor Committee investigator Lewis W. Hine, West Virginia.",
-          "summary": "Lewis Hine photograph of young pit-mule drivers in West Virginia coal mines, an old industry battered by 1920s wage cuts and oil rivalry (LOC, Public Domain)."
+          "title": "Source C: A Kansas Wheat Farmer Describes Hard Times (1927)",
+          "provenance": "Adapted from testimony given by a Midwest grain grower to a US Senate agriculture committee, 1927.",
+          "summary": "President Calvin Coolidge twice vetoed the McNary-Haugen farm relief bill in 1927 and 1928 on laissez-faire grounds, leaving rural poverty unresolved before 1929."
         },
         {
           "letter": "D",
@@ -89,9 +92,9 @@
         },
         {
           "letter": "E",
-          "title": "Source E: A Kansas Wheat Farmer Describes Hard Times (1927)",
-          "provenance": "Adapted from testimony given by a Midwest grain grower to a US Senate agriculture committee, 1927.",
-          "summary": "President Calvin Coolidge twice vetoed the McNary-Haugen farm relief bill in 1927 and 1928 on laissez-faire grounds, leaving rural poverty unresolved before 1929."
+          "title": "Source E: Young Coal Mine Drivers Underground in West Virginia",
+          "provenance": "Documentary photograph by National Child Labor Committee investigator Lewis W. Hine, West Virginia.",
+          "summary": "Lewis Hine photograph of young pit-mule drivers in West Virginia coal mines, an old industry battered by 1920s wage cuts and oil rivalry (LOC, Public Domain)."
         }
       ],
       "vocab": [
@@ -131,9 +134,12 @@
       "targetPrompts": [
         {
           "id": "ep_5",
-          "tariff": "12 marks (0 SPaG)",
+          "tariff": "12 marks",
           "prompt": "Q6. Which of the following was more important in changing the lives of American women in the 1920s: • new jobs and the vote • the ‘flapper’ lifestyle and popular culture? Explain your answer with reference to both bullet points. [12 marks]",
-          "stimulus": []
+          "stimulus": [
+            "new jobs and the vote",
+            "the ‘flapper’ lifestyle and popular culture"
+          ]
         },
         {
           "id": "ep_3",
@@ -183,15 +189,15 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: King Oliver & Louis Armstrong Radio Broadcast Poster (1924)",
-          "provenance": "Newspaper radio programme notice for Station WGAZ, April 1924.",
-          "summary": "1924 newspaper notice promoting a live radio broadcast by Black jazz pioneers King Oliver and Louis Armstrong (Public Domain)."
+          "title": "Source A: Earle Theatre Marquee in Washington, D.C.",
+          "provenance": "Historic American Buildings Survey photograph of the Earle Theatre, Washington, D.C.",
+          "summary": "Warner Bros. Earle Theatre, one of the grand \"picture palaces\" built in American cities during the 1920s cinema boom (HABS/LOC, Public Domain)."
         },
         {
           "letter": "B",
-          "title": "Source B: Earle Theatre Marquee in Washington, D.C.",
-          "provenance": "Historic American Buildings Survey photograph of the Earle Theatre, Washington, D.C.",
-          "summary": "Warner Bros. Earle Theatre, one of the grand \"picture palaces\" built in American cities during the 1920s cinema boom (HABS/LOC, Public Domain)."
+          "title": "Source B: King Oliver & The Armstrongs Radio Broadcast Newspaper Notice (1924)",
+          "provenance": "Newspaper radio programme notice for Station WGAZ, April 1924.",
+          "summary": "1924 newspaper notice promoting a live radio broadcast by Black jazz pioneers King Oliver and Louis Armstrong (Public Domain)."
         },
         {
           "letter": "C",
@@ -249,14 +255,17 @@
       "targetPrompts": [
         {
           "id": "ep_3",
-          "tariff": "12 marks (0 SPaG)",
-          "prompt": "Q6. Which of the following was the more important reason why Prohibition failed in the United States: • the rise of organised crime and corruption • the lack of public support and weak enforcement? Explain your answer with reference to both bullet points. [12…",
-          "stimulus": []
+          "tariff": "12 marks",
+          "prompt": "Q6. Which of the following was the more important reason why Prohibition failed in America: • the rise of organised crime and corruption • the lack of public support and weak enforcement? Explain your answer with reference to both bullet points. [12 marks]",
+          "stimulus": [
+            "the rise of organised crime and corruption",
+            "the lack of public support and weak enforcement"
+          ]
         },
         {
           "id": "ep_2",
           "tariff": "8 marks",
-          "prompt": "Q5. In what ways was American society affected by Prohibition between 1920 and 1933? [8 marks]",
+          "prompt": "Q5. In what ways was American society affected by Prohibition between 1920 and 1933? Explain your answer. [8 marks]",
           "stimulus": []
         },
         {
@@ -367,9 +376,12 @@
       "targetPrompts": [
         {
           "id": "ep_5",
-          "tariff": "12 marks (0 SPaG)",
-          "prompt": "Q6. Which of the following was the more important cause of intolerance in 1920s America: • fear of communism and immigration (the Red Scare) • racism and white supremacy (Jim Crow and the Ku Klux Klan)? Explain your answer with reference to both bullet…",
-          "stimulus": []
+          "tariff": "12 marks",
+          "prompt": "Q6. Which of the following was the more important cause of intolerance in 1920s America: • fear of communism and immigration during the Red Scare • racism and white supremacy through Jim Crow laws and the Ku Klux Klan? Explain your answer with reference to…",
+          "stimulus": [
+            "fear of communism and immigration (the Red Scare)",
+            "racism and white supremacy (Jim Crow and the Ku Klux Klan)"
+          ]
         },
         {
           "id": "ep_3",
@@ -420,7 +432,7 @@
         {
           "letter": "A",
           "title": "Source A: \"The Only Way to Handle It\" Immigration Quota Cartoon (1921)",
-          "provenance": "Cartoon by Hallhan in the Providence Evening Bulletin, reprinted in The Literary Digest, 7 May 1921.",
+          "provenance": "Cartoon by Milton R. Halladay in the Providence Evening Bulletin, reprinted in The Literary Digest, 7 May 1921.",
           "summary": "1921 cartoon showing Uncle Sam sliding a narrow \"3%\" quota gate across a giant funnel bridging Europe and America (LOC, Public Domain)."
         },
         {
@@ -431,15 +443,15 @@
         },
         {
           "letter": "C",
-          "title": "Source C: A Great Migration Letter to Chicago (1917–1920s)",
-          "provenance": "Adapted from migrant letters published in the Black-owned newspaper The Chicago Defender during the Great Migration.",
-          "summary": "Over 1.5 million African Americans left the rural South between 1916 and 1930, reshaping northern cities like Chicago, Detroit, and New York."
+          "title": "Source C: Segregated \"Colored Waiting Room\" Bus Station Sign",
+          "provenance": "Farm Security Administration / OWI documentary photograph by Esther Bubley, Rome, Georgia.",
+          "summary": "Segregated \"Colored Waiting Room\" sign outside a southern Greyhound bus terminal photographed for the federal FSA archive (LOC, Public Domain)."
         },
         {
           "letter": "D",
-          "title": "Source D: Segregated \"Colored Waiting Room\" Bus Station Sign",
-          "provenance": "Farm Security Administration / OWI documentary photograph by Esther Bubley, Rome, Georgia.",
-          "summary": "Segregated \"Colored Waiting Room\" sign outside a southern Greyhound bus terminal photographed for the federal FSA archive (LOC, Public Domain)."
+          "title": "Source D: A Great Migration Letter to Chicago (1917–1920s)",
+          "provenance": "Adapted from migrant letters published in the Black-owned newspaper The Chicago Defender during the Great Migration.",
+          "summary": "Over 1.5 million African Americans left the rural South between 1916 and 1930, reshaping northern cities like Chicago, Detroit, and New York."
         },
         {
           "letter": "E",
@@ -485,9 +497,12 @@
       "targetPrompts": [
         {
           "id": "ep_5",
-          "tariff": "12 marks (0 SPaG)",
+          "tariff": "12 marks",
           "prompt": "Q6. Which of the following was the more important reason why Herbert Hoover lost the 1932 presidential election: • his belief in ‘rugged individualism’ • the Bonus Army crisis of 1932? Explain your answer with reference to both bullet points. [12 marks]",
-          "stimulus": []
+          "stimulus": [
+            "his belief in ‘rugged individualism’",
+            "the Bonus Army crisis of 1932"
+          ]
         },
         {
           "id": "ep_3",
@@ -555,15 +570,15 @@
         },
         {
           "letter": "D",
-          "title": "Source D: Franklin D. Roosevelt Campaigning by Train in Raleigh (1932)",
-          "provenance": "Campaign photograph of Democratic presidential nominee Franklin D. Roosevelt, Raleigh, North Carolina, 1932.",
-          "summary": "Franklin D. Roosevelt greeting crowds from the rear platform of his campaign train in 1932 while promising active relief for \"the forgotten man\" (Public Domain)."
+          "title": "Source D: Bonus Army Veteran Describes the Eviction at Anacostia Flats (1932)",
+          "provenance": "Adapted from a veteran’s eyewitness letter following the clearance of the Bonus Expeditionary Force camp, July 1932.",
+          "summary": "Newsreel footage of tanks and troops clearing uniformed veterans shocked cinema audiences nationwide just four months before the November presidential vote."
         },
         {
           "letter": "E",
-          "title": "Source E: Bonus Army Veteran Describes the Eviction at Anacostia Flats (1932)",
-          "provenance": "Adapted from a veteran’s eyewitness letter following the clearance of the Bonus Expeditionary Force camp, July 1932.",
-          "summary": "Newsreel footage of tanks and troops clearing uniformed veterans shocked cinema audiences nationwide just four months before the November presidential vote."
+          "title": "Source E: Franklin D. Roosevelt Campaigning by Train in Raleigh (1932)",
+          "provenance": "Campaign photograph of Democratic presidential nominee Franklin D. Roosevelt, Raleigh, North Carolina, 1932.",
+          "summary": "Franklin D. Roosevelt greeting crowds from the rear platform of his campaign train in 1932 while promising active relief for \"the forgotten man\" (Public Domain)."
         }
       ],
       "vocab": [
@@ -603,20 +618,23 @@
       "targetPrompts": [
         {
           "id": "ep_3",
-          "tariff": "12 marks (0 SPaG)",
-          "prompt": "Q6. Which of the following was the more important achievement of FDR’s New Deal: • restoring confidence in banks and creating relief jobs (Hundred Days & Alphabet Agencies) • passing permanent social reforms (the Wagner Act and Social Security Act)? Explain…",
-          "stimulus": []
+          "tariff": "12 marks",
+          "prompt": "Q6. Which of the following was the more important achievement of FDR’s New Deal: • restoring confidence in banks and creating relief jobs through the Hundred Days and Alphabet Agencies • passing permanent social reforms including the Wagner Act and Social…",
+          "stimulus": [
+            "restoring confidence in banks and creating relief jobs (Hundred Days & Alphabet…",
+            "passing permanent social reforms (the Wagner Act and Social Security Act)"
+          ]
         },
         {
           "id": "ep_2",
           "tariff": "8 marks",
-          "prompt": "Q5. In what ways were the lives of Americans affected by FDR’s Alphabet Agencies between 1933 and 1938? [8 marks]",
+          "prompt": "Q5. In what ways were the lives of Americans affected by FDR’s Alphabet Agencies between 1933 and 1938? Explain your answer. [8 marks]",
           "stimulus": []
         },
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "Q4. Describe two ways in which FDR tried to help unemployed Americans during the First and Second New Deal. [4 marks]",
+          "prompt": "Q4. Describe two ways in which FDR tried to help unemployed Americans during the New Deal. [4 marks]",
           "stimulus": []
         }
       ],
@@ -629,7 +647,7 @@
         },
         {
           "step": 2,
-          "title": "Immediate Relief: The CCC, FERA & CWA",
+          "title": "Immediate Relief: The CCC & FERA",
           "question": "How did Alphabet Agencies like FERA and the CCC aid relief?",
           "digest": "Alongside saving banks, Roosevelt created relief bureaus nicknamed Alphabet Agencies after their three-letter initials. Harry Hopkins led the Federal Emergency Relief Administration (FERA). It rushed five hundred…"
         },
@@ -655,27 +673,27 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Construction of Norris Dam under the Tennessee Valley Authority (1935)",
+          "title": "Source A: FDR’s First Fireside Chat on the Banking Crisis (12 March 1933)",
+          "provenance": "Excerpt from President Franklin D. Roosevelt’s first nationwide radio Fireside Chat, 12 March 1933.",
+          "summary": "Around sixty million Americans tuned in to hear FDR’s first Fireside Chat, making radio the White House’s strongest link to ordinary voters. Exam Note: Key New Deal bodies and opposition cases include the Public Works…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Letter from a Young Civilian Conservation Corps Recruit (1934)",
+          "provenance": "Adapted from a 1934 letter written by a nineteen-year-old CCC enrollee stationed in Michigan.",
+          "summary": "Although almost three million young men served in the CCC, Black recruits were housed in segregated camps and women were largely excluded."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Construction of Norris Dam under the Tennessee Valley Authority (1935)",
           "provenance": "Official Tennessee Valley Authority progress photograph of Norris Dam construction, Tennessee, 1935.",
           "summary": "Building the Norris Dam in Tennessee under the TVA (1935), delivering flood control, jobs, and rural hydroelectricity (TVA, Public Domain)."
         },
         {
-          "letter": "B",
-          "title": "Source B: FDR’s First Fireside Chat on the Banking Crisis (12 March 1933)",
-          "provenance": "Excerpt from President Franklin D. Roosevelt’s first nationwide radio Fireside Chat, 12 March 1933.",
-          "summary": "Around sixty million Americans tuned in to hear FDR’s first Fireside Chat, making radio the White House’s strongest link to ordinary voters."
-        },
-        {
-          "letter": "C",
-          "title": "Source C: Works Progress Administration Poster: \"Work Pays America\" (1936)",
+          "letter": "D",
+          "title": "Source D: Works Progress Administration Poster: \"Work Pays America\" (1936)",
           "provenance": "Federal Art Project silkscreen poster promoting the Works Progress Administration, 1936.",
           "summary": "WPA poster celebrating public-works employment; Roosevelt insisted federal agencies pay real wages for useful work rather than charity handouts (LOC, Public Domain)."
-        },
-        {
-          "letter": "D",
-          "title": "Source D: Letter from a Young Civilian Conservation Corps Recruit (1934)",
-          "provenance": "Adapted from a 1934 letter written by a nineteen-year-old CCC enrollee stationed in Michigan.",
-          "summary": "Although almost three million young men served in the CCC, Black recruits were housed in segregated camps and women were largely excluded."
         },
         {
           "letter": "E",
@@ -716,9 +734,15 @@
       "id": "aqa_america_opportunity_l07",
       "index": 6,
       "title": "KT 2.3: Effectiveness & Opposition to the New Deal (1933–1939)",
-      "enquiry": "Who benefited most from the New Deal—and why did it provoke fierce opposition from left, right, and the Supreme Court?",
+      "enquiry": "Who benefited most from the New Deal, and why did it face fierce opposition by 1937?",
       "vivaPolicy": "standard",
       "targetPrompts": [
+        {
+          "id": "ep_6",
+          "tariff": "12 marks",
+          "prompt": "Q6. Which of the following was the more important reason why the New Deal faced opposition: • radical critics • the Supreme Court? Explain your answer with reference to both bullet points. [12 marks]",
+          "stimulus": []
+        },
         {
           "id": "ep_3",
           "tariff": "8 marks",
@@ -728,13 +752,7 @@
         {
           "id": "ep_5",
           "tariff": "8 marks",
-          "prompt": "Q5. In what ways were the lives of different groups of Americans affected by opposition to and limits within the New Deal? [8 marks]",
-          "stimulus": []
-        },
-        {
-          "id": "ep_1",
-          "tariff": "4 marks",
-          "prompt": "Q1. How does Interpretation B differ from Interpretation A about the effectiveness of the New Deal? Explain your answer based on what it says in Interpretations A and B. [4 marks]",
+          "prompt": "Q5. In what ways were the lives of different groups of Americans affected by opposition to and limits within the New Deal? Explain your answer. [8 marks]",
           "stimulus": []
         }
       ],
@@ -775,31 +793,31 @@
           "letter": "A",
           "title": "Source A: A Flint Sit-Down Striker Describes Occupying the Car Plant (1937)",
           "provenance": "Adapted from a United Auto Workers striker’s oral testimony on the Flint Fisher Body sit-down strike, Michigan, 1937.",
-          "summary": "Governor Frank Murphy refused to order troops to shoot the unarmed Flint strikers, helping secure a landmark CIO contract in February 1937."
+          "summary": "Governor Frank Murphy refused to order troops to shoot the unarmed Flint strikers, helping secure a landmark CIO contract in February 1937. Exam Note: Critics spanned both sides — Dr Francis Townsend proposed $200…"
         },
         {
           "letter": "B",
-          "title": "Source B: Sharecropper Family in Crittenden County, Arkansas (1936)",
-          "provenance": "Documentary photograph by Resettlement Administration photographer Arthur Rothstein, Arkansas, 1936.",
-          "summary": "An African American sharecropper mother and children in Arkansas (1936), among thousands left unprotected by AAA evictions and Social Security exclusions (FSA/LOC, Public Domain)."
+          "title": "Source B: Mary McLeod Bethune Reflects on the Black Cabinet (1938)",
+          "provenance": "Adapted from an address by National Youth Administration director Mary McLeod Bethune in Washington DC, 1938.",
+          "summary": "In 1936, around seventy-five per cent of northern Black voters backed the Democratic Party, reversing loyalty held toward Lincoln’s Republican Party since the 1860s."
         },
         {
           "letter": "C",
-          "title": "Source C: American Liberty League Pamphlet Attacking the New Deal (1935)",
+          "title": "Source C: Sharecropper Family in Crittenden County, Arkansas (1936)",
+          "provenance": "Documentary photograph by Resettlement Administration photographer Arthur Rothstein, Arkansas, 1936.",
+          "summary": "A white sharecropper mother and children in Arkansas (1936), illustrating rural families left unprotected by AAA evictions and Social Security exclusions (FSA/LOC, Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: American Liberty League Pamphlet Attacking the New Deal (1935)",
           "provenance": "Adapted from conservative business arguments distributed by the American Liberty League, 1935.",
           "summary": "Founded in 1934 by Republican politicians and DuPont executives, the Liberty League spent huge sums backing FDR’s opponents—yet failed to stop his 1936 landslide."
         },
         {
-          "letter": "D",
-          "title": "Source D: Senator Huey Long Speaking on National Radio (1935)",
+          "letter": "E",
+          "title": "Source E: Senator Huey Long Speaking on National Radio (1935)",
           "provenance": "Press photograph of Senator Huey P. Long broadcasting over national radio networks, 1935.",
           "summary": "Louisiana Senator Huey Long broadcasting his Share Our Wealth message in 1935, warning that FDR had left big wealth intact (Public Domain)."
-        },
-        {
-          "letter": "E",
-          "title": "Source E: Mary McLeod Bethune Reflects on the Black Cabinet (1938)",
-          "provenance": "Adapted from an address by National Youth Administration director Mary McLeod Bethune in Washington DC, 1938.",
-          "summary": "In 1936, around seventy-five per cent of northern Black voters backed the Democratic Party, reversing loyalty held toward Lincoln’s Republican Party since the 1860s."
         }
       ],
       "vocab": [
@@ -834,19 +852,22 @@
       "id": "aqa_america_opportunity_l08",
       "index": 7,
       "title": "KT 2.4: 1930s Popular Culture & the Impact of the Second World War (1930–1945)",
-      "enquiry": "Why did the Second World War finally end the Great Depression—and how far did wartime work transform life for women and African Americans?",
+      "enquiry": "Why did the Second World War end the Depression and reshape life for women and Black Americans?",
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
           "id": "ep_3",
-          "tariff": "12 marks (0 SPaG)",
+          "tariff": "12 marks",
           "prompt": "Q6. Which of the following was the more important reason why America recovered economically and changed socially by 1945: • FDR’s New Deal agencies (1933–1939) • wartime production during the Second World War (1941–1945)? Explain your answer with reference to…",
-          "stimulus": []
+          "stimulus": [
+            "FDR’s New Deal agencies (1933–1939)",
+            "wartime production during the Second World War (1941–1945)"
+          ]
         },
         {
           "id": "ep_2",
           "tariff": "8 marks",
-          "prompt": "Q5. In what ways were the lives of Americans affected by popular culture and wartime mobilisation between 1930 and 1945? [8 marks]",
+          "prompt": "Q5. In what ways were the lives of Americans affected by popular culture and wartime mobilisation between 1930 and 1945? Explain your answer. [8 marks]",
           "stimulus": []
         },
         {
@@ -891,15 +912,15 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Lionel Hampton and Gene Krupa Performing Swing Jazz (1939)",
-          "provenance": "Documentary photograph of jazz musicians Lionel Hampton and Gene Krupa by William P. Gottlieb, c.1939.",
-          "summary": "Lionel Hampton and Gene Krupa performing together during the 1930s swing boom; integrated quartets challenged commercial music segregation (LOC, Public Domain)."
+          "title": "Source A: Young Hollywood Fan Explains the Escapism of 1930s Cinema (1936)",
+          "provenance": "Adapted from a 1936 Midwestern teenager’s memoir recalling weekly visits to local Depression-era picture palaces.",
+          "summary": "At the depth of the Depression, roughly two-thirds of the entire US population still visited a cinema theatre at least once every week."
         },
         {
           "letter": "B",
-          "title": "Source B: Young Hollywood Fan Explains the Escapism of 1930s Cinema (1936)",
-          "provenance": "Adapted from a 1936 Midwestern teenager’s memoir recalling weekly visits to local Depression-era picture palaces.",
-          "summary": "At the depth of the Depression, roughly two-thirds of the entire US population still visited a cinema theatre at least once every week."
+          "title": "Source B: Lionel Hampton and Gene Krupa Performing Swing Jazz (1939)",
+          "provenance": "Documentary photograph of jazz musicians Lionel Hampton and Gene Krupa by William P. Gottlieb, c.1939.",
+          "summary": "Lionel Hampton and Gene Krupa performing together during the 1930s swing boom; integrated quartets challenged commercial music segregation (LOC, Public Domain)."
         },
         {
           "letter": "C",
@@ -909,15 +930,15 @@
         },
         {
           "letter": "D",
-          "title": "Source D: A Black Soldier Writes to the Pittsburgh Courier’s ‘Double V’ Campaign (1942)",
-          "provenance": "Adapted from letters championing the \"Double V\" campaign launched by the African American newspaper \"Pittsburgh…",
-          "summary": "Initiated in February 1942 after Black defence worker James G. Thompson wrote to the Pittsburgh Courier, the Double V slogan became the wartime rallying cry for civil rights."
+          "title": "Source D: Female Aircraft Worker Training in Oxy-Acetylene Welding (1943)",
+          "provenance": "Office of War Information documentary photograph by Marjory Collins, Burgard Vocational School night class, Buffalo,…",
+          "summary": "An aircraft factory worker learning heavier oxy-acetylene welding at night school in Buffalo in 1943; women proved skilled industrial competence yet faced lower pay and 1945 layoffs (OWI/LOC, Public Domain)."
         },
         {
           "letter": "E",
-          "title": "Source E: Female Defence Worker Drilling Bomber Panels (1943)",
-          "provenance": "Office of War Information documentary photograph by Alfred T. Palmer, aircraft factory, 1943.",
-          "summary": "A wartime aircraft worker drilling wing sections in 1943; women proved skilled industrial competence yet faced lower pay and 1945 layoffs (OWI/LOC, Public Domain)."
+          "title": "Source E: A Black Soldier Writes to the Pittsburgh Courier’s ‘Double V’ Campaign (1942)",
+          "provenance": "Adapted from letters championing the \"Double V\" campaign launched by the African American newspaper \"Pittsburgh…",
+          "summary": "Initiated in February 1942 after Black defence worker James G. Thompson wrote to the Pittsburgh Courier, the Double V slogan became the wartime rallying cry for civil rights."
         }
       ],
       "vocab": [
@@ -957,14 +978,17 @@
       "targetPrompts": [
         {
           "id": "ep_3",
-          "tariff": "12 marks (0 SPaG)",
-          "prompt": "Q6. Which of the following was the more important reason why McCarthyism gained such power in America (1947–1954): • international Cold War events and spy cases (Soviet bomb, Hiss, Rosenbergs) • the methods and personality of Senator Joseph McCarthy? Explain…",
-          "stimulus": []
+          "tariff": "12 marks",
+          "prompt": "Q6. Which of the following was the more important reason why McCarthyism gained such power in America (1947–1954): • fear of Communism and spy cases involving the Soviet bomb, Alger Hiss, and the Rosenbergs • the methods and personality of Senator Joseph…",
+          "stimulus": [
+            "fear of Communism and spy cases (Soviet bomb, Alger Hiss, the Rosenbergs)",
+            "the methods and personality of Senator Joseph McCarthy"
+          ]
         },
         {
           "id": "ep_2",
           "tariff": "8 marks",
-          "prompt": "Q5. In what ways were the lives of Americans affected by post-war affluence and the Second Red Scare between 1945 and 1960? [8 marks]",
+          "prompt": "Q5. In what ways were the lives of Americans affected by post-war affluence and the Second Red Scare between 1945 and 1960? Explain your answer. [8 marks]",
           "stimulus": []
         },
         {
@@ -1015,15 +1039,15 @@
         },
         {
           "letter": "B",
-          "title": "Source B: Actor Ronald Reagan Testifying Before HUAC (October 1947)",
-          "provenance": "Congressional press photograph of Screen Actors Guild leader Ronald Reagan testifying to HUAC, Washington DC, October…",
-          "summary": "Screen Actors Guild president Ronald Reagan testifying before HUAC in October 1947 during hearings into alleged Communist influence in Hollywood (LOC, Public Domain)."
+          "title": "Source B: A 1956 Newspaper Editorial Condemning Rock ’n’ Roll and Teenage Culture",
+          "provenance": "Adapted from conservative small-town newspaper letters criticizing rock ’n’ roll and youth freedom, 1956.",
+          "summary": "High-school graduation rates climbed past sixty per cent by 1960, making teenagers a recognised demographic group targeted directly by clothes, soda, and record firms. Exam Note (June 2022 Q1–Q3): Established 1950s…"
         },
         {
           "letter": "C",
-          "title": "Source C: A 1956 Newspaper Editorial Condemning Rock ’n’ Roll and Teenage Culture",
-          "provenance": "Adapted from conservative small-town newspaper letters criticizing rock ’n’ roll and youth freedom, 1956.",
-          "summary": "High-school graduation rates climbed past sixty per cent by 1960, making teenagers a recognised demographic group targeted directly by clothes, soda, and record firms."
+          "title": "Source C: Actor Ronald Reagan Testifying Before HUAC (October 1947)",
+          "provenance": "Congressional press photograph of Screen Actors Guild leader Ronald Reagan testifying to HUAC, Washington DC, October…",
+          "summary": "Screen Actors Guild president Ronald Reagan testifying before HUAC in October 1947 during hearings into alleged Communist influence in Hollywood (LOC, Public Domain)."
         },
         {
           "letter": "D",
@@ -1075,9 +1099,12 @@
       "targetPrompts": [
         {
           "id": "ep_5",
-          "tariff": "12 marks (0 SPaG)",
-          "prompt": "Q6. Which of the following was the more important turning point in winning Civil Rights by 1965: • the Montgomery Bus Boycott and Little Rock (1955–1957) • the Birmingham protests, March on Washington, and Selma (1963–1965)? Explain your answer with reference…",
-          "stimulus": []
+          "tariff": "12 marks",
+          "prompt": "Q6. Which of the following was the more important turning point in winning Civil Rights by 1965: • the Montgomery Bus Boycott and Little Rock (1955–1957) • direct action protests and the March on Washington (1960–1965)? Explain your answer with reference to…",
+          "stimulus": [
+            "the Montgomery Bus Boycott and Little Rock (1955–1957)",
+            "direct action protests and the March on Washington (1960–1965)"
+          ]
         },
         {
           "id": "ep_3",
@@ -1139,9 +1166,9 @@
         },
         {
           "letter": "C",
-          "title": "Source C: Selma-to-Montgomery Voting Rights Marchers (March 1965)",
-          "provenance": "Documentary photograph by Peter Pettus during the third Selma-to-Montgomery voting rights march, Alabama, March 1965.",
-          "summary": "Civil rights marchers carrying US flags along the 54-mile Selma-to-Montgomery highway in March 1965, demanding protection against southern voter barriers (LOC, Public Domain)."
+          "title": "Source C: LBJ Signing the 1964 Civil Rights Act with Martin Luther King Jr. (2 July 1964)",
+          "provenance": "White House photograph by Cecil Stoughton of the Civil Rights Act signing ceremony, 2 July 1964.",
+          "summary": "President Lyndon B. Johnson seated signing the Civil Rights Act at the White House on 2 July 1964 while Dr Martin Luther King Jr. and congressional leaders stand watching behind him (LBJ Library, Public Domain)."
         },
         {
           "letter": "D",
@@ -1151,9 +1178,9 @@
         },
         {
           "letter": "E",
-          "title": "Source E: LBJ Signing the 1964 Civil Rights Act with Martin Luther King Jr. (2 July 1964)",
-          "provenance": "White House photograph by Cecil Stoughton of the Civil Rights Act signing ceremony, 2 July 1964.",
-          "summary": "President Lyndon B. Johnson passing a signing pen to Dr Martin Luther King Jr. at the White House on 2 July 1964 after passing the Civil Rights Act (LBJ Library, Public Domain)."
+          "title": "Source E: Selma-to-Montgomery Voting Rights Marchers (March 1965)",
+          "provenance": "Documentary photograph by Peter Pettus during the third Selma-to-Montgomery voting rights march, Alabama, March 1965.",
+          "summary": "Civil rights marchers carrying US flags along the 54-mile Selma-to-Montgomery highway in March 1965, demanding protection against southern voter barriers (LOC, Public Domain)."
         }
       ],
       "vocab": [
@@ -1188,19 +1215,22 @@
       "id": "aqa_america_opportunity_l11",
       "index": 10,
       "title": "KT 3.3: Malcolm X, Black Power & Urban Unrest (1965–1970)",
-      "enquiry": "Why did many younger African Americans reject non-violence for Black Power—and why did northern cities erupt between 1965 and 1968?",
+      "enquiry": "Why did younger activists embrace Black Power and why did northern cities erupt from 1965 to 1968?",
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
           "id": "ep_3",
-          "tariff": "12 marks (0 SPaG)",
+          "tariff": "12 marks",
           "prompt": "Q6. Which of the following was the more important reason why militant Black Power grew after 1965: • frustration with northern poverty, policing, and the limits of 1964–1965 laws • the leadership and ideas of Malcolm X, Stokely Carmichael, and the Black…",
-          "stimulus": []
+          "stimulus": [
+            "frustration with northern poverty, policing, and the limits of 1964–1965 laws",
+            "the leadership and ideas of Malcolm X, Stokely Carmichael, and the Black…"
+          ]
         },
         {
           "id": "ep_2",
           "tariff": "8 marks",
-          "prompt": "Q5. In what ways were the lives of African Americans affected by the rise of Black Power and urban unrest between 1965 and 1970? [8 marks]",
+          "prompt": "Q5. In what ways were the lives of African Americans affected by the rise of Black Power and urban unrest between 1965 and 1970? Explain your answer. [8 marks]",
           "stimulus": []
         },
         {
@@ -1251,27 +1281,27 @@
         },
         {
           "letter": "B",
-          "title": "Source B: Black Panther Party Rally at Hunter College, New York (1970)",
-          "provenance": "Documentary photograph of a Black Panther rally at Hunter College, New York, 1970.",
-          "summary": "Supporters raising Black Power salutes at a 1970 Panther 21 defence rally in New York during intense police and FBI crackdowns (Public Domain)."
+          "title": "Source B: Aftermath of the Detroit Urban Riot (July 1967)",
+          "provenance": "Press photograph showing fire-damaged brick residential houses in Detroit, Michigan following July 1967 unrest.",
+          "summary": "Burned-out brick houses in Detroit after five days of July 1967 urban riots left forty-three dead and thousands arrested (Public Domain)."
         },
         {
           "letter": "C",
-          "title": "Source C: Aftermath of the Detroit Urban Riot on Twelfth Street (July 1967)",
-          "provenance": "Press photograph showing commercial damage in Detroit, Michigan following July 1967 unrest.",
-          "summary": "Burned-out commercial blocks on Twelfth Street in Detroit after five days of July 1967 urban riots left forty-three dead and thousands arrested (Public Domain)."
-        },
-        {
-          "letter": "D",
-          "title": "Source D: Conclusions of the National Advisory Commission on Civil Disorders (Kerner Report, 1968)",
+          "title": "Source C: Conclusions of the National Advisory Commission on Civil Disorders (Kerner Report, 1968)",
           "provenance": "Excerpt from the Report of the National Advisory Commission on Civil Disorders (the Kerner Report), February 1968.",
           "summary": "Johnson ignored most of the Kerner Report’s costly housing and job recommendations because rising Cold War defence spending and conservative backlash blocked new funding."
         },
         {
+          "letter": "D",
+          "title": "Source D: Black Panther Party Rally at Hunter College, New York (1970)",
+          "provenance": "Documentary photograph of a Black Panther rally at Hunter College, New York, 1970.",
+          "summary": "A packed, racially mixed crowd attending a 1970 Panther 21 defence rally at Hunter College in New York during intense police and FBI crackdowns (Public Domain)."
+        },
+        {
           "letter": "E",
-          "title": "Source E: The Black Panther Newspaper Featuring Huey Newton & Bobby Seale (1969)",
-          "provenance": "Front cover of \"The Black Panther\" newspaper published by the Black Panther Party, late 1960s (Smithsonian NMAAHC).",
-          "summary": "Issue of \"The Black Panther\" community newspaper featuring co-founders Huey Newton and Bobby Seale, promoting both self-defence and community survival projects (NMAAHC, CC0/PD)."
+          "title": "Source E: Black Panther Party Poster of Bobby Seale and Armed Huey P. Newton (c. 1967–71)",
+          "provenance": "Printed Black Panther Party self-defence poster showing Bobby Seale and Huey P. Newton outside Oakland headquarters…",
+          "summary": "Black Panther Party self-defence poster depicting Bobby Seale and armed Huey P. Newton outside Oakland headquarters above Newton’s warning against police brutality (NMAAHC, CC0/PD)."
         }
       ],
       "vocab": [
@@ -1306,14 +1336,17 @@
       "id": "aqa_america_opportunity_l12",
       "index": 11,
       "title": "KT 3.4: New Frontier, Great Society & the Women’s Movement (1960–1973)",
-      "enquiry": "How far did federal reforms under JFK and LBJ—and the rise of second-wave feminism—transform equality in America by 1973?",
+      "enquiry": "How far did JFK, LBJ, and second-wave feminism transform equality in America by 1973?",
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
           "id": "ep_5",
-          "tariff": "12 marks (0 SPaG)",
-          "prompt": "Q6. Which of the following was the more important reason why women’s lives changed in America (1963–1973): • federal laws and court rulings (Equal Pay Act, Title IX, Roe v. Wade) • campaigning groups and writers (Betty Friedan, NOW, Women’s Strike marches)?…",
-          "stimulus": []
+          "tariff": "12 marks",
+          "prompt": "Q6. Which of the following was the more important reason why women’s lives changed in America (1963–1973): • federal laws and court rulings such as the Equal Pay Act, Title IX, and Roe v. Wade • campaigning groups and writers including Betty Friedan, NOW, and…",
+          "stimulus": [
+            "federal laws and court rulings (Equal Pay Act, Title IX, Roe v. Wade)",
+            "campaigning groups and writers (Betty Friedan, NOW, the Women’s Liberation…"
+          ]
         },
         {
           "id": "ep_3",
@@ -1363,27 +1396,27 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: JFK Signing the Equal Pay Act (10 June 1963)",
+          "title": "Source A: Lyndon B. Johnson Outlines the \"Great Society\" (May 1964)",
+          "provenance": "Excerpt from President Lyndon B. Johnson’s commencement address at the University of Michigan, 22 May 1964.",
+          "summary": "Within eighteen months of this speech, Johnson steered Medicare, Medicaid, the Civil Rights Act, the Voting Rights Act, Head Start, and the Education Act through Congress."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: JFK Signing the Equal Pay Act (10 June 1963)",
           "provenance": "White House photograph by Abbie Rowe of President Kennedy signing the Equal Pay Act, 10 June 1963.",
           "summary": "President Kennedy signing the Equal Pay Act on 10 June 1963 beside Women’s Bureau director Esther Peterson; though a breakthrough, managers and professionals remained exempt (JFK Library, Public Domain)."
         },
         {
-          "letter": "B",
-          "title": "Source B: Betty Friedan Describes \"The Problem That Has No Name\" (1963)",
+          "letter": "C",
+          "title": "Source C: Betty Friedan Describes \"The Problem That Has No Name\" (1963)",
           "provenance": "Excerpt from Betty Friedan, \"The Feminine Mystique\", New York, 1963.",
           "summary": "\"The Feminine Mystique\" sold over three million copies in paperback, though Black and working-class women later pointed out they had always worked outside the home out of economic necessity."
         },
         {
-          "letter": "C",
-          "title": "Source C: Women’s Strike for Equality Protest Poster (1971)",
+          "letter": "D",
+          "title": "Source D: Women’s Strike for Equality Protest Poster (1971)",
           "provenance": "Screenprint protest poster commemorating the 26 August Women’s Strike for Equality, New York, 1971.",
           "summary": "Poster for the August 1971 Women’s Strike for Equality march; the raised fist inside the Venus symbol united NOW reformers and younger Women’s Liberation activists (LOC, Public Domain)."
-        },
-        {
-          "letter": "D",
-          "title": "Source D: Lyndon B. Johnson Outlines the \"Great Society\" (May 1964)",
-          "provenance": "Excerpt from President Lyndon B. Johnson’s commencement address at the University of Michigan, 22 May 1964.",
-          "summary": "Within eighteen months of this speech, Johnson steered Medicare, Medicaid, the Civil Rights Act, the Voting Rights Act, Head Start, and the Education Act through Congress."
         },
         {
           "letter": "E",

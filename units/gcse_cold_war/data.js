@@ -853,7 +853,7 @@ export default {
           "context": "Secret Yalta protocol signed on 11 February 1945 before the USA knew whether the Manhattan Project atomic bomb would work.",
           "source_context": "In February 1945 US military planners feared invading mainland Japan could cost hundreds of thousands of Allied casualties, giving Stalin huge bargaining leverage at Yalta—leverage that vanished once the US tested the atomic bomb on 16 July 1945.",
           "teacher_notes": {
-            "source_context": "In February 1945 US military planners feared invading mainland Japan could cost hundreds of thousands of Allied casualties, giving Stalin huge bargaining leverage at Yalta—leverage that vanished once the US tested the atomic bomb on 16 July 1945. **Hinge Question:** Why did this February 1945 bargain matter far less to President Truman five months later at Potsdam?",
+            "source_context": "In February 1945 US military planners feared invading mainland Japan could cost hundreds of thousands of Allied casualties, giving Stalin huge bargaining leverage at Yalta—leverage that vanished once the US tested the atomic bomb on 16 July 1945. **Class Discussion:** Why did this February 1945 bargain matter far less to President Truman five months later at Potsdam?",
             "hinge_question": "Why did this February 1945 bargain matter far less to President Truman five months later at Potsdam?"
           },
           "question": "Using the 'TOP SECRET' classification and the specific conditions listed in Source A, what can you infer about why Roosevelt and Churchill agreed to 'unquestionably' grant Stalin's Far East demands without Chiang Kai-shek present?",
@@ -878,7 +878,7 @@ export default {
           "context": "Official Allied press photograph released at the close of the Yalta Conference in February 1945.",
           "source_context": "While Nazi Germany still fought on, Allied leaders projected seamless public unity at Yalta even as Red Army occupation of Poland sparked fierce private arguments over the Lublin and London Poles.",
           "teacher_notes": {
-            "source_context": "While Nazi Germany still fought on, Allied leaders projected seamless public unity at Yalta even as Red Army occupation of Poland sparked fierce private arguments over the Lublin and London Poles. **Hinge Question:** Does the friendly body language in Source B prove the Big Three trusted one another in February 1945?",
+            "source_context": "While Nazi Germany still fought on, Allied leaders projected seamless public unity at Yalta even as Red Army occupation of Poland sparked fierce private arguments over the Lublin and London Poles. **Class Discussion:** Does the friendly body language in Source B prove the Big Three trusted one another in February 1945?",
             "hinge_question": "Does the friendly body language in Source B prove the Big Three trusted one another in February 1945?"
           },
           "question": "Why did Allied photographers stage this public portrait at Yalta in February 1945 despite growing disagreements over Poland?",
@@ -903,7 +903,7 @@ export default {
           "context": "Photographed in central Berlin in 1945 shortly after Germany’s unconditional surrender and division into four Allied sectors.",
           "source_context": "Under the Yalta and Potsdam agreements, both Germany and its ruined capital Berlin—100 miles inside the Soviet occupation zone—were split into American, British, French, and Soviet zones with rival economic visions.",
           "teacher_notes": {
-            "source_context": "Under the Yalta and Potsdam agreements, both Germany and its ruined capital Berlin—100 miles inside the Soviet occupation zone—were split into American, British, French, and Soviet zones with rival economic visions. **Hinge Question:** Why did placing four-power Berlin deep inside the Soviet zone of Germany create an obvious future flashpoint?",
+            "source_context": "Under the Yalta and Potsdam agreements, both Germany and its ruined capital Berlin—100 miles inside the Soviet occupation zone—were split into American, British, French, and Soviet zones with rival economic visions. **Class Discussion:** Why did placing four-power Berlin deep inside the Soviet zone of Germany create an obvious future flashpoint?",
             "hinge_question": "Why did placing four-power Berlin deep inside the Soviet zone of Germany create an obvious future flashpoint?"
           },
           "question": "How does the devastation of Berlin in Source C help explain why Stalin and Truman clashed fiercely over German reparations at Potsdam?",
@@ -925,7 +925,7 @@ export default {
           "context": "Written privately by Truman at Potsdam the day after he hinted to Stalin about a new weapon of unusual destructive force.",
           "source_context": "Truman wrote this private diary reflection nine days after the Trinity atomic test in New Mexico, grouping Stalin alongside Hitler and viewing the American nuclear monopoly as a diplomatic asset.",
           "teacher_notes": {
-            "source_context": "Truman wrote this private diary reflection nine days after the Trinity atomic test in New Mexico, grouping Stalin alongside Hitler and viewing the American nuclear monopoly as a diplomatic asset. **Hinge Question:** Why is a private diary entry written during Potsdam particularly revealing about Truman’s real motives?",
+            "source_context": "Truman wrote this private diary reflection nine days after the Trinity atomic test in New Mexico, grouping Stalin alongside Hitler and viewing the American nuclear monopoly as a diplomatic asset. **Class Discussion:** Why is a private diary entry written during Potsdam particularly revealing about Truman’s real motives?",
             "hinge_question": "Why is a private diary entry written during Potsdam particularly revealing about Truman’s real motives?"
           },
           "question": "What can you infer from Source D about Truman’s attitude toward Stalin and the Soviet Union at Potsdam in July 1945?",
@@ -952,7 +952,7 @@ export default {
           "context": "Photographed from an escorting B-29 bomber minutes after the detonation over Hiroshima on 6 August 1945.",
           "source_context": "The destruction of Hiroshima on 6 August and Nagasaki on 9 August 1945 ended the Second World War without Soviet occupation of mainland Japan, convincing Stalin to accelerate Lavrentiy Beria’s Soviet nuclear programme.",
           "teacher_notes": {
-            "source_context": "The destruction of Hiroshima on 6 August and Nagasaki on 9 August 1945 ended the Second World War without Soviet occupation of mainland Japan, convincing Stalin to accelerate Lavrentiy Beria’s Soviet nuclear programme. **Hinge Question:** How did Soviet espionage inside the Manhattan Project shape Stalin’s reaction to Hiroshima?",
+            "source_context": "The destruction of Hiroshima on 6 August and Nagasaki on 9 August 1945 ended the Second World War without Soviet occupation of mainland Japan, convincing Stalin to accelerate Lavrentiy Beria’s Soviet nuclear programme. **Class Discussion:** How did Soviet espionage inside the Manhattan Project shape Stalin’s reaction to Hiroshima?",
             "hinge_question": "How did Soviet espionage inside the Manhattan Project shape Stalin’s reaction to Hiroshima?"
           },
           "question": "Why did the atomic bombing shown in Source E heighten Soviet insecurity rather than making Stalin more cooperative with the USA?",
@@ -2445,7 +2445,7 @@ export default {
           "context": "Sent confidentially from Moscow in February 1946 and circulated widely across President Truman’s cabinet.",
           "source_context": "Kennan’s 8,000-word dispatch gave the Truman administration a clear strategic middle ground between appeasement and nuclear war: patient, firm containment wherever Moscow probed.",
           "teacher_notes": {
-            "source_context": "Kennan’s 8,000-word dispatch gave the Truman administration a clear strategic middle ground between appeasement and nuclear war: patient, firm containment wherever Moscow probed. **Hinge Question:** According to Kennan, how did Stalin’s style of expansion differ from Adolf Hitler’s reckless military gambles?",
+            "source_context": "Kennan’s 8,000-word dispatch gave the Truman administration a clear strategic middle ground between appeasement and nuclear war: patient, firm containment wherever Moscow probed. **Class Discussion:** According to Kennan, how did Stalin’s style of expansion differ from Adolf Hitler’s reckless military gambles?",
             "hinge_question": "According to Kennan, how did Stalin’s style of expansion differ from Adolf Hitler’s reckless military gambles?"
           },
           "question": "Why did Kennan’s analysis in Source A directly inspire President Truman’s 1947 policy of containment?",
@@ -2472,7 +2472,7 @@ export default {
           "context": "Broadcast across the USSR on 9 February 1946 as Soviet citizens prepared for Supreme Soviet elections.",
           "source_context": "US officials in Washington were so unsettled by Stalin’s 9 February 1946 Bolshoi speech on capitalist crisis and heavy rearmament that they cabled Moscow asking what drove Kremlin conduct—eliciting George Kennan’s Long Telegram on 22 February.",
           "teacher_notes": {
-            "source_context": "US officials in Washington were so unsettled by Stalin’s 9 February 1946 Bolshoi speech on capitalist crisis and heavy rearmament that they cabled Moscow asking what drove Kremlin conduct—eliciting George Kennan’s Long Telegram on 22 February. **Hinge Question:** Which famous 8,000-word American dispatch was written just thirteen days later directly in response to this speech?",
+            "source_context": "US officials in Washington were so unsettled by Stalin’s 9 February 1946 Bolshoi speech on capitalist crisis and heavy rearmament that they cabled Moscow asking what drove Kremlin conduct—eliciting George Kennan’s Long Telegram on 22 February. **Class Discussion:** Which famous 8,000-word American dispatch was written just thirteen days later directly in response to this speech?",
             "hinge_question": "Which famous 8,000-word American dispatch was written just thirteen days later directly in response to this speech?"
           },
           "question": "Why did Stalin’s 9 February 1946 Bolshoi speech (Source B) alarm policy-makers in Washington so deeply?",
@@ -2494,7 +2494,7 @@ export default {
           "context": "Drafted in Washington at the prompting of Soviet Foreign Minister Vyacheslav Molotov in September 1946.",
           "source_context": "Declassified after the Cold War, Novikov’s telegram mirrored Kennan’s warnings from the Soviet perspective, reinforcing Stalin’s belief that tight control over Eastern Europe was vital against encircling US bases.",
           "teacher_notes": {
-            "source_context": "Declassified after the Cold War, Novikov’s telegram mirrored Kennan’s warnings from the Soviet perspective, reinforcing Stalin’s belief that tight control over Eastern Europe was vital against encircling US bases. **Hinge Question:** Which Soviet Foreign Minister encouraged Novikov to draft this hardline assessment of American motives?",
+            "source_context": "Declassified after the Cold War, Novikov’s telegram mirrored Kennan’s warnings from the Soviet perspective, reinforcing Stalin’s belief that tight control over Eastern Europe was vital against encircling US bases. **Class Discussion:** Which Soviet Foreign Minister encouraged Novikov to draft this hardline assessment of American motives?",
             "hinge_question": "Which Soviet Foreign Minister encouraged Novikov to draft this hardline assessment of American motives?"
           },
           "question": "When cross-referenced with Source A, how does Source C show why US–Soviet distrust escalated so rapidly in 1946?",
@@ -2523,7 +2523,7 @@ export default {
           "context": "Located on the boundary between Thuringia (Soviet Zone) and Bavaria (US Zone), the rural hamlet of Mödlareuth was sliced down the middle by the postwar occupation line—later fortified with fences and a concrete wall, earning it the nickname “Little Berlin”.",
           "source_context": "While Churchill used the phrase “Iron Curtain” as a metaphor at Fulton in March 1946, photographs like Mödlareuth in July 1949 show how rapidly the boundary between Soviet- and Western-controlled Europe hardened into a policed physical border dividing neighbours.",
           "teacher_notes": {
-            "source_context": "While Churchill used the phrase “Iron Curtain” as a metaphor at Fulton in March 1946, photographs like Mödlareuth in July 1949 show how rapidly the boundary between Soviet- and Western-controlled Europe hardened into a policed physical border dividing neighbours. **Hinge Question:** Why does a tiny divided village like Mödlareuth make the Iron Curtain harder to dismiss as mere political rhetoric?",
+            "source_context": "While Churchill used the phrase “Iron Curtain” as a metaphor at Fulton in March 1946, photographs like Mödlareuth in July 1949 show how rapidly the boundary between Soviet- and Western-controlled Europe hardened into a policed physical border dividing neighbours. **Class Discussion:** Why does a tiny divided village like Mödlareuth make the Iron Curtain harder to dismiss as mere political rhetoric?",
             "hinge_question": "Why does a tiny divided village like Mödlareuth make the Iron Curtain harder to dismiss as mere political rhetoric?"
           },
           "target_stage": 2,
@@ -2547,7 +2547,7 @@ export default {
           "context": "Delivered to Congress on 12 March 1947 three weeks after Britain announced it could no longer finance the Greek royalist government.",
           "source_context": "Truman’s adviser Senator Arthur Vandenberg reportedly told him he would have to \"scare hell out of the American people\" to win Congressional funding—turning a regional Balkan crisis into the global Truman Doctrine.",
           "teacher_notes": {
-            "source_context": "Truman’s adviser Senator Arthur Vandenberg reportedly told him he would have to \"scare hell out of the American people\" to win Congressional funding—turning a regional Balkan crisis into the global Truman Doctrine. **Hinge Question:** Which bankrupt European ally’s withdrawal in February 1947 forced Truman to make this speech?",
+            "source_context": "Truman’s adviser Senator Arthur Vandenberg reportedly told him he would have to \"scare hell out of the American people\" to win Congressional funding—turning a regional Balkan crisis into the global Truman Doctrine. **Class Discussion:** Which bankrupt European ally’s withdrawal in February 1947 forced Truman to make this speech?",
             "hinge_question": "Which bankrupt European ally’s withdrawal in February 1947 forced Truman to make this speech?"
           },
           "question": "Why did Truman frame aid to Greece and Turkey in Source E as a global ideological struggle between freedom and totalitarianism?",
@@ -3331,7 +3331,7 @@ export default {
         "source_context": {
           "Source C": "Dispatched from the US Embassy in Moscow on 22 February 1946—two weeks after Stalin's Bolshoi speech—George F. Kennan's 8,000-word Long Telegram warned Washington that Soviet leaders were driven by historic Russian insecurity and Marxist hostility to seek expansion, yet remained cautious realists who would back down when met with firm resistance. Circulated widely across Truman's cabinet, Kennan's dispatch provided the intellectual blueprint for America's 1947 policy of containment. Hinge Question: Why did Kennan's claim that the Kremlin was 'sensitive to the logic of force' convince Truman to adopt firm containment without fearing immediate world war?",
           "Source D": "Sent from Washington to Foreign Minister Molotov on 27 September 1946 (heavily guided by Molotov himself), Soviet Ambassador Nikolai Novikov's telegram portrayed the United States as dominated by monopolistic capitalists using overseas military bases and atomic weapons to strive for 'world supremacy' and a future war against the USSR. Read alongside Kennan's telegram, it shows both capitals interpreting every defensive move by the other as aggressive expansionism. Hinge Question: How do the Kennan and Novikov telegrams together prove that mutual fear trapped Washington and Moscow in a classic security dilemma in 1946?",
-          "Source E": "Taken in July 1949 in the tiny hamlet of Mödlareuth, this documentary photograph shows a uniformed border guard and a wooden “BORDER US ZONE” sign dividing neighbours across a narrow village stream—turning Churchill’s 1946 Iron Curtain metaphor into daily reality. **Hinge Question:** Why did Stalin react so angrily to Churchill’s Fulton speech even though Churchill was no longer British Prime Minister?",
+          "Source E": "Taken in July 1949 in the tiny hamlet of Mödlareuth, this documentary photograph shows a uniformed border guard and a wooden “BORDER US ZONE” sign dividing neighbours across a narrow village stream—turning Churchill’s 1946 Iron Curtain metaphor into daily reality. **Class Discussion:** Why did Stalin react so angrily to Churchill’s Fulton speech even though Churchill was no longer British Prime Minister?",
           "Source A": "Addressing a Joint Session of Congress on 12 March 1947—three weeks after bankrupt Britain announced it could no longer fund royalist forces in the Greek Civil War—President Truman requested $400 million for Greece and Turkey and declared it US policy to support 'free peoples' resisting subjugation by armed minorities or outside pressures. By framing local Mediterranean aid as a global struggle between two ways of life, Truman won Republican congressional support and buried US isolationism. Hinge Question: How did the March 1947 Truman Doctrine permanently transform America's peacetime role in Europe and the wider world?",
           "Source B": "Addressing Moscow voters at the Bolshoi Theatre on 9 February 1946 ahead of Supreme Soviet elections, Joseph Stalin argued that World War Two had been an inevitable product of modern monopoly capitalism, warning that future capitalist crises made conflict unavoidable and demanding crash five-year plans in Soviet heavy industry and armaments. Although intended largely to rally exhausted Soviet citizens for post-war reconstruction, policy-makers in Washington read it as a virtual declaration of ideological war. Hinge Question: Why did Washington and Moscow so consistently misread speeches aimed at domestic audiences as threats of foreign aggression?"
         }
@@ -4036,7 +4036,7 @@ export default {
           "context": "Illustrates the three 20-mile air corridors agreed in November 1945 between Western airfields (Lübeck/Bückeburg, Wunstorf/Celle, Rhein-Main/Wiesbaden) and Berlin.",
           "source_context": "In 1948 the United States still held a monopoly on the atomic bomb (deploying B-29 bombers to British bases), meaning Stalin dared not fire on unarmed Allied transports flying inside the legally agreed air corridors.",
           "teacher_notes": {
-            "source_context": "In 1948 the United States still held a monopoly on the atomic bomb (deploying B-29 bombers to British bases), meaning Stalin dared not fire on unarmed Allied transports flying inside the legally agreed air corridors. **Hinge Question:** Why did Stalin hold back from ordering Soviet fighter jets to shoot down cargo planes inside those three corridors?",
+            "source_context": "In 1948 the United States still held a monopoly on the atomic bomb (deploying B-29 bombers to British bases), meaning Stalin dared not fire on unarmed Allied transports flying inside the legally agreed air corridors. **Class Discussion:** Why did Stalin hold back from ordering Soviet fighter jets to shoot down cargo planes inside those three corridors?",
             "hinge_question": "Why did Stalin hold back from ordering Soviet fighter jets to shoot down cargo planes inside those three corridors?"
           },
           "question": "How does Reference Map A explain both West Berlin’s extreme vulnerability in June 1948 and how the Allies bypassed Stalin’s blockade?",
@@ -4061,7 +4061,7 @@ export default {
           "context": "Halvorsen and fellow USAF crews dropped over 23 tons of sweets on miniature parachutes to West Berlin children during 1948–49.",
           "source_context": "Only three years after Allied bombers had flattened Berlin in WWII, photographs of smiling American aircrews dropping sweets to hungry Berlin children recast the USA and Britain as protectors of German freedom.",
           "teacher_notes": {
-            "source_context": "Only three years after Allied bombers had flattened Berlin in WWII, photographs of smiling American aircrews dropping sweets to hungry Berlin children recast the USA and Britain as protectors of German freedom. **Hinge Question:** How did the Berlin Airlift change Western attitudes toward former enemy citizens in western Germany?",
+            "source_context": "Only three years after Allied bombers had flattened Berlin in WWII, photographs of smiling American aircrews dropping sweets to hungry Berlin children recast the USA and Britain as protectors of German freedom. **Class Discussion:** How did the Berlin Airlift change Western attitudes toward former enemy citizens in western Germany?",
             "hinge_question": "How did the Berlin Airlift change Western attitudes toward former enemy citizens in western Germany?"
           },
           "question": "Why was \"Operation Little Vittles\" (Source B) a major propaganda triumph for the United States during the Berlin Crisis?",
@@ -4083,7 +4083,7 @@ export default {
           "context": "Signed in Washington D.C. on 4 April 1949 by 12 founding nations including the USA, Britain, France, and Canada.",
           "source_context": "While Western Europe viewed Article 5 as a purely defensive shield against the Red Army after Prague and Berlin, Moscow condemned NATO as an aggressive anti-Soviet coalition encircling the USSR.",
           "teacher_notes": {
-            "source_context": "While Western Europe viewed Article 5 as a purely defensive shield against the Red Army after Prague and Berlin, Moscow condemned NATO as an aggressive anti-Soviet coalition encircling the USSR. **Hinge Question:** How did Stalin view the signing of NATO in April 1949 while the Berlin Blockade was still underway?",
+            "source_context": "While Western Europe viewed Article 5 as a purely defensive shield against the Red Army after Prague and Berlin, Moscow condemned NATO as an aggressive anti-Soviet coalition encircling the USSR. **Class Discussion:** How did Stalin view the signing of NATO in April 1949 while the Berlin Blockade was still underway?",
             "hinge_question": "How did Stalin view the signing of NATO in April 1949 while the Berlin Blockade was still underway?"
           },
           "question": "Why was Article 5 of the North Atlantic Treaty (Source C) a revolutionary shift in US foreign policy in April 1949?",
@@ -4110,7 +4110,7 @@ export default {
           "context": "Detonated at Bikini Atoll on 1 March 1954 as the superpower thermonuclear arms race accelerated.",
           "source_context": "Once the USSR broke the US atomic monopoly in August 1949, both superpowers raced into thermonuclear H-bombs (1952–54) and intercontinental ballistic missiles (1957), creating a balance of terror.",
           "teacher_notes": {
-            "source_context": "Once the USSR broke the US atomic monopoly in August 1949, both superpowers raced into thermonuclear H-bombs (1952–54) and intercontinental ballistic missiles (1957), creating a balance of terror. **Hinge Question:** What delivery technology tested by the USSR in 1957 made hydrogen bombs even more terrifying to Americans?",
+            "source_context": "Once the USSR broke the US atomic monopoly in August 1949, both superpowers raced into thermonuclear H-bombs (1952–54) and intercontinental ballistic missiles (1957), creating a balance of terror. **Class Discussion:** What delivery technology tested by the USSR in 1957 made hydrogen bombs even more terrifying to Americans?",
             "hinge_question": "What delivery technology tested by the USSR in 1957 made hydrogen bombs even more terrifying to Americans?"
           },
           "question": "Paradoxically, how did thermonuclear H-bombs like Source D make a direct battlefield war between the USA and USSR LESS likely while raising global tension?",
@@ -4132,7 +4132,7 @@ export default {
           "context": "Signed in Warsaw on 14 May 1955, five days after West Germany formally joined NATO.",
           "source_context": "Although Khrushchev framed the Warsaw Pact as collective defence against a rearmed West Germany inside NATO, unified Soviet command also gave Moscow a legal pretext to station Red Army divisions permanently inside its satellite states.",
           "teacher_notes": {
-            "source_context": "Although Khrushchev framed the Warsaw Pact as collective defence against a rearmed West Germany inside NATO, unified Soviet command also gave Moscow a legal pretext to station Red Army divisions permanently inside its satellite states. **Hinge Question:** Against which countries would Warsaw Pact tanks actually be deployed in 1956 and 1968?",
+            "source_context": "Although Khrushchev framed the Warsaw Pact as collective defence against a rearmed West Germany inside NATO, unified Soviet command also gave Moscow a legal pretext to station Red Army divisions permanently inside its satellite states. **Class Discussion:** Against which countries would Warsaw Pact tanks actually be deployed in 1956 and 1968?",
             "hinge_question": "Against which countries would Warsaw Pact tanks actually be deployed in 1956 and 1968?"
           },
           "question": "What specific Western action in May 1955 does Source E cite to justify Khrushchev creating the Warsaw Pact?",
@@ -5503,7 +5503,7 @@ export default {
           "context": "Delivered behind closed doors in Moscow in February 1956, then leaked to Western intelligence and broadcast back into Eastern Europe.",
           "source_context": "Khrushchev wanted to end arbitrary Stalinist purges inside the Communist Party while keeping one-party rule intact—yet Hungarians heard his speech as a green light to sweep away Stalinist dictatorship altogether.",
           "teacher_notes": {
-            "source_context": "Khrushchev wanted to end arbitrary Stalinist purges inside the Communist Party while keeping one-party rule intact—yet Hungarians heard his speech as a green light to sweep away Stalinist dictatorship altogether. **Hinge Question:** Did Khrushchev intend \"de-Stalinisation\" to end one-party Communist rule or weaken the Warsaw Pact?",
+            "source_context": "Khrushchev wanted to end arbitrary Stalinist purges inside the Communist Party while keeping one-party rule intact—yet Hungarians heard his speech as a green light to sweep away Stalinist dictatorship altogether. **Class Discussion:** Did Khrushchev intend \"de-Stalinisation\" to end one-party Communist rule or weaken the Warsaw Pact?",
             "hinge_question": "Did Khrushchev intend \"de-Stalinisation\" to end one-party Communist rule or weaken the Warsaw Pact?"
           },
           "question": "How did Khrushchev’s words in Source A unintentionally help spark the October 1956 uprising in Hungary?",
@@ -5527,7 +5527,7 @@ export default {
           "context": "Distributed across Budapest on 22 October 1956, inspiring over 200,000 demonstrators to march the next afternoon.",
           "source_context": "Notice how Point 3 backed reformist Communist Imre Nagy while Points 1, 5, and 12 demanded Soviet troop withdrawal and multi-party democracy—symbolised across Budapest by demonstrators cutting the Stalinist emblem out of the national flag.",
           "teacher_notes": {
-            "source_context": "Notice how Point 3 backed reformist Communist Imre Nagy while Points 1, 5, and 12 demanded Soviet withdrawal and multi-party democracy—combining socialist reform with anti-Soviet national liberation. **Hinge Question:** Why did the students initially call for \"Comrade Imre Nagy\" rather than an anti-communist exile?",
+            "source_context": "Notice how Point 3 backed reformist Communist Imre Nagy while Points 1, 5, and 12 demanded Soviet withdrawal and multi-party democracy—combining socialist reform with anti-Soviet national liberation. **Class Discussion:** Why did the students initially call for \"Comrade Imre Nagy\" rather than an anti-communist exile?",
             "hinge_question": "Why did the students initially call for \"Comrade Imre Nagy\" rather than an anti-communist exile?"
           },
           "caption": "Hungarian national flags with the Rákosi-era Soviet coat-of-arms cut out (\"the flag with the hole\") flying from Budapest balconies in October 1956 alongside the student manifesto demands.",
@@ -5554,7 +5554,7 @@ export default {
           "context": "Broadcast from the Hungarian Parliament building as 1,000+ Soviet tanks entered Budapest at dawn on 4 November 1956.",
           "source_context": "Minutes after broadcasting this appeal to the world, Nagy was forced to flee to the Yugoslav Embassy as Soviet armour overwhelmed Hungarian resistance without any Western military intervention.",
           "teacher_notes": {
-            "source_context": "Minutes after broadcasting this appeal to the world, Nagy was forced to flee to the Yugoslav Embassy as Soviet armour overwhelmed Hungarian resistance without any Western military intervention. **Hinge Question:** How had US-backed Radio Free Europe broadcasts contributed to Hungarian expectations of Western help?",
+            "source_context": "Minutes after broadcasting this appeal to the world, Nagy was forced to flee to the Yugoslav Embassy as Soviet armour overwhelmed Hungarian resistance without any Western military intervention. **Class Discussion:** How had US-backed Radio Free Europe broadcasts contributed to Hungarian expectations of Western help?",
             "hinge_question": "How had US-backed Radio Free Europe broadcasts contributed to Hungarian expectations of Western help?"
           },
           "question": "Why did Imre Nagy address \"the entire world\" in his 4 November 1956 dawn broadcast (Source C), and why did his appeal fail?",
@@ -5581,7 +5581,7 @@ export default {
           "context": "Photographed in Budapest in November 1956 during two weeks of urban fighting in which ~2,500 Hungarians died.",
           "source_context": "Smuggled photographs of blasted Budapest streets and Soviet tanks horrified Western public opinion, shattering Khrushchev’s post-Stalin image of \"peaceful coexistence\" even though NATO dared not intervene militarily.",
           "teacher_notes": {
-            "source_context": "Smuggled photographs of blasted Budapest streets and Soviet tanks horrified Western public opinion, shattering Khrushchev’s post-Stalin image of \"peaceful coexistence\" even though NATO dared not intervene militarily. **Hinge Question:** Why did thousands of Western European Communist Party members tear up their membership cards in November 1956?",
+            "source_context": "Smuggled photographs of blasted Budapest streets and Soviet tanks horrified Western public opinion, shattering Khrushchev’s post-Stalin image of \"peaceful coexistence\" even though NATO dared not intervene militarily. **Class Discussion:** Why did thousands of Western European Communist Party members tear up their membership cards in November 1956?",
             "hinge_question": "Why did thousands of Western European Communist Party members tear up their membership cards in November 1956?"
           },
           "question": "Looking closely at the abandoned Soviet tank with open turret hatches and the blown-out apartment storeys behind it, what can you infer about the fighting in Budapest—and why did photos like this undermine Khrushchev's claims of 'peaceful coexistence'?",
@@ -5606,7 +5606,7 @@ export default {
           "context": "Launched by the Soviet Union on 4 October 1957 using an R-7 intercontinental ballistic missile booster.",
           "source_context": "Coming eleven months after Western inaction over Hungary, Sputnik 1 convinced Americans they faced a \"missile gap\" and emboldened Khrushchev to challenge the Western Allies directly in Berlin in November 1958.",
           "teacher_notes": {
-            "source_context": "Coming eleven months after Western inaction over Hungary, Sputnik 1 convinced Americans they faced a \"missile gap\" and emboldened Khrushchev to challenge the Western Allies directly in Berlin in November 1958. **Hinge Question:** Why was the rocket that launched Sputnik far more alarming to the Pentagon than the bleeping metal sphere itself?",
+            "source_context": "Coming eleven months after Western inaction over Hungary, Sputnik 1 convinced Americans they faced a \"missile gap\" and emboldened Khrushchev to challenge the Western Allies directly in Berlin in November 1958. **Class Discussion:** Why was the rocket that launched Sputnik far more alarming to the Pentagon than the bleeping metal sphere itself?",
             "hinge_question": "Why was the rocket that launched Sputnik far more alarming to the Pentagon than the bleeping metal sphere itself?"
           },
           "question": "Why did the launch of Sputnik 1 in October 1957 (Source E), less than a year after Hungary, intensify Cold War tension and embolden Khrushchev?",
@@ -7232,7 +7232,7 @@ export default {
           "context": "Delivered to Washington, London, and Paris in November 1958 as East Germany’s skilled workforce drained rapidly through West Berlin.",
           "source_context": "While millions of educated East Germans used West Berlin’s open sector boundary to escape Walter Ulbricht’s GDR, Khrushchev’s official November 1958 diplomatic note accused the West of using the city for sabotage and demanded Allied withdrawal within six months.",
           "teacher_notes": {
-            "source_context": "While millions of educated East Germans used West Berlin’s open sector boundary to escape Walter Ulbricht’s GDR, Khrushchev’s official November 1958 diplomatic note accused the West of using the city for sabotage and demanded Allied withdrawal within six months. **Hinge Question:** What would have happened to West Berlin’s 2.2 million citizens if Western troops had actually withdrawn under this \"free city\" proposal?",
+            "source_context": "While millions of educated East Germans used West Berlin’s open sector boundary to escape Walter Ulbricht’s GDR, Khrushchev’s official November 1958 diplomatic note accused the West of using the city for sabotage and demanded Allied withdrawal within six months. **Class Discussion:** What would have happened to West Berlin’s 2.2 million citizens if Western troops had actually withdrawn under this \"free city\" proposal?",
             "hinge_question": "What would have happened to West Berlin’s 2.2 million citizens if Western troops had actually withdrawn under this \"free city\" proposal?"
           },
           "question": "Why did Khrushchev frame West Berlin as an \"espionage\" base in Source A rather than admitting the real scale of East Germany’s refugee crisis?",
@@ -7256,7 +7256,7 @@ export default {
           "context": "Spoken candidly by Kennedy ten minutes after leaving his bruising Vienna talks where Khrushchev renewed the six-month Berlin Ultimatum.",
           "source_context": "Shaken by Khrushchev’s aggressive bullying at Vienna just seven weeks after the failed Bay of Pigs landing in Cuba, Kennedy confided to journalist James Reston that he had to demonstrate firm military resolve over West Berlin.",
           "teacher_notes": {
-            "source_context": "Shaken by Khrushchev’s aggressive bullying at Vienna just seven weeks after the failed Bay of Pigs landing in Cuba, Kennedy confided to journalist James Reston that he had to demonstrate firm military resolve over West Berlin. **Hinge Question:** How did events in Cuba in April 1961 directly affect Khrushchev’s tone toward Kennedy in Vienna two months later?",
+            "source_context": "Shaken by Khrushchev’s aggressive bullying at Vienna just seven weeks after the failed Bay of Pigs landing in Cuba, Kennedy confided to journalist James Reston that he had to demonstrate firm military resolve over West Berlin. **Class Discussion:** How did events in Cuba in April 1961 directly affect Khrushchev’s tone toward Kennedy in Vienna two months later?",
             "hinge_question": "How did events in Cuba in April 1961 directly affect Khrushchev’s tone toward Kennedy in Vienna two months later?"
           },
           "question": "What can you infer from Source B about how the June 1961 Vienna Summit shaped Kennedy’s military decisions over the summer of 1961?",
@@ -7280,7 +7280,7 @@ export default {
           "context": "Written three days after 13 August 1961, when shocked West Berliners initially felt abandoned by Washington’s calm military response.",
           "source_context": "Outraged as families were torn apart by barbed wire on 13 August 1961, West Berlin Mayor Willy Brandt warned Kennedy that Western restraint looked like weakness—prompting JFK to dispatch Vice-President Johnson and General Lucius Clay to reassure the city without risking war.",
           "teacher_notes": {
-            "source_context": "Outraged as families were torn apart by barbed wire on 13 August 1961, West Berlin Mayor Willy Brandt warned Kennedy that Western restraint looked like weakness—prompting JFK to dispatch Vice-President Johnson and General Lucius Clay to reassure the city without risking war. **Hinge Question:** How does comparing Source C (August 1961) with Source E (June 1963) show how West Berliners’ attitude toward Kennedy changed over two years?",
+            "source_context": "Outraged as families were torn apart by barbed wire on 13 August 1961, West Berlin Mayor Willy Brandt warned Kennedy that Western restraint looked like weakness—prompting JFK to dispatch Vice-President Johnson and General Lucius Clay to reassure the city without risking war. **Class Discussion:** How does comparing Source C (August 1961) with Source E (June 1963) show how West Berliners’ attitude toward Kennedy changed over two years?",
             "hinge_question": "How does comparing Source C (August 1961) with Source E (June 1963) show how West Berliners’ attitude toward Kennedy changed over two years?"
           },
           "question": "Why did President Kennedy resist Mayor Brandt’s plea in Source C to tear down the barbed wire in East Berlin by military force in August 1961?",
@@ -7307,7 +7307,7 @@ export default {
           "context": "Triggered in late October 1961 when East German border guards tried to inspect the papers of a senior US diplomat entering East Berlin.",
           "source_context": "Ten weeks after the Berlin Wall went up, US Commander General Lucius Clay sent armed M48 tanks to Checkpoint Charlie to enforce Allied four-power access rights, met within hours by unmarked Soviet T-55 tanks just 100 metres away.",
           "teacher_notes": {
-            "source_context": "Ten weeks after the Berlin Wall went up, US Commander General Lucius Clay sent armed M48 tanks to Checkpoint Charlie to enforce Allied four-power access rights, met within hours by unmarked Soviet T-55 tanks just 100 metres away. **Hinge Question:** Why did Kennedy and Khrushchev use secret back-channel diplomacy to withdraw one tank at a time rather than demanding the other side retreat first?",
+            "source_context": "Ten weeks after the Berlin Wall went up, US Commander General Lucius Clay sent armed M48 tanks to Checkpoint Charlie to enforce Allied four-power access rights, met within hours by unmarked Soviet T-55 tanks just 100 metres away. **Class Discussion:** Why did Kennedy and Khrushchev use secret back-channel diplomacy to withdraw one tank at a time rather than demanding the other side retreat first?",
             "hinge_question": "Why did Kennedy and Khrushchev use secret back-channel diplomacy to withdraw one tank at a time rather than demanding the other side retreat first?"
           },
           "question": "Why was the October 1961 confrontation at Checkpoint Charlie shown in Source D one of the most dangerous moments of the Cold War in Europe?",
@@ -7332,7 +7332,7 @@ export default {
           "context": "Photographed during Kennedy’s eight-hour visit to West Berlin on 26 June 1963, where over one million Berliners lined the streets.",
           "source_context": "Nearly two years after the Berlin Wall divided the city, immense crowds greeted Kennedy’s motorcade in West Berlin on the day he delivered his famous \"Ich bin ein Berliner\" address outside Schöneberg Rathaus.",
           "teacher_notes": {
-            "source_context": "Nearly two years after the Berlin Wall divided the city, immense crowds greeted Kennedy’s motorcade in West Berlin on the day he delivered his famous \"Ich bin ein Berliner\" address outside Schöneberg Rathaus. **Hinge Question:** Why did Kennedy say in West Berlin that \"we have never had to put a wall up to keep our people in\"?",
+            "source_context": "Nearly two years after the Berlin Wall divided the city, immense crowds greeted Kennedy’s motorcade in West Berlin on the day he delivered his famous \"Ich bin ein Berliner\" address outside Schöneberg Rathaus. **Class Discussion:** Why did Kennedy say in West Berlin that \"we have never had to put a wall up to keep our people in\"?",
             "hinge_question": "Why did Kennedy say in West Berlin that \"we have never had to put a wall up to keep our people in\"?"
           },
           "question": "How does the public reception shown in Source E illustrate why the Berlin Wall became a propaganda triumph for the United States by June 1963?",
@@ -8911,7 +8911,7 @@ export default {
           "context": "Photographed in April 1959 when President Eisenhower snubbed Castro by playing golf rather than meeting him at the White House.",
           "source_context": "In April 1959 Castro visited Washington insisting his revolution was humanist and nationalist rather than Communist, yet US hostility to Cuban land reform and nationalisation rapidly soured relations and opened the door to Khrushchev’s 1960 trade deals.",
           "teacher_notes": {
-            "source_context": "In April 1959 Castro visited Washington insisting his revolution was humanist and nationalist rather than Communist, yet US hostility to Cuban land reform and nationalisation rapidly soured relations and opened the door to Khrushchev’s 1960 trade deals. **Hinge Question:** When did Fidel Castro first publicly declare himself a Marxist-Leninist—before or after the CIA’s Bay of Pigs invasion?",
+            "source_context": "In April 1959 Castro visited Washington insisting his revolution was humanist and nationalist rather than Communist, yet US hostility to Cuban land reform and nationalisation rapidly soured relations and opened the door to Khrushchev’s 1960 trade deals. **Class Discussion:** When did Fidel Castro first publicly declare himself a Marxist-Leninist—before or after the CIA’s Bay of Pigs invasion?",
             "hinge_question": "When did Fidel Castro first publicly declare himself a Marxist-Leninist—before or after the CIA’s Bay of Pigs invasion?"
           },
           "question": "Why does Castro’s April 1959 visit to Washington in Source A challenge the claim that the Cuban Revolution began as a Soviet Communist plot?",
@@ -8936,7 +8936,7 @@ export default {
           "context": "Photographed in late October 1962 as US Navy warships and patrol aircraft monitored Soviet merchant vessels approaching Cuba.",
           "source_context": "Under international law a military \"blockade\" was a formal act of war, so Kennedy instituted a selective 500-mile naval \"quarantine\" against offensive weapons—placing the fateful choice of whether to fire first onto Khrushchev’s approaching captains.",
           "teacher_notes": {
-            "source_context": "Under international law a military \"blockade\" was a formal act of war, so Kennedy instituted a selective 500-mile naval \"quarantine\" against offensive weapons—placing the fateful choice of whether to fire first onto Khrushchev’s approaching captains. **Hinge Question:** Why did Kennedy carefully call this naval ring a \"quarantine\" rather than a \"blockade\" in his 22 October television broadcast?",
+            "source_context": "Under international law a military \"blockade\" was a formal act of war, so Kennedy instituted a selective 500-mile naval \"quarantine\" against offensive weapons—placing the fateful choice of whether to fire first onto Khrushchev’s approaching captains. **Class Discussion:** Why did Kennedy carefully call this naval ring a \"quarantine\" rather than a \"blockade\" in his 22 October television broadcast?",
             "hinge_question": "Why did Kennedy carefully call this naval ring a \"quarantine\" rather than a \"blockade\" in his 22 October television broadcast?"
           },
           "question": "Why did President Kennedy choose the naval \"quarantine\" shown in Source B on 22 October 1962 rather than ordering immediate airstrikes on Cuba?",
@@ -8961,7 +8961,7 @@ export default {
           "context": "Captured by Major Richard Heyser’s U-2 flight over western Cuba on 14 October 1962, beginning the Thirteen Days.",
           "source_context": "Despite repeated Soviet assurances that Moscow was sending only defensive weapons to Cuba, CIA photo-analysts spotted eight Soviet R-12 medium-range ballistic missile trailers and erector-launchers in this 14 October 1962 U-2 plate over San Cristóbal.",
           "teacher_notes": {
-            "source_context": "Despite repeated Soviet assurances that Moscow was sending only defensive weapons to Cuba, CIA photo-analysts spotted eight Soviet R-12 medium-range ballistic missile trailers and erector-launchers in this 14 October 1962 U-2 plate over San Cristóbal. **Hinge Question:** Why was displaying enlarged copies of Source C at the United Nations on 25 October 1962 vital for winning international backing?",
+            "source_context": "Despite repeated Soviet assurances that Moscow was sending only defensive weapons to Cuba, CIA photo-analysts spotted eight Soviet R-12 medium-range ballistic missile trailers and erector-launchers in this 14 October 1962 U-2 plate over San Cristóbal. **Class Discussion:** Why was displaying enlarged copies of Source C at the United Nations on 25 October 1962 vital for winning international backing?",
             "hinge_question": "Why was displaying enlarged copies of Source C at the United Nations on 25 October 1962 vital for winning international backing?"
           },
           "question": "Why did the intelligence evidence in Source C trigger an immediate superpower crisis when placed on President Kennedy’s desk on 16 October 1962?",
@@ -8983,7 +8983,7 @@ export default {
           "context": "Sent via slow teletype channels on 26 October 1962—delays that directly inspired the June 1963 Moscow–Washington \"hotline\".",
           "source_context": "Written personally by Khrushchev as US invasion preparations intensified in Florida, this emotional 26 October letter offered the framework for compromise—though hours later Kremlin hardliners pressed a second letter demanding US Jupiter missiles leave Turkey.",
           "teacher_notes": {
-            "source_context": "Written personally by Khrushchev as US invasion preparations intensified in Florida, this emotional 26 October letter offered the framework for compromise—though hours later Kremlin hardliners pressed a second letter demanding US Jupiter missiles leave Turkey. **Hinge Question:** Why did Robert Kennedy advise answering this 26 October letter publicly while ignoring Khrushchev’s harsher second letter of 27 October?",
+            "source_context": "Written personally by Khrushchev as US invasion preparations intensified in Florida, this emotional 26 October letter offered the framework for compromise—though hours later Kremlin hardliners pressed a second letter demanding US Jupiter missiles leave Turkey. **Class Discussion:** Why did Robert Kennedy advise answering this 26 October letter publicly while ignoring Khrushchev’s harsher second letter of 27 October?",
             "hinge_question": "Why did Robert Kennedy advise answering this 26 October letter publicly while ignoring Khrushchev’s harsher second letter of 27 October?"
           },
           "question": "What does Khrushchev’s \"knot of war\" metaphor in Source D reveal about why he sought an urgent diplomatic exit on 26 October 1962?",
@@ -9007,7 +9007,7 @@ export default {
           "context": "Signed in Moscow on 5 August 1963, two months after the direct Moscow–Washington \"hotline\" was agreed in June 1963.",
           "source_context": "Shaken by the Thirteen Days, Kennedy and Khrushchev moved swiftly in summer 1963 to install the Moscow–Washington \"hotline\" and sign the Limited Test Ban Treaty—though underground nuclear testing remained legal because neither side agreed on on-site inspections.",
           "teacher_notes": {
-            "source_context": "Shaken by the Thirteen Days, Kennedy and Khrushchev moved swiftly in summer 1963 to install the Moscow–Washington \"hotline\" and sign the Limited Test Ban Treaty—though underground nuclear testing remained legal because neither side agreed on on-site inspections. **Hinge Question:** What type of nuclear testing was still legally permitted under Source E, showing the limits of 1963 arms control?",
+            "source_context": "Shaken by the Thirteen Days, Kennedy and Khrushchev moved swiftly in summer 1963 to install the Moscow–Washington \"hotline\" and sign the Limited Test Ban Treaty—though underground nuclear testing remained legal because neither side agreed on on-site inspections. **Class Discussion:** What type of nuclear testing was still legally permitted under Source E, showing the limits of 1963 arms control?",
             "hinge_question": "What type of nuclear testing was still legally permitted under Source E, showing the limits of 1963 arms control?"
           },
           "question": "How does Source E demonstrate that the October 1962 Cuban Missile Crisis marked a major turning point toward superpower cooperation?",
@@ -10469,7 +10469,7 @@ export default {
           "context": "Published by Dubček’s Central Committee on 5 April 1968 as the official blueprint of the Prague Spring.",
           "source_context": "Notice the deliberate balancing act inside the Action Programme: radical domestic liberalisation (ending censorship) paired with explicit loyalty to the Soviet alliance so Moscow would not repeat 1956 Budapest.",
           "teacher_notes": {
-            "source_context": "Notice the deliberate balancing act inside the Action Programme: radical domestic liberalisation (ending censorship) paired with explicit loyalty to the Soviet alliance so Moscow would not repeat 1956 Budapest. **Hinge Question:** Why had Imre Nagy’s fate in Hungary twelve years earlier taught Dubček to include that final foreign-policy pledge?",
+            "source_context": "Notice the deliberate balancing act inside the Action Programme: radical domestic liberalisation (ending censorship) paired with explicit loyalty to the Soviet alliance so Moscow would not repeat 1956 Budapest. **Class Discussion:** Why had Imre Nagy’s fate in Hungary twelve years earlier taught Dubček to include that final foreign-policy pledge?",
             "hinge_question": "Why had Imre Nagy’s fate in Hungary twelve years earlier taught Dubček to include that final foreign-policy pledge?"
           },
           "question": "How did Alexander Dubček try in Source A to satisfy dissatisfied Czechoslovak citizens while simultaneously reassuring Moscow?",
@@ -10519,7 +10519,7 @@ export default {
           "context": "Published in Prague on 27 June 1968, the very day Czechoslovakia’s National Assembly formally abolished press censorship by law.",
           "source_context": "Signed by prominent scientists, Olympic champion Emil Zátopek, and writers, \"Two Thousand Words\" was cited furiously by Brezhnev as proof that ending censorship invited open rebellion against Communist rule.",
           "teacher_notes": {
-            "source_context": "Signed by prominent scientists, Olympic champion Emil Zátopek, and writers, \"Two Thousand Words\" was cited furiously by Brezhnev as proof that ending censorship invited open rebellion against Communist rule. **Hinge Question:** Why was Dubček unable to stop Prague newspapers printing Vaculík’s manifesto even though it embarrassed his leadership?",
+            "source_context": "Signed by prominent scientists, Olympic champion Emil Zátopek, and writers, \"Two Thousand Words\" was cited furiously by Brezhnev as proof that ending censorship invited open rebellion against Communist rule. **Class Discussion:** Why was Dubček unable to stop Prague newspapers printing Vaculík’s manifesto even though it embarrassed his leadership?",
             "hinge_question": "Why was Dubček unable to stop Prague newspapers printing Vaculík’s manifesto even though it embarrassed his leadership?"
           },
           "question": "Why did the publication of Source C in June 1968 alarm Leonid Brezhnev far more than Dubček’s official April Action Programme?",
@@ -10543,7 +10543,7 @@ export default {
           "context": "Recorded secretly by Kremlin stenographers one week before Warsaw Pact armies crossed the Czechoslovak border.",
           "source_context": "Declassified from Kremlin archives in the 1990s, this tense one-hour call captures the exact moment Brezhnev concluded Dubček would never reimpose censorship—four days before the Politburo formally voted to invade.",
           "teacher_notes": {
-            "source_context": "Declassified from Kremlin archives in the 1990s, this tense one-hour call captures the exact moment Brezhnev concluded Dubček would never reimpose censorship—four days before the Politburo formally voted to invade. **Hinge Question:** What did Brezhnev mean by warning Dubček on 13 August that Moscow would \"adopt new, independent measures\"?",
+            "source_context": "Declassified from Kremlin archives in the 1990s, this tense one-hour call captures the exact moment Brezhnev concluded Dubček would never reimpose censorship—four days before the Politburo formally voted to invade. **Class Discussion:** What did Brezhnev mean by warning Dubček on 13 August that Moscow would \"adopt new, independent measures\"?",
             "hinge_question": "What did Brezhnev mean by warning Dubček on 13 August that Moscow would \"adopt new, independent measures\"?"
           },
           "question": "When cross-referenced with Source A, what does Source D reveal about why summer summit diplomacy at Čierna nad Tisou and Bratislava broke down by mid-August 1968?",
@@ -10567,7 +10567,7 @@ export default {
           "context": "Drafted at an emergency summit in Warsaw on 14–15 July 1968 after Dubček declined to attend multilateral interrogation.",
           "source_context": "Notice how Source E already foreshadows the later Brezhnev Doctrine (\"no longer your affair alone\"), while Nicolae Ceaușescu’s Romania refused to attend or sign.",
           "teacher_notes": {
-            "source_context": "Notice how Source E already foreshadows the later Brezhnev Doctrine (\"no longer your affair alone\"), while Nicolae Ceaușescu’s Romania refused to attend or sign. **Hinge Question:** Which Warsaw Pact member state conspicuously refused to attend the Warsaw meeting or sign this July 1968 warning letter?",
+            "source_context": "Notice how Source E already foreshadows the later Brezhnev Doctrine (\"no longer your affair alone\"), while Nicolae Ceaușescu’s Romania refused to attend or sign. **Class Discussion:** Which Warsaw Pact member state conspicuously refused to attend the Warsaw meeting or sign this July 1968 warning letter?",
             "hinge_question": "Which Warsaw Pact member state conspicuously refused to attend the Warsaw meeting or sign this July 1968 warning letter?"
           },
           "question": "What both ideological and strategic arguments do the five Warsaw Pact leaders use in Source E to justify interfering in Czechoslovakia’s domestic reforms?",
@@ -12071,7 +12071,7 @@ export default {
           "context": "Taken outside Prague Castle hours after 500,000 Warsaw Pact troops entered Czechoslovakia on 20–21 August 1968.",
           "source_context": "Brezhnev deliberately included Polish, Hungarian, and Bulgarian troops so Moscow could portray the operation as collective \"Warsaw Pact fraternal assistance\" rather than a purely Russian occupation—though East German NVA divisions were held back at the border at the last moment to avoid evoking 1939 Nazi memories.",
           "teacher_notes": {
-            "source_context": "Brezhnev deliberately included Polish, Hungarian, and Bulgarian troops so Moscow could portray the operation as collective \"Warsaw Pact fraternal assistance\" rather than a purely Russian occupation—though East German NVA divisions were held back at the border at the last moment to avoid evoking 1939 Nazi memories. **Hinge Question:** Why did Moscow deploy Polish, Hungarian, and Bulgarian units alongside Soviet troops rather than invading with the Red Army alone?",
+            "source_context": "Brezhnev deliberately included Polish, Hungarian, and Bulgarian troops so Moscow could portray the operation as collective \"Warsaw Pact fraternal assistance\" rather than a purely Russian occupation—though East German NVA divisions were held back at the border at the last moment to avoid evoking 1939 Nazi memories. **Class Discussion:** Why did Moscow deploy Polish, Hungarian, and Bulgarian units alongside Soviet troops rather than invading with the Red Army alone?",
             "hinge_question": "Why did Moscow deploy Polish, Hungarian, and Bulgarian units alongside Soviet troops rather than invading with the Red Army alone?"
           },
           "question": "What can you infer from Source A about why the Czechoslovak government ordered its armed forces not to fight the August 1968 invasion?",
@@ -12093,7 +12093,7 @@ export default {
           "context": "Delivered in Warsaw in November 1968 to Communist delegates across the Eastern Bloc.",
           "source_context": "Known in the West as the Brezhnev Doctrine, this principle of \"limited sovereignty\" froze political reform across the Warsaw Pact for twenty-one years (and was invoked again in Afghanistan in 1979) until Mikhail Gorbachev replaced it with the \"Sinatra Doctrine\" in 1989.",
           "teacher_notes": {
-            "source_context": "Known in the West as the Brezhnev Doctrine, this principle of \"limited sovereignty\" froze political reform across the Warsaw Pact for twenty-one years (and was invoked again in Afghanistan in 1979) until Mikhail Gorbachev replaced it with the \"Sinatra Doctrine\" in 1989. **Hinge Question:** Until which Soviet leader took power in the late 1980s did the Brezhnev Doctrine lock Eastern Europe under one-party rule?",
+            "source_context": "Known in the West as the Brezhnev Doctrine, this principle of \"limited sovereignty\" froze political reform across the Warsaw Pact for twenty-one years (and was invoked again in Afghanistan in 1979) until Mikhail Gorbachev replaced it with the \"Sinatra Doctrine\" in 1989. **Class Discussion:** Until which Soviet leader took power in the late 1980s did the Brezhnev Doctrine lock Eastern Europe under one-party rule?",
             "hinge_question": "Until which Soviet leader took power in the late 1980s did the Brezhnev Doctrine lock Eastern Europe under one-party rule?"
           },
           "question": "How did Brezhnev use Source B both to justify the August 1968 invasion of Czechoslovakia and to deter future reform across Eastern Europe?",
@@ -12120,7 +12120,7 @@ export default {
           "context": "Dubček remained nominally in office from August 1968 until April 1969 while Moscow stripped away his reforms step-by-step.",
           "source_context": "Unlike Imre Nagy—hanged after a secret trial in 1958—Dubček survived arrest in Moscow, was forced to announce the return of censorship himself, and spent two decades working in the Slovak forestry service until returning triumphantly alongside Václav Havel during the 1989 Velvet Revolution.",
           "teacher_notes": {
-            "source_context": "Unlike Imre Nagy—hanged after a secret trial in 1958—Dubček survived arrest in Moscow, was forced to announce the return of censorship himself, and spent two decades working in the Slovak forestry service until returning triumphantly alongside Václav Havel during the 1989 Velvet Revolution. **Hinge Question:** What humbling job was Dubček eventually given in Slovakia during Husák’s twenty-year \"normalisation\"?",
+            "source_context": "Unlike Imre Nagy—hanged after a secret trial in 1958—Dubček survived arrest in Moscow, was forced to announce the return of censorship himself, and spent two decades working in the Slovak forestry service until returning triumphantly alongside Václav Havel during the 1989 Velvet Revolution. **Class Discussion:** What humbling job was Dubček eventually given in Slovakia during Husák’s twenty-year \"normalisation\"?",
             "hinge_question": "What humbling job was Dubček eventually given in Slovakia during Husák’s twenty-year \"normalisation\"?"
           },
           "question": "Why did Moscow force Alexander Dubček (Source C) to sign the Moscow Protocol and demote him gradually by April 1969 instead of executing him as it had executed Imre Nagy after 1956?",
@@ -12142,7 +12142,7 @@ export default {
           "context": "Published in Communist newspapers in Paris and Rome within twenty-four hours of Soviet tanks entering Prague.",
           "source_context": "For the French Communist Party—historically one of Moscow’s most loyal supporters—\"reprobation\" marked a historic rupture, proving that crushing \"Socialism with a human face\" destroyed Moscow’s moral authority among Western socialists.",
           "teacher_notes": {
-            "source_context": "For the French Communist Party—historically one of Moscow’s most loyal supporters—\"reprobation\" marked a historic rupture, proving that crushing \"Socialism with a human face\" destroyed Moscow’s moral authority among Western socialists. **Hinge Question:** Why did French and Italian Communist leaders need to distance themselves urgently from Soviet tanks in front of Western European voters?",
+            "source_context": "For the French Communist Party—historically one of Moscow’s most loyal supporters—\"reprobation\" marked a historic rupture, proving that crushing \"Socialism with a human face\" destroyed Moscow’s moral authority among Western socialists. **Class Discussion:** Why did French and Italian Communist leaders need to distance themselves urgently from Soviet tanks in front of Western European voters?",
             "hinge_question": "Why did French and Italian Communist leaders need to distance themselves urgently from Soviet tanks in front of Western European voters?"
           },
           "question": "When cross-referenced with Source B, what does Source D reveal about the unintended damage the 1968 invasion inflicted on Soviet leadership of world communism?",
@@ -12166,7 +12166,7 @@ export default {
           "context": "Delivered at the White House on 21 August 1968 hours after Soviet Ambassador Anatoly Dobrynin briefed Johnson personally on the invasion.",
           "source_context": "Just as Eisenhower had refused to risk nuclear war over Hungary in 1956, Johnson accepted the unspoken Cold War rule that NATO would not fight inside the Warsaw Pact—especially while Washington wanted future nuclear arms talks with Moscow and faced global criticism over Vietnam.",
           "teacher_notes": {
-            "source_context": "Just as Eisenhower had refused to risk nuclear war over Hungary in 1956, Johnson accepted the unspoken Cold War rule that NATO would not fight inside the Warsaw Pact—especially while Washington wanted future nuclear arms talks with Moscow and faced global criticism over Vietnam. **Hinge Question:** How did America’s heavy military involvement in Vietnam weaken Washington’s moral authority when condemning Soviet intervention in Prague?",
+            "source_context": "Just as Eisenhower had refused to risk nuclear war over Hungary in 1956, Johnson accepted the unspoken Cold War rule that NATO would not fight inside the Warsaw Pact—especially while Washington wanted future nuclear arms talks with Moscow and faced global criticism over Vietnam. **Class Discussion:** How did America’s heavy military involvement in Vietnam weaken Washington’s moral authority when condemning Soviet intervention in Prague?",
             "hinge_question": "How did America’s heavy military involvement in Vietnam weaken Washington’s moral authority when condemning Soviet intervention in Prague?"
           },
           "question": "Why did President Johnson’s statement in Source E rely solely on moral condemnation rather than threatening American military intervention?",
@@ -13930,7 +13930,7 @@ export default {
           "context": "Photographed during Nixon’s first term as he and Henry Kissinger prepared historic summits in Beijing and Moscow.",
           "source_context": "Drained by $150bn+ Vietnam War costs and domestic inflation, Richard Nixon and Henry Kissinger exploited the Sino-Soviet split by visiting Beijing in February 1972 before flying to Moscow in May 1972.",
           "teacher_notes": {
-            "source_context": "Drained by $150bn+ Vietnam War costs and domestic inflation, Richard Nixon and Henry Kissinger exploited the Sino-Soviet split by visiting Beijing in February 1972 before flying to Moscow in May 1972. **Hinge Question:** How did Nixon’s February 1972 visit to Mao’s China give Washington extra leverage over Brezhnev three months later in Moscow?",
+            "source_context": "Drained by $150bn+ Vietnam War costs and domestic inflation, Richard Nixon and Henry Kissinger exploited the Sino-Soviet split by visiting Beijing in February 1972 before flying to Moscow in May 1972. **Class Discussion:** How did Nixon’s February 1972 visit to Mao’s China give Washington extra leverage over Brezhnev three months later in Moscow?",
             "hinge_question": "How did Nixon’s February 1972 visit to Mao’s China give Washington extra leverage over Brezhnev three months later in Moscow?"
           },
           "question": "Why was a staunch lifelong anti-communist like President Richard Nixon (Source A) politically able—and eager—to pursue Détente with Beijing and Moscow in 1972?",
@@ -13952,7 +13952,7 @@ export default {
           "context": "Signed at the Moscow Summit on 26 May 1972 after two and a half years of complex technical negotiations.",
           "source_context": "SALT 1 paired a permanent limit of two ABM defensive sites each with a five-year freeze on ICBM and SLBM missile launchers, yet said nothing about fitting multiple MIRV warheads onto each missile.",
           "teacher_notes": {
-            "source_context": "SALT 1 paired a permanent limit of two ABM defensive sites each with a five-year freeze on ICBM and SLBM missile launchers, yet said nothing about fitting multiple MIRV warheads onto each missile. **Hinge Question:** Which dangerous multi-warhead weapon technology did Article I of the Interim Agreement leave completely unrestricted?",
+            "source_context": "SALT 1 paired a permanent limit of two ABM defensive sites each with a five-year freeze on ICBM and SLBM missile launchers, yet said nothing about fitting multiple MIRV warheads onto each missile. **Class Discussion:** Which dangerous multi-warhead weapon technology did Article I of the Interim Agreement leave completely unrestricted?",
             "hinge_question": "Which dangerous multi-warhead weapon technology did Article I of the Interim Agreement leave completely unrestricted?"
           },
           "question": "Why did restricting defensive anti-missile shields to just two sites in Source B actually make nuclear war less likely under MAD?",
@@ -13979,7 +13979,7 @@ export default {
           "context": "Broadcast live around the world on 17 July 1975, two weeks before the Helsinki Summit opened in Finland.",
           "source_context": "Agreed at the 1972 Moscow Summit and flown in July 1975, the Apollo–Soyuz Test Project required American and Soviet engineers to share technical specs and learn each other’s languages—marking Détente’s warmer public peak.",
           "teacher_notes": {
-            "source_context": "Agreed at the 1972 Moscow Summit and flown in July 1975, the Apollo–Soyuz Test Project required American and Soviet engineers to share technical specs and learn each other’s languages—marking Détente’s warmer public peak. **Hinge Question:** Does symbolic scientific cooperation in space prove that ideological rivalry on Earth had ended by 1975?",
+            "source_context": "Agreed at the 1972 Moscow Summit and flown in July 1975, the Apollo–Soyuz Test Project required American and Soviet engineers to share technical specs and learn each other’s languages—marking Détente’s warmer public peak. **Class Discussion:** Does symbolic scientific cooperation in space prove that ideological rivalry on Earth had ended by 1975?",
             "hinge_question": "Does symbolic scientific cooperation in space prove that ideological rivalry on Earth had ended by 1975?"
           },
           "question": "What made the televised image in Source C valuable to both Washington and Moscow in July 1975, and what were its real diplomatic limits?",
@@ -14001,7 +14001,7 @@ export default {
           "context": "Published in full in Soviet state newspapers in August 1975 alongside Basket I’s border guarantees.",
           "source_context": "Because Moscow wanted to boast about Basket I’s recognition of post-war borders and East Germany, Soviet newspapers printed the entire Helsinki Final Act—inadvertently handing millions of Soviet citizens the exact human-rights promises of Basket III.",
           "teacher_notes": {
-            "source_context": "Because Moscow wanted to boast about Basket I’s recognition of post-war borders and East Germany, Soviet newspapers printed the entire Helsinki Final Act—inadvertently handing millions of Soviet citizens the exact human-rights promises of Basket III. **Hinge Question:** Why was it much harder for the KGB to dismiss Helsinki Watch critics as \"foreign agents\" when they quoted a document Brezhnev himself had signed in Pravda?",
+            "source_context": "Because Moscow wanted to boast about Basket I’s recognition of post-war borders and East Germany, Soviet newspapers printed the entire Helsinki Final Act—inadvertently handing millions of Soviet citizens the exact human-rights promises of Basket III. **Class Discussion:** Why was it much harder for the KGB to dismiss Helsinki Watch critics as \"foreign agents\" when they quoted a document Brezhnev himself had signed in Pravda?",
             "hinge_question": "Why was it much harder for the KGB to dismiss Helsinki Watch critics as \"foreign agents\" when they quoted a document Brezhnev himself had signed in Pravda?"
           },
           "question": "Why did Leonid Brezhnev agree to sign the Basket III commitments in Source D, and how did that calculation backfire on the Soviet regime?",
@@ -14028,7 +14028,7 @@ export default {
           "context": "Photographed in Vienna after seven years of tough technical bargaining over equal launcher ceilings and MIRV limits.",
           "source_context": "Unlike SALT 1, SALT 2 set an equal ceiling of 2,400 strategic delivery vehicles (dropping to 2,250) and placed the first limits on MIRV multi-warhead missiles—yet Détente’s political foundations had already eroded before December 1979.",
           "teacher_notes": {
-            "source_context": "Unlike SALT 1, SALT 2 set an equal ceiling of 2,400 strategic delivery vehicles (dropping to 2,250) and placed the first limits on MIRV multi-warhead missiles—yet Détente’s political foundations had already eroded before December 1979. **Hinge Question:** In what key technical way was SALT 2 (1979) more ambitious than Nixon’s SALT 1 (1972), even though it went unratified?",
+            "source_context": "Unlike SALT 1, SALT 2 set an equal ceiling of 2,400 strategic delivery vehicles (dropping to 2,250) and placed the first limits on MIRV multi-warhead missiles—yet Détente’s political foundations had already eroded before December 1979. **Class Discussion:** In what key technical way was SALT 2 (1979) more ambitious than Nixon’s SALT 1 (1972), even though it went unratified?",
             "hinge_question": "In what key technical way was SALT 2 (1979) more ambitious than Nixon’s SALT 1 (1972), even though it went unratified?"
           },
           "question": "Why did the SALT 2 treaty being signed in Source E never receive formal ratification from the United States Senate?",
@@ -15516,7 +15516,7 @@ export default {
           "context": "Carter initially entered office hoping to cut nuclear arsenals and champion human rights before December 1979 transformed his foreign policy.",
           "source_context": "Unlike 1956 Hungary or 1968 Czechoslovakia inside the existing Warsaw Pact, Afghanistan was Moscow’s first direct Red Army invasion outside Eastern Europe since 1945—convincing Carter that Soviet expansion threatened the Persian Gulf.",
           "teacher_notes": {
-            "source_context": "Unlike 1956 Hungary or 1968 Czechoslovakia inside the existing Warsaw Pact, Afghanistan was Moscow’s first direct Red Army invasion outside Eastern Europe since 1945—convincing Carter that Soviet expansion threatened the Persian Gulf. **Hinge Question:** Why did Soviet troops entering Kabul shock Jimmy Carter far more deeply than earlier Soviet interventions in Hungary (1956) or Czechoslovakia (1968)?",
+            "source_context": "Unlike 1956 Hungary or 1968 Czechoslovakia inside the existing Warsaw Pact, Afghanistan was Moscow’s first direct Red Army invasion outside Eastern Europe since 1945—convincing Carter that Soviet expansion threatened the Persian Gulf. **Class Discussion:** Why did Soviet troops entering Kabul shock Jimmy Carter far more deeply than earlier Soviet interventions in Hungary (1956) or Czechoslovakia (1968)?",
             "hinge_question": "Why did Soviet troops entering Kabul shock Jimmy Carter far more deeply than earlier Soviet interventions in Hungary (1956) or Czechoslovakia (1968)?"
           },
           "question": "Why do historians argue that the \"Second Cold War\" actually began under Jimmy Carter (Source A) in January 1980 rather than waiting for Ronald Reagan in 1981?",
@@ -15538,7 +15538,7 @@ export default {
           "context": "Delivered before Congress four weeks after Soviet paratroopers seized Kabul and killed Hafizullah Amin.",
           "source_context": "Deliberately modelling his warning on the 1947 Truman Doctrine, Carter backed his speech by creating the Rapid Deployment Force, registering young Americans for a potential military draft, and halting US grain shipments to the USSR.",
           "teacher_notes": {
-            "source_context": "Deliberately modelling his warning on the 1947 Truman Doctrine, Carter backed his speech by creating the Rapid Deployment Force, registering young Americans for a potential military draft, and halting US grain shipments to the USSR. **Hinge Question:** Which 1947 presidential pledge did Carter deliberately echo by promising US military containment in the Persian Gulf?",
+            "source_context": "Deliberately modelling his warning on the 1947 Truman Doctrine, Carter backed his speech by creating the Rapid Deployment Force, registering young Americans for a potential military draft, and halting US grain shipments to the USSR. **Class Discussion:** Which 1947 presidential pledge did Carter deliberately echo by promising US military containment in the Persian Gulf?",
             "hinge_question": "Which 1947 presidential pledge did Carter deliberately echo by promising US military containment in the Persian Gulf?"
           },
           "question": "How does Source B show that President Carter interpreted the Soviet invasion of Afghanistan through a wider geopolitical lens than Brezhnev intended?",
@@ -15565,7 +15565,7 @@ export default {
           "context": "Mapped from the official roster of states refusing invitations to the July–August 1980 Moscow Games after Carter’s February deadline passed.",
           "source_context": "Over 60 countries stayed away from Moscow in summer 1980, leaving only 80 participating nations—the lowest Olympic turnout since 1956—and provoking Moscow to lead 14 Eastern Bloc allies out of the 1984 Los Angeles Games.",
           "teacher_notes": {
-            "source_context": "Over 60 countries stayed away from Moscow in summer 1980, leaving only 80 participating nations—the lowest Olympic turnout since 1956—and provoking Moscow to lead 14 Eastern Bloc allies out of the 1984 Los Angeles Games. **Hinge Question:** How did the Soviet Union take diplomatic revenge four years later in May 1984?",
+            "source_context": "Over 60 countries stayed away from Moscow in summer 1980, leaving only 80 participating nations—the lowest Olympic turnout since 1956—and provoking Moscow to lead 14 Eastern Bloc allies out of the 1984 Los Angeles Games. **Class Discussion:** How did the Soviet Union take diplomatic revenge four years later in May 1984?",
             "hinge_question": "How did the Soviet Union take diplomatic revenge four years later in May 1984?"
           },
           "question": "What does the geographic pattern in Source C reveal about both the global reach and the Western European limits of the 1980 Moscow Olympic boycott?",
@@ -15587,7 +15587,7 @@ export default {
           "context": "Spoken in Orlando, Florida as Reagan defended his $1 trillion arms build-up and European Pershing II deployments against Western peace protests.",
           "source_context": "In early 1983 millions of Western protesters campaigned for a bilateral \"nuclear freeze\"; Reagan used moral religious language before evangelical leaders to rally support for B-1 bombers, Trident submarines, and Pershing II missiles.",
           "teacher_notes": {
-            "source_context": "In early 1983 millions of Western protesters campaigned for a bilateral \"nuclear freeze\"; Reagan used moral religious language before evangelical leaders to rally support for B-1 bombers, Trident submarines, and Pershing II missiles. **Hinge Question:** Why was Reagan addressing this warning specifically to domestic supporters of a \"nuclear freeze\" in March 1983?",
+            "source_context": "In early 1983 millions of Western protesters campaigned for a bilateral \"nuclear freeze\"; Reagan used moral religious language before evangelical leaders to rally support for B-1 bombers, Trident submarines, and Pershing II missiles. **Class Discussion:** Why was Reagan addressing this warning specifically to domestic supporters of a \"nuclear freeze\" in March 1983?",
             "hinge_question": "Why was Reagan addressing this warning specifically to domestic supporters of a \"nuclear freeze\" in March 1983?"
           },
           "question": "How did Ronald Reagan’s language in Source D break sharply with the diplomatic assumptions of 1970s Détente?",
@@ -15614,7 +15614,7 @@ export default {
           "context": "Broadcast nationally fifteen days after Reagan’s \"Evil Empire\" speech, shocking both Moscow and several NATO allies.",
           "source_context": "Soviet General Secretary Yuri Andropov denounced SDI as a reckless bid to disarm the USSR and breach the 1972 ABM Treaty, realising that competing with Silicon Valley computing would push the Soviet budget toward collapse.",
           "teacher_notes": {
-            "source_context": "Soviet General Secretary Yuri Andropov denounced SDI as a reckless bid to disarm the USSR and breach the 1972 ABM Treaty, realising that competing with Silicon Valley computing would push the Soviet budget toward collapse. **Hinge Question:** Which 1972 SALT 1 treaty did Soviet leaders accuse Reagan of violating by proposing space-based missile defences?",
+            "source_context": "Soviet General Secretary Yuri Andropov denounced SDI as a reckless bid to disarm the USSR and breach the 1972 ABM Treaty, realising that competing with Silicon Valley computing would push the Soviet budget toward collapse. **Class Discussion:** Which 1972 SALT 1 treaty did Soviet leaders accuse Reagan of violating by proposing space-based missile defences?",
             "hinge_question": "Which 1972 SALT 1 treaty did Soviet leaders accuse Reagan of violating by proposing space-based missile defences?"
           },
           "question": "Why did the Strategic Defence Initiative announced in Source E terrify Soviet leaders even though the laser technology did not yet exist in 1983?",
@@ -17030,7 +17030,7 @@ export default {
           "context": "Issued jointly at Geneva on 21 November 1985 after the first US–Soviet summit in six years (since Vienna in June 1979).",
           "source_context": "Although Reagan refused to give up SDI at Geneva, five hours of private fireside talks convinced both Reagan and Gorbachev that the other genuinely feared nuclear miscalculation.",
           "teacher_notes": {
-            "source_context": "Although Reagan refused to give up SDI at Geneva, five hours of private fireside talks convinced both Reagan and Gorbachev that the other genuinely feared nuclear miscalculation. **Hinge Question:** Even though Geneva produced no formal arms treaty, why do historians view this November 1985 summit as a turning point?",
+            "source_context": "Although Reagan refused to give up SDI at Geneva, five hours of private fireside talks convinced both Reagan and Gorbachev that the other genuinely feared nuclear miscalculation. **Class Discussion:** Even though Geneva produced no formal arms treaty, why do historians view this November 1985 summit as a turning point?",
             "hinge_question": "Even though Geneva produced no formal arms treaty, why do historians view this November 1985 summit as a turning point?"
           },
           "question": "Why did the wording of Source A mark such a dramatic shift from the \"Second Cold War\" rhetoric of 1981–84?",
@@ -17057,7 +17057,7 @@ export default {
           "context": "Delivered on 12 June 1987 during Berlin’s 750th anniversary celebrations while US–Soviet negotiators drafted the INF Treaty.",
           "source_context": "Senior US diplomats feared Reagan’s blunt challenge at the Brandenburg Gate would offend Gorbachev and derail arms talks, yet six months later Gorbachev travelled to Washington to sign the INF Treaty.",
           "teacher_notes": {
-            "source_context": "Senior US diplomats feared Reagan’s blunt challenge at the Brandenburg Gate would offend Gorbachev and derail arms talks, yet six months later Gorbachev travelled to Washington to sign the INF Treaty. **Hinge Question:** Why had cautious State Department diplomats tried to cut the line \"tear down this wall\" from Reagan’s draft speech?",
+            "source_context": "Senior US diplomats feared Reagan’s blunt challenge at the Brandenburg Gate would offend Gorbachev and derail arms talks, yet six months later Gorbachev travelled to Washington to sign the INF Treaty. **Class Discussion:** Why had cautious State Department diplomats tried to cut the line \"tear down this wall\" from Reagan’s draft speech?",
             "hinge_question": "Why had cautious State Department diplomats tried to cut the line \"tear down this wall\" from Reagan’s draft speech?"
           },
           "question": "Why did President Reagan choose the Brandenburg Gate (Source B) in June 1987 to test the sincerity of Gorbachev’s Glasnost?",
@@ -17082,7 +17082,7 @@ export default {
           "context": "Signed at the Washington Summit on 8 December 1987, leading to the verified destruction of 2,692 Soviet and American missiles by June 1991.",
           "source_context": "Reagan delighted Gorbachev at the signing ceremony by quoting the Russian proverb \"Trust, but verify\" (\"Doveryai, no proveryai\"), ushering in unprecedented mutual on-site weapons inspections.",
           "teacher_notes": {
-            "source_context": "Reagan delighted Gorbachev at the signing ceremony by quoting the Russian proverb \"Trust, but verify\" (\"Doveryai, no proveryai\"), ushering in unprecedented mutual on-site weapons inspections. **Hinge Question:** What Russian proverb did Reagan repeatedly quote during the INF negotiations—\"Doveryai, no proveryai\"?",
+            "source_context": "Reagan delighted Gorbachev at the signing ceremony by quoting the Russian proverb \"Trust, but verify\" (\"Doveryai, no proveryai\"), ushering in unprecedented mutual on-site weapons inspections. **Class Discussion:** What Russian proverb did Reagan repeatedly quote during the INF negotiations—\"Doveryai, no proveryai\"?",
             "hinge_question": "What Russian proverb did Reagan repeatedly quote during the INF negotiations—\"Doveryai, no proveryai\"?"
           },
           "question": "How did the INF Treaty signed in Source C go far beyond earlier 1970s Détente agreements such as SALT 1?",
@@ -17104,7 +17104,7 @@ export default {
           "context": "Delivered in New York on 7 December 1988, stunning Western governments with unilateral conventional troop and tank withdrawals from Eastern Europe.",
           "source_context": "Gorbachev’s December 1988 UN address dismantled the military threat that had kept Communist regimes in power across Eastern Europe since 1945–48 and crushed uprisings in 1956 and 1968.",
           "teacher_notes": {
-            "source_context": "Gorbachev’s December 1988 UN address dismantled the military threat that had kept Communist regimes in power across Eastern Europe since 1945–48 and crushed uprisings in 1956 and 1968. **Hinge Question:** Why did reform movements in Poland and Hungary immediately test Gorbachev’s promise within months of this speech?",
+            "source_context": "Gorbachev’s December 1988 UN address dismantled the military threat that had kept Communist regimes in power across Eastern Europe since 1945–48 and crushed uprisings in 1956 and 1968. **Class Discussion:** Why did reform movements in Poland and Hungary immediately test Gorbachev’s promise within months of this speech?",
             "hinge_question": "Why did reform movements in Poland and Hungary immediately test Gorbachev’s promise within months of this speech?"
           },
           "question": "What can you infer from Gorbachev’s pledge of \"universal\" freedom of choice in Source D about the future of the Warsaw Pact satellite states?",
@@ -17131,7 +17131,7 @@ export default {
           "context": "Photographed during the final Soviet withdrawal across the Hairatan Friendship Bridge completed on 15 February 1989.",
           "source_context": "Following the April 1988 Geneva Accords, Gorbachev withdrew all Soviet forces from Afghanistan by 15 February 1989, ending a nine-year war against US-armed Mujahideen fighters.",
           "teacher_notes": {
-            "source_context": "Following the April 1988 Geneva Accords, Gorbachev withdrew all Soviet forces from Afghanistan by 15 February 1989, ending a nine-year war against US-armed Mujahideen fighters. **Hinge Question:** Which December 1979 decision by Leonid Brezhnev was Gorbachev reversing here?",
+            "source_context": "Following the April 1988 Geneva Accords, Gorbachev withdrew all Soviet forces from Afghanistan by 15 February 1989, ending a nine-year war against US-armed Mujahideen fighters. **Class Discussion:** Which December 1979 decision by Leonid Brezhnev was Gorbachev reversing here?",
             "hinge_question": "Which December 1979 decision by Leonid Brezhnev was Gorbachev reversing here?"
           },
           "question": "Why was the military withdrawal shown in Source E vital both for Gorbachev’s domestic Perestroika and for improving relations with the USA?",
@@ -18654,7 +18654,7 @@ export default {
           "context": "Spoken on 25 October 1989 after Poland had already sworn in a non-communist Prime Minister and crowds were marching across East Germany.",
           "source_context": "Witty and informal on American television, Gerasimov’s \"Sinatra Doctrine\" phrase gave protesters in Leipzig, East Berlin, and Prague unmistakable proof that Gorbachev would keep Red Army troops inside their barracks.",
           "teacher_notes": {
-            "source_context": "Witty and informal on American television, Gerasimov’s \"Sinatra Doctrine\" phrase gave protesters in Leipzig, East Berlin, and Prague unmistakable proof that Gorbachev would keep Red Army troops inside their barracks. **Hinge Question:** Just fifteen days after Gerasimov spoke these words on 25 October 1989, which iconic Cold War barrier collapsed?",
+            "source_context": "Witty and informal on American television, Gerasimov’s \"Sinatra Doctrine\" phrase gave protesters in Leipzig, East Berlin, and Prague unmistakable proof that Gorbachev would keep Red Army troops inside their barracks. **Class Discussion:** Just fifteen days after Gerasimov spoke these words on 25 October 1989, which iconic Cold War barrier collapsed?",
             "hinge_question": "Just fifteen days after Gerasimov spoke these words on 25 October 1989, which iconic Cold War barrier collapsed?"
           },
           "question": "Why did Gerasimov’s announcement in Source A immediately fatalise hardline Communist governments in East Germany and Czechoslovakia?",
@@ -18681,7 +18681,7 @@ export default {
           "context": "Photographed at the Brandenburg Gate the morning after Günter Schabowski’s press conference inadvertently opened the border on 9 November 1989.",
           "source_context": "For twenty-eight years East German border troops had operated under shoot-to-kill orders along the Death Strip, yet on 9–10 November 1989 without Soviet backing or clear orders, guards stepped aside as citizens reclaimed the Brandenburg Gate.",
           "teacher_notes": {
-            "source_context": "For twenty-eight years East German border troops had operated under shoot-to-kill orders along the Death Strip, yet on 9–10 November 1989 without Soviet backing or clear orders, guards stepped aside as citizens reclaimed the Brandenburg Gate. **Hinge Question:** Why did East German border guards at Bornholmer Straße choose to open the barriers on the night of 9 November rather than use lethal force?",
+            "source_context": "For twenty-eight years East German border troops had operated under shoot-to-kill orders along the Death Strip, yet on 9–10 November 1989 without Soviet backing or clear orders, guards stepped aside as citizens reclaimed the Brandenburg Gate. **Class Discussion:** Why did East German border guards at Bornholmer Straße choose to open the barriers on the night of 9 November rather than use lethal force?",
             "hinge_question": "Why did East German border guards at Bornholmer Straße choose to open the barriers on the night of 9 November rather than use lethal force?"
           },
           "question": "Why was the scene captured in Source B both a symbolic and a practical turning point for the end of the Cold War in Europe?",
@@ -18706,7 +18706,7 @@ export default {
           "context": "Illustrates the contiguous Soviet and Warsaw Pact security bloc before the revolutions of June–December 1989 and Soviet breakup of December 1991.",
           "source_context": "Between June 1989 and July 1991, Moscow lost every Warsaw Pact ally across central and eastern Europe—outraging Red Army generals and KGB hardliners who accused Gorbachev of surrendering Soviet security won in 1945.",
           "teacher_notes": {
-            "source_context": "Between June 1989 and July 1991, Moscow lost every Warsaw Pact ally across central and eastern Europe—outraging Red Army generals and KGB hardliners who accused Gorbachev of surrendering Soviet security won in 1945. **Hinge Question:** How did Communist hardliners inside Moscow’s army and KGB react to losing the entire defensive buffer Stalin had built in 1945–48?",
+            "source_context": "Between June 1989 and July 1991, Moscow lost every Warsaw Pact ally across central and eastern Europe—outraging Red Army generals and KGB hardliners who accused Gorbachev of surrendering Soviet security won in 1945. **Class Discussion:** How did Communist hardliners inside Moscow’s army and KGB react to losing the entire defensive buffer Stalin had built in 1945–48?",
             "hinge_question": "How did Communist hardliners inside Moscow’s army and KGB react to losing the entire defensive buffer Stalin had built in 1945–48?"
           },
           "question": "Using Source C and your own knowledge, why did the loss of the Eastern European buffer states in 1989 lead directly to the dissolution of the Warsaw Pact in July 1991?",
@@ -18728,7 +18728,7 @@ export default {
           "context": "Delivered outside the Russian parliament building on the morning of 19 August 1991 while Gorbachev was held incommunicado at Foros in Crimea.",
           "source_context": "Had the Gang of Eight not staged their coup on 19 August 1991, several republics had been due to sign Gorbachev’s looser New Union Treaty the very next day; instead, the coup destroyed trust in Moscow and propelled full independence across the republics.",
           "teacher_notes": {
-            "source_context": "Had the Gang of Eight not staged their coup on 19 August 1991, several republics had been due to sign Gorbachev’s looser New Union Treaty the very next day; instead, the coup destroyed trust in Moscow and propelled full independence across the republics. **Hinge Question:** What tragic irony turned the hardliners’ attempt to save the USSR on 19 August 1991 into the exact event that accelerated its breakup?",
+            "source_context": "Had the Gang of Eight not staged their coup on 19 August 1991, several republics had been due to sign Gorbachev’s looser New Union Treaty the very next day; instead, the coup destroyed trust in Moscow and propelled full independence across the republics. **Class Discussion:** What tragic irony turned the hardliners’ attempt to save the USSR on 19 August 1991 into the exact event that accelerated its breakup?",
             "hinge_question": "What tragic irony turned the hardliners’ attempt to save the USSR on 19 August 1991 into the exact event that accelerated its breakup?"
           },
           "question": "Why did Boris Yeltsin’s appeal in Source D defeat the Gang of Eight coup while simultaneously undermining Mikhail Gorbachev’s remaining authority?",
@@ -18752,7 +18752,7 @@ export default {
           "context": "Broadcast live at 7:00 p.m. Moscow time on 25 December 1991, four days after eleven former republics confirmed the Commonwealth of Independent States.",
           "source_context": "At 7:32 p.m. on 25 December 1991, immediately after Gorbachev signed over nuclear launch codes to Boris Yeltsin, the Soviet hammer-and-sickle flag was lowered over the Kremlin and replaced by the Russian tricolour.",
           "teacher_notes": {
-            "source_context": "At 7:32 p.m. on 25 December 1991, immediately after Gorbachev signed over nuclear launch codes to Boris Yeltsin, the Soviet hammer-and-sickle flag was lowered over the Kremlin and replaced by the Russian tricolour. **Hinge Question:** Which flag replaced the red Soviet hammer-and-sickle over the Kremlin flagpole twenty minutes after Gorbachev finished speaking?",
+            "source_context": "At 7:32 p.m. on 25 December 1991, immediately after Gorbachev signed over nuclear launch codes to Boris Yeltsin, the Soviet hammer-and-sickle flag was lowered over the Kremlin and replaced by the Russian tricolour. **Class Discussion:** Which flag replaced the red Soviet hammer-and-sickle over the Kremlin flagpole twenty minutes after Gorbachev finished speaking?",
             "hinge_question": "Which flag replaced the red Soviet hammer-and-sickle over the Kremlin flagpole twenty minutes after Gorbachev finished speaking?"
           },
           "question": "What can you infer from Source E about how Mikhail Gorbachev judged both the failures and the achievements of his leadership by Christmas 1991?",

@@ -12,9 +12,9 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "task_1",
-          "tariff": "Causal Pie Chart & Multi-Causal Verdict (10 mins)",
-          "prompt": "Justify your largest slice: Explain why your chosen factor was the most decisive reason the East India Company seized Bengal between 1600 and 1765, and link it to at least one other slice.",
+          "id": "fbe_l1_seize_bengal",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Paragraphs • Year 8)",
+          "prompt": "Explain why a private London trading company seized political and military control of Bengal between 1600 and 1765.",
           "stimulus": []
         }
       ],
@@ -23,45 +23,45 @@
           "step": 1,
           "title": "The London Charter & Elizabethan Monopoly (1600–1615)",
           "question": "Why did Queen Elizabeth I grant London merchants a charter in 1600?",
-          "digest": "On New Year’s Eve in 1600, Queen Elizabeth I signed a royal charter for 218 London merchants. Spices and fine cotton from Asia sold for huge sums in Europe, yet ocean voyages were dangerous. Elizabeth granted these…"
+          "digest": "Queen Elizabeth I signed a royal charter on New Year’s Eve in 1600 for 218 London merchants. Asian spices and fine cotton fetched huge sums in Europe, yet ocean voyages carried heavy risks. Elizabeth gave these traders…"
         },
         {
           "step": 2,
           "title": "Coastal Fortresses & Mughal Factories (1615–1700)",
           "question": "How did the East India Company build armed coastal forts in India?",
-          "digest": "In 1615, England’s new king, James I, sent a royal ambassador named Sir Thomas Roe to India. At that time, the wealthy Mughal Empire ruled most of India and made a quarter of the world’s goods. Roe bowed before Mughal…"
+          "digest": "The wealthy Mughal Empire ruled most of India and produced a quarter of the world’s goods when Sir Thomas Roe arrived in 1615. Sent by King James I, the English envoy bowed before Emperor Jahangir and politely asked to…"
         },
         {
           "step": 3,
           "title": "The Storm at Calcutta & The Black Hole Myth (1756)",
           "question": "Why did Nawab Siraj ud-Daulah march 50,000 soldiers on Calcutta?",
-          "digest": "After 1707, central Mughal rule weakened, and regional Indian princes called Nawabs governed rich provinces like Bengal. In 1756, British traders at Fort William in Calcutta mounted heavy cannons without asking Bengal’s…"
+          "digest": "Bold Company clerks mounted heavy cannons on Fort William in Calcutta in 1756 without asking Bengal’s ruler. Central Mughal rule had faded after 1707, leaving regional princes called Nawabs in charge. Furious at this…"
         },
         {
           "step": 4,
           "title": "Treachery at Plassey & Mir Jafar's Betrayal (June 1757)",
           "question": "How did Robert Clive’s secret bribes win the Battle of Plassey?",
-          "digest": "To retake Calcutta, the Company sent military commander Robert Clive north with warships and trained sepoy regiments. After recapturing the port, Clive faced Siraj’s much larger army beside mango groves at Plassey on 23…"
+          "digest": "Warships and trained sepoy regiments sailed north under commander Robert Clive to retake Calcutta. After seizing the port, Clive marched to Plassey on 23 June 1757 against Siraj’s far larger host beside mango groves.…"
         },
         {
           "step": 5,
           "title": "The Treaty of Allahabad & Corporate Plunder (1765–1770)",
           "question": "How did the 1765 Diwani turn the Company into Bengal’s tax ruler?",
-          "digest": "Following another military victory at the Battle of Buxar, Robert Clive met defeated Mughal Emperor Shah Alam II in 1765. Inside Clive’s army tent, the Emperor signed the Treaty of Allahabad, handing the Company a power…"
+          "digest": "Victory at the Battle of Buxar forced defeated Mughal Emperor Shah Alam II to meet Robert Clive in 1765. Inside Clive’s tent, the Emperor signed the Treaty of Allahabad and handed over the Diwani . This legal grant gave…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A (Constitutional Charter & Official Arms): The Royal Charter Arms of the East India Company (1600)",
-          "provenance": "Granted under royal letters patent on 31 December 1600, establishing the legal monopoly of the Company.",
-          "summary": "Official heraldic achievement and coat of arms granted under Queen Elizabeth I's Royal Charter to the Governor and Company of Merchants of London Trading into the East Indies (31 December 1600)."
+          "title": "Source A (Material Culture & Currency): Silver Rupee of the Bengal Presidency Struck in the Name of Shah 'Alam II (1770s)",
+          "provenance": "Minted in Bengal under the administration of the East India Company following the 1765 grant of the Diwani.",
+          "summary": "Authentic silver rupee minted by the East India Company at the Murshidabad mint. The Persian inscription honours Mughal Emperor Shah 'Alam II, concealing Company rule beneath traditional imperial iconography."
         },
         {
           "letter": "B",
-          "title": "Source B (Material Culture & Currency): Silver Rupee of the Bengal Presidency Struck in the Name of Shah 'Alam II (1770s)",
-          "provenance": "Minted in Bengal under the administration of the East India Company following the 1765 grant of the Diwani.",
-          "summary": "Authentic silver rupee minted by the East India Company at the Murshidabad mint. The Persian inscription honours Mughal Emperor Shah 'Alam II, concealing Company rule beneath traditional imperial iconography."
+          "title": "Source B (Cartographic Military Plan): Tactical Survey Plan of the Battle of Plassey (23 June 1757)",
+          "provenance": "Engraved British military plan published after the battle (the legend notes river encroachment along line BE 'since the…",
+          "summary": "Military plan titled 'BATTLE OF PLASSEY GAINED BY COLONEL CLIVE JUNE 23RD, 1757', plotting Clive's force (A) at Plassey Grove against the sweeping arc of Nawab Siraj ud-Daulah's army (C), including the detached wings labelled 'Roy Duloob' and 'Meer Jaffier'."
         },
         {
           "letter": "C",
@@ -71,9 +71,9 @@
         },
         {
           "letter": "D",
-          "title": "Source D (Cartographic Military Plan): Tactical Survey Plan of the Battle of Plassey (23 June 1757)",
-          "provenance": "Surveyed and engraved by British military cartographers following Clive's victory at Palashi, Bengal.",
-          "summary": "Contemporary tactical field survey map of the Battle of Plassey, showing the positions of Clive's British and sepoy regiments along the Bhagirathi River facing Nawab Siraj ud-Daulah's massive army and Mir Jafar's motionless cavalry."
+          "title": "Source D (Official Dispatch): Governor Warren Hastings on the 1770 Bengal Famine (3 November 1772)",
+          "provenance": "Written by East India Company Governor Warren Hastings at Fort William, Calcutta, on 3 November 1772.",
+          "summary": "Notwithstanding the loss of at least one-third of the inhabitants of the province, and the consequent decrease of the cultivation, the net collections of the year 1771 exceeded even those of 1768... It was naturally to be expected that the diminution of the…"
         },
         {
           "letter": "E",
@@ -118,12 +118,10 @@
       "vivaPolicy": "solemn_analytical",
       "targetPrompts": [
         {
-          "id": "task_1",
-          "tariff": "Atlantic Map & 1783 Zong Courtroom Detective (10 mins)",
-          "prompt": "Part B — Forensic Source Detective: Underline two phrases in John Lee’s speech that dehumanise captive Africans, then explain what the 1783 Zong case reveals about how eighteenth-century English law protected slave-trading profits.",
-          "stimulus": [
-            "Primary Courtroom Record (May 1783): “What is this claim that human people have…"
-          ]
+          "id": "fbe_l2_zong_forensic",
+          "tariff": "Enquiry Writing • Forensic Source Explanation (2 Paragraphs…",
+          "prompt": "Explain what the 1783 Zong insurance trial reveals about how English law protected slave-trading profits.",
+          "stimulus": []
         }
       ],
       "stages": [
@@ -131,31 +129,31 @@
           "step": 1,
           "title": "The Triangular Engine & Commercial Capital (1619–1672)",
           "question": "How did triangular trade link British ships, West Africa, and plantations?",
-          "digest": "From the docks of Liverpool and Bristol, British merchant ships sailed for West Africa loaded with guns, brass pans, iron bars, and textiles. This outward voyage began the transatlantic triangular trade. Along the…"
+          "digest": "Ships left Liverpool and Bristol docks packed with guns, brass pans, iron bars, and cloth bound for West Africa. That outward leg began the transatlantic triangular trade . Along the African coast, captains swapped…"
         },
         {
           "step": 2,
           "title": "Capture, Barracoons & The Royal African Company (1672–1713)",
           "question": "How did the Royal African Company and 1713 Asiento expand slave trading?",
-          "digest": "In 1672, King Charles II granted a royal charter creating the Royal African Company, led by his brother James, Duke of York. Backed by Royal Navy warships, the royal family turned slave trading into an official British…"
+          "digest": "King Charles II turned slave trading into a royal project in 1672. He granted a monopoly charter to the Royal African Company, led by his brother James, Duke of York, with Royal Navy backing. Along the West African…"
         },
         {
           "step": 3,
           "title": "The Agony of the Middle Passage (1713–1770)",
           "question": "What deadly conditions did captive Africans endure below deck at sea?",
-          "digest": "The terrifying eight-week ocean voyage from West Africa to the Americas became known as the Middle Passage. In pitch-black ship holds, hundreds of captives lay packed and chained on wooden shelves below deck. Each…"
+          "digest": "Pitch-black ship holds turned the eight-week Middle Passage into a floating nightmare. Hundreds of captives lay chained on wooden shelves below deck with barely sixteen inches of width, less room than inside a wooden…"
         },
         {
           "step": 4,
           "title": "Slavery and Runaway Notices Inside Britain (1750s–1772)",
           "question": "What do 18th-century runaway notices prove about slavery inside Britain?",
-          "digest": "Slavery did not only happen on distant plantations across the Atlantic. Throughout the eighteenth century, returning planters, sea captains, and merchants brought enslaved Africans into London, Bristol, Liverpool, and…"
+          "digest": "Enslaved Africans were not held only on distant overseas estates. Throughout the 1700s, returning planters, sea captains, and merchants brought captives into London, Bristol, Liverpool, and Portsmouth. Over eight…"
         },
         {
           "step": 5,
           "title": "The Zong Massacre and the 1783 Insurance Trial (1781–1783)",
           "question": "Why were 133 captives drowned off the Zong, and what did 1783 reveal?",
-          "digest": "At sea, English law still treated captive Africans as insured property rather than human beings. In November 1781, navigation mistakes delayed the Liverpool slave ship Zong near Jamaica. Even though rain fell, Captain…"
+          "digest": "At sea, English law still treated captive people as insured cargo. In November 1781, navigation errors delayed the Liverpool slave ship Zong near Jamaica. Even though rain fell, Captain Luke Collingwood ordered sailors…"
         }
       ],
       "sources": [
@@ -186,7 +184,7 @@
         {
           "letter": "E",
           "title": "Source E (Judicial Record): Lord Chief Justice Mansfield, Presiding Judge in the Zong Appeal (Gregson v. Gilbert, May 1783)",
-          "provenance": "Official judicial portrait of Britain’s senior common-law judge at Westminster Hall.",
+          "provenance": "Line engraving by Scottish artist David Martin, published in Dean Street, Soho, London in March 1775—eight years before…",
           "summary": "Line engraving by David Martin (1775) of William Murray, 1st Earl of Mansfield, Lord Chief Justice of the King’s Bench, who heard the Liverpool owners’ insurance appeal over the 133 murdered captives aboard the Zong."
         }
       ],
@@ -226,13 +224,10 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "task_1",
-          "tariff": "Clash of Historians (Ragatz vs Beckles) & 1739 Bar (10 mins)",
-          "prompt": "Underline one key phrase in each historian’s extract. Explain how Ragatz and Beckles differ about enslaved resistance in Jamaica, and justify where you placed your [X] on the 1739 Treaty bar.",
-          "stimulus": [
-            "Interpretation 1 — Historian Lowell Ragatz, The Fall of the Planter Class in…",
-            "Interpretation 2 — Historian Hilary Beckles, Caribbean Freedom (2004):…"
-          ]
+          "id": "fbe_l3_jamaica_interpretations",
+          "tariff": "Enquiry Writing • Interpretations Debate (3 Paragraphs •…",
+          "prompt": "“Enslaved resistance in Jamaica before 1739 achieved little lasting success.” How far do you agree?",
+          "stimulus": []
         }
       ],
       "stages": [
@@ -240,31 +235,31 @@
           "step": 1,
           "title": "Cromwell’s Western Design & Seizure of Jamaica (1655)",
           "question": "How did England’s 1655 seizure of Jamaica create free Maroon towns?",
-          "digest": "In May 1655, England’s ruler Oliver Cromwell sent warships to the Caribbean under an invasion plan called the Western Design. English forces attacked and seized the island of Jamaica from the Spanish Empire. As defeated…"
+          "digest": "English ruler Oliver Cromwell sent warships into the Caribbean in May 1655 under a plan called the Western Design. His fleet attacked and seized the island of Jamaica from the Spanish Empire. As defeated Spanish…"
         },
         {
           "step": 2,
           "title": "The Sugar Industrial Complex & The Gang System (1670–1720)",
           "question": "Why did brutal sugar estate work cause such high death rates in Jamaica?",
-          "digest": "Down on Jamaica’s coastal plains, British landowners turned the island into a sugar machine worked by enslaved field gangs. Armed overseers used cowhide whips to force gangs to cut tall cane from dawn until dusk. During…"
+          "digest": "Brutal sugar production turned Jamaica’s coastal plains into a deadly work camp. Armed overseers drove enslaved field gangs with cowhide whips to cut tall cane from dawn to dusk. During harvest, exhausted workers…"
         },
         {
           "step": 3,
           "title": "Daily Sabotage, Boiling Houses & Cultural Survival (1680–1720)",
           "question": "How did enslaved workers resist plantation slavery in daily life?",
-          "digest": "Even without weapons, enslaved workers fought back against plantation control every single day. Field hands used quiet everyday sabotage by breaking tool handles, working slowly, and feigning sudden sickness to cut the…"
+          "digest": "Even with no weapons, quiet daily sabotage defied planter control on every estate. Field hands cut sugar profits by breaking tool handles, working slowly, and feigning sudden sickness. Inside boiling houses, workers…"
         },
         {
           "step": 4,
           "title": "Queen Nanny & The Windward Guerrillas (1720–1734)",
           "question": "How did Queen Nanny’s forest fighters defeat British regiments?",
-          "digest": "High in eastern Jamaica’s mountains, the Windward Maroons were led by Queen Nanny, a brilliant Asante military strategist and spiritual leader. British soldiers marching up narrow, rain-soaked forest paths in bright red…"
+          "digest": "Bright red woollen coats made British soldiers easy targets along narrow, rain-soaked mountain tracks. High in eastern Jamaica, Asante warrior and spiritual leader Queen Nanny commanded the Windward Maroons. On cliff…"
         },
         {
           "step": 5,
           "title": "The 1739 Peace Treaty: Triumph and Compromise (1739–1740)",
           "question": "Why was the 1739 Maroon peace treaty both a victory and a compromise?",
-          "digest": "Worn down by years of failed jungle marches and deadly tropical fevers, Britain finally asked for peace. In 1739, Jamaica’s Governor Edward Trelawny sent officers into the mountains under a white truce flag to meet…"
+          "digest": "Failed jungle marches and tropical fevers finally wore British power down. In 1739, Jamaica’s Governor Edward Trelawny sent officers into the mountains under a white truce flag. The 1739 peace treaty formally recognised…"
         }
       ],
       "sources": [
@@ -335,9 +330,9 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "task_1",
-          "tariff": "Panoramic Living Graph: Point of No Return (1763–1773) (10…",
-          "prompt": "Circle ONE point on your graph as the \"Point of No Return\". Explain why that specific event—more than the earlier stages—shattered trust between Britain and the Thirteen Colonies.",
+          "id": "fbe_l4_road_to_rebellion",
+          "tariff": "Enquiry Writing • Turning-Point Narrative (3 Paragraphs •…",
+          "prompt": "Write an explanatory narrative showing how British taxes pushed the Thirteen Colonies from post-1763 tension to open resistance by 1774.",
           "stimulus": []
         }
       ],
@@ -346,31 +341,31 @@
           "step": 1,
           "title": "Victory & The Debt Trap: The 1763 Proclamation (1763)",
           "question": "Why did Britain’s war debt and 1763 Proclamation anger colonists?",
-          "digest": "Along North America’s east coast lay Britain’s Thirteen Colonies, home to over two million settlers. In 1763, colonists celebrated helping Britain defeat France in the Seven Years’ War, but victory left Britain with a…"
+          "digest": "Over two million British settlers lived across the Thirteen Colonies along North America’s east coast. Victory over France in the Seven Years’ War in 1763 saddled Britain with a huge £133m war debt. To stop costly new…"
         },
         {
           "step": 2,
           "title": "The Stamp Act & \"No Taxation Without Representation\" (1765–1766)",
           "question": "Why did American colonists boycott British goods over the 1765 Stamp Act?",
-          "digest": "To help pay off Britain’s war debt, Parliament passed the Stamp Act in 1765. Every colonial newspaper, legal contract, pamphlet, and pack of playing cards now had to carry a paid British tax stamp. Because American…"
+          "digest": "Even packs of playing cards had to carry a paid British tax stamp under the 1765 Stamp Act . Parliament taxed newspapers, pamphlets, and legal deeds to pay off Britain’s war debt. Because American colonists elected zero…"
         },
         {
           "step": 3,
           "title": "Blood on King Street: The Boston Massacre (March 1770)",
           "question": "How did Paul Revere’s engraving of 1770 inflame anger in Boston?",
-          "digest": "Tensions exploded in Massachusetts after Britain sent soldiers, nicknamed redcoats, to police Boston’s tax customs house. On the freezing night of 5 March 1770, crowds pelted a British sentry with snowballs, ice, and…"
+          "digest": "Snowballs, hard ice, and sharp oyster shells flew at a lone British guard on King Street on 5 March 1770. Britain had sent redcoat troops to police Boston’s customs house, stirring fierce street anger. Amid shouting and…"
         },
         {
           "step": 4,
           "title": "The 1773 Tea Act & The Monopoly Threat (May 1773)",
           "question": "Why did colonists oppose the 1773 Tea Act even though tea got cheaper?",
-          "digest": "By May 1773, the struggling East India Company had 18m pounds surplus tea sitting unsold inside London warehouses. Because many MPs owned Company shares, Parliament passed the Tea Act to save the firm from collapse. The…"
+          "digest": "Around 18m pounds of surplus East India Company tea sat unsold inside London warehouses by May 1773. Many MPs owned Company shares, so Parliament passed the Tea Act to rescue the firm. The law gave the Company a…"
         },
         {
           "step": 5,
           "title": "342 Chests in the Harbour: The Boston Tea Party (December 1773)",
           "question": "How did King George III punish Boston after 342 tea chests were dumped?",
-          "digest": "In Boston, the royal governor refused to let three tea ships leave without paying the tax. On the night of 16 December 1773, Sons of Liberty protesters disguised as Mohawks with war paint and blankets marched quietly…"
+          "digest": "Boston’s royal governor refused to let three tea ships sail away without paying duty. On the night of 16 December 1773, Sons of Liberty men dressed as Mohawks with paint and blankets marched quietly onto the docks.…"
         }
       ],
       "sources": [
@@ -451,8 +446,8 @@
         },
         {
           "id": "task_1",
-          "tariff": "Milestone Essay: Why Did Britain Lose America? (15 mins)",
-          "prompt": "Milestone Essay: “Britain lost the American War of Independence mainly because of French intervention after Saratoga rather than Patriot resistance.” How far do you agree?",
+          "tariff": "Similarity & Difference • Who Won Liberty in 1776–1783?",
+          "prompt": "Compare how the outcomes of the American Revolution differed between white Patriots, enslaved Africans, and the Black Loyalists listed in the 1783 Book of Negroes.",
           "stimulus": []
         }
       ],
@@ -461,31 +456,31 @@
           "step": 1,
           "title": "The Shot Heard ’Round the World: Lexington & Concord (April 1775)",
           "question": "How did fighting at Lexington and Dunmore’s offer widen the war in 1775?",
-          "digest": "Before dawn on 19 April 1775, Boston silversmith Paul Revere rode out to warn local town militias. British redcoats were marching toward Concord to seize rebel weapon stores. On Lexington Green, armed colonial farmers…"
+          "digest": "Paul Revere rode through the dark before dawn on 19 April 1775 to warn town militias. British redcoats were marching toward Concord to seize rebel weapon stores. Armed local farmers blocked the road on Lexington Green,…"
         },
         {
           "step": 2,
           "title": "The 1776 Declaration & The Paradox of Liberty (July 1776)",
           "question": "What contradiction lay behind Jefferson’s 1776 claim of equal rights?",
-          "digest": "In July 1776, colonial leaders met at the Continental Congress in Philadelphia to break away from King George III. Virginia planter Thomas Jefferson wrote the Declaration of Independence, proclaiming all men created…"
+          "digest": "An enslaved teenager named Robert Hemings served Thomas Jefferson in Philadelphia during July 1776. Inside the Continental Congress nearby, Jefferson wrote the Declaration of Independence to break free from King George…"
         },
         {
           "step": 3,
           "title": "Thomas Paine’s Common Sense & The Global Alliance (1776–1778)",
           "question": "How did victory at Saratoga in 1777 turn the war into a global clash?",
-          "digest": "Earlier in 1776, writer Thomas Paine published a plain-English pamphlet called Common Sense, persuading colonists to reject monarchy. Poorly supplied rebel troops struggled until October 1777, when American soldiers…"
+          "digest": "Thomas Paine’s plain-English pamphlet Common Sense urged settlers in 1776 to reject kings completely. Even so, poorly supplied rebel troops struggled until October 1777, when American forces trapped a British army at…"
         },
         {
           "step": 4,
           "title": "Siege of Yorktown & British Surrender (October 1781)",
           "question": "How did Washington and French warships trap Cornwallis at Yorktown?",
-          "digest": "In autumn 1781, British commander Lord Cornwallis camped on a narrow coastal strip at Yorktown in Virginia. He expected Royal Navy ships to resupply his garrison by sea. Instead, French Admiral de Grasse sailed…"
+          "digest": "Trapped on a narrow coastal strip at Yorktown in Virginia during autumn 1781, Lord Cornwallis waited in vain for Royal Navy help. Instead, French Admiral de Grasse sailed twenty-four warships into Chesapeake Bay and…"
         },
         {
           "step": 5,
           "title": "The 1783 Book of Negroes and Black Loyalist Exodus (1783–1792)",
           "question": "What does the 1783 Book of Negroes reveal about who escaped and followed?",
-          "digest": "In September 1783, Britain signed a peace treaty in Paris recognising United States independence, and George Washington demanded escaped captives back. British commander Sir Guy Carleton refused to break wartime…"
+          "digest": "Peace talks in Paris in September 1783 confirmed United States freedom, and George Washington demanded escaped captives back. British commander Sir Guy Carleton refused to break wartime promises. At New York Harbour,…"
         }
       ],
       "sources": [
@@ -497,9 +492,9 @@
         },
         {
           "letter": "B",
-          "title": "Source B (Revolutionary Discourse): Thomas Paine's Common Sense Title Page (Philadelphia, January 1776)",
-          "provenance": "Published anonymously in Philadelphia by printer Robert Bell in January 1776.",
-          "summary": "Title page of the first edition of Thomas Paine's explosive political pamphlet Common Sense, published anonymously in Philadelphia on 10 January 1776."
+          "title": "Source B (Indigenous Diplomacy): Speech of Thayendanegea (Joseph Brant) to Lord George Germain (14 March 1776)",
+          "provenance": "Spoken in London on 14 March 1776 by Mohawk leader Thayendanegea (Joseph Brant) before British Colonial Secretary Lord…",
+          "summary": "Brother Gorah, We have cross’d the great Lake and come to this kingdom with our Superintendent Col. Johnson from our Confederacy the Six Nations and their allies, that we might see our Father the Great King, and joyn in informing him, his Councilors and wise…"
         },
         {
           "letter": "C",
@@ -556,9 +551,9 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "task_1",
-          "tariff": "6-Card Priority Pyramid: What Forced the 1807 Ban? (10 mins)",
-          "prompt": "Explain why you placed your #1 card at the peak of the pyramid, and explain how Caribbean resistance and British campaigning worked together to secure the 1807 Act.",
+          "id": "fbe_l6_1807_abolition",
+          "tariff": "Enquiry Writing • Multi-Causal Analysis (2 Paragraphs •…",
+          "prompt": "Explain why Britain abolished the transatlantic slave trade in 1807 through both overseas upheaval and home campaigning.",
           "stimulus": []
         }
       ],
@@ -567,31 +562,31 @@
           "step": 1,
           "title": "Twelve Men in a Print Shop and Clarkson’s Chest (1787–1788)",
           "question": "How did Thomas Clarkson gather dockside proof against the slave trade?",
-          "digest": "On 22 May 1787, twelve campaigners met inside a London Quaker print shop to form the Society for Effecting the Abolition of the Slave Trade. Led by Granville Sharp and Thomas Clarkson, they set out to wake up British…"
+          "digest": "Twelve men met inside a London Quaker print shop on 22 May 1787 to fight the slave trade. Led by Granville Sharp and Thomas Clarkson, their new group set out to wake up British voters. Clarkson rode 35,000 miles to…"
         },
         {
           "step": 2,
           "title": "Equiano’s Voice and the Women’s Sugar Boycott (1789–1792)",
           "question": "How did Olaudah Equiano and 300,000 households pressure Parliament?",
-          "digest": "Vital leadership came from the Sons of Africa, a London group of freed Black writers led by Olaudah Equiano and Ottobah Cugoano. In 1789, Equiano published his bestselling autobiography describing capture and the Middle…"
+          "digest": "Freed Black writers in the Sons of Africa , led by Olaudah Equiano and Ottobah Cugoano, gave the cause fierce moral power. Equiano’s 1789 eyewitness book told of his capture and the Middle Passage firsthand. Speaking on…"
         },
         {
           "step": 3,
           "title": "Night of Fire in Saint-Domingue and Toussaint Louverture (1791–1798)",
           "question": "How did Toussaint Louverture turn the 1791 revolt into victory?",
-          "digest": "Across the Atlantic lay Saint-Domingue, France’s richest Caribbean colony, where half a million enslaved Africans produced 40% of Europe’s sugar. Inspired by French Revolution debates, enslaved workers held secret…"
+          "digest": "Secret forest meetings in Saint-Domingue sparked a mighty revolt on 22 August 1791. Half a million enslaved Africans grew 40% of Europe’s sugar in France’s richest Caribbean island. Stirred by French rights debates,…"
         },
         {
           "step": 4,
           "title": "Shattering Britain’s Invasion and the Birth of Haiti (1793–1804)",
           "question": "What happened when Britain and Napoleon tried to reconquer Saint-Domingue?",
-          "digest": "Hoping to seize France’s rich sugar ports and crush the revolt, Prime Minister William Pitt sent British troops into Saint-Domingue in 1793. The invasion became a disaster. Over five years, Louverture’s army and yellow…"
+          "digest": "British Prime Minister William Pitt sent troops into Saint-Domingue in 1793 to grab rich sugar ports and crush the revolt. That campaign ended in ruin. Over five grim years, Louverture’s army and yellow fever defeated…"
         },
         {
           "step": 5,
           "title": "Wilberforce, Caribbean Fear and the 1807 Abolition Act (1807)",
           "question": "Why did Parliament finally pass the 1807 Abolition Act—and what remained?",
-          "digest": "Inside Parliament, Yorkshire MP William Wilberforce proposed anti-slave-trade bills almost every year. Rich sugar-planter MPs in the West India Lobby blocked him eleven times. Haiti’s victory in 1804 changed minds, as…"
+          "digest": "Inside Westminster, Yorkshire MP William Wilberforce brought anti-slave-trade bills almost every year. Rich sugar-planter MPs in the West India Lobby blocked him eleven times. Haiti’s 1804 triumph shifted the mood, as…"
         }
       ],
       "sources": [
@@ -603,15 +598,15 @@
         },
         {
           "letter": "B",
-          "title": "Source B (Material Mobilisation): Josiah Wedgwood’s Jasperware Medallion — \"Am I Not a Man and a Brother?\" (1787)",
-          "provenance": "Designed as the official seal of the Society for Effecting the Abolition of the Slave Trade (May 1787).",
-          "summary": "Black-and-white jasperware ceramic cameo modelled by William Hackwood at Josiah Wedgwood’s Staffordshire pottery in 1787 and distributed free to anti-slavery committees."
+          "title": "Source B (Lived Testimony): Frontispiece of The Interesting Narrative of Olaudah Equiano (1789)",
+          "provenance": "Self-published by subscription in London in March 1789 and sent directly to Members of Parliament.",
+          "summary": "“Tortures, murder, and every other imaginable barbarity and iniquity, are practised upon the poor slaves with impunity [without punishment]. I hope the slave trade will be abolished. I pray it may be an event at hand.” — Olaudah Equiano, direct appeal…"
         },
         {
           "letter": "C",
-          "title": "Source C (Lived Testimony): Frontispiece of The Interesting Narrative of Olaudah Equiano (1789)",
-          "provenance": "Self-published by subscription in London in March 1789 and sent directly to Members of Parliament.",
-          "summary": "“Tortures, murder, and every other imaginable barbarity and iniquity, are practised upon the poor slaves with impunity [without punishment]. I hope the slave trade will be abolished. I pray it may be an event at hand.” — Olaudah Equiano, direct appeal…"
+          "title": "Source C (Material Mobilisation): Josiah Wedgwood’s Jasperware Medallion — \"Am I Not a Man and a Brother?\" (1787)",
+          "provenance": "Designed as the official seal of the Society for Effecting the Abolition of the Slave Trade (May 1787).",
+          "summary": "Black-and-white jasperware ceramic cameo modelled by William Hackwood at Josiah Wedgwood’s Staffordshire pottery in 1787 and distributed free to anti-slavery committees."
         },
         {
           "letter": "D",
@@ -662,9 +657,9 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "task_1",
-          "tariff": "Myth-Busting Grid & Capstone Verdict (1807–1838) (12 mins)",
-          "prompt": "Capstone Verdict (1600–1838): Was emancipation in 1833–1838 mainly granted from above by Parliament, or forced from below by enslaved people and ordinary campaigners?",
+          "id": "fbe_l7_emancipation_verdict",
+          "tariff": "Enquiry Writing • Capstone Verdict (3 Paragraphs • Year 8)",
+          "prompt": "“Emancipation between 1833 and 1838 was forced from below by enslaved people and ordinary campaigners rather than granted from above by Parliament.” How far do you agree?",
           "stimulus": []
         }
       ],
@@ -673,51 +668,51 @@
           "step": 1,
           "title": "Why 1807 Freed Nobody: Naval Patrols and Demerara (1807–1829)",
           "question": "Why did 700,000 captives stay enslaved after 1807, and what shook Demerara?",
-          "digest": "Banning British slave ships in 1807 did not free a single enslaved worker in Jamaica, Barbados, or Guiana. Fast Royal Navy ships of the West Africa Squadron, such as HMS Black Joke, chased illegal slavers and freed…"
+          "digest": "Outlawing British slave ships in 1807 freed not one worker in Jamaica, Barbados, or Guiana. Fast Royal Navy ships of the West Africa Squadron, such as HMS Black Joke , chased illegal slavers and freed 160,000 captives…"
         },
         {
           "step": 2,
           "title": "Sam Sharpe and the Jamaican Baptist War (1831–1832)",
           "question": "How did Sam Sharpe’s 1831 general strike turn into the Baptist War?",
-          "digest": "By 1831, enslaved people in Jamaica knew Parliament was debating their future. Samuel Sharpe, an enslaved Baptist deacon in Montego Bay who read newspapers closely, used prayer meetings to plan a peaceful Christmas…"
+          "digest": "Newspaper reports reaching Montego Bay showed enslaved Jamaicans that Parliament was debating their fate. Baptist deacon Samuel Sharpe , himself enslaved, used prayer meetings to plan a peaceful Christmas strike.…"
         },
         {
           "step": 3,
           "title": "Monster Petitions and the 1833 Slavery Abolition Act (1832–1833)",
           "question": "How did the 1832 Reform Act and women’s petitions secure the 1833 Act?",
-          "digest": "Planters burned Baptist chapels and blamed missionaries, which backfired badly in Britain. Missionary William Knibb returned home in 1832 and warned packed British halls that slavery could never survive peacefully.…"
+          "digest": "Planters burned Baptist chapels and blamed preachers, which backfired fiercely back in Britain. Missionary William Knibb returned in 1832 and warned packed halls that slavery could never survive in peace. Women’s groups…"
         },
         {
           "step": 4,
           "title": "UCL T71 Records: The £20 Million Payout and Apprenticeship (1833–1837)",
           "question": "What do the 1835–37 claims reveal about who got Britain’s £20m—and who did not?",
-          "digest": "To win votes from pro-slavery MPs, Parliament struck a shocking financial deal in 1833. Britain borrowed £20 million — 40% of its yearly budget — to compensate 46,000 slaveholders for losing their \"property\". Between…"
+          "digest": "Buying pro-slavery MPs’ votes in 1833 produced a shocking financial deal. Britain borrowed £20 million, equal to 40% of its yearly state budget, to pay 46,000 slave owners for lost property. Between 1835 and 1837,…"
         },
         {
           "step": 5,
           "title": "Midnight Bells of Full Emancipation and Imperial Legacy (1838)",
           "question": "What ended Apprenticeship in 1838, and what challenges remained?",
-          "digest": "James Williams’s shocking account, half a million new petition signatures, and strikes in Trinidad forced colonial assemblies to end Apprenticeship two years early. At midnight on 1 August 1838, church bells rang in…"
+          "digest": "James Williams’s grim account, half a million new petition names, and strikes in Trinidad forced assemblies to end Apprenticeship two years early. At midnight on 1 August 1838, church bells rang out in Falmouth as…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A (Campaign Token): Ladies’ Anti-Slavery Society Copper Token — \"Am I Not a Woman & a Sister\" (1838)",
-          "provenance": "Circulated by British and transatlantic women’s anti-slavery societies campaigning against slavery and abusive…",
-          "summary": "Struck copper campaign token adapting Wedgwood’s earlier motto for women’s anti-slavery associations, which led the 1820s–1830s demand for immediate rather than gradual emancipation."
-        },
-        {
-          "letter": "B",
           "title": "Reference Map: East Coast Demerara Plantations During the August 1823 Uprising (Joshua Bryant, October 1823)",
           "provenance": "Drawn on the spot in British Guiana two months after colonial troops crushed the Demerara rebellion.",
           "summary": "Georgetown artist Joshua Bryant’s October 1823 survey map of the side-by-side coastal sugar estates from Mahaica Creek to Plantation Friendship where over 10,000 enslaved workers rose in August 1823."
         },
         {
-          "letter": "C",
-          "title": "Source C (Prison Testimony): Deacon Samuel Sharpe’s Final Words in Montego Bay Gaol Before Execution (May 1832)",
+          "letter": "B",
+          "title": "Source B (Prison Testimony): Deacon Samuel Sharpe’s Final Words in Montego Bay Gaol Before Execution (May 1832)",
           "provenance": "Spoken by enslaved Baptist deacon and strike organiser Samuel Sharpe inside Montego Bay Gaol days before his public…",
           "summary": "“Stranger, I do not repine at my fate... I would rather die upon yonder gallows than live in slavery.” [Recorded in Montego Bay Gaol in May 1832 by Baptist missionary Reverend Henry Bleby shortly before colonial authorities hanged twenty-eight-year-old Samuel…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Campaign Token): Ladies’ Anti-Slavery Society Copper Token — \"Am I Not a Woman & a Sister\" (1838)",
+          "provenance": "Circulated by British and transatlantic women’s anti-slavery societies campaigning against slavery and abusive…",
+          "summary": "Struck copper campaign token adapting Wedgwood’s earlier motto for women’s anti-slavery associations, which led the 1820s–1830s demand for immediate rather than gradual emancipation."
         },
         {
           "letter": "D",

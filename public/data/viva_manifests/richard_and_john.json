@@ -1,0 +1,1427 @@
+{
+  "unitId": "richard_and_john",
+  "unitTitle": "King Richard I & King John, 1189–1216",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "KT 1.1: The Feudal System & Role of the Church, 1189–1216",
+      "enquiry": "How did the feudal hierarchy and the medieval Church hold England together between 1189 and 1216?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "2. Explain why the medieval Church exercised great influence over life and government in England between 1189 and 1216. [12 marks]",
+          "stimulus": [
+            "Ownership of land and feudal wealth",
+            "Spiritual authority over Heaven and Hell"
+          ]
+        },
+        {
+          "id": "ep_3",
+          "tariff": "12 marks",
+          "prompt": "Explain why the Church was important in people’s lives between 1189 and 1216. [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a) Describe one feature of the English feudal system between 1189 and 1216. [2 marks] 1(b) Describe one feature of the English feudal system between 1189 and 1216. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Feudal Hierarchy & Homage",
+          "question": "How did landholding and homage structure England’s feudal hierarchy?",
+          "digest": "Beneath the soaring oak rafters of Westminster Hall, medieval power depended on earth and oaths. Every acre in England belonged in law to the Crown. To understand the nature of feudalism , imagine a strict feudal…"
+        },
+        {
+          "step": 2,
+          "title": "Knight Service & The Feudal Ladder",
+          "question": "Why did barons split their royal estates among local sub-tenants?",
+          "digest": "Land meant military strength. When the monarch granted estates to a baron, he attached a precise quota of armed warriors, often thirty, fifty, or even a hundred knights. Because one lord could not ride in fifty saddles…"
+        },
+        {
+          "step": 3,
+          "title": "Knight Service & Labour Service",
+          "question": "What did knight service and peasant manor work require each year?",
+          "digest": "Beneath every feudal grant lay strict daily obligations. Under knight service , a mounted soldier owed forty days of unpaid combat a year when summoned. He could also perform castle-guard duty protecting royal…"
+        },
+        {
+          "step": 4,
+          "title": "Forfeiture & Feudal Controls",
+          "question": "Why did forfeiture give kings powerful control over barons?",
+          "digest": "If a lord broke his solemn oath, the feudal contract carried a terrifying penalty: forfeiture . Any baron who rebelled against the king, refused a lawful summons, or betrayed a royal castle risked losing every acre he…"
+        },
+        {
+          "step": 5,
+          "title": "The Role & Influence of the Church",
+          "question": "Why was the medieval Church so influential across English life and government?",
+          "digest": "Beyond castles stood an even taller pillar of medieval life: the role and influence of the Church . From birth until burial, every English person feared Hell and sought salvation through parish priests, prayers, tithes,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Glanvill’s Treatise on the Ceremony of Homage and Fealty (c1188)",
+          "provenance": "Adapted from Tractatus de legibus et consuetudinibus regni Angliae (attributed to Chief Justiciar Ranulf de Glanvill,…",
+          "summary": "Homage ought to be performed in this form: the tenant must place both hands inside the hands of his lord and say: I become your man from this day forward for the tenement I hold of you, and will bear you faith in life and limb against all men, saving only…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Silver Short Cross Penny Minted Under King Richard I (1189–99)",
+          "provenance": "Genuine late-12th-century hammered silver Short Cross penny struck during Richard I’s reign, continuing his father’s…",
+          "summary": "Silver Short Cross penny struck during Richard I’s reign (Portable Antiquities Scheme FindID 613154, CC BY-SA 4.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Chronicler Jocelin of Brakelond on Peasant Labour Duties at Bury St Edmunds (c1198)",
+          "provenance": "Adapted from Jocelin of Brakelond, Chronicle of the Abbey of Bury St Edmunds (written c1198–1202), recording how an…",
+          "summary": "Abbot Samson summoned the men of his manors who owed carrying service and harvest work. Some grumbled openly at the heavy custom of reaping his wheat before their own, yet by court roll and witness he held each villein fast to ancient feudal custom."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Chronicle Account of Abbot Samson Standing Up to Royal Forfeiture Threats (1193)",
+          "provenance": "Adapted from Jocelin of Brakelond’s Chronicle (1193), showing how senior clergy operated directly as military barons in…",
+          "summary": "When word came that the King was captive in Germany, Abbot Samson rose boldly before the barons, buckled on the service of his own knights to guard Windsor, and warned that he would rather face danger than see the abbey’s lands lost by cowardice."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Stone Steps Leading to Wells Cathedral Chapter House (Late Medieval Church Architecture)",
+          "provenance": "Stone staircase ascending to the Chapter House of Wells Cathedral, meeting hall of the Bishop and Cathedral Canons who…",
+          "summary": "Worn stone steps climbing to the Chapter House of Wells Cathedral in Somerset, where diocesan bishops and canons governed Church affairs (CC BY-SA 4.0)."
+        }
+      ],
+      "vocab": [
+        "Feudal hierarchy",
+        "Homage",
+        "Tenants-in-chief",
+        "Knight service",
+        "Labour service",
+        "Villein",
+        "Forfeiture",
+        "Wardship",
+        "Clergy",
+        "Church courts",
+        "King Richard I (‘Lionheart’)",
+        "King John (‘Lackland’)",
+        "Queen Eleanor of Aquitaine",
+        "King Philip II Augustus of France",
+        "Sultan Saladin (Salah al-Din Yusuf)",
+        "Pope Innocent III",
+        "William Marshal (Earl of Pembroke)",
+        "Archbishop Hubert Walter",
+        "Geoffrey fitz Peter (Earl of Essex)",
+        "Benedict of York & England’s Jewish Communities",
+        "Archbishop Baldwin & Ordinary English Crusaders",
+        "Constable Roger de Lacy",
+        "Archbishop Stephen Langton",
+        "Robert FitzWalter (‘Marshal of the Army of God’)",
+        "Nicola de la Haye (Castellan of Lincoln)"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "KT 1.2: Kingship, Richard I & King John’s Succession, 1189–1203",
+      "enquiry": "Why did Richard I command fierce loyalty despite his flaws, while King John’s disputed succession stained his rule?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "2. Explain why King John faced far deeper distrust from English and French nobles than Richard I had done. [12 marks]",
+          "stimulus": [
+            "The disputed succession of 1199 and Prince Arthur",
+            "Contrasting royal characters"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a) Describe one feature of medieval English kingship between 1189 and 1216. [2 marks] 1(b) Describe one feature of medieval English kingship between 1189 and 1216. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Nature of Medieval Kingship",
+          "question": "What duties, rights, and rituals defined medieval kingship?",
+          "digest": "Becoming king required far more than wearing gold. Every chronicler understood the sacred nature of kingship through clear duties , rights , and solemn rituals . In return for the right to levy taxes, summon barons, and…"
+        },
+        {
+          "step": 2,
+          "title": "Richard I’s Claim & Route to Power",
+          "question": "How did Richard I press his claim and secure the throne in 1189?",
+          "digest": "When old Henry II died defeated at Chinon in July 1189, thirty-one-year-old Duke Richard held an unshakeable claim to the throne . Earlier elder brothers had already died, leaving Richard the eldest surviving son. Even…"
+        },
+        {
+          "step": 3,
+          "title": "Richard I’s Character as King",
+          "question": "Why did barons admire Richard’s character despite his ten-year absence?",
+          "digest": "Tall, red-gold haired, and fiercely proud, Richard embodied medieval knighthood’s brightest dream. His character combined explosive battlefield courage with genuine piety and cold strategic ruthlessness. He spared loyal…"
+        },
+        {
+          "step": 4,
+          "title": "King John’s Disputed Claim & Coup",
+          "question": "Why was John’s claim to the throne weaker than his brother Richard’s?",
+          "digest": "When a crossbow bolt killed Richard outside Châlus in April 1199, no simple rule settled the Angevin crown. Unlike Richard, younger brother John held no clean claim to the throne . Their late brother Geoffrey had left a…"
+        },
+        {
+          "step": 5,
+          "title": "John’s Character & Murder of Arthur",
+          "question": "How did the murder of Prince Arthur and John’s character damage his kingship?",
+          "digest": "King John was neither lazy nor foolish. Unlike absent Richard, John’s character combined sharp intelligence, tireless love of law courts, and keen mastery of tax rolls. Yet beneath that energy lurked corrosive flaws:…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Medieval Drawing of Crowned King Richard I with Drawn Sword & Shield",
+          "provenance": "Early 14th-century English royal chronicle illumination depicting seated King Richard I gripping a drawn sword and…",
+          "summary": "Seated portrait of King Richard I from the Brief Abridgement of the Chronicles of England (British Library, Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Roger of Howden on Richard I’s Second Crown-Wearing at Winchester (April 1194)",
+          "provenance": "Adapted from Roger of Howden’s Chronica (c1194–1201), written by a royal clerk who had accompanied Richard I abroad and…",
+          "summary": "On the seventeenth day of April, King Richard wore the golden crown in state at St Swithun’s Church in Winchester, led solemnly beneath a silk canopy by archbishops, earls, and barons, wiping clean the shame of his foreign captivity."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Hubert Walter’s Speech to Reluctant Barons at Northampton (May 1199)",
+          "provenance": "Summarised from Matthew Paris’s account of Archbishop Hubert Walter’s 1199 Northampton council speech defending John’s…",
+          "summary": "Know all men here assembled that no one can claim the kingdom unless chosen unanimously by the realm after invoking God’s grace, just as we now elect Count John—experienced in prudence and arms—rather than an untried child raised by French strangers."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Purbeck Marble Tomb Effigy of King John in Worcester Cathedral (c1225–30)",
+          "provenance": "Sculpted Purbeck marble effigy above King John’s grave in Worcester Cathedral choir (flanked by carved figures of…",
+          "summary": "Purbeck marble tomb effigy of King John inside Worcester Cathedral choir, England’s earliest surviving royal tomb effigy (Geograph 8207621, CC BY-SA 2.0)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Annals of Margam Abbey on the Disappearance of Prince Arthur (c1203–04)",
+          "provenance": "Written by monks at Margam Abbey, Glamorgan (Wales), shortly after Arthur’s April 1203 disappearance; William de…",
+          "summary": "On Thursday before Easter, after dinner, when King John was drunk and possessed by the devil, he slew Arthur with his own hand inside Rouen tower, tied a heavy stone to the boy’s body, and cast it into the River Seine, where a fisherman’s net later hauled him…"
+        }
+      ],
+      "vocab": [
+        "Anointing",
+        "Coronation oath",
+        "Primogeniture",
+        "Aquitaine",
+        "Prince Arthur",
+        "Chivalry",
+        "Mercenaries",
+        "Legitimacy",
+        "Châlus",
+        "Rouen",
+        "King Richard I (‘Lionheart’)",
+        "King John (‘Lackland’)",
+        "Queen Eleanor of Aquitaine",
+        "King Philip II Augustus of France",
+        "Sultan Saladin (Salah al-Din Yusuf)",
+        "Pope Innocent III",
+        "William Marshal (Earl of Pembroke)",
+        "Archbishop Hubert Walter",
+        "Geoffrey fitz Peter (Earl of Essex)",
+        "Benedict of York & England’s Jewish Communities",
+        "Archbishop Baldwin & Ordinary English Crusaders",
+        "Constable Roger de Lacy",
+        "Archbishop Stephen Langton",
+        "Robert FitzWalter (‘Marshal of the Army of God’)",
+        "Nicola de la Haye (Castellan of Lincoln)"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "KT 1.3: Royal Government, Sheriffs & Crown Finances, 1189–1216",
+      "enquiry": "How did Richard’s absence and John’s presence shape royal government and Crown revenues?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "2. Explain why King John succeeded in raising huge royal revenues in England between 1199 and 1214. [12 marks]",
+          "stimulus": [
+            "Royal demesne, sheriffs and feudal incidents",
+            "Taxes on moveables and income in 1207"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a) Describe one feature of how England was governed while King Richard I was absent, 1189–99. [2 marks] 1(b) Describe one feature of how England was governed while King Richard I was absent, 1189–99. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Governing England While Richard Was Absent",
+          "question": "How was England governed while Richard I stayed absent in 1189–99?",
+          "digest": "Ruling England while fighting thousands of miles away tested Angevin government to its limit. How was England governed when Richard was absent, 1189–99 ? Initially the king made an awkward mistake, trusting arrogant…"
+        },
+        {
+          "step": 2,
+          "title": "Governing During John’s Presence",
+          "question": "How did King John’s continued presence in England after 1204 alter rule?",
+          "digest": "Everything changed during King John’s continued presence in England, 1199–1216 —above all once France conquered Normandy in 1204. Confined mainly to Britain, John rode relentlessly across counties at thirty miles a day.…"
+        },
+        {
+          "step": 3,
+          "title": "The Royal Demesne & Role of Sheriffs",
+          "question": "How did the royal demesne and sheriffs generate ordinary Crown revenues?",
+          "digest": "Before summoning any extraordinary war tax, kings lived off regular royal revenues drawn from the royal demesne . These Crown lands included farms, royal forests, ports, and castles kept directly by the king. Villagers…"
+        },
+        {
+          "step": 4,
+          "title": "Feudal Incidents & Scutage",
+          "question": "How did feudal incidents and scutage turn noble obligations into royal income?",
+          "digest": "Alongside demesne rents, medieval kings relied heavily on lucrative feudal incidents . Whenever a tenant-in-chief died, his son paid a stiff entry fee called a relief before inheriting family estates. Kings also seized…"
+        },
+        {
+          "step": 5,
+          "title": "Taxes on Moveables & Income (1207)",
+          "question": "Why was the 1207 tax on moveables and income such a decisive breakthrough?",
+          "digest": "After losing Normandy, John needed cash on a wholly new scale beyond medieval land rents. Following Richard’s 1188 Saladin Tithe example, John persuaded an Oxford council to grant taxes on moveables and income in 1207.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Authentic Brown Wax Great Seal of King John Attached to Royal Parchment (1215)",
+          "provenance": "Surviving impression of King John’s Great Seal in dark beeswax attached to a 1215 royal document (British Library Add…",
+          "summary": "King John’s brown beeswax Great Seal appended to a royal charter in June 1215 (British Library Add MS 4838, Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Stone Ruins of Corfe Castle Keep, Dorset — King John’s Coastal Treasury Fortress",
+          "provenance": "Photograph of Corfe Castle Keep atop Purbeck Hill, Dorset—modernised by King John with his Gloriette palace as a…",
+          "summary": "Ruins of Corfe Castle Keep in Dorset, where King John guarded crown jewels, tax treasure, and political prisoners (Geograph 3098044, CC BY-SA 2.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Richard fitz Nigel’s Dialogue of the Exchequer on Counting Royal Money (c1179, In Use 1189–1216)",
+          "provenance": "Adapted from Bishop Richard fitz Nigel, Dialogus de Scaccario (written for Henry II and consulted directly by Hubert…",
+          "summary": "The Exchequer takes its name from a chequered oblong cloth spread on the table like a chessboard. Across its marked columns, calculators move small silver counters to show what each sheriff owes from Crown lands, fines, and forests, lest any penny vanish…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Contemporary Pipe Roll Audit Showing John’s Soaring Feudal Relief Demands (1200–1211)",
+          "provenance": "Compiled from King John’s Chancery Fine Rolls and Exchequer Pipe Rolls (1205–1213), recording exact feudal relief debts…",
+          "summary": "Nicholas de Stuteville accounts for ten thousand marks for having his brother’s barony of Cottingham. John de Lacy owes seven thousand marks within four years to enter his father’s lands as Constable of Chester, and shall forfeit his estates if a single…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: St Albans Chronicler on the Impact of the 1207 Thirteenth Tax",
+          "provenance": "Adapted from Roger of Wendover, Flores Historiarum (St Albans Chronicle), assessing national reaction to the 1207 tax…",
+          "summary": "In the month of February, the King ordered a thirteenth part of every moveable good and rent from all laymen throughout England, and even demanded the same from priests’ goods. Thus Archbishop Geoffrey of York fled the kingdom rather than consent to such an…"
+        }
+      ],
+      "vocab": [
+        "Chief Justiciar",
+        "Hubert Walter",
+        "Royal demesne",
+        "Exchequer",
+        "Sheriff",
+        "Tally stick",
+        "Feudal incidents",
+        "Relief",
+        "Scutage",
+        "Taxes on moveables",
+        "King Richard I (‘Lionheart’)",
+        "King John (‘Lackland’)",
+        "Queen Eleanor of Aquitaine",
+        "King Philip II Augustus of France",
+        "Sultan Saladin (Salah al-Din Yusuf)",
+        "Pope Innocent III",
+        "William Marshal (Earl of Pembroke)",
+        "Archbishop Hubert Walter",
+        "Geoffrey fitz Peter (Earl of Essex)",
+        "Benedict of York & England’s Jewish Communities",
+        "Archbishop Baldwin & Ordinary English Crusaders",
+        "Constable Roger de Lacy",
+        "Archbishop Stephen Langton",
+        "Robert FitzWalter (‘Marshal of the Army of God’)",
+        "Nicola de la Haye (Castellan of Lincoln)"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "KT 1.4: Countryside, Towns & Jews in Medieval England, 1189–1216",
+      "enquiry": "How did rural life contrast with towns, and why did Jews face pogroms and royal exploitation?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "2. Explain why antisemitic pogroms broke out across England between 1189 and 1190. [12 marks]",
+          "stimulus": [
+            "Crusading zeal and the coronation of Richard I (1189)",
+            "Debt and the role of Jews in moneylending"
+          ]
+        },
+        {
+          "id": "ep_6",
+          "tariff": "12 marks",
+          "prompt": "Explain why England was governed successfully during King Richard I’s absence, 1189–99. [12 marks]",
+          "stimulus": [
+            "experience in law, Church, and royal administration",
+            "reforms to local policing and taxation"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a) Describe one feature of peasant life in the English countryside between 1189 and 1216. [2 marks] 1(b) Describe one feature of peasant life in the English countryside between 1189 and 1216. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Countryside: Agriculture & Peasant Life",
+          "question": "What shaped agriculture and peasant life in the English countryside?",
+          "digest": "Nine out of ten English subjects lived in the countryside , waking with cockcrow inside timber cottages shared by smoky hearths and winter livestock. To understand the nature of agriculture , picture vast hedgeless open…"
+        },
+        {
+          "step": 2,
+          "title": "Towns & Their Role in the Economy",
+          "question": "How did life in towns differ from villages, and what was their economic role?",
+          "digest": "By contrast, life in towns pulsed with trade, bustle, and newfound freedom. London, York, Norwich, Bristol, and Lincoln hummed with bakers, blacksmiths, tanners, and weavers leaning out over narrow cobbled alleys. By…"
+        },
+        {
+          "step": 3,
+          "title": "Jews in Medieval England: Legal Status & Loans",
+          "question": "What were the legal status and moneylending role of Jews in Medieval England?",
+          "digest": "Living inside stone town houses across London, Lincoln, Norwich, and York sat roughly four thousand Jews in Medieval England . Their legal status set them sharply apart: barred from Christian guilds and feudal…"
+        },
+        {
+          "step": 4,
+          "title": "Antisemitism & the 1189–90 Pogroms",
+          "question": "What caused the antisemitic pogroms of 1189–90, and how far did they spread?",
+          "digest": "Long-simmering antisemitism exploded violently across England as crusading armies gathered. Preachers falsely accused Jews of killing Christ, while indebted nobles longed to erase mortgage bonds. Outside the 3 September…"
+        },
+        {
+          "step": 5,
+          "title": "Royal Exploitation via Taxes (1194–1216)",
+          "question": "How did monarchs financially exploit Jewish communities after 1194?",
+          "digest": "Shocked less by moral horror than by losing burned royal debt records at York, Hubert Walter built a tight new system in 1194. Royal officers locked copies of all Jewish loans inside town chests called archae, creating…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Medieval Timber-Framed Merchants’ Street — The Shambles, York",
+          "provenance": "Architectural preservation of York’s medieval butcher and merchant street (The Shambles), showing tightly packed timber…",
+          "summary": "Medieval overhanging timber-framed shops along The Shambles in York, illustrating crowded urban streets and merchant shops (CC BY-SA 3.0)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Twelfth-Century Stone House Traditionally Known as “Aaron the Jew’s House”, Lincoln",
+          "provenance": "Limestone 12th-century merchant house on Steep Hill, Lincoln (historically linked in local tradition to leading English…",
+          "summary": "Twelfth-century Norman stone town house on Steep Hill in Lincoln, reflecting elite urban stone architecture during the age of financier Aaron of Lincoln (Geograph 5166335, CC BY-SA 2.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Chronicler Richard of Devizes on the London Coronation Riot (September 1189)",
+          "provenance": "Adapted from Richard of Devizes (a Benedictine monk of Winchester writing c1192–94), recording both the London riot and…",
+          "summary": "Upon the solemn day of Richard’s coronation, the citizens fell furiously upon the Jews in London, plundering their stone dwellings and setting fire to roofs until dawn. Next morning the King hanged three ringleaders—not for harming the Jews, men whispered,…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Jewish Chronicle Account by Rabbi Ephraim of Bonn on the York Massacre (March 1190)",
+          "provenance": "Adapted from Ephraim of Bonn’s contemporary Hebrew martyr narrative Sefer Zekhirah (Book of Remembrance, 1190s),…",
+          "summary": "On the Great Sabbath before Passover, wicked debtors surrounded the tower of York where the holy community had fled. Seeing no rescue from earth, Rabbi Yom Tov taught that God had given life and they should return their souls to Him rather than yield to…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Chronicler Roger of Wendover on King John’s 1210 Bristol Tallage",
+          "provenance": "Adapted from Roger of Wendover, Flores Historiarum (St Albans, c1230s), describing John’s 1210 arrest and extortion of…",
+          "summary": "John ordered all the Jews of England of both sexes to be arrested and thrown into prison until they redeemed themselves at the king’s pleasure; from one Jew of Bristol who refused to pay ten thousand marks, he ordered one molar tooth torn out daily until on…"
+        }
+      ],
+      "vocab": [
+        "Open-field system",
+        "Fallow",
+        "Charter",
+        "Guild",
+        "Usury",
+        "Antisemitism",
+        "Pogrom",
+        "Benedict of York",
+        "Archa",
+        "Tallage",
+        "King Richard I (‘Lionheart’)",
+        "King John (‘Lackland’)",
+        "Queen Eleanor of Aquitaine",
+        "King Philip II Augustus of France",
+        "Sultan Saladin (Salah al-Din Yusuf)",
+        "Pope Innocent III",
+        "William Marshal (Earl of Pembroke)",
+        "Archbishop Hubert Walter",
+        "Geoffrey fitz Peter (Earl of Essex)",
+        "Benedict of York & England’s Jewish Communities",
+        "Archbishop Baldwin & Ordinary English Crusaders",
+        "Constable Roger de Lacy",
+        "Archbishop Stephen Langton",
+        "Robert FitzWalter (‘Marshal of the Army of God’)",
+        "Nicola de la Haye (Castellan of Lincoln)"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "KT 2.1: The Concept of Crusade & England’s Crusading Army, 1187–90",
+      "enquiry": "What did crusading mean to medieval England, and who marched inside Richard I’s crusading army?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "2. Explain why people in England joined or supported the Third Crusade between 1188 and 1190. [12 marks]",
+          "stimulus": [
+            "Religious devotion and papal indulgences",
+            "Social duty and economic pressures"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a) Describe one feature of the English crusading army that left for the Third Crusade in 1190. [2 marks] 1(b) Describe one feature of the English crusading army that left for the Third Crusade in 1190. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Concept of Crusade",
+          "question": "What was the medieval concept of crusade by the late twelfth century?",
+          "digest": "In late-twelfth-century Europe, knights knelt inside stone naves to sew red or white woollen crosses onto their shoulders. The concept of crusade fused two powerful medieval ideas into one: a devout pilgrimage to…"
+        },
+        {
+          "step": 2,
+          "title": "Attitudes in England to the Crusades",
+          "question": "What were attitudes in England toward taking the cross in 1188–90?",
+          "digest": "Everyday attitudes in England to the crusades varied sharply between fervent awe and quiet caution. When riders brought grim word that Jerusalem and the True Cross had fallen in 1187, church bells tolled across shires.…"
+        },
+        {
+          "step": 3,
+          "title": "Composition of the English Crusading Army",
+          "question": "Who made up the English crusading army sailing in 1190?",
+          "digest": "Richard I’s expedition revealed the rich diversity inside his English crusading army . Explaining who they were means looking well past shining knights. Alongside famous earls like Robert of Leicester and clerics like…"
+        },
+        {
+          "step": 4,
+          "title": "Crusader Motives Across English Ranks",
+          "question": "Why did English lords, knights, and ordinary sailors join the crusade?",
+          "digest": "Asking historians why they went uncovers deeply tangled human motives. Above every other reason towered sincere religious faith. Terrified of Hell, medieval Christians saw rescuing Christ’s empty tomb under a papal…"
+        },
+        {
+          "step": 5,
+          "title": "Costs, Military Discipline & Templars",
+          "question": "How did naval discipline and military orders strengthen Richard’s army?",
+          "digest": "Sailing three thousand miles risked collapsing into starvation or mutiny before a sword left its scabbard. Issuing stern ordinances at Chinon, Richard placed his crusading host under ruthless naval law. Any killer was…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Pope Gregory VIII’s Crusade Bull Audita Tremendi (October 1187)",
+          "provenance": "Adapted from Pope Gregory VIII’s encyclical Audita tremendi (29 October 1187), launching the Third Crusade across…",
+          "summary": "Hearing of the dreadful judgement upon the land of Jerusalem, we weep over the capture of the Cross of the Lord. Therefore let all who confess their sins and take the cross with pure heart know that they shall gain full forgiveness and the reward of eternal…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Gerald of Wales Describing Archbishop Baldwin’s Preaching Tour (1188)",
+          "provenance": "Adapted from Gerald of Wales, Itinerarium Kambriae (c1191), recording his six-week 1188 preaching journey with…",
+          "summary": "At Haverford and Usk, tears streamed down hardened warriors’ faces as Archbishop Baldwin proclaimed the Cross. Though the crowd knew not a word of French or Latin, the sight of the cross and solemn gesture drew three thousand men forward, even as desperate…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Ordinance of the Saladin Tithe Issued in England (1188)",
+          "provenance": "Royal & ecclesiastical ordinance issued at Geddington (February 1188) to finance England’s crusading expedition.",
+          "summary": "Every person this year shall give in charity one-tenth of his rent and moveable goods towards rescuing the land of Jerusalem, save only the weapons, horses, and clothing of knights who themselves take the cross; and any knight or clerk who joins the host…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Chronicler Ambroise on Ordinary Sailors, Archers & Women in Richard’s Crusade (c1195)",
+          "provenance": "Adapted from Norman-French verse chronicle L’Estoire de la Guerre Sainte by Ambroise, an eyewitness poet who travelled…",
+          "summary": "Alongside earls and mailed banners went stout English crossbows, mariners from Southampton and the Cinque Ports, diggers who knew how to sap stone walls, and honest women who washed shirts cleanly and picked lice from worn soldiers’ mail without complaint."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Temple Church Purbeck Marble Knight Effigies in London (Built late 12th Century)",
+          "provenance": "Marble knight effigy of William Marshal (who fought in the Holy Land in 1184–86 before serving Richard I and John)…",
+          "summary": "Sculpted tomb effigy of mailed knight William Marshal inside London’s Temple Church, where noble benefactors vowed allegiance to the crusading Knights Templar (CC BY-SA 4.0)."
+        }
+      ],
+      "vocab": [
+        "Pilgrimage",
+        "Indulgence",
+        "Outremer",
+        "Saladin Tithe",
+        "Baldwin of Canterbury",
+        "Knights Templar",
+        "Knights Hospitaller",
+        "Sappers",
+        "Debt moratorium",
+        "True Cross",
+        "King Richard I (‘Lionheart’)",
+        "King John (‘Lackland’)",
+        "Queen Eleanor of Aquitaine",
+        "King Philip II Augustus of France",
+        "Sultan Saladin (Salah al-Din Yusuf)",
+        "Pope Innocent III",
+        "William Marshal (Earl of Pembroke)",
+        "Archbishop Hubert Walter",
+        "Geoffrey fitz Peter (Earl of Essex)",
+        "Benedict of York & England’s Jewish Communities",
+        "Archbishop Baldwin & Ordinary English Crusaders",
+        "Constable Roger de Lacy",
+        "Archbishop Stephen Langton",
+        "Robert FitzWalter (‘Marshal of the Army of God’)",
+        "Nicola de la Haye (Castellan of Lincoln)"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "KT 2.2: Richard I, Saladin & the Third Crusade, 1189–92",
+      "enquiry": "Why did Richard I win at Acre and Arsuf, yet fail to recapture Jerusalem?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks",
+          "prompt": "3. ‘The main reason Richard I failed to recapture Jerusalem in 1191–92 was the quarrel with King Philip II.’ How far do you agree? [16 marks]",
+          "stimulus": [
+            "Richard’s quarrel with Philip II",
+            "Logistics, water supplies and Saladin’s strategy"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a) Describe one feature of Richard I’s military victory at Arsuf (1191). [2 marks] 1(b) Describe one feature of Richard I’s military victory at Arsuf (1191). [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Immediate Causes & Richard’s Motives",
+          "question": "What sparked the Third Crusade immediately, and what were Richard’s motives?",
+          "digest": "Three devastating months shaped the immediate causes of the Third Crusade. In July 1187, Muslim Sultan Saladin trapped the Christian field army without water at the Horns of Hattin and seized Jerusalem in October,…"
+        },
+        {
+          "step": 2,
+          "title": "Acre Captured & Quarrel with Philip II",
+          "question": "Why did Richard quarrel with Philip II while capturing Acre in July 1191?",
+          "digest": "Before reaching Syria, Richard’s quarrel with Philip II poisoned Christian unity. Engaged for twenty years to Philip’s sister Alice, Richard humiliated him in Sicily by marrying Berengaria instead. Richard also boasted…"
+        },
+        {
+          "step": 3,
+          "title": "Military Victory at Arsuf",
+          "question": "How did Richard achieve decisive military victory at the Battle of Arsuf?",
+          "digest": "Marching eighty miles down the scorching coast from Acre to Jaffa proved Richard’s tactical genius. His supply fleet brought salted pork, biscuit, and water alongside shore. Around them, Richard built a tight moving…"
+        },
+        {
+          "step": 4,
+          "title": "Why Richard Failed to Recapture Jerusalem",
+          "question": "Why did Richard turn back twice from Jerusalem despite beating Saladin?",
+          "digest": "Twice—in January 1192 and June 1192—English soldiers stood at Beit Nuba, within twelve miles of Jerusalem’s golden domes. Yet both times Richard reluctantly gave the order to retreat, causing lasting heartbreak.…"
+        },
+        {
+          "step": 5,
+          "title": "Jaffa & the Three-Year Truce with Saladin",
+          "question": "What did the September 1192 Treaty of Jaffa achieve for Richard and Saladin?",
+          "digest": "Before departing, Richard delivered one final display of astonishing nerve. When Saladin briefly recaptured Jaffa harbour in late July 1192, fever-stricken Richard leaped straight off his red galley waist-deep into the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Medieval European Manuscript Illumination of Sultan Saladin (Early 13th Century)",
+          "provenance": "Illuminated European manuscript scene c1200 showing Sultan Saladin crowned in a blue tunic and pale cloak beside…",
+          "summary": "Early thirteenth-century illuminated manuscript miniature depicting Sultan Saladin (left) after his 1187 Hattin triumph—revealing medieval European awe and fear (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Crusader Witness on the Quarrel Between Richard I and Philip II at Acre (1191)",
+          "provenance": "Adapted from the Itinerarium Peregrinorum et Gesta Regis Ricardi (composed c1220 from Richard de Templo & Ambroise’s…",
+          "summary": "So bitter grew jealousy between King Richard and King Philip that French knights sneered while Englishmen sang ballads of Philip’s caution; scarcely had Acre lowered its banners than Philip pleaded stomach sickness and swore solemn oaths not to harm Normandy…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Arab Historian Baha ad-Din ibn Shaddad on Richard’s Troops at Arsuf (7 September 1191)",
+          "provenance": "Adapted from Baha ad-Din ibn Shaddad, The Rare and Excellent History of Saladin (c1194–98), eyewitness judge and…",
+          "summary": "The enemy marched in close array; their foot-soldiers carried thick felt coats and mail shirts so our arrows stuck upright like hedgehogs without wounding them, while crossbowmen shot back steadily. When their knights finally charged together with a great…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Chronicle Account of the Council Debate at Beit Nuba Outside Jerusalem (1192)",
+          "provenance": "Adapted from Ambroise’s eyewitness Estoire de la Guerre Sainte (c1195), explaining the painful council decision just…",
+          "summary": "French lords cried out that abandoning the Holy City would shame knighthood forever, yet twenty Templars, Hospitallers, and local barons advised Richard plainly: should we besiege Jerusalem in summer drought, who will bring water from five miles off or stay…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Medieval Fortifications of Jerusalem Surrounding the Tower of David Citadel",
+          "provenance": "Jerusalem’s medieval western fortress walls (Tower of David citadel), repaired and deepened with ditches by Sultan…",
+          "summary": "Massive stone masonry of Jerusalem’s medieval citadel (Tower of David), heavily strengthened by Saladin before Richard I’s 1192 approach (CC BY 4.0)."
+        }
+      ],
+      "vocab": [
+        "Saladin",
+        "Horns of Hattin",
+        "Berengaria of Navarre",
+        "Leopold of Austria",
+        "Siege of Acre",
+        "Battle of Arsuf",
+        "Felt armour",
+        "Beit Nuba",
+        "Duke of Burgundy",
+        "Treaty of Jaffa",
+        "King Richard I (‘Lionheart’)",
+        "King John (‘Lackland’)",
+        "Queen Eleanor of Aquitaine",
+        "King Philip II Augustus of France",
+        "Sultan Saladin (Salah al-Din Yusuf)",
+        "Pope Innocent III",
+        "William Marshal (Earl of Pembroke)",
+        "Archbishop Hubert Walter",
+        "Geoffrey fitz Peter (Earl of Essex)",
+        "Benedict of York & England’s Jewish Communities",
+        "Archbishop Baldwin & Ordinary English Crusaders",
+        "Constable Roger de Lacy",
+        "Archbishop Stephen Langton",
+        "Robert FitzWalter (‘Marshal of the Army of God’)",
+        "Nicola de la Haye (Castellan of Lincoln)"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "KT 2.3: Richard’s Capture, 150,000-Mark Ransom & Aftermath, 1192–94",
+      "enquiry": "Why was Richard I captured returning from Outremer, and how heavy was the ransom’s burden on England?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "2. Explain why King Richard I was captured in 1192 and why releasing him placed such a severe burden on England. [12 marks]",
+          "stimulus": [
+            "Quarrels and dangers on his return voyage",
+            "The 150,000-mark ransom demands in 1193–94"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a) Describe one feature of how England raised the 150,000-mark ransom for Richard I in 1193–94. [2 marks] 1(b) Describe one feature of how England raised the 150,000-mark ransom for Richard I in 1193–94. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Richard’s Return from the Holy Land",
+          "question": "Why did Richard I’s return from the Holy Land turn perilous in late 1192?",
+          "digest": "Setting sail from Acre on 9 October 1192, Richard I faced an agonising problem on his return from the Holy Land . Queen Berengaria sailed cleanly onto Rome, yet Richard dared not land at Marseille: vengeful King Philip…"
+        },
+        {
+          "step": 2,
+          "title": "Richard’s Capture Near Vienna",
+          "question": "How and why was Richard I captured near Vienna in December 1192?",
+          "digest": "Hunger finally ruined their disguise days before Christmas. Resting inside a shabby inn at Erdberg just outside Vienna, Richard turned roasting meat by the hearth. Unfortunately, his servant bought town food paying with…"
+        },
+        {
+          "step": 3,
+          "title": "The Colossal 150,000-Mark Ransom",
+          "question": "How huge was the ransom and what terms did Emperor Henry VI demand?",
+          "digest": "Before the Imperial Diet at Speyer in spring 1193, proud King Richard charmed German princes with dignity—yet Henry VI still held every card. Philip II and treacherous Prince John offered vast bribes just to keep…"
+        },
+        {
+          "step": 4,
+          "title": "The Heavy Burden on England",
+          "question": "How was the ransom collected, and what burden fell on England?",
+          "digest": "Raising this ransom inflicted the heaviest financial burden on England since 1066. Aged Queen Eleanor and newly returned Chief Justiciar Hubert Walter organised four relentless tax waves across 1193–94. Every free man…"
+        },
+        {
+          "step": 5,
+          "title": "Release, Crushing John & Second Crown",
+          "question": "How did Richard re-establish power in England after his 1194 release?",
+          "digest": "In February 1194, Eleanor arrived in Germany with wagon-loads of weighed English silver and sixty noble hostages. Henry VI reluctantly freed Richard despite frantic counter-bribes from Philip II. Landing joyfully at…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Eleanor of Aquitaine’s Furious Letter to Pope Celestine III (Spring 1193)",
+          "provenance": "Adapted from Letter 144 of Peter of Blois writing in the name of Queen Mother Eleanor of Aquitaine to Pope Celestine…",
+          "summary": "Miserable mother that I am! Two sons remain to me only to bring grief: King Richard is held fast in chains by the German Emperor, while John ravages his brother’s helpless kingdom by sword and fire. O Vicar of Christ, why sleeps your sword when a…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Treaty Terms Between Richard I and Emperor Henry VI (June 1193)",
+          "provenance": "Adapted from the June 1193 Worms agreement recorded in Imperial and English chronicles setting Richard’s release…",
+          "summary": "King Richard shall pay the Lord Emperor one hundred thousand marks of pure Cologne silver weight, and fifty thousand additional marks later unless waived; furthermore, the said Richard has done homage before German princes to hold the realm of England from…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Archival Ruins of Cistercian Tintern Abbey (Comparable Wool-Producing House Taxed in 1193)",
+          "provenance": "Architectural view of Tintern Abbey in the Wye Valley, a Cistercian abbey whose massive sheep flocks produced export…",
+          "summary": "Stone nave of Cistercian Tintern Abbey—representing the Cistercian houses ordered to yield their entire 1193 sheep wool harvest to pay Richard I’s ransom (Geograph 7608251, CC BY-SA 2.0)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Chronicler Roger of Howden on Collecting the 1193 Ransom Burden",
+          "provenance": "Adapted from Roger of Howden, Chronica (written c1194–1201 by a former royal clerk directly observing Hubert Walter’s…",
+          "summary": "Because so vast a sum of one hundred and fifty thousand marks could not swiftly be found in coin, commissioners stripped every church across England of golden and silver chalices, took twenty shillings upon every knight’s fee, seized the wool of Cistercian…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Tomb Effigy of Returning Hero King Richard I at Fontevraud Abbey (c1199)",
+          "provenance": "Painted early-13th-century tomb effigy of King Richard I carved at Fontevraud Abbey alongside his mother Eleanor of…",
+          "summary": "Painted limestone effigy of King Richard I at Fontevraud Abbey, Anjou (CC BY-SA 3.0)."
+        }
+      ],
+      "vocab": [
+        "Aquileia",
+        "Erdberg",
+        "Dürnstein",
+        "Henry VI",
+        "Trifels",
+        "Ransom",
+        "Mark",
+        "Church plate",
+        "Cistercian wool",
+        "Carucage",
+        "King Richard I (‘Lionheart’)",
+        "King John (‘Lackland’)",
+        "Queen Eleanor of Aquitaine",
+        "King Philip II Augustus of France",
+        "Sultan Saladin (Salah al-Din Yusuf)",
+        "Pope Innocent III",
+        "William Marshal (Earl of Pembroke)",
+        "Archbishop Hubert Walter",
+        "Geoffrey fitz Peter (Earl of Essex)",
+        "Benedict of York & England’s Jewish Communities",
+        "Archbishop Baldwin & Ordinary English Crusaders",
+        "Constable Roger de Lacy",
+        "Archbishop Stephen Langton",
+        "Robert FitzWalter (‘Marshal of the Army of God’)",
+        "Nicola de la Haye (Castellan of Lincoln)"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "KT 2.4: Richard, John, Chateau Gaillard & the Loss of Normandy, 1194–1204",
+      "enquiry": "Why did Richard build Chateau Gaillard to save Normandy, and why did John lose both in 1204?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks",
+          "prompt": "3. ‘King John lost Normandy in 1204 mainly because of his own military mistakes.’ How far do you agree? [16 marks]",
+          "stimulus": [
+            "John’s failure to relieve Chateau Gaillard (1203–04)",
+            "The strengths of King Philip II of France"
+          ]
+        },
+        {
+          "id": "ep_6",
+          "tariff": "12 marks",
+          "prompt": "Explain why King Richard I failed to recapture Jerusalem during the Third Crusade (1191–92). [12 marks]",
+          "stimulus": [
+            "Saladin’s scorched-earth tactics and leadership",
+            "divisions among the crusader leaders and fear of losing Jerusalem after…"
+          ]
+        },
+        {
+          "id": "ep_7",
+          "tariff": "12 marks",
+          "prompt": "Explain why Normandy was lost in 1204. [12 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Competing Aims: Richard, John & Philip II",
+          "question": "What were the competing aims of Richard, John, and Philip II in Normandy?",
+          "digest": "Landing in Normandy in May 1194, Richard fought five relentless years to recover lost border castles such as Gisors and the Vexin frontier. John had ceded those lands while plotting with France during Richard’s…"
+        },
+        {
+          "step": 2,
+          "title": "Chateau Gaillard: Cost & Engineering",
+          "question": "How much did Chateau Gaillard cost, and why was its design revolutionary?",
+          "digest": "Having yielded border fortress Gisors earlier during his ransom crisis, Richard built Europe’s finest castle from scratch above a steep limestone cliff overlooking the River Seine. He named it Chateau Gaillard ,…"
+        },
+        {
+          "step": 3,
+          "title": "Strategic Importance of Chateau Gaillard",
+          "question": "Why was Chateau Gaillard strategically important for defending Normandy?",
+          "digest": "Measuring Chateau Gaillard’s importance demands looking at Normandy’s geography on the map. Towering three hundred feet above a tight Seine bend, the fortress linked cliff-top towers with river bridges, stockades, and…"
+        },
+        {
+          "step": 4,
+          "title": "John & the Fall of Chateau Gaillard",
+          "question": "Why did Chateau Gaillard fall to Philip II in March 1204?",
+          "digest": "Even after Arthur’s disappearance triggered defections, Constable Roger de Lacy’s garrison held Chateau Gaillard heroically from September 1203 through freezing winter. Unfortunately, John and the fall of Chateau…"
+        },
+        {
+          "step": 5,
+          "title": "Why Normandy Fell & Its Consequences (1204)",
+          "question": "Why did John lose Normandy in 1204, and how did its loss reshape English politics?",
+          "digest": "Once Chateau Gaillard cracked, northern resistance crumpled swiftly. Falaise, Caen, and proud capital Rouen opened their gates by 24 June 1204 as disillusioned Norman magnates abandoned a king hiding across the Channel.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Normandy Exchequer Accounts for Building Chateau Gaillard (1196–98)",
+          "provenance": "Summarised from surviving Normandy Exchequer Rolls (1197–98) audited under King Richard I during Chateau Gaillard’s…",
+          "summary": "To the works of the Rock of Andelys and new fortress: paid for lime, quarried stone, river iron chains, timber bailey palisades, master masons, and three thousand ditch diggers across twenty-four months—roughly forty-six thousand Angevin pounds (circa twelve…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Chronicler Gervase of Canterbury on Why John Lost Baronial Loyalty (1203–04)",
+          "provenance": "Adapted from Canterbury monastic chronicles (c1205), reflecting English horror at John’s sluggishness before sailing…",
+          "summary": "When Norman lords came begging John to march against Philip’s siege engines, he lingered behind locked doors with his young queen at Rouen, feasting late into morning and murmuring “Let them take what I shall win back in a single day.” Hearing such careless…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: French Poet William the Breton Describing the Fall of Chateau Gaillard (March 1204)",
+          "provenance": "Adapted from William the Breton, Philippidos (c1214–24), eyewitness chaplain of King Philip II Augustus at the 1203–04…",
+          "summary": "When food grew scarce, Roger de Lacy drove four hundred weeping townsfolk out into the freezing ditch between walls, where they perished between two armies until Philip took pity. At last brave French soldiers climbed up through a chapel window above the…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: King Philip II’s Charter Confirming Liberties of Rouen Merchants (June 1204)",
+          "provenance": "Adapted from Philip II Augustus’s June 1204 surrender agreement at Rouen guaranteeing merchant privileges under French…",
+          "summary": "Because the citizens of Rouen yielded their gates peacefully to our royal justice after John failed to rescue them within thirty days, Philip by God’s grace confirms all ancient trade privileges down the Seine and wine customs toward England so long as they…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Limestone Curtain Walls of Caen Castle in Normandy (Surrendered 1204)",
+          "provenance": "Ducal limestone fortress walls at Caen—major Norman treasury and judicial capital abandoned to French forces without…",
+          "summary": "Limestone curtain walls of William the Conqueror’s ducal castle at Caen in Normandy, surrendered rapidly to Philip II once John withdrew to England in 1204 (CC BY-SA 4.0)."
+        }
+      ],
+      "vocab": [
+        "Treaty of Le Goulet",
+        "Isabella of Angoulême",
+        "Chateau Gaillard",
+        "Concentric castle",
+        "Machicolation",
+        "Roger de Lacy",
+        "River blockade",
+        "Rouen surrender",
+        "Capetian dynasty",
+        "John Softsword",
+        "King Richard I (‘Lionheart’)",
+        "King John (‘Lackland’)",
+        "Queen Eleanor of Aquitaine",
+        "King Philip II Augustus of France",
+        "Sultan Saladin (Salah al-Din Yusuf)",
+        "Pope Innocent III",
+        "William Marshal (Earl of Pembroke)",
+        "Archbishop Hubert Walter",
+        "Geoffrey fitz Peter (Earl of Essex)",
+        "Benedict of York & England’s Jewish Communities",
+        "Archbishop Baldwin & Ordinary English Crusaders",
+        "Constable Roger de Lacy",
+        "Archbishop Stephen Langton",
+        "Robert FitzWalter (‘Marshal of the Army of God’)",
+        "Nicola de la Haye (Castellan of Lincoln)"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "KT 3.1: King John, Pope Innocent III & the Interdict, 1205–13",
+      "enquiry": "Why did King John quarrel with the Papacy, and how did the Interdict affect everyday life?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "2. Explain why King John reconciled with Innocent III in 1213. [12 marks]",
+          "stimulus": [
+            "Fear of a French invasion by Philip II",
+            "The 1212 baronial assassination plot"
+          ]
+        },
+        {
+          "id": "ep_3",
+          "tariff": "12 marks",
+          "prompt": "Explain why the Interdict of 1208–13 affected everyday life in England. [12 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a) Describe one feature of the Interdict imposed on England between 1208 and 1213. [2 marks] 1(b) Describe one feature of the Interdict imposed on England between 1208 and 1213. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Causes of the Canterbury Dispute",
+          "question": "What caused King John’s dispute with Rome after July 1205?",
+          "digest": "When Archbishop Hubert Walter died in July 1205, King John expected to pick a loyal servant for Canterbury as his father and brother had done. Yet younger monks secretly elected their sub-prior Reginald, while John…"
+        },
+        {
+          "step": 2,
+          "title": "The Papal Interdict Falls on England",
+          "question": "How did the 1208 Interdict affect everyday life across England?",
+          "digest": "Determined to break royal defiance, Pope Innocent III laid an Interdict on England and Wales in March 1208. Across thousands of parishes, church bells fell silent and altar candles stayed unlit. Regular Sunday Mass,…"
+        },
+        {
+          "step": 3,
+          "title": "John Strikes Back & Excommunication",
+          "question": "How did King John respond to the Interdict and his 1209 excommunication?",
+          "digest": "Remarkably, the Interdict did not bring John quickly to his knees. Instead, he ordered sheriffs to confiscate the estates of every bishop and monk who closed churches, letting clergy starve unless they bought royal…"
+        },
+        {
+          "step": 4,
+          "title": "Reconciliation at Dover",
+          "question": "Why did John surrender to Pope Innocent III at Dover in May 1213?",
+          "digest": "By early 1213, royal luck turned sour. Word reached London that English barons were plotting John’s murder while Innocent III threatened to depose him and bless King Philip II for a holy invasion across the Channel.…"
+        },
+        {
+          "step": 5,
+          "title": "Significance of the Papal Settlement",
+          "question": "What was the political significance of John’s submission to Rome?",
+          "digest": "Though English chroniclers later sneered that John had turned a proud kingdom into Rome’s rent-paying tenant, the significance of reconciliation proved strategically decisive. Legate Pandulf immediately crossed to…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Chronicler Roger of Wendover on the Impact of the 1208 Interdict (c1230s)",
+          "provenance": "Adapted from St Albans chronicler Roger of Wendover, Flowers of History (written c1230s from earlier monastic notes).",
+          "summary": "Every church office ceased in England save only confession, communion of the dying, and the baptism of infants; and the bodies of the dead were carried outside cities and towns and buried like dogs in ditches and wayside fields without prayers or priests."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Contemporary Account of John’s Seizure of Church Wealth (1208)",
+          "provenance": "Synthesised from contemporary royal Pipe Roll records and the Barnwell Annals covering 1208–1209.",
+          "summary": "King John sent his sheriffs into every bishopric and abbey to take all lands, corn, and livestock into royal custody, leaving each priest scarcely enough bread to live on, while clergy who refused to hold services saw their goods sold off at market."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Worcester Cathedral Tomb Effigy of King John (Carved c1230s)",
+          "provenance": "Sculpted dark Purbeck marble effigy above King John’s grave in Worcester Cathedral choir (CC BY 2.0).",
+          "summary": "Purbeck marble tomb effigy of King John inside Worcester Cathedral, flanked by figures of two local English bishops as though seeking final spiritual safety (CC BY 2.0)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: King John’s Charter of Submission at Dover (15 May 1213)",
+          "provenance": "Official Latin charter issued by King John at Temple Ewell near Dover (15 May 1213).",
+          "summary": "For the remission of our sins and of our free will, we offer and yield to God and to our Lord Pope Innocent III the whole kingdom of England and the whole kingdom of Ireland, to hold them henceforth from Rome as a feudal vassal paying one thousand marks…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Lincoln Cathedral Cloisters & Chapter House, Seat of Stephen Langton’s Church Allies (13th Century)",
+          "provenance": "Lincoln Cathedral Chapter House & Cloisters (early thirteenth century), home to cathedral clergy aligned with…",
+          "summary": "Gothic Chapter House and cloisters of Lincoln Cathedral, one of the great English cathedral churches whose leaders backed Stephen Langton and later received a prized copy of Magna Carta (CC BY-SA 4.0)."
+        }
+      ],
+      "vocab": [
+        "Papacy",
+        "Pope Innocent III",
+        "Stephen Langton",
+        "Interdict",
+        "Excommunication",
+        "Pandulf",
+        "Papal fief",
+        "Deposition",
+        "Peter des Roches",
+        "Reconciliation",
+        "King Richard I (‘Lionheart’)",
+        "King John (‘Lackland’)",
+        "Queen Eleanor of Aquitaine",
+        "King Philip II Augustus of France",
+        "Sultan Saladin (Salah al-Din Yusuf)",
+        "William Marshal (Earl of Pembroke)",
+        "Archbishop Hubert Walter",
+        "Geoffrey fitz Peter (Earl of Essex)",
+        "Benedict of York & England’s Jewish Communities",
+        "Archbishop Baldwin & Ordinary English Crusaders",
+        "Constable Roger de Lacy",
+        "Archbishop Stephen Langton",
+        "Robert FitzWalter (‘Marshal of the Army of God’)",
+        "Nicola de la Haye (Castellan of Lincoln)",
+        "Prince Louis of France (Later King Louis VIII)"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "KT 3.2: Worsening Relations, Financial Impositions & Rebellion, 1204–15",
+      "enquiry": "Why did relations between King John and his barons collapse so catastrophically between 1204 and May 1215?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks",
+          "prompt": "3. ‘King John’s financial impositions were the main reason why relations with his barons collapsed by May 1215.’ How far do you agree? [16 marks]",
+          "stimulus": [
+            "Eleven heavy scutages and feudal fines",
+            "John’s arbitrary power and the 1214 defeat at Bouvines"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a) Describe one feature of King John’s arbitrary power that angered English barons before 1215. [2 marks] 1(b) Describe one feature of King John’s arbitrary power that angered English barons before 1215. [2 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Financial Impositions & Crushing Fines",
+          "question": "How did financial impositions and fines worsen John’s relations with the barons?",
+          "digest": "Before 1204, Angevin kings shared tax burdens between wealthy Normandy and England. Trapped inside England after losing Rouen, John relied on growing financial impositions and heavy taxation to raise money for war with…"
+        },
+        {
+          "step": 2,
+          "title": "John’s Arbitrary Power & Suspicion",
+          "question": "How did John’s arbitrary power terrify barons by 1210?",
+          "digest": "Money hurt barons’ pockets, yet John’s arbitrary power terrified their households. Ruling like a suspicious tyrant, John seized castles without judgement by peers and coerced heiresses into marrying his foreign Poitevin…"
+        },
+        {
+          "step": 3,
+          "title": "The Plot of 1212",
+          "question": "What was the plot of 1212, and what did it reveal about John’s rule?",
+          "digest": "Resentment erupted into hidden treason through the plot of 1212 while John mustered knights at Nottingham that August. Secret letters warned him that Essex lord Robert FitzWalter and northern baron Eustace de Vesci led…"
+        },
+        {
+          "step": 4,
+          "title": "Failure to Regain Normandy & Bouvines",
+          "question": "Why did the 1214 failure to regain Normandy trigger open baronial rebellion?",
+          "digest": "Between 1213 and 1214, John poured roughly £40,000 of English silver into an ambitious pincer plan to smash France. John landed personally in Poitou to pull Philip II southward. Meanwhile, his German nephew Emperor Otto…"
+        },
+        {
+          "step": 5,
+          "title": "From Tax Strike to Armed Revolt",
+          "question": "How did defeated baronial resistance erupt into armed revolt by May 1215?",
+          "digest": "Landing back in England in October 1214, a stubborn John immediately demanded a massive three-mark scutage from every knight who had stayed home. Northern and East Anglian barons led by FitzWalter, de Vesci, and young…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Silver Short Cross Cut Halfpenny Minted Under King John (c1205–1216)",
+          "provenance": "Cut halfpenny from an English silver Short Cross penny struck during King John’s 1205 currency reform (Public Domain).",
+          "summary": "Both sides of a cut silver Short Cross halfpenny struck during John’s reign (Public Domain); John’s 1205 recoinage tightened silver standards just before eleven scutages and 1207 taxes drained bullion from baronial coffers."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Fine Roll Record of King John’s Feudal Reliefs & Debts (1210–14)",
+          "provenance": "Translated extracts from English Chancery Fine Rolls (1210–1214) preserved at The National Archives.",
+          "summary": "Geoffrey de Mandeville owes twenty thousand marks to have Isabella of Gloucester to wife with all her lands and fees, to be paid at the King’s pleasure; Nicholas de Stuteville owes ten thousand marks for his brother’s Yorkshire estates; and William FitzAlan’s…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: St Albans Chronicle on the Fate of Maud de Braose (1210)",
+          "provenance": "Adapted from Roger of Wendover, Flowers of History (recording events of 1208–10).",
+          "summary": "When King John demanded hostages from William de Braose, his wife Lady Maud answered sharply to the messengers that she would never surrender her sons to a king who had basely slain his own nephew Arthur. For this speech the king’s fury rested not until he…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Chronicler Walter of Coventry on the 1212 Plot & Exile (1212–13)",
+          "provenance": "Adapted from Walter of Coventry’s Memoriale (drawing on the contemporary Barnwell Annals for 1212).",
+          "summary": "When King John arrived at Nottingham he learned secretly that some chief barons intended to betray him to the Welsh during battle. Struck with terror, he sent back his English host and trusted thenceforth solely in foreign crossbowmen and hired mercenaries."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: The Barnwell Chronicler on Northern Barons After the 1214 Failure",
+          "provenance": "Adapted from the Barnwell Chronicle (written near Cambridge c1220s, valued by modern historians as unusually balanced).",
+          "summary": "When the king returned empty-handed from Poitou after Bouvines, he demanded an immense scutage from those who had not crossed the sea. Yet the northern knights resisted firmly, saying they owed no service outside Normandy and could barely survive his endless…"
+        }
+      ],
+      "vocab": [
+        "Scutage",
+        "Feudal relief",
+        "Arbitrary power",
+        "Poitevin favourites",
+        "William de Braose",
+        "Plot of 1212",
+        "Robert FitzWalter",
+        "Battle of Bouvines",
+        "La Roche-aux-Moines",
+        "Army of God",
+        "King Richard I (‘Lionheart’)",
+        "King John (‘Lackland’)",
+        "Queen Eleanor of Aquitaine",
+        "King Philip II Augustus of France",
+        "Sultan Saladin (Salah al-Din Yusuf)",
+        "Pope Innocent III",
+        "William Marshal (Earl of Pembroke)",
+        "Archbishop Hubert Walter",
+        "Geoffrey fitz Peter (Earl of Essex)",
+        "Benedict of York & England’s Jewish Communities",
+        "Archbishop Baldwin & Ordinary English Crusaders",
+        "Constable Roger de Lacy",
+        "Archbishop Stephen Langton",
+        "Robert FitzWalter (‘Marshal of the Army of God’)",
+        "Nicola de la Haye (Castellan of Lincoln)"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "KT 3.3: Magna Carta, Runnymede & the First Barons’ War, 1215–16",
+      "enquiry": "Why did Magna Carta fail at Runnymede, and how did the First Barons’ War erupt?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "2. Explain why Magna Carta failed to prevent the outbreak of the First Barons’ War in 1215. [12 marks]",
+          "stimulus": [
+            "John’s secret appeal to Pope Innocent III",
+            "Clause 61 and mutual distrust after Runnymede"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a)/(b). Describe two main provisions of Magna Carta at Runnymede in 1215. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Northampton, Lincoln & the March on London",
+          "question": "How did events at Northampton, Lincoln, and London corner John before Runnymede?",
+          "digest": "Civil hostilities began awkwardly for the barons. Gathering in May 1215, rebels lacked heavy siege engines and wasted two frustrating weeks outside royal Northampton before giving up. Shifting east, they scored an…"
+        },
+        {
+          "step": 2,
+          "title": "Runnymede: Reasons for Magna Carta",
+          "question": "Why did King John and barons seal Magna Carta between Windsor and Staines?",
+          "digest": "Meeting between Windsor and Staines from 10 June 1215, Archbishop Stephen Langton and loyal veteran William Marshal moderated talks. Each side brought urgent reasons for Magna Carta . Rebel barons wanted binding written…"
+        },
+        {
+          "step": 3,
+          "title": "Key Provisions of Magna Carta",
+          "question": "What were the main provisions agreed inside Magna Carta in 1215?",
+          "digest": "Stretched across sixty-three Latin clauses in 1215, the key provisions of Magna Carta targeted John’s worst abuses cleanly. Clause 1 guaranteed English Church freedom, while Clause 2 capped baronial inheritance reliefs…"
+        },
+        {
+          "step": 4,
+          "title": "First Barons’ War & the Siege of Rochester",
+          "question": "How did the First Barons’ War erupt, and why did the siege of Rochester matter?",
+          "digest": "Runnymede’s fragile truce lasted barely nine weeks. When rebels refused to hand back London, John hired mercenary armies from Flanders. Pope Innocent III annulled Magna Carta in late August 1215, sparking the bitter…"
+        },
+        {
+          "step": 5,
+          "title": "Prince Louis’s French Invasion",
+          "question": "Why did rebels invite Prince Louis to invade England in May 1216?",
+          "digest": "Watching John’s mercenaries take Rochester and ravage manors north to Berwick during winter 1215–16, cornered barons played a desperate card. They formally deposed John in London and invited the invasion of Prince Louis…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Wax Great Seal of King John Attached to Royal Charter (Used 1199–1216)",
+          "provenance": "Authentic thirteenth-century impression of King John’s wax Great Seal (Public Domain).",
+          "summary": "Wax Great Seal of King John; royal Chancery clerks stamped this wax emblem onto Magna Carta charters at Runnymede in June 1215 before John ordered copies ignored two months later (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Key Clauses Translated from the 1215 Magna Carta (June 1215)",
+          "provenance": "Translated from the original 1215 Latin text of Magna Carta sealed at Runnymede.",
+          "summary": "Clause 12: No scutage or aid shall be imposed in our kingdom unless by common counsel of our kingdom... Clause 39: No free man shall be seized or imprisoned or stripped of his rights except by the lawful judgement of his equals or by the law of the land.…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Pope Innocent III’s Bull Etsi Karissimus Annulment (24 August 1215)",
+          "provenance": "Translated from Pope Innocent III’s papal bull Etsi karissimus, issued from Rome on 24 August 1215.",
+          "summary": "That compact was wrung from our vassal King John by violence and fear, and is not only shameful and base, but also unlawful and unjust; wherefore on the authority of Almighty God we utterly reject and condemn this settlement, and forbid the king under pain of…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Ralph of Coggeshall on the Siege of Rochester (October–November 1215)",
+          "provenance": "Adapted from Abbot Ralph of Coggeshall’s Chronicon Anglicanum (written by an Essex contemporary c1215–20).",
+          "summary": "Forty fat bacon pigs too tough to eat were thrust beneath the timber props under the corner tower and set furiously on fire; as flames consumed the beams, a vast part of the great stone tower cracked and plunged earthward, forcing the starving defenders…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Dover Castle Curtain Walls & Gateways Held Against Prince Louis (1216)",
+          "provenance": "Dover Castle northern defences (expanded under Henry II and John), besieged unsuccessfully by Prince Louis in 1216 (CC…",
+          "summary": "Outer stone gateways and defences of Dover Castle in Kent; Constable Hubert de Burgh brilliantly defended this vital Channel fortress against Prince Louis’s French siege engines throughout summer 1216 (CC BY-SA 4.0)."
+        }
+      ],
+      "vocab": [
+        "Northampton",
+        "March on London",
+        "Runnymede",
+        "Magna Carta",
+        "Clause 39",
+        "Clause 61",
+        "First Baron’s War",
+        "Rochester",
+        "Prince Louis",
+        "Hubert de Burgh",
+        "King Richard I (‘Lionheart’)",
+        "King John (‘Lackland’)",
+        "Queen Eleanor of Aquitaine",
+        "King Philip II Augustus of France",
+        "Sultan Saladin (Salah al-Din Yusuf)",
+        "Pope Innocent III",
+        "William Marshal (Earl of Pembroke)",
+        "Archbishop Hubert Walter",
+        "Geoffrey fitz Peter (Earl of Essex)",
+        "Benedict of York & England’s Jewish Communities",
+        "Archbishop Baldwin & Ordinary English Crusaders",
+        "Constable Roger de Lacy",
+        "Archbishop Stephen Langton",
+        "Robert FitzWalter (‘Marshal of the Army of God’)",
+        "Nicola de la Haye (Castellan of Lincoln)"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "KT 3.4: John’s Death, the 1216 Succession & William Marshal as Protector",
+      "enquiry": "How did John’s death change 1216, and how did William Marshal save Henry III?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "16 marks",
+          "prompt": "3. ‘King John’s death in 1216 was the main reason why Prince Louis’s invasion of England failed.’ How far do you agree? [16 marks]",
+          "stimulus": [
+            "John’s death removing baronial hatred",
+            "William Marshal’s role as Protector and the 1216 Magna Carta reissue"
+          ]
+        },
+        {
+          "id": "ep_6",
+          "tariff": "16 marks",
+          "prompt": "‘A child’s young age was the main problem facing the succession after King John’s death in 1216.’ How far do you agree? Explain your answer. [16 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_5",
+          "tariff": "12 marks",
+          "prompt": "Explain why English barons rebelled against King John in 1215. [12 marks]",
+          "stimulus": [
+            "King John’s financial exactions and scutage",
+            "defeat at the Battle of Bouvines (1214)"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Condition of England & Problem of Succession",
+          "question": "What was the condition of England and the succession problem in autumn 1216?",
+          "digest": "At the time of John’s death in October 1216, the condition of England looked bleak. Civil war had scorched harvests across Kent and East Anglia, and law courts halted across rebel shires. French Prince Louis ruled…"
+        },
+        {
+          "step": 2,
+          "title": "John’s Death & Retreat from the Wash",
+          "question": "How did King John’s death in October 1216 suddenly change the civil war?",
+          "digest": "Marching to relieve Lincoln from Norfolk on 11 October 1216, John’s forces suffered disaster in the tidal marshes of the Wash. His slower baggage train carrying gold plate, chapel treasures, and silver sank in rising…"
+        },
+        {
+          "step": 3,
+          "title": "Hastily Crowning Young Henry III at Gloucester",
+          "question": "How did loyalists quickly secure young Henry III’s coronation at Gloucester Abbey?",
+          "digest": "Delay meant certain defeat while French Prince Louis and rebel barons held London, Westminster Abbey, and England’s ancient royal regalia. With many northern and eastern lords still backing Louis, crowning a helpless…"
+        },
+        {
+          "step": 4,
+          "title": "William Marshal as Protector & the Bristol Charter",
+          "question": "How did William Marshal as Protector rescue young Henry III in November 1216?",
+          "digest": "Crowning a child only solved half the crisis, since England needed a leader respected by loyalists and rebels alike. At Gloucester and Bristol, tournament hero William Marshal was nearly seventy years old. Setting aside…"
+        },
+        {
+          "step": 5,
+          "title": "Crushing the Invasion & Restoring the Crown",
+          "question": "How did William Marshal and Nicola de la Haye defeat Prince Louis’s invasion?",
+          "digest": "Marshal’s November 1216 Bristol charter acted like poison inside Prince Louis’s French camp. Disillusioned English nobles distrusted French knights holding English castles and quietly rejoined Henry III during winter…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Chronicler Roger of Wendover on John’s Wash Crossing & Death (October 1216)",
+          "provenance": "Adapted from St Albans chronicler Roger of Wendover, Flowers of History (c1230s).",
+          "summary": "Crossing the river estuary carelessly, the ground suddenly opened in the midst of the waters and swallowed his packhorses, chapel vessels, and royal treasure; overcome with grief and burning with a grievous dysentery, the king reached Newark where he…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Worcester Cathedral Tomb Effigy Showing King John Alongside Local Saints (c1230s)",
+          "provenance": "Sculpted marble tomb of King John placed before Worcester Cathedral high altar (c1230s, CC BY 2.0).",
+          "summary": "Worcester Cathedral tomb effigy of King John; Henry III’s loyalists buried John rapidly at Worcester rather than occupied London before hurrying westward to crown the nine-year-old boy-king at Gloucester (CC BY 2.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Contemporary Verse History of William Marshal on Accepting the Regency (1216)",
+          "provenance": "Adapted from L’Histoire de Guillaume le Maréchal (Norman-French biography commissioned by Marshal’s own son c1226).",
+          "summary": "When the noble barons begged William Marshal to take guard of the young king and his realm, he wept quietly for the weight upon his seventy years, yet answered: “I have served the father and uncle faithfully; though my lands were scattered across the sea, I…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: William Marshal’s Bristol Reissue of Magna Carta (12 November 1216)",
+          "provenance": "Opening preamble from the November 1216 Bristol Reissue of Magna Carta (sealed under William Marshal and Legate Guala).",
+          "summary": "Henry, by the grace of God King of England, Lord of Ireland, Duke of Normandy and Aquitaine... by the counsel of our faithful Legate Guala, William Marshal rector of us and of our kingdom, and our other earls and barons, we have granted and confirmed to God…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Matthew Paris Illumination of Baronial Siege Combat at Lincoln Castle (c1250)",
+          "provenance": "Illuminated margin illustration from Matthew Paris, Chronica Majora (St Albans, c1240–53, Corpus Christi College…",
+          "summary": "Thirteenth-century drawing by chronicler Matthew Paris depicting a royalist crossbowman defending Lincoln’s crenellated walls beneath the three-lions banner while the struck Count of Perche falls below and two rebel riders flee right (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "The Wash",
+        "Dysentery",
+        "Newark Castle",
+        "Succession",
+        "Henry III",
+        "Gloucester Abbey",
+        "William Marshal",
+        "Protector",
+        "Legate Guala",
+        "Nicola de la Haye",
+        "King Richard I (‘Lionheart’)",
+        "King John (‘Lackland’)",
+        "Queen Eleanor of Aquitaine",
+        "King Philip II Augustus of France",
+        "Sultan Saladin (Salah al-Din Yusuf)",
+        "Pope Innocent III",
+        "William Marshal (Earl of Pembroke)",
+        "Archbishop Hubert Walter",
+        "Geoffrey fitz Peter (Earl of Essex)",
+        "Benedict of York & England’s Jewish Communities",
+        "Archbishop Baldwin & Ordinary English Crusaders",
+        "Constable Roger de Lacy",
+        "Archbishop Stephen Langton",
+        "Robert FitzWalter (‘Marshal of the Army of God’)",
+        "Nicola de la Haye (Castellan of Lincoln)"
+      ]
+    }
+  ]
+}

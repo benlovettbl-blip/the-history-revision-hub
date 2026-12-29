@@ -319,8 +319,12 @@ function stripPlainSpeech(s) {
     .trim();
 }
 
-function renderVisualStorySheetHtml(unitId, courseFooterTitle, sheet) {
+function renderVisualStorySheetHtml(unitId, courseFooterTitle, sheet, fileName = '') {
   const prefix = `l${sheet.num}`;
+  const canonicalFileBase = String(
+    fileName || `lesson_${String(sheet.num || '01').padStart(2, '0')}_visual_story`,
+  ).replace(/\.html$/i, '');
+  const canonicalUrl = `https://historystep.co.uk/units/${encodeURIComponent(unitId)}/visual_sheets/${encodeURIComponent(canonicalFileBase)}`;
   const c = sheet.cards;
   const b = sheet.bridges;
   const audioBase = `/audio/visual_sheets/${unitId}`;
@@ -341,6 +345,7 @@ function renderVisualStorySheetHtml(unitId, courseFooterTitle, sheet) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="canonical" href="${escHtml(canonicalUrl)}" />
   <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
   <title>${escHtml(sheet.ktBadge)}: ${escHtml(sheet.title)} | HistoryStep</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1442,6 +1447,7 @@ function syncUnitVisualSheets(unitId, manifest, { dryRun = false } = {}) {
       stepNum: idx + 1,
       stepTotal: canonicalLessons.length,
       lessonIndex: idx,
+      fileName,
       takeaway: sheetCopy.takeaway || '',
       examStem: bestQ?.question || '',
       examMarks: bestQ?.marks || null,
@@ -1449,7 +1455,7 @@ function syncUnitVisualSheets(unitId, manifest, { dryRun = false } = {}) {
     };
     const html = cinemaLesson
       ? renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheetCopy, cinemaLesson, stepMeta)
-      : renderVisualStorySheetHtml(unitId, courseFooterTitle, sheetCopy);
+      : renderVisualStorySheetHtml(unitId, courseFooterTitle, sheetCopy, fileName);
     const pubChanged = writeIfChanged(pubFile, html, dryRun);
     const srcChanged = shouldMirrorSrc ? writeIfChanged(srcFile, html, dryRun) : false;
     if (pubChanged || srcChanged) updatedHtml++;

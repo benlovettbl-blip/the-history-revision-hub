@@ -1,0 +1,1892 @@
+{
+  "unitId": "british_america",
+  "unitTitle": "Paper 2: British America, 1713–83: empire and revolution",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "KT 1.1: Colonial Society, Expansion & Immigration (1713–41)",
+      "enquiry": "How did expansion and immigration transform colonial society between 1713 and 1741?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of expansion and immigration for the pattern of settlement in 1713–41. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1(b). Explain one consequence of colonial assemblies controlling governors’ salaries. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of immigration for the development of colonial society in the years 1713–41. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Thirteen Colonies After 1713",
+          "question": "How did geography shape the three colonial regions after 1713?",
+          "digest": "In 1713 , the Treaty of Utrecht reshaped the pattern of settlement across North America. Along the Atlantic stretched twelve British colonies, joined by Georgia in 1733 to form the thirteen colonies . Around 360,000…"
+        },
+        {
+          "step": 2,
+          "title": "Growth, Immigration & the Backcountry",
+          "question": "Why did Scots-Irish and German immigrants settle the backcountry?",
+          "digest": "Between 1713 and 1741, the colonial population more than doubled to over 900,000. Large families, lower death rates than in Britain, and heavy immigration fuelled rapid expansion . Tens of thousands arrived from Ulster…"
+        },
+        {
+          "step": 3,
+          "title": "Tensions Among Social Groups",
+          "question": "Why did rapid expansion create tensions among social groups?",
+          "digest": "Rapid growth deepened tensions among social groups across every region. Wealthy coastal planters, merchants, and lawyers dominated towns such as Boston, Williamsburg, and Charleston. They bought imported silk, tea, and…"
+        },
+        {
+          "step": 4,
+          "title": "How the Colonies Were Governed",
+          "question": "Why did local assemblies hold real power in British America?",
+          "digest": "Britain governed North America lightly in the early eighteenth century. King George I and George II appointed a governor in most colonies to enforce trade laws and command local militia. However, the Board of Trade sat…"
+        },
+        {
+          "step": 5,
+          "title": "Frontier Encounters & Colonial Identity",
+          "question": "How unified was British America by 1741?",
+          "digest": "Expansion never unfolded on empty land. Beyond the Appalachian ridge stood powerful Indigenous nations who traded furs with both British and French agents. Scots-Irish settlers pushing westward triggered frequent…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Letter from a German Immigrant in Pennsylvania (1724)",
+          "provenance": "Adapted from a Rhineland migrant letter sent back to relatives in the Palatinate, 1724.",
+          "summary": "“Here a man may live without dread of soldiers seizing his harvest or princes doubling his taxes. Yet land near Philadelphia costs far too much for a poor weaver; we must haul our wagons four days inland, where the forest is dark and neighbours speak harsh…"
+        },
+        {
+          "letter": "B",
+          "title": "Account of Scots-Irish Arrival on the Frontier (1730)",
+          "provenance": "Extract from James Logan, Provincial Secretary of Pennsylvania, letter to the Penn family, 1730.",
+          "summary": "“The people from Ulster settle wherever they find a spring and clear timber without waiting for a surveyor. When our Philadelphia secretary demanded rent money, they answered that it was against the laws of God and nature to leave rich ground empty while…"
+        },
+        {
+          "letter": "C",
+          "title": "Petition from Cherokee Leaders to South Carolina (1730)",
+          "provenance": "Paraphrased diplomatic petition recorded during Cherokee talks in South Carolina, c1730.",
+          "summary": "“Our hunters travel further each winter because English cattle trample our maize and cabins rise beside our rivers. We wish to walk in peace with our brothers in Charleston, yet your traders must keep boundaries and deal honestly with our towns.”"
+        },
+        {
+          "letter": "D",
+          "title": "Indenture Contract for a Young Female Servant (1728)",
+          "provenance": "Indentured servitude contract signed in Bristol before sailing for Virginia, 1728.",
+          "summary": "“This agreement binds Elizabeth Marsh, spinster, age nineteen, to serve William Carter of Virginia for four years. She shall obey his lawful commands, receive plain meat, lodging, and coarse linen, and at the end claim freedom dues of clothing and a barrel of…"
+        },
+        {
+          "letter": "E",
+          "title": "Massachusetts Assembly Address to the Governor (1731)",
+          "provenance": "Journal of the Massachusetts House of Representatives, 1731.",
+          "summary": "“It is the undoubted right of His Majesty’s free subjects in this province that no tax be raised, and no standing salary paid from their purses, save by the free vote of their own representatives assembled here in Boston.”"
+        }
+      ],
+      "vocab": [
+        "Thirteen Colonies",
+        "Backcountry",
+        "Scots-Irish",
+        "Indentured servant",
+        "Colonial assembly",
+        "Board of Trade",
+        "Indigenous peoples",
+        "Jemmy (Cato)",
+        "Francisco Menéndez",
+        "Mary Burton",
+        "Neolin (Delaware Prophet)",
+        "Chief Pontiac (Obwandiyag)",
+        "Phillis Wheatley",
+        "Crispus Attucks",
+        "Mercy Otis Warren",
+        "Thayendanegea (Joseph Brant)",
+        "Boston King",
+        "Edward Teach (‘Blackbeard’)",
+        "Governor Alexander Spotswood",
+        "George Whitefield",
+        "Benjamin Franklin",
+        "Major-General James Wolfe",
+        "Thomas Paine",
+        "Thomas Jefferson",
+        "George Washington"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "KT 1.2: Atlantic Trade, Piracy & Governor Spotswood (1713–22)",
+      "enquiry": "How did Britain suppress piracy and secure American trade between 1713 and 1722?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of King George I’s Proclamation (1717) for piracy in American waters. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1(b). Explain one consequence of the death of Blackbeard in November 1718. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "2. Write a narrative account analysing the ways in which piracy was suppressed in American waters in the years 1717–c1720. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Atlantic Trade & Colonial Tobacco",
+          "question": "Why did colonial prosperity depend on trade with Britain and the West Indies?",
+          "digest": "After 1713, colonial prosperity depended on safe sea lanes. Under British laws, trade with Britain moved colonial raw goods east, led by Chesapeake tobacco , Carolina rice, and ship timber. In return, colonists bought…"
+        },
+        {
+          "step": 2,
+          "title": "Pirates on the American Coast",
+          "question": "Why did piracy threaten American waters after 1713?",
+          "digest": "Peace in 1713 left thousands of British and American privateers unemployed and angry at harsh navy pay. Many turned to piracy , basing themselves at Nassau in the Bahamas where no royal governor ruled. Merchant shipping…"
+        },
+        {
+          "step": 3,
+          "title": "King George I’s Proclamation & Piracy Act (1717)",
+          "question": "How did King George I’s Proclamation and Piracy Act fight piracy?",
+          "digest": "By 1717, merchants in London and the colonies begged the Crown to protect Atlantic trade. Britain answered with both a carrot and a stick. In September 1717, King George I’s Proclamation offered a full royal pardon to…"
+        },
+        {
+          "step": 4,
+          "title": "Governor Spotswood Hunts Blackbeard",
+          "question": "How did Governor Spotswood defeat Blackbeard at Ocracoke Inlet?",
+          "digest": "Several pirates—including Blackbeard—accepted the pardon only to return quickly to raiding. Virginia’s tough Governor Spotswood believed piracy was wrecking Chesapeake tobacco exports and suspected neighbouring North…"
+        },
+        {
+          "step": 5,
+          "title": "Safer Waters & Stronger Imperial Trade",
+          "question": "What impact did piracy suppression have on British America?",
+          "digest": "Public trials and hangings followed swiftly across Boston, Williamsburg, and Charleston. Displaying pirate bodies in iron chains along busy harbours proved that royal authority could reach American waters. Woodes Rogers…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "King George I’s Proclamation of Pardon (September 1717)",
+          "provenance": "Royal Proclamation issued at Hampton Court, 5 September 1717.",
+          "summary": "“Whereas several of our subjects have committed divers piracies upon the high seas in the West Indies and America… we do hereby promise a gracious and free pardon to all pirates who surrender themselves before the fifth day of September next.”"
+        },
+        {
+          "letter": "B",
+          "title": "Account of ‘Black Sam’ Bellamy’s Speech (1717)",
+          "provenance": "Recorded by Captain Charles Johnson in A General History of the Pyrates (1724), quoting Bellamy’s alleged reply to a…",
+          "summary": "“They vilify us, the scoundrels do, when there is only this difference: they rob the poor under the cover of law, and we plunder the rich under the protection of our own courage.”"
+        },
+        {
+          "letter": "C",
+          "title": "Petition of Virginia Tobacco Planters (1717)",
+          "provenance": "Adapted petition from Chesapeake merchants to the Board of Trade, 1717.",
+          "summary": "“Our tobacco ships are taken in sight of the Capes, our seamen are beaten or forced away, and London merchants now demand double freight insurance. Unless His Majesty clears these rovers, our colony must sink.”"
+        },
+        {
+          "letter": "D",
+          "title": "Governor Spotswood’s Letter Explaining the Hunt (1718)",
+          "provenance": "Letter from Lieutenant Governor Alexander Spotswood to the Board of Trade, December 1718.",
+          "summary": "“Hearing that Teach kept his nest within the inlets of North Carolina, where our trade is daily plundered, I fitted out two small sloops at my own charge and sent Lieutenant Maynard to take him, dead or alive.”"
+        },
+        {
+          "letter": "E",
+          "title": "Deposition of a Freed Cabin Boy on the Whydah (1717)",
+          "provenance": "Adapted court deposition following the wreck of the Whydah, Massachusetts, 1717.",
+          "summary": "“The pirates treated me kindly compared to my old master on the merchant brig, where the mate lashed us with tarred rope for spilling water. Yet I feared the gallows every time a sail rose on the horizon.”"
+        }
+      ],
+      "vocab": [
+        "Tobacco",
+        "Piracy",
+        "Privateer",
+        "Vice-admiralty court",
+        "Pardon",
+        "Bounty",
+        "Nassau",
+        "Jemmy (Cato)",
+        "Francisco Menéndez",
+        "Mary Burton",
+        "Neolin (Delaware Prophet)",
+        "Chief Pontiac (Obwandiyag)",
+        "Phillis Wheatley",
+        "Crispus Attucks",
+        "Mercy Otis Warren",
+        "Thayendanegea (Joseph Brant)",
+        "Boston King",
+        "Edward Teach (‘Blackbeard’)",
+        "Governor Alexander Spotswood",
+        "George Whitefield",
+        "Benjamin Franklin",
+        "Major-General James Wolfe",
+        "Thomas Paine",
+        "Thomas Jefferson",
+        "George Washington"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "KT 1.3: Transatlantic Slavery, Plantations & Colonial Society (1713–41)",
+      "enquiry": "How did transatlantic slavery shape the colonial economy and society between 1713 and 1741?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of the position of enslaved people within colonial society in 1713–41. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1(b). Explain one consequence of South Carolina’s shift to large-scale rice plantations. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of rice cultivation for the growth of slavery in South Carolina in the years 1713–41. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The ‘Atlantic Trade Triangle’",
+          "question": "How did the Atlantic trade triangle link Britain, Africa, and America?",
+          "digest": "The transatlantic slave trade powered eighteenth-century colonial growth through what historians call the ‘Atlantic trade triangle’ . On the first leg, ships sailed from Bristol and Liverpool carrying cloth, iron bars,…"
+        },
+        {
+          "step": 2,
+          "title": "Tobacco Plantations in the Chesapeake",
+          "question": "Why did Virginia planters switch from servants to enslaved labour?",
+          "digest": "During the 1600s, Virginia and Maryland planters relied mostly on English indentured servants to grow tobacco . After 1700, rising wages in England reduced migrant numbers, and landowners feared angry freed servants…"
+        },
+        {
+          "step": 3,
+          "title": "Rice Plantations in South Carolina",
+          "question": "Why did rice cultivation drive slavery in South Carolina?",
+          "digest": "South Carolina developed an even deadlier plantation system built around rice plantations . White English settlers had little idea how to farm wet coastal swamps. Planters deliberately bought captives from West Africa’s…"
+        },
+        {
+          "step": 4,
+          "title": "Enslaved Status & Treatment of Fugitives",
+          "question": "How did slave codes define enslaved status and punish fugitives?",
+          "digest": "Every colony wrote harsh slave codes defining the legal position of enslaved people within society. Enslaved Africans could not legally marry, own land, learn to read, or testify against white people in court. Families…"
+        },
+        {
+          "step": 5,
+          "title": "Georgia’s 1735 Ban & Colonial Contrasts",
+          "question": "Why did Georgia ban slavery in 1735, and why did the ban fail?",
+          "digest": "Not every southern colony embraced slavery from day one. When James Oglethorpe founded Georgia in 1733 as a buffer against Spanish Florida and a fresh start for Britain’s poor, trustees passed a ban on slavery in…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Olaudah Equiano’s Memory of the Middle Passage (published 1789)",
+          "provenance": "From The Interesting Narrative of the Life of Olaudah Equiano, recalling the transatlantic crossing.",
+          "summary": "“The closeness of the place, and the heat of the climate, added to the number in the ship, which was so crowded that each had scarcely room to turn himself, almost suffocated us… The shrieks of the women, and the groans of the dying, rendered the whole a…"
+        },
+        {
+          "letter": "B",
+          "title": "Runaway Advertisement in the Virginia Gazette (1737)",
+          "provenance": "Classified notice printed in the Virginia Gazette, Williamsburg, 1737.",
+          "summary": "“Ran away from the subscriber in Gloucester County, a young man named Jack, country-born, speaks good English, wears a coarse cotton jacket. Whoever takes him up and brings him home shall receive Forty Shillings reward, besides what the law allows.”"
+        },
+        {
+          "letter": "C",
+          "title": "South Carolina Slave Code Provision (1712 / revised 1735)",
+          "provenance": "Excerpt from South Carolina Statutes at Large, early eighteenth century.",
+          "summary": "“All negroes, mulattoes, and Indians which at any time heretofore have been sold… are hereby declared to be slaves, and their children after them. If any slave be found off his master’s plantation without a ticket, any white person may seize and correct him.”"
+        },
+        {
+          "letter": "D",
+          "title": "Georgia Trustees’ Petition Defending the 1735 Ban (1738)",
+          "provenance": "Adapted statement by the Trustees for Establishing the Colony of Georgia, London, 1738.",
+          "summary": "“To allow negroes in Georgia would weaken our frontier against Spain, drive away poor white labourers who cannot compete with unpaid toil, and place the colony in constant danger of rebellion inside our own borders.”"
+        },
+        {
+          "letter": "E",
+          "title": "Petition from Georgia “Malcontents” (1738)",
+          "provenance": "Adapted complaint signed by Savannah settlers demanding repeal of the 1735 ban.",
+          "summary": "“Without negroes our timber lies uncut and our rice fields drown. Our neighbours in Carolina grow rich while we starve on stony plots. Free our hands to buy labourers like the other colonies, or Georgia will be abandoned.”"
+        }
+      ],
+      "vocab": [
+        "Atlantic trade triangle",
+        "Middle Passage",
+        "Chattel slavery",
+        "Task system",
+        "Slave codes",
+        "Fugitive",
+        "Malcontents",
+        "Jemmy (Cato)",
+        "Francisco Menéndez",
+        "Mary Burton",
+        "Neolin (Delaware Prophet)",
+        "Chief Pontiac (Obwandiyag)",
+        "Phillis Wheatley",
+        "Crispus Attucks",
+        "Mercy Otis Warren",
+        "Thayendanegea (Joseph Brant)",
+        "Boston King",
+        "Edward Teach (‘Blackbeard’)",
+        "Governor Alexander Spotswood",
+        "George Whitefield",
+        "Benjamin Franklin",
+        "Major-General James Wolfe",
+        "Thomas Paine",
+        "Thomas Jefferson",
+        "George Washington"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "KT 1.4: Resistance & Fear: Stono (1739) & New York (1741)",
+      "enquiry": "How did the Stono Rebellion and New York Conspiracy reshape colonial control between 1739 and 1741?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of Spain’s decision to protect runaways from slavery in Florida. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1(b). Explain one consequence of the Stono Rebellion (1739) for the treatment of enslaved people in the Carolinas. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "2. Write a narrative account analysing the key events of the Stono Rebellion (1739). [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Spanish Florida & Fort Mose Sanctuary",
+          "question": "Why did Spanish Florida worry South Carolina planters?",
+          "digest": "Resistance took many forms, from slowing work to breaking tools, yet Britain’s rival Spain gave fugitives an explosive goal. Seeking to weaken South Carolina’s economy, Spain’s decision to protect runaways in Florida…"
+        },
+        {
+          "step": 2,
+          "title": "The Stono Rebellion (September 1739)",
+          "question": "How did the Stono Rebellion unfold in September 1739?",
+          "digest": "On Sunday, 9 September 1739, while planters attended church, roughly twenty enslaved men led by Jemmy (also recorded as Cato) met beside the Stono River outside Charleston. Many were trained fighters captured in the…"
+        },
+        {
+          "step": 3,
+          "title": "The Negro Act (1740) & Tighter Control",
+          "question": "What were the key consequences of the Negro Act of 1740?",
+          "digest": "The Stono Rebellion (1739) left more than twenty white colonists and roughly forty enslaved fighters dead, shattering planters’ illusion of safety. South Carolina’s assembly immediately passed the sweeping Negro Act…"
+        },
+        {
+          "step": 4,
+          "title": "The New York Conspiracy (1741)",
+          "question": "Why did panic erupt in New York City in 1741?",
+          "digest": "Enslaved Africans formed nearly one-fifth of New York City’s population, working on docks and inside homes. After a harsh winter of food shortages, ten sudden fires struck in March and April 1741. One burned the…"
+        },
+        {
+          "step": 5,
+          "title": "Trials, Executions & Fragile Security",
+          "question": "Why did Judge Horsmanden’s trials finally collapse in August 1741?",
+          "digest": "When Burton hinted Catholic spies backed the fires, prosecutors arrested teacher John Ury as a suspected Spanish priest. Judge Daniel Horsmanden pushed the New York Conspiracy (1741) trials ahead swiftly. Terrified…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Letter from Francisco Menéndez & Fort Mose Militia (1738)",
+          "provenance": "Adapted petition from free Black militia officers at Gracia Real de Santa Teresa de Mose to King Philip V of Spain,…",
+          "summary": "“We have built our town and fort to serve Your Majesty and defend our freedom. Having escaped bitter bondage in Carolina, we stand ready to spill our blood rather than return to the lash.”"
+        },
+        {
+          "letter": "B",
+          "title": "Eyewitness Account of the Stono March (1739)",
+          "provenance": "Adapted anonymous letter printed in Boston and London following the rebellion, late 1739.",
+          "summary": "“About twenty Angola negroes broke open a store at Stono, furnished themselves with arms, and marched south with colours flying and two drums beating, calling out Liberty! … By evening the militia had killed or taken most of them.”"
+        },
+        {
+          "letter": "C",
+          "title": "Extracts from the South Carolina Negro Act (May 1740)",
+          "provenance": "Statutes at Large of South Carolina, May 1740.",
+          "summary": "“Be it enacted that no person shall teach any slave to write, or employ any slave as a scribe… and no slaves shall keep any drum, horn, or other loud instrument, nor assemble in numbers exceeding seven men.”"
+        },
+        {
+          "letter": "D",
+          "title": "Testimony of Mary Burton at the New York Trials (1741)",
+          "provenance": "1741 court testimony, published in 1744 in Judge Daniel Horsmanden’s Journal of the Proceedings in the Detection of the…",
+          "summary": "“Hughson swore them all to burn the Fort and the town, and kill the white men when the moon rose. I dared not speak sooner, for Hughson threatened to poison me if I breathed a word.”"
+        },
+        {
+          "letter": "E",
+          "title": "John Ury’s Final Speech Before Execution (August 1741)",
+          "provenance": "Adapted gallows statement recorded after John Ury’s conviction, August 1741.",
+          "summary": "“I know nothing of any plot, nor of the people who swear my life away. I am no Popish priest, yet fear of Spain and fires has robbed this city of reason. God judge those who trade truth for a reward.”"
+        }
+      ],
+      "vocab": [
+        "Fort Mose",
+        "Stono Rebellion",
+        "White colonial militia",
+        "Negro Act (1740)",
+        "New York Conspiracy",
+        "Mary Burton",
+        "John Ury",
+        "Jemmy (Cato)",
+        "Francisco Menéndez",
+        "Neolin (Delaware Prophet)",
+        "Chief Pontiac (Obwandiyag)",
+        "Phillis Wheatley",
+        "Crispus Attucks",
+        "Mercy Otis Warren",
+        "Thayendanegea (Joseph Brant)",
+        "Boston King",
+        "Edward Teach (‘Blackbeard’)",
+        "Governor Alexander Spotswood",
+        "George Whitefield",
+        "Benjamin Franklin",
+        "Major-General James Wolfe",
+        "Thomas Paine",
+        "Thomas Jefferson",
+        "George Washington"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "KT 1.5: Smuggling, Customs Revenue & the Fur Trade (1713–41)",
+      "enquiry": "Why did Britain struggle to control colonial smuggling, customs revenue, and the fur trade by 1741?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of smuggling for British customs revenue before 1741. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1(b). Explain one consequence of French competition in the North American fur trade. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of smuggling and customs revenue for colonial relations with Britain in 1713–41. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Mercantilism & the Navigation Acts",
+          "question": "How did mercantilism and salutary neglect shape colonial trade?",
+          "digest": "Britain viewed its colonies through the economic theory of mercantilism : colonies existed to enrich the mother country. Older Navigation Acts ordered prized exports like tobacco and sugar onto British ships bound for…"
+        },
+        {
+          "step": 2,
+          "title": "The Molasses Act (1733) & Rum Smuggling",
+          "question": "Why did colonists smuggle after the Molasses Act of 1733?",
+          "digest": "New England’s economy relied heavily on distilling cheap molasses into rum for fishing crews and Atlantic trade. When British West Indies sugar planters complained that French islands sold molasses cheaper, Parliament…"
+        },
+        {
+          "step": 3,
+          "title": "Attempts to Collect Customs Revenue",
+          "question": "Why did British attempts to collect customs revenue lose money?",
+          "digest": "British officials repeatedly made attempts to collect customs revenue across colonial harbours, yet the system leaked badly. Collectors earned modest pay far from London’s eyes, so bribing an officer for a fraction of…"
+        },
+        {
+          "step": 4,
+          "title": "Controlling the Fur & Deerskin Trade",
+          "question": "Why could Britain not control the frontier fur trade cleanly?",
+          "digest": "Inland wealth centred on the fur trade in the north and deerskins in the south. Beaver pelts supplied London’s booming hat industry, while southern traders shipped hundreds of thousands of deerskins from Charleston.…"
+        },
+        {
+          "step": 5,
+          "title": "Indigenous Diplomacy & Rising Friction",
+          "question": "How did Indigenous nations balance Britain against France?",
+          "digest": "Indigenous nations were never passive bystanders in Atlantic commerce. The powerful Haudenosaunee (Iroquois Confederacy) in New York and the Cherokee in the south played Britain against France. Both nations traded furs…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Preamble to the Molasses Act (1733)",
+          "provenance": "Statutes of the Realm, 6 Geo. II c. 13, 1733.",
+          "summary": "“Whereas the British sugar colonies are of great benefit to this kingdom… there shall be raised six pence for every gallon of foreign molasses imported into any of His Majesty’s plantations in America.”"
+        },
+        {
+          "letter": "B",
+          "title": "Complaint of a Rhode Island Merchant (1734)",
+          "provenance": "Adapted letter from a Newport merchant to a London factor, 1734.",
+          "summary": "“If this sixpence tax were honestly paid, every distillery from Newport to Salem would lock its doors before winter. Our people must buy cheap French syrup, for British sugar islands cannot supply half our stills.”"
+        },
+        {
+          "letter": "C",
+          "title": "Customs Inspector’s Report to the Treasury (1738)",
+          "provenance": "Adapted report to the Commissioners of Customs, London, c1738.",
+          "summary": "“The chief collector resides in Surrey and sends a young clerk here on forty pounds a year. When a brig slips in at dusk with eighty casks of rum, twenty guineas buys a blind eye, and no local jury would convict.”"
+        },
+        {
+          "letter": "D",
+          "title": "Address by Haudenosaunee Spokesman Canasatego (1742)",
+          "provenance": "Adapted diplomatic speech recorded at colonial treaty talks in Philadelphia, c1742.",
+          "summary": "“Your traders bring rum into our towns, turn our young men drunk, and buy our skins for half their worth. Keep bad traders out of our woods, or we shall carry our pelts down the river to the French.”"
+        },
+        {
+          "letter": "E",
+          "title": "Account of a French Trader in the Ohio Valley (1739)",
+          "provenance": "Adapted memoir of a French fur agent near Lake Erie, c1739.",
+          "summary": "“The English want land for cows and ploughs, so the nations distrust them. We come for beaver skins, marry into their clans, share brandy in council, and bring powder every autumn. Thus the woods remain ours.”"
+        }
+      ],
+      "vocab": [
+        "Mercantilism",
+        "Salutary neglect",
+        "Navigation Acts",
+        "Molasses Act (1733)",
+        "Smuggling",
+        "Customs revenue",
+        "Haudenosaunee",
+        "Jemmy (Cato)",
+        "Francisco Menéndez",
+        "Mary Burton",
+        "Neolin (Delaware Prophet)",
+        "Chief Pontiac (Obwandiyag)",
+        "Phillis Wheatley",
+        "Crispus Attucks",
+        "Mercy Otis Warren",
+        "Thayendanegea (Joseph Brant)",
+        "Boston King",
+        "Edward Teach (‘Blackbeard’)",
+        "Governor Alexander Spotswood",
+        "George Whitefield",
+        "Benjamin Franklin",
+        "Major-General James Wolfe",
+        "Thomas Paine",
+        "Thomas Jefferson",
+        "George Washington"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "KT 2.1: Religious Revivals & the Great Awakening (1730s–40s)",
+      "enquiry": "How did the Great Awakening and revivalist preachers disrupt colonial society in the 1730s–40s?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of the Great Awakening for higher education in British America. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1(b). Explain one consequence of the Old Light and New Light split for colonial society. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "2. Write a narrative account analysing the development of religious revivals in the colonies. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Colonial Churches Before the Revival",
+          "question": "Why did many colonists feel disconnected from older churches?",
+          "digest": "In the early 1700s, most colonies supported an official church—Congregationalists in New England and Anglicans in the South. Sermons were often read calmly from written notes for wealthy pew-holders sitting at the…"
+        },
+        {
+          "step": 2,
+          "title": "Jonathan Edwards & the First Sparks",
+          "question": "How did Jonathan Edwards change colonial preaching?",
+          "digest": "In 1734, a Northampton minister named Jonathan Edwards sparked dramatic conversions in western Massachusetts. Instead of soothing lectures, Edwards warned listeners that sin hung over humanity like a fragile thread over…"
+        },
+        {
+          "step": 3,
+          "title": "George Whitefield & Travelling Preachers",
+          "question": "How did George Whitefield spark the Great Awakening?",
+          "digest": "The movement exploded into the Great Awakening when English evangelist George Whitefield arrived in 1739. A brilliant speaker with a booming voice, Whitefield ignored small parish walls and preached outdoors in open…"
+        },
+        {
+          "step": 4,
+          "title": "Old Lights vs. New Lights",
+          "question": "How did the Great Awakening divide colonial churches?",
+          "digest": "The Great Awakening split colonial churches sharply, and established ministers reacted furiously. Traditional “ Old Lights ” accused revivalists of stirring hysteria, ruining church order, and letting untrained…"
+        },
+        {
+          "step": 5,
+          "title": "Challenging Authority Across Colonies",
+          "question": "Why did the Great Awakening matter beyond religion?",
+          "digest": "The Great Awakening reshaped far more than Sunday worship. By urging ordinary people to judge their own ministers and reject distant church leaders, revivals weakened blind obedience to traditional elites. Some…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Nathan Cole’s Race to Hear Whitefield (1740)",
+          "provenance": "Adapted diary of Connecticut farmer Nathan Cole, October 1740.",
+          "summary": "“I dropped my tools in the field and ran with my wife on horseback toward Middletown. The road looked like a mighty river of dust from thousands hurrying to hear Mr Whitefield preach in the open air.”"
+        },
+        {
+          "letter": "B",
+          "title": "Benjamin Franklin Listening to Whitefield (1739)",
+          "provenance": "Adapted from The Autobiography of Benjamin Franklin, recalling Philadelphia, 1739.",
+          "summary": "“I silently resolved he should get nothing from me. Yet as he proceeded I softened, emptied first my copper coins, then silver, and finally poured gold itself into the collection dish.”"
+        },
+        {
+          "letter": "C",
+          "title": "Old Light Critique by Charles Chauncy (1743)",
+          "provenance": "Adapted from Seasonable Thoughts on the State of Religion by Rev. Charles Chauncy, Boston, 1743.",
+          "summary": "“Itinerant preachers stomp through orderly parishes, shrieking terror until women faint and boys cry. They set unlearned men above grave scholars and sow bitter confusion in every town.”"
+        },
+        {
+          "letter": "D",
+          "title": "Phillis Wheatley’s Elegy on George Whitefield (1770)",
+          "provenance": "From Phillis Wheatley’s poem published in Boston and London, 1770.",
+          "summary": "“Take him, ye Africans, he longs for you; impartial Saviour is his title due: washed in the fountain of redeeming blood, you shall be sons, and kings, and priests to God.”"
+        },
+        {
+          "letter": "E",
+          "title": "Virginia Planter’s Complaint About Baptist Preachers (1748)",
+          "provenance": "Adapted letter from a Virginia gentleman to Williamsburg officials, c1748.",
+          "summary": "“These travelling exhorters gather poor whites and negroes at night in barns without licence, telling them no squire or magistrate stands higher than a ploughman in heaven’s eye.”"
+        }
+      ],
+      "vocab": [
+        "Great Awakening",
+        "Revivalist preachers",
+        "George Whitefield",
+        "Jonathan Edwards",
+        "Old Lights",
+        "New Lights",
+        "Deference",
+        "Jemmy (Cato)",
+        "Francisco Menéndez",
+        "Mary Burton",
+        "Neolin (Delaware Prophet)",
+        "Chief Pontiac (Obwandiyag)",
+        "Phillis Wheatley",
+        "Crispus Attucks",
+        "Mercy Otis Warren",
+        "Thayendanegea (Joseph Brant)",
+        "Boston King",
+        "Edward Teach (‘Blackbeard’)",
+        "Governor Alexander Spotswood",
+        "Benjamin Franklin",
+        "Major-General James Wolfe",
+        "Thomas Paine",
+        "Thomas Jefferson",
+        "George Washington"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "KT 2.2: The Enlightenment & Benjamin Franklin (1742–64)",
+      "enquiry": "How significant were the Enlightenment and Benjamin Franklin for colonial society?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of the Enlightenment for British America. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1(b). Explain one consequence of the growth of newspapers and public libraries before 1764. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of Benjamin Franklin for education and learning in the colonies. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Enlightenment Reaches America",
+          "question": "What core ideas did the Enlightenment bring to British America?",
+          "digest": "Alongside religious revivals, a cooler intellectual movement crossed the Atlantic from Europe: the Enlightenment . Thinkers such as John Locke and Isaac Newton argued that the universe obeyed natural laws discovered…"
+        },
+        {
+          "step": 2,
+          "title": "Education, Newspapers & Public Libraries",
+          "question": "How did education, newspapers, and libraries spread new ideas?",
+          "digest": "Enlightenment thinkers placed huge emphasis on education and practical learning. Literacy rates in British America—especially New England—stood among the highest in the world. By 1763, nine colonial colleges taught…"
+        },
+        {
+          "step": 3,
+          "title": "Benjamin Franklin: Writer & Printer",
+          "question": "How did Benjamin Franklin influence colonists as a writer?",
+          "digest": "No individual captured the American Enlightenment better than Benjamin Franklin . Arriving in Philadelphia as a teenage runaway printer in 1723, he built a thriving printing empire. As a writer , Franklin transformed…"
+        },
+        {
+          "step": 4,
+          "title": "Franklin the Philanthropist & Civic Builder",
+          "question": "How did Franklin improve daily life as a philanthropist?",
+          "digest": "Franklin believed knowledge meant nothing unless it helped neighbours. As a tireless philanthropist , he organised Philadelphia’s first volunteer fire company (1736) and paved muddy streets. He also raised funds for…"
+        },
+        {
+          "step": 5,
+          "title": "Franklin the Intellectual, Scientist & Statesman",
+          "question": "Why did Franklin’s science and Join, or Die matter so much?",
+          "digest": "As an intellectual and scientist, Franklin won worldwide fame. His 1752 kite experiment proved lightning was electricity, leading him to invent the protective lightning rod—plus bifocal spectacles and the fuel-saving…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Franklin’s Rules for the Library Company (1731)",
+          "provenance": "Adapted from Franklin’s account of founding the Library Company of Philadelphia, 1731.",
+          "summary": "“A handful of young tradesmen, too poor to buy great shelves of books alone, pooled forty shillings each so that every member might read history, science, and trade books freely without begging a gentleman’s favour.”"
+        },
+        {
+          "letter": "B",
+          "title": "Sayings from Poor Richard’s Almanack (1733–58)",
+          "provenance": "Extracts from Benjamin Franklin’s annual almanac printed in Philadelphia.",
+          "summary": "“Early to bed and early to rise, makes a man healthy, wealthy, and wise… God helps them that help themselves… Little strokes fell great oaks.”"
+        },
+        {
+          "letter": "C",
+          "title": "Phillis Wheatley’s Letter on Reason & Freedom (1774)",
+          "provenance": "Adapted letter from poet Phillis Wheatley to Reverend Samson Occom, February 1774.",
+          "summary": "“In every human breast, God has implanted a principle which we call love of freedom; it is impatient of oppression, and pants for deliverance… how well the cry for liberty accords with holding fellow creatures in chains?”"
+        },
+        {
+          "letter": "D",
+          "title": "Abigail Adams’s Letter Urging Girls’ Education (1778)",
+          "provenance": "Adapted letter from Abigail Adams, Massachusetts, late 1770s.",
+          "summary": "“If we mean to have heroes, statesmen, and philosophers, we should have learned women. Why should our daughters be denied the minds and sciences opened freely to our sons?”"
+        },
+        {
+          "letter": "E",
+          "title": "Benjamin Franklin Explaining the Lightning Rod (1753)",
+          "provenance": "Franklin explaining why he refused to patent his stove and lightning rod.",
+          "summary": "“As we enjoy great advantages from the inventions of others, we should be glad of an opportunity to serve others by any invention of ours; and this we should do freely and generously.”"
+        }
+      ],
+      "vocab": [
+        "The Enlightenment",
+        "John Locke",
+        "Public libraries",
+        "Philanthropist",
+        "Pennsylvania Gazette",
+        "Poor Richard’s Almanack",
+        "Albany Plan (1754)",
+        "Jemmy (Cato)",
+        "Francisco Menéndez",
+        "Mary Burton",
+        "Neolin (Delaware Prophet)",
+        "Chief Pontiac (Obwandiyag)",
+        "Phillis Wheatley",
+        "Crispus Attucks",
+        "Mercy Otis Warren",
+        "Thayendanegea (Joseph Brant)",
+        "Boston King",
+        "Edward Teach (‘Blackbeard’)",
+        "Governor Alexander Spotswood",
+        "George Whitefield",
+        "Benjamin Franklin",
+        "Major-General James Wolfe",
+        "Thomas Paine",
+        "Thomas Jefferson",
+        "George Washington"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "KT 2.3: King George’s War & Outbreak of the French & Indian War (1744–57)",
+      "enquiry": "Why did imperial conflict erupt in North America and nearly defeat Britain by 1757?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of King George’s War (1744–48) for colonial relations with Britain. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1(b). Explain one consequence of the outbreak of the French and Indian War (1754) for frontier defence. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of relations with Indigenous peoples during King George’s War and the early French and Indian War (1744–57). [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "King George’s War & Louisbourg (1744–48)",
+          "question": "Why did the end of King George’s War anger New England colonists?",
+          "digest": "From 1744 to 1748, Britain and France clashed across North America during King George’s War , part of a wider European struggle. Frontier towns in New England suffered fierce raids by French troops and Wabanaki allies.…"
+        },
+        {
+          "step": 2,
+          "title": "Relations With France & Indigenous Peoples",
+          "question": "Why did most Ohio Valley nations side with France at first?",
+          "digest": "After 1748, peace barely lasted. Colonial land companies eyed the fertile Ohio River Valley west of the Appalachians, eager to sell plots to advancing settlers. Meanwhile, France built a chain of timber forts—crowned by…"
+        },
+        {
+          "step": 3,
+          "title": "Washington & Fort Necessity (1754)",
+          "question": "How did events at Fort Necessity spark a wider war?",
+          "digest": "In 1754, Virginia’s governor sent twenty-two-year-old militia officer George Washington west to warn France away from the Ohio Valley. Washington’s patrol ambushed a French diplomatic scouting party, killing its…"
+        },
+        {
+          "step": 4,
+          "title": "Braddock’s Disaster (1755)",
+          "question": "Why did General Braddock suffer defeat near Fort Duquesne?",
+          "digest": "Alarmed by Washington’s defeat, London dispatched General Edward Braddock and regular British redcoats to seize Fort Duquesne in 1755. Arrogantly dismissing colonial advice and insulting potential Indigenous allies,…"
+        },
+        {
+          "step": 5,
+          "title": "Early Defeats & Fort William Henry (1757)",
+          "question": "Why was Britain losing the war across America by 1757?",
+          "digest": "Between 1755 and 1757, the French and Indian War went disastrously for Britain. Colonial assemblies argued bitterly over paying for troops, leaving frontier towns terrified of sudden raids. British generals lost key…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Massachusetts Anger Over Returning Louisbourg (1748)",
+          "provenance": "Adapted Boston newspaper commentary after the Treaty of Aix-la-Chapelle, 1748.",
+          "summary": "“Our fishermen and farmers froze in trenches and gave their blood for Louisbourg. Now ministers in London toss our conquest back to France like a counter in a card game to save a warehouse in India.”"
+        },
+        {
+          "letter": "B",
+          "title": "Ottawa Chief’s Warning on British Expansion (1754)",
+          "provenance": "Adapted diplomatic speech recorded near the Ohio River, c1754.",
+          "summary": "“The French build trading houses and speak softly, asking only for beaver. The English cut down our forests and tell us the ground is theirs. Both white nations quarrel over land that belongs to neither.”"
+        },
+        {
+          "letter": "C",
+          "title": "George Washington’s Letter After Braddock’s Defeat (1755)",
+          "provenance": "Adapted letter from George Washington to Virginia Governor Dinwiddie, July 1755.",
+          "summary": "“The dastardly behaviour of those they call regulars exposed all others to destruction. They stood in heaps like frightened sheep, firing into the air and even at their own friends, while the Virginians fought behind trees.”"
+        },
+        {
+          "letter": "D",
+          "title": "French Commander’s Note on Fort Necessity (1754)",
+          "provenance": "Adapted dispatch from Louis Coulon de Villiers, July 1754.",
+          "summary": "“The young Virginian built his wooden fence in the bottom of a wet bowl surrounded by high trees. Our musketmen fired down safely in pouring rain until his wet powder failed and he begged for terms.”"
+        },
+        {
+          "letter": "E",
+          "title": "Diary of a Captured Colonist at Fort William Henry (1757)",
+          "provenance": "Adapted provincial soldier memoir, New York frontier, August 1757.",
+          "summary": "“All summer the colonies quarrelled over whose taxes should buy powder, leaving us short of food and men. When the walls crumbled, our British general surrendered and left us terrified of the road back.”"
+        }
+      ],
+      "vocab": [
+        "King George’s War",
+        "Louisbourg",
+        "Ohio River Valley",
+        "Fort Necessity",
+        "Braddock’s defeat",
+        "Fort William Henry",
+        "Redcoats",
+        "Jemmy (Cato)",
+        "Francisco Menéndez",
+        "Mary Burton",
+        "Neolin (Delaware Prophet)",
+        "Chief Pontiac (Obwandiyag)",
+        "Phillis Wheatley",
+        "Crispus Attucks",
+        "Mercy Otis Warren",
+        "Thayendanegea (Joseph Brant)",
+        "Boston King",
+        "Edward Teach (‘Blackbeard’)",
+        "Governor Alexander Spotswood",
+        "George Whitefield",
+        "Benjamin Franklin",
+        "Major-General James Wolfe",
+        "Thomas Paine",
+        "Thomas Jefferson",
+        "George Washington"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "KT 2.4: Pitt, Wolfe at Quebec (1759) & the Treaty of Paris (1763)",
+      "enquiry": "How did Britain conquer Canada, and why did the Treaty of Paris (1763) create new crises?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of the French and Indian War for Britain’s finances by 1763. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1(b). Explain one consequence of the Treaty of Paris (1763) for French control in North America. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of British victory in the French and Indian War (1754–63) for North America. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "William Pitt Transforms British Strategy",
+          "question": "How did William Pitt reverse Britain’s fortunes in 1758?",
+          "digest": "In late 1757 and through 1758, decisive minister William Pitt seized control of Britain’s war strategy. While rivals fought mostly in Europe, Pitt gambled Britain’s future on winning North America. He borrowed…"
+        },
+        {
+          "step": 2,
+          "title": "Treaty of Easton & Turning Tide (1758)",
+          "question": "Why did the Treaty of Easton help Britain take Fort Duquesne?",
+          "digest": "Crucially, Pitt repaired broken frontier diplomacy. In October 1758, British officials signed the Treaty of Easton with thirteen Indigenous nations, including the Haudenosaunee, Delaware, and Shawnee. Britain promised…"
+        },
+        {
+          "step": 3,
+          "title": "Wolfe & the Capture of Quebec (1759)",
+          "question": "Why was Wolfe’s capture of Quebec (1759) a decisive turning point?",
+          "digest": "France’s final stronghold was high-walled Quebec , perched above sheer cliffs along the St. Lawrence River. In June 1759, bold thirty-two-year-old Major-General James Wolfe arrived with 8,500 British troops aboard a…"
+        },
+        {
+          "step": 4,
+          "title": "Fall of Montreal & Treaty of Paris (1763)",
+          "question": "How did the Treaty of Paris (1763) redraw North America?",
+          "digest": "With Quebec gone and the Royal Navy sealing off French reinforcements, Britain converged three armies on Montreal , forcing New France’s final surrender in September 1760. Fighting dragged on elsewhere across the…"
+        },
+        {
+          "step": 5,
+          "title": "A Victory Pregnant With Crisis",
+          "question": "Why did Britain’s 1763 victory quickly spark fresh conflict?",
+          "digest": "Across British America in 1763, bells rang and bonfires burned to celebrate King George III’s triumph. Yet inside victory hid three dangerous problems. First, Pitt’s victories left Britain buried under roughly £130…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "William Pitt’s Promise to Colonial Assemblies (December 1757)",
+          "provenance": "Adapted circular letter from Secretary of State William Pitt to colonial governors, December 1757.",
+          "summary": "“Raise as many brave provincial troops as your provinces can spare. I pledge that His Majesty will recommend Parliament repay your charges for arms, tents, and provisions with generous speed.”"
+        },
+        {
+          "letter": "B",
+          "title": "Treaty of Easton Agreement Note (October 1758)",
+          "provenance": "Adapted summary of British treaty pledges made at Easton, Pennsylvania, October 1758.",
+          "summary": "“It is agreed that white settlers shall not build farms west of the Allegheny mountains. The lands beyond remain reserved for the hunting of our Indigenous brothers while they walk in peace with King George.”"
+        },
+        {
+          "letter": "C",
+          "title": "Officer’s Eyewitness Note on the Plains of Abraham (1759)",
+          "provenance": "Adapted letter from a British officer in Wolfe’s army, Quebec, September 1759.",
+          "summary": "“We held our fire until the French line came within forty paces, then loosed two crushing volleys as one thunderclap. The smoke cleared to show their ranks breaking down the slope toward the city gates.”"
+        },
+        {
+          "letter": "D",
+          "title": "Benjamin West’s Painting The Death of General Wolfe (1770)",
+          "provenance": "Museum note on West’s oil painting (1770), painted eleven years after the battle.",
+          "summary": "“Notice how painter Benjamin West places an Indigenous ally calmly kneeling beside the dying general, turning a grim military battle into a noble symbol of global imperial triumph.”"
+        },
+        {
+          "letter": "E",
+          "title": "Ojibwe Leader Minavavana Warning a British Trader (1761)",
+          "provenance": "Recorded by British fur trader Alexander Henry at Fort Michilimackinac, 1761.",
+          "summary": "“Englishman, although you have conquered the French, you have not yet conquered us. We are not your slaves. These lakes, these woods and mountains, were left to us by our ancestors.”"
+        }
+      ],
+      "vocab": [
+        "William Pitt",
+        "Treaty of Easton (1758)",
+        "James Wolfe",
+        "Plains of Abraham",
+        "Treaty of Paris (1763)",
+        "Fort Pitt",
+        "Montcalm",
+        "Jemmy (Cato)",
+        "Francisco Menéndez",
+        "Mary Burton",
+        "Neolin (Delaware Prophet)",
+        "Chief Pontiac (Obwandiyag)",
+        "Phillis Wheatley",
+        "Crispus Attucks",
+        "Mercy Otis Warren",
+        "Thayendanegea (Joseph Brant)",
+        "Boston King",
+        "Edward Teach (‘Blackbeard’)",
+        "Governor Alexander Spotswood",
+        "George Whitefield",
+        "Benjamin Franklin",
+        "Major-General James Wolfe",
+        "Thomas Paine",
+        "Thomas Jefferson",
+        "George Washington"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "KT 2.5: Pontiac’s Rebellion, Proclamation Act & Paxton Boys (1763–64)",
+      "enquiry": "How did Pontiac’s Rebellion, the Proclamation Act, and the Paxton Boys shatter frontier peace in 1763–64?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of the Proclamation Act of 1763. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1(b). Explain one consequence of Pontiac’s Rebellion (1763–64). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "2. Write a narrative account analysing the actions of the Paxton Boys in the years 1763–64. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "General Amherst & Neolin’s Prophecy",
+          "question": "Why did Great Lakes nations grow furious with Britain in 1763?",
+          "digest": "The ink on the 1763 Treaty of Paris was barely dry when British policy ignited a massive frontier war. To save money, commander-in-chief General Jeffery Amherst ended traditional gifts of cloth, rum, and gunpowder to…"
+        },
+        {
+          "step": 2,
+          "title": "Pontiac’s Rebellion (1763–64)",
+          "question": "How did Pontiac’s Rebellion shake British frontier control?",
+          "digest": "Inspired by Neolin, Odawa war leader Pontiac built a rare alliance uniting Odawa, Potawatomi, Ojibwe, Seneca, Delaware, and Shawnee warriors. In May 1763, Pontiac’s Rebellion (1763–64) struck swiftly across the…"
+        },
+        {
+          "step": 3,
+          "title": "The Proclamation Act (October 1763)",
+          "question": "Why did the Proclamation Act (1763) anger American colonists?",
+          "digest": "Terrified of paying for endless frontier wars, King George III issued the Proclamation Act (1763) in October. It drew a bold boundary along the Appalachian Mountains, forbidding colonial settlers from farming west of…"
+        },
+        {
+          "step": 4,
+          "title": "The Paxton Boys & Conestoga Killings",
+          "question": "Why did the Paxton Boys attack the peaceful Conestoga in 1763?",
+          "digest": "In Pennsylvania, fear turned into savage vigilante crime. Angry Scots-Irish frontiersmen—calling themselves the Paxton Boys —blamed Philadelphia’s pacifist Quaker Assembly for failing to send forts or rangers during…"
+        },
+        {
+          "step": 5,
+          "title": "March on Philadelphia & Political Crisis",
+          "question": "What did the 1764 march on Philadelphia reveal about Pennsylvania?",
+          "digest": "Emboldened by silence, roughly 250 armed Paxton Boys began a dramatic march on Philadelphia in February 1764, threatening to kill protected Moravian Indigenous converts sheltering inside the city. Terrified Quaker…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Speech Attributed to Pontiac Outside Detroit (May 1763)",
+          "provenance": "Recorded by Robert Navarre in Journal of Pontiac’s Conspiracy (1763).",
+          "summary": "“It is important for us, my brothers, that we exterminate from our lands this nation which seeks only to destroy us. You see as well as I that we can no longer supply our needs as we have done from our brothers, the French.”"
+        },
+        {
+          "letter": "B",
+          "title": "Royal Proclamation of October 1763 (Extract)",
+          "provenance": "Proclamation of King George III, 7 October 1763.",
+          "summary": "“No Governor shall grant warrants of survey or patents for any lands beyond the heads or sources of any of the rivers which fall into the Atlantic Ocean… reserved for the use of the said Indians.”"
+        },
+        {
+          "letter": "C",
+          "title": "Benjamin Franklin Condemning the Paxton Boys (January 1764)",
+          "provenance": "Adapted from Franklin’s pamphlet A Narrative of the Late Massacres in Lancaster County (1764).",
+          "summary": "“The only crime of these poor people was that they had a reddish-brown skin and black hair. What would the world say of white men bursting into a locked prison to butcher helpless women and children?”"
+        },
+        {
+          "letter": "D",
+          "title": "Paxton Boys’ Remonstrance at Germantown (February 1764)",
+          "provenance": "Adapted petition presented by Matthew Smith and James Gibson to Pennsylvania officials, 1764.",
+          "summary": "“Our frontier counties bleed while Philadelphia gentlemen sit safe behind brick walls protecting Indians instead of paying for rangers. Give backcountry counties fair seats in Assembly, and defend our homes!”"
+        },
+        {
+          "letter": "E",
+          "title": "General Amherst’s Cost-Cutting Letter (1763)",
+          "provenance": "Adapted correspondence of Major-General Jeffery Amherst, c1761–63.",
+          "summary": "“I am not for giving them any presents. When they find their goods stopped, they will soon know they depend upon us and behave quietly.”"
+        }
+      ],
+      "vocab": [
+        "Jeffery Amherst",
+        "Neolin",
+        "Pontiac’s Rebellion",
+        "Proclamation Act (1763)",
+        "Paxton Boys",
+        "Conestoga",
+        "Quaker Assembly",
+        "Jemmy (Cato)",
+        "Francisco Menéndez",
+        "Mary Burton",
+        "Neolin (Delaware Prophet)",
+        "Chief Pontiac (Obwandiyag)",
+        "Phillis Wheatley",
+        "Crispus Attucks",
+        "Mercy Otis Warren",
+        "Thayendanegea (Joseph Brant)",
+        "Boston King",
+        "Edward Teach (‘Blackbeard’)",
+        "Governor Alexander Spotswood",
+        "George Whitefield",
+        "Benjamin Franklin",
+        "Major-General James Wolfe",
+        "Thomas Paine",
+        "Thomas Jefferson",
+        "George Washington"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "KT 2.6: Postwar Relations, War Debt & the Sugar Act (1763–64)",
+      "enquiry": "Why did the Sugar Act (1764) shatter postwar goodwill between Britain and the colonies?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of the Sugar Act (1764). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1(b). Explain one consequence of Britain keeping 10,000 troops in America after 1763. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "2. Write a narrative account analysing the key developments that led to colonial opposition to the Sugar Act in the years 1763–64. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Impact of War on British Relations",
+          "question": "Why did Britain end salutary neglect after 1763?",
+          "digest": "The French and Indian War radically reshaped impact of the war on American colonists’ relations with Britain. During the fighting, British officers had looked down on colonial militia as sloppy amateurs, while colonists…"
+        },
+        {
+          "step": 2,
+          "title": "The Standing Army & Mutual Suspicion",
+          "question": "Why did 10,000 peacetime redcoats alarm American colonists?",
+          "digest": "After Pontiac’s Rebellion shook the frontier in 1763, London stationed a permanent peacetime standing army of roughly ten thousand British redcoats in North America—costing roughly £350,000 a year. Officials insisted…"
+        },
+        {
+          "step": 3,
+          "title": "George Grenville’s Sugar Act (1764)",
+          "question": "How did the Sugar Act (1764) differ from the Molasses Act?",
+          "digest": "In April 1764, Parliament passed the Sugar Act (1764) . Cleverly, Grenville actually cut the old 1733 Molasses Act duty in half—from sixpence per gallon down to threepence—hoping merchants would pay honestly instead of…"
+        },
+        {
+          "step": 4,
+          "title": "Vice-Admiralty Courts & Boston Merchants",
+          "question": "Why did Boston merchants bitterly resist Halifax courts?",
+          "digest": "Grenville meant every word of enforcement. Royal Navy ships patrolled colonial coves hunting smugglers, while accused captains were dragged to a brand-new vice-admiralty court in Halifax, Nova Scotia—far from…"
+        },
+        {
+          "step": 5,
+          "title": "Opposition Grows: Rights vs. Authority",
+          "question": "How did colonists protest the Sugar Act during 1764?",
+          "digest": "Opposition to the Sugar Act (1764) began quietly yet set the blueprint for revolution. Boston merchants signed agreements stopping luxury imports of British lace and gloves, while nine colonial assemblies sent formal…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "George Grenville Defending Colonial Taxes (1764)",
+          "provenance": "Adapted Parliamentary speech attributed to Prime Minister George Grenville, 1764.",
+          "summary": "“Great Britain has spent millions protecting America from France and now bears a crushing debt. Is it not just that prosperous colonies contribute a modest sum toward the ten thousand redcoats guarding their own borders?”"
+        },
+        {
+          "letter": "B",
+          "title": "Preamble to the Sugar Act (April 1764)",
+          "provenance": "Statutes of the Realm, 4 Geo. III c. 15, April 1764.",
+          "summary": "“Whereas it is expedient that new provisions be made… and it is just and necessary that a revenue be raised in Your Majesty’s said dominions in America, for defraying the expenses of defending, protecting, and securing the same.”"
+        },
+        {
+          "letter": "C",
+          "title": "Boston Merchants’ Protest Committee (1764)",
+          "provenance": "Adapted petition of the Boston Society for Encouraging Trade and Commerce, 1764.",
+          "summary": "“If our ships are hauled to Halifax before a judge who takes five pounds from every hundred seized, where is the Englishman’s birthright to trial by jury? This Act will lay our distilleries and fisheries in ruin.”"
+        },
+        {
+          "letter": "D",
+          "title": "James Otis, The Rights of the British Colonies (1764)",
+          "provenance": "James Otis Jr., pamphlet published in Boston, July 1764.",
+          "summary": "“The very act of taxing exercised over those who are not represented appears to me to be depriving them of one of their most essential rights as freemen… no parts of His Majesty’s dominions can be taxed without their consent.”"
+        },
+        {
+          "letter": "E",
+          "title": "Letter from a Colonial Wife Supporting Boycotts (1764)",
+          "provenance": "Adapted extract reflecting early women’s non-importation support in Massachusetts, c1764–65.",
+          "summary": "“My sisters and I have locked away our English lace and brewed rough local tea. If we cannot vote in Parliament, we can at least keep our shillings out of British merchants’ pockets until this Act is undone.”"
+        }
+      ],
+      "vocab": [
+        "George Grenville",
+        "British war debt",
+        "Standing army",
+        "Sugar Act (1764)",
+        "Currency Act (1764)",
+        "Boston merchants",
+        "James Otis",
+        "Jemmy (Cato)",
+        "Francisco Menéndez",
+        "Mary Burton",
+        "Neolin (Delaware Prophet)",
+        "Chief Pontiac (Obwandiyag)",
+        "Phillis Wheatley",
+        "Crispus Attucks",
+        "Mercy Otis Warren",
+        "Thayendanegea (Joseph Brant)",
+        "Boston King",
+        "Edward Teach (‘Blackbeard’)",
+        "Governor Alexander Spotswood",
+        "George Whitefield",
+        "Benjamin Franklin",
+        "Major-General James Wolfe",
+        "Thomas Paine",
+        "Thomas Jefferson",
+        "George Washington"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "KT 3.1: Stamp Act, Townshend Duties & Boston Massacre (1765–70)",
+      "enquiry": "Why did British tax policies spiral into the Boston Massacre between 1765 and 1770?",
+      "vivaPolicy": "solemn_analytical",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of the Stamp Act (1765) for colonial unity. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1(b). Explain one consequence of the Boston Massacre (1770). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "2. Write a narrative account analysing the growth of tension between Britain and the colonists in the years 1767–70. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Stamp Act Crisis (1765)",
+          "question": "Why did the Stamp Act (1765) trigger anger in all 13 colonies?",
+          "digest": "In March 1765, Prime Minister George Grenville pushed through the Stamp Act (1765) , Britain’s first direct internal tax on British America. Every newspaper, almanac, legal deed, marriage licence, and pack of playing…"
+        },
+        {
+          "step": 2,
+          "title": "Sons of Liberty & Repeal (1765–66)",
+          "question": "How did the Sons of Liberty force repeal of the Stamp Act?",
+          "digest": "Street activists calling themselves the Sons of Liberty —led in Boston by Samuel Adams—turned legal protests into fierce pressure. Crowds hanged dummy tax collectors from Liberty Trees, marched past officials’ homes,…"
+        },
+        {
+          "step": 3,
+          "title": "Townshend Duties (1767) & Boycotts",
+          "question": "Why did colonists oppose the Townshend Duties of 1767?",
+          "digest": "In 1767, Chancellor Charles Townshend tried again with the Townshend Duties , taxing imported tea, glass, lead, paint, and paper. Cleverly, Britain hoped port duties would dodge colonial anger over internal taxes—and…"
+        },
+        {
+          "step": 4,
+          "title": "British Troops Occupy Boston (1768)",
+          "question": "Why did sending British troops to Boston (1768) raise tension?",
+          "digest": "When furious crowds attacked customs officers seizing John Hancock’s sloop Liberty in 1768, Britain sent roughly four thousand redcoats into Boston—a crowded town of just sixteen thousand residents. The British troops…"
+        },
+        {
+          "step": 5,
+          "title": "The Boston Massacre (5 March 1770)",
+          "question": "Why was the Boston Massacre (1770) so damaging for Britain?",
+          "digest": "On the freezing night of 5 March 1770, an angry crowd pelted redcoat sentries outside Boston’s Customs House with snowballs, ice chunks, and oyster shells. Amid shouts of “Fire!” Captain Preston’s cornered soldiers…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Resolution of the Stamp Act Congress (October 1765)",
+          "provenance": "Declaration of Rights and Grievances, New York, October 1765.",
+          "summary": "“It is inseparably essential to the freedom of a people, and the undoubted right of Englishmen, that no taxes be imposed on them but with their own consent, given personally or by their representatives.”"
+        },
+        {
+          "letter": "B",
+          "title": "Mercy Otis Warren on Boycotts & Liberty (c1770)",
+          "provenance": "Adapted reflection echoing Mercy Otis Warren’s early Massachusetts patriot writings.",
+          "summary": "“Every spinning wheel in New England became a quiet weapon. When mothers refused English tea and dressed households in coarse homespun, London merchants felt the bite far deeper than any angry toast.”"
+        },
+        {
+          "letter": "C",
+          "title": "Diary of a Boston Apprentice on Troops (1768)",
+          "provenance": "Adapted extract reflecting Boston working-class resentment, autumn 1768.",
+          "summary": "“Redcoats drill beside our church door and offer to mend shoes for half a labourer’s wage. Every evening brings swearing in King Street; they look at us as conquered Frenchmen, not fellow Englishmen.”"
+        },
+        {
+          "letter": "D",
+          "title": "John Adams Defending Captain Preston in Court (1770)",
+          "provenance": "Closing argument by Boston lawyer John Adams, December 1770.",
+          "summary": "“Facts are stubborn things; and whatever may be our wishes, our inclinations, or the dictates of our passions, they cannot alter the state of facts and evidence. If the crowd assaulted them in mortal peril, the law allows self-defence.”"
+        },
+        {
+          "letter": "E",
+          "title": "Note on Paul Revere’s “Bloody Massacre” Print (1770)",
+          "provenance": "Curatorial note on Revere’s engraving (adapted from Henry Pelham’s design), March 1770.",
+          "summary": "“Revere’s widely sold copper engraving shows redcoats standing in a neat firing line under a Butcher’s Hall sign, gunning down peaceful citizens—leaving out the ice, clubs, and taunts hurled first.”"
+        }
+      ],
+      "vocab": [
+        "Stamp Act (1765)",
+        "Sons of Liberty",
+        "Daughters of Liberty",
+        "Declaratory Act (1766)",
+        "Townshend Duties (1767)",
+        "Boston Massacre (1770)",
+        "Crispus Attucks",
+        "Jemmy (Cato)",
+        "Francisco Menéndez",
+        "Mary Burton",
+        "Neolin (Delaware Prophet)",
+        "Chief Pontiac (Obwandiyag)",
+        "Phillis Wheatley",
+        "Mercy Otis Warren",
+        "Thayendanegea (Joseph Brant)",
+        "Boston King",
+        "Edward Teach (‘Blackbeard’)",
+        "Governor Alexander Spotswood",
+        "George Whitefield",
+        "Benjamin Franklin",
+        "Major-General James Wolfe",
+        "Thomas Paine",
+        "Thomas Jefferson",
+        "George Washington"
+      ]
+    },
+    {
+      "id": "lesson_13",
+      "index": 12,
+      "title": "KT 3.2: Tea Party, Intolerable Acts & Continental Congresses (1773–75)",
+      "enquiry": "How did the Boston Tea Party and Intolerable Acts drive the colonies from protest to war?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of the Boston Tea Party (1773). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1(b). Explain one consequence of the Second Continental Congress (May 1775). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of the Intolerable Acts (1774) for colonial unity. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Tea Act & Boston Tea Party (1773)",
+          "question": "Why did colonists carry out the Boston Tea Party (1773)?",
+          "digest": "After three calmer years, Prime Minister Lord North triggered a fresh crisis with the Tea Act of May 1773. To rescue the East India Company, Parliament let it ship tea straight to America below smuggled prices.…"
+        },
+        {
+          "step": 2,
+          "title": "The Intolerable Acts (1774)",
+          "question": "How did the Intolerable Acts punish Massachusetts?",
+          "digest": "King George III and Parliament exploded with fury over destroyed private property. Determined to isolate and crush Massachusetts, London passed four harsh Coercive Acts in spring 1774—which outraged Americans…"
+        },
+        {
+          "step": 3,
+          "title": "First Continental Congress (September 1774)",
+          "question": "Why was the First Continental Congress (1774) a turning point?",
+          "digest": "Britain’s plan backfired completely. Fearing London could revoke any colony’s charter next, food carts poured into starving Boston from Virginia and South Carolina. In September 1774, fifty-six delegates from twelve…"
+        },
+        {
+          "step": 4,
+          "title": "Lexington & Concord (April 1775)",
+          "question": "How did fighting erupt at Lexington and Concord in April 1775?",
+          "digest": "By spring 1775, Massachusetts stored gunpowder secretly outside Boston. Before dawn on 19 April, General Thomas Gage sent 700 redcoats marching to seize supplies at Concord. Riders including Paul Revere warned the…"
+        },
+        {
+          "step": 5,
+          "title": "Second Continental Congress (May 1775)",
+          "question": "How did the Second Continental Congress prepare for war?",
+          "digest": "Weeks after Lexington and Concord, delegates reconvened in Philadelphia for the Second Continental Congress (1775) . Acting as an emergency government, Congress created the Continental Army and printed paper money. It…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Shoemaker George Hewes on the Tea Party (1773)",
+          "provenance": "Adapted oral memoir of Boston shoemaker and participant George Robert Twelves Hewes.",
+          "summary": "“We were ordered to destroy every chest carefully and steal not a single ounce for ourselves. When one man stuffed tea inside his coat, we tore it from him and cast it overboard so the world knew this was principle, not theft.”"
+        },
+        {
+          "letter": "B",
+          "title": "Lord North Justifying the Coercive Acts (1774)",
+          "provenance": "Adapted speech by Prime Minister Lord North to the House of Commons, March 1774.",
+          "summary": "“Boston has been the ringleader in every riot for seven years. If Britain bends now after £10,000 of property is ruined, our entire empire dissolves. Boston must suffer alone until it obeys the law.”"
+        },
+        {
+          "letter": "C",
+          "title": "Patrick Henry at the First Continental Congress (1774)",
+          "provenance": "Recorded notes from Carpenters’ Hall, Philadelphia, September 1774.",
+          "summary": "“The distinctions between Virginians, Pennsylvanians, New Yorkers, and New Englanders are no more. I am not a Virginian, but an American!”"
+        },
+        {
+          "letter": "D",
+          "title": "Amos Doolittle’s Engraving of Lexington Green (1775)",
+          "provenance": "Curatorial note on Amos Doolittle’s Plate I (1775), published in New Haven.",
+          "summary": "“Drawn directly from interviews with survivors weeks after 19 April, Doolittle depicts redcoats drawn neatly in line firing straight on dispersing militia carrying muskets.”"
+        },
+        {
+          "letter": "E",
+          "title": "Olive Branch Petition to King George III (July 1775)",
+          "provenance": "Adopted by the Second Continental Congress, July 1775.",
+          "summary": "“Attached to Your Majesty’s person, family, and government with all devotion… we beseech Your Majesty to stop further effusion of blood and restore harmony between Great Britain and these colonies.”"
+        }
+      ],
+      "vocab": [
+        "Boston Tea Party (1773)",
+        "Intolerable Acts (1774)",
+        "Quebec Act (1774)",
+        "First Continental Congress",
+        "Lexington and Concord",
+        "Second Continental Congress",
+        "Olive Branch Petition",
+        "Jemmy (Cato)",
+        "Francisco Menéndez",
+        "Mary Burton",
+        "Neolin (Delaware Prophet)",
+        "Chief Pontiac (Obwandiyag)",
+        "Phillis Wheatley",
+        "Crispus Attucks",
+        "Mercy Otis Warren",
+        "Thayendanegea (Joseph Brant)",
+        "Boston King",
+        "Edward Teach (‘Blackbeard’)",
+        "Governor Alexander Spotswood",
+        "George Whitefield",
+        "Benjamin Franklin",
+        "Major-General James Wolfe",
+        "Thomas Paine",
+        "Thomas Jefferson",
+        "George Washington"
+      ]
+    },
+    {
+      "id": "lesson_14",
+      "index": 13,
+      "title": "KT 3.3: Common Sense, Independence & Saratoga (1776–78)",
+      "enquiry": "How did Common Sense, Washington’s leadership, and Saratoga transform the War of Independence?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of Thomas Paine’s ‘Common Sense’ (1776). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1(b). Explain one consequence of the French alliance (1778). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of Saratoga (1777) for the War of Independence. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Thomas Paine’s ‘Common Sense’ (1776)",
+          "question": "Why was Common Sense so persuasive in early 1776?",
+          "digest": "Even as bullets flew in 1775, many colonists still blamed Parliament while clinging loyally to King George III. One newcomer shattered that spell overnight. In January 1776, English-born radical Thomas Paine published a…"
+        },
+        {
+          "step": 2,
+          "title": "Jefferson & the Declaration of Independence",
+          "question": "What did Jefferson’s Declaration claim—and leave out?",
+          "digest": "On 4 July 1776, Congress voted to adopt the Declaration of Independence , drafted chiefly by Virginian lawyer Thomas Jefferson with edits from John Adams and Benjamin Franklin. Drawing straight from John Locke’s…"
+        },
+        {
+          "step": 3,
+          "title": "Washington’s Leadership: Trenton & Valley Forge",
+          "question": "How did Washington keep the Continental Army alive?",
+          "digest": "Independence sounded grand on paper, yet 1776 nearly ended the rebellion in disaster. Britain’s massive fleet captured New York City, chasing George Washington’s ragged army across New Jersey in freezing snow as…"
+        },
+        {
+          "step": 4,
+          "title": "The Turning Point at Saratoga (October 1777)",
+          "question": "Why did British General Burgoyne surrender at Saratoga?",
+          "digest": "In autumn 1777, Britain attempted a bold pincer plan to split New England off along the Hudson River. General John Burgoyne marched south from Canada expecting General William Howe to push north from New York. Instead,…"
+        },
+        {
+          "step": 5,
+          "title": "French & Spanish Involvement (1778–79)",
+          "question": "How did French and Spanish entry change the war?",
+          "digest": "Saratoga unlocked the decisive prize Benjamin Franklin had chased in Paris: foreign allies eager to avenge Britain’s 1763 triumph. In February 1778, France formally allied with the United States, sending troops under…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Thomas Paine, Common Sense (January 1776)",
+          "provenance": "Extract from Thomas Paine’s Common Sense, Philadelphia, January 1776.",
+          "summary": "“There is something absurd in supposing a Continent to be perpetually governed by an island. Small islands not capable of protecting themselves are proper to be taken care of by kingdoms; but America needs no master.”"
+        },
+        {
+          "letter": "B",
+          "title": "Opening of the Declaration of Independence (4 July 1776)",
+          "provenance": "Drafted by Thomas Jefferson, adopted by Congress, 4 July 1776.",
+          "summary": "“We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness.”"
+        },
+        {
+          "letter": "C",
+          "title": "Soldier Joseph Plumb Martin at Valley Forge (Winter 1777–78)",
+          "provenance": "Adapted memoir of teenaged Continental soldier Joseph Plumb Martin.",
+          "summary": "“We marched with bloody tracks in the snow, without shoes or warm coats, eating fire-cake made of flour and water. Yet when Baron von Steuben taught us drill each morning, we stopped feeling like frightened boys.”"
+        },
+        {
+          "letter": "D",
+          "title": "Note on General Burgoyne’s Defeat at Saratoga (October 1777)",
+          "provenance": "Adapted summary of British campaign records, October 1777.",
+          "summary": "“Slowed by forty-mile forest tracks and thirty carts of his personal baggage, Burgoyne watched in vain for Howe’s army from New York. Cut off and starving, he surrendered nearly six thousand men.”"
+        },
+        {
+          "letter": "E",
+          "title": "Treaty of Alliance Between France and the United States (1778)",
+          "provenance": "Treaty signed in Paris by Benjamin Franklin and French ministers, 6 February 1778.",
+          "summary": "“The essential and direct end of the present defensive alliance is to maintain effectually the liberty, sovereignty, and independence absolute and unlimited of the said United States.”"
+        }
+      ],
+      "vocab": [
+        "Common Sense",
+        "Declaration of Independence",
+        "Valley Forge",
+        "Trenton",
+        "Saratoga (1777)",
+        "Baron von Steuben",
+        "French alliance (1778)",
+        "Jemmy (Cato)",
+        "Francisco Menéndez",
+        "Mary Burton",
+        "Neolin (Delaware Prophet)",
+        "Chief Pontiac (Obwandiyag)",
+        "Phillis Wheatley",
+        "Crispus Attucks",
+        "Mercy Otis Warren",
+        "Thayendanegea (Joseph Brant)",
+        "Boston King",
+        "Edward Teach (‘Blackbeard’)",
+        "Governor Alexander Spotswood",
+        "George Whitefield",
+        "Benjamin Franklin",
+        "Major-General James Wolfe",
+        "Thomas Paine",
+        "Thomas Jefferson",
+        "George Washington"
+      ]
+    },
+    {
+      "id": "lesson_15",
+      "index": 14,
+      "title": "KT 3.4: British Mistakes, Yorktown & the Peace of Paris (1778–83)",
+      "enquiry": "Why did Britain lose the War of Independence and what did the Peace of Paris (1783) decide?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of the surrender at Yorktown (October 1781). [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1(b). Explain one consequence of the Peace of Paris (1783) for Indigenous peoples. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of British mistakes for the American victory in the War of Independence. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "British Strategic & Tactical Mistakes",
+          "question": "Why did British mistakes undermine a richer, stronger empire?",
+          "digest": "Britain entered the war richer and stronger, yet crippling British mistakes steadily threw away its lead. Every musket, boot, and biscuit had to cross three thousand miles of ocean taking up to three months. Worse,…"
+        },
+        {
+          "step": 2,
+          "title": "The Southern War & Brutal Frontier",
+          "question": "Why did Britain’s Southern Strategy stall under Cornwallis?",
+          "digest": "After France entered in 1778, Britain launched its Southern Strategy to rally Loyalists in Georgia and the Carolinas. Initially redcoats captured Savannah and Charleston (1780), yet General Charles Cornwallis discovered…"
+        },
+        {
+          "step": 3,
+          "title": "The Siege of Yorktown (October 1781)",
+          "question": "How did allied forces trap Cornwallis at Yorktown?",
+          "digest": "Cornwallis fortified Yorktown on the Chesapeake peninsula expecting Royal Navy ships to resupply or rescue his 8,000 men. That autumn, allied coordination clicked brilliantly. French Admiral de Grasse defeated Britain’s…"
+        },
+        {
+          "step": 4,
+          "title": "Collapse in London & Paris Talks (1782–83)",
+          "question": "How did Franklin win generous terms in Paris?",
+          "digest": "News of Yorktown shattered Lord North’s government in London. Exhausted British taxpayers—facing global debts and war against France, Spain, and the Dutch—exclaimed “Oh God, it is all over!” Parliament voted to halt…"
+        },
+        {
+          "step": 5,
+          "title": "The Peace of Paris (September 1783)",
+          "question": "What did the Peace of Paris settle—and ignore?",
+          "digest": "Signed on 3 September 1783, the Peace of Paris (1783) formally recognised the United States as a free sovereign nation. Britain surrendered all land east of the Mississippi, returned Florida to Spain, and promised to…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Letter of a British Supply Officer in New York (1778)",
+          "provenance": "Adapted quartermaster dispatch reflecting British logistics, c1778.",
+          "summary": "“Half our transport ships arrive late or rotten with mould after three months at sea. Every barrel of beef we eat must cross an ocean, while the rebels draw fresh wheat ten miles from camp.”"
+        },
+        {
+          "letter": "B",
+          "title": "British Officer’s Note on Patriot Guerrillas in Carolina (1780)",
+          "provenance": "Adapted British officer diary from the Southern campaign, 1780.",
+          "summary": "“We beat their armies on open fields, yet gain no ground. The moment we march onward, riders strike our wagons from every swamp and vanished Loyalists lock their shutters tight.”"
+        },
+        {
+          "letter": "C",
+          "title": "Cornwallis’s Surrender Dispatch From Yorktown (October 1781)",
+          "provenance": "Adapted dispatch from Earl Cornwallis to Sir Henry Clinton, 20 October 1781.",
+          "summary": "“No relief appeared by sea; the enemy’s French batteries battered down our earthworks faster than tired men could repair them. I therefore judged it inhuman to waste further lives.”"
+        },
+        {
+          "letter": "D",
+          "title": "Benjamin West’s Unfinished Treaty of Paris Painting (1783)",
+          "provenance": "Curatorial note on West’s Treaty of Paris (1783), Winterthur Museum.",
+          "summary": "“West painted Franklin, Adams, and Jay proudly across the left side of the canvas—yet left the right side bare because the British commissioners refused to sit and memorialise their empire’s defeat.”"
+        },
+        {
+          "letter": "E",
+          "title": "Haudenosaunee Protest on Exclusion From Paris (1783)",
+          "provenance": "Adapted summary of Haudenosaunee anger reported by British officers at Niagara, 1783.",
+          "summary": "“You told us we were independent allies, yet in Paris your ministers sold our forests and graves to the Americans without our mark upon a single sheet. How can you give away what is not yours?”"
+        }
+      ],
+      "vocab": [
+        "British mistakes",
+        "Charles Cornwallis",
+        "Yorktown (1781)",
+        "Admiral de Grasse",
+        "Rochambeau",
+        "Lord North",
+        "Peace of Paris (1783)",
+        "Jemmy (Cato)",
+        "Francisco Menéndez",
+        "Mary Burton",
+        "Neolin (Delaware Prophet)",
+        "Chief Pontiac (Obwandiyag)",
+        "Phillis Wheatley",
+        "Crispus Attucks",
+        "Mercy Otis Warren",
+        "Thayendanegea (Joseph Brant)",
+        "Boston King",
+        "Edward Teach (‘Blackbeard’)",
+        "Governor Alexander Spotswood",
+        "George Whitefield",
+        "Benjamin Franklin",
+        "Major-General James Wolfe",
+        "Thomas Paine",
+        "Thomas Jefferson",
+        "George Washington"
+      ]
+    },
+    {
+      "id": "lesson_16",
+      "index": 15,
+      "title": "KT 3.5: Aftermath: Slavery, Indigenous Peoples & Loyalists (1775–83+)",
+      "enquiry": "Who gained and who lost most from American independence after 1783?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "1(a). Explain one consequence of the War of Independence for Loyalists. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "4 marks",
+          "prompt": "1(b). Explain one consequence of American independence for slavery. [4 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "3. Explain the importance of the War of Independence for Indigenous peoples. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Independence & Slavery: North vs. South",
+          "question": "How did independence affect slavery differently in North and South?",
+          "digest": "The War of Independence reshaped American independence for slavery in sharply opposite directions. In November 1775, Virginia’s governor issued Lord Dunmore’s Proclamation . It offered freedom to rebel-owned enslaved…"
+        },
+        {
+          "step": 2,
+          "title": "The Book of Negroes & Black Loyalists",
+          "question": "What happened to Black Loyalists who evacuated New York in 1783?",
+          "digest": "As Britain prepared to evacuate New York City in 1783, George Washington demanded the return of escaped enslaved people. British Commander Sir Guy Carleton refused to return anyone who joined Britain before peace.…"
+        },
+        {
+          "step": 3,
+          "title": "Consequences for Indigenous Peoples",
+          "question": "Why was American independence devastating for Indigenous peoples?",
+          "digest": "For Indigenous peoples , the consequences of the war proved devastating. Four of six Haudenosaunee nations backed Britain under Mohawk diplomat Thayendanegea (Joseph Brant) . They feared an independent United States…"
+        },
+        {
+          "step": 4,
+          "title": "Persecution & Flight of the Loyalists",
+          "question": "Why did 60,000 to 80,000 Loyalists flee the United States?",
+          "digest": "Around one in five white colonists stayed Loyalists during the war—merchants, farmers, Anglican clergy, and ordinary labourers who stayed true to the Crown. Patriots seized Loyalist homes, stripped voting rights, banned…"
+        },
+        {
+          "step": 5,
+          "title": "Resettlement in Nova Scotia & Niagara",
+          "question": "How did Loyalist resettlement transform Nova Scotia and Niagara?",
+          "digest": "The largest wave—nearly 35,000 Loyalists—landed in cold, rocky Nova Scotia (part of which split off as New Brunswick in 1784). Many arrived exhausted without winter shelter, enduring harsh hunger before building towns,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Lord Dunmore’s Proclamation (November 1775)",
+          "provenance": "Printed aboard HMS William off Norfolk, Virginia, 7 November 1775.",
+          "summary": "“I do hereby further declare all indented Servants, Negroes, or others, appertaining to Rebels, free that are able and willing to bear Arms, they joining His Majesty’s Troops as soon as may be.”"
+        },
+        {
+          "letter": "B",
+          "title": "Boston King’s Memoir of Reaching Birchtown (1783)",
+          "provenance": "1783 arrival memoir, published in 1798 in Memoirs of the Life of Boston King, a Black Preacher.",
+          "summary": "“When we landed in Nova Scotia, the cold bit deeper than winter in New York. The white Loyalists got the richest meadows while we broke stones for tiny wages; yet for the first time, no master could sell my wife.”"
+        },
+        {
+          "letter": "C",
+          "title": "Joseph Brant Explaining Mohawk Loyalty to Britain (1776)",
+          "provenance": "Adapted summary of Thayendanegea’s diplomacy, 1776–77.",
+          "summary": "“If the King’s rebels conquer us, they will sweep away our fields in a single summer. Our best hope to keep the fires of the Six Nations burning lies in standing by the Crown.”"
+        },
+        {
+          "letter": "D",
+          "title": "White Loyalist Refugee Petition From Nova Scotia (1784)",
+          "provenance": "Adapted Loyalist claim submitted to the British Claims Commission, 1784.",
+          "summary": "“I left a thriving brick shop and two hundred acres in New York because I refused to break my oath to the King. Now my children shiver in pine huts along a rocky bay, begging flour from government stores.”"
+        },
+        {
+          "letter": "E",
+          "title": "Pennsylvania Gradual Abolition Act Preamble (March 1780)",
+          "provenance": "Act for the Gradual Abolition of Slavery, Pennsylvania Assembly, 1780.",
+          "summary": "“When we contemplate our abhorrence of that condition to which the arms and tyranny of Great Britain were exerted to reduce us, it is our duty to extend a portion of that freedom to others.”"
+        }
+      ],
+      "vocab": [
+        "Lord Dunmore’s Proclamation",
+        "Book of Negroes",
+        "Birchtown",
+        "Thayendanegea (Joseph Brant)",
+        "Sullivan Expedition (1779)",
+        "Loyalists",
+        "Niagara & Nova Scotia",
+        "Jemmy (Cato)",
+        "Francisco Menéndez",
+        "Mary Burton",
+        "Neolin (Delaware Prophet)",
+        "Chief Pontiac (Obwandiyag)",
+        "Phillis Wheatley",
+        "Crispus Attucks",
+        "Mercy Otis Warren",
+        "Boston King",
+        "Edward Teach (‘Blackbeard’)",
+        "Governor Alexander Spotswood",
+        "George Whitefield",
+        "Benjamin Franklin",
+        "Major-General James Wolfe",
+        "Thomas Paine",
+        "Thomas Jefferson",
+        "George Washington"
+      ]
+    }
+  ]
+}

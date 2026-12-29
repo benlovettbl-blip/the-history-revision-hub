@@ -72,11 +72,11 @@ const unitData = {
           }
         ],
         "source_context": {
-          "Source A": "Official press photograph taken in Berlin in November 1918 showing armed revolutionary soldiers and workers manning barricades. **Hinge Question:** How did street scenes like this persuade Friedrich Ebert to strike his secret telephone pact with General Groener on 10 November 1918?",
-          "Source B": "On the morning of 9 November 1918, Chancellor Prince Max von Baden unilaterally announced the Kaiser's abdication to prevent a general strike from escalating into a bloody revolution, handing the Chancellorship to SPD leader Friedrich Ebert. **Hinge Question:** Why did many conservative nationalists later use the haste of 9 November 1918 to claim the Republic had been born through betrayal rather than military defeat?",
-          "Source C": "Taken outside the Reichstag in Berlin on the afternoon of 9 November 1918, hours after Kaiser Wilhelm II’s abdication was announced amid mass workers’ and soldiers’ demonstrations across the capital. **Hinge Question:** Why was Friedrich Ebert furious with Scheidemann immediately after this balcony proclamation even though both men led the same Social Democratic Party?",
-          "Source D": "In February 1919, following democratic elections with an 83% turnout, Friedrich Ebert opened the National Assembly in Weimar, seeking to build democratic legitimacy while warning Allied victors at Versailles against crushing terms. **Hinge Question:** Did moving the National Assembly away from turbulent Berlin to quiet Weimar strengthen the new democracy or make it look disconnected from working-class cities?",
-          "Source E": "The official promulgated text of the Weimar Constitution passed by the National Assembly on 31 July 1919 and signed into law by President Friedrich Ebert on 11 August 1919. **Hinge Question:** Why did Article 48’s emergency presidential powers—tucked inside that same constitution—later endanger the very republic Source E created?"
+          "Source A": "Official press photograph taken in Berlin in November 1918 showing armed revolutionary soldiers and workers manning barricades. **Class Discussion:** How did street scenes like this persuade Friedrich Ebert to strike his secret telephone pact with General Groener on 10 November 1918?",
+          "Source B": "On the morning of 9 November 1918, Chancellor Prince Max von Baden unilaterally announced the Kaiser's abdication to prevent a general strike from escalating into a bloody revolution, handing the Chancellorship to SPD leader Friedrich Ebert. **Class Discussion:** Why did many conservative nationalists later use the haste of 9 November 1918 to claim the Republic had been born through betrayal rather than military defeat?",
+          "Source C": "Taken outside the Reichstag in Berlin on the afternoon of 9 November 1918, hours after Kaiser Wilhelm II’s abdication was announced amid mass workers’ and soldiers’ demonstrations across the capital. **Class Discussion:** Why was Friedrich Ebert furious with Scheidemann immediately after this balcony proclamation even though both men led the same Social Democratic Party?",
+          "Source D": "In February 1919, following democratic elections with an 83% turnout, Friedrich Ebert opened the National Assembly in Weimar, seeking to build democratic legitimacy while warning Allied victors at Versailles against crushing terms. **Class Discussion:** Did moving the National Assembly away from turbulent Berlin to quiet Weimar strengthen the new democracy or make it look disconnected from working-class cities?",
+          "Source E": "The official promulgated text of the Weimar Constitution passed by the National Assembly on 31 July 1919 and signed into law by President Friedrich Ebert on 11 August 1919. **Class Discussion:** Why did Article 48’s emergency presidential powers—tucked inside that same constitution—later endanger the very republic Source E created?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -386,7 +386,7 @@ const unitData = {
               "question_type": "Source Inference",
               "model_answer": "Mixing uniformed soldiers with flat-capped workers behind bundled newspaper rolls shows armed power had splintered into street militias beyond imperial control. Fighting behind city printing-press paper reveals how desperate rebels were to seize Berlin’s streets and newspapers first.",
               "teacher_notes": {
-                "source_context": "Official press photograph taken in Berlin in November 1918 showing armed revolutionary soldiers and workers manning barricades. **Hinge Question:** How did street scenes like this persuade Friedrich Ebert to strike his secret telephone pact with General Groener on 10 November 1918?",
+                "source_context": "Official press photograph taken in Berlin in November 1918 showing armed revolutionary soldiers and workers manning barricades. **Class Discussion:** How did street scenes like this persuade Friedrich Ebert to strike his secret telephone pact with General Groener on 10 November 1918?",
                 "hinge_question": "How did street scenes like this persuade Friedrich Ebert to strike his secret telephone pact with General Groener on 10 November 1918?"
               },
               "type": "visual",
@@ -515,7 +515,7 @@ const unitData = {
               "question_type": "Historical Significance",
               "model_answer": "Speaking directly to thousands gathered outside parliament while Karl Liebknecht was addressing crowds at the palace turned a spontaneous street demonstration into a parliamentary republic on the spot. Proclaiming democracy publicly pre-empted a Soviet-style communist republic before Ebert could stop him.",
               "teacher_notes": {
-                "source_context": "Taken outside the Reichstag in Berlin on the afternoon of 9 November 1918, hours after Kaiser Wilhelm II’s abdication was announced amid mass workers’ and soldiers’ demonstrations across the capital. **Hinge Question:** Why was Friedrich Ebert furious with Scheidemann immediately after this balcony proclamation even though both men led the same Social Democratic Party?",
+                "source_context": "Taken outside the Reichstag in Berlin on the afternoon of 9 November 1918, hours after Kaiser Wilhelm II’s abdication was announced amid mass workers’ and soldiers’ demonstrations across the capital. **Class Discussion:** Why was Friedrich Ebert furious with Scheidemann immediately after this balcony proclamation even though both men led the same Social Democratic Party?",
                 "hinge_question": "Why was Friedrich Ebert furious with Scheidemann immediately after this balcony proclamation even though both men led the same Social Democratic Party?"
               },
               "question": "Compare Philipp Scheidemann leaning from the Reichstag balcony above cheering hat-waving crowds in Source B with his warning that 'everything must be done to prevent the collapse into Bolshevism'. Why did a single unplanned speech from a window change Germany's future?",
@@ -544,7 +544,7 @@ const unitData = {
               "question_type": "Author’s Purpose",
               "model_answer": "Printing the abdication under the official state masthead gave a rushed unilateral announcement legal weight while Berlin factories were on strike. Prince Max hoped sacrificing the Kaiser’s crown swiftly would hand power to moderate Social Democrats before revolutionaries seized the capital.",
               "teacher_notes": {
-                "source_context": "On the morning of 9 November 1918, Chancellor Prince Max von Baden unilaterally announced the Kaiser's abdication to prevent a general strike from escalating into a bloody revolution, handing the Chancellorship to SPD leader Friedrich Ebert. **Hinge Question:** Why did many conservative nationalists later use the haste of 9 November 1918 to claim the Republic had been born through betrayal rather than military defeat?",
+                "source_context": "On the morning of 9 November 1918, Chancellor Prince Max von Baden unilaterally announced the Kaiser's abdication to prevent a general strike from escalating into a bloody revolution, handing the Chancellorship to SPD leader Friedrich Ebert. **Class Discussion:** Why did many conservative nationalists later use the haste of 9 November 1918 to claim the Republic had been born through betrayal rather than military defeat?",
                 "hinge_question": "Why did many conservative nationalists later use the haste of 9 November 1918 to claim the Republic had been born through betrayal rather than military defeat?"
               },
               "type": "visual",
@@ -607,7 +607,7 @@ const unitData = {
               "question_type": "Reliability & Provenance",
               "model_answer": "As an official opening address after an 83% election turnout, it genuinely captures Ebert’s desire to anchor Germany in constitutional law rather than street rule. Yet knowing Allied leaders at Paris were listening forced him to sound both proudly democratic and defiant against harsh peace terms.",
               "teacher_notes": {
-                "source_context": "In February 1919, following democratic elections with an 83% turnout, Friedrich Ebert opened the National Assembly in Weimar, seeking to build democratic legitimacy while warning Allied victors at Versailles against crushing terms. **Hinge Question:** Did moving the National Assembly away from turbulent Berlin to quiet Weimar strengthen the new democracy or make it look disconnected from working-class cities?",
+                "source_context": "In February 1919, following democratic elections with an 83% turnout, Friedrich Ebert opened the National Assembly in Weimar, seeking to build democratic legitimacy while warning Allied victors at Versailles against crushing terms. **Class Discussion:** Did moving the National Assembly away from turbulent Berlin to quiet Weimar strengthen the new democracy or make it look disconnected from working-class cities?",
                 "hinge_question": "Did moving the National Assembly away from turbulent Berlin to quiet Weimar strengthen the new democracy or make it look disconnected from working-class cities?"
               },
               "question": "President Ebert opened the Weimar National Assembly in Source D by declaring Germans were 'now their own masters' while warning 'our adversaries abroad'. Why does speaking simultaneously to German voters and Allied peacemakers make this speech revealing yet tricky to take at face value?",
@@ -653,7 +653,7 @@ const unitData = {
               "question_type": "Cause & Consequence",
               "model_answer": "Crossing out \"Draft\" and adding the signatures of Ebert and his coalition ministers transformed revolutionary improvisation into binding supreme law. Establishing universal adult suffrage, proportional representation, and citizens’ rights aimed to replace emergency decrees with permanent democratic consent.",
               "teacher_notes": {
-                "source_context": "The official promulgated text of the Weimar Constitution passed by the National Assembly on 31 July 1919 and signed into law by President Friedrich Ebert on 11 August 1919. **Hinge Question:** Why did Article 48’s emergency presidential powers—tucked inside that same constitution—later endanger the very republic Source E created?",
+                "source_context": "The official promulgated text of the Weimar Constitution passed by the National Assembly on 31 July 1919 and signed into law by President Friedrich Ebert on 11 August 1919. **Class Discussion:** Why did Article 48’s emergency presidential powers—tucked inside that same constitution—later endanger the very republic Source E created?",
                 "hinge_question": "Why did Article 48’s emergency presidential powers—tucked inside that same constitution—later endanger the very republic Source E created?"
               },
               "type": "visual",
@@ -1000,6 +1000,61 @@ const unitData = {
             "tariff": "4 marks",
             "type": "4-mark",
             "marks": 4,
+            "qCode": "1",
+            "question": "Give two things you can infer from Source A about the condition of Berlin at the birth of the Republic (November 1918).",
+            "sources": [
+              {
+                "id": "weimar_l1_source_a",
+                "letter": "A",
+                "title": "Source A: Armed Workers and Soldiers Behind Newsprint Barricades in Berlin (November 1918)",
+                "image": "/images/weimar_spartacist_barricades_rolls_1919.jpg",
+                "provenance": "From a contemporary photograph taken in the Berlin newspaper quarter, winter 1918–1919 (Bundesarchiv)."
+              }
+            ],
+            "model": "<p><strong>(i) What I can infer:</strong><br>Political order in Berlin had broken down into open armed street conflict.<br><strong>Details in the source that tell me this:</strong><br>Several men crouch behind stacked barricades aiming rifles down a city street.</p><p><strong>(ii) What I can infer:</strong><br>Ordinary civilians fought alongside trained soldiers using improvised street cover.<br><strong>Details in the source that tell me this:</strong><br>Men in flat caps and felt hats aim beside a fighter in a steel army helmet behind giant rolls of newsprint.</p>",
+            "scaffolding": {
+              "acronym": "Source Inference: Two Supported Deductions (5 mins)",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One thing I can infer from Source A about the condition of Berlin in November 1918 is that...",
+                "Details in the source that tell me this are...",
+                "A second thing I can infer about the condition of Berlin in November 1918 is that..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom (Unsupported Inference)",
+                "text": "<p>I can infer that Berlin faced dangerous fighting in the streets when the Republic began in November 1918.</p>",
+                "verdict": "AO3 (1 mark). Valid inference relevant to the enquiry focus, but unsupported by a specific detail visible in the photograph."
+              },
+              "tier_2m": {
+                "title": "2/4 Single Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (One Supported Inference)",
+                "text": "<p><strong>(i) What I can infer:</strong><br>Political order in Berlin had broken down into open armed street conflict.<br><strong>Details in the source that tell me this:</strong><br>Several men crouch behind stacked barricades aiming rifles down a city street.</p>",
+                "verdict": "AO3 (2 marks). One valid inference supported by a clear detail from the photograph, but a second distinct supported inference is missing."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Exam Standard)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>(i) What I can infer:</strong><br>Political order in Berlin had broken down into open armed street conflict.<br><strong>Details in the source that tell me this:</strong><br>Several men crouch behind stacked barricades aiming rifles down a city street.</p><p><strong>(ii) What I can infer:</strong><br>Ordinary civilians fought alongside trained soldiers using improvised street cover.<br><strong>Details in the source that tell me this:</strong><br>Men in flat caps and felt hats aim beside a fighter in a steel army helmet behind giant rolls of newsprint.</p>",
+                "verdict": "AO3 (4 marks). Full marks awarded. Two distinct inferences in own words, each backed by an exact visual detail from the photograph. Zero outside knowledge added."
+              }
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5",
+            "examiner_tip": "Q1 Inference (4m): Make two distinct deductions backed by specific visual details from the photograph. Do NOT merely describe the picture, and do NOT include outside knowledge (own knowledge earns 0 marks on Q1)."
+          },
+          {
+            "tariff": "4 marks",
+            "type": "4-mark",
+            "marks": 4,
             "question": "Give two things you can infer from Source A about the condition of Germany at the end of the War (1918).",
             "model": "<p><strong>(i) What I can infer:</strong><br>Ordinary Berliners faced severe civilian deprivation, with basic food supplies and domestic heating fuel exhausted.<br><strong>Details in the source that tell me this:</strong><br>\"there is neither bread in the bakeries nor coal in the cellars.\"</p><p><strong>(ii) What I can infer:</strong><br>Demobilised German soldiers returned from the front to extreme poverty and social breakdown rather than stable employment.<br><strong>Details in the source that tell me this:</strong><br>\"Men returning from the trenches sit on curbs selling matches, their faces yellow from starvation.\"</p>",
             "scaffolding": {
@@ -1037,7 +1092,7 @@ const unitData = {
                 "verdict": "AO3 (4 marks). Full marks awarded. Two distinct, valid inferences addressing the exact question focus, each supported by an exact verbatim quotation from the source."
               }
             },
-            "inWorkbook": true,
+            "inWorkbook": false,
             "examiner_tip": "Q1 Inference (4m): Make two distinct inferences backed by specific quotes or visual details from the source. Do NOT merely paraphrase the source, and do NOT include outside contextual knowledge (own knowledge earns 0 marks on Q1)."
           },
           {
@@ -1112,7 +1167,7 @@ const unitData = {
                 "verdict": "AO1/AO2 (12 marks). Level 4 top (~236 words). Three analytical paragraphs, each ending with the explicit causal link formula directly answering the question stem."
               }
             },
-            "inWorkbook": true,
+            "inWorkbook": false,
             "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical PEEL paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
           },
           {
@@ -1539,7 +1594,7 @@ const unitData = {
           "question_type": "Source Inference",
           "model_answer": "Mixing uniformed soldiers with flat-capped workers behind bundled newspaper rolls shows armed power had splintered into street militias beyond imperial control. Fighting behind city printing-press paper reveals how desperate rebels were to seize Berlin’s streets and newspapers first.",
           "teacher_notes": {
-            "source_context": "Official press photograph taken in Berlin in November 1918 showing armed revolutionary soldiers and workers manning barricades. **Hinge Question:** How did street scenes like this persuade Friedrich Ebert to strike his secret telephone pact with General Groener on 10 November 1918?",
+            "source_context": "Official press photograph taken in Berlin in November 1918 showing armed revolutionary soldiers and workers manning barricades. **Class Discussion:** How did street scenes like this persuade Friedrich Ebert to strike his secret telephone pact with General Groener on 10 November 1918?",
             "hinge_question": "How did street scenes like this persuade Friedrich Ebert to strike his secret telephone pact with General Groener on 10 November 1918?"
           },
           "type": "visual",
@@ -1569,7 +1624,7 @@ const unitData = {
           "question_type": "Historical Significance",
           "model_answer": "Speaking directly to thousands gathered outside parliament while Karl Liebknecht was addressing crowds at the palace turned a spontaneous street demonstration into a parliamentary republic on the spot. Proclaiming democracy publicly pre-empted a Soviet-style communist republic before Ebert could stop him.",
           "teacher_notes": {
-            "source_context": "Taken outside the Reichstag in Berlin on the afternoon of 9 November 1918, hours after Kaiser Wilhelm II’s abdication was announced amid mass workers’ and soldiers’ demonstrations across the capital. **Hinge Question:** Why was Friedrich Ebert furious with Scheidemann immediately after this balcony proclamation even though both men led the same Social Democratic Party?",
+            "source_context": "Taken outside the Reichstag in Berlin on the afternoon of 9 November 1918, hours after Kaiser Wilhelm II’s abdication was announced amid mass workers’ and soldiers’ demonstrations across the capital. **Class Discussion:** Why was Friedrich Ebert furious with Scheidemann immediately after this balcony proclamation even though both men led the same Social Democratic Party?",
             "hinge_question": "Why was Friedrich Ebert furious with Scheidemann immediately after this balcony proclamation even though both men led the same Social Democratic Party?"
           },
           "question": "Compare Philipp Scheidemann leaning from the Reichstag balcony above cheering hat-waving crowds in Source B with his warning that 'everything must be done to prevent the collapse into Bolshevism'. Why did a single unplanned speech from a window change Germany's future?",
@@ -1598,7 +1653,7 @@ const unitData = {
           "question_type": "Author’s Purpose",
           "model_answer": "Printing the abdication under the official state masthead gave a rushed unilateral announcement legal weight while Berlin factories were on strike. Prince Max hoped sacrificing the Kaiser’s crown swiftly would hand power to moderate Social Democrats before revolutionaries seized the capital.",
           "teacher_notes": {
-            "source_context": "On the morning of 9 November 1918, Chancellor Prince Max von Baden unilaterally announced the Kaiser's abdication to prevent a general strike from escalating into a bloody revolution, handing the Chancellorship to SPD leader Friedrich Ebert. **Hinge Question:** Why did many conservative nationalists later use the haste of 9 November 1918 to claim the Republic had been born through betrayal rather than military defeat?",
+            "source_context": "On the morning of 9 November 1918, Chancellor Prince Max von Baden unilaterally announced the Kaiser's abdication to prevent a general strike from escalating into a bloody revolution, handing the Chancellorship to SPD leader Friedrich Ebert. **Class Discussion:** Why did many conservative nationalists later use the haste of 9 November 1918 to claim the Republic had been born through betrayal rather than military defeat?",
             "hinge_question": "Why did many conservative nationalists later use the haste of 9 November 1918 to claim the Republic had been born through betrayal rather than military defeat?"
           },
           "type": "visual",
@@ -1627,7 +1682,7 @@ const unitData = {
           "question_type": "Reliability & Provenance",
           "model_answer": "As an official opening address after an 83% election turnout, it genuinely captures Ebert’s desire to anchor Germany in constitutional law rather than street rule. Yet knowing Allied leaders at Paris were listening forced him to sound both proudly democratic and defiant against harsh peace terms.",
           "teacher_notes": {
-            "source_context": "In February 1919, following democratic elections with an 83% turnout, Friedrich Ebert opened the National Assembly in Weimar, seeking to build democratic legitimacy while warning Allied victors at Versailles against crushing terms. **Hinge Question:** Did moving the National Assembly away from turbulent Berlin to quiet Weimar strengthen the new democracy or make it look disconnected from working-class cities?",
+            "source_context": "In February 1919, following democratic elections with an 83% turnout, Friedrich Ebert opened the National Assembly in Weimar, seeking to build democratic legitimacy while warning Allied victors at Versailles against crushing terms. **Class Discussion:** Did moving the National Assembly away from turbulent Berlin to quiet Weimar strengthen the new democracy or make it look disconnected from working-class cities?",
             "hinge_question": "Did moving the National Assembly away from turbulent Berlin to quiet Weimar strengthen the new democracy or make it look disconnected from working-class cities?"
           },
           "question": "President Ebert opened the Weimar National Assembly in Source D by declaring Germans were 'now their own masters' while warning 'our adversaries abroad'. Why does speaking simultaneously to German voters and Allied peacemakers make this speech revealing yet tricky to take at face value?",
@@ -1655,7 +1710,7 @@ const unitData = {
           "question_type": "Cause & Consequence",
           "model_answer": "Crossing out \"Draft\" and adding the signatures of Ebert and his coalition ministers transformed revolutionary improvisation into binding supreme law. Establishing universal adult suffrage, proportional representation, and citizens’ rights aimed to replace emergency decrees with permanent democratic consent.",
           "teacher_notes": {
-            "source_context": "The official promulgated text of the Weimar Constitution passed by the National Assembly on 31 July 1919 and signed into law by President Friedrich Ebert on 11 August 1919. **Hinge Question:** Why did Article 48’s emergency presidential powers—tucked inside that same constitution—later endanger the very republic Source E created?",
+            "source_context": "The official promulgated text of the Weimar Constitution passed by the National Assembly on 31 July 1919 and signed into law by President Friedrich Ebert on 11 August 1919. **Class Discussion:** Why did Article 48’s emergency presidential powers—tucked inside that same constitution—later endanger the very republic Source E created?",
             "hinge_question": "Why did Article 48’s emergency presidential powers—tucked inside that same constitution—later endanger the very republic Source E created?"
           },
           "type": "visual",
@@ -1925,11 +1980,11 @@ const unitData = {
           }
         ],
         "source_context": {
-          "Source A": "In January 1919, 100,000 revolutionary workers and Spartacists revolted in Berlin, seizing newspaper offices before Defence Minister Gustav Noske deployed right-wing Freikorps brigades to crush the rebellion with extreme violence. **Hinge Question:** Why did crushing the Spartacists with Freikorps soldiers poison relations between Germany’s two largest working-class parties—the SPD and KPD—for the rest of the Republic?",
-          "Source B": "Right-wing propaganda postcard depicting the Dolchstoßlegende in 1919, scapegoating republican politicians as \"November Criminals\" who allegedly betrayed the undefeated imperial army. **Hinge Question:** Why did ordinary Germans find the \"Stab in the Back\" myth easier to believe in 1919–1924 than admitting the German army had been beaten on the Western Front?",
-          "Source C": "In March 1920, when the government attempted to disband the Ehrhardt Naval Brigade under Versailles military limits, 5,000 armed Freikorps troops marched on Berlin to install Wolfgang Kapp as dictator. **Hinge Question:** When General von Seeckt declared that \"Reichswehr does not fire on Reichswehr\", what dangerous precedent did he set for future extremist plots?",
-          "Source D": "Following the assassination of Jewish Foreign Minister Walther Rathenau by ultra-nationalist Organisation Consul gunmen on 24 June 1922, Chancellor Wirth delivered an impassioned parliamentary address denouncing right-wing political murder. **Hinge Question:** Why did Weimar judges punish left-wing rebels with harsh prison or death sentences while handing light sentences to right-wing political assassins?",
-          "Source E": "During the 1923 hyperinflation triggered by passive resistance in the Ruhr, the Reichsbank printed astronomical banknote denominations with blank backs to save ink and paper. **Hinge Question:** Why did hyperinflation leave middle-class savers and pensioners feeling permanently betrayed by the Republic even after the currency stabilised in 1924?"
+          "Source A": "In January 1919, 100,000 revolutionary workers and Spartacists revolted in Berlin, seizing newspaper offices before Defence Minister Gustav Noske deployed right-wing Freikorps brigades to crush the rebellion with extreme violence. **Class Discussion:** Why did crushing the Spartacists with Freikorps soldiers poison relations between Germany’s two largest working-class parties—the SPD and KPD—for the rest of the Republic?",
+          "Source B": "Right-wing propaganda postcard depicting the Dolchstoßlegende in 1919, scapegoating republican politicians as \"November Criminals\" who allegedly betrayed the undefeated imperial army. **Class Discussion:** Why did ordinary Germans find the \"Stab in the Back\" myth easier to believe in 1919–1924 than admitting the German army had been beaten on the Western Front?",
+          "Source C": "In March 1920, when the government attempted to disband the Ehrhardt Naval Brigade under Versailles military limits, 5,000 armed Freikorps troops marched on Berlin to install Wolfgang Kapp as dictator. **Class Discussion:** When General von Seeckt declared that \"Reichswehr does not fire on Reichswehr\", what dangerous precedent did he set for future extremist plots?",
+          "Source D": "Following the assassination of Jewish Foreign Minister Walther Rathenau by ultra-nationalist Organisation Consul gunmen on 24 June 1922, Chancellor Wirth delivered an impassioned parliamentary address denouncing right-wing political murder. **Class Discussion:** Why did Weimar judges punish left-wing rebels with harsh prison or death sentences while handing light sentences to right-wing political assassins?",
+          "Source E": "During the 1923 hyperinflation triggered by passive resistance in the Ruhr, the Reichsbank printed astronomical banknote denominations with blank backs to save ink and paper. **Class Discussion:** Why did hyperinflation leave middle-class savers and pensioners feeling permanently betrayed by the Republic even after the currency stabilised in 1924?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -2267,7 +2322,7 @@ const unitData = {
               "question_type": "Cross-Referencing",
               "model_answer": "Positioning guns atop the Brandenburg Gate turned the proud symbol of Prussian kings into a Spartacist fortress overlooking central Berlin. That visible takeover explains why Ebert and Noske felt regular police had lost control and called in right-wing Freikorps units.",
               "teacher_notes": {
-                "source_context": "In January 1919, 100,000 revolutionary workers and Spartacists revolted in Berlin, seizing newspaper offices before Defence Minister Gustav Noske deployed right-wing Freikorps brigades to crush the rebellion with extreme violence. **Hinge Question:** Why did crushing the Spartacists with Freikorps soldiers poison relations between Germany’s two largest working-class parties—the SPD and KPD—for the rest of the Republic?",
+                "source_context": "In January 1919, 100,000 revolutionary workers and Spartacists revolted in Berlin, seizing newspaper offices before Defence Minister Gustav Noske deployed right-wing Freikorps brigades to crush the rebellion with extreme violence. **Class Discussion:** Why did crushing the Spartacists with Freikorps soldiers poison relations between Germany’s two largest working-class parties—the SPD and KPD—for the rest of the Republic?",
                 "hinge_question": "Why did crushing the Spartacists with Freikorps soldiers poison relations between Germany’s two largest working-class parties—the SPD and KPD—for the rest of the Republic?"
               },
               "type": "visual",
@@ -2311,7 +2366,7 @@ const unitData = {
               "question_type": "Propaganda & Motive",
               "model_answer": "Showing an undefeated soldier struck down by a masked socialist shifted blame away from the Imperial High Command onto the \"November Criminals\" who signed the Armistice. Turning complex military exhaustion into a vivid crime scene made democratic politicians permanent targets of nationalist hatred.",
               "teacher_notes": {
-                "source_context": "Right-wing propaganda postcard depicting the Dolchstoßlegende in 1919, scapegoating republican politicians as \"November Criminals\" who allegedly betrayed the undefeated imperial army. **Hinge Question:** Why did ordinary Germans find the \"Stab in the Back\" myth easier to believe in 1919–1924 than admitting the German army had been beaten on the Western Front?",
+                "source_context": "Right-wing propaganda postcard depicting the Dolchstoßlegende in 1919, scapegoating republican politicians as \"November Criminals\" who allegedly betrayed the undefeated imperial army. **Class Discussion:** Why did ordinary Germans find the \"Stab in the Back\" myth easier to believe in 1919–1924 than admitting the German army had been beaten on the Western Front?",
                 "hinge_question": "Why did ordinary Germans find the \"Stab in the Back\" myth easier to believe in 1919–1924 than admitting the German army had been beaten on the Western Front?"
               },
               "type": "visual",
@@ -2439,7 +2494,7 @@ const unitData = {
               "question_type": "Source Inference",
               "model_answer": "The Freikorps resting openly with heavy machine guns in the heart of the government quarter shows the regular Reichswehr army stood aside rather than defending Ebert’s cabinet. Because the state lacked loyal soldiers, only a nationwide workers’ general strike forced Wolfgang Kapp out.",
               "teacher_notes": {
-                "source_context": "In March 1920, when the government attempted to disband the Ehrhardt Naval Brigade under Versailles military limits, 5,000 armed Freikorps troops marched on Berlin to install Wolfgang Kapp as dictator. **Hinge Question:** When General von Seeckt declared that \"Reichswehr does not fire on Reichswehr\", what dangerous precedent did he set for future extremist plots?",
+                "source_context": "In March 1920, when the government attempted to disband the Ehrhardt Naval Brigade under Versailles military limits, 5,000 armed Freikorps troops marched on Berlin to install Wolfgang Kapp as dictator. **Class Discussion:** When General von Seeckt declared that \"Reichswehr does not fire on Reichswehr\", what dangerous precedent did he set for future extremist plots?",
                 "hinge_question": "When General von Seeckt declared that \"Reichswehr does not fire on Reichswehr\", what dangerous precedent did he set for future extremist plots?"
               },
               "type": "visual",
@@ -2497,7 +2552,7 @@ const unitData = {
               "question_type": "Reliability & Provenance",
               "model_answer": "Speaking hours after losing a close Jewish cabinet colleague, Wirth authentically captures democratic shock at over 350 political murders by groups like Organisation Consul. At the same time, delivering an urgent Reichstag tribute led him to demand \"iron severity\" against right-wing leagues despite conservative courts treating assassins leniently.",
               "teacher_notes": {
-                "source_context": "Following the assassination of Jewish Foreign Minister Walther Rathenau by ultra-nationalist Organisation Consul gunmen on 24 June 1922, Chancellor Wirth delivered an impassioned parliamentary address denouncing right-wing political murder. **Hinge Question:** Why did Weimar judges punish left-wing rebels with harsh prison or death sentences while handing light sentences to right-wing political assassins?",
+                "source_context": "Following the assassination of Jewish Foreign Minister Walther Rathenau by ultra-nationalist Organisation Consul gunmen on 24 June 1922, Chancellor Wirth delivered an impassioned parliamentary address denouncing right-wing political murder. **Class Discussion:** Why did Weimar judges punish left-wing rebels with harsh prison or death sentences while handing light sentences to right-wing political assassins?",
                 "hinge_question": "Why did Weimar judges punish left-wing rebels with harsh prison or death sentences while handing light sentences to right-wing political assassins?"
               },
               "text": "A state without law is a state in decay. When political assassination becomes a weapon of party conflict, the existence of the nation is at stake. The terror of secret leagues must be smashed with iron severity. We cannot look on while political fanatics shoot down our finest statesmen in broad daylight. Let there be no ambiguity: there stands the enemy who drips poison into our national wounds. There stands the enemy—and there is no doubt about it: this enemy stands on the right!",
@@ -2570,7 +2625,7 @@ const unitData = {
               "question_type": "Cause & Consequence",
               "model_answer": "Prices doubled so fast during passive resistance in the Ruhr that engraving fresh plates took longer than money held its value, forcing printers to stamp billion-mark figures onto existing notes. Stripping colour from the reverse saved ink and paper as banknotes became worth less than firewood.",
               "teacher_notes": {
-                "source_context": "During the 1923 hyperinflation triggered by passive resistance in the Ruhr, the Reichsbank printed astronomical banknote denominations with blank backs to save ink and paper. **Hinge Question:** Why did hyperinflation leave middle-class savers and pensioners feeling permanently betrayed by the Republic even after the currency stabilised in 1924?",
+                "source_context": "During the 1923 hyperinflation triggered by passive resistance in the Ruhr, the Reichsbank printed astronomical banknote denominations with blank backs to save ink and paper. **Class Discussion:** Why did hyperinflation leave middle-class savers and pensioners feeling permanently betrayed by the Republic even after the currency stabilised in 1924?",
                 "hinge_question": "Why did hyperinflation leave middle-class savers and pensioners feeling permanently betrayed by the Republic even after the currency stabilised in 1924?"
               },
               "type": "visual",
@@ -2951,7 +3006,7 @@ const unitData = {
                 "verdict": "AO3 (4 marks). Full marks awarded. Two distinct, valid inferences addressing the exact question focus, each supported by an exact verbatim quotation from the source."
               }
             },
-            "inWorkbook": true,
+            "inWorkbook": false,
             "examiner_tip": "Q1 Inference (4m): Make two distinct inferences backed by specific quotes or visual details from the source. Do NOT merely paraphrase the source, and do NOT include outside contextual knowledge (own knowledge earns 0 marks on Q1)."
           },
           {
@@ -2969,7 +3024,7 @@ const unitData = {
             ],
             "model": "<p>One major reason for challenges from the right was <strong>fury over the Treaty of Versailles and the 'stab in the back' legend</strong>. Forced to sign on 28 June 1919, Germans despised this <em>Diktat</em> because Article 231 imposed war guilt, £6.6 billion in reparations, the loss of 13 per cent of European land, and a 100,000-man army cap. Right-wing nationalists spread the <em>Dolchstoss</em> myth claiming socialists had betrayed an unbeaten army. Anger over Versailles drove the March 1920 Kapp Putsch—when 5,000 <em>Freikorps</em> took Berlin while General von Seeckt refused to let the <em>Reichswehr</em> fire—and over 350 Organisation Consul murders, including Matthias Erzberger and Walther Rathenau. Therefore, hatred of Versailles provoked relentless right-wing challenges to the Weimar Republic in 1919–1923.</p><p>At the same time, the Republic faced <strong>violent left-wing challenges during the Spartacist Uprising of January 1919</strong>. Inspired to replace parliamentary democracy with communist rule, Rosa Luxemburg and Karl Liebknecht led the Spartacist League in a Berlin general strike, as tens of thousands of armed workers seized newspaper offices and railway stations. Lacking reliable regular troops, Defence Minister Gustav Noske deployed anti-communist <em>Freikorps</em> brigades with rifles, artillery, and flamethrowers to crush the revolt and murder both leaders in custody. Consequently, revolutionary communism generated armed left-wing challenges to the Weimar Republic and permanently divided German workers.</p><p>Finally, <strong>the 1923 Ruhr occupation and hyperinflation</strong> escalated opposition across Germany. When Germany missed coal and timber reparations, 60,000 French and Belgian soldiers occupied the Ruhr in January 1923, and printing paper money for passive resistance pushed bread to 201 billion marks by November. As middle-class savings and pensions vanished overnight, disillusioned citizens turned towards extremists. As a result, economic collapse deepened challenges to the Weimar Republic from both the left and right.</p>",
             "scaffolding": {
-              "acronym": "3 PEEL Reasons • 3 PEEL Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
+              "acronym": "3 Linked Causal Paragraphs • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
               "button_label": "Starters & Word Bank",
               "acronym_title": "",
               "guidance": "",
@@ -3027,15 +3082,15 @@ const unitData = {
               }
             },
             "inWorkbook": true,
-            "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical PEEL paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
+            "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical PEEL paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4.",
+            "workbook_badge": "In Printed Workbook • Page 7"
           },
           {
             "qCode": "3(a)",
             "tariff": "8 marks",
             "type": "utility_8m",
             "marks": 8,
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Pages 16–17",
+            "inWorkbook": false,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the challenges facing the Weimar Republic in the years 1919–1923? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "sources": [
               {
@@ -3139,8 +3194,7 @@ const unitData = {
             "tariff": "4 marks",
             "type": "interp_diff_4m",
             "marks": 4,
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 17",
+            "inWorkbook": false,
             "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about the challenges facing the Weimar Republic in the years 1919–1923. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
             "interpretations": [
               {
@@ -3214,8 +3268,7 @@ const unitData = {
             "tariff": "4 marks",
             "type": "interp_why_4m",
             "marks": 4,
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 18",
+            "inWorkbook": false,
             "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the challenges facing the Weimar Republic in the years 1919–1923. You may use Sources B and C to help explain your answer. [4 marks]",
             "interpretations": [
               {
@@ -3329,8 +3382,7 @@ const unitData = {
             "tariff": "16 marks (+4 SPaG)",
             "type": "verdict_16m",
             "marks": 16,
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Pages 18–19",
+            "inWorkbook": false,
             "question": "Question 3(d): How far do you agree with Interpretation 2 about the challenges facing the Weimar Republic in the years 1919–1923? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
             "interpretations": [
               {
@@ -3819,7 +3871,7 @@ const unitData = {
           "question_type": "Cross-Referencing",
           "model_answer": "Positioning guns atop the Brandenburg Gate turned the proud symbol of Prussian kings into a Spartacist fortress overlooking central Berlin. That visible takeover explains why Ebert and Noske felt regular police had lost control and called in right-wing Freikorps units.",
           "teacher_notes": {
-            "source_context": "In January 1919, 100,000 revolutionary workers and Spartacists revolted in Berlin, seizing newspaper offices before Defence Minister Gustav Noske deployed right-wing Freikorps brigades to crush the rebellion with extreme violence. **Hinge Question:** Why did crushing the Spartacists with Freikorps soldiers poison relations between Germany’s two largest working-class parties—the SPD and KPD—for the rest of the Republic?",
+            "source_context": "In January 1919, 100,000 revolutionary workers and Spartacists revolted in Berlin, seizing newspaper offices before Defence Minister Gustav Noske deployed right-wing Freikorps brigades to crush the rebellion with extreme violence. **Class Discussion:** Why did crushing the Spartacists with Freikorps soldiers poison relations between Germany’s two largest working-class parties—the SPD and KPD—for the rest of the Republic?",
             "hinge_question": "Why did crushing the Spartacists with Freikorps soldiers poison relations between Germany’s two largest working-class parties—the SPD and KPD—for the rest of the Republic?"
           },
           "type": "visual",
@@ -3846,7 +3898,7 @@ const unitData = {
           "question_type": "Propaganda & Motive",
           "model_answer": "Showing an undefeated soldier struck down by a masked socialist shifted blame away from the Imperial High Command onto the \"November Criminals\" who signed the Armistice. Turning complex military exhaustion into a vivid crime scene made democratic politicians permanent targets of nationalist hatred.",
           "teacher_notes": {
-            "source_context": "Right-wing propaganda postcard depicting the Dolchstoßlegende in 1919, scapegoating republican politicians as \"November Criminals\" who allegedly betrayed the undefeated imperial army. **Hinge Question:** Why did ordinary Germans find the \"Stab in the Back\" myth easier to believe in 1919–1924 than admitting the German army had been beaten on the Western Front?",
+            "source_context": "Right-wing propaganda postcard depicting the Dolchstoßlegende in 1919, scapegoating republican politicians as \"November Criminals\" who allegedly betrayed the undefeated imperial army. **Class Discussion:** Why did ordinary Germans find the \"Stab in the Back\" myth easier to believe in 1919–1924 than admitting the German army had been beaten on the Western Front?",
             "hinge_question": "Why did ordinary Germans find the \"Stab in the Back\" myth easier to believe in 1919–1924 than admitting the German army had been beaten on the Western Front?"
           },
           "type": "visual",
@@ -3874,7 +3926,7 @@ const unitData = {
           "question_type": "Source Inference",
           "model_answer": "The Freikorps resting openly with heavy machine guns in the heart of the government quarter shows the regular Reichswehr army stood aside rather than defending Ebert’s cabinet. Because the state lacked loyal soldiers, only a nationwide workers’ general strike forced Wolfgang Kapp out.",
           "teacher_notes": {
-            "source_context": "In March 1920, when the government attempted to disband the Ehrhardt Naval Brigade under Versailles military limits, 5,000 armed Freikorps troops marched on Berlin to install Wolfgang Kapp as dictator. **Hinge Question:** When General von Seeckt declared that \"Reichswehr does not fire on Reichswehr\", what dangerous precedent did he set for future extremist plots?",
+            "source_context": "In March 1920, when the government attempted to disband the Ehrhardt Naval Brigade under Versailles military limits, 5,000 armed Freikorps troops marched on Berlin to install Wolfgang Kapp as dictator. **Class Discussion:** When General von Seeckt declared that \"Reichswehr does not fire on Reichswehr\", what dangerous precedent did he set for future extremist plots?",
             "hinge_question": "When General von Seeckt declared that \"Reichswehr does not fire on Reichswehr\", what dangerous precedent did he set for future extremist plots?"
           },
           "type": "visual",
@@ -3901,7 +3953,7 @@ const unitData = {
           "question_type": "Reliability & Provenance",
           "model_answer": "Speaking hours after losing a close Jewish cabinet colleague, Wirth authentically captures democratic shock at over 350 political murders by groups like Organisation Consul. At the same time, delivering an urgent Reichstag tribute led him to demand \"iron severity\" against right-wing leagues despite conservative courts treating assassins leniently.",
           "teacher_notes": {
-            "source_context": "Following the assassination of Jewish Foreign Minister Walther Rathenau by ultra-nationalist Organisation Consul gunmen on 24 June 1922, Chancellor Wirth delivered an impassioned parliamentary address denouncing right-wing political murder. **Hinge Question:** Why did Weimar judges punish left-wing rebels with harsh prison or death sentences while handing light sentences to right-wing political assassins?",
+            "source_context": "Following the assassination of Jewish Foreign Minister Walther Rathenau by ultra-nationalist Organisation Consul gunmen on 24 June 1922, Chancellor Wirth delivered an impassioned parliamentary address denouncing right-wing political murder. **Class Discussion:** Why did Weimar judges punish left-wing rebels with harsh prison or death sentences while handing light sentences to right-wing political assassins?",
             "hinge_question": "Why did Weimar judges punish left-wing rebels with harsh prison or death sentences while handing light sentences to right-wing political assassins?"
           },
           "text": "A state without law is a state in decay. When political assassination becomes a weapon of party conflict, the existence of the nation is at stake. The terror of secret leagues must be smashed with iron severity. We cannot look on while political fanatics shoot down our finest statesmen in broad daylight. Let there be no ambiguity: there stands the enemy who drips poison into our national wounds. There stands the enemy—and there is no doubt about it: this enemy stands on the right!",
@@ -3930,7 +3982,7 @@ const unitData = {
           "question_type": "Cause & Consequence",
           "model_answer": "Prices doubled so fast during passive resistance in the Ruhr that engraving fresh plates took longer than money held its value, forcing printers to stamp billion-mark figures onto existing notes. Stripping colour from the reverse saved ink and paper as banknotes became worth less than firewood.",
           "teacher_notes": {
-            "source_context": "During the 1923 hyperinflation triggered by passive resistance in the Ruhr, the Reichsbank printed astronomical banknote denominations with blank backs to save ink and paper. **Hinge Question:** Why did hyperinflation leave middle-class savers and pensioners feeling permanently betrayed by the Republic even after the currency stabilised in 1924?",
+            "source_context": "During the 1923 hyperinflation triggered by passive resistance in the Ruhr, the Reichsbank printed astronomical banknote denominations with blank backs to save ink and paper. **Class Discussion:** Why did hyperinflation leave middle-class savers and pensioners feeling permanently betrayed by the Republic even after the currency stabilised in 1924?",
             "hinge_question": "Why did hyperinflation leave middle-class savers and pensioners feeling permanently betrayed by the Republic even after the currency stabilised in 1924?"
           },
           "type": "visual",
@@ -4231,11 +4283,11 @@ const unitData = {
           }
         ],
         "source_context": {
-          "Source A": "In November 1923, Stresemann and Schacht ended hyperinflation by introducing the Rentenmark, backed by national land and industrial assets, fixing the exchange rate at 1 Rentenmark to 1 trillion paper marks. **Hinge Question:** If a currency's real power depends on public trust rather than what is printed on the note, why did Stresemann also have to end passive resistance in the Ruhr before the Rentenmark could succeed?",
-          "Source B": "The Dawes Plan of 1924 reorganised German reparations payments and provided an initial loan of 800 million gold marks funded heavily by Wall Street bankers, triggering an unprecedented industrial boom. **Hinge Question:** If you were a German factory worker or nationalist reading 'TOTAL ISSUE IN UNITED STATES OF AMERICA' on an official Reich bond in 1924, would this loan make you feel relieved or resentful?",
-          "Source C": "In September 1925, Foreign Minister Gustav Stresemann was preparing to negotiate the Locarno Treaties with Britain and France, pursuing his policy of \"fulfilment\" while reassuring conservative monarchists that he had not abandoned German nationalist ambitions. **Hinge Question:** Does Source C prove that Stresemann was a cynical nationalist pretending to be a European peacemaker, or a realistic statesman protecting Germany's vital national interests?",
-          "Source D": "Following the 1925 Locarno Treaties, Germany was formally admitted to the League of Nations in September 1926 as a permanent Council member, restoring its status as an equal great power. **Hinge Question:** Why did conservative nationalists inside Germany still attack League of Nations membership as a humiliation even though it restored Germany as a permanent great power?",
-          "Source E": "In 1929, the Young Plan reduced total German reparations from £6.6 billion to £2 billion payable over 59 years, but media baron Alfred Hugenberg and Adolf Hitler launched a vicious campaign branding it the \"enslavement of future generations\". **Hinge Question:** How did joining media baron Alfred Hugenberg's 1929 referendum campaign behind posters like Source E hand Adolf Hitler nationwide mainstream respectability?"
+          "Source A": "In November 1923, Stresemann and Schacht ended hyperinflation by introducing the Rentenmark, backed by national land and industrial assets, fixing the exchange rate at 1 Rentenmark to 1 trillion paper marks. **Class Discussion:** If a currency's real power depends on public trust rather than what is printed on the note, why did Stresemann also have to end passive resistance in the Ruhr before the Rentenmark could succeed?",
+          "Source B": "The Dawes Plan of 1924 reorganised German reparations payments and provided an initial loan of 800 million gold marks funded heavily by Wall Street bankers, triggering an unprecedented industrial boom. **Class Discussion:** If you were a German factory worker or nationalist reading 'TOTAL ISSUE IN UNITED STATES OF AMERICA' on an official Reich bond in 1924, would this loan make you feel relieved or resentful?",
+          "Source C": "In September 1925, Foreign Minister Gustav Stresemann was preparing to negotiate the Locarno Treaties with Britain and France, pursuing his policy of \"fulfilment\" while reassuring conservative monarchists that he had not abandoned German nationalist ambitions. **Class Discussion:** Does Source C prove that Stresemann was a cynical nationalist pretending to be a European peacemaker, or a realistic statesman protecting Germany's vital national interests?",
+          "Source D": "Following the 1925 Locarno Treaties, Germany was formally admitted to the League of Nations in September 1926 as a permanent Council member, restoring its status as an equal great power. **Class Discussion:** Why did conservative nationalists inside Germany still attack League of Nations membership as a humiliation even though it restored Germany as a permanent great power?",
+          "Source E": "In 1929, the Young Plan reduced total German reparations from £6.6 billion to £2 billion payable over 59 years, but media baron Alfred Hugenberg and Adolf Hitler launched a vicious campaign branding it the \"enslavement of future generations\". **Class Discussion:** How did joining media baron Alfred Hugenberg's 1929 referendum campaign behind posters like Source E hand Adolf Hitler nationwide mainstream respectability?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -4520,7 +4572,7 @@ const unitData = {
               "question_type": "Author’s Purpose",
               "model_answer": "Because hyperinflation had shattered faith in paper money and Germany lacked gold reserves, tying the temporary Rentenmark to real land and factories persuaded sceptical citizens and businesses to trust the currency again. Announcing that printing worthless paper marks had 'ceased immediately' reinforced that psychological reset.",
               "teacher_notes": {
-                "source_context": "In November 1923, Stresemann and Schacht ended hyperinflation by introducing the Rentenmark, backed by national land and industrial assets, fixing the exchange rate at 1 Rentenmark to 1 trillion paper marks. **Hinge Question:** If a currency's real power depends on public trust rather than what is printed on the note, why did Stresemann also have to end passive resistance in the Ruhr before the Rentenmark could succeed?",
+                "source_context": "In November 1923, Stresemann and Schacht ended hyperinflation by introducing the Rentenmark, backed by national land and industrial assets, fixing the exchange rate at 1 Rentenmark to 1 trillion paper marks. **Class Discussion:** If a currency's real power depends on public trust rather than what is printed on the note, why did Stresemann also have to end passive resistance in the Ruhr before the Rentenmark could succeed?",
                 "hinge_question": "If a currency's real power depends on public trust rather than what is printed on the note, why did Stresemann also have to end passive resistance in the Ruhr before the Rentenmark could succeed?"
               },
               "text": "To rescue the German economy from total collapse and restore public faith in our currency, the government has established the Rentenbank. The new Rentenmark is backed not by worthless paper, but by a legal mortgage on the agricultural and industrial wealth of the nation. The printing of trillions of worthless paper marks has ceased immediately. The exchange rate is permanently fixed at one Rentenmark to one trillion old paper marks.",
@@ -4581,7 +4633,7 @@ const unitData = {
               "question_type": "Source Inference",
               "model_answer": "After hyperinflation destroyed foreign confidence in German money, Wall Street bankers would only fund the Dawes Loan if the Reich guaranteed high 7% interest repaid in US gold coin and countersigned by American banks like Bankers Trust. That bilingual promise rebuilt German industry rapidly, yet left Weimar's recovery exposed to foreign lenders.",
               "teacher_notes": {
-                "source_context": "The Dawes Plan of 1924 reorganised German reparations payments and provided an initial loan of 800 million gold marks funded heavily by Wall Street bankers, triggering an unprecedented industrial boom. **Hinge Question:** If you were a German factory worker or nationalist reading 'TOTAL ISSUE IN UNITED STATES OF AMERICA' on an official Reich bond in 1924, would this loan make you feel relieved or resentful?",
+                "source_context": "The Dawes Plan of 1924 reorganised German reparations payments and provided an initial loan of 800 million gold marks funded heavily by Wall Street bankers, triggering an unprecedented industrial boom. **Class Discussion:** If you were a German factory worker or nationalist reading 'TOTAL ISSUE IN UNITED STATES OF AMERICA' on an official Reich bond in 1924, would this loan make you feel relieved or resentful?",
                 "hinge_question": "If you were a German factory worker or nationalist reading 'TOTAL ISSUE IN UNITED STATES OF AMERICA' on an official Reich bond in 1924, would this loan make you feel relieved or resentful?"
               },
               "type": "visual",
@@ -4655,7 +4707,7 @@ const unitData = {
               "question_type": "Reliability & Provenance",
               "model_answer": "Because it was a confidential letter rather than a public speech, Stresemann spoke candidly about using peaceful diplomacy to end Rhineland occupation and eventually recover Danzig and the Polish Corridor. Yet writing to a monarchist heir gave him every reason to sound more fiercely nationalist than he was in order to disarm right-wing opposition before Locarno.",
               "teacher_notes": {
-                "source_context": "In September 1925, Foreign Minister Gustav Stresemann was preparing to negotiate the Locarno Treaties with Britain and France, pursuing his policy of \"fulfilment\" while reassuring conservative monarchists that he had not abandoned German nationalist ambitions. **Hinge Question:** Does Source C prove that Stresemann was a cynical nationalist pretending to be a European peacemaker, or a realistic statesman protecting Germany's vital national interests?",
+                "source_context": "In September 1925, Foreign Minister Gustav Stresemann was preparing to negotiate the Locarno Treaties with Britain and France, pursuing his policy of \"fulfilment\" while reassuring conservative monarchists that he had not abandoned German nationalist ambitions. **Class Discussion:** Does Source C prove that Stresemann was a cynical nationalist pretending to be a European peacemaker, or a realistic statesman protecting Germany's vital national interests?",
                 "hinge_question": "Does Source C prove that Stresemann was a cynical nationalist pretending to be a European peacemaker, or a realistic statesman protecting Germany's vital national interests?"
               },
               "question": "Stresemann wrote Source C privately to the exiled Crown Prince Wilhelm, promising to revise eastern borders and 'get the strangler off our throat' through 'finesse'. Why does this provenance make the letter both unusually revealing and tricky to take at face value?",
@@ -4781,7 +4833,7 @@ const unitData = {
               "question_type": "Cross-Referencing",
               "model_answer": "Addressing the League of Nations Assembly in 1926, Stresemann had to convince Britain, France, and former enemies that Germany was a trustworthy equal partner deserving Rhineland evacuation and permanent Council status. Privately to Crown Prince Wilhelm in 1925, he framed the very same treaties as patient 'finesse' to win back lost ground without war.",
               "teacher_notes": {
-                "source_context": "Following the 1925 Locarno Treaties, Germany was formally admitted to the League of Nations in September 1926 as a permanent Council member, restoring its status as an equal great power. **Hinge Question:** Why did conservative nationalists inside Germany still attack League of Nations membership as a humiliation even though it restored Germany as a permanent great power?",
+                "source_context": "Following the 1925 Locarno Treaties, Germany was formally admitted to the League of Nations in September 1926 as a permanent Council member, restoring its status as an equal great power. **Class Discussion:** Why did conservative nationalists inside Germany still attack League of Nations membership as a humiliation even though it restored Germany as a permanent great power?",
                 "hinge_question": "Why did conservative nationalists inside Germany still attack League of Nations membership as a humiliation even though it restored Germany as a permanent great power?"
               },
               "text": "The German nation enters the League of Nations with the firm determination to serve the cause of international peace. The terrible lessons of the world conflict must teach all peoples that lasting security cannot be won by military force or national isolation, but solely through mutual respect, arbitration, and economic cooperation. Germany brings to this great council of nations its earnest desire for peaceful reconciliation and European reconstruction.",
@@ -4828,7 +4880,7 @@ const unitData = {
               "question_type": "Propaganda & Motive",
               "model_answer": "Turning a technical debt schedule into a stark portrait of an innocent German child condemned to pay foreign 'tribute' until 1988 provoked emotional outrage against Stresemann's diplomacy. That moral framing disguised the fact that the Young Plan actually cut total reparations from £6.6 billion to £2 billion.",
               "teacher_notes": {
-                "source_context": "In 1929, the Young Plan reduced total German reparations from £6.6 billion to £2 billion payable over 59 years, but media baron Alfred Hugenberg and Adolf Hitler launched a vicious campaign branding it the \"enslavement of future generations\". **Hinge Question:** How did joining media baron Alfred Hugenberg's 1929 referendum campaign behind posters like Source E hand Adolf Hitler nationwide mainstream respectability?",
+                "source_context": "In 1929, the Young Plan reduced total German reparations from £6.6 billion to £2 billion payable over 59 years, but media baron Alfred Hugenberg and Adolf Hitler launched a vicious campaign branding it the \"enslavement of future generations\". **Class Discussion:** How did joining media baron Alfred Hugenberg's 1929 referendum campaign behind posters like Source E hand Adolf Hitler nationwide mainstream respectability?",
                 "hinge_question": "How did joining media baron Alfred Hugenberg's 1929 referendum campaign behind posters like Source E hand Adolf Hitler nationwide mainstream respectability?"
               },
               "type": "visual",
@@ -5190,7 +5242,7 @@ const unitData = {
                 "verdict": "AO3 (4 marks). Full marks awarded. Two distinct, valid inferences addressing the exact question focus, each supported by an exact verbatim quotation from the source."
               }
             },
-            "inWorkbook": true,
+            "inWorkbook": false,
             "examiner_tip": "Q1 Inference (4m): Make two distinct inferences backed by specific quotes or visual details from the source. Do NOT merely paraphrase the source, and do NOT include outside contextual knowledge (own knowledge earns 0 marks on Q1)."
           },
           {
@@ -5265,7 +5317,7 @@ const unitData = {
                 "verdict": "AO1/AO2 (12 marks). Level 4 top (~236 words). Three analytical paragraphs, each ending with the explicit causal link formula directly answering the question stem."
               }
             },
-            "inWorkbook": true,
+            "inWorkbook": false,
             "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical PEEL paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
           },
           {
@@ -5331,7 +5383,25 @@ const unitData = {
                 "verdict": "AO3 Level 3 Top (8 marks). Balanced, sustained evaluation of both Sources B and C integrating precise source details, contextual own knowledge, and bespoke Nature/Origin/Purpose analysis tailored to the enquiry."
               }
             },
-            "inWorkbook": false
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9 (Source Utility Lab)",
+            "sources": [
+              {
+                "id": "weimar_l3_source_b",
+                "letter": "B",
+                "title": "Source B: A $1,000 German External Loan (Dawes Loan) Gold Bond Certificate (October 1924)",
+                "image": "/images/weimar_dawes_bond_1924.jpg",
+                "provenance": "German External Loan 1924 (Dawes Plan), Federal Reserve Bank of New York / Bundesarchiv Numismatic Archives.",
+                "content": "Official 7% Gold Bond certificate for $1,000 issued by the German government under the Dawes Plan, floated by J.P. Morgan & Co. in New York to finance German economic recovery."
+              },
+              {
+                "id": "weimar_l3_source_c",
+                "letter": "C",
+                "title": "Source C: Gustav Stresemann's Confidential Letter to the Former Crown Prince Wilhelm (7 September 1925)",
+                "provenance": "From a confidential letter sent by Foreign Minister Gustav Stresemann to the exiled Crown Prince Wilhelm, outlining his diplomatic strategy, 7 September 1925.",
+                "content": "German foreign policy must for the foreseeable future pursue three great objectives. First, the solution of the reparations burden in a tolerable manner and the maintenance of peace. Second, the protection of ten million Germans living under foreign rule in ceded territories. Third, the adjustment of our eastern frontiers: the recovery of Danzig and the Polish Corridor, and a revision of the frontier in Upper Silesia. In the background stands the eventual union with German Austria. But the principal thing is the liberation of our soil from foreign military occupation. We must first get the strangler off our throat. For this reason, German diplomacy must at present proceed with finesse and avoid catastrophic military confrontations."
+              }
+            ]
           }
         ],
         "stimulus": [
@@ -5694,7 +5764,7 @@ const unitData = {
           "question_type": "Author’s Purpose",
           "model_answer": "Because hyperinflation had shattered faith in paper money and Germany lacked gold reserves, tying the temporary Rentenmark to real land and factories persuaded sceptical citizens and businesses to trust the currency again. Announcing that printing worthless paper marks had 'ceased immediately' reinforced that psychological reset.",
           "teacher_notes": {
-            "source_context": "In November 1923, Stresemann and Schacht ended hyperinflation by introducing the Rentenmark, backed by national land and industrial assets, fixing the exchange rate at 1 Rentenmark to 1 trillion paper marks. **Hinge Question:** If a currency's real power depends on public trust rather than what is printed on the note, why did Stresemann also have to end passive resistance in the Ruhr before the Rentenmark could succeed?",
+            "source_context": "In November 1923, Stresemann and Schacht ended hyperinflation by introducing the Rentenmark, backed by national land and industrial assets, fixing the exchange rate at 1 Rentenmark to 1 trillion paper marks. **Class Discussion:** If a currency's real power depends on public trust rather than what is printed on the note, why did Stresemann also have to end passive resistance in the Ruhr before the Rentenmark could succeed?",
             "hinge_question": "If a currency's real power depends on public trust rather than what is printed on the note, why did Stresemann also have to end passive resistance in the Ruhr before the Rentenmark could succeed?"
           },
           "text": "To rescue the German economy from total collapse and restore public faith in our currency, the government has established the Rentenbank. The new Rentenmark is backed not by worthless paper, but by a legal mortgage on the agricultural and industrial wealth of the nation. The printing of trillions of worthless paper marks has ceased immediately. The exchange rate is permanently fixed at one Rentenmark to one trillion old paper marks.",
@@ -5723,7 +5793,7 @@ const unitData = {
           "question_type": "Source Inference",
           "model_answer": "After hyperinflation destroyed foreign confidence in German money, Wall Street bankers would only fund the Dawes Loan if the Reich guaranteed high 7% interest repaid in US gold coin and countersigned by American banks like Bankers Trust. That bilingual promise rebuilt German industry rapidly, yet left Weimar's recovery exposed to foreign lenders.",
           "teacher_notes": {
-            "source_context": "The Dawes Plan of 1924 reorganised German reparations payments and provided an initial loan of 800 million gold marks funded heavily by Wall Street bankers, triggering an unprecedented industrial boom. **Hinge Question:** If you were a German factory worker or nationalist reading 'TOTAL ISSUE IN UNITED STATES OF AMERICA' on an official Reich bond in 1924, would this loan make you feel relieved or resentful?",
+            "source_context": "The Dawes Plan of 1924 reorganised German reparations payments and provided an initial loan of 800 million gold marks funded heavily by Wall Street bankers, triggering an unprecedented industrial boom. **Class Discussion:** If you were a German factory worker or nationalist reading 'TOTAL ISSUE IN UNITED STATES OF AMERICA' on an official Reich bond in 1924, would this loan make you feel relieved or resentful?",
             "hinge_question": "If you were a German factory worker or nationalist reading 'TOTAL ISSUE IN UNITED STATES OF AMERICA' on an official Reich bond in 1924, would this loan make you feel relieved or resentful?"
           },
           "type": "visual",
@@ -5750,7 +5820,7 @@ const unitData = {
           "question_type": "Reliability & Provenance",
           "model_answer": "Because it was a confidential letter rather than a public speech, Stresemann spoke candidly about using peaceful diplomacy to end Rhineland occupation and eventually recover Danzig and the Polish Corridor. Yet writing to a monarchist heir gave him every reason to sound more fiercely nationalist than he was in order to disarm right-wing opposition before Locarno.",
           "teacher_notes": {
-            "source_context": "In September 1925, Foreign Minister Gustav Stresemann was preparing to negotiate the Locarno Treaties with Britain and France, pursuing his policy of \"fulfilment\" while reassuring conservative monarchists that he had not abandoned German nationalist ambitions. **Hinge Question:** Does Source C prove that Stresemann was a cynical nationalist pretending to be a European peacemaker, or a realistic statesman protecting Germany's vital national interests?",
+            "source_context": "In September 1925, Foreign Minister Gustav Stresemann was preparing to negotiate the Locarno Treaties with Britain and France, pursuing his policy of \"fulfilment\" while reassuring conservative monarchists that he had not abandoned German nationalist ambitions. **Class Discussion:** Does Source C prove that Stresemann was a cynical nationalist pretending to be a European peacemaker, or a realistic statesman protecting Germany's vital national interests?",
             "hinge_question": "Does Source C prove that Stresemann was a cynical nationalist pretending to be a European peacemaker, or a realistic statesman protecting Germany's vital national interests?"
           },
           "question": "Stresemann wrote Source C privately to the exiled Crown Prince Wilhelm, promising to revise eastern borders and 'get the strangler off our throat' through 'finesse'. Why does this provenance make the letter both unusually revealing and tricky to take at face value?",
@@ -5777,7 +5847,7 @@ const unitData = {
           "question_type": "Cross-Referencing",
           "model_answer": "Addressing the League of Nations Assembly in 1926, Stresemann had to convince Britain, France, and former enemies that Germany was a trustworthy equal partner deserving Rhineland evacuation and permanent Council status. Privately to Crown Prince Wilhelm in 1925, he framed the very same treaties as patient 'finesse' to win back lost ground without war.",
           "teacher_notes": {
-            "source_context": "Following the 1925 Locarno Treaties, Germany was formally admitted to the League of Nations in September 1926 as a permanent Council member, restoring its status as an equal great power. **Hinge Question:** Why did conservative nationalists inside Germany still attack League of Nations membership as a humiliation even though it restored Germany as a permanent great power?",
+            "source_context": "Following the 1925 Locarno Treaties, Germany was formally admitted to the League of Nations in September 1926 as a permanent Council member, restoring its status as an equal great power. **Class Discussion:** Why did conservative nationalists inside Germany still attack League of Nations membership as a humiliation even though it restored Germany as a permanent great power?",
             "hinge_question": "Why did conservative nationalists inside Germany still attack League of Nations membership as a humiliation even though it restored Germany as a permanent great power?"
           },
           "text": "The German nation enters the League of Nations with the firm determination to serve the cause of international peace. The terrible lessons of the world conflict must teach all peoples that lasting security cannot be won by military force or national isolation, but solely through mutual respect, arbitration, and economic cooperation. Germany brings to this great council of nations its earnest desire for peaceful reconciliation and European reconstruction.",
@@ -5806,7 +5876,7 @@ const unitData = {
           "question_type": "Propaganda & Motive",
           "model_answer": "Turning a technical debt schedule into a stark portrait of an innocent German child condemned to pay foreign 'tribute' until 1988 provoked emotional outrage against Stresemann's diplomacy. That moral framing disguised the fact that the Young Plan actually cut total reparations from £6.6 billion to £2 billion.",
           "teacher_notes": {
-            "source_context": "In 1929, the Young Plan reduced total German reparations from £6.6 billion to £2 billion payable over 59 years, but media baron Alfred Hugenberg and Adolf Hitler launched a vicious campaign branding it the \"enslavement of future generations\". **Hinge Question:** How did joining media baron Alfred Hugenberg's 1929 referendum campaign behind posters like Source E hand Adolf Hitler nationwide mainstream respectability?",
+            "source_context": "In 1929, the Young Plan reduced total German reparations from £6.6 billion to £2 billion payable over 59 years, but media baron Alfred Hugenberg and Adolf Hitler launched a vicious campaign branding it the \"enslavement of future generations\". **Class Discussion:** How did joining media baron Alfred Hugenberg's 1929 referendum campaign behind posters like Source E hand Adolf Hitler nationwide mainstream respectability?",
             "hinge_question": "How did joining media baron Alfred Hugenberg's 1929 referendum campaign behind posters like Source E hand Adolf Hitler nationwide mainstream respectability?"
           },
           "type": "visual",
@@ -6055,11 +6125,11 @@ const unitData = {
           }
         ],
         "source_context": {
-          "Source A": "Under Article 155 of the Constitution, the Weimar Republic committed to providing healthy housing for all citizens; between 1924 and 1931, over two million new homes were built with municipal subsidies and progressive architecture. **Hinge Question:** If progressive housing estates improved thousands of urban lives, why did rural Germans and small-town conservatives still feel alienated by Weimar’s city culture?",
-          "Source B": "During the 1920s, the Weimar Republic granted women universal suffrage and constitutional equality, leading to the cultural phenomenon of the \"New Woman\" (Neue Frau), although economic disparity and traditional social prejudice remained pervasive. **Hinge Question:** Why did the visibility of independent young women in Berlin cafés trigger such fierce hostility from right-wing parties and churches?",
-          "Source C": "In the 1920s, the Bauhaus school under Walter Gropius pioneered modernist architecture and industrial design, emphasising functionalism, affordable materials, and social utility. **Hinge Question:** Why did right-wing critics attack flat roofs, glass walls, and modernist art as \"un-German\" and \"Cultural Bolshevism\" rather than simply a matter of taste?",
-          "Source D": "Painted in 1920 by frontline veteran Otto Dix, The Skat Players used grotesque realism to expose the physical wreckage of the First World War, criticising a society eager to forget its 1.5 million disabled veterans. **Hinge Question:** Why did artworks like The Skat Players shock comfortable Weimar citizens who wanted the \"Golden Twenties\" to move on from the First World War?",
-          "Source E": "Throughout the late 1920s, conservative and nationalist parties like the DNVP capitalised on deep moral unease outside Berlin, attacking Weimar modernism as degenerate and promising a return to traditional Prussian Christian values. **Hinge Question:** How did respectable conservative parties like Hugenberg’s DNVP legitimise antisemitic conspiracy theories well before Hitler entered government?"
+          "Source A": "Under Article 155 of the Constitution, the Weimar Republic committed to providing healthy housing for all citizens; between 1924 and 1931, over two million new homes were built with municipal subsidies and progressive architecture. **Class Discussion:** If progressive housing estates improved thousands of urban lives, why did rural Germans and small-town conservatives still feel alienated by Weimar’s city culture?",
+          "Source B": "During the 1920s, the Weimar Republic granted women universal suffrage and constitutional equality, leading to the cultural phenomenon of the \"New Woman\" (Neue Frau), although economic disparity and traditional social prejudice remained pervasive. **Class Discussion:** Why did the visibility of independent young women in Berlin cafés trigger such fierce hostility from right-wing parties and churches?",
+          "Source C": "In the 1920s, the Bauhaus school under Walter Gropius pioneered modernist architecture and industrial design, emphasising functionalism, affordable materials, and social utility. **Class Discussion:** Why did right-wing critics attack flat roofs, glass walls, and modernist art as \"un-German\" and \"Cultural Bolshevism\" rather than simply a matter of taste?",
+          "Source D": "Painted in 1920 by frontline veteran Otto Dix, The Skat Players used grotesque realism to expose the physical wreckage of the First World War, criticising a society eager to forget its 1.5 million disabled veterans. **Class Discussion:** Why did artworks like The Skat Players shock comfortable Weimar citizens who wanted the \"Golden Twenties\" to move on from the First World War?",
+          "Source E": "Throughout the late 1920s, conservative and nationalist parties like the DNVP capitalised on deep moral unease outside Berlin, attacking Weimar modernism as degenerate and promising a return to traditional Prussian Christian values. **Class Discussion:** How did respectable conservative parties like Hugenberg’s DNVP legitimise antisemitic conspiracy theories well before Hitler entered government?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -6382,7 +6452,7 @@ const unitData = {
               "question_type": "Source Inference",
               "model_answer": "Replacing cramped, airless nineteenth-century courtyards with curved white flats, balconies, and shared parkland reflects a deliberate welfare pledge to give ordinary workers sunlight, fresh air, and dignity. Subsidised municipal estates showed democratic local councils investing directly in living standards.",
               "teacher_notes": {
-                "source_context": "Under Article 155 of the Constitution, the Weimar Republic committed to providing healthy housing for all citizens; between 1924 and 1931, over two million new homes were built with municipal subsidies and progressive architecture. **Hinge Question:** If progressive housing estates improved thousands of urban lives, why did rural Germans and small-town conservatives still feel alienated by Weimar’s city culture?",
+                "source_context": "Under Article 155 of the Constitution, the Weimar Republic committed to providing healthy housing for all citizens; between 1924 and 1931, over two million new homes were built with municipal subsidies and progressive architecture. **Class Discussion:** If progressive housing estates improved thousands of urban lives, why did rural Germans and small-town conservatives still feel alienated by Weimar’s city culture?",
                 "hinge_question": "If progressive housing estates improved thousands of urban lives, why did rural Germans and small-town conservatives still feel alienated by Weimar’s city culture?"
               },
               "type": "visual",
@@ -6426,7 +6496,7 @@ const unitData = {
               "question_type": "Reliability & Provenance",
               "model_answer": "Writing from inside Weimar urban life, Rühle-Gerstel celebrates real breakthroughs—voting rights and independent white-collar pay as typists or teachers—without swallowing glossy advertising myths. Her socialist lens also highlights how low female wages and domestic housework left many women doubly burdened.",
               "teacher_notes": {
-                "source_context": "During the 1920s, the Weimar Republic granted women universal suffrage and constitutional equality, leading to the cultural phenomenon of the \"New Woman\" (Neue Frau), although economic disparity and traditional social prejudice remained pervasive. **Hinge Question:** Why did the visibility of independent young women in Berlin cafés trigger such fierce hostility from right-wing parties and churches?",
+                "source_context": "During the 1920s, the Weimar Republic granted women universal suffrage and constitutional equality, leading to the cultural phenomenon of the \"New Woman\" (Neue Frau), although economic disparity and traditional social prejudice remained pervasive. **Class Discussion:** Why did the visibility of independent young women in Berlin cafés trigger such fierce hostility from right-wing parties and churches?",
                 "hinge_question": "Why did the visibility of independent young women in Berlin cafés trigger such fierce hostility from right-wing parties and churches?"
               },
               "question": "Socialist writer Alice Rühle-Gerstel described the 1927 \"New Woman\" (Source B) with bobbed hair, office wages, and Article 109 equality, yet also wrote about women’s everyday exhaustion. Why is an independent female sociologist writing in 1927 a sharper witness than either conservative moralists or upbeat fashion magazines?",
@@ -6471,7 +6541,7 @@ const unitData = {
               "question_type": "Author’s Purpose",
               "model_answer": "Rejecting heavy imperial ornamentation in favour of light-filled, mass-produced steel and glass aligned design with a modern democratic republic rather than Kaiser Wilhelm II’s aristocratic empire. Functional beauty aimed to make healthy buildings and everyday objects affordable for ordinary citizens.",
               "teacher_notes": {
-                "source_context": "In the 1920s, the Bauhaus school under Walter Gropius pioneered modernist architecture and industrial design, emphasising functionalism, affordable materials, and social utility. **Hinge Question:** Why did right-wing critics attack flat roofs, glass walls, and modernist art as \"un-German\" and \"Cultural Bolshevism\" rather than simply a matter of taste?",
+                "source_context": "In the 1920s, the Bauhaus school under Walter Gropius pioneered modernist architecture and industrial design, emphasising functionalism, affordable materials, and social utility. **Class Discussion:** Why did right-wing critics attack flat roofs, glass walls, and modernist art as \"un-German\" and \"Cultural Bolshevism\" rather than simply a matter of taste?",
                 "hinge_question": "Why did right-wing critics attack flat roofs, glass walls, and modernist art as \"un-German\" and \"Cultural Bolshevism\" rather than simply a matter of taste?"
               },
               "text": "Modern architecture must discard the useless ornamental clutter of imperial palaces. The building of the future must be functional, healthy, and accessible to the mass of the people. Through clean lines, steel frames, reinforced concrete, and vast glass surfaces, we create spaces filled with light and air. Architecture is not an aristocratic luxury; it is the servant of everyday modern life and human dignity.",
@@ -6518,7 +6588,7 @@ const unitData = {
               "question_type": "Cultural Critique",
               "model_answer": "Combining grotesque mechanical limbs and war-torn faces with a pinned Iron Cross and everyday newspapers mocks patriotic propaganda that glorified sacrifice while ignoring 1.5 million disabled veterans. The jagged Dada collage mirrors a society physically and mentally shattered by total war.",
               "teacher_notes": {
-                "source_context": "Painted in 1920 by frontline veteran Otto Dix, The Skat Players used grotesque realism to expose the physical wreckage of the First World War, criticising a society eager to forget its 1.5 million disabled veterans. **Hinge Question:** Why did artworks like The Skat Players shock comfortable Weimar citizens who wanted the \"Golden Twenties\" to move on from the First World War?",
+                "source_context": "Painted in 1920 by frontline veteran Otto Dix, The Skat Players used grotesque realism to expose the physical wreckage of the First World War, criticising a society eager to forget its 1.5 million disabled veterans. **Class Discussion:** Why did artworks like The Skat Players shock comfortable Weimar citizens who wanted the \"Golden Twenties\" to move on from the First World War?",
                 "hinge_question": "Why did artworks like The Skat Players shock comfortable Weimar citizens who wanted the \"Golden Twenties\" to move on from the First World War?"
               },
               "type": "visual",
@@ -6562,7 +6632,7 @@ const unitData = {
               "question_type": "Cross-Referencing",
               "model_answer": "Even at the height of 1928 economic stability, mainstream conservative nationalists under media baron Alfred Hugenberg openly campaigned with imperial flags and ugly antisemitic banners blaming Jewish finance for Germany’s troubles. Comparing this lorry with Bauhaus modernism shows Germany remained deeply split between cosmopolitan cities and angry nationalists.",
               "teacher_notes": {
-                "source_context": "Throughout the late 1920s, conservative and nationalist parties like the DNVP capitalised on deep moral unease outside Berlin, attacking Weimar modernism as degenerate and promising a return to traditional Prussian Christian values. **Hinge Question:** How did respectable conservative parties like Hugenberg’s DNVP legitimise antisemitic conspiracy theories well before Hitler entered government?",
+                "source_context": "Throughout the late 1920s, conservative and nationalist parties like the DNVP capitalised on deep moral unease outside Berlin, attacking Weimar modernism as degenerate and promising a return to traditional Prussian Christian values. **Class Discussion:** How did respectable conservative parties like Hugenberg’s DNVP legitimise antisemitic conspiracy theories well before Hitler entered government?",
                 "hinge_question": "How did respectable conservative parties like Hugenberg’s DNVP legitimise antisemitic conspiracy theories well before Hitler entered government?"
               },
               "type": "visual",
@@ -6979,7 +7049,7 @@ const unitData = {
                 "verdict": "AO3 (4 marks). Full marks awarded. Two distinct, valid inferences addressing the exact question focus, each supported by an exact verbatim quotation from the source."
               }
             },
-            "inWorkbook": true,
+            "inWorkbook": false,
             "examiner_tip": "Q1 Inference (4m): Make two distinct inferences backed by specific quotes or visual details from the source. Do NOT merely paraphrase the source, and do NOT include outside contextual knowledge (own knowledge earns 0 marks on Q1)."
           },
           {
@@ -7054,8 +7124,8 @@ const unitData = {
                 "verdict": "AO1/AO2 (12 marks). Level 4 top (221 words). Three analytical paragraphs combining precise specification evidence with explicit causal explanations directly answering the question stem."
               }
             },
-            "inWorkbook": true,
-            "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical PEEL paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
+            "inWorkbook": false,
+            "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical, linked causal paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
           },
           {
             "qCode": "3(a)",
@@ -7155,7 +7225,7 @@ const unitData = {
             "tariff": "4 marks",
             "type": "interp_diff_4m",
             "marks": 4,
-            "inWorkbook": false,
+            "inWorkbook": true,
             "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about the position of women in the Weimar Republic in the years 1924–1929. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
             "interpretations": [
               {
@@ -7222,7 +7292,8 @@ const unitData = {
                 "text": "<p>The main difference is that Interpretation 1 argues the Weimar era brought genuine liberation for German women, whereas Interpretation 2 argues the 'New Woman' was an unrepresentative myth that provoked conservative hostility. Interpretation 1 highlights \"profound, lasting social and political liberation\", citing \"high female representation in the Reichstag\" and \"millions of new white-collar job opportunities\" creating \"financially self-sufficient women.\" Conversely, Interpretation 2 calls the 'New Woman' \"an urban myth\", stressing most women stayed in \"low-paid, unskilled agricultural and domestic work\" while cabaret culture triggered a \"hostile traditionalist backlash.\"</p>",
                 "verdict": "AO4 Level 2 (4 marks). Establishes a sharp conceptual contrast supported by exact verbatim quotations from both interpretations."
               }
-            }
+            },
+            "workbook_badge": "In Printed Workbook • Page 11"
           },
           {
             "qCode": "3(c)",
@@ -7820,7 +7891,7 @@ const unitData = {
           "question_type": "Source Inference",
           "model_answer": "Replacing cramped, airless nineteenth-century courtyards with curved white flats, balconies, and shared parkland reflects a deliberate welfare pledge to give ordinary workers sunlight, fresh air, and dignity. Subsidised municipal estates showed democratic local councils investing directly in living standards.",
           "teacher_notes": {
-            "source_context": "Under Article 155 of the Constitution, the Weimar Republic committed to providing healthy housing for all citizens; between 1924 and 1931, over two million new homes were built with municipal subsidies and progressive architecture. **Hinge Question:** If progressive housing estates improved thousands of urban lives, why did rural Germans and small-town conservatives still feel alienated by Weimar’s city culture?",
+            "source_context": "Under Article 155 of the Constitution, the Weimar Republic committed to providing healthy housing for all citizens; between 1924 and 1931, over two million new homes were built with municipal subsidies and progressive architecture. **Class Discussion:** If progressive housing estates improved thousands of urban lives, why did rural Germans and small-town conservatives still feel alienated by Weimar’s city culture?",
             "hinge_question": "If progressive housing estates improved thousands of urban lives, why did rural Germans and small-town conservatives still feel alienated by Weimar’s city culture?"
           },
           "type": "visual",
@@ -7847,7 +7918,7 @@ const unitData = {
           "question_type": "Reliability & Provenance",
           "model_answer": "Writing from inside Weimar urban life, Rühle-Gerstel celebrates real breakthroughs—voting rights and independent white-collar pay as typists or teachers—without swallowing glossy advertising myths. Her socialist lens also highlights how low female wages and domestic housework left many women doubly burdened.",
           "teacher_notes": {
-            "source_context": "During the 1920s, the Weimar Republic granted women universal suffrage and constitutional equality, leading to the cultural phenomenon of the \"New Woman\" (Neue Frau), although economic disparity and traditional social prejudice remained pervasive. **Hinge Question:** Why did the visibility of independent young women in Berlin cafés trigger such fierce hostility from right-wing parties and churches?",
+            "source_context": "During the 1920s, the Weimar Republic granted women universal suffrage and constitutional equality, leading to the cultural phenomenon of the \"New Woman\" (Neue Frau), although economic disparity and traditional social prejudice remained pervasive. **Class Discussion:** Why did the visibility of independent young women in Berlin cafés trigger such fierce hostility from right-wing parties and churches?",
             "hinge_question": "Why did the visibility of independent young women in Berlin cafés trigger such fierce hostility from right-wing parties and churches?"
           },
           "question": "Socialist writer Alice Rühle-Gerstel described the 1927 \"New Woman\" (Source B) with bobbed hair, office wages, and Article 109 equality, yet also wrote about women’s everyday exhaustion. Why is an independent female sociologist writing in 1927 a sharper witness than either conservative moralists or upbeat fashion magazines?",
@@ -7874,7 +7945,7 @@ const unitData = {
           "question_type": "Author’s Purpose",
           "model_answer": "Rejecting heavy imperial ornamentation in favour of light-filled, mass-produced steel and glass aligned design with a modern democratic republic rather than Kaiser Wilhelm II’s aristocratic empire. Functional beauty aimed to make healthy buildings and everyday objects affordable for ordinary citizens.",
           "teacher_notes": {
-            "source_context": "In the 1920s, the Bauhaus school under Walter Gropius pioneered modernist architecture and industrial design, emphasising functionalism, affordable materials, and social utility. **Hinge Question:** Why did right-wing critics attack flat roofs, glass walls, and modernist art as \"un-German\" and \"Cultural Bolshevism\" rather than simply a matter of taste?",
+            "source_context": "In the 1920s, the Bauhaus school under Walter Gropius pioneered modernist architecture and industrial design, emphasising functionalism, affordable materials, and social utility. **Class Discussion:** Why did right-wing critics attack flat roofs, glass walls, and modernist art as \"un-German\" and \"Cultural Bolshevism\" rather than simply a matter of taste?",
             "hinge_question": "Why did right-wing critics attack flat roofs, glass walls, and modernist art as \"un-German\" and \"Cultural Bolshevism\" rather than simply a matter of taste?"
           },
           "text": "Modern architecture must discard the useless ornamental clutter of imperial palaces. The building of the future must be functional, healthy, and accessible to the mass of the people. Through clean lines, steel frames, reinforced concrete, and vast glass surfaces, we create spaces filled with light and air. Architecture is not an aristocratic luxury; it is the servant of everyday modern life and human dignity.",
@@ -7903,7 +7974,7 @@ const unitData = {
           "question_type": "Cultural Critique",
           "model_answer": "Combining grotesque mechanical limbs and war-torn faces with a pinned Iron Cross and everyday newspapers mocks patriotic propaganda that glorified sacrifice while ignoring 1.5 million disabled veterans. The jagged Dada collage mirrors a society physically and mentally shattered by total war.",
           "teacher_notes": {
-            "source_context": "Painted in 1920 by frontline veteran Otto Dix, The Skat Players used grotesque realism to expose the physical wreckage of the First World War, criticising a society eager to forget its 1.5 million disabled veterans. **Hinge Question:** Why did artworks like The Skat Players shock comfortable Weimar citizens who wanted the \"Golden Twenties\" to move on from the First World War?",
+            "source_context": "Painted in 1920 by frontline veteran Otto Dix, The Skat Players used grotesque realism to expose the physical wreckage of the First World War, criticising a society eager to forget its 1.5 million disabled veterans. **Class Discussion:** Why did artworks like The Skat Players shock comfortable Weimar citizens who wanted the \"Golden Twenties\" to move on from the First World War?",
             "hinge_question": "Why did artworks like The Skat Players shock comfortable Weimar citizens who wanted the \"Golden Twenties\" to move on from the First World War?"
           },
           "type": "visual",
@@ -7930,7 +8001,7 @@ const unitData = {
           "question_type": "Cross-Referencing",
           "model_answer": "Even at the height of 1928 economic stability, mainstream conservative nationalists under media baron Alfred Hugenberg openly campaigned with imperial flags and ugly antisemitic banners blaming Jewish finance for Germany’s troubles. Comparing this lorry with Bauhaus modernism shows Germany remained deeply split between cosmopolitan cities and angry nationalists.",
           "teacher_notes": {
-            "source_context": "Throughout the late 1920s, conservative and nationalist parties like the DNVP capitalised on deep moral unease outside Berlin, attacking Weimar modernism as degenerate and promising a return to traditional Prussian Christian values. **Hinge Question:** How did respectable conservative parties like Hugenberg’s DNVP legitimise antisemitic conspiracy theories well before Hitler entered government?",
+            "source_context": "Throughout the late 1920s, conservative and nationalist parties like the DNVP capitalised on deep moral unease outside Berlin, attacking Weimar modernism as degenerate and promising a return to traditional Prussian Christian values. **Class Discussion:** How did respectable conservative parties like Hugenberg’s DNVP legitimise antisemitic conspiracy theories well before Hitler entered government?",
             "hinge_question": "How did respectable conservative parties like Hugenberg’s DNVP legitimise antisemitic conspiracy theories well before Hitler entered government?"
           },
           "type": "visual",
@@ -8211,11 +8282,11 @@ const unitData = {
           }
         ],
         "source_context": {
-          "Source A": "In September 1919, army intelligence agent Adolf Hitler attended a meeting of Anton Drexler’s tiny German Workers’ Party (DAP) in Munich, discovering a shared ideology of anti-Versailles nationalism, anti-Semitism, and working-class populism. **Hinge Question:** Why did Drexler’s blend of working-class populism and extreme nationalism struggle to grow until Adolf Hitler took charge of party propaganda?",
-          "Source B": "On 24 February 1920, the German Workers' Party changed its name to the National Socialist German Workers' Party (NSDAP) and published its 25-Point Programme at the Hofbräuhaus in Munich, synthesising extreme nationalism, anti-Semitism, and social reform. **Hinge Question:** Which parts of the 1920 25-Point Programme did Hitler later quietly drop once he began courting wealthy industrialists in the late 1920s?",
-          "Source C": "In December 1920, the NSDAP bought the struggling Munich newspaper Völkischer Beobachter for 60,000 marks, giving Hitler a permanent publishing organ to spread anti-republican propaganda and unify party followers. **Hinge Question:** How did controlling a party newspaper help Hitler build personal authority over rival Munich committee members before he became Führer in 1921?",
-          "Source D": "Throughout 1920–1922, Bavarian police detectives regularly attended Hitler's speeches to monitor his rhetoric and the paramilitary violence of the SA, creating detailed surveillance files. **Hinge Question:** Why did conservative Bavarian authorities treat violent SA disruption of rival socialist meetings far more lightly than left-wing street protests?",
-          "Source E": "Between 1920 and 1923, Adolf Hitler built the NSDAP's following through relentless beer-hall assemblies across Munich, surrounded by devoted party followers and early paramilitary stormtroopers. **Hinge Question:** How did forming the Sturmabteilung (SA) in 1921 transform Nazi rallies from noisy political meetings into intimidating displays of street force?"
+          "Source A": "In September 1919, army intelligence agent Adolf Hitler attended a meeting of Anton Drexler’s tiny German Workers’ Party (DAP) in Munich, discovering a shared ideology of anti-Versailles nationalism, anti-Semitism, and working-class populism. **Class Discussion:** Why did Drexler’s blend of working-class populism and extreme nationalism struggle to grow until Adolf Hitler took charge of party propaganda?",
+          "Source B": "On 24 February 1920, the German Workers' Party changed its name to the National Socialist German Workers' Party (NSDAP) and published its 25-Point Programme at the Hofbräuhaus in Munich, synthesising extreme nationalism, anti-Semitism, and social reform. **Class Discussion:** Which parts of the 1920 25-Point Programme did Hitler later quietly drop once he began courting wealthy industrialists in the late 1920s?",
+          "Source C": "In December 1920, the NSDAP bought the struggling Munich newspaper Völkischer Beobachter for 60,000 marks, giving Hitler a permanent publishing organ to spread anti-republican propaganda and unify party followers. **Class Discussion:** How did controlling a party newspaper help Hitler build personal authority over rival Munich committee members before he became Führer in 1921?",
+          "Source D": "Throughout 1920–1922, Bavarian police detectives regularly attended Hitler's speeches to monitor his rhetoric and the paramilitary violence of the SA, creating detailed surveillance files. **Class Discussion:** Why did conservative Bavarian authorities treat violent SA disruption of rival socialist meetings far more lightly than left-wing street protests?",
+          "Source E": "Between 1920 and 1923, Adolf Hitler built the NSDAP's following through relentless beer-hall assemblies across Munich, surrounded by devoted party followers and early paramilitary stormtroopers. **Class Discussion:** How did forming the Sturmabteilung (SA) in 1921 transform Nazi rallies from noisy political meetings into intimidating displays of street force?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -8476,7 +8547,7 @@ const unitData = {
               "question_type": "Author’s Purpose",
               "model_answer": "Drexler wanted to peel Munich industrial workers away from left-wing Socialist and Communist unions without embracing Marxist class warfare. Linking worker grievances over wages to racist scapegoating of Versailles and \"foreign finance\" created a catch-all protest message that immediately drew Hitler in.",
               "teacher_notes": {
-                "source_context": "In September 1919, army intelligence agent Adolf Hitler attended a meeting of Anton Drexler’s tiny German Workers’ Party (DAP) in Munich, discovering a shared ideology of anti-Versailles nationalism, anti-Semitism, and working-class populism. **Hinge Question:** Why did Drexler’s blend of working-class populism and extreme nationalism struggle to grow until Adolf Hitler took charge of party propaganda?",
+                "source_context": "In September 1919, army intelligence agent Adolf Hitler attended a meeting of Anton Drexler’s tiny German Workers’ Party (DAP) in Munich, discovering a shared ideology of anti-Versailles nationalism, anti-Semitism, and working-class populism. **Class Discussion:** Why did Drexler’s blend of working-class populism and extreme nationalism struggle to grow until Adolf Hitler took charge of party propaganda?",
                 "hinge_question": "Why did Drexler’s blend of working-class populism and extreme nationalism struggle to grow until Adolf Hitler took charge of party propaganda?"
               },
               "text": "The German worker has been betrayed by international Marxism and foreign finance capitalism. We reject the class war that tears our people apart. What Germany needs is a true national socialism: an unyielding defense of our German blood and soil, combined with social justice for the working man. The shameful dictates of Versailles must be torn to shreds, and Germany must awaken as a unified people.",
@@ -8523,7 +8594,7 @@ const unitData = {
               "question_type": "Cross-Referencing",
               "model_answer": "Combining furious rejection of Versailles with state pensions, profit-sharing, and racial citizenship gave angry ex-soldiers, struggling shopkeepers, and anti-Marxist workers different reasons to join the same movement. That deliberate vagueness let speakers emphasise whichever points suited a particular beer-hall crowd.",
               "teacher_notes": {
-                "source_context": "On 24 February 1920, the German Workers' Party changed its name to the National Socialist German Workers' Party (NSDAP) and published its 25-Point Programme at the Hofbräuhaus in Munich, synthesising extreme nationalism, anti-Semitism, and social reform. **Hinge Question:** Which parts of the 1920 25-Point Programme did Hitler later quietly drop once he began courting wealthy industrialists in the late 1920s?",
+                "source_context": "On 24 February 1920, the German Workers' Party changed its name to the National Socialist German Workers' Party (NSDAP) and published its 25-Point Programme at the Hofbräuhaus in Munich, synthesising extreme nationalism, anti-Semitism, and social reform. **Class Discussion:** Which parts of the 1920 25-Point Programme did Hitler later quietly drop once he began courting wealthy industrialists in the late 1920s?",
                 "hinge_question": "Which parts of the 1920 25-Point Programme did Hitler later quietly drop once he began courting wealthy industrialists in the late 1920s?"
               },
               "question": "Compare Point 2 of the 1920 25-Point Programme in Source B ('abrogation of the peace treaties of Versailles') with its social welfare demands and racial exclusion of Jews. Why did binding nationalist, anti-Semitic, and socialist promises into a single 25-point list help the infant NSDAP survive?",
@@ -8590,7 +8661,7 @@ const unitData = {
               "question_type": "Propaganda & Motive",
               "model_answer": "Owning a daily newspaper let the NSDAP broadcast antisemitic slogans, advertise upcoming rallies, and enforce one unified party line across Bavaria every morning rather than relying on word of mouth. Heavy traditional Gothic print visually wrapped extremist hatred in respectable German heritage.",
               "teacher_notes": {
-                "source_context": "In December 1920, the NSDAP bought the struggling Munich newspaper Völkischer Beobachter for 60,000 marks, giving Hitler a permanent publishing organ to spread anti-republican propaganda and unify party followers. **Hinge Question:** How did controlling a party newspaper help Hitler build personal authority over rival Munich committee members before he became Führer in 1921?",
+                "source_context": "In December 1920, the NSDAP bought the struggling Munich newspaper Völkischer Beobachter for 60,000 marks, giving Hitler a permanent publishing organ to spread anti-republican propaganda and unify party followers. **Class Discussion:** How did controlling a party newspaper help Hitler build personal authority over rival Munich committee members before he became Führer in 1921?",
                 "hinge_question": "How did controlling a party newspaper help Hitler build personal authority over rival Munich committee members before he became Führer in 1921?"
               },
               "type": "visual",
@@ -8651,7 +8722,7 @@ const unitData = {
               "question_type": "Reliability & Provenance",
               "model_answer": "Detectives writing confidentially for police superiors had no reason to exaggerate crowd size to flatter Hitler, confirming his fierce tirades packed huge beer halls by late 1921. Yet knowing conservative Bavarian officials tolerated anti-Berlin rhetoric explains why surveillance rarely produced firm bans or prosecutions.",
               "teacher_notes": {
-                "source_context": "Throughout 1920–1922, Bavarian police detectives regularly attended Hitler's speeches to monitor his rhetoric and the paramilitary violence of the SA, creating detailed surveillance files. **Hinge Question:** Why did conservative Bavarian authorities treat violent SA disruption of rival socialist meetings far more lightly than left-wing street protests?",
+                "source_context": "Throughout 1920–1922, Bavarian police detectives regularly attended Hitler's speeches to monitor his rhetoric and the paramilitary violence of the SA, creating detailed surveillance files. **Class Discussion:** Why did conservative Bavarian authorities treat violent SA disruption of rival socialist meetings far more lightly than left-wing street protests?",
                 "hinge_question": "Why did conservative Bavarian authorities treat violent SA disruption of rival socialist meetings far more lightly than left-wing street protests?"
               },
               "question": "Source D is an internal November 1921 Bavarian police surveillance report noting Hitler drew 'roughly 1,800 people in the Zirkus Krone' and attacked 'November Criminals'. Why is a secret police file more reliable evidence of Hitler’s growing appeal than Nazi party boasts—yet still limited as evidence of Bavarian state opposition?",
@@ -8679,7 +8750,7 @@ const unitData = {
               "question_type": "Source Inference",
               "model_answer": "Uniformed men wearing medals and swastika armbands packing around a single seated speaker captures the paramilitary comradeship and emerging leader-cult inside Munich beer halls. Mixing casual beer-hall drinking with disciplined uniforms made political extremism feel like an exciting brotherhood for alienated ex-soldiers.",
               "teacher_notes": {
-                "source_context": "Between 1920 and 1923, Adolf Hitler built the NSDAP's following through relentless beer-hall assemblies across Munich, surrounded by devoted party followers and early paramilitary stormtroopers. **Hinge Question:** How did forming the Sturmabteilung (SA) in 1921 transform Nazi rallies from noisy political meetings into intimidating displays of street force?",
+                "source_context": "Between 1920 and 1923, Adolf Hitler built the NSDAP's following through relentless beer-hall assemblies across Munich, surrounded by devoted party followers and early paramilitary stormtroopers. **Class Discussion:** How did forming the Sturmabteilung (SA) in 1921 transform Nazi rallies from noisy political meetings into intimidating displays of street force?",
                 "hinge_question": "How did forming the Sturmabteilung (SA) in 1921 transform Nazi rallies from noisy political meetings into intimidating displays of street force?"
               },
               "type": "visual",
@@ -9003,6 +9074,61 @@ const unitData = {
             "tariff": "4 marks",
             "type": "4-mark",
             "marks": 4,
+            "qCode": "1",
+            "question": "Give two things you can infer from Source A about the early Nazi Party in Munich in the early 1920s.",
+            "sources": [
+              {
+                "id": "weimar_l5_source_e",
+                "letter": "A",
+                "title": "Source A: Adolf Hitler Seated with NSDAP Followers and SA Stormtroopers in a Munich Beer Hall (1923)",
+                "image": "/images/hitler_munich_1920s.jpg",
+                "provenance": "From a contemporary photograph taken at a Nazi Party gathering inside a Munich beer hall, 1923."
+              }
+            ],
+            "model": "<p><strong>(i) What I can infer:</strong><br>The party blended military discipline with beer-hall politics.<br><strong>Details in the source that tell me this:</strong><br>Uniformed men with medals stand around tables holding beer mugs.</p><p><strong>(ii) What I can infer:</strong><br>Hitler was the central focus of loyal followers.<br><strong>Details in the source that tell me this:</strong><br>Hitler leans forward while men, including one wearing a swastika armband, gather closely around him.</p>",
+            "scaffolding": {
+              "acronym": "Source Inference: Two Supported Deductions (5 mins)",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One thing I can infer from Source A about the early Nazi Party in Munich is that...",
+                "Details in the source that tell me this are...",
+                "A second thing I can infer about the early Nazi Party in Munich is that..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom (Unsupported Inference)",
+                "text": "<p>I can infer that the early Nazi Party in Munich drew strong support from uniformed ex-soldiers and loyal followers.</p>",
+                "verdict": "AO3 (1 mark). Valid inference relevant to the enquiry focus, but unsupported by a specific detail visible in the source."
+              },
+              "tier_2m": {
+                "title": "2/4 Single Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (One Supported Inference)",
+                "text": "<p><strong>(i) What I can infer:</strong><br>The party blended military discipline with beer-hall politics.<br><strong>Details in the source that tell me this:</strong><br>Uniformed men with medals stand around tables holding beer mugs.</p>",
+                "verdict": "AO3 (2 marks). One valid inference supported by a clear visual detail from the source, but a second distinct supported inference is missing."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Exam Standard)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>(i) What I can infer:</strong><br>The party blended military discipline with beer-hall politics.<br><strong>Details in the source that tell me this:</strong><br>Uniformed men with medals stand around tables holding beer mugs.</p><p><strong>(ii) What I can infer:</strong><br>Hitler was the central focus of loyal followers.<br><strong>Details in the source that tell me this:</strong><br>Hitler leans forward while men, including one wearing a swastika armband, gather closely around him.</p>",
+                "verdict": "AO3 (4 marks). Full marks awarded. Two distinct inferences in own words, each backed by an exact visual detail from the source. Zero outside knowledge added."
+              }
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5",
+            "examiner_tip": "Q1 Inference (4m): Make two distinct deductions backed by specific visual details from the photograph. Do NOT merely describe the picture, and do NOT include outside knowledge (own knowledge earns 0 marks on Q1)."
+          },
+          {
+            "tariff": "4 marks",
+            "type": "4-mark",
+            "marks": 4,
             "question": "Give two things you can infer from Source A about Hitler’s speechmaking in Munich in 1921.",
             "model": "<p><strong>(i) What I can infer:</strong><br>Hitler deliberately built dramatic tension and used forceful physical gestures and vocal projection to dominate his audience.<br><strong>Details in the source that tell me this:</strong><br>\"within minutes his voice rose to a fanatical roar, gesticulating wildly.\"</p><p><strong>(ii) What I can infer:</strong><br>Hitler won fervent backing by channelling popular resentment against the politicians who accepted Germany's 1918 defeat.<br><strong>Details in the source that tell me this:</strong><br>\"He named the guilty politicians who signed the Armistice, and the crowd jumped on chairs screaming approval.\"</p>",
             "scaffolding": {
@@ -9040,7 +9166,7 @@ const unitData = {
                 "verdict": "AO3 (4 marks). Full marks awarded. Two distinct, valid inferences addressing the exact question focus, each supported by an exact verbatim quotation from the source."
               }
             },
-            "inWorkbook": true,
+            "inWorkbook": false,
             "examiner_tip": "Q1 Inference (4m): Make two distinct inferences backed by specific quotes or visual details from the source. Do NOT merely paraphrase the source, and do NOT include outside contextual knowledge (own knowledge earns 0 marks on Q1)."
           },
           {
@@ -9058,7 +9184,7 @@ const unitData = {
             ],
             "model": "<p>One decisive reason the Nazi Party developed rapidly in 1920–1922 was <strong>Adolf Hitler's personal oratory and autocratic leadership</strong>. After joining Anton Drexler's tiny forty-member German Workers' Party, the DAP, in September 1919, Hitler impressed the committee with a fiery speech and took charge of propaganda. His impassioned beer-hall addresses attacked Versailles and blamed Jews and 'November Criminals' for Germany's defeat, drawing 2,000 listeners to the Hofbräuhaus in February 1920. When moderates tried to dilute his authority in July 1921, Hitler's resignation ultimatum ousted Drexler and enforced the <em>Führerprinzip</em>. Therefore, Hitler's oratory and sole leadership drove rapid Nazi development by attracting big crowds and imposing strict unity.</p><p>Furthermore, the NSDAP expanded rapidly through <strong>its populist Twenty-Five Point Programme, striking branding, and party newspaper</strong>. Unveiled in February 1920, the manifesto combined fierce nationalism — revoking Versailles and uniting Germans — with pensions, state profit-sharing, and Point 4 excluding Jews from citizenship—attracting ex-soldiers, shopkeepers, and workers together. Rebranding as the NSDAP under a red, white, and black swastika banner, the party bought the <em>Völkischer Beobachter</em> in December 1920 with patrons' funds. Consequently, populist policies and daily print propaganda propelled rapid Nazi development from 1,100 members in mid-1920 to 3,000 by summer 1921.</p><p>Finally, party growth was accelerated by <strong>the creation of Ernst Röhm's paramilitary SA, the <em>Sturmabteilung</em>, in August 1921</strong>. Recruiting jobless ex-soldiers, students, and former <em>Freikorps</em> fighters in surplus brown shirts, the SA guarded Nazi meetings while violently smashing Social Democratic and Communist gatherings with clubs and brass knuckles. As a result, the SA accelerated rapid NSDAP development by intimidating political opponents and projecting decisive paramilitary strength.</p>",
             "scaffolding": {
-              "acronym": "3 PEEL Reasons • 3 PEEL Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
+              "acronym": "3 Linked Reasons • 3 Distinct Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
               "button_label": "Starters & Word Bank",
               "acronym_title": "",
               "guidance": "",
@@ -9115,8 +9241,8 @@ const unitData = {
                 "verdict": "AO1/AO2 (12 marks). Level 4 top (~238 words). Three analytical paragraphs, each ending with the explicit causal link formula directly answering the question stem."
               }
             },
-            "inWorkbook": true,
-            "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical PEEL paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
+            "inWorkbook": false,
+            "examiner_tip": "Q2 Explain Why (12m): Write 3 linked causal paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
           },
           {
             "tariff": "8 marks",
@@ -9568,7 +9694,7 @@ const unitData = {
           "question_type": "Author’s Purpose",
           "model_answer": "Drexler wanted to peel Munich industrial workers away from left-wing Socialist and Communist unions without embracing Marxist class warfare. Linking worker grievances over wages to racist scapegoating of Versailles and \"foreign finance\" created a catch-all protest message that immediately drew Hitler in.",
           "teacher_notes": {
-            "source_context": "In September 1919, army intelligence agent Adolf Hitler attended a meeting of Anton Drexler’s tiny German Workers’ Party (DAP) in Munich, discovering a shared ideology of anti-Versailles nationalism, anti-Semitism, and working-class populism. **Hinge Question:** Why did Drexler’s blend of working-class populism and extreme nationalism struggle to grow until Adolf Hitler took charge of party propaganda?",
+            "source_context": "In September 1919, army intelligence agent Adolf Hitler attended a meeting of Anton Drexler’s tiny German Workers’ Party (DAP) in Munich, discovering a shared ideology of anti-Versailles nationalism, anti-Semitism, and working-class populism. **Class Discussion:** Why did Drexler’s blend of working-class populism and extreme nationalism struggle to grow until Adolf Hitler took charge of party propaganda?",
             "hinge_question": "Why did Drexler’s blend of working-class populism and extreme nationalism struggle to grow until Adolf Hitler took charge of party propaganda?"
           },
           "text": "The German worker has been betrayed by international Marxism and foreign finance capitalism. We reject the class war that tears our people apart. What Germany needs is a true national socialism: an unyielding defense of our German blood and soil, combined with social justice for the working man. The shameful dictates of Versailles must be torn to shreds, and Germany must awaken as a unified people.",
@@ -9597,7 +9723,7 @@ const unitData = {
           "question_type": "Cross-Referencing",
           "model_answer": "Combining furious rejection of Versailles with state pensions, profit-sharing, and racial citizenship gave angry ex-soldiers, struggling shopkeepers, and anti-Marxist workers different reasons to join the same movement. That deliberate vagueness let speakers emphasise whichever points suited a particular beer-hall crowd.",
           "teacher_notes": {
-            "source_context": "On 24 February 1920, the German Workers' Party changed its name to the National Socialist German Workers' Party (NSDAP) and published its 25-Point Programme at the Hofbräuhaus in Munich, synthesising extreme nationalism, anti-Semitism, and social reform. **Hinge Question:** Which parts of the 1920 25-Point Programme did Hitler later quietly drop once he began courting wealthy industrialists in the late 1920s?",
+            "source_context": "On 24 February 1920, the German Workers' Party changed its name to the National Socialist German Workers' Party (NSDAP) and published its 25-Point Programme at the Hofbräuhaus in Munich, synthesising extreme nationalism, anti-Semitism, and social reform. **Class Discussion:** Which parts of the 1920 25-Point Programme did Hitler later quietly drop once he began courting wealthy industrialists in the late 1920s?",
             "hinge_question": "Which parts of the 1920 25-Point Programme did Hitler later quietly drop once he began courting wealthy industrialists in the late 1920s?"
           },
           "question": "Compare Point 2 of the 1920 25-Point Programme in Source B ('abrogation of the peace treaties of Versailles') with its social welfare demands and racial exclusion of Jews. Why did binding nationalist, anti-Semitic, and socialist promises into a single 25-point list help the infant NSDAP survive?",
@@ -9625,7 +9751,7 @@ const unitData = {
           "question_type": "Propaganda & Motive",
           "model_answer": "Owning a daily newspaper let the NSDAP broadcast antisemitic slogans, advertise upcoming rallies, and enforce one unified party line across Bavaria every morning rather than relying on word of mouth. Heavy traditional Gothic print visually wrapped extremist hatred in respectable German heritage.",
           "teacher_notes": {
-            "source_context": "In December 1920, the NSDAP bought the struggling Munich newspaper Völkischer Beobachter for 60,000 marks, giving Hitler a permanent publishing organ to spread anti-republican propaganda and unify party followers. **Hinge Question:** How did controlling a party newspaper help Hitler build personal authority over rival Munich committee members before he became Führer in 1921?",
+            "source_context": "In December 1920, the NSDAP bought the struggling Munich newspaper Völkischer Beobachter for 60,000 marks, giving Hitler a permanent publishing organ to spread anti-republican propaganda and unify party followers. **Class Discussion:** How did controlling a party newspaper help Hitler build personal authority over rival Munich committee members before he became Führer in 1921?",
             "hinge_question": "How did controlling a party newspaper help Hitler build personal authority over rival Munich committee members before he became Führer in 1921?"
           },
           "type": "visual",
@@ -9653,7 +9779,7 @@ const unitData = {
           "question_type": "Reliability & Provenance",
           "model_answer": "Detectives writing confidentially for police superiors had no reason to exaggerate crowd size to flatter Hitler, confirming his fierce tirades packed huge beer halls by late 1921. Yet knowing conservative Bavarian officials tolerated anti-Berlin rhetoric explains why surveillance rarely produced firm bans or prosecutions.",
           "teacher_notes": {
-            "source_context": "Throughout 1920–1922, Bavarian police detectives regularly attended Hitler's speeches to monitor his rhetoric and the paramilitary violence of the SA, creating detailed surveillance files. **Hinge Question:** Why did conservative Bavarian authorities treat violent SA disruption of rival socialist meetings far more lightly than left-wing street protests?",
+            "source_context": "Throughout 1920–1922, Bavarian police detectives regularly attended Hitler's speeches to monitor his rhetoric and the paramilitary violence of the SA, creating detailed surveillance files. **Class Discussion:** Why did conservative Bavarian authorities treat violent SA disruption of rival socialist meetings far more lightly than left-wing street protests?",
             "hinge_question": "Why did conservative Bavarian authorities treat violent SA disruption of rival socialist meetings far more lightly than left-wing street protests?"
           },
           "question": "Source D is an internal November 1921 Bavarian police surveillance report noting Hitler drew 'roughly 1,800 people in the Zirkus Krone' and attacked 'November Criminals'. Why is a secret police file more reliable evidence of Hitler’s growing appeal than Nazi party boasts—yet still limited as evidence of Bavarian state opposition?",
@@ -9681,7 +9807,7 @@ const unitData = {
           "question_type": "Source Inference",
           "model_answer": "Uniformed men wearing medals and swastika armbands packing around a single seated speaker captures the paramilitary comradeship and emerging leader-cult inside Munich beer halls. Mixing casual beer-hall drinking with disciplined uniforms made political extremism feel like an exciting brotherhood for alienated ex-soldiers.",
           "teacher_notes": {
-            "source_context": "Between 1920 and 1923, Adolf Hitler built the NSDAP's following through relentless beer-hall assemblies across Munich, surrounded by devoted party followers and early paramilitary stormtroopers. **Hinge Question:** How did forming the Sturmabteilung (SA) in 1921 transform Nazi rallies from noisy political meetings into intimidating displays of street force?",
+            "source_context": "Between 1920 and 1923, Adolf Hitler built the NSDAP's following through relentless beer-hall assemblies across Munich, surrounded by devoted party followers and early paramilitary stormtroopers. **Class Discussion:** How did forming the Sturmabteilung (SA) in 1921 transform Nazi rallies from noisy political meetings into intimidating displays of street force?",
             "hinge_question": "How did forming the Sturmabteilung (SA) in 1921 transform Nazi rallies from noisy political meetings into intimidating displays of street force?"
           },
           "type": "visual",
@@ -10009,11 +10135,11 @@ const unitData = {
           }
         ],
         "source_context": {
-          "Source A": "On the evening of 8 November 1923, Adolf Hitler and armed SA paramilitaries stormed the Bürgerbräukeller beer hall in Munich, holding Bavarian leaders von Kahr, Lossow, and Seisser hostage to launch a coup d’état. **Hinge Question:** Why did Hitler miscalculate in assuming that Bavarian leaders like Kahr and General Lossow would willingly march with him on Berlin?",
-          "Source B": "On the morning of 9 November 1923, following the abduction of Bavarian leaders in the Bürgerbräukeller, 2,000 armed Nazis marched towards the Bavarian War Ministry before being crushed by state police gunfire at the Feldherrnhalle. **Hinge Question:** If the Munich Putsch ended in total military humiliation at the Feldherrnhalle, why did Hitler later call 9 November a sacred turning point for the Nazi movement?",
-          "Source C": "Following the failed Munich Putsch of November 1923, Hitler was tried for high treason; rather than denying the charges, he used the courtroom as a national megaphone to denounce Weimar democracy. **Hinge Question:** How did Hitler’s months inside Landsberg Fortress writing Mein Kampf reshape his entire strategy for winning power from 1925 onwards?",
-          "Source D": "At the Bamberg Conference in February 1926, Hitler decisively defeated Gregor Strasser and the northern socialist wing of the Nazi Party, establishing absolute personal authority (Führerprinzip) and winning over Goebbels. **Hinge Question:** Why did centralising absolute authority under the Führerprinzip and building regional Gauleiter networks during 1925–1928 matter once the Great Depression hit?",
-          "Source E": "In the May 1928 elections, during the height of Stresemann’s economic recovery, democratic pro-republican parties won over 70% of seats, leaving the Nazi Party in the political wilderness with just 2.6% of the vote. **Hinge Question:** Looking at the 1928 figures, why did Nazi planners start shifting their campaign target from industrial city workers toward struggling rural farmers even before the Wall Street Crash?"
+          "Source A": "On the evening of 8 November 1923, Adolf Hitler and armed SA paramilitaries stormed the Bürgerbräukeller beer hall in Munich, holding Bavarian leaders von Kahr, Lossow, and Seisser hostage to launch a coup d’état. **Class Discussion:** Why did Hitler miscalculate in assuming that Bavarian leaders like Kahr and General Lossow would willingly march with him on Berlin?",
+          "Source B": "On the morning of 9 November 1923, following the abduction of Bavarian leaders in the Bürgerbräukeller, 2,000 armed Nazis marched towards the Bavarian War Ministry before being crushed by state police gunfire at the Feldherrnhalle. **Class Discussion:** If the Munich Putsch ended in total military humiliation at the Feldherrnhalle, why did Hitler later call 9 November a sacred turning point for the Nazi movement?",
+          "Source C": "Following the failed Munich Putsch of November 1923, Hitler was tried for high treason; rather than denying the charges, he used the courtroom as a national megaphone to denounce Weimar democracy. **Class Discussion:** How did Hitler’s months inside Landsberg Fortress writing Mein Kampf reshape his entire strategy for winning power from 1925 onwards?",
+          "Source D": "At the Bamberg Conference in February 1926, Hitler decisively defeated Gregor Strasser and the northern socialist wing of the Nazi Party, establishing absolute personal authority (Führerprinzip) and winning over Goebbels. **Class Discussion:** Why did centralising absolute authority under the Führerprinzip and building regional Gauleiter networks during 1925–1928 matter once the Great Depression hit?",
+          "Source E": "In the May 1928 elections, during the height of Stresemann’s economic recovery, democratic pro-republican parties won over 70% of seats, leaving the Nazi Party in the political wilderness with just 2.6% of the vote. **Class Discussion:** Looking at the 1928 figures, why did Nazi planners start shifting their campaign target from industrial city workers toward struggling rural farmers even before the Wall Street Crash?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -10766,7 +10892,7 @@ const unitData = {
               "question_type": "Reliability & Provenance",
               "model_answer": "Having briefly yielded on stage before slipping away to crush the coup, Kahr needed to prove to Berlin and Bavarian conservatives that he was a victim forced at pistol point rather than a willing plotter. That self-defending motive still leaves vivid eyewitness detail about the chaos inside the beer hall.",
               "teacher_notes": {
-                "source_context": "On the evening of 8 November 1923, Adolf Hitler and armed SA paramilitaries stormed the Bürgerbräukeller beer hall in Munich, holding Bavarian leaders von Kahr, Lossow, and Seisser hostage to launch a coup d’état. **Hinge Question:** Why did Hitler miscalculate in assuming that Bavarian leaders like Kahr and General Lossow would willingly march with him on Berlin?",
+                "source_context": "On the evening of 8 November 1923, Adolf Hitler and armed SA paramilitaries stormed the Bürgerbräukeller beer hall in Munich, holding Bavarian leaders von Kahr, Lossow, and Seisser hostage to launch a coup d’état. **Class Discussion:** Why did Hitler miscalculate in assuming that Bavarian leaders like Kahr and General Lossow would willingly march with him on Berlin?",
                 "hinge_question": "Why did Hitler miscalculate in assuming that Bavarian leaders like Kahr and General Lossow would willingly march with him on Berlin?"
               },
               "text": "At approximately 8:30 PM, while I was addressing 3,000 citizens on Bavarian state policy, Adolf Hitler burst into the hall surrounded by armed stormtroopers brandishing pistols and machine guns. Hitler jumped onto a chair, fired a shot into the ceiling, and shouted: \"The National Revolution has broken out! The Bavarian government and Berlin government are deposed!\" We were forced into an adjoining room at gunpoint and coerced into endorsing his treasonous march.",
@@ -10795,7 +10921,7 @@ const unitData = {
               "question_type": "Source Inference",
               "model_answer": "Rolling openly through Munich’s central square in an armed lorry shows SA troops expected local crowds and Bavarian police to rally behind a bold coup like Mussolini’s March on Rome. Yet the unarmed onlookers simply watching from the pavement hint the putschists lacked broad popular or military support before police gunfire crushed them.",
               "teacher_notes": {
-                "source_context": "On the morning of 9 November 1923, following the abduction of Bavarian leaders in the Bürgerbräukeller, 2,000 armed Nazis marched towards the Bavarian War Ministry before being crushed by state police gunfire at the Feldherrnhalle. **Hinge Question:** If the Munich Putsch ended in total military humiliation at the Feldherrnhalle, why did Hitler later call 9 November a sacred turning point for the Nazi movement?",
+                "source_context": "On the morning of 9 November 1923, following the abduction of Bavarian leaders in the Bürgerbräukeller, 2,000 armed Nazis marched towards the Bavarian War Ministry before being crushed by state police gunfire at the Feldherrnhalle. **Class Discussion:** If the Munich Putsch ended in total military humiliation at the Feldherrnhalle, why did Hitler later call 9 November a sacred turning point for the Nazi movement?",
                 "hinge_question": "If the Munich Putsch ended in total military humiliation at the Feldherrnhalle, why did Hitler later call 9 November a sacred turning point for the Nazi movement?"
               },
               "type": "visual",
@@ -10837,7 +10963,7 @@ const unitData = {
               "question_type": "Author’s Purpose",
               "model_answer": "Knowing sympathetic conservative judges let him speak unchecked to national newspapers, Hitler framed armed treason as patriotic loyalty to Germany over \"traitorous\" Weimar ministers. Turning the courtroom into a national stage won him front-page fame and a soft nine-month stay in Landsberg Fortress.",
               "teacher_notes": {
-                "source_context": "Following the failed Munich Putsch of November 1923, Hitler was tried for high treason; rather than denying the charges, he used the courtroom as a national megaphone to denounce Weimar democracy. **Hinge Question:** How did Hitler’s months inside Landsberg Fortress writing Mein Kampf reshape his entire strategy for winning power from 1925 onwards?",
+                "source_context": "Following the failed Munich Putsch of November 1923, Hitler was tried for high treason; rather than denying the charges, he used the courtroom as a national megaphone to denounce Weimar democracy. **Class Discussion:** How did Hitler’s months inside Landsberg Fortress writing Mein Kampf reshape his entire strategy for winning power from 1925 onwards?",
                 "hinge_question": "How did Hitler’s months inside Landsberg Fortress writing Mein Kampf reshape his entire strategy for winning power from 1925 onwards?"
               },
               "question": "At his 1924 treason trial (Source C), Hitler declared 'I consider myself neither a traitor nor a criminal' and told the judges their verdict would be overturned by 'the eternal court of history'. Why did Hitler turn his defence speech into an attack on Berlin rather than denying he tried to overthrow Bavaria?",
@@ -10898,7 +11024,7 @@ const unitData = {
               "question_type": "Change & Continuity",
               "model_answer": "Even after Hitler crushed Goebbels and Gregor Strasser’s northern socialist programme in a four-hour speech, personal warmth and charismatic authority pulled Goebbels back into complete loyalty. Bamberg cemented the Führerprinzip, ending open policy debate inside the NSDAP before its later electoral breakthrough.",
               "teacher_notes": {
-                "source_context": "At the Bamberg Conference in February 1926, Hitler decisively defeated Gregor Strasser and the northern socialist wing of the Nazi Party, establishing absolute personal authority (Führerprinzip) and winning over Goebbels. **Hinge Question:** Why did centralising absolute authority under the Führerprinzip and building regional Gauleiter networks during 1925–1928 matter once the Great Depression hit?",
+                "source_context": "At the Bamberg Conference in February 1926, Hitler decisively defeated Gregor Strasser and the northern socialist wing of the Nazi Party, establishing absolute personal authority (Führerprinzip) and winning over Goebbels. **Class Discussion:** Why did centralising absolute authority under the Führerprinzip and building regional Gauleiter networks during 1925–1928 matter once the Great Depression hit?",
                 "hinge_question": "Why did centralising absolute authority under the Führerprinzip and building regional Gauleiter networks during 1925–1928 matter once the Great Depression hit?"
               },
               "text": "Hitler spoke for four hours. Brilliant, captivating, but politically devastating for us. He rejected our socialist program completely: no compensation for princes, alliance with Italy and Britain, destruction of Russia. My heart aches. I feel crushed. But Hitler embraced me warmly afterwards. He is such a towering, genial figure that one cannot resist him. We must submit to his supreme will; the Führer alone knows the path.",
@@ -11025,7 +11151,7 @@ const unitData = {
               "question_type": "Cause & Consequence",
               "model_answer": "While Dawes Plan loans, falling unemployment, and Stresemann’s diplomatic treaties kept wages and stability rising in 1928, most voters stuck with established democratic or conservative parties. Organisational discipline alone could not sell radical extremism until economic disaster returned in 1929.",
               "teacher_notes": {
-                "source_context": "In the May 1928 elections, during the height of Stresemann’s economic recovery, democratic pro-republican parties won over 70% of seats, leaving the Nazi Party in the political wilderness with just 2.6% of the vote. **Hinge Question:** Looking at the 1928 figures, why did Nazi planners start shifting their campaign target from industrial city workers toward struggling rural farmers even before the Wall Street Crash?",
+                "source_context": "In the May 1928 elections, during the height of Stresemann’s economic recovery, democratic pro-republican parties won over 70% of seats, leaving the Nazi Party in the political wilderness with just 2.6% of the vote. **Class Discussion:** Looking at the 1928 figures, why did Nazi planners start shifting their campaign target from industrial city workers toward struggling rural farmers even before the Wall Street Crash?",
                 "hinge_question": "Looking at the 1928 figures, why did Nazi planners start shifting their campaign target from industrial city workers toward struggling rural farmers even before the Wall Street Crash?"
               },
               "text": "Parties and Results:\n• Social Democratic Party (SPD): 153 seats (29.8%)\n• German National People’s Party (DNVP): 73 seats (14.2%)\n• Centre Party (Zentrum): 61 seats (12.1%)\n• Communist Party (KPD): 54 seats (10.6%)\n• German Democratic Party (DDP): 25 seats (4.8%)\n• German People’s Party (DVP): 45 seats (8.7%)\n• National Socialist German Workers’ Party (NSDAP): 12 seats (2.6%)\nTotal Reichstag Seats: 491. Voter Turnout: 75.6%.",
@@ -11124,7 +11250,7 @@ const unitData = {
                 "verdict": "AO3 (4 marks). Full marks awarded. Two distinct, valid inferences addressing the exact question focus, each supported by an exact verbatim quotation from the source."
               }
             },
-            "inWorkbook": true,
+            "inWorkbook": false,
             "examiner_tip": "Q1 Inference (4m): Make two distinct inferences backed by specific quotes or visual details from the source. Do NOT merely paraphrase the source, and do NOT include outside contextual knowledge (own knowledge earns 0 marks on Q1)."
           },
           {
@@ -11142,7 +11268,7 @@ const unitData = {
             ],
             "model": "<p>One decisive reason the Nazi Party changed its strategy during 1924–1929 was <strong>the violent failure of the Munich Putsch in November 1923</strong>. On 8 November, Hitler and 600 armed SA men seized the Bürgerbräukeller beer hall and held Bavarian commissioner Gustav von Kahr at gunpoint alongside General Erich Ludendorff. Freed overnight, Kahr alerted police, who fired on the Nazi march next morning, killing sixteen stormtroopers. Although Hitler turned his 1924 treason trial into a propaganda platform, nine months in Landsberg Prison dictating <em>Mein Kampf</em> to Rudolf Hess convinced him armed revolt was futile. Therefore, the failed Munich Putsch changed Nazi strategy by forcing Hitler to abandon coups for the legal electoral path.</p><p>Furthermore, strategy shifted because of <strong>the need to end internal party splits at the Bamberg Conference in February 1926</strong>. While rebuilding from Munich's 'Brown House', northern Nazis led by Gregor Strasser pushed anti-capitalist policies attacking big business, threatening to divide the movement. Speaking for nearly five hours at Bamberg, Hitler defeated Strasser's socialist wing, reasserted the <em>Führerprinzip</em>, and won young Joseph Goebbels over as Berlin party chief. Consequently, the Bamberg Conference changed Nazi strategy by enforcing ideological unity behind Hitler's leadership and constitutional electioneering.</p><p>Finally, the Nazis changed strategy because <strong>Weimar's Golden Twenties prosperity forced them to build a patient nationwide machine</strong>. With Dawes Plan loans and Stresemann's stability reducing Nazi support to 2.6 per cent and twelve seats in May 1928, Hitler set up specialist sections for farmers, teachers, women, and youth, formed the loyal SS, and divided Germany into thirty-five regional districts under loyal <em>Gauleiters</em>, lifting membership past 100,000. As a result, electoral marginalisation pushed the party to change strategy into an organised grassroots machine ready for future crisis.</p>",
             "scaffolding": {
-              "acronym": "3 PEEL Reasons • 3 PEEL Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
+              "acronym": "3 Linked Reasons • 3 Distinct Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
               "button_label": "Starters & Word Bank",
               "acronym_title": "",
               "guidance": "",
@@ -11200,7 +11326,8 @@ const unitData = {
               }
             },
             "inWorkbook": true,
-            "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical PEEL paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
+            "examiner_tip": "Q2 Explain Why (12m): Write 3 linked causal paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4.",
+            "workbook_badge": "In Printed Workbook • Page 7"
           },
           {
             "tariff": "8 marks",
@@ -11653,7 +11780,7 @@ const unitData = {
           "question_type": "Reliability & Provenance",
           "model_answer": "Having briefly yielded on stage before slipping away to crush the coup, Kahr needed to prove to Berlin and Bavarian conservatives that he was a victim forced at pistol point rather than a willing plotter. That self-defending motive still leaves vivid eyewitness detail about the chaos inside the beer hall.",
           "teacher_notes": {
-            "source_context": "On the evening of 8 November 1923, Adolf Hitler and armed SA paramilitaries stormed the Bürgerbräukeller beer hall in Munich, holding Bavarian leaders von Kahr, Lossow, and Seisser hostage to launch a coup d’état. **Hinge Question:** Why did Hitler miscalculate in assuming that Bavarian leaders like Kahr and General Lossow would willingly march with him on Berlin?",
+            "source_context": "On the evening of 8 November 1923, Adolf Hitler and armed SA paramilitaries stormed the Bürgerbräukeller beer hall in Munich, holding Bavarian leaders von Kahr, Lossow, and Seisser hostage to launch a coup d’état. **Class Discussion:** Why did Hitler miscalculate in assuming that Bavarian leaders like Kahr and General Lossow would willingly march with him on Berlin?",
             "hinge_question": "Why did Hitler miscalculate in assuming that Bavarian leaders like Kahr and General Lossow would willingly march with him on Berlin?"
           },
           "text": "At approximately 8:30 PM, while I was addressing 3,000 citizens on Bavarian state policy, Adolf Hitler burst into the hall surrounded by armed stormtroopers brandishing pistols and machine guns. Hitler jumped onto a chair, fired a shot into the ceiling, and shouted: \"The National Revolution has broken out! The Bavarian government and Berlin government are deposed!\" We were forced into an adjoining room at gunpoint and coerced into endorsing his treasonous march.",
@@ -11682,7 +11809,7 @@ const unitData = {
           "question_type": "Source Inference",
           "model_answer": "Rolling openly through Munich’s central square in an armed lorry shows SA troops expected local crowds and Bavarian police to rally behind a bold coup like Mussolini’s March on Rome. Yet the unarmed onlookers simply watching from the pavement hint the putschists lacked broad popular or military support before police gunfire crushed them.",
           "teacher_notes": {
-            "source_context": "On the morning of 9 November 1923, following the abduction of Bavarian leaders in the Bürgerbräukeller, 2,000 armed Nazis marched towards the Bavarian War Ministry before being crushed by state police gunfire at the Feldherrnhalle. **Hinge Question:** If the Munich Putsch ended in total military humiliation at the Feldherrnhalle, why did Hitler later call 9 November a sacred turning point for the Nazi movement?",
+            "source_context": "On the morning of 9 November 1923, following the abduction of Bavarian leaders in the Bürgerbräukeller, 2,000 armed Nazis marched towards the Bavarian War Ministry before being crushed by state police gunfire at the Feldherrnhalle. **Class Discussion:** If the Munich Putsch ended in total military humiliation at the Feldherrnhalle, why did Hitler later call 9 November a sacred turning point for the Nazi movement?",
             "hinge_question": "If the Munich Putsch ended in total military humiliation at the Feldherrnhalle, why did Hitler later call 9 November a sacred turning point for the Nazi movement?"
           },
           "type": "visual",
@@ -11709,7 +11836,7 @@ const unitData = {
           "question_type": "Author’s Purpose",
           "model_answer": "Knowing sympathetic conservative judges let him speak unchecked to national newspapers, Hitler framed armed treason as patriotic loyalty to Germany over \"traitorous\" Weimar ministers. Turning the courtroom into a national stage won him front-page fame and a soft nine-month stay in Landsberg Fortress.",
           "teacher_notes": {
-            "source_context": "Following the failed Munich Putsch of November 1923, Hitler was tried for high treason; rather than denying the charges, he used the courtroom as a national megaphone to denounce Weimar democracy. **Hinge Question:** How did Hitler’s months inside Landsberg Fortress writing Mein Kampf reshape his entire strategy for winning power from 1925 onwards?",
+            "source_context": "Following the failed Munich Putsch of November 1923, Hitler was tried for high treason; rather than denying the charges, he used the courtroom as a national megaphone to denounce Weimar democracy. **Class Discussion:** How did Hitler’s months inside Landsberg Fortress writing Mein Kampf reshape his entire strategy for winning power from 1925 onwards?",
             "hinge_question": "How did Hitler’s months inside Landsberg Fortress writing Mein Kampf reshape his entire strategy for winning power from 1925 onwards?"
           },
           "question": "At his 1924 treason trial (Source C), Hitler declared 'I consider myself neither a traitor nor a criminal' and told the judges their verdict would be overturned by 'the eternal court of history'. Why did Hitler turn his defence speech into an attack on Berlin rather than denying he tried to overthrow Bavaria?",
@@ -11736,7 +11863,7 @@ const unitData = {
           "question_type": "Change & Continuity",
           "model_answer": "Even after Hitler crushed Goebbels and Gregor Strasser’s northern socialist programme in a four-hour speech, personal warmth and charismatic authority pulled Goebbels back into complete loyalty. Bamberg cemented the Führerprinzip, ending open policy debate inside the NSDAP before its later electoral breakthrough.",
           "teacher_notes": {
-            "source_context": "At the Bamberg Conference in February 1926, Hitler decisively defeated Gregor Strasser and the northern socialist wing of the Nazi Party, establishing absolute personal authority (Führerprinzip) and winning over Goebbels. **Hinge Question:** Why did centralising absolute authority under the Führerprinzip and building regional Gauleiter networks during 1925–1928 matter once the Great Depression hit?",
+            "source_context": "At the Bamberg Conference in February 1926, Hitler decisively defeated Gregor Strasser and the northern socialist wing of the Nazi Party, establishing absolute personal authority (Führerprinzip) and winning over Goebbels. **Class Discussion:** Why did centralising absolute authority under the Führerprinzip and building regional Gauleiter networks during 1925–1928 matter once the Great Depression hit?",
             "hinge_question": "Why did centralising absolute authority under the Führerprinzip and building regional Gauleiter networks during 1925–1928 matter once the Great Depression hit?"
           },
           "text": "Hitler spoke for four hours. Brilliant, captivating, but politically devastating for us. He rejected our socialist program completely: no compensation for princes, alliance with Italy and Britain, destruction of Russia. My heart aches. I feel crushed. But Hitler embraced me warmly afterwards. He is such a towering, genial figure that one cannot resist him. We must submit to his supreme will; the Führer alone knows the path.",
@@ -11764,7 +11891,7 @@ const unitData = {
           "question_type": "Cause & Consequence",
           "model_answer": "While Dawes Plan loans, falling unemployment, and Stresemann’s diplomatic treaties kept wages and stability rising in 1928, most voters stuck with established democratic or conservative parties. Organisational discipline alone could not sell radical extremism until economic disaster returned in 1929.",
           "teacher_notes": {
-            "source_context": "In the May 1928 elections, during the height of Stresemann’s economic recovery, democratic pro-republican parties won over 70% of seats, leaving the Nazi Party in the political wilderness with just 2.6% of the vote. **Hinge Question:** Looking at the 1928 figures, why did Nazi planners start shifting their campaign target from industrial city workers toward struggling rural farmers even before the Wall Street Crash?",
+            "source_context": "In the May 1928 elections, during the height of Stresemann’s economic recovery, democratic pro-republican parties won over 70% of seats, leaving the Nazi Party in the political wilderness with just 2.6% of the vote. **Class Discussion:** Looking at the 1928 figures, why did Nazi planners start shifting their campaign target from industrial city workers toward struggling rural farmers even before the Wall Street Crash?",
             "hinge_question": "Looking at the 1928 figures, why did Nazi planners start shifting their campaign target from industrial city workers toward struggling rural farmers even before the Wall Street Crash?"
           },
           "text": "Parties and Results:\n• Social Democratic Party (SPD): 153 seats (29.8%)\n• German National People’s Party (DNVP): 73 seats (14.2%)\n• Centre Party (Zentrum): 61 seats (12.1%)\n• Communist Party (KPD): 54 seats (10.6%)\n• German Democratic Party (DDP): 25 seats (4.8%)\n• German People’s Party (DVP): 45 seats (8.7%)\n• National Socialist German Workers’ Party (NSDAP): 12 seats (2.6%)\nTotal Reichstag Seats: 491. Voter Turnout: 75.6%.",
@@ -12081,11 +12208,11 @@ const unitData = {
           }
         ],
         "source_context": {
-          "Source A": "Following the October 1929 Wall Street Crash, American banks abruptly recalled short-term loans from Germany, triggering massive industrial bankruptcies, factory closures, and rising unemployment. **Hinge Question:** Why did rising Communist support in working-class districts like Wedding actually help increase Nazi votes among fearful middle-class and rural Germans?",
-          "Source B": "Between 1930 and 1932, Centre Party Chancellor Heinrich Brüning bypassed the deadlocked Reichstag, using Hindenburg's Article 48 emergency powers to slash state spending, unemployment benefits, and public sector salaries. **Hinge Question:** Once Brüning began governing routinely through Article 48 decrees rather than Reichstag majorities in 1930, how much real parliamentary democracy remained even before Hitler took office?",
-          "Source C": "By 1932, the SA had grown to over 400,000 men, marching through working-class neighbourhoods to intimidate communist opponents and demonstrate that the Nazi Party possessed the physical power to restore order. **Hinge Question:** Why did Goebbels and Hitler balance disciplined mass parades like Source E with deliberate violent clashes against Communist Red Front fighters?",
-          "Source D": "Created by Goebbels' top artist Mjölnir for the 1932 presidential and Reichstag campaigns, \"Our Last Hope: Hitler\" became the definitive visual image of Nazi appeal during the Great Depression. **Hinge Question:** Why was projecting Hitler as a classless, messianic figure in posters like Source D far more effective in 1932 than repeating the detailed 1920 25-Point Programme?",
-          "Source E": "Written by a middle-class Berlin teenager who joined the Hitler Youth movement in 1932, Maschmann's memoir provides deep insight into why respectable German families turned to Hitler out of dread of Communism and economic ruin. **Hinge Question:** How do sources from working-class districts and middle-class homes together explain why the NSDAP jumped from 12 seats in 1928 to 230 seats in July 1932?"
+          "Source A": "Following the October 1929 Wall Street Crash, American banks abruptly recalled short-term loans from Germany, triggering massive industrial bankruptcies, factory closures, and rising unemployment. **Class Discussion:** Why did rising Communist support in working-class districts like Wedding actually help increase Nazi votes among fearful middle-class and rural Germans?",
+          "Source B": "Between 1930 and 1932, Centre Party Chancellor Heinrich Brüning bypassed the deadlocked Reichstag, using Hindenburg's Article 48 emergency powers to slash state spending, unemployment benefits, and public sector salaries. **Class Discussion:** Once Brüning began governing routinely through Article 48 decrees rather than Reichstag majorities in 1930, how much real parliamentary democracy remained even before Hitler took office?",
+          "Source C": "By 1932, the SA had grown to over 400,000 men, marching through working-class neighbourhoods to intimidate communist opponents and demonstrate that the Nazi Party possessed the physical power to restore order. **Class Discussion:** Why did Goebbels and Hitler balance disciplined mass parades like Source E with deliberate violent clashes against Communist Red Front fighters?",
+          "Source D": "Created by Goebbels' top artist Mjölnir for the 1932 presidential and Reichstag campaigns, \"Our Last Hope: Hitler\" became the definitive visual image of Nazi appeal during the Great Depression. **Class Discussion:** Why was projecting Hitler as a classless, messianic figure in posters like Source D far more effective in 1932 than repeating the detailed 1920 25-Point Programme?",
+          "Source E": "Written by a middle-class Berlin teenager who joined the Hitler Youth movement in 1932, Maschmann's memoir provides deep insight into why respectable German families turned to Hitler out of dread of Communism and economic ruin. **Class Discussion:** How do sources from working-class districts and middle-class homes together explain why the NSDAP jumped from 12 seats in 1928 to 230 seats in July 1932?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -12814,7 +12941,7 @@ const unitData = {
               "question_type": "Cause & Consequence",
               "model_answer": "When Wall Street banks recalled short-term loans, German factories shut overnight and desperate families faced evictions and hunger, destroying the prosperity that had kept voters loyal in 1928. Mass destitution drove millions away from moderate coalition parties toward the Communists (KPD) and the Nazis.",
               "teacher_notes": {
-                "source_context": "Following the October 1929 Wall Street Crash, American banks abruptly recalled short-term loans from Germany, triggering massive industrial bankruptcies, factory closures, and rising unemployment. **Hinge Question:** Why did rising Communist support in working-class districts like Wedding actually help increase Nazi votes among fearful middle-class and rural Germans?",
+                "source_context": "Following the October 1929 Wall Street Crash, American banks abruptly recalled short-term loans from Germany, triggering massive industrial bankruptcies, factory closures, and rising unemployment. **Class Discussion:** Why did rising Communist support in working-class districts like Wedding actually help increase Nazi votes among fearful middle-class and rural Germans?",
                 "hinge_question": "Why did rising Communist support in working-class districts like Wedding actually help increase Nazi votes among fearful middle-class and rural Germans?"
               },
               "text": "The economic collapse following the recall of American short-term loans has generated catastrophic social distress across greater Berlin. Industrial production has slumped by nearly 40%. Long queues of desperate unemployed workers form daily outside the labour exchanges in Neukölln and Wedding. Eviction notices have multiplied tenfold, and thousands of homeless families are forced to dwell in unheated shacks on the city periphery. Communist and National Socialist agitation is intensifying daily.",
@@ -12857,7 +12984,7 @@ const unitData = {
               "question_type": "Author’s Purpose",
               "model_answer": "By using President Hindenburg’s Article 48 emergency powers to cut benefits and wages during record unemployment, Brüning made Weimar democracy look both heartless and broken. Ordinary voters watched parliament sidestepped while prices and poverty worsened, earning him the hated nickname \"Hunger Chancellor\".",
               "teacher_notes": {
-                "source_context": "Between 1930 and 1932, Centre Party Chancellor Heinrich Brüning bypassed the deadlocked Reichstag, using Hindenburg's Article 48 emergency powers to slash state spending, unemployment benefits, and public sector salaries. **Hinge Question:** Once Brüning began governing routinely through Article 48 decrees rather than Reichstag majorities in 1930, how much real parliamentary democracy remained even before Hitler took office?",
+                "source_context": "Between 1930 and 1932, Centre Party Chancellor Heinrich Brüning bypassed the deadlocked Reichstag, using Hindenburg's Article 48 emergency powers to slash state spending, unemployment benefits, and public sector salaries. **Class Discussion:** Once Brüning began governing routinely through Article 48 decrees rather than Reichstag majorities in 1930, how much real parliamentary democracy remained even before Hitler took office?",
                 "hinge_question": "Once Brüning began governing routinely through Article 48 decrees rather than Reichstag majorities in 1930, how much real parliamentary democracy remained even before Hitler took office?"
               },
               "question": "Examine Chancellor Heinrich Brüning’s December 1931 Article 48 decree (Source B), slashing civil-service pay, pensions, and war disability allowances by 9% without Reichstag approval. Why did policies aimed at balancing the budget fatally undermine ordinary citizens’ faith in parliamentary democracy?",
@@ -12928,7 +13055,7 @@ const unitData = {
               "question_type": "Reliability & Provenance",
               "model_answer": "Having lived through middle-class panic in 1931 Berlin, Maschmann gives vivid insight into how fear of the Red Front made Nazism feel like self-defence to respectable families. Yet as a former Nazi leader writing after 1945, she had a strong motive to stress anti-Communist panic rather than antisemitism or personal ambition.",
               "teacher_notes": {
-                "source_context": "Written by a middle-class Berlin teenager who joined the Hitler Youth movement in 1932, Maschmann's memoir provides deep insight into why respectable German families turned to Hitler out of dread of Communism and economic ruin. **Hinge Question:** How do sources from working-class districts and middle-class homes together explain why the NSDAP jumped from 12 seats in 1928 to 230 seats in July 1932?",
+                "source_context": "Written by a middle-class Berlin teenager who joined the Hitler Youth movement in 1932, Maschmann's memoir provides deep insight into why respectable German families turned to Hitler out of dread of Communism and economic ruin. **Class Discussion:** How do sources from working-class districts and middle-class homes together explain why the NSDAP jumped from 12 seats in 1928 to 230 seats in July 1932?",
                 "hinge_question": "How do sources from working-class districts and middle-class homes together explain why the NSDAP jumped from 12 seats in 1928 to 230 seats in July 1932?"
               },
               "question": "Melita Maschmann wrote Source C decades after the war, recalling how 'one terrifying fear: Communist revolution' drove her conservative Berlin family toward Hitler in winter 1931. Why does writing as an ex-Nazi youth leader in a post-war memoir make her account valuable yet risky to accept uncritically?",
@@ -12970,7 +13097,7 @@ const unitData = {
               "question_type": "Propaganda & Motive",
               "model_answer": "Framing Hitler in huge glowing letters as the \"last hope\" of factory workers, white-collar clerks, and mothers alike turned despair into a unifying emotional crusade across social classes. Omitting detailed policies avoided splitting voters while projecting Hitler as a decisive saviour above squabbling Weimar parties.",
               "teacher_notes": {
-                "source_context": "Created by Goebbels' top artist Mjölnir for the 1932 presidential and Reichstag campaigns, \"Our Last Hope: Hitler\" became the definitive visual image of Nazi appeal during the Great Depression. **Hinge Question:** Why was projecting Hitler as a classless, messianic figure in posters like Source D far more effective in 1932 than repeating the detailed 1920 25-Point Programme?",
+                "source_context": "Created by Goebbels' top artist Mjölnir for the 1932 presidential and Reichstag campaigns, \"Our Last Hope: Hitler\" became the definitive visual image of Nazi appeal during the Great Depression. **Class Discussion:** Why was projecting Hitler as a classless, messianic figure in posters like Source D far more effective in 1932 than repeating the detailed 1920 25-Point Programme?",
                 "hinge_question": "Why was projecting Hitler as a classless, messianic figure in posters like Source D far more effective in 1932 than repeating the detailed 1920 25-Point Programme?"
               },
               "type": "visual",
@@ -13028,7 +13155,7 @@ const unitData = {
               "question_type": "Source Inference",
               "model_answer": "Marching in tight formation alongside uniformed state police made the 400,000-strong SA look like a disciplined, respectable force restoring street order rather than street brawlers. Ordinary onlookers seeing brownshirts parade unchallenged in broad daylight absorbed the impression that Nazi power was unstoppable.",
               "teacher_notes": {
-                "source_context": "By 1932, the SA had grown to over 400,000 men, marching through working-class neighbourhoods to intimidate communist opponents and demonstrate that the Nazi Party possessed the physical power to restore order. **Hinge Question:** Why did Goebbels and Hitler balance disciplined mass parades like Source E with deliberate violent clashes against Communist Red Front fighters?",
+                "source_context": "By 1932, the SA had grown to over 400,000 men, marching through working-class neighbourhoods to intimidate communist opponents and demonstrate that the Nazi Party possessed the physical power to restore order. **Class Discussion:** Why did Goebbels and Hitler balance disciplined mass parades like Source E with deliberate violent clashes against Communist Red Front fighters?",
                 "hinge_question": "Why did Goebbels and Hitler balance disciplined mass parades like Source E with deliberate violent clashes against Communist Red Front fighters?"
               },
               "type": "visual",
@@ -13132,7 +13259,7 @@ const unitData = {
                 "verdict": "AO3 (4 marks). Full marks awarded. Two distinct, valid inferences addressing the exact question focus, each supported by an exact verbatim quotation from the source."
               }
             },
-            "inWorkbook": true,
+            "inWorkbook": false,
             "examiner_tip": "Q1 Inference (4m): Make two distinct inferences backed by specific quotes or visual details from the source. Do NOT merely paraphrase the source, and do NOT include outside contextual knowledge (own knowledge earns 0 marks on Q1)."
           },
           {
@@ -13150,7 +13277,7 @@ const unitData = {
             ],
             "model": "<p>One decisive reason support for the Nazi Party increased in 1929–1932 was <strong>the Wall Street Crash and mass unemployment</strong>. When US bankers recalled short-term Dawes Plan loans after October 1929, major German banks collapsed, over 50,000 businesses went bankrupt, and industrial output dropped by forty per cent. Registered jobless totals climbed from 1.3 million in 1929 to six million by winter 1932. After the Grand Coalition fell, Chancellor Heinrich Brüning—hated as the 'Hunger Chancellor'—cut wages, raised taxes, and slashed unemployment pay via Article 48 decrees. Therefore, economic misery and democratic paralysis drove disillusioned Germans to increase their support for the Nazi Party.</p><p>Furthermore, support grew because <strong>middle-class and business fear of Communism pushed voters toward the SA and Hitler</strong>. As Communist Party, the KPD, support neared six million votes and 100 seats, bloody street brawls erupted with uniformed SA stormtroopers, making Weimar police look weak. Seeing red banners fill industrial districts terrified shopkeepers, farmers, and clerks, while 400,000 SA men ran soup kitchens and projected disciplined order, attracting funds from wealthy industrialists like Fritz Thyssen. Consequently, anti-communist panic increased support for the Nazi Party among property-owning voters.</p><p>Finally, support surged through <strong>Joseph Goebbels's modern propaganda and Hitler's personal campaigning</strong>. Goebbels tailored clear promises—'Work and Bread' for workers, food tariffs for farmers, and curbs on department stores for <em>Mittelstand</em> shopkeepers—while flying Hitler to four or five cities daily in 1932 alongside loudspeaker vans and radio broadcasts. Lifting NSDAP backing from 12 seats in 1928 to 230 seats, or 37.3 per cent, in July 1932 and 13.4 million presidential votes, Goebbels's dynamic campaigns turned protest into votes. As a result, modern propaganda dramatically increased support for the Nazi Party between 1929 and 1932.</p>",
             "scaffolding": {
-              "acronym": "3 PEEL Reasons • 3 PEEL Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
+              "acronym": "3 Linked Reasons • 3 Distinct Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
               "button_label": "Starters & Word Bank",
               "acronym_title": "",
               "guidance": "",
@@ -13207,16 +13334,15 @@ const unitData = {
                 "verdict": "AO1/AO2 (12 marks). Level 4 top (223 words). Three analytical paragraphs combining precise specification evidence with explicit causal explanations directly answering the question stem."
               }
             },
-            "inWorkbook": true,
-            "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical PEEL paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
+            "inWorkbook": false,
+            "examiner_tip": "Q2 Explain Why (12m): Write 3 linked causal paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
           },
           {
             "qCode": "3(a)",
             "tariff": "8 marks",
             "type": "utility_8m",
             "marks": 8,
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Pages 16–17",
+            "inWorkbook": false,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the growth in support for the Nazi Party in the years 1929–1932? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "sources": [
               {
@@ -13316,8 +13442,7 @@ const unitData = {
             "tariff": "4 marks",
             "type": "interp_diff_4m",
             "marks": 4,
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 17",
+            "inWorkbook": false,
             "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about the reasons for the growth in support for the Nazi Party in the years 1929–1932. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
             "interpretations": [
               {
@@ -13391,8 +13516,7 @@ const unitData = {
             "tariff": "4 marks",
             "type": "interp_why_4m",
             "marks": 4,
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 18",
+            "inWorkbook": false,
             "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the reasons for the growth in support for the Nazi Party in the years 1929–1932. You may use Sources B and C to help explain your answer. [4 marks]",
             "interpretations": [
               {
@@ -13502,8 +13626,7 @@ const unitData = {
             "tariff": "16 marks (+4 SPaG)",
             "type": "verdict_16m",
             "marks": 16,
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Pages 18–19",
+            "inWorkbook": false,
             "question": "Question 3(d): How far do you agree with Interpretation 2 about the reasons for the growth in support for the Nazi Party in the years 1929–1932? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
             "interpretations": [
               {
@@ -13627,6 +13750,87 @@ const unitData = {
             },
             "spag": 4,
             "spag_marks": 4
+          },
+          {
+            "tariff": "8 marks",
+            "type": "utility_8m",
+            "marks": 8,
+            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the growth of Nazi support in the years 1929–1932? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "examiner_tip": "Use Source B to analyse how Nazi propaganda targeted desperation across class lines with emotional hope (\"Our Last Hope\"), and use Source C to prove the real economic devastation driving radicalisation in Berlin. Evaluate each source separately on Content + 1 specific Provenance point (NOP) + Contextual Knowledge—never dismiss propaganda as \"biased = useless\".",
+            "model": "<p>Source B is very useful for showing how the Nazi Party crafted propaganda to turn economic misery into electoral support. The poster depicts bleak, exhausted faces—unemployed workers, a mother holding an infant, and an elderly man—under the stark slogan “Unsere letzte Hoffnung: HITLER”. This reflects Goebbels’s broad “catch-all” appeal during the Great Depression, when unemployment hit 6 million in 1932 and the NSDAP promised “Work and Bread” to desperate voters across classes. Because its origin and purpose are an official 1932 NSDAP election poster by Mjölnir, it cannot prove whether every voter genuinely believed Hitler alone could save them, yet its deliberate emotional pitch is strong evidence of why Nazi campaigning resonated more widely than traditional democratic parties.</p><p>Source C is highly useful for documenting the material crisis that pushed voters towards extremist parties. It reports a 40% slump in industrial production, long queues at labour exchanges in Neukölln and Wedding, and a tenfold rise in evictions, matching contextual knowledge that recalled US Dawes loans triggered bank collapses, falling farm prices, and rising KPD and NSDAP street agitation. As a confidential November 1930 police report written to monitor public order rather than win votes, its origin gives it strong credibility on everyday hardship in Berlin. Its limitation for the enquiry is that it captures only urban Berlin early in the slump, before rural Protestant voters drove the Nazis to 230 Reichstag seats in July 1932.</p>",
+            "scaffolding": {
+              "acronym": "Both Sources: Content, Context & Provenance (12 mins)",
+              "button_label": "Starters & Word Bank",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Source B is useful for an enquiry into the growth of Nazi support because its content shows...",
+                "From my own knowledge, by 1932... Its origin and purpose as a 1932 election poster make it useful because...",
+                "Separately, Source C is useful because its content reveals... As an internal police report, its provenance..."
+              ],
+              "connectives_label": "Connectives",
+              "connectives_bank": [
+                "Specifically, the source reveals",
+                "From my own knowledge",
+                "Furthermore, its origin and purpose",
+                "However, a limitation for this enquiry is",
+                "Separately, Source C is useful because"
+              ],
+              "vocab_bank": [
+                "Wall Street Crash (1929)",
+                "6 million unemployed",
+                "Dawes Plan loans",
+                "Mjölnir poster",
+                "Catch-all appeal",
+                "Work and Bread",
+                "Neukölln & Wedding",
+                "July 1932 (230 seats)",
+                "KPD fear",
+                "Radicalisation"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Comment",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Judgement on Surface Content)",
+                "text": "<p>Source B is useful because it shows sad, worried German workers and families looking to Hitler as their last hope during the hard years of 1932. Source C is also useful because the Berlin police report shows factories closing, people queuing at labour exchanges, and poor families being evicted from their homes.</p>",
+                "verdict": "AO3 (2 marks). Identifies relevant surface information from both sources but lacks developed contextual knowledge or provenance evaluation."
+              },
+              "tier_5m": {
+                "title": "5/8 Partial Utility",
+                "score": "5 / 8 Marks",
+                "level": "Level 2 (Developed Content & Context Analysis)",
+                "text": "<p>Source B is useful because it shows how the Nazi Party used emotional posters promising hope to unemployed workers, mothers, and older Germans in 1932, when six million Germans had no jobs. The poster wanted people to vote Hitler, so it exaggerates that he was Germany’s only choice, yet it still reveals how Nazi campaigning appealed to widespread misery after 1929.</p><p>Source C is also useful because the November 1930 police report gives clear facts about the crisis in Berlin: industrial production fell by forty percent, eviction notices multiplied tenfold, and both Communist and Nazi unrest grew daily after American loans were recalled in 1929. It shows the real hardship pushing voters towards extreme parties, though it only covers Berlin in 1930.</p>",
+                "verdict": "AO3 (5 marks). Explains content with accurate contextual knowledge, but provenance analysis (Nature, Origin, Purpose) is underdeveloped."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Source B is very useful for showing how the Nazi Party crafted propaganda to turn economic misery into electoral support. The poster depicts bleak, exhausted faces—unemployed workers, a mother holding an infant, and an elderly man—under the stark slogan “Unsere letzte Hoffnung: HITLER”. This reflects Goebbels’s broad “catch-all” appeal during the Great Depression, when unemployment hit 6 million in 1932 and the NSDAP promised “Work and Bread” to desperate voters across classes. Because its origin and purpose are an official 1932 NSDAP election poster by Mjölnir, it cannot prove whether every voter genuinely believed Hitler alone could save them, yet its deliberate emotional pitch is strong evidence of why Nazi campaigning resonated more widely than traditional democratic parties.</p><p>Source C is highly useful for documenting the material crisis that pushed voters towards extremist parties. It reports a 40% slump in industrial production, long queues at labour exchanges in Neukölln and Wedding, and a tenfold rise in evictions, matching contextual knowledge that recalled US Dawes loans triggered bank collapses, falling farm prices, and rising KPD and NSDAP street agitation. As a confidential November 1930 police report written to monitor public order rather than win votes, its origin gives it strong credibility on everyday hardship in Berlin. Its limitation for the enquiry is that it captures only urban Berlin early in the slump, before rural Protestant voters drove the Nazis to 230 Reichstag seats in July 1932.</p>",
+                "verdict": "AO3 (8 marks). Full marks awarded. Evaluates Sources B and C separately, integrating precise content, specific provenance (NOP), and accurate contextual knowledge without generic bias claims."
+              }
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9 (Source Utility Lab)",
+            "sources": [
+              {
+                "id": "weimar_l7_source_d",
+                "letter": "B",
+                "title": "Source B: Mjölnir, ‘Unsere letzte Hoffnung: HITLER’ Election Poster (1932)",
+                "image": "/images/nazi_poster_our_last_hope.jpg",
+                "provenance": "From an NSDAP election poster designed by Hans Schweitzer (Mjölnir) for the 1932 German election campaigns."
+              },
+              {
+                "id": "weimar_l7_source_crash_effects",
+                "letter": "C",
+                "title": "Source C: Report of the Berlin Police President on Mass Unemployment and Evictions (November 1930)",
+                "provenance": "From Report of the Berlin Police President on Mass Unemployment and Evictions (November 1930).",
+                "content": "The economic collapse following the recall of American short-term loans has generated catastrophic social distress across greater Berlin. Industrial production has slumped by nearly 40%. Long queues of desperate unemployed workers form daily outside the labour exchanges in Neukölln and Wedding. Eviction notices have multiplied tenfold, and thousands of homeless families are forced to dwell in unheated shacks on the city periphery. Communist and National Socialist agitation is intensifying daily."
+              }
+            ]
           }
         ],
         "stimulus": [
@@ -14082,7 +14286,7 @@ const unitData = {
           "question_type": "Cause & Consequence",
           "model_answer": "When Wall Street banks recalled short-term loans, German factories shut overnight and desperate families faced evictions and hunger, destroying the prosperity that had kept voters loyal in 1928. Mass destitution drove millions away from moderate coalition parties toward the Communists (KPD) and the Nazis.",
           "teacher_notes": {
-            "source_context": "Following the October 1929 Wall Street Crash, American banks abruptly recalled short-term loans from Germany, triggering massive industrial bankruptcies, factory closures, and rising unemployment. **Hinge Question:** Why did rising Communist support in working-class districts like Wedding actually help increase Nazi votes among fearful middle-class and rural Germans?",
+            "source_context": "Following the October 1929 Wall Street Crash, American banks abruptly recalled short-term loans from Germany, triggering massive industrial bankruptcies, factory closures, and rising unemployment. **Class Discussion:** Why did rising Communist support in working-class districts like Wedding actually help increase Nazi votes among fearful middle-class and rural Germans?",
             "hinge_question": "Why did rising Communist support in working-class districts like Wedding actually help increase Nazi votes among fearful middle-class and rural Germans?"
           },
           "text": "The economic collapse following the recall of American short-term loans has generated catastrophic social distress across greater Berlin. Industrial production has slumped by nearly 40%. Long queues of desperate unemployed workers form daily outside the labour exchanges in Neukölln and Wedding. Eviction notices have multiplied tenfold, and thousands of homeless families are forced to dwell in unheated shacks on the city periphery. Communist and National Socialist agitation is intensifying daily.",
@@ -14111,7 +14315,7 @@ const unitData = {
           "question_type": "Author’s Purpose",
           "model_answer": "By using President Hindenburg’s Article 48 emergency powers to cut benefits and wages during record unemployment, Brüning made Weimar democracy look both heartless and broken. Ordinary voters watched parliament sidestepped while prices and poverty worsened, earning him the hated nickname \"Hunger Chancellor\".",
           "teacher_notes": {
-            "source_context": "Between 1930 and 1932, Centre Party Chancellor Heinrich Brüning bypassed the deadlocked Reichstag, using Hindenburg's Article 48 emergency powers to slash state spending, unemployment benefits, and public sector salaries. **Hinge Question:** Once Brüning began governing routinely through Article 48 decrees rather than Reichstag majorities in 1930, how much real parliamentary democracy remained even before Hitler took office?",
+            "source_context": "Between 1930 and 1932, Centre Party Chancellor Heinrich Brüning bypassed the deadlocked Reichstag, using Hindenburg's Article 48 emergency powers to slash state spending, unemployment benefits, and public sector salaries. **Class Discussion:** Once Brüning began governing routinely through Article 48 decrees rather than Reichstag majorities in 1930, how much real parliamentary democracy remained even before Hitler took office?",
             "hinge_question": "Once Brüning began governing routinely through Article 48 decrees rather than Reichstag majorities in 1930, how much real parliamentary democracy remained even before Hitler took office?"
           },
           "question": "Examine Chancellor Heinrich Brüning’s December 1931 Article 48 decree (Source B), slashing civil-service pay, pensions, and war disability allowances by 9% without Reichstag approval. Why did policies aimed at balancing the budget fatally undermine ordinary citizens’ faith in parliamentary democracy?",
@@ -14139,7 +14343,7 @@ const unitData = {
           "question_type": "Reliability & Provenance",
           "model_answer": "Having lived through middle-class panic in 1931 Berlin, Maschmann gives vivid insight into how fear of the Red Front made Nazism feel like self-defence to respectable families. Yet as a former Nazi leader writing after 1945, she had a strong motive to stress anti-Communist panic rather than antisemitism or personal ambition.",
           "teacher_notes": {
-            "source_context": "Written by a middle-class Berlin teenager who joined the Hitler Youth movement in 1932, Maschmann's memoir provides deep insight into why respectable German families turned to Hitler out of dread of Communism and economic ruin. **Hinge Question:** How do sources from working-class districts and middle-class homes together explain why the NSDAP jumped from 12 seats in 1928 to 230 seats in July 1932?",
+            "source_context": "Written by a middle-class Berlin teenager who joined the Hitler Youth movement in 1932, Maschmann's memoir provides deep insight into why respectable German families turned to Hitler out of dread of Communism and economic ruin. **Class Discussion:** How do sources from working-class districts and middle-class homes together explain why the NSDAP jumped from 12 seats in 1928 to 230 seats in July 1932?",
             "hinge_question": "How do sources from working-class districts and middle-class homes together explain why the NSDAP jumped from 12 seats in 1928 to 230 seats in July 1932?"
           },
           "question": "Melita Maschmann wrote Source C decades after the war, recalling how 'one terrifying fear: Communist revolution' drove her conservative Berlin family toward Hitler in winter 1931. Why does writing as an ex-Nazi youth leader in a post-war memoir make her account valuable yet risky to accept uncritically?",
@@ -14167,7 +14371,7 @@ const unitData = {
           "question_type": "Propaganda & Motive",
           "model_answer": "Framing Hitler in huge glowing letters as the \"last hope\" of factory workers, white-collar clerks, and mothers alike turned despair into a unifying emotional crusade across social classes. Omitting detailed policies avoided splitting voters while projecting Hitler as a decisive saviour above squabbling Weimar parties.",
           "teacher_notes": {
-            "source_context": "Created by Goebbels' top artist Mjölnir for the 1932 presidential and Reichstag campaigns, \"Our Last Hope: Hitler\" became the definitive visual image of Nazi appeal during the Great Depression. **Hinge Question:** Why was projecting Hitler as a classless, messianic figure in posters like Source D far more effective in 1932 than repeating the detailed 1920 25-Point Programme?",
+            "source_context": "Created by Goebbels' top artist Mjölnir for the 1932 presidential and Reichstag campaigns, \"Our Last Hope: Hitler\" became the definitive visual image of Nazi appeal during the Great Depression. **Class Discussion:** Why was projecting Hitler as a classless, messianic figure in posters like Source D far more effective in 1932 than repeating the detailed 1920 25-Point Programme?",
             "hinge_question": "Why was projecting Hitler as a classless, messianic figure in posters like Source D far more effective in 1932 than repeating the detailed 1920 25-Point Programme?"
           },
           "type": "visual",
@@ -14194,7 +14398,7 @@ const unitData = {
           "question_type": "Source Inference",
           "model_answer": "Marching in tight formation alongside uniformed state police made the 400,000-strong SA look like a disciplined, respectable force restoring street order rather than street brawlers. Ordinary onlookers seeing brownshirts parade unchallenged in broad daylight absorbed the impression that Nazi power was unstoppable.",
           "teacher_notes": {
-            "source_context": "By 1932, the SA had grown to over 400,000 men, marching through working-class neighbourhoods to intimidate communist opponents and demonstrate that the Nazi Party possessed the physical power to restore order. **Hinge Question:** Why did Goebbels and Hitler balance disciplined mass parades like Source E with deliberate violent clashes against Communist Red Front fighters?",
+            "source_context": "By 1932, the SA had grown to over 400,000 men, marching through working-class neighbourhoods to intimidate communist opponents and demonstrate that the Nazi Party possessed the physical power to restore order. **Class Discussion:** Why did Goebbels and Hitler balance disciplined mass parades like Source E with deliberate violent clashes against Communist Red Front fighters?",
             "hinge_question": "Why did Goebbels and Hitler balance disciplined mass parades like Source E with deliberate violent clashes against Communist Red Front fighters?"
           },
           "type": "visual",
@@ -14517,11 +14721,11 @@ const unitData = {
           }
         ],
         "source_context": {
-          "Source A": "In November 1932, the Nazi Party suffered a major electoral setback, losing 2 million votes and 34 seats, while the KPD surged to 100 seats, convincing conservative elites that Hitler was fading and could be safely manipulated. **Hinge Question:** If Nazi electoral support was already falling in November 1932, why didn’t democratic parties simply form a majority coalition to keep Hitler out?",
-          "Source B": "General Kurt von Schleicher served as Chancellor for just 57 days; his failure to build a parliamentary majority and his alienation of wealthy Prussian landowners led directly to Hindenburg turning to Hitler. **Hinge Question:** Why did Hindenburg’s refusal to grant Schleicher emergency powers to rule by military decree leave Franz von Papen’s backstairs intrigue as the President’s last option?",
-          "Source C": "In late January 1933, Franz von Papen brushed aside warnings from conservative allies, insisting that his aristocratic cabinet majority and personal bond with Hindenburg would reduce Hitler to an obedient puppet. **Hinge Question:** Was Hitler \"handed\" power by conservative elites like Papen and Hindenburg, or did he force their hand through mass votes and SA street pressure?",
-          "Source D": "Published in Punch on 8 February 1933, days after Adolf Hitler was appointed Reich Chancellor. Vice-Chancellor Franz von Papen and 85-year-old President Paul von Hindenburg are depicted reluctantly hoisting Hitler onto their shoulders while cheering SA stormtroopers march past. **Hinge Question:** Compare Hindenburg’s grim sidelong glance and Papen’s strained face in Source E — why does the cartoonist place Hitler literally above both men’s heads?",
-          "Source E": "On 30 January 1933, the new coalition cabinet was photographed in the Reich Chancellery: out of twelve ministers, only three were National Socialists (Hitler, Frick, Göring), giving conservatives the illusion of control. **Hinge Question:** How soon after 30 January 1933 did the civilian illusion captured in Source D collapse?"
+          "Source A": "In November 1932, the Nazi Party suffered a major electoral setback, losing 2 million votes and 34 seats, while the KPD surged to 100 seats, convincing conservative elites that Hitler was fading and could be safely manipulated. **Class Discussion:** If Nazi electoral support was already falling in November 1932, why didn’t democratic parties simply form a majority coalition to keep Hitler out?",
+          "Source B": "General Kurt von Schleicher served as Chancellor for just 57 days; his failure to build a parliamentary majority and his alienation of wealthy Prussian landowners led directly to Hindenburg turning to Hitler. **Class Discussion:** Why did Hindenburg’s refusal to grant Schleicher emergency powers to rule by military decree leave Franz von Papen’s backstairs intrigue as the President’s last option?",
+          "Source C": "In late January 1933, Franz von Papen brushed aside warnings from conservative allies, insisting that his aristocratic cabinet majority and personal bond with Hindenburg would reduce Hitler to an obedient puppet. **Class Discussion:** Was Hitler \"handed\" power by conservative elites like Papen and Hindenburg, or did he force their hand through mass votes and SA street pressure?",
+          "Source D": "Published in Punch on 8 February 1933, days after Adolf Hitler was appointed Reich Chancellor. Vice-Chancellor Franz von Papen and 85-year-old President Paul von Hindenburg are depicted reluctantly hoisting Hitler onto their shoulders while cheering SA stormtroopers march past. **Class Discussion:** Compare Hindenburg’s grim sidelong glance and Papen’s strained face in Source E — why does the cartoonist place Hitler literally above both men’s heads?",
+          "Source E": "On 30 January 1933, the new coalition cabinet was photographed in the Reich Chancellery: out of twelve ministers, only three were National Socialists (Hitler, Frick, Göring), giving conservatives the illusion of control. **Class Discussion:** How soon after 30 January 1933 did the civilian illusion captured in Source D collapse?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -15242,7 +15446,7 @@ const unitData = {
               "question_type": "Cause & Consequence",
               "model_answer": "Losing two million votes and running low on campaign funds left Hitler looking weakened, persuading aristocratic conservatives like Papen that he could now be brought into a coalition cheaply and tamed. At the same time, the KPD’s surge to 100 seats terrified Hindenburg and elites into wanting Hitler’s mass support.",
               "teacher_notes": {
-                "source_context": "In November 1932, the Nazi Party suffered a major electoral setback, losing 2 million votes and 34 seats, while the KPD surged to 100 seats, convincing conservative elites that Hitler was fading and could be safely manipulated. **Hinge Question:** If Nazi electoral support was already falling in November 1932, why didn’t democratic parties simply form a majority coalition to keep Hitler out?",
+                "source_context": "In November 1932, the Nazi Party suffered a major electoral setback, losing 2 million votes and 34 seats, while the KPD surged to 100 seats, convincing conservative elites that Hitler was fading and could be safely manipulated. **Class Discussion:** If Nazi electoral support was already falling in November 1932, why didn’t democratic parties simply form a majority coalition to keep Hitler out?",
                 "hinge_question": "If Nazi electoral support was already falling in November 1932, why didn’t democratic parties simply form a majority coalition to keep Hitler out?"
               },
               "text": "Official Results:\n• NSDAP: 196 seats (33.1%, down from 230 seats / 37.3% in July)\n• Social Democratic Party (SPD): 121 seats (20.4%)\n• Communist Party (KPD): 100 seats (16.9%, up from 89 seats / 14.3%)\n• Centre Party (Zentrum): 70 seats (11.9%)\n• German National People’s Party (DNVP): 51 seats (8.8%)\nAnalysis: The NSDAP suffered a net loss of 2 million votes and 34 Reichstag seats. Party coffers are bankrupt following exhausting campaigns.",
@@ -15318,7 +15522,7 @@ const unitData = {
               "question_type": "Author’s Purpose",
               "model_answer": "Papen was reassuring wary aristocratic allies and President Hindenburg that an 11-to-3 conservative cabinet majority would tame Hitler like an inexperienced junior partner. In his arrogance, he ignored that putting Wilhelm Frick over the Interior and Hermann Göring over the Prussian police handed the Nazis control of armed policing.",
               "teacher_notes": {
-                "source_context": "In late January 1933, Franz von Papen brushed aside warnings from conservative allies, insisting that his aristocratic cabinet majority and personal bond with Hindenburg would reduce Hitler to an obedient puppet. **Hinge Question:** Was Hitler \"handed\" power by conservative elites like Papen and Hindenburg, or did he force their hand through mass votes and SA street pressure?",
+                "source_context": "In late January 1933, Franz von Papen brushed aside warnings from conservative allies, insisting that his aristocratic cabinet majority and personal bond with Hindenburg would reduce Hitler to an obedient puppet. **Class Discussion:** Was Hitler \"handed\" power by conservative elites like Papen and Hindenburg, or did he force their hand through mass votes and SA street pressure?",
                 "hinge_question": "Was Hitler \"handed\" power by conservative elites like Papen and Hindenburg, or did he force their hand through mass votes and SA street pressure?"
               },
               "question": "In Source B (late January 1933), Franz von Papen dismissed conservative fears by boasting 'In my cabinet he is completely boxed in... only two of his party followers with him'. Who was Papen really trying to reassure—and what crucial power did he overlook?",
@@ -15346,7 +15550,7 @@ const unitData = {
               "question_type": "Source Inference",
               "model_answer": "Turning to an army general with no parliamentary majority showed real power had already passed from elected Reichstag voters into President Hindenburg’s backroom circle. Yet Schleicher’s uniform could not save him once he failed to split the Nazis via Gregor Strasser or hold Prussian landowners’ trust.",
               "teacher_notes": {
-                "source_context": "General Kurt von Schleicher served as Chancellor for just 57 days; his failure to build a parliamentary majority and his alienation of wealthy Prussian landowners led directly to Hindenburg turning to Hitler. **Hinge Question:** Why did Hindenburg’s refusal to grant Schleicher emergency powers to rule by military decree leave Franz von Papen’s backstairs intrigue as the President’s last option?",
+                "source_context": "General Kurt von Schleicher served as Chancellor for just 57 days; his failure to build a parliamentary majority and his alienation of wealthy Prussian landowners led directly to Hindenburg turning to Hitler. **Class Discussion:** Why did Hindenburg’s refusal to grant Schleicher emergency powers to rule by military decree leave Franz von Papen’s backstairs intrigue as the President’s last option?",
                 "hinge_question": "Why did Hindenburg’s refusal to grant Schleicher emergency powers to rule by military decree leave Franz von Papen’s backstairs intrigue as the President’s last option?"
               },
               "type": "visual",
@@ -15418,7 +15622,7 @@ const unitData = {
               "question_type": "Cross-Referencing",
               "model_answer": "Wearing a plain dark suit alongside respected aristocratic ministers reassured nervous President Hindenburg, foreign ambassadors, and middle-class Germans that Hitler would govern responsibly inside constitutional rules. That calm facade concealed how rapidly Frick, Göring, and the SA were preparing to dismantle democracy.",
               "teacher_notes": {
-                "source_context": "On 30 January 1933, the new coalition cabinet was photographed in the Reich Chancellery: out of twelve ministers, only three were National Socialists (Hitler, Frick, Göring), giving conservatives the illusion of control. **Hinge Question:** How soon after 30 January 1933 did the civilian illusion captured in Source D collapse?",
+                "source_context": "On 30 January 1933, the new coalition cabinet was photographed in the Reich Chancellery: out of twelve ministers, only three were National Socialists (Hitler, Frick, Göring), giving conservatives the illusion of control. **Class Discussion:** How soon after 30 January 1933 did the civilian illusion captured in Source D collapse?",
                 "hinge_question": "How soon after 30 January 1933 did the civilian illusion captured in Source D collapse?"
               },
               "type": "visual",
@@ -15446,7 +15650,7 @@ const unitData = {
               "question_type": "Reliability & Provenance",
               "model_answer": "Partridge brilliantly exposes the cynical mutual exploitation inside the 30 January deal, showing reluctant elites physically lifting a boot-clad Nazi leader above cheering stormtroopers while secretly cursing him. As a foreign cartoonist, however, he still calls it a \"temporary\" triangle, underestimating how swiftly Hitler would smash his conservative partners.",
               "teacher_notes": {
-                "source_context": "Published in Punch on 8 February 1933, days after Adolf Hitler was appointed Reich Chancellor. Vice-Chancellor Franz von Papen and 85-year-old President Paul von Hindenburg are depicted reluctantly hoisting Hitler onto their shoulders while cheering SA stormtroopers march past. **Hinge Question:** Compare Hindenburg’s grim sidelong glance and Papen’s strained face in Source E — why does the cartoonist place Hitler literally above both men’s heads?",
+                "source_context": "Published in Punch on 8 February 1933, days after Adolf Hitler was appointed Reich Chancellor. Vice-Chancellor Franz von Papen and 85-year-old President Paul von Hindenburg are depicted reluctantly hoisting Hitler onto their shoulders while cheering SA stormtroopers march past. **Class Discussion:** Compare Hindenburg’s grim sidelong glance and Papen’s strained face in Source E — why does the cartoonist place Hitler literally above both men’s heads?",
                 "hinge_question": "Compare Hindenburg’s grim sidelong glance and Papen’s strained face in Source E — why does the cartoonist place Hitler literally above both men’s heads?"
               },
               "type": "visual",
@@ -15516,7 +15720,7 @@ const unitData = {
                 "verdict": "AO3 (4 marks). Full marks awarded. Two distinct, valid inferences addressing the exact question focus, each supported by an exact verbatim quotation from the source."
               }
             },
-            "inWorkbook": true,
+            "inWorkbook": false,
             "examiner_tip": "Q1 Inference (4m): Make two distinct inferences backed by specific quotes or visual details from the source. Do NOT merely paraphrase the source, and do NOT include outside contextual knowledge (own knowledge earns 0 marks on Q1)."
           },
           {
@@ -15534,7 +15738,7 @@ const unitData = {
             ],
             "model": "<p>One decisive reason Adolf Hitler was appointed Chancellor in January 1933 was <strong>the political stalemate shown by the November 1932 election results</strong>. Although the NSDAP lost two million votes and thirty-four seats—falling from 230 to 196 MPs and suffering cash shortages—it stayed Germany's largest party while rising KPD seats prevented any democratic majority. After Franz von Papen's 'Cabinet of Barons' faced nearly ninety per cent Reichstag opposition and General Kurt von Schleicher failed to split the Nazis via Gregor Strasser, conservative elites saw no alternative without Nazi backing. Therefore, the November 1932 election stalemate helped bring about Hitler's appointment as Chancellor by leaving Weimar ungovernable.</p><p>Furthermore, elite pressure grew through <strong>Kurt von Schleicher's failure and business fear of communism</strong>. Appointed in December 1932, Schleicher alienated Hindenburg's aristocratic Prussian landowner friends by proposing to split bankrupt Junker estates among jobless settlers, forcing his resignation on 28 January. Meanwhile, bankers and industrialists like Hjalmar Schacht—who had petitioned Hindenburg in November 1932—feared Schleicher's economic plans and urged Hitler's appointment to guard property from communism. Consequently, elite distrust of Schleicher pushed conservatives toward appointing Hitler as Chancellor.</p><p>Crucially, Hitler's rise was clinched by <strong>the backstairs political intrigue of Franz von Papen in January 1933</strong>. Seeking revenge against Schleicher, Papen met Hitler secretly at banker Kurt von Schröder's villa on 4 January and lobbied Hindenburg's circle through Otto Meissner and Oskar von Hindenburg. Arguing that conservative ministers would outnumber three Nazis — Hitler, Frick, and Göring — and 'push Hitler into a corner until he squeaks', Papen persuaded Hindenburg. As a result, Papen's backstairs intrigue directly secured Hitler's legal appointment as Chancellor on 30 January 1933.</p>",
             "scaffolding": {
-              "acronym": "3 PEEL Reasons • 3 PEEL Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
+              "acronym": "3 Linked Reasons • 3 Distinct Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
               "button_label": "Starters & Word Bank",
               "acronym_title": "",
               "guidance": "",
@@ -15591,8 +15795,8 @@ const unitData = {
                 "verdict": "AO1/AO2 (12 marks). Level 4 top (225 words). Three analytical paragraphs combining precise specification evidence with explicit causal explanations directly answering the question stem."
               }
             },
-            "inWorkbook": true,
-            "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical PEEL paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
+            "inWorkbook": false,
+            "examiner_tip": "Q2 Explain Why (12m): Write 3 linked causal paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
           },
           {
             "qCode": "3(a)",
@@ -15766,7 +15970,7 @@ const unitData = {
             "tariff": "4 marks",
             "type": "interp_why_4m",
             "marks": 4,
-            "inWorkbook": false,
+            "inWorkbook": true,
             "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about how Hitler became Chancellor in 1933. You may use Sources B and C to help explain your answer. [4 marks]",
             "interpretations": [
               {
@@ -15865,7 +16069,8 @@ const unitData = {
                 "text": "<p>One reason Interpretations 1 and 2 give different views is that the historians have focused on different timescales and weighted contrasting primary evidence—structural Reichstag figures versus private accounts of January 1933 deals. Interpretation 1 places weight on parliamentary arithmetic like Source B, showing the NSDAP on 196 seats and KPD on 100 seats holding a blocking majority that paralysed democracy and forced reliance on Article 48. Conversely, Interpretation 2 weights private elite evidence like Source C—and the NSDAP's drop from 230 to 196 seats in Source B—where Papen boasts \"We have hired him\" and claims Hitler is \"boxed in.\"</p>",
                 "verdict": "AO4 Level 2 (4 marks). Clearly explains differing analytical lens (long-term parliamentary paralysis vs short-term elite agency) anchored explicitly in Source B and Source C."
               }
-            }
+            },
+            "workbook_badge": "In Printed Workbook • Page 11"
           },
           {
             "qCode": "3(d)",
@@ -16413,7 +16618,7 @@ const unitData = {
           "question_type": "Cause & Consequence",
           "model_answer": "Losing two million votes and running low on campaign funds left Hitler looking weakened, persuading aristocratic conservatives like Papen that he could now be brought into a coalition cheaply and tamed. At the same time, the KPD’s surge to 100 seats terrified Hindenburg and elites into wanting Hitler’s mass support.",
           "teacher_notes": {
-            "source_context": "In November 1932, the Nazi Party suffered a major electoral setback, losing 2 million votes and 34 seats, while the KPD surged to 100 seats, convincing conservative elites that Hitler was fading and could be safely manipulated. **Hinge Question:** If Nazi electoral support was already falling in November 1932, why didn’t democratic parties simply form a majority coalition to keep Hitler out?",
+            "source_context": "In November 1932, the Nazi Party suffered a major electoral setback, losing 2 million votes and 34 seats, while the KPD surged to 100 seats, convincing conservative elites that Hitler was fading and could be safely manipulated. **Class Discussion:** If Nazi electoral support was already falling in November 1932, why didn’t democratic parties simply form a majority coalition to keep Hitler out?",
             "hinge_question": "If Nazi electoral support was already falling in November 1932, why didn’t democratic parties simply form a majority coalition to keep Hitler out?"
           },
           "text": "Official Results:\n• NSDAP: 196 seats (33.1%, down from 230 seats / 37.3% in July)\n• Social Democratic Party (SPD): 121 seats (20.4%)\n• Communist Party (KPD): 100 seats (16.9%, up from 89 seats / 14.3%)\n• Centre Party (Zentrum): 70 seats (11.9%)\n• German National People’s Party (DNVP): 51 seats (8.8%)\nAnalysis: The NSDAP suffered a net loss of 2 million votes and 34 Reichstag seats. Party coffers are bankrupt following exhausting campaigns.",
@@ -16442,7 +16647,7 @@ const unitData = {
           "question_type": "Author’s Purpose",
           "model_answer": "Papen was reassuring wary aristocratic allies and President Hindenburg that an 11-to-3 conservative cabinet majority would tame Hitler like an inexperienced junior partner. In his arrogance, he ignored that putting Wilhelm Frick over the Interior and Hermann Göring over the Prussian police handed the Nazis control of armed policing.",
           "teacher_notes": {
-            "source_context": "In late January 1933, Franz von Papen brushed aside warnings from conservative allies, insisting that his aristocratic cabinet majority and personal bond with Hindenburg would reduce Hitler to an obedient puppet. **Hinge Question:** Was Hitler \"handed\" power by conservative elites like Papen and Hindenburg, or did he force their hand through mass votes and SA street pressure?",
+            "source_context": "In late January 1933, Franz von Papen brushed aside warnings from conservative allies, insisting that his aristocratic cabinet majority and personal bond with Hindenburg would reduce Hitler to an obedient puppet. **Class Discussion:** Was Hitler \"handed\" power by conservative elites like Papen and Hindenburg, or did he force their hand through mass votes and SA street pressure?",
             "hinge_question": "Was Hitler \"handed\" power by conservative elites like Papen and Hindenburg, or did he force their hand through mass votes and SA street pressure?"
           },
           "question": "In Source B (late January 1933), Franz von Papen dismissed conservative fears by boasting 'In my cabinet he is completely boxed in... only two of his party followers with him'. Who was Papen really trying to reassure—and what crucial power did he overlook?",
@@ -16470,7 +16675,7 @@ const unitData = {
           "question_type": "Source Inference",
           "model_answer": "Turning to an army general with no parliamentary majority showed real power had already passed from elected Reichstag voters into President Hindenburg’s backroom circle. Yet Schleicher’s uniform could not save him once he failed to split the Nazis via Gregor Strasser or hold Prussian landowners’ trust.",
           "teacher_notes": {
-            "source_context": "General Kurt von Schleicher served as Chancellor for just 57 days; his failure to build a parliamentary majority and his alienation of wealthy Prussian landowners led directly to Hindenburg turning to Hitler. **Hinge Question:** Why did Hindenburg’s refusal to grant Schleicher emergency powers to rule by military decree leave Franz von Papen’s backstairs intrigue as the President’s last option?",
+            "source_context": "General Kurt von Schleicher served as Chancellor for just 57 days; his failure to build a parliamentary majority and his alienation of wealthy Prussian landowners led directly to Hindenburg turning to Hitler. **Class Discussion:** Why did Hindenburg’s refusal to grant Schleicher emergency powers to rule by military decree leave Franz von Papen’s backstairs intrigue as the President’s last option?",
             "hinge_question": "Why did Hindenburg’s refusal to grant Schleicher emergency powers to rule by military decree leave Franz von Papen’s backstairs intrigue as the President’s last option?"
           },
           "type": "visual",
@@ -16497,7 +16702,7 @@ const unitData = {
           "question_type": "Cross-Referencing",
           "model_answer": "Wearing a plain dark suit alongside respected aristocratic ministers reassured nervous President Hindenburg, foreign ambassadors, and middle-class Germans that Hitler would govern responsibly inside constitutional rules. That calm facade concealed how rapidly Frick, Göring, and the SA were preparing to dismantle democracy.",
           "teacher_notes": {
-            "source_context": "On 30 January 1933, the new coalition cabinet was photographed in the Reich Chancellery: out of twelve ministers, only three were National Socialists (Hitler, Frick, Göring), giving conservatives the illusion of control. **Hinge Question:** How soon after 30 January 1933 did the civilian illusion captured in Source D collapse?",
+            "source_context": "On 30 January 1933, the new coalition cabinet was photographed in the Reich Chancellery: out of twelve ministers, only three were National Socialists (Hitler, Frick, Göring), giving conservatives the illusion of control. **Class Discussion:** How soon after 30 January 1933 did the civilian illusion captured in Source D collapse?",
             "hinge_question": "How soon after 30 January 1933 did the civilian illusion captured in Source D collapse?"
           },
           "type": "visual",
@@ -16525,7 +16730,7 @@ const unitData = {
           "question_type": "Reliability & Provenance",
           "model_answer": "Partridge brilliantly exposes the cynical mutual exploitation inside the 30 January deal, showing reluctant elites physically lifting a boot-clad Nazi leader above cheering stormtroopers while secretly cursing him. As a foreign cartoonist, however, he still calls it a \"temporary\" triangle, underestimating how swiftly Hitler would smash his conservative partners.",
           "teacher_notes": {
-            "source_context": "Published in Punch on 8 February 1933, days after Adolf Hitler was appointed Reich Chancellor. Vice-Chancellor Franz von Papen and 85-year-old President Paul von Hindenburg are depicted reluctantly hoisting Hitler onto their shoulders while cheering SA stormtroopers march past. **Hinge Question:** Compare Hindenburg’s grim sidelong glance and Papen’s strained face in Source E — why does the cartoonist place Hitler literally above both men’s heads?",
+            "source_context": "Published in Punch on 8 February 1933, days after Adolf Hitler was appointed Reich Chancellor. Vice-Chancellor Franz von Papen and 85-year-old President Paul von Hindenburg are depicted reluctantly hoisting Hitler onto their shoulders while cheering SA stormtroopers march past. **Class Discussion:** Compare Hindenburg’s grim sidelong glance and Papen’s strained face in Source E — why does the cartoonist place Hitler literally above both men’s heads?",
             "hinge_question": "Compare Hindenburg’s grim sidelong glance and Papen’s strained face in Source E — why does the cartoonist place Hitler literally above both men’s heads?"
           },
           "type": "visual",
@@ -16821,11 +17026,11 @@ const unitData = {
           }
         ],
         "source_context": {
-          "Source A": "Promulgated fewer than 24 hours after the Reichstag burned, this emergency decree suspended fundamental constitutional civil liberties indefinitely, enabling the regime to arrest over 4,000 communists and silence opposition press ahead of the March election. **Hinge Question:** Why was suspending civil liberties under Article 48 more fatal to Weimar democracy than the physical burning of the Reichstag building itself?",
-          "Source B": "Speaking before an assembly surrounded by armed SA and SS men chanting threats of execution, Otto Wels led the 94 SPD deputies present in voting against the Enabling Act, preserving the party's democratic honour. **Hinge Question:** Why did the Catholic Centre Party vote in favour of the Enabling Act even though the SPD stood up to vote against it?",
-          "Source C": "Between March and July 1933, through *Gleichschaltung* (coordination), Hitler banned the KPD and SPD, forced the Catholic Centre and nationalist DNVP to dissolve, and outlawed all political parties except the NSDAP. **Hinge Question:** Why did Hitler still insist on clothing the destruction of multi-party democracy in formal parliamentary laws and decrees?",
-          "Source D": "Delivered by Chancellor Adolf Hitler to a uniformed Reichstag session at the Kroll Opera House in Berlin on 13 July 1934, two weeks after SS squads carried out the purge of Ernst Röhm and SA commanders on 30 June 1934. **Hinge Question:** Why did General Blomberg and the German army accept Hitler murdering two of their own generals during the Night of the Long Knives?",
-          "Source E": "On 2 August 1934, following President Hindenburg’s death, Hitler merged the offices of Chancellor and President into \"Führer and Reich Chancellor\", requiring all military personnel to swear a personal oath of loyalty to him. **Hinge Question:** Which moment between February 1933 and August 1934 do you think truly ended the Weimar Republic—and why?"
+          "Source A": "Promulgated fewer than 24 hours after the Reichstag burned, this emergency decree suspended fundamental constitutional civil liberties indefinitely, enabling the regime to arrest over 4,000 communists and silence opposition press ahead of the March election. **Class Discussion:** Why was suspending civil liberties under Article 48 more fatal to Weimar democracy than the physical burning of the Reichstag building itself?",
+          "Source B": "Speaking before an assembly surrounded by armed SA and SS men chanting threats of execution, Otto Wels led the 94 SPD deputies present in voting against the Enabling Act, preserving the party's democratic honour. **Class Discussion:** Why did the Catholic Centre Party vote in favour of the Enabling Act even though the SPD stood up to vote against it?",
+          "Source C": "Between March and July 1933, through *Gleichschaltung* (coordination), Hitler banned the KPD and SPD, forced the Catholic Centre and nationalist DNVP to dissolve, and outlawed all political parties except the NSDAP. **Class Discussion:** Why did Hitler still insist on clothing the destruction of multi-party democracy in formal parliamentary laws and decrees?",
+          "Source D": "Delivered by Chancellor Adolf Hitler to a uniformed Reichstag session at the Kroll Opera House in Berlin on 13 July 1934, two weeks after SS squads carried out the purge of Ernst Röhm and SA commanders on 30 June 1934. **Class Discussion:** Why did General Blomberg and the German army accept Hitler murdering two of their own generals during the Night of the Long Knives?",
+          "Source E": "On 2 August 1934, following President Hindenburg’s death, Hitler merged the offices of Chancellor and President into \"Führer and Reich Chancellor\", requiring all military personnel to swear a personal oath of loyalty to him. **Class Discussion:** Which moment between February 1933 and August 1934 do you think truly ended the Weimar Republic—and why?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -17577,7 +17782,7 @@ const unitData = {
               "question_type": "Cause & Consequence",
               "model_answer": "Between March and July 1933, the regime had already banned the KPD and SPD, smashed trade unions, and pressured conservative parties to dissolve themselves, leaving only the NSDAP standing. This decree legally locked that single-party monopoly in place and turned ordinary political organising into a prison offence.",
               "teacher_notes": {
-                "source_context": "Between March and July 1933, through *Gleichschaltung* (coordination), Hitler banned the KPD and SPD, forced the Catholic Centre and nationalist DNVP to dissolve, and outlawed all political parties except the NSDAP. **Hinge Question:** Why did Hitler still insist on clothing the destruction of multi-party democracy in formal parliamentary laws and decrees?",
+                "source_context": "Between March and July 1933, through *Gleichschaltung* (coordination), Hitler banned the KPD and SPD, forced the Catholic Centre and nationalist DNVP to dissolve, and outlawed all political parties except the NSDAP. **Class Discussion:** Why did Hitler still insist on clothing the destruction of multi-party democracy in formal parliamentary laws and decrees?",
                 "hinge_question": "Why did Hitler still insist on clothing the destruction of multi-party democracy in formal parliamentary laws and decrees?"
               },
               "text": "Article 1: The National Socialist German Workers’ Party constitutes the only political party in Germany.\nArticle 2: Whoever undertakes to maintain the organisational structure of another political party, or to form a new political party, will be punished with penal servitude up to three years or with imprisonment from six months to three years, unless greater punishment is incurred under other provisions.",
@@ -17606,7 +17811,7 @@ const unitData = {
               "question_type": "Author’s Purpose",
               "model_answer": "Framing the suspension of free speech, press, assembly, and privacy as an anti-Communist emergency gave SA auxiliaries and police legal cover to arrest 4,000 KPD rivals and silence opposition papers five days before polling. Crucially, the phrase \"until further notice\" meant temporary Article 48 powers never ended.",
               "teacher_notes": {
-                "source_context": "Promulgated fewer than 24 hours after the Reichstag burned, this emergency decree suspended fundamental constitutional civil liberties indefinitely, enabling the regime to arrest over 4,000 communists and silence opposition press ahead of the March election. **Hinge Question:** Why was suspending civil liberties under Article 48 more fatal to Weimar democracy than the physical burning of the Reichstag building itself?",
+                "source_context": "Promulgated fewer than 24 hours after the Reichstag burned, this emergency decree suspended fundamental constitutional civil liberties indefinitely, enabling the regime to arrest over 4,000 communists and silence opposition press ahead of the March election. **Class Discussion:** Why was suspending civil liberties under Article 48 more fatal to Weimar democracy than the physical burning of the Reichstag building itself?",
                 "hinge_question": "Why was suspending civil liberties under Article 48 more fatal to Weimar democracy than the physical burning of the Reichstag building itself?"
               },
               "question": "Read the 28 February 1933 Reichstag Fire Decree (Source B), suspending seven constitutional articles 'until further notice' as 'a defence against Communist acts of violence'. Why did Hitler need Hindenburg to sign this emergency decree before the March 1933 election rather than waiting for voters?",
@@ -17683,7 +17888,7 @@ const unitData = {
               "question_type": "Historical Significance",
               "model_answer": "With Communist deputies already jailed or hiding and conservative Catholic deputies ready to vote yes, Wels knew 94 SPD votes could not block the four-year dictatorship law. Speaking out under threat of death ensured democratic opposition stood permanently on the historical record rather than surrendering silently.",
               "teacher_notes": {
-                "source_context": "Speaking before an assembly surrounded by armed SA and SS men chanting threats of execution, Otto Wels led the 94 SPD deputies present in voting against the Enabling Act, preserving the party's democratic honour. **Hinge Question:** Why did the Catholic Centre Party vote in favour of the Enabling Act even though the SPD stood up to vote against it?",
+                "source_context": "Speaking before an assembly surrounded by armed SA and SS men chanting threats of execution, Otto Wels led the 94 SPD deputies present in voting against the Enabling Act, preserving the party's democratic honour. **Class Discussion:** Why did the Catholic Centre Party vote in favour of the Enabling Act even though the SPD stood up to vote against it?",
                 "hinge_question": "Why did the Catholic Centre Party vote in favour of the Enabling Act even though the SPD stood up to vote against it?"
               },
               "question": "In Source C (23 March 1933), SPD leader Otto Wels told a hall ringed by chanting SA and SS guards that 'No Enabling Act gives you the power to extinguish ideas that are eternal'. Why did Wels deliver this defiant speech knowing the Enabling Act would pass anyway?",
@@ -17728,7 +17933,7 @@ const unitData = {
               "question_type": "Reliability & Provenance",
               "model_answer": "Speaking after SS squads had already murdered Ernst Röhm and conservative rivals like Schleicher without trial, Hitler could invent any mutiny excuse to satisfy the German army and public. Yet openly proclaiming himself above regular courts is chillingly honest proof that his word now replaced the rule of law.",
               "teacher_notes": {
-                "source_context": "Delivered by Chancellor Adolf Hitler to a uniformed Reichstag session at the Kroll Opera House in Berlin on 13 July 1934, two weeks after SS squads carried out the purge of Ernst Röhm and SA commanders on 30 June 1934. **Hinge Question:** Why did General Blomberg and the German army accept Hitler murdering two of their own generals during the Night of the Long Knives?",
+                "source_context": "Delivered by Chancellor Adolf Hitler to a uniformed Reichstag session at the Kroll Opera House in Berlin on 13 July 1934, two weeks after SS squads carried out the purge of Ernst Röhm and SA commanders on 30 June 1934. **Class Discussion:** Why did General Blomberg and the German army accept Hitler murdering two of their own generals during the Night of the Long Knives?",
                 "hinge_question": "Why did General Blomberg and the German army accept Hitler murdering two of their own generals during the Night of the Long Knives?"
               },
               "question": "Two weeks after ordering the Night of the Long Knives, Hitler told a uniformed Reichstag in Source D (13 July 1934) that he acted as 'the supreme judge of the German people' to crush mutiny. Why does delivering this speech after the killings make it revealing evidence of Nazi power—yet unreliable as proof of an SA plot?",
@@ -17776,7 +17981,7 @@ const unitData = {
               "question_type": "Change & Continuity",
               "model_answer": "Under the Weimar Republic, soldiers swore loyalty to the German constitution, leaving the army as an independent power that could restrain or overthrow a chancellor. Binding every officer personally before God to Adolf Hitler made opposing the Führer feel like religious perjury and military mutiny.",
               "teacher_notes": {
-                "source_context": "On 2 August 1934, following President Hindenburg’s death, Hitler merged the offices of Chancellor and President into \"Führer and Reich Chancellor\", requiring all military personnel to swear a personal oath of loyalty to him. **Hinge Question:** Which moment between February 1933 and August 1934 do you think truly ended the Weimar Republic—and why?",
+                "source_context": "On 2 August 1934, following President Hindenburg’s death, Hitler merged the offices of Chancellor and President into \"Führer and Reich Chancellor\", requiring all military personnel to swear a personal oath of loyalty to him. **Class Discussion:** Which moment between February 1933 and August 1934 do you think truly ended the Weimar Republic—and why?",
                 "hinge_question": "Which moment between February 1933 and August 1934 do you think truly ended the Weimar Republic—and why?"
               },
               "text": "The Armed Forces Oath: \"I swear by God this sacred oath, that I will render unconditional obedience to the Führer of the German Reich and People, Adolf Hitler, the Supreme Commander of the Armed Forces, and that as a brave soldier I will at all times be prepared to stake my life for this oath.\"\nThe Civil Service Oath: \"I swear: I will be loyal and obedient to the Führer of the German Reich and People, Adolf Hitler, observe the laws, and conscientiously fulfill my official duties, so help me God.\"",
@@ -17803,6 +18008,61 @@ const unitData = {
         "title": "Edexcel GCSE (9–1) Paper 3 Exam Practice",
         "tariff": "Section A (4 marks & 12 marks)",
         "questions": [
+          {
+            "tariff": "4 marks",
+            "type": "4-mark",
+            "marks": 4,
+            "qCode": "1",
+            "question": "Give two things you can infer from Source A about Nazi control over parliament during the Enabling Act debate (March 1933).",
+            "sources": [
+              {
+                "id": "weimar_l9_enabling_act_photo",
+                "letter": "A",
+                "title": "Source A: Passing the Enabling Act Inside the Kroll Opera House (23 March 1933)",
+                "image": "/images/kroll_opera_enabling_act_1933.jpg",
+                "provenance": "From a contemporary press photograph taken during the Reichstag session at the Kroll Opera House, Berlin, 23 March 1933 (Bundesarchiv)."
+              }
+            ],
+            "model": "<p><strong>(i) What I can infer:</strong><br>The Nazi Party dominated Germany’s national parliament.<br><strong>Details in the source that tell me this:</strong><br>A giant swastika banner hangs directly behind the speaker’s podium, filling the front wall.</p><p><strong>(ii) What I can infer:</strong><br>Hitler commanded proceedings under close party oversight.<br><strong>Details in the source that tell me this:</strong><br>Hitler addresses packed deputies from the lectern while uniformed men sit on the raised platform.</p>",
+            "scaffolding": {
+              "acronym": "Source Inference: Two Supported Deductions (5 mins)",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One thing I can infer from Source A about Nazi control over parliament in March 1933 is that...",
+                "Details in the source that tell me this are...",
+                "A second thing I can infer about Nazi control over parliament in March 1933 is that..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom (Unsupported Inference)",
+                "text": "<p>I can infer that the Nazis dominated the parliament building during the Enabling Act debate in March 1933.</p>",
+                "verdict": "AO3 (1 mark). Valid inference relevant to the enquiry focus, but unsupported by a specific detail visible in the source."
+              },
+              "tier_2m": {
+                "title": "2/4 Single Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (One Supported Inference)",
+                "text": "<p><strong>(i) What I can infer:</strong><br>The Nazi Party dominated Germany’s national parliament.<br><strong>Details in the source that tell me this:</strong><br>A giant swastika banner hangs directly behind the speaker’s podium, filling the front wall.</p>",
+                "verdict": "AO3 (2 marks). One valid inference supported by a clear visual detail from the source, but a second distinct supported inference is missing."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Exam Standard)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>(i) What I can infer:</strong><br>The Nazi Party dominated Germany’s national parliament.<br><strong>Details in the source that tell me this:</strong><br>A giant swastika banner hangs directly behind the speaker’s podium, filling the front wall.</p><p><strong>(ii) What I can infer:</strong><br>Hitler commanded proceedings under close party oversight.<br><strong>Details in the source that tell me this:</strong><br>Hitler addresses packed deputies from the lectern while uniformed men sit on the raised platform.</p>",
+                "verdict": "AO3 (4 marks). Full marks awarded. Two distinct inferences in own words, each backed by an exact visual detail from the source. Zero outside knowledge added."
+              }
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5",
+            "examiner_tip": "Q1 Inference (4m): Make two distinct deductions backed by specific visual details from the photograph. Do NOT merely describe the picture, and do NOT include outside knowledge (own knowledge earns 0 marks on Q1)."
+          },
           {
             "tariff": "4 marks",
             "type": "4-mark",
@@ -17844,7 +18104,7 @@ const unitData = {
                 "verdict": "AO3 (4 marks). Full marks awarded. Two distinct, valid inferences addressing the exact question focus, each supported by an exact verbatim quotation from the source."
               }
             },
-            "inWorkbook": true,
+            "inWorkbook": false,
             "examiner_tip": "Q1 Inference (4m): Make two distinct inferences backed by specific quotes or visual details from the source. Do NOT merely paraphrase the source, and do NOT include outside contextual knowledge (own knowledge earns 0 marks on Q1)."
           },
           {
@@ -17862,7 +18122,7 @@ const unitData = {
             ],
             "model": "<p>One decisive reason the Nazi regime established a one-party dictatorship was <strong>the Reichstag Fire of February 1933 and its emergency decree</strong>. When Dutch communist Marinus van der Lubbe was arrested inside the burning Reichstag on 27 February 1933, Hitler and Göring claimed it signalled a communist uprising. Next morning, Hindenburg signed the Reichstag Fire Decree under Article 48, suspending civil liberties so police could tap phones and hold suspects without trial, while 50,000 SA auxiliary police arrested over four thousand Communists and journalists. Therefore, the Reichstag Fire enabled the Nazi regime to establish a dictatorship by crushing left-wing opposition before the March election.</p><p>Furthermore, Hitler dismantled democracy through <strong>the March 1933 Enabling Act and the banning of rivals</strong>. After winning 43.9 per cent on 5 March, Hitler brought the Enabling Act to the Kroll Opera House on 23 March, barring 81 Communist deputies and ringing the hall with armed SS and SA guards. Fooled by promises over Catholic schools, the Centre Party backed the bill, passing it 444–94 despite Otto Wels's SPD opposition. Hitler then smashed unions in May 1933, banned all other parties in July, and abolished regional <em>Länder</em> parliaments in January 1934. Consequently, the Enabling Act created a one-party dictatorship by ending parliamentary law-making.</p><p>Finally, absolute power was secured through <strong>the Night of the Long Knives in June 1934 and Hindenburg's death</strong>. When Ernst Röhm's three-million-strong SA demanded a 'second revolution' absorbing the regular army, SS squads murdered Röhm, Gregor Strasser, and around 400 rivals on 30 June 1934, winning generals' backing. When President Hindenburg died on 2 August 1934, Hitler merged offices as <em>Führer</em> and Defence Minister Blomberg ordered every soldier to swear an unconditional personal oath to Hitler. As a result, purging the SA and binding the army finalised the Nazi dictatorship.</p>",
             "scaffolding": {
-              "acronym": "3 PEEL Reasons • 3 PEEL Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
+              "acronym": "3 Linked Reasons • 3 Distinct Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
               "button_label": "Starters & Word Bank",
               "acronym_title": "",
               "guidance": "",
@@ -17919,8 +18179,8 @@ const unitData = {
                 "verdict": "AO1/AO2 (12 marks). Level 4 top (~238 words). Three analytical paragraphs, each ending with the explicit causal link formula directly answering the question stem."
               }
             },
-            "inWorkbook": true,
-            "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical PEEL paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
+            "inWorkbook": false,
+            "examiner_tip": "Q2 Explain Why (12m): Write 3 linked causal paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
           },
           {
             "tariff": "8 marks",
@@ -18373,7 +18633,7 @@ const unitData = {
           "question_type": "Cause & Consequence",
           "model_answer": "Between March and July 1933, the regime had already banned the KPD and SPD, smashed trade unions, and pressured conservative parties to dissolve themselves, leaving only the NSDAP standing. This decree legally locked that single-party monopoly in place and turned ordinary political organising into a prison offence.",
           "teacher_notes": {
-            "source_context": "Between March and July 1933, through *Gleichschaltung* (coordination), Hitler banned the KPD and SPD, forced the Catholic Centre and nationalist DNVP to dissolve, and outlawed all political parties except the NSDAP. **Hinge Question:** Why did Hitler still insist on clothing the destruction of multi-party democracy in formal parliamentary laws and decrees?",
+            "source_context": "Between March and July 1933, through *Gleichschaltung* (coordination), Hitler banned the KPD and SPD, forced the Catholic Centre and nationalist DNVP to dissolve, and outlawed all political parties except the NSDAP. **Class Discussion:** Why did Hitler still insist on clothing the destruction of multi-party democracy in formal parliamentary laws and decrees?",
             "hinge_question": "Why did Hitler still insist on clothing the destruction of multi-party democracy in formal parliamentary laws and decrees?"
           },
           "text": "Article 1: The National Socialist German Workers’ Party constitutes the only political party in Germany.\nArticle 2: Whoever undertakes to maintain the organisational structure of another political party, or to form a new political party, will be punished with penal servitude up to three years or with imprisonment from six months to three years, unless greater punishment is incurred under other provisions.",
@@ -18402,7 +18662,7 @@ const unitData = {
           "question_type": "Author’s Purpose",
           "model_answer": "Framing the suspension of free speech, press, assembly, and privacy as an anti-Communist emergency gave SA auxiliaries and police legal cover to arrest 4,000 KPD rivals and silence opposition papers five days before polling. Crucially, the phrase \"until further notice\" meant temporary Article 48 powers never ended.",
           "teacher_notes": {
-            "source_context": "Promulgated fewer than 24 hours after the Reichstag burned, this emergency decree suspended fundamental constitutional civil liberties indefinitely, enabling the regime to arrest over 4,000 communists and silence opposition press ahead of the March election. **Hinge Question:** Why was suspending civil liberties under Article 48 more fatal to Weimar democracy than the physical burning of the Reichstag building itself?",
+            "source_context": "Promulgated fewer than 24 hours after the Reichstag burned, this emergency decree suspended fundamental constitutional civil liberties indefinitely, enabling the regime to arrest over 4,000 communists and silence opposition press ahead of the March election. **Class Discussion:** Why was suspending civil liberties under Article 48 more fatal to Weimar democracy than the physical burning of the Reichstag building itself?",
             "hinge_question": "Why was suspending civil liberties under Article 48 more fatal to Weimar democracy than the physical burning of the Reichstag building itself?"
           },
           "question": "Read the 28 February 1933 Reichstag Fire Decree (Source B), suspending seven constitutional articles 'until further notice' as 'a defence against Communist acts of violence'. Why did Hitler need Hindenburg to sign this emergency decree before the March 1933 election rather than waiting for voters?",
@@ -18430,7 +18690,7 @@ const unitData = {
           "question_type": "Historical Significance",
           "model_answer": "With Communist deputies already jailed or hiding and conservative Catholic deputies ready to vote yes, Wels knew 94 SPD votes could not block the four-year dictatorship law. Speaking out under threat of death ensured democratic opposition stood permanently on the historical record rather than surrendering silently.",
           "teacher_notes": {
-            "source_context": "Speaking before an assembly surrounded by armed SA and SS men chanting threats of execution, Otto Wels led the 94 SPD deputies present in voting against the Enabling Act, preserving the party's democratic honour. **Hinge Question:** Why did the Catholic Centre Party vote in favour of the Enabling Act even though the SPD stood up to vote against it?",
+            "source_context": "Speaking before an assembly surrounded by armed SA and SS men chanting threats of execution, Otto Wels led the 94 SPD deputies present in voting against the Enabling Act, preserving the party's democratic honour. **Class Discussion:** Why did the Catholic Centre Party vote in favour of the Enabling Act even though the SPD stood up to vote against it?",
             "hinge_question": "Why did the Catholic Centre Party vote in favour of the Enabling Act even though the SPD stood up to vote against it?"
           },
           "question": "In Source C (23 March 1933), SPD leader Otto Wels told a hall ringed by chanting SA and SS guards that 'No Enabling Act gives you the power to extinguish ideas that are eternal'. Why did Wels deliver this defiant speech knowing the Enabling Act would pass anyway?",
@@ -18458,7 +18718,7 @@ const unitData = {
           "question_type": "Reliability & Provenance",
           "model_answer": "Speaking after SS squads had already murdered Ernst Röhm and conservative rivals like Schleicher without trial, Hitler could invent any mutiny excuse to satisfy the German army and public. Yet openly proclaiming himself above regular courts is chillingly honest proof that his word now replaced the rule of law.",
           "teacher_notes": {
-            "source_context": "Delivered by Chancellor Adolf Hitler to a uniformed Reichstag session at the Kroll Opera House in Berlin on 13 July 1934, two weeks after SS squads carried out the purge of Ernst Röhm and SA commanders on 30 June 1934. **Hinge Question:** Why did General Blomberg and the German army accept Hitler murdering two of their own generals during the Night of the Long Knives?",
+            "source_context": "Delivered by Chancellor Adolf Hitler to a uniformed Reichstag session at the Kroll Opera House in Berlin on 13 July 1934, two weeks after SS squads carried out the purge of Ernst Röhm and SA commanders on 30 June 1934. **Class Discussion:** Why did General Blomberg and the German army accept Hitler murdering two of their own generals during the Night of the Long Knives?",
             "hinge_question": "Why did General Blomberg and the German army accept Hitler murdering two of their own generals during the Night of the Long Knives?"
           },
           "question": "Two weeks after ordering the Night of the Long Knives, Hitler told a uniformed Reichstag in Source D (13 July 1934) that he acted as 'the supreme judge of the German people' to crush mutiny. Why does delivering this speech after the killings make it revealing evidence of Nazi power—yet unreliable as proof of an SA plot?",
@@ -18485,7 +18745,7 @@ const unitData = {
           "question_type": "Change & Continuity",
           "model_answer": "Under the Weimar Republic, soldiers swore loyalty to the German constitution, leaving the army as an independent power that could restrain or overthrow a chancellor. Binding every officer personally before God to Adolf Hitler made opposing the Führer feel like religious perjury and military mutiny.",
           "teacher_notes": {
-            "source_context": "On 2 August 1934, following President Hindenburg’s death, Hitler merged the offices of Chancellor and President into \"Führer and Reich Chancellor\", requiring all military personnel to swear a personal oath of loyalty to him. **Hinge Question:** Which moment between February 1933 and August 1934 do you think truly ended the Weimar Republic—and why?",
+            "source_context": "On 2 August 1934, following President Hindenburg’s death, Hitler merged the offices of Chancellor and President into \"Führer and Reich Chancellor\", requiring all military personnel to swear a personal oath of loyalty to him. **Class Discussion:** Which moment between February 1933 and August 1934 do you think truly ended the Weimar Republic—and why?",
             "hinge_question": "Which moment between February 1933 and August 1934 do you think truly ended the Weimar Republic—and why?"
           },
           "text": "The Armed Forces Oath: \"I swear by God this sacred oath, that I will render unconditional obedience to the Führer of the German Reich and People, Adolf Hitler, the Supreme Commander of the Armed Forces, and that as a brave soldier I will at all times be prepared to stake my life for this oath.\"\nThe Civil Service Oath: \"I swear: I will be loyal and obedient to the Führer of the German Reich and People, Adolf Hitler, observe the laws, and conscientiously fulfill my official duties, so help me God.\"",
@@ -18807,11 +19067,11 @@ const unitData = {
           }
         ],
         "source_context": {
-          "Source A": "In March 1933, Heinrich Himmler established Dachau outside Munich, placing it under SS administration to detain political prisoners without trial under protective custody (*Schutzhaft*). **Hinge Question:** How did early camps like Dachau in 1933 differ in purpose from the Nazi extermination camps built later during the Second World War?",
-          "Source B": "Contrary to post-war mythology of an omnipresent spy on every corner, the Gestapo was a tiny bureaucracy with fewer than 30,000 officers that relied primarily on voluntary denunciations by ordinary citizens settling personal grudges. **Hinge Question:** Why was the fear that a neighbour might denounce you often more effective at enforcing conformity than actual Gestapo manpower?",
-          "Source C": "Enraged by the traditional Supreme Court's acquittal of three communist leaders in the Reichstag fire trial, Hitler established the People's Court with fanatical Nazi assessors, where death sentences became standard for political dissent. **Hinge Question:** How did controlling the courts alongside the SS and Gestapo close off every legal escape route for ordinary citizens accused of political crimes?",
-          "Source D": "After Hitler repeatedly violated the 1933 Concordat by shutting Catholic youth groups and arresting priests on fabricated currency and immorality charges, Pope Pius XI issued this scathing encyclical, sparking ferocious Gestapo retaliation. **Hinge Question:** Why did the Nazi regime avoid arresting bishops openly after Mit Brennender Sorge and instead target priests on fabricated currency and morality charges?",
-          "Source E": "Formed in reaction to Ludwig Müller's Nazi-controlled \"German Christians\" who attempted to remove the Old Testament and exclude baptised Jews, the Confessing Church asserted that the Church answered only to Christ, not the totalitarian Führer. **Hinge Question:** Why did most Protestant pastors focus on defending church independence rather than protesting the persecution of Jewish citizens?"
+          "Source A": "In March 1933, Heinrich Himmler established Dachau outside Munich, placing it under SS administration to detain political prisoners without trial under protective custody (*Schutzhaft*). **Class Discussion:** How did early camps like Dachau in 1933 differ in purpose from the Nazi extermination camps built later during the Second World War?",
+          "Source B": "Contrary to post-war mythology of an omnipresent spy on every corner, the Gestapo was a tiny bureaucracy with fewer than 30,000 officers that relied primarily on voluntary denunciations by ordinary citizens settling personal grudges. **Class Discussion:** Why was the fear that a neighbour might denounce you often more effective at enforcing conformity than actual Gestapo manpower?",
+          "Source C": "Enraged by the traditional Supreme Court's acquittal of three communist leaders in the Reichstag fire trial, Hitler established the People's Court with fanatical Nazi assessors, where death sentences became standard for political dissent. **Class Discussion:** How did controlling the courts alongside the SS and Gestapo close off every legal escape route for ordinary citizens accused of political crimes?",
+          "Source D": "After Hitler repeatedly violated the 1933 Concordat by shutting Catholic youth groups and arresting priests on fabricated currency and immorality charges, Pope Pius XI issued this scathing encyclical, sparking ferocious Gestapo retaliation. **Class Discussion:** Why did the Nazi regime avoid arresting bishops openly after Mit Brennender Sorge and instead target priests on fabricated currency and morality charges?",
+          "Source E": "Formed in reaction to Ludwig Müller's Nazi-controlled \"German Christians\" who attempted to remove the Old Testament and exclude baptised Jews, the Confessing Church asserted that the Church answered only to Christ, not the totalitarian Führer. **Class Discussion:** Why did most Protestant pastors focus on defending church independence rather than protesting the persecution of Jewish citizens?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -19063,7 +19323,7 @@ const unitData = {
               "question_type": "Author’s Purpose",
               "model_answer": "Publicising Dachau openly in March 1933 spread calculated fear across Bavaria so political opponents would silence themselves before the Gestapo even knocked. Framing camps as necessary \"protective custody\" against Marxists also reassured respectable middle-class citizens that the SS was restoring order.",
               "teacher_notes": {
-                "source_context": "In March 1933, Heinrich Himmler established Dachau outside Munich, placing it under SS administration to detain political prisoners without trial under protective custody (*Schutzhaft*). **Hinge Question:** How did early camps like Dachau in 1933 differ in purpose from the Nazi extermination camps built later during the Second World War?",
+                "source_context": "In March 1933, Heinrich Himmler established Dachau outside Munich, placing it under SS administration to detain political prisoners without trial under protective custody (*Schutzhaft*). **Class Discussion:** How did early camps like Dachau in 1933 differ in purpose from the Nazi extermination camps built later during the Second World War?",
                 "hinge_question": "How did early camps like Dachau in 1933 differ in purpose from the Nazi extermination camps built later during the Second World War?"
               },
               "text": "On Wednesday the first concentration camp will be opened near Dachau. It has an accommodation capacity for 5,000 people. Here all Communist and, where necessary, Reichsbanner and Marxist functionaries who endanger state security will be concentrated. It is impossible to release these people into freedom while they continue to incite the populace. We have taken this measure without petty scrupulousness, convinced that it will restore calm to our national life.",
@@ -19192,7 +19452,7 @@ const unitData = {
               "question_type": "Source Inference",
               "model_answer": "The file shows the Gestapo did not need an agent on every street corner because ordinary neighbours voluntarily spied on and denounced acquaintances for personal spite or loyalty. Self-policing bred total mutual distrust, making Germans afraid to speak freely even in shops or apartment stairwells.",
               "teacher_notes": {
-                "source_context": "Contrary to post-war mythology of an omnipresent spy on every corner, the Gestapo was a tiny bureaucracy with fewer than 30,000 officers that relied primarily on voluntary denunciations by ordinary citizens settling personal grudges. **Hinge Question:** Why was the fear that a neighbour might denounce you often more effective at enforcing conformity than actual Gestapo manpower?",
+                "source_context": "Contrary to post-war mythology of an omnipresent spy on every corner, the Gestapo was a tiny bureaucracy with fewer than 30,000 officers that relied primarily on voluntary denunciations by ordinary citizens settling personal grudges. **Class Discussion:** Why was the fear that a neighbour might denounce you often more effective at enforcing conformity than actual Gestapo manpower?",
                 "hinge_question": "Why was the fear that a neighbour might denounce you often more effective at enforcing conformity than actual Gestapo manpower?"
               },
               "question": "Trace how the 1936 Düsseldorf Gestapo file (Source B) began — 'An anonymous report was lodged by Frau B., neighbour of the accused' against local grocer Friedrich K. What does this case reveal about why fewer than 30,000 Gestapo officers could police a nation of 65 million?",
@@ -19237,7 +19497,7 @@ const unitData = {
               "question_type": "Cross-Referencing",
               "model_answer": "Because conservative career judges still followed older legal rules of evidence and acquitted defendants in 1933, Hitler stripped treason cases out of regular courts and handed them to loyal Nazi appointees. With no right of appeal, trials turned into pre-decided political weapons punishing dissent with death.",
               "teacher_notes": {
-                "source_context": "Enraged by the traditional Supreme Court's acquittal of three communist leaders in the Reichstag fire trial, Hitler established the People's Court with fanatical Nazi assessors, where death sentences became standard for political dissent. **Hinge Question:** How did controlling the courts alongside the SS and Gestapo close off every legal escape route for ordinary citizens accused of political crimes?",
+                "source_context": "Enraged by the traditional Supreme Court's acquittal of three communist leaders in the Reichstag fire trial, Hitler established the People's Court with fanatical Nazi assessors, where death sentences became standard for political dissent. **Class Discussion:** How did controlling the courts alongside the SS and Gestapo close off every legal escape route for ordinary citizens accused of political crimes?",
                 "hinge_question": "How did controlling the courts alongside the SS and Gestapo close off every legal escape route for ordinary citizens accused of political crimes?"
               },
               "question": "Compare the 24 April 1934 Law Establishing the People’s Court (Source C) — placing treason trials under judges \"appointed by the Reich Chancellor\" — with Hitler’s claim in 1934 to be \"supreme judge\". Why did Hitler create this new political court after regular judges acquitted three communists in the Reichstag Fire trial?",
@@ -19312,7 +19572,7 @@ const unitData = {
               "question_type": "Reliability & Provenance",
               "model_answer": "Printing and reading the encyclical simultaneously across thousands of parishes after Nazi breaches of the 1933 Concordat proves genuine moral clash over racial paganism and church youth groups. Yet because the Vatican avoided calling for political rebellion or defending non-Catholic minorities directly, it left Hitler’s state intact.",
               "teacher_notes": {
-                "source_context": "After Hitler repeatedly violated the 1933 Concordat by shutting Catholic youth groups and arresting priests on fabricated currency and immorality charges, Pope Pius XI issued this scathing encyclical, sparking ferocious Gestapo retaliation. **Hinge Question:** Why did the Nazi regime avoid arresting bishops openly after Mit Brennender Sorge and instead target priests on fabricated currency and morality charges?",
+                "source_context": "After Hitler repeatedly violated the 1933 Concordat by shutting Catholic youth groups and arresting priests on fabricated currency and immorality charges, Pope Pius XI issued this scathing encyclical, sparking ferocious Gestapo retaliation. **Class Discussion:** Why did the Nazi regime avoid arresting bishops openly after Mit Brennender Sorge and instead target priests on fabricated currency and morality charges?",
                 "hinge_question": "Why did the Nazi regime avoid arresting bishops openly after Mit Brennender Sorge and instead target priests on fabricated currency and morality charges?"
               },
               "question": "Pope Pius XI smuggled the encyclical 'Mit Brennender Sorge' (Source D) into German Catholic pulpits on 14 March 1937, condemning anyone who 'exalts race, or the people, or the State' above God. Why is a secret German-language papal letter strong evidence of Catholic disillusionment—yet limited as political resistance?",
@@ -19361,7 +19621,7 @@ const unitData = {
               "question_type": "Historical Significance",
               "model_answer": "Refusing to let Reich Bishop Ludwig Müller rewrite Protestant scripture or turn Christianity into Führer-worship broke the regime’s dream of total Gleichschaltung over every institution. Setting up an independent Confessing Church forced the Gestapo to arrest hundreds of defiant pastors like Martin Niemöller.",
               "teacher_notes": {
-                "source_context": "Formed in reaction to Ludwig Müller's Nazi-controlled \"German Christians\" who attempted to remove the Old Testament and exclude baptised Jews, the Confessing Church asserted that the Church answered only to Christ, not the totalitarian Führer. **Hinge Question:** Why did most Protestant pastors focus on defending church independence rather than protesting the persecution of Jewish citizens?",
+                "source_context": "Formed in reaction to Ludwig Müller's Nazi-controlled \"German Christians\" who attempted to remove the Old Testament and exclude baptised Jews, the Confessing Church asserted that the Church answered only to Christ, not the totalitarian Führer. **Class Discussion:** Why did most Protestant pastors focus on defending church independence rather than protesting the persecution of Jewish citizens?",
                 "hinge_question": "Why did most Protestant pastors focus on defending church independence rather than protesting the persecution of Jewish citizens?"
               },
               "question": "Read the May 1934 Barmen Declaration (Source E), declaring that Jesus Christ is 'the one Word of God' and rejecting the false doctrines of the state-backed 'German Christians'. Why did defending church theology matter inside a dictatorship even when the Confessing Church rarely opposed Nazi foreign or racial policy?",
@@ -19718,7 +19978,7 @@ const unitData = {
                 "verdict": "AO3 (4 marks). Full marks awarded. Two distinct, valid inferences addressing the exact question focus, each supported by an exact verbatim quotation from the source."
               }
             },
-            "inWorkbook": true,
+            "inWorkbook": false,
             "examiner_tip": "Q1 Inference (4m): Make two distinct inferences backed by specific quotes or visual details from the source. Do NOT merely paraphrase the source, and do NOT include outside contextual knowledge (own knowledge earns 0 marks on Q1)."
           },
           {
@@ -19736,7 +19996,7 @@ const unitData = {
             ],
             "model": "<p>One decisive reason the Nazi police state was effective in 1933–1939 was <strong>the pervasive terror of the Gestapo, Himmler's SS, and Nazi courts</strong>. Heinrich Himmler expanded the SS beyond 200,000 men while Reinhard Heydrich's SD kept files and SS Death's Head units ran concentration camps from Dachau in March 1933 onwards. Although the Gestapo had barely 30,000 officers across seventy million people, it operated above the law using wiretaps, dawn raids, indefinite 'protective custody', and voluntary denunciations from neighbours and Block Wardens, backed from April 1934 by the secret, jury-free People's Court, the <em>Volksgerichtshof</em>. Therefore, the Nazi police state was effective because fear of informers and rigged justice paralysed open dissent.</p><p>Furthermore, control over religion was effective initially through <strong>the July 1933 Concordat with the Catholic Church</strong>. Negotiated through Franz von Papen, the Concordat secured Pope Pius XI's recognition of Hitler's government and barred Catholic priests from politics in return for promises to protect Catholic schools and youth groups. Once secure, Hitler broke those promises by disbanding Catholic youth leagues, removing classroom crucifixes, censoring Catholic papers, and staging show trials of priests. Consequently, the Concordat made church control effective by neutralising Catholic political resistance early on.</p><p>Finally, the regime reinforced religious control by <strong>promoting the pro-Nazi Reich Church and arresting dissenting Protestant pastors</strong>. Backing 'German Christians' under Reich Bishop Ludwig Müller, Nazis purged pastors of Jewish descent and tried to drop the Old Testament. When Martin Niemöller and Dietrich Bonhoeffer formed the 6,000-strong Confessional Church in 1934, Niemöller was imprisoned in Sachsenhausen and Dachau in 1937. As a result, dividing churches and jailing rebel leaders made Nazi control over religion effective.</p>",
             "scaffolding": {
-              "acronym": "3 PEEL Reasons • 3 PEEL Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
+              "acronym": "3 Linked Reasons • 3 Distinct Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
               "button_label": "Starters & Word Bank",
               "acronym_title": "",
               "guidance": "",
@@ -19794,7 +20054,8 @@ const unitData = {
               }
             },
             "inWorkbook": true,
-            "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical PEEL paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4. June 2026+ Issue 6 Erratum: Pearson moved Nazi policies towards the Churches (Concordat & Reich Church) from KT 3.2 into KT 3.3 for exams from June 2026 onward."
+            "examiner_tip": "Q2 Explain Why (12m): Write 3 linked causal paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4. June 2026+ Issue 6 Erratum: Pearson moved Nazi policies towards the Churches (Concordat & Reich Church) from KT 3.2 into KT 3.3 for exams from June 2026 onward.",
+            "workbook_badge": "In Printed Workbook • Page 7"
           },
           {
             "tariff": "8 marks",
@@ -20267,7 +20528,7 @@ const unitData = {
           "question_type": "Author’s Purpose",
           "model_answer": "Publicising Dachau openly in March 1933 spread calculated fear across Bavaria so political opponents would silence themselves before the Gestapo even knocked. Framing camps as necessary \"protective custody\" against Marxists also reassured respectable middle-class citizens that the SS was restoring order.",
           "teacher_notes": {
-            "source_context": "In March 1933, Heinrich Himmler established Dachau outside Munich, placing it under SS administration to detain political prisoners without trial under protective custody (*Schutzhaft*). **Hinge Question:** How did early camps like Dachau in 1933 differ in purpose from the Nazi extermination camps built later during the Second World War?",
+            "source_context": "In March 1933, Heinrich Himmler established Dachau outside Munich, placing it under SS administration to detain political prisoners without trial under protective custody (*Schutzhaft*). **Class Discussion:** How did early camps like Dachau in 1933 differ in purpose from the Nazi extermination camps built later during the Second World War?",
             "hinge_question": "How did early camps like Dachau in 1933 differ in purpose from the Nazi extermination camps built later during the Second World War?"
           },
           "text": "On Wednesday the first concentration camp will be opened near Dachau. It has an accommodation capacity for 5,000 people. Here all Communist and, where necessary, Reichsbanner and Marxist functionaries who endanger state security will be concentrated. It is impossible to release these people into freedom while they continue to incite the populace. We have taken this measure without petty scrupulousness, convinced that it will restore calm to our national life.",
@@ -20296,7 +20557,7 @@ const unitData = {
           "question_type": "Source Inference",
           "model_answer": "The file shows the Gestapo did not need an agent on every street corner because ordinary neighbours voluntarily spied on and denounced acquaintances for personal spite or loyalty. Self-policing bred total mutual distrust, making Germans afraid to speak freely even in shops or apartment stairwells.",
           "teacher_notes": {
-            "source_context": "Contrary to post-war mythology of an omnipresent spy on every corner, the Gestapo was a tiny bureaucracy with fewer than 30,000 officers that relied primarily on voluntary denunciations by ordinary citizens settling personal grudges. **Hinge Question:** Why was the fear that a neighbour might denounce you often more effective at enforcing conformity than actual Gestapo manpower?",
+            "source_context": "Contrary to post-war mythology of an omnipresent spy on every corner, the Gestapo was a tiny bureaucracy with fewer than 30,000 officers that relied primarily on voluntary denunciations by ordinary citizens settling personal grudges. **Class Discussion:** Why was the fear that a neighbour might denounce you often more effective at enforcing conformity than actual Gestapo manpower?",
             "hinge_question": "Why was the fear that a neighbour might denounce you often more effective at enforcing conformity than actual Gestapo manpower?"
           },
           "question": "Trace how the 1936 Düsseldorf Gestapo file (Source B) began — 'An anonymous report was lodged by Frau B., neighbour of the accused' against local grocer Friedrich K. What does this case reveal about why fewer than 30,000 Gestapo officers could police a nation of 65 million?",
@@ -20324,7 +20585,7 @@ const unitData = {
           "question_type": "Cross-Referencing",
           "model_answer": "Because conservative career judges still followed older legal rules of evidence and acquitted defendants in 1933, Hitler stripped treason cases out of regular courts and handed them to loyal Nazi appointees. With no right of appeal, trials turned into pre-decided political weapons punishing dissent with death.",
           "teacher_notes": {
-            "source_context": "Enraged by the traditional Supreme Court's acquittal of three communist leaders in the Reichstag fire trial, Hitler established the People's Court with fanatical Nazi assessors, where death sentences became standard for political dissent. **Hinge Question:** How did controlling the courts alongside the SS and Gestapo close off every legal escape route for ordinary citizens accused of political crimes?",
+            "source_context": "Enraged by the traditional Supreme Court's acquittal of three communist leaders in the Reichstag fire trial, Hitler established the People's Court with fanatical Nazi assessors, where death sentences became standard for political dissent. **Class Discussion:** How did controlling the courts alongside the SS and Gestapo close off every legal escape route for ordinary citizens accused of political crimes?",
             "hinge_question": "How did controlling the courts alongside the SS and Gestapo close off every legal escape route for ordinary citizens accused of political crimes?"
           },
           "question": "Compare the 24 April 1934 Law Establishing the People’s Court (Source C) — placing treason trials under judges \"appointed by the Reich Chancellor\" — with Hitler’s claim in 1934 to be \"supreme judge\". Why did Hitler create this new political court after regular judges acquitted three communists in the Reichstag Fire trial?",
@@ -20352,7 +20613,7 @@ const unitData = {
           "question_type": "Reliability & Provenance",
           "model_answer": "Printing and reading the encyclical simultaneously across thousands of parishes after Nazi breaches of the 1933 Concordat proves genuine moral clash over racial paganism and church youth groups. Yet because the Vatican avoided calling for political rebellion or defending non-Catholic minorities directly, it left Hitler’s state intact.",
           "teacher_notes": {
-            "source_context": "After Hitler repeatedly violated the 1933 Concordat by shutting Catholic youth groups and arresting priests on fabricated currency and immorality charges, Pope Pius XI issued this scathing encyclical, sparking ferocious Gestapo retaliation. **Hinge Question:** Why did the Nazi regime avoid arresting bishops openly after Mit Brennender Sorge and instead target priests on fabricated currency and morality charges?",
+            "source_context": "After Hitler repeatedly violated the 1933 Concordat by shutting Catholic youth groups and arresting priests on fabricated currency and immorality charges, Pope Pius XI issued this scathing encyclical, sparking ferocious Gestapo retaliation. **Class Discussion:** Why did the Nazi regime avoid arresting bishops openly after Mit Brennender Sorge and instead target priests on fabricated currency and morality charges?",
             "hinge_question": "Why did the Nazi regime avoid arresting bishops openly after Mit Brennender Sorge and instead target priests on fabricated currency and morality charges?"
           },
           "question": "Pope Pius XI smuggled the encyclical 'Mit Brennender Sorge' (Source D) into German Catholic pulpits on 14 March 1937, condemning anyone who 'exalts race, or the people, or the State' above God. Why is a secret German-language papal letter strong evidence of Catholic disillusionment—yet limited as political resistance?",
@@ -20380,7 +20641,7 @@ const unitData = {
           "question_type": "Historical Significance",
           "model_answer": "Refusing to let Reich Bishop Ludwig Müller rewrite Protestant scripture or turn Christianity into Führer-worship broke the regime’s dream of total Gleichschaltung over every institution. Setting up an independent Confessing Church forced the Gestapo to arrest hundreds of defiant pastors like Martin Niemöller.",
           "teacher_notes": {
-            "source_context": "Formed in reaction to Ludwig Müller's Nazi-controlled \"German Christians\" who attempted to remove the Old Testament and exclude baptised Jews, the Confessing Church asserted that the Church answered only to Christ, not the totalitarian Führer. **Hinge Question:** Why did most Protestant pastors focus on defending church independence rather than protesting the persecution of Jewish citizens?",
+            "source_context": "Formed in reaction to Ludwig Müller's Nazi-controlled \"German Christians\" who attempted to remove the Old Testament and exclude baptised Jews, the Confessing Church asserted that the Church answered only to Christ, not the totalitarian Führer. **Class Discussion:** Why did most Protestant pastors focus on defending church independence rather than protesting the persecution of Jewish citizens?",
             "hinge_question": "Why did most Protestant pastors focus on defending church independence rather than protesting the persecution of Jewish citizens?"
           },
           "question": "Read the May 1934 Barmen Declaration (Source E), declaring that Jesus Christ is 'the one Word of God' and rejecting the false doctrines of the state-backed 'German Christians'. Why did defending church theology matter inside a dictatorship even when the Confessing Church rarely opposed Nazi foreign or racial policy?",
@@ -20705,11 +20966,11 @@ const unitData = {
           }
         ],
         "source_context": {
-          "Source A": "In March 1933, Hitler appointed Joseph Goebbels to head the newly created Ministry for Public Enlightenment and Propaganda, controlling press, radio, cinema, theatre, music, and art. **Hinge Question:** Which medium—radio, cinema, or newspapers—gave Goebbels his fastest direct entry into ordinary German family life?",
-          "Source B": "Priced at just 76 Reichsmarks (roughly half the price of ordinary radios) and designed with limited shortwave range to block foreign broadcasts, the Volksempfänger brought Hitler's speeches directly into over 7 million German living rooms by 1939. **Hinge Question:** Why did Goebbels combine compulsory loudspeaker broadcasts in factories and cafés with subsidised radios inside private homes?",
-          "Source C": "Staged annually each September at Albert Speer's colossal stadium complex, the Nuremberg Rallies brought together over 500,000 participants in highly choreographed displays of military power, torchlight processions, and emotional veneration of the Führer. **Hinge Question:** How did Albert Speer’s searchlight \"cathedrals of light\" and choreographed marches at Nuremberg intimidate critics as well as inspire loyalists?",
-          "Source D": "In August 1936, Nazi Germany hosted the Summer Olympics in Berlin, utilising the spectacle to showcase national rejuvenation and deceive international visitors, while African-American Jesse Owens won four gold medals. **Hinge Question:** Did African-American sprinter Jesse Owens’s four gold medals undermine Nazi racial propaganda abroad even though the Berlin stadium showcased German power?",
-          "Source E": "Following the notorious 1937 'Degenerate Art' exhibition in Munich, Goebbels and the Reich Chamber of Music mounted the 'Degenerate Music' exhibition in Düsseldorf to denounce jazz, atonal music, and Jewish composers like Mendelssohn and Mahler as racial poison. **Hinge Question:** Why did teenagers like the Swing Youth still secretly collect banned American jazz records despite relentless exhibitions like Source E?"
+          "Source A": "In March 1933, Hitler appointed Joseph Goebbels to head the newly created Ministry for Public Enlightenment and Propaganda, controlling press, radio, cinema, theatre, music, and art. **Class Discussion:** Which medium—radio, cinema, or newspapers—gave Goebbels his fastest direct entry into ordinary German family life?",
+          "Source B": "Priced at just 76 Reichsmarks (roughly half the price of ordinary radios) and designed with limited shortwave range to block foreign broadcasts, the Volksempfänger brought Hitler's speeches directly into over 7 million German living rooms by 1939. **Class Discussion:** Why did Goebbels combine compulsory loudspeaker broadcasts in factories and cafés with subsidised radios inside private homes?",
+          "Source C": "Staged annually each September at Albert Speer's colossal stadium complex, the Nuremberg Rallies brought together over 500,000 participants in highly choreographed displays of military power, torchlight processions, and emotional veneration of the Führer. **Class Discussion:** How did Albert Speer’s searchlight \"cathedrals of light\" and choreographed marches at Nuremberg intimidate critics as well as inspire loyalists?",
+          "Source D": "In August 1936, Nazi Germany hosted the Summer Olympics in Berlin, utilising the spectacle to showcase national rejuvenation and deceive international visitors, while African-American Jesse Owens won four gold medals. **Class Discussion:** Did African-American sprinter Jesse Owens’s four gold medals undermine Nazi racial propaganda abroad even though the Berlin stadium showcased German power?",
+          "Source E": "Following the notorious 1937 'Degenerate Art' exhibition in Munich, Goebbels and the Reich Chamber of Music mounted the 'Degenerate Music' exhibition in Düsseldorf to denounce jazz, atonal music, and Jewish composers like Mendelssohn and Mahler as racial poison. **Class Discussion:** Why did teenagers like the Swing Youth still secretly collect banned American jazz records despite relentless exhibitions like Source E?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -20957,7 +21218,7 @@ const unitData = {
               "question_type": "Author’s Purpose",
               "model_answer": "Silent obedience could crack in a crisis, whereas emotional enthusiasm turned citizens into active believers who policed themselves and celebrated regime goals. Controlling press, radio, film, and culture together aimed to crowd out every alternative viewpoint until Nazi ideology felt like common sense.",
               "teacher_notes": {
-                "source_context": "In March 1933, Hitler appointed Joseph Goebbels to head the newly created Ministry for Public Enlightenment and Propaganda, controlling press, radio, cinema, theatre, music, and art. **Hinge Question:** Which medium—radio, cinema, or newspapers—gave Goebbels his fastest direct entry into ordinary German family life?",
+                "source_context": "In March 1933, Hitler appointed Joseph Goebbels to head the newly created Ministry for Public Enlightenment and Propaganda, controlling press, radio, cinema, theatre, music, and art. **Class Discussion:** Which medium—radio, cinema, or newspapers—gave Goebbels his fastest direct entry into ordinary German family life?",
                 "hinge_question": "Which medium—radio, cinema, or newspapers—gave Goebbels his fastest direct entry into ordinary German family life?"
               },
               "text": "It is not enough to reconcile people to our regime, to persuade them to adopt our viewpoint. We want to work on people until they have surrendered to us, until they realise that what is happening in Germany today is not merely accepted, but passionately desired. The Ministry of Public Enlightenment and Propaganda has the task of creating that mental mobilization, so that the government and the whole people become one single unity.",
@@ -21000,7 +21261,7 @@ const unitData = {
               "question_type": "Source Inference",
               "model_answer": "Mass-producing a stripped-down Bakelite box halved the price to 76 Reichsmarks so millions of homes could hear Hitler’s speeches live, while omitting shortwave bands blocked foreign BBC or Moscow broadcasts. Even switching on the evening news visually stamped the swastika emblem into the family living room.",
               "teacher_notes": {
-                "source_context": "Priced at just 76 Reichsmarks (roughly half the price of ordinary radios) and designed with limited shortwave range to block foreign broadcasts, the Volksempfänger brought Hitler's speeches directly into over 7 million German living rooms by 1939. **Hinge Question:** Why did Goebbels combine compulsory loudspeaker broadcasts in factories and cafés with subsidised radios inside private homes?",
+                "source_context": "Priced at just 76 Reichsmarks (roughly half the price of ordinary radios) and designed with limited shortwave range to block foreign broadcasts, the Volksempfänger brought Hitler's speeches directly into over 7 million German living rooms by 1939. **Class Discussion:** Why did Goebbels combine compulsory loudspeaker broadcasts in factories and cafés with subsidised radios inside private homes?",
                 "hinge_question": "Why did Goebbels combine compulsory loudspeaker broadcasts in factories and cafés with subsidised radios inside private homes?"
               },
               "type": "visual",
@@ -21045,7 +21306,7 @@ const unitData = {
               "question_type": "Reliability & Provenance",
               "model_answer": "Writing privately as an anti-Nazi American observer on the ground, Shirer had no motive to flatter Goebbels, making his awe at the \"sea of arms\" and emotional crowd roar compelling evidence of rally psychology. At the same time, witnessing fervent party loyalists at Nuremberg could make devotion look more universal than it was in quiet towns.",
               "teacher_notes": {
-                "source_context": "Staged annually each September at Albert Speer's colossal stadium complex, the Nuremberg Rallies brought together over 500,000 participants in highly choreographed displays of military power, torchlight processions, and emotional veneration of the Führer. **Hinge Question:** How did Albert Speer’s searchlight \"cathedrals of light\" and choreographed marches at Nuremberg intimidate critics as well as inspire loyalists?",
+                "source_context": "Staged annually each September at Albert Speer's colossal stadium complex, the Nuremberg Rallies brought together over 500,000 participants in highly choreographed displays of military power, torchlight processions, and emotional veneration of the Führer. **Class Discussion:** How did Albert Speer’s searchlight \"cathedrals of light\" and choreographed marches at Nuremberg intimidate critics as well as inspire loyalists?",
                 "hinge_question": "How did Albert Speer’s searchlight \"cathedrals of light\" and choreographed marches at Nuremberg intimidate critics as well as inspire loyalists?"
               },
               "question": "American journalist William L. Shirer recorded in his September 1934 Berlin Diary (Source C) that Hitler was 'restoring pageantry and colour and mystical excitement to a people whose lives have been drab and gray since 1918'. Why does an American correspondent’s private contemporary diary carry particular weight on the Nuremberg rallies?",
@@ -21110,7 +21371,7 @@ const unitData = {
               "question_type": "Cross-Referencing",
               "model_answer": "Hosting the Summer Olympics put Berlin under intense international scrutiny, so Goebbels temporarily polished city streets to convince foreign diplomats and tourists that Germany was peaceful, cultured, and tolerant. Cross-referencing this temporary facade with the 1935 Nuremberg Laws shows persecution was merely paused for cameras, not abandoned.",
               "teacher_notes": {
-                "source_context": "In August 1936, Nazi Germany hosted the Summer Olympics in Berlin, utilising the spectacle to showcase national rejuvenation and deceive international visitors, while African-American Jesse Owens won four gold medals. **Hinge Question:** Did African-American sprinter Jesse Owens’s four gold medals undermine Nazi racial propaganda abroad even though the Berlin stadium showcased German power?",
+                "source_context": "In August 1936, Nazi Germany hosted the Summer Olympics in Berlin, utilising the spectacle to showcase national rejuvenation and deceive international visitors, while African-American Jesse Owens won four gold medals. **Class Discussion:** Did African-American sprinter Jesse Owens’s four gold medals undermine Nazi racial propaganda abroad even though the Berlin stadium showcased German power?",
                 "hinge_question": "Did African-American sprinter Jesse Owens’s four gold medals undermine Nazi racial propaganda abroad even though the Berlin stadium showcased German power?"
               },
               "text": "For two weeks Berlin has presented an impeccable, smiling face to the world. All anti-Semitic signs, such as \"Jews Not Wanted Here\", have been quietly removed from hotels and restaurants. The virulent Der Stürmer has vanished from the newsstands. Visitors from Britain and America are dazzled by the grand marble stadiums, the pristine subway stations, and the polite efficiency of the police. But under this polished Aryan surface, the Gestapo terror apparatus remains completely intact.",
@@ -21156,7 +21417,7 @@ const unitData = {
               "question_type": "Propaganda & Motive",
               "model_answer": "Pinning a Star of David onto an exaggerated racist caricature of a Black jazz musician portrayed modern music, American culture, and Jewish composers alike as one coordinated threat poisoning \"pure\" German art. Framing artistic censorship as racial hygiene encouraged ordinary citizens to cheer the banning of jazz and modernist works.",
               "teacher_notes": {
-                "source_context": "Following the notorious 1937 'Degenerate Art' exhibition in Munich, Goebbels and the Reich Chamber of Music mounted the 'Degenerate Music' exhibition in Düsseldorf to denounce jazz, atonal music, and Jewish composers like Mendelssohn and Mahler as racial poison. **Hinge Question:** Why did teenagers like the Swing Youth still secretly collect banned American jazz records despite relentless exhibitions like Source E?",
+                "source_context": "Following the notorious 1937 'Degenerate Art' exhibition in Munich, Goebbels and the Reich Chamber of Music mounted the 'Degenerate Music' exhibition in Düsseldorf to denounce jazz, atonal music, and Jewish composers like Mendelssohn and Mahler as racial poison. **Class Discussion:** Why did teenagers like the Swing Youth still secretly collect banned American jazz records despite relentless exhibitions like Source E?",
                 "hinge_question": "Why did teenagers like the Swing Youth still secretly collect banned American jazz records despite relentless exhibitions like Source E?"
               },
               "type": "visual",
@@ -21547,7 +21808,7 @@ const unitData = {
                 "verdict": "AO3 (4 marks). Full marks awarded. Two distinct, valid inferences addressing the exact question focus, each supported by an exact verbatim quotation from the source."
               }
             },
-            "inWorkbook": true,
+            "inWorkbook": false,
             "examiner_tip": "Q1 Inference (4m): Make two distinct inferences backed by specific quotes or visual details from the source. Do NOT merely paraphrase the source, and do NOT include outside contextual knowledge (own knowledge earns 0 marks on Q1)."
           },
           {
@@ -21565,7 +21826,7 @@ const unitData = {
             ],
             "model": "<p>One decisive reason the Nazi regime controlled and influenced attitudes in 1933–1939 was <strong>radio indoctrination through the <em>Volksempfänger</em> under Joseph Goebbels</strong>. Established in March 1933, Goebbels's Ministry of Propaganda subsidised cheap 76-mark and 35-mark People's Receivers on easy payments, lifting German household radio ownership past 70 per cent by 1939—the highest in Europe. Designed with limited reception to block foreign stations like the BBC, and reinforced by strict listening bans and 6,000 public loudspeakers in squares, cafés, and factories, state broadcasting left few escapes from Hitler's speeches. Therefore, widespread radio indoctrination enabled the regime to control and influence public attitudes inside private homes.</p><p>Furthermore, attitudes were shaped through <strong>strict censorship of newspapers and the arts via the Reich Chamber of Culture</strong>. Created in September 1933 with seven branches, the Chamber required every writer, journalist, and artist to hold a permit—barring Jews, socialists, and modernists while giving newspaper editors daily Ministry headline orders. Meanwhile, students burned 20,000 books by Einstein, Freud, Marx, and Remarque in May 1933, jazz and Bauhaus flats gave way to Albert Speer's monumental stone buildings, and Munich's 1937 Degenerate Art exhibition mocked modernism. Consequently, total censorship influenced attitudes by removing alternative ideas from German culture.</p><p>Finally, emotional loyalty was forged through <strong>spectacular mass rallies and international sport</strong>. At Nuremberg's annual rallies, Albert Speer encircled Zeppelin Field with 152 searchlights in his 'Cathedral of Light' while Leni Riefenstahl's film <em>Triumph of the Will</em> glorified Hitler, and the 1936 Berlin Olympics hid anti-Jewish signs to showcase 33 German gold medals despite Jesse Owens's four victories. As a result, theatrical pageantry influenced attitudes by uniting millions in national pride.</p>",
             "scaffolding": {
-              "acronym": "3 PEEL Reasons • 3 PEEL Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
+              "acronym": "3 Linked Reasons • 3 Distinct Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
               "button_label": "Starters & Word Bank",
               "acronym_title": "",
               "guidance": "",
@@ -21622,16 +21883,15 @@ const unitData = {
                 "verdict": "AO1/AO2 (12 marks). Level 4 top (~238 words). Three analytical paragraphs, each ending with the explicit causal link formula directly answering the question stem."
               }
             },
-            "inWorkbook": true,
-            "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical PEEL paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
+            "inWorkbook": false,
+            "examiner_tip": "Q2 Explain Why (12m): Write 3 linked causal paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
           },
           {
             "qCode": "3(a)",
             "tariff": "8 marks",
             "type": "utility_8m",
             "marks": 8,
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Pages 16–17",
+            "inWorkbook": false,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into Nazi methods of controlling and influencing attitudes in the years 1933–1939? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "sources": [
               {
@@ -21731,8 +21991,7 @@ const unitData = {
             "tariff": "4 marks",
             "type": "interp_diff_4m",
             "marks": 4,
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 17",
+            "inWorkbook": false,
             "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about Nazi methods of controlling and influencing attitudes in the years 1933–1939. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
             "interpretations": [
               {
@@ -21806,8 +22065,7 @@ const unitData = {
             "tariff": "4 marks",
             "type": "interp_why_4m",
             "marks": 4,
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 18",
+            "inWorkbook": false,
             "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about Nazi methods of controlling and influencing attitudes in the years 1933–1939. You may use Sources B and C to help explain your answer. [4 marks]",
             "interpretations": [
               {
@@ -21917,8 +22175,7 @@ const unitData = {
             "tariff": "16 marks (+4 SPaG)",
             "type": "verdict_16m",
             "marks": 16,
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Pages 18–19",
+            "inWorkbook": false,
             "question": "Question 3(d): How far do you agree with Interpretation 2 about Nazi methods of controlling and influencing attitudes in the years 1933–1939? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
             "interpretations": [
               {
@@ -22042,6 +22299,87 @@ const unitData = {
             },
             "spag": 4,
             "spag_marks": 4
+          },
+          {
+            "tariff": "8 marks",
+            "type": "utility_8m",
+            "marks": 8,
+            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how Nazi propaganda and censorship shaped public attitudes (1933–1939)? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "examiner_tip": "Keep Sources B and C separate. Use Source B to examine public censorship and fear-driven spectacle (Opernplatz book burning, Reich Chamber of Culture), and Source C to evaluate Goebbels’s positive pageantry and mass psychology at Nuremberg. Weigh each source’s specific Nature, Origin, and Purpose rather than making generic remarks about bias.",
+            "model": "<p>Source B is highly useful for showing how censorship operated as public spectacle to intimidate dissent. It captures towering bonfires on Berlin’s Opernplatz surrounded by uniformed SA stormtroopers, students, and watching crowds during the May 1933 “Action Against the Un-German Spirit”. This connects directly to wider censorship under Goebbels’s Reich Chamber of Culture, which purged works by Jewish, Marxist, and pacifist authors such as Einstein and Remarque and reshaped German libraries, art, and press. As a contemporary Berlin press photograph taken by Robert Sennecke in May 1933, it reliably captures the theatrical staging used to signal state control, although its public focus cannot reveal how many onlookers privately felt uneasy or continued reading banned books secretly.</p><p>Source C is very useful for showing the emotional power of Nazi mass rallies in shaping attitudes positively. William L. Shirer describes Speer’s “cathedral of light”, a roaring “sea of arms”, and a “religious frenzy” treating Hitler as a “redeemer”, accurately reflecting how Goebbels fused modern staging, film, and radio to manufacture the Hitler myth and Volksgemeinschaft. Because its nature and origin are the private diary of an American foreign correspondent recorded at the September 1934 Nuremberg Rally, Shirer offers an observant outsider’s testimony free from Nazi Ministry censorship. However, he captures only one carefully staged rally of committed supporters, making it less useful for judging everyday cynicism among industrial workers across the rest of the 1930s.</p>",
+            "scaffolding": {
+              "acronym": "Both Sources: Content, Context & Provenance (12 mins)",
+              "button_label": "Starters & Word Bank",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Source B is useful for an enquiry into Nazi propaganda and censorship because its content shows...",
+                "From my own knowledge, the Reich Chamber of Culture... As a May 1933 press photograph, its provenance...",
+                "Separately, Source C is useful because Shirer notes... As a foreign correspondent’s private diary..."
+              ],
+              "connectives_label": "Connectives",
+              "connectives_bank": [
+                "Specifically, the source reveals",
+                "From my own knowledge",
+                "Furthermore, its origin and purpose",
+                "However, a limitation for this enquiry is",
+                "Separately, Source C is useful because"
+              ],
+              "vocab_bank": [
+                "Joseph Goebbels",
+                "Opernplatz (10 May 1933)",
+                "Reich Chamber of Culture",
+                "Censorship",
+                "Nuremberg Rally (1934)",
+                "Albert Speer",
+                "Cathedral of light",
+                "William L. Shirer",
+                "Hitler myth",
+                "Volksgemeinschaft"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Comment",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Judgement on Surface Content)",
+                "text": "<p>Source B is useful because it shows Nazi stormtroopers and students marching past a big fire of banned books in Berlin to stop people reading ideas the regime disliked. Source C is useful because William Shirer watched huge crowds cheering Hitler under bright searchlights at the Nuremberg Rally in 1934.</p>",
+                "verdict": "AO3 (2 marks). Identifies relevant surface information from both sources but lacks developed contextual knowledge or provenance evaluation."
+              },
+              "tier_5m": {
+                "title": "5/8 Partial Utility",
+                "score": "5 / 8 Marks",
+                "level": "Level 2 (Developed Content & Context Analysis)",
+                "text": "<p>Source B is useful because it shows how the Nazis used public book burnings on Berlin’s Opernplatz in May 1933 to enforce censorship openly and frighten opponents. Alongside Goebbels’s Reich Chamber of Culture, which banned books by Jewish and Marxist writers, this contemporary press photograph proves how staged spectacle tried to control what Germans read, even if it cannot show private doubts.</p><p>Source C is useful because American journalist William L. Shirer describes Speer’s searchlights, roaring chants, and religious excitement at the September 1934 Nuremberg Rally. As a foreign reporter writing privately, Shirer helps explain how mass rallies created the Hitler myth and pulled ordinary spectators along, though he only witnessed one carefully staged event.</p>",
+                "verdict": "AO3 (5 marks). Explains content with accurate contextual knowledge, but provenance analysis (Nature, Origin, Purpose) is underdeveloped."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Source B is highly useful for showing how censorship operated as public spectacle to intimidate dissent. It captures towering bonfires on Berlin’s Opernplatz surrounded by uniformed SA stormtroopers, students, and watching crowds during the May 1933 “Action Against the Un-German Spirit”. This connects directly to wider censorship under Goebbels’s Reich Chamber of Culture, which purged works by Jewish, Marxist, and pacifist authors such as Einstein and Remarque and reshaped German libraries, art, and press. As a contemporary Berlin press photograph taken by Robert Sennecke in May 1933, it reliably captures the theatrical staging used to signal state control, although its public focus cannot reveal how many onlookers privately felt uneasy or continued reading banned books secretly.</p><p>Source C is very useful for showing the emotional power of Nazi mass rallies in shaping attitudes positively. William L. Shirer describes Speer’s “cathedral of light”, a roaring “sea of arms”, and a “religious frenzy” treating Hitler as a “redeemer”, accurately reflecting how Goebbels fused modern staging, film, and radio to manufacture the Hitler myth and Volksgemeinschaft. Because its nature and origin are the private diary of an American foreign correspondent recorded at the September 1934 Nuremberg Rally, Shirer offers an observant outsider’s testimony free from Nazi Ministry censorship. However, he captures only one carefully staged rally of committed supporters, making it less useful for judging everyday cynicism among industrial workers across the rest of the 1930s.</p>",
+                "verdict": "AO3 (8 marks). Full marks awarded. Evaluates Sources B and C separately, integrating precise content, specific provenance (NOP), and accurate contextual knowledge without generic bias claims."
+              }
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9 (Source Utility Lab)",
+            "sources": [
+              {
+                "id": "wng_l11_cameo_book_burning",
+                "letter": "B",
+                "title": "Source B: Burning Banned Books on Berlin’s Opernplatz (10 May 1933)",
+                "image": "/images/weimar_nazi_germany/kt3/wng_l11_cameo_book_burning_opernplatz_1933.jpg",
+                "provenance": "From a contemporary press photograph by Robert Sennecke showing SA stormtroopers and university students marching past burning pyres of banned books on Berlin’s Opernplatz, 10 May 1933."
+              },
+              {
+                "id": "weimar_l11_source_c",
+                "letter": "C",
+                "title": "Source C: William L. Shirer, Berlin Diary on the Nuremberg Party Rally (September 1934)",
+                "provenance": "From the personal journal of American correspondent William L. Shirer, recording his impressions while attending the Nuremberg Party Rally in September 1934.",
+                "content": "I'm beginning to comprehend some of the reasons for Hitler's astonishing success... He is restoring pageantry and colour and mystical excitement to a people whose lives have been drab and gray since the defeat of 1918. When he entered the stadium, a sea of arms went up and a roar of \"Heil!\" shook the earth. It is not just obedience; it is a religious frenzy. These people look upon Hitler not as a politician, but as a redeemer sent by Providence. The vast night assemblies under the giant searchlights—Speer's \"cathedral of light\"—produce an optical and acoustic hypnosis that overwhelms individual critical thought. In that vast throng, even a detached foreigner feels the magnetic pull of the herd."
+              }
+            ]
           }
         ],
         "stimulus": [
@@ -22478,7 +22816,7 @@ const unitData = {
           "question_type": "Author’s Purpose",
           "model_answer": "Silent obedience could crack in a crisis, whereas emotional enthusiasm turned citizens into active believers who policed themselves and celebrated regime goals. Controlling press, radio, film, and culture together aimed to crowd out every alternative viewpoint until Nazi ideology felt like common sense.",
           "teacher_notes": {
-            "source_context": "In March 1933, Hitler appointed Joseph Goebbels to head the newly created Ministry for Public Enlightenment and Propaganda, controlling press, radio, cinema, theatre, music, and art. **Hinge Question:** Which medium—radio, cinema, or newspapers—gave Goebbels his fastest direct entry into ordinary German family life?",
+            "source_context": "In March 1933, Hitler appointed Joseph Goebbels to head the newly created Ministry for Public Enlightenment and Propaganda, controlling press, radio, cinema, theatre, music, and art. **Class Discussion:** Which medium—radio, cinema, or newspapers—gave Goebbels his fastest direct entry into ordinary German family life?",
             "hinge_question": "Which medium—radio, cinema, or newspapers—gave Goebbels his fastest direct entry into ordinary German family life?"
           },
           "text": "It is not enough to reconcile people to our regime, to persuade them to adopt our viewpoint. We want to work on people until they have surrendered to us, until they realise that what is happening in Germany today is not merely accepted, but passionately desired. The Ministry of Public Enlightenment and Propaganda has the task of creating that mental mobilization, so that the government and the whole people become one single unity.",
@@ -22507,7 +22845,7 @@ const unitData = {
           "question_type": "Source Inference",
           "model_answer": "Mass-producing a stripped-down Bakelite box halved the price to 76 Reichsmarks so millions of homes could hear Hitler’s speeches live, while omitting shortwave bands blocked foreign BBC or Moscow broadcasts. Even switching on the evening news visually stamped the swastika emblem into the family living room.",
           "teacher_notes": {
-            "source_context": "Priced at just 76 Reichsmarks (roughly half the price of ordinary radios) and designed with limited shortwave range to block foreign broadcasts, the Volksempfänger brought Hitler's speeches directly into over 7 million German living rooms by 1939. **Hinge Question:** Why did Goebbels combine compulsory loudspeaker broadcasts in factories and cafés with subsidised radios inside private homes?",
+            "source_context": "Priced at just 76 Reichsmarks (roughly half the price of ordinary radios) and designed with limited shortwave range to block foreign broadcasts, the Volksempfänger brought Hitler's speeches directly into over 7 million German living rooms by 1939. **Class Discussion:** Why did Goebbels combine compulsory loudspeaker broadcasts in factories and cafés with subsidised radios inside private homes?",
             "hinge_question": "Why did Goebbels combine compulsory loudspeaker broadcasts in factories and cafés with subsidised radios inside private homes?"
           },
           "type": "visual",
@@ -22535,7 +22873,7 @@ const unitData = {
           "question_type": "Reliability & Provenance",
           "model_answer": "Writing privately as an anti-Nazi American observer on the ground, Shirer had no motive to flatter Goebbels, making his awe at the \"sea of arms\" and emotional crowd roar compelling evidence of rally psychology. At the same time, witnessing fervent party loyalists at Nuremberg could make devotion look more universal than it was in quiet towns.",
           "teacher_notes": {
-            "source_context": "Staged annually each September at Albert Speer's colossal stadium complex, the Nuremberg Rallies brought together over 500,000 participants in highly choreographed displays of military power, torchlight processions, and emotional veneration of the Führer. **Hinge Question:** How did Albert Speer’s searchlight \"cathedrals of light\" and choreographed marches at Nuremberg intimidate critics as well as inspire loyalists?",
+            "source_context": "Staged annually each September at Albert Speer's colossal stadium complex, the Nuremberg Rallies brought together over 500,000 participants in highly choreographed displays of military power, torchlight processions, and emotional veneration of the Führer. **Class Discussion:** How did Albert Speer’s searchlight \"cathedrals of light\" and choreographed marches at Nuremberg intimidate critics as well as inspire loyalists?",
             "hinge_question": "How did Albert Speer’s searchlight \"cathedrals of light\" and choreographed marches at Nuremberg intimidate critics as well as inspire loyalists?"
           },
           "question": "American journalist William L. Shirer recorded in his September 1934 Berlin Diary (Source C) that Hitler was 'restoring pageantry and colour and mystical excitement to a people whose lives have been drab and gray since 1918'. Why does an American correspondent’s private contemporary diary carry particular weight on the Nuremberg rallies?",
@@ -22562,7 +22900,7 @@ const unitData = {
           "question_type": "Cross-Referencing",
           "model_answer": "Hosting the Summer Olympics put Berlin under intense international scrutiny, so Goebbels temporarily polished city streets to convince foreign diplomats and tourists that Germany was peaceful, cultured, and tolerant. Cross-referencing this temporary facade with the 1935 Nuremberg Laws shows persecution was merely paused for cameras, not abandoned.",
           "teacher_notes": {
-            "source_context": "In August 1936, Nazi Germany hosted the Summer Olympics in Berlin, utilising the spectacle to showcase national rejuvenation and deceive international visitors, while African-American Jesse Owens won four gold medals. **Hinge Question:** Did African-American sprinter Jesse Owens’s four gold medals undermine Nazi racial propaganda abroad even though the Berlin stadium showcased German power?",
+            "source_context": "In August 1936, Nazi Germany hosted the Summer Olympics in Berlin, utilising the spectacle to showcase national rejuvenation and deceive international visitors, while African-American Jesse Owens won four gold medals. **Class Discussion:** Did African-American sprinter Jesse Owens’s four gold medals undermine Nazi racial propaganda abroad even though the Berlin stadium showcased German power?",
             "hinge_question": "Did African-American sprinter Jesse Owens’s four gold medals undermine Nazi racial propaganda abroad even though the Berlin stadium showcased German power?"
           },
           "text": "For two weeks Berlin has presented an impeccable, smiling face to the world. All anti-Semitic signs, such as \"Jews Not Wanted Here\", have been quietly removed from hotels and restaurants. The virulent Der Stürmer has vanished from the newsstands. Visitors from Britain and America are dazzled by the grand marble stadiums, the pristine subway stations, and the polite efficiency of the police. But under this polished Aryan surface, the Gestapo terror apparatus remains completely intact.",
@@ -22591,7 +22929,7 @@ const unitData = {
           "question_type": "Propaganda & Motive",
           "model_answer": "Pinning a Star of David onto an exaggerated racist caricature of a Black jazz musician portrayed modern music, American culture, and Jewish composers alike as one coordinated threat poisoning \"pure\" German art. Framing artistic censorship as racial hygiene encouraged ordinary citizens to cheer the banning of jazz and modernist works.",
           "teacher_notes": {
-            "source_context": "Following the notorious 1937 'Degenerate Art' exhibition in Munich, Goebbels and the Reich Chamber of Music mounted the 'Degenerate Music' exhibition in Düsseldorf to denounce jazz, atonal music, and Jewish composers like Mendelssohn and Mahler as racial poison. **Hinge Question:** Why did teenagers like the Swing Youth still secretly collect banned American jazz records despite relentless exhibitions like Source E?",
+            "source_context": "Following the notorious 1937 'Degenerate Art' exhibition in Munich, Goebbels and the Reich Chamber of Music mounted the 'Degenerate Music' exhibition in Düsseldorf to denounce jazz, atonal music, and Jewish composers like Mendelssohn and Mahler as racial poison. **Class Discussion:** Why did teenagers like the Swing Youth still secretly collect banned American jazz records despite relentless exhibitions like Source E?",
             "hinge_question": "Why did teenagers like the Swing Youth still secretly collect banned American jazz records despite relentless exhibitions like Source E?"
           },
           "type": "visual",
@@ -22903,11 +23241,11 @@ const unitData = {
           }
         ],
         "source_context": {
-          "Source A": "Smuggled across the Czech border to the exiled SPD leadership, the Sopade reports provided the most comprehensive, realistic intelligence on the mood of ordinary German workers, recording quiet resentment tempered by paralysing fear of the Gestapo. **Hinge Question:** Why did widespread grumbling inside factories rarely turn into organised strikes or open rebellion between 1933 and 1939?",
-          "Source B": "Following the suspension of civil liberties and total ban on opposition parties in 1933, socialist and communist couriers smuggled millions of tiny anti-fascist booklets across the border, disguised as innocent literary classics, cooking guides, or seed packets to evade Gestapo searches. **Hinge Question:** What does the extraordinary risk of printing and smuggling camouflaged Tarnschriften tell us about the commitment of small underground groups—and why their wider impact remained limited?",
-          "Source C": "Emerging in working-class industrial cities like Cologne, Essen, and Düsseldorf, the Edelweiss Pirates rejected the militarism of the Hitler Youth, using street brawls and anti-Nazi graffiti to express generational defiance. **Hinge Question:** Why did working-class teenagers in industrial cities like Cologne turn to street defiance in the Edelweiss Pirates while wealthy youths in Hamburg formed the Swing Youth?",
-          "Source D": "Unlike the working-class Edelweiss Pirates, the Swing Youth were wealthy, middle-class teenagers in cities like Hamburg, Berlin, and Frankfurt who expressed defiance through prohibited American jazz, English fashions, and uninhibited dancing. **Hinge Question:** Should the Swing Youth’s refusal to conform be judged as real resistance to the Nazi regime, or mostly teenage rebellion for fun and freedom?",
-          "Source E": "Banned from teaching by the Gestapo in 1936, Bonhoeffer trained clandestine pastors at Finkenwalde, arguing that Christians could not merely bandage the victims under the wheel of state injustice, but were morally obligated to jam a spoke into the wheel itself. **Hinge Question:** Why did so few church leaders follow Bonhoeffer from defending Christian doctrine into active political resistance against Hitler?"
+          "Source A": "Smuggled across the Czech border to the exiled SPD leadership, the Sopade reports provided the most comprehensive, realistic intelligence on the mood of ordinary German workers, recording quiet resentment tempered by paralysing fear of the Gestapo. **Class Discussion:** Why did widespread grumbling inside factories rarely turn into organised strikes or open rebellion between 1933 and 1939?",
+          "Source B": "Following the suspension of civil liberties and total ban on opposition parties in 1933, socialist and communist couriers smuggled millions of tiny anti-fascist booklets across the border, disguised as innocent literary classics, cooking guides, or seed packets to evade Gestapo searches. **Class Discussion:** What does the extraordinary risk of printing and smuggling camouflaged Tarnschriften tell us about the commitment of small underground groups—and why their wider impact remained limited?",
+          "Source C": "Emerging in working-class industrial cities like Cologne, Essen, and Düsseldorf, the Edelweiss Pirates rejected the militarism of the Hitler Youth, using street brawls and anti-Nazi graffiti to express generational defiance. **Class Discussion:** Why did working-class teenagers in industrial cities like Cologne turn to street defiance in the Edelweiss Pirates while wealthy youths in Hamburg formed the Swing Youth?",
+          "Source D": "Unlike the working-class Edelweiss Pirates, the Swing Youth were wealthy, middle-class teenagers in cities like Hamburg, Berlin, and Frankfurt who expressed defiance through prohibited American jazz, English fashions, and uninhibited dancing. **Class Discussion:** Should the Swing Youth’s refusal to conform be judged as real resistance to the Nazi regime, or mostly teenage rebellion for fun and freedom?",
+          "Source E": "Banned from teaching by the Gestapo in 1936, Bonhoeffer trained clandestine pastors at Finkenwalde, arguing that Christians could not merely bandage the victims under the wheel of state injustice, but were morally obligated to jam a spoke into the wheel itself. **Class Discussion:** Why did so few church leaders follow Bonhoeffer from defending Christian doctrine into active political resistance against Hitler?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -23203,7 +23541,7 @@ const unitData = {
               "question_type": "Source Inference",
               "model_answer": "Disguising banned socialist tracts behind a cheap classic book attacking the Treaty of Versailles meant a worker reading it on a train or leaving it on a table looked like a loyal German patriot. Anyone caught carrying exposed anti-Nazi print faced Gestapo torture, Dachau, or execution.",
               "teacher_notes": {
-                "source_context": "Following the suspension of civil liberties and total ban on opposition parties in 1933, socialist and communist couriers smuggled millions of tiny anti-fascist booklets across the border, disguised as innocent literary classics, cooking guides, or seed packets to evade Gestapo searches. **Hinge Question:** What does the extraordinary risk of printing and smuggling camouflaged Tarnschriften tell us about the commitment of small underground groups—and why their wider impact remained limited?",
+                "source_context": "Following the suspension of civil liberties and total ban on opposition parties in 1933, socialist and communist couriers smuggled millions of tiny anti-fascist booklets across the border, disguised as innocent literary classics, cooking guides, or seed packets to evade Gestapo searches. **Class Discussion:** What does the extraordinary risk of printing and smuggling camouflaged Tarnschriften tell us about the commitment of small underground groups—and why their wider impact remained limited?",
                 "hinge_question": "What does the extraordinary risk of printing and smuggling camouflaged Tarnschriften tell us about the commitment of small underground groups—and why their wider impact remained limited?"
               },
               "type": "visual",
@@ -23230,7 +23568,7 @@ const unitData = {
               "question_type": "Reliability & Provenance",
               "model_answer": "Written secretly for exiled leaders who urgently needed accurate facts rather than morale-boosting lies, Sopade reports candidly record both workplace anger and paralysing fear of the Gestapo. However, relying on anti-Nazi informants risked underestimating workers genuinely won over by steady jobs or KdF holidays.",
               "teacher_notes": {
-                "source_context": "Smuggled across the Czech border to the exiled SPD leadership, the Sopade reports provided the most comprehensive, realistic intelligence on the mood of ordinary German workers, recording quiet resentment tempered by paralysing fear of the Gestapo. **Hinge Question:** Why did widespread grumbling inside factories rarely turn into organised strikes or open rebellion between 1933 and 1939?",
+                "source_context": "Smuggled across the Czech border to the exiled SPD leadership, the Sopade reports provided the most comprehensive, realistic intelligence on the mood of ordinary German workers, recording quiet resentment tempered by paralysing fear of the Gestapo. **Class Discussion:** Why did widespread grumbling inside factories rarely turn into organised strikes or open rebellion between 1933 and 1939?",
                 "hinge_question": "Why did widespread grumbling inside factories rarely turn into organised strikes or open rebellion between 1933 and 1939?"
               },
               "question": "In July 1937 (Source B), an underground trade-union contact inside a Halle chemical works reported \"widespread bitterness\" over longer hours and compulsory deductions to the exiled SPD leadership (Sopade) in Prague. Why are Sopade intelligence reports unusually balanced evidence of working-class mood—yet still subject to limits?",
@@ -23276,7 +23614,7 @@ const unitData = {
               "question_type": "Cause & Consequence",
               "model_answer": "Refusing compulsory Hitler Youth drill, mocking official uniforms with checked shirts, and fighting Nazi youth patrols openly challenged the regime’s claim to total control over the rising generation. Left unchecked, working-class youth defiance risked spreading into wider anti-regime sabotage.",
               "teacher_notes": {
-                "source_context": "Emerging in working-class industrial cities like Cologne, Essen, and Düsseldorf, the Edelweiss Pirates rejected the militarism of the Hitler Youth, using street brawls and anti-Nazi graffiti to express generational defiance. **Hinge Question:** Why did working-class teenagers in industrial cities like Cologne turn to street defiance in the Edelweiss Pirates while wealthy youths in Hamburg formed the Swing Youth?",
+                "source_context": "Emerging in working-class industrial cities like Cologne, Essen, and Düsseldorf, the Edelweiss Pirates rejected the militarism of the Hitler Youth, using street brawls and anti-Nazi graffiti to express generational defiance. **Class Discussion:** Why did working-class teenagers in industrial cities like Cologne turn to street defiance in the Edelweiss Pirates while wealthy youths in Hamburg formed the Swing Youth?",
                 "hinge_question": "Why did working-class teenagers in industrial cities like Cologne turn to street defiance in the Edelweiss Pirates while wealthy youths in Hamburg formed the Swing Youth?"
               },
               "question": "Read the October 1938 Cologne Gestapo report on the Edelweiss Pirates (Source C), describing 14-to-18-year-olds in checked shirts gathering around Chlodwigplatz and clashing with Hitler Youth patrols. Why did a secret police directorate treat teenage street gangs in checked shirts as a serious threat to the regime?",
@@ -23322,7 +23660,7 @@ const unitData = {
               "question_type": "Author’s Purpose",
               "model_answer": "The SD worried that privileged youths flaunting British suits and American swing music openly rejected Nazi discipline, racial purity rules, and preparation for war. Detailed surveillance let the regime classify cultural non-conformity as political subversion before rounding up leaders.",
               "teacher_notes": {
-                "source_context": "Unlike the working-class Edelweiss Pirates, the Swing Youth were wealthy, middle-class teenagers in cities like Hamburg, Berlin, and Frankfurt who expressed defiance through prohibited American jazz, English fashions, and uninhibited dancing. **Hinge Question:** Should the Swing Youth’s refusal to conform be judged as real resistance to the Nazi regime, or mostly teenage rebellion for fun and freedom?",
+                "source_context": "Unlike the working-class Edelweiss Pirates, the Swing Youth were wealthy, middle-class teenagers in cities like Hamburg, Berlin, and Frankfurt who expressed defiance through prohibited American jazz, English fashions, and uninhibited dancing. **Class Discussion:** Should the Swing Youth’s refusal to conform be judged as real resistance to the Nazi regime, or mostly teenage rebellion for fun and freedom?",
                 "hinge_question": "Should the Swing Youth’s refusal to conform be judged as real resistance to the Nazi regime, or mostly teenage rebellion for fun and freedom?"
               },
               "question": "Read the February 1939 secret SS Security Service (SD) report on Hamburg's Swing Youth (Source D), carefully logging affluent teenagers' English clothes, banned jazz records, and private dance halls. Why did the SD invest agent time tracking upper-middle-class teenagers' fashion and music tastes?",
@@ -23367,7 +23705,7 @@ const unitData = {
               "question_type": "Historical Significance",
               "model_answer": "Bonhoeffer began with underground pastoral training at Finkenwalde and ultimately joined the anti-Hitler conspiracy, arguing Christians could not merely bandage victims under a criminal state’s wheel without jamming a spoke in the wheel itself. His execution days before liberation highlights both the courage and the rarity of active moral resistance.",
               "teacher_notes": {
-                "source_context": "Banned from teaching by the Gestapo in 1936, Bonhoeffer trained clandestine pastors at Finkenwalde, arguing that Christians could not merely bandage the victims under the wheel of state injustice, but were morally obligated to jam a spoke into the wheel itself. **Hinge Question:** Why did so few church leaders follow Bonhoeffer from defending Christian doctrine into active political resistance against Hitler?",
+                "source_context": "Banned from teaching by the Gestapo in 1936, Bonhoeffer trained clandestine pastors at Finkenwalde, arguing that Christians could not merely bandage the victims under the wheel of state injustice, but were morally obligated to jam a spoke into the wheel itself. **Class Discussion:** Why did so few church leaders follow Bonhoeffer from defending Christian doctrine into active political resistance against Hitler?",
                 "hinge_question": "Why did so few church leaders follow Bonhoeffer from defending Christian doctrine into active political resistance against Hitler?"
               },
               "type": "visual",
@@ -23729,7 +24067,7 @@ const unitData = {
                 "verdict": "AO3 (4 marks). Full marks awarded. Two distinct, valid inferences addressing the exact question focus, each supported by an exact verbatim quotation from the source."
               }
             },
-            "inWorkbook": true,
+            "inWorkbook": false,
             "examiner_tip": "Q1 Inference (4m): Make two distinct inferences backed by specific quotes or visual details from the source. Do NOT merely paraphrase the source, and do NOT include outside contextual knowledge (own knowledge earns 0 marks on Q1)."
           },
           {
@@ -23747,7 +24085,7 @@ const unitData = {
             ],
             "model": "<p>One decisive reason active opposition remained limited in 1933–1939 was <strong>pervasive fear of the Gestapo, SS camps, and Block Wardens</strong>. Outlawed after 1933, exiled Social Democrats, known as Sopade, in Prague smuggled miniature newspapers inside soap wrappers and bicycle frames while Ruhr coalmine and Hamburg dock cells organised slow-downs and leaflets. However, socialist-communist splits and systematic Gestapo infiltration crippled underground networks, sending thousands of couriers to concentration camps or the executioner's axe. Most ordinary discontent stayed quiet passive resistance indoors, dodging the 'Heil Hitler' salute only out of Block Wardens' earshot. Therefore, ruthless police terror kept active opposition limited by crushing underground networks.</p><p>Furthermore, active opposition was limited because <strong>economic recovery and Nazi social policies generated widespread popular conformity</strong>. Millions of working-class Germans genuinely approved as unemployment fell from six million to under 300,000 and cheered as Hitler tore up Versailles. Combined with social policies restoring routine stability after Depression chaos, most citizens preferred outward conformity over risking arrest for treason. Consequently, economic and national gains encouraged conformity and kept active opposition to the regime limited.</p><p>Finally, resistance stayed limited because <strong>youth and church dissent was fragmented and non-revolutionary</strong>. Working-class Edelweiss Pirates in Cologne, Düsseldorf, and Essen skipped compulsory Hitler Youth drill to camp and ambush patrols, while wealthier Swing Youth danced to banned American jazz and welcomed Jewish friends—provoking Gestapo round-ups, head-shaving, and Himmler's club raids. Meanwhile, Martin Niemöller's Confessing Church and Pope Pius XI's <em>Mit Brennender Sorge</em> in 1937 defended religious freedom rather than uniting to topple Hitler. As a result, divided and unarmed protests left active opposition too weak to shake the dictatorship.</p>",
             "scaffolding": {
-              "acronym": "3 PEEL Reasons • 3 PEEL Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
+              "acronym": "3 Linked Reasons • 3 Distinct Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
               "button_label": "Starters & Word Bank",
               "acronym_title": "",
               "guidance": "",
@@ -23804,8 +24142,8 @@ const unitData = {
                 "verdict": "AO1/AO2 (12 marks). Level 4 top (215 words). Three analytical paragraphs combining precise specification evidence with explicit causal explanations directly answering the question stem."
               }
             },
-            "inWorkbook": true,
-            "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical PEEL paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
+            "inWorkbook": false,
+            "examiner_tip": "Q2 Explain Why (12m): Write 3 linked causal paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
           },
           {
             "qCode": "3(a)",
@@ -24097,7 +24435,7 @@ const unitData = {
             "tariff": "16 marks (+4 SPaG)",
             "type": "verdict_16m",
             "marks": 16,
-            "inWorkbook": false,
+            "inWorkbook": true,
             "question": "Question 3(d): How far do you agree with Interpretation 2 about religious opposition to the Nazi regime in the years 1933–1939? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
             "interpretations": [
               {
@@ -24222,7 +24560,8 @@ const unitData = {
               }
             },
             "spag": 4,
-            "spag_marks": 4
+            "spag_marks": 4,
+            "workbook_badge": "In Printed Workbook • Page 11 (Q3d Micro-Lab)"
           }
         ],
         "stimulus": [
@@ -24643,7 +24982,7 @@ const unitData = {
           "question_type": "Source Inference",
           "model_answer": "Disguising banned socialist tracts behind a cheap classic book attacking the Treaty of Versailles meant a worker reading it on a train or leaving it on a table looked like a loyal German patriot. Anyone caught carrying exposed anti-Nazi print faced Gestapo torture, Dachau, or execution.",
           "teacher_notes": {
-            "source_context": "Following the suspension of civil liberties and total ban on opposition parties in 1933, socialist and communist couriers smuggled millions of tiny anti-fascist booklets across the border, disguised as innocent literary classics, cooking guides, or seed packets to evade Gestapo searches. **Hinge Question:** What does the extraordinary risk of printing and smuggling camouflaged Tarnschriften tell us about the commitment of small underground groups—and why their wider impact remained limited?",
+            "source_context": "Following the suspension of civil liberties and total ban on opposition parties in 1933, socialist and communist couriers smuggled millions of tiny anti-fascist booklets across the border, disguised as innocent literary classics, cooking guides, or seed packets to evade Gestapo searches. **Class Discussion:** What does the extraordinary risk of printing and smuggling camouflaged Tarnschriften tell us about the commitment of small underground groups—and why their wider impact remained limited?",
             "hinge_question": "What does the extraordinary risk of printing and smuggling camouflaged Tarnschriften tell us about the commitment of small underground groups—and why their wider impact remained limited?"
           },
           "type": "visual",
@@ -24670,7 +25009,7 @@ const unitData = {
           "question_type": "Reliability & Provenance",
           "model_answer": "Written secretly for exiled leaders who urgently needed accurate facts rather than morale-boosting lies, Sopade reports candidly record both workplace anger and paralysing fear of the Gestapo. However, relying on anti-Nazi informants risked underestimating workers genuinely won over by steady jobs or KdF holidays.",
           "teacher_notes": {
-            "source_context": "Smuggled across the Czech border to the exiled SPD leadership, the Sopade reports provided the most comprehensive, realistic intelligence on the mood of ordinary German workers, recording quiet resentment tempered by paralysing fear of the Gestapo. **Hinge Question:** Why did widespread grumbling inside factories rarely turn into organised strikes or open rebellion between 1933 and 1939?",
+            "source_context": "Smuggled across the Czech border to the exiled SPD leadership, the Sopade reports provided the most comprehensive, realistic intelligence on the mood of ordinary German workers, recording quiet resentment tempered by paralysing fear of the Gestapo. **Class Discussion:** Why did widespread grumbling inside factories rarely turn into organised strikes or open rebellion between 1933 and 1939?",
             "hinge_question": "Why did widespread grumbling inside factories rarely turn into organised strikes or open rebellion between 1933 and 1939?"
           },
           "question": "In July 1937 (Source B), an underground trade-union contact inside a Halle chemical works reported \"widespread bitterness\" over longer hours and compulsory deductions to the exiled SPD leadership (Sopade) in Prague. Why are Sopade intelligence reports unusually balanced evidence of working-class mood—yet still subject to limits?",
@@ -24698,7 +25037,7 @@ const unitData = {
           "question_type": "Cause & Consequence",
           "model_answer": "Refusing compulsory Hitler Youth drill, mocking official uniforms with checked shirts, and fighting Nazi youth patrols openly challenged the regime’s claim to total control over the rising generation. Left unchecked, working-class youth defiance risked spreading into wider anti-regime sabotage.",
           "teacher_notes": {
-            "source_context": "Emerging in working-class industrial cities like Cologne, Essen, and Düsseldorf, the Edelweiss Pirates rejected the militarism of the Hitler Youth, using street brawls and anti-Nazi graffiti to express generational defiance. **Hinge Question:** Why did working-class teenagers in industrial cities like Cologne turn to street defiance in the Edelweiss Pirates while wealthy youths in Hamburg formed the Swing Youth?",
+            "source_context": "Emerging in working-class industrial cities like Cologne, Essen, and Düsseldorf, the Edelweiss Pirates rejected the militarism of the Hitler Youth, using street brawls and anti-Nazi graffiti to express generational defiance. **Class Discussion:** Why did working-class teenagers in industrial cities like Cologne turn to street defiance in the Edelweiss Pirates while wealthy youths in Hamburg formed the Swing Youth?",
             "hinge_question": "Why did working-class teenagers in industrial cities like Cologne turn to street defiance in the Edelweiss Pirates while wealthy youths in Hamburg formed the Swing Youth?"
           },
           "question": "Read the October 1938 Cologne Gestapo report on the Edelweiss Pirates (Source C), describing 14-to-18-year-olds in checked shirts gathering around Chlodwigplatz and clashing with Hitler Youth patrols. Why did a secret police directorate treat teenage street gangs in checked shirts as a serious threat to the regime?",
@@ -24726,7 +25065,7 @@ const unitData = {
           "question_type": "Author’s Purpose",
           "model_answer": "The SD worried that privileged youths flaunting British suits and American swing music openly rejected Nazi discipline, racial purity rules, and preparation for war. Detailed surveillance let the regime classify cultural non-conformity as political subversion before rounding up leaders.",
           "teacher_notes": {
-            "source_context": "Unlike the working-class Edelweiss Pirates, the Swing Youth were wealthy, middle-class teenagers in cities like Hamburg, Berlin, and Frankfurt who expressed defiance through prohibited American jazz, English fashions, and uninhibited dancing. **Hinge Question:** Should the Swing Youth’s refusal to conform be judged as real resistance to the Nazi regime, or mostly teenage rebellion for fun and freedom?",
+            "source_context": "Unlike the working-class Edelweiss Pirates, the Swing Youth were wealthy, middle-class teenagers in cities like Hamburg, Berlin, and Frankfurt who expressed defiance through prohibited American jazz, English fashions, and uninhibited dancing. **Class Discussion:** Should the Swing Youth’s refusal to conform be judged as real resistance to the Nazi regime, or mostly teenage rebellion for fun and freedom?",
             "hinge_question": "Should the Swing Youth’s refusal to conform be judged as real resistance to the Nazi regime, or mostly teenage rebellion for fun and freedom?"
           },
           "question": "Read the February 1939 secret SS Security Service (SD) report on Hamburg's Swing Youth (Source D), carefully logging affluent teenagers' English clothes, banned jazz records, and private dance halls. Why did the SD invest agent time tracking upper-middle-class teenagers' fashion and music tastes?",
@@ -24754,7 +25093,7 @@ const unitData = {
           "question_type": "Historical Significance",
           "model_answer": "Bonhoeffer began with underground pastoral training at Finkenwalde and ultimately joined the anti-Hitler conspiracy, arguing Christians could not merely bandage victims under a criminal state’s wheel without jamming a spoke in the wheel itself. His execution days before liberation highlights both the courage and the rarity of active moral resistance.",
           "teacher_notes": {
-            "source_context": "Banned from teaching by the Gestapo in 1936, Bonhoeffer trained clandestine pastors at Finkenwalde, arguing that Christians could not merely bandage the victims under the wheel of state injustice, but were morally obligated to jam a spoke into the wheel itself. **Hinge Question:** Why did so few church leaders follow Bonhoeffer from defending Christian doctrine into active political resistance against Hitler?",
+            "source_context": "Banned from teaching by the Gestapo in 1936, Bonhoeffer trained clandestine pastors at Finkenwalde, arguing that Christians could not merely bandage the victims under the wheel of state injustice, but were morally obligated to jam a spoke into the wheel itself. **Class Discussion:** Why did so few church leaders follow Bonhoeffer from defending Christian doctrine into active political resistance against Hitler?",
             "hinge_question": "Why did so few church leaders follow Bonhoeffer from defending Christian doctrine into active political resistance against Hitler?"
           },
           "type": "visual",
@@ -25073,11 +25412,11 @@ const unitData = {
           }
         ],
         "source_context": {
-          "Source A": "In March 1933, the newly installed Nazi regime launched its ideological campaign to reverse the Weimar emancipation of women, promoting the traditional ideal of *Kinder, Küche, Kirche* (Children, Kitchen, Church). **Hinge Question:** How did the Nazi ideal of womanhood in Source A try to erase the political and social freedoms won under Article 109 of the Weimar Constitution?",
-          "Source B": "Enacted within four months of Hitler taking power, this statute offered 1,000-mark interest-free vouchers to newlyweds, forgiving 25% of the debt per child while requiring brides to leave the workforce. **Hinge Question:** Why did marriage loans and Mother’s Cross medals boost marriage rates more sharply than Germany’s long-term average family size?",
-          "Source C": "Delivered at the mass Nuremberg Party Rally by the Third Reich's highest-ranking female official, this speech explicitly articulated the official party doctrine that women's primary duty was racial reproduction and domestic sacrifice. **Hinge Question:** What contradiction lay in Gertrud Scholtz-Klink holding a major public leadership post while telling millions of German women to stay out of public life?",
-          "Source D": "This eugenic statute empowered Genetic Health Courts to order compulsory surgical sterilisation, leading to the forced sterilisation of over 300,000 German women and men deemed biologically 'unworthy' to reproduce. **Hinge Question:** How did Genetic Health Courts under Source D pave the way toward later Nazi persecution and murder of disabled citizens?",
-          "Source E": "Compiled from clandestine underground reports across industrial Germany, this exiled Social Democratic intelligence dispatch documents the complete reversal of Nazi female labour policy under the pressure of rearmament. **Hinge Question:** Why was the Nazi regime forced to abandon its core Kinder, Küche, Kirche principle as soon as serious rearmament began?"
+          "Source A": "In March 1933, the newly installed Nazi regime launched its ideological campaign to reverse the Weimar emancipation of women, promoting the traditional ideal of *Kinder, Küche, Kirche* (Children, Kitchen, Church). **Class Discussion:** How did the Nazi ideal of womanhood in Source A try to erase the political and social freedoms won under Article 109 of the Weimar Constitution?",
+          "Source B": "Enacted within four months of Hitler taking power, this statute offered 1,000-mark interest-free vouchers to newlyweds, forgiving 25% of the debt per child while requiring brides to leave the workforce. **Class Discussion:** Why did marriage loans and Mother’s Cross medals boost marriage rates more sharply than Germany’s long-term average family size?",
+          "Source C": "Delivered at the mass Nuremberg Party Rally by the Third Reich's highest-ranking female official, this speech explicitly articulated the official party doctrine that women's primary duty was racial reproduction and domestic sacrifice. **Class Discussion:** What contradiction lay in Gertrud Scholtz-Klink holding a major public leadership post while telling millions of German women to stay out of public life?",
+          "Source D": "This eugenic statute empowered Genetic Health Courts to order compulsory surgical sterilisation, leading to the forced sterilisation of over 300,000 German women and men deemed biologically 'unworthy' to reproduce. **Class Discussion:** How did Genetic Health Courts under Source D pave the way toward later Nazi persecution and murder of disabled citizens?",
+          "Source E": "Compiled from clandestine underground reports across industrial Germany, this exiled Social Democratic intelligence dispatch documents the complete reversal of Nazi female labour policy under the pressure of rearmament. **Class Discussion:** Why was the Nazi regime forced to abandon its core Kinder, Küche, Kirche principle as soon as serious rearmament began?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -25358,7 +25697,7 @@ const unitData = {
               "question_type": "Propaganda & Motive",
               "model_answer": "Praising motherhood as a \"noble calling\" disguised the forced removal of female doctors, civil servants, and politicians behind flattering language of honour and nature. Blaming the Weimar Republic for factory strain helped win conservative women over to the ideal of Kinder, Küche, Kirche.",
               "teacher_notes": {
-                "source_context": "In March 1933, the newly installed Nazi regime launched its ideological campaign to reverse the Weimar emancipation of women, promoting the traditional ideal of *Kinder, Küche, Kirche* (Children, Kitchen, Church). **Hinge Question:** How did the Nazi ideal of womanhood in Source A try to erase the political and social freedoms won under Article 109 of the Weimar Constitution?",
+                "source_context": "In March 1933, the newly installed Nazi regime launched its ideological campaign to reverse the Weimar emancipation of women, promoting the traditional ideal of *Kinder, Küche, Kirche* (Children, Kitchen, Church). **Class Discussion:** How did the Nazi ideal of womanhood in Source A try to erase the political and social freedoms won under Article 109 of the Weimar Constitution?",
                 "hinge_question": "How did the Nazi ideal of womanhood in Source A try to erase the political and social freedoms won under Article 109 of the Weimar Constitution?"
               },
               "text": "German women! The parliamentary republic attempted to turn you into bad imitations of men, forcing you into political factions and factory work. We say to you: return to your true, noble calling! The mission of woman is to be beautiful and to bring children into the world. Just as the man dedicates his life to the struggle for the Reich, the woman dedicates her life to the family, to the cradle, and to the eternal preservation of our race.",
@@ -25404,7 +25743,7 @@ const unitData = {
               "question_type": "Cause & Consequence",
               "model_answer": "Paying young couples in household vouchers pushed women out of the job market—freeing employment spaces for unemployed men—while forgiving a quarter of the loan for each baby engineered higher Aryan birth rates. Linking cash rewards to racial screening turned family finance into state demographic control.",
               "teacher_notes": {
-                "source_context": "Enacted within four months of Hitler taking power, this statute offered 1,000-mark interest-free vouchers to newlyweds, forgiving 25% of the debt per child while requiring brides to leave the workforce. **Hinge Question:** Why did marriage loans and Mother’s Cross medals boost marriage rates more sharply than Germany’s long-term average family size?",
+                "source_context": "Enacted within four months of Hitler taking power, this statute offered 1,000-mark interest-free vouchers to newlyweds, forgiving 25% of the debt per child while requiring brides to leave the workforce. **Class Discussion:** Why did marriage loans and Mother’s Cross medals boost marriage rates more sharply than Germany’s long-term average family size?",
                 "hinge_question": "Why did marriage loans and Mother’s Cross medals boost marriage rates more sharply than Germany’s long-term average family size?"
               },
               "question": "Examine the 1 June 1933 Law for the Encouragement of Marriage (Source B), offering 1,000-Reichsmark furniture vouchers on condition that brides left paid work, with 25% of the debt wiped out per child. How did a single policy advance two separate Nazi priorities at once?",
@@ -25451,7 +25790,7 @@ const unitData = {
               "question_type": "Author’s Purpose",
               "model_answer": "Having Germany’s highest-ranking female Nazi glorify domestic sacrifice and racial duty made abandoning careers sound like proud feminine patriotism rather than male coercion. Comparing the nursery to a \"battlefield\" folded mothers directly into national preparation for war.",
               "teacher_notes": {
-                "source_context": "Delivered at the mass Nuremberg Party Rally by the Third Reich's highest-ranking female official, this speech explicitly articulated the official party doctrine that women's primary duty was racial reproduction and domestic sacrifice. **Hinge Question:** What contradiction lay in Gertrud Scholtz-Klink holding a major public leadership post while telling millions of German women to stay out of public life?",
+                "source_context": "Delivered at the mass Nuremberg Party Rally by the Third Reich's highest-ranking female official, this speech explicitly articulated the official party doctrine that women's primary duty was racial reproduction and domestic sacrifice. **Class Discussion:** What contradiction lay in Gertrud Scholtz-Klink holding a major public leadership post while telling millions of German women to stay out of public life?",
                 "hinge_question": "What contradiction lay in Gertrud Scholtz-Klink holding a major public leadership post while telling millions of German women to stay out of public life?"
               },
               "question": "At the September 1935 Nuremberg Rally (Source C), Reich Women's Leader Gertrud Scholtz-Klink declared 'our battlefield is the nursery and the family hearth' to bear 'pure-blooded children for the Führer'. Why was it strategically important for the all-male Nazi leadership to put a woman on stage to deliver this message?",
@@ -25500,7 +25839,7 @@ const unitData = {
               "question_type": "Historical Significance",
               "model_answer": "Rewarding favoured \"Aryan\" mothers with loans and medals while forcibly sterilising over 300,000 people deemed biologically unfit reveals that Nazi policy was driven by ruthless eugenics, not unconditional support for all families. Women’s bodies were valued or targeted strictly according to Nazi racial science.",
               "teacher_notes": {
-                "source_context": "This eugenic statute empowered Genetic Health Courts to order compulsory surgical sterilisation, leading to the forced sterilisation of over 300,000 German women and men deemed biologically 'unworthy' to reproduce. **Hinge Question:** How did Genetic Health Courts under Source D pave the way toward later Nazi persecution and murder of disabled citizens?",
+                "source_context": "This eugenic statute empowered Genetic Health Courts to order compulsory surgical sterilisation, leading to the forced sterilisation of over 300,000 German women and men deemed biologically 'unworthy' to reproduce. **Class Discussion:** How did Genetic Health Courts under Source D pave the way toward later Nazi persecution and murder of disabled citizens?",
                 "hinge_question": "How did Genetic Health Courts under Source D pave the way toward later Nazi persecution and murder of disabled citizens?"
               },
               "question": "Contrast the 14 July 1933 Law for the Prevention of Hereditarily Diseased Offspring (Source D), ordering surgical sterilisation for anyone judged likely to pass on 'hereditary defects', with the Marriage Loans passed six weeks earlier. What does pairing these two laws prove about the core principle behind Nazi policy toward women?",
@@ -25542,7 +25881,7 @@ const unitData = {
               "question_type": "Reliability & Provenance",
               "model_answer": "Smuggled factory dispatches vividly expose how rearmament and army conscription wrecked Nazi domestic ideology, turning \"no working wives\" into a 1937–1939 Duty Year for young women. Even though exiled SPD writers delighted in mocking Nazi hypocrisy, soaring female factory employment figures independently confirm their claim.",
               "teacher_notes": {
-                "source_context": "Compiled from clandestine underground reports across industrial Germany, this exiled Social Democratic intelligence dispatch documents the complete reversal of Nazi female labour policy under the pressure of rearmament. **Hinge Question:** Why was the Nazi regime forced to abandon its core Kinder, Küche, Kirche principle as soon as serious rearmament began?",
+                "source_context": "Compiled from clandestine underground reports across industrial Germany, this exiled Social Democratic intelligence dispatch documents the complete reversal of Nazi female labour policy under the pressure of rearmament. **Class Discussion:** Why was the Nazi regime forced to abandon its core Kinder, Küche, Kirche principle as soon as serious rearmament began?",
                 "hinge_question": "Why was the Nazi regime forced to abandon its core Kinder, Küche, Kirche principle as soon as serious rearmament began?"
               },
               "question": "A December 1938 Sopade underground report (Source E) mocked the 'grotesque' contradiction as Göring’s Four-Year Plan forced women back into munitions factories after five years of telling them to stay home. Why is an exiled socialist report valuable here—and how can historians cross-check its claims against regime behaviour?",
@@ -25921,6 +26260,61 @@ const unitData = {
             "tariff": "4 marks",
             "type": "4-mark",
             "marks": 4,
+            "qCode": "1",
+            "question": "Give two things you can infer from Source A about Nazi attitudes towards women and family life in the 1930s.",
+            "sources": [
+              {
+                "id": "weimar_l13_mutter_und_kind_poster",
+                "letter": "A",
+                "title": "Source A: NSV Welfare Poster ‘Deutschland muß stärker werden — Spendet für Mutter und Kind’ (1934)",
+                "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l13_cameo_mutter_und_kind_1934.jpg",
+                "provenance": "From an official Nazi People’s Welfare (NSV) poster by Werner Beucke, published in Germany in 1934 (“Germany must grow stronger — Donate for Mother and Child”)."
+              }
+            ],
+            "model": "<p><strong>(i) What I can infer:</strong><br>The Nazis prized women chiefly as nurturing mothers.<br><strong>Details in the source that tell me this:</strong><br>A smiling woman kneels gently beside a young boy under the appeal to donate “for Mother and Child”.</p><p><strong>(ii) What I can infer:</strong><br>Childhood loyalty was tied to national strength.<br><strong>Details in the source that tell me this:</strong><br>The slogan says “Germany must grow stronger” above a boy waving swastika flags.</p>",
+            "scaffolding": {
+              "acronym": "Source Inference: Two Supported Deductions (5 mins)",
+              "button_label": "Sentence Starters",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "One thing I can infer from Source A about Nazi attitudes towards women and family life is that...",
+                "Details in the source that tell me this are...",
+                "A second thing I can infer about Nazi attitudes towards women and family life is that..."
+              ]
+            },
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom (Unsupported Inference)",
+                "text": "<p>I can infer that the Nazis saw motherhood and happy families as vital for making Germany stronger in the 1930s.</p>",
+                "verdict": "AO3 (1 mark). Valid inference relevant to the enquiry focus, but unsupported by a specific detail visible in the source."
+              },
+              "tier_2m": {
+                "title": "2/4 Single Supported Inference",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top (One Supported Inference)",
+                "text": "<p><strong>(i) What I can infer:</strong><br>The Nazis prized women chiefly as nurturing mothers.<br><strong>Details in the source that tell me this:</strong><br>A smiling woman kneels gently beside a young boy under the appeal to donate “for Mother and Child”.</p>",
+                "verdict": "AO3 (2 marks). One valid inference supported by a clear visual detail from the source, but a second distinct supported inference is missing."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Exam Standard)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p><strong>(i) What I can infer:</strong><br>The Nazis prized women chiefly as nurturing mothers.<br><strong>Details in the source that tell me this:</strong><br>A smiling woman kneels gently beside a young boy under the appeal to donate “for Mother and Child”.</p><p><strong>(ii) What I can infer:</strong><br>Childhood loyalty was tied to national strength.<br><strong>Details in the source that tell me this:</strong><br>The slogan says “Germany must grow stronger” above a boy waving swastika flags.</p>",
+                "verdict": "AO3 (4 marks). Full marks awarded. Two distinct inferences in own words, each backed by an exact visual detail from the source. Zero outside knowledge added."
+              }
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5",
+            "examiner_tip": "Q1 Inference (4m): Make two distinct deductions backed by specific visual details from the poster. Do NOT merely describe the picture, and do NOT include outside knowledge (own knowledge earns 0 marks on Q1)."
+          },
+          {
+            "tariff": "4 marks",
+            "type": "4-mark",
+            "marks": 4,
             "question": "Give two things you can infer from Source A about Nazi propaganda aimed at German mothers.",
             "model": "<p><strong>(i) What I can infer:</strong><br>Nazi propaganda rejected political rights and office careers for women, confining them to domestic motherhood.<br><strong>Details in the source that tell me this:</strong><br>\"The German woman does not long for the vote or the office desk. Her holy mission is the creation and preservation of the German family.\"</p><p><strong>(ii) What I can infer:</strong><br>Motherhood was treated as a tool to raise healthy future soldiers for Hitler.<br><strong>Details in the source that tell me this:</strong><br>\"sending healthy soldiers to serve the Führer.\"</p>",
             "scaffolding": {
@@ -25958,7 +26352,7 @@ const unitData = {
                 "verdict": "AO3 (4 marks). Full marks awarded. Two distinct, valid inferences addressing the exact question focus, each supported by an exact verbatim quotation from the source."
               }
             },
-            "inWorkbook": true,
+            "inWorkbook": false,
             "examiner_tip": "Q1 Inference (4m): Make two distinct inferences backed by specific quotes or visual details from the source. Do NOT merely paraphrase the source, and do NOT include outside contextual knowledge (own knowledge earns 0 marks on Q1)."
           },
           {
@@ -25976,7 +26370,7 @@ const unitData = {
             ],
             "model": "<p>One major reason Nazi policies towards women changed in 1933–1939 was <strong>early Nazi commitment to <em>Kinder, Küche, Kirche</em> and boosting the Aryan birth rate</strong>. Believing women belonged in the home while men led politics and war, Gertrud Scholtz-Klink's Nazi Women's League promoted traditional domesticity. The June 1933 Law for the Encouragement of Marriage gave Aryan newlyweds 1,000-mark interest-free loans if brides quit jobs, forgiving 25 per cent per child—helping lift births from 970,000 to 1.4 million by 1939—alongside Mother's Cross medals and Himmler's <em>Lebensborn</em> homes. Therefore, pronatalist ideology initially shaped Nazi policies towards women to push wives out of careers and into motherhood.</p><p>Furthermore, early policies aimed at <strong>excluding women from professions and enforcing racial selection</strong>. From 1933 the regime sacked thousands of female doctors, civil servants, and teachers and capped female university entrants at 10 per cent to free jobs for unemployed men. Simultaneously, the July 1933 Hereditary Health Law established Genetic Health Courts that forcibly sterilised over 400,000 citizens—half of them women—while 1935 marriage certificates enforced biological vetting. Consequently, employment and eugenic goals narrowed Nazi policies towards women into strict domestic and racial roles.</p><p>From 1937, however, policies changed sharply due to <strong>acute labour shortages under Göring's Four-Year Plan rearmament economy</strong>. Rapid military preparation drained factories and farms of workers, forcing Berlin to allow marriage-loan wives back into jobs in 1937 and introduce the Compulsory Duty Year, lifting female employment from 11.6 million to 14.6 million by 1939. As a result, rearmament forced Nazi policies towards women to reverse in favour of mobilising female labour.</p>",
             "scaffolding": {
-              "acronym": "3 PEEL Reasons • 3 PEEL Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
+              "acronym": "3 Linked Reasons • 3 Distinct Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
               "button_label": "Starters & Word Bank",
               "acronym_title": "",
               "guidance": "",
@@ -26033,8 +26427,8 @@ const unitData = {
                 "verdict": "AO1/AO2 (12 marks). Level 4 top (223 words). Three analytical paragraphs combining precise specification evidence with explicit causal explanations directly answering the question stem."
               }
             },
-            "inWorkbook": true,
-            "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical PEEL paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
+            "inWorkbook": false,
+            "examiner_tip": "Q2 Explain Why (12m): Write 3 linked causal paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
           },
           {
             "tariff": "8 marks",
@@ -26454,7 +26848,7 @@ const unitData = {
           "question_type": "Propaganda & Motive",
           "model_answer": "Praising motherhood as a \"noble calling\" disguised the forced removal of female doctors, civil servants, and politicians behind flattering language of honour and nature. Blaming the Weimar Republic for factory strain helped win conservative women over to the ideal of Kinder, Küche, Kirche.",
           "teacher_notes": {
-            "source_context": "In March 1933, the newly installed Nazi regime launched its ideological campaign to reverse the Weimar emancipation of women, promoting the traditional ideal of *Kinder, Küche, Kirche* (Children, Kitchen, Church). **Hinge Question:** How did the Nazi ideal of womanhood in Source A try to erase the political and social freedoms won under Article 109 of the Weimar Constitution?",
+            "source_context": "In March 1933, the newly installed Nazi regime launched its ideological campaign to reverse the Weimar emancipation of women, promoting the traditional ideal of *Kinder, Küche, Kirche* (Children, Kitchen, Church). **Class Discussion:** How did the Nazi ideal of womanhood in Source A try to erase the political and social freedoms won under Article 109 of the Weimar Constitution?",
             "hinge_question": "How did the Nazi ideal of womanhood in Source A try to erase the political and social freedoms won under Article 109 of the Weimar Constitution?"
           },
           "text": "German women! The parliamentary republic attempted to turn you into bad imitations of men, forcing you into political factions and factory work. We say to you: return to your true, noble calling! The mission of woman is to be beautiful and to bring children into the world. Just as the man dedicates his life to the struggle for the Reich, the woman dedicates her life to the family, to the cradle, and to the eternal preservation of our race.",
@@ -26483,7 +26877,7 @@ const unitData = {
           "question_type": "Cause & Consequence",
           "model_answer": "Paying young couples in household vouchers pushed women out of the job market—freeing employment spaces for unemployed men—while forgiving a quarter of the loan for each baby engineered higher Aryan birth rates. Linking cash rewards to racial screening turned family finance into state demographic control.",
           "teacher_notes": {
-            "source_context": "Enacted within four months of Hitler taking power, this statute offered 1,000-mark interest-free vouchers to newlyweds, forgiving 25% of the debt per child while requiring brides to leave the workforce. **Hinge Question:** Why did marriage loans and Mother’s Cross medals boost marriage rates more sharply than Germany’s long-term average family size?",
+            "source_context": "Enacted within four months of Hitler taking power, this statute offered 1,000-mark interest-free vouchers to newlyweds, forgiving 25% of the debt per child while requiring brides to leave the workforce. **Class Discussion:** Why did marriage loans and Mother’s Cross medals boost marriage rates more sharply than Germany’s long-term average family size?",
             "hinge_question": "Why did marriage loans and Mother’s Cross medals boost marriage rates more sharply than Germany’s long-term average family size?"
           },
           "question": "Examine the 1 June 1933 Law for the Encouragement of Marriage (Source B), offering 1,000-Reichsmark furniture vouchers on condition that brides left paid work, with 25% of the debt wiped out per child. How did a single policy advance two separate Nazi priorities at once?",
@@ -26511,7 +26905,7 @@ const unitData = {
           "question_type": "Author’s Purpose",
           "model_answer": "Having Germany’s highest-ranking female Nazi glorify domestic sacrifice and racial duty made abandoning careers sound like proud feminine patriotism rather than male coercion. Comparing the nursery to a \"battlefield\" folded mothers directly into national preparation for war.",
           "teacher_notes": {
-            "source_context": "Delivered at the mass Nuremberg Party Rally by the Third Reich's highest-ranking female official, this speech explicitly articulated the official party doctrine that women's primary duty was racial reproduction and domestic sacrifice. **Hinge Question:** What contradiction lay in Gertrud Scholtz-Klink holding a major public leadership post while telling millions of German women to stay out of public life?",
+            "source_context": "Delivered at the mass Nuremberg Party Rally by the Third Reich's highest-ranking female official, this speech explicitly articulated the official party doctrine that women's primary duty was racial reproduction and domestic sacrifice. **Class Discussion:** What contradiction lay in Gertrud Scholtz-Klink holding a major public leadership post while telling millions of German women to stay out of public life?",
             "hinge_question": "What contradiction lay in Gertrud Scholtz-Klink holding a major public leadership post while telling millions of German women to stay out of public life?"
           },
           "question": "At the September 1935 Nuremberg Rally (Source C), Reich Women's Leader Gertrud Scholtz-Klink declared 'our battlefield is the nursery and the family hearth' to bear 'pure-blooded children for the Führer'. Why was it strategically important for the all-male Nazi leadership to put a woman on stage to deliver this message?",
@@ -26539,7 +26933,7 @@ const unitData = {
           "question_type": "Historical Significance",
           "model_answer": "Rewarding favoured \"Aryan\" mothers with loans and medals while forcibly sterilising over 300,000 people deemed biologically unfit reveals that Nazi policy was driven by ruthless eugenics, not unconditional support for all families. Women’s bodies were valued or targeted strictly according to Nazi racial science.",
           "teacher_notes": {
-            "source_context": "This eugenic statute empowered Genetic Health Courts to order compulsory surgical sterilisation, leading to the forced sterilisation of over 300,000 German women and men deemed biologically 'unworthy' to reproduce. **Hinge Question:** How did Genetic Health Courts under Source D pave the way toward later Nazi persecution and murder of disabled citizens?",
+            "source_context": "This eugenic statute empowered Genetic Health Courts to order compulsory surgical sterilisation, leading to the forced sterilisation of over 300,000 German women and men deemed biologically 'unworthy' to reproduce. **Class Discussion:** How did Genetic Health Courts under Source D pave the way toward later Nazi persecution and murder of disabled citizens?",
             "hinge_question": "How did Genetic Health Courts under Source D pave the way toward later Nazi persecution and murder of disabled citizens?"
           },
           "question": "Contrast the 14 July 1933 Law for the Prevention of Hereditarily Diseased Offspring (Source D), ordering surgical sterilisation for anyone judged likely to pass on 'hereditary defects', with the Marriage Loans passed six weeks earlier. What does pairing these two laws prove about the core principle behind Nazi policy toward women?",
@@ -26567,7 +26961,7 @@ const unitData = {
           "question_type": "Reliability & Provenance",
           "model_answer": "Smuggled factory dispatches vividly expose how rearmament and army conscription wrecked Nazi domestic ideology, turning \"no working wives\" into a 1937–1939 Duty Year for young women. Even though exiled SPD writers delighted in mocking Nazi hypocrisy, soaring female factory employment figures independently confirm their claim.",
           "teacher_notes": {
-            "source_context": "Compiled from clandestine underground reports across industrial Germany, this exiled Social Democratic intelligence dispatch documents the complete reversal of Nazi female labour policy under the pressure of rearmament. **Hinge Question:** Why was the Nazi regime forced to abandon its core Kinder, Küche, Kirche principle as soon as serious rearmament began?",
+            "source_context": "Compiled from clandestine underground reports across industrial Germany, this exiled Social Democratic intelligence dispatch documents the complete reversal of Nazi female labour policy under the pressure of rearmament. **Class Discussion:** Why was the Nazi regime forced to abandon its core Kinder, Küche, Kirche principle as soon as serious rearmament began?",
             "hinge_question": "Why was the Nazi regime forced to abandon its core Kinder, Küche, Kirche principle as soon as serious rearmament began?"
           },
           "question": "A December 1938 Sopade underground report (Source E) mocked the 'grotesque' contradiction as Göring’s Four-Year Plan forced women back into munitions factories after five years of telling them to stay home. Why is an exiled socialist report valuable here—and how can historians cross-check its claims against regime behaviour?",
@@ -26872,11 +27266,11 @@ const unitData = {
           }
         ],
         "source_context": {
-          "Source A": "Following the initial 1936 Hitler Youth Law, this 1939 executive decree made youth membership strictly compulsory under pain of heavy fines and prison sentences for non-compliant parents. **Hinge Question:** How did replacing family and church youth groups with compulsory Hitler Youth service weaken parents’ traditional authority at home?",
-          "Source B": "Delivered directly to a vast stadium of Hitler Youth boys at the annual Nuremberg rally, this speech set out the regime's uncompromising vision of turning children into hardened, unthinking soldiers ready for total warfare. **Hinge Question:** How did Nazi disdain for independent \"intellectual\" thinking affect university standards and scientific talent across Germany in the late 1930s?",
-          "Source C": "This authentic photograph depicts the mass gymnastics displays that formed a central pillar of BDM physical training, conditioning girls' bodies for future motherhood while enforcing collective conformity and discipline. **Hinge Question:** Why did many teenage girls initially enjoy BDM camps and athletics even while rejecting other parts of Nazi control?",
-          "Source D": "Under Education Minister Bernhard Rust, everyday school subjects were rewritten to condition pupils into accepting eugenic sterilisation, racial hierarchy, and military rearmament as normal scientific facts. **Hinge Question:** How did rewriting ordinary subjects like biology, history, and maths reinforce what teenagers were already learning after school in the HJ and BDM?",
-          "Source E": "Smuggled out of the industrial Rhineland, this covert intelligence report reveals the widespread 'drill fatigue', absenteeism, and generational friction created by compulsory Hitler Youth militarism. **Hinge Question:** Why did turning the Hitler Youth from a voluntary adventure club into compulsory military drill create rebellious subcultures like the Edelweiss Pirates?"
+          "Source A": "Following the initial 1936 Hitler Youth Law, this 1939 executive decree made youth membership strictly compulsory under pain of heavy fines and prison sentences for non-compliant parents. **Class Discussion:** How did replacing family and church youth groups with compulsory Hitler Youth service weaken parents’ traditional authority at home?",
+          "Source B": "Delivered directly to a vast stadium of Hitler Youth boys at the annual Nuremberg rally, this speech set out the regime's uncompromising vision of turning children into hardened, unthinking soldiers ready for total warfare. **Class Discussion:** How did Nazi disdain for independent \"intellectual\" thinking affect university standards and scientific talent across Germany in the late 1930s?",
+          "Source C": "This authentic photograph depicts the mass gymnastics displays that formed a central pillar of BDM physical training, conditioning girls' bodies for future motherhood while enforcing collective conformity and discipline. **Class Discussion:** Why did many teenage girls initially enjoy BDM camps and athletics even while rejecting other parts of Nazi control?",
+          "Source D": "Under Education Minister Bernhard Rust, everyday school subjects were rewritten to condition pupils into accepting eugenic sterilisation, racial hierarchy, and military rearmament as normal scientific facts. **Class Discussion:** How did rewriting ordinary subjects like biology, history, and maths reinforce what teenagers were already learning after school in the HJ and BDM?",
+          "Source E": "Smuggled out of the industrial Rhineland, this covert intelligence report reveals the widespread 'drill fatigue', absenteeism, and generational friction created by compulsory Hitler Youth militarism. **Class Discussion:** Why did turning the Hitler Youth from a voluntary adventure club into compulsory military drill create rebellious subcultures like the Edelweiss Pirates?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -27134,7 +27528,7 @@ const unitData = {
               "question_type": "Author’s Purpose",
               "model_answer": "Comparing boys to Krupp steel and greyhounds explicitly trained teenagers to value battlefield stamina and unquestioning obedience over independent critical thinking. Flattering boys as future warriors in front of 54,000 peers made gruelling physical drills feel heroic rather than oppressive.",
               "teacher_notes": {
-                "source_context": "Delivered directly to a vast stadium of Hitler Youth boys at the annual Nuremberg rally, this speech set out the regime's uncompromising vision of turning children into hardened, unthinking soldiers ready for total warfare. **Hinge Question:** How did Nazi disdain for independent \"intellectual\" thinking affect university standards and scientific talent across Germany in the late 1930s?",
+                "source_context": "Delivered directly to a vast stadium of Hitler Youth boys at the annual Nuremberg rally, this speech set out the regime's uncompromising vision of turning children into hardened, unthinking soldiers ready for total warfare. **Class Discussion:** How did Nazi disdain for independent \"intellectual\" thinking affect university standards and scientific talent across Germany in the late 1930s?",
                 "hinge_question": "How did Nazi disdain for independent \"intellectual\" thinking affect university standards and scientific talent across Germany in the late 1930s?"
               },
               "question": "In his 14 September 1935 speech to 54,000 boys at Nuremberg (Source A), Hitler demanded German youth be 'swift as a greyhound, tough as leather, and hard as Krupp steel', rejecting 'effeminate' intellectuals. Why did he glorify physical hardness and steel over classroom scholarship?",
@@ -27182,7 +27576,7 @@ const unitData = {
               "question_type": "Source Inference",
               "model_answer": "Organising rows of athletic girls into uniform military formation under swastika flags shows BDM gymnastics were designed for collective conformity and future strong motherhood, not individual sport. Framing the girls beside uniformed boy drummers reinforced strict gender roles within one disciplined national movement.",
               "teacher_notes": {
-                "source_context": "This authentic photograph depicts the mass gymnastics displays that formed a central pillar of BDM physical training, conditioning girls' bodies for future motherhood while enforcing collective conformity and discipline. **Hinge Question:** Why did many teenage girls initially enjoy BDM camps and athletics even while rejecting other parts of Nazi control?",
+                "source_context": "This authentic photograph depicts the mass gymnastics displays that formed a central pillar of BDM physical training, conditioning girls' bodies for future motherhood while enforcing collective conformity and discipline. **Class Discussion:** Why did many teenage girls initially enjoy BDM camps and athletics even while rejecting other parts of Nazi control?",
                 "hinge_question": "Why did many teenage girls initially enjoy BDM camps and athletics even while rejecting other parts of Nazi control?"
               },
               "image_alt": "Massed ranks of uniformed German youth performing synchronised callisthenics beneath flags at the Tübingen district sports festival (4 July 1937)",
@@ -27227,7 +27621,7 @@ const unitData = {
               "question_type": "Cause & Consequence",
               "model_answer": "Needing criminal fines and prison threats for parents proves millions of families still avoided or resisted youth membership despite peer pressure and school propaganda. Tightening compulsion in 1939 closed every escape route just months before total war demanded obedient conscripts.",
               "teacher_notes": {
-                "source_context": "Following the initial 1936 Hitler Youth Law, this 1939 executive decree made youth membership strictly compulsory under pain of heavy fines and prison sentences for non-compliant parents. **Hinge Question:** How did replacing family and church youth groups with compulsory Hitler Youth service weaken parents’ traditional authority at home?",
+                "source_context": "Following the initial 1936 Hitler Youth Law, this 1939 executive decree made youth membership strictly compulsory under pain of heavy fines and prison sentences for non-compliant parents. **Class Discussion:** How did replacing family and church youth groups with compulsory Hitler Youth service weaken parents’ traditional authority at home?",
                 "hinge_question": "How did replacing family and church youth groups with compulsory Hitler Youth service weaken parents’ traditional authority at home?"
               },
               "question": "Read the 25 March 1939 Hitler Youth decree (Source C), making service for 10-to-18-year-olds legally compulsory and threatening non-compliant parents with criminal penalties. Why did the regime wait until 1939 to enforce full legal compulsion if Nazi youth rallies looked overwhelmingly enthusiastic?",
@@ -27255,7 +27649,7 @@ const unitData = {
               "question_type": "Reliability & Provenance",
               "model_answer": "Sopade dispatches expose hidden drill fatigue, boredom, and absenteeism that vanished from staged Nazi stadium photos once membership turned compulsory. Yet reports gathered from working-class Rhineland resisters may underplay how strongly rural or middle-class youths embraced camping trips and adventure.",
               "teacher_notes": {
-                "source_context": "Smuggled out of the industrial Rhineland, this covert intelligence report reveals the widespread 'drill fatigue', absenteeism, and generational friction created by compulsory Hitler Youth militarism. **Hinge Question:** Why did turning the Hitler Youth from a voluntary adventure club into compulsory military drill create rebellious subcultures like the Edelweiss Pirates?",
+                "source_context": "Smuggled out of the industrial Rhineland, this covert intelligence report reveals the widespread 'drill fatigue', absenteeism, and generational friction created by compulsory Hitler Youth militarism. **Class Discussion:** Why did turning the Hitler Youth from a voluntary adventure club into compulsory military drill create rebellious subcultures like the Edelweiss Pirates?",
                 "hinge_question": "Why did turning the Hitler Youth from a voluntary adventure club into compulsory military drill create rebellious subcultures like the Edelweiss Pirates?"
               },
               "question": "Read the Autumn 1938 Sopade report from the industrial Rhineland (Source D), claiming working-class boys resented Hitler Youth meetings as 'a tedious chore' of 'military drilling in the rain'. Why is a covert opposition report essential to weigh alongside official photos like Source B—yet where might its perspective be skewed?",
@@ -27319,7 +27713,7 @@ const unitData = {
               "question_type": "Propaganda & Motive",
               "model_answer": "Presenting disabled citizens as a mathematical waste of housing money conditioned schoolchildren to view human lives through cold cost-benefit cruelty disguised as neutral arithmetic. Because pupils had to solve the sums themselves, Nazi racial ideology sank in as everyday \"fact\" rather than political lecturing.",
               "teacher_notes": {
-                "source_context": "Under Education Minister Bernhard Rust, everyday school subjects were rewritten to condition pupils into accepting eugenic sterilisation, racial hierarchy, and military rearmament as normal scientific facts. **Hinge Question:** How did rewriting ordinary subjects like biology, history, and maths reinforce what teenagers were already learning after school in the HJ and BDM?",
+                "source_context": "Under Education Minister Bernhard Rust, everyday school subjects were rewritten to condition pupils into accepting eugenic sterilisation, racial hierarchy, and military rearmament as normal scientific facts. **Class Discussion:** How did rewriting ordinary subjects like biology, history, and maths reinforce what teenagers were already learning after school in the HJ and BDM?",
                 "hinge_question": "How did rewriting ordinary subjects like biology, history, and maths reinforce what teenagers were already learning after school in the HJ and BDM?"
               },
               "question": "Examine the 1935 school maths problems in Source E, asking pupils to calculate how many '15,000-Reichsmark family homes' could be built for the '6 million Reichsmarks' cost of an asylum for the mentally ill. Why was hiding eugenic arguments inside routine arithmetic homework so effective?",
@@ -27707,14 +28101,14 @@ const unitData = {
                 "verdict": "AO3 (4 marks). Full marks awarded. Two distinct, valid inferences addressing the exact question focus, each supported by an exact verbatim quotation from the source."
               }
             },
-            "inWorkbook": true,
+            "inWorkbook": false,
             "examiner_tip": "Q1 Inference (4m): Make two distinct inferences backed by specific quotes or visual details from the source. Do NOT merely paraphrase the source, and do NOT include outside contextual knowledge (own knowledge earns 0 marks on Q1)."
           },
           {
             "tariff": "12 marks",
             "type": "12-mark",
             "marks": 12,
-            "question": "Explain why the Nazi regime placed such high importance on controlling the youth in the years 1933–1939. [12 marks]",
+            "question": "Explain why the Nazi regime was able to control the youth in the years 1933–1939. [12 marks]",
             "stimulus": [
               "The Hitler Youth and the League of German Maidens",
               "Changes to the school curriculum"
@@ -27723,14 +28117,14 @@ const unitData = {
               "The Hitler Youth and the League of German Maidens",
               "Changes to the school curriculum"
             ],
-            "model": "<p>One decisive reason the Nazi regime prioritised controlling the youth in 1933–1939 was <strong>preparing boys to become fearless soldiers and girls to become healthy Aryan mothers</strong>. Directed by Baldur von Schirach, boys progressed from the <em>Deutsches Jungvolk</em> into the Hitler Youth, the <em>Hitlerjugend</em>, at fourteen, practising route marches, map reading, and small-bore rifle shooting to earn a <em>Blood and Honour</em> dagger and swear readiness to die for Hitler. Meanwhile, girls in the League of German Maidens, or BDM, combined gymnastics and hikes with cooking, infant care, and racial science, or <em>Rassenkunde</em>. Therefore, the Nazis placed high importance on controlling the youth to breed future soldiers and mothers.</p><p>Furthermore, youth control mattered to <strong>replace family and church loyalties with total obedience to Hitler</strong>. After banning independent scouting, sports, and Protestant clubs while harassing Catholic youth groups, the December 1936 Law for the Hitler Youth and March 1939 compulsion decree pushed youth membership to roughly eight million. Filling weekends and evenings with uniformed camps weakened parental and religious authority, even when endless drill bored some teenagers into joining the Edelweiss Pirates. Consequently, monopolising youth movements was vital for securing lifelong ideological loyalty.</p><p>Finally, the regime sought total control through <strong>purging teachers and Nazifying the school curriculum</strong>. Following the April 1933 Civil Service Law sacking Jewish and democratic staff, 97 per cent of teachers joined the National Socialist Teachers' League by 1937, while Education Minister Bernhard Rust doubled PE to 15 per cent, mandated skull-measuring racial biology, set maths sums on bombing trajectories and disabled care costs, and built elite SS <em>Napolas</em> academies. As a result, controlling schools ensured every generation absorbed Nazi racial beliefs without critical thought.</p>",
+            "model": "<p>One decisive reason the Nazi regime was able to control the youth in 1933–1939 was <strong>expanding the Hitler Youth and the League of German Maidens</strong>. Directed by Reich Youth Leader Baldur von Schirach, boys progressed from the <em>Deutsches Jungvolk</em> at ten into the Hitler Youth, the <em>Hitlerjugend</em>, at fourteen, practising route marches, map reading, and small-bore rifle shooting to earn a <em>Blood and Honour</em> dagger. Meanwhile, girls joined the League of German Maidens, or BDM, combining gymnastics and hiking with cooking, infant care, and racial science, or <em>Rassenkunde</em>. By filling evenings and weekends with exciting camps, uniforms, and parades, these organisations captured teenagers’ loyalty and therefore enabled the Nazi regime to control the youth.</p><p>A second reason the Nazis were able to control the youth was <strong>banning rival clubs and enforcing compulsory membership</strong>. The regime outlawed independent scouting, sports, and Protestant clubs while harassing Catholic youth groups despite the 1933 Concordat. The December 1936 Law for the Hitler Youth and the March 1939 compulsion decree left young people with almost no legal alternatives, driving membership to around eight million by 1939, even when endless drill alienated minority groups like the Edelweiss Pirates. Removing competing parental and church influences directly allowed the regime to control the youth.</p><p>Finally, the regime was able to control the youth by <strong>purging teachers and reshaping the school curriculum</strong>. Under the April 1933 Civil Service Law, Jewish and democratic teachers were sacked, and 97 per cent joined the National Socialist Teachers’ League by 1937. Education Minister Bernhard Rust doubled PE to 15 per cent, mandated skull-measuring racial biology, set maths sums on bombing trajectories and disabled care costs, and founded elite SS <em>Napolas</em> schools. As a result, controlling classrooms ensured young Germans absorbed Nazi beliefs daily.</p>",
             "scaffolding": {
-              "acronym": "3 PEEL Reasons • 3 PEEL Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
+              "acronym": "3 Linked Reasons • 3 Distinct Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
               "button_label": "Starters & Word Bank",
               "acronym_title": "",
               "guidance": "",
               "sentence_starters": [
-                "First, one major reason why the Nazi regime placed such high importance on controlling the youth in the years 1933–1939 was...",
+                "First, one major reason why the Nazi regime was able to control the youth in the years 1933–1939 was...",
                 "Second, another key reason was...",
                 "Finally, a third reason was..."
               ],
@@ -27763,14 +28157,14 @@ const unitData = {
                 "title": "3/12 Simple Story",
                 "score": "3 / 12 Marks",
                 "level": "Level 1 Top (Simple Story)",
-                "text": "<p>The Nazi regime placed high importance on controlling the youth because Hitler wanted young Germans to grow up completely loyal to him. Boys in the Hitler Youth did marching and rifle shooting to become tough soldiers, while girls in the League of German Maidens trained to become healthy mothers. Schools also rewrote history and biology lessons to teach Nazi racial ideas.</p>",
+                "text": "<p>The Nazis were able to control the youth because Hitler made children join the Hitler Youth and the League of German Maidens instead of scouts or church clubs. Boys did marching, camping, and rifle shooting, while girls learned cooking, sport, and how to look after babies. Schools also sacked Jewish teachers and changed biology, history, and maths lessons so every pupil learned Nazi ideas about race and loyalty to Hitler.</p>",
                 "verdict": "AO1/AO2 (3 marks). Simple narrative account without developing educational restructuring and totalitarian aims."
               },
               "tier_6m": {
                 "title": "6/12 Descriptive Account",
                 "score": "6 / 12 Marks",
                 "level": "Level 2 Ceiling (Descriptive Account)",
-                "text": "<p>One major reason was to indoctrinate young people through the Hitler Youth, the <em>Hitlerjugend</em>, and the League of German Maidens, the BDM. Led by Reich Youth Leader Baldur von Schirach, boys joined the <em>Deutsches Jungvolk</em> at ten and the Hitler Youth at fourteen, swapping weekends for camp life, route marches, map reading, and small-bore rifle shooting to prepare for the armed forces. Girls joined the Young Girls' League at ten and the BDM at fourteen, combining gymnastics, swimming, and hiking with cooking, sewing, infant care, and racial science, or <em>Rassenkunde</em>, to prepare for Aryan motherhood. By 1939 membership reached eight million after independent clubs were banned and membership became compulsory.</p><p>Another reason was controlling minds inside schools by purging staff and rewriting the curriculum. Under the April 1933 Civil Service Law, Jewish, socialist, and democratic teachers were sacked, while 97 per cent of teachers joined the Nazi Teachers' League by 1937 and attended mandatory ideological summer camps. Education Minister Bernhard Rust doubled physical education to 15 per cent, taught skull-measuring racial biology, and set maths sums on bombing trajectories.</p>",
+                "text": "<p>One major reason the Nazis controlled the youth was through the Hitler Youth and the League of German Maidens, or BDM. Led by Baldur von Schirach, boys joined the <em>Deutsches Jungvolk</em> at ten and the Hitler Youth at fourteen, taking part in camp life, route marches, map reading, and rifle shooting to prepare for the army. Girls joined the BDM at fourteen and combined gymnastics, swimming, and hiking with cooking, sewing, infant care, and racial science to prepare for motherhood. Independent clubs were banned, and the December 1936 law followed by compulsion in March 1939 pushed membership to roughly eight million teenagers.</p><p>Another reason was changing schools and teachers across Germany. After April 1933, Jewish and anti-Nazi teachers were sacked under the Civil Service Law, and 97 per cent of teachers joined the Nazi Teachers’ League by 1937. Education Minister Bernhard Rust doubled PE lessons to 15 per cent, added racial biology, and introduced maths questions about bombing targets and the cost of disabled care, while creating elite SS <em>Napolas</em> academies.</p>",
                 "verdict": "AO1/AO2 (6 marks). Accurate narrative of schools and youth organisations, but lacking explicit causal link formulas."
               },
               "tier_12m": {
@@ -27778,12 +28172,13 @@ const unitData = {
                 "score": "12 / 12 Marks",
                 "level": "Level 4 Top (Pearson Benchmark)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One decisive reason the Nazi regime prioritised controlling the youth in 1933–1939 was <strong>preparing boys to become fearless soldiers and girls to become healthy Aryan mothers</strong>. Directed by Baldur von Schirach, boys progressed from the <em>Deutsches Jungvolk</em> into the Hitler Youth, the <em>Hitlerjugend</em>, at fourteen, practising route marches, map reading, and small-bore rifle shooting to earn a <em>Blood and Honour</em> dagger and swear readiness to die for Hitler. Meanwhile, girls in the League of German Maidens, or BDM, combined gymnastics and hikes with cooking, infant care, and racial science, or <em>Rassenkunde</em>. Therefore, the Nazis placed high importance on controlling the youth to breed future soldiers and mothers.</p><p>Furthermore, youth control mattered to <strong>replace family and church loyalties with total obedience to Hitler</strong>. After banning independent scouting, sports, and Protestant clubs while harassing Catholic youth groups, the December 1936 Law for the Hitler Youth and March 1939 compulsion decree pushed youth membership to roughly eight million. Filling weekends and evenings with uniformed camps weakened parental and religious authority, even when endless drill bored some teenagers into joining the Edelweiss Pirates. Consequently, monopolising youth movements was vital for securing lifelong ideological loyalty.</p><p>Finally, the regime sought total control through <strong>purging teachers and Nazifying the school curriculum</strong>. Following the April 1933 Civil Service Law sacking Jewish and democratic staff, 97 per cent of teachers joined the National Socialist Teachers' League by 1937, while Education Minister Bernhard Rust doubled PE to 15 per cent, mandated skull-measuring racial biology, set maths sums on bombing trajectories and disabled care costs, and built elite SS <em>Napolas</em> academies. As a result, controlling schools ensured every generation absorbed Nazi racial beliefs without critical thought.</p>",
-                "verdict": "AO1/AO2 (12 marks). Level 4 top (~238 words). Three analytical paragraphs, each ending with the explicit causal link formula directly answering the question stem."
+                "text": "<p>One decisive reason the Nazi regime was able to control the youth in 1933–1939 was <strong>expanding the Hitler Youth and the League of German Maidens</strong>. Directed by Reich Youth Leader Baldur von Schirach, boys progressed from the <em>Deutsches Jungvolk</em> at ten into the Hitler Youth, the <em>Hitlerjugend</em>, at fourteen, practising route marches, map reading, and small-bore rifle shooting to earn a <em>Blood and Honour</em> dagger. Meanwhile, girls joined the League of German Maidens, or BDM, combining gymnastics and hiking with cooking, infant care, and racial science, or <em>Rassenkunde</em>. By filling evenings and weekends with exciting camps, uniforms, and parades, these organisations captured teenagers’ loyalty and therefore enabled the Nazi regime to control the youth.</p><p>A second reason the Nazis were able to control the youth was <strong>banning rival clubs and enforcing compulsory membership</strong>. The regime outlawed independent scouting, sports, and Protestant clubs while harassing Catholic youth groups despite the 1933 Concordat. The December 1936 Law for the Hitler Youth and the March 1939 compulsion decree left young people with almost no legal alternatives, driving membership to around eight million by 1939, even when endless drill alienated minority groups like the Edelweiss Pirates. Removing competing parental and church influences directly allowed the regime to control the youth.</p><p>Finally, the regime was able to control the youth by <strong>purging teachers and reshaping the school curriculum</strong>. Under the April 1933 Civil Service Law, Jewish and democratic teachers were sacked, and 97 per cent joined the National Socialist Teachers’ League by 1937. Education Minister Bernhard Rust doubled PE to 15 per cent, mandated skull-measuring racial biology, set maths sums on bombing trajectories and disabled care costs, and founded elite SS <em>Napolas</em> schools. As a result, controlling classrooms ensured young Germans absorbed Nazi beliefs daily.</p>",
+                "verdict": "AO1/AO2 (12 marks). Level 4 top (~295 words). Three linked causal paragraphs directly answering how the regime was able to control the youth across Hitler Youth/BDM, banning rivals/compulsion, and schooling."
               }
             },
             "inWorkbook": true,
-            "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical PEEL paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
+            "examiner_tip": "Q2 Explain Why (12m): Write 3 linked causal paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4.",
+            "workbook_badge": "In Printed Workbook • Page 7"
           },
           {
             "tariff": "8 marks",
@@ -28257,7 +28652,7 @@ const unitData = {
           "question_type": "Author’s Purpose",
           "model_answer": "Comparing boys to Krupp steel and greyhounds explicitly trained teenagers to value battlefield stamina and unquestioning obedience over independent critical thinking. Flattering boys as future warriors in front of 54,000 peers made gruelling physical drills feel heroic rather than oppressive.",
           "teacher_notes": {
-            "source_context": "Delivered directly to a vast stadium of Hitler Youth boys at the annual Nuremberg rally, this speech set out the regime's uncompromising vision of turning children into hardened, unthinking soldiers ready for total warfare. **Hinge Question:** How did Nazi disdain for independent \"intellectual\" thinking affect university standards and scientific talent across Germany in the late 1930s?",
+            "source_context": "Delivered directly to a vast stadium of Hitler Youth boys at the annual Nuremberg rally, this speech set out the regime's uncompromising vision of turning children into hardened, unthinking soldiers ready for total warfare. **Class Discussion:** How did Nazi disdain for independent \"intellectual\" thinking affect university standards and scientific talent across Germany in the late 1930s?",
             "hinge_question": "How did Nazi disdain for independent \"intellectual\" thinking affect university standards and scientific talent across Germany in the late 1930s?"
           },
           "question": "In his 14 September 1935 speech to 54,000 boys at Nuremberg (Source A), Hitler demanded German youth be 'swift as a greyhound, tough as leather, and hard as Krupp steel', rejecting 'effeminate' intellectuals. Why did he glorify physical hardness and steel over classroom scholarship?",
@@ -28286,7 +28681,7 @@ const unitData = {
           "question_type": "Source Inference",
           "model_answer": "Organising rows of athletic girls into uniform military formation under swastika flags shows BDM gymnastics were designed for collective conformity and future strong motherhood, not individual sport. Framing the girls beside uniformed boy drummers reinforced strict gender roles within one disciplined national movement.",
           "teacher_notes": {
-            "source_context": "This authentic photograph depicts the mass gymnastics displays that formed a central pillar of BDM physical training, conditioning girls' bodies for future motherhood while enforcing collective conformity and discipline. **Hinge Question:** Why did many teenage girls initially enjoy BDM camps and athletics even while rejecting other parts of Nazi control?",
+            "source_context": "This authentic photograph depicts the mass gymnastics displays that formed a central pillar of BDM physical training, conditioning girls' bodies for future motherhood while enforcing collective conformity and discipline. **Class Discussion:** Why did many teenage girls initially enjoy BDM camps and athletics even while rejecting other parts of Nazi control?",
             "hinge_question": "Why did many teenage girls initially enjoy BDM camps and athletics even while rejecting other parts of Nazi control?"
           },
           "image_alt": "Massed ranks of uniformed German youth performing synchronised callisthenics beneath flags at the Tübingen district sports festival (4 July 1937)",
@@ -28313,7 +28708,7 @@ const unitData = {
           "question_type": "Cause & Consequence",
           "model_answer": "Needing criminal fines and prison threats for parents proves millions of families still avoided or resisted youth membership despite peer pressure and school propaganda. Tightening compulsion in 1939 closed every escape route just months before total war demanded obedient conscripts.",
           "teacher_notes": {
-            "source_context": "Following the initial 1936 Hitler Youth Law, this 1939 executive decree made youth membership strictly compulsory under pain of heavy fines and prison sentences for non-compliant parents. **Hinge Question:** How did replacing family and church youth groups with compulsory Hitler Youth service weaken parents’ traditional authority at home?",
+            "source_context": "Following the initial 1936 Hitler Youth Law, this 1939 executive decree made youth membership strictly compulsory under pain of heavy fines and prison sentences for non-compliant parents. **Class Discussion:** How did replacing family and church youth groups with compulsory Hitler Youth service weaken parents’ traditional authority at home?",
             "hinge_question": "How did replacing family and church youth groups with compulsory Hitler Youth service weaken parents’ traditional authority at home?"
           },
           "question": "Read the 25 March 1939 Hitler Youth decree (Source C), making service for 10-to-18-year-olds legally compulsory and threatening non-compliant parents with criminal penalties. Why did the regime wait until 1939 to enforce full legal compulsion if Nazi youth rallies looked overwhelmingly enthusiastic?",
@@ -28341,7 +28736,7 @@ const unitData = {
           "question_type": "Reliability & Provenance",
           "model_answer": "Sopade dispatches expose hidden drill fatigue, boredom, and absenteeism that vanished from staged Nazi stadium photos once membership turned compulsory. Yet reports gathered from working-class Rhineland resisters may underplay how strongly rural or middle-class youths embraced camping trips and adventure.",
           "teacher_notes": {
-            "source_context": "Smuggled out of the industrial Rhineland, this covert intelligence report reveals the widespread 'drill fatigue', absenteeism, and generational friction created by compulsory Hitler Youth militarism. **Hinge Question:** Why did turning the Hitler Youth from a voluntary adventure club into compulsory military drill create rebellious subcultures like the Edelweiss Pirates?",
+            "source_context": "Smuggled out of the industrial Rhineland, this covert intelligence report reveals the widespread 'drill fatigue', absenteeism, and generational friction created by compulsory Hitler Youth militarism. **Class Discussion:** Why did turning the Hitler Youth from a voluntary adventure club into compulsory military drill create rebellious subcultures like the Edelweiss Pirates?",
             "hinge_question": "Why did turning the Hitler Youth from a voluntary adventure club into compulsory military drill create rebellious subcultures like the Edelweiss Pirates?"
           },
           "question": "Read the Autumn 1938 Sopade report from the industrial Rhineland (Source D), claiming working-class boys resented Hitler Youth meetings as 'a tedious chore' of 'military drilling in the rain'. Why is a covert opposition report essential to weigh alongside official photos like Source B—yet where might its perspective be skewed?",
@@ -28369,7 +28764,7 @@ const unitData = {
           "question_type": "Propaganda & Motive",
           "model_answer": "Presenting disabled citizens as a mathematical waste of housing money conditioned schoolchildren to view human lives through cold cost-benefit cruelty disguised as neutral arithmetic. Because pupils had to solve the sums themselves, Nazi racial ideology sank in as everyday \"fact\" rather than political lecturing.",
           "teacher_notes": {
-            "source_context": "Under Education Minister Bernhard Rust, everyday school subjects were rewritten to condition pupils into accepting eugenic sterilisation, racial hierarchy, and military rearmament as normal scientific facts. **Hinge Question:** How did rewriting ordinary subjects like biology, history, and maths reinforce what teenagers were already learning after school in the HJ and BDM?",
+            "source_context": "Under Education Minister Bernhard Rust, everyday school subjects were rewritten to condition pupils into accepting eugenic sterilisation, racial hierarchy, and military rearmament as normal scientific facts. **Class Discussion:** How did rewriting ordinary subjects like biology, history, and maths reinforce what teenagers were already learning after school in the HJ and BDM?",
             "hinge_question": "How did rewriting ordinary subjects like biology, history, and maths reinforce what teenagers were already learning after school in the HJ and BDM?"
           },
           "question": "Examine the 1935 school maths problems in Source E, asking pupils to calculate how many '15,000-Reichsmark family homes' could be built for the '6 million Reichsmarks' cost of an asylum for the mentally ill. Why was hiding eugenic arguments inside routine arithmetic homework so effective?",
@@ -28680,11 +29075,11 @@ const unitData = {
           }
         ],
         "source_context": {
-          "Source A": "The RAD conscripted hundreds of thousands of young men into barracks-based manual labour camps, paying mere pocket money while removing them completely from official unemployment counts. **Hinge Question:** Why did many RAD recruits complain about rigid military discipline and poor pay even though the scheme kept them out of Depression poverty?",
-          "Source B": "From 1933 onwards, the Nazi regime invested heavily in public works, especially the 7,000-kilometre Autobahn network overseen by Fritz Todt, creating construction jobs while preparing logistics for military mobilisation. **Hinge Question:** Why were the 7,000-kilometre Autobahnen built across Germany so valuable for military logistics even when most ordinary workers could not afford a car?",
-          "Source C": "While official propaganda boasted that Hitler eliminated unemployment, economic historians emphasise that 'invisible unemployment' hid up to 2 million potential workers via conscription, forced labour, and racial purges. **Hinge Question:** Why did ordinary Germans still credit Hitler with solving unemployment by 1936 even though invisible unemployment distorted the figures?",
-          "Source D": "Issued immediately after the SA raided and ransacked free trade union offices across Germany, Ley’s proclamation masked the total destruction of collective bargaining behind the rhetoric of national solidarity. **Hinge Question:** Did banning trade unions under the DAF leave industrial workers worse off overall, or did steady employment and Strength Through Joy perks soften the loss?",
-          "Source E": "This official emblem of the DAF's Strength Through Joy organisation combines an industrial cogwheel with a swastika and radiating sunburst, symbolising that hard factory work under party guidance brought joy, vitality, and health. **Hinge Question:** Why did far fewer ordinary German workers actually receive luxury KdF cruises or Volkswagen cars than Nazi propaganda posters promised?"
+          "Source A": "The RAD conscripted hundreds of thousands of young men into barracks-based manual labour camps, paying mere pocket money while removing them completely from official unemployment counts. **Class Discussion:** Why did many RAD recruits complain about rigid military discipline and poor pay even though the scheme kept them out of Depression poverty?",
+          "Source B": "From 1933 onwards, the Nazi regime invested heavily in public works, especially the 7,000-kilometre Autobahn network overseen by Fritz Todt, creating construction jobs while preparing logistics for military mobilisation. **Class Discussion:** Why were the 7,000-kilometre Autobahnen built across Germany so valuable for military logistics even when most ordinary workers could not afford a car?",
+          "Source C": "While official propaganda boasted that Hitler eliminated unemployment, economic historians emphasise that 'invisible unemployment' hid up to 2 million potential workers via conscription, forced labour, and racial purges. **Class Discussion:** Why did ordinary Germans still credit Hitler with solving unemployment by 1936 even though invisible unemployment distorted the figures?",
+          "Source D": "Issued immediately after the SA raided and ransacked free trade union offices across Germany, Ley’s proclamation masked the total destruction of collective bargaining behind the rhetoric of national solidarity. **Class Discussion:** Did banning trade unions under the DAF leave industrial workers worse off overall, or did steady employment and Strength Through Joy perks soften the loss?",
+          "Source E": "This official emblem of the DAF's Strength Through Joy organisation combines an industrial cogwheel with a swastika and radiating sunburst, symbolising that hard factory work under party guidance brought joy, vitality, and health. **Class Discussion:** Why did far fewer ordinary German workers actually receive luxury KdF cruises or Volkswagen cars than Nazi propaganda posters promised?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -28946,7 +29341,7 @@ const unitData = {
               "question_type": "Propaganda & Motive",
               "model_answer": "Promising to protect workers’ rights while blaming \"Marxist party hatred\" aimed to prevent a nationwide general strike like the one that defeated the 1920 Kapp Putsch. Once unions were safely dissolved into the Nazi German Labour Front (DAF), strikes were banned and wage rises frozen.",
               "teacher_notes": {
-                "source_context": "Issued immediately after the SA raided and ransacked free trade union offices across Germany, Ley’s proclamation masked the total destruction of collective bargaining behind the rhetoric of national solidarity. **Hinge Question:** Did banning trade unions under the DAF leave industrial workers worse off overall, or did steady employment and Strength Through Joy perks soften the loss?",
+                "source_context": "Issued immediately after the SA raided and ransacked free trade union offices across Germany, Ley’s proclamation masked the total destruction of collective bargaining behind the rhetoric of national solidarity. **Class Discussion:** Did banning trade unions under the DAF leave industrial workers worse off overall, or did steady employment and Strength Through Joy perks soften the loss?",
                 "hinge_question": "Did banning trade unions under the DAF leave industrial workers worse off overall, or did steady employment and Strength Through Joy perks soften the loss?"
               },
               "question": "Read Robert Ley's 2 May 1933 proclamation (Source A), swearing 'German workers! Your institutions are sacred and inviolable' right while SA units raided union offices across Germany. Why did the Nazi leadership cloak the destruction of free trade unions in soothing promises of worker protection?",
@@ -29004,7 +29399,7 @@ const unitData = {
               "question_type": "Author’s Purpose",
               "model_answer": "Glorifying trench-digging and road-clearing in uniform as \"honourable service\" disguised low pay, military drill, and lack of choice behind national pride. Moving hundreds of thousands of young men into compulsory RAD camps also conveniently wiped them off official unemployment registers overnight.",
               "teacher_notes": {
-                "source_context": "The RAD conscripted hundreds of thousands of young men into barracks-based manual labour camps, paying mere pocket money while removing them completely from official unemployment counts. **Hinge Question:** Why did many RAD recruits complain about rigid military discipline and poor pay even though the scheme kept them out of Depression poverty?",
+                "source_context": "The RAD conscripted hundreds of thousands of young men into barracks-based manual labour camps, paying mere pocket money while removing them completely from official unemployment counts. **Class Discussion:** Why did many RAD recruits complain about rigid military discipline and poor pay even though the scheme kept them out of Depression poverty?",
                 "hinge_question": "Why did many RAD recruits complain about rigid military discipline and poor pay even though the scheme kept them out of Depression poverty?"
               },
               "question": "Read the 26 June 1935 Reich Labour Service (RAD) Law in Source B, declaring six months of compulsory manual labour 'a service of honour' to instil 'a true concept of work'. Why did the law present hard barracks labour for pocket money as patriotic honour rather than unemployment relief?",
@@ -29061,7 +29456,7 @@ const unitData = {
               "question_type": "Cross-Referencing",
               "model_answer": "Excluding married women pressured out of jobs, dismissed Jewish professionals, RAD conscripts, and army recruits hid up to two million potential workers off official jobless counts. Cross-referencing headline statistics against those omissions proves Nazi full employment relied heavily on coercion and statistical manipulation alongside rearmament.",
               "teacher_notes": {
-                "source_context": "While official propaganda boasted that Hitler eliminated unemployment, economic historians emphasise that 'invisible unemployment' hid up to 2 million potential workers via conscription, forced labour, and racial purges. **Hinge Question:** Why did ordinary Germans still credit Hitler with solving unemployment by 1936 even though invisible unemployment distorted the figures?",
+                "source_context": "While official propaganda boasted that Hitler eliminated unemployment, economic historians emphasise that 'invisible unemployment' hid up to 2 million potential workers via conscription, forced labour, and racial purges. **Class Discussion:** Why did ordinary Germans still credit Hitler with solving unemployment by 1936 even though invisible unemployment distorted the figures?",
                 "hinge_question": "Why did ordinary Germans still credit Hitler with solving unemployment by 1936 even though invisible unemployment distorted the figures?"
               },
               "question": "Compare the headline official drop in unemployment from '6,014,000 in January 1933 to 302,000 by mid-1939' in Source C with the reality of 'invisible unemployment' noted in historical records. How did removing entire groups from the register manufacture part of Hitler’s 'economic miracle'?",
@@ -29142,7 +29537,7 @@ const unitData = {
               "question_type": "Source Inference",
               "model_answer": "Fusing a factory gearwheel directly around a Nazi swastika inside bright sun-rays symbolised that loyal industrial toil under party control brought energy, leisure, and national health. By tying subsidised theatre trips and holidays to this emblem, the regime sought working-class gratitude without raising hourly pay.",
               "teacher_notes": {
-                "source_context": "This official emblem of the DAF's Strength Through Joy organisation combines an industrial cogwheel with a swastika and radiating sunburst, symbolising that hard factory work under party guidance brought joy, vitality, and health. **Hinge Question:** Why did far fewer ordinary German workers actually receive luxury KdF cruises or Volkswagen cars than Nazi propaganda posters promised?",
+                "source_context": "This official emblem of the DAF's Strength Through Joy organisation combines an industrial cogwheel with a swastika and radiating sunburst, symbolising that hard factory work under party guidance brought joy, vitality, and health. **Class Discussion:** Why did far fewer ordinary German workers actually receive luxury KdF cruises or Volkswagen cars than Nazi propaganda posters promised?",
                 "hinge_question": "Why did far fewer ordinary German workers actually receive luxury KdF cruises or Volkswagen cars than Nazi propaganda posters promised?"
               },
               "question": "Inspect the 1938 Strength Through Joy (Kraft durch Freude / KdF) emblem in Source D — a sharp black swastika locked inside an industrial cogwheel surrounded by four spinning red sunbeams. What political message was the DAF printing onto concert tickets, cruise ships, and factory posters with this logo?",
@@ -29203,7 +29598,7 @@ const unitData = {
               "question_type": "Reliability & Provenance",
               "model_answer": "As head of Autobahn construction, Todt provides hard numbers showing how state-funded infrastructure stimulated cement, steel, and gravel suppliers after 1933. Yet as a Nazi official writing for public praise, he leaves out tough conditions, low wages, and the reality that rearmament spending—not motorways—created far more jobs.",
               "teacher_notes": {
-                "source_context": "From 1933 onwards, the Nazi regime invested heavily in public works, especially the 7,000-kilometre Autobahn network overseen by Fritz Todt, creating construction jobs while preparing logistics for military mobilisation. **Hinge Question:** Why were the 7,000-kilometre Autobahnen built across Germany so valuable for military logistics even when most ordinary workers could not afford a car?",
+                "source_context": "From 1933 onwards, the Nazi regime invested heavily in public works, especially the 7,000-kilometre Autobahn network overseen by Fritz Todt, creating construction jobs while preparing logistics for military mobilisation. **Class Discussion:** Why were the 7,000-kilometre Autobahnen built across Germany so valuable for military logistics even when most ordinary workers could not afford a car?",
                 "hinge_question": "Why were the 7,000-kilometre Autobahnen built across Germany so valuable for military logistics even when most ordinary workers could not afford a car?"
               },
               "text": "The construction of the Reichsautobahnen is not merely a monumental feat of civil engineering; it is our primary weapon in conquering mass unemployment. Today, over 120,000 men are directly employed on the roadbeds, and an additional 130,000 are working in steel, gravel, cement, and machine manufacturing to supply them. These great highways of peace and national defense prove that under the Führer’s leadership, German labour has been restored to honor.",
@@ -29565,7 +29960,7 @@ const unitData = {
                 "verdict": "AO3 (4 marks). Full marks awarded. Two distinct, valid inferences addressing the exact question focus, each supported by an exact verbatim quotation from the source."
               }
             },
-            "inWorkbook": true,
+            "inWorkbook": false,
             "examiner_tip": "Q1 Inference (4m): Make two distinct inferences backed by specific quotes or visual details from the source. Do NOT merely paraphrase the source, and do NOT include outside contextual knowledge (own knowledge earns 0 marks on Q1)."
           },
           {
@@ -29583,7 +29978,7 @@ const unitData = {
             ],
             "model": "<p>One decisive reason workers' standard of living changed in 1933–1939 was <strong>the banning of trade unions and tighter state control under the German Labour Front, the DAF</strong>. After SA and SS squads abolished independent unions on 2 May 1933, Dr Robert Ley's DAF enrolled over twenty million workers and employers, banned strikes, and froze wages, while 1935 workbooks stopped employees switching jobs without permission. Simultaneously, Strength Through Joy, or KdF, provided cheap theatre tickets, hikes, and cruises—alongside a 5-mark-a-week Volkswagen scheme delivering zero civilian cars—and Beauty of Labour improved canteens and hot washrooms. Therefore, DAF controls and leisure perks changed workers' living standards by trading trade-union freedoms for subsidised leisure.</p><p>Furthermore, living standards shifted dramatically because <strong>public works and rearmament eliminated mass unemployment</strong>. From over six million jobless in 1933, official unemployment fell below 300,000 by 1939 through Konstantin Hierl's Reich Labour Service, the RAD — compulsory for men aged 18–25 from 1935 on pocket-money pay—building 3,500 kilometres of autobahns, military conscription expanding the army to 1.4 million, and arms spending rising to 26 billion marks, alongside 'invisible unemployment' excluding Jews and women. Consequently, state-driven employment changed living standards by restoring steady work after Depression poverty.</p><p>However, material living standards suffered under <strong>Göring's 1936 Four-Year Plan and 'guns before butter' policies</strong>. Chasing economic self-sufficiency, or <em>Autarky</em>, pushed average factory weeks from forty-three to nearly forty-nine hours by 1939 while butter, meat, and fruit imports were curbed or rationed. As a result, rearmament changed living standards unevenly: families gained steady jobs yet worked longer hours with fewer consumer goods.</p>",
             "scaffolding": {
-              "acronym": "3 PEEL Reasons • 3 PEEL Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
+              "acronym": "3 Linked Reasons • 3 Distinct Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
               "button_label": "Starters & Word Bank",
               "acronym_title": "",
               "guidance": "",
@@ -29640,16 +30035,15 @@ const unitData = {
                 "verdict": "AO1/AO2 (12 marks). Level 4 top (223 words). Three analytical paragraphs combining precise specification evidence with explicit causal explanations directly answering the question stem."
               }
             },
-            "inWorkbook": true,
-            "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical PEEL paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
+            "inWorkbook": false,
+            "examiner_tip": "Q2 Explain Why (12m): Write 3 linked causal paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
           },
           {
             "qCode": "3(a)",
             "tariff": "8 marks",
             "type": "utility_8m",
             "marks": 8,
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Pages 16–17",
+            "inWorkbook": false,
             "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the standard of living of German workers in the years 1933–1939? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "sources": [
               {
@@ -29751,8 +30145,7 @@ const unitData = {
             "tariff": "4 marks",
             "type": "interp_diff_4m",
             "marks": 4,
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 17",
+            "inWorkbook": false,
             "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about the standard of living of German workers in the years 1933–1939. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
             "interpretations": [
               {
@@ -29826,8 +30219,7 @@ const unitData = {
             "tariff": "4 marks",
             "type": "interp_why_4m",
             "marks": 4,
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Page 18",
+            "inWorkbook": false,
             "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the standard of living of German workers in the years 1933–1939. You may use Sources B and C to help explain your answer. [4 marks]",
             "interpretations": [
               {
@@ -29939,8 +30331,7 @@ const unitData = {
             "tariff": "16 marks (+4 SPaG)",
             "type": "verdict_16m",
             "marks": 16,
-            "inWorkbook": true,
-            "workbook_badge": "In Printed Workbook • Pages 18–19",
+            "inWorkbook": false,
             "question": "Question 3(d): How far do you agree with Interpretation 2 about the standard of living of German workers in the years 1933–1939? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
             "interpretations": [
               {
@@ -30066,6 +30457,87 @@ const unitData = {
             },
             "spag": 4,
             "spag_marks": 4
+          },
+          {
+            "tariff": "8 marks",
+            "type": "utility_8m",
+            "marks": 8,
+            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the experiences of German workers under Nazi rule (1933–1939)? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "examiner_tip": "Evaluate Sources B and C separately on Content + 1 specific Provenance point (NOP) + Context. Source B shows the regime’s showcase leisure rewards (KdF); Source C exposes the coercive trade-union takeover (DAF) disguised as worker unity. Explain why official propaganda can still be highly useful for what it reveals about Nazi aims and methods.",
+            "model": "<p>Source B is useful for revealing the visible leisure incentives the Nazi regime promoted to keep workers loyal. The photograph shows well-dressed holidaymakers watching a white-jacketed brass orchestra aboard a Strength Through Joy cruise liner, reflecting how the regime offered subsidised theatre trips, excursions, and sea cruises—alongside Beauty of Labour canteen upgrades—to reward compliance after banning independent unions. Its origin as a press photograph from around 1934 captures the image of prosperity the regime wanted photographed, yet its purpose limits what it proves about ordinary workers’ experiences: only a minority ever took luxury cruises, while uniformed officers saluting at the rail underline that even leisure operated under political supervision.</p><p>Source C is very useful for showing how the Nazis disguised the destruction of workers’ rights in the language of unity. Robert Ley vows to “protect the rights of the worker” while attacking “corrupt trade union bosses” and replacing free unions with the German Labour Front. Contextual knowledge exposes the reality behind those claims: issued on 2 May 1933 as SA stormtroopers occupied union offices, the decree stripped workers of collective bargaining and the right to strike, paving the way for frozen hourly wages, compulsory deductions, and longer 47-hour weeks. Because it is a public proclamation designed to prevent unrest during a forced takeover, its biased framing makes it especially valuable evidence of how propaganda softened state coercion.</p>",
+            "scaffolding": {
+              "acronym": "Both Sources: Content, Context & Provenance (12 mins)",
+              "button_label": "Starters & Word Bank",
+              "acronym_title": "",
+              "guidance": "",
+              "sentence_starters": [
+                "Source B is useful for an enquiry into the experiences of German workers because its content shows...",
+                "From my own knowledge, Beauty of Labour and KdF... As a c. 1934 press photograph, its provenance...",
+                "Separately, Source C is useful because Ley promises... Issued on 2 May 1933 as SA troops seized union offices..."
+              ],
+              "connectives_label": "Connectives",
+              "connectives_bank": [
+                "Specifically, the source reveals",
+                "From my own knowledge",
+                "Furthermore, its origin and purpose",
+                "However, a limitation for this enquiry is",
+                "Separately, Source C is useful because"
+              ],
+              "vocab_bank": [
+                "Kraft durch Freude (KdF)",
+                "Beauty of Labour (SdA)",
+                "Robert Ley",
+                "German Labour Front (DAF)",
+                "2 May 1933",
+                "Trade unions banned",
+                "Right to strike",
+                "Collective bargaining",
+                "47-hour working week",
+                "Volksgemeinschaft"
+              ]
+            },
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Comment",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 (Simple Judgement on Surface Content)",
+                "text": "<p>Source B is useful because it shows well-dressed German workers enjoying music together on a Nazi cruise ship holiday around 1934. Source C is useful because it shows Robert Ley shutting down trade unions in May 1933 and replacing them with the German Labour Front while claiming to protect German workers.</p>",
+                "verdict": "AO3 (2 marks). Identifies relevant surface information from both sources but lacks developed contextual knowledge or provenance evaluation."
+              },
+              "tier_5m": {
+                "title": "5/8 Partial Utility",
+                "score": "5 / 8 Marks",
+                "level": "Level 2 (Developed Content & Context Analysis)",
+                "text": "<p>Source B is useful because it shows Strength Through Joy cruises that gave some German workers subsidised holidays and music to keep them happy and loyal, alongside Beauty of Labour improvements in factories. However, it is a press photograph from around 1934, so it mostly shows what the Nazis wanted outsiders to see rather than everyday factory life for poorer workers.</p><p>Source C is useful because Robert Ley’s speech of 2 May 1933 announces the end of independent trade unions and the creation of the German Labour Front. He claims unions divided Germany and promises to protect rights, yet in reality workers lost the right to strike, faced frozen wages, and worked longer hours under strict state supervision.</p>",
+                "verdict": "AO3 (5 marks). Explains content with accurate contextual knowledge, but provenance analysis (Nature, Origin, Purpose) is underdeveloped."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "badge": "Edexcel Benchmark",
+                "text": "<p>Source B is useful for revealing the visible leisure incentives the Nazi regime promoted to keep workers loyal. The photograph shows well-dressed holidaymakers watching a white-jacketed brass orchestra aboard a Strength Through Joy cruise liner, reflecting how the regime offered subsidised theatre trips, excursions, and sea cruises—alongside Beauty of Labour canteen upgrades—to reward compliance after banning independent unions. Its origin as a press photograph from around 1934 captures the image of prosperity the regime wanted photographed, yet its purpose limits what it proves about ordinary workers’ experiences: only a minority ever took luxury cruises, while uniformed officers saluting at the rail underline that even leisure operated under political supervision.</p><p>Source C is very useful for showing how the Nazis disguised the destruction of workers’ rights in the language of unity. Robert Ley vows to “protect the rights of the worker” while attacking “corrupt trade union bosses” and replacing free unions with the German Labour Front. Contextual knowledge exposes the reality behind those claims: issued on 2 May 1933 as SA stormtroopers occupied union offices, the decree stripped workers of collective bargaining and the right to strike, paving the way for frozen hourly wages, compulsory deductions, and longer 47-hour weeks. Because it is a public proclamation designed to prevent unrest during a forced takeover, its biased framing makes it especially valuable evidence of how propaganda softened state coercion.</p>",
+                "verdict": "AO3 (8 marks). Full marks awarded. Evaluates Sources B and C separately, integrating precise content, specific provenance (NOP), and accurate contextual knowledge without generic bias claims."
+              }
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9 (Source Utility Lab)",
+            "sources": [
+              {
+                "id": "weimar_l15_banner_kdf_ship",
+                "letter": "B",
+                "title": "Source B: Passengers and Orchestra Aboard a ‘Strength Through Joy’ (KdF) Cruise Ship (c. 1934)",
+                "image": "/images/upgraded/gcse-p3/weimar_l15_banner_kdf_ship_passengers_1934.jpg",
+                "provenance": "From a contemporary press photograph showing German holidaymakers and a brass orchestra aboard a Kraft durch Freude (KdF) cruise ship at sea, c. 1934 (Bundesarchiv)."
+              },
+              {
+                "id": "weimar_l15_source_a",
+                "letter": "C",
+                "title": "Source C: Robert Ley’s Proclamation on the Dissolution of Trade Unions (2 May 1933)",
+                "provenance": "From a proclamation issued to the German working class by Robert Ley on 2 May 1933, the day SA stormtroopers occupied all trade union offices across Germany.",
+                "content": "German workers! Your institutions are sacred and inviolable to us National Socialists. I swear to you that we will not only preserve everything that exists, we will protect the rights of the worker and build them up further... But we must tear down the barriers of class struggle, the Marxist party hatred, and the corrupt trade union bosses who have divided the German nation. In their place arises the German Labour Front (DAF)—a united community of all productive Germans, workers of the brow and workers of the fist, united in iron loyalty to the Führer!"
+              }
+            ]
           }
         ],
         "stimulus": [
@@ -30501,7 +30973,7 @@ const unitData = {
           "question_type": "Propaganda & Motive",
           "model_answer": "Promising to protect workers’ rights while blaming \"Marxist party hatred\" aimed to prevent a nationwide general strike like the one that defeated the 1920 Kapp Putsch. Once unions were safely dissolved into the Nazi German Labour Front (DAF), strikes were banned and wage rises frozen.",
           "teacher_notes": {
-            "source_context": "Issued immediately after the SA raided and ransacked free trade union offices across Germany, Ley’s proclamation masked the total destruction of collective bargaining behind the rhetoric of national solidarity. **Hinge Question:** Did banning trade unions under the DAF leave industrial workers worse off overall, or did steady employment and Strength Through Joy perks soften the loss?",
+            "source_context": "Issued immediately after the SA raided and ransacked free trade union offices across Germany, Ley’s proclamation masked the total destruction of collective bargaining behind the rhetoric of national solidarity. **Class Discussion:** Did banning trade unions under the DAF leave industrial workers worse off overall, or did steady employment and Strength Through Joy perks soften the loss?",
             "hinge_question": "Did banning trade unions under the DAF leave industrial workers worse off overall, or did steady employment and Strength Through Joy perks soften the loss?"
           },
           "question": "Read Robert Ley's 2 May 1933 proclamation (Source A), swearing 'German workers! Your institutions are sacred and inviolable' right while SA units raided union offices across Germany. Why did the Nazi leadership cloak the destruction of free trade unions in soothing promises of worker protection?",
@@ -30529,7 +31001,7 @@ const unitData = {
           "question_type": "Author’s Purpose",
           "model_answer": "Glorifying trench-digging and road-clearing in uniform as \"honourable service\" disguised low pay, military drill, and lack of choice behind national pride. Moving hundreds of thousands of young men into compulsory RAD camps also conveniently wiped them off official unemployment registers overnight.",
           "teacher_notes": {
-            "source_context": "The RAD conscripted hundreds of thousands of young men into barracks-based manual labour camps, paying mere pocket money while removing them completely from official unemployment counts. **Hinge Question:** Why did many RAD recruits complain about rigid military discipline and poor pay even though the scheme kept them out of Depression poverty?",
+            "source_context": "The RAD conscripted hundreds of thousands of young men into barracks-based manual labour camps, paying mere pocket money while removing them completely from official unemployment counts. **Class Discussion:** Why did many RAD recruits complain about rigid military discipline and poor pay even though the scheme kept them out of Depression poverty?",
             "hinge_question": "Why did many RAD recruits complain about rigid military discipline and poor pay even though the scheme kept them out of Depression poverty?"
           },
           "question": "Read the 26 June 1935 Reich Labour Service (RAD) Law in Source B, declaring six months of compulsory manual labour 'a service of honour' to instil 'a true concept of work'. Why did the law present hard barracks labour for pocket money as patriotic honour rather than unemployment relief?",
@@ -30557,7 +31029,7 @@ const unitData = {
           "question_type": "Cross-Referencing",
           "model_answer": "Excluding married women pressured out of jobs, dismissed Jewish professionals, RAD conscripts, and army recruits hid up to two million potential workers off official jobless counts. Cross-referencing headline statistics against those omissions proves Nazi full employment relied heavily on coercion and statistical manipulation alongside rearmament.",
           "teacher_notes": {
-            "source_context": "While official propaganda boasted that Hitler eliminated unemployment, economic historians emphasise that 'invisible unemployment' hid up to 2 million potential workers via conscription, forced labour, and racial purges. **Hinge Question:** Why did ordinary Germans still credit Hitler with solving unemployment by 1936 even though invisible unemployment distorted the figures?",
+            "source_context": "While official propaganda boasted that Hitler eliminated unemployment, economic historians emphasise that 'invisible unemployment' hid up to 2 million potential workers via conscription, forced labour, and racial purges. **Class Discussion:** Why did ordinary Germans still credit Hitler with solving unemployment by 1936 even though invisible unemployment distorted the figures?",
             "hinge_question": "Why did ordinary Germans still credit Hitler with solving unemployment by 1936 even though invisible unemployment distorted the figures?"
           },
           "question": "Compare the headline official drop in unemployment from '6,014,000 in January 1933 to 302,000 by mid-1939' in Source C with the reality of 'invisible unemployment' noted in historical records. How did removing entire groups from the register manufacture part of Hitler’s 'economic miracle'?",
@@ -30586,7 +31058,7 @@ const unitData = {
           "question_type": "Source Inference",
           "model_answer": "Fusing a factory gearwheel directly around a Nazi swastika inside bright sun-rays symbolised that loyal industrial toil under party control brought energy, leisure, and national health. By tying subsidised theatre trips and holidays to this emblem, the regime sought working-class gratitude without raising hourly pay.",
           "teacher_notes": {
-            "source_context": "This official emblem of the DAF's Strength Through Joy organisation combines an industrial cogwheel with a swastika and radiating sunburst, symbolising that hard factory work under party guidance brought joy, vitality, and health. **Hinge Question:** Why did far fewer ordinary German workers actually receive luxury KdF cruises or Volkswagen cars than Nazi propaganda posters promised?",
+            "source_context": "This official emblem of the DAF's Strength Through Joy organisation combines an industrial cogwheel with a swastika and radiating sunburst, symbolising that hard factory work under party guidance brought joy, vitality, and health. **Class Discussion:** Why did far fewer ordinary German workers actually receive luxury KdF cruises or Volkswagen cars than Nazi propaganda posters promised?",
             "hinge_question": "Why did far fewer ordinary German workers actually receive luxury KdF cruises or Volkswagen cars than Nazi propaganda posters promised?"
           },
           "question": "Inspect the 1938 Strength Through Joy (Kraft durch Freude / KdF) emblem in Source D — a sharp black swastika locked inside an industrial cogwheel surrounded by four spinning red sunbeams. What political message was the DAF printing onto concert tickets, cruise ships, and factory posters with this logo?",
@@ -30611,7 +31083,7 @@ const unitData = {
           "question_type": "Reliability & Provenance",
           "model_answer": "As head of Autobahn construction, Todt provides hard numbers showing how state-funded infrastructure stimulated cement, steel, and gravel suppliers after 1933. Yet as a Nazi official writing for public praise, he leaves out tough conditions, low wages, and the reality that rearmament spending—not motorways—created far more jobs.",
           "teacher_notes": {
-            "source_context": "From 1933 onwards, the Nazi regime invested heavily in public works, especially the 7,000-kilometre Autobahn network overseen by Fritz Todt, creating construction jobs while preparing logistics for military mobilisation. **Hinge Question:** Why were the 7,000-kilometre Autobahnen built across Germany so valuable for military logistics even when most ordinary workers could not afford a car?",
+            "source_context": "From 1933 onwards, the Nazi regime invested heavily in public works, especially the 7,000-kilometre Autobahn network overseen by Fritz Todt, creating construction jobs while preparing logistics for military mobilisation. **Class Discussion:** Why were the 7,000-kilometre Autobahnen built across Germany so valuable for military logistics even when most ordinary workers could not afford a car?",
             "hinge_question": "Why were the 7,000-kilometre Autobahnen built across Germany so valuable for military logistics even when most ordinary workers could not afford a car?"
           },
           "text": "The construction of the Reichsautobahnen is not merely a monumental feat of civil engineering; it is our primary weapon in conquering mass unemployment. Today, over 120,000 men are directly employed on the roadbeds, and an additional 130,000 are working in steel, gravel, cement, and machine manufacturing to supply them. These great highways of peace and national defense prove that under the Führer’s leadership, German labour has been restored to honor.",
@@ -30947,11 +31419,11 @@ const unitData = {
           }
         ],
         "source_context": {
-          "Source A": "From 1933, the German education system was nazified to indoctrinate children in Social Darwinism, racial hierarchy, anti-Semitism, and the necessity of preserving \"Aryan blood purity\". **Hinge Question:** Why was teaching pseudo-scientific racial theory inside compulsory school biology lessons even more dangerous for the future than violent SA street speeches?",
-          "Source B": "Photographed in Berlin on Saturday 1 April 1933—two months after Hitler’s appointment as Chancellor—as uniformed Sturmabteilung (SA) pickets posted placards across the shopfronts of Jewish-owned businesses. **Hinge Question:** Why did the April 1933 boycott end after a single day—and what did that tactical retreat teach the Nazi leadership about persecuting Jews step by step?",
-          "Source C": "Printed chart circulating in Nazi Germany after the Reichstag convened at the annual Nazi Party Rally in Nuremberg on 15 September 1935 to enact the Reich Citizenship Law and the Law for the Protection of German Blood and German Honour. **Hinge Question:** How did the accompanying Nuremberg laws define who counted as \"Jewish\" in Nazi Germany—proving persecution was racial rather than religious?",
-          "Source D": "Dispatched in the early morning hours as synagogues were torched, Heydrich's explicit orders reveal that the pogrom was a centrally orchestrated state terror operation coordinated with police and concentration camps. **Hinge Question:** Why did Reinhard Heydrich order SS and police units to protect neighbouring \"German\" shops and homes while synagogues burned beside them?",
-          "Source E": "Written within 24 hours of the violence by a seasoned British diplomat on the scene in Frankfurt, this confidential cable provided the British government with an uncensored assessment of the violence and civilian reaction. **Hinge Question:** Why did Kristallnacht—followed by a one-billion-mark fine on Germany’s Jewish community—convince most remaining Jews that survival inside Germany was no longer possible?"
+          "Source A": "From 1933, the German education system was nazified to indoctrinate children in Social Darwinism, racial hierarchy, anti-Semitism, and the necessity of preserving \"Aryan blood purity\". **Class Discussion:** Why was teaching pseudo-scientific racial theory inside compulsory school biology lessons even more dangerous for the future than violent SA street speeches?",
+          "Source B": "Photographed in Berlin on Saturday 1 April 1933—two months after Hitler’s appointment as Chancellor—as uniformed Sturmabteilung (SA) pickets posted placards across the shopfronts of Jewish-owned businesses. **Class Discussion:** Why did the April 1933 boycott end after a single day—and what did that tactical retreat teach the Nazi leadership about persecuting Jews step by step?",
+          "Source C": "Printed chart circulating in Nazi Germany after the Reichstag convened at the annual Nazi Party Rally in Nuremberg on 15 September 1935 to enact the Reich Citizenship Law and the Law for the Protection of German Blood and German Honour. **Class Discussion:** How did the accompanying Nuremberg laws define who counted as \"Jewish\" in Nazi Germany—proving persecution was racial rather than religious?",
+          "Source D": "Dispatched in the early morning hours as synagogues were torched, Heydrich's explicit orders reveal that the pogrom was a centrally orchestrated state terror operation coordinated with police and concentration camps. **Class Discussion:** Why did Reinhard Heydrich order SS and police units to protect neighbouring \"German\" shops and homes while synagogues burned beside them?",
+          "Source E": "Written within 24 hours of the violence by a seasoned British diplomat on the scene in Frankfurt, this confidential cable provided the British government with an uncensored assessment of the violence and civilian reaction. **Class Discussion:** Why did Kristallnacht—followed by a one-billion-mark fine on Germany’s Jewish community—convince most remaining Jews that survival inside Germany was no longer possible?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -31212,7 +31684,7 @@ const unitData = {
               "question_type": "Source Inference",
               "model_answer": "Calling an organised boycott \"Defend yourselves!\" inverted reality, casting powerful uniformed stormtroopers as victims protecting Germans from Jewish shopkeepers. Staging calm daytime pickets in busy city centres tested public reaction while visibly warning shoppers not to enter Jewish businesses.",
               "teacher_notes": {
-                "source_context": "Photographed in Berlin on Saturday 1 April 1933—two months after Hitler’s appointment as Chancellor—as uniformed Sturmabteilung (SA) pickets posted placards across the shopfronts of Jewish-owned businesses. **Hinge Question:** Why did the April 1933 boycott end after a single day—and what did that tactical retreat teach the Nazi leadership about persecuting Jews step by step?",
+                "source_context": "Photographed in Berlin on Saturday 1 April 1933—two months after Hitler’s appointment as Chancellor—as uniformed Sturmabteilung (SA) pickets posted placards across the shopfronts of Jewish-owned businesses. **Class Discussion:** Why did the April 1933 boycott end after a single day—and what did that tactical retreat teach the Nazi leadership about persecuting Jews step by step?",
                 "hinge_question": "Why did the April 1933 boycott end after a single day—and what did that tactical retreat teach the Nazi leadership about persecuting Jews step by step?"
               },
               "question": "Look closely at the 1 April 1933 photograph in Source A — four uniformed SA stormtroopers standing calmly outside Berlin's 'N. ISRAEL' department store holding placards reading 'Deutsche! Wehrt Euch! Kauft nicht bei Juden!' ('Germans! Defend yourselves! Don't buy from Jews!'). Why did Nazi propaganda frame armed shopfront intimidation as 'self-defence'?",
@@ -31286,7 +31758,7 @@ const unitData = {
               "question_type": "Propaganda & Motive",
               "model_answer": "Presenting racial prejudice as objective biology trained schoolchildren to view persecution not as cruel politics, but as inevitable natural self-defence like weeding a field. Comparing minorities to choking weeds deliberately dehumanised Jewish Germans long before wartime mass murder began.",
               "teacher_notes": {
-                "source_context": "From 1933, the German education system was nazified to indoctrinate children in Social Darwinism, racial hierarchy, anti-Semitism, and the necessity of preserving \"Aryan blood purity\". **Hinge Question:** Why was teaching pseudo-scientific racial theory inside compulsory school biology lessons even more dangerous for the future than violent SA street speeches?",
+                "source_context": "From 1933, the German education system was nazified to indoctrinate children in Social Darwinism, racial hierarchy, anti-Semitism, and the necessity of preserving \"Aryan blood purity\". **Class Discussion:** Why was teaching pseudo-scientific racial theory inside compulsory school biology lessons even more dangerous for the future than violent SA street speeches?",
                 "hinge_question": "Why was teaching pseudo-scientific racial theory inside compulsory school biology lessons even more dangerous for the future than violent SA street speeches?"
               },
               "text": "Nature is governed by the eternal iron law of the struggle for survival. Just as weeds choke healthy crops if left unchecked, so the intermingling of foreign, inferior blood destroys the cultural and creative vitality of the Nordic master race. The biological health of the German Volk can be preserved only through strict racial segregation and the rigorous elimination of hereditary defects. Every pupil must understand that blood purity is the foundation of our national existence.",
@@ -31335,7 +31807,7 @@ const unitData = {
               "question_type": "Change & Continuity",
               "model_answer": "Replacing sporadic SA street harassment with formal national statutes stripped Jewish Germans permanently of voting rights, passports, and legal equality overnight. Turning antisemitism into coded bureaucratic law forced courts, police, and civil registries to enforce exclusion systematically alongside marriage bans.",
               "teacher_notes": {
-                "source_context": "Printed chart circulating in Nazi Germany after the Reichstag convened at the annual Nazi Party Rally in Nuremberg on 15 September 1935 to enact the Reich Citizenship Law and the Law for the Protection of German Blood and German Honour. **Hinge Question:** How did the accompanying Nuremberg laws define who counted as \"Jewish\" in Nazi Germany—proving persecution was racial rather than religious?",
+                "source_context": "Printed chart circulating in Nazi Germany after the Reichstag convened at the annual Nazi Party Rally in Nuremberg on 15 September 1935 to enact the Reich Citizenship Law and the Law for the Protection of German Blood and German Honour. **Class Discussion:** How did the accompanying Nuremberg laws define who counted as \"Jewish\" in Nazi Germany—proving persecution was racial rather than religious?",
                 "hinge_question": "How did the accompanying Nuremberg laws define who counted as \"Jewish\" in Nazi Germany—proving persecution was racial rather than religious?"
               },
               "question": "Read the 15 September 1935 Reich Citizenship Law (Source C), restricting full Reich citizenship exclusively to subjects of 'German or kindred blood' and declaring a Jew 'cannot be a citizen of the Reich'. How did the Nuremberg Laws mark a decisive shift from 1933 street boycotts?",
@@ -31382,7 +31854,7 @@ const unitData = {
               "question_type": "Cross-Referencing",
               "model_answer": "Sending timed nationwide orders at 1:20 AM instructing police to stand back from arson, protect non-Jewish property, and prepare mass arrests of healthy Jewish men proves Kristallnacht was a centrally coordinated state terror operation. Cross-referencing Heydrich’s secret telex against Nazi press reports destroys the myth of spontaneous mob fury.",
               "teacher_notes": {
-                "source_context": "Dispatched in the early morning hours as synagogues were torched, Heydrich's explicit orders reveal that the pogrom was a centrally orchestrated state terror operation coordinated with police and concentration camps. **Hinge Question:** Why did Reinhard Heydrich order SS and police units to protect neighbouring \"German\" shops and homes while synagogues burned beside them?",
+                "source_context": "Dispatched in the early morning hours as synagogues were torched, Heydrich's explicit orders reveal that the pogrom was a centrally orchestrated state terror operation coordinated with police and concentration camps. **Class Discussion:** Why did Reinhard Heydrich order SS and police units to protect neighbouring \"German\" shops and homes while synagogues burned beside them?",
                 "hinge_question": "Why did Reinhard Heydrich order SS and police units to protect neighbouring \"German\" shops and homes while synagogues burned beside them?"
               },
               "question": "Compare Reinhard Heydrich’s secret 1:20 AM telex on 10 November 1938 (Source D) — ordering police not to stop synagogues burning unless fire threatened 'neighbouring German buildings' — with Goebbels’s public claim that Kristallnacht was a spontaneous outburst of public anger. What specific orders inside this telex expose that lie?",
@@ -31410,7 +31882,7 @@ const unitData = {
               "question_type": "Reliability & Provenance",
               "model_answer": "Reporting privately to London on the scene just a day after the pogrom, the British Consul had zero Nazi propaganda motive and corroborated Heydrich’s orders by spotting party direction behind the gangs. Recording shocked civilian silence alongside organised arson provides candid contemporary testimony without hindsight distortion.",
               "teacher_notes": {
-                "source_context": "Written within 24 hours of the violence by a seasoned British diplomat on the scene in Frankfurt, this confidential cable provided the British government with an uncensored assessment of the violence and civilian reaction. **Hinge Question:** Why did Kristallnacht—followed by a one-billion-mark fine on Germany’s Jewish community—convince most remaining Jews that survival inside Germany was no longer possible?",
+                "source_context": "Written within 24 hours of the violence by a seasoned British diplomat on the scene in Frankfurt, this confidential cable provided the British government with an uncensored assessment of the violence and civilian reaction. **Class Discussion:** Why did Kristallnacht—followed by a one-billion-mark fine on Germany’s Jewish community—convince most remaining Jews that survival inside Germany was no longer possible?",
                 "hinge_question": "Why did Kristallnacht—followed by a one-billion-mark fine on Germany’s Jewish community—convince most remaining Jews that survival inside Germany was no longer possible?"
               },
               "question": "Read the British Consul-General's confidential Frankfurt dispatch written on 11 November 1938 (Source E), describing gangs with iron bars 'clearly directed by party leaders' smashing shopfronts while streets burned. Why is a confidential foreign diplomat’s eyewitness cable within 24 hours unusually trustworthy evidence of both the violence and German civilian reactions?",
@@ -31888,7 +32360,7 @@ const unitData = {
                 "verdict": "AO3 (4 marks). Full marks awarded. Two distinct, valid inferences addressing the exact question focus, each supported by an exact verbatim quotation from the source."
               }
             },
-            "inWorkbook": true,
+            "inWorkbook": false,
             "examiner_tip": "Q1 Inference (4m): Make two distinct inferences backed by specific quotes or visual details from the source. Do NOT merely paraphrase the source, and do NOT include outside contextual knowledge (own knowledge earns 0 marks on Q1)."
           },
           {
@@ -31906,7 +32378,7 @@ const unitData = {
             ],
             "model": "<p>One decisive reason persecution escalated in 1933–1939 was <strong>statutory racial exclusion under the September 1935 Nuremberg Laws</strong>. Building on Nazi Social Darwinism—which elevated Aryan <em>Herrenvolk</em> above 'subhuman' <em>Untermenschen</em>—early persecution saw the April 1933 shop boycott and Civil Service Act. In September 1935, however, the Reich Citizenship Law stripped Jewish people of German citizenship and voting rights, turning even decorated veterans into stateless subjects, while the Blood and Honour Law outlawed marriage and sexual relations with Aryans. Follow-up decrees defined Jewish identity by three or four grandparents. Therefore, the Nuremberg Laws escalated persecution from early boycotts into permanent legal segregation.</p><p>Furthermore, persecution escalated into open nationwide violence during <strong>the state-sponsored <em>Kristallnacht</em> pogrom of 9–10 November 1938</strong>. Following a brief pause during the 1936 Berlin Olympics, Joseph Goebbels used Herschel Grynszpan's shooting of a Paris diplomat to unleash plainclothes SA and SS mobs while Heydrich ordered police not to intervene. Stormtroopers smashed 7,500 shops, burned over 1,000 synagogues, murdered 91 Jews, and marched 30,000 Jewish men into Dachau, Buchenwald, and Sachsenhausen. Consequently, <em>Kristallnacht</em> escalated anti-Jewish policy from legal discrimination to violent mass terror.</p><p>Finally, persecution widened through <strong>compulsory 'Aryanisation' and parallel targeting of other minorities</strong>. After <em>Kristallnacht</em>, Hermann Göring imposed a one-billion-mark fine, expelled Jewish children from schools, and forced Jewish property transfers, known as 'Aryanisation', driving half of Germany's 500,000 Jews into penniless exile via Heydrich's Emigration Office. Simultaneously, 400,000 disabled people faced forced sterilisation under the 1933 law, 30,000 Roma and Sinti faced Berlin-Marzahn camp internment, and tightening Paragraph 175 in 1935 sent up to 15,000 gay men to camps. As a result, ideological radicalisation escalated persecution across all excluded minorities.</p>",
             "scaffolding": {
-              "acronym": "3 PEEL Reasons • 3 PEEL Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
+              "acronym": "3 Linked Reasons • 3 Distinct Factors • 3+ Aspects of Content (2025+ Mark Scheme) • 15m",
               "button_label": "Starters & Word Bank",
               "acronym_title": "",
               "guidance": "",
@@ -31963,8 +32435,8 @@ const unitData = {
                 "verdict": "AO1/AO2 (12 marks). Level 4 top (215 words). Three analytical paragraphs combining precise specification evidence with explicit causal explanations directly answering the question stem."
               }
             },
-            "inWorkbook": true,
-            "examiner_tip": "Q2 Explain Why (12m): Write 3 analytical PEEL paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
+            "inWorkbook": false,
+            "examiner_tip": "Q2 Explain Why (12m): Write 3 linked causal paragraphs linking causes directly to the outcome. Avoid chronological storytelling (\"narrative drift\"), and do NOT write a \"most important factor\" conclusion (0 marks for prioritisation on Q2). Address at least 3 aspects of content to reach Level 4."
           },
           {
             "qCode": "3(a)",
@@ -31972,7 +32444,7 @@ const unitData = {
             "type": "utility_8m",
             "marks": 8,
             "inWorkbook": false,
-            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the events and nature of ‘Kristallnacht’ (1938)? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the significance of ‘Kristallnacht’ in the persecution of Jewish people in Nazi Germany, 1933–1939? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
             "sources": [
               {
                 "letter": "B",
@@ -31983,12 +32455,11 @@ const unitData = {
                 "studio_voice_label": "Reinhard Heydrich's Secret Instr…"
               },
               {
+                "id": "weimar_l16_source_c",
                 "letter": "C",
-                "title": "Source C: British Consul-General R.T. Smallbones's Dispatch from Frankfurt on Kristallnacht (11 November 1938)",
-                "provenance": "From a confidential diplomatic dispatch sent by British Consul-General Robert T. Smallbones in Frankfurt am Main to the Foreign Office in London on 11 November 1938 (The National Archives, Kew, FO 371/21637).",
-                "content": "The devastation committed in Frankfurt since yesterday morning is beyond description. Gangs of young men armed with iron bars and clubs, clearly directed by party leaders, smashed every Jewish shopfront in the city centre. Synagogues have been reduced to smoking shells, their holy scrolls dragged into gutters and torched while police looked on passively and prevented anyone from intervening.\nMore horrifying still is the systematic man-hunt. Thousands of respectable citizens, doctors, lawyers, and merchants, have been dragged from their beds at dawn and marched under armed SS guard to the railway station for deportation to Buchenwald. The local German population watched in stunned silence; while few dared to speak out for fear of the Gestapo, I saw no signs of popular enthusiasm or spontaneous approval.",
-                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_sE.mp3",
-                "studio_voice_label": "British Consul-General Report fr…"
+                "title": "Source C: The Reich Citizenship Law and Law for the Protection of German Blood and Honour (15 September 1935)",
+                "provenance": "From the Nuremberg Laws passed unanimously by the Reichstag on 15 September 1935 and published in the Reichsgesetzblatt, Part I, No. 100, Berlin, 16 September 1935.",
+                "content": "Reich Citizenship Law: § 2 (1) A citizen of the Reich is that subject only who is of German or kindred blood. § 2 (3) A Jew cannot be a citizen of the Reich. He has no right to vote in political affairs and cannot hold a public office. Law for the Protection of German Blood and German Honour: § 1 (1) Marriages between Jews and citizens of German or kindred blood are forbidden. § 2 Extramarital intercourse between Jews and citizens of German or kindred blood is forbidden."
               }
             ],
             "supporting_sources": [
@@ -32005,7 +32476,7 @@ const unitData = {
                 "content": "The devastation committed in Frankfurt since yesterday morning is beyond description. Gangs of young men armed with iron bars and clubs, clearly directed by party leaders, smashed every Jewish shopfront in the city centre. Synagogues have been reduced to smoking shells, their holy scrolls dragged into gutters and torched while police looked on passively and prevented anyone from intervening.\nMore horrifying still is the systematic man-hunt. Thousands of respectable citizens, doctors, lawyers, and merchants, have been dragged from their beds at dawn and marched under armed SS guard to the railway station for deportation to Buchenwald. The local German population watched in stunned silence; while few dared to speak out for fear of the Gestapo, I saw no signs of popular enthusiasm or spontaneous approval."
               }
             ],
-            "examiner_tip": "Pair command-level proof with street-level eyewitness observation: Heydrich's 1:20 AM teleprinter order (Source B) destroys Goebbels' lie of \"spontaneous anger\", while British Consul Smallbones (Source C) documents both execution on the ground and stunned bystander silence. Never dismiss a source as \"biased = useless\" or a \"mere snapshot in time\"—explain what its specific Nature, Origin, and Purpose reveal for THIS exact enquiry, weighted with precise contextual knowledge.",
+            "examiner_tip": "Evaluate Sources B and C separately on Content + 1 specific Provenance point (NOP) + Contextual Knowledge. Source B exposes the secret state order behind the November 1938 physical escalation; Source C shows how the 1935 Nuremberg Laws already normalised legal exclusion years earlier.",
             "scaffolding": {
               "acronym": "AO3 Source Utility: Content + Own Knowledge + Provenance (12 mins)",
               "button_label": "Writing Frame & Word Bank",
@@ -32033,29 +32504,29 @@ const unitData = {
                 "Evaluated specific content from Source C, substantiated it with own knowledge, and analysed its provenance."
               ]
             },
-            "model": "<p>Source B is highly useful for proving that <em>Kristallnacht</em> was centrally directed from above rather than a spontaneous street riot. Sent at 1:20 a.m. on 10 November 1938, Security Police Chief Reinhard Heydrich orders Gestapo stations that \"synagogues may only be burned if there is no danger of fire spreading to neighbouring German buildings\", businesses \"may only be destroyed, not looted\", and \"As many Jews—especially wealthy ones\" must be arrested for transfer to concentration camps. From my own knowledge, following Herschel Grynszpan's shooting of a German diplomat in Paris, Joseph Goebbels unleashed plainclothes SA and SS squads who smashed 7,500 shops, burned over 1,000 synagogues, murdered 91 Jews, and interned 30,000 Jewish men in Dachau, Buchenwald, and Sachsenhausen. Written as an urgent secret teleprinter order never meant for propaganda, Source B irrefutably exposes state orchestration from above.</p><p>Source C is equally useful because it captures both the brutal street reality of the pogrom and German public reactions in Frankfurt. Writing on 11 November 1938, British Consul-General Robert Smallbones describes gangs \"clearly directed by party leaders\" smashing Jewish shopfronts and burning scrolls \"while police looked on passively\", as doctors and merchants were deported to Buchenwald and locals watched \"in stunned silence\" with \"no signs of popular enthusiasm\" out of fear of the Gestapo. Contextual knowledge confirms Hermann Göring next seized insurance payouts, levied a one-billion-mark fine, and forced 'Aryanisation' of businesses. As a confidential foreign diplomatic dispatch immune to Nazi censorship, Smallbones provides credible eyewitness testimony of state brutality and silent public unease.</p>",
+            "model": "<p>Source B is very useful for showing why Kristallnacht marked a sharp escalation into state-directed terror in November 1938. Sent at 1:20 a.m. on 10 November 1938, Security Police chief Reinhard Heydrich instructs Gestapo stations that synagogues may only be burned if fire will not endanger German buildings and orders the arrest of as many wealthy Jewish men as possible for concentration camps. From my own knowledge, following Herschel Grynszpan’s shooting of a German diplomat in Paris, SA and SS squads wrecked 7,500 shops, burned over 1,000 synagogues, murdered 91 Jews, and interned 30,000 men in Dachau, Buchenwald, and Sachsenhausen. Because it is an urgent secret teleprinter order never meant for public propaganda, Source B reliably exposes central planning behind the sudden violent shift.</p><p>Source C is equally useful for showing how legal persecution isolated Jewish Germans years before 1938. Published in the Reichsgesetzblatt on 16 September 1935, the Nuremberg Laws declare that a Jew “cannot be a citizen of the Reich”, remove voting rights, and forbid marriages with Germans of kindred blood. Contextual knowledge confirms these statutes built on the April 1933 boycott and Civil Service purges, turning Nazi racial ideas into permanent law enforced by courts and registries across Germany. As an official published statute designed to bind every citizen and court, Source C proves how far persecution was already normalised before Kristallnacht, even though it hides the daily terror and street violence that followed.</p>",
             "model_tiers": {
               "tier_2m": {
-                "title": "2/8 Surface Reading",
+                "title": "2/8 Simple Comment",
                 "score": "2 / 8 Marks",
-                "level": "Level 1 (Simple Comprehension)",
-                "text": "<p>Source B is useful because it shows Reinhard Heydrich ordering police on 10 November 1938 to let synagogues burn and arrest wealthy Jews for concentration camps. Source C is useful because a British official saw gangs smash Jewish shops in Frankfurt while locals stayed silent. Both sources come from the time.</p>",
-                "verdict": "AO3 Level 1 (2 marks). Extracts valid surface details from both sources without deploying contextual own knowledge or evaluating provenance."
+                "level": "Level 1 (Simple Judgement on Surface Content)",
+                "text": "<p>Source B is useful because it shows the Nazis ordered attacks on Jewish synagogues and shops in November 1938. Source C is useful because it shows the Nuremberg Laws of September 1935 stopped Jewish people from being German citizens and banned them from marrying non-Jewish Germans.</p>",
+                "verdict": "AO3 (2 marks). Relevant surface detail from both sources without developed context or provenance evaluation."
               },
               "tier_5m": {
-                "title": "5/8 Content + Context",
+                "title": "5/8 Partial Utility",
                 "score": "5 / 8 Marks",
-                "level": "Level 2 Top / Level 3 Bottom (Contextualised Content)",
-                "text": "<p>Source B is useful because Heydrich's 1:20 a.m. teleprinter orders police to allow synagogues to burn if \"there is no danger of fire spreading to neighbouring German buildings\" and arrest \"As many Jews—especially wealthy ones—... for their transfer\" to concentration camps. From my own knowledge, Goebbels unleashed SA and SS mobs across Germany after Herschel Grynszpan shot a diplomat in Paris, burning over 1,000 synagogues and arresting 30,000 Jewish men.</p><p>Source C is useful because British Consul-General Smallbones reports gangs \"clearly directed by party leaders\" smashing Frankfurt shopfronts while \"police looked on passively\" and locals watched \"in stunned silence\" fearing the Gestapo. From my own knowledge, Göring then imposed a one-billion-mark fine and forced Aryanisation of Jewish property.</p>",
-                "verdict": "AO3 Level 2/3 (5 marks). Integrates strong contextual knowledge and evaluates Source B's secret provenance, though Source C's diplomatic provenance and contextual follow-up remain undeveloped."
+                "level": "Level 2 (Developed Content & Context Analysis)",
+                "text": "<p>Source B is useful because Reinhard Heydrich’s secret order on 10 November 1938 proves that Kristallnacht was planned from above rather than happening by accident. He tells police to let synagogues burn safely and arrest wealthy Jews for concentration camps. From my own knowledge, 30,000 Jewish men were sent to camps like Dachau and Buchenwald, and 91 Jews were murdered.</p><p>Source C is also useful because the 1935 Nuremberg Laws stripped Jewish Germans of citizenship and banned marriage with non-Jews. This shows that serious legal persecution started three years before Kristallnacht and turned antisemitism into everyday law, and because it was an official statute enforced by courts and registries across Germany, it reliably shows exclusion, though it does not show the physical violence of 1938.</p>",
+                "verdict": "AO3 (5 marks). Good content and contextual knowledge for both sources, but provenance (NOP) is underdeveloped."
               },
               "tier_8m": {
                 "title": "8/8 Grade 9 Exam ★",
                 "score": "8 / 8 Marks",
                 "level": "Level 3 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>Source B is highly useful for proving that <em>Kristallnacht</em> was centrally directed from above rather than a spontaneous street riot. Sent at 1:20 a.m. on 10 November 1938, Security Police Chief Reinhard Heydrich orders Gestapo stations that \"synagogues may only be burned if there is no danger of fire spreading to neighbouring German buildings\", businesses \"may only be destroyed, not looted\", and \"As many Jews—especially wealthy ones\" must be arrested for transfer to concentration camps. From my own knowledge, following Herschel Grynszpan's shooting of a German diplomat in Paris, Joseph Goebbels unleashed plainclothes SA and SS squads who smashed 7,500 shops, burned over 1,000 synagogues, murdered 91 Jews, and interned 30,000 Jewish men in Dachau, Buchenwald, and Sachsenhausen. Written as an urgent secret teleprinter order never meant for propaganda, Source B irrefutably exposes state orchestration from above.</p><p>Source C is equally useful because it captures both the brutal street reality of the pogrom and German public reactions in Frankfurt. Writing on 11 November 1938, British Consul-General Robert Smallbones describes gangs \"clearly directed by party leaders\" smashing Jewish shopfronts and burning scrolls \"while police looked on passively\", as doctors and merchants were deported to Buchenwald and locals watched \"in stunned silence\" with \"no signs of popular enthusiasm\" out of fear of the Gestapo. Contextual knowledge confirms Hermann Göring next seized insurance payouts, levied a one-billion-mark fine, and forced 'Aryanisation' of businesses. As a confidential foreign diplomatic dispatch immune to Nazi censorship, Smallbones provides credible eyewitness testimony of state brutality and silent public unease.</p>",
-                "verdict": "AO3 Level 3 (8 marks). Rigorous evaluation of operational vs diplomatic provenance, verbatim detail, and precise historical context across both Sources B and C."
+                "text": "<p>Source B is very useful for showing why Kristallnacht marked a sharp escalation into state-directed terror in November 1938. Sent at 1:20 a.m. on 10 November 1938, Security Police chief Reinhard Heydrich instructs Gestapo stations that synagogues may only be burned if fire will not endanger German buildings and orders the arrest of as many wealthy Jewish men as possible for concentration camps. From my own knowledge, following Herschel Grynszpan’s shooting of a German diplomat in Paris, SA and SS squads wrecked 7,500 shops, burned over 1,000 synagogues, murdered 91 Jews, and interned 30,000 men in Dachau, Buchenwald, and Sachsenhausen. Because it is an urgent secret teleprinter order never meant for public propaganda, Source B reliably exposes central planning behind the sudden violent shift.</p><p>Source C is equally useful for showing how legal persecution isolated Jewish Germans years before 1938. Published in the Reichsgesetzblatt on 16 September 1935, the Nuremberg Laws declare that a Jew “cannot be a citizen of the Reich”, remove voting rights, and forbid marriages with Germans of kindred blood. Contextual knowledge confirms these statutes built on the April 1933 boycott and Civil Service purges, turning Nazi racial ideas into permanent law enforced by courts and registries across Germany. As an official published statute designed to bind every citizen and court, Source C proves how far persecution was already normalised before Kristallnacht, even though it hides the daily terror and street violence that followed.</p>",
+                "verdict": "AO3 (8 marks). Balanced evaluation of both sources separately integrating content, specific provenance (NOP), and precise contextual knowledge."
               }
             }
           },
@@ -32065,28 +32536,20 @@ const unitData = {
             "type": "interp_diff_4m",
             "marks": 4,
             "inWorkbook": false,
-            "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about the events and nature of ‘Kristallnacht’ (1938). What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
+            "question": "Question 3(b): Study Interpretations 1 and 2. They give different views about the significance of ‘Kristallnacht’ in the persecution of Jewish people in Nazi Germany, 1933–1939. What is the main difference between these views? Explain your answer, using details from both interpretations. [4 marks]",
             "interpretations": [
               {
-                "interpNum": "1",
-                "isInterp": true,
-                "title": "Interpretation 1: Coordinated State Pogrom from Above",
-                "provenance": "From a modern history of state-directed antisemitic persecution in Nazi Germany.",
-                "content": "The anti-Semitic violence of Kristallnacht was a highly coordinated, systematic operation planned and executed entirely from above by Joseph Goebbels and the paramilitary SA, aiming to force Jewish families into absolute economic and physical isolation. Far from being an unplanned riot, state police and fire brigades acted under strict central directives to allow synagogues to burn while protecting neighbouring non-Jewish property, followed immediately by mass Gestapo arrests to compel Jewish emigration.",
-                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_i1.mp3",
-                "studio_voice_label": "Historian 1 · State Pogrom View"
+                "label": "Interpretation 1",
+                "provenance": "From a modern history of Nazi antisemitic terror in the late 1930s.",
+                "content": "Kristallnacht in November 1938 was the decisive turning point in the persecution of Jewish people. For the first time, the Nazi state replaced legal pressure with nationwide physical terror, sending SA and SS squads to burn over 1,000 synagogues and wreck 7,500 Jewish businesses. With 91 Jews murdered, 30,000 Jewish men sent to concentration camps, and a one-billion-mark fine, Jewish economic life in Germany effectively ended."
               },
               {
-                "interpNum": "2",
-                "isInterp": true,
-                "title": "Interpretation 2: Public Shock Silenced by Gestapo Terror",
-                "provenance": "From a modern social study of German public opinion and Gestapo repression.",
-                "content": "While the state-controlled press portrayed the violence of Kristallnacht as a spontaneous outburst of public anger, many ordinary Germans watched the destruction with deep alarm, concern, and disapproval. However, they remained completely silent and conformed to the regime's actions solely out of terror of the Gestapo and fear of immediate arrest.",
-                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_i2.mp3",
-                "studio_voice_label": "Historian 2 · Public Reaction View"
+                "label": "Interpretation 2",
+                "provenance": "From a modern legal and social history of the Third Reich, 1933–1939.",
+                "content": "The gradual legal persecution between 1933 and 1935 was more significant than Kristallnacht itself. Beginning with the April 1933 shop boycott and Civil Service purges, the regime built towards the September 1935 Nuremberg Laws, which stripped Jewish Germans of citizenship and banned mixed marriages. By turning antisemitism into everyday law, Nazi rulers isolated Jewish citizens and normalised persecution years before November 1938."
               }
             ],
-            "examiner_tip": "Identify the contrasting analytical focus: Interpretation 1 focuses on top-down state planning and execution by Goebbels, the SA, and the Gestapo, whereas Interpretation 2 focuses on ordinary Germans' private disapproval and terror-induced silence. Focus strictly on WHAT the two interpretations argue differently (with a supporting quote from each)—save WHY they differ for Q3(c)!",
+            "examiner_tip": "Q3(b) Main Difference (4m): Define the overarching clash of view in your first sentence, then quote both interpretations briefly. Zero provenance or own knowledge.",
             "scaffolding": {
               "acronym": "AO4 Interpretation Difference: Contrast + Paired Quotes (5 mins)",
               "button_label": "Sentence Starters & AO4 Checklist",
@@ -32107,29 +32570,29 @@ const unitData = {
                 "Quoted or cited a contrasting supporting detail from Interpretation 2."
               ]
             },
-            "model": "<p>The main difference is that Interpretation 1 focuses on how <em>Kristallnacht</em> was centrally planned and executed from above by Nazi leaders, whereas Interpretation 2 focuses on the shocked disapproval and fearful silence of ordinary German bystanders from below. Interpretation 1 describes a \"highly coordinated, systematic operation planned and executed entirely from above by Joseph Goebbels and the paramilitary SA\" using police and mass arrests to compel emigration. Conversely, Interpretation 2 stresses public reaction, arguing \"many ordinary Germans watched the destruction with deep alarm\" yet remained silent \"solely out of terror of the Gestapo.\"</p>",
+            "model": "<p>The main difference is that Interpretation 1 views Kristallnacht as the decisive turning point because it unleashed nationwide physical terror, whereas Interpretation 2 argues earlier legal exclusion from 1933 to 1935 mattered more. Interpretation 1 calls November 1938 “the decisive turning point”, highlighting burned synagogues, 30,000 camp arrests, and the end of “Jewish economic life”. Conversely, Interpretation 2 stresses that the 1935 Nuremberg Laws “isolated Jewish citizens and normalised persecution years before November 1938”.</p>",
             "model_tiers": {
               "tier_1m": {
-                "title": "1/4 Single View Only",
+                "title": "1/4 Assertion",
                 "score": "1 / 4 Marks",
-                "level": "Level 1 Bottom (One-Sided Paraphrase)",
-                "text": "<p>Interpretation 1 says Nazi leaders planned Kristallnacht from above, whereas Interpretation 2 says ordinary Germans disapproved but feared the Gestapo.</p>",
-                "verdict": "AO4 Level 1 (1 mark). Paraphrases Interpretation 1 alone without contrasting it with Interpretation 2."
+                "level": "Level 1 Bottom (Vague Assertion)",
+                "text": "<p>Interpretation 1 says Kristallnacht was the most important event, whereas Interpretation 2 thinks earlier Nazi laws mattered more.</p>",
+                "verdict": "AO4 (1 mark). Names a basic disagreement without quoting or explaining either interpretation."
               },
               "tier_2m": {
-                "title": "2/4 Unquoted Contrast",
+                "title": "2/4 Surface Difference",
                 "score": "2 / 4 Marks",
-                "level": "Level 1 Top (General Difference Identified)",
-                "text": "<p>Interpretation 1 says Kristallnacht was \"planned and executed entirely from above by Joseph Goebbels and the paramilitary SA\" to force emigration, whereas Interpretation 2 says \"many ordinary Germans watched the destruction with deep alarm\" and stayed silent out of \"terror of the Gestapo.\"</p>",
-                "verdict": "AO4 Level 1 Top (2 marks). Captures the overarching difference in perspective accurately, but lacks verbatim quotations from both extracts."
+                "level": "Level 1 Top (Surface Detail Contrast)",
+                "text": "<p>Interpretation 1 says Kristallnacht was a big turning point because Nazis burned synagogues and sent 30,000 men to concentration camps. Interpretation 2 says the Nuremberg Laws in 1935 were more important because they took away Jewish citizenship earlier.</p>",
+                "verdict": "AO4 (2 marks). Summarises both extracts accurately but without sharp framing of the overarching difference in significance."
               },
               "tier_4m": {
                 "title": "4/4 Grade 9 Exam ★",
                 "score": "4 / 4 Marks",
                 "level": "Level 2 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>The main difference is that Interpretation 1 focuses on how <em>Kristallnacht</em> was centrally planned and executed from above by Nazi leaders, whereas Interpretation 2 focuses on the shocked disapproval and fearful silence of ordinary German bystanders from below. Interpretation 1 describes a \"highly coordinated, systematic operation planned and executed entirely from above by Joseph Goebbels and the paramilitary SA\" using police and mass arrests to compel emigration. Conversely, Interpretation 2 stresses public reaction, arguing \"many ordinary Germans watched the destruction with deep alarm\" yet remained silent \"solely out of terror of the Gestapo.\"</p>",
-                "verdict": "AO4 Level 2 (4 marks). Identifies the overarching difference between top-down regime orchestration and bottom-up public reaction, supported by verbatim quotes from both extracts."
+                "text": "<p>The main difference is that Interpretation 1 views Kristallnacht as the decisive turning point because it unleashed nationwide physical terror, whereas Interpretation 2 argues earlier legal exclusion from 1933 to 1935 mattered more. Interpretation 1 calls November 1938 “the decisive turning point”, highlighting burned synagogues, 30,000 camp arrests, and the end of “Jewish economic life”. Conversely, Interpretation 2 stresses that the 1935 Nuremberg Laws “isolated Jewish citizens and normalised persecution years before November 1938”.</p>",
+                "verdict": "AO4 (4 marks). Clearly states the overarching difference in view and supports both interpretations with exact quotes."
               }
             }
           },
@@ -32139,25 +32602,17 @@ const unitData = {
             "type": "interp_why_4m",
             "marks": 4,
             "inWorkbook": false,
-            "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the events and nature of ‘Kristallnacht’ (1938). You may use Sources B and C to help explain your answer. [4 marks]",
+            "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the significance of ‘Kristallnacht’ in the persecution of Jewish people in Nazi Germany, 1933–1939. You may use Sources B and C to help explain your answer. [4 marks]",
             "interpretations": [
               {
-                "interpNum": "1",
-                "isInterp": true,
-                "title": "Interpretation 1: Coordinated State Pogrom from Above",
-                "provenance": "From a modern history of state-directed antisemitic persecution in Nazi Germany.",
-                "content": "The anti-Semitic violence of Kristallnacht was a highly coordinated, systematic operation planned and executed entirely from above by Joseph Goebbels and the paramilitary SA, aiming to force Jewish families into absolute economic and physical isolation. Far from being an unplanned riot, state police and fire brigades acted under strict central directives to allow synagogues to burn while protecting neighbouring non-Jewish property, followed immediately by mass Gestapo arrests to compel Jewish emigration.",
-                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_i1.mp3",
-                "studio_voice_label": "Historian 1 · State Pogrom View"
+                "label": "Interpretation 1",
+                "provenance": "From a modern history of Nazi antisemitic terror in the late 1930s.",
+                "content": "Kristallnacht in November 1938 was the decisive turning point in the persecution of Jewish people. For the first time, the Nazi state replaced legal pressure with nationwide physical terror, sending SA and SS squads to burn over 1,000 synagogues and wreck 7,500 Jewish businesses. With 91 Jews murdered, 30,000 Jewish men sent to concentration camps, and a one-billion-mark fine, Jewish economic life in Germany effectively ended."
               },
               {
-                "interpNum": "2",
-                "isInterp": true,
-                "title": "Interpretation 2: Public Shock Silenced by Gestapo Terror",
-                "provenance": "From a modern social study of German public opinion and Gestapo repression.",
-                "content": "While the state-controlled press portrayed the violence of Kristallnacht as a spontaneous outburst of public anger, many ordinary Germans watched the destruction with deep alarm, concern, and disapproval. However, they remained completely silent and conformed to the regime's actions solely out of terror of the Gestapo and fear of immediate arrest.",
-                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_i2.mp3",
-                "studio_voice_label": "Historian 2 · Public Reaction View"
+                "label": "Interpretation 2",
+                "provenance": "From a modern legal and social history of the Third Reich, 1933–1939.",
+                "content": "The gradual legal persecution between 1933 and 1935 was more significant than Kristallnacht itself. Beginning with the April 1933 shop boycott and Civil Service purges, the regime built towards the September 1935 Nuremberg Laws, which stripped Jewish Germans of citizenship and banned mixed marriages. By turning antisemitism into everyday law, Nazi rulers isolated Jewish citizens and normalised persecution years before November 1938."
               }
             ],
             "sources": [
@@ -32170,12 +32625,11 @@ const unitData = {
                 "studio_voice_label": "Reinhard Heydrich's Secret Instr…"
               },
               {
+                "id": "weimar_l16_source_c",
                 "letter": "C",
-                "title": "Source C: British Consul-General R.T. Smallbones's Dispatch from Frankfurt on Kristallnacht (11 November 1938)",
-                "provenance": "From a confidential diplomatic dispatch sent by British Consul-General Robert T. Smallbones in Frankfurt am Main to the Foreign Office in London on 11 November 1938 (The National Archives, Kew, FO 371/21637).",
-                "content": "The devastation committed in Frankfurt since yesterday morning is beyond description. Gangs of young men armed with iron bars and clubs, clearly directed by party leaders, smashed every Jewish shopfront in the city centre. Synagogues have been reduced to smoking shells, their holy scrolls dragged into gutters and torched while police looked on passively and prevented anyone from intervening.\nMore horrifying still is the systematic man-hunt. Thousands of respectable citizens, doctors, lawyers, and merchants, have been dragged from their beds at dawn and marched under armed SS guard to the railway station for deportation to Buchenwald. The local German population watched in stunned silence; while few dared to speak out for fear of the Gestapo, I saw no signs of popular enthusiasm or spontaneous approval.",
-                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_sE.mp3",
-                "studio_voice_label": "British Consul-General Report fr…"
+                "title": "Source C: The Reich Citizenship Law and Law for the Protection of German Blood and Honour (15 September 1935)",
+                "provenance": "From the Nuremberg Laws passed unanimously by the Reichstag on 15 September 1935 and published in the Reichsgesetzblatt, Part I, No. 100, Berlin, 16 September 1935.",
+                "content": "Reich Citizenship Law: § 2 (1) A citizen of the Reich is that subject only who is of German or kindred blood. § 2 (3) A Jew cannot be a citizen of the Reich. He has no right to vote in political affairs and cannot hold a public office. Law for the Protection of German Blood and German Honour: § 1 (1) Marriages between Jews and citizens of German or kindred blood are forbidden. § 2 Extramarital intercourse between Jews and citizens of German or kindred blood is forbidden."
               }
             ],
             "supporting_sources": [
@@ -32192,7 +32646,7 @@ const unitData = {
                 "content": "The devastation committed in Frankfurt since yesterday morning is beyond description. Gangs of young men armed with iron bars and clubs, clearly directed by party leaders, smashed every Jewish shopfront in the city centre. Synagogues have been reduced to smoking shells, their holy scrolls dragged into gutters and torched while police looked on passively and prevented anyone from intervening.\nMore horrifying still is the systematic man-hunt. Thousands of respectable citizens, doctors, lawyers, and merchants, have been dragged from their beds at dawn and marched under armed SS guard to the railway station for deportation to Buchenwald. The local German population watched in stunned silence; while few dared to speak out for fear of the Gestapo, I saw no signs of popular enthusiasm or spontaneous approval."
               }
             ],
-            "examiner_tip": "Link Interpretation 1 directly to central regime command documents like Heydrich's teleprinter in Source B, and link Interpretation 2 directly to foreign diplomatic / public-mood observations like Smallbones's Frankfurt dispatch in Source C. Explain WHY they differ using the weight/selection of historical evidence (not just repeating Q3(b) or blaming historian \"bias\").",
+            "examiner_tip": "Q3(c) Why Views Differ (4m): Match concrete details from Sources B and C to Interpretations 1 and 2. Never guess author bias, nationality, or date.",
             "scaffolding": {
               "acronym": "AO4 Why Interpretations Differ: Evidence Weighting & Source Linkage (5 mins)",
               "button_label": "Sentence Starters & Source-Link Checklist",
@@ -32213,29 +32667,29 @@ const unitData = {
                 "Explicitly linked Interpretation 2's emphasis to specific detail in Source C."
               ]
             },
-            "model": "<p>One reason Interpretations 1 and 2 give different views is that the historians examine different aspects of <em>Kristallnacht</em> and weight contrasting primary sources—secret Nazi command directives versus eyewitness reports on public opinion. Interpretation 1 places weight on operational state orders like Source B, Reinhard Heydrich's 1:20 a.m. teleprinter instructing police to let synagogues burn safely, protect non-Jewish property, and arrest wealthy Jews for concentration camps. Conversely, Interpretation 2 gives weight to observer accounts like Source C, where British Consul-General Smallbones reports Frankfurt residents watching \"in stunned silence\" with \"no signs of popular enthusiasm\" due to \"fear of the Gestapo.\"</p>",
+            "model": "<p>One reason Interpretations 1 and 2 give different views is that the historians place weight on different primary evidence from contrasting stages of persecution. Interpretation 1 focuses on operational terror orders from November 1938 like Source B, where Heydrich instructs police that synagogues “may only be burned” safely and wealthy Jews must be sent to concentration camps, supporting its focus on physical terror. Conversely, Interpretation 2 weights formal statutes like Source C, where the 1935 Nuremberg Laws declare “A Jew cannot be a citizen of the Reich”, showing how legal exclusion was already established.</p>",
             "model_tiers": {
               "tier_1m": {
-                "title": "1/4 Vague Assertion",
+                "title": "1/4 Assertion",
                 "score": "1 / 4 Marks",
-                "level": "Level 1 Bottom (Generic Claim)",
-                "text": "<p>The interpretations give different views because the two historians asked different questions and used different evidence from 1938.</p>",
-                "verdict": "AO4 Level 1 (1 mark). Generic statement lacking specific explanation or explicit connection to Sources B and C."
+                "level": "Level 1 Bottom (Generic Reason)",
+                "text": "<p>The two historians give different views because they wrote at different times and used different sources about Nazi Germany.</p>",
+                "verdict": "AO4 (1 mark). Generic statement without linking specific evidence from Sources B and C to the extracts."
               },
               "tier_2m": {
-                "title": "2/4 Partial Source Link",
+                "title": "2/4 Simple Source Match",
                 "score": "2 / 4 Marks",
-                "level": "Level 1 Top (Single-Sided Link)",
-                "text": "<p>They give different views because Interpretation 1 relies on secret Nazi command orders like Source B from Reinhard Heydrich, whereas Interpretation 2 relies on eyewitness diplomatic dispatches like Source C from the British Consul in Frankfurt.</p>",
-                "verdict": "AO4 Level 1 Top (2 marks). Connects Interpretation 1 clearly to Source B, but omits the corresponding link between Interpretation 2 and Source C."
+                "level": "Level 1 Top (Basic Match)",
+                "text": "<p>They differ because Interpretation 1 looks at Source B about the violent attacks and arrests on Kristallnacht in 1938, whereas Interpretation 2 looks at Source C about the Nuremberg Laws in 1935 that took away Jewish citizenship and rights.</p>",
+                "verdict": "AO4 (2 marks). Pairs each interpretation with the correct source but omits exact quoted details."
               },
               "tier_4m": {
                 "title": "4/4 Grade 9 Exam ★",
                 "score": "4 / 4 Marks",
                 "level": "Level 2 Top (Pearson Exam Standard)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>One reason Interpretations 1 and 2 give different views is that the historians examine different aspects of <em>Kristallnacht</em> and weight contrasting primary sources—secret Nazi command directives versus eyewitness reports on public opinion. Interpretation 1 places weight on operational state orders like Source B, Reinhard Heydrich's 1:20 a.m. teleprinter instructing police to let synagogues burn safely, protect non-Jewish property, and arrest wealthy Jews for concentration camps. Conversely, Interpretation 2 gives weight to observer accounts like Source C, where British Consul-General Smallbones reports Frankfurt residents watching \"in stunned silence\" with \"no signs of popular enthusiasm\" due to \"fear of the Gestapo.\"</p>",
-                "verdict": "AO4 Level 2 (4 marks). Clearly explains differing analytical lens (perpetrator command vs bystander mood) and explicitly links Interpretation 1 to Source B and Interpretation 2 to Source C."
+                "text": "<p>One reason Interpretations 1 and 2 give different views is that the historians place weight on different primary evidence from contrasting stages of persecution. Interpretation 1 focuses on operational terror orders from November 1938 like Source B, where Heydrich instructs police that synagogues “may only be burned” safely and wealthy Jews must be sent to concentration camps, supporting its focus on physical terror. Conversely, Interpretation 2 weights formal statutes like Source C, where the 1935 Nuremberg Laws declare “A Jew cannot be a citizen of the Reich”, showing how legal exclusion was already established.</p>",
+                "verdict": "AO4 (4 marks). Explains why views differ by pairing specific quoted details from Sources B and C directly with Interpretations 1 and 2."
               }
             }
           },
@@ -32244,26 +32698,18 @@ const unitData = {
             "tariff": "16 marks (+4 SPaG)",
             "type": "verdict_16m",
             "marks": 16,
-            "inWorkbook": false,
-            "question": "Question 3(d): How far do you agree with Interpretation 2 about the events and nature of ‘Kristallnacht’ (1938)? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+            "inWorkbook": true,
+            "question": "Question 3(d): How far do you agree with Interpretation 2 about the significance of ‘Kristallnacht’ in the persecution of Jewish people in Nazi Germany, 1933–1939? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
             "interpretations": [
               {
-                "interpNum": "1",
-                "isInterp": true,
-                "title": "Interpretation 1: Coordinated State Pogrom from Above",
-                "provenance": "From a modern history of state-directed antisemitic persecution in Nazi Germany.",
-                "content": "The anti-Semitic violence of Kristallnacht was a highly coordinated, systematic operation planned and executed entirely from above by Joseph Goebbels and the paramilitary SA, aiming to force Jewish families into absolute economic and physical isolation. Far from being an unplanned riot, state police and fire brigades acted under strict central directives to allow synagogues to burn while protecting neighbouring non-Jewish property, followed immediately by mass Gestapo arrests to compel Jewish emigration.",
-                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_i1.mp3",
-                "studio_voice_label": "Historian 1 · State Pogrom View"
+                "label": "Interpretation 1",
+                "provenance": "From a modern history of Nazi antisemitic terror in the late 1930s.",
+                "content": "Kristallnacht in November 1938 was the decisive turning point in the persecution of Jewish people. For the first time, the Nazi state replaced legal pressure with nationwide physical terror, sending SA and SS squads to burn over 1,000 synagogues and wreck 7,500 Jewish businesses. With 91 Jews murdered, 30,000 Jewish men sent to concentration camps, and a one-billion-mark fine, Jewish economic life in Germany effectively ended."
               },
               {
-                "interpNum": "2",
-                "isInterp": true,
-                "title": "Interpretation 2: Public Shock Silenced by Gestapo Terror",
-                "provenance": "From a modern social study of German public opinion and Gestapo repression.",
-                "content": "While the state-controlled press portrayed the violence of Kristallnacht as a spontaneous outburst of public anger, many ordinary Germans watched the destruction with deep alarm, concern, and disapproval. However, they remained completely silent and conformed to the regime's actions solely out of terror of the Gestapo and fear of immediate arrest.",
-                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_i2.mp3",
-                "studio_voice_label": "Historian 2 · Public Reaction View"
+                "label": "Interpretation 2",
+                "provenance": "From a modern legal and social history of the Third Reich, 1933–1939.",
+                "content": "The gradual legal persecution between 1933 and 1935 was more significant than Kristallnacht itself. Beginning with the April 1933 shop boycott and Civil Service purges, the regime built towards the September 1935 Nuremberg Laws, which stripped Jewish Germans of citizenship and banned mixed marriages. By turning antisemitism into everyday law, Nazi rulers isolated Jewish citizens and normalised persecution years before November 1938."
               }
             ],
             "sources": [
@@ -32276,12 +32722,11 @@ const unitData = {
                 "studio_voice_label": "Reinhard Heydrich's Secret Instr…"
               },
               {
+                "id": "weimar_l16_source_c",
                 "letter": "C",
-                "title": "Source C: British Consul-General R.T. Smallbones's Dispatch from Frankfurt on Kristallnacht (11 November 1938)",
-                "provenance": "From a confidential diplomatic dispatch sent by British Consul-General Robert T. Smallbones in Frankfurt am Main to the Foreign Office in London on 11 November 1938 (The National Archives, Kew, FO 371/21637).",
-                "content": "The devastation committed in Frankfurt since yesterday morning is beyond description. Gangs of young men armed with iron bars and clubs, clearly directed by party leaders, smashed every Jewish shopfront in the city centre. Synagogues have been reduced to smoking shells, their holy scrolls dragged into gutters and torched while police looked on passively and prevented anyone from intervening.\nMore horrifying still is the systematic man-hunt. Thousands of respectable citizens, doctors, lawyers, and merchants, have been dragged from their beds at dawn and marched under armed SS guard to the railway station for deportation to Buchenwald. The local German population watched in stunned silence; while few dared to speak out for fear of the Gestapo, I saw no signs of popular enthusiasm or spontaneous approval.",
-                "studio_audio": "/audio/sources/weimar_nazi_germany/lesson_4_4_sE.mp3",
-                "studio_voice_label": "British Consul-General Report fr…"
+                "title": "Source C: The Reich Citizenship Law and Law for the Protection of German Blood and Honour (15 September 1935)",
+                "provenance": "From the Nuremberg Laws passed unanimously by the Reichstag on 15 September 1935 and published in the Reichsgesetzblatt, Part I, No. 100, Berlin, 16 September 1935.",
+                "content": "Reich Citizenship Law: § 2 (1) A citizen of the Reich is that subject only who is of German or kindred blood. § 2 (3) A Jew cannot be a citizen of the Reich. He has no right to vote in political affairs and cannot hold a public office. Law for the Protection of German Blood and German Honour: § 1 (1) Marriages between Jews and citizens of German or kindred blood are forbidden. § 2 Extramarital intercourse between Jews and citizens of German or kindred blood is forbidden."
               }
             ],
             "supporting_sources": [
@@ -32298,7 +32743,7 @@ const unitData = {
                 "content": "The devastation committed in Frankfurt since yesterday morning is beyond description. Gangs of young men armed with iron bars and clubs, clearly directed by party leaders, smashed every Jewish shopfront in the city centre. Synagogues have been reduced to smoking shells, their holy scrolls dragged into gutters and torched while police looked on passively and prevented anyone from intervening.\nMore horrifying still is the systematic man-hunt. Thousands of respectable citizens, doctors, lawyers, and merchants, have been dragged from their beds at dawn and marched under armed SS guard to the railway station for deportation to Buchenwald. The local German population watched in stunned silence; while few dared to speak out for fear of the Gestapo, I saw no signs of popular enthusiasm or spontaneous approval."
               }
             ],
-            "examiner_tip": "Test the historian's claim carefully: while many middle-class Germans disliked wanton street vandalism, asserting they conformed \"solely out of terror\" overlooks five years of antisemitic indoctrination, looting crowds, and active state orchestration from above (Interpretation 1). 2024+ Mark-Scheme Rule: you MUST cover at least THREE distinct aspects of content (do not just rely on the two interpretations) or your essay is capped at 11/16 (Level 3); one-sided or text-only answers are capped in Level 2 (5–8 marks). Treat both as modern historians’ arguments—NEVER criticise them as primary sources (\"they weren’t there\").",
+            "examiner_tip": "Q3(d) Verdict (16m + 4 SPaG): Anchor your answer on clear criteria (what makes an event more significant—escalation into terror/mass arrests vs normalising legal exclusion), evaluate BOTH interpretations with precise 1933–39 context, and briefly note HOW each historian conveys their view (tone/emphasis).",
             "scaffolding": {
               "acronym": "AO4 Evaluative Verdict: Weigh Both Views + Own Knowledge + Criteria (25 mins)",
               "button_label": "Writing Frame & Word Bank",
@@ -32337,33 +32782,34 @@ const unitData = {
                 "Reached a sustained, criteria-led overall judgement with accurate specialist terminology (4/4 SPaG)."
               ]
             },
-            "model": "<p>I agree with Interpretation 2 only to a limited extent: while it rightly demolishes Nazi propaganda claiming spontaneous public fury and notes genuine shock among many bystanders, Interpretation 1 better explains the pogrom's top-down purpose, and fear was not the sole reason Germans complied.</p><p>Interpretation 2 has real merit in showing that many ordinary Germans did not cheer the November violence. The historian rightly observes that Nazi newspapers faked \"a spontaneous outburst of public anger\", whereas \"many ordinary Germans watched the destruction with deep alarm, concern, and disapproval.\" Contextual knowledge confirms conservative citizens disliked open street lawlessness, and anyone helping Jewish neighbours risked Gestapo arrest and indefinite <em>Schutzhaft</em> in concentration camps. However, claiming Germans stayed silent \"solely out of terror of the Gestapo\" overstates public innocence: five years of state anti-Semitism—from the April 1933 boycott and 1935 Nuremberg Laws stripping citizenship to school racial indoctrination—had normalised exclusion, while many opportunistic Germans joined looting or bought confiscated Jewish businesses cheaply under compulsory 'Aryanisation'. The interpretation conveys exculpatory sympathy through sweeping, absolute wording — \"completely silent\" and \"solely out of terror\" — focused on intimidation; Source C documents gangs destroying property across Frankfurt unchecked.</p><p>By contrast, Interpretation 1 gives the decisive explanation of how and why <em>Kristallnacht</em> occurred. The historian in Interpretation 1 demonstrates it was \"a highly coordinated, systematic operation planned and executed entirely from above by Joseph Goebbels and the paramilitary SA\" to force economic isolation and emigration. From my own knowledge, exploiting Herschel Grynszpan's shooting of a Paris diplomat, Goebbels unleashed plainclothes SA and SS mobs on 9–10 November 1938 while Heydrich ordered police not to intervene. Stormtroopers smashed 7,500 Jewish shops, burned over 1,000 synagogues, murdered 91 Jews, and interned 30,000 Jewish men in Dachau, Buchenwald, and Sachsenhausen. Immediately afterward, Hermann Göring seized insurance payouts, levied a one-billion-mark fine, expelled Jewish children from state schools, and enforced 'Aryanisation', pushing roughly half of Germany's 500,000 Jews abroad penniless via Heydrich's Reich Office for Jewish Emigration. The interpretation conveys state culpability clearly through precise, clinical terms — \"highly coordinated, systematic operation\" and \"strict central directives\".</p><p>Overall, while Interpretation 2 exposes Nazi lies about popular fury and highlights real Gestapo fear, Interpretation 1 is stronger overall: <em>Kristallnacht</em> was fundamentally a top-down state assault aimed at forced emigration, enabled by both fear and growing public indifference.</p>",
+            "model": "<p>I agree with Interpretation 2 only to a limited extent. Legal exclusion between 1933 and 1935 was clearly essential in removing Jewish Germans from public life, yet Interpretation 1 makes a stronger overall case that Kristallnacht in November 1938 marked the more significant turning point because it crossed irreversibly from discrimination into state-directed terror, mass imprisonment, and forced economic destruction.</p><p>Interpretation 2 has real strength in highlighting how early laws prepared the ground. The historian uses measured, step-by-step phrasing such as “gradual legal persecution” and “normalised persecution years before November 1938” to emphasise continuity. Contextual knowledge strongly supports this view: the April 1933 shop boycott, the Civil Service Law dismissing Jewish teachers, doctors, and lawyers, and the September 1935 Nuremberg Laws in Source C stripped Jewish Germans of citizenship, voting rights, and the freedom to marry non-Jews. From 1933 onward, racial biology lessons in schools and antisemitic propaganda in Der Stürmer trained ordinary Germans to treat Jewish neighbours as outsiders. Without that legal and social isolation, the regime would have struggled to launch open street violence with minimal public resistance.</p><p>However, Interpretation 1 is more convincing on why November 1938 fundamentally changed the scale and nature of persecution. Its emphatic, urgent language—“decisive turning point” and “nationwide physical terror”—signals a qualitative leap beyond statutes. Driven by Goebbels and organised via Heydrich’s secret teleprinter order of 10 November 1938 in Source B, SA and SS squads destroyed over 1,000 synagogues and 7,500 Jewish businesses, murdered 91 Jews, and sent 30,000 Jewish men to Dachau, Buchenwald, and Sachsenhausen. Equally vital, Göring’s subsequent one-billion-mark fine, insurance confiscations, and forced Aryanisation wiped out Jewish livelihoods altogether, accelerating mass emigration so that over half of Germany’s Jewish population had fled by 1939. Earlier laws gradually excluded Jewish citizens from citizenship and public employment, whereas November 1938 used open brutality and camps to drive them out completely.</p><p>Overall, judging significance by both the sudden escalation in physical violence and the irreversible impact on daily survival, I agree with Interpretation 2 only partially. The 1933–1935 laws built the machinery of exclusion, but Interpretation 1 rightly identifies Kristallnacht as the decisive turning point that pushed Nazi persecution from legal isolation into coordinated terror and destruction.</p>",
             "model_tiers": {
               "tier_4m": {
-                "title": "4/16 Basic Description",
+                "title": "4/16 Simple View",
                 "score": "4 / 16 Marks",
-                "level": "Level 1 Top / Level 2 Bottom (Basic Description)",
-                "text": "<p>Interpretation 2 argues that although Nazi newspapers claimed Kristallnacht was a spontaneous outburst of public anger, many ordinary Germans watched with deep alarm and disapproval and only stayed silent out of fear of the Gestapo and immediate arrest. On the other hand, Interpretation 1 focuses on how Kristallnacht was not an unplanned riot at all, but a systematic operation planned from above by Joseph Goebbels and the SA, with police and fire brigades protecting non-Jewish property and the Gestapo making mass arrests to force Jewish emigration.</p>",
-                "verdict": "AO4 Level 1 (4 marks) • SPaG Threshold (1 mark). Simple paraphrase of both extracts with minimal own knowledge and no evaluative judgement."
+                "level": "Level 1 Top (Simple Agreement / Description)",
+                "text": "<p>I agree with Interpretation 2 because the Nazis persecuted Jews before 1938. The Nuremberg Laws of 1935 took away their citizenship and stopped them marrying non-Jews. However, Interpretation 1 is also right that Kristallnacht in 1938 was very bad because Nazis burned synagogues, smashed shops, killed 91 Jews, and sent 30,000 men to prison camps. Therefore both events were important for hurting Jewish people in Germany.</p>",
+                "verdict": "AO4 (4 marks). Simple agreement with limited factual support and no developed evaluation."
               },
               "tier_8m": {
-                "title": "8/16 Two-Sided Account",
+                "title": "8/16 Balanced Context",
                 "score": "8 / 16 Marks",
-                "level": "Level 2 Top / Level 3 Bottom (Two-Sided Contextual Account)",
-                "text": "<p>On the one hand, Interpretation 2 is partly convincing because <em>Kristallnacht</em> was certainly not a spontaneous public uprising, and many ordinary Germans were shocked by burning synagogues and smashed glass while fearing Gestapo arrest if they protested. From my own knowledge, by 1938 Himmler's SS and Gestapo used indefinite protective custody in camps like Dachau, Buchenwald, and Sachsenhausen, silencing open dissent. However, fear alone ignores how five years of Nazi propaganda, the 1935 Nuremberg Laws, and greed led other citizens to stay indifferent or profit from cheap 'Aryanised' Jewish shops.</p><p>On the other hand, Interpretation 1 accurately explains how the pogrom worked in practice. After Herschel Grynszpan shot a German diplomat in Paris, Joseph Goebbels unleashed plainclothes SA and SS squads on 9–10 November 1938 while Heydrich ordered police not to stop rioters. Over 1,000 synagogues burned, 7,500 shops were smashed, 91 Jews were murdered, and 30,000 Jewish men were deported to concentration camps, followed by Göring's one-billion-mark fine and Heydrich's Reich Office for Jewish Emigration forcing half of Germany's 500,000 Jews to flee. Overall, I only partly agree with Interpretation 2 because top-down state planning and bystander complicity mattered alongside Gestapo fear.</p>",
-                "verdict": "AO4 Level 2/3 (8 marks) • SPaG Intermediate (2 marks). Evaluates both interpretations with accurate contextual facts, though analysis of how authorial language conveys the views (\"solely out of terror\") is not developed."
+                "level": "Level 2/3 Borderline (Two Sides, Thin Judgement)",
+                "text": "<p>I partly agree with Interpretation 2 because the Nazis passed harsh laws against Jewish people several years before Kristallnacht. In April 1933 SA men boycotted Jewish shops, and the Civil Service Law pushed Jewish teachers and lawyers out of their jobs. In September 1935 the Nuremberg Laws stripped Jewish Germans of citizenship, removed their right to vote, and banned marriage with non-Jewish Germans. Schools also taught racial ideas so children grew up accepting discrimination as normal. This backs up Interpretation 2’s view that persecution was built gradually through everyday law.</p><p>On the other hand, Interpretation 1 shows why Kristallnacht in November 1938 was still a major turning point. It was the first nationwide attack involving extreme physical terror, organised by Goebbels and Heydrich. More than 1,000 synagogues and 7,500 businesses were smashed or burned, 91 Jews were murdered, and 30,000 Jewish men were arrested and sent to Dachau, Buchenwald, and Sachsenhausen. Afterwards, Jewish communities were fined one billion marks and forced to hand over remaining businesses, which drove far more Jews to emigrate before war began.</p><p>In conclusion, both interpretations are useful because early laws took away Jewish rights, while Kristallnacht brought widespread violence and forced Jews out of the German economy.</p>",
+                "verdict": "AO4 (8 marks). Accurate own knowledge on both periods, but lacks sustained criteria and analysis of how each historian conveys their view."
               },
               "tier_16m": {
-                "title": "16/16 Grade 9 Exam ★",
-                "score": "16 / 16 Marks",
-                "level": "Level 4 Top (Pearson Exam Standard)",
+                "title": "16/16 + 4 SPaG Grade 9 ★",
+                "score": "16 / 16 Marks (+4 SPaG)",
+                "level": "Level 4 Top (Pearson Benchmark)",
                 "badge": "Edexcel Benchmark",
-                "text": "<p>I agree with Interpretation 2 only to a limited extent: while it rightly demolishes Nazi propaganda claiming spontaneous public fury and notes genuine shock among many bystanders, Interpretation 1 better explains the pogrom's top-down purpose, and fear was not the sole reason Germans complied.</p><p>Interpretation 2 has real merit in showing that many ordinary Germans did not cheer the November violence. The historian rightly observes that Nazi newspapers faked \"a spontaneous outburst of public anger\", whereas \"many ordinary Germans watched the destruction with deep alarm, concern, and disapproval.\" Contextual knowledge confirms conservative citizens disliked open street lawlessness, and anyone helping Jewish neighbours risked Gestapo arrest and indefinite <em>Schutzhaft</em> in concentration camps. However, claiming Germans stayed silent \"solely out of terror of the Gestapo\" overstates public innocence: five years of state anti-Semitism—from the April 1933 boycott and 1935 Nuremberg Laws stripping citizenship to school racial indoctrination—had normalised exclusion, while many opportunistic Germans joined looting or bought confiscated Jewish businesses cheaply under compulsory 'Aryanisation'. The interpretation conveys exculpatory sympathy through sweeping, absolute wording — \"completely silent\" and \"solely out of terror\" — focused on intimidation; Source C documents gangs destroying property across Frankfurt unchecked.</p><p>By contrast, Interpretation 1 gives the decisive explanation of how and why <em>Kristallnacht</em> occurred. The historian in Interpretation 1 demonstrates it was \"a highly coordinated, systematic operation planned and executed entirely from above by Joseph Goebbels and the paramilitary SA\" to force economic isolation and emigration. From my own knowledge, exploiting Herschel Grynszpan's shooting of a Paris diplomat, Goebbels unleashed plainclothes SA and SS mobs on 9–10 November 1938 while Heydrich ordered police not to intervene. Stormtroopers smashed 7,500 Jewish shops, burned over 1,000 synagogues, murdered 91 Jews, and interned 30,000 Jewish men in Dachau, Buchenwald, and Sachsenhausen. Immediately afterward, Hermann Göring seized insurance payouts, levied a one-billion-mark fine, expelled Jewish children from state schools, and enforced 'Aryanisation', pushing roughly half of Germany's 500,000 Jews abroad penniless via Heydrich's Reich Office for Jewish Emigration. The interpretation conveys state culpability clearly through precise, clinical terms — \"highly coordinated, systematic operation\" and \"strict central directives\".</p><p>Overall, while Interpretation 2 exposes Nazi lies about popular fury and highlights real Gestapo fear, Interpretation 1 is stronger overall: <em>Kristallnacht</em> was fundamentally a top-down state assault aimed at forced emigration, enabled by both fear and growing public indifference.</p>",
-                "verdict": "AO4 Level 4 (16 marks) • SPaG High (4 marks). Penetrating critique of the historian's qualifier \"solely\", balanced against Interpretation 1's top-down model with verbatim quotes, November 1938 precision, and analysis of authorial phrasing."
+                "text": "<p>I agree with Interpretation 2 only to a limited extent. Legal exclusion between 1933 and 1935 was clearly essential in removing Jewish Germans from public life, yet Interpretation 1 makes a stronger overall case that Kristallnacht in November 1938 marked the more significant turning point because it crossed irreversibly from discrimination into state-directed terror, mass imprisonment, and forced economic destruction.</p><p>Interpretation 2 has real strength in highlighting how early laws prepared the ground. The historian uses measured, step-by-step phrasing such as “gradual legal persecution” and “normalised persecution years before November 1938” to emphasise continuity. Contextual knowledge strongly supports this view: the April 1933 shop boycott, the Civil Service Law dismissing Jewish teachers, doctors, and lawyers, and the September 1935 Nuremberg Laws in Source C stripped Jewish Germans of citizenship, voting rights, and the freedom to marry non-Jews. From 1933 onward, racial biology lessons in schools and antisemitic propaganda in Der Stürmer trained ordinary Germans to treat Jewish neighbours as outsiders. Without that legal and social isolation, the regime would have struggled to launch open street violence with minimal public resistance.</p><p>However, Interpretation 1 is more convincing on why November 1938 fundamentally changed the scale and nature of persecution. Its emphatic, urgent language—“decisive turning point” and “nationwide physical terror”—signals a qualitative leap beyond statutes. Driven by Goebbels and organised via Heydrich’s secret teleprinter order of 10 November 1938 in Source B, SA and SS squads destroyed over 1,000 synagogues and 7,500 Jewish businesses, murdered 91 Jews, and sent 30,000 Jewish men to Dachau, Buchenwald, and Sachsenhausen. Equally vital, Göring’s subsequent one-billion-mark fine, insurance confiscations, and forced Aryanisation wiped out Jewish livelihoods altogether, accelerating mass emigration so that over half of Germany’s Jewish population had fled by 1939. Earlier laws gradually excluded Jewish citizens from citizenship and public employment, whereas November 1938 used open brutality and camps to drive them out completely.</p><p>Overall, judging significance by both the sudden escalation in physical violence and the irreversible impact on daily survival, I agree with Interpretation 2 only partially. The 1933–1935 laws built the machinery of exclusion, but Interpretation 1 rightly identifies Kristallnacht as the decisive turning point that pushed Nazi persecution from legal isolation into coordinated terror and destruction.</p>",
+                "verdict": "AO4 (16 marks + 4 SPaG). Sustained criteria-led verdict evaluating both interpretations with precise 1933–39 knowledge and explicit awareness of each historian’s tone and emphasis."
               }
             },
             "spag": 4,
-            "spag_marks": 4
+            "spag_marks": 4,
+            "workbook_badge": "In Printed Workbook • Page 11 (Q3d Micro-Lab)"
           }
         ],
         "stimulus": [
@@ -32798,7 +33244,7 @@ const unitData = {
           "question_type": "Source Inference",
           "model_answer": "Calling an organised boycott \"Defend yourselves!\" inverted reality, casting powerful uniformed stormtroopers as victims protecting Germans from Jewish shopkeepers. Staging calm daytime pickets in busy city centres tested public reaction while visibly warning shoppers not to enter Jewish businesses.",
           "teacher_notes": {
-            "source_context": "Photographed in Berlin on Saturday 1 April 1933—two months after Hitler’s appointment as Chancellor—as uniformed Sturmabteilung (SA) pickets posted placards across the shopfronts of Jewish-owned businesses. **Hinge Question:** Why did the April 1933 boycott end after a single day—and what did that tactical retreat teach the Nazi leadership about persecuting Jews step by step?",
+            "source_context": "Photographed in Berlin on Saturday 1 April 1933—two months after Hitler’s appointment as Chancellor—as uniformed Sturmabteilung (SA) pickets posted placards across the shopfronts of Jewish-owned businesses. **Class Discussion:** Why did the April 1933 boycott end after a single day—and what did that tactical retreat teach the Nazi leadership about persecuting Jews step by step?",
             "hinge_question": "Why did the April 1933 boycott end after a single day—and what did that tactical retreat teach the Nazi leadership about persecuting Jews step by step?"
           },
           "question": "Look closely at the 1 April 1933 photograph in Source A — four uniformed SA stormtroopers standing calmly outside Berlin's 'N. ISRAEL' department store holding placards reading 'Deutsche! Wehrt Euch! Kauft nicht bei Juden!' ('Germans! Defend yourselves! Don't buy from Jews!'). Why did Nazi propaganda frame armed shopfront intimidation as 'self-defence'?",
@@ -32824,7 +33270,7 @@ const unitData = {
           "question_type": "Propaganda & Motive",
           "model_answer": "Presenting racial prejudice as objective biology trained schoolchildren to view persecution not as cruel politics, but as inevitable natural self-defence like weeding a field. Comparing minorities to choking weeds deliberately dehumanised Jewish Germans long before wartime mass murder began.",
           "teacher_notes": {
-            "source_context": "From 1933, the German education system was nazified to indoctrinate children in Social Darwinism, racial hierarchy, anti-Semitism, and the necessity of preserving \"Aryan blood purity\". **Hinge Question:** Why was teaching pseudo-scientific racial theory inside compulsory school biology lessons even more dangerous for the future than violent SA street speeches?",
+            "source_context": "From 1933, the German education system was nazified to indoctrinate children in Social Darwinism, racial hierarchy, anti-Semitism, and the necessity of preserving \"Aryan blood purity\". **Class Discussion:** Why was teaching pseudo-scientific racial theory inside compulsory school biology lessons even more dangerous for the future than violent SA street speeches?",
             "hinge_question": "Why was teaching pseudo-scientific racial theory inside compulsory school biology lessons even more dangerous for the future than violent SA street speeches?"
           },
           "text": "Nature is governed by the eternal iron law of the struggle for survival. Just as weeds choke healthy crops if left unchecked, so the intermingling of foreign, inferior blood destroys the cultural and creative vitality of the Nordic master race. The biological health of the German Volk can be preserved only through strict racial segregation and the rigorous elimination of hereditary defects. Every pupil must understand that blood purity is the foundation of our national existence.",
@@ -32853,7 +33299,7 @@ const unitData = {
           "question_type": "Change & Continuity",
           "model_answer": "Replacing sporadic SA street harassment with formal national statutes stripped Jewish Germans permanently of voting rights, passports, and legal equality overnight. Turning antisemitism into coded bureaucratic law forced courts, police, and civil registries to enforce exclusion systematically alongside marriage bans.",
           "teacher_notes": {
-            "source_context": "Printed chart circulating in Nazi Germany after the Reichstag convened at the annual Nazi Party Rally in Nuremberg on 15 September 1935 to enact the Reich Citizenship Law and the Law for the Protection of German Blood and German Honour. **Hinge Question:** How did the accompanying Nuremberg laws define who counted as \"Jewish\" in Nazi Germany—proving persecution was racial rather than religious?",
+            "source_context": "Printed chart circulating in Nazi Germany after the Reichstag convened at the annual Nazi Party Rally in Nuremberg on 15 September 1935 to enact the Reich Citizenship Law and the Law for the Protection of German Blood and German Honour. **Class Discussion:** How did the accompanying Nuremberg laws define who counted as \"Jewish\" in Nazi Germany—proving persecution was racial rather than religious?",
             "hinge_question": "How did the accompanying Nuremberg laws define who counted as \"Jewish\" in Nazi Germany—proving persecution was racial rather than religious?"
           },
           "question": "Read the 15 September 1935 Reich Citizenship Law (Source C), restricting full Reich citizenship exclusively to subjects of 'German or kindred blood' and declaring a Jew 'cannot be a citizen of the Reich'. How did the Nuremberg Laws mark a decisive shift from 1933 street boycotts?",
@@ -32881,7 +33327,7 @@ const unitData = {
           "question_type": "Cross-Referencing",
           "model_answer": "Sending timed nationwide orders at 1:20 AM instructing police to stand back from arson, protect non-Jewish property, and prepare mass arrests of healthy Jewish men proves Kristallnacht was a centrally coordinated state terror operation. Cross-referencing Heydrich’s secret telex against Nazi press reports destroys the myth of spontaneous mob fury.",
           "teacher_notes": {
-            "source_context": "Dispatched in the early morning hours as synagogues were torched, Heydrich's explicit orders reveal that the pogrom was a centrally orchestrated state terror operation coordinated with police and concentration camps. **Hinge Question:** Why did Reinhard Heydrich order SS and police units to protect neighbouring \"German\" shops and homes while synagogues burned beside them?",
+            "source_context": "Dispatched in the early morning hours as synagogues were torched, Heydrich's explicit orders reveal that the pogrom was a centrally orchestrated state terror operation coordinated with police and concentration camps. **Class Discussion:** Why did Reinhard Heydrich order SS and police units to protect neighbouring \"German\" shops and homes while synagogues burned beside them?",
             "hinge_question": "Why did Reinhard Heydrich order SS and police units to protect neighbouring \"German\" shops and homes while synagogues burned beside them?"
           },
           "question": "Compare Reinhard Heydrich’s secret 1:20 AM telex on 10 November 1938 (Source D) — ordering police not to stop synagogues burning unless fire threatened 'neighbouring German buildings' — with Goebbels’s public claim that Kristallnacht was a spontaneous outburst of public anger. What specific orders inside this telex expose that lie?",
@@ -32909,7 +33355,7 @@ const unitData = {
           "question_type": "Reliability & Provenance",
           "model_answer": "Reporting privately to London on the scene just a day after the pogrom, the British Consul had zero Nazi propaganda motive and corroborated Heydrich’s orders by spotting party direction behind the gangs. Recording shocked civilian silence alongside organised arson provides candid contemporary testimony without hindsight distortion.",
           "teacher_notes": {
-            "source_context": "Written within 24 hours of the violence by a seasoned British diplomat on the scene in Frankfurt, this confidential cable provided the British government with an uncensored assessment of the violence and civilian reaction. **Hinge Question:** Why did Kristallnacht—followed by a one-billion-mark fine on Germany’s Jewish community—convince most remaining Jews that survival inside Germany was no longer possible?",
+            "source_context": "Written within 24 hours of the violence by a seasoned British diplomat on the scene in Frankfurt, this confidential cable provided the British government with an uncensored assessment of the violence and civilian reaction. **Class Discussion:** Why did Kristallnacht—followed by a one-billion-mark fine on Germany’s Jewish community—convince most remaining Jews that survival inside Germany was no longer possible?",
             "hinge_question": "Why did Kristallnacht—followed by a one-billion-mark fine on Germany’s Jewish community—convince most remaining Jews that survival inside Germany was no longer possible?"
           },
           "question": "Read the British Consul-General's confidential Frankfurt dispatch written on 11 November 1938 (Source E), describing gangs with iron bars 'clearly directed by party leaders' smashing shopfronts while streets burned. Why is a confidential foreign diplomat’s eyewitness cable within 24 hours unusually trustworthy evidence of both the violence and German civilian reactions?",

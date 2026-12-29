@@ -480,17 +480,20 @@ function seoCoursePagesPlugin() {
             : `${SITE_ORIGIN}${rawLessonHero.startsWith('/') ? '' : '/'}${rawLessonHero}`;
 
           const titleCandidate1 = `${cleanLessonTitle} | Free ${compactStageLabel} Notes & Quiz | HistoryStep`;
-          const titleCandidate2 = `${cleanLessonTitle} | ${compactStageLabel} Revision | HistoryStep`;
+          const titleCandidate2 = `${cleanLessonTitle} | ${compactStageLabel} Notes & Audio | HistoryStep`;
+          const titleCandidate3 = `${cleanLessonTitle} | ${compactStageLabel} | HistoryStep`;
           let lessonSeoTitle = titleCandidate1;
-          if (titleCandidate1.length > 68) {
-            if (titleCandidate2.length <= 68) {
+          if (titleCandidate1.length > 62) {
+            if (titleCandidate2.length <= 62) {
               lessonSeoTitle = titleCandidate2;
+            } else if (titleCandidate3.length <= 62) {
+              lessonSeoTitle = titleCandidate3;
             } else {
               const suffix = ` | ${compactStageLabel} | HistoryStep`;
-              const maxTopicLen = Math.max(20, 66 - suffix.length);
+              const maxTopicLen = Math.max(18, 62 - suffix.length);
               const slice = cleanLessonTitle.slice(0, maxTopicLen);
               const lastSpace = slice.lastIndexOf(' ');
-              let trimmedTopic = lastSpace > 15 ? slice.slice(0, lastSpace) : slice;
+              let trimmedTopic = lastSpace > 14 ? slice.slice(0, lastSpace) : slice;
               let prevTopic = '';
               while (trimmedTopic !== prevTopic) {
                 prevTopic = trimmedTopic;
@@ -503,16 +506,30 @@ function seoCoursePagesPlugin() {
             }
           }
 
-          const rawMetaDesc = enquiryQ
-            ? `Free ${compactStageLabel} revision: ${enquiryQ} Studio audio, primary sources, model answers & quiz — ${shortCourseTitle}.`
-            : `Free ${compactStageLabel} revision for ${cleanLessonTitle}: notes, studio audio, primary sources, model answers & retrieval quiz.`;
-          const lessonMetaDesc =
-            rawMetaDesc.length > 158
-              ? `${rawMetaDesc
-                  .slice(0, 155)
-                  .replace(/\s+\S*$/, '')
-                  .replace(/[,:;\-–—\s]+$/, '')}...`
-              : rawMetaDesc;
+          const ctaTail = 'Notes, studio audio, primary sources & quiz.';
+          let lessonMetaDesc = '';
+          if (enquiryQ) {
+            const full = `Free ${compactStageLabel} revision: ${enquiryQ} ${ctaTail} (${shortCourseTitle})`;
+            const medium = `Free ${compactStageLabel} revision: ${enquiryQ} ${ctaTail}`;
+            if (full.length <= 158) {
+              lessonMetaDesc = full;
+            } else if (medium.length <= 158) {
+              lessonMetaDesc = medium;
+            } else {
+              const prefix = `Free ${compactStageLabel} notes on ${cleanLessonTitle}: `;
+              const fallback = `${prefix}${ctaTail}`;
+              lessonMetaDesc =
+                fallback.length <= 158
+                  ? fallback
+                  : `Free ${compactStageLabel} revision: ${cleanLessonTitle.slice(0, Math.max(24, 154 - compactStageLabel.length - ctaTail.length - 25)).replace(/\s+\S*$/, '').replace(/[,:;\-–—\s]+$/, '')}. ${ctaTail}`;
+            }
+          } else {
+            const base = `Free ${compactStageLabel} revision for ${cleanLessonTitle}: ${ctaTail}`;
+            lessonMetaDesc =
+              base.length <= 158
+                ? base
+                : `Free ${compactStageLabel} revision: ${cleanLessonTitle.slice(0, Math.max(24, 154 - compactStageLabel.length - ctaTail.length - 25)).replace(/\s+\S*$/, '').replace(/[,:;\-–—\s]+$/, '')}. ${ctaTail}`;
+          }
 
           const lessonSchemaGraph = [
             {

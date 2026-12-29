@@ -1229,14 +1229,15 @@ export async function renderResearchLabsGallery(options = {}) {
       `
         : isEscapeTab
           ? `
-        <div class="hh-rlab-escape-beta-notice" role="note">
-          <i class="fa-solid fa-flask-vial" aria-hidden="true"></i>
+        <div class="hh-rlab-escape-graduated" role="note" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;background:#ecfdf5;border:1.5px solid #10b981;border-radius:12px;padding:14px 16px;margin-bottom:14px;color:#064e3b;">
           <div>
-            <strong>In Testing · Research Labs Prototype:</strong>
-            Our History Escape Rooms are currently experimental and still being refined — they aren&rsquo;t quite ready for the main curriculum yet. Try any room below and tap <strong>Rate Prototype</strong> inside the room to tell us what needs improving.
+            <strong><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Graduated from Research Labs!</strong>
+            History Escape Rooms &amp; Archival Labs now have their own dedicated hub with Easy Read, hints, and full revision unit links.
           </div>
+          <button type="button" class="hh-rlab-launch-btn" data-rlab-open-escape-hub="1">
+            Open Escape Rooms Hub <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </button>
         </div>
-        ${testingCalloutHtml}
       `
         : testingCalloutHtml;
 
@@ -1521,15 +1522,8 @@ export async function renderResearchLabsGallery(options = {}) {
       }
       if (lab.tabId === 'escape') {
         return `
-          ${
-            featuredEscapeItem
-              ? `<button type="button" class="hh-rlab-launch-btn" data-rlab-launch-proto="${escHtml(featuredEscapeItem.id)}" data-rlab-proto-unit="${escHtml(featuredEscapeItem.defaultUnitId)}">
-                   Try ${escHtml(featuredEscapeItem.shortTitle)} <i class="fa-solid fa-play" aria-hidden="true"></i>
-                 </button>`
-              : ''
-          }
-          <button type="button" class="hh-rlab-btn-secondary" data-rlab-switch-tab="escape">
-            All ${escapeRoomsList.length} Rooms
+          <button type="button" class="hh-rlab-launch-btn" data-rlab-open-escape-hub="1">
+            Open Escape Rooms <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
           </button>
         `;
       }
@@ -2046,6 +2040,14 @@ export async function renderResearchLabsGallery(options = {}) {
     container.querySelectorAll('[data-rlab-tab]').forEach((btn) => {
       btn.addEventListener('click', () => switchToLabTab(btn.dataset.rlabTab));
     });
+    container.querySelectorAll('[data-rlab-open-escape-hub]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (typeof window.switchView === 'function') {
+          window.switchView('escape-rooms', null, false);
+        }
+      });
+    });
+
     container.querySelectorAll('[data-rlab-switch-tab]').forEach((btn) => {
       btn.addEventListener('click', () => {
         switchToLabTab(btn.dataset.rlabSwitchTab);

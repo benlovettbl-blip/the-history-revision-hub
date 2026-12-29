@@ -47,7 +47,7 @@
           "step": 3,
           "title": "Character in the Sources: Charm, Humour and Courage",
           "question": "Which three character traits of Cleopatra stand out across ancient sources?",
-          "digest": "Because no memoir by Cleopatra survives, her character as depicted in the sources comes mainly from later Greek and Roman men alongside her coins. Yet Plutarch insists her charm rested not on incomparable beauty, but on…"
+          "digest": "Because no memoir by Cleopatra survives, her character as depicted in the sources comes mainly from later writers. Alongside her coins stands the British Museum portrait head of her as a young woman. Writing as a Greek…"
         },
         {
           "step": 4,
@@ -126,14 +126,14 @@
         {
           "id": "ep_1",
           "tariff": "5 marks",
-          "prompt": "(a) In what year did Ptolemy XII Auletes die, leaving Egypt to Cleopatra VII and Ptolemy XIII? (b) Name two of the three powerful palace regents who guided young Ptolemy XIII against Cleopatra. (c) Give two ways in which Pothinus insulted Julius Caesar and…",
+          "prompt": "(a) In what year did Ptolemy XII Auletes die, leaving Egypt to Cleopatra VII and Ptolemy XIII? (b) Name two of the three powerful palace regents who guided young Ptolemy XIII against Cleopatra. (c) Give two ways in which Ptolemy XIII's chief minister insulted…",
           "stimulus": []
         }
       ],
       "stages": [
         {
           "step": 1,
-          "title": "Spring 51 BC: Death of Ptolemy XII and First Years as Queen",
+          "title": "Ptolemy XII’s Will & First Years as Queen",
           "question": "How did Cleopatra sideline young Ptolemy XIII right after 51 BC?",
           "digest": "In spring 51 BC, the death of Ptolemy XII handed a debt-ridden kingdom to eighteen-year-old Cleopatra and her ten-year-old brother, Ptolemy XIII. Before dying, Auletes sent a sealed copy of his royal will to Rome,…"
         },
@@ -226,7 +226,7 @@
         {
           "id": "ep_1",
           "tariff": "5 marks",
-          "prompt": "(a) Name the Sicilian friend who carried Cleopatra into Alexandria’s palace to meet Julius Caesar. (b) Name the island returned to Ptolemaic control by Julius Caesar in 48–47 BC. (c) Identify three events from the Alexandrian War recorded in Plutarch’s Life…",
+          "prompt": "(a) Name the loyal friend who carried Cleopatra into Alexandria’s palace for her initial meeting with Julius Caesar. (b) Name the island returned to Ptolemaic control by Julius Caesar in 48–47 BC. (c) Identify three events from the Alexandrian War recorded in…",
           "stimulus": []
         }
       ],
@@ -251,7 +251,7 @@
         },
         {
           "step": 4,
-          "title": "Spring 47 BC: Co-Rule, Nile Barge and Impact on Both States",
+          "title": "Co-Rule, Three Legions & Nile Barge",
           "question": "How did Cleopatra and Caesar’s partnership affect Egypt and Rome?",
           "digest": "Master of Alexandria, Caesar still refused to annex Egypt as a Roman province. As Cassius Dio explains, Caesar feared Egyptian revolt and a rebellious Roman governor seizing Nile riches. Instead, Cleopatra’s personal…"
         },
@@ -279,7 +279,7 @@
           "letter": "C",
           "title": "Set Source C: Suetonius, Life of Julius Caesar 52 (Nile State Barge & Caesarion Paternity Controversy)",
           "provenance": "Gaius Suetonius Tranquillus (c. AD 120), imperial archivist under Emperor Hadrian.",
-          "summary": "Examiner Gold Dust: Think about Gaius Oppius’ motive! After 44 BC, Oppius backed nineteen-year-old Octavian as Caesar’s adopted son—so Oppius HAD to publish a book denying that Cleopatra’s biological son Caesarion was…"
+          "summary": "Suetonius Note (June 2022 Passage B): Later in this same chapter, Suetonius quotes harsh political jokes such as Curio’s and Naso’s insults about Caesar’s eastern affairs—showing how hostile Republican wit attacked…"
         }
       ],
       "vocab": [
@@ -326,7 +326,7 @@
         {
           "id": "ep_1",
           "tariff": "5 marks",
-          "prompt": "(a) Which Egyptian patron goddess did Cleopatra promote by styling herself 'New Isis'? (b) Name the Upper Egyptian temple complex where monumental reliefs depict Cleopatra VII standing behind Caesarion. (c) Identify three visual symbols used on Cleopatra’s…",
+          "prompt": "(a) Which Egyptian patron goddess did Cleopatra promote by styling herself 'New Isis'? (b) Name the Egyptian temple site where monumental reliefs depict Cleopatra VII standing behind Caesarion. (c) Identify three visual symbols used on Cleopatra’s prescribed…",
           "stimulus": []
         }
       ],
@@ -365,9 +365,9 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Set Source A: Sandstone Relief of Cleopatra VII and Ptolemy XV Caesarion at Dendera (c. 44–35 BC)",
-          "provenance": "Prescribed OCR Set Monument: Exterior south wall of the Temple of Hathor at Dendera, Upper Egypt.",
-          "summary": "Close-up of the prescribed sandstone relief on the south wall of the Temple of Hathor at Dendera: Cleopatra VII stands left in Isis-Hathor crown raising a sistrum behind her son Pharaoh Ptolemy XV Caesarion in the Double Crown offering incense."
+          "title": "Set Source A: Silver Coin of Cleopatra VII with Distinctive Hairstyle and Hooked Nose (Ascalon / BM Type)",
+          "provenance": "Prescribed OCR Set Type: Silver tetradrachm minted at Ascalon (British Museum / Berlin studio type, c. 50/49 or 39 BC).",
+          "summary": "Silver tetradrachm of Cleopatra VII showing her ribbed 'melon' hairstyle drawn into a braided bun, broad Hellenistic royal diadem, pearl necklet, and prominent hooked Ptolemaic nose."
         },
         {
           "letter": "B",
@@ -377,9 +377,9 @@
         },
         {
           "letter": "C",
-          "title": "Set Source C: Silver Coin of Cleopatra VII with Distinctive Hairstyle and Hooked Nose (Ascalon / BM Type)",
-          "provenance": "Prescribed OCR Set Type: Silver tetradrachm minted at Ascalon (British Museum / Berlin studio type, c. 50/49 or 39 BC).",
-          "summary": "Silver tetradrachm of Cleopatra VII showing her ribbed 'melon' hairstyle drawn into a braided bun, broad Hellenistic royal diadem, pearl necklet, and prominent hooked Ptolemaic nose."
+          "title": "Set Source C: Sandstone Relief of Cleopatra VII and Ptolemy XV Caesarion at Dendera (c. 44–35 BC)",
+          "provenance": "Prescribed OCR Set Monument: Exterior south wall of the Temple of Hathor at Dendera, Upper Egypt.",
+          "summary": "Close-up of the prescribed sandstone relief on the south wall of the Temple of Hathor at Dendera: Cleopatra VII stands left in Isis-Hathor crown raising a sistrum behind her son Pharaoh Ptolemy XV Caesarion in the Double Crown offering incense."
         }
       ],
       "vocab": [
@@ -479,7 +479,7 @@
           "letter": "C",
           "title": "Set Source C: Plutarch, Life of Antony 36 (The 37 BC Expansion of Egyptian Territory)",
           "provenance": "Plutarch of Chaeronea (c. AD 110), Life of Antony 36.",
-          "summary": "Read Plutarch’s second sentence carefully! Even Plutarch admits Antony reorganised lots of eastern client rulers—yet Roman prejudice hated seeing rich territories entrusted to an Egyptian queen. Class Discussion: Why…"
+          "summary": "Plutarch Antony 36 Territory Checklist (June 2023 Q12–13): Besides Phoenicia, Coele-Syria, Cyprus, Rough Cilicia, Jericho/Judaea, and Nabataean borderlands, check whether the printed passage also lists Crete, Cyrene, or…"
         }
       ],
       "vocab": [
@@ -520,13 +520,13 @@
         {
           "id": "ep_4",
           "tariff": "10 marks",
-          "prompt": "Explain why Cleopatra’s visit to Rome between 46 and 44 BC provoked such strong hostility among many Romans. [10 marks]",
+          "prompt": "Explain why Cleopatra’s visit to Rome between 46 and 44 BC provoked such strong hostility in Rome. [10 marks]",
           "stimulus": []
         },
         {
           "id": "ep_1",
           "tariff": "5 marks",
-          "prompt": "(a) Where in Rome did Julius Caesar house Cleopatra and her court between 46 and 44 BC? (b) Inside which Roman temple did Julius Caesar place a gilded statue of Cleopatra? (c) Give three details from Cicero’s Letter to Atticus 15.15 explaining why Cicero…",
+          "prompt": "(a) Name the location in Rome where Julius Caesar housed Cleopatra and her court between 46 and 44 BC. (b) Name the Roman temple in which Julius Caesar placed a gilded statue of Cleopatra. (c) Give three details from Cicero’s Letter to Atticus 15.15…",
           "stimulus": []
         }
       ],
@@ -626,7 +626,7 @@
         {
           "id": "ep_1",
           "tariff": "5 marks",
-          "prompt": "(a) Name the three men who formed the Second Triumvirate in November 43 BC. (b) Which Greek god was Mark Antony hailed as when he entered Ephesus in spring 41 BC? (c) Give two details of how Cleopatra staged her arrival on the River Cydnus at Tarsus in…",
+          "prompt": "(a) Name the three Roman leaders who formed the three-man alliance in 43 BC after Caesar's death. (b) Which god was Mark Antony hailed as in the East when he took command there in 41 BC? (c) Give two details of how Cleopatra staged her arrival by river at…",
           "stimulus": []
         }
       ],
@@ -726,7 +726,7 @@
         {
           "id": "ep_1",
           "tariff": "5 marks",
-          "prompt": "(a) Under which autumn 40 BC agreement did Mark Antony marry Octavian’s sister Octavia? (b) Name the twin children of Cleopatra and Mark Antony formally acknowledged at Antioch in 37 BC. (c) Identify two consequences of Mark Antony’s failed 36 BC invasion of…",
+          "prompt": "(a) Under which autumn 40 BC agreement did Mark Antony marry Octavian’s sister Octavia? (b) Name the twin children of Cleopatra and Mark Antony formally acknowledged by Antony in 37 BC. (c) Identify two consequences of Mark Antony’s failed eastern campaign of…",
           "stimulus": []
         }
       ],
@@ -852,7 +852,7 @@
           "step": 4,
           "title": "Summer 32 BC: Defectors and Seizing Antony’s Will",
           "question": "How did Munatius Plancus help Octavian turn Rome against Antony?",
-          "digest": "Even in early 32 BC, around 300 senators and both consuls fled Octavian’s armed intimidation in Italy to join Antony at Ephesus. Senior Roman nobles begged Antony to send Cleopatra home to Egypt. Yet Cleopatra—supplying…"
+          "digest": "Even in early 32 BC, roughly 300 senators and both consuls fled Octavian’s armed intimidation in Italy to join Antony at Ephesus. Senior Roman nobles urged Antony to send Cleopatra home to Egypt so Octavian could not…"
         },
         {
           "step": 5,
@@ -864,7 +864,7 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Set Source A: Plutarch, Life of Antony 54–57 (The Donations of Alexandria, Senate Charges & Divorce of Octavia)",
+          "title": "Set Source A: Plutarch, Life of Antony 53 & 55–57 (Donations of Alexandria, Senate Charges & Divorce of Octavia)",
           "provenance": "Plutarch of Chaeronea (c. AD 110), Life of Antony 54–57. Hub Classroom Classics™ modern-English translation.",
           "summary": "Never forget Plutarch 55 in a 'causes of war' essay! Antony’s four counter-charges against Octavian prove that Octavian was aggressively monopolising the West long before Actium! Class Discussion: Why was Canidius’…"
         },
@@ -925,7 +925,7 @@
         {
           "id": "ep_1",
           "tariff": "5 marks",
-          "prompt": "(a) How many warships and how many talents of silver did Cleopatra contribute to Antony’s war effort at Ephesus in Plutarch’s Life of Antony 56? (b) Name the southern Greek harbour fortress stormed by Marcus Agrippa in early 31 BC to cut Antony’s supply…",
+          "prompt": "(a) How many warships and how many talents of silver did Cleopatra contribute to Antony’s war preparations in Plutarch’s Life of Antony 56? (b) Name the coastal harbour fortress stormed by Agrippa in early 31 BC to cut Antony’s supply lines before Actium. (c)…",
           "stimulus": []
         }
       ],
@@ -940,7 +940,7 @@
           "step": 2,
           "title": "32–31 BC: Assembling Fleets and Armies Across Greece",
           "question": "What hidden weakness undermined Antony’s 500-ship fleet in Greece?",
-          "digest": "Early preparations looked overwhelming on paper for the eastern alliance. Moving through Ephesus, Samos, and Athens to Actium, Mark Antony gathered 500 fighting ships and 100,000 infantry, including 200 warships and…"
+          "digest": "Early preparations looked overwhelming on paper for the eastern alliance. Moving through Ephesus, Samos, and Athens to Actium, Mark Antony gathered 500 fighting ships, 100,000 infantry, and 12,000 cavalry, including 200…"
         },
         {
           "step": 3,
@@ -952,7 +952,7 @@
           "step": 4,
           "title": "Spring 31 BC: Agrippa Storms Methone and Cuts Supplies",
           "question": "How did Admiral Agrippa trap Antony’s forces in spring 31 BC?",
-          "digest": "In early spring 31 BC, Admiral Marcus Agrippa wrecked Antony’s defensive timetable across western Greece. Sailing swiftly south instead of north, Agrippa stormed Methone in the Peloponnese and cut off grain ships from…"
+          "digest": "In early spring 31 BC, Admiral Marcus Agrippa shattered Antony’s defensive timetable across western Greece. Sailing swiftly south instead of north, Agrippa stormed the strategic harbour fortress of Methone in the…"
         },
         {
           "step": 5,
@@ -970,15 +970,15 @@
         },
         {
           "letter": "B",
-          "title": "Set Source B: Plutarch, Life of Antony 62–63 (Undercrewed Ships, Methone & Canidius’ Reversal)",
-          "provenance": "Plutarch of Chaeronea (c. AD 110), Life of Antony 62–63.",
-          "summary": "Spot the contradiction in Plutarch 63! If Cleopatra was ONLY thinking cowardly about flight, why did Antony load sails onto the warships too (Ch. 64)? Modern historians argue BOTH leaders agreed on a strategic naval…"
+          "title": "Set Source B: Velleius Paterculus, Roman History 2.83–84 (Plancus & Dellius Defect; Agrippa’s Naval Blockade)",
+          "provenance": "Velleius Paterculus (AD 30), Roman History 2.83–84.",
+          "summary": "Pair Velleius 2.84 with Plutarch 62–63 in EVERY Actium essay! Velleius names the exact three ports Agrippa seized after Methone—Leucas, Patrae, and Corinth—proving Agrippa strangled Antony’s supply lines long before…"
         },
         {
           "letter": "C",
-          "title": "Set Source C: Velleius Paterculus, Roman History 2.83–84 (Plancus & Dellius Defect; Agrippa’s Naval Blockade)",
-          "provenance": "Velleius Paterculus (AD 30), Roman History 2.83–84.",
-          "summary": "Pair Velleius 2.84 with Plutarch 62–63 in EVERY Actium essay! Velleius names the exact three ports Agrippa seized after Methone—Leucas, Patrae, and Corinth—proving Agrippa strangled Antony’s supply lines long before…"
+          "title": "Set Source C: Plutarch, Life of Antony 62–63 (Undercrewed Ships, Methone & Canidius’ Reversal)",
+          "provenance": "Plutarch of Chaeronea (c. AD 110), Life of Antony 62–63.",
+          "summary": "Spot the contradiction in Plutarch 63! If Cleopatra was ONLY thinking cowardly about flight, why did Antony load sails onto the warships too (Ch. 64)? Modern historians argue BOTH leaders agreed on a strategic naval…"
         }
       ],
       "vocab": [
@@ -1019,13 +1019,13 @@
         {
           "id": "ep_4",
           "tariff": "10 marks",
-          "prompt": "Explain why Octavian and Agrippa defeated Mark Antony and Cleopatra at the Battle of Actium on 2 September 31 BC. [10 marks]",
+          "prompt": "Explain why Octavian and Agrippa defeated Mark Antony and Cleopatra at the Battle of Actium in 31 BC. [10 marks]",
           "stimulus": []
         },
         {
           "id": "ep_1",
           "tariff": "5 marks",
-          "prompt": "(a) On what exact date was the Battle of Actium fought? (b) How many Egyptian warships broke through the battle line with Cleopatra, and what did Antony order loaded onto the ships beforehand in Plutarch 64? (c) Identify two ways in which Virgil’s Aeneid Book…",
+          "prompt": "(a) On what exact date was the Battle of Actium fought? (b) How many Egyptian warships broke through the battle line with Cleopatra, and what did Antony order loaded onto the ships beforehand in Plutarch 64? (c) Identify two ways in which Virgil’s Aeneid…",
           "stimulus": []
         }
       ],
@@ -1119,7 +1119,7 @@
         {
           "id": "ep_4",
           "tariff": "10 marks",
-          "prompt": "Explain why the suicides of Mark Antony and Cleopatra in August 30 BC were so significant for Octavian. [10 marks]",
+          "prompt": "Explain why the suicides of Mark Antony and Cleopatra in 30 BC were so significant for Octavian. [10 marks]",
           "stimulus": []
         },
         {

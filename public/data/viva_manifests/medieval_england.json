@@ -12,13 +12,10 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "me_l1_q2_explain_why",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
-          "prompt": "Explain why William of Normandy achieved victory at the Battle of Hastings in 1066.",
-          "stimulus": [
-            "Norman military tactics, heavy cavalry, and the feigned retreat",
-            "Anglo-Saxon exhaustion and loss of shield-wall discipline"
-          ]
+          "id": "task_1",
+          "tariff": "12 mins",
+          "prompt": "Explain why William of Normandy won the Battle of Hastings in 1066.",
+          "stimulus": []
         }
       ],
       "stages": [
@@ -32,7 +29,7 @@
           "step": 2,
           "title": "The Three Claimants (1066)",
           "question": "Who were the three rival claimants fighting for the English crown?",
-          "digest": "In spring 1066, Halley’s Comet blazed across the night sky like a fiery warning as two foreign rulers challenged King Harold II. Across the Channel, Duke William of Normandy claimed Edward had promised him England in…"
+          "digest": "In spring 1066, Halley’s Comet blazed across the night sky like a fiery omen as two foreign rulers challenged King Harold II. Across the Channel, Duke William of Normandy claimed Edward had promised him England in 1051.…"
         },
         {
           "step": 3,
@@ -56,15 +53,15 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Harold Swearing the Sacred Oath to William (Bayeux Tapestry Scene 23, c. 1070s)",
+          "title": "Source A: Silver Penny of Harold II Godwinson Minted at London (1066)",
           "provenance": "",
-          "summary": "The Bayeux Tapestry: Harold Godwinson touching two reliquaries to swear allegiance to Duke William of Normandy at Bayeux (Musée de la Tapisserie de Bayeux)."
+          "summary": "Obverse of a silver penny of King Harold II (Yorkshire Museum YORYM 2000.1348), proclaiming his sovereign legitimacy as King of the English (PAX reverse)."
         },
         {
           "letter": "B",
-          "title": "Source B: Silver Penny of Harold II Godwinson Minted at London (1066)",
+          "title": "Source B: Harold Swearing the Sacred Oath to William (Bayeux Tapestry Scene 23, c. 1070s)",
           "provenance": "",
-          "summary": "Obverse of a silver penny of King Harold II (Yorkshire Museum YORYM 2000.1348), proclaiming his sovereign legitimacy as King of the English (PAX reverse)."
+          "summary": "The Bayeux Tapestry: Harold Godwinson touching two reliquaries to swear allegiance to Duke William of Normandy at Bayeux (Musée de la Tapisserie de Bayeux)."
         },
         {
           "letter": "C",
@@ -74,9 +71,9 @@
         },
         {
           "letter": "D",
-          "title": "Source D: Duke William Unmasking His Helmet to Rally His Army (Bayeux Tapestry Scene 55, c. 1070s)",
-          "provenance": "",
-          "summary": "Bayeux Tapestry Scene: Duke William pushes back his nasal helmet to reveal his face and rally his cavalry, dispelling rumours of his death while Bishop Odo urges soldiers forward."
+          "title": "Source D (Battlefield Aftermath): William of Malmesbury on Gytha Begging for Harold’s Body (c. 1125)",
+          "provenance": "William of Malmesbury, Gesta Regum Anglorum (c. 1125), trans. J. A. Giles (London: Henry G. Bohn, 1847), p. 277;…",
+          "summary": "“Receiving the fatal arrow from a distance, he yielded to death. One of the soldiers with a sword gashed his thigh, as he lay prostrate; for which shameful and cowardly action, he was branded with ignominy by William, and dismissed from the army. He sent the…"
         },
         {
           "letter": "E",
@@ -111,15 +108,9 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "me_l2_q2_consequence",
-          "tariff": "Short Explanation • One Consequence (1 PEEL Paragraph • 5…",
-          "prompt": "Explain one consequence of the motte-and-bailey blitz for Anglo-Saxon resistance against Norman rule.",
-          "stimulus": []
-        },
-        {
-          "id": "me_l2_q1_features",
-          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences •…",
-          "prompt": "Describe two features of Norman motte-and-bailey castles.",
+          "id": "task_1",
+          "tariff": "12 mins",
+          "prompt": "Compare how castles, the Harrying of the North, and the Domesday Book helped fewer than 10,000 Normans control two million Anglo-Saxons.",
           "stimulus": []
         }
       ],
@@ -140,7 +131,7 @@
           "step": 3,
           "title": "Stone Keeps and Portchester Castle (1070–1100)",
           "question": "Why did the Normans replace wooden forts with giant stone keeps?",
-          "digest": "Early wooden castle fences rotted in damp English rain and burned easily during rebel attacks. Between 1070 and 1100, Norman builders replaced timber forts with giant stone keeps—thick square towers—to project permanent…"
+          "digest": "Early wooden castle fences rotted in damp English rain and burned easily during rebel attacks. Between 1070 and 1100, Norman builders replaced timber watchtowers with massive square stone keeps that withstood fire and…"
         },
         {
           "step": 4,
@@ -152,15 +143,21 @@
           "step": 5,
           "title": "Feudal Hierarchy and Land Dispossession (1086)",
           "question": "What did the Domesday survey show about who owned English land?",
-          "digest": "Beyond taxes, the 1086 Domesday Book proved that English landownership had changed hands completely. Dispossessed Anglo-Saxon thegns, England’s old local landowners, lost their estates. Over eighty percent of farmland…"
+          "digest": "Beyond taxes, the 1086 Domesday Book revealed a sweeping transfer of English landownership. Native Anglo-Saxon thegns lost their estates as over eighty percent of farmland passed to roughly 200 tenants-in-chief loyal to…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: The Great Seal of William the Conqueror: Dual Sovereignty (c. 1070–1080)",
+          "title": "Source A: Motte-and-Bailey Earthwork Plan: Berkhamsted Castle (c. 1066–1070)",
           "provenance": "",
-          "summary": "Wax impression of William I’s Great Seal (British Library), showing him enthroned as King of England on the obverse and mounted as Duke of Normandy on the reverse."
+          "summary": "Earthwork plan and ditch profile of Berkhamsted Castle, Hertfordshire (Historic England / RCHME), founded by William immediately following Hastings to encircle London."
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Chronicle Account): Orderic Vitalis on the Harrying of the North (c. 1115–1141)",
+          "provenance": "Orderic Vitalis, Historia Ecclesiastica (c. 1115–1141), trans. Thomas Forester, Vol. II (London: Henry G. Bohn, 1853),…",
+          "summary": "“I fell on the English of the northern shires like a ravening lion. I commanded their houses and corn, with all their implements and chattels, to be burnt without distinction, and large herds of cattle and beasts of burden to be butchered wherever they were…"
         },
         {
           "letter": "C",
@@ -172,19 +169,13 @@
           "letter": "D",
           "title": "Source D: Great Domesday Book Folio: Survey of the King's Manors (1086)",
           "provenance": "",
-          "summary": "Folio from Great Domesday (The National Archives E 31/2/2), recording landholders, woodland, plough teams, mills, and tax liabilities across the conquered shires."
-        },
-        {
-          "letter": "B",
-          "title": "Source B: Motte-and-Bailey Earthwork Plan: Berkhamsted Castle (c. 1066–1070)",
-          "provenance": "",
-          "summary": "Earthwork plan and ditch profile of Berkhamsted Castle, Hertfordshire (Historic England / RCHME), founded by William immediately following Hastings to encircle London."
+          "summary": "18th-century printed record-type transcript of Great Domesday Book (Surrey entries for Croydon and Cheam, originally The National Archives E 31/2/2), listing Archbishop Lanfranc's hides, ploughs, villeins, church, mill, woodland, and 'T.R.E.' vs 'Modo' tax…"
         },
         {
           "letter": "E",
-          "title": "Source E: St Mary's Norman Church & Roman Outer Bailey: Portchester Castle (c. 1120s)",
-          "provenance": "",
-          "summary": "St Mary’s twelfth-century Norman Priory Church standing inside the Roman outer-bailey walls of Portchester Castle, Hampshire (founded by Henry I c. 1133): Demonstrating how Norman stone castles and Romanesque churches fused military and spiritual authority…"
+          "title": "Source E (Domesday Legal Plea): The Land Rights of Asa of Yorkshire (1086)",
+          "provenance": "The Domesday Book, Yorkshire Folios (1086), trans. William Bawdwen (Doncaster: W. Sheardown, 1809), p. 237; Internet…",
+          "summary": "“[The jurors] affirm that Robert Malet ought to have all the land of Asa, because she held her land separate and free from the power and controul of Bernulf, her husband, even whilst they lived together, so that he could neither grant, sell, nor forfeit it.…"
         }
       ],
       "vocab": [
@@ -213,22 +204,10 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "med_l3_q1_interp_diff",
-          "tariff": "Comparing Interpretations • Contrasting Views (1 Paragraph…",
-          "prompt": "Explain how Interpretations 1 and 2 differ on Thomas Becket’s motives and character.",
-          "stimulus": [
-            "Interpretation 1 • Edward Grim, Eyewitness Monk & Chronicler, Life of St Thomas…",
-            "Interpretation 2 • Historian Frank Barlow, Thomas Becket (1986): “Becket was…"
-          ]
-        },
-        {
-          "id": "med_l3_q2_interp_why",
-          "tariff": "Comparing Interpretations • Why Views Differ (1 Paragraph •…",
-          "prompt": "Suggest one reason why Interpretations 1 and 2 differ on Becket’s clash with King Henry II.",
-          "stimulus": [
-            "Interpretation 1 • Edward Grim, Eyewitness Monk & Chronicler, Life of St Thomas…",
-            "Interpretation 2 • Historian Frank Barlow, Thomas Becket (1986): “Becket was…"
-          ]
+          "id": "task_1",
+          "tariff": "12 mins",
+          "prompt": "What do primary sources from 1162–1250—Edward Grim’s eyewitness record, the Constitutions of Clarendon, and the Harley 5102 murder miniature—reveal about why the clash between Henry II and Becket turned deadly?",
+          "stimulus": []
         }
       ],
       "stages": [
@@ -236,63 +215,63 @@
           "step": 1,
           "title": "Worldly Chancellor to Archbishop (1154–1162)",
           "question": "Why did King Henry II make his close friend Thomas Becket Archbishop?",
-          "digest": "Crowned in 1154, energetic young King Henry II appointed his close hunting friend Thomas Becket as Lord Chancellor, his chief minister. A London merchant’s son, Becket wore fine silk robes, hosted grand feasts, and…"
+          "digest": "In 1154, the energetic young King Henry II appointed his close hunting and drinking friend, Thomas Becket, as Lord Chancellor of England. Wearing fine silk robes, hosting lavish feasts, and enforcing royal orders…"
         },
         {
           "step": 2,
           "title": "Becket’s Metamorphosis and Spiritual Allegiance (1162)",
           "question": "How did Becket change his daily life once he became Archbishop in 1162?",
-          "digest": "Crowned with holy oil as Archbishop in June 1162, Becket stunned the court by resigning the Chancellorship at once. Throwing off his fine silk robes, he secretly wore a scratchy goat hairshirt infested with lice beneath…"
+          "digest": "In June 1162, Becket was consecrated as Archbishop and stunned the king by resigning the Chancellorship at once. Throwing off his fine silk robes, he secretly wore a scratchy goat hairshirt infested with lice beneath…"
         },
         {
           "step": 3,
           "title": "The Constitutions of Clarendon and Criminous Clerks (1164)",
           "question": "Why did King Henry II and Becket clash at Clarendon in 1164?",
-          "digest": "Their quarrel centred on Church courts governed by Catholic Canon Law, the Church’s own legal system. Those courts banned bloodshed and punished serious crimes only with defrocking—stripping a priest of his post—or a…"
+          "digest": "Their quarrel ignited over separate Church courts governed by Canon Law. Those courts forbade shedding blood and punished violent crimes only with defrocking or a pilgrimage. Claiming Benefit of Clergy, literate…"
         },
         {
           "step": 4,
           "title": "Murder in Canterbury Cathedral (1170)",
           "question": "How did Henry’s angry outburst lead to murder in Canterbury Cathedral?",
-          "digest": "Returning from exile in France in December 1170, Becket excommunicated the bishops who had supported King Henry II, expelling them from the Church. Told the news in Normandy, Henry raged, \"What miserable drones and…"
+          "digest": "Returning from six years of exile in France in December 1170, Becket immediately excommunicated the bishops who had backed King Henry II. Told the news at his Christmas court in Normandy, Henry raged: \"What miserable…"
         },
         {
           "step": 5,
           "title": "Barefoot Royal Penance and Papal Compromise (1174)",
           "question": "Why did King Henry II walk barefoot through Canterbury in 1174?",
-          "digest": "Murdering an archbishop inside his own cathedral shocked kings and ordinary believers across Christian Europe. Sick pilgrims soon reported healing miracles at Becket’s bloodstained tomb. Pope Alexander III canonised…"
+          "digest": "Becket’s martyrdom inside his own cathedral horrified Christian Europe. Sick pilgrims soon reported healing miracles at his bloodstained tomb, and Pope Alexander III canonised him as a saint just three years later.…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: The Becket Leaves: Henry II Expelling Becket's Kin into Exile (c. 1220–1240)",
-          "provenance": "",
-          "summary": "Illuminated vellum leaf (British Library Loan MS 88 / MS Add. 59616): King Henry II furiously banishing Becket’s relatives into exile following the breakdown of relations."
-        },
-        {
-          "letter": "B",
-          "title": "Source B: Edward Grim, Life of St Thomas Becket on his Dramatic Metamorphosis (1162)",
+          "title": "Source A: Edward Grim, Life of St Thomas Becket on his Dramatic Metamorphosis (1162)",
           "provenance": "",
           "summary": "Having stripped off the worldly garments of the court, he clothed himself in the hairshirt of a monk, which reached down to his knees... He who had formerly glittered in purple and gold now washed the feet of thirteen poor men daily, feeding them at his own…"
         },
         {
-          "letter": "C",
-          "title": "Source C: The Constitutions of Clarendon (1164): Clause 3 on Criminous Clerks",
+          "letter": "B",
+          "title": "Source B: The Constitutions of Clarendon (1164): Clause 3 on Criminous Clerks",
           "provenance": "",
           "summary": "Clergy accused of any matter, when summoned by the King’s justice, shall come into his court to answer... And if the clerk shall have been convicted, or shall have confessed, the Church ought not to protect him further, but he shall be handed over to the…"
         },
         {
-          "letter": "D",
-          "title": "Source D: The Becket Leaves: Becket Excommunicating Royal Officials (c. 1220–1240)",
+          "letter": "C",
+          "title": "Source C: The Becket Leaves: Becket Excommunicating Royal Officials (c. 1220–1240)",
           "provenance": "",
-          "summary": "Vellum illumination (British Library): Archbishop Thomas Becket at the altar holding a pastoral staff, solemnly pronouncing sentence of excommunication against Henry’s royal ministers."
+          "summary": "Vellum illumination from the Becket Leaves (British Library Loan MS 88): Thomas Becket displays a sealed book beside clerical witnesses (left) while decrees are presented before two crowned kings, Henry II and Young King Henry (right)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: The Murder of Thomas Becket in Canterbury Cathedral (Harley MS 5102, c. 1250)",
+          "provenance": "",
+          "summary": "Martyrdom of Archbishop Thomas Becket in Canterbury Cathedral (Psalter illumination, c. 1220, British Library Harley MS 5102, f. 32): Four mail-clad knights—Reginald FitzUrse, Hugh de Morville, William de Tracy, and Richard le Breton—strike kneeling Becket…"
         },
         {
           "letter": "E",
-          "title": "Source E: The Murder of Thomas Becket in Canterbury Cathedral (Harley MS 5102, c. 1250)",
-          "provenance": "",
-          "summary": "Martyrdom of Archbishop Thomas Becket in Canterbury Cathedral (Psalter illumination, c. 1220, British Library Harley MS 5102, f. 32): Four mail-clad knights—Reginald FitzUrse, Hugh de Morville, William de Tracy, and Richard le Breton—strike kneeling Becket…"
+          "title": "Source E (Miracle Chronicle): William of Canterbury on Gimpe the Leper (c. 1172–1177)",
+          "provenance": "William of Canterbury, Miracula S. Thomae (c. 1172–1177), trans. Edwin A. Abbott, St. Thomas of Canterbury, Vol. II…",
+          "summary": "“And so St. Thomas appeared to a leper, Gimpe, by name, in his sleep, who lived on the knight’s estate, about three miles from his house, and said ‘Gimpe, art thou asleep?’ The leper said ‘I was, until you awoke me. Who art thou?’ ‘I am Thomas, Archbishop of…"
         }
       ],
       "vocab": [
@@ -321,13 +300,10 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "me_l4_q2_narrative_account",
-          "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3…",
-          "prompt": "Write a narrative account analysing the key events leading from the loss of Normandy (1204) to the sealing of Magna Carta (1215).",
-          "stimulus": [
-            "The loss of Normandy (1204) and heavy scutage taxation",
-            "The defeat at the Battle of Bouvines (1214)"
-          ]
+          "id": "task_1",
+          "tariff": "15 mins",
+          "prompt": "Historians disagree over whether Magna Carta (1215) was a victory for liberty (David Carpenter) or a barons’ power grab (J. C. Holt). How far do you agree that Magna Carta marked a genuine turning point for English liberty?",
+          "stimulus": []
         }
       ],
       "stages": [
@@ -353,45 +329,45 @@
           "step": 4,
           "title": "The Clauses of Runnymede (15 June 1215)",
           "question": "What new legal right did Clause 39 of Magna Carta establish in 1215?",
-          "digest": "With the capital in rebel hands, King John met the armed barons on 15 June 1215 at Runnymede beside the River Thames. Cornered in the water-meadow, John sealed Magna Carta—Latin for the ‘Great Charter’—containing 63…"
+          "digest": "With the capital in rebel hands, King John met the armed barons on 15 June 1215 at Runnymede beside the River Thames. Cornered in the water-meadow, John sealed Magna Carta, the ‘Great Charter’ of 63 clauses. Several…"
         },
         {
           "step": 5,
           "title": "Civil War and the Survival of the Charter (1215–1225)",
           "question": "Why did civil war break out right after Magna Carta was sealed?",
-          "digest": "Runnymede brought immediate civil war rather than peace across England. Within ten weeks, John persuaded Pope Innocent III to annul—officially cancel—Magna Carta as an illegal bargain forced at sword-point. Furious…"
+          "digest": "Runnymede brought immediate civil war rather than peace across England. Within ten weeks, John persuaded Pope Innocent III to annul Magna Carta as an illegal bargain forced at sword-point. Furious rebel barons invited…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Marble Tomb Effigy of King John: Worcester Cathedral (c. 1225–1232)",
-          "provenance": "",
-          "summary": "Purbeck marble royal effigy of King John in Worcester Cathedral Choir (Historic England), grasping his sheathed sword between two attendant Saxon saints, Oswald and Wulfstan."
+          "title": "Source A (Chronicle Account): Roger of Wendover on the Papal Interdict of 1208",
+          "provenance": "Roger of Wendover, Flores Historiarum (c. 1230), trans. J. A. Giles, Vol. II (London: Henry G. Bohn, 1849), p. 246;…",
+          "summary": "“Therefore all church services ceased to be performed in England, with the exception only of confession, and the viaticum in cases of extremity, and the baptism of children; the bodies of the dead too were carried out of cities and towns, and buried in roads…"
         },
         {
           "letter": "B",
-          "title": "Source B: Contemporary Fresco Portrait of Pope Innocent III (Sacro Speco, Subiaco, c. 1219)",
-          "provenance": "",
-          "summary": "Contemporary fresco portrait of Pope Innocent III (c. 1219, Monastery of Sacro Speco, Subiaco, Italy): The formidable pontiff who placed King John’s England under the 1208–1213 Papal Interdict, accepted England as a papal fief, and later annulled Magna Carta."
-        },
-        {
-          "letter": "C",
-          "title": "Source C: The Great Seal of King John Appended to the Articles of the Barons (June 1215)",
+          "title": "Source B: The Great Seal of King John Appended to the Articles of the Barons (June 1215)",
           "provenance": "",
           "summary": "Great Seal of King John affixed to the Articles of the Barons (British Library Add. MS 4838), the preliminary draft agreement negotiated before Magna Carta at Runnymede."
         },
         {
-          "letter": "D",
-          "title": "Source D: Magna Carta Parchment Exemplar: Clauses 39 and 40 (15 June 1215)",
+          "letter": "C",
+          "title": "Source C: Magna Carta Parchment Exemplar: Clauses 39 and 40 (15 June 1215)",
           "provenance": "",
           "summary": "Original 15 June 1215 sheepskin parchment exemplar of Magna Carta (British Library Cotton MS Augustus II.106): One of only four surviving 1215 exemplars sealed at Runnymede, recording Clauses 39 and 40 subjecting the English monarch to the law of the land."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Legal Charter): Magna Carta Clause 7 on Widows’ Rights (15 June 1215)",
+          "provenance": "Magna Carta (15 June 1215), Clause 7, trans. William Sharp McKechnie, Magna Carta: A Commentary (Glasgow: Maclehose,…",
+          "summary": "“A widow, after the death of her husband, shall forthwith and without difficulty have her marriage portion and inheritance; nor shall she give anything for her dower, or for her marriage portion, or for the inheritance which her husband and she held on the…"
         },
         {
           "letter": "E",
           "title": "Source E: Ruined Great Keep of Rochester Castle Undermined by King John (1215)",
           "provenance": "",
-          "summary": "The Great Keep of Rochester Castle in Kent: Besieged by King John in autumn 1215 after Pope Innocent III annulled Magna Carta—note the round turret rebuilt where John’s sappers collapsed the square south-east corner using the fat of forty pigs."
+          "summary": "The Great Keep of Rochester Castle in Kent (north-west exterior view showing its square twelfth-century Norman turrets and forebuilding): besieged by King John in autumn 1215 after Pope Innocent III annulled Magna Carta, when royal sappers undermined the…"
         }
       ],
       "vocab": [
@@ -420,13 +396,10 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "me_l5_q5_evaluative_essay",
-          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs +…",
-          "prompt": "‘The Black Death of 1348 was the main cause of the breakdown of the feudal system in medieval England.’ How far do you agree?",
-          "stimulus": [
-            "The demographic collapse and labour shortage caused by the Black Death…",
-            "The 1351 Statute of Labourers and the Peasants’ Revolt of 1381"
-          ]
+          "id": "task_1",
+          "tariff": "15 mins",
+          "prompt": "Evaluate the consequences of the Black Death (1348) and the Peasants’ Revolt (1381): how far did their aftermath reshape power and freedom for ordinary English peasants?",
+          "stimulus": []
         }
       ],
       "stages": [
@@ -458,7 +431,7 @@
           "step": 5,
           "title": "Showdown at Smithfield and the End of Serfdom (1381)",
           "question": "What happened when King Richard II met Wat Tyler’s rebels at Smithfield?",
-          "digest": "In June 1381, Kentish soldier Wat Tyler led over 30,000 peasants and town craftworkers—including London haberdashers—marching into the capital. At Blackheath, radical priest John Ball asked, \"When Adam delved and Eve…"
+          "digest": "In June 1381, Kentish soldier Wat Tyler led over 30,000 peasants and town craftworkers into London, burning tax rolls and storming the Tower. At Blackheath, radical priest John Ball asked, \"When Adam delved and Eve…"
         }
       ],
       "sources": [
@@ -469,6 +442,12 @@
           "summary": "There was so great a scarcity of labour that many crops rotted in the fields for lack of harvesters, and cattle wandered untended through cornfields. In the autumn following, a reaper could not be hired for less than eightpence a day with his food, or a mower…"
         },
         {
+          "letter": "B",
+          "title": "Source B: The Statute of Labourers (25 Edw. III, 1351): Parliamentary Cap on Agricultural Wages",
+          "provenance": "",
+          "summary": "Because a great part of the people, and especially of workmen and servants, late died of the pestilence, many seeing the necessity of masters, and great scarcity of servants, will not serve unless they may receive excessive wages... It is ordained, that every…"
+        },
+        {
           "letter": "C",
           "title": "Source C: John Ball Preaching to Peasant Rebels at Blackheath (Froissart’s Chroniques, c. 1470–1475)",
           "provenance": "",
@@ -476,15 +455,9 @@
         },
         {
           "letter": "D",
-          "title": "Source D: King Richard II Meeting the Armed Peasant Crowds at Mile End (Froissart’s Chroniques, c. 1470–1475)",
-          "provenance": "",
-          "summary": "Vellum miniature (Bibliothèque nationale de France MS Français 2644, f. 154v): Fourteen-year-old King Richard II in a royal barge meeting the armed peasant rebel army on the Thames."
-        },
-        {
-          "letter": "B",
-          "title": "Source B: The Statute of Labourers (25 Edw. III, 1351): Parliamentary Cap on Agricultural Wages",
-          "provenance": "",
-          "summary": "Because a great part of the people, and especially of workmen and servants, late died of the pestilence, many seeing the necessity of masters, and great scarcity of servants, will not serve unless they may receive excessive wages... It is ordained, that every…"
+          "title": "Source D (Rebel Sermon): John Ball at Blackheath via Thomas Walsingham (June 1381)",
+          "provenance": "Thomas Walsingham, Historia Anglicana, ed. Henry Thomas Riley, Vol. II (London: Longman, 1863), p. 32; C. E. Maurice…",
+          "summary": "“When Adam delved and Eve span, Who was then the gentleman? From the beginning all men by nature were created alike, and our bondage or servitude came in by the unjust oppression of naughty men. For if God would have had any bondmen from the beginning, he…"
         },
         {
           "letter": "E",

@@ -68,9 +68,9 @@
         },
         {
           "letter": "B",
-          "title": "Source B: King Alfred’s Law Code on Wergild & Bodily Injuries (c890)",
-          "provenance": "Translated extract from the Doom Book (Law Code) of King Alfred of Wessex, late ninth century, still enforced across…",
-          "summary": "If a man strike out another’s eye, let him pay him sixty shillings, and six shillings and sixpence and the third part of a penny as compensation. If a man knock out another’s front teeth, let him pay eight shillings; if it be an eye-tooth, four shillings. If…"
+          "title": "Source B: Village Ploughman’s Voice in Ælfric’s Colloquy (c1005)",
+          "provenance": "Translated extract from Abbot Ælfric of Eynsham’s Colloquy (c1005), a teaching dialogue giving voice to Anglo-Saxon…",
+          "summary": "Master: What do you say, ploughman? How do you carry out your work? Ploughman: Oh, my lord, I labour exceedingly hard. I go out at daybreak driving the oxen to the field, and yoke them to the plough; there is no winter so bitter that I dare linger at home for…"
         },
         {
           "letter": "C",
@@ -80,15 +80,15 @@
         },
         {
           "letter": "D",
-          "title": "Source D: Anglo-Saxon Silver Penny Coinage Used in Fines",
-          "provenance": "Archaeological find from East Anglia, Portable Antiquities Scheme (Suffolk County Council / CC BY-SA 2.0).",
-          "summary": "Hammered Anglo-Saxon silver penny recorded by the Portable Antiquities Scheme (FindID 571134); silver pennies and livestock measured Wergild and tithing fines."
+          "title": "Source D: King Alfred’s Law Code on Wergild & Bodily Injuries (c890)",
+          "provenance": "Translated extract from the Doom Book (Law Code) of King Alfred of Wessex, late ninth century, still enforced across…",
+          "summary": "If a man strike out another’s eye, let him pay him sixty shillings, and six shillings and sixpence and the third part of a penny as compensation. If a man knock out another’s front teeth, let him pay eight shillings; if it be an eye-tooth, four shillings. If…"
         },
         {
           "letter": "E",
-          "title": "Source E: Village Ploughman’s Voice in Ælfric’s Colloquy (c1005)",
-          "provenance": "Translated extract from Abbot Ælfric of Eynsham’s Colloquy (c1005), a teaching dialogue giving voice to Anglo-Saxon…",
-          "summary": "Master: What do you say, ploughman? How do you carry out your work? Ploughman: Oh, my lord, I labour exceedingly hard. I go out at daybreak driving the oxen to the field, and yoke them to the plough; there is no winter so bitter that I dare linger at home for…"
+          "title": "Source E: Anglo-Saxon Silver Penny Coinage Used in Fines",
+          "provenance": "Archaeological find from East Anglia, Portable Antiquities Scheme (Suffolk County Council / CC BY-SA 2.0).",
+          "summary": "Hammered Anglo-Saxon silver penny recorded by the Portable Antiquities Scheme (FindID 571134); silver pennies and livestock measured Wergild and tithing fines."
         }
       ],
       "vocab": [
@@ -177,27 +177,27 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Royal Deer in Hampshire’s New Forest Reserve",
-          "provenance": "Documentary photograph of fallow deer in oak woodland (Wikimedia Commons / CC BY 2.0), illustrating the game protected…",
-          "summary": "Fallow deer in woodland—introduced and fiercely protected across Royal Forests such as Hampshire’s New Forest from c1079 under William I’s Forest Laws."
-        },
-        {
-          "letter": "B",
-          "title": "Source B: The Peterborough (Anglo-Saxon) Chronicle on William I’s Forest Laws (1087)",
-          "provenance": "Written in Old English by an Anglo-Saxon monk at Peterborough Abbey upon the death of King William I in 1087…",
-          "summary": "He set up great royal forests and laid down laws that whosoever killed a hart or a hind should be blinded. He forbade the killing of boars even as he forbade the killing of harts. For he loved the tall stags as if he were their father. He also decreed…"
-        },
-        {
-          "letter": "C",
-          "title": "Source C: Laws of William the Conqueror on Murdrum & Mutilation (c1075)",
+          "title": "Source A: Laws of William the Conqueror on Murdrum & Mutilation (c1075)",
           "provenance": "Translated extract from the Ten Articles of William I (Willelmi Articuli Decem), c1075.",
           "summary": "I desire that all the men whom I brought with me, or who have come after me, shall be under my peace and protection. And if any one of them shall be slain, let the lord of the killer seize him within five days; and if he fail, let him begin to pay to me…"
         },
         {
-          "letter": "D",
-          "title": "Source D: Tower of London Traitors’ Gate — Norman & Royal Deterrence",
+          "letter": "B",
+          "title": "Source B: Tower of London Traitors’ Gate — Norman & Royal Deterrence",
           "provenance": "Architectural photograph of Traitors’ Gate, Tower of London (Dietmar Rabich / Wikimedia Commons, CC BY-SA 4.0).",
           "summary": "The fortified river entrance at the Tower of London (founded by William the Conqueror c1078 to overawe London and hold high-status traitors against royal authority)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Royal Deer in Hampshire’s New Forest Reserve",
+          "provenance": "Documentary photograph of fallow deer in oak woodland (Wikimedia Commons / CC BY 2.0), illustrating the game protected…",
+          "summary": "Fallow deer in woodland—introduced and fiercely protected across Royal Forests such as Hampshire’s New Forest from c1079 under William I’s Forest Laws."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: The Peterborough (Anglo-Saxon) Chronicle on William I’s Forest Laws (1087)",
+          "provenance": "Written in Old English by an Anglo-Saxon monk at Peterborough Abbey upon the death of King William I in 1087…",
+          "summary": "He set up great royal forests and laid down laws that whosoever killed a hart or a hind should be blinded. He forbade the killing of boars even as he forbade the killing of harts. For he loved the tall stags as if he were their father. He also decreed…"
         },
         {
           "letter": "E",
@@ -304,15 +304,15 @@
         },
         {
           "letter": "C",
-          "title": "Source C: The Statute of Labourers (1351) on Post-Plague Workers",
-          "provenance": "Translated extract from the Statute of Labourers passed by King Edward III and Parliament in 1351.",
-          "summary": "Because a great part of the people, and especially of workmen and servants, late died of the pestilence, many seeing the necessity of masters and great scarcity of servants, will not serve unless they may receive excessive wages... Every man and woman of our…"
+          "title": "Source C: Leominster Ducking Stool — Shaming Community Offenders",
+          "provenance": "Photographed inside Leominster Priory, Herefordshire (Michael Garlick / Geograph, CC BY-SA 2.0).",
+          "summary": "Surviving wooden wheeled ducking/cucking stool preserved in Leominster Priory, Herefordshire—used across later medieval and early modern towns to shame \"scolds\" and dishonest ale-wives or bakers."
         },
         {
           "letter": "D",
-          "title": "Source D: Leominster Ducking Stool — Shaming Community Offenders",
-          "provenance": "Photographed inside Leominster Priory, Herefordshire (Michael Garlick / Geograph, CC BY-SA 2.0).",
-          "summary": "Surviving wooden wheeled ducking/cucking stool preserved in Leominster Priory, Herefordshire—used across later medieval and early modern towns to shame \"scolds\" and dishonest ale-wives or bakers."
+          "title": "Source D: The Statute of Labourers (1351) on Post-Plague Workers",
+          "provenance": "Translated extract from the Statute of Labourers passed by King Edward III and Parliament in 1351.",
+          "summary": "Because a great part of the people, and especially of workmen and servants, late died of the pestilence, many seeing the necessity of masters and great scarcity of servants, will not serve unless they may receive excessive wages... Every man and woman of our…"
         },
         {
           "letter": "E",
@@ -413,9 +413,9 @@
         },
         {
           "letter": "B",
-          "title": "Source B: Canon 18 of the Fourth Lateran Council Ending Ordeal (November 1215)",
-          "provenance": "Translated decree of Pope Innocent III and the Fourth Lateran Council, Rome, November 1215.",
-          "summary": "No cleric shall write or dictate letters destined for the punishment of blood, nor pronounce a sentence of death, nor be present where such judgement is carried out... Neither shall any cleric bestow any ritual blessing or consecration upon purgation by…"
+          "title": "Source B: Daniel Defoe in the Wooden Pillory — Public Shame vs Mercy",
+          "provenance": "Line engraving by J. C. Armytage after Eyre Crowe (Wellcome Collection L0002774 / CC BY 4.0).",
+          "summary": "Engraving after Eyre Crowe of the raised wooden pillory (depicting Daniel Defoe’s 1703 pillorying); introduced across medieval markets alongside Church penances to expose offenders’ heads and hands."
         },
         {
           "letter": "C",
@@ -425,15 +425,15 @@
         },
         {
           "letter": "D",
-          "title": "Source D: Daniel Defoe in the Wooden Pillory — Public Shame vs Mercy",
-          "provenance": "Line engraving by J. C. Armytage after Eyre Crowe (Wellcome Collection L0002774 / CC BY 4.0).",
-          "summary": "Engraving after Eyre Crowe of the raised wooden pillory (depicting Daniel Defoe’s 1703 pillorying); introduced across medieval markets alongside Church penances to expose offenders’ heads and hands."
+          "title": "Source D: Bedfordshire Assize Roll on Benefit of Clergy & Women (13th Century)",
+          "provenance": "Adapted from thirteenth-century English Eyre / Assize Rolls recording joint felony trials of male and female…",
+          "summary": "Robert son of Walter and Matilda his sister were taken for stealing two oxen at Luton. And Robert says he is a clerk and cannot answer here without his bishop; whereupon the bishop’s official hands him the book, and he reads as a clerk, and is delivered to…"
         },
         {
           "letter": "E",
-          "title": "Source E: Bedfordshire Assize Roll on Benefit of Clergy & Women (13th Century)",
-          "provenance": "Adapted from thirteenth-century English Eyre / Assize Rolls recording joint felony trials of male and female…",
-          "summary": "Robert son of Walter and Matilda his sister were taken for stealing two oxen at Luton. And Robert says he is a clerk and cannot answer here without his bishop; whereupon the bishop’s official hands him the book, and he reads as a clerk, and is delivered to…"
+          "title": "Source E: Canon 18 of the Fourth Lateran Council Ending Ordeal (November 1215)",
+          "provenance": "Translated decree of Pope Innocent III and the Fourth Lateran Council, Rome, November 1215.",
+          "summary": "No cleric shall write or dictate letters destined for the punishment of blood, nor pronounce a sentence of death, nor be present where such judgement is carried out... Neither shall any cleric bestow any ritual blessing or consecration upon purgation by…"
         }
       ],
       "vocab": [
@@ -492,7 +492,7 @@
           "step": 1,
           "title": "Royal Supremacy: Fusing Heresy and Treason",
           "question": "Why did Henry VIII’s Break with Rome fuse heresy and treason?",
-          "digest": "Across early modern England, everyday crimes against the person and property such as petty theft changed little from medieval villages. By contrast, crimes against authority expanded dramatically after 1534. Breaking…"
+          "digest": "Across early modern England, everyday crimes against the person and property such as petty theft changed little from medieval villages. By contrast, crimes against authority expanded dramatically during the English…"
         },
         {
           "step": 2,
@@ -528,21 +528,21 @@
         },
         {
           "letter": "B",
-          "title": "Source B: Elizabethan Act Against Jesuits and Seminary Priests (1585)",
-          "provenance": "Extract from the Act against Jesuits, Seminary Priests, and Such Other Like Disobedient Persons (27 Elizabeth I, c. 2),…",
-          "summary": "Every Jesuit, seminary priest, or other ecclesiastical person ordained by authority derived from the See of Rome who shall come into or remain within any part of Her Majesty’s realm after forty days shall be adjudged a high traitor, and shall suffer, lose,…"
-        },
-        {
-          "letter": "C",
-          "title": "Source C: Venetian Ambassador’s Report on Mary I’s Heresy Burnings (1555)",
+          "title": "Source B: Venetian Ambassador’s Report on Mary I’s Heresy Burnings (1555)",
           "provenance": "Adapted from dispatches of Venetian Ambassador Giovanni Michiel from London during Queen Mary I’s Marian burnings,…",
           "summary": "The people of London murmur greatly at the cruelty practised almost daily against the heretics, seeing men and women go to the fire cheerfully rather than renounce their faith. Instead of terrifying the multitude back to obedience, the sight of such constancy…"
         },
         {
-          "letter": "D",
-          "title": "Source D: King Edward VI Presenting the Royal Charter of Bridewell Hospital (1553)",
+          "letter": "C",
+          "title": "Source C: King Edward VI Presenting the Royal Charter of Bridewell Hospital (1553)",
           "provenance": "Sixteenth-century oil painting depicting teenage Protestant monarch Edward VI enthroned, handing the royal charter of…",
           "summary": "Sixteenth-century painting of King Edward VI granting Bridewell Palace to the City of London (1553), uniting Tudor royal supremacy with civic policing."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Elizabethan Act Against Jesuits and Seminary Priests (1585)",
+          "provenance": "Extract from the Act against Jesuits, Seminary Priests, and Such Other Like Disobedient Persons (27 Elizabeth I, c. 2),…",
+          "summary": "Every Jesuit, seminary priest, or other ecclesiastical person ordained by authority derived from the See of Rome who shall come into or remain within any part of Her Majesty’s realm after forty days shall be adjudged a high traitor, and shall suffer, lose,…"
         },
         {
           "letter": "E",
@@ -598,7 +598,7 @@
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "Q3. Explain one way in which the treatment of vagabondage in sixteenth-century England was similar to the treatment of poor offenders in nineteenth-century Victorian prisons. [4 marks]",
+          "prompt": "Q3. Explain one way in which the treatment of vagabondage in sixteenth-century England was similar to the treatment of poor offenders in nineteenth-century prisons. [4 marks]",
           "stimulus": []
         }
       ],
@@ -637,33 +637,33 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Thomas Harman on the \"Counterfeit Crank\" Vagabond (1567)",
-          "provenance": "Extract from Kent JP Thomas Harman’s printed pamphlet A Caveat or Warening, for Commen Cursetors Vulgarely Called…",
-          "summary": "These Counterfeit Cranks be young knaves and strong rogues that deeply dissemble the falling sickness [epilepsy]; for they will go half naked, pitifully smeared with mire and blood, carrying a piece of white soap in their mouth so that they foam terribly…"
-        },
-        {
-          "letter": "B",
-          "title": "Source B: Norwich Census of the Poor — Real Lives Behind Vagabondage (1570)",
+          "title": "Source A: Norwich Census of the Poor — Real Lives Behind Vagabondage (1570)",
           "provenance": "Adapted from the official Municipal Census of the Poor conducted by the Mayor and Aldermen of Norwich in 1570,…",
           "summary": "Johnjenny, aged fifty-six, weaver, out of work since Advent; Elizabeth his wife spins wool for threepence the week; three small children under eight years, having pawned their brass pot and coat for bread... Widow Margaret Baxter, aged seventy-four, blind in…"
         },
         {
-          "letter": "C",
-          "title": "Source C: Thomas Dekker’s The Bellman of London on Town Watchmen (1608)",
-          "provenance": "Extract from London playwright and pamphleteer Thomas Dekker’s The Belman of London (1608).",
-          "summary": "Then enters the Night-Watchman with his lantern at his girdle, his long staff upon his shoulder, and his bell in his hand; yet often is this guardian of the city some poor decrepit old cobbler hired for fourpence by a rich merchant who prefers his warm…"
+          "letter": "B",
+          "title": "Source B: Thomas Harman on the \"Counterfeit Crank\" Vagabond (1567)",
+          "provenance": "Extract from Kent JP Thomas Harman’s printed pamphlet A Caveat or Warening, for Commen Cursetors Vulgarely Called…",
+          "summary": "These Counterfeit Cranks be young knaves and strong rogues that deeply dissemble the falling sickness [epilepsy]; for they will go half naked, pitifully smeared with mire and blood, carrying a piece of white soap in their mouth so that they foam terribly…"
         },
         {
-          "letter": "D",
-          "title": "Source D: Bridewell Hospital & House of Correction Courtyard",
+          "letter": "C",
+          "title": "Source C: Surviving Parish Wooden Ankle Stocks (Belstone, Devon)",
           "provenance": "Surviving parish stocks at Belstone, Devon (Ethan Doyle White / Wikimedia Commons, CC BY-SA 4.0).",
           "summary": "Wooden parish ankle stocks—mandated for three days on bread and water under the 1495 Vagabonds Act before counties built Bridewell Houses of Correction."
         },
         {
-          "letter": "E",
-          "title": "Source E: Elizabethan Act for the Relief of the Poor (1601)",
+          "letter": "D",
+          "title": "Source D: Elizabethan Act for the Relief of the Poor (1601)",
           "provenance": "Extract from the Act for the Relief of the Poor (43 Elizabeth I, c. 2), 1601.",
           "summary": "The churchwardens and four substantial householders of every parish shall be nominated yearly as Overseers of the Poor... to raise weekly by taxation of every inhabitant competent sums of money: first, for setting to work all such persons having no means to…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Thomas Dekker’s The Bellman of London on Town Watchmen (1608)",
+          "provenance": "Extract from London playwright and pamphleteer Thomas Dekker’s The Belman of London (1608).",
+          "summary": "Then enters the Night-Watchman with his lantern at his girdle, his long staff upon his shoulder, and his bell in his hand; yet often is this guardian of the city some poor decrepit old cobbler hired for fourpence by a rich merchant who prefers his warm…"
         }
       ],
       "vocab": [
@@ -828,7 +828,7 @@
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "Q3. Explain one way in which the swimming test used during the 1645–47 witch-hunts was similar to trial by cold water in medieval England (before 1215). [4 marks]",
+          "prompt": "Q3. Explain one way in which the swimming test used during the 1645–47 witch-hunts was similar to trial by cold water in medieval England before 1215. [4 marks]",
           "stimulus": []
         }
       ],
@@ -873,27 +873,27 @@
         },
         {
           "letter": "B",
-          "title": "Source B: Matthew Hopkins’s The Discovery of Witches on Manningtree (1647)",
-          "provenance": "Extract from Matthew Hopkins’s defensive question-and-answer pamphlet The Discovery of Witches (London, May 1647).",
-          "summary": "In the month of March 1644 , he had some seven or eight of that horrible sect of witches living in the town where he lived, a town in Essex called Manningtree, who every six weeks on Friday nights had their meeting close by his house and offered their solemn…"
-        },
-        {
-          "letter": "C",
-          "title": "Source C: Vicar John Gaule Condemns Witchfinders’ Abuses (1646)",
-          "provenance": "Extract from Rev. John Gaule (Vicar of Great Staughton, Huntingdonshire), Select Cases of Conscience Touching Witches…",
-          "summary": "Every old woman with a wrinkled face, a furrowed brow, a hairy lip, a gobber tooth, a squint eye, a squeaking voice, or a scolding tongue, having a ragged coat on her back, a skull-cap on her head, a spindle in her hand, and a dog or cat by her side, is not…"
-        },
-        {
-          "letter": "D",
-          "title": "Source D: Surviving Early Modern Ducking Stool Preserved in Leominster Priory",
+          "title": "Source B: Surviving Early Modern Ducking Stool Preserved in Leominster Priory",
           "provenance": "Preserved wheeled oak seesaw ducking stool (used up to 1809) inside Leominster Priory, Herefordshire, illustrating…",
           "summary": "Surviving wooden wheeled ducking stool in Leominster Priory—highlighting how traditional water shaming differed from Hopkins’s illegal 1645 witch-swimming ordeal."
         },
         {
-          "letter": "E",
-          "title": "Source E: Suffolk Assize Record — Hanging of Eighteen Convicted Witches (August 1645)",
+          "letter": "C",
+          "title": "Source C: Matthew Hopkins’s The Discovery of Witches on Manningtree (1647)",
+          "provenance": "Extract from Matthew Hopkins’s defensive question-and-answer pamphlet The Discovery of Witches (London, May 1647).",
+          "summary": "In the month of March 1644 , he had some seven or eight of that horrible sect of witches living in the town where he lived, a town in Essex called Manningtree, who every six weeks on Friday nights had their meeting close by his house and offered their solemn…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Suffolk Assize Record — Hanging of Eighteen Convicted Witches (August 1645)",
           "provenance": "Summarised from contemporary accounts and parliamentary tracts recording the Bury St Edmunds Special Assize, 27 August…",
           "summary": "At the Special Gaol Delivery held at Bury St Edmunds on the twenty-seventh day of August 1645 before Serjeant John Godbold: eighteen persons—sixteen women and two men, including John Lowes, clerk of Brandeston—having been indicted of felonious witchcraft and…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Vicar John Gaule Condemns Witchfinders’ Abuses (1646)",
+          "provenance": "Extract from Rev. John Gaule (Vicar of Great Staughton, Huntingdonshire), Select Cases of Conscience Touching Witches…",
+          "summary": "Every old woman with a wrinkled face, a furrowed brow, a hairy lip, a gobber tooth, a squint eye, a squeaking voice, or a scolding tongue, having a ragged coat on her back, a skull-cap on her head, a spindle in her hand, and a dog or cat by her side, is not…"
         }
       ],
       "vocab": [
@@ -982,33 +982,33 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Coastal Smugglers’ Cove at Polperro, Cornwall",
-          "provenance": "Coastal photograph of Polperro, Cornwall (Partonez / Wikimedia Commons, CC BY-SA 4.0).",
-          "summary": "Polperro Harbour tucked between steep Cornish cliffs—one of hundreds of secluded southern coves where eighteenth-century smugglers landed untaxed French brandy and tea by moonless night."
-        },
-        {
-          "letter": "B",
-          "title": "Source B: Parson James Woodforde’s Diary on Buying Smuggled Gin (1777)",
-          "provenance": "Verbatim diary entry of Norfolk Church of England clergyman Rev. James Woodforde, 29 March 1777.",
-          "summary": "March 29, 1777. Andrews the smuggler brought me this night about eleven o’clock a bag of Hyson tea six pound weight. He frightened us a little by whistling under the parlour window just as we were going to bed. I paid him for the tea at ten shillings and…"
-        },
-        {
-          "letter": "C",
-          "title": "Source C: The Waltham Black Act (1723) Against Disguised Poachers",
-          "provenance": "Extract from the Criminal Law Act 1723 (9 George I c. 22, universally known as the Waltham Black Act).",
-          "summary": "If any person or persons, being armed with swords, fire-arms, or other offensive weapons, and having his or their faces blacked, or being otherwise disguised, shall appear in any forest, chase, park, or warren, or in any high road, open heath, or common, or…"
-        },
-        {
-          "letter": "D",
-          "title": "Source D: Dick Turpin in His Epping Forest Cave Hideout",
+          "title": "Source A: Dick Turpin in His Epping Forest Cave Hideout",
           "provenance": "Historical collector print depicting Turpin’s Cave, Epping Forest (Wikimedia Commons / Public Domain).",
           "summary": "Illustrated print titled \"DICK TURPIN. 1.\" depicting Turpin in his Epping Forest hideout; nineteenth-century novels turned a brutal Essex gang robber hanged in 1739 into a dashing folk hero."
         },
         {
-          "letter": "E",
-          "title": "Source E: Horace Walpole on Being Shot at by a Hyde Park Highwayman (1750)",
+          "letter": "B",
+          "title": "Source B: Horace Walpole on Being Shot at by a Hyde Park Highwayman (1750)",
           "provenance": "Adapted from politician and writer Horace Walpole’s letters describing his hold-up in Hyde Park by \"Gentleman…",
           "summary": "One is forced to travel, even at noon, as if one were going to battle! Sitting in my chariot in Hyde Park on a moonlit November night, two horsemen rode up; James Maclean’s pistol went off accidentally through the roof, Missing my cheek by half an inch and…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Parson James Woodforde’s Diary on Buying Smuggled Gin (1777)",
+          "provenance": "Verbatim diary entry of Norfolk Church of England clergyman Rev. James Woodforde, 29 March 1777.",
+          "summary": "March 29, 1777. Andrews the smuggler brought me this night about eleven o’clock a bag of Hyson tea six pound weight. He frightened us a little by whistling under the parlour window just as we were going to bed. I paid him for the tea at ten shillings and…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Coastal Smugglers’ Cove at Polperro, Cornwall",
+          "provenance": "Coastal photograph of Polperro, Cornwall (Partonez / Wikimedia Commons, CC BY-SA 4.0).",
+          "summary": "Polperro Harbour tucked between steep Cornish cliffs—one of hundreds of secluded southern coves where eighteenth-century smugglers landed untaxed French brandy and tea by moonless night."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: The Waltham Black Act (1723) Against Disguised Poachers",
+          "provenance": "Extract from the Criminal Law Act 1723 (9 George I c. 22, universally known as the Waltham Black Act).",
+          "summary": "If any person or persons, being armed with swords, fire-arms, or other offensive weapons, and having his or their faces blacked, or being otherwise disguised, shall appear in any forest, chase, park, or warren, or in any high road, open heath, or common, or…"
         }
       ],
       "vocab": [
@@ -1058,7 +1058,7 @@
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "Q3. Explain one way in which government attitudes towards the Tolpuddle Martyrs in 1834 were similar to government attitudes towards workers under the Statute of Labourers in 1351. [4 marks]",
+          "prompt": "Q3. Explain one way in which government attitudes towards the Tolpuddle Martyrs in 1834 were similar to authorities’ attitudes towards workers in later medieval England (c1350–c1400). [4 marks]",
           "stimulus": []
         }
       ],
@@ -1103,27 +1103,27 @@
         },
         {
           "letter": "B",
-          "title": "Source B: Squire James Frampton’s Warning Poster in Tolpuddle (22 February 1834)",
-          "provenance": "Public handbill posted around Tolpuddle on Saturday 22 February 1834 on the orders of Dorset magistrate James…",
-          "summary": "CAUTION. Whereas it has come to the knowledge of the Magistrates of this Division that certain evil-disposed persons have endeavoured to induce the Labourers in various Parishes to enter into Illegal Societies or Unions, to which they bind themselves by…"
-        },
-        {
-          "letter": "C",
-          "title": "Source C: George Loveless’s Courtroom Statement & Scaffold Verse (March 1834)",
+          "title": "Source B: George Loveless’s Courtroom Statement & Scaffold Verse (March 1834)",
           "provenance": "Verbatim courtroom defence and dock poem written by Methodist farm labourer George Loveless at Dorchester Assizes,…",
           "summary": "My Lord, if we have violated any law, it was not done intentionally; we have injured no man’s reputation, character, person, or property; we were uniting together to preserve ourselves, our wives and our children from utter degradation and starvation.…"
         },
         {
+          "letter": "C",
+          "title": "Source C: Squire James Frampton’s Warning Poster in Tolpuddle (22 February 1834)",
+          "provenance": "Public handbill posted around Tolpuddle on Saturday 22 February 1834 on the orders of Dorset magistrate James…",
+          "summary": "CAUTION. Whereas it has come to the knowledge of the Magistrates of this Division that certain evil-disposed persons have endeavoured to induce the Labourers in various Parishes to enter into Illegal Societies or Unions, to which they bind themselves by…"
+        },
+        {
           "letter": "D",
-          "title": "Source D: British Prison Hulks Moored on the River Thames",
-          "provenance": "Historical painting of Thames prison hulks, c1814 (National Library of Australia / Wikimedia Commons, CC BY-SA 3.0 AU).",
-          "summary": "Dismasted wooden naval \"prison hulks\" moored on rivers and at Portsmouth (c1814); the six Tolpuddle Martyrs were held in fetters aboard Portsmouth and Woolwich hulks before sailing for Australia."
+          "title": "Source D: The Times Reports on the Copenhagen Fields Demonstration (22 April 1834)",
+          "provenance": "Adapted from London newspaper accounts (including The Times and The Poor Man’s Guardian) of the 21 April 1834 London…",
+          "summary": "Upwards of thirty thousand—nay, by union reckoning a hundred thousand—mechanics and artisans marched five abreast from Copenhagen Fields through Whitehall with banners and ribbons in perfect quietness and order, bearing upon a wagon held by twelve men the…"
         },
         {
           "letter": "E",
-          "title": "Source E: The Times Reports on the Copenhagen Fields Demonstration (22 April 1834)",
-          "provenance": "Adapted from London newspaper accounts (including The Times and The Poor Man’s Guardian) of the 21 April 1834 London…",
-          "summary": "Upwards of thirty thousand—nay, by union reckoning a hundred thousand—mechanics and artisans marched five abreast from Copenhagen Fields through Whitehall with banners and ribbons in perfect quietness and order, bearing upon a wagon held by twelve men the…"
+          "title": "Source E: British Prison Hulks Moored on the River Thames",
+          "provenance": "Historical painting of Thames prison hulks, c1814 (National Library of Australia / Wikimedia Commons, CC BY-SA 3.0 AU).",
+          "summary": "Dismasted wooden naval \"prison hulks\" moored on rivers and at Portsmouth (c1814); the six Tolpuddle Martyrs were held in fetters aboard Portsmouth and Woolwich hulks before sailing for Australia."
         }
       ],
       "vocab": [
@@ -1218,15 +1218,15 @@
         },
         {
           "letter": "B",
-          "title": "Source B: Metropolitan Police General Instructions on Prevention (September 1829)",
-          "provenance": "Opening instructions written by Metropolitan Police Commissioners Charles Rowan and Richard Mayne under Home Secretary…",
-          "summary": "It should be understood at the outset, that the principal object to be attained is the Prevention of Crime. To this great end every effort of the Police is to be directed. The security of person and property, the preservation of the public tranquillity, and…"
+          "title": "Source B: Mounted Late-Victorian Metropolitan Policeman (1898)",
+          "provenance": "Hand-coloured woodcut by William Nicholson, 1898 (Cleveland Museum of Art 2010.675, Public Domain).",
+          "summary": "William Nicholson’s 1898 woodcut \"London Types: Policeman (Constitution Hill)\" (Cleveland Museum of Art, Public Domain), showing the calm authority of the late-Victorian \"Bobby\" in his custodian helmet (adopted 1863)."
         },
         {
           "letter": "C",
-          "title": "Source C: Mounted Late-Victorian Metropolitan Policeman (1898)",
-          "provenance": "Hand-coloured woodcut by William Nicholson, 1898 (Cleveland Museum of Art 2010.675, Public Domain).",
-          "summary": "William Nicholson’s 1898 woodcut \"London Types: Policeman (Constitution Hill)\" (Cleveland Museum of Art, Public Domain), showing the calm authority of the late-Victorian \"Bobby\" in his custodian helmet (adopted 1863)."
+          "title": "Source C: Metropolitan Police General Instructions on Prevention (September 1829)",
+          "provenance": "Opening instructions written by Metropolitan Police Commissioners Charles Rowan and Richard Mayne under Home Secretary…",
+          "summary": "It should be understood at the outset, that the principal object to be attained is the Prevention of Crime. To this great end every effort of the Police is to be directed. The security of person and property, the preservation of the public tranquillity, and…"
         },
         {
           "letter": "D",
@@ -1279,7 +1279,7 @@
         {
           "id": "ep_2",
           "tariff": "16 marks + 4 SPaG",
-          "prompt": "Q6. \"Humanitarian reformers such as John Howard and Elizabeth Fry were the main reason why prisons became the main form of punishment in nineteenth-century Britain.\" How far do you agree? Explain your answer. You may use the following in your answer: •…",
+          "prompt": "Q6. \"Prison reformers such as John Howard and Elizabeth Fry were the main reason why prisons became the main form of punishment in nineteenth-century Britain.\" How far do you agree? Explain your answer. You may use the following in your answer: • Elizabeth…",
           "stimulus": [
             "Elizabeth Fry and Newgate Prison",
             "the ending of transportation and the Bloody Code"
@@ -1288,7 +1288,7 @@
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "Q3. Explain one way in which transportation to Australia (1787–1868) differed from transportation to North America (c1615–1776). [4 marks]",
+          "prompt": "Q3. Explain one way in which convict transportation in the late eighteenth and nineteenth centuries (1787–1868) differed from transportation in early modern England (c1615–1776). [4 marks]",
           "stimulus": []
         }
       ],
@@ -1327,9 +1327,9 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Isometric Radial Plan of Pentonville Model Prison (1842)",
-          "provenance": "Official 1842 Report of the Surveyor-General of Prisons (Joshua Jebb, Public Domain).",
-          "summary": "Joshua Jebb’s 1842 isometric architectural plan of Pentonville Prison, showing four wings radiating from a central inspection hall and circular \"pie-slice\" solitary exercise yards."
+          "title": "Source A: Charles Dickens’s Letter to The Times Against Public Hangings (1849)",
+          "provenance": "Extract from novelist Charles Dickens’s famous letter to The Times (13 November 1849) after watching the public hanging…",
+          "summary": "I was a witness of the execution at Horsemonger Lane Gaol this morning. I believe that a sight so inconceivably awful as the wickedness and levity of the immense crowd collected at that execution could be imagined by no man... Thieves, low prostitutes,…"
         },
         {
           "letter": "B",
@@ -1339,21 +1339,21 @@
         },
         {
           "letter": "C",
-          "title": "Source C: Broadside on the Brixton Prison Tread-Mill (\"Terror to Evil-Doers\")",
-          "provenance": "Printed broadside by James Catnach, Seven Dials, London, c1822 (British Library / Public Domain).",
-          "summary": "London penny broadside \"THE TREAD-MILL\" printed by J. Catnach (c1822, British Library), showing prisoners climbing William Cubitt’s revolving wooden step-wheel (\"that terror to evil-doers\")."
-        },
-        {
-          "letter": "D",
-          "title": "Source D: Henry Mayhew Visiting Masked Prisoners at Pentonville (1862)",
+          "title": "Source C: Henry Mayhew Visiting Masked Prisoners at Pentonville (1862)",
           "provenance": "Adapted from journalist Henry Mayhew and John Binny, The Criminal Prisons of London and Scenes of Prison Life (1862).",
           "summary": "Each convict wears upon his head a brown cloth cap, the peak of which hangs down over the whole face as low as the chin, having two holes pierced in it for the eyes—presenting a ghostly, ghastly sight! Inside the chapel every prisoner is shut singly inside a…"
         },
         {
+          "letter": "D",
+          "title": "Source D: Isometric Radial Plan of Pentonville Model Prison (1842)",
+          "provenance": "Official 1842 Report of the Surveyor-General of Prisons (Joshua Jebb, Public Domain).",
+          "summary": "Joshua Jebb’s 1842 isometric architectural plan of Pentonville Prison, showing four wings radiating from a central inspection hall and circular \"pie-slice\" solitary exercise yards."
+        },
+        {
           "letter": "E",
-          "title": "Source E: Charles Dickens’s Letter to The Times Against Public Hangings (1849)",
-          "provenance": "Extract from novelist Charles Dickens’s famous letter to The Times (13 November 1849) after watching the public hanging…",
-          "summary": "I was a witness of the execution at Horsemonger Lane Gaol this morning. I believe that a sight so inconceivably awful as the wickedness and levity of the immense crowd collected at that execution could be imagined by no man... Thieves, low prostitutes,…"
+          "title": "Source E: Broadside on the Brixton Prison Tread-Mill (\"Terror to Evil-Doers\")",
+          "provenance": "Printed broadside by James Catnach, Seven Dials, London, c1822 (British Library / Public Domain).",
+          "summary": "London penny broadside \"THE TREAD-MILL\" printed by J. Catnach (c1822, British Library), showing prisoners climbing William Cubitt’s revolving wooden step-wheel (\"that terror to evil-doers\")."
         }
       ],
       "vocab": [
@@ -1442,33 +1442,33 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Modern Forensic DNA Electrophoresis Bench and Micropipette",
-          "provenance": "Contemporary forensic genetics laboratory bench with gel electrophoresis tank, power supply, and micropipette used in…",
-          "summary": "Modern forensic DNA electrophoresis equipment—illustrating how scientific analysis countered mobile, anonymous crime after 1984."
-        },
-        {
-          "letter": "B",
-          "title": "Source B: Ministry of Transport Public Campaign on the 1967 Breathalyser Law",
-          "provenance": "Summary of the Ministry of Transport public information notice introducing Barbara Castle’s Road Safety Act, October…",
-          "summary": "From 9 October 1967, the Road Safety Act makes it an offence to drive a motor vehicle with more than 80 milligrammes of alcohol in 100 millilitres of blood. Any uniformed constable may require a driver involved in an accident or moving traffic offence to take…"
-        },
-        {
-          "letter": "C",
-          "title": "Source C: Race Relations Act (1968) and Criminal Justice Act (2005) on Race and Hate Crimes",
-          "provenance": "Paired statutory extracts from the Race Relations Act 1968 (c. 71) and the Criminal Justice Act 2003/2005 hate-crime…",
-          "summary": "1968 Act: It shall be unlawful for any person concerned with the provision to the public of goods, facilities or services, or with employment or housing accommodation, to discriminate against any person on the ground of colour, race, or ethnic or national…"
-        },
-        {
-          "letter": "D",
-          "title": "Source D: Roadside Recorded CCTV and Neighbourhood Watch Warning Sign",
+          "title": "Source A: Roadside Recorded CCTV and Neighbourhood Watch Warning Sign",
           "provenance": "Photograph of a British rural CCTV and Neighbourhood Watch warning sign (Wikimedia Commons, CC BY-SA).",
           "summary": "A UK roadside deterrence sign combining a \"RECORDED CCTV\" camera warning with the yellow \"NEIGHBOURHOOD WATCH\" emblem to deter vehicle and rural property theft."
         },
         {
-          "letter": "E",
-          "title": "Source E: Contrasting Statutory Shifts — 1967 Sexual Offences Act vs 1971 Misuse of Drugs Act",
+          "letter": "B",
+          "title": "Source B: Modern Forensic DNA Electrophoresis Bench and Micropipette",
+          "provenance": "Contemporary forensic genetics laboratory bench with gel electrophoresis tank, power supply, and micropipette used in…",
+          "summary": "Modern forensic DNA electrophoresis equipment—illustrating how scientific analysis countered mobile, anonymous crime after 1984."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Ministry of Transport Public Campaign on the 1967 Breathalyser Law",
+          "provenance": "Summary of the Ministry of Transport public information notice introducing Barbara Castle’s Road Safety Act, October…",
+          "summary": "From 9 October 1967, the Road Safety Act makes it an offence to drive a motor vehicle with more than 80 milligrammes of alcohol in 100 millilitres of blood. Any uniformed constable may require a driver involved in an accident or moving traffic offence to take…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Contrasting Statutory Shifts — 1967 Sexual Offences Act vs 1971 Misuse of Drugs Act",
           "provenance": "Extracts from the Sexual Offences Act 1967 (c. 60) following the Wolfenden Report, and the Misuse of Drugs Act 1971 (c.…",
           "summary": "Sexual Offences Act (July 1967): Notwithstanding any statutory or common law provision, a homosexual act in private shall not be an offence provided that the parties consent thereto and have attained the age of twenty-one years. // Misuse of Drugs Act (May…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Race Relations Act (1968) and Criminal Justice Act (2005) on Race and Hate Crimes",
+          "provenance": "Paired statutory extracts from the Race Relations Act 1968 (c. 71) and the Criminal Justice Act 2003/2005 hate-crime…",
+          "summary": "1968 Act: It shall be unlawful for any person concerned with the provision to the public of goods, facilities or services, or with employment or housing accommodation, to discriminate against any person on the ground of colour, race, or ethnic or national…"
         }
       ],
       "vocab": [
@@ -1560,9 +1560,9 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Sir Francis Galton’s Rolled Fingerprint Pattern Specimens (1892)",
-          "provenance": "Plate from Sir Francis Galton, Finger Prints (Macmillan, London, 1892; Wellcome Collection, CC BY 4.0 / Public Domain).",
-          "summary": "Plate \"FIG. 9. EXAMPLES OF OUTLINED PATTERNS\" from Sir Francis Galton’s Finger Prints (1892, Wellcome Collection), proving human friction ridges form permanent, unique arches, loops, and whorls."
+          "title": "Source A: Home Office Neighbourhood Watch Guidance Leaflet (1980s)",
+          "provenance": "Adapted from early Home Office and Cheshire Constabulary Neighbourhood Watch guidance issued following the 1982…",
+          "summary": "Good neighbours are the best burglar alarm in Britain. Police officers cannot stand on every street corner twenty-four hours a day. By marking televisions and bicycles with your postcode, locking side gates, keeping an eye on elderly neighbours’ homes, and…"
         },
         {
           "letter": "B",
@@ -1572,21 +1572,21 @@
         },
         {
           "letter": "C",
-          "title": "Source C: Professor Sir Alec Jeffreys at the University of Leicester",
+          "title": "Source C: Sir Francis Galton’s Rolled Fingerprint Pattern Specimens (1892)",
+          "provenance": "Plate from Sir Francis Galton, Finger Prints (Macmillan, London, 1892; Wellcome Collection, CC BY 4.0 / Public Domain).",
+          "summary": "Plate \"FIG. 9. EXAMPLES OF OUTLINED PATTERNS\" from Sir Francis Galton’s Finger Prints (1892, Wellcome Collection), proving human friction ridges form permanent, unique arches, loops, and whorls."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Professor Sir Alec Jeffreys at the University of Leicester",
           "provenance": "Portrait of Professor Sir Alec Jeffreys at the University of Leicester (Wikimedia Commons, CC BY-SA 3.0 / Public Domain…",
           "summary": "Professor Sir Alec Jeffreys in his office at the University of Leicester, where on 10 September 1984 he discovered genetic DNA fingerprinting."
         },
         {
-          "letter": "D",
-          "title": "Source D: Sir Alec Jeffreys Recalls the 1986–88 Colin Pitchfork DNA Investigation",
-          "provenance": "Adapted from Professor Sir Alec Jeffreys’s public lectures recalling the world’s first forensic DNA murder…",
-          "summary": "The police had a seventeen-year-old youth, Richard Buckland, who had confessed to one of the Leicestershire murders. My X-ray film proved both victims were killed by the same man—and that Richard Buckland was completely innocent! Had it not been for DNA, he…"
-        },
-        {
           "letter": "E",
-          "title": "Source E: Home Office Neighbourhood Watch Guidance Leaflet (1980s)",
-          "provenance": "Adapted from early Home Office and Cheshire Constabulary Neighbourhood Watch guidance issued following the 1982…",
-          "summary": "Good neighbours are the best burglar alarm in Britain. Police officers cannot stand on every street corner twenty-four hours a day. By marking televisions and bicycles with your postcode, locking side gates, keeping an eye on elderly neighbours’ homes, and…"
+          "title": "Source E: Case Study — DNA Profiling in the 1986–88 Colin Pitchfork Investigation",
+          "provenance": "Summary of the world’s first forensic DNA murder investigation in Narborough, Leicestershire (1986–88), based on…",
+          "summary": "Police had arrested a seventeen-year-old youth, Richard Buckland, who had confessed to one of the Leicestershire murders. Professor Sir Alec Jeffreys’s DNA X-ray film proved both victims were killed by the same man—and that Richard Buckland was completely…"
         }
       ],
       "vocab": [
@@ -1811,15 +1811,15 @@
         },
         {
           "letter": "D",
-          "title": "Source D: Iris Bentley on Standing Outside Wandsworth Prison (28 January 1953)",
-          "provenance": "Adapted from Iris Bentley’s campaign memoir Let Him Have Justice (1988), recalling the morning of 28 January 1953.",
-          "summary": "At five to nine the crowd of thousands outside Wandsworth gates fell terribly silent. My father held my mother up as the prison clock struck nine and the warder came out to pin the execution notice onto the wooden board. People wept openly and tore the glass…"
+          "title": "Source D: Sydney Silverman MP Moving the Second Reading of the Murder (Abolition of Death Penalty) Bill (21 December 1964)",
+          "provenance": "Extract from Labour MP Sydney Silverman’s House of Commons speech introducing the Private Member’s Bill that suspended…",
+          "summary": "There is no longer any division of opinion about the facts: innocent men have been hanged, and the law has proved arbitrary in deciding who shall live and who shall die. The 1957 compromise has broken down completely in practice. Let this House now end a…"
         },
         {
           "letter": "E",
-          "title": "Source E: Sydney Silverman MP Moving the Second Reading of the Murder (Abolition of Death Penalty) Bill (21 December 1964)",
-          "provenance": "Extract from Labour MP Sydney Silverman’s House of Commons speech introducing the Private Member’s Bill that suspended…",
-          "summary": "There is no longer any division of opinion about the facts: innocent men have been hanged, and the law has proved arbitrary in deciding who shall live and who shall die. The 1957 compromise has broken down completely in practice. Let this House now end a…"
+          "title": "Source E: Iris Bentley on Standing Outside Wandsworth Prison (28 January 1953)",
+          "provenance": "Adapted from Iris Bentley’s campaign memoir Let Him Have Justice (1988), recalling the morning of 28 January 1953.",
+          "summary": "At five to nine the crowd of thousands outside Wandsworth gates fell terribly silent. My father held my mother up as the prison clock struck nine and the warder came out to pin the execution notice onto the wooden board. People wept openly and tore the glass…"
         }
       ],
       "vocab": [
@@ -1858,21 +1858,21 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "ep_2",
+          "id": "ep_3",
           "tariff": "8 marks",
           "prompt": "Q2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into housing conditions and poverty in Whitechapel, c1870–c1900? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
           "stimulus": []
         },
         {
-          "id": "ep_1",
-          "tariff": "4 marks",
-          "prompt": "Q1. Describe two features of housing and poor relief in Whitechapel, c1870–c1900: (a) Describe one feature of the Peabody Estate. [2 marks] (b) Describe one feature of the Whitechapel workhouses. [2 marks]",
+          "id": "ep_2",
+          "tariff": "2 Marks (3 Mins)",
+          "prompt": "1(a) Describe one feature of sweated trades and low-paid work in Whitechapel, c1870–c1900. [2 marks]",
           "stimulus": []
         },
         {
-          "id": "ep_3",
-          "tariff": "4 marks",
-          "prompt": "Q2(b). Study Source A. How could you follow up Source A to find out more about household overcrowding and occupations inside Whitechapel’s poorest rookery streets? In your answer, you must give the question you would ask and the type of source you would use.…",
+          "id": "ep_1",
+          "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+          "prompt": "1(a) Describe one feature of the Peabody Estate in Whitechapel. [2 marks] 1(b) Describe one feature of the Whitechapel workhouses. [2 marks]",
           "stimulus": []
         }
       ],
@@ -1911,9 +1911,9 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Charles Booth’s Descriptive Map of London Poverty — Whitechapel Sheet (1889)",
-          "provenance": "Colour-coded street survey map published in Charles Booth’s Life and Labour of the People in London (1889), compiled…",
-          "summary": "Extract from Charles Booth’s Descriptive Map of London Poverty (1889) centred on Whitechapel High Street and Commercial Street; solid black blocks mark Flower and Dean Street and Dorset Street (\"Lowest class. Vicious, semi-criminal\")."
+          "title": "Source A: \"The Nemesis of Neglect\" — Punch Cartoon on Whitechapel Slums (29 September 1888)",
+          "provenance": "Full-page satirical wood-engraving by Sir John Tenniel in Punch, or the London Charivari, 29 September 1888.",
+          "summary": "John Tenniel’s famous Punch cartoon \"The Nemesis of Neglect\" (29 September 1888), portraying a spectral killer branded \"CRIME\" emerging directly from Whitechapel’s neglected slum squalor."
         },
         {
           "letter": "B",
@@ -1923,15 +1923,15 @@
         },
         {
           "letter": "C",
-          "title": "Source C: \"The Nemesis of Neglect\" — Punch Cartoon on Whitechapel Slums (29 September 1888)",
-          "provenance": "Full-page satirical wood-engraving by Sir John Tenniel in Punch, or the London Charivari, 29 September 1888.",
-          "summary": "John Tenniel’s famous Punch cartoon \"The Nemesis of Neglect\" (29 September 1888), portraying a spectral killer branded \"CRIME\" emerging directly from Whitechapel’s neglected slum squalor."
+          "title": "Source C: Dr Thomas Barnardo Recalls Finding Homeless Boys on a Whitechapel Roof (c1870)",
+          "provenance": "Adapted from Dr Thomas John Barnardo’s account of rescuing East End street Arab boys in Whitechapel (published in Night…",
+          "summary": "Eleven lads lay huddled together for warmth upon the flat iron roof of a shed near Petticoat Lane, exposed to the biting frost without rags enough to cover their bones, nor a farthing for a fourpenny lodging bed. When I asked why they did not apply at the…"
         },
         {
           "letter": "D",
-          "title": "Source D: Dr Thomas Barnardo Recalls Finding Homeless Boys on a Whitechapel Roof (c1870)",
-          "provenance": "Adapted from Dr Thomas John Barnardo’s account of rescuing East End street Arab boys in Whitechapel (published in Night…",
-          "summary": "Eleven lads lay huddled together for warmth upon the flat iron roof of a shed near Petticoat Lane, exposed to the biting frost without rags enough to cover their bones, nor a farthing for a fourpenny lodging bed. When I asked why they did not apply at the…"
+          "title": "Source D: Charles Booth’s Descriptive Map of London Poverty — Whitechapel Sheet (1889)",
+          "provenance": "Colour-coded street survey map published in Charles Booth’s Life and Labour of the People in London (1889), compiled…",
+          "summary": "Extract from Charles Booth’s Descriptive Map of London Poverty (1889) centred on Whitechapel High Street and Commercial Street; solid black blocks mark Flower and Dean Street and Dorset Street (\"Lowest class. Vicious, semi-criminal\")."
         },
         {
           "letter": "E",
@@ -1976,21 +1976,21 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "ep_2",
+          "id": "ep_3",
           "tariff": "8 marks",
           "prompt": "Q2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into living conditions and transience in Whitechapel’s common lodging houses? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
           "stimulus": []
         },
         {
-          "id": "ep_1",
-          "tariff": "4 marks",
-          "prompt": "Q1. Describe two features of Whitechapel’s population and accommodation, c1870–c1900: (a) Describe one feature of common lodging houses in Whitechapel. [2 marks] (b) Describe one feature of Jewish migration to Whitechapel during the 1880s. [2 marks]",
+          "id": "ep_2",
+          "tariff": "2 Marks (3 Mins)",
+          "prompt": "1(a) Describe one feature of the settlement of migrants from Ireland and political tensions in Whitechapel, c1870–c1900. [2 marks]",
           "stimulus": []
         },
         {
-          "id": "ep_3",
-          "tariff": "4 marks",
-          "prompt": "Q2(b). Study Source B. How could you follow up Source B to find out more about how transience in Whitechapel’s common lodging houses hindered police crime investigations? In your answer, you must give the question you would ask and the type of source you…",
+          "id": "ep_1",
+          "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+          "prompt": "1(a) Describe one feature of common lodging houses in Whitechapel. [2 marks] 1(b) Describe one feature of Jewish migration to Whitechapel during the 1880s. [2 marks]",
           "stimulus": []
         }
       ],
@@ -2029,33 +2029,33 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Common Lodging Houses on Dorset Street, Spitalfields/Whitechapel (c1900)",
+          "title": "Source A: East London Observer Report on Anti-Jewish Disturbances in Whitechapel (September 1888)",
+          "provenance": "Adapted from contemporary local press reports in the East London Observer following the murder of Annie Chapman,…",
+          "summary": "Throughout Saturday morning threatening crowds gathered along Whitechapel Road and Commercial Street, repeating wild tales that a foreign Jewish shoemaker nicknamed \"Leather Apron\" had committed the Buck’s Row and Hanbury Street murders. Unoffending Hebrew…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Common Lodging Houses on Dorset Street, Spitalfields/Whitechapel (c1900)",
           "provenance": "Street photograph of Dorset Street taken c1900 (published in Jack London’s East End study The People of the Abyss,…",
           "summary": "Dorset Street, Whitechapel/Spitalfields (c1900); nearly every multi-storey brick building on Dorset Street operated as a fourpenny or eightpenny common lodging house."
         },
         {
-          "letter": "B",
-          "title": "Source B: Hugh Edward Hoare’s Eyewitness Account Inside a Whitechapel Lodging House (1888)",
+          "letter": "C",
+          "title": "Source C: Hugh Edward Hoare’s Eyewitness Account Inside a Whitechapel Lodging House (1888)",
           "provenance": "Description of a Whitechapel common lodging house by philanthropist and later MP Hugh Edward Hoare, published in the…",
           "summary": "Passing the outer door, we found ourselves opposite a little window in a recess, where the \"deputy\", or manager, sits to collect the fourpence for the night’s lodging. Passing through the second door, we enter a low \"kitchen\", where about twenty men and women…"
         },
         {
-          "letter": "C",
-          "title": "Source C: Polish-Jewish Refugee Tailor Abraham Mund’s Sweating-Committee Testimony (1888)",
+          "letter": "D",
+          "title": "Source D: Polish-Jewish Refugee Tailor Abraham Mund’s Sweating-Committee Testimony (1888)",
           "provenance": "Adapted from verbatim refugee tailor evidence given through a Yiddish interpreter before the House of Lords Select…",
           "summary": "When I landed at London Docks from Poland in 1883, knowing no word of English and fleeing the terror against our people, a countryman led me straight to a garret workshop off Brick Lane. Ten of us pressed and stitched coats eighteen hours a day in a room…"
         },
         {
-          "letter": "D",
-          "title": "Source D: Reference Map — Migrant Settlement, London Docks & Radical Clubs in Whitechapel (c1870–c1900)",
-          "provenance": "HistoryStep Mercator GIS Street Map compiled from official London Borough GIS boundaries and historic…",
-          "summary": "Whitechapel Historic Environment Street Map (c1870–c1900), showing how the London Docks, Brick Lane Jewish settlement, Berner Street Socialist Club, and Dorset Street lodging houses compressed into one square mile."
-        },
-        {
           "letter": "E",
-          "title": "Source E: East London Observer Report on Anti-Jewish Disturbances in Whitechapel (September 1888)",
-          "provenance": "Adapted from contemporary local press reports in the East London Observer following the murder of Annie Chapman,…",
-          "summary": "Throughout Saturday morning threatening crowds gathered along Whitechapel Road and Commercial Street, repeating wild tales that a foreign Jewish shoemaker nicknamed \"Leather Apron\" had committed the Buck’s Row and Hanbury Street murders. Unoffending Hebrew…"
+          "title": "Source E: Reference Map — Migrant Settlement, London Docks & Radical Clubs in Whitechapel (c1870–c1900)",
+          "provenance": "HistoryStep Mercator GIS Street Map compiled from official London Borough GIS boundaries and historic 1888–94…",
+          "summary": "Whitechapel Historic Environment Street Map (c1870–c1900), showing how the London Docks, Brick Lane Jewish settlement, Berner Street Socialist Club, and Dorset Street lodging houses compressed into one square mile."
         }
       ],
       "vocab": [
@@ -2094,21 +2094,21 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "ep_2",
+          "id": "ep_3",
           "tariff": "8 marks",
           "prompt": "Q2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into the difficulties of policing Whitechapel in the late 1880s? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
           "stimulus": []
         },
         {
-          "id": "ep_1",
-          "tariff": "4 marks",
-          "prompt": "Q1. Describe two features of policing in Whitechapel, c1870–c1900: (a) Describe one feature of the work of an H Division ‘beat constable’. [2 marks] (b) Describe one feature of protection rackets in Whitechapel. [2 marks]",
+          "id": "ep_2",
+          "tariff": "2 Marks (3 Mins)",
+          "prompt": "1(a) Describe one feature of how alcohol and pubs made Whitechapel difficult to police, c1870–c1900. [2 marks]",
           "stimulus": []
         },
         {
-          "id": "ep_3",
-          "tariff": "4 marks",
-          "prompt": "Q2(b). Study Source B. How could you follow up Source B to find out more about violent assaults on H Division beat constables in Whitechapel? In your answer, you must give the question you would ask and the type of source you would use. [4 marks]",
+          "id": "ep_1",
+          "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+          "prompt": "1(a) Describe one feature of the work of an H Division beat constable in Whitechapel. [2 marks] 1(b) Describe one feature of protection rackets in Whitechapel. [2 marks]",
           "stimulus": []
         }
       ],
@@ -2153,15 +2153,15 @@
         },
         {
           "letter": "B",
-          "title": "Source B: H Division Night Sergeant’s Beat Report on Patrolling Flower and Dean Street (1888)",
-          "provenance": "Composite extract from H Division Leman Street station night-duty testimony and Inspector Edmund Reid’s recollections…",
-          "summary": "No single constable dare venture down the dark courts off Flower and Dean Street or Thrawl Street after midnight when the gin houses turn out their custom. At the first echo of regulation boots upon the flags, lookouts whistle from the upper windows, thieves…"
+          "title": "Source B: Metropolitan Police Instruction Book on Beat Constables’ Duties (1886)",
+          "provenance": "Official regulations from the Metropolitan Police Instruction Book issued to every recruit joining the force, revised…",
+          "summary": "The Constable will patrol his beat steadily at two-and-a-half miles per hour, never loitering in conversation nor entering any public house save in the immediate execution of duty. He must know every court, alley, and doorway upon his ground, command his…"
         },
         {
           "letter": "C",
-          "title": "Source C: Metropolitan Police Instruction Book on Beat Constables’ Duties (1886)",
-          "provenance": "Official regulations from the Metropolitan Police Instruction Book issued to every recruit joining the force, revised…",
-          "summary": "The Constable will patrol his beat steadily at two-and-a-half miles per hour, never loitering in conversation nor entering any public house save in the immediate execution of duty. He must know every court, alley, and doorway upon his ground, command his…"
+          "title": "Source C: H Division Night Sergeant’s Beat Report on Patrolling Flower and Dean Street (1888)",
+          "provenance": "Composite extract from H Division Leman Street station night-duty testimony and Inspector Edmund Reid’s recollections…",
+          "summary": "No single constable dare venture down the dark courts off Flower and Dean Street or Thrawl Street after midnight when the gin houses turn out their custom. At the first echo of regulation boots upon the flags, lookouts whistle from the upper windows, thieves…"
         },
         {
           "letter": "D",
@@ -2212,21 +2212,21 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "ep_2",
+          "id": "ep_3",
           "tariff": "8 marks",
           "prompt": "Q2(a). Study Sources A and B. How useful are Sources A and B for an enquiry into why the police failed to catch ‘Jack the Ripper’ in 1888? Explain your answer, using Sources A and B and your knowledge of the historical context. [8 marks]",
           "stimulus": []
         },
         {
-          "id": "ep_1",
-          "tariff": "4 marks",
-          "prompt": "Q1. Describe two features of responses to the Whitechapel murders in 1888: (a) Describe one feature of CID investigative policing techniques in 1888. [2 marks] (b) Describe one feature of the Whitechapel Vigilance Committee. [2 marks]",
+          "id": "ep_2",
+          "tariff": "2 Marks (3 Mins)",
+          "prompt": "1(a) Describe one feature of the rivalry between the Metropolitan Police and the City of London Police in 1888. [2 marks]",
           "stimulus": []
         },
         {
-          "id": "ep_3",
-          "tariff": "4 marks",
-          "prompt": "Q2(b). Study Source A. How could you follow up Source A to find out more about how CID detectives investigated public tip-offs in Whitechapel after 30 September 1888? In your answer, you must give the question you would ask and the type of source you would…",
+          "id": "ep_1",
+          "tariff": "4 Marks (2 × 2 Marks • 5 Mins)",
+          "prompt": "1(a) Describe one feature of CID investigative policing techniques in Whitechapel in 1888. [2 marks] 1(b) Describe one feature of the Whitechapel Vigilance Committee (1888). [2 marks]",
           "stimulus": []
         }
       ],
@@ -2265,27 +2265,27 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Metropolitan Police House-to-House Handbill — \"POLICE NOTICE. TO THE OCCUPIER.\" (30 September 1888)",
-          "provenance": "Official printed Metropolitan Police Office house-to-house handbill dated 30 September 1888 (The National Archives,…",
-          "summary": "Original printed Metropolitan Police handbill (\"POLICE NOTICE. TO THE OCCUPIER.\", 30th September 1888): 80,000 copies were delivered door-to-door across Whitechapel appealing for suspicion against local residents."
-        },
-        {
-          "letter": "B",
-          "title": "Source B: The Red-Ink \"Dear Boss\" Letter Sent to the Central News Agency (25 September 1888)",
-          "provenance": "Anonymous red-ink letter dated 25 September 1888 sent to the Central News Agency in London and forwarded to Scotland…",
-          "summary": "Page 2 of the original red-ink \"Dear Boss\" letter (received by the Central News Agency on 27 September 1888, MEPO 3/142), signed \"yours truly Jack the Ripper\" (\"Dont mind me giving the trade name\")."
-        },
-        {
-          "letter": "C",
-          "title": "Source C: Coroner Wynne Baxter & Surgeon Dr George Bagster Phillips at Annie Chapman’s Inquest (September 1888)",
+          "title": "Source A: Coroner Wynne Baxter & Surgeon Dr George Bagster Phillips at Annie Chapman’s Inquest (September 1888)",
           "provenance": "Adapted from verbatim medical inquest testimony recorded by East Middlesex Coroner Wynne Baxter at the Whitechapel…",
           "summary": "Dr George Bagster Phillips, Divisional Police Surgeon of H Division, deposed on oath before Coroner Wynne Baxter: \"The throat had been severed deeply, and the post-mortem examination indicates that the perpetrator possessed considerable anatomical knowledge…"
         },
         {
-          "letter": "D",
-          "title": "Source D: George Lusk’s Whitechapel Vigilance Committee Petition to the Home Secretary (September 1888)",
+          "letter": "B",
+          "title": "Source B: Metropolitan Police House-to-House Handbill — \"POLICE NOTICE. TO THE OCCUPIER.\" (30 September 1888)",
+          "provenance": "Official printed Metropolitan Police Office house-to-house handbill dated 30 September 1888 (The National Archives,…",
+          "summary": "Original printed Metropolitan Police handbill (\"POLICE NOTICE. TO THE OCCUPIER.\", 30th September 1888): 80,000 copies were delivered door-to-door across Whitechapel appealing for suspicion against local residents."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: George Lusk’s Whitechapel Vigilance Committee Petition to the Home Secretary (September 1888)",
           "provenance": "Adapted from public petitions and press notices issued by Chairman George Lusk on behalf of the Whitechapel Vigilance…",
           "summary": "We, the undersigned tradesmen and inhabitants of Whitechapel, view with alarm the utter failure of the police authorities to bring the perpetrator of these atrocities to justice. Seeing that the Home Secretary declines to offer a Government reward, our…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: The Red-Ink \"Dear Boss\" Letter Sent to the Central News Agency (25 September 1888)",
+          "provenance": "Anonymous red-ink letter dated 25 September 1888 sent to the Central News Agency in London and forwarded to Scotland…",
+          "summary": "Page 2 of the original red-ink \"Dear Boss\" letter (received by the Central News Agency on 27 September 1888, MEPO 3/142), signed \"yours truly Jack the Ripper\" (\"Dont mind me giving the trade name\")."
         },
         {
           "letter": "E",

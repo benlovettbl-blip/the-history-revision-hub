@@ -9,6 +9,8 @@
  *    switches the single museum frame calmly without screen clutter.
  */
 
+import { renderGlossaryTermHTML } from './escape_room_brand.js';
+
 function escapeAttr(str) {
   return String(str || '').replace(/"/g, '&quot;');
 }
@@ -110,7 +112,7 @@ export function renderPlatformEvidenceDeskHTML({
         alt: 'September 1939 Imperial War Museums photograph of a policeman checking an evacuee toddler’s coat label beside a railway luggage carriage while older children wait with suitcases and gas-mask boxes',
         badge: 'Imperial War Museums • Operation Pied Piper (1 Sept 1939)',
         caption:
-          '<strong>1 September 1939:</strong> Over <strong>1.5 million</strong> children, mothers, and teachers evacuated from target cities in three days. Every ten-year-old wore a brown coat label and had to carry their own luggage onto the train unaided.',
+          `<strong>1 September 1939:</strong> Under ${renderGlossaryTermHTML('Operation Pied Piper', 'The plan that moved 1.5 million children, mothers, and teachers out of British cities in three days.')}, over <strong>1.5 million</strong> people left target cities. Every ten-year-old wore a brown coat label and carried their own bag.`,
       },
     ],
     witnessButtons: [
@@ -150,7 +152,7 @@ export function renderCountryBilletDeskHTML({
         alt: '1941 Imperial War Museums photograph of a British evacuee boy tipping a bucket to feed white pigs inside a rural Devon farm barn',
         badge: 'IWM Archive • British Evacuee on a Devon Farm (1941)',
         caption:
-          '<strong>British Evacuees:</strong> Moved safely inside Britain away from city bombing. Because few bombs fell during the quiet first winter—nicknamed the <strong>‘Phoney War’</strong>—thousands of homesick evacuees drifted back home to their parents before the 1940 Blitz.',
+          `<strong>British Evacuees:</strong> ${renderGlossaryTermHTML('Billeting', 'Finding a safe village home for an evacuee child to stay in during the war.')} placed city children in quiet country homes. Few bombs fell in the first winter (the <strong>‘Phoney War’</strong>), so thousands went home before the 1940 Blitz.`,
       },
       {
         tabIcon: '🏷️',
@@ -159,7 +161,7 @@ export function renderCountryBilletDeskHTML({
         alt: 'December 1938 photograph of three Jewish Kindertransport refugee girls wearing numbered landing tags around their necks and carrying rolled blankets at Harwich docks',
         badge: 'Harwich Docks (Dec 1938) • Kindertransport Child Refugees',
         caption:
-          '<strong>The Kindertransport (Dec 1938 – Sept 1939):</strong> Nearly <strong>10,000</strong> mostly Jewish child refugees escaped Nazi persecution in Germany, Austria, and Czechoslovakia <strong>alone without their parents</strong>—and could not return home.',
+          `<strong>The ${renderGlossaryTermHTML('Kindertransport', 'Rescue trains from Dec 1938 to Sept 1939 that brought nearly 10,000 mostly Jewish children to safety in Britain alone.')} (Dec 1938 – Sept 1939):</strong> Nearly <strong>10,000</strong> mostly Jewish child refugees fled Nazi danger <strong>alone without their parents</strong>. Most could not return home.`,
       },
     ],
     witnessButtons: [
@@ -201,17 +203,17 @@ export function renderBlitzEvidenceDeskHTML({
         alt: '1940 Imperial War Museums photograph of a boy carrying his cardboard gas-mask box stepping out of a curved corrugated-steel garden Anderson shelter',
         badge: 'IWM Archive • Outdoor Garden Anderson Shelter (1940)',
         caption:
-          '<strong>For Homes WITH a Garden:</strong> Families bolted six curved corrugated-steel sheets into a trench and piled 15 inches of garden soil on top to absorb bomb shockwaves while blackout curtains hid street light.',
+          `<strong>Black Saturday (7 Sept 1940):</strong> Over 300 bombers attacked London, starting the Blitz. Councils gave out <strong>over 2 million</strong> steel Anderson shelters. At night, every ${renderGlossaryTermHTML('ARP Warden', 'Air Raid Precautions volunteer who checked blackout curtains and helped keep streets safe during air raids.')} checked blackout curtains.`,
       },
       {
         tabIcon: '📐',
-        tabLabel: 'Source B: Indoor Morrison Shelter',
+        tabLabel: 'Source B: Home Shelter Choice',
         badgeIcon: '📐',
         img: '/units/ks2_ww2/assets/morrison_shelter_indoor_1941.jpg',
         alt: '1941 Ministry of Information cutaway diagram showing a father lifting the wire-mesh side of a rectangular steel-topped indoor Morrison table shelter in a living room',
         badge: 'Ministry of Information (1941) • Indoor Morrison Table Shelter',
         caption:
-          '<strong>For Upstairs Flats with NO Garden:</strong> City families slept inside a heavy steel-topped <strong>Morrison Shelter</strong> cage in the ground-floor room (which doubled as a dinner table by day!) or sheltered on Underground Tube platforms.',
+          '<strong>For Flats with NO Garden:</strong> City families slept inside a steel-topped <strong>Morrison Shelter</strong> cage indoors (a dinner table by day!). In London, over 150,000 people also sheltered deep on <strong>Tube station platforms</strong>.',
       },
     ],
   });
@@ -238,7 +240,7 @@ export function renderRationEvidenceDeskHTML({
         alt: '1941 Imperial War Museums photograph of a British shopper and grocer beside brass balance scales and tins of Bird’s Egg Substitute Powder',
         badge: 'IWM Archive (1941) • Ration Counter & Egg Powder',
         caption:
-          '<strong>Fair Shares for All (Jan 1940 – July 1954):</strong> Every shopper registered at one grocer. Adults received just <strong>1 fresh egg</strong>, <strong>2 oz butter</strong>, <strong>4 oz bacon</strong>, and <strong>8 oz sugar</strong> per week so U-boat blockades could not starve poorer families.',
+          `<strong>Fair Shares (Jan 1940 – July 1954):</strong> Britain imported <strong>over 70%</strong> of its food by ship. Every ${renderGlossaryTermHTML('ration book', 'A small paper booklet of coupons that gave each person a fair weekly share of scarce food.')} allowed <strong>1 egg</strong>, <strong>2 oz (~57g) butter</strong>, <strong>4 oz (~113g) bacon</strong>, and <strong>8 oz (~227g) sugar</strong> per adult each week.`,
       },
       {
         tabIcon: '🥕',
@@ -289,7 +291,7 @@ export function renderBletchleyEvidenceDeskHTML({
         alt: 'Wartime archival photograph of women codebreakers and clerks working at wooden cipher desks inside Bletchley Park',
         badge: 'Bletchley Park Archive • Cipher Room Staff',
         caption:
-          '<strong>Secret Listeners:</strong> Over <strong>75% of Bletchley Park’s 10,000 staff were women</strong> (WRNS ‘Wrens’ and civilian clerks). Every worker signed the Official Secrets Act and kept silent for <strong>roughly 30 years—until the 1970s</strong>!',
+          `<strong>Secret Listeners:</strong> Around <strong>75% (7,500) of Bletchley Park’s 10,000 staff were women</strong>. Each ${renderGlossaryTermHTML('cipher', 'A secret code system that swaps or scrambles letters so enemies cannot read a message.')} team signed the ${renderGlossaryTermHTML('Official Secrets Act', 'A strict British law banning workers from telling anyone—even family—about secret war jobs.')} and kept silent for about <strong>30 years until the 1970s</strong>.`,
       },
       {
         tabIcon: '⚙️',
@@ -299,7 +301,7 @@ export function renderBletchleyEvidenceDeskHTML({
         alt: 'Electromechanical Turing-Welchman Bombe cabinet with rows of coloured rotating codebreaking drums at Bletchley Park',
         badge: 'Bletchley Park Archive • Turing-Welchman Bombe Drums',
         caption:
-          '<strong>Cracking Enigma:</strong> Using predictable <strong>6:00 AM German weather forecasts</strong> (‘cribs’), spinning Bombe drums found the daily Enigma rotor setting (<strong>B – R – K</strong>) to steer Allied food ships safely past Atlantic U-boats!',
+          `<strong>Cracking ${renderGlossaryTermHTML('Enigma', 'A German machine that scrambled radio messages into secret codes using rotating wheels.')}:</strong> <strong>Polish codebreakers</strong> shared vital early clues with Britain. <strong>Alan Turing</strong> helped build the Bombe machine so morning weather clues revealed daily settings and protected food ships.`,
       },
     ],
     witnessButtons: [

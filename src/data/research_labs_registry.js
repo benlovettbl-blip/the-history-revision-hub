@@ -50,10 +50,9 @@ export const RESEARCH_LABS_HUB_SEO = {
   slug: 'research-labs',
   aliases: ['research-lab', 'research_labs', 'labs', 'history-research-labs'],
   heading: 'History Research Labs — Interactive Archival & Source Enquiry Studio',
-  seoTitle:
-    'History Research Labs | GCSE & KS3 Source Analysis, Evidence Audit & Cross-Archive | HistoryStep',
+  seoTitle: 'History Research Labs | GCSE & KS3 Source Tools | HistoryStep',
   metaDescription:
-    'Explore free, zero-login History Research Labs for KS3 and GCSE History (Edexcel, AQA & OCR): Evidence Audit AI fact-checking, Cross-Archive Explorer across 2,056 primary sources, History Escape Rooms, and The Historian’s Cut.',
+    'Free, zero-login History Research Labs for KS3 & GCSE (Edexcel, AQA & OCR): Evidence Audit, Cross-Archive Explorer, Escape Rooms & Historian’s Cut.',
   priority: '0.92',
 };
 
@@ -65,10 +64,9 @@ export const RESEARCH_LABS_REGISTRY = [
     keyStages: ['KS3', 'GCSE'],
     title: 'Evidence Audit',
     tabLabel: 'Evidence Audit',
-    seoTitle:
-      'Evidence Audit: Fact-Check AI History Against Primary Sources (KS3 & GCSE) | HistoryStep',
+    seoTitle: 'Evidence Audit: Fact-Check AI History (GCSE/KS3) | HistoryStep',
     metaDescription:
-      'Free GCSE & KS3 History Research Lab: put AI-written history summaries on trial against real primary sources across 112 verified cases and 38 UK History courses (Edexcel, AQA & OCR).',
+      'Free GCSE & KS3 source analysis lab: put AI history claims on trial against real primary sources across 112 verified cases and 38 UK History courses.',
     keywords: [
       'history evidence audit',
       'gcse history source analysis game',
@@ -125,10 +123,9 @@ export const RESEARCH_LABS_REGISTRY = [
     keyStages: ['KS3', 'GCSE'],
     title: 'Cross-Archive Explorer',
     tabLabel: 'Cross-Archive Explorer',
-    seoTitle:
-      'Cross-Archive Explorer: Compare 2,056 Primary Sources Across Centuries (KS3 & GCSE) | HistoryStep',
+    seoTitle: 'Cross-Archive Explorer: 2,056 Primary Sources | HistoryStep',
     metaDescription:
-      'Free History Research Lab indexing 2,056 primary sources across 37 UK KS3 & GCSE History courses. Compare historical sources across centuries and audit whose voices are preserved or silenced.',
+      'Search and compare 2,056 primary sources across 37 KS3 & GCSE History courses. Trace change over time and spot whose voices are preserved or absent.',
     keywords: [
       'cross archive history explorer',
       'compare primary sources gcse history',
@@ -186,10 +183,9 @@ export const RESEARCH_LABS_REGISTRY = [
     keyStages: ['KS2', 'KS3', 'GCSE'],
     title: 'History Escape Rooms',
     tabLabel: 'Escape Rooms',
-    seoTitle:
-      'History Escape Rooms (Beta) | Free GCSE, KS3 & KS2 Prototypes | HistoryStep',
+    seoTitle: 'Free History Escape Rooms | GCSE, KS3 & KS2 | HistoryStep',
     metaDescription:
-      'Try experimental History Escape Room prototypes in HistoryStep Research Labs — free, zero-login archival puzzle rooms for GCSE, KS3 & KS2 in testing.',
+      'Play free online History Escape Rooms for GCSE, KS3 & KS2. Crack real archival ciphers, maps & primary sources with zero login required.',
     keywords: [
       'history escape rooms',
       'gcse history escape room',
@@ -197,15 +193,15 @@ export const RESEARCH_LABS_REGISTRY = [
     ],
     icon: 'fa-key',
     iconTone: 'is-gold',
-    stage: 'trial',
+    stage: 'graduating',
     reviewFlag: null,
-    feedbackProfile: 'prototype',
+    feedbackProfile: 'analytical',
     isSensitive: false,
     reviewNote: '',
     overviewSummary:
-      'Experimental archival puzzle rooms currently in testing. They are still being refined — try a room and help us fix pacing and puzzle clarity.',
+      'Graduated to its own Escape Rooms hub — free archival escape rooms & labs for KS2, KS3 & GCSE with Easy Read, hints, and revision debriefs.',
     heroSubtitle:
-      'Experimental archival puzzle rooms housed in <strong>Research Labs for open testing</strong>. They are not finished curriculum units yet — try a prototype in class or solo, and tap <strong>Rate Prototype</strong> in the top bar to flag anything that feels unclear or clunky.',
+      '<strong>Graduated from Research Labs!</strong> History Escape Rooms &amp; Archival Labs now live on their own dedicated hub at <strong>/escape-rooms/</strong> with zero logins and full unit links.',
     testingQuestion:
       'Do the archival puzzles fit a 15–20 minute window with the 3-tier hint ladder, and does the automated self-debrief lock in historical knowledge?',
     researchLog: {
@@ -239,10 +235,9 @@ export const RESEARCH_LABS_REGISTRY = [
     keyStages: ['KS3', 'GCSE'],
     title: "The Historian's Cut",
     tabLabel: "The Historian's Cut",
-    seoTitle:
-      "The Historian's Cut: Why Historians Disagree Using the Same Archive (KS3 & GCSE AO4) | HistoryStep",
+    seoTitle: 'The Historian’s Cut: GCSE & KS3 Interpretations | HistoryStep',
     metaDescription:
-      'Free KS3 & GCSE History interpretations lab (AO4): sort the exact same primary archive into two rival historical accounts to see why historians reach different conclusions without falling into simple bias.',
+      'Free GCSE & KS3 historical interpretations lab: sort the same primary archive into two rival accounts to see why historians disagree using evidence.',
     keywords: [
       'historians cut history lab',
       'why historians disagree gcse ao4',
@@ -293,10 +288,9 @@ export const RESEARCH_LABS_REGISTRY = [
   keyStages: ['GCSE'],
   title: 'Causal Bridge Lab',
   tabLabel: 'Causal Bridge',
-  seoTitle:
-    'Causal Bridge Lab: Analytical Narrative Sequencer for GCSE History (Edexcel, AQA & OCR) | HistoryStep',
+  seoTitle: 'Causal Bridge Lab: GCSE Narrative Sequencer | HistoryStep',
   metaDescription:
-    'Free GCSE History Research Lab: sequence 4-card turning points, diagnose "Sequence vs Causation" links, and clear the 2-stimulus ceiling across all 28 Edexcel, AQA & OCR courses.',
+    'Free GCSE History lab for Edexcel, AQA & OCR: sequence turning points, distinguish causation from chronology & build Grade 8/9 analytical narratives.',
   keywords: [
     'causal bridge lab gcse history',
     'edexcel paper 2 narrative account revision',

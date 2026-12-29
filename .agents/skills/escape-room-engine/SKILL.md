@@ -7,7 +7,7 @@ description: Official v4 evidence-grounded pedagogical, ethical, accessibility, 
 
 Use this standard whenever authoring, upgrading, or auditing any **History Escape Room** or **Showcase Simulation** (`src/interactive_labs/*_escape.js`, `domesday_stubitone.js`, `ww2_homefront.js`, `elizabeth_mary_escape.js`, `american_west_gold_rush.js`, `ks2_*_lab.js`, and all future unit Escape Rooms).
 
-> **Research Basis:** Grounded in [deep_research_ks3_gcse_history_escape_rooms.md](file:///c:/Projects/historystep/audits/deep_research/deep_research_ks3_gcse_history_escape_rooms.md) (López-Pernas 2024; Buchner, Rüter & Kerres 2022; Veldkamp et al. 2020/2022; Mayer Coherence Principle; Wineburg 1991/2001/2021; Counsell 2011; Ofsted 2021/2023; BDA Style Guide 2023; Historical Association TEACH 2007; IHRA/USHMM/UCL Holocaust Education).
+> **Research Basis:** Grounded in [deep_research_ks3_gcse_history_escape_rooms.md](file:///c:/Projects/historystep/audits/deep_research/deep_research_ks3_gcse_history_escape_rooms.md) and [deep_research_escape_room_puzzle_mechanics.md](file:///c:/Projects/historystep/audits/deep_research/deep_research_escape_room_puzzle_mechanics.md) (López-Pernas 2024; Buchner, Rüter & Kerres 2022; Veldkamp et al. 2020/2022; Mayer Coherence Principle; Wineburg 1991/2001/2021; Counsell 2011; Ofsted 2021/2023; BDA Style Guide 2023; Historical Association TEACH 2007; IHRA/USHMM/UCL Holocaust Education).
 
 ---
 
@@ -46,6 +46,13 @@ Gameplay must execute genuine disciplinary thinking—never trivia recall dresse
 ### Anti-Brute-Force Input & Cooldown Standard (`escape_room_brand.js`)
 - **Ban Brittle Free-Text String-Match Locks:** Never use exact-match `<input type="text">` password boxes where minor typos (`Treaty of Versaille`, `Lloyd George` vs `David Lloyd George`) block progression. Use structured selectors, multi-drop matrices, clickable text highlights, or normalised token banks.
 - **Compound Verifiable Inputs + Diagnostic Cooldown:** Require compound answers (e.g., claim + corroborating source) and trigger a `5–10s` calm diagnostic cooldown (`createDiagnosticCooldown` + `renderDiagnosticCooldownHTML`) with targeted historical micro-feedback on wrong submissions so pupils cannot spam clicks.
+
+### 3B. Human Puzzle Mechanics Library (18 Tactile Archetypes & Zero Disguised-MCQ Law)
+Grounded in [deep_research_escape_room_puzzle_mechanics.md](file:///c:/Projects/historystep/audits/deep_research/deep_research_escape_room_puzzle_mechanics.md) (*The Room*, *Professor Layton*, *Rusty Lake*, and physical escape rooms):
+- **Zero Disguised-MCQ Law:** Never use 3- or 4-option multiple-choice trivia questions as an Escape Room lock. Every lock must contain a real **information gap** solved through direct observation, spatial manipulation, or cross-referenced evidence.
+- **Variety Law (`>= 4` Distinct Mechanics):** Combine distinct archetypes across 5 families — *Spatial & Physical Movement* (sliding-block clearance, path rotation, mirror beam reflection, packing-fit crates), *Reconstruction & Visual Forensics* (shattered-tile reassembly, stencil overlay, side-by-side tampering, true detail magnifier), *Mechanical Locks & Tumblers* (coupled concentric rings, cryptex wheels, interlocking bolts), *Logic & Deduction* (balance scale, deductive grid, elimination matrix, cause-and-effect bench), and *Codes & Signal* (comparative Rosetta symbol cipher, archive/book code, rhythm replay). Never repeat the same mechanic back-to-back.
+- **Instant Experimentation vs. Lock Cooldowns:** Never throttle dragging blocks, turning tiles, rotating mirrors, placing crate pieces, or spinning rings. Reserve `createDiagnosticCooldown()` strictly for **final combination or verdict submissions** (e.g. a cryptex dial check).
+- **2-Second Clarity & Multi-Modal Controls:** Pair touch/pointer drag with clear tap/button fallbacks so every puzzle plays cleanly on desktops, Chromebooks, and iPads.
 
 ---
 
@@ -104,10 +111,13 @@ Any escape room shared across Key Stages (such as `elizabeth_mary_escape.js` mou
    - **KS3 (Ages 11–14):** Avg `14–18` words/sentence (hard cap `<= 25w`).
    - **GCSE (Ages 14–16):** Avg `16–20` words/sentence (hard cap `<= 28w`; zero dense run-on clauses).
    - Introduce every Tier-3 historical term in plain English on first mention; use everyday English for roles and tools (*magnifying glass*, *reports*, *drawings*).
+9. **100% Authentic Archive & Zero Drawn Scene SVGs Law:**
+   - **Permitted:** Commercial-cleared museum/archival photographs, paintings, manuscripts, patents, and genuine Natural Earth `d3-geo` cartographic maps — paired with crisp HTML/CSS interactive overlays (numbered hotspots, magnifier lenses, candlelight spotlight masks, comparison plates, and curatorial specimen cards).
+   - **Unconditionally Banned:** Both AI-generated historical imagery (Nano Banana, etc.) **and** hand-coded inline `<svg>` drawings of historical buildings, landscapes, animals, tombs, tools, furniture, or clothing.
 
 ---
 
-## 8. The 10-Point Quality Audit Rubric (20 pts Max) & Eight Banned Anti-Patterns
+## 8. The 10-Point Quality Audit Rubric (20 pts Max) & Nine Banned Anti-Patterns
 Score every room before deployment (`0` = Fails, `1` = Partial, `2` = Gold Standard). **Thresholds:** `17–20` = Ready; `13–16` = Revision Required; `<= 12` = Redesign Required. **Zero on Criterion 8 = Automatic Disqualification.**
 
 | # | Audit Criterion | 0 — Fails Standard | 1 — Partial / Needs Revision | 2 — Meets Gold Standard |
@@ -123,7 +133,7 @@ Score every room before deployment (`0` = Fails, `1` = Partial, `2` = Gold Stand
 | 9 | **KS3/GCSE Calibration & Transfer** | Reading load or cognitive demand mismatches age group. | Age-appropriate reading, misses AO3 utility or blurs AO3/AO4. | Calibrated reading caps (`80–120w` KS3; `120–180w` GCSE), `3–5` stages, invisible rehearsal of schemas or AO1–AO4. |
 | 10 | **Automated Post-Escape Debrief** | Ends on a bare victory/timer screen with no reflection. | Static summary paragraph only, no active retrieval. | Full 4-step `2–3` min Self-Debrief: Mastery Profile, Evidence Locker + Beyond-the-Room, Cold Transfer + Model Check, Portable Case File Card. |
 
-### Eight Red-Flag Anti-Patterns (Unconditionally Banned)
+### Nine Red-Flag Anti-Patterns (Unconditionally Banned)
 1. **First-Person Atrocity or Captivity Role-Play** ("Escape the Ghetto/Camp/Slave Ship" or perpetrator avatars).
 2. **Text-Trapped-in-Parchment Images** (flattening primary text into JPEGs/PNGs that break TTS and dyslexia tools).
 3. **Time-Deduction Hint Penalties and Hard-Reset Game Overs** (subtracting seconds or wiping back to Stage 1).
@@ -132,3 +142,5 @@ Score every room before deployment (`0` = Fails, `1` = Partial, `2` = Gold Stand
 6. **Brittle Free-Text String-Match Padlocks** (rejecting valid spellings/aliases on exact string checks).
 7. **"Biased = Useless" Source Traps** (rewarding dismissal of primary sources merely for bias without provenance utility).
 8. **The Naked Victory Screen** (ending on confetti/timer without the 2–3 minute automated self-debrief).
+9. **Coder-Drawn Scene SVGs or AI-Generated Historical Scenes** (inline `<svg>` illustrations of buildings, people, animals, landscapes, or artefacts, or any AI-generated historical imagery — use only authentic archival photographs/sources and genuine Natural Earth geographic maps).
+10. **Disguised Multiple-Choice Worksheets** (3- or 4-option trivia questions dressed up as room locks with giveaway wording instead of genuine tactile/deductive puzzle mechanics).

@@ -70,7 +70,15 @@
   display: flex;
   align-items: center;
   gap: 3px;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  max-width: 100%;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.dst-step-strip::-webkit-scrollbar {
+  display: none;
 }
 
 .dst-mobile-step-nav {
@@ -130,6 +138,8 @@
   font-size: 0.7rem;
   font-weight: 800;
   line-height: 1.2;
+  white-space: nowrap;
+  flex-shrink: 0;
   cursor: pointer;
   touch-action: manipulation;
   transition: all 0.16s ease;
@@ -322,8 +332,8 @@
 .dst-cover-art-box {
   position: relative;
   width: 100%;
-  aspect-ratio: 16 / 8.2;
-  max-height: 240px;
+  display: flex;
+  flex-direction: column;
   border-radius: 14px;
   border: 2px solid #b45309;
   overflow: hidden;
@@ -331,18 +341,22 @@
   box-shadow: 0 10px 26px rgba(0, 0, 0, 0.5);
 }
 
+.dst-cover-art-box .domesday-diorama-img {
+  width: 100%;
+  max-height: 250px;
+  object-fit: contain;
+  display: block;
+}
+
 .dst-cover-plate-badge {
-  position: absolute;
-  left: 10px;
-  bottom: 10px;
-  right: 10px;
-  padding: 5px 10px;
-  border-radius: 8px;
-  background: rgba(12, 10, 9, 0.86);
-  border: 1px solid rgba(245, 158, 11, 0.55);
+  position: static;
+  padding: 7px 11px;
+  background: rgba(12, 10, 9, 0.96);
+  border-top: 1px solid rgba(245, 158, 11, 0.45);
   color: #fde68a;
   font-size: 0.72rem;
   font-weight: 800;
+  line-height: 1.35;
 }
 
 .dst-cast-strip-wrap {
@@ -477,8 +491,59 @@
 }
 
 /* =========================================================================
-   1086 TIME-TRAVEL ESCAPE ROOM: 3x3 CHARTER PUZZLE, BRASS TAX VAULT & PLATES
+   1086 TIME-TRAVEL ESCAPE ROOM: CHARTER AUTH DESK, BRASS TAX VAULT & PLATES
    ========================================================================= */
+.dst-mode-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px;
+  border-radius: 999px;
+  background: #0c0a09;
+  border: 1.5px solid #78350f;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.dst-mode-btn {
+  appearance: none;
+  padding: 5px 8px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #d6d3d1;
+  font-size: 0.68rem;
+  font-weight: 800;
+  white-space: normal;
+  text-align: center;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+@media (max-width: 640px) {
+  .dst-mode-toggle {
+    display: flex;
+    width: 100%;
+    border-radius: 14px;
+    justify-content: center;
+  }
+  .dst-mode-btn {
+    flex: 1 1 0;
+    min-width: 0;
+    font-size: 0.66rem;
+    padding: 5px 6px;
+  }
+}
+.dst-mode-btn:hover {
+  color: #fef3c7;
+}
+.dst-mode-btn.is-active {
+  background: linear-gradient(180deg, #f59e0b 0%, #b45309 100%);
+  border-color: #fde68a;
+  color: #fffbeb;
+}
+
 .dst-escape-box {
   background: linear-gradient(180deg, #1c1917 0%, #141210 100%);
   border: 1.5px solid #57534e;
@@ -505,9 +570,9 @@
   letter-spacing: 0.5px;
 }
 .dst-escape-sub {
-  font-size: 0.77rem;
+  font-size: 0.79rem;
   color: #d6d3d1;
-  line-height: 1.32;
+  line-height: 1.38;
   margin-top: 2px;
 }
 .dst-lock-badge {
@@ -526,78 +591,143 @@
   color: #dcfce7;
 }
 
-.dst-charter-peek-wrap {
-  margin-bottom: 8px;
-  border-radius: 9px;
+.dst-charter-auth-frame {
+  border-radius: 10px;
   overflow: hidden;
-  border: 1.5px solid #f59e0b;
+  border: 1.5px solid #78350f;
   background: #0c0a09;
-  max-height: 120px;
+  margin-bottom: 9px;
 }
-.dst-charter-peek-img {
+.dst-charter-auth-img {
   width: 100%;
-  height: 118px;
+  max-height: 175px;
   object-fit: contain;
   display: block;
+  background: #0c0a09;
+}
+.dst-charter-auth-cap {
+  padding: 6px 10px;
+  background: rgba(12, 10, 9, 0.96);
+  border-top: 1px solid rgba(245, 158, 11, 0.4);
+  font-size: 0.73rem;
+  line-height: 1.38;
+  color: #fde68a;
 }
 
-.dst-charter-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 4px;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  max-height: 182px;
-  background: #0c0a09;
-  padding: 4px;
-  border-radius: 10px;
-  border: 2px solid #78350f;
+.dst-charter-slips-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
 }
-.dst-charter-tile {
+.dst-charter-slip {
+  padding: 9px 11px;
+  border-radius: 10px;
+  border: 1.5px solid #57534e;
+  background: #292524;
+  color: #f5f5f4;
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+.dst-charter-slip.is-fake-caught {
+  border-color: #22c55e;
+  background: rgba(20, 83, 45, 0.34);
+}
+.dst-charter-slip.is-genuine-ok {
+  border-color: #38bdf8;
+  background: rgba(14, 116, 144, 0.18);
+}
+.dst-charter-slip.is-wrong-slip {
+  border-color: #f59e0b;
+  background: rgba(120, 53, 15, 0.28);
+}
+.dst-charter-slip-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+.dst-charter-flag-btn {
   appearance: none;
-  position: relative;
-  border-radius: 6px;
-  border: 2px solid #57534e;
-  background-image: url('/images/ks3_med7/med7_l1_card_bayeux_norman_fleet_scene38.jpg');
-  background-size: 300% 300%;
-  background-repeat: no-repeat;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1.5px solid #f59e0b;
+  background: rgba(245, 158, 11, 0.16);
+  color: #fef08a;
+  font-size: 0.72rem;
+  font-weight: 800;
   cursor: pointer;
   touch-action: manipulation;
-  transition: transform 0.12s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+  white-space: nowrap;
 }
-.dst-charter-tile:hover {
-  border-color: #fde047;
-  transform: scale(1.02);
-  z-index: 2;
+.dst-charter-flag-btn:hover:not(:disabled) {
+  background: rgba(245, 158, 11, 0.32);
 }
-.dst-charter-tile.is-selected {
-  border-color: #38bdf8;
-  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.55);
-  z-index: 3;
-}
-.dst-charter-tile.is-aligned {
-  border-color: #22c55e;
-}
-.dst-tile-num {
-  position: absolute;
-  top: 4px;
-  right: 4px;
-  min-width: 18px;
-  height: 18px;
-  padding: 0 4px;
-  border-radius: 999px;
-  background: rgba(12, 10, 9, 0.85);
-  border: 1px solid #f59e0b;
-  color: #fde68a;
-  font-size: 0.64rem;
-  font-weight: 900;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
-.dst-charter-tile.is-aligned .dst-tile-num {
+.dst-charter-flag-btn.is-done {
   border-color: #4ade80;
-  background: rgba(20, 83, 45, 0.9);
+  background: rgba(20, 83, 45, 0.65);
+  color: #dcfce7;
+}
+.dst-charter-flag-btn:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+.dst-slip-feedback {
+  margin-top: 6px;
+  padding: 6px 9px;
+  border-radius: 7px;
+  font-size: 0.76rem;
+  line-height: 1.38;
+  font-weight: 700;
+}
+.dst-slip-feedback.is-ok {
+  background: rgba(20, 83, 45, 0.45);
+  border: 1px solid #22c55e;
+  color: #dcfce7;
+}
+.dst-slip-feedback.is-warn {
+  background: rgba(120, 53, 15, 0.45);
+  border: 1px solid #f59e0b;
+  color: #fef3c7;
+}
+
+.dst-slip-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  cursor: default;
+}
+.dst-slip-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.dst-slip-card-head .hh-er-read-aloud-btn {
+  padding: 3px 8px;
+  font-size: 0.68rem;
+}
+.dst-slip-log-btn {
+  appearance: none;
+  margin-top: auto;
+  padding: 5px 9px;
+  border-radius: 7px;
+  border: 1.5px solid #f59e0b;
+  background: rgba(245, 158, 11, 0.14);
+  color: #fde68a;
+  font-size: 0.72rem;
+  font-weight: 800;
+  cursor: pointer;
+  touch-action: manipulation;
+  text-align: center;
+}
+.dst-slip-log-btn:hover {
+  background: rgba(245, 158, 11, 0.28);
+}
+.dst-slip-log-btn.is-found {
+  border-color: #22c55e;
+  background: rgba(20, 83, 45, 0.42);
   color: #dcfce7;
 }
 
@@ -970,11 +1100,25 @@
   position: relative;
   width: 100%;
   aspect-ratio: 900 / 540;
-  border-radius: 14px;
+  border-radius: 10px;
   overflow: hidden;
-  border: 2px solid #b45309;
-  background: #0f2942;
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+  border: 2px solid #c59f56;
+  background: #0d1e2f;
+  box-shadow:
+    inset 0 0 0 1px rgba(244, 224, 176, 0.25),
+    0 12px 30px rgba(0, 0, 0, 0.52);
+}
+
+.dst-shell.hh-er-bda-mode .dst-map-frame {
+  border-color: #475569 !important;
+  box-shadow: none !important;
+  background: #0d1e2f !important;
+}
+
+.dst-shell.hh-er-bda-mode .dst-map-legend {
+  background: #f1f5f9 !important;
+  border-color: #64748b !important;
+  color: #0f172a !important;
 }
 
 .dst-scene-caption-strip {
@@ -1444,11 +1588,88 @@
 }
 
 @media (max-width: 640px) {
-  .dst-lucas-kicker {
-    font-size: 0.44rem;
-    letter-spacing: 0.45px;
-    padding: 2px 6px;
+  .dst-shell .hh-er-brand-bar {
+    padding: 4px 8px;
+    gap: 3px;
+    flex-wrap: wrap;
+  }
+  .dst-shell .hh-er-brand-left {
+    gap: 6px;
+    flex-wrap: nowrap;
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+  }
+  .dst-shell .hh-er-wordmark-wrap {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+  .dst-shell .hh-er-hub-name {
+    font-size: 0.78rem;
     white-space: nowrap;
+  }
+  .dst-shell .hh-er-series-sub {
+    font-size: 0.56rem;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+  }
+  .dst-shell .hh-er-era-pill {
+    display: none;
+  }
+  .dst-shell .hh-er-brand-right {
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    gap: 4px;
+    padding-bottom: 1px;
+  }
+  .dst-shell .hh-er-brand-right::-webkit-scrollbar {
+    display: none;
+  }
+  .dst-shell .hh-er-a11y-bar {
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 3px;
+  }
+  .dst-shell .hh-er-a11y-btn,
+  .dst-shell .hh-er-soft-clock,
+  .dst-shell .hh-er-lock-meter {
+    white-space: nowrap;
+    flex-shrink: 0;
+    font-size: 0.63rem;
+    padding: 2px 6px;
+    min-height: 24px;
+  }
+  .dst-shell .hh-er-soft-clock-btn {
+    padding: 1px 5px;
+    font-size: 0.6rem;
+  }
+  .dst-shell .hh-er-lock-pips {
+    flex-wrap: nowrap;
+    gap: 3px;
+  }
+  .dst-shell .hh-er-lock-pip {
+    width: 6px;
+    height: 6px;
+  }
+  .dst-topbar {
+    padding: 4px 6px;
+    gap: 4px;
+  }
+  .dst-mobile-step-select,
+  .dst-mob-arrow-btn,
+  .dst-topbar .dst-icon-btn {
+    height: 32px;
+    min-height: 32px;
+  }
+  .dst-lucas-kicker {
+    font-size: 0.56rem;
+    letter-spacing: 0.4px;
+    padding: 2px 7px;
+    white-space: normal;
   }
   .dst-lucas-title {
     font-size: clamp(1.12rem, 5.2vw, 1.38rem);
@@ -1477,6 +1698,311 @@
   }
   .dst-parchment-box {
     padding: 11px;
+  }
+  .dst-cover-wrap {
+    padding: 9px 10px;
+  }
+}
+
+/* =========================================================================
+   v4 GOLD STANDARD: FULL .dst-shell.hh-er-bda-mode EASY READ OVERRIDES
+   (Cream #fdfbf4, dark slate #1e293b, >= 16px sans-serif, high contrast)
+   ========================================================================= */
+.dst-shell.hh-er-bda-mode {
+  background: #fdfbf4 !important;
+  color: #1e293b !important;
+  border-color: #94a3b8 !important;
+  font-family: 'Inter', Arial, Verdana, sans-serif !important;
+  user-select: text;
+}
+
+.dst-shell.hh-er-bda-mode .dst-topbar,
+.dst-shell.hh-er-bda-mode .dst-cover-wrap,
+.dst-shell.hh-er-bda-mode .dst-cover-info-col,
+.dst-shell.hh-er-bda-mode .dst-card-panel,
+.dst-shell.hh-er-bda-mode .dst-escape-box,
+.dst-shell.hh-er-bda-mode .dst-vault-panel,
+.dst-shell.hh-er-bda-mode .dst-archive-drawer,
+.dst-shell.hh-er-bda-mode .dst-debrief-col,
+.dst-shell.hh-er-bda-mode .dst-victory-card,
+.dst-shell.hh-er-bda-mode .dst-inner-modal,
+.dst-shell.hh-er-bda-mode .dst-drama-row,
+.dst-shell.hh-er-bda-mode .dst-scribe-key,
+.dst-shell.hh-er-bda-mode .dst-ledger-cell,
+.dst-shell.hh-er-bda-mode .dst-scene-caption-strip,
+.dst-shell.hh-er-bda-mode .dst-cast-strip-wrap,
+.dst-shell.hh-er-bda-mode .dst-cover-quote-wrap {
+  background: #fdfbf4 !important;
+  color: #1e293b !important;
+  border-color: #64748b !important;
+  box-shadow: none !important;
+}
+
+.dst-shell.hh-er-bda-mode .dst-body,
+.dst-shell.hh-er-bda-mode .dst-speech-text,
+.dst-shell.hh-er-bda-mode .dst-escape-sub,
+.dst-shell.hh-er-bda-mode .dst-slip-body,
+.dst-shell.hh-er-bda-mode .dst-plate-hero-cap,
+.dst-shell.hh-er-bda-mode .dst-lucas-sub,
+.dst-shell.hh-er-bda-mode .dst-choice-btn,
+.dst-shell.hh-er-bda-mode .dst-card-panel p,
+.dst-shell.hh-er-bda-mode .dst-card-panel li,
+.dst-shell.hh-er-bda-mode .dst-archive-drawer li,
+.dst-shell.hh-er-bda-mode .dst-vault-panel p {
+  font-family: 'Inter', Arial, Verdana, sans-serif !important;
+  font-size: max(16px, 1rem) !important;
+  line-height: 1.56 !important;
+  color: #1e293b !important;
+  text-align: left !important;
+}
+
+.dst-shell.hh-er-bda-mode .dst-speech-box,
+.dst-shell.hh-er-bda-mode .dst-mission-banner {
+  background: #f5f0e1 !important;
+  color: #0f172a !important;
+  border-color: #64748b !important;
+  box-shadow: none !important;
+}
+.dst-shell.hh-er-bda-mode .dst-mission-banner.is-complete {
+  background: #dcfce7 !important;
+  border-color: #15803d !important;
+  color: #14532d !important;
+}
+.dst-shell.hh-er-bda-mode .dst-mission-progress {
+  background: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+.dst-shell.hh-er-bda-mode .dst-speech-speaker,
+.dst-shell.hh-er-bda-mode .dst-escape-kicker,
+.dst-shell.hh-er-bda-mode .dst-slip-title,
+.dst-shell.hh-er-bda-mode .dst-lucas-kicker,
+.dst-shell.hh-er-bda-mode .dst-lucas-title,
+.dst-shell.hh-er-bda-mode .dst-victory-card h3,
+.dst-shell.hh-er-bda-mode .dst-inner-modal h3,
+.dst-shell.hh-er-bda-mode .dst-card-panel h4,
+.dst-shell.hh-er-bda-mode .dst-archive-drawer > summary,
+.dst-shell.hh-er-bda-mode .dst-ledger-cell strong,
+.dst-shell.hh-er-bda-mode .dst-dial-label,
+.dst-shell.hh-er-bda-mode .dst-dial-val,
+.dst-shell.hh-er-bda-mode .dst-dial-hint,
+.dst-shell.hh-er-bda-mode .dst-cover-pill,
+.dst-shell.hh-er-bda-mode .dst-score-chip,
+.dst-shell.hh-er-bda-mode .dst-objective-strip {
+  color: #0f172a !important;
+  border-color: #64748b !important;
+}
+
+.dst-shell.hh-er-bda-mode .dst-cover-pill,
+.dst-shell.hh-er-bda-mode .dst-score-chip,
+.dst-shell.hh-er-bda-mode .dst-objective-strip,
+.dst-shell.hh-er-bda-mode .dst-lucas-kicker,
+.dst-shell.hh-er-bda-mode .dst-lock-badge,
+.dst-shell.hh-er-bda-mode .dst-scribe-chip {
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+  border-color: #64748b !important;
+}
+.dst-shell.hh-er-bda-mode .dst-scribe-chip strong {
+  color: #9a3412 !important;
+}
+.dst-shell.hh-er-bda-mode .dst-lock-badge.is-open {
+  background: #dcfce7 !important;
+  border-color: #15803d !important;
+  color: #14532d !important;
+}
+
+.dst-shell.hh-er-bda-mode .dst-clue-slip,
+.dst-shell.hh-er-bda-mode .dst-charter-slip,
+.dst-shell.hh-er-bda-mode .dst-dial-slot,
+.dst-shell.hh-er-bda-mode .dst-choice-btn,
+.dst-shell.hh-er-bda-mode .dst-step-pill,
+.dst-shell.hh-er-bda-mode .dst-icon-btn,
+.dst-shell.hh-er-bda-mode .dst-witness-pill,
+.dst-shell.hh-er-bda-mode .dst-cast-chip,
+.dst-shell.hh-er-bda-mode .dst-charter-flag-btn,
+.dst-shell.hh-er-bda-mode .dst-slip-log-btn,
+.dst-shell.hh-er-bda-mode .dst-dial-btn,
+.dst-shell.hh-er-bda-mode .dst-vo-pill-btn,
+.dst-shell.hh-er-bda-mode .dst-mob-arrow-btn,
+.dst-shell.hh-er-bda-mode .dst-mobile-step-select,
+.dst-shell.hh-er-bda-mode .dst-mode-toggle,
+.dst-shell.hh-er-bda-mode .dst-mode-btn {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border-color: #475569 !important;
+}
+
+.dst-shell.hh-er-bda-mode .dst-step-pill.is-active,
+.dst-shell.hh-er-bda-mode .dst-mode-btn.is-active,
+.dst-shell.hh-er-bda-mode .dst-icon-btn.is-active {
+  background: #1e293b !important;
+  color: #fdfbf4 !important;
+  border-color: #0f172a !important;
+  box-shadow: none !important;
+}
+
+.dst-shell.hh-er-bda-mode .dst-step-pill.is-done,
+.dst-shell.hh-er-bda-mode .dst-clue-slip.is-found,
+.dst-shell.hh-er-bda-mode .dst-charter-slip.is-fake-caught,
+.dst-shell.hh-er-bda-mode .dst-witness-pill.is-found,
+.dst-shell.hh-er-bda-mode .dst-slip-log-btn.is-found,
+.dst-shell.hh-er-bda-mode .dst-charter-flag-btn.is-done,
+.dst-shell.hh-er-bda-mode .dst-choice-btn.is-correct,
+.dst-shell.hh-er-bda-mode .dst-dial-slot.is-locked {
+  background: #dcfce7 !important;
+  color: #14532d !important;
+  border-color: #15803d !important;
+}
+
+.dst-shell.hh-er-bda-mode .dst-charter-slip.is-genuine-ok {
+  background: #e0f2fe !important;
+  border-color: #0369a1 !important;
+  color: #0c4a6e !important;
+}
+
+.dst-shell.hh-er-bda-mode .dst-charter-slip.is-wrong-slip,
+.dst-shell.hh-er-bda-mode .dst-choice-btn.is-selected-pending {
+  background: #fef3c7 !important;
+  border-color: #b45309 !important;
+  color: #451a03 !important;
+}
+
+.dst-shell.hh-er-bda-mode .dst-choice-btn.is-selected-wrong {
+  background: #fee2e2 !important;
+  border-color: #b91c1c !important;
+  color: #7f1d1d !important;
+}
+
+.dst-shell.hh-er-bda-mode .dst-slip-feedback.is-ok {
+  background: #dcfce7 !important;
+  border-color: #15803d !important;
+  color: #14532d !important;
+}
+.dst-shell.hh-er-bda-mode .dst-slip-feedback.is-warn {
+  background: #fef3c7 !important;
+  border-color: #b45309 !important;
+  color: #451a03 !important;
+}
+
+.dst-shell.hh-er-bda-mode .dst-start-cta,
+.dst-shell.hh-er-bda-mode .dst-next-btn {
+  background: #1e293b !important;
+  color: #fdfbf4 !important;
+  border-color: #0f172a !important;
+  box-shadow: none !important;
+}
+
+.dst-shell.hh-er-bda-mode button:disabled,
+.dst-shell.hh-er-bda-mode .dst-charter-flag-btn:disabled,
+.dst-shell.hh-er-bda-mode .dst-dial-btn:disabled,
+.dst-shell.hh-er-bda-mode .dst-start-cta:disabled {
+  background: #e2e8f0 !important;
+  color: #334155 !important;
+  border-color: #64748b !important;
+  opacity: 0.85 !important;
+}
+
+.dst-shell.hh-er-bda-mode .dst-parchment-box,
+.dst-shell.hh-er-bda-mode .dst-latin-row {
+  background: #fdfbf4 !important;
+  color: #0f172a !important;
+  border-color: #475569 !important;
+  box-shadow: none !important;
+}
+.dst-shell.hh-er-bda-mode .dst-latin-row.is-active {
+  background: #fef3c7 !important;
+  border-color: #9a3412 !important;
+}
+.dst-shell.hh-er-bda-mode .dst-latin-row.is-cracked {
+  background: #dcfce7 !important;
+  border-color: #15803d !important;
+}
+.dst-shell.hh-er-bda-mode .dst-cover-plate-badge,
+.dst-shell.hh-er-bda-mode .dst-charter-auth-cap,
+.dst-shell.hh-er-bda-mode .dst-plate-hero-badge {
+  background: #f1f5f9 !important;
+  color: #0f172a !important;
+  border-color: #64748b !important;
+}
+.dst-shell.hh-er-bda-mode .dst-glint-dot {
+  animation: none !important;
+}
+.dst-shell.hh-er-bda-mode .dst-inner-modal td,
+.dst-shell.hh-er-bda-mode .dst-inner-modal th,
+.dst-shell.hh-er-bda-mode .dst-inner-modal tr {
+  background: #fdfbf4 !important;
+  color: #0f172a !important;
+  border-color: #64748b !important;
+}
+.dst-shell.hh-er-bda-mode .dst-card-panel [style*="color:#"],
+.dst-shell.hh-er-bda-mode .dst-escape-box [style*="color:#"],
+.dst-shell.hh-er-bda-mode .dst-victory-card [style*="color:#"],
+.dst-shell.hh-er-bda-mode .dst-body [style*="color:#"] {
+  color: #1e293b !important;
+}
+.dst-shell.hh-er-bda-mode .dst-card-panel [style*="background:#"],
+.dst-shell.hh-er-bda-mode .dst-escape-box [style*="background:#"],
+.dst-shell.hh-er-bda-mode .dst-victory-card [style*="background:#"],
+.dst-shell.hh-er-bda-mode .dst-card-panel [style*="background:rgba"],
+.dst-shell.hh-er-bda-mode .dst-escape-box [style*="background:rgba"],
+.dst-shell.hh-er-bda-mode .dst-victory-card [style*="background:rgba"] {
+  background: #f1f5f9 !important;
+  border-color: #64748b !important;
+}
+
+/* Line Focus (ADHD focus highlight across active cards & paragraphs) */
+.dst-shell.hh-er-line-focus .dst-speech-box,
+.dst-shell.hh-er-line-focus .dst-charter-slip,
+.dst-shell.hh-er-line-focus .dst-clue-slip,
+.dst-shell.hh-er-line-focus .dst-latin-row,
+.dst-shell.hh-er-line-focus .dst-card-panel,
+.dst-shell.hh-er-line-focus .dst-vault-panel {
+  transition: opacity 0.18s ease, border-color 0.18s ease, border-left-width 0.18s ease;
+}
+.dst-shell.hh-er-line-focus .dst-charter-slip:hover,
+.dst-shell.hh-er-line-focus .dst-clue-slip:hover,
+.dst-shell.hh-er-line-focus .dst-latin-row:hover,
+.dst-shell.hh-er-line-focus .dst-charter-slip:focus-within,
+.dst-shell.hh-er-line-focus .dst-clue-slip:focus-within {
+  border-left: 4px solid #f59e0b !important;
+  opacity: 1 !important;
+}
+.dst-shell.hh-er-line-focus .dst-charter-slips-list:has(.dst-charter-slip:hover) .dst-charter-slip:not(:hover) {
+  opacity: 0.62;
+}
+.dst-shell.hh-er-line-focus .dst-clue-slips-grid:has(.dst-clue-slip:hover) .dst-clue-slip:not(:hover),
+.dst-shell.hh-er-line-focus .dst-witness-cards-grid:has(.dst-clue-slip:hover) .dst-clue-slip:not(:hover) {
+  opacity: 0.62;
+}
+.dst-shell.hh-er-line-focus .dst-chunk-grid:has(.dst-latin-row:hover) .dst-latin-row:not(:hover) {
+  opacity: 0.62;
+}
+
+.dst-debrief-actions-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.dst-debrief-score-strip {
+  background: #1c1917;
+  border: 1.5px solid #78350f;
+  border-radius: 13px;
+  padding: 12px 14px;
+  margin-top: 12px;
+}
+.dst-shell.hh-er-bda-mode .dst-debrief-score-strip {
+  background: #f5f0e1 !important;
+  border-color: #64748b !important;
+  color: #0f172a !important;
+}
+
+/* Victory / debrief header responsiveness */
+@media (max-width: 640px) {
+  .dst-debrief-actions-bar .dst-start-cta,
+  .dst-debrief-actions-bar .dst-icon-btn {
+    width: 100%;
+    flex: 1 1 100%;
   }
 }
 

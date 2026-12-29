@@ -1,6 +1,6 @@
 /**
- * EMBERS OVER THE FEN: The Must Farm Bronze Age Detective Lab (c. 850 BC)
- * Target Lesson Hook: `ks2_stone_to_iron_age:lesson_5:2` (Enquiry 5: "Britain's Pompeii" — Must Farm)
+ * EMBERS OVER THE FEN: The Must Farm Bronze Age Detective Lab (c. 900–850 BC)
+ * Target Lesson Hook: `ks2_stone_to_iron_age:lesson_5:2` (Enquiry 5: "Britain's Pompeii" — Must Farm, c. 1200–800 BC)
  *
  * 5 Interactive Stages:
  *  - Stage 1: Step Inside the Stilted Roundhouse (4 roof/floor architectural zones)
@@ -11,6 +11,7 @@
  */
 
 import './ks2_story_labs.css';
+import { MUST_FARM_TRADE_GIS } from './ks2_ancient_atlas_paths.js';
 import {
   isCoarseTouchUI,
   createScrollLockManager,
@@ -22,14 +23,24 @@ import { saveArcadePersonalBest } from '../arcade/arcade_audio.js';
 import {
   renderEscapeBrandBarHTML,
   renderEscapeCoverSealHTML,
+  renderEscapeA11yToolbarHTML,
+  bindEscapeA11yDelegation,
+  renderGlossaryTermHTML,
+  createThreeTierHintController,
+  renderThreeTierHintPanelHTML,
+  createDiagnosticCooldown,
+  renderDiagnosticCooldownHTML,
+  renderAutomatedSelfDebriefHTML,
+  bindAutomatedSelfDebrief,
   renderAtmosphericCinemaHTML,
-  renderWorkbookCodeCardHTML,
   createEscapeCinemaVoicePlayer,
+  stopEscapeReadAloud,
 } from './escape_room_brand.js';
 
 const SESSION_KEY = 'hh_ks2_must_farm_lab_v1';
 const UNIT_ID = 'ks2_stone_to_iron_age';
 const LAB_ID = 'ks2_must_farm_lab';
+const VERIFICATION_PHRASE = 'WET FENLAND MUD PRESERVED BRONZE AGE BRITAIN';
 
 const ASSETS = {
   digSite: '/units/ks2_stone_to_iron_age/assets/must_farm_stilt_village_dig.jpg',
@@ -38,6 +49,9 @@ const ASSETS = {
   eelTrap: '/units/ks2_stone_to_iron_age/assets/must_farm_wicker_eel_trap.jpg',
   bronzeAxes: '/units/ks2_stone_to_iron_age/assets/flag_fen_bronze_axes_spearhead.jpg',
   doverBoat: '/units/ks2_stone_to_iron_age/assets/dover_bronze_age_oak_boat.jpg',
+  causeway: '/units/ks2_stone_to_iron_age/assets/flag_fen_wetland_causeway.jpg',
+  dryPottery: '/units/ks2_stone_to_iron_age/assets/bell_beaker_pottery_vessels.jpg',
+  hearthInterior: '/units/ks2_stone_to_iron_age/assets/durrington_neolithic_house_interior.jpg',
 };
 
 const preloadStageAssets = createStageAssetPreloader({
@@ -63,13 +77,13 @@ const STEPS = [
 const MUST_FARM_PROLOGUE = [
   {
     voClip: 'mustfarm_pro_1',
-    credit: 'HISTORYSTEP PRESENTS • CAMBRIDGESHIRE FENS, c. 850 BC',
+    credit: 'HISTORYSTEP PRESENTS • CAMBRIDGESHIRE FENS, c. 900–850 BC',
     heading: 'Houses Above the Slow River',
     img: ASSETS.roundhouse,
     alt: 'Reconstructed Bronze Age circular roundhouse with conical reed roof and woven wattle walls',
-    caption: 'Bronze Age Fenland Architecture • Circular timber homes built on oak stilts two metres above a freshwater channel',
+    caption: 'Bronze Age Fenland Home • Oak stilts held roundhouses above a slow river',
     narration:
-      'Nearly three thousand years ago, Bronze Age families built a ring of sturdy oak-stilted roundhouses above a reed-lined river—catching eels below their floorboards and trading by dug-out boat.',
+      'About 3,000 years ago, around 900–850 BC, families built roundhouses on oak stilts. Nearby at Flag Fen, builders raised a timber causeway across the marshes.',
   },
   {
     voClip: 'mustfarm_pro_2',
@@ -77,9 +91,9 @@ const MUST_FARM_PROLOGUE = [
     heading: 'Plunged Into Oxygen-Free Mud',
     img: ASSETS.digSite,
     alt: 'Must Farm excavation trench showing fallen Bronze Age roundhouse rafters preserved in wet river silt',
-    caption: 'Must Farm Excavation • Every villager escaped safely, leaving pots, wheels, and porridge sealed in wet mud',
+    caption: 'Must Farm Dig • Every villager escaped safely as wet mud sealed the homes',
     narration:
-      'Less than a year later, sparks caught the dry reed roofs! Everyone escaped alive, and their collapsing homes plunged into wet river silt—locking out oxygen and preserving Britain’s greatest Bronze Age time capsule!',
+      'Sparks soon caught the dry reed roofs! Everyone escaped safely. Burning homes plunged into wet river mud, locking out air and freezing everyday life.',
   },
 ];
 
@@ -90,9 +104,9 @@ const MUST_FARM_EPILOGUE = [
     heading: 'Three Thousand Years Without Oxygen',
     img: ASSETS.storagePot,
     alt: 'Charred Must Farm Bronze Age pottery vessel preserved in Cambridgeshire silt',
-    caption: 'Must Farm Finds • Bowls still holding grain porridge, wooden spoons, woven lime-bast cloth, and Britain’s oldest wheel',
+    caption: 'Must Farm Finds • Charred porridge, wooden spoon, lime-bast cloth, and a 1m wheel',
     narration:
-      'Because waterlogged Fenland mud shut out oxygen and bacteria, fragile organic treasures that rot in dry soil survived almost untouched for thirty centuries!',
+      'Thick, airless river mud stopped tiny germs from eating wood and cloth. Fragile treasures survived almost untouched for three thousand years!',
   },
   {
     voClip: 'mustfarm_end_2',
@@ -100,56 +114,89 @@ const MUST_FARM_EPILOGUE = [
     heading: 'Connected Across the Sea',
     img: ASSETS.doverBoat,
     alt: 'Dover Bronze Age oak plank boat used for cross-Channel trade',
-    caption: 'Cross-Channel Networks • Glass beads and bronze metalwork linked Fenland families to Europe and the Mediterranean',
+    caption: 'Cross-Channel Links • Sewn-plank oak boats carried tin, bronze, and glass beads',
     narration:
-      'Must Farm proved that Bronze Age Britons were skilled engineers, carpenters, weavers, and international traders connected across the English Channel and beyond!',
+      'Must Farm shows Bronze Age Britons were skilled builders and weavers. Traders sailed sewn-plank oak boats to Europe and brought Mediterranean beads home!',
   },
 ];
+
+const MUST_FARM_HINTS = {
+  stage1: {
+    label: 'Stage 1: Stilt House',
+    tier1: 'Tap every numbered pin on the house (1 to 4). Then think about what a slow river gives a family.',
+    tier2: 'Willow traps caught eels right below the floor. Reeds covered the roof, and oak axes cut big trees.',
+    tier3: 'Families built over water for eels, reeds, and boat travel. Click Confirm to log the remaining zones.',
+  },
+  stage2: {
+    label: 'Stage 2: Wet Mud Seal',
+    tier1: 'Click Phases 1, 2, and 3 in order. Then press the Dry Land Soil button below the picture.',
+    tier2: 'Tiny rot-germs need air to live. Dry soil has air, so wood and cloth vanish.',
+    tier3: 'Cold water stopped flames, and wet mud locked out air. Click Confirm to complete this lab.',
+  },
+  stage3: {
+    label: 'Stage 3: Dig Trench',
+    tier1: 'Tap every muddy square from A1 to B3 to uncover all six Must Farm finds.',
+    tier2: 'Each square shows a clue from daily life: wheel, axe, cloth, beads, porridge, and eel trap.',
+    tier3: 'All six finds survived together in the wet silt. Click Confirm to finish digging.',
+  },
+  stage4: {
+    label: 'Stage 4: Trade Sorter',
+    tier1: 'Ask: did this raw material grow in the Fens, or come from far away?',
+    tier2: 'Willow, reeds, ash, and oak grew nearby. Glass beads, amber, copper, and tin travelled far.',
+    tier3: 'Local woodcraft met overseas trade routes via oak boats. Click Confirm to sort the last clues.',
+  },
+  stage5: {
+    label: 'Stage 5: Field Report',
+    tier1: 'Match each question to a clue you dug up in Stages 1 to 4.',
+    tier2: 'Remember: airless mud saved wood, wet traps + dry-land wheel show both habitats, and beads prove trade.',
+    tier3: 'Ready to file your Historian’s Case Report! Click Confirm to verify the report checks.',
+  },
+};
 
 const ROUNDHOUSE_ZONES = [
   {
     id: 'thatch',
     label: 'Reed Thatch Roof',
     icon: '🌾',
-    speaker: 'Dr Maya Patel • Fenland Wetland Archaeologist',
+    speaker: 'Dr Maya Patel • Museum Guide',
     quote:
-      'Thick bundles of river reeds, straw, and turf shed heavy Cambridgeshire rain while letting warm smoke from the clay hearth seep gently out.',
+      'Thick river reeds kept rain out and let hearth smoke drift gently up.',
     detailTitle: 'Waterproof Fenland Reed Thatch',
     detailText:
-      'Cut straight from the riverside reed-beds, tight bundles of thatch kept families warm in winter and dry during storms.',
+      'Cut from riverside reed-beds, tight bundles of thatch kept families warm in winter and dry in storms.',
   },
   {
     id: 'rafters',
     label: 'Ash Roof Rafters',
     icon: '🪵',
-    speaker: 'Bryn • Bronze Age Carpenter (c. 850 BC)',
+    speaker: 'Bryn • Bronze Age Carpenter (c. 900–850 BC)',
     quote:
-      'Look up! Straight ash poles fan out like bicycle spokes from our central oak ring-beam, with smoked meat and herb bundles hanging safely from the rafters.',
+      'Straight ash poles fan out like wheel spokes. We hang smoked meat and baskets safely from the rafters.',
     detailTitle: 'Radiating Split-Ash Rafters',
     detailText:
-      'Long ash rafters met at the roof peak like wheel spokes. Families hung joints of lamb and woven baskets high above the floor.',
+      'Long ash rafters met at the roof peak like wheel spokes. Families hung lamb joints and baskets high up.',
   },
   {
     id: 'wattle',
     label: 'Woven Wattle Walls',
     icon: '🧺',
-    speaker: 'Bryn • Bronze Age Carpenter (c. 850 BC)',
+    speaker: 'Bryn • Bronze Age Carpenter (c. 900–850 BC)',
     quote:
-      'We wove bendy hazel and willow rods in and out of upright posts to block chilly winds, storing cooking pots around the bright south-east doorway.',
+      'We weave bendy hazel and willow rods between upright posts. That blocks cold winds from the marsh.',
     detailTitle: 'Woven Wattle Hurdle Walls',
     detailText:
-      'Inside the circular wall, families organised distinct zones: sleeping furs on one side, loom weights for weaving, and clay cooking pots near the hearth.',
+      'Families split the round space into zones. Sleeping furs sat on one side, with pots near the warm hearth.',
   },
   {
     id: 'silt',
     label: 'Oak Stilts and River Silt',
     icon: '🌊',
-    speaker: 'Dr Maya Patel • Fenland Wetland Archaeologist',
+    speaker: 'Dr Maya Patel • Museum Guide',
     quote:
-      'Sturdy oak stilts held the wooden floor two metres above a slow, freshwater river channel where willow traps caught eels right beneath the house!',
+      'Oak stilts held the floor above a slow river. Nearby at Flag Fen, a timber causeway crossed the marsh.',
     detailTitle: 'Oak Stilts in Slow River Silt',
     detailText:
-      'Sharpened oak posts were driven deep into soft river silt. Living over water gave families fresh fish, reed beds, and a natural boat highway.',
+      'Oak posts sat deep in soft silt. Living above water gave families eels, reeds, and an easy boat route.',
   },
 ];
 
@@ -159,27 +206,27 @@ const FIRE_PHASES = [
     stepNum: 1,
     title: 'Phase 1: Sparks Catch the Dry Reed Roof',
     summary:
-      'Around 850 BC—less than a year after the village was built—a fierce fire raced across the dry reed roofs. Families escaped safely, leaving pots and tools behind.',
+      'About 3,000 years ago (c. 900–850 BC), a fierce fire raced across the roofs. Every villager escaped safely.',
     speech:
-      'Everyone got out safely—not a single human skeleton from the fire was found! Yet inside the houses, bowls of hot grain porridge were left mid-meal.',
+      'Everyone got out alive! Yet bowls of hot grain porridge were left right inside the burning rooms.',
   },
   {
     id: 'plunge',
     stepNum: 2,
     title: 'Phase 2: Charred Timbers Plunge Into the River',
     summary:
-      'As the oak stilts burned at waterline level, whole roundhouse floors, roofs, pots, and looms dropped straight down into the cool, slow river below.',
+      'Stilts burned at the waterline. Whole roundhouses dropped straight into the cool, slow river below.',
     speech:
-      'Splash! Cold river water quenched the flames immediately, so charred wooden wheels, axe handles, and cloth did not burn to ash—they sank in neat household heaps!',
+      'Cold river water quenched the flames rapidly—saving wooden wheels, spoons, and woven cloth from turning to ash.',
   },
   {
     id: 'capsule',
     stepNum: 3,
     title: 'Phase 3: Waterlogged Mud Locks Out Oxygen',
     summary:
-      'Thick, wet river mud quickly blanketed the sunken village. Because waterlogged mud holds zero air, the tiny rot-microbes that eat wood and cloth could not survive!',
+      'Thick river mud covered the sunken village. With zero air inside, wood-eating germs could not survive.',
     speech:
-      'On dry land, air lets microbes rot wood and cloth within years. At Must Farm, thick waterlogged fen mud sealed everything in a 3,000-year time capsule!',
+      'On dry land, air lets germs rot wood fast. Wet Fenland mud made a 3,000-year time capsule!',
   },
 ];
 
@@ -191,9 +238,9 @@ const TRENCH_FINDS = [
     icon: '🛞',
     plate: ASSETS.digSite,
     plateCaption:
-      'Must Farm excavation shelter in Cambridgeshire, where archaeologists uncovered house timbers and a complete one-metre wooden wheel from wet silt.',
+      'Must Farm dig shelter in Cambridgeshire, where diggers found a complete one-metre wooden wheel.',
     summary:
-      'Made from three joined ash planks reinforced with oak battens around a central hub—Britain’s earliest complete wheel (c. 850 BC), proving villagers drove carts on dry farmland nearby!',
+      'Three ash planks joined with oak battens (c. 900–850 BC). It is Britain’s oldest complete wheel and proves carts ran nearby!',
   },
   {
     id: 'axe',
@@ -202,9 +249,9 @@ const TRENCH_FINDS = [
     icon: '🪓',
     plate: ASSETS.bronzeAxes,
     plateCaption:
-      'Bronze Age cast axeheads and a socketed spearhead from the Flag Fen and Whittlesey basin in Peterborough Museum.',
+      'Bronze Age axeheads and a spearhead from the Flag Fen and Whittlesey area in Peterborough Museum.',
     summary:
-      'A hollow-ended bronze socketed axehead still fitted onto its two-piece oak handle, designed so carpenters could swap different bronze blades onto one haft!',
+      'A hollow bronze axehead still fitted on its oak handle. Carpenters could swap sharp blades onto one handle!',
   },
   {
     id: 'textile',
@@ -213,9 +260,9 @@ const TRENCH_FINDS = [
     icon: '🧵',
     plate: ASSETS.digSite,
     plateCaption:
-      'Wet mud inside the Must Farm trench preserved delicate wound bobbins of thread and finely woven plant-fibre cloth.',
+      'Wet mud inside Must Farm kept bobbins of thread and finely woven plant-fibre cloth.',
     summary:
-      'Ultra-fine threads spun from flax and inner lime-tree bark (lime bast), woven into soft clothing finer than many modern linens!',
+      'Fine threads spun from flax and inner lime-tree bark (lime-bast). Families wove them into soft, strong clothes!',
   },
   {
     id: 'beads',
@@ -224,151 +271,151 @@ const TRENCH_FINDS = [
     icon: '📿',
     plate: ASSETS.doverBoat,
     plateCaption:
-      'The Dover Bronze Age Boat at Dover Museum—thick oak planks stitched with twisted yew branches that carried overseas trade across the Channel.',
+      'The Dover Bronze Age Boat — oak planks stitched with yew branches to cross the English Channel.',
     summary:
-      'Tiny turquoise and dark glass beads crafted in workshops around the eastern Mediterranean and Middle East, traded hand-to-hand across Europe into Cambridgeshire!',
+      'Tiny glass beads made in Mediterranean workshops. Traders passed them across Europe all the way to Cambridgeshire!',
   },
   {
     id: 'porridge',
     coord: 'Square B2',
-    name: 'Porridge Bowl and Spatula',
+    name: 'Porridge Bowl and Wooden Spoon',
     icon: '🥣',
     plate: ASSETS.storagePot,
     plateCaption:
-      'Reconstructed Must Farm pottery vessel (MUS06 913) showing fire scorch marks from the blaze that sank the stilt settlement.',
+      'Reconstructed Must Farm pottery vessel (MUS06 913) showing dark scorch marks from the fire.',
     summary:
-      'A bowl still holding charred wheat grain porridge enriched with animal fat, with a carved wooden stirring spatula resting right inside when the fire started!',
+      'A clay bowl still held charred wheat porridge. A carved wooden spoon rested inside when the fire broke out!',
   },
   {
     id: 'eeltrap',
     coord: 'Square B3',
-    name: 'Woven Willow Eel Trap',
+    name: 'Wicker Willow Eel Trap',
     icon: '🐟',
     plate: ASSETS.eelTrap,
     plateCaption:
-      'Cone-shaped woven willow fish and eel trap preserved for 3,000 years in the waterlogged mud beneath Must Farm.',
+      'Cone-shaped woven willow eel trap preserved for 3,000 years beneath Must Farm.',
     summary:
-      'Bendy willow twigs woven into a clever one-way funnel basket dropped beneath the floorboards to catch silver eels and pike swimming along the river!',
+      'Bendy willow twigs woven into a one-way funnel trap. Families dropped it under the floor to catch eels!',
   },
 ];
 
 const TRADE_ITEMS = [
   {
     id: 't_eel',
-    name: 'Woven Willow Eel Trap',
-    clue: 'Twigs cut from riverside willow trees growing along the Cambridgeshire channel.',
+    name: 'Wicker Willow Eel Trap',
+    clue: 'Bendy willow twigs woven into a narrow fish cone.',
     bucket: 'local',
-    explain: 'Made locally! Fenland families harvested flexible willow osiers right beside their stilt houses.',
+    explain: 'Made locally! Families cut bendy willow twigs right beside their stilt houses.',
   },
   {
     id: 't_beads',
-    name: 'Turquoise Glass Necklace Beads',
-    clue: 'Chemical testing matches sand and plant-ash recipes from Mediterranean and Middle Eastern workshops.',
+    name: 'Mediterranean Glass Beads',
+    clue: 'Glass recipes match workshops far away across the Mediterranean Sea.',
     bucket: 'overseas',
-    explain: 'Traded across overseas networks! Exotic glass beads travelled thousands of miles across rivers and the English Channel.',
+    explain: 'Long-distance trade! Exotic glass beads travelled across rivers and the Channel.',
   },
   {
     id: 't_wheel',
-    name: 'One-Metre Ash and Oak Cart Wheel',
-    clue: 'Carved from local woodland ash planks and oak battens using bronze woodworking chisels.',
+    name: 'One-Metre Ash and Oak Wheel',
+    clue: 'Carved from local woodland ash planks and oak battens with bronze chisels.',
     bucket: 'local',
-    explain: 'Made locally! Skilled local wheelwrights shaped ash and oak cut from nearby Cambridgeshire woods.',
+    explain: 'Made locally! Skilled local builders shaped ash and oak from nearby woods.',
   },
   {
     id: 't_bronze',
-    name: 'Cast Bronze Socketed Axe Metal',
-    clue: 'Cambridgeshire mud has zero copper or tin mines—ingots arrived from western Britain and continental Europe.',
+    name: 'Bronze Metal for Axes & Flag Fen Gifts',
+    clue: 'Cambridgeshire has no copper or tin mines. Metal arrived from distant lands.',
     bucket: 'overseas',
-    explain: 'Long-distance trade! Copper and tin had to be mined far away and traded along rivers and sewn-plank sea boats.',
+    explain: 'Long-distance trade! Sailors carried tin and bronze in sewn-plank oak boats.',
   },
   {
     id: 't_thatch',
-    name: 'Reed Thatch and Wattle Hurdles',
-    clue: 'Freshwater reeds and coppiced hazel rods gathered from surrounding marshes and woods.',
+    name: 'Reed Thatch and Wattle Walls',
+    clue: 'Freshwater reeds and hazel rods gathered from marshes around Must Farm.',
     bucket: 'local',
-    explain: 'Made locally! Every roundhouse frame used local Fenland reeds, oak posts, and coppiced hazel.',
+    explain: 'Made locally! Every roundhouse used local Fenland reeds, oak, and hazel.',
   },
   {
     id: 't_amber',
     name: 'Polished Golden Amber Bead',
-    clue: 'Fossilised pine-tree resin washed up along distant Baltic and North Sea coastlines.',
+    clue: 'Hard pine-tree resin washed up along distant Baltic and North Sea coasts.',
     bucket: 'overseas',
-    explain: 'Traded across sea networks! Golden Baltic amber was prized across Bronze Age Europe and exchanged alongside bronze.',
+    explain: 'Long-distance trade! Golden Baltic amber travelled across sea networks with bronze.',
   },
 ];
 
 const REPORT_QUESTIONS = [
   {
     id: 'rq1',
-    question: '1. Why do archaeologists nickname Must Farm "Britain’s Pompeii" even though there was no volcano?',
+    question: '1. Why do historians nickname Must Farm “Britain’s Pompeii”?',
     options: [
       {
         id: 'a',
-        label: 'A sudden fire sank lived-in homes into wet river mud, freezing one day in time.',
+        label: 'A sudden fire sank homes into wet mud, freezing one day in time.',
         correct: true,
       },
       {
         id: 'b',
-        label: 'Roman legions built stone villas with tiled floors and volcanic ash across the Fens.',
+        label: 'Dry desert sand sealed the houses under hills.',
         correct: false,
       },
     ],
     feedback:
-      'Spot-on! Like Pompeii, Must Farm preserves an entire lived-in household from one sudden day around 850 BC—sealed by wet river mud instead of volcanic ash.',
+      'Spot-on! Wet river mud sealed one sudden day around 900–850 BC, just like ash sealed Pompeii.',
   },
   {
     id: 'rq2',
-    question: '2. Why did wooden axe handles, plant-fibre cloth, and porridge survive for 3,000 years at Must Farm?',
+    question: '2. Why did wooden spoons, cloth, and porridge last 3,000 years?',
     options: [
       {
         id: 'a',
-        label: 'Dry sandy hilltop soil baked the wooden bowls and linen cloth solid in hot sunshine.',
+        label: 'Dry sandy hilltop soil baked wood and cloth hard in sunshine.',
         correct: false,
       },
       {
         id: 'b',
-        label: 'Cold river water put out the flames, and airless mud stopped rot-microbes.',
+        label: 'River water stopped the fire, and airless mud stopped germs rotting wood.',
         correct: true,
       },
     ],
     feedback:
-      'Exactly right! Without oxygen in the waterlogged silt, wood-rotting fungi and bacteria could not break down organic treasures.',
+      'Right! Without air inside the wet silt, rot-germs could not break down wood or cloth.',
   },
   {
     id: 'rq3',
-    question: '3. What does finding BOTH a willow eel trap AND a 1-metre wooden cart wheel at Must Farm prove?',
+    question: '3. What do BOTH a willow eel trap AND a 1m wooden wheel prove?',
     options: [
       {
         id: 'a',
-        label: 'Families used both wet river fishing and nearby dryland farms with carts.',
+        label: 'Families fished in the river and also farmed nearby dry land with carts.',
         correct: true,
       },
       {
         id: 'b',
-        label: 'Villagers never stepped onto dry land and lived only on river reeds and frogs.',
+        label: 'Families only ate dried fish imported from Rome.',
         correct: false,
       },
     ],
     feedback:
-      'Brilliant detective work! Must Farm families combined river eels and pike with dryland wheat harvests, lamb, and wheeled transport.',
+      'Great detective work! Families combined river eels with dryland grain, lamb, and wooden carts.',
   },
   {
     id: 'rq4',
-    question: '4. What do Must Farm’s tiny glass beads and the Dover sewn-plank oak boat reveal about Bronze Age Britain?',
+    question: '4. What do glass beads and the Dover oak boat show us?',
     options: [
       {
         id: 'a',
-        label: 'Bronze Age Fenland villages were completely cut off from traders in Britain and Europe.',
+        label: 'Fenland villages were cut off from traders in Britain and Europe.',
         correct: false,
       },
       {
         id: 'b',
-        label: 'Sailors and traders linked Britain to European and Mediterranean routes.',
+        label: 'Sewn-plank boats linked Britain to European and Mediterranean trade.',
         correct: true,
       },
     ],
     feedback:
-      'Verified! Stitched oak boats crossed the English Channel carrying tin and bronze while exotic beads reached the Cambridgeshire Fens.',
+      'Verified! Stitched oak boats carried tin and bronze across the Channel while beads arrived here.',
   },
 ];
 
@@ -464,8 +511,10 @@ function normalizeMountOpts(opts = {}, legacyCtx = {}) {
     ...(opts && typeof opts === 'object' ? opts : {}),
     ...(legacyCtx && typeof legacyCtx === 'object' ? legacyCtx : {}),
   };
+  const embeddedInArcade = Boolean(merged.embeddedInArcade);
   return {
-    preferFullscreen: Boolean(merged.preferFullscreen ?? merged.autoFullscreen ?? false),
+    embeddedInArcade,
+    preferFullscreen: !embeddedInArcade && Boolean(merged.preferFullscreen ?? merged.autoFullscreen ?? false),
     onClose: merged.onClose || merged.onCloseModal || null,
     onToggleWindowMode: merged.onToggleWindowMode || merged.onFullscreenChange || null,
   };
@@ -482,18 +531,31 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
   let shellEl = null;
   let unmounted = false;
   let resetArmTimer = null;
+  let hintTickTimer = null;
 
   const scrollLock = createScrollLockManager(() => shellEl);
 
+  const hints = createThreeTierHintController({
+    stages: Object.fromEntries(Object.entries(MUST_FARM_HINTS).map(([k, v]) => [k, { label: v.label }])),
+    waitGateSeconds: 30,
+  });
+
+  const cooldown = createDiagnosticCooldown({
+    cooldownSeconds: 5,
+    onTick: () => updateCooldownSlot(),
+    onReady: () => updateCooldownSlot(),
+  });
+
   const state = {
     step: 'cover',
+    cinemaIdx: 0,
     isFullscreen: mountCfg.preferFullscreen,
     resetArmed: false,
     score: 0,
     speakerIcon: '🔥',
-    speakerName: 'Dr Maya Patel • Fenland Wetland Archaeologist',
+    speakerName: 'Dr Maya Patel • Museum Guide',
     speechText:
-      'Welcome to Must Farm in Cambridgeshire! Around 850 BC, a sudden fire dropped wooden stilt houses into wet river mud, preserving a 3,000-year-old Bronze Age time capsule.',
+      'Welcome to Must Farm! About 3,000 years ago (c. 900–850 BC), wet river mud saved a Bronze Age village.',
 
     // Stage 1: Roundhouse zones + quick check
     zonesFound: new Set(),
@@ -516,16 +578,21 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
     tradeFeedback: '',
     tradeFeedbackWrong: false,
 
-    // Stage 5: 4-Question Synthesis Report
+    // Stage 5: 4-Question Synthesis Report + Self-Debrief
     reportAnswers: {},
     reportCredited: new Set(),
     reportHadWrong: new Set(),
+    debriefResponse: '',
+    debriefChoice: '',
+    debriefSubmitted: false,
+    debriefSelfChecks: [false, false],
   };
 
   function hydrate() {
     const saved = persistence.load();
     if (!saved || typeof saved !== 'object') return;
     if (STEPS.some((s) => s.id === saved.step)) state.step = saved.step;
+    if (typeof saved.cinemaIdx === 'number') state.cinemaIdx = saved.cinemaIdx;
     if (typeof saved.score === 'number') state.score = saved.score;
     if (Array.isArray(saved.zonesFound)) state.zonesFound = new Set(saved.zonesFound);
     if (typeof saved.activeZoneId === 'string') state.activeZoneId = saved.activeZoneId;
@@ -543,11 +610,23 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
     if (saved.reportAnswers && typeof saved.reportAnswers === 'object') state.reportAnswers = saved.reportAnswers;
     if (Array.isArray(saved.reportCredited)) state.reportCredited = new Set(saved.reportCredited);
     if (Array.isArray(saved.reportHadWrong)) state.reportHadWrong = new Set(saved.reportHadWrong);
+    if (typeof saved.debriefResponse === 'string') state.debriefResponse = saved.debriefResponse;
+    if (typeof saved.debriefChoice === 'string') state.debriefChoice = saved.debriefChoice;
+    state.debriefSubmitted = Boolean(saved.debriefSubmitted);
+    if (Array.isArray(saved.debriefSelfChecks)) state.debriefSelfChecks = saved.debriefSelfChecks.slice(0, 2);
+    if (saved.hintSnapshots && typeof saved.hintSnapshots === 'object') {
+      Object.entries(saved.hintSnapshots).forEach(([id, snap]) => hints.restoreStage(id, snap));
+    }
   }
 
   function save() {
+    const hintSnapshots = {};
+    Object.keys(MUST_FARM_HINTS).forEach((id) => {
+      hintSnapshots[id] = hints.getStageState(id);
+    });
     persistence.save({
       step: state.step,
+      cinemaIdx: state.cinemaIdx,
       score: state.score,
       zonesFound: [...state.zonesFound],
       activeZoneId: state.activeZoneId,
@@ -563,6 +642,11 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
       reportAnswers: state.reportAnswers,
       reportCredited: [...state.reportCredited],
       reportHadWrong: [...state.reportHadWrong],
+      debriefResponse: state.debriefResponse,
+      debriefChoice: state.debriefChoice,
+      debriefSubmitted: state.debriefSubmitted,
+      debriefSelfChecks: state.debriefSelfChecks,
+      hintSnapshots,
     });
   }
 
@@ -609,6 +693,14 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
     return false;
   }
 
+  function getLocksCount() {
+    return ['stage1', 'stage2', 'stage3', 'stage4'].filter((id) => isStageComplete(id)).length;
+  }
+
+  function isLabFullyComplete() {
+    return getLocksCount() === 4 && isStageComplete('stage5');
+  }
+
   function renderTaskCalloutHTML(stepId, instructionText, nextStepId, nextLabel) {
     if (isStageComplete(stepId)) {
       return `
@@ -625,12 +717,153 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
     return `<div class="ks2lab-task-callout">🎯 <strong>Your Task:</strong> ${instructionText}</div>`;
   }
 
+  function renderHintSlotHTML(stageId) {
+    const cfg = MUST_FARM_HINTS[stageId];
+    if (!cfg || isStageComplete(stageId)) return '';
+    return renderThreeTierHintPanelHTML({
+      stageId,
+      npcName: 'Dr Maya Patel',
+      npcRole: 'Museum Guide',
+      stageState: hints.getStageState(stageId),
+      tiers: cfg,
+      guidedActionLabel: 'Guide Me Through This Stage',
+    });
+  }
+
+  function updateHintSlot() {
+    if (unmounted || !shellEl) return;
+    const slot = shellEl.querySelector('#ks2-mf-hint-slot');
+    if (slot) slot.innerHTML = renderHintSlotHTML(state.step);
+  }
+
+  function updateCooldownSlot() {
+    if (unmounted || !shellEl) return;
+    const slot = shellEl.querySelector('#ks2-mf-cooldown-slot');
+    if (!slot) return;
+    slot.innerHTML = renderDiagnosticCooldownHTML({
+      remainingSec: cooldown.getRemainingSeconds(),
+      feedbackMessage: cooldown.getFeedback(),
+      heading: 'Pause & Check the Clue',
+    });
+  }
+
+  function applyGuidedUnlock(stageId) {
+    if (stageId === 'stage1') {
+      ROUNDHOUSE_ZONES.forEach((z) => state.zonesFound.add(z.id));
+      state.stage1Check = 'correct';
+      say('🪵', 'Dr Maya Patel • Museum Guide', 'We checked all four house parts together. Rivers gave food, reeds, and boat travel!');
+    } else if (stageId === 'stage2') {
+      FIRE_PHASES.forEach((p) => state.phasesVisited.add(p.id));
+      state.firePhaseIdx = 2;
+      state.soilCompareMode = 'waterlogged';
+      state.comparedBothSoils = true;
+      say('🌊', 'Dr Maya Patel • Museum Guide', 'Wet mud shut out oxygen for 3,000 years. You are ready to excavate!');
+    } else if (stageId === 'stage3') {
+      TRENCH_FINDS.forEach((f) => state.dugFinds.add(f.id));
+      state.selectedFindId = 'porridge';
+      say('⛏️', 'Dr Maya Patel • Museum Guide', 'All six Must Farm finds are logged safely in your notebook!');
+    } else if (stageId === 'stage4') {
+      TRADE_ITEMS.forEach((t) => state.sortedTradeIds.add(t.id));
+      state.tradeFeedback = '✓ Sorted together: local Fenland crafts met overseas Bronze Age trade.';
+      state.tradeFeedbackWrong = false;
+      say('⛵', 'Dr Maya Patel • Museum Guide', 'Local woodcraft worked beside trade routes across the Channel!');
+    } else if (stageId === 'stage5') {
+      REPORT_QUESTIONS.forEach((q) => {
+        const right = q.options.find((o) => o.correct);
+        if (right) state.reportAnswers[q.id] = right.id;
+        state.reportCredited.add(q.id);
+      });
+      say('🏅', 'Dr Maya Patel • Museum Guide', 'Your report checks are verified. Scroll down to file your Historian’s Case Report!');
+    }
+    hints.markSolved(stageId);
+    cooldown.reset();
+    sound.success();
+    save();
+    render(false);
+  }
+
+  function buildDebriefConfig() {
+    const telemetry = hints.getTelemetrySummary();
+    return {
+      title: 'Must Farm Historian’s Case Report',
+      stageMode: 'ks3',
+      telemetry,
+      evidenceLocker: [
+        {
+          stageLabel: 'Stage 1: Stilt House',
+          substantive: 'Roundhouses sat on oak stilts above a slow river around 900–850 BC.',
+          disciplinary: 'Historians link buildings to the land and water around them.',
+        },
+        {
+          stageLabel: 'Stage 2: Wet Mud Seal',
+          substantive: 'River water stopped the fire, and airless mud stopped rot-germs.',
+          disciplinary: 'Soil clues explain why wood and cloth survive in some places.',
+        },
+        {
+          stageLabel: 'Stage 3: Dig Trench',
+          substantive: 'Charred porridge, a wooden spoon, willow eel traps, lime-bast cloth, and a 1m wheel.',
+          disciplinary: 'Everyday objects reveal how real families cooked, fished, and worked.',
+        },
+        {
+          stageLabel: 'Stage 4: Trade Sorter',
+          substantive: 'Mediterranean glass beads and bronze linked Must Farm to Dover oak boats.',
+          disciplinary: 'Testing materials shows where traded objects began their journey.',
+        },
+      ],
+      beyondTheRoom:
+        'Nearby at Flag Fen, Bronze Age builders drove thousands of posts for a wooden causeway across marshes. Villagers lowered shiny bronze shields and swords into those sacred waters as gifts.',
+      coldTransfer: {
+        type: 'rank_justify',
+        prompt: 'Which find best proves Bronze Age Britons traded with places far away?',
+        options: [
+          'The wicker willow eel trap found under the house floor.',
+          'The tiny Mediterranean glass beads found in the mud.',
+          'The reed thatch roof built from riverside marshes.',
+        ],
+        sentenceStarters: ['The glass beads prove trade because', 'Unlike willow reeds, glass beads'],
+        modelAnswer:
+          'The Mediterranean glass beads best prove long-distance trade because glass workshops lay far across the sea. Local willow and reeds grew right beside the Fenland houses.',
+        selfCheckPrompts: [
+          'Did I pick the find that came from far outside Cambridgeshire?',
+          'Did I give one clear reason why it shows trade?',
+        ],
+      },
+      revisionCard: {
+        facts: [
+          'Must Farm (c. 900–850 BC) is called “Britain’s Pompeii”.',
+          'Airless, waterlogged river mud kept wood, food, and cloth safe for 3,000 years.',
+          'Finds included a charred porridge bowl, wooden spoon, willow eel traps, lime-bast cloth, and a 1m wheel.',
+          'Nearby Flag Fen had a wooden causeway and sacred water gifts of bronze shields and swords.',
+          'The Dover Bronze Age Boat stitched oak planks with yew and moss to cross the Channel.',
+        ],
+        disciplinaryRule: 'Ask where an object was made AND what soil saved it.',
+      },
+      verificationPhrase: isLabFullyComplete() ? VERIFICATION_PHRASE : '',
+      verificationSlotLabel: 'STONE AGE TO IRON AGE • VERDICT PHRASE',
+      unitBridge: {
+        unitId: UNIT_ID,
+        unitLabel: 'Stone Age to Iron Age',
+        quizLabel: 'Play Quick Unit Quiz',
+      },
+      savedResponse: state.debriefResponse,
+      selectedChoice: state.debriefChoice,
+      submitted: state.debriefSubmitted,
+      selfChecks: state.debriefSelfChecks,
+    };
+  }
+
   function goToStep(nextStep) {
     if (!STEPS.some((s) => s.id === nextStep)) return;
     cinemaVoice.stop();
     sound.stopSpeech();
+    cooldown.reset();
     state.step = nextStep;
     state.resetArmed = false;
+
+    if (MUST_FARM_HINTS[nextStep]) {
+      hints.enterStage(nextStep, MUST_FARM_HINTS[nextStep].label);
+      if (isStageComplete(nextStep)) hints.markSolved(nextStep);
+    }
 
     if (nextStep === 'prologue' || nextStep === 'epilogue') {
       const idx = state.cinemaIdx || 0;
@@ -643,40 +876,40 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
     if (nextStep === 'cover') {
       say(
         '🔥',
-        'Dr Maya Patel • Fenland Wetland Archaeologist',
-        'Welcome to Must Farm in Cambridgeshire! Press Begin Bronze Age Dig below to step inside a 3,000-year-old stilt village.',
+        'Dr Maya Patel • Museum Guide',
+        'Welcome to Must Farm! Press the button below to step inside a 3,000-year-old stilt village.',
       );
     } else if (nextStep === 'stage1') {
       say(
         '🪵',
-        'Bryn • Bronze Age Carpenter (c. 850 BC)',
+        'Bryn • Bronze Age Carpenter (c. 900–850 BC)',
         isCoarseTouchUI()
-          ? 'Tap all 4 parts of our stilted roundhouse to see how we lived right above a slow Cambridgeshire river!'
-          : 'Click all 4 parts of our stilted roundhouse cutaway to explore how Bronze Age families built above the river!',
+          ? 'Tap all 4 parts of our stilted house above the slow river!'
+          : 'Click all 4 parts of our stilted house to see how we lived above the river!',
       );
     } else if (nextStep === 'stage2') {
       say(
         '🌊',
-        'Dr Maya Patel • Fenland Wetland Archaeologist',
-        'Trigger all 3 phases of the sudden fire, then switch between Waterlogged River Mud and Dry Land Soil to see why wood did not rot!',
+        'Dr Maya Patel • Museum Guide',
+        'Click all 3 fire phases, then compare Wet Mud with Dry Land Soil!',
       );
     } else if (nextStep === 'stage3') {
       say(
         '⛏️',
-        'Dr Maya Patel • Trench Supervisor',
-        'Pick up your wooden trowel! Excavate all 6 squares in the wet silt trench to uncover real Must Farm household treasures.',
+        'Dr Maya Patel • Museum Guide',
+        'Excavate all 6 squares in the wet mud trench to log real Must Farm finds.',
       );
     } else if (nextStep === 'stage4') {
       say(
         '⛵',
         'Maelor • Bronze Age Channel Trader',
-        'Did villagers make every item from local Fenland plants and wood, or trade across seas? Sort all 6 clues into the right basket!',
+        'Was each item made right here in the Fens, or traded across the sea? Sort all 6 clues!',
       );
     } else if (nextStep === 'stage5') {
       say(
         '🏅',
-        'Dr Maya Patel • Chief Archaeologist’s Report',
-        'Complete all 4 evidence checks below to earn and print your Junior Bronze Age Archaeologist Detective Certificate!',
+        'Dr Maya Patel • Museum Guide',
+        'Answer all 4 quick checks below to unlock your Case Report and badge!',
       );
     }
 
@@ -688,8 +921,11 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
   function resetLab() {
     cinemaVoice.stop();
     sound.stopSpeech();
+    cooldown.reset();
+    hints.reset();
     persistence.clear();
     state.step = 'cover';
+    state.cinemaIdx = 0;
     state.resetArmed = false;
     state.score = 0;
     state.zonesFound.clear();
@@ -708,10 +944,14 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
     state.reportAnswers = {};
     state.reportCredited.clear();
     state.reportHadWrong.clear();
+    state.debriefResponse = '';
+    state.debriefChoice = '';
+    state.debriefSubmitted = false;
+    state.debriefSelfChecks = [false, false];
     say(
       '🔥',
-      'Dr Maya Patel • Fenland Wetland Archaeologist',
-      'Trench flags reset! Ready for a fresh archaeological investigation at Must Farm.',
+      'Dr Maya Patel • Museum Guide',
+      'Trench flags reset! Ready for a fresh dig at Must Farm.',
     );
     render(true);
   }
@@ -739,13 +979,13 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
   @media print { .no-print { display: none; } body { background: #fff; padding: 0; } }
 </style></head><body>
   <div class="cert">
-    <div class="kicker">HistoryStep • Key Stage 2 Prehistoric Britain (c. 850 BC)</div>
+    <div class="kicker">HistoryStep • KS2 Bronze Age Britain (c. 1200–800 BC)</div>
     <div style="font-size:44px;margin:8px 0;">🏺</div>
     <h1>Junior Bronze Age Archaeologist Badge</h1>
-    <p class="sub">Awarded for excavating and analysing primary wetland evidence in <em>Embers Over the Fen: The Must Farm Detective Lab</em></p>
+    <p class="sub">Awarded for excavating and checking wetland clues in <em>Embers Over the Fen: The Must Farm Detective Lab</em></p>
     <div><span class="line"></span><div style="font-size:12px;color:#475569;">Archaeologist’s Name</div></div>
     <div class="pills">
-      <span class="pill">✓ Stilted Roundhouse Cutaway</span>
+      <span class="pill">✓ Stilted Roundhouse (c. 900–850 BC)</span>
       <span class="pill">✓ Waterlogged Mud Preservation</span>
       <span class="pill">✓ 6/6 Must Farm Trench Finds</span>
       <span class="pill">✓ Fenland vs Overseas Trade</span>
@@ -762,235 +1002,216 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
 
   function renderRoundhouseCutawaySVG() {
     const active = state.activeZoneId;
-    const isSel = (id) => (active === id ? '#fde047' : 'rgba(255,255,255,0.28)');
-    const isDone = (id) => (state.zonesFound.has(id) ? '#4ade80' : '#fbbf24');
-
+    const pins = [
+      { id: 'thatch', num: '1', left: '50%', top: '24%', label: 'Reed Thatch Roof' },
+      { id: 'rafters', num: '2', left: '36%', top: '44%', label: 'Roof Rafters' },
+      { id: 'wattle', num: '3', left: '65%', top: '62%', label: 'Woven Wattle Walls' },
+      { id: 'silt', num: '4', left: '82%', top: '62%', label: 'River Silt & Surroundings' },
+    ];
+    const curPin = pins.find((p) => p.id === active) || pins[0];
     return `
-      <svg viewBox="0 0 640 400" class="ks2lab-svg-scene" role="img" aria-label="Cross-section of a Must Farm Bronze Age circular timber roundhouse on oak stilts over a Cambridgeshire river">
-        <defs>
-          <linearGradient id="mf-sky" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#1e3a5f" />
-            <stop offset="58%" stop-color="#335c67" />
-            <stop offset="100%" stop-color="#4a7c59" />
-          </linearGradient>
-          <linearGradient id="mf-water" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#0f4c5c" />
-            <stop offset="68%" stop-color="#0b313d" />
-            <stop offset="100%" stop-color="#1b1917" />
-          </linearGradient>
-          <linearGradient id="mf-thatch" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#ca8a04" />
-            <stop offset="100%" stop-color="#854d0e" />
-          </linearGradient>
-        </defs>
-
-        <!-- Fenland sky & distant reeds -->
-        <rect x="0" y="0" width="640" height="248" fill="url(#mf-sky)" />
-        <circle cx="545" cy="54" r="24" fill="#fde68a" opacity="0.88" />
-        <path d="M0 228 Q160 212 320 226 T640 222 L640 250 L0 250 Z" fill="#2d4f38" />
-
-        <!-- Slow Cambridgeshire river & deep silt bed -->
-        <rect x="0" y="246" width="640" height="104" fill="url(#mf-water)" />
-        <path d="M0 338 Q180 326 360 340 T640 334 L640 400 L0 400 Z" fill="#29221c" />
-        <path d="M24 274 Q95 268 165 274 M455 286 Q530 280 605 286" stroke="#67e8f9" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.45" />
-
-        <!-- Zone 4: Oak stilts & river silt below -->
-        <g class="ks2lab-svg-hit" data-zone-pick="silt">
-          <rect x="148" y="228" width="18" height="148" rx="3" fill="#5c3a21" stroke="${isSel('silt')}" stroke-width="2.5" />
-          <rect x="234" y="228" width="18" height="154" rx="3" fill="#5c3a21" stroke="${isSel('silt')}" stroke-width="2.5" />
-          <rect x="388" y="228" width="18" height="154" rx="3" fill="#5c3a21" stroke="${isSel('silt')}" stroke-width="2.5" />
-          <rect x="474" y="228" width="18" height="148" rx="3" fill="#5c3a21" stroke="${isSel('silt')}" stroke-width="2.5" />
-          <!-- Wicker eel trap beneath floorboards -->
-          <polygon points="292,296 352,284 352,316 292,306" fill="#a16207" stroke="#fde047" stroke-width="2" />
-          <line x1="305" y1="293" x2="305" y2="308" stroke="#fef08a" stroke-width="1.5" />
-          <line x1="322" y1="290" x2="322" y2="311" stroke="#fef08a" stroke-width="1.5" />
-          <line x1="339" y1="287" x2="339" y2="314" stroke="#fef047" stroke-width="1.5" />
-          <circle cx="272" cy="301" r="12" fill="#0f172a" stroke="${isDone('silt')}" stroke-width="2.5" />
-          <text x="272" y="305" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="900">4</text>
-        </g>
-
-        <!-- Raised timber platform floor -->
-        <rect x="126" y="216" width="388" height="16" rx="4" fill="#7c4a27" stroke="#d97706" stroke-width="2" />
-
-        <!-- Zone 3: Woven wattle walls & living interior -->
-        <g class="ks2lab-svg-hit" data-zone-pick="wattle">
-          <rect x="142" y="146" width="356" height="70" fill="#2b2118" stroke="${isSel('wattle')}" stroke-width="2.5" />
-          <!-- Left & right wattle panels -->
-          <rect x="142" y="146" width="66" height="70" fill="#92400e" />
-          <line x1="142" y1="160" x2="208" y2="160" stroke="#fde68a" stroke-width="2" opacity="0.55" />
-          <line x1="142" y1="176" x2="208" y2="176" stroke="#fde68a" stroke-width="2" opacity="0.55" />
-          <line x1="142" y1="192" x2="208" y2="192" stroke="#fde68a" stroke-width="2" opacity="0.55" />
-          <rect x="432" y="146" width="66" height="70" fill="#92400e" />
-          <line x1="432" y1="160" x2="498" y2="160" stroke="#fde68a" stroke-width="2" opacity="0.55" />
-          <line x1="432" y1="176" x2="498" y2="176" stroke="#fde68a" stroke-width="2" opacity="0.55" />
-          <line x1="432" y1="192" x2="498" y2="192" stroke="#fde68a" stroke-width="2" opacity="0.55" />
-          <!-- Central clay hearth & storage pots -->
-          <ellipse cx="320" cy="210" rx="34" ry="8" fill="#78716c" />
-          <path d="M308 208 Q320 180 332 208 Z" fill="#f97316" />
-          <path d="M314 208 Q320 189 326 208 Z" fill="#fde047" />
-          <ellipse cx="246" cy="202" rx="13" ry="14" fill="#b45309" stroke="#fcd34d" stroke-width="1.5" />
-          <circle cx="402" cy="198" r="16" fill="none" stroke="#d97706" stroke-width="4" />
-          <circle cx="175" cy="181" r="12" fill="#0f172a" stroke="${isDone('wattle')}" stroke-width="2.5" />
-          <text x="175" y="185" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="900">3</text>
-        </g>
-
-        <!-- Zone 1: Conical reed thatch roof (outer slope) -->
-        <g class="ks2lab-svg-hit" data-zone-pick="thatch">
-          <polygon points="106,150 320,34 534,150 486,150 320,62 154,150" fill="url(#mf-thatch)" stroke="${isSel('thatch')}" stroke-width="3" />
-          <circle cx="195" cy="96" r="12" fill="#0f172a" stroke="${isDone('thatch')}" stroke-width="2.5" />
-          <text x="195" y="100" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="900">1</text>
-        </g>
-
-        <!-- Zone 2: Ash rafters cutaway interior -->
-        <g class="ks2lab-svg-hit" data-zone-pick="rafters">
-          <polygon points="154,150 320,62 486,150" fill="#3b2818" stroke="${isSel('rafters')}" stroke-width="2.5" />
-          <line x1="320" y1="62" x2="215" y2="150" stroke="#f59e0b" stroke-width="4" />
-          <line x1="320" y1="62" x2="270" y2="150" stroke="#f59e0b" stroke-width="4" />
-          <line x1="320" y1="62" x2="370" y2="150" stroke="#f59e0b" stroke-width="4" />
-          <line x1="320" y1="62" x2="425" y2="150" stroke="#f59e0b" stroke-width="4" />
-          <line x1="210" y1="116" x2="430" y2="116" stroke="#d97706" stroke-width="3" />
-          <circle cx="320" cy="108" r="12" fill="#0f172a" stroke="${isDone('rafters')}" stroke-width="2.5" />
-          <text x="320" y="112" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="900">2</text>
-        </g>
-
-        <!-- Clean diagram legend pill -->
-        <rect x="14" y="14" width="245" height="28" rx="8" fill="rgba(15,23,42,0.84)" stroke="#d97706" />
-        <text x="26" y="32" fill="#fde68a" font-size="11.5" font-weight="800">Must Farm Stilted Roundhouse (c. 850 BC)</text>
-      </svg>
+      <div class="ks2lab-photo-stage" role="group" aria-label="Reconstructed Bronze Age roundhouse at Flag Fen with four clickable archaeological inspection pins">
+        <img src="${ASSETS.roundhouse}" alt="Reconstructed Bronze Age circular roundhouse at Flag Fen near Must Farm with steep thatched roof, daubed walls, and woven wattle hurdle door" class="ks2lab-photo-stage-img archival-image" />
+        <div class="ks2lab-photo-cartouche">FLAG FEN RECONSTRUCTION • c. 900 BC</div>
+        ${pins
+          .map((p) => {
+            const found = state.zonesFound.has(p.id);
+            const isAct = active === p.id;
+            return `<button type="button"
+                            class="ks2lab-hotspot-pin ${isAct ? 'is-active' : ''} ${found ? 'is-found' : ''}"
+                            data-zone-pick="${p.id}"
+                            style="left:${p.left};top:${p.top};"
+                            aria-label="${p.num}. ${p.label}${found ? ' (inspected)' : ''}"
+                            title="${p.num}. ${p.label}">${found ? '✓' : p.num}</button>`;
+          })
+          .join('')}
+        <div class="ks2lab-photo-caption-bar">
+          <span>Selected: ${curPin.num}. ${curPin.label}</span>
+          <span>${state.zonesFound.size}/4 Features Inspected</span>
+        </div>
+      </div>
     `;
   }
 
   function renderFireMudSimulatorSVG() {
     const phase = FIRE_PHASES[state.firePhaseIdx] || FIRE_PHASES[0];
     const isDry = state.soilCompareMode === 'dry';
+    const plate = isDry
+      ? {
+          src: ASSETS.dryPottery,
+          alt: 'Museum display case of dry-land Bronze Age pottery, stone, and metal artefacts where organic wood, cloth, and food have rotted away',
+          cartouche: 'ORDINARY DRY-LAND SOIL • OXYGEN PRESENT',
+          caption: 'Air and rain let bacteria decay wood, cloth, and food — only clay pots, flint, and bronze survive.',
+          readoutLeft: 'Dry Land Soil (Oxygen Present):',
+          readoutRight: 'Pottery &amp; Bronze ✓ • Wood, Cloth &amp; Food Rotted ✗',
+          cls: 'is-dry',
+        }
+      : phase.stepNum === 1
+        ? {
+            src: ASSETS.hearthInterior,
+            alt: 'Inside a reconstructed prehistoric thatched house showing a central hearth pit beside woven wattle partitions and baskets',
+            cartouche: 'PHASE 1 • HEARTH &amp; DRY REED ROOF',
+            caption: 'Sparks spread quickly across dry thatch roofs beside indoor hearths, forcing families to flee safely.',
+            readoutLeft: 'Wet Silt Site (Before Collapse):',
+            readoutRight: 'All wooden bowls, baskets &amp; cloth left inside',
+            cls: 'is-wet',
+          }
+        : phase.stepNum === 2
+          ? {
+              src: ASSETS.storagePot,
+              alt: 'Reconstructed Must Farm Bronze Age storage vessel MUS06 913 showing dark scorch marks from the fire that destroyed the stilt village',
+              cartouche: 'PHASE 2 • SCORCHED VESSEL (MUS06 913)',
+              caption: 'Real Must Farm pot showing dark fire scorch marks — quenched when timbers dropped into the slow river.',
+              readoutLeft: 'Cool River Water Quenched Flames:',
+              readoutRight: 'Charred Wood ✓ • Scorched Pots ✓ • Zero Ash Collapse',
+              cls: 'is-wet',
+            }
+          : {
+              src: ASSETS.digSite,
+              alt: 'Archaeological excavation of the waterlogged Must Farm Bronze Age stilt village showing intact blackened oak timbers sealed in Fenland silt',
+              cartouche: 'PHASE 3 • ANAEROBIC FENLAND SILT',
+              caption: 'Thick waterlogged river mud blocked oxygen completely — preserving timbers and daily objects for 3,000 years.',
+              readoutLeft: 'Wet Silt (0% Oxygen):',
+              readoutRight: 'Wood ✓ • Cloth ✓ • Porridge ✓',
+              cls: 'is-wet',
+            };
 
     return `
-      <svg viewBox="0 0 640 400" class="ks2lab-svg-scene" role="img" aria-label="Cause-and-effect diagram comparing waterlogged river mud preservation at Must Farm with dry soil decay">
-        <rect x="0" y="0" width="640" height="400" fill="#121923" />
-
-        ${
-          isDry
-            ? `
-          <!-- DRY SOIL COMPARISON -->
-          <rect x="0" y="0" width="640" height="215" fill="#334155" />
-          <rect x="0" y="215" width="640" height="185" fill="#78553a" />
-          <text x="320" y="42" text-anchor="middle" fill="#fca5a5" font-size="16" font-weight="900">ORDINARY DRY LAND SOIL (FULL OF OXYGEN POCKETS)</text>
-          <text x="320" y="66" text-anchor="middle" fill="#e2e8f0" font-size="12.5">Air and rain trickle through loose soil so bacteria and fungi eat wood, cloth, and food.</text>
-          <!-- Ghostly rotted wood & surviving stone/bronze only -->
-          <rect x="120" y="255" width="160" height="14" rx="4" fill="none" stroke="#cbd5e1" stroke-dasharray="6 5" stroke-width="2" />
-          <text x="200" y="292" text-anchor="middle" fill="#fecaca" font-size="12" font-weight="800">✗ Wooden handle rots away</text>
-          <polygon points="282,248 318,240 318,278 282,270" fill="#10b981" stroke="#a7f3d0" stroke-width="2" />
-          <text x="302" y="314" text-anchor="middle" fill="#bbf7d0" font-size="12" font-weight="800">✓ Only metal or stone survives</text>
-          <circle cx="468" cy="264" r="24" fill="none" stroke="#cbd5e1" stroke-dasharray="5 5" stroke-width="2" />
-          <text x="468" y="308" text-anchor="middle" fill="#fecaca" font-size="12" font-weight="800">✗ Cloth and food vanish</text>
-        `
-            : `
-          <!-- MUST FARM WATERLOGGED MUD TIME CAPSULE -->
-          <rect x="0" y="0" width="640" height="205" fill="${phase.stepNum === 1 ? '#431407' : '#162636'}" />
-          <rect x="0" y="205" width="640" height="95" fill="#0e4152" />
-          <rect x="0" y="300" width="640" height="100" fill="#1f1b18" />
-
-          <text x="320" y="36" text-anchor="middle" fill="#fde047" font-size="15.5" font-weight="900">${phase.title.toUpperCase()}</text>
-
-          ${
-            phase.stepNum === 1
-              ? `
-            <polygon points="180,145 320,64 460,145" fill="#b45309" stroke="#fde047" stroke-width="2.5" />
-            <path d="M250 96 Q268 52 288 94 Q318 42 344 92 Q372 54 392 98" fill="#f97316" />
-            <rect x="205" y="145" width="230" height="48" fill="#5c3a21" />
-            <rect x="225" y="193" width="14" height="125" fill="#452714" />
-            <rect x="401" y="193" width="14" height="125" fill="#452714" />
-            <text x="320" y="255" text-anchor="middle" fill="#bae6fd" font-size="13" font-weight="800">Cool slow river flows directly underneath the burning stilts</text>
-          `
-              : phase.stepNum === 2
-                ? `
-            <rect x="225" y="205" width="14" height="115" fill="#292524" />
-            <rect x="401" y="205" width="14" height="115" fill="#292524" />
-            <g transform="translate(0, 12)">
-              <line x1="210" y1="232" x2="340" y2="276" stroke="#1c1917" stroke-width="10" stroke-linecap="round" />
-              <line x1="425" y1="228" x2="295" y2="278" stroke="#1c1917" stroke-width="10" stroke-linecap="round" />
-              <circle cx="255" cy="264" r="18" fill="#92400e" stroke="#fde68a" stroke-width="2.5" />
-              <ellipse cx="382" cy="268" rx="16" ry="12" fill="#78350f" stroke="#fcd34d" stroke-width="2" />
-            </g>
-            <text x="320" y="150" text-anchor="middle" fill="#7dd3fc" font-size="14" font-weight="800">SPLASH! River water puts out the flames before wood turns to ash</text>
-          `
-                : `
-            <path d="M0 288 Q160 276 320 289 T640 284 L640 400 L0 400 Z" fill="#27211d" stroke="#10b981" stroke-width="2" />
-            <circle cx="185" cy="342" r="22" fill="#78350f" stroke="#4ade80" stroke-width="2.5" />
-            <text x="185" y="382" text-anchor="middle" fill="#bbf7d0" font-size="11.5" font-weight="800">✓ 1m Wooden Wheel</text>
-            <ellipse cx="320" cy="344" rx="22" ry="15" fill="#92400e" stroke="#4ade80" stroke-width="2.5" />
-            <text x="320" y="382" text-anchor="middle" fill="#bbf7d0" font-size="11.5" font-weight="800">✓ Porridge and Spatula</text>
-            <rect x="435" y="328" width="48" height="28" rx="5" fill="#065f46" stroke="#4ade80" stroke-width="2.5" />
-            <text x="459" y="382" text-anchor="middle" fill="#bbf7d0" font-size="11.5" font-weight="800">✓ Woven Plant Cloth</text>
-            <text x="320" y="148" text-anchor="middle" fill="#86efac" font-size="14" font-weight="900">ZERO OXYGEN IN WATERLOGGED MUD = ZERO ROT FOR 3,000 YEARS!</text>
-          `
-          }
-        `
-        }
-      </svg>
+      <div>
+        <div class="ks2lab-photo-stage" role="img" aria-label="${plate.alt}">
+          <img src="${plate.src}" alt="${plate.alt}" class="ks2lab-photo-stage-img archival-image" />
+          <div class="ks2lab-photo-cartouche">${plate.cartouche}</div>
+          <div class="ks2lab-photo-caption-bar">
+            <span>${plate.caption}</span>
+          </div>
+        </div>
+        <div class="ks2lab-photo-readout-bar ${plate.cls}">
+          <strong>${plate.readoutLeft}</strong>
+          <span>${plate.readoutRight}</span>
+        </div>
+      </div>
     `;
   }
 
   function renderTrenchMapSVG() {
     return `
-      <svg viewBox="0 0 640 400" class="ks2lab-svg-scene" role="img" aria-label="Must Farm overhead archaeological excavation grid showing six waterlogged trench squares">
-        <rect x="0" y="0" width="640" height="400" fill="#1c1917" />
-        <!-- Wooden dig walkways -->
-        <rect x="26" y="24" width="588" height="22" rx="4" fill="#854d0e" stroke="#fde68a" stroke-width="1.2" />
-        <rect x="26" y="354" width="588" height="22" rx="4" fill="#854d0e" stroke="#fde68a" stroke-width="1.2" />
-        <rect x="52" y="54" width="536" height="292" rx="10" fill="#27211c" stroke="#f59e0b" stroke-width="2" />
-
-        ${TRENCH_FINDS.map((f, i) => {
-          const col = i % 3;
-          const row = Math.floor(i / 3);
-          const x = 70 + col * 172;
-          const y = 70 + row * 134;
-          const dug = state.dugFinds.has(f.id);
-          const sel = state.selectedFindId === f.id;
-          return `
-            <g class="ks2lab-svg-hit" data-dig-tile="${f.id}">
-              <rect x="${x}" y="${y}" width="156" height="118" rx="10"
-                    fill="${dug ? '#14532d' : '#3b3026'}"
-                    stroke="${sel ? '#fde047' : dug ? '#4ade80' : '#a8a29e'}"
-                    stroke-width="${sel ? '3' : '2'}" />
-              <text x="${x + 14}" y="${y + 22}" fill="#fcd34d" font-size="11" font-weight="900">${f.coord}</text>
-              <text x="${x + 78}" y="${y + 64}" text-anchor="middle" font-size="28">${dug ? f.icon : '🪨'}</text>
-              <text x="${x + 78}" y="${y + 96}" text-anchor="middle" fill="${dug ? '#ecfdf5' : '#d6d3d1'}" font-size="11" font-weight="800">
-                ${dug ? f.name : 'Tap to Excavate Silt'}
-              </text>
-            </g>
-          `;
-        }).join('')}
-      </svg>
+      <div class="ks2lab-trench-stage" role="group" aria-label="Must Farm excavation grid overlaid on the real archaeological dig photograph">
+        <img src="${ASSETS.digSite}" alt="" class="ks2lab-trench-bg" aria-hidden="true" />
+        <div class="ks2lab-trench-head">
+          <span>MUST FARM EXCAVATION GRID • CAMBRIDGESHIRE FEN SILT</span>
+          <span>${state.dugFinds.size}/6 Logged</span>
+        </div>
+        <div class="ks2lab-trench-grid">
+          ${TRENCH_FINDS.map((f) => {
+            const dug = state.dugFinds.has(f.id);
+            const sel = state.selectedFindId === f.id;
+            return `
+              <button type="button"
+                      class="ks2lab-trench-cell ${dug ? 'is-dug' : ''} ${sel ? 'is-active' : ''}"
+                      data-dig-tile="${f.id}"
+                      aria-label="${f.coord}: ${dug ? f.name : 'Tap to excavate silt'}">
+                <span class="ks2lab-trench-cell-coord">${dug ? '✓ ' : ''}${f.coord}</span>
+                ${
+                  dug
+                    ? `<img src="${f.plate}" alt="${f.name}" class="ks2lab-trench-cell-img archival-image" />
+                       <span class="ks2lab-trench-cell-title">${f.name}</span>`
+                    : `<span class="ks2lab-trench-cell-title">Unexcavated Silt</span>
+                       <span style="font-size:0.65rem;color:#d6cbb8;">Tap to Trowel</span>`
+                }
+              </button>
+            `;
+          }).join('')}
+        </div>
+      </div>
     `;
   }
 
   function renderTradeMapSVG() {
     const localCount = TRADE_ITEMS.filter((t) => state.sortedTradeIds.has(t.id) && t.bucket === 'local').length;
     const seaCount = TRADE_ITEMS.filter((t) => state.sortedTradeIds.has(t.id) && t.bucket === 'overseas').length;
+    const { mustFarm, dover, cornwall, alps, mediterranean } = MUST_FARM_TRADE_GIS.points;
+    const boatX = (dover[0] + alps[0]) / 2 - 44;
+    const boatY = dover[1] + 24;
 
     return `
-      <svg viewBox="0 0 640 400" class="ks2lab-svg-scene" role="img" aria-label="Bronze Age trade network connecting Cambridgeshire Fens with English Channel sewn-plank oak boats and Mediterranean glass workshops">
-        <rect x="0" y="0" width="640" height="400" fill="#0c2438" />
-        <!-- Stylised Britain & Continental Europe Trade Sea -->
-        <path d="M90 48 L215 48 L255 155 L245 250 L110 262 L78 175 Z" fill="#2d4f38" stroke="#86efac" stroke-width="2" />
-        <path d="M275 290 L600 220 L615 385 L255 385 Z" fill="#3f4e3a" stroke="#fde68a" stroke-width="2" />
-        <!-- Trade route dashed arc -->
-        <path d="M206 184 Q330 238 485 332" fill="none" stroke="#fde047" stroke-width="3.5" stroke-dasharray="8 6" />
-        <!-- Sewn-plank Dover Oak Boat icon positioned cleanly below-left of route arc -->
-        <g transform="translate(232, 248)">
-          <path d="M0 16 Q36 32 72 16 L60 30 L12 30 Z" fill="#92400e" stroke="#fde68a" stroke-width="2" />
-          <rect x="-18" y="34" width="108" height="19" rx="6" fill="rgba(15,23,42,0.88)" stroke="#fde68a" stroke-width="1" />
-          <text x="36" y="47" text-anchor="middle" fill="#fef08a" font-size="10" font-weight="800">Sewn-Plank Oak Boat</text>
+      <svg viewBox="0 0 640 400" class="ks2lab-svg-scene" role="img" aria-label="Natural Earth map of Bronze Age trade routes linking Must Farm in the Cambridgeshire Fens with the English Channel, Central Europe, and the Mediterranean">
+        <defs>
+          <linearGradient id="mf-sea" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#11263b" />
+            <stop offset="55%" stop-color="#173550" />
+            <stop offset="100%" stop-color="#0d1e2f" />
+          </linearGradient>
+          <linearGradient id="mf-land" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#f2e6ce" />
+            <stop offset="100%" stop-color="#d5bf96" />
+          </linearGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#mf-sea)" />
+        <path d="${MUST_FARM_TRADE_GIS.graticule}" fill="none" stroke="rgba(214,196,158,0.12)" stroke-width="0.8" stroke-dasharray="3 4" pointer-events="none" />
+
+        <!-- Bathymetric shelf halo + real Natural Earth 1:50m European coastlines -->
+        <path d="${MUST_FARM_TRADE_GIS.land}" fill="none" stroke="#9ed0e8" stroke-width="6" stroke-opacity="0.14" stroke-linejoin="round" pointer-events="none" />
+        <path d="${MUST_FARM_TRADE_GIS.land}" fill="url(#mf-land)" stroke="#5c3a1e" stroke-width="1.0" stroke-opacity="0.85" stroke-linejoin="round" pointer-events="none" />
+        <path d="${MUST_FARM_TRADE_GIS.britain}" fill="#e6d9ba" stroke="#4a2e16" stroke-width="1.25" stroke-linejoin="round" pointer-events="none" />
+
+        <!-- Subtle sea typography -->
+        <g font-family="Georgia, serif" font-style="italic" fill="#bcd8ea" fill-opacity="0.58" pointer-events="none">
+          <text x="140" y="106" text-anchor="middle" font-size="10.5" letter-spacing="1.2">ATLANTIC</text>
+          <text x="354" y="96" text-anchor="middle" font-size="10" letter-spacing="1">NORTH SEA</text>
+          <text x="206" y="226" text-anchor="middle" font-size="8.6">English Channel</text>
         </g>
-        <!-- Must Farm Pin + unclipped pill badge -->
-        <circle cx="206" cy="184" r="10" fill="#22c55e" stroke="#ffffff" stroke-width="2.5" />
-        <rect x="82" y="142" width="196" height="24" rx="7" fill="rgba(15,23,42,0.88)" stroke="#4ade80" stroke-width="1.2" />
-        <text x="180" y="158" text-anchor="middle" fill="#bbf7d0" font-size="11.5" font-weight="900">Must Farm Fens (${localCount}/3 Local)</text>
-        <!-- Overseas Network Pin + unclipped pill badge -->
-        <circle cx="485" cy="332" r="10" fill="#f59e0b" stroke="#ffffff" stroke-width="2.5" />
-        <rect x="310" y="352" width="314" height="24" rx="7" fill="rgba(15,23,42,0.88)" stroke="#f59e0b" stroke-width="1.2" />
-        <text x="467" y="368" text-anchor="middle" fill="#fde68a" font-size="11.5" font-weight="900">Channel &amp; Mediterranean Routes (${seaCount}/3 Overseas)</text>
+
+        <!-- Bronze Age trade corridors -->
+        <g fill="none" stroke-linecap="round" pointer-events="none">
+          <path d="M ${cornwall[0]},${cornwall[1]} Q ${(cornwall[0] + mustFarm[0]) / 2},${cornwall[1] - 10} ${mustFarm[0]},${mustFarm[1]}" stroke="#d49e3a" stroke-width="1.8" stroke-dasharray="4 4" />
+          <path d="M ${mustFarm[0]},${mustFarm[1]} L ${dover[0]},${dover[1]} Q ${(dover[0] + alps[0]) / 2 + 12},${(dover[1] + alps[1]) / 2 - 14} ${alps[0]},${alps[1]} L ${mediterranean[0]},${mediterranean[1]}" stroke="#e5bc5b" stroke-width="2.6" stroke-dasharray="6 4" />
+        </g>
+
+        <!-- Sewn-plank oak boat silhouette crossing Channel -->
+        <g transform="translate(${dover[0] - 46}, ${dover[1] + 6})" pointer-events="none">
+          <path d="M0 0 Q18 10 36 0 L30 7 L6 7 Z" fill="#8b4d16" stroke="#f5e0a3" stroke-width="1.1" />
+          <rect x="-28" y="10" width="92" height="14" rx="3" fill="#121822" fill-opacity="0.9" stroke="#c59f56" stroke-width="0.9" />
+          <text x="18" y="20" text-anchor="middle" fill="#f5e0a3" font-family="Georgia, serif" font-size="7.8" font-weight="700">Dover Oak Boat</text>
+        </g>
+
+        <!-- Key projected trade nodes -->
+        <circle cx="${cornwall[0]}" cy="${cornwall[1]}" r="4.5" fill="#9c752b" stroke="#f5e0a3" stroke-width="1.3" />
+        <text x="${cornwall[0] - 4}" y="${cornwall[1] + 14}" text-anchor="middle" fill="#3a2815" font-family="Georgia, serif" font-size="8" font-weight="700">Cornwall Tin</text>
+
+        <circle cx="${alps[0]}" cy="${alps[1]}" r="5" fill="#b45309" stroke="#f5e0a3" stroke-width="1.4" />
+        <g pointer-events="none">
+          <rect x="${alps[0] + 6}" y="${alps[1] - 8}" width="78" height="15" rx="3" fill="#121822" fill-opacity="0.9" stroke="#c59f56" stroke-width="0.8" />
+          <text x="${alps[0] + 45}" y="${alps[1] + 2.5}" text-anchor="middle" fill="#f5e3b3" font-family="Georgia, serif" font-size="8" font-weight="700">Alpine Bronze</text>
+        </g>
+
+        <circle cx="${mustFarm[0]}" cy="${mustFarm[1]}" r="7.5" fill="#1e5c3a" stroke="#f5e0a3" stroke-width="2" />
+        <g transform="translate(${mustFarm[0] - 116}, ${mustFarm[1] - 32})" pointer-events="none">
+          <rect width="184" height="20" rx="3" fill="#121822" fill-opacity="0.93" stroke="#78be8c" stroke-width="1.2" />
+          <text x="92" y="13.5" text-anchor="middle" fill="#cde8d6" font-family="Georgia, serif" font-size="9.5" font-weight="700">Must Farm Fens (${localCount}/3 Local)</text>
+        </g>
+
+        <circle cx="${mediterranean[0]}" cy="${mediterranean[1]}" r="7.5" fill="#b45309" stroke="#f5e0a3" stroke-width="2" />
+        <g transform="translate(${Math.min(346, mediterranean[0] - 140)}, ${mediterranean[1] + 11})" pointer-events="none">
+          <rect width="278" height="20" rx="3" fill="#121822" fill-opacity="0.93" stroke="#e5bc5b" stroke-width="1.2" />
+          <text x="139" y="13.5" text-anchor="middle" fill="#f5e3b3" font-family="Georgia, serif" font-size="9.2" font-weight="700">Channel &amp; Mediterranean Routes (${seaCount}/3 Overseas)</text>
+        </g>
+
+        <!-- Cartouche & Engraved Compass Rose -->
+        <g transform="translate(16, 16)" pointer-events="none">
+          <rect width="218" height="32" rx="3" fill="#f7efe0" fill-opacity="0.94" stroke="#5c3a1e" stroke-width="1.4" />
+          <text x="109" y="15" text-anchor="middle" fill="#2e1d0f" font-family="Georgia, serif" font-size="9.4" font-weight="700" letter-spacing="0.6">BRONZE AGE TRADE NETWORKS</text>
+          <text x="109" y="26" text-anchor="middle" fill="#6b4423" font-family="Georgia, serif" font-size="7.8" font-style="italic">c. 900–850 BC • Natural Earth Coastlines</text>
+        </g>
+        <g transform="translate(50, 344)" pointer-events="none">
+          <circle r="18" fill="#0d1e2f" fill-opacity="0.86" stroke="#c59f56" stroke-width="1.3" />
+          <polygon points="0,-13 3,-2.5 0,-5 -3,-2.5" fill="#e5bc5b" />
+          <polygon points="0,13 3,2.5 0,5 -3,2.5" fill="#cbd5e1" />
+          <polygon points="-13,0 -2.5,-3 -5,0 -2.5,3" fill="#cbd5e1" />
+          <polygon points="13,0 2.5,-3 5,0 2.5,3" fill="#cbd5e1" />
+          <text y="-21" text-anchor="middle" fill="#e5bc5b" font-family="Georgia, serif" font-size="8.5" font-weight="700">N</text>
+        </g>
+        <rect x="6" y="6" width="628" height="388" fill="none" stroke="#c59f56" stroke-width="1.4" pointer-events="none" />
+        <rect x="10" y="10" width="620" height="380" fill="none" stroke="#c59f56" stroke-width="0.6" stroke-opacity="0.65" pointer-events="none" />
       </svg>
     `;
   }
@@ -1030,13 +1251,17 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
           <span>↺</span>
           <span class="ks2lab-btn-label">${state.resetArmed ? 'Sure?' : 'Reset'}</span>
         </button>
-        <button type="button" class="ks2lab-ctrl-btn ${state.isFullscreen ? 'is-active' : ''}" data-action="toggle-fs" title="${state.isFullscreen ? 'Switch to Windowed View' : 'Switch to Full-Screen View'}">
-          <span>${state.isFullscreen ? '🗗' : '⛶'}</span>
-          <span class="ks2lab-btn-label">${state.isFullscreen ? 'Windowed' : 'Full-Screen'}</span>
-        </button>
         ${
-          mountCfg.onClose
-            ? `<button type="button" class="ks2lab-ctrl-btn is-close" data-action="close-lab" aria-label="Close Interactive Lab" title="Close Lab">✕</button>`
+          !mountCfg.embeddedInArcade
+            ? `<button type="button" class="ks2lab-ctrl-btn ${state.isFullscreen ? 'is-active' : ''}" data-action="toggle-fs" title="${state.isFullscreen ? 'Switch to Windowed View' : 'Switch to Full-Screen View'}">
+                 <span>${state.isFullscreen ? '🗗' : '⛶'}</span>
+                 <span class="ks2lab-btn-label">${state.isFullscreen ? 'Windowed' : 'Full-Screen'}</span>
+               </button>`
+            : ''
+        }
+        ${
+          !mountCfg.embeddedInArcade && mountCfg.onClose
+            ? `<button type="button" class="ks2lab-ctrl-btn is-close" data-action="close-lab" aria-label="Close Lab" title="Close Lab">✕</button>`
             : ''
         }
       </div>
@@ -1070,26 +1295,26 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
 
           <div class="ks2lab-cover-info">
             <div>
-              ${renderEscapeCoverSealHTML('HISTORYSTEP • OFFICIAL ESCAPE LAB')}
-              <div class="ks2lab-kicker">🔥 VOICED KS2 ARCHAEOLOGY ESCAPE LAB • BRONZE AGE (c. 850 BC)</div>
+              ${renderEscapeCoverSealHTML('HISTORYSTEP • KS2 ARCHAEOLOGY LAB')}
+              <div class="ks2lab-kicker">🔥 KS2 ARCHAEOLOGY LAB • BRONZE AGE (c. 900–850 BC)</div>
               <h2 class="ks2lab-hero-title">Embers Over the Fen: The Must Farm Detective Lab</h2>
               <p class="ks2lab-hero-sub">
-                Watch the <strong>Studio-voiced 850 BC opening</strong>, then step inside a Bronze Age roundhouse on oak stilts, test why waterlogged mud froze bowls of porridge for 3,000 years, excavate six real trench squares, and map overseas trade!
+                Step inside a Bronze Age stilt home about 3,000 years ago. See how ${renderGlossaryTermHTML('waterlogged', 'Soaked in water with no air inside, which stops wood from rotting.')} mud saved porridge, cloth, and a wooden wheel!
               </p>
               <div class="ks2lab-badge-row">
-                <span class="ks2lab-badge">🎬 Voiced 850 BC Cinema</span>
-                <span class="ks2lab-badge">🔒 Lock 1: Stilt House</span>
-                <span class="ks2lab-badge">🔒 Lock 2: Wet Mud Lab</span>
-                <span class="ks2lab-badge">🔒 Lock 3: Trench Dig</span>
-                <span class="ks2lab-badge">🔒 Lock 4: Trade Sorter</span>
+                <span class="ks2lab-badge">🎬 Voiced Opening</span>
+                <span class="ks2lab-badge">🔒 1. Stilt House</span>
+                <span class="ks2lab-badge">🔒 2. Wet Mud Lab</span>
+                <span class="ks2lab-badge">🔒 3. Trench Dig</span>
+                <span class="ks2lab-badge">🔒 4. Trade Sorter</span>
               </div>
             </div>
             <div style="display:flex;flex-direction:column;gap:8px;">
               <button type="button" class="ks2lab-cta-primary" data-cinema-start="prologue">
-                <span>🎬 Watch Voiced 850 BC Opening &amp; Begin Dig</span>
+                <span>🎬 Watch Voiced Opening &amp; Begin Dig</span>
               </button>
               <button type="button" class="hh-er-cover-secondary-cta" data-step-go="stage1">
-                ⚡ Skip Opening → Jump Straight to Stage 1 (Stilt Roundhouse)
+                ⚡ Skip Opening → Go to Stage 1 (Stilt House)
               </button>
             </div>
           </div>
@@ -1176,11 +1401,11 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
             </div>
             <div class="ks2lab-plate-card">
               <div class="ks2lab-plate-frame">
-                <img src="${ASSETS.roundhouse}" alt="Reconstructed Bronze Age circular roundhouse at Flag Fen near Must Farm with conical reed-and-turf roof and woven wattle hurdle door" class="archival-image" />
+                <img src="${ASSETS.causeway}" alt="Wetland marshland landscape at Flag Fen near Peterborough along the line of the Bronze Age timber causeway" class="archival-image" />
               </div>
               <div>
-                <div class="ks2lab-plate-kicker">Verified Reconstruction • Flag Fen Basin</div>
-                <p class="ks2lab-plate-caption">Reconstructed Bronze Age roundhouse near Must Farm showing the steep conical thatched roof, clay-daubed walls, and woven wattle door.</p>
+                <div class="ks2lab-plate-kicker">Nearby Site • Flag Fen Wetland Landscape</div>
+                <p class="ks2lab-plate-caption">Broad marshland around Flag Fen and Must Farm, where Bronze Age families crossed boggy channels along a mile-long timber causeway.</p>
               </div>
             </div>
           </div>
@@ -1198,7 +1423,7 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
               </div>
               <h3 class="ks2lab-card-title">Step Inside the Stilted Roundhouse</h3>
               <p class="ks2lab-card-prose">
-                Around 850 BC, families built up to five circular wooden roundhouses side by side on oak stilts right above a slow freshwater river in Cambridgeshire. Inspect all four numbered zones!
+                Around 900–850 BC, families built roundhouses with ${renderGlossaryTermHTML('wattle', 'Bendy hazel or willow twigs woven together to make house walls.')} walls above a slow river. Nearby at Flag Fen, a timber ${renderGlossaryTermHTML('causeway', 'A raised wooden walkway built across wet marshland.')} crossed the marshes!
               </p>
               <div class="ks2lab-detail-box">
                 <h4 class="ks2lab-detail-title">${zone.icon} ${zone.detailTitle}</h4>
@@ -1208,16 +1433,18 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
 
             <div class="ks2lab-card">
               <span class="ks2lab-card-kicker">Quick Check • Unlock Stage 1 Completion</span>
-              <p class="ks2lab-quiz-q">Why was building on oak stilts above a slow Fenland river such a clever choice for Bronze Age families?</p>
+              <p class="ks2lab-quiz-q">Why did families build on oak stilts above a slow river?</p>
               <div class="ks2lab-opt-stack">
                 <button type="button" class="ks2lab-opt-btn ${state.stage1Check === 'correct' ? 'is-correct' : ''}" data-s1-check="correct">
                   It gave families eels under their floor, reeds for roofs, and river boats.
                 </button>
                 <button type="button" class="ks2lab-opt-btn ${state.stage1Check === 'wrong' ? 'is-wrong' : ''}" data-s1-check="wrong">
-                  Bronze Age families had not yet learned how to fell oak trees with axes on dry land.
+                  Families built high in the sky to escape snowy mountain winters.
                 </button>
               </div>
             </div>
+            <div id="ks2-mf-cooldown-slot"></div>
+            <div id="ks2-mf-hint-slot">${renderHintSlotHTML('stage1')}</div>
           </div>
         </div>
       `;
@@ -1259,7 +1486,7 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
               <span class="ks2lab-card-kicker">Stage 2 of 5 • Preservation Simulator (${state.phasesVisited.size}/3 Phases + Soil Compare)</span>
               <h3 class="ks2lab-card-title">The Sudden Fire and Waterlogged Time Capsule</h3>
               <p class="ks2lab-card-prose">
-                Step through all three stages of the Must Farm blaze below, then compare waterlogged mud with dry land soil to prove why wooden spoons and cloth survived for 3,000 years!
+                Try all three fire phases below. Then compare ${renderGlossaryTermHTML('waterlogged', 'Soaked in water with no air inside, stopping rot-germs from living.')} mud with dry land soil!
               </p>
               <div class="ks2lab-sim-steps">
                 ${FIRE_PHASES.map((p, idx) => {
@@ -1278,12 +1505,13 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
                 <p class="ks2lab-detail-text">
                   ${
                     state.soilCompareMode === 'dry'
-                      ? 'In ordinary dry soil, air pockets let bacteria and fungi feast on wood, leather, textiles, and food until only stone or metal remains.'
+                      ? 'Dry soil holds pockets of air. Tiny germs eat wood, cloth, and food until only metal or stone lasts.'
                       : curPhase.summary
                   }
                 </p>
               </div>
             </div>
+            <div id="ks2-mf-hint-slot">${renderHintSlotHTML('stage2')}</div>
           </div>
         </div>
       `;
@@ -1319,7 +1547,7 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
               <span class="ks2lab-card-kicker">Stage 3 of 5 • Archaeological Dig (${state.dugFinds.size}/6 Squares Uncovered)</span>
               <h3 class="ks2lab-card-title">Excavate the Must Farm Trench Grid</h3>
               <p class="ks2lab-card-prose">
-                Uncover all six waterlogged grid squares to inspect real household items dropped on the day of the fire.
+                Like an ${renderGlossaryTermHTML('archaeologist', 'A scientist who digs carefully to learn how people lived long ago.')}, tap all six grid squares! Inspect porridge, ${renderGlossaryTermHTML('lime-bast', 'Soft inner bark from lime trees, spun into fine thread for cloth.')} cloth, and bronze tools.
               </p>
               <div class="ks2lab-trench-grid">
                 ${TRENCH_FINDS.map((f) => {
@@ -1337,10 +1565,11 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
               <div class="ks2lab-detail-box">
                 <h4 class="ks2lab-detail-title">${selectedIsDug ? `${selected.icon} ${selected.name} (${selected.coord})` : 'Trowel Ready!'}</h4>
                 <p class="ks2lab-detail-text">
-                  ${selectedIsDug ? selected.summary : 'Tap any unexcavated square in the trench grid to brush away dark river mud and log your first artefact.'}
+                  ${selectedIsDug ? selected.summary : 'Tap any muddy square to gently uncover your first Bronze Age find.'}
                 </p>
               </div>
             </div>
+            <div id="ks2-mf-hint-slot">${renderHintSlotHTML('stage3')}</div>
           </div>
         </div>
       `;
@@ -1377,16 +1606,16 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
               <span class="ks2lab-card-kicker">Stage 4 of 5 • Evidence Sorter (${state.sortedTradeIds.size}/${TRADE_ITEMS.length} Sorted)</span>
               <h3 class="ks2lab-card-title">Made Locally in the Fens vs Overseas Trade</h3>
               <p class="ks2lab-card-prose">
-                Read each artefact’s scientific clue and sort it into the matching provenance basket!
+                Traders sailed a ${renderGlossaryTermHTML('sewn-plank boat', 'A boat made of oak planks stitched tight with twisted yew branches and moss.')} across the Channel. Sort each clue into the matching basket!
               </p>
 
               ${
                 doneAll
                   ? `
                 <div class="ks2lab-detail-box" style="border-left-color:#22c55e;">
-                  <h4 class="ks2lab-detail-title">✓ All 6 Provenance Clues Sorted!</h4>
+                  <h4 class="ks2lab-detail-title">✓ All 6 Trade Clues Sorted!</h4>
                   <p class="ks2lab-detail-text">
-                    Must Farm families mastered local wetland woodcraft AND linked into Bronze Age trade routes stretching from Cornwall and Wales to the Baltic and Mediterranean!
+                    Families made woodcraft at home and traded across Europe for bronze and beads. At Flag Fen, people also lowered bronze shields and swords into sacred waters!
                   </p>
                 </div>
               `
@@ -1415,6 +1644,8 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
                   : ''
               }
             </div>
+            <div id="ks2-mf-cooldown-slot"></div>
+            <div id="ks2-mf-hint-slot">${renderHintSlotHTML('stage4')}</div>
           </div>
         </div>
       `;
@@ -1422,6 +1653,9 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
 
     // Stage 5: Chief Archaeologist's Report & Detective Certificate
     const allSolved = isStageComplete('stage5');
+    const locksCount = getLocksCount();
+    const remainingLocks = 4 - locksCount;
+    const fullyComplete = isLabFullyComplete();
     return `
       <div>
         <div class="ks2lab-card" style="margin-bottom:14px;">
@@ -1461,39 +1695,53 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
           }).join('')}
         </div>
 
-        ${renderWorkbookCodeCardHTML({
-          slotLabel: 'OFFICIAL HISTORICAL VERDICT PHRASE • STONE AGE TO IRON AGE',
-          phrase: 'WET FENLAND MUD PRESERVED BRONZE AGE BRITAIN',
-          instruction:
-            'Record this unlocked Historical Verdict Phrase in your planner, exercise book, or digital class assignment (Teams / Google Classroom) to verify completion!',
-        })}
+        <div id="ks2-mf-cooldown-slot"></div>
+        <div id="ks2-mf-hint-slot">${renderHintSlotHTML('stage5')}</div>
 
         <div style="margin:10px 0;display:flex;gap:8px;flex-wrap:wrap;">
           <button type="button" class="ks2lab-cta-primary" style="width:auto;padding:10px 18px;" data-cinema-start="epilogue">
-            🎬 Watch 2-Scene Voiced Must Farm Cinematic Ending
+            🎬 Watch 2-Scene Voiced Must Farm Ending
           </button>
         </div>
 
         ${
-          allSolved
+          fullyComplete
             ? `
           <div class="ks2lab-cert-banner">
             <div>
               <div class="ks2lab-kicker" style="color:#fde047;">🏅 OFFICIAL FIELDWORK COMMENDATION • HISTORYSTEP</div>
               <h3 class="ks2lab-card-title" style="font-size:1.35rem;">Junior Bronze Age Archaeologist Badge Unlocked!</h3>
               <div class="ks2lab-cert-pillars">
-                <span class="ks2lab-cert-pill">✓ Stilted Roundhouse Architecture</span>
+                <span class="ks2lab-cert-pill">✓ Stilted Roundhouse (c. 900–850 BC)</span>
                 <span class="ks2lab-cert-pill">✓ Waterlogged Mud Preservation</span>
-                <span class="ks2lab-cert-pill">✓ 6/6 Must Farm Trench Artefacts</span>
+                <span class="ks2lab-cert-pill">✓ 6/6 Must Farm Trench Finds</span>
                 <span class="ks2lab-cert-pill">✓ Overseas Bronze Age Trade</span>
               </div>
             </div>
-            <button type="button" class="ks2lab-print-btn" data-action="print-cert">
-              🖨️ Print Detective Certificate
-            </button>
+            <div class="ks2lab-cert-actions">
+              <button type="button" class="ks2lab-print-btn" data-action="print-cert">
+                🖨️ Print Detective Certificate
+              </button>
+            </div>
+          </div>
+          ${renderAutomatedSelfDebriefHTML(buildDebriefConfig())}
+        `
+            : allSolved
+              ? `
+          <div class="ks2lab-debrief-pending">
+            🔒 <strong>${remainingLocks} of 4 locks still open</strong> — finish them to unlock your full Certificate and Homework Code.
+          </div>
+          ${renderAutomatedSelfDebriefHTML(buildDebriefConfig())}
+        `
+              : `
+          <div class="ks2lab-debrief-pending">
+            📋 ${
+              remainingLocks > 0
+                ? `${remainingLocks} of 4 locks still open — finish them and all 4 quick checks above to unlock your full Certificate and Homework Code.`
+                : 'Complete all 4 quick checks above to unlock your <strong>Junior Archaeologist Badge</strong>, <strong>Historian’s Case Report</strong>, and Homework Code.'
+            }
           </div>
         `
-            : ''
         }
       </div>
     `;
@@ -1523,11 +1771,15 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
         ? '<strong>✓ Stage 4 Complete!</strong> Trade network mapped'
         : `<strong>Stage 4 of 5</strong> • Sorted ${state.sortedTradeIds.size}/${TRADE_ITEMS.length} trade clues`;
     } else if (state.step === 'stage5') {
-      statusMsg = curDone
+      const remainingLocks = 4 - getLocksCount();
+      statusMsg = isLabFullyComplete()
         ? `<strong>🏆 Lab Complete!</strong> Final Score: ${state.score} pts`
-        : `<strong>Stage 5 of 5</strong> • Verified ${state.reportCredited.size}/4 report findings`;
+        : curDone
+          ? `<strong>${remainingLocks} of 4 locks still open</strong> — finish them to unlock your full Certificate and Homework Code.`
+          : `<strong>Stage 5 of 5</strong> • Verified ${state.reportCredited.size}/4 report findings`;
     }
 
+    const canPrintCert = isLabFullyComplete();
     return `
       <button type="button" class="ks2lab-nav-btn" data-step-go="${prev ? prev.id : ''}" ${!prev ? 'disabled' : ''}>
         ← Back
@@ -1538,7 +1790,7 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
           ? `<button type="button" class="ks2lab-nav-btn ${curDone ? 'is-primary' : ''}" data-step-go="${next.id}">
                ${state.step === 'cover' ? 'Start Stage 1 →' : 'Next Stage →'}
              </button>`
-          : `<button type="button" class="ks2lab-nav-btn ${curDone ? 'is-primary' : ''}" data-action="${curDone ? 'print-cert' : ''}" ${!curDone ? 'disabled' : ''}>
+          : `<button type="button" class="ks2lab-nav-btn ${canPrintCert ? 'is-primary' : ''}" data-action="${canPrintCert ? 'print-cert' : ''}" ${!canPrintCert ? 'disabled' : ''}>
                🖨️ Certificate
              </button>`
       }
@@ -1547,10 +1799,18 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
 
   function renderBrandBarHTML() {
     const locks = ['stage1', 'stage2', 'stage3', 'stage4'].filter((id) => isStageComplete(id)).length;
+    const bdaMode = Boolean(shellEl?.classList.contains('hh-er-bda-mode'));
+    const lineFocus = Boolean(shellEl?.classList.contains('hh-er-line-focus'));
     return renderEscapeBrandBarHTML({
-      eraTag: 'KS2 • BRONZE AGE FENS (c. 850 BC)',
+      seriesLabel: 'KS2 Archaeology Lab',
+      eraTag: 'BRONZE AGE • c. 900–850 BC',
       locksCracked: locks,
       totalLocks: 4,
+      a11yControlsHTML: renderEscapeA11yToolbarHTML({
+        bdaMode,
+        lineFocus,
+        showTimerToggle: false,
+      }),
     });
   }
 
@@ -1573,6 +1833,7 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
       }
       if (bodyEl) bodyEl.innerHTML = renderStageBodyHTML();
       if (navEl) navEl.innerHTML = renderBottomNavHTML();
+      updateCooldownSlot();
     };
 
     if (scrollToTop) {
@@ -1596,6 +1857,35 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
 
   shellEl = container.querySelector('.ks2lab-shell');
   scrollLock.bindShellPointerGuards(shellEl);
+  bindEscapeA11yDelegation(shellEl);
+  bindAutomatedSelfDebrief(shellEl, {
+    onSubmitColdTransfer: ({ responseText, selectedChoice }) => {
+      state.debriefResponse = responseText || '';
+      state.debriefChoice = selectedChoice || '';
+      state.debriefSubmitted = true;
+      sound.success();
+      save();
+      render(false);
+    },
+    onToggleSelfCheck: (idx, checked) => {
+      state.debriefSelfChecks[idx] = Boolean(checked);
+      save();
+    },
+    buildRevisionCardText: () => {
+      const cfg = buildDebriefConfig();
+      return [
+        'HistoryStep — Must Farm Case File (c. 900–850 BC)',
+        ...cfg.revisionCard.facts.map((f) => `- ${f}`),
+        `Key Historical Rule: ${cfg.revisionCard.disciplinaryRule}`,
+        state.debriefChoice || state.debriefResponse
+          ? `My Takeaway: ${[state.debriefChoice, state.debriefResponse].filter(Boolean).join(' — ')}`
+          : '',
+        cfg.verificationPhrase ? `Verdict Phrase: ${cfg.verificationPhrase}` : '',
+      ]
+        .filter(Boolean)
+        .join('\n');
+    },
+  });
 
   shellEl.addEventListener('change', (e) => {
     const sel = e.target.closest('#ks2-mf-mob-select');
@@ -1649,6 +1939,22 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
       return;
     }
 
+    const hintRevealBtn = e.target.closest('[data-hh-hint-reveal]');
+    if (hintRevealBtn) {
+      const stageId = hintRevealBtn.getAttribute('data-hh-hint-reveal');
+      hints.revealNextTier(stageId);
+      sound.click();
+      save();
+      updateHintSlot();
+      return;
+    }
+
+    const guidedBtn = e.target.closest('[data-hh-guided-unlock]');
+    if (guidedBtn) {
+      applyGuidedUnlock(guidedBtn.getAttribute('data-hh-guided-unlock'));
+      return;
+    }
+
     const actionEl = e.target.closest('[data-action]');
     if (actionEl) {
       const act = actionEl.getAttribute('data-action');
@@ -1673,6 +1979,7 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
           resetLab();
         }
       } else if (act === 'toggle-fs') {
+        if (mountCfg.embeddedInArcade) return;
         state.isFullscreen = !state.isFullscreen;
         if (state.isFullscreen) fsSync.requestFs();
         else fsSync.exitFs();
@@ -1698,6 +2005,7 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
         state.zonesFound.add(z.id);
         addScore(10);
       }
+      if (isStageComplete('stage1')) hints.markSolved('stage1');
       sound.click();
       say(z.icon, z.speaker, z.quote, !sound.muted);
       save();
@@ -1707,24 +2015,29 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
 
     const s1CheckBtn = e.target.closest('[data-s1-check]');
     if (s1CheckBtn) {
+      if (cooldown.isCoolingDown()) return;
       const v = s1CheckBtn.getAttribute('data-s1-check');
       if (v === 'correct') {
         if (state.stage1Check !== 'correct') addScore(15);
         state.stage1Check = 'correct';
+        cooldown.reset();
+        if (isStageComplete('stage1')) hints.markSolved('stage1');
         sound.success();
         say(
           '🪵',
           'Bryn • Bronze Age Carpenter',
-          'Spot-on! Fresh eels below our floorboards, reeds for roofing, and dug-out log boats moored right beside the porch!',
+          'Spot-on! Eels swam below our floor, reeds made roofs, and log boats floated nearby.',
           !sound.muted,
         );
       } else {
         state.stage1Check = 'wrong';
+        hints.recordWrongAttempt('stage1', 'Must Farm sits in the flat, wet Cambridgeshire Fens, not snowy mountains.');
+        cooldown.trigger('Think about the flat Fenland rivers. Why build on stilts above slow water?');
         sound.warn();
         say(
           '🔥',
-          'Dr Maya Patel • Fenland Wetland Archaeologist',
-          'Look closely at the oak stilts and ash rafters—Bronze Age carpenters shaped huge woodland trees with sharp bronze axes!',
+          'Dr Maya Patel • Museum Guide',
+          'Think about the flat Fenland rivers. What useful things did slow water give families?',
           !sound.muted,
         );
       }
@@ -1745,8 +2058,9 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
         state.phasesVisited.add(p.id);
         addScore(10);
       }
+      if (isStageComplete('stage2')) hints.markSolved('stage2');
       sound.click();
-      say('🌊', 'Dr Maya Patel • Preservation Lab', p.speech, !sound.muted);
+      say('🌊', 'Dr Maya Patel • Museum Guide', p.speech, !sound.muted);
       save();
       render(false);
       return;
@@ -1763,12 +2077,13 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
       } else {
         sound.click();
       }
+      if (isStageComplete('stage2')) hints.markSolved('stage2');
       say(
         state.soilCompareMode === 'dry' ? '🏜️' : '🌊',
-        'Dr Maya Patel • Soil Comparison',
+        'Dr Maya Patel • Museum Guide',
         state.soilCompareMode === 'dry'
-          ? 'See the difference? In air-filled dry soil, wooden handles, cloth, and food rot away—leaving only metal or stone!'
-          : 'Back in Must Farm’s oxygen-free waterlogged mud, wooden wheels, handles, and porridge stayed intact for 3,000 years!',
+          ? 'In dry soil, air lets germs rot wood and cloth away!'
+          : 'Airless wet mud saved wooden wheels, spoons, and porridge for 3,000 years!',
         !sound.muted,
       );
       save();
@@ -1790,7 +2105,8 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
       } else {
         sound.click();
       }
-      say(find.icon, `Excavated ${find.coord} • ${find.name}`, find.summary, !sound.muted);
+      if (isStageComplete('stage3')) hints.markSolved('stage3');
+      say(find.icon, `Found ${find.coord} • ${find.name}`, find.summary, !sound.muted);
       save();
       render(false);
       return;
@@ -1799,6 +2115,7 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
     // Stage 4: Trade Sorter
     const bucketBtn = e.target.closest('[data-sort-bucket]');
     if (bucketBtn) {
+      if (cooldown.isCoolingDown()) return;
       const chosenBucket = bucketBtn.getAttribute('data-sort-bucket');
       const curItem = TRADE_ITEMS.find((t) => !state.sortedTradeIds.has(t.id));
       if (!curItem) return;
@@ -1806,17 +2123,21 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
         state.sortedTradeIds.add(curItem.id);
         state.tradeFeedback = `✓ ${curItem.explain}`;
         state.tradeFeedbackWrong = false;
+        cooldown.reset();
         addScore(12);
+        if (isStageComplete('stage4')) hints.markSolved('stage4');
         sound.success();
         say('⛵', 'Maelor • Bronze Age Channel Trader', curItem.explain, !sound.muted);
       } else {
-        state.tradeFeedback = `Try the other basket! Re-read the scientific clue for ${curItem.name}.`;
+        state.tradeFeedback = `Try the other basket! Re-read the clue for ${curItem.name}.`;
         state.tradeFeedbackWrong = true;
+        hints.recordWrongAttempt('stage4', `Check where the raw material for ${curItem.name} came from.`);
+        cooldown.trigger(`Pause and check: did ${curItem.name} come from local Fen plants or far away?`);
         sound.warn();
         say(
           '🔎',
-          'Dr Maya Patel • Material Analysis',
-          `Check where the raw material for ${curItem.name} came from—was it gathered right beside the Fenland river or brought from afar?`,
+          'Dr Maya Patel • Museum Guide',
+          `Check where ${curItem.name} began—right beside the river or far across the sea?`,
           !sound.muted,
         );
       }
@@ -1828,6 +2149,7 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
     // Stage 5: Chief Archaeologist's Report
     const repBtn = e.target.closest('[data-report-q]');
     if (repBtn) {
+      if (cooldown.isCoolingDown()) return;
       const qId = repBtn.getAttribute('data-report-q');
       const optId = repBtn.getAttribute('data-report-opt');
       const q = REPORT_QUESTIONS.find((item) => item.id === qId);
@@ -1835,16 +2157,20 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
       if (!q || !opt) return;
       state.reportAnswers[qId] = optId;
       if (opt.correct) {
+        cooldown.reset();
         if (!state.reportCredited.has(qId)) {
           state.reportCredited.add(qId);
           addScore(state.reportHadWrong.has(qId) ? 8 : 15);
         }
+        if (isStageComplete('stage5')) hints.markSolved('stage5');
         sound.success();
-        say('🏅', 'Dr Maya Patel • Report Verified', q.feedback, !sound.muted);
+        say('🏅', 'Dr Maya Patel • Museum Guide', q.feedback, !sound.muted);
       } else {
         state.reportHadWrong.add(qId);
+        hints.recordWrongAttempt('stage5', q.question);
+        cooldown.trigger('Pause and check your Must Farm clues before picking again.');
         sound.warn();
-        say('🔎', 'Dr Maya Patel • Check Your Field Notes', 'Re-check your Must Farm evidence and test the other explanation!', !sound.muted);
+        say('🔎', 'Dr Maya Patel • Museum Guide', 'Check your dig clues and try the other answer!', !sound.muted);
       }
       save();
       render(false);
@@ -1860,7 +2186,10 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
       disconnectObserver = null;
     }
     if (resetArmTimer) clearTimeout(resetArmTimer);
-    if (state.isFullscreen) fsSync.exitFs();
+    if (hintTickTimer) clearInterval(hintTickTimer);
+    cooldown.destroy();
+    stopEscapeReadAloud();
+    if (!mountCfg.embeddedInArcade && state.isFullscreen) fsSync.exitFs();
     scrollLock.dispose();
     fsSync.dispose();
     cinemaVoice.destroy();
@@ -1876,6 +2205,13 @@ export function mountKs2MustFarmLab(container, opts = {}, legacyCtx = {}) {
     disconnectObserver.observe(document.body, { childList: true, subtree: true });
   }
 
+  hintTickTimer = setInterval(() => {
+    if (unmounted || !MUST_FARM_HINTS[state.step] || isStageComplete(state.step)) return;
+    const st = hints.getStageState(state.step);
+    if (st.nextTier) updateHintSlot();
+  }, 1000);
+
+  if (MUST_FARM_HINTS[state.step]) hints.enterStage(state.step, MUST_FARM_HINTS[state.step].label);
   preloadStageAssets(state.step);
   render(false);
 

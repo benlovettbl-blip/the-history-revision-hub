@@ -1,0 +1,1784 @@
+{
+  "unitId": "maos_china",
+  "unitTitle": "Paper 3: Mao’s China, 1945–76",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "KT 1.1: The Civil War, 1945–49",
+      "enquiry": "Why did Mao and the CCP defeat the Guomindang by October 1949?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+          "prompt": "Explain why Mao and the CCP succeeded in the Civil War between 1945 and 1949.",
+          "stimulus": [
+            "Leadership and military factors",
+            "Unrest in the towns and cities"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+          "prompt": "Give two things you can infer from Source A about how the PLA behaved when entering towns and cities in 1949.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Relative Strengths & Weaknesses",
+          "question": "How did the CCP and Guomindang compare when Civil War began in 1945?",
+          "digest": "When Japan surrendered in August 1945, bitter rivalry immediately resumed between Chiang Kai-shek and his Guomindang government and Mao Zedong ’s Chinese Communist Party (CCP). Although American envoy Patrick Hurley…"
+        },
+        {
+          "step": 2,
+          "title": "Mao’s Strategic Leadership",
+          "question": "How did Mao’s leadership turn early retreats into rural support by 1947?",
+          "digest": "Early Nationalist offensives initially looked overwhelming. Guomindang divisions seized northern cities and captured Mao’s wartime base at Yan’an in March 1947. Instead of risking pitched battles, Mao ordered mobile…"
+        },
+        {
+          "step": 3,
+          "title": "Military Factors & PLA Victories",
+          "question": "Which military factors gave the PLA victory at Manchuria and Huaihai?",
+          "digest": "By 1948, crucial military factors swung the Civil War decisively toward the Communists. Renamed the People’s Liberation Army (PLA), guerrilla units became conventional field armies using captured Japanese and American…"
+        },
+        {
+          "step": 4,
+          "title": "Unrest in the Towns & Cities",
+          "question": "Why did unrest in the towns and cities weaken Chiang Kai-shek?",
+          "digest": "Behind front lines, severe unrest in the towns and cities hollowed out Chiang Kai-shek’s Nationalist rule. To finance endless military spending, Chiang’s treasury printed vast floods of paper money, triggering runaway…"
+        },
+        {
+          "step": 5,
+          "title": "Communist Triumph & Taiwan Retreat",
+          "question": "How did the Civil War end between April and October 1949?",
+          "digest": "In April 1949, a million PLA troops crossed the Yangtze River and captured Nanjing, Shanghai, and Guangzhou with minimal resistance. Disciplined troops slept peacefully on Shanghai pavements, winning stunned relief from…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "US State Department White Paper Assessment of Chiang Kai-shek’s Collapse (August 1949)",
+          "provenance": "Official report compiled by US Secretary of State Dean Acheson in August 1949 explaining why American aid failed to…",
+          "summary": "“The Nationalist armies did not have to be defeated; they disintegrated. History has proved again and again that a regime without faith in itself and an army without morale cannot survive the test of battle. American material aid—over two billion dollars…"
+        },
+        {
+          "letter": "B",
+          "title": "PLA Headquarters Order on Punishing War Criminals (1 November 1948)",
+          "provenance": "Official printed PLA General Headquarters notice signed by Zhu De and Peng Dehuai on 1 November 1948 during the final…",
+          "summary": "PLA General Headquarters printed order on punishing war criminals, 1 November 1948 (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Account of a Conscripted Peasant Rifleman in the Nationalist Army (Winter 1948)",
+          "provenance": "Post-war recollection from a Shandong peasant pressed into Guomindang service before surrendering during the Huaihai…",
+          "summary": "“Recruitment officers tied our wrists with hemp rope at night so we could not run back to harvest our wheat. At Xuzhou our colonel sold our winter rations in town while we chewed tree bark inside frozen trenches. When the Communists called out promising warm…"
+        },
+        {
+          "letter": "D",
+          "title": "Diary of Shanghai Resident & Shopkeeper Wu Meiling During Hyperinflation (November 1948)",
+          "provenance": "Representative urban family account reflecting documented Shanghai Gold Yuan inflation chaos in autumn 1948.",
+          "summary": "“My husband ran straight from the textile mill at noon to buy two bags of flour before the evening price jump, yet the rice merchant pulled down his iron shutters. Soldiers outside the bank beat students carrying peace banners. Nobody believes Chiang…"
+        },
+        {
+          "letter": "E",
+          "title": "PLA Troops Marching Down Nanjing Road, Shanghai (May 1949)",
+          "provenance": "Contemporary street photograph taken in central Shanghai in May 1949 as People’s Liberation Army columns entered the…",
+          "summary": "PLA columns marching calmly along Shanghai’s Nanjing Road in May 1949 (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Guomindang",
+        "People’s Liberation Army",
+        "Yan’an",
+        "Huaihai Campaign",
+        "Hyperinflation",
+        "Taiwan",
+        "Mao Zedong",
+        "Soong Ching-ling (Madame Sun Yat-sen)",
+        "Chiang Kai-shek",
+        "Zhou Enlai",
+        "Liu Shaoqi",
+        "Deng Xiaoping",
+        "Marshal Peng Dehuai",
+        "Ding Ling",
+        "Hao Jianxiu",
+        "Wu Han",
+        "Marshal Lin Biao",
+        "Jiang Qing",
+        "Lin Zhao",
+        "Zhang Zhixin"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "KT 1.2: Communist Rule, 1949–54",
+      "enquiry": "How did Mao Zedong and the CCP organise government and secure control by 1954?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+          "prompt": "Explain why the CCP was able to establish strong government control across China between 1949 and 1954.",
+          "stimulus": [
+            "Democratic centralism",
+            "New mass party membership"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+          "prompt": "Give two things you can infer from Source A about how the CCP presented its system of government in 1954.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Ideology & Role of Mao",
+          "question": "How did Mao’s ideology shape his role at the head of China in 1949?",
+          "digest": "At the head of China in 1949, Chairman Mao Zedong held unmatched prestige across Party and state. His ideology adapted Marxism-Leninism to China by treating poor rural peasants, not only city factory workers, as the…"
+        },
+        {
+          "step": 2,
+          "title": "Mao’s Dominant Position",
+          "question": "What were the main causes of Mao’s dominant position by 1954?",
+          "digest": "Several factors explained the causes of Mao’s dominant position inside Beijing’s leadership by 1954. Having guided survivors through the 1934–35 Long March and the 1942 Yan’an Rectification campaign, Mao commanded deep…"
+        },
+        {
+          "step": 3,
+          "title": "CCP in Government",
+          "question": "How did the CCP control China’s government beneath the 1949 united front?",
+          "digest": "At first, Beijing projected broad national unity. In September 1949, the CPPCC gathered respected non-Communist figures like Soong Ching-ling alongside minority delegates to adopt the Common Programme . On paper, six…"
+        },
+        {
+          "step": 4,
+          "title": "New Mass Party Membership",
+          "question": "Why did the CCP expand mass membership and build street committees?",
+          "digest": "Governing half a billion citizens required thousands of loyal administrators overnight. Between 1949 and 1954, leaders built a new mass party membership , expanding the CCP from roughly 4.5 million members to over six…"
+        },
+        {
+          "step": 5,
+          "title": "Democratic Centralism",
+          "question": "How did democratic centralism enforce strict obedience across China?",
+          "digest": "Inside this huge state machine across China, the CCP enforced Lenin’s rule of democratic centralism . In theory, members could discuss ideas inside branch meetings before delegates voted upward to Beijing. In practice,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Mao Zedong’s Speech \"On the People’s Democratic Dictatorship\" (June 1949)",
+          "provenance": "Key ideological essay written by Mao Zedong on 30 June 1949 outlining how the new Communist state would govern.",
+          "summary": "“To the hostile classes—the landlord class and bureaucratic capitalists—we apply dictatorship, suppressing them and allowing them only to behave themselves, not to be unruly in word or deed. Democracy is practised within the ranks of the people, who enjoy…"
+        },
+        {
+          "letter": "B",
+          "title": "Carved Relief Commemorating the 1 October 1949 Tiananmen Military Parade",
+          "provenance": "Monumental stone relief depicting Zhu De in an open jeep reviewing PLA cavalry, infantry, tanks, and aircraft before…",
+          "summary": "Commemorative stone relief depicting the 1 October 1949 Tiananmen military parade (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "C",
+          "title": "The 1954 PRC Constitution Drafting Committee Group Photograph (Beijing, 1954)",
+          "provenance": "Official state photograph of the eighth drafting panel consulting on China’s 1954 Constitution.",
+          "summary": "Group 8 of the 1954 Constitution drafting discussions in Beijing (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Recollection of an Alleyway Resident on the Street Committee & Danwei System (1953)",
+          "provenance": "Representative urban resident account reflecting documented danwei and street-committee supervision in early 1950s…",
+          "summary": "“Granny Zhao on the alley committee knows every cousin who visits overnight and checks why a young man missed factory study. Without the danwei secretary’s red stamp, you cannot draw cooking oil coupons, move flats, or register a marriage. Nobody argues…"
+        },
+        {
+          "letter": "E",
+          "title": "From Article 2 of the CCP Constitution on Democratic Centralism (1945–1956)",
+          "provenance": "Core organisational rule embedded in the Chinese Communist Party statute governing every branch across the PRC.",
+          "summary": "“The guiding principle of the Party is democratic centralism: the individual Party member is subordinate to the Party organisation; the minority is subordinate to the majority; the lower organisation is subordinate to the higher organisation; and the entire…"
+        }
+      ],
+      "vocab": [
+        "CPPCC",
+        "Zhou Enlai",
+        "Politburo",
+        "Danwei",
+        "Democratic Centralism",
+        "Korean War",
+        "Mao Zedong",
+        "Soong Ching-ling (Madame Sun Yat-sen)",
+        "Chiang Kai-shek",
+        "Liu Shaoqi",
+        "Deng Xiaoping",
+        "Marshal Peng Dehuai",
+        "Ding Ling",
+        "Hao Jianxiu",
+        "Wu Han",
+        "Marshal Lin Biao",
+        "Jiang Qing",
+        "Lin Zhao",
+        "Zhang Zhixin"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "KT 1.3: Consolidating the CCP’s Hold on Power, 1951–52",
+      "enquiry": "How did terror and the Three Antis and Five Antis movements tighten CCP control in 1951–52?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+          "prompt": "Explain why the CCP was able to consolidate its hold on power in the years 1951–52.",
+          "stimulus": [
+            "The use of terror against opponents",
+            "The ‘three antis’ and ‘five antis’ movements"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+          "prompt": "Give two things you can infer from Source A about how the CCP treated alleged opponents in 1951.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Opponents of Communist Rule",
+          "question": "Why did the CCP escalate terror against opponents in 1950–51?",
+          "digest": "Although the PLA controlled major cities by 1950, active opponents of communist rule still threatened the CCP. Over a million Nationalist stragglers, armed rural bandits, and secret societies operated in southern…"
+        },
+        {
+          "step": 2,
+          "title": "Use of Terror & Mass Trials",
+          "question": "How did the CCP use terror and public rallies against opponents in 1951?",
+          "digest": "Between 1951 and 1952, the Campaign to Suppress Counter-Revolutionaries turned fear into public theatre. Stadiums, parks, and town squares staged giant mass accusation rallies broadcast over loudspeakers and newspapers.…"
+        },
+        {
+          "step": 3,
+          "title": "The Three Antis Movement",
+          "question": "Who did the Three Antis movement target and why?",
+          "digest": "Terror soon turned inward upon officials inside the new state machine. As CCP cadres took over wealthy cities like Tianjin and Shanghai, bribery and embezzlement spread rapidly. In late 1951, Mao launched the three…"
+        },
+        {
+          "step": 4,
+          "title": "The Five Antis Movement",
+          "question": "How did the Five Antis movement attack private business owners in 1952?",
+          "digest": "Weeks later, Mao widened the purge outward against China’s remaining private business owners. Launched in January 1952, the five antis movement attacked bribery, tax evasion, theft of state property, cheating on…"
+        },
+        {
+          "step": 5,
+          "title": "Consolidated Power",
+          "question": "What impact did the 1951–52 purges leave on Chinese cities?",
+          "digest": "By summer 1952, the Three Antis and Five Antis campaigns had transformed urban society. Over 450,000 private businesses paid massive fines that filled state coffers for the Korean War. Many owners survived only as…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Speech by Mayor Chen Yi Reporting on Shanghai’s Five Antis Results (June 1952)",
+          "provenance": "Public summary speech given by Shanghai Mayor Chen Yi as the Five Antis wound down in June 1952.",
+          "summary": "“Through this glorious Five Antis struggle, the working class has educated and reformed the national bourgeoisie. Over ninety per cent of Shanghai’s private enterprises have confessed past irregularities, paid back owed state wealth, and accepted Party…"
+        },
+        {
+          "letter": "B",
+          "title": "Mao Zedong’s Telegram on Execution Quotas in Early 1951",
+          "provenance": "Confidential directive sent by Mao Zedong to regional Party bureaus in spring 1951 while steering the Campaign to…",
+          "summary": "“In many places Party committees have been too soft-hearted and afraid to kill counter-revolutionaries on a grand scale. Generally, the number executed in cities should reach one half to one per thousand of the population, and in villages one per thousand, so…"
+        },
+        {
+          "letter": "C",
+          "title": "China Pictorial Photograph of Accused Tiananmen Plotters in Custody (September 1951)",
+          "provenance": "Archival September 1951 photograph showing seven accused foreign and Chinese defendants standing under armed guard…",
+          "summary": "China Pictorial (Sept 1951) photograph of seven accused foreign and Chinese plotters lined up under armed PLA guard in a Beijing courtyard (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Testimony of a Shanghai Textile Clerk During the Five Antis Audits (Spring 1952)",
+          "provenance": "Representative urban worker recollection of shop-floor denunciation committees in Shanghai, spring 1952.",
+          "summary": "“Our union youth group checked the owner’s double ledgers every night while loud-hailers outside his bedroom window told him to confess tax debts. For the first time, clerks who once bowed to the boss sat behind the judgement table—yet even we feared missing…"
+        },
+        {
+          "letter": "E",
+          "title": "Shanghai Daxin Machine Works Operating Under State Supervision (1952)",
+          "provenance": "China Pictorial photograph from April 1952 depicting heavy machinery production at Shanghai Daxin Machine Works during…",
+          "summary": "Shanghai Daxin Machine Works under state supervision in April 1952 (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Counter-Revolutionaries",
+        "Mass Accusation Rallies",
+        "Three Antis",
+        "Five Antis",
+        "Liu Qingshan",
+        "Hukou",
+        "Mao Zedong",
+        "Soong Ching-ling (Madame Sun Yat-sen)",
+        "Chiang Kai-shek",
+        "Zhou Enlai",
+        "Liu Shaoqi",
+        "Deng Xiaoping",
+        "Marshal Peng Dehuai",
+        "Ding Ling",
+        "Hao Jianxiu",
+        "Wu Han",
+        "Marshal Lin Biao",
+        "Jiang Qing",
+        "Lin Zhao",
+        "Zhang Zhixin"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "KT 1.4: The Hundred Flowers Campaign, 1956–57",
+      "enquiry": "Why did Mao launch the Hundred Flowers campaign—and crush its critics within weeks?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_6",
+          "tariff": "16 Marks + 4 SPaG • 30 Mins",
+          "prompt": "How far do you agree with Interpretation 2 about the causes of success of Mao and the CCP in the Civil War, 1945–49? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+          "prompt": "Explain why Mao launched the Hundred Flowers campaign in 1956 and then reversed it with the Anti-Rightist purge in 1957.",
+          "stimulus": [
+            "Fear of bureaucracy and the Hungarian Uprising",
+            "Criticism of communist rule"
+          ]
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 Marks • 15 Mins",
+          "prompt": "Study Sources B and C. How useful are Sources B and C for an enquiry into the causes of success of Mao and the CCP in the Civil War, 1945–49? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Reasons for Hundred Flowers",
+          "question": "Why did Mao invite open debate under the Hundred Flowers slogan in 1956?",
+          "digest": "By 1956, Mao’s reasons for the Hundred Flowers campaign mixed genuine worry with political calculation. Alarmed by Soviet leader Nikita Khrushchev’s speech denouncing Joseph Stalin alongside the 1956 Hungarian Uprising,…"
+        },
+        {
+          "step": 2,
+          "title": "Key Features of Campaign",
+          "question": "What key features marked the Hundred Flowers campaign by May 1957?",
+          "digest": "At first, writers and lecturers feared punishment after earlier CCP purges and stayed cautiously silent. Only after Mao’s February 1957 speech promised gentle discussion, treating complaints as harmless \"contradictions…"
+        },
+        {
+          "step": 3,
+          "title": "Criticism & Mao’s Reaction",
+          "question": "What criticism alarmed Mao in May 1957 and how did he react?",
+          "digest": "During May 1957, sharp criticism of communist rule surged far past polite complaints about office waste. Writers and students denounced CCP censorship, Soviet copying, rigged elections, and incompetent Party secretaries…"
+        },
+        {
+          "step": 4,
+          "title": "The Anti-Rightist Purge",
+          "question": "How was the 1957 Anti-Rightist purge carried out?",
+          "digest": "In June 1957, Mao ordered Deng Xiaoping to lead a ruthless counter-offensive known as the Anti-Rightist purge. Workplaces, ministries, and universities received rigid quotas forcing committees to unmask roughly five per…"
+        },
+        {
+          "step": 5,
+          "title": "Results of the Campaign",
+          "question": "What were the main political and economic results of the campaign?",
+          "digest": "Measuring the results of the campaign revealed devastating consequences for China’s intellectual life. Independent journals shut down, university admissions favoured political loyalty over exam grades, and non-Communist…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "People’s Daily Editorial Announcing the Anti-Rightist Counter-Attack (8 June 1957)",
+          "provenance": "Official CCP Central Committee editorial drafted under Mao’s guidance in Renmin Ribao on 8 June 1957.",
+          "summary": "“A handful of bourgeois Rightists have abused the Party’s sincere invitation to help rectify mistakes by launching vicious attacks aimed at stripping the Communist Party of leadership. We must distinguish fragrant flowers from poisonous weeds and strike back…"
+        },
+        {
+          "letter": "B",
+          "title": "Peking University Student Lin Zhao Defending Open Criticism (May 1957)",
+          "provenance": "Speech and verse fragment by Peking University journalism student Lin Zhao during the Democracy Wall rallies of May…",
+          "summary": "“Why do you call those who speak the truth traitors? Chairman Mao himself asked a hundred flowers to bloom! A socialism that fears honest ink and student questions builds walls around its own future. We speak because we love China enough to demand truth.”"
+        },
+        {
+          "letter": "C",
+          "title": "Peking University Professor Ge Peiqi Criticising Party Arrogance (May 1957)",
+          "provenance": "Published remarks from People’s University lecturer Ge Peiqi printed in the People’s Daily on 31 May 1957 before Mao’s…",
+          "summary": "“The Communist Party should remember that China belongs to six hundred million Chinese, not to one party alone. If you govern well, the people support you; if you grow arrogant and treat citizens like fools, the masses can overthrow you just as they overthrew…"
+        },
+        {
+          "letter": "D",
+          "title": "Shanghai Library Reading Room During the 1950s Intellectual Mobilisation",
+          "provenance": "China Pictorial photograph from 1953 showing scholars and citizens studying inside the newly opened Shanghai Library.",
+          "summary": "Shanghai Library reading room filled with young scholars in 1953 (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Official Anti-Rightist Case Rehabilitation Notice (December 1978)",
+          "provenance": "Official stamped December 1978 notification sheet removing an earlier 1957 Anti-Rightist political classification from…",
+          "summary": "Official December 1978 rehabilitation notice overturning a 1957 Anti-Rightist verdict (CC0)."
+        }
+      ],
+      "vocab": [
+        "Hundred Flowers Campaign",
+        "Hungarian Uprising",
+        "Dazibao",
+        "Anti-Rightist Purge",
+        "Ding Ling",
+        "Lin Zhao",
+        "Mao Zedong",
+        "Soong Ching-ling (Madame Sun Yat-sen)",
+        "Chiang Kai-shek",
+        "Zhou Enlai",
+        "Liu Shaoqi",
+        "Deng Xiaoping",
+        "Marshal Peng Dehuai",
+        "Hao Jianxiu",
+        "Wu Han",
+        "Marshal Lin Biao",
+        "Jiang Qing",
+        "Zhang Zhixin"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "KT 2.1: Early Changes in Agriculture, 1949–57",
+      "enquiry": "Why did Mao move Chinese farming from private land redistribution to enforced collectivisation by 1957?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+          "prompt": "Explain why agriculture changed from land redistribution (1950) to enforced collectivisation by 1957.",
+          "stimulus": [
+            "Weaknesses of small private plots",
+            "Demands of the First Five-Year Plan"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+          "prompt": "Give two things you can infer from Source C about how land-reform trials worked during attacks on landlordism.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Reasons for Land Redistribution",
+          "question": "Why did Mao attack landlordism through the 1950 Agrarian Reform Law?",
+          "digest": "Before 1949, fewer than ten per cent of rural families owned nearly seventy per cent of China’s farmland. Most villagers scratched survival from tiny rented strips, paying steep rents and debt interest to wealthy…"
+        },
+        {
+          "step": 2,
+          "title": "Features of Land Redistribution",
+          "question": "What were the main features of land redistribution between 1950 and 1952?",
+          "digest": "Between 1950 and 1952, key features of the attacks on landlordism and the redistribution of land unfolded through tense village Speak Bitterness meetings. Guided by young CCP work teams, villagers classified neighbours…"
+        },
+        {
+          "step": 3,
+          "title": "Moves Toward Cooperation",
+          "question": "How did Mutual Aid Teams and lower cooperatives begin pooling farming?",
+          "digest": "Owning small private strips thrilled villagers initially, yet tiny plots could barely support families or afford steel ploughs and irrigation pumps. Grain yields rose only modestly—threatening Beijing’s urgent need to…"
+        },
+        {
+          "step": 4,
+          "title": "Shift to Enforced Collectivisation",
+          "question": "What caused the change from voluntary to enforced collectivisation in 1955?",
+          "digest": "By 1955, however, less than fifteen per cent of peasants had joined cooperatives voluntarily. Prosperous farmers clung to private plots and resisted state grain quotas, while Party moderates warned against rushing rural…"
+        },
+        {
+          "step": 5,
+          "title": "End of Private Land Ownership",
+          "question": "How did Higher-Stage collectives alter peasant ownership by 1957?",
+          "digest": "Within eighteen breathtaking months, local officials pressured virtually every village into giant Higher-Stage APCs grouping two hundred to three hundred households. Unlike earlier cooperatives, Higher-Stage collectives…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "US Information Service Pamphlet Page Depicting CCP Land Reform (Early 1950s)",
+          "provenance": "American Cold War information pamphlet preserved in the US National Archives (NARA) portraying CCP rural land…",
+          "summary": "US Information Service anti-communist pamphlet depicting PRC land reform, early 1950s (NARA / Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Recollection of a Poor Shanxi Peasant Woman at a Speak Bitterness Meeting (1950)",
+          "provenance": "Representative rural testimony matching documented 1950 land-reform interviews from northern Shanxi villages.",
+          "summary": "“For twenty winters my husband and I gave half our millet to Landlord Liu just to stay on two stony acres. When the work team asked who made us hungry, I stood up shaking and pointed straight at him. Two weeks later I held red paper deeds to three good strips…"
+        },
+        {
+          "letter": "C",
+          "title": "US Pamphlet Photograph of a Rural Struggle Session Trial (Early 1950s)",
+          "provenance": "Cropped archival photograph panel from the US National Archives booklet showing villagers gathered behind cadre tables…",
+          "summary": "Villagers gathered around an accused landlord during early 1950s land reform (NARA / Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "From Mao Zedong’s Speech \"On the Question of Agricultural Cooperation\" (July 1955)",
+          "provenance": "Key speech delivered by Mao Zedong to provincial Party secretaries on 31 July 1955 demanding rapid collectivisation.",
+          "summary": "“Some of our comrades are tottering along like a woman with bound feet, complaining all the time that others are going too fast. An upsurge in the new socialist mass movement is imminent throughout the countryside. We cannot wait for machinery before…"
+        },
+        {
+          "letter": "E",
+          "title": "Rural Middle Peasant’s Complaint Over Higher-Stage Collectives (1956)",
+          "provenance": "Representative rural account reflecting documented middle-peasant resistance to losing land deeds and livestock in…",
+          "summary": "“In 1952 Chairman Mao gave us our own mulberry field and our own water buffalo. Four years later the brigade leader took away our land deeds, paid nothing for our extra ploughs, and told us we earn only daily work-points like everyone else. Some neighbours…"
+        }
+      ],
+      "vocab": [
+        "Agrarian Reform Law",
+        "Landlordism",
+        "Speak Bitterness",
+        "Mutual Aid Teams",
+        "Agricultural Producers’ Cooperatives",
+        "Enforced Collectivisation",
+        "Mao Zedong",
+        "Soong Ching-ling (Madame Sun Yat-sen)",
+        "Chiang Kai-shek",
+        "Zhou Enlai",
+        "Liu Shaoqi",
+        "Deng Xiaoping",
+        "Marshal Peng Dehuai",
+        "Ding Ling",
+        "Hao Jianxiu",
+        "Wu Han",
+        "Marshal Lin Biao",
+        "Jiang Qing",
+        "Lin Zhao",
+        "Zhang Zhixin"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "KT 2.2: Industry and the Five-Year Plan, 1953–57",
+      "enquiry": "How successful was China’s First Five-Year Plan between 1953 and 1957?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+          "prompt": "Explain why the first Five-Year Plan achieved rapid industrial growth between 1953 and 1957.",
+          "stimulus": [
+            "USSR financial and technical support",
+            "Targets favouring heavy industry"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+          "prompt": "Give two things you can infer from Source A about industrial work during the First Five-Year Plan.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Reasons for First Five-Year Plan",
+          "question": "Why did Mao launch the First Five-Year Plan in 1953?",
+          "digest": "By 1952, China’s economy had stabilised after hyperinflation, yet industry remained tiny and backward. Mao’s reasons for launching the first Five-Year Plan in 1953 combined national security with socialist ambition.…"
+        },
+        {
+          "step": 2,
+          "title": "USSR Financial & Technical Support",
+          "question": "How did USSR financial and technical support shape China’s 1953–57 Plan?",
+          "digest": "Launching heavy industrialisation without foreign help seemed impossible while Western powers blockaded China. Through the 1950 Sino-Soviet Treaty, Beijing gained vital USSR financial and technical support as planning…"
+        },
+        {
+          "step": 3,
+          "title": "Targets of the Plan",
+          "question": "What main targets did the First Five-Year Plan set for China’s economy?",
+          "digest": "Announced by Premier Zhou Enlai and planner Chen Yun, the targets of the first Five-Year Plan for China’s economy overwhelmingly favoured heavy industry over consumer goods. Almost eighty-eight per cent of industrial…"
+        },
+        {
+          "step": 4,
+          "title": "Successes of the Plan",
+          "question": "What were the major industrial and urban successes of the Plan by 1957?",
+          "digest": "Assessing the success of the first Five-Year Plan reveals striking industrial transformation. China met or beat almost every heavy-industry target by 1957: steel reached 5.35 million tonnes and coal topped 130 million…"
+        },
+        {
+          "step": 5,
+          "title": "Failures of the Plan",
+          "question": "What economic failures and strains emerged under the First Five-Year Plan?",
+          "digest": "Yet examining the failures of the first Five-Year Plan exposes serious flaws behind official statistics. Heavy-industry spending starved consumer goods production, leaving ordinary families queuing for cotton cloth,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Testimony of a Female Shanghai Cotton Weaver on Consumer Shortages (1956)",
+          "provenance": "Representative urban worker recollection matching documented 1950s ration queues and textile conditions in Shanghai.",
+          "summary": "“My factory wages bought rice and a clinic bed for my son, which my mother never had before 1949. Yet at five in the morning we still queue two hours for pork or cooking oil, and our cloth ration gives barely enough cotton for one padded winter jacket a year.”"
+        },
+        {
+          "letter": "B",
+          "title": "Chinese Engineers Guan Zixiang and Luo Yaoxing Inspecting Iron Ore at Anshan (1952–53)",
+          "provenance": "China Pictorial photograph published in January 1953 showing trained technical engineers testing raw ore for the Anshan…",
+          "summary": "Engineers Guan Zixiang and Luo Yaoxing inspecting iron ore at Anshan Steel (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "From Premier Zhou Enlai’s Report on the First Five-Year Plan (1955–57)",
+          "provenance": "Official government economic address by Premier Zhou Enlai justifying prioritising heavy industry over consumer goods.",
+          "summary": "“Without prioritising heavy industry—metallurgy, fuel, electric power, and machine building—we cannot manufacture tractors for our farms, locomotives for our railways, or modern weapons to defend our borders. Consumer improvements must come step by step after…"
+        },
+        {
+          "letter": "D",
+          "title": "Construction of the Lanzhou Oil Refinery Under the First Five-Year Plan (1957)",
+          "provenance": "Archival photograph showing large cylindrical storage tanks, hoisting derrick poles, and rigging cables at the…",
+          "summary": "Lanzhou Oil Refinery construction site in Gansu province, 1957 (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Recollection of a Chinese Engineer on Working Alongside Soviet Advisers (Mid-1950s)",
+          "provenance": "Representative memoir reflecting documented Sino-Soviet technical cooperation and rising friction around 1956–57.",
+          "summary": "“Russian specialists brought thick blue manuals showing us how to run blast furnaces twice as big as anything in old China. Yet their high salaries cost China dear, and Chairman Mao muttered privately that paying Moscow back in frozen pork and apples felt…"
+        }
+      ],
+      "vocab": [
+        "First Five-Year Plan",
+        "Sino-Soviet Treaty",
+        "Anshan Steel",
+        "Wuhan Yangtze River Bridge",
+        "Heavy Industry",
+        "Command Economy",
+        "Mao Zedong",
+        "Soong Ching-ling (Madame Sun Yat-sen)",
+        "Chiang Kai-shek",
+        "Zhou Enlai",
+        "Liu Shaoqi",
+        "Deng Xiaoping",
+        "Marshal Peng Dehuai",
+        "Ding Ling",
+        "Hao Jianxiu",
+        "Wu Han",
+        "Marshal Lin Biao",
+        "Jiang Qing",
+        "Lin Zhao",
+        "Zhang Zhixin"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "KT 2.3: The Great Leap Forward & Great Famine, 1958–62",
+      "enquiry": "Why did Mao’s Great Leap Forward turn from utopian ambition into the catastrophic Great Famine?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+          "prompt": "Explain why the Great Leap Forward resulted in the Great Famine of 1958–62.",
+          "stimulus": [
+            "Organisation of the commune and Lysenkoism",
+            "The Lushan Conference (1959)"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+          "prompt": "Give two things you can infer from Source C about how the CCP ran campaigns during the Great Leap Forward.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Reasons for the Great Leap",
+          "question": "Why did Mao launch the Great Leap Forward in 1958?",
+          "digest": "Dissatisfied with cautious Soviet-style planners, Mao launched his second Five-Year Plan, the Great Leap Forward , in 1958. Mao’s reasons combined ideological pride with urgent economic impatience. He wanted China to…"
+        },
+        {
+          "step": 2,
+          "title": "Communes & Lysenkoism",
+          "question": "How did People’s Communes and Lysenkoism reshape rural farming?",
+          "digest": "Across villages, organisation of the commune transformed daily existence overnight. Merging 750,000 cooperatives into 26,000 giant People’s Communes of up to 25,000 people imposed military-style communal living and the…"
+        },
+        {
+          "step": 3,
+          "title": "Successes, Failures & Causes",
+          "question": "What were the main successes, problems, and causes of collapse in 1958–59?",
+          "digest": "Weighing successes and failures of the Great Leap Forward shows sharp illusion behind headline figures. Enthusiastic crowds built huge irrigation reservoirs, canals, and workshops, while official steel totals doubled…"
+        },
+        {
+          "step": 4,
+          "title": "Lushan Conference (1959)",
+          "question": "Why was the 1959 Lushan Conference a fatal turning point?",
+          "digest": "By summer 1959, honest warnings reached Beijing’s inner leadership. At the Lushan Conference (1959) , Defence Minister Marshal Peng Dehuai handed Mao a respectful private letter detailing backyard waste, fake…"
+        },
+        {
+          "step": 5,
+          "title": "The Great Famine",
+          "question": "What were the main causes and human impact of the Great Famine, 1958–62?",
+          "digest": "Multiple causes turned poor harvests into the catastrophic Great Famine, 1958–62 . Actual grain output crashed from 200 million tonnes in 1958 to just 143 million tonnes in 1960 amid severe droughts and floods across…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Great Leap Forward Rural Propaganda Wall Mural in Shanghai Countryside (1958)",
+          "provenance": "Surviving rural wall painting on a farmhouse in suburban Shanghai showing a woman feeding an oversized sow and five…",
+          "summary": "Great Leap Forward propaganda painting preserved on a rural Shanghai house wall (CC BY-SA 3.0)."
+        },
+        {
+          "letter": "B",
+          "title": "1958 Four Pests Campaign Poster: \"Everybody Comes to Beat Sparrows\"",
+          "provenance": "Contemporary Chinese state propaganda poster urging citizens to exterminate grain-eating sparrows during the Four Pests…",
+          "summary": "1958 Four Pests campaign poster urging citizens to exterminate sparrows (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Statement by Liu Shaoqi to the Seven Thousand Cadres Conference (January 1962)",
+          "provenance": "Extraordinary candid address by Head of State Liu Shaoqi before 7,000 senior Party officials acknowledging famine…",
+          "summary": "“Hunan peasants told me honestly that this calamity was thirty per cent natural disasters and seventy per cent man-made errors. We pushed targets blindly without testing, broke the peasants’ incentives, and forced through policies that tore down production.”"
+        },
+        {
+          "letter": "D",
+          "title": "Peng Dehuai’s Private Letter to Mao at the Lushan Conference (14 July 1959)",
+          "provenance": "Confidential personal letter from Defence Minister Marshal Peng Dehuai urging Chairman Mao to correct Great Leap…",
+          "summary": "“Having built small blast furnaces everywhere, we have wasted enormous material, money, and peasant manpower. Leftist exaggerations have grown into a bad habit: people report imaginary bumper harvests before grain is even weighed. Unless we correct…"
+        },
+        {
+          "letter": "E",
+          "title": "Testimony of a Henan Commune Villager During the Xinyang Famine (Winter 1959)",
+          "provenance": "Representative survivor recollection matching documented Xinyang prefecture archival inquiries from 1960–61.",
+          "summary": "“The brigade boss reported ten thousand pounds per acre so he won a red flag, and trucks took every sack out of our granary. By November the public canteen served only thin turnip water. Militia guards stood on the railway road with clubs so starving…"
+        }
+      ],
+      "vocab": [
+        "Great Leap Forward",
+        "People’s Communes",
+        "Lysenkoism",
+        "Backyard Furnaces",
+        "Lushan Conference",
+        "Great Famine",
+        "Mao Zedong",
+        "Soong Ching-ling (Madame Sun Yat-sen)",
+        "Chiang Kai-shek",
+        "Zhou Enlai",
+        "Liu Shaoqi",
+        "Deng Xiaoping",
+        "Marshal Peng Dehuai",
+        "Ding Ling",
+        "Hao Jianxiu",
+        "Wu Han",
+        "Marshal Lin Biao",
+        "Jiang Qing",
+        "Lin Zhao",
+        "Zhang Zhixin"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "KT 2.4: Economic Reform Under Liu & Deng, 1962–65",
+      "enquiry": "How did Liu Shaoqi and Deng Xiaoping rescue China’s economy—and why did their success alarm Mao?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_6",
+          "tariff": "16 Marks + 4 SPaG • 30 Mins",
+          "prompt": "How far do you agree with Interpretation 2 about the reasons for the failure of the Great Leap Forward, 1958–62? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+          "prompt": "Explain why Liu Shaoqi and Deng Xiaoping introduced economic reforms between 1962 and 1965.",
+          "stimulus": [
+            "The restoration of private farming",
+            "Industrial and financial pressures"
+          ]
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 Marks • 15 Mins",
+          "prompt": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the failure of the Great Leap Forward, 1958–62? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Mao Steps Back",
+          "question": "Why did Mao let Liu Shaoqi and Deng Xiaoping run economic policy in 1962?",
+          "digest": "By 1961, famine devastation forced Beijing to confront economic collapse. Grain harvests had plummeted while millions of city workers sat idle without fuel or raw cotton. At the January 1962 Seven Thousand Cadres…"
+        },
+        {
+          "step": 2,
+          "title": "Restoration of Private Farming",
+          "question": "What caused the restoration of private farming under Liu and Deng?",
+          "digest": "Several urgent causes drove the restoration of private farming under Liu Shaoqi and Deng Xiaoping. Inside oversized communes, starving peasants refused to work hard because state work-points bought barely enough thin…"
+        },
+        {
+          "step": 3,
+          "title": "Features of Rural Reform",
+          "question": "What were the main features of rural economic reform between 1962 and 1965?",
+          "digest": "Under Liu and Deng , between 1962 and 1965 key features of rural economic reform rapidly dismantled Great Leap extremes. Communal canteens were shut down permanently, giant communes shrank to roughly one-third their…"
+        },
+        {
+          "step": 4,
+          "title": "Industrial & Financial Reform",
+          "question": "How did Liu and Deng reform industry and finance from 1962 to 1965?",
+          "digest": "Parallel reasons for and features of economic reform between 1962 and 1965 transformed factories and finance. Soviet technicians had departed in 1960 and backyard steel had failed. Facing idle plants, Liu, Deng, and…"
+        },
+        {
+          "step": 5,
+          "title": "Recovery & Mao’s Alarm",
+          "question": "Why did China’s 1965 recovery deepen tensions between Mao and Liu/Deng?",
+          "digest": "By 1965, China’s economy had recovered remarkably from near-collapse. Grain harvests climbed back above 1957 levels, rural markets brimmed with pork, eggs, and vegetables, and nuclear scientists even tested China’s…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Red Flag Canal Irrigation Works Built in Linxian, Hebei/Henan Border (1962)",
+          "provenance": "China Pictorial photograph from January 1962 showing stone irrigation channels cut through mountain cliffs to water…",
+          "summary": "Mountain irrigation canal constructed in northern China, photographed in early 1962 (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Deng Xiaoping’s Pragmatic Remarks at a Communist Youth League Meeting (July 1962)",
+          "provenance": "Speech by Party General Secretary Deng Xiaoping explaining why private household plots were needed to end starvation.",
+          "summary": "“In restoring agricultural production, whatever form mobilises the peasants’ enthusiasm best should be adopted in each province. As the Sichuan proverb says, it does not matter whether a cat is yellow or black, so long as it catches mice. At this moment,…"
+        },
+        {
+          "letter": "C",
+          "title": "Recollection of an Anhui Villager Returning to Household Plots (1962–63)",
+          "provenance": "Representative rural account reflecting documented \"responsibility field\" reforms in Anhui province during 1961–62.",
+          "summary": "“Once the commune canteen locks came off and we received back half an acre behind our house, my mother planted sweet potatoes and raised two hens again. Within one autumn, our little market lane sold greens, eggs, and pork—and nobody went to sleep chewing…"
+        },
+        {
+          "letter": "D",
+          "title": "Workers Operating Drilling Equipment at the Daqing Oilfield (1960s)",
+          "provenance": "China Pictorial archival photograph of industrial workers operating heavy oil drilling rigs at the Daqing Oilfield in…",
+          "summary": "Workers at the Daqing Oilfield—key to China’s industrial recovery and energy self-reliance (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Mao Zedong’s Warning to the CCP Central Committee (September 1962)",
+          "provenance": "Speech by Chairman Mao at the Tenth Plenum of the Eighth Central Committee warning against private farming and market…",
+          "summary": "“Can we relax class struggle now that private plots and free rural markets are spreading everywhere? Never forget class struggle! Some Party comrades prefer letting individuals get rich over defending collective socialism—this road leads straight back to…"
+        }
+      ],
+      "vocab": [
+        "Liu Shaoqi",
+        "Deng Xiaoping",
+        "Seven Thousand Cadres Conference",
+        "Production Teams",
+        "Private Farming",
+        "Daqing Oilfield",
+        "Mao Zedong",
+        "Soong Ching-ling (Madame Sun Yat-sen)",
+        "Chiang Kai-shek",
+        "Zhou Enlai",
+        "Marshal Peng Dehuai",
+        "Ding Ling",
+        "Hao Jianxiu",
+        "Wu Han",
+        "Marshal Lin Biao",
+        "Jiang Qing",
+        "Lin Zhao",
+        "Zhang Zhixin"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "KT 3.1: Reasons for the Cultural Revolution, 1962–66",
+      "enquiry": "Why did Mao Zedong launch the Cultural Revolution in 1966?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+          "prompt": "Explain why Mao launched the Cultural Revolution in 1966.",
+          "stimulus": [
+            "The power struggle between Mao, Liu Shaoqi and Deng Xiaoping",
+            "The purification of communism"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+          "prompt": "Give two things you can infer from Source A about how Mao’s supporters justified attacking Liu Shaoqi and Deng Xiaoping.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Power Struggle: Mao, Liu & Deng",
+          "question": "How did a power struggle grow between Mao, Liu Shaoqi, and Deng Xiaoping?",
+          "digest": "By 1965, a tense power struggle divided Beijing between Mao, Liu Shaoqi, and Deng Xiaoping . Forced into semi-retirement after the Great Famine, Mao watched Head of State Liu Shaoqi and Party Secretary Deng Xiaoping run…"
+        },
+        {
+          "step": 2,
+          "title": "Purification of Communism",
+          "question": "Why did Mao push the Socialist Education Movement and reform of education?",
+          "digest": "Alongside personal survival, Mao pursued ideological purification of communism . Horrified by Nikita Khrushchev’s Soviet reforms, Mao believed young people needed firsthand class struggle to stay pure. In 1962–63, he…"
+        },
+        {
+          "step": 3,
+          "title": "PLA & Cultural Radicals",
+          "question": "How did Lin Biao and Jiang Qing help Mao prepare a comeback?",
+          "digest": "Blocked inside Beijing ministries, Mao built an alternative power base with Defence Minister Lin Biao and Mao’s radical wife Jiang Qing . Across the People’s Liberation Army, Lin distributed millions of pocket copies of…"
+        },
+        {
+          "step": 4,
+          "title": "Wu Han Play & May Circular",
+          "question": "How did Wu Han’s play and Mao’s Yangtze swim open the purge?",
+          "digest": "The crisis erupted in November 1965 over Beijing historian Wu Han ’s play Hai Rui Dismissed from Office . Mao claimed the sixteenth-century story secretly praised purged Defence Minister Peng Dehuai and mocked Mao’s…"
+        },
+        {
+          "step": 5,
+          "title": "Launching the Attack on Liu & Deng",
+          "question": "How did Mao’s August 1966 poster target Liu Shaoqi and Deng Xiaoping?",
+          "digest": "Returning triumphantly to Beijing in August 1966, Mao penned his shocking wall poster, \"Bombard the Headquarters\" . Without naming Liu Shaoqi and Deng Xiaoping outright at first, he accused top leaders of imposing a…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Cultural Revolution Propaganda Poster: \"Liu Shaoqi, Deng Xiaoping and Tao Zhu Must Get Out!\" (1966–67)",
+          "provenance": "Contemporary Red Guard propaganda woodcut poster published in 1966–67 calling for removal of Liu Shaoqi, Deng Xiaoping,…",
+          "summary": "Cultural Revolution poster demanding the expulsion of Liu Shaoqi and Deng Xiaoping (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Mao Zedong’s Criticism of Elitist Education Before Politburo Colleagues (1964–65)",
+          "provenance": "Recorded remarks by Mao Zedong during internal Party discussions condemning existing Chinese secondary schools and…",
+          "summary": "“Right now the school years are too long, courses are too many, and examinations treat students like enemies by ambush. Book learning ruins young eyes and health while children of bureaucrats climb highest. Unless education reforms completely, students will…"
+        },
+        {
+          "letter": "C",
+          "title": "Recollection of a Beijing Secondary Schoolgirl Reading Mao’s Call (Summer 1966)",
+          "provenance": "Representative youth memoir reflecting documented pupil excitement in Beijing middle schools during summer 1966.",
+          "summary": "“When classes stopped and radio announcers praised Peking University students for challenging bourgeois principals, we felt trusted by Chairman Mao himself! No dull entrance exams hung over us anymore; Mao told young people it was right to rebel against lazy…"
+        },
+        {
+          "letter": "D",
+          "title": "Mass Struggle Poster & Rally Against Peking University Leaders Lu Ping and Peng Peiyun (Summer 1966)",
+          "provenance": "Archival photograph showing dense crowds of students and wall posters denouncing Peking University administrators in…",
+          "summary": "1966 mass criticism of Peking University leadership beneath wall posters (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Mao Zedong’s \"Bombard the Headquarters\" Poster (5 August 1966)",
+          "provenance": "Short, explosive wall poster written by Chairman Mao and distributed to the Eleventh Plenum of the CCP Central…",
+          "summary": "“Certain leading comrades from the Centre down to local levels have taken the reactionary stand of the bourgeoisie, enforced a bourgeois dictatorship, and struck down the surging movement of the Great Cultural Revolution. They have confused right and wrong,…"
+        }
+      ],
+      "vocab": [
+        "Socialist Education Movement",
+        "Lin Biao",
+        "Jiang Qing",
+        "Wu Han",
+        "May Sixteenth Circular",
+        "Bombard the Headquarters",
+        "Mao Zedong",
+        "Soong Ching-ling (Madame Sun Yat-sen)",
+        "Chiang Kai-shek",
+        "Zhou Enlai",
+        "Liu Shaoqi",
+        "Deng Xiaoping",
+        "Marshal Peng Dehuai",
+        "Ding Ling",
+        "Hao Jianxiu",
+        "Marshal Lin Biao",
+        "Lin Zhao",
+        "Zhang Zhixin"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "KT 3.2: The Red Guards and the Red Terror, 1966–67",
+      "enquiry": "How did Mao unleash the Red Guards—and why did the movement spiral into anarchy and Red Terror?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+          "prompt": "Explain why Red Guard actions led to widespread cultural destruction and the growth of anarchy between 1966 and 1968.",
+          "stimulus": [
+            "Mao’s hold on young people and the mass rallies of 1966",
+            "Jiang Qing and the attack on the CCP"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+          "prompt": "Give two things you can infer from Source A about how the leadership supported the Red Guards in late 1966.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Mao’s Hold on Young People",
+          "question": "How did the 1966 mass rallies cement Mao’s hold on young people?",
+          "digest": "Between August and November 1966, Mao’s hold on young people electrified China. Schools and universities shut completely as eleven million teenagers travelled free on trains to eight colossal mass rallies of 1966 in…"
+        },
+        {
+          "step": 2,
+          "title": "Four Olds & Cultural Destruction",
+          "question": "How did Red Guard attacks on the ‘four olds’ cause cultural destruction?",
+          "digest": "Unleashed across towns, Red Guard attacks on the ‘ four olds ’—old ideas, old culture, old customs, and old habits—brought devastating cultural destruction . Teenagers renamed streets \"Anti-Imperialist Road,\" smashed…"
+        },
+        {
+          "step": 3,
+          "title": "Jiang Qing & Attack on CCP",
+          "question": "How did Jiang Qing direct Red Guard attacks against the CCP?",
+          "digest": "Soon Mao’s radical wife Jiang Qing and her Central Cultural Revolution Group steered the attack on the CCP itself. Using fierce speeches and dazibao posters, Jiang urged Red Guards and rebel factory workers to seize…"
+        },
+        {
+          "step": 4,
+          "title": "The Use of Terror",
+          "question": "How did the Red Terror target teachers, writers, and citizens in 1966–67?",
+          "digest": "Across campuses and alleys, the use of terror spiralled brutally out of control during Red August 1966. Anyone branded one of the Five Black Categories , including former landlords, rich peasants, rightists, teachers,…"
+        },
+        {
+          "step": 5,
+          "title": "Growth of Anarchy",
+          "question": "Why did China descend into armed anarchy by 1967–68?",
+          "digest": "By 1967, growth of anarchy threatened to tear China apart. Having crushed teachers and Party officials, rival Red Guard factions turned fiercely on one another, each claiming to be Mao’s truest defenders. Splits emerged…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Street Walls Covered in Big-Character Posters (Dazibao) During the Cultural Revolution (1967)",
+          "provenance": "China Pictorial photograph from February 1967 showing citizens reading crowded layers of handwritten wall posters along…",
+          "summary": "Street walls covered in big-character posters (dazibao) read by crowds in early 1967 (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Red Guard Proclamation on Smashing the \"Four Olds\" in Beijing (August 1966)",
+          "provenance": "Street leaflet posted by Beijing Middle School Red Guards during Red August 1966 announcing radical changes to daily…",
+          "summary": "“We are the Red Guards of Chairman Mao! We will sweep away all old ideas, old culture, old customs, and old habits! Let tailors stop making tight trousers and strange hairstyles! Let bookshops burn feudal novels! Everyone must carry Quotations from Chairman…"
+        },
+        {
+          "letter": "C",
+          "title": "Jiang Qing, Zhou Enlai, and Kang Sheng Addressing Red Guards in Beijing (December 1966)",
+          "provenance": "China Pictorial archival photograph from March 1967 depicting Jiang Qing, Premier Zhou Enlai, and Kang Sheng greeting…",
+          "summary": "Jiang Qing, Zhou Enlai, and Kang Sheng meeting Red Guards in Beijing, December 1966 (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Account by a Surviving Beijing Teacher of a 1966 Struggle Session",
+          "provenance": "Representative survivor recollection matching documented Red August middle-school persecution accounts in Beijing, 1966.",
+          "summary": "“My own fourteen-year-old pupils forced a heavy blackboard placard round my neck with wire, poured black ink over my hair, and kicked me into the jet-plane crouch. When our principal collapsed bleeding in the courtyard, policemen watching at the iron gate…"
+        },
+        {
+          "letter": "E",
+          "title": "Confidential Warning From a Former Red Guard on Factional Warfare (1967)",
+          "provenance": "Representative memoir reflecting documented 1967 armed clashes between competing Red Guard factions in Chongqing and…",
+          "summary": "“By July 1967 we stopped hunting old teachers and fought the rival Red Guard headquarters across the river instead. Both groups raided army trucks for machine guns and hand grenades, shouting Chairman Mao quotes while snipers fired from hospital roofs. Nobody…"
+        }
+      ],
+      "vocab": [
+        "Red Guards",
+        "Four Olds",
+        "Song Binbin",
+        "January Storm",
+        "Struggle Sessions",
+        "Lao She",
+        "Mao Zedong",
+        "Soong Ching-ling (Madame Sun Yat-sen)",
+        "Chiang Kai-shek",
+        "Zhou Enlai",
+        "Liu Shaoqi",
+        "Deng Xiaoping",
+        "Marshal Peng Dehuai",
+        "Ding Ling",
+        "Hao Jianxiu",
+        "Wu Han",
+        "Marshal Lin Biao",
+        "Jiang Qing",
+        "Lin Zhao",
+        "Zhang Zhixin"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "KT 3.3: Effects of the Cultural Revolution, 1966–71",
+      "enquiry": "What were the political, social, and economic effects of the Cultural Revolution?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+          "prompt": "Explain why the Cultural Revolution had damaging effects on China between 1966 and 1971.",
+          "stimulus": [
+            "Political effects, including the purging of the CCP and the fall of Lin Biao",
+            "Social and economic effects"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+          "prompt": "Give two things you can infer from Source A about Cultural Revolution attitudes toward industrial wages and bonuses.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Purging CCP, Liu & Deng",
+          "question": "How did the purging of the CCP, Liu Shaoqi, and Deng Xiaoping reshape politics?",
+          "digest": "Far-reaching political effects began with the purging of the CCP, Liu Shaoqi, and Deng Xiaoping . Over sixty per cent of senior Party officials lost posts, while provincial governments were replaced by army-backed…"
+        },
+        {
+          "step": 2,
+          "title": "Rise & Fall of Lin Biao",
+          "question": "Why did Marshal Lin Biao rise to named heir in 1969 and fall in 1971?",
+          "digest": "Shocking political effects also included the rise and fall of Marshal Lin Biao . Having backed Mao with PLA troops and the Little Red Book , Defence Minister Lin became Mao’s constitutional successor at the Ninth Party…"
+        },
+        {
+          "step": 3,
+          "title": "Social Effects & Education",
+          "question": "What were the main social effects, especially the impact on education?",
+          "digest": "Deep social effects scarred families and communities across China. Children denounced parents at street rallies, millions of urban homes were split by political exile, and fear of betrayal poisoned neighbourly trust.…"
+        },
+        {
+          "step": 4,
+          "title": "Industry & Removal of Technicians",
+          "question": "How did changes in industry and removal of technicians hit production?",
+          "digest": "Severe economic effects hit urban production through chaotic changes in industry and the removal of technicians . Railway networks clogged up hauling eleven million Red Guards across China free of charge. Coal shipments…"
+        },
+        {
+          "step": 5,
+          "title": "Move to Countryside & Farming",
+          "question": "How did the move to the countryside affect rural farming after 1968?",
+          "digest": "Rural areas felt mixed economic disruption from the move to the countryside and the impact on farming after 1968. Sending roughly seventeen million urban youths, plus exiled managers and teachers, down to poor villages…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Recollection of a Former Senior Engineer Forced Out of a Wuhan Steel Plant (1968)",
+          "provenance": "Representative urban technician recollection reflecting documented factory persecution of trained specialists during…",
+          "summary": "“After twenty years training on Soviet blast furnaces, rebel committee youngsters called me a stinking ninth-category reactionary and sent me to scrub lavatories. Without technicians reading pressure gauges, two furnace linings cracked within three months—yet…"
+        },
+        {
+          "letter": "B",
+          "title": "Official CCP Central Committee Communiqué Announcing Lin Biao’s Death (1971–72)",
+          "provenance": "Internal Party circular circulated after September 1971 explaining Marshal Lin Biao’s sudden disappearance to shocked…",
+          "summary": "“Lin Biao, bourgeois careerist and conspirator who waved the Red Flag to oppose the Red Flag, secretly drafted Project 571 to assassinate our great leader Chairman Mao. When his plot failed, he fled treasonably toward the Soviet revisionists and died in a…"
+        },
+        {
+          "letter": "C",
+          "title": "Diary Extract of a Shanghai Schoolgirl Barred From University Entrance (1969)",
+          "provenance": "Representative youth memoir reflecting documented education disruption among urban secondary pupils between 1966 and…",
+          "summary": "“I topped geometry and chemistry in 1965, dreaming of building bridges like Wuhan. Instead my school closed for three years, our physics teacher disappeared, and now the committee assigns me to a Heilongjiang pig farm because my grandfather once owned two…"
+        },
+        {
+          "letter": "D",
+          "title": "Shanghai Cultural Revolution Poster: \"Smash Economism!\" (March 1967)",
+          "provenance": "Propaganda poster published in China Pictorial in March 1967 attacking factory wage bonuses and material incentives.",
+          "summary": "1967 poster \"Smash Economism\" attacking industrial wage bonuses (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Public Struggle Session Against Tibetan Leader the Panchen Lama (1964–1966)",
+          "provenance": "Archival photograph depicting the Tenth Panchen Lama enduring a public struggle (thamzing) session after criticising…",
+          "summary": "Public struggle session (thamzing) against the Panchen Lama after he criticised famine policy (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Revolutionary Committees",
+        "Ninth Party Congress",
+        "Project 571",
+        "Lost Generation",
+        "Stinking Ninth Category",
+        "Economism",
+        "Mao Zedong",
+        "Soong Ching-ling (Madame Sun Yat-sen)",
+        "Chiang Kai-shek",
+        "Zhou Enlai",
+        "Liu Shaoqi",
+        "Deng Xiaoping",
+        "Marshal Peng Dehuai",
+        "Ding Ling",
+        "Hao Jianxiu",
+        "Wu Han",
+        "Marshal Lin Biao",
+        "Jiang Qing",
+        "Lin Zhao",
+        "Zhang Zhixin"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "KT 3.4: The End of the Cultural Revolution, 1968–76",
+      "enquiry": "How did the PLA restore order—and who won the succession battle after Mao’s death in 1976?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_6",
+          "tariff": "16 Marks + 4 SPaG • 30 Mins",
+          "prompt": "How far do you agree with Interpretation 1 about the reasons for the Cultural Revolution in 1966? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+          "prompt": "Explain why the Cultural Revolution came to an end between 1968 and 1976.",
+          "stimulus": [
+            "The restoration of order by the PLA",
+            "The rise and fall of the ‘Gang of Four’ and the death of Mao"
+          ]
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 Marks • 15 Mins",
+          "prompt": "Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons for the Cultural Revolution in 1966? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "End of Red Guards & PLA Order",
+          "question": "Why did Mao end the Red Guards and bring in the PLA by 1968?",
+          "digest": "By mid-1968, key causes of the end of the Red Guards forced Mao’s hand. Factional street battles had halted railways and coal mines, while tension along the northern frontier flared into the deadly 1969 Ussuri River…"
+        },
+        {
+          "step": 2,
+          "title": "Down to the Villages Campaign",
+          "question": "How did the ‘Up to the mountains and down to the villages’ campaign clear cities?",
+          "digest": "Disarming cities still left millions of restless, unemployed Red Guards roaming Beijing and Shanghai. In December 1968, Mao launched the ‘Up to the mountains and down to the villages’ campaign, praising rural life as…"
+        },
+        {
+          "step": 3,
+          "title": "Zhou Enlai & Deng’s Return",
+          "question": "How did Zhou Enlai and Deng Xiaoping regain influence after 1971?",
+          "digest": "Following Lin Biao’s 1971 crash, Mao needed steady hands to rebuild government and break China’s diplomatic isolation. This spurred the increased influence of Zhou Enlai , who welcomed US President Richard Nixon to…"
+        },
+        {
+          "step": 4,
+          "title": "Gang of Four & Mao’s Death",
+          "question": "How did the Gang of Four clash with moderates up to Mao’s death in 1976?",
+          "digest": "Meanwhile, radical propaganda remained locked under the ‘Gang of Four’ , led by Mao’s wife Jiang Qing with Shanghai allies Zhang Chunqiao, Yao Wenyuan, and Wang Hongwen. Controlling newspapers and model operas, the Gang…"
+        },
+        {
+          "step": 5,
+          "title": "Fall of the Gang of Four",
+          "question": "How did the Gang of Four fall in October 1976 and open a new era?",
+          "digest": "Barely four weeks after Mao’s funeral, the dramatic fall of the ‘ Gang of Four ’ ended ten years of Cultural Revolution turmoil. Acting swiftly with veteran marshals and elite palace guards on 6 October 1976, Chairman…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Official Certificate of Honour for the Down to the Countryside Movement (1970s)",
+          "provenance": "Printed PRC provincial award certificate issued to urban educated youths sent to work on Heilongjiang frontier farms.",
+          "summary": "Honour certificate issued to educated youth sent to Heilongjiang frontier farms (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "B",
+          "title": "Recollection of a Sent-Down Shanghai Youth in Heilongjiang (1969–74)",
+          "provenance": "Representative zhiqing diary account reflecting documented harsh conditions on northeastern state farms, 1969–74.",
+          "summary": "“Two years ago we cheered Chairman Mao in Tiananmen Square. Today I haul soybeans at minus thirty degrees, sleep on bare planks in a mud hut, and earn barely enough work-points to buy salt. Worse, local peasants resent feeding city teenagers who cannot…"
+        },
+        {
+          "letter": "C",
+          "title": "Anonymous Protest Poem Pasted at Tiananmen Square During Zhou Enlai Mourning (April 1976)",
+          "provenance": "Recorded protest verse laid among floral wreaths at the Monument to the People’s Heroes on 4–5 April 1976 before Gang…",
+          "summary": "“In our grief we hear demons shriek; we weep while wolves and jackals laugh. China is no longer the China of yore, and the people are no longer wrapped in sheer ignorance; gone for good is Qin Shihuang’s feudal society. We want genuine Four Modernisations!”"
+        },
+        {
+          "letter": "D",
+          "title": "Chairman Mao Memorial Hall (Mausoleum) Built in Tiananmen Square (1976–77)",
+          "provenance": "Modern photograph of the monumental Chairman Mao Memorial Hall, constructed on Tiananmen Square shortly after Mao’s…",
+          "summary": "Chairman Mao Memorial Hall in Tiananmen Square, built immediately after Mao’s September 1976 death (CC BY-SA 3.0)."
+        },
+        {
+          "letter": "E",
+          "title": "CCP Central Committee Notice Confirming Arrest of the Gang of Four (October 1976)",
+          "provenance": "Summary extract from Document No. 16 (1976) issued to CCP branches nationwide days after Hua Guofeng arrested Jiang…",
+          "summary": "“Wang Hongwen, Zhang Chunqiao, Jiang Qing, and Yao Wenyuan formed an anti-Party clique plotting to usurp supreme Party and state power immediately after Chairman Mao passed away. Resolutely carrying out Chairman Mao’s dying instructions, the Central Committee…"
+        }
+      ],
+      "vocab": [
+        "Down to the Countryside",
+        "Zhiqing",
+        "Richard Nixon",
+        "Four Modernisations",
+        "Gang of Four",
+        "Hua Guofeng",
+        "Mao Zedong",
+        "Soong Ching-ling (Madame Sun Yat-sen)",
+        "Chiang Kai-shek",
+        "Zhou Enlai",
+        "Liu Shaoqi",
+        "Deng Xiaoping",
+        "Marshal Peng Dehuai",
+        "Ding Ling",
+        "Hao Jianxiu",
+        "Wu Han",
+        "Marshal Lin Biao",
+        "Jiang Qing",
+        "Lin Zhao",
+        "Zhang Zhixin"
+      ]
+    },
+    {
+      "id": "lesson_13",
+      "index": 12,
+      "title": "KT 4.1: Communist Control, Propaganda & the Laogai, 1949–76",
+      "enquiry": "How did the Chinese Communist Party control citizens’ minds, speech, and freedom between 1949 and 1976?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+          "prompt": "Explain why Communist control and thought control succeeded across Mao’s China between 1949 and 1976.",
+          "stimulus": [
+            "Propaganda, censorship and the ‘cult of Mao’",
+            "The ‘Reform Through Labour’ system (Laogai)"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+          "prompt": "Give two things you can infer from Source A about the cult of Mao in China.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Propaganda Across Daily Life",
+          "question": "How did CCP propaganda shape daily life for citizens across China?",
+          "digest": "From 1949 onward, seamless state propaganda surrounded every Chinese citizen from waking until sleep. Through Chen Boda’s Central Propaganda Department, the People’s Daily newspaper and village blackboard bulletins…"
+        },
+        {
+          "step": 2,
+          "title": "Censorship & Silenced Voices",
+          "question": "Why did CCP censorship isolate citizens and punish independent critics?",
+          "digest": "Alongside relentless messaging ran tight censorship cutting citizens off from outside news. After 1949, the CCP closed private publishing houses and jammed foreign shortwave broadcasts like the BBC and Voice of America.…"
+        },
+        {
+          "step": 3,
+          "title": "The Cult of Mao",
+          "question": "How did the ‘cult of Mao’ turn political loyalty into a daily ritual?",
+          "digest": "Towering above Party committees stood the extraordinary ‘cult of Mao’ , turning the Chairman into an infallible secular god. Defence Minister Lin Biao first spread the pocket Little Red Book across the army in 1964.…"
+        },
+        {
+          "step": 4,
+          "title": "Thought Control & Danwei",
+          "question": "What role did thought control and dossiers play inside work units?",
+          "digest": "Beyond outward obedience, the CCP pursued systematic thought control inside every urban danwei work unit and rural brigade. Regular study sessions forced colleagues into endless criticism and self-criticism meetings.…"
+        },
+        {
+          "step": 5,
+          "title": "Reform Through Labour (Laogai)",
+          "question": "How did the ‘Reform Through Labour’ system operate across Mao’s China?",
+          "digest": "When persuasion and shaming failed, Beijing imposed the harsh ‘Reform Through Labour’ system across Mao’s China. Formalised under 1954 regulations, this Laogai network built over a thousand forced-labour camps, mines,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Propaganda Lithograph: \"Raise Up the Great Red Flag of Mao Zedong’s Thought\" (c.1967)",
+          "provenance": "Official Cultural Revolution propaganda print held in the Thomas Fisher Rare Book Library showing workers, peasants,…",
+          "summary": "Official propaganda poster celebrating unity beneath Mao Zedong Thought (CC BY 2.0)."
+        },
+        {
+          "letter": "B",
+          "title": "Secret Letter Written in Blood by Imprisoned Student Dissident Lin Zhao (c.1965)",
+          "provenance": "Representative summary drawn from documented prison writings by Peking University student Lin Zhao in Shanghai’s…",
+          "summary": "“I will never bow down to false accusations nor surrender independent human conscience! You lock my body inside damp prison walls, withhold pen and ink, and call famine criticism counter-revolutionary. Even if I write with hairpins dipped in blood, freedom of…"
+        },
+        {
+          "letter": "C",
+          "title": "Collection of Enamel Chairman Mao Loyalty Badges (1966–1971)",
+          "provenance": "Genuine mass-produced aluminium and enamel Cultural Revolution badges worn pinned over the heart by hundreds of…",
+          "summary": "Cultural Revolution enamel Mao loyalty badges manufactured in billions across China (CC0)."
+        },
+        {
+          "letter": "D",
+          "title": "Recollection of a Former \"Rightist\" Inmate in a Qinghai Laogai Camp (1958–62)",
+          "provenance": "Representative testimony reflecting documented experiences of intellectuals condemned to northwestern Laogai camps…",
+          "summary": "“Every dawn at five, whistling guards marched us across frozen salt flats carrying heavy rocks on bruised shoulders. Evenings brought two hours of struggle study where half-starved prisoners had to accuse roommates of lazy thoughts, knowing only glowing…"
+        },
+        {
+          "letter": "E",
+          "title": "State Regulations on Reform Through Labour (Article 2, August 1954)",
+          "provenance": "Official legal statute issued by the Government Administration Council defining the purpose of China’s Laogai system.",
+          "summary": "“The Reform Through Labour organs of the People’s Republic of China are instruments of the people’s democratic dictatorship, serving to punish and reform all counter-revolutionaries and other criminals through forced production combined with political and…"
+        }
+      ],
+      "vocab": [
+        "Cult of Mao",
+        "Censorship",
+        "Thought Control",
+        "Dang’an",
+        "Laogai",
+        "Zhang Zhixin",
+        "Mao Zedong",
+        "Soong Ching-ling (Madame Sun Yat-sen)",
+        "Chiang Kai-shek",
+        "Zhou Enlai",
+        "Liu Shaoqi",
+        "Deng Xiaoping",
+        "Marshal Peng Dehuai",
+        "Ding Ling",
+        "Hao Jianxiu",
+        "Wu Han",
+        "Marshal Lin Biao",
+        "Jiang Qing",
+        "Lin Zhao"
+      ]
+    },
+    {
+      "id": "lesson_14",
+      "index": 13,
+      "title": "KT 4.2: Family Life and the Role of Women, 1949–76",
+      "enquiry": "How far did Mao’s rule transform Chinese family life and liberate women between 1949 and 1976?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+          "prompt": "Explain why the status of women and family life changed in China between 1949 and 1976.",
+          "stimulus": [
+            "The Marriage Law (1950) and ending foot binding",
+            "Collectivisation and People’s Communes"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+          "prompt": "Give two things you can infer from Source A about how communes changed women’s daily lives in 1958.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Foot Binding & Marriage Law",
+          "question": "How did ending foot binding and the 1950 Marriage Law boost women’s rights?",
+          "digest": "Before 1949, Confucian tradition subordinated women to fathers, husbands, and sons. Millions of girls endured painful foot binding and child betrothals. Determined to smash patriarchy and mobilise half China’s…"
+        },
+        {
+          "step": 2,
+          "title": "Mixed Impact of Marriage Law",
+          "question": "Why did the 1950 Marriage Law provoke both urban liberation and rural resistance?",
+          "digest": "Across cities, thousands of trapped wives seized the 1950 Marriage Law immediately. Over four hundred thousand divorce petitions poured in during 1951 alone as women escaped violent husbands. Local All-China Women’s…"
+        },
+        {
+          "step": 3,
+          "title": "Collectivisation & Rural Communes",
+          "question": "How did collectivisation and People’s Communes reshape rural family life?",
+          "digest": "Far deeper upheaval reshaped changes in family life in towns and countryside once farming shifted through collectivisation and communes . Losing ancestral family plots stripped elders of financial hold over sons. Giant…"
+        },
+        {
+          "step": 4,
+          "title": "Town Families & Women Workers",
+          "question": "How did urban work units and Cultural Revolution drives change town families?",
+          "digest": "Inside towns, the urban danwei work unit replaced grandparents as family provider. Factories supplied flats, childcare crèches, pensions, and ration coupons directly to wage earners. Women’s share of China’s urban…"
+        },
+        {
+          "step": 5,
+          "title": "Double Burden & Limits",
+          "question": "Why did inequality persist despite genuine legal gains for women under Mao?",
+          "digest": "Measuring overall causes of changes in the status of women under Mao shows huge gains in law, literacy, and jobs alongside persistent male pay and power gaps. Ending foot binding and child marriage let millions enter…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Articles 1 and 2 of the Marriage Law of the People’s Republic of China (1 May 1950)",
+          "provenance": "Official translated text of the PRC’s first major family law enacted in May 1950.",
+          "summary": "“Article 1: The feudal marriage system based on arbitrary and compulsory arrangements and the supremacy of man over woman, and ignoring the interests of children, is abolished. The New Democratic marriage system, which is based on free choice of partners, on…"
+        },
+        {
+          "letter": "B",
+          "title": "Recollection of a Shanghai Cotton Mill Mother Using Work-Unit Childcare (1956)",
+          "provenance": "Representative urban factory worker testimony reflecting documented benefits of danwei crèches and maternity leave in…",
+          "summary": "“Before Liberation I hid pregnancies lest the foreman sack me on the spot. In our state textile plant, I got fifty-six days’ paid maternity leave, breastfed at the factory nursery at lunch, and kept my own bank passbook rather than begging my mother-in-law…"
+        },
+        {
+          "letter": "C",
+          "title": "Canteen Cooks Plating Uniform Meals Inside a People’s Commune Kitchen (1958)",
+          "provenance": "Contemporary 1958 official publicity photograph showing masked canteen cooks in white caps arranging rows of identical…",
+          "summary": "Masked canteen cooks plating rows of uniform bowls inside a 1958 People’s Commune kitchen (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Female Exhibition Guide Briefing Senior CCP Leaders on the Dazhai Model (1966)",
+          "provenance": "Published February 1966 China Pictorial feature on the national \"Learn from Dazhai in Agriculture\" exhibition, showing…",
+          "summary": "Female guide briefing senior CCP leaders (Zhou Enlai, Chen Yi, Zhu De, and Deng Xiaoping) at a 1966 \"Learn from Dazhai in Agriculture\" exhibition in China Pictorial (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Recollection of a Shanxi Commune Peasant Woman on Daily Work and Home Chores (1960s)",
+          "provenance": "Representative oral history account reflecting documented rural women’s experiences under collective commune…",
+          "summary": "“At least my daughters never suffered foot binding or were sold off by a matchmaker like my aunt was. Yet after ten hours hoeing hillsides beside strong men, I still earned eight work-points while lazy young lads got ten—and walked home to spin thread, mend…"
+        }
+      ],
+      "vocab": [
+        "Marriage Law (1950)",
+        "Foot Binding",
+        "Women’s Federation",
+        "Iron Girls",
+        "Work-Points",
+        "Double Burden",
+        "Mao Zedong",
+        "Soong Ching-ling (Madame Sun Yat-sen)",
+        "Chiang Kai-shek",
+        "Zhou Enlai",
+        "Liu Shaoqi",
+        "Deng Xiaoping",
+        "Marshal Peng Dehuai",
+        "Ding Ling",
+        "Hao Jianxiu",
+        "Wu Han",
+        "Marshal Lin Biao",
+        "Jiang Qing",
+        "Lin Zhao",
+        "Zhang Zhixin"
+      ]
+    },
+    {
+      "id": "lesson_15",
+      "index": 14,
+      "title": "KT 4.3: Education and Health Under Mao, 1949–76",
+      "enquiry": "Why did literacy and life expectancy rise sharply under Mao—yet why did education collapse after 1966?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+          "prompt": "Explain why health provision changed across China between 1949 and 1976.",
+          "stimulus": [
+            "Low 1949 life expectancy and Patriotic Hygiene Campaigns",
+            "Barefoot doctors and Mao’s attack on urban bias"
+          ]
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks · 5 mins (Edexcel Paper 3 Q1)",
+          "prompt": "Give two things you can infer from Source A about how the CCP encouraged reading in the early 1950s.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Causes of Changes in Education",
+          "question": "Why did the CCP expand primary schooling and adult night classes after 1949?",
+          "digest": "In 1949, over eighty percent of Chinese peasants could not read their own names. Illiteracy crippled factory plans and prevented villagers from reading Party posters. Driven by economic modernisation and spreading…"
+        },
+        {
+          "step": 2,
+          "title": "Growth in Literacy & Pinyin",
+          "question": "How did simplified characters and Pinyin drive rapid growth in literacy?",
+          "digest": "Memorising thousands of complex classical Chinese characters remained a huge barrier for busy farmers and factory shifts. Therefore, linguist Zhou Youguang’s state committee drove rapid growth in literacy and Pinyin…"
+        },
+        {
+          "step": 3,
+          "title": "Collapse of Education After 1966",
+          "question": "How did the Cultural Revolution trigger the collapse of education after 1966?",
+          "digest": "Tragically, during the Cultural Revolution ideological zeal triggered the catastrophic collapse of education after 1966 . Mao feared schools created proud \"bourgeois experts\" divorced from workers. In June 1966, Beijing…"
+        },
+        {
+          "step": 4,
+          "title": "Health Provision & Barefoot Doctors",
+          "question": "Why did Mao reform health provision and train over a million barefoot doctors?",
+          "digest": "In 1949, cholera, tuberculosis, and water parasites kept life expectancy near thirty-five years. Urgent causes of changes in health provision drove Patriotic Hygiene Campaigns against flies, rats, and stagnant ditches…"
+        },
+        {
+          "step": 5,
+          "title": "Healthcare Successes & Failures",
+          "question": "What were the main successes and failures of healthcare reform under Mao?",
+          "digest": "Weighing successes and failures of healthcare reform reveals remarkable low-cost public health gains. Mass vaccination, clean wells, rural clinics, and drives against opium and waterborne schistosomiasis transformed…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Mao Zedong’s \"June 26 Directive\" Criticising China’s Ministry of Health (26 June 1965)",
+          "provenance": "Recorded directive by Chairman Mao Zedong condemning urban bias in Chinese medical spending just before barefoot…",
+          "summary": "“Tell the Ministry of Public Health that it works for only fifteen percent of the country’s population—the urban gentlemen. Broad masses of peasants lack doctors and medicine! Put the stress in medical and health work on the countryside; medical schooling…"
+        },
+        {
+          "letter": "B",
+          "title": "Shanghai Residents Reading Picture-Story Booklets During Early Literacy Drive (Sept 1951)",
+          "provenance": "September 1951 China Pictorial photograph showing adults and youths gathered around street stalls reading illustrated…",
+          "summary": "Shanghai citizens reading illustrated story booklets at a street stall during the 1951 literacy drive (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Recollection of a Former Beijing Secondary Student on Post-1966 Classrooms (1971)",
+          "provenance": "Representative Cultural Revolution student account reflecting documented classroom disruption after university entrance…",
+          "summary": "“Our grey-haired physics teacher now scrubbed school latrines while a PLA soldier drilled us in reciting Mao’s slogans. Even when textbooks returned in 1970, chemistry chapters held barely twenty pages explaining fertiliser—and smart pupils hid algebra books…"
+        },
+        {
+          "letter": "D",
+          "title": "Recollection of a Teenage Barefoot Doctor Serving in Rural Anhui (1970)",
+          "provenance": "Representative rural health-worker account reflecting documented barefoot doctor duties and constraints during the…",
+          "summary": "“After four months’ training at the county clinic, I cycled down muddy paths with aspirin, iodine, and acupuncture needles. I saved dozens of babies from deadly diarrhoea by teaching mothers to boil river water—yet when Old Aunt Chen developed internal…"
+        },
+        {
+          "letter": "E",
+          "title": "Workers Laying Underground Pipes for Shanghai Municipal Waterworks (April 1967)",
+          "provenance": "Official April 1967 photograph showing Shanghai municipal workers in rain gear using a hoist and steel beams to lay…",
+          "summary": "Shanghai municipal crews laying underground water mains in wet weather to expand urban clean water supply, 1967 (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Hanyu Pinyin",
+        "Simplified Characters",
+        "Patriotic Hygiene",
+        "Barefoot Doctors",
+        "Schistosomiasis",
+        "Lost Generation",
+        "Mao Zedong",
+        "Soong Ching-ling (Madame Sun Yat-sen)",
+        "Chiang Kai-shek",
+        "Zhou Enlai",
+        "Liu Shaoqi",
+        "Deng Xiaoping",
+        "Marshal Peng Dehuai",
+        "Ding Ling",
+        "Hao Jianxiu",
+        "Wu Han",
+        "Marshal Lin Biao",
+        "Jiang Qing",
+        "Lin Zhao",
+        "Zhang Zhixin"
+      ]
+    },
+    {
+      "id": "lesson_16",
+      "index": 15,
+      "title": "KT 4.4: Cultural Change, Art & Attacks on Religion, 1949–76",
+      "enquiry": "Why did Mao’s regime attack traditional culture and religion—and impose Jiang Qing’s revolutionary art across China?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_6",
+          "tariff": "16 Marks + 4 SPaG • 30 Mins",
+          "prompt": "How far do you agree with Interpretation 1 about changes in the status of women and family life in Mao’s China, 1949–76? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "12 marks · 18 mins (Edexcel Paper 3 Q2)",
+          "prompt": "Explain why the CCP attacked traditional culture and religion in China between 1949 and 1976.",
+          "stimulus": [
+            "Jiang Qing and revolutionary art and culture",
+            "Traditional ideas, including Confucianism, Buddhism and Christianity"
+          ]
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 Marks • 15 Mins",
+          "prompt": "Study Sources B and C. How useful are Sources B and C for an enquiry into changes in the status of women and family life in Mao’s China, 1949–76? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Attacking Traditional Culture",
+          "question": "Why did Mao’s regime attack traditional culture in Chinese towns and countryside?",
+          "digest": "From 1949, Marxist doctrine viewed old art and customs as landlord tools keeping peasants obedient. Mao’s regime therefore drove intense causes of attacks on traditional culture in Chinese towns and countryside.…"
+        },
+        {
+          "step": 2,
+          "title": "Jiang Qing & Model Operas",
+          "question": "How did Jiang Qing impose revolutionary art and culture nationwide after 1966?",
+          "digest": "Vacuuming away old drama created space for the imposition of revolutionary art and culture spearheaded by Jiang Qing . Convinced art must serve solely workers, peasants, and soldiers, Mao’s wife acted swiftly. After…"
+        },
+        {
+          "step": 3,
+          "title": "Suppression of Christianity",
+          "question": "Why and how did the CCP attack Christian churches after 1949?",
+          "digest": "Deep political suspicion drove sweeping causes of attacks on Christianity alongside all organised religion after 1949. Viewing Catholic and Protestant churches as Western imperialist tools, especially once the 1950…"
+        },
+        {
+          "step": 4,
+          "title": "Confucianism, Buddhism & Ancestors",
+          "question": "Why did the CCP attack Confucianism, Buddhism, and family ancestor worship?",
+          "digest": "Native beliefs fared no better under relentless CCP attacks on Confucianism, Buddhism, and ancestor worship . Marxists condemned Confucianism for preaching obedience to elders and hierarchy rather than class struggle.…"
+        },
+        {
+          "step": 5,
+          "title": "Islam & Persistent Beliefs",
+          "question": "Why were Muslim mosques attacked and how did quiet religious faith survive Mao?",
+          "digest": "Strategic border politics shaped causes of attacks on Islam across western Xinjiang and Ningxia, home to Uyghur and Hui Muslims. Initially cautious to steady frontier regions, Beijing formed state-controlled Buddhist…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "White Horse Temple in Luoyang — Painted Buddhist Guardian Statues Inside One of China’s Oldest Temples",
+          "provenance": "Interior photograph of the historic White Horse Temple (founded AD 68) in Luoyang, showing monumental painted Buddhist…",
+          "summary": "Painted Buddhist guardian statues inside White Horse Temple, Luoyang—historic sanctuary ransacked during 1966 attacks on religion (CC0)."
+        },
+        {
+          "letter": "B",
+          "title": "Jiang Qing’s Speech to Military Cultural Workers on Revolutionary Literature and Art (Feb 1966)",
+          "provenance": "Excerpt from the official Summary of the Forum on the Work in Literature and Art in the Armed Forces directed by Jiang…",
+          "summary": "“For sixteen years, literary and art circles have been under an anti-Party black line opposing Chairman Mao’s thought—praising emperors, ghosts, and bourgeois feelings! Art must become a clean ideological weapon celebrating only proletarian heroes in…"
+        },
+        {
+          "letter": "C",
+          "title": "Recollection of a Chinese Protestant Pastor’s Daughter on Secret House Worship (1967)",
+          "provenance": "Representative believer testimony reflecting documented underground Christian house gatherings during Cultural…",
+          "summary": "“When Red Guards boarded up our brick church and confiscated my father’s pulpit Bible, we stitched handwritten Psalms inside an old padded quilt lining. Every Sunday before dawn, six elderly neighbours crept quietly to our back room, whispering hymns softly…"
+        },
+        {
+          "letter": "D",
+          "title": "Statement From Tan Houlan’s Red Guard Raid Team at the Temple of Confucius, Qufu (Nov 1966)",
+          "provenance": "Summary drawn from documented Red Guard announcements celebrating the November 1966 sacking of Confucius’s ancestral…",
+          "summary": "“For two thousand years the Confucian shop taught servants to obey masters and kept working people on their knees. Today we smashed the stone statues of Confucius’s clan, dug open feudal tombs, and proved old ghost worship has perished forever beneath Mao…"
+        },
+        {
+          "letter": "E",
+          "title": "Muslim Men Praying Inside a Mosque in Western China (c.1950)",
+          "provenance": "Archival 1950 photograph showing Muslim worshippers kneeling together in congregational prayer (namaz) inside a mosque…",
+          "summary": "Muslim men praying in congregation at a mosque in western China, c.1950—before later Cultural Revolution closures (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Eight Model Operas",
+        "Three-Self Patriotic",
+        "Ancestor Worship",
+        "Confucianism",
+        "Red Detachment of Women",
+        "Qufu",
+        "Mao Zedong",
+        "Soong Ching-ling (Madame Sun Yat-sen)",
+        "Chiang Kai-shek",
+        "Zhou Enlai",
+        "Liu Shaoqi",
+        "Deng Xiaoping",
+        "Marshal Peng Dehuai",
+        "Ding Ling",
+        "Hao Jianxiu",
+        "Wu Han",
+        "Marshal Lin Biao",
+        "Jiang Qing",
+        "Lin Zhao",
+        "Zhang Zhixin"
+      ]
+    }
+  ]
+}

@@ -12,9 +12,15 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "enquiry",
-          "tariff": "Lesson Enquiry",
-          "prompt": "How did Queen Elizabeth I use her court, patronage, and ministers to rule England?",
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "Q1. How convincing is Interpretation A about Queen Elizabeth I’s control over her court and ministers? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q2. Explain what was important about patronage and royal progresses in Elizabethan England. [8 marks]",
           "stimulus": []
         }
       ],
@@ -53,15 +59,15 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Sir Robert Naunton Recalls Elizabeth’s Rule Over Courtiers",
-          "provenance": "Sir Robert Naunton, Fragmenta Regalia (written c. 1630 by a former Elizabethan courtier looking back on Elizabeth’s…",
-          "summary": "Naunton observed Elizabeth’s court directly during the 1590s before serving under James I."
-        },
-        {
-          "letter": "B",
           "title": "Wenceslaus Hollar’s View of Whitehall Palace from the Thames",
           "provenance": "17th-century architectural etching by Wenceslaus Hollar depicting Tudor Whitehall Palace.",
           "summary": "Etching of Whitehall Palace along the River Thames by Wenceslaus Hollar, showing England’s vast sprawling seat of Tudor government (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "A Yeoman Witness Describes a Royal Progress (1578)",
+          "provenance": "Adapted from parish accounts and eyewitness recollections of Queen Elizabeth I’s 1578 East Anglian Royal Progress.",
+          "summary": "During her 1578 progress through Suffolk and Norfolk, Elizabeth met crowds, watched civic pageants, and knighted loyal local squires."
         },
         {
           "letter": "C",
@@ -77,9 +83,9 @@
         },
         {
           "letter": "E",
-          "title": "A Yeoman Witness Describes a Royal Progress (1578)",
-          "provenance": "Adapted from parish accounts and eyewitness recollections of Queen Elizabeth I’s 1578 East Anglian Royal Progress.",
-          "summary": "During her 1578 progress through Suffolk and Norfolk, Elizabeth met crowds, watched civic pageants, and knighted loyal local squires."
+          "title": "Sir Robert Naunton Recalls Elizabeth’s Rule Over Courtiers",
+          "provenance": "Sir Robert Naunton, Fragmenta Regalia (written c. 1630 by a former Elizabethan courtier looking back on Elizabeth’s…",
+          "summary": "Naunton observed Elizabeth’s court directly during the 1590s before serving under James I."
         }
       ],
       "vocab": [
@@ -118,9 +124,15 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "enquiry",
-          "tariff": "Lesson Enquiry",
-          "prompt": "How smoothly did Elizabeth I work with her Privy Council, Parliament, and local officials?",
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "Q2. Explain what was important about the Privy Council and Justices of the Peace (JPs) in governing Elizabethan England. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q3. Write an account of the ways in which relations between Elizabeth I and Parliament became strained over freedom of speech and monopolies. [8 marks]",
           "stimulus": []
         }
       ],
@@ -165,15 +177,15 @@
         },
         {
           "letter": "B",
-          "title": "MPs Protest Over Monopolies in the House of Commons (1601)",
-          "provenance": "Adapted from Townshend’s Journal recording Commons protests by MPs Robert Wroth and William Hakewill during the…",
-          "summary": "Courtiers such as Raleigh, Essex’s allies, and royal servants held monopolies on tin, playing cards, sweet wines, and starch."
+          "title": "A Surrey Mustard-Maker Petitions Against a Salt Monopoly (1601)",
+          "provenance": "Adapted from contemporary artisan petitions presented to MPs ahead of the 1601 Monopolies Parliament.",
+          "summary": "Artisans, fishermen, and urban householders relied heavily on cheap salt to preserve meat and fish through winter."
         },
         {
           "letter": "C",
-          "title": "Privy Council Orders to County JPs on Grain & Order (1596)",
-          "provenance": "Adapted from Privy Council circular letters sent to county Justices of the Peace during the 1596 harvest crisis.",
-          "summary": "During the terrible harvests of 1594–97, the Privy Council issued its Book of Orders requiring JPs to regulate town corn markets."
+          "title": "MPs Protest Over Monopolies in the House of Commons (1601)",
+          "provenance": "Adapted from Townshend’s Journal recording Commons protests by MPs Robert Wroth and William Hakewill during the…",
+          "summary": "Courtiers such as Raleigh, Essex’s allies, and royal servants held monopolies on tin, playing cards, sweet wines, and starch."
         },
         {
           "letter": "D",
@@ -183,9 +195,9 @@
         },
         {
           "letter": "E",
-          "title": "A Surrey Mustard-Maker Petitions Against a Salt Monopoly (1601)",
-          "provenance": "Adapted from contemporary artisan petitions presented to MPs ahead of the 1601 Monopolies Parliament.",
-          "summary": "Artisans, fishermen, and urban householders relied heavily on cheap salt to preserve meat and fish through winter."
+          "title": "Privy Council Orders to County JPs on Grain & Order (1596)",
+          "provenance": "Adapted from Privy Council circular letters sent to county Justices of the Peace during the 1596 harvest crisis.",
+          "summary": "During the terrible harvests of 1594–97, the Privy Council issued its Book of Orders requiring JPs to regulate town corn markets."
         }
       ],
       "vocab": [
@@ -224,9 +236,15 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "enquiry",
-          "tariff": "Lesson Enquiry",
-          "prompt": "Why did remaining unmarried pose grave dangers to Elizabeth I—and how did she turn it into strength?",
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "Q1. How convincing is Interpretation A about Elizabeth I’s handling of marriage and royal authority? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q3. Write an account of the ways in which Queen Elizabeth I dealt with the problem of marriage and the succession during her reign. [8 marks]",
           "stimulus": []
         }
       ],
@@ -271,27 +289,27 @@
         },
         {
           "letter": "B",
-          "title": "The Ditchley Portrait of Queen Elizabeth I (c. 1592)",
-          "provenance": "Oil painting by Marcus Gheeraerts the Younger, c. 1592 (National Portrait Gallery).",
-          "summary": "Marcus Gheeraerts the Younger, The Ditchley Portrait (c. 1592), commissioned by Sir Henry Lee to welcome Elizabeth back into royal favour (Public Domain)."
-        },
-        {
-          "letter": "C",
           "title": "John Stubbs Condemns the French Anjou Marriage (1579)",
           "provenance": "Adapted from John Stubbs’s printed pamphlet The Discovery of a Gaping Gulf, August 1579.",
           "summary": "Furious at Stubbs’s public attack on her marriage plans, Elizabeth had his right hand severed by a butcher’s cleaver in Westminster."
         },
         {
-          "letter": "D",
-          "title": "Spanish Ambassador De Silva Reports Elizabeth’s Courtship Tactics (1565)",
-          "provenance": "Adapted from diplomatic dispatches by Diego Guzmán de Silva, Spanish Ambassador in London, 1565.",
-          "summary": "Foreign ambassadors spent years reporting Elizabeth’s health, temper, and marriage hints back to Catholic capitals."
-        },
-        {
-          "letter": "E",
+          "letter": "C",
           "title": "Privy Council Order Controlling Royal Portraits (1596)",
           "provenance": "Adapted from a Privy Council decree issued in 1596 ordering the destruction of unauthorised paintings of Queen…",
           "summary": "By 1596, sixty-three-year-old Elizabeth adopted Nicholas Hilliard’s youthful \"Mask of Youth\" pattern across all new portraits."
+        },
+        {
+          "letter": "D",
+          "title": "The Ditchley Portrait of Queen Elizabeth I (c. 1592)",
+          "provenance": "Oil painting by Marcus Gheeraerts the Younger, c. 1592 (National Portrait Gallery).",
+          "summary": "Marcus Gheeraerts the Younger, The Ditchley Portrait (c. 1592), commissioned by Sir Henry Lee to welcome Elizabeth back into royal favour (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Spanish Ambassador De Silva Reports Elizabeth’s Courtship Tactics (1565)",
+          "provenance": "Adapted from diplomatic dispatches by Diego Guzmán de Silva, Spanish Ambassador in London, 1565.",
+          "summary": "Foreign ambassadors spent years reporting Elizabeth’s health, temper, and marriage hints back to Catholic capitals."
         }
       ],
       "vocab": [
@@ -330,9 +348,15 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "enquiry",
-          "tariff": "Lesson Enquiry",
-          "prompt": "Did factional rivalry and Essex’s Rebellion expose weakness at the end of Elizabeth’s reign?",
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "Q1. How convincing is Interpretation A about the strength of Elizabeth I’s authority at the end of her reign? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q2. Explain what was important about Essex’s Rebellion (1601) for Elizabeth I’s authority. [8 marks]",
           "stimulus": []
         }
       ],
@@ -371,9 +395,9 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Queen Elizabeth I’s Golden Speech to Parliament (30 November 1601)",
-          "provenance": "Adapted from the printed official text of Queen Elizabeth I’s Golden Speech to 140 MPs at Whitehall, 30 November 1601.",
-          "summary": "Elizabeth ordered copies of the Golden Speech printed immediately so subjects across England could read her words."
+          "title": "Sir John Harington Notes the Queen’s Mood in Her Final Years (1602)",
+          "provenance": "Adapted from private letters by Elizabeth’s godson Sir John Harington written in 1601–1602.",
+          "summary": "Harington wrote frankly to friends away from court, contrasting private royal frailty with public majesty."
         },
         {
           "letter": "B",
@@ -395,9 +419,9 @@
         },
         {
           "letter": "E",
-          "title": "Sir John Harington Notes the Queen’s Mood in Her Final Years (1602)",
-          "provenance": "Adapted from private letters by Elizabeth’s godson Sir John Harington written in 1601–1602.",
-          "summary": "Harington wrote frankly to friends away from court, contrasting private royal frailty with public majesty."
+          "title": "Queen Elizabeth I’s Golden Speech to Parliament (30 November 1601)",
+          "provenance": "Adapted from the printed official text of Queen Elizabeth I’s Golden Speech to 140 MPs at Whitehall, 30 November 1601.",
+          "summary": "Elizabeth ordered copies of the Golden Speech printed immediately so subjects across England could read her words."
         }
       ],
       "vocab": [
@@ -431,14 +455,26 @@
     {
       "id": "lesson_5",
       "index": 4,
-      "title": "KT 2.1: A ‘Golden Age’? Living Standards, Gentry & the Great Rebuilding",
+      "title": "KT 2.1: A ‘Golden Age’ — Living Standards, Gentry & the Great Rebuilding",
       "enquiry": "Was Elizabeth I’s reign really a ‘Golden Age’ for everyone in England?",
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "enquiry",
-          "tariff": "Lesson Enquiry",
-          "prompt": "Was Elizabeth I’s reign really a ‘Golden Age’ for everyone in England?",
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "Q1. How convincing is Interpretation A about whether Elizabethan England was a ‘Golden Age’? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q2. Explain what was important about the rise of the gentry in Elizabethan England. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Write an account of how living standards changed during Elizabeth I’s reign. [8 marks]",
           "stimulus": []
         }
       ],
@@ -483,21 +519,21 @@
         },
         {
           "letter": "B",
-          "title": "Woodcut of an Elizabethan Tudor Schoolroom",
-          "provenance": "Contemporary 16th-century printed woodcut of an English schoolroom.",
-          "summary": "Tudor woodcut showing a grammar schoolmaster instructing male pupils with Latin texts and a birch rod (Public Domain)."
+          "title": "The Ermine Portrait of Queen Elizabeth I (1585)",
+          "provenance": "Attributed to William Segar, painted in 1585 at Hatfield House.",
+          "summary": "The Ermine Portrait (1585), displaying sumptuous velvet, pearl embroidery, and lace ruffs restricted to the highest rank under sumptuary laws (Public Domain)."
         },
         {
           "letter": "C",
           "title": "Bess of Hardwick Instructs Builders at Hardwick Hall (1590s)",
           "provenance": "Adapted from building instructions and estate papers of Elizabeth, Countess of Shrewsbury (Bess of Hardwick),…",
-          "summary": "Born into minor Derbyshire gentry, Bess amassed vast coal, lead, and land wealth through four shrewd marriages."
+          "summary": "Born into minor Derbyshire gentry, Bess amassed vast coal, lead, and land wealth through four shrewd marriages. Exam Note (June 2024 Q2 & 2025 Hardwick Hall): Note Hardwick’s soaring High Great Chamber, plasterwork…"
         },
         {
           "letter": "D",
-          "title": "The Ermine Portrait of Queen Elizabeth I (1585)",
-          "provenance": "Attributed to William Segar, painted in 1585 at Hatfield House.",
-          "summary": "The Ermine Portrait (1585), displaying sumptuous velvet, pearl embroidery, and lace ruffs restricted to the highest rank under sumptuary laws (Public Domain)."
+          "title": "Woodcut of an Elizabethan Tudor Schoolroom",
+          "provenance": "Contemporary 16th-century printed woodcut of an English schoolroom.",
+          "summary": "Tudor woodcut showing a grammar schoolmaster instructing male pupils with Latin texts and a birch rod (Public Domain)."
         },
         {
           "letter": "E",
@@ -542,9 +578,21 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "enquiry",
-          "tariff": "Lesson Enquiry",
-          "prompt": "Why did the Elizabethan theatre flourish despite fierce opposition?",
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "Q1. How convincing is Interpretation A about attitudes to the Elizabethan theatre? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q2. Explain what was important about the Elizabethan theatre in England’s ‘Golden Age’. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Write an account of how the Elizabethan theatre developed between 1574 and 1603. [8 marks]",
           "stimulus": []
         }
       ],
@@ -583,33 +631,33 @@
       "sources": [
         {
           "letter": "A",
+          "title": "Testimony of a London Silk-Weaver’s Apprentice on Bankside Playgoing (1596)",
+          "provenance": "Adapted from guild disciplinary records and contemporary London apprentice testimonies, 1590s.",
+          "summary": "Guild masters complained regularly that apprentices slipped across London Bridge during workdays to watch plays and bear-baiting."
+        },
+        {
+          "letter": "B",
           "title": "Swiss Traveller Thomas Platter Visits the Globe (1599)",
           "provenance": "Adapted from the London travel diary of Swiss physician Thomas Platter, September 1599.",
           "summary": "Platter also noted the proximity of taverns, bear-baiting pits, and ferry boats carrying thousands daily across the Thames to Bankside."
         },
         {
-          "letter": "B",
-          "title": "Puritan Writer Philip Stubbes Denounces Playhouses (1583)",
-          "provenance": "Adapted from Philip Stubbes’s Puritan tract The Anatomie of Abuses (1583).",
-          "summary": "Stubbes wrote repeatedly against dancing, Sunday sports, bear-baiting, and flashy ruffs as signs of national sin."
-        },
-        {
           "letter": "C",
-          "title": "Lord Mayor and Aldermen Petition the Privy Council Against Plays (1597)",
-          "provenance": "Adapted from the Corporation of London’s letter to the Privy Council, 28 July 1597.",
-          "summary": "Four years later, Essex’s supporters indeed paid the Globe forty shillings to stage Richard II right before their 1601 rebellion."
-        },
-        {
-          "letter": "D",
           "title": "Royal Privy Council Order Protecting Acting Companies (1598)",
           "provenance": "Adapted from Privy Council minutes issued at Whitehall Palace, February 1598.",
           "summary": "By narrowing public licences to two elite companies, ministers satisfied court tastes while calming City fears of uncontrolled troupes."
         },
         {
+          "letter": "D",
+          "title": "Puritan Writer Philip Stubbes Denounces Playhouses (1583)",
+          "provenance": "Adapted from Philip Stubbes’s Puritan tract The Anatomie of Abuses (1583).",
+          "summary": "Stubbes wrote repeatedly against dancing, Sunday sports, bear-baiting, and flashy ruffs as signs of national sin."
+        },
+        {
           "letter": "E",
-          "title": "Testimony of a London Silk-Weaver’s Apprentice on Bankside Playgoing (1596)",
-          "provenance": "Adapted from guild disciplinary records and contemporary London apprentice testimonies, 1590s.",
-          "summary": "Guild masters complained regularly that apprentices slipped across London Bridge during workdays to watch plays and bear-baiting."
+          "title": "Lord Mayor and Aldermen Petition the Privy Council Against Plays (1597)",
+          "provenance": "Adapted from the Corporation of London’s letter to the Privy Council, 28 July 1597.",
+          "summary": "Four years later, Essex’s supporters indeed paid the Globe forty shillings to stage Richard II right before their 1601 rebellion."
         }
       ],
       "vocab": [
@@ -648,9 +696,21 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "enquiry",
-          "tariff": "Lesson Enquiry",
-          "prompt": "Why did poverty grow so sharply under Elizabeth I, and how did attitudes shift by 1601?",
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "Q1. How convincing is Interpretation A about Elizabeth I’s government’s response to poverty? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q2. Explain what was important about the 1601 Elizabethan Poor Law. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Write an account of the ways in which poverty increased and attitudes to the poor changed during Elizabeth I’s reign. [8 marks]",
           "stimulus": []
         }
       ],
@@ -689,27 +749,27 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Thomas Harman Warns Gentlemen Against \"Sturdy Beggars\" (1567)",
-          "provenance": "Adapted from A Caveat or Warning for Common Cursitors by Kent magistrate Thomas Harman (1567).",
-          "summary": "Harman’s bestselling pamphlet helped inspire Parliament’s harsh 1572 Vagabonds Act."
+          "title": "Woodcut from Edmund Spenser’s Shepherd’s Calendar (1579)",
+          "provenance": "Printed woodcut in Edmund Spenser, The Shepheardes Calender (1579).",
+          "summary": "Woodcut from Spenser’s Shepheardes Calender (1579), depicting enclosed sheep-grazing pastures that transformed Tudor countryside employment (Public Domain)."
         },
         {
           "letter": "B",
           "title": "1567 Woodcut from Harman’s Pamphlet Showing Travelling Vagrants",
           "provenance": "Printed woodcut in Thomas Harman, A Caveat for Common Cursitors (London, 1567).",
-          "summary": "Illustration from Harman’s Caveat (1567) contrasting a \"respectable\" figure with a ragged vagrant, stoking middle-class fear of roaming disguised criminals (Public Domain)."
+          "summary": "Title page of Thomas Harman’s Caveat (1567), stoking fearful magistrates’ suspicions of wandering vagrants beside a horse-drawn cart (Public Domain)."
         },
         {
           "letter": "C",
-          "title": "Entries from the Norwich Census of the Poor (1570)",
-          "provenance": "Adapted from the official Norwich Mayor’s Census of the Poor survey (1570).",
-          "summary": "Norwich’s 1570 survey interviewed over 2,300 poor residents individually, reshaping civic policy across Tudor England."
+          "title": "Thomas Harman Warns Gentlemen Against \"Sturdy Beggars\" (1567)",
+          "provenance": "Adapted from A Caveat or Warning for Common Cursitors by Kent magistrate Thomas Harman (1567).",
+          "summary": "Harman’s bestselling pamphlet helped inspire Parliament’s harsh 1572 Vagabonds Act."
         },
         {
           "letter": "D",
-          "title": "Woodcut from Edmund Spenser’s Shepherd’s Calendar (1579)",
-          "provenance": "Printed woodcut in Edmund Spenser, The Shepheardes Calender (1579).",
-          "summary": "Woodcut from Spenser’s Shepheardes Calender (1579), depicting enclosed sheep-grazing pastures that transformed Tudor countryside employment (Public Domain)."
+          "title": "Entries from the Norwich Census of the Poor (1570)",
+          "provenance": "Adapted from the official Norwich Mayor’s Census of the Poor survey (1570).",
+          "summary": "Norwich’s 1570 survey interviewed over 2,300 poor residents individually, reshaping civic policy across Tudor England."
         },
         {
           "letter": "E",
@@ -754,9 +814,21 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "enquiry",
-          "tariff": "Lesson Enquiry",
-          "prompt": "What drove Elizabethan English sailors across the globe—trade, plunder, empire, or slavery?",
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "Q1. How convincing is Interpretation A about the achievements of English sailors under Elizabeth I? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q2. Explain what was important about Sir Francis Drake’s voyages for Elizabethan England. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Write an account of how English voyages of exploration and trade developed between 1562 and 1600. [8 marks]",
           "stimulus": []
         }
       ],
@@ -797,31 +869,31 @@
           "letter": "A",
           "title": "An Early Witness Account of Slaving Raids on West Africa (1560s)",
           "provenance": "Adapted from contemporary West African and Portuguese river-factor testimonies recording John Hawkins’s 1564–68…",
-          "summary": "Hawkins teamed briefly with Portuguese renegades and rival local kings, capturing over 1,200 people across three voyages."
+          "summary": "Hawkins teamed briefly with Portuguese renegades and rival local kings, capturing over 1,200 people across three voyages. Exam Note (June 2023 Q2 & 2024 Americas): Reference Magellan’s strait route and Martin…"
         },
         {
           "letter": "B",
-          "title": "Woodcut of Francis Drake Meeting Coast Miwok People at Nova Albion (1579)",
+          "title": "Spanish Ambassador Mendoza Demands Drake’s Plunder Back (1580)",
+          "provenance": "Adapted from complaints lodged by Spanish Ambassador Bernardino de Mendoza at Whitehall, November 1580.",
+          "summary": "Elizabeth actually got the French ambassador to tap Drake’s shoulder with the sword—a clever diplomatic wink that still enraged Philip II."
+        },
+        {
+          "letter": "C",
+          "title": "Engraving of Francis Drake Meeting Coast Miwok People at Nova Albion (1579)",
           "provenance": "Engraved plate in Theodor de Bry’s America series based on Drake expedition accounts.",
           "summary": "Engraved plate illustrating Francis Drake’s 1579 stop in \"Nova Albion\" (California), where Coast Miwok residents brought food and gifts to his weary crew (Public Domain)."
         },
         {
-          "letter": "C",
+          "letter": "D",
           "title": "Algonquian Chief Wingina’s Response Recorded at Roanoke (1586)",
           "provenance": "Adapted from eyewitness colonial and Secotan encounter accounts collected around Ralph Lane’s 1585–86 Roanoke garrison.",
           "summary": "Ralph Lane murdered Secotan leader Wingina in 1586, destroying local alliances before Drake rescued the starving 1585 garrison."
         },
         {
-          "letter": "D",
-          "title": "Royal Charter Establishing the East India Company (31 December 1600)",
-          "provenance": "Parchment Royal Charter sealed at Westminster, 31 December 1600 (British Library / India Office Records).",
-          "summary": "The original illuminated Royal Charter of 31 December 1600 granting 218 merchants exclusive English trading rights to the East Indies (Public Domain)."
-        },
-        {
           "letter": "E",
-          "title": "Spanish Ambassador Mendoza Demands Drake’s Plunder Back (1580)",
-          "provenance": "Adapted from complaints lodged by Spanish Ambassador Bernardino de Mendoza at Whitehall, November 1580.",
-          "summary": "Elizabeth actually got the French ambassador to tap Drake’s shoulder with the sword—a clever diplomatic wink that still enraged Philip II."
+          "title": "Heraldic Coat of Arms of the East India Company (Chartered 31 December 1600)",
+          "provenance": "Heraldic engraving of the Governor and Company of Merchants of London Trading into the East Indies, chartered 31…",
+          "summary": "Official heraldic Coat of Arms of the East India Company (granted following Elizabeth’s Royal Charter of 31 December 1600), pairing Royal Arms emblems with ocean-going ships (CC BY-SA 4.0)."
         }
       ],
       "vocab": [
@@ -860,9 +932,21 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "enquiry",
-          "tariff": "Lesson Enquiry",
-          "prompt": "How serious a threat did English and foreign Catholics pose to Elizabeth I?",
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "Q1. How convincing is Interpretation A about the threat English Catholics posed to Queen Elizabeth I? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q2. Explain what was important about the 1570 Papal Bull and Catholic missionaries for Elizabethan England. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Write an account of how Elizabeth I’s government dealt with the Catholic challenge between 1559 and 1593. [8 marks]",
           "stimulus": []
         }
       ],
@@ -966,9 +1050,21 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "enquiry",
-          "tariff": "Lesson Enquiry",
-          "prompt": "Why did Elizabeth I clash with Puritans—and why did the Puritan challenge fail to change her Church?",
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "Q1. How convincing is Interpretation A about the Puritan threat to Elizabeth I? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q2. Explain what was important about Archbishop John Whitgift in preserving Elizabeth I’s Religious Settlement. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Write an account of how the Puritan challenge developed and declined during Elizabeth I’s reign. [8 marks]",
           "stimulus": []
         }
       ],
@@ -1019,21 +1115,21 @@
         },
         {
           "letter": "C",
+          "title": "Petition of Loyal Warwickshire Puritan Ministers (1584)",
+          "provenance": "Adapted from surviving county ministerial petitions sent to Privy Councillors against Whitgift’s 1583 subscription…",
+          "summary": "Backed quietly by Burghley and Leicester, many ministers reached local compromises allowing preaching while keeping order."
+        },
+        {
+          "letter": "D",
           "title": "Archbishop John Whitgift’s Three Articles Imposed on All Clergy (1583)",
           "provenance": "Adapted from Archbishop John Whitgift’s Three Articles issued to clergy, October 1583.",
           "summary": "Whitgift followed up with a twenty-four-question High Commission oath forcing clergy to testify against fellow radicals."
         },
         {
-          "letter": "D",
+          "letter": "E",
           "title": "Separatist Leader Henry Barrow Defends Independent Congregations (1593)",
           "provenance": "Adapted from examination records and prison writings of Separatist Henry Barrow before his 1593 execution.",
           "summary": "Unlike moderate Puritans, Barrow and John Greenwood were hanged at Tyburn in April 1593 under sedition laws."
-        },
-        {
-          "letter": "E",
-          "title": "Petition of Loyal Warwickshire Puritan Ministers (1584)",
-          "provenance": "Adapted from surviving county ministerial petitions sent to Privy Councillors against Whitgift’s 1583 subscription…",
-          "summary": "Backed quietly by Burghley and Leicester, many ministers reached local compromises allowing preaching while keeping order."
         }
       ],
       "vocab": [
@@ -1068,13 +1164,25 @@
       "id": "lesson_11",
       "index": 10,
       "title": "KT 3.3: Mary, Queen of Scots: Arrival, Plots, Walsingham & Execution",
-      "enquiry": "Why was Mary, Queen of Scots such a deadly danger to Elizabeth I—and why did it take 19 years to execute her?",
+      "enquiry": "Why did Mary, Queen of Scots pose such a deadly danger to Elizabeth I for nineteen years?",
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "enquiry",
-          "tariff": "Lesson Enquiry",
-          "prompt": "Why was Mary, Queen of Scots such a deadly danger to Elizabeth I—and why did it take 19 years to execute her?",
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "Q1. How convincing is Interpretation A about why Mary, Queen of Scots was executed in 1587? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q2. Explain what was important about Mary, Queen of Scots’s execution in 1587 for Elizabeth I. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Write an account of how plots involving Mary, Queen of Scots developed between 1568 and 1587. [8 marks]",
           "stimulus": []
         }
       ],
@@ -1113,14 +1221,14 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Elizabeth Explains Her Hesitation Over Executing Mary (1586)",
-          "provenance": "Adapted from Queen Elizabeth I’s recorded speeches to parliamentary delegates pleading for Mary’s death, November 1586.",
-          "summary": "Parliament pleaded repeatedly in 1572 and 1586 for \"answer without answer\" while Elizabeth tried to stay clear of direct regicide."
+          "title": "Portrait of Elizabeth’s Spymaster, Sir Francis Walsingham",
+          "provenance": "Studio of John de Critz portrait of Sir Francis Walsingham, c1587 (National Portrait Gallery).",
+          "summary": "Sir Francis Walsingham (c1532–1590), whose European network of double agents and cryptographers cracked both Throckmorton and Babington plots (Public Domain)."
         },
         {
           "letter": "B",
           "title": "Portrait of Young Catholic Conspirator Anthony Babington",
-          "provenance": "Engraved portrait after an authentic 16th-century miniature of Anthony Babington.",
+          "provenance": "Historic oil portrait traditionally identified as Anthony Babington.",
           "summary": "Anthony Babington (1561–1586), wealthy Derbyshire Catholic gentleman drawn into Walsingham’s 1586 entrapment web over rescuing Mary Stuart (Public Domain)."
         },
         {
@@ -1131,15 +1239,15 @@
         },
         {
           "letter": "D",
-          "title": "Mary, Queen of Scots Defends Herself at Fotheringhay Trial (October 1586)",
-          "provenance": "Adapted from eyewitness trial notes of Mary Stuart’s opening defence before commissioners at Fotheringhay, 14 October…",
-          "summary": "Allowed no defence lawyer or access to her captured private papers, Mary still held thirty-six noble judges off balance for two days."
+          "title": "Elizabeth Explains Her Hesitation Over Executing Mary (1586)",
+          "provenance": "Adapted from Queen Elizabeth I’s recorded speeches to parliamentary delegates pleading for Mary’s death, November 1586.",
+          "summary": "Parliament pleaded repeatedly in 1572 and 1586 for \"answer without answer\" while Elizabeth tried to stay clear of direct regicide."
         },
         {
           "letter": "E",
-          "title": "Portrait of Elizabeth’s Spymaster, Sir Francis Walsingham",
-          "provenance": "Studio of John de Critz portrait of Sir Francis Walsingham, c1587 (National Portrait Gallery).",
-          "summary": "Sir Francis Walsingham (c1532–1590), whose European network of double agents and cryptographers cracked both Throckmorton and Babington plots (Public Domain)."
+          "title": "Mary, Queen of Scots Defends Herself at Fotheringhay Trial (October 1586)",
+          "provenance": "Adapted from eyewitness trial notes of Mary Stuart’s opening defence before commissioners at Fotheringhay, 14 October…",
+          "summary": "Allowed no defence lawyer or access to her captured private papers, Mary still held thirty-six noble judges off balance for two days."
         }
       ],
       "vocab": [
@@ -1178,9 +1286,21 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "enquiry",
-          "tariff": "Lesson Enquiry",
-          "prompt": "Why did war break out with Spain—and how did England defeat Philip II’s 1588 Armada?",
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "Q1. How convincing is Interpretation A about why the Spanish Armada was defeated in 1588? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Q2. Explain what was important about naval tactics and technology in the defeat of the Spanish Armada (1588). [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Q3. Write an account of the causes and events of the Spanish Armada campaign (1585–1588). [8 marks]",
           "stimulus": []
         }
       ],
@@ -1221,31 +1341,31 @@
           "letter": "A",
           "title": "King Philip II’s Secret Instructions to Medina Sidonia (1 April 1588)",
           "provenance": "Adapted from King Philip II’s royal battle orders issued to the Duke of Medina Sidonia, April 1588.",
-          "summary": "Medina Sidonia warned Philip honestly beforehand that his ships lacked deep-water rendezvous harbours and good provisions."
+          "summary": "Medina Sidonia warned Philip honestly beforehand that his ships lacked deep-water rendezvous harbours and good provisions. Exam Note (June 2022 Q3): Mention the Duke of Alva’s brutal repression in the Netherlands and…"
         },
         {
           "letter": "B",
-          "title": "Queen Elizabeth I Reviewing Land Troops at Tilbury Camp (August 1588)",
-          "provenance": "19th-century historical artwork capturing Elizabeth’s documented 9 August 1588 visit to Tilbury Fort.",
-          "summary": "Painting depicting Queen Elizabeth I reviewing English soldiers at Tilbury in Essex, August 1588, where she delivered her immortal defiance speech (Public Domain)."
+          "title": "Lord Admiral Charles Howard Writes Urgently from the English Fleet (7 August 1588)",
+          "provenance": "Adapted from Lord Admiral Howard of Effingham’s urgent dispatches to Sir Francis Walsingham, early August 1588.",
+          "summary": "Many hungry English sailors actually died of typhus and food poisoning aboard port ships weeks after the victory parades."
         },
         {
           "letter": "C",
-          "title": "Eyewitness Account from the Spanish Flagship Off Gravelines & Scotland (August 1588)",
-          "provenance": "Adapted from Medina Sidonia’s logs and Spanish Armada survivors’ accounts recorded by Captain Francisco de Cuéllar,…",
-          "summary": "Shipwrecked Captain Francisco de Cuéllar survived seven months hiding across western Ireland before reaching Spain via Scotland."
-        },
-        {
-          "letter": "D",
           "title": "John Pine Engraving Showing the Armada’s Tight Crescent Formation",
           "provenance": "Engraving by John Pine (1739) from Hendrick Vroom’s 1590s Elizabethan tapestry designs.",
           "summary": "John Pine’s 1739 engraving preserving the destroyed 1590s House of Lords Armada Tapestries, illustrating Spain’s formidable Channel crescent before Calais (Public Domain)."
         },
         {
+          "letter": "D",
+          "title": "Queen Elizabeth I Reviewing Land Troops at Tilbury Camp (August 1588)",
+          "provenance": "19th-century historical artwork capturing Elizabeth’s documented 9 August 1588 visit to Tilbury Fort.",
+          "summary": "19th-century hand-coloured print depicting Queen Elizabeth I reviewing English soldiers at Tilbury in Essex, August 1588, where she delivered her immortal defiance speech (Public Domain)."
+        },
+        {
           "letter": "E",
-          "title": "Lord Admiral Charles Howard Writes Urgently from the English Fleet (7 August 1588)",
-          "provenance": "Adapted from Lord Admiral Howard of Effingham’s urgent dispatches to Sir Francis Walsingham, early August 1588.",
-          "summary": "Many hungry English sailors actually died of typhus and food poisoning aboard port ships weeks after the victory parades."
+          "title": "Eyewitness Account from the Spanish Flagship Off Gravelines & Scotland (August 1588)",
+          "provenance": "Adapted from Medina Sidonia’s logs and Spanish Armada survivors’ accounts recorded by Captain Francisco de Cuéllar,…",
+          "summary": "Shipwrecked Captain Francisco de Cuéllar survived seven months hiding across western Ireland before reaching Spain via Scotland."
         }
       ],
       "vocab": [
@@ -1284,9 +1404,21 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "enquiry",
-          "tariff": "Lesson Enquiry",
-          "prompt": "How do historic sites and battlefields illuminate the culture, values, and power of Elizabethan England?",
+          "id": "ep_1",
+          "tariff": "16 marks",
+          "prompt": "Q4 (2027). 2027 Historic Environment (Q4): \"The main reason for the defeat of the Spanish Armada was superior English tactics and technology.\" How far does a study of the Spanish Armada support this statement? [16 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "16 marks",
+          "prompt": "Q4 (2028). 2028 Historic Environment (Q4): \"The main reason for building changes at Kenilworth Castle was to display Robert Dudley’s wealth and ambition as a royal favourite.\" How far does a study of Kenilworth Castle support this statement? [16 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "Q4 (2029). 2029 Historic Environment (Q4): \"Lord Burghley’s Almshouses were built mainly out of genuine religious concern for the deserving poor.\" How far does a study of Lord Burghley’s Almshouses support this statement? [16 marks]",
           "stimulus": []
         }
       ],
@@ -1319,27 +1451,27 @@
           "step": 5,
           "title": "Answering Paper 2B Question 4 & Launching the Interactive Studio",
           "question": "How do you structure a Level 4 answer to Paper 2B Question 4?",
-          "digest": "Paper 2B Question 4 always uses one sharp comparative formula: testing whether a named factor drove a site’s importance or outcome. You will never earn top marks by writing a flat tour-guide description. Instead, use…"
+          "digest": "Paper 2B Question 4 tests whether one named factor explains a historic site’s importance or outcome. Flat tour-guide description misses the point. Strong 16-mark arguments use site-specific physical evidence , such as…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Robert Laneham’s Letter Describing the 1575 Progress at Kenilworth Castle",
-          "provenance": "Adapted from court official Robert Laneham’s printed eyewitness letter describing Elizabeth’s nineteen-day stay at…",
-          "summary": "The nineteen-day stay reportedly cost Robert Dudley up to £1,000 a day—deeply straining his finances even as it thrilled Whitehall."
+          "title": "Portrait of Alonso Pérez de Guzmán, 7th Duke of Medina Sidonia",
+          "provenance": "Contemporary Spanish portrait of the 7th Duke of Medina Sidonia (commander of the 1588 Armada).",
+          "summary": "Alonso Pérez de Guzmán, Duke of Medina Sidonia, reluctant commander of Spain’s 1588 Armada whose defensive crescent failed off Calais and Dunkirk (Public Domain)."
         },
         {
           "letter": "B",
-          "title": "17th-Century Engraved Plan of Kenilworth Castle’s Fortress and Mere",
-          "provenance": "Engraved plan in Sir William Dugdale’s Antiquities of Warwickshire (1656).",
-          "summary": "William Dugdale’s 1656 plan of Kenilworth Castle, revealing how medieval water defences and the tiltyard were seamlessly adapted into Dudley’s Elizabethan entertainment palace (Public Domain)."
+          "title": "Modern Oblique Aerial Photograph of Kenilworth Castle, Grounds & Perimeter (2018)",
+          "provenance": "Aerial photograph of Kenilworth Castle and surrounding earthworks, Warwickshire (2018).",
+          "summary": "Modern aerial view of Kenilworth Castle (2018), revealing how medieval outer curtain walls, keep, and grassed mere valley surrounded Robert Dudley’s Elizabethan entertainment palace (CC BY-SA 2.0)."
         },
         {
           "letter": "C",
-          "title": "Duke of Medina Sidonia’s Battle Report on the 1588 Spanish Armada",
-          "provenance": "Contemporary Spanish portrait of the 7th Duke of Medina Sidonia (commander of the 1588 Armada).",
-          "summary": "Alonso Pérez de Guzmán, Duke of Medina Sidonia, reluctant commander of Spain’s 1588 Armada whose defensive crescent failed off Calais and Dunkirk (Public Domain)."
+          "title": "Robert Laneham’s Letter Describing the 1575 Progress at Kenilworth Castle",
+          "provenance": "Adapted from court official Robert Laneham’s printed eyewitness letter describing Elizabeth’s nineteen-day stay at…",
+          "summary": "The nineteen-day stay reportedly cost Robert Dudley up to £1,000 a day—deeply straining his finances even as it thrilled Whitehall."
         },
         {
           "letter": "D",
@@ -1349,9 +1481,9 @@
         },
         {
           "letter": "E",
-          "title": "Anonymous Petition of a Stamford Townsman Seeking Admission (1598)",
-          "provenance": "Adapted from surviving 1590s parish charity petitions and bedesman admission contexts around Stamford.",
-          "summary": "Unlike cramped workhouses centuries later, Burghley’s Almshouses gave elderly residents private bedrooms, garden access, and community respect."
+          "title": "The Poor Relief Act 1601 (43 Elizabeth I, c. 2) — Relief and Habitation for the Impotent Poor",
+          "provenance": "Extract from the Poor Relief Act 1601 (43 Elizabeth I, c. 2), Sections I & V (building on the 1597 Act for the Relief…",
+          "summary": "Lord Burghley helped steer Parliament’s landmark 1597 poor-relief bills just months before his death in 1598; his Stamford hospital served as a high-profile local model of ordered relief for the deserving elderly poor."
         }
       ],
       "vocab": [

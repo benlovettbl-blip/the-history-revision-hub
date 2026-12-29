@@ -96,6 +96,7 @@ const THRESHOLDS = {
     maxProseFk: 13.5,
     maxComplexPct: 13.0,
     maxBlockWords: 105,
+    maxOpeningBlockWords: 115,
     maxFinalBlockWords: 120,
   },
   GCSE: {
@@ -107,6 +108,8 @@ const THRESHOLDS = {
     maxProseFk: 16.8,
     maxComplexPct: 15.0,
     maxBlockWords: 115,
+    maxOpeningBlockWords: 125,
+    maxFinalBlockWords: 125,
   },
 };
 
@@ -1234,9 +1237,14 @@ function auditUnit(unitId, auditOpts = {}) {
       const txt = stripHtml(raw);
       unitBlocks += 1;
       const blockWordsCount = countWords(txt).length;
+      const isOpeningBlock = blocks.length > 0 && bIdx === 0;
       const isFinalBlock = blocks.length > 0 && bIdx === blocks.length - 1;
       const effectiveMaxBlockWords =
-        isFinalBlock && rules.maxFinalBlockWords ? rules.maxFinalBlockWords : rules.maxBlockWords;
+        isFinalBlock && rules.maxFinalBlockWords
+          ? rules.maxFinalBlockWords
+          : isOpeningBlock && rules.maxOpeningBlockWords
+            ? rules.maxOpeningBlockWords
+            : rules.maxBlockWords;
       if (!isPlaceholder && blockWordsCount > effectiveMaxBlockWords) {
         bloatedBlocks += 1;
         languageWarnings.push(

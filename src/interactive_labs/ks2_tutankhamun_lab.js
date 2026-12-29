@@ -1,420 +1,412 @@
 /**
- * CANDLELIGHT IN THE VALLEY: Opening Tomb KV62 (November 1922)
- * Target Lesson Hook: `ks2_ancient_egypt:lesson_6:1` (Enquiry 6: Tutankhamun's Tomb and Cleopatra VII)
+ * CANDLELIGHT IN THE VALLEY: Opening Tomb KV62 — 6-Room Tactile Puzzle Edition
+ * Target Lesson Hook: `ks2_ancient_egypt:lesson_6:1`
  *
- * 5 Interactive Stages:
- *  - Stage 1: Sixteen Buried Steps in the Valley of the Kings (4 Nov 1922 steps & intact necropolis seal)
- *  - Stage 2: "Can You See Anything?" — The Candlelight Peephole (60 FPS torch pan across the Antechamber)
- *  - Stage 3: Ten Years of Careful Conservation — Not Treasure-Grabbing! (620 groups / 5,000+ items lab workflow)
- *  - Stage 4: Nested Shrines, Three Coffins and Royal Cartouche Decoder (4 shrines -> sarcophagus -> 110 kg gold coffin + mask)
- *  - Stage 5: Egyptologist's Field Journal and KV62 Field Egyptologist Certificate
+ * 6 genuine human escape-room puzzles grounded in real 1922–25 archaeology
+ * (0 disguised MCQs, 0 drawn scene SVGs, 0 AI art, $0.00 extra TTS):
+ *  1. Sliding-Block Clearance ("Rush Hour") — Clear huts & rubble to free Step 1
+ *  2. Shattered Seal 3×3 Tile Rotation — Realign the broken Anubis doorway seal
+ *  3. Mirror & Sunlight Beam Reflection — Bounce valley sun to the hidden Burial Door
+ *  4. 4×4 Cairo Conservation Crate — Rotate & pack 5 shaped finds (collar on ★ cushion)
+ *  5. Coupled Concentric Shrine Dials — Align carpenter compass marks to NORTH
+ *  6. Comparative Hieroglyphic Cipher + 3-Drum Cartouche Cryptex — TUT–ANKH–AMUN
  */
 
-import './ks2_story_labs.css';
+import './kv62_pilot.css';
 import {
-  isCoarseTouchUI,
-  createScrollLockManager,
   createSessionPersistence,
   createStageAssetPreloader,
   bindNativeFullscreenSync,
 } from './story_lab_engine.js';
 import { saveArcadePersonalBest } from '../arcade/arcade_audio.js';
 import {
-  renderEscapeBrandBarHTML,
-  renderEscapeCoverSealHTML,
+  renderEscapeA11yToolbarHTML,
+  bindEscapeA11yDelegation,
+  renderGlossaryTermHTML,
+  createThreeTierHintController,
+  renderThreeTierHintPanelHTML,
+  createDiagnosticCooldown,
+  renderDiagnosticCooldownHTML,
+  renderAutomatedSelfDebriefHTML,
+  bindAutomatedSelfDebrief,
   renderAtmosphericCinemaHTML,
-  renderWorkbookCodeCardHTML,
   createEscapeCinemaVoicePlayer,
+  stopEscapeReadAloud,
 } from './escape_room_brand.js';
 
-const SESSION_KEY = 'hh_ks2_tutankhamun_lab_v1';
+const SESSION_KEY = 'hh_ks2_tutankhamun_lab_v3';
 const UNIT_ID = 'ks2_ancient_egypt';
 const LAB_ID = 'ks2_tutankhamun_lab';
+const VERIFICATION_PHRASE = 'TEN YEARS OF SCIENCE CONSERVED TUTANKHAMUN’S TOMB';
 
 const ASSETS = {
-  chariotChest: '/units/ks2_ancient_egypt/assets/tutankhamun_painted_chariot_chest.jpg',
   valleyCliffs: '/units/ks2_ancient_egypt/assets/valley_of_the_kings_cliffs.jpg',
   anubisStatue: '/units/ks2_ancient_egypt/assets/anubis_jackal_shrine_statue.jpg',
   goldenThrone: '/units/ks2_ancient_egypt/assets/tutankhamun_golden_throne.jpg',
+  chariotChest: '/units/ks2_ancient_egypt/assets/tutankhamun_painted_chariot_chest.jpg',
   carterShrine: '/units/ks2_ancient_egypt/assets/howard_carter_opening_shrine_1923.jpg',
+  floralCollar: '/images/ks2_ancient_egypt/museum/museum_06_tutankhamun_floral_collar_met_cc0.jpg',
+  gildedCoffin: '/units/ks2_ancient_egypt/assets/gilded_wooden_mummy_coffin.jpg',
   deathMask: '/units/ks2_ancient_egypt/assets/tutankhamun_golden_death_mask.jpg',
-  hieroglyphs: '/units/ks2_ancient_egypt/assets/karnak_carved_hieroglyphs.jpg',
+  rosetta: '/units/ks2_ancient_egypt/assets/rosetta_stone_three_scripts.jpg',
 };
 
 const preloadStageAssets = createStageAssetPreloader({
-  cover: [ASSETS.chariotChest, ASSETS.valleyCliffs],
-  stage1: [ASSETS.valleyCliffs, ASSETS.goldenThrone],
-  stage2: [ASSETS.goldenThrone, ASSETS.anubisStatue, ASSETS.carterShrine],
-  stage3: [ASSETS.carterShrine, ASSETS.deathMask],
-  stage4: [ASSETS.deathMask, ASSETS.hieroglyphs],
-  stage5: [ASSETS.deathMask],
+  cover: [ASSETS.carterShrine, ASSETS.valleyCliffs],
+  room1: [ASSETS.valleyCliffs],
+  room2: [ASSETS.anubisStatue],
+  room3: [ASSETS.goldenThrone, ASSETS.chariotChest],
+  room4: [ASSETS.floralCollar, ASSETS.carterShrine, ASSETS.goldenThrone, ASSETS.anubisStatue, ASSETS.chariotChest],
+  room5: [ASSETS.gildedCoffin],
+  room6: [ASSETS.rosetta, ASSETS.deathMask],
+  debrief: [ASSETS.deathMask],
 });
 
-const STEPS = [
-  { id: 'cover', short: '🕯️ Cover', mob: 'Cover • Tomb KV62' },
-  { id: 'prologue', short: '🎬 Opening', mob: '🎬 Opening' },
-  { id: 'stage1', short: '1. Sixteen Steps', mob: '1/5 Buried Steps' },
-  { id: 'stage2', short: '2. Peephole', mob: '2/5 Candle Peephole' },
-  { id: 'stage3', short: '3. Conservation', mob: '3/5 Conservation' },
-  { id: 'stage4', short: '4. Shrines & Name', mob: '4/5 Shrines & Name' },
-  { id: 'stage5', short: '5. Field Journal', mob: '5/5 Field Journal' },
-  { id: 'epilogue', short: '🎬 Ending', mob: '🎬 Ending' },
+const ROOM_META = [
+  { id: 'room1', num: 1, title: 'The Buried Staircase' },
+  { id: 'room2', num: 2, title: 'The Broken Seal' },
+  { id: 'room3', num: 3, title: 'Sunlight Mirrors' },
+  { id: 'room4', num: 4, title: 'Conservation Crate' },
+  { id: 'room5', num: 5, title: 'Four Nested Shrines' },
+  { id: 'room6', num: 6, title: 'Cartouche Cryptex' },
 ];
 
-const KV62_PROLOGUE = [
+const PROLOGUE = [
   {
     voClip: 'kv62_pro_1',
-    credit: 'HISTORYSTEP PRESENTS • VALLEY OF THE KINGS, 4 NOV 1922',
+    credit: 'VALLEY OF THE KINGS • 4 NOVEMBER 1922',
     heading: 'A Step Under the Desert Rubble',
     img: ASSETS.valleyCliffs,
     alt: 'Limestone cliffs of the Valley of the Kings near Luxor',
-    caption: 'Valley of the Kings, Egypt • Hidden beneath ancient workmen’s huts for over three thousand years',
+    caption: 'Valley of the Kings • Hidden beneath workmen’s huts for 3,000 years',
     narration:
-      'On 4 November 1922, beneath ancient stone huts and limestone chippings, Egyptian excavators strike a single smooth step cut straight into the white desert rock.',
+      'In November 1922, water-boy Hussein Abdel Rassoul helped clear sand in the valley. Diggers struck one smooth step cut into the desert rock.',
   },
   {
     voClip: 'kv62_pro_2',
     credit: '26 NOVEMBER 1922 • “WONDERFUL THINGS”',
-    heading: 'Intact Royal Necropolis Seals',
+    heading: 'Intact Royal Seals',
     img: ASSETS.chariotChest,
-    alt: 'Painted wooden chest discovered inside Tutankhamun tomb KV62',
-    caption: 'Tomb KV62 Antechamber • Over 5,000 fragile objects requiring ten years of scientific conservation',
+    alt: 'Painted wooden chest discovered inside Tutankhamun’s tomb KV62',
+    caption: 'Tomb KV62 Antechamber • Over 5,000 finds conserved over ten years',
     narration:
-      'Sixteen steps down stands a plastered doorway stamped with intact jackal-and-captives seals! Hold up a flickering candle and discover how real archaeology preserved Tutankhamun’s tomb.',
+      'Sixteen steps down stood a sealed royal doorway. Step inside and crack six real archaeological puzzles to reach the golden mask.',
   },
 ];
 
-const KV62_EPILOGUE = [
+const EPILOGUE = [
   {
     voClip: 'kv62_end_1',
-    credit: 'FINALE SCENE 1 OF 2 • TEN YEARS OF PATIENT SCIENCE',
-    heading: 'Over 5,000 Fragile Wonders Saved',
+    credit: 'FINALE • TEN YEARS OF PATIENT SCIENCE',
+    heading: 'Over 5,000 Fragile Finds Saved',
     img: ASSETS.carterShrine,
-    alt: 'Howard Carter examining the gilded shrines inside Tomb KV62 in 1923',
-    caption: 'KV62 Laboratory (1922–1932) • Photographed, numbered, waxed, and conserved before anything was moved',
+    alt: 'Howard Carter and Egyptian specialists opening the gilded shrines inside Tomb KV62 in 1923',
+    caption: 'KV62 Lab (1922–1932) • Logged, photographed, waxed, and crated safely',
     narration:
-      'Had excavators grabbed treasures in a hurry, wood, linen, and leather would have crumbled to dust. Instead, Egyptian foremen, Howard Carter, photographer Harry Burton, and chemist Alfred Lucas worked for ten careful years!',
+      'Rushing would have turned wood, linen, and flowers into dust. Egyptian diggers, Howard Carter, Harry Burton, and Alfred Lucas took ten careful years.',
   },
   {
     voClip: 'kv62_end_2',
-    credit: 'FINALE SCENE 2 OF 2 • JOURNEY THROUGH THE DUAT',
-    heading: 'Living Image of Amun',
+    credit: 'FINALE • LIVING IMAGE OF AMUN',
+    heading: 'The 11 kg Solid Gold Mask',
     img: ASSETS.deathMask,
     alt: 'Solid gold funerary mask of Pharaoh Tutankhamun inlaid with lapis lazuli and glass',
-    caption: 'Tutankhamun’s Funerary Mask • Protecting the young pharaoh on his eternal journey into the afterlife',
+    caption: 'Tutankhamun’s Funerary Mask • Cairo Museum',
     narration:
-      'Nested inside four gilded shrines and three coffins rested the iconic gold mask—guiding teenage Pharaoh Tutankhamun safely into eternal life!',
+      'Inside four gilded shrines and three coffins lay the solid gold mask. It guarded the young pharaoh on his journey to the afterlife.',
   },
 ];
 
-const EXCAVATION_CLUES = [
-  {
-    id: 'rubble',
-    label: 'Rubble Shield Above KV62',
-    icon: '⛰️',
-    speaker: 'Reis Ahmed Gerigar • Senior Egyptian Foreman',
-    quote:
-      'See those ancient workmen’s stone huts? Centuries after Tutankhamun died in 1323 BC, builders cutting Ramesses VI’s huge tomb dumped tonnes of limestone chippings right over KV62!',
-    detailTitle: 'Hidden Beneath Ancient Workmen’s Huts',
-    detailText:
-      'While giant royal tombs higher in the cliffs were emptied by ancient robbers, rubble hid teenage Tutankhamun’s small staircase from sight.',
+const HINT_CONFIG = {
+  room1: {
+    label: 'Room 1 • Buried Staircase',
+    tier1: 'First slide the top Roof Beam left, then pull the Limestone Pillar up out of row 2.',
+    tier2: 'Move the Rubble Slab and Sandstone Block right so the Hut Wall can drop down to rows 3–4.',
+    tier3: 'Once the Hut Wall drops clear, slide the golden Step 1 block straight into the right exit gate.',
   },
-  {
-    id: 'step1',
-    label: '4 Nov 1922: First Limestone Step',
-    icon: '🪜',
-    speaker: 'Hussein Abdel Rassoul • Young Water-Carrier (1922)',
-    quote:
-      'While hollowing sand to steady heavy clay water-jars for the diggers on 4 November 1922, we struck a smooth horizontal step cut straight into the white valley rock!',
-    detailTitle: '4 November 1922 • Top Step Uncovered',
-    detailText:
-      'Clearing beneath the ancient huts revealed the top step of a sunken staircase descending straight into the bedrock of the Valley of the Kings.',
+  room2: {
+    label: 'Room 2 • Broken Seal',
+    tier1: 'Look at the bright golden outer edges — every corner piece has two carved borders facing outward.',
+    tier2: 'Align the top row first so its golden rims run along the very top edge of the frame.',
+    tier3: 'Use the fixed centre Anchor tile to match Anubis’s ears upward and his green base flat at the bottom.',
   },
-  {
-    id: 'stairs16',
-    label: 'Sixteen Descending Steps',
-    icon: '⛏️',
-    speaker: 'Howard Carter • Chief Archaeologist',
-    quote:
-      'Step by step our Egyptian excavators cleared sixteen steep rock-cut stairs until the whole blocked, plastered doorway stood exposed in the canyon shadow!',
-    detailTitle: 'Sixteen Steep Rock-Cut Stairs',
-    detailText:
-      'At the bottom of the sixteen-step flight stood a sealed wall of stones coated with ancient mud plaster.',
+  room3: {
+    label: 'Room 3 • Sunlight Mirrors',
+    tier1: 'Start at the top-middle mirror: the sun beam comes from the left and needs to go straight down.',
+    tier2: 'Route the beam down the Passage, left around the Chariots, down to the bottom row, then right to the corner.',
+    tier3: 'Flip every brass mirror once so the beam traces: top-right \\, middle /, left-middle /, bottom-left \\, bottom-right /.',
   },
-  {
-    id: 'seal',
-    label: 'Intact Jackal-and-Captives Seal',
-    icon: '🐺',
-    speaker: 'Howard Carter • Chief Archaeologist',
-    quote:
-      'My heart leapt! Stamped into the lower plaster were intact royal necropolis seals—a crouching Anubis jackal above nine bound captives—plus Tutankhamun’s royal cartouche!',
-    detailTitle: 'Royal Necropolis Seal (Jackal Above Nine Captives)',
-    detailText:
-      'Although ancient priests had resealed a small outer breach over 3,000 years ago, the intact royal seals proved the burial inside had not been stripped!',
+  room4: {
+    label: 'Room 4 • Conservation Crate',
+    tier1: 'Put the big 2×2 Golden Throne in the top-left corner and the Floral Collar upright on the ★ cushion.',
+    tier2: 'Try rotating the L-shaped Anubis statue so its long stem fills column 2 next to the Throne and Collar.',
+    tier3: 'One neat pack: Throne (0,0), Anubis (0,2), Collar (0,3 ★), Painted Chest (2,0), Chariot Axle (3,1) flat.',
   },
+  room5: {
+    label: 'Room 5 • Four Nested Shrines',
+    tier1: 'Notice which button moves only one ring — save the Outer Ring button for last!',
+    tier2: 'Align the Inner Ring first (it moves Inner + Middle), then align the Middle Ring (it moves Middle + Outer).',
+    tier3: 'From start: tap Inner Ring 1×, Middle Ring 2×, then Outer Ring 1× to lock all three N marks at 12 o’clock.',
+  },
+  room6: {
+    label: 'Room 6 • Cartouche Cryptex',
+    tier1: 'Compare AMUN-HOTEP and ANKH-ES-EN-AMUN — the glyph shared by BOTH names must mean AMUN.',
+    tier2: 'Now spot which glyph ANKH-ES-EN-AMUN shares with TUT-ANKH-ATEN (that means ANKH). The Aten sun leaves one glyph for TUT!',
+    tier3: 'Set the three drums left to right to: 🐍 Royal-Image (TUT), ☥ Loop-Cross (ANKH), and 🪶 Reed-Plume (AMUN).',
+  },
+};
+
+/* ── ROOM 1: 5×5 RUSH HOUR DATA (BFS-VERIFIED 11 MOVES) ─────────────────── */
+const R1_INIT = [
+  { id: 'stairs', label: 'STEP 1', r: 2, c: 0, dir: 'h', len: 2, target: true },
+  { id: 'b4', label: 'Beam', r: 0, c: 1, dir: 'h', len: 3 },
+  { id: 'b1', label: 'Wall', r: 1, c: 2, dir: 'v', len: 2 },
+  { id: 'b3', label: 'Pillar', r: 2, c: 3, dir: 'v', len: 2 },
+  { id: 'b6', label: 'Stone', r: 3, c: 0, dir: 'v', len: 2 },
+  { id: 'b2', label: 'Rubble', r: 3, c: 1, dir: 'h', len: 2 },
+  { id: 'b5', label: 'Sand', r: 4, c: 2, dir: 'h', len: 2 },
 ];
 
-const PEEPHOLE_SPOTS = [
-  {
-    id: 'couches',
-    label: 'Gilded Animal Couches',
-    icon: '🦁',
-    cx: 22,
-    cy: 56,
-    plate: ASSETS.anubisStatue,
-    plateCaption:
-      'Sacred Egyptian animal imagery like this gilded jackal figure guarded pharaohs on their journey into the afterlife.',
-    quote:
-      'Strange animals, statues, and gold—everywhere the glint of gold! Three tall gilded couches carved with lion heads, spotted cow horns, and hippo jaws loom out of the shadows!',
-    detail:
-      'Three ceremonial gilded beds with stretched lion, sacred cow, and hippo-creature sides stood stacked against the west wall of the Antechamber.',
-  },
-  {
-    id: 'chariots',
-    label: 'Disassembled Golden Chariots',
-    icon: '🛞',
-    cx: 48,
-    cy: 75,
-    plate: ASSETS.chariotChest,
-    plateCaption:
-      'Painted wooden chest from tomb KV62 depicting young Pharaoh Tutankhamun riding swiftly in his two-horse chariot.',
-    quote:
-      'Tucked into the south-east corner lie six dazzling chariots—their wooden wheels and gold-sheeted axles taken apart so priests could carry them down the narrow corridor!',
-    detail:
-      'Because the tomb passage was narrow, ancient funeral workers unbolted the wheels and stacked six royal parade and hunting chariots inside.',
-  },
-  {
-    id: 'throne',
-    label: 'Alabaster Cups and Golden Throne',
-    icon: '👑',
-    cx: 49,
-    cy: 35,
-    plate: ASSETS.goldenThrone,
-    plateCaption:
-      'Backrest of Tutankhamun’s gilded wooden throne from KV62 showing Queen Ankhesenamun anointing the young king’s shoulder under sunbeams.',
-    quote:
-      'Look beneath the lion couch! Translucent white alabaster lotus cups sit beside a gleaming throne inlaid with coloured glass, silver, and sheet gold!',
-    detail:
-      'Carved white calcite wishing-cups and Tutankhamun’s famous golden throne had waited untouched in the dry darkness since 1323 BC.',
-  },
-  {
-    id: 'guardians',
-    label: 'Twin Black-and-Gold Guardians',
-    icon: '🛡️',
-    cx: 80,
-    cy: 48,
-    plate: ASSETS.carterShrine,
-    plateCaption:
-      'Beyond the sealed wall guarded by the twin statues stood the giant gilded wooden shrines opened carefully by Carter’s team in 1923.',
-    quote:
-      'Facing each other like sentries stand two life-sized black-resined statues of the king wearing golden kilts and sandals—guarding a sealed wall to the Burial Chamber!',
-    detail:
-      'Two life-sized wooden ka statues holding golden maces flanked the plastered wall behind which the pharaoh’s shrines and sarcophagus lay.',
-  },
-];
+function cloneR1Blocks(src = R1_INIT) {
+  return src.map((b) => ({ ...b }));
+}
 
-const CONSERVATION_STEPS = [
-  {
-    id: 'photo',
-    order: 1,
-    title: 'Step 1: Glass-Plate Photography in Exact Position',
-    icon: '📷',
-    detail:
-      'Expedition photographer Harry Burton photographed every single object exactly where it lay before anyone lifted a wheel or sandal—creating an irreplaceable visual record.',
-  },
-  {
-    id: 'number',
-    order: 2,
-    title: 'Step 2: Number 620 Object Groups (5,000+ Items)',
-    icon: '🏷️',
-    detail:
-      'Howard Carter placed numbered reference cards beside all 620 object groups (totalling more than 5,000 individual items) and drew measured scale plans.',
-  },
-  {
-    id: 'stabilise',
-    order: 3,
-    title: 'Step 3: Stabilise Fragile Wood, Linen and Beadwork',
-    icon: '🧪',
-    detail:
-      'After 3,300 years, chariot leather had melted and bead strings had rotted to dust! Chemist Alfred Lucas gently brushed warm paraffin wax onto fragile wood and beads so nothing crumbled.',
-  },
-  {
-    id: 'crate',
-    order: 4,
-    title: 'Step 4: Padded Crating Across Ten Patient Years (1922–1932)',
-    icon: '📦',
-    detail:
-      'Wrapped in cotton and packed into custom wooden crates, treasures rode narrow-gauge rails to Nile River barges bound for the Egyptian Museum in Cairo.',
-  },
-];
-
-const NESTED_LAYERS = [
-  {
-    depth: 0,
-    name: 'Layer 1: Four Giant Gilded Wooden Shrines',
-    icon: '⛩️',
-    summary:
-      'Filling almost the entire Burial Chamber like giant Russian dolls stood four nested oak-and-cedar shrines covered in gleaming gold leaf, sealed with knotted cord!',
-  },
-  {
-    depth: 1,
-    name: 'Layer 2: Carved Red Quartzite Stone Sarcophagus',
-    icon: '🪨',
-    summary:
-      'Inside the fourth golden shrine rested a rectangular yellow-red quartzite stone sarcophagus with four winged protective goddesses carved into its corners.',
-  },
-  {
-    depth: 2,
-    name: 'Layer 3: Outer and Middle Gilded Wooden Coffins',
-    icon: '⚰️',
-    summary:
-      'Lifting the heavy granite lid revealed two human-shaped (anthropoid) wooden coffins covered in gold sheet and inlaid with blue and turquoise glass.',
-  },
-  {
-    depth: 3,
-    name: 'Layer 4: 110 kg Solid Gold Innermost Coffin',
-    icon: '✨',
-    summary:
-      'Inside the second wooden coffin lay a breathtaking third coffin—hammered not from gilded wood, but from 110.4 kilograms of pure solid gold!',
-  },
-  {
-    depth: 4,
-    name: 'Layer 5: 11 kg Solid Gold and Lapis Lazuli Mask',
-    icon: '👑',
-    summary:
-      'Resting directly over the young pharaoh’s bandaged head and shoulders shone the iconic 11-kilogram solid gold funerary mask crowned with the vulture and cobra of Upper and Lower Egypt!',
-  },
-];
-
-const CARTOUCHE_PUZZLES = [
-  {
-    id: 'throne_name',
-    ringTitle: 'Cartouche 1 • Throne Name: Neb-kheperu-re',
-    glyphs: '☀️ (Ra Sun Disc) + 🪲 (Kheperu Scarab) + 🧺 (Neb Lord Basket)',
-    options: [
-      { id: 'lord_ra', label: '“Lord of the Forms of Ra” in a royal rope ring', correct: true },
-      { id: 'tax_grain', label: '“Collector of Five Hundred Sacks of Barley and Wheat”', correct: false },
-    ],
-    explain:
-      'Decoded! The oval rope ring (cartouche) protected the king’s sacred throne name Nebkheperure—stamped onto KV62’s doorway seals!',
-  },
-  {
-    id: 'birth_name',
-    ringTitle: 'Cartouche 2 • Birth Name: Tut-ankh-amun',
-    glyphs: '🥖🐦 (Tut Image) + ☥ (Ankh Life) + 🪶 (God Amun)',
-    options: [
-      { id: 'cleopatra', label: '“Ruler of the Great Lighthouse of Alexandria Harbour”', correct: false },
-      { id: 'living_amun', label: '“Living Image of Amun” (chief Egyptian god)', correct: true },
-    ],
-    explain:
-      'Decoded! Born Tutankhaten, the boy-pharaoh changed his name to Tutankhamun—“Living Image of Amun”—when he restored Egypt’s traditional temples.',
-  },
-];
-
-const JOURNAL_QUESTIONS = [
-  {
-    id: 'jq1',
-    question: '1. Why did young Tutankhamun’s tomb (KV62) survive nearly intact when giant pharaohs’ tombs were robbed in ancient times?',
-    options: [
-      {
-        id: 'a',
-        label: 'Rubble and later workmen’s stone huts buried KV62’s sixteen steps out of sight.',
-        correct: true,
-      },
-      {
-        id: 'b',
-        label: 'KV62 was built inside a hidden room near the top of the Great Pyramid at Giza with a moat.',
-        correct: false,
-      },
-    ],
-    feedback:
-      'Spot-on! Forgotten beneath tonnes of valley chippings and huts, KV62 escaped the major tomb robberies of late New Kingdom Egypt.',
-  },
-  {
-    id: 'jq2',
-    question: '2. On 26 November 1922, what proved to Howard Carter and his Egyptian team that royal burials still lay beyond the Antechamber?',
-    options: [
-      {
-        id: 'a',
-        label: 'A rolled papyrus treasure map nailed above the Antechamber doorway by priests.',
-        correct: false,
-      },
-      {
-        id: 'b',
-        label: 'Intact royal jackal seals and twin guardian statues flanking a sealed wall.',
-        correct: true,
-      },
-    ],
-    feedback:
-      'Confirmed! Between the two black-and-gold guardian statues stood the sealed entrance to the Burial Chamber and its four golden shrines.',
-  },
-  {
-    id: 'jq3',
-    question: '3. Why did Carter, Burton, Lucas, and Egyptian specialists spend TEN years (1922–1932) clearing KV62 instead of rushing?',
-    options: [
-      {
-        id: 'a',
-        label: 'Fragile wood, linen, and beads needed photos, numbers, and wax so nothing crumbled.',
-        correct: true,
-      },
-      {
-        id: 'b',
-        label: 'Howard Carter’s expedition only unlocked the desert valley gate for one afternoon each year.',
-        correct: false,
-      },
-    ],
-    feedback:
-      'Brilliant archaeological ethics! Rushing destroys historical context forever; patient conservation saved over 5,000 objects for the world.',
-  },
-  {
-    id: 'jq4',
-    question: '4. What protected Tutankhamun’s mummy at the heart of the Burial Chamber?',
-    options: [
-      {
-        id: 'a',
-        label: 'A single woven reed mat laid straight onto the bare white limestone chamber floor.',
-        correct: false,
-      },
-      {
-        id: 'b',
-        label: 'Four gold shrines, a stone sarcophagus, three coffins, and a solid gold mask.',
-        correct: true,
-      },
-    ],
-    feedback:
-      'Verified! Eight nested sacred layers surrounded the teenage pharaoh to guide and protect him in the Field of Reeds.',
-  },
-];
-
-function createSoundAndSpeechController() {
-  let audioCtx = null;
-  let muted = false;
-
-  function ensureAudio() {
-    if (muted || typeof window === 'undefined') return null;
-    if (!audioCtx) {
-      const Ctx = window.AudioContext || window.webkitAudioContext;
-      if (Ctx) audioCtx = new Ctx();
+function canMoveR1(blocks, id, delta) {
+  const b = blocks.find((x) => x.id === id);
+  if (!b) return false;
+  const nr = b.r + (b.dir === 'v' ? delta : 0);
+  const nc = b.c + (b.dir === 'h' ? delta : 0);
+  const occ = new Set();
+  for (const other of blocks) {
+    if (other.id === id) continue;
+    for (let i = 0; i < other.len; i += 1) {
+      occ.add(`${other.r + (other.dir === 'v' ? i : 0)},${other.c + (other.dir === 'h' ? i : 0)}`);
     }
-    if (audioCtx && audioCtx.state === 'suspended') {
-      audioCtx.resume().catch(() => {});
+  }
+  for (let i = 0; i < b.len; i += 1) {
+    const cr = nr + (b.dir === 'v' ? i : 0);
+    const cc = nc + (b.dir === 'h' ? i : 0);
+    if (cr < 0 || cr >= 5 || cc < 0 || cc >= 5) return false;
+    if (occ.has(`${cr},${cc}`)) return false;
+  }
+  return true;
+}
+
+/* ── ROOM 2: 3×3 SHATTERED SEAL ROTATIONS ───────────────────────────────── */
+const R2_INIT_ROTS = [90, 180, 270, 270, 0, 90, 180, 90, 270];
+
+/* ── ROOM 3: 5×4 MIRROR & SUNLIGHT BEAM (VERIFIED UNIQUE) ───────────────── */
+const R3_ROWS = 4;
+const R3_COLS = 5;
+const R3_WALLS = new Set(['0,3', '0,4', '1,0', '1,1', '1,3', '2,0', '3,0']);
+const R3_OBSTACLES = { '2,3': 'Chariots' };
+const R3_LABELS = {
+  '0,1': 'Stairs',
+  '1,2': 'Passage',
+  '2,4': 'Twin Guardians',
+  '3,2': 'Throne Room',
+  '3,3': 'Antechamber',
+};
+const R3_MIRROR_COORDS = [
+  { id: 'm1', r: 0, c: 2, start: '/' },
+  { id: 'm2', r: 2, c: 2, start: '\\' },
+  { id: 'm3', r: 2, c: 1, start: '\\' },
+  { id: 'm4', r: 3, c: 1, start: '/' },
+  { id: 'm5', r: 3, c: 4, start: '\\' },
+];
+const R3_INIT_MIRRORS = Object.fromEntries(R3_MIRROR_COORDS.map((m) => [m.id, m.start]));
+
+function traceMirrorBeam(mirrorsState) {
+  const byCoord = new Map();
+  R3_MIRROR_COORDS.forEach((m) => {
+    byCoord.set(`${m.r},${m.c}`, { id: m.id, angle: mirrorsState[m.id] || m.start });
+  });
+  const reflect = (dir, angle) =>
+    angle === '/'
+      ? { e: 'n', n: 'e', w: 's', s: 'w' }[dir]
+      : { e: 's', s: 'e', w: 'n', n: 'w' }[dir];
+  const opp = { e: 'w', w: 'e', n: 's', s: 'n' };
+  const delta = { e: [0, 1], w: [0, -1], n: [-1, 0], s: [1, 0] };
+
+  const segs = new Map();
+  const addSeg = (r, c, side) => {
+    const k = `${r},${c}`;
+    if (!segs.has(k)) segs.set(k, new Set());
+    segs.get(k).add(side);
+  };
+  const hitMirrors = new Set();
+
+  let r = 0;
+  let c = 0;
+  let dir = 'e';
+  let hitTarget = false;
+  const visited = new Set();
+
+  for (let step = 0; step < 30; step += 1) {
+    const vk = `${r},${c}:${dir}`;
+    if (visited.has(vk)) break;
+    visited.add(vk);
+
+    if (r === 1 && c === 4) {
+      hitTarget = true;
+      break;
     }
-    return audioCtx;
+
+    const [dr, dc] = delta[dir];
+    const nr = r + dr;
+    const nc = c + dc;
+    if (nr < 0 || nr >= R3_ROWS || nc < 0 || nc >= R3_COLS) break;
+    const nk = `${nr},${nc}`;
+    if (R3_WALLS.has(nk) || R3_OBSTACLES[nk]) break;
+
+    addSeg(r, c, dir);
+    addSeg(nr, nc, opp[dir]);
+    r = nr;
+    c = nc;
+
+    const mir = byCoord.get(nk);
+    if (mir) {
+      hitMirrors.add(mir.id);
+      dir = reflect(dir, mir.angle);
+    }
   }
 
-  function tone(freqStart, freqEnd, dur = 0.08, type = 'triangle', gainVal = 0.08, delay = 0) {
-    const ctx = ensureAudio();
-    if (!ctx) return;
+  return { segs, hitMirrors, hitTarget };
+}
+
+/* ── ROOM 4: 4×4 CONSERVATION CRATE (5 SHAPES = 16 CELLS) ───────────────── */
+const R4_PIECES = [
+  {
+    id: 'throne',
+    name: 'Golden Throne',
+    sub: '2×2 • Solid wood',
+    color: '#d97706',
+    img: ASSETS.goldenThrone,
+    base: [[0, 0], [0, 1], [1, 0], [1, 1]],
+    initRot: 0,
+  },
+  {
+    id: 'anubis',
+    name: 'Anubis Guardian',
+    sub: 'L-shape (4) • Shrine',
+    color: '#0f766e',
+    img: ASSETS.anubisStatue,
+    base: [[0, 0], [1, 0], [2, 0], [2, 1]],
+    initRot: 1,
+  },
+  {
+    id: 'chest',
+    name: 'Painted Chest',
+    sub: 'Corner (3) • Painted',
+    color: '#7c3aed',
+    img: ASSETS.chariotChest,
+    base: [[0, 0], [0, 1], [1, 0]],
+    initRot: 2,
+  },
+  {
+    id: 'axle',
+    name: 'Chariot Axle',
+    sub: 'Bar (3) • Dismantled',
+    color: '#2563eb',
+    img: ASSETS.carterShrine,
+    base: [[0, 0], [0, 1], [0, 2]],
+    initRot: 1,
+  },
+  {
+    id: 'collar',
+    name: 'Floral Collar',
+    sub: 'Fragile (2) • Put on ★',
+    color: '#db2777',
+    img: ASSETS.floralCollar,
+    base: [[0, 0], [1, 0]],
+    initRot: 1,
+    fragile: true,
+  },
+];
+
+function rotateShape(base, rot) {
+  let pts = base.map(([r, c]) => [r, c]);
+  const times = ((rot % 4) + 4) % 4;
+  for (let i = 0; i < times; i += 1) {
+    pts = pts.map(([r, c]) => [c, -r]);
+  }
+  const minR = Math.min(...pts.map((p) => p[0]));
+  const minC = Math.min(...pts.map((p) => p[1]));
+  return pts.map(([r, c]) => [r - minR, c - minC]);
+}
+
+function buildR4Occupancy(placedMap, ignoreId = null) {
+  const occ = new Map();
+  for (const p of R4_PIECES) {
+    if (p.id === ignoreId) continue;
+    const entry = placedMap[p.id];
+    if (!entry) continue;
+    const pts = rotateShape(p.base, entry.rot);
+    for (const [dr, dc] of pts) {
+      occ.set(`${entry.r + dr},${entry.c + dc}`, p.id);
+    }
+  }
+  return occ;
+}
+
+function canPlaceR4(pieceId, rot, anchorR, anchorC, placedMap) {
+  const p = R4_PIECES.find((x) => x.id === pieceId);
+  if (!p) return false;
+  const occ = buildR4Occupancy(placedMap, pieceId);
+  const pts = rotateShape(p.base, rot);
+  for (const [dr, dc] of pts) {
+    const r = anchorR + dr;
+    const c = anchorC + dc;
+    if (r < 0 || r >= 4 || c < 0 || c >= 4) return false;
+    if (occ.has(`${r},${c}`)) return false;
+  }
+  return true;
+}
+
+function checkR4Win(placedMap) {
+  const placedCount = Object.keys(placedMap).filter((k) => Boolean(placedMap[k])).length;
+  if (placedCount < R4_PIECES.length) return { solved: false, almost: false };
+  const occ = buildR4Occupancy(placedMap);
+  if (occ.size !== 16) return { solved: false, almost: false };
+  if (occ.get('0,3') !== 'collar') return { solved: false, almost: true };
+  return { solved: true, almost: false };
+}
+
+/* ── ROOM 5: COUPLED CONCENTRIC SHRINE DIALS ────────────────────────────── */
+const R5_INIT = { outer: 1, middle: 1, inner: 3 };
+
+/* ── ROOM 6: COMPARATIVE CIPHER + 3-DRUM CRYPTEX ────────────────────────── */
+const R6_GLYPHS = [
+  { id: 'tut', emoji: '🐍', name: 'Royal-Image' },
+  { id: 'ankh', emoji: '☥', name: 'Loop-Cross' },
+  { id: 'amun', emoji: '🪶', name: 'Reed-Plume' },
+  { id: 'aten', emoji: '☀', name: 'Sun-Disc' },
+  { id: 'hotep', emoji: '🏺', name: 'Offering-Mat' },
+  { id: 'esen', emoji: '👁', name: 'Sacred-Eye' },
+];
+const R6_INIT_DRUMS = [4, 3, 5]; // Offering-Mat, Sun-Disc, Sacred-Eye
+const R6_TARGET_DRUMS = [0, 1, 2]; // tut (🐍), ankh (☥), amun (🪶)
+
+function createSubtleSfx() {
+  let ctx = null;
+  let muted = false;
+
+  function playTone(from, to, dur = 0.08, type = 'sine', vol = 0.06, delay = 0) {
+    if (muted || typeof window === 'undefined') return;
     try {
+      if (!ctx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (AC) ctx = new AC();
+      }
+      if (!ctx) return;
+      if (ctx.state === 'suspended') ctx.resume().catch(() => {});
       const now = ctx.currentTime + delay;
       const osc = ctx.createOscillator();
       const gain = ctx.createGain();
       osc.type = type;
-      osc.frequency.setValueAtTime(freqStart, now);
-      if (freqEnd !== freqStart) {
-        osc.frequency.exponentialRampToValueAtTime(Math.max(30, freqEnd), now + dur);
-      }
-      gain.gain.setValueAtTime(gainVal, now);
+      osc.frequency.setValueAtTime(from, now);
+      if (to !== from) osc.frequency.exponentialRampToValueAtTime(Math.max(40, to), now + dur);
+      gain.gain.setValueAtTime(vol, now);
       gain.gain.exponentialRampToValueAtTime(0.001, now + dur);
       osc.connect(gain);
       gain.connect(ctx.destination);
@@ -423,1437 +415,1565 @@ function createSoundAndSpeechController() {
     } catch (_) {}
   }
 
-  function speak(_text, forceUnmute = false) {
-    if (forceUnmute && muted) muted = false;
-  }
-
-  function stopSpeech() {
-    // Browser Web Speech TTS is disabled platform-wide; Studio MP3 audio is handled by cinemaVoice.
-  }
-
   return {
     get muted() {
       return muted;
     },
-    toggleMute(currentText = '') {
+    toggleMute() {
       muted = !muted;
-      if (muted) stopSpeech();
-      else {
-        tone(520, 740, 0.08, 'sine', 0.07);
-        if (currentText) speak(currentText);
-      }
+      if (!muted) playTone(520, 680, 0.07);
       return muted;
     },
-    click() {
-      tone(460, 620, 0.045, 'sine', 0.06);
+    click: () => playTone(460, 580, 0.045, 'sine', 0.045),
+    slide: () => playTone(210, 180, 0.06, 'triangle', 0.055),
+    snap: () => playTone(560, 740, 0.06, 'triangle', 0.055),
+    ok: () => {
+      playTone(523.25, 659.25, 0.09, 'triangle', 0.08, 0);
+      playTone(659.25, 987.77, 0.14, 'triangle', 0.09, 0.08);
     },
-    shimmer() {
-      tone(660, 990, 0.11, 'sine', 0.07);
-    },
-    success() {
-      tone(523.25, 659.25, 0.09, 'triangle', 0.1, 0);
-      tone(659.25, 987.77, 0.15, 'triangle', 0.11, 0.08);
-    },
-    warn() {
-      tone(210, 145, 0.16, 'sawtooth', 0.08);
-    },
-    speak,
-    stopSpeech,
-    destroy() {
-      stopSpeech();
-      if (audioCtx) {
+    warn: () => playTone(210, 155, 0.14, 'triangle', 0.06),
+    destroy: () => {
+      if (ctx) {
         try {
-          audioCtx.close();
+          ctx.close();
         } catch (_) {}
-        audioCtx = null;
+        ctx = null;
       }
     },
   };
 }
 
-function normalizeMountOpts(opts = {}, legacyCtx = {}) {
-  const merged = {
-    ...(opts && typeof opts === 'object' ? opts : {}),
-    ...(legacyCtx && typeof legacyCtx === 'object' ? legacyCtx : {}),
+export function mountKs2TutankhamunLab(stageEl, options = {}) {
+  const { embeddedInArcade = false } = options;
+  const qs = typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : new URLSearchParams();
+  const previewAll = ['1', 'true', 'all'].includes((qs.get('preview') || qs.get('unlock') || '').toLowerCase());
+  const rawRoom = (qs.get('room') || '').toLowerCase();
+  const roomMap = {
+    '1': 'room1', room1: 'room1',
+    '2': 'room2', room2: 'room2',
+    '3': 'room3', room3: 'room3',
+    '4': 'room4', room4: 'room4',
+    '5': 'room5', room5: 'room5',
+    '6': 'room6', room6: 'room6',
+    debrief: 'debrief',
+    cover: 'cover',
   };
-  return {
-    preferFullscreen: Boolean(merged.preferFullscreen ?? merged.autoFullscreen ?? false),
-    onClose: merged.onClose || merged.onCloseModal || null,
-    onToggleWindowMode: merged.onToggleWindowMode || merged.onFullscreenChange || null,
-  };
-}
+  const requestedRoom = roomMap[rawRoom] || '';
 
-export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
-  if (!container) return () => {};
-
-  const mountCfg = normalizeMountOpts(opts, legacyCtx);
-  const sound = createSoundAndSpeechController();
+  const sfx = createSubtleSfx();
   const cinemaVoice = createEscapeCinemaVoicePlayer();
-  const persistence = createSessionPersistence(SESSION_KEY);
+  const persist = createSessionPersistence(SESSION_KEY);
+  const saved = persist.load() || {};
+
+  const initR4Rots = () => Object.fromEntries(R4_PIECES.map((p) => [p.id, p.initRot]));
+
+  const initialStep = requestedRoom || (previewAll ? 'room1' : (saved.step || 'cover'));
+
+  const state = {
+    step: initialStep,
+    cinemaIdx: 0,
+    clueOpen: false,
+    clueNudged: false,
+
+    // Room 1: Rush Hour
+    r1Blocks: Array.isArray(saved.r1Blocks) && saved.r1Blocks.length === R1_INIT.length
+      ? saved.r1Blocks.map((b) => ({ ...b }))
+      : cloneR1Blocks(),
+    r1Selected: saved.r1Selected || 'b4',
+    r1Moves: Number(saved.r1Moves) || 0,
+    r1Solved: Boolean(saved.r1Solved),
+
+    // Room 2: Shattered Seal 3×3
+    r2Rots: Array.isArray(saved.r2Rots) && saved.r2Rots.length === 9 ? [...saved.r2Rots] : [...R2_INIT_ROTS],
+    r2Solved: Boolean(saved.r2Solved),
+
+    // Room 3: Sunlight Mirrors
+    r3Mirrors: saved.r3Mirrors && typeof saved.r3Mirrors === 'object'
+      ? { ...R3_INIT_MIRRORS, ...saved.r3Mirrors }
+      : { ...R3_INIT_MIRRORS },
+    r3Solved: Boolean(saved.r3Solved),
+
+    // Room 4: Conservation Crate
+    r4Placed: saved.r4Placed && typeof saved.r4Placed === 'object' ? { ...saved.r4Placed } : {},
+    r4Rots: saved.r4Rots && typeof saved.r4Rots === 'object' ? { ...initR4Rots(), ...saved.r4Rots } : initR4Rots(),
+    r4Selected: saved.r4Selected !== undefined ? saved.r4Selected : 'throne',
+    r4Hover: null,
+    r4Solved: Boolean(saved.r4Solved),
+
+    // Room 5: Coupled Concentric Shrine Dials
+    r5Dials: saved.r5Dials && typeof saved.r5Dials === 'object'
+      ? { outer: Number(saved.r5Dials.outer) || 0, middle: Number(saved.r5Dials.middle) || 0, inner: Number(saved.r5Dials.inner) || 0 }
+      : { ...R5_INIT },
+    r5Solved: Boolean(saved.r5Solved),
+
+    // Room 6: Cartouche Cryptex
+    r6Drums: Array.isArray(saved.r6Drums) && saved.r6Drums.length === 3 ? [...saved.r6Drums] : [...R6_INIT_DRUMS],
+    r6Solved: Boolean(saved.r6Solved),
+
+    // Debrief
+    debriefSubmitted: Boolean(saved.debriefSubmitted),
+    debriefChoice: saved.debriefChoice || '',
+    debriefResponse: saved.debriefResponse || '',
+    debriefChecks: Array.isArray(saved.debriefChecks) ? saved.debriefChecks : [false, false],
+    scoreAwarded: Boolean(saved.scoreAwarded),
+  };
 
   let shellEl = null;
   let unmounted = false;
-  let resetArmTimer = null;
-  let torchRafId = 0;
 
-  const scrollLock = createScrollLockManager(() => shellEl);
+  const hintCtrl = createThreeTierHintController({
+    stages: HINT_CONFIG,
+    waitGateSeconds: 30,
+    onUpdate: () => {
+      if (state.clueOpen) updateClueSlotOnly();
+    },
+  });
 
-  const state = {
-    step: 'cover',
-    isFullscreen: mountCfg.preferFullscreen,
-    resetArmed: false,
-    score: 0,
-    speakerIcon: '🕯️',
-    speakerName: 'Howard Carter • Valley of the Kings (November 1922)',
-    speechText:
-      '4 November 1922! Beneath ancient workmen’s huts in the Valley of the Kings, our Egyptian team has just uncovered a sunken limestone step.',
-
-    // Stage 1: Sixteen Steps & Seal
-    stepsCluesFound: new Set(),
-    activeStepClue: 'rubble',
-
-    // Stage 2: Candlelight Peephole
-    peepholeFound: new Set(),
-    activePeepholeId: 'couches',
-    torchX: 48,
-    torchY: 52,
-
-    // Stage 3: Conservation Bench (ordered sequence 1..4)
-    conservedCount: 0,
-    wrongConservationId: '',
-
-    // Stage 4: Nested Shrines & Cartouche Decoder
-    maxLayerOpened: 0,
-    activeLayerDepth: 0,
-    solvedCartouches: new Set(),
-    wrongCartoucheOpt: '',
-
-    // Stage 5: Field Journal
-    journalAnswers: {},
-    journalCredited: new Set(),
-    journalHadWrong: new Set(),
-  };
-
-  function hydrate() {
-    const saved = persistence.load();
-    if (!saved || typeof saved !== 'object') return;
-    if (STEPS.some((s) => s.id === saved.step)) state.step = saved.step;
-    if (typeof saved.score === 'number') state.score = saved.score;
-    if (Array.isArray(saved.stepsCluesFound)) state.stepsCluesFound = new Set(saved.stepsCluesFound);
-    if (typeof saved.activeStepClue === 'string') state.activeStepClue = saved.activeStepClue;
-    if (Array.isArray(saved.peepholeFound)) state.peepholeFound = new Set(saved.peepholeFound);
-    if (typeof saved.activePeepholeId === 'string') state.activePeepholeId = saved.activePeepholeId;
-    if (typeof saved.conservedCount === 'number') state.conservedCount = saved.conservedCount;
-    if (typeof saved.maxLayerOpened === 'number') state.maxLayerOpened = saved.maxLayerOpened;
-    if (typeof saved.activeLayerDepth === 'number') state.activeLayerDepth = saved.activeLayerDepth;
-    if (Array.isArray(saved.solvedCartouches)) state.solvedCartouches = new Set(saved.solvedCartouches);
-    if (saved.journalAnswers && typeof saved.journalAnswers === 'object') {
-      state.journalAnswers = saved.journalAnswers;
-    }
-    if (Array.isArray(saved.journalCredited)) state.journalCredited = new Set(saved.journalCredited);
-    if (Array.isArray(saved.journalHadWrong)) state.journalHadWrong = new Set(saved.journalHadWrong);
-  }
-
-  function save() {
-    persistence.save({
-      step: state.step,
-      score: state.score,
-      stepsCluesFound: [...state.stepsCluesFound],
-      activeStepClue: state.activeStepClue,
-      peepholeFound: [...state.peepholeFound],
-      activePeepholeId: state.activePeepholeId,
-      conservedCount: state.conservedCount,
-      maxLayerOpened: state.maxLayerOpened,
-      activeLayerDepth: state.activeLayerDepth,
-      solvedCartouches: [...state.solvedCartouches],
-      journalAnswers: state.journalAnswers,
-      journalCredited: [...state.journalCredited],
-      journalHadWrong: [...state.journalHadWrong],
+  if (saved.hints && typeof saved.hints === 'object') {
+    Object.keys(HINT_CONFIG).forEach((sid) => {
+      if (saved.hints[sid]) hintCtrl.restoreStage(sid, saved.hints[sid]);
     });
   }
 
-  hydrate();
-
-  const fsSync = bindNativeFullscreenSync({
-    getShellEl: () => shellEl,
-    onExternalExit: () => {
-      if (state.isFullscreen) {
-        state.isFullscreen = false;
-        mountCfg.onToggleWindowMode?.(false);
-        render(false);
+  const cooldown = createDiagnosticCooldown({
+    cooldownSeconds: 5,
+    onTick: () => updateCooldownSlotOnly(),
+    onReady: () => {
+      updateCooldownSlotOnly();
+      if (shellEl && state.step === 'room6') {
+        const btn = shellEl.querySelector('#kv62-r6-submit');
+        if (btn && !state.r6Solved) btn.disabled = false;
       }
     },
   });
 
-  function addScore(pts) {
-    state.score += pts;
-    saveArcadePersonalBest(UNIT_ID, LAB_ID, 'all', state.score);
+  function saveState() {
+    const hintsSnap = {};
+    Object.keys(HINT_CONFIG).forEach((sid) => {
+      const hs = hintCtrl.getStageState(sid);
+      hintsSnap[sid] = {
+        label: hs.label,
+        startedAt: hs.startedAt,
+        lastRevealAt: hs.lastRevealAt,
+        wrongAttempts: hs.wrongAttempts,
+        revealedTier: hs.revealedTier,
+        completed: hs.completed,
+        completionMode: hs.completionMode,
+        misconceptions: hs.misconceptions,
+      };
+    });
+    persist.save({
+      step: state.step,
+      r1Blocks: state.r1Blocks,
+      r1Selected: state.r1Selected,
+      r1Moves: state.r1Moves,
+      r1Solved: state.r1Solved,
+      r2Rots: state.r2Rots,
+      r2Solved: state.r2Solved,
+      r3Mirrors: state.r3Mirrors,
+      r3Solved: state.r3Solved,
+      r4Placed: state.r4Placed,
+      r4Rots: state.r4Rots,
+      r4Selected: state.r4Selected,
+      r4Solved: state.r4Solved,
+      r5Dials: state.r5Dials,
+      r5Solved: state.r5Solved,
+      r6Drums: state.r6Drums,
+      r6Solved: state.r6Solved,
+      debriefSubmitted: state.debriefSubmitted,
+      debriefChoice: state.debriefChoice,
+      debriefResponse: state.debriefResponse,
+      debriefChecks: state.debriefChecks,
+      scoreAwarded: state.scoreAwarded,
+      hints: hintsSnap,
+    });
   }
 
-  function say(icon, speaker, quote, autoRead = false) {
-    state.speakerIcon = icon;
-    state.speakerName = speaker;
-    state.speechText = quote;
-    if (autoRead) {
-      cinemaVoice.stop();
-      sound.speak(quote);
-    }
-  }
-
-  function isStageComplete(stepId) {
-    if (stepId === 'stage1') return state.stepsCluesFound.size >= 4;
-    if (stepId === 'stage2') return state.peepholeFound.size >= 4;
-    if (stepId === 'stage3') return state.conservedCount >= CONSERVATION_STEPS.length;
-    if (stepId === 'stage4') return state.maxLayerOpened >= 4 && state.solvedCartouches.size >= 2;
-    if (stepId === 'stage5') {
-      return JOURNAL_QUESTIONS.every((q) => {
-        const picked = state.journalAnswers[q.id];
-        const opt = q.options.find((o) => o.id === picked);
-        return Boolean(opt?.correct);
-      });
-    }
+  function isRoomSolved(roomId) {
+    if (roomId === 'room1') return state.r1Solved;
+    if (roomId === 'room2') return state.r2Solved;
+    if (roomId === 'room3') return state.r3Solved;
+    if (roomId === 'room4') return state.r4Solved;
+    if (roomId === 'room5') return state.r5Solved;
+    if (roomId === 'room6') return state.r6Solved;
     return false;
   }
 
-  function renderTaskCalloutHTML(stepId, instructionText, nextStepId, nextLabel) {
-    if (isStageComplete(stepId)) {
+  function currentBarLabel() {
+    if (state.step === 'cover') return 'Tomb KV62 • 6 Puzzles';
+    if (state.step === 'prologue') return 'Opening Story';
+    if (state.step === 'epilogue') return 'Ending Story';
+    if (state.step === 'debrief') return 'Field Report';
+    const meta = ROOM_META.find((r) => r.id === state.step);
+    return meta ? `Room ${meta.num} of 6 • ${meta.title}` : 'Tomb KV62 • 6 Puzzles';
+  }
+
+  function renderBarHTML() {
+    return `
+      <header class="kv62-bar" role="navigation" aria-label="Tomb KV62 progress and reading options">
+        <div class="kv62-progress-group">
+          <div class="kv62-dots" role="group" aria-label="Room progress">
+            ${ROOM_META.map((r) => {
+              const done = isRoomSolved(r.id);
+              const cur = state.step === r.id;
+              const unlocked = previewAll || r.num === 1 || isRoomSolved(ROOM_META[r.num - 2].id) || done || cur;
+              return `<button type="button"
+                              class="kv62-dot ${cur ? 'is-current' : ''} ${done ? 'is-done' : ''}"
+                              data-kv62-go="${r.id}"
+                              ${unlocked ? '' : 'disabled'}
+                              aria-label="Room ${r.num}: ${r.title}${done ? ' (completed)' : cur ? ' (current)' : unlocked ? ' (unlocked)' : ' (locked)'}"
+                              title="Room ${r.num}: ${r.title}">${done ? '✓' : r.num}</button>`;
+            }).join('')}
+            ${
+              previewAll
+                ? `<button type="button"
+                           class="kv62-dot ${state.step === 'debrief' ? 'is-current' : ''}"
+                           data-kv62-go="debrief"
+                           title="Field Report"
+                           aria-label="Field Report"
+                           style="width:auto;padding:0 8px;">Report</button>`
+                : ''
+            }
+          </div>
+          <span class="kv62-bar-label">${currentBarLabel()}</span>
+        </div>
+
+        <div class="kv62-bar-controls">
+          ${renderEscapeA11yToolbarHTML({ showTimerToggle: false })}
+          <button type="button" class="kv62-icon-btn" id="kv62-sound-btn" aria-pressed="${!sfx.muted}" title="Toggle sound">
+            <span>${sfx.muted ? '🔇' : '🔊'}</span>
+            <span>${sfx.muted ? 'Muted' : 'Sound'}</span>
+          </button>
+          <button type="button" class="kv62-icon-btn" id="kv62-restart-btn" title="Restart from the beginning" aria-label="Restart escape room">
+            ↺
+          </button>
+        </div>
+      </header>
+    `;
+  }
+
+  function renderClueInnerHTML() {
+    if (!HINT_CONFIG[state.step] || isRoomSolved(state.step)) return '';
+    if (!state.clueOpen) {
       return `
-        <div class="ks2lab-unlock-ready">
-          <span>✅ <strong>Stage Complete!</strong> You unlocked the next chamber of KV62.</span>
-          ${
-            nextStepId
-              ? `<button type="button" class="ks2lab-unlock-btn" data-step-go="${nextStepId}">${nextLabel} →</button>`
-              : ''
-          }
+        <div class="kv62-clue-drawer">
+          <button type="button" class="kv62-clue-toggle ${state.clueNudged ? 'is-nudged' : ''}" data-kv62-toggle-clue="1">
+            💡 Need a clue?
+          </button>
         </div>
       `;
     }
-    return `<div class="ks2lab-task-callout">🎯 <strong>Your Task:</strong> ${instructionText}</div>`;
+    const cfg = HINT_CONFIG[state.step];
+    return `
+      <div class="kv62-clue-drawer">
+        <button type="button" class="kv62-clue-toggle" data-kv62-toggle-clue="1">Hide clue</button>
+        ${renderThreeTierHintPanelHTML({
+          stageId: state.step,
+          npcName: 'Dr Nadia El-Sayed',
+          npcRole: 'Egyptology Guide',
+          stageState: hintCtrl.getStageState(state.step),
+          tiers: { tier1: cfg.tier1, tier2: cfg.tier2, tier3: cfg.tier3 },
+          guidedActionLabel: 'Guided Solve & Unlock Next Room',
+          guidedBypassAttr: 'data-hh-guided-unlock',
+        })}
+      </div>
+    `;
+  }
+
+  function updateClueSlotOnly() {
+    if (unmounted || !shellEl) return;
+    const slot = shellEl.querySelector('#kv62-clue-slot');
+    if (slot) slot.innerHTML = renderClueInnerHTML();
+  }
+
+  function updateCooldownSlotOnly() {
+    if (unmounted || !shellEl) return;
+    const slot = shellEl.querySelector('#kv62-cooldown-slot');
+    if (slot) {
+      slot.innerHTML = renderDiagnosticCooldownHTML({
+        remainingSec: cooldown.getRemainingSeconds(),
+        feedbackMessage: cooldown.getFeedback(),
+        heading: 'Pause & Check the Evidence',
+      });
+    }
   }
 
   function goToStep(nextStep) {
-    if (!STEPS.some((s) => s.id === nextStep)) return;
+    if (unmounted) return;
     cinemaVoice.stop();
-    sound.stopSpeech();
+    stopEscapeReadAloud();
+    cooldown.reset();
     state.step = nextStep;
-    state.resetArmed = false;
-
-    if (nextStep === 'prologue' || nextStep === 'epilogue') {
-      const idx = state.cinemaIdx || 0;
-      save();
-      render(true);
-      cinemaVoice.play(`${nextStep === 'epilogue' ? 'kv62_end' : 'kv62_pro'}_${idx + 1}`);
-      return;
-    }
-
-    if (nextStep === 'cover') {
-      say(
-        '🕯️',
-        'Howard Carter • Valley of the Kings (November 1922)',
-        'Step into the sun-baked Valley of the Kings! Press Enter Valley Dig below to uncover sixteen buried limestone steps.',
-      );
-    } else if (nextStep === 'stage1') {
-      say(
-        '🪜',
-        'Hussein Abdel Rassoul & Foreman Ahmed Gerigar',
-        isCoarseTouchUI()
-          ? 'Tap all 4 excavation clues in the Valley trench to uncover the sixteen buried steps and intact jackal seal!'
-          : 'Click all 4 excavation clues in the Valley cutaway to trace how KV62 stayed hidden for 3,000 years!',
-      );
-    } else if (nextStep === 'stage2') {
-      say(
-        '🕯️',
-        '26 November 1922 • “Can You See Anything?”',
-        'Slide your candle across the dark Antechamber—or tap the 4 glinting shapes—to see “wonderful things” gleaming in the gloom!',
-      );
-    } else if (nextStep === 'stage3') {
-      say(
-        '🧪',
-        'Alfred Lucas & Harry Burton • KV62 Field Lab',
-        'True archaeologists never grab treasure! Complete all 4 conservation steps IN EXACT ORDER (1 to 4) so 3,300-year-old wood and beads do not crumble.',
-      );
-    } else if (nextStep === 'stage4') {
-      say(
-        '👑',
-        'Dr Nadia El-Sayed • Cairo Museum Egyptologist',
-        'Open all 5 nested shrine and coffin layers down to the 11 kg gold mask, then decode both of Tutankhamun’s royal cartouches!',
-      );
-    } else if (nextStep === 'stage5') {
-      say(
-        '🏅',
-        'Howard Carter • KV62 Field Journal',
-        'Complete all 4 archaeological ethics and evidence checks below to claim and print your KV62 Field Egyptologist Certificate!',
-      );
-    }
-
+    state.clueOpen = false;
+    state.clueNudged = false;
+    state.cinemaIdx = 0;
+    state.r4Hover = null;
+    if (HINT_CONFIG[nextStep]) hintCtrl.enterStage(nextStep);
     preloadStageAssets(nextStep);
-    save();
-    render(true);
+    saveState();
+    renderMain();
+    if (nextStep === 'prologue') cinemaVoice.play(`kv62_pro_${state.cinemaIdx + 1}`);
+    if (nextStep === 'epilogue') cinemaVoice.play(`kv62_end_${state.cinemaIdx + 1}`);
   }
 
-  function resetLab() {
+  function resetRoom() {
     cinemaVoice.stop();
-    sound.stopSpeech();
-    persistence.clear();
+    stopEscapeReadAloud();
+    cooldown.reset();
+    hintCtrl.reset();
+    persist.clear();
     state.step = 'cover';
-    state.resetArmed = false;
-    state.score = 0;
-    state.stepsCluesFound.clear();
-    state.activeStepClue = 'rubble';
-    state.peepholeFound.clear();
-    state.activePeepholeId = 'couches';
-    state.torchX = 48;
-    state.torchY = 52;
-    state.conservedCount = 0;
-    state.wrongConservationId = '';
-    state.maxLayerOpened = 0;
-    state.activeLayerDepth = 0;
-    state.solvedCartouches.clear();
-    state.wrongCartoucheOpt = '';
-    state.journalAnswers = {};
-    state.journalCredited.clear();
-    state.journalHadWrong.clear();
-    say(
-      '🕯️',
-      'Howard Carter • Valley of the Kings',
-      'Excavation notebook reset! Ready to uncover Tomb KV62 from the very first limestone step.',
-    );
-    render(true);
+    state.cinemaIdx = 0;
+    state.clueOpen = false;
+    state.clueNudged = false;
+    state.r1Blocks = cloneR1Blocks();
+    state.r1Selected = 'b4';
+    state.r1Moves = 0;
+    state.r1Solved = false;
+    state.r2Rots = [...R2_INIT_ROTS];
+    state.r2Solved = false;
+    state.r3Mirrors = { ...R3_INIT_MIRRORS };
+    state.r3Solved = false;
+    state.r4Placed = {};
+    state.r4Rots = initR4Rots();
+    state.r4Selected = 'throne';
+    state.r4Hover = null;
+    state.r4Solved = false;
+    state.r5Dials = { ...R5_INIT };
+    state.r5Solved = false;
+    state.r6Drums = [...R6_INIT_DRUMS];
+    state.r6Solved = false;
+    state.debriefSubmitted = false;
+    state.debriefChoice = '';
+    state.debriefResponse = '';
+    state.debriefChecks = [false, false];
+    state.scoreAwarded = false;
+    renderMain();
   }
 
-  function openCertificateWindow() {
-    if (typeof window === 'undefined') return;
-    const win = window.open('', '_blank', 'width=860,height=640');
-    if (!win) return;
-    const dateStr = new Date().toLocaleDateString('en-GB', {
-      day: 'numeric',
-      month: 'long',
-      year: 'numeric',
-    });
-    win.document.write(`<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>KV62 Field Egyptologist Certificate</title>
-<style>
-  body { font-family: Georgia, serif; background: #f8fafc; margin: 0; padding: 28px; text-align: center; color: #0f172a; }
-  .cert { max-width: 720px; margin: 0 auto; padding: 36px 40px; background: #fffbeb; border: 6px double #ca8a04; border-radius: 16px; }
-  .kicker { font-family: system-ui, sans-serif; font-size: 12px; font-weight: 800; letter-spacing: 1.4px; color: #854d0e; text-transform: uppercase; }
-  h1 { font-size: 28px; margin: 10px 0 6px; color: #0f172a; }
-  .sub { font-size: 15px; color: #334155; margin-bottom: 18px; }
-  .line { display: inline-block; width: 260px; border-bottom: 2px solid #334155; margin: 14px 0 4px; height: 24px; }
-  .pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 18px 0 22px; font-family: system-ui, sans-serif; font-size: 12px; font-weight: 700; }
-  .pill { padding: 5px 12px; border-radius: 999px; background: #dcfce7; border: 1px solid #16a34a; color: #14532d; }
-  @media print { .no-print { display: none; } body { background: #fff; padding: 0; } }
-</style></head><body>
-  <div class="cert">
-    <div class="kicker">HistoryStep • Key Stage 2 Ancient Egypt (1323 BC and November 1922)</div>
-    <div style="font-size:44px;margin:8px 0;">☥</div>
-    <h1>KV62 Field Egyptologist Certificate</h1>
-    <p class="sub">Awarded for methodical archaeological conservation and hieroglyphic analysis in <em>Candlelight in the Valley: Opening Tomb KV62</em></p>
-    <div><span class="line"></span><div style="font-size:12px;color:#475569;">Field Egyptologist’s Name</div></div>
-    <div class="pills">
-      <span class="pill">✓ Sixteen Steps and Jackal Seal</span>
-      <span class="pill">✓ Antechamber Candlelight Survey</span>
-      <span class="pill">✓ 10-Year Scientific Conservation</span>
-      <span class="pill">✓ Nested Shrines and Cartouches</span>
-      <span class="pill">✓ Score: ${state.score} pts</span>
-    </div>
-    <div style="font-size:13px;color:#475569;">Verified on ${dateStr} • The History Department</div>
-    <div class="no-print" style="margin-top:20px;">
-      <button onclick="window.print()" style="padding:10px 22px;font-weight:800;border-radius:8px;border:none;background:#ca8a04;color:#fff;cursor:pointer;">🖨️ Print / Save Certificate</button>
-    </div>
-  </div>
-</body></html>`);
-    win.document.close();
-  }
-
-  function renderSixteenStepsSVG() {
-    const active = state.activeStepClue;
-    const borderCol = (id) => (active === id ? '#fef08a' : state.stepsCluesFound.has(id) ? '#4ade80' : '#f59e0b');
-
-    return `
-      <svg viewBox="0 0 640 400" class="ks2lab-svg-scene" role="img" aria-label="Cross-section of the Valley of the Kings showing ancient rubble huts above sixteen descending limestone steps leading to KV62's sealed doorway">
-        <defs>
-          <linearGradient id="kv-sky" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#0c4a6e" />
-            <stop offset="100%" stop-color="#38bdf8" />
-          </linearGradient>
-        </defs>
-        <rect x="0" y="0" width="640" height="145" fill="url(#kv-sky)" />
-        <!-- Limestone Canyon Cliffs -->
-        <polygon points="0,145 120,42 260,115 430,36 640,125 640,400 0,400" fill="#b48347" />
-        <rect x="0" y="160" width="640" height="240" fill="#8c6232" />
-
-        <!-- Clue 1: Ancient Rubble & Workmen's Huts Above KV62 -->
-        <g class="ks2lab-svg-hit" data-step-clue="rubble">
-          <path d="M90 160 Q220 116 355 160 Z" fill="#a87943" stroke="${borderCol('rubble')}" stroke-width="3" />
-          <rect x="176" y="122" width="44" height="26" fill="#785228" stroke="#fde68a" stroke-width="1.5" />
-          <rect x="232" y="126" width="44" height="22" fill="#785228" stroke="#fde68a" stroke-width="1.5" />
-          <rect x="136" y="84" width="178" height="22" rx="6" fill="rgba(15,23,42,0.88)" stroke="#fde68a" stroke-width="1.2" />
-          <text x="225" y="99" text-anchor="middle" fill="#fef08a" font-size="11" font-weight="900">1. Ancient Rubble and Huts</text>
-        </g>
-
-        <!-- Clue 2: First Sunken Step (4 Nov 1922) -->
-        <g class="ks2lab-svg-hit" data-step-clue="step1">
-          <rect x="128" y="164" width="76" height="36" rx="5" fill="#fef3c7" stroke="${borderCol('step1')}" stroke-width="3" />
-          <text x="166" y="186" text-anchor="middle" fill="#78350f" font-size="10.5" font-weight="900">2. First Step</text>
-        </g>
-
-        <!-- Clue 3: Sixteen Descending Rock-Cut Steps (pill label positioned cleanly below staircase) -->
-        <g class="ks2lab-svg-hit" data-step-clue="stairs16">
-          <polygon points="168,200 412,332 412,364 168,236" fill="#e7cba0" stroke="${borderCol('stairs16')}" stroke-width="3" />
-          <polyline points="175,202 205,202 205,220 235,220 235,238 265,238 265,256 295,256 295,274 325,274 325,292 355,292 355,310 385,310 385,328 412,328"
-                    fill="none" stroke="#78350f" stroke-width="3" />
-          <rect x="140" y="314" width="166" height="23" rx="6" fill="rgba(15,23,42,0.9)" stroke="${borderCol('stairs16')}" stroke-width="1.4" />
-          <text x="223" y="329" text-anchor="middle" fill="#fef08a" font-size="11" font-weight="900">3. Sixteen Buried Steps</text>
-        </g>
-
-        <!-- Clue 4: Sealed Plaster Doorway & Jackal-and-Captives Seal -->
-        <g class="ks2lab-svg-hit" data-step-clue="seal">
-          <rect x="416" y="238" width="96" height="128" rx="6" fill="#d6b588" stroke="${borderCol('seal')}" stroke-width="3.5" />
-          <ellipse cx="464" cy="298" rx="30" ry="38" fill="#92400e" stroke="#fde047" stroke-width="2.5" />
-          <text x="464" y="294" text-anchor="middle" fill="#fef08a" font-size="18">🐺</text>
-          <text x="464" y="314" text-anchor="middle" fill="#fffbeb" font-size="9" font-weight="900">ROYAL SEAL</text>
-          <text x="464" y="356" text-anchor="middle" fill="#451a03" font-size="10" font-weight="900">4. Sealed Door</text>
-        </g>
-
-        <!-- Dark corridor beyond -->
-        <rect x="514" y="248" width="106" height="116" rx="4" fill="#090d16" stroke="#ca8a04" stroke-width="1.5" />
-        <text x="567" y="304" text-anchor="middle" fill="#fde047" font-size="10.5" font-weight="800">KV62 Passage</text>
-        <text x="567" y="320" text-anchor="middle" fill="#94a3b8" font-size="9.5">3,000 Years Dark</text>
-      </svg>
-    `;
-  }
-
-  function renderPeepholeViewportHTML() {
-    const allFound = state.peepholeFound.size >= 4;
-    return `
-      <div class="ks2lab-peephole-wrap ${allFound ? 'all-lit' : ''}" id="ks2-kv62-peephole"
-           style="--torch-x:${state.torchX}%;--torch-y:${state.torchY}%;">
-        <svg viewBox="0 0 640 400" class="ks2lab-svg-scene" role="img" aria-label="Dark Antechamber of Tomb KV62 illuminated by Howard Carter's flickering candle on 26 November 1922">
-          <rect x="0" y="0" width="640" height="400" fill="#131019" />
-          <rect x="18" y="18" width="604" height="364" rx="10" fill="#1e1821" stroke="#78350f" stroke-width="2" />
-
-          <!-- 1. Gilded Animal-Sided Couches (Left) -->
-          <g class="ks2lab-svg-hit" data-peep-spot="couches">
-            <rect x="56" y="190" width="168" height="16" rx="4" fill="#eab308" />
-            <rect x="66" y="206" width="12" height="58" fill="#ca8a04" />
-            <rect x="202" y="206" width="12" height="58" fill="#ca8a04" />
-            <circle cx="68" cy="180" r="18" fill="#facc15" stroke="#fef08a" stroke-width="2" />
-            <text x="68" y="186" text-anchor="middle" font-size="18">🦁</text>
-            <text x="140" y="284" text-anchor="middle" fill="#fde047" font-size="11" font-weight="800">Animal-Sided Couches</text>
-          </g>
-
-          <!-- 3. Golden Throne & Translucent Alabaster Cups (Center-Top) -->
-          <g class="ks2lab-svg-hit" data-peep-spot="throne">
-            <rect x="256" y="96" width="68" height="86" rx="8" fill="#eab308" stroke="#fef08a" stroke-width="2.5" />
-            <rect x="266" y="110" width="48" height="40" rx="4" fill="#0284c7" />
-            <!-- White alabaster lotus cup -->
-            <path d="M342 152 Q358 182 374 152 Z" fill="#f8fafc" stroke="#fde68a" stroke-width="2" />
-            <rect x="355" y="168" width="6" height="14" fill="#f8fafc" />
-            <text x="312" y="204" text-anchor="middle" fill="#fef08a" font-size="11" font-weight="800">Throne and Alabaster Cups</text>
-          </g>
-
-          <!-- 2. Disassembled Golden Chariots (Center-Bottom) -->
-          <g class="ks2lab-svg-hit" data-peep-spot="chariots">
-            <rect x="278" y="276" width="64" height="22" rx="6" fill="#ca8a04" stroke="#fef08a" stroke-width="2" />
-            <line x1="266" y1="304" x2="354" y2="304" stroke="#fde047" stroke-width="4" />
-            <circle cx="266" cy="304" r="24" fill="none" stroke="#facc15" stroke-width="5" />
-            <circle cx="354" cy="304" r="24" fill="none" stroke="#eab308" stroke-width="5" />
-            <text x="310" y="352" text-anchor="middle" fill="#fde047" font-size="11" font-weight="800">Disassembled Golden Chariots</text>
-          </g>
-
-          <!-- 4. Twin Black-and-Gold Guardian Statues Flanking Sealed Burial Wall (Right) -->
-          <g class="ks2lab-svg-hit" data-peep-spot="guardians">
-            <!-- Sealed plaster Burial Chamber wall -->
-            <rect x="468" y="92" width="88" height="196" rx="6" fill="#8c6d46" stroke="#ca8a04" stroke-width="2" />
-            <text x="512" y="186" text-anchor="middle" fill="#fef3c7" font-size="10" font-weight="900">SEALED WALL</text>
-            <!-- Left & Right Black-and-Gold Ka Statues -->
-            <rect x="434" y="118" width="26" height="168" rx="8" fill="#18181b" stroke="#facc15" stroke-width="2.5" />
-            <polygon points="432,208 462,208 466,238 428,238" fill="#facc15" />
-            <rect x="564" y="118" width="26" height="168" rx="8" fill="#18181b" stroke="#facc15" stroke-width="2.5" />
-            <polygon points="562,208 592,208 596,238 558,238" fill="#facc15" />
-            <text x="512" y="312" text-anchor="middle" fill="#fde047" font-size="11" font-weight="800">Twin Guardian Statues</text>
-          </g>
-        </svg>
-        <div class="ks2lab-peephole-mask"></div>
-        ${PEEPHOLE_SPOTS.filter((s) => !state.peepholeFound.has(s.id))
-          .map(
-            (s) => `
-          <button type="button"
-                  class="ks2lab-peep-glint"
-                  data-peep-spot="${s.id}"
-                  style="left:${s.cx}%;top:${s.cy}%;"
-                  aria-label="Shine candle on ${s.label}"
-                  title="Shine candle on ${s.label}"></button>
-        `,
-          )
-          .join('')}
-      </div>
-    `;
-  }
-
-  function renderConservationBenchSVG() {
-    const c = state.conservedCount;
-    return `
-      <svg viewBox="0 0 640 400" class="ks2lab-svg-scene" role="img" aria-label="KV62 Archaeological Conservation Laboratory workbench showing photography, numbering 620 object groups, warm paraffin wax stabilisation, and crating">
-        <rect x="0" y="0" width="640" height="400" fill="#111827" />
-        <rect x="44" y="72" width="552" height="266" rx="16" fill="#292524" stroke="#ca8a04" stroke-width="3" />
-        <text x="320" y="44" text-anchor="middle" fill="#fef08a" font-size="15" font-weight="900">KV62 FIELD LABORATORY • 620 OBJECT GROUPS (5,000+ ITEMS)</text>
-
-        <!-- Fragile Ancient Chariot & Bead Collar on Bench -->
-        <rect x="180" y="128" width="280" height="132" rx="12" fill="#1c1917" stroke="${c >= 4 ? '#4ade80' : '#eab308'}" stroke-width="2.5" />
-        <circle cx="255" cy="194" r="34" fill="none" stroke="${c >= 3 ? '#facc15' : '#a16207'}" stroke-width="6" />
-        <path d="M330 172 Q368 222 406 172" fill="none" stroke="${c >= 3 ? '#2dd4bf' : '#94a3b8'}" stroke-width="6" />
-
-        ${
-          c >= 1
-            ? `<rect x="74" y="102" width="90" height="42" rx="8" fill="#14532d" stroke="#4ade80" stroke-width="2" />
-               <text x="119" y="127" text-anchor="middle" fill="#dcfce7" font-size="11" font-weight="900">📷 Photo Taken</text>`
-            : ''
-        }
-        ${
-          c >= 2
-            ? `<rect x="382" y="218" width="66" height="30" rx="5" fill="#fef3c7" stroke="#b45309" stroke-width="2" />
-               <text x="415" y="238" text-anchor="middle" fill="#1c1917" font-size="11" font-weight="900">Card #267</text>`
-            : ''
-        }
-        ${
-          c >= 3
-            ? `<text x="320" y="114" text-anchor="middle" fill="#5eead4" font-size="12" font-weight="900">✨ Warm Paraffin Wax Applied — Fibres Stabilised!</text>`
-            : ''
-        }
-        ${
-          c >= 4
-            ? `<rect x="166" y="116" width="308" height="156" rx="14" fill="none" stroke="#4ade80" stroke-width="4" stroke-dasharray="10 6" />
-               <text x="320" y="306" text-anchor="middle" fill="#86efac" font-size="13.5" font-weight="900">✓ SAFELY CRATED FOR THE CAIRO MUSEUM (10-YEAR RECORD COMPLETE)</text>`
-            : `<text x="320" y="306" text-anchor="middle" fill="#fde68a" font-size="12.5" font-weight="800">Complete Step ${c + 1} of 4 on the right in scientific order!</text>`
-        }
-      </svg>
-    `;
-  }
-
-  function renderNestedShrinesSVG() {
-    const d = state.activeLayerDepth;
-    const ringConfigs = [
-      { inset: 24, fill: '#854d0e', stroke: '#fde047', label: '4 Gilded Wooden Shrines' },
-      { inset: 54, fill: '#9a3412', stroke: '#fed7aa', label: 'Quartzite Stone Sarcophagus' },
-      { inset: 84, fill: '#ca8a04', stroke: '#fef08a', label: '2 Gilded Wood Coffins' },
-      { inset: 114, fill: '#eab308', stroke: '#ffffff', label: '110 kg Solid Gold Coffin' },
-      { inset: 142, fill: '#1d4ed8', stroke: '#fde047', label: '11 kg Gold Mask!' },
-    ];
-
-    return `
-      <svg viewBox="0 0 640 400" class="ks2lab-svg-scene" role="img" aria-label="Cutaway diagram of Tutankhamun's nested gilded shrines, quartzite sarcophagus, three coffins, and solid gold mask">
-        <rect x="0" y="0" width="640" height="400" fill="#090f21" />
-        ${ringConfigs
-          .map((rc, idx) => {
-            const unlocked = idx <= state.maxLayerOpened;
-            const isCur = idx === d;
-            return `
-              <g class="ks2lab-svg-hit" data-layer-pick="${idx}">
-                <rect x="${40 + rc.inset * 1.35}" y="${22 + rc.inset * 0.9}"
-                      width="${560 - rc.inset * 2.7}" height="${356 - rc.inset * 1.8}"
-                      rx="${idx >= 2 ? 36 : 12}"
-                      fill="${unlocked ? rc.fill : '#1e293b'}"
-                      stroke="${isCur ? '#4ade80' : rc.stroke}"
-                      stroke-width="${isCur ? 3.5 : 2}" />
-              </g>
-            `;
-          })
-          .join('')}
-        <text x="320" y="206" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="900">
-          ${NESTED_LAYERS[d].icon} ${NESTED_LAYERS[d].name.replace(/^Layer \d+: /, '')}
-        </text>
-      </svg>
-    `;
-  }
-
-  function renderTopBarHTML() {
-    const curIdx = Math.max(0, STEPS.findIndex((s) => s.id === state.step));
-    const prevId = curIdx > 0 ? STEPS[curIdx - 1].id : '';
-    const nextId = curIdx < STEPS.length - 1 ? STEPS[curIdx + 1].id : '';
-
-    return `
-      <div class="ks2lab-step-strip" role="tablist" aria-label="Tomb KV62 Lab Stages">
-        ${STEPS.map((s) => {
-          const done = isStageComplete(s.id);
-          const cls = state.step === s.id ? 'is-active' : done ? 'is-done' : '';
-          return `<button type="button" class="ks2lab-step-pill ${cls}" data-step-go="${s.id}">${done && state.step !== s.id ? '✓ ' : ''}${s.short}</button>`;
-        }).join('')}
-      </div>
-
-      <div class="ks2lab-mobile-nav">
-        <button type="button" class="ks2lab-mob-arrow" data-step-go="${prevId}" ${!prevId ? 'disabled' : ''} aria-label="Previous Stage">◀</button>
-        <select class="ks2lab-mobile-select" id="ks2-tut-mob-select" aria-label="Select Lab Stage">
-          ${STEPS.map((s) => {
-            const done = isStageComplete(s.id);
-            return `<option value="${s.id}" ${state.step === s.id ? 'selected' : ''}>${done && state.step !== s.id ? '✓ ' : ''}${s.mob}</option>`;
-          }).join('')}
-        </select>
-        <button type="button" class="ks2lab-mob-arrow" data-step-go="${nextId}" ${!nextId ? 'disabled' : ''} aria-label="Next Stage">▶</button>
-      </div>
-
-      <div class="ks2lab-ctrl-group">
-        <span class="ks2lab-score-chip" title="Egyptologist Field Points">☥ ${state.score} pts</span>
-        <button type="button" class="ks2lab-ctrl-btn ${!sound.muted ? 'is-active' : ''}" data-action="toggle-sound" title="Toggle Studio Audio and Sound Effects">
-          <span>${sound.muted ? '🔇' : '🔊'}</span>
-          <span class="ks2lab-btn-label">${sound.muted ? 'Muted' : 'Sound On'}</span>
-        </button>
-        <button type="button" class="ks2lab-ctrl-btn ${state.resetArmed ? 'is-warn' : ''}" data-action="reset-lab" title="${state.resetArmed ? 'Tap again to confirm reset' : 'Restart Lab'}">
-          <span>↺</span>
-          <span class="ks2lab-btn-label">${state.resetArmed ? 'Sure?' : 'Reset'}</span>
-        </button>
-        <button type="button" class="ks2lab-ctrl-btn ${state.isFullscreen ? 'is-active' : ''}" data-action="toggle-fs" title="${state.isFullscreen ? 'Switch to Windowed View' : 'Switch to Full-Screen View'}">
-          <span>${state.isFullscreen ? '🗗' : '⛶'}</span>
-          <span class="ks2lab-btn-label">${state.isFullscreen ? 'Windowed' : 'Full-Screen'}</span>
-        </button>
-        ${
-          mountCfg.onClose
-            ? `<button type="button" class="ks2lab-ctrl-btn is-close" data-action="close-lab" aria-label="Close Interactive Lab" title="Close Lab">✕</button>`
-            : ''
-        }
-      </div>
-    `;
-  }
-
-  function renderSpeechBarHTML() {
-    return `
-      <div class="ks2lab-speaker-badge" aria-hidden="true">${state.speakerIcon}</div>
-      <div class="ks2lab-speech-content">
-        <div class="ks2lab-speech-meta">
-          <span class="ks2lab-speaker-name">${state.speakerName}</span>
-        </div>
-        <p class="ks2lab-speech-quote">“${state.speechText}”</p>
-      </div>
-    `;
-  }
-
-  function renderStageBodyHTML() {
-    if (state.step === 'cover') {
-      return `
-        <div class="ks2lab-cover-card">
-          <div class="ks2lab-cover-visual">
-            <div class="ks2lab-svg-frame" style="aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;background:#090c15;padding:8px;">
-              <img src="${ASSETS.chariotChest}" alt="Painted wooden chest from Tutankhamun's tomb KV62 showing the young pharaoh riding in a horse-drawn chariot beneath winged solar discs" class="archival-image" style="width:100%;height:100%;object-fit:contain;" />
-            </div>
-            <div class="ks2lab-plate-caption" style="font-size:0.78rem;color:#cbd5e1;">
-              <strong>KV62 Treasure Plate:</strong> Painted wooden chest discovered inside Tutankhamun’s tomb, preserved untouched beneath Valley of the Kings rubble for over 3,200 years!
-            </div>
-          </div>
-
-          <div class="ks2lab-cover-info">
-            <div>
-              ${renderEscapeCoverSealHTML('HISTORYSTEP • OFFICIAL ESCAPE LAB')}
-              <div class="ks2lab-kicker">🕯️ VOICED KS2 EGYPTOLOGY ESCAPE LAB • NOVEMBER 1922</div>
-              <h2 class="ks2lab-hero-title">Candlelight in the Valley: Opening Tomb KV62</h2>
-              <p class="ks2lab-hero-sub">
-                Watch the <strong>Studio-voiced November 1922 opening</strong>, uncover sixteen buried limestone steps, pan a flickering candle across the dark Antechamber, conserve fragile 3,300-year-old treasures, and open four golden shrines!
-              </p>
-              <div class="ks2lab-badge-row">
-                <span class="ks2lab-badge">🎬 Voiced 1922 Cinema</span>
-                <span class="ks2lab-badge">🔒 Lock 1: Sixteen Steps</span>
-                <span class="ks2lab-badge">🔒 Lock 2: Candle Peephole</span>
-                <span class="ks2lab-badge">🔒 Lock 3: Conservation</span>
-                <span class="ks2lab-badge">🔒 Lock 4: Shrines &amp; Name</span>
-              </div>
-            </div>
-            <div style="display:flex;flex-direction:column;gap:8px;">
-              <button type="button" class="ks2lab-cta-primary" data-cinema-start="prologue">
-                <span>🎬 Watch Voiced 1922 Opening &amp; Enter Valley</span>
-              </button>
-              <button type="button" class="hh-er-cover-secondary-cta" data-step-go="stage1">
-                ⚡ Skip Opening → Jump Straight to Stage 1 (Sixteen Steps)
-              </button>
-            </div>
-          </div>
-        </div>
-      `;
+  function awardCompletionOnce() {
+    if (!state.scoreAwarded) {
+      state.scoreAwarded = true;
+      saveArcadePersonalBest(UNIT_ID, LAB_ID, 'all', 100);
     }
+  }
 
-    if (state.step === 'prologue') {
-      const idx = state.cinemaIdx || 0;
-      const slide = KV62_PROLOGUE[idx] || KV62_PROLOGUE[0];
-      const isLast = idx >= KV62_PROLOGUE.length - 1;
-      return renderAtmosphericCinemaHTML({
-        topLeftLabel: 'HISTORYSTEP • VALLEY OF THE KINGS ARCHIVE CINEMA',
-        topRightLabel: `SCENE ${idx + 1} OF ${KV62_PROLOGUE.length} • 🎙️ STUDIO VOICEOVER`,
-        slideIndex: idx,
-        totalSlides: KV62_PROLOGUE.length,
-        vignetteTone: 'gold',
-        imgSrc: slide.img,
-        imgAlt: slide.alt,
-        caption: slide.caption,
-        credit: slide.credit,
-        heading: slide.heading,
-        narrationHTML: `<p style="margin:0;">${slide.narration}</p>`,
-        actionsHTML: `
-          ${
-            !isLast
-              ? `<button type="button" class="ks2lab-cta-primary" style="width:auto;padding:10px 20px;" data-cinema-next="prologue">Next Scene →</button>`
-              : `<button type="button" class="ks2lab-cta-primary" style="width:auto;padding:11px 22px;" data-step-go="stage1">🕯️ Enter Stage 1: Sixteen Steps →</button>`
-          }
-          <button type="button" class="hh-er-cover-secondary-cta" style="width:auto;padding:10px 14px;" data-cinema-replay="1">🔊 Replay Voiceover</button>
-          <button type="button" class="hh-er-cover-secondary-cta" style="width:auto;padding:10px 14px;" data-step-go="stage1">Skip Prologue →</button>
-        `,
-        dotAttr: 'data-cinema-dot',
-        bottomRightLabel: 'British Studio Narration • Tomb KV62 Archaeological Archive',
-      });
+  function applyGuidedUnlock(roomId) {
+    cooldown.reset();
+    sfx.ok();
+    if (roomId === 'room1') {
+      state.r1Blocks = [
+        { id: 'stairs', label: 'STEP 1', r: 2, c: 3, dir: 'h', len: 2, target: true },
+        { id: 'b4', label: 'Beam', r: 0, c: 0, dir: 'h', len: 3 },
+        { id: 'b1', label: 'Wall', r: 3, c: 2, dir: 'v', len: 2 },
+        { id: 'b3', label: 'Pillar', r: 0, c: 3, dir: 'v', len: 2 },
+        { id: 'b6', label: 'Stone', r: 3, c: 0, dir: 'v', len: 2 },
+        { id: 'b2', label: 'Rubble', r: 3, c: 3, dir: 'h', len: 2 },
+        { id: 'b5', label: 'Sand', r: 4, c: 3, dir: 'h', len: 2 },
+      ];
+      state.r1Solved = true;
+    } else if (roomId === 'room2') {
+      state.r2Rots = state.r2Rots.map((d) => Math.ceil(d / 360) * 360);
+      state.r2Solved = true;
+    } else if (roomId === 'room3') {
+      state.r3Mirrors = { m1: '\\', m2: '/', m3: '/', m4: '\\', m5: '/' };
+      state.r3Solved = true;
+    } else if (roomId === 'room4') {
+      state.r4Placed = {
+        throne: { r: 0, c: 0, rot: 0 },
+        anubis: { r: 0, c: 2, rot: 0 },
+        collar: { r: 0, c: 3, rot: 0 },
+        chest: { r: 2, c: 0, rot: 0 },
+        axle: { r: 3, c: 1, rot: 0 },
+      };
+      state.r4Solved = true;
+    } else if (roomId === 'room5') {
+      state.r5Dials = { outer: 4, middle: 4, inner: 4 };
+      state.r5Solved = true;
+    } else if (roomId === 'room6') {
+      state.r6Drums = [...R6_TARGET_DRUMS];
+      state.r6Solved = true;
+      awardCompletionOnce();
     }
+    hintCtrl.markSolved(roomId);
+    state.clueOpen = false;
+    saveState();
+    renderMain();
+  }
 
-    if (state.step === 'epilogue') {
-      const idx = state.cinemaIdx || 0;
-      const slide = KV62_EPILOGUE[idx] || KV62_EPILOGUE[0];
-      const isLast = idx >= KV62_EPILOGUE.length - 1;
-      return renderAtmosphericCinemaHTML({
-        topLeftLabel: 'HISTORYSTEP • TOMB KV62 CINEMATIC ENDING',
-        topRightLabel: `FINALE ${idx + 1} OF ${KV62_EPILOGUE.length} • 🎙️ STUDIO VOICEOVER`,
-        slideIndex: idx,
-        totalSlides: KV62_EPILOGUE.length,
-        vignetteTone: 'emerald',
-        imgSrc: slide.img,
-        imgAlt: slide.alt,
-        caption: slide.caption,
-        credit: slide.credit,
-        heading: slide.heading,
-        narrationHTML: `<p style="margin:0;">${slide.narration}</p>`,
-        actionsHTML: `
-          ${
-            !isLast
-              ? `<button type="button" class="ks2lab-cta-primary" style="width:auto;padding:10px 20px;" data-cinema-next="epilogue">Next Finale Scene →</button>`
-              : `<button type="button" class="ks2lab-cta-primary" style="width:auto;padding:11px 22px;" data-step-go="stage5">🏅 Return to Certificate &amp; Workbook Code →</button>`
-          }
-          <button type="button" class="hh-er-cover-secondary-cta" style="width:auto;padding:10px 14px;" data-cinema-replay="1">🔊 Replay Voiceover</button>
-        `,
-        dotAttr: 'data-cinema-dot',
-        bottomRightLabel: 'KV62 Epilogue • Ten Years of Scientific Conservation',
-      });
-    }
-
-    if (state.step === 'stage1') {
-      const clue = EXCAVATION_CLUES.find((c) => c.id === state.activeStepClue) || EXCAVATION_CLUES[0];
-      return `
-        <div class="ks2lab-workspace">
-          <div class="ks2lab-visual-col">
-            <div class="ks2lab-svg-frame">${renderSixteenStepsSVG()}</div>
-            <div class="ks2lab-hotspot-strip">
-              ${EXCAVATION_CLUES.map((c, idx) => {
-                const found = state.stepsCluesFound.has(c.id);
-                const active = state.activeStepClue === c.id;
-                return `
-                  <button type="button" class="ks2lab-spot-chip ${active ? 'is-active' : ''} ${found ? 'is-found' : ''}" data-step-clue="${c.id}">
-                    <span>${idx + 1}. ${c.icon} ${c.label}</span>
-                    <span class="ks2lab-spot-status">${found ? '✓ Cleared' : 'Inspect'}</span>
-                  </button>
-                `;
-              }).join('')}
-            </div>
-            <div class="ks2lab-plate-card">
-              <div class="ks2lab-plate-frame">
-                <img src="${ASSETS.valleyCliffs}" alt="Panoramic desert limestone cliffs and sunken tomb entrances in the Valley of the Kings near Luxor" class="archival-image" />
-              </div>
-              <div>
-                <div class="ks2lab-plate-kicker">Fieldwork Location • Valley of the Kings, West Bank of Thebes</div>
-                <p class="ks2lab-plate-caption">Steep limestone cliffs in the Valley of the Kings where New Kingdom pharaohs cut secret rock tombs instead of giant pyramids.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="ks2lab-panel-col">
-            ${renderTaskCalloutHTML(
-              'stage1',
-              'Click all 4 numbered excavation clues (1 to 4) on the Valley trench to uncover the sealed doorway and unlock Stage 2.',
-              'stage2',
-              'Next: Candle Peephole',
-            )}
-            <div class="ks2lab-card">
-              <span class="ks2lab-card-kicker">Stage 1 of 5 • Valley Excavation (${state.stepsCluesFound.size}/4 Clues Uncovered)</span>
-              <h3 class="ks2lab-card-title">Sixteen Buried Steps in the Valley of the Kings</h3>
-              <p class="ks2lab-card-prose">
-                Boy-pharaoh Tutankhamun died suddenly aged nineteen around 1323 BC. Inspect all four clues on the cutaway trench to discover how his small tomb escaped ancient robbers and came to light on 4 November 1922!
-              </p>
-              <div class="ks2lab-detail-box">
-                <h4 class="ks2lab-detail-title">${clue.icon} ${clue.detailTitle}</h4>
-                <p class="ks2lab-detail-text">${clue.detailText}</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      `;
-    }
-
-    if (state.step === 'stage2') {
-      const spot = PEEPHOLE_SPOTS.find((s) => s.id === state.activePeepholeId) || PEEPHOLE_SPOTS[0];
-      return `
-        <div class="ks2lab-workspace">
-          <div class="ks2lab-visual-col">
-            ${renderPeepholeViewportHTML()}
-            <div class="ks2lab-hotspot-strip">
-              ${PEEPHOLE_SPOTS.map((s) => {
-                const found = state.peepholeFound.has(s.id);
-                const active = state.activePeepholeId === s.id;
-                return `
-                  <button type="button" class="ks2lab-spot-chip ${active ? 'is-active' : ''} ${found ? 'is-found' : ''}" data-peep-spot="${s.id}">
-                    <span>${s.icon} ${s.label}</span>
-                    <span class="ks2lab-spot-status">${found ? '✓ Spotted' : 'Shine Candle'}</span>
-                  </button>
-                `;
-              }).join('')}
-            </div>
-            <div class="ks2lab-plate-card">
-              <div class="ks2lab-plate-frame">
-                <img src="${spot.plate}" alt="${spot.label}" class="archival-image" />
-              </div>
-              <div>
-                <div class="ks2lab-plate-kicker">Antechamber Primary Evidence • ${spot.label}</div>
-                <p class="ks2lab-plate-caption">${spot.plateCaption}</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="ks2lab-panel-col">
-            ${renderTaskCalloutHTML(
-              'stage2',
-              'Move your candle across the dark peephole and click all 4 golden glints (or buttons below) to log every Antechamber treasure and unlock Stage 3.',
-              'stage3',
-              'Next: Conservation Lab',
-            )}
-            <div class="ks2lab-card">
-              <span class="ks2lab-card-kicker">Stage 2 of 5 • 26 November 1922 (${state.peepholeFound.size}/4 Treasures Illuminated)</span>
-              <h3 class="ks2lab-card-title">“Can You See Anything?” — “Yes, Wonderful Things!”</h3>
-              <p class="ks2lab-card-prose">
-                Move your finger or mouse across the dark Antechamber peephole (or tap each button) to shine Carter’s candle onto all four glinting groups!
-              </p>
-              <div class="ks2lab-detail-box">
-                <h4 class="ks2lab-detail-title">${spot.icon} ${spot.label}</h4>
-                <p class="ks2lab-detail-text">${spot.detail}</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      `;
-    }
-
-    if (state.step === 'stage3') {
-      const displayStep =
-        CONSERVATION_STEPS[Math.max(0, state.conservedCount - 1)] || CONSERVATION_STEPS[0];
-
-      return `
-        <div class="ks2lab-workspace">
-          <div class="ks2lab-visual-col">
-            <div class="ks2lab-svg-frame">${renderConservationBenchSVG()}</div>
-            <div class="ks2lab-plate-card">
-              <div class="ks2lab-plate-frame">
-                <img src="${ASSETS.carterShrine}" alt="Harry Burton's archival 1923 photograph showing Howard Carter and Egyptian specialists carefully supporting timber beams beneath the gilded shrine roof inside KV62" class="archival-image" />
-              </div>
-              <div>
-                <div class="ks2lab-plate-kicker">Harry Burton Photograph (1923) • Careful Engineering</div>
-                <p class="ks2lab-plate-caption">Howard Carter and skilled Egyptian specialists gently bracing timber beams inside KV62—proving patient teamwork saved fragile treasures.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="ks2lab-panel-col">
-            ${renderTaskCalloutHTML(
-              'stage3',
-              'Tap the 4 scientific conservation steps IN EXACT ORDER (Step 1 → Step 2 → Step 3 → Step 4) so nothing crumbles and unlock Stage 4.',
-              'stage4',
-              'Next: Shrines & Name',
-            )}
-            <div class="ks2lab-card">
-              <span class="ks2lab-card-kicker">Stage 3 of 5 • Scientific Conservation (${state.conservedCount}/4 Steps Completed)</span>
-              <h3 class="ks2lab-card-title">Ten Years of Careful Conservation — Not Treasure-Grabbing!</h3>
-              <p class="ks2lab-card-prose">
-                Greedy tomb raiders snatched gold and smashed clues. Tap all four scientific steps IN ORDER (Step 1 to Step 4) to conserve KV62’s 620 object groups properly!
-              </p>
-              <div class="ks2lab-sim-steps">
-                ${[CONSERVATION_STEPS[2], CONSERVATION_STEPS[0], CONSERVATION_STEPS[3], CONSERVATION_STEPS[1]]
-                  .map((cs) => {
-                    const done = cs.order <= state.conservedCount;
-                    const wrong = state.wrongConservationId === cs.id;
-                    return `
-                      <button type="button" class="ks2lab-sim-btn ${done ? 'is-done' : ''} ${wrong ? 'is-wrong' : ''}" data-conserve-id="${cs.id}">
-                        <span>${cs.icon} ${cs.title}</span>
-                        <span>${done ? '✓ Done' : 'Apply'}</span>
-                      </button>
-                    `;
-                  })
-                  .join('')}
-              </div>
-              <div class="ks2lab-detail-box">
-                <h4 class="ks2lab-detail-title">${state.conservedCount > 0 ? displayStep.title : 'Why Order Matters in Archaeology'}</h4>
-                <p class="ks2lab-detail-text">
-                  ${
-                    state.conservedCount > 0
-                      ? displayStep.detail
-                      : 'Always photograph an artefact in its exact resting spot FIRST before numbering, waxing, or lifting it into a crate!'
-                  }
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      `;
-    }
-
-    if (state.step === 'stage4') {
-      const curLayer = NESTED_LAYERS[state.activeLayerDepth] || NESTED_LAYERS[0];
-
-      return `
-        <div class="ks2lab-workspace">
-          <div class="ks2lab-visual-col">
-            <div class="ks2lab-svg-frame">${renderNestedShrinesSVG()}</div>
-            <div class="ks2lab-plate-card">
-              <div class="ks2lab-plate-frame">
-                <img src="${state.maxLayerOpened >= 4 ? ASSETS.deathMask : ASSETS.hieroglyphs}"
-                     alt="${state.maxLayerOpened >= 4 ? 'Tutankhamun solid gold funerary mask inlaid with blue lapis lazuli stripes and crowned with vulture and cobra' : 'Carved Egyptian royal cartouches enclosing sacred hieroglyphic names'}"
-                     class="archival-image" />
-              </div>
-              <div>
-                <div class="ks2lab-plate-kicker">${state.maxLayerOpened >= 4 ? 'Innermost Treasure • 11 kg Solid Gold Mask' : 'Sacred Writing • Carved Royal Cartouches'}</div>
-                <p class="ks2lab-plate-caption">
-                  ${
-                    state.maxLayerOpened >= 4
-                      ? 'Tutankhamun’s 11-kilogram solid gold funerary mask inlaid with blue glass and lapis lazuli, crowned with the vulture Nekhbet and cobra Wadjet.'
-                      : 'Open all five burial layers to reveal Tutankhamun’s iconic solid gold funerary mask!'
-                  }
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="ks2lab-panel-col">
-            ${renderTaskCalloutHTML(
-              'stage4',
-              'Open all 5 nested shrine and coffin layers in Part A AND decode both royal cartouches in Part B to unlock Stage 5.',
-              'stage5',
-              'Next: Field Journal',
-            )}
-            <div class="ks2lab-card">
-              <span class="ks2lab-card-kicker">Part A • Nested Burial Explorer (Layer ${state.maxLayerOpened + 1}/5 Reached)</span>
-              <h3 class="ks2lab-card-title">Peel Back Four Shrines and Three Coffins</h3>
-              <div class="ks2lab-sim-steps">
-                ${NESTED_LAYERS.map((ly) => {
-                  const unlocked = ly.depth <= state.maxLayerOpened + 1;
-                  const opened = ly.depth <= state.maxLayerOpened;
-                  const active = ly.depth === state.activeLayerDepth;
-                  return `
-                    <button type="button" class="ks2lab-sim-btn ${active ? 'is-active' : ''} ${opened ? 'is-done' : ''}" data-layer-pick="${ly.depth}" ${!unlocked ? 'disabled' : ''}>
-                      <span>${ly.icon} ${ly.name}</span>
-                      <span>${opened ? '✓ Opened' : unlocked ? 'Open Next' : '🔒'}</span>
-                    </button>
-                  `;
-                }).join('')}
-              </div>
-              <div class="ks2lab-detail-box">
-                <h4 class="ks2lab-detail-title">${curLayer.icon} ${curLayer.name}</h4>
-                <p class="ks2lab-detail-text">${curLayer.summary}</p>
-              </div>
-            </div>
-
-            <div class="ks2lab-card">
-              <span class="ks2lab-card-kicker">Part B • Royal Cartouche Decoder (${state.solvedCartouches.size}/2 Decoded)</span>
-              ${CARTOUCHE_PUZZLES.map((cp) => {
-                const solved = state.solvedCartouches.has(cp.id);
-                return `
-                  <div style="border-top:1px solid rgba(234,179,8,0.25);padding-top:8px;">
-                    <div style="font-size:0.8rem;font-weight:900;color:#fef08a;">${cp.ringTitle}</div>
-                    <div style="font-size:0.82rem;color:#bae6fd;margin:3px 0 6px;">${cp.glyphs}</div>
-                    <div class="ks2lab-opt-stack">
-                      ${cp.options
-                        .map((o) => {
-                          const cls =
-                            solved && o.correct
-                              ? 'is-correct'
-                              : state.wrongCartoucheOpt === `${cp.id}:${o.id}`
-                                ? 'is-wrong'
-                                : '';
-                          return `<button type="button" class="ks2lab-opt-btn ${cls}" data-cartouche-id="${cp.id}" data-cartouche-opt="${o.id}">${o.label}</button>`;
-                        })
-                        .join('')}
-                    </div>
-                  </div>
-                `;
-              }).join('')}
-            </div>
-          </div>
-        </div>
-      `;
-    }
-
-    // Stage 5: Egyptologist's Field Journal
-    const allSolved = isStageComplete('stage5');
+  /* ── COVER ─────────────────────────────────────────────────────────────── */
+  function renderCoverHTML() {
     return `
-      <div>
-        <div class="ks2lab-card" style="margin-bottom:14px;">
-          <div class="ks2lab-card-header">
-            <span class="ks2lab-card-kicker">Stage 5 of 5 • Egyptologist’s Field Journal</span>
-            <span class="ks2lab-badge">${state.journalCredited.size}/4 Verified</span>
-          </div>
-          <h3 class="ks2lab-card-title">Complete Your KV62 Archaeological Ethics and Evidence Check</h3>
-          <p class="ks2lab-card-prose">
-            Verify all four entries in your Valley of the Kings field journal to unlock your KV62 Field Egyptologist Certificate!
+      <div class="kv62-cover">
+        <figure class="kv62-cover-plate">
+          <img src="${ASSETS.carterShrine}" alt="Harry Burton's 1923 photograph of Howard Carter and Egyptian specialists opening Tutankhamun's gilded shrine inside Tomb KV62" class="archival-image" />
+          <figcaption>Harry Burton (1923) • Howard Carter and Egyptian specialists dismantling Tutankhamun’s gilded shrine inside Tomb KV62.</figcaption>
+        </figure>
+
+        <div class="kv62-cover-copy">
+          <span class="kv62-kicker">November 1922 • Valley of the Kings, Egypt</span>
+          <h1 class="kv62-cover-title">Candlelight in the Valley</h1>
+          <p class="kv62-cover-hook">
+            Six real tactile puzzles — zero multiple-choice quizzes. Slide rubble slabs, rebuild a broken seal, bounce sunlight with mirrors, pack a Cairo crate, align nested shrine rings, and decode Tutankhamun’s royal cartouche.
           </p>
-        </div>
-
-        <div class="ks2lab-quiz-grid">
-          ${JOURNAL_QUESTIONS.map((q) => {
-            const picked = state.journalAnswers[q.id];
-            const solved = q.options.some((o) => o.id === picked && o.correct);
-            return `
-              <div class="ks2lab-quiz-card ${solved ? 'is-solved' : ''}">
-                <p class="ks2lab-quiz-q">${q.question}</p>
-                <div class="ks2lab-opt-stack">
-                  ${q.options
-                    .map((o) => {
-                      let cls = '';
-                      if (picked === o.id) cls = o.correct ? 'is-correct' : 'is-wrong';
-                      return `<button type="button" class="ks2lab-opt-btn ${cls}" data-journal-q="${q.id}" data-journal-opt="${o.id}">${o.label}</button>`;
-                    })
-                    .join('')}
-                </div>
-                ${
-                  picked
-                    ? `<p class="ks2lab-quiz-feedback">${solved ? `✓ ${q.feedback}` : 'Re-check your KV62 excavation and conservation notes, then select the other statement!'}</p>`
-                    : ''
-                }
-              </div>
-            `;
-          }).join('')}
-        </div>
-
-        ${renderWorkbookCodeCardHTML({
-          slotLabel: 'OFFICIAL HISTORICAL VERDICT PHRASE • ANCIENT EGYPT',
-          phrase: 'TEN YEARS OF SCIENCE CONSERVED TUTANKHAMUN’S TOMB',
-          instruction:
-            'Record this unlocked Historical Verdict Phrase in your planner, exercise book, or digital class assignment (Teams / Google Classroom) to verify completion!',
-        })}
-
-        <div style="margin:10px 0;display:flex;gap:8px;flex-wrap:wrap;">
-          <button type="button" class="ks2lab-cta-primary" style="width:auto;padding:10px 18px;" data-cinema-start="epilogue">
-            🎬 Watch 2-Scene Voiced Tomb KV62 Cinematic Ending
-          </button>
-        </div>
-
-        ${
-          allSolved
-            ? `
-          <div class="ks2lab-cert-banner">
-            <div>
-              <div class="ks2lab-kicker" style="color:#fde047;">🏅 VALLEY OF THE KINGS EXPEDITION • HISTORYSTEP</div>
-              <h3 class="ks2lab-card-title" style="font-size:1.35rem;">KV62 Field Egyptologist Certificate Unlocked!</h3>
-              <div class="ks2lab-cert-pillars">
-                <span class="ks2lab-cert-pill">✓ 4 Nov 1922 Steps and Seal</span>
-                <span class="ks2lab-cert-pill">✓ Antechamber Candle Survey</span>
-                <span class="ks2lab-cert-pill">✓ 10-Year Scientific Conservation</span>
-                <span class="ks2lab-cert-pill">✓ Shrines, Coffins and Cartouches</span>
-              </div>
-            </div>
-            <button type="button" class="ks2lab-print-btn" data-action="print-cert">
-              🖨️ Print Egyptologist Certificate
-            </button>
+          <div class="kv62-cover-pills">
+            <span class="kv62-pill">6 Distinct Puzzles</span>
+            <span class="kv62-pill">Real 1922–25 Photos</span>
+            <span class="kv62-pill">12–15 Mins</span>
           </div>
-        `
-            : ''
-        }
+          <div class="kv62-cover-actions">
+            <button type="button" class="kv62-primary-btn" id="kv62-start-btn">Enter Room 1 →</button>
+            <button type="button" class="kv62-quiet-btn" id="kv62-prologue-btn">Watch 60s Voiced Opening</button>
+          </div>
+        </div>
       </div>
     `;
   }
 
-  function renderBottomNavHTML() {
-    const curIdx = Math.max(0, STEPS.findIndex((s) => s.id === state.step));
-    const prev = curIdx > 0 ? STEPS[curIdx - 1] : null;
-    const next = curIdx < STEPS.length - 1 ? STEPS[curIdx + 1] : null;
-    const curDone = state.step === 'cover' || isStageComplete(state.step);
-
-    let statusMsg = '<strong>Cover</strong> • Ready to enter the Valley of the Kings';
-    if (state.step === 'stage1') {
-      statusMsg = curDone
-        ? '<strong>✓ Stage 1 Complete!</strong> Sixteen steps & seal verified'
-        : `<strong>Stage 1 of 5</strong> • Uncovered ${state.stepsCluesFound.size}/4 staircase clues`;
-    } else if (state.step === 'stage2') {
-      statusMsg = curDone
-        ? '<strong>✓ Stage 2 Complete!</strong> Antechamber wonders logged'
-        : `<strong>Stage 2 of 5</strong> • Illuminated ${state.peepholeFound.size}/4 Antechamber wonders`;
-    } else if (state.step === 'stage3') {
-      statusMsg = curDone
-        ? '<strong>✓ Stage 3 Complete!</strong> 10-year conservation verified'
-        : `<strong>Stage 3 of 5</strong> • Completed ${state.conservedCount}/4 ordered conservation steps`;
-    } else if (state.step === 'stage4') {
-      statusMsg = curDone
-        ? '<strong>✓ Stage 4 Complete!</strong> Gold mask & cartouches decoded'
-        : `<strong>Stage 4 of 5</strong> • Layer ${state.maxLayerOpened + 1}/5 + ${state.solvedCartouches.size}/2 cartouches`;
-    } else if (state.step === 'stage5') {
-      statusMsg = curDone
-        ? `<strong>🏆 Lab Complete!</strong> Final Score: ${state.score} pts`
-        : `<strong>Stage 5 of 5</strong> • Verified ${state.journalCredited.size}/4 journal questions`;
-    }
-
-    return `
-      <button type="button" class="ks2lab-nav-btn" data-step-go="${prev ? prev.id : ''}" ${!prev ? 'disabled' : ''}>
-        ← Back
-      </button>
-      <div class="ks2lab-nav-status">${statusMsg}</div>
-      ${
-        next
-          ? `<button type="button" class="ks2lab-nav-btn ${curDone ? 'is-primary' : ''}" data-step-go="${next.id}">
-               ${state.step === 'cover' ? 'Start Stage 1 →' : 'Next Stage →'}
-             </button>`
-          : `<button type="button" class="ks2lab-nav-btn ${curDone ? 'is-primary' : ''}" data-action="${curDone ? 'print-cert' : ''}" ${!curDone ? 'disabled' : ''}>
-               🖨️ Certificate
-             </button>`
-      }
-    `;
-  }
-
-  function renderBrandBarHTML() {
-    const locks = ['stage1', 'stage2', 'stage3', 'stage4'].filter((id) => isStageComplete(id)).length;
-    return renderEscapeBrandBarHTML({
-      eraTag: 'KS2 • VALLEY OF THE KINGS (NOV 1922)',
-      locksCracked: locks,
-      totalLocks: 4,
-    });
-  }
-
-  function render(scrollToTop = false) {
-    if (unmounted || !shellEl) return;
-    shellEl.classList.toggle('ks2lab-is-fullscreen', state.isFullscreen);
-
-    const mutate = () => {
-      const brandEl = shellEl.querySelector('#ks2-tut-brand');
-      const topEl = shellEl.querySelector('#ks2-tut-topbar');
-      const speechEl = shellEl.querySelector('#ks2-tut-speech');
-      const bodyEl = shellEl.querySelector('#ks2-tut-body');
-      const navEl = shellEl.querySelector('#ks2-tut-bottom');
-      if (brandEl) brandEl.innerHTML = renderBrandBarHTML();
-      if (topEl) topEl.innerHTML = renderTopBarHTML();
-      if (speechEl) {
-        const hideSpeech = state.step === 'cover' || state.step === 'prologue' || state.step === 'epilogue';
-        speechEl.style.display = hideSpeech ? 'none' : '';
-        if (!hideSpeech) speechEl.innerHTML = renderSpeechBarHTML();
-      }
-      if (bodyEl) bodyEl.innerHTML = renderStageBodyHTML();
-      if (navEl) navEl.innerHTML = renderBottomNavHTML();
-    };
-
-    if (scrollToTop) {
-      mutate();
-      scrollLock.scrollToTopOnStepChange(state.isFullscreen);
-    } else {
-      scrollLock.preserve(mutate);
-    }
-  }
-
-  container.innerHTML = `
-    <div class="ks2lab-shell theme-tutankhamun ${state.isFullscreen ? 'ks2lab-is-fullscreen' : ''}">
-      <div id="ks2-tut-brand"></div>
-      <div class="ks2lab-topbar" id="ks2-tut-topbar"></div>
-      <div class="ks2lab-speech-bar" id="ks2-tut-speech" aria-live="polite"></div>
-      <div class="ks2lab-stage-slot" id="ks2-tut-body"></div>
-      <div class="ks2lab-bottom-nav" id="ks2-tut-bottom"></div>
-    </div>
-  `;
-
-  shellEl = container.querySelector('.ks2lab-shell');
-  scrollLock.bindShellPointerGuards(shellEl);
-
-  // Smooth 60 FPS Candlelight Peephole Pointer Panning (zero DOM rebuilds, pure CSS custom property update!)
-  shellEl.addEventListener(
-    'pointermove',
-    (e) => {
-      if (state.step !== 'stage2') return;
-      const peepEl = shellEl.querySelector('#ks2-kv62-peephole');
-      if (!peepEl) return;
-      const rect = peepEl.getBoundingClientRect();
-      if (
-        e.clientX < rect.left ||
-        e.clientX > rect.right ||
-        e.clientY < rect.top ||
-        e.clientY > rect.bottom
-      ) {
-        return;
-      }
-      const pctX = Math.max(8, Math.min(92, ((e.clientX - rect.left) / rect.width) * 100));
-      const pctY = Math.max(8, Math.min(92, ((e.clientY - rect.top) / rect.height) * 100));
-      state.torchX = Math.round(pctX * 10) / 10;
-      state.torchY = Math.round(pctY * 10) / 10;
-      if (!torchRafId && typeof requestAnimationFrame === 'function') {
-        torchRafId = requestAnimationFrame(() => {
-          torchRafId = 0;
-          const liveEl = shellEl?.querySelector('#ks2-kv62-peephole');
-          if (liveEl) {
-            liveEl.style.setProperty('--torch-x', `${state.torchX}%`);
-            liveEl.style.setProperty('--torch-y', `${state.torchY}%`);
-          }
-        });
-      }
-    },
-    { passive: true },
-  );
-
-  shellEl.addEventListener('change', (e) => {
-    const sel = e.target.closest('#ks2-tut-mob-select');
-    if (sel && sel.value) {
-      sound.click();
-      goToStep(sel.value);
-    }
-  });
-
-  shellEl.addEventListener('click', (e) => {
-    const cStart = e.target.closest('[data-cinema-start]');
-    if (cStart) {
-      const mode = cStart.getAttribute('data-cinema-start');
-      state.cinemaIdx = 0;
-      goToStep(mode);
-      return;
-    }
-
-    const cNext = e.target.closest('[data-cinema-next]');
-    if (cNext) {
-      const mode = cNext.getAttribute('data-cinema-next');
-      const arr = mode === 'epilogue' ? KV62_EPILOGUE : KV62_PROLOGUE;
-      state.cinemaIdx = Math.min(arr.length - 1, (state.cinemaIdx || 0) + 1);
-      sound.click();
-      render(false);
-      cinemaVoice.play(`${mode === 'epilogue' ? 'kv62_end' : 'kv62_pro'}_${state.cinemaIdx + 1}`);
-      return;
-    }
-
-    const cDot = e.target.closest('[data-cinema-dot]');
-    if (cDot) {
-      state.cinemaIdx = Number(cDot.getAttribute('data-cinema-dot')) || 0;
-      render(false);
-      cinemaVoice.play(`${state.step === 'epilogue' ? 'kv62_end' : 'kv62_pro'}_${state.cinemaIdx + 1}`);
-      return;
-    }
-
-    if (e.target.closest('[data-cinema-replay]')) {
-      cinemaVoice.replay();
-      return;
-    }
-
-    const stepBtn = e.target.closest('[data-step-go]');
-    if (stepBtn) {
-      const target = stepBtn.getAttribute('data-step-go');
-      if (target) {
-        cinemaVoice.stop();
-        sound.click();
-        goToStep(target);
-      }
-      return;
-    }
-
-    const actionEl = e.target.closest('[data-action]');
-    if (actionEl) {
-      const act = actionEl.getAttribute('data-action');
-      if (act === 'toggle-sound') {
-        const isStage = !['cover', 'prologue', 'epilogue'].includes(state.step);
-        const nowMuted = sound.toggleMute(isStage ? state.speechText : '');
-        cinemaVoice.setMuted(nowMuted);
-        render(false);
-      } else if (act === 'reset-lab') {
-        if (!state.resetArmed) {
-          state.resetArmed = true;
-          sound.warn();
-          if (resetArmTimer) clearTimeout(resetArmTimer);
-          resetArmTimer = setTimeout(() => {
-            if (unmounted) return;
-            state.resetArmed = false;
-            render(false);
-          }, 3500);
-          render(false);
-        } else {
-          if (resetArmTimer) clearTimeout(resetArmTimer);
-          resetLab();
-        }
-      } else if (act === 'toggle-fs') {
-        state.isFullscreen = !state.isFullscreen;
-        if (state.isFullscreen) fsSync.requestFs();
-        else fsSync.exitFs();
-        mountCfg.onToggleWindowMode?.(state.isFullscreen);
-        render(false);
-      } else if (act === 'close-lab') {
-        teardown();
-        mountCfg.onClose?.();
-      } else if (act === 'print-cert') {
-        openCertificateWindow();
-      }
-      return;
-    }
-
-    // Stage 1: Sixteen Steps & Seal
-    const scEl = e.target.closest('[data-step-clue]');
-    if (scEl) {
-      const cId = scEl.getAttribute('data-step-clue');
-      const clue = EXCAVATION_CLUES.find((c) => c.id === cId);
-      if (!clue) return;
-      state.activeStepClue = clue.id;
-      if (!state.stepsCluesFound.has(clue.id)) {
-        state.stepsCluesFound.add(clue.id);
-        addScore(12);
-      }
-      sound.click();
-      say(clue.icon, clue.speaker, clue.quote, !sound.muted);
-      save();
-      render(false);
-      return;
-    }
-
-    // Stage 2: Candlelight Peephole Spots
-    const peepEl = e.target.closest('[data-peep-spot]');
-    if (peepEl) {
-      const pId = peepEl.getAttribute('data-peep-spot');
-      const spot = PEEPHOLE_SPOTS.find((s) => s.id === pId);
-      if (!spot) return;
-      state.activePeepholeId = spot.id;
-      state.torchX = spot.cx;
-      state.torchY = spot.cy;
-      if (!state.peepholeFound.has(spot.id)) {
-        state.peepholeFound.add(spot.id);
-        addScore(12);
-        sound.shimmer();
-      } else {
-        sound.click();
-      }
-      say(spot.icon, 'Howard Carter • 26 November 1922', spot.quote, !sound.muted);
-      save();
-      render(false);
-      return;
-    }
-
-    // Stage 3: Ordered Conservation Bench
-    const consBtn = e.target.closest('[data-conserve-id]');
-    if (consBtn) {
-      const cId = consBtn.getAttribute('data-conserve-id');
-      const cs = CONSERVATION_STEPS.find((item) => item.id === cId);
-      if (!cs) return;
-      if (cs.order <= state.conservedCount) {
-        sound.click();
-        say(cs.icon, cs.title, cs.detail, !sound.muted);
-        render(false);
-        return;
-      }
-      if (cs.order === state.conservedCount + 1) {
-        state.conservedCount = cs.order;
-        state.wrongConservationId = '';
-        addScore(14);
-        sound.success();
-        say(cs.icon, `KV62 Conservation • ${cs.title}`, cs.detail, !sound.muted);
-      } else {
-        state.wrongConservationId = cs.id;
-        sound.warn();
-        say(
-          '🧪',
-          'Alfred Lucas • Conservation Chemist',
-          `Hold on! Complete Step ${state.conservedCount + 1} first—never move or pack a 3,300-year-old artefact before photographing, numbering, and waxing it!`,
-          !sound.muted,
+  /* ── ROOM 1: SLIDING-BLOCK CLEARANCE ("RUSH HOUR") ─────────────────────── */
+  function renderRoom1HTML() {
+    const emptyBtns = [];
+    for (let r = 0; r < 5; r += 1) {
+      for (let c = 0; c < 5; c += 1) {
+        emptyBtns.push(
+          `<button type="button" class="kv62-rh-cell-btn" data-r1-cell="${r},${c}" style="left:${c * 20}%;top:${r * 20}%;" aria-label="Grid square row ${r + 1}, column ${c + 1}"></button>`,
         );
       }
-      save();
-      render(false);
-      return;
     }
 
-    // Stage 4: Nested Shrines & Coffins + Cartouche Decoder
-    const layerEl = e.target.closest('[data-layer-pick]');
-    if (layerEl) {
-      const depth = Number(layerEl.getAttribute('data-layer-pick'));
-      if (Number.isNaN(depth) || depth > state.maxLayerOpened + 1) return;
-      const layer = NESTED_LAYERS[depth];
-      if (!layer) return;
-      state.activeLayerDepth = depth;
-      if (depth > state.maxLayerOpened) {
-        state.maxLayerOpened = depth;
-        addScore(10);
-        sound.shimmer();
-      } else {
-        sound.click();
-      }
-      say(layer.icon, layer.name, layer.summary, !sound.muted);
-      save();
-      render(false);
-      return;
-    }
+    const blocksHTML = state.r1Blocks
+      .map((b) => {
+        const isSel = state.r1Selected === b.id;
+        const canMinus = !state.r1Solved && canMoveR1(state.r1Blocks, b.id, -1);
+        const canPlus = !state.r1Solved && canMoveR1(state.r1Blocks, b.id, 1);
+        const w = b.dir === 'h' ? b.len * 20 : 20;
+        const h = b.dir === 'v' ? b.len * 20 : 20;
+        const arrows =
+          b.dir === 'h'
+            ? `<button type="button" class="kv62-rh-arrow is-left" data-r1-move="${b.id}:-1" ${canMinus ? '' : 'disabled'} aria-label="Move ${b.label} left">◀</button>
+               <button type="button" class="kv62-rh-arrow is-right" data-r1-move="${b.id}:1" ${canPlus ? '' : 'disabled'} aria-label="Move ${b.label} right">▶</button>`
+            : `<button type="button" class="kv62-rh-arrow is-up" data-r1-move="${b.id}:-1" ${canMinus ? '' : 'disabled'} aria-label="Move ${b.label} up">▲</button>
+               <button type="button" class="kv62-rh-arrow is-down" data-r1-move="${b.id}:1" ${canPlus ? '' : 'disabled'} aria-label="Move ${b.label} down">▼</button>`;
+        return `
+          <div class="kv62-rh-block ${b.target ? 'is-target' : ''} ${isSel ? 'is-selected' : ''} ${b.dir === 'v' ? 'is-vertical' : ''}"
+               data-r1-block="${b.id}"
+               style="left:${b.c * 20}%;top:${b.r * 20}%;width:${w}%;height:${h}%;">
+            <div class="kv62-rh-body" role="button" tabindex="0" aria-label="${b.label}">
+              <span class="kv62-rh-label">${b.label}</span>
+              ${arrows}
+            </div>
+          </div>
+        `;
+      })
+      .join('');
 
-    const cartBtn = e.target.closest('[data-cartouche-id]');
-    if (cartBtn) {
-      const cId = cartBtn.getAttribute('data-cartouche-id');
-      const optId = cartBtn.getAttribute('data-cartouche-opt');
-      const cp = CARTOUCHE_PUZZLES.find((item) => item.id === cId);
-      const opt = cp?.options.find((o) => o.id === optId);
-      if (!cp || !opt) return;
-      if (opt.correct) {
-        state.wrongCartoucheOpt = '';
-        if (!state.solvedCartouches.has(cp.id)) {
-          state.solvedCartouches.add(cp.id);
-          addScore(15);
+    const leftHTML = state.r1Solved
+      ? `
+        <div class="kv62-visual-frame is-panoramic">
+          <img src="${ASSETS.valleyCliffs}" alt="Panoramic photograph of the limestone cliffs and valley floor in the Valley of the Kings, Luxor" class="archival-image" />
+        </div>
+        <div class="kv62-visual-caption">
+          <strong>Valley of the Kings (4 Nov 1922):</strong> Clearing old stone huts and rubble finally exposed sixteen rock-cut steps descending to Tutankhamun’s lost doorway.
+        </div>
+      `
+      : `
+        <div class="kv62-board-card">
+          <div class="kv62-board-meta">
+            <span>5×5 Dig Trench • Moves: <strong id="kv62-r1-moves">${state.r1Moves}</strong></span>
+            <button type="button" class="kv62-icon-btn" id="kv62-r1-reset">↺ Reset Blocks</button>
+          </div>
+          <div class="kv62-rh-wrap">
+            <div class="kv62-rh-grid" id="kv62-rh-grid">
+              ${emptyBtns.join('')}
+              ${blocksHTML}
+            </div>
+            <div class="kv62-rh-exit-tag">STEP<br/>1 →</div>
+          </div>
+          <div class="kv62-visual-caption">
+            <strong>Drag any block</strong> or tap its <strong>◀ ▶ ▲ ▼ arrows</strong>. Stone beams only slide lengthwise.
+          </div>
+        </div>
+      `;
+
+    return `
+      <div class="kv62-stage">
+        <div class="kv62-visual-col">${leftHTML}</div>
+        <div class="kv62-mystery-card">
+          <span class="kv62-kicker">Room 1 of 6 • Sliding-Block Puzzle</span>
+          <h2 class="kv62-title">The Buried Staircase</h2>
+          <p class="kv62-story">
+            For 3,000 years, dumped limestone and ancient workmen’s huts completely buried the staircase to the boy-${renderGlossaryTermHTML('pharaoh', 'An ancient Egyptian king or queen.')} Tutankhamun’s tomb. On 4 November 1922, water-boy Hussein Abdel Rassoul helped spot the very first step.
+          </p>
+          <div class="kv62-goal-box">
+            <strong>Your Goal:</strong> Slide the stone slabs out of row 3 until the golden <strong>STEP 1</strong> block reaches the right exit gate.
+          </div>
+          ${
+            state.r1Solved
+              ? `<div class="kv62-reveal"><strong>Staircase Cleared in ${state.r1Moves} Moves!</strong> Sixteen steps led down to a plastered doorway sealed with royal stamps.</div>
+                 <button type="button" class="kv62-primary-btn" data-kv62-go="room2" data-kv62-continue="room2">Continue to Room 2 →</button>`
+              : ''
+          }
+          <div id="kv62-clue-slot">${renderClueInnerHTML()}</div>
+        </div>
+      </div>
+    `;
+  }
+
+  /* ── ROOM 2: 3×3 SHATTERED SEAL ROTATION ───────────────────────────────── */
+  function renderRoom2HTML() {
+    const alignedCount = state.r2Rots.filter((d) => ((d % 360) + 360) % 360 === 0).length;
+    const tilesHTML = state.r2Rots
+      .map((deg, idx) => {
+        const r = Math.floor(idx / 3);
+        const c = idx % 3;
+        const posX = c * 50;
+        const posY = r * 50;
+        const isAnchor = idx === 4;
+        const edgeCls = [
+          r === 0 ? 'edge-t' : '',
+          r === 2 ? 'edge-b' : '',
+          c === 0 ? 'edge-l' : '',
+          c === 2 ? 'edge-r' : '',
+        ].join(' ');
+        return `
+          <button type="button"
+                  class="kv62-seal-tile ${edgeCls} ${isAnchor ? 'is-anchor' : ''}"
+                  data-r2-tile="${idx}"
+                  ${isAnchor || state.r2Solved ? 'disabled' : ''}
+                  style="background-image:url('${ASSETS.anubisStatue}');background-size:300% 300%;background-position:${posX}% ${posY}%;transform:rotate(${deg}deg);"
+                  aria-label="${isAnchor ? 'Centre anchor tile (fixed upright)' : `Rotate tile ${idx + 1} clockwise`}"></button>
+        `;
+      })
+      .join('');
+
+    return `
+      <div class="kv62-stage">
+        <div class="kv62-visual-col">
+          <div class="kv62-board-card">
+            <div class="kv62-board-meta">
+              <span>Anubis Guardian Plate • Aligned: <strong>${alignedCount} / 9</strong></span>
+              ${!state.r2Solved ? `<button type="button" class="kv62-icon-btn" id="kv62-r2-reset">↺ Scramble</button>` : '<span>✓ Sealed</span>'}
+            </div>
+            <div class="kv62-seal-grid ${state.r2Solved ? 'is-sealed' : ''}">
+              ${tilesHTML}
+            </div>
+            <div class="kv62-visual-caption">
+              ${
+                state.r2Solved
+                  ? '<strong>Anubis Guardian (Tomb Seal):</strong> With the doorway seal restored, Carter confirmed the royal tomb had not been emptied by ancient thieves.'
+                  : '<strong>Tip:</strong> Tap any fractured piece to spin it 90° clockwise. Match the golden outer rim around all four edges!'
+              }
+            </div>
+          </div>
+        </div>
+
+        <div class="kv62-mystery-card">
+          <span class="kv62-kicker">Room 2 of 6 • Reconstruction Puzzle</span>
+          <h2 class="kv62-title">The Broken Necropolis Seal</h2>
+          <p class="kv62-story">
+            At the foot of the stairs stood a plastered doorway stamped with the jackal god Anubis — proof of an intact royal ${renderGlossaryTermHTML('necropolis', 'A sacred ancient burial city where kings and nobles were laid to rest.')} seal. Time and damp plaster cracked the record image into nine rotated fragments.
+          </p>
+          <div class="kv62-goal-box">
+            <strong>Your Goal:</strong> Rotate the 8 outer tiles around the fixed centre <strong>Anchor</strong> until the full golden frame and Anubis statue snap together upright.
+          </div>
+          ${
+            state.r2Solved
+              ? `<div class="kv62-reveal"><strong>Royal Seal Restored!</strong> The doorway belongs to Pharaoh Tutankhamun — ready to open the Antechamber.</div>
+                 <button type="button" class="kv62-primary-btn" data-kv62-go="room3" data-kv62-continue="room3">Continue to Room 3 →</button>`
+              : ''
+          }
+          <div id="kv62-clue-slot">${renderClueInnerHTML()}</div>
+        </div>
+      </div>
+    `;
+  }
+
+  /* ── ROOM 3: 5×4 MIRROR & SUNLIGHT BEAM ────────────────────────────────── */
+  function renderRoom3HTML() {
+    const { segs, hitMirrors, hitTarget } = traceMirrorBeam(state.r3Mirrors);
+    const mirrorByCoord = new Map(R3_MIRROR_COORDS.map((m) => [`${m.r},${m.c}`, m]));
+
+    let cellsHTML = '';
+    for (let r = 0; r < R3_ROWS; r += 1) {
+      for (let c = 0; c < R3_COLS; c += 1) {
+        const k = `${r},${c}`;
+        const isWall = R3_WALLS.has(k);
+        const obstacle = R3_OBSTACLES[k];
+        const isSource = r === 0 && c === 0;
+        const isTarget = r === 1 && c === 4;
+        const mir = mirrorByCoord.get(k);
+        const cellSegs = segs.get(k) || new Set();
+        const beamHTML = [...cellSegs].map((s) => `<div class="kv62-beam seg-${s}"></div>`).join('');
+
+        let cls = 'kv62-mcell';
+        if (isWall) cls += ' is-wall';
+        if (obstacle) cls += ' is-obstacle';
+        if (isSource) cls += ' is-source';
+        if (isTarget) cls += ` is-target ${hitTarget ? 'is-lit' : ''}`;
+
+        let inner = beamHTML;
+        if (isSource) inner += `<span class="kv62-mcell-tag">☀<br/>Valley Sun</span>`;
+        else if (isTarget) inner += `<span class="kv62-mcell-tag">${hitTarget ? '✓ LIT!' : '🚪'}<br/>Burial Door</span>`;
+        else if (obstacle) inner += `<span class="kv62-mcell-tag">${obstacle}</span>`;
+        else if (mir) {
+          const ang = state.r3Mirrors[mir.id];
+          inner += `<button type="button"
+                            class="kv62-mirror-btn ${hitMirrors.has(mir.id) ? 'is-hit' : ''}"
+                            data-r3-mirror="${mir.id}"
+                            ${state.r3Solved ? 'disabled' : ''}
+                            aria-label="Rotate brass mirror ${mir.id.toUpperCase()} (currently ${ang})">
+                      <span class="kv62-mirror-bar ${ang === '/' ? 'is-slash' : 'is-backslash'}"></span>
+                    </button>`;
+        } else if (R3_LABELS[k]) {
+          inner += `<span class="kv62-mcell-tag">${R3_LABELS[k]}</span>`;
         }
-        sound.success();
-        say('☥', cp.ringTitle, cp.explain, !sound.muted);
-      } else {
-        state.wrongCartoucheOpt = `${cp.id}:${optId}`;
-        sound.warn();
-        say('🔎', 'Dr Nadia El-Sayed • Hieroglyph Clue', 'Check the symbols Ra (Sun Disc), Scarab, Ankh (Life), and Amun!', !sound.muted);
+        cellsHTML += `<div class="${cls}">${inner}</div>`;
       }
-      save();
-      render(false);
-      return;
     }
 
-    // Stage 5: Field Journal Questions
-    const jBtn = e.target.closest('[data-journal-q]');
-    if (jBtn) {
-      const qId = jBtn.getAttribute('data-journal-q');
-      const optId = jBtn.getAttribute('data-journal-opt');
-      const q = JOURNAL_QUESTIONS.find((item) => item.id === qId);
-      const opt = q?.options.find((o) => o.id === optId);
-      if (!q || !opt) return;
-      state.journalAnswers[qId] = optId;
-      if (opt.correct) {
-        if (!state.journalCredited.has(qId)) {
-          state.journalCredited.add(qId);
-          addScore(state.journalHadWrong.has(qId) ? 8 : 15);
-        }
-        sound.success();
-        say('🏅', 'Howard Carter • Journal Entry Verified', q.feedback, !sound.muted);
-      } else {
-        state.journalHadWrong.add(qId);
-        sound.warn();
-        say('🔎', 'Howard Carter • Check Your Field Notes', 'Re-check your KV62 clues and try the other statement!', !sound.muted);
+    const leftHTML = state.r3Solved
+      ? `
+        <div class="kv62-board-card">
+          <div class="kv62-dual-plates">
+            <figure>
+              <img src="${ASSETS.goldenThrone}" alt="Tutankhamun's golden throne inlaid with silver and glass" class="archival-image" />
+              <figcaption>Golden Throne (Antechamber)</figcaption>
+            </figure>
+            <figure>
+              <img src="${ASSETS.chariotChest}" alt="Painted wooden chest depicting Tutankhamun in his chariot" class="archival-image" />
+              <figcaption>Painted Chariot Chest</figcaption>
+            </figure>
+          </div>
+          <div class="kv62-visual-caption">
+            <strong>“Yes, Wonderful Things!” (26 Nov 1922):</strong> Photographer Harry Burton really bounced sunlight with mirrors inside KV62 so delicate gilded finds would not overheat!
+          </div>
+        </div>
+      `
+      : `
+        <div class="kv62-board-card">
+          <div class="kv62-board-meta">
+            <span>KV62 Top-Down Floor Plan • Mirrors: <strong>5</strong></span>
+            <span>${hitMirrors.size} lit • ${hitTarget ? 'Door Hit!' : 'Dark'}</span>
+          </div>
+          <div class="kv62-mirror-grid">${cellsHTML}</div>
+          <div class="kv62-visual-caption">
+            <strong>Tap any brass mirror</strong> to flip it (<code>/</code> ↔ <code>\\</code>). Avoid the stone walls and stacked <strong>Chariots</strong>!
+          </div>
+        </div>
+      `;
+
+    return `
+      <div class="kv62-stage">
+        <div class="kv62-visual-col">${leftHTML}</div>
+        <div class="kv62-mystery-card">
+          <span class="kv62-kicker">Room 3 of 6 • Light-Beam Geometry</span>
+          <h2 class="kv62-title">First Light in the Antechamber</h2>
+          <p class="kv62-story">
+            Hot oil lamps threatened to crack the tomb’s delicate gold and paint. Following real 1922 photography methods, you need to bounce cool desert sunlight from the valley stairs down through the dark ${renderGlossaryTermHTML('antechamber', 'The first outer hall inside an Egyptian tomb, before the Burial Chamber.')} to reveal the sealed door between the twin guardians.
+          </p>
+          <div class="kv62-goal-box">
+            <strong>Your Goal:</strong> Flip the five brass mirrors so the golden sunbeam reflects cleanly onto the <strong>Burial Door</strong>.
+          </div>
+          ${
+            state.r3Solved
+              ? `<div class="kv62-reveal"><strong>Burial Door Illuminated!</strong> Sunlight revealed the sealed wall flanked by two dark guardian statues.</div>
+                 <button type="button" class="kv62-primary-btn" data-kv62-go="room4" data-kv62-continue="room4">Continue to Room 4 →</button>`
+              : ''
+          }
+          <div id="kv62-clue-slot">${renderClueInnerHTML()}</div>
+        </div>
+      </div>
+    `;
+  }
+
+  /* ── ROOM 4: 4×4 CONSERVATION PACKING CRATE ────────────────────────────── */
+  function renderRoom4HTML() {
+    const occ = buildR4Occupancy(state.r4Placed);
+    const previewCells = new Map();
+    if (!state.r4Solved && state.r4Selected && state.r4Hover) {
+      const piece = R4_PIECES.find((p) => p.id === state.r4Selected);
+      if (piece) {
+        const ok = canPlaceR4(piece.id, state.r4Rots[piece.id], state.r4Hover.r, state.r4Hover.c, state.r4Placed);
+        rotateShape(piece.base, state.r4Rots[piece.id]).forEach(([dr, dc]) => {
+          const rr = state.r4Hover.r + dr;
+          const cc = state.r4Hover.c + dc;
+          if (rr >= 0 && rr < 4 && cc >= 0 && cc < 4) previewCells.set(`${rr},${cc}`, ok);
+        });
       }
-      save();
-      render(false);
     }
+
+    const winCheck = checkR4Win(state.r4Placed);
+    const placedCount = Object.keys(state.r4Placed).filter((k) => Boolean(state.r4Placed[k])).length;
+
+    let gridHTML = '';
+    for (let r = 0; r < 4; r += 1) {
+      for (let c = 0; c < 4; c += 1) {
+        const k = `${r},${c}`;
+        const pid = occ.get(k);
+        const piece = pid ? R4_PIECES.find((p) => p.id === pid) : null;
+        const isStar = r === 0 && c === 3;
+        const prev = previewCells.has(k) ? previewCells.get(k) : null;
+        const cls = [
+          'kv62-crate-cell',
+          isStar && !piece ? 'is-star' : '',
+          piece ? 'is-filled' : '',
+          prev === true ? 'is-preview-ok' : '',
+          prev === false ? 'is-preview-bad' : '',
+        ].join(' ');
+        const style = piece
+          ? `border-color:${piece.color};background-image:linear-gradient(rgba(10,12,18,0.28), rgba(10,12,18,0.28)), url('${piece.img}');`
+          : '';
+        const label = piece
+          ? `<span class="kv62-crate-label">${piece.fragile ? '★ ' : ''}${piece.name.split(' ')[0]}</span>`
+          : isStar
+            ? '<span>★<br/>Fragile</span>'
+            : '';
+        gridHTML += `<button type="button" class="${cls}" data-r4-cell="${r},${c}" style="${style}" aria-label="Crate cell row ${r + 1}, col ${c + 1}${piece ? ` containing ${piece.name}` : isStar ? ' fragile cushion slot' : ''}">${label}</button>`;
+      }
+    }
+
+    const trayHTML = R4_PIECES.map((p) => {
+      const placed = Boolean(state.r4Placed[p.id]);
+      const sel = state.r4Selected === p.id;
+      const pts = rotateShape(p.base, state.r4Rots[p.id]);
+      const maxR = Math.max(...pts.map((x) => x[0])) + 1;
+      const maxC = Math.max(...pts.map((x) => x[1])) + 1;
+      const ptSet = new Set(pts.map(([rr, cc]) => `${rr},${cc}`));
+      let dots = '';
+      for (let rr = 0; rr < maxR; rr += 1) {
+        for (let cc = 0; cc < maxC; cc += 1) {
+          dots += `<span class="kv62-mini-dot" style="background:${ptSet.has(`${rr},${cc}`) ? p.color : 'transparent'};"></span>`;
+        }
+      }
+      return `
+        <button type="button" class="kv62-tray-btn ${sel ? 'is-selected' : ''} ${placed ? 'is-placed' : ''}" data-r4-piece="${p.id}">
+          <span class="kv62-mini-shape" style="grid-template-columns:repeat(${maxC},9px);grid-template-rows:repeat(${maxR},9px);">${dots}</span>
+          <span class="kv62-tray-info">
+            <span class="kv62-tray-name">${p.name} ${placed ? '✓' : ''}</span>
+            <span class="kv62-tray-sub">${p.sub}</span>
+          </span>
+        </button>
+      `;
+    }).join('');
+
+    const leftHTML = state.r4Solved
+      ? `
+        <div class="kv62-visual-frame">
+          <img src="${ASSETS.carterShrine}" alt="Harry Burton 1923 photograph of Howard Carter and Egyptian specialists gently bracing timber beams inside KV62" class="archival-image" />
+        </div>
+        <div class="kv62-visual-caption">
+          <strong>Tomb 15 Conservation Lab (1923):</strong> Chemist Alfred Lucas and the team photographed, numbered, waxed, and safely packed over 5,000 finds across ten careful years.
+        </div>
+      `
+      : `
+        <div class="kv62-board-card">
+          <div class="kv62-board-meta">
+            <span>Cairo Museum Crate • Packed: <strong>${placedCount} / 5</strong></span>
+            <span>★ = Cushion Slot</span>
+          </div>
+          <div class="kv62-crate-grid" id="kv62-crate-grid">${gridHTML}</div>
+          <div class="kv62-action-row" style="justify-content:center;">
+            <button type="button" class="kv62-quiet-btn" id="kv62-r4-rotate" ${state.r4Selected ? '' : 'disabled'}>↻ Rotate 90°</button>
+            <button type="button" class="kv62-quiet-btn" id="kv62-r4-clear">↺ Clear Crate</button>
+          </div>
+        </div>
+      `;
+
+    return `
+      <div class="kv62-stage">
+        <div class="kv62-visual-col">${leftHTML}</div>
+        <div class="kv62-mystery-card">
+          <span class="kv62-kicker">Room 4 of 6 • Spatial Packing Puzzle</span>
+          <h2 class="kv62-title">The Cairo Conservation Crate</h2>
+          <p class="kv62-story">
+            Every delicate artefact had to travel safely to Cairo Museum without bumping or crushing its neighbours. Pick a find below, rotate it to fit, then tap a crate square to pack it (tap any packed piece to lift it back out).
+          </p>
+          <div class="kv62-goal-box">
+            <strong>Your Goal:</strong> Pack all <strong>5 finds</strong> into the 4×4 crate with zero gaps — and make sure the fragile <strong>Floral Collar</strong> rests on the <strong>★ cushion slot</strong>.
+          </div>
+          ${!state.r4Solved ? `<div class="kv62-tray">${trayHTML}</div>` : ''}
+          ${
+            !state.r4Solved && winCheck.almost
+              ? `<div class="kv62-status-note">So close! Every slot is full — swap the pieces so the fragile <strong>Floral Collar</strong> covers the <strong>★ cushion corner</strong>.</div>`
+              : ''
+          }
+          ${
+            state.r4Solved
+              ? `<div class="kv62-reveal"><strong>Crate Sealed Safely!</strong> Ten years of careful ${renderGlossaryTermHTML('conservation', 'Careful science to record and protect old finds so they do not crumble.')} saved Tutankhamun’s story intact.</div>
+                 <button type="button" class="kv62-primary-btn" data-kv62-go="room5" data-kv62-continue="room5">Continue to Room 5 →</button>`
+              : ''
+          }
+          <div id="kv62-clue-slot">${renderClueInnerHTML()}</div>
+        </div>
+      </div>
+    `;
+  }
+
+  /* ── ROOM 5: COUPLED CONCENTRIC SHRINE DIALS ────────────────────────────── */
+  function renderRoom5HTML() {
+    const oAligned = state.r5Dials.outer % 4 === 0;
+    const mAligned = state.r5Dials.middle % 4 === 0;
+    const iAligned = state.r5Dials.inner % 4 === 0;
+
+    const ringMarks = `
+      <span class="kv62-ring-mark m-n">N</span>
+      <span class="kv62-ring-mark m-e">E</span>
+      <span class="kv62-ring-mark m-s">S</span>
+      <span class="kv62-ring-mark m-w">W</span>
+    `;
+
+    const leftHTML = state.r5Solved
+      ? `
+        <div class="kv62-visual-frame">
+          <img src="${ASSETS.gildedCoffin}" alt="Gilded wooden ancient Egyptian anthropoid mummy coffin" class="archival-image" />
+        </div>
+        <div class="kv62-visual-caption">
+          <strong>Nested Coffins (1925):</strong> Inside four giant gilded shrines and the red stone sarcophagus lay three nested coffins — the innermost made of 110 kg solid gold.
+        </div>
+      `
+      : `
+        <div class="kv62-board-card">
+          <div class="kv62-board-meta">
+            <span>Burial Chamber Shrine Lock</span>
+            <span>${[oAligned, mAligned, iAligned].filter(Boolean).length} / 3 at North</span>
+          </div>
+          <div class="kv62-dial-stage">
+            <div class="kv62-dial-sightline">▲ NORTH</div>
+            <div class="kv62-dial-beam"></div>
+            <div class="kv62-ring is-outer ${oAligned ? 'is-aligned' : ''}" style="transform:rotate(${state.r5Dials.outer * 90}deg);">${ringMarks}</div>
+            <div class="kv62-ring is-middle ${mAligned ? 'is-aligned' : ''}" style="transform:rotate(${state.r5Dials.middle * 90}deg);">${ringMarks}</div>
+            <div class="kv62-ring is-inner ${iAligned ? 'is-aligned' : ''}" style="transform:rotate(${state.r5Dials.inner * 90}deg);">${ringMarks}</div>
+            <div class="kv62-dial-core">Stone<br/>Sarcophagus</div>
+          </div>
+          <div class="kv62-visual-caption">
+            <strong>Ancient Carpenter Marks:</strong> Turning an inner shrine ring pulls the ring beside it. Line all three glowing <strong>N</strong> tabs straight up under <strong>▲ NORTH</strong>.
+          </div>
+        </div>
+      `;
+
+    return `
+      <div class="kv62-stage">
+        <div class="kv62-visual-col">${leftHTML}</div>
+        <div class="kv62-mystery-card">
+          <span class="kv62-kicker">Room 5 of 6 • Coupled Mechanical Lock</span>
+          <h2 class="kv62-title">The Four Nested Shrines</h2>
+          <p class="kv62-story">
+            Inside the Burial Chamber, four gilded shrines sat nested like giant wooden boxes — built so tightly Carter had to decode the ancient carpenters’ compass marks (<em>North, South, East, West</em>) to slide the joints apart safely.
+          </p>
+          <div class="kv62-goal-box">
+            <strong>Your Goal:</strong> Turn the three coupled rings until <strong>Outer</strong>, <strong>Middle</strong>, and <strong>Inner</strong> all point <strong>N</strong> straight up at the golden arrow.
+          </div>
+          ${
+            !state.r5Solved
+              ? `<div class="kv62-dial-btns">
+                   <button type="button" class="kv62-dial-btn" data-r5-turn="inner">
+                     <span>↻ Turn Inner Ring ${iAligned ? '✓' : ''}</span>
+                     <small>moves Inner + Middle</small>
+                   </button>
+                   <button type="button" class="kv62-dial-btn" data-r5-turn="middle">
+                     <span>↻ Turn Middle Ring ${mAligned ? '✓' : ''}</span>
+                     <small>moves Middle + Outer</small>
+                   </button>
+                   <button type="button" class="kv62-dial-btn" data-r5-turn="outer">
+                     <span>↻ Turn Outer Ring ${oAligned ? '✓' : ''}</span>
+                     <small>moves Outer only</small>
+                   </button>
+                   <button type="button" class="kv62-quiet-btn" id="kv62-r5-reset">↺ Reset Dials</button>
+                 </div>`
+              : `<div class="kv62-reveal"><strong>All Three Shrines Aligned!</strong> The gilded panels slide free, revealing the heavy red stone sarcophagus.</div>
+                 <button type="button" class="kv62-primary-btn" data-kv62-go="room6" data-kv62-continue="room6">Continue to Room 6 →</button>`
+          }
+          <div id="kv62-clue-slot">${renderClueInnerHTML()}</div>
+        </div>
+      </div>
+    `;
+  }
+
+  /* ── ROOM 6: COMPARATIVE CIPHER + CARTOUCHE CRYPTEX ─────────────────────── */
+  function renderRoom6HTML() {
+    const cooling = cooldown.isCoolingDown();
+    const slotNames = ['TUT', 'ANKH', 'AMUN'];
+
+    const leftHTML = state.r6Solved
+      ? `
+        <div class="kv62-visual-frame">
+          <img src="${ASSETS.deathMask}" alt="Solid gold funerary mask of Pharaoh Tutankhamun inlaid with blue glass and lapis lazuli" class="archival-image" />
+        </div>
+        <div class="kv62-visual-caption">
+          <strong>The 11 kg Solid Gold Mask (Cairo Museum):</strong> Crafted from gold and lapis lazuli to protect Tutankhamun — “Living Image of Amun” — in the afterlife.
+        </div>
+      `
+      : `
+        <div class="kv62-board-card">
+          <div class="kv62-board-meta">
+            <span>Carved Reference Stone • Compare Shared Symbols</span>
+          </div>
+          <div class="kv62-cipher-stone">
+            <div class="kv62-cipher-row">
+              <span class="kv62-cipher-word">AMUN-HOTEP</span>
+              <span class="kv62-cipher-glyphs">
+                <span class="kv62-glyph-chip">🪶 Reed-Plume</span>
+                <span class="kv62-glyph-chip">🏺 Offering-Mat</span>
+              </span>
+            </div>
+            <div class="kv62-cipher-row">
+              <span class="kv62-cipher-word">ANKH-ES-EN-AMUN</span>
+              <span class="kv62-cipher-glyphs">
+                <span class="kv62-glyph-chip">☥ Loop-Cross</span>
+                <span class="kv62-glyph-chip">👁 Sacred-Eye</span>
+                <span class="kv62-glyph-chip">🪶 Reed-Plume</span>
+              </span>
+            </div>
+            <div class="kv62-cipher-row">
+              <span class="kv62-cipher-word">TUT-ANKH-ATEN</span>
+              <span class="kv62-cipher-glyphs">
+                <span class="kv62-glyph-chip">🐍 Royal-Image</span>
+                <span class="kv62-glyph-chip">☥ Loop-Cross</span>
+                <span class="kv62-glyph-chip">☀ Sun-Disc</span>
+              </span>
+            </div>
+            <div class="kv62-cipher-ref-photo">
+              <img src="${ASSETS.rosetta}" alt="The Rosetta Stone showing three ancient scripts" />
+              <span><strong>How historians crack dead scripts:</strong> Just like the Rosetta Stone, compare repeated symbols across known royal names! <em>(Clue: Aten = the Sun Disc.)</em></span>
+            </div>
+          </div>
+        </div>
+      `;
+
+    const drumsHTML = state.r6Drums
+      .map((gIdx, dIdx) => {
+        const g = R6_GLYPHS[gIdx];
+        return `
+          <div class="kv62-drum" data-r6-drum="${dIdx}">
+            <span class="kv62-drum-slot-label">${slotNames[dIdx]}</span>
+            <button type="button" class="kv62-drum-btn" data-r6-step="${dIdx}:-1" ${state.r6Solved ? 'disabled' : ''} aria-label="Previous glyph for ${slotNames[dIdx]}">▲</button>
+            <div class="kv62-drum-face">
+              <span class="kv62-drum-emoji">${g.emoji}</span>
+              <span class="kv62-drum-name">${g.name}</span>
+            </div>
+            <button type="button" class="kv62-drum-btn" data-r6-step="${dIdx}:1" ${state.r6Solved ? 'disabled' : ''} aria-label="Next glyph for ${slotNames[dIdx]}">▼</button>
+          </div>
+        `;
+      })
+      .join('');
+
+    return `
+      <div class="kv62-stage">
+        <div class="kv62-visual-col">${leftHTML}</div>
+        <div class="kv62-mystery-card">
+          <span class="kv62-kicker">Room 6 of 6 • Symbol Cipher &amp; Cryptex</span>
+          <h2 class="kv62-title">The Royal Cartouche Cryptex</h2>
+          <p class="kv62-story">
+            Inside the final gold coffin lay a carved oval ${renderGlossaryTermHTML('cartouche', 'A rope ring carved around a pharaoh’s sacred royal name.')} sealing the young king’s name: <strong>TUT — ANKH — AMUN</strong> (<em>“Living Image of Amun”</em>).
+          </p>
+          <div class="kv62-goal-box">
+            <strong>Your Goal:</strong> Cross-reference the three carved names on the left stone, dial the matching glyphs into the three drums, and press <strong>Unlatch Inner Coffin</strong>.
+          </div>
+          <div class="kv62-cryptex">${drumsHTML}</div>
+          <div id="kv62-cooldown-slot" class="kv62-cooldown-slot"></div>
+          ${
+            !state.r6Solved
+              ? `<button type="button" class="kv62-primary-btn" id="kv62-r6-submit" ${cooling ? 'disabled' : ''}>Unlatch Inner Coffin</button>`
+              : `<div class="kv62-reveal"><strong>Tomb KV62 Unlocked!</strong> You cracked all six puzzles and revealed Tutankhamun’s 11 kg solid gold mask!</div>
+                 <button type="button" class="kv62-primary-btn" data-kv62-go="debrief" data-kv62-continue="debrief">Open Field Report →</button>`
+          }
+          <div id="kv62-clue-slot">${renderClueInnerHTML()}</div>
+        </div>
+      </div>
+    `;
+  }
+
+  /* ── 4-STEP KS2 FIELD REPORT (DEBRIEF) ──────────────────────────────────── */
+  function renderDebriefHTML() {
+    const html = renderAutomatedSelfDebriefHTML({
+      title: 'Tomb KV62 Excavation Record',
+      stageMode: 'ks2',
+      telemetry: hintCtrl.getTelemetrySummary(),
+      evidenceLocker: [
+        {
+          stageLabel: 'Room 1 • Buried Staircase',
+          substantive: 'Stone rubble and workmen’s huts buried KV62’s sixteen steps for 3,000 years.',
+          disciplinary: 'Physical site clues explain why some tombs survive intact while others are looted.',
+        },
+        {
+          stageLabel: 'Room 2 • Broken Necropolis Seal',
+          substantive: 'Anubis royal seals stamped the plastered doorway proving a pharaoh lay inside.',
+          disciplinary: 'Reconstructing damaged clues verifies authenticity before excavation begins.',
+        },
+        {
+          stageLabel: 'Room 3 • Sunlight Mirrors',
+          substantive: 'Harry Burton reflected desert sunlight with mirrors to protect delicate tomb paint.',
+          disciplinary: 'Evidence recording protects the fragile past instead of damaging it.',
+        },
+        {
+          stageLabel: 'Room 4 • Conservation Crate',
+          substantive: 'Teams packed 5,000+ objects safely for Cairo Museum across ten patient years.',
+          disciplinary: 'Fragile finds (like flowers and cloth) require careful handling and planning.',
+        },
+        {
+          stageLabel: 'Room 5 • Four Nested Shrines',
+          substantive: 'Ancient carpenters left compass marks so four gilded shrines fit inside one room.',
+          disciplinary: 'Reading construction marks reveals how skilled ancient makers worked.',
+        },
+        {
+          stageLabel: 'Room 6 • Royal Cartouche',
+          substantive: 'Tutankhamun means “Living Image of Amun”, inscribed across the 11 kg gold mask.',
+          disciplinary: 'Comparing repeated signs in known names unlocks unfamiliar ancient scripts.',
+        },
+      ],
+      beyondTheRoom:
+        'Howard Carter often gets all the fame in older books, yet skilled Egyptian workers — including water-boy Hussein Abdel Rassoul and foreman Ahmed Gerigar — did much of the digging and careful lifting.',
+      coldTransfer: {
+        type: 'rank_justify',
+        prompt: 'Why was taking ten years to clear Tomb KV62 better than emptying it in one weekend?',
+        options: [
+          {
+            value: 'science',
+            label: 'Photos, mirrors, records, and careful packing saved fragile finds and showed where each object belonged.',
+          },
+          {
+            value: 'gold',
+            label: 'It made the solid gold mask grow heavier inside the dark stone chamber.',
+          },
+        ],
+        modelAnswer:
+          'Careful photos, mirrors, records, and padded packing protected fragile 3,300-year-old objects so historians could learn how Tutankhamun lived and ruled.',
+        selfCheckPrompts: [
+          'Did you explain how careful recording protects clues about where objects lay?',
+          'Did you mention protecting fragile items like wood, flowers, or painted cloth?',
+        ],
+      },
+      revisionCard: {
+        facts: [
+          '4 Nov 1922: Hussein Abdel Rassoul and the dig team uncovered KV62’s buried steps.',
+          'Anubis seals proved the plastered doorway belonged to an intact royal tomb.',
+          'Harry Burton used mirrors to bounce sunlight safely inside the tomb.',
+          'Four gilded shrines and three coffins guarded the 11 kg solid gold mask.',
+          'Tutankhamun means “Living Image of Amun”.',
+        ],
+        disciplinaryRule: 'Good historians compare clues carefully and protect primary evidence before moving it.',
+      },
+      verificationPhrase: VERIFICATION_PHRASE,
+      unitBridge: {
+        unitId: UNIT_ID,
+        unitLabel: 'KS2 Ancient Egypt',
+        quizLabel: 'Play Ancient Egypt Quiz',
+      },
+      savedResponse: state.debriefResponse,
+      selectedChoice: state.debriefChoice,
+      submitted: state.debriefSubmitted,
+      selfChecks: state.debriefChecks,
+    });
+
+    return `
+      <div class="kv62-debrief-wrap">
+        ${html}
+        <div class="kv62-debrief-actions">
+          <button type="button" class="kv62-primary-btn" data-kv62-go="epilogue">🎬 Watch 60s Voiced Ending</button>
+          <button type="button" class="kv62-quiet-btn" id="kv62-replay-btn">↺ Play Again</button>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderCinemaHTML(kind) {
+    const slides = kind === 'prologue' ? PROLOGUE : EPILOGUE;
+    const idx = Math.min(state.cinemaIdx, slides.length - 1);
+    const s = slides[idx];
+    const isLast = idx >= slides.length - 1;
+    return renderAtmosphericCinemaHTML({
+      topLeftLabel: kind === 'prologue' ? 'CANDLELIGHT IN THE VALLEY • OPENING' : 'CANDLELIGHT IN THE VALLEY • ENDING',
+      topRightLabel: `SCENE ${idx + 1} OF ${slides.length}`,
+      slideIndex: idx,
+      totalSlides: slides.length,
+      vignetteTone: kind === 'prologue' ? 'gold' : 'emerald',
+      imgSrc: s.img,
+      imgAlt: s.alt,
+      caption: s.caption,
+      credit: s.credit,
+      heading: s.heading,
+      narrationHTML: `<p style="margin:0;">${s.narration}</p>`,
+      actionsHTML: `
+        ${
+          !isLast
+            ? `<button type="button" class="kv62-primary-btn" id="kv62-cinema-next">Next Scene →</button>`
+            : kind === 'prologue'
+              ? `<button type="button" class="kv62-primary-btn" data-kv62-go="room1">Enter Room 1 →</button>`
+              : `<button type="button" class="kv62-primary-btn" data-kv62-go="debrief">Return to Field Report →</button>`
+        }
+        <button type="button" class="kv62-quiet-btn" id="kv62-cinema-replay">🔊 Replay Voice</button>
+        ${kind === 'prologue' ? `<button type="button" class="kv62-quiet-btn" data-kv62-go="room1">Skip →</button>` : ''}
+      `,
+      dotAttr: 'data-kv62-cinema-dot',
+      bottomRightLabel: 'British Studio Narration • Authentic 1922–23 Archive Plates',
+    });
+  }
+
+  function renderMain() {
+    if (unmounted || !shellEl) return;
+    let bodyHTML = '';
+    if (state.step === 'cover') bodyHTML = renderCoverHTML();
+    else if (state.step === 'prologue') bodyHTML = renderCinemaHTML('prologue');
+    else if (state.step === 'epilogue') bodyHTML = renderCinemaHTML('epilogue');
+    else if (state.step === 'room1') bodyHTML = renderRoom1HTML();
+    else if (state.step === 'room2') bodyHTML = renderRoom2HTML();
+    else if (state.step === 'room3') bodyHTML = renderRoom3HTML();
+    else if (state.step === 'room4') bodyHTML = renderRoom4HTML();
+    else if (state.step === 'room5') bodyHTML = renderRoom5HTML();
+    else if (state.step === 'room6') bodyHTML = renderRoom6HTML();
+    else bodyHTML = renderDebriefHTML();
+
+    const barSlot = shellEl.querySelector('#kv62-bar-slot');
+    const bodySlot = shellEl.querySelector('#kv62-body-slot');
+    if (barSlot) barSlot.innerHTML = renderBarHTML();
+    if (bodySlot) bodySlot.innerHTML = bodyHTML;
+    updateCooldownSlotOnly();
+  }
+
+  function attemptR1Move(id, delta) {
+    if (state.r1Solved) return false;
+    if (!canMoveR1(state.r1Blocks, id, delta)) return false;
+    const b = state.r1Blocks.find((x) => x.id === id);
+    if (b.dir === 'h') b.c += delta;
+    else b.r += delta;
+    state.r1Moves += 1;
+    state.r1Selected = id;
+    const stairs = state.r1Blocks.find((x) => x.id === 'stairs');
+    if (stairs && stairs.c === 3) {
+      state.r1Solved = true;
+      hintCtrl.markSolved('room1');
+      sfx.ok();
+    } else {
+      sfx.slide();
+    }
+    saveState();
+    renderMain();
+    return true;
+  }
+
+  stageEl.innerHTML = `
+    <div class="kv62-shell ${embeddedInArcade ? 'is-embedded' : ''}">
+      <div id="kv62-bar-slot"></div>
+      <div id="kv62-body-slot"></div>
+    </div>
+  `;
+  shellEl = stageEl.querySelector('.kv62-shell');
+  cinemaVoice.bindHost(shellEl);
+
+  bindEscapeA11yDelegation(shellEl, {});
+  bindAutomatedSelfDebrief(shellEl, {
+    onSubmitColdTransfer: ({ responseText, selectedChoice }) => {
+      state.debriefResponse = responseText;
+      state.debriefChoice = selectedChoice;
+      state.debriefSubmitted = true;
+      saveState();
+      renderMain();
+    },
+    onToggleSelfCheck: (idx, checked) => {
+      if (idx >= 0 && idx < 2) {
+        state.debriefChecks[idx] = checked;
+        saveState();
+      }
+    },
+    getRevisionCardText: () =>
+      [
+        'Candlelight in the Valley — Tomb KV62 Field Report',
+        '4 Nov 1922: Hussein Abdel Rassoul and team uncovered KV62’s buried steps.',
+        'Anubis seals verified an intact royal tomb.',
+        'Harry Burton used sunlight mirrors to light and photograph finds safely.',
+        'Four gilded shrines and three coffins guarded the 11 kg solid gold mask.',
+        'Tutankhamun means “Living Image of Amun”.',
+        `Verification Phrase: ${VERIFICATION_PHRASE}`,
+      ].join('\n'),
   });
 
-  let disconnectObserver = null;
-  function teardown() {
-    if (unmounted) return;
-    unmounted = true;
-    if (disconnectObserver) {
-      disconnectObserver.disconnect();
-      disconnectObserver = null;
-    }
-    if (resetArmTimer) clearTimeout(resetArmTimer);
-    if (torchRafId && typeof cancelAnimationFrame === 'function') {
-      cancelAnimationFrame(torchRafId);
-    }
-    if (state.isFullscreen) fsSync.exitFs();
-    scrollLock.dispose();
-    fsSync.dispose();
-    cinemaVoice.destroy();
-    sound.destroy();
-  }
+  // Pointer drag support for Room 1 Rush Hour blocks
+  let r1Drag = null;
+  const onPointerDown = (e) => {
+    const blkEl = e.target.closest?.('[data-r1-block]');
+    if (!blkEl || e.target.closest('[data-r1-move]') || state.r1Solved) return;
+    const id = blkEl.getAttribute('data-r1-block');
+    const blk = state.r1Blocks.find((x) => x.id === id);
+    if (!blk) return;
+    state.r1Selected = id;
+    r1Drag = { id, dir: blk.dir, startX: e.clientX, startY: e.clientY, moved: false };
+    try {
+      blkEl.setPointerCapture?.(e.pointerId);
+    } catch (_) {}
+  };
 
-  if (typeof MutationObserver !== 'undefined' && typeof document !== 'undefined' && document.body) {
-    disconnectObserver = new MutationObserver(() => {
-      if (!container?.isConnected || (shellEl && !shellEl.isConnected)) {
-        teardown();
+  const onPointerMove = (e) => {
+    // Room 1 dragging
+    if (r1Drag && !state.r1Solved) {
+      const grid = shellEl.querySelector('#kv62-rh-grid');
+      const cellPx = grid ? Math.max(32, grid.getBoundingClientRect().width / 5) : 56;
+      const diff = r1Drag.dir === 'h' ? e.clientX - r1Drag.startX : e.clientY - r1Drag.startY;
+      if (Math.abs(diff) >= cellPx * 0.55) {
+        const dirStep = diff > 0 ? 1 : -1;
+        if (attemptR1Move(r1Drag.id, dirStep)) {
+          r1Drag.startX = e.clientX;
+          r1Drag.startY = e.clientY;
+          r1Drag.moved = true;
+        }
       }
-    });
-    disconnectObserver.observe(document.body, { childList: true, subtree: true });
-  }
+      return;
+    }
 
+    // Room 4 hover preview
+    if (state.step === 'room4' && !state.r4Solved && state.r4Selected) {
+      const cell = e.target.closest?.('[data-r4-cell]');
+      if (cell) {
+        const [r, c] = cell.getAttribute('data-r4-cell').split(',').map(Number);
+        if (!state.r4Hover || state.r4Hover.r !== r || state.r4Hover.c !== c) {
+          state.r4Hover = { r, c };
+          const grid = shellEl.querySelector('#kv62-crate-grid');
+          if (grid) {
+            const p = R4_PIECES.find((x) => x.id === state.r4Selected);
+            const ok = p ? canPlaceR4(p.id, state.r4Rots[p.id], r, c, state.r4Placed) : false;
+            const prevSet = new Set(
+              p ? rotateShape(p.base, state.r4Rots[p.id]).map(([dr, dc]) => `${r + dr},${c + dc}`) : [],
+            );
+            grid.querySelectorAll('[data-r4-cell]').forEach((btn) => {
+              const ck = btn.getAttribute('data-r4-cell');
+              btn.classList.toggle('is-preview-ok', prevSet.has(ck) && ok);
+              btn.classList.toggle('is-preview-bad', prevSet.has(ck) && !ok);
+            });
+          }
+        }
+      }
+    }
+  };
+
+  const onPointerUp = () => {
+    r1Drag = null;
+  };
+
+  const onClick = (e) => {
+    const t = e.target;
+
+    if (t.closest('#kv62-start-btn')) {
+      sfx.click();
+      goToStep('room1');
+      return;
+    }
+    if (t.closest('#kv62-prologue-btn')) {
+      sfx.click();
+      goToStep('prologue');
+      return;
+    }
+    if (t.closest('#kv62-sound-btn')) {
+      sfx.toggleMute();
+      cinemaVoice.setMuted(sfx.muted);
+      renderMain();
+      return;
+    }
+    if (t.closest('#kv62-restart-btn') || t.closest('#kv62-replay-btn')) {
+      sfx.click();
+      resetRoom();
+      return;
+    }
+
+    const goBtn = t.closest('[data-kv62-go]');
+    if (goBtn && !goBtn.disabled) {
+      sfx.click();
+      goToStep(goBtn.getAttribute('data-kv62-go'));
+      return;
+    }
+
+    if (t.closest('#kv62-cinema-next')) {
+      const kind = state.step === 'epilogue' ? 'epilogue' : 'prologue';
+      const slides = kind === 'prologue' ? PROLOGUE : EPILOGUE;
+      if (state.cinemaIdx < slides.length - 1) {
+        state.cinemaIdx += 1;
+        renderMain();
+        cinemaVoice.play(`${kind === 'epilogue' ? 'kv62_end' : 'kv62_pro'}_${state.cinemaIdx + 1}`);
+      }
+      return;
+    }
+    if (t.closest('#kv62-cinema-replay')) {
+      const kind = state.step === 'epilogue' ? 'epilogue' : 'prologue';
+      cinemaVoice.play(`${kind === 'epilogue' ? 'kv62_end' : 'kv62_pro'}_${state.cinemaIdx + 1}`);
+      return;
+    }
+    const dotBtn = t.closest('[data-kv62-cinema-dot]');
+    if (dotBtn) {
+      const kind = state.step === 'epilogue' ? 'epilogue' : 'prologue';
+      state.cinemaIdx = Number(dotBtn.getAttribute('data-kv62-cinema-dot')) || 0;
+      renderMain();
+      cinemaVoice.play(`${kind === 'epilogue' ? 'kv62_end' : 'kv62_pro'}_${state.cinemaIdx + 1}`);
+      return;
+    }
+
+    // Collapsed clue drawer + 3-tier hints + Tier 3 bypass
+    if (t.closest('[data-kv62-toggle-clue]')) {
+      sfx.click();
+      state.clueOpen = !state.clueOpen;
+      state.clueNudged = false;
+      updateClueSlotOnly();
+      return;
+    }
+    const hintBtn = t.closest('[data-hh-hint-reveal]');
+    if (hintBtn) {
+      const sid = hintBtn.getAttribute('data-hh-hint-reveal');
+      if (sid && HINT_CONFIG[sid]) {
+        sfx.click();
+        hintCtrl.revealNextTier(sid);
+        saveState();
+        updateClueSlotOnly();
+      }
+      return;
+    }
+    const guidedBtn = t.closest('[data-hh-guided-unlock]');
+    if (guidedBtn) {
+      const sid = guidedBtn.getAttribute('data-hh-guided-unlock');
+      if (sid && HINT_CONFIG[sid]) applyGuidedUnlock(sid);
+      return;
+    }
+
+    // Room 1 Rush Hour controls
+    if (t.closest('#kv62-r1-reset')) {
+      sfx.click();
+      state.r1Blocks = cloneR1Blocks();
+      state.r1Moves = 0;
+      state.r1Selected = 'b4';
+      state.r1Solved = false;
+      saveState();
+      renderMain();
+      return;
+    }
+    const r1Move = t.closest('[data-r1-move]');
+    if (r1Move && !r1Move.disabled) {
+      const [id, dStr] = r1Move.getAttribute('data-r1-move').split(':');
+      attemptR1Move(id, Number(dStr));
+      return;
+    }
+    const r1Cell = t.closest('[data-r1-cell]');
+    if (r1Cell && !state.r1Solved && state.r1Selected) {
+      const [cr, cc] = r1Cell.getAttribute('data-r1-cell').split(',').map(Number);
+      const b = state.r1Blocks.find((x) => x.id === state.r1Selected);
+      if (b) {
+        if (b.dir === 'h' && cr === b.r) {
+          if (cc === b.c - 1) attemptR1Move(b.id, -1);
+          else if (cc === b.c + b.len) attemptR1Move(b.id, 1);
+        } else if (b.dir === 'v' && cc === b.c) {
+          if (cr === b.r - 1) attemptR1Move(b.id, -1);
+          else if (cr === b.r + b.len) attemptR1Move(b.id, 1);
+        }
+      }
+      return;
+    }
+    const r1Blk = t.closest('[data-r1-block]');
+    if (r1Blk && !state.r1Solved) {
+      state.r1Selected = r1Blk.getAttribute('data-r1-block');
+      sfx.click();
+      saveState();
+      renderMain();
+      return;
+    }
+
+    // Room 2 Shattered Seal rotation
+    if (t.closest('#kv62-r2-reset')) {
+      sfx.click();
+      state.r2Rots = [...R2_INIT_ROTS];
+      state.r2Solved = false;
+      saveState();
+      renderMain();
+      return;
+    }
+    const r2Tile = t.closest('[data-r2-tile]');
+    if (r2Tile && !r2Tile.disabled && !state.r2Solved) {
+      const idx = Number(r2Tile.getAttribute('data-r2-tile'));
+      if (idx === 4) return;
+      state.r2Rots[idx] += 90;
+      const allAligned = state.r2Rots.every((d) => ((d % 360) + 360) % 360 === 0);
+      if (allAligned) {
+        state.r2Solved = true;
+        hintCtrl.markSolved('room2');
+        sfx.ok();
+      } else {
+        sfx.snap();
+      }
+      saveState();
+      renderMain();
+      return;
+    }
+
+    // Room 3 Mirror flips
+    const r3Mir = t.closest('[data-r3-mirror]');
+    if (r3Mir && !r3Mir.disabled && !state.r3Solved) {
+      const id = r3Mir.getAttribute('data-r3-mirror');
+      state.r3Mirrors[id] = state.r3Mirrors[id] === '/' ? '\\' : '/';
+      const { hitTarget } = traceMirrorBeam(state.r3Mirrors);
+      if (hitTarget) {
+        state.r3Solved = true;
+        hintCtrl.markSolved('room3');
+        sfx.ok();
+      } else {
+        sfx.click();
+      }
+      saveState();
+      renderMain();
+      return;
+    }
+
+    // Room 4 Packing Crate
+    if (t.closest('#kv62-r4-clear')) {
+      sfx.click();
+      state.r4Placed = {};
+      state.r4Selected = 'throne';
+      state.r4Hover = null;
+      state.r4Solved = false;
+      saveState();
+      renderMain();
+      return;
+    }
+    if (t.closest('#kv62-r4-rotate')) {
+      if (state.r4Selected && !state.r4Solved) {
+        state.r4Rots[state.r4Selected] = (state.r4Rots[state.r4Selected] + 1) % 4;
+        sfx.snap();
+        saveState();
+        renderMain();
+      }
+      return;
+    }
+    const r4Piece = t.closest('[data-r4-piece]');
+    if (r4Piece && !state.r4Solved) {
+      const pid = r4Piece.getAttribute('data-r4-piece');
+      if (state.r4Placed[pid]) {
+        delete state.r4Placed[pid];
+      }
+      state.r4Selected = pid;
+      sfx.click();
+      saveState();
+      renderMain();
+      return;
+    }
+    const r4Cell = t.closest('[data-r4-cell]');
+    if (r4Cell && !state.r4Solved) {
+      const [cr, cc] = r4Cell.getAttribute('data-r4-cell').split(',').map(Number);
+      const occ = buildR4Occupancy(state.r4Placed);
+      const hitPid = occ.get(`${cr},${cc}`);
+      if (hitPid) {
+        delete state.r4Placed[hitPid];
+        state.r4Selected = hitPid;
+        state.r4Hover = null;
+        sfx.click();
+        saveState();
+        renderMain();
+        return;
+      }
+      if (state.r4Selected && canPlaceR4(state.r4Selected, state.r4Rots[state.r4Selected], cr, cc, state.r4Placed)) {
+        state.r4Placed[state.r4Selected] = { r: cr, c: cc, rot: state.r4Rots[state.r4Selected] };
+        state.r4Hover = null;
+        const check = checkR4Win(state.r4Placed);
+        if (check.solved) {
+          state.r4Solved = true;
+          state.r4Selected = null;
+          hintCtrl.markSolved('room4');
+          sfx.ok();
+        } else {
+          sfx.snap();
+          const nextUnplaced = R4_PIECES.find((p) => !state.r4Placed[p.id]);
+          state.r4Selected = nextUnplaced ? nextUnplaced.id : null;
+        }
+        saveState();
+        renderMain();
+      } else {
+        sfx.warn();
+      }
+      return;
+    }
+
+    // Room 5 Coupled Concentric Shrine Dials
+    if (t.closest('#kv62-r5-reset')) {
+      sfx.click();
+      state.r5Dials = { ...R5_INIT };
+      state.r5Solved = false;
+      saveState();
+      renderMain();
+      return;
+    }
+    const r5Turn = t.closest('[data-r5-turn]');
+    if (r5Turn && !state.r5Solved) {
+      const which = r5Turn.getAttribute('data-r5-turn');
+      if (which === 'outer') state.r5Dials.outer += 1;
+      else if (which === 'middle') {
+        state.r5Dials.middle += 1;
+        state.r5Dials.outer += 1;
+      } else if (which === 'inner') {
+        state.r5Dials.inner += 1;
+        state.r5Dials.middle += 1;
+      }
+      if (
+        state.r5Dials.outer % 4 === 0 &&
+        state.r5Dials.middle % 4 === 0 &&
+        state.r5Dials.inner % 4 === 0
+      ) {
+        state.r5Solved = true;
+        hintCtrl.markSolved('room5');
+        sfx.ok();
+      } else {
+        sfx.snap();
+      }
+      saveState();
+      renderMain();
+      return;
+    }
+
+    // Room 6 Cartouche Cryptex
+    const r6Step = t.closest('[data-r6-step]');
+    if (r6Step && !r6Step.disabled && !state.r6Solved) {
+      const [dIdx, delta] = r6Step.getAttribute('data-r6-step').split(':').map(Number);
+      state.r6Drums[dIdx] = (state.r6Drums[dIdx] + delta + R6_GLYPHS.length) % R6_GLYPHS.length;
+      sfx.click();
+      saveState();
+      renderMain();
+      return;
+    }
+    if (t.closest('#kv62-r6-submit') && !state.r6Solved && !cooldown.isCoolingDown()) {
+      const ok = R6_TARGET_DRUMS.every((want, i) => state.r6Drums[i] === want);
+      if (ok) {
+        cooldown.reset();
+        state.r6Solved = true;
+        hintCtrl.markSolved('room6');
+        awardCompletionOnce();
+        sfx.ok();
+        saveState();
+        renderMain();
+      } else {
+        sfx.warn();
+        state.clueNudged = true;
+        hintCtrl.recordWrongAttempt('room6', 'Cross-referencing royal names to isolate repeated hieroglyphic signs.');
+        cooldown.trigger(
+          'Not quite! Compare AMUN-HOTEP and ANKH-ES-EN-AMUN to spot the shared glyph for AMUN — then match ANKH and TUT.',
+        );
+        saveState();
+        renderMain();
+      }
+    }
+  };
+
+  shellEl.addEventListener('pointerdown', onPointerDown);
+  shellEl.addEventListener('pointermove', onPointerMove);
+  window.addEventListener('pointerup', onPointerUp);
+  shellEl.addEventListener('click', onClick);
+  const cleanupFs = bindNativeFullscreenSync(shellEl);
+
+  if (HINT_CONFIG[state.step]) hintCtrl.enterStage(state.step);
   preloadStageAssets(state.step);
-  render(false);
+  renderMain();
 
-  return teardown;
+  return function unmount() {
+    unmounted = true;
+    cinemaVoice.stop();
+    stopEscapeReadAloud();
+    cooldown.destroy();
+    if (typeof hintCtrl.destroy === 'function') hintCtrl.destroy();
+    sfx.destroy();
+    if (typeof cleanupFs === 'function') cleanupFs();
+    shellEl.removeEventListener('pointerdown', onPointerDown);
+    shellEl.removeEventListener('pointermove', onPointerMove);
+    window.removeEventListener('pointerup', onPointerUp);
+    shellEl.removeEventListener('click', onClick);
+  };
 }

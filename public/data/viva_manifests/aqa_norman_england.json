@@ -1,0 +1,1542 @@
+{
+  "unitId": "aqa_norman_england",
+  "unitTitle": "Norman England, c1066–c1100",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "index": 0,
+      "title": "KT 1.1: Causes of Norman Conquest — Claimants and Claims (1066)",
+      "enquiry": "Why did Edward’s death trigger a four-way struggle for the English throne in 1066?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "How convincing is Interpretation A about the strengths of Harold Godwinson’s claim to the English throne in 1066? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain what was important about support from the Papacy for William of Normandy in 1066. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write an account of the ways in which the death of Edward the Confessor led to a succession crisis in 1066. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Death of Edward the Confessor & Succession Crisis",
+          "question": "Why did the death of Edward the Confessor spark a 1066 succession crisis?",
+          "digest": "Early on 5 January 1066, King Edward the Confessor lay dying inside his newly finished palace beside Westminster Abbey. Although married for twenty years to Edith of Wessex, Edward left no sons or daughters. England was…"
+        },
+        {
+          "step": 2,
+          "title": "Edgar Ætheling: The Forgotten Blood Heir",
+          "question": "Why did the Witan pass over Edgar Ætheling despite his royal blood?",
+          "digest": "Of all four 1066 claimants and claims , young Edgar Ætheling carried the purest Anglo-Saxon royal blood. He was the grandson of former king Edmund Ironside and Edward the Confessor’s own great-nephew. Yet Edgar had…"
+        },
+        {
+          "step": 3,
+          "title": "Harold Godwinson: Witan Choice vs Broken Oath",
+          "question": "What were the strengths and dangers of Harold Godwinson’s claim in 1066?",
+          "digest": "Within hours of Edward’s burial, Earl Harold Godwinson of Wessex was crowned King Harold II on 6 January 1066. Harold controlled more land than the old king himself, had crushed Welsh raiders, and held full backing from…"
+        },
+        {
+          "step": 4,
+          "title": "Harald Hardrada: The Fierce Viking Claim",
+          "question": "Why did Harald Hardrada believe he had a right to invade England?",
+          "digest": "Far across the North Sea, King Harald Hardrada of Norway planned the boldest raid of his life. Hardrada was a towering, battle-scarred veteran who had served as royal bodyguard in Constantinople. His claim rested on a…"
+        },
+        {
+          "step": 5,
+          "title": "William of Normandy’s Claim & Papal Blessing",
+          "question": "How did William of Normandy build support for his expedition?",
+          "digest": "Across the Channel, Duke William of Normandy reacted to Harold’s crowning with icy fury. Distantly related to Edward the Confessor through Queen Emma, William insisted Edward had promised him the English crown back in…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Silver Penny of King Edward the Confessor (c1065)",
+          "provenance": "Eleventh-century English silver coin minted under royal authority.",
+          "summary": "Silver penny of Edward the Confessor minted before 1066, demonstrating England’s wealthy royal coinage system (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "B",
+          "title": "An Anglo-Saxon Noblewoman Remembers the Witan’s Choice (1066)",
+          "provenance": "Adapted from historical reconstructions of English noble opinion in January 1066 (representing Wessex and Queen Edith’s…",
+          "summary": "English women such as Queen Edith and Harold’s mother Gytha held vast lands and helped shape Wessex political alliances."
+        },
+        {
+          "letter": "C",
+          "title": "Old English Manuscript of the Anglo-Saxon Chronicle",
+          "provenance": "Contemporary Old English annals compiled in English monastic houses across the eleventh century.",
+          "summary": "Surviving parchment page of the Anglo-Saxon Chronicle, recording English perspectives on kingship, comets, and conquest in Old English (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Bayeux Tapestry Scene 23: Harold’s Oath to William (1064)",
+          "provenance": "11th-century embroidered linen tapestry commissioned by Norman patron Bishop Odo of Bayeux.",
+          "summary": "Bayeux Tapestry Scene 23: Harold placing both hands on two sacred reliquaries before Duke William in Normandy (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "William of Poitiers Summarises Normandy’s Case (c1071)",
+          "provenance": "Adapted from Gesta Guillelmi by William of Poitiers, Duke William’s former chaplain writing c1071–77.",
+          "summary": "William of Poitiers fought as a knight before becoming Duke William’s chaplain and trusted biographer."
+        }
+      ],
+      "vocab": [
+        "Succession crisis",
+        "Edward the Confessor",
+        "Witan",
+        "Harold Godwinson",
+        "Edgar Ætheling",
+        "Harald Hardrada",
+        "William of Normandy",
+        "Papal banner",
+        "William I (Duke of Normandy & King)",
+        "Harold II (Harold Godwinson)",
+        "Harald Hardrada (King of Norway)",
+        "Gytha Thorkelsdóttir",
+        "Hereward the Wake",
+        "Bishop Odo of Bayeux",
+        "Earls Edwin of Mercia & Morcar of Northumbria",
+        "Earl Waltheof & Countess Judith of Lens",
+        "Count Robert de Mortain",
+        "William II Rufus (King of England)",
+        "Robert Curthose (Duke of Normandy)",
+        "Ranulf Flambard",
+        "Archbishop Stigand of Canterbury",
+        "Archbishop Lanfranc of Canterbury",
+        "St Anselm of Canterbury",
+        "Bishop Wulfstan of Worcester",
+        "William de Warenne II, Gundrada & Domesday Villagers"
+      ]
+    },
+    {
+      "id": "lesson_2",
+      "index": 1,
+      "title": "KT 1.2: Military Aspects — Stamford Bridge, Hastings & Tactics (1066)",
+      "enquiry": "Why did Harold II win at Stamford Bridge yet fall three weeks later at Hastings?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "How convincing is Interpretation A about why William of Normandy won the Battle of Hastings? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain what was important about castles and military innovations during the 1066 campaign. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write an account of the ways in which King Harold II’s fortunes changed between Stamford Bridge and his death at Hastings. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Battle of Stamford Bridge",
+          "question": "How did Harold win Stamford Bridge, and what price did his army pay?",
+          "digest": "All summer Harold guarded Sussex until supplies ran short and the southern fyrd went home on 8 September. Days later, Hardrada and Tostig sailed up the Ouse and defeated northern earls Edwin and Morcar at Gate Fulford.…"
+        },
+        {
+          "step": 2,
+          "title": "Pevensey Landing & Norman Castles",
+          "question": "Why were castles one of William’s key military innovations upon landing?",
+          "digest": "Three days after Stamford Bridge, shifting southerly winds carried William’s fleet safely into Pevensey Bay on 28 September 1066. Finding the Sussex shore empty, Normans immediately showcased one of their sharpest…"
+        },
+        {
+          "step": 3,
+          "title": "Anglo-Saxon Shieldwall vs Norman Assault",
+          "question": "Why did Anglo-Saxon tactics hold the Normans at bay for so long at Hastings?",
+          "digest": "Dawn on 14 October 1066 opened the decisive Battle of Hastings . Roughly seven thousand soldiers faced each other across two hills. Atop steep Senlac Ridge, Anglo-Saxon and Norman tactics looked starkly opposite. Harold…"
+        },
+        {
+          "step": 4,
+          "title": "Cavalry, Archers & Feigned Retreats",
+          "question": "How did Norman cavalry, archers, and feigned retreats break the shieldwall?",
+          "digest": "Around midday, Breton horsemen on the left broke downhill in genuine panic as rumours spread that William was slain. Untrained English soldiers surged recklessly down after them. Seeing the danger, Duke William pushed…"
+        },
+        {
+          "step": 5,
+          "title": "Death of Harold & Decisive Norman Victory",
+          "question": "Why did King Harold’s death on Senlac Ridge break English resistance?",
+          "digest": "By late afternoon, the exhausted shieldwall was too thin to plug every gap. Four Norman knights fought their way through to Harold’s golden dragon banner, killing the king alongside his brothers Gyrth and Leofwine.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Ninth-Century Gokstad Oak Longship (Viking Naval Design)",
+          "provenance": "9th-century Norwegian clinker-built oak longship excavated at Gokstad.",
+          "summary": "Preserved clinker-built Gokstad Viking oak longship, showing the shallow-draught hull design that carried Harald Hardrada’s fleet deep up Yorkshire rivers in 1066 (CC BY-SA 3.0)."
+        },
+        {
+          "letter": "B",
+          "title": "The Anglo-Saxon Chronicle (D) Mourns the Slaughter at Hastings",
+          "provenance": "Adapted from the contemporary Worcester manuscript (MS D) of the Anglo-Saxon Chronicle for 1066.",
+          "summary": "English chroniclers often blamed national sins alongside practical mistakes like marching south before Edwin and Morcar arrived."
+        },
+        {
+          "letter": "C",
+          "title": "Bayeux Tapestry Scene 50: Scouts Report Duke William’s Advance to Harold",
+          "provenance": "11th-century embroidered linen tapestry commissioned under Bishop Odo of Bayeux (Scene 50).",
+          "summary": "Bayeux Tapestry Scene 50: A scout rides swiftly to warn King Harold of Duke William’s advancing army while English lookouts watch from a hillock with spears and kite shields (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "William of Poitiers Describes the Feigned Retreats",
+          "provenance": "Adapted from Gesta Guillelmi by Duke William’s chaplain William of Poitiers (c1071).",
+          "summary": "Calling English warriors \"barbarians\" reflects Norman propaganda portraying the invasion as civilising and divinely guided."
+        },
+        {
+          "letter": "E",
+          "title": "Bayeux Tapestry Scene 57: Death of King Harold II",
+          "provenance": "11th-century Bayeux Tapestry final battle panel (Scene 57).",
+          "summary": "Bayeux Tapestry Scene 57: \"Here King Harold is slain\" — depicting an English soldier clutching an arrow beside a fallen warrior cut down by a horseman (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Stamford Bridge",
+        "Housecarls",
+        "The fyrd",
+        "Shieldwall",
+        "Cavalry",
+        "Archers",
+        "Feigned retreat",
+        "Motte-and-bailey",
+        "William I (Duke of Normandy & King)",
+        "Harold II (Harold Godwinson)",
+        "Harald Hardrada (King of Norway)",
+        "Edgar Ætheling",
+        "Gytha Thorkelsdóttir",
+        "Hereward the Wake",
+        "Bishop Odo of Bayeux",
+        "Earls Edwin of Mercia & Morcar of Northumbria",
+        "Earl Waltheof & Countess Judith of Lens",
+        "Count Robert de Mortain",
+        "William II Rufus (King of England)",
+        "Robert Curthose (Duke of Normandy)",
+        "Ranulf Flambard",
+        "Archbishop Stigand of Canterbury",
+        "Archbishop Lanfranc of Canterbury",
+        "St Anselm of Canterbury",
+        "Bishop Wulfstan of Worcester"
+      ]
+    },
+    {
+      "id": "lesson_3",
+      "index": 2,
+      "title": "KT 1.3: Establishing Control — Harrying, Castles & Revolts (1067–1075)",
+      "enquiry": "How did King William I turn military victory at Hastings into permanent mastery across England?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "How convincing is Interpretation A about how King William I maintained control between 1067 and 1075? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain what was important about the Harrying of the North (1069–70) for Norman control of England. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write an account of the ways in which King William dealt with English and Norman rebellions between 1067 and 1075. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Motte-and-Bailey Castles & Marcher Earldoms",
+          "question": "How did motte-and-bailey castles help Normans establish and maintain control?",
+          "digest": "Crowned on Christmas Day 1066, King William still commanded fewer than ten thousand Normans ruling roughly two million English people. To survive, he turned immediately to Establishing and maintaining control through…"
+        },
+        {
+          "step": 2,
+          "title": "Early Revolts: Exeter, Edwin and Morcar",
+          "question": "How did William crush early revolts at Exeter and by Edwin and Morcar?",
+          "digest": "While William visited Normandy in 1067, heavy Danegeld taxes and Bishop Odo’s brutal land grabs provoked the first wave of Revolts (1067–1075). On the Welsh frontier, English thegn Eadric the Wild raided Hereford. Soon…"
+        },
+        {
+          "step": 3,
+          "title": "Edgar Ætheling & The Harrying of the North",
+          "question": "Why did William unleash the Harrying of the North, and what were its effects?",
+          "digest": "Crisis peaked in 1069 when northern rebels murdered Norman Earl Robert Cumin in Durham and rallied around teenage claimant Edgar Ætheling . Aided by King Sweyn’s two hundred Danish ships and Scottish allies, rebels…"
+        },
+        {
+          "step": 4,
+          "title": "Hereward the Wake & The Ely Fenland Stand",
+          "question": "How did Hereward the Wake resist at Ely, and how did William defeat him?",
+          "digest": "Even after the northern winter horror, one fierce native pocket held out inside Cambridgeshire’s watery Fens. Returning from exile to find his Lincolnshire lands seized and brother slain, charismatic thegn Hereward the…"
+        },
+        {
+          "step": 5,
+          "title": "The Revolt of the Earls & Execution of Waltheof",
+          "question": "Why did the 1075 Revolt of the Earls fail so quickly?",
+          "digest": "By 1075, the last serious threat came not from English peasants, but from William’s own greedy earls. At a forbidden wedding feast in Norfolk, Breton Earl Ralph de Gael and Marcher Earl Roger de Breteuil resented losing…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Aerial View of Old Sarum Motte-and-Bailey Ringwork",
+          "provenance": "Surviving 11th-century Norman earthwork stronghold inside an Iron Age hillfort.",
+          "summary": "Aerial view of Old Sarum in Wiltshire, showing the commanding central Norman motte, concentric earthen embankments, and excavated cathedral foundations (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "B",
+          "title": "Great Stone Tower of Chepstow Castle (Marcher Earldom)",
+          "provenance": "11th-century limestone keep overlooking the River Wye on the Anglo-Welsh frontier.",
+          "summary": "Remains of William fitzOsbern’s monumental stone Great Tower at Chepstow Castle in the Welsh Marches, begun shortly after 1067 (CC BY-SA 2.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Viking Silver-Inlaid Sword Hilt",
+          "provenance": "Surviving medieval Scandinavian weapon hilt from northern European collections.",
+          "summary": "Eleventh-century Scandinavian silver-and-copper inlaid sword hilt, typical of elite weapons carried by Anglo-Danish rebels and King Sweyn’s fleets in 1069–71 (CC BY-SA 3.0)."
+        },
+        {
+          "letter": "D",
+          "title": "Orderic Vitalis Condemns the Harrying of the North (c1130)",
+          "provenance": "Adapted from Ecclesiastical History by Orderic Vitalis, an Anglo-Norman monk born in Shropshire in 1075.",
+          "summary": "Orderic had an English mother and Norman father, giving him sharp empathy for devastated northern villagers."
+        },
+        {
+          "letter": "E",
+          "title": "Peterborough Chronicle Account of Hereward’s Raid (1070)",
+          "provenance": "Adapted from the Peterborough manuscript (MS E) of the Anglo-Saxon Chronicle for 1070.",
+          "summary": "Notice how Abbot Turold arrived at Peterborough with 160 armed knights—showing Church takeovers relied on military force."
+        }
+      ],
+      "vocab": [
+        "Harrying of the North",
+        "Marcher earldoms",
+        "Exeter",
+        "Edwin and Morcar",
+        "Hereward the Wake",
+        "Ely",
+        "Revolt of the Earls",
+        "Earl Waltheof",
+        "William I (Duke of Normandy & King)",
+        "Harold II (Harold Godwinson)",
+        "Harald Hardrada (King of Norway)",
+        "Edgar Ætheling",
+        "Gytha Thorkelsdóttir",
+        "Bishop Odo of Bayeux",
+        "Earls Edwin of Mercia & Morcar of Northumbria",
+        "Earl Waltheof & Countess Judith of Lens",
+        "Count Robert de Mortain",
+        "William II Rufus (King of England)",
+        "Robert Curthose (Duke of Normandy)",
+        "Ranulf Flambard",
+        "Archbishop Stigand of Canterbury",
+        "Archbishop Lanfranc of Canterbury",
+        "St Anselm of Canterbury",
+        "Bishop Wulfstan of Worcester",
+        "William de Warenne II, Gundrada & Domesday Villagers"
+      ]
+    },
+    {
+      "id": "lesson_4",
+      "index": 3,
+      "title": "KT 1.4: William’s Government & William II’s Inheritance (1087–c1100)",
+      "enquiry": "How did William I govern England, and how securely did William II Rufus rule?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "How convincing is Interpretation A about William II Rufus’s rule in England (1087–c1100)? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain what was important about Bishop Odo’s 1088 rebellion for William II Rufus’s authority. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write an account of the ways in which King William I’s government and his 1087 inheritance shaped Norman rule down to c1100. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "King William’s Leadership, Writs & Royal Treasury",
+          "question": "How did writs and the royal treasury support King William’s government?",
+          "digest": "Ruling both England and Normandy forced King William’s leadership and government to stay sharp across the Channel. William spent over half his reign defending Normandy against French rivals. He kept England’s efficient…"
+        },
+        {
+          "step": 2,
+          "title": "Patronage, Crown-Wearing & Royal Authority",
+          "question": "How did William I use patronage and spectacle to maintain his authority?",
+          "digest": "William bound his toughest Norman barons using clever royal patronage . Whenever English lands fell forfeit after Hastings or revolts, William handed out scattered estates across multiple counties rather than giant…"
+        },
+        {
+          "step": 3,
+          "title": "William’s Death & Divided Inheritance (1087)",
+          "question": "Why did William I’s 1087 deathbed inheritance spark immediate trouble?",
+          "digest": "Riding through burning Mantes in France in summer 1087, obese King William suffered fatal internal injuries from his horse’s saddle. Carried to Rouen, he faced an agonising inheritance choice. His eldest son, easygoing…"
+        },
+        {
+          "step": 4,
+          "title": "Bishop Odo’s 1088 Rebellion & Rufus’s Victory",
+          "question": "Why did Bishop Odo’s 1088 rebellion fail against William II Rufus?",
+          "digest": "Crowned hastily by Lanfranc, young William II immediately faced Odo’s 1088 rebellion . Newly freed from Normandy, ambitious Bishop Odo hated serving two masters. Major cross-Channel barons including Robert of Mortain…"
+        },
+        {
+          "step": 5,
+          "title": "William II Rufus’s Rule to c1100 & New Forest Death",
+          "question": "What were the main features of William II Rufus’s rule between 1088 and c1100?",
+          "digest": "Once Odo fell, Rufus’s rule through c1100 proved ruthlessly effective. A fearless soldier, William II forced Scottish King Malcolm III into submission, built Carlisle castle to lock down the northern frontier, and…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Norman Abbey and Monastery Ruins at Crowland, Lincolnshire",
+          "provenance": "Surviving medieval abbey stone ruins in Lincolnshire linked to royal writs and Waltheof’s burial.",
+          "summary": "Crowland Abbey in Lincolnshire, housing English royal patronage charters and memories of executed Earl Waltheof (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "B",
+          "title": "Silver Penny of King William II Rufus (c1090s)",
+          "provenance": "Late 11th-century silver coin minted under William II Rufus.",
+          "summary": "Silver penny struck for King William II Rufus (1087–1100), continuing his father’s tight Winchester treasury control over coinage (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Orderic Vitalis on English Loyalty During Odo’s 1088 Rebellion",
+          "provenance": "Adapted from Ecclesiastical History by Orderic Vitalis describing the 1088 succession crisis.",
+          "summary": "English peasants feared tyrannical local barons like Odo far more than a strong crowned king in Westminster."
+        },
+        {
+          "letter": "D",
+          "title": "The Anglo-Saxon Chronicle Judges William II Rufus (1100)",
+          "provenance": "Adapted from the Peterborough Chronicle (MS E) entry recording the death of William II in August 1100.",
+          "summary": "Because monks wrote almost all medieval chronicles, secular kings who taxed churches heavily received scathing portraits."
+        },
+        {
+          "letter": "E",
+          "title": "The Rufus Stone Marking William II’s Death Site in the New Forest",
+          "provenance": "Forest memorial marking the site of William II’s fatal 1100 hunting accident.",
+          "summary": "The Rufus Stone in Hampshire’s New Forest, marking the traditional clearing where King William II Rufus was killed by an arrow on 2 August 1100 (CC BY-SA 2.0)."
+        }
+      ],
+      "vocab": [
+        "Royal writs",
+        "Royal treasury",
+        "Patronage",
+        "William II Rufus",
+        "Robert Curthose",
+        "Odo’s 1088 rebellion",
+        "Ranulf Flambard",
+        "New Forest",
+        "William I (Duke of Normandy & King)",
+        "Harold II (Harold Godwinson)",
+        "Harald Hardrada (King of Norway)",
+        "Edgar Ætheling",
+        "Gytha Thorkelsdóttir",
+        "Hereward the Wake",
+        "Bishop Odo of Bayeux",
+        "Earls Edwin of Mercia & Morcar of Northumbria",
+        "Earl Waltheof & Countess Judith of Lens",
+        "Count Robert de Mortain",
+        "William II Rufus (King of England)",
+        "Robert Curthose (Duke of Normandy)",
+        "Archbishop Stigand of Canterbury",
+        "Archbishop Lanfranc of Canterbury",
+        "St Anselm of Canterbury",
+        "Bishop Wulfstan of Worcester",
+        "William de Warenne II, Gundrada & Domesday Villagers"
+      ]
+    },
+    {
+      "id": "lesson_5",
+      "index": 4,
+      "title": "KT 2.1: Feudalism, Landholding, Lordship & Patronage",
+      "enquiry": "How did the Norman feudal system transform landholding, lordship, and England’s aristocracy?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "How convincing is Interpretation A about the impact of Norman feudalism on English society? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain what was important about feudal landholding and inheritance laws for Norman kings. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write an account of the ways in which landholding and the aristocracy changed in England between 1066 and 1086. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "King, Tenants-in-Chief & Feudal Landholding",
+          "question": "What were the roles and rights of the king and tenants-in-chief under feudalism?",
+          "digest": "After 1066, Norman Feudalism and government reshaped who owned English soil and why. Under the new law of landholding , the king claimed personal ownership of every acre in England. William kept roughly a fifth for…"
+        },
+        {
+          "step": 2,
+          "title": "Knights, Knight Service & Subinfeudation",
+          "question": "How did knight service supply the Norman army without a permanent royal payroll?",
+          "digest": "Because no baron fought alone, tenants-in-chief practised subinfeudation—carving estates into smaller manors for loyal knights . Land paid for each warrior’s warhorses and iron chainmail. In return, each knight owed…"
+        },
+        {
+          "step": 3,
+          "title": "Peasants, Villeins & Manorial Duties",
+          "question": "How did the feudal system affect ordinary Anglo-Saxon peasants?",
+          "digest": "More than ninety per cent of England’s people were peasants working at the base of the feudal ladder. Before 1066, many English ceorls farmed independently and could choose new lords. Under harsh Norman lords, most sank…"
+        },
+        {
+          "step": 4,
+          "title": "Patronage, Primogeniture & Feudal Inheritance",
+          "question": "Why did Norman inheritance rules give the king powerful control over barons?",
+          "digest": "Norman patronage came with tight legal strings attached. Under Anglo-Saxon custom, dying fathers often divided estates among several sons, shrinking family estates over time. Normans brought strict primogeniture : the…"
+        },
+        {
+          "step": 5,
+          "title": "Replacement of the Anglo-Saxon Aristocracy",
+          "question": "How completely did the Norman aristocracy replace the Anglo-Saxon elite by 1086?",
+          "digest": "Twenty years after Hastings, the contrast between the Anglo-Saxon and Norman aristocracies was astonishing. At first William let obedient survivors such as Edwin, Morcar, and Waltheof keep lands, hoping for peaceful…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Norman Stone Ruins of Ludlow Castle in the Welsh Marches",
+          "provenance": "11th-century Marcher stone castle erected by Norman tenants-in-chief.",
+          "summary": "Ludlow Castle in Shropshire, raised by the Norman Lacy family to anchor baronial lordship and feudal knight fees along the Marches (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "King William I Summons Abbot Æthelwig of Evesham’s Knights (c1072)",
+          "provenance": "Adapted from a surviving 1072 Latin royal writ of King William I ordering feudal knight service.",
+          "summary": "Evesham Abbey had to supply five knights, while richer bishoprics like Winchester or Canterbury owed sixty knights each."
+        },
+        {
+          "letter": "C",
+          "title": "Bayeux Tapestry Scene 45: Raising Hastings Motte Castle",
+          "provenance": "11th-century Bayeux Tapestry depiction of Norman castle construction.",
+          "summary": "Bayeux Tapestry Scene 45: Workers digging trenches with spades to heap up Hastings’ motte while a banner-bearing Norman commander oversees labour (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Countess Judith & The Disputed Midlands Inheritance (1076–86)",
+          "provenance": "Adapted from the Chronicle of Crowland Abbey and Domesday Book entries for Countess Judith (1086).",
+          "summary": "Judith remained one of the wealthiest female tenants-in-chief in 1086 despite losing parts of her Northamptonshire estates."
+        },
+        {
+          "letter": "E",
+          "title": "A Dispossessed Anglo-Saxon Family’s Petition After 1071",
+          "provenance": "Adapted from Domesday Book landholding disputes (clamores) and 11th-century manorial transition records.",
+          "summary": "Domesday Book contains hundreds of \"clamores\" (disputed claims) where English widows and thegns begged commissioners to restore stolen hides."
+        }
+      ],
+      "vocab": [
+        "Feudal system",
+        "Tenants-in-chief",
+        "Knight service",
+        "Homage",
+        "Villeins",
+        "Primogeniture",
+        "Feudal relief",
+        "Forfeiture",
+        "William I (Duke of Normandy & King)",
+        "Harold II (Harold Godwinson)",
+        "Harald Hardrada (King of Norway)",
+        "Edgar Ætheling",
+        "Gytha Thorkelsdóttir",
+        "Hereward the Wake",
+        "Bishop Odo of Bayeux",
+        "Earls Edwin of Mercia & Morcar of Northumbria",
+        "Earl Waltheof & Countess Judith of Lens",
+        "Count Robert de Mortain",
+        "William II Rufus (King of England)",
+        "Robert Curthose (Duke of Normandy)",
+        "Ranulf Flambard",
+        "Archbishop Stigand of Canterbury",
+        "Archbishop Lanfranc of Canterbury",
+        "St Anselm of Canterbury",
+        "Bishop Wulfstan of Worcester"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "KT 2.2: Law, Justice, Forest Laws & the Domesday Book",
+      "enquiry": "How did the legal system, Forest laws, and the Domesday Book tighten Norman royal control?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "How convincing is Interpretation A about the changes the Normans made to English law and justice? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain what was important about the Domesday Book (1085–1086) for Norman royal control. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write an account of the ways in which Forest laws and legal changes affected English society under Norman rule. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Continuity in Government, Courts & Trial by Ordeal",
+          "question": "Why did Normans keep much of the Anglo-Saxon government and justice system?",
+          "digest": "Comparing Anglo-Saxon and Norman government systems reveals striking continuity alongside tough new controls. Pre-1066 England possessed Europe’s best-organised local policing. William kept shire courts, local hundred…"
+        },
+        {
+          "step": 2,
+          "title": "Norman Legal Changes: Trial by Battle & Murdrum Fine",
+          "question": "How did trial by battle and the murdrum fine protect Norman conquerors?",
+          "digest": "Alongside old courts, Normans stamped their warrior culture onto English justice . First, William introduced trial by battle for serious land disputes or accusations between Normans. Fighters duelled from dawn till…"
+        },
+        {
+          "step": 3,
+          "title": "Forest Laws: Purpose, Impact & Social Anger",
+          "question": "What were the purpose and impact of royal Forest laws?",
+          "digest": "William I and William II Rufus loved hunting deer and wild boar, so they imposed despised Forest laws across huge stretches of England. Eventually royal forests covered nearly a third of the realm, led by Hampshire’s…"
+        },
+        {
+          "step": 4,
+          "title": "The Domesday Book (1085–1086): Purpose & Execution",
+          "question": "Why and how did William I carry out the Domesday Book survey (1085–1086)?",
+          "digest": "At his 1085 Christmas court in Gloucester, King William faced a terrifying alliance between King Cnut IV of Denmark and Flanders planning to invade England. Hiring thousands of continental mercenaries proved cripplingly…"
+        },
+        {
+          "step": 5,
+          "title": "Domesday’s Significance for Royal Control",
+          "question": "What was Domesday’s significance for Norman royal control?",
+          "digest": "Edited onto two sheepskin volumes (Great and Little Domesday) at Winchester before William sailed away in late 1086, the survey carried huge significance for Norman royal control . Economically, commissioners spotted…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "English Complaints About William I’s Forest Laws (1087)",
+          "provenance": "Adapted from the Anglo-Saxon Chronicle obituary of King William I written in 1087.",
+          "summary": "Unlike Saxon kings who let nobles hunt freely on their own estates, Normans monopolised huge royal hunting zones across thirty counties."
+        },
+        {
+          "letter": "B",
+          "title": "Ancient Pollarded Beech Woodland in the New Forest",
+          "provenance": "Surviving royal hunting landscape designated under William I around 1079.",
+          "summary": "Ancient beech woodland in Hampshire’s New Forest, illustrating the protected deer habitat regulated by strict Norman Forest laws (CC BY-SA 2.0)."
+        },
+        {
+          "letter": "C",
+          "title": "The Anglo-Saxon Chronicle Reacts Bitterness to Domesday (1085)",
+          "provenance": "Adapted from the Peterborough Chronicle (MS E) entry written by an English monk in 1085–86.",
+          "summary": "Notice the chronicler admits William himself felt zero shame—believing strong kings had every right to know their kingdom’s full value."
+        },
+        {
+          "letter": "D",
+          "title": "Great Domesday Book Folio for Warwickshire (1086)",
+          "provenance": "Original 1086 Exchequer sheepskin parchment manuscript at The National Archives.",
+          "summary": "Warwickshire folio of Great Domesday Book (1086), systematically recording ploughs, villagers, woodlands, and tax values under royal authority (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "The Bound Volumes of Great and Little Domesday Book",
+          "provenance": "Historical illustration of the two surviving 1086 Domesday Book manuscripts.",
+          "summary": "Engraving of the two Domesday volumes: Great Domesday covering most English shires and Little Domesday holding detailed East Anglian returns (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Trial by ordeal",
+        "Trial by battle",
+        "Murdrum fine",
+        "Forest laws",
+        "New Forest",
+        "Domesday Book",
+        "Oath of Salisbury",
+        "Tithing",
+        "William I (Duke of Normandy & King)",
+        "Harold II (Harold Godwinson)",
+        "Harald Hardrada (King of Norway)",
+        "Edgar Ætheling",
+        "Gytha Thorkelsdóttir",
+        "Hereward the Wake",
+        "Bishop Odo of Bayeux",
+        "Earls Edwin of Mercia & Morcar of Northumbria",
+        "Earl Waltheof & Countess Judith of Lens",
+        "Count Robert de Mortain",
+        "William II Rufus (King of England)",
+        "Robert Curthose (Duke of Normandy)",
+        "Ranulf Flambard",
+        "Archbishop Stigand of Canterbury",
+        "Archbishop Lanfranc of Canterbury",
+        "St Anselm of Canterbury",
+        "Bishop Wulfstan of Worcester"
+      ]
+    },
+    {
+      "id": "lesson_7",
+      "index": 6,
+      "title": "KT 2.3: Continuity & Change in Rural Villages (c1066–c1100)",
+      "enquiry": "How much did daily life really change for ordinary peasants in Norman villages?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "How convincing is Interpretation A about continuity and change in village life under the Normans? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain what was important about social and economic changes in rural villages under Norman rule. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write an account of the ways in which village life experienced both continuity and change under Norman rule (c1066–c1100). [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Continuity in Open-Field Farming & Village Rhythms",
+          "question": "Why did farming routines show strong continuity across rural England after 1066?",
+          "digest": "Studying Economic and social changes shows that for most villagers, daily rhythms looked strikingly familiar after 1066. Norman barons wanted English farms profitable, not broken, so Anglo-Saxon and Norman village life…"
+        },
+        {
+          "step": 2,
+          "title": "Peasant Work, Food & Seasonal Hardship",
+          "question": "What did village peasant work and daily food look like?",
+          "digest": "Life for village peasants demanded relentless year-round work from every family member. Men ploughed, ditched, and hedged from sunrise to dusk. Meanwhile women spun wool, milked cows, tended geese, brewed ale, and…"
+        },
+        {
+          "step": 3,
+          "title": "Peasant Housing & Village Church Life",
+          "question": "How did peasant housing compare with parish stone churches?",
+          "digest": "Peasant housing barely altered across the Norman century. Families built low one- or two-room cottages using local oak frames filled with woven hazel sticks (wattle) plastered in sticky mud, dung, and straw (daub)…"
+        },
+        {
+          "step": 4,
+          "title": "Rising Rents, Lost Freedom & Regional Devastation",
+          "question": "Why did Norman rule hit some rural regions far harder than others?",
+          "digest": "Even in quiet shires, Norman conquest carried painful hidden costs for peasants . Eager to fund Normandy wars and castles, new lords raised cash rents, forced villagers to pay mill and bread-oven fees, and squeezed free…"
+        },
+        {
+          "step": 5,
+          "title": "Weighing Continuity vs Change in Rural England",
+          "question": "Was rural village life marked more by continuity or change?",
+          "digest": "Looking across rural England to c1100, historians balance steady continuity and change carefully. Imagine an Anglo-Saxon ploughman falling asleep in 1066 and waking in 1095 inside a peaceful Hampshire or Cambridgeshire…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "The Ploughman’s Daily Work (Ælfric’s Colloquy & Manorial Custom)",
+          "provenance": "Adapted from Ælfric’s Colloquy (c1000) and eleventh-century English manorial custom (Rectitudines Singularum…",
+          "summary": "Notice how Ælfric recorded unfree labour around AD 1000—yet Normans expanded unfree villein status over formerly free ceorls."
+        },
+        {
+          "letter": "B",
+          "title": "Reconstructed Anglo-Saxon & Early Norman Village Cottages at West Stow",
+          "provenance": "Archaeological reconstruction based on excavated rural post-hole dwellings in East Anglia.",
+          "summary": "Reconstructed timber-and-thatch rural dwellings at West Stow, showing modest peasant housing styles that persisted across eleventh-century England (CC BY-SA 2.0)."
+        },
+        {
+          "letter": "C",
+          "title": "A Yorkshire Villager’s Lament After 1070 (Monastic Tradition)",
+          "provenance": "Adapted from northern monastic accounts (Simeon of Durham & Orderic Vitalis) describing post-Harrying rural desolation.",
+          "summary": "Archaeology and Domesday both show slow recovery across Yorkshire well into the 1090s."
+        },
+        {
+          "letter": "D",
+          "title": "Manorial Mill & Rent Changes in a Midlands Village (1086)",
+          "provenance": "Adapted from Domesday Book Midlands manor comparisons (Cambridgeshire / Northamptonshire returns, 1086).",
+          "summary": "Domesday shows hundreds of eastern and Midland free peasants (\"sokemen\" and \"liberi homines\") losing independent status after 1066."
+        },
+        {
+          "letter": "E",
+          "title": "Domesday Summary for Sneculfcros Hundred, Yorkshire (1086)",
+          "provenance": "Printed facsimile of the 1086 Yorkshire summary from Great Domesday Book.",
+          "summary": "Yorkshire Domesday summary for Sneculfcros Hundred (1086), listing village ploughland units in carucates and bovates beneath red Norman overlord labels such as Rex and Count of Mortain (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "Open-field system",
+        "Reeve",
+        "Pottage",
+        "Wattle and daub",
+        "Cottars and bordars",
+        "Regional devastation",
+        "Domesday waste",
+        "Mill monopoly",
+        "William I (Duke of Normandy & King)",
+        "Harold II (Harold Godwinson)",
+        "Harald Hardrada (King of Norway)",
+        "Edgar Ætheling",
+        "Gytha Thorkelsdóttir",
+        "Hereward the Wake",
+        "Bishop Odo of Bayeux",
+        "Earls Edwin of Mercia & Morcar of Northumbria",
+        "Earl Waltheof & Countess Judith of Lens",
+        "Count Robert de Mortain",
+        "William II Rufus (King of England)",
+        "Robert Curthose (Duke of Normandy)",
+        "Ranulf Flambard",
+        "Archbishop Stigand of Canterbury",
+        "Archbishop Lanfranc of Canterbury",
+        "St Anselm of Canterbury",
+        "Bishop Wulfstan of Worcester"
+      ]
+    },
+    {
+      "id": "lesson_8",
+      "index": 7,
+      "title": "KT 2.4: Norman Towns, Trade, Guilds & Social Consequences",
+      "enquiry": "How did Norman rule transform English towns, commerce, architecture, and everyday language?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "How convincing is Interpretation A about the impact of the Norman Conquest on towns and trade? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain what was important about language and social changes in Norman England (c1066–c1100). [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write an account of the ways in which English towns and commerce developed under Norman rule (c1066–c1100). [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Growth of Norman Towns & Castle Boroughs",
+          "question": "Why did many Norman towns grow rapidly despite early castle clearances?",
+          "digest": "Before 1066, only about five per cent of England’s people lived inside walled trading burhs like London, Winchester, Lincoln, and York. At first, Norman conquest bruised towns badly: building castles cleared hundreds of…"
+        },
+        {
+          "step": 2,
+          "title": "Markets, Cross-Channel Trade & Commerce",
+          "question": "How did linking Normandy redirect English markets, trade, and commerce?",
+          "digest": "Because kings and barons pocketed lucrative market tolls, William I and William II licensed scores of weekly town markets and annual Saint’s-day fairs. Towns such as Bury St Edmunds, Boston, and Southampton gained…"
+        },
+        {
+          "step": 3,
+          "title": "Craft Guilds & Burgage Tenure Freedom",
+          "question": "How did guilds and burgage tenure give townspeople advantages over rural peasants?",
+          "digest": "Towns offered rare legal freedom inside feudal England. Free townsfolk called burgesses held plots under burgage tenure , paying a fixed annual cash rent instead of unpaid farm labour. They could sell or pass on their…"
+        },
+        {
+          "step": 4,
+          "title": "Stone Buildings & England’s First Jewish Townsfolk",
+          "question": "How did Norman stone buildings and Jewish settlers change English towns?",
+          "digest": "Walking into a major Norman borough after 1080 looked dramatically different from Edward’s wooden towns. Alongside timber workshops, monumental stone buildings dominated every skyline. Huge keeps like London’s White…"
+        },
+        {
+          "step": 5,
+          "title": "Language & Wide Social Consequences of Conquest",
+          "question": "What social and economic consequences reshaped language and society?",
+          "digest": "Across Anglo-Saxon and Norman society , conquest produced lasting Social and economic consequences . Economically, England’s silver flowed toward Normandy’s wars and continental trade. Meanwhile, booming wool exports…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Silver Penny Minted at Lincoln Under William I (c1083–86)",
+          "provenance": "11th-century royal coin minted in Lincoln under William I.",
+          "summary": "Obverse and reverse of a silver PAXS penny minted at Lincoln, showing William I’s crowned bust alongside the city’s royal mint mark and surviving urban trade links (CC BY-SA 2.0)."
+        },
+        {
+          "letter": "B",
+          "title": "Merchant & Weaver Guild Rules in Early Anglo-Norman Towns",
+          "provenance": "Adapted from late eleventh- and early twelfth-century English borough guild ordinances and royal charters.",
+          "summary": "By c1100 guilds in Winchester, London, and Oxford paid Crown silver fees for formal trading monopolies."
+        },
+        {
+          "letter": "C",
+          "title": "Burgage Tenure Customs in Hereford & Shrewsbury (1086)",
+          "provenance": "Adapted from 1086 Domesday Book urban borough entries for Marcher towns like Hereford and Shrewsbury.",
+          "summary": "Even escaped villeins who lived peacefully inside a chartered town for a year and a day often gained legal freedom."
+        },
+        {
+          "letter": "D",
+          "title": "Monumental Stone Keep of Norwich Castle Borough",
+          "provenance": "Monumental royal stone keep begun under William I and William II Rufus at Norwich.",
+          "summary": "Norwich Castle’s massive Caen-stone keep overlooking the town’s expanded French borough and market square (CC BY-SA 2.0)."
+        },
+        {
+          "letter": "E",
+          "title": "An Anglo-Norman Chronicler Reflects on Two Languages (c1110)",
+          "provenance": "Adapted from early twelfth-century Anglo-Norman observations (Orderic Vitalis & William of Malmesbury contexts).",
+          "summary": "Modern English absorbed thousands of French words for law (\"court\", \"jury\"), government (\"crown\", \"parliament\"), and dining (\"pork\", \"venison\")."
+        }
+      ],
+      "vocab": [
+        "Burgess",
+        "Burgage tenure",
+        "Guild",
+        "French borough",
+        "Stone buildings",
+        "Jewish financiers",
+        "Anglo-Norman French",
+        "Wool trade",
+        "William I (Duke of Normandy & King)",
+        "Harold II (Harold Godwinson)",
+        "Harald Hardrada (King of Norway)",
+        "Edgar Ætheling",
+        "Gytha Thorkelsdóttir",
+        "Hereward the Wake",
+        "Bishop Odo of Bayeux",
+        "Earls Edwin of Mercia & Morcar of Northumbria",
+        "Earl Waltheof & Countess Judith of Lens",
+        "Count Robert de Mortain",
+        "William II Rufus (King of England)",
+        "Robert Curthose (Duke of Normandy)",
+        "Ranulf Flambard",
+        "Archbishop Stigand of Canterbury",
+        "Archbishop Lanfranc of Canterbury",
+        "St Anselm of Canterbury",
+        "Bishop Wulfstan of Worcester"
+      ]
+    },
+    {
+      "id": "lesson_9",
+      "index": 8,
+      "title": "KT 3.1: The Anglo-Saxon Church & Archbishop Lanfranc’s Reforms",
+      "enquiry": "Why and how did Archbishop Lanfranc reform and Normanise the English Church after 1070?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "How convincing is Interpretation A about Archbishop Lanfranc’s reforms of the English Church? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain what was important about Archbishop Lanfranc’s Church reforms for Norman England. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write an account of the ways in which Norman rule changed leadership and organisation in the English Church between 1066 and 1089. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Late Anglo-Saxon Church & Norman Criticism",
+          "question": "What strengths and weaknesses marked the Anglo-Saxon Church before 1066?",
+          "digest": "Historians view the Anglo-Saxon Church before 1066 with nuance. Far from dead, England boasted thriving stone parish churches, glorious illuminated Gospels, and devout native bishops like Wulfstan of Worcester. Ordinary…"
+        },
+        {
+          "step": 2,
+          "title": "Fall of Archbishop Stigand & Normanisation of Bishops",
+          "question": "Why and how did William carry out the Normanisation of English bishops in 1070?",
+          "digest": "For four cautious years after Hastings, King William allowed native bishops to keep their cathedrals. He even employed controversial Archbishop Stigand , who held Canterbury and rich Winchester simultaneously through…"
+        },
+        {
+          "step": 3,
+          "title": "Archbishop Lanfranc’s Moral & Administrative Reforms",
+          "question": "What abuses did Archbishop Lanfranc attack through his Church reforms?",
+          "digest": "To lead renewal, William summoned brilliant Italian scholar Archbishop Lanfranc from Caen’s abbey in 1070. Famous across Europe for sharp legal logic, Lanfranc launched sweeping Church reforms . He banned simony,…"
+        },
+        {
+          "step": 4,
+          "title": "Councils, Synods & Separate Church Courts",
+          "question": "Why were councils, synods, and separate Church courts important reforms?",
+          "digest": "Before 1066, English bishops seldom met together and sat beside earls inside ordinary shire courts. Lanfranc changed Church governance permanently by holding frequent national councils and synods . These assemblies of…"
+        },
+        {
+          "step": 5,
+          "title": "Urban Sees & Canterbury Primacy Over York (1072)",
+          "question": "How did moving bishoprics and the 1072 Accord strengthen Canterbury?",
+          "digest": "Under King Edward, several bishops sat inside sleepy rural villages like Dorchester, Elmham, or Sherborne—far from markets and sheriffs. From 1075 onward, Lanfranc shifted those cathedral seats straight into major…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Sealed Royal Writ of Edward the Confessor for Westminster",
+          "provenance": "Surviving mid-eleventh-century Anglo-Saxon writ in favour of Westminster Abbey.",
+          "summary": "Pre-1066 English royal writ issued for Westminster Abbey, showing native literacy and royal-church ties before Normanisation (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Bishop Wulfstan of Worcester Defends Old English Heritage (c1080)",
+          "provenance": "Adapted from William of Malmesbury’s Life of St Wulfstan (c1125), recording the last surviving Anglo-Saxon bishop.",
+          "summary": "Wulfstan kept his post because even Lanfranc respected his spotless personal holiness and pastoral care."
+        },
+        {
+          "letter": "C",
+          "title": "Decrees of Lanfranc’s Council of Winchester (1076)",
+          "provenance": "Adapted from the surviving Latin canons of Archbishop Lanfranc’s Council of Winchester, April 1076.",
+          "summary": "Gradually over a generation, celibacy took root as older married Saxon priests retired or passed away."
+        },
+        {
+          "letter": "D",
+          "title": "Norman North Transept Arches of Winchester Cathedral",
+          "provenance": "Original late eleventh-century Romanesque transept built by Norman Bishop Walkelin.",
+          "summary": "Winchester Cathedral’s untouched 1079 Norman north transept—site of Easter crown-wearings and the 1070–76 reform synods (CC BY-SA 2.0)."
+        },
+        {
+          "letter": "E",
+          "title": "The Accord of Winchester on Canterbury’s Primacy (1072)",
+          "provenance": "Adapted from the official Latin record of the 1072 Accord of Winchester signed before King William I.",
+          "summary": "Only three years earlier in 1069, York had formed the epicentre of northern rebellion."
+        }
+      ],
+      "vocab": [
+        "Archbishop Stigand",
+        "Normanisation",
+        "Archbishop Lanfranc",
+        "Simony",
+        "Pluralism",
+        "Nepotism",
+        "Clerical celibacy",
+        "Church courts",
+        "William I (Duke of Normandy & King)",
+        "Harold II (Harold Godwinson)",
+        "Harald Hardrada (King of Norway)",
+        "Edgar Ætheling",
+        "Gytha Thorkelsdóttir",
+        "Hereward the Wake",
+        "Bishop Odo of Bayeux",
+        "Earls Edwin of Mercia & Morcar of Northumbria",
+        "Earl Waltheof & Countess Judith of Lens",
+        "Count Robert de Mortain",
+        "William II Rufus (King of England)",
+        "Robert Curthose (Duke of Normandy)",
+        "Ranulf Flambard",
+        "Archbishop Stigand of Canterbury",
+        "Archbishop Lanfranc of Canterbury",
+        "St Anselm of Canterbury",
+        "Bishop Wulfstan of Worcester"
+      ]
+    },
+    {
+      "id": "lesson_10",
+      "index": 9,
+      "title": "KT 3.2: Cathedrals, Romanesque Architecture, Wealth & Education",
+      "enquiry": "How did monumental Romanesque cathedrals, Church wealth, and education reinforce Norman rule?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "How convincing is Interpretation A about the impact of Norman rule on English cathedrals, parish churches, and education? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain what was important about cathedral-building programmes and Romanesque architecture in Norman England. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write an account of the ways in which Norman rule transformed Church wealth, buildings, and education between 1070 and c1100. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Wealth & Political Role of the Norman Church",
+          "question": "Why did the Church hold such huge wealth and political power under Norman rule?",
+          "digest": "Studying the wealth and role of the Church reveals why Norman kings guarded bishoprics so jealously. According to the 1086 Domesday Book, monasteries and bishops owned roughly twenty-six per cent of England’s land—more…"
+        },
+        {
+          "step": 2,
+          "title": "Monumental Cathedral-Building Programmes",
+          "question": "Why did Normans launch massive cathedral-building programmes across England?",
+          "digest": "Between 1070 and c1100, England witnessed one of Europe’s fastest cathedral-building programmes . Newly appointed Norman bishops disliked smaller, darker Anglo-Saxon stone minsters. They swept away old churches at…"
+        },
+        {
+          "step": 3,
+          "title": "Romanesque Architecture: Arches, Piers & Vaults",
+          "question": "What were the key physical features of Norman Romanesque architecture?",
+          "digest": "Norman masons built in continental Romanesque architecture , inspired by Roman arches and Normandy’s great Abbey of Saint-Étienne at Caen. Rather than pointed Gothic spires, Romanesque buildings featured massive stone…"
+        },
+        {
+          "step": 4,
+          "title": "Diocesan Administration & Everyday Parish Priests",
+          "question": "How did diocesan administration and parish priests operate under Norman rule?",
+          "digest": "Keeping order across huge English sees required tighter diocesan administration under Norman rule . Following Lanfranc’s reforms, every bishop split his diocese into regional archdeaconries supervised by trusted Norman…"
+        },
+        {
+          "step": 5,
+          "title": "Changes in Education & Cathedral Schools",
+          "question": "How did education change under Norman rule?",
+          "digest": "Sweeping changes in education accompanied the cathedral boom. Before 1066, English monasteries had produced fine Old English prose and poetry alongside Latin. Under Norman bishops trained in European hubs like Bec and…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Domesday Survey & Bishoprics’ Feudal Wealth (1086)",
+          "provenance": "Adapted from 1086 Domesday Book entries comparing wealthy Norman bishoprics with rural parish priests.",
+          "summary": "Bishops of Durham, Lincoln, and Winchester ranked among England’s richest magnates, whereas rural priests rarely learned advanced theology."
+        },
+        {
+          "letter": "B",
+          "title": "William of Malmesbury Describes the Cathedral Building Boom (c1125)",
+          "provenance": "Adapted from Gesta Regum Anglorum by Anglo-Norman monk William of Malmesbury (c1125).",
+          "summary": "Born to an English mother and Norman father, Malmesbury admired monumental Norman stonework even while valuing Saxon saints."
+        },
+        {
+          "letter": "C",
+          "title": "Abbaye-aux-Hommes (Saint-Étienne), Caen — Nineteenth-Century Interior View",
+          "provenance": "1866 oil painting by Wyke Bayliss depicting the choir interior of William I’s 11th-century abbey church in Caen,…",
+          "summary": "Wyke Bayliss’s 1866 painting of the interior of Abbaye-aux-Hommes (Saint-Étienne) at Caen, whose 11th-century foundation by Duke William and Abbot Lanfranc inspired England’s post-1070 cathedral rebuilds (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "St John’s Romanesque Chapel Inside the White Tower (c1080s)",
+          "provenance": "Royal chapel inside the White Tower, London, begun around 1078.",
+          "summary": "St John’s Chapel inside London’s White Tower, displaying classic Romanesque round arches, barrel vaulting, and massive stone piers inside a royal fortress (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "E",
+          "title": "Rules of a Norman Cathedral Grammar School (c1090s)",
+          "provenance": "Adapted from early Anglo-Norman cathedral school regulations and monastic novice treatises (c1090–1110).",
+          "summary": "Most grammar schools remained attached to cathedrals or monasteries, training boys destined for clergy or royal writs."
+        }
+      ],
+      "vocab": [
+        "Tithes",
+        "Romanesque architecture",
+        "Chevron carving",
+        "Archdeacon",
+        "Parish priest",
+        "Cathedral school",
+        "Rib vault",
+        "Diocese",
+        "William I (Duke of Normandy & King)",
+        "Harold II (Harold Godwinson)",
+        "Harald Hardrada (King of Norway)",
+        "Edgar Ætheling",
+        "Gytha Thorkelsdóttir",
+        "Hereward the Wake",
+        "Bishop Odo of Bayeux",
+        "Earls Edwin of Mercia & Morcar of Northumbria",
+        "Earl Waltheof & Countess Judith of Lens",
+        "Count Robert de Mortain",
+        "William II Rufus (King of England)",
+        "Robert Curthose (Duke of Normandy)",
+        "Ranulf Flambard",
+        "Archbishop Stigand of Canterbury",
+        "Archbishop Lanfranc of Canterbury",
+        "St Anselm of Canterbury",
+        "Bishop Wulfstan of Worcester"
+      ]
+    },
+    {
+      "id": "lesson_11",
+      "index": 10,
+      "title": "KT 3.3: Crown, Papacy, William II Rufus & Archbishop Anselm",
+      "enquiry": "Why did harmonious Crown–Papacy partnership under William I collapse into fierce conflict under William II Rufus?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "How convincing is Interpretation A about relations between the Norman kings and the Papacy (1066–c1100)? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain what was important about the 1095 Council of Rockingham for Crown–Church relations. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write an account of the ways in which relations between Norman kings and the Church changed between 1066 and c1100. [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "William I & Pope Gregory VII: Firm Royal Boundaries",
+          "question": "How did William I manage the Papacy while guarding royal power?",
+          "digest": "Under William I , Relations with the Papacy remained polite yet fiercely guarded. In 1073 assertive reformer Pope Gregory VII launched the Gregorian Reform—demanding popes outrank kings, ending lay appointment of…"
+        },
+        {
+          "step": 2,
+          "title": "William II Rufus, Ranulf Flambard & Church Vacancies",
+          "question": "How did William II Rufus and Ranulf Flambard exploit the English Church?",
+          "digest": "Harmony shattered after Archbishop Lanfranc died in May 1089. Unlike his pious father, irreverent William II ( William Rufus ) cared little for church reform or papal approval. Needing silver urgently for mercenaries…"
+        },
+        {
+          "step": 3,
+          "title": "Anselm Becomes Reluctant Archbishop of Canterbury",
+          "question": "Why did forcing Archbishop Anselm into Canterbury anger William II?",
+          "digest": "In March 1093, King William II fell desperately ill at Gloucester. Fearing eternal damnation for robbing churches, Rufus vowed reform—forcing weeping Italian scholar Archbishop Anselm of Bec Abbey to take Canterbury as…"
+        },
+        {
+          "step": 4,
+          "title": "The Council of Rockingham (1095): King vs Pope",
+          "question": "What happened at the 1095 Council of Rockingham, and what did it reveal?",
+          "digest": "Tensions boiled over at the Council of Rockingham in March 1095 over royal power versus papal authority . Summoning bishops and lay barons to his Northamptonshire castle, Rufus accused Anselm of treason for obeying Pope…"
+        },
+        {
+          "step": 5,
+          "title": "Anselm’s Exile & The Investiture Controversy",
+          "question": "How did Anselm’s exile spark Europe’s Investiture Controversy debate?",
+          "digest": "Stalemate could not last. Though Rufus quietly recognised Urban II to obtain the pallium himself, he soon hauled Anselm into court claiming his Canterbury knights in Wales were poorly equipped. Tired of constant…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "King William I’s Famous Three-Point Reply to Pope Gregory VII (1080)",
+          "provenance": "Adapted from King William I’s authentic 1080 Latin letter to Pope Gregory VII.",
+          "summary": "Gregory VII respected William’s honesty and moral standards so much he chose not to excommunicate England."
+        },
+        {
+          "letter": "B",
+          "title": "Silver Penny of William II Rufus Minting Royal Authority",
+          "provenance": "Contemporary royal silver coin of King William II (1087–1100).",
+          "summary": "Silver penny of William II Rufus, symbolising the royal treasury demands that drove Ranulf Flambard’s raids on Church vacancies (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Canterbury Cathedral: Anselm’s Contested Seat (1093–1100)",
+          "provenance": "Primary seat of the Archbishops of Canterbury in Kent.",
+          "summary": "Canterbury Cathedral, England’s senior archbishopric—left empty for four years by Rufus (1089–93) and stripped of revenues again during Anselm’s 1097–1100 exile (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "D",
+          "title": "Eadmer Describes Anselm at the Council of Rockingham (March 1095)",
+          "provenance": "Adapted from Historia Novorum by Eadmer, Canterbury monk and Anselm’s eyewitness companion at Rockingham (1095).",
+          "summary": "Eadmer sat beside Anselm throughout the tense Rockingham debates and wrote England’s fullest account of his struggles."
+        },
+        {
+          "letter": "E",
+          "title": "The Anglo-Saxon Chronicle Condemns Ranulf Flambard’s Vacancies (1099–1100)",
+          "provenance": "Adapted from the Peterborough Chronicle (MS E) entry for 1100 describing William II Rufus and Ranulf Flambard.",
+          "summary": "When Henry I took power in August 1100, his first popular move was locking Flambard inside the White Tower."
+        }
+      ],
+      "vocab": [
+        "Pope Gregory VII",
+        "Peter’s Pence",
+        "Church vacancies",
+        "Ranulf Flambard",
+        "Archbishop Anselm",
+        "Pallium",
+        "Council of Rockingham",
+        "Investiture Controversy",
+        "William I (Duke of Normandy & King)",
+        "Harold II (Harold Godwinson)",
+        "Harald Hardrada (King of Norway)",
+        "Edgar Ætheling",
+        "Gytha Thorkelsdóttir",
+        "Hereward the Wake",
+        "Bishop Odo of Bayeux",
+        "Earls Edwin of Mercia & Morcar of Northumbria",
+        "Earl Waltheof & Countess Judith of Lens",
+        "Count Robert de Mortain",
+        "William II Rufus (King of England)",
+        "Robert Curthose (Duke of Normandy)",
+        "Archbishop Stigand of Canterbury",
+        "Archbishop Lanfranc of Canterbury",
+        "St Anselm of Canterbury",
+        "Bishop Wulfstan of Worcester",
+        "William de Warenne II, Gundrada & Domesday Villagers"
+      ]
+    },
+    {
+      "id": "lesson_12",
+      "index": 11,
+      "title": "KT 3.4: Norman Monasticism, Cluniac Orders & Monastic Life",
+      "enquiry": "How did Norman rulers and monks transform English monasteries, learning, and Latin scholarship?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "8 marks",
+          "prompt": "How convincing is Interpretation A about the effects of Norman rule on English monasteries and monastic life? Explain your answer based on your contextual knowledge and what it says in Interpretation A. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "8 marks",
+          "prompt": "Explain what was important about Cluniac orders and Lanfranc’s Monastic Constitutions for English monasticism. [8 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "8 marks",
+          "prompt": "Write an account of the ways in which monasteries and monastic life changed under Norman rule (c1066–c1100). [8 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Reform of Monasteries & Replacement of Anglo-Saxon Abbots",
+          "question": "Why did the reform of English monasteries trigger clashes with Anglo-Saxon monks?",
+          "digest": "Before 1066, around sixty English monasteries followed loose Benedictine rules—and many had turned into centres of stubborn patriotism. Abbots fought at Hastings, sheltered Hereward at Ely, and guarded English relics.…"
+        },
+        {
+          "step": 2,
+          "title": "Growth of Benedictine Houses & Cluniac Orders",
+          "question": "Why did Benedictine houses and Cluniac orders expand rapidly after Hastings?",
+          "digest": "Despite early clashes, Norman conquest triggered an extraordinary monastic revival—expanding England’s roughly sixty monasteries past two hundred and fifty houses. Haunted by guilt over Hastings bloodshed, king and…"
+        },
+        {
+          "step": 3,
+          "title": "Lanfranc’s Monastic Constitutions & Strict Discipline",
+          "question": "What did Lanfranc’s Monastic Constitutions change inside English abbeys?",
+          "digest": "To restore discipline after decades of lax English custom, Archbishop Lanfranc wrote Lanfranc’s Monastic Constitutions around 1077 for Christ Church Canterbury, rapidly copied across English abbeys. Blending the Rule of…"
+        },
+        {
+          "step": 4,
+          "title": "Monastic Daily Life, Charity & Healthcare",
+          "question": "How did monastic daily life serve both spiritual devotion and local communities?",
+          "digest": "Rigid clocks governed monastic daily life . Awakened around 2 a.m. by abbey bells, hooded monks filed down night stairs for candlelit Matins—completing eight Latin prayer offices before nightfall. Between services,…"
+        },
+        {
+          "step": 5,
+          "title": "Monastic Learning, Schools & Shift to Latin Usage",
+          "question": "How did Norman monasticism transform learning, schools, and Latin usage?",
+          "digest": "Across scriptoria—warmed writing rooms where patient scribes copied manuscripts on calfskin vellum—Norman abbeys sparked a major burst of learning . Abbots imported classical works, Church fathers, and medicine texts…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "The Anglo-Saxon Chronicle Records Abbot Thurstan’s Glastonbury Riot (1083)",
+          "provenance": "Adapted from the Peterborough Chronicle (MS E) entry for 1083.",
+          "summary": "Even King William was horrified by bloodshed at the altar, sending Abbot Thurstan back to Normandy."
+        },
+        {
+          "letter": "B",
+          "title": "William de Warenne’s Charter for Lewes & Castle Acre Cluniacs",
+          "provenance": "Adapted from surviving Latin foundation charters of William de Warenne I and II (1077–c1089).",
+          "summary": "Cluniac houses remained strictly loyal daughter priories of Cluny in Burgundy, bypassing local interference."
+        },
+        {
+          "letter": "C",
+          "title": "Fourteenth-Century Gatehouse of Battle Abbey on Senlac Ridge",
+          "provenance": "Later medieval gatehouse guarding William I’s 1067 Benedictine foundation at Battle.",
+          "summary": "Battle Abbey Gatehouse in East Sussex, marking the great Benedictine monastery King William founded as penance on the exact site of Harold’s death (CC BY-SA 2.0)."
+        },
+        {
+          "letter": "D",
+          "title": "Extracts from Archbishop Lanfranc’s Monastic Constitutions (c1077)",
+          "provenance": "Adapted from Decreta Lanfranci (Monastic Constitutions) compiled by Archbishop Lanfranc for Canterbury c1077.",
+          "summary": "Lanfranc listed dozens of silent sign-language gestures so monks could ask for bread, ink, or shoes without speaking."
+        },
+        {
+          "letter": "E",
+          "title": "Cloister Garth and Chapter House Remains at Castle Acre Priory",
+          "provenance": "11th–12th century Cluniac monastic cloister ruins at Castle Acre, Norfolk.",
+          "summary": "Square cloister garth at Cluniac Castle Acre Priory, Norfolk, linking the church, chapter house, dormitory, and refectory (CC BY-SA 2.0)."
+        }
+      ],
+      "vocab": [
+        "Monasticism",
+        "Benedictine houses",
+        "Cluniac orders",
+        "Monastic Constitutions",
+        "Chapter house",
+        "Scriptorium",
+        "Almoner",
+        "Latin usage",
+        "William I (Duke of Normandy & King)",
+        "Harold II (Harold Godwinson)",
+        "Harald Hardrada (King of Norway)",
+        "Edgar Ætheling",
+        "Gytha Thorkelsdóttir",
+        "Hereward the Wake",
+        "Bishop Odo of Bayeux",
+        "Earls Edwin of Mercia & Morcar of Northumbria",
+        "Earl Waltheof & Countess Judith of Lens",
+        "Count Robert de Mortain",
+        "William II Rufus (King of England)",
+        "Robert Curthose (Duke of Normandy)",
+        "Ranulf Flambard",
+        "Archbishop Stigand of Canterbury",
+        "Archbishop Lanfranc of Canterbury",
+        "St Anselm of Canterbury",
+        "Bishop Wulfstan of Worcester"
+      ]
+    },
+    {
+      "id": "lesson_13",
+      "index": 12,
+      "title": "KT 4.1: Historic Environment Studio Hub — Hastings, White Tower & Castle Acre",
+      "enquiry": "How do Norman battlefields, stone keeps, and priories illuminate conquest, control, and monasticism?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_1",
+          "tariff": "16 marks",
+          "prompt": "2027 Historic Environment (Q4): \"The main reason William of Normandy won the Battle of Hastings was his superior tactics and leadership.\" How far does a study of the Battle of Hastings support this statement? [16 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "16 marks",
+          "prompt": "2028 Historic Environment (Q4): \"The main reason for building the White Tower was to intimidate London and crush rebellions.\" How far does a study of the White Tower support this statement? [16 marks]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_3",
+          "tariff": "16 marks",
+          "prompt": "2029 Historic Environment (Q4): \"The main reason for founding and building Castle Acre Priory was to show the wealth and feudal status of the Norman aristocracy.\" How far does a study of Castle Acre Priory support this statement? [16 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Mastering the Five Historic Environment Lenses",
+          "question": "How do the five historic environment lenses unlock Paper 2B Question 4?",
+          "digest": "Part 4 examines the historic environment of Norman England, worth sixteen marks on Paper 2B Question 4 with zero extra SPaG marks. Rather than writing a flat guidebook description, historians study a specified site…"
+        },
+        {
+          "step": 2,
+          "title": "2027 Specified Site: The Battle of Hastings (1066)",
+          "question": "How did terrain features and tactics decide the 2027 Battle of Hastings site?",
+          "digest": "For 2027 candidates, the specified site is the battlefield of the Battle of Hastings , fought on 14 October 1066. After landing unopposed at Pevensey on 28 September and raising a wooden fort at Hastings, Duke William…"
+        },
+        {
+          "step": 3,
+          "title": "2028 Specified Site: The White Tower, London",
+          "question": "What does the White Tower reveal about conquest and feudal control?",
+          "digest": "For 2028 exams, The White Tower in London reveals how conquest matured into permanent feudal control . William I ordered the fortress around 1078 under monk-architect Bishop Gundulf of Rochester. Rising 27 metres beside…"
+        },
+        {
+          "step": 4,
+          "title": "2029 Specified Site: Castle Acre Priory, Norfolk",
+          "question": "How does Castle Acre Priory reflect Norman monasticism and aristocratic patronage?",
+          "digest": "For 2029 students, Castle Acre Priory in Norfolk illuminates Norman monasticism and baronial patronage. William de Warenne II founded it around 1089 as a Cluniac daughter house of Lewes Priory. Its monks moved from…"
+        },
+        {
+          "step": 5,
+          "title": "Answering Paper 2B Question 4 & Launching the Studio",
+          "question": "How do you avoid the tour-guide trap on Paper 2B Question 4?",
+          "digest": "Paper 2B Question 4 always gives one comparative challenge: testing how far studying your site supports a stated factor. Merely listing stones, rooms, or battle moves—the \"tour-guide trap\"—caps marks in Level 1 or 2.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "The Carmen de Hastingae Proelio on Senlac’s Slope (c1067)",
+          "provenance": "Adapted from Carmen de Hastingae Proelio (Song of the Battle of Hastings), written shortly after 1066.",
+          "summary": "Notice how Source A distinguishes disciplined fighters on the hilltop from \"rustics\" (fyrd) who broke line downhill. Exam Note (2027 Battle of Hastings): Mention the Malfosse ditch incident late in the battle, where…"
+        },
+        {
+          "letter": "B",
+          "title": "View Uphill Towards Battle Abbey and Senlac Ridge (2027 Site)",
+          "provenance": "Modern landscape view across the 1066 Battle of Hastings hillside in East Sussex.",
+          "summary": "View looking uphill from lower Norman slopes toward Senlac Ridge and Battle Abbey’s remains, showing the steep gradient Harold’s shieldwall defended on 14 October 1066 (CC BY-SA 4.0)."
+        },
+        {
+          "letter": "C",
+          "title": "Architectural Floorplan of the White Tower (2028 Site)",
+          "provenance": "Architectural survey drawing of the upper principal storey of the White Tower, London.",
+          "summary": "Floorplan of the White Tower (begun c1078), revealing how 4.6-metre thick stone defences framed spacious upper royal halls and St John’s Chapel (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Wide Precinct View of Castle Acre Priory and Prior’s Lodging (2029 Site)",
+          "provenance": "Wide precinct view of the 1089 Cluniac priory ruins at Castle Acre, Norfolk.",
+          "summary": "Castle Acre Priory, Norfolk: ornate Romanesque church facade standing directly beside the Prior’s Lodging overlooking the River Nar valley (CC BY 3.0)."
+        },
+        {
+          "letter": "E",
+          "title": "William de Warenne II’s Foundation Charter for Castle Acre (c1090)",
+          "provenance": "Adapted from William de Warenne II’s Latin foundation charter for Castle Acre Priory, Norfolk (c1089–90).",
+          "summary": "Within one village, Castle Acre paired a mighty baronial earth-and-stone castle with a daughter priory of Lewes and Cluny."
+        }
+      ],
+      "vocab": [
+        "Historic environment",
+        "Paper 2B Question 4",
+        "Battle of Hastings (2027)",
+        "The White Tower (2028)",
+        "Castle Acre Priory (2029)",
+        "Bishop Gundulf",
+        "Caen limestone",
+        "Tour-guide trap",
+        "William I (Duke of Normandy & King)",
+        "Harold II (Harold Godwinson)",
+        "Harald Hardrada (King of Norway)",
+        "Edgar Ætheling",
+        "Gytha Thorkelsdóttir",
+        "Hereward the Wake",
+        "Bishop Odo of Bayeux",
+        "Earls Edwin of Mercia & Morcar of Northumbria",
+        "Earl Waltheof & Countess Judith of Lens",
+        "Count Robert de Mortain",
+        "William II Rufus (King of England)",
+        "Robert Curthose (Duke of Normandy)",
+        "Ranulf Flambard",
+        "Archbishop Stigand of Canterbury",
+        "Archbishop Lanfranc of Canterbury",
+        "St Anselm of Canterbury",
+        "Bishop Wulfstan of Worcester"
+      ]
+    }
+  ]
+}

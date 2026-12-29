@@ -3258,7 +3258,7 @@ window.unitData = {
           "isReversed": false,
           "image": "/images/richard_and_john/l03_b3_pipe_roll_exchequer.jpg",
           "image_alt": "Medieval wooden British Museum Exchequer tally stick with carved diagonal notches recording Crown revenue",
-          "caption": "Authentic wooden medieval Exchequer tally stick notched to record tax receipts cleanly before being split in two between sheriff and treasury (British Museum / Wikimedia Commons, CC BY-SA 3.0)."
+          "caption": "Authentic wooden medieval Exchequer tally stick notched to record tax receipts cleanly before being split in two between sheriff and treasury (British Museum; photo: Ealdgyth, CC BY-SA 3.0)."
         },
         {
           "stage": 4,
@@ -4608,7 +4608,7 @@ window.unitData = {
           "isReversed": true,
           "image": "/images/richard_and_john/l04_b3_jews_house_lincoln.jpg",
           "image_alt": "Norman twelfth-century dressed limestone building on Steep Hill in Lincoln known traditionally as Jew’s House with arched doorway and carved stone window arches",
-          "caption": "Twelfth-century stone Jew’s House on Steep Hill in Lincoln, built when wealthy Jewish financiers constructed fireproof stone homes beside English royal castles (Wikimedia Commons, CC BY-SA 4.0).",
+          "caption": "Twelfth-century stone Jew’s House on Steep Hill in Lincoln, built when wealthy Jewish financiers constructed fireproof stone homes beside English royal castles (Photo: Marek69, CC BY-SA 4.0).",
           "pair_bridge": "London coronation riot vs Jewish testimony at York"
         },
         {
@@ -10035,7 +10035,7 @@ window.unitData = {
       "card_position": "center center",
       "banner": {
         "image": "/images/richard_and_john/l08_banner_chateau_gaillard_bastion.jpg",
-        "caption": "Limestone cliff-top curtain walls and cylindrical towers of Château-Gaillard towering above the River Seine at Les Andelys (Wikimedia Commons, CC BY-SA 3.0)."
+        "caption": "Limestone cliff-top curtain walls and cylindrical towers of Château-Gaillard towering above the River Seine at Les Andelys (Photo: Eric Barbet, CC BY-SA 3.0)."
       },
       "banner_image": "/images/richard_and_john/l08_banner_chateau_gaillard_bastion.jpg",
       "hero_image": "/images/richard_and_john/l08_banner_chateau_gaillard_bastion.jpg",

@@ -1,0 +1,488 @@
+{
+  "unitId": "ks3_local_history_detective",
+  "unitTitle": "Local History Detective Toolkit: Landscapes, Archives & Public Memory",
+  "keyStage": "ks3",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "l1_milton_keynes_map_regression",
+      "index": 0,
+      "title": "Enquiry 1: Peeling Back the Map — Landscapes & the \"Anywhere\" Principle",
+      "enquiry": "How far did modern planning transform Milton Keynes’s earlier landscape, and what continuity survived beneath?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "lhd_l1_t1",
+          "tariff": "Extended Analytical Writing",
+          "prompt": "How far did modern planning transform Milton Keynes’s earlier landscape between 1800 and 1967?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "1967: The Grid-City Myth",
+          "question": "Why did many outsiders claim Milton Keynes lacked history after 1967?",
+          "digest": "The grid arrived in 1967. In January that year, the British government set aside nearly 22,000 acres of north Buckinghamshire for a new city named Milton Keynes . Planners drew wide roads, roundabouts, and parks for…"
+        },
+        {
+          "step": 2,
+          "title": "1800–1886: Iron Canals and Railway Works",
+          "question": "What pre-1967 transport layers appear around Wolverton on older maps?",
+          "digest": "Steam engines reshaped this valley before planners did. Working backwards from modern roads, map regression exposes the Wolverton Railway Works , built in 1838 halfway along the London to Birmingham line. Straight rows…"
+        },
+        {
+          "step": 3,
+          "title": "1086–1840s: Tithe Maps and Thirteen Villages",
+          "question": "What do 1840s tithe maps and Domesday reveal beneath the new city?",
+          "digest": "Peeling past Victorian rails reveals open farmland. Detailed 1840s tithe maps recorded every hedge, orchard, and tenant farmer so churches could collect cash instead of grain. Thirteen older villages and hamlets,…"
+        },
+        {
+          "step": 4,
+          "title": "AD 43–1955: Roman Roads and the Palimpsest",
+          "question": "Why did Hoskins compare the English landscape to a palimpsest?",
+          "digest": "One straight line predates every village here. Watling Street , laid out by Roman engineers after AD 43, still cuts across Milton Keynes as the modern A5 road. Coaching towns like Stony Stratford grew along that track…"
+        },
+        {
+          "step": 5,
+          "title": "1967–Today: Continuity and Modern Heritage",
+          "question": "How does Bradwell Abbey challenge the idea of a history-free city?",
+          "digest": "Bradwell Abbey survived at the centre of the new grid. Planners deliberately kept its medieval stone chapel, priory fishponds, and farm tracks inside public parkland rather than clearing them away. Even the 1967 roads…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Ordnance Survey Six-Inch Map, Buckinghamshire Sheet 009 (1881–1886)",
+          "provenance": "Ordnance Survey, Buckinghamshire Sheet 009 (surveyed 1881–1886, Public Domain).",
+          "summary": "Large-scale Victorian map clearly naming Stony Stratford, Old Wolverton, Wolverton Carriage Works, New Bradwell, Bradwell Abbey (447 acres), and the straight London and North Western Railway line cutting across open fields."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Stone Milestone on Watling Street Beside the Modern A5 Road, Loughton",
+          "provenance": "Photograph of milestone at junction of Watling Street and Olde Bell Lane, Loughton, Milton Keynes (Geograph, CC BY-SA…",
+          "summary": "A weathered carved stone turnpike milestone stands in the grass verge directly beside a multi-lane modern asphalt road and steel lamppost signed for Loughton."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Concrete Cows Sculpture at Central Milton Keynes (1978, Liz Leyh)",
+          "provenance": "Photograph of Liz Leyh’s Concrete Cows (1978) displayed in Central Milton Keynes (Wikimedia Commons, CC BY-SA 4.0).",
+          "summary": "Three life-sized painted concrete cows and calves stand in a fenced bark enclosure inside a curved modern shopping mall, beneath a plaque explaining their 1978 creation from scrap metal, fibreglass, and concrete."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Translated Domesday Book Entry for Bradwell (1086)",
+          "provenance": "Open Domesday / Great Domesday Book, Buckinghamshire, folio 149r (1086, Public Domain translation summary).",
+          "summary": "“In Bradwell, William son of Ansculf holds 2 hides and 3 virgates. There is land for 3 ploughs. In lordship 1 plough; 4 villagers with 4 smallholders have 2 ploughs. Meadow for 2 ploughs. Value £2.”"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: W. G. Hoskins, The Making of the English Landscape (1955)",
+          "provenance": "W. G. Hoskins, The Making of the English Landscape (London: Hodder and Stoughton, 1955), introduction.",
+          "summary": "“The English landscape itself, to those who know how to read it aright, is the richest historical record we possess. There are no tricks about it, and it says nothing it does not mean, except perhaps when a mapmaker is careless.”"
+        }
+      ],
+      "vocab": [
+        "Palimpsest",
+        "Map Regression",
+        "New Town",
+        "Tithe Map",
+        "Ordnance Survey",
+        "Domesday Book",
+        "Antiquarianism",
+        "W. G. Hoskins",
+        "Helen Southwood",
+        "James Cox & Camperdown Mill Workers",
+        "Sir Fabian Ware",
+        "Dr Glenn Jordan",
+        "Alessandro Portelli",
+        "Edward Colston",
+        "Henry Dundas & Sir Geoff Palmer"
+      ]
+    },
+    {
+      "id": "l2_dundee_adopt_a_house",
+      "index": 1,
+      "title": "Enquiry 2: Behind the Front Door — \"Adopt a House\", Censuses & School Logbooks",
+      "enquiry": "What can Victorian census returns and school logbooks in Dundee reveal about working families — and what do they hide?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "lhd_l2_t1",
+          "tariff": "Extended Analytical Writing",
+          "prompt": "What can census returns and school logbooks reveal — and what do they leave out — about working-class families in Victorian Dundee?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "1851–1901: Juteopolis and Camperdown Works",
+          "question": "How did Dundee’s jute workforce differ from many heavy-industry towns?",
+          "digest": "Dundee earned the nickname Juteopolis . Ships hauled raw plant fibre from Bengal up the River Tay to feed steam mills on Scotland’s east coast. Tall brick chimneys rose over Lochee, where Cox Brothers’ Camperdown Works…"
+        },
+        {
+          "step": 2,
+          "title": "1901: Adopting a House in Little Tipperary",
+          "question": "What did the 1901 census reveal about migration and earners in Lochee?",
+          "digest": "Opening one 1901 census page brings Lochee alive. Historians call this “Adopt a House”: tracking one pre-1921 door across several ten-year counts. Because Irish migrants settled near Camperdown Works, locals called…"
+        },
+        {
+          "step": 3,
+          "title": "1881–1901: What Census Columns Hide",
+          "question": "Why do historians spot archival silences inside official census forms?",
+          "digest": "Official ink still hid half the story. Census clerks knocked on just one Sunday night every ten years. That frozen view missed sailors at sea, farm hands, and families who moved flats to dodge rent. Unpaid work vanished…"
+        },
+        {
+          "step": 4,
+          "title": "1872–1901: Inside Dundee School Logbooks",
+          "question": "What harsh reality did school logbooks reveal about Dundee half-timers?",
+          "digest": "Headteacher logbooks open another door. After Scotland’s 1872 school law, inspectors checked weekly diaries in each parish school. Dundee’s logbooks record half-timers , pupils who spun jute half the day and sat in…"
+        },
+        {
+          "step": 5,
+          "title": "1901: Linking Two Archives, Testing Silences",
+          "question": "Why is linking Lochee census sheets with school logbooks so powerful?",
+          "digest": "Pairing Lochee census sheets with Dundee headteacher logbooks solves what one book misses. A detective can match a girl marked “jute spinner” in 1901 to a logbook noting tired half-timers. Suddenly, two dry books…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Handwritten Victorian Census Enumerator’s Page (Chelsea Example, 1881)",
+          "provenance": "1881 England & Wales Census Enumerator’s Book, Thistle Grove Lane, Chelsea (The National Archives, Public Domain).",
+          "summary": "Handwritten columns listing street address, inhabitant name, relationship to head of family, married status, age, rank or occupation (including “Artist”, “Joiner”, “Domestic Servt”, “Governess”), and birthplace (including “Ireland” and “Isle of Wight”). Note…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Verdant Works Jute Mill Courtyard, Dundee",
+          "provenance": "Photograph of the stone gatehouse and cobbled courtyard of Verdant Works jute mill, Dundee (Geograph, CC BY-SA 2.0).",
+          "summary": "Red-sandstone mill walls enclose a narrow cobbled gatehouse bearing the sign “Verdant Works”, built in 1833 to spin raw jute fibre inside Dundee’s crowded industrial west end."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Typical Lochee Tenement Household Structure (1901 Census Summary)",
+          "provenance": "Adapted teaching illustration grounded in Dundee Lochee 1901 census patterns (Dundee City Archives / Scotland’s People…",
+          "summary": "House: 2 rooms with windows. Head: Widow, 44, Jute Preparer (born Co. Donegal). Daughter, 19, Jute Spinner (born Dundee). Son, 14, Message Boy (born Dundee). Daughter, 12, Scholar / Half-timer (born Dundee). Boarder, 22, Mill Weaver (born Co. Monaghan)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Summary of Dundee School Board Half-Timer Concerns (c. 1890s–1901)",
+          "provenance": "Grounded in historical records of the Dundee School Board and Scottish Education Act exemptions (Abertay Historical…",
+          "summary": "Many parents apply eagerly for age exemptions allowing children aged eleven or twelve to enter half-time mill work. Teachers report pupils arriving fatigued from morning shifts, struggling to stay awake during reading lessons, and slipping behind regular…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Jute Mill Working Day Description (Late Victorian Dundee)",
+          "provenance": "Historical summary of late-nineteenth-century Dundee jute spinning shifts (History Workshop / Dundee archives).",
+          "summary": "Work began at six in the morning and lasted until six at night, leaving lungs choked with fine airborne jute dust called mill fever. Yet women stayed on the frames because Dundee offered few other steady wages, and mill-floor friendships stretched down whole…"
+        }
+      ],
+      "vocab": [
+        "Census Schedule",
+        "Enumerator",
+        "Record Linkage",
+        "Jute",
+        "Half-Timer",
+        "School Logbook",
+        "Archival Silence",
+        "W. G. Hoskins",
+        "Helen Southwood",
+        "James Cox & Camperdown Mill Workers",
+        "Sir Fabian Ware",
+        "Dr Glenn Jordan",
+        "Alessandro Portelli",
+        "Edward Colston",
+        "Henry Dundas & Sir Geoff Palmer"
+      ]
+    },
+    {
+      "id": "l3_belfast_total_war",
+      "index": 2,
+      "title": "Enquiry 3: Names in Stone, Streets in Flames — Total War on Belfast’s Doorstep",
+      "enquiry": "What were the most far-reaching consequences of the two World Wars for Belfast’s streets, shipyards, and families?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "lhd_l3_t1",
+          "tariff": "Extended Analytical Writing",
+          "prompt": "Explain the main consequences of the First and Second World Wars for ordinary families and streets in Belfast.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "1911: A Bustling Shipyard City",
+          "question": "What did the 1911 census show about Belfast’s streets before war broke out?",
+          "digest": "Belfast boomed with iron before 1914. Free 1911 Irish census forms show crowded brick streets packed with mill hands, clerks, and riveters walking daily to Harland and Wolff . That spring, crowds cheered as the liner…"
+        },
+        {
+          "step": 2,
+          "title": "1914–1918: Empty Doors and Carved Stone",
+          "question": "Why did Belfast communities build stone war memorials after 1918?",
+          "digest": "Enlistment emptied whole Belfast streets. Thousands joined the 36th (Ulster) Division , while nationalists joined the 10th and 16th (Irish) Divisions. On 1 July 1916, the first day of the Somme killed hundreds of local…"
+        },
+        {
+          "step": 3,
+          "title": "April 1941: Easter Tuesday Strikes Home",
+          "question": "What immediate damage did Easter Tuesday 1941 inflict on Belfast?",
+          "digest": "The worst night came in 1941. Twenty-three years after the peace, German bombers hit Belfast’s yards and plane works. Few guns or brick shelters guarded the city because planners assumed it sat too far west for raids.…"
+        },
+        {
+          "step": 4,
+          "title": "Spring 1941: Ditchers and Cross-Border Aid",
+          "question": "How did Belfast families and neutral Ireland respond after the April raid?",
+          "digest": "After that April raid, half of Belfast walked out every dusk. Locals nicknamed these nightly walkers ditchers . Families carried blankets up Cavehill and Divis Mountain to sleep under hedges, barns, and farm sheds…"
+        },
+        {
+          "step": 5,
+          "title": "1945–Today: Reading Two Wars on One Street",
+          "question": "How did the consequences of 1914–1918 differ from 1941 in Belfast?",
+          "digest": "Comparing Harland and Wolff’s damaged slipways , the Northern Ireland War Memorial, and CWGC records shows two wars scarring one city. From 1914 to 1918, war took men abroad to trenches, leaving stone tablets and bronze…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Parish Church 1914–1918 War Memorial Tablet (Henham, Essex Example)",
+          "provenance": "Photograph of the 1914–1918 marble war memorial tablet in Henham parish church, Essex (Wikimedia Commons, CC BY-SA).",
+          "summary": "Carved marble plaque headed “1914–1918” erected by parents and congregation “in grateful memory of these men of Henham who gave their lives for their country in the Great War.” Twenty-two names follow alphabetically, including pairs sharing surnames (Camp,…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: First World War Bronze Memorial Plaque (“Dead Man’s Penny”)",
+          "provenance": "Archival photograph of British WW1 Next-of-Kin Memorial Plaque inscribed “Lemuel John Bagnall” (Public Domain).",
+          "summary": "Cast bronze circular plaque showing Britannia holding a laurel wreath beside a standing lion, surrounded by the words “HE DIED FOR FREEDOM AND HONOUR” and inscribed inside a rectangular box with one individual name: “LEMUEL JOHN BAGNALL.”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Belfast Blitz Casualty & Housing Summary (April–May 1941)",
+          "provenance": "Compiled from Northern Ireland War Memorial and PRONI historical records on the 1941 Belfast Blitz.",
+          "summary": "Easter Tuesday (15–16 April 1941): roughly 200 bombers attacked Belfast. Over 700 civilians died that night — the highest single-night Blitz toll outside London. Roughly 100,000 residents were left temporarily homeless, and over half of all houses suffered…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Belfast “Ditchers” After Easter Tuesday (Summary of Wartime Accounts, Spring 1941)",
+          "provenance": "Adapted summary from Northern Ireland War Memorial / BBC WW2 People’s War eyewitness themes.",
+          "summary": "After the Easter Tuesday raid, thousands of Belfast families pushed prams and rolled-up blankets up lanes toward Cavehill and the foothills each evening. Sleeping beside hedges and in farm barns to stay clear of bombed terraces, they walked back into the city…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Éamon de Valera on Sending Fire Brigades to Belfast (April 1941)",
+          "provenance": "Statement by Taoiseach Éamon de Valera after Dublin, Drogheda, and Dundalk crews crossed into Belfast on 16 April 1941.",
+          "summary": "“They are our people — we cannot stand by and see them in trouble without offering whatever help we can give.”"
+        }
+      ],
+      "vocab": [
+        "War Memorial",
+        "Total War",
+        "Ditchers",
+        "Harland & Wolff",
+        "CWGC",
+        "Incendiary Bomb",
+        "Easter Tuesday",
+        "W. G. Hoskins",
+        "Helen Southwood",
+        "James Cox & Camperdown Mill Workers",
+        "Sir Fabian Ware",
+        "Dr Glenn Jordan",
+        "Alessandro Portelli",
+        "Edward Colston",
+        "Henry Dundas & Sir Geoff Palmer"
+      ]
+    },
+    {
+      "id": "l4_cardiff_butetown_oral_history",
+      "index": 3,
+      "title": "Enquiry 4: Memory Versus Minutes — Critical Oral History in Cardiff’s Tiger Bay",
+      "enquiry": "How differently did official council records and residents’ oral histories portray Butetown’s Tiger Bay and its 1960s demolition?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "lhd_l4_t1",
+          "tariff": "Extended Analytical Writing",
+          "prompt": "Compare how official council records and residents’ oral histories differed in their accounts of Butetown’s Tiger Bay and its 1960s redevelopment.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "1880s–1950s: Cardiff Docks and Fifty-Seven Nations",
+          "question": "How did coal docks turn Cardiff’s Butetown into a global neighbourhood?",
+          "digest": "Coal turned Cardiff into a world port. From the 1880s, ships sailed from Bute Docks carrying Welsh steam coal across every ocean. Right behind the red-brick Pierhead Building sat Butetown , known to sailors as Tiger…"
+        },
+        {
+          "step": 2,
+          "title": "1960s: Official Minutes and Slum Clearance",
+          "question": "Why did 1960s council minutes push to clear Loudoun Square?",
+          "digest": "Cardiff City Council saw decay where locals saw life. In the 1960s, councils led slum clearance schemes across Britain. Their goal was simple: swap old brick homes for indoor baths, warm rooms, and concrete flats.…"
+        },
+        {
+          "step": 3,
+          "title": "1960s: Bulldozing Loudoun Square",
+          "question": "What did Butetown gain and lose when old terraces were demolished?",
+          "digest": "Bulldozers broke old street ties. In the 1960s, cranes cleared Loudoun Square’s brick rows, boarding houses, and small shops. Concrete tower blocks and new flats rose in their place with indoor pipes and dry roofs. The…"
+        },
+        {
+          "step": 4,
+          "title": "1988: Saving Voices Before They Vanished",
+          "question": "Why did Glenn Jordan and Portelli champion recorded community voices?",
+          "digest": "Dr Glenn Jordan came to Cardiff and stayed. City files ignored Tiger Bay’s residents. So in 1988, he began weekly oral history classes that grew into the Butetown History and Arts Centre. Elders shared photos and taped…"
+        },
+        {
+          "step": 5,
+          "title": "1960s–Today: Memory Beside Official Records",
+          "question": "How do Loudoun Square’s demolition and BHAC tapes expose different truths?",
+          "digest": "Placing Loudoun Square’s lost terraces beside the Butetown History and Arts Centre (BHAC) tapes shows why oral history needs cross-checks. Council reports proved damp walls and tight rooms. Yet tapes recalled warmth,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Uher 4000 Report Portable Field Tape Recorder (1960s–1980s)",
+          "provenance": "Photograph of a Uher 4000 Report portable reel-to-reel field recorder (Wikimedia Commons, CC BY-SA).",
+          "summary": "Compact battery-powered metal reel-to-reel tape recorder featuring front microphone socket, level dial, and labelled start/stop buttons — carried by broadcasters and community oral historians into living rooms and kitchens."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Typical 1960s Official Slum-Clearance Justification (Summary)",
+          "provenance": "Summary grounded in post-war British municipal housing committee arguments on Cardiff dockland clearance.",
+          "summary": "Ageing nineteenth-century terraces around Loudoun Square suffer dampness, outside sanitation, and overcrowded rooms. Comprehensive redevelopment into modern flats will improve hygiene, road access, and living standards across the dockland ward."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Butetown Resident Memories of Old Loudoun Square (BHAC Oral History Summary)",
+          "provenance": "Grounded in public oral history themes preserved via Butetown History and Arts Centre / People’s Collection Wales.",
+          "summary": "Recorded Butetown residents remembered Loudoun Square as a street where doors stayed unlocked, neighbours watched out for one another’s children, and families from Somalia, Yemen, the Caribbean, and Wales lived side by side. Many recalled 1960s demolition as…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Dr Glenn Jordan on Founding the Butetown History & Arts Centre (1988)",
+          "provenance": "Summary of Glenn Jordan’s community oral history project in Cardiff (Heritage & Cultural Exchange / Tiger Bay archive).",
+          "summary": "Rather than writing a lone academic thesis from distant libraries, Jordan opened weekly community history classes at the Butetown Community Centre in 1988, helping local elders collect thousands of family photographs, documents, and taped life stories."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Alessandro Portelli, The Death of Luigi Trastulli and Other Stories (1991)",
+          "provenance": "Alessandro Portelli, The Death of Luigi Trastulli and Other Stories (SUNY Press, 1991).",
+          "summary": "“Oral sources tell us not just what people did, but what they wanted to do, what they believed they were doing, and what they now think they did.”"
+        }
+      ],
+      "vocab": [
+        "Oral History",
+        "Slum Clearance",
+        "Subjectivity",
+        "Cross-Checking",
+        "Butetown",
+        "Loudoun Square",
+        "Informed Consent",
+        "W. G. Hoskins",
+        "Helen Southwood",
+        "James Cox & Camperdown Mill Workers",
+        "Sir Fabian Ware",
+        "Dr Glenn Jordan",
+        "Alessandro Portelli",
+        "Edward Colston",
+        "Henry Dundas & Sir Geoff Palmer"
+      ]
+    },
+    {
+      "id": "l5_bristol_edinburgh_public_memory",
+      "index": 4,
+      "title": "Enquiry 5: Who Owns the Plinth? Statues, Street Names & Contested Public Memory",
+      "enquiry": "Why do historians and local communities disagree so sharply about what should happen to contested monuments?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "lhd_l5_t1",
+          "tariff": "Extended Analytical Writing",
+          "prompt": "Why do historians and communities disagree about how contested monuments like Bristol’s Colston statue and Edinburgh’s Melville Monument should be interpreted today?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "1895: Bronze Honour and Hidden Cargo",
+          "question": "What did Edward Colston’s 1895 plinth praise — and what did it hide?",
+          "digest": "In 1895, Bristol raised a bronze statue to Edward Colston . Its stone plinth praised him as “most virtuous and wise.” Admirers thanked him for schools and homes paid for long after he died in 1721. The plaque hid how he…"
+        },
+        {
+          "step": 2,
+          "title": "2018–2020: Stalled Plaques and June 7",
+          "question": "Why did Bristol’s statue debate boil over into direct action in 2020?",
+          "digest": "The row boiled over on 7 June 2020. For years, Bristol groups asked the council to add clear words on Colston’s link to the slave trade. In 2018, a draft plaque stalled during fights over its wording. During June 2020…"
+        },
+        {
+          "step": 3,
+          "title": "2021–2022: Bristol’s Museum Relocation Choice",
+          "question": "Why did four in five Bristol respondents back displaying Colston in M Shed?",
+          "digest": "City teams pulled Colston’s statue from the harbour days later. They did not scrub off the paint or put it back outside. Instead, Bristol’s History Commission asked locals what to do and got nearly 14,000 replies. In…"
+        },
+        {
+          "step": 4,
+          "title": "2020–2023: Edinburgh’s Retain-and-Explain Row",
+          "question": "Why did Edinburgh’s Melville Monument plaque spark fierce scholarly debate?",
+          "digest": "Others backed keeping statues standing with clear plaques. Historic England called this rule retain and explain . It keeps old stone on the street so passers-by can see how public ideas shifted over time. Edinburgh…"
+        },
+        {
+          "step": 5,
+          "title": "Today: History Versus Public Memory",
+          "question": "How do M Shed and St Andrew Square separate history from public memory?",
+          "digest": "Seeing Colston’s painted statue inside M Shed beside Edinburgh’s St Andrew Square pillar makes the rule plain. Both cities rejected slavery yet split on what streets should teach. History tests proof carefully, while…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Edward Colston Statue Displayed Inside M Shed Museum, Bristol",
+          "provenance": "Photograph of Edward Colston’s bronze statue on temporary display at M Shed, Bristol (Wikimedia Commons, CC BY 2.0).",
+          "summary": "Laid horizontally on a simple wooden crate inside a bright gallery room, the bronze statue retains streaks of red and blue protest paint from June 2020 rather than being scrubbed clean or restored."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Portrait of Henry Dundas, 1st Viscount Melville (Sir Thomas Lawrence)",
+          "provenance": "Sir Thomas Lawrence, portrait of Henry Dundas, 1st Viscount Melville (c. 1810, Public Domain).",
+          "summary": "Formal oil portrait depicting Scottish statesman Henry Dundas in a dark velvet coat against a shadowed background — capturing the powerful Home Secretary who proposed adding “gradual” to Britain’s 1792 abolition motion."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: We Are Bristol History Commission Findings (February 2022)",
+          "provenance": "We Are Bristol History Commission, The Colston Statue: What Next? (Bristol City Council, February 2022).",
+          "summary": "Out of nearly 14,000 consultation responses, four out of five Bristol respondents (80 percent) said the statue should stay preserved and displayed inside a city museum, accompanied by new context explaining both transatlantic slavery and the 2020 protests."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Historic England “Retain and Explain” Principle (Summary)",
+          "provenance": "Summary of Historic England heritage guidance on contested listed monuments and historic environments.",
+          "summary": "Rather than removing historic monuments from public streets, adding clear, accurate explanatory plaques lets citizens confront uncomfortable chapters openly, protects listed architecture for study, and records how society’s values changed over time."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Historians’ Caution on Presentism (Edinburgh Debate Summary)",
+          "provenance": "Summary of academic objections raised by historians including Tom Devine, Angela McCarthy, and Stephen Mullen…",
+          "summary": "Campaigners seek simple moral verdicts, yet historians must check primary evidence carefully before carving accusations into bronze. Oversimplifying past parliamentary motives risks turning complex historical debates into modern slogans."
+        }
+      ],
+      "vocab": [
+        "Public Memory",
+        "Commemoration",
+        "Contested Heritage",
+        "Retain and Explain",
+        "Listed Building",
+        "Plinth",
+        "Presentism",
+        "W. G. Hoskins",
+        "Helen Southwood",
+        "James Cox & Camperdown Mill Workers",
+        "Sir Fabian Ware",
+        "Dr Glenn Jordan",
+        "Alessandro Portelli",
+        "Edward Colston",
+        "Henry Dundas & Sir Geoff Palmer"
+      ]
+    }
+  ]
+}

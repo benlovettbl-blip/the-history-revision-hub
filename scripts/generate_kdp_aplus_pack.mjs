@@ -173,7 +173,7 @@ const UNITS = {
     },
     module3Headline: '4-Map Atlas, Plot Matrices, 2 Unseen Mocks & Grade 9 Models',
     module3Cards: [
-      { tag: '4-MAP ATLAS & MATRICES', title: 'Armada, Plots & Essay Lab', sub: '4 original Natural Earth maps (Armada, Drake, Roanoke), 4-Plot Matrix & 12-Topic Essay Lab.' },
+      { tag: '4-MAP ATLAS & MATRICES', title: 'Armada, Plots & Essay Lab', sub: '4 original Natural Earth maps (Threats, Northern Earls, Armada & Roanoke), 4-Plot Matrix & Essay Lab.' },
       { tag: '120 QUICK-FIRE Qs + KEY', title: 'Quick-Fire Retrieval Quizzes', sub: '1-line & 2-line recall across KT 1–KT 3 + three Mixed-KT Challenges + complete Answer Key.' },
       { tag: '2 UNSEEN MOCKS · 12 WRITING PP.', title: 'Two Full Paper 2B Mocks', sub: 'TWO 32-mark 2026+ unseen papers (55 mins each) with 12 ruled writing pages & Feedback QRs.' },
       { tag: 'LEVEL 4 / GRADE 9 MODELS', title: 'Annotated Answers & Labs', sub: 'Calibrated Q1(a)/(b), Q2 (12m) & Q3/4 (16m) models teaching the 2024+ 3-Aspect rule & QRs.' },
@@ -765,7 +765,7 @@ function htmlModule4({ cfg, logoUri, coverUri, otherCoverUri }) {
     ['Interactive mobile Hide & Blurt mode + live captions', true, false],
     ['120 Quick-Fire Quiz questions + complete Answer Key', true, 'Partial'],
     [cfg.mockFeatureRow || 'Full Unseen Practice Paper + 8 ruled exam writing pages', true, 'Sold separately'],
-    [cfg.modelFeatureRow || 'Annotated Level 4 / Grade 9 models + instant Mock Feedback QR', true, false],
+    [cfg.modelFeatureRow || 'Annotated Level 4 / Grade 9 models + instant Mock Feedback QR', true, 'Models only'],
     [cfg.archiveFeatureRow || '100% genuine museum archives (zero AI-generated artwork)', true, 'Varies'],
   ];
   return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>

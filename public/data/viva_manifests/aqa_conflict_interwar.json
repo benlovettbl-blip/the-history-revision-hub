@@ -71,15 +71,15 @@
         },
         {
           "letter": "B",
-          "title": "Georges Clemenceau Opens the Paris Peace Conference (January 1919)",
-          "provenance": "Adapted from remarks by French Prime Minister Georges Clemenceau to Wilson and Lloyd George in Paris, spring 1919.",
-          "summary": "America is far away, protected by the ocean. Not even Napoleon could touch England. You are both sheltered; we are not. Our towns lie in ashes, our young men lie beneath the soil, and Germany sits just across the Rhine."
-        },
-        {
-          "letter": "C",
           "title": "Punch Cartoon: \"Overweighted\" (26 March 1919)",
           "provenance": "Political cartoon by Leonard Raven-Hill published in the British satirical magazine Punch, 26 March 1919.",
           "summary": "Leonard Raven-Hill, \"Overweighted\" (Punch, 26 March 1919), showing President Woodrow Wilson handing a huge \"League of Nations\" branch to a small dove of peace (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Georges Clemenceau Opens the Paris Peace Conference (January 1919)",
+          "provenance": "Adapted from remarks by French Prime Minister Georges Clemenceau to Wilson and Lloyd George in Paris, spring 1919.",
+          "summary": "America is far away, protected by the ocean. Not even Napoleon could touch England. You are both sheltered; we are not. Our towns lie in ashes, our young men lie beneath the soil, and Germany sits just across the Rhine."
         },
         {
           "letter": "D",
@@ -132,7 +132,7 @@
         {
           "id": "ep_3",
           "tariff": "16 marks",
-          "prompt": "\"Territorial losses were the main reason Germans hated the Treaty of Versailles.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "prompt": "\"Territorial losses were the main reason Germany hated the Treaty of Versailles.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
           "stimulus": []
         },
         {
@@ -183,21 +183,21 @@
       "sources": [
         {
           "letter": "A",
+          "title": "British Newspaper Headline on the Signing of Peace (June 1919)",
+          "provenance": "Adapted from a British conservative daily newspaper editorial published in London, 29 June 1919.",
+          "summary": "Germany’s military tyranny is broken at last. Her army is shrunk to a police force, her U-boats surrendered, and her western frontier cleared of forts. After four years of sacrifice, Europe can finally breathe without fear of Prussian aggression."
+        },
+        {
+          "letter": "B",
           "title": "Article 231 of the Treaty of Versailles (28 June 1919)",
           "provenance": "Official English text of Article 231, Part VIII (Reparations), Treaty of Versailles, 28 June 1919.",
           "summary": "The Allied and Associated Governments affirm and Germany accepts the responsibility of Germany and her allies for causing all the loss and damage to which the Allied and Associated Governments and their nationals have been subjected as a consequence of the…"
         },
         {
-          "letter": "B",
-          "title": "German Foreign Minister Ulrich von Brockdorff-Rantzau Protests at Versailles (May 1919)",
-          "provenance": "Adapted from Count Ulrich von Brockdorff-Rantzau’s speech on receiving the draft Treaty of Versailles, 7 May 1919.",
-          "summary": "We know the full brunt of hate that confronts us here. It is demanded of us that we shall confess ourselves to be the only ones guilty of the war. Such a confession in my mouth would be a lie. Hundreds of thousands of non-combatants have died since 11…"
-        },
-        {
           "letter": "C",
-          "title": "British Newspaper Headline on the Signing of Peace (June 1919)",
-          "provenance": "Adapted from a British conservative daily newspaper editorial published in London, 29 June 1919.",
-          "summary": "Germany’s military tyranny is broken at last. Her army is shrunk to a police force, her U-boats surrendered, and her western frontier cleared of forts. After four years of sacrifice, Europe can finally breathe without fear of Prussian aggression."
+          "title": "A Resident of Danzig Writes About the Polish Corridor (1920)",
+          "provenance": "Adapted from a petition sent by German-speaking civic leaders in the Free City of Danzig to Geneva, 1920.",
+          "summary": "Our town has been cut free from Berlin and placed under a League Commissioner so Polish ships can reach the Baltic. Nine out of ten neighbours here speak German, yet nobody ever asked us to vote on our future."
         },
         {
           "letter": "D",
@@ -207,9 +207,9 @@
         },
         {
           "letter": "E",
-          "title": "A Resident of Danzig Writes About the Polish Corridor (1920)",
-          "provenance": "Adapted from a petition sent by German-speaking civic leaders in the Free City of Danzig to Geneva, 1920.",
-          "summary": "Our town has been cut free from Berlin and placed under a League Commissioner so Polish ships can reach the Baltic. Nine out of ten neighbours here speak German, yet nobody ever asked us to vote on our future."
+          "title": "German Foreign Minister Ulrich von Brockdorff-Rantzau Protests at Versailles (May 1919)",
+          "provenance": "Adapted from Count Ulrich von Brockdorff-Rantzau’s speech on receiving the draft Treaty of Versailles, 7 May 1919.",
+          "summary": "We know the full brunt of hate that confronts us here. It is demanded of us that we shall confess ourselves to be the only ones guilty of the war. Such a confession in my mouth would be a lie. Hundreds of thousands of non-combatants have died since 11…"
         }
       ],
       "vocab": [
@@ -307,15 +307,15 @@
         },
         {
           "letter": "B",
-          "title": "French Marshal Ferdinand Foch’s Famous Warning (June 1919)",
-          "provenance": "Adapted from remarks by Allied Supreme Commander Marshal Ferdinand Foch upon reading the final Treaty of Versailles,…",
-          "summary": "This is not a peace. It is an armistice for twenty years. By refusing to separate the Rhineland permanently from Germany, our allies have left France exposed the moment Germany recovers her strength."
-        },
-        {
-          "letter": "C",
           "title": "US Senator Henry Cabot Lodge Opposes the Treaty of Versailles (August 1919)",
           "provenance": "Adapted from a speech by Republican Senator Henry Cabot Lodge in the US Senate, 12 August 1919.",
           "summary": "I have loved but one flag and I cannot share that devotion with the mongrel banner invented for a League. We must not commit American soldiers to fight in endless European border quarrels decided by foreign statesmen in Geneva."
+        },
+        {
+          "letter": "C",
+          "title": "French Marshal Ferdinand Foch’s Famous Warning (June 1919)",
+          "provenance": "Adapted from remarks by Allied Supreme Commander Marshal Ferdinand Foch upon reading the final Treaty of Versailles,…",
+          "summary": "This is not a peace. It is an armistice for twenty years. By refusing to separate the Rhineland permanently from Germany, our allies have left France exposed the moment Germany recovers her strength."
         },
         {
           "letter": "D",
@@ -361,7 +361,7 @@
     {
       "id": "lesson_4",
       "index": 3,
-      "title": "KT 1.4: Evaluating the Peacemakers: Was the Treaty of Versailles Fair, Flawed, or Inevitable? (1919)",
+      "title": "KT 1.4: Evaluating the Peacemakers: Treaty of Versailles Debates (1919)",
       "enquiry": "Was the Treaty of Versailles a disastrous failure or the best workable peace possible in 1919?",
       "vivaPolicy": "standard",
       "targetPrompts": [
@@ -425,26 +425,26 @@
         },
         {
           "letter": "B",
-          "title": "Will Dyson Cartoon: \"Peace and Future Cannon Fodder\" (17 May 1919)",
-          "provenance": "Political cartoon by Australian-born artist Will Dyson published in the British socialist newspaper Daily Herald, 17…",
-          "summary": "Will Dyson, \"Peace and Future Cannon Fodder\" (Daily Herald, 17 May 1919): Clemenceau says \"Curious! I seem to hear a child weeping!\" while a crying child labelled \"1940 CLASS\" stands beside the discarded treaty (Public Domain)."
-        },
-        {
-          "letter": "C",
-          "title": "French Prime Minister Georges Clemenceau Defends Versailles (1920)",
-          "provenance": "Adapted from memoirs and speeches by Georges Clemenceau defending the Paris settlement against British critics, 1920.",
-          "summary": "Critics forget who invaded whom in 1914. Our northern provinces were stripped of machinery and flooded with water by retreating German armies. Asking Germany to pay for rebuilding the homes and mines she deliberately wrecked is simple justice, not cruelty."
-        },
-        {
-          "letter": "D",
           "title": "Terms of Germany’s Treaty of Brest-Litovsk Against Russia (March 1918)",
           "provenance": "Summary of the main terms imposed by Imperial Germany on Soviet Russia at Brest-Litovsk, 3 March 1918.",
           "summary": "Russia shall relinquish sovereignty over Poland, Lithuania, Courland, Livonia, Estonia, Ukraine, and Finland, surrendering one-third of her population, over half her industry, and nearly nine-tenths of her coal mines, alongside six billion marks in gold."
         },
         {
+          "letter": "C",
+          "title": "Will Dyson Cartoon: \"Peace and Future Cannon Fodder\" (17 May 1919)",
+          "provenance": "Political cartoon by Australian-born artist Will Dyson published in the British socialist newspaper Daily Herald, 17…",
+          "summary": "Will Dyson, \"Peace and Future Cannon Fodder\" (Daily Herald, 17 May 1919): Clemenceau says \"Curious! I seem to hear a child weeping!\" while a crying child labelled \"1940 CLASS\" stands beside the discarded treaty (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "French Prime Minister Georges Clemenceau Defends Versailles (1920)",
+          "provenance": "Adapted from memoirs and speeches by Georges Clemenceau defending the Paris settlement against British critics, 1920.",
+          "summary": "Critics forget who invaded whom in 1914. Our northern provinces were stripped of machinery and flooded with water by retreating German armies. Asking Germany to pay for rebuilding the homes and mines she deliberately wrecked is simple justice, not cruelty."
+        },
+        {
           "letter": "E",
-          "title": "Historian Margaret MacMillan on the Peacemakers of 1919 (2001)",
-          "provenance": "Adapted from historian Margaret MacMillan’s modern reassessment of the 1919 Paris Peace Conference (2001).",
+          "title": "Modern Historical Assessment of the Peacemakers of 1919",
+          "provenance": "From a modern historical reassessment of the 1919 Paris Peace Conference.",
           "summary": "The peacemakers did not have a blank slate. They worked amid collapsing empires, starving cities, and clashing democracies. Blaming Versailles alone for 1939 lets Hitler, the Great Depression, and the statesmen of the 1930s off far too lightly."
         }
       ],
@@ -616,7 +616,7 @@
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "Source B suggests the United States preferred domestic distractions over joining the League of Nations. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]",
+          "prompt": "Source B suggests the USA preferred domestic distractions over joining the League of Nations. How do you know? Explain your answer using Source B and your contextual knowledge. [4 marks]",
           "stimulus": []
         }
       ],
@@ -667,21 +667,21 @@
         },
         {
           "letter": "C",
+          "title": "Benito Mussolini Defies Geneva Over Corfu (September 1923)",
+          "provenance": "Adapted from statements issued by Italian dictator Benito Mussolini during the Corfu Crisis, September 1923.",
+          "summary": "Italy’s honour is not a petty case to be debated by tiny republics in Geneva. If the League dares meddle in our dispute with Greece, Italy will leave the Council at once. This matter belongs strictly to the Great Powers in Paris."
+        },
+        {
+          "letter": "D",
           "title": "Greek Foreign Ministry Statement After the Bulgarian Crisis (November 1925)",
           "provenance": "Adapted from Greek diplomatic commentary published in Athens after the settlement of the Bulgarian border dispute,…",
           "summary": "Greece has obeyed the League’s order to withdraw from Bulgaria and pay compensation. Yet our people ask a bitter question: why did Geneva show such fierce speed against a small state like Greece, when two years ago it forced us to pay fifty million lire to…"
         },
         {
-          "letter": "D",
+          "letter": "E",
           "title": "Dame Rachel Crowdy Reports on the League’s Social Work (1928)",
           "provenance": "Adapted from a report by Dame Rachel Crowdy, Chief of the League’s Social Questions and Opium Traffic Section…",
           "summary": "When we began investigating trafficking in women and children and illegal narcotics, governments scoffed that Geneva was meddling. Today, forty nations exchange police data, close licensed brothels, and restrict opium shipments because public sunlight shames…"
-        },
-        {
-          "letter": "E",
-          "title": "Benito Mussolini Defies Geneva Over Corfu (September 1923)",
-          "provenance": "Adapted from statements issued by Italian dictator Benito Mussolini during the Corfu Crisis, September 1923.",
-          "summary": "Italy’s honour is not a petty case to be debated by tiny republics in Geneva. If the League dares meddle in our dispute with Greece, Italy will leave the Council at once. This matter belongs strictly to the Great Powers in Paris."
         }
       ],
       "vocab": [
@@ -791,15 +791,15 @@
         },
         {
           "letter": "D",
-          "title": "Photograph of the World Disarmament Conference in Geneva (February 1932)",
-          "provenance": "Official archival photograph of the opening session of the World Disarmament Conference, Geneva, February 1932.",
-          "summary": "Delegates from sixty nations opening the World Disarmament Conference in Geneva in February 1932—twelve years after the League Covenant promised disarmament (Public Domain)."
-        },
-        {
-          "letter": "E",
           "title": "German Foreign Ministry Statement Leaving the League (October 1933)",
           "provenance": "Adapted from Nazi Germany’s official announcement withdrawing from the World Disarmament Conference and League of…",
           "summary": "While Germany faithfully disarmed under Versailles, heavily armed neighbours refuse to reduce their forces or grant us equal rights. Germany cannot remain in a Disarmament Conference or League that treats her as a second-class nation."
+        },
+        {
+          "letter": "E",
+          "title": "Photograph of the World Disarmament Conference in Geneva (February 1932)",
+          "provenance": "Official archival photograph of the opening session of the World Disarmament Conference, Geneva, February 1932.",
+          "summary": "Delegates from sixty nations opening the World Disarmament Conference in Geneva in February 1932—twelve years after the League Covenant promised disarmament (Public Domain)."
         }
       ],
       "vocab": [
@@ -852,7 +852,7 @@
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "Source C criticises the League of Nations for failing to protect Ethiopia. How do you know? Explain your answer using Source C and your contextual knowledge. [4 marks]",
+          "prompt": "Source C criticises the League of Nations for failing to protect Abyssinia. How do you know? Explain your answer using Source C and your contextual knowledge. [4 marks]",
           "stimulus": []
         }
       ],
@@ -891,33 +891,33 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Summary of the Lytton Report on Manchuria (October 1932)",
-          "provenance": "Adapted from the official findings of the League of Nations Lytton Commission published in Geneva, October 1932.",
-          "summary": "The military operations of the Japanese troops during the night of 18 September 1931 cannot be regarded as measures of legitimate self-defence. The new state of Manchukuo was not created by a genuine independence movement, and Japanese forces must withdraw."
-        },
-        {
-          "letter": "B",
-          "title": "Photograph of Emperor Haile Selassie Addressing the League Assembly (30 June 1936)",
-          "provenance": "Archival press photograph of Emperor Haile Selassie I speaking to the League Assembly, Geneva, 30 June 1936.",
-          "summary": "Emperor Haile Selassie I of Ethiopia addressing the League of Nations Assembly in Geneva on 30 June 1936 to plead for collective security against Italian invasion (Public Domain)."
-        },
-        {
-          "letter": "C",
-          "title": "Emperor Haile Selassie’s Speech to the League Assembly (30 June 1936)",
-          "provenance": "Extract from Emperor Haile Selassie I’s address to the League of Nations Assembly in Geneva, 30 June 1936.",
-          "summary": "I ask the fifty-two nations who gave the Ethiopian people a promise that they would not recognise aggression: what measures do you intend to take? Apart from the Kingdom of the Lord there is not on this earth any nation that is superior to any other. It is us…"
-        },
-        {
-          "letter": "D",
           "title": "Mounted Ethiopian Defenders During the Italo-Ethiopian War (1936)",
           "provenance": "Archival press photograph of Ethiopian defenders during the Second Italo-Ethiopian War, 1936.",
           "summary": "Mounted Ethiopian soldiers defending Abyssinia in 1936 against Italian aircraft, artillery, and illegal chemical weapons (Public Domain)."
         },
         {
-          "letter": "E",
+          "letter": "B",
+          "title": "Summary of the Lytton Report on Manchuria (October 1932)",
+          "provenance": "Adapted from the official findings of the League of Nations Lytton Commission published in Geneva, October 1932.",
+          "summary": "The military operations of the Japanese troops during the night of 18 September 1931 cannot be regarded as measures of legitimate self-defence. The new state of Manchukuo was not created by a genuine independence movement, and Japanese forces must withdraw."
+        },
+        {
+          "letter": "C",
+          "title": "Photograph of Emperor Haile Selassie Addressing the League Assembly (30 June 1936)",
+          "provenance": "Archival press photograph of Emperor Haile Selassie I speaking to the League Assembly, Geneva, 30 June 1936.",
+          "summary": "Emperor Haile Selassie I of Ethiopia addressing the League of Nations Assembly in Geneva on 30 June 1936 to plead for collective security against Italian invasion (Public Domain)."
+        },
+        {
+          "letter": "D",
           "title": "British Foreign Secretary Sir Samuel Hoare Defends the Hoare-Laval Pact (December 1935)",
           "provenance": "Adapted from Sir Samuel Hoare’s resignation speech to the House of Commons defending his negotiations with Pierre…",
           "summary": "Not a single ship, machine, or soldier has been moved by any other League member to prepare for war with Italy. If Britain alone imposes an oil ban or shuts the Suez Canal, we risk fighting Mussolini single-handed while Hitler rearms on the Rhine."
+        },
+        {
+          "letter": "E",
+          "title": "Emperor Haile Selassie’s Speech to the League Assembly (30 June 1936)",
+          "provenance": "Extract from Emperor Haile Selassie I’s address to the League of Nations Assembly in Geneva, 30 June 1936.",
+          "summary": "I ask the fifty-two nations who gave the Ethiopian people a promise that they would not recognise aggression: what measures do you intend to take? Apart from the Kingdom of the Lord there is not on this earth any nation that is superior to any other. It is us…"
         }
       ],
       "vocab": [
@@ -1070,13 +1070,13 @@
       "id": "lesson_10",
       "index": 9,
       "title": "KT 3.2: Alliances, the Spanish Civil War, Anschluss & the Sudetenland Crisis (1936–1938)",
-      "enquiry": "How did fascist alliances, the Spanish Civil War, and the 1938 Anschluss bring Europe to the brink of war?",
+      "enquiry": "How did fascist alliances, the Spanish Civil War, and the 1938 Anschluss push Europe toward war?",
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
           "id": "ep_3",
           "tariff": "16 marks",
-          "prompt": "\"The main reason Hitler achieved the Anschluss with Austria in March 1938 was the weakness of Britain and France.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
+          "prompt": "\"The main reason Hitler achieved the Anschluss with Austria in March 1938 was British and French weakness.\" How far do you agree with this statement? Explain your answer. [16 marks + 4 SPaG]",
           "stimulus": []
         },
         {
@@ -1088,7 +1088,7 @@
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "Source C suggests the April 1938 Anschluss plebiscite was rigged to favour Adolf Hitler. How do you know? Explain your answer using Source C and your contextual knowledge. [4 marks]",
+          "prompt": "Source C suggests the 1938 Anschluss plebiscite was rigged to favour Hitler. How do you know? Explain your answer using Source C and your contextual knowledge. [4 marks]",
           "stimulus": []
         }
       ],
@@ -1250,27 +1250,27 @@
         },
         {
           "letter": "B",
-          "title": "Winston Churchill Condemns the Munich Agreement in Parliament (5 October 1938)",
-          "provenance": "Extract from Conservative MP Winston Churchill’s speech to the House of Commons during the Munich debate, 5 October…",
-          "summary": "We have sustained a total and unmitigated defeat. Silent, mournful, abandoned, broken, Czechoslovakia recedes into the darkness. And do not suppose that this is the end. This is only the beginning of the reckoning."
-        },
-        {
-          "letter": "C",
-          "title": "Archival Photograph: Chamberlain Greeting Hitler at the Munich Conference (September 1938)",
-          "provenance": "Official German Federal Archives (Bundesarchiv) photograph taken at the Munich Conference, September 1938.",
-          "summary": "Neville Chamberlain shaking hands with Adolf Hitler during the September 1938 Munich Conference while Czech and Soviet representatives were shut outside (CC BY-SA 3.0 DE)."
-        },
-        {
-          "letter": "D",
           "title": "Independent MP Eleanor Rathbone Speaks for Czechoslovakia (October 1938)",
           "provenance": "Adapted from speeches and pamphlets by British Independent MP Eleanor Rathbone condemning the Munich settlement,…",
           "summary": "We were told this settlement saved peace with honour. Where is the honour in locking a brave democratic ally outside the room, tearing away her mountain forts, and leaving thousands of anti-Nazi and Jewish refugees at the mercy of the Gestapo?"
         },
         {
-          "letter": "E",
+          "letter": "C",
+          "title": "Archival Photograph: Chamberlain and Hitler in Talks (September 1938)",
+          "provenance": "Official German Federal Archives (Bundesarchiv) photograph taken during the September 1938 Anglo-German talks.",
+          "summary": "Neville Chamberlain (centre) and Adolf Hitler (right, wearing a swastika armband) seated across a floral table during the September 1938 Anglo-German talks, with German Foreign Minister Joachim von Ribbentrop on the left and aides in the foreground…"
+        },
+        {
+          "letter": "D",
           "title": "Soviet Foreign Minister Maxim Litvinov Reacts to Munich (Autumn 1938)",
           "provenance": "Adapted from remarks by Soviet Foreign Commissar Maxim Litvinov following the September 1938 Munich Conference.",
           "summary": "The Soviet Union stood ready to honour its treaty obligations to Czechoslovakia if France moved too. Instead, London and Paris met Hitler in Munich without us, sacrificing Prague and turning their backs on collective security forever."
+        },
+        {
+          "letter": "E",
+          "title": "Winston Churchill Condemns the Munich Agreement in Parliament (5 October 1938)",
+          "provenance": "Extract from Conservative MP Winston Churchill’s speech to the House of Commons during the Munich debate, 5 October…",
+          "summary": "We have sustained a total and unmitigated defeat. Silent, mournful, abandoned, broken, Czechoslovakia recedes into the darkness. And do not suppose that this is the end. This is only the beginning of the reckoning."
         }
       ],
       "vocab": [
@@ -1303,7 +1303,7 @@
       "id": "lesson_12",
       "index": 11,
       "title": "KT 3.4: The Road to War: Nazi-Soviet Pact (Aug 1939), Invasion of Poland & Responsibility for WWII (1939)",
-      "enquiry": "Why did the Nazi-Soviet Pact trigger the Second World War in September 1939, and who bore the main responsibility?",
+      "enquiry": "Why did the Nazi-Soviet Pact trigger the Second World War in 1939, and who was responsible?",
       "vivaPolicy": "standard",
       "targetPrompts": [
         {

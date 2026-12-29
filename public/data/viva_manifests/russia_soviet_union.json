@@ -1,0 +1,1899 @@
+{
+  "unitId": "russia_soviet_union",
+  "unitTitle": "Paper 3: Russia and the Soviet Union, 1917–41",
+  "keyStage": "KS4",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "lesson_1_1",
+      "index": 0,
+      "title": "KT 1.1: Growth of Opposition to the Tsar in Early 1917",
+      "enquiry": "Why was Tsarist Russia close to collapse by February 1917?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why opposition to the Tsar grew in early 1917. [12 marks]",
+          "stimulus": [
+            "The Tsar’s decision to become commander-in-chief",
+            "Economic shortages"
+          ]
+        },
+        {
+          "id": "gcse_main",
+          "tariff": "GCSE Practice",
+          "prompt": "Explain why opposition to the Tsar grew in early 1917.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Give two things you can infer from Source E (the soldier’s letter of January 1917) about the impact of the First World War on Russia. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Military Defeats in the First World War",
+          "question": "How did First World War military defeats weaken Russia by 1916?",
+          "digest": "When the First World War began in August 1914, patriotic crowds cheered Tsar Nicholas II outside the Winter Palace. Within weeks, outdated training and poor railways produced catastrophic military defeats against modern…"
+        },
+        {
+          "step": 2,
+          "title": "Rural Strain and Growing Peasant Discontent",
+          "question": "Why did peasant discontent grow between 1915 and 1917?",
+          "digest": "War disrupted the countryside, home to four-fifths of Russia’s population. Between 1915 and early 1917, conscripting 15 million peasants and requisitioning over two million horses stripped villages of farm labour.…"
+        },
+        {
+          "step": 3,
+          "title": "Economic Crisis and Town Worker Strikes",
+          "question": "What social and economic effects hit town workers in early 1917?",
+          "digest": "Across Petrograd and Moscow, wartime crowding stretched housing and food supplies to breaking point. Munitions growth brought tens of thousands of new town workers into slums where families shared freezing rooms.…"
+        },
+        {
+          "step": 4,
+          "title": "The Tsar as Commander-in-Chief",
+          "question": "Why was taking command of the army in 1915 disastrous for Nicholas II?",
+          "digest": "In August 1915, against unanimous advice from cabinet ministers, Tsar Nicholas II dismissed Grand Duke Nikolai and named himself commander-in-chief at Mogilev headquarters. Nicholas lacked military training, yet…"
+        },
+        {
+          "step": 5,
+          "title": "Alexandra, Rasputin, and Royal Isolation",
+          "question": "How did Alexandra and Rasputin destroy support for the monarchy?",
+          "digest": "With Nicholas at Mogilev, German-born Tsarina Alexandra oversaw domestic affairs and leaned heavily on Rasputin , a Siberian mystic who eased her son Alexei’s painful haemophilia. Ordinary soldiers and nobles alike…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Imperial State Duma Admission Ticket (Original Entry Pass #39)",
+          "provenance": "Russian State Museum Collection, Petrograd (original entry pass granting access to Duma sittings).",
+          "summary": "Admission pass to the Imperial State Duma (Public Domain archival artefact)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: From an Infantryman’s Unsent Trench Letter, Russian South-Western Front (January 1917)",
+          "provenance": "Intercepted Russian soldier’s letter confiscated by military censors on the South-Western Front, January 1917.",
+          "summary": "“We sit knee-deep in freezing mud with two rifles for every five men while German guns hammer us day and night. Home letters say our wives have no horse left to plough and grain sits unbought because money buys nothing. Tell me: who are we dying for now?”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Secret Petrograd Okhrana Police Report on Bread Queues (October 1916)",
+          "provenance": "Confidential report from the Petrograd Okhrana (Tsarist secret police) to the Interior Ministry, October 1916.",
+          "summary": "“Food prices have risen catastrophically. Mothers spend entire nights shivering outside empty bakeries for a single loaf of black bread. Patience is exhausted: workers whisper openly in queues that nothing will improve while this government rules from…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: “The Russian Ruling House” — Satirical Caricature of Rasputin, Nicholas II & Alexandra (1916)",
+          "provenance": "Widely circulated Russian underground postcard caricature published in 1916.",
+          "summary": "Underground 1916 Russian postcard satire titled “The Russian Ruling House” (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Letter from Tsarina Alexandra to Tsar Nicholas II at Mogilev (December 1916)",
+          "provenance": "Private correspondence written by Empress Alexandra Feodorovna to Tsar Nicholas II, 14 December 1916.",
+          "summary": "“Be Peter the Great, Ivan the Terrible, Emperor Paul — crush them all under you. Never give way to that rotten Duma! Our Friend Grigori begged me to tell you to hold firm as Autocrat and dismiss ministers who dare disobey.”"
+        }
+      ],
+      "vocab": [
+        "Autocracy",
+        "Commander-in-Chief",
+        "State Duma",
+        "Inflation",
+        "Rasputin",
+        "Mogilev",
+        "Tsar Nicholas II",
+        "Grigory Rasputin",
+        "Alexander Kerensky",
+        "Vladimir Lenin",
+        "Leon Trotsky",
+        "General Lavr Kornilov",
+        "Felix Dzerzhinsky",
+        "Aleksandra Kollontai",
+        "Joseph Stalin",
+        "Nikolai Bukharin",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova & Everyday Cultural Witnesses",
+        "Pasha Angelina",
+        "Varlam Shalamov"
+      ]
+    },
+    {
+      "id": "lesson_1_2",
+      "index": 1,
+      "title": "KT 1.2: The February Revolution, 1917",
+      "enquiry": "How did eight days of street protests topple three centuries of Romanov rule?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why Tsar Nicholas II abdicated in February 1917. [12 marks]",
+          "stimulus": [
+            "The mutiny in the Petrograd Garrison",
+            "The Tsar’s absence from Petrograd"
+          ]
+        },
+        {
+          "id": "gcse_main",
+          "tariff": "GCSE Practice",
+          "prompt": "Explain why Tsar Nicholas II abdicated in February 1917.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Give two things you can infer from Source C (Rodzianko’s telegram) about the situation in Petrograd on 26 February 1917. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Putilov Strikes and International Women’s Day",
+          "question": "How did immediate strikes ignite the February Revolution in Petrograd?",
+          "digest": "Bitterly cold winter snow gripped Petrograd in February 1917 , freezing locomotives and starving city bakeries of flour. On 18 February, workers at the giant Putilov steelworks demanded higher wages; management locked…"
+        },
+        {
+          "step": 2,
+          "title": "General Strike Paralyses the Capital",
+          "question": "Why did street protests grow unstoppable on 24–25 February 1917?",
+          "digest": "Across 24 and 25 February 1917, protests grew into a near-total general strike of over 200,000 workers. Trams froze mid-street, newspapers stopped printing, and red banners demanded \"Down with the Tsar!\". Even…"
+        },
+        {
+          "step": 3,
+          "title": "Fatal Orders and the Garrison Mutiny",
+          "question": "Why did the mutiny in the Petrograd Garrison decide the February Revolution?",
+          "digest": "On Saturday night, 25 February, Nicholas II telegraphed Petrograd commander General Khabalov ordering him to crush disorder by rifle fire the next day. On Sunday 26 February, training detachments opened fire along…"
+        },
+        {
+          "step": 4,
+          "title": "The Tsar’s Absence and Twin Centres of Power",
+          "question": "How did the Tsar’s absence help new authorities take over on 27 February?",
+          "digest": "Throughout those crucial five days, the Tsar’s absence at Mogilev proved fatal to the monarchy. Relying on optimistic palace wires, Nicholas ordered the State Duma dissolved on 26 February. Twelve prominent deputies…"
+        },
+        {
+          "step": 5,
+          "title": "Abdication at Pskov and End of the Romanovs",
+          "question": "Why did Nicholas II sign his abdication at Pskov on 2 March 1917?",
+          "digest": "Shunted into a railway siding at Pskov on 1 March, Nicholas met General Ruzsky and read telegrams from all senior front-line commanders. To his quiet shock, every leading general agreed with visiting Duma envoys Guchkov…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Account by Menshevik Witness Nikolai Sukhanov on International Women’s Day (23 February 1917)",
+          "provenance": "From Nikolai Sukhanov, Notes on the Revolution (1922), recalling events he witnessed in Petrograd on 23 February 1917.",
+          "summary": "“Today was Women’s Day. Nobody—not one Socialist party leader—planned an uprising. Yet tens of thousands of women textile workers poured across the frozen Neva bridges demanding ‘Bread!’. Factory gates swung open everywhere to join them, and by evening I knew…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Urgent Telegram from Duma President Mikhail Rodzianko to Tsar Nicholas II (26 February 1917)",
+          "provenance": "Telegram sent by State Duma Chairman Mikhail Rodzianko to Tsar Nicholas II at Mogilev headquarters, evening of 26…",
+          "summary": "“The situation is serious. The capital is in a state of anarchy. The government is paralysed; transport and food supply have broken down completely. Firing has broken out in the streets, and troops are shooting at one another. Any delay means death!”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: From Sergeant Timofei Kirpichnikov’s Recollection of the Volynsky Regiment Mutiny (27 February 1917)",
+          "provenance": "Recollection by Sergeant Timofei Kirpichnikov of the Volynsky Guards Training Detachment, published in Petrograd later…",
+          "summary": "“On Sunday we obeyed orders and fired on our own people on Nevsky Prospekt; my men returned to barracks pale and sick at heart. By dawn we knew we could never shed workers’ blood again. When Captain Lashkevich ordered us out next morning, we raised our rifles…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Mutinous Petrograd Garrison Detachment in a Requisitioned Car (March 1917)",
+          "provenance": "Russian archival photograph, Petrograd, February/March 1917 (Published in contemporary chronicle of the 1917…",
+          "summary": "Armed Petrograd soldiers and commandeered car patrolling the city during the February/March Revolution (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Official Instrument of Abdication Signed by Tsar Nicholas II at Pskov (2 March 1917)",
+          "provenance": "Text of Nicholas II’s Abdication Manifesto signed at 3:00 pm on 2 March 1917 (Old Style) inside the Imperial Train at…",
+          "summary": "“In these decisive days in the life of Russia, We consider it a duty of conscience to ease the close union of Our people and the rallying of all national forces for the fastest victory, and in agreement with the State Duma We have judged it right to renounce…"
+        }
+      ],
+      "vocab": [
+        "International Women’s Day",
+        "Putilov",
+        "Petrograd Garrison",
+        "Mutiny",
+        "Pskov",
+        "Abdication",
+        "Tsar Nicholas II",
+        "Grigory Rasputin",
+        "Alexander Kerensky",
+        "Vladimir Lenin",
+        "Leon Trotsky",
+        "General Lavr Kornilov",
+        "Felix Dzerzhinsky",
+        "Aleksandra Kollontai",
+        "Joseph Stalin",
+        "Nikolai Bukharin",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova & Everyday Cultural Witnesses",
+        "Pasha Angelina",
+        "Varlam Shalamov"
+      ]
+    },
+    {
+      "id": "lesson_1_3",
+      "index": 2,
+      "title": "KT 1.3: The Provisional Government, Dual Control & Kornilov",
+      "enquiry": "Why did the Provisional Government fail to keep control between March and September 1917?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why the Provisional Government lost control between February and October 1917. [12 marks]",
+          "stimulus": [
+            "Dual Control and Soviet Order Number 1",
+            "The Kornilov Revolt"
+          ]
+        },
+        {
+          "id": "gcse_main",
+          "tariff": "GCSE Practice",
+          "prompt": "Explain why the Provisional Government lost control between February and October 1917.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Give two things you can infer from Source D (the 18 June 1917 Petrograd demonstration) about attitudes towards the Provisional Government. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Establishment of the Provisional Government",
+          "question": "What problems did the newly formed Provisional Government face in March 1917?",
+          "digest": "Following Nicholas II’s abdication, twelve Duma deputies formed the Provisional Government on 2 March 1917—an establishment led by Prince Georgy Lvov alongside eloquent lawyer Alexander Kerensky . This establishment was…"
+        },
+        {
+          "step": 2,
+          "title": "Dual Control and Soviet Order Number 1",
+          "question": "How did Dual Control and Soviet Order Number 1 weaken the government?",
+          "digest": "From day one, ministers did not rule alone: they operated in uneasy partnership with the Petrograd Soviet , an arrangement historians call Dual Control . Because workers and soldiers trusted elected Soviet deputies far…"
+        },
+        {
+          "step": 3,
+          "title": "Weaknesses Over War and the Land Question",
+          "question": "Why were the Provisional Government’s policies on war and land failures?",
+          "digest": "Fatal weaknesses and failures rapidly alienated ordinary Russians from the Provisional Government. Dependent on British and French financial loans, the cabinet insisted Russia must honour alliances and keep fighting…"
+        },
+        {
+          "step": 4,
+          "title": "Kerensky and the Disastrous June Offensive",
+          "question": "How did Kerensky’s June Offensive wreck his reputation in summer 1917?",
+          "digest": "Seeking patriotic glory to silence critics, War Minister Alexander Kerensky toured front-line trenches in May 1917, delivering fiery speeches to persuade weary soldiers to attack once more. On 18 June, he launched a…"
+        },
+        {
+          "step": 5,
+          "title": "Significance of the Kornilov Revolt",
+          "question": "What was the significance of the Kornilov Revolt in August 1917?",
+          "digest": "In July 1917, Kerensky appointed conservative General Lavr Kornilov as Commander-in-Chief to restore discipline. Fearing socialist anarchy, Kornilov ordered Cossack and Caucasian troops toward Petrograd on 27 August…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: From British Ambassador Sir George Buchanan’s Diary on the Aftermath of Kornilov (September 1917)",
+          "provenance": "Private diary entry by British Ambassador Sir George Buchanan in Petrograd, September 1917 (published in My Mission to…",
+          "summary": "“Kerensky has crushed Kornilov only by throwing himself into the arms of the Soviets and arming 40,000 Petrograd workmen. Now his conservative officers refuse to lift a finger for him, while the Bolsheviks hold every rifle inside the city.”"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Soviet Order Number 1 Issued by the Petrograd Soviet (1 March 1917)",
+          "provenance": "Decree drafted and published by the Petrograd Soviet of Workers’ and Soldiers’ Deputies, 1 March 1917.",
+          "summary": "“3. In all political actions, each military unit is subordinate to the Soviet of Workers’ and Soldiers’ Deputies and its committees. 4. Orders of the Military Commission of the State Duma shall be carried out only in such cases as do not conflict with orders…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Declaration by the Provisional Government on Land Reform (19 March 1917)",
+          "provenance": "Official Provisional Government proclamation issued from Petrograd under Prime Minister Prince Lvov, 19 March 1917.",
+          "summary": "“The Land Question cannot be solved by any seizure of estates. Violence and robbery are the most dangerous methods in the economic sphere. Only the future Constituent Assembly, elected by all Russia’s citizens, holds the sacred legal authority to prepare new…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Bolshevik Demonstration in Petrograd Bearing Slogans Against “Capitalist Ministers” (18 June 1917)",
+          "provenance": "Contemporary Russian press photograph, Petrograd, 18 June 1917 (exact day Kerensky’s summer offensive began).",
+          "summary": "Political demonstration in Petrograd, 18 June 1917: banners read “Down with the Capitalist Ministers” and “All Land to the People” (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Proclamation by General Lavr Kornilov During His Advance on Petrograd (27 August 1917)",
+          "provenance": "Telegraphed proclamation issued by Commander-in-Chief General Lavr Kornilov from Mogilev HQ, 27 August 1917.",
+          "summary": "“Russian people! Our great Motherland is dying under the treason of German spies inside the Provisional Government. I, General Kornilov, declare I seek nothing for myself—only to lead our nation safely to the Constituent Assembly and restore iron honour in…"
+        }
+      ],
+      "vocab": [
+        "Provisional Government",
+        "Dual Control",
+        "Soviet Order Number 1",
+        "Alexander Kerensky",
+        "June Offensive",
+        "Kornilov Revolt",
+        "Tsar Nicholas II",
+        "Grigory Rasputin",
+        "Vladimir Lenin",
+        "Leon Trotsky",
+        "General Lavr Kornilov",
+        "Felix Dzerzhinsky",
+        "Aleksandra Kollontai",
+        "Joseph Stalin",
+        "Nikolai Bukharin",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova & Everyday Cultural Witnesses",
+        "Pasha Angelina",
+        "Varlam Shalamov"
+      ]
+    },
+    {
+      "id": "lesson_1_4",
+      "index": 3,
+      "title": "KT 1.4: Lenin’s Return & the Bolshevik Seizure of Power",
+      "enquiry": "How did the Bolsheviks seize power so swiftly in October 1917?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_6",
+          "tariff": "16 marks (+4 SPaG)",
+          "prompt": "How far do you agree with Interpretation 2 about the reasons for the success of the Bolshevik seizure of power in October 1917? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why the Bolsheviks were able to seize power in October 1917. [12 marks]",
+          "stimulus": [
+            "The role of Trotsky",
+            "Lenin’s leadership"
+          ]
+        },
+        {
+          "id": "gcse_main",
+          "tariff": "GCSE Practice",
+          "prompt": "Explain why the Bolsheviks were able to seize power in October 1917.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Lenin’s Return and the April Theses",
+          "question": "How did Lenin’s return and April Theses transform Bolshevik policy in April 1917?",
+          "digest": "While the Bolshevik Party initially supported the Provisional Government cautiously, German officials gambled on sending exiled leader Vladimir Lenin home across Europe in a sealed train. Steaming into Petrograd’s…"
+        },
+        {
+          "step": 2,
+          "title": "The July Days Setback and Autumn Soviet Surge",
+          "question": "How did the Bolsheviks recover from the July Days by September 1917?",
+          "digest": "After the failed June Offensive, 20,000 armed Kronstadt sailors, workers, and soldiers flooded Petrograd on 3–6 July 1917 demanding Soviet power. Lenin judged this “July Days” uprising premature and offered lukewarm…"
+        },
+        {
+          "step": 3,
+          "title": "Roles of Lenin and Trotsky Before the Coup",
+          "question": "What distinct roles did Lenin and Trotsky play in planning October 1917?",
+          "digest": "Understanding the roles of Trotsky and Lenin explains why October 1917 succeeded. Slipping back into Petrograd in disguise, Lenin badgered his hesitant Central Committee on 10 October into voting 10–2 for armed seizure.…"
+        },
+        {
+          "step": 4,
+          "title": "The Bolshevik Seizure of Power",
+          "question": "How did the Bolsheviks carry out their seizure of power in October 1917?",
+          "digest": "When Kerensky shut down Bolshevik presses on 24 October 1917, Trotsky seized the legal pretext to defend the Soviet. Throughout that night, calm Red Guards and Kronstadt sailors seized bridges, telephone exchanges,…"
+        },
+        {
+          "step": 5,
+          "title": "Reasons for Bolshevik Victory in October",
+          "question": "What were the main reasons for the Bolsheviks’ success in October 1917?",
+          "digest": "Multiple reasons for their success converged inside Smolny Institute on 25 October 1917. First, the Provisional Government possessed almost no loyal troops willing to fight for it after the Kornilov crisis. Second,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: From Vladimir Lenin’s April Theses, Published in Pravda (7 April 1917)",
+          "provenance": "Summary of Lenin’s “The Tasks of the Proletariat in the Present Revolution” (April Theses), delivered 4 April and…",
+          "summary": "“No support for the Provisional Government; all power must pass to the Soviets of Workers’ Deputies! The war remains an imperialist, predatory war. All landed estates must be confiscated immediately and transferred to local Soviets of Peasants’ Deputies.…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Original Izvestia Front Page Printing the “Decree on Land” Signed by Lenin (28 October 1917)",
+          "provenance": "Izvestia (News of the Petrograd Soviet), Issue No. 209, Saturday 28 October 1917 (Old Style), Russian State Archive.",
+          "summary": "Front page of Izvestia (28 October 1917): printing the Bolshevik Decree on Land ratified at 2 am on 26 October (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Leon Trotsky Inspecting Armed Red Detachments on Red Square (1917–18)",
+          "provenance": "Archival photograph published in Albert Rhys Williams, Through the Russian Revolution (1921).",
+          "summary": "Leon Trotsky inspecting armed Red fighters (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: John Reed’s Eyewitness Account of Guards and Citizens Outside the Winter Palace (25 October 1917)",
+          "provenance": "From American journalist John Reed, Ten Days That Shook the World (1919), describing Petrograd on the evening of 25…",
+          "summary": "“On Nevsky Prospekt streetcars still rattled past brightly lit cinemas and ladies in furs shopping for shoes, even as Red Guards crouched behind stacked logs a block away. When we walked right up to the Winter Palace gate, nobody stopped us; inside, exhausted…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Protest Letter from Menshevik Leader Julius Martov Leaving the Soviet Congress (25 October 1917)",
+          "provenance": "Speech delivered by Menshevik delegate Julius Martov at the Second All-Russian Congress of Soviets, Smolny Institute,…",
+          "summary": "“This military conspiracy carried out behind the back of the Congress by one armed party destroys the chance of a united democratic socialist government. Rather than endorse this Bolshevik dictatorship of bayonets, we leave this hall!”"
+        }
+      ],
+      "vocab": [
+        "April Theses",
+        "July Days",
+        "Leon Trotsky",
+        "Military Revolutionary Committee",
+        "Aurora",
+        "Sovnarkom",
+        "Tsar Nicholas II",
+        "Grigory Rasputin",
+        "Alexander Kerensky",
+        "Vladimir Lenin",
+        "General Lavr Kornilov",
+        "Felix Dzerzhinsky",
+        "Aleksandra Kollontai",
+        "Joseph Stalin",
+        "Nikolai Bukharin",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova & Everyday Cultural Witnesses",
+        "Pasha Angelina",
+        "Varlam Shalamov"
+      ]
+    },
+    {
+      "id": "lesson_2_1",
+      "index": 4,
+      "title": "KT 2.1: Early Bolshevik Rule & Brest-Litovsk",
+      "enquiry": "How did Lenin secure Bolshevik power and end Russia’s First World War?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why the Bolsheviks signed the Treaty of Brest-Litovsk in 1918. [12 marks]",
+          "stimulus": [
+            "Collapse of the Russian army",
+            "Bolshevik promises of peace"
+          ]
+        },
+        {
+          "id": "gcse_main",
+          "tariff": "GCSE Practice",
+          "prompt": "Explain why the Bolsheviks signed the Treaty of Brest-Litovsk in 1918.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Give two things you can infer from Source A about the impact of the Treaty of Brest-Litovsk on Soviet Russia. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Popular Bolshevik Decrees & Sovnarkom",
+          "question": "How did early Bolshevik decrees strengthen Lenin’s grip on power in 1917?",
+          "digest": "On 26 October 1917, Lenin formed a new Bolshevik cabinet called Sovnarkom , the Council of People’s Commissars. Issuing early Bolshevik decrees of November–December 1917 brought urgent popularity across Russia. The…"
+        },
+        {
+          "step": 2,
+          "title": "Coercion, Press Bans & First Restrictions",
+          "question": "How did the Bolsheviks weaken political opposition before winter 1917?",
+          "digest": "Popular decrees came paired with swift removal of political opposition . Within days of taking Petrograd, Sovnarkom shut down hostile newspapers and outlawed the liberal Constitutional Democratic Party, known as the…"
+        },
+        {
+          "step": 3,
+          "title": "Closing the Constituent Assembly",
+          "question": "Why did Lenin shut down the Constituent Assembly after only one day?",
+          "digest": "Having criticised Kerensky for delaying Russia’s democratic elections, Lenin allowed voting for the nationwide Constituent Assembly to go ahead in November 1917. Over forty million citizens voted, making it the freest…"
+        },
+        {
+          "step": 4,
+          "title": "Treaty of Brest-Litovsk: Reasons & Terms",
+          "question": "What were Lenin’s reasons for signing Brest-Litovsk and its main terms?",
+          "digest": "Lenin’s core reasons for seeking the Treaty of Brest-Litovsk were survival and keeping his promise of peace. Russia’s army had melted away, and when Trotsky walked out of talks hoping German workers would revolt, German…"
+        },
+        {
+          "step": 5,
+          "title": "Significance & Hostile Reactions to the Treaty",
+          "question": "What was Brest-Litovsk’s significance and how did Russians and Allies react?",
+          "digest": "Different reactions to the Treaty of Brest-Litovsk split opinion sharply at home and abroad. Furious Left Socialist Revolutionaries resigned from Sovnarkom and later shot the German ambassador to restart war. Russian…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: The Bolshevik Decree on Land (26 October 1917)",
+          "provenance": "Drafted by Vladimir Lenin and passed by the Second All-Russian Congress of Soviets, 26 October 1917.",
+          "summary": "“Landlord ownership of land is abolished forthwith without any compensation. Landed estates, as also all crown, monastery, and church lands, with all their livestock, implements, buildings and everything pertaining thereto, shall be placed at the disposal of…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Map of Territory Ceded under the Treaty of Brest-Litovsk (1918)",
+          "provenance": "Historical territorial boundary map illustrating the March 1918 Treaty of Brest-Litovsk.",
+          "summary": "Territories severed from Soviet Russia under the March 1918 Treaty of Brest-Litovsk (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Pro-Constituent Assembly Demonstration in Petrograd (January 1918)",
+          "provenance": "Contemporary street photograph taken during the pro-Assembly march in Petrograd, 5 January 1918.",
+          "summary": "Citizens demonstrating in support of the Constituent Assembly in Petrograd, 5 January 1918 (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Lenin’s Address to the Bolshevik Central Committee on Peace (February 1918)",
+          "provenance": "Spoken by Vladimir Lenin during heated Bolshevik Party debates before accepting German terms, February 1918.",
+          "summary": "“If you do not sign this peace, you will sign a death warrant for Soviet power within three weeks. The peasants do not want to fight; the army cannot fight. We must gain breathing space at any price.”"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Peasant Soldier’s Letter Home on Returning from the Front (Early 1918)",
+          "provenance": "Testimony typical of rank-and-file Russian conscripts demobilising along the Western Front, winter 1917–18.",
+          "summary": "“Brothers in the village, nobody here waits for officers anymore. We heard land is being divided back home, so men drop their rifles and cram onto freight roofs. Better a bad peace alive than rotting in German wire.”"
+        }
+      ],
+      "vocab": [
+        "Sovnarkom",
+        "decrees",
+        "Constituent Assembly",
+        "Cheka",
+        "Treaty of Brest-Litovsk",
+        "reparations",
+        "Tsar Nicholas II",
+        "Grigory Rasputin",
+        "Alexander Kerensky",
+        "Vladimir Lenin",
+        "Leon Trotsky",
+        "General Lavr Kornilov",
+        "Felix Dzerzhinsky",
+        "Aleksandra Kollontai",
+        "Joseph Stalin",
+        "Nikolai Bukharin",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova & Everyday Cultural Witnesses",
+        "Pasha Angelina",
+        "Varlam Shalamov"
+      ]
+    },
+    {
+      "id": "lesson_2_2",
+      "index": 5,
+      "title": "KT 2.2: The Civil War & Bolshevik Victory",
+      "enquiry": "Why did the Reds win the Russian Civil War against the Whites and foreign powers?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why the Bolsheviks won the Russian Civil War (1918–21). [12 marks]",
+          "stimulus": [
+            "Leadership of Leon Trotsky",
+            "Geographical control of central Russia"
+          ]
+        },
+        {
+          "id": "gcse_main",
+          "tariff": "GCSE Practice",
+          "prompt": "Explain why the Bolsheviks won the Russian Civil War (1918–21).",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Give two things you can infer from Source B about White propaganda against the Bolsheviks during the Civil War. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Causes & Rival Factions of the Civil War",
+          "question": "What were the main causes of the Civil War and who fought in it?",
+          "digest": "The causes of the Russian Civil War grew out of anger over closing the Constituent Assembly, signing Brest-Litovsk and early grain seizures. Fighting erupted in May 1918 when 40,000 armed Czech prisoners of war—known as…"
+        },
+        {
+          "step": 2,
+          "title": "Nature of Fighting & Foreign Intervention",
+          "question": "What was the nature of the Civil War and why did foreign intervention fail?",
+          "digest": "Unlike First World War trench deadlock, the Civil War’s nature was brutal, fast-moving and fought along railway corridors by cavalry and armoured trains. Both Red and White troops tortured prisoners, burned rebellious…"
+        },
+        {
+          "step": 3,
+          "title": "Leon Trotsky & the Red Army Machine",
+          "question": "How did Leon Trotsky turn the Red Army into a disciplined winning force?",
+          "digest": "Appointed Commissar for War in March 1918, Leon Trotsky rebuilt chaotic Red Guards into a five-million-strong conscript Red Army . Defying angry fellow Bolsheviks, Trotsky recruited around 50,000 experienced former…"
+        },
+        {
+          "step": 4,
+          "title": "Bolshevik Strengths vs White Defeat",
+          "question": "Why did Red strengths combine with White weaknesses to ensure victory?",
+          "digest": "Geography and unity gave Lenin decisive reasons for Bolshevik victory . The Reds held Russia’s central heartland containing Moscow, Petrograd, main armaments factories and railway hubs. Operating on short internal rail…"
+        },
+        {
+          "step": 5,
+          "title": "Consequences of the Civil War",
+          "question": "What were the key consequences of the Civil War by 1921?",
+          "digest": "By November 1920, Baron Wrangel’s surviving White forces evacuated Crimea, sealing Communist survival across Russia by 1921. Fighting in Central Asia and the Far East dragged into 1922. Yet the consequences were…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: White Army Propaganda Poster Depicting Trotsky (1919)",
+          "provenance": "Produced by White propaganda offices (OSVAG) in southern Russia, 1919.",
+          "summary": "White Army propaganda poster depicting Trotsky above Moscow and piles of skulls, 1919 (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Winston Churchill on British Aid and Withdrawal (1919–20)",
+          "provenance": "Adapted from statements by British Secretary of State for War Winston Churchill reflecting on Allied intervention, 1920.",
+          "summary": "“Were they to win, they owed it not to foreign bayonets, for we Allies gave only half-hearted aid—sending old rifles and surplus uniforms while refusing to commit our own exhausted armies to Moscow.”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Trotsky’s Order on Deserters and Commanders (1918)",
+          "provenance": "Issued by Leon Trotsky aboard his armoured train during the critical Volga campaign, August 1918.",
+          "summary": "“I give warning that if any unit retreats without orders, the first to be shot will be the commissar, and second the commander. Cowards, self-seekers and traitors will not escape the bullet.”"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Bolshevik Propaganda Poster: “Have You Volunteered?” (1920)",
+          "provenance": "Designed by Soviet artist Dmitry Moor in 1920 to urge factory workers and peasants to enlist in the Red Army.",
+          "summary": "Dmitry Moor’s famous Civil War recruitment poster asking citizens: “Have you volunteered?” (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Report on White Rule in Southern Russia by General Wrangel (1919)",
+          "provenance": "Written by senior White general Baron Pyotr Wrangel observing fellow White commanders in southern Russia, 1919.",
+          "summary": "“We are not delivering Russia, we are plundering her. Officers are turning towns into personal estates, taking bribes, drinking and driving the peasants straight back into the arms of the Bolsheviks.”"
+        }
+      ],
+      "vocab": [
+        "Civil War",
+        "Whites",
+        "foreign intervention",
+        "Red Army",
+        "political commissar",
+        "pogrom",
+        "Tsar Nicholas II",
+        "Grigory Rasputin",
+        "Alexander Kerensky",
+        "Vladimir Lenin",
+        "Leon Trotsky",
+        "General Lavr Kornilov",
+        "Felix Dzerzhinsky",
+        "Aleksandra Kollontai",
+        "Joseph Stalin",
+        "Nikolai Bukharin",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova & Everyday Cultural Witnesses",
+        "Pasha Angelina",
+        "Varlam Shalamov"
+      ]
+    },
+    {
+      "id": "lesson_2_3",
+      "index": 6,
+      "title": "KT 2.3: Red Terror, War Communism & Kronstadt",
+      "enquiry": "How did terror, War Communism and the Kronstadt Mutiny transform Soviet government by 1921?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why War Communism became so unpopular in Soviet Russia by 1921. [12 marks]",
+          "stimulus": [
+            "Grain requisitioning in the countryside",
+            "The Kronstadt Mutiny"
+          ]
+        },
+        {
+          "id": "gcse_main",
+          "tariff": "GCSE Practice",
+          "prompt": "Explain why War Communism became so unpopular in Soviet Russia by 1921.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Give two things you can infer from Source D about the aims of the Kronstadt sailors in 1921. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Red Terror & Execution of the Romanovs",
+          "question": "Why did the Bolsheviks kill Nicholas II and launch the Red Terror in 1918?",
+          "digest": "As Czech Legion forces neared Yekaterinburg in July 1918, local Bolsheviks feared White rescue of a monarchist symbol. On 16–17 July, Moscow sanctioned the execution of Tsar Nicholas II and his family. Empress…"
+        },
+        {
+          "step": 2,
+          "title": "War Communism: Reasons & Key Policies",
+          "question": "What were the reasons for War Communism and what harsh policies did it impose?",
+          "digest": "By summer 1918, losing Ukraine at Brest-Litovsk and surging inflation threatened hunger in cities and the Red Army. Lenin launched War Communism from both military emergency and socialist zeal. The state took total…"
+        },
+        {
+          "step": 3,
+          "title": "Effects, Famine & Unpopularity of War Communism",
+          "question": "What were the effects and unpopularity of War Communism by 1921?",
+          "digest": "Although War Communism fed Red soldiers, its effects and bitter unpopularity nearly toppled the Bolsheviks. Armed squads seized even spring seed grain, so furious peasants killed cattle, hid crops and sowed barely half…"
+        },
+        {
+          "step": 4,
+          "title": "The Kronstadt Naval Mutiny",
+          "question": "Why was the March 1921 Kronstadt Mutiny such a shock for Lenin’s government?",
+          "digest": "The sharpest shock struck in March 1921 at the island naval base of Kronstadt outside Petrograd. Once praised as the \"pride and glory of the Revolution\", 16,000 sailors mutinied after hearing Petrograd strikes and…"
+        },
+        {
+          "step": 5,
+          "title": "Centralisation, the Politburo & Creation of the USSR",
+          "question": "How did centralisation, the Politburo and the USSR transform Soviet rule?",
+          "digest": "Beneath all crises lay growing centralisation of Soviet government. Local Soviets became rubber stamps as real authority passed from Sovnarkom into the five-member Politburo —including Lenin, Trotsky and Stalin. At the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Tsar Nicholas II and His Children in Captivity at Tobolsk (1917–18)",
+          "provenance": "Family photograph taken during the Romanovs’ Siberian confinement in Tobolsk, winter 1917–18.",
+          "summary": "Nicholas II and his children during captivity in Tobolsk prior to their execution in Yekaterinburg, July 1918 (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Felix Dzerzhinsky Explaining Cheka Methods (June 1918)",
+          "provenance": "Statement by Cheka chief Felix Dzerzhinsky published in Moscow’s Novaia Zhizn newspaper, June 1918.",
+          "summary": "“We stand for organised terror—this should be frankly stated. Terror is an absolute necessity during times of revolution. We judge quickly. In most cases only a day passes between the apprehension of a criminal and his sentence.”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Save the Children Relief Photograph from the 1921 Volga Famine",
+          "provenance": "Issued by European humanitarian relief charities during the 1921–22 Volga famine appeal.",
+          "summary": "International famine relief card from the 1921 Volga famine crisis following Civil War and War Communism (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Demands of the Kronstadt Sailors’ Committee (1 March 1921)",
+          "provenance": "Adopted by 16,000 sailors and dockyard workers on Anchor Square, Kronstadt naval base, 1 March 1921.",
+          "summary": "“Because the present Soviets do not express the will of the workers and peasants, immediately hold new elections by secret ballot. Grant freedom of speech and press to workers, peasants and Left socialist parties. Give peasants full freedom over their own…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Lenin Admitting Retreat at the Tenth Party Congress (March 1921)",
+          "provenance": "Adapted from Lenin’s remarks at the Tenth Communist Party Congress while guns still fired on Kronstadt, March 1921.",
+          "summary": "“Kronstadt lit up reality better than anything else. We had gone too far along the road of seizing peasant surpluses; if we do not grant concessions to the peasantry right now, Soviet power cannot survive.”"
+        }
+      ],
+      "vocab": [
+        "Red Terror",
+        "War Communism",
+        "unpopularity",
+        "Kronstadt Mutiny",
+        "centralisation",
+        "Politburo",
+        "USSR",
+        "Tsar Nicholas II",
+        "Grigory Rasputin",
+        "Alexander Kerensky",
+        "Vladimir Lenin",
+        "Leon Trotsky",
+        "General Lavr Kornilov",
+        "Felix Dzerzhinsky",
+        "Aleksandra Kollontai",
+        "Joseph Stalin",
+        "Nikolai Bukharin",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova & Everyday Cultural Witnesses",
+        "Pasha Angelina",
+        "Varlam Shalamov"
+      ]
+    },
+    {
+      "id": "lesson_2_4",
+      "index": 7,
+      "title": "KT 2.4: The NEP & Bolshevik Social Change",
+      "enquiry": "Did Lenin’s New Economic Policy and social reforms transform or betray the revolution?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_6",
+          "tariff": "16 marks (+4 SPaG)",
+          "prompt": "How far do you agree with Interpretation 2 about the reasons for the Bolshevik victory in the Russian Civil War, 1918–21? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why Bolshevik social policies brought both significant opportunities and clear limits for women and young people (1917–24). [12 marks]",
+          "stimulus": [
+            "Zhenotdel and legal reforms for women",
+            "The Likbez literacy campaign"
+          ]
+        },
+        {
+          "id": "gcse_main",
+          "tariff": "GCSE Practice",
+          "prompt": "Explain why Bolshevik social policies brought both significant opportunities and clear limits for women and young people (1917–24).",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The New Economic Policy: Reasons & Terms",
+          "question": "What were Lenin’s reasons for introducing the New Economic Policy in 1921?",
+          "digest": "Lenin’s core reasons for launching the New Economic Policy (NEP) in March 1921 were stark survival after Tambov, Petrograd strikes and the Kronstadt Mutiny. War Communism had wrecked output and turned peasants hostile.…"
+        },
+        {
+          "step": 2,
+          "title": "Effects of the NEP: Recovery & the Scissors Crisis",
+          "question": "What were the economic effects of the NEP on farms, shops and factories?",
+          "digest": "The NEP brought rapid effects on the economy . Grain harvests recovered from 37 million tonnes in 1921 to over 72 million tonnes by 1925, ending urban starvation as cafés reopened. Private middlemen known as Nepmen…"
+        },
+        {
+          "step": 3,
+          "title": "Social Changes for Women & Family Life",
+          "question": "How far did Bolshevik social changes improve the lives of women by 1924?",
+          "digest": "Early Bolshevik social changes brought dramatic legal gains for women . New family codes introduced civil marriage, legalised easy divorce on either partner’s request, and promised equal pay. In 1920, Soviet Russia…"
+        },
+        {
+          "step": 4,
+          "title": "Education, Literacy Drives & Youth Organisations",
+          "question": "How did Bolshevik education tackle illiteracy and win youth loyalty?",
+          "digest": "Education Commissar Anatoly Lunacharsky declared that citizens who could not read could not build socialism. In December 1919, Bolshevik leader Lenin launched Likbez —the Campaign to Liquidate Illiteracy. Literate…"
+        },
+        {
+          "step": 5,
+          "title": "Agitprop, Cinema & Experimental Culture",
+          "question": "How did Soviet culture balance bold art with state control under Lenin?",
+          "digest": "Early Bolshevik culture combined experimental art with persuasive propaganda called Agitprop . Calling cinema \"the most important of all arts\", Lenin backed mobile film trucks screening Sergei Eisenstein’s dramas in…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Vladimir Lenin Defending the NEP at the Tenth Party Congress (March 1921)",
+          "provenance": "Speech delivered by Vladimir Lenin introducing the New Economic Policy tax-in-kind, 15 March 1921.",
+          "summary": "“Only an agreement with the peasantry can save the socialist revolution in Russia until revolution occurs in other countries. We must concede freedom of local trade to the small farmer; state capitalism under our supervision is not fatal.”"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Moscow Worker’s Reaction to Nepmen Prosperity (1923)",
+          "provenance": "Typical complaint published in factory wall-newspapers and letters to Rabochaya Gazeta during the early NEP, 1923.",
+          "summary": "“While my comrades lie in graves from the Civil War and my sister queues for bread, silk-hatted Nepmen dine on pastries in Arbat cafés. Did we bleed against Kolchak so new shopkeepers could grow fat?”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Aleksandra Kollontai on Family Equality and Women’s Liberation (1920)",
+          "provenance": "Adapted from essays by Bolshevik Women’s Department (Zhenotdel) co-founder Aleksandra Kollontai, 1920.",
+          "summary": "“The working woman will no longer weep over dirty pots alone in a cramped kitchen. Public dining halls, free laundries and state crèches will lift housework from women’s backs so she enters factory and Soviet equal to man.”"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Decree on the Liquidation of Illiteracy (December 1919)",
+          "provenance": "Signed by Vladimir Lenin for Sovnarkom launching the nationwide Likbez drive, 26 December 1919.",
+          "summary": "“Every citizen of the Republic between eight and fifty years of age who cannot read or write is obliged to study literacy in their native language or Russian, with two hours paid off factory shifts to attend classes.”"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Young Pioneers Troop at a Soviet Camp (Mid-1920s)",
+          "provenance": "Archival photograph of a Young Pioneers youth detachment, mid-1920s.",
+          "summary": "Soviet Young Pioneers troop photographed during the mid-1920s youth movement expansion (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "New Economic Policy",
+        "Nepmen",
+        "Scissors Crisis",
+        "social changes",
+        "women",
+        "education",
+        "culture",
+        "Tsar Nicholas II",
+        "Grigory Rasputin",
+        "Alexander Kerensky",
+        "Vladimir Lenin",
+        "Leon Trotsky",
+        "General Lavr Kornilov",
+        "Felix Dzerzhinsky",
+        "Aleksandra Kollontai",
+        "Joseph Stalin",
+        "Nikolai Bukharin",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova & Everyday Cultural Witnesses",
+        "Pasha Angelina",
+        "Varlam Shalamov"
+      ]
+    },
+    {
+      "id": "lesson_3_1",
+      "index": 8,
+      "title": "KT 3.1: The Struggle for Power & Stalin’s Rise",
+      "enquiry": "Why did Joseph Stalin outmanoeuvre all his rivals to win power by 1929?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why Stalin emerged as leader of the USSR by 1929. [12 marks]",
+          "stimulus": [
+            "Stalin’s position as General Secretary",
+            "Weaknesses of his rivals"
+          ]
+        },
+        {
+          "id": "gcse_main",
+          "tariff": "GCSE Practice",
+          "prompt": "Explain why Stalin emerged as leader of the USSR by 1929.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Give two things you can infer from Source C about Lenin’s view of Stalin by 1923. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Lenin’s Death & His Suppressed Testament",
+          "question": "Why did Lenin’s death in 1924 create a dangerous struggle for power?",
+          "digest": "After suffering strokes from 1922, Vladimir Lenin died in January 1924 without a legal heir, sparking a fierce struggle for power . Earlier in his secret Political Testament, Lenin warned that Joseph Stalin held…"
+        },
+        {
+          "step": 2,
+          "title": "Stalin vs His Rivals: Strengths & Weaknesses",
+          "question": "What strengths and weaknesses divided Stalin and his Politburo rivals?",
+          "digest": "Each Politburo rival brought sharp contrasts. Leon Trotsky was Russia’s finest speaker and Red Army hero, yet looked arrogant and joined the Bolsheviks only in 1917. Worse, Stalin gave him the wrong date for Lenin’s…"
+        },
+        {
+          "step": 3,
+          "title": "Isolating Trotsky: Permanent Revolution vs One Country",
+          "question": "How did Stalin’s “Socialism in One Country” help defeat Trotsky by 1925?",
+          "digest": "To block Trotsky first, Stalin formed the \"Triumvirate\" with Kamenev and Zinoviev . While Trotsky demanded \"Permanent Revolution\"—arguing Soviet Russia could only survive by sparking revolutions abroad—Stalin unveiled…"
+        },
+        {
+          "step": 4,
+          "title": "Crushing the United Opposition",
+          "question": "Why did Kamenev and Zinoviev fail when uniting with Trotsky against Stalin?",
+          "digest": "With Trotsky sidelined, Kamenev and Zinoviev grew alarmed by Stalin’s control over Moscow delegates. Joining their bitter enemy Trotsky in 1926, they formed the \"United Opposition\" demanding faster industry. Stalin…"
+        },
+        {
+          "step": 5,
+          "title": "Defeating Bukharin & Stalin’s Emergence as Leader",
+          "question": "How did the 1928 grain crisis complete Stalin’s rise over Bukharin?",
+          "digest": "In 1928, a serious grain procurement crisis struck as peasants hoarded harvests over low prices. Seizing the crisis, Stalin abandoned the NEP and stole Trotsky’s rapid industrialisation and forced grain policies. When…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Vladimir Lenin and Joseph Stalin at Gorki (1922)",
+          "provenance": "Photographed by Maria Ulyanova at Lenin’s Gorki country home, summer 1922.",
+          "summary": "Stalin visiting an unwell Lenin at Gorki in 1922—widely reproduced by Stalin after 1924 to prove close personal devotion (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Extracts from Lenin’s Secret Political Testament (December 1922 – January 1923)",
+          "provenance": "Dictated privately by Lenin for the Party Congress, December 1922–January 1923; suppressed from open publication until…",
+          "summary": "“Comrade Stalin, having become General Secretary, has unlimited authority concentrated in his hands, and I am not sure whether he will always be capable of using that authority with sufficient caution. Stalin is too rude… I suggest comrades think about…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Stalin’s Speech Defending “Socialism in One Country” (December 1924)",
+          "provenance": "Published by Joseph Stalin in Pravda during his decisive ideological campaign against Trotsky, December 1924.",
+          "summary": "“Trotsky lacks faith in the Russian proletariat, claiming we cannot build socialism without Western workers rescuing us. Our country possesses everything necessary for building a complete socialist society by our own creative strength.”"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Leon Trotsky’s Preserved Study in Exile (Coyoacán, Mexico)",
+          "provenance": "Contemporary photograph of exiled former War Commissar Leon Trotsky’s preserved study at the Leon Trotsky House Museum…",
+          "summary": "Leon Trotsky’s preserved exile study in Coyoacán, Mexico, showing his desk, books, walking cane, and a map of Mexico on the wall (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Nikolai Bukharin’s Secret Warning to Lev Kamenev (July 1928)",
+          "provenance": "Notes made by Lev Kamenev of a desperate private meeting with Nikolai Bukharin in Moscow, July 1928.",
+          "summary": "“Stalin is an unprincipled intriguer who subordinates everything to preserving his own power. He changes his theories depending on whom he needs to eliminate at any given moment. Wait—he will strangle us all!”"
+        }
+      ],
+      "vocab": [
+        "struggle for power",
+        "General Secretary",
+        "Lenin’s Testament",
+        "Socialism in One Country",
+        "United Opposition",
+        "emergence",
+        "Tsar Nicholas II",
+        "Grigory Rasputin",
+        "Alexander Kerensky",
+        "Vladimir Lenin",
+        "Leon Trotsky",
+        "General Lavr Kornilov",
+        "Felix Dzerzhinsky",
+        "Aleksandra Kollontai",
+        "Joseph Stalin",
+        "Nikolai Bukharin",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova & Everyday Cultural Witnesses",
+        "Pasha Angelina",
+        "Varlam Shalamov"
+      ]
+    },
+    {
+      "id": "lesson_3_2",
+      "index": 9,
+      "title": "KT 3.2: Purges, Show Trials & the NKVD Police State",
+      "enquiry": "Why did Stalin unleash the Great Terror, and how did the NKVD enforce a police state?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why Stalin carried out the purges between 1934 and 1939. [12 marks]",
+          "stimulus": [
+            "The assassination of Sergei Kirov",
+            "Fear of rival groups and armed forces"
+          ]
+        },
+        {
+          "id": "gcse_main",
+          "tariff": "GCSE Practice",
+          "prompt": "Explain why Stalin carried out the purges between 1934 and 1939.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Give two things you can infer from Source B about how the NKVD police state worked in 1937. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Reasons for the Purges & Kirov’s Murder",
+          "question": "Why did Stalin launch his 1930s purges after Sergei Kirov’s murder?",
+          "digest": "Earlier purges foreshadowed 1930s terror, from the 1928 Shakhty trial of engineers to the 1932 Ryutin Platform urging Stalin’s removal. By 1934, Leningrad chief Sergei Kirov received fewer negative ballots than Stalin…"
+        },
+        {
+          "step": 2,
+          "title": "The Moscow Show Trials & Old Bolsheviks",
+          "question": "What was the nature and purpose of the Moscow Show Trials between 1936 and 1938?",
+          "digest": "The most public theatre of the terror lay in three show trials in Moscow between August 1936 and March 1938. In August 1936, Kamenev, Zinoviev and fourteen colleagues stood accused of murdering Kirov and plotting…"
+        },
+        {
+          "step": 3,
+          "title": "Yezhov’s NKVD & the Police State",
+          "question": "How did the NKVD operate as a terrifying police state during Yezhov’s peak years?",
+          "digest": "Behind the courtroom theatre stood the apparatus of terror: the NKVD (People’s Commissariat for Internal Affairs). Dissatisfied with slow arrests under Genrikh Yagoda, Stalin appointed diminutive fanatic Nikolai Yezhov…"
+        },
+        {
+          "step": 4,
+          "title": "Purges of the Red Army & Armed Forces",
+          "question": "How did Stalin's 1937–38 purges hit the armed forces?",
+          "digest": "Fearing a military coup by independent commanders, Stalin launched devastating purges of the armed forces in May 1937. Brilliant moderniser Marshal Mikhail Tukhachevsky and seven senior generals faced torture, false…"
+        },
+        {
+          "step": 5,
+          "title": "Labour Camps (the Gulag) & Lasting Consequences",
+          "question": "How did the Gulag labour camps work and what resulted by 1939?",
+          "digest": "Survivors of firing squads entered brutal NKVD labour camps across the Gulag , holding roughly two million prisoners by 1939. Lethal conditions in freezing Kolyma gold mines, Vorkuta coal pits and the Belomor Canal…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Poet Anna Akhmatova Remembering Queues Outside Leningrad’s Prison (Late 1930s)",
+          "provenance": "From the preface to Requiem by Russian poet Anna Akhmatova, whose husband was executed and son imprisoned in the Gulag.",
+          "summary": "“In the terrible years of the Yezhov terror I spent seventeen months waiting in queues outside Leningrad prisons. Once a blue-lipped woman whispered in my ear: ‘Can you describe this?’ And I answered: ‘I can.’ Then something like a smile slid across her face.”"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Andrei Vyshinsky’s Closing Speech at the First Moscow Show Trial (August 1936)",
+          "provenance": "Spoken by Soviet State Prosecutor Andrei Vyshinsky against Kamenev, Zinoviev and fourteen co-defendants, August 1936.",
+          "summary": "“This entire band of traitors, spies, wreckers and murderers sold out our socialist Motherland to fascist intelligence! I demand that these mad dogs be shot, every single one of them!”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: NKVD Troika Execution Order Typed “To Be Shot” (8 November 1937)",
+          "provenance": "Authenticated 1937 archival NKVD administrative record issuing mass shooting verdicts during Order 00447.",
+          "summary": "An 8 November 1937 Kharkiv Oblast NKVD Special Troika extract typed “To Be Shot” (“Rasstrelyat”) condemning 63-year-old Ukrainian folk bard Ivan Kuchuhura-Kucherenko—hundreds of thousands were sentenced on brief typed sheets without lawyers or jury (Public…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Kolyma Gulag Survivor Varlam Shalamov on Camp Survival (1937–39)",
+          "provenance": "Adapted from Kolyma Tales by Varlam Shalamov, imprisoned in northeastern Siberian gold camps from 1937.",
+          "summary": "“In the Arctic mines a healthy prisoner turned into an exhausted shadow within three weeks. Wooden barracks let frost creep inside your boots while guards deducted bread rations if your pickaxe failed to smash frozen rock quotas.”"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Stalin Walking with NKVD Chief Nikolai Yezhov along the Moscow–Volga Canal (1937)",
+          "provenance": "Official 1937 photograph taken along the Moscow–Volga Canal built using Gulag prisoner labour; retouched by Soviet…",
+          "summary": "Stalin (second right) beside NKVD head Nikolai Yezhov (right) in 1937—censors later airbrushed Yezhov completely out of this photograph after his 1939–40 fall (Public Domain)."
+        }
+      ],
+      "vocab": [
+        "purges",
+        "NKVD",
+        "police state",
+        "show trials",
+        "purges of the armed forces",
+        "labour camps",
+        "Gulag",
+        "Tsar Nicholas II",
+        "Grigory Rasputin",
+        "Alexander Kerensky",
+        "Vladimir Lenin",
+        "Leon Trotsky",
+        "General Lavr Kornilov",
+        "Felix Dzerzhinsky",
+        "Aleksandra Kollontai",
+        "Joseph Stalin",
+        "Nikolai Bukharin",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova & Everyday Cultural Witnesses",
+        "Pasha Angelina",
+        "Varlam Shalamov"
+      ]
+    },
+    {
+      "id": "lesson_3_3",
+      "index": 10,
+      "title": "KT 3.3: Propaganda, Official Culture & the 1936 Constitution",
+      "enquiry": "How did Stalin use propaganda, socialist realism, anti-religious persecution and the 1936 Constitution to control hearts and minds?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why Stalin was able to strengthen his dictatorship through propaganda, official culture and the 1936 Constitution. [12 marks]",
+          "stimulus": [
+            "Socialist realism and censorship",
+            "The Cult of Stalin"
+          ]
+        },
+        {
+          "id": "gcse_main",
+          "tariff": "GCSE Practice",
+          "prompt": "Explain why Stalin was able to strengthen his dictatorship through propaganda, official culture and the 1936 Constitution.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Give two things you can infer from Source B about what Stalin wanted Soviet architecture to achieve in the 1930s. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Propaganda, Censorship & Control of the Media",
+          "question": "How did propaganda and censorship control Soviet media and citizens?",
+          "digest": "Propaganda , strict censorship and total state control over the media formed the persuasive twin to NKVD terror across Soviet life. State newspapers Pravda and Izvestia followed Moscow’s line, while Glavlit inspected…"
+        },
+        {
+          "step": 2,
+          "title": "Official Culture & Socialist Realism",
+          "question": "How did official culture and socialist realism reshape arts after 1932?",
+          "digest": "Stalin ended 1920s avant-garde experimentation in April 1932, forcing creators into state-controlled Soviet unions. Official culture demanded strict obedience to socialist realism . Artists and writers had to depict…"
+        },
+        {
+          "step": 3,
+          "title": "Control over Religion: Churches, Mosques & Atheism",
+          "question": "How harshly did Stalin attack religion and how did believers respond?",
+          "digest": "Stalin intensified Lenin’s drive against religion across the USSR, branding churches \"outposts of kulak opposition\". The League of the Militant Godless mocked Easter and turned churches into atheist museums. In December…"
+        },
+        {
+          "step": 4,
+          "title": "The New Constitution of 1936: Paper Democracy",
+          "question": "Why was the New Constitution of 1936 a misleading illusion of Soviet democracy?",
+          "digest": "Right as the Moscow Show Trials began in December 1936, Moscow unveiled the New Constitution of 1936 —nicknamed the \"Stalin Constitution\". Bukharin’s drafting committees promised universal suffrage and secret ballots…"
+        },
+        {
+          "step": 5,
+          "title": "The Cult of Stalin: Building a Secular God",
+          "question": "How was the Cult of Stalin built, and why did many citizens admire him?",
+          "digest": "The true meaning of the Cult of Stalin lay in turning one dictator into an infallible father figure—hailed as \"Great Leader\" and \"Best Friend of Children\". Reasons for its introduction centred on unifying the nation:…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Planned Architectural Model of the Palace of Soviets (1930s)",
+          "provenance": "Official 1930s architectural model overseen by Boris Iofan and Stalin’s Moscow planning committee; left unbuilt due to…",
+          "summary": "Design for the colossal Palace of Soviets meant to replace Moscow’s demolished Cathedral of Christ the Saviour with a 415-metre Lenin tower (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Rules of Socialist Realism at the First Congress of Soviet Writers (1934)",
+          "provenance": "Issued in the Statute of the Union of Soviet Writers championed by Andrei Zhdanov and Maxim Gorky, August 1934.",
+          "summary": "“Socialist realism demands of the artist a truthful, historically concrete representation of reality in its revolutionary development. The artist must educate working people in the spirit of socialism and show tomorrow’s radiant victory.”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Anti-Religious Poster “The Triumph of Christianity” by Dmitry Moor (1930s)",
+          "provenance": "Published by Moscow’s League of the Militant Godless to undermine Christian belief among workers and peasants.",
+          "summary": "Dmitry Moor’s anti-religious poster attacking Christianity as a tool of wealthy exploitation keeping chained workers obedient, 1930s (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Article 125 & Article 126 of the New Constitution of the USSR (1936)",
+          "provenance": "Official text of the 1936 Constitution adopted by the Eighth Extraordinary Congress of Soviets, 5 December 1936.",
+          "summary": "“Article 125: Citizens of the USSR are guaranteed by law freedom of speech, freedom of the press and freedom of assembly… Article 126: Citizens unite in the Communist Party, which is the vanguard of the working people and the leading core of all…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Alexander Solzhenitsyn Describing Forced Standing Ovations (Late 1930s)",
+          "provenance": "Adapted from Alexander Solzhenitsyn’s The Gulag Archipelago recounting terror-driven applause rituals of the late 1930s.",
+          "summary": "“A conference in Moscow province closed with a tribute to Comrade Stalin. Applause thundered on for three minutes, four minutes, eight minutes! Palms burned, older men gasped, yet nobody dared sit down first because NKVD agents watched from the hall—until the…"
+        }
+      ],
+      "vocab": [
+        "propaganda",
+        "censorship",
+        "official culture",
+        "socialist realism",
+        "religion",
+        "New Constitution of 1936",
+        "Cult of Stalin",
+        "Tsar Nicholas II",
+        "Grigory Rasputin",
+        "Alexander Kerensky",
+        "Vladimir Lenin",
+        "Leon Trotsky",
+        "General Lavr Kornilov",
+        "Felix Dzerzhinsky",
+        "Aleksandra Kollontai",
+        "Joseph Stalin",
+        "Nikolai Bukharin",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova & Everyday Cultural Witnesses",
+        "Pasha Angelina",
+        "Varlam Shalamov"
+      ]
+    },
+    {
+      "id": "lesson_3_4",
+      "index": 11,
+      "title": "KT 3.4: Education, Youth & Rewriting the Past",
+      "enquiry": "How did Stalin’s dictatorship reshape schools, youth movements and Soviet history itself by 1941?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_6",
+          "tariff": "16 marks (+4 SPaG)",
+          "prompt": "How far do you agree with Interpretation 1 about the reasons for the purges and use of terror in the 1930s? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why control over schools, youth organisations and history books was vital to maintaining Stalin’s dictatorship. [12 marks]",
+          "stimulus": [
+            "Young Pioneers and Komsomol",
+            "The 1938 Short Course"
+          ]
+        },
+        {
+          "id": "gcse_main",
+          "tariff": "GCSE Practice",
+          "prompt": "Explain why control over schools, youth organisations and history books was vital to maintaining Stalin’s dictatorship.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Strict Discipline, Exams & Political Schools",
+          "question": "How did Stalin turn 1930s Soviet schools into strict political training?",
+          "digest": "Stalin sharply overhauled Soviet education , reversing 1920s permissive classrooms to train reliable engineers and loyal citizens. From 1931–35, decrees restored strict teacher authority, exams, school uniforms and…"
+        },
+        {
+          "step": 2,
+          "title": "Pioneers, Komsomol & Pavlik Morozov",
+          "question": "How did Pioneers and Komsomol mobilise Soviet youth under Stalin?",
+          "digest": "Outside school, children aged 10–15 wore red scarves inside the Young Pioneers . Older youths joined the Komsomol (Young Communist League), exceeding ten million members by 1940. Both clubs offered exciting sports camps…"
+        },
+        {
+          "step": 3,
+          "title": "Rewriting History & the 1938 Short Course",
+          "question": "Why did Stalin invest enormous effort in rewriting Soviet history by 1938?",
+          "digest": "Once Stalin arrested and shot most of Lenin’s 1917 Politburo, old schoolbooks and archival pictures suddenly looked embarrassing. Librarians received secret instructions to slice out names or pages praising Trotsky,…"
+        },
+        {
+          "step": 4,
+          "title": "Everyday Conformity, Private Doubts & Survival",
+          "question": "How fully did Stalin’s propaganda and censorship persuade ordinary citizens?",
+          "digest": "Beneath roaring rallies, ordinary citizens learned careful self-censorship. Telling a political joke under Stalin risked ten years in the Gulag under Article 58. Families lowered voices behind communal kitchen walls and…"
+        },
+        {
+          "step": 5,
+          "title": "Synthesis: How Stalin’s Dictatorship Held Together",
+          "question": "How did terror, culture and rewards lock in Stalin’s dictatorship by 1941?",
+          "digest": "By 1941, Stalin’s dictatorship stood unchallenged because fear, illusion and opportunity reinforced each other. Critics faced the NKVD police state and Gulag . Meanwhile, censorship, socialist realism and the Short…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Joseph Stalin Carrying Daughter Svetlana (1935)",
+          "provenance": "Released widely in Soviet press and school classrooms during the mid-1930s height of the \"Happy Childhood\" campaign.",
+          "summary": "Smiling Stalin holding his young daughter Svetlana in 1935—carefully curated fatherly images underpinned the Cult of Stalin in schools and homes (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Soviet Adult & Youth Literacy Propaganda Poster (Interwar Era)",
+          "provenance": "Interwar Soviet Agitprop educational poster promoting universal literacy across schools and workplaces.",
+          "summary": "Soviet anti-illiteracy poster urging citizens to master reading—expanding literacy opened technical careers yet bound citizens into Party newspapers and textbooks (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Extracts from Stalin’s Short Course Party History (1938)",
+          "provenance": "Printed in the official compulsory textbook History of the Communist Party (Short Course), 1938.",
+          "summary": "“Trotsky, Zinoviev, Kamenev and Bukharin—these dregs of humanity formed a contemptible gang of fascist hirelings, wreckers and spies who already in 1918 plotted to murder Lenin and sell Soviet lands to foreign imperialists.”"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Moscow Student Nina Lugovskaya’s Secret Diary Entry (Mid-1930s)",
+          "provenance": "Adapted from secret teenage diary pages hidden by Moscow schoolgirl Nina Lugovskaya (discovered by NKVD searchers in…",
+          "summary": "“Everywhere at school they shout praises of Stalin while queuing outside for bread gets longer and teachers whisper who vanished last night. If the NKVD ever found this notebook under my mattress, my whole family would be destroyed.”"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Teacher Instructions for Ink-Erasing Disgraced Officials from Schoolbooks (1937)",
+          "provenance": "Typical Commissariat of Education circular sent to Soviet schools during the 1937–38 Great Purges.",
+          "summary": "“Principals must ensure immediately that all school libraries withdraw textbooks containing portraits or speeches by enemies of the people Tukhachevsky, Yagoda and Bukharin, and instruct classes to paste plain paper over banned photographs.”"
+        }
+      ],
+      "vocab": [
+        "Young Pioneers",
+        "Komsomol",
+        "Pavlik Morozov",
+        "Short Course",
+        "rewriting history",
+        "Stalin’s dictatorship",
+        "Tsar Nicholas II",
+        "Grigory Rasputin",
+        "Alexander Kerensky",
+        "Vladimir Lenin",
+        "Leon Trotsky",
+        "General Lavr Kornilov",
+        "Felix Dzerzhinsky",
+        "Aleksandra Kollontai",
+        "Joseph Stalin",
+        "Nikolai Bukharin",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova & Everyday Cultural Witnesses",
+        "Pasha Angelina",
+        "Varlam Shalamov"
+      ]
+    },
+    {
+      "id": "lesson_4_1",
+      "index": 12,
+      "title": "KT 4.1: Collectivisation, Kulaks & the Famine in Ukraine",
+      "enquiry": "Why did Stalin destroy private peasant farming, and at what human cost?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why collectivisation led to catastrophic famine and livestock losses between 1929 and 1933. [12 marks]",
+          "stimulus": [
+            "Attacks on the kulaks",
+            "Excessive state grain quotas"
+          ]
+        },
+        {
+          "id": "gcse_main",
+          "tariff": "GCSE Practice",
+          "prompt": "Explain why collectivisation led to catastrophic famine and livestock losses between 1929 and 1933.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Give two things you can infer from Source A about how Soviet policies caused famine between 1931 and 1933. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Reasons for Ending the NEP & Collectivisation",
+          "question": "Why did Stalin end the NEP and launch collectivisation?",
+          "digest": "During the 1927–28 grain crisis, peasants hoarded wheat because state prices were too low and factory goods scarce. Stalin abruptly ended Lenin’s NEP to transform Soviet agriculture . His Five-Year Plans needed cheap…"
+        },
+        {
+          "step": 2,
+          "title": "Nature of Collective Farms & Tractor Stations",
+          "question": "How were collectives organised and controlled through tractor stations?",
+          "digest": "Force drove the organisation of collectives across Soviet villages. In late 1929, Moscow sent 25,000 fanatical urban activists alongside OGPU police to seize strips, ploughs and horses. Giant farms grew rapidly: a…"
+        },
+        {
+          "step": 3,
+          "title": "“Liquidation of the Kulaks as a Class”",
+          "question": "How did the attack on the kulaks harm farming during collectivisation?",
+          "digest": "To crush hesitation, Stalin ordered the kulaks liquidated as a class in December 1929. Originally meaning wealthier farmers hiring labour, dekulakisation brigades soon condemned ordinary hardworking families owning two…"
+        },
+        {
+          "step": 4,
+          "title": "Peasant Resistance & Livestock Slaughter",
+          "question": "How did peasants oppose collectivisation and damage farm output?",
+          "digest": "Collectivisation provoked fierce rural opposition. Women led bab’i bunty (\"women’s riots\") surrounding officials with pitchforks because soldiers hesitated to shoot mothers, while angry villagers burned kolkhoz barns…"
+        },
+        {
+          "step": 5,
+          "title": "The Famine in Ukraine (Holodomor) & Overall Impact",
+          "question": "Why was the 1932–33 famine in Ukraine so deadly for villages?",
+          "digest": "The grim peak struck in 1932–33 with the Famine in Ukraine ( Holodomor ), Kazakhstan and southern Russia. National grain harvests fell from 73 million to 68 million tonnes. Yet Moscow enforced impossible grain quotas,…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Soviet State Grain Procurement Chart (1930–33)",
+          "provenance": "Data bar chart compiled from official Soviet state grain procurement totals for the 1930–33 harvests (in million tons).",
+          "summary": "Soviet state grain procurement from the 1930–1933 harvests (in million tons): state grain collection rose from 22.1m in 1930 to 22.8m in 1931, fell to 17.8m in 1932 during severe famine (including 4.2m from the Ukrainian SSR), and climbed back to 22.7m in…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Notice Under the “Law of Five Ears of Grain” (August 1932)",
+          "provenance": "Summarised from the Sovnarkom Decree on Safeguarding Socialist Property (\"Law of Five Ears\"), 7 August 1932.",
+          "summary": "“Collective farm property is sacred and inviolable. Persons attempting to pilfer even a handful of collective grain from fields or trains shall be treated as enemies of the people and sentenced to execution by shooting, or in milder cases ten years in labour…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Stalin Explaining Forced Collectivisation & Industrial Speed (December 1929)",
+          "provenance": "Speech by Joseph Stalin at the Conference of Marxist Students of the Agrarian Question, 27 December 1929.",
+          "summary": "“Can we advance our socialist industry on the basis of tiny individual peasant farms? No! Either we go forward to large-scale collective farms equipped with tractors, or we go backward to capitalism. Therefore we must pass from restricting kulaks to…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Ukrainian Anti-Kulak & Anti-Religious Kolkhoz Poster (1930s)",
+          "provenance": "Issued in Soviet Ukraine around 1930–31 to mobilise rural youths and poor peasants against village elites and churches.",
+          "summary": "Ukrainian Soviet propaganda poster equating village priests and \"kulaks\" as greedy wreckers holding back kolkhoz tractors (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Lev Kopelev Remembering Grain Requisition Squads in Ukraine (1932–33)",
+          "provenance": "From The Education of a True Believer by Lev Kopelev, a young Komsomol activist in 1932 Ukraine who later grew…",
+          "summary": "“With the rest of my generation I firmly believed the ends justified the means. We took the last grain from weeping mothers and swollen children, convinced they were hiding it—until village streets fell quiet, huts stood abandoned and corpses lay frozen…"
+        }
+      ],
+      "vocab": [
+        "NEP",
+        "collectivisation",
+        "mechanisation",
+        "kulaks",
+        "Famine in Ukraine",
+        "Kolkhoz",
+        "Tsar Nicholas II",
+        "Grigory Rasputin",
+        "Alexander Kerensky",
+        "Vladimir Lenin",
+        "Leon Trotsky",
+        "General Lavr Kornilov",
+        "Felix Dzerzhinsky",
+        "Aleksandra Kollontai",
+        "Joseph Stalin",
+        "Nikolai Bukharin",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova & Everyday Cultural Witnesses",
+        "Pasha Angelina",
+        "Varlam Shalamov"
+      ]
+    },
+    {
+      "id": "lesson_4_2",
+      "index": 13,
+      "title": "KT 4.2: Industrialisation, Five-Year Plans & Stakhanovites",
+      "enquiry": "How far did Stalin’s Five-Year Plans transform the USSR into an industrial superpower by 1941?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why Stalin’s Five-Year Plans achieved rapid industrial growth despite serious failures. [12 marks]",
+          "stimulus": [
+            "Central planning by Gosplan",
+            "The Stakhanovite Movement"
+          ]
+        },
+        {
+          "id": "gcse_main",
+          "tariff": "GCSE Practice",
+          "prompt": "Explain why Stalin’s Five-Year Plans achieved rapid industrial growth despite serious failures.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Give two things you can infer from Source D about working conditions in towns during the First Five-Year Plan. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Reasons for Stalin’s Rapid Industrialisation Drive",
+          "question": "Why did Stalin launch rapid industrialisation and replace the NEP?",
+          "digest": "Stalin’s urgent motives for rapid industrialisation blended military survival with the failings of the NEP. By 1928 Soviet iron and coal lagged far behind Britain, Germany and the USA. In 1931 Stalin warned: \"We are…"
+        },
+        {
+          "step": 2,
+          "title": "Gosplan & the Three Five-Year Plans",
+          "question": "How did Gosplan steer the three Five-Year Plans between 1928 and 1941?",
+          "digest": "Rather than letting prices guide output, Moscow empowered central agency Gosplan to run three Five-Year Plans . Gosplan drafted mammoth books setting binding tonnage quotas for every coal mine and mill. Managers were…"
+        },
+        {
+          "step": 3,
+          "title": "Spectacular Industrial Successes",
+          "question": "What major successes did Stalin’s Five-Year Plans achieve by 1941?",
+          "digest": "By crude output, the Five-Year Plans achieved remarkable successes . Between 1928 and 1940, Soviet coal quadrupled from 35 million to 166 million tonnes while steel soared to 18 million tonnes. Electricity output grew…"
+        },
+        {
+          "step": 4,
+          "title": "Failures, Botched Quality & Forced Labour",
+          "question": "What failures and human costs hid behind Five-Year Plan output?",
+          "digest": "Stalin declared the First Five-Year Plan complete in four years in 1932, yet behind booming headlines lay major failures . Measuring output solely by weight encouraged brittle tractors and huge unusable metal bolts.…"
+        },
+        {
+          "step": 5,
+          "title": "The Stakhanovite Movement & Piece-Rate Pressure",
+          "question": "What was the Stakhanovite Movement, and how did factory workers react to it?",
+          "digest": "While oil and pig iron surged alongside missed consumer targets, Donbas miner Alexei Stakhanov allegedly cut 102 tonnes of coal in August 1935—fourteen times his quota. Seizing this feat, Stalin launched the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Joseph Stalin’s Warning to Factory Managers (February 1931)",
+          "provenance": "Speech delivered by Stalin to the First All-Union Conference of Socialist Industry Managers, 4 February 1931.",
+          "summary": "“It is sometimes asked whether it is possible to slow down the tempo somewhat. No, comrades, it is not possible! To slacken the tempo would mean falling behind, and those who fall behind get beaten. We are fifty or a hundred years behind the advanced…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: “Stakhanovites of Socialist Production” Painting by Tikhov (1930s)",
+          "provenance": "1930s socialist realist canvas celebrating women shock workers in light Soviet industry.",
+          "summary": "Tikhov’s socialist realist painting of happy female factory Stakhanovites—official art celebrated women winning production awards (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Soviet Five-Year Plan Hydroelectric Turbine Construction (1930s)",
+          "provenance": "Archival Soviet industrial photograph documenting Five-Year Plan heavy engineering scale.",
+          "summary": "Installing a monumental hydroelectric turbine inside a 1930s Soviet plant—heavy machinery engineering soared alongside urgent rearmament (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: American Volunteer John Scott Describing Magnitogorsk Blast Furnaces (1932)",
+          "provenance": "Adapted from Behind the Urals by American welder John Scott, who worked at Magnitogorsk from 1932 to 1937.",
+          "summary": "“Thousands of illiterate peasants in bark shoes poured wet concrete in forty degrees below zero without proper gloves or safety harnesses. Men slipped off high steel girders to their deaths while loudspeakers blasted triumphant music—yet somehow by 1933 four…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Anonymous Factory Worker’s Letter Complaining About Stakhanovite Quotas (1936)",
+          "provenance": "Intercepted shopfloor complaint typical of NKVD worker-morale summaries across Soviet mills, 1936.",
+          "summary": "“When Stakhanov broke coal records with special helpers clearing his path, nobody printed that part! Next month our foreman raised textile targets by twenty-five per cent while piece rates fell—how can we feed families when one torn thread costs half a…"
+        }
+      ],
+      "vocab": [
+        "industrialisation",
+        "Gosplan",
+        "Five-Year Plans",
+        "successes and failures",
+        "Stakhanovite Movement",
+        "Magnitogorsk",
+        "Tsar Nicholas II",
+        "Grigory Rasputin",
+        "Alexander Kerensky",
+        "Vladimir Lenin",
+        "Leon Trotsky",
+        "General Lavr Kornilov",
+        "Felix Dzerzhinsky",
+        "Aleksandra Kollontai",
+        "Joseph Stalin",
+        "Nikolai Bukharin",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova & Everyday Cultural Witnesses",
+        "Pasha Angelina",
+        "Varlam Shalamov"
+      ]
+    },
+    {
+      "id": "lesson_4_3",
+      "index": 14,
+      "title": "KT 4.3: Living & Working Conditions: Towns vs Countryside",
+      "enquiry": "Did living and working conditions improve or worsen for different social groups between 1928 and 1941?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why living and working conditions worsened for many ordinary Soviet citizens during the 1930s despite some urban gains. [12 marks]",
+          "stimulus": [
+            "Housing and food shortages in towns",
+            "Harsh workplace laws and rural passports"
+          ]
+        },
+        {
+          "id": "gcse_main",
+          "tariff": "GCSE Practice",
+          "prompt": "Explain why living and working conditions worsened for many ordinary Soviet citizens during the 1930s despite some urban gains.",
+          "stimulus": []
+        },
+        {
+          "id": "ep_1",
+          "tariff": "4 marks",
+          "prompt": "Give two things you can infer from Source D about urban housing in 1930s Soviet cities. [4 marks]",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Living Conditions in Booming Soviet Towns",
+          "question": "What were daily living conditions like inside overcrowded 1930s towns?",
+          "digest": "Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding towns . Gosplan poured concrete into mills instead of flats, shrinking average space to 4–5 square metres per…"
+        },
+        {
+          "step": 2,
+          "title": "Working Conditions, Discipline & Internal Passports",
+          "question": "How did factory working conditions and discipline tighten between 1930 and 1940?",
+          "digest": "Urban working conditions mixed full employment with tough discipline and falling pay. Real urban wages dropped roughly forty to fifty per cent below 1928 levels. Because high job-hopping alarmed planners, Moscow imposed…"
+        },
+        {
+          "step": 3,
+          "title": "Living & Working Conditions in the Countryside",
+          "question": "Why were living conditions much harsher in the countryside than in towns?",
+          "digest": "Harsh as towns felt, life in the countryside stayed far worse, trapping peasants as second-class citizens. Excluded from receiving 1932 internal passports needed to live legally in towns, collective farmers remained…"
+        },
+        {
+          "step": 4,
+          "title": "Sharp Inequality Among Soviet Social Groups",
+          "question": "How did Stalin create differing experiences across Soviet social groups?",
+          "digest": "Although the 1936 Constitution claimed classlessness, differing experiences across social groups widened inequality after Stalin attacked equal pay in 1931. At the bottom lingered powerless collective farmers, Gulag…"
+        },
+        {
+          "step": 5,
+          "title": "Genuine Gains: Metro Palaces, Health & Welfare",
+          "question": "What genuine living standard gains did many urban workers see by 1940?",
+          "digest": "Balancing cramped flat shortages, Stalin’s regime delivered real public welfare gains in cities. Between 1928 and 1940, Soviet doctor numbers tripled and hospital beds doubled, curbing typhus and cholera. Free schooling…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Soviet Bilingual Identity and Residence Booklet (Post-War Example of the 1932 Passport Regime)",
+          "provenance": "Official bilingual (Russian and French) Soviet residence and identity booklet stamped by the USSR Ministry of Foreign…",
+          "summary": "Soviet bilingual identity and residence booklet stamped by the USSR Ministry of Foreign Affairs—illustrating the strict passport and movement-control bureaucracy that grew out of Stalin’s December 1932 internal passport decree (Public Domain)."
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Soviet Constructivist Workers’ Club Exterior (1930s)",
+          "provenance": "Archival photograph of an urban factory workers’ palace of culture in 1930s Moscow.",
+          "summary": "Serp i Molot (\"Hammer and Sickle\") Factory Workers’ Club in 1930s Moscow—offering cheap leisure, sports and cinema alongside exhausting shifts (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Children Outside a Snowy “Special Settlement” Exile Barrack (Early 1930s)",
+          "provenance": "Archival photograph documenting families deported to remote northern special-settlement barracks during the 1930s.",
+          "summary": "Deported peasant (\"kulak\") children photographed outside a timber barrack at an isolated northern special settlement—highlighting extreme inequality among 1930s social groups (Public Domain)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Resident’s Account of Life Inside a Moscow Kommunalka (Mid-1930s)",
+          "provenance": "Typical resident recollection collected from 1930s Moscow communal flat (\"kommunalka\") survivors.",
+          "summary": "“Thirty-two people shared our six-room flat and one gas ring in the hall. Everyone hung their own enamel pan on a nail by the wall with little padlocks on tea canisters, and you had to schedule five minutes in the lavatory before seven o’clock factory sirens…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E: Supreme Soviet Work-Discipline Decree (26 June 1940)",
+          "provenance": "Issued by the Presidium of the Supreme Soviet on the eve of wartime mobilisation, 26 June 1940.",
+          "summary": "“Unauthorised departure by manual or clerical workers from factories and offices is hereby prohibited under penalty of two to four months’ imprisonment. Truancy without valid excuse—including lateness exceeding twenty minutes—shall be punished by corrective…"
+        }
+      ],
+      "vocab": [
+        "living",
+        "working conditions",
+        "towns",
+        "countryside",
+        "social groups",
+        "kommunalki",
+        "internal passport",
+        "Tsar Nicholas II",
+        "Grigory Rasputin",
+        "Alexander Kerensky",
+        "Vladimir Lenin",
+        "Leon Trotsky",
+        "General Lavr Kornilov",
+        "Felix Dzerzhinsky",
+        "Aleksandra Kollontai",
+        "Joseph Stalin",
+        "Nikolai Bukharin",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova & Everyday Cultural Witnesses",
+        "Pasha Angelina",
+        "Varlam Shalamov"
+      ]
+    },
+    {
+      "id": "lesson_4_4",
+      "index": 15,
+      "title": "KT 4.4: Women, Family Life & Ethnic Persecution",
+      "enquiry": "Why did Stalin retreat to traditional family life while expanding women’s work and persecuting ethnic minorities by 1941?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "ep_6",
+          "tariff": "16 marks (+4 SPaG)",
+          "prompt": "How far do you agree with Interpretation 1 about the achievements of Stalin’s Five-Year Plans, 1928–41? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+          "stimulus": []
+        },
+        {
+          "id": "ep_2",
+          "tariff": "12 marks",
+          "prompt": "Explain why women’s lives experienced both major advances and strict limits under Stalin between 1928 and 1941. [12 marks]",
+          "stimulus": [
+            "Expansion of female employment",
+            "The 1936 Family Code"
+          ]
+        },
+        {
+          "id": "gcse_main",
+          "tariff": "GCSE Practice",
+          "prompt": "Explain why women’s lives experienced both major advances and strict limits under Stalin between 1928 and 1941.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The “Great Retreat” & 1936 Family Code",
+          "question": "Why did Stalin reverse early Bolshevik freedoms with the 1936 Family Code?",
+          "digest": "By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged. Determined to build stable homes raising workers and soldiers, Stalin abolished…"
+        },
+        {
+          "step": 2,
+          "title": "Women’s Employment & the “Double Burden”",
+          "question": "How did the Five-Year Plans change women’s work and create a double burden?",
+          "digest": "Economically, Stalinism transformed women’s employment dramatically across every city. Five-Year Plan labour shortages swept women into formerly male trades, lifting female workers from under three million to over…"
+        },
+        {
+          "step": 3,
+          "title": "The Political Position of Women",
+          "question": "Why did women's real political power remain weak under Stalin?",
+          "digest": "Despite posters hailing \"Soviet Women Equals\", the political position of women stayed sharply restricted. Women filled 43 per cent of industry and 79 per cent of doctors, yet closing Zhenotdel ended any Party lobby for…"
+        },
+        {
+          "step": 4,
+          "title": "From National Tolerance to Russification & Purges",
+          "question": "Why did Stalin abandon Lenin’s 1920s tolerance of nationalities during the 1930s?",
+          "digest": "During the 1920s, Lenin’s Korenizatsiya (\"indigenisation\") encouraged minority languages and local schools across republics. Under Stalin, rapid centralisation drove fierce Russification and widespread persecution of…"
+        },
+        {
+          "step": 5,
+          "title": "Ethnic Operations & Mass Borderland Deportations",
+          "question": "How did NKVD operations target ethnic minorities between 1935 and 1941?",
+          "digest": "Between 1935 and 1941, Stalin widened terror to entire ethnic border communities. Fearing Japanese spies in autumn 1937, NKVD trains deported 172,000 Soviet Koreans wholesale from the Far East into Kazakhstan and…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A: Extracts from the Decree Protecting Motherhood and Childhood (27 June 1936)",
+          "provenance": "Issued by the Central Executive Committee and Sovnarkom as Stalin’s 1936 Family Code.",
+          "summary": "“Because abortion harms women’s health and state welfare, abortions in hospitals and homes are strictly prohibited except where pregnancy threatens life. Divorce shall require both spouses appearing in registry court and paying fifty roubles for first…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B: Women Workers’ Dormitory Beneath “Cadres Decide Everything” Banner (1935)",
+          "provenance": "Photographed inside a Soviet textile or industrial hostel, 1935, showcasing women entering urban manufacturing jobs.",
+          "summary": "Young Soviet women workers in a 1935 factory dormitory underneath Stalin’s banner “Cadres Decide Everything”—capturing expanding female industrial recruitment (Public Domain)."
+        },
+        {
+          "letter": "C",
+          "title": "Source C: Working Mother’s Complaint Printed in Rabotnitsa Magazine (Late 1930s)",
+          "provenance": "Letter highlighting everyday strain published in the Soviet women’s magazine Rabotnitsa (\"Woman Worker\"), 1937.",
+          "summary": "“They praise us as Stakhanovite metal-lathe workers by day, yet our factory nursery still has only forty cots for three hundred mothers! After ten hours on the line I wait two hours for milk while my husband expects supper hot on the table.”"
+        },
+        {
+          "letter": "D",
+          "title": "Source D: Central Asian “Hujum” Campaign Meeting Calling Women to Discard Veils (Late 1920s)",
+          "provenance": "Archival photograph taken during the Communist Party’s Hujum (\"Assault\") campaign in Soviet Central Asia.",
+          "summary": "Soviet Hujum unveiling rally in Uzbekistan (1927–28): early Moscow campaigns challenged traditional Central Asian patriarchy alongside cultural tension (Public Domain)."
+        },
+        {
+          "letter": "E",
+          "title": "Source E: NKVD Secret Order Deporting Soviet Koreans from the Far East (August 1937)",
+          "provenance": "Adapted from Joint Sovnarkom and Central Committee Resolution No. 1428-326cc signed by Stalin and Molotov, 21 August…",
+          "summary": "“To prevent Japanese espionage infiltration across the Far Eastern borderlands, Sovnarkom orders immediate eviction of the entire Korean population from Far Eastern districts to South Kazakhstan, Uzbekistan and the Aral Sea—sealing empty districts closely…"
+        }
+      ],
+      "vocab": [
+        "family life",
+        "employment",
+        "political position of women",
+        "persecution of ethnic minorities",
+        "Double burden",
+        "Koreans",
+        "Tsar Nicholas II",
+        "Grigory Rasputin",
+        "Alexander Kerensky",
+        "Vladimir Lenin",
+        "Leon Trotsky",
+        "General Lavr Kornilov",
+        "Felix Dzerzhinsky",
+        "Aleksandra Kollontai",
+        "Joseph Stalin",
+        "Nikolai Bukharin",
+        "Sergei Kirov",
+        "Nikolai Yezhov",
+        "Alexei Stakhanov",
+        "Anna Akhmatova & Everyday Cultural Witnesses",
+        "Pasha Angelina",
+        "Varlam Shalamov"
+      ]
+    }
+  ]
+}

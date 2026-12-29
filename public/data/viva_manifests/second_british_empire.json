@@ -1,6 +1,6 @@
 {
   "unitId": "second_british_empire",
-  "unitTitle": "KS3: The Second British Empire (1783–1914)",
+  "unitTitle": "KS3: The Second British Empire & Decolonisation (1783–1965)",
   "keyStage": "KS3",
   "unitPolicy": "standard",
   "lessons": [
@@ -13,7 +13,7 @@
       "targetPrompts": [
         {
           "id": "sbe_l1_explain_why_navy",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Paragraphs • 12…",
           "prompt": "Explain why maritime naval supremacy and industrial dockyards were vital for sustaining the British Empire in the 19th century.",
           "stimulus": [
             "Portsmouth Royal Dockyard and ironclad technology like HMS Warrior",
@@ -26,63 +26,63 @@
           "step": 1,
           "title": "Mercantilism & The Closed Imperial Economy (1783–1815)",
           "question": "How did Navigation Acts enrich British ports through colonial trade?",
-          "digest": "Every barrel of Jamaican sugar and bale of colonial cotton unloaded in eighteenth-century London arrived under strict trade laws. Britain ran a closed mercantilist economic system designed to enrich the home country.…"
+          "digest": "Shock waves hit London when Britain lost the Thirteen American Colonies in 1783. Ministers pivoted east toward India while guarding Caribbean sugar islands through a closed system called mercantilism . Strict Navigation…"
         },
         {
           "step": 2,
           "title": "The Battle of Trafalgar & Ocean Dominance (21 October 1805)",
           "question": "How did Admiral Nelson’s tactics win sea control at Trafalgar in 1805?",
-          "digest": "Off Cape Trafalgar on southern Spain’s coast on 21 October 1805, Admiral Lord Nelson prepared HMS Victory for battle. Facing thirty-three allied French and Spanish warships with twenty-seven battleships, Nelson broke…"
+          "digest": "Admiral Lord Nelson broke the rules of sea warfare off Cape Trafalgar on 21 October 1805. Outnumbered twenty-seven battleships to thirty-three French and Spanish warships, he refused to fight in neat parallel lines.…"
         },
         {
           "step": 3,
           "title": "Portsmouth Royal Dockyard: Industrial Engine of Empire (1800–1850)",
           "question": "Why was Portsmouth Royal Dockyard vital to Britain’s naval power?",
-          "digest": "Wooden fleets stayed afloat thanks to industrial muscle on England’s southern Hampshire coast. Between 1800 and 1850, Portsmouth Royal Dockyard stood as the largest industrial manufacturing complex on earth. More than…"
+          "digest": "Wooden warships ruled the waves only because factories on land kept them afloat. On England’s Hampshire coast, Portsmouth Royal Dockyard grew into the largest industrial works on earth. More than ten thousand…"
         },
         {
           "step": 4,
           "title": "HMS Warrior & The Ironclad Revolution (1860–1861)",
           "question": "How did HMS Warrior make wooden battleships outdated in 1860?",
-          "digest": "When France launched an iron-plated warship in 1859, Britain answered French naval innovations by building an unprecedented ocean giant. Launched on the River Thames in 1860, HMS Warrior combined tall sailing masts with…"
+          "digest": "Iron changed sea warfare overnight in 1859 when France launched an armoured warship. Britain answered French naval innovations by launching HMS Warrior on the River Thames in 1860. She paired tall sailing masts with…"
         },
         {
           "step": 5,
           "title": "The Two-Power Standard & Victorian Naval Deterrence (1889)",
           "question": "What did the 1889 Two-Power Standard require from the Royal Navy?",
-          "digest": "By the late 1880s, smoky foreign shipyards warned Westminster that Britain’s solo sea dominance faced new rivals. Emerging industrial powers Germany, France, and Russia were laying down modern steel warships of their…"
+          "digest": "Smoke from rival shipyards soon rattled Westminster. By the late 1880s, Germany, France, and Russia were laying down modern steel battleships of their own. Anxious MPs passed the 1889 Naval Defence Act to turn British…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A (Archival Cartography): Walter Crane, Imperial Federation Map of the World (1886)",
-          "provenance": "Walter Crane • Published in The Graphic, 1886 / British Library.",
-          "summary": "Source A: Walter Crane, Imperial Federation Map of the World Showing the Extent of the British Empire in 1886 (Supplement to The Graphic, 24 July 1886, statistical data by Capt. J. C. R. Colomb MP), placing Britain at the centre of global steamship lanes."
-        },
-        {
-          "letter": "B",
-          "title": "Source B (Visual Record): HMS Warrior at Portsmouth Royal Dockyard (1860)",
-          "provenance": "Portsmouth Royal Naval Dockyard / National Museum of the Royal Navy.",
-          "summary": "Source B: HMS Warrior (launched 1860), Britain’s revolutionary iron-hulled, steam-powered armoured frigate permanently berthed at Portsmouth Historic Dockyard."
-        },
-        {
-          "letter": "C",
-          "title": "Source C (Parliamentary Statute): The Navigation Act (1660)",
+          "title": "Source A (Parliamentary Statute): The Navigation Act (1660)",
           "provenance": "Statutes of the Realm, 12 Cha. II c. 18 (Parliament of England, 1660; enforced across the Atlantic Empire until 1849).",
           "summary": "For the increase of shipping and encouragement of the navigation of this nation... no goods or commodities whatsoever shall be imported into or exported out of any lands, islands, plantations, or territories to His Majesty belonging in Asia, Africa, or…"
         },
         {
-          "letter": "D",
-          "title": "Source D (Official Naval Dispatch): Vice-Admiral Cuthbert Collingwood’s Trafalgar Dispatch (22 October 1805)",
+          "letter": "B",
+          "title": "Source B (Official Naval Dispatch): Vice-Admiral Cuthbert Collingwood’s Trafalgar Dispatch (22 October 1805)",
           "provenance": "Vice-Admiral Cuthbert Collingwood aboard HMS Euryalus off Cape Trafalgar, Official Dispatch to the Admiralty, published…",
           "summary": "The ever-to-be-lamented death of Vice-Admiral Lord Viscount Nelson, who, in the late conflict with the enemy, fell in the hour of victory, leaves to me the duty of informing my Lords Commissioners of the Admiralty, that on the nineteenth instant the combined…"
         },
         {
+          "letter": "C",
+          "title": "Source C (Archival Cartography): Walter Crane, Imperial Federation Map of the World (1886)",
+          "provenance": "Walter Crane • Published in The Graphic, 1886 / British Library.",
+          "summary": "Source C: Walter Crane, Imperial Federation Map of the World Showing the Extent of the British Empire in 1886 (Supplement to The Graphic, 24 July 1886, statistical data by Capt. J. C. R. Colomb MP), placing Britain at the centre of global steamship lanes."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Visual Record): HMS Warrior at Portsmouth Royal Dockyard (1860)",
+          "provenance": "Portsmouth Royal Naval Dockyard / National Museum of the Royal Navy.",
+          "summary": "Source D: HMS Warrior (launched 1860), Britain’s revolutionary iron-hulled, steam-powered armoured frigate permanently berthed at Portsmouth Historic Dockyard."
+        },
+        {
           "letter": "E",
-          "title": "Source E (Parliamentary Debate): Lord George Hamilton Introducing the Naval Defence Act (7 March 1889)",
-          "provenance": "Lord George Hamilton, First Lord of the Admiralty, Speech to the House of Commons on the Naval Defence Bill, Hansard…",
-          "summary": "Our supremacy upon the sea is not a matter of national vanity; it is the absolute condition of our national existence and the sole bond that holds our scattered Empire together. The leading idea of Her Majesty’s Government is that our naval establishment…"
+          "title": "Source E (Sailor Memoir): William Robinson (\"Jack Nastyface\"), Nautical Economy (1836)",
+          "provenance": "Published in London in 1836 by former Royal Navy lower-deck sailor William Robinson.",
+          "summary": "Whatever may be said about this boasted land of liberty, whenever a youth resorts to a receiving ship for shelter and hospitality, he, from that moment, must take leave of the liberty to speak, or to act; he may think, but he must confine his thoughts to the…"
         }
       ],
       "vocab": [
@@ -100,7 +100,10 @@
         "Rudyard Kipling",
         "Cecil Rhodes",
         "Dadabhai Naoroji",
-        "E. D. Morel"
+        "E. D. Morel",
+        "Mahatma Gandhi",
+        "Kwame Nkrumah",
+        "Jomo Kenyatta"
       ]
     },
     {
@@ -112,8 +115,8 @@
       "targetPrompts": [
         {
           "id": "sbe_l2_explain_why_deindustrialisation",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
-          "prompt": "Explain why the Indian textile industry experienced rapid de-industrialisation between 1757 and 1850.",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Paragraphs • 12…",
+          "prompt": "Compare how trade conditions differed for Bengali handloom weavers before 1750 versus under East India Company tax rule and Lancashire steam competition (1765–1850).",
           "stimulus": [
             "British protective tariffs on imported Indian calicos and muslins",
             "Mass-produced cotton goods from steam-powered mills in Lancashire"
@@ -125,57 +128,57 @@
           "step": 1,
           "title": "Mughal India: The World’s Textile Workshop (1650–1750)",
           "question": "How did Mughal India become the world’s leading cloth workshop?",
-          "digest": "Long before Lancashire chimneys smoked, Mughal India—a wealthy Muslim-ruled empire across South Asia—led global manufacturing. Throughout the seventeenth century, India produced over a quarter of world output in…"
+          "digest": "Poets called fine Bengali muslin “woven air” because a whole sari could slip through a finger ring. Across Mughal India , a rich Muslim-ruled South Asian empire, skilled families led world cloth making. In the 1600s,…"
         },
         {
           "step": 2,
           "title": "The Protectionist Calico Acts (1700–1721)",
           "question": "Why did Parliament pass the 1700 and 1721 Calico Acts against Indian cloth?",
-          "digest": "Washable, colourful Indian cottons flooded London shops and undercut heavier English wool and silk cloth. Threatened with ruin in 1719, crowds of protesting English weavers marched angrily on Westminster. Riotous London…"
+          "digest": "Bright, washable Indian cottons soon swept London shops and undercut English wool and silk. Fearing ruin, angry English weavers marched on Westminster in 1719. Rioters even threw burning acid onto women wearing imported…"
         },
         {
           "step": 3,
           "title": "The 1765 Diwani of Bengal: Tax Extraction Reverses the Flow (1765)",
           "question": "How did the 1765 Diwani let the Company buy Indian silk without silver?",
-          "digest": "Trade balances flipped completely in 1765 when Britain’s private East India Company defeated Indian rulers in battle. Under the 1765 Treaty of Allahabad, Company commander Robert Clive forced defeated Mughal Emperor…"
+          "digest": "Force settled what British cloth makers could not win in open trade. Under the 1765 Treaty of Allahabad , East India Company chief Robert Clive forced defeated Mughal Emperor Shah Alam II to hand over Bengal’s taxes.…"
         },
         {
           "step": 4,
           "title": "Lancashire Steam Mills & Unequal Tariffs (1800–1835)",
           "question": "How did Lancashire mills and 70% border taxes ruin Indian weavers?",
-          "digest": "By 1800, steam-powered mills across Lancashire in northern England were spinning millions of yards of cheap cotton cloth. To block Asian rivals, Westminster placed a crushing seventy percent border tax—known as an…"
+          "digest": "Steam power tipped trade even further toward Britain after 1800. Mills across Lancashire in northern England spun millions of yards of cheap cotton cloth. Westminster placed a seventy percent import tariff on Indian…"
         },
         {
           "step": 5,
           "title": "The Devastation of Handloom Weavers & Bentinck’s Lament (1834–1850)",
           "question": "How did collapsing cloth exports affect weaving towns like Dhaka by 1834?",
-          "digest": "Unequal taxes triggered sweeping de-industrialisation—the collapse of traditional manufacturing—across Bengal’s historic cloth towns. Once-bustling Dhaka saw its famous loom city deserted, shrinking from 150,000…"
+          "digest": "Skewed duties brought harsh de-industrialisation as Bengal’s old cloth trade collapsed. Once-busy Dhaka shrank from 150,000 people to under 30,000 as starving weavers sold their looms. Courtyards that had clothed kings…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A (Historical Painting): Benjamin West, Shah Alam Conveying the Grant of the Diwani to Lord Clive (1795)",
-          "provenance": "Commissioned by Robert Clive's son and painted by Anglo-American historical artist Benjamin West in 1795.",
-          "summary": "The painting depicts Emperor Shah Alam II seated on an imperial dais inside an ornate tent at Allahabad, handing a royal scroll (the Diwani) to Robert Clive. British officers surround Clive in formal uniforms, while Indian courtiers bow in submission."
+          "title": "Source A (Material Culture): Dhaka Muslin Jamdani Sari (19th–Early 20th Century, Met Museum)",
+          "provenance": "Handwoven in Dhaka (Dacca), Bengal; Metropolitan Museum of Art, New York (Acc. 2019.452.4, CC0 Open Access).",
+          "summary": "Handwoven Dhaka muslin jamdani sari (523.2 × 108 cm) in sheer undyed cotton with deep indigo supplementary-weft borders and kalka corner motifs (Metropolitan Museum of Art, 2019.452.4, CC0)."
         },
         {
           "letter": "B",
-          "title": "Source B (Commemorative Print): Public Statue of Samuel Crompton, 'Inventor of the Spinning Mule' (Bolton, 1862)",
-          "provenance": "Invented in Bolton, Lancashire, in 1779; rapidly adopted by steam-powered cotton mills across Manchester.",
-          "summary": "Presented with the Bolton Chronicle on 27 September 1862 ('Samuel Crompton, Inventor of the Spinning Mule — Erected by Public Subscription Sept 24th 1862'), this lithograph celebrates Bolton's civic monument to Crompton, whose 1779 spinning mule enabled…"
-        },
-        {
-          "letter": "C",
-          "title": "Source C (Parliamentary Statute): The British Calico Act (1721)",
+          "title": "Source B (Parliamentary Statute): The British Calico Act (1721)",
           "provenance": "Enacted by the British Parliament in 1721 following violent riots by Spitalfields silk and woollen weavers against…",
           "summary": "\"An Act to preserve and encourage the woollen and silk manufactures of this kingdom... Be it enacted, that from and after the twenty-fifth day of December 1722, it shall not be lawful for any person whatsoever to use or wear in Great Britain, in any garment…"
         },
         {
+          "letter": "C",
+          "title": "Source C (Historical Painting): Benjamin West, Shah Alam Conveying the Grant of the Diwani to Lord Clive (1795)",
+          "provenance": "Commissioned by Robert Clive's son and painted by Anglo-American historical artist Benjamin West in 1795.",
+          "summary": "The painting depicts Emperor Shah Alam II seated on an imperial dais inside an ornate tent at Allahabad, handing a royal scroll (the Diwani) to Robert Clive. British officers surround Clive in formal uniforms, while Indian courtiers bow in submission."
+        },
+        {
           "letter": "D",
-          "title": "Source D (Parliamentary Evidence): Evidence on the Collapse of the Bengal Handloom Weavers (1840)",
-          "provenance": "Testimony delivered before the House of Commons Select Committee on the Affairs of the East India Company, London, 1840.",
-          "summary": "\"The peculiar species of manufacture called Dhaka muslins has ceased altogether. The commercial residency has been abolished, and the once flourishing town of Dhaka is now reduced from a population of 150,000 to barely 30,000. The jungle is encroaching upon…"
+          "title": "Source D (Weaver Petition): Petition from the Weavers of Dacca and Santipore to the East India Company (1775)",
+          "provenance": "Submitted in 1775 by Bengali weavers of Dacca and Santipore; recorded in Parliamentary Select Committee papers on the…",
+          "summary": "...having dismissed the Dellols and Pycars [brokers]... Mr. Day and Bikkrum Takoor forcibly took from us and for every Rupee worth wanted to give us 8, 9, or 10 annas. ... peons were placed over us and we were forced to take advances and give receipts for…"
         },
         {
           "letter": "E",
@@ -199,7 +202,10 @@
         "Rudyard Kipling",
         "Cecil Rhodes",
         "Dadabhai Naoroji",
-        "E. D. Morel"
+        "E. D. Morel",
+        "Mahatma Gandhi",
+        "Kwame Nkrumah",
+        "Jomo Kenyatta"
       ]
     },
     {
@@ -210,12 +216,12 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "sbe_l3_explain_why_1857_rebellion",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
-          "prompt": "Explain why the 1857 Indian Rebellion broke out and spread rapidly across northern India.",
+          "id": "sbe_l3_judgement_1857_mutiny",
+          "tariff": "Enquiry Writing • Judgement Essay (Agree / Disagree /…",
+          "prompt": "What do primary perspectives from 1857—British officer reports versus sepoy grievances and Rani Lakshmibai’s stand at Jhansi—reveal about whether 1857 was a limited mutiny or a wider uprising?",
           "stimulus": [
-            "Lord Dalhousie’s Doctrine of Lapse and the annexation of Awadh (1856)",
-            "The introduction of Enfield rifle cartridges greased with animal fat"
+            "Military trigger: Pattern 1853 Enfield rifle cartridges and the Meerut mutiny…",
+            "Wider uprising: Dalhousie’s Doctrine of Lapse, Awadh annexation, Bahadur Shah…"
           ]
         }
       ],
@@ -224,31 +230,31 @@
           "step": 1,
           "title": "The Doctrine of Lapse & Territorial Annexations (1848–1856)",
           "question": "Why did Dalhousie’s Doctrine of Lapse and seizing Awadh anger Indians?",
-          "digest": "For centuries, a Hindu ruler without a son could lawfully adopt an heir to inherit his throne. That custom ended after 1848 under Scottish East India Company Governor-General Lord Dalhousie. Through his new Doctrine of…"
+          "digest": "Indian custom long allowed a Hindu ruler without a son to adopt an heir to his throne. East India Company Governor-General Lord Dalhousie broke that tradition after 1848. Under his Doctrine of Lapse , Company officials…"
         },
         {
           "step": 2,
           "title": "The Greased Enfield Cartridges & Religious Alarm (April–May 1857)",
           "question": "Why did greased Enfield rifle cartridges alarm Hindu and Muslim sepoys?",
-          "digest": "Anger boiled over in early 1857 when British officers issued Indian sepoys the new Pattern 1853 Enfield rifle. Loading the weapon meant biting open greased paper tubes with the teeth before pouring gunpowder down the…"
+          "digest": "Tension snapped in early 1857 when British officers issued the new Pattern 1853 Enfield rifle . Loading it forced soldiers to bite open greased paper tubes before pouring gunpowder down the barrel. Workshops had coated…"
         },
         {
           "step": 3,
           "title": "The Meerut Mutiny & The March on Delhi (May–July 1857)",
           "question": "How did the 1857 Meerut mutiny and march on Delhi unite rebels?",
-          "digest": "At the northern garrison town of Meerut in May 1857, eighty-five comrades refused to touch the greased cartridges. British officers stripped their uniforms on parade and riveted heavy leg-irons onto them for hard…"
+          "digest": "Eighty-five sepoys at Meerut refused to touch the greased cartridges in May 1857. British officers stripped their uniforms on parade and locked heavy leg-irons on them for hard labour. On 10 May 1857, angry comrades…"
         },
         {
           "step": 4,
           "title": "Rani Lakshmibai & The Heroic Stand at Jhansi (1857–1858)",
           "question": "How did Rani Lakshmibai of Jhansi lead rebel forces until June 1858?",
-          "digest": "In central India, twenty-two-year-old widowed queen Rani Lakshmibai of Jhansi led fierce resistance after Dalhousie rejected her adopted heir. When British troops besieged her hilltop fort in March 1858, she directed…"
+          "digest": "Twenty-two-year-old widowed queen Rani Lakshmibai of Jhansi led fierce resistance after Dalhousie rejected her adopted heir. When British troops besieged her hilltop fort in March 1858, she directed cannon fire from the…"
         },
         {
           "step": 5,
           "title": "The Government of India Act 1858: The British Raj (1858)",
           "question": "How did the Government of India Act 1858 change how Britain ruled India?",
-          "digest": "British armies crushed the rebellion with terrible violence, executing prisoners and shattering northern cities. Shocked by how nearly Britain had lost India, Parliament passed the Government of India Act 1858,…"
+          "digest": "Crushing the revolt took brutal British reprisals that executed prisoners and shattered northern towns. Shocked by how nearly Britain had lost India, Parliament passed the Government of India Act 1858 to end Company…"
         }
       ],
       "sources": [
@@ -260,9 +266,9 @@
         },
         {
           "letter": "B",
-          "title": "Source B (Historical Portrait): Contemporary Portrait of Rani Lakshmibai of Jhansi (c. 1857)",
-          "provenance": "Preserved in the Central Museum, Gwalior; contemporary portrait celebrating the legendary leader of the Central Indian…",
-          "summary": "This nineteenth-century Indian portrait shows Rani Lakshmibai of Jhansi in royal attire, holding a raised curved talwar sword in her right hand and a round four-bossed shield (dhal) in her left as a symbol of sovereign defiance after the East India Company…"
+          "title": "Reference Map: Northern India & the 1857 Indian Rebellion — Centres, Railways & Grand Trunk Road",
+          "provenance": "Published in the Cambridge Modern History Atlas (Map 123, 1912) by Cambridge University Press and engraved by…",
+          "summary": "This campaign map of Northern India (1857–59) underlines the main rebellion strongholds clustered along the Ganges-Jumna heartland and central India—including Meerut, Delhi, Agra, Lucknow, Cawnpore (Kanpur), and Jhansi—connected by the Grand Trunk Road and…"
         },
         {
           "letter": "C",
@@ -272,15 +278,15 @@
         },
         {
           "letter": "D",
-          "title": "Reference Map: Northern India & the 1857 Indian Rebellion — Centres, Railways & Grand Trunk Road",
-          "provenance": "Illustrated London News, contemporary war correspondent dispatch, autumn 1857.",
-          "summary": "This campaign map of Northern India (1857–59) underlines the main rebellion strongholds clustered along the Ganges-Jumna heartland and central India—including Meerut, Delhi, Agra, Lucknow, Cawnpore (Kanpur), and Jhansi—connected by the Grand Trunk Road and…"
+          "title": "Source D (Historical Portrait): Contemporary Portrait of Rani Lakshmibai of Jhansi (c. 1857)",
+          "provenance": "Preserved in the Central Museum, Gwalior; contemporary portrait celebrating the legendary leader of the Central Indian…",
+          "summary": "This nineteenth-century Indian portrait shows Rani Lakshmibai of Jhansi in royal attire, holding a raised Maratha gauntlet-sword (pata) in her right hand and a round four-bossed shield (dhal) in her left as a symbol of sovereign defiance after the East India…"
         },
         {
           "letter": "E",
-          "title": "Source E (Royal Proclamation): Queen Victoria’s Royal Proclamation to the Princes, Chiefs, and People of India (1 November 1858)",
-          "provenance": "Read publicly by Viceroy Lord Canning in Allahabad on 1 November 1858, inaugurating direct Crown rule over India.",
-          "summary": "\"We hereby announce to the native princes of India, that all treaties and engagements made with them by the Honourable East India Company are by us accepted, and will be scrupulously maintained... We disclaim alike the right and the desire to impose our…"
+          "title": "Source E (Counter-Proclamation): Begum Hazrat Mahal’s Reply to Queen Victoria’s Proclamation (December 1858)",
+          "provenance": "National Archives of India, Foreign Political Consultations (December 1858); contemporary English translation in…",
+          "summary": "In the Proclamation it is written, that the Christian religion is true, but no other creed will suffer oppression, and that the laws will be observed towards all. What has the administration of justice to do with the truth or falsehood of a religion? That…"
         }
       ],
       "vocab": [
@@ -298,7 +304,10 @@
         "Rudyard Kipling",
         "Cecil Rhodes",
         "Dadabhai Naoroji",
-        "E. D. Morel"
+        "E. D. Morel",
+        "Mahatma Gandhi",
+        "Kwame Nkrumah",
+        "Jomo Kenyatta"
       ]
     },
     {
@@ -310,8 +319,8 @@
       "targetPrompts": [
         {
           "id": "sbe_l4_explain_why_scramble_africa",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
-          "prompt": "Explain why European powers were able to partition and conquer 90% of Africa between 1884 and 1914.",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Paragraphs • 12…",
+          "prompt": "Evaluate the significance of the Berlin Conference (1884–1885), modern weapons and quinine, and imperial ideology in enabling the Scramble for Africa.",
           "stimulus": [
             "Technological superiority such as the Maxim machine gun and steam gunboats",
             "The Berlin Conference (1884–85) and the principle of effective occupation"
@@ -323,31 +332,31 @@
           "step": 1,
           "title": "The Berlin West Africa Conference 1884–1885 (1884–1885)",
           "question": "Why did fourteen Western nations meet in Berlin in 1884 with no Africans?",
-          "digest": "In November 1884, German Chancellor Otto von Bismarck invited diplomats to Berlin for a conference lasting into 1885. Rival European governments were clashing over trade along the Congo River, and Bismarck wanted them…"
+          "digest": "Fourteen Western envoys gathered around a giant wall map of Africa in November 1884. German Chancellor Otto von Bismarck called the Berlin Conference to settle Congo River trade clashes. He wanted rivals to split Africa…"
         },
         {
           "step": 2,
           "title": "The Principle of Effective Occupation (1885–1914)",
           "question": "How did the rule of Effective Occupation speed up inland conquest?",
-          "digest": "Before 1885, European powers mostly stayed near African beaches while leaving vast inland kingdoms independent. At Berlin, diplomats wrote the Principle of Effective Occupation into European treaty law. Empires could no…"
+          "digest": "Paper claims alone no longer counted once the Berlin treaty was signed in 1885. Before then, European traders hugged African coasts while strong inland kingdoms stayed free. The new rule of Effective Occupation forced…"
         },
         {
           "step": 3,
           "title": "The Maxim Gun & Quinine: Military Asymmetry (1885–1898)",
           "question": "How did quinine medicine and Maxim guns enable conquest in Africa?",
-          "digest": "For centuries, deadly mosquito-borne malaria stopped European armies from marching deep into tropical Africa. That barrier fell once military doctors gave soldiers daily doses of quinine—a bitter bark fever medicine…"
+          "digest": "Deadly malaria had kept European troops out of inland Africa for centuries. That shield broke once army doctors gave troops daily doses of quinine , a bitter bark medicine from South American cinchona trees. Columns…"
         },
         {
           "step": 4,
           "title": "Rudyard Kipling & The Myth of \"The White Man's Burden\" (1899)",
           "question": "How did Rudyard Kipling’s 1899 poem try to justify overseas conquest?",
-          "digest": "Conquering foreign lands with machine guns needed a comforting moral excuse for voters back in Europe. In February 1899, British imperial poet Rudyard Kipling published a famous poem in The Times titled \"The White Man’s…"
+          "digest": "“Take up the White Man’s burden,” urged poet Rudyard Kipling in The Times in February 1899. Conquering foreign lands with machine guns needed a soothing excuse for voters back home. Kipling told the United States and…"
         },
         {
           "step": 5,
           "title": "Resource Extraction and Terror in the Congo (1900–1908)",
           "question": "How did King Leopold II’s rubber quotas cause terror across the Congo?",
-          "digest": "Around 1900 on Belgium’s Antwerp docks, shipping clerk E. D. Morel spotted a grim clue in cargo ledgers. Ships from Belgian King Leopold II’s Congo Free State unloaded ivory and rubber, yet sailed back carrying only…"
+          "digest": "Antwerp shipping clerk E. D. Morel spotted the dark truth inside cargo books around 1900. Ships from Belgian King Leopold II ’s Congo Free State unloaded ivory and wild rubber, yet sailed back carrying only guns and…"
         }
       ],
       "sources": [
@@ -359,27 +368,27 @@
         },
         {
           "letter": "B",
-          "title": "Source B (Material Warfare): The Maxim Machine Gun (1884)",
-          "provenance": "Imperial War Museums / Royal Armouries, Leeds.",
-          "summary": "Source B: Inventor Hiram S. Maxim seated at his wheeled, belt-fed automatic Maxim machine gun ('770 Shots a Minute', Cassier’s Magazine, April 1895)—the decisive battlefield weapon of European colonial conquest in Africa."
+          "title": "Source B (Diplomatic Protest): King Lobengula of Matabeleland, Letter of Protest to Queen Victoria (November 1888)",
+          "provenance": "Letter dictated by King Lobengula of the Matabele to Queen Victoria, Bulawayo, November 1888 / National Archives of…",
+          "summary": "“Some time ago a party of men came into my country, the principal one appearing to be a man called Rudd. They asked me for a place to dig for gold, and said they would give me certain things for the right to do so. I told them to bring what they could give…"
         },
         {
           "letter": "C",
-          "title": "Source C (Imperial Poetry): Rudyard Kipling, The White Man’s Burden (1899)",
+          "title": "Source C (Material Warfare): The Maxim Machine Gun (Invented 1884; 1895 Photograph)",
+          "provenance": "Imperial War Museums / Royal Armouries, Leeds.",
+          "summary": "Inventor Hiram S. Maxim seated at his wheeled, belt-fed automatic machine gun (invented 1884; photographed in Cassier’s Magazine, April 1895, \"Special Automatic Maxim Gun, Made for the Sultan of Turkey; 770 Shots a Minute\")—the decisive weapon of European…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Imperial Poetry): Rudyard Kipling, The White Man’s Burden (1899)",
           "provenance": "Rudyard Kipling • McClure's Magazine, February 1899.",
           "summary": "“Take up the White Man’s burden— Send forth the best ye breed— Go bind your sons to exile To serve your captives’ need; To wait in heavy harness, On fluttered folk and wild— Your new-caught, sullen peoples, Half-devil and half-child.”"
         },
         {
-          "letter": "D",
-          "title": "Source D (Anti-Imperial Treatise): E. D. Morel, The Black Man’s Burden (1920)",
-          "provenance": "E. D. Morel • National Labour Press, Manchester, 1920 / British Library.",
-          "summary": "“It is the Africans who carry the true burden. What has modern European imperialism brought to their ancestral lands? It was not the desire to 'fill the mouth of famine' that drove European syndicates into Africa, but the insatiable lust for rubber, ivory,…"
-        },
-        {
           "letter": "E",
-          "title": "Source E (Diplomatic Protest): King Lobengula of Matabeleland, Letter of Protest to Queen Victoria (November 1888)",
-          "provenance": "Letter dictated by King Lobengula of the Matabele to Queen Victoria, Bulawayo, November 1888 / National Archives of…",
-          "summary": "“Some time ago a party of men came into my country, the principal one appearing to be a man called Rudd. They asked me for a place to dig for gold, and said they would give me certain things for the right to do so. I told them to bring what they could give…"
+          "title": "Source E (Eyewitness Testimony): Testimony of Epondo in the Casement Report (Congo Free State, 1904)",
+          "provenance": "UK Parliamentary Command Paper Cd. 1933 (1904), recording eyewitness interviews in the Congo Free State.",
+          "summary": "...a boy of about 15 years of age appeared, whose left arm was wrapped up in a dirty rag. Removing this, I found the left hand had been hacked off by the wrist, and that a shot hole appeared in the fleshy part of the forearm. The boy, who gave his name as…"
         }
       ],
       "vocab": [
@@ -397,7 +406,10 @@
         "Rudyard Kipling",
         "Cecil Rhodes",
         "Dadabhai Naoroji",
-        "E. D. Morel"
+        "E. D. Morel",
+        "Mahatma Gandhi",
+        "Kwame Nkrumah",
+        "Jomo Kenyatta"
       ]
     },
     {
@@ -408,12 +420,12 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "sbe_l5_explain_why_imperial_debate",
-          "tariff": "Enquiry Writing • Causal Explanation (2 PEEL Paragraphs •…",
-          "prompt": "Explain why the overall impact of the British Empire remains a subject of intense historical debate today.",
+          "id": "sbe_l5_judgement_progress_or_extraction",
+          "tariff": "Enquiry Writing • Capstone Judgement Essay (Agree /…",
+          "prompt": "‘The British Empire brought modern progress, not exploitation, between 1851 and 1914.’ How far do you agree?",
           "stimulus": [
-            "The Traditional Pro-Empire View: railways, telegraph networks, and legal systems",
-            "The Modern Anti-Colonial View: Dadabhai Naoroji’s \"Drain of Wealth\", famines,…"
+            "Optimist Case: the 1851 Great Exhibition, 25,000 railway miles, irrigation…",
+            "Extraction Case: export-led 1876–1878 Great Famines, Naoroji’s Drain of Wealth,…"
           ]
         }
       ],
@@ -422,31 +434,31 @@
           "step": 1,
           "title": "The 1851 Great Exhibition: Workshop of the World (1851)",
           "question": "What did the 1851 Great Exhibition and Koh-i-Noor diamond show?",
-          "digest": "In May 1851, Queen Victoria and Prince Albert opened the Great Exhibition inside London’s Hyde Park. Designer Joseph Paxton housed 100,000 industrial exhibits beneath the soaring glass and iron Crystal Palace. Over six…"
+          "digest": "Six million visitors streamed beneath Hyde Park’s glass Crystal Palace for the May 1851 Great Exhibition . Designer Joseph Paxton built the iron hall so Queen Victoria and Prince Albert could show 100,000 exhibits…"
         },
         {
           "step": 2,
           "title": "Colonial Infrastructure: Railways, Canals & Telegraphs (1853–1900)",
           "question": "Why did British engineers build 25,000 miles of railways across India?",
-          "digest": "Supporters of British rule pointed proudly to iron bridges and steam trains crossing the Indian subcontinent. Between 1853 and 1900, British engineers and hundreds of thousands of Indian labourers laid over twenty-five…"
+          "digest": "Defenders of empire pointed proudly to iron bridges and steam trains crossing India. From 1853 to 1900, British engineers and Indian workers laid over twenty-five thousand miles of rail track. Teams also dug water…"
         },
         {
           "step": 3,
           "title": "The Great Famines & Strict Laissez-Faire Dogma (1876–1878)",
           "question": "Why did ten million Indians starve while grain was shipped to Britain?",
-          "digest": "When monsoon rains failed in 1876–1878, those railway lines carried wheat straight past starving Indian villages toward British cargo ships. While staging a grand imperial feast in Delhi, Britain’s ruler in India,…"
+          "digest": "Wheat trains rolled straight past starving villages toward British cargo ships when monsoon rains failed in 1876–1878. While hosting a lavish royal feast in Delhi, Viceroy Lytton followed strict free-market dogma. He…"
         },
         {
           "step": 4,
           "title": "Dadabhai Naoroji & The \"Drain of Wealth\" Theory (1867–1901)",
           "question": "What did Dadabhai Naoroji’s \"Drain of Wealth\" argument prove in 1867?",
-          "digest": "Indian scholar and Bombay mathematics professor Dadabhai Naoroji used Britain’s own government reports to challenge imperial rule. Starting in 1867, Naoroji set out his famous Drain of Wealth theory in books and…"
+          "digest": "Indian scholar Dadabhai Naoroji turned Britain’s own tax records against the Raj. From 1867 onward, the Bombay teacher proved his Drain of Wealth thesis in books and speeches. He showed that Britain shifted millions of…"
         },
         {
           "step": 5,
           "title": "The 1911 Delhi Durbar and Swadeshi Resistance (1905–1914)",
           "question": "How did Swadeshi boycotts challenge British power by 1914?",
-          "digest": "In December 1911 at the grand Delhi Durbar, King George V sat enthroned beneath white marble pavilions before Indian princes. Trumpets and jewelled elephants proclaimed permanent British rule, yet protest bonfires were…"
+          "digest": "Trumpets and jewelled elephants greeted King George V at the grand 1911 Delhi Durbar. Beneath white marble tents, royal pomp claimed permanent British rule. Yet protest bonfires already burned in Calcutta. Anger over…"
         }
       ],
       "sources": [
@@ -458,9 +470,9 @@
         },
         {
           "letter": "B",
-          "title": "Source B (Social Investigation): Friedrich Engels, The Condition of the Working Class in England (1845)",
-          "provenance": "Friedrich Engels • Published Leipzig, 1845; translated London, 1887 / British Library.",
-          "summary": "“The social war, the war of each against all, is here openly declared. People regard each other only as useful objects; each exploits the other, and the end of it is that the stronger treads the weaker under foot. And the vast majority, the poor, are left to…"
+          "title": "Source B (Workers’ Letter): Letter from the Bryant & May Matchgirls to Annie Besant (14 July 1888)",
+          "provenance": "Published in The Link on 14 July 1888 during the Bryant & May Matchgirls’ Strike in East London.",
+          "summary": "My Dear Lady, – we thank you very much for the kind interest you have taken in us poor girls, and hope that you will succeed in your undertakings. Dear lady, you need not trouble yourself about the letter I read in the Link that Mr. Bryant sent you, because…"
         },
         {
           "letter": "C",
@@ -496,7 +508,112 @@
         "Rudyard Kipling",
         "Cecil Rhodes",
         "Dadabhai Naoroji",
-        "E. D. Morel"
+        "E. D. Morel",
+        "Mahatma Gandhi",
+        "Kwame Nkrumah",
+        "Jomo Kenyatta"
+      ]
+    },
+    {
+      "id": "lesson_6",
+      "index": 5,
+      "title": "Decolonisation: India 1947 & Africa’s ‘Wind of Change’ (1930–1965)",
+      "enquiry": "Why did the British Empire collapse so rapidly across Asia and Africa after 1945?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "sbe_l6_explain_why_decolonisation",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Paragraphs • 12…",
+          "prompt": "Compare how British decolonisation unfolded across India (1947), Egypt’s Suez Crisis (1956), and Ghana and Kenya (1957–1963) to weigh internal resistance against British weakness.",
+          "stimulus": [
+            "Mass anti-colonial protest from Gandhi’s Salt March to Nkrumah in Ghana and…",
+            "Britain’s 1945 war debt, Clement Attlee’s Labour government, and US pressure…"
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Mass Protest and Wartime Exhaustion (1930–1946)",
+          "question": "How did Gandhi’s protests and war debt weaken British rule in India?",
+          "digest": "On Dandi beach in April 1930, Mahatma Gandhi bent to scoop sea salt from the mud. That bold act broke the British salt tax and sparked mass non-violent protest across India. Millions boycotted British cloth and marched…"
+        },
+        {
+          "step": 2,
+          "title": "Indian Independence and the Tragedy of Partition (1947)",
+          "question": "Why did the rushed 1947 Partition of India cause massive refugee suffering?",
+          "digest": "Viceroy Lord Mountbatten moved Britain’s exit ten months forward to August 1947. Lawyer Cyril Radcliffe drew the line for the Partition of India in just five weeks without visiting the land. At midnight, Jawaharlal…"
+        },
+        {
+          "step": 3,
+          "title": "The Suez Crisis and End of Imperial Illusion (1956)",
+          "question": "Why did President Eisenhower force Britain to retreat during the 1956 Suez Crisis?",
+          "digest": "Nine years after leaving Delhi, Britain tried to act like a world giant one last time. In July 1956, Egyptian President Gamal Abdel Nasser seized the British-run Suez Canal to pay for his Aswan Dam. Prime Minister…"
+        },
+        {
+          "step": 4,
+          "title": "Ghana, Kenya and the ‘Wind of Change’ (1957–1963)",
+          "question": "How did Ghana and Kenya win independence during Africa’s wind of change?",
+          "digest": "Across Africa, freedom movements turned Suez’s shock into swift victories. In March 1957, Kwame Nkrumah led the Gold Coast to become free Ghana , the first Black African colony to win self-rule. Elsewhere, retreat…"
+        },
+        {
+          "step": 5,
+          "title": "From Empire to Commonwealth and Modern Britain (1948–1965)",
+          "question": "How did decolonisation reshape the Commonwealth and Britain itself after 1948?",
+          "digest": "Soon Nigeria in 1960, Jamaica in 1962, and dozens more colonies lowered the Union flag. Most new states joined the Commonwealth of Nations as free and equal partners. Britain turned away from ruling a quarter of the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Independence Speech): Kwame Nkrumah at the Old Polo Ground, Accra (6 March 1957)",
+          "provenance": "Speech by Prime Minister Kwame Nkrumah in Accra on 6 March 1957.",
+          "summary": "“At long last, the battle has ended! And thus, Ghana, your beloved country is free forever! ... We are going to demonstrate to the world, to the other nations, that we are prepared to lay our own foundation. Our own African personality. From now on, today, we…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Independence Speech): Jawaharlal Nehru, “Tryst with Destiny” (14–15 August 1947)",
+          "provenance": "Speech delivered by Prime Minister Jawaharlal Nehru at midnight in New Delhi, 14–15 August 1947.",
+          "summary": "“Long years ago we made a tryst with destiny, and now the time comes when we shall redeem our pledge, not wholly or in full measure, but very substantially. At the stroke of the midnight hour, when the world sleeps, India will awake to life and freedom. A…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Aerial Photograph): Burning Oil Tanks at Port Said During the Suez Invasion (November 1956)",
+          "provenance": "Official Royal Navy Fleet Air Arm aerial photograph taken over Port Said, 5 November 1956.",
+          "summary": "Source C: Royal Navy Fleet Air Arm aerial photograph of burning oil depots at Port Said, Egypt, 5 November 1956 (IWM MH 23509, Crown Copyright Expired)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Archival Photograph): Jomo Kenyatta of Kenya (c. 1966)",
+          "provenance": "Archival press photograph of President Jomo Kenyatta of Kenya.",
+          "summary": "Source D: Jomo Kenyatta, imprisoned by British authorities during the 1952–1960 Kenya Emergency before becoming independent Kenya’s first Prime Minister in 1963."
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Parliamentary Speech): Harold Macmillan, “The Wind of Change” (3 February 1960)",
+          "provenance": "Speech by UK Prime Minister Harold Macmillan in Cape Town, 3 February 1960.",
+          "summary": "“The wind of change is blowing through this continent, and whether we like it or not, this growth of national consciousness is a political fact. We must all accept it as a fact, and our national policies must take account of it.”"
+        }
+      ],
+      "vocab": [
+        "Decolonisation",
+        "Partition",
+        "Non-Violent Protest",
+        "Suez Crisis",
+        "Wind of Change",
+        "Commonwealth",
+        "Queen Victoria",
+        "Admiral Lord Nelson",
+        "Lord Dalhousie",
+        "Rani Lakshmibai of Jhansi",
+        "King Cetshwayo kaMpande",
+        "Rudyard Kipling",
+        "Cecil Rhodes",
+        "Dadabhai Naoroji",
+        "E. D. Morel",
+        "Mahatma Gandhi",
+        "Kwame Nkrumah",
+        "Jomo Kenyatta"
       ]
     }
   ]

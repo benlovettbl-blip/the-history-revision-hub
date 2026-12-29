@@ -3,16 +3,16 @@
   "voiceKey": "male_historian",
   "blocks": {
     "lesson_1_b1": {
-      "hash": "af9460c81b4d4b65",
-      "bytes": 144332,
-      "words": 67,
-      "updatedAt": "2026-12-13T19:59:36.586Z"
+      "hash": "d8267f34aeeec6e6",
+      "bytes": 177357,
+      "words": 85,
+      "updatedAt": "2026-12-28T22:16:41.886Z"
     },
     "lesson_1_b2": {
-      "hash": "d012ec4d0f64bafe",
-      "bytes": 139148,
-      "words": 71,
-      "updatedAt": "2026-12-13T19:59:37.057Z"
+      "hash": "b6fb01d8f4762e41",
+      "bytes": 146253,
+      "words": 77,
+      "updatedAt": "2026-12-28T22:16:42.174Z"
     },
     "lesson_1_b3": {
       "hash": "49a602c2fa0a3cf0",
@@ -177,10 +177,10 @@
       "updatedAt": "2026-12-13T19:59:55.116Z"
     },
     "lesson_2_b3": {
-      "hash": "82b10deeede19cba",
-      "bytes": 160652,
-      "words": 81,
-      "updatedAt": "2026-12-13T19:59:40.335Z"
+      "hash": "2b9daa30a4f2b6ff",
+      "bytes": 167949,
+      "words": 89,
+      "updatedAt": "2026-12-28T22:16:42.505Z"
     }
   }
 }

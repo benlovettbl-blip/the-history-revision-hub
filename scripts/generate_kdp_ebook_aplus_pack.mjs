@@ -109,6 +109,7 @@ const UNITS = {
     mockTag: 'MODELS + 2 × 32M MOCKS',
     mockSub: '2026+ Exam Technique, Cap-Busters, worked models & TWO Unseen Paper 2B Mocks + Self-Mark.',
     mockTableLabel: 'Grade 9 Models + 2 Unseen Papers (32m)',
+    writingPagesLabel: '12 exam writing pages',
   },
   gcse_cold_war: {
     unitId: 'gcse_cold_war',
@@ -136,6 +137,7 @@ const UNITS = {
     mockTag: 'MODELS + 2 × 32M MOCKS',
     mockSub: '2026+ Exam Technique, Cap-Busters, worked models & TWO Unseen Paper 2P Mocks + Self-Mark.',
     mockTableLabel: 'Grade 9 Models + 2 Unseen Papers (32m)',
+    writingPagesLabel: '12 exam writing pages',
   },
   cme_new: {
     unitId: 'cme_new',
@@ -163,6 +165,7 @@ const UNITS = {
     mockTag: 'MODELS + 2 × 32M MOCKS',
     mockSub: '2026+ Exam Technique, Cap-Busters, worked models & TWO Unseen Paper 2P Mocks + Self-Mark.',
     mockTableLabel: 'Grade 9 Models + 2 Unseen Papers (32m)',
+    writingPagesLabel: '12 exam writing pages',
   },
   crime_punishment: {
     unitId: 'crime_punishment',
@@ -552,7 +555,7 @@ function htmlModule2({ cfg, logoUri, loraUri, interUri, mobileColorUri }) {
 }
 
 // MODULE 3 (970x600): Inside the Kindle Edition — 4 Real Rendered Screens
-function htmlModule3({ cfg, logoUri, loraUri, interUri, ktUri, quizUri, modelUri, creditsUri }) {
+function htmlModule3({ cfg, logoUri, loraUri, interUri, ktUri, quizUri, modelUri, creditsUri, epubSizeLabel }) {
   const cards = [
     {
       img: ktUri,
@@ -651,7 +654,7 @@ function htmlModule3({ cfg, logoUri, loraUri, interUri, ktUri, quizUri, modelUri
     </div>
     <footer class="foot">
       <span>Aligned to <b>Pearson Edexcel GCSE (9&ndash;1) 2026+</b></span>
-      <span>Fast download <b>(~0.5 MB on Kindle)</b> &middot; Works on Phone, Tablet &amp; E-Ink</span>
+      <span>Fast download <b>(${esc(epubSizeLabel || 'under 1 MB on Kindle')})</b> &middot; Works on Phone, Tablet &amp; E-Ink</span>
     </footer>
   </div>
   </body></html>`;
@@ -810,7 +813,7 @@ function htmlModule4({ cfg, logoUri, loraUri, interUri, coverUri, otherCoverUri 
           </div>
         </div>
         <div class="series-note">
-          <b>Prefer writing with a pen?</b> Tap the <b>Paperback</b> tab above for our matching <b>A4 Blurt Workbook</b> with spacious 8.5&nbsp;mm lined recall pages and 8 exam writing pages!
+          <b>Prefer writing with a pen?</b> Tap the <b>Paperback</b> tab above for our matching <b>A4 Blurt Workbook</b> with spacious 8.5&nbsp;mm lined recall pages and ${esc(cfg.writingPagesLabel || '8 exam writing pages')}!
         </div>
       </div>
     </div>
@@ -846,6 +849,11 @@ async function buildUnitKindleAPlus(unitId) {
     600,
   );
 
+  const epubDir = path.join(DEFAULT_OUT_BASE, unitId, 'ebook');
+  const epubFile = fs.readdirSync(epubDir).find((f) => f.endsWith('.epub'));
+  const epubMb = epubFile ? fs.statSync(path.join(epubDir, epubFile)).size / (1024 * 1024) : null;
+  const epubSizeLabel = epubMb ? `~${epubMb.toFixed(2)} MB on Kindle` : 'under 1 MB on Kindle';
+
   const modules = [
     {
       file: '01_kindle_aplus_digital_guide_970x600.png',
@@ -857,7 +865,7 @@ async function buildUnitKindleAPlus(unitId) {
     },
     {
       file: '03_kindle_aplus_inside_screens_970x600.png',
-      html: htmlModule3({ cfg, logoUri, loraUri, interUri, ktUri, quizUri, modelUri, creditsUri }),
+      html: htmlModule3({ cfg, logoUri, loraUri, interUri, ktUri, quizUri, modelUri, creditsUri, epubSizeLabel }),
     },
     {
       file: '04_kindle_aplus_format_comparison_970x600.png',

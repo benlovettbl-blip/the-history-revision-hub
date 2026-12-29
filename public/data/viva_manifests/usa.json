@@ -135,7 +135,7 @@
         {
           "id": "ep_2",
           "tariff": "12 marks",
-          "prompt": "2. Explain why the Supreme Court decision in Brown v. Board of Education (1954) was a turning point in the struggle for civil rights. [12 marks]",
+          "prompt": "2. Explain why the Supreme Court ruling in the Brown v. Topeka case (1954) was a turning point in the struggle for civil rights. [12 marks]",
           "stimulus": [
             "The legal doctrine of 'separate but equal'",
             "The role of the NAACP and Thurgood Marshall"
@@ -207,15 +207,15 @@
         },
         {
           "letter": "D",
-          "title": "Source D: Elizabeth Eckford Braving Screaming Segregationist Crowds Outside Little Rock Central High School (4 September 1957)",
-          "provenance": "Will Counts photograph for Arkansas Democrat, Pulitzer Prize Nominated",
-          "summary": "Fifteen-year-old Elizabeth Eckford walking stoically clutching her notebook while jeered by Hazel Bryan and a hostile segregationist crowd outside Little Rock Central High School on 4 September 1957, photographed by Will Counts for the Arkansas Democrat."
+          "title": "Source D: 101st Airborne Division Paratroopers Escorting the Little Rock Nine to Central High School (September 1957)",
+          "provenance": "U.S. Army Official Photograph (Operation Arkansas, September 1957, PD-USGov / CC BY 2.0).",
+          "summary": "Helmeted soldiers of the U.S. Army 101st Airborne Division escorting Little Rock Nine students from an official army station wagon outside Central High School, September 1957 (U.S. Army / Public Domain)."
         },
         {
           "letter": "E",
-          "title": "Source E: Armed Soldiers of the 101st Airborne Division Escorting the 'Little Rock Nine' into Central High School (25 September 1957)",
-          "provenance": "Associated Press Wirephoto Archive, Washington D.C.",
-          "summary": "Armed federal paratroopers of the 101st Airborne Division escorting the 'Little Rock Nine' into Central High School (25 September 1957) following President Eisenhower's federal intervention."
+          "title": "Source E: President Dwight D. Eisenhower Delivering His Nationally Broadcast Address on Little Rock (24 September 1957)",
+          "provenance": "Dwight D. Eisenhower Presidential Library / National Archives (NARA, Public Domain)",
+          "summary": "President Dwight D. Eisenhower speaking from the White House on 24 September 1957 to explain Executive Order 10730—federalising the Arkansas National Guard and dispatching 1,000 paratroopers of the 101st Airborne Division to Little Rock (National Archives,…"
         }
       ],
       "vocab": [
@@ -313,9 +313,9 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Montgomery Police Department Arrest Docket Sheet for Rosa Parks (1 December 1955)",
-          "provenance": "Montgomery Municipal Court Archives, Alabama Department of Archives and History",
-          "summary": "Official arrest docket sheet from the Montgomery Police Department recording the arrest of Rosa Parks (1 December 1955) for refusing to surrender her seat on a municipal bus to a white passenger."
+          "title": "Source A: Montgomery Police Department Arrest Report for Rosa Parks (1 December 1955)",
+          "provenance": "City of Montgomery Police Department Report, RG 21, National Archives (Public Domain)",
+          "summary": "Official Montgomery Police Department report (Warrant #14254, 1 December 1955) filed by Officers F. B. Day and D. W. Mixon after driver J. F. Blake reported Rosa Parks for refusing to vacate her bus seat in violation of Chapter 6, Section 11 of the Montgomery…"
         },
         {
           "letter": "B",
@@ -380,7 +380,7 @@
         {
           "id": "ep_6",
           "tariff": "16 marks (+4 SPaG)",
-          "prompt": "Question 3(d): How far do you agree with Interpretation 2 about the reasons why opposition to civil rights slowed progress in the Deep South in the years 1954–59? Explain your answer, using both interpretations and your knowledge of the historical context.…",
+          "prompt": "Question 3(d): How far do you agree with Interpretation 2 about the reasons why opposition to civil rights slowed progress in the South in the years 1954–59? Explain your answer, using both interpretations and your knowledge of the historical context. [16…",
           "stimulus": [
             "[object Object]",
             "[object Object]"
@@ -389,7 +389,7 @@
         {
           "id": "ep_2",
           "tariff": "12 marks",
-          "prompt": "2. Explain why white segregationists mounted 'Massive Resistance' across the South between 1954 and 1960. [12 marks]",
+          "prompt": "2. Explain why opposition to desegregation in the South slowed progress between 1954 and 1960. [12 marks]",
           "stimulus": [
             "White Citizens' Councils and economic intimidation",
             "The 'Dixiecrats' and the Southern Manifesto"
@@ -398,7 +398,7 @@
         {
           "id": "ep_3",
           "tariff": "8 marks",
-          "prompt": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons why opposition to civil rights slowed progress in the Deep South in the years 1954–59? Explain your answer, using Sources B and C and your knowledge of the…",
+          "prompt": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the reasons why opposition to civil rights slowed progress in the South in the years 1954–59? Explain your answer, using Sources B and C and your knowledge of the…",
           "stimulus": []
         }
       ],
@@ -438,8 +438,8 @@
         {
           "letter": "A",
           "title": "Source A: Archival Photograph of Segregationist Protesters Rallying at the Arkansas State Capitol in Little Rock (1959)",
-          "provenance": "Special Collections, Mitchell Memorial Library, Mississippi State University",
-          "summary": "Segregationist demonstrators holding American flags and placards declaring 'Race Mixing is Communism' and 'Stop the Race Mixing March of the Antichrist' on the steps of the Arkansas State Capitol in Little Rock (1959)."
+          "provenance": "John T. Bledsoe photograph, Library of Congress (LC-U9-2908-15, Public Domain)",
+          "summary": "Segregationist demonstrators holding American flags and placards declaring \"Race Mixing is Communism\" and \"Stop the Race Mixing March of the Antichrist\" on the steps of the Arkansas State Capitol in Little Rock (20 August 1959, Library of Congress)."
         },
         {
           "letter": "B",
@@ -461,9 +461,9 @@
         },
         {
           "letter": "E",
-          "title": "Source E: Map Documenting African American Voter Registration Percentages by County Across the Deep South (1958)",
-          "provenance": "Southern Regional Council Research Series, Atlanta, Georgia",
-          "summary": "Research map published by the Southern Regional Council (1958) documenting county-by-county African American voter registration percentages across the Deep South, highlighting widespread disenfranchisement."
+          "title": "Source E: GIS Map of African American Voter Registration Across the 11 Former Confederate States (1956–58 SRC Data)",
+          "provenance": "Southern Regional Council (1956–58) & 1959 U.S. Commission on Civil Rights Data; GIS Cartography by HistoryStep",
+          "summary": "Deterministic d3-geo historical choropleth built from 1956–58 Southern Regional Council and 1959 U.S. Commission on Civil Rights surveys showing Black voter registration stalled at ~25% region-wide (~4–5% in Mississippi; ~10–14% in Alabama) despite ~60% white…"
         }
       ],
       "vocab": [
@@ -504,7 +504,7 @@
         {
           "id": "ep_2",
           "tariff": "12 marks",
-          "prompt": "2. Explain why peaceful direct action (sit-ins and Freedom Rides) succeeded in desegregating public facilities between 1960 and 1961. [12 marks]",
+          "prompt": "2. Explain why the sit-in movement and the Freedom Riders succeeded in challenging segregation between 1960 and 1961. [12 marks]",
           "stimulus": [
             "The Greensboro sit-ins and the Student Nonviolent Coordinating Committee (SNCC)",
             "The Freedom Rides and the Interstate Commerce Commission (ICC)"
@@ -558,8 +558,8 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Students Enduring Food, Drink, and Physical Abuse During a Non-Violent Lunch Counter Sit-In (1960)",
-          "provenance": "Associated Press Archive, Newsfilm and Still Photography Collection",
+          "title": "Source A: Three Black College Students Sitting Calmly at a Segregated Woolworth Lunch Counter in Durham, North Carolina (10 February 1960)",
+          "provenance": "News & Observer / State Archives of North Carolina (Public Domain / CC0)",
           "summary": "Student demonstrators seated calmly with study books at a segregated F. W. Woolworth lunch counter in Durham, North Carolina on 10 February 1960—nine days after the Greensboro Four sparked the southern sit-in wave (State Archives of North Carolina)."
         },
         {
@@ -571,7 +571,7 @@
         {
           "letter": "C",
           "title": "Source C: Firebombed and Gutted Greyhound Bus Carrying Interracial Freedom Riders Outside Anniston, Alabama (14 May 1961)",
-          "provenance": "Joe Postiglione photograph for The Anniston Star / Time Life Pictures",
+          "provenance": "U.S. National Park Service / Archival Photograph (14 May 1961, CC0 1.0 Public Domain).",
           "summary": "Front page of The Birmingham News (15 May 1961), documenting the Ku Klux Klan firebombing of the Freedom Riders’ Greyhound bus outside Anniston alongside Mother’s Day mob beatings and Attorney General Robert F. Kennedy’s federal intervention."
         },
         {
@@ -661,7 +661,7 @@
           "step": 3,
           "title": "Passage of the Civil Rights Act of 1964",
           "question": "How did the Civil Rights Act of 1964 outlaw Jim Crow segregation?",
-          "digest": "After John F. Kennedy was assassinated in Dallas in November 1963, President Lyndon B. Johnson urged lawmakers to pass the stalled civil rights bill in Kennedy's memory. Backed by civil rights lobbyists and moderate…"
+          "digest": "After John F. Kennedy’s November 1963 Dallas assassination, Lyndon B. Johnson broke a 54-day Senate filibuster to sign the Civil Rights Act (1964) on 2 July 1964. The law outlawed Southern Jim Crow segregation in…"
         },
         {
           "step": 4,
@@ -697,8 +697,8 @@
         },
         {
           "letter": "D",
-          "title": "Source D: Alabama State Troopers Attacking Peaceful Marchers with Tear Gas and Nightsticks on the Edmund Pettus Bridge (7 March 1965)",
-          "provenance": "Spider Martin photograph / Birmingham Civil Rights Institute Archive",
+          "title": "Source D: Alabama State Troopers Confronting Peaceful Marchers at the Edmund Pettus Bridge Moments Before \"Bloody Sunday\" (7 March 1965)",
+          "provenance": "U.S. Department of Justice / Federal Bureau of Investigation (7 March 1965, PD-USGov).",
           "summary": "Helmeted Alabama State Troopers blocking U.S. Highway 80 as peaceful voting-rights marchers cross the Edmund Pettus Bridge in Selma moments before the \"Bloody Sunday\" tear-gas and nightstick assault (7 March 1965, U.S. Department of Justice)."
         },
         {
@@ -761,7 +761,7 @@
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "1. Give two things you can infer from Source A about the Black Power salute at the 1968 Mexico City Olympic Games. [4 marks]",
+          "prompt": "1. Give two things you can infer from Source A about Black Power at the 1968 Mexico Olympics. [4 marks]",
           "stimulus": []
         }
       ],
@@ -818,9 +818,9 @@
         },
         {
           "letter": "D",
-          "title": "Source D: Tommie Smith and John Carlos Giving the Black Power Salute on the Olympic Medal Podium in Mexico City (16 October 1968)",
-          "provenance": "John Dominis photograph for Life Magazine / International Olympic Committee Archive",
-          "summary": "Olympic medalists Tommie Smith (centre) and John Carlos (right), standing beside Australian silver medalist Peter Norman (left), bow their heads and raise black-gloved fists during \"The Star-Spangled Banner\" at the Mexico City Olympic Games (16 October 1968)."
+          "title": "Source D: San José State University Memorial Plaque Commemorating Tommie Smith and John Carlos’s 1968 Olympic Protest",
+          "provenance": "San José State University Victory Salute Commemorative Plaque (2005; photograph CC0 1.0 Public Domain).",
+          "summary": "Bronze commemorative plaque at San José State University honouring alumni Tommie Smith and John Carlos for standing for \"Justice, Dignity, Equality and Peace\" on the 1968 Mexico City Olympic podium (CC0 1.0 Public Domain)."
         },
         {
           "letter": "E",
@@ -950,7 +950,7 @@
           "letter": "E",
           "title": "Source E: 'Resurrection City' Shanty Town Established by the Poor People's Campaign on the National Mall in Washington D.C. (May 1968)",
           "provenance": "Library of Congress, Prints and Photographs Division",
-          "summary": "Aerial view of 'Resurrection City', the encampment of wooden shanties built on the National Mall in Washington D.C. by the Poor People's Campaign in May 1968 following Dr. Martin Luther King Jr.'s assassination."
+          "summary": "Ground-level photograph of 'Resurrection City', the encampment of wooden shanties built on the National Mall in Washington D.C. by the Poor People's Campaign in May 1968 following Dr. Martin Luther King Jr.'s assassination."
         }
       ],
       "vocab": [
@@ -991,7 +991,7 @@
         {
           "id": "ep_2",
           "tariff": "12 marks",
-          "prompt": "2. Explain why the United States became increasingly involved in Vietnam between 1954 and 1963. [12 marks]",
+          "prompt": "2. Explain why the USA became increasingly involved in Vietnam between 1954 and 1963. [12 marks]",
           "stimulus": [
             "The Domino Theory and the Cold War containment policy",
             "US support for Ngo Dinh Diem and the growth of the Vietcong"
@@ -1000,13 +1000,13 @@
         {
           "id": "ep_3",
           "tariff": "8 marks",
-          "prompt": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into why the United States struggled to stabilise South Vietnam under Ngo Dinh Diem in the years 1954–63? Explain your answer, using Sources B and C and your knowledge of the…",
+          "prompt": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into why the USA struggled to support South Vietnam under Diem in the years 1954–63? Explain your answer, using Sources B and C and your knowledge of the historical context.…",
           "stimulus": []
         },
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "1. Give two things you can infer from Source A about American geopolitical fears regarding the spread of communism in Southeast Asia (1954). [4 marks]",
+          "prompt": "1. Give two things you can infer from Source A about American fears regarding the spread of communism in Vietnam (1954). [4 marks]",
           "stimulus": []
         }
       ],
@@ -1033,7 +1033,7 @@
           "step": 4,
           "title": "Failure of the Strategic Hamlet Program & The Buddhist Crisis",
           "question": "Why did Strategic Hamlets and the 1963 Buddhist Crisis ruin Diem’s support?",
-          "digest": "Under President John F. Kennedy, American military advisers in South Vietnam climbed from nine hundred to over sixteen thousand. In 1962, Washington and Diem launched the Strategic Hamlet Program to isolate rural…"
+          "digest": "Under President John F. Kennedy, American military advisers climbed from nine hundred to over sixteen thousand after late 1961 brought US helicopters and transport aircraft to support South Vietnamese troops. In 1962,…"
         },
         {
           "step": 5,
@@ -1057,9 +1057,9 @@
         },
         {
           "letter": "C",
-          "title": "Source C: Self-Immolation of Buddhist Monk Thich Quang Duc in Protest Against the Diem Regime in Saigon (11 June 1963)",
-          "provenance": "Malcolm Browne photograph for Associated Press, World Press Photo of the Year",
-          "summary": "Pulitzer Prize-winning photograph by Malcolm Browne showing Buddhist monk Thich Quang Duc performing ritual self-immolation in central Saigon (11 June 1963) to protest President Ngo Dinh Diem's regime."
+          "title": "Source C: U.S. Army H-21 Shawnee Helicopter Operating Over South Vietnamese Rice Paddies (1963)",
+          "provenance": "U.S. Army Official Photograph, South Vietnam, 1963 (Public Domain — 17 U.S.C. § 105, PD-USGov).",
+          "summary": "A U.S. Army H-21C Shawnee helicopter flying low over South Vietnamese rice paddies in 1963 (U.S. Army Official Photograph, PD-USGov). By autumn 1963 over 16,000 American military advisers were supporting President Diem’s failing regime even as the Buddhist…"
         },
         {
           "letter": "D",
@@ -1121,13 +1121,13 @@
         {
           "id": "ep_3",
           "tariff": "8 marks",
-          "prompt": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how the Gulf of Tonkin incident led to the escalation of US involvement in Vietnam in August 1964? Explain your answer, using Sources B and C and your knowledge of the…",
+          "prompt": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how the Gulf of Tonkin incident led to the escalation of US involvement in Vietnam in 1964? Explain your answer, using Sources B and C and your knowledge of the…",
           "stimulus": []
         },
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "1. Give two things you can infer from Source A about the deployment of US Marines to Vietnam in March 1965. [4 marks]",
+          "prompt": "1. Give two things you can infer from Source A about the escalation of US involvement in Vietnam in 1965. [4 marks]",
           "stimulus": []
         }
       ],
@@ -1190,9 +1190,9 @@
         },
         {
           "letter": "E",
-          "title": "Source E: United States Marines of the 9th Marine Expeditionary Brigade Wading Ashore at Red Beach, Da Nang (8 March 1965)",
-          "provenance": "Larry Burrows photograph for Life Magazine / US Marine Corps Historical Center",
-          "summary": "Combat troops of the 9th Marine Expeditionary Brigade wading ashore at Red Beach, Da Nang (8 March 1965), marking the first deployment of American ground combat units in the Vietnam War."
+          "title": "Source E: United States Marines of the 9th Marine Expeditionary Brigade Advancing Across the Beach at Da Nang (March 1965)",
+          "provenance": "United States Marine Corps Official Photograph (Public Domain)",
+          "summary": "Combat troops of the 9th Marine Expeditionary Brigade advancing up the sandy beach at Da Nang (March 1965, US Marine Corps), marking the first deployment of American ground combat units in the Vietnam War."
         }
       ],
       "vocab": [
@@ -1290,9 +1290,9 @@
       "sources": [
         {
           "letter": "A",
-          "title": "Source A: Cutaway Technical Diagram of the Multi-Level Vietcong Underground Tunnel System at Cu Chi (c. 1968)",
-          "provenance": "MACV Combined Intelligence Center, Exploitation of Enemy Facilities Section",
-          "summary": "Cutaway engineering schematic detailing the complex, multi-level underground tunnel complex constructed by the Vietcong at Cu Chi, including sleeping quarters, field hospitals, and booby-trapped trapdoors."
+          "title": "Source A: U.S. Army \"Tunnel Rats\" Preparing Demolition Charges at a Vietcong Tunnel Shaft (1967)",
+          "provenance": "U.S. Army Signal Corps / U.S. National Archives (Public Domain)",
+          "summary": "U.S. Army Signal Corps photograph showing infantry engineers (\"Tunnel Rats\") emerging from a narrow Vietcong tunnel shaft with C-4 plastic explosive satchels and detonating cord in South Vietnam (1967, National Archives)."
         },
         {
           "letter": "B",
@@ -1302,9 +1302,9 @@
         },
         {
           "letter": "C",
-          "title": "Source C: Vietcong Porters Pushing Bicycles Heavily Laden with Weapons and Artillery Shells along the Ho Chi Minh Trail (c. 1967)",
+          "title": "Source C: Vietnamese Porters Pushing Pack-Bicycles Laden with Heavy Supply Crates and Sacks (c. 1967)",
           "provenance": "Vietnam News Agency (VNA) Historical Archives, Hanoi",
-          "summary": "Communist porters pushing reinforced bicycles laden with weapons, ammunition, and rations along the jungle paths of the Ho Chi Minh Trail (c. 1967)."
+          "summary": "Vietnamese porters pushing heavy supply crates and sacks mounted on modified push-bicycles along a rural road feeding the southern supply network (c. 1967)."
         },
         {
           "letter": "D",
@@ -1366,7 +1366,7 @@
         {
           "id": "ep_2",
           "tariff": "12 marks",
-          "prompt": "2. Explain why the Tet Offensive of January 1968 was a decisive turning point in the Vietnam War. [12 marks]",
+          "prompt": "2. Explain why the Tet Offensive (1968) was a decisive turning point in the Vietnam War. [12 marks]",
           "stimulus": [
             "The military outcome for the Vietcong and US forces",
             "The 'credibility gap' and Walter Cronkite's television report"
@@ -1390,7 +1390,7 @@
           "step": 2,
           "title": "Walter Cronkite Verdict & The Credibility Gap",
           "question": "How did Walter Cronkite’s broadcast widen the domestic Credibility Gap?",
-          "digest": "Militarily, the Tet Offensive cost communist forces nearly fifty thousand dead and failed to spark a popular urban uprising. Across America, however, nightly television scenes of desperate city combat widened the…"
+          "digest": "Militarily, the Tet Offensive cost communist forces nearly fifty thousand dead and sparked no urban uprising. Yet fierce sieges at Khe Sanh and Hue, plus General Westmoreland's request for 206,000 extra troops, shocked…"
         },
         {
           "step": 3,
@@ -1432,9 +1432,9 @@
         },
         {
           "letter": "D",
-          "title": "Source D: South Vietnamese ARVN Troops Clinging to Helicopter Skids in Chaotic Retreat from Laos During Operation Lam Son 719 (March 1971)",
-          "provenance": "Larry Burrows / Associated Press Archive",
-          "summary": "South Vietnamese ARVN soldiers desperately clinging to the landing skids of an overloaded US evacuation helicopter during the disastrous retreat from Laos during Operation Lam Son 719 (March 1971)."
+          "title": "Source D: South Vietnamese (ARVN) 1st Armored Brigade Column on Route 9 in Laos During Operation Lam Son 719 (1971)",
+          "provenance": "U.S. Department of the Army / National Archives (Public Domain)",
+          "summary": "Armored Cavalry Assault Vehicles (ACAVs) and troops of the South Vietnamese (ARVN) 1st Armored Brigade along Route 9 in Laos during Operation Lam Son 719 (1971, U.S. Department of the Army, Public Domain)."
         },
         {
           "letter": "E",
@@ -1490,7 +1490,7 @@
         {
           "id": "ep_2",
           "tariff": "12 marks",
-          "prompt": "2. Explain why public opposition to the Vietnam War intensified in the United States between 1968 and 1971. [12 marks]",
+          "prompt": "2. Explain why public opposition to the Vietnam War intensified in the USA between 1968 and 1971. [12 marks]",
           "stimulus": [
             "Revelations of the My Lai massacre (November 1969)",
             "The Kent State University shootings (May 1970)"
@@ -1514,7 +1514,7 @@
           "step": 2,
           "title": "The Draft System & Class Inequity",
           "question": "Why did college deferments in the Selective Service draft spark protests?",
-          "digest": "Bitter public anger centred on the draft system, which conscripted over two million young American men through local Selective Service boards between 1964 and 1973. Wealthy and middle-class white students routinely…"
+          "digest": "Bitter public anger centred on the draft system, which conscripted over two million young men through Selective Service boards between 1964 and 1973. Wealthy white students escaped combat through college student…"
         },
         {
           "step": 3,
@@ -1545,7 +1545,7 @@
         {
           "letter": "B",
           "title": "Source B: US Army Combat Photographer Ronald L. Haeberle's Photograph of Soldiers Burning Dwellings in My Lai (16 March 1968)",
-          "provenance": "Congressional Record, 91st Congress, 1st Session, Washington D.C.",
+          "provenance": "SP4 Ronald L. Haeberle / U.S. Army Official Photograph (Public Domain)",
           "summary": "US Army combat photographer Ronald L. Haeberle's photograph documenting American infantrymen setting fire to thatched civilian dwellings in My Lai village (16 March 1968)."
         },
         {
@@ -1556,9 +1556,9 @@
         },
         {
           "letter": "D",
-          "title": "Source D: Ohio National Guardsmen Advancing with Fixed Bayonets Toward Unarmed Demonstrators at Kent State University (4 May 1970)",
-          "provenance": "John Filo photograph / Valley Daily News (Pulitzer Prize Winner 1971)",
-          "summary": "Armed Ohio National Guardsmen with fixed bayonets advancing toward unarmed student demonstrators on the campus of Kent State University moments before opening fire (4 May 1970)."
+          "title": "Source D: Ohio National Guardsmen Dispersing Student Demonstrators with Tear Gas on Kent State Commons (4 May 1970)",
+          "provenance": "Kent State University Shootings Photographic Archive (4 May 1970)",
+          "summary": "Wide-angle archival photograph across Kent State University Commons showing student protesters scattering through clouds of arcing tear gas while Ohio National Guardsmen form a line across the distant lawn (4 May 1970)."
         },
         {
           "letter": "E",
@@ -1605,7 +1605,7 @@
         {
           "id": "ep_2",
           "tariff": "12 marks",
-          "prompt": "2. Explain why President Richard Nixon introduced the policy of 'Vietnamisation' in 1969. [12 marks]",
+          "prompt": "2. Explain why President Nixon introduced the policy of ‘Vietnamisation’ in 1969. [12 marks]",
           "stimulus": [
             "Domestic anti-war protests and the 'Silent Majority'",
             "The aim of achieving 'peace with honour'"
@@ -1620,7 +1620,7 @@
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "1. Give two things you can infer from Source A about President Nixon's televised 'Silent Majority' address (November 1969). [4 marks]",
+          "prompt": "1. Give two things you can infer from Source A about President Nixon’s appeal to the ‘silent majority’ (1969). [4 marks]",
           "stimulus": []
         }
       ],
@@ -1665,14 +1665,14 @@
         },
         {
           "letter": "B",
-          "title": "Source B: Construction Workers in Hard Hats Clashing with Anti-War Student Protesters at Federal Hall in New York City (8 May 1970)",
-          "provenance": "Don Hogan Charles photograph / The New York Times Archive",
-          "summary": "Blue-collar construction and industrial workers wearing hard hats rallying enthusiastically to greet President Richard Nixon (National Archives): in May 1970, New York hard-hat workers clashed violently with anti-war student demonstrators near Wall Street and…"
+          "title": "Source B: President Richard Nixon Greeting Hard-Hatted Construction Workers (1970, National Archives)",
+          "provenance": "White House Photo Office / U.S. National Archives (NARA, Public Domain)",
+          "summary": "President Richard Nixon smiling and reaching up to shake hands with hard-hatted construction and industrial workers cheering from steel scaffolding (White House Photo Office / National Archives, Public Domain)."
         },
         {
           "letter": "C",
           "title": "Source C: Archival Photograph of Construction Union Hard Hats on the White House Cabinet Table Following the Hard Hat Riots (26 May 1970)",
-          "provenance": "New York Daily News Editorial Board, May 1970",
+          "provenance": "White House Photo Office / Library of Congress (26 May 1970, Public Domain)",
           "summary": "Construction union hard hats—topped with an American flag and emblazoned \"NIXON\"—displayed down the White House Cabinet Room table following President Nixon’s 26 May 1970 meeting with New York Building and Construction Trades Council president Peter J.…"
         },
         {
@@ -1726,7 +1726,7 @@
         {
           "id": "ep_2",
           "tariff": "12 marks",
-          "prompt": "2. Explain why the Paris Peace Accords were signed in January 1973. [12 marks]",
+          "prompt": "2. Explain why the Paris Peace Agreement was signed in 1973. [12 marks]",
           "stimulus": [
             "The 'Christmas Bombings' (Operation Linebacker II, December 1972)",
             "The diplomatic rapprochement between the US, China, and the Soviet Union"
@@ -1735,13 +1735,13 @@
         {
           "id": "ep_3",
           "tariff": "8 marks",
-          "prompt": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how the United States withdrew from Vietnam under the Paris Peace Accords in 1973? Explain your answer, using Sources B and C and your knowledge of the historical…",
+          "prompt": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into how the USA withdrew from Vietnam under the Paris Peace Agreement (1973)? Explain your answer, using Sources B and C and your knowledge of the historical context. [8…",
           "stimulus": []
         },
         {
           "id": "ep_1",
           "tariff": "4 marks",
-          "prompt": "1. Give two things you can infer from Source A about the signing of the Paris Peace Accords in January 1973. [4 marks]",
+          "prompt": "1. Give two things you can infer from Source A about the signing of the Paris Peace Agreement (1973). [4 marks]",
           "stimulus": []
         }
       ],
@@ -1847,7 +1847,7 @@
         {
           "id": "ep_6",
           "tariff": "16 marks (+4 SPaG)",
-          "prompt": "Question 3(d): How far do you agree with Interpretation 2 about the main reasons why the United States failed to win the war in Vietnam? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
+          "prompt": "Question 3(d): How far do you agree with Interpretation 2 about the main reasons why the USA failed to win the war in Vietnam? Explain your answer, using both interpretations and your knowledge of the historical context. [16 marks + 4 SPaG]",
           "stimulus": [
             "[object Object]",
             "[object Object]"
@@ -1865,7 +1865,7 @@
         {
           "id": "ep_3",
           "tariff": "8 marks",
-          "prompt": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the main reasons why the United States failed to win the war in Vietnam? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+          "prompt": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the main reasons why the USA failed to win the war in Vietnam? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
           "stimulus": []
         }
       ],
@@ -1910,9 +1910,9 @@
         },
         {
           "letter": "B",
-          "title": "Source B: Communist Transport Column of Camouflaged Carts and Bicycles Traversing the Mountainous Spine of the Truong Son (Ho Chi Minh…",
-          "provenance": "Museum of the Vietnamese Revolution, Hanoi",
-          "summary": "Archival photograph of a camouflaged North Vietnamese transport column using carts and bicycles to haul artillery shells across the rugged Truong Son mountains along the Ho Chi Minh Trail (c. 1968)."
+          "title": "Source B: Porters Hauling Heavy Supply Crates Up Steep Mountain Ladders Along the Truong Son (Ho Chi Minh Trail)",
+          "provenance": "Captured PAVN/NLF Photograph via Wikimedia Commons (Public Domain)",
+          "summary": "Captured wartime photograph showing North Vietnamese and NLF porters carrying heavy wooden supply crates up steep pole ladders built into the dense jungle slopes of the Truong Son mountains along the Ho Chi Minh Trail (Public Domain)."
         },
         {
           "letter": "C",
@@ -1928,8 +1928,8 @@
         },
         {
           "letter": "E",
-          "title": "Source E: From an Analysis by Military Historian George C. Herring in 'America's Longest War' (1979)",
-          "provenance": "George C. Herring, America's Longest War: The United States and Vietnam, 1950–1975 (1979)",
+          "title": "Source E: Modern Historical Assessment of US Defeat in Vietnam",
+          "provenance": "From a modern political and military history of the Vietnam War.",
           "summary": "The United States intervened in Vietnam to contain communist expansion, but it fundamentally misperceived the nature of the conflict. Washington viewed the struggle through the rigid ideological lens of the global Cold War, failing to recognize that…"
         }
       ],

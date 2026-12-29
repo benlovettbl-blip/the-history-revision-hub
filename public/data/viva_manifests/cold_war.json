@@ -12,15 +12,9 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "cold_war_l1_consequence_atomic_bomb",
-          "tariff": "Short Explanation • One Consequence (1 PEEL Paragraph • 5…",
-          "prompt": "Explain one consequence of the American development of the atomic bomb for superpower relations in 1945.",
-          "stimulus": []
-        },
-        {
-          "id": "cold_war_l1_two_features_ideology",
-          "tariff": "Short Historical Focus • Two Key Features (2–4 Sentences •…",
-          "prompt": "Describe two features of the ideological differences between the USA and the USSR in 1945.",
+          "id": "cold_war_l1_causal_origins_1945",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Analytical…",
+          "prompt": "Explain why rival ideologies and the 1945 nuclear monopoly turned the USA and USSR into bitter enemies.",
           "stimulus": []
         }
       ],
@@ -29,63 +23,63 @@
           "step": 1,
           "title": "The 1917 Revolution, Intervention & Rival Economies (1917–1924)",
           "question": "Why were US capitalism and Soviet command socialism incompatible?",
-          "digest": "Mistrust between Moscow and the West began decades before 1945, straight after Russia’s Bolshevik Revolution of 1917 brought Vladimir Lenin’s communists to power. In 1918, Britain, France, and America sent troops to…"
+          "digest": "British, French, and US warships landed troops on icy Russian docks in 1918 to fight Vladimir Lenin’s Red Army. Backing White foes right after Russia’s 1917 Bolshevik Revolution wrecked early trust. Victory over Hitler…"
         },
         {
           "step": 2,
           "title": "Political Systems: Multi-Party Democracy vs Bolshevik Dictatorship",
           "question": "How did Soviet one-party rule clash with Western liberal democracy?",
-          "digest": "Inside Soviet voting halls, citizens received a single ballot paper listing only approved candidates while secret police watched closely. By contrast, the United States was a constitutional liberal democracy with free…"
+          "digest": "Inside Soviet polling halls, voters dropped a single slip with one chosen name while state police watched the door. Led alone by the CPSU, the USSR ran a strict one-party state that banned all rival groups. Lenin…"
         },
         {
           "step": 3,
           "title": "Munich Appeasement and the 1939 Nazi-Soviet Pact (1938–1939)",
           "question": "Why did Munich appeasement and the 1939 Nazi-Soviet Pact breed mistrust?",
-          "digest": "Pre-war diplomacy poisoned trust further during the late 1930s. In September 1938, Britain and France signed the Munich Agreement handing border regions of Czechoslovakia to Adolf Hitler without inviting Soviet dictator…"
+          "digest": "Pre-war talks crushed whatever trust had lasted through the 1920s. In September 1938, Britain and France signed the Munich Agreement , handing land in Czechoslovakia to Adolf Hitler without asking Joseph Stalin. That…"
         },
         {
           "step": 4,
           "title": "The Nuclear Monopoly and the Emerging Balance of Terror",
           "question": "How did America’s 1945 nuclear monopoly trigger a superpower arms race?",
-          "digest": "Before dawn on 16 July 1945 in the New Mexico desert, American scientists detonated the world’s first atomic test at Alamogordo. Weeks later in August 1945, US President Harry S. Truman dropped atomic bombs on the…"
+          "digest": "Dawn broke like a second sun at Alamogordo in New Mexico on 16 July 1945 as US teams tested an atomic bomb. Weeks later, US President Harry S. Truman bombed Hiroshima and Nagasaki , killing over 150,000 people and…"
         },
         {
           "step": 5,
           "title": "Geopolitical Vacuum in a Ruined Europe",
           "question": "Why did Europe’s 1945 power vacuum turn wartime allies into rivals?",
-          "digest": "By late 1945, bombed-out cities and exhausted European empires left a huge political power vacuum across Central Europe. Meeting along the River Elbe in Germany, American and Soviet soldiers shook hands, yet their…"
+          "digest": "Along Germany’s River Elbe in April 1945, US and Soviet troops shook hands amid rubble, yet their generals watched each other grimly. Broken towns and drained empires left a huge power vacuum across central Europe.…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A (Archival Document & Address): Joseph Stalin’s Bolshoi Theatre Election Speech (9 February 1946)",
-          "provenance": "Delivered in person by Soviet Premier Joseph Stalin at the Bolshoi Theatre, Moscow, on 9 February 1946; broadcast…",
-          "summary": "It would be wrong to think that the Second World War broke out accidentally, or as a result of the blunders of one or another statesman... In reality, the war broke out as the inevitable result of the development of world economic and political forces on the…"
-        },
-        {
-          "letter": "B",
-          "title": "Source B (Ideological Foundational Plate): Vladimir Lenin on Democratic Centralism and the Vanguard Party (1920)",
+          "title": "Source A (Ideological Foundational Plate): Vladimir Lenin on Democratic Centralism and the Vanguard Party (1920)",
           "provenance": "Written in hiding by Vladimir Lenin in August–September 1917 on the eve of the Bolshevik October Revolution; compulsory…",
           "summary": "The state is an organ of class rule, an organ for the oppression of one class by another... The replacement of the bourgeois state by the proletarian state is impossible without a violent revolution. The overthrow of bourgeois rule can be accomplished only by…"
         },
         {
+          "letter": "B",
+          "title": "Source B (Ideological Propaganda Plate): Supreme Soviet Election Appeal to Industrial Workers (February 1946)",
+          "provenance": "Published by the State Publishing House for Political Literature (Gospolitizdat), Moscow, February 1946; plastered on…",
+          "summary": "COMRADES WORKERS, PEASANTS, AND RED ARMY SOLDIERS! In the capitalist countries, peace brings the return of the bosses, the return of unemployment, bread queues, and rent increases! Millions of workers in America and Britain live in fear of tomorrow! In the…"
+        },
+        {
           "letter": "C",
-          "title": "Source C (Political Satire & Archival Metaphor): David Low, 'Someone is Watching' (Evening Standard, March 1946)",
-          "provenance": "Drawn by New Zealand-born political cartoonist David Low and published in the London Evening Standard in March 1946,…",
-          "summary": "[Visual Description & Cartoon Analysis]: The famous political cartoon by David Low depicts an enormous, impenetrable iron wall bolted down onto the European landscape. Above the wall, giant barbed wire barriers stretch across the border. A small, anxious…"
+          "title": "Source C (Archival Document & Address): Joseph Stalin’s Bolshoi Theatre Election Speech (9 February 1946)",
+          "provenance": "Delivered in person by Soviet Premier Joseph Stalin at the Bolshoi Theatre, Moscow, on 9 February 1946; broadcast…",
+          "summary": "It would be wrong to think that the Second World War broke out accidentally, or as a result of the blunders of one or another statesman... In reality, the war broke out as the inevitable result of the development of world economic and political forces on the…"
         },
         {
           "letter": "D",
-          "title": "Source D (Diplomatic Intelligence Plate): George Kennan and the Moscow Embassy \"Long Telegram\" (22 February 1946)",
-          "provenance": "Drafted by George F. Kennan, Chargé d'Affaires at the US Embassy in Moscow, and telegraphed in top-secret cipher to…",
-          "summary": "Soviet power, unlike that of Hitlerite Germany, is neither schematic nor adventuristic. It does not work by fixed plans. It does not take unnecessary risks. Impervious to logic of reason, and it is highly sensitive to logic of force. For this reason it can…"
+          "title": "Source D (Archival Photograph): President Truman and Winston Churchill En Route to Fulton, Missouri (4 March 1946)",
+          "provenance": "Official US Federal Government photograph taken by Abbie Rowe (National Park Service), March 1946, as President Truman…",
+          "summary": "Official US government photograph taken from the platform of the Baltimore & Ohio presidential special train carrying President Harry S. Truman and former British Prime Minister Winston Churchill to Westminster College, Fulton, Missouri, where Churchill…"
         },
         {
           "letter": "E",
-          "title": "Source E (Ideological Propaganda Plate): Supreme Soviet Election Appeal to Industrial Workers (February 1946)",
-          "provenance": "Published by the State Publishing House for Political Literature (Gospolitizdat), Moscow, February 1946; plastered on…",
-          "summary": "COMRADES WORKERS, PEASANTS, AND RED ARMY SOLDIERS! In the capitalist countries, peace brings the return of the bosses, the return of unemployment, bread queues, and rent increases! Millions of workers in America and Britain live in fear of tomorrow! In the…"
+          "title": "Source E (Diplomatic Intelligence Plate): George Kennan and the Moscow Embassy \"Long Telegram\" (22 February 1946)",
+          "provenance": "Drafted by George F. Kennan, Chargé d'Affaires at the US Embassy in Moscow, and telegraphed in top-secret cipher to…",
+          "summary": "Soviet power, unlike that of Hitlerite Germany, is neither schematic nor adventuristic. It does not work by fixed plans. It does not take unnecessary risks. Impervious to logic of reason, and it is highly sensitive to logic of force. For this reason it can…"
         }
       ],
       "vocab": [
@@ -107,7 +101,10 @@
         "Richard Nixon & Leonid Brezhnev",
         "Ronald Reagan",
         "Mikhail Gorbachev",
-        "NATO & The Warsaw Pact"
+        "NATO & The Warsaw Pact",
+        "Dr Đặng Thùy Trâm",
+        "Patrice Lumumba",
+        "Lech Wałęsa"
       ]
     },
     {
@@ -120,7 +117,7 @@
         {
           "id": "cold_war_l2_narrative_account_1945",
           "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3…",
-          "prompt": "Write a narrative account analysing how relations between the Grand Alliance deteriorated between February and August 1945.",
+          "prompt": "Compare aims, leaders, and agreements at Yalta (February 1945) versus Potsdam (July 1945) to show how wartime cooperation fractured into rivalry.",
           "stimulus": [
             "The agreements reached at the Yalta Conference (February 1945)",
             "The successful Trinity nuclear test and the Potsdam Conference (July–August…"
@@ -132,31 +129,31 @@
           "step": 1,
           "title": "The Yalta Summit (February 1945): The Big Three’s Fragile Consensus",
           "question": "What key compromises did the Big Three agree at Yalta in February 1945?",
-          "digest": "In February 1945, Allied leaders Franklin D. Roosevelt, Winston Churchill, and Joseph Stalin met at the Livadia Palace in the Crimean resort of Yalta. Known as the \"Big Three\", the wartime allies stayed polite because…"
+          "digest": "Sea air blew across Crimea’s white palace at Yalta in February 1945 as Franklin Roosevelt, Winston Churchill, and Joseph Stalin posed for photos. Known as the Big Three , they stayed warm while Nazi Germany still…"
         },
         {
           "step": 2,
           "title": "The Polish Question and the Declaration on Liberated Europe",
           "question": "Why did rival Polish governments fracture Allied trust after Yalta?",
-          "digest": "Behind Yalta’s warm photographs, sharp arguments over Poland soon cracked Allied trust. Britain had entered the war in 1939 to protect Polish sovereignty and supported the exiled democratic leaders known as the London…"
+          "digest": "Warm smiles at Yalta hid fierce rows over Poland. Britain had gone to war in 1939 to guard Polish freedom and backed Polish exiles in London. Stalin, counting 27 million Soviet war dead, demanded a loyal Polish buffer…"
         },
         {
           "step": 3,
           "title": "Changing of the Guard: Truman, Attlee, and Stalin at Potsdam (July 1945)",
           "question": "How did Truman and Attlee alter diplomacy with Stalin at Potsdam?",
-          "digest": "After US President Roosevelt died suddenly in April 1945, his plain-speaking deputy Harry S. Truman took office with a far tougher attitude toward communism. Days later in Washington, Truman scolded Soviet Foreign…"
+          "digest": "Roosevelt died in April 1945, putting blunt Vice-President Harry S. Truman in the White House. Days later, Truman scolded Soviet envoy Vyacheslav Molotov over broken Polish vows. When leaders met at Potsdam near ruined…"
         },
         {
           "step": 4,
           "title": "The Trinity Test and Truman’s Atomic Diplomatic Leverage",
           "question": "Why did Truman’s atomic warning at Potsdam deepen Stalin’s suspicion?",
-          "digest": "On 16 July 1945, a coded message informed Harry S. Truman that the Trinity nuclear test had succeeded in New Mexico. Joseph Stalin was now the only leader left at Potsdam from the original Big Three. Backed by America’s…"
+          "digest": "A coded wire reached Truman at Potsdam on 16 July 1945: the Trinity nuclear test had worked in New Mexico. Armed with America’s atomic edge, Truman grew much firmer across the table. On 24 July, Truman told Stalin…"
         },
         {
           "step": 5,
           "title": "Reparations and the Division of Germany: The Grand Alliance Dies",
           "question": "How did disputes over German reparations fracture the Grand Alliance?",
-          "digest": "Across eastern Germany in summer 1945, Soviet troops dismantled factories and railway lines to ship home as war damages, or reparations. Because Nazi invasion had ruined western Russia, Stalin demanded $20 billion in…"
+          "digest": "Across eastern Germany in summer 1945, Soviet teams unbolted whole rail lines and factories to haul east as war pay, or reparations . Because Nazi troops had wrecked western Russia, Stalin wanted $20 billion, half for…"
         }
       ],
       "sources": [
@@ -174,9 +171,9 @@
         },
         {
           "letter": "C",
-          "title": "Source C (Diplomatic Confrontation Plate): President Truman, Premier Stalin, and Foreign Minister Molotov (July 1945)",
-          "provenance": "Delivered orally by President Harry S. Truman at the opening plenary session of the Potsdam Conference in Cecilienhof…",
-          "summary": "I am here to represent the United States of America in an endeavor to carry out the agreements of Yalta and to reach a common understanding on the problems that remain to be solved. Our primary task is the political and economic reorganization of Germany so…"
+          "title": "Source C (Diplomatic Protest): Polish Government-in-Exile Statement on Yalta (13 February 1945)",
+          "provenance": "Issued in London by the exiled Polish Cabinet on 13 February 1945, immediately after Roosevelt, Churchill, and Stalin…",
+          "summary": "“The Polish Government declares that the decisions of the Three-Power conference concerning Poland cannot be recognized by the Polish Government and cannot bind the Polish Nation.”"
         },
         {
           "letter": "D",
@@ -186,9 +183,9 @@
         },
         {
           "letter": "E",
-          "title": "Source E (Archival Protocol Plate): Churchill, Truman, and Stalin on the Terrace of Cecilienhof Palace (Potsdam, July 1945)",
-          "provenance": "Formally signed by Premier Joseph Stalin, President Harry S. Truman, and Prime Minister Clement Attlee at Cecilienhof…",
-          "summary": "The purposes of the occupation of Germany by which the Control Council shall be guided are: The complete disarmament and demilitarization of Germany and the elimination of all German industry that could be used for military production... All arms, ammunition…"
+          "title": "Source E (Hibakusha Eyewitness Diary): Dr Michihiko Hachiya, Hiroshima Diary (6 August 1945)",
+          "provenance": "Written in Hiroshima by Hibakusha (atomic bomb survivor) physician Dr Michihiko Hachiya, who was badly wounded when the…",
+          "summary": "“Suddenly, a strong flash of light startled me - and then another. [...] Garden shadows disappeared. The view where a moment before had been so bright and sunny was now dark and hazy. [...] A profound weakness overcame me, so I stopped to regain my strength.…"
         }
       ],
       "vocab": [
@@ -210,7 +207,10 @@
         "Richard Nixon & Leonid Brezhnev",
         "Ronald Reagan",
         "Mikhail Gorbachev",
-        "NATO & The Warsaw Pact"
+        "NATO & The Warsaw Pact",
+        "Dr Đặng Thùy Trâm",
+        "Patrice Lumumba",
+        "Lech Wałęsa"
       ]
     },
     {
@@ -221,13 +221,10 @@
       "vivaPolicy": "standard",
       "targetPrompts": [
         {
-          "id": "cold_war_l3_source_utility_berlin_blockade",
-          "tariff": "Primary Source Enquiry • Content, Context & Provenance (2…",
-          "prompt": "How useful are Sources A and B for an enquiry into the reasons for the Berlin Blockade and the Allied response (1948–1949)?",
-          "stimulus": [
-            "Source A (British Foreign Secretary Ernest Bevin to the House of Commons, 30…",
-            "Source B (British political cartoon by David Low in the Evening Standard, July…"
-          ]
+          "id": "cold_war_l3_causal_containment_berlin",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Analytical…",
+          "prompt": "Evaluate the historical significance of US containment (Truman Doctrine and Marshall Plan) and the 1948–1949 Berlin Airlift in permanently dividing Europe.",
+          "stimulus": []
         }
       ],
       "stages": [
@@ -235,37 +232,37 @@
           "step": 1,
           "title": "Churchill’s Fulton Speech: The Descent of the Iron Curtain (1946)",
           "question": "Why did Soviet satellite states prompt Churchill’s 1946 Fulton speech?",
-          "digest": "Between 1945 and 1947, Hungarian communist boss Mátyás Rákosi boasted of removing rival democratic parties slice by slice using \"salami tactics\". Using rigged votes and secret police arrests, Stalin set up loyal…"
+          "digest": "Hungarian boss Mátyás Rákosi bragged of slicing up rival parties bit by bit with salami tactics . Using rigged votes and secret police arrests from 1945 to 1947, Stalin built loyal communist satellite states in Poland,…"
         },
         {
           "step": 2,
           "title": "The Truman Doctrine and Marshall Plan: The Strategy of Containment (1947)",
           "question": "How did the Truman Doctrine and Marshall Plan enact containment in 1947?",
-          "digest": "In early 1947, exhausted Britain told Washington that it could no longer afford to support Greece and Turkey against communism. On 12 March 1947, President Truman announced the Truman Doctrine to Congress. Pledging…"
+          "digest": "Early in 1947, broke Britain told Washington it could no longer pay troops aiding Greece and Turkey against communist rebels. On 12 March, Truman launched the Truman Doctrine , pledging US cash and arms to halt red…"
         },
         {
           "step": 3,
           "title": "Soviet Salami Tactics and Cominform: Consolidating Eastern Europe",
           "question": "How did Cominform and the 1948 Prague Coup cement Stalin’s eastern bloc?",
-          "digest": "When Polish and Czech leaders showed interest in George Marshall’s European Recovery Programme in 1947, Stalin banned them from attending. He condemned Marshall Aid as an act of American economic imperialism. In…"
+          "digest": "Stalin barred Polish and Czech leaders from Marshall’s aid talks, calling US cash a trap to buy Europe. To tighten control in September 1947, he formed Cominform so every Eastern party obeyed Moscow’s orders. Eastern…"
         },
         {
           "step": 4,
           "title": "The Berlin Blockade and Operation Vittles: The 11-Month Airlift (1948–1949)",
           "question": "How did the 324-day Berlin Airlift defeat Stalin’s 1948–49 blockade?",
-          "digest": "In June 1948, Britain, France, and America united their western German zones as Trizonia and launched a new currency, the Deutsche Mark. Alarmed by a reviving West, Stalin tried to starve the Allies out of West Berlin…"
+          "digest": "Every ninety seconds, cargo planes roared low over West Berlin roofs with coal, flour, and milk. Stalin’s siege began on 24 June 1948, right after Britain, France, and the USA merged their western zones as Trizonia with…"
         },
         {
           "step": 5,
           "title": "The Permanent Division: FRG, GDR, NATO (1949), and the Warsaw Pact (1955)",
           "question": "Why did the Berlin crisis lead to FRG, GDR, NATO, and the Warsaw Pact?",
-          "digest": "Stalin’s failed Berlin Blockade turned Germany’s temporary zones into two rival states in 1949. In May, the western zones formed the democratic Federal Republic of Germany (FRG, or West Germany), with its capital in…"
+          "digest": "Stalin’s defeat in Berlin turned temporary zones into two separate German states. In May 1949, western zones formed the free Federal Republic of Germany , known as the FRG, with Bonn as its capital. Five months later,…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A (Archival Speech Manuscript): Winston Churchill’s \"Sinews of Peace\" Reading Copy (Fulton, 5 March 1946)",
+          "title": "Source A (Broadcast Photograph & Speech): Winston Churchill’s \"Sinews of Peace\" Address (Fulton, 5 March 1946)",
           "provenance": "Delivered in person by former British Prime Minister Winston Churchill at Westminster College, Fulton, Missouri, on 5…",
           "summary": "From Stettin in the Baltic to Trieste in the Adriatic, an iron curtain has descended across the Continent. Behind that line lie all the capitals of the ancient states of Central and Eastern Europe. Warsaw, Berlin, Prague, Vienna, Budapest, Belgrade, Bucharest…"
         },
@@ -277,9 +274,9 @@
         },
         {
           "letter": "C",
-          "title": "Source C (Cartographic Operational Map): Allied Flight Corridors into Blockaded West Berlin (1948–1949)",
-          "provenance": "Drawn by Allied Air Safety Centre navigators in Berlin, June 1948, establishing the designated flight corridors…",
-          "summary": "Official cartographic plan showing the three narrow 20-mile-wide air corridors crossing 110 miles of Soviet-occupied East Germany from Hamburg, Bückeburg, and Frankfurt into West Berlin."
+          "title": "Source C (Reference Map): Allied Occupation Zones & Berlin Airlift Corridors (1948–1949)",
+          "provenance": "Modern reference map reconstructing the three 20-mile-wide Allied flight corridors agreed with Soviet authorities in…",
+          "summary": "Historical reference map showing the four Allied occupation zones of Germany and the three 20-mile-wide air corridors linking British and American airfields into West Berlin across Soviet-occupied East Germany."
         },
         {
           "letter": "D",
@@ -289,9 +286,9 @@
         },
         {
           "letter": "E",
-          "title": "Source E (Treaty Signing Facsimile): President Truman and Foreign Ministers Signing the North Atlantic Treaty (4 April 1949)",
-          "provenance": "Signed by the foreign ministers of twelve founding nations (including the US, UK, France, Canada, and the Netherlands)…",
-          "summary": "The Parties agree that an armed attack against one or more of them in Europe or North America shall be considered an attack against them all and consequently they agree that, if such an armed attack occurs, each of them, in exercise of the right of individual…"
+          "title": "Source E (Civilian Speech): Mayor Ernst Reuter to the People of Berlin (9 September 1948)",
+          "provenance": "Delivered outdoors before a crowd of roughly 300,000 West Berliners during the Soviet blockade of all road, rail, and…",
+          "summary": "“You peoples of the world, you people of America, of England, of France, look on this city, and recognize that this city, this people, must not be abandoned — cannot be abandoned!”"
         }
       ],
       "vocab": [
@@ -313,7 +310,10 @@
         "Richard Nixon & Leonid Brezhnev",
         "Ronald Reagan",
         "Mikhail Gorbachev",
-        "NATO & The Warsaw Pact"
+        "NATO & The Warsaw Pact",
+        "Dr Đặng Thùy Trâm",
+        "Patrice Lumumba",
+        "Lech Wałęsa"
       ]
     },
     {
@@ -325,7 +325,7 @@
       "targetPrompts": [
         {
           "id": "cold_war_l4_evaluative_essay_cuban_crisis",
-          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs +…",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (Agree /…",
           "prompt": "‘President Kennedy’s decisive leadership and naval quarantine were the main reasons the Cuban Missile Crisis was resolved peacefully.’ How far do you agree?",
           "stimulus": [
             "The US naval blockade (quarantine) and secret deal over Jupiter missiles in…",
@@ -338,31 +338,31 @@
           "step": 1,
           "title": "The Cuban Revolution: Castro, Nationalisation, and the Soviet Alliance (1959–1961)",
           "question": "How did US embargoes and the Bay of Pigs push Castro toward Khrushchev?",
-          "digest": "In January 1959, revolutionary leader Fidel Castro overthrew US-backed dictator Fulgencio Batista on the Caribbean island of Cuba, just ninety miles south of Florida. When Castro took state control of American-owned…"
+          "digest": "Fidel Castro’s rebels drove out US-backed ruler Fulgencio Batista in January 1959, bringing Marxist rule ninety miles off Florida. When Castro seized US sugar farms, oil plants, and phone firms, Washington blocked Cuban…"
         },
         {
           "step": 2,
           "title": "The Discovery: U-2 Spy Planes and Operation Anadyr (October 1962)",
           "question": "Why did U-2 photos of Soviet missiles in Cuba spark a US crisis in 1962?",
-          "digest": "In summer 1962, Soviet leader Nikita Khrushchev secretly shipped 40,000 troops and nuclear missiles to Cuba under Operation Anadyr. America then held a massive 17-to-1 superiority in long-range nuclear warheads and…"
+          "digest": "At night in summer 1962, Soviet ships hid 40,000 troops and nuclear rockets bound for Cuba in Operation Anadyr . America then held a huge 17-to-1 lead in nuclear warheads and kept Jupiter missiles in Turkey beside…"
         },
         {
           "step": 3,
           "title": "Thirteen Days on the Brink: ExComm, Quarantine, and DEFCON 2",
           "question": "Why did Kennedy choose a naval quarantine over air strikes on Cuba?",
-          "digest": "From 16 October 1962, Kennedy met daily with his twelve-member crisis team, ExComm (Executive Committee of the National Security Council). Military chiefs urged surgical airstrikes and an invasion of Cuba before missile…"
+          "digest": "For thirteen days from 16 October 1962, Kennedy met secretly with his twelve-man crisis group, ExComm . US generals urged swift airstrikes and an invasion of Cuba before Soviet rockets worked. Kennedy refused, fearing…"
         },
         {
           "step": 4,
           "title": "Secret Diplomacy: Submarine B-59, Turkey, and Khrushchev’s Deal",
           "question": "How did secret talks over missiles in Turkey resolve the October crisis?",
-          "digest": "The crisis peaked on \"Black Saturday\", 27 October 1962, after a U-2 reconnaissance plane was shot down over Cuba. Out at sea, American warships dropped warning charges above Soviet submarine B-59, whose exhausted…"
+          "digest": "Tension snapped on 27 October 1962, Black Saturday, when Cuban fire shot down an American U-2 plane. Beneath the waves, US ships dropped depth blasts around Soviet sub B-59 as its captain armed a nuclear torpedo.…"
         },
         {
           "step": 5,
           "title": "De-escalation and Deterrence: The Hotline and Partial Test Ban Treaty",
           "question": "What 1963 arms-control steps followed the Cuban Missile Crisis?",
-          "digest": "During the Cuban Missile Crisis at DEFCON 2, urgent messages between Moscow and Washington took hours to decode and deliver. Shaken by how close the world had come to catastrophe, both leaders acted to speed up…"
+          "digest": "Coded wires between Washington and Moscow took vital hours to cross the sea during the Cuban Missile Crisis . Shaken by how close both sides came to ruin, leaders moved fast to cut future risk. In June 1963, both…"
         }
       ],
       "sources": [
@@ -374,9 +374,9 @@
         },
         {
           "letter": "B",
-          "title": "Source B (Political Satire & Metaphor): Leslie Illingworth, 'The Arm-Wrestle' (Daily Mail, 29 October 1962)",
-          "provenance": "Drawn by British satirical artist Leslie Illingworth and published in Punch magazine on 29 October 1962, the very day…",
-          "summary": "[Visual Description & Cartoon Analysis]: The famous editorial cartoon by Leslie Illingworth depicts President John F. Kennedy and Soviet Premier Nikita Khrushchev locked in an agonized, muscle-straining arm-wrestle across a wooden table. Both leaders are…"
+          "title": "Source B (Diplomatic Statecraft Facsimile): Draft of President Kennedy’s Confidential Letter to Premier Khrushchev (24 October 1962)",
+          "provenance": "Typed and edited in ink at the White House on 24 October 1962—the morning the US naval quarantine around Cuba took…",
+          "summary": "Dear Mr. Chairman: I have received your letter of October twenty-third. I think you will recognize that the step which started the current chain of events was the action of your Government in secretly furnishing long-range missiles to Cuba. We will be…"
         },
         {
           "letter": "C",
@@ -386,15 +386,15 @@
         },
         {
           "letter": "D",
-          "title": "Source D (Diplomatic Statecraft Facsimile): Draft of President Kennedy’s Confidential Letter to Premier Khrushchev (24 October 1962)",
-          "provenance": "Dictated by Soviet Premier Nikita Khrushchev in Moscow on the evening of 26 October 1962 and cabled urgently in cipher…",
-          "summary": "We are of sound mind and understand perfectly well that if we attack you, you will respond the same way. But you too are threatened with the same that you threaten us with... We are both reasonable people. If you have not lost your self-control, and if you…"
+          "title": "Source D (Heroism from Below): Soviet Submarine B-59 and Flotilla Chief of Staff Vasili Arkhipov (October 1962)",
+          "provenance": "Photographed by a US Navy reconnaissance aircraft on 28 October 1962 as B-59 surfaced to recharge batteries. Testimony…",
+          "summary": "Archival plate of Foxtrot-class Soviet submarine B-59 surfaced near Cuba. Trapped under depth charges, Brigade Chief of Staff Vasili Arkhipov refused to authorise firing its nuclear torpedo, averting World War III."
         },
         {
           "letter": "E",
-          "title": "Source E (Heroism from Below): Soviet Submarine B-59 and Flotilla Chief of Staff Vasili Arkhipov (October 1962)",
-          "provenance": "Photographed by a US Navy reconnaissance aircraft on 28 October 1962 as B-59 surfaced to recharge batteries. Testimony…",
-          "summary": "Archival plate of Foxtrot-class Soviet submarine B-59 surfaced near Cuba. Trapped under depth charges, Brigade Chief of Staff Vasili Arkhipov refused to authorise firing its nuclear torpedo, averting World War III."
+          "title": "Source E (Cuban Diplomatic Telegram): Fidel Castro to Nikita Khrushchev (26 October 1962)",
+          "provenance": "Dictated in Havana during the night of 26–27 October 1962 as US invasion preparations peaked, and transmitted via the…",
+          "summary": "“If the second variant takes place and the imperialists invade Cuba with the aim of occupying it... the Soviet Union must never allow circumstances in which the imperialists could carry out a nuclear first strike against it... that would be the moment to…"
         }
       ],
       "vocab": [
@@ -416,7 +416,10 @@
         "Richard Nixon & Leonid Brezhnev",
         "Ronald Reagan",
         "Mikhail Gorbachev",
-        "NATO & The Warsaw Pact"
+        "NATO & The Warsaw Pact",
+        "Dr Đặng Thùy Trâm",
+        "Patrice Lumumba",
+        "Lech Wałęsa"
       ]
     },
     {
@@ -429,7 +432,7 @@
         {
           "id": "cold_war_l5_narrative_account_vietnam",
           "tariff": "Chronological Narrative • Beginning, Middle & Outcome (3…",
-          "prompt": "Write a narrative account analysing the key events in the escalation of American involvement in the Vietnam War between 1954 and 1968.",
+          "prompt": "Evaluate the historical significance of the Korean (1950–1953) and Vietnam (1955–1975) Wars in globalising the Cold War and exposing the limits of superpower force.",
           "stimulus": [
             "The 1954 Geneva Accords and the division of Vietnam",
             "The Gulf of Tonkin Incident (1964) and the launch of Operation Rolling Thunder"
@@ -441,39 +444,39 @@
           "step": 1,
           "title": "Cold War Globalisation: The Asian Domino Theory and NSC-68",
           "question": "Why did Mao’s 1949 victory inspire NSC-68 and the US Domino Theory?",
-          "digest": "Two late-1949 shocks turned the Cold War global: the Soviet atomic bomb test (RDS-1) and the communist victory in China under Mao Zedong. Defeating nationalist leader Chiang Kai-shek in civil war, Mao stood in Beijing…"
+          "digest": "Two shocks late in 1949 broke America’s calm and spread Cold War strife to Asia. Soviet teams tested their first atomic bomb in August, ending the US nuclear lead. Weeks later in October, Mao Zedong defeated Chiang…"
         },
         {
           "step": 2,
           "title": "The Korean War (1950–1953): 38th Parallel, Inchon, and Chinese Intervention",
           "question": "How did the 1950–53 Korean War end in stalemate at the 38th Parallel?",
-          "digest": "Since 1945, Korea had been divided along a border line called the 38th Parallel into a communist North and an American-backed South. On 25 June 1950, North Korean leader Kim Il-sung sent Soviet-supplied tanks south…"
+          "digest": "Split since 1945 at the 38th Parallel , Korea burst into war on 25 June 1950. North Korean chief Kim Il-sung sent Soviet tanks south, taking Seoul and pinning troops near Pusan. Leading UN forces, US General Douglas…"
         },
         {
           "step": 3,
           "title": "The Indochina Crucible: From Dien Bien Phu to the Gulf of Tonkin",
           "question": "Why did the 1964 Gulf of Tonkin incident escalate US war in Vietnam?",
-          "digest": "In French-ruled Indochina, communist nationalist leader Ho Chi Minh led Viet Minh independence fighters against colonial France. Hauling cannon up steep jungle hills by bicycle, Viet Minh forces defeated the French army…"
+          "digest": "Across French-ruled Vietnam, communist leader Ho Chi Minh fought colonial armies for freedom. Pushing heavy guns up steep hills on bikes, his Viet Minh troops beat France at Dien Bien Phu in May 1954. Peace talks split…"
         },
         {
           "step": 4,
           "title": "Asymmetric Warfare: Cu Chi Tunnels vs Air Mobility and Chemical Weapons",
           "question": "How did Vietcong tunnels and guerrilla tactics blunt US firepower?",
-          "digest": "Across South Vietnam, communist fighters known as the Vietcong fought to overthrow the US-backed Saigon government. Supplied from North Vietnam down hidden jungle trails, fighters waged asymmetric guerrilla warfare…"
+          "digest": "Supplied along hidden forest paths called the Ho Chi Minh Trail, southern Vietcong fighters waged a war of traps and night raids. Near Saigon at Cu Chi , fighters slipped inside 250km of hand-dug tunnels. US troops hit…"
         },
         {
           "step": 5,
           "title": "The Lessons of Asia: The Limits of Superpower Dominance",
           "question": "Why did the Tet Offensive and Saigon’s 1975 fall expose US limits?",
-          "digest": "During Lunar New Year celebrations in January 1968, Vietcong fighters launched the surprise Tet Offensive across over a hundred South Vietnamese cities. Even though US troops retook every town, televised fighting inside…"
+          "digest": "On Lunar New Year in January 1968, Vietcong bands struck over a hundred towns in the shock Tet Offensive . US troops retook every city, yet TV scenes inside America’s Saigon embassy broke backing at home. President…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A (Grand Strategy Directive): Declassified Cover of National Security Council Report NSC-68 (14 April 1950)",
-          "provenance": "Drafted by Paul Nitze and the Policy Planning Staff, presented to President Truman on 14 April 1950; classified Top…",
-          "summary": "The Soviet Union, unlike previous aspirants to hegemony, is animated by a new fanatic faith, antithetical to our own, and seeks to impose its absolute authority over the rest of the world. Conflict has, therefore, become endemic and is waged on all fronts...…"
+          "title": "Source A (Korean Civilian Testimony): Oral History of Reverend Chang-Soon Lee (1950–1953)",
+          "provenance": "Recorded oral history testimony recalling civilian life in Pyongyang at the outbreak of the Korean War before millions…",
+          "summary": "“I was exactly 15 years old. I was living at the time at Pyongyang. Then soon we had air bombing. I still remember B29 bomber. We used to be scared by the bombing. They bomb continually, you know, like a carpet... After the war broke out people living in…"
         },
         {
           "letter": "B",
@@ -483,15 +486,15 @@
         },
         {
           "letter": "C",
-          "title": "Source C (Battlefield Medicine & Diary Plate): Frontline Medical Evacuation and Battlefield Trauma in Vietnam (1966)",
-          "provenance": "Written in a pocket notebook in an underground bunker hospital in Quảng Ngãi Province, 1968; captured by US soldiers in…",
-          "summary": "15 April 1968: The B-52 bombers came again at dawn. The earth trembled like an earthquake. The operating bunker filled with dust and smoke, choking us as we amputated the crushed leg of a sixteen-year-old guerrilla fighter. There was no morphine left. He…"
+          "title": "Source C (Guerrilla Warfare Tactics Plate): Subterranean Warfare: US Engineer 'Tunnel Rat' Entering Viet Cong Tunnel Complex (1967)",
+          "provenance": "Photographed by a US Army Signal Corps combat photographer during Operation Cedar Falls near Củ Chi, northwest of…",
+          "summary": "A US Army combat engineer works at a concealed entrance shaft of the Củ Chi guerrilla tunnel network during Operation Cedar Falls (January 1967), using canvas demolition satchels and firing cord to collapse the underground passage."
         },
         {
           "letter": "D",
-          "title": "Source D (Guerrilla Warfare Tactics Plate): Subterranean Warfare: US Engineer 'Tunnel Rat' Entering Viet Cong Tunnel Complex (1967)",
-          "provenance": "Photographed by an official US Army combat photographer during an airmobile assault operation in Binh Dinh Province,…",
-          "summary": "A US Army combat engineer 'tunnel rat' armed with a flashlight and pistol prepares to descend into a concealed trapdoor of the vast Củ Chi subterranean guerrilla tunnel network during Operation Cedar Falls (1967)."
+          "title": "Source D (Wartime Bunker Diary): Dr Đặng Thùy Trâm’s Field Hospital Diary, Quảng Ngãi Province (15 April 1968)",
+          "provenance": "Written in a pocket notebook in an underground bunker hospital in Quảng Ngãi Province, 1968; captured by US soldiers in…",
+          "summary": "15 April 1968: The B-52 bombers came again at dawn. The earth trembled like an earthquake. The operating bunker filled with dust and smoke, choking us as we amputated the crushed leg of a sixteen-year-old guerrilla fighter. There was no morphine left. He…"
         },
         {
           "letter": "E",
@@ -519,7 +522,10 @@
         "Richard Nixon & Leonid Brezhnev",
         "Ronald Reagan",
         "Mikhail Gorbachev",
-        "NATO & The Warsaw Pact"
+        "NATO & The Warsaw Pact",
+        "Dr Đặng Thùy Trâm",
+        "Patrice Lumumba",
+        "Lech Wałęsa"
       ]
     },
     {
@@ -531,7 +537,7 @@
       "targetPrompts": [
         {
           "id": "cold_war_l6_evaluative_essay_gorbachev",
-          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs +…",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (Agree /…",
           "prompt": "‘The reform policies of Mikhail Gorbachev were the main reason for the collapse of Soviet power in Eastern Europe between 1985 and 1989.’ How far do you agree?",
           "stimulus": [
             "Glasnost, Perestroika, and the abandonment of the Brezhnev Doctrine (Sinatra…",
@@ -544,51 +550,51 @@
           "step": 1,
           "title": "The Construction of the Berlin Wall (August 1961) and Checkpoint Charlie",
           "question": "Why did East Germany build the Berlin Wall in August 1961?",
-          "digest": "Between 1949 and 1961, over 2.7 million East Germans escaped communist rule by crossing through open streets into flourishing West Berlin. East German leader Walter Ulbricht begged Soviet premier Nikita Khrushchev to…"
+          "digest": "Before dawn on 13 August 1961, East German troops stretched barbed wire across Berlin streets, tearing families apart overnight. Since 1949, over 2.7 million East Germans had fled west. To stop losing doctors, teachers,…"
         },
         {
           "step": 2,
           "title": "Soviet Stagnation, the Afghan Quagmire, and the Cost of the Arms Race",
           "question": "How did stagnation, Afghanistan, and \"Star Wars\" exhaust Soviet power?",
-          "digest": "By 1982, weary Moscow families queued outside half-empty shops after eighteen years of economic stagnation under Soviet leader Leonid Brezhnev. State farms missed grain targets and factories fell behind Western computer…"
+          "digest": "Tired Moscow shoppers stood in long lines outside bare stores by 1982 after eighteen stagnant years under Leonid Brezhnev. State farms missed grain goals, factories trailed Western tech, and arms spending ate a quarter…"
         },
         {
           "step": 3,
-          "title": "Gorbachev’s Reforms: Glasnost, Perestroika, and Ending the Brezhnev Doctrine",
+          "title": "Glasnost, Perestroika & Ending the Brezhnev Doctrine",
           "question": "How did Glasnost, Perestroika, and ending force weaken Soviet control?",
-          "digest": "When fifty-four-year-old Mikhail Gorbachev became Soviet leader in March 1985, he hoped to save communism through bold reform rather than destroy it. He introduced Glasnost (\"openness\"), easing censorship to allow free…"
+          "digest": "Fifty-four-year-old Mikhail Gorbachev took power in March 1985 hoping to save Soviet rule through bold change. He launched Glasnost to bring openness, lifting bans on free speech and critical news. Alongside it came…"
         },
         {
           "step": 4,
           "title": "9 November 1989: The Breaching of the Berlin Wall and Velvet Revolutions",
           "question": "How did Solidarity and Schabowski’s blunder bring down the Wall in 1989?",
-          "digest": "Peaceful revolution swept Eastern Europe in June 1989 when shipyard electrician Lech Wałęsa’s independent trade union, Solidarity, won free elections in Poland. That September, reformist Hungary cut down its barbed-wire…"
+          "digest": "Change raced across Europe in June 1989 when Lech Wałęsa’s free union, Solidarity , swept Polish polls. In September, Hungary cut its Austrian border fence, letting thousands flee west while huge marches filled Leipzig…"
         },
         {
           "step": 5,
           "title": "The August Coup and the Dissolution of the Soviet Union (25 December 1991)",
           "question": "How did the failed August 1991 coup hasten the USSR’s collapse?",
-          "digest": "By 1991, independence movements were spreading across the Soviet Union’s fifteen constituent republics, from the Baltic states to Ukraine. Trying to save hardline rule, plotters staged an August 1991 coup and placed…"
+          "digest": "By 1991, calls for freedom swept all fifteen republics of the USSR from Baltic coasts to Ukraine. Hoping to keep hardline power, plotters staged an August 1991 coup and locked Gorbachev inside his holiday home. Elected…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A (Archival Confrontation Photo): US and Soviet Tanks Facing Off at Checkpoint Charlie, Berlin (October 1961)",
-          "provenance": "Photographed by US Army Signal Corps photographers stationed at Checkpoint Charlie, Berlin, on 28 October 1961.",
-          "summary": "American M48 Patton tanks and Soviet T-54 tanks stand gun-barrel to gun-barrel just 100 yards apart at Checkpoint Charlie on Friedrichstraße during the tense 16-hour standoff of 27–28 October 1961."
-        },
-        {
-          "letter": "B",
-          "title": "Source B (Border Partition Plate): East German Troops Stringing Barbed Wire Along Bernauer Straße (August 1961)",
+          "title": "Source A (Border Partition Plate): East German Troops Stringing Barbed Wire Along Bernauer Straße (August 1961)",
           "provenance": "Handwritten in a private personal diary in East Berlin on 13 August 1961; preserved in family records and donated to…",
           "summary": "Sunday, 13 August 1961: We were woken at 4:00 AM by the rumble of diesel engines and the clanking of heavy tracks. I ran to the window. Bernauer Straße was swarming with East German soldiers with machine guns and combat police with rolls of coiled razor wire.…"
         },
         {
+          "letter": "B",
+          "title": "Source B (Archival Confrontation Photo): US and Soviet Tanks Facing Off at Checkpoint Charlie, Berlin (October 1961)",
+          "provenance": "Photographed by US Army Signal Corps photographers stationed at Checkpoint Charlie, Berlin, on 28 October 1961.",
+          "summary": "American M48 Patton tanks and Soviet T-54 tanks stand gun-barrel to gun-barrel just 100 yards apart at Checkpoint Charlie on Friedrichstraße during the tense 16-hour standoff of 27–28 October 1961."
+        },
+        {
           "letter": "C",
-          "title": "Source C (Economic Stagnation & Everyday Scarcity): Soviet Shoppers Facing Chronic Shortages in Moscow (c. 1980s)",
-          "provenance": "Published by Pravda Publishing House in Krokodil, the official state-authorised satirical weekly of the Soviet Union,…",
-          "summary": "[Visual Description & Cartoon Analysis]: The famous cartoon from the official Soviet satirical magazine Krokodil depicts a vast crowd of shivering Soviet citizens standing in a winding snowbound queue that snakes around four city blocks. At the front of the…"
+          "title": "Source C (Protest Leaflet): Leipzig Monday Demonstration Secret Leaflet (9 October 1989)",
+          "provenance": "Printed clandestinely and handed out in Leipzig around the Nikolaikirche as 70,000 unarmed citizens faced armed East…",
+          "summary": "“We are one people. Violence between us will leave eternal wounds. It is up to us today to prevent a further escalation of violence. Our future depends on that.”"
         },
         {
           "letter": "D",
@@ -622,7 +628,10 @@
         "Richard Nixon & Leonid Brezhnev",
         "Ronald Reagan",
         "Mikhail Gorbachev",
-        "NATO & The Warsaw Pact"
+        "NATO & The Warsaw Pact",
+        "Dr Đặng Thùy Trâm",
+        "Patrice Lumumba",
+        "Lech Wałęsa"
       ]
     },
     {
@@ -634,7 +643,7 @@
       "targetPrompts": [
         {
           "id": "cold_war_l7_evaluative_essay_synoptic",
-          "tariff": "Judgement Essay • Agree, Disagree & Verdict (2 PEELs +…",
+          "tariff": "Judgement Essay • Agree, Disagree & Verdict (Agree /…",
           "prompt": "‘The Cold War was characterised far more by brutal global violence than by peaceful superpower coexistence.’ How far do you agree?",
           "stimulus": [
             "Proxy wars in Korea, Vietnam, and Afghanistan, and civilian casualties across…",
@@ -647,63 +656,63 @@
           "step": 1,
           "title": "The Eurocentric Myth: The \"Long Peace\" in Europe vs Global Slaughter",
           "question": "Why do global historians challenge the Eurocentric \"Long Peace\" view?",
-          "digest": "Between 1945 and 1991, American and Soviet tank crews stared across Berlin’s border posts without ever firing a shell in Europe. Because nuclear deterrence prevented another European world war, traditional diplomatic…"
+          "digest": "For forty-six years in Berlin, US and Soviet tank crews faced each other without firing a shot. Nuclear fear stopped another world war in Europe. US writer John Lewis Gaddis therefore called this era the Long Peace .…"
         },
         {
           "step": 2,
           "title": "The Human Cost of Proxy War: Twenty Million Dead Across Four Continents",
           "question": "What does the twenty-million proxy war death toll reveal about this era?",
-          "digest": "Far from bloodless rivalry, superpower fighting shifted into the Global South (Asia, Africa, the Middle East, and Latin America). Across those regions between 1945 and 1991, over twenty million people lost their lives.…"
+          "digest": "Far from a peaceful age, this rivalry turned the Global South in Asia, Africa, the Middle East, and Latin America into fierce war zones. From 1945 to 1991, over twenty million people died in wars fed by foreign arms.…"
         },
         {
           "step": 3,
           "title": "The Invisible War: Espionage, Covert Action, and Psychological Warfare",
           "question": "How did the CIA, KGB, and Stasi wage covert ideological warfare?",
-          "digest": "Behind open battlefields, a secret intelligence struggle raged between the American Central Intelligence Agency (CIA) and the Soviet KGB. Operating below open war, CIA agents organised covert coups in 1953 and 1954 that…"
+          "digest": "Away from open fronts, a shadow war raged between America’s CIA intelligence agency and the Soviet KGB . Acting beneath open war, CIA agents ran secret coups to topple elected chiefs in Iran in 1953 and Guatemala in…"
         },
         {
           "step": 4,
           "title": "Technological Competition: The Space Race and the Arms Escalation",
           "question": "How did Sputnik, Apollo 11, and missile arsenals drive superpower rivalry?",
-          "digest": "In October 1957, radio listeners worldwide heard the steady electronic beep of Sputnik 1, the first artificial satellite launched by Soviet engineers. When Soviet cosmonaut Yuri Gagarin became the first human in space…"
+          "digest": "Radios worldwide caught the steady beep of Sputnik 1 in October 1957, the first spacecraft built by Soviet teams. When pilot Yuri Gagarin circled Earth in April 1961, Moscow claimed communism led modern science. Rushing…"
         },
         {
           "step": 5,
           "title": "An Era of Total War Without Direct Armageddon",
           "question": "Why did Mutually Assured Destruction prevent direct superpower war?",
-          "digest": "From the 1953 CIA coup codenamed Operation Ajax against Iran’s leader Mohammad Mossaddegh to Latin America’s military \"Dirty Wars\", superpower meddling scarred four continents. Direct war between America and the Soviet…"
+          "digest": "From Iran’s 1953 Operation Ajax coup to Latin America’s bloody Dirty Wars , covert plots scarred four continents. Direct war between the USA and USSR was held back only by Mutually Assured Destruction , or MAD. Both…"
         }
       ],
       "sources": [
         {
           "letter": "A",
-          "title": "Source A (Photographic Plate): The Castle Bravo 15-Megaton Thermonuclear Test, Bikini Atoll (1 March 1954)",
-          "provenance": "Official US military documentary photograph taken from an observation aircraft 50 miles away during Operation Castle…",
-          "summary": "Year United States (Warheads) Soviet Union (Warheads) Combined Global Stockpile 1945 2 0 2 1950 299 5 304 1955 2,422 200 2,622 1960 18,638 1,605 20,243 1965 31,149 6,129 37,278 1970 26,008 11,643 37,651 1975 27,235 19,055 46,290 1980 24,104 30,062 54,166 1986…"
+          "title": "Source A (Indigenous UN Petition): Marshallese People’s Petition to the UN (T/PET.10/28, 20 April 1954)",
+          "provenance": "Signed by Marshallese representatives and filed with the UN Trusteeship Council following the 1 March 1954 Castle Bravo…",
+          "summary": "“The Marshallese people are not only fearful of the danger to their persons from these deadly weapons in case of another miscalculation, but they are also very concerned for the increasing number of people who are being removed from their land. Land means a…"
         },
         {
           "letter": "B",
-          "title": "Source B (Civil Defence Archival Plate): British Government \"Protect and Survive\" Nuclear Guide (1980)",
+          "title": "Source B (Post-Colonial Speech): Patrice Lumumba at Congo’s Independence Ceremony (30 June 1960)",
+          "provenance": "Delivered live in Léopoldville (modern Kinshasa) after King Baudouin praised Belgian rule; Lumumba was overthrown and…",
+          "summary": "“We are proud of this struggle, of tears, of fire, and of blood, to the depths of our being, for it was a noble and just struggle, and indispensable to put an end to the humiliating slavery which was imposed upon us by force. This was our fate for eighty…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Space Race Propaganda): Astronaut Buzz Aldrin beside the American Flag on the Lunar Surface (20 July 1969)",
+          "provenance": "Photographed on colour film with a modified 70mm Hasselblad camera on the lunar surface on 20 July 1969; broadcast live…",
+          "summary": "Astronaut Buzz Aldrin photographed by Neil Armstrong during the Apollo 11 moonwalk on 20 July 1969, standing beside the planted American flag and the Lunar Module Eagle (AS11-40-5875)."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Civil Defence Archival Plate): British Government \"Protect and Survive\" Nuclear Guide (1980)",
           "provenance": "Published by Her Majesty's Stationery Office (HMSO) on behalf of the British Home Office in May 1980; prepared for mass…",
           "summary": "Instructional spread (\"Now the Inner Refuge\", pp. 10–11) from the British Home Office booklet Protect and Survive (HMSO, May 1980, Open Government Licence v3.0), advising families how to build improvised indoor fallout shelters out of interior doors, tables,…"
         },
         {
-          "letter": "C",
-          "title": "Source C (Subterranean Bunker Plate): Blast Doors and Decontamination Lock, York Cold War Bunker",
-          "provenance": "Constructed in secret in 1961 by the British Home Office and Royal Observer Corps; preserved in original operational…",
-          "summary": "Heavy blast door and airlock entrance to the English Heritage subterranean Royal Observer Corps bunker in York, built to track nuclear fallout and coordinate government continuity."
-        },
-        {
-          "letter": "D",
-          "title": "Source D (Space Race Propaganda): Astronaut Buzz Aldrin beside the American Flag on the Lunar Surface (20 July 1969)",
-          "provenance": "Photographed on colour film with a modified 70mm Hasselblad camera on the lunar surface on 20 July 1969; broadcast live…",
-          "summary": "Astronaut Buzz Aldrin photographed by Neil Armstrong during the Apollo 11 moonwalk on 20 July 1969, standing beside the American flag and the Lunar Module Eagle."
-        },
-        {
           "letter": "E",
-          "title": "Source E (Global Alignment Map & Extract): The Global Cold War and Third World Proxy Conflicts (1980)",
-          "provenance": "Written by internationally renowned Norwegian historian Odd Arne Westad; published by Cambridge University Press after…",
-          "summary": "The Cold War was not 'cold' for most of the world. While Europeans and North Americans enjoyed the longest era of peace in modern times, the Third World was torn apart by superpower intervention, civil war, and ideological slaughter. Between 1945 and 1991, an…"
+          "title": "Source E (Photographic Plate): The Castle Bravo 15-Megaton Thermonuclear Test, Bikini Atoll (1 March 1954)",
+          "provenance": "Official US military documentary photograph taken from an observation aircraft 50 miles away during Operation Castle…",
+          "summary": "Year United States (Warheads) Soviet Union (Warheads) Combined Global Stockpile 1945 2 0 2 1950 299 5 304 1955 2,422 200 2,622 1960 18,638 1,605 20,243 1965 31,149 6,129 37,278 1970 26,008 11,643 37,651 1975 27,235 19,055 46,290 1980 24,104 30,062 54,166 1986…"
         }
       ],
       "vocab": [
@@ -725,7 +734,10 @@
         "Richard Nixon & Leonid Brezhnev",
         "Ronald Reagan",
         "Mikhail Gorbachev",
-        "NATO & The Warsaw Pact"
+        "NATO & The Warsaw Pact",
+        "Dr Đặng Thùy Trâm",
+        "Patrice Lumumba",
+        "Lech Wałęsa"
       ]
     }
   ]

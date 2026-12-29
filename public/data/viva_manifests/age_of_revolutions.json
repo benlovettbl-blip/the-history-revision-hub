@@ -1,0 +1,734 @@
+{
+  "unitId": "age_of_revolutions",
+  "unitTitle": "Age of Revolutions & Votes for Women (1789–1928)",
+  "keyStage": "ks3",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "l1_fall_of_old_regime",
+      "index": 0,
+      "title": "Enquiry 1: The Fall of the Old Regime (1789)",
+      "enquiry": "Why did France explode into revolution in 1789?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "aor_l1_fall_of_old_regime",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Paragraphs • KS3)",
+          "prompt": "Explain why France exploded into revolution in 1789.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Three Estates & Broken Finances (Before May 1789)",
+          "question": "Why did royal debt and unfair taxes anger the Third Estate?",
+          "digest": "Silk robes rustled inside gilded church halls while ragged farm families worked muddy fields just miles away. Under France’s Ancien Régime , law divided society into three rigid orders. Clergy of the First Estate and…"
+        },
+        {
+          "step": 2,
+          "title": "Bread Crisis & the Estates-General (May 1789)",
+          "question": "Why did recalling the Estates-General in May 1789 fail to solve the crisis?",
+          "digest": "Hailstorms in summer 1788 battered wheat fields across northern France, leaving bakeries half empty by winter. By spring 1789, a hungry Paris worker spent four fifths of his daily wages just to buy bread. Short of cash…"
+        },
+        {
+          "step": 3,
+          "title": "The Tennis Court Oath (June 1789)",
+          "question": "Why was the Tennis Court Oath a turning point against royal power?",
+          "digest": "Frustrated commoner lawmakers lost patience on 17 June 1789 and named themselves France’s true National Assembly . Three mornings later, deputies walked through rain to find royal guards locking their usual meeting room…"
+        },
+        {
+          "step": 4,
+          "title": "The Bastille & the Great Fear (July–August 1789)",
+          "question": "How did events in Paris and the countryside destroy feudal rules in summer 1789?",
+          "digest": "When royal troops ringed Paris in July 1789, rumours warned that Louis XVI meant to crush the Assembly. On 14 July 1789 , Paris crowds seized muskets and stormed the old Bastille fort for gunpowder. News raced down…"
+        },
+        {
+          "step": 5,
+          "title": "Women’s March on Versailles (October 1789)",
+          "question": "Why did the October 1789 Women’s March change where royal power lived?",
+          "digest": "Autumn brought empty ovens again to Paris, while angry whispers claimed royal guards had trampled the new national badge at Versailles. Market mothers stood in soaking bread queues shouting that the king must feed the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (List of Grievances): Peasant Demands from Northern France, April 1789",
+          "provenance": "Adapted for KS3 from Cahier de doléances of the Third Estate (spring 1789, French National Archives).",
+          "summary": "“We humbly beg His Majesty to order that all three Estates pay taxes alike according to their wealth, and that salt taxes and unpaid lord’s road work be ended forever, for the poor farmer carries the whole kingdom on bent shoulders.”"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Travel Diary): English Writer Arthur Young Visits France, July 1789",
+          "provenance": "Adapted for KS3 from Arthur Young, Travels in France during 1787, 1788, and 1789 (published 1792).",
+          "summary": "“At every inn the cry is of bread and dearth. A poor woman walked beside my horse, twenty-eight years old though she looked sixty, saying the taxes and feudal dues crushed her children while the King’s court stayed blind.”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Pamphlet): Abbé Sieyès Challenges the Nobility, January 1789",
+          "provenance": "Adapted for KS3 from Emmanuel-Joseph Sieyès, Qu’est-ce que le Tiers État? (January 1789).",
+          "summary": "“What is the Third Estate? Everything! What has it been until now in politics? Nothing! What does it ask? To become something! Take away the privileged nobles, and the nation would be richer, not poorer.”"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Official Charter): Declaration of the Rights of Man and of the Citizen, August 1789",
+          "provenance": "Jean-Jacques-François Le Barbier, Declaration of the Rights of Man and of the Citizen (oil on panel, c. 1789, Musée…",
+          "summary": "Topped by an all-seeing eye in a triangle of light, the August 1789 charter declared in seventeen articles: “Men are born and remain free and equal in rights... The law must be the same for all, whether it protects or punishes.”"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Witness Testimony): Paris Woman Explains the March to Versailles, October 1789",
+          "provenance": "Synthesised for KS3 from October 1789 Châtelet court testimonies of Parisian market women.",
+          "summary": "“When we saw bakers’ shops empty and heard palace officers had insulted our cockade, we took drums and marched. We did not go to beg like sheep—we went to bring the baker, the baker’s wife, and the baker’s little boy back to Paris.”"
+        }
+      ],
+      "vocab": [
+        "Ancien Régime",
+        "Estates-General",
+        "Third Estate",
+        "Bastille",
+        "Sans-culottes",
+        "National Assembly",
+        "King Louis XVI",
+        "Paris Market Women (Poissardes)",
+        "Olympe de Gouges",
+        "Toussaint Louverture",
+        "Maximilien Robespierre",
+        "Napoleon Bonaparte",
+        "Francisco de Goya",
+        "Mary Wollstonecraft",
+        "Female Reformers & Chartist Women",
+        "Millicent Fawcett",
+        "Emmeline Pankhurst",
+        "Lydia Becker",
+        "Princess Sophia Duleep Singh",
+        "Emily Wilding Davison",
+        "Edith Garrud",
+        "Sylvia Pankhurst",
+        "Nancy Astor"
+      ]
+    },
+    {
+      "id": "l2_liberty_equality_or_terror",
+      "index": 1,
+      "title": "Enquiry 2: Liberty, Equality and the Terror (1791–1794)",
+      "enquiry": "Why did the French Revolution turn radical and violent?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "aor_l2_liberty_equality_or_terror",
+          "tariff": "Enquiry Writing • Analytical Explanation (2 Paragraphs •…",
+          "prompt": "What do primary clues from 1791–1794—including Jacques-Louis David’s painting of Marat, Vendée crisis records, and the 1794 abolition decree—reveal about why the Revolution turned radical?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Flight, War & Olympe de Gouges (1791–1792)",
+          "question": "How did the king’s 1791 escape attempt and foreign war shatter trust in 1791–1792?",
+          "digest": "Late on a warm June night in 1791, a heavy coach slipped out of Paris toward Austrian-held borders. Inside rode Louis XVI dressed as a servant. Guards spotted him at Varennes , so many townsfolk viewed the king as a…"
+        },
+        {
+          "step": 2,
+          "title": "Sans-culottes & the Republic (August 1792–January 1793)",
+          "question": "Why did France become a republic and execute Louis XVI in January 1793?",
+          "digest": "War bells rang across Paris in August 1792 as armed crowds called sans-culottes stormed the Tuileries Palace under thick smoke. Their nickname mocked silky noble knee-breeches, because poor workers and shoemakers wore…"
+        },
+        {
+          "step": 3,
+          "title": "War Crisis & the Terror Laws (Spring–Autumn 1793)",
+          "question": "How did civil war and war fears drive the Law of Suspects?",
+          "digest": "By mid-1793, Britain, Spain, and Austria attacked France’s borders at once. Closer to home, western villagers rose up in the fierce Vendée civil war . Paris sank into deep fear of hidden plots. Maximilien Robespierre…"
+        },
+        {
+          "step": 4,
+          "title": "Marat’s Murder & Mass Trials (1793–July 1794)",
+          "question": "Why did Paris courts turn against Marat, feminists, and Robespierre?",
+          "digest": "Charlotte Corday slipped beside fiery writer Jean-Paul Marat in his bath on 13 July 1793, stabbing him to stop the bloodshed. Artist Jacques-Louis David quickly painted Marat like a calm saint, sparking wild fury across…"
+        },
+        {
+          "step": 5,
+          "title": "February 1794: Paris Abolishes Slavery",
+          "question": "Why did Paris deputies vote to end slavery across French lands in 1794?",
+          "digest": "Across Caribbean sugar plains, enslaved families in Saint-Domingue refused to wait for speeches in Paris. Rising from 1791 in a huge revolt, Black troops led by Toussaint Louverture beat colonial armies and forced…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Rights Charter): Olympe de Gouges, Declaration of the Rights of Woman, September 1791",
+          "provenance": "Adapted for KS3 from Olympe de Gouges, Déclaration des droits de la femme et de la citoyenne (1791).",
+          "summary": "“Woman is born free and remains equal to man in rights... Woman has the right to mount the scaffold; she must equally have the right to mount the speaker’s platform.”"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Law Code): The Law of Suspects Passed by the Convention, 17 September 1793",
+          "provenance": "Adapted for KS3 from the Decree of 17 September 1793 (Law of Suspects), Archives Parlementaires.",
+          "summary": "“Suspect persons are those who, either by their conduct, their friendships, their remarks, or their writings, show themselves friends of tyranny... Those who cannot prove how they earn a living or obtain civic certificates shall be imprisoned.”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Speech): Maximilien Robespierre Defends Virtue and Terror, February 1794",
+          "provenance": "Adapted for KS3 from Maximilien Robespierre, speech to the National Convention, 5 February 1794.",
+          "summary": "“If the spring of popular government in time of peace is virtue, the springs of popular government in revolution are at once virtue and terror: virtue, without which terror is fatal; terror, without which virtue is powerless.”"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Prison Letter): Charlotte Corday Explains Killing Marat, 15 July 1793",
+          "provenance": "Adapted for KS3 from Charlotte Corday, farewell letter to her father from the Conciergerie prison, 15 July 1793.",
+          "summary": "“I killed one man to save a hundred thousand, a villain to save innocent lives, a savage beast to give rest to my country. Before leaving Normandy I already gave up my own life.”"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Portrait & Colonial Record): Toussaint Louverture & Saint-Domingue’s Push for Freedom, 1794",
+          "provenance": "Portrait of Toussaint Louverture (early 19th-century engraving after Denis Volozan / Gragnon-Lacoste, NYPL Digital…",
+          "summary": "Formerly enslaved coachman Toussaint Louverture led disciplined Black armies across Saint-Domingue. Only after enslaved fighters defeated royalists and stalled British and Spanish invaders did delegates in Paris outlaw slavery in February 1794."
+        }
+      ],
+      "vocab": [
+        "Jacobin",
+        "Sans-culottes",
+        "Guillotine",
+        "Reign of Terror",
+        "Committee of Public Safety",
+        "Abolition Decree",
+        "King Louis XVI",
+        "Paris Market Women (Poissardes)",
+        "Olympe de Gouges",
+        "Toussaint Louverture",
+        "Maximilien Robespierre",
+        "Napoleon Bonaparte",
+        "Francisco de Goya",
+        "Mary Wollstonecraft",
+        "Female Reformers & Chartist Women",
+        "Millicent Fawcett",
+        "Emmeline Pankhurst",
+        "Lydia Becker",
+        "Princess Sophia Duleep Singh",
+        "Emily Wilding Davison",
+        "Edith Garrud",
+        "Sylvia Pankhurst",
+        "Nancy Astor"
+      ]
+    },
+    {
+      "id": "l3_napoleon_bonaparte",
+      "index": 2,
+      "title": "Enquiry 3: Napoleon Bonaparte (1799–1815)",
+      "enquiry": "Was Napoleon the heir to the French Revolution or a new European tyrant?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "aor_l3_napoleon_bonaparte",
+          "tariff": "Enquiry Writing • Balanced Judgement (3 Paragraphs • KS3)",
+          "prompt": "“Napoleon was a tyrant who betrayed the French Revolution.” How far do you agree?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "1799 Coup to 1804 Self-Coronation (1799–1804)",
+          "question": "How did Napoleon rise from army general to self-crowned Emperor by 1804?",
+          "digest": "After Robespierre fell, France’s corrupt five-man Directory stumbled through rising food bills and drifting wars while citizens longed for steady order. In November 1799, ambitious young general Napoleon Bonaparte…"
+        },
+        {
+          "step": 2,
+          "title": "The Code Civil & Napoleon’s Double Standard (1802–1804)",
+          "question": "Why do the 1804 Code Civil and 1802 slavery law show a sharp paradox?",
+          "digest": "For millions of French men, Napoleon’s 1804 Code Civil looked like practical revolution saved from chaos. Men gained equal courts, protected faiths, and state or army posts won by talent rather than noble birth. Yet…"
+        },
+        {
+          "step": 3,
+          "title": "Trafalgar, Spain & Goya’s Witness (1805–1808)",
+          "question": "Why could Napoleon conquer continental capitals yet never break Britain or Spain?",
+          "digest": "No European army beat Napoleon on land from Berlin to Vienna. Yet Admiral Nelson’s fleet smashed French warships at Trafalgar in 1805, so Britain ruled the waves. Blocked from invading, Napoleon tried starving British…"
+        },
+        {
+          "step": 4,
+          "title": "The 1812 Retreat from Moscow (1812)",
+          "question": "Why did invading Russia in 1812 destroy the core of Napoleon’s army?",
+          "digest": "When Tsar Alexander I quit France’s British trade ban, Napoleon gambled everything on invading Russia in June 1812. Over 600,000 soldiers speaking twenty languages marched eastward beneath blistering summer sun,…"
+        },
+        {
+          "step": 5,
+          "title": "Waterloo & Napoleon’s Legacy (1815)",
+          "question": "How did the Battle of Waterloo end Napoleon’s rule—and what ideas survived him?",
+          "digest": "Exiled to tiny Elba island after allied armies took Paris in 1814, Napoleon slipped past British ships in March 1815. Cheering veterans soon rallied to his eagle banners for one last Hundred Days gamble. Muddy fields…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Colonial Edict & Letter): Restoring Slavery vs Saint-Domingue’s Stand, 1802",
+          "provenance": "Law of 30 Floréal Year X (20 May 1802) paired with Toussaint Louverture’s recorded warning upon capture (June 1802).",
+          "summary": "In May 1802, Napoleon’s government decreed: “Slavery shall be maintained in accordance with the laws prior to 1789.” Writing from prison before dying in French alpine cold, Toussaint Louverture warned: “In overthrowing me, you have cut down only the trunk of…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Law Book): Selections from Napoleon’s Code Civil, 1804",
+          "provenance": "Adapted for KS3 from Code Civil des Français (1804), Books I & III.",
+          "summary": "“Article 8: Every Frenchman shall enjoy civil rights... Article 213: The husband owes protection to his wife; the wife owes obedience to her husband. Article 217: A wife cannot give, pledge, or acquire property without her husband’s written consent.”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Painting): J. M. W. Turner, The Battle of Trafalgar, 21 October 1805 (Painted 1822)",
+          "provenance": "J. M. W. Turner, The Battle of Trafalgar, 21 October 1805 (oil on canvas, 1822–24, Royal Museums Greenwich, Public…",
+          "summary": "Turner’s huge canvas packs HMS Victory at the smoky centre of the battle line, showing how Nelson’s victory off Spain permanently broke French and Spanish sea power."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Soldier Memoir): Sergeant Adrien Bourgogne on the Moscow Retreat, November 1812",
+          "provenance": "Adapted for KS3 from Memoirs of Sergeant Bourgogne, 1812–1813.",
+          "summary": "“The cold was so fierce our tears froze on our cheeks. Horses fell dead along the snow track, and starving men fought over frozen horseflesh around fires built of broken ammunition wagons while Cossacks waited in the woods.”"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Battlefield Letter): A British Officer Writes Home After Waterloo, 19 June 1815",
+          "provenance": "Synthesised for KS3 from contemporary British officer accounts printed in London newspapers, late June 1815.",
+          "summary": "“Our squares stood solid through six terrible charges of French cavalry; never did men fall thicker yet hold steadier. When dark Prussian coats poured out of the woods on our left around seven, the French broke and ran.”"
+        }
+      ],
+      "vocab": [
+        "Coup d’État",
+        "Code Civil",
+        "Emperor",
+        "Guerrilla War",
+        "Continental System",
+        "Waterloo",
+        "King Louis XVI",
+        "Paris Market Women (Poissardes)",
+        "Olympe de Gouges",
+        "Toussaint Louverture",
+        "Maximilien Robespierre",
+        "Napoleon Bonaparte",
+        "Francisco de Goya",
+        "Mary Wollstonecraft",
+        "Female Reformers & Chartist Women",
+        "Millicent Fawcett",
+        "Emmeline Pankhurst",
+        "Lydia Becker",
+        "Princess Sophia Duleep Singh",
+        "Emily Wilding Davison",
+        "Edith Garrud",
+        "Sylvia Pankhurst",
+        "Nancy Astor"
+      ]
+    },
+    {
+      "id": "l4_revolution_abroad_reform_home",
+      "index": 3,
+      "title": "Enquiry 4: Revolution Abroad and Reform at Home (1792–1848)",
+      "enquiry": "Why did revolutions shake Europe (1830 & 1848) while Britain chose gradual reform?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "aor_l4_revolution_abroad_reform_home",
+          "tariff": "Enquiry Writing • Comparative Explanation (2 Paragraphs •…",
+          "prompt": "What do sources from Wollstonecraft, Peterloo, Chartism, and Europe’s 1848 uprisings reveal about why Britain chose gradual reform while Europe erupted?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "1792 Wollstonecraft & Europe’s 1830 Barricades (1792–1830)",
+          "question": "Why did Paris explode behind street barricades again in July 1830?",
+          "digest": "In a quiet London room in 1792, writer Mary Wollstonecraft finished Rights of Woman in six fierce weeks. She urged Britain to give girls equal schooling and women true rights. After 1815, however, crowned kings banned…"
+        },
+        {
+          "step": 2,
+          "title": "Britain’s Choice: Peterloo to the 1832 Reform Act (1819–1832)",
+          "question": "How did the 1832 Great Reform Act calm riots yet bar women?",
+          "digest": "Britain’s streets burned with anger too. Under clear August skies in 1819, sixty thousand families marched peacefully to St Peter’s Field at Peterloo for fair MPs. Cavalry charged straight into green-ribboned Manchester…"
+        },
+        {
+          "step": 3,
+          "title": "Chartism & Female Political Unions (1838–1848)",
+          "question": "How did Chartists and Female Political Unions campaign after 1832?",
+          "digest": "Shut out in 1832, northern mill hands, weavers, and clerks launched Chartism around the 1838 People’s Charter. Millions rallied beside torchlit moors demanding votes for all men, secret ballot boxes so landlords stayed…"
+        },
+        {
+          "step": 4,
+          "title": "1848 Across Europe: The Springtime of Peoples (1848)",
+          "question": "Why did 1848 revolts rock Paris, Vienna, and Berlin as London held firm?",
+          "digest": "Just as British Chartists met calmly at Kennington Common in London in April 1848, Europe exploded into the Springtime of Peoples . Crop blight and high bread prices hit kingdoms where kings banned unions and blocked…"
+        },
+        {
+          "step": 5,
+          "title": "Gradual Reform vs Sudden Barricades (1832–1884)",
+          "question": "Why did MPs pass the 1867 and 1884 Reform Acts slowly after 1848?",
+          "digest": "Watching Paris burn in 1830 and 1848 taught cautious British MPs one clear lesson: not to block every change. In 1846, Parliament cooled street anger by scrapping the Corn Laws so bread prices fell. Step by step, the…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Treatise): Mary Wollstonecraft, A Vindication of the Rights of Woman, 1792",
+          "provenance": "Adapted for KS3 from Mary Wollstonecraft, A Vindication of the Rights of Woman (London, 1792).",
+          "summary": "“I do not wish women to have power over men; but over themselves... If half of humankind be excluded from equal education and civil rights, how can any society boast that it is built on liberty?”"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Eyewitness Memoir): Samuel Bamford on Women’s Presence at Peterloo, August 1819",
+          "provenance": "Adapted for KS3 from Samuel Bamford, Passages in the Life of a Radical (1844 memoir of 16 August 1819).",
+          "summary": "“At the front of our Middleton column walked bands of neat, clean-dressed women reform members carrying green ribbons. When cavalry struck with flat and sharp sabres, unarmed women and mothers lay bruised beside the hustings.”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Address): The Newcastle Female Political Union Speaks Out, February 1839",
+          "provenance": "Adapted for KS3 from Address of the Female Political Union of Newcastle-upon-Tyne to their Fellow Countrywomen…",
+          "summary": "“We have been told that politics are not the province of women. Is it not our province to know why our husbands’ hard toil leaves our cupboards bare while lawmakers sit in comfort? Let every British mother sign for the Charter!”"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Daguerreotype Photograph): The Great Chartist Meeting on Kennington Common, 10 April 1848",
+          "provenance": "William Edward Kilburn, View of the Great Chartist Meeting on Kennington Common, 10 April 1848 (Royal Collection Trust,…",
+          "summary": "In one of Britain’s earliest crowd photographs, tens of thousands stand orderly across south London’s grass beneath speakers’ carriages as Europe’s 1848 barricades raged across France and Austria."
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Vienna Leaflet): Citizens Demand Constitutional Freedoms, March 1848",
+          "provenance": "Synthesised for KS3 from Viennese March 1848 student and artisan broadsides.",
+          "summary": "“Free press! A public constitution! Abolish secret censorship and feudal dues at once! What Paris workers won in February, students and artisans across Vienna claim today.”"
+        }
+      ],
+      "vocab": [
+        "July Revolution",
+        "Peterloo",
+        "Great Reform Act",
+        "Chartism",
+        "Barricade",
+        "Springtime of Peoples",
+        "King Louis XVI",
+        "Paris Market Women (Poissardes)",
+        "Olympe de Gouges",
+        "Toussaint Louverture",
+        "Maximilien Robespierre",
+        "Napoleon Bonaparte",
+        "Francisco de Goya",
+        "Mary Wollstonecraft",
+        "Female Reformers & Chartist Women",
+        "Millicent Fawcett",
+        "Emmeline Pankhurst",
+        "Lydia Becker",
+        "Princess Sophia Duleep Singh",
+        "Emily Wilding Davison",
+        "Edith Garrud",
+        "Sylvia Pankhurst",
+        "Nancy Astor"
+      ]
+    },
+    {
+      "id": "l5_petitions_to_deeds_not_words",
+      "index": 4,
+      "title": "Enquiry 5: From Petitions to “Deeds, Not Words” (1866–1910)",
+      "enquiry": "Why did the Votes for Women movement split into Suffragists and Suffragettes?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "aor_l5_petitions_to_deeds_not_words",
+          "tariff": "Enquiry Writing • Causal Explanation (2 Paragraphs • KS3)",
+          "prompt": "How far did the campaign for Votes for Women change in tactics, pace, and unity between 1866 and 1910?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "1866 Petition, Lydia Becker & Local Gains (1866–1896)",
+          "question": "Why did polite petitions after 1866 still fail to win national votes?",
+          "digest": "One thick scroll tied with ribbon carried 1,499 women’s signatures into Parliament in 1866 via MP John Stuart Mill . MPs chuckled and voted his motion down, even while broadening male votes in 1867 and 1884. Manchester…"
+        },
+        {
+          "step": 2,
+          "title": "Fawcett & the Peaceful NUWSS (1897 Onwards)",
+          "question": "How did Millicent Fawcett’s Suffragists try to persuade Parliament and men voters?",
+          "digest": "After thirty years of scattered town clubs, seventeen suffrage groups united inside the NUWSS in 1897 under calm leader Millicent Fawcett . She firmly argued that only polite, lawful persuasion could ever prove women…"
+        },
+        {
+          "step": 3,
+          "title": "1903: Pankhursts, Annie Kenney & “Deeds, Not Words”",
+          "question": "Why did Emmeline Pankhurst and Annie Kenney launch the militant WSPU in 1903–1905?",
+          "digest": "In a Manchester parlour on 10 October 1903, widow Emmeline Pankhurst launched the women-only WSPU . Sick of forty quiet years with zero laws passed, her group cried: “Deeds, not words.” Words alone had failed. Her bold…"
+        },
+        {
+          "step": 4,
+          "title": "1908 Banners & Indian Princess Sophia Duleep Singh",
+          "question": "How did 1908 Women’s Sunday and Sophia Duleep Singh widen support?",
+          "digest": "Before turning to arson, the WSPU dazzled London with vast peaceful pageants. On Women’s Sunday , 21 June 1908, brass bands led seven coloured routes into Hyde Park. Up to half a million watched beneath purple, white,…"
+        },
+        {
+          "step": 5,
+          "title": "Broken Promises & Black Friday (1910)",
+          "question": "Why did Black Friday and the failed 1910 Conciliation Bill end trust?",
+          "digest": "Suffragettes paused protests through 1910, hoping cross-party MPs would pass a compromise Conciliation Bill . Instead, Prime Minister Herbert Asquith dropped the bill and called an election, crushing hopes in one…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Speech): Lydia Becker Defends Votes for Women in Manchester, April 1868",
+          "provenance": "Adapted for KS3 from Lydia Becker, address to the first public Votes for Women rally at Manchester’s Free Trade Hall,…",
+          "summary": "“If women are called upon to obey the laws, to pay taxes, and to hold property like their brothers, on what rule of justice are they told that politics are too high or too dirty for their hands?”"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Statement): Millicent Fawcett Explains Why NUWSS Rejected Violence, 1909",
+          "provenance": "Synthesised for KS3 from Millicent Fawcett’s letters and NUWSS circular statements (1908–1909).",
+          "summary": "“Our work is to convert the public mind and win steady friends inside the House of Commons. Every broken shop window hands our enemies an excuse to claim women lack the self-control needed for citizenship.”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Memoir): Mill Worker Annie Kenney Describes the 1905 Manchester Arrest",
+          "provenance": "Adapted for KS3 from Annie Kenney, Memories of a Militant (1924).",
+          "summary": "“We felt we had waited silently while polite ladies’ tea parties changed nothing. When I stood upon my chair and asked Sir Edward Grey if the Liberal government would give women votes, strong men dragged us down the steps—and the very next morning every paper…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Tax Resistance Record): Princess Sophia Duleep Singh Confronts Bailiffs, 1911",
+          "provenance": "Adapted from Women’s Tax Resistance League records and newspaper reports (1910–1911, Royal Collection / British…",
+          "summary": "When bailiffs seized Princess Sophia Duleep Singh’s diamond ring to pay unpaid dog and carriage taxes, her fellow suffragettes bought it back at auction and returned it in cheers. Her slogan remained crisp: “When the women of England are enfranchised I shall…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Leaflet & Map): Official Programme of Women’s Sunday, 21 June 1908",
+          "provenance": "Official WSPU Programme for Women’s Sunday, 21 June 1908 (LSE Women’s Library / Wikimedia Commons, Public Domain).",
+          "summary": "Seven coloured processions converged from across London to Hyde Park’s twenty speaker platforms, listing bands, white-clad stewards, and suffrage colours purple, white, and green."
+        }
+      ],
+      "vocab": [
+        "Suffrage",
+        "Suffragist",
+        "Suffragette",
+        "NUWSS",
+        "WSPU",
+        "Black Friday",
+        "King Louis XVI",
+        "Paris Market Women (Poissardes)",
+        "Olympe de Gouges",
+        "Toussaint Louverture",
+        "Maximilien Robespierre",
+        "Napoleon Bonaparte",
+        "Francisco de Goya",
+        "Mary Wollstonecraft",
+        "Female Reformers & Chartist Women",
+        "Millicent Fawcett",
+        "Emmeline Pankhurst",
+        "Lydia Becker",
+        "Princess Sophia Duleep Singh",
+        "Emily Wilding Davison",
+        "Edith Garrud",
+        "Sylvia Pankhurst",
+        "Nancy Astor"
+      ]
+    },
+    {
+      "id": "l6_militancy_martyrdom_backlash",
+      "index": 5,
+      "title": "Enquiry 6: Militancy, Martyrdom & Backlash (1909–1914)",
+      "enquiry": "Did Suffragette militancy help or harm the fight for the vote?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "aor_l6_militancy_martyrdom_backlash",
+          "tariff": "Enquiry Writing • Balanced Judgement (3 Paragraphs • KS3)",
+          "prompt": "What do primary sources on hunger strikes, the 1913 Cat and Mouse Act, and Emily Wilding Davison reveal about whether Suffragette militancy helped or harmed the cause?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "1911 Census Boycott, Arson & Jiu-Jitsu (1911–1913)",
+          "question": "How did WSPU protests shift from the 1911 Census Boycott by 1912?",
+          "digest": "Militancy did not always mean breaking glass. On census night 2 April 1911 , thousands staged the Census Boycott . Women walked Trafalgar Square until dawn or wrote boldly across count forms: “No vote, no census!” When…"
+        },
+        {
+          "step": 2,
+          "title": "Hunger Strikes & Prison Force-Feeding (1909–1913)",
+          "question": "What did force-feeding and Constance Lytton expose inside jails?",
+          "digest": "Behind locked iron doors in Holloway Jail, artist Marion Wallace Dunlop refused food in July 1909. She began the Suffragette hunger strike after warders denied her political-prisoner status and kept her with common…"
+        },
+        {
+          "step": 3,
+          "title": "The 1913 Cat and Mouse Act (1913)",
+          "question": "How did the 1913 Cat and Mouse Act work—and backfire on ministers?",
+          "digest": "Fearing deaths in jail would make martyrs, MPs passed the April 1913 Cat and Mouse Act . Weakened prisoners went home temporarily on licence just long enough to eat, wash, and walk again. Once strong enough, waiting…"
+        },
+        {
+          "step": 4,
+          "title": "Emily Wilding Davison at the Derby (June 1913)",
+          "question": "What happened at Epsom Derby on 4 June 1913—and what clues remain?",
+          "digest": "Under roaring hooves on 4 June 1913 , veteran Suffragette Emily Wilding Davison ducked beneath the crowd rail at the Epsom Derby . She stepped right into the path of King George V’s galloping horse, Anmer . Caught on…"
+        },
+        {
+          "step": 5,
+          "title": "Did Militancy Help or Spark Deadly Backlash? (1912–1914)",
+          "question": "Did militancy help or trigger backlash before August 1914?",
+          "digest": "By hot July 1914, militancy left Britain torn down the middle. Many voters felt disgust at police blows on Black Friday, force-feeding tubes, and frail women hunted day and night under Cat and Mouse chases. Yet arson…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Cartoon): Punch Jokes About Edith Garrud’s Suffragette Jiu-Jitsu, July 1910",
+          "provenance": "Arthur Wallis Mills, “The Suffragette That Knew Jiu-Jitsu,” Punch magazine, 6 July 1910 (Wikimedia Commons, Public…",
+          "summary": "Captioned “The Suffragette That Knew Jiu-Jitsu,” this cartoon depicts tiny skilled martial-arts women flipping towering burly policemen over their shoulders on a London pavement."
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Prison Testimony): Lady Constance Lytton on Disguising Herself as “Jane Warton”, 1910",
+          "provenance": "Adapted for KS3 from Constance Lytton, Prisons and Prisoners: Some Personal Experiences (1914).",
+          "summary": "“When I was arrested under my own title, prison doctors checked my weak heart and freed me kindly. Disguised in drab tweed as plain seamstress Jane Warton, nobody bothered to test my heart—for four days I was pinned down and force-fed with steel gags.”"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Newsreel Frame): Emily Wilding Davison on the Epsom Derby Turf, 4 June 1913",
+          "provenance": "Still frame from contemporary 4 June 1913 Pathé newsreel of the Epsom Derby (British Pathé / Wikimedia Commons, Public…",
+          "summary": "Captured on Pathé newsreel film, the lone woman ducked beneath the crowd rail right at Tattenham Corner seconds before King George V’s galloping horse Anmer crashed into her at forty miles an hour."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Poster): National League for Opposing Woman Suffrage, c. 1910",
+          "provenance": "Anti-Suffrage election/campaign poster, c. 1910 (John Hassall / National League for Opposing Woman Suffrage, Wikimedia…",
+          "summary": "Titled “A Suffragette’s Home,” John Hassall’s colour anti-suffrage poster shows a scowling working man returning home cap in hand to a weeping daughter slumped across a bare table beside a smoking oil lamp, a crying toddler on the floor next to a doll and…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Parliamentary Debate): MPs Debate the Cat and Mouse Bill & Militant Backlash, April 1913",
+          "provenance": "Synthesised for KS3 from Hansard Commons debates on the Prisoners (Temporary Discharge for Ill Health) Bill, April 1913.",
+          "summary": "Home Secretary McKenna warned the Commons: “These women seek suicide in prison to blackmail the state.” Yet backbench MPs complained: “Arson has turned half our supporters away—how can we vote suffrage while pillar boxes burn?”"
+        }
+      ],
+      "vocab": [
+        "Census Boycott",
+        "Hunger Strike",
+        "Force-Feeding",
+        "Cat and Mouse Act",
+        "Jiu-jitsu",
+        "Backlash",
+        "King Louis XVI",
+        "Paris Market Women (Poissardes)",
+        "Olympe de Gouges",
+        "Toussaint Louverture",
+        "Maximilien Robespierre",
+        "Napoleon Bonaparte",
+        "Francisco de Goya",
+        "Mary Wollstonecraft",
+        "Female Reformers & Chartist Women",
+        "Millicent Fawcett",
+        "Emmeline Pankhurst",
+        "Lydia Becker",
+        "Princess Sophia Duleep Singh",
+        "Emily Wilding Davison",
+        "Edith Garrud",
+        "Sylvia Pankhurst",
+        "Nancy Astor"
+      ]
+    },
+    {
+      "id": "l7_war_1918_and_equal_vote",
+      "index": 6,
+      "title": "Enquiry 7: War, 1918 & the Ten-Year Wait (1914–1928)",
+      "enquiry": "Why did women win partial votes in 1918 before gaining equal votes in 1928?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "aor_l7_war_1918_and_equal_vote",
+          "tariff": "Enquiry Writing • Two-Part Explanation (2 Paragraphs • KS3)",
+          "prompt": "Explain why some women won the vote in 1918 — and why full equality took until 1928.",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "1914 Truce & “Canary Girls” (1914–1917)",
+          "question": "How did “Canary Girls” and 900,000 war workers challenge old excuses?",
+          "digest": "Within days of war breaking out in August 1914, both NUWSS and WSPU leaders called a calm truce. Ministers emptied prison cells and freed jailed suffragettes across Britain. As millions of men left for the front, over…"
+        },
+        {
+          "step": 2,
+          "title": "Sylvia Pankhurst & Soldiers’ Votes Crisis (1916–1917)",
+          "question": "What other forces besides war work pushed MPs toward reform in 1917?",
+          "digest": "Older books called 1918 a simple thank-you gift for war work, yet modern scholars point to harder practical causes. Old voting laws blocked returning troops who left home to fight, forcing MPs to pass a Soldier Bill. At…"
+        },
+        {
+          "step": 3,
+          "title": "The 1918 Representation of the People Act (Feb 1918)",
+          "question": "Why was the February 1918 Act a huge breakthrough—yet still deeply unequal?",
+          "digest": "Ink dried on the Representation of the People Act on 6 February 1918 , breaking the 1832 male-only lock. Overnight, around 8.4 million British women won parliamentary votes at last. Yet deep unfairness stayed inside…"
+        },
+        {
+          "step": 4,
+          "title": "Women in Parliament & the Ten-Year Campaign (1919–1927)",
+          "question": "How did Nancy Astor and NUSEC push past the age-thirty barrier?",
+          "digest": "Half-won freedom did not close campaign offices. In 1918, Constance Markievicz became the first woman elected to Parliament, yet refused her seat for Irish freedom. In December 1919, Nancy Astor took her seat inside the…"
+        },
+        {
+          "step": 5,
+          "title": "1928: The Equal Franchise Act Completes the Journey (1928)",
+          "question": "How did the July 1928 Equal Franchise Act give women equal ballots?",
+          "digest": "Ten calm years of female ballots silenced old claims that young women would ruin British politics. On 2 July 1928 , Prime Minister Stanley Baldwin finally signed the Equal Franchise Act into law. Every woman aged…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Worker Account): Munitions Worker Caroline Webb on Woolwich Arsenal, 1917",
+          "provenance": "Synthesised for KS3 from Imperial War Museum oral testimonies of Woolwich Arsenal TNT workers (1916–1918).",
+          "summary": "“Handling TNT powder turned our faces bright yellow like canaries and stained our hands deep orange. Yet at the end of a twelve-hour shift we took home barely half the man’s rate for identical shells—nobody could claim anymore that women lacked stamina or…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Photograph & Campaign): Sylvia Pankhurst Organising Working-Class Mothers in East London",
+          "provenance": "Photograph of Sylvia Pankhurst (with son Richard, LSE / Wikimedia Commons, No restrictions).",
+          "summary": "Unlike her mother and sister Christabel, Sylvia Pankhurst refused to silence suffrage during the war, building the East London Federation of Suffragettes with nurseries, cost-price kitchens, and a call for full adult votes regardless of property."
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Hansard Debate): Why Parliament Set Women’s Age at Thirty in 1918",
+          "provenance": "Synthesised for KS3 from 1917–1918 House of Commons debates on the Representation of the People Bill.",
+          "summary": "Walter Long MP explained to the Commons: “Because men’s lives have been lost in the war, giving votes to all women at twenty-one would leave females outnumbering male voters by over a million. Thirty gives a fair trial.”"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Speech): Millicent Fawcett Welcomes the 1917 Breakthrough, March 1917",
+          "provenance": "Adapted for KS3 from Millicent Fawcett’s speeches and NUSEC addresses on wartime service (1917–1918).",
+          "summary": "“The war has revolutionised the industrial position of women; it has found them serfs and left them free. When the Speaker’s Conference recommended votes for women, it ended a fifty-year siege led by patient, persistent faith.”"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Newspaper Editorial): Reacting to the Equal Franchise Act, July 1928",
+          "provenance": "Synthesised for KS3 from Manchester Guardian & Times press reaction to Royal Assent on 2 July 1928.",
+          "summary": "“At long last, sixty-two years after John Stuart Mill stood up in 1866, the absurd split between daughter at twenty-one and mother at thirty vanishes. Today every adult woman steps onto the electoral roll beside her brother.”"
+        }
+      ],
+      "vocab": [
+        "Canary Girls",
+        "Representation of the People Act (1918)",
+        "Sylvia Pankhurst",
+        "Equal Franchise Act (1928)",
+        "Nancy Astor",
+        "Revisionist View",
+        "King Louis XVI",
+        "Paris Market Women (Poissardes)",
+        "Olympe de Gouges",
+        "Toussaint Louverture",
+        "Maximilien Robespierre",
+        "Napoleon Bonaparte",
+        "Francisco de Goya",
+        "Mary Wollstonecraft",
+        "Female Reformers & Chartist Women",
+        "Millicent Fawcett",
+        "Emmeline Pankhurst",
+        "Lydia Becker",
+        "Princess Sophia Duleep Singh",
+        "Emily Wilding Davison",
+        "Edith Garrud"
+      ]
+    }
+  ]
+}

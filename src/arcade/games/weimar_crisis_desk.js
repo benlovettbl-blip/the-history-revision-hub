@@ -1,80 +1,162 @@
 /**
- * Visual Showcase Game 3: "Chancellor on the Brink: Weimar Crisis Desk (1918–1933)"
- * Gold Standard v3 — Official History Escape Room & Ministerial Crisis Edition
+ * Weimar Crisis Desk (1918–1933) — HistoryStep v4 Gold Standard
+ * Distanced Disciplinary Role: Chancellery Archive Analyst / Parliamentary Clerk
  *
- * Features:
- *   - Unified HistoryStep Escape Room Brand Bar & Cover Launchpad
- *   - 2-Scene Voiced Atmospheric 1918–1929 Cinematic Opening (`weimar_pro_1..2`)
- *   - 5 Era-Verified Archival Source Plates with Interactive 2.4× Brass Magnifying Loupe
- *   - Explicit "What To Do & Why" Task Directive Banners + Grounded 5-Record Cabinet Case File
- *   - Live Loaf-of-Bread Hyperinflation Ticker + Article 48 Presidential Decree Temptation (-12% Democracy!)
- *   - 2-Scene Voiced Atmospheric January 1933 Cinematic Ending (`weimar_end_1..2`)
- *   - Official GCSE Weimar Workbook Back-Cover Homework Verification Code Card
+ * Ethical Tier 2 Guardrails:
+ *   - Analytical, sober tone throughout; no first-person victim/perpetrator roles.
+ *   - No celebratory fanfare, bomb sounds, or score-penalty fail-states.
+ *   - Bread Price, Unemployment, and Article 48 decrees are non-punitive historical indicators.
+ *
+ * Canonical Alignment:
+ *   - Edexcel GCSE Weimar & Nazi Germany (`data/weimar_nazi_germany.json`)
+ *   - AQA GCSE Germany (`data/aqa_germany.json`)
  */
 
-import { arcadeAudio, getArcadePersonalBest, saveArcadePersonalBest } from '../arcade_audio.js';
+import { arcadeAudio } from '../arcade_audio.js';
 import { PeriodChamberMusic } from './period_chamber_music.js';
 import { generateQuestionId, recordQuestionResult } from '../../storage.js';
 import {
   renderEscapeBrandBarHTML,
+  renderEscapeA11yToolbarHTML,
+  bindEscapeA11yDelegation,
   renderTaskDirectiveBannerHTML,
   renderHistoricalCaseFileHTML,
   renderAtmosphericCinemaHTML,
-  renderWorkbookCodeCardHTML,
   createEscapeCinemaVoicePlayer,
+  renderGlossaryTermHTML,
+  createSoftPacingTimer,
+  renderSoftPacingClockHTML,
+  createDiagnosticCooldown,
+  renderDiagnosticCooldownHTML,
+  createThreeTierHintController,
+  renderThreeTierHintPanelHTML,
+  renderAutomatedSelfDebriefHTML,
+  bindAutomatedSelfDebrief,
 } from '../../interactive_labs/escape_room_brand.js';
+
+const STORAGE_KEY = 'hh_er_weimar_v4_state';
+const VERIFICATION_PHRASE = 'ARTICLE 48 AND DEPRESSION HOLLOWED WEIMAR DEMOCRACY';
+const VERIFICATION_SLOT_LABEL = 'WEIMAR GERMANY (1918–1933)';
+
+const GLOSSARY = {
+  article48: [
+    'Article 48',
+    'An emergency clause in the Weimar Constitution. It let the President pass laws as decrees without a Reichstag vote.',
+  ],
+  pr: [
+    'Proportional Representation',
+    'A voting system giving parties seats matching their exact vote share. It created fair results but weak, short-lived coalitions.',
+  ],
+  freikorps: [
+    'Freikorps',
+    'Armed bands of ex-soldiers formed after 1918. They hated the Republic and crushed left-wing uprisings.',
+  ],
+  passiveResistance: [
+    'Passive Resistance',
+    'A peaceful strike ordered in 1923. Ruhr workers stopped mining coal for occupying French and Belgian troops.',
+  ],
+  rentenmark: [
+    'Rentenmark',
+    'A temporary currency launched in November 1923. Its limited supply was backed by German land and factories.',
+  ],
+  dawesPlan: [
+    'Dawes Plan',
+    'A 1924 deal lowering yearly reparations and bringing 800 million gold marks in US loans to Germany.',
+  ],
+  locarno: [
+    'Locarno Treaties',
+    '1925 agreements where Germany accepted its western borders with France and Belgium peacefully.',
+  ],
+  youngPlan: [
+    'Young Plan',
+    'A 1929 deal cutting reparations from £6.6 billion to £2 billion and stretching payments to 1988.',
+  ],
+  reparations: [
+    'Reparations',
+    'War damages Germany had to pay Allied countries under the 1919 Treaty of Versailles.',
+  ],
+  hyperinflation: [
+    'Hyperinflation',
+    'Extreme, rapid price rises when printed money loses trust. By autumn 1923, bread cost 200 billion marks.',
+  ],
+  putsch: [
+    'Putsch',
+    'A sudden, armed attempt to overthrow a government by force, such as in Berlin (1920) or Munich (1923).',
+  ],
+  coalition: [
+    'Coalition',
+    'A government formed when several political parties join together to reach a majority in parliament.',
+  ],
+  diktat: [
+    'Diktat',
+    'A dictated peace forced on a defeated country without negotiation. Germans used this word for the Treaty of Versailles.',
+  ],
+  reichswehr: [
+    'Reichswehr',
+    'Germany’s regular army under the Weimar Republic. Versailles capped it at 100,000 troops.',
+  ],
+  meinKampf: [
+    'Mein Kampf',
+    'Hitler’s 1924 book dictated at Landsberg Fortress. It set out his racial ideas and plans for expansion.',
+  ],
+};
+
+function g(key) {
+  const entry = GLOSSARY[key];
+  return entry ? renderGlossaryTermHTML(entry[0], entry[1]) : '';
+}
 
 const WEIMAR_PROLOGUE = [
   {
     voClip: 'weimar_pro_1',
-    credit: 'HISTORYSTEP PRESENTS • BERLIN, NOVEMBER 1918',
+    credit: 'ARCHIVE BRIEFING • BERLIN, NOVEMBER 1918',
     heading: 'Birth of a Fragile Republic',
     img: '/images/upgraded/gcse-p3/weimar_l01_banner_berlin_revolution_1918.jpg',
     alt: 'November 1918 Berlin street crowd carrying banner supporting the Ebert-Scheidemann government',
     caption:
-      'Berlin, November 1918 • Crowds rally for the new Ebert–Scheidemann Republic ("Für die Regierung Ebert-Scheidemann") after the Kaiser’s abdication',
+      'Berlin, November 1918 • Crowds rally for the Ebert–Scheidemann government after the Kaiser abdicated.',
     vignette: 'gold',
-    narration:
-      'Berlin, November 1918. Out of war, starvation, and the Kaiser’s abdication, Germany’s new Weimar Republic is born—with proportional representation, votes for women, and emergency Article 48.',
+    narration: () =>
+      `Berlin, November 1918. Out of war, hunger, and the Kaiser’s abdication, the Weimar Republic begins. It brings ${g('pr')}, votes for women, and emergency ${g('article48')}.`,
   },
   {
     voClip: 'weimar_pro_2',
     credit: 'VERSAILLES, PUTSCHES & ECONOMIC SHOCK • 1919–1929',
-    heading: 'Besieged From Left and Right',
+    heading: 'Tested From Left and Right',
     img: '/images/gw_berlin_reichstag_protest_1919.jpg',
     alt: 'Mass demonstration outside the Berlin Reichstag protesting the Treaty of Versailles on 15 May 1919',
     caption:
-      'Berlin Reichstag, 15 May 1919 • Mass demonstration protesting the Treaty of Versailles ("Massendemonstration gegen den Gewaltfrieden")',
+      'Berlin Reichstag, 15 May 1919 • Mass protest against the Treaty of Versailles.',
     vignette: 'crimson',
-    narration:
-      'Attacked by Spartacists on the Left, Freikorps and Nazis on the Right, hyperinflation in 1923, and the Wall Street Crash of 1929—step behind the Chancellor’s desk and try to keep democracy alive.',
+    narration: () =>
+      `Attacks came from Spartacists, ${g('freikorps')}, and Nazis, alongside ${g('hyperinflation')} and the 1929 Crash. Review five Chancellery files to explain how this republic survived 1923 yet fell in 1933.`,
   },
 ];
 
 const WEIMAR_EPILOGUE = [
   {
     voClip: 'weimar_end_1',
-    credit: 'FINALE SCENE 1 OF 2 • 30 JANUARY – MARCH 1933',
+    credit: 'ARCHIVE CONCLUSION 1 OF 2 • JANUARY–MARCH 1933',
     heading: 'Hollowed Out From Within',
     img: '/images/hitler_hindenburg_1933.jpg',
     alt: 'Chancellor Adolf Hitler bowing as he shakes hands with Reich President Paul von Hindenburg in March 1933',
     caption:
-      'Potsdam Day, 21 March 1933 • Newly appointed Chancellor Adolf Hitler bows before Reich President Paul von Hindenburg',
+      'Potsdam Day, 21 March 1933 • Appointed Chancellor Adolf Hitler greets President Paul von Hindenburg.',
     vignette: 'crimson',
-    narration:
-      '30 January 1933. Weimar democracy did not fall to an armed putsch—it was hollowed out from within by six million unemployed, Article 48 decrees, and Von Papen’s fatal backstairs deal with Hindenburg.',
+    narration: () =>
+      `30 January 1933. Weimar democracy did not fall to an armed ${g('putsch')}. Six million jobless citizens, ${g('article48')} decrees, and Von Papen’s backstairs deal with Hindenburg opened the door legally.`,
   },
   {
     voClip: 'weimar_end_2',
-    credit: 'FINALE SCENE 2 OF 2 • WEIMAR REPUBLIC HISTORICAL VERDICT',
-    heading: 'From Stresemann’s Volcano to Dictatorship',
+    credit: 'ARCHIVE CONCLUSION 2 OF 2 • HISTORICAL VERDICT',
+    heading: 'From Fragile Recovery to Collapse',
     img: '/images/upgraded/gcse-p3/weimar_l03_banner_locarno_treaties_1925.jpg',
     alt: 'Foreign Minister Gustav Stresemann with European statesmen at the Locarno Conference in October 1925',
     caption:
-      'Locarno Conference, October 1925 • Gustav Stresemann restored German stability—yet warned that prosperity rested on a volcano of short-term US loans',
+      'Locarno Conference, October 1925 • Gustav Stresemann rebuilt respect abroad, yet warned recovery rested on short-term US loans.',
     vignette: 'gold',
-    narration:
-      'From Stresemann’s Rentenmark and Dawes Plan recovery to Brüning’s decrees and Hitler’s chancellorship, you have traced every turning point of Weimar Germany!',
+    narration: () =>
+      `From the ${g('rentenmark')} and ${g('dawesPlan')} to Brüning’s decrees and Hitler’s appointment, every file connects. Open your Historian’s Case Report to review the full chain.`,
   },
 ];
 
@@ -82,298 +164,455 @@ const CRISIS_DOSSIERS = [
   {
     id: 'kapp_1920',
     year: 'MARCH 1920',
-    shortTab: '1. Kapp (1920)',
-    title: 'Crisis 1: The Kapp Putsch — 5,000 Freikorps March on Berlin!',
+    shortTab: '1. Kapp 1920',
+    title: 'File 1: The Kapp Putsch in Berlin',
     breadPrice: '1.20 Marks',
     breadAlert: false,
     unemployed: '0.4m',
-    leftThreat: 45,
-    rightThreat: 88,
     plateImg: '/images/gw_berlin_reichstag_protest_1919.jpg',
     plateAlt: 'Huge crowd gathered outside the Berlin Reichstag protesting the Treaty of Versailles, May 1919',
     plateCaption:
-      'Archival Plate • Mass nationalist protest outside the Berlin Reichstag against Versailles army & border terms (15 May 1919)',
+      'Archival Plate • Protest outside the Berlin Reichstag against Versailles army and border terms (15 May 1919).',
     clueX: 50,
     clueY: 78,
-    clueBtnLabel: '🔍 Magnify Reichstag Caption & Crowd (2.4×)',
+    clueBtnLabel: 'Zoom Reichstag Caption (2.4×)',
     clueVisual:
-      'Handwritten white German caption across the bottom — "Massendemonstration gegen den Gewaltfrieden" ("against the dictated peace") — beneath tens of thousands of ordinary Berlin civilians.',
-    clueInsight:
-      'Fury over Versailles turned regular army officers against Weimar, so soldiers will NOT shoot right-wing Freikorps—only Berlin’s civilian workers shutting off power, water, and trams can paralyse Kapp’s coup!',
+      'White German caption along the bottom reads "Massendemonstration gegen den Gewaltfrieden" — against the dictated peace.',
+    clueInsightHTML: () =>
+      `Anger at the Versailles ${g('diktat')} turned many officers against Weimar. Soldiers refused to fire on right-wing rebels, so Berlin workers had to defend the Republic.`,
     taskWhat:
-      'Step 1: Magnify the highlighted Reichstag crowd & caption at 2.4× on the left to uncover why the army won’t help you. Step 2: Read General von Seeckt’s telegram and choose the non-military action that defeats Kapp to unlock Crisis #2.',
-    taskWhy:
-      'In 1919 the army crushed left-wing Spartacists ruthlessly, yet in March 1920 it refused to shoot right-wing Freikorps—forcing Ebert to rely on Berlin’s workers.',
+      'Step 1: Zoom the crowd caption (2.4×). Step 2: Pick both the right policy response AND the structural weakness this crisis exposed.',
+    taskWhyHTML: () =>
+      `Berlin had already seen armed clashes in 1919. Now President Ebert faced a fresh threat from right-wing ${g('freikorps')} troops.`,
     caseRecordTitle: '1920 General Strike & Army Bias',
     caseRecordSummary:
-      'Von Seeckt refused to fire on right-wing Freikorps, proving Weimar depended on trade-union workers while the army stayed disloyal.',
-    telegram:
-      'URGENT TELEGRAM: Right-wing nationalist Wolfgang Kapp & Freikorps troops furious at Versailles army cuts (100,000 limit) have seized Berlin! General von Seeckt of the Reichswehr just told President Ebert: "Reichswehr does not fire upon Reichswehr!"',
-    prompt: 'Your own army refuses to shoot the right-wing rebels! How do you save the Weimar Republic before lunchtime?',
-    options: [
+      'Von Seeckt refused to shoot Freikorps rebels; Berlin workers stopped the coup in four days.',
+    briefHTML: () =>
+      `BERLIN TELEGRAM: Wolfgang Kapp and General von Lüttwitz lead 5,000 armed ${g('freikorps')} troops into Berlin. They oppose Versailles army cuts of 100,000 men. General von Seeckt of the ${g('reichswehr')} tells President Ebert: “Reichswehr does not fire upon Reichswehr.”`,
+    art48NoteHTML: () =>
+      `If Ebert tried using ${g('article48')} alone, decrees mean nothing without loyal soldiers to enforce them. Weimar needed mass civilian backing in Berlin while also showing how fragile its constitution remained.`,
+    policyPrompt: 'Step 2A — Which policy response ended the Kapp Putsch?',
+    policyOptions: [
       {
-        label: 'Call a total Berlin General Strike—workers shut off water, gas, power, and trams!',
+        label: 'Order the 100,000-man Reichswehr to open fire on the Freikorps.',
+        correct: false,
+      },
+      {
+        label: 'Hand control of Berlin straight to Wolfgang Kapp without resistance.',
+        correct: false,
+      },
+      {
+        label: 'Call a Berlin General Strike to cut water, gas, power, and trams.',
         correct: true,
-        stabilityDelta: +15,
-        verdict:
-          '🚋 GENIUS MOVE, CHANCELLOR! Kapp can’t govern a capital city with no electricity, no trams, and no running taps! Within 4 days (100 hours), Wolfgang Kapp flees to Sweden!',
-        examNote:
-          'The March 1920 Kapp Putsch exposed the Reichswehr’s right-wing sympathy, yet Berlin workers paralysed the city via a General Strike to rescue the Republic.',
-      },
-      {
-        label: 'Order the 100,000-man Reichswehr to open fire on the Freikorps rebels immediately',
-        correct: false,
-        stabilityDelta: -20,
-        verdict:
-          '🪖 Von Seeckt ignored your order and went for coffee! Never forget: the army crushed left-wing Spartacists in 1919, yet refused to fire on right-wing Freikorps in 1920!',
-        examNote:
-          'Crucial Weimar asymmetry: The army and judiciary (judges) punished left-wing rebels harshly while treating right-wing putschists leniently.',
-      },
-      {
-        label: 'Surrender the Weimar Constitution at once and crown Wolfgang Kapp the new Kaiser',
-        correct: false,
-        stabilityDelta: -30,
-        verdict: '👑 Shortest Chancellorship in German history! Pack your briefcase!',
-        examNote: 'Ebert’s government temporarily fled to Dresden/Stuttgart and defeated Kapp via passive civil paralysis.',
       },
     ],
+    factorPrompt: 'Step 2B — Which structural weakness did March 1920 expose?',
+    factorOptions: [
+      {
+        label: 'Proportional Representation barred trade unions from voting in Berlin.',
+        correct: false,
+      },
+      {
+        label: 'Disloyal army leaders refused to defend democracy against the Right.',
+        correct: true,
+      },
+      {
+        label: 'The Ruhr occupation wiped out middle-class savings before March 1920.',
+        correct: false,
+      },
+    ],
+    wrongPolicyMsg:
+      'Check General von Seeckt’s telegram again. Regular troops refused to fire on fellow ex-soldiers, so only civilian workers could stop Kapp.',
+    wrongFactorMsg:
+      'Check the date and evidence carefully: Proportional Representation did not stop unions voting, and the Ruhr crisis came in 1923. Look at who refused orders in March 1920.',
+    wrongBothMsg:
+      'Re-read both the caption clue and telegram. Army refusal forced workers to shut down water, gas, power, and trams for four days.',
+    verdictHeadline: 'File Verified: Civilian Action Defeated an Armed Coup',
+    verdictText:
+      'Berlin workers shut off water, gas, power, and trams. Kapp fled to Sweden after four days, though the army remained disloyal.',
+    examNote:
+      'The Kapp Putsch proved Weimar relied on trade-union workers while the Reichswehr and right-wing judges sympathised with anti-Weimar nationalists.',
+    aoTag: 'AO1 / AO2',
+    lockerSubstantive:
+      'Kapp and 5,000 Freikorps seized Berlin (March 1920). Von Seeckt refused to act, so a Berlin General Strike defeated the putsch in four days.',
+    lockerDisciplinary:
+      'Comparing 1919 Spartacists with 1920 Kapp reveals asymmetric army loyalty rather than equal rule of law.',
+    hints: {
+      tier1:
+        'Read the quoted words from General von Seeckt. Ask whether an army that will not fire can clear the streets by force.',
+      tier2:
+        'Parallel clue: in 1919 soldiers fought left-wing workers. In 1920 the rebels were right-wing ex-soldiers, so a non-military city shutdown was used instead.',
+      tier3:
+        'Step 2A is the Berlin General Strike (shutting off power, water, gas, and trams). Step 2B is disloyal army leadership refusing to defend Weimar from the Right.',
+    },
   },
   {
     id: 'ruhr_1923',
-    year: 'AUTUMN 1923',
-    shortTab: '2. Ruhr (1923)',
-    title: 'Crisis 2: Ruhr Invasion & 200-Billion-Mark Loaf of Bread!',
-    breadPrice: '200,000,000,000 Marks!',
+    year: '1923',
+    shortTab: '2. Ruhr 1923',
+    title: 'File 2: Ruhr Occupation & Hyperinflation',
+    breadPrice: '200 billion Marks',
     breadAlert: true,
     unemployed: '1.5m',
-    leftThreat: 65,
-    rightThreat: 85,
     plateImg: '/images/upgraded/gcse-p3/weimar_l02_b4_hyperinflation_berlin_bread_1923.jpg',
     plateAlt: 'October 1923 Berliners thrusting thick bundles of paper Reichsmarks toward a baker’s wagon to buy rye bread',
     plateCaption:
-      'Archival Plate • Berliners thrust thick wads of worthless Papiermarks at a street bread wagon during peak hyperinflation (October 1923)',
+      'Archival Plate • Berliners pass thick wads of paper marks to a bread wagon during hyperinflation (October 1923).',
     clueX: 55,
     clueY: 48,
-    clueBtnLabel: '🔍 Magnify Baker’s Loaf & Cash Bundles (2.4×)',
+    clueBtnLabel: 'Zoom Bread Wagon & Notes (2.4×)',
     clueVisual:
-      'Six outstretched hands in the street crowd thrusting thick folded wads of paper Reichsmark notes up to the wagon baker for one single loaf of rye bread.',
-    clueInsight:
-      'Printing unbacked paper cash for striking Ruhr workers destroyed all trust in the Mark—you must end passive resistance, withdraw worthless Papiermarks, and issue a strictly limited new currency!',
+      'Outstretched hands lift thick folded bundles of paper notes up to the baker just to buy one loaf of rye bread.',
+    clueInsightHTML: () =>
+      `Printing unbacked cash destroyed trust in the mark. Ending ${g('passiveResistance')} and capping money supply were both needed to restore value.`,
     taskWhat:
-      'Step 1: Magnify the Berlin bread wagon at 2.4× to inspect what shoppers are handing the baker. Step 2: Choose Gustav Stresemann’s currency rescue package on the right to unlock Crisis #3.',
-    taskWhy:
-      'Hyperinflation wiped out middle-class life savings and pensions, planting deep resentment that extremists later exploited.',
-    caseRecordTitle: 'Nov 1923 Rentenmark & Middle-Class Scars',
+      'Step 1: Zoom the cash bundles at the bread wagon (2.4×). Step 2: Select Gustav Stresemann’s rescue package AND the long-term scar it left behind.',
+    taskWhyHTML: () =>
+      `During 1923, ${g('hyperinflation')} sent everyday prices spiralling and shook public faith in the young Republic.`,
+    caseRecordTitle: 'Nov 1923 Rentenmark & Savings Scars',
     caseRecordSummary:
-      'Stresemann ended passive resistance and stabilised the currency with the Rentenmark, but middle-class savers never forgot losing everything.',
-    telegram:
-      'ECONOMIC MELTDOWN: France & Belgium occupied the Ruhr industrial heartland after missed reparations! Printing paper Marks to pay striking workers triggered HYPERINFLATION—thieves just stole a woman’s wheelbarrow and left the piles of cash on the pavement!',
-    prompt: 'You are Gustav Stresemann (appointed August 1923). What decisive stabilisation package rescues Germany?',
-    options: [
+      'Stresemann halted passive resistance and issued the Rentenmark, later followed by the Reichsmark (1924).',
+    briefHTML: () =>
+      `FINANCE BRIEF: In January 1923, 60,000 French and Belgian troops entered the Ruhr after missed coal payments. Chancellor Cuno backed ${g('passiveResistance')} and printed extra notes. ${g('hyperinflation')} followed. Gustav Stresemann took office in August 1923.`,
+    art48NoteHTML: () =>
+      `Stresemann did use ${g('article48')} powers in late 1923 to speed economic decrees through crisis deadlock. It stabilised prices quickly, yet reinforced the habit of bypassing parliament under pressure.`,
+    policyPrompt: 'Step 2A — Which package stabilised Germany’s currency in 1923–1924?',
+    policyOptions: [
       {
-        label: 'Print 100-trillion-Mark banknotes even faster so every German citizen feels rich!',
-        correct: false,
-        stabilityDelta: -25,
-        verdict:
-          '💸 A cup of coffee doubled in price while the waiter walked from the kitchen to your table! Middle-class savers and pensioners will never forgive Weimar!',
-        examNote:
-          'Hyperinflation wiped out middle-class bank savings and fixed pensions (though borrowers/landowners paid off debts cheaply).',
-      },
-      {
-        label: 'End Ruhr passive resistance, burn old Papiermarks, & launch the limited Rentenmark!',
+        label: 'End passive resistance (Sept 1923), launch the Rentenmark (Nov 1923), then the Reichsmark (1924).',
         correct: true,
-        stabilityDelta: +20,
-        verdict:
-          '🍞 CURRENCY STABILISED! Bread drops back to 1 Rentenmark! Nationalists call calling off passive resistance a betrayal, yet confidence returns overnight!',
-        examNote:
-          'Stresemann ended passive resistance (Sept 1923), introduced the temporary Rentenmark (Nov 1923, backed by land/industrial mortgages), and established the Reichsbank Reichsmark (1924).',
       },
       {
-        label: 'Order the 100,000-man Reichswehr to invade Paris with zero tanks or combat aircraft',
+        label: 'Print bigger banknotes faster so every worker holds millions.',
         correct: false,
-        stabilityDelta: -30,
-        verdict:
-          '🏳️ Under the Treaty of Versailles, Germany had 0 tanks, 0 submarines, 0 air force, and a 100,000 army—France had 750,000 troops!',
-        examNote: 'Versailles military restrictions made armed resistance to the 1923 Franco-Belgian Ruhr occupation impossible.',
+      },
+      {
+        label: 'Order the 100,000-man army to attack French troops in the Ruhr.',
+        correct: false,
       },
     ],
+    factorPrompt: 'Step 2B — What deeper vulnerability did this crisis leave behind?',
+    factorOptions: [
+      {
+        label: 'Bavarian judges gave Hitler a lenient prison sentence in early 1924.',
+        correct: false,
+      },
+      {
+        label: 'Wall Street investors cancelled Dawes Plan loans in September 1923.',
+        correct: false,
+      },
+      {
+        label: 'Versailles limits left Weimar weak, and wiped-out savings broke middle-class trust.',
+        correct: true,
+      },
+    ],
+    wrongPolicyMsg:
+      'Printing extra cash caused the crisis shown in the bread wagon photo. Check what Stresemann stopped in September and introduced in November 1923.',
+    wrongFactorMsg:
+      'The Dawes Plan started in 1924 and the Munich trial came later. Focus on how Versailles limits and vanished savings affected ordinary Weimar families.',
+    wrongBothMsg:
+      'Look at the bundles of paper money. Germany could not fight France militarily, so Stresemann ended the strike and replaced the currency.',
+    verdictHeadline: 'File Verified: Currency Stabilised, Trust Damaged',
+    verdictText:
+      'Ending passive resistance reopened Ruhr mines. The limited Rentenmark (Nov 1923) and Reichsmark (1924) restored prices, yet savers remembered their losses.',
+    examNote:
+      'Hyperinflation wiped out middle-class savings and pensions while letting some borrowers clear debts cheaply. That bitter memory later helped extremists.',
+    aoTag: 'AO1 / AO2',
+    lockerSubstantive:
+      'Franco-Belgian Ruhr occupation (Jan 1923) plus passive resistance triggered hyperinflation. Stresemann halted the strike (Sept) and launched the Rentenmark (Nov 1923) and Reichsmark (1924).',
+    lockerDisciplinary:
+      'Distinguish immediate stabilisation (new currency worked) from long-term consequence (damaged middle-class faith in democracy).',
+    hints: {
+      tier1:
+        'Look at how much paper buys one loaf. Ask whether adding even more paper notes solves lost trust.',
+      tier2:
+        'Remember Versailles capped Germany’s army at 100,000 with no tanks or air force. That rules out invading France and leaves economic reform.',
+      tier3:
+        'Step 2A is ending passive resistance and introducing the Rentenmark (1923) and Reichsmark (1924). Step 2B is Versailles limits and lost middle-class savings.',
+    },
   },
   {
     id: 'munich_1923',
     year: '8–9 NOV 1923',
-    shortTab: '3. Munich (1923)',
-    title: 'Crisis 3: Munich Beer Hall Putsch — Hitler Fires Into the Ceiling!',
+    shortTab: '3. Munich 1923',
+    title: 'File 3: Munich Beer Hall Putsch & Trial',
     breadPrice: '1.00 Rentenmark',
     breadAlert: false,
     unemployed: '1.2m',
-    leftThreat: 35,
-    rightThreat: 92,
     plateImg: '/images/upgraded/gcse-p3/weimar_l06_banner_munich_nsdap_march_nov1923.jpg',
     plateAlt: 'Uniformed SA stormtroopers marching in Munich on 4 November 1923 days before the Beer Hall Putsch',
     plateCaption:
-      'Archival Plate • SA stormtroopers march through Munich ("Münchner Trauertag 4.11.23") four days before Hitler’s Beer Hall Putsch',
+      'Archival Plate • SA march through Munich (4 November 1923), four days before the Beer Hall Putsch.',
     clueX: 22,
     clueY: 55,
-    clueBtnLabel: '🔍 Magnify Bavarian State Officers on Left (2.4×)',
+    clueBtnLabel: 'Zoom Bavarian Officers (2.4×)',
     clueVisual:
-      'Decorated Bavarian state generals in spiked Pickelhaube helmets and ceremonial sashes stand watching on the left pavement—separate from the marching SA column under the "4.11.23" inscription.',
-    clueInsight:
-      'Once freed from Hitler’s pistol, Bavarian state leaders stayed loyal to the state and armed police crushed the march—yet sympathetic conservative judges spared Hitler with a light Landsberg sentence where he switched to legal elections!',
+      'Senior Bavarian state officers stand watching separately on the left pavement, apart from the marching SA column.',
+    clueInsightHTML: () =>
+      `Once released, Bavarian leaders stayed loyal and police halted the march. Yet friendly conservative judges turned Hitler’s treason trial into publicity.`,
     taskWhat:
-      'Step 1: Magnify the uniformed officials on the left of the Munich photograph at 2.4×. Step 2: Identify why Hitler’s armed putsch collapsed in hours yet reshaped Nazi strategy to unlock Crisis #4.',
-    taskWhy:
-      'Munich taught Hitler he could never overthrow the German army by force; instead, he reorganised the NSDAP to destroy democracy legally via the ballot box.',
-    caseRecordTitle: '1924 Landsberg Trial & Legal Strategy',
+      'Step 1: Zoom the Bavarian officers watching from the pavement (2.4×). Step 2: Select BOTH the real outcome AND the structural weakness this crisis exposed.',
+    taskWhyHTML: () =>
+      `The ${g('putsch')} in Munich ended quickly, yet events in the courtroom shaped how nationalist groups changed tactics after 1924.`,
+    caseRecordTitle: '1924 Landsberg Trial & Ballot Strategy',
     caseRecordSummary:
-      'Sympathetic judges gave Hitler just 9 months in Landsberg, where he wrote Mein Kampf and switched from armed coups to ballot-box legality.',
-    telegram:
-      'BAVARIA FLASH: Adolf Hitler, General Ludendorff & 600 SA stormtroopers burst into the Bürgerbräukeller beer hall, waving a pistol at Bavarian leaders Kahr, Lossow & Seisser! Now 2,000 Nazis are marching toward Munich’s Odeonsplatz!',
-    prompt: 'Why does Hitler’s armed putsch collapse in minutes—yet turn into a long-term propaganda gift for the NSDAP?',
-    options: [
+      'Judge Neithardt gave Hitler a five-year sentence (nine months served), prompting a shift to legal elections.',
+    briefHTML: () =>
+      `BAVARIA REPORT: Hitler, General Ludendorff, and 600 SA men seized the Bürgerbräukeller on 8 November 1923. They pressed state leaders Kahr, Lossow, and Seisser to back a march on Berlin. Armed police broke up the march the next day.`,
+    art48NoteHTML: () =>
+      `President Ebert had placed Bavaria under emergency ${g('article48')} powers after the coup attempt. Police stopped the violence, yet Weimar courts stayed outside democratic control.`,
+    policyPrompt: 'Step 2A — What actually happened after police broke up the march?',
+    policyOptions: [
       {
-        label: 'Bavarian police crushed it—yet friendly judges gave Hitler 9 months to write Mein Kampf & pivot to legal elections!',
+        label: 'Strict judges locked Hitler away for life without books or visitors.',
+        correct: false,
+      },
+      {
+        label: 'A light sentence let Hitler write Mein Kampf and switch to legal elections (Bamberg 1926).',
         correct: true,
-        stabilityDelta: +10,
-        verdict:
-          '⚖️ EXACTLY RIGHT! Short-term humiliation for Hitler, long-term wake-up call: he reorganises the NSDAP (Bamberg 1926, Gauleiters, SS, Hitler Youth) to destroy democracy through the ballot box!',
-        examNote:
-          'Edexcel 12/16-Mark Key Insight: The Munich Putsch failed militarily due to lack of army/public support, yet gave Hitler nationwide trial headlines, Mein Kampf, and the legal strategy.',
       },
       {
-        label: 'Sympathetic right-wing judges sentenced Hitler to strict life imprisonment without visitors, books, or writing paper',
+        label: 'General Lossow joined the SA and seized Berlin in November 1923.',
         correct: false,
-        stabilityDelta: -15,
-        verdict:
-          '❌ If only! Judge Georg Neithardt admired Hitler’s nationalism—Ludendorff walked free and Hitler got a sunlit room with flowers and visitors!',
-        examNote: 'Under Weimar law treason carried a life sentence, yet right-wing judicial bias let Hitler out after just 9 months.',
-      },
-      {
-        label: "General Lossow and the Bavarian army joined Hitler's brownshirts and marched straight to seize Berlin in November 1923",
-        correct: false,
-        stabilityDelta: -25,
-        verdict: '❌ Unlike Mussolini’s March on Rome, Lossow and the Bavarian army stayed loyal to the state once released from gunpoint!',
-        examNote: 'Ernst Röhm failed to secure the Munich army barracks and telephone exchange, allowing Kahr to mobilise armed police.',
       },
     ],
+    factorPrompt: 'Step 2B — Which structural weakness helped extremist movements recover after 1924?',
+    factorOptions: [
+      {
+        label: 'Right-wing judicial bias punished anti-Weimar treason leniently.',
+        correct: true,
+      },
+      {
+        label: 'Hyperinflation stayed unsolved after the Rentenmark launched in 1924.',
+        correct: false,
+      },
+      {
+        label: 'Von Seeckt’s army joined the SA march and refused to leave Munich.',
+        correct: false,
+      },
+    ],
+    wrongPolicyMsg:
+      'Check the date and trial record. Kahr and Lossow stayed loyal to the state, and Judge Georg Neithardt gave Hitler a very light sentence.',
+    wrongFactorMsg:
+      'The Rentenmark stabilised prices in late 1923, and the army did not join the SA march. Focus on who decided Hitler’s punishment in February 1924.',
+    wrongBothMsg:
+      'Armed force failed on 9 November. The lasting damage came from sympathetic judges giving Hitler nine months and a nationwide press platform.',
+    verdictHeadline: 'File Verified: Short-Term Failure, Strategic Pivot',
+    verdictText:
+      'Judge Neithardt jailed Hitler in Landsberg for roughly nine months, where he dictated Mein Kampf. After the 1926 Bamberg Conference, Nazis chased votes instead of coups.',
+    examNote:
+      'For 12- and 16-mark questions, balance short-term defeat (zero army support) against long-term gains (trial publicity, Mein Kampf, and the legal ballot strategy).',
+    aoTag: 'AO2 / AO4',
+    lockerSubstantive:
+      'Hitler and Ludendorff targeted Kahr, Lossow, and Seisser at the Bürgerbräukeller (8–9 Nov 1923). Judge Neithardt gave Hitler ~9 months, leading to Mein Kampf and Bamberg (1926).',
+    lockerDisciplinary:
+      'Short-term failure and long-term turning point can exist together in the same event.',
+    hints: {
+      tier1:
+        'Look at the Bavarian officers standing apart on the left. That tells you whether the army actually joined the SA column.',
+      tier2:
+        'Treason normally carried life imprisonment. Ask why Hitler walked free in December 1924 after speaking freely for 24 days in court.',
+      tier3:
+        'Step 2A is the light sentence leading to Mein Kampf and legal elections (Bamberg 1926). Step 2B is right-wing judicial bias treating treason leniently.',
+    },
   },
   {
     id: 'golden_1924',
     year: '1924–1929',
-    shortTab: '4. Stresemann (1924–29)',
-    title: 'Crisis 4: Stresemann’s "Golden Years" — Or Dancing on a Volcano?',
+    shortTab: '4. Recovery 1924–29',
+    title: 'File 4: Recovery or “Dancing on a Volcano”?',
     breadPrice: '0.85 Reichsmark',
     breadAlert: false,
     unemployed: '1.3m',
-    leftThreat: 20,
-    rightThreat: 22,
     plateImg: '/images/upgraded/gcse-p3/weimar_l03_banner_locarno_treaties_1925.jpg',
     plateAlt: 'Foreign Minister Gustav Stresemann standing centrally with European delegates at Locarno, October 1925',
     plateCaption:
-      'Archival Plate • Foreign Minister Gustav Stresemann (centre-right) negotiates Germany’s return to international diplomacy at Locarno (October 1925)',
+      'Archival Plate • Gustav Stresemann meets European statesmen as an equal at Locarno (October 1925).',
     clueX: 62,
     clueY: 46,
-    clueBtnLabel: '🔍 Magnify Stresemann Among Allied Statesmen (2.4×)',
+    clueBtnLabel: 'Zoom Stresemann at Locarno (2.4×)',
     clueVisual:
-      'Bald Foreign Minister Gustav Stresemann (in double-breasted suit, centre-right) stands shoulder-to-shoulder as a respected equal with Allied statesmen on Locarno’s palm terrace.',
-    clueInsight:
-      'Treaty diplomacy ended Germany’s outcast status (Dawes 1924, Locarno 1925, League 1926, Young 1929)—yet all this calm prosperity rested on short-term US Wall Street loans that could be recalled in 90 days!',
+      'Stresemann (centre-right) stands beside Allied ministers on equal terms—no longer isolated as in 1919.',
+    clueInsightHTML: () =>
+      `Diplomacy rebuilt respect through the ${g('dawesPlan')}, Locarno, and Geneva. Yet Stresemann warned growth rested on short-term US bank loans.`,
     taskWhat:
-      'Step 1: Magnify Gustav Stresemann at 2.4× on the Locarno terrace. Step 2: Select both his 1924–29 diplomatic breakthroughs AND the hidden economic danger beneath them to unlock Crisis #5.',
-    taskWhy:
-      'While Nazi votes shrank to 2.6% in 1928, German factories and reparations depended precariously on short-term American bank credit.',
-    caseRecordTitle: '1924–29 Dawes Plan Wall Street Dependency',
+      'Step 1: Zoom Stresemann among the Allied leaders (2.4×). Step 2: Select BOTH his real 1924–29 agreements AND the hidden weakness underneath.',
+    taskWhyHTML: () =>
+      `Between 1924 and 1929, deals such as the ${g('dawesPlan')}, ${g('locarno')}, and ${g('youngPlan')} eased ${g('reparations')}, though short-lived ${g('coalition')} cabinets persisted.`,
+    caseRecordTitle: '1924–29 Dawes Plan Loan Dependency',
     caseRecordSummary:
-      '800 million marks of US loans funded recovery and cut Nazi votes to 2.6%, but tied Weimar’s survival directly to Wall Street.',
-    telegram:
-      'FOREIGN OFFICE BRIEF: Extremist Nazi vote has shrunk to a tiny 2.6% (12 seats in 1928)! How do you secure reparations relief & international respect—and what hidden timebomb did Stresemann himself warn about?',
-    prompt: 'Select Stresemann’s real 1924–29 diplomatic achievements AND his famous "volcano" warning:',
-    options: [
+      'US loans and peace treaties cut extremist votes to 2.6%, yet left Germany exposed to Wall Street.',
+    briefHTML: () =>
+      `FOREIGN OFFICE NOTE: ${g('reparations')} are now easier to pay, and Germany has gained international respect. Nazi support stands at 2.6% in May 1928. Yet Stresemann warns colleagues that Germany is “dancing on a volcano.”`,
+    art48NoteHTML: () =>
+      `During these calmer years, parties relied less on ${g('article48')} than in 1923. Still, ${g('pr')} produced six fragile ${g('coalition')} cabinets between 1924 and 1929.`,
+    policyPrompt: 'Step 2A — Which set of agreements belongs to Stresemann (1924–1929)?',
+    policyOptions: [
       {
-        label: 'Dawes (1924), Locarno (1925), League (1926) & Young Plan (1929)—warning Germany danced on a volcano of US loans!',
+        label: 'Rejecting the Locarno border talks and refusing all foreign investment.',
+        correct: false,
+      },
+      {
+        label: 'Replacing the Reichsmark with the temporary Rentenmark again in 1926.',
+        correct: false,
+      },
+      {
+        label: 'Dawes (1924), Locarno (1925), League (1926), Kellogg-Briand (1928), Young Plan (1929).',
         correct: true,
-        stabilityDelta: +15,
-        verdict:
-          '🌋 SPOT-ON! Bauhaus art, Marlene Dietrich cinema, and 3 million new homes boomed—all balanced precariously on short-term US bank loans that could be recalled in 90 days!',
-        examNote:
-          'Dawes (1924) & Young (1929) revived German industry, while Locarno (1925) & the League (1926) ended pariah status—yet fatal dependence on US Wall Street credit remained.',
-      },
-      {
-        label: 'Refused all foreign loans, quit the League of Nations, and banned Weimar cinema and Bauhaus architecture in 1925',
-        correct: false,
-        stabilityDelta: -20,
-        verdict: '🎭 That’s Goebbels after 1933, not Stresemann in the Golden Twenties!',
-        examNote:
-          'Weimar culture flourished in 1924–29 (Otto Dix, Fritz Lang’s Metropolis, Walter Gropius’s Bauhaus), though conservatives condemned it as decadent.',
-      },
-      {
-        label: "Signed the secret Nazi-Soviet Non-Aggression Pact in 1925 to partition Polish territory with Stalin's Red Army",
-        correct: false,
-        stabilityDelta: -20,
-        verdict: '📅 Wrong decade! Stresemann signed the Locarno Treaties (western borders) and Berlin Treaty (1926), earning the Nobel Peace Prize!',
-        examNote: 'Locarno (1925) voluntarily guaranteed Germany’s western borders with France and Belgium.',
       },
     ],
+    factorPrompt: 'Step 2B — Why did Stresemann say Germany stood on a “volcano”?',
+    factorOptions: [
+      {
+        label: 'Trade unions shut down Berlin’s power and trams in 1928.',
+        correct: false,
+      },
+      {
+        label: 'Prosperity relied on short-term US loans recallable at short notice.',
+        correct: true,
+      },
+      {
+        label: 'Bavarian state police refused to enforce Weimar tax laws.',
+        correct: false,
+      },
+    ],
+    wrongPolicyMsg:
+      'Check the timeline carefully. The Rentenmark belonged to 1923, and Stresemann followed peaceful talks with Britain, France, and the USA.',
+    wrongFactorMsg:
+      'Ask what paid for new German factories, jobs, and reparations between 1924 and 1929. Look past domestic protests.',
+    wrongBothMsg:
+      'Stresemann ended isolation through Dawes, Locarno, the League, Kellogg-Briand, and Young. The hidden danger was dependence on short-term US credit.',
+    verdictHeadline: 'File Verified: Real Recovery, Fragile Foundations',
+    verdictText:
+      'Treaties restored trade and cut reparations from £6.6 billion to £2 billion (Young Plan). Yet reliance on short-term American loans proved dangerous.',
+    examNote:
+      'Use both sides of 1924–29 in essays: genuine diplomatic success and falling extremist votes versus weak coalitions and US credit dependence.',
+    aoTag: 'AO1 / AO3',
+    lockerSubstantive:
+      'Dawes Plan (1924), Locarno (1925), League Council seat (1926), Kellogg-Briand (1928), and Young Plan (1929) cut Nazi votes to 2.6%, yet rested on US loans.',
+    lockerDisciplinary:
+      'Spot the difference between surface calm (treaties, low Nazi vote) and structural fragility (short-term foreign debt).',
+    hints: {
+      tier1:
+        'Read the caption date (1925). Is Stresemann isolating Germany or negotiating calmly beside Allied leaders?',
+      tier2:
+        'Compare the five real Stresemann agreements from 1924 to 1929 rather than 1923 emergency money or rejecting border talks.',
+      tier3:
+        'Step 2A is Dawes, Locarno, League, Kellogg-Briand, and Young Plan. Step 2B is fragile dependence on short-term US loans recallable at short notice.',
+    },
   },
   {
     id: 'intrigue_1933',
-    year: 'OCT 1929 – JAN 1933',
-    shortTab: '5. Intrigue (1933)',
-    title: 'Crisis 5: Wall Street Crash, 6 Million Unemployed & Backstairs Intrigue!',
-    breadPrice: '0.75 RM (No Jobs to Buy It!)',
+    year: '1929–JAN 1933',
+    shortTab: '5. Intrigue 1933',
+    title: 'File 5: Collapse of the Republic (1929–Jan 1933)',
+    breadPrice: '0.75 RM (Few Wages)',
     breadAlert: true,
-    unemployed: '6.1 MILLION!',
-    leftThreat: 78,
-    rightThreat: 96,
+    unemployed: '6.1 million',
     plateImg: '/images/upgraded/gcse-p3/weimar_l08_banner_papen_schleicher_cabinet_1932.jpg',
     plateAlt: 'Chancellor Franz von Papen seated with his 1932 Cabinet of Barons and General Kurt von Schleicher standing in uniform behind',
     plateCaption:
-      'Archival Plate • Chancellor Franz von Papen (seated second left) & General Kurt von Schleicher (standing left in uniform), 1932 "Cabinet of Barons"',
+      'Archival Plate • Franz von Papen (seated) and General Kurt von Schleicher (standing left), 1932 “Cabinet of Barons”.',
     clueX: 35,
     clueY: 38,
-    clueBtnLabel: '🔍 Magnify Papen & General Schleicher (2.4×)',
+    clueBtnLabel: 'Zoom Papen & Schleicher (2.4×)',
     clueVisual:
-      'General Kurt von Schleicher (standing left in military uniform with the Pour le Mérite medal) looms directly behind aristocratic Franz von Papen (seated with papers) in a 7-man salon with zero elected Reichstag leaders.',
-    clueInsight:
-      'Neither Papen nor Schleicher had Reichstag support—their rival backstairs scheming to use and "tame" Hitler persuaded President Hindenburg to appoint him Chancellor legally on 30 January 1933!',
+      'General von Schleicher stands in military uniform directly behind aristocratic Von Papen inside a closed cabinet lacking elected party leaders.',
+    clueInsightHTML: () =>
+      `Neither Papen nor Schleicher held a Reichstag majority. Their private scheming helped push Hindenburg to appoint Hitler legally on 30 January 1933.`,
     taskWhat:
-      'Step 1: Magnify Von Papen and General von Schleicher at 2.4× in their 1932 salon. Step 2: Uncover how Hitler actually became Chancellor on 30 January 1933 to unlock the Finale.',
-    taskWhy:
-      'Hitler NEVER won over 50% in a free Weimar election (peaking at 37.3% in July 1932)—conservative elites handed him office believing they could control him.',
-    caseRecordTitle: 'Jan 1933 Backstairs Intrigue & Article 48 Habit',
+      'Step 1: Zoom Papen and Schleicher (2.4×). Step 2: Select BOTH how Hitler became Chancellor AND the combined weaknesses that enabled it.',
+    taskWhyHTML: () =>
+      `Economic collapse after October 1929 reshaped German politics, straining the ${g('coalition')} system and bringing ${g('article48')} into frequent use.`,
+    caseRecordTitle: 'Jan 1933 Backstairs Deal & Article 48',
     caseRecordSummary:
-      'Years of Article 48 decrees sidelining the Reichstag allowed Von Papen and Hindenburg to appoint Hitler legally behind closed doors.',
-    telegram:
-      'FINAL SHOWDOWN: Wall Street crashed! US banks recalled German loans! 6 million Germans are jobless! Chancellor Brüning ("The Hunger Chancellor") cut benefits, raised taxes, and ruled via 66 Presidential Article 48 decrees in 1932! Nazis hold 230 Reichstag seats (July 1932)!',
-    prompt:
-      'Why did President Hindenburg finally appoint Adolf Hitler Chancellor on 30 January 1933 even though Hindenburg despised "the Bohemian corporal"?',
-    options: [
+      'Depression, 66 presidential Article 48 decrees by 1932, and Von Papen’s Schröder Villa talks persuaded Hindenburg to appoint Hitler.',
+    briefHTML: () =>
+      `FINAL DOSSIER: After the October 1929 Wall Street Crash, US loans dried up and six million Germans lost jobs. Chancellor Brüning passed 66 presidential ${g('article48')} decrees by 1932. Nazis peaked at 230 seats (July 1932), then fell to 196 seats (November 1932).`,
+    art48NoteHTML: () =>
+      `By 1932, ${g('article48')} had stopped being an emergency tool. Brüning, Papen, and Schleicher used presidential decrees to bypass parliament, normalising undemocratic rule before January 1933.`,
+    policyPrompt: 'Step 2A — How did Hitler actually become Chancellor on 30 January 1933?',
+    policyOptions: [
       {
-        label: 'Hitler won 75% of the popular vote in a free nationwide Reichstag and presidential election',
-        correct: false,
-        stabilityDelta: -25,
-        verdict:
-          '📊 EXAM MYTH BUSTED! Hitler LOST the 1932 presidential race to Hindenburg (36.8% vs 53%), and Nazi Reichstag votes actually DIPPED from 230 seats (July) to 196 seats (Nov 1932)!',
-        examNote: 'The Nazis NEVER won an overall majority (>50%) in a free Weimar election (peaking at 37.3% in July 1932).',
-      },
-      {
-        label: "Von Papen & elites urged Hindenburg to appoint Hitler—boasting they'd push him in a corner!",
+        label: 'Papen, Schleicher, and elites struck a backstairs deal (Schröder Villa) to persuade Hindenburg.',
         correct: true,
-        stabilityDelta: +15,
-        verdict:
-          '🎭 TRAGIC MASTERCLASS! Papen & Hindenburg fatally underestimated Hitler—within weeks came the Reichstag Fire Decree, the Enabling Act, and total dictatorship!',
-        examNote:
-          'Hitler became Chancellor through Depression mass support (propaganda, SA anti-communism) PLUS elite backstairs intrigue between Papen, Schleicher, and Hindenburg.',
       },
       {
-        label: "The SA overthrew General von Schleicher's Reichswehr in a second armed coup across Berlin",
+        label: 'Hitler won over 50% of the vote in the November 1932 election.',
         correct: false,
-        stabilityDelta: -20,
-        verdict: '❌ No armed coup occurred in January 1933—Hitler walked into the Chancellery completely legally by presidential appointment!',
-        examNote: 'Hitler’s legal appointment via Article 53/48 elite manoeuvring fulfilled the post-Landsberg strategy he adopted after 1924.',
+      },
+      {
+        label: 'The SA seized Berlin by armed force in a second Munich-style coup.',
+        correct: false,
       },
     ],
+    factorPrompt: 'Step 2B — Which combined structural weaknesses made this appointment possible?',
+    factorOptions: [
+      {
+        label: 'The Dawes Plan raising reparations back to £6.6 billion in 1932.',
+        correct: false,
+      },
+      {
+        label: 'Full majority support for the Nazis in free Weimar elections.',
+        correct: false,
+      },
+      {
+        label: 'Mass Depression, weak coalitions, and Article 48 decrees sidelining parliament.',
+        correct: true,
+      },
+    ],
+    wrongPolicyMsg:
+      'Check the November 1932 election numbers. Nazi seats actually fell from 230 to 196, and there was no armed coup in January 1933.',
+    wrongFactorMsg:
+      'The 1929 Young Plan had lowered reparations, and the Nazis never won over 50% in a free election. Focus on 1929–1932 unemployment and decree rule.',
+    wrongBothMsg:
+      'Look at the closed 1932 cabinet photo. Economic crisis and Article 48 weakened parliament, allowing elites to appoint Hitler legally behind closed doors.',
+    verdictHeadline: 'File Verified: Legal Appointment, Fatal Miscalculation',
+    verdictText:
+      'The Nazis never won over 50% in a free Weimar election (peaking at 37.3% in July 1932). On 4 January 1933 Papen met Hitler at banker Kurt von Schröder’s villa; believing they could control him, conservative elites convinced Hindenburg on 30 January 1933.',
+    examNote:
+      'Hitler’s appointment combined Depression mass support with conservative elite intrigue (Papen, Schleicher, industrialists, and Hindenburg) and chronic Article 48 rule.',
+    aoTag: 'AO2 / AO3',
+    lockerSubstantive:
+      'Wall Street Crash (1929) triggered ~6m unemployed. Brüning ruled via 66 presidential Article 48 decrees by 1932. After Schröder Villa talks (4 Jan 1933), Hindenburg appointed Hitler on 30 January 1933.',
+    lockerDisciplinary:
+      'Avoid single-cause answers: mass Depression crisis, weak coalitions, Article 48, and elite miscalculation operated together.',
+    hints: {
+      tier1:
+        'Compare the July 1932 (230 seats) and November 1932 (196 seats) numbers. Did Hitler actually win an election majority?',
+      tier2:
+        'Remember Hitler changed tactics after 1924 to enter power legally. Look at the aristocratic politicians in the photograph behind closed doors.',
+      tier3:
+        'Step 2A is the backstairs deal at Schröder’s villa persuading Hindenburg. Step 2B is mass Depression, weak coalitions, and Article 48 sidelining parliament.',
+    },
   },
 ];
+
+function loadPersistedState() {
+  try {
+    if (typeof sessionStorage === 'undefined') return null;
+    const raw = sessionStorage.getItem(STORAGE_KEY);
+    return raw ? JSON.parse(raw) : null;
+  } catch (_) {
+    return null;
+  }
+}
+
+function savePersistedState(payload) {
+  try {
+    if (typeof sessionStorage !== 'undefined') {
+      sessionStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+    }
+  } catch (_) {}
+}
+
+function clearPersistedState() {
+  try {
+    if (typeof sessionStorage !== 'undefined') {
+      sessionStorage.removeItem(STORAGE_KEY);
+    }
+  } catch (_) {}
+}
 
 function ensureWeimarStyles() {
   if (typeof document === 'undefined' || document.getElementById('wcd-scoped-styles')) return;
@@ -396,6 +635,7 @@ function ensureWeimarStyles() {
       flex-direction: column;
       min-height: 0;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     }
     .wcd-shell.wcd-is-fullscreen {
       position: fixed !important;
@@ -411,49 +651,61 @@ function ensureWeimarStyles() {
       overflow-x: hidden !important;
     }
     .wcd-shell .hh-er-loupe-lens {
-      width: 106px !important;
-      height: 106px !important;
-    }
-    .wcd-music-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: rgba(120, 53, 15, 0.38);
-      border: 1px solid rgba(251, 191, 36, 0.45);
-      color: #fef3c7;
-      font-size: 0.7rem;
-      font-weight: 800;
-      white-space: nowrap;
+      width: 108px !important;
+      height: 108px !important;
     }
     .wcd-topbar {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 6px;
-      flex-wrap: wrap;
-      padding: 6px 12px;
+      padding: 6px 10px;
       background: #0b1120;
       border-bottom: 1px solid rgba(148, 163, 184, 0.22);
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .wcd-topbar::-webkit-scrollbar {
+      display: none;
     }
     .wcd-nav-pills {
       display: flex;
       align-items: center;
+      gap: 5px;
+      flex-wrap: nowrap;
+      flex: 1 1 auto;
+      min-width: 0;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .wcd-nav-pills::-webkit-scrollbar {
+      display: none;
+    }
+    .wcd-util-btns {
+      display: flex;
+      align-items: center;
       gap: 4px;
-      flex-wrap: wrap;
+      flex-shrink: 0;
     }
     .wcd-step-pill {
       appearance: none;
       border: 1px solid #334155;
       background: #111827;
       color: #cbd5e1;
-      font-size: 0.7rem;
+      font-size: 0.72rem;
       font-weight: 800;
-      padding: 4px 8px;
+      padding: 6px 10px;
+      min-height: 44px;
       border-radius: 999px;
       cursor: pointer;
-      transition: all 0.15s ease;
+      white-space: nowrap;
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
     }
     .wcd-step-pill:hover {
       border-color: #f59e0b;
@@ -472,18 +724,23 @@ function ensureWeimarStyles() {
       display: flex;
       align-items: center;
       gap: 5px;
-      flex-wrap: wrap;
+      flex: 0 0 auto;
     }
     .wcd-util-btn {
       appearance: none;
       border: 1px solid rgba(251, 191, 36, 0.45);
       background: rgba(15, 23, 42, 0.9);
       color: #fef3c7;
-      font-size: 0.71rem;
+      font-size: 0.72rem;
       font-weight: 800;
-      padding: 4px 9px;
+      padding: 6px 10px;
+      min-height: 44px;
       border-radius: 8px;
       cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
     }
     .wcd-util-btn:hover {
       background: rgba(245, 158, 11, 0.2);
@@ -492,6 +749,7 @@ function ensureWeimarStyles() {
       flex: 1;
       display: flex;
       flex-direction: column;
+      min-width: 0;
     }
     .wcd-cover-stage {
       flex: 1;
@@ -499,10 +757,13 @@ function ensureWeimarStyles() {
       grid-template-columns: minmax(250px, 0.96fr) minmax(300px, 1.24fr);
       gap: 18px;
       align-items: center;
-      padding: 16px 20px;
+      padding: 18px 20px;
       background:
-        radial-gradient(ellipse at 25% 35%, rgba(180, 83, 9, 0.18), transparent 60%),
+        radial-gradient(ellipse at 25% 35%, rgba(180, 83, 9, 0.16), transparent 60%),
         linear-gradient(180deg, #080d19 0%, #050811 100%);
+    }
+    .wcd-cover-stage > * {
+      min-width: 0;
     }
     .wcd-cover-plate {
       background: #04070f;
@@ -513,12 +774,34 @@ function ensureWeimarStyles() {
     }
     .wcd-cover-plate img {
       width: 100%;
-      max-height: 235px;
+      max-height: 250px;
       object-fit: contain;
       display: block;
     }
+    .wcd-cover-kicker {
+      font-size: 0.74rem;
+      font-weight: 900;
+      letter-spacing: 0.1em;
+      color: #fbbf24;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .wcd-cover-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.55rem, 2.7vw, 2.15rem);
+      margin: 0 0 10px 0;
+      color: #fef3c7;
+      line-height: 1.14;
+    }
+    .wcd-cover-copy {
+      color: #cbd5e1;
+      font-size: 0.94rem;
+      line-height: 1.58;
+      margin: 0 0 14px 0;
+    }
     .wcd-cover-cta-primary {
       width: 100%;
+      min-height: 46px;
       padding: 10px 16px;
       border-radius: 10px;
       border: 1.5px solid #fde047;
@@ -526,16 +809,23 @@ function ensureWeimarStyles() {
       color: #ffffff;
       font-size: 0.88rem;
       font-weight: 900;
-      letter-spacing: 0.03em;
+      letter-spacing: 0.02em;
       cursor: pointer;
-      box-shadow: 0 8px 24px rgba(217, 119, 6, 0.35);
-      margin-bottom: 7px;
+      box-shadow: 0 8px 24px rgba(217, 119, 6, 0.28);
+      margin-bottom: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+    }
+    .wcd-shell .hh-er-cover-secondary-cta {
+      min-height: 44px;
     }
     .wcd-trail-strip {
       display: grid;
       grid-template-columns: repeat(5, minmax(0, 1fr));
       gap: 8px;
-      padding: 8px 16px;
+      padding: 9px 16px;
       background: #050811;
       border-top: 1px solid rgba(245, 158, 11, 0.28);
     }
@@ -543,17 +833,24 @@ function ensureWeimarStyles() {
       background: rgba(15, 23, 42, 0.78);
       border: 1px solid #1e293b;
       border-radius: 8px;
-      padding: 5px 8px;
-      font-size: 0.69rem;
+      padding: 6px 8px;
+      font-size: 0.7rem;
       color: #94a3b8;
       display: flex;
       flex-direction: column;
       gap: 2px;
+      min-width: 0;
+    }
+    .wcd-trail-node strong {
+      color: #fbbf24;
     }
     .wcd-trail-node.is-solved {
       border-color: #10b981;
       color: #d1fae5;
       background: rgba(6, 78, 59, 0.25);
+    }
+    .wcd-trail-node.is-solved strong {
+      color: #6ee7b7;
     }
     .wcd-wrap {
       padding: 12px 16px;
@@ -567,26 +864,72 @@ function ensureWeimarStyles() {
       justify-content: space-between;
       gap: 8px;
       flex-wrap: wrap;
-      padding: 7px 12px;
+      padding: 8px 12px;
       margin-top: 8px;
       background: #0b1120;
       border: 1px solid #1e293b;
       border-radius: 10px;
-      font-size: 0.76rem;
-      font-weight: 800;
+      font-size: 0.78rem;
+      font-weight: 700;
     }
     .wcd-status-metrics {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px 14px;
       flex-wrap: wrap;
+    }
+    .wcd-music-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(120, 53, 15, 0.35);
+      border: 1px solid rgba(251, 191, 36, 0.42);
+      color: #fef3c7;
+      font-size: 0.7rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .wcd-art48-toggle {
+      appearance: none;
+      min-height: 44px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1.5px solid rgba(251, 191, 36, 0.55);
+      background: rgba(120, 53, 15, 0.32);
+      color: #fef3c7;
+      font-size: 0.75rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .wcd-art48-toggle.is-active {
+      background: rgba(180, 83, 9, 0.55);
+      border-color: #fde047;
+    }
+    .wcd-art48-box {
+      margin-top: 8px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(30, 41, 59, 0.85);
+      border: 1px solid rgba(251, 191, 36, 0.48);
+      border-left: 4px solid #f59e0b;
+      color: #fef3c7;
+      font-size: 0.84rem;
+      line-height: 1.5;
     }
     .wcd-main-split {
       display: grid;
-      grid-template-columns: minmax(270px, 0.98fr) minmax(300px, 1.12fr);
+      grid-template-columns: minmax(270px, 0.96fr) minmax(300px, 1.14fr);
       gap: 14px;
       align-items: start;
       margin-top: 10px;
+    }
+    .wcd-main-split > * {
+      min-width: 0;
     }
     .wcd-dossier-card {
       background: #111827;
@@ -595,44 +938,450 @@ function ensureWeimarStyles() {
       padding: 15px 16px;
       color: #f8fafc;
     }
+    .wcd-dossier-title {
+      margin: 0 0 8px 0;
+      color: #ffffff;
+      font-size: 1.1rem;
+      line-height: 1.25;
+      font-family: 'Playfair Display', Georgia, serif;
+    }
     .wcd-telegram-brief {
       background: #1c1917;
       border-left: 4px solid #f59e0b;
       border-radius: 8px;
-      padding: 9px 12px;
-      margin-bottom: 10px;
-      font-family: monospace;
-      font-size: 0.82rem;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      font-size: 0.86rem;
       color: #fef3c7;
+      line-height: 1.52;
+    }
+    .wcd-part-box {
+      border: 1px solid #273449;
+      background: rgba(15, 23, 42, 0.72);
+      border-radius: 10px;
+      padding: 10px 11px;
+      margin-bottom: 10px;
+    }
+    .wcd-part-label {
+      margin: 0 0 8px 0;
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: #fde68a;
+      line-height: 1.35;
+    }
+    .wcd-opt-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .wcd-opt-btn {
+      width: 100%;
+      min-height: 44px;
+      appearance: none;
+      border: 1.5px solid #334155;
+      background: #0f172a;
+      color: #f1f5f9;
+      border-radius: 9px;
+      padding: 9px 11px;
+      font-size: 0.85rem;
+      line-height: 1.4;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      transition: border-color 0.14s ease, background 0.14s ease;
+    }
+    .wcd-opt-btn:hover:not(:disabled) {
+      border-color: #fbbf24;
+      background: #172033;
+    }
+    .wcd-opt-btn.is-selected {
+      border-color: #fde047;
+      background: rgba(180, 83, 9, 0.28);
+      color: #ffffff;
+    }
+    .wcd-opt-btn.is-correct {
+      border-color: #34d399;
+      background: rgba(6, 78, 59, 0.55);
+      color: #ecfdf5;
+    }
+    .wcd-opt-btn.is-wrong {
+      border-color: #f87171;
+      background: rgba(127, 29, 29, 0.45);
+      color: #fee2e2;
+    }
+    .wcd-opt-btn:disabled {
+      cursor: default;
+      opacity: 0.72;
+    }
+    .wcd-opt-key {
+      flex: 0 0 auto;
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: rgba(148, 163, 184, 0.18);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.74rem;
+      font-weight: 900;
+      color: #fde68a;
+      margin-top: 1px;
+    }
+    .wcd-submit-btn {
+      width: 100%;
+      min-height: 46px;
+      appearance: none;
+      border: 1.5px solid #fde047;
+      background: linear-gradient(135deg, #d97706 0%, #92400e 100%);
+      color: #ffffff;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 0.88rem;
+      font-weight: 900;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      touch-action: manipulation;
+    }
+    .wcd-submit-btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+      border-color: #475569;
+      background: #1e293b;
+      color: #94a3b8;
+    }
+    .wcd-step-reminder {
+      margin-top: 8px;
+      padding: 9px 11px;
+      border-radius: 9px;
+      background: rgba(120, 53, 15, 0.28);
+      border: 1px solid rgba(251, 191, 36, 0.5);
+      color: #fef3c7;
+      font-size: 0.83rem;
       line-height: 1.45;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
     }
     .wcd-clue-callout {
       margin-top: 8px;
       padding: 10px 12px;
       border-radius: 10px;
-      background: linear-gradient(135deg, rgba(6, 78, 59, 0.45), rgba(15, 23, 42, 0.95));
+      background: linear-gradient(135deg, rgba(6, 78, 59, 0.42), rgba(15, 23, 42, 0.95));
       border: 1.5px solid #34d399;
       color: #ecfdf5;
-      font-size: 0.8rem;
-      line-height: 1.44;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+      font-size: 0.83rem;
+      line-height: 1.48;
     }
     .wcd-clue-prompt {
       margin-top: 8px;
-      padding: 8px 11px;
+      padding: 9px 11px;
       border-radius: 9px;
-      background: rgba(15, 23, 42, 0.85);
+      background: rgba(15, 23, 42, 0.88);
       border: 1px dashed rgba(251, 191, 36, 0.55);
       color: #fde68a;
-      font-size: 0.77rem;
-      line-height: 1.38;
+      font-size: 0.81rem;
+      line-height: 1.42;
     }
-    .wcd-opt-btn,
-    #wcd-stamp-btn,
-    .wcd-shell .arcade-btn-primary {
-      touch-action: manipulation;
-      -webkit-tap-highlight-color: transparent;
+    .wcd-verdict-banner {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: rgba(6, 78, 59, 0.35);
+      border: 1.5px solid #34d399;
+      color: #ecfdf5;
+      font-size: 0.86rem;
+      line-height: 1.5;
     }
+    .wcd-next-btn {
+      width: 100%;
+      min-height: 46px;
+      margin-top: 10px;
+      appearance: none;
+      border: 1.5px solid #6ee7b7;
+      background: #065f46;
+      color: #ffffff;
+      border-radius: 9px;
+      padding: 10px 14px;
+      font-size: 0.86rem;
+      font-weight: 900;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+    }
+    .wcd-debrief-wrap {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .wcd-art48-debrief-note {
+      padding: 10px 13px;
+      border-radius: 10px;
+      background: rgba(30, 41, 59, 0.85);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      color: #fef3c7;
+      font-size: 0.85rem;
+      line-height: 1.5;
+    }
+    .wcd-timeout-banner {
+      padding: 10px 13px;
+      border-radius: 10px;
+      background: rgba(30, 58, 138, 0.32);
+      border: 1px solid #60a5fa;
+      color: #e0f2fe;
+      font-size: 0.85rem;
+      line-height: 1.48;
+    }
+    .wcd-debrief-footer-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding-bottom: 6px;
+    }
+    .wcd-shell .hh-er-loupe-btn,
+    .wcd-shell .hh-er-hint-ask-btn,
+    .wcd-shell .hh-er-hint-guided-btn,
+    .wcd-shell .hh-er-debrief-submit-btn,
+    .wcd-shell .hh-er-debrief-action-btn,
+    .wcd-shell .hh-er-bridge-btn {
+      min-height: 44px;
+    }
+    .wcd-shell .hh-er-task-banner {
+      position: relative;
+      z-index: 40;
+    }
+    .wcd-shell .wcd-status-strip {
+      position: relative;
+      z-index: 10;
+    }
+    .wcd-shell .hh-er-glossary-wrap.is-open {
+      position: relative;
+      z-index: 900;
+    }
+    .wcd-shell .hh-er-glossary-pop {
+      max-width: min(300px, 82vw);
+      z-index: 950 !important;
+    }
+
+    /* ======================================================================
+       BDA (2023) EASY READ — HIGH-CONTRAST CREAM / SLATE OVERRIDES
+       ====================================================================== */
+    .wcd-shell.hh-er-bda-mode {
+      background: #fdfbf4 !important;
+      color: #1e293b !important;
+      border-color: #64748b !important;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.14) !important;
+      font-family: 'Inter', Arial, Verdana, sans-serif !important;
+      text-align: left !important;
+    }
+    .wcd-shell.hh-er-bda-mode .hh-er-brand-bar,
+    .wcd-shell.hh-er-bda-mode .wcd-topbar,
+    .wcd-shell.hh-er-bda-mode .wcd-trail-strip,
+    .wcd-shell.hh-er-bda-mode .hh-er-letterbox-bar,
+    .wcd-shell.hh-er-bda-mode .hh-er-loupe-toolbar,
+    .wcd-shell.hh-er-bda-mode .hh-er-cinema-caption {
+      background: #f4efe0 !important;
+      color: #1e293b !important;
+      border-color: #94a3b8 !important;
+    }
+    .wcd-shell.hh-er-bda-mode .hh-er-hub-name,
+    .wcd-shell.hh-er-bda-mode .hh-er-series-sub,
+    .wcd-shell.hh-er-bda-mode .hh-er-era-pill,
+    .wcd-shell.hh-er-bda-mode .hh-er-lock-meter,
+    .wcd-shell.hh-er-bda-mode .hh-er-soft-clock,
+    .wcd-shell.hh-er-bda-mode .hh-er-a11y-btn,
+    .wcd-shell.hh-er-bda-mode .wcd-step-pill,
+    .wcd-shell.hh-er-bda-mode .wcd-util-btn,
+    .wcd-shell.hh-er-bda-mode .wcd-music-pill {
+      background: #fdfbf4 !important;
+      color: #0f172a !important;
+      border-color: #64748b !important;
+    }
+    .wcd-shell.hh-er-bda-mode .hh-er-a11y-btn.is-active,
+    .wcd-shell.hh-er-bda-mode .wcd-step-pill.is-active,
+    .wcd-shell.hh-er-bda-mode .hh-er-soft-clock-btn.is-active {
+      background: #1e293b !important;
+      color: #fdfbf4 !important;
+      border-color: #0f172a !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-step-pill.is-done:not(.is-active) {
+      background: #dcfce7 !important;
+      border-color: #15803d !important;
+      color: #14532d !important;
+    }
+    .wcd-shell.hh-er-bda-mode .hh-er-soft-clock-btn {
+      background: #e2e8f0 !important;
+      color: #0f172a !important;
+      border-color: #64748b !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-cover-stage,
+    .wcd-shell.hh-er-bda-mode .wcd-wrap,
+    .wcd-shell.hh-er-bda-mode .wcd-debrief-wrap {
+      background: #fdfbf4 !important;
+      color: #1e293b !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-cover-plate {
+      background: #ffffff !important;
+      border-color: #64748b !important;
+      box-shadow: none !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-cover-kicker,
+    .wcd-shell.hh-er-bda-mode .wcd-cover-title,
+    .wcd-shell.hh-er-bda-mode .wcd-cover-copy,
+    .wcd-shell.hh-er-bda-mode .wcd-dossier-title,
+    .wcd-shell.hh-er-bda-mode .wcd-part-label,
+    .wcd-shell.hh-er-bda-mode .wcd-trail-node,
+    .wcd-shell.hh-er-bda-mode .wcd-trail-node strong,
+    .wcd-shell.hh-er-bda-mode .hh-er-workbook-code-kicker,
+    .wcd-shell.hh-er-bda-mode .hh-er-workbook-code-note {
+      color: #1e293b !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-cover-title,
+    .wcd-shell.hh-er-bda-mode .wcd-dossier-title,
+    .wcd-shell.hh-er-bda-mode .wcd-cover-copy,
+    .wcd-shell.hh-er-bda-mode .wcd-telegram-brief,
+    .wcd-shell.hh-er-bda-mode .wcd-part-label,
+    .wcd-shell.hh-er-bda-mode .wcd-opt-btn,
+    .wcd-shell.hh-er-bda-mode .wcd-clue-callout,
+    .wcd-shell.hh-er-bda-mode .wcd-clue-prompt,
+    .wcd-shell.hh-er-bda-mode .wcd-verdict-banner,
+    .wcd-shell.hh-er-bda-mode .wcd-art48-box,
+    .wcd-shell.hh-er-bda-mode .wcd-art48-debrief-note,
+    .wcd-shell.hh-er-bda-mode .wcd-timeout-banner,
+    .wcd-shell.hh-er-bda-mode .wcd-step-reminder {
+      font-family: 'Inter', Arial, Verdana, sans-serif !important;
+      font-size: max(16px, 1rem) !important;
+      line-height: 1.58 !important;
+      text-align: left !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-trail-node,
+    .wcd-shell.hh-er-bda-mode .wcd-status-strip,
+    .wcd-shell.hh-er-bda-mode .wcd-dossier-card,
+    .wcd-shell.hh-er-bda-mode .wcd-part-box,
+    .wcd-shell.hh-er-bda-mode .wcd-clue-prompt,
+    .wcd-shell.hh-er-bda-mode .hh-er-workbook-code-card {
+      background: #f8f5ea !important;
+      color: #1e293b !important;
+      border-color: #64748b !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-trail-node.is-solved,
+    .wcd-shell.hh-er-bda-mode .wcd-clue-callout,
+    .wcd-shell.hh-er-bda-mode .wcd-verdict-banner {
+      background: #ecfdf5 !important;
+      color: #064e3b !important;
+      border-color: #15803d !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-trail-node.is-solved strong,
+    .wcd-shell.hh-er-bda-mode .wcd-clue-callout * {
+      color: #064e3b !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-telegram-brief,
+    .wcd-shell.hh-er-bda-mode .wcd-art48-box,
+    .wcd-shell.hh-er-bda-mode .wcd-art48-debrief-note,
+    .wcd-shell.hh-er-bda-mode .wcd-step-reminder {
+      background: #fef9e7 !important;
+      color: #1e293b !important;
+      border-color: #b45309 !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-timeout-banner {
+      background: #eff6ff !important;
+      color: #0f172a !important;
+      border-color: #1d4ed8 !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-opt-btn {
+      background: #ffffff !important;
+      color: #0f172a !important;
+      border-color: #64748b !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-opt-btn.is-selected {
+      background: #fef3c7 !important;
+      color: #0f172a !important;
+      border-color: #92400e !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-opt-btn.is-correct {
+      background: #dcfce7 !important;
+      color: #14532d !important;
+      border-color: #15803d !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-opt-btn.is-wrong {
+      background: #fee2e2 !important;
+      color: #7f1d1d !important;
+      border-color: #b91c1c !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-opt-btn:disabled {
+      opacity: 0.85 !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-opt-key {
+      background: #e2e8f0 !important;
+      color: #0f172a !important;
+      border-color: #64748b !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-cover-cta-primary,
+    .wcd-shell.hh-er-bda-mode .wcd-submit-btn,
+    .wcd-shell.hh-er-bda-mode .wcd-next-btn,
+    .wcd-shell.hh-er-bda-mode .hh-er-debrief-submit-btn {
+      background: #1e293b !important;
+      color: #fdfbf4 !important;
+      border-color: #0f172a !important;
+      box-shadow: none !important;
+    }
+    .wcd-shell.hh-er-bda-mode .wcd-submit-btn:disabled {
+      background: #e2e8f0 !important;
+      color: #475569 !important;
+      border-color: #94a3b8 !important;
+      opacity: 1 !important;
+    }
+    .wcd-shell.hh-er-bda-mode .hh-er-cover-secondary-cta,
+    .wcd-shell.hh-er-bda-mode .wcd-art48-toggle,
+    .wcd-shell.hh-er-bda-mode .hh-er-loupe-btn {
+      background: #f1f5f9 !important;
+      color: #0f172a !important;
+      border-color: #475569 !important;
+    }
+    .wcd-shell.hh-er-bda-mode .hh-er-workbook-code-phrase {
+      background: #ffffff !important;
+      color: #0f172a !important;
+      border-color: #64748b !important;
+    }
+    .wcd-shell.hh-er-bda-mode .hh-er-loupe-target-pin {
+      animation: none !important;
+    }
+    .wcd-shell.hh-er-bda-mode .hh-er-selfcheck-item {
+      background: #f8fafc !important;
+      color: #0f172a !important;
+      border-color: #64748b !important;
+    }
+
+    /* ADHD Line Focus highlights active reading cards */
+    .wcd-shell.hh-er-line-focus:has(.wcd-part-box:hover) .wcd-part-box:not(:hover),
+    .wcd-shell.hh-er-line-focus:has(.hh-er-debrief-step:hover) .hh-er-debrief-step:not(:hover) {
+      opacity: 0.62;
+    }
+    .wcd-shell.hh-er-line-focus .wcd-telegram-brief:hover,
+    .wcd-shell.hh-er-line-focus .wcd-part-box:hover,
+    .wcd-shell.hh-er-line-focus .wcd-clue-callout:hover,
+    .wcd-shell.hh-er-line-focus .wcd-verdict-banner:hover,
+    .wcd-shell.hh-er-line-focus .hh-er-task-banner:hover,
+    .wcd-shell.hh-er-line-focus .hh-er-hint-tier:hover,
+    .wcd-shell.hh-er-line-focus .hh-er-debrief-step:hover {
+      border-left: 4px solid #f59e0b !important;
+      opacity: 1 !important;
+    }
+
+    /* Responsive: crisp single-row mobile tabs & compact header <= 150px at 390px */
     @media (max-width: 896px) {
       .wcd-cover-stage,
       .wcd-main-split {
@@ -641,6 +1390,82 @@ function ensureWeimarStyles() {
       }
       .wcd-trail-strip {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (max-width: 640px) {
+      .wcd-shell {
+        border-radius: 10px;
+      }
+      .wcd-shell .hh-er-brand-bar {
+        padding: 4px 8px;
+        gap: 3px 6px;
+      }
+      .wcd-shell .hh-er-era-pill {
+        display: none;
+      }
+      .wcd-shell .hh-er-brand-left {
+        gap: 6px;
+      }
+      .wcd-shell .hh-er-crest {
+        width: 24px;
+        height: 24px;
+        font-size: 0.76rem;
+      }
+      .wcd-shell .hh-er-hub-name {
+        font-size: 0.78rem;
+      }
+      .wcd-shell .hh-er-series-sub {
+        font-size: 0.6rem;
+        letter-spacing: 0.06em;
+      }
+      .wcd-shell .hh-er-brand-right {
+        width: 100%;
+        gap: 4px;
+        justify-content: space-between;
+      }
+      .wcd-shell .hh-er-a11y-btn,
+      .wcd-shell .hh-er-soft-clock,
+      .wcd-shell .hh-er-lock-meter {
+        font-size: 0.64rem;
+        padding: 2px 6px;
+      }
+      .wcd-topbar {
+        padding: 4px 8px;
+        gap: 5px;
+      }
+      .wcd-step-pill,
+      .wcd-util-btn {
+        min-height: 44px;
+        padding: 4px 9px;
+        font-size: 0.7rem;
+      }
+      .wcd-wrap,
+      .wcd-debrief-wrap {
+        padding: 10px;
+      }
+      .wcd-dossier-card {
+        padding: 12px;
+      }
+      .wcd-status-strip {
+        padding: 7px 9px;
+        font-size: 0.74rem;
+      }
+      .wcd-status-metrics {
+        gap: 6px 10px;
+      }
+      .wcd-shell .hh-er-glossary-pop {
+        position: fixed;
+        left: 14px;
+        right: 14px;
+        bottom: 14px;
+        top: auto;
+        max-width: none;
+        width: auto;
+        z-index: 99998;
+      }
+      .wcd-trail-strip {
+        grid-template-columns: 1fr;
+        padding: 8px 10px;
       }
     }
   `;
@@ -701,7 +1526,7 @@ function bindWeimarLoupeControls(rootEl, onClueUnlocked) {
     lens.style.backgroundRepeat = 'no-repeat';
     lens.style.backgroundColor = '#050811';
     lens.style.backgroundSize = `${rw * zoom}px ${rh * zoom}px`;
-    lens.style.backgroundPosition = `${-(clampedX / 100) * rw * zoom + 53}px ${-(clampedY / 100) * rh * zoom + 53}px`;
+    lens.style.backgroundPosition = `${-(clampedX / 100) * rw * zoom + 54}px ${-(clampedY / 100) * rh * zoom + 54}px`;
     stage.classList.add('is-zooming');
   };
 
@@ -754,30 +1579,169 @@ function bindWeimarLoupeControls(rootEl, onClueUnlocked) {
   });
 }
 
-export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
+export function mountWeimarCrisisDesk(stageEl, _pools, ctx = {}) {
   ensureWeimarStyles();
-  const unitId = ctx.unitId || 'weimar_nazi_germany';
 
-  let mode = 'cover'; // 'cover' | 'prologue' | 'desk' | 'epilogue' | 'summary'
-  let cinemaIdx = 0;
-  let idx = 0;
-  let score = 0;
-  let stability = 65;
-  let article48Uses = 0;
-  let correctCount = 0;
-  let answered = null;
-  let stampBanner = '';
-  let xpAwarded = false;
+  const unitId = ctx.unitId || 'weimar_nazi_germany';
+  const activeStageMode = String(ctx.stageMode || 'gcse').toLowerCase() === 'ks3' ? 'ks3' : 'gcse';
+  const embeddedInArcade = Boolean(ctx.embeddedInArcade);
+  const unitBridge =
+    unitId === 'aqa_germany'
+      ? { unitId: 'aqa_germany', unitLabel: 'AQA GCSE Germany', quizLabel: 'Play Unit Quiz' }
+      : { unitId: 'weimar_nazi_germany', unitLabel: 'GCSE Weimar & Nazi Germany', quizLabel: 'Play Unit Quiz' };
+
+  const persisted = loadPersistedState();
+
+  let mode = persisted?.mode || 'cover'; // 'cover' | 'prologue' | 'desk' | 'epilogue' | 'summary'
+  let cinemaIdx = Number.isInteger(persisted?.cinemaIdx) ? persisted.cinemaIdx : 0;
+  let idx = Number.isInteger(persisted?.idx)
+    ? Math.max(0, Math.min(CRISIS_DOSSIERS.length - 1, persisted.idx))
+    : 0;
+  let xpAwarded = Boolean(persisted?.xpAwarded);
+  let timedOut = Boolean(persisted?.timedOut);
   let isFullscreen = false;
   let audioMuted = false;
-  const solvedDossiers = new Set();
-  const inspectedLoupes = new Set();
-  let pb = getArcadePersonalBest(unitId, 'weimar_desk', 'all');
+  let article48PanelOpen = Boolean(persisted?.article48PanelOpen);
+  let stepReminder = '';
 
-  const cinemaVoice = createEscapeCinemaVoicePlayer();
+  const solvedDossiers = new Set(Array.isArray(persisted?.solvedDossiers) ? persisted.solvedDossiers : []);
+  const inspectedLoupes = new Set(Array.isArray(persisted?.inspectedLoupes) ? persisted.inspectedLoupes : []);
+  const article48Log = new Set(Array.isArray(persisted?.article48Log) ? persisted.article48Log : []);
+  const selections = persisted?.selections && typeof persisted.selections === 'object' ? { ...persisted.selections } : {};
+  const answeredMap = persisted?.answeredMap && typeof persisted.answeredMap === 'object' ? { ...persisted.answeredMap } : {};
+
+  let debriefState = {
+    savedResponse: persisted?.debrief?.savedResponse || '',
+    selectedChoice: persisted?.debrief?.selectedChoice || '',
+    submitted: Boolean(persisted?.debrief?.submitted),
+    selfChecks: Array.isArray(persisted?.debrief?.selfChecks) ? [...persisted.debrief.selfChecks] : [false, false],
+  };
+
   let shellEl = null;
   let destroyed = false;
+  let lastWaitShown = -1;
+
+  const cinemaVoice = createEscapeCinemaVoicePlayer();
   const periodMusic = new PeriodChamberMusic('weimar_1918', () => !destroyed && Boolean(shellEl?.isConnected));
+
+  const hintStagesCfg = {};
+  CRISIS_DOSSIERS.forEach((c) => {
+    hintStagesCfg[c.id] = { label: c.shortTab };
+  });
+
+  const hintCtrl = createThreeTierHintController({
+    stages: hintStagesCfg,
+    waitGateSeconds: 45,
+    onUpdate: () => {
+      if (!destroyed && shellEl && mode === 'desk') refreshHintSlot();
+      persistState();
+    },
+  });
+
+  if (persisted?.hintSnapshots && typeof persisted.hintSnapshots === 'object') {
+    CRISIS_DOSSIERS.forEach((c) => {
+      if (persisted.hintSnapshots[c.id]) {
+        hintCtrl.restoreStage(c.id, persisted.hintSnapshots[c.id]);
+      }
+    });
+  }
+
+  function persistState() {
+    const hintSnapshots = {};
+    CRISIS_DOSSIERS.forEach((c) => {
+      hintSnapshots[c.id] = hintCtrl.getStageState(c.id);
+    });
+    savePersistedState({
+      mode,
+      cinemaIdx,
+      idx,
+      xpAwarded,
+      timedOut,
+      article48PanelOpen,
+      solvedDossiers: [...solvedDossiers],
+      inspectedLoupes: [...inspectedLoupes],
+      article48Log: [...article48Log],
+      selections,
+      answeredMap,
+      hintSnapshots,
+      debrief: debriefState,
+    });
+  }
+
+  function syncTimerButtonsInDom(hiddenFlag) {
+    if (!shellEl) return;
+    shellEl.querySelectorAll('[data-hh-a11y="timer"]').forEach((btn) => {
+      btn.classList.toggle('is-active', hiddenFlag);
+      btn.setAttribute('aria-pressed', hiddenFlag ? 'true' : 'false');
+      const span = btn.querySelector('span');
+      if (span) span.textContent = hiddenFlag ? 'Extra Time On' : 'Hide Timer / Extra Time';
+    });
+  }
+
+  const softTimer = createSoftPacingTimer({
+    targetMinutes: 20,
+    mode: 'countup',
+    onTick: (snap) => {
+      if (destroyed || !shellEl) return;
+      const slot = shellEl.querySelector('#wcd-clock-slot');
+      if (slot) slot.innerHTML = renderSoftPacingClockHTML(snap, { allowExtraTimeToggle: true });
+      if (mode === 'desk') {
+        const d = CRISIS_DOSSIERS[idx];
+        const st = hintCtrl.getStageState(d.id);
+        if (!answeredMap[d.id] && st.waitRemainingSec !== lastWaitShown) {
+          lastWaitShown = st.waitRemainingSec;
+          refreshHintSlot();
+        }
+      }
+    },
+    onTargetReached: () => {
+      if (destroyed || mode === 'summary') return;
+      cinemaVoice.stop();
+      periodMusic.setDucked(false);
+      timedOut = true;
+      mode = 'summary';
+      softTimer.pause();
+      persistState();
+      render();
+    },
+  });
+  softTimer.start();
+
+  const cooldown = createDiagnosticCooldown({
+    cooldownSeconds: 6,
+    onTick: (remaining, feedback) => {
+      if (destroyed || !shellEl) return;
+      const slot = shellEl.querySelector('#wcd-cooldown-slot');
+      if (slot) {
+        slot.innerHTML = renderDiagnosticCooldownHTML({
+          remainingSec: remaining,
+          feedbackMessage: feedback,
+          heading: 'Pause & Check the Evidence',
+        });
+      }
+      setInputsDisabled(remaining > 0);
+    },
+    onReady: () => {
+      if (destroyed || !shellEl) return;
+      setInputsDisabled(false);
+    },
+  });
+
+  function setInputsDisabled(disabled) {
+    if (!shellEl) return;
+    const d = CRISIS_DOSSIERS[idx];
+    const isSolved = Boolean(answeredMap[d.id]);
+    if (isSolved) return;
+    shellEl.querySelectorAll('.wcd-opt-btn').forEach((btn) => {
+      btn.disabled = disabled;
+    });
+    const submitBtn = shellEl.querySelector('#wcd-submit-btn');
+    if (submitBtn) {
+      const sel = selections[d.id] || {};
+      const ready = Number.isInteger(sel.policyIdx) && Number.isInteger(sel.factorIdx);
+      submitBtn.disabled = disabled || !ready;
+    }
+  }
 
   function weimarMusicMode() {
     if (mode === 'epilogue' || mode === 'summary') return 'weimar_1933';
@@ -808,6 +1772,7 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
   }
 
   function toggleFullscreen(forceVal) {
+    if (embeddedInArcade) return;
     isFullscreen = typeof forceVal === 'boolean' ? forceVal : !isFullscreen;
     if (typeof document !== 'undefined') {
       if (isFullscreen && document.documentElement.requestFullscreen && !document.fullscreenElement) {
@@ -831,102 +1796,165 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
 
   function startCinema(targetMode) {
     cinemaVoice.stop();
+    cooldown.reset();
     wakeWeimarAudio();
     mode = targetMode;
     cinemaIdx = 0;
     const clipPrefix = targetMode === 'epilogue' ? 'weimar_end' : 'weimar_pro';
+    persistState();
     render();
     playWeimarClip(`${clipPrefix}_1`);
   }
 
-  function restart() {
+  function resetAndReplay() {
     wakeWeimarAudio();
     cinemaVoice.stop();
-    playSfx(() => arcadeAudio.levelUp());
+    periodMusic.setDucked(false);
+    cooldown.reset();
+    hintCtrl.reset();
+    softTimer.reset();
+    softTimer.start();
+    clearPersistedState();
+
     idx = 0;
-    score = 0;
-    stability = 65;
-    article48Uses = 0;
-    correctCount = 0;
-    answered = null;
-    stampBanner = '';
     xpAwarded = false;
+    timedOut = false;
+    article48PanelOpen = false;
+    stepReminder = '';
+    lastWaitShown = -1;
     solvedDossiers.clear();
     inspectedLoupes.clear();
-    mode = 'desk';
+    article48Log.clear();
+    Object.keys(selections).forEach((k) => delete selections[k]);
+    Object.keys(answeredMap).forEach((k) => delete answeredMap[k]);
+    debriefState = { savedResponse: '', selectedChoice: '', submitted: false, selfChecks: [false, false] };
+    mode = 'cover';
     render();
+    clearPersistedState();
   }
 
-  function useArticle48Stamp() {
-    if (answered) return;
-    wakeWeimarAudio();
-    article48Uses++;
-    stability = Math.max(10, stability - 12);
-    playSfx(() => arcadeAudio.bomb());
-    stampBanner = `
-      <div class="tlb-banner err" style="border-color:#f59e0b;color:#fde68a;background:rgba(245,158,11,0.14);padding:8px 12px;margin-top:8px;font-size:0.81rem;">
-        📜 <strong>ARTICLE 48 STAMPED (#${article48Uses})!</strong> You bypassed the elected Reichstag by presidential decree &mdash; Weimar democracy lost <strong>&minus;12% legitimacy</strong>!
-      </div>
-    `;
-    render();
-  }
-
-  function choosePolicy(optIdx) {
-    if (answered) return;
-    wakeWeimarAudio();
+  function submitDecision() {
     const d = CRISIS_DOSSIERS[idx];
-    const opt = d.options[optIdx];
-    if (!opt) return;
+    if (!d || answeredMap[d.id] || cooldown.isCoolingDown()) return;
+    wakeWeimarAudio();
 
-    const qId = generateQuestionId(unitId, d.year, d.prompt);
-    stability = Math.max(5, Math.min(100, stability + opt.stabilityDelta));
-    solvedDossiers.add(d.id);
+    const loupeId = `wcd-loupe-${d.id}`;
+    const sel = selections[d.id] || {};
+    if (!Number.isInteger(sel.policyIdx) || !Number.isInteger(sel.factorIdx)) return;
 
-    if (opt.correct) {
-      correctCount++;
-      score += 220 + stability;
+    if (!inspectedLoupes.has(loupeId)) {
+      stepReminder =
+        'Step 1 first: tap the archival photograph or the Zoom button (2.4×) to record the visual clue before filing.';
+      render();
+      return;
+    }
+    stepReminder = '';
+
+    const policyOpt = d.policyOptions[sel.policyIdx];
+    const factorOpt = d.factorOptions[sel.factorIdx];
+    const bothRight = Boolean(policyOpt?.correct && factorOpt?.correct);
+    const qId = generateQuestionId(unitId, d.year, d.title);
+    const correctPolicy = d.policyOptions.find((o) => o.correct);
+    const correctFactor = d.factorOptions.find((o) => o.correct);
+
+    if (bothRight) {
+      answeredMap[d.id] = { policyIdx: sel.policyIdx, factorIdx: sel.factorIdx, guided: false };
+      solvedDossiers.add(d.id);
+      hintCtrl.markSolved(d.id);
+      cooldown.reset();
       playSfx(() => arcadeAudio.correct());
       recordQuestionResult(
         qId,
         true,
         {
           id: qId,
-          q: `${d.year}: ${d.prompt}`,
-          a: opt.label,
+          q: `${d.year}: ${d.title}`,
+          a: `${correctPolicy?.label || ''} | ${correctFactor?.label || ''}`,
           source: d.title,
-          explanation: opt.examNote,
+          explanation: d.examNote,
         },
         unitId,
       );
-    } else {
-      playSfx(() => arcadeAudio.wrong());
-      const right = d.options.find((o) => o.correct);
-      recordQuestionResult(
-        qId,
-        false,
-        {
-          id: qId,
-          q: `${d.year}: ${d.prompt}`,
-          a: right ? right.label : '',
-          source: d.title,
-          explanation: opt.examNote,
-        },
-        unitId,
-      );
+      persistState();
+      render();
+      return;
     }
 
-    answered = { opt, optIdx };
+    let feedback = d.wrongBothMsg;
+    let misconceptionTag = `${d.shortTab}: re-check both the response and underlying structural weakness.`;
+    if (!policyOpt?.correct && factorOpt?.correct) {
+      feedback = d.wrongPolicyMsg;
+      misconceptionTag = `${d.shortTab}: policy response did not match the evidence in the telegram.`;
+    } else if (policyOpt?.correct && !factorOpt?.correct) {
+      feedback = d.wrongFactorMsg;
+      misconceptionTag = `${d.shortTab}: linked the wrong time period or structural weakness.`;
+    }
+
+    hintCtrl.recordWrongAttempt(d.id, misconceptionTag);
+    playSfx(() => arcadeAudio.wrong());
+    recordQuestionResult(
+      qId,
+      false,
+      {
+        id: qId,
+        q: `${d.year}: ${d.title}`,
+        a: `${correctPolicy?.label || ''} | ${correctFactor?.label || ''}`,
+        source: d.title,
+        explanation: d.examNote,
+      },
+      unitId,
+    );
+    persistState();
+    cooldown.trigger(feedback);
+    refreshHintSlot();
+  }
+
+  function applyGuidedUnlock(stageId) {
+    const dIdx = CRISIS_DOSSIERS.findIndex((c) => c.id === stageId);
+    if (dIdx < 0) return;
+    const d = CRISIS_DOSSIERS[dIdx];
+    const pIdx = d.policyOptions.findIndex((o) => o.correct);
+    const fIdx = d.factorOptions.findIndex((o) => o.correct);
+    inspectedLoupes.add(`wcd-loupe-${d.id}`);
+    selections[d.id] = { policyIdx: pIdx, factorIdx: fIdx };
+    answeredMap[d.id] = { policyIdx: pIdx, factorIdx: fIdx, guided: true };
+    solvedDossiers.add(d.id);
+    stepReminder = '';
+    cooldown.reset();
+    hintCtrl.markSolved(d.id);
+    playSfx(() => arcadeAudio.correct());
+    persistState();
     render();
+  }
+
+  function renderHintPanelForCurrent() {
+    const d = CRISIS_DOSSIERS[idx];
+    const st = hintCtrl.getStageState(d.id);
+    return renderThreeTierHintPanelHTML({
+      stageId: d.id,
+      npcName: 'Reichstag Archivist',
+      npcRole: 'Constitutional Records Guide',
+      stageState: st,
+      tiers: d.hints,
+      guidedActionLabel: 'Confirm Guided Filing & Unlock Dossier',
+      guidedBypassAttr: 'data-hh-guided-unlock',
+    });
+  }
+
+  function refreshHintSlot() {
+    if (!shellEl) return;
+    const slot = shellEl.querySelector('#wcd-hint-slot');
+    if (slot) slot.innerHTML = renderHintPanelForCurrent();
   }
 
   function renderTrailStripHTML() {
     return `
-      <div class="wcd-trail-strip" aria-label="Weimar Chancellery Crisis Trail">
+      <div class="wcd-trail-strip" aria-label="Weimar Chancellery Case Trail">
         ${CRISIS_DOSSIERS.map((c, cIdx) => {
           const done = solvedDossiers.has(c.id);
           return `
             <div class="wcd-trail-node ${done ? 'is-solved' : ''}">
-              <strong style="color:${done ? '#6ee7b7' : '#fbbf24'};">${done ? '🔓' : '🔒'} Dossier ${cIdx + 1} • ${c.year}</strong>
+              <strong>${done ? '✓' : '○'} File ${cIdx + 1} • ${c.year}</strong>
               <span>${c.shortTab.replace(/^\d+\.\s*/, '')}</span>
             </div>
           `;
@@ -936,24 +1964,28 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
   }
 
   function renderTopChromeHTML() {
-    const stabColor = stability >= 55 ? '#34d399' : stability >= 35 ? '#fbbf24' : '#f87171';
-    const extraBadge = `
-      <span class="wcd-music-pill" title="Period Weimar score shifts automatically with each crisis">🎵 ${periodMusic.getTrackLabel()}</span>
-      <span style="display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:rgba(15,23,42,0.9);border:1px solid ${stabColor};font-size:0.72rem;font-weight:800;color:${stabColor};">
-        🏛️ DEMOCRACY: ${stability}% ${article48Uses > 0 ? `• 📜 Art.48: ${article48Uses}` : ''}
-      </span>
-    `;
+    const bdaActive = Boolean(shellEl?.classList.contains('hh-er-bda-mode'));
+    const focusActive = Boolean(shellEl?.classList.contains('hh-er-line-focus'));
+    const timerSnap = softTimer.getSnapshot();
+
     return `
       ${renderEscapeBrandBarHTML({
-        eraTag: 'GCSE • WEIMAR GERMANY (1918–1933)',
+        eraTag: 'GCSE • WEIMAR 1918–1933',
+        seriesLabel: 'Chancellor on the Brink: Weimar Crisis Desk',
         locksCracked: solvedDossiers.size,
         totalLocks: CRISIS_DOSSIERS.length,
-        extraBadge,
+        timerHTML: `<span id="wcd-clock-slot">${renderSoftPacingClockHTML(timerSnap, { allowExtraTimeToggle: true })}</span>`,
+        a11yControlsHTML: renderEscapeA11yToolbarHTML({
+          bdaMode: bdaActive,
+          lineFocus: focusActive,
+          timerHidden: timerSnap.hidden,
+          showTimerToggle: true,
+        }),
       })}
       <div class="wcd-topbar">
         <div class="wcd-nav-pills">
-          <button type="button" class="wcd-step-pill ${mode === 'cover' ? 'is-active' : ''}" data-wcd-mode="cover">🏛️ Cover</button>
-          <button type="button" class="wcd-step-pill ${mode === 'prologue' ? 'is-active' : ''}" data-wcd-cinema="prologue">🎬 Opening</button>
+          <button type="button" class="wcd-step-pill ${mode === 'cover' ? 'is-active' : ''}" data-wcd-mode="cover">Cover</button>
+          <button type="button" class="wcd-step-pill ${mode === 'prologue' ? 'is-active' : ''}" data-wcd-cinema="prologue">Opening</button>
           ${CRISIS_DOSSIERS.map(
             (c, cIdx) => `
               <button type="button" class="wcd-step-pill ${mode === 'desk' && idx === cIdx ? 'is-active' : ''} ${solvedDossiers.has(c.id) ? 'is-done' : ''}" data-wcd-dossier="${cIdx}">
@@ -961,15 +1993,22 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
               </button>
             `,
           ).join('')}
-          <button type="button" class="wcd-step-pill ${mode === 'epilogue' ? 'is-active' : ''}" data-wcd-cinema="epilogue">🎬 1933 Finale</button>
+          <button type="button" class="wcd-step-pill ${mode === 'epilogue' ? 'is-active' : ''}" data-wcd-cinema="epilogue">1933 End</button>
+          <button type="button" class="wcd-step-pill ${mode === 'summary' ? 'is-active' : ''}" data-wcd-mode="summary">Report</button>
         </div>
         <div class="wcd-util-btns">
-          <button type="button" class="wcd-util-btn" id="wcd-audio-btn">
-            ${audioMuted ? '🔇 Audio Off' : '🔊 Audio On'}
+          <button type="button" class="wcd-util-btn" id="wcd-audio-btn" aria-label="${audioMuted ? 'Turn audio on' : 'Turn audio off'}">
+            <i class="fa-solid ${audioMuted ? 'fa-volume-xmark' : 'fa-volume-high'}" aria-hidden="true"></i>
+            <span>${audioMuted ? 'Muted' : 'Audio'}</span>
           </button>
-          <button type="button" class="wcd-util-btn" id="wcd-fs-btn">
-            ${isFullscreen ? '✕ Exit Full Screen' : '⛶ Full Screen'}
-          </button>
+          ${
+            !embeddedInArcade
+              ? `<button type="button" class="wcd-util-btn" id="wcd-fs-btn">
+                   <i class="fa-solid ${isFullscreen ? 'fa-compress' : 'fa-expand'}" aria-hidden="true"></i>
+                   <span>${isFullscreen ? 'Exit' : 'Full Screen'}</span>
+                 </button>`
+              : ''
+          }
         </div>
       </div>
     `;
@@ -981,26 +2020,26 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
         <div class="wcd-cover-plate">
           <img src="/images/upgraded/gcse-p3/weimar_l01_banner_berlin_revolution_1918.jpg" alt="November 1918 Berlin street crowd supporting the Ebert-Scheidemann Weimar Republic" />
           <div class="hh-er-cinema-caption">
-            Berlin, November 1918 • Citizens rally behind the new Ebert–Scheidemann democratic government amid post-war turmoil
+            Berlin, November 1918 • Crowds back the Ebert–Scheidemann government after the Kaiser abdicated.
           </div>
         </div>
         <div>
-          <div style="font-size:0.74rem;font-weight:900;letter-spacing:0.12em;color:#fbbf24;text-transform:uppercase;margin-bottom:6px;">
-            🎵 4-ERA PERIOD SOUNDTRACK • GCSE WEIMAR GERMANY (1918–1933)
+          <div class="wcd-cover-kicker">
+            CHANCELLERY ARCHIVE ANALYST • WEIMAR GERMANY (1918–1933)
           </div>
-          <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.65rem,2.8vw,2.25rem);margin:0 0 10px 0;color:#fef3c7;line-height:1.12;">
+          <h2 class="wcd-cover-title">
             Chancellor on the Brink: Weimar Crisis Desk
           </h2>
-          <p style="color:#cbd5e1;font-size:0.94rem;line-height:1.6;margin:0 0 16px 0;">
-            Step behind the German Chancellor’s desk from 1918 to 1933. Face the <strong>1920 Kapp Putsch</strong>,
-            <strong>1923 hyperinflation</strong>, Stresemann’s fragile recovery, and the <strong>1933 backstairs deal</strong> that brought Hitler to power.
-            Inspect real Weimar photographs with your <strong>pocket magnifying glass</strong> and try to keep democracy alive without overusing Article 48.
+          <p class="wcd-cover-copy">
+            Review five Reich Chancellery files from the 1920 Kapp ${g('putsch')} to January 1933.
+            Zoom each archival photograph and link the right policy response with the hidden weakness behind it—such as ${g('pr')}, ${g('article48')}, or foreign loans.
           </p>
           <button type="button" class="wcd-cover-cta-primary" data-wcd-cinema="prologue">
-            🎬 WATCH VOICED 1918–1929 CINEMATIC OPENING →
+            <i class="fa-solid fa-play" aria-hidden="true"></i>
+            <span>Watch Voiced 1918–1929 Opening</span>
           </button>
           <button type="button" class="hh-er-cover-secondary-cta" data-wcd-mode="desk">
-            ⚡ Skip Opening Credits → Enter Chancellery Crisis #1 (March 1920)
+            Skip Opening &rarr; Open File 1 (March 1920)
           </button>
         </div>
       </div>
@@ -1017,26 +2056,26 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
       ? `
         ${
           !isLast
-            ? `<button type="button" class="wcd-cover-cta-primary" style="width:auto;margin:0;" id="wcd-cinema-next-btn">▶ Next Finale Scene (${cinemaIdx + 2}/${slides.length}) →</button>`
-            : `<button type="button" class="wcd-cover-cta-primary" style="width:auto;margin:0;" id="wcd-open-summary-btn">🏆 View Chancellery Verdict &amp; Workbook Code →</button>`
+            ? `<button type="button" class="wcd-cover-cta-primary" style="width:auto;margin:0;" id="wcd-cinema-next-btn">Next Scene (${cinemaIdx + 2}/${slides.length}) &rarr;</button>`
+            : `<button type="button" class="wcd-cover-cta-primary" style="width:auto;margin:0;" id="wcd-open-summary-btn">Open Historian’s Case Report &rarr;</button>`
         }
-        <button type="button" class="wcd-util-btn" id="wcd-cinema-replay-btn">🔊 Replay Voiceover</button>
+        <button type="button" class="wcd-util-btn" id="wcd-cinema-replay-btn"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Replay Voice</button>
       `
       : `
         ${
           !isLast
-            ? `<button type="button" class="wcd-cover-cta-primary" style="width:auto;margin:0;" id="wcd-cinema-next-btn">▶ Next Opening Scene (${cinemaIdx + 2}/${slides.length}) →</button>`
-            : `<button type="button" class="wcd-cover-cta-primary" style="width:auto;margin:0;" data-wcd-mode="desk">🔑 Enter Chancellery Crisis #1 (March 1920) →</button>`
+            ? `<button type="button" class="wcd-cover-cta-primary" style="width:auto;margin:0;" id="wcd-cinema-next-btn">Next Scene (${cinemaIdx + 2}/${slides.length}) &rarr;</button>`
+            : `<button type="button" class="wcd-cover-cta-primary" style="width:auto;margin:0;" data-wcd-mode="desk">Open File 1 (March 1920) &rarr;</button>`
         }
-        <button type="button" class="wcd-util-btn" id="wcd-cinema-replay-btn">🔊 Replay Voiceover</button>
-        <button type="button" class="wcd-util-btn" data-wcd-mode="desk">Skip Prologue →</button>
+        <button type="button" class="wcd-util-btn" id="wcd-cinema-replay-btn"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Replay Voice</button>
+        <button type="button" class="wcd-util-btn" data-wcd-mode="desk">Skip &rarr;</button>
       `;
 
     return renderAtmosphericCinemaHTML({
       topLeftLabel: isEnding
-        ? 'HISTORYSTEP • WEIMAR FINALE CINEMA (JANUARY 1933)'
-        : 'HISTORYSTEP • WEIMAR ARCHIVE CINEMA (1918–1929)',
-      topRightLabel: `SCENE ${cinemaIdx + 1} OF ${slides.length} • 🎙️ STUDIO VOICEOVER`,
+        ? 'HISTORYSTEP • WEIMAR ARCHIVE CONCLUSION (1933)'
+        : 'HISTORYSTEP • WEIMAR ARCHIVE OPENING (1918–1929)',
+      topRightLabel: `SCENE ${cinemaIdx + 1} OF ${slides.length}`,
       slideIndex: cinemaIdx,
       totalSlides: slides.length,
       vignetteTone: s.vignette,
@@ -1045,7 +2084,7 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
       caption: s.caption,
       credit: s.credit,
       heading: s.heading,
-      narrationHTML: `<p style="margin:0;">${s.narration}</p>`,
+      narrationHTML: `<p style="margin:0;">${s.narration()}</p>`,
       actionsHTML,
       dotAttr: 'data-wcd-cdot',
       extraFooterHTML: renderTrailStripHTML(),
@@ -1056,20 +2095,20 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
     if (!clueFound) {
       return `
         <div class="wcd-clue-prompt">
-          🔍 <strong>Step 1 — Inspect at 2.4×:</strong> Move your pocket magnifying glass over the photograph, then click the glowing pin (or <em>“${d.clueBtnLabel}”</em>) to log the visual clue.
+          <strong>Step 1 — Inspect the photograph:</strong> Move over the plate or tap the pin to zoom 2.4× and log your visual clue.
         </div>
       `;
     }
     return `
       <div class="wcd-clue-callout">
-        <div style="font-size:0.7rem;font-weight:900;letter-spacing:0.06em;color:#6ee7b7;text-transform:uppercase;margin-bottom:4px;">
-          🔎 2.4× ARCHIVAL EVIDENCE CLUE UNCOVERED (+25 PTS)
+        <div style="font-size:0.7rem;font-weight:900;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:4px;">
+          Visual Clue Logged (2.4×)
         </div>
-        <div style="margin-bottom:4px;color:#fef3c7;">
-          <strong>👁️ Visible in Photo:</strong> ${d.clueVisual}
+        <div style="margin-bottom:4px;">
+          <strong>Observed:</strong> ${d.clueVisual}
         </div>
-        <div style="color:#d1fae5;">
-          <strong>💡 Chancellery Clue:</strong> ${d.clueInsight}
+        <div>
+          <strong>Analyst Note:</strong> ${d.clueInsightHTML()}
         </div>
       </div>
     `;
@@ -1087,15 +2126,15 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
                   data-loupe-spot="${loupeId}"
                   aria-label="${d.clueBtnLabel}"
                   title="${d.clueBtnLabel}">
-            <i class="fa-solid ${clueFound ? 'fa-check' : 'fa-magnifying-glass'}"></i>
+            <i class="fa-solid ${clueFound ? 'fa-check' : 'fa-magnifying-glass'}" aria-hidden="true"></i>
           </button>
           <div class="hh-er-loupe-lens" data-loupe-lens="${loupeId}" style="background-image:url('${d.plateImg}');"></div>
         </div>
         <div class="hh-er-loupe-toolbar">
           <button type="button" class="hh-er-loupe-btn ${clueFound ? 'is-active' : ''}" data-loupe-spot="${loupeId}">
-            ${clueFound ? '✓ 2.4× Visual Clue Uncovered (Toggle Zoom)' : d.clueBtnLabel}
+            ${clueFound ? '✓ Clue Logged (Toggle Zoom)' : d.clueBtnLabel}
           </button>
-          <span style="font-size:0.69rem;color:#94a3b8;font-weight:700;">Hover/drag image to inspect 2.4×</span>
+          <span style="font-size:0.69rem;opacity:0.85;font-weight:700;">Hover or tap to magnify 2.4×</span>
         </div>
         <div class="hh-er-cinema-caption">${d.plateCaption}</div>
       </div>
@@ -1104,40 +2143,50 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
 
   function renderDeskBodyHTML() {
     const d = CRISIS_DOSSIERS[idx];
-    const demCol = stability >= 55 ? '#34d399' : stability >= 35 ? '#fbbf24' : '#f87171';
     const loupeId = `wcd-loupe-${d.id}`;
     const clueFound = inspectedLoupes.has(loupeId);
+    const solved = Boolean(answeredMap[d.id]);
+    const sel = selections[d.id] || {};
+    const cooling = cooldown.isCoolingDown();
+    const readyToSubmit = Number.isInteger(sel.policyIdx) && Number.isInteger(sel.factorIdx);
 
     const caseItems = CRISIS_DOSSIERS.map((item, itemIdx) => ({
       collected: solvedDossiers.has(item.id),
       title: item.caseRecordTitle,
       summary: item.caseRecordSummary,
-      lockedLabel: `Cabinet Dossier #${itemIdx + 1} (${item.year})`,
-      lockedHint: 'Resolve this Chancellery crisis to file its constitutional evidence.',
+      lockedLabel: `File ${itemIdx + 1} (${item.year})`,
+      lockedHint: 'Complete this crisis file to log its record.',
     }));
 
     return `
       <div class="wcd-wrap">
         ${renderTaskDirectiveBannerHTML({
-          kicker: `🎯 CHANCELLERY CRISIS ${idx + 1} OF ${CRISIS_DOSSIERS.length} • ${d.year}`,
+          kicker: `CHANCELLERY FILE ${idx + 1} OF ${CRISIS_DOSSIERS.length} • ${d.year}`,
           whatToDo: d.taskWhat,
-          whyItMatters: d.taskWhy,
-          solved: Boolean(answered),
+          whyItMatters: d.taskWhyHTML(),
+          solved,
         })}
 
-        <div class="wcd-status-strip" role="status" aria-label="Weimar Republic Live Status">
+        <div class="wcd-status-strip" role="status" aria-label="Historical Indicators">
           <div class="wcd-status-metrics">
-            <span>🍞 Rye Bread: <strong style="color:${d.breadAlert ? '#f87171' : '#34d399'};font-family:monospace;">${d.breadPrice}</strong></span>
-            <span>👷 Unemployed: <strong style="color:${d.breadAlert ? '#fbbf24' : '#cbd5e1'};">${d.unemployed}</strong></span>
-            <span>🏛️ Democracy: <strong style="color:${demCol};">${stability}%</strong></span>
-            <span>🏅 Score: <strong id="wcd-live-score" style="color:#38bdf8;">${score}</strong></span>
+            <span>Bread: <strong style="color:${d.breadAlert ? '#fca5a5' : '#6ee7b7'};">${d.breadPrice}</strong></span>
+            <span>Unemployed: <strong>${d.unemployed}</strong></span>
+            <span>Art. 48 notes read (Optional): <strong>${article48Log.size}</strong></span>
+            <span class="wcd-music-pill"><i class="fa-solid fa-music" aria-hidden="true"></i> ${periodMusic.getTrackLabel()}</span>
           </div>
-          <button type="button" id="wcd-stamp-btn" ${answered ? 'disabled' : ''} style="background:#7f1d1d;border:1.5px solid #ef4444;color:#fecaca;border-radius:8px;padding:5px 10px;font-size:0.74rem;font-weight:900;cursor:pointer;" title="Bypass the Reichstag by Presidential Decree (-12% Democracy Legitimacy!)">
-            📜 Stamp Article 48 (${article48Uses})
+          <button type="button" id="wcd-art48-btn" class="wcd-art48-toggle ${article48PanelOpen ? 'is-active' : ''}">
+            <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+            <span>Article 48 Trade-Off Note</span>
           </button>
         </div>
 
-        ${stampBanner}
+        ${
+          article48PanelOpen
+            ? `<div class="wcd-art48-box">
+                 <strong>Historical Trade-Off (${d.year}):</strong> ${d.art48NoteHTML()}
+               </div>`
+            : ''
+        }
 
         <div class="wcd-main-split">
           <div>
@@ -1145,46 +2194,117 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
             <div id="wcd-clue-slot" aria-live="polite">
               ${renderClueCalloutHTML(d, clueFound)}
             </div>
+            <div id="wcd-hint-slot">
+              ${renderHintPanelForCurrent()}
+            </div>
           </div>
 
           <div class="wcd-dossier-card">
-            <h3 style="margin:0 0 8px 0;color:#ffffff;font-size:1.12rem;">${d.title}</h3>
-            <div class="wcd-telegram-brief">${d.telegram}</div>
-            <p style="margin:0 0 10px 0;font-weight:800;color:#f8fafc;font-size:0.93rem;">${d.prompt}</p>
+            <h3 class="wcd-dossier-title">${d.title}</h3>
+            <div class="wcd-telegram-brief">${d.briefHTML()}</div>
 
-            <div class="bsp-options wcd-policy-list">
-              ${d.options
-                .map((opt, oIdx) => {
-                  let cls = '';
-                  if (answered) {
-                    if (opt.correct) cls = 'right';
-                    else if (answered.optIdx === oIdx) cls = 'wrong';
-                  }
-                  return `
-                    <button type="button" class="bsp-opt-btn wcd-opt-btn ${cls}" data-idx="${oIdx}" ${answered ? 'disabled' : ''}>
-                      <span class="bsp-key">${String.fromCharCode(65 + oIdx)}</span>
-                      <span>${opt.label}</span>
-                    </button>
-                  `;
-                })
-                .join('')}
+            <div class="wcd-part-box">
+              <p class="wcd-part-label">${d.policyPrompt}</p>
+              <div class="wcd-opt-list">
+                ${d.policyOptions
+                  .map((opt, oIdx) => {
+                    const cls = solved
+                      ? opt.correct
+                        ? 'is-correct'
+                        : answeredMap[d.id]?.policyIdx === oIdx
+                          ? 'is-wrong'
+                          : ''
+                      : sel.policyIdx === oIdx
+                        ? 'is-selected'
+                        : '';
+                    return `
+                      <button type="button"
+                              class="wcd-opt-btn ${cls}"
+                              data-wcd-policy="${oIdx}"
+                              aria-pressed="${sel.policyIdx === oIdx}"
+                              ${solved || cooling ? 'disabled' : ''}>
+                        <span class="wcd-opt-key">${String.fromCharCode(65 + oIdx)}</span>
+                        <span>${opt.label}</span>
+                      </button>
+                    `;
+                  })
+                  .join('')}
+              </div>
+            </div>
+
+            <div class="wcd-part-box">
+              <p class="wcd-part-label">${d.factorPrompt}</p>
+              <div class="wcd-opt-list">
+                ${d.factorOptions
+                  .map((opt, oIdx) => {
+                    const cls = solved
+                      ? opt.correct
+                        ? 'is-correct'
+                        : answeredMap[d.id]?.factorIdx === oIdx
+                          ? 'is-wrong'
+                          : ''
+                      : sel.factorIdx === oIdx
+                        ? 'is-selected'
+                        : '';
+                    return `
+                      <button type="button"
+                              class="wcd-opt-btn ${cls}"
+                              data-wcd-factor="${oIdx}"
+                              aria-pressed="${sel.factorIdx === oIdx}"
+                              ${solved || cooling ? 'disabled' : ''}>
+                        <span class="wcd-opt-key">${oIdx + 1}</span>
+                        <span>${opt.label}</span>
+                      </button>
+                    `;
+                  })
+                  .join('')}
+              </div>
             </div>
 
             ${
-              answered
+              !solved
                 ? `
-              <div style="margin-top:12px;" class="tlb-banner wcd-verdict-banner ${answered.opt.correct ? 'ok' : 'err'}">
-                <strong style="display:block;margin-bottom:6px;">${answered.opt.verdict}</strong>
-                <p style="margin:0 0 12px 0;font-size:0.84rem;color:#e2e8f0;">
-                  <strong>🎓 Edexcel Paper 3 Exam Takeaway:</strong> ${answered.opt.examNote}
-                </p>
-                <button type="button" class="arcade-btn-primary" id="wcd-next-btn">
-                  ${
+              <button type="button" id="wcd-submit-btn" class="wcd-submit-btn" ${cooling || !readyToSubmit ? 'disabled' : ''}>
+                <i class="fa-solid fa-folder-open" aria-hidden="true"></i>
+                <span>Check Filing Decision (2A + 2B)</span>
+              </button>
+            `
+                : ''
+            }
+
+            ${
+              stepReminder && !solved
+                ? `
+              <div class="wcd-step-reminder" role="status">
+                <span>${stepReminder}</span>
+                <button type="button" class="hh-er-loupe-btn" data-loupe-spot="${loupeId}">Zoom Clue Now</button>
+              </div>
+            `
+                : ''
+            }
+
+            <div id="wcd-cooldown-slot">
+              ${renderDiagnosticCooldownHTML({
+                remainingSec: cooldown.getRemainingSeconds(),
+                feedbackMessage: cooldown.getFeedback(),
+                heading: 'Pause & Check the Evidence',
+              })}
+            </div>
+
+            ${
+              solved
+                ? `
+              <div class="wcd-verdict-banner">
+                <strong style="display:block;margin-bottom:4px;">${d.verdictHeadline}</strong>
+                <p style="margin:0 0 8px 0;">${d.verdictText}</p>
+                <p style="margin:0;font-size:0.84rem;"><strong>Key Historical Takeaway:</strong> ${d.examNote}</p>
+                <button type="button" class="wcd-next-btn" id="wcd-next-btn">
+                  <span>${
                     idx + 1 < CRISIS_DOSSIERS.length
-                      ? `Open Crisis #${idx + 2} Telegram (${CRISIS_DOSSIERS[idx + 1].year})`
-                      : '🎬 Watch Voiced Jan 1933 Cinematic Finale'
-                  }
-                  <i class="fa-solid fa-arrow-right"></i>
+                      ? `Open File ${idx + 2} (${CRISIS_DOSSIERS[idx + 1].year})`
+                      : 'Watch 1933 Archive Conclusion'
+                  }</span>
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                 </button>
               </div>
             `
@@ -1194,7 +2314,7 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
         </div>
       </div>
       ${renderHistoricalCaseFileHTML({
-        heading: '📂 REICH CHANCELLERY CABINET CASE FILE — WHY WEIMAR BECAME VULNERABLE BY 1933',
+        heading: 'CHANCELLERY CASE FILE — FIVE TURNING POINTS (1918–1933)',
         items: caseItems,
       })}
     `;
@@ -1202,88 +2322,204 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
 
   function renderSummaryBodyHTML() {
     wakeWeimarAudio();
-    if (!xpAwarded) {
+    if (!xpAwarded && solvedDossiers.size > 0) {
       xpAwarded = true;
-      arcadeAudio.levelUp();
-      window.hhAwardXp?.({ amount: 30, source: 'weimar_desk', unitId: 'weimar_nazi_germany' });
+      window.hhAwardXp?.({ amount: 30, source: 'weimar_desk', unitId });
+      persistState();
     }
-    const { isNewBest, best } = saveArcadePersonalBest(unitId, 'weimar_desk', 'all', score);
-    pb = best;
-    const isGold = correctCount >= 4 && article48Uses <= 1;
+
+    const isKs3 = activeStageMode === 'ks3';
+    const art48Count = article48Log.size;
+    const art48Note =
+      art48Count === 0
+        ? 'You did not open the Article 48 Trade-Off Note during this run. Remember that presidents leaned heavily on Article 48 decrees in 1923 and again in 1930–1932.'
+        : `You reviewed the Article 48 Trade-Off Note on ${art48Count} ${art48Count === 1 ? 'crisis file' : 'crisis files'}. That mirrors how emergency decrees solved short-term deadlocks while weakening parliamentary trust.`;
+
+    const coldTransfer = isKs3
+      ? {
+          type: 'rank_justify',
+          prompt:
+            'Which factor did most to destroy Weimar democracy by January 1933? Choose one and explain in a clear sentence.',
+          options: [
+            { value: 'depression', label: 'The Wall Street Crash and 6 million unemployed after 1929' },
+            { value: 'article48_elites', label: 'Article 48 decree rule and Von Papen’s backstairs deal' },
+            { value: 'army_courts', label: 'Army and court sympathy for right-wing extremists' },
+          ],
+          sentenceStarters: ['The most important factor was', 'This weakened Weimar more because'],
+          modelAnswer:
+            'The Wall Street Crash mattered most because mass unemployment broke voter trust and starved moderate parties of support. Still, Von Papen’s backstairs deal and Article 48 decrees turned economic crisis into Hitler’s legal appointment.',
+          selfCheckPrompts: [
+            'Did you pick one clear factor and link it to January 1933?',
+            'Did you explain how it worked alongside at least one other weakness?',
+          ],
+        }
+      : {
+          type: 'typed',
+          prompt:
+            'Why did the Weimar Republic survive hyperinflation in 1923 yet collapse by January 1933? Write two sentences using one economic factor and one political weakness.',
+          sentenceStarters: [
+            'Weimar survived 1923 because',
+            'By contrast, it fell in 1933 because',
+          ],
+          modelAnswer:
+            'Weimar survived 1923 because Stresemann ended passive resistance, launched the Rentenmark, and secured US loans through the Dawes Plan. By contrast, after 1929 the Wall Street Crash left six million unemployed while Article 48 decrees and elite deals sidelined the Reichstag.',
+          selfCheckPrompts: [
+            'Did you include one specific economic factor (such as the Rentenmark, Dawes Plan, or Wall Street Crash)?',
+            'Did you name one political weakness (such as Article 48, weak coalitions, or Von Papen’s backstairs deal)?',
+          ],
+        };
+
+    const debriefHTML = renderAutomatedSelfDebriefHTML({
+      title: 'Historian’s Case Report: Weimar Germany (1918–1933)',
+      stageMode: activeStageMode,
+      telemetry: hintCtrl.getTelemetrySummary(),
+      evidenceLocker: CRISIS_DOSSIERS.map((c) => ({
+        stageLabel: `${c.shortTab}`,
+        aoTag: c.aoTag,
+        substantive: c.lockerSubstantive,
+        disciplinary: c.lockerDisciplinary,
+      })),
+      beyondTheRoom:
+        'Historians warn Weimar democracy did not fall solely to Hitler. Conservative elites, proportional representation, the Great Depression, and repeated Article 48 decrees combined to weaken parliament before 30 January 1933.',
+      coldTransfer,
+      revisionCard: {
+        facts: [
+          'March 1920 Kapp Putsch: Berlin General Strike stopped 5,000 Freikorps after Von Seeckt refused orders.',
+          '1923 Ruhr & Hyperinflation: Stresemann halted passive resistance (Sept) and launched the Rentenmark (Nov 1923).',
+          '8–9 Nov 1923 Munich Putsch: Judge Neithardt jailed Hitler ~9 months; Mein Kampf and Bamberg (1926) shifted tactics.',
+          '1924–29 Recovery: Dawes (1924), Locarno (1925), League (1926), Kellogg-Briand (1928), Young (1929) rested on US loans.',
+          '30 Jan 1933: Crash (6m jobless), 66 presidential Article 48 decrees by 1932, and Schröder Villa talks led Hindenburg to appoint Hitler.',
+        ],
+        disciplinaryRule:
+          'Weigh immediate triggers alongside deeper structural weaknesses instead of picking one single cause.',
+      },
+      verificationPhrase: VERIFICATION_PHRASE,
+      verificationSlotLabel: VERIFICATION_SLOT_LABEL,
+      unitBridge,
+      savedResponse: debriefState.savedResponse,
+      selectedChoice: debriefState.selectedChoice,
+      submitted: debriefState.submitted,
+      selfChecks: debriefState.selfChecks,
+    });
 
     return `
-      <div class="wcd-wrap" style="display:flex;align-items:center;justify-content:center;padding:24px 16px;">
-        <div class="arcade-result-panel" style="max-width:760px;width:100%;margin:0 auto;">
-          <div style="font-size:2.6rem;margin-bottom:4px;">${isGold ? '🥇' : isNewBest ? '🏆' : '💼'}</div>
-          <div style="display:inline-block;padding:4px 14px;border-radius:999px;background:${isGold ? 'rgba(245,158,11,0.2)' : 'rgba(148,163,184,0.18)'};border:1px solid ${isGold ? '#fde047' : '#94a3b8'};color:${isGold ? '#fef08a' : '#e2e8f0'};font-size:0.74rem;font-weight:900;margin-bottom:8px;">
-            ${isGold ? '🥇 GOLD CONSTITUTIONAL HISTORIAN SEAL' : '🥈 SILVER CHANCELLERY HISTORIAN SEAL'}
-          </div>
-          <h3>Chancellery Term Complete (1918–1933)!</h3>
-          <p style="color:#cbd5e1;font-size:0.91rem;max-width:580px;margin:0 auto 14px;">
-            ${
-              article48Uses >= 2
-                ? `You stamped emergency Article 48 ${article48Uses} times—experiencing firsthand how presidential decree rule sidelined the Reichstag before January 1933!`
-                : 'You navigated putsches, 200-billion-Mark bread, Stresemann’s US loan volcano, and Von Papen’s fatal 1933 backstairs intrigue!'
-            }
-          </p>
-          <div class="arcade-gameover-stats">
-            <div><span>Final Score</span><strong>${score}</strong></div>
-            <div><span>Crises Mastered</span><strong>${correctCount} / ${CRISIS_DOSSIERS.length}</strong></div>
-            <div><span>Final Democracy</span><strong>${stability}%</strong></div>
-            <div><span>Personal Best</span><strong>${best}</strong></div>
-          </div>
-
-          <div style="text-align:left;margin:14px 0 18px;">
-            ${renderWorkbookCodeCardHTML({
-              slotLabel: 'OFFICIAL HISTORICAL VERDICT PHRASE • WEIMAR GERMANY (1918–1933)',
-              phrase: 'ARTICLE 48 AND DEPRESSION HOLLOWED WEIMAR DEMOCRACY',
-              instruction:
-                'Record this unlocked Historical Verdict Phrase in your planner, exercise book, or digital class assignment (Teams / Google Classroom) to verify completion!',
-            })}
-          </div>
-
-          <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
-            <button type="button" class="wcd-util-btn" data-wcd-cinema="epilogue" style="padding:10px 16px;">
-              🎬 Replay Jan 1933 Cinema Finale
-            </button>
-            <button type="button" class="arcade-btn-primary" id="wcd-replay-btn">
-              <i class="fa-solid fa-rotate-right"></i> Take Office Again
-            </button>
-          </div>
+      <div class="wcd-debrief-wrap">
+        ${
+          timedOut
+            ? `<div class="wcd-timeout-banner" role="status">
+                 <strong>Target Window Reached — Case File Saved:</strong> Your work was preserved cleanly without any reset. You can finish reviewing below or jump back into any crisis tab above.
+               </div>`
+            : ''
+        }
+        <div class="wcd-art48-debrief-note">
+          <strong>Article 48 Reflection:</strong> ${art48Note}
+        </div>
+        ${debriefHTML}
+        <div class="wcd-debrief-footer-actions">
+          <button type="button" class="wcd-util-btn" data-wcd-cinema="epilogue">
+            <i class="fa-solid fa-film" aria-hidden="true"></i>
+            <span>Replay 1933 Conclusion</span>
+          </button>
+          <button type="button" class="wcd-util-btn" id="wcd-replay-btn">
+            <i class="fa-solid fa-rotate-right" aria-hidden="true"></i>
+            <span>Reset &amp; Replay</span>
+          </button>
         </div>
       </div>
     `;
   }
 
-  // Mount persistent outer shell once so loupe controls & disconnection observer work smoothly
+  // Mount persistent outer shell once
   stageEl.innerHTML = `<div class="wcd-shell" id="wcd-root-shell"></div>`;
   shellEl = stageEl.querySelector('#wcd-root-shell');
   cinemaVoice.bindHost(shellEl);
+
+  bindEscapeA11yDelegation(shellEl, {
+    onToggleTimer: (nextHidden) => {
+      softTimer.setHidden(nextHidden);
+      const slot = shellEl?.querySelector('#wcd-clock-slot');
+      if (slot) slot.innerHTML = renderSoftPacingClockHTML(softTimer.getSnapshot(), { allowExtraTimeToggle: true });
+    },
+  });
+
+  bindAutomatedSelfDebrief(shellEl, {
+    onSubmitColdTransfer: ({ responseText, selectedChoice }) => {
+      debriefState.savedResponse = responseText;
+      debriefState.selectedChoice = selectedChoice;
+      debriefState.submitted = true;
+      persistState();
+      render();
+    },
+    onToggleSelfCheck: (checkIdx, checked) => {
+      debriefState.selfChecks[checkIdx] = checked;
+      persistState();
+    },
+    buildRevisionCardText: () => {
+      const lines = [
+        'HistoryStep — Weimar Crisis Desk (1918–1933) Revision Card',
+        '- March 1920 Kapp Putsch: Berlin General Strike stopped 5,000 Freikorps after Von Seeckt refused orders.',
+        '- 1923 Ruhr & Hyperinflation: Stresemann ended passive resistance (Sept) and issued the Rentenmark (Nov 1923).',
+        '- Nov 1923 Munich Putsch: Judge Neithardt jailed Hitler ~9 months; Mein Kampf and Bamberg (1926) shifted tactics.',
+        '- 1924–29 Recovery: Dawes, Locarno, League (1926), Kellogg-Briand (1928), Young (1929) relied on short-term US loans.',
+        '- 30 Jan 1933: Wall Street Crash (~6m jobless), 66 presidential Article 48 decrees by 1932, and Schröder Villa deal brought Hitler in legally.',
+        `Verification Phrase: ${VERIFICATION_PHRASE}`,
+      ];
+      if (debriefState.selectedChoice || debriefState.savedResponse) {
+        lines.push(`My Takeaway: ${[debriefState.selectedChoice, debriefState.savedResponse].filter(Boolean).join(' — ')}`);
+      }
+      return lines.join('\n');
+    },
+  });
 
   bindWeimarLoupeControls(shellEl, (loupeId, wrap) => {
     const d = CRISIS_DOSSIERS[idx];
     if (!d || loupeId !== `wcd-loupe-${d.id}`) return;
     if (!inspectedLoupes.has(loupeId)) {
       inspectedLoupes.add(loupeId);
-      score += 25;
+      stepReminder = '';
       wakeWeimarAudio();
       playSfx(() => arcadeAudio.zoom?.());
+      persistState();
 
-      // Update clue callout, pin, button & score IN-PLACE so the 2.4x lens stays zoomed!
       const clueSlot = shellEl.querySelector('#wcd-clue-slot');
       if (clueSlot) clueSlot.innerHTML = renderClueCalloutHTML(d, true);
       const pinEl = wrap?.querySelector('[data-loupe-pin]');
       if (pinEl) {
         pinEl.classList.add('is-found');
-        pinEl.innerHTML = '<i class="fa-solid fa-check"></i>';
+        pinEl.innerHTML = '<i class="fa-solid fa-check" aria-hidden="true"></i>';
       }
       const btnEl = wrap?.querySelector('.hh-er-loupe-btn');
       if (btnEl) {
         btnEl.classList.add('is-active');
-        btnEl.textContent = '✓ 2.4× Visual Clue Uncovered (Toggle Zoom)';
+        btnEl.textContent = '✓ Clue Logged (Toggle Zoom)';
       }
-      const scoreEl = shellEl.querySelector('#wcd-live-score');
-      if (scoreEl) scoreEl.textContent = String(score);
+      const rem = shellEl.querySelector('.wcd-step-reminder');
+      if (rem) rem.remove();
+    }
+  });
+
+  // Delegated listeners for v4 hint ladder, guided unlock bypass, and clock extra-time button
+  shellEl.addEventListener('click', (e) => {
+    if (e.target.closest('[data-hh-timer-extra]')) {
+      const nextHidden = softTimer.toggleHidden();
+      syncTimerButtonsInDom(nextHidden);
+      const slot = shellEl?.querySelector('#wcd-clock-slot');
+      if (slot) slot.innerHTML = renderSoftPacingClockHTML(softTimer.getSnapshot(), { allowExtraTimeToggle: true });
+      return;
+    }
+
+    const hintBtn = e.target.closest('[data-hh-hint-reveal]');
+    if (hintBtn) {
+      const sId = hintBtn.getAttribute('data-hh-hint-reveal');
+      hintCtrl.revealNextTier(sId);
+      refreshHintSlot();
+      return;
+    }
+
+    const guidedBtn = e.target.closest('[data-hh-guided-unlock]');
+    if (guidedBtn) {
+      const sId = guidedBtn.getAttribute('data-hh-guided-unlock');
+      applyGuidedUnlock(sId);
     }
   });
 
@@ -1297,7 +2533,10 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
     else if (mode === 'prologue') bodyHTML = renderCinemaBodyHTML(false);
     else if (mode === 'epilogue') bodyHTML = renderCinemaBodyHTML(true);
     else if (mode === 'summary') bodyHTML = renderSummaryBodyHTML();
-    else bodyHTML = renderDeskBodyHTML();
+    else {
+      hintCtrl.enterStage(CRISIS_DOSSIERS[idx].id, CRISIS_DOSSIERS[idx].shortTab);
+      bodyHTML = renderDeskBodyHTML();
+    }
 
     shellEl.innerHTML = `
       ${renderTopChromeHTML()}
@@ -1320,28 +2559,36 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
       btn.addEventListener('click', () => {
         cinemaVoice.stop();
         periodMusic.setDucked(false);
+        cooldown.reset();
+        stepReminder = '';
         mode = btn.getAttribute('data-wcd-mode') || 'desk';
+        if (mode === 'desk') {
+          hintCtrl.enterStage(CRISIS_DOSSIERS[idx].id, CRISIS_DOSSIERS[idx].shortTab);
+        }
+        persistState();
         wakeWeimarAudio();
         render();
       });
     });
 
     shellEl.querySelectorAll('[data-wcd-cinema]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        startCinema(btn.getAttribute('data-wcd-cinema'));
-      });
+      btn.addEventListener('click', () => startCinema(btn.getAttribute('data-wcd-cinema')));
     });
 
     shellEl.querySelectorAll('[data-wcd-dossier]').forEach((btn) => {
       btn.addEventListener('click', () => {
         cinemaVoice.stop();
         periodMusic.setDucked(false);
+        cooldown.reset();
         const nextIdx = parseInt(btn.getAttribute('data-wcd-dossier'), 10);
         if (!Number.isNaN(nextIdx)) {
           idx = nextIdx;
-          answered = null;
-          stampBanner = '';
+          stepReminder = '';
+          article48PanelOpen = false;
+          lastWaitShown = -1;
           mode = 'desk';
+          hintCtrl.enterStage(CRISIS_DOSSIERS[idx].id, CRISIS_DOSSIERS[idx].shortTab);
+          persistState();
           wakeWeimarAudio();
           render();
         }
@@ -1352,6 +2599,7 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
       const isEnd = mode === 'epilogue';
       const arr = isEnd ? WEIMAR_EPILOGUE : WEIMAR_PROLOGUE;
       cinemaIdx = Math.min(arr.length - 1, cinemaIdx + 1);
+      persistState();
       render();
       playWeimarClip(`${isEnd ? 'weimar_end' : 'weimar_pro'}_${cinemaIdx + 1}`);
     });
@@ -1360,6 +2608,7 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
       dot.addEventListener('click', () => {
         cinemaIdx = parseInt(dot.getAttribute('data-wcd-cdot'), 10) || 0;
         const isEnd = mode === 'epilogue';
+        persistState();
         render();
         playWeimarClip(`${isEnd ? 'weimar_end' : 'weimar_pro'}_${cinemaIdx + 1}`);
       });
@@ -1374,27 +2623,61 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
       cinemaVoice.stop();
       periodMusic.setDucked(false);
       mode = 'summary';
+      persistState();
       render();
     });
 
-    shellEl.querySelector('#wcd-stamp-btn')?.addEventListener('click', useArticle48Stamp);
-    shellEl.querySelectorAll('.wcd-opt-btn').forEach((btn) => {
-      btn.addEventListener('click', () => choosePolicy(parseInt(btn.dataset.idx, 10)));
+    shellEl.querySelector('#wcd-art48-btn')?.addEventListener('click', () => {
+      const d = CRISIS_DOSSIERS[idx];
+      article48PanelOpen = !article48PanelOpen;
+      if (article48PanelOpen && d) article48Log.add(d.id);
+      persistState();
+      render();
     });
+
+    shellEl.querySelectorAll('[data-wcd-policy]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const d = CRISIS_DOSSIERS[idx];
+        if (!d || answeredMap[d.id] || cooldown.isCoolingDown()) return;
+        const nextVal = parseInt(btn.getAttribute('data-wcd-policy'), 10);
+        selections[d.id] = { ...(selections[d.id] || {}), policyIdx: nextVal };
+        persistState();
+        render();
+      });
+    });
+
+    shellEl.querySelectorAll('[data-wcd-factor]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const d = CRISIS_DOSSIERS[idx];
+        if (!d || answeredMap[d.id] || cooldown.isCoolingDown()) return;
+        const nextVal = parseInt(btn.getAttribute('data-wcd-factor'), 10);
+        selections[d.id] = { ...(selections[d.id] || {}), factorIdx: nextVal };
+        persistState();
+        render();
+      });
+    });
+
+    shellEl.querySelector('#wcd-submit-btn')?.addEventListener('click', submitDecision);
+
     shellEl.querySelector('#wcd-next-btn')?.addEventListener('click', () => {
       cinemaVoice.stop();
       periodMusic.setDucked(false);
+      cooldown.reset();
+      stepReminder = '';
+      article48PanelOpen = false;
       wakeWeimarAudio();
       if (idx + 1 < CRISIS_DOSSIERS.length) {
         idx++;
-        answered = null;
-        stampBanner = '';
+        lastWaitShown = -1;
+        hintCtrl.enterStage(CRISIS_DOSSIERS[idx].id, CRISIS_DOSSIERS[idx].shortTab);
+        persistState();
         render();
       } else {
         startCinema('epilogue');
       }
     });
-    shellEl.querySelector('#wcd-replay-btn')?.addEventListener('click', restart);
+
+    shellEl.querySelector('#wcd-replay-btn')?.addEventListener('click', resetAndReplay);
   }
 
   let disconnectObserver = null;
@@ -1405,16 +2688,13 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
       disconnectObserver.disconnect();
       disconnectObserver = null;
     }
+    softTimer.destroy();
+    cooldown.destroy();
     cinemaVoice.destroy();
     periodMusic.destroy();
-    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-      try {
-        window.speechSynthesis.cancel();
-      } catch (_) {}
-    }
     if (typeof document !== 'undefined') {
       document.removeEventListener('fullscreenchange', onFsChange);
-      if (document.fullscreenElement && document.exitFullscreen) {
+      if (isFullscreen && document.fullscreenElement && document.exitFullscreen) {
         document.exitFullscreen().catch(() => {});
       }
     }
@@ -1427,6 +2707,9 @@ export function mountWeimarCrisisDesk(stageEl, pools, ctx = {}) {
     disconnectObserver.observe(document.body, { childList: true, subtree: true });
   }
 
+  if (mode === 'desk') {
+    hintCtrl.enterStage(CRISIS_DOSSIERS[idx].id, CRISIS_DOSSIERS[idx].shortTab);
+  }
   render();
 
   return teardown;

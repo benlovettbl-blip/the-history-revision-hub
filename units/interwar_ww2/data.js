@@ -975,7 +975,7 @@ export default {
           },
           "image": "/images/interwar_ww2/ki_mussolini.jpg",
           "image_alt": "Studio portrait photograph of Italian Fascist dictator Benito Mussolini standing with folded arms in black-shirted Fascist uniform",
-          "caption": "Benito Mussolini (Archival Portrait, Wikimedia Commons): Exploiting post-war economic distress and nationalist resentment in Italy, Mussolini seized power after the October 1922 March on Rome and dismantled parliamentary democracy by 1925."
+          "caption": "Benito Mussolini (Archival Portrait): Exploiting post-war economic distress and nationalist resentment in Italy, Mussolini seized power after the October 1922 March on Rome and dismantled parliamentary democracy by 1925."
         },
         {
           "act": 2,
@@ -1036,7 +1036,7 @@ export default {
               "label": "Joseph Stalin",
               "image": "/images/interwar_ww2/ki_stalin.jpg",
               "image_alt": "Archival 1932 portrait photograph of Soviet dictator Joseph Stalin wearing a buttoned tunic",
-              "caption": "Joseph Stalin (13 April 1932, Wikimedia Commons): Replacing collective rule with a personal dictatorship, Stalin forced rapid industrialisation through Five-Year Plans while crushing opposition through show trials and the Gulag."
+              "caption": "Joseph Stalin (13 April 1932): Replacing collective rule with a personal dictatorship, Stalin forced rapid industrialisation through Five-Year Plans while crushing opposition through show trials and the Gulag."
             },
             {
               "label": "Soviet Plate",
@@ -1395,29 +1395,30 @@ export default {
             "SA Stormtroopers",
             "Enabling Act"
           ],
-          "model_answer": "Across interwar Europe, rising dictatorships shared striking similarities in how they exploited fear and held control. Weakened post-war democracies struggled against debts, shortages, and the 1929 Wall Street Crash, creating openings for bold strongmen. In Italy, Stalin’s Soviet Union, and Nazi Germany alike, rulers crushed rival parties, used police terror to silence critics, and leaned heavily on rallies and propaganda to demand obedience.\n\nYet comparing them closely reveals major differences in ideology and takeover paths. Stalin ran a communist command state through forced Five-Year Plans building steelworks and dams from 1928, whereas Fascist Italy and Nazi Germany fiercely opposed communism. Hitler never won a majority in a free vote; conservative elites urged President Hindenburg to appoint him Chancellor in January 1933 before the Enabling Act legally buried German democracy.",
+          "model_answer": "Dictators in Italy, the USSR, and Germany shared terror, propaganda, and one-party control, yet seized power differently. Mussolini’s Blackshirts exploited post-war strikes to gain power in 1922, while Hitler combined SA violence, Goebbels’s propaganda, and elite backing during six-million unemployment to end German democracy via the March 1933 Enabling Act. By contrast, Stalin did not topple an elected parliament; he tightened existing Communist rule using forced Five-Year Plans, secret police, and Gulag camps across the Soviet Union.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Democracy collapsed in Europe because countries were poor after the First World War and lost jobs after the 1929 Wall Street Crash. People blamed elected leaders and wanted strong rulers to fix things. Dictators also used violence and propaganda to take control. Mussolini had Blackshirts, Stalin sent rivals to prison camps, and Hitler became Chancellor in 1933 and banned other parties.",
+              "text": "Dictators in Italy, the USSR, and Germany all kept power using violence, secret police, and propaganda. Mussolini used Blackshirts, Stalin sent rivals to Gulag camps, and Hitler used SA Stormtroopers and banned other parties in 1933.",
               "verdict": "Identifies economic hardship and violence clearly, but needs named dates, specific policies like Five-Year Plans or the Enabling Act, and explicit comparison."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "One major reason democracy collapsed was economic ruin after 1919 and the 1929 Wall Street Crash. In Italy, strikes and unemployment helped Benito Mussolini’s Blackshirts march on Rome in 1922. In Germany, six million people lost jobs by 1932, making moderate coalition governments look weak and pushing desperate voters toward Hitler’s Nazis. A second reason was that dictators used terror, propaganda, and deals with elites to crush opponents. Joseph Stalin enforced Five-Year Plans with secret police and Gulag prison camps, while Hitler used SA Stormtroopers and the March 1933 Enabling Act after Hindenburg made him Chancellor. As a result, democracy failed to survive across much of Europe.",
+              "text": "All three dictatorships relied on crisis, violence, and propaganda, yet rose differently. Mussolini’s Blackshirts marched on Rome in 1922, while Hitler exploited six million unemployed after 1929 and elite backing to pass the 1933 Enabling Act. By contrast, Stalin strengthened Communist rule through Five-Year Plans, secret police terror, and Siberian Gulag prison camps.",
               "verdict": "Explains both economic crisis and political terror with accurate evidence, though weighing how crisis and violence interacted would elevate the explanation."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Democracy collapsed across much of Europe primarily because severe post-war hardship and the 1929 Wall Street Crash shattered public faith in elected parliaments. In Italy, wartime resentment and factory strikes left middle-class citizens fearing socialist revolution, helping Benito Mussolini seize power after the 1922 March on Rome. Even more sharply, when American banks recalled loans after 1929, six million Germans lost work and moderate coalition cabinets became paralysed. Therefore, desperate voters turned away from democracy toward rulers promising swift recovery. However, economic crisis only toppled democracy when combined with political violence, propaganda, and elite miscalculation. In the Soviet Union, Joseph Stalin enforced rapid Five-Year Plans through secret police terror and Siberian Gulag camps that crushed rival voices. Similarly, Adolf Hitler used Goebbels’s mass propaganda and SA Stormtroopers to intimidate communists while conservative elites handed him the Chancellorship in January 1933. As a result, once the March 1933 Enabling Act ended parliamentary checks, German democracy died from within.",
+              "text": "Dictators in Italy, the USSR, and Germany shared terror, propaganda, and one-party control, yet seized power differently. Mussolini’s Blackshirts exploited post-war strikes to gain power in 1922, while Hitler combined SA violence, Goebbels’s propaganda, and elite backing during six-million unemployment to end German democracy via the March 1933 Enabling Act. By contrast, Stalin did not topple an elected parliament; he tightened existing Communist rule using forced Five-Year Plans, secret police, and Gulag camps across the Soviet Union.",
               "verdict": "Two sharp Year 9 analytical paragraphs weaving economic breakdown and elite miscalculation/terror across Italy, the USSR, and Germany with precise evidence."
             }
           },
           "inWorkbook": false,
-          "disciplinary_focus": "similarity_difference"
+          "disciplinary_focus": "similarity_difference",
+          "model": "Dictators in Italy, the USSR, and Germany shared terror, propaganda, and one-party control, yet seized power differently. Mussolini’s Blackshirts exploited post-war strikes to gain power in 1922, while Hitler combined SA violence, Goebbels’s propaganda, and elite backing during six-million unemployment to end German democracy via the March 1933 Enabling Act. By contrast, Stalin did not topple an elected parliament; he tightened existing Communist rule using forced Five-Year Plans, secret police, and Gulag camps across the Soviet Union."
         }
       ],
       "quiz": [
@@ -2867,11 +2868,12 @@ export default {
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "There is strong evidence that appeasement was a catastrophic mistake because every concession fed Hitler’s confidence while costing Britain vital allies. Ignoring Haile Selassie’s 1936 warning over Abyssinia and letting German troops re-enter the Rhineland taught Hitler that Britain and France would not fight. Worse still, the September 1938 Munich Agreement handed Hitler Czechoslovakia’s Sudetenland forts and thirty-five divisions without Czech consent. By March 1939 Hitler occupied Prague anyway, and Soviet suspicion of Western weakness pushed Stalin into the August 1939 Nazi–Soviet Pact. However, many modern historians argue that Chamberlain made a desperate gamble for survival rather than simple cowardice. In 1938, British radar stations and Spitfire squadrons were still incomplete, Commonwealth Dominions opposed war, and memories of 1914 trenches alongside Guernica’s bombed ruins terrified voters. Chamberlain’s eleven-month delay between Munich and September 1939 allowed Britain’s aircraft factories and coastal radar chain to near readiness just in time for 1940. Overall, while buying rearmament time gave Britain a vital shield by 1940, appeasement still proved a grave strategic mistake. Surrendering Czech borders without consulting Prague destroyed trust in Moscow and left Britain facing Germany with far fewer European allies in 1939.",
+              "text": "There is strong evidence that appeasement was a catastrophic mistake because every concession fed Hitler’s confidence while costing Britain vital allies. Ignoring Haile Selassie’s 1936 warning over Abyssinia and letting German troops re-enter the Rhineland taught Hitler that Britain and France would not fight. Worse still, the September 1938 Munich Agreement handed Hitler Czechoslovakia’s Sudetenland forts and thirty-five divisions without Czech consent. By March 1939 Hitler occupied Prague anyway, and Soviet suspicion of Western weakness pushed Stalin into the August 1939 Nazi–Soviet Pact.\n\nHowever, many modern historians argue that Chamberlain made a desperate gamble for survival rather than simple cowardice. In 1938, British radar stations and Spitfire squadrons were still incomplete, Commonwealth Dominions opposed war, and memories of 1914 trenches alongside Guernica’s bombed ruins terrified voters. Chamberlain’s eleven-month delay between Munich and September 1939 allowed Britain’s aircraft factories and coastal radar chain to near readiness just in time for 1940.\n\nOverall, while buying rearmament time gave Britain a vital shield by 1940, appeasement still proved a grave strategic mistake. Surrendering Czech borders without consulting Prague destroyed trust in Moscow and left Britain facing Germany with far fewer European allies in 1939.",
               "verdict": "Sustained Year 9 evaluative argument integrating Traditional and Modern views into a clear, criteria-weighted verdict."
             }
           },
-          "inWorkbook": false
+          "inWorkbook": false,
+          "model": "There is strong evidence that appeasement was a catastrophic mistake because every concession fed Hitler’s confidence while costing Britain vital allies. Ignoring Haile Selassie’s 1936 warning over Abyssinia and letting German troops re-enter the Rhineland taught Hitler that Britain and France would not fight. Worse still, the September 1938 Munich Agreement handed Hitler Czechoslovakia’s Sudetenland forts and thirty-five divisions without Czech consent. By March 1939 Hitler occupied Prague anyway, and Soviet suspicion of Western weakness pushed Stalin into the August 1939 Nazi–Soviet Pact.\n\nHowever, many modern historians argue that Chamberlain made a desperate gamble for survival rather than simple cowardice. In 1938, British radar stations and Spitfire squadrons were still incomplete, Commonwealth Dominions opposed war, and memories of 1914 trenches alongside Guernica’s bombed ruins terrified voters. Chamberlain’s eleven-month delay between Munich and September 1939 allowed Britain’s aircraft factories and coastal radar chain to near readiness just in time for 1940.\n\nOverall, while buying rearmament time gave Britain a vital shield by 1940, appeasement still proved a grave strategic mistake. Surrendering Czech borders without consulting Prague destroyed trust in Moscow and left Britain facing Germany with far fewer European allies in 1939."
         }
       ],
       "quiz": [
@@ -4053,13 +4055,13 @@ export default {
           "act": 5,
           "title": "Bletchley Park & Cracking Enigma (1940–1941)",
           "theme_heading": "Bletchley Park & Cracking Enigma (1940–1941)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Inside quiet wooden huts at <strong>Bletchley Park</strong>, a hidden battle ran day and night. Mathematicians <strong>Alan Turing</strong> and <strong>Joan Clarke</strong> led teams racing to crack German <strong>Enigma</strong> codes that reset every dawn. Skilled Wrens ran clattering Bombe and Colossus machines around the clock.</p><p class=\"prose-p\">Their secret “Ultra” intelligence warned Atlantic convoys and exposed enemy plans. Bletchley kept its work hidden for thirty years. Alongside radar, allied pilots, and Home Front grit, those secret huts helped carry Britain past 1940.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Inside quiet wooden huts at <strong>Bletchley Park</strong>, a hidden battle ran day and night. Mathematicians <strong>Alan Turing</strong> and <strong>Joan Clarke</strong> led teams racing to crack German <strong>Enigma</strong> codes that reset every dawn. Skilled Wrens ran clattering Bombe machines for Enigma and Colossus computers for Hitler’s Lorenz cipher around the clock.</p><p class=\"prose-p\">Their secret “Ultra” intelligence warned Atlantic convoys and exposed enemy plans. Bletchley kept its work hidden for thirty years. Alongside radar, allied pilots, and Home Front grit, those secret huts helped carry Britain past 1940.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/interwar_ww2/l03_b5_bletchley_park_bombe.jpg",
           "image_alt": "Women of the WRNS (Wrens) operating the Colossus electronic codebreaking machine at Bletchley Park",
           "caption": "Wrens operating Colossus at Bletchley Park: Alongside Alan Turing and Joan Clarke, thousands of women decoded German ciphers in strict secrecy.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Inside quiet wooden huts at <strong>Bletchley Park</strong>, a hidden battle ran day and night. Mathematicians <strong>Alan Turing</strong> and <strong>Joan Clarke</strong> led teams racing to crack German <strong>Enigma</strong> codes that reset every dawn. Skilled Wrens ran clattering Bombe and Colossus machines around the clock.</p><p class=\"prose-p\">Their secret “Ultra” intelligence warned Atlantic convoys and exposed enemy plans. Bletchley kept its work hidden for thirty years. Alongside radar, allied pilots, and Home Front grit, those secret huts helped carry Britain past 1940.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Inside quiet wooden huts at <strong>Bletchley Park</strong>, a hidden battle ran day and night. Mathematicians <strong>Alan Turing</strong> and <strong>Joan Clarke</strong> led teams racing to crack German <strong>Enigma</strong> codes that reset every dawn. Skilled Wrens ran clattering Bombe machines for Enigma and Colossus computers for Hitler’s Lorenz cipher around the clock.</p><p class=\"prose-p\">Their secret “Ultra” intelligence warned Atlantic convoys and exposed enemy plans. Bletchley kept its work hidden for thirty years. Alongside radar, allied pilots, and Home Front grit, those secret huts helped carry Britain past 1940.</p>",
           "concept_widget": {
             "layout": "clash",
             "placement": "post_stage_5",
@@ -4088,7 +4090,7 @@ export default {
             ],
             "outcome": "Ordinary grit was genuine, even though wartime burdens fell unevenly across classes and districts.",
             "discussion_prompt": "Why did wartime posters stress cheerful unity while East End Londoners protested for safer Tube shelters?",
-            "prose_hash": "8efa597f4034"
+            "prose_hash": "2b563b096c1b"
           }
         }
       ],
@@ -4324,7 +4326,7 @@ export default {
             "Alan Turing",
             "rationing"
           ],
-          "model_answer": "Military and intelligence records show that Britain’s survival in 1940 owed far more to organisation and science than stubborn speeches alone. During the Battle of Britain, the Dowding System paired coastal radar with rapid fighter control to hold off German bombers, while mathematicians Alan Turing and Joan Clarke at Bletchley Park raced to decode Enigma signals. On land, strict rationing and women’s war work kept supplies fair and factories humming.\n\nHome Front evidence also reveals a more complicated truth behind the famous “Blitz Spirit.” Bombing killed over forty thousand civilians across London, Coventry, Belfast, and Clydebank, and ordinary neighbours showed remarkable bravery pulling strangers from rubble. Yet shelter accounts and city records also expose real strain, fear, and class divides between wealthy families and overcrowded working-class Tube stations.\n\nOverall, 1940 sources reveal that grit and solidarity kept Britain steady, while radar, codebreaking, and organised rationing actually kept the island alive.",
+          "model_answer": "Civilian endurance certainly helped Britain withstand 1940, though it was far less united than wartime propaganda claimed. Following the Dunkirk rescue of 338,000 troops, rationing, ARP fire-watchers, and millions of women in munitions and ATS batteries kept production moving even as night raids killed forty thousand people. Yet Mass Observation diaries and staged Ministry of Information photos reveal that East End dockers resented damp railway arches while wealthier guests slept in hotel basements. Ordinary stamina mattered deeply, even without simple cheer.\n\nHowever, civilian grit alone could not stop a German invasion; Britain survived primarily because the Dowding System and Bletchley Park won the battle in the air and on codebreaking desks. Chain Home radar stations and WAAF operations plotters guided Spitfire and Hurricane pilots—including Polish No. 303 Squadron and Commonwealth flyers—to break Luftwaffe raids by September 1940. Meanwhile, Alan Turing, Joan Clarke, and Wrens at Bletchley Park cracked Enigma ciphers to protect Atlantic lifelines.\n\nOverall, I disagree that “Blitz Spirit” alone saved Britain. Civilian endurance kept factories turning through harsh divisions, but Fighter Command’s radar network and Bletchley Park’s secret intelligence stopped Hitler from ever crossing the Channel.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
@@ -4341,12 +4343,13 @@ export default {
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Civilian endurance certainly helped Britain withstand 1940, though it was far less united than wartime propaganda claimed. Following the Dunkirk rescue of 338,000 troops, rationing, ARP fire-watchers, and millions of women in munitions and ATS batteries kept production moving even as night raids killed forty thousand people. Yet Mass Observation diaries and staged Ministry of Information photos reveal that East End dockers resented damp railway arches while wealthier guests slept in hotel basements. Ordinary stamina mattered deeply, even without simple cheer. However, civilian grit alone could not stop a German invasion; Britain survived primarily because the Dowding System and Bletchley Park won the battle in the air and on codebreaking desks. Chain Home radar stations and WAAF operations plotters guided Spitfire and Hurricane pilots—including Polish No. 303 Squadron and Commonwealth flyers—to break Luftwaffe raids by September 1940. Meanwhile, Alan Turing, Joan Clarke, and Wrens at Bletchley Park cracked Enigma ciphers to protect Atlantic lifelines. Overall, I disagree that “Blitz Spirit” alone saved Britain. Civilian endurance kept factories turning through harsh divisions, but Fighter Command’s radar network and Bletchley Park’s secret intelligence stopped Hitler from ever crossing the Channel.",
+              "text": "Civilian endurance certainly helped Britain withstand 1940, though it was far less united than wartime propaganda claimed. Following the Dunkirk rescue of 338,000 troops, rationing, ARP fire-watchers, and millions of women in munitions and ATS batteries kept production moving even as night raids killed forty thousand people. Yet Mass Observation diaries and staged Ministry of Information photos reveal that East End dockers resented damp railway arches while wealthier guests slept in hotel basements. Ordinary stamina mattered deeply, even without simple cheer.\n\nHowever, civilian grit alone could not stop a German invasion; Britain survived primarily because the Dowding System and Bletchley Park won the battle in the air and on codebreaking desks. Chain Home radar stations and WAAF operations plotters guided Spitfire and Hurricane pilots—including Polish No. 303 Squadron and Commonwealth flyers—to break Luftwaffe raids by September 1940. Meanwhile, Alan Turing, Joan Clarke, and Wrens at Bletchley Park cracked Enigma ciphers to protect Atlantic lifelines.\n\nOverall, I disagree that “Blitz Spirit” alone saved Britain. Civilian endurance kept factories turning through harsh divisions, but Fighter Command’s radar network and Bletchley Park’s secret intelligence stopped Hitler from ever crossing the Channel.",
               "verdict": "Forensic Year 9 judgement balancing real civilian effort, propaganda vs Mass Observation evidence, and technological/Allied air defence."
             }
           },
           "inWorkbook": false,
-          "disciplinary_focus": "evidence"
+          "disciplinary_focus": "evidence",
+          "model": "Civilian endurance certainly helped Britain withstand 1940, though it was far less united than wartime propaganda claimed. Following the Dunkirk rescue of 338,000 troops, rationing, ARP fire-watchers, and millions of women in munitions and ATS batteries kept production moving even as night raids killed forty thousand people. Yet Mass Observation diaries and staged Ministry of Information photos reveal that East End dockers resented damp railway arches while wealthier guests slept in hotel basements. Ordinary stamina mattered deeply, even without simple cheer.\n\nHowever, civilian grit alone could not stop a German invasion; Britain survived primarily because the Dowding System and Bletchley Park won the battle in the air and on codebreaking desks. Chain Home radar stations and WAAF operations plotters guided Spitfire and Hurricane pilots—including Polish No. 303 Squadron and Commonwealth flyers—to break Luftwaffe raids by September 1940. Meanwhile, Alan Turing, Joan Clarke, and Wrens at Bletchley Park cracked Enigma ciphers to protect Atlantic lifelines.\n\nOverall, I disagree that “Blitz Spirit” alone saved Britain. Civilian endurance kept factories turning through harsh divisions, but Fighter Command’s radar network and Bletchley Park’s secret intelligence stopped Hitler from ever crossing the Channel."
         }
       ],
       "quiz": [
@@ -4765,7 +4768,7 @@ export default {
           "focusClue": "Why did secret codebreaking at Bletchley Park matter to Britain’s survival?",
           "para_ref": "[3.5]",
           "paraRef": "[3.5]",
-          "prose_hash": "7719c7ad67",
+          "prose_hash": "7397180901",
           "heading": "Why did secret codebreaking at Bletchley Park matter to Britain’s survival?",
           "date": "1940–1941"
         }
@@ -4835,7 +4838,7 @@ export default {
             "desc": "Alan Turing, Joan Clarke, and thousands of Wrens at Bletchley Park built Bombe machines that broke German Enigma codes in secret.",
             "connective": "Breaking enemy signals let Britain protect vital Atlantic supply convoys and turn survival into global counter-attack.",
             "question": "Why did secret codebreaking at Bletchley Park matter to Britain’s survival?",
-            "prose_hash": "7719c7ad67"
+            "prose_hash": "7397180901"
           }
         ]
       },
@@ -5341,7 +5344,7 @@ export default {
           },
           "image": "/images/interwar_ww2/ki_stalin.jpg",
           "image_alt": "Archival 1932 portrait photograph of Soviet leader Joseph Stalin wearing a plain buttoned tunic",
-          "caption": "Joseph Stalin (13 April 1932, Wikimedia Commons): Caught off guard when Hitler broke the 1939 pact on 22 June 1941, Stalin mobilised Soviet industry and the Red Army in a brutal Eastern Front war of survival."
+          "caption": "Joseph Stalin (13 April 1932): Caught off guard when Hitler broke the 1939 pact on 22 June 1941, Stalin mobilised Soviet industry and the Red Army in a brutal Eastern Front war of survival."
         },
         {
           "act": 2,
@@ -5548,13 +5551,13 @@ export default {
               "label": "Juno Beach",
               "image": "/images/interwar_ww2/l05_b4_canadian_juno_beach_1944.jpg",
               "image_alt": "Royal Canadian Navy landing craft carrying Canadian infantrymen toward Juno Beach through rough Channel surf on D-Day, 6 June 1944",
-              "caption": "Canadian Forces Approaching Juno Beach (6 June 1944, Wikimedia Commons): D-Day was a combined Allied assault in which British, American, Canadian, Polish, and Free French forces broke open the Western Front."
+              "caption": "Canadian Forces Approaching Juno Beach (6 June 1944): D-Day was a combined Allied assault in which British, American, Canadian, Polish, and Free French forces broke open the Western Front."
             },
             {
               "label": "D-Day Clicker",
               "image": "/images/interwar_ww2/museum_04_dday_cricket_clicker_1944.jpg",
               "image_alt": "Brass handheld D-Day airborne paratrooper cricket signalling clicker from June 1944",
-              "caption": "Airborne Paratrooper Brass \"Cricket\" Clicker (June 1944, Wikimedia Commons Archive): Dropped behind Normandy beaches in darkness before dawn, Allied paratroopers snapped one click—answered by two—to identify comrades without shouting."
+              "caption": "Airborne Paratrooper Brass \"Cricket\" Clicker (June 1944; photo: Brutaldeluxe, CC BY-SA 4.0): Dropped behind Normandy beaches in darkness before dawn, Allied paratroopers snapped one click—answered by two—to identify comrades without shouting."
             }
           ]
         }
@@ -5806,11 +5809,12 @@ export default {
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "The Battle of Stalingrad dealt the heaviest blow to Nazi Germany, yet its impact depended on Allied supply lifelines. After Operation Barbarossa in June 1941, roughly four-fifths of German military casualties occurred on the Eastern Front. When Soviet troops forced ninety-one thousand survivors to surrender in February 1943, Germany lost the power to launch major offensives. With radar and Bletchley Park defeating U-boats in May 1943, Atlantic convoys stayed open. As a result, Germany bled steadily on the Eastern Front. Victories at El Alamein and Normandy then closed a two-front vice around Germany. At El Alamein in October 1942, British and Commonwealth forces protected Egypt’s Suez Canal and oil before invading Italy. That southern pressure and Soviet stamina let 156,000 Allied troops—backed by French Resistance sabotage—storm Normandy on D-Day, 6 June 1944. Therefore, squeezed from east, south, and west, Nazi Germany collapsed by VE Day on 8 May 1945.",
+              "text": "The Battle of Stalingrad dealt the heaviest blow to Nazi Germany, yet its impact depended on Allied supply lifelines. After Operation Barbarossa in June 1941, roughly four-fifths of German military casualties occurred on the Eastern Front. When Soviet troops forced ninety-one thousand survivors to surrender in February 1943, Germany lost the power to launch major offensives. With radar and Bletchley Park defeating U-boats in May 1943, Atlantic convoys stayed open. As a result, Germany bled steadily on the Eastern Front.\n\nVictories at El Alamein and Normandy then closed a two-front vice around Germany. At El Alamein in October 1942, British and Commonwealth forces protected Egypt’s Suez Canal and oil before invading Italy. That southern pressure and Soviet stamina let 156,000 Allied troops—backed by French Resistance sabotage—storm Normandy on D-Day, 6 June 1944. Therefore, squeezed from east, south, and west, Nazi Germany collapsed by VE Day on 8 May 1945.",
               "verdict": "Two crisp Year 9 analytical paragraphs showing true causal interdependence across Russia, the Atlantic, Egypt, and Normandy."
             }
           },
-          "inWorkbook": false
+          "inWorkbook": false,
+          "model": "The Battle of Stalingrad dealt the heaviest blow to Nazi Germany, yet its impact depended on Allied supply lifelines. After Operation Barbarossa in June 1941, roughly four-fifths of German military casualties occurred on the Eastern Front. When Soviet troops forced ninety-one thousand survivors to surrender in February 1943, Germany lost the power to launch major offensives. With radar and Bletchley Park defeating U-boats in May 1943, Atlantic convoys stayed open. As a result, Germany bled steadily on the Eastern Front.\n\nVictories at El Alamein and Normandy then closed a two-front vice around Germany. At El Alamein in October 1942, British and Commonwealth forces protected Egypt’s Suez Canal and oil before invading Italy. That southern pressure and Soviet stamina let 156,000 Allied troops—backed by French Resistance sabotage—storm Normandy on D-Day, 6 June 1944. Therefore, squeezed from east, south, and west, Nazi Germany collapsed by VE Day on 8 May 1945."
         }
       ],
       "quiz": [
@@ -6807,7 +6811,7 @@ export default {
           },
           "image": "/images/interwar_ww2/museum_05_airgraph_letter_1943.png",
           "image_alt": "Handwritten 3 November 1943 wartime Airgraph microfilm letter sent from Shenton Park, Western Australia to Flying Officer W. M. Wilson serving with the RAAF in the Middle East",
-          "caption": "Commonwealth Airgraph Letter (3 November 1943, Wikimedia Commons Archive): Sent from Western Australia to an RAAF airman in the Middle East, microfilmed Airgraph mail linked millions of Indian, African, Caribbean, and Dominion troops with their families."
+          "caption": "Commonwealth Airgraph Letter (3 November 1943): Sent from Western Australia to an RAAF airman in the Middle East, microfilmed Airgraph mail linked millions of Indian, African, Caribbean, and Dominion troops with their families."
         },
         {
           "act": 2,
@@ -7217,29 +7221,30 @@ export default {
             "Decolonisation",
             "Empire Windrush"
           ],
-          "model_answer": "Empire and Commonwealth forces carried immense military significance across every major theatre of the Second World War. Britain never stood “alone”: 2.5 million Indian volunteers built the largest volunteer army in history, fighting in North Africa, Italy, and Burma alongside over half a million soldiers from Nigeria, Ghana, Kenya, Uganda, and Sierra Leone. Ten thousand Caribbean volunteers also served—including Trinidad’s Ulric Cross, who flew eighty RAF raids—alongside Dominion armies.\n\nTheir service carried equally deep human and political significance after 1945. War brought fierce strain and protest, including Gandhi’s 1942 Quit India Movement demanding freedom. When Indian, Nigerian, and Kenyan veterans returned home to debt-ridden British rule, they asked an unstoppable question: why had they risked death for European freedom while denied their own? Their wartime effort both won the war and hastened empire’s end.",
+          "model_answer": "Allied victory relied directly on global Empire and Commonwealth manpower. Around 2.5 million Indian volunteers inflicted Japan’s worst land defeat at Kohima and Imphal, half a million African soldiers fought in Ethiopia and Burma, one million Canadians protected Atlantic convoys and landed at Juno Beach, and Caribbean airmen like Ulric Cross flew over Europe. Politically, the 1943 Bengal Famine and Quit India weakened consent, pushing Britain toward Indian independence in 1947 and reshaping society when HMT Empire Windrush arrived in 1948.",
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Britain needed the Empire and Commonwealth to win because millions of soldiers came from India, Africa, Canada, Australia, and the Caribbean to fight bravely in Africa, Burma, and Europe. After the war ended in 1945, countries like India pushed harder for independence in 1947, and people from the Caribbean came to help rebuild Britain aboard the Empire Windrush.",
+              "text": "Empire and Commonwealth soldiers were vital because millions fought for Britain across Africa, Burma, and Europe. After 1945, their sacrifice pushed India toward independence in 1947 and sparked Caribbean Windrush migration in 1948.",
               "verdict": "Captures global scope accurately, but needs specific names, battles (Kohima, Juno Beach, Tobruk), and wartime tensions like the Bengal Famine."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "Empire and Commonwealth forces were vital because Britain lacked the manpower to fight across three continents alone. Around 2.5 million Indian volunteers fought at El Alamein and Kohima, half a million African troops served in Ethiopia and Burma, and one million Canadians protected Atlantic convoys and landed at Juno Beach alongside Caribbean airmen like Ulric Cross. At the same time, the 1943 Bengal Famine and Gandhi’s Quit India movement exposed the harsh strain of imperial rule without consent. Therefore, when veterans returned in 1945 demanding equal rights, colonial authority weakened quickly, speeding up Indian independence in 1947 and Caribbean Windrush migration to Britain in 1948.",
+              "text": "Around 2.5 million Indian volunteers, half a million African troops, and one million Canadians supplied vital manpower at El Alamein, Kohima, and Juno Beach alongside Caribbean airmen like Ulric Cross. Yet the 1943 Bengal Famine and Quit India exposed imperial strain, so returning veterans accelerated Indian independence in 1947 and Caribbean Windrush migration in 1948.",
               "verdict": "Strong factual range across continents and post-war change; sharper causal explanation of how service undermined colonial authority completes it."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Britain could not have won the Second World War without Empire and Commonwealth forces providing manpower across every theatre. Between 1939 and 1945, 2.5 million Indian volunteers fought from Italy to Burma, inflicting Japan’s worst land defeat at Kohima and Imphal in 1944. Half a million African troops helped liberate Ethiopia and crossed the Chindwin River, one million Canadians guarded convoys and stormed Juno Beach, Australians held Tobruk, and Caribbean airmen like Ulric Cross flew over Europe. Therefore, Allied victory relied on global strength. Just as importantly, wartime sacrifice accelerated decolonisation and reshaped Britain. Gandhi’s 1942 Quit India campaign and the tragic 1943 Bengal Famine—killing up to three million people—exposed the cost of rule without consent. Returning veterans rejected second-class status. As a result, India won independence in 1947 while Caribbean veterans arrived on HMT Empire Windrush in 1948, permanently changing Britain and the former empire.",
+              "text": "Allied victory relied directly on global Empire and Commonwealth manpower. Around 2.5 million Indian volunteers inflicted Japan’s worst land defeat at Kohima and Imphal, half a million African soldiers fought in Ethiopia and Burma, one million Canadians protected Atlantic convoys and landed at Juno Beach, and Caribbean airmen like Ulric Cross flew over Europe. Politically, the 1943 Bengal Famine and Quit India weakened consent, pushing Britain toward Indian independence in 1947 and reshaping society when HMT Empire Windrush arrived in 1948.",
               "verdict": "Two authoritative Year 9 analytical paragraphs balancing a vital military role with subaltern cost and post-war decolonisation."
             }
           },
           "inWorkbook": false,
-          "disciplinary_focus": "significance"
+          "disciplinary_focus": "significance",
+          "model": "Allied victory relied directly on global Empire and Commonwealth manpower. Around 2.5 million Indian volunteers inflicted Japan’s worst land defeat at Kohima and Imphal, half a million African soldiers fought in Ethiopia and Burma, one million Canadians protected Atlantic convoys and landed at Juno Beach, and Caribbean airmen like Ulric Cross flew over Europe. Politically, the 1943 Bengal Famine and Quit India weakened consent, pushing Britain toward Indian independence in 1947 and reshaping society when HMT Empire Windrush arrived in 1948."
         }
       ],
       "quiz": [
@@ -8220,19 +8225,19 @@ export default {
           },
           "image": "/images/interwar_ww2/l05_banner_indian_army_burma_1944.jpg",
           "image_alt": "Indian Army infantrymen wearing netted steel helmets with Bren gun and rifles resting in Burma in 1944 during the campaign against Imperial Japan",
-          "caption": "Indian Army Infantry in the Burma Campaign (1944, Imperial War Museums / Wikimedia Commons): Following Japan’s lightning 1941–1942 sweep across Pearl Harbor, Malaya, and Singapore, Commonwealth and Allied forces fought a gruelling three-year campaign across Asia and the Pacific."
+          "caption": "Indian Army Infantry in the Burma Campaign (1944, Imperial War Museums): Following Japan’s lightning 1941–1942 sweep across Pearl Harbor, Malaya, and Singapore, Commonwealth and Allied forces fought a gruelling three-year campaign across Asia and the Pacific."
         },
         {
           "act": 2,
           "title": "Island-Hopping & The Cost of Invasion (1942–1945)",
           "theme_heading": "Island-Hopping & The Cost of Invasion (1942–1945)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> At the Battle of Midway in June 1942, US Navy carriers sank four Japanese warships and turned the Pacific tide. Slowly, Allied forces began <strong>island-hopping</strong>, skipping strong Japanese bases to seize key airstrips closer to Tokyo.</p><p class=\"prose-p\">Resistance grew fiercer near Japan’s home soil. At <strong>Okinawa</strong> in spring 1945, twelve thousand US troops and over one hundred thousand Japanese soldiers and civilians died amid kamikaze strikes. Warnings reached President <strong>Harry Truman</strong> that invading mainland Japan could cost massive Allied and Japanese lives.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> At the Battle of Midway in June 1942, US Navy carriers sank four Japanese aircraft carriers and turned the Pacific tide. Slowly, Allied forces began <strong>island-hopping</strong>, skipping strong Japanese bases to seize key airstrips closer to Tokyo.</p><p class=\"prose-p\">Resistance grew fiercer near Japan’s home soil. At <strong>Okinawa</strong> in spring 1945, twelve thousand US troops and over one hundred thousand Japanese soldiers and civilians died amid kamikaze strikes. Warnings reached President <strong>Harry Truman</strong> that invading mainland Japan could cost massive Allied and Japanese lives.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/interwar_ww2/l06_b2_singapore_surrender_1942.jpg",
           "image_alt": "British General Arthur Percival negotiating the surrender of Singapore with Japanese General Tomoyuki Yamashita on 15 February 1942",
           "caption": "Singapore surrender talks, 15 February 1942: Britain’s worst defeat initiated three bitter years of island-hopping before Allied ships neared Japan.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> At the Battle of Midway in June 1942, US Navy carriers sank four Japanese warships and turned the Pacific tide. Slowly, Allied forces began <strong>island-hopping</strong>, skipping strong Japanese bases to seize key airstrips closer to Tokyo.</p><p class=\"prose-p\">Resistance grew fiercer near Japan’s home soil. At <strong>Okinawa</strong> in spring 1945, twelve thousand US troops and over one hundred thousand Japanese soldiers and civilians died amid kamikaze strikes. Warnings reached President <strong>Harry Truman</strong> that invading mainland Japan could cost massive Allied and Japanese lives.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> At the Battle of Midway in June 1942, US Navy carriers sank four Japanese aircraft carriers and turned the Pacific tide. Slowly, Allied forces began <strong>island-hopping</strong>, skipping strong Japanese bases to seize key airstrips closer to Tokyo.</p><p class=\"prose-p\">Resistance grew fiercer near Japan’s home soil. At <strong>Okinawa</strong> in spring 1945, twelve thousand US troops and over one hundred thousand Japanese soldiers and civilians died amid kamikaze strikes. Warnings reached President <strong>Harry Truman</strong> that invading mainland Japan could cost massive Allied and Japanese lives.</p>"
         },
         {
           "act": 3,
@@ -8312,7 +8317,7 @@ export default {
               "label": "S. Thurlow",
               "image": "/images/interwar_ww2/ki_setsuko_thurlow.jpg",
               "image_alt": "Portrait photograph of Hiroshima atomic bomb survivor and nuclear disarmament campaigner Setsuko Thurlow in 2017",
-              "caption": "Setsuko Thurlow (2017, Wikimedia Commons): Thirteen years old when she was pulled from collapsed rubble in Hiroshima on 6 August 1945, Thurlow dedicated her life to survivor testimony and accepted the 2017 Nobel Peace Prize for ICAN."
+              "caption": "Setsuko Thurlow (2017): Thirteen years old when she was pulled from collapsed rubble in Hiroshima on 6 August 1945, Thurlow dedicated her life to survivor testimony and accepted the 2017 Nobel Peace Prize for ICAN."
             }
           ]
         },
@@ -8442,7 +8447,7 @@ export default {
             ],
             "outcome": "The bombs ended Pacific fighting rapidly while ushering in a tense nuclear superpower standoff.",
             "discussion_prompt": "Which weighed more heavily in Hiroshima and Nagasaki’s timing: ending war before an invasion or warning Stalin at Potsdam?",
-            "prose_hash": "3be7148bcad7"
+            "prose_hash": "373ff42e0752"
           }
         }
       ],
@@ -8698,11 +8703,12 @@ export default {
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "There is strong evidence that ending the Pacific War quickly was Washington’s main immediate aim. Following Pearl Harbor and Singapore’s fall, bloody island-hopping across Iwo Jima and Okinawa in spring 1945 killed over one hundred thousand troops and civilians. US planners warned that invading mainland Japan could cost massive Allied and Japanese lives, and June 1945 Interim Committee advisers urged shock strikes to break deadlock. After atomic bombs killed over two hundred thousand people at Hiroshima and Nagasaki, Emperor Hirohito cited the “new and most cruel bomb” to announce surrender on 15 August 1945. However, the bombs also acted alongside Soviet intervention to ignite the Cold War. Japan was already reeling from Allied blockades and Stalin’s 8 August invasion of Manchuria. At the July 1945 Potsdam Conference—amid bitter disputes over Yalta’s broken Polish election promises—Truman hinted at America’s new weapon directly to Stalin. Rather than yielding in Eastern Europe, Stalin immediately ordered Soviet scientists to rush their own nuclear bomb, achieved by 1949. Overall, while ending the Second World War drove the August 1945 decision most directly, the bombings simultaneously reshaped the post-war world. For Hibakusha survivors and rival superpowers alike, Hiroshima both closed the 1939–1945 war and launched the nuclear Cold War.",
+              "text": "There is strong evidence that ending the Pacific War quickly was Washington’s main immediate aim. Following Pearl Harbor and Singapore’s fall, bloody island-hopping across Iwo Jima and Okinawa in spring 1945 killed over one hundred thousand troops and civilians. US planners warned that invading mainland Japan could cost massive Allied and Japanese lives, and June 1945 Interim Committee advisers urged shock strikes to break deadlock. After atomic bombs killed over two hundred thousand people at Hiroshima and Nagasaki, Emperor Hirohito cited the “new and most cruel bomb” to announce surrender on 15 August 1945.\n\nHowever, the bombs also acted alongside Soviet intervention to ignite the Cold War. Japan was already reeling from Allied blockades and Stalin’s 8 August invasion of Manchuria. At the July 1945 Potsdam Conference—amid bitter disputes over Yalta’s broken Polish election promises—Truman hinted at America’s new weapon directly to Stalin. Rather than yielding in Eastern Europe, Stalin immediately ordered Soviet scientists to rush their own nuclear bomb, achieved by 1949.\n\nOverall, while ending the Second World War drove the August 1945 decision most directly, the bombings simultaneously reshaped the post-war world. For Hibakusha survivors and rival superpowers alike, Hiroshima both closed the 1939–1945 war and launched the nuclear Cold War.",
               "verdict": "Solemn, balanced Year 9 evaluation weighing invasion-cost evidence, Hibakusha reality, Soviet Manchuria entry, and Potsdam atomic diplomacy."
             }
           },
-          "inWorkbook": false
+          "inWorkbook": false,
+          "model": "There is strong evidence that ending the Pacific War quickly was Washington’s main immediate aim. Following Pearl Harbor and Singapore’s fall, bloody island-hopping across Iwo Jima and Okinawa in spring 1945 killed over one hundred thousand troops and civilians. US planners warned that invading mainland Japan could cost massive Allied and Japanese lives, and June 1945 Interim Committee advisers urged shock strikes to break deadlock. After atomic bombs killed over two hundred thousand people at Hiroshima and Nagasaki, Emperor Hirohito cited the “new and most cruel bomb” to announce surrender on 15 August 1945.\n\nHowever, the bombs also acted alongside Soviet intervention to ignite the Cold War. Japan was already reeling from Allied blockades and Stalin’s 8 August invasion of Manchuria. At the July 1945 Potsdam Conference—amid bitter disputes over Yalta’s broken Polish election promises—Truman hinted at America’s new weapon directly to Stalin. Rather than yielding in Eastern Europe, Stalin immediately ordered Soviet scientists to rush their own nuclear bomb, achieved by 1949.\n\nOverall, while ending the Second World War drove the August 1945 decision most directly, the bombings simultaneously reshaped the post-war world. For Hibakusha survivors and rival superpowers alike, Hiroshima both closed the 1939–1945 war and launched the nuclear Cold War."
         }
       ],
       "quiz": [
@@ -9082,7 +9088,7 @@ export default {
           "focusClue": "How did Midway and Okinawa shape President Truman’s 1945 invasion choices?",
           "para_ref": "[6.2]",
           "paraRef": "[6.2]",
-          "prose_hash": "a478ab603f",
+          "prose_hash": "8cc7f28ed5",
           "heading": "How did Midway and Okinawa shape President Truman’s 1945 invasion choices?",
           "date": "1942–1945"
         },
@@ -9152,7 +9158,7 @@ export default {
             "desc": "After US carriers turned the tide at Midway (1942), savage fighting at Iwo Jima and Okinawa in 1945 convinced planners an invasion of Japan could cost hundreds of thousands of lives.",
             "connective": "Meanwhile, American codebreakers intercepted Tokyo debates showing deep resistance to unconditional surrender.",
             "question": "How did Midway and Okinawa shape President Truman’s 1945 invasion choices?",
-            "prose_hash": "a478ab603f"
+            "prose_hash": "8cc7f28ed5"
           },
           {
             "step": 3,

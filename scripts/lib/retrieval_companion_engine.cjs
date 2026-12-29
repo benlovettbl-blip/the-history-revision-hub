@@ -1429,11 +1429,16 @@ function buildWebAnswerKeyHtml(built) {
     })
     .join('');
 
+  const canonicalUrl = String(
+    meta.answerWebUrl || `${SITE}/units/${unitId}/retrieval_answers`,
+  ).replace(/\.html$/i, '');
+
   return `<!DOCTYPE html>
 <html lang="en-GB">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="${esc(canonicalUrl)}">
 <title>${esc(meta.title)} — Interactive Retrieval Answer Key</title>
 <meta name="generator" content="${BRAND} · Gen-2 Interactive Answer Key">
 <link rel="preconnect" href="https://fonts.googleapis.com">

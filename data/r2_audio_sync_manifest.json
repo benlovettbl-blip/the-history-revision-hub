@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-28T19:35:18.500Z",
+  "updatedAt": "2026-12-28T23:43:59.918Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -4225,11 +4225,11 @@
       "uploadedAt": "2026-12-06T08:27:43.344Z"
     },
     "audio/lessons/australia/lesson_1_b1.mp3": {
-      "sha256": "92741cb421fcbd7dfc149c00b06cde219ef1ffbe626b8e566880d6bd4360446a",
-      "md5": "971813912f7db7900b588aec3728248b",
-      "bytes": 154988,
-      "mtimeMs": 1797204380320,
-      "uploadedAt": "2026-12-13T23:30:04.814Z"
+      "sha256": "5efd5520a203d75b701f8af85020b728b53cd8e12e50fdccac4bc0329a990d2f",
+      "md5": "8efd3cfc3b0e93eca8e349e8d9d1100b",
+      "bytes": 196557,
+      "mtimeMs": 1798495885587,
+      "uploadedAt": "2026-12-28T22:19:03.218Z"
     },
     "audio/lessons/aqa_germany/timings.json": {
       "sha256": "9ee004d84a351df7d63381c9bcc93095e78266d67612205ab03317c31849e055",
@@ -4274,18 +4274,18 @@
       "uploadedAt": "2026-12-13T23:30:04.807Z"
     },
     "audio/lessons/australia/lesson_1_b3.mp3": {
-      "sha256": "21e5acdf56f41b5bc6761d972bf2afe5f49cbc0451def908996a9ba36ab3956b",
-      "md5": "bcc79dddc2ccb4517c500561d469beb5",
-      "bytes": 166412,
-      "mtimeMs": 1797204381663,
-      "uploadedAt": "2026-12-13T23:30:04.811Z"
+      "sha256": "3d6a105792da638075869d3719cfca1f23375e07db8d4b4d1b96aed9c51c47ba",
+      "md5": "dbb10cb237200d813e4919c29ee9e4c7",
+      "bytes": 178893,
+      "mtimeMs": 1798495885891,
+      "uploadedAt": "2026-12-28T22:19:03.078Z"
     },
     "audio/lessons/australia/lesson_1_b5.mp3": {
-      "sha256": "5b1a166d2a5dd4aca8ca4d252f6bb63819ec75d706b08959631e32f965dc63aa",
-      "md5": "31c76c47b5bf42807baba43c05f56fc4",
-      "bytes": 185804,
-      "mtimeMs": 1797204382865,
-      "uploadedAt": "2026-12-13T23:30:04.846Z"
+      "sha256": "8463031328182a9b7e0329d5d2343ccecb88594bdde7aaa803964978001a5737",
+      "md5": "53dff82f7f97f4e1a8c2fc91e065354a",
+      "bytes": 190029,
+      "mtimeMs": 1798495886210,
+      "uploadedAt": "2026-12-28T22:19:03.070Z"
     },
     "audio/lessons/australia/lesson_2_b3.mp3": {
       "sha256": "c75e4e77c61ef1d0bfa6bb86a5e0a5018c6b70e405226f03d8e8a5abfb3564cb",
@@ -4365,11 +4365,11 @@
       "uploadedAt": "2026-12-28T17:30:22.703Z"
     },
     "audio/lessons/australia/lesson_4_b1.mp3": {
-      "sha256": "8e8592a945a9d0f14fa24cd57ae934c3c00e14b29eecf504c439cc51c365d9dc",
-      "md5": "661de84ef5cd0e6379eeac2f6535c9ca",
-      "bytes": 152396,
-      "mtimeMs": 1797204337869,
-      "uploadedAt": "2026-12-13T23:30:04.965Z"
+      "sha256": "e4ed599a15e719f4ee27ad5b7e1c8dcae2b59887579437de540bdb98483545cc",
+      "md5": "2bc1284e3fed1e3e8de8038be8f2a476",
+      "bytes": 182733,
+      "mtimeMs": 1798495886523,
+      "uploadedAt": "2026-12-28T22:19:03.130Z"
     },
     "audio/lessons/australia/lesson_3_prologue.mp3": {
       "sha256": "b3e34baa289325fc080020a142db077ea116219e669e2ba2074f911cc3008734",
@@ -4379,11 +4379,11 @@
       "uploadedAt": "2026-12-15T11:43:27.518Z"
     },
     "audio/lessons/australia/lesson_4_b2.mp3": {
-      "sha256": "d31c86c8012e0ad7c49088cedc98c04bc710bae73e3769e97d6941f14fb45fcc",
-      "md5": "0e15958006beb3d22ca84fb613e3086c",
-      "bytes": 160556,
-      "mtimeMs": 1797204340749,
-      "uploadedAt": "2026-12-13T23:30:04.965Z"
+      "sha256": "8049c9252d128e1b1a176756844ce3df5304f937256371cd574dd3dcc72c559c",
+      "md5": "b682d1691c99e14747a3030452f75643",
+      "bytes": 203661,
+      "mtimeMs": 1798495886829,
+      "uploadedAt": "2026-12-28T22:19:03.101Z"
     },
     "audio/lessons/australia/lesson_3_b5.mp3": {
       "sha256": "4794971e8f6b29dbf1346a3b948f94f8ce273d6675c599690fe137682eb20ea4",
@@ -4421,11 +4421,11 @@
       "uploadedAt": "2026-12-13T23:30:04.979Z"
     },
     "audio/lessons/australia/lesson_5_b1.mp3": {
-      "sha256": "412bcf66b084398b1321a8b27c03d29f7eacdea22fe4a10b572511be81cf2eec",
-      "md5": "c7d6064b00a998c8f45409254d4e0b55",
-      "bytes": 182924,
-      "mtimeMs": 1797204347790,
-      "uploadedAt": "2026-12-13T23:30:05.031Z"
+      "sha256": "b6d1400aef5c73985380b1b81459042f9b2a9598bb46dfbb33542a4cf8c65b97",
+      "md5": "d5c96d8e67b20dca49310499b574d304",
+      "bytes": 198669,
+      "mtimeMs": 1798495887131,
+      "uploadedAt": "2026-12-28T22:19:03.102Z"
     },
     "audio/lessons/australia/lesson_4_b3.mp3": {
       "sha256": "7721a6d67ea3612d732789a332981e5afdf38afc3185d5e0e6264fb6fd198da3",
@@ -4463,11 +4463,11 @@
       "uploadedAt": "2026-12-13T23:30:05.031Z"
     },
     "audio/lessons/australia/timings.json": {
-      "sha256": "42f1c81e64d79fcc69997291df25463320338090d8305ca474c79158b6bbe850",
-      "md5": "4773ee1d4c2d6de6e0366192c8138a5c",
-      "bytes": 8386,
-      "mtimeMs": 1798478656823,
-      "uploadedAt": "2026-12-28T17:30:22.664Z"
+      "sha256": "c21bc2ff8bb9a0943e691bece4201d514b3c325b570dce3d1842e9a8169f81bc",
+      "md5": "e047d35d5a3423753223a09c4f07d781",
+      "bytes": 8618,
+      "mtimeMs": 1798495887949,
+      "uploadedAt": "2026-12-28T22:19:03.141Z"
     },
     "audio/lessons/australia/lesson_5_prologue.mp3": {
       "sha256": "b8319644529a1bcbf6fde5fb20109bd51a1eac23617f9ecd3038351381c7bc87",
@@ -8642,11 +8642,11 @@
       "uploadedAt": "2026-12-14T08:42:16.115Z"
     },
     "audio/lessons/great_war/lesson_4_b1.mp3": {
-      "sha256": "d3bbd188549adc8da86a50e7eb0beddbfec8f23cc52f988fb123f3c9f0a96917",
-      "md5": "ca524bceee7d817d5e7d319f092884ce",
-      "bytes": 174956,
-      "mtimeMs": 1797237516060,
-      "uploadedAt": "2026-12-14T08:42:16.311Z"
+      "sha256": "9a3c8354c6d05bd57f41d418bfed47eb187156a0f38fdc90c90e79280e433fbb",
+      "md5": "a97a62b14bad1827012f7954028ade6c",
+      "bytes": 192717,
+      "mtimeMs": 1798496035249,
+      "uploadedAt": "2026-12-28T22:19:03.165Z"
     },
     "audio/lessons/great_war/lesson_3_b4.mp3": {
       "sha256": "17b55750d0c52f458f859eaeedff6071264e9c2048b1c9121d7d48d6ef5d9e9b",
@@ -8740,11 +8740,11 @@
       "uploadedAt": "2026-12-14T08:42:16.284Z"
     },
     "audio/lessons/great_war/lesson_3_b3.mp3": {
-      "sha256": "05853a211558c29e65542aac1e0232926d46ed0d873f9b0b968286ed493e90c6",
-      "md5": "de9092561870dd79d18ceebf631df65e",
-      "bytes": 179948,
-      "mtimeMs": 1797237510756,
-      "uploadedAt": "2026-12-14T08:42:16.046Z"
+      "sha256": "7f893f170a19691d0c09ea7deae4bb09fcd4fd98d5b63a8376fdd5d76b8068a5",
+      "md5": "45b6895484648c65e3cc719b627d76fe",
+      "bytes": 180045,
+      "mtimeMs": 1798496034974,
+      "uploadedAt": "2026-12-28T22:19:03.073Z"
     },
     "audio/lessons/great_war/lesson_5_prologue.mp3": {
       "sha256": "464040b3340b70837d49d59d3d39710fba3764c54e8ac5635d6d94d574661e56",
@@ -8789,11 +8789,11 @@
       "uploadedAt": "2026-12-18T16:17:28.566Z"
     },
     "audio/lessons/great_war/timings.json": {
-      "sha256": "3198758ef7103278bcc3247ab9c10b1f1b5a4e9c7b9d38898a974c986769e154",
-      "md5": "8779bf5df0881762727089006b766d3f",
-      "bytes": 11631,
-      "mtimeMs": 1797614649139,
-      "uploadedAt": "2026-12-23T17:01:39.278Z"
+      "sha256": "b963d3aa22ec291a56e2ce56433d345cfeb5ec6d0cf5f4ef061fda9e43849217",
+      "md5": "e50bd6a3ddaea17d22ef0f0400a59861",
+      "bytes": 10761,
+      "mtimeMs": 1798496035439,
+      "uploadedAt": "2026-12-28T22:19:03.196Z"
     },
     "audio/lessons/great_war/lesson_6_prologue.mp3": {
       "sha256": "4c5804a06c91524f7dd824aaa2e10d25885172bcf5d1e873cf6863b6f45cb196",
@@ -9265,11 +9265,11 @@
       "uploadedAt": "2026-11-30T09:23:38.836Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_1_b5.mp3": {
-      "sha256": "77d508818018d699fe7e4165551a4da993522123f2e0d79db22df4840ac0fe72",
-      "md5": "73c9dd7aeed26755f59399b679118cfd",
-      "bytes": 193676,
-      "mtimeMs": 1797186324369,
-      "uploadedAt": "2026-12-13T18:27:47.354Z"
+      "sha256": "1b30f9e4991fbb3a57dc29182237ef45d06e58df6e7be80fe58a64efd80c95b2",
+      "md5": "c176be0f93123a8d4009b94b1585d066",
+      "bytes": 186669,
+      "mtimeMs": 1798500818865,
+      "uploadedAt": "2026-12-28T23:33:49.650Z"
     },
     "audio/lessons/industrialisation_and_empire/lesson_2_b1.mp3": {
       "sha256": "e80c428c4cea448242155b7da61544b4c0c14bdfbcf8816c195a110b10643a5c",
@@ -9566,11 +9566,11 @@
       "uploadedAt": "2026-12-13T21:00:40.099Z"
     },
     "audio/lessons/industrialisation_and_empire/timings.json": {
-      "sha256": "21b6cd0ce44a6ca79b24eb43f3accd26f3bba3d71bca9cb0b420758df2704902",
-      "md5": "e751c0ab338f803baabcd8b8b480cc12",
-      "bytes": 9558,
-      "mtimeMs": 1797415926262,
-      "uploadedAt": "2026-12-23T17:01:39.351Z"
+      "sha256": "54f341e0fd76e7ee708c4f7538c76834fbbe41a03fd4e64235a887b973de4dd0",
+      "md5": "832e6798e8c5544fbf0fc1dab09304d8",
+      "bytes": 8805,
+      "mtimeMs": 1798500819009,
+      "uploadedAt": "2026-12-28T23:33:49.588Z"
     },
     "audio/lessons/ks2_ancient_egypt/lesson_5_b1.mp3": {
       "sha256": "d8bed6fba537f9b0b082d82e37b3d3a53c8f3213c46c2364160d7fcdcbff1346",
@@ -11736,11 +11736,11 @@
       "uploadedAt": "2026-12-13T18:28:40.219Z"
     },
     "audio/lessons/medieval_england/lesson_2_b2.mp3": {
-      "sha256": "8030a75270c00f34b0f9e4ce5931d092a89b6d72122130cce595203a968bd14b",
-      "md5": "06eb11100cb6e073dcb286e098a2f450",
-      "bytes": 144429,
-      "mtimeMs": 1798478540516,
-      "uploadedAt": "2026-12-28T17:30:23.248Z"
+      "sha256": "9b9a375625f2986d813c899ad5ae244186865e6455e16957fd251fd9d020c6e8",
+      "md5": "b6400735ee7d08a811db9a17fbd75fd5",
+      "bytes": 149613,
+      "mtimeMs": 1798501172739,
+      "uploadedAt": "2026-12-28T23:43:59.835Z"
     },
     "audio/lessons/medieval_england/lesson_2_prologue.mp3": {
       "sha256": "9d91d459638228b8a259d81b804a0dd8eb0f962699e32872bdad57e8a0dd8ce9",
@@ -11869,11 +11869,11 @@
       "uploadedAt": "2026-12-15T11:43:28.234Z"
     },
     "audio/lessons/medieval_england/timings.json": {
-      "sha256": "dfd42915991226da9305a4594efb22517971475f346192e6c852a4dc3d162135",
-      "md5": "d2b2fe73d1e86ef55fb1120000d4945d",
-      "bytes": 8485,
-      "mtimeMs": 1798478547491,
-      "uploadedAt": "2026-12-28T17:30:23.373Z"
+      "sha256": "1534f925eaf8def15d76f1c17feea5d77d3dac13e35d032ddcc6a9ff1e250ad7",
+      "md5": "b76158cb4dff1a74ca5f76f39ba56c44",
+      "bytes": 8478,
+      "mtimeMs": 1798501173728,
+      "uploadedAt": "2026-12-28T23:43:59.810Z"
     },
     "audio/lessons/medieval_england/lesson_5_b4.mp3": {
       "sha256": "ad51c3c77b81b13584545832a687e2c8b5e58e048de64ef28161001359d3f953",
@@ -12674,11 +12674,11 @@
       "uploadedAt": "2026-12-15T11:43:28.292Z"
     },
     "audio/lessons/monarchy_religion_power/lesson_2_b1.mp3": {
-      "sha256": "096a101fcfb5c2b9f1399f2c5dbae51137014ccf2fcdb1d03909f8edfc00d94e",
-      "md5": "43244014dd44060af52304550a920ce2",
-      "bytes": 166221,
-      "mtimeMs": 1798478412547,
-      "uploadedAt": "2026-12-28T17:30:23.400Z"
+      "sha256": "ed7a707962415573cb85c00dba9ce35e067e9bdf2b87dec5e4bddf08576dc75b",
+      "md5": "dcce9122394acc00e78337f068a0b56d",
+      "bytes": 163149,
+      "mtimeMs": 1798501296734,
+      "uploadedAt": "2026-12-28T23:43:59.918Z"
     },
     "audio/lessons/monarchy_religion_power/lesson_2_b3.mp3": {
       "sha256": "9e8666796617b4231368ff98ed7ecb673b0da4bdccd1cb7508f2673ea7366bbe",
@@ -12807,11 +12807,11 @@
       "uploadedAt": "2026-12-28T17:30:23.500Z"
     },
     "audio/lessons/monarchy_religion_power/lesson_5_b5.mp3": {
-      "sha256": "6100c2adb9b319245a276fa5e1febe940d454678ebdda6661f7f50dd3ee1b824",
-      "md5": "ff30637679209845be5dbc5a323079be",
-      "bytes": 178221,
-      "mtimeMs": 1798478417155,
-      "uploadedAt": "2026-12-28T17:30:23.681Z"
+      "sha256": "44455bbecdcf7c6016a9643fa74f936a0617da7ffd03ddbd8cca238d4e1b1b8c",
+      "md5": "33372df170b27583f0a1d1cb6523a8ac",
+      "bytes": 182349,
+      "mtimeMs": 1798501297026,
+      "uploadedAt": "2026-12-28T23:43:59.898Z"
     },
     "audio/lessons/monarchy_religion_power/lesson_4_b5.mp3": {
       "sha256": "0eacff072db6a58bb856fbabe5f830c5590a711f1d1a3df924a31849ce20b118",
@@ -12905,11 +12905,11 @@
       "uploadedAt": "2026-11-30T09:23:42.790Z"
     },
     "audio/lessons/monarchy_religion_power/timings.json": {
-      "sha256": "9ff14e890d3afa2858ca7560d5c6353500dc93536ca7418faafd284f140a0222",
-      "md5": "a0cc575c3509061e23455129ac2e808a",
-      "bytes": 9080,
-      "mtimeMs": 1798478418401,
-      "uploadedAt": "2026-12-28T17:30:23.490Z"
+      "sha256": "3855f219e721aa20e5c498e8a7bbdf25e6320985f44cbc2d453f4f8e672c2cf2",
+      "md5": "61e5c52dea4635c64fe9c1fa89474e8a",
+      "bytes": 9072,
+      "mtimeMs": 1798501298110,
+      "uploadedAt": "2026-12-28T23:43:59.801Z"
     },
     "audio/lessons/ocr_alexander/lesson_2_1_b2.mp3": {
       "sha256": "b0468b72d8504c244fc88e27715c27715b770bfbca5b898ccd34d4a99416f939",
@@ -14732,11 +14732,11 @@
       "uploadedAt": "2026-12-15T11:43:28.451Z"
     },
     "audio/lessons/second_british_empire/lesson_1_b1.mp3": {
-      "sha256": "5bda45f6d6ad2adcfebc4d7117d3ada14ff43d438f5197ea0e91bfa497afc73f",
-      "md5": "a8c87edcb60a9cb360563feab250f163",
-      "bytes": 171212,
-      "mtimeMs": 1797254683157,
-      "uploadedAt": "2026-12-14T13:27:07.788Z"
+      "sha256": "6f5fd883f486a48d550a5fcd59647ff082d5fecc8bba0c4022163d7de1c4ef4c",
+      "md5": "b9c2719bb040795b622bf4c1a972fc1f",
+      "bytes": 219309,
+      "mtimeMs": 1798499331041,
+      "uploadedAt": "2026-12-28T23:08:57.942Z"
     },
     "audio/lessons/post_war_britain/timings.json": {
       "sha256": "552080d895bcb8a51e898e192bf45e2fde5a1f6e24018bd3912ad000a4ba1eeb",
@@ -14774,11 +14774,11 @@
       "uploadedAt": "2026-12-14T13:27:07.810Z"
     },
     "audio/lessons/second_british_empire/lesson_1_b2.mp3": {
-      "sha256": "6e22b9e33d82e1f0edd1c31d764c9c263cefc1fab1f1ee49b394b7e7a5f76915",
-      "md5": "a2478ffb2697bd75a97a800788dfceba",
-      "bytes": 181100,
-      "mtimeMs": 1797254683730,
-      "uploadedAt": "2026-12-14T13:27:07.837Z"
+      "sha256": "a07f28bb5aab5b2562eccb8225ec77f676849a3ee57a3f9d6ebde02336eabcd2",
+      "md5": "9df54aa83c54f848b5518beb39d73435",
+      "bytes": 192717,
+      "mtimeMs": 1798499331332,
+      "uploadedAt": "2026-12-28T23:08:57.941Z"
     },
     "audio/lessons/second_british_empire/lesson_1_prologue.mp3": {
       "sha256": "d79068447d24ae91673b22fc62c921aa3a0feea82ee2333c7da6cf95fe4656e7",
@@ -14949,11 +14949,11 @@
       "uploadedAt": "2026-12-15T11:43:28.582Z"
     },
     "audio/lessons/second_british_empire/timings.json": {
-      "sha256": "16d694ade0e076ae407619214bd00befb5018587c9ecead3b1ba8805e8bcea26",
-      "md5": "1d00f88cec1a56b663ea76718615ff14",
-      "bytes": 12191,
-      "mtimeMs": 1797415929118,
-      "uploadedAt": "2026-12-23T17:01:39.707Z"
+      "sha256": "d1feffb1414b214eec0706d5fb45d41dd557938d8f43195cbd0e520ecefea570",
+      "md5": "267203372ea94164448ded19a86aea87",
+      "bytes": 11321,
+      "mtimeMs": 1798499331531,
+      "uploadedAt": "2026-12-28T23:08:57.942Z"
     },
     "audio/lessons/second_british_empire/lesson_5_b4.mp3": {
       "sha256": "589f3237e6d67682098ad661460ecab03876494f707d5846d56081ebfd9c44b4",
@@ -15943,11 +15943,11 @@
       "uploadedAt": "2026-11-30T09:23:46.395Z"
     },
     "audio/lessons/water_and_sanitation/lesson_1_b2.mp3": {
-      "sha256": "0208ba7414c310b6f5512e062951ea3a9078196fcc537442052856cc856d6ae0",
-      "md5": "c0785552f3178e72976b16f18ceef22d",
-      "bytes": 139148,
-      "mtimeMs": 1797191977043,
-      "uploadedAt": "2026-12-13T20:03:19.286Z"
+      "sha256": "3c69a55b2b8f3b0d8c97d648a9cfb3968ecc5c3678afda3b80c488368cba8d55",
+      "md5": "38bc6e4bbbddbeb9f72d3e05dcc8d386",
+      "bytes": 146253,
+      "mtimeMs": 1798496202165,
+      "uploadedAt": "2026-12-28T22:19:03.093Z"
     },
     "audio/lessons/water_and_sanitation/lesson_1_b3.mp3": {
       "sha256": "d80f0a9d244816c9ad6b001c5a1da0de2e4d182855a7adf4108ba99a3ac4ae7d",
@@ -15957,11 +15957,11 @@
       "uploadedAt": "2026-12-13T20:03:19.357Z"
     },
     "audio/lessons/water_and_sanitation/lesson_1_b1.mp3": {
-      "sha256": "46d2e7ce4a9cfad1b9490a2a5f7e22054d1bd5626633597e1842a2336c077263",
-      "md5": "16104b8ddc24f327263cb4a72b35c3b4",
-      "bytes": 144332,
-      "mtimeMs": 1797191976571,
-      "uploadedAt": "2026-12-13T20:03:19.303Z"
+      "sha256": "d71cfee10b530a464e9ada8c5ce909661475dccf5c28b515e889654663b836c9",
+      "md5": "78ef43700f310c3218810d52fff3fd93",
+      "bytes": 177357,
+      "mtimeMs": 1798496201877,
+      "uploadedAt": "2026-12-28T22:19:03.204Z"
     },
     "audio/lessons/water_and_sanitation/lesson_1_b4.mp3": {
       "sha256": "cb0a3ca620841f5f3dc9e143e53b1c4beffcb80083e373fe9b4ad3ba6de85474",
@@ -15999,11 +15999,11 @@
       "uploadedAt": "2026-12-13T20:03:19.390Z"
     },
     "audio/lessons/water_and_sanitation/lesson_2_b3.mp3": {
-      "sha256": "52af67e1bbc980fc6b3ab4f106dd7c3d051c4ba0fab92f08d2bd56a1341e1c03",
-      "md5": "b057428441961e5f61f49d6e8cf15580",
-      "bytes": 160652,
-      "mtimeMs": 1797191980321,
-      "uploadedAt": "2026-12-13T20:03:19.272Z"
+      "sha256": "79b55132679bfbb9a3517d191e55848f76d1ce2cdb021e1e55c3cc89651fabe7",
+      "md5": "4dcb34cae7f8caaa1e1ae9b85be55493",
+      "bytes": 167949,
+      "mtimeMs": 1798496202495,
+      "uploadedAt": "2026-12-28T22:19:03.246Z"
     },
     "audio/lessons/water_and_sanitation/lesson_2_b5.mp3": {
       "sha256": "382c86cb174c93edf3e52991b5f82911f1d6356d04ea3d87a6e725341cb72e07",
@@ -16195,11 +16195,11 @@
       "uploadedAt": "2026-12-13T20:03:19.687Z"
     },
     "audio/lessons/water_and_sanitation/timings.json": {
-      "sha256": "82f2c1b4a69520570496e0527a1c4cef40c6402260e897c810e5a103a36f0a47",
-      "md5": "74dcd53c16b80d6a42c22065b9be5a27",
-      "bytes": 11240,
-      "mtimeMs": 1797415929962,
-      "uploadedAt": "2026-12-23T17:01:39.801Z"
+      "sha256": "ed433f05c10f253464178d15ef1f2bbc1078c8cca247c2b844e9b644eba399de",
+      "md5": "b994b3d1f76a9db128eb5863acbc989f",
+      "bytes": 10359,
+      "mtimeMs": 1798496202818,
+      "uploadedAt": "2026-12-28T22:19:03.197Z"
     },
     "audio/lessons/weimar_nazi_germany/lesson_1_1_b1.mp3": {
       "sha256": "cf0ac732bf520a060aafb4d2dfec19329a08db42ec42bb8af7e8ef46680f9439",
@@ -16923,11 +16923,11 @@
       "uploadedAt": "2026-11-30T09:23:47.528Z"
     },
     "audio/reading/cold_war/timings.json": {
-      "sha256": "6e187257b6d8f09253def52a54a70ab757026d4de35d1da00c75c3eb9751d3fb",
-      "md5": "4d909912f0b620fbdd623d090e6c06f1",
-      "bytes": 6578,
-      "mtimeMs": 1795880160636,
-      "uploadedAt": "2026-12-23T17:01:40.172Z"
+      "sha256": "70334d8191880f22387ac59791d07a7284133395765860cd472d4f30a3ab38c4",
+      "md5": "80ff15e53b919fb7568fbf77b6f2fe4c",
+      "bytes": 5963,
+      "mtimeMs": 1798494314103,
+      "uploadedAt": "2026-12-28T21:48:59.947Z"
     },
     "audio/reading/australia/r0.mp3": {
       "sha256": "8306814a953ed02a3f7e89a74ae312bc83d0ab43d4fb2d17b59e8a2549f481c9",
@@ -16979,11 +16979,11 @@
       "uploadedAt": "2026-11-30T09:23:47.587Z"
     },
     "audio/reading/cold_war/r1.mp3": {
-      "sha256": "2cd3d15799bd34e377bf05214dfeef66c96be09fa86b039d1c1e3bc5adb529e6",
-      "md5": "f9f00c675d1d0a430d3258026d05227c",
-      "bytes": 408140,
-      "mtimeMs": 1795880160609,
-      "uploadedAt": "2026-11-30T09:23:47.593Z"
+      "sha256": "fdb0c2032f0604a3751a219e6f913623a542d4d054852712da2da8074b76a713",
+      "md5": "af65e7991b51ae6f85ef0841da7ed9ff",
+      "bytes": 460653,
+      "mtimeMs": 1798494312901,
+      "uploadedAt": "2026-12-28T21:48:59.927Z"
     },
     "audio/reading/australia/r3.mp3": {
       "sha256": "fac3f276492af6bb91ae5951b0a55eb8e49ff05a4f32ef4f85441b1fb6fc8e2b",
@@ -18008,11 +18008,11 @@
       "uploadedAt": "2026-11-30T09:23:50.169Z"
     },
     "audio/reading/the_shoah/r6.mp3": {
-      "sha256": "b484d3feb297ea1909130198a571771de55dd308c710753e589953de82e827ab",
-      "md5": "7bdf0f11f65e440d5c9cb7bd164aa1e2",
-      "bytes": 451820,
-      "mtimeMs": 1795880161101,
-      "uploadedAt": "2026-11-30T09:23:50.191Z"
+      "sha256": "3bb0dfffe35b9bad9fa85fa3f39715aedefac1fb32ed3ed9e57b842475b139e0",
+      "md5": "141beff60e00c193282094a2d1602f5d",
+      "bytes": 520269,
+      "mtimeMs": 1798494163616,
+      "uploadedAt": "2026-12-28T21:48:59.952Z"
     },
     "audio/reading/the_shoah/r5.mp3": {
       "sha256": "f0b63866e8404c829cc218633761e0b3e93bfff7f4a86a973f4979b271c33b0d",
@@ -18022,11 +18022,11 @@
       "uploadedAt": "2026-11-30T09:23:50.203Z"
     },
     "audio/reading/the_shoah/timings.json": {
-      "sha256": "5b4d7bee57923f75354771efeeb56a7f4eb11075755937c61bda648255047741",
-      "md5": "d13778a896d048c471037e0609ea709e",
-      "bytes": 6005,
-      "mtimeMs": 1795880161102,
-      "uploadedAt": "2026-12-23T17:01:40.420Z"
+      "sha256": "6baf27af3d07d61b26cefceadc3a8553355ee9288a85aff45fcd323f9da65fe8",
+      "md5": "ac80350d116c7b76f0fa05bc36eabf6e",
+      "bytes": 5389,
+      "mtimeMs": 1798494165031,
+      "uploadedAt": "2026-12-28T21:48:59.936Z"
     },
     "audio/reading/the_shoah/r4.mp3": {
       "sha256": "e9270b3374de4f1ab300f20dad7afa25b201d34c5b3eb006df18318455f22d73",
@@ -179036,11 +179036,11 @@
       "uploadedAt": "2026-12-14T14:45:00.945Z"
     },
     "audio/lessons/interwar_ww2/l3_1940_survival_and_blitz_b5.mp3": {
-      "sha256": "044eccd5555a45ba74cc8765b698df8134ad792efc23acf09775f7537b27c107",
-      "md5": "f8ddc1f7d7ff08de150035292d164967",
-      "bytes": 164588,
-      "mtimeMs": 1797259309571,
-      "uploadedAt": "2026-12-14T14:45:01.096Z"
+      "sha256": "f720bb783a49916e609ed70d76a0a1141fe4834a5a560123519120de47551950",
+      "md5": "3d08e1ed7b95ccf049c27b625083f66f",
+      "bytes": 165069,
+      "mtimeMs": 1798500658210,
+      "uploadedAt": "2026-12-28T23:33:49.689Z"
     },
     "audio/lessons/interwar_ww2/l4_global_turning_points_prologue.mp3": {
       "sha256": "0640444375e67f1a9678ae2635afc4fb184d05865b82036f6b01bdcfd8f7b6ef",
@@ -179120,11 +179120,11 @@
       "uploadedAt": "2026-12-14T14:45:01.237Z"
     },
     "audio/lessons/interwar_ww2/l6_pacific_atomic_aftermath_b2.mp3": {
-      "sha256": "7f17651fd34dbe2ff5dd975b9973da891fcdd55af91962e08f1a0d4a9e8dd5cc",
-      "md5": "f3ee8cf0bbf1798cc1336f24844e669d",
-      "bytes": 165548,
-      "mtimeMs": 1797259290774,
-      "uploadedAt": "2026-12-14T14:45:01.230Z"
+      "sha256": "28cf59d61093b824e5af94983aa89240d4e03044fea15ec47e7e5bf90233cd77",
+      "md5": "b402473a60603c1319ff441fbc5ebb1f",
+      "bytes": 162189,
+      "mtimeMs": 1798500658469,
+      "uploadedAt": "2026-12-28T23:33:49.603Z"
     },
     "audio/lessons/interwar_ww2/l6_pacific_atomic_aftermath_b3.mp3": {
       "sha256": "c363be4e0e1d01a46ac292f21d07b64e00cef0a6f8bc30340445f1312d065139",
@@ -179134,11 +179134,11 @@
       "uploadedAt": "2026-12-14T14:45:01.243Z"
     },
     "audio/lessons/interwar_ww2/timings.json": {
-      "sha256": "85ad0c17906e0256b3499c65160509063f422e3989fb90059a68ef07593d0ba8",
-      "md5": "52f09e091b99a1d1ee651031ee26057a",
-      "bytes": 12711,
-      "mtimeMs": 1797415926345,
-      "uploadedAt": "2026-12-23T17:01:39.322Z"
+      "sha256": "15de8229a55a35fa8b4f06865d7ff91010692ad09cb03f9bf7b546e4831d426d",
+      "md5": "dfb5093d04a4223ba2c3e5f437dbdca8",
+      "bytes": 11765,
+      "mtimeMs": 1798500658651,
+      "uploadedAt": "2026-12-28T23:33:49.587Z"
     },
     "audio/lessons/interwar_ww2/l6_pacific_atomic_aftermath_prologue.mp3": {
       "sha256": "3acb364e6603c8e16764821a20d9a0bec9074dc800d822a97a2864a8bd9ce6f7",
@@ -179519,11 +179519,11 @@
       "uploadedAt": "2026-12-13T10:32:22.997Z"
     },
     "audio/lessons/medieval_world_connected/l1_baghdad_cairo_cordoba_b2.mp3": {
-      "sha256": "54d160c713f6565e56a8fd464725f1736b0cfa9770f9ecaef4ec0a12adfc3c1f",
-      "md5": "0f0c6cf8776af92e4ba05ec4f29d6633",
-      "bytes": 158924,
-      "mtimeMs": 1797157819693,
-      "uploadedAt": "2026-12-13T10:32:23.016Z"
+      "sha256": "434ccdc135f0817bd98d5fbc8e60bac4b79d5f9e3a3619645a4125a8d04e2767",
+      "md5": "c41594930ad3c17ba11bbf275c1c97ef",
+      "bytes": 172077,
+      "mtimeMs": 1798496325821,
+      "uploadedAt": "2026-12-28T22:19:03.134Z"
     },
     "audio/lessons/medieval_world_connected/l2_silk_roads_indian_ocean_b2.mp3": {
       "sha256": "66765628975010e0544da12b421f24bff1da9dfd3eb999157cc7a47daed7474a",
@@ -179568,11 +179568,11 @@
       "uploadedAt": "2026-12-13T10:32:22.981Z"
     },
     "audio/lessons/medieval_world_connected/l1_baghdad_cairo_cordoba_b3.mp3": {
-      "sha256": "7fd3747b0bd55df98e74774a71326ffc4dedc88f46dae43b4377ee75d63dea77",
-      "md5": "0dee3d84d2ceb7881be45cc94c347609",
-      "bytes": 156236,
-      "mtimeMs": 1797157820253,
-      "uploadedAt": "2026-12-13T10:32:23.039Z"
+      "sha256": "b18527fc84481ba8d66fbdec3b73c2269422733c70a6cfc89745e5e8297fd1c7",
+      "md5": "e3108ba439797b84a2e392a7f97fb4f6",
+      "bytes": 188877,
+      "mtimeMs": 1798496326145,
+      "uploadedAt": "2026-12-28T22:19:03.151Z"
     },
     "audio/lessons/medieval_world_connected/l3_first_crusade_1095_1099_b1.mp3": {
       "sha256": "ac04ca3ea0d6bbdfbefc2f08a6d3a7f3480c4d40a589db1a63bb89cec2ce5540",
@@ -179638,11 +179638,11 @@
       "uploadedAt": "2026-12-15T11:43:28.289Z"
     },
     "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_b2.mp3": {
-      "sha256": "d290d0e5ad882548cd0f2206ca8dc4ecfc22d09f17a63ef5750f40b36651f3c2",
-      "md5": "13a446332a7d6c8c390df7fafbe7b6b2",
-      "bytes": 177068,
-      "mtimeMs": 1797586528302,
-      "uploadedAt": "2026-12-18T09:36:09.194Z"
+      "sha256": "58d4fc94e1ecd974d7d01627f123e5587c37e4f35a9fbb4b22b840d91c9a2697",
+      "md5": "a3c8357886c33c1f5869640780655007",
+      "bytes": 185805,
+      "mtimeMs": 1798496326439,
+      "uploadedAt": "2026-12-28T22:19:03.165Z"
     },
     "audio/lessons/medieval_world_connected/l5_mansa_musa_mali_timbuktu_b1.mp3": {
       "sha256": "4003163c9d167b8a0fa6ebdad9ebcda8624287bbe10a4eb87f6832285d4a8f99",
@@ -179708,11 +179708,11 @@
       "uploadedAt": "2026-12-18T09:36:09.192Z"
     },
     "audio/lessons/medieval_world_connected/timings.json": {
-      "sha256": "ef8480349b155205d74bbb8136b42fcfb46b2e432819aa48e4c587b9b043dc06",
-      "md5": "38dbe18926cf1491f20607a3715325d9",
-      "bytes": 12085,
-      "mtimeMs": 1797614649149,
-      "uploadedAt": "2026-12-23T17:01:39.583Z"
+      "sha256": "58436444ba6ac0bf10cae19b3ac4f0294739b11d143bad079eb0c7ad09387ca4",
+      "md5": "8d427b84ad109ff03fc076e13fcdf001",
+      "bytes": 11240,
+      "mtimeMs": 1798496326710,
+      "uploadedAt": "2026-12-28T22:19:03.067Z"
     },
     "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_b3.mp3": {
       "sha256": "b4ea60dc114e3a16ec309c1ca20f3d5333adec5b780f37713d287c0d904a546b",
@@ -180016,11 +180016,11 @@
       "uploadedAt": "2026-12-12T23:36:59.727Z"
     },
     "audio/lessons/age_of_revolutions/l2_liberty_equality_or_terror_b1.mp3": {
-      "sha256": "51c9383e00d8f0d227afc0983709df8fd0cb8d49250e86d4c773fa0519bd0271",
-      "md5": "82bf6462e91172e95228776867887fd4",
-      "bytes": 155468,
-      "mtimeMs": 1797183252231,
-      "uploadedAt": "2026-12-13T17:36:34.465Z"
+      "sha256": "2c62f570bb8d2e36ff2bbed0273167d1c023ec349d397b842288f1c9d2038c6d",
+      "md5": "d110ad8ec1340e99b96405479ae9ca98",
+      "bytes": 210285,
+      "mtimeMs": 1798500739267,
+      "uploadedAt": "2026-12-28T23:33:49.593Z"
     },
     "audio/lessons/age_of_revolutions/l1_fall_of_old_regime_b5.mp3": {
       "sha256": "3944178b119d26092ffbeadc2c7b781709179be64674ae823cac38f3e3387c55",
@@ -180072,11 +180072,11 @@
       "uploadedAt": "2026-12-12T23:36:59.886Z"
     },
     "audio/lessons/age_of_revolutions/l2_liberty_equality_or_terror_b4.mp3": {
-      "sha256": "1e01ccfa27973edc1fcc93f6dfa0b2e8f87c110b886e3cc5341f54468767a5ba",
-      "md5": "1fb1b3a16cfaa10c6cbb72f2a82c1c8b",
-      "bytes": 176300,
-      "mtimeMs": 1797183252783,
-      "uploadedAt": "2026-12-13T17:36:34.485Z"
+      "sha256": "1c2612f54ed19f9db97c38c629e10a16697a565c2fad77f652c542956c9d09b5",
+      "md5": "e2bd0163cadae6a5f1d3b00f1800f104",
+      "bytes": 175629,
+      "mtimeMs": 1798500739554,
+      "uploadedAt": "2026-12-28T23:33:49.620Z"
     },
     "audio/lessons/age_of_revolutions/l3_napoleon_bonaparte_b2.mp3": {
       "sha256": "5cf570781337750fdf0550a36b3f11bea1f9b3cf60e297d65a53ee89391382d8",
@@ -180247,11 +180247,11 @@
       "uploadedAt": "2026-12-12T23:36:59.970Z"
     },
     "audio/lessons/age_of_revolutions/timings.json": {
-      "sha256": "4b0c1cfc075ca9af453bf7fad80249224968e35bbf40e6f467dd927e65b20ad8",
-      "md5": "68446441d6955260e14b43ce1fc74fbc",
-      "bytes": 13798,
-      "mtimeMs": 1797415921639,
-      "uploadedAt": "2026-12-23T17:01:38.989Z"
+      "sha256": "cdd7ffc6db814f0511b1e1951951dc558ea19fdfaf24f6be501214839ea3346b",
+      "md5": "a3a2ff399934288f0462793456b3205f",
+      "bytes": 12776,
+      "mtimeMs": 1798500739751,
+      "uploadedAt": "2026-12-28T23:33:49.628Z"
     },
     "audio/lessons/age_of_revolutions/l7_war_1918_and_equal_vote_b1.mp3": {
       "sha256": "621b272894c1a918f59a149df41f2156146e235a8b0e83980471fdb3bb51484f",
@@ -180394,11 +180394,11 @@
       "uploadedAt": "2026-12-12T21:46:42.062Z"
     },
     "audio/lessons/us_civil_rights/l3_sit_ins_freedom_rides_b3.mp3": {
-      "sha256": "aed4efffd1f32233e4ed4a82b8087ce9005cf179180f8af26b77b6334dd7bd6b",
-      "md5": "51d2c508d58c6549377a4e539e86c749",
-      "bytes": 160940,
-      "mtimeMs": 1797111959096,
-      "uploadedAt": "2026-12-12T21:46:42.192Z"
+      "sha256": "a229d7c9a23db01557141118fe0791e2b1b5bb020989bbef8dbc8da5c3494629",
+      "md5": "bc46df8940f02524968cbb3ba5c2419f",
+      "bytes": 178029,
+      "mtimeMs": 1798501427081,
+      "uploadedAt": "2026-12-28T23:43:59.876Z"
     },
     "audio/lessons/us_civil_rights/l3_sit_ins_freedom_rides_b4.mp3": {
       "sha256": "14cf3d2ece1e97cf2f0d879c99e0b287968ed2f0c746e9ebb6b26a3d7d88500d",
@@ -180576,11 +180576,11 @@
       "uploadedAt": "2026-12-12T22:30:43.746Z"
     },
     "audio/lessons/us_civil_rights/timings.json": {
-      "sha256": "bbfb18fa2f51e7cd2c31ce5df0a7a879deae7d1253fa706c3611a6c27462d5e3",
-      "md5": "d651cc0a15ce3873bef8e829986ff1f1",
-      "bytes": 14307,
-      "mtimeMs": 1797415929311,
-      "uploadedAt": "2026-12-23T17:01:39.712Z"
+      "sha256": "74d8529c0d85d2232b9f6e49a3a971277d628762221ab2a99580ee5bdab6a025",
+      "md5": "4a30de705af19f2c4ca83c3a3d931411",
+      "bytes": 13240,
+      "mtimeMs": 1798501427223,
+      "uploadedAt": "2026-12-28T23:43:59.848Z"
     },
     "audio/lessons/us_civil_rights/l7_global_protest_bristol_mexico_b3.mp3": {
       "sha256": "a2abe17898cf33e0185bc5cdec61053849c5b19aab20966d449e322be2d2307b",

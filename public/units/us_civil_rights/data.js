@@ -1851,30 +1851,31 @@ window.UNIT_DATA = {
             "Lynching",
             "White Citizens’ Councils"
           ],
-          "model_answer": "Comparing Jim Crow reality with the 1954 Brown v. Board ruling reveals how wide the gap remained between law in Washington and daily life in the South. Thurgood Marshall and the NAACP won a historic Supreme Court decision ending school segregation on paper across seventeen states, yet local White Citizens’ Councils quickly fought back by sacking Black workers, blocking loans, and evicting families who challenged white rule.\n\nThe August 1955 murder of fourteen-year-old Emmett Till in Money, Mississippi exposed that deadly gap unmistakably. When local white jurors acquitted Roy Bryant and J. W. Milam, Black families saw clearly that federal court words could not keep children safe from unchecked racist violence. That shock ignited mass anger, proving the movement needed brave grassroots protest alongside lawsuits.",
+          "model_answer": "Primary clues from 1954–1955 show court wins failed because white officials still controlled votes, jobs, and juries. After Thurgood Marshall won Brown v. Board in May 1954, Brown II allowed stalling “with all deliberate speed” while White Citizens’ Councils sacked Black workers. Emmett Till’s August 1955 murder proved legal rights could not stop terror: Mamie Till-Mobley’s open-casket funeral shocked America, yet an all-white Mississippi jury freed his killers in sixty-seven minutes. Therefore, organised protest became essential.",
           "mins": 15,
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Segregation stayed strong across seventeen Southern states because white officials controlled voting rules and courts. Jim Crow laws separated schools and buses, while reading tests and poll taxes stopped most Black citizens from voting or sitting on juries. In August 1955, the murder of fourteen-year-old Emmett Till sparked deep anger across America. His mother insisted on an open-casket funeral in Chicago so people saw the truth, yet an all-white jury freed his killers in sixty-seven minutes.",
+              "text": "Segregation laws, delayed school rulings, and Emmett Till’s 1955 murder showed courts could not protect Black Americans alone. An all-white Mississippi jury freed Till’s killers in sixty-seven minutes, proving white control blocked fair justice.",
               "verdict": "Identifies the main causes and turning points in plain English across two clear paragraphs."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "Segregation stayed firmly locked across seventeen Southern states because white officials controlled both the vote and the courts. Jim Crow laws separated schools and public life, while rigged reading tests and poll taxes blocked Black citizens from voting or serving on juries. Even after Thurgood Marshall won Brown v. Board in May 1954, local councils found ways to delay change. Yet those broken promises combined with Emmett Till’s murder in August 1955 to spark widespread anger. When Mamie Till-Mobley insisted on an open-casket funeral in Chicago, thousands saw the reality of racial terror, only for an all-white Mississippi jury to free his killers. Therefore, more people turned to organised protest.",
+              "text": "Clues from 1954–1955 reveal court rulings lacked enforcement against white Southern power. Even after Brown v. Board in 1954, Brown II allowed delays and poll taxes kept Black citizens off juries. When Mamie Till-Mobley held an open-casket funeral for murdered fourteen-year-old Emmett Till in 1955, an all-white jury freed his killers, pushing people toward organised protest.",
               "verdict": "Supports each explanation with dated examples, named campaigners, and clear links back to the enquiry."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Segregation stayed firmly locked across seventeen Southern states because white officials controlled both the vote and the courts. State Jim Crow laws separated schools and public life, while rigged reading tests and poll taxes stopped Black citizens from voting or serving on juries. Even after Thurgood Marshall won Brown v. Board in May 1954, the Supreme Court’s 1955 Brown II order allowed delays \"with all deliberate speed\", while White Citizens’ Councils sacked Black workers and 101 politicians signed the Southern Manifesto. Therefore, legal rulings alone could not break segregation. Yet those broken promises combined with the murder of fourteen-year-old Emmett Till in August 1955 to spark widespread anger. When Till’s mother Mamie Till-Mobley insisted on an open-casket funeral in Chicago, thousands saw racial terror, only for an all-white Mississippi jury to free his killers in sixty-seven minutes. As a result, a new generation realised only organised public action could break Jim Crow.",
+              "text": "Primary clues from 1954–1955 show court wins failed because white officials still controlled votes, jobs, and juries. After Thurgood Marshall won Brown v. Board in May 1954, Brown II allowed stalling “with all deliberate speed” while White Citizens’ Councils sacked Black workers. Emmett Till’s August 1955 murder proved legal rights could not stop terror: Mamie Till-Mobley’s open-casket funeral shocked America, yet an all-white Mississippi jury freed his killers in sixty-seven minutes. Therefore, organised protest became essential.",
               "verdict": "Weaves precise facts, human stories, and balanced judgement seamlessly into a strong Year 9 argument."
             }
           },
           "inWorkbook": false,
-          "disciplinary_focus": "evidence"
+          "disciplinary_focus": "evidence",
+          "model": "Primary clues from 1954–1955 show court wins failed because white officials still controlled votes, jobs, and juries. After Thurgood Marshall won Brown v. Board in May 1954, Brown II allowed stalling “with all deliberate speed” while White Citizens’ Councils sacked Black workers. Emmett Till’s August 1955 murder proved legal rights could not stop terror: Mamie Till-Mobley’s open-casket funeral shocked America, yet an all-white Mississippi jury freed his killers in sixty-seven minutes. Therefore, organised protest became essential."
         }
       ],
       "workbook_stages": [
@@ -3003,7 +3004,7 @@ window.UNIT_DATA = {
               "label": "Bus 2857",
               "image": "/images/us_civil_rights/museum_02_montgomery_bus_2857_henry_ford.jpg",
               "image_alt": "Preserved yellow, green, and white Montgomery City Lines Cleveland Avenue Bus 2857 displayed inside the Henry Ford Museum",
-              "caption": "Preserved Montgomery Bus 2857 (Henry Ford Museum, Wikimedia Commons): Restored to its 1955 Cleveland Avenue livery, the bus became a national museum symbol of the 381-day Montgomery Bus Boycott."
+              "caption": "Preserved Montgomery Bus 2857 (Henry Ford Museum; photo: ajay_suresh, CC BY 2.0): Restored to its 1955 Cleveland Avenue livery, the bus became a national museum symbol of the 381-day Montgomery Bus Boycott."
             }
           ]
         },
@@ -3347,30 +3348,31 @@ window.UNIT_DATA = {
             "National Guard",
             "101st Airborne"
           ],
-          "model_answer": "The myth that Rosa Parks simply felt tired and acted on a sudden whim erases years of careful organising. In truth, Parks was a trained NAACP worker whose arrest on 1 December 1955 triggered rapid collective action: Jo Ann Robinson helped launch the boycott overnight, roughly 90 per cent of Black riders stayed off Montgomery buses, carpools sustained commuters, and the MIA backed the Browder v. Gayle court victory.\n\nLikewise, President Eisenhower did not send the 101st Airborne into Little Rock in September 1957 out of early enthusiasm for racial equality. He stepped in only when Governor Orval Faubus used the National Guard and angry mobs to defy federal court orders directly. Even with soldiers outside, Ernest Green and his classmates endured spitting, kicking, and bullying daily inside Central High.\n\nCorrecting both myths matters because real progress came from disciplined grassroots organisation and extraordinary teenage courage forcing a reluctant federal government to enforce its own law.",
+          "model_answer": "On the one hand, the claim that Rosa Parks acted alone on a whim completely erases months of organised Black leadership. Parks was a trained NAACP branch worker who had studied non-violent protest, and Black women in Montgomery had prepared a bus boycott for months. That very night, Jo Ann Robinson and the Women’s Political Council copied 52,000 leaflets, launching a 381-day boycott powered by Martin Luther King Jr.’s 300-car share network until Browder v. Gayle ended bus segregation in November 1956.\n\nOn the other hand, President Eisenhower did send 1,000 paratroopers of the 101st Airborne to escort the Little Rock Nine into Central High in September 1957. Crucially, however, he acted out of duty to federal law rather than warm support for civil rights. Disliking racial disputes, he stepped in only after Governor Orval Faubus blocked court orders, mobs beat Black reporters, and television handed Soviet media easy propaganda.\n\nOverall, I strongly disagree with the popular myth. Planned grassroots organisation drove Montgomery, while televised defiance forced a cautious president to uphold federal courts in Little Rock.",
           "mins": 15,
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "The Montgomery Bus Boycott stopped Black riders using buses until courts ended bus segregation. In Little Rock in 1957, mobs blocked nine Black teenagers from school, forcing President Eisenhower to send troops to protect them.",
+              "text": "On the one hand, Rosa Parks was already a trained NAACP worker, and women planned the boycott before 1 December 1955, while President Eisenhower disliked stepping into racial fights. On the other hand, Eisenhower did send 1,000 soldiers to Little Rock in 1957 once mobs threatened federal court orders. Overall, I disagree with the myth because organised protest and court defiance forced Washington to act.",
               "verdict": "Identifies both campaigns and federal intervention simply in one clear paragraph."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "After Rosa Parks’s arrest in December 1955, Black residents kept buses empty for 381 days until the Supreme Court backed Browder v. Gayle in November 1956. In September 1957, when Governor Orval Faubus blocked the Little Rock Nine from Central High and mobs attacked reporters, President Eisenhower sent paratroopers to enforce federal law.",
+              "text": "On the one hand, the popular myth ignores careful Black organising in Montgomery. Rosa Parks was a trained NAACP branch worker, not a tired shopper acting on a whim, and Jo Ann Robinson’s Women’s Political Council printed 52,000 leaflets that very night. Martin Luther King Jr.’s carpools kept 90 per cent of Black riders off buses for 381 days until the Supreme Court backed Browder v. Gayle.\n\nOn the other hand, Eisenhower did eventually protect the Little Rock Nine in September 1957. Yet he acted reluctantly—only sending the 101st Airborne after Governor Orval Faubus’s defiance and TV scenes of screaming mobs threatened federal court authority. Overall, I strongly disagree: disciplined grassroots action and constitutional crisis forced reluctant federal intervention.",
               "verdict": "Supports the explanation with key dates, named events, and clear links to federal action."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Both campaigns forced Washington to act because local white defiance could no longer be hidden from courts or television. After Rosa Parks’s arrest on 1 December 1955, Jo Ann Robinson’s flyers and Martin Luther King Jr.’s carpools kept 40,000 Black riders off Montgomery buses for 381 days, pushing the Supreme Court to outlaw bus segregation in Browder v. Gayle. In September 1957, when Governor Orval Faubus blocked the Little Rock Nine and mobs shamed America abroad, Eisenhower sent 1,000 paratroopers to enforce federal law. Therefore, sustained protest turned local crises into federal action.",
+              "text": "On the one hand, the claim that Rosa Parks acted alone on a whim completely erases months of organised Black leadership. Parks was a trained NAACP branch worker who had studied non-violent protest, and Black women in Montgomery had prepared a bus boycott for months. That very night, Jo Ann Robinson and the Women’s Political Council copied 52,000 leaflets, launching a 381-day boycott powered by Martin Luther King Jr.’s 300-car share network until Browder v. Gayle ended bus segregation in November 1956.\n\nOn the other hand, President Eisenhower did send 1,000 paratroopers of the 101st Airborne to escort the Little Rock Nine into Central High in September 1957. Crucially, however, he acted out of duty to federal law rather than warm support for civil rights. Disliking racial disputes, he stepped in only after Governor Orval Faubus blocked court orders, mobs beat Black reporters, and television handed Soviet media easy propaganda.\n\nOverall, I strongly disagree with the popular myth. Planned grassroots organisation drove Montgomery, while televised defiance forced a cautious president to uphold federal courts in Little Rock.",
               "verdict": "Concise, high-impact Year 9 analytical paragraph tying local economic and media pressure directly to federal enforcement."
             }
           },
           "inWorkbook": false,
-          "disciplinary_focus": "interpretations"
+          "disciplinary_focus": "interpretations",
+          "model": "On the one hand, the claim that Rosa Parks acted alone on a whim completely erases months of organised Black leadership. Parks was a trained NAACP branch worker who had studied non-violent protest, and Black women in Montgomery had prepared a bus boycott for months. That very night, Jo Ann Robinson and the Women’s Political Council copied 52,000 leaflets, launching a 381-day boycott powered by Martin Luther King Jr.’s 300-car share network until Browder v. Gayle ended bus segregation in November 1956.\n\nOn the other hand, President Eisenhower did send 1,000 paratroopers of the 101st Airborne to escort the Little Rock Nine into Central High in September 1957. Crucially, however, he acted out of duty to federal law rather than warm support for civil rights. Disliking racial disputes, he stepped in only after Governor Orval Faubus blocked court orders, mobs beat Black reporters, and television handed Soviet media easy propaganda.\n\nOverall, I strongly disagree with the popular myth. Planned grassroots organisation drove Montgomery, while televised defiance forced a cautious president to uphold federal courts in Little Rock."
         }
       ],
       "workbook_stages": [
@@ -4498,7 +4500,7 @@ window.UNIT_DATA = {
               "label": "Diane Nash",
               "image": "/images/us_civil_rights/ki_diane_nash_1960.jpg",
               "image_alt": "April 1960 black-and-white photograph of student civil rights organiser Diane Nash reviewing a sheet of paper alongside a fellow Nashville activist",
-              "caption": "Diane Nash in Nashville (April 1960, Wikimedia Commons): A leading founder of SNCC, Nash helped coordinate the disciplined Nashville sit-ins and stepped in to keep the 1961 Freedom Rides moving after the Anniston firebombing."
+              "caption": "Diane Nash in Nashville (April 1960): A leading founder of SNCC, Nash helped coordinate the disciplined Nashville sit-ins and stepped in to keep the 1961 Freedom Rides moving after the Anniston firebombing."
             }
           ]
         },
@@ -4508,9 +4510,9 @@ window.UNIT_DATA = {
           "title": "The Freedom Rides & Anniston Firebombing (May 1961)",
           "theme_heading": "The Freedom Rides & Anniston Firebombing (May 1961)",
           "heading": "The Freedom Rides & Anniston Firebombing (May 1961)",
-          "text": "<p><span class=\"para-ref\">[3.3]</span> In late 1960, the Supreme Court banned segregation in bus depots serving cross-state routes, yet Southern towns ignored the order. In May 1961, <strong>CORE</strong> chief James Farmer sent thirteen Black and white <strong>Freedom Riders</strong> south from Washington D.C. to test terminals.</p>\n<p>On Mother’s Day, 14 May 1961, a Ku Klux Klan mob stopped the Greyhound bus near Anniston, Alabama. Attackers slashed its tyres and hurled a firebomb through a window. As riders stumbled out choking on smoke, mobs beat them while Birmingham police stood back.</p>",
-          "content": "<p><span class=\"para-ref\">[3.3]</span> In late 1960, the Supreme Court banned segregation in bus depots serving cross-state routes, yet Southern towns ignored the order. In May 1961, <strong>CORE</strong> chief James Farmer sent thirteen Black and white <strong>Freedom Riders</strong> south from Washington D.C. to test terminals.</p>\n<p>On Mother’s Day, 14 May 1961, a Ku Klux Klan mob stopped the Greyhound bus near Anniston, Alabama. Attackers slashed its tyres and hurled a firebomb through a window. As riders stumbled out choking on smoke, mobs beat them while Birmingham police stood back.</p>",
-          "body": "<p><span class=\"para-ref\">[3.3]</span> In late 1960, the Supreme Court banned segregation in bus depots serving cross-state routes, yet Southern towns ignored the order. In May 1961, <strong>CORE</strong> chief James Farmer sent thirteen Black and white <strong>Freedom Riders</strong> south from Washington D.C. to test terminals.</p>\n<p>On Mother’s Day, 14 May 1961, a Ku Klux Klan mob stopped the Greyhound bus near Anniston, Alabama. Attackers slashed its tyres and hurled a firebomb through a window. As riders stumbled out choking on smoke, mobs beat them while Birmingham police stood back.</p>",
+          "text": "<p><span class=\"para-ref\">[3.3]</span> In late 1960, the Supreme Court banned segregation in bus depots serving cross-state routes, yet Southern towns ignored the order. In May 1961, <strong>CORE</strong> chief James Farmer sent thirteen Black and white <strong>Freedom Riders</strong> south from Washington D.C. to test terminals.</p>\n<p>On Mother’s Day, 14 May 1961, a Ku Klux Klan mob stopped the Greyhound bus near Anniston, Alabama. Attackers slashed its tyres and hurled a firebomb through a window. As riders stumbled out choking on smoke, mobs beat them, and hours later Birmingham police stood back while a second bus was attacked.</p>",
+          "content": "<p><span class=\"para-ref\">[3.3]</span> In late 1960, the Supreme Court banned segregation in bus depots serving cross-state routes, yet Southern towns ignored the order. In May 1961, <strong>CORE</strong> chief James Farmer sent thirteen Black and white <strong>Freedom Riders</strong> south from Washington D.C. to test terminals.</p>\n<p>On Mother’s Day, 14 May 1961, a Ku Klux Klan mob stopped the Greyhound bus near Anniston, Alabama. Attackers slashed its tyres and hurled a firebomb through a window. As riders stumbled out choking on smoke, mobs beat them, and hours later Birmingham police stood back while a second bus was attacked.</p>",
+          "body": "<p><span class=\"para-ref\">[3.3]</span> In late 1960, the Supreme Court banned segregation in bus depots serving cross-state routes, yet Southern towns ignored the order. In May 1961, <strong>CORE</strong> chief James Farmer sent thirteen Black and white <strong>Freedom Riders</strong> south from Washington D.C. to test terminals.</p>\n<p>On Mother’s Day, 14 May 1961, a Ku Klux Klan mob stopped the Greyhound bus near Anniston, Alabama. Attackers slashed its tyres and hurled a firebomb through a window. As riders stumbled out choking on smoke, mobs beat them, and hours later Birmingham police stood back while a second bus was attacked.</p>",
           "sources": [
             {
               "id": "l3_sit_ins_freedom_rides_source_c",
@@ -4640,7 +4642,7 @@ window.UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Why did SNCC and CORE students move Washington faster in 18 months than courtrooms alone had managed since 1954?",
-            "prose_hash": "5f625829229f"
+            "prose_hash": "d1d0bf2bd404"
           }
         }
       ],
@@ -4822,30 +4824,31 @@ window.UNIT_DATA = {
             "Freedom Rides",
             "ICC Ruling"
           ],
-          "model_answer": "Accounts from early 1960 reveal how students shifted civil rights protest into a faster, local movement. Dressed neatly to sit at Woolworth’s whites-only lunch counter on 1 February 1960, the Greensboro Four sparked disciplined sit-ins across the South. When older ministers sought to control them as a youth wing, Ella Baker guided students into founding SNCC independently so local young activists kept control over their own strategies.\n\nEvidence from the 1961 Freedom Rides shows how fiercely that courage forced Washington’s hand. After mobs firebombed CORE’s bus in Anniston, pro-ban officials hoped violence would stop the campaign. Instead, Nashville leader Diane Nash sent fresh SNCC riders to fill jails including Parchman Farm until Robert Kennedy pushed the Interstate Commerce Commission into its September 1961 ruling enforcing desegregated buses and depots.",
+          "model_answer": "Primary accounts show young activists accelerated desegregation by forcing immediate confrontations. Starting on 1 February 1960 at Greensboro’s Woolworth’s counter, sit-ins drew 50,000 demonstrators across 55 cities while Ella Baker helped students launch SNCC. During the May 1961 Freedom Rides, when Klan mobs firebombed a bus outside Anniston, Diane Nash sent fresh SNCC volunteers into Alabama and over three hundred chose “Jail, No Bail” inside Parchman Farm. Faced with headlines and Cold War shame, Robert Kennedy secured a ban on segregated bus stations in September 1961.",
           "mins": 15,
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "The youth protest wave began on 1 February 1960 when four Black freshmen sat calmly at Woolworth’s whites-only lunch counter in Greensboro, North Carolina. Within weeks, sit-ins spread to 50,000 demonstrators across 55 cities. This grassroots courage escalated into a federal showdown during the May 1961 Freedom Rides. CORE sent Black and white riders south from Washington to test bus terminals, only for a Klan mob to firebomb their bus outside Anniston while Birmingham police vanished for fifteen minutes.",
+              "text": "Young activists sped up desegregation by taking bold, peaceful action that made headlines. From the 1960 Greensboro sit-ins to the 1961 Freedom Rides, students endured attacks and prison until Washington banned segregated bus stations.",
               "verdict": "Identifies the main causes and turning points in plain English across two clear paragraphs."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "The youth protest wave began on 1 February 1960 when four Black freshmen sat calmly at Woolworth’s whites-only lunch counter in Greensboro, North Carolina. Within weeks, sit-ins spread to 50,000 demonstrators across 55 cities. In Nashville, Diane Nash trained students to endure abuse until shops integrated, while veteran organiser Ella Baker helped students found SNCC in April 1960 to lead their own campaigns. This grassroots courage escalated into a federal showdown during the May 1961 Freedom Rides. CORE sent Black and white riders south from Washington to test bus terminals, only for a Klan mob to firebomb their bus outside Anniston while Birmingham police vanished for fifteen minutes. Instead of retreating, Diane Nash sent fresh SNCC volunteers into Alabama so violence would not win.",
+              "text": "Accounts show youth activism transformed the pace of change. After four freshmen sat at a Greensboro lunch counter in February 1960, 50,000 students joined sit-ins and Ella Baker helped found SNCC. When mobs firebombed CORE’s 1961 Freedom Ride bus, Diane Nash sent fresh volunteers and chose “Jail, No Bail”, pressuring Robert Kennedy to end segregated bus terminals.",
               "verdict": "Supports each explanation with dated examples, named campaigners, and clear links back to the enquiry."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "The youth protest wave began on 1 February 1960 when four Black freshmen sat calmly at Woolworth’s whites-only lunch counter in Greensboro, North Carolina. Within weeks, sit-ins spread to 50,000 demonstrators across 55 cities. In Nashville, Diane Nash trained students to endure abuse until shops integrated, while veteran organiser Ella Baker helped students found SNCC in April 1960 to lead their own campaigns. This grassroots courage escalated into a federal showdown during the May 1961 Freedom Rides. CORE sent Black and white riders south from Washington to test bus terminals, only for a Klan mob to firebomb their bus outside Anniston while Birmingham police vanished for fifteen minutes. Instead of retreating, Diane Nash sent fresh SNCC volunteers into Alabama so violence would not win. Finally, over three hundred young riders chose \"Jail, No Bail\" inside Mississippi’s harsh Parchman Farm prison rather than pay fines. Faced with daily headlines and Cold War embarrassment, Attorney General Robert Kennedy pushed the Interstate Commerce Commission to issue a strict ban on segregated bus stations in September 1961, transforming the pace of civil rights reform.",
+              "text": "Primary accounts show young activists accelerated desegregation by forcing immediate confrontations. Starting on 1 February 1960 at Greensboro’s Woolworth’s counter, sit-ins drew 50,000 demonstrators across 55 cities while Ella Baker helped students launch SNCC. During the May 1961 Freedom Rides, when Klan mobs firebombed a bus outside Anniston, Diane Nash sent fresh SNCC volunteers into Alabama and over three hundred chose “Jail, No Bail” inside Parchman Farm. Faced with headlines and Cold War shame, Robert Kennedy secured a ban on segregated bus stations in September 1961.",
               "verdict": "Weaves precise facts, human stories, and balanced judgement seamlessly into a strong Year 9 argument."
             }
           },
           "inWorkbook": false,
-          "disciplinary_focus": "evidence"
+          "disciplinary_focus": "evidence",
+          "model": "Primary accounts show young activists accelerated desegregation by forcing immediate confrontations. Starting on 1 February 1960 at Greensboro’s Woolworth’s counter, sit-ins drew 50,000 demonstrators across 55 cities while Ella Baker helped students launch SNCC. During the May 1961 Freedom Rides, when Klan mobs firebombed a bus outside Anniston, Diane Nash sent fresh SNCC volunteers into Alabama and over three hundred chose “Jail, No Bail” inside Parchman Farm. Faced with headlines and Cold War shame, Robert Kennedy secured a ban on segregated bus stations in September 1961."
         }
       ],
       "workbook_stages": [
@@ -4889,7 +4892,7 @@ window.UNIT_DATA = {
           "heading": "Why did CORE send interracial Freedom Riders to test Southern bus terminals?",
           "focusClue": "Why did CORE send interracial Freedom Riders to test Southern bus terminals?",
           "focus_clue": "Why did CORE send interracial Freedom Riders to test Southern bus terminals?",
-          "prose_hash": "d16373be81"
+          "prose_hash": "e9182d9500"
         },
         {
           "step": 4,
@@ -4955,7 +4958,7 @@ window.UNIT_DATA = {
             "connective": "Next spring",
             "question": "Why did CORE send interracial Freedom Riders to test Southern bus terminals?",
             "para_ref": "[3.3]",
-            "prose_hash": "d16373be81"
+            "prose_hash": "e9182d9500"
           },
           {
             "step": 4,
@@ -5917,7 +5920,7 @@ window.UNIT_DATA = {
           },
           "image": "/images/us_civil_rights/ki_fred_shuttlesworth.jpg",
           "image_alt": "Close-up portrait photograph of Birmingham civil rights leader Reverend Fred Shuttlesworth wearing glasses and a dark bow tie",
-          "caption": "Reverend Fred Shuttlesworth (Wikimedia Commons): Co-founder of the Alabama Christian Movement for Human Rights, Shuttlesworth survived Klan bombings and invited Dr King and the SCLC to Birmingham in 1963 to confront Eugene \"Bull\" Connor."
+          "caption": "Reverend Fred Shuttlesworth (Photo: Kingkongphoto & celebrity-photos.com, CC BY-SA 2.0): Co-founder of the Alabama Christian Movement for Human Rights, Shuttlesworth survived Klan bombings and invited Dr King and the SCLC to Birmingham in 1963 to confront Eugene \"Bull\" Connor."
         },
         {
           "act": 2,
@@ -6307,11 +6310,12 @@ window.UNIT_DATA = {
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "The Birmingham campaign forced the White House to act because television exposed brutal state violence against peaceful children. When adult arrests slowed during Project C, James Bevel and Fred Shuttlesworth mobilised schoolchildren in May 1963. Bull Connor’s decision to unleash police dogs and fire hoses on pupils shocked national viewers, forcing Birmingham shops to integrate and pushing President Kennedy to introduce a sweeping Civil Rights Bill on 11 June. Therefore, moral outrage moved Washington. To keep Congress from burying that bill, 250,000 Black and white demonstrators rallied peacefully at the Lincoln Memorial on 28 August 1963 behind King’s \"I Have a Dream\" speech. Although a Klan bomb killed four girls in Birmingham and Kennedy was murdered in November, President Lyndon Johnson used national grief and Senate skill to defeat an 83-day Southern filibuster, signing the Civil Rights Act on 2 July 1964. As a result, mass protest finally became federal law.",
+              "text": "The Birmingham campaign forced the White House to act because television exposed brutal state violence against peaceful children. When adult arrests slowed during Project C, James Bevel and Fred Shuttlesworth mobilised schoolchildren in May 1963. Bull Connor’s decision to unleash police dogs and fire hoses on pupils shocked national viewers, forcing Birmingham shops to integrate and pushing President Kennedy to introduce a sweeping Civil Rights Bill on 11 June. Therefore, moral outrage moved Washington.\n\nTo keep Congress from burying that bill, 250,000 Black and white demonstrators rallied peacefully at the Lincoln Memorial on 28 August 1963 behind King’s \"I Have a Dream\" speech. Although a Klan bomb killed four girls in Birmingham and Kennedy was murdered in November, President Lyndon Johnson used national grief and Senate skill to defeat an 83-day Southern filibuster, signing the Civil Rights Act on 2 July 1964. As a result, mass protest finally became federal law.",
               "verdict": "Weaves precise facts, human stories, and balanced judgement seamlessly into a strong Year 9 argument."
             }
           },
-          "inWorkbook": false
+          "inWorkbook": false,
+          "model": "The Birmingham campaign forced the White House to act because television exposed brutal state violence against peaceful children. When adult arrests slowed during Project C, James Bevel and Fred Shuttlesworth mobilised schoolchildren in May 1963. Bull Connor’s decision to unleash police dogs and fire hoses on pupils shocked national viewers, forcing Birmingham shops to integrate and pushing President Kennedy to introduce a sweeping Civil Rights Bill on 11 June. Therefore, moral outrage moved Washington.\n\nTo keep Congress from burying that bill, 250,000 Black and white demonstrators rallied peacefully at the Lincoln Memorial on 28 August 1963 behind King’s \"I Have a Dream\" speech. Although a Klan bomb killed four girls in Birmingham and Kennedy was murdered in November, President Lyndon Johnson used national grief and Senate skill to defeat an 83-day Southern filibuster, signing the Civil Rights Act on 2 July 1964. As a result, mass protest finally became federal law."
         }
       ],
       "workbook_stages": [
@@ -7757,30 +7761,31 @@ window.UNIT_DATA = {
             "Voting Rights Act",
             "Poll Tax"
           ],
-          "model_answer": "Comparing federal law with Southern streets in 1964 reveals stark continuity beneath headline change. The July 1964 Civil Rights Act ended legal bans in cafes and parks, yet local white officials still blocked Black citizens from voting registries—leaving only about 6.7 per cent of Black adults registered in Mississippi and roughly two per cent in Dallas County, Alabama under Sheriff Jim Clark.\n\nCampaigns on the ground finally turned law into real ballots in 1965. Bob Moses’s 1964 Freedom Summer and Fannie Lou Hamer’s testimony spotlighted violent voter intimidation, while Sheriff Clark’s brutal Bloody Sunday attack on Edmund Pettus Bridge (7 March 1965) shocked viewers worldwide. Hundreds of clergy and citizens flew to Selma, forcing Washington to pass the 1965 Voting Rights Act—producing lasting change where earlier laws had stalled.",
+          "model_answer": "Between 1964 and 1965, every legal step faced fierce local resistance. In Mississippi, rigged literacy tests and Klan violence kept only 6.7 per cent of Black adults registered, murdering three Freedom Summer workers and beating Fannie Lou Hamer even as the 1964 Act passed. Selma’s Bloody Sunday on 7 March 1965 broke that deadlock: TV scenes of troopers clubbing 600 peaceful marchers on Edmund Pettus Bridge forced President Johnson to pass the August 1965 Voting Rights Act, registering 250,000 Black voters within months.",
           "mins": 15,
           "model_tiers": {
             "tier_building": {
               "title": "Building",
               "level": "Partial Understanding",
-              "text": "Winning the vote was harder because white Southern politicians knew Black voters could vote them out of power. In Mississippi in 1964, rigged literacy tests and Klan violence stopped most Black adults from registering. Then on Bloody Sunday in March 1965, television showed police beating peaceful marchers in Selma. That outrage pushed President Johnson to pass the Voting Rights Act in August 1965.",
+              "text": "Legal wins grew stronger between 1964 and 1965, yet white Southern resistance stayed violent. Murdered Freedom Summer workers and Selma’s Bloody Sunday forced President Johnson to pass the 1965 Voting Rights Act.",
               "verdict": "Identifies the main causes and turning points in plain English across two clear paragraphs."
             },
             "tier_developing": {
               "title": "Developing",
               "level": "Clear Understanding",
-              "text": "Winning the vote proved harder than the 1964 Civil Rights Act because white Southern leaders feared Black ballots would remove racist sheriffs and politicians. In 1964 Mississippi, only 6.7 per cent of Black adults were registered because clerks rigged literacy tests and Klan groups used violence, murdering three Freedom Summer workers and beating Fannie Lou Hamer. Selma’s Bloody Sunday on 7 March 1965 changed everything. When television showed Alabama troopers attacking 600 peaceful marchers on Edmund Pettus Bridge, public anger forced President Johnson to back the Voting Rights Act, signed on 6 August 1965, banning literacy tests across the South.",
+              "text": "Even after the 1964 Civil Rights Act, literacy tests and Klan terror kept only 6.7 per cent of Black adults registered in Mississippi, where three Freedom Summer workers were murdered. Televised attacks on 600 marchers during Selma’s Bloody Sunday in March 1965 finally shattered resistance, pushing Johnson to sign the Voting Rights Act banning literacy tests.",
               "verdict": "Supports each explanation with dated examples, named campaigners, and clear links back to the enquiry."
             },
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "Winning the vote proved far harder than passing the 1964 Civil Rights Act because white Southern leaders knew Black ballots would remove racist sheriffs, juries, and politicians from office. In 1964 Mississippi, only 6.7 per cent of Black adults were registered because clerks rigged literacy tests, printed applicants’ names to get them fired, and used Klan terror—murdering three Freedom Summer workers and beating Fannie Lou Hamer in jail. Therefore, white resistance over voting was fierce. It took the horror of Selma’s Bloody Sunday on 7 March 1965 to shatter Southern resistance in Congress. When television showed Alabama troopers clubbing and gassing 600 peaceful marchers on Edmund Pettus Bridge, public outrage forced President Lyndon Johnson to adopt \"We Shall Overcome\" on 15 March and guard 25,000 marchers along Highway 80. As a result, Congress passed the Voting Rights Act on 6 August 1965, registering 250,000 new Black voters within months.",
+              "text": "Between 1964 and 1965, every legal step faced fierce local resistance. In Mississippi, rigged literacy tests and Klan violence kept only 6.7 per cent of Black adults registered, murdering three Freedom Summer workers and beating Fannie Lou Hamer even as the 1964 Act passed. Selma’s Bloody Sunday on 7 March 1965 broke that deadlock: TV scenes of troopers clubbing 600 peaceful marchers on Edmund Pettus Bridge forced President Johnson to pass the August 1965 Voting Rights Act, registering 250,000 Black voters within months.",
               "verdict": "Weaves precise facts, human stories, and balanced judgement seamlessly into a strong Year 9 argument."
             }
           },
           "inWorkbook": false,
-          "disciplinary_focus": "change_continuity"
+          "disciplinary_focus": "change_continuity",
+          "model": "Between 1964 and 1965, every legal step faced fierce local resistance. In Mississippi, rigged literacy tests and Klan violence kept only 6.7 per cent of Black adults registered, murdering three Freedom Summer workers and beating Fannie Lou Hamer even as the 1964 Act passed. Selma’s Bloody Sunday on 7 March 1965 broke that deadlock: TV scenes of troopers clubbing 600 peaceful marchers on Edmund Pettus Bridge forced President Johnson to pass the August 1965 Voting Rights Act, registering 250,000 Black voters within months."
         }
       ],
       "workbook_stages": [
@@ -9256,11 +9261,12 @@ window.UNIT_DATA = {
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "There is strong evidence that northern poverty and de facto segregation drove the shift away from non-violence after 1965. Unlike Southern lunch counters, northern slums in Watts, Chicago, and Detroit had no written segregation signs—yet banks denied mortgages, schools were starved of cash, and rough policing sparked riots across over 150 cities. Because the 1964 and 1965 Acts did not solve jobs or housing, the 1968 Kerner Commission concluded that white racism had left America as \"two societies, one black, one white\". On the other hand, Malcolm X, Stokely Carmichael, and the Black Panthers actively gave frustrated young people a new alternative to King’s patience. Malcolm X’s 1964 \"Ballot or the Bullet\" urged Black pride and self-defence before his 1965 murder; Carmichael launched \"Black Power\" after James Meredith was shot in 1966; and the Panthers paired armed police patrols with free school breakfasts. Even King pivoted toward Memphis strikers before his assassination in April 1968. Overall, northern poverty created the tinderbox, while Malcolm X and Black Power leaders lit the ideological spark. Without unfixed slums and police violence, calls for self-defence would never have drawn millions—so lived urban frustration was the deeper root.",
+              "text": "There is strong evidence that northern poverty and de facto segregation drove the shift away from non-violence after 1965. Unlike Southern lunch counters, northern slums in Watts, Chicago, and Detroit had no written segregation signs—yet banks denied mortgages, schools were starved of cash, and rough policing sparked riots across over 150 cities. Because the 1964 and 1965 Acts did not solve jobs or housing, the 1968 Kerner Commission concluded that white racism had left America as \"two societies, one black, one white\".\n\nOn the other hand, Malcolm X, Stokely Carmichael, and the Black Panthers actively gave frustrated young people a new alternative to King’s patience. Malcolm X’s 1964 \"Ballot or the Bullet\" urged Black pride and self-defence before his 1965 murder; Carmichael launched \"Black Power\" after James Meredith was shot in 1966; and the Panthers paired armed police patrols with free school breakfasts. Even King pivoted toward Memphis strikers before his assassination in April 1968.\n\nOverall, northern poverty created the tinderbox, while Malcolm X and Black Power leaders lit the ideological spark. Without unfixed slums and police violence, calls for self-defence would never have drawn millions—so lived urban frustration was the deeper root.",
               "verdict": "Weaves precise facts, human stories, and balanced judgement seamlessly into a strong Year 9 argument."
             }
           },
-          "inWorkbook": false
+          "inWorkbook": false,
+          "model": "There is strong evidence that northern poverty and de facto segregation drove the shift away from non-violence after 1965. Unlike Southern lunch counters, northern slums in Watts, Chicago, and Detroit had no written segregation signs—yet banks denied mortgages, schools were starved of cash, and rough policing sparked riots across over 150 cities. Because the 1964 and 1965 Acts did not solve jobs or housing, the 1968 Kerner Commission concluded that white racism had left America as \"two societies, one black, one white\".\n\nOn the other hand, Malcolm X, Stokely Carmichael, and the Black Panthers actively gave frustrated young people a new alternative to King’s patience. Malcolm X’s 1964 \"Ballot or the Bullet\" urged Black pride and self-defence before his 1965 murder; Carmichael launched \"Black Power\" after James Meredith was shot in 1966; and the Panthers paired armed police patrols with free school breakfasts. Even King pivoted toward Memphis strikers before his assassination in April 1968.\n\nOverall, northern poverty created the tinderbox, while Malcolm X and Black Power leaders lit the ideological spark. Without unfixed slums and police violence, calls for self-defence would never have drawn millions—so lived urban frustration was the deeper root."
         }
       ],
       "workbook_stages": [
@@ -10749,11 +10755,12 @@ window.UNIT_DATA = {
             "tier_top": {
               "title": "Top Model ★",
               "level": "Full Understanding",
-              "text": "US Civil Rights clearly inspired tactics and headlines far beyond America. In April 1963, Bristol campaigners openly cited Rosa Parks and the Montgomery boycott when launching the Bristol Bus Boycott—which ended the bus ban on 28 August 1963, the very day of Martin Luther King Jr.’s Washington speech. King’s 1964 London visit helped inspire CARD, Malcolm X spoke in Smethwick in 1965, and the 1968 Mexico City Olympic salute spread Black Power symbols worldwide. However, British and Commonwealth protesters were far more than passive imitators. Unlike America’s written Jim Crow laws, Britain operated an unwritten \"colour bar\" against legal Commonwealth citizens. Long before 1963, Claudia Jones built the West Indian Gazette and London’s 1959 carnival, while Guy Bailey, Roy Hackett, and Sikh conductor Raghbir Singh broke Bristol’s ban through local union, student, and MP pressure—winning Britain’s distinct 1965 and 1968 Race Relations Acts. Overall, 1960s protest was a genuine two-way exchange rather than simple copying. American tactics supplied sharp blueprints and shared language, yet Caribbean, South Asian, and global activists reshaped them for their own home-grown struggles.",
+              "text": "US Civil Rights clearly inspired tactics and headlines far beyond America. In April 1963, Bristol campaigners openly cited Rosa Parks and the Montgomery boycott when launching the Bristol Bus Boycott—which ended the bus ban on 28 August 1963, the very day of Martin Luther King Jr.’s Washington speech. King’s 1964 London visit helped inspire CARD, Malcolm X spoke in Smethwick in 1965, and the 1968 Mexico City Olympic salute spread Black Power symbols worldwide.\n\nHowever, British and Commonwealth protesters were far more than passive imitators. Unlike America’s written Jim Crow laws, Britain operated an unwritten \"colour bar\" against legal Commonwealth citizens. Long before 1963, Claudia Jones built the West Indian Gazette and London’s 1959 carnival, while Guy Bailey, Roy Hackett, and Sikh conductor Raghbir Singh broke Bristol’s ban through local union, student, and MP pressure—winning Britain’s distinct 1965 and 1968 Race Relations Acts.\n\nOverall, 1960s protest was a genuine two-way exchange rather than simple copying. American tactics supplied sharp blueprints and shared language, yet Caribbean, South Asian, and global activists reshaped them for their own home-grown struggles.",
               "verdict": "Weaves precise facts, human stories, and balanced judgement seamlessly into a strong Year 9 argument."
             }
           },
-          "inWorkbook": false
+          "inWorkbook": false,
+          "model": "US Civil Rights clearly inspired tactics and headlines far beyond America. In April 1963, Bristol campaigners openly cited Rosa Parks and the Montgomery boycott when launching the Bristol Bus Boycott—which ended the bus ban on 28 August 1963, the very day of Martin Luther King Jr.’s Washington speech. King’s 1964 London visit helped inspire CARD, Malcolm X spoke in Smethwick in 1965, and the 1968 Mexico City Olympic salute spread Black Power symbols worldwide.\n\nHowever, British and Commonwealth protesters were far more than passive imitators. Unlike America’s written Jim Crow laws, Britain operated an unwritten \"colour bar\" against legal Commonwealth citizens. Long before 1963, Claudia Jones built the West Indian Gazette and London’s 1959 carnival, while Guy Bailey, Roy Hackett, and Sikh conductor Raghbir Singh broke Bristol’s ban through local union, student, and MP pressure—winning Britain’s distinct 1965 and 1968 Race Relations Acts.\n\nOverall, 1960s protest was a genuine two-way exchange rather than simple copying. American tactics supplied sharp blueprints and shared language, yet Caribbean, South Asian, and global activists reshaped them for their own home-grown struggles."
         }
       ],
       "workbook_stages": [

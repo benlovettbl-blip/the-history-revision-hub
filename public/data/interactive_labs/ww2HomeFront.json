@@ -9,7 +9,7 @@
       "city": "London & East End Docks",
       "x": 668.3,
       "y": 421.3,
-      "destName": "Devon, Cornwall, Kent & South Wales",
+      "destName": "Devon, Cornwall, Somerset & South Wales",
       "destX": 538.9,
       "destY": 469.1,
       "evacuees": "over 600,000 children & mothers",
@@ -116,7 +116,7 @@
     },
     {
       "id": "gramophone",
-      "label": "Heavy Brass Gramophone & 12 Records",
+      "label": "Brass Gramophone & 12 Records",
       "isOfficial": false,
       "note": "Too heavy! Every ten-year-old had to carry their own suitcase unaided from the train to the village Billeting Hall!"
     }
@@ -124,27 +124,27 @@
   "rationItems": [
     {
       "id": "egg",
-      "name": "1 Single Fresh Egg",
-      "oz": "1 egg / week",
+      "name": "Fresh Shell Egg",
+      "oz": "Check Source A",
       "couponRequired": true,
       "isCorrectWeekly": true,
       "fact": "Just ONE fresh shell egg per person a week! Families used tins of American dried egg powder for scrambled eggs and cakes."
     },
     {
       "id": "butter_bacon",
-      "name": "2oz Butter & 4oz Bacon",
-      "oz": "Tiny slices!",
+      "name": "Butter & Bacon",
+      "oz": "Check Source A",
       "couponRequired": true,
       "isCorrectWeekly": true,
-      "fact": "2 ounces of butter is barely four teaspoons! Rationing started on 8 January 1940 so rich and poor shared scarce ship imports fairly."
+      "fact": "2 ounces (~57g) of butter is barely four teaspoons! Rationing started on 8 January 1940 so rich and poor shared scarce ship imports fairly."
     },
     {
       "id": "sugar_tea",
-      "name": "8oz Sugar & 2oz Tea Leaves",
-      "oz": "1 small cup",
+      "name": "Sugar & Tea Leaves",
+      "oz": "Check Source A",
       "couponRequired": true,
       "isCorrectWeekly": true,
-      "fact": "Sweets and chocolate were rationed too (from July 1942)—children got just 3 ounces of sweets a week!"
+      "fact": "Sweets and chocolate were rationed too (from July 1942)—children got just 3 ounces (~85g) of sweets a week!"
     },
     {
       "id": "woolton_veg",
@@ -159,11 +159,11 @@
     {
       "id": "bc1",
       "stepBadge": "Intercept Step 1 of 3 • Spot the Daily Weather Crib",
-      "cipherLine": "06:00 AM INTERCEPT:  X Q L T M R   K P V Z F G",
-      "question": "German operators carelessly started almost every 6:00 AM morning message with the exact same two words! Which English crib phrase matches a 6:00 AM weather report?",
+      "cipherLine": "06:00 AM INTERCEPT:  X Q L T M R K P V Z F G H",
+      "question": "German operators started almost every 6:00 AM morning radio message with the same routine forecast phrase. Which English phrase matches that daily 6:00 AM crib?",
       "options": [
         { "id": "weather", "label": "🌦️ 'WEATHER REPORT' (German: WETTERBERICHT)", "correct": true },
-        { "id": "birthday", "label": "🎂 'HAPPY BIRTHDAY'", "correct": false }
+        { "id": "evening", "label": "🌙 'GOOD EVENING'", "correct": false }
       ],
       "explain": "Brilliant! Real Bletchley Park codebreakers like Alan Turing and Hut 8's Wrens used predictable 'cribs' like morning weather forecasts to work out that day's rotor settings!"
     },

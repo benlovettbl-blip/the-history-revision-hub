@@ -1,0 +1,590 @@
+{
+  "unitId": "stuarts_civil_war",
+  "unitTitle": "A World Turned Upside Down: Stuarts, Civil War, Witchcraft & 1689 (1603–1689)",
+  "keyStage": "ks3",
+  "unitPolicy": "standard",
+  "lessons": [
+    {
+      "id": "l1_james_vi_gunpowder_plot",
+      "index": 0,
+      "title": "Enquiry 1: Two Crowns & The Gunpowder Plot (1603–1625)",
+      "enquiry": "Why did the union of Scotland and England fail to prevent the Gunpowder Plot and growing mistrust of Stuart rule?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "scw_l1_task",
+          "tariff": "Enquiry Writing • Causation (2 Paragraphs • KS3)",
+          "prompt": "Why did the union of Scotland and England fail to prevent the Gunpowder Plot and growing mistrust of Stuart rule?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "One King, Separate Kingdoms (1603–1604)",
+          "question": "Why did English MPs refuse to unite laws with Scotland in 1603?",
+          "digest": "When Queen Elizabeth died childless in spring 1603, cheering crowds watched King James VI of Scotland ride south along muddy English roads. His peaceful arrival ended Tudor rule and created the Union of the Crowns ,…"
+        },
+        {
+          "step": 2,
+          "title": "Broken Hopes and Ulster Land (1603–1609)",
+          "question": "How did James disappoint English and Irish Catholics by 1609?",
+          "digest": "Across English manor houses, Catholic families quietly hoped James would soften the harsh rules passed under Queen Elizabeth. His own mother, Mary, Queen of Scots, had died a Catholic, and James ended England’s long war…"
+        },
+        {
+          "step": 3,
+          "title": "Barrels Beneath the Lords (1604–1605)",
+          "question": "What exposed the Gunpowder Plot before Parliament opened?",
+          "digest": "Fury hardened inside one small circle. Robert Catesby, a Warwickshire gentleman drained by fines, gambled his life on destroying King and Parliament together. Leading the Gunpowder Plot , he rented a damp cellar under…"
+        },
+        {
+          "step": 4,
+          "title": "Divine Right Meets Angry MPs (1606–1614)",
+          "question": "Why did Divine Right cause fierce rows with MPs from 1610?",
+          "digest": "“The state of monarchy is the supremest thing upon earth,” King James warned English MPs in March 1610. At the heart of Stuart rule stood the Divine Right of kings. He claimed God placed rulers above judges, laws, and…"
+        },
+        {
+          "step": 5,
+          "title": "Harsh Laws and the 1621 Protestation (1606–1625)",
+          "question": "How did the 1606 Act and 1621 clash deepen mistrust by 1625?",
+          "digest": "In January 1606, Parliament answered the failed cellar plot by passing the Observance of 5 November Act. Parish churches across England were ordered to ring thanksgiving bells every autumn to recall their narrow escape.…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Warning Letter): The Monteagle Letter (26 October 1605)",
+          "provenance": "Anonymous warning letter delivered to William Parker, Lord Monteagle, 26 October 1605. Held by The National Archives…",
+          "summary": "“My lord, out of the love I bear to some of your friends, I have a care of your preservation. Therefore I would advise you, as you tender your life, to devise some excuse to shift of your attendance at this Parliament... for though there be no appearance of…"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Interrogation Record): Guy Fawkes’s Signature Before and After Torture (November 1605)",
+          "provenance": "Signatures of Guy Fawkes from the Gunpowder Plot examinations, November 1605. Held by The National Archives (Public…",
+          "summary": "Comparison of two handwritten signatures by Guy Fawkes during questioning in the Tower of London. At the top is his faint, trembling mark signed after royal torture on the rack; below is his steady, confident signature “Guido fawkes” written on a later…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Royal Speech): King James I Addresses Parliament (21 March 1610)",
+          "provenance": "King James VI and I, speech to the English Parliament at Whitehall, 21 March 1610 (Public Domain transcript).",
+          "summary": "“The state of monarchy is the supremest thing upon earth: for kings are not only God’s lieutenants upon earth, and sit upon God’s throne, but even by God himself they are called gods.”"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Parliamentary Record): The Commons Protestation (18 December 1621)",
+          "provenance": "House of Commons Journal, 18 December 1621 (Public Domain record).",
+          "summary": "“That the liberties, franchises, privileges, and jurisdictions of Parliament are the ancient and undoubted birthright and inheritance of the subjects of England... and that every member of the House hath freedom from all impeachment, imprisonment, and…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Four-Nations Statute): Summary of the 1609 Ulster Plantation Orders",
+          "provenance": "Historical summary of the Orders and Conditions for the Plantation of Ulster, 1609 (HistoryStep Primary Synthesis).",
+          "summary": "Following the flight of Gaelic Irish earls from Ulster in 1607, King James’s council confiscated six northern Irish counties. Printed orders required English and Scottish Protestant “undertakers” to build stone walls, settle loyal tenants, and clear native…"
+        }
+      ],
+      "vocab": [
+        "Union of the Crowns",
+        "Divine Right",
+        "Recusant",
+        "Conspiracy",
+        "Plantation",
+        "Protestation",
+        "King James VI & I",
+        "Jenny Geddes (Tradition)",
+        "Colonel Thomas Rainsborough",
+        "Elizabeth Lilburne & London Petitioners",
+        "Gerrard Winstanley",
+        "Elizabeth Clarke",
+        "Rev. John Gaule",
+        "Oliver Cromwell",
+        "Samuel Pepys",
+        "William III & Mary II"
+      ]
+    },
+    {
+      "id": "l2_wars_of_three_kingdoms",
+      "index": 1,
+      "title": "Enquiry 2: One King, Three Kingdoms: The Slide to Civil War (1625–1642)",
+      "enquiry": "How similar were the rebellions against Charles I across Scotland, Ireland, and England between 1637 and 1642?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "scw_l2_task",
+          "tariff": "Enquiry Writing • Comparison (2 Paragraphs • KS3)",
+          "prompt": "How similar were the rebellions against Charles I across Scotland, Ireland, and England between 1637 and 1642?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Personal Rule and Ship Money (1629–1637)",
+          "question": "Why did Ship Money and Laud’s church rules anger England?",
+          "digest": "Convinced MPs were stealing his power, Charles I ruled England without Parliament for eleven years during his Personal Rule from 1629 to 1640. To pay royal bills without MPs’ votes, he stretched an old coastal defence…"
+        },
+        {
+          "step": 2,
+          "title": "Scotland: Prayer Books and Covenant (1637–1640)",
+          "question": "How did Scottish Covenanters force Charles back to Parliament?",
+          "digest": "Stools flew across St Giles’ Cathedral. On 23 July 1637, Charles tried forcing an English-style prayer book onto Scotland’s Presbyterian kirk, sparking furious shouts inside Edinburgh’s main church. Later tradition…"
+        },
+        {
+          "step": 3,
+          "title": "Ireland: Ulster Uprising and Panic (1641)",
+          "question": "Why did the 1641 Ulster uprising panic English MPs in London?",
+          "digest": "Long-running anger over seized farmland soon flared across the Irish Sea. In October 1641, Gaelic Irish leaders under Sir Phelim O’Neill rose in Ulster against Protestant settlers brought in since 1609. Rebels fought to…"
+        },
+        {
+          "step": 4,
+          "title": "England: Five Members and Crisis (1641–1642)",
+          "question": "What happened when Charles marched into the Commons in 1642?",
+          "digest": "By late 1641, the House of Commons split down the middle. In a midnight row where MPs nearly drew swords, John Pym’s supporters passed the Grand Remonstrance by eleven votes. It blamed “a malignant and pernicious…"
+        },
+        {
+          "step": 5,
+          "title": "Nottingham Standard and Three Kingdoms (1642)",
+          "question": "How were the Scottish, Irish, and English rebellions alike or different?",
+          "digest": "Rain lashed Nottingham on 22 August 1642 as King Charles I raised his Royal Standard, opening civil war across England. Gale winds blew the banner flat that night, leaving uneasy soldiers fearing bad omens. Looking…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Royal Portrait): Charles I in Three Positions by Anthony van Dyck (1635–1636)",
+          "provenance": "Anthony van Dyck, Charles I in Three Positions, 1635–1636. Royal Collection Trust (Public Domain).",
+          "summary": "Triple portrait showing King Charles I from left profile, full front, and right profile, painted during his Personal Rule (1629–1640) so Italian sculptor Gian Lorenzo Bernini could carve a marble bust in Rome."
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Historical Portrait): John Hampden, Who Refused Ship Money (1637)",
+          "provenance": "Engraved portrait of John Hampden (Public Domain).",
+          "summary": "Portrait engraving of Buckinghamshire landowner and MP John Hampden, who went on trial in 1637 for refusing to pay twenty shillings of Ship Money demanded from an inland county without Parliament’s consent."
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Scottish Oath): The National Covenant (February 1638)",
+          "provenance": "Extract from the Scottish National Covenant, signed in Edinburgh, February 1638 (Public Domain transcript).",
+          "summary": "“We promise and swear, by the great name of the Lord our God, to continue in the profession and obedience of the aforesaid religion; that we shall defend the same, and resist all these contrary errors and corruptions, according to our vocation.”"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Irish Perspective): Grievances of the Ulster Rebellion (1641)",
+          "provenance": "Historical summary of the 1641 Catholic Confederate and Ulster rebel proclamations (HistoryStep Primary Synthesis).",
+          "summary": "In late 1641, Gaelic Irish leaders explained their revolt by declaring loyalty to the King while protesting that anti-Catholic English ministers had seized their ancestors’ land, excluded Catholics from high office, and threatened total ruin against Ireland’s…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Parliamentary Complaint): The Grand Remonstrance (1 December 1641)",
+          "provenance": "The Grand Remonstrance, Clause 10, House of Commons, 1 December 1641 (Public Domain record).",
+          "summary": "“The root of all this mischief was a malignant and pernicious design of subverting the fundamental laws and principles of government, upon which the religion and justice of this kingdom are firmly established.”"
+        }
+      ],
+      "vocab": [
+        "Personal Rule",
+        "Ship Money",
+        "National Covenant",
+        "Presbyterian",
+        "Grand Remonstrance",
+        "Three Kingdoms",
+        "King James VI & I",
+        "Jenny Geddes (Tradition)",
+        "Colonel Thomas Rainsborough",
+        "Elizabeth Lilburne & London Petitioners",
+        "Gerrard Winstanley",
+        "Elizabeth Clarke",
+        "Rev. John Gaule",
+        "Oliver Cromwell",
+        "Samuel Pepys",
+        "William III & Mary II"
+      ]
+    },
+    {
+      "id": "l3_world_turned_upside_down",
+      "index": 2,
+      "title": "Enquiry 3: Civil War, Levellers & Regicide (1642–1649)",
+      "enquiry": "What were the most dramatic consequences of Parliament’s Civil War victory for soldiers, ordinary women, and the King?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "scw_l3_task",
+          "tariff": "Enquiry Writing • Consequence (2 Paragraphs • KS3)",
+          "prompt": "What were the most dramatic consequences of Parliament’s Civil War victory for soldiers, ordinary women, and the King?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The New Model Army and Naseby (1643–1645)",
+          "question": "Why did the New Model Army win decisively at Naseby in 1645?",
+          "digest": "Civil war tore neighbours, market towns, and even brothers apart across England, Wales, Scotland, and Ireland after 1642. In 1643, Scottish Covenanter armies marched south to aid Parliament, while loyal Welsh foot…"
+        },
+        {
+          "step": 2,
+          "title": "Putney Debates and Digger Fields (1647–1649)",
+          "question": "What bold ideas did Levellers and Diggers push after victory?",
+          "digest": "Mud-stained soldiers who had risked death to beat the King now demanded a say in England’s future. At the Putney Debates in October 1647, radical Levellers confronted army generals inside a Thames-side church. Colonel…"
+        },
+        {
+          "step": 3,
+          "title": "Women Enter the Streets and Print (1649)",
+          "question": "How did London women claim a public voice in May 1649?",
+          "digest": "Ordinary women stepped just as boldly into wartime politics, turning old ideas of obedience upside down. With husbands fighting far away or locked in prison, thousands ran farms, defended besieged towns, and printed…"
+        },
+        {
+          "step": 4,
+          "title": "Pride’s Purge and a King on Trial (1648–1649)",
+          "question": "Why did soldiers purge Parliament and put Charles I on trial?",
+          "digest": "Charles refused to accept defeat. From captivity in 1648, he secretly backed a Scottish invasion to ignite a second civil war across Britain. Bitter army chiefs now called him “that man of blood,” convinced the King…"
+        },
+        {
+          "step": 5,
+          "title": "Whitehall Execution and Republic (30 January 1649)",
+          "question": "What immediate shockwaves followed Charles I’s death in 1649?",
+          "digest": "Frost glazed the Thames on 30 January 1649 as King Charles I stepped onto a black-draped scaffold outside Whitehall Banqueting House. Wearing two shirts so the winter chill would not make him shiver, he knelt quietly…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Radical Manifesto): An Agreement of the People (1647)",
+          "provenance": "An Agreement of the People, printed London, 1647 (Public Domain).",
+          "summary": "Title page of the Leveller manifesto proposed by five regiments of horse during the 1647 Putney Debates: “An Agreement of the People for a firm and present Peace, upon grounds of common right and freedom.”"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Army Debate): Colonel Thomas Rainsborough at Putney (29 October 1647)",
+          "provenance": "Transcript of the Putney Debates, St Mary’s Church, Putney, 29 October 1647 (Public Domain).",
+          "summary": "“For really I think that the poorest he that is in England hath a life to live, as the greatest he; and therefore truly, sir, I think it is clear, that every man that is to live under a government ought first by his own consent to put himself under that…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Women’s Petition): The Leveller Women’s Petition (May 1649)",
+          "provenance": "To the Supreme Authority of England the Commons Assembled in Parliament, 5 May 1649 (Public Domain).",
+          "summary": "“Since we are assured of our creation in the image of God, and of an interest in Christ equal unto men, as also of a proportional share in the freedoms of this commonwealth, we cannot but wonder and grieve that we should appear so despicable in your eyes.”"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Legal Record): Death Warrant of King Charles I (29 January 1649)",
+          "provenance": "Death Warrant of Charles I, 29 January 1649. Held by Parliamentary Archives (Public Domain).",
+          "summary": "Original parchment death warrant ordering the execution of “Charles Stuart, King of England... in the open street before Whitehall,” signed and sealed in red wax by fifty-nine commissioners including John Bradshaw and Oliver Cromwell."
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Digger Pamphlet): Gerrard Winstanley, The True Levellers Standard Advanced (April 1649)",
+          "provenance": "Gerrard Winstanley, April 1649 (Public Domain transcript).",
+          "summary": "“In the beginning of time, the great Creator Reason made the earth to be a common treasury, to preserve beasts, birds, fishes, and man, the lord that was to govern this creation... but not one word was spoken in the beginning that one branch of mankind should…"
+        }
+      ],
+      "vocab": [
+        "New Model Army",
+        "Levellers",
+        "Putney Debates",
+        "Diggers",
+        "Regicide",
+        "Commonwealth",
+        "King James VI & I",
+        "Jenny Geddes (Tradition)",
+        "Colonel Thomas Rainsborough",
+        "Elizabeth Lilburne & London Petitioners",
+        "Gerrard Winstanley",
+        "Elizabeth Clarke",
+        "Rev. John Gaule",
+        "Oliver Cromwell",
+        "Samuel Pepys",
+        "William III & Mary II"
+      ]
+    },
+    {
+      "id": "l4_witchcraft_craze_1645_1647",
+      "index": 3,
+      "title": "Enquiry 4: Fear in the Villages: Witchcraft Trials (1645–1647)",
+      "enquiry": "What can court pamphlets, woodcuts, and James VI’s writings reveal about why witchcraft accusations exploded during the Civil War?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "scw_l4_task",
+          "tariff": "Enquiry Writing • Evidential Enquiry (2 Paragraphs • KS3)",
+          "prompt": "What can court pamphlets, woodcuts, and James VI’s writings reveal about why witchcraft accusations exploded during the Civil War?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Wartime Fear in Eastern Villages (1645)",
+          "question": "Why did civil war make East Anglian villages quick to blame witches?",
+          "digest": "While armies clashed at Naseby in 1645, civil war also shattered the steady courts and parish routines that kept village quarrels in check. Across East Anglian villages in Essex, Suffolk, and Norfolk, families endured…"
+        },
+        {
+          "step": 2,
+          "title": "A King’s Book Across Two Nations (1590–1604)",
+          "question": "How did James VI’s book shape witchcraft laws in Scotland and England?",
+          "digest": "Long before East Anglia panicked in 1645, fear of witchcraft carried powerful backing straight from the throne. Fierce storms nearly sank King James VI’s ship bringing his new queen from Denmark in 1590, sparking…"
+        },
+        {
+          "step": 3,
+          "title": "Hopkins, Stearne, and Elizabeth Clarke (1645)",
+          "question": "What harsh methods pushed Elizabeth Clarke to name animal imps?",
+          "digest": "Profit fed the panic. In March 1645, a young Essex gentleman named Matthew Hopkins styled himself Witchfinder General and toured towns alongside Puritan John Stearne. Calling themselves expert witchfinders , they took…"
+        },
+        {
+          "step": 4,
+          "title": "Woodcuts, Imps, and Newcastle (1647–1650)",
+          "question": "How did cheap print and fees keep hunts going even after 1647?",
+          "digest": "Cheap printed pamphlets quickly turned local village gossip into dramatic national pictures. In May 1647, Hopkins published The Discovery of Witches to defend his fees against rising anger from judges and ministers. Its…"
+        },
+        {
+          "step": 5,
+          "title": "Bury St Edmunds and Gaule’s Protest (1645–1647)",
+          "question": "What do pamphlets reveal—and hide—about the 1645–1647 trials?",
+          "digest": "On 27 August 1645, eighteen accused men and women were hanged together at the Bury St Edmunds assize in Suffolk. Across 1645 to 1647, over one hundred people died in England’s worst witchcraft panic, far beyond normal…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Royal Treatise): James VI & I, Daemonologie (1597 / 1603)",
+          "provenance": "King James VI of Scotland, Daemonologie (Edinburgh, 1597; reprinted London, 1603) (Public Domain).",
+          "summary": "“The fearful abounding at this time in this country, of these detestable slaves of the Devil, the witches or enchanters, hath moved me... to resolve the doubting hearts of many.”"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Trial Pamphlet): Examination of Elizabeth Clarke, Manningtree (March 1645)",
+          "provenance": "Summary of A True and Exact Relation of the Severall Informations... of the late Witches, executed in Essex, 1645…",
+          "summary": "A 1645 court pamphlet reported that Elizabeth Clarke—described as a poor widow with only one leg—was kept awake for three days and nights by searchers until she confessed to keeping small animal imps named “Holt” and “Jarmara,” and named neighbours as fellow…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Illustrated Title Page): Matthew Hopkins, The Discovery of Witches (1647)",
+          "provenance": "Matthew Hopkins, The Discovery of Witches (London, printed for R. Royston, May 1647). Public Domain.",
+          "summary": "Double-page opening of Matthew Hopkins’s 1647 booklet. Left: a woodcut naming “Matthew Hopkins Witch Finder Generall,” seated women saying “Holt” and “My Imps names are,” and labelled creatures including “Vinegar Tom,” “Sacke & Sugar,” “Jarmara,” and “Newes.”…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Sceptical Minister): Rev. John Gaule, Select Cases of Conscience (1646)",
+          "provenance": "Rev. John Gaule, Vicar of Great Staughton, Huntingdonshire, 1646 (Public Domain transcript).",
+          "summary": "“Every old woman with a wrinkled face, a furred brow, a hairy lip, a gobber tooth... a dog or cat by her side, is not only suspected, but pronounced for a witch... They keep her from sleep till she is weary of her life.”"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Northern Account): Ralph Gardiner on Newcastle’s Witchfinder (1655)",
+          "provenance": "Summary of Ralph Gardiner, England’s Grievance Discovered (1655) (Public Domain archive).",
+          "summary": "Gardiner recorded that Newcastle magistrates invited a Scottish witch-pricker in 1649–50, promising him twenty shillings for every accused person condemned. He drove long pins into suspects’ skin, leading to the execution of fifteen women and one man on the…"
+        }
+      ],
+      "vocab": [
+        "Daemonologie",
+        "Familiar",
+        "Witchfinder",
+        "Watching",
+        "Pamphlet",
+        "Assize",
+        "King James VI & I",
+        "Jenny Geddes (Tradition)",
+        "Colonel Thomas Rainsborough",
+        "Elizabeth Lilburne & London Petitioners",
+        "Gerrard Winstanley",
+        "Elizabeth Clarke",
+        "Rev. John Gaule",
+        "Oliver Cromwell",
+        "Samuel Pepys",
+        "William III & Mary II"
+      ]
+    },
+    {
+      "id": "l5_cromwell_ireland_and_republic",
+      "index": 4,
+      "title": "Enquiry 5: Cromwell, Ireland & The Republic (1649–1660)",
+      "enquiry": "Why do historians disagree so sharply about Oliver Cromwell’s rule across England, Scotland, and Ireland?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "scw_l5_task",
+          "tariff": "Enquiry Writing • Interpretations (2 Paragraphs • KS3)",
+          "prompt": "Why do historians disagree so sharply about Oliver Cromwell’s rule across England, Scotland, and Ireland?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "Threat Across the Seas (1649)",
+          "question": "Why did Parliament send Cromwell to Ireland in August 1649?",
+          "digest": "Weeks after Charles I’s execution in January 1649, England’s young republic stood ringed by hostile armies. Scotland proclaimed his son Charles II king, while Irish Royalists joined Catholic Confederate troops across…"
+        },
+        {
+          "step": 2,
+          "title": "Drogheda, Wexford, and Lost Irish Land (1649–1652)",
+          "question": "What happened at Drogheda and under the 1652 Irish Settlement Act?",
+          "digest": "Heavy siege cannons battered Ireland’s eastern towns through autumn 1649. On 11 September, Cromwell stormed Drogheda and ordered no quarter once its walls fell. Roughly three thousand garrison troops, surrendering men,…"
+        },
+        {
+          "step": 3,
+          "title": "Dunbar, Worcester, and Forced Union (1650–1651)",
+          "question": "How did Dunbar and Worcester unite all Three Kingdoms by 1651?",
+          "digest": "Next came Scotland. Cromwell marched north in summer 1650 to stop Charles II invading England. Cold, sick, and pinned against the sea at Dunbar on 3 September 1650, his outnumbered troops struck in driving rain. They…"
+        },
+        {
+          "step": 4,
+          "title": "Lord Protector and Religious Liberty (1653–1658)",
+          "question": "How did Cromwell govern England as Lord Protector after 1653?",
+          "digest": "Back in London, angry army chiefs lost patience with the slow Rump Parliament. In April 1653, Cromwell marched soldiers into Westminster to clear the chamber, taking the title Lord Protector months later under a written…"
+        },
+        {
+          "step": 5,
+          "title": "Death in 1658 and Two Bitter Verdicts (1658–1660)",
+          "question": "Why do later accounts disagree so sharply about Cromwell’s rule?",
+          "digest": "Days after a fierce storm battered London, Cromwell died on 3 September 1658, the anniversary of Dunbar and Worcester. Power passed to his son Richard, whose weak Protectorate fell apart by May 1659. Watching England’s…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Commander’s Report): Oliver Cromwell on Drogheda (17 September 1649)",
+          "provenance": "Oliver Cromwell, letter to Speaker William Lenthall, 17 September 1649 (Public Domain transcript).",
+          "summary": "“I am persuaded that this is a righteous judgement of God upon these barbarous wretches, who have imbrued their hands in so much innocent blood; and that it will tend to prevent the effusion of blood for the future.”"
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Irish Settlement): Summary of the 1652 Act for the Settling of Ireland",
+          "provenance": "Historical summary of the Act for the Settling of Ireland, August 1652 (HistoryStep Primary Synthesis).",
+          "summary": "Parliament’s 1652 Act confiscated millions of acres owned by Catholic Irish landholders to pay English soldiers and London investors. Dispossessed families were ordered west of the River Shannon into the stony province of Connaught—later remembered bitterly…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Political Book): Frontispiece of Thomas Hobbes’s Leviathan (1651)",
+          "provenance": "Abraham Bosse, frontispiece to Thomas Hobbes, Leviathan (London, 1651). Public Domain.",
+          "summary": "Famous 1651 engraving showing a giant crowned ruler holding a sword and bishop’s staff whose body is built out of hundreds of tiny citizens. Hobbes wrote that without one strong sovereign to keep order, human life was “solitary, poor, nasty, brutish, and…"
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Religious Liberty): Jewish Resettlement Petition (1655–1656)",
+          "provenance": "Historical summary of the 1655 Whitehall Conference and 1656 London resettlement (HistoryStep Primary Synthesis).",
+          "summary": "Dutch Jewish rabbi Menasseh ben Israel petitioned Oliver Cromwell in 1655 to readmit Jewish families expelled from England in 1290. Though merchants opposed the plan, Cromwell quietly allowed London’s Jewish community to lease a synagogue and burial ground in…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Historical Interpretations): Two Summarised Verdicts on Oliver Cromwell",
+          "provenance": "Summary of contrasting historiographical traditions (Royalist/Irish-critical vs constitutional/tolerant perspectives).",
+          "summary": "View 1 (Critical Verdict): Cromwell was a military tyrant who shattered Parliament, imposed strict army rule across England, and left lasting bitterness across Ireland through Drogheda, Wexford, and the 1652 land seizures. View 2 (Sympathetic Verdict):…"
+        }
+      ],
+      "vocab": [
+        "Protectorate",
+        "Lord Protector",
+        "Garrison",
+        "Resettlement",
+        "Toleration",
+        "Interpretation",
+        "King James VI & I",
+        "Jenny Geddes (Tradition)",
+        "Colonel Thomas Rainsborough",
+        "Elizabeth Lilburne & London Petitioners",
+        "Gerrard Winstanley",
+        "Elizabeth Clarke",
+        "Rev. John Gaule",
+        "Oliver Cromwell",
+        "Samuel Pepys",
+        "William III & Mary II"
+      ]
+    },
+    {
+      "id": "l6_restoration_plague_fire_1689",
+      "index": 5,
+      "title": "Enquiry 6: Plague, Fire & 1689: How Far Did Britain Change? (1660–1689)",
+      "enquiry": "How far did Britain’s monarchy and everyday life change between the 1660 Restoration and the 1689 Bill of Rights?",
+      "vivaPolicy": "standard",
+      "targetPrompts": [
+        {
+          "id": "scw_l6_task",
+          "tariff": "Enquiry Writing • Change & Continuity (2 Paragraphs • KS3)",
+          "prompt": "How far did Britain’s monarchy and everyday life change between the 1660 Restoration and the 1689 Bill of Rights?",
+          "stimulus": []
+        }
+      ],
+      "stages": [
+        {
+          "step": 1,
+          "title": "The Restoration of Charles II (1660)",
+          "question": "What returned in May 1660—and what power did Parliament keep?",
+          "digest": "Bells rang and crowds tossed flowers across London’s streets in May 1660 as King Charles II rode home from exile. Tired of army rule after Richard Cromwell’s weak government collapsed, General George Monck helped…"
+        },
+        {
+          "step": 2,
+          "title": "The Great Plague of London (1665)",
+          "question": "How did wealth shape who suffered most during the 1665 plague?",
+          "digest": "Bold red crosses and the words “Lord have mercy upon us” warned Londoners past locked doors in summer 1665. Plague swept through cramped, warm lanes across the city. Rich nobles fled west to Oxford, while poor families…"
+        },
+        {
+          "step": 3,
+          "title": "The Great Fire and Brick Streets (1666–1667)",
+          "question": "How did the 1667 Rebuilding Act change London after the Fire?",
+          "digest": "Before dawn on 2 September 1666, sparks leapt from Thomas Farriner’s bakery in Pudding Lane. Dry wood, stored tar, and a fierce east wind drove flames across London for four days. Families fled onto Thames boats while…"
+        },
+        {
+          "step": 4,
+          "title": "James II and the Dutch Fleet (1685–1688)",
+          "question": "Why did English nobles invite William of Orange in 1688?",
+          "digest": "Old Stuart fears roared back in 1685. When Charles II died, his Catholic brother James II kept a peacetime army and appointed Catholic officers. He used royal declarations to bypass Parliament’s anti-Catholic laws,…"
+        },
+        {
+          "step": 5,
+          "title": "Bill of Rights, Three Kingdoms, and 1689",
+          "question": "How far did Britain change between 1660 and December 1689?",
+          "digest": "On 16 December 1689, William and Mary accepted England’s Bill of Rights , barring monarchs from taxing, suspending laws, or keeping peacetime armies without Parliament. Eight months earlier, Scotland passed its own…"
+        }
+      ],
+      "sources": [
+        {
+          "letter": "A",
+          "title": "Source A (Weekly Data Sheet): London Bill of Mortality (12–19 September 1665)",
+          "provenance": "London Bill of Mortality, 12–19 September 1665 (Public Domain).",
+          "summary": "Printed weekly sheet titled “The Diseases and Casualties this Week” listing 7,165 plague deaths out of 8,297 total London burials. Only 4 parishes remained clear of plague, while 126 parishes were recorded as infected."
+        },
+        {
+          "letter": "B",
+          "title": "Source B (Eyewitness Diary): Samuel Pepys Watches the Great Fire (2 September 1666)",
+          "provenance": "Diary of Samuel Pepys, 2 September 1666 (Public Domain).",
+          "summary": "“Everybody endeavouring to remove their goods, and flinging into the river or bringing them into lighters that lay off; poor people staying in their houses as long as till the very fire touched them, and then running into boats... we saw the fire as one…"
+        },
+        {
+          "letter": "C",
+          "title": "Source C (Courtroom Painting): The Trial of the Seven Bishops (June 1688)",
+          "provenance": "Historical depiction of the Trial of the Seven Bishops, June 1688 (Public Domain).",
+          "summary": "Later historical painting showing the seven Church of England bishops sitting in Westminster Hall in June 1688 during their trial for refusing to read King James II’s Declaration of Indulgence in parish churches."
+        },
+        {
+          "letter": "D",
+          "title": "Source D (Printed Law): The Bill of Rights (16 December 1689)",
+          "provenance": "The Bill of Rights, 16 December 1689, printed text (Public Domain).",
+          "summary": "Printed statute listing limits on future monarchs: illegal to exercise “a power of dispensing with and suspending of laws,” illegal to practise “levying money for and to the use of the Crown... than the same was granted by Parliament,” and illegal to raise “a…"
+        },
+        {
+          "letter": "E",
+          "title": "Source E (Irish Aftermath): The Battle of the Boyne (July 1690)",
+          "provenance": "Jan van Huchtenburg (attr.), Battle of the Boyne, 1690. Rijksmuseum, Amsterdam (Public Domain).",
+          "summary": "Dutch painting showing William III’s forces clashing with deposed Catholic King James II’s French-backed army along the River Boyne in Ireland in July 1690—one year after Westminster celebrated a “bloodless” handover."
+        }
+      ],
+      "vocab": [
+        "Restoration",
+        "Bills of Mortality",
+        "Rebuilding Act",
+        "Seven Bishops",
+        "Bill of Rights",
+        "Claim of Right",
+        "King James VI & I",
+        "Jenny Geddes (Tradition)",
+        "Colonel Thomas Rainsborough",
+        "Elizabeth Lilburne & London Petitioners",
+        "Gerrard Winstanley",
+        "Elizabeth Clarke",
+        "Rev. John Gaule",
+        "Oliver Cromwell",
+        "Samuel Pepys",
+        "William III & Mary II"
+      ]
+    }
+  ]
+}
