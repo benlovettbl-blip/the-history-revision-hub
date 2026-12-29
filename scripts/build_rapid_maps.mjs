@@ -260,6 +260,9 @@ function applyTtsPronunciations(text = '') {
     .replace(/\b4,700%/g, 'four thousand seven hundred percent')
     .replace(/\b4,700\b/g, 'four thousand seven hundred')
     .replace(/\b1,100\b/g, 'eleven hundred')
+    // Wave 2 Book-First v2 comma-number overrides (crime_punishment)
+    .replace(/\b13,319\b/g, 'thirteen thousand three hundred and nineteen')
+    .replace(/\b1,200\b/g, 'twelve hundred')
     // Speak "c1850" as "circa 1850" instead of spelling "C"
     .replace(/\bc(\d{4})\b/g, 'circa $1');
 }

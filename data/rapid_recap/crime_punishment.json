@@ -28,9 +28,9 @@
             "Treason broke royal law"
           ],
           "color": "#38BDF8",
-          "spoken": "First, with no salaried police, monarchs wrote law codes protecting the King's Peace, dividing crimes against the person, property, and authority. These shifting definitions separated everyday harm from royal treason.",
+          "spoken": "First, with no salaried police, kings divided crimes against the person, property, and authority, punishing crown offences like arson, petty theft, and treason that broke royal law.",
           "judgementLine": "Defined clear village duties to obey the king",
-          "judgementSpoken": "Written royal codes set shared standards, telling farming villages exactly which acts threatened harvests and kingship.",
+          "judgementSpoken": "On point one, written royal codes set shared standards telling villages which acts threatened harvests and kingship.",
           "boost": [
             "9 in 10 farmed villages",
             "Barn arson feared most",
@@ -63,9 +63,9 @@
             "Hundred court & ordeal"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, every free male over twelve joined a ten-man tithing, chased suspects via the hue and cry, and faced hundred courts or trial by ordeal.",
+          "spoken": "Second, every free male joined tithings of ten men, chased suspects via hue and cry pursuit, and brought them before the hundred court or trial by ordeal.",
           "judgementLine": "Forced neighbours to police each other daily",
-          "judgementSpoken": "Shared fines and horn-blowing chases made hiding a thief costly for every villager.",
+          "judgementSpoken": "Most crucially, point two, shared fines and horn-blowing chases made hiding any thief costly for every villager.",
           "boost": [
             "Shire reeve led pursuits",
             "Compurgation oath-helpers",
@@ -98,9 +98,9 @@
             "Stocks, hanging, maiming"
           ],
           "color": "#FB7185",
-          "spoken": "Third, courts put emphasis on deterrence and retribution using fines, corporal and capital punishment, while the Saxon Wergild paid silver compensation to stop blood feuds.",
+          "spoken": "Third, deterrence and retribution used stocks, hanging, and maiming, while the Saxon Wergild man-price valued a thane at 1,200 shillings versus a ceorl at 200.",
           "judgementLine": "Ended feuds yet punished traitors harshly",
-          "judgementSpoken": "Silver fines calmed grieving families, while stocks, branding, and hanging warned off repeat criminals.",
+          "judgementSpoken": "On point three, emphasis on corporal and capital punishment warned criminals, while silver Wergild calmed grieving families.",
           "boost": [
             "Ended bloody revenge feuds",
             "Body-part silver tariffs",
@@ -130,7 +130,7 @@
         "winningNodeIndex": 1,
         "headline": "Local Tithings Kept Order Every Day",
         "sub": "Laws set rules — village peer pressure caught criminals",
-        "introSpoken": "Verdict: local tithings and the hue and cry mattered most for keeping Anglo-Saxon order.",
+        "introSpoken": "Verdict: local tithings kept order every day. Let's weigh all three.",
         "counter": "The Saxon Wergild proved equally essential by stopping deadly family blood feuds before villages tore themselves apart."
       }
     },
@@ -152,9 +152,9 @@
             "Poaching as social crime"
           ],
           "color": "#38BDF8",
-          "spoken": "First, shifting crime definitions after the Norman Conquest: William I added the Murdrum fine and Forest Laws turning nearly thirty percent of England into royal land.",
+          "spoken": "First, William the First added the Murdrum fine on hundreds and Forest Laws turning thirty percent of land into royal forest, making poaching a social crime.",
           "judgementLine": "Widened royal authority over conquered English",
-          "judgementSpoken": "New laws crushed ambush killers and made hunting deer a crime against the king.",
+          "judgementSpoken": "Most crucially, point one, shifting crime definitions crushed ambush killers and made hunting deer a royal crime.",
           "boost": [
             "5-day Murdrum deadline",
             "New Forest (Hampshire)",
@@ -187,9 +187,9 @@
             "Norman trial by combat"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, continuity at village level: Norman kings kept ten-man tithings as frankpledge and the hue and cry, adding only trial by combat to settle disputes.",
+          "spoken": "Second, continuity lasted as Norman kings kept frankpledge tithings and ensured the hue and cry continued, adding only Norman trial by combat to settle serious disputes.",
           "judgementLine": "Kept cheap Saxon policing working locally",
-          "judgementSpoken": "Keeping familiar village duties saved William money while Norman knights stayed dominant.",
+          "judgementSpoken": "On point two, familiar village duties saved William money while Norman knights stayed firmly in control.",
           "boost": [
             "Cheap local policing",
             "Latin court language",
@@ -222,9 +222,9 @@
             "Blinding & outlawry used"
           ],
           "color": "#FB7185",
-          "spoken": "Third, another sharp change: William abolished the Saxon Wergild, redirecting fines straight to the Crown while using blinding, hanging, and outlawry for harsher deterrence.",
+          "spoken": "Third, another sharp change saw the Saxon Wergild abolished, with fines paid straight to the Crown while harsh blinding, hanging, and outlawry were used for deterrence.",
           "judgementLine": "Shifted justice from victims to royal profit",
-          "judgementSpoken": "Ending family fines meant crime now offended the king himself, enriching the royal treasury.",
+          "judgementSpoken": "On point three, ending family fines meant crime offended the king, enriching the royal treasury.",
           "boost": [
             "King replaced victim kin",
             "Royal treasury profits",
@@ -254,7 +254,7 @@
         "winningNodeIndex": 0,
         "headline": "Forest Laws & Murdrum Transformed Authority",
         "sub": "Village chasing stayed — royal crime power surged",
-        "introSpoken": "Verdict: the Murdrum fine and Forest Laws caused the sharpest Norman shift in English justice.",
+        "introSpoken": "Verdict: Forest Laws and the Murdrum fine transformed authority. Let's weigh all three.",
         "counter": "Everyday village policing stayed remarkably continuous because frankpledge, tithings, and the hue and cry kept functioning cheaply."
       }
     },
@@ -276,9 +276,9 @@
             "Twelve-man juries formed"
           ],
           "color": "#38BDF8",
-          "spoken": "First, a major change: Henry II's 1166 Assize of Clarendon sent royal circuit judges across England, creating one shared Common Law and early twelve-man juries.",
+          "spoken": "First, Henry the Second's Assize of Clarendon in 1166 sent royal circuit judges across England, building one shared Common Law alongside early twelve-man juries formed locally.",
           "judgementLine": "Replaced patchy baron courts with national law",
-          "judgementSpoken": "Travelling royal judges made trials fairer and put the king firmly above feudal barons.",
+          "judgementSpoken": "Most crucially, point one, travelling royal judges made trials fairer and placed the king above feudal barons.",
           "boost": [
             "County gaols built (1166)",
             "One Common Law nationwide",
@@ -311,9 +311,9 @@
             "Town night watchmen"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, local continuity: unpaid communities still enforced the law, led by county coroners from 1194, the parish constable, and town night watchmen patrolling gates.",
+          "spoken": "Second, unpaid continuity endured through county coroners created in 1194, the local parish constable role, and town night watchmen patrolling dark gates after sunset.",
           "judgementLine": "Kept unpaid community policing in growing towns",
-          "judgementSpoken": "Kings kept unpaid locals in charge rather than funding a permanent national police force.",
+          "judgementSpoken": "On point two, kings kept unpaid locals in charge rather than funding a permanent national police force.",
           "boost": [
             "Investigated sudden deaths",
             "1285 Statute of Winchester",
@@ -346,9 +346,9 @@
             "1351 Treason & drawing"
           ],
           "color": "#FB7185",
-          "spoken": "Third, sharp royal expansion: the 1361 Act empowered Justices of the Peace, 1401 introduced burning for heresy, and the 1351 Treason Act punished traitors brutally.",
+          "spoken": "Third, the 1361 JP Act appointed magistrates, the 1401 Heresy Act introduced burning at the stake, and the 1351 Treason Act punished traitors with drawing.",
           "judgementLine": "Used statute law to protect Crown and elite",
-          "judgementSpoken": "Parliamentary laws punished rebel wages, religious critics, and traitors to defend ruling power.",
+          "judgementSpoken": "On point three, parliamentary laws punished rebel wages, religious critics, and traitors to defend ruling power.",
           "boost": [
             "1351 Labourers wage law",
             "Lollards & John Wycliffe",
@@ -378,7 +378,7 @@
         "winningNodeIndex": 0,
         "headline": "Royal Circuit Courts Built One National Law",
         "sub": "Local constables stayed — central Crown courts led",
-        "introSpoken": "Verdict: Henry II's royal circuit courts and Common Law drove the biggest shift before 1500.",
+        "introSpoken": "Verdict: royal circuit courts built one national law. Let's weigh all three.",
         "counter": "Everyday law enforcement still leaned on unpaid parish constables, town watchmen, and the hue and cry right up to 1500."
       }
     },
@@ -400,9 +400,9 @@
             "Separate Church courts"
           ],
           "color": "#38BDF8",
-          "spoken": "First, separate Church courts judged moral sins and criminal priests using penance instead of hanging, while Sanctuary sheltered fugitives for forty days before exile.",
+          "spoken": "First, separate Church courts judged moral sins and priests using penance, while forty-day church Sanctuary sheltered fugitives before swearing the abjure the realm oath into exile.",
           "judgementLine": "Created sacred limits on royal arrests",
-          "judgementSpoken": "Even angry sheriffs could not drag a fugitive off consecrated church ground.",
+          "judgementSpoken": "On point one, even angry sheriffs could not drag any fugitive off consecrated church ground.",
           "boost": [
             "Henry II vs Thomas Becket",
             "Durham sanctuary knocker",
@@ -435,9 +435,9 @@
             "Women barred from claim"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, accused men claimed Benefit of Clergy by reading Psalm 51 in Latin, dubbed the neck verse, moving to Church courts to dodge hanging.",
+          "spoken": "Second, accused men used a Benefit of Clergy plea by reading the Latin Psalm 51 neck verse to avoid hanging, leaving women barred from that claim.",
           "judgementLine": "Saved thousands yet excluded all women",
-          "judgementSpoken": "Memorising twenty Latin words rescued clever laymen from the gallows, but never women.",
+          "judgementSpoken": "On point two, memorising twenty Latin words rescued clever laymen from the gallows, but never women.",
           "boost": [
             "Psalm 51 Latin test",
             "Neck verse memorised",
@@ -470,9 +470,9 @@
             "Trial by jury (1219)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, in November 1215 Pope Innocent III banned priests from blessing trial by ordeal, forcing Henry III's council in 1219 to introduce trial by jury.",
+          "spoken": "Third, Pope Innocent the Third saw trial by ordeal banned in 1215, forcing English royal courts onto trial by jury from 1219 onwards.",
           "judgementLine": "Ended God's ordeal and secularised verdicts",
-          "judgementSpoken": "One church ruling in Rome forced English royal courts onto human jury verdicts overnight.",
+          "judgementSpoken": "Most crucially, point three, one church ruling in Rome forced royal courts onto human jury verdicts.",
           "boost": [
             "Fourth Lateran Council",
             "Bribed priests & corsned",
@@ -502,7 +502,7 @@
         "winningNodeIndex": 2,
         "headline": "Pope Innocent III Reshaped English Trials",
         "sub": "Sanctuary spared lives — ending ordeal changed justice",
-        "introSpoken": "Verdict: Pope Innocent III's 1215 ban on trial by ordeal had the biggest lasting effect.",
+        "introSpoken": "Verdict: Pope Innocent the Third reshaped English trials. Let's weigh all three.",
         "counter": "Sanctuary and Benefit of Clergy still let the Church snatch thousands of felons away from the king's gallows until 1500."
       }
     },
@@ -524,9 +524,9 @@
             "Recusancy fines (1581)"
           ],
           "color": "#38BDF8",
-          "spoken": "First, continuity and change in crimes against the person, property, and authority: Henry VIII's 1534 Royal Supremacy fused heresy with treason, burning 283 under Mary and fining recusants.",
+          "spoken": "First, Henry the Eighth's 1534 Royal Supremacy fused heresy with treason across authority crimes, before Mary burned 283 people and Elizabeth raised recusancy fines in 1581.",
           "judgementLine": "Turned private faith into deadly state crime",
-          "judgementSpoken": "Changing monarchs turned yesterday's loyal churchgoer into tomorrow's traitor or heretic.",
+          "judgementSpoken": "Most crucially, point one, crimes against the person and authority turned loyal churchgoers into traitors.",
           "boost": [
             "More (1535) & Askew (1546)",
             "Foxe's Book of Martyrs",
@@ -559,9 +559,9 @@
             "Thumb-branding checked"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, monarchs dismantled medieval Church privileges, shutting abbey sanctuaries in 1536 to 1540, limiting Benefit of Clergy with thumb branding, and abolishing Sanctuary in 1623.",
+          "spoken": "Second, Tudor and Stuart kings dismantled Church shields, seeing monasteries shut in 1536 to 1540, thumb-branding checked repeat clergy pleas, and Sanctuary ended completely in 1623.",
           "judgementLine": "Ended medieval Church shields against the Crown",
-          "judgementSpoken": "Breaking with Rome let Tudor and Stuart kings close ancient loopholes protecting felons.",
+          "judgementSpoken": "On point two, breaking with Rome let Tudor and Stuart kings close ancient loopholes protecting felons.",
           "boost": [
             "8 designated refuge towns",
             "James I 1623 abolition",
@@ -594,9 +594,9 @@
             "Brandy & tea smuggling"
           ],
           "color": "#FB7185",
-          "spoken": "Third, continuity in property crime: gentry enclosures and the 1671 Game Act kept poaching a social crime, while new import duties sparked coastal smuggling.",
+          "spoken": "Third, continuity marked property crime as 1671 Game Act fences ensured poaching stayed a social crime, while wartime import duties fuelled brandy and tea smuggling.",
           "judgementLine": "Everyday theft and taxes stayed familiar",
-          "judgementSpoken": "Outside royal religion, ordinary villagers still fought unfair land and tax laws quietly.",
+          "judgementSpoken": "On point three, outside royal religion, ordinary villagers still fought unfair land and tax laws quietly.",
           "boost": [
             "£100 land income bar",
             "Snaring rabbits on commons",
@@ -626,7 +626,7 @@
         "winningNodeIndex": 0,
         "headline": "Royal Supremacy Fused Faith With Treason",
         "sub": "Poaching persisted — state religion drove new executions",
-        "introSpoken": "Verdict: fusing heresy with treason transformed crimes against authority more than anything else.",
+        "introSpoken": "Verdict: Royal Supremacy fused faith with treason. Let's weigh all three.",
         "counter": "Everyday petty theft and rural poaching showed stubborn continuity because poor labourers still resisted wealthy landlords' laws."
       }
     },
@@ -648,9 +648,9 @@
             "Abbeys shut (1536–40)"
           ],
           "color": "#38BDF8",
-          "spoken": "First, new definitions of crime in the sixteenth century grew from economic shocks: population doubled, enclosures evicted tenants, and closing abbeys ended relief.",
+          "spoken": "First, new crimes grew from economic shocks as population rose from 2.4 million to 4.1 million, sheep enclosures evicted tenants, and abbeys shut in 1536 to 1540.",
           "judgementLine": "Created crowds of homeless masterless workers",
-          "judgementSpoken": "Rising food prices and lost land left thousands begging without work or shelter.",
+          "judgementSpoken": "Most crucially, point one, new definitions followed rising prices and lost land leaving thousands begging.",
           "boost": [
             "Population & low wages",
             "Sheep enclosures & abbeys",
@@ -683,9 +683,9 @@
             "1601 Poor Law, Bridewell"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, continued use of corporal and capital punishment met vagrant panic: Harman's 1567 book spurred 1572 ear-boring before the 1601 Poor Law and Bridewells.",
+          "spoken": "Second, harsh corporal and capital punishment met vagrant panic, as Thomas Harman in 1567 spurred the 1572 ear-boring Act before the 1601 Poor Law and Bridewell.",
           "judgementLine": "Blended harsh deterrence with basic parish aid",
-          "judgementSpoken": "Scary pamphlets exaggerated vagrant gangs until parish taxes and Bridewells managed the poor.",
+          "judgementSpoken": "On point two, scary pamphlets exaggerated vagrant gangs until parish taxes and Bridewells managed the poor.",
           "boost": [
             "Harman 1567 print panic",
             "1572 whipping & hanging",
@@ -718,9 +718,9 @@
             "Corrupt thief-takers"
           ],
           "color": "#FB7185",
-          "spoken": "Third, authorities and local communities in law enforcement stretched thin as London topped 500,000, overwhelming town watchmen and unpaid constables.",
+          "spoken": "Third, authorities and local communities struggled as London hit 500,000 by 1700, overwhelming town watchmen with bells and exposing corrupt thief-takers hunting rewards for profit.",
           "judgementLine": "Stretched old village policing past its limits",
-          "judgementSpoken": "Lantern-carrying watchmen could not stop mobile thieves across crowded, unlit city alleys.",
+          "judgementSpoken": "On point three, unpaid law enforcement could not stop mobile thieves across crowded, unlit city alleys.",
           "boost": [
             "London topped 500,000",
             "Town watchmen (Charlies)",
@@ -750,7 +750,7 @@
         "winningNodeIndex": 0,
         "headline": "Economic Shocks Triggered Tudor Vagrant Panic",
         "sub": "Pamphlets stoked fear — poverty drove men onto roads",
-        "introSpoken": "Verdict: economic hardship from population growth, enclosures, and lost abbey relief drove the Tudor vagabondage crisis.",
+        "introSpoken": "Verdict: economic shocks triggered Tudor vagrant panic. Let's weigh all three.",
         "counter": "Thomas Harman's alarming printed pamphlets turned wealthy gentry fear into savage whipping, ear-boring, and Bridewell laws."
       }
     },
@@ -772,9 +772,9 @@
             "Hanged, drawn, quartered"
           ],
           "color": "#38BDF8",
-          "spoken": "First, continuity in treason: after Robert Catesby's plotters hid thirty-six barrels beneath Parliament in 1605, the Monteagle letter stopped them and eight died hanged, drawn, and quartered.",
+          "spoken": "First, treason stayed brutally familiar after plotters hid thirty-six barrels under the Lords, the Monteagle letter and rack exposed them, and eight died hanged, drawn, and quartered.",
           "judgementLine": "Copied medieval terror against state traitors",
-          "judgementSpoken": "Brutal public execution sent the exact same medieval warning against plotting royal death.",
+          "judgementSpoken": "On point one, brutal public execution sent the exact medieval warning against plotting royal death.",
           "boost": [
             "Catesby & Guy Fawkes",
             "Cecil kept rack secret",
@@ -807,9 +807,9 @@
             "50,000–80,000 convicts"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, introducing transportation from around 1615 sent convicts to North America for seven or fourteen years, creating a middle penalty.",
+          "spoken": "Second, transportation to America from around 1615 to 1776 brought seven or fourteen-year sentences, shipping 50,000 to 80,000 convicts overseas as a new middle penalty.",
           "judgementLine": "Middle penalty between whipping and death",
-          "judgementSpoken": "Shipping felons across the Atlantic cleared crowded gaols while supplying colonial tobacco farms.",
+          "judgementSpoken": "Most crucially, point two, introducing transportation cleared crowded gaols and supplied colonial tobacco farms.",
           "boost": [
             "Middle penalty, no prisons",
             "7 & 14-year sentences",
@@ -842,9 +842,9 @@
             "Executions fell slightly"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the 1688 start of the Bloody Code put death on fifty crimes, including stealing five shillings, yet actual hangings fell slightly through pardons and transportation.",
+          "spoken": "Third, the Bloody Code began with fifty capital laws in 1688, where five-shilling theft carried death, yet actual executions fell slightly through royal pardons and transportation.",
           "judgementLine": "Used terrifying paper laws to guard property",
-          "judgementSpoken": "Without paid police, rich MPs hoped savage death laws would scare off thieves.",
+          "judgementSpoken": "On point three, without paid police, rich MPs hoped savage death laws would scare off thieves.",
           "boost": [
             "Wealthy MPs guarded wealth",
             "No paid police force",
@@ -874,7 +874,7 @@
         "winningNodeIndex": 1,
         "headline": "Transportation Opened a New Middle Penalty",
         "sub": "Treason stayed brutal — exile replaced many hangings",
-        "introSpoken": "Verdict: transportation to North America brought the biggest practical shift in seventeenth-century punishment.",
+        "introSpoken": "Verdict: transportation opened a new middle penalty. Let's weigh all three.",
         "counter": "The 1606 executions of the Gunpowder Plotters showed total continuity with medieval public terror against traitors."
       }
     },
@@ -896,9 +896,9 @@
             "Devil pacts & familiars"
           ],
           "color": "#38BDF8",
-          "spoken": "First, secular laws made magic a capital crime: Elizabeth's 1563 Act hanged killers by magic, while James I's Daemonologie and 1604 Act hanged anyone consulting evil spirits.",
+          "spoken": "First, the 1563 and 1604 Witchcraft Acts made magic capital, while James the First's Daemonologie taught judges to fear devil pacts and animal familiars.",
           "judgementLine": "Turned village magic fears into hangings",
-          "judgementSpoken": "Royal endorsement made respectable judges take devil pacts and animal familiars seriously.",
+          "judgementSpoken": "On point one, royal endorsement made respectable judges take devil pacts and animal familiars seriously.",
           "boost": [
             "1563 Witchcraft Act",
             "James I & Daemonologie",
@@ -931,9 +931,9 @@
             "Poor widows scapegoated"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, the English Civil War halted calm royal circuit judges across Puritan East Anglia, where taxes, bad harvests, and fear of Satan turned neighbours against poor widows.",
+          "spoken": "Second, the Civil War stopped judges riding circuits, unleashing Puritan East Anglia fear amid heavy war taxes and poor harvests where poor widows were scapegoated.",
           "judgementLine": "Removed central checks amid wartime village fear",
-          "judgementSpoken": "Scared towns blamed sudden illness or spoiled butter on desperate elderly begging women.",
+          "judgementSpoken": "Most crucially, point two, scared towns blamed sudden illness or spoiled butter on desperate elderly women.",
           "boost": [
             "Civil War halted judges",
             "Puritan war tax hardship",
@@ -966,9 +966,9 @@
             "112–200 hanged, felon"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Matthew Hopkins charged £23 fees and bypassed torture bans; the punishment of those convicted was hanging, sending 112 to 200 to the gallows.",
+          "spoken": "Third, Matthew Hopkins charged £23 fees using sleep loss and swimming tests, hanging those convicted as felons and sending 112 to 200 to the gallows.",
           "judgementLine": "Turned fear into profitable mass executions",
-          "judgementSpoken": "Profit motives and sleepless questioning forced tired women into impossible confessions.",
+          "judgementSpoken": "On point three, profit motives and sleepless questioning forced exhausted women into impossible false confessions.",
           "boost": [
             "Hopkins £23 parish fees",
             "Sleep loss & swimming",
@@ -998,7 +998,7 @@
         "winningNodeIndex": 1,
         "headline": "Civil War Chaos Unleashed Puritan Panic",
         "sub": "Hopkins lit the match — war removed legal brakes",
-        "introSpoken": "Verdict: Civil War disruption across Puritan East Anglia mattered most for fuelling the 1645–47 witch-hunts.",
+        "introSpoken": "Verdict: Civil War chaos unleashed Puritan panic. Let's weigh all three.",
         "counter": "Matthew Hopkins's £23 fees and illegal sleep deprivation directly multiplied convictions across towns that might never have prosecuted alone."
       }
     },
@@ -1020,9 +1020,9 @@
             "Banks & railways beat it"
           ],
           "color": "#38BDF8",
-          "spoken": "First, crimes against the person, property, and authority shifted as armed highwaymen hit gold stagecoaches, resisting 1772 hanging laws until banks and railways ended robbery.",
+          "spoken": "First, armed highwaymen like Dick Turpin in 1739 robbed gold coaches, defying the 1772 Robbery death Act until numbered banks, patrols, and railways beat highway robbery.",
           "judgementLine": "Practical travel changes beat hanging laws",
-          "judgementSpoken": "Paper death threats failed; banknotes, armed patrols, and steam trains removed the opportunity.",
+          "judgementSpoken": "On point one, crimes against person and authority defied threats until banks and trains ended robbery.",
           "boost": [
             "Turnpikes & gold guineas",
             "Dick Turpin & 1772 Act",
@@ -1055,9 +1055,9 @@
             "Pitt cut tea tax 12.5%"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, wartime taxes above 100% drove huge gangs like the Hawkhurst Gang to murder informers, and smuggling collapsed only when Prime Minister Pitt cut tea tax to 12.5% in 1784.",
+          "spoken": "Second, over 100 percent import tax fuelled the brutal Hawkhurst Gang in 1747 to 1748 until Prime Minister Pitt cut the tea tax to 12.5 percent.",
           "judgementLine": "Public demand shielded violent smugglers",
-          "judgementSpoken": "Even parsons and judges bought cheap smuggled brandy, starving customs officers of help.",
+          "judgementSpoken": "On point two, even parsons and judges bought cheap smuggled brandy, starving customs officers of help.",
           "boost": [
             "Import duties over 100%",
             "Hawkhurst Gang (1747–48)",
@@ -1090,9 +1090,9 @@
             "Juries: pious perjury"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the 1723 Waltham Black Act added fifty capital offences for soot-faced poachers, yet sympathetic juries dodged executions through pious perjury until Peel repealed it in 1823.",
+          "spoken": "Third, the 1723 Waltham Black Act added fifty-plus new death crimes for poachers, yet sympathetic juries used pious perjury to spare neighbours until repeal in 1823.",
           "judgementLine": "Unjust laws broke jury trust in hanging",
-          "judgementSpoken": "Refusing to hang hungry neighbours turned the Bloody Code into an empty paper threat.",
+          "judgementSpoken": "Most crucially, point three, refusing to hang hungry neighbours turned the Bloody Code into an empty threat.",
           "boost": [
             "Waltham Blacks (1723)",
             "Neighbours hid poachers",
@@ -1122,7 +1122,7 @@
         "winningNodeIndex": 2,
         "headline": "Public Support & Jury Mercy Broke Deterrence",
         "sub": "Harsh laws failed — juries would not hang neighbours",
-        "introSpoken": "Verdict: widespread public support and jury pious perjury made the Bloody Code fail against social crime.",
+        "introSpoken": "Verdict: public support and jury mercy broke deterrence. Let's weigh all three.",
         "counter": "Cutting profits worked fastest: Pitt's 1784 tea tax cut crushed smuggling, while banks and railways ended highway robbery."
       }
     },
@@ -1144,9 +1144,9 @@
             "Royal Society scepticism"
           ],
           "color": "#38BDF8",
-          "spoken": "First, a dramatic change: Enlightenment science after the 1660 Royal Society ended witchcraft hangings, so the 1736 Witchcraft Act reclassified claiming magic as petty fraud carrying prison.",
+          "spoken": "First, Royal Society scepticism ended elite belief in witches, so the 1736 Witchcraft Act ended executions and treated claiming magic as petty fraud carrying prison.",
           "judgementLine": "Science removed magic from hanging courts",
-          "judgementSpoken": "Educated judges stopped blaming storms or sickness on witches, demanding physical evidence.",
+          "judgementSpoken": "On point one, educated judges stopped blaming storms or sickness on witches, demanding physical evidence.",
           "boost": [
             "Royal Society science",
             "1736 Act: magic as fraud",
@@ -1179,9 +1179,9 @@
             "Swing Riots panic (1830)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, continuity in elite fear: even after repealing the Combination Acts allowed unions in 1824 to 1825, landowners haunted by French revolution and Swing Riots crushed seven-shilling Dorset farmworkers.",
+          "spoken": "Second, despite the repealed Combination Act in 1824, Swing Riots panic in 1830 terrified landowners who crushed farmworkers protesting seven-shilling weekly Dorset wages.",
           "judgementLine": "Rulers still feared organised lower-class power",
-          "judgementSpoken": "As in 1351 and 1688, rich magistrates used old laws to guard wages and property.",
+          "judgementSpoken": "On point two, rich magistrates used old laws just as before to guard wages and property.",
           "boost": [
             "Cut from 9s to 7s a week",
             "Friendly Society union",
@@ -1214,9 +1214,9 @@
             "Free pardon won (1836)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, shifting public power: after six Tolpuddle men got seven years' transportation, 100,000 London marchers and an 800,000-signature petition forced a free pardon in 1836.",
+          "spoken": "Third, after six Tolpuddle men faced seven years' Australia exile, 100,000 marched in 1834 with a huge petition until a free pardon was won in 1836.",
           "judgementLine": "Mass public outrage overturned unfair sentences",
-          "judgementSpoken": "Peaceful press campaigns showed ordinary citizens could now push back against elite courts.",
+          "judgementSpoken": "Most crucially, point three, peaceful press campaigns showed ordinary citizens could challenge unfair elite courts.",
           "boost": [
             "7 yrs Australia (1834)",
             "100,000 march & petition",
@@ -1246,7 +1246,7 @@
         "winningNodeIndex": 2,
         "headline": "Public Campaigns Won New Legal Protections",
         "sub": "Science ended magic — mass protest freed workers",
-        "introSpoken": "Verdict: mass peaceful protest freeing the Tolpuddle Martyrs signalled the biggest shift in who shaped crime law.",
+        "introSpoken": "Verdict: public campaigns won new legal protections. Let's weigh all three.",
         "counter": "The 1736 Witchcraft Act proved just as decisive by stripping supernatural beliefs out of Britain's criminal courts forever."
       }
     },
@@ -1268,9 +1268,9 @@
             "Hue & Cry paper & Horse"
           ],
           "color": "#38BDF8",
-          "spoken": "First, authorities and local communities in law enforcement evolved as Henry Fielding's Bow Street Runners replaced corrupt thief-takers before 1805 Horse Patrols.",
+          "spoken": "First, Henry Fielding in 1749 launched the salaried Bow Street Runners, followed by John Fielding's Hue and Cry paper and the armed Horse Patrol in 1805.",
           "judgementLine": "Proved salaried honest officers deterred crime",
-          "judgementSpoken": "Small paid London teams paved the way for Britain's first uniformed police force.",
+          "judgementSpoken": "On point one, authorities and local communities saw paid London teams replace unpaid parish amateurs.",
           "boost": [
             "No. 4 Bow Street (1749)",
             "John Fielding Hue & Cry",
@@ -1303,9 +1303,9 @@
             "1856 compulsory Act"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, our case study of Robert Peel highlights his contribution to penal reform, the 1829 Metropolitan Police, and the compulsory 1856 Police Act.",
+          "spoken": "Second, Robert Peel's 1829 Metropolitan Police hired paid Peelers, growing from 1,000 to 3,000 men before the 1856 compulsory Act created paid forces nationwide.",
           "judgementLine": "Built Britain's first national paid police",
-          "judgementSpoken": "Blue uniforms, fixed beats, and Treasury grants replaced unpaid parish amateurs forever.",
+          "judgementSpoken": "Most crucially, point two, this case study shows Peel's contribution to penal reform reshaped British policing.",
           "boost": [
             "Blue coats, no guns",
             "1835 & 1839 voluntary",
@@ -1338,9 +1338,9 @@
             "Vincent built CID (1878)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, specialist detection: after the 1842 Detective Branch suffered the 1877 Turf Fraud bribery scandal, Howard Vincent founded CID in 1878 with 250 plain-clothes detectives.",
+          "spoken": "Third, after the 1842 Detective Branch suffered the 1877 Turf Fraud Scandal over bribery, Howard Vincent built CID in 1878 with 250 plain-clothes detectives.",
           "judgementLine": "Added specialist detectives beyond uniforms",
-          "judgementSpoken": "Telegraphs, photographs, and trained detectives finally caught cunning fraudsters out of uniform.",
+          "judgementSpoken": "On point three, telegraphs, photographs, and trained detectives caught cunning fraudsters working out of uniform.",
           "boost": [
             "8-man 1842 plain-clothes",
             "3 detectives jailed bribery",
@@ -1370,7 +1370,7 @@
         "winningNodeIndex": 1,
         "headline": "Peel's Met & 1856 Act Nationalised Policing",
         "sub": "Runners piloted ideas — Peel built the modern force",
-        "introSpoken": "Verdict: Robert Peel's 1829 Metropolitan Police and the 1856 Act produced the biggest shift in policing.",
+        "introSpoken": "Verdict: Peel's Metropolitan Police and the 1856 Act nationalised policing. Let's weigh all three.",
         "counter": "Howard Vincent's 1878 CID marked an essential second leap by adding plain-clothes detective skill alongside uniformed beats."
       }
     },
@@ -1392,9 +1392,9 @@
             "Public death ended 1868"
           ],
           "color": "#38BDF8",
-          "spoken": "First, changing views on the purpose of punishment cut Bloody Code laws from 222 to four by 1861, ending public execution in 1868.",
+          "spoken": "First, changing views on punishment slashed 222 death laws in 1810 to only four by 1861, before public death ended in 1868 behind prison walls.",
           "judgementLine": "Replaced rowdy scaffolds with private justice",
-          "judgementSpoken": "Drunken crowds mocking hangings proved brutal theatre failed to deter street theft.",
+          "judgementSpoken": "Most crucially, point one, new views on punishment's purpose stopped drunken crowds mocking public scaffolds.",
           "boost": [
             "222 Bloody Code laws",
             "Peel cut to 4 by 1861",
@@ -1427,9 +1427,9 @@
             "Elizabeth Fry Newgate"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, reform pioneers: Britain shipped 160,000 convicts to Australia from 1787 until 1868, while John Howard and Elizabeth Fry fought typhus, corrupt gaolers, and filthy mixed cells.",
+          "spoken": "Second, Britain exiled 160,000 to Australia while John Howard's 1777 book and Elizabeth Fry at Newgate campaigned against typhus, corrupt gaolers, and overcrowded mixed cells.",
           "judgementLine": "Turned gaols into cleaner reformative places",
-          "judgementSpoken": "Christian reformers insisted prisoners needed health, schooling, and work to change their lives.",
+          "judgementSpoken": "On point two, ending transportation and reformer campaigns insisted inmates needed health, schooling, and work.",
           "boost": [
             "Australia (1787–1868)",
             "Howard & 1774 Gaol Acts",
@@ -1462,9 +1462,9 @@
             "1865 Silent System harsh"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Pentonville Prison in the mid nineteenth century tested the separate system in operation, showing clean cells yet triggering twenty-two breakdowns before Du Cane's Silent System.",
+          "spoken": "Third, Pentonville in 1842 ran the separate system in operation, causing twenty-two breakdowns in eight years before the 1865 Silent System brought harsh deterrence back.",
           "judgementLine": "Reform ideals gave way to cruel deterrence",
-          "judgementSpoken": "Isolation damaged minds, and 1860s crime panics pushed prisons back toward strict pain.",
+          "judgementSpoken": "On point three, mid nineteenth century isolation damaged minds, pushing prisons back towards strict pain.",
           "boost": [
             "Pentonville separate 1842",
             "Cloth masks & breakdowns",
@@ -1494,7 +1494,7 @@
         "winningNodeIndex": 0,
         "headline": "Prisons Replaced Gallows & Exile Completely",
         "sub": "Reformers cleaned cells — harsh deterrence returned",
-        "introSpoken": "Verdict: ending the Bloody Code and public hangings pushed prisons permanently to the centre of punishment.",
+        "introSpoken": "Verdict: prisons replaced gallows and exile completely. Let's weigh all three.",
         "counter": "Du Cane's 1865 Silent System proved Victorian reformers hit a fierce limit as cruelty quickly returned inside hard-labour cells."
       }
     },
@@ -1516,9 +1516,9 @@
             "People-trafficking gangs"
           ],
           "color": "#38BDF8",
-          "spoken": "First, continuity in crimes against the person, property, and authority: new forms of theft include car crime and cybercrime, alongside drug and tobacco smuggling.",
+          "spoken": "First, continuity marked crimes against property through car theft and cybercrime online, alongside smuggling untaxed tobacco, illegal drugs, and ruthless people-trafficking gangs crossing borders.",
           "judgementLine": "Ancient greed operated at global digital scale",
-          "judgementSpoken": "Stealing and dodging taxes stayed familiar, though internet fraud and lorries expanded reach.",
+          "judgementSpoken": "On point one, new forms of theft hit property and the person as internet fraud expanded.",
           "boost": [
             "Shoplifting & card fraud",
             "Phishing & ransomware",
@@ -1551,9 +1551,9 @@
             "52 killed, 770 hurt"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, continuity in crimes against authority: like the 1605 Gunpowder Plot, modern terrorism used violence to pressure governments, from IRA mainland bombs to the 7 July 2005 London attacks.",
+          "spoken": "Second, terrorism mirrored earlier plots against authority, spanning IRA mainland bombings to the 7 July 2005 London attacks that left fifty-two killed and 770 hurt.",
           "judgementLine": "Modern explosives magnified political terror",
-          "judgementSpoken": "Live television news beamed small extremist cells' bombings straight into every home instantly.",
+          "judgementSpoken": "On point two, live television news beamed small extremist cells' bombings straight into every home instantly.",
           "boost": [
             "Like 1605 Gunpowder Plot",
             "1970s–90s IRA car bombs",
@@ -1586,9 +1586,9 @@
             "1971 Drugs & 1967 Acts"
           ],
           "color": "#FB7185",
-          "spoken": "Third, changing definitions added driving offences like 1934 tests and 1967 breathalysers, race crimes, and 1971 drug classes, while decriminalising private homosexuality.",
+          "spoken": "Third, new definitions added 1934 driving tests, 1967 breathalysers, 1965 and 1968 Race Acts, and 1971 Drugs classes, while 1967 Acts decriminalised private homosexuality.",
           "judgementLine": "Shifting values made and unmade crimes",
-          "judgementSpoken": "Parliament banned deadly habits and prejudice while lifting bans on private adult choices.",
+          "judgementSpoken": "Most crucially, point three, driving offences and social laws banned harm while decriminalising private choices.",
           "boost": [
             "7,000 road deaths a year",
             "2005 & 2006 hate crimes",
@@ -1618,7 +1618,7 @@
         "winningNodeIndex": 2,
         "headline": "Social Values Redefined Modern Crime Completely",
         "sub": "Thieves stayed — driving, hate & 1967 laws shifted",
-        "introSpoken": "Verdict: new driving, race, drug, and 1967 decriminalisation laws created the biggest shift in modern crime.",
+        "introSpoken": "Verdict: social values redefined modern crime completely. Let's weigh all three.",
         "counter": "Motives behind theft, smuggling, and political terrorism showed strong continuity stretching straight back to medieval England."
       }
     },
@@ -1640,9 +1640,9 @@
             "PCSOs added in 2002"
           ],
           "color": "#38BDF8",
-          "spoken": "First, authorities and local communities in law enforcement still work together: Mollington started Neighbourhood Watch in 1982, and PCSOs restored beats in 2002.",
+          "spoken": "First, authorities and local communities partnered through Neighbourhood Watch in 1982, growing past 150,000 street groups before PCSOs were added in 2002 on local beats.",
           "judgementLine": "Echoed medieval neighbours watching out together",
-          "judgementSpoken": "Even digital police forces still relied on local residents spotting burglary early.",
+          "judgementSpoken": "On point one, modern law enforcement still relied on local residents spotting burglary early.",
           "boost": [
             "Mollington, Cheshire 1982",
             "Stronger in rich suburbs",
@@ -1675,9 +1675,9 @@
             "National Crime Agency"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, rising specialisation: women joined regular London patrols in 1919, while forces built expert Fraud, Armed Response, Special Branch, cybercrime squads, and the National Crime Agency.",
+          "spoken": "Second, specialisation grew as women joined regular patrols in 1919, alongside expert Fraud, Armed Response, and Special Branch squads linked by the National Crime Agency.",
           "judgementLine": "Replaced beat generalists with trained experts",
-          "judgementSpoken": "Modern financial fraud and armed gangs demanded dedicated national teams working together.",
+          "judgementSpoken": "On point two, specialised police teams tackled modern financial fraud and armed gangs across Britain.",
           "boost": [
             "Equal pay in the 1970s",
             "Dog handlers & cyber units",
@@ -1710,9 +1710,9 @@
             "Locks, CCTV & Prevent"
           ],
           "color": "#FB7185",
-          "spoken": "Third, science and prevention: 999 calls in 1937, the 1974 Police National Computer, 1901 fingerprints, and 1984 DNA profiling transformed detection alongside CCTV, alarms, and Prevent.",
+          "spoken": "Third, 1937 brought 999 calls and 1974 the PNC, beside 1901 fingerprints, 1984 DNA profiling, and prevention through locks, CCTV, and school Prevent work.",
           "judgementLine": "Solved unseen clues and cut easy targets",
-          "judgementSpoken": "One tiny hair or drop of saliva now convicted criminals even without eyewitnesses.",
+          "judgementSpoken": "Most crucially, point three, forensic technology let one tiny hair convict criminals without eyewitnesses.",
           "boost": [
             "Cars, radios & ANPR scans",
             "Alec Jeffreys & Pitchfork",
@@ -1742,7 +1742,7 @@
         "winningNodeIndex": 2,
         "headline": "Science, Computing & DNA Transformed Detection",
         "sub": "Watch groups stayed — forensic DNA sealed verdicts",
-        "introSpoken": "Verdict: science and technology—from 999 and the PNC to DNA profiling—drove the biggest shift in modern policing.",
+        "introSpoken": "Verdict: science, computing, and DNA transformed detection. Let's weigh all three.",
         "counter": "Neighbourhood Watch and PCSOs proved local human presence still mattered just as much as cameras and laboratory scans."
       }
     },
@@ -1764,9 +1764,9 @@
             "1939 civilian panels"
           ],
           "color": "#38BDF8",
-          "spoken": "First, treatment of Conscientious Objectors in the First and Second World Wars shifted from harsh 1916 military tribunals to fairer 1939 civilian judge panels.",
+          "spoken": "First, Conscientious Objectors shifted from harsh 1916 military tribunals that saw 1,500 absolutists jailed to fairer 1939 civilian panels during the Second World War.",
           "judgementLine": "Swapped army punishment for useful civilian work",
-          "judgementSpoken": "Ashamed of 1916 prison deaths, ministers gave Second World War pacifists fairer hearings.",
+          "judgementSpoken": "On point one, ashamed of 1916 prison deaths, ministers gave pacifists in both World Wars fairer hearings.",
           "boost": [
             "1916 military tribunals",
             "Dartmoor & Dyce deaths",
@@ -1799,9 +1799,9 @@
             "1902 Borstal to YOIs"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, open prisons began in 1933, 1948 ended hard labour, and specialised treatment of young offenders moved from 1902 Borstals to YOIs.",
+          "spoken": "Second, open prisons started from 1933, the 1948 Reform Act ended hard labour, and young offenders moved from 1902 Borstal sites to modern YOIs.",
           "judgementLine": "Shifted focus from torment toward rehabilitation",
-          "judgementSpoken": "Separating trusted or young offenders from hardened adults aimed to stop reoffending early.",
+          "judgementSpoken": "On point two, separating trusted or young offenders from hardened adults aimed to stop reoffending early.",
           "boost": [
             "Paterson & 1948 Reform",
             "Open prisons (1933)",
@@ -1834,9 +1834,9 @@
             "Tagging & restorative"
           ],
           "color": "#FB7185",
-          "spoken": "Third, community alternatives: overcrowded jails above 85,000 inmates and £40,000 annual cell costs drove 1907 probation, 1967 parole, 1972 community service, tagging, and restorative justice.",
+          "spoken": "Third, overcrowded jails led to 1907 probation officers, 1967 parole, 1972 Community Service, electronic tagging, and restorative justice keeping minor offenders working outside cells.",
           "judgementLine": "Cut crowding while keeping offenders working",
-          "judgementSpoken": "Supervising minor offenders outside cells saved huge sums and kept families intact.",
+          "judgementSpoken": "Most crucially, point three, supervising minor offenders outside cells saved huge sums and kept families intact.",
           "boost": [
             "1907 Probation & parole",
             "1972 Community Service",
@@ -1866,7 +1866,7 @@
         "winningNodeIndex": 2,
         "headline": "Non-Custodial Options Transformed Sentencing",
         "sub": "Prisons softened — community sentences took centre stage",
-        "introSpoken": "Verdict: developing non-custodial alternatives like probation, community service, and tagging reshaped modern punishment most.",
+        "introSpoken": "Verdict: non-custodial options transformed sentencing. Let's weigh all three.",
         "counter": "Second World War civilian tribunals equally showed how quickly British fairness changed once ministers rejected 1916 prison deaths."
       }
     },
@@ -1888,9 +1888,9 @@
             "Under-18 ban (1933)"
           ],
           "color": "#38BDF8",
-          "spoken": "First, tragic miscarriages shook faith in infallibility: Timothy Evans was wrongly hanged in 1950, and battered mother Ruth Ellis became the last woman hanged in 1955.",
+          "spoken": "First, after the 1933 under-18 hanging ban, tragic cases saw Timothy Evans wrongly hanged in 1950 and Ruth Ellis hanged in 1955, shaking faith in justice.",
           "judgementLine": "Exposed fatal mistakes hanging could never fix",
-          "judgementSpoken": "Discovering John Christie's victims proved British courts really did execute innocent people.",
+          "judgementSpoken": "On point one, discovering John Christie's victims proved British courts really did execute innocent people.",
           "boost": [
             "1908 & 1933 youth limits",
             "Timothy Evans (1950)",
@@ -1923,9 +1923,9 @@
             "Hanged 28 January 1953"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, the Derek Bentley case outraged Britain: though sixteen-year-old Craig shot PC Sidney Miles while Bentley was held, unarmed Bentley died at Wandsworth on 28 January 1953.",
+          "spoken": "Second, Derek Bentley had a mental age of ten in 1952, allegedly shouting 'Let him have it, Chris', and was hanged on 28 January 1953.",
           "judgementLine": "Turned joint-enterprise hanging into a scandal",
-          "judgementSpoken": "Hanging a vulnerable teenager while the gunman lived exposed the reprieve lottery.",
+          "judgementSpoken": "Most crucially, point two, hanging a vulnerable teenager while the gunman lived exposed the reprieve lottery.",
           "boost": [
             "Croydon roof (1952)",
             "200 MPs & Maxwell Fyfe",
@@ -1958,9 +1958,9 @@
             "Permanent 1969 & 1998"
           ],
           "color": "#FB7185",
-          "spoken": "Third, failing compromises pushed reform: the 1957 Homicide Act's five hanging types looked absurd, so Sydney Silverman's 1965 Act suspended hanging before MPs abolished it permanently in 1969 and 1998.",
+          "spoken": "Third, the 1957 Homicide Act kept five hanging types before Sydney Silverman led the 1965 suspension, followed by permanent abolition in 1969 and 1998.",
           "judgementLine": "MPs led ahead of 60%+ pro-hanging polls",
-          "judgementSpoken": "Lawmakers chose human rights over angry opinion polls to end irreversible executions.",
+          "judgementSpoken": "On point three, lawmakers chose human rights over angry opinion polls to end irreversible executions.",
           "boost": [
             "Shooting vs poison anomaly",
             "Final hangings August 1964",
@@ -1990,7 +1990,7 @@
         "winningNodeIndex": 1,
         "headline": "Derek Bentley Made Hanging Politically Unbearable",
         "sub": "Errors alarmed Britain — Bentley broke public faith",
-        "introSpoken": "Verdict: the Derek Bentley miscarriage of 1952–53 was the turning point that discredited mandatory hanging.",
+        "introSpoken": "Verdict: Derek Bentley made hanging politically unbearable. Let's weigh all three.",
         "counter": "Timothy Evans's posthumous innocence and Ruth Ellis's harsh execution turned one scandal into an unstoppable moral case for abolition."
       }
     },
@@ -2012,9 +2012,9 @@
             "1,200 women & 4d beds"
           ],
           "color": "#38BDF8",
-          "spoken": "First, life in Whitechapel as an inner city area of poverty and discontent saw overcrowded rookeries like Dorset Street, where Booth proved 35.7% lived in poverty.",
+          "spoken": "First, Whitechapel's overcrowded Dorset Street rookeries saw Booth prove 35.7 percent lived in poverty, where 1,200 women and desperate locals struggled for fourpence beds.",
           "judgementLine": "Desperation pushed locals to theft and sex work",
-          "judgementSpoken": "Finding fourpence for a bed drove pickpocketing, pubs, and prostitution down dark unlit alleys.",
+          "judgementSpoken": "Most crucially, point one, inner city area poverty and discontent drove theft down dark alleys.",
           "boost": [
             "Flower, Dean & Dorset St",
             "Charles Booth 1889 map",
@@ -2047,9 +2047,9 @@
             "3s–6s rent blocked poor"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, after the 1875 Artisans' Dwellings Act cleared slums, George Peabody's 1881 estate built 286 clean flats off Royal Mint Street, yet rents of three to six shillings excluded the poorest.",
+          "spoken": "Second, after the 1875 Artisans Act cleared slums, Peabody built 286 clean flats, yet weekly rents of three to six shillings blocked the poorest families.",
           "judgementLine": "Improved sanitation but missed poorest workers",
-          "judgementSpoken": "Clearing rookeries pushed evicted families into even worse overcrowding next door.",
+          "judgementSpoken": "On point two, clearing rookeries revealed stark links between housing and worsening overcrowding next door.",
           "boost": [
             "1875 Artisans Act",
             "286 Peabody flats (1881)",
@@ -2082,9 +2082,9 @@
             "Barnardo's home (1870)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, links between the environment and crime deepened as harsh provision for the poor in the Whitechapel workhouses split families and drove oakum-picking deterrence.",
+          "spoken": "Third, Whitechapel workhouses at South Grove and Baker's Row used oakum picking and stone-breaking deterrence, while Barnardo's home opened in 1870 offering kinder charity.",
           "judgementLine": "Deterrence kept terrified poor on dark streets",
-          "judgementSpoken": "Hating the workhouse like a prison pushed starving locals toward crime instead.",
+          "judgementSpoken": "On point three, harsh workhouse provision pushed starving locals away from relief towards street crime.",
           "boost": [
             "Split husbands & wives",
             "Watery gruel & uniforms",
@@ -2114,7 +2114,7 @@
         "winningNodeIndex": 0,
         "headline": "Overcrowded Slums Trapped Poverty & Crime Together",
         "sub": "Peabody missed the poor — rookeries kept breeding crime",
-        "introSpoken": "Verdict: overcrowded rookery slums and extreme poverty were Whitechapel's biggest underlying challenge.",
+        "introSpoken": "Verdict: overcrowded slums trapped poverty and crime together. Let's weigh all three.",
         "counter": "Dreaded casual wards at Baker's Row reinforced the trap by scaring desperate jobless locals away from legal relief."
       }
     },
@@ -2136,9 +2136,9 @@
             "2d hangover & 4d beds"
           ],
           "color": "#38BDF8",
-          "spoken": "First, a lack of employment opportunities and level of poverty met a prevalence of lodging houses and pubs creating a fluctuating population.",
+          "spoken": "First, scarce London Docks call-on work and over 200 doss-houses holding 8,500 nightly twopence hangover and fourpence beds created a fluctuating population alongside noisy pubs.",
           "judgementLine": "Constant turnover stopped trust in neighbours",
-          "judgementSpoken": "Strangers sleeping three shifts per bed had zero loyalty to local streets or police.",
+          "judgementSpoken": "Most crucially, point one, low job opportunities and high poverty level bred prevalence of anonymous beds.",
           "boost": [
             "London Docks call-on",
             "200+ lodging houses",
@@ -2171,9 +2171,9 @@
             "Jewish charity self-help"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, changing patterns of migration brought the settlement of migrants from Ireland and an increase in Jewish migration during the 1880s from Eastern Europe fleeing Russian pogroms.",
+          "spoken": "Second, migration patterns brought Irish famine settlement, Fenians, and 30,000 Jewish refugees from Eastern Europe in the 1880s using Jewish charity self-help.",
           "judgementLine": "Built tight enclaves facing hostile suspicion",
-          "judgementSpoken": "Language barriers and Jewish self-help kept crime low yet stirred press xenophobia.",
+          "judgementSpoken": "On point two, Jewish charity lowered crime yet newcomers from Ireland faced fierce press xenophobia.",
           "boost": [
             "Special Branch (1883)",
             "Tsar Alexander II pogroms",
@@ -2206,9 +2206,9 @@
             "Attacks on Jews (1888)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, fierce job scarcity sparked resentment over cheap Jewish sweatshop tailoring, Saturday Sabbath friction, socialist clubs at Berner Street, and autumn 1888 attacks on Jewish people.",
+          "spoken": "Third, resentment over cheap sweatshop pay, Saturday Sabbath friction, socialist Berner Street radicals, and sensational press rumours fuelled autumn 1888 attacks on Jews.",
           "judgementLine": "Poverty turned neighbours into scapegoats",
-          "judgementSpoken": "Biased papers claiming no Englishman committed murder ignited street violence in 1888.",
+          "judgementSpoken": "On point three, biased papers claiming no Englishman committed murder ignited street violence in 1888.",
           "boost": [
             "Sweatshops & Sabbath",
             "Berner St Arbeter Fraint",
@@ -2238,7 +2238,7 @@
         "winningNodeIndex": 0,
         "headline": "Fluctuating Lodging Houses Broke Community Ties",
         "sub": "Migrants faced blame — shifting beds hid suspects",
-        "introSpoken": "Verdict: Whitechapel's fluctuating lodging-house population broke the community ties that policing depended on.",
+        "introSpoken": "Verdict: fluctuating lodging houses broke community ties. Let's weigh all three.",
         "counter": "Sweatshop rivalry and autumn 1888 anti-Jewish press panic turned desperate neighbours violently against one another."
       }
     },
@@ -2260,9 +2260,9 @@
             "Home Secretary Matthews"
           ],
           "color": "#38BDF8",
-          "spoken": "First, the national and regional context: the working of the Metropolitan Police left 13,319 officers over five million Londoners, while the quality of police recruits varied and Bloody Sunday wrecked trust.",
+          "spoken": "First, under Home Secretary Matthews, just 13,319 Met officers policed five million Londoners, recruit quality varied, and November 1887 Bloody Sunday wrecked public trust.",
           "judgementLine": "Militarised policing alienated East End workers",
-          "judgementSpoken": "Watching four thousand police crush protesters made locals distrust officers completely.",
+          "judgementSpoken": "On point one, regional context and the working of London policing crushed local trust completely.",
           "boost": [
             "13,319 Met & recruits",
             "Home Sec Henry Matthews",
@@ -2295,9 +2295,9 @@
             "Whistle, truncheon, lamp"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, the organisation of policing in Whitechapel rested on H Division at Leman Street and the beat constable walking fixed routes at 2.5 miles per hour.",
+          "spoken": "Second, H Division had 575 men for 176,000 residents, with beat constables walking fixed 2.5 mile-per-hour routes carrying only a whistle, truncheon, and lamp.",
           "judgementLine": "Too few men covered massive dark shifts",
-          "judgementSpoken": "Predictable routes let clever thieves time every gap between passing police boots.",
+          "judgementSpoken": "On point two, weak policing organisation made predictable routes easy for clever thieves to time.",
           "boost": [
             "Leman St & 575 officers",
             "Fixed 2.5 mph beat",
@@ -2330,9 +2330,9 @@
             "Yiddish language barrier"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the difficulties of policing the slum area of Whitechapel included problems caused by crime and antisocial behaviour: alcohol, prostitution, protection rackets, gangs, violent demonstrations, and attacks on Jewish people.",
+          "spoken": "Third, dark alleys, thick fog, Bessarabian Tigers gangs, alcohol, prostitution, protection rackets, violent demonstrations, attacks on Jews, and a Yiddish language barrier blocked policing.",
           "judgementLine": "Dark maze lanes and fear silenced witnesses",
-          "judgementSpoken": "Linking cellars swallowed fleeing suspects while terrified shopkeepers refused to testify.",
+          "judgementSpoken": "Most crucially, point three, problems caused by gangs and antisocial behaviour frightened shopkeepers into silence.",
           "boost": [
             "Gas lamps main roads only",
             "Booze, pickpockets, sex",
@@ -2362,7 +2362,7 @@
         "winningNodeIndex": 2,
         "headline": "Maze Rookeries, Gangs & Hostility Blocked Policing",
         "sub": "Too few men — dark streets hid every suspect",
-        "introSpoken": "Verdict: dark rookery alleys, violent gangs, and hostile crowds were H Division's toughest daily challenge.",
+        "introSpoken": "Verdict: maze rookeries, gangs, and hostility blocked policing. Let's weigh all three.",
         "counter": "Sir Charles Warren's Bloody Sunday crackdown destroyed working-class trust across London before 1888 even began."
       }
     },
@@ -2384,9 +2384,9 @@
             "No prints or blood tests"
           ],
           "color": "#38BDF8",
-          "spoken": "First, developments in techniques of detective investigation included sketches, photos, and 2,000 interviews under Abberline, yet no fingerprints or blood tests existed.",
+          "spoken": "First, detective investigation under Abberline used 2,000 interviews, 80,000 handbills, sketches, and mortuary photos, yet no fingerprints or blood tests existed in 1888.",
           "judgementLine": "Worked hard without basic forensic science",
-          "judgementSpoken": "Checking slaughterhouses and asylums could not replace fingerprints or modern blood tests.",
+          "judgementSpoken": "Most crucially, point one, older detective techniques lacked fingerprints or blood tests to prove guilt.",
           "boost": [
             "Abberline & 2,000 talks",
             "Sketches, Baxter & photos",
@@ -2419,9 +2419,9 @@
             "Warren wiped chalk clue"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, problems caused by the need for cooperation between the Metropolitan Police, City Police, and Scotland Yard hit crisis after the Double Event chalk clue was wiped.",
+          "spoken": "Second, poor cooperation split the Met, City Police, and Scotland Yard after the 30 September Double Event, when Warren wiped the crucial chalk clue.",
           "judgementLine": "Rival boundaries broke shared crime evidence",
-          "judgementSpoken": "Wiping away the wall message erased potential evidence before City officers photographed it.",
+          "judgementSpoken": "On point two, the need for cooperation mattered because wiping chalk erased vital shared evidence.",
           "boost": [
             "Met vs City Police split",
             "Double Event (30 Sept)",
@@ -2454,9 +2454,9 @@
             "Vigilance Committee 1888"
           ],
           "color": "#FB7185",
-          "spoken": "Third, dealing with the crimes of Jack the Ripper brought added problems caused by the media reporting, 300 hoaxes, and George Lusk's Vigilance Committee.",
+          "spoken": "Third, Jack the Ripper coverage brought Dear Boss press panic, over 300 hoax letters sent to police, and George Lusk's 1888 Vigilance Committee patrols.",
           "judgementLine": "Media hype drowned real clues in noise",
-          "judgementSpoken": "Noisy citizen patrols and fake Ripper letters wasted precious detective hours daily.",
+          "judgementSpoken": "On point three, dealing with hoax letters and citizen patrols wasted precious detective hours daily.",
           "boost": [
             "Press & Dear Boss letter",
             "Over 300 hoax letters",
@@ -2486,7 +2486,7 @@
         "winningNodeIndex": 0,
         "headline": "Lack of Forensics Left Detectives Blind",
         "sub": "Press added noise — missing prints stopped proof",
-        "introSpoken": "Verdict: lacking fingerprints, blood-typing, and modern forensics made catching the killer nearly impossible.",
+        "introSpoken": "Verdict: lack of forensics left detectives blind. Let's weigh all three.",
         "counter": "Rivalry between Met and City Police—highlighted by wiping the Goulston Street chalk clue—destroyed vital shared evidence too."
       }
     },
@@ -2508,9 +2508,9 @@
             "Police, coroners, photos"
           ],
           "color": "#38BDF8",
-          "spoken": "First, local source types include housing and employment records, council records and census returns, Charles Booth's survey, workhouse records, local police records, coroners' reports, photographs, and London newspapers.",
+          "spoken": "First, local sources cover census returns, council and employment records, Charles Booth's survey, workhouse logs, police and coroners' reports, photographs, and London newspapers.",
           "judgementLine": "Rich street detail — watch transient gaps",
-          "judgementSpoken": "Local logs capture real East End streets, though shifting lodgers escaped ten-yearly counts.",
+          "judgementSpoken": "On point one, local source types capture East End streets, though lodgers escaped ten-yearly counts.",
           "boost": [
             "Housing, council, census",
             "Booth & workhouse records",
@@ -2543,9 +2543,9 @@
             "Old Bailey trial records"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, national source types include national newspapers, records of crimes and police investigations, Old Bailey records of trials, and satirical Punch cartoons.",
+          "spoken": "Second, national sources include national press, satirical Punch cartoons, records of crimes and police investigations, and Old Bailey trial records of serious felonies.",
           "judgementLine": "Broad public mood — watch missing petty crime",
-          "judgementSpoken": "Old Bailey files skip unsolved murders and petty thefts heard in local courts.",
+          "judgementSpoken": "On point two, Old Bailey files skip unsolved murders and petty thefts heard in local courts.",
           "boost": [
             "National press & Punch",
             "HO 144 & MEPO 3 files",
@@ -2578,9 +2578,9 @@
             "Pick archival sources"
           ],
           "color": "#FB7185",
-          "spoken": "Third, strong enquiries mean evaluating source strengths and limitations, formulating targeted follow-up questions, and selecting relevant archival sources for follow-up investigations.",
+          "spoken": "Third, strong enquiries mean evaluating source strengths and limitations, framing targeted follow-up questions, and picking the most relevant archival sources for follow-up investigations.",
           "judgementLine": "Match exact question to right archive",
-          "judgementSpoken": "Strong enquiries link one sharp detail directly to the single best archival record.",
+          "judgementSpoken": "Most crucially, point three, formulating targeted questions links one sharp detail to the best archive.",
           "boost": [
             "Content plus provenance",
             "Quote one concrete detail",
@@ -2610,7 +2610,7 @@
         "winningNodeIndex": 2,
         "headline": "Matching Exact Questions to Best Archives",
         "sub": "Records exist — pairing question to archive wins",
-        "introSpoken": "Verdict: evaluating limitations and selecting the exact right archival source is the key enquiry challenge.",
+        "introSpoken": "Verdict: matching exact questions to best archives matters most. Let's weigh all three.",
         "counter": "Relying purely on lurid national newspapers or Punch cartoons misses hard street numbers preserved in Booth's survey and census returns."
       },
       "hasQuickStory": false

@@ -33,6 +33,10 @@ const RAPID_RECAP_AUDIO_VERSIONS = {
   edexcel_medicine: 'bfv2',
   eee: 'bfv2',
   gcse_cold_war: 'bfv2',
+  cme_new: 'bfv2',
+  crime_punishment: 'bfv2',
+  aqa_he_elizabeth_2027_spanish_armada: 'bfv2',
+  aqa_he_norman_2027_battle_of_hastings: 'bfv2',
 };
 
 export function resolveAudioUrl(path) {
