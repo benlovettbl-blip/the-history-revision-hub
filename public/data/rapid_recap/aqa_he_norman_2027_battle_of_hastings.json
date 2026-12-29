@@ -1,0 +1,1315 @@
+{
+  "schemaVersion": "v4-rapid-map-2pass",
+  "unitId": "aqa_he_norman_2027_battle_of_hastings",
+  "unitTitle": "The Battle of Hastings (1066) — 7 Criteria Blurt Audio",
+  "boards": [
+    "AQA GCSE History (8145/2B/A · 2027 Historic Environment)"
+  ],
+  "voiceLabel": "2-Voice Studio British — Zero Music",
+  "lessonCount": 7,
+  "totalDurationSec": 510.8,
+  "lessons": [
+    {
+      "id": "criterion_1",
+      "lessonId": "criterion_1",
+      "hasQuickStory": false,
+      "kt": "Criterion 1",
+      "title": "Location: Sussex Coast, Weald & London Road",
+      "lens": "causation",
+      "lensLabel": "3 FACTORS + VERDICT",
+      "hookQuestion": "Why Did 1066's Decisive Clash Hit Senlac Ridge?",
+      "audioPath": "/audio/rapid_recap/aqa_he_norman_2027_battle_of_hastings/rapid_map_criterion_1.mp3",
+      "totalAudioDuration": 73.29,
+      "avgWpm": 140,
+      "nodes": [
+        {
+          "tag": "COASTAL BASE",
+          "headline": "Pevensey & Hastings Peninsula",
+          "chips": [
+            "St-Valery short crossing",
+            "Pevensey 28 Sept landing",
+            "Anderida Weald box"
+          ],
+          "color": "#38BDF8",
+          "judgementLine": "Gave Normandy a safe base yet one exit",
+          "boost": [
+            "Short Channel crossing",
+            "Pevensey 28 Sept",
+            "Isolated Weald peninsula"
+          ],
+          "boostDetails": [
+            {
+              "title": "Short Channel Crossing",
+              "detail": "Hastings lay straight across the English Channel from Normandy's St-Valery-sur-Somme muster port after six weeks waiting for fair southerly winds.",
+              "link": "Short voyage carried horses, timber fort kits, and 7,000 to 8,000 troops."
+            },
+            {
+              "title": "Pevensey Landing (28 Sept)",
+              "detail": "William's fleet landed unopposed inside ruined Roman stone walls at Pevensey after Harold disbanded his southern fyrd on 8 September.",
+              "link": "Ready-made coastal stone walls protected Norman ships and supplies immediately."
+            },
+            {
+              "title": "Isolated Peninsula",
+              "detail": "Coastal marshes and dense Anderida Weald woodland hemmed Hastings in completely, leaving only one dry track heading inland toward London.",
+              "link": "William had to march north through that narrow corridor to advance."
+            }
+          ]
+        },
+        {
+          "tag": "CHOKEPOINT",
+          "headline": "Blocking the Road to London",
+          "chips": [
+            "Single dry ridgeway",
+            "Sussex estate raids",
+            "Caldbec Hill muster"
+          ],
+          "color": "#F59E0B",
+          "judgementLine": "Locked both armies onto one narrow road",
+          "boost": [
+            "Narrow dry ridgeway",
+            "Sussex estate raids",
+            "Caldbec Hill muster"
+          ],
+          "boostDetails": [
+            {
+              "title": "Narrow Dry Track",
+              "detail": "One narrow sandstone ridgeway threaded north through dense Weald forest, connecting the Hastings peninsula directly toward England's capital at London.",
+              "link": "Harold deployed astride it so William could not slip past unchallenged."
+            },
+            {
+              "title": "Close to Sussex Estates",
+              "detail": "Hastings sat inside Harold's own Godwinson family estates, where Norman raiding parties deliberately burned local villages and crops.",
+              "link": "Calculated raids baited proud King Harold into fighting quickly rather than waiting."
+            },
+            {
+              "title": "Caldbec Hill Muster",
+              "detail": "English troops assembled beside the Hoar Apple Tree at Caldbec Hill before dawn on 14 October, scrambling hastily onto Senlac Ridge.",
+              "link": "Rushed deployment left exhausted housecarls zero time to rest before combat."
+            }
+          ]
+        },
+        {
+          "tag": "AFTERMATH",
+          "headline": "Dover, Winchester & Capital Loop",
+          "chips": [
+            "250-mile south race",
+            "Dover & Winchester",
+            "Berkhamsted submission"
+          ],
+          "color": "#FB7185",
+          "judgementLine": "Two-front distance sealed England's fall",
+          "boost": [
+            "250m from Stamford",
+            "Dover & Channel ports",
+            "Berkhamsted submission"
+          ],
+          "boostDetails": [
+            {
+              "title": "Distance From Stamford",
+              "detail": "Hastings lay roughly 250 miles south of Stamford Bridge, forcing Harold's bruised housecarls into a gruelling march straight down England.",
+              "link": "Dual-front geography handed Normandy a massive physical and timing advantage."
+            },
+            {
+              "title": "Dover & Channel Ports",
+              "detail": "Immediately after Hastings, William captured Dover's cliff fortress and Kent ports before accepting Winchester's royal silver treasury intact.",
+              "link": "Secured ports kept Normandy supplies open while cutting London off completely."
+            },
+            {
+              "title": "Capital Loop & Berkhamsted",
+              "detail": "Circling London westward with burned farms terrified surviving earls and young Edgar Ætheling into formal submission at Berkhamsted in December.",
+              "link": "Strategic geography let William win England's crown without a second battle."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • DECISIVE FACTOR",
+        "winningNodeIndex": 1,
+        "headline": "Location Trapped Both Armies Into One Clash",
+        "sub": "One dry road blocked London while winter forced William to fight",
+        "counter": "Geography fixed where the battle happened — yet human nerve, discipline, and tactical command decided who held Senlac at nightfall."
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 6.389,
+          "voiceEnd": 5.897,
+          "spoken": "Why did the decisive battle of 1066 happen on Senlac Ridge along the road from Hastings to London?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 6.389,
+          "dur": 9.93,
+          "voiceEnd": 9.51,
+          "spoken": "First, a short Channel crossing from St-Valery landed William unopposed inside Pevensey's Roman walls on 28 September, boxed behind marshes and the dense Anderida Weald."
+        },
+        {
+          "stageIdx": 2,
+          "start": 16.319,
+          "dur": 10.43,
+          "voiceEnd": 10.01,
+          "spoken": "Second, William torched Harold's Sussex estates to bait him south; racing to Caldbec Hill before dawn, Harold blocked the single dry ridgeway linking Hastings to London."
+        },
+        {
+          "stageIdx": 3,
+          "start": 26.749,
+          "dur": 12.33,
+          "voiceEnd": 11.53,
+          "spoken": "Third, Senlac lay 250 miles south of Stamford Bridge, draining Harold first; afterwards William seized Dover and Winchester's treasury, forcing Edgar's submission at Berkhamsted."
+        },
+        {
+          "stageIdx": 4,
+          "start": 39.079,
+          "dur": 5.29,
+          "voiceEnd": 4.91,
+          "spoken": "Verdict: location trapped both armies into one clash. Let's weigh all three."
+        },
+        {
+          "stageIdx": 5,
+          "start": 44.369,
+          "dur": 6.06,
+          "voiceEnd": 5.68,
+          "spoken": "On point one, Pevensey sheltered Norman ships while marshes and forest forced William straight inland."
+        },
+        {
+          "stageIdx": 6,
+          "start": 50.429,
+          "dur": 6.86,
+          "voiceEnd": 6.48,
+          "spoken": "Most decisively, point two, Hastings's lone dry forest road trapped both kings into unavoidable battle."
+        },
+        {
+          "stageIdx": 7,
+          "start": 57.289,
+          "dur": 6.45,
+          "voiceEnd": 5.95,
+          "spoken": "On point three, racing 250 miles south drained English stamina and opened London's surrender."
+        },
+        {
+          "stageIdx": 8,
+          "start": 63.739,
+          "dur": 9.55,
+          "voiceEnd": 8.8,
+          "spoken": "Or argue: Geography fixed where the battle happened — yet human nerve, discipline, and tactical command decided who held Senlac at nightfall."
+        }
+      ]
+    },
+    {
+      "id": "criterion_2",
+      "lessonId": "criterion_2",
+      "hasQuickStory": false,
+      "kt": "Criterion 2",
+      "title": "Function: Defensive Cork vs Decisive Conquest",
+      "lens": "causation",
+      "lensLabel": "3 FACTORS + VERDICT",
+      "hookQuestion": "How Did Opposite Battle Aims Shape 14 October?",
+      "audioPath": "/audio/rapid_recap/aqa_he_norman_2027_battle_of_hastings/rapid_map_criterion_2.mp3",
+      "totalAudioDuration": 69.81,
+      "avgWpm": 144.4,
+      "nodes": [
+        {
+          "tag": "HAROLD'S AIM",
+          "headline": "Hold Ground & Wait for Reinforcements",
+          "chips": [
+            "Defensive ridge cork",
+            "Missing Edwin & Morcar",
+            "Static kite shieldwall"
+          ],
+          "color": "#38BDF8",
+          "judgementLine": "Only needed a draw to trap William",
+          "boost": [
+            "Earth-and-shield cork",
+            "Missing northern earls",
+            "Static shieldwall role"
+          ],
+          "boostDetails": [
+            {
+              "title": "Earth-and-Shield Cork",
+              "detail": "Harold used Senlac Ridge strictly to plug the Hastings exit road and survive until darkness brought fresh English shire reinforcements.",
+              "link": "Even a bloody stalemate kept William trapped against a hostile coast."
+            },
+            {
+              "title": "Missing Northern Earls",
+              "detail": "Depleted Anglo-Saxon ranks fought without young Earls Edwin and Morcar, whose northern troops stayed battered after Fulford and Stamford Bridge.",
+              "link": "Delaying past 14 October would have swung manpower sharply toward Harold."
+            },
+            {
+              "title": "Static Shieldwall Role",
+              "detail": "Interlocked kite shields shoulder to shoulder drained uphill Norman horsemen across nine exhausting hours until raw fyrdmen broke rank downhill.",
+              "link": "Tight static defence worked brilliantly so long as everyone kept formation."
+            }
+          ]
+        },
+        {
+          "tag": "WILLIAM'S AIM",
+          "headline": "Break the Line Before Dusk or Winter",
+          "chips": [
+            "Win before supplies fail",
+            "Provoked rapid battle",
+            "Godwinson elite killed"
+          ],
+          "color": "#F59E0B",
+          "judgementLine": "Desperation drove relentless combined attacks",
+          "boost": [
+            "Must win quickly",
+            "Provoke rapid battle",
+            "Eliminate rival dynasty"
+          ],
+          "boostDetails": [
+            {
+              "title": "Must Win Quickly",
+              "detail": "Stranded in hostile southern England with dwindling coastal supplies and winter nearing, Duke William could never settle for a stalemate.",
+              "link": "Urgent pressure forced bold combined-arms attacks against steep prepared English ground."
+            },
+            {
+              "title": "Provoke Rapid Battle",
+              "detail": "Burning Harold's local Sussex estates deliberately provoked the English king into racing straight down from London without waiting for archers.",
+              "link": "Strategic bait gave William the decisive open battle he desperately needed."
+            },
+            {
+              "title": "Eliminate Rival Dynasty",
+              "detail": "Slaying King Harold alongside his loyal brothers Earls Gyrth and Leofwine beside the dragon banner decapitated England's warrior leadership.",
+              "link": "One afternoon left surviving Anglo-Saxon earls too divided to rally resistance."
+            }
+          ]
+        },
+        {
+          "tag": "LONG-TERM ROLE",
+          "headline": "From Killing Field to Abbey & Crown",
+          "chips": [
+            "God's verdict on oath",
+            "Battle Abbey penance",
+            "Crown-exempt abbey"
+          ],
+          "color": "#FB7185",
+          "judgementLine": "Turned battle into lasting Norman legitimacy",
+          "boost": [
+            "Propaganda landmark",
+            "Battle Abbey penance",
+            "Crown-exempt abbey hub"
+          ],
+          "boostDetails": [
+            {
+              "title": "Propaganda Landmark",
+              "detail": "Victory let Norman writers proclaim that God punished Harold's allegedly broken 1064 oath on relics and blessed Norman conquest.",
+              "link": "Divine justification helped William seize English shires over the next twenty years."
+            },
+            {
+              "title": "Battle Abbey Penance",
+              "detail": "William vowed a Benedictine monastery on Senlac Ridge, where contemporary tradition and the Battle Abbey Chronicle place the high altar.",
+              "link": "Monastic prayers turned battlefield bloodshed into visible Norman royal penance."
+            },
+            {
+              "title": "Pilgrim & Estate Hub",
+              "detail": "Battle Abbey held rich tax-free estates and a special royal charter answering directly to the English Crown above local bishops.",
+              "link": "Permanent stone walls anchored Norman Church control straight across conquest ground."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • DECISIVE FACTOR",
+        "winningNodeIndex": 1,
+        "headline": "Time Favoured Harold — Urgency Drove William",
+        "sub": "Harold only needed dusk — starvation forced Norman tactical invention",
+        "counter": "Once King Harold died late in the afternoon, function flipped instantly — England lost both its monarch and its rallying nerve."
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 6.357,
+          "voiceEnd": 5.865,
+          "spoken": "How did King Harold's defensive cork function clash with Duke William's urgent need for decisive conquest?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 6.357,
+          "dur": 9.668,
+          "voiceEnd": 9.259,
+          "spoken": "First, Harold treated Senlac as a defensive ridge cork, locking a static kite shieldwall to hold until dusk while missing northern Earls Edwin and Morcar."
+        },
+        {
+          "stageIdx": 2,
+          "start": 16.025,
+          "dur": 9.78,
+          "voiceEnd": 9.36,
+          "spoken": "Second, short of winter food, William had to win quickly, provoking rapid battle by burning Sussex farms and killing Harold alongside brothers Gyrth and Leofwine."
+        },
+        {
+          "stageIdx": 3,
+          "start": 25.805,
+          "dur": 11.01,
+          "voiceEnd": 10.21,
+          "spoken": "Third, victory framed conquest as God's verdict over Harold's 1064 oath, turning the battlefield into Crown-exempt Benedictine Battle Abbey with its high altar for penance."
+        },
+        {
+          "stageIdx": 4,
+          "start": 36.815,
+          "dur": 5.63,
+          "voiceEnd": 5.25,
+          "spoken": "Verdict: time favoured Harold while urgency drove William. Let's weigh all three."
+        },
+        {
+          "stageIdx": 5,
+          "start": 42.445,
+          "dur": 5.76,
+          "voiceEnd": 5.38,
+          "spoken": "On point one, simply holding the crest until nightfall would pin William against Sussex."
+        },
+        {
+          "stageIdx": 6,
+          "start": 48.205,
+          "dur": 6.5,
+          "voiceEnd": 6.12,
+          "spoken": "Most decisively, point two, facing starvation forced William to innovate until Harold's dynasty fell."
+        },
+        {
+          "stageIdx": 7,
+          "start": 54.705,
+          "dur": 5.677,
+          "voiceEnd": 5.185,
+          "spoken": "On point three, founding Battle Abbey stamped Norman royal penance and faith onto Senlac."
+        },
+        {
+          "stageIdx": 8,
+          "start": 60.382,
+          "dur": 9.43,
+          "voiceEnd": 8.68,
+          "spoken": "Or argue: Once King Harold died late in the afternoon, function flipped instantly — England lost both its monarch and its rallying nerve."
+        }
+      ]
+    },
+    {
+      "id": "criterion_3",
+      "lessonId": "criterion_3",
+      "hasQuickStory": false,
+      "kt": "Criterion 3",
+      "title": "Structure: Senlac Ridge, Slopes & Flanking Ground",
+      "lens": "causation",
+      "lensLabel": "3 FACTORS + VERDICT",
+      "hookQuestion": "How Did Senlac Terrain Blunt Cavalry for 6 Hours?",
+      "audioPath": "/audio/rapid_recap/aqa_he_norman_2027_battle_of_hastings/rapid_map_criterion_3.mp3",
+      "totalAudioDuration": 72.68,
+      "avgWpm": 139.5,
+      "nodes": [
+        {
+          "tag": "THE RIDGE",
+          "headline": "Senlac Crest (~275 ft high)",
+          "chips": [
+            "750m steep ridge crest",
+            "Housecarl shieldwall",
+            "6–10 deep packed ranks"
+          ],
+          "color": "#38BDF8",
+          "judgementLine": "Drained uphill warhorses before shield contact",
+          "boost": [
+            "Steep 750m ridge crest",
+            "Housecarl shieldwall",
+            "Zero flanking charge"
+          ],
+          "boostDetails": [
+            {
+              "title": "Steep 750-Metre Crest",
+              "detail": "Senlac Ridge stretched roughly 750 metres east-west, climbing sharply to around 275 feet above sea level overlooking damp valley floors.",
+              "link": "Steep uphill slope drained heavy warhorse speed before riders hit shields."
+            },
+            {
+              "title": "Housecarl Shieldwall",
+              "detail": "Elite professional housecarls anchored the front row, locking kite shields tightly and swinging two-handed Danish axes downward at charging riders.",
+              "link": "Dense axe-armed walls shattered uphill charges steadily for roughly six hours."
+            },
+            {
+              "title": "Zero Flanking Charge",
+              "detail": "Packed ranks roughly six to ten deep made up for missing cavalry speed through sheer physical weight across the narrow summit.",
+              "link": "Holding that tight ridge made unbroken discipline the entire English battle plan."
+            }
+          ]
+        },
+        {
+          "tag": "FLANKS & REAR",
+          "headline": "Boggy Streams & Anderida Weald",
+          "chips": [
+            "Marshy flanking valleys",
+            "Anderida Weald rear",
+            "Uphill frontal funnel"
+          ],
+          "color": "#F59E0B",
+          "judgementLine": "Protected flanks early yet blocked dusk escape",
+          "boost": [
+            "Marshy flanking valleys",
+            "Anderida Weald rear",
+            "Frontal-only funnel"
+          ],
+          "boostDetails": [
+            {
+              "title": "Marshy Flanking Valleys",
+              "detail": "Soft boggy streams bordered both eastern and western ends of Harold's ridge line, stopping mounted knights sweeping around England's flanks.",
+              "link": "Natural marshland forced William into punishing frontal charges straight uphill."
+            },
+            {
+              "title": "Anderida Weald Rear",
+              "detail": "Dense Anderida Weald woodland pressed tightly behind Harold's rear along the lone escape track, sheltering reserves yet choking dusk flight.",
+              "link": "At nightfall dark woods trapped broken English units against pursuing horsemen."
+            },
+            {
+              "title": "Frontal-Only Funnel",
+              "detail": "Narrow terrain funnelled Norman, Breton, and Franco-Flemish divisions straight up muddy gradients, neutralising William's trained mounted shock edge.",
+              "link": "Terrain temporarily balanced an exhausted infantry army against continental cavalry."
+            }
+          ]
+        },
+        {
+          "tag": "OPPOSITE HILL",
+          "headline": "Telham Hill (~337–360 ft) & Traps",
+          "chips": [
+            "Higher Telham Hill view",
+            "Exposed lower slopes",
+            "Muddy return climb"
+          ],
+          "color": "#FB7185",
+          "judgementLine": "Turned high ground into a downhill trap",
+          "boost": [
+            "Telham assembly ridge",
+            "Exposed lower slopes",
+            "Steep return climb"
+          ],
+          "boostDetails": [
+            {
+              "title": "Telham Assembly Ridge",
+              "detail": "Higher Telham Hill rose roughly 337 to 360 feet directly opposite Senlac across the marshy valley floor where William arrayed troops.",
+              "link": "Panoramic elevation let Duke William watch and coordinate all three arms."
+            },
+            {
+              "title": "Exposed Lower Slopes",
+              "detail": "Once inexperienced fyrdmen broke rank chasing retreating riders downhill below Telham, open flat ground left them totally exposed to horsemen.",
+              "link": "Abandoning the ridge crest instantly erased England's greatest physical advantage."
+            },
+            {
+              "title": "Steep Return Climb",
+              "detail": "Exhausted English foot soldiers scrambling back up Senlac's slick clay slope were cut down swiftly from behind by wheeling knights.",
+              "link": "The same steep hill that protected defenders became fatal during retreat."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • DECISIVE FACTOR",
+        "winningNodeIndex": 0,
+        "headline": "Senlac Terrain Cancelled Cavalry for Six Hours",
+        "sub": "Steep slopes and marsh held waves until downhill pursuit broke rank",
+        "counter": "Modern visitors notice a gentler crest today because medieval Battle Abbey later levelled the hilltop terrace — check the steep south slope."
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 7.02,
+          "voiceEnd": 6.52,
+          "spoken": "How did 750 metres of steep sandstone ridge and marshy flanks blunt Norman cavalry for six hours?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 7.02,
+          "dur": 11.24,
+          "voiceEnd": 10.82,
+          "spoken": "First, Senlac's steep 750-metre crest rose roughly 275 feet high, where six to ten deep housecarl shieldwall ranks swung Danish axes and held six hours."
+        },
+        {
+          "stageIdx": 2,
+          "start": 18.26,
+          "dur": 10.47,
+          "voiceEnd": 10.05,
+          "spoken": "Second, marshy flanking valleys prevented cavalry sweeping round behind Harold, funneling Norman, Breton, and Flemish wings uphill, yet thick Anderida Weald trapped dusk retreats."
+        },
+        {
+          "stageIdx": 3,
+          "start": 28.73,
+          "dur": 9.77,
+          "voiceEnd": 8.97,
+          "spoken": "Third, higher Telham Hill gave William a clear panoramic command view, while exposed lower slopes and a muddy return climb doomed fyrdmen chasing downhill."
+        },
+        {
+          "stageIdx": 4,
+          "start": 38.5,
+          "dur": 5.69,
+          "voiceEnd": 5.31,
+          "spoken": "Verdict: Senlac terrain cancelled cavalry for six hours. Let's weigh all three."
+        },
+        {
+          "stageIdx": 5,
+          "start": 44.19,
+          "dur": 6.98,
+          "voiceEnd": 6.6,
+          "spoken": "Most decisively, point one, steep slopes and dense housecarl ranks cancelled Norman cavalry speed."
+        },
+        {
+          "stageIdx": 6,
+          "start": 51.17,
+          "dur": 6.3,
+          "voiceEnd": 5.92,
+          "spoken": "On point two, boggy streams blocked flanking charges early before woodland trapped fleeing soldiers."
+        },
+        {
+          "stageIdx": 7,
+          "start": 57.47,
+          "dur": 5.708,
+          "voiceEnd": 5.215,
+          "spoken": "On point three, Telham's clear view helped William turn exposed lower mud into a trap."
+        },
+        {
+          "stageIdx": 8,
+          "start": 63.178,
+          "dur": 9.5,
+          "voiceEnd": 8.75,
+          "spoken": "Or argue: Modern visitors notice a gentler crest today because medieval Battle Abbey later levelled the hilltop terrace — check the steep south slope."
+        }
+      ]
+    },
+    {
+      "id": "criterion_4",
+      "lessonId": "criterion_4",
+      "hasQuickStory": false,
+      "kt": "Criterion 4",
+      "title": "Design: Fortifications, Weapons & Combined Arms",
+      "lens": "causation",
+      "lensLabel": "3 FACTORS + VERDICT",
+      "hookQuestion": "How Did Norman Castles & Combined Arms Win?",
+      "audioPath": "/audio/rapid_recap/aqa_he_norman_2027_battle_of_hastings/rapid_map_criterion_4.mp3",
+      "totalAudioDuration": 72.49,
+      "avgWpm": 132.4,
+      "nodes": [
+        {
+          "tag": "FORTIFICATIONS",
+          "headline": "Pevensey Stone & Hastings Timber",
+          "chips": [
+            "Pevensey Roman walls",
+            "Hastings timber fort",
+            "Pre-cut timber kit"
+          ],
+          "color": "#38BDF8",
+          "judgementLine": "Secured bases fast and foreshadowed 500 castles",
+          "boost": [
+            "Pevensey Roman walls",
+            "Hastings timber fort",
+            "Rapid pre-cut timber"
+          ],
+          "boostDetails": [
+            {
+              "title": "Reused Roman Walls",
+              "detail": "William quickly repaired Pevensey's ruined Roman shore fort, instantly securing tough stone curtain walls against any surprise English counter-raids.",
+              "link": "Clever reuse of earlier stone saved vital days while unloading horses."
+            },
+            {
+              "title": "Hastings Motte-and-Bailey",
+              "detail": "Norman builders threw up a wooden motte-and-bailey castle at Hastings, pictured directly in Bayeux Scene 45 guarding the invasion base.",
+              "link": "Portable earth-and-timber forts shocked Anglo-Saxons unfamiliar with rapid castle building."
+            },
+            {
+              "title": "Rapid Timber Kit",
+              "detail": "Pre-cut wooden palisade beams shipped across inside invasion boats allowed Norman engineers to assemble fortified earthworks within days of landing.",
+              "link": "That quick blueprint foreshadowed over 500 castles holding Norman England later."
+            }
+          ]
+        },
+        {
+          "tag": "NORMAN ARMS",
+          "headline": "Cavalry, Archers & Combined Waves",
+          "chips": [
+            "3 coordinated arms",
+            "Cavalry feigned retreats",
+            "High-angle arrow volleys"
+          ],
+          "color": "#F59E0B",
+          "judgementLine": "Cracked an unbroken ridge with flexible tactics",
+          "boost": [
+            "Three coordinated arms",
+            "Warhorse feigned flights",
+            "High-angle archery"
+          ],
+          "boostDetails": [
+            {
+              "title": "Three Coordinated Arms",
+              "detail": "William alternated bowmen, mailed foot soldiers, and mounted knights in repeating waves so defenders faced shifting threats across nine hours.",
+              "link": "Combined arms forced tired defenders to guard shields and flanks simultaneously."
+            },
+            {
+              "title": "Warhorse Shock Value",
+              "detail": "Trained destrier warhorses carried armoured knights fast enough to fake sudden flight, wheel back swiftly, and cut down exposed English pursuers.",
+              "link": "Mounted mobility made calculated feigned retreats devastating on lower muddy slopes."
+            },
+            {
+              "title": "High-Angle Archery",
+              "detail": "Late-afternoon Norman archers angled shots high overhead so plunging arrows dropped sharply down behind raised Anglo-Saxon kite shields.",
+              "link": "Plunging volleys thinned the crest and exhausted defenders holding heavy shields."
+            }
+          ]
+        },
+        {
+          "tag": "ENGLISH ARMS",
+          "headline": "Housecarls, Danish Axes & Fyrd",
+          "chips": [
+            "Two-handed Danish axes",
+            "Lightly armed fyrd",
+            "Zero battlefield cavalry"
+          ],
+          "color": "#FB7185",
+          "judgementLine": "Fierce on defence yet rigid on pursuit",
+          "boost": [
+            "Two-handed Danish axes",
+            "Part-time fyrd mix",
+            "Zero battlefield cavalry"
+          ],
+          "boostDetails": [
+            {
+              "title": "Two-Handed Danish Axes",
+              "detail": "Professional housecarls wielded massive long-handled Danish axes able to cleave warhorse and mailed rider alike in a single downward blow.",
+              "link": "Devastating close weapons still left warriors briefly uncovered between heavy swings."
+            },
+            {
+              "title": "Part-Time Fyrd Mix",
+              "detail": "Part-time shire fyrdmen filled weaker flanks carrying simple spears, farm tools, and light round shields with very little ring-mail armour.",
+              "link": "Fatigued militia lacked the iron discipline needed to resist chasing cavalry."
+            },
+            {
+              "title": "Zero Battlefield Cavalry",
+              "detail": "Anglo-Saxons rode horses for travel then dismounted to fight on foot, while many shire archers lagged behind after Harold's rapid march.",
+              "link": "Without horsemen or bowmen, Harold could only defend and never counter-attack."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • DECISIVE FACTOR",
+        "winningNodeIndex": 1,
+        "headline": "Combined Arms Outlasted Infantry Alone",
+        "sub": "Forts provoked battle and archers plus feigned retreats cracked the wall",
+        "counter": "Housecarls were never outdated — their two-handed Danish axes smashed frontal Norman charges for six hours until stamina and fyrd discipline broke."
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 5.82,
+          "voiceEnd": 5.32,
+          "spoken": "How did Norman fortifications, mounted combined arms, and English weapon limits decide the battle?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 5.82,
+          "dur": 9.27,
+          "voiceEnd": 8.85,
+          "spoken": "First, William patched Pevensey's Roman stone walls and raised a Hastings motte-and-bailey from pre-cut timber ship kits, shown in Bayeux Scene 45."
+        },
+        {
+          "stageIdx": 2,
+          "start": 15.09,
+          "dur": 13.017,
+          "voiceEnd": 12.589,
+          "spoken": "Second, William combined three coordinated arms — infantry, archers firing high-angle arrow volleys over shields, and destrier warhorses executing disciplined feigned retreats down muddy slopes."
+        },
+        {
+          "stageIdx": 3,
+          "start": 28.107,
+          "dur": 10.86,
+          "voiceEnd": 10.06,
+          "spoken": "Third, elite housecarls swung deadly two-handed Danish axes, yet lightly armed fyrd militia tired fast and dismounted English fighters lacked battlefield cavalry or archers."
+        },
+        {
+          "stageIdx": 4,
+          "start": 38.967,
+          "dur": 5.22,
+          "voiceEnd": 4.84,
+          "spoken": "Verdict: combined arms outlasted infantry alone. Let's weigh all three."
+        },
+        {
+          "stageIdx": 5,
+          "start": 44.187,
+          "dur": 5.42,
+          "voiceEnd": 5.04,
+          "spoken": "On point one, instant timber-kit forts protected Norman supplies and frightened local shires."
+        },
+        {
+          "stageIdx": 6,
+          "start": 49.607,
+          "dur": 6.54,
+          "voiceEnd": 6.16,
+          "spoken": "Most decisively, point two, coordinated archery and feigned cavalry retreats finally opened the shieldwall."
+        },
+        {
+          "stageIdx": 7,
+          "start": 56.147,
+          "dur": 6.01,
+          "voiceEnd": 5.51,
+          "spoken": "On point three, foot-only fighters with scarce archers could never counter Norman mobility cleanly."
+        },
+        {
+          "stageIdx": 8,
+          "start": 62.157,
+          "dur": 10.33,
+          "voiceEnd": 9.58,
+          "spoken": "Or argue: Housecarls were never outdated — their two-handed Danish axes smashed frontal Norman charges for six hours until stamina and fyrd discipline broke."
+        }
+      ]
+    },
+    {
+      "id": "criterion_5",
+      "lessonId": "criterion_5",
+      "hasQuickStory": false,
+      "kt": "Criterion 5",
+      "title": "Key People: Command, Nerve & Missing Earls",
+      "lens": "causation",
+      "lensLabel": "3 FACTORS + VERDICT",
+      "hookQuestion": "How Did Key Leaders Turn Stalemate Into Conquest?",
+      "audioPath": "/audio/rapid_recap/aqa_he_norman_2027_battle_of_hastings/rapid_map_criterion_5.mp3",
+      "totalAudioDuration": 71.05,
+      "avgWpm": 142.7,
+      "nodes": [
+        {
+          "tag": "NORMAN LEADERS",
+          "headline": "Duke William, Odo & Eustace",
+          "chips": [
+            "William's helmet rally",
+            "Bishop Odo's club",
+            "Count Eustace & allies"
+          ],
+          "color": "#38BDF8",
+          "judgementLine": "Turned near-panic into calculated victory",
+          "boost": [
+            "William's helmet rally",
+            "Bishop Odo of Bayeux",
+            "Eustace & Flemish wings"
+          ],
+          "boostDetails": [
+            {
+              "title": "Duke William's Helmet Rally",
+              "detail": "When Breton riders broke downhill shouting William lay dead, he pushed back his steel nasal helmet to prove he was alive.",
+              "link": "Steadying panic saved Normandy and inspired deliberate afternoon feigned retreats."
+            },
+            {
+              "title": "Bishop Odo of Bayeux",
+              "detail": "William's half-brother Bishop Odo rode into the melee carrying a wooden club, steadying shaken young horsemen in Bayeux Scene 55.",
+              "link": "Blended religious authority with fierce front-line control during midday crisis."
+            },
+            {
+              "title": "Eustace & Allies",
+              "detail": "Count Eustace of Boulogne led Franco-Flemish divisions under William, reflecting sharp diplomacy holding together ambitious continental nobles chasing English estates.",
+              "link": "Disciplined multi-regional command held three foreign wings united across nine hours."
+            }
+          ]
+        },
+        {
+          "tag": "ENGLISH LEADERS",
+          "headline": "King Harold II & Loyal Brothers",
+          "chips": [
+            "Harold's forced marches",
+            "Gyrth & Leofwine fall",
+            "King Harold killed dusk"
+          ],
+          "color": "#F59E0B",
+          "judgementLine": "Bravery stretched king and dynasty past limit",
+          "boost": [
+            "Harold's forced march",
+            "Gyrth & Leofwine fall",
+            "Death of King Harold"
+          ],
+          "boostDetails": [
+            {
+              "title": "Harold's Forced March",
+              "detail": "King Harold raced 190 miles north to smash Hardrada on 25 September, then hurried 250 miles south to Sussex in two weeks.",
+              "link": "Heroic speed left core housecarls bruised, short of archers, and exhausted."
+            },
+            {
+              "title": "Gyrth & Leofwine Fall",
+              "detail": "Harold's loyal younger brothers Earls Gyrth and Leofwine stood directly beside England's royal dragon banner and died defending the ridge.",
+              "link": "Losing three Godwinson leaders together shattered England's immediate rallying chain."
+            },
+            {
+              "title": "Death of King Harold",
+              "detail": "Late afternoon brought Harold's death — chroniclers still debate arrow-in-eye versus sword-strike beside Bayeux's Harold Rex Interfectus Est inscription.",
+              "link": "Once the king fell, exhausted fyrdmen collapsed swiftly into dusk flight."
+            }
+          ]
+        },
+        {
+          "tag": "ABSENTEES",
+          "headline": "Hardrada, Edwin, Morcar & Edgar",
+          "chips": [
+            "Hardrada at Stamford",
+            "Absent Edwin & Morcar",
+            "Edgar Ætheling submits"
+          ],
+          "color": "#FB7185",
+          "judgementLine": "Stripped Harold of northern reserves and heirs",
+          "boost": [
+            "Harald Hardrada 25 Sept",
+            "Earls Edwin & Morcar",
+            "Edgar Ætheling submits"
+          ],
+          "boostDetails": [
+            {
+              "title": "Harald Hardrada (25 Sept)",
+              "detail": "Norway's veteran king Harald Hardrada invaded Yorkshire in September 1066, dying at Stamford Bridge yet inflicting heavy English elite casualties.",
+              "link": "Two rival invasions nineteen days apart stretched Anglo-Saxon defence past breaking."
+            },
+            {
+              "title": "Earls Edwin & Morcar",
+              "detail": "Northern Earls Edwin and Morcar never reached Senlac Ridge on 14 October, still regrouping after brutal northern fighting at Fulford.",
+              "link": "Their absence robbed Harold of thousands of fresh soldiers on battle day."
+            },
+            {
+              "title": "Edgar Ætheling",
+              "detail": "Edward the Confessor's teenage nephew Edgar Ætheling was briefly acclaimed king after dusk, yet surrendered calmly to William at Berkhamsted.",
+              "link": "Without an experienced surviving warrior king, London opened its gates peacefully."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • DECISIVE FACTOR",
+        "winningNodeIndex": 0,
+        "headline": "William's Calm Nerve Beat Harold's Gamble",
+        "sub": "Lifting his helmet saved Normandy — Harold fell exhausted without earls",
+        "counter": "Harold's speed had crushed Harald Hardrada brilliantly — facing two full invasions in nineteen days would stretch any medieval king."
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 6.96,
+          "voiceEnd": 6.46,
+          "spoken": "How did individual choices by William, Harold, and absent northern earls turn stalemate into conquest?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 6.96,
+          "dur": 9.86,
+          "voiceEnd": 9.44,
+          "spoken": "First, when Bretons fled death rumours, Duke William lifted his nasal helmet while Bishop Odo rallied knights with his club alongside Count Eustace and Flemish allies."
+        },
+        {
+          "stageIdx": 2,
+          "start": 16.82,
+          "dur": 10.97,
+          "voiceEnd": 10.55,
+          "spoken": "Second, Harold marched 190 miles north and 250 miles south in weeks; beside the dragon banner both brothers Gyrth and Leofwine died before Harold fell at dusk."
+        },
+        {
+          "stageIdx": 3,
+          "start": 27.79,
+          "dur": 10.7,
+          "voiceEnd": 9.9,
+          "spoken": "Third, Harald Hardrada's northern invasion battered English reserves at Stamford Bridge, leaving Edwin and Morcar absent while young Edgar Ætheling later submitted at Berkhamsted."
+        },
+        {
+          "stageIdx": 4,
+          "start": 38.49,
+          "dur": 4.98,
+          "voiceEnd": 4.6,
+          "spoken": "Verdict: William's calm nerve beat Harold's gamble. Let's weigh all three."
+        },
+        {
+          "stageIdx": 5,
+          "start": 43.47,
+          "dur": 6.7,
+          "voiceEnd": 6.32,
+          "spoken": "Most decisively, point one, William's calm helmet rally saved his army and unlocked feigned retreats."
+        },
+        {
+          "stageIdx": 6,
+          "start": 50.17,
+          "dur": 5.55,
+          "voiceEnd": 5.185,
+          "spoken": "On point two, forced marches drained Harold's army before his death ended all resistance."
+        },
+        {
+          "stageIdx": 7,
+          "start": 55.72,
+          "dur": 6.06,
+          "voiceEnd": 5.56,
+          "spoken": "On point three, missing northern earls and weak surviving leaders cleared William's path to London."
+        },
+        {
+          "stageIdx": 8,
+          "start": 61.78,
+          "dur": 9.27,
+          "voiceEnd": 8.52,
+          "spoken": "Or argue: Harold's speed had crushed Harald Hardrada brilliantly — facing two full invasions in nineteen days would stretch any medieval king."
+        }
+      ]
+    },
+    {
+      "id": "criterion_6",
+      "lessonId": "criterion_6",
+      "hasQuickStory": false,
+      "kt": "Criterion 6",
+      "title": "Culture, Values, Chivalric Gear & Battle Abbey",
+      "lens": "importance",
+      "lensLabel": "3 SHIFTS + VERDICT",
+      "hookQuestion": "How Did Faith, Gear & Bayeux Frame 1066?",
+      "audioPath": "/audio/rapid_recap/aqa_he_norman_2027_battle_of_hastings/rapid_map_criterion_6.mp3",
+      "totalAudioDuration": 74.44,
+      "avgWpm": 133,
+      "nodes": [
+        {
+          "tag": "HOLY CRUSADE",
+          "headline": "Papal Banner & Broken Oath",
+          "chips": [
+            "Pope Alexander II banner",
+            "Harold's 1064 relic oath",
+            "Halley's Comet omen"
+          ],
+          "color": "#38BDF8",
+          "judgementLine": "Framed invasion as a moral Christian crusade",
+          "boost": [
+            "Pope Alexander banner",
+            "Alleged 1064 relic oath",
+            "Halley's Comet omen"
+          ],
+          "boostDetails": [
+            {
+              "title": "Pope Alexander II's Banner",
+              "detail": "William crossed the Channel flying a consecrated banner blessed by Pope Alexander, casting territorial conquest as a righteous moral crusade.",
+              "link": "Papal backing lifted Norman morale and discouraged rival European kings interfering."
+            },
+            {
+              "title": "Harold's Alleged 1064 Oath",
+              "detail": "Norman chroniclers claimed Harold swore on sacred relics in 1064 to support William's claim, branding the new king an oath-breaker.",
+              "link": "Perjury charges turned seizing England into divine punishment in Christian eyes."
+            },
+            {
+              "title": "Halley's Comet Omen (1066)",
+              "detail": "Blazing across April skies in 1066, Halley's Comet was stitched into Bayeux Scene 32 as heaven's grim warning over Harold's throne.",
+              "link": "Sky omens show how deeply medieval society read politics as God's will."
+            }
+          ]
+        },
+        {
+          "tag": "GEAR FASHIONS",
+          "headline": "Chivalric Warfare & Bayeux Craft",
+          "chips": [
+            "Nasal helmets & mail",
+            "Curved kite shields",
+            "70-metre Bayeux Tapestry"
+          ],
+          "color": "#F59E0B",
+          "judgementLine": "Recorded knightly fashion with Norman bias",
+          "boost": [
+            "Conical nasal helmets",
+            "Teardrop kite shields",
+            "70m Bayeux Tapestry"
+          ],
+          "boostDetails": [
+            {
+              "title": "Conical Nasal Helmets",
+              "detail": "Steel conical helmets with downward nose-guards plus knee-length chainmail hauberks defined eleventh-century knightly warfare fashion on both sides.",
+              "link": "Face guards protected riders yet forced William to lift his helmet visibly."
+            },
+            {
+              "title": "Teardrop Kite Shields",
+              "detail": "Both Norman knights and Anglo-Saxon housecarls carried curved teardrop kite shields guarding riders and foot soldiers from shoulder to knee.",
+              "link": "Continental cavalry shield styles had already entered elite English warfare."
+            },
+            {
+              "title": "Bayeux Tapestry (c. 1070s)",
+              "detail": "Commissioned by Bishop Odo and likely embroidered by skilled English needlewomen in Kent, the 70-metre linen cloth narrated Norman triumph.",
+              "link": "Rich visual source must always be weighed carefully for Norman patron bias."
+            }
+          ]
+        },
+        {
+          "tag": "MONASTIC LEGACY",
+          "headline": "Battle Abbey & Romanesque Stamp",
+          "chips": [
+            "High altar tradition",
+            "Royal penance prayers",
+            "Romanesque stone shift"
+          ],
+          "color": "#FB7185",
+          "judgementLine": "Stamped divine forgiveness onto conquered stone",
+          "boost": [
+            "High altar tradition",
+            "Royal penance duty",
+            "Romanesque stone shift"
+          ],
+          "boostDetails": [
+            {
+              "title": "High Altar Tradition",
+              "detail": "Contemporary tradition and the later Battle Abbey Chronicle place the monastery's high altar directly over the ridge spot where Harold fell.",
+              "link": "Strong essays always qualify that placement carefully instead of calling it proven."
+            },
+            {
+              "title": "Royal Penance Duty",
+              "detail": "Papal penance for 1066 bloodshed required prayers for the slain, prompting William to endow Benedictine Battle Abbey right upon Senlac Ridge.",
+              "link": "Turning battlefield into monastery stamped divine forgiveness onto Norman conquest."
+            },
+            {
+              "title": "Romanesque Stone Shift",
+              "detail": "Norman builders replaced modest Anglo-Saxon wooden churches with towering pale continental Romanesque stone abbeys and cathedrals right across England.",
+              "link": "Battle Abbey heralded a dramatic architectural overhaul of English religious life."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • BIGGEST SHIFT",
+        "winningNodeIndex": 2,
+        "headline": "Religion Turned Slaughter Into Divine Legitimacy",
+        "sub": "Papal banner, Bayeux, and Battle Abbey framed conquest as God's verdict",
+        "counter": "Historians treat the Bayeux embroidery with caution because Norman Bishop Odo funded it to glorify William, not give Harold's side."
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 7.79,
+          "voiceEnd": 7.29,
+          "spoken": "How did papal blessing, chivalric gear, Bayeux embroidery, and Battle Abbey turn 1066 into divine legitimacy?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 7.79,
+          "dur": 10.62,
+          "voiceEnd": 10.2,
+          "spoken": "First, William sailed beneath Pope Alexander II's consecrated banner punishing Harold's alleged 1064 relic oath, while April's Halley's Comet omen warned of doomed pride."
+        },
+        {
+          "stageIdx": 2,
+          "start": 18.41,
+          "dur": 11.4,
+          "voiceEnd": 10.98,
+          "spoken": "Second, chivalric gear paired conical nasal helmets, chainmail hauberks, and curved kite shields, preserved in Bishop Odo's 70-metre Bayeux Tapestry stitched by English needlewomen."
+        },
+        {
+          "stageIdx": 3,
+          "start": 29.81,
+          "dur": 10.39,
+          "voiceEnd": 9.59,
+          "spoken": "Third, tradition and the Battle Abbey Chronicle place the abbey's high altar where Harold died, blending royal penance prayers with England's pale Romanesque stone shift."
+        },
+        {
+          "stageIdx": 4,
+          "start": 40.2,
+          "dur": 5.66,
+          "voiceEnd": 5.28,
+          "spoken": "Verdict: religion turned slaughter into divine legitimacy. Let's weigh all three."
+        },
+        {
+          "stageIdx": 5,
+          "start": 45.86,
+          "dur": 6.14,
+          "voiceEnd": 5.76,
+          "spoken": "On point one, papal blessing and oath-breaking claims gave Norman invaders righteous confidence."
+        },
+        {
+          "stageIdx": 6,
+          "start": 52,
+          "dur": 6.05,
+          "voiceEnd": 5.67,
+          "spoken": "On point two, Bayeux vividly captured chivalric helmets and shields yet glorified its Norman patron."
+        },
+        {
+          "stageIdx": 7,
+          "start": 58.05,
+          "dur": 7.5,
+          "voiceEnd": 7,
+          "spoken": "Most decisively, point three, Battle Abbey fused papal blessing and stone architecture into lasting legitimacy."
+        },
+        {
+          "stageIdx": 8,
+          "start": 65.55,
+          "dur": 8.89,
+          "voiceEnd": 8.148,
+          "spoken": "Or argue: Historians treat the Bayeux embroidery with caution because Norman Bishop Odo funded it to glorify William, not give Harold's side."
+        }
+      ]
+    },
+    {
+      "id": "criterion_7",
+      "lessonId": "criterion_7",
+      "hasQuickStory": false,
+      "kt": "Criterion 7",
+      "title": "Wider Norman Conquest & Long-Term Impact",
+      "lens": "consequence",
+      "lensLabel": "3 IMPACTS + VERDICT",
+      "hookQuestion": "How Did 14 October Remake England's Ruling Order?",
+      "audioPath": "/audio/rapid_recap/aqa_he_norman_2027_battle_of_hastings/rapid_map_criterion_7.mp3",
+      "totalAudioDuration": 77.08,
+      "avgWpm": 131.6,
+      "nodes": [
+        {
+          "tag": "IMMEDIATE",
+          "headline": "Submission & Westminster Coronation",
+          "chips": [
+            "Coastal terror loop",
+            "Berkhamsted surrender",
+            "Westminster 25 Dec 1066"
+          ],
+          "color": "#38BDF8",
+          "judgementLine": "Turned battlefield victor into anointed king",
+          "boost": [
+            "Dover & Kent loop",
+            "Berkhamsted surrender",
+            "Westminster 25 Dec 1066"
+          ],
+          "boostDetails": [
+            {
+              "title": "Dover, Canterbury & South-East",
+              "detail": "Following Hastings, William swept through Dover, Canterbury, and shires around London burning farms to crush local appetite for further fighting.",
+              "link": "Calculated terror broke opposition psychologically without risking a second pitched battle."
+            },
+            {
+              "title": "Berkhamsted Surrender",
+              "detail": "Young Edgar Ætheling, Archbishop Stigand, and Earls Edwin and Morcar formally submitted to Duke William outside London at Berkhamsted.",
+              "link": "Divided English survivors surrendered England's capital peacefully before Christmas arrived."
+            },
+            {
+              "title": "Westminster (25 Dec 1066)",
+              "detail": "Anointed King William the First at Westminster Abbey on Christmas Day 1066 while nervous guards mistakenly torched nearby houses outside.",
+              "link": "Formal royal crowning converted military victory into lawful feudal sovereignty."
+            }
+          ]
+        },
+        {
+          "tag": "CONTROL",
+          "headline": "Castles, Revolts & Harrying (1067–75)",
+          "chips": [
+            "500+ motte castles",
+            "Harrying of North 1069",
+            "Domesday under 5% Saxon"
+          ],
+          "color": "#F59E0B",
+          "judgementLine": "Locked Norman garrisons and elite land transfer",
+          "boost": [
+            "500+ motte castles",
+            "Harrying of North 1069",
+            "Domesday Survey 1085"
+          ],
+          "boostDetails": [
+            {
+              "title": "Motte-and-Bailey Wave",
+              "detail": "Hastings's quick timber fort inspired over 500 motte-and-bailey castles guarding key towns, river crossings, and rebellious shires across conquered England.",
+              "link": "Permanent castle garrisons stopped English rebels matching Senlac ever again."
+            },
+            {
+              "title": "Harrying of the North (1069–70)",
+              "detail": "William crushed northern rebellions across Yorkshire during 1069 and 1070 by destroying crops, livestock, ploughs, and entire farming villages systematically.",
+              "link": "Fierce collective punishment broke northern resistance permanently for a generation."
+            },
+            {
+              "title": "Domesday Survey (1085–86)",
+              "detail": "William's 1085 to 1086 Domesday Book mapped English wealth and landholding, showing under five per cent remained in Anglo-Saxon lord hands.",
+              "link": "Domesday sealed near-total replacement of England's old landowning aristocracy."
+            }
+          ]
+        },
+        {
+          "tag": "TRANSFORMATION",
+          "headline": "Feudal Society & Church Reform",
+          "chips": [
+            "Feudal knight service",
+            "Lanfranc Church reform",
+            "Norman French & laws"
+          ],
+          "color": "#FB7185",
+          "judgementLine": "Remade government, Church, language, and law",
+          "boost": [
+            "Feudal pyramid built",
+            "Lanfranc's Church reform",
+            "Norman French & laws"
+          ],
+          "boostDetails": [
+            {
+              "title": "Feudal Pyramid Built",
+              "detail": "Land flowed down from king to tenants-in-chief, knights, and peasants in strict return for military knight service and loyalty oaths.",
+              "link": "Feudal obligation bound England's new ruling class tightly to royal defence."
+            },
+            {
+              "title": "Lanfranc's Church Reforms",
+              "detail": "Norman Archbishop Lanfranc replaced Saxon bishops like Stigand, enforcing priestly celibacy, Church courts, synods, and rebuilt stone cathedrals across shires.",
+              "link": "Ecclesiastical overhaul completed conquest culturally from parishes up to cathedrals."
+            },
+            {
+              "title": "Language & Legal Shift",
+              "detail": "Norman French governed royal courts beside Latin charters, while harsh Forest laws and collective murdrum fines punished attacks on Normans.",
+              "link": "Consequences of 14 October reshaped English law and language for centuries."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY IMPACT",
+        "winningNodeIndex": 1,
+        "headline": "One Afternoon Opened 20 Years of Conquest",
+        "sub": "Killing Harold fractured resistance — castles, Domesday, and Lanfranc remade England",
+        "counter": "Hastings alone did not finish conquest — bitter revolts between 1067 and 1071 forced William into the brutal Harrying and hundreds of castles."
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 7.12,
+          "voiceEnd": 6.62,
+          "spoken": "How did the Battle of Hastings reshape England's government, landholding, castles, and Church after 1066?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 7.12,
+          "dur": 10.57,
+          "voiceEnd": 10.15,
+          "spoken": "First, William's coastal intimidation loop broke resistance swiftly, forcing Edgar, Stigand, Edwin, and Morcar to surrender at Berkhamsted before his Christmas Westminster Abbey coronation."
+        },
+        {
+          "stageIdx": 2,
+          "start": 17.69,
+          "dur": 11.15,
+          "voiceEnd": 10.73,
+          "spoken": "Second, over 500 motte-and-bailey castles and the brutal 1069 to 1070 Harrying of the North crushed revolts, while Domesday left under five per cent Anglo-Saxon land."
+        },
+        {
+          "stageIdx": 3,
+          "start": 28.84,
+          "dur": 12.19,
+          "voiceEnd": 11.39,
+          "spoken": "Third, William built a feudal knight-service pyramid, Archbishop Lanfranc replaced Saxon bishops enforcing celibacy and synods, while Norman French, Forest laws, and murdrum fines reshaped life."
+        },
+        {
+          "stageIdx": 4,
+          "start": 41.03,
+          "dur": 5.34,
+          "voiceEnd": 4.96,
+          "spoken": "Verdict: one afternoon opened twenty years of conquest. Let's weigh all three."
+        },
+        {
+          "stageIdx": 5,
+          "start": 46.37,
+          "dur": 6.62,
+          "voiceEnd": 6.24,
+          "spoken": "On point one, intimidation won peaceful surrender and lawful crowning on Christmas Day 1066."
+        },
+        {
+          "stageIdx": 6,
+          "start": 52.99,
+          "dur": 6.21,
+          "voiceEnd": 5.83,
+          "spoken": "Most decisively, point two, castles, Harrying, and Domesday transferred England's land to Normans."
+        },
+        {
+          "stageIdx": 7,
+          "start": 59.2,
+          "dur": 7.22,
+          "voiceEnd": 6.72,
+          "spoken": "On point three, feudalism, Lanfranc's reforms, and Norman laws transformed English society for centuries."
+        },
+        {
+          "stageIdx": 8,
+          "start": 66.42,
+          "dur": 10.66,
+          "voiceEnd": 9.91,
+          "spoken": "Or argue: Hastings alone did not finish conquest — bitter revolts between 1067 and 1071 forced William into the brutal Harrying and hundreds of castles."
+        }
+      ]
+    }
+  ]
+}

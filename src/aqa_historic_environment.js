@@ -165,6 +165,10 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
   const unitId = config.unitId || 'aqa_elizabethan_england';
   const sites = Array.isArray(config.sites) ? config.sites : [];
 
+  const initialParams = typeof window !== 'undefined' ? new URLSearchParams(window.location.search || '') : null;
+  const isSiteQrLanding = Boolean(initialParams?.get('site')) && !initialParams?.get('blurt');
+  let hasHandledInitialSiteQr = false;
+
   const studioState = {
     selectedYear: resolveInitialYear(unitId, sites),
     siteData: null,
@@ -179,8 +183,8 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     isSpeaking: false,
     autoTourRunning: false,
     stopAudioNotice: '',
-    // Master Museum Audio Guide state (on-demand sticky bar)
-    masterOpen: false,
+    // Master Museum Audio Guide state (on-demand sticky bar; auto-open on direct ?site= QR landing)
+    masterOpen: isSiteQrLanding,
     masterPlaying: false,
     masterCurrentTime: 0,
     masterDuration: 0,
@@ -257,7 +261,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     studioState.isSpeaking = false;
     studioState.autoTourRunning = false;
     studioState.stopAudioNotice = '';
-    studioState.masterOpen = false;
+    studioState.masterOpen = isSiteQrLanding && !hasHandledInitialSiteQr;
     studioState.masterPlaying = false;
     studioState.masterCurrentTime = 0;
     studioState.masterDuration = 0;
@@ -302,6 +306,19 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
       studioState.sandboxChecked = false;
       studioState.showWagoll = false;
       render();
+      if (isSiteQrLanding && !hasHandledInitialSiteQr) {
+        hasHandledInitialSiteQr = true;
+        const reducedMotion =
+          typeof window !== 'undefined' &&
+          window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+        const scrollStudioIntoView = () => {
+          const studioEl = container.querySelector('.aqa-he-studio');
+          if (studioEl && typeof studioEl.scrollIntoView === 'function') {
+            studioEl.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
+          }
+        };
+        requestAnimationFrame(() => setTimeout(scrollStudioIntoView, 140));
+      }
     } catch (err) {
       studioState.loadError = err.message || 'Unable to load Historic Environment site data.';
       render();
@@ -379,11 +396,14 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
       const idx = Number(el.getAttribute('data-narrative-block-idx'));
       // Stage 0 (5 lenses) & Stage 4 (Q4 Exam Mastery) stay visible; Stages 1,2,3 map to 2027,2028,2029
       const stageYear = idx === 1 ? '2027' : idx === 2 ? '2028' : idx === 3 ? '2029' : null;
-      if (stageYear && !showAll && stageYear !== yr) {
-        el.style.display = 'none';
-      } else {
-        el.style.display = '';
-      }
+      const shouldHideStage = Boolean(stageYear && !showAll && stageYear !== yr);
+      el.style.display = shouldHideStage ? 'none' : '';
+      // Keep sticky header S1–S5 rail honest so hidden exam-year stages never show as dead links
+      document
+        .querySelectorAll(`.hh-stage-link[data-target-id="stage-banner-${idx + 1}"]`)
+        .forEach((pill) => {
+          pill.style.display = shouldHideStage ? 'none' : '';
+        });
 
       // Replace 2027-only Stage 5 map plate when studying 2028/2029
       if (idx === 4 && data?.visual?.imageUrl) {
@@ -487,7 +507,8 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
               aria-label="${studioState.masterPlaying ? 'Pause Full Audio Guide' : 'Play Full Audio Guide'}"
             >
               <i class="fa-solid ${studioState.masterPlaying ? 'fa-pause' : 'fa-play'}" aria-hidden="true"></i>
-              <span>${studioState.masterPlaying ? 'Pause Audio Guide' : 'Play Full Audio Guide'}</span>
+              <span class="aqa-he-master-play-long">${studioState.masterPlaying ? 'Pause Audio Guide' : 'Play Full Audio Guide'}</span>
+              <span class="aqa-he-master-play-short">${studioState.masterPlaying ? 'Pause' : 'Play'}</span>
             </button>
             <div class="aqa-he-master-scrubber-row">
               <span class="aqa-he-master-inline-label" title="${esc(guide.title || `${data.siteName} — Full Audio Guide`)}">
@@ -607,10 +628,28 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
             </span>
             ${
               imageUrl
-                ? `<button type="button" class="aqa-he-cinema-map-btn ${studioState.showOverviewMap ? 'is-active' : ''}" data-he-action="toggle-overview-map">
-                    <i class="fa-solid ${studioState.showOverviewMap ? 'fa-camera' : 'fa-map'}"></i>
-                    <span>${studioState.showOverviewMap ? 'Back to Photo' : 'Overview Map'}</span>
-                  </button>`
+                ? `<div class="aqa-he-cinema-top-actions">
+                    <button type="button" class="aqa-he-cinema-map-btn ${studioState.showOverviewMap ? 'is-active' : ''}" data-he-action="toggle-overview-map">
+                      <i class="fa-solid ${studioState.showOverviewMap ? 'fa-camera' : 'fa-map'}"></i>
+                      <span>${studioState.showOverviewMap ? 'Back to Photo' : 'Overview Map'}</span>
+                    </button>
+                    ${
+                      studioState.showOverviewMap &&
+                      (data.siteId === 'aqa_he_elizabeth_2027_spanish_armada' ||
+                        data.siteId === 'aqa_he_norman_2027_battle_of_hastings')
+                        ? `<a
+                            class="aqa-he-cinema-map-btn aqa-he-cinema-atlas-link"
+                            href="/atlas.html?u=${data.siteId === 'aqa_he_norman_2027_battle_of_hastings' ? 'hastings' : 'armada'}&amp;m=p${studioState.phaseIdx + 1}"
+                            target="_blank"
+                            rel="noopener"
+                            title="Open zoomable full-screen Colour Atlas"
+                          >
+                            <i class="fa-solid fa-up-right-and-down-left-from-center" aria-hidden="true"></i>
+                            <span>Full Screen</span>
+                          </a>`
+                        : ''
+                    }
+                  </div>`
                 : ''
             }
           </div>
@@ -776,23 +815,32 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     // Deterministic permutation for right column so pairs never line up identically
     const rightOrder = pairs.map((_, i) => i).sort((a, b) => ((a * 7 + 3) % pairs.length) - ((b * 7 + 3) % pairs.length));
     const allDone = pairs.length > 0 && studioState.matchedIndices.length >= pairs.length;
+    // Align pill numbers with AQA's 7 Criteria (where Structure & Design combine Criteria 3 & 4, and Timeline = Criterion 7)
+    let criterionCursor = 1;
+    const numberedLenses = lenses.map((l) => {
+      const isCombined34 = /structure.*design/i.test(String(l.lens || ''));
+      const numLabel = isCombined34 ? `${criterionCursor} & ${criterionCursor + 1}` : `${criterionCursor}`;
+      criterionCursor += isCombined34 ? 2 : 1;
+      return { ...l, _numLabel: numLabel };
+    });
+    const numberedActiveLens = numberedLenses[studioState.activeLensIdx] || numberedLenses[0] || null;
 
     return `
       <div class="aqa-he-workbench">
         <div class="aqa-he-lens-stepper">
           <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
             <strong style="font-size:0.9rem;color:#2e1065;">1. All 7 AQA Criteria for Historic Environment Essays</strong>
-            <button type="button" class="aqa-he-btn-secondary" style="padding:5px 10px;font-size:0.78rem;" data-he-action="toggle-all-lenses">
-              ${studioState.showAllLenses ? 'Single-Card View' : 'Show All Lenses'}
+            <button type="button" class="aqa-he-btn-secondary" style="padding:6px 11px;font-size:0.78rem;min-height:36px;" data-he-action="toggle-all-lenses">
+              ${studioState.showAllLenses ? 'One at a Time' : 'Show All 7 Criteria'}
             </button>
           </div>
           ${
             studioState.showAllLenses
-              ? lenses
+              ? numberedLenses
                   .map(
                     (l) => `
                 <div class="aqa-he-lens-card">
-                  <h4>${esc(l.lens)}: ${esc(l.headline)}</h4>
+                  <h4>${esc(l._numLabel)}. ${esc(l.lens)}: ${esc(l.headline)}</h4>
                   <p>${esc(l.analysis)}</p>
                 </div>
               `
@@ -800,22 +848,22 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
                   .join('')
               : `
                 <div class="aqa-he-lens-pills">
-                  ${lenses
+                  ${numberedLenses
                     .map(
                       (l, i) => `
                     <button type="button" class="aqa-he-lens-pill ${i === studioState.activeLensIdx ? 'is-active' : ''}" data-he-action="pick-lens" data-lens-idx="${i}">
-                      ${i + 1}. ${esc(l.lens)}
+                      ${esc(l._numLabel)}. ${esc(l.lens)}
                     </button>
                   `
                     )
                     .join('')}
                 </div>
                 ${
-                  activeLens
+                  numberedActiveLens
                     ? `
                   <div class="aqa-he-lens-card">
-                    <h4>${esc(activeLens.lens)} — ${esc(activeLens.headline)}</h4>
-                    <p>${esc(activeLens.analysis)}</p>
+                    <h4>Criterion ${esc(numberedActiveLens._numLabel)}: ${esc(numberedActiveLens.lens)} — ${esc(numberedActiveLens.headline)}</h4>
+                    <p>${esc(numberedActiveLens.analysis)}</p>
                   </div>
                 `
                     : ''
@@ -1081,6 +1129,12 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
       `;
     } else {
       const hasMasterAudio = Boolean(data.masterAudioGuide?.audioUrl);
+      const hasSiteBlurtAudio = Boolean(
+        typeof window !== 'undefined' &&
+          typeof window.hasRapidMapUnit === 'function' &&
+          data.siteId &&
+          window.hasRapidMapUnit(data.siteId)
+      );
       const modeBarHtml = `
         <div class="aqa-he-mode-bar">
           <div class="aqa-he-mode-switch" role="tablist" aria-label="Studio Mode">
@@ -1098,6 +1152,19 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
             </button>
           </div>
           <div class="aqa-he-utility-pair">
+            ${
+              hasSiteBlurtAudio
+                ? `<button
+                    type="button"
+                    class="aqa-he-utility-btn aqa-he-blurt-btn"
+                    data-he-action="open-site-blurt"
+                    title="Open all 7 per-criterion 1-Min Blurt Audio recaps"
+                  >
+                    <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                    <span>1-Min Blurt (7)</span>
+                  </button>`
+                : ''
+            }
             ${
               hasMasterAudio
                 ? `<button
@@ -1426,6 +1493,14 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
         if (action === 'toggle-all-lesson-years') {
           studioState.showAllLessonYears = !studioState.showAllLessonYears;
           render();
+          return;
+        }
+        if (action === 'open-site-blurt') {
+          stopGuideAudio();
+          const targetSiteId = studioState.siteData?.siteId || getActiveSiteMeta()?.siteId;
+          if (targetSiteId && typeof window.openRapidMapModal === 'function') {
+            window.openRapidMapModal(targetSiteId, 'criterion_1', { autoplay: false, autoNext: true });
+          }
           return;
         }
         if (action === 'toggle-master-guide') {
@@ -1757,28 +1832,55 @@ export async function openAqaHistoricEnvironmentModal(config = {}) {
   const existing = document.getElementById('aqa-he-modal-backdrop');
   if (existing) existing.remove();
 
-  const backdrop = document.createElement('div');
-  backdrop.id = 'aqa-he-modal-backdrop';
-  backdrop.className = 'aqa-he-modal-backdrop';
-  backdrop.innerHTML = `
+  const dialog = document.createElement('dialog');
+  dialog.id = 'aqa-he-modal-backdrop';
+  dialog.className = 'aqa-he-modal-backdrop';
+  dialog.setAttribute('aria-label', 'AQA Historic Environment Interactive Studio');
+  dialog.setAttribute('closedby', 'any');
+  dialog.innerHTML = `
     <div class="aqa-he-modal-shell">
-      <button type="button" class="aqa-he-modal-close" id="aqa-he-modal-close-btn">
-        <i class="fa-solid fa-xmark"></i> Close Studio
+      <button type="button" class="aqa-he-modal-close" id="aqa-he-modal-close-btn" autofocus>
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i> Close Studio
       </button>
       <div id="aqa-he-modal-mount"></div>
     </div>
   `;
-  document.body.appendChild(backdrop);
+  document.body.appendChild(dialog);
 
-  const closeModal = () => {
+  const cleanup = () => {
     stopGuideAudio();
-    backdrop.remove();
+    dialog.remove();
   };
-  backdrop.querySelector('#aqa-he-modal-close-btn')?.addEventListener('click', closeModal);
-  backdrop.addEventListener('click', (e) => {
-    if (e.target === backdrop) closeModal();
+  dialog.addEventListener('close', cleanup);
+  dialog.querySelector('#aqa-he-modal-close-btn')?.addEventListener('click', () => {
+    if (dialog.open) dialog.close();
+    else cleanup();
   });
 
-  const mountEl = backdrop.querySelector('#aqa-he-modal-mount');
+  // Safari fallback for closedby="any" light dismiss (pointerdown + pointerup outside shell)
+  if (!('closedBy' in HTMLDialogElement.prototype)) {
+    const shell = dialog.querySelector('.aqa-he-modal-shell');
+    const isOutsideShell = (e) => {
+      if (!shell) return false;
+      const r = shell.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    let pressedOutside = false;
+    dialog.addEventListener('pointerdown', (e) => {
+      pressedOutside = isOutsideShell(e);
+    });
+    dialog.addEventListener('pointerup', (e) => {
+      if (pressedOutside && isOutsideShell(e) && dialog.open) dialog.close();
+      pressedOutside = false;
+    });
+  }
+
+  if (typeof dialog.showModal === 'function') {
+    dialog.showModal();
+  } else {
+    dialog.setAttribute('open', '');
+  }
+
+  const mountEl = dialog.querySelector('#aqa-he-modal-mount');
   await renderAqaHistoricEnvironmentStudio(mountEl, config);
 }

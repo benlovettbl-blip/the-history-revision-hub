@@ -25,8 +25,8 @@
         {
           "id": "plymouth_breakout",
           "label": "Plymouth Sound & Weather Gauge",
-          "xPct": 50,
-          "yPct": 20.2,
+          "xPct": 46.8,
+          "yPct": 19,
           "physicalFeature": "On 30 July Howard and Drake hauled ships out of Plymouth at night against the tide to sail upwind behind Spain.",
           "widerContextLink": "Holding the 'weather gauge' proved Hawkins's sleek 'race-built' galleons could dictate range against tall Spanish transports.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_plymouth_breakout.mp3",
@@ -37,8 +37,8 @@
         {
           "id": "crescent_formation",
           "label": "7-Mile Spanish Crescent",
-          "xPct": 53.5,
-          "yPct": 24,
+          "xPct": 54.8,
+          "yPct": 26.8,
           "physicalFeature": "Medina Sidonia formed 130 ships into a tight crescent off Portland Bill, shielding slow supply hulks inside.",
           "widerContextLink": "The convoy shape reflects Philip II's strategy: escorting Parma's Flanders army rather than hunting English warships.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_crescent_formation.mp3",
@@ -107,8 +107,8 @@
         {
           "id": "gravelines_broadsides",
           "label": "Battle of Gravelines (8 Aug)",
-          "xPct": 61.3,
-          "yPct": 55.6,
+          "xPct": 63.8,
+          "yPct": 58.2,
           "physicalFeature": "Off Gravelines sands, English crews closed range and reloaded rapidly using compact four-wheeled naval gun carriages.",
           "widerContextLink": "Superior gunnery speed outmatched heavy Spanish siege carriages, sinking or beaching five ships and ending invasion hopes.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_gravelines_broadsides.mp3",
@@ -119,8 +119,8 @@
         {
           "id": "tilbury_militia",
           "label": "Tilbury Fort & Thames Militia",
-          "xPct": 58,
-          "yPct": 53.3,
+          "xPct": 53.5,
+          "yPct": 48.5,
           "physicalFeature": "At Tilbury on the narrow Thames estuary, Leicester rallied up to 16,000 militia behind earthworks and a river chain boom.",
           "widerContextLink": "Elizabeth's Tilbury speech on 9 Aug OS (19 Aug NS) turned coastal defence into Protestant royal propaganda uniting the realm.",
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_tilbury_militia.mp3",

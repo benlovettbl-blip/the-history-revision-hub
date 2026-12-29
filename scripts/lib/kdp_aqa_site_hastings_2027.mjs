@@ -50,7 +50,7 @@ export const HASTINGS_2027_META = {
     'https://historystep.co.uk/?unit=aqa_norman_england&lesson=lesson_13&site=2027',
   voiceLabel: 'narrated',
   voiceMeta:
-    '10 free narrated audio guides (1 full overview + 9 map stops)',
+    '7 per-criterion 1-Min Blurt audio recaps + 10 narrated site & map guides',
   coverImage: '/images/aqa_norman_england/l02_bayeux_infantry_cavalry.jpg',
   coverCaption:
     'The Bayeux Tapestry (c. 1070s): Anglo-Saxon housecarls locking shields against charging Norman cavalry',
@@ -84,8 +84,8 @@ export const HASTINGS_2027_META = {
       meta: 'Free Online Lessons, Maps & Audio · historystep.co.uk',
     },
     {
-      title: '2027 Audio Guide (10 Narrated Tracks)',
-      meta: 'Free · No Login · Scan QR on Page 5',
+      title: '2027 Audio Hub (17 Narrated Tracks)',
+      meta: '7 1-Min Blurt + 10 Site & Map Guides · Free',
     },
   ],
   // 100% Public Domain / HistoryStep Hub IP manifest (ZERO CC BY-SA, ZERO he_2027_battle_abbey_senlac_ridge.jpg)

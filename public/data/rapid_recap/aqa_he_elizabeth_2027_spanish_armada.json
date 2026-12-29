@@ -1,0 +1,1315 @@
+{
+  "schemaVersion": "v4-rapid-map-2pass",
+  "unitId": "aqa_he_elizabeth_2027_spanish_armada",
+  "unitTitle": "The Spanish Armada (1588) — 7 Criteria Blurt Audio",
+  "boards": [
+    "AQA GCSE History (8145/2B/C · 2027 Historic Environment)"
+  ],
+  "voiceLabel": "2-Voice Studio British — Zero Music",
+  "lessonCount": 7,
+  "totalDurationSec": 515.7,
+  "lessons": [
+    {
+      "id": "criterion_1",
+      "lessonId": "criterion_1",
+      "hasQuickStory": false,
+      "kt": "Criterion 1",
+      "title": "Location & Strategic Maritime Geography",
+      "lens": "causation",
+      "lensLabel": "3 FACTORS + VERDICT",
+      "hookQuestion": "How Did Channel Geography Handicap Spain in 1588?",
+      "audioPath": "/audio/rapid_recap/aqa_he_elizabeth_2027_spanish_armada/rapid_map_criterion_1.mp3",
+      "totalAudioDuration": 72.99,
+      "avgWpm": 138.1,
+      "nodes": [
+        {
+          "tag": "CHOKEPOINT",
+          "headline": "English Channel & Dover Strait",
+          "chips": [
+            "21-mile Dover Strait",
+            "Plymouth tide breakout",
+            "South-westerly winds"
+          ],
+          "color": "#38BDF8",
+          "judgementLine": "Let England fight beside home bases upwind",
+          "boost": [
+            "Dover 21-mile strait",
+            "Plymouth harbour tide",
+            "South-westerly winds"
+          ],
+          "boostDetails": [
+            {
+              "title": "Narrow Dover Bottleneck",
+              "detail": "The Strait of Dover sits just 21 miles wide, forcing 130 Spanish ships close to English home ports throughout the Channel voyage.",
+              "link": "England could launch, rearm, and repair squadrons quickly from nearby bases."
+            },
+            {
+              "title": "Plymouth Harbour Tide",
+              "detail": "On 30 July 1588, Howard and Drake warped out of Plymouth Sound against the tide under night cover to seize upwind.",
+              "link": "Seizing the upwind position let England dictate range from day one."
+            },
+            {
+              "title": "Prevailing South-Westerlies",
+              "detail": "Channel winds normally blew west to east, pushing damaged Spanish ships steadily past Calais towards hostile North Sea coastal waters.",
+              "link": "Once driven past Calais, Spain could never turn back into England."
+            }
+          ]
+        },
+        {
+          "tag": "SANDY COAST",
+          "headline": "Shallow Flemish Shoals & Ports",
+          "chips": [
+            "No deep northern port",
+            "Dunkirk sandbanks",
+            "Isle of Wight repulse"
+          ],
+          "color": "#F59E0B",
+          "judgementLine": "Broke the rendezvous before troops embarked",
+          "boost": [
+            "No deep northern port",
+            "Dunkirk sandbanks",
+            "Isle of Wight repulse"
+          ],
+          "boostDetails": [
+            {
+              "title": "No Deep-Water Northern Port",
+              "detail": "Spain controlled zero deep-water harbours between Lisbon and Antwerp suitable for ocean galleons needing fresh powder, shelter, or hull repairs.",
+              "link": "Medina Sidonia had nowhere safe to shelter or patch leaking hulls."
+            },
+            {
+              "title": "Dunkirk Sandbanks",
+              "detail": "Shallow coastal banks off Dunkirk and Nieuwpoort barred deep-draught Spanish warships from approaching Parma's waiting invasion barges close to shore.",
+              "link": "Warships could not escort Parma's flat barges safely into open water."
+            },
+            {
+              "title": "Isle of Wight Repulse",
+              "detail": "On 3 and 4 August, concentrated English broadsides blocked Medina Sidonia from seizing sheltered Solent waters beside the Isle of Wight.",
+              "link": "Denied a temporary base, Spain drifted straight into the Calais trap."
+            }
+          ]
+        },
+        {
+          "tag": "RETREAT",
+          "headline": "Northern Atlantic Storm Coasts",
+          "chips": [
+            "1,000-mile northern loop",
+            "24+ storm wrecks",
+            "Hostile Irish garrisons"
+          ],
+          "color": "#FB7185",
+          "judgementLine": "Turned tactical retreat into total disaster",
+          "boost": [
+            "1,000-mile north loop",
+            "Unmapped rocky shores",
+            "Hostile Irish garrisons"
+          ],
+          "boostDetails": [
+            {
+              "title": "No Turning South",
+              "detail": "Hostile winds trapped battered Spanish ships east of England, forcing leaking hulls low on water into a 1,000-mile loop north.",
+              "link": "Long autumn sailing stretched damaged ships and starving crews beyond endurance."
+            },
+            {
+              "title": "Unmapped Rocky Shores",
+              "detail": "Spanish pilots held inaccurate charts of western Ireland's reefs, so fierce September gales smashed over 24 vessels onto rocky coasts.",
+              "link": "Atlantic storms turned tactical defeat in the Channel into mass shipwreck."
+            },
+            {
+              "title": "Hostile English Garrisons",
+              "detail": "Ireland lay under English Crown rule, meaning wrecked Spanish sailors met armed garrisons ashore instead of friendly Catholic shelter or ports.",
+              "link": "Roughly one-third of ships wrecked and nearly half never returned home."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • DECISIVE FACTOR",
+        "winningNodeIndex": 1,
+        "headline": "Geography Handicapped Spain Before a Shot Fired",
+        "sub": "Shallow shoals broke the rendezvous and missing ports trapped battered hulls",
+        "counter": "Human seamanship turned wind and tide into weapons — storms alone did not break Spain's tight crescent off Calais."
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 6.39,
+          "voiceEnd": 5.89,
+          "spoken": "How did the English Channel, Flemish shoals, and Atlantic storm coasts handicap Spain in 1588?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 6.39,
+          "dur": 11.25,
+          "voiceEnd": 10.83,
+          "spoken": "First, the narrow 21-mile Dover Strait forced Spanish ships close to English ports, while Howard and Drake used Plymouth's tide and prevailing south-westerly winds to hold upwind."
+        },
+        {
+          "stageIdx": 2,
+          "start": 17.64,
+          "dur": 10.27,
+          "voiceEnd": 9.85,
+          "spoken": "Second, Spain controlled no deep northern port between Lisbon and Antwerp, while shallow Dunkirk sandbanks and England's Isle of Wight repulse blocked safe anchorage."
+        },
+        {
+          "stageIdx": 3,
+          "start": 27.91,
+          "dur": 11.53,
+          "voiceEnd": 10.73,
+          "spoken": "Third, opposing winds forced a 1,000-mile northern loop around Scotland, where unmapped reefs caused over 24 storm wrecks and survivors met hostile Irish garrisons."
+        },
+        {
+          "stageIdx": 4,
+          "start": 39.44,
+          "dur": 5.7,
+          "voiceEnd": 5.32,
+          "spoken": "Verdict: geography handicapped Spain before a shot fired. Let's weigh all three."
+        },
+        {
+          "stageIdx": 5,
+          "start": 45.14,
+          "dur": 6.34,
+          "voiceEnd": 5.96,
+          "spoken": "On point one, narrow Channel waters let English squadrons rearm nearby and dictate range upwind."
+        },
+        {
+          "stageIdx": 6,
+          "start": 51.48,
+          "dur": 7.22,
+          "voiceEnd": 6.84,
+          "spoken": "Most decisively, point two, shallow Flemish sandbanks and missing northern ports wrecked Spain's invasion plan."
+        },
+        {
+          "stageIdx": 7,
+          "start": 58.7,
+          "dur": 5.86,
+          "voiceEnd": 5.36,
+          "spoken": "On point three, uncharted northern reefs and September gales destroyed anchorless ships fleeing towards home."
+        },
+        {
+          "stageIdx": 8,
+          "start": 64.56,
+          "dur": 8.43,
+          "voiceEnd": 7.68,
+          "spoken": "Or argue: Human seamanship turned wind and tide into weapons — storms alone did not break Spain's tight crescent off Calais."
+        }
+      ]
+    },
+    {
+      "id": "criterion_2",
+      "lessonId": "criterion_2",
+      "hasQuickStory": false,
+      "kt": "Criterion 2",
+      "title": "Function & Competing Strategic Aims",
+      "lens": "causation",
+      "lensLabel": "3 FACTORS + VERDICT",
+      "hookQuestion": "Why Did Asymmetric Aims Favour English Defence?",
+      "audioPath": "/audio/rapid_recap/aqa_he_elizabeth_2027_spanish_armada/rapid_map_criterion_2.mp3",
+      "totalAudioDuration": 73.24,
+      "avgWpm": 127.8,
+      "nodes": [
+        {
+          "tag": "SPAIN'S AIM",
+          "headline": "Floating Escort & Regime Change",
+          "chips": [
+            "Floating escort shield",
+            "17,000 Dunkirk troops",
+            "Two-pronged timetable"
+          ],
+          "color": "#38BDF8",
+          "judgementLine": "Forced Spain to coordinate two distant forces",
+          "boost": [
+            "Floating escort shield",
+            "Army of Flanders troops",
+            "Two-pronged timetable"
+          ],
+          "boostDetails": [
+            {
+              "title": "Escort, Not Pure Duel",
+              "detail": "King Philip built the Armada as a floating shield to guard invasion barges crossing into Kent rather than hunting English warships.",
+              "link": "Spain avoided close sea duels until linking up with Parma's army."
+            },
+            {
+              "title": "Army of Flanders Link-Up",
+              "detail": "Roughly 17,000 troops stood ready to embark at Dunkirk from the Duke of Parma's wider 27,000-strong Army of Flanders.",
+              "link": "Veteran soldiers ashore were Spain's true invasion weapon, not galleon cannon."
+            },
+            {
+              "title": "Two-Pronged Timetable",
+              "detail": "Rigid orders forced Lisbon's fleet and Parma's army to synchronise across enemy seas using slow overland messengers and tiny dispatch boats.",
+              "link": "When timing slipped by days, the entire invasion plan collapsed completely."
+            }
+          ]
+        },
+        {
+          "tag": "ENGLAND'S AIM",
+          "headline": "Disruption & Home-Coast Defence",
+          "chips": [
+            "Block the rendezvous",
+            "Hilltop warning beacons",
+            "Tilbury 16,000 militia"
+          ],
+          "color": "#F59E0B",
+          "judgementLine": "Made stopping link-up enough for victory",
+          "boost": [
+            "Stop the rendezvous",
+            "Privy Council beacons",
+            "Tilbury river defence"
+          ],
+          "boostDetails": [
+            {
+              "title": "Stop the Rendezvous",
+              "detail": "England never needed to sink all 130 Spanish ships; it only had to keep Medina Sidonia's warships apart from Parma's barges.",
+              "link": "Disrupting Calais denied Spain victory even before Gravelines fighting peaked."
+            },
+            {
+              "title": "Privy Council Beacons",
+              "detail": "Lord Burghley and Sir Francis Walsingham linked hilltop warning beacons from Cornwall to London so coastal alerts spread within hours.",
+              "link": "Rapid warnings mobilised local magistrates and county militias across southern shires."
+            },
+            {
+              "title": "Tilbury River Defence",
+              "detail": "The Earl of Leicester gathered up to 16,000 militia behind Tilbury earthworks and a heavy iron river boom guarding London.",
+              "link": "Land defences offered a vital backup shield if invasion barges landed."
+            }
+          ]
+        },
+        {
+          "tag": "ALLIANCE ROLE",
+          "headline": "Dutch Sea-Blockade Function",
+          "chips": [
+            "Treaty of Nonsuch 1585",
+            "Flat-bottomed flyboats",
+            "Papal religious crusade"
+          ],
+          "color": "#FB7185",
+          "judgementLine": "Pinned Parma ashore behind rebel creeks",
+          "boost": [
+            "Treaty of Nonsuch 1585",
+            "Flat-bottomed flyboats",
+            "Religious crusade goal"
+          ],
+          "boostDetails": [
+            {
+              "title": "Treaty of Nonsuch (1585)",
+              "detail": "Elizabeth backed Dutch Protestant rebels directly in August 1585, keeping Parma's Spanish army tied down in grinding coastal Flanders warfare.",
+              "link": "Foreign policy turned English survival into a coordinated Anglo-Dutch blockade."
+            },
+            {
+              "title": "Flat-Bottomed Flyboats",
+              "detail": "Admiral Justin of Nassau patrolled shallow Flemish creeks in nimble flat-bottomed Dutch flyboats able to sail straight across coastal sandbanks.",
+              "link": "Dutch vessels penned Parma's unarmed barges inside port on calm days."
+            },
+            {
+              "title": "Religious Crusade Goal",
+              "detail": "Following Mary, Queen of Scots's 1587 execution, Philip sailed with papal blessing to depose Elizabeth and restore Catholic rule in England.",
+              "link": "Total regime-change orders prevented Spain settling for a smaller raid."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • DECISIVE FACTOR",
+        "winningNodeIndex": 1,
+        "headline": "Asymmetric Missions Favoured English Defence",
+        "sub": "Spain needed a flawless link-up — England only had to block it",
+        "counter": "Philip's two-pronged plan remained genuinely dangerous because Parma's veteran tercios might have overwhelmed England's lightly trained militia ashore."
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 4.97,
+          "voiceEnd": 4.47,
+          "spoken": "Why did Spain's invasion-escort aims favour English defence and the Dutch blockade?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 4.97,
+          "dur": 10.69,
+          "voiceEnd": 10.27,
+          "spoken": "First, Philip II built a floating escort shield to guard 17,000 Dunkirk troops from Parma's 27,000-strong army, relying on a fragile two-pronged timetable."
+        },
+        {
+          "stageIdx": 2,
+          "start": 15.66,
+          "dur": 10.41,
+          "voiceEnd": 9.99,
+          "spoken": "Second, England only needed to block the rendezvous, backed by Burghley and Walsingham's hilltop warning beacons and Leicester's 16,000 militia defending Tilbury's river boom."
+        },
+        {
+          "stageIdx": 3,
+          "start": 26.07,
+          "dur": 11.86,
+          "voiceEnd": 11.06,
+          "spoken": "Third, the 1585 Treaty of Nonsuch kept Justin of Nassau's flat-bottomed flyboats blockading Dunkirk, while Philip's papal religious crusade forbade settling for minor raids."
+        },
+        {
+          "stageIdx": 4,
+          "start": 37.93,
+          "dur": 5.64,
+          "voiceEnd": 5.26,
+          "spoken": "Verdict: asymmetric missions favoured English defence. Let's weigh all three."
+        },
+        {
+          "stageIdx": 5,
+          "start": 43.57,
+          "dur": 6.86,
+          "voiceEnd": 6.48,
+          "spoken": "On point one, synchronising Lisbon's fleet and Flanders's army by slow courier risked immediate breakdown."
+        },
+        {
+          "stageIdx": 6,
+          "start": 50.43,
+          "dur": 5.74,
+          "voiceEnd": 5.36,
+          "spoken": "Most decisively, point two, England won simply by keeping Spain's fleet and army apart."
+        },
+        {
+          "stageIdx": 7,
+          "start": 56.17,
+          "dur": 6.54,
+          "voiceEnd": 6.04,
+          "spoken": "On point three, Dutch flyboats sealed Flanders creeks while Philip's crusade demanded total conquest."
+        },
+        {
+          "stageIdx": 8,
+          "start": 62.71,
+          "dur": 10.53,
+          "voiceEnd": 9.78,
+          "spoken": "Or argue: Philip's two-pronged plan remained genuinely dangerous because Parma's veteran tercios might have overwhelmed England's lightly trained militia ashore."
+        }
+      ]
+    },
+    {
+      "id": "criterion_3",
+      "lessonId": "criterion_3",
+      "hasQuickStory": false,
+      "kt": "Criterion 3",
+      "title": "Structure: Fleet Formation & Squadron Shape",
+      "lens": "narrative",
+      "lensLabel": "3 STEPS + TURNING POINT",
+      "hookQuestion": "Why Did Spain's Crescent Hold Until Calais?",
+      "audioPath": "/audio/rapid_recap/aqa_he_elizabeth_2027_spanish_armada/rapid_map_criterion_3.mp3",
+      "totalAudioDuration": 73.14,
+      "avgWpm": 132.9,
+      "nodes": [
+        {
+          "tag": "SPANISH FLEET",
+          "headline": "The 7-Mile Defensive Crescent",
+          "chips": [
+            "130 mixed vessels",
+            "7-mile tight crescent",
+            "Boarding tercio tactics"
+          ],
+          "color": "#38BDF8",
+          "judgementLine": "Shielded slow supply ships for eight days",
+          "boost": [
+            "130 mixed vessels",
+            "Disciplined half-moon",
+            "Boarding deck doctrine"
+          ],
+          "boostDetails": [
+            {
+              "title": "130 Mixed Vessels",
+              "detail": "Around 130 ships sailed from Lisbon, mixing tall Atlantic galleons, armed merchantmen, and over 20 slow, heavily loaded supply hulks.",
+              "link": "Impressive raw numbers hid major gaps in speed and sailing agility."
+            },
+            {
+              "title": "Disciplined Half-Moon",
+              "detail": "Heavy warships guarded the outer horns of a tight seven-mile crescent, keeping vulnerable transports safely shielded inside the inner curve.",
+              "link": "Strong discipline prevented English captains picking off stragglers for eight days."
+            },
+            {
+              "title": "Boarding Doctrine",
+              "detail": "High fore- and stern-castles packed Spanish musketeers and veteran tercio soldiers designed to grapple and storm enemy decks up close.",
+              "link": "Boarding worked at Lepanto in 1571 yet failed against fast warships."
+            }
+          ]
+        },
+        {
+          "tag": "ENGLISH LINE",
+          "headline": "Nimble Squadrons & Windward Attack",
+          "chips": [
+            "34 royal warships",
+            "Upwind weather gauge",
+            "Low gunpowder stocks"
+          ],
+          "color": "#F59E0B",
+          "judgementLine": "Kept range yet failed to crack formation",
+          "boost": [
+            "Flexible naval squadrons",
+            "Upwind weather gauge",
+            "Low gunpowder stocks"
+          ],
+          "boostDetails": [
+            {
+              "title": "Flexible Squadrons",
+              "detail": "Lord Admiral Howard grouped roughly 200 vessels around 34 royal warships plus armed merchantmen into nimble squadrons attacking both Spanish horns.",
+              "link": "Flexible groups harried Spain continuously without risking deadly deck-to-deck boarding."
+            },
+            {
+              "title": "The Weather Gauge",
+              "detail": "Holding the upwind weather gauge behind Spain let English captains choose exact firing distance and break off cleanly whenever pressed.",
+              "link": "Windward control stopped tall Spanish ships dropping boarding bridges onto decks."
+            },
+            {
+              "title": "Low Powder Stocks",
+              "detail": "Eight days of long-range Channel shooting drained English powder barrels, forcing captains to conserve shot closely after Gravelines fighting ended.",
+              "link": "Spain fled north before discovering English powder magazines were nearly empty."
+            }
+          ]
+        },
+        {
+          "tag": "BREAKING POINT",
+          "headline": "Anchor Cables & Calais Scatter",
+          "chips": [
+            "8 midnight fireships",
+            "Cut anchor cables",
+            "Scattered at Gravelines"
+          ],
+          "color": "#FB7185",
+          "judgementLine": "Shattered formation and stripped storm anchors",
+          "boost": [
+            "Eight midnight fireships",
+            "Irreplaceable anchors",
+            "Scattered at Gravelines"
+          ],
+          "boostDetails": [
+            {
+              "title": "Eight Midnight Fireships",
+              "detail": "Just after midnight on 7 August, England sent eight pitch-soaked burning hulks drifting straight down the tide into Calais Roads.",
+              "link": "Zero Spanish hulls burned, yet terror shattered eight days of discipline."
+            },
+            {
+              "title": "Irreplaceable Anchors Cut",
+              "detail": "Panicked Spanish crews hacked through heavy anchor cables to dodge flames, drifting loose into open North Sea waters without spares.",
+              "link": "Losing heavy anchors left leaking ships helpless during September Atlantic storms."
+            },
+            {
+              "title": "Scattered at Gravelines",
+              "detail": "With their defensive crescent broken overnight, isolated Spanish galleons met devastating close-range English broadsides off Gravelines on 8 August.",
+              "link": "Collapsed formation cost five ships sunk or driven ashore immediately."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • TURNING POINT",
+        "winningNodeIndex": 2,
+        "headline": "Formation Held Until Calais Fireships Broke It",
+        "sub": "Spain survived a week of fire — cutting anchors opened Gravelines",
+        "counter": "Even inside their intact crescent, tall top-heavy Spanish hulls could never catch nimble English warships to force close boarding."
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 5.624,
+          "voiceEnd": 5.134,
+          "spoken": "Why did Spain's seven-mile crescent protect the Armada through the Channel, yet shatter at Calais?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 5.624,
+          "dur": 11.69,
+          "voiceEnd": 11.27,
+          "spoken": "First, Medina Sidonia arranged 130 mixed vessels into a 7-mile tight crescent hiding slow hulks inside, hoping high wooden castles would force close boarding tactics."
+        },
+        {
+          "stageIdx": 2,
+          "start": 17.314,
+          "dur": 10.54,
+          "voiceEnd": 10.12,
+          "spoken": "Second, Howard deployed flexible squadrons around 34 royal warships holding the upwind weather gauge, though repeated Channel volleys drained England's low gunpowder stocks fast."
+        },
+        {
+          "stageIdx": 3,
+          "start": 27.854,
+          "dur": 11.46,
+          "voiceEnd": 10.66,
+          "spoken": "Third, on 7 August eight midnight fireships drifted into Calais, panicking Spanish captains into cutting anchor cables so scattered galleons faced Gravelines broadsides alone."
+        },
+        {
+          "stageIdx": 4,
+          "start": 39.314,
+          "dur": 5.28,
+          "voiceEnd": 4.9,
+          "spoken": "Verdict: formation held until Calais fireships broke it. Let's weigh all three."
+        },
+        {
+          "stageIdx": 5,
+          "start": 44.594,
+          "dur": 5.94,
+          "voiceEnd": 5.56,
+          "spoken": "On point one, Spain's half-moon formation stopped English ships isolating stragglers all week."
+        },
+        {
+          "stageIdx": 6,
+          "start": 50.534,
+          "dur": 6.3,
+          "voiceEnd": 5.92,
+          "spoken": "On point two, English squadrons refused boarding duels yet long-range volleys barely dented hulls."
+        },
+        {
+          "stageIdx": 7,
+          "start": 56.834,
+          "dur": 6.86,
+          "voiceEnd": 6.36,
+          "spoken": "Most decisively, point three, midnight fireships broke the crescent and stripped irreplaceable storm anchors."
+        },
+        {
+          "stageIdx": 8,
+          "start": 63.694,
+          "dur": 9.45,
+          "voiceEnd": 8.7,
+          "spoken": "Or argue: Even inside their intact crescent, tall top-heavy Spanish hulls could never catch nimble English warships to force close boarding."
+        }
+      ]
+    },
+    {
+      "id": "criterion_4",
+      "lessonId": "criterion_4",
+      "hasQuickStory": false,
+      "kt": "Criterion 4",
+      "title": "Design & Tudor Naval Engineering",
+      "lens": "causation",
+      "lensLabel": "3 FACTORS + VERDICT",
+      "hookQuestion": "How Did Tudor Ship Design Outgun Spain in 1588?",
+      "audioPath": "/audio/rapid_recap/aqa_he_elizabeth_2027_spanish_armada/rapid_map_criterion_4.mp3",
+      "totalAudioDuration": 74.37,
+      "avgWpm": 131.5,
+      "nodes": [
+        {
+          "tag": "HULL DESIGN",
+          "headline": "Hawkins & Baker's Race-Built Galleons",
+          "chips": [
+            "Hawkins & Matthew Baker",
+            "Lower castles, long keel",
+            "Less leeward drift"
+          ],
+          "color": "#38BDF8",
+          "judgementLine": "Gave English crews decisive speed and control",
+          "boost": [
+            "Hawkins dockyard reform",
+            "Lower castles & keels",
+            "Reduced leeward drift"
+          ],
+          "boostDetails": [
+            {
+              "title": "Navy Treasurer Reform",
+              "detail": "From the 1570s, Navy Treasurer Sir John Hawkins led royal dockyard reform alongside master shipwright Matthew Baker designing sleeker warships.",
+              "link": "Years of steady investment mattered just as much as August bravery."
+            },
+            {
+              "title": "Lower Castles, Longer Keels",
+              "detail": "Race-built galleons like Ark Royal and Revenge trimmed towering wooden castles in favour of sleeker, longer, lower-riding hulls across the waterline.",
+              "link": "Lower ships sailed faster and closer to the wind than Spain."
+            },
+            {
+              "title": "Reduced Leeward Drift",
+              "detail": "Narrower bows sliced Channel waves with far less sideways drift, keeping English squadrons steady during tight running manoeuvres.",
+              "link": "Reliable handling protected England's weather gauge throughout cramped Channel battles."
+            }
+          ]
+        },
+        {
+          "tag": "GUNNERY",
+          "headline": "Four-Wheeled Carriages vs Siege Carts",
+          "chips": [
+            "4-wheeled gun carriages",
+            "Bulky 2-wheeled carts",
+            "Gravelines broadsides"
+          ],
+          "color": "#F59E0B",
+          "judgementLine": "Multiplied English firing speed at close range",
+          "boost": [
+            "Compact truck carriages",
+            "Spanish land carriages",
+            "Gravelines broadsides"
+          ],
+          "boostDetails": [
+            {
+              "title": "Compact Truck Carriages",
+              "detail": "English naval cannon sat on compact four-wheeled wooden truck carriages tied with breeching ropes so crews hauled and swabbed barrels cleanly.",
+              "link": "Faster reloading multiplied English broadside firepower during close Gravelines fighting."
+            },
+            {
+              "title": "Spanish Land Carriages",
+              "detail": "Spain mounted heavy cannon on bulky two-wheeled siege carts designed to drag artillery across Flanders fields rather than cramped gun decks.",
+              "link": "Awkward long trails jammed Spanish decks and slowed reloading between shots."
+            },
+            {
+              "title": "Gravelines Broadsides",
+              "detail": "On 8 August, English crews closed to pistol range, hammering scattered Spanish hulls with rapid iron culverin broadsides across waterline planks.",
+              "link": "Close gunfire shredded masts, rudders, and hulls without risking boarding."
+            }
+          ]
+        },
+        {
+          "tag": "LOGISTICS",
+          "headline": "Victualling, Barrels & Cadiz 1587",
+          "chips": [
+            "Cadiz 1587 barrel raid",
+            "Green casks & rot",
+            "Home-coast refits"
+          ],
+          "color": "#FB7185",
+          "judgementLine": "Weakened Spanish crews before battles began",
+          "boost": [
+            "Cadiz barrel raid 1587",
+            "Spoiled rations & rot",
+            "Local English refits"
+          ],
+          "boostDetails": [
+            {
+              "title": "Cadiz Barrel Raid (1587)",
+              "detail": "Drake's April 1587 raid on Cadiz harbour destroyed Spanish warships alongside massive stacks of seasoned oak barrel staves awaiting naval supplies.",
+              "link": "Delaying sailing forced Spain to pack provisions inside unseasoned green casks."
+            },
+            {
+              "title": "Spoiled Rations & Disease",
+              "detail": "Leaking green barrels rotted Spanish beer, salt meat, and fresh water mid-voyage, spreading sickness across cramped decks before England appeared.",
+              "link": "Hunger and disease weakened Spanish sailors well before Atlantic gales struck."
+            },
+            {
+              "title": "Local English Refits",
+              "detail": "Fighting beside home coasts allowed English squadrons to pull into Dover and Harwich for fresh water, replacements, and urgent repairs.",
+              "link": "Short local supply lines kept English crews fresher during August fighting."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • DECISIVE FACTOR",
+        "winningNodeIndex": 1,
+        "headline": "Engineering Turned Bravery Into Decisive Firepower",
+        "sub": "Race-built hulls won range and four-wheeled carriages won Gravelines",
+        "counter": "Engineering still needed bold tactics — long-range Channel shots bounced off thick Spanish oak until fireships forced close range at Gravelines."
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 6.78,
+          "voiceEnd": 6.28,
+          "spoken": "How did race-built galleon hulls, four-wheeled gun carriages, and Cadiz logistics help England outgun Spain?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 6.78,
+          "dur": 9.78,
+          "voiceEnd": 9.36,
+          "spoken": "First, from the 1570s Sir John Hawkins and Matthew Baker built race-built galleons like Ark Royal with lower castles, long keels, and reduced leeward drift."
+        },
+        {
+          "stageIdx": 2,
+          "start": 16.56,
+          "dur": 10.58,
+          "voiceEnd": 10.16,
+          "spoken": "Second, compact four-wheeled gun carriages reloaded far faster than Spain's bulky two-wheeled land carts, turning close-range Gravelines broadsides into crushing rapid iron fire."
+        },
+        {
+          "stageIdx": 3,
+          "start": 27.14,
+          "dur": 12.19,
+          "voiceEnd": 11.39,
+          "spoken": "Third, Drake's April 1587 Cadiz raid burned seasoned barrel staves, leaving Spanish rations rotting inside green casks while English ships grabbed fresh home-coast refits."
+        },
+        {
+          "stageIdx": 4,
+          "start": 39.33,
+          "dur": 6.094,
+          "voiceEnd": 5.71,
+          "spoken": "Verdict: engineering turned bravery into decisive firepower. Let's weigh all three."
+        },
+        {
+          "stageIdx": 5,
+          "start": 45.424,
+          "dur": 5.86,
+          "voiceEnd": 5.48,
+          "spoken": "On point one, sleeker race-built hulls let English captains sail faster and stay upwind."
+        },
+        {
+          "stageIdx": 6,
+          "start": 51.284,
+          "dur": 6.585,
+          "voiceEnd": 6.206,
+          "spoken": "Most decisively, point two, rapid-reloading four-wheeled carriages shattered scattered Spanish hulls at Gravelines."
+        },
+        {
+          "stageIdx": 7,
+          "start": 57.869,
+          "dur": 6.61,
+          "voiceEnd": 6.11,
+          "spoken": "On point three, spoiled rations from Cadiz drained Spanish crews while home ports sustained England."
+        },
+        {
+          "stageIdx": 8,
+          "start": 64.479,
+          "dur": 9.89,
+          "voiceEnd": 9.14,
+          "spoken": "Or argue: Engineering still needed bold tactics — long-range Channel shots bounced off thick Spanish oak until fireships forced close range at Gravelines."
+        }
+      ]
+    },
+    {
+      "id": "criterion_5",
+      "lessonId": "criterion_5",
+      "hasQuickStory": false,
+      "kt": "Criterion 5",
+      "title": "Key People & Rival Command Teams",
+      "lens": "causation",
+      "lensLabel": "3 FACTORS + VERDICT",
+      "hookQuestion": "How Did Rival Leadership Teams Decide 1588?",
+      "audioPath": "/audio/rapid_recap/aqa_he_elizabeth_2027_spanish_armada/rapid_map_criterion_5.mp3",
+      "totalAudioDuration": 70.45,
+      "avgWpm": 142.2,
+      "nodes": [
+        {
+          "tag": "ENGLISH TEAM",
+          "headline": "Howard, Drake, Hawkins & Court",
+          "chips": [
+            "Lord Admiral Howard",
+            "Drake & Frobisher",
+            "Burghley & Walsingham"
+          ],
+          "color": "#38BDF8",
+          "judgementLine": "Blended noble authority with sea-dog boldness",
+          "boost": [
+            "Lord Admiral Howard",
+            "Drake & Frobisher",
+            "Burghley & Walsingham"
+          ],
+          "boostDetails": [
+            {
+              "title": "Lord Admiral Charles Howard",
+              "detail": "Baron Howard of Effingham balanced noble authority with calm restraint, listening closely to seasoned naval captains aboard his flagship Ark Royal.",
+              "link": "Steady leadership kept rival noblemen and privateers focused on one plan."
+            },
+            {
+              "title": "Francis Drake & Frobisher",
+              "detail": "Experienced sea-dogs pushed aggressive Plymouth breakouts, Calais fireships, and close Gravelines duels, even though Drake paused briefly to loot Rosario.",
+              "link": "Calculated risk-taking broke Spanish nerve at key turning points in August."
+            },
+            {
+              "title": "Burghley & Walsingham",
+              "detail": "Privy Councillors coordinated war taxation, spy warnings, dockyard repairs, and county militias from Westminster throughout the invasion crisis of 1588.",
+              "link": "Strong Tudor administration funded ships, intelligence, and rapid coastal alerts."
+            }
+          ]
+        },
+        {
+          "tag": "DUTCH ALLY",
+          "headline": "Justin of Nassau, Tilbury & Leicester",
+          "chips": [
+            "Justin of Nassau",
+            "Elizabeth at Tilbury",
+            "Earl of Leicester"
+          ],
+          "color": "#F59E0B",
+          "judgementLine": "Locked Flanders ports and stiffened home morale",
+          "boost": [
+            "Justin of Nassau",
+            "Elizabeth at Tilbury",
+            "Earl of Leicester"
+          ],
+          "boostDetails": [
+            {
+              "title": "Admiral Justin of Nassau",
+              "detail": "Dutch rebel Admiral Justin of Nassau patrolled shallow Dunkirk and Nieuwpoort creeks in flat-bottomed flyboats blocking Spanish transport barges.",
+              "link": "Dutch naval control stranded Parma's invasion army safely ashore in Flanders."
+            },
+            {
+              "title": "Elizabeth I at Tilbury",
+              "detail": "On 9 August Old Style, 19 August New Style, Elizabeth rode among up to 16,000 militia wearing steel breastplate armour.",
+              "link": "Fearless public resolve rallied Protestant nobles, townspeople, and soldiers alike."
+            },
+            {
+              "title": "Earl of Leicester",
+              "detail": "Robert Dudley, Earl of Leicester, directed Tilbury's earthwork camp, militia supplies, and Thames boom despite earlier 1585 Netherlands campaign setbacks.",
+              "link": "Trusted royal leadership organised emergency home defence guarding routes to London."
+            }
+          ]
+        },
+        {
+          "tag": "SPANISH TEAM",
+          "headline": "Philip II, Medina Sidonia & Parma",
+          "chips": [
+            "Rigid Madrid orders",
+            "Duke of Medina Sidonia",
+            "Stranded Duke of Parma"
+          ],
+          "color": "#FB7185",
+          "judgementLine": "Micromanagement choked Spanish commanders",
+          "boost": [
+            "King Philip II of Spain",
+            "Duke of Medina Sidonia",
+            "Duke of Parma"
+          ],
+          "boostDetails": [
+            {
+              "title": "King Philip II of Spain",
+              "detail": "King Philip issued rigid written instructions from distant Madrid, assuming divine favour guaranteed his fleet and army would meet smoothly.",
+              "link": "Distant micromanagement prevented commanders adapting once Dutch rebels sealed Dunkirk."
+            },
+            {
+              "title": "Duke of Medina Sidonia",
+              "detail": "Appointed hurriedly after veteran Santa Cruz died in February 1588, the seasick nobleman still held his seven-mile crescent intact up-Channel.",
+              "link": "Often unfairly blamed, he maintained remarkable discipline under impossible royal orders."
+            },
+            {
+              "title": "Duke of Parma",
+              "detail": "Parma commanded Spain's seasoned Army of Flanders brilliantly ashore, yet lacked sea escorts or flat-water gunboats to break Nassau's blockade.",
+              "link": "Wise restraint kept Parma from sending unarmed barges straight into fire."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • DECISIVE FACTOR",
+        "winningNodeIndex": 0,
+        "headline": "Flexible Teamwork Beat Rigid Royal Orders",
+        "sub": "Howard, Drake, and Nassau adapted fast — Madrid locked Spain in",
+        "counter": "Medina Sidonia still deserves real credit for keeping his crescent intact all the way to Calais without charts or a northern port."
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 6.06,
+          "voiceEnd": 5.56,
+          "spoken": "How did command teamwork on the English and Dutch side outperform Spain's leadership in 1588?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 6.06,
+          "dur": 10.96,
+          "voiceEnd": 10.54,
+          "spoken": "First, Lord Admiral Howard united bold captains like Drake and Frobisher aboard Ark Royal, while Burghley and Walsingham coordinated taxes, spies, dockyards, and coastal beacons."
+        },
+        {
+          "stageIdx": 2,
+          "start": 17.02,
+          "dur": 10.06,
+          "voiceEnd": 9.64,
+          "spoken": "Second, Dutch Admiral Justin of Nassau blockaded Dunkirk with flyboats, while Elizabeth rallied Tilbury militia on 9 August Old Style under the Earl of Leicester."
+        },
+        {
+          "stageIdx": 3,
+          "start": 27.08,
+          "dur": 10.75,
+          "voiceEnd": 9.95,
+          "spoken": "Third, Philip II sent rigid orders from Madrid trapping seasick Medina Sidonia and the stranded Duke of Parma, who refused to sail unarmed barges into cannons."
+        },
+        {
+          "stageIdx": 4,
+          "start": 37.83,
+          "dur": 5.55,
+          "voiceEnd": 5.17,
+          "spoken": "Verdict: flexible teamwork beat rigid royal orders. Let's weigh all three."
+        },
+        {
+          "stageIdx": 5,
+          "start": 43.38,
+          "dur": 5.74,
+          "voiceEnd": 5.36,
+          "spoken": "Most decisively, point one, flexible teamwork let English leaders adapt hour by hour."
+        },
+        {
+          "stageIdx": 6,
+          "start": 49.12,
+          "dur": 5.69,
+          "voiceEnd": 5.31,
+          "spoken": "On point two, Nassau's blockade stranded Parma while Elizabeth and Leicester steadied home defence."
+        },
+        {
+          "stageIdx": 7,
+          "start": 54.81,
+          "dur": 6.06,
+          "voiceEnd": 5.56,
+          "spoken": "On point three, rigid royal orders denied capable Spanish commanders room to adjust plans."
+        },
+        {
+          "stageIdx": 8,
+          "start": 60.87,
+          "dur": 9.581,
+          "voiceEnd": 8.839,
+          "spoken": "Or argue: Medina Sidonia still deserves real credit for keeping his crescent intact all the way to Calais without charts or a northern port."
+        }
+      ]
+    },
+    {
+      "id": "criterion_6",
+      "lessonId": "criterion_6",
+      "hasQuickStory": false,
+      "kt": "Criterion 6",
+      "title": "Culture, Values, Fashions & Royal Propaganda",
+      "lens": "importance",
+      "lensLabel": "3 SHIFTS + VERDICT",
+      "hookQuestion": "How Did Faith & Propaganda Turn 1588 Into Myth?",
+      "audioPath": "/audio/rapid_recap/aqa_he_elizabeth_2027_spanish_armada/rapid_map_criterion_6.mp3",
+      "totalAudioDuration": 75.12,
+      "avgWpm": 130.2,
+      "nodes": [
+        {
+          "tag": "HOLY WAR",
+          "headline": "Catholic Crusade vs Protestant Survival",
+          "chips": [
+            "Pope Sixtus V crusade",
+            "Past Catholic plots",
+            "English Catholic loyalty"
+          ],
+          "color": "#38BDF8",
+          "judgementLine": "Disproved Philip's hope of English uprising",
+          "boost": [
+            "Papal crusade & Mary",
+            "Past Catholic plots",
+            "English Catholic loyalty"
+          ],
+          "boostDetails": [
+            {
+              "title": "Papal Blessing & Mary 1587",
+              "detail": "Following Mary, Queen of Scots's execution in February 1587, Pope Sixtus backed Philip's invasion formally as a Catholic crusade against heresy.",
+              "link": "Both monarchs cast naval battle as a decisive trial between faiths."
+            },
+            {
+              "title": "Reversing Catholic Plots",
+              "detail": "Memories of the 1569 Rising plus the Ridolfi, Throckmorton, and Babington plots fuelled fierce English dread of foreign-backed Catholic coups.",
+              "link": "Defeating Spain eased twenty years of anxiety over foreign invasion plots."
+            },
+            {
+              "title": "English Catholic Loyalty",
+              "detail": "Despite papal orders, most English Catholics refused to rebel in 1588 and instead joined county militias to defend their queen and homeland.",
+              "link": "Patriotic loyalty disproved Philip's expectation that England would collapse internally."
+            }
+          ]
+        },
+        {
+          "tag": "FASHIONS",
+          "headline": "Martial Dress, Portraits & Ritual",
+          "chips": [
+            "Tilbury steel armour",
+            "Armada Victory Portraits",
+            "St Paul's thanksgiving"
+          ],
+          "color": "#F59E0B",
+          "judgementLine": "Turned survival into golden-age theatre",
+          "boost": [
+            "Tilbury steel armour",
+            "Armada Victory Portraits",
+            "St Paul's thanksgiving"
+          ],
+          "boostDetails": [
+            {
+              "title": "Chivalric Armour Fashion",
+              "detail": "At Tilbury, Elizabeth wore a burnished steel breastplate over white velvet, blending Renaissance chivalric style with fierce Tudor royal theatre.",
+              "link": "Careful visual dress projected martial leadership from an unmarried female monarch."
+            },
+            {
+              "title": "Armada Victory Portraits",
+              "detail": "Famous Armada portraits posed Elizabeth beside burning ships, royal crowns, and an imperial globe announcing England's rising global naval reach.",
+              "link": "Court painting framed Elizabeth permanently as fearless defender of Protestant faith."
+            },
+            {
+              "title": "St Paul's Thanksgiving",
+              "detail": "In November 1588, Elizabeth processed triumphantly through London to St Paul's Cathedral hung with captured Spanish battle banners.",
+              "link": "Grand public ritual converted narrow maritime survival into golden-age triumph."
+            }
+          ]
+        },
+        {
+          "tag": "MEDALS",
+          "headline": "Protestant Wind & Propaganda",
+          "chips": [
+            "Flavit Jehovah medals",
+            "9 Aug OS vs 19 Aug NS",
+            "War lasted until 1604"
+          ],
+          "color": "#FB7185",
+          "judgementLine": "Framed victory as divine Protestant favour",
+          "boost": [
+            "Flavit Jehovah medals",
+            "9 Aug OS vs 19 Aug NS",
+            "War lasted until 1604"
+          ],
+          "boostDetails": [
+            {
+              "title": "Dutch Flavit Jehovah Medals",
+              "detail": "Dutch victory medals declared Flavit Jehovah et Dissipati Sunt, meaning God blew and they were scattered, crediting heaven for Atlantic storms.",
+              "link": "Shared Anglo-Dutch propaganda celebrated divine favour guarding Protestant allies."
+            },
+            {
+              "title": "9 Aug OS vs 19 Aug NS",
+              "detail": "Protestant England kept the older Julian calendar while Catholic Spain adopted Pope Gregory's calendar, creating a ten-day gap in 1588 dates.",
+              "link": "Even rival calendars reveal how deeply faith divided early modern Europe."
+            },
+            {
+              "title": "War Was Not Over",
+              "detail": "Glorious medals hid gritty reality: costly warfare with Spain dragged on until peace in 1604, draining English taxes across the 1590s.",
+              "link": "Propaganda built national pride far more cleanly than actual military peace."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • BIGGEST SHIFT",
+        "winningNodeIndex": 2,
+        "headline": "Propaganda Amplified Survival Into Legend",
+        "sub": "Armour, medals, and St Paul's convinced Europe God favoured England",
+        "counter": "Faith genuinely united English militias and inspired sailors — yet wind, Flemish shoals, and four-wheeled cannon actually stopped Spain's fleet."
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 6.42,
+          "voiceEnd": 5.92,
+          "spoken": "How did religious beliefs, chivalric armour, and victory medals turn narrow survival into national legend?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 6.42,
+          "dur": 10.85,
+          "voiceEnd": 10.43,
+          "spoken": "First, after Mary's 1587 execution Pope Sixtus V backed a holy crusade, echoing past Catholic plots, yet most English Catholics stayed loyal and defended home."
+        },
+        {
+          "stageIdx": 2,
+          "start": 17.27,
+          "dur": 11.1,
+          "voiceEnd": 10.68,
+          "spoken": "Second, Elizabeth wore a Tilbury steel breastplate over white velvet, commissioned grand Armada Victory Portraits with imperial globes, and processed to St Paul's thanksgiving service."
+        },
+        {
+          "stageIdx": 3,
+          "start": 28.37,
+          "dur": 11.75,
+          "voiceEnd": 10.95,
+          "spoken": "Third, Dutch Flavit Jehovah medals hailed God's wind, rival calendars split 9 August Old Style from 19 August New Style, yet war dragged until 1604."
+        },
+        {
+          "stageIdx": 4,
+          "start": 40.12,
+          "dur": 6.03,
+          "voiceEnd": 5.65,
+          "spoken": "Verdict: propaganda amplified survival into legend. Let's weigh all three."
+        },
+        {
+          "stageIdx": 5,
+          "start": 46.15,
+          "dur": 5.54,
+          "voiceEnd": 5.16,
+          "spoken": "On point one, English Catholic loyalty shattered Spain's gamble on an instant domestic revolt."
+        },
+        {
+          "stageIdx": 6,
+          "start": 51.69,
+          "dur": 6.42,
+          "voiceEnd": 6.04,
+          "spoken": "On point two, martial armour, portraits, and cathedral ceremony projected fearless royal strength."
+        },
+        {
+          "stageIdx": 7,
+          "start": 58.11,
+          "dur": 7.087,
+          "voiceEnd": 6.579,
+          "spoken": "Most decisively, point three, victory medals and divine-wind propaganda amplified survival into lasting myth."
+        },
+        {
+          "stageIdx": 8,
+          "start": 65.197,
+          "dur": 9.92,
+          "voiceEnd": 9.17,
+          "spoken": "Or argue: Faith genuinely united English militias and inspired sailors — yet wind, Flemish shoals, and four-wheeled cannon actually stopped Spain's fleet."
+        }
+      ]
+    },
+    {
+      "id": "criterion_7",
+      "lessonId": "criterion_7",
+      "hasQuickStory": false,
+      "kt": "Criterion 7",
+      "title": "Wider Elizabethan Context & Long-Term Impact",
+      "lens": "consequence",
+      "lensLabel": "3 IMPACTS + VERDICT",
+      "hookQuestion": "How Did 1588 Shape Elizabeth's Wider Reign?",
+      "audioPath": "/audio/rapid_recap/aqa_he_elizabeth_2027_spanish_armada/rapid_map_criterion_7.mp3",
+      "totalAudioDuration": 76.37,
+      "avgWpm": 128.8,
+      "nodes": [
+        {
+          "tag": "PRE-1588",
+          "headline": "Twenty Years of Rising Tension",
+          "chips": [
+            "Drake's 1577–80 raids",
+            "Nonsuch war 1585",
+            "Mary executed 1587"
+          ],
+          "color": "#38BDF8",
+          "judgementLine": "Pushed cold rivalry into open invasion",
+          "boost": [
+            "Drake silver raids",
+            "Netherlands war 1585",
+            "Mary executed 1587"
+          ],
+          "boostDetails": [
+            {
+              "title": "Privateering & Silver Raids",
+              "detail": "Francis Drake's 1577 to 1580 circumnavigation plundered Spanish treasure ships and humiliated Philip's prized New World colonial monopoly.",
+              "link": "Commercial rivalry steadily pushed cold hostility closer toward open naval war."
+            },
+            {
+              "title": "Netherlands War (1585)",
+              "detail": "Signing the 1585 Treaty of Nonsuch sent English soldiers and money directly to Dutch rebels fighting Spanish rule across Flanders.",
+              "link": "Direct military aid convinced Philip he had to crush England first."
+            },
+            {
+              "title": "Execution of Mary (1587)",
+              "detail": "Beheading Mary, Queen of Scots at Fotheringhay in February 1587 removed Philip's preferred Catholic heir to the English throne.",
+              "link": "Mary's death triggered Philip's final order launching the 1588 invasion fleet."
+            }
+          ]
+        },
+        {
+          "tag": "1588 CLIMAX",
+          "headline": "Scale of Loss & Tactical Turning Point",
+          "chips": [
+            "Nearly half lost",
+            "Parliament war subsidies",
+            "East India Co. 1600"
+          ],
+          "color": "#F59E0B",
+          "judgementLine": "Saved Protestant rule and boosted global trade",
+          "boost": [
+            "Heavy Spanish losses",
+            "Home taxes & unity",
+            "East India Co. 1600"
+          ],
+          "boostDetails": [
+            {
+              "title": "Heavy Spanish Losses",
+              "detail": "Roughly one-third of the Armada wrecked at sea and nearly half never returned to Spain, shaking Spanish prestige across western Europe.",
+              "link": "Heavy losses prevented immediate invasion even though Philip rebuilt ships quickly."
+            },
+            {
+              "title": "Home Taxes & Unity",
+              "detail": "Victory lifted Elizabeth to peak popularity and persuaded Parliament to approve fresh war subsidies while quieting domestic critics temporarily.",
+              "link": "Wartime unity strengthened Elizabeth's grip on court and Parliament after 1588."
+            },
+            {
+              "title": "Sailing Confidence",
+              "detail": "Beating Spain emboldened English captains and London merchants to challenge Iberian spice routes, founding the East India Company in 1600.",
+              "link": "Naval confidence helped launch England's wider seventeenth-century global trading ambitions."
+            }
+          ]
+        },
+        {
+          "tag": "AFTER 1588",
+          "headline": "Limits: Long War & 1590s Strain",
+          "chips": [
+            "1589 Counter-Armada flop",
+            "1596 & 1597 Armadas",
+            "1590s harvest & taxes"
+          ],
+          "color": "#FB7185",
+          "judgementLine": "Triggered sixteen years of draining warfare",
+          "boost": [
+            "Counter-Armada 1589",
+            "War until 1604",
+            "1590s harvest crises"
+          ],
+          "boostDetails": [
+            {
+              "title": "Counter-Armada Failed (1589)",
+              "detail": "England's own 1589 Counter-Armada attacking Portugal collapsed amid heavy disease, poor discipline, and costly ship losses across the Atlantic.",
+              "link": "Failure proved 1588 neither made England invincible nor broke Spanish sea power."
+            },
+            {
+              "title": "War Until 1604",
+              "detail": "Philip rebuilt his Atlantic fleet fast, captured Revenge in 1591, and launched two further Armadas in 1596 and 1597.",
+              "link": "Ongoing conflict forced Elizabeth to fund expensive war beyond her reign."
+            },
+            {
+              "title": "Link to 1590s Crises",
+              "detail": "Heavy wartime subsidies collided with four consecutive failed harvests between 1594 and 1597, deepening poverty, monopolies anger, and court factions.",
+              "link": "1588 links straight into the economic pressures of Elizabeth's toughest decade."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY IMPACT",
+        "winningNodeIndex": 1,
+        "headline": "1588 Secured Survival, Not Instant Peace",
+        "sub": "Ended invasion peril and boosted pride — yet war lasted until 1604",
+        "counter": "Spain rebuilt its Atlantic fleet remarkably fast, protecting New World silver convoys from English raiders right across the 1590s."
+      },
+      "beats": [
+        {
+          "stageIdx": 0,
+          "start": 0,
+          "dur": 6.88,
+          "voiceEnd": 6.38,
+          "spoken": "How does the 1588 Spanish Armada connect to Elizabeth's wider reign from 1568 to 1603?"
+        },
+        {
+          "stageIdx": 1,
+          "start": 6.88,
+          "dur": 11.683,
+          "voiceEnd": 11.25,
+          "spoken": "First, twenty years of tension escalated through Drake's 1577 to 1580 silver raids, the 1585 Treaty of Nonsuch, and Mary's 1587 execution at Fotheringhay."
+        },
+        {
+          "stageIdx": 2,
+          "start": 18.563,
+          "dur": 10.2,
+          "voiceEnd": 9.78,
+          "spoken": "Second, roughly one-third of Spain's ships wrecked and nearly half never returned, winning Parliament war subsidies and maritime confidence feeding the 1600 East India Company."
+        },
+        {
+          "stageIdx": 3,
+          "start": 28.763,
+          "dur": 13.925,
+          "voiceEnd": 13.121,
+          "spoken": "Third, clear limits remained as England's 1589 Counter-Armada failed, Spain sent 1596 and 1597 Armadas, and costly war until 1604 worsened 1590s harvest and tax strain."
+        },
+        {
+          "stageIdx": 4,
+          "start": 42.688,
+          "dur": 5.721,
+          "voiceEnd": 5.336,
+          "spoken": "Verdict: 1588 secured survival, not instant peace. Let's weigh all three."
+        },
+        {
+          "stageIdx": 5,
+          "start": 48.409,
+          "dur": 5.74,
+          "voiceEnd": 5.36,
+          "spoken": "On point one, silver raids, Flanders aid, and Mary's death forced Philip into invasion."
+        },
+        {
+          "stageIdx": 6,
+          "start": 54.149,
+          "dur": 6.61,
+          "voiceEnd": 6.23,
+          "spoken": "Most decisively, point two, 1588 secured English survival and fuelled confident ocean trade."
+        },
+        {
+          "stageIdx": 7,
+          "start": 60.759,
+          "dur": 6.13,
+          "voiceEnd": 5.63,
+          "spoken": "On point three, failed raids and later Spanish fleets strained English money through the 1590s."
+        },
+        {
+          "stageIdx": 8,
+          "start": 66.889,
+          "dur": 9.48,
+          "voiceEnd": 8.73,
+          "spoken": "Or argue: Spain rebuilt its Atlantic fleet remarkably fast, protecting New World silver convoys from English raiders right across the 1590s."
+        }
+      ]
+    }
+  ]
+}

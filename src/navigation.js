@@ -3664,6 +3664,39 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     }
   }
 
+  // AQA Historic Environment KDP Book QR Deep-Link: ?unit=aqa_elizabethan_england&lesson=lesson_13&site=2027&blurt=c1..c7
+  if (typeof window !== 'undefined') {
+    const qParams = new URLSearchParams(window.location.search || '');
+    const blurtParam = (qParams.get('blurt') || '').trim().toLowerCase();
+    const siteParam = (qParams.get('site') || '').trim();
+    if (blurtParam) {
+      const heRecapMap = {
+        'aqa_elizabethan_england:2027': 'aqa_he_elizabeth_2027_spanish_armada',
+        'aqa_norman_england:2027': 'aqa_he_norman_2027_battle_of_hastings',
+      };
+      const heRecapUnitId = heRecapMap[`${unitId}:${siteParam || '2027'}`];
+      if (
+        heRecapUnitId &&
+        typeof window.hasRapidMapUnit === 'function' &&
+        window.hasRapidMapUnit(heRecapUnitId)
+      ) {
+        const key = `${heRecapUnitId}::${blurtParam}`;
+        if (lastConsumedRecapKey !== key) {
+          lastConsumedRecapKey = key;
+          const m = blurtParam.match(/^(?:c|criterion_?)([1-7])$/);
+          const targetCriterionId = m
+            ? `criterion_${m[1]}`
+            : blurtParam === '1' || blurtParam === 'true'
+              ? 'criterion_1'
+              : blurtParam;
+          setTimeout(() => {
+            window.openRapidMapModal?.(heRecapUnitId, targetCriterionId, { autoplay: false, autoNext: true });
+          }, 140);
+        }
+      }
+    }
+  }
+
   // Unit Cinema & Visual Overviews (promoted into STUDY PATH on GCSE/KS3; stays inside Explore More on KS2)
   const manifestInfos =
     typeof window !== 'undefined' &&

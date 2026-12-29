@@ -1411,7 +1411,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
   pages.push(`
   <section class="page recto" data-page="5" data-kind="audio-criteria">
     ${renderPageHeader('HistoryStep &middot; Free Studio Audio &amp; 7 Criteria', 'FOR 2027 EXAMS')}
-    <div class="body-fill" style="gap:5.6mm;">
+    <div class="body-fill" style="gap:4.4mm;">
       <div class="qr-hero">
         <div class="qr-box">${qrSvg(meta.studioQrUrl)}</div>
         <div class="qr-txt">
@@ -1442,8 +1442,8 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
           ${timeline.map(([d, t]) => `<div class="tl-card"><div class="tl-date">${esc(d)}</div><div class="tl-txt">${esc(t)}</div></div>`).join('')}
         </div>
       </div>
-      <div class="box-tint" style="padding:4.2mm 4.2mm;">
-        <p style="font-size:8.4pt;line-height:1.48;"><b>How to Pair Audio + Blurt:</b> Press play on the matching audio track while following the Left Knowledge Sheet once with your eyes &mdash; then lock your phone, cover the Left Page, and write everything you can remember on the right-hand blurt page.</p>
+      <div class="box-tint" style="padding:3.4mm 4mm;">
+        <p style="font-size:8.4pt;line-height:1.48;"><b>How to Pair Audio + Blurt:</b> Scan the <b>1-Min Audio QR</b> on each spread (pp. 6&ndash;19) while following the Left Knowledge Sheet once with your eyes &mdash; then lock your phone, cover the Left Page, and write everything you can remember on the right-hand blurt page.</p>
       </div>
     </div>
     ${renderPageFooter(meta, 5)}
@@ -1464,7 +1464,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
             <h1 class="eq-title">${esc(c.headline)}</h1>
             <div class="eq-hook">${esc(c.hook)}</div>
           </div>
-          <div><div class="eq-qr">${qrSvg(meta.studioQrUrl)}</div><div class="eq-qr-lbl">AUDIO GUIDE</div></div>
+          <div><div class="eq-qr">${qrSvg(`${meta.studioQrUrl}&blurt=c${c.num}`)}</div><div class="eq-qr-lbl">1-MIN AUDIO</div></div>
         </div>
         <div class="ks-pillars">
           ${c.pillars.map((p, pi) => `
@@ -1520,7 +1520,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
             <h1 class="eq-title">${esc(c.headline)}</h1>
             <div class="eq-hook">1. Cover p. ${lp} &middot; 2. Jot 3 facts per pillar &amp; explain &ldquo;so what?&rdquo; &middot; 3. Fix gaps in green pen</div>
           </div>
-          <div><div class="eq-qr">${qrSvg(meta.studioQrUrl)}</div><div class="eq-qr-lbl">AUDIO GUIDE</div></div>
+          <div><div class="eq-qr">${qrSvg(`${meta.studioQrUrl}&blurt=c${c.num}`)}</div><div class="eq-qr-lbl">1-MIN AUDIO</div></div>
         </div>
         ${c.pillars.map((p, pi) => `
           <div class="blurt-row">
@@ -2194,7 +2194,7 @@ function buildInteriorHtml({ site, monoCoverUri, mapUris, plateUris, creditsHtml
       <div>
         <div class="sec-h">What&rsquo;s Free Inside the Online Studio<span>No account or payment needed</span></div>
         <div class="bi-free-grid">
-          <div class="bi-free-card"><b>Narrated Studio Audio</b><span>Calm British historian audio walkthroughs matching every criterion &amp; map stop in this book.</span></div>
+          <div class="bi-free-card"><b>Narrated Studio Audio</b><span>Calm British historian 1-Min Blurt recaps &amp; full map walkthroughs matching every spread in this book.</span></div>
           <div class="bi-free-card"><b>Interactive Clickable Maps</b><span>Explore full-colour phase maps with clickable hotspots linking physical features to wider context.</span></div>
           <div class="bi-free-card"><b>Tour-Guide Trap &amp; Essay Lab</b><span>Practise spotting Level 2 description vs Level 4 analysis before sitting Paper 2.</span></div>
         </div>
@@ -2704,7 +2704,7 @@ function buildWrapCoverHtml({ meta, colorUri, spreadLeftUri = '', spreadRightUri
             <div class="bk-step-badge">1</div>
             <div class="bk-step-body">
               <h4>Read or listen</h4>
-              <p>Study the left page, or scan the QR for a narrated audio guide.</p>
+              <p>Study the left page, or scan its QR for a 1-Min Blurt audio recap.</p>
             </div>
           </div>
           <div class="bk-step">
@@ -2748,8 +2748,8 @@ function buildWrapCoverHtml({ meta, colorUri, spreadLeftUri = '', spreadRightUri
           <div class="bk-qr">${qrSvg(meta.studioQrUrl)}</div>
           <div class="bk-qr-copy">
             <div class="bk-qr-kicker">Free Audio Guide &middot; No Account Needed</div>
-            <div class="bk-qr-head">Scan for ${esc(meta.voiceLabel)} map &amp; site audio</div>
-            <p class="bk-qr-desc">Free narrated guides, clickable maps &amp; Tour-Guide Trap drills at <b>historystep.co.uk</b></p>
+            <div class="bk-qr-head">Scan for 1-Min Blurt &amp; map audio</div>
+            <p class="bk-qr-desc">Free narrated 1-Min recaps, clickable maps &amp; Tour-Guide Trap drills at <b>historystep.co.uk</b></p>
           </div>
         </div>
         <div class="bk-disclaim">${meta.backCoverDisclaimer}</div>

@@ -37,6 +37,10 @@ const RAPID_RECAP_AUDIO_VERSIONS = {
   crime_punishment: 'bfv2',
   aqa_he_elizabeth_2027_spanish_armada: 'bfv2',
   aqa_he_norman_2027_battle_of_hastings: 'bfv2',
+  anglo_saxon_norman: 'bfv2',
+  american_west: 'bfv2',
+  henry_viii_ministers: 'bfv2',
+  usa: 'bfv2',
 };
 
 export function resolveAudioUrl(path) {

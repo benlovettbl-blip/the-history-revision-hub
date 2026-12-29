@@ -46,7 +46,7 @@ export const ARMADA_2027_META = {
     'https://historystep.co.uk/?unit=aqa_elizabethan_england&lesson=lesson_13&site=2027',
   voiceLabel: 'narrated',
   voiceMeta:
-    '9 free narrated audio guides (1 full overview + 8 map stops)',
+    '7 per-criterion 1-Min Blurt audio recaps + 9 narrated site & map guides',
   coverImage: '/images/aqa_elizabethan_england/l12_banner_spanish_armada.jpg',
   coverCaption:
     'Cornelis Claesz van Wieringen (c. 1620–25): The Spanish Armada in the English Channel, 1588',
@@ -80,8 +80,8 @@ export const ARMADA_2027_META = {
       meta: 'Free Online Lessons, Maps & Audio · historystep.co.uk',
     },
     {
-      title: '2027 Audio Guide (9 Narrated Tracks)',
-      meta: 'Free · No Login · Scan QR on Page 5',
+      title: '2027 Audio Hub (16 Narrated Tracks)',
+      meta: '7 1-Min Blurt + 9 Site & Map Guides · Free',
     },
   ],
   // 100% PD / CC0 1.0 / Hub IP commercial image manifest (ZERO CC BY-SA, ZERO mislabelled Vroom 1600)
