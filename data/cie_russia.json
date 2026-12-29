@@ -15374,7 +15374,7 @@
           "heading": "1905–1941: From Tsar Nicholas II to Joseph Stalin",
           "question": "What changed—and what grimly stayed the same—between 1905 and 1941?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Comparing 1905 Russia with the 1941 USSR reveals stunning transformation. A rural land of wooden ploughs had become a literate industrial power. It built giant dams, steel cities, planes, and hospitals, opening medicine to women.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet stark continuities haunted ordinary lives. Tsarist autocracy, secret police, exile, and Russification had all returned. Under Stalin’s dictatorship, NKVD terror, passports, and Arctic Gulags hit a vastly deadlier scale.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Comparing Tsarist Russia in 1905 with the Soviet Union in 1941 reveals an astonishing economic and social transformation. A largely rural empire of wooden ploughs and widespread illiteracy had become an urban, literate industrial power. State plans built giant hydroelectric dams, sprawling steel cities, modern aircraft plants, and public hospitals that opened medicine and engineering to millions of women.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet stark continuities haunted everyday life across both eras. Absolute one-man autocracy, secret police surveillance, Siberian exile, and strict Russification had all returned. Under Stalin’s dictatorship, NKVD terror, internal passports, and Arctic Gulags operated on a vastly deadlier scale.</p>",
           "image": "/images/russia_soviet_union/l08_b3_womens_congress_1920s.jpg",
           "image_alt": "Village adults learning to read and write in a 1930s Soviet literacy classroom in Shorkasy",
           "caption": "Rural literacy classroom in the 1930s—soaring literacy transformed everyday opportunity even as dictatorship tightened (Public Domain).",
@@ -15413,7 +15413,7 @@
             ],
             "discussion_prompt": "Overall, was life for an ordinary Russian better or worse in 1941 than in 1905?"
           },
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Comparing 1905 Russia with the 1941 USSR reveals stunning transformation. A rural land of wooden ploughs had become a literate industrial power. It built giant dams, steel cities, planes, and hospitals, opening medicine to women.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet stark continuities haunted ordinary lives. Tsarist autocracy, secret police, exile, and Russification had all returned. Under Stalin’s dictatorship, NKVD terror, passports, and Arctic Gulags hit a vastly deadlier scale.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Comparing Tsarist Russia in 1905 with the Soviet Union in 1941 reveals an astonishing economic and social transformation. A largely rural empire of wooden ploughs and widespread illiteracy had become an urban, literate industrial power. State plans built giant hydroelectric dams, sprawling steel cities, modern aircraft plants, and public hospitals that opened medicine and engineering to millions of women.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet stark continuities haunted everyday life across both eras. Absolute one-man autocracy, secret police surveillance, Siberian exile, and strict Russification had all returned. Under Stalin’s dictatorship, NKVD terror, internal passports, and Arctic Gulags operated on a vastly deadlier scale.</p>",
           "theme_heading": "From Tsar Nicholas II to Joseph Stalin",
           "act_title": "From Tsar Nicholas II to Joseph Stalin"
         }
@@ -15472,7 +15472,7 @@
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "What changed—and what grimly stayed the same—between 1905 and 1941?",
-          "prose_hash": "09ad2cbdfd"
+          "prose_hash": "3a1e2e9fb5"
         }
       ],
       "causal_domino_spine": {
@@ -15537,7 +15537,7 @@
             "desc": "Comparing 1905 Russia with the 1941 USSR reveals stunning transformation.",
             "connective": "In June 1941, Nazi Germany invaded—testing everything Stalin’s revolution had built.",
             "step": 5,
-            "prose_hash": "09ad2cbdfd"
+            "prose_hash": "3a1e2e9fb5"
           }
         ]
       },

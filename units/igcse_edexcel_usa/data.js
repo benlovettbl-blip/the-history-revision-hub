@@ -533,7 +533,7 @@ window.unitData = {
           "heading": "1920–1929: Mass Advertising & Mail-Order Catalogues",
           "question": "How did mass advertising and mail-order catalogues lift sales?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Companies poured money into <strong>mass advertising</strong> across glossy magazines, huge billboards, and lively radio shows. Adverts turned luxury gadgets into urgent needs, promising happy families and modern social status.</p>\n<p><span class=\"para-ref\">[4.2]</span> Giant <strong>mail-order catalogues</strong> from firms like Sears, Roebuck shipped clothes, tools, and even flat-pack homes straight to rural doorsteps. Customers far outside big cities could now join the national shopping wave.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Companies poured vast budgets into <strong>mass advertising</strong> across glossy magazines, towering highway billboards, and lively commercial radio shows. Adverts no longer simply listed prices or sizes. Instead, skilled agencies used bright slogans and modern psychology to turn luxury gadgets into urgent household needs, promising happy families, cleaner homes, and higher social status.</p>\n<p><span class=\"para-ref\">[4.2]</span> Giant <strong>mail-order catalogues</strong> from firms like Sears, Roebuck shipped clothing, farm tools, radios, and even flat-pack wooden homes straight to rural doorsteps by rail. Customers living hundreds of miles from big department stores could now order goods effortlessly and join the booming national consumer wave.</p>",
           "image": "/images/aqa_america_opportunity/l01_src_a_appliance_advert.jpg",
           "image_alt": "1922 Sears, Roebuck mail-order catalogue advertising Honor Bilt modern homes",
           "caption": "Sears, Roebuck 1922 mail-order catalogue advertising modern homes and household goods nationwide (Public Domain).",
@@ -543,7 +543,7 @@ window.unitData = {
           "desc": "Companies poured money into mass advertising across glossy magazines, huge billboards, and lively radio shows.",
           "connective": "One final financial tool let families buy before they saved.",
           "prose_hash": "811e5255d5",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Companies poured money into <strong>mass advertising</strong> across glossy magazines, huge billboards, and lively radio shows. Adverts turned luxury gadgets into urgent needs, promising happy families and modern social status.</p>\n<p><span class=\"para-ref\">[4.2]</span> Giant <strong>mail-order catalogues</strong> from firms like Sears, Roebuck shipped clothes, tools, and even flat-pack homes straight to rural doorsteps. Customers far outside big cities could now join the national shopping wave.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Companies poured vast budgets into <strong>mass advertising</strong> across glossy magazines, towering highway billboards, and lively commercial radio shows. Adverts no longer simply listed prices or sizes. Instead, skilled agencies used bright slogans and modern psychology to turn luxury gadgets into urgent household needs, promising happy families, cleaner homes, and higher social status.</p>\n<p><span class=\"para-ref\">[4.2]</span> Giant <strong>mail-order catalogues</strong> from firms like Sears, Roebuck shipped clothing, farm tools, radios, and even flat-pack wooden homes straight to rural doorsteps by rail. Customers living hundreds of miles from big department stores could now order goods effortlessly and join the booming national consumer wave.</p>",
           "theme_heading": "Mass Advertising & Mail-Order Catalogues",
           "act_title": "Mass Advertising & Mail-Order Catalogues"
         },
@@ -555,7 +555,7 @@ window.unitData = {
           "heading": "1922–1929: Hire Purchase Credit & Consumer Spending",
           "question": "How did hire purchase credit fuel consumer spending?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Shoppers no longer waited years to save full cash. <strong>Hire purchase credit</strong> let families “buy now and pay later” in small monthly chunks—funding nearly three-quarters of all cars and radios sold by 1929.</p>\n<p><span class=\"para-ref\">[5.2]</span> Rising <strong>consumer spending</strong> powered factories to hire more staff, keeping the boom spinning upward. Yet beneath easy loans hid real danger: families piled up debt assuming good wages would last forever.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> American shoppers no longer waited years to save the full cash price for expensive goods. <strong>Hire purchase credit</strong> let ordinary families buy now and pay later through small monthly instalments. By 1929, instalment loans funded nearly three-quarters of all cars and radios sold across the United States, turning cautious savers into eager monthly borrowers.</p>\n<p><span class=\"para-ref\">[5.2]</span> Rising <strong>consumer spending</strong> powered factories to run longer shifts and hire more staff, keeping the 1920s boom spinning upwards. Yet beneath easy credit lay serious fragility. Families piled up heavy personal debt assuming steady wages and booming employment would last forever.</p>",
           "image": "/images/aqa_america_opportunity/l01_cameo_model_t_advert.jpg",
           "image_alt": "1920 magazine advertisement promoting modern consumer technology",
           "caption": "1920 magazine advertisement—bright branding paired with easy hire purchase lifted consumer sales sharply (Public Domain).",
@@ -565,7 +565,7 @@ window.unitData = {
           "desc": "Shoppers no longer waited years to save full cash.",
           "connective": "No businessman drove this boom faster than Henry Ford.",
           "prose_hash": "477d867696",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Shoppers no longer waited years to save full cash. <strong>Hire purchase credit</strong> let families “buy now and pay later” in small monthly chunks—funding nearly three-quarters of all cars and radios sold by 1929.</p>\n<p><span class=\"para-ref\">[5.2]</span> Rising <strong>consumer spending</strong> powered factories to hire more staff, keeping the boom spinning upward. Yet beneath easy loans hid real danger: families piled up debt assuming good wages would last forever.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> American shoppers no longer waited years to save the full cash price for expensive goods. <strong>Hire purchase credit</strong> let ordinary families buy now and pay later through small monthly instalments. By 1929, instalment loans funded nearly three-quarters of all cars and radios sold across the United States, turning cautious savers into eager monthly borrowers.</p>\n<p><span class=\"para-ref\">[5.2]</span> Rising <strong>consumer spending</strong> powered factories to run longer shifts and hire more staff, keeping the 1920s boom spinning upwards. Yet beneath easy credit lay serious fragility. Families piled up heavy personal debt assuming steady wages and booming employment would last forever.</p>",
           "concept_widget": {
             "layout": "matrix",
             "placement": "post_stage_5",
@@ -594,7 +594,7 @@ window.unitData = {
               }
             ],
             "discussion_prompt": "Which single pillar did most to power the 1920s boom, and why did hire purchase also create danger?",
-            "prose_hash": "15d500292b67"
+            "prose_hash": "e499988acc46"
           },
           "theme_heading": "Hire Purchase Credit & Consumer Spending",
           "act_title": "Hire Purchase Credit & Consumer Spending"
@@ -643,7 +643,7 @@ window.unitData = {
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "How did mass advertising and mail-order catalogues lift sales?",
-          "prose_hash": "811e5255d5"
+          "prose_hash": "e780a92f73"
         },
         {
           "stage_num": 5,
@@ -654,7 +654,7 @@ window.unitData = {
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "How did hire purchase credit fuel consumer spending?",
-          "prose_hash": "477d867696"
+          "prose_hash": "f71f605c11"
         }
       ],
       "causal_domino_spine": {
@@ -707,7 +707,7 @@ window.unitData = {
             "desc": "Companies poured money into mass advertising across glossy magazines, huge billboards, and lively radio shows.",
             "connective": "One final financial tool let families buy before they saved.",
             "step": 4,
-            "prose_hash": "811e5255d5"
+            "prose_hash": "e780a92f73"
           },
           {
             "stage": 5,
@@ -719,7 +719,7 @@ window.unitData = {
             "desc": "Shoppers no longer waited years to save full cash.",
             "connective": "No businessman drove this boom faster than Henry Ford.",
             "step": 5,
-            "prose_hash": "477d867696"
+            "prose_hash": "f71f605c11"
           }
         ]
       },
@@ -1880,7 +1880,7 @@ window.unitData = {
           "heading": "1920–1929: Spin-Off Boom in Steel, Rubber, Glass & Oil",
           "question": "How did cars spark a spin-off boom in steel, rubber, glass, and oil?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Mass car production sparked a massive <strong>spin-off boom</strong> across America. Building millions of vehicles soaked up huge shares of national <strong>steel</strong>, <strong>rubber</strong> tyres, plate <strong>glass</strong>, leather, and paint—creating millions of linked factory jobs.</p>\n<p><span class=\"para-ref\">[3.2]</span> Every driver also bought fuel, sparking booming Texas and California <strong>oil</strong> towns, garages, and motels. By 1929, roughly one in every five Americans depended on the motor industry for wages.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Mass car production sparked a tremendous <strong>spin-off boom</strong> right across American heavy industry. Building millions of Ford and General Motors vehicles each year soaked up vast shares of national <strong>steel</strong>, <strong>rubber</strong> tyres, plate <strong>glass</strong>, leather, and paint. Suppliers expanded plants in Ohio, Pennsylvania, and Michigan, creating millions of linked factory jobs far outside Detroit itself.</p>\n<p><span class=\"para-ref\">[3.2]</span> Every new driver also needed petrol, repairs, and places to rest on long journeys. Expanding road traffic fuelled booming Texas and California <strong>oil</strong> towns, roadside garages, filling stations, and motels. By 1929, roughly one in every five American workers depended directly or indirectly on the motor industry for wages.</p>",
           "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_1_boom_1918_1929.svg",
           "image_alt": "Map of the 1920s US industrial boom belt centred on Detroit and Great Lakes",
           "caption": "Reference Map: Detroit’s car industry anchored an interconnected industrial boom across the northern states (HistoryStep GIS).",
@@ -1890,7 +1890,7 @@ window.unitData = {
           "desc": "Mass car production sparked a massive spin-off boom across America.",
           "connective": "Cars also reshaped the physical map of American towns.",
           "prose_hash": "e2349a6b0b",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Mass car production sparked a massive <strong>spin-off boom</strong> across America. Building millions of vehicles soaked up huge shares of national <strong>steel</strong>, <strong>rubber</strong> tyres, plate <strong>glass</strong>, leather, and paint—creating millions of linked factory jobs.</p>\n<p><span class=\"para-ref\">[3.2]</span> Every driver also bought fuel, sparking booming Texas and California <strong>oil</strong> towns, garages, and motels. By 1929, roughly one in every five Americans depended on the motor industry for wages.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Mass car production sparked a tremendous <strong>spin-off boom</strong> right across American heavy industry. Building millions of Ford and General Motors vehicles each year soaked up vast shares of national <strong>steel</strong>, <strong>rubber</strong> tyres, plate <strong>glass</strong>, leather, and paint. Suppliers expanded plants in Ohio, Pennsylvania, and Michigan, creating millions of linked factory jobs far outside Detroit itself.</p>\n<p><span class=\"para-ref\">[3.2]</span> Every new driver also needed petrol, repairs, and places to rest on long journeys. Expanding road traffic fuelled booming Texas and California <strong>oil</strong> towns, roadside garages, filling stations, and motels. By 1929, roughly one in every five American workers depended directly or indirectly on the motor industry for wages.</p>",
           "theme_heading": "Spin-Off Boom in Steel, Rubber, Glass & Oil",
           "act_title": "Spin-Off Boom in Steel, Rubber, Glass & Oil"
         },
@@ -1902,7 +1902,7 @@ window.unitData = {
           "heading": "1920–1929: Road Building & Growing Suburbs",
           "question": "How did road building and cars create modern suburbs?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Muddy country tracks could not carry millions of cars, forcing huge federally aided <strong>road building</strong> projects across every state. Paved highways stretched nationwide, linking isolated farms to town shops and holiday resorts.</p>\n<p><span class=\"para-ref\">[4.2]</span> Families no longer needed homes squeezed beside smoky city factories. Commuting by car fuelled fast-growing green <strong>suburbs</strong> lined with lawns, garages, and drive-in diners—while boosting house builders and brickmakers.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Muddy, rutted country tracks could not carry millions of heavy motor cars, forcing huge federally aided <strong>road building</strong> programmes across every state. Between 1920 and 1929, crews laid thousands of miles of paved highways. These roads linked isolated farming towns to city shops and resorts while employing legions of workers.</p>\n<p><span class=\"para-ref\">[4.2]</span> Affordable cars also reshaped where Americans chose to live. Families no longer needed cramped flats squeezed beside smoky city factories and tramlines. Commuting by road fuelled fast-growing green <strong>suburbs</strong> lined with lawns, private garages, and drive-in diners, boosting house builders, brickmakers, and local furniture shops.</p>",
           "image": "/images/aqa_america_opportunity/l01_src_a_appliance_advert.jpg",
           "image_alt": "1922 catalogue promoting suburban modern homes across the United States",
           "caption": "Modern suburban home designs advertised by Sears, Roebuck, 1922—fuelled by commuting car ownership (Public Domain).",
@@ -1912,7 +1912,7 @@ window.unitData = {
           "desc": "Muddy country tracks could not carry millions of cars, forcing huge federally aided road building projects across every state.",
           "connective": "Yet inside Ford’s own factory walls, high pay came with a harsh catch.",
           "prose_hash": "377525dc88",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Muddy country tracks could not carry millions of cars, forcing huge federally aided <strong>road building</strong> projects across every state. Paved highways stretched nationwide, linking isolated farms to town shops and holiday resorts.</p>\n<p><span class=\"para-ref\">[4.2]</span> Families no longer needed homes squeezed beside smoky city factories. Commuting by car fuelled fast-growing green <strong>suburbs</strong> lined with lawns, garages, and drive-in diners—while boosting house builders and brickmakers.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Muddy, rutted country tracks could not carry millions of heavy motor cars, forcing huge federally aided <strong>road building</strong> programmes across every state. Between 1920 and 1929, crews laid thousands of miles of paved highways. These roads linked isolated farming towns to city shops and resorts while employing legions of workers.</p>\n<p><span class=\"para-ref\">[4.2]</span> Affordable cars also reshaped where Americans chose to live. Families no longer needed cramped flats squeezed beside smoky city factories and tramlines. Commuting by road fuelled fast-growing green <strong>suburbs</strong> lined with lawns, private garages, and drive-in diners, boosting house builders, brickmakers, and local furniture shops.</p>",
           "concept_widget": {
             "layout": "ripple",
             "placement": "stage",
@@ -1936,7 +1936,7 @@ window.unitData = {
               }
             ],
             "discussion_prompt": "Did Ford's moving assembly line change America more through cheaper cars or through the spin-off jobs and suburbs it created?",
-            "prose_hash": "377525dc880d"
+            "prose_hash": "caee1379dd8a"
           },
           "theme_heading": "Road Building & Growing Suburbs",
           "act_title": "Road Building & Growing Suburbs"
@@ -1996,7 +1996,7 @@ window.unitData = {
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How did cars spark a spin-off boom in steel, rubber, glass, and oil?",
-          "prose_hash": "7a5da97a4e"
+          "prose_hash": "9fa724d2f6"
         },
         {
           "stage_num": 4,
@@ -2007,7 +2007,7 @@ window.unitData = {
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "How did road building and cars create modern suburbs?",
-          "prose_hash": "377525dc88"
+          "prose_hash": "caee1379dd"
         },
         {
           "stage_num": 5,
@@ -2059,7 +2059,7 @@ window.unitData = {
             "desc": "Mass car production sparked a massive spin-off boom across America.",
             "connective": "Cars also reshaped the physical map of American towns.",
             "step": 3,
-            "prose_hash": "7a5da97a4e"
+            "prose_hash": "9fa724d2f6"
           },
           {
             "stage": 4,
@@ -2071,7 +2071,7 @@ window.unitData = {
             "desc": "Muddy country tracks could not carry millions of cars, forcing huge federally aided road building projects across every state.",
             "connective": "Yet inside Ford’s own factory walls, high pay came with a harsh catch.",
             "step": 4,
-            "prose_hash": "377525dc88"
+            "prose_hash": "caee1379dd"
           },
           {
             "stage": 5,
@@ -3211,7 +3211,7 @@ window.unitData = {
           "heading": "1920–1929: Hollywood Cinema, Talkies & Sport Heroes",
           "question": "Why did Hollywood cinema, talkies, and Babe Ruth captivate millions?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Over ninety million tickets sold weekly at glittering <strong>Hollywood cinema</strong> palaces. Silent stars like Charlie Chaplin and Clara Bow dazzled crowds before 1927’s <em>The Jazz Singer</em> launched sound <strong>talkies</strong>, transforming film into a giant industry.</p>\n<p><span class=\"para-ref\">[2.2]</span> Radio and cinema also turned <strong>sport heroes</strong> into household legends. Baseball slugger <strong>Babe Ruth</strong> filled packed stadiums across America, while boxers like Jack Dempsey turned prize fights into massive national spectacles.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> By 1929, Americans bought over ninety million tickets every week at glittering <strong>Hollywood cinema</strong> palaces decked out with velvet seats and grand organs. Silent stars such as Charlie Chaplin, Rudolph Valentino, and Clara Bow dazzled worldwide crowds. Then 1927 brought <em>The Jazz Singer</em>, launching synchronised sound <strong>talkies</strong> and transforming film into one of America’s biggest and most influential entertainment industries.</p>\n<p><span class=\"para-ref\">[2.2]</span> Radio broadcasts and newsreels also turned <strong>sport heroes</strong> into household legends across the nation. Baseball slugger <strong>Babe Ruth</strong> packed stadiums to capacity with record home runs, while heavyweight boxers like Jack Dempsey drew huge crowds and millions of eager radio listeners.</p>",
           "image": "/images/aqa_america_opportunity/l02_b2_babe_ruth_baseball.jpg",
           "image_alt": "Photograph of baseball legend Babe Ruth and manager John McGraw, c. 1923",
           "caption": "Baseball icon Babe Ruth (left), c. 1923—one of America’s towering Roaring Twenties sport heroes (Public Domain).",
@@ -3221,7 +3221,7 @@ window.unitData = {
           "desc": "Over ninety million tickets sold weekly at glittering Hollywood cinema palaces.",
           "connective": "Outside cinemas and stadiums, women claimed dramatic new public freedom.",
           "prose_hash": "33a13e78d1",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Over ninety million tickets sold weekly at glittering <strong>Hollywood cinema</strong> palaces. Silent stars like Charlie Chaplin and Clara Bow dazzled crowds before 1927’s <em>The Jazz Singer</em> launched sound <strong>talkies</strong>, transforming film into a giant industry.</p>\n<p><span class=\"para-ref\">[2.2]</span> Radio and cinema also turned <strong>sport heroes</strong> into household legends. Baseball slugger <strong>Babe Ruth</strong> filled packed stadiums across America, while boxers like Jack Dempsey turned prize fights into massive national spectacles.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> By 1929, Americans bought over ninety million tickets every week at glittering <strong>Hollywood cinema</strong> palaces decked out with velvet seats and grand organs. Silent stars such as Charlie Chaplin, Rudolph Valentino, and Clara Bow dazzled worldwide crowds. Then 1927 brought <em>The Jazz Singer</em>, launching synchronised sound <strong>talkies</strong> and transforming film into one of America’s biggest and most influential entertainment industries.</p>\n<p><span class=\"para-ref\">[2.2]</span> Radio broadcasts and newsreels also turned <strong>sport heroes</strong> into household legends across the nation. Baseball slugger <strong>Babe Ruth</strong> packed stadiums to capacity with record home runs, while heavyweight boxers like Jack Dempsey drew huge crowds and millions of eager radio listeners.</p>",
           "theme_heading": "Hollywood Cinema, Talkies & Sport Heroes",
           "act_title": "Hollywood Cinema, Talkies & Sport Heroes"
         },
@@ -3255,7 +3255,7 @@ window.unitData = {
           "heading": "1922–1929: Flappers & Defying Old Rules",
           "question": "Why did flappers symbolise bold new social freedom for young women?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Stylish young urban women called <strong>flappers</strong> cast aside ankle-length Victorian skirts and tight corsets. They cut hair into short bobs, wore knee-length dresses and lipstick, smoked in public, drove cars, and danced to jazz late at night.</p>\n<p><span class=\"para-ref\">[4.2]</span> Flappers shocked church elders and conservative parents who feared morals were collapsing. Yet most flappers were young, white, wealthier city dwellers—capturing magazine covers far more than everyday rural farm life.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Stylish young urban women known as <strong>flappers</strong> openly rejected ankle-length Victorian skirts, rigid corsets, and strict chaperones. They cut hair into short bobs, wore knee-length dresses, and smoked in public cafes. Many drove motor cars and danced to jazz bands late into the night.</p>\n<p><span class=\"para-ref\">[4.2]</span> Flappers shocked church elders and conservative parents, who feared traditional family morals were collapsing fast. Yet historians point out that flappers represented mainly young, white, wealthier city dwellers. Magazine covers celebrated their bold fashion while millions of poorer rural and working-class women saw far less sudden change.</p>",
           "image": "/images/aqa_america_opportunity/l02_b4_flappers_1920s.jpg",
           "image_alt": "Promotional studio photograph of a 1920s flapper film actress in short bobbed hair",
           "caption": "1920s flapper style—short hair, lighter dresses, and bold independence captured headlines across urban America (Public Domain).",
@@ -3265,7 +3265,7 @@ window.unitData = {
           "desc": "Stylish young urban women called flappers cast aside ankle-length Victorian skirts and tight corsets.",
           "connective": "Outside bright cities, change moved far more slowly—or stopped altogether.",
           "prose_hash": "0035eb00ee",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Stylish young urban women called <strong>flappers</strong> cast aside ankle-length Victorian skirts and tight corsets. They cut hair into short bobs, wore knee-length dresses and lipstick, smoked in public, drove cars, and danced to jazz late at night.</p>\n<p><span class=\"para-ref\">[4.2]</span> Flappers shocked church elders and conservative parents who feared morals were collapsing. Yet most flappers were young, white, wealthier city dwellers—capturing magazine covers far more than everyday rural farm life.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Stylish young urban women known as <strong>flappers</strong> openly rejected ankle-length Victorian skirts, rigid corsets, and strict chaperones. They cut hair into short bobs, wore knee-length dresses, and smoked in public cafes. Many drove motor cars and danced to jazz bands late into the night.</p>\n<p><span class=\"para-ref\">[4.2]</span> Flappers shocked church elders and conservative parents, who feared traditional family morals were collapsing fast. Yet historians point out that flappers represented mainly young, white, wealthier city dwellers. Magazine covers celebrated their bold fashion while millions of poorer rural and working-class women saw far less sudden change.</p>",
           "theme_heading": "Flappers & Defying Old Rules",
           "act_title": "Flappers & Defying Old Rules"
         },
@@ -3277,7 +3277,7 @@ window.unitData = {
           "heading": "1920–1929: Limits of Change: Rural Views & Lower Pay",
           "question": "Why did traditional rural views and lower wages limit women’s progress?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Millions outside big cities held firm <strong>traditional rural views</strong>, condemning jazz, short skirts, and late nights as sinful. Most farm wives still lacked electricity, running water, or expensive appliances, working exhausting dawn-to-dusk chores.</p>\n<p><span class=\"para-ref\">[5.2]</span> Even in cities, <strong>working women</strong> faced stark <strong>lower wages</strong> than men doing the same job, few top leadership posts, and pressure to quit upon marrying. Political power stayed overwhelmingly male despite the 1920 vote.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Millions outside America’s booming cities held firm <strong>traditional rural views</strong>, condemning jazz halls, short skirts, and late-night dancing as immoral threats to family life. Most farm wives still lacked electricity, indoor plumbing, or labour-saving electric appliances, working exhausting dawn-to-dusk chores carrying water, baking bread, and tending livestock without modern relief.</p>\n<p><span class=\"para-ref\">[5.2]</span> Even inside modern city offices and factories, <strong>working women</strong> earned starkly <strong>lower wages</strong> than men performing identical jobs. Employers barred women from most senior management posts and pressured female staff to quit upon marriage. Although women gained the federal vote in 1920, real political power remained overwhelmingly male.</p>",
           "image": "/images/aqa_america_opportunity/ki_bessie_smith.jpg",
           "image_alt": "Portrait photograph of pioneering blues singer Bessie Smith",
           "caption": "Blues star Bessie Smith—celebrated by millions yet navigating deep racial and gender barriers of the 1920s (Public Domain).",
@@ -3287,7 +3287,7 @@ window.unitData = {
           "desc": "Millions outside big cities held firm traditional rural views , condemning jazz, short skirts, and late nights as sinful.",
           "connective": "Moral panic over jazz and wild nights fed one giant national ban.",
           "prose_hash": "497c2d86bb",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Millions outside big cities held firm <strong>traditional rural views</strong>, condemning jazz, short skirts, and late nights as sinful. Most farm wives still lacked electricity, running water, or expensive appliances, working exhausting dawn-to-dusk chores.</p>\n<p><span class=\"para-ref\">[5.2]</span> Even in cities, <strong>working women</strong> faced stark <strong>lower wages</strong> than men doing the same job, few top leadership posts, and pressure to quit upon marrying. Political power stayed overwhelmingly male despite the 1920 vote.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Millions outside America’s booming cities held firm <strong>traditional rural views</strong>, condemning jazz halls, short skirts, and late-night dancing as immoral threats to family life. Most farm wives still lacked electricity, indoor plumbing, or labour-saving electric appliances, working exhausting dawn-to-dusk chores carrying water, baking bread, and tending livestock without modern relief.</p>\n<p><span class=\"para-ref\">[5.2]</span> Even inside modern city offices and factories, <strong>working women</strong> earned starkly <strong>lower wages</strong> than men performing identical jobs. Employers barred women from most senior management posts and pressured female staff to quit upon marriage. Although women gained the federal vote in 1920, real political power remained overwhelmingly male.</p>",
           "concept_widget": {
             "layout": "clash",
             "placement": "post_stage_5",
@@ -3321,7 +3321,7 @@ window.unitData = {
             ],
             "outcome": "Flappers dominated magazines, yet 1920s freedom reached mainly young, white, wealthier city women rather than rural families.",
             "discussion_prompt": "Why did flappers capture 1920s headlines even though most American women still faced traditional rural or workplace limits?",
-            "prose_hash": "c034155f2285"
+            "prose_hash": "a1465604f876"
           },
           "theme_heading": "Limits of Change: Rural Views & Lower Pay",
           "act_title": "Limits of Change: Rural Views & Lower Pay"
@@ -3348,7 +3348,7 @@ window.unitData = {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "Why did Hollywood cinema, talkies, and Babe Ruth captivate millions?",
-          "prose_hash": "89c460be43"
+          "prose_hash": "9498cd4d5f"
         },
         {
           "stage_num": 3,
@@ -3370,7 +3370,7 @@ window.unitData = {
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "Why did flappers symbolise bold new social freedom for young women?",
-          "prose_hash": "0035eb00ee"
+          "prose_hash": "241fdb055d"
         },
         {
           "stage_num": 5,
@@ -3381,7 +3381,7 @@ window.unitData = {
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "Why did traditional rural views and lower wages limit women’s progress?",
-          "prose_hash": "e99986a7bb"
+          "prose_hash": "3e0cd95c50"
         }
       ],
       "causal_domino_spine": {
@@ -3410,7 +3410,7 @@ window.unitData = {
             "desc": "Over ninety million tickets sold weekly at glittering Hollywood cinema palaces.",
             "connective": "Outside cinemas and stadiums, women claimed dramatic new public freedom.",
             "step": 2,
-            "prose_hash": "89c460be43"
+            "prose_hash": "9498cd4d5f"
           },
           {
             "stage": 3,
@@ -3434,7 +3434,7 @@ window.unitData = {
             "desc": "Stylish young urban women called flappers cast aside ankle-length Victorian skirts and tight corsets.",
             "connective": "Outside bright cities, change moved far more slowly—or stopped altogether.",
             "step": 4,
-            "prose_hash": "0035eb00ee"
+            "prose_hash": "241fdb055d"
           },
           {
             "stage": 5,
@@ -3446,7 +3446,7 @@ window.unitData = {
             "desc": "Millions outside big cities held firm traditional rural views, condemning jazz, short skirts, and late nights as sinful.",
             "connective": "Moral panic over jazz and wild nights fed one giant national ban.",
             "step": 5,
-            "prose_hash": "e99986a7bb"
+            "prose_hash": "3e0cd95c50"
           }
         ]
       },
@@ -4552,7 +4552,7 @@ window.unitData = {
           "heading": "1919–1929: Overproduction & Falling Crop Prices",
           "question": "How did overproduction and European competition hurt US farmers?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> During the war, American farmers bought new tractors and land to feed Europe. Once peace returned, <strong>European competition</strong> revived and high US tariffs caused foreign buyers to stop purchasing American wheat and cotton.</p>\n<p><span class=\"para-ref\">[1.2]</span> Modern machines pumped out massive <strong>overproduction</strong> that markets could not eat. <strong>Falling crop prices</strong> slashed farm incomes in half—leaving wheat rotting in barns while farm bills stayed high.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> During the First World War, American farmers borrowed heavily to buy new tractors and extra prairie land so they could feed Allied armies in Europe. Once peace returned in 1918, <strong>European competition</strong> quickly revived as French and German farms recovered. Worse still, high Republican import tariffs provoked foreign governments to retaliate, blocking American wheat and cotton from overseas buyers.</p>\n<p><span class=\"para-ref\">[1.2]</span> Meanwhile, modern combine harvesters and petrol tractors pumped out massive <strong>overproduction</strong> that shrinking domestic and foreign markets could not absorb. <strong>Falling crop prices</strong> slashed farm incomes almost in half, leaving grain unsold in barns while bank mortgage bills stayed brutally high.</p>",
           "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
           "image_alt": "Sharecropper mother and children standing beside a simple wooden farm shack",
           "caption": "Rural sharecropper family—millions working the land missed out on 1920s prosperity entirely (Public Domain).",
@@ -4562,7 +4562,7 @@ window.unitData = {
           "desc": "During the war, American farmers bought new tractors and land to feed Europe.",
           "connective": "Unpaid loans soon cost hundreds of thousands their homes.",
           "prose_hash": "68658f5ab9",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> During the war, American farmers bought new tractors and land to feed Europe. Once peace returned, <strong>European competition</strong> revived and high US tariffs caused foreign buyers to stop purchasing American wheat and cotton.</p>\n<p><span class=\"para-ref\">[1.2]</span> Modern machines pumped out massive <strong>overproduction</strong> that markets could not eat. <strong>Falling crop prices</strong> slashed farm incomes in half—leaving wheat rotting in barns while farm bills stayed high.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> During the First World War, American farmers borrowed heavily to buy new tractors and extra prairie land so they could feed Allied armies in Europe. Once peace returned in 1918, <strong>European competition</strong> quickly revived as French and German farms recovered. Worse still, high Republican import tariffs provoked foreign governments to retaliate, blocking American wheat and cotton from overseas buyers.</p>\n<p><span class=\"para-ref\">[1.2]</span> Meanwhile, modern combine harvesters and petrol tractors pumped out massive <strong>overproduction</strong> that shrinking domestic and foreign markets could not absorb. <strong>Falling crop prices</strong> slashed farm incomes almost in half, leaving grain unsold in barns while bank mortgage bills stayed brutally high.</p>",
           "plate_tabs": [
             {
               "label": "Sharecroppers",
@@ -4587,7 +4587,7 @@ window.unitData = {
           "heading": "1920–1929: Farm Bankruptcies & Rural Exodus",
           "question": "Why did farm bankruptcies rise sharply across rural America?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Unable to repay wartime loans, over 600,000 families suffered <strong>farm bankruptcies</strong> during the 1920s. Rural banks folded too, wiping out local savings before the Wall Street Crash ever struck.</p>\n<p><span class=\"para-ref\">[2.2]</span> Black sharecroppers in the South and poor white tenants alike lost rented plots. Roughly six million people abandoned the countryside heading for city jobs—yet Republicans rejected price-support bills as un-American.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Unable to repay wartime bank loans as grain prices collapsed, over 600,000 families suffered devastating <strong>farm bankruptcies</strong> during the 1920s. Small rural banks folded alongside their customers, wiping out generations of local savings across the Midwest years before the 1929 Wall Street Crash ever struck.</p>\n<p><span class=\"para-ref\">[2.2]</span> Black sharecroppers in the South and poor white tenant farmers alike lost rented plots when plantations cut back. Roughly six million desperate people abandoned the countryside heading north for factory jobs. Even as rural poverty deepened, Republican presidents vetoed farm price-support bills, insisting Washington should never interfere with market prices.</p>",
           "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_1_boom_1918_1929.svg",
           "image_alt": "Reference map highlighting the struggling Farm Belt and Great Migration north, 1919–1929",
           "caption": "Reference Map: Farm Belt debt pushed millions toward northern cities during the 1920s (HistoryStep GIS).",
@@ -4597,7 +4597,7 @@ window.unitData = {
           "desc": "Unable to repay wartime loans, over 600,000 families suffered farm bankruptcies during the 1920s.",
           "connective": "Older factory towns suffered a matching quiet collapse.",
           "prose_hash": "e62b561ea5",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Unable to repay wartime loans, over 600,000 families suffered <strong>farm bankruptcies</strong> during the 1920s. Rural banks folded too, wiping out local savings before the Wall Street Crash ever struck.</p>\n<p><span class=\"para-ref\">[2.2]</span> Black sharecroppers in the South and poor white tenants alike lost rented plots. Roughly six million people abandoned the countryside heading for city jobs—yet Republicans rejected price-support bills as un-American.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Unable to repay wartime bank loans as grain prices collapsed, over 600,000 families suffered devastating <strong>farm bankruptcies</strong> during the 1920s. Small rural banks folded alongside their customers, wiping out generations of local savings across the Midwest years before the 1929 Wall Street Crash ever struck.</p>\n<p><span class=\"para-ref\">[2.2]</span> Black sharecroppers in the South and poor white tenant farmers alike lost rented plots when plantations cut back. Roughly six million desperate people abandoned the countryside heading north for factory jobs. Even as rural poverty deepened, Republican presidents vetoed farm price-support bills, insisting Washington should never interfere with market prices.</p>",
           "theme_heading": "Farm Bankruptcies & Rural Exodus",
           "act_title": "Farm Bankruptcies & Rural Exodus"
         },
@@ -4609,7 +4609,7 @@ window.unitData = {
           "heading": "1920–1929: Decline of Coal, Textiles & Railways",
           "question": "Why did traditional coal, textiles, railways, and shipbuilding decline?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> New fuels—oil, gas, and electricity—cut demand for <strong>traditional coal</strong>, throwing miners out of work and triggering bitter wage cuts and strikes. Older New England <strong>textiles</strong> suffered too as buyers switched to cheap rayon and southern non-union mills.</p>\n<p><span class=\"para-ref\">[3.2]</span> Cars and lorries stole freight from <strong>railways</strong>, while shrinking peacetime trade hit <strong>shipbuilding</strong> ports hard. Not every factory town rode Henry Ford’s wave of prosperity.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> New energy sources including oil, natural gas, and electric power steadily reduced demand for <strong>traditional coal</strong>. Coal mines closed across Appalachia and Illinois, throwing thousands of miners out of work and triggering bitter wage cuts and violent strikes. Older New England <strong>textiles</strong> suffered similarly as buyers switched to cheap synthetic rayon and goods produced in lower-wage, non-union southern mills.</p>\n<p><span class=\"para-ref\">[3.2]</span> Growing fleets of private cars and heavy lorries stole profitable passenger and freight traffic from American <strong>railways</strong>, while shrinking peacetime trade hit coastal <strong>shipbuilding</strong> yards hard. Behind headline boom figures, many older industrial towns endured bleak depression throughout the decade.</p>",
           "image": "/images/aqa_america_opportunity/l01_src_c_coal_miners_1920s.jpg",
           "image_alt": "Young coal mine drivers underground beside a pit mule in West Virginia",
           "caption": "Underground coal mine workers in West Virginia—older fuel industries suffered falling wages and job cuts (Public Domain).",
@@ -4619,7 +4619,7 @@ window.unitData = {
           "desc": "New fuels—oil, gas, and electricity—cut demand for traditional coal , throwing miners out of work and triggering bitter wage cuts and strikes.",
           "connective": "Wealth itself was also shared deeply unevenly across society.",
           "prose_hash": "1ce1f7f57a",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> New fuels—oil, gas, and electricity—cut demand for <strong>traditional coal</strong>, throwing miners out of work and triggering bitter wage cuts and strikes. Older New England <strong>textiles</strong> suffered too as buyers switched to cheap rayon and southern non-union mills.</p>\n<p><span class=\"para-ref\">[3.2]</span> Cars and lorries stole freight from <strong>railways</strong>, while shrinking peacetime trade hit <strong>shipbuilding</strong> ports hard. Not every factory town rode Henry Ford’s wave of prosperity.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> New energy sources including oil, natural gas, and electric power steadily reduced demand for <strong>traditional coal</strong>. Coal mines closed across Appalachia and Illinois, throwing thousands of miners out of work and triggering bitter wage cuts and violent strikes. Older New England <strong>textiles</strong> suffered similarly as buyers switched to cheap synthetic rayon and goods produced in lower-wage, non-union southern mills.</p>\n<p><span class=\"para-ref\">[3.2]</span> Growing fleets of private cars and heavy lorries stole profitable passenger and freight traffic from American <strong>railways</strong>, while shrinking peacetime trade hit coastal <strong>shipbuilding</strong> yards hard. Behind headline boom figures, many older industrial towns endured bleak depression throughout the decade.</p>",
           "theme_heading": "Decline of Coal, Textiles & Railways",
           "act_title": "Decline of Coal, Textiles & Railways"
         },
@@ -4631,7 +4631,7 @@ window.unitData = {
           "heading": "1920–1929: Unequal Wealth & Excluded Workers",
           "question": "How did unequal wealth keep Black Americans and immigrants poor?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Beneath shiny adverts lay stark <strong>unequal wealth</strong>: the richest five per cent took one-third of national income. Two-fifths of families lived near poverty on barely $2,000 yearly.</p>\n<p><span class=\"para-ref\">[4.2]</span> Racism and language barriers locked <strong>Black Americans</strong> and recent <strong>immigrants</strong> into the lowest-paid, dirtiest jobs as sweepers, domestics, or casual labourers. They were first fired when sales dipped and shut out of boom suburbs.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Beneath glossy magazine adverts lay stark <strong>unequal wealth</strong> across American society. By 1929, the richest five per cent claimed one-third of national income. Meanwhile, two-fifths of families survived near poverty on barely $2,000 a year, unable to buy cars or radios.</p>\n<p><span class=\"para-ref\">[4.2]</span> Deep racial prejudice and language barriers locked <strong>Black Americans</strong> and recent southern or eastern European <strong>immigrants</strong> into the lowest-paid, harshest work as sweepers, domestic servants, or casual labourers. Employers fired them first whenever orders dipped, and strict property rules shut them out of booming suburban neighbourhoods.</p>",
           "image": "/images/aqa_america_opportunity/l04_cameo_great_migration_family.jpg",
           "image_alt": "Segregated northern housing area designated for African American families",
           "caption": "Segregated urban housing—Black Americans migrating north escaped rural poverty only to face low pay and discrimination (Public Domain).",
@@ -4641,7 +4641,7 @@ window.unitData = {
           "desc": "Beneath shiny adverts lay stark unequal wealth : the richest five per cent took one-third of all national income, while two-fifths of families.",
           "connective": "One other group faced centuries of forced poverty on reservations.",
           "prose_hash": "bdb1024a7c",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Beneath shiny adverts lay stark <strong>unequal wealth</strong>: the richest five per cent took one-third of national income. Two-fifths of families lived near poverty on barely $2,000 yearly.</p>\n<p><span class=\"para-ref\">[4.2]</span> Racism and language barriers locked <strong>Black Americans</strong> and recent <strong>immigrants</strong> into the lowest-paid, dirtiest jobs as sweepers, domestics, or casual labourers. They were first fired when sales dipped and shut out of boom suburbs.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Beneath glossy magazine adverts lay stark <strong>unequal wealth</strong> across American society. By 1929, the richest five per cent claimed one-third of national income. Meanwhile, two-fifths of families survived near poverty on barely $2,000 a year, unable to buy cars or radios.</p>\n<p><span class=\"para-ref\">[4.2]</span> Deep racial prejudice and language barriers locked <strong>Black Americans</strong> and recent southern or eastern European <strong>immigrants</strong> into the lowest-paid, harshest work as sweepers, domestic servants, or casual labourers. Employers fired them first whenever orders dipped, and strict property rules shut them out of booming suburban neighbourhoods.</p>",
           "theme_heading": "Unequal Wealth & Excluded Workers",
           "act_title": "Unequal Wealth & Excluded Workers"
         },
@@ -4653,7 +4653,7 @@ window.unitData = {
           "heading": "1920–1929: Native Americans & Forgotten Communities",
           "question": "Why did Native Americans miss out on the 1920s boom?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Most <strong>Native Americans</strong> lived on poor, dry reservations stripped of rich hunting and farming lands decades earlier. Even after gaining US citizenship in 1924, families lacked schools, clean water, healthcare, and capital to farm.</p>\n<p><span class=\"para-ref\">[5.2]</span> Boarding schools tried to erase Indigenous languages and cultures. While Wall Street celebrated record profits, millions across farms, mines, tenements, and reservations watched the Roaring Twenties pass them by.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Most <strong>Native Americans</strong> endured severe poverty on dry, remote reservations after federal treaties and land sales stripped away rich hunting and farming valleys decades earlier. Even after Congress granted US citizenship in 1924, reservation communities lacked decent schools, clean drinking water, reliable healthcare, and the funds needed to build profitable farms.</p>\n<p><span class=\"para-ref\">[5.2]</span> Government-run boarding schools forced children away from their families and punished them for speaking Indigenous languages or keeping tribal customs. While Wall Street bankers celebrated record corporate profits, millions across struggling farms, shrinking mines, crowded immigrant tenements, and underfunded reservations watched the Roaring Twenties pass them by.</p>",
           "image": "/images/aqa_america_opportunity/ki_zitkala_sa.jpg",
           "image_alt": "Archival portrait of Sioux writer and activist Zitkala-Sa",
           "caption": "Zitkala-Sa (Gertrude Simmons Bonnin), Lakota/Dakota activist who exposed federal neglect and championed Native rights (Public Domain).",
@@ -4663,7 +4663,7 @@ window.unitData = {
           "desc": "Most Native Americans lived on poor, dry reservations stripped of rich hunting and farming lands decades earlier.",
           "connective": "Yet inside booming cities, popular culture roared louder than ever.",
           "prose_hash": "dcb4fc9d33",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Most <strong>Native Americans</strong> lived on poor, dry reservations stripped of rich hunting and farming lands decades earlier. Even after gaining US citizenship in 1924, families lacked schools, clean water, healthcare, and capital to farm.</p>\n<p><span class=\"para-ref\">[5.2]</span> Boarding schools tried to erase Indigenous languages and cultures. While Wall Street celebrated record profits, millions across farms, mines, tenements, and reservations watched the Roaring Twenties pass them by.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Most <strong>Native Americans</strong> endured severe poverty on dry, remote reservations after federal treaties and land sales stripped away rich hunting and farming valleys decades earlier. Even after Congress granted US citizenship in 1924, reservation communities lacked decent schools, clean drinking water, reliable healthcare, and the funds needed to build profitable farms.</p>\n<p><span class=\"para-ref\">[5.2]</span> Government-run boarding schools forced children away from their families and punished them for speaking Indigenous languages or keeping tribal customs. While Wall Street bankers celebrated record corporate profits, millions across struggling farms, shrinking mines, crowded immigrant tenements, and underfunded reservations watched the Roaring Twenties pass them by.</p>",
           "concept_widget": {
             "layout": "pyramid",
             "placement": "post_stage_5",
@@ -4698,7 +4698,7 @@ window.unitData = {
               }
             ],
             "discussion_prompt": "How does the experience of farmers, old industries, and minority communities challenge the myth of the Roaring Twenties?",
-            "prose_hash": "00309748496a"
+            "prose_hash": "1170cf817621"
           },
           "theme_heading": "Native Americans & Forgotten Communities",
           "act_title": "Native Americans & Forgotten Communities"
@@ -4714,7 +4714,7 @@ window.unitData = {
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did overproduction and European competition hurt US farmers?",
-          "prose_hash": "68658f5ab9"
+          "prose_hash": "3af7032ade"
         },
         {
           "stage_num": 2,
@@ -4725,7 +4725,7 @@ window.unitData = {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "Why did farm bankruptcies rise sharply across rural America?",
-          "prose_hash": "e62b561ea5"
+          "prose_hash": "2a9aeea818"
         },
         {
           "stage_num": 3,
@@ -4736,7 +4736,7 @@ window.unitData = {
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did traditional coal, textiles, railways, and shipbuilding decline?",
-          "prose_hash": "4446ab397b"
+          "prose_hash": "ac07f54270"
         },
         {
           "stage_num": 4,
@@ -4747,7 +4747,7 @@ window.unitData = {
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "How did unequal wealth keep Black Americans and immigrants poor?",
-          "prose_hash": "a2cea8ff11"
+          "prose_hash": "99a0a7a65b"
         },
         {
           "stage_num": 5,
@@ -4758,7 +4758,7 @@ window.unitData = {
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "Why did Native Americans miss out on the 1920s boom?",
-          "prose_hash": "dcb4fc9d33"
+          "prose_hash": "d2561768fb"
         }
       ],
       "causal_domino_spine": {
@@ -4775,7 +4775,7 @@ window.unitData = {
             "desc": "During the war, American farmers bought new tractors and land to feed Europe.",
             "connective": "Unpaid loans soon cost hundreds of thousands their homes.",
             "step": 1,
-            "prose_hash": "68658f5ab9"
+            "prose_hash": "3af7032ade"
           },
           {
             "stage": 2,
@@ -4787,7 +4787,7 @@ window.unitData = {
             "desc": "Unable to repay wartime loans, over 600,000 families suffered farm bankruptcies during the 1920s.",
             "connective": "Older factory towns suffered a matching quiet collapse.",
             "step": 2,
-            "prose_hash": "e62b561ea5"
+            "prose_hash": "2a9aeea818"
           },
           {
             "stage": 3,
@@ -4799,7 +4799,7 @@ window.unitData = {
             "desc": "New fuels—oil, gas, and electricity—cut demand for traditional coal, throwing miners out of work and triggering bitter wage cuts and strikes.",
             "connective": "Wealth itself was also shared deeply unevenly across society.",
             "step": 3,
-            "prose_hash": "4446ab397b"
+            "prose_hash": "ac07f54270"
           },
           {
             "stage": 4,
@@ -4811,7 +4811,7 @@ window.unitData = {
             "desc": "Beneath shiny adverts lay stark unequal wealth: the richest five per cent took one-third of all national income, while two-fifths of families lived near poverty with barely $2,000 a.",
             "connective": "One other group faced centuries of forced poverty on reservations.",
             "step": 4,
-            "prose_hash": "a2cea8ff11"
+            "prose_hash": "99a0a7a65b"
           },
           {
             "stage": 5,
@@ -4823,7 +4823,7 @@ window.unitData = {
             "desc": "Most Native Americans lived on poor, dry reservations stripped of rich hunting and farming lands decades earlier.",
             "connective": "Yet inside booming cities, popular culture roared louder than ever.",
             "step": 5,
-            "prose_hash": "dcb4fc9d33"
+            "prose_hash": "d2561768fb"
           }
         ]
       },
@@ -5951,7 +5951,7 @@ window.unitData = {
           "heading": "1920–1929: Bootleggers, Speakeasies & Moonshine",
           "question": "How did bootleggers, speakeasies, and moonshine defeat the dry law?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Millions of ordinary Americans refused to stop drinking. Smugglers called <strong>bootleggers</strong> hauled Canadian whisky across vast borders and coastlines, while secret illegal bars called <strong>speakeasies</strong> opened behind locked doors requiring passwords.</p>\n<p><span class=\"para-ref\">[2.2]</span> At home, illegal stills brewed cheap, dangerous <strong>moonshine</strong>—sometimes poisoning drinkers blind or dead with industrial spirits. By 1929, New York City alone held over 30,000 hidden speakeasies.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Despite the Eighteenth Amendment, millions of ordinary Americans simply refused to stop drinking alcohol. Organised smugglers called <strong>bootleggers</strong> hauled lorry-loads of Canadian whisky across vast northern lakes, remote forests, and dark coastal inlets. Across every major city, secret illegal bars known as <strong>speakeasies</strong> flourished behind locked doors and peepholes requiring customers to whisper passwords before stepping inside.</p>\n<p><span class=\"para-ref\">[2.2]</span> Inside tenements and backwoods barns, illicit stills brewed cheap, unregulated <strong>moonshine</strong> liquor. Poorly distilled batches contaminated with industrial spirits frequently blinded or killed unsuspecting drinkers. By 1929, New York City alone hosted more than 30,000 hidden speakeasies, mocking federal dry laws daily.</p>",
           "image": "/images/aqa_america_opportunity/l03_b2_speakeasy_or_rumrunner.jpg",
           "image_alt": "Policeman standing beside a wrecked bootlegger car and crates of illegal moonshine, 1922",
           "caption": "Wrecked rum-runner car packed with confiscated moonshine, 1922—smugglers raced past underfunded agents (Public Domain).",
@@ -5961,7 +5961,7 @@ window.unitData = {
           "desc": "Millions of ordinary Americans refused to stop drinking.",
           "connective": "Trying to stop them exposed how weak enforcement really was.",
           "prose_hash": "fe80c4bd98",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Millions of ordinary Americans refused to stop drinking. Smugglers called <strong>bootleggers</strong> hauled Canadian whisky across vast borders and coastlines, while secret illegal bars called <strong>speakeasies</strong> opened behind locked doors requiring passwords.</p>\n<p><span class=\"para-ref\">[2.2]</span> At home, illegal stills brewed cheap, dangerous <strong>moonshine</strong>—sometimes poisoning drinkers blind or dead with industrial spirits. By 1929, New York City alone held over 30,000 hidden speakeasies.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Despite the Eighteenth Amendment, millions of ordinary Americans simply refused to stop drinking alcohol. Organised smugglers called <strong>bootleggers</strong> hauled lorry-loads of Canadian whisky across vast northern lakes, remote forests, and dark coastal inlets. Across every major city, secret illegal bars known as <strong>speakeasies</strong> flourished behind locked doors and peepholes requiring customers to whisper passwords before stepping inside.</p>\n<p><span class=\"para-ref\">[2.2]</span> Inside tenements and backwoods barns, illicit stills brewed cheap, unregulated <strong>moonshine</strong> liquor. Poorly distilled batches contaminated with industrial spirits frequently blinded or killed unsuspecting drinkers. By 1929, New York City alone hosted more than 30,000 hidden speakeasies, mocking federal dry laws daily.</p>",
           "theme_heading": "Bootleggers, Speakeasies & Moonshine",
           "act_title": "Bootleggers, Speakeasies & Moonshine"
         },
@@ -6017,7 +6017,7 @@ window.unitData = {
           "heading": "1931–1933: Capone Jailed & 1933 Repeal",
           "question": "Why was the alcohol ban repealed in 1933?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Federal officers finally jailed Al Capone in 1931—not for murder, but for unpaid income tax. By then, the Great Depression had ruined budgets while gang violence shamed American law abroad.</p>\n<p><span class=\"para-ref\">[5.2]</span> Campaigners argued legalising alcohol would create jobs, raise tax cash, and smash gangsters’ profits. Franklin D. Roosevelt signed the Twenty-First Amendment, achieving <strong>1933 repeal</strong> and ending the failed Noble Experiment.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Federal Treasury agents led by Eliot Ness finally trapped Chicago mobster Al Capone in 1931, convicting him not for murder or racketeering but for unpaid federal income tax. By that year, the Great Depression had drained government budgets while brazen gangland shootings shamed American policing and law enforcement across the wider world.</p>\n<p><span class=\"para-ref\">[5.2]</span> Critics argued that legalising beer and spirits would create thousands of honest brewery jobs, deliver vital tax revenue, and destroy gangsters’ illegal profits overnight. In December 1933, President Franklin D. Roosevelt signed the Twenty-First Amendment, delivering <strong>1933 repeal</strong> and formally ending America’s failed Noble Experiment.</p>",
           "image": "/images/aqa_america_opportunity/l03_src_e_repeal_prohibition_1933.jpg",
           "image_alt": "Americans celebrating the 1933 repeal of Prohibition",
           "caption": "Celebrations marking the 1933 repeal of Prohibition—ending thirteen years of costly, violent failure (Public Domain).",
@@ -6027,7 +6027,7 @@ window.unitData = {
           "desc": "Federal officers finally jailed Al Capone in 1931—not for murder, but for unpaid income tax.",
           "connective": "Alongside Prohibition burned even darker currents of racism and fear.",
           "prose_hash": "6d9ed6898a",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Federal officers finally jailed Al Capone in 1931—not for murder, but for unpaid income tax. By then, the Great Depression had ruined budgets while gang violence shamed American law abroad.</p>\n<p><span class=\"para-ref\">[5.2]</span> Campaigners argued legalising alcohol would create jobs, raise tax cash, and smash gangsters’ profits. Franklin D. Roosevelt signed the Twenty-First Amendment, achieving <strong>1933 repeal</strong> and ending the failed Noble Experiment.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Federal Treasury agents led by Eliot Ness finally trapped Chicago mobster Al Capone in 1931, convicting him not for murder or racketeering but for unpaid federal income tax. By that year, the Great Depression had drained government budgets while brazen gangland shootings shamed American policing and law enforcement across the wider world.</p>\n<p><span class=\"para-ref\">[5.2]</span> Critics argued that legalising beer and spirits would create thousands of honest brewery jobs, deliver vital tax revenue, and destroy gangsters’ illegal profits overnight. In December 1933, President Franklin D. Roosevelt signed the Twenty-First Amendment, delivering <strong>1933 repeal</strong> and formally ending America’s failed Noble Experiment.</p>",
           "concept_widget": {
             "layout": "ripple",
             "placement": "post_stage_5",
@@ -6051,7 +6051,7 @@ window.unitData = {
               }
             ],
             "discussion_prompt": "Was Prohibition doomed mainly by widespread public demand for alcohol or by underfunded, corrupt law enforcement?",
-            "prose_hash": "d77025f7583e"
+            "prose_hash": "e6dac17f249b"
           },
           "theme_heading": "Capone Jailed & 1933 Repeal",
           "act_title": "Capone Jailed & 1933 Repeal"
@@ -6078,7 +6078,7 @@ window.unitData = {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did bootleggers, speakeasies, and moonshine defeat the dry law?",
-          "prose_hash": "fe80c4bd98"
+          "prose_hash": "b525d4141a"
         },
         {
           "stage_num": 3,
@@ -6111,7 +6111,7 @@ window.unitData = {
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "Why was the alcohol ban repealed in 1933?",
-          "prose_hash": "6d9ed6898a"
+          "prose_hash": "68d39dc351"
         }
       ],
       "causal_domino_spine": {
@@ -6140,7 +6140,7 @@ window.unitData = {
             "desc": "Millions of ordinary Americans refused to stop drinking.",
             "connective": "Trying to stop them exposed how weak enforcement really was.",
             "step": 2,
-            "prose_hash": "fe80c4bd98"
+            "prose_hash": "b525d4141a"
           },
           {
             "stage": 3,
@@ -6176,7 +6176,7 @@ window.unitData = {
             "desc": "Federal officers finally jailed Al Capone in 1931—not for murder, but for unpaid income tax.",
             "connective": "Alongside Prohibition burned even darker currents of racism and fear.",
             "step": 5,
-            "prose_hash": "6d9ed6898a"
+            "prose_hash": "68d39dc351"
           }
         ]
       },
@@ -7317,7 +7317,7 @@ window.unitData = {
           "heading": "1921–1924: Closing the Doors: 1921–24 Immigration Quotas",
           "question": "How did the 1921–24 immigration quotas reshape who could enter America?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Ending centuries of open entry, Congress passed strict <strong>1921–24 immigration quotas</strong>. The 1921 Emergency Quota Act capped newcomers at three per cent of each group’s 1910 US numbers. Then the 1924 National Origins Act slashed it to two per cent using 1890 figures.</p>\n<p><span class=\"para-ref\">[2.2]</span> Choosing 1890 deliberately favoured white British, German, and Scandinavian Protestants while sharply blocking Jews, Italians, and Eastern Europeans—and barring Asian immigrants completely.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Ending centuries of largely open European entry, Congress passed strict <strong>1921–24 immigration quotas</strong> driven by nativist fear and job worries. First, the 1921 Emergency Quota Act capped annual newcomers at three per cent of each nationality’s population recorded in the 1910 census. Three years later, the 1924 National Origins Act slashed that ceiling to two per cent calculated from 1890 figures.</p>\n<p><span class=\"para-ref\">[2.2]</span> Picking 1890 deliberately favoured white Protestant migrants from Britain, Germany, and Scandinavia who had arrived earlier. At the same time, those rules sharply restricted Jewish, Italian, and Eastern European refugees and barred Asian immigration to America almost completely.</p>",
           "image": "/images/aqa_america_opportunity/l04_src_a_immigration_quota_cartoon.jpg",
           "image_alt": "1921 cartoon showing Uncle Sam placing a 3% gate funnel holding back European immigrants",
           "caption": "1921 Milton Halladay cartoon <em>“The Only Way to Handle It”</em>—reflecting widespread support for strict immigration quotas (Public Domain).",
@@ -7327,7 +7327,7 @@ window.unitData = {
           "desc": "Ending centuries of open entry, Congress passed strict 1921–24 immigration quotas .",
           "connective": "Inside America’s own borders, terror marched openly in white robes.",
           "prose_hash": "b605a613d4",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Ending centuries of open entry, Congress passed strict <strong>1921–24 immigration quotas</strong>. The 1921 Emergency Quota Act capped newcomers at three per cent of each group’s 1910 US numbers. Then the 1924 National Origins Act slashed it to two per cent using 1890 figures.</p>\n<p><span class=\"para-ref\">[2.2]</span> Choosing 1890 deliberately favoured white British, German, and Scandinavian Protestants while sharply blocking Jews, Italians, and Eastern Europeans—and barring Asian immigrants completely.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Ending centuries of largely open European entry, Congress passed strict <strong>1921–24 immigration quotas</strong> driven by nativist fear and job worries. First, the 1921 Emergency Quota Act capped annual newcomers at three per cent of each nationality’s population recorded in the 1910 census. Three years later, the 1924 National Origins Act slashed that ceiling to two per cent calculated from 1890 figures.</p>\n<p><span class=\"para-ref\">[2.2]</span> Picking 1890 deliberately favoured white Protestant migrants from Britain, Germany, and Scandinavia who had arrived earlier. At the same time, those rules sharply restricted Jewish, Italian, and Eastern European refugees and barred Asian immigration to America almost completely.</p>",
           "theme_heading": "Closing the Doors: 1921–24 Immigration Quotas",
           "act_title": "Closing the Doors: 1921–24 Immigration Quotas"
         },
@@ -7422,7 +7422,7 @@ window.unitData = {
               }
             ],
             "discussion_prompt": "What common fears linked the Red Scare, immigration quotas, the Ku Klux Klan, and the Monkey Trial in the 1920s?",
-            "prose_hash": "c30f075e5a0b"
+            "prose_hash": "ebad4481019a"
           },
           "theme_heading": "The Monkey Trial (Scopes 1925)",
           "act_title": "The Monkey Trial (Scopes 1925)"
@@ -7449,7 +7449,7 @@ window.unitData = {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did the 1921–24 immigration quotas reshape who could enter America?",
-          "prose_hash": "ed6edfb07b"
+          "prose_hash": "d8097655df"
         },
         {
           "stage_num": 3,
@@ -7511,7 +7511,7 @@ window.unitData = {
             "desc": "Ending centuries of open entry, Congress passed strict 1921–24 immigration quotas.",
             "connective": "Inside America’s own borders, terror marched openly in white robes.",
             "step": 2,
-            "prose_hash": "ed6edfb07b"
+            "prose_hash": "d8097655df"
           },
           {
             "stage": 3,
@@ -8697,7 +8697,7 @@ window.unitData = {
           "heading": "Summer–Oct 1929: Uneven Trade & Global Warning Signs",
           "question": "Why did weak exports and European tariff walls worry investors in 1929?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Car sales dipped in mid-1929 once most middle-class homes already owned a vehicle. Meanwhile, harsh <strong>European tariff walls</strong> blocked American grain and steel, leaving company profits much thinner than Wall Street tickers suggested.</p>\n<p><span class=\"para-ref\">[3.2]</span> By September 1929, experienced financiers saw real profits falling and quietly sold shares. Ordinary margin buyers ignored those warnings, trusting the booming bull market could never lose money.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Even before autumn 1929, warning cracks appeared beneath Wall Street’s glossy headline numbers. Car and housing sales dipped noticeably in mid-1929 once most middle-class families already owned a vehicle, leaving warehouses stocked with unsold goods. Meanwhile, harsh <strong>European tariff walls</strong> blocked American grain and steel exports, squeezing real company profits far thinner than excited share tickers suggested.</p>\n<p><span class=\"para-ref\">[3.2]</span> By September 1929, experienced financiers like Joseph Kennedy noticed declining industrial output and quietly sold off their holdings. Ordinary citizens buying shares on borrowed margin ignored those warnings, blindly trusting a booming bull market that seemed guaranteed to rise forever.</p>",
           "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_2_depression_1929_1933.svg",
           "image_alt": "Reference map showing the Wall Street Crash, industrial job losses, and Dust Bowl states, 1929–1933",
           "caption": "Reference Map: Wall Street’s collapse triggered bank failures across industrial hubs and compounded drought on the Great Plains (HistoryStep GIS).",
@@ -8707,7 +8707,7 @@ window.unitData = {
           "desc": "Car sales dipped in mid-1929 once most middle-class homes already owned a vehicle.",
           "connective": "Then confidence snapped in a single terrifying week.",
           "prose_hash": "d03a9cece3",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Car sales dipped in mid-1929 once most middle-class homes already owned a vehicle. Meanwhile, harsh <strong>European tariff walls</strong> blocked American grain and steel, leaving company profits much thinner than Wall Street tickers suggested.</p>\n<p><span class=\"para-ref\">[3.2]</span> By September 1929, experienced financiers saw real profits falling and quietly sold shares. Ordinary margin buyers ignored those warnings, trusting the booming bull market could never lose money.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Even before autumn 1929, warning cracks appeared beneath Wall Street’s glossy headline numbers. Car and housing sales dipped noticeably in mid-1929 once most middle-class families already owned a vehicle, leaving warehouses stocked with unsold goods. Meanwhile, harsh <strong>European tariff walls</strong> blocked American grain and steel exports, squeezing real company profits far thinner than excited share tickers suggested.</p>\n<p><span class=\"para-ref\">[3.2]</span> By September 1929, experienced financiers like Joseph Kennedy noticed declining industrial output and quietly sold off their holdings. Ordinary citizens buying shares on borrowed margin ignored those warnings, blindly trusting a booming bull market that seemed guaranteed to rise forever.</p>",
           "theme_heading": "Uneven Trade & Global Warning Signs",
           "act_title": "Uneven Trade & Global Warning Signs"
         },
@@ -8741,7 +8741,7 @@ window.unitData = {
           "heading": "Nov–Dec 1929: Instant Collapse of Fortunes",
           "question": "How did the instant collapse of fortunes destroy banks and confidence?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> The <strong>instant collapse of fortunes</strong> wiped out thirty billion dollars in market value within weeks. Ordinary margin buyers still owed brokers massive loans for shares now worth pennies, losing homes, cars, and lifetime savings overnight.</p>\n<p><span class=\"para-ref\">[5.2]</span> Worse still, reckless banks had gambled customers’ deposits on the very same falling shares. As frightened families rushed to withdraw cash, American prosperity tumbled straight into the Great Depression.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Wall Street’s <strong>instant collapse of fortunes</strong> wiped out thirty billion dollars in paper market value inside a few frantic weeks. Ordinary buyers who had purchased shares on tiny ten per cent margin deposits still owed brokers massive loans for certificates now worth mere pennies. Countless families lost homes, motor cars, and lifetime savings almost overnight.</p>\n<p><span class=\"para-ref\">[5.2]</span> Worse still, reckless commercial banks had gambled ordinary customers’ savings on those exact same crashing shares. As terrified savers formed frantic queues demanding cash before vaults emptied, hundreds of banks closed their doors and American prosperity tumbled straight into the Great Depression.</p>",
           "image": "/images/aqa_america_opportunity/l05_cameo_jobless_apple_seller.jpg",
           "image_alt": "Unemployed men in overalls and hats standing outside an office window during the Depression",
           "caption": "Unemployed men leaning against a streetfront during the downturn—financial collapse rapidly hit ordinary livelihoods (Public Domain).",
@@ -8751,7 +8751,7 @@ window.unitData = {
           "desc": "The instant collapse of fortunes wiped out thirty billion dollars in market value within weeks.",
           "connective": "Over the next three years, economic pain reached every home.",
           "prose_hash": "1ff94fc49e",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> The <strong>instant collapse of fortunes</strong> wiped out thirty billion dollars in market value within weeks. Ordinary margin buyers still owed brokers massive loans for shares now worth pennies, losing homes, cars, and lifetime savings overnight.</p>\n<p><span class=\"para-ref\">[5.2]</span> Worse still, reckless banks had gambled customers’ deposits on the very same falling shares. As frightened families rushed to withdraw cash, American prosperity tumbled straight into the Great Depression.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Wall Street’s <strong>instant collapse of fortunes</strong> wiped out thirty billion dollars in paper market value inside a few frantic weeks. Ordinary buyers who had purchased shares on tiny ten per cent margin deposits still owed brokers massive loans for certificates now worth mere pennies. Countless families lost homes, motor cars, and lifetime savings almost overnight.</p>\n<p><span class=\"para-ref\">[5.2]</span> Worse still, reckless commercial banks had gambled ordinary customers’ savings on those exact same crashing shares. As terrified savers formed frantic queues demanding cash before vaults emptied, hundreds of banks closed their doors and American prosperity tumbled straight into the Great Depression.</p>",
           "concept_widget": {
             "layout": "domino",
             "placement": "post_stage_5",
@@ -8785,7 +8785,7 @@ window.unitData = {
               }
             ],
             "discussion_prompt": "Was the 1929 Crash caused more by long-term overproduction or by reckless buying on the margin?",
-            "prose_hash": "4d4edc09f797"
+            "prose_hash": "c983ad4f1582"
           },
           "theme_heading": "Instant Collapse of Fortunes",
           "act_title": "Instant Collapse of Fortunes"
@@ -8823,7 +8823,7 @@ window.unitData = {
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did weak exports and European tariff walls worry investors in 1929?",
-          "prose_hash": "d03a9cece3"
+          "prose_hash": "048625b9d5"
         },
         {
           "stage_num": 4,
@@ -8845,7 +8845,7 @@ window.unitData = {
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "How did the instant collapse of fortunes destroy banks and confidence?",
-          "prose_hash": "1ff94fc49e"
+          "prose_hash": "77ebde93b1"
         }
       ],
       "causal_domino_spine": {
@@ -8886,7 +8886,7 @@ window.unitData = {
             "desc": "Car sales dipped in mid-1929 once most middle-class homes already owned a vehicle.",
             "connective": "Then confidence snapped in a single terrifying week.",
             "step": 3,
-            "prose_hash": "d03a9cece3"
+            "prose_hash": "048625b9d5"
           },
           {
             "stage": 4,
@@ -8910,7 +8910,7 @@ window.unitData = {
             "desc": "The instant collapse of fortunes wiped out thirty billion dollars in market value within weeks.",
             "connective": "Over the next three years, economic pain reached every home.",
             "step": 5,
-            "prose_hash": "1ff94fc49e"
+            "prose_hash": "77ebde93b1"
           }
         ]
       },
@@ -10095,7 +10095,7 @@ window.unitData = {
           "heading": "1931–1936: Dust Bowl Drought on the Great Plains",
           "question": "How did the Dust Bowl drought devastate the Great Plains?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Years of careless deep ploughing during the 1920s stripped wild grasses holding prairie topsoil together. When severe <strong>Dust Bowl drought</strong> struck the <strong>Great Plains</strong> from 1931, blistering winds whipped dry earth into towering black clouds called “black blizzards.”</p>\n<p><span class=\"para-ref\">[4.2]</span> Grit choked lungs, buried tractors, killed livestock, and darkened midday skies across Oklahoma, Kansas, and Texas. Thousands of ruined farmers watched banks seize their land when crops failed year after year.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Years of careless deep ploughing during the 1920s stripped away tough wild prairie grasses whose deep roots bound fertile topsoil against wind. When severe <strong>Dust Bowl drought</strong> struck the <strong>Great Plains</strong> from 1931 onwards, scorching summer heat dried out exposed soil completely. Blistering winds whipped millions of tonnes of loose earth into towering dark walls famously called “black blizzards.”</p>\n<p><span class=\"para-ref\">[4.2]</span> Thick airborne grit choked human lungs, buried tractors and fences, killed suffocated livestock, and turned midday skies pitch black across Oklahoma, Kansas, and northern Texas. As harvests failed repeatedly, thousands of ruined families watched banks foreclose and seize their ancestral farmland.</p>",
           "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_2_depression_1929_1933.svg",
           "image_alt": "Reference Map: Wall Street Crash, Great Depression & Dust Bowl, 1929–33 (HistoryStep Cartography).",
           "caption": "Reference Map: Wall Street Crash, Great Depression & Dust Bowl, 1929–33 (HistoryStep Cartography).",
@@ -10105,7 +10105,7 @@ window.unitData = {
           "desc": "Years of careless deep ploughing during the 1920s stripped wild grasses holding prairie topsoil together.",
           "connective": "With land lost, hundreds of thousands packed worn cars heading west.",
           "prose_hash": "00b2cd8659",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Years of careless deep ploughing during the 1920s stripped wild grasses holding prairie topsoil together. When severe <strong>Dust Bowl drought</strong> struck the <strong>Great Plains</strong> from 1931, blistering winds whipped dry earth into towering black clouds called “black blizzards.”</p>\n<p><span class=\"para-ref\">[4.2]</span> Grit choked lungs, buried tractors, killed livestock, and darkened midday skies across Oklahoma, Kansas, and Texas. Thousands of ruined farmers watched banks seize their land when crops failed year after year.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Years of careless deep ploughing during the 1920s stripped away tough wild prairie grasses whose deep roots bound fertile topsoil against wind. When severe <strong>Dust Bowl drought</strong> struck the <strong>Great Plains</strong> from 1931 onwards, scorching summer heat dried out exposed soil completely. Blistering winds whipped millions of tonnes of loose earth into towering dark walls famously called “black blizzards.”</p>\n<p><span class=\"para-ref\">[4.2]</span> Thick airborne grit choked human lungs, buried tractors and fences, killed suffocated livestock, and turned midday skies pitch black across Oklahoma, Kansas, and northern Texas. As harvests failed repeatedly, thousands of ruined families watched banks foreclose and seize their ancestral farmland.</p>",
           "theme_heading": "Dust Bowl Drought on the Great Plains",
           "act_title": "Dust Bowl Drought on the Great Plains"
         },
@@ -10154,7 +10154,7 @@ window.unitData = {
               }
             ],
             "discussion_prompt": "Why did unemployment and Dust Bowl displacement hit Black workers, women, and Plains farmers even harder than other Americans?",
-            "prose_hash": "7d0a57a5e02e"
+            "prose_hash": "46406e9e299c"
           },
           "theme_heading": "Okie Migration to California",
           "act_title": "Okie Migration to California"
@@ -10203,7 +10203,7 @@ window.unitData = {
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "How did the Dust Bowl drought devastate the Great Plains?",
-          "prose_hash": "00b2cd8659"
+          "prose_hash": "987dc03b0f"
         },
         {
           "stage_num": 5,
@@ -10267,7 +10267,7 @@ window.unitData = {
             "desc": "Years of careless deep ploughing during the 1920s stripped wild grasses holding prairie topsoil together.",
             "connective": "With land lost, hundreds of thousands packed worn cars heading west.",
             "step": 4,
-            "prose_hash": "00b2cd8659"
+            "prose_hash": "987dc03b0f"
           },
           {
             "stage": 5,
@@ -11407,7 +11407,7 @@ window.unitData = {
           "heading": "1930–1932: Smoot-Hawley Tariff Backlash",
           "question": "How did the Smoot-Hawley tariff backlash worsen global trade?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> In 1930, Hoover signed the <strong>Smoot-Hawley tariff</strong>, raising US taxes on foreign imports to record highs to protect domestic factories and farms. Over a thousand economists begged him to veto the bill.</p>\n<p><span class=\"para-ref\">[2.2]</span> The fierce <strong>Smoot-Hawley tariff backlash</strong> struck straight back. Rival nations slapped matching duties on American grain, cars, and timber—slashing world trade sharply and deepening closures inside export towns.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Hoping to shield struggling American factories and farmers from cheap foreign goods, President Hoover signed the <strong>Smoot-Hawley tariff</strong> in June 1930. The statute pushed US import duties to the highest peacetime levels in American history. Alarmed by potential economic damage, over one thousand respected economists signed an urgent public letter begging Hoover to veto the bill.</p>\n<p><span class=\"para-ref\">[2.2]</span> Hoover signed anyway, and the fierce <strong>Smoot-Hawley tariff backlash</strong> struck almost immediately. Rival trading nations slapped matching penalty duties on American wheat, cotton, cars, and timber. Global trade collapsed sharply, worsening factory closures and unemployment inside America’s own export towns.</p>",
           "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_2_depression_1929_1933.svg",
           "image_alt": "Reference map of the Great Depression trade collapse and regional crisis, 1929–1933",
           "caption": "Reference Map: Retaliatory tariffs worsened industrial contraction across northern manufacturing states and export farms (HistoryStep GIS).",
@@ -11417,7 +11417,7 @@ window.unitData = {
           "desc": "In 1930, Hoover signed the Smoot-Hawley tariff , raising US taxes on foreign imports to record highs to protect domestic factories and farms.",
           "connective": "By 1932, Hoover finally created federal loans and giant building schemes.",
           "prose_hash": "c36b39cfa5",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> In 1930, Hoover signed the <strong>Smoot-Hawley tariff</strong>, raising US taxes on foreign imports to record highs to protect domestic factories and farms. Over a thousand economists begged him to veto the bill.</p>\n<p><span class=\"para-ref\">[2.2]</span> The fierce <strong>Smoot-Hawley tariff backlash</strong> struck straight back. Rival nations slapped matching duties on American grain, cars, and timber—slashing world trade sharply and deepening closures inside export towns.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Hoping to shield struggling American factories and farmers from cheap foreign goods, President Hoover signed the <strong>Smoot-Hawley tariff</strong> in June 1930. The statute pushed US import duties to the highest peacetime levels in American history. Alarmed by potential economic damage, over one thousand respected economists signed an urgent public letter begging Hoover to veto the bill.</p>\n<p><span class=\"para-ref\">[2.2]</span> Hoover signed anyway, and the fierce <strong>Smoot-Hawley tariff backlash</strong> struck almost immediately. Rival trading nations slapped matching penalty duties on American wheat, cotton, cars, and timber. Global trade collapsed sharply, worsening factory closures and unemployment inside America’s own export towns.</p>",
           "theme_heading": "Smoot-Hawley Tariff Backlash",
           "act_title": "Smoot-Hawley Tariff Backlash"
         },
@@ -11429,7 +11429,7 @@ window.unitData = {
           "heading": "1931–1932: RFC Loans & the Hoover Dam",
           "question": "What did the Reconstruction Finance Corporation and Hoover Dam attempt to achieve?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Late in his term, Hoover launched the <strong>Reconstruction Finance Corporation</strong> (RFC), lending two billion dollars to rescue failing banks, railroads, and big businesses. He hoped helping firms at the top would trickle jobs downward.</p>\n<p><span class=\"para-ref\">[3.2]</span> He also backed vast public works like the <strong>Hoover Dam</strong> on the Colorado River, creating thousands of construction jobs. Yet voters felt angry that Washington rescued giant banks while offering hungry families barely a dollar.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Late in his presidency, Hoover softened his hands-off stance by launching the <strong>Reconstruction Finance Corporation</strong> (RFC) in 1932. The agency lent two billion dollars of federal money to rescue failing commercial banks, struggling railroads, and giant insurance companies. Hoover firmly believed saving major firms at the top would steadily trickle new jobs and wages downwards.</p>\n<p><span class=\"para-ref\">[3.2]</span> He also backed ambitious public works such as the mighty <strong>Hoover Dam</strong> on the Colorado River, creating thousands of demanding construction jobs across the desert. Yet furious voters condemned Washington for rescuing wealthy banks while still refusing direct cash relief to starving families.</p>",
           "image": "/images/aqa_america_opportunity/l05_b3_hooverville_1933.jpg",
           "image_alt": "Makeshift Hooverville shanty town shelters during the early 1930s",
           "caption": "A Depression Hooverville—public anger boiled because RFC funds aided big banks before ordinary families (Public Domain).",
@@ -11439,7 +11439,7 @@ window.unitData = {
           "desc": "Late in his term, Hoover launched the Reconstruction Finance Corporation (RFC), lending two billion dollars to rescue failing banks, railroads,.",
           "connective": "Then one brutal summer clash destroyed Hoover’s final shred of support.",
           "prose_hash": "dc9b1d5f66",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Late in his term, Hoover launched the <strong>Reconstruction Finance Corporation</strong> (RFC), lending two billion dollars to rescue failing banks, railroads, and big businesses. He hoped helping firms at the top would trickle jobs downward.</p>\n<p><span class=\"para-ref\">[3.2]</span> He also backed vast public works like the <strong>Hoover Dam</strong> on the Colorado River, creating thousands of construction jobs. Yet voters felt angry that Washington rescued giant banks while offering hungry families barely a dollar.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Late in his presidency, Hoover softened his hands-off stance by launching the <strong>Reconstruction Finance Corporation</strong> (RFC) in 1932. The agency lent two billion dollars of federal money to rescue failing commercial banks, struggling railroads, and giant insurance companies. Hoover firmly believed saving major firms at the top would steadily trickle new jobs and wages downwards.</p>\n<p><span class=\"para-ref\">[3.2]</span> He also backed ambitious public works such as the mighty <strong>Hoover Dam</strong> on the Colorado River, creating thousands of demanding construction jobs across the desert. Yet furious voters condemned Washington for rescuing wealthy banks while still refusing direct cash relief to starving families.</p>",
           "theme_heading": "RFC Loans & the Hoover Dam",
           "act_title": "RFC Loans & the Hoover Dam"
         },
@@ -11517,7 +11517,7 @@ window.unitData = {
             ],
             "outcome": "Roosevelt won forty-two of forty-eight states, gaining Democratic Congress majorities for America's biggest peacetime government shift.",
             "discussion_prompt": "Did Herbert Hoover lose the 1932 election mainly because of his economic beliefs or because of the Bonus Army crackdown?",
-            "prose_hash": "de987e613889"
+            "prose_hash": "65de2c21f212"
           },
           "theme_heading": "FDR’s Landslide Election Victory",
           "act_title": "FDR’s Landslide Election Victory"
@@ -11544,7 +11544,7 @@ window.unitData = {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did the Smoot-Hawley tariff backlash worsen global trade?",
-          "prose_hash": "e91dfab4d5"
+          "prose_hash": "faddd9f1d3"
         },
         {
           "stage_num": 3,
@@ -11555,7 +11555,7 @@ window.unitData = {
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "What did the Reconstruction Finance Corporation and Hoover Dam attempt to achieve?",
-          "prose_hash": "dc9b1d5f66"
+          "prose_hash": "b6aeada2a2"
         },
         {
           "stage_num": 4,
@@ -11606,7 +11606,7 @@ window.unitData = {
             "desc": "In 1930, Hoover signed the Smoot-Hawley tariff, raising US taxes on foreign imports to record highs to protect domestic factories and farms.",
             "connective": "By 1932, Hoover finally created federal loans and giant building schemes.",
             "step": 2,
-            "prose_hash": "e91dfab4d5"
+            "prose_hash": "faddd9f1d3"
           },
           {
             "stage": 3,
@@ -11618,7 +11618,7 @@ window.unitData = {
             "desc": "Late in his term, Hoover launched the Reconstruction Finance Corporation (RFC), lending two billion dollars to rescue failing banks, railroads, and big businesses.",
             "connective": "Then one brutal summer clash destroyed Hoover’s final shred of support.",
             "step": 3,
-            "prose_hash": "dc9b1d5f66"
+            "prose_hash": "b6aeada2a2"
           },
           {
             "stage": 4,

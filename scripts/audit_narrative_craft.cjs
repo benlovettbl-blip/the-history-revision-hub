@@ -176,7 +176,9 @@ function auditUnit(unitId, { strict = false } = {}) {
         } else {
           const targetText = (tag === 'present_2p_slip' || tag === 'imperative_prose_opener')
             ? (isPrimary ? '' : unquotedPlain)
-            : plain;
+            : tag === 'ampersand'
+              ? plain.replace(/\b(?:Bryant\s*&\s*May|Marks\s*&\s*Spencer|A&T|P&O|S&P|AT&T)\b/g, ' ')
+              : plain;
           if (targetText && rx.test(targetText)) {
             const hit = targetText.match(rx)[0];
             const msg = `${bLabel}: Flag [${tag}] -> "${hit}"`;

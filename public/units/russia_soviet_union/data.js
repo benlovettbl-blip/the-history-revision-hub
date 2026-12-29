@@ -24538,7 +24538,7 @@ window.unitData = {
         {
           "act": 4,
           "title": "From National Tolerance to Russification & Purges",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[16.7]</span> During the 1920s, Lenin’s <em>Korenizatsiya</em> (\"indigenisation\") encouraged minority languages and local schools across republics. Under Stalin, rapid centralisation drove fierce Russification and widespread <strong>persecution of ethnic minorities</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[16.8]</span> After the 1932–33 Ukrainian Holodomor, Moscow attacked minority pride as \"bourgeois nationalism\". Police arrested thousands of Ukrainian writers and closed Yiddish schools. Forced collectivisation killed over a third of nomadic Kazakhs. In 1938, Moscow made Russian compulsory across every republic’s schools.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[16.7]</span> During the 1920s, Lenin’s policy of <em>Korenizatsiya</em>, meaning indigenisation, encouraged minority languages, local schools, and native officials across the Soviet republics. Under Stalin during the 1930s, however, rapid centralisation drove fierce Russification and widespread <strong>persecution of ethnic minorities</strong>, reversing early promises of cultural freedom.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[16.8]</span> After the devastating 1932–33 Ukrainian Holodomor famine, Moscow attacked minority cultural pride as “bourgeois nationalism”. Secret police arrested thousands of Ukrainian writers and shut down Yiddish schools and theatres. Forced collectivisation starved over a third of nomadic Kazakhs to death. In 1938, Moscow made the Russian language compulsory in every republic’s schools.</p>",
           "concept_widget": {
             "discussion_prompt": "Did Stalin’s shift from Korenizatsiya to Russification come more from paranoia or economic centralisation?",
             "layout": "clash",
@@ -24567,9 +24567,9 @@ window.unitData = {
             "outcome": "Rapid centralisation enforced Russian dominance and killed over a third of nomadic Kazakhs.",
             "title": "From Korenizatsiya to Stalinist Russification",
             "placement": "stage",
-            "prose_hash": "8b38c2ea4f23"
+            "prose_hash": "69dee0535ebb"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[16.7]</span> During the 1920s, Lenin’s <em>Korenizatsiya</em> (\"indigenisation\") encouraged minority languages and local schools across republics. Under Stalin, rapid centralisation drove fierce Russification and widespread <strong>persecution of ethnic minorities</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[16.8]</span> After the 1932–33 Ukrainian Holodomor, Moscow attacked minority pride as \"bourgeois nationalism\". Police arrested thousands of Ukrainian writers and closed Yiddish schools. Forced collectivisation killed over a third of nomadic Kazakhs. In 1938, Moscow made Russian compulsory across every republic’s schools.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[16.7]</span> During the 1920s, Lenin’s policy of <em>Korenizatsiya</em>, meaning indigenisation, encouraged minority languages, local schools, and native officials across the Soviet republics. Under Stalin during the 1930s, however, rapid centralisation drove fierce Russification and widespread <strong>persecution of ethnic minorities</strong>, reversing early promises of cultural freedom.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[16.8]</span> After the devastating 1932–33 Ukrainian Holodomor famine, Moscow attacked minority cultural pride as “bourgeois nationalism”. Secret police arrested thousands of Ukrainian writers and shut down Yiddish schools and theatres. Forced collectivisation starved over a third of nomadic Kazakhs to death. In 1938, Moscow made the Russian language compulsory in every republic’s schools.</p>",
           "theme_heading": "From National Tolerance to Russification & Purges",
           "act_title": "From National Tolerance to Russification & Purges"
         },
@@ -24720,7 +24720,7 @@ window.unitData = {
           ],
           "model_sentence": "Having encouraged local languages in the 1920s, Stalin feared regional nationalism threatened loyalty: from 1932 Moscow purged Ukrainian writers and priests, targeted minority cultures as \"bourgeois nationalists\", and made Russian compulsory in all schools in 1938.",
           "level_4": "Having encouraged local languages in the 1920s, Stalin feared regional nationalism threatened loyalty: from 1932 Moscow purged Ukrainian writers and priests, targeted minority cultures as \"bourgeois nationalists\", and made Russian compulsory in all schools in 1938.",
-          "prose_hash": "8b38c2ea4f"
+          "prose_hash": "69dee0535e"
         },
         {
           "step": 5,
@@ -24810,7 +24810,7 @@ window.unitData = {
             "connective": "Erasing minority autonomy across the USSR",
             "question": "Why did Stalin abandon Lenin’s 1920s tolerance of nationalities during the 1930s?",
             "step": 4,
-            "prose_hash": "8b38c2ea4f"
+            "prose_hash": "69dee0535e"
           },
           {
             "stage": 5,

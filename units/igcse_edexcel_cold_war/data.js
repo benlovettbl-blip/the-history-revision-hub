@@ -5946,7 +5946,7 @@ export default {
           "heading": "1948–1949: Why Stalin Could Not Break the Airlift",
           "question": "Why did the Berlin Airlift prove a propaganda disaster for Stalin?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Why did Stalin back down after 324 days? Written 1945 agreements guaranteed three twenty-mile air corridors during the Berlin Airlift. Shooting down unarmed cargo aircraft carrying flour and children’s medicine would have made the USSR look like an aggressor starting nuclear war. Worse still for Moscow, Truman moved nuclear-capable B-29 bombers to Britain in July 1948.</p>\n<p><span class=\"para-ref\">[3.2]</span> Meanwhile, ordinary West Berliners endured bitter winter cold and four-hour electricity rations rather than surrender to Soviet ration cards. Allied pilots like Lieutenant Gail Halvorsen, who dropped tiny handkerchief parachutes loaded with chocolate to cheering children, won global admiration—while Stalin’s image suffered a humiliating blow.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Stalin backed down after 324 days because escalating violence risked global condemnation and nuclear war. Written 1945 agreements guaranteed three twenty-mile air corridors during the Berlin Airlift. Shooting down unarmed cargo aircraft carrying flour and children’s medicine would have cast the USSR as an aggressor sparking open conflict. Worse still for Moscow, President Truman moved nuclear-capable B-29 bombers to Britain in July 1948.</p>\n<p><span class=\"para-ref\">[3.2]</span> Meanwhile, ordinary West Berliners endured bitter winter cold and four-hour electricity rations rather than surrender to Soviet ration cards. Allied pilots like Lieutenant Gail Halvorsen, dropping tiny handkerchief parachutes loaded with chocolate to cheering children, won global admiration, while Stalin’s image suffered a humiliating defeat.</p>",
           "image": "/images/cold_war/berlin_airlift_c54_tempelhof.jpg",
           "image_alt": "Berlin children watching a US C-54 cargo aircraft descend toward Tempelhof Airport during the 1948–49 Airlift.",
           "caption": "Berlin children watching a US C-54 Skymaster land at Tempelhof during the 1948–49 Airlift (Public Domain).",
@@ -5984,9 +5984,9 @@ export default {
             "eyebrow": "Why Stalin Backed Down",
             "title": "Four Reasons the Berlin Airlift Defeated the Blockade",
             "placement": "stage",
-            "prose_hash": "605b2001b09f"
+            "prose_hash": "c0d778716e5d"
           },
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Why did Stalin back down after 324 days? Written 1945 agreements guaranteed three twenty-mile air corridors during the Berlin Airlift. Shooting down unarmed cargo aircraft carrying flour and children’s medicine would have made the USSR look like an aggressor starting nuclear war. Worse still for Moscow, Truman moved nuclear-capable B-29 bombers to Britain in July 1948.</p>\n<p><span class=\"para-ref\">[3.2]</span> Meanwhile, ordinary West Berliners endured bitter winter cold and four-hour electricity rations rather than surrender to Soviet ration cards. Allied pilots like Lieutenant Gail Halvorsen, who dropped tiny handkerchief parachutes loaded with chocolate to cheering children, won global admiration—while Stalin’s image suffered a humiliating blow.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Stalin backed down after 324 days because escalating violence risked global condemnation and nuclear war. Written 1945 agreements guaranteed three twenty-mile air corridors during the Berlin Airlift. Shooting down unarmed cargo aircraft carrying flour and children’s medicine would have cast the USSR as an aggressor sparking open conflict. Worse still for Moscow, President Truman moved nuclear-capable B-29 bombers to Britain in July 1948.</p>\n<p><span class=\"para-ref\">[3.2]</span> Meanwhile, ordinary West Berliners endured bitter winter cold and four-hour electricity rations rather than surrender to Soviet ration cards. Allied pilots like Lieutenant Gail Halvorsen, dropping tiny handkerchief parachutes loaded with chocolate to cheering children, won global admiration, while Stalin’s image suffered a humiliating defeat.</p>",
           "theme_heading": "Why Stalin Could Not Break the Airlift",
           "act_title": "Why Stalin Could Not Break the Airlift"
         },
@@ -6067,7 +6067,7 @@ export default {
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did the Berlin Airlift prove a propaganda disaster for Stalin?",
-          "prose_hash": "605b2001b0"
+          "prose_hash": "c0d778716e"
         },
         {
           "stage_num": 4,
@@ -6130,7 +6130,7 @@ export default {
             "desc": "Why did Stalin back down after 324 days?",
             "connective": "Tensions soon deepened further.",
             "step": 3,
-            "prose_hash": "605b2001b0"
+            "prose_hash": "c0d778716e"
           },
           {
             "stage": 4,

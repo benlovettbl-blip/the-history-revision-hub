@@ -402,7 +402,7 @@
           "heading": "August 1914: Russian Rapid Mobilisation",
           "question": "Why did Russian rapid mobilisation disrupt the German plan?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Planners had counted on Russia needing six slow weeks to gather soldiers. Instead, <strong>Russian rapid mobilisation</strong> pushed two huge armies across East Prussia’s border within ten days, spreading panic among German landowners fleeing west.</p>\n<p><span class=\"para-ref\">[3.2]</span> Commander Moltke nervously pulled 100,000 troops away from the right wing attacking Paris and rushed them east by train. That split weakened Germany’s main knockout blow just as exhausted infantry marched deeper into France.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> German planners had counted firmly on Russia needing six slow weeks to gather its vast peasant army along poor railway lines. Instead, surprising <strong>Russian rapid mobilisation</strong> pushed two huge armies across East Prussia’s border inside just ten days. Alarming telegrams describing burning estates spread sharp panic among wealthy Prussian landowners fleeing westwards towards Berlin.</p>\n<p><span class=\"para-ref\">[3.2]</span> Shaken by that eastern threat, German commander Helmuth von Moltke nervously pulled 100,000 experienced troops away from the crucial right wing attacking Paris and rushed them east by train. That rushed split fatally weakened Germany’s main knockout blow just as exhausted infantry marched deeper into France.</p>",
           "image": "/images/aqa_conflict_ww1/l08_b2_eastern_front_tannenberg_1914.jpg",
           "image_alt": "Imperial Russian infantry marching with fixed bayonets through a town street past a young boy, 1914",
           "caption": "Imperial Russian infantry marching with fixed bayonets through a town street during early Eastern Front mobilisation, 1914 (Public Domain).",
@@ -412,7 +412,7 @@
           "desc": "Russian rapid mobilisation struck East Prussia in ten days, forcing Germany to divert troops away from France.",
           "connective": "Weakened and hungry, German forces reached the river Marne.",
           "prose_hash": "f9f3c5b9da",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Planners had counted on Russia needing six slow weeks to gather soldiers. Instead, <strong>Russian rapid mobilisation</strong> pushed two huge armies across East Prussia’s border within ten days, spreading panic among German landowners fleeing west.</p>\n<p><span class=\"para-ref\">[3.2]</span> Commander Moltke nervously pulled 100,000 troops away from the right wing attacking Paris and rushed them east by train. That split weakened Germany’s main knockout blow just as exhausted infantry marched deeper into France.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> German planners had counted firmly on Russia needing six slow weeks to gather its vast peasant army along poor railway lines. Instead, surprising <strong>Russian rapid mobilisation</strong> pushed two huge armies across East Prussia’s border inside just ten days. Alarming telegrams describing burning estates spread sharp panic among wealthy Prussian landowners fleeing westwards towards Berlin.</p>\n<p><span class=\"para-ref\">[3.2]</span> Shaken by that eastern threat, German commander Helmuth von Moltke nervously pulled 100,000 experienced troops away from the crucial right wing attacking Paris and rushed them east by train. That rushed split fatally weakened Germany’s main knockout blow just as exhausted infantry marched deeper into France.</p>",
           "plate_tabs": [
             {
               "label": "1914 Front",
@@ -504,7 +504,7 @@
               }
             ],
             "discussion_prompt": "Which single miscalculation did most to wreck Germany’s 1914 Schlieffen Plan: Belgian resistance, Britain’s entry, or rapid Russian mobilisation?",
-            "prose_hash": "f9a192be4e6f"
+            "prose_hash": "902508386b7f"
           },
           "theme_heading": "Race to the Sea & Stalemate",
           "act_title": "Race to the Sea & Stalemate"
@@ -542,7 +542,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did Russian rapid mobilisation disrupt the German plan?",
-          "prose_hash": "f9f3c5b9da"
+          "prose_hash": "0c78e30dcc"
         },
         {
           "stage_num": 4,
@@ -605,7 +605,7 @@
             "desc": "Planners had counted on Russia needing six slow weeks to gather soldiers.",
             "connective": "Weakened and hungry, German forces reached the river Marne.",
             "step": 3,
-            "prose_hash": "f9f3c5b9da"
+            "prose_hash": "0c78e30dcc"
           },
           {
             "stage": 4,
@@ -4441,7 +4441,7 @@
           "heading": "1916–1917: Declining Tsarist Morale",
           "question": "Why did Tsarist morale collapse across soldiers and civilians?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Taking personal command in 1915 tied Tsar Nicholas II directly to every bloody retreat. Leaving Empress Alexandra and the unpopular mystic Rasputin guiding ministers in Petrograd deepened fury across nobles, workers, and starving families alike.</p>\n<p><span class=\"para-ref\">[3.2]</span> With food soaring in price and over 1.7 million dead, <strong>declining Tsarist morale</strong> turned into mass desertion. Tired peasant soldiers wanted land, bread, and peace—not endless slaughter defending a ruler who ignored their suffering.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Taking personal supreme command at the front in 1915 tied Tsar Nicholas II directly to every bloody retreat and supply disaster. Meanwhile, leaving the unpopular Empress Alexandra and the eccentric mystic Rasputin steering ministers back in Petrograd deepened fury across nobles, factory workers, and starving families alike.</p>\n<p><span class=\"para-ref\">[3.2]</span> With bread prices soaring rapidly and more than 1.7 million Russian soldiers already dead, <strong>declining Tsarist morale</strong> gave way to open defiance and mass desertion. Exhausted peasant conscripts demanded land, bread, and peace rather than endless slaughter defending an uncaring ruler who ignored their suffering.</p>",
           "image": "/images/aqa_conflict_ww1/ki_erich_ludendorff.jpg",
           "image_alt": "Portrait of German General Erich Ludendorff in uniform",
           "caption": "General Erich Ludendorff—victorious at Tannenberg and later key architect of Germany’s push to break Russia (Public Domain).",
@@ -4451,7 +4451,7 @@
           "desc": "Heavy losses, soaring food prices, and anger at Tsarist rule crushed morale across Russian trenches and cities.",
           "connective": "In March 1917, bread riots finally overturned three centuries of Romanov rule.",
           "prose_hash": "a7a6d2eff6",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Taking personal command in 1915 tied Tsar Nicholas II directly to every bloody retreat. Leaving Empress Alexandra and the unpopular mystic Rasputin guiding ministers in Petrograd deepened fury across nobles, workers, and starving families alike.</p>\n<p><span class=\"para-ref\">[3.2]</span> With food soaring in price and over 1.7 million dead, <strong>declining Tsarist morale</strong> turned into mass desertion. Tired peasant soldiers wanted land, bread, and peace—not endless slaughter defending a ruler who ignored their suffering.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Taking personal supreme command at the front in 1915 tied Tsar Nicholas II directly to every bloody retreat and supply disaster. Meanwhile, leaving the unpopular Empress Alexandra and the eccentric mystic Rasputin steering ministers back in Petrograd deepened fury across nobles, factory workers, and starving families alike.</p>\n<p><span class=\"para-ref\">[3.2]</span> With bread prices soaring rapidly and more than 1.7 million Russian soldiers already dead, <strong>declining Tsarist morale</strong> gave way to open defiance and mass desertion. Exhausted peasant conscripts demanded land, bread, and peace rather than endless slaughter defending an uncaring ruler who ignored their suffering.</p>",
           "theme_heading": "Declining Tsarist Morale",
           "act_title": "Declining Tsarist Morale"
         },
@@ -4529,7 +4529,7 @@
               }
             ],
             "discussion_prompt": "Was Russia’s 1917 collapse caused more by battlefield disasters or by Tsar Nicholas II’s political failures at home?",
-            "prose_hash": "40430a1567ba"
+            "prose_hash": "547477f28048"
           },
           "theme_heading": "Treaty of Brest-Litovsk & Western Consequences",
           "act_title": "Treaty of Brest-Litovsk & Western Consequences"
@@ -4567,7 +4567,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did Tsarist morale collapse across soldiers and civilians?",
-          "prose_hash": "a7a6d2eff6"
+          "prose_hash": "99f3f1ff22"
         },
         {
           "stage_num": 4,
@@ -4630,7 +4630,7 @@
             "desc": "Taking personal command in 1915 tied Tsar Nicholas II directly to every bloody retreat.",
             "connective": "In March 1917, bread riots finally overturned three centuries of Romanov rule.",
             "step": 3,
-            "prose_hash": "a7a6d2eff6"
+            "prose_hash": "99f3f1ff22"
           },
           {
             "stage": 4,
@@ -7132,7 +7132,7 @@
           "heading": "1915: German U-Boats & Sinking of the Lusitania",
           "question": "How did German U-boats and the Lusitania outrage world opinion?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Stealthy <strong>German U-boats</strong> hunted Allied merchant ships carrying wheat and munitions from North America. In May 1915, submarine U-20 torpedoed the British passenger liner <strong>Lusitania</strong> off Ireland without warning, killing 1,198 civilians—including 128 Americans.</p>\n<p><span class=\"para-ref\">[3.2]</span> Fury erupted straight across the neutral United States. Fearful of dragging America straight into war, Berlin temporarily scaled back U-boat attacks on passenger liners—buying Britain precious shipping breathing space for over a year.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Stealthy <strong>German U-boats</strong> lurked beneath Atlantic shipping lanes, hunting Allied merchant ships hauling wheat, steel, and munitions from North America. In May 1915, submarine U-20 torpedoed the British liner <strong>Lusitania</strong> off Ireland without warning. It sank in eighteen minutes, killing 1,198 civilians, including 128 American travellers.</p>\n<p><span class=\"para-ref\">[3.2]</span> Waves of outrage swept across the neutral United States, threatening to bring fresh American power against Germany immediately. Fearing President Wilson’s entry into the war, Berlin temporarily scaled back U-boat attacks on passenger liners, buying Britain vital shipping breathing space for over a year.</p>",
           "image": "/images/aqa_conflict_ww1/l08_b5_lusitania_warning_1915.jpg",
           "image_alt": "1915 New York newspaper warning notice printed by the Imperial German Embassy right beside Cunard sailings",
           "caption": "German Embassy newspaper warning advising Atlantic travellers of war-zone dangers—published beside Cunard’s Lusitania advert, 1915 (Public Domain).",
@@ -7142,7 +7142,7 @@
           "desc": "Sinking the Lusitania in May 1915 killed 1,198 civilians including 128 Americans, sparking fierce US outrage.",
           "connective": "By early 1917, starvation inside Germany pushed admirals into a final desperate gamble.",
           "prose_hash": "0d3c66bb23",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Stealthy <strong>German U-boats</strong> hunted Allied merchant ships carrying wheat and munitions from North America. In May 1915, submarine U-20 torpedoed the British passenger liner <strong>Lusitania</strong> off Ireland without warning, killing 1,198 civilians—including 128 Americans.</p>\n<p><span class=\"para-ref\">[3.2]</span> Fury erupted straight across the neutral United States. Fearful of dragging America straight into war, Berlin temporarily scaled back U-boat attacks on passenger liners—buying Britain precious shipping breathing space for over a year.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Stealthy <strong>German U-boats</strong> lurked beneath Atlantic shipping lanes, hunting Allied merchant ships hauling wheat, steel, and munitions from North America. In May 1915, submarine U-20 torpedoed the British liner <strong>Lusitania</strong> off Ireland without warning. It sank in eighteen minutes, killing 1,198 civilians, including 128 American travellers.</p>\n<p><span class=\"para-ref\">[3.2]</span> Waves of outrage swept across the neutral United States, threatening to bring fresh American power against Germany immediately. Fearing President Wilson’s entry into the war, Berlin temporarily scaled back U-boat attacks on passenger liners, buying Britain vital shipping breathing space for over a year.</p>",
           "theme_heading": "German U-Boats & Sinking of the Lusitania",
           "act_title": "German U-Boats & Sinking of the Lusitania"
         },
@@ -7154,7 +7154,7 @@
           "heading": "Feb–April 1917: Unrestricted Submarine Warfare",
           "question": "Why did Germany restart unrestricted submarine warfare in February 1917?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Desperate to knock Britain out through hunger before American armies could arrive, Germany declared <strong>unrestricted warfare</strong> in February 1917—sinking every Allied or neutral ship around Britain without warning.</p>\n<p><span class=\"para-ref\">[4.2]</span> By April, U-boats sank over 860,000 tons of vital shipping in one single month, leaving Britain barely six weeks of grain supplies left in store. Starvation looked terrifyingly close unless the Royal Navy found an answer fast.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Desperate to knock Britain out through starvation before fresh American armies could cross the Atlantic, German commanders declared <strong>unrestricted warfare</strong> in February 1917. Submarine crews received strict orders to sink every Allied or neutral merchant vessel approaching British waters instantly without surfacing to issue a warning.</p>\n<p><span class=\"para-ref\">[4.2]</span> The gamble struck with terrifying speed. By April 1917, German U-boats sank more than 860,000 tons of vital food and cargo in one single month, leaving Britain holding barely six weeks of wheat flour in store. National starvation loomed dangerously close unless the Royal Navy discovered an answer fast.</p>",
           "image": "/images/aqa_conflict_ww1/l08_src_d_uboat_convoy_1917.jpg",
           "image_alt": "Contemporary cutaway magazine illustration of a German U-boat commander viewing a merchant ship through a periscope",
           "caption": "Contemporary cutaway illustration depicting a U-boat submarine commander targeting surface shipping through a periscope (Public Domain).",
@@ -7164,7 +7164,7 @@
           "desc": "Unrestricted U-boat warfare sank massive shipping in early 1917, threatening Britain with severe food shortages.",
           "connective": "Sailing merchant ships together under armed escort transformed the battle overnight.",
           "prose_hash": "2b0b3ff425",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Desperate to knock Britain out through hunger before American armies could arrive, Germany declared <strong>unrestricted warfare</strong> in February 1917—sinking every Allied or neutral ship around Britain without warning.</p>\n<p><span class=\"para-ref\">[4.2]</span> By April, U-boats sank over 860,000 tons of vital shipping in one single month, leaving Britain barely six weeks of grain supplies left in store. Starvation looked terrifyingly close unless the Royal Navy found an answer fast.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Desperate to knock Britain out through starvation before fresh American armies could cross the Atlantic, German commanders declared <strong>unrestricted warfare</strong> in February 1917. Submarine crews received strict orders to sink every Allied or neutral merchant vessel approaching British waters instantly without surfacing to issue a warning.</p>\n<p><span class=\"para-ref\">[4.2]</span> The gamble struck with terrifying speed. By April 1917, German U-boats sank more than 860,000 tons of vital food and cargo in one single month, leaving Britain holding barely six weeks of wheat flour in store. National starvation loomed dangerously close unless the Royal Navy discovered an answer fast.</p>",
           "theme_heading": "Unrestricted Submarine Warfare",
           "act_title": "Unrestricted Submarine Warfare"
         },
@@ -7220,7 +7220,7 @@
             ],
             "outcome": "Maintaining the silent blockade and adopting guarded convoys mattered far more than tactical ship losses at Jutland.",
             "discussion_prompt": "Why did Germany’s February 1917 return to unrestricted submarine warfare prove to be a strategic disaster for Berlin?",
-            "prose_hash": "b52dbf7fc9b4"
+            "prose_hash": "43524851e41d"
           },
           "theme_heading": "The Allied Convoy System",
           "act_title": "The Allied Convoy System"
@@ -7258,7 +7258,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How did German U-boats and the Lusitania outrage world opinion?",
-          "prose_hash": "0d3c66bb23"
+          "prose_hash": "1992c2113a"
         },
         {
           "stage_num": 4,
@@ -7269,7 +7269,7 @@
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "Why did Germany restart unrestricted submarine warfare in February 1917?",
-          "prose_hash": "2b0b3ff425"
+          "prose_hash": "34dd6b6809"
         },
         {
           "stage_num": 5,
@@ -7321,7 +7321,7 @@
             "desc": "Stealthy German U-boats hunted Allied merchant ships carrying wheat and munitions from North America.",
             "connective": "By early 1917, starvation inside Germany pushed admirals into a final desperate gamble.",
             "step": 3,
-            "prose_hash": "0d3c66bb23"
+            "prose_hash": "1992c2113a"
           },
           {
             "stage": 4,
@@ -7333,7 +7333,7 @@
             "desc": "Desperate to knock Britain out through hunger before American armies could arrive, Germany declared unrestricted warfare in February 1917—sinking every Allied or neutral ship around.",
             "connective": "Sailing merchant ships together under armed escort transformed the battle overnight.",
             "step": 4,
-            "prose_hash": "2b0b3ff425"
+            "prose_hash": "34dd6b6809"
           },
           {
             "stage": 5,
@@ -11135,7 +11135,7 @@
           "heading": "1914–1918: Censoring Battlefield Casualties",
           "question": "How did governments censor battlefield casualties and bad news?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Controlling truth mattered just as much as inspiring pride. Under DORA, war offices practised strict <strong>censoring of battlefield casualties</strong>, delaying terrible loss lists, blurring photographs of corpses, and checking every letter mailed home by soldiers.</p>\n<p><span class=\"para-ref\">[2.2]</span> Officers blacked out place names, weapon faults, and complaints inside envelopes. Yet truthful whispers still leaked through returning wounded veterans and mourners wearing black ribbons on quiet hometown streets.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Controlling public truth mattered just as much to wartime ministers as inspiring patriotic pride. Under emergency laws like Britain’s Defence of the Realm Act, war offices enforced strict <strong>censoring of battlefield casualties</strong>. Officials delayed staggering loss lists, blurred grim photographs of corpses and ruined trenches, and hired teams to read every letter posted home by serving soldiers.</p>\n<p><span class=\"para-ref\">[2.2]</span> Junior officers blacked out precise place names, weapon faults, and sharp complaints inside brown envelopes using thick ink. Even so, painful truth still leaked steadily through returning wounded veterans and mourners wearing black ribbons on quiet hometown streets.</p>",
           "image": "/images/aqa_conflict_ww1/ki_siegfried_sassoon.jpg",
           "image_alt": "Portrait painting of British war poet and officer Siegfried Sassoon",
           "caption": "Officer and poet Siegfried Sassoon—decorated for bravery yet publicly protested the war’s prolonged slaughter in 1917 (Public Domain).",
@@ -11145,7 +11145,7 @@
           "desc": "Officials censored battlefield casualties, checked soldiers’ letters, and hid failures to protect fragile civilian morale.",
           "connective": "At home, fierce social pressure enforced loyalty far beyond official laws.",
           "prose_hash": "be39b1ea7f",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Controlling truth mattered just as much as inspiring pride. Under DORA, war offices practised strict <strong>censoring of battlefield casualties</strong>, delaying terrible loss lists, blurring photographs of corpses, and checking every letter mailed home by soldiers.</p>\n<p><span class=\"para-ref\">[2.2]</span> Officers blacked out place names, weapon faults, and complaints inside envelopes. Yet truthful whispers still leaked through returning wounded veterans and mourners wearing black ribbons on quiet hometown streets.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Controlling public truth mattered just as much to wartime ministers as inspiring patriotic pride. Under emergency laws like Britain’s Defence of the Realm Act, war offices enforced strict <strong>censoring of battlefield casualties</strong>. Officials delayed staggering loss lists, blurred grim photographs of corpses and ruined trenches, and hired teams to read every letter posted home by serving soldiers.</p>\n<p><span class=\"para-ref\">[2.2]</span> Junior officers blacked out precise place names, weapon faults, and sharp complaints inside brown envelopes using thick ink. Even so, painful truth still leaked steadily through returning wounded veterans and mourners wearing black ribbons on quiet hometown streets.</p>",
           "theme_heading": "Censoring Battlefield Casualties",
           "act_title": "Censoring Battlefield Casualties"
         },
@@ -11240,7 +11240,7 @@
               }
             ],
             "discussion_prompt": "Was government censorship or neighbourhood social pressure more powerful in silencing criticism of the war inside Britain?",
-            "prose_hash": "0da8abac5ed5"
+            "prose_hash": "418a66c464bb"
           },
           "theme_heading": "Prison & Resistance to Military Service",
           "act_title": "Prison & Resistance to Military Service"
@@ -11267,7 +11267,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did governments censor battlefield casualties and bad news?",
-          "prose_hash": "6c4330dc9d"
+          "prose_hash": "5bb0705f4d"
         },
         {
           "stage_num": 3,
@@ -11329,7 +11329,7 @@
             "desc": "Controlling truth mattered just as much as inspiring pride.",
             "connective": "At home, fierce social pressure enforced loyalty far beyond official laws.",
             "step": 2,
-            "prose_hash": "6c4330dc9d"
+            "prose_hash": "5bb0705f4d"
           },
           {
             "stage": 3,
@@ -12461,7 +12461,7 @@
           "heading": "Feb–March 1917: Unrestricted U-Boat Warfare Returns",
           "question": "How did unrestricted U-boat warfare force Wilson’s hand?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Germany broke its promise to protect passenger ships on 1 February 1917, restarting <strong>unrestricted U-boat warfare</strong> around Britain. Berlin knew this risked US war entry yet gambled Britain would starve inside six months.</p>\n<p><span class=\"para-ref\">[2.2]</span> Within weeks, U-boats sank several American merchant vessels without warning, drowning US sailors and destroying trade cargoes. Wilson broke off diplomatic ties instantly, calling unrestricted sinkings a reckless war against peaceful nations everywhere.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Germany broke its pledge to spare neutral passenger vessels on 1 February 1917, restarting <strong>unrestricted U-boat warfare</strong> across the seas surrounding Britain. German admirals fully realised this reckless step risked provoking American war entry, yet gambled fiercely that submarines would starve Britain into surrender inside six months before US troops arrived.</p>\n<p><span class=\"para-ref\">[2.2]</span> Within weeks, torpedoes sank several American merchant ships without warning, drowning neutral US sailors and destroying valuable trade cargoes. President Woodrow Wilson immediately broke off diplomatic ties with Berlin, condemning unrestricted sinkings as a brutal assault on peaceful nations everywhere.</p>",
           "image": "/images/aqa_conflict_ww1/l08_b5_lusitania_warning_1915.jpg",
           "image_alt": "Newspaper notice warning Atlantic travellers published beside Cunard sailing schedule",
           "caption": "Germany’s Atlantic war-zone warnings had already inflamed US public anger since the 1915 Lusitania tragedy (Public Domain).",
@@ -12471,7 +12471,7 @@
           "desc": "Restarting unrestricted U-boat warfare in February 1917 sank US ships without warning, shattering Wilson’s neutrality.",
           "connective": "One secret telegram decoded in London then exploded across American front pages.",
           "prose_hash": "08ea30bd14",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Germany broke its promise to protect passenger ships on 1 February 1917, restarting <strong>unrestricted U-boat warfare</strong> around Britain. Berlin knew this risked US war entry yet gambled Britain would starve inside six months.</p>\n<p><span class=\"para-ref\">[2.2]</span> Within weeks, U-boats sank several American merchant vessels without warning, drowning US sailors and destroying trade cargoes. Wilson broke off diplomatic ties instantly, calling unrestricted sinkings a reckless war against peaceful nations everywhere.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Germany broke its pledge to spare neutral passenger vessels on 1 February 1917, restarting <strong>unrestricted U-boat warfare</strong> across the seas surrounding Britain. German admirals fully realised this reckless step risked provoking American war entry, yet gambled fiercely that submarines would starve Britain into surrender inside six months before US troops arrived.</p>\n<p><span class=\"para-ref\">[2.2]</span> Within weeks, torpedoes sank several American merchant ships without warning, drowning neutral US sailors and destroying valuable trade cargoes. President Woodrow Wilson immediately broke off diplomatic ties with Berlin, condemning unrestricted sinkings as a brutal assault on peaceful nations everywhere.</p>",
           "theme_heading": "Unrestricted U-Boat Warfare Returns",
           "act_title": "Unrestricted U-Boat Warfare Returns"
         },
@@ -12557,7 +12557,7 @@
           "heading": "1917–1918: Fresh American Troops & Allied Morale",
           "question": "How did fresh American troops revive Allied morale in 1918?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Mobilising quickly, America shipped over two million <strong>fresh American troops</strong> (“Doughboys”) across the Atlantic by autumn 1918—arriving at 250,000 soldiers each month, healthy, well-fed, and eager to fight.</p>\n<p><span class=\"para-ref\">[5.2]</span> Coming straight after Russia’s exit and French mutinies, US arrival delivered a decisive <strong>boost to Allied morale</strong> while crushing German hope of winning a war of attrition. Even exhausted Berlin generals knew Germany could never outlast America’s endless reserves.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Mobilising factories and troopships at remarkable speed, the United States shipped over two million <strong>fresh American troops</strong>, nicknamed “Doughboys”, across the Atlantic by autumn 1918. Arriving at roughly 250,000 soldiers every month, these young recruits entered France healthy, thoroughly equipped, and eager to fight on the Western Front.</p>\n<p><span class=\"para-ref\">[5.2]</span> Coming after Russia’s collapse and the 1917 French mutinies, American arrival delivered a decisive <strong>boost to Allied morale</strong>. It crushed German hopes of winning a long war of attrition. Even exhausted Berlin generals realised Germany could never outlast America’s enormous industrial and human reserves.</p>",
           "image": "/images/aqa_conflict_ww1/ki_david_lloyd_george.jpg",
           "image_alt": "Portrait photograph of British Prime Minister David Lloyd George",
           "caption": "British Prime Minister David Lloyd George—who welcomed American troops, loans, and ships as decisive reinforcement (Public Domain).",
@@ -12567,7 +12567,7 @@
           "desc": "Two million fresh American troops boosted shattered Allied morale and convinced Germany attrition was unwinnable.",
           "connective": "Realising time was running out fast, Ludendorff gambled everything in spring 1918.",
           "prose_hash": "82ecddf8c3",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Mobilising quickly, America shipped over two million <strong>fresh American troops</strong> (“Doughboys”) across the Atlantic by autumn 1918—arriving at 250,000 soldiers each month, healthy, well-fed, and eager to fight.</p>\n<p><span class=\"para-ref\">[5.2]</span> Coming straight after Russia’s exit and French mutinies, US arrival delivered a decisive <strong>boost to Allied morale</strong> while crushing German hope of winning a war of attrition. Even exhausted Berlin generals knew Germany could never outlast America’s endless reserves.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Mobilising factories and troopships at remarkable speed, the United States shipped over two million <strong>fresh American troops</strong>, nicknamed “Doughboys”, across the Atlantic by autumn 1918. Arriving at roughly 250,000 soldiers every month, these young recruits entered France healthy, thoroughly equipped, and eager to fight on the Western Front.</p>\n<p><span class=\"para-ref\">[5.2]</span> Coming after Russia’s collapse and the 1917 French mutinies, American arrival delivered a decisive <strong>boost to Allied morale</strong>. It crushed German hopes of winning a long war of attrition. Even exhausted Berlin generals realised Germany could never outlast America’s enormous industrial and human reserves.</p>",
           "theme_heading": "Fresh American Troops & Allied Morale",
           "act_title": "Fresh American Troops & Allied Morale"
         }
@@ -12593,7 +12593,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did unrestricted U-boat warfare force Wilson’s hand?",
-          "prose_hash": "08ea30bd14"
+          "prose_hash": "a4c2bea6ed"
         },
         {
           "stage_num": 3,
@@ -12626,7 +12626,7 @@
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "How did fresh American troops revive Allied morale in 1918?",
-          "prose_hash": "82ecddf8c3"
+          "prose_hash": "f351cd7629"
         }
       ],
       "causal_domino_spine": {
@@ -12655,7 +12655,7 @@
             "desc": "Germany broke its promise to protect passenger ships on 1 February 1917, restarting unrestricted U-boat warfare around Britain.",
             "connective": "One secret telegram decoded in London then exploded across American front pages.",
             "step": 2,
-            "prose_hash": "08ea30bd14"
+            "prose_hash": "a4c2bea6ed"
           },
           {
             "stage": 3,
@@ -12691,7 +12691,7 @@
             "desc": "Mobilising quickly, America shipped over two million fresh American troops (“Doughboys”) across the Atlantic by autumn 1918—arriving at 250,000 soldiers each month, healthy,.",
             "connective": "Realising time was running out fast, Ludendorff gambled everything in spring 1918.",
             "step": 5,
-            "prose_hash": "82ecddf8c3"
+            "prose_hash": "f351cd7629"
           }
         ]
       },
@@ -13797,7 +13797,7 @@
           "heading": "March–June 1918: Early Breakthroughs & Overstretched Bulges",
           "question": "How far did Germany’s early breakthroughs advance?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Allied armies reeled backwards as stormtroopers drove <strong>early breakthroughs</strong> up to forty miles deep. They reclaimed shattered Somme ground and shelled Paris with giant long-range guns.</p>\n<p><span class=\"para-ref\">[2.2]</span> Yet fast advances carved huge curved bulges across ruined farmland with no good roads or rail lines. German infantry marched far ahead of heavy artillery, clean water, and food wagons, repeating the same fatal weakness that wrecked 1914’s Schlieffen Plan.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Surprised Allied armies reeled backwards in spring 1918 as elite German stormtroopers punched <strong>early breakthroughs</strong> up to forty miles deep across France. Advancing divisions reclaimed the shattered Somme battlefield of 1916 and even shelled Paris from afar using giant long-range railway guns, triggering brief alarm across London and Paris.</p>\n<p><span class=\"para-ref\">[2.2]</span> Yet those rapid thrusts carved vast curved bulges across ruined farmland stripped of usable roads and railway lines. German infantry marched far ahead of heavy artillery, clean drinking water, and food wagons, repeating the exact supply failure that had wrecked 1914’s Schlieffen Plan.</p>",
           "image": "/images/aqa_conflict_ww1/l10_b2_operation_michael_1918.jpg",
           "image_alt": "English battlefield map showing Arras, Amiens, Albert, and Noyon during Operation Michael, spring 1918",
           "caption": "Map of Operation Michael showing the deep German push across Albert and Noyon threatening rail hub Amiens, 1918 (Public Domain).",
@@ -13807,7 +13807,7 @@
           "desc": "Operation Michael gained forty miles yet stretched German troops across devastated ground far ahead of supplies.",
           "connective": "Shortages and fresh US divisions quickly slammed the door shut.",
           "prose_hash": "858e5c52bd",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Allied armies reeled backwards as stormtroopers drove <strong>early breakthroughs</strong> up to forty miles deep. They reclaimed shattered Somme ground and shelled Paris with giant long-range guns.</p>\n<p><span class=\"para-ref\">[2.2]</span> Yet fast advances carved huge curved bulges across ruined farmland with no good roads or rail lines. German infantry marched far ahead of heavy artillery, clean water, and food wagons, repeating the same fatal weakness that wrecked 1914’s Schlieffen Plan.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Surprised Allied armies reeled backwards in spring 1918 as elite German stormtroopers punched <strong>early breakthroughs</strong> up to forty miles deep across France. Advancing divisions reclaimed the shattered Somme battlefield of 1916 and even shelled Paris from afar using giant long-range railway guns, triggering brief alarm across London and Paris.</p>\n<p><span class=\"para-ref\">[2.2]</span> Yet those rapid thrusts carved vast curved bulges across ruined farmland stripped of usable roads and railway lines. German infantry marched far ahead of heavy artillery, clean drinking water, and food wagons, repeating the exact supply failure that had wrecked 1914’s Schlieffen Plan.</p>",
           "theme_heading": "Early Breakthroughs & Overstretched Bulges",
           "act_title": "Early Breakthroughs & Overstretched Bulges"
         },
@@ -13907,7 +13907,7 @@
             ],
             "outcome": "Germany’s last gamble repeated 1914’s overstretch, letting Allied tanks, aircraft, and artillery break German resistance by autumn 1918.",
             "discussion_prompt": "Did Allied combined-arms tactics or Germany’s own supply exhaustion do more to swing the war in 1918?",
-            "prose_hash": "5541a0dbcbf1"
+            "prose_hash": "288575b750cd"
           },
           "theme_heading": "Breaching the Hindenburg Line",
           "act_title": "Breaching the Hindenburg Line"
@@ -13934,7 +13934,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How far did Germany’s early breakthroughs advance?",
-          "prose_hash": "858e5c52bd"
+          "prose_hash": "4384c28e6a"
         },
         {
           "stage_num": 3,
@@ -13996,7 +13996,7 @@
             "desc": "Allied armies reeled backwards as stormtroopers drove early breakthroughs up to forty miles deep.",
             "connective": "Shortages and fresh US divisions quickly slammed the door shut.",
             "step": 2,
-            "prose_hash": "858e5c52bd"
+            "prose_hash": "4384c28e6a"
           },
           {
             "stage": 3,
@@ -15160,7 +15160,7 @@
           "heading": "9 November 1918: Abdication of Kaiser Wilhelm II",
           "question": "Why did Kaiser Wilhelm II abdicate on 9 November 1918?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> With revolution paralysing Berlin and army generals admitting troops would no longer obey him, the <strong>abdication of Kaiser Wilhelm II</strong> was announced on 9 November 1918. He fled quietly across the border into exile in the neutral Netherlands.</p>\n<p><span class=\"para-ref\">[3.2]</span> That same afternoon, Social Democrat leader Philipp Scheidemann leaned from a Reichstag window proclaiming Germany a republic before cheering crowds. Fragile civilian ministers now faced the grim task of signing surrender.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Revolution paralysed Berlin, and army generals admitted regiments would no longer obey orders. As a result, the <strong>abdication of Kaiser Wilhelm II</strong> was announced on 9 November 1918. Stripped of support, the last German Emperor slipped quietly across the border into lifelong exile in the neutral Netherlands.</p>\n<p><span class=\"para-ref\">[3.2]</span> That very same afternoon, Social Democrat leader Philipp Scheidemann leaned from a Reichstag window to proclaim a democratic German republic before cheering crowds. Fragile new civilian ministers now inherited a starving, defeated nation and the grim task of signing the Armistice.</p>",
           "image": "/images/aqa_conflict_ww1/l12_b3_scheidemann_republic_1918.jpg",
           "image_alt": "Vast crowds gathered outside the Reichstag building in Berlin on 9 November 1918",
           "caption": "Vast crowds assembling before Berlin’s Reichstag on 9 November 1918 as Germany proclaimed a new republic (Public Domain).",
@@ -15170,7 +15170,7 @@
           "desc": "Losing army and public loyalty, Kaiser Wilhelm II abdicated on 9 November 1918 as Berlin proclaimed a republic.",
           "connective": "Two days later, German delegates climbed aboard a silent train carriage in France.",
           "prose_hash": "5dedc17649",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> With revolution paralysing Berlin and army generals admitting troops would no longer obey him, the <strong>abdication of Kaiser Wilhelm II</strong> was announced on 9 November 1918. He fled quietly across the border into exile in the neutral Netherlands.</p>\n<p><span class=\"para-ref\">[3.2]</span> That same afternoon, Social Democrat leader Philipp Scheidemann leaned from a Reichstag window proclaiming Germany a republic before cheering crowds. Fragile civilian ministers now faced the grim task of signing surrender.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Revolution paralysed Berlin, and army generals admitted regiments would no longer obey orders. As a result, the <strong>abdication of Kaiser Wilhelm II</strong> was announced on 9 November 1918. Stripped of support, the last German Emperor slipped quietly across the border into lifelong exile in the neutral Netherlands.</p>\n<p><span class=\"para-ref\">[3.2]</span> That very same afternoon, Social Democrat leader Philipp Scheidemann leaned from a Reichstag window to proclaim a democratic German republic before cheering crowds. Fragile new civilian ministers now inherited a starving, defeated nation and the grim task of signing the Armistice.</p>",
           "theme_heading": "Abdication of Kaiser Wilhelm II",
           "act_title": "Abdication of Kaiser Wilhelm II"
         },
@@ -15238,7 +15238,7 @@
               }
             ],
             "discussion_prompt": "Why did civilian ministers signing the Armistice while German armies still stood on foreign soil prove so dangerous later?",
-            "prose_hash": "df3b7fa6ce76"
+            "prose_hash": "d430e09656d5"
           },
           "plate_tabs": [
             {
@@ -15290,7 +15290,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did Kaiser Wilhelm II abdicate on 9 November 1918?",
-          "prose_hash": "5dedc17649"
+          "prose_hash": "e744a2d6ad"
         },
         {
           "stage_num": 4,
@@ -15353,7 +15353,7 @@
             "desc": "With revolution paralysing Berlin and army generals admitting troops would no longer obey him, the abdication of Kaiser Wilhelm II was announced on 9 November 1918.",
             "connective": "Two days later, German delegates climbed aboard a silent train carriage in France.",
             "step": 3,
-            "prose_hash": "5dedc17649"
+            "prose_hash": "e744a2d6ad"
           },
           {
             "stage": 4,

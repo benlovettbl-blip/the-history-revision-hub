@@ -4944,8 +4944,8 @@
           "question": "Why did the Berlin Airlift prove a propaganda disaster for Stalin?",
           "questionHeading": "Why did the Berlin Airlift prove a propaganda disaster for Stalin?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Why did Stalin back down after 324 days? Written 1945 agreements guaranteed three twenty-mile air corridors during the Berlin Airlift. Shooting down unarmed cargo aircraft carrying flour and children’s medicine would have made the USSR look like an aggressor starting nuclear war. Worse still for Moscow, Truman moved nuclear-capable B-29 bombers to Britain in July 1948.</p>\n<p><span class=\"para-ref\">[3.2]</span> Meanwhile, ordinary West Berliners endured bitter winter cold and four-hour electricity rations rather than surrender to Soviet ration cards. Allied pilots like Lieutenant Gail Halvorsen, who dropped tiny handkerchief parachutes loaded with chocolate to cheering children, won global admiration—while Stalin’s image suffered a humiliating blow.</p>",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Why did Stalin back down after 324 days? Written 1945 agreements guaranteed three twenty-mile air corridors during the Berlin Airlift. Shooting down unarmed cargo aircraft carrying flour and children’s medicine would have made the USSR look like an aggressor starting nuclear war. Worse still for Moscow, Truman moved nuclear-capable B-29 bombers to Britain in July 1948.</p>\n<p><span class=\"para-ref\">[3.2]</span> Meanwhile, ordinary West Berliners endured bitter winter cold and four-hour electricity rations rather than surrender to Soviet ration cards. Allied pilots like Lieutenant Gail Halvorsen, who dropped tiny handkerchief parachutes loaded with chocolate to cheering children, won global admiration—while Stalin’s image suffered a humiliating blow.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Stalin backed down after 324 days because escalating violence risked global condemnation and nuclear war. Written 1945 agreements guaranteed three twenty-mile air corridors during the Berlin Airlift. Shooting down unarmed cargo aircraft carrying flour and children’s medicine would have cast the USSR as an aggressor sparking open conflict. Worse still for Moscow, President Truman moved nuclear-capable B-29 bombers to Britain in July 1948.</p>\n<p><span class=\"para-ref\">[3.2]</span> Meanwhile, ordinary West Berliners endured bitter winter cold and four-hour electricity rations rather than surrender to Soviet ration cards. Allied pilots like Lieutenant Gail Halvorsen, dropping tiny handkerchief parachutes loaded with chocolate to cheering children, won global admiration, while Stalin’s image suffered a humiliating defeat.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Stalin backed down after 324 days because escalating violence risked global condemnation and nuclear war. Written 1945 agreements guaranteed three twenty-mile air corridors during the Berlin Airlift. Shooting down unarmed cargo aircraft carrying flour and children’s medicine would have cast the USSR as an aggressor sparking open conflict. Worse still for Moscow, President Truman moved nuclear-capable B-29 bombers to Britain in July 1948.</p>\n<p><span class=\"para-ref\">[3.2]</span> Meanwhile, ordinary West Berliners endured bitter winter cold and four-hour electricity rations rather than surrender to Soviet ration cards. Allied pilots like Lieutenant Gail Halvorsen, dropping tiny handkerchief parachutes loaded with chocolate to cheering children, won global admiration, while Stalin’s image suffered a humiliating defeat.</p>",
           "level_4": "Because legal air corridors protected Allied flights and Truman stationed nuclear-capable B-29 bombers in Britain, Stalin dared not shoot planes down—leaving the world cheering Allied pilots rescuing West Berliners.",
           "prose_hash": "605b2001b0",
           "concept_widget": {
@@ -4976,7 +4976,7 @@
             "eyebrow": "Why Stalin Backed Down",
             "title": "Four Reasons the Berlin Airlift Defeated the Blockade",
             "placement": "stage",
-            "prose_hash": "605b2001b09f"
+            "prose_hash": "c0d778716e5d"
           },
           "pair_bridge": "Candy Bomber morale vs Mayor Reuter defiance",
           "theme_heading": "Why Stalin Could Not Break the Airlift",
@@ -5071,7 +5071,7 @@
           "trigger": "Air supply shifted the burden of starting World War Three onto Stalin.",
           "desc": "air corridors • B-29 bombers • West Berlin morale • nuclear deterrence",
           "connective": "Turned West Berlin into a world symbol of Western courage and Soviet failure.",
-          "prose_hash": "605b2001b0",
+          "prose_hash": "c0d778716e",
           "heading": "Why did the Berlin Airlift prove a propaganda disaster for Stalin?"
         },
         {
@@ -5148,7 +5148,7 @@
             "desc": "air corridors • B-29 bombers • West Berlin morale • nuclear deterrence",
             "connective": "Turned West Berlin into a world symbol of Western courage and Soviet failure.",
             "question": "Why did the Berlin Airlift prove a propaganda disaster for Stalin?",
-            "prose_hash": "605b2001b0"
+            "prose_hash": "c0d778716e"
           },
           {
             "step": 4,
