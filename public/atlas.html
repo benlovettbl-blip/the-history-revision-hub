@@ -6,43 +6,106 @@
   <title>HistoryStep · Free Full-Colour Interactive GCSE Historical Atlas</title>
   <meta name="description" content="Free zoomable full-colour GCSE historical maps from HistoryStep: Crime &amp; Punishment, Conflict in the Middle East, Cold War, Early Elizabethan England, Battle of Hastings (1066) and Spanish Armada (1588). Zero logins, zero ads.">
   <link rel="canonical" href="https://historystep.co.uk/atlas.html">
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#0f172a">
   <meta property="og:title" content="HistoryStep · Full-Colour Interactive GCSE Historical Atlas">
   <meta property="og:description" content="Pinch-to-zoom full-colour revision maps matched directly to HistoryStep GCSE revision books.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://historystep.co.uk/atlas.html">
+  <link rel="stylesheet" href="/fonts/editorial-fonts.css">
   <style>
     :root {
-      --bg: #f6f4ef;
+      --bg: #f4f1ea;
       --paper: #ffffff;
+      --mat: #ebe6dc;
       --ink: #111827;
-      --muted: #4b5563;
-      --border: #d6d3d1;
-      --accent: #0f172a;
+      --ink-soft: #1f2937;
+      --muted: #475569;
+      --border: #dcd6ca;
+      --border-strong: #c8c0b0;
+      --navy: #0f172a;
+      --navy-deep: #172554;
       --gold: #b45309;
+      --gold-bright: #d97706;
       --gold-soft: #fef3c7;
+      --gold-tint: #fdf9ef;
+      --gold-border: #f1dfba;
+      --shadow-card: 0 4px 20px rgba(15, 23, 42, 0.06);
+      --shadow-map: 0 2px 10px rgba(15, 23, 42, 0.09);
+      --radius-card: 14px;
+      --radius-btn: 9px;
+      --font-serif: 'Playfair Display', 'Lora', Georgia, 'Times New Roman', serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
     }
-    * { box-sizing: border-box; }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
     html, body {
       margin: 0;
       padding: 0;
       background: var(--bg);
       color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      font-family: var(--font-body);
       min-height: 100%;
+      line-height: 1.5;
+      hyphens: none;
     }
+
+    body {
+      padding-bottom: max(20px, env(safe-area-inset-bottom, 0px));
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    /* Icon helper */
+    .ico {
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+      display: block;
+    }
+    .ico-sm {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    /* Focus rings */
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2.5px solid var(--gold-bright);
+      outline-offset: 2px;
+    }
+
+    /* ── Single-row compact sticky header ── */
     .topbar {
       position: sticky;
       top: 0;
-      z-index: 20;
-      background: var(--accent);
+      z-index: 30;
+      background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 100%);
       color: #ffffff;
-      border-bottom: 3px solid #d97706;
-      padding: 10px 14px;
+      border-bottom: 2.5px solid var(--gold-bright);
+      padding: max(8px, env(safe-area-inset-top, 0px)) max(12px, env(safe-area-inset-right, 0px)) 8px max(12px, env(safe-area-inset-left, 0px));
+    }
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
+      min-height: 36px;
     }
     .brand {
       display: inline-flex;
@@ -50,10 +113,11 @@
       gap: 8px;
       color: #ffffff;
       text-decoration: none;
-      font-weight: 800;
-      font-size: 0.96rem;
-      letter-spacing: 0.2px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      letter-spacing: -0.01em;
       white-space: nowrap;
+      min-width: 0;
     }
     .brand-mark {
       display: inline-flex;
@@ -61,244 +125,809 @@
       justify-content: center;
       width: 28px;
       height: 28px;
-      border-radius: 6px;
-      background: #d97706;
-      color: #0f172a;
-      font-family: Georgia, serif;
-      font-weight: 900;
-      font-size: 0.92rem;
+      border-radius: 7px;
+      background: linear-gradient(145deg, #f59e0b 0%, #d97706 100%);
+      color: var(--navy);
+      font-family: var(--font-serif);
+      font-weight: 800;
+      font-size: 0.88rem;
+      flex-shrink: 0;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
     }
-    .badge {
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.5px;
-      text-transform: uppercase;
-      background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      border-radius: 999px;
-      padding: 4px 10px;
-      color: #fef3c7;
+    .brand-name {
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+    .brand-sep {
+      color: rgba(255, 255, 255, 0.38);
+      font-weight: 400;
+    }
+    .brand-sub {
+      color: #fde68a;
+      font-weight: 600;
+      font-size: 0.86rem;
+    }
+    .brand-sub-short {
+      display: none;
     }
     .hub-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
       color: #fef3c7;
       text-decoration: none;
       font-size: 0.8rem;
       font-weight: 700;
-      border: 1px solid rgba(254, 243, 199, 0.45);
-      border-radius: 6px;
-      padding: 6px 10px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(254, 243, 199, 0.36);
+      border-radius: 999px;
+      padding: 0 12px;
+      min-height: 36px;
       white-space: nowrap;
+      flex-shrink: 0;
+      transition: background 0.15s ease, border-color 0.15s ease;
     }
-    .hub-link:hover, .hub-link:focus-visible {
-      background: rgba(255, 255, 255, 0.14);
+    .hub-link:hover {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: rgba(254, 243, 199, 0.6);
     }
+    .hub-label-long {
+      display: none;
+    }
+
+    /* ── Main container ── */
     .shell {
       max-width: 1180px;
       margin: 0 auto;
-      padding: 12px 12px 28px;
+      padding: 10px 10px 20px;
     }
+
+    /* ── Unit switcher pills ── */
     .unit-strip {
       display: flex;
       gap: 6px;
       overflow-x: auto;
-      padding-bottom: 6px;
+      padding: 2px 2px 8px;
       -webkit-overflow-scrolling: touch;
-      scrollbar-width: thin;
+      scrollbar-width: none;
+      scroll-snap-type: x proximity;
+    }
+    .unit-strip::-webkit-scrollbar {
+      display: none;
     }
     .unit-tab {
       flex: 0 0 auto;
+      scroll-snap-align: center;
       background: var(--paper);
       border: 1px solid var(--border);
       color: var(--muted);
-      border-radius: 8px;
-      padding: 8px 12px;
+      border-radius: 999px;
+      padding: 0 14px;
+      font-family: inherit;
       font-size: 0.8rem;
-      font-weight: 700;
+      font-weight: 600;
       cursor: pointer;
-      min-height: 40px;
+      min-height: 36px;
+      white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .unit-tab:hover {
+      border-color: var(--border-strong);
+      color: var(--ink);
     }
     .unit-tab.active {
-      background: var(--accent);
+      background: var(--navy);
       color: #ffffff;
-      border-color: var(--accent);
+      border-color: var(--navy);
+      font-weight: 700;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.18);
     }
+
+    /* ── Hero Map Folio Card ── */
     .map-card {
-      margin-top: 8px;
       background: var(--paper);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
       overflow: hidden;
     }
+
     .map-head {
-      padding: 12px 14px 10px;
-      border-bottom: 1px solid #e7e5e4;
+      padding: 14px 16px 10px;
+      border-bottom: 1px solid #ede8de;
+    }
+    .map-meta-row {
       display: flex;
-      align-items: flex-start;
+      align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 4px;
     }
     .map-eyebrow {
-      font-size: 0.69rem;
+      font-size: 0.68rem;
       font-weight: 800;
-      letter-spacing: 0.8px;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
       color: var(--gold);
-      margin-bottom: 2px;
+      min-width: 0;
+    }
+    .map-counter {
+      flex-shrink: 0;
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--navy-deep);
+      background: #eef2f6;
+      border: 1px solid #d5dce6;
+      border-radius: 999px;
+      padding: 2px 9px;
+      white-space: nowrap;
     }
     h1 {
       margin: 0;
-      font-family: Georgia, serif;
-      font-size: 1.24rem;
-      line-height: 1.25;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: clamp(1.14rem, 0.96rem + 0.9vw, 1.52rem);
+      line-height: 1.24;
       color: var(--ink);
+      letter-spacing: -0.01em;
     }
     .map-sub {
-      margin: 4px 0 0;
+      margin: 6px 0 0;
       font-size: 0.85rem;
-      line-height: 1.4;
+      line-height: 1.48;
       color: var(--muted);
-      max-width: 72ch;
+      max-width: 78ch;
     }
-    .controls {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-shrink: 0;
-    }
-    .ctrl-btn {
-      min-width: 44px;
-      min-height: 44px;
-      padding: 0 11px;
-      border-radius: 8px;
-      border: 1px solid #cbd5e1;
-      background: #f8fafc;
-      color: var(--ink);
-      font-size: 0.88rem;
-      font-weight: 800;
-      cursor: pointer;
-    }
-    .ctrl-btn:hover, .ctrl-btn:focus-visible {
-      background: #e2e8f0;
-    }
-    .zoom-readout {
-      min-width: 48px;
-      text-align: center;
-      font-size: 0.8rem;
-      font-weight: 700;
-      color: var(--muted);
-    }
+
+    /* ── Phase / map selector pills ── */
     .map-pills {
       display: flex;
-      gap: 6px;
+      gap: 5px;
       overflow-x: auto;
-      padding: 8px 14px;
-      background: #faf9f6;
-      border-bottom: 1px solid #e7e5e4;
+      padding: 8px 12px;
+      background: #faf7f2;
+      border-bottom: 1px solid #ede8de;
       -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .map-pills::-webkit-scrollbar {
+      display: none;
     }
     .map-pill {
       flex: 0 0 auto;
-      border: 1px solid #cbd5e1;
-      background: #ffffff;
-      color: #1f2937;
+      border: 1px solid #d6cfc2;
+      background: var(--paper);
+      color: var(--ink-soft);
       border-radius: 999px;
-      padding: 7px 13px;
-      font-size: 0.79rem;
-      font-weight: 700;
+      padding: 0 10px;
+      font-family: inherit;
+      font-size: 0.74rem;
+      font-weight: 600;
       cursor: pointer;
       min-height: 36px;
+      white-space: nowrap;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+    .map-pill:hover {
+      border-color: var(--gold);
+      color: #78350f;
     }
     .map-pill.active {
       background: var(--gold-soft);
       border-color: var(--gold);
       color: #78350f;
+      font-weight: 700;
+    }
+
+    /* ── Inline Map Viewport ── */
+    .viewport-wrap {
+      position: relative;
+      background: var(--mat);
     }
     .viewport {
-      position: relative;
-      background: #e7e5e4;
+      display: block;
+      width: 100%;
       overflow: auto;
       -webkit-overflow-scrolling: touch;
-      min-height: 320px;
-      max-height: 76vh;
-      display: flex;
-      align-items: flex-start;
-      justify-content: center;
+      max-height: 74dvh;
       padding: 10px;
+      overscroll-behavior: contain;
     }
     .stage {
-      display: inline-block;
+      display: block;
+      margin: 0 auto;
+      width: 100%;
       line-height: 0;
-      transition: width 0.14s ease;
+      transition: width 0.15s ease;
     }
     .stage img {
       display: block;
       width: 100%;
       height: auto;
       background: #ffffff;
-      border: 1px solid #94a3b8;
-      border-radius: 4px;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.1);
+      border: 1px solid #bdb4a3;
+      border-radius: 6px;
+      box-shadow: var(--shadow-map);
+      cursor: zoom-in;
+      user-select: none;
+      -webkit-user-drag: none;
     }
-    .exam-tip {
-      padding: 12px 14px;
-      background: #fafaf9;
-      border-top: 1px solid #e7e5e4;
+    .stage.is-zoomed img {
+      cursor: grab;
+    }
+
+    /* Loading & Error states */
+    .map-loading {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      background: rgba(235, 230, 220, 0.86);
+      color: var(--navy);
+      font-size: 0.84rem;
+      font-weight: 600;
+      pointer-events: none;
+      z-index: 3;
+      min-height: 120px;
+    }
+    .spinner {
+      width: 18px;
+      height: 18px;
+      border: 2.5px solid rgba(15, 23, 42, 0.18);
+      border-top-color: var(--gold);
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    .map-error {
+      padding: 28px 16px;
+      text-align: center;
+      color: var(--ink-soft);
+      font-size: 0.88rem;
+    }
+    .map-error p {
+      margin: 0 0 10px;
+    }
+    .btn-retry {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 40px;
+      padding: 0 16px;
+      border-radius: var(--radius-btn);
+      border: 1px solid var(--navy);
+      background: var(--navy);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Floating subtle expand chip on the map */
+    .expand-chip {
+      position: absolute;
+      right: 16px;
+      bottom: 16px;
+      z-index: 4;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      min-height: 36px;
+      padding: 0 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(15, 23, 42, 0.84);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.24);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      transition: background 0.15s ease, transform 0.1s ease;
+    }
+    .expand-chip:hover {
+      background: rgba(15, 23, 42, 0.96);
+    }
+    .expand-chip:active {
+      transform: scale(0.97);
+    }
+
+    /* ── Integrated action toolbar below map ── */
+    .map-toolbar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 8px;
+      padding: 10px 12px;
+      background: #faf8f4;
+      border-top: 1px solid #e5dfd3;
+      border-bottom: 1px solid #e5dfd3;
       flex-wrap: wrap;
-      font-size: 0.85rem;
-      line-height: 1.45;
-      color: #1f2937;
     }
-    .exam-tip b { color: #0f172a; }
-    .open-raw {
-      font-size: 0.78rem;
+    .zoom-group {
+      display: inline-flex;
+      align-items: center;
+      background: var(--paper);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-btn);
+      overflow: hidden;
+    }
+    .tb-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 40px;
+      min-height: 40px;
+      padding: 0 10px;
+      border: 0;
+      background: transparent;
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.88rem;
       font-weight: 700;
-      color: #1d4ed8;
-      text-decoration: none;
-      white-space: nowrap;
-      border: 1px solid #bfdbfe;
-      background: #eff6ff;
-      padding: 6px 10px;
-      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.12s ease;
     }
-    footer {
-      margin-top: 14px;
-      padding: 10px 4px;
+    .tb-btn + .tb-btn,
+    .tb-btn + .zoom-readout,
+    .zoom-readout + .tb-btn {
+      border-left: 1px solid #e5dfd3;
+    }
+    .tb-btn:hover:not(:disabled) {
+      background: #f3efe7;
+    }
+    .tb-btn:disabled {
+      color: #9ca3af;
+      cursor: not-allowed;
+    }
+    .tb-btn-fit {
+      font-size: 0.78rem;
+      padding: 0 11px;
+    }
+    .zoom-readout {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 50px;
+      min-height: 40px;
+      padding: 0 6px;
+      font-size: 0.79rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--muted);
+      background: #faf9f6;
+    }
+    .btn-fullscreen {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 40px;
+      padding: 0 15px;
+      border-radius: var(--radius-btn);
+      border: 1px solid var(--navy);
+      background: var(--navy);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.14);
+      transition: background 0.15s ease, transform 0.1s ease;
+    }
+    .btn-fullscreen:hover {
+      background: var(--navy-deep);
+    }
+    .btn-fullscreen:active {
+      transform: scale(0.98);
+    }
+
+    /* ── Exam Insight Callout ── */
+    .tip-section {
+      padding: 12px 14px;
+    }
+    .exam-tip {
+      background: var(--gold-tint);
+      border: 1px solid var(--gold-border);
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: 0.86rem;
+      line-height: 1.5;
+      color: var(--ink-soft);
+    }
+    .exam-tip b {
+      color: #78350f;
+      font-weight: 700;
+    }
+
+    /* ── Card Footer Navigation & Download ── */
+    .card-foot {
       display: flex;
+      align-items: center;
       justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px 14px;
+      flex-wrap: wrap;
+    }
+    .seq-nav {
+      display: flex;
+      align-items: center;
       gap: 8px;
       flex-wrap: wrap;
+      min-width: 0;
+    }
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      min-height: 38px;
+      padding: 0 12px;
+      border-radius: var(--radius-btn);
+      border: 1px solid var(--border-strong);
+      background: var(--paper);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      max-width: 220px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      transition: background 0.12s ease, border-color 0.12s ease;
+    }
+    .nav-btn:hover:not(:disabled) {
+      background: #f5f2eb;
+      border-color: var(--navy);
+    }
+    .nav-btn:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+    }
+    .download-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 36px;
+      padding: 0 11px;
+      border-radius: var(--radius-btn);
+      border: 1px solid var(--border);
+      background: #faf9f6;
+      color: var(--muted);
+      text-decoration: none;
       font-size: 0.76rem;
-      color: #57534e;
+      font-weight: 600;
+      white-space: nowrap;
+      margin-left: auto;
+      transition: color 0.12s ease, border-color 0.12s ease, background 0.12s ease;
     }
-    footer a { color: #1e293b; text-decoration: none; font-weight: 600; }
-    .hint {
-      font-size: 0.74rem;
-      color: #57534e;
-      padding: 6px 14px;
-      background: #f5f5f4;
-      border-bottom: 1px solid #e7e5e4;
+    .download-link:hover {
+      color: var(--navy);
+      border-color: var(--border-strong);
+      background: #f2eee6;
     }
-    @media (max-width: 640px) {
-      h1 { font-size: 1.08rem; }
-      .shell { padding: 8px 8px 24px; }
-      .viewport { padding: 6px; max-height: 68vh; }
+
+    /* ── Heritage Footer ── */
+    .site-footer {
+      margin-top: 16px;
+      padding: 12px 4px 4px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.75rem;
+      color: #57534e;
+      text-align: center;
+    }
+    .footer-badges {
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 0.01em;
+    }
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .site-footer a {
+      color: var(--navy);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .site-footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* ── Native Full-Screen Lightbox <dialog> ── */
+    dialog.fs-dialog {
+      width: 100dvw;
+      height: 100dvh;
+      max-width: 100dvw;
+      max-height: 100dvh;
+      margin: 0;
+      padding: 0;
+      border: 0;
+      background: #ece8df;
+      color: var(--ink);
+    }
+    dialog.fs-dialog[open] {
+      display: flex;
+      flex-direction: column;
+    }
+    dialog.fs-dialog:modal {
+      overscroll-behavior: contain;
+    }
+    dialog.fs-dialog::backdrop {
+      background: rgba(15, 23, 42, 0.72);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+
+    .fs-header {
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 100%);
+      color: #ffffff;
+      border-bottom: 2px solid var(--gold-bright);
+      padding: max(8px, env(safe-area-inset-top, 0px)) max(12px, env(safe-area-inset-right, 0px)) 8px max(14px, env(safe-area-inset-left, 0px));
+    }
+    .fs-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 0.98rem;
+      line-height: 1.25;
+      color: #ffffff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      min-width: 0;
+    }
+    .fs-close {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      min-width: 44px;
+      min-height: 44px;
+      padding: 0 12px;
+      border-radius: 9px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .fs-close:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .fs-canvas {
+      flex: 1;
+      min-height: 0;
+      min-width: 0;
+      overflow: auto;
+      -webkit-overflow-scrolling: touch;
+      display: flex;
+      padding: 10px;
+      background: #ece8df;
+      overscroll-behavior: contain;
+    }
+    .fs-stage {
+      margin: auto;
+      flex-shrink: 0;
+      line-height: 0;
+    }
+    .fs-stage img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: none;
+      background: #ffffff;
+      border: 1px solid #bdb4a3;
+      border-radius: 5px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.14);
+      user-select: none;
+      -webkit-user-drag: none;
+      touch-action: pan-x pan-y;
+    }
+    .fs-stage.is-fit img {
+      width: auto;
+      height: auto;
+      max-width: calc(100dvw - 20px);
+      max-height: calc(100dvh - 134px);
+    }
+    .fs-canvas.can-drag {
+      cursor: grab;
+    }
+    .fs-canvas.is-dragging {
+      cursor: grabbing;
+    }
+
+    .fs-footer {
+      flex-shrink: 0;
+      background: #faf8f4;
+      border-top: 1px solid var(--border-strong);
+      padding: 8px max(10px, env(safe-area-inset-right, 0px)) max(8px, env(safe-area-inset-bottom, 0px)) max(10px, env(safe-area-inset-left, 0px));
+    }
+    .fs-footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .fs-seq {
+      display: inline-flex;
+      align-items: center;
+      background: var(--paper);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-btn);
+      overflow: hidden;
+    }
+    .fs-counter {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 44px;
+      min-height: 40px;
+      padding: 0 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--navy);
+      background: #faf9f6;
+      border-left: 1px solid #e5dfd3;
+      border-right: 1px solid #e5dfd3;
+    }
+    .fs-rotate-tip {
+      margin: 5px 0 0;
+      text-align: center;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    /* ── Responsive breakpoints ── */
+    @media (max-width: 379px) {
+      .brand-sub-long { display: none; }
+      .brand-sub-short { display: inline; }
+    }
+
+    @media (min-width: 520px) {
+      .hub-label-short { display: none; }
+      .hub-label-long { display: inline; }
+      .shell { padding: 14px 16px 24px; }
+      .map-head { padding: 18px 22px 14px; }
+      .map-pills { padding: 10px 22px; gap: 6px; }
+      .map-pill { padding: 0 13px; font-size: 0.78rem; }
+      .viewport { padding: 16px; }
+      .expand-chip { right: 24px; bottom: 24px; }
+      .map-toolbar { padding: 10px 20px; }
+      .tip-section { padding: 14px 20px; }
+      .card-foot { padding: 0 20px 18px; }
+    }
+
+    @media (min-width: 640px) {
+      .fs-rotate-tip { display: none; }
+      .fs-stage.is-fit img {
+        max-height: calc(100dvh - 118px);
+      }
+      .footer-row {
+        text-align: left;
+      }
+    }
+
+    @media (max-width: 639px) {
+      .expand-chip {
+        display: none;
+      }
+      .footer-row {
+        justify-content: center;
+      }
+      .tb-btn {
+        min-width: 44px;
+        min-height: 44px;
+      }
+      .zoom-readout,
+      .btn-fullscreen,
+      .fs-counter {
+        min-height: 44px;
+      }
+      .download-link {
+        margin-left: 0;
+      }
+    }
+
+    @media (orientation: landscape) {
+      .fs-rotate-tip {
+        display: none;
+      }
+    }
+
+    @media (max-height: 500px) and (orientation: landscape) {
+      .fs-header {
+        padding-top: max(4px, env(safe-area-inset-top, 0px));
+        padding-bottom: 4px;
+      }
+      .fs-title {
+        font-size: 0.88rem;
+      }
+      .fs-close {
+        min-height: 36px;
+        min-width: 36px;
+        padding: 0 10px;
+      }
+      .fs-canvas {
+        padding: 6px;
+      }
+      .fs-footer {
+        padding-top: 5px;
+        padding-bottom: max(5px, env(safe-area-inset-bottom, 0px));
+      }
+      .fs-footer .tb-btn,
+      .fs-footer .zoom-readout,
+      .fs-footer .fs-counter {
+        min-height: 36px;
+        min-width: 36px;
+      }
+      .fs-stage.is-fit img {
+        max-width: calc(100dvw - 16px);
+        max-height: calc(100dvh - 118px);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .stage,
+      .unit-tab,
+      .map-pill,
+      .hub-link,
+      .expand-chip,
+      .btn-fullscreen,
+      .tb-btn,
+      .nav-btn,
+      .download-link {
+        transition: none;
+      }
+      .spinner {
+        animation-duration: 1.8s;
+      }
     }
   </style>
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="/">
-      <span class="brand-mark">HS</span>
-      <span>HistoryStep &middot; Colour Atlas</span>
-    </a>
-    <span class="badge">Free &middot; Zero Logins &middot; Zero Ads</span>
-    <a id="unitHubLink" class="hub-link" href="/">Open Revision Unit &rarr;</a>
+    <div class="topbar-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">HS</span>
+        <span class="brand-name">HistoryStep</span>
+        <span class="brand-sep" aria-hidden="true">&middot;</span>
+        <span class="brand-sub brand-sub-long">Colour Atlas</span>
+        <span class="brand-sub brand-sub-short">Atlas</span>
+      </a>
+      <a id="unitHubLink" class="hub-link" href="/">
+        <span class="hub-label-short">Revision Unit</span>
+        <span class="hub-label-long">Open Revision Unit</span>
+        <span aria-hidden="true">&rarr;</span>
+      </a>
+    </div>
   </header>
 
   <main class="shell">
@@ -306,40 +935,170 @@
 
     <section class="map-card" aria-live="polite">
       <div class="map-head">
-        <div>
+        <div class="map-meta-row">
           <div id="mapEyebrow" class="map-eyebrow">GCSE Historical Atlas</div>
-          <h1 id="mapTitle">Loading atlas&hellip;</h1>
-          <p id="mapSub" class="map-sub"></p>
+          <span id="mapCounter" class="map-counter" hidden></span>
         </div>
-        <div class="controls" aria-label="Map zoom controls">
-          <button type="button" id="btnOut" class="ctrl-btn" aria-label="Zoom out">&minus;</button>
-          <span id="zoomReadout" class="zoom-readout">100%</span>
-          <button type="button" id="btnIn" class="ctrl-btn" aria-label="Zoom in">+</button>
-          <button type="button" id="btnFit" class="ctrl-btn">Fit</button>
-          <button type="button" id="btnFull" class="ctrl-btn" aria-label="Full screen">&#x26F6;</button>
-        </div>
+        <h1 id="mapTitle">Loading atlas&hellip;</h1>
+        <p id="mapSub" class="map-sub"></p>
       </div>
 
       <div id="mapPills" class="map-pills" role="tablist" aria-label="Maps in this book"></div>
-      <div class="hint">Tip: Pinch to zoom or tap <b>+</b> to inspect coastlines, borders &amp; key cities in full colour. Your printed KDP map stands alone offline; this is your free zoomable companion.</div>
 
-      <div id="viewport" class="viewport">
-        <div id="stage" class="stage" style="width:100%;">
-          <img id="mapImg" alt="Full-colour historical revision map" decoding="async">
+      <div class="viewport-wrap">
+        <div id="mapLoading" class="map-loading" hidden>
+          <span class="spinner" aria-hidden="true"></span>
+          <span>Loading map&hellip;</span>
         </div>
+
+        <div id="viewport" class="viewport">
+          <div id="stage" class="stage" style="width:100%;">
+            <img id="mapImg" alt="Full-colour historical revision map" decoding="async">
+          </div>
+          <div id="mapError" class="map-error" hidden>
+            <p>This map took too long to load. Check your signal and try again.</p>
+            <button type="button" id="btnRetry" class="btn-retry">Retry</button>
+          </div>
+        </div>
+
+        <button type="button" id="btnExpandChip" class="expand-chip" aria-label="Open map full screen">
+          <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <polyline points="9 21 3 21 3 15"></polyline>
+            <line x1="21" y1="3" x2="14" y2="10"></line>
+            <line x1="3" y1="21" x2="10" y2="14"></line>
+          </svg>
+          <span>Expand</span>
+        </button>
       </div>
 
-      <div class="exam-tip">
-        <div id="mapTip"></div>
-        <a id="openRaw" class="open-raw" target="_blank" rel="noopener">Open Full-Screen SVG &nearr;</a>
+      <div class="map-toolbar" aria-label="Map zoom and view controls">
+        <div class="zoom-group" role="group" aria-label="Zoom controls">
+          <button type="button" id="btnOut" class="tb-btn" aria-label="Zoom out">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+          </button>
+          <span id="zoomReadout" class="zoom-readout" aria-live="off">100%</span>
+          <button type="button" id="btnIn" class="tb-btn" aria-label="Zoom in">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+          </button>
+          <button type="button" id="btnFit" class="tb-btn tb-btn-fit">Fit</button>
+        </div>
+
+        <button type="button" id="btnFull" class="btn-fullscreen" aria-label="Open full-screen viewer">
+          <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <polyline points="9 21 3 21 3 15"></polyline>
+            <line x1="21" y1="3" x2="14" y2="10"></line>
+            <line x1="3" y1="21" x2="10" y2="14"></line>
+          </svg>
+          <span>Full Screen</span>
+        </button>
+      </div>
+
+      <div class="tip-section">
+        <div id="mapTip" class="exam-tip"></div>
+      </div>
+
+      <div class="card-foot">
+        <div id="seqNav" class="seq-nav">
+          <button type="button" id="btnPrev" class="nav-btn">
+            <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            <span id="prevLabel">Previous</span>
+          </button>
+          <button type="button" id="btnNext" class="nav-btn">
+            <span id="nextLabel">Next</span>
+            <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <a id="openRaw" class="download-link" download>
+          <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Download SVG</span>
+        </a>
       </div>
     </section>
 
-    <footer>
-      <span>&copy; 2026 HistoryStep &middot; Original Hub Cartography (Natural Earth PD &amp; Borough GIS)</span>
-      <span><a href="/">historystep.co.uk</a> &middot; <a href="/master_rights_register.html">Rights Register</a> &middot; <a href="/privacy.html">Privacy</a> &middot; <a href="mailto:contact@historystep.co.uk">contact@historystep.co.uk</a></span>
+    <footer class="site-footer">
+      <div class="footer-badges">Free companion atlas &middot; Zero logins &middot; Zero ads &middot; Works alongside your printed book offline</div>
+      <div class="footer-row">
+        <span>&copy; 2026 HistoryStep &middot; Original Hub Cartography (Natural Earth PD &amp; Borough GIS)</span>
+        <span>
+          <a href="/">historystep.co.uk</a> &middot;
+          <a href="/master_rights_register.html">Rights Register</a> &middot;
+          <a href="/privacy.html">Privacy</a> &middot;
+          <a href="mailto:contact@historystep.co.uk">contact@historystep.co.uk</a>
+        </span>
+      </div>
     </footer>
   </main>
+
+  <!-- Native modal lightbox (replaces browser requestFullscreen() black-screen bug on mobile) -->
+  <dialog id="fsDialog" class="fs-dialog" aria-labelledby="fsTitle" closedby="any">
+    <div class="fs-header">
+      <h1 id="fsTitle" class="fs-title">Historical Map</h1>
+      <button type="button" id="fsClose" class="fs-close" autofocus aria-label="Close full-screen viewer">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+        <span>Close</span>
+      </button>
+    </div>
+
+    <div id="fsCanvas" class="fs-canvas">
+      <div id="fsStage" class="fs-stage is-fit">
+        <img id="fsImg" alt="Full-screen historical revision map" decoding="async">
+      </div>
+    </div>
+
+    <div class="fs-footer">
+      <div class="fs-footer-inner">
+        <div id="fsSeq" class="fs-seq" role="group" aria-label="Switch map">
+          <button type="button" id="fsPrev" class="tb-btn" aria-label="Previous map">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+          <span id="fsCounter" class="fs-counter">1/1</span>
+          <button type="button" id="fsNext" class="tb-btn" aria-label="Next map">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <div class="zoom-group" role="group" aria-label="Full-screen zoom controls">
+          <button type="button" id="fsOut" class="tb-btn" aria-label="Zoom out">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+          </button>
+          <span id="fsZoomReadout" class="zoom-readout" aria-live="off">100%</span>
+          <button type="button" id="fsIn" class="tb-btn" aria-label="Zoom in">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+          </button>
+          <button type="button" id="fsFit" class="tb-btn tb-btn-fit">Fit</button>
+        </div>
+      </div>
+      <p class="fs-rotate-tip">Pinch to zoom &middot; Rotate phone for a wider view</p>
+    </div>
+  </dialog>
 
   <script>
     (function () {
@@ -562,39 +1321,227 @@
       if (!CATALOG[curUnit].maps.some((x) => x.key === curMap)) {
         curMap = CATALOG[curUnit].maps[0].key;
       }
-      let zoom = 100;
 
+      let zoom = 100;
+      let fsZoom = 100;
+      let baseFitWidth = 0;
+      let hasScrolledUnitOnce = false;
+
+      // Inline DOM refs
       const unitStrip = document.getElementById('unitStrip');
       const mapPills = document.getElementById('mapPills');
       const mapEyebrow = document.getElementById('mapEyebrow');
+      const mapCounter = document.getElementById('mapCounter');
       const mapTitle = document.getElementById('mapTitle');
       const mapSub = document.getElementById('mapSub');
       const mapImg = document.getElementById('mapImg');
+      const mapLoading = document.getElementById('mapLoading');
+      const mapError = document.getElementById('mapError');
       const mapTip = document.getElementById('mapTip');
       const openRaw = document.getElementById('openRaw');
       const unitHubLink = document.getElementById('unitHubLink');
+      const viewport = document.getElementById('viewport');
       const stage = document.getElementById('stage');
       const zoomReadout = document.getElementById('zoomReadout');
-      const viewport = document.getElementById('viewport');
+      const btnOut = document.getElementById('btnOut');
+      const btnIn = document.getElementById('btnIn');
+      const btnFit = document.getElementById('btnFit');
+      const btnFull = document.getElementById('btnFull');
+      const btnExpandChip = document.getElementById('btnExpandChip');
+      const btnRetry = document.getElementById('btnRetry');
+      const seqNav = document.getElementById('seqNav');
+      const btnPrev = document.getElementById('btnPrev');
+      const btnNext = document.getElementById('btnNext');
+      const prevLabel = document.getElementById('prevLabel');
+      const nextLabel = document.getElementById('nextLabel');
 
+      // Full-screen <dialog> DOM refs
+      const fsDialog = document.getElementById('fsDialog');
+      const fsTitle = document.getElementById('fsTitle');
+      const fsClose = document.getElementById('fsClose');
+      const fsCanvas = document.getElementById('fsCanvas');
+      const fsStage = document.getElementById('fsStage');
+      const fsImg = document.getElementById('fsImg');
+      const fsSeq = document.getElementById('fsSeq');
+      const fsPrev = document.getElementById('fsPrev');
+      const fsNext = document.getElementById('fsNext');
+      const fsCounter = document.getElementById('fsCounter');
+      const fsOut = document.getElementById('fsOut');
+      const fsIn = document.getElementById('fsIn');
+      const fsFit = document.getElementById('fsFit');
+      const fsZoomReadout = document.getElementById('fsZoomReadout');
+
+      function getCurrentUnit() {
+        return CATALOG[curUnit];
+      }
+
+      function getCurrentMapIndex() {
+        const unit = getCurrentUnit();
+        const idx = unit.maps.findIndex((x) => x.key === curMap);
+        return idx >= 0 ? idx : 0;
+      }
+
+      function getCurrentMap() {
+        const unit = getCurrentUnit();
+        return unit.maps[getCurrentMapIndex()];
+      }
+
+      function syncUrl() {
+        const next = '?u=' + encodeURIComponent(curUnit) + '&m=' + encodeURIComponent(curMap);
+        window.history.replaceState(null, '', next);
+      }
+
+      function scrollActiveIntoView(container, selector, instant) {
+        const active = container.querySelector(selector);
+        if (!active) return;
+        requestAnimationFrame(() => {
+          try {
+            active.scrollIntoView({
+              inline: 'center',
+              block: 'nearest',
+              behavior: instant ? 'auto' : 'smooth'
+            });
+          } catch (_) {
+            const target = active.offsetLeft - (container.clientWidth - active.offsetWidth) / 2;
+            container.scrollLeft = Math.max(0, target);
+          }
+        });
+      }
+
+      /* ── Inline zoom ── */
       function applyZoom(val) {
-        zoom = Math.max(100, Math.min(350, val));
+        zoom = Math.max(100, Math.min(350, Math.round(val)));
         stage.style.width = zoom + '%';
+        stage.classList.toggle('is-zoomed', zoom > 100);
         zoomReadout.textContent = zoom + '%';
+        btnOut.disabled = zoom <= 100;
+        btnFit.disabled = zoom <= 100;
+        btnIn.disabled = zoom >= 350;
         if (zoom === 100) {
           viewport.scrollLeft = 0;
           viewport.scrollTop = 0;
         }
       }
 
+      /* ── Full-screen <dialog> zoom & fit ── */
+      function measureFitWidth() {
+        const prevFit = fsStage.classList.contains('is-fit');
+        const prevWidth = fsStage.style.width;
+        fsStage.classList.add('is-fit');
+        fsStage.style.width = '';
+        const w = fsImg.getBoundingClientRect().width;
+        if (w > 20) {
+          baseFitWidth = w;
+        }
+        if (!prevFit) {
+          fsStage.classList.remove('is-fit');
+          fsStage.style.width = prevWidth;
+        }
+        return baseFitWidth;
+      }
+
+      function applyFsZoom(val, focusClientX, focusClientY) {
+        const nextZoom = Math.max(100, Math.min(400, Math.round(val)));
+        const canvasRect = fsCanvas.getBoundingClientRect();
+        const fx = focusClientX != null ? focusClientX - canvasRect.left : canvasRect.width / 2;
+        const fy = focusClientY != null ? focusClientY - canvasRect.top : canvasRect.height / 2;
+
+        const oldScrollW = fsCanvas.scrollWidth || 1;
+        const oldScrollH = fsCanvas.scrollHeight || 1;
+        const ratioX = (fsCanvas.scrollLeft + fx) / oldScrollW;
+        const ratioY = (fsCanvas.scrollTop + fy) / oldScrollH;
+
+        fsZoom = nextZoom;
+        fsZoomReadout.textContent = fsZoom + '%';
+        fsOut.disabled = fsZoom <= 100;
+        fsFit.disabled = fsZoom <= 100;
+        fsIn.disabled = fsZoom >= 400;
+        fsCanvas.classList.toggle('can-drag', fsZoom > 100);
+
+        if (fsZoom <= 100) {
+          fsStage.classList.add('is-fit');
+          fsStage.style.width = '';
+          fsCanvas.scrollLeft = 0;
+          fsCanvas.scrollTop = 0;
+          requestAnimationFrame(measureFitWidth);
+          return;
+        }
+
+        if (baseFitWidth <= 20) {
+          measureFitWidth();
+        }
+        const fitW = baseFitWidth > 20 ? baseFitWidth : Math.max(300, fsCanvas.clientWidth - 20);
+        fsStage.classList.remove('is-fit');
+        fsStage.style.width = Math.round(fitW * (fsZoom / 100)) + 'px';
+
+        // Keep focal point anchored smoothly under finger/cursor
+        requestAnimationFrame(() => {
+          const newScrollW = fsCanvas.scrollWidth || 1;
+          const newScrollH = fsCanvas.scrollHeight || 1;
+          fsCanvas.scrollLeft = Math.max(0, ratioX * newScrollW - fx);
+          fsCanvas.scrollTop = Math.max(0, ratioY * newScrollH - fy);
+        });
+      }
+
+      function updateFsContent() {
+        const unit = getCurrentUnit();
+        const idx = getCurrentMapIndex();
+        const m = unit.maps[idx];
+        const multi = unit.maps.length > 1;
+        fsTitle.textContent = m.title;
+        fsImg.alt = m.title;
+        if (fsImg.getAttribute('src') !== m.src) {
+          fsImg.src = m.src;
+        }
+        fsSeq.hidden = !multi;
+        fsCounter.textContent = (idx + 1) + '/' + unit.maps.length;
+        fsPrev.disabled = idx <= 0;
+        fsNext.disabled = idx >= unit.maps.length - 1;
+      }
+
+      function openFullscreen() {
+        updateFsContent();
+        if (!fsDialog.open) {
+          fsDialog.showModal();
+        }
+        fsZoom = 100;
+        baseFitWidth = 0;
+        applyFsZoom(100);
+        requestAnimationFrame(() => {
+          if (fsImg.complete && fsImg.naturalWidth > 0) {
+            measureFitWidth();
+          }
+        });
+      }
+
+      function stepMap(delta) {
+        const unit = getCurrentUnit();
+        const idx = getCurrentMapIndex();
+        const nextIdx = idx + delta;
+        if (nextIdx < 0 || nextIdx >= unit.maps.length) return;
+        curMap = unit.maps[nextIdx].key;
+        applyZoom(100);
+        syncUrl();
+        renderMap();
+        renderPills();
+        if (fsDialog.open) {
+          baseFitWidth = 0;
+          updateFsContent();
+          applyFsZoom(100);
+        }
+      }
+
+      /* ── Render functions ── */
       function renderUnits() {
         unitStrip.innerHTML = '';
         Object.keys(CATALOG).forEach((uk) => {
           const b = document.createElement('button');
           b.type = 'button';
           b.className = 'unit-tab' + (uk === curUnit ? ' active' : '');
+          b.setAttribute('aria-pressed', uk === curUnit ? 'true' : 'false');
           b.textContent = CATALOG[uk].label;
           b.addEventListener('click', () => {
+            if (curUnit === uk) return;
             curUnit = uk;
             curMap = CATALOG[uk].maps[0].key;
             applyZoom(100);
@@ -603,11 +1550,16 @@
           });
           unitStrip.appendChild(b);
         });
+        scrollActiveIntoView(unitStrip, '.unit-tab.active', !hasScrolledUnitOnce);
+        hasScrolledUnitOnce = true;
       }
 
       function renderPills() {
-        const unit = CATALOG[curUnit];
+        const unit = getCurrentUnit();
+        const multi = unit.maps.length > 1;
+        mapPills.hidden = !multi;
         mapPills.innerHTML = '';
+        if (!multi) return;
         unit.maps.forEach((m) => {
           const b = document.createElement('button');
           b.type = 'button';
@@ -616,6 +1568,7 @@
           b.setAttribute('aria-selected', m.key === curMap ? 'true' : 'false');
           b.textContent = m.pill;
           b.addEventListener('click', () => {
+            if (curMap === m.key) return;
             curMap = m.key;
             applyZoom(100);
             syncUrl();
@@ -624,46 +1577,267 @@
           });
           mapPills.appendChild(b);
         });
+        scrollActiveIntoView(mapPills, '.map-pill.active', false);
+      }
+
+      function loadMapImage(src, alt) {
+        mapError.hidden = true;
+        stage.hidden = false;
+        mapLoading.hidden = false;
+        mapImg.alt = alt;
+        if (mapImg.getAttribute('src') === src && mapImg.complete && mapImg.naturalWidth > 0) {
+          mapLoading.hidden = true;
+          return;
+        }
+        mapImg.src = src;
       }
 
       function renderMap() {
-        const unit = CATALOG[curUnit];
-        const m = unit.maps.find((x) => x.key === curMap) || unit.maps[0];
+        const unit = getCurrentUnit();
+        const idx = getCurrentMapIndex();
+        const m = unit.maps[idx];
+        const multi = unit.maps.length > 1;
+
         mapEyebrow.textContent = unit.board + ' · Free Colour Atlas';
+        mapCounter.hidden = !multi;
+        if (multi) {
+          mapCounter.textContent = 'Map ' + (idx + 1) + ' of ' + unit.maps.length;
+        }
         mapTitle.textContent = m.title;
         mapSub.textContent = m.sub;
-        mapImg.src = m.src;
-        mapImg.alt = m.title;
+        loadMapImage(m.src, m.title);
         mapTip.innerHTML = m.tip;
         openRaw.href = m.src;
+        openRaw.setAttribute('download', m.src.split('/').pop() || 'historystep-map.svg');
         unitHubLink.href = unit.hubUrl;
         document.title = m.title + ' · HistoryStep Colour Atlas';
-      }
 
-      function syncUrl() {
-        const next = '?u=' + encodeURIComponent(curUnit) + '&m=' + encodeURIComponent(curMap);
-        window.history.replaceState(null, '', next);
+        seqNav.hidden = !multi;
+        if (multi) {
+          btnPrev.disabled = idx <= 0;
+          prevLabel.textContent = idx > 0 ? unit.maps[idx - 1].pill : 'Previous';
+          btnNext.disabled = idx >= unit.maps.length - 1;
+          nextLabel.textContent = idx < unit.maps.length - 1 ? unit.maps[idx + 1].pill : 'Next';
+        }
       }
 
       function renderAll() {
         renderUnits();
         renderPills();
         renderMap();
+        if (fsDialog.open) {
+          updateFsContent();
+        }
       }
 
-      document.getElementById('btnIn').addEventListener('click', () => applyZoom(zoom + 50));
-      document.getElementById('btnOut').addEventListener('click', () => applyZoom(zoom - 50));
-      document.getElementById('btnFit').addEventListener('click', () => applyZoom(100));
-      document.getElementById('btnFull').addEventListener('click', () => {
-        if (document.fullscreenElement) {
-          document.exitFullscreen();
-        } else if (viewport.requestFullscreen) {
-          viewport.requestFullscreen();
-        } else {
-          window.open(openRaw.href, '_blank', 'noopener');
+      /* ── Image load/error handlers ── */
+      mapImg.addEventListener('load', () => {
+        mapLoading.hidden = true;
+        mapError.hidden = true;
+        stage.hidden = false;
+      });
+      mapImg.addEventListener('error', () => {
+        mapLoading.hidden = true;
+        stage.hidden = true;
+        mapError.hidden = false;
+      });
+      btnRetry.addEventListener('click', () => {
+        const m = getCurrentMap();
+        mapImg.removeAttribute('src');
+        loadMapImage(m.src, m.title);
+      });
+
+      fsImg.addEventListener('load', () => {
+        if (fsDialog.open && fsZoom <= 100) {
+          requestAnimationFrame(measureFitWidth);
         }
       });
 
+      /* ── Inline toolbar listeners ── */
+      btnIn.addEventListener('click', () => applyZoom(zoom + 50));
+      btnOut.addEventListener('click', () => applyZoom(zoom - 50));
+      btnFit.addEventListener('click', () => applyZoom(100));
+      btnFull.addEventListener('click', openFullscreen);
+      btnExpandChip.addEventListener('click', openFullscreen);
+      btnPrev.addEventListener('click', () => stepMap(-1));
+      btnNext.addEventListener('click', () => stepMap(1));
+
+      // Tapping/clicking the inline map at 100% opens the lightbox
+      mapImg.addEventListener('click', () => {
+        if (zoom === 100) openFullscreen();
+      });
+
+      /* ── Full-screen <dialog> listeners ── */
+      fsClose.addEventListener('click', () => fsDialog.close());
+      fsIn.addEventListener('click', () => applyFsZoom(fsZoom + 50));
+      fsOut.addEventListener('click', () => applyFsZoom(fsZoom - 50));
+      fsFit.addEventListener('click', () => applyFsZoom(100));
+      fsPrev.addEventListener('click', () => stepMap(-1));
+      fsNext.addEventListener('click', () => stepMap(1));
+
+      // Progressive enhancement light-dismiss fallback for browsers without closedBy (e.g. Safari)
+      if (!('closedBy' in HTMLDialogElement.prototype)) {
+        const outside = (e, dialog) => {
+          const r = dialog.getBoundingClientRect();
+          return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        };
+        let pressedOutside = false;
+        fsDialog.addEventListener('pointerdown', (e) => {
+          pressedOutside = outside(e, fsDialog);
+        });
+        fsDialog.addEventListener('pointerup', (e) => {
+          if (pressedOutside && outside(e, fsDialog)) fsDialog.close();
+        });
+      }
+
+      // Keyboard shortcuts inside lightbox (Esc is handled natively by <dialog>)
+      fsDialog.addEventListener('keydown', (e) => {
+        if (e.key === '+' || e.key === '=') {
+          e.preventDefault();
+          applyFsZoom(fsZoom + 50);
+        } else if (e.key === '-' || e.key === '_') {
+          e.preventDefault();
+          applyFsZoom(fsZoom - 50);
+        } else if (e.key === '0') {
+          e.preventDefault();
+          applyFsZoom(100);
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          stepMap(-1);
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          stepMap(1);
+        }
+      });
+
+      // Keep returnValue clean per dialog spec
+      fsDialog.addEventListener('close', () => {
+        fsDialog.returnValue = '';
+      });
+
+      // Re-measure cleanly on phone rotation / window resize
+      let resizeTimer = 0;
+      window.addEventListener('resize', () => {
+        if (!fsDialog.open) return;
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => {
+          if (fsZoom <= 100) {
+            baseFitWidth = 0;
+            applyFsZoom(100);
+          } else {
+            const oldZoom = fsZoom;
+            baseFitWidth = 0;
+            measureFitWidth();
+            applyFsZoom(oldZoom);
+          }
+        }, 80);
+      });
+
+      /* ── Lightbox gestures: 2-finger pinch zoom, double-tap, Ctrl+Wheel, desktop drag-pan ── */
+      function touchDistance(t1, t2) {
+        const dx = t1.clientX - t2.clientX;
+        const dy = t1.clientY - t2.clientY;
+        return Math.hypot(dx, dy);
+      }
+
+      let pinchState = null;
+      let lastTapTime = 0;
+      let lastTapX = 0;
+      let lastTapY = 0;
+
+      fsCanvas.addEventListener('touchstart', (e) => {
+        if (e.touches.length === 2) {
+          const t1 = e.touches[0];
+          const t2 = e.touches[1];
+          pinchState = {
+            startDist: touchDistance(t1, t2),
+            startZoom: fsZoom,
+            midX: (t1.clientX + t2.clientX) / 2,
+            midY: (t1.clientY + t2.clientY) / 2
+          };
+          return;
+        }
+        if (e.touches.length === 1) {
+          const now = Date.now();
+          const t = e.touches[0];
+          if (now - lastTapTime < 280 && Math.hypot(t.clientX - lastTapX, t.clientY - lastTapY) < 28) {
+            e.preventDefault();
+            if (fsZoom <= 105) {
+              applyFsZoom(220, t.clientX, t.clientY);
+            } else {
+              applyFsZoom(100);
+            }
+            lastTapTime = 0;
+          } else {
+            lastTapTime = now;
+            lastTapX = t.clientX;
+            lastTapY = t.clientY;
+          }
+        }
+      }, { passive: false });
+
+      fsCanvas.addEventListener('touchmove', (e) => {
+        if (e.touches.length === 2 && pinchState && pinchState.startDist > 0) {
+          e.preventDefault();
+          const t1 = e.touches[0];
+          const t2 = e.touches[1];
+          const dist = touchDistance(t1, t2);
+          const midX = (t1.clientX + t2.clientX) / 2;
+          const midY = (t1.clientY + t2.clientY) / 2;
+          const next = pinchState.startZoom * (dist / pinchState.startDist);
+          applyFsZoom(next, midX, midY);
+        }
+      }, { passive: false });
+
+      fsCanvas.addEventListener('touchend', (e) => {
+        if (e.touches.length < 2) {
+          pinchState = null;
+        }
+      });
+
+      fsCanvas.addEventListener('dblclick', (e) => {
+        if (fsZoom <= 105) {
+          applyFsZoom(220, e.clientX, e.clientY);
+        } else {
+          applyFsZoom(100);
+        }
+      });
+
+      fsCanvas.addEventListener('wheel', (e) => {
+        if (!e.ctrlKey && !e.metaKey) return;
+        e.preventDefault();
+        const delta = e.deltaY < 0 ? 25 : -25;
+        applyFsZoom(fsZoom + delta, e.clientX, e.clientY);
+      }, { passive: false });
+
+      // Desktop click-drag panning when zoomed
+      let dragState = null;
+      fsCanvas.addEventListener('pointerdown', (e) => {
+        if (e.pointerType !== 'mouse' || e.button !== 0 || fsZoom <= 100) return;
+        dragState = {
+          startX: e.clientX,
+          startY: e.clientY,
+          scrollLeft: fsCanvas.scrollLeft,
+          scrollTop: fsCanvas.scrollTop
+        };
+        fsCanvas.classList.add('is-dragging');
+        fsCanvas.setPointerCapture(e.pointerId);
+      });
+      fsCanvas.addEventListener('pointermove', (e) => {
+        if (!dragState) return;
+        fsCanvas.scrollLeft = dragState.scrollLeft - (e.clientX - dragState.startX);
+        fsCanvas.scrollTop = dragState.scrollTop - (e.clientY - dragState.startY);
+      });
+      function endDrag(e) {
+        if (!dragState) return;
+        dragState = null;
+        fsCanvas.classList.remove('is-dragging');
+        try { fsCanvas.releasePointerCapture(e.pointerId); } catch (_) {}
+      }
+      fsCanvas.addEventListener('pointerup', endDrag);
+      fsCanvas.addEventListener('pointercancel', endDrag);
+
+      applyZoom(100);
       renderAll();
     })();
   </script>
