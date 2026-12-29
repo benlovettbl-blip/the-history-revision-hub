@@ -1,38 +1,29 @@
+#!/usr/bin/env node
 /**
  * scripts/render_usa_workbook_markschemes.cjs
  *
  * Compiles the FIVE Page-Matched Teacher Mark Scheme & Grade 9 WAGOLL Booklets for
  * Pearson Edexcel GCSE (9–1) History Paper 3 (Option 33 / 1HI0/33):
- * Conflict at Home and Abroad: the USA, 1954–1975 (KT1–KT4 + MASTER).
- *
- * Outputs:
- *  - HTMLs in public/units/usa/ & units/usa/:
- *      workbook_markscheme_KT1.html .. workbook_markscheme_KT4.html, workbook_markscheme_MASTER.html
- *  - PDFs in public/pdfs/ (strictly < 24 MiB per KT; MASTER < 18 MiB):
- *      usa_pupil_workbook_KT1.pdf .. KT4 markschemes -> usa_pupil_workbook_{KT1..KT4,master}_markscheme.pdf
- *
- * Includes:
- *  - Cover Page 1 Class Discussion guidance + 6 Anchor Dates
- *  - Pages 2–3 Center-Spine Revision Timeline Mind-Map Key (8 specification nodes per KT)
- *  - Pages 4–15 Stage 1–5 Factual Crib Sheets (from public/data/stage_answers/usa.json)
- *    + Complete Paper 3 Q2 (12m Explain Why) & Q1 (4m Inference) Mark Ladders & Grade 9 WAGOLLs
- *  - Pages 16–19 Section B Capstone Mark Schemes & Grade 9 WAGOLLs (Q3a 8m, Q3b 4m, Q3c 4m, Q3d 16m+4 SPaG)
+ * Conflict at Home and Abroad: the USA, 1954–1975 (GCSE v3 12-Page Skills Edition).
  */
 
 const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer');
+const pdfParse = require('pdf-parse');
 const { PDFDocument } = require('pdf-lib');
 const {
   cleanEsc,
-  cleanStrip,
   highlightScanAnchors,
   formatSpacedModelHtml,
   buildGcseNqtPrintCss,
 } = require('./components/gcse_markscheme_nqt_helpers.cjs');
+const {
+  COVER_DETAILS,
+  USA_SPINE_CANVAS,
+} = require('./render_usa_twopage_workbook.cjs');
 const { USA_KEY_TOPICS_METADATA } = require('./components/usa_workbook_metadata.cjs');
 const { USA_ENQUIRY_CONFIGS } = require('./components/usa_enquiry_configs.cjs');
-const { USA_SECTION_B } = require('./components/usa_section_b_data.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const PUBLIC_UNIT_DIR = path.join(ROOT_DIR, 'public', 'units', 'usa');
@@ -46,106 +37,106 @@ const STAGE_ANSWERS_JSON = JSON.parse(
 const LESSON_MAP = Object.fromEntries((UNIT_DATA.lessons || []).map((l) => [l.id, l]));
 
 const CAPSTONE_LESSON_BY_KT = {
-  KT1: 'lesson_1_4',
+  KT1: 'lesson_1_3',
   KT2: 'lesson_2_4',
-  KT3: 'lesson_3_4',
-  KT4: 'lesson_4_4',
-};
-
-const USA_SPINE_CANVAS = {
-  KT1: {
-    part1Range: '1950–1957',
-    part1Heading: 'Jim Crow, NAACP &amp; CORE, Brown v. Topeka &amp; Little Rock',
-    spineLeft: [
-      { date: 'EARLY 1950s', title: 'Jim Crow, Plessy &amp; Early Groups', kt: 'KT 1.1', leftCue: '&#9666; Plessy &amp; Southern Jim Crow', rightCue: 'Poll Taxes &amp; Literacy Tests &#9656;' },
-      { date: '1909–54', title: 'NAACP Legal &amp; CORE Action', kt: 'KT 1.1', leftCue: '&#9666; Marshall &amp; Legal Defense', rightCue: 'CORE Non-Violent Protests &#9656;' },
-      { date: 'MAY 1954', title: 'Brown v. Topeka Ruling', kt: 'KT 1.2', leftCue: '&#9666; Warren 9–0 Court Verdict', rightCue: '&lsquo;All Deliberate Speed&rsquo; Flaw &#9656;' },
-      { date: 'SEP 1957', title: 'Little Rock Nine Crisis', kt: 'KT 1.2', leftCue: '&#9666; Faubus &amp; Guard Blockade', rightCue: '101st Airborne &amp; Lost Year &#9656;' },
-    ],
-    part2Range: '1954–1960',
-    part2Heading: 'Montgomery Bus Boycott, SCLC &amp; Southern Massive Resistance',
-    spineRight: [
-      { date: '1955–56', title: 'Montgomery Bus Boycott', kt: 'KT 1.3', leftCue: '&#9666; Rosa Parks &amp; WPC Flyers', rightCue: 'MIA, MLK &amp; 381-Day Carpool &#9656;' },
-      { date: '1956–57', title: 'Browder v. Gayle &amp; SCLC', kt: 'KT 1.3', leftCue: '&#9666; Supreme Court Bus Ruling', rightCue: '1957 SCLC Church Network &#9656;' },
-      { date: '1954–55', title: 'White Citizens&rsquo; Councils &amp; Till', kt: 'KT 1.4', leftCue: '&#9666; Economic Firings &amp; KKK', rightCue: 'Emmett Till Murder &amp; Trial &#9656;' },
-      { date: '1956–57', title: 'Southern Manifesto &amp; 1957 Act', kt: 'KT 1.4', leftCue: '&#9666; 101 Dixiecrats Sign Pledge', rightCue: 'Thurmond &amp; Weak 1957 Act &#9656;' },
-    ],
-  },
-  KT2: {
-    part1Range: '1960–1965',
-    part1Heading: 'Sit-Ins, Freedom Rides, Birmingham, Selma &amp; Civil Rights Laws',
-    spineLeft: [
-      { date: 'FEB–APR 1960', title: 'Greensboro Sit-Ins &amp; SNCC', kt: 'KT 2.1', leftCue: '&#9666; Woolworth Four &amp; Youths', rightCue: 'Ella Baker &amp; SNCC Founded &#9656;' },
-      { date: '1961–62', title: 'Freedom Rides &amp; Ole Miss', kt: 'KT 2.1', leftCue: '&#9666; Anniston Bomb &amp; ICC Order', rightCue: 'James Meredith Crisis (1962) &#9656;' },
-      { date: '1963–64', title: 'Birmingham, DC &amp; 1964 Act', kt: 'KT 2.2', leftCue: '&#9666; Bull Connor &amp; 250k March', rightCue: 'LBJ Signs 1964 Rights Act &#9656;' },
-      { date: '1964–65', title: 'Selma March &amp; 1965 Voting Act', kt: 'KT 2.2', leftCue: '&#9666; Freedom Summer &amp; Selma', rightCue: '1965 Voting Rights Enacted &#9656;' },
-    ],
-    part2Range: '1964–1975',
-    part2Heading: 'Malcolm X, Black Power, Urban Riots &amp; King&rsquo;s Assassination',
-    spineRight: [
-      { date: '1964–66', title: 'Malcolm X &amp; Black Power', kt: 'KT 2.3', leftCue: '&#9666; Nation of Islam &amp; Pride', rightCue: 'Carmichael &amp; Meredith Walk &#9656;' },
-      { date: '1966–68', title: 'Black Panthers &amp; 1968 Salute', kt: 'KT 2.3', leftCue: '&#9666; Ten-Point Plan &amp; Clinics', rightCue: 'Smith &amp; Carlos in Mexico &#9656;' },
-      { date: '1965–68', title: 'Urban Riots &amp; Kerner Report', kt: 'KT 2.4', leftCue: '&#9666; Watts, Newark &amp; Detroit', rightCue: 'Kerner Blames White Racism &#9656;' },
-      { date: '1966–75', title: 'Chicago, MLK Murder &amp; 1968 Act', kt: 'KT 2.4', leftCue: '&#9666; Chicago Housing &amp; Memphis', rightCue: '1968 Act &amp; Progress Limits &#9656;' },
-    ],
-  },
-  KT3: {
-    part1Range: '1954–1965',
-    part1Heading: 'Domino Theory, Diem Regime, Vietcong &amp; Johnson&rsquo;s Escalation',
-    spineLeft: [
-      { date: '1954–56', title: 'Geneva Accords &amp; Diem Regime', kt: 'KT 3.1', leftCue: '&#9666; Dien Bien Phu &amp; Dominoes', rightCue: '17th Split &amp; Cancelled Vote &#9656;' },
-      { date: '1960–63', title: 'Vietcong &amp; Strategic Hamlets', kt: 'KT 3.1', leftCue: '&#9666; NLF Formed &amp; Green Berets', rightCue: 'Buddhist Crisis &amp; Diem Coup &#9656;' },
-      { date: 'AUG 1964', title: 'Gulf of Tonkin Resolution', kt: 'KT 3.2', leftCue: '&#9666; USS Maddox Torpedo Claim', rightCue: 'Congressional Blank Cheque &#9656;' },
-      { date: 'FEB–MAR 1965', title: 'Rolling Thunder &amp; Da Nang', kt: 'KT 3.2', leftCue: '&#9666; Pleiku Raid &amp; Air Bombing', rightCue: '3,500 Marines &amp; US Draft &#9656;' },
-    ],
-    part2Range: '1965–1973',
-    part2Heading: 'Guerrilla vs Conventional Tactics, Tet Offensive &amp; Vietnamization',
-    spineRight: [
-      { date: '1965–68', title: 'Vietcong Tunnels &amp; Guerrillas', kt: 'KT 3.3', leftCue: '&#9666; Cu Chi Tunnels &amp; Traps', rightCue: 'Ho Chi Minh Supply Trail &#9656;' },
-      { date: '1965–68', title: 'US Search &amp; Destroy &amp; Defoliants', kt: 'KT 3.3', leftCue: '&#9666; Zippo Raids &amp; Body Counts', rightCue: 'Napalm &amp; Agent Orange Cost &#9656;' },
-      { date: 'JAN–MAR 1968', title: '1968 Tet Offensive Shock', kt: 'KT 3.4', leftCue: '&#9666; Saigon Embassy Breached', rightCue: 'Cronkite &amp; LBJ Steps Down &#9656;' },
-      { date: '1969–72', title: 'Nixon &amp; Vietnamization Policy', kt: 'KT 3.4', leftCue: '&#9666; Nixon Doctrine &amp; ARVN Aid', rightCue: 'Troop Cuts &amp; Fragging Crisis &#9656;' },
-    ],
-  },
-  KT4: {
-    part1Range: '1964–1972',
-    part1Heading: 'Anti-War Movement, My Lai, Kent State &amp; The Silent Majority',
-    spineLeft: [
-      { date: '1965–69', title: 'Media, Draft &amp; Anti-War Wave', kt: 'KT 4.1', leftCue: '&#9666; TV Footage &amp; Draft Bias', rightCue: 'SDS Marches &amp; Card Burnings &#9656;' },
-      { date: '1968–71', title: 'My Lai Massacre &amp; Kent State', kt: 'KT 4.1', leftCue: '&#9666; Lt Calley &amp; 500 Civilians', rightCue: '4 Dead at Kent &amp; Leaks &#9656;' },
-      { date: 'NOV 1969', title: 'Nixon&rsquo;s Silent Majority Speech', kt: 'KT 4.2', leftCue: '&#9666; Cold War Patriotism Appeal', rightCue: 'Peace with Honour Support &#9656;' },
-      { date: '1970–72', title: 'Hard Hat Riots &amp; War Hawks', kt: 'KT 4.2', leftCue: '&#9666; NYC Workers Clash Youths', rightCue: '49-State Nixon Landslide &#9656;' },
-    ],
-    part2Range: '1970–1975',
-    part2Heading: 'Paris Peace Accords, Fall of Saigon &amp; Reasons for US Failure',
-    spineRight: [
-      { date: '1970–72', title: 'Cambodia, Laos &amp; Linebacker II', kt: 'KT 4.3', leftCue: '&#9666; Secret Border Incursions', rightCue: '1972 Christmas B-52 Raids &#9656;' },
-      { date: 'JAN–NOV 1973', title: '1973 Paris Peace Accords', kt: 'KT 4.3', leftCue: '&#9666; Kissinger &amp; Le Duc Tho', rightCue: 'US Exit &amp; War Powers Act &#9656;' },
-      { date: 'APR 1975', title: 'Fall of Saigon (April 1975)', kt: 'KT 4.4', leftCue: '&#9666; NVA Spring Assault &amp; Cuts', rightCue: 'Embassy Rooftop Evacuation &#9656;' },
-      { date: '1954–75', title: 'Why the US Failed in Vietnam', kt: 'KT 4.4', leftCue: '&#9666; Guerrilla Will vs Tactics', rightCue: 'Saigon Corruption &amp; Home &#9656;' },
-    ],
-  },
+  KT3: 'lesson_3_3',
+  KT4: 'lesson_4_1',
 };
 
 const esc = cleanEsc;
-const stripTags = cleanStrip;
-
 function formatProseHtml(text, mode = 'short') {
-  return formatSpacedModelHtml(text, '#1d4ed8', mode);
+  return formatSpacedModelHtml(text, '#047857', mode);
 }
+
+const V3_MS_META = {
+  lesson_1_1: {
+    kind: 'q1',
+    qIdx: 3,
+    noteCrib: '(1) <em>Size &amp; Permanence</em> — bold overhead metal sign shows segregation as routine; (2) <em>Direction Arrow</em> — painted arrow directs Black passengers away from white spaces; (3) <em>Public Setting</em> — open display proves formal local enforcement; (4) <em>Exact Visual Detail</em> — cite concrete details directly (no outside facts).',
+  },
+  lesson_2_1: {
+    kind: 'q1',
+    qIdx: 0,
+    noteCrib: '(1) <em>Clothing &amp; Bearing</em> — coats, collars &amp; upright seated posture project calm discipline; (2) <em>Books &amp; Focus</em> — reading quietly signals non-violent determination; (3) <em>White Onlookers</em> — standing crowd behind contrasts with calm protesters; (4) <em>Exact Visual Detail</em> — cite concrete details directly (no outside facts).',
+  },
+  lesson_3_1: {
+    kind: 'q1',
+    qIdx: 3,
+    noteCrib: '(1) <em>Setting &amp; Flag</em> — speaking directly beneath the US flag signals high official status; (2) <em>Audience Size</em> — crowded chamber rows prove broad attention from lawmakers; (3) <em>Top Leaders Behind</em> — senior US figures preside behind him; (4) <em>Exact Visual Detail</em> — cite concrete details directly (no outside facts).',
+  },
+  lesson_4_1: {
+    kind: 'q1',
+    qIdx: 0,
+    noteCrib: '(1) <em>Glass Drum &amp; Capsules</em> — clear drum suggests an officially random public draw; (2) <em>Officials&rsquo; Expressions</em> — formal suits &amp; solemn faces reflect gravity of conscription; (3) <em>Microphone &amp; Flag</em> — staged beside the US flag for national broadcast; (4) <em>Exact Visual Detail</em> — cite concrete details directly (no outside facts).',
+  },
+  lesson_1_2: { kind: 'q2' },
+  lesson_2_2: { kind: 'q2' },
+  lesson_3_2: { kind: 'q2' },
+  lesson_4_2: { kind: 'q2' },
+  lesson_1_3: {
+    kind: 'q3a_lab',
+    qIdx: 6,
+    sourcesDesc: 'Source B (<em>Rosa Parks Police Arrest Report, 1 Dec 1955</em>) &amp; Source C (<em>Rev. B.J. Simms Carpool Oral History, 1972</em>)',
+    auditPoints: '&bull; <strong>Source B (Police Report):</strong> Records Warrant #14254 &amp; Chapter 6, Section 11 charge; Origin (typed arrest-night form) reliable on date/law, though omits wider Black frustration.<br>&bull; <strong>Source C (Carpool Account):</strong> Details 300+ cars, 48 dispatch stations &amp; insurer cancellations; Oral history recorded 1972 may polish smoothness and omit ordinary walkers.',
+  },
+  lesson_2_3: {
+    kind: 'q3a_lab',
+    qIdx: 3,
+    sourcesDesc: 'Source B (<em>Malcolm X &amp; Muhammad Speaks Photo, c.1963–64</em>) &amp; Source C (<em>Black Panther Ten-Point Programme, 15 Oct 1966</em>)',
+    auditPoints: '&bull; <strong>Source B (Malcolm X Photo):</strong> Shows headline &ldquo;OUR FREEDOM CAN&rsquo;T WAIT!&rdquo; rejecting slow integration; Staged press shot highlights media urgency rather than internal Nation of Islam split.<br>&bull; <strong>Source C (Ten-Point Programme):</strong> Lists freedom, jobs, housing &amp; end to police brutality; Recruitment platform declares ideals boldly while omitting armed confrontations and FBI response.',
+  },
+  lesson_3_3: {
+    kind: 'q3a_lab',
+    qIdx: 6,
+    sourcesDesc: 'Source B (<em>US Army &lsquo;Tunnel Rats&rsquo; Photo, Cu Chi 1967</em> — Tour <code>usa_l11_src</code>) &amp; Source C (<em>MACV Field Manual FM 5-31, 1967</em>)',
+    auditPoints: '&bull; <strong>Source B (Tunnel Rats Photo):</strong> Depicts cramped shaft &amp; demolition packs; Official US Army photo reliable on physical risk, spotlights US bravery over destroyed villages.<br>&bull; <strong>Source C (MACV Manual):</strong> Explains bamboo punji stakes causing infection on jungle tracks; Training purpose focuses strictly on enemy traps and omits napalm or Agent Orange.',
+  },
+  lesson_4_3: {
+    kind: 'q3a_lab',
+    qIdx: 2,
+    sourcesDesc: 'Source B (<em>Paris Peace Accords Signing Photo, 27 Jan 1973</em> — Tour <code>usa_l15_src</code>) &amp; Source C (<em>Agreement Articles 2, 3 &amp; 5</em>)',
+    auditPoints: '&bull; <strong>Source B (Signing Photo):</strong> Formal diplomats, pens &amp; official setting underline high-stakes settlement; Hides deep distrust and fragile ceasefire ahead.<br>&bull; <strong>Source C (Treaty Text):</strong> Sets ceasefire, US bombing halt &amp; 60-day US troop withdrawal; Official text records legal exit cleanly while omitting Saigon&rsquo;s vulnerability.',
+  },
+  lesson_1_4: {
+    kind: 'q3b',
+    qIdx: 3,
+    auditNotes: '<em>Interpretation 1</em> stresses violent racial terror (KKK bombings, Emmett Till, all-white jury impunity). <em>Interpretation 2</em> stresses respectable institutional obstruction (White Citizens&rsquo; Councils, 101-signature Southern Manifesto, weakened 1957 Act).',
+  },
+  lesson_2_4: {
+    kind: 'q3c',
+    qIdx: 6,
+    auditNotes: 'Match <em>Source B (1968 Fair Housing Act Section 804)</em> to <strong>Interpretation 1</strong> (historic legal milestones 1964–68), and <em>Source C (Tommy Jacquette Watts statement, Aug 1965)</em> to <strong>Interpretation 2</strong> (persistent urban poverty, housing bias &amp; frustration).',
+  },
+  lesson_3_4: {
+    kind: 'q3d_micro',
+    qIdx: 5,
+    auditNotes: 'Criteria = whether Vietnamisation failed chiefly on the battlefield (ARVN morale, Lam Son 719) or via political/domestic pressures (Nixon&rsquo;s Cambodia incursion, Kent State, shrinking US support).',
+  },
+  lesson_4_4: {
+    kind: 'q3d_micro',
+    qIdx: 5,
+    auditNotes: 'Criteria = decisive cause of US failure. Weigh Vietnamese guerrilla endurance, tunnels &amp; Ho Chi Minh Trail against loss of US public backing, TV war, draft resistance &amp; Congressional aid cuts.',
+  },
+};
+
+const RESERVED_PACK_SUMMARY = {
+  KT1: '<em>Jo Ann Robinson WPC flyer (2 Dec 1955) &amp; MLK Holt Street speech (5 Dec 1955) — 0% overlap with KT1 classroom workbook</em>',
+  KT2: '<em>Kerner Commission Report (Mar 1968) &amp; Stokely Carmichael Chicago speech (Jul 1966) — 0% overlap with KT2 classroom workbook</em>',
+  KT3: '<em>Philip Caputo combat memoir (1977) &amp; Vo Thi Mo Cu Chi oral history (1982) — 0% overlap with KT3 classroom workbook</em>',
+  KT4: '<em>Walter Cronkite CBS broadcast (27 Feb 1968) &amp; SDS anti-draft flyer (Oct 1969) — 0% overlap with KT4 classroom workbook</em>',
+};
 
 function renderStageCribTable(lessonData, startPage) {
   const stageCribArr = (STAGE_ANSWERS_JSON.lessons && STAGE_ANSWERS_JSON.lessons[lessonData.id]) || [];
-  const isThematic = lessonData.spine_mode === 'thematic';
   const rowsHtml = (lessonData.workbook_stages || [])
     .map((st, idx) => {
       const cribObj = stageCribArr[idx] || {};
       const bullets = (cribObj.passage || []).map((p) => `<li>${highlightScanAnchors(p.bullet)}</li>`).join('');
-      const badge = isThematic ? st.theme || st.date || '' : st.date || st.theme || '';
+      const badge = st.date || st.theme || '';
       const qText = (st.questionHeading || st.question || '').trim();
       return `
         <tr>
-          <td style="width: 92px; font-weight: 800; white-space: nowrap;">Stage ${st.step || idx + 1}<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">${esc(badge)}</div></td>
+          <td style="width: 96px; font-weight: 800; white-space: nowrap;">Stage ${st.step || idx + 1}<div style="font-size: 0.74rem; color: #475569; font-weight: 600;">${esc(badge)}</div></td>
           <td style="width: 34%; font-weight: 700;">${esc(qText)}</td>
           <td><ul style="margin: 0; padding-left: 16px;">${bullets}</ul></td>
         </tr>`;
@@ -159,87 +150,9 @@ function renderStageCribTable(lessonData, startPage) {
         <span class="tariff-chip">1-to-1 Stage Notes Key</span>
       </div>
       <table class="level-table">
-        <thead>
-          <tr>
-            <th>Stage</th>
-            <th>Printed Stage Question</th>
-            <th>Expected Pupil Shorthand Facts &amp; Mechanisms</th>
-          </tr>
-        </thead>
+        <thead><tr><th>Stage</th><th>Printed Stage Question</th><th>Expected Pupil Shorthand Facts &amp; Mechanisms</th></tr></thead>
         <tbody>${rowsHtml}</tbody>
       </table>
-    </div>`;
-}
-
-function renderEnquiryLessonMarkScheme(cfg, lessonData, ktNum, idxInKt) {
-  const p1 = 4 + idxInKt * 3;
-  const p2 = p1 + 1;
-  const p3 = p1 + 2;
-  const qs = (lessonData.exam_practice && lessonData.exam_practice.questions) || [];
-  const q1 = qs.find((q) => q.type === 'inference_4m' || q.type === '4-mark') || {};
-  const q2 = qs.find((q) => q.type === 'causation_12m' || q.type === '12-mark') || {};
-  const bp = cfg.bottomPractice || {};
-  const subTitle = (lessonData.title || cfg.title || '')
-    .replace(/^(?:KT|Key Topic)\s*\d+(?:\.\d+)?\s*:?\s*/i, '')
-    .trim();
-
-  return `
-    <div class="q-card lesson-card">
-      <div class="page-pill-row">
-        <span class="page-pill">Printed Workbook pp. ${p1}–${p3}</span>
-        <span class="spec-pill">KT ${ktNum}.${cfg.lessonNum} &bull; Paper 3 (1HI0/33) Enquiry</span>
-      </div>
-      <div class="q-title">${esc(subTitle)}</div>
-      <div style="font-size: 0.86rem; color: #334155; margin-bottom: 10px;">
-        <strong>Enquiry Question (Page ${p1}):</strong> ${esc(lessonData.enquiry || cfg.enquiryQuestion)}
-      </div>
-
-      ${renderStageCribTable(lessonData, p1)}
-
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages ${p2}–${p3} &bull; Question 2: Explain Why (Causation)</span>
-          <span class="tariff-chip">12 Marks (AO1: 6, AO2: 6)</span>
-        </div>
-        <div class="stem-line">${esc(cfg.examStem)}</div>
-        <div style="font-size: 0.81rem; color: #475569; margin-bottom: 6px;">
-          <strong>Stimulus bullets printed:</strong> &bull; ${esc((cfg.stimulus && cfg.stimulus[0]) || '')} &nbsp;&bull;&nbsp; ${esc((cfg.stimulus && cfg.stimulus[1]) || '')}
-        </div>
-        <div class="clue-box">
-          <strong>Edexcel Paper 3 Q2 Tariff (12 Marks — AO1: 6, AO2: 6):</strong><br>
-          &bull; <strong>Level 1 (1–3m):</strong> Simple or generalised statements about causes.<br>
-          &bull; <strong>Level 2 (4–6m):</strong> Descriptive explanation with implicit causal links (capped at 5m without own knowledge beyond the two stimulus bullets).<br>
-          &bull; <strong>Level 3 (7–9m):</strong> Directed causal explanation across multiple reasons supported by accurate factual detail.<br>
-          &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-factor explanation showing how causes interacted, integrating precise own knowledge beyond stimulus.
-        </div>
-        <div class="model-box">
-          <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          ${formatProseHtml(q2.model || '', 'explain_why_12')}
-        </div>
-      </div>
-
-      <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page ${p3} &bull; ${esc(bp.badge || 'Question 1')}: ${esc(bp.title || 'Inference from Source')}</span>
-          <span class="tariff-chip">4 Marks (AO3)</span>
-        </div>
-        <div class="stem-line">${esc(bp.questionStem || q1.question || '')}</div>
-        ${
-          bp.sourceExcerpt
-            ? `<div style="font-size: 0.80rem; color: #475569; margin-bottom: 6px; font-style: italic;">
-                 <strong>Printed Source (${esc(bp.sourceAttribution || 'Contemporary Source')}):</strong> ${esc(stripTags(bp.sourceExcerpt))}
-               </div>`
-            : ''
-        }
-        <div class="clue-box">
-          <strong>Edexcel Paper 3 Q1 Tariff (4 Marks — 2 &times; (1m Valid Inference + 1m Supporting Detail)):</strong><br>
-          Award 1 mark for each distinct deduction going beyond surface paraphrase (max 2), plus 1 mark for each matching verbatim quote or precise visual/textual detail supporting it (max 2). Never award credit for quoting without stating an inference.
-        </div>
-        <div class="model-box">
-          <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          ${formatProseHtml(q1.model || '')}
-        </div>
-      </div>
     </div>`;
 }
 
@@ -264,168 +177,147 @@ function renderTimelineKeySection(ktId, ktNum, ktMeta) {
   return `
     <div class="q-card break-page" style="border-color: #0284c7;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #0284c7;">Printed Workbook Pages 2–3 &bull; Chronology Mind-Map Key</span>
+        <span class="page-pill" style="background: #0284c7;">Printed Workbook Pages 2–3 &bull; Revision Timeline &amp; Era Atlas Key</span>
         <span class="spec-pill">Key Topic ${ktNum}: ${esc(ktMeta.title)} (${esc(ktMeta.dateRange)})</span>
       </div>
-      <div class="q-title">Teacher Key &bull; Pages 2–3 Specification Spine &amp; Mind-Map Branches</div>
+      <div class="q-title">Teacher Key &bull; Pages 2–3 Revision Timeline &amp; Consolidate Branches</div>
       <table class="level-table">
-        <thead>
-          <tr>
-            <th>Node</th>
-            <th>Specification Turning Point</th>
-            <th>Left Margin Branch (Causes &amp; Triggers)</th>
-            <th>Right Margin Branch (Impact &amp; Shift)</th>
-          </tr>
-        </thead>
+        <thead><tr><th>Node</th><th>Specification Turning Point</th><th>Left Margin Branch</th><th>Right Margin Branch</th></tr></thead>
         <tbody>${rows}</tbody>
       </table>
     </div>`;
 }
 
-function renderSectionBCapstoneMarkScheme(ktId, ktNum) {
-  const sb = USA_SECTION_B[ktId];
-  const capLessonId = CAPSTONE_LESSON_BY_KT[ktId];
-  const capLesson = LESSON_MAP[capLessonId];
-  if (!capLesson) throw new Error(`Missing capstone lesson ${capLessonId}`);
-  const qs = (capLesson.exam_practice && capLesson.exam_practice.questions) || [];
-  const q3a = qs.find((q) => q.type === 'utility_8m') || {};
-  const q3b = qs.find((q) => q.type === 'interp_diff_4m') || {};
-  const q3c = qs.find((q) => q.type === 'interp_why_4m') || {};
-  const q3d = qs.find((q) => q.type === 'verdict_16m') || {};
+function renderV3LessonMarkScheme(cfg, lessonData, ktNum, idxInKt) {
+  const p1 = 4 + idxInKt * 2;
+  const p2 = p1 + 1;
+  const qs = (lessonData.exam_practice && lessonData.exam_practice.questions) || [];
+  const meta = V3_MS_META[cfg.id];
+  const subTitle = (lessonData.title || cfg.title || '')
+    .replace(/^(?:KT|Key Topic)\s*\d+(?:\.\d+)?\s*:?\s*/i, '')
+    .trim();
+
+  let rightBlockHtml = '';
+  if (meta.kind === 'q1') {
+    const qVis = qs[meta.qIdx] || qs[0] || {};
+    rightBlockHtml = `
+      <div class="sub-q-block">
+        <div class="sub-q-header"><span>Page ${p2} &bull; Step 1: Source A Visual Notes Crib</span><span class="tariff-chip">AO3 Visual Inspection</span></div>
+        <div class="clue-box"><strong>4 Source Note Prompts:</strong> ${meta.noteCrib}</div>
+      </div>
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header"><span>Page ${p2} &bull; Step 2: Question 1 — Source A Inference</span><span class="tariff-chip">4 Marks (AO3)</span></div>
+        <div class="stem-line">${esc(qVis.question || '')}</div>
+        <div class="clue-box"><strong>Edexcel Paper 3 Q1 Tariff (4 Marks):</strong> 2 &times; (1m valid inference in own words + 1m exact visual detail). Zero credit for outside knowledge.</div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>${formatProseHtml(qVis.model || '')}</div>
+      </div>`;
+  } else if (meta.kind === 'q2') {
+    const q2 = qs.find((q) => q.type === 'causation_12m') || qs[1] || {};
+    const stim = q2.stimulus || cfg.stimulus || [];
+    rightBlockHtml = `
+      <div class="sub-q-block">
+        <div class="sub-q-header"><span>Page ${p2} &bull; Question 2: Explain Why (Causation)</span><span class="tariff-chip">12 Marks (AO1: 6, AO2: 6)</span></div>
+        <div class="stem-line">${esc(q2.question || cfg.examStem)}</div>
+        <div style="font-size: 0.81rem; color: #475569; margin-bottom: 6px;"><strong>Stimulus bullets:</strong> &bull; ${esc(stim[0] || '')} &nbsp;&bull;&nbsp; ${esc(stim[1] || '')}</div>
+        <div class="clue-box"><strong>Level 4 (10–12m):</strong> Coherent, sustained explanation across 3 linked causal paragraphs tied directly to the question focus with precise own knowledge. No ranking required.</div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>${formatProseHtml(q2.model || (q2.model_tiers && q2.model_tiers.tier_12m && q2.model_tiers.tier_12m.text) || '', 'explain_why_12')}</div>
+      </div>`;
+  } else if (meta.kind === 'q3a_lab') {
+    const q3a = qs[meta.qIdx] || {};
+    rightBlockHtml = `
+      <div class="sub-q-block">
+        <div class="sub-q-header"><span>Page ${p2} &bull; Source B &amp; C AO3 Utility Notes Crib</span><span class="tariff-chip">AO3 Single-Source Utility Lab</span></div>
+        <div style="font-size: 0.80rem; color: #475569; margin-bottom: 6px;"><strong>Printed Sources:</strong> ${meta.sourcesDesc}</div>
+        <div class="clue-box">${meta.auditPoints}<br>&bull; <strong>Step 3:</strong> Evaluate <em>one</em> source separately — never combine sources in a Q3(a) paragraph.</div>
+        <div class="model-box"><div class="wagoll-label">Reference Grade 9 Utility Benchmark (8 / 8 Marks):</div>${formatProseHtml(q3a.model || (q3a.model_tiers && q3a.model_tiers.tier_8m && q3a.model_tiers.tier_8m.text) || '', 'utility_8m')}</div>
+      </div>`;
+  } else if (meta.kind === 'q3b') {
+    const q3b = qs[meta.qIdx] || {};
+    rightBlockHtml = `
+      <div class="sub-q-block"><div class="sub-q-header"><span>Page ${p2} &bull; Step 1: Comparison Audit Crib</span><span class="tariff-chip">AO4 Practice Audit</span></div><div class="clue-box">${meta.auditNotes}</div></div>
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header"><span>Page ${p2} &bull; Step 2: Question 3(b) — Main Difference</span><span class="tariff-chip">4 Marks (AO4)</span></div>
+        <div class="stem-line">${esc(q3b.question || '')}</div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>${formatProseHtml(q3b.model || (q3b.model_tiers && q3b.model_tiers.tier_4m && q3b.model_tiers.tier_4m.text) || '')}</div>
+      </div>`;
+  } else if (meta.kind === 'q3c') {
+    const q3c = qs[meta.qIdx] || {};
+    rightBlockHtml = `
+      <div class="sub-q-block"><div class="sub-q-header"><span>Page ${p2} &bull; Step 1: Evidence-Matching Crib</span><span class="tariff-chip">AO4 Source-to-View Matching</span></div><div class="clue-box">${meta.auditNotes}</div></div>
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header"><span>Page ${p2} &bull; Step 2: Question 3(c) — Why Views Differ</span><span class="tariff-chip">4 Marks (AO4)</span></div>
+        <div class="stem-line">${esc(q3c.question || '')}</div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>${formatProseHtml(q3c.model || (q3c.model_tiers && q3c.model_tiers.tier_4m && q3c.model_tiers.tier_4m.text) || '')}</div>
+      </div>`;
+  } else {
+    const q3d = qs[meta.qIdx] || {};
+    rightBlockHtml = `
+      <div class="sub-q-block"><div class="sub-q-header"><span>Page ${p2} &bull; Step 1: Criteria &amp; Balance Plan Crib</span><span class="tariff-chip">AO4 Micro-Lab</span></div><div class="clue-box">${meta.auditNotes}</div></div>
+      <div class="sub-q-block" style="margin-top: 12px;">
+        <div class="sub-q-header"><span>Page ${p2} &bull; Step 2: Question 3(d) — Verdict Micro-Lab</span><span class="tariff-chip">Full 16m+4 SPaG in Assessment Pack</span></div>
+        <div class="stem-line">${esc(q3d.question || '')}</div>
+        <div class="model-box"><div class="wagoll-label">Reference Grade 9 Essay WAGOLL (16 / 16 + 4 SPaG):</div>${formatProseHtml(q3d.model || (q3d.model_tiers && q3d.model_tiers.tier_16m && q3d.model_tiers.tier_16m.text) || '', 'evaluative_essay_16m')}</div>
+      </div>`;
+  }
 
   return `
-    <div class="q-card break-page" style="border-color: #0f284e;">
+    <div class="q-card lesson-card">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #0f284e;">Printed Workbook Pages 16–19 &bull; Section B Capstone Key</span>
-        <span class="spec-pill">Key Topic ${ktNum} Assessment &bull; Linked Digital Capstone: ${esc(capLessonId)}</span>
+        <span class="page-pill">Printed Workbook pp. ${p1}–${p2}</span>
+        <span class="spec-pill">KT ${ktNum}.${cfg.lessonNum} &bull; GCSE v3 Skills-First Spread</span>
       </div>
-      <div class="q-title">Section B Capstone Mark Scheme &amp; Grade 9 WAGOLLs (32 Marks + 4 SPaG)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
-        <strong>Enquiry Focus:</strong> ${esc(sb.enquiryTopic)} &bull; Audio tours for Sources B &amp; C live in Digital Hub Lesson <code>${esc(capLessonId)}</code>.
-      </div>
-
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 16–17 &bull; Question 3(a): Source Utility (Sources B &amp; C)</span>
-          <span class="tariff-chip">8 Marks (AO3 Source Evaluation)</span>
-        </div>
-        <div class="stem-line">${esc(sb.q3a.stem)}</div>
-        <div style="font-size: 0.80rem; color: #475569; margin-bottom: 6px;">
-          <strong>Printed Sources:</strong> Source B (<em>${esc(sb.sourceB.heading)}</em>) &amp; Source C (<em>${esc(sb.sourceC.heading)}</em>)
-        </div>
-        <div class="clue-box">
-          <strong>Edexcel Paper 3 Q3(a) Utility Tariff (8 Marks — AO3):</strong><br>
-          &bull; <strong>Level 1 (1–2m):</strong> Simple judgements on utility from surface content or undeveloped provenance statements.<br>
-          &bull; <strong>Level 2 (3–5m):</strong> Reasoned judgements supported by content OR provenance evaluation with some contextual knowledge.<br>
-          &bull; <strong>Level 3 (6–8m):</strong> Sustained evaluation of <strong>BOTH Sources B and C</strong> for the enquiry, balancing Content + Provenance (Nature, Origin, Purpose) + Contextual Knowledge. Note: Do not dismiss propaganda/partisan bias—explain what its motive reveals.
-        </div>
-        <div class="model-box">
-          <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          ${formatProseHtml(q3a.model || '', 'utility_8m')}
-        </div>
-      </div>
-
-      <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 17 &bull; Question 3(b): Main Difference Between Interpretations 1 &amp; 2</span>
-          <span class="tariff-chip">4 Marks (AO4)</span>
-        </div>
-        <div class="stem-line">${esc(sb.q3b.stem)}</div>
-        <div class="clue-box">
-          <strong>Edexcel Paper 3 Q3(b) Tariff (4 Marks — AO4):</strong><br>
-          &bull; <strong>Level 1 (1–2m):</strong> Identifies a surface detail difference or supports only one interpretation.<br>
-          &bull; <strong>Level 2 (3–4m):</strong> Explains ONE fundamental difference in overall view/argument AND backs BOTH Interpretation 1 and Interpretation 2 with exact quotes or details.
-        </div>
-        <div class="model-box">
-          <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          ${formatProseHtml(q3b.model || '')}
-        </div>
-      </div>
-
-      <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 18 &bull; Question 3(c): Why Interpretations 1 &amp; 2 Give Different Views</span>
-          <span class="tariff-chip">4 Marks (AO4)</span>
-        </div>
-        <div class="stem-line">${esc(sb.q3c.stem)}</div>
-        <div class="clue-box">
-          <strong>Edexcel Paper 3 Q3(c) Tariff (4 Marks — AO4):</strong><br>
-          Valid reasons include: historians placed different weight on Sources B &amp; C (match Int 1 to one source and Int 2 to the other), asked different historical questions, or wrote from different hindsight/focuses. Back the link with brief quotes from both interpretations and sources for 4/4.
-        </div>
-        <div class="model-box">
-          <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          ${formatProseHtml(q3c.model || '')}
-        </div>
-      </div>
-
-      <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Pages 18–19 &bull; Question 3(d): Evaluative Essay on Interpretations</span>
-          <span class="tariff-chip">16 Marks (AO4) + 4 SPaG = 20 Marks</span>
-        </div>
-        <div class="stem-line">${esc(sb.q3d.stem)}</div>
-        <div class="clue-box">
-          <strong>Edexcel Paper 3 Q3(d) Tariff (16 Marks + 4 SPaG):</strong><br>
-          &bull; <strong>Level 1 (1–4m):</strong> Simple agreement/disagreement using generalised statements.<br>
-          &bull; <strong>Level 2 (5–8m):</strong> Explains agreement/disagreement by selecting points from the extracts with limited own knowledge.<br>
-          &bull; <strong>Level 3 (9–12m):</strong> Evaluates both interpretations using accurate contextual knowledge to reach a supported judgement.<br>
-          &bull; <strong>Level 4 (13–16m):</strong> Sustained, criteria-led evaluation judging both interpretations side-by-side with precise own knowledge and an explicit verdict.<br>
-          &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High performance with specialist historical terminology (4m).
-        </div>
-        <div class="model-box">
-          <div class="wagoll-label">Grade 9 Evaluative Essay WAGOLL (16 / 16 + 4 SPaG):</div>
-          ${formatProseHtml(q3d.model || '', 'evaluative_essay_16m')}
-        </div>
-      </div>
+      <div class="q-title">${esc(subTitle)}</div>
+      <div style="font-size: 0.86rem; color: #334155; margin-bottom: 10px;"><strong>Enquiry Question (Page ${p1}):</strong> ${esc(lessonData.enquiry || cfg.enquiryQuestion)}</div>
+      ${renderStageCribTable(lessonData, p1)}
+      ${rightBlockHtml}
     </div>`;
 }
 
 function renderKtMarkSchemeBody(ktId) {
   const ktMeta = USA_KEY_TOPICS_METADATA[ktId];
   const ktNum = ktMeta.keyTopicNum;
+  const cover = COVER_DETAILS[ktId];
   const cfgs = USA_ENQUIRY_CONFIGS[ktId] || [];
 
   const anchorRows = (ktMeta.milestones || [])
-    .map((m) => `<tr><td style="font-weight: 800; width: 145px; white-space: nowrap;">${esc(m.date)}</td><td><strong>${esc(m.title)}:</strong> ${esc(m.text)}</td></tr>`)
+    .map((m) => `<tr><td style="font-weight: 800; width: 130px; white-space: nowrap;">${esc(m.date)}</td><td>${esc(m.title)}</td></tr>`)
     .join('\n');
 
   let out = `
     <div class="banner">
-      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #bfdbfe; font-weight: 800;">
+      <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a7f3d0; font-weight: 800;">
         HistoryStep &bull; Page-Matched Teacher Mark Scheme, Stage Cribs &amp; Grade 9 WAGOLLs
       </div>
-      <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">
-        Key Topic ${ktNum}: ${esc(ktMeta.title)}
-      </h1>
-      <div style="font-size: 0.88rem; color: #eff6ff;">
-        Matches 20-Page Printed Pupil Workbook Page-for-Page (Pages 1–20) &bull; Pearson Edexcel GCSE History Paper 3 (Option 33 / 1HI0/33)
-      </div>
+      <h1 style="margin: 5px 0 4px 0; font-size: 1.42rem;">Key Topic ${ktNum}: ${esc(ktMeta.title)}</h1>
+      <div style="font-size: 0.88rem; color: #ecfdf5;">Matches 12-Page Printed Pupil Workbook Page-for-Page (Pages 1–12) &bull; Pearson Edexcel GCSE History Paper 3 (Option 33 / 1HI0/33)</div>
     </div>
-
     <div class="q-card" style="padding: 13px 18px;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Front Cover (p.1) &amp; Back Cover (p.20)</span>
-        <span class="spec-pill">${esc(ktMeta.heroImage.title)} (${esc(ktMeta.heroImage.date)})</span>
+        <span class="page-pill" style="background: #334155;">Printed Front Cover (p.1) &amp; Back Cover (p.12)</span>
+        <span class="spec-pill">${esc(cover.title)} (${esc(cover.date)})</span>
       </div>
-      <div style="font-size: 0.87rem; line-height: 1.52; margin-bottom: 10px;">
-        <strong>Cover Class Discussion Focus:</strong> <em>${esc(ktMeta.heroImage.hingeQuestion || ktMeta.heroImage.caption)}</em>
-      </div>
-      <table class="level-table">
-        <thead><tr><th>Anchor Date (p.20)</th><th>Core Specification Event to Know Cold</th></tr></thead>
-        <tbody>${anchorRows}</tbody>
-      </table>
-    </div>
-  `;
+      <div style="font-size: 0.87rem; line-height: 1.52; margin-bottom: 10px;"><strong>Cover Class Discussion Prompt:</strong> <em>${esc(cover.discussionPrompt)}</em></div>
+      <table class="level-table"><thead><tr><th>Anchor Date (p.12)</th><th>Core Specification Event to Know Cold</th></tr></thead><tbody>${anchorRows}</tbody></table>
+    </div>`;
 
   out += renderTimelineKeySection(ktId, ktNum, ktMeta);
-
   cfgs.forEach((cfg, idxInKt) => {
     const lessonData = LESSON_MAP[cfg.id];
-    if (!lessonData) throw new Error(`Missing lesson data for ${cfg.id}`);
-    out += renderEnquiryLessonMarkScheme(cfg, lessonData, ktNum, idxInKt);
+    out += renderV3LessonMarkScheme(cfg, lessonData, ktNum, idxInKt);
   });
 
-  out += renderSectionBCapstoneMarkScheme(ktId, ktNum);
+  const capLessonId = CAPSTONE_LESSON_BY_KT[ktId];
+  out += `
+    <div class="q-card break-page" style="border-color: #0f284e;">
+      <div class="page-pill-row">
+        <span class="page-pill" style="background: #0f284e;">Companion Tier 3 &bull; Paper 3 Assessment Pack</span>
+        <span class="spec-pill">Key Topic ${ktNum} &bull; Zero Source Overlap with KT${ktNum} Workbook</span>
+      </div>
+      <div class="q-title">Full Section B Exam Suite (Q3a&ndash;Q3d, 32 Marks + 4 SPaG)</div>
+      <div style="font-size: 0.87rem; line-height: 1.5; color: #1e293b;">
+        The full uninterrupted <strong>Q3(a)&ndash;Q3(d)</strong> exam suite for Key Topic ${ktNum} (${RESERVED_PACK_SUMMARY[ktId]}) is published separately in the companion <strong>Paper 3 Assessment Pack &amp; Loose Insert</strong> and remains available inside digital lesson <code>${esc(capLessonId)}</code>.
+      </div>
+    </div>`;
   return out;
 }
 
@@ -434,34 +326,33 @@ function wrapMarkSchemeHtml(docTitle, innerBodyHtml) {
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${esc(docTitle)}</title>
   <style>
     * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
     body { margin: 0 auto; padding: 22px; background: #f8fafc; color: #0f172a; max-width: 940px; }
-    .banner { background: linear-gradient(135deg, #0f284e 0%, #1d4ed8 100%); color: #ffffff; padding: 20px 24px; border-radius: 10px; margin-bottom: 18px; }
+    .banner { background: linear-gradient(135deg, #065f46 0%, #047857 100%); color: #ffffff; padding: 20px 24px; border-radius: 10px; margin-bottom: 18px; }
     .q-card { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 16px 18px; margin-bottom: 16px; }
     .page-pill-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
     .page-pill { background: #0f172a; color: #ffffff; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; padding: 3px 9px; border-radius: 4px; }
     .spec-pill { background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
     .q-title { font-weight: 800; font-size: 1.08rem; color: #0f172a; margin-bottom: 5px; }
     .sub-q-block { border-top: 1px solid #e2e8f0; padding-top: 10px; }
-    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.80rem; font-weight: 800; color: #1d4ed8; text-transform: uppercase; margin-bottom: 4px; gap: 8px; flex-wrap: wrap; }
-    .tariff-chip { background: #eff6ff; color: #1e3a8a; border: 1px solid #bfdbfe; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
+    .sub-q-header { display: flex; justify-content: space-between; align-items: center; font-size: 0.80rem; font-weight: 800; color: #047857; text-transform: uppercase; margin-bottom: 4px; gap: 8px; flex-wrap: wrap; }
+    .tariff-chip { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; padding: 1px 7px; border-radius: 4px; font-size: 0.71rem; font-weight: 700; text-transform: none; }
     .stem-line { font-weight: 700; font-size: 0.92rem; color: #0f172a; margin-bottom: 7px; line-height: 1.38; }
-    .clue-box { background: #f0f9ff; border-left: 4px solid #0284c7; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-bottom: 8px; color: #1e293b; }
+    .clue-box { background: #f0fdf4; border-left: 4px solid #059669; padding: 8px 11px; border-radius: 4px; font-size: 0.80rem; line-height: 1.45; margin-bottom: 8px; color: #1e293b; }
     .model-box { background: #f8fafc; border: 1px solid #cbd5e1; padding: 11px 13px; border-radius: 6px; font-size: 0.87rem; line-height: 1.56; color: #0f172a; }
-    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #1e3a8a; margin-bottom: 4px; letter-spacing: 0.03em; }
+    .wagoll-label { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; color: #047857; margin-bottom: 4px; letter-spacing: 0.03em; }
     .level-table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 0.79rem; line-height: 1.42; }
     .level-table th, .level-table td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; vertical-align: top; }
     .level-table th { background: #f1f5f9; color: #0f172a; font-weight: 800; }
-    .print-btn { background: #1d4ed8; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
-    ${buildGcseNqtPrintCss('#1d4ed8')}
+    .print-btn { background: #047857; color: #ffffff; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem; }
+    ${buildGcseNqtPrintCss('#047857')}
   </style>
 </head>
 <body>
   <div class="no-print" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
-    <a href="/?unit=usa&view=lessons" style="color: #1d4ed8; text-decoration: none; font-weight: 700; font-size: 0.9rem;">&larr; Back to The USA 1954–75 Hub</a>
+    <a href="/?unit=usa&view=lessons" style="color: #047857; text-decoration: none; font-weight: 700; font-size: 0.9rem;">&larr; Back to USA 1954–75 Hub</a>
     <button class="print-btn" onclick="window.print()">Print Teacher Mark Scheme &amp; WAGOLLs</button>
   </div>
   ${innerBodyHtml}
@@ -477,9 +368,8 @@ async function run() {
   fs.mkdirSync(UNIT_DIR, { recursive: true });
   fs.mkdirSync(PDFS_DIR, { recursive: true });
 
-  const ktIds = ['KT1', 'KT2', 'KT3', 'KT4'];
+  const allKtIds = ['KT1', 'KT2', 'KT3', 'KT4'];
   const masterBodies = [];
-  const ktPdfPaths = [];
 
   const chromePath =
     process.env.PUPPETEER_EXECUTABLE_PATH ||
@@ -494,59 +384,44 @@ async function run() {
   });
 
   try {
-    for (const ktId of ktIds) {
+    for (const ktId of allKtIds) {
       const bodyHtml = renderKtMarkSchemeBody(ktId);
       masterBodies.push(bodyHtml);
-
-      const msHtml = wrapMarkSchemeHtml(
-        `Teacher Mark Scheme & WAGOLLs — The USA 1954–75 ${ktId} Workbook`,
-        bodyHtml,
-      );
+      const msHtml = wrapMarkSchemeHtml(`Teacher Mark Scheme & WAGOLLs — USA 1954–75 ${ktId} Workbook`, bodyHtml);
       const pubMsPath = path.join(PUBLIC_UNIT_DIR, `workbook_markscheme_${ktId}.html`);
-      const unitMsPath = path.join(UNIT_DIR, `workbook_markscheme_${ktId}.html`);
       fs.writeFileSync(pubMsPath, msHtml, 'utf8');
-      fs.writeFileSync(unitMsPath, msHtml, 'utf8');
+      fs.writeFileSync(path.join(UNIT_DIR, `workbook_markscheme_${ktId}.html`), msHtml, 'utf8');
 
       const pdfPath = path.join(PDFS_DIR, `usa_pupil_workbook_${ktId}_markscheme.pdf`);
       const page = await browser.newPage();
       await page.goto('file:///' + pubMsPath.replace(/\\/g, '/'), { waitUntil: 'networkidle0', timeout: 60000 });
-      const pdfBuf = await page.pdf({
-        format: 'A4',
-        printBackground: true,
-        preferCSSPageSize: true,
-        timeout: 120000,
-      });
+      const pdfBuf = await page.pdf({ format: 'A4', printBackground: true, preferCSSPageSize: true, timeout: 120000 });
       await page.close();
       const tmpPdf = `${pdfPath}.tmp.${process.pid}`;
       fs.writeFileSync(tmpPdf, pdfBuf);
       try { fs.unlinkSync(pdfPath); } catch (_) {}
       fs.renameSync(tmpPdf, pdfPath);
 
+      const parsed = await pdfParse(fs.readFileSync(pdfPath));
       const szMiB = fs.statSync(pdfPath).size / (1024 * 1024);
-      if (szMiB >= 24) {
-        throw new Error(`❌ Mark Scheme PDF ${ktId} exceeded 24 MiB (${szMiB.toFixed(2)} MiB)!`);
-      }
-      ktPdfPaths.push(pdfPath);
-      console.log(`✅ Compiled USA Mark Scheme ${ktId} (${szMiB.toFixed(2)} MiB) -> ${pdfPath}`);
+      console.log(`✅ Compiled USA Mark Scheme ${ktId}: ${parsed.numpages} pages (${szMiB.toFixed(2)} MiB)`);
     }
   } finally {
     await browser.close();
   }
 
   const masterMsHtml = wrapMarkSchemeHtml(
-    'Complete Teacher Mark Scheme & WAGOLLs — The USA 1954–75 (KT1–KT4)',
+    'Complete Teacher Mark Scheme & WAGOLLs — USA 1954–75 (KT1–KT4)',
     masterBodies.join('\n<div style="page-break-before: always; break-before: page;"></div>\n'),
   );
-  const pubMasterMs = path.join(PUBLIC_UNIT_DIR, 'workbook_markscheme_MASTER.html');
-  const unitMasterMs = path.join(UNIT_DIR, 'workbook_markscheme_MASTER.html');
-  fs.writeFileSync(pubMasterMs, masterMsHtml, 'utf8');
-  fs.writeFileSync(unitMasterMs, masterMsHtml, 'utf8');
+  fs.writeFileSync(path.join(PUBLIC_UNIT_DIR, 'workbook_markscheme_MASTER.html'), masterMsHtml, 'utf8');
+  fs.writeFileSync(path.join(UNIT_DIR, 'workbook_markscheme_MASTER.html'), masterMsHtml, 'utf8');
 
   const mergedMs = await PDFDocument.create();
-  for (const p of ktPdfPaths) {
+  for (const k of allKtIds) {
+    const p = path.join(PDFS_DIR, `usa_pupil_workbook_${k}_markscheme.pdf`);
     const doc = await PDFDocument.load(fs.readFileSync(p));
-    const copied = await mergedMs.copyPages(doc, doc.getPageIndices());
-    copied.forEach((pg) => mergedMs.addPage(pg));
+    (await mergedMs.copyPages(doc, doc.getPageIndices())).forEach((pg) => mergedMs.addPage(pg));
   }
   const masterPdfPath = path.join(PDFS_DIR, 'usa_pupil_workbook_master_markscheme.pdf');
   const masterBytes = await mergedMs.save({ useObjectStreams: true });
@@ -555,12 +430,7 @@ async function run() {
   try { fs.unlinkSync(masterPdfPath); } catch (_) {}
   fs.renameSync(tmpMaster, masterPdfPath);
   const masterMiB = masterBytes.length / (1024 * 1024);
-  if (masterMiB >= 18) {
-    throw new Error(`❌ Master Mark Scheme PDF exceeded 18 MiB (${masterMiB.toFixed(2)} MiB)!`);
-  }
-  console.log(
-    `✅ Merged USA Master Mark Scheme (${mergedMs.getPageCount()} pages, ${masterMiB.toFixed(2)} MiB) -> ${masterPdfPath}`,
-  );
+  console.log(`✅ Merged USA Master Mark Scheme (${mergedMs.getPageCount()} pages, ${masterMiB.toFixed(2)} MiB)`);
 }
 
 if (require.main === module) {

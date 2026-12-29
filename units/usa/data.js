@@ -1957,6 +1957,57 @@ window.UNIT_DATA = {
                 "verdict": "AO3 Level 3 (8 marks). Balanced, analytical evaluation of both Sources B and C integrating exact textual/visual details, precise Option 33 contextual knowledge, and bespoke Nature/Origin/Purpose provenance reasoning."
               }
             }
+          },
+          {
+            "tariff": "4 marks",
+            "type": "inference_4m",
+            "marks": 4,
+            "workbook_source": "v3_classroom_lab",
+            "lab_tag": "kt1_l1_q1",
+            "inWorkbook": true,
+            "question": "Give two things you can infer from Source A about racial segregation in the American South in the early 1950s. [4 marks]",
+            "prompt": "Give two distinct, valid inferences from Source A, supporting each with one exact visual detail.",
+            "examiner_tip": "Do not copy the sign text alone as an inference. Deduce what it shows about daily life, public authority, or control in the South.",
+            "scaffolding": {
+              "button_label": "Sentence Starters",
+              "sentence_starters": [
+                "(i) What I can infer: ...",
+                "Details in the source that tell me this: ...",
+                "(ii) What I can infer: ...",
+                "Details in the source that tell me this: ..."
+              ]
+            },
+            "sources": [
+              {
+                "label": "Source A",
+                "image": "/units/usa/assets/sources/colored-waiting-room-sign.jpg",
+                "provenance": "Photograph of a segregated waiting room sign in the American South, early 1950s."
+              }
+            ],
+            "model": "<p><strong>(i) What I can infer:</strong> Segregation was publicly displayed and treated as normal daily routine.<br><strong>Details in the source that tell me this:</strong> A bold metal sign reads “COLORED” above a brick building.</p><p><strong>(ii) What I can infer:</strong> Black travellers were deliberately separated from white passengers by official rules.<br><strong>Details in the source that tell me this:</strong> A large painted arrow directs them toward a separate “WAITING ROOM”.</p>",
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 · Literal Description Only",
+                "score": "1 / 4",
+                "level": "Level 1",
+                "text": "<p>Source A shows a sign that says “Colored Waiting Room” with an arrow pointing left above a brick building.</p>",
+                "verdict": "AO3 (1/4) — Copies visual details without making a valid inference in your own words."
+              },
+              "tier_2m": {
+                "title": "2/4 · One Supported Inference",
+                "score": "2 / 4",
+                "level": "Level 1",
+                "text": "<p>I can infer that Black and white people were kept apart in public spaces. The sign hangs overhead and says “COLORED” with an arrow pointing to a separate waiting room.</p>",
+                "verdict": "AO3 (2/4) — One supported inference; add a second distinct inference with visual proof for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 · Two Supported Inferences",
+                "score": "4 / 4",
+                "level": "Level 2",
+                "text": "<p><strong>(i) What I can infer:</strong> Segregation was publicly displayed and treated as normal daily routine.<br><strong>Details in the source that tell me this:</strong> A bold metal sign reads “COLORED” above a brick building.</p><p><strong>(ii) What I can infer:</strong> Black travellers were deliberately separated from white passengers by official rules.<br><strong>Details in the source that tell me this:</strong> A large painted arrow directs them toward a separate “WAITING ROOM”.</p>",
+                "verdict": "AO3 (4/4) — Two distinct, valid inferences clearly supported by exact visual details."
+              }
+            }
           }
         ],
         "stimulus": [
@@ -6009,6 +6060,61 @@ window.UNIT_DATA = {
             ],
             "spag": 4,
             "spag_marks": 4
+          },
+          {
+            "tariff": "8 marks",
+            "type": "utility_8m",
+            "marks": 8,
+            "workbook_source": "v3_classroom_lab",
+            "lab_tag": "kt1_l3_q3a",
+            "inWorkbook": true,
+            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the Montgomery Bus Boycott (1955–56)? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "prompt": "Evaluate Source B and Source C separately: integrate Content, one specific Provenance point (Nature, Origin, or Purpose), and Historical Context.",
+            "examiner_tip": "Do not compare the two sources or write an overall conclusion — award marks strictly through two focused paragraphs.",
+            "scaffolding": {
+              "button_label": "Utility Checklist",
+              "sentence_starters": [
+                "Source B is useful because it shows... From my own knowledge... Its origin/purpose affects reliability because...",
+                "Source C is useful because it reveals... Contextual knowledge confirms... Because it is an oral history recorded in 1972..."
+              ]
+            },
+            "sources": [
+              {
+                "label": "Source B",
+                "image": "/images/usa/kt1/usa_l03_rosa_parks_police_report_1955_nara.jpg",
+                "provenance": "Montgomery Police Department incident report recording the arrest of Rosa Parks, 1 December 1955 (Warrant #14254).",
+                "text": "Official police arrest form signed by Officers F.B. Day and D.W. Mixon recording that Rosa Parks refused to move back on a Montgomery bus and was charged under Chapter 6, Section 11 of the Montgomery City Code."
+              },
+              {
+                "label": "Source C",
+                "provenance": "Oral history account by Reverend B.J. Simms on directing the Montgomery volunteer carpool fleet, recorded in 1972.",
+                "text": "We had over three hundred cars running every morning from five o'clock until nine, and from four in the afternoon until eight at night. We established forty-eight dispatch stations all over Montgomery. The white police commissioner tried to break the car pools by arresting our drivers for carrying more passengers than insurance allowed, and insurance companies cancelled policies on church vehicles. But we kept rollin'."
+              }
+            ],
+            "model": "<p>Source B is very useful for showing the official legal spark of the Montgomery Bus Boycott on 1 December 1955. The typed police report records that bus driver J.F. Blake signed Warrant #14254 and that Rosa Parks was charged under Chapter 6, Section 11 of the city code for refusing to leave the white section. From my own knowledge, Parks was already secretary of the local NAACP, and her arrest gave organisers the legal test case that eventually reached the Supreme Court in Browder v. Gayle in 1956. Because it is a routine police form completed at 7:00 pm on the evening of the arrest, it is highly reliable on the date, place, and law used, though its brief bureaucratic format ignores the decades of Black frustration behind Parks’ stand.</p><p>Source C is also highly useful because it explains how the boycott stayed organised for 381 days despite white hostility. Reverend B.J. Simms recalls running over three hundred volunteer cars across forty-eight dispatch stations during morning and evening rush hours, while police harassed drivers and insurers cancelled policies. Context confirms that private donations, Black church collections, and carpools stopped thousands of workers from returning to the buses, cutting bus revenue sharply. However, as an oral history recorded sixteen years later in 1972 by a key organiser, Simms may slightly polish the smooth efficiency of the system and say less about ordinary walkers.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 · Simple Content Summary",
+                "score": "2 / 8",
+                "level": "Level 1",
+                "text": "<p>Source B is useful because it is a police report about Rosa Parks being arrested on a bus in December 1955. Source C is useful because it tells us about the three hundred cars people used to get to work during the boycott instead of riding the buses.</p>",
+                "verdict": "AO3 (2/8) — Repeats content with no contextual knowledge or provenance evaluation."
+              },
+              "tier_5m": {
+                "title": "5/8 · Good Content & Context",
+                "score": "5 / 8",
+                "level": "Level 2",
+                "text": "<p>Source B is useful because it gives the exact date and law used to arrest Rosa Parks on 1 December 1955 for sitting in the white section of the bus. From my own knowledge, this arrest triggered the 381-day Montgomery Bus Boycott led by the MIA and helped push the case toward the Supreme Court ruling in Browder v. Gayle. It is a police form, so it reliably shows the official charge, even though it ignores wider anger about segregation. Source C is useful because Reverend Simms explains how forty-eight dispatch stations and three hundred cars kept Black workers travelling even when insurers cancelled policies. It was recorded in 1972, so he might forget some smaller problems during the year-long protest, but his account shows why the boycott lasted so long.</p>",
+                "verdict": "AO3 (5/8) — Solid content, context, and basic provenance; evaluate provenance limits more sharply for Level 3."
+              },
+              "tier_8m": {
+                "title": "8/8 · Full Integrated Analysis",
+                "score": "8 / 8",
+                "level": "Level 3",
+                "text": "<p>Source B is very useful for showing the official legal spark of the Montgomery Bus Boycott on 1 December 1955. The typed police report records that bus driver J.F. Blake signed Warrant #14254 and that Rosa Parks was charged under Chapter 6, Section 11 of the city code for refusing to leave the white section. From my own knowledge, Parks was already secretary of the local NAACP, and her arrest gave organisers the legal test case that eventually reached the Supreme Court in Browder v. Gayle in 1956. Because it is a routine police form completed at 7:00 pm on the evening of the arrest, it is highly reliable on the date, place, and law used, though its brief bureaucratic format ignores the decades of Black frustration behind Parks’ stand.</p><p>Source C is also highly useful because it explains how the boycott stayed organised for 381 days despite white hostility. Reverend B.J. Simms recalls running over three hundred volunteer cars across forty-eight dispatch stations during morning and evening rush hours, while police harassed drivers and insurers cancelled policies. Context confirms that private donations, Black church collections, and carpools stopped thousands of workers from returning to the buses, cutting bus revenue sharply. However, as an oral history recorded sixteen years later in 1972 by a key organiser, Simms may slightly polish the smooth efficiency of the system and say less about ordinary walkers.</p>",
+                "verdict": "AO3 (8/8) — Integrates exact content, contextual knowledge, and specific provenance limits across both sources."
+              }
+            }
           }
         ],
         "stimulus": [
@@ -13869,6 +13975,61 @@ window.UNIT_DATA = {
                 "verdict": "AO3 Level 3 (8 marks). Balanced, analytical evaluation of both Sources B and C integrating exact textual/visual details, precise Option 33 contextual knowledge, and bespoke Nature/Origin/Purpose provenance reasoning."
               }
             }
+          },
+          {
+            "tariff": "8 marks",
+            "type": "utility_8m",
+            "marks": 8,
+            "workbook_source": "v3_classroom_lab",
+            "lab_tag": "kt2_l3_q3a",
+            "inWorkbook": true,
+            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the aims and methods of Malcolm X and the Black Power movement (1964–66)? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "prompt": "Evaluate Source B and Source C separately: integrate Content, one specific Provenance point, and Historical Context.",
+            "examiner_tip": "Do not judge propaganda or party manifestos as “useless” — explain what they genuinely reveal about movement aims and audience.",
+            "scaffolding": {
+              "button_label": "Utility Checklist",
+              "sentence_starters": [
+                "Source B is useful for revealing... Contextual knowledge shows... Its public purpose means...",
+                "Source C is useful because it sets out... From my own knowledge... As an official party platform..."
+              ]
+            },
+            "sources": [
+              {
+                "label": "Source B",
+                "image": "/units/usa/assets/sources/malcolm-x-newspaper.jpg",
+                "provenance": "Press photograph of Malcolm X holding the newspaper Muhammad Speaks with the headline “OUR FREEDOM CAN’T WAIT!”, c.1963–64.",
+                "text": "Malcolm X stands behind microphones raising a front page reading “OUR FREEDOM CAN’T WAIT!” above a report criticising slow progress."
+              },
+              {
+                "label": "Source C",
+                "provenance": "Excerpt from the Black Panther Party for Self-Defense Ten-Point Programme, published 15 October 1966.",
+                "text": "1. We want freedom. We want power to determine the destiny of our Black Community. 2. We want full employment for our people. 3. We want an end to the robbery by the white man of our Black Community. 4. We want decent housing, fit for the shelter of human beings. 7. We want an immediate end to POLICE BRUTALITY and MURDER of Black people. 8. We want freedom for all Black men held in federal, state, county and city prisons and jails. 10. We want land, bread, housing, education, clothing, justice and peace."
+              }
+            ],
+            "model": "<p>Source B is very useful for showing how Malcolm X challenged patient non-violent campaigning and pushed urgent Black self-assertion. Holding up the newspaper headline “OUR FREEDOM CAN’T WAIT!” in front of microphones shows him rejecting the slow pace of integration and speaking directly to Black audiences through independent media. From my own knowledge, Malcolm X built the Nation of Islam’s newspaper circulation into the hundreds of thousands, attracting young northern residents frustrated by poor housing and unemployment. Because this photograph captures a staged public press appearance, it highlights his sharp media message rather than the later split between Malcolm X and Elijah Muhammad in 1964.</p><p>Source C is equally useful because it records the exact economic, housing, and policing demands of the newly founded Black Panther Party in October 1966. Points 1, 2, 4, and 7 call for full employment, decent housing, community control, and an immediate end to police brutality. Context confirms that Huey Newton and Bobby Seale formed the Panthers in Oakland to patrol police arrests and later launched survival programmes such as free breakfasts for children. Because the Ten-Point Programme was written to recruit members and justify their agenda, it presents noble ideals boldly while saying little about the armed confrontations that soon drew fierce FBI repression.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 · Simple Content Summary",
+                "score": "2 / 8",
+                "level": "Level 1",
+                "text": "<p>Source B shows Malcolm X holding a newspaper saying freedom cannot wait while standing at microphones. Source C is useful because it lists what the Black Panthers wanted for Black communities, including freedom, full employment, decent housing, and an immediate end to police brutality and murder against ordinary people.</p>",
+                "verdict": "AO3 (2/8) — Paraphrases details without contextual knowledge or provenance analysis."
+              },
+              "tier_5m": {
+                "title": "5/8 · Good Content & Context",
+                "score": "5 / 8",
+                "level": "Level 2",
+                "text": "<p>Source B is useful because it shows Malcolm X rejecting slow civil rights progress and using Muhammad Speaks to reach supporters across northern cities. From my own knowledge, many young northern Black residents felt the Civil Rights Acts had not solved poverty, poor housing, or unfair policing, so Malcolm X gained strong support and shaped later Black Power ideas. Source C is useful because the Ten-Point Programme sets out demands for employment, decent housing, community control, and ending police brutality. As it was written by the Black Panthers in October 1966 to win new members, it clearly promotes their bold goals for the community, though it leaves out their later armed clashes with police officers.</p>",
+                "verdict": "AO3 (5/8) — Sound content, context, and provenance on C; sharpen provenance evaluation of Source B for Level 3."
+              },
+              "tier_8m": {
+                "title": "8/8 · Full Integrated Analysis",
+                "score": "8 / 8",
+                "level": "Level 3",
+                "text": "<p>Source B is very useful for showing how Malcolm X challenged patient non-violent campaigning and pushed urgent Black self-assertion. Holding up the newspaper headline “OUR FREEDOM CAN’T WAIT!” in front of microphones shows him rejecting the slow pace of integration and speaking directly to Black audiences through independent media. From my own knowledge, Malcolm X built the Nation of Islam’s newspaper circulation into the hundreds of thousands, attracting young northern residents frustrated by poor housing and unemployment. Because this photograph captures a staged public press appearance, it highlights his sharp media message rather than the later split between Malcolm X and Elijah Muhammad in 1964.</p><p>Source C is equally useful because it records the exact economic, housing, and policing demands of the newly founded Black Panther Party in October 1966. Points 1, 2, 4, and 7 call for full employment, decent housing, community control, and an immediate end to police brutality. Context confirms that Huey Newton and Bobby Seale formed the Panthers in Oakland to patrol police arrests and later launched survival programmes such as free breakfasts for children. Because the Ten-Point Programme was written to recruit members and justify their agenda, it presents noble ideals boldly while saying little about the armed confrontations that soon drew fierce FBI repression.</p>",
+                "verdict": "AO3 (8/8) — Balances sharp content, exact context, and nuanced provenance for both sources."
+              }
+            }
           }
         ],
         "stimulus": [
@@ -16246,6 +16407,73 @@ window.UNIT_DATA = {
             ],
             "spag": 4,
             "spag_marks": 4
+          },
+          {
+            "tariff": "4 marks",
+            "type": "interp_why_4m",
+            "marks": 4,
+            "workbook_source": "v3_classroom_lab",
+            "lab_tag": "kt2_l4_q3c",
+            "inWorkbook": true,
+            "question": "Question 3(c): Suggest one reason why Interpretations 1 and 2 give different views about the extent of civil rights progress by 1975. You may use Sources B and C to help explain your answer. [4 marks]",
+            "prompt": "Explain ONE clear reason why the historians reached different views, linking Interpretation 1 and Interpretation 2 directly to contrasting primary evidence (Sources B and C).",
+            "examiner_tip": "Do not judge the historians as biased — show that each gave greater weight to a different type of valid contemporary evidence.",
+            "scaffolding": {
+              "button_label": "Q3(c) Formula",
+              "sentence_starters": [
+                "The interpretations differ because the historians placed different weight on...",
+                "For example, Interpretation 1 reflects evidence like Source B, which shows...",
+                "By contrast, Interpretation 2 draws on evidence like Source C, which reveals..."
+              ]
+            },
+            "interpretations": [
+              {
+                "label": "Interpretation 1",
+                "provenance": "From a legal and political history of US civil rights legislation, 1964–75.",
+                "text": "Between 1964 and 1975, civil rights achieved a historic legal breakthrough. The Civil Rights Act (1964), Voting Rights Act (1965), and Fair Housing Act (1968) dismantled legal segregation, doubled Black voter registration across the Deep South, and opened federal courts and elected offices to thousands of African American citizens."
+              },
+              {
+                "label": "Interpretation 2",
+                "provenance": "From a social history of northern urban poverty and inequality by 1975.",
+                "text": "Despite new laws passed in Washington, everyday inequality remained entrenched for millions of Black Americans in 1975. De facto housing segregation, underfunded city schools, rising unemployment, and tense policing continued to restrict real economic freedom far beyond the formal end of southern Jim Crow signs."
+              }
+            ],
+            "sources": [
+              {
+                "label": "Source B",
+                "provenance": "Excerpt from the Civil Rights Act of 1968 (Fair Housing Act), signed 11 April 1968.",
+                "text": "Section 804: It shall be unlawful to refuse to sell or rent a dwelling to any person because of race, colour, religion, or national origin."
+              },
+              {
+                "label": "Source C",
+                "provenance": "Statement by Watts community organiser Tommy Jacquette, August 1965.",
+                "text": "We didn’t burn our own community; we burned the property of white slumlords and merchants who bled our people dry for generations. People felt trapped without fair jobs or decent housing."
+              }
+            ],
+            "model": "<p>The interpretations differ because the historians gave greater weight to different types of primary evidence when judging progress by 1975. Interpretation 1 focuses on official federal legislation such as Source B (the 1968 Fair Housing Act), which outlawed racial discrimination in renting and selling homes and confirms real legal progress. In contrast, Interpretation 2 relies on grassroots urban testimony such as Source C, showing ongoing frustration over poor housing, limited jobs, and everyday hardship that paper laws failed to solve quickly.</p>",
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 · Simple Assertion",
+                "score": "1 / 4",
+                "level": "Level 1",
+                "text": "<p>The historians give different views because they have different opinions about whether civil rights got better by 1975.</p>",
+                "verdict": "AO4 (1/4) — Generic statement with no link to evidence or sources."
+              },
+              "tier_2m": {
+                "title": "2/4 · Reason Without Both Sources",
+                "score": "2 / 4",
+                "level": "Level 1",
+                "text": "<p>The historians differ because they looked at different types of evidence from the period. Interpretation 1 looks at federal laws like the Fair Housing Act in Source B, while Interpretation 2 focuses more on urban poverty, unfair jobs, and bad housing.</p>",
+                "verdict": "AO4 (2/4) — Identifies differing evidence; explicitly link Interpretation 2 to Source C for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 · Evidence Weight Linked to Sources",
+                "score": "4 / 4",
+                "level": "Level 2",
+                "text": "<p>The interpretations differ because the historians gave greater weight to different types of primary evidence when judging progress by 1975. Interpretation 1 focuses on official federal legislation such as Source B (the 1968 Fair Housing Act), which outlawed racial discrimination in renting and selling homes and confirms real legal progress. In contrast, Interpretation 2 relies on grassroots urban testimony such as Source C, showing ongoing frustration over poor housing, limited jobs, and everyday hardship that paper laws failed to solve quickly.</p>",
+                "verdict": "AO4 (4/4) — Explains differing evidence weight and anchors both interpretations directly to Sources B and C."
+              }
+            }
           }
         ],
         "stimulus": [
@@ -18097,6 +18325,57 @@ window.UNIT_DATA = {
                 "badge": "Edexcel Benchmark",
                 "text": "<p>Source B is highly useful for an enquiry into why the United States struggled to stabilise South Vietnam in 1954–63 because it shows the severe geographical supply problem facing Saigon and US advisers. The MACV map highlights the 17th Parallel border alongside dashed red lines showing the Ho Chi Minh Trail winding through neighbouring Laos and Cambodia with arrows pointing into the Central Highlands and Saigon. From my own knowledge, after the National Liberation Front, or Vietcong, formed in December 1960, weapons and fighters poured south along these hidden border routes, leaving Diem's army unable to seal the countryside even after Kennedy expanded US advisers past sixteen thousand. Drawn in 1962 by MACV's Cartographic Section for military planners, its operational origin reliably reveals why border containment failed.</p><p>Source C is equally useful because it exposes the internal political collapse of Diem's government that US aid could not fix. The photograph captures elderly monk Thich Quang Duc burning to death in a busy Saigon street on 11 June 1963 while fellow monks watch in silent protest. Context confirms that Diem's rigged 1955 referendum, forced Strategic Hamlets, landlord favouritism, and ban on Buddhist flags alienated South Vietnam's Buddhist majority, while Madame Nhu's mockery of the protest as a 'barbecue' ended Washington's patience. Taken before foreign reporters and circulated worldwide, this candid news image shows how Diem destroyed his own legitimacy, pushing Kennedy to back the November 1963 coup.</p>",
                 "verdict": "AO3 Level 3 (8 marks). Balanced, analytical evaluation of both Sources B and C integrating exact textual/visual details, precise Option 33 contextual knowledge, and bespoke Nature/Origin/Purpose provenance reasoning."
+              }
+            }
+          },
+          {
+            "tariff": "4 marks",
+            "type": "inference_4m",
+            "marks": 4,
+            "workbook_source": "v3_classroom_lab",
+            "lab_tag": "kt3_l1_q1",
+            "inWorkbook": true,
+            "question": "Give two things you can infer from Source A about US support for the government of South Vietnam in the 1950s. [4 marks]",
+            "prompt": "Give two distinct, valid inferences from Source A, supporting each with one exact visual detail.",
+            "examiner_tip": "Focus on staging, setting, and audience — avoid naming outside events like the Geneva Accords inside your Q1 inference.",
+            "scaffolding": {
+              "button_label": "Sentence Starters",
+              "sentence_starters": [
+                "(i) What I can infer: ...",
+                "Details in the source that tell me this: ...",
+                "(ii) What I can infer: ...",
+                "Details in the source that tell me this: ..."
+              ]
+            },
+            "sources": [
+              {
+                "label": "Source A",
+                "image": "/images/upgraded/gcse-p3/usa_l09_banner_ngo_dinh_diem_us_congress_1957.jpg",
+                "provenance": "Photograph of Ngo Dinh Diem addressing a joint session of the US Congress, May 1957."
+              }
+            ],
+            "model": "<p><strong>(i) What I can infer:</strong> US leaders treated Diem as an honoured Cold War ally.<br><strong>Details in the source that tell me this:</strong> He addresses the chamber from the main podium directly beneath the US flag.</p><p><strong>(ii) What I can infer:</strong> Support for South Vietnam commanded formal attention from elected lawmakers.<br><strong>Details in the source that tell me this:</strong> Rows of crowded seats are filled across the floor and upper gallery.</p>",
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 · Literal Description Only",
+                "score": "1 / 4",
+                "level": "Level 1",
+                "text": "<p>Source A shows a man speaking in front of a large American flag with many people sitting down in rows.</p>",
+                "verdict": "AO3 (1/4) — Describes the photograph literally without deducing meaning."
+              },
+              "tier_2m": {
+                "title": "2/4 · One Supported Inference",
+                "score": "2 / 4",
+                "level": "Level 1",
+                "text": "<p>I can infer that the American government gave South Vietnam’s leader a high honour and public backing. He is standing at the speaker’s podium right beneath the large American flag while rows of lawmakers sit watching carefully.</p>",
+                "verdict": "AO3 (2/4) — One valid supported inference; add a second distinct deduction for 4/4."
+              },
+              "tier_4m": {
+                "title": "4/4 · Two Supported Inferences",
+                "score": "4 / 4",
+                "level": "Level 2",
+                "text": "<p><strong>(i) What I can infer:</strong> US leaders treated Diem as an honoured Cold War ally.<br><strong>Details in the source that tell me this:</strong> He addresses the chamber from the main podium directly beneath the US flag.</p><p><strong>(ii) What I can infer:</strong> Support for South Vietnam commanded formal attention from elected lawmakers.<br><strong>Details in the source that tell me this:</strong> Rows of crowded seats are filled across the floor and upper gallery.</p>",
+                "verdict": "AO3 (4/4) — Two distinct, valid inferences grounded directly in visual detail."
               }
             }
           }
@@ -20865,7 +21144,7 @@ window.UNIT_DATA = {
             "stage": 2,
             "question": "Which US destroyer was reportedly attacked by North Vietnamese torpedo boats in August 1964?",
             "answer": "USS Maddox",
-            "explanation": "The clash in the Gulf of Tonkin provided the justification Johnson needed to seek congressional war powers. The incident served as the immediate catalyst for Congress to grant the president broad war-making powers."
+            "explanation": "The August 1964 clash involving USS Maddox in the Gulf of Tonkin served as the catalyst for Congress to grant President Johnson broad war powers."
           },
           {
             "stage": 3,
@@ -22290,6 +22569,61 @@ window.UNIT_DATA = {
             ],
             "spag": 4,
             "spag_marks": 4
+          },
+          {
+            "tariff": "8 marks",
+            "type": "utility_8m",
+            "marks": 8,
+            "workbook_source": "v3_classroom_lab",
+            "lab_tag": "kt3_l3_q3a",
+            "inWorkbook": true,
+            "question": "Question 3(a): Study Sources B and C. How useful are Sources B and C for an enquiry into the nature of fighting in Vietnam between 1965 and 1968? Explain your answer, using Sources B and C and your knowledge of the historical context. [8 marks]",
+            "prompt": "Evaluate Source B and Source C separately: integrate Content, one specific Provenance point, and Historical Context.",
+            "examiner_tip": "Explain why each source is valuable for showing asymmetric guerrilla warfare AND one specific limitation tied to its creator or purpose.",
+            "scaffolding": {
+              "button_label": "Utility Checklist",
+              "sentence_starters": [
+                "Source B is useful for illustrating... From my own knowledge... As a US Army combat photograph...",
+                "Source C is useful because it details... Contextual knowledge confirms... Because it is an official field manual..."
+              ]
+            },
+            "sources": [
+              {
+                "label": "Source B",
+                "image": "/units/usa/assets/sources/cu-chi-tunnel-rats-1967.jpg",
+                "provenance": "US Army photograph of “Tunnel Rats” preparing demolition charges at a Vietcong tunnel entrance near Cu Chi, 1967.",
+                "text": "Two US soldiers crouch beside a narrow hole in the earth lowering demolition packs to a soldier emerging from an underground Vietcong tunnel."
+              },
+              {
+                "label": "Source C",
+                "provenance": "Excerpt from US Military Assistance Command Vietnam (MACV) Field Manual FM 5-31, 1967.",
+                "text": "From MACV Field Manual (FM 5-31): The Viet Cong employ simple, highly lethal booby traps constructed from local bamboo, barbed wire, and unexploded American ordnance. The punji stake pit consists of sharpened bamboo sticks hardened over fire and smeared with human or animal excrement to cause rapid gangrenous infection. These are concealed under thin layers of leaves along jungle tracks, designed not only to inflict casualties but to shatter the patrol's psychological morale."
+              }
+            ],
+            "model": "<p>Source B is very useful for showing the dangerous, close-quarters challenge that Vietcong tunnels posed to American soldiers in 1967. The photograph reveals how cramped the shaft was, forcing one soldier underground with demolition packs while comrades crouched beside the narrow opening above, ready to pull him back out. From my own knowledge, the Cu Chi tunnel network stretched over 200 kilometres beneath South Vietnam with hidden living quarters, storage rooms, and kitchens, shielding guerrilla fighters from heavy American bombing and air strikes. As an official US Army photograph, it reliably illustrates the equipment and daily physical risk involved, though it naturally spotlights American soldiers’ courage rather than the civilian villages destroyed around the tunnel zone.</p><p>Source C is equally useful because an official 1967 training manual shows how cheaply and effectively the Vietcong fought a high-tech army. It describes bamboo punji stakes sharpened and coated with waste to cause lethal infections along hidden jungle trails. Context confirms that booby traps and mines caused roughly eleven per cent of American combat deaths and wore down troop morale during long search-and-destroy patrols across unfamiliar terrain. Because MACV wrote FM 5-31 specifically to train incoming soldiers to stay alert, its tone focuses strictly on enemy dangers and leaves out American tactics such as napalm, Agent Orange, and artillery sweeps.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 · Simple Content Summary",
+                "score": "2 / 8",
+                "level": "Level 1",
+                "text": "<p>Source B shows American soldiers going into a small Vietcong tunnel carrying explosives during 1967. Source C explains that the Vietcong used sharpened bamboo punji stakes hidden carefully under leaves as dangerous booby traps along jungle tracks to injure American troops patrolling through the forest.</p>",
+                "verdict": "AO3 (2/8) — Describes source content with no context or provenance evaluation."
+              },
+              "tier_5m": {
+                "title": "5/8 · Good Content & Context",
+                "score": "5 / 8",
+                "level": "Level 2",
+                "text": "<p>Source B is useful because it shows how narrow and dangerous the underground Vietcong tunnels were during major US operations like Cedar Falls in 1967. From my own knowledge, these deep tunnels kept guerrilla fighters safe from heavy American bombing and let them launch surprise attacks across South Vietnam, hurting American morale badly. Source C is useful because it reveals how Vietcong punji stakes caused serious injuries, painful infection, and constant fear on jungle patrol. Because it is a US military training manual from 1967, it is accurate about the hidden traps ordinary soldiers faced every day, though its purpose is strictly to warn incoming troops rather than describe every side of the war or American tactics.</p>",
+                "verdict": "AO3 (5/8) — Clear content, context, and provenance on C; add provenance reflection for Source B to reach Level 3."
+              },
+              "tier_8m": {
+                "title": "8/8 · Full Integrated Analysis",
+                "score": "8 / 8",
+                "level": "Level 3",
+                "text": "<p>Source B is very useful for showing the dangerous, close-quarters challenge that Vietcong tunnels posed to American soldiers in 1967. The photograph reveals how cramped the shaft was, forcing one soldier underground with demolition packs while comrades crouched beside the narrow opening above, ready to pull him back out. From my own knowledge, the Cu Chi tunnel network stretched over 200 kilometres beneath South Vietnam with hidden living quarters, storage rooms, and kitchens, shielding guerrilla fighters from heavy American bombing and air strikes. As an official US Army photograph, it reliably illustrates the equipment and daily physical risk involved, though it naturally spotlights American soldiers’ courage rather than the civilian villages destroyed around the tunnel zone.</p><p>Source C is equally useful because an official 1967 training manual shows how cheaply and effectively the Vietcong fought a high-tech army. It describes bamboo punji stakes sharpened and coated with waste to cause lethal infections along hidden jungle trails. Context confirms that booby traps and mines caused roughly eleven per cent of American combat deaths and wore down troop morale during long search-and-destroy patrols across unfamiliar terrain. Because MACV wrote FM 5-31 specifically to train incoming soldiers to stay alert, its tone focuses strictly on enemy dangers and leaves out American tactics such as napalm, Agent Orange, and artillery sweeps.</p>",
+                "verdict": "AO3 (8/8) — Integrates concrete content, exact contextual stats, and sharp provenance across both sources."
+              }
+            }
           }
         ],
         "stimulus": [

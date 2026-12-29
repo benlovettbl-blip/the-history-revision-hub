@@ -31,12 +31,12 @@ const USA_SECTION_B = {
     },
     "interp1": {
       "tag": "INTERPRETATION 1",
-      "author": "Historian Danielle L. McGuire, 'At the Dark End of the Street: Black Women, Rape, and Resistance' (2010)",
+      "author": "From a modern social history of grassroots Black women’s organising in the American South.",
       "text": "The Montgomery Bus Boycott was fundamentally the achievement of organized Black working-class women. Long before national male leaders arrived, Jo Ann Robinson and the Women’s Political Council had methodically planned a bus strike. Within hours of Rosa Parks’ arrest, Robinson spent the night mimeographing 35,000 leaflets. Over the next 381 days, thousands of domestic maids and cooks walked up to twelve miles a day in freezing winter and blistering summer, while local drivers ran an intricate 300-car dispatch network. It was this daily grassroots courage and economic sacrifice—depriving the bus company of over 70% of its passengers—that brought Montgomery to its knees."
     },
     "interp2": {
       "tag": "INTERPRETATION 2",
-      "author": "Historian David L. Lewis, 'King: A Critical Biography' (1970)",
+      "author": "From a modern political study of national civil rights leadership and federal legal strategy.",
       "text": "While grassroots logistics sustained the boycott, the movement achieved national momentum and ultimate victory because of the charismatic moral leadership of Dr Martin Luther King Jr. King provided the strategic vision and rhetorical genius that unified disparate local factions and prevented violent retaliation despite firebombings and arrests. He framed the local dispute as a national crusade for Christian justice, attracting essential northern financial support and national media coverage. Crucially, local economic pressure alone could not change municipal segregation laws; success ultimately depended on the legal strategy that secured the Supreme Court’s Browder v. Gayle ruling."
     },
     "q3b": {
@@ -86,12 +86,12 @@ const USA_SECTION_B = {
     },
     "interp1": {
       "tag": "INTERPRETATION 1",
-      "author": "Historian Harvard Sitkoff, 'The Struggle for Black Equality, 1954–1980' (1981)",
+      "author": "From a modern social and economic history of northern urban inequality in the 1960s.",
       "text": "The explosion of urban rebellions in Watts, Chicago, Newark, and Detroit was the direct consequence of intolerable economic despair and de facto segregation in northern ghettos. While the civil rights movement had won voting rights in the South, it had done almost nothing to alleviate poverty, dilapidated tenement housing, and 30% youth unemployment in northern cities. Confined by bank redlining and landlord discrimination into overcrowded slums, and subjected to routine brutality by almost entirely white police forces, young Black urbanites felt completely excluded from American prosperity. The riots were spontaneous eruptions of economic rage against living conditions that legislative civil rights acts had left untouched."
     },
     "interp2": {
       "tag": "INTERPRETATION 2",
-      "author": "Historian Clayborne Carson, 'In Struggle: SNCC and the Black Awakening of the 1960s' (1981)",
+      "author": "From a modern ideological history of SNCC and the rise of Black Power in the 1960s.",
       "text": "The wave of urban violence from 1965 onwards was driven primarily by a profound ideological transformation: the rise of Black Power and militant Black nationalism. Inspired by the uncompromising rhetoric of Malcolm X and popularized by Stokely Carmichael, younger activists completely rejected Martin Luther King’s philosophy of non-violence and interracial integration. Black Power taught urban youth that non-violence was humiliating and ineffective, encouraging them instead to confront white institutional power directly. The fiery speeches of SNCC and Black Panther leaders gave voice and political legitimacy to rebellion, transforming street unrest into conscious acts of defiance against white authority."
     },
     "q3b": {
@@ -141,12 +141,12 @@ const USA_SECTION_B = {
     },
     "interp1": {
       "tag": "INTERPRETATION 1",
-      "author": "Historian Christian G. Appy, 'Working-Class War: American Combat Soldiers and Vietnam' (1993)",
+      "author": "From a modern military and social history of US combat strategy in Vietnam.",
       "text": "American military tactics were fundamentally mismatched with the political realities of guerrilla warfare in Vietnam. General Westmoreland’s strategy of ‘search and destroy’ relied on attrition—measuring progress through enemy ‘body counts’ rather than securing territory. Because US troops were dropped into hostile territory by helicopter and evacuated immediately after contact, they never established permanent security for South Vietnamese villagers. Furthermore, the massive reliance on indiscriminate firepower—napalm, defoliants (Agent Orange), and artillery—inflicted horrific civilian casualties, alienating the rural population and pushing thousands of previously neutral peasants into active support for the National Liberation Front."
     },
     "interp2": {
       "tag": "INTERPRETATION 2",
-      "author": "Historian Guenter Lewy, 'America in Vietnam' (1978)",
+      "author": "From a modern military study of Vietcong guerrilla tactics and North Vietnamese logistics.",
       "text": "The failure of the American military effort was not primarily due to flawed US tactics, but to the extraordinary effectiveness, discipline, and strategic design of the communist insurgency. The Vietcong and North Vietnamese Army operated an exceptionally sophisticated underground logistics infrastructure. Their vast network of subterranean tunnels in Cu Chi and the Iron Triangle neutralized American air superiority. Moreover, the Vietcong enforced strict discipline, utilized terror ruthlessly to eliminate uncooperative village leaders, and benefited from an inexhaustible flow of Soviet and Chinese weapons down the Ho Chi Minh Trail. The tenacity and survival techniques of the communist cadres made them impervious to military defeat."
     },
     "q3b": {
@@ -196,12 +196,12 @@ const USA_SECTION_B = {
     },
     "interp1": {
       "tag": "INTERPRETATION 1",
-      "author": "Historian Chester Pach, 'The Real Media War on Vietnam' (1996)",
+      "author": "From a modern media history of television journalism and public opinion during the Vietnam War.",
       "text": "The fundamental engine driving mass opposition to the war was television journalism and the uncensored visual exposure of combat horrors. Vietnam was America’s first ‘living-room war’. Night after night, millions of ordinary Americans watched unedited color footage of wounded soldiers, burning huts, civilian body counts, and napalmed children alongside their evening dinners. When trusted national figures like Walter Cronkite declared the war unwinnable after the Tet Offensive, it shattered the government’s credibility. The media’s subsequent exposure of atrocities like the My Lai massacre in 1969 made it impossible for the moral conscience of middle America to support the war any longer."
     },
     "interp2": {
       "tag": "INTERPRETATION 2",
-      "author": "Historian Melvin Small, 'Antiwarriors: The Vietnam War and the Battle for America’s Hearts and Minds' (2002)",
+      "author": "From a modern social history of the US anti-war movement, conscription, and campus protest.",
       "text": "While television coverage was vivid, the primary catalyst for mass domestic opposition was the personal, immediate threat posed by the military draft system combined with skyrocketing American casualties. Young men faced the terrifying prospect of conscription into an ambiguous conflict, producing a massive student rebellion across college campuses. Student organizations like SDS, energized by civil rights techniques, transformed anti-war sentiment into sustained street mobilization, draft-card burnings, and nationwide moratoriums involving millions of demonstrators. It was the visceral fear of the draft, coupled with the rising toll of over 50,000 American deaths, that galvanized grassroots resistance and made the war politically unsustainable."
     },
     "q3b": {
