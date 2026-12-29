@@ -25,6 +25,11 @@ const CONFIG = {
   optionLabel: 'Option 32 (1HI0/32)',
   hubBase: HUB_BASE,
   sectionBData: MAOS_CHINA_SECTION_B,
+  coverImage: {
+    imgRel: '/images/maos_china/cover_kt1_civil_war.jpg',
+    alt: 'People’s Liberation Army columns marching through Beijing’s West Gate in 1949',
+    caption: 'PLA Entering Beijing Through the West Gate, 1949 • Archival Collection (Public Domain)',
+  },
   images: [
     '/images/maos_china/l01_s1_nanjing_road_pla_1949.jpg',
     '/images/maos_china/l07_b2_soil_blast_furnaces_1958.jpg',

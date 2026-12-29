@@ -24,6 +24,11 @@ const CONFIG = {
   optionLabel: 'Option 33 (1HI0/33)',
   hubBase: HUB_BASE,
   sectionBData: USA_SECTION_B,
+  coverImage: {
+    imgRel: '/units/usa/assets/sources/march-on-washington-crowd.jpg',
+    alt: 'Mass civil rights assembly surrounding the Reflecting Pool at the Lincoln Memorial, 28 August 1963',
+    caption: 'March on Washington for Jobs and Freedom, 28 Aug 1963 • USIA / National Archives',
+  },
   images: [],
   ktMeta: [
     {

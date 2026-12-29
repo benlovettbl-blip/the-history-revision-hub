@@ -26,6 +26,11 @@ const CONFIG = {
   optionLabel: 'Option 30 (1HI0/30)',
   hubBase: HUB_BASE,
   sectionBData: RUSSIA_SECTION_B,
+  coverImage: {
+    imgRel: '/images/russia_soviet_union/cover_kt1_1917_revolution.jpg',
+    alt: 'Armed soldiers and citizens at snowy Petrograd street barricades in early 1917',
+    caption: 'Petrograd Street Barricades, Early 1917 • Archival Collection (Public Domain)',
+  },
   images: [
     '/images/russia_soviet_union/l03_b3_red_guards_factory.jpg',
     '/images/russia_soviet_union/l06_src_a_bolshevik_poster_vrangel.jpg',

@@ -309,6 +309,20 @@ function writePdfAtomic(pdfPath, buf) {
   fs.renameSync(tmp, pdfPath);
 }
 
+async function buildCoverImageDataUri(relPath) {
+  if (!relPath) return '';
+  const diskPath = path.join(ROOT, 'public', relPath.replace(/^\//, ''));
+  if (!fs.existsSync(diskPath) || !fs.statSync(diskPath).isFile()) {
+    throw new Error(`Missing Section B cover image on disk: ${diskPath}`);
+  }
+  const buf = await sharp(diskPath)
+    .flatten({ background: '#ffffff' })
+    .resize({ width: 900, height: 900, fit: 'inside', withoutEnlargement: true })
+    .jpeg({ quality: 84, mozjpeg: true })
+    .toBuffer();
+  return `data:image/jpeg;base64,${buf.toString('base64')}`;
+}
+
 async function compilePaper3SectionBPack(config) {
   const {
     unitId,
@@ -320,6 +334,7 @@ async function compilePaper3SectionBPack(config) {
     sectionBData: rawSb,
     ktMeta,
     images,
+    coverImage,
     extraBannedPatterns = [],
     stripSourceGloss,
   } = config;
@@ -328,6 +343,7 @@ async function compilePaper3SectionBPack(config) {
   const unitData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${unitId}.json`), 'utf8'));
   const lessonMap = Object.fromEntries((unitData.lessons || []).map((l) => [l.id, l]));
   const imgMap = await buildCompressedImageMap(images);
+  const coverImgDataUri = coverImage && coverImage.imgRel ? await buildCoverImageDataUri(coverImage.imgRel) : '';
   const checkOverflowsScript = path.join(ROOT, 'scripts', 'check_overflows.cjs');
 
   // --- Deliverable A: 8-page Loose Duplex Source & Interpretation Insert ---
@@ -464,123 +480,176 @@ ${insertPages.join('\n')}
     .map((m) => {
       const sb = sectionB[m.ktId];
       return `
-      <tr>
-        <td style="padding: 6px 8px; border-top: 1px solid #cbd5e1; border-right: 1px solid #cbd5e1; font-weight: 900; white-space: nowrap;">${m.ktId} (${esc(m.dateRange)})</td>
-        <td style="padding: 6px 8px; border-top: 1px solid #cbd5e1; border-right: 1px solid #cbd5e1;">${esc(sb.enquiryTopic)}</td>
-        <td style="padding: 6px 8px; border-top: 1px solid #cbd5e1; border-right: 1px solid #cbd5e1; text-align: center; font-weight: 800; white-space: nowrap;">pp. ${m.bookletStart}&ndash;${m.bookletEnd}</td>
-        <td style="padding: 6px 8px; border-top: 1px solid #cbd5e1; border-right: 1px solid #cbd5e1; text-align: center; font-weight: 800; white-space: nowrap;">Insert pp. ${m.insertFront}&ndash;${m.insertBack}</td>
-        <td style="padding: 6px 8px; border-top: 1px solid #cbd5e1; text-align: center; font-weight: 800; white-space: nowrap;">/ 36</td>
+      <tr style="border-bottom: 0.9px solid #cbd5e1;">
+        <td style="padding: 6px 7px; border-right: 1px solid #cbd5e1; font-weight: 900; white-space: nowrap;">${m.ktId} (${esc(m.dateRange)})</td>
+        <td style="padding: 6px 7px; border-right: 1px solid #cbd5e1; line-height: 1.26;">${esc(sb.enquiryTopic)}</td>
+        <td style="padding: 6px 6px; border-right: 1px solid #cbd5e1; text-align: center; font-weight: 800; white-space: nowrap;">pp. ${m.bookletStart}&ndash;${m.bookletEnd}</td>
+        <td style="padding: 6px 6px; border-right: 1px solid #cbd5e1; text-align: center; font-weight: 800; white-space: nowrap;">pp. ${m.insertFront}&ndash;${m.insertBack}</td>
+        <td style="padding: 6px 6px; border-right: 1px solid #cbd5e1; text-align: right; font-weight: 900; white-space: nowrap;">&nbsp;&nbsp; / 36</td>
+        <td style="padding: 6px 6px;">&nbsp;</td>
       </tr>`;
     })
     .join('');
 
-  const frontCover = `
-  <div class="page cover-page" id="page-1" data-department-name="The History Department">
-    <div style="width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: space-between; background: #ffffff;">
-      <div>
-        <div style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 58%, #334155 100%); color: #ffffff; padding: 14mm 16mm 12mm; border-bottom: 5px solid #b45309;">
-          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 10mm;">
-            <div>
-              <div style="font-family: 'Inter', sans-serif; font-size: 9.0pt; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #fcd34d;">
-                Pearson Edexcel GCSE History &bull; Paper 3 ${esc(optionLabel)}
-              </div>
-              <div style="font-family: 'Inter', sans-serif; font-size: 8.6pt; font-weight: 600; color: #e2e8f0; margin-top: 2px;">
-                <span class="school-brand-target">The History Department</span> &bull; Companion Tier 3 Assessment Pack
-              </div>
-            </div>
-            <div style="border: 1.5px solid #fcd34d; color: #fcd34d; padding: 5px 10px; border-radius: 3px; font-family: 'Inter', sans-serif; font-size: 8.2pt; font-weight: 900; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap;">
-              4 Unseen Suites &bull; 20 Pages
-            </div>
+  const coverTitleStr = String(unitTitle || '').includes(dateRange) ? unitTitle : `${unitTitle}, ${dateRange}`;
+  const coverFooterLabel = String(unitTitle || '').includes(dateRange) ? unitTitle : `${unitTitle} (${dateRange})`;
+  const coverTitlePt = coverTitleStr.length > 38 ? '17.6pt' : coverTitleStr.length > 30 ? '18.8pt' : '19.8pt';
+  const coverHeroHtml = coverImgDataUri
+    ? `
+      <div style="display: grid; grid-template-columns: 84mm 1fr; gap: 12px; align-items: center; border-top: 1.4px solid #0f284e; border-bottom: 1.4px solid #0f284e; padding: 6px 0; flex-shrink: 0;">
+        <div style="display: flex; flex-direction: column; align-items: center;">
+          <div style="display: inline-flex; padding: 1.5mm; border: 1px solid #cbd5e1; background: #ffffff;">
+            <img src="${coverImgDataUri}" alt="${esc(coverImage.alt || unitTitle)}" style="width: auto; height: auto; max-width: 78mm; max-height: 54mm; object-fit: contain; border: 0.8px solid #0f172a; display: block;" />
           </div>
-
-          <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 27pt; font-weight: 900; line-height: 1.1; margin: 0 0 6px 0; color: #ffffff;">
-            ${esc(unitTitle)}
-          </h1>
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 16.0pt; font-weight: 700; line-height: 1.24; color: #f8fafc; margin-bottom: 10px;">
-            Paper 3 Section B Assessment Booklet (${esc(dateRange)})
+          <div style="margin-top: 2.5px; font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #475569; text-align: center; line-height: 1.18;">
+            ${esc(coverImage.caption || '')}
           </div>
-          <p style="font-family: 'Lora', Georgia, serif; font-size: 10.6pt; line-height: 1.48; color: #e2e8f0; margin: 0; max-width: 166mm;">
-            4 Complete Unseen Section B Exam Suites (KT1&ndash;KT4) &bull; 32 Marks + 4 SPaG per Suite &bull; Paired with the 8-Page Loose Source &amp; Interpretation Insert &bull; Zero Overlap with the 12-Page Classroom Workbooks.
+        </div>
+        <div style="display: flex; flex-direction: column; justify-content: center; gap: 5px;">
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; color: #0f284e;">Closed-Book Section B Booklet</div>
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 13.0pt; font-weight: 900; color: #0f172a; line-height: 1.15;">
+            Separate From Lesson Workbooks
+          </div>
+          <p style="font-family: 'Lora', Georgia, serif; font-size: 9.5pt; line-height: 1.38; color: #0f172a; margin: 0;">
+            Keep this booklet separate from your four 12-page Skills-First Pupil Workbooks for timed, closed-book Section B assessments whenever your teacher chooses.
+          </p>
+          <p style="font-family: 'Lora', Georgia, serif; font-size: 9.5pt; line-height: 1.38; color: #0f172a; margin: 0;">
+            <strong>Zero overlap</strong> with lesson practice. Lay the matching 2-page <strong>Loose Insert</strong> flat beside this booklet for zero page flipping.
           </p>
         </div>
+      </div>`
+    : '';
 
-        <div style="padding: 10mm 16mm 0;">
-          <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 9mm;">
-            <div style="border: 1.4px solid #0f172a; border-top: 4px solid #b45309; padding: 8px 9px; background: #fffbeb;">
-              <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; color: #92400e; text-transform: uppercase;">Q3(a) &bull; AO3</div>
-              <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 14pt; font-weight: 900; color: #0f172a;">8 Marks</div>
-              <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; color: #334155; line-height: 1.25;">Source Utility (Sources B &amp; C) &bull; 12&ndash;15 Mins</div>
+  const frontCover = `
+  <div class="page page-container recto-page" id="page-1" style="padding: 7mm 7mm 6mm 9mm !important; background: #ffffff;">
+    <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%; gap: 5px;">
+
+      <!-- 1. Clean Top Brand Rule -->
+      <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.8px solid #0f284e; padding-bottom: 2px; flex-shrink: 0;" data-department-name="The History Department">
+        <div style="font-family: 'Inter', sans-serif; display: flex; align-items: baseline; gap: 6px;">
+          <span class="school-brand-target" style="font-size: 9.0pt; font-weight: 900; letter-spacing: 1.4px; text-transform: uppercase; color: #0f284e;">The History Department</span>
+          <span style="color: #94a3b8; font-weight: 700;">&bull;</span>
+          <span style="font-size: 8.2pt; font-weight: 800; letter-spacing: 1.0px; text-transform: uppercase; color: #334155;">HistoryStep</span>
+        </div>
+        <span style="font-family: 'Inter', sans-serif; font-size: 7.7pt; font-weight: 800; letter-spacing: 0.25px; text-transform: uppercase; color: #0f172a; white-space: nowrap;">
+          For Edexcel GCSE (${esc(examCode)}) &bull; Paper 3: Modern Depth Study
+        </span>
+      </div>
+
+      <!-- 2. Pupil Name / Class / Teacher Underlines -->
+      <div style="display: grid; grid-template-columns: 2.1fr 1fr 1.3fr; gap: 14px; font-family: 'Inter', sans-serif; font-size: 7.9pt; padding: 2px 0 3px; border-bottom: 1px solid #cbd5e1; flex-shrink: 0;">
+        <div style="display: flex; align-items: baseline; gap: 6px;">
+          <strong style="text-transform: uppercase; color: #0f172a; font-weight: 900;">Name:</strong>
+          <div style="flex: 1; border-bottom: 1px solid #0f172a; height: 12px;"></div>
+        </div>
+        <div style="display: flex; align-items: baseline; gap: 6px;">
+          <strong style="text-transform: uppercase; color: #0f172a; font-weight: 900;">Class:</strong>
+          <div style="flex: 1; border-bottom: 1px solid #0f172a; height: 12px;"></div>
+        </div>
+        <div style="display: flex; align-items: baseline; gap: 6px;">
+          <strong style="text-transform: uppercase; color: #0f172a; font-weight: 900;">Teacher:</strong>
+          <div style="flex: 1; border-bottom: 1px solid #0f172a; height: 12px;"></div>
+        </div>
+      </div>
+
+      <!-- 3. Airy Title Block (No Dark Box) -->
+      <div style="text-align: center; padding: 3px 0 2px; flex-shrink: 0;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.9pt; font-weight: 900; letter-spacing: 0.9px; text-transform: uppercase; color: #991b1b; margin-bottom: 2px;">
+          Companion Closed-Book Section B Assessment Pack &bull; 144 Marks &bull; 20 Pages
+        </div>
+        <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: ${coverTitlePt}; font-weight: 900; line-height: 1.08; color: #0f172a; margin: 0;">
+          ${esc(coverTitleStr)}
+        </h1>
+        <div style="font-family: 'Lora', Georgia, serif; font-size: 8.8pt; font-style: italic; color: #334155; margin-top: 2px;">
+          KT1&ndash;KT4 Unseen Section B Suites (Q3a&ndash;d) &bull; Paired with the 8-Page Loose Source &amp; Interpretation Insert
+        </div>
+      </div>
+
+      <!-- 4. Snug Uncropped Archival Image + Plain Overview -->
+      ${coverHeroHtml}
+
+      <!-- 5. Paper 3 Section B Exam Guide Strip -->
+      <div style="flex-shrink: 0;">
+        <div style="background: #0f284e; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; padding: 2.5px 8px; display: flex; justify-content: space-between;">
+          <span>Paper 3 Section B Exam Guide &bull; 32 Marks + 4 SPaG &bull; 50 Mins</span>
+          <span>For Edexcel ${esc(examCode)}</span>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(4, 1fr); border: 1.1px solid #0f284e; border-top: none; background: #ffffff;">
+          <div style="padding: 4px 6px; border-right: 1px solid #cbd5e1; border-top: 2.5px solid #b45309;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 1.5px; font-family: 'Inter', sans-serif;">
+              <strong style="font-size: 7.6pt; color: #0f172a; text-transform: uppercase;">Q3(a) &bull; Utility</strong>
+              <span style="font-size: 7.5pt; font-weight: 900; color: #92400e;">8m &bull; 15m</span>
             </div>
-            <div style="border: 1.4px solid #0f172a; border-top: 4px solid #0369a1; padding: 8px 9px; background: #f0f9ff;">
-              <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; color: #075985; text-transform: uppercase;">Q3(b) &bull; AO4</div>
-              <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 14pt; font-weight: 900; color: #0f172a;">4 Marks</div>
-              <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; color: #334155; line-height: 1.25;">Main Difference Between Views &bull; 5 Mins</div>
-            </div>
-            <div style="border: 1.4px solid #0f172a; border-top: 4px solid #0f766e; padding: 8px 9px; background: #f0fdfa;">
-              <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; color: #115e59; text-transform: uppercase;">Q3(c) &bull; AO4</div>
-              <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 14pt; font-weight: 900; color: #0f172a;">4 Marks</div>
-              <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; color: #334155; line-height: 1.25;">Why Historians&rsquo; Views Differ &bull; 5 Mins</div>
-            </div>
-            <div style="border: 1.4px solid #0f172a; border-top: 4px solid #1e293b; padding: 8px 9px; background: #f8fafc;">
-              <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; color: #1e293b; text-transform: uppercase;">Q3(d) &bull; AO4 + SPaG</div>
-              <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 14pt; font-weight: 900; color: #0f172a;">16 + 4</div>
-              <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; color: #334155; line-height: 1.25;">Evaluative Essay &amp; Verdict &bull; 25 Mins</div>
-            </div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; line-height: 1.18;">Evaluate Sources B &amp; C on content, provenance &amp; context.</div>
           </div>
-
-          <div style="font-family: 'Inter', sans-serif; font-size: 9.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em; color: #0f172a; margin-bottom: 5px;">
-            Assessment Suite Contents &amp; Loose Insert Map
-          </div>
-          <table style="width: 100%; border-collapse: collapse; border: 1.4px solid #0f172a; font-family: 'Inter', sans-serif; font-size: 8.6pt; line-height: 1.32; margin-bottom: 8mm;">
-            <thead>
-              <tr style="background: #0f172a; color: #ffffff;">
-                <th style="text-align: left; padding: 6px 8px; border-right: 1px solid #475569;">Key Topic</th>
-                <th style="text-align: left; padding: 6px 8px; border-right: 1px solid #475569;">Unified Section B Enquiry Focus</th>
-                <th style="text-align: center; padding: 6px 8px; border-right: 1px solid #475569;">Booklet</th>
-                <th style="text-align: center; padding: 6px 8px; border-right: 1px solid #475569;">Loose Insert</th>
-                <th style="text-align: center; padding: 6px 8px;">Score</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${suiteRows}
-              <tr style="background: #f8fafc;">
-                <td style="padding: 6px 8px; border-top: 1.2px solid #0f172a; border-right: 1px solid #cbd5e1; font-weight: 800;">Extra Space</td>
-                <td style="padding: 6px 8px; border-top: 1.2px solid #0f172a; border-right: 1px solid #cbd5e1;">Additional Exam Continuation &amp; Redrafting Lines</td>
-                <td style="padding: 6px 8px; border-top: 1.2px solid #0f172a; border-right: 1px solid #cbd5e1; text-align: center; font-weight: 800;">pp. 18&ndash;19</td>
-                <td style="padding: 6px 8px; border-top: 1.2px solid #0f172a; border-right: 1px solid #cbd5e1; text-align: center;">&mdash;</td>
-                <td style="padding: 6px 8px; border-top: 1.2px solid #0f172a; text-align: center;">&mdash;</td>
-              </tr>
-            </tbody>
-          </table>
-
-          <div style="border-left: 4px solid #b45309; background: #f8fafc; padding: 8px 12px; font-family: 'Inter', sans-serif; font-size: 8.8pt; line-height: 1.4; color: #0f172a; margin-bottom: 9mm;">
-            <strong>Exam-Condition Rule &mdash; Zero Page Flipping:</strong> Place the matching 2-page <strong>Loose Source &amp; Interpretation Insert</strong> flat beside this Answer Booklet before starting. Annotate directly around Sources B &amp; C and Interpretations 1 &amp; 2 on the loose sheet while writing your timed responses here.
-          </div>
-
-          <div style="border: 1.5px solid #0f172a; padding: 10px 14px; background: #ffffff;">
-            <div style="font-family: 'Inter', sans-serif; font-size: 8.3pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.08em; color: #0f172a; margin-bottom: 9px;">
-              Candidate Details &bull; Keep Booklet for Mock Revision
+          <div style="padding: 4px 6px; border-right: 1px solid #cbd5e1; border-top: 2.5px solid #0284c7;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 1.5px; font-family: 'Inter', sans-serif;">
+              <strong style="font-size: 7.6pt; color: #0f172a; text-transform: uppercase;">Q3(b) &bull; Differ</strong>
+              <span style="font-size: 7.5pt; font-weight: 900; color: #0369a1;">4m &bull; 5m</span>
             </div>
-            <div style="display: grid; grid-template-columns: 1.4fr 1fr; gap: 14px 18px; font-family: 'Inter', sans-serif; font-size: 9.2pt; font-weight: 700; color: #0f172a;">
-              <div style="border-bottom: 1.2px solid #0f172a; padding-bottom: 14px;">Pupil Name:</div>
-              <div style="border-bottom: 1.2px solid #0f172a; padding-bottom: 14px;">Class / Group:</div>
-              <div style="border-bottom: 1.2px solid #0f172a; padding-bottom: 14px;">Teacher:</div>
-              <div style="border-bottom: 1.2px solid #0f172a; padding-bottom: 14px;">Target Grade:</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; line-height: 1.18;">Main clash of view + exact quote from each extract.</div>
+          </div>
+          <div style="padding: 4px 6px; border-right: 1px solid #cbd5e1; border-top: 2.5px solid #0f766e;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 1.5px; font-family: 'Inter', sans-serif;">
+              <strong style="font-size: 7.6pt; color: #0f172a; text-transform: uppercase;">Q3(c) &bull; Why?</strong>
+              <span style="font-size: 7.5pt; font-weight: 900; color: #0f766e;">4m &bull; 5m</span>
             </div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; line-height: 1.18;">Link contrasting weight of Sources B &amp; C to views.</div>
+          </div>
+          <div style="padding: 4px 6px; border-top: 2.5px solid #b91c1c;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 1.5px; font-family: 'Inter', sans-serif;">
+              <strong style="font-size: 7.6pt; color: #0f172a; text-transform: uppercase;">Q3(d) &bull; Agree?</strong>
+              <span style="font-size: 7.5pt; font-weight: 900; color: #b91c1c;">16+4 &bull; 25m</span>
+            </div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #334155; line-height: 1.18;">Weigh both views with context + sustained verdict.</div>
           </div>
         </div>
       </div>
 
-      <div style="padding: 6mm 16mm 7mm; border-top: 1.2px solid #cbd5e1; display: flex; justify-content: space-between; align-items: center; gap: 14px;">
-        <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; line-height: 1.38; color: #334155;">
+      <!-- 6. Assessment Schedule & Loose Insert Map -->
+      <div style="flex: 1; min-height: 0; display: flex; flex-direction: column;">
+        <div style="background: #0f172a; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.7pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; padding: 3.5px 9px; display: flex; justify-content: space-between;">
+          <span>Section B Assessment Schedule &amp; Loose Insert Map</span>
+          <span>Total Available: 144 Marks</span>
+        </div>
+        <table style="width: 100%; border-collapse: collapse; border: 1.3px solid #0f172a; border-top: none; font-size: 8.3pt; flex: 1;">
+          <thead>
+            <tr style="background: #f1f5f9; border-bottom: 1.1px solid #0f172a; text-transform: uppercase; font-size: 7.5pt;">
+              <th style="text-align: left; padding: 5px 7px; border-right: 1px solid #cbd5e1; width: 28mm;">Key Topic</th>
+              <th style="text-align: left; padding: 5px 7px; border-right: 1px solid #cbd5e1;">Unified Section B Enquiry Focus</th>
+              <th style="text-align: center; padding: 5px 6px; border-right: 1px solid #cbd5e1; width: 19mm;">Booklet</th>
+              <th style="text-align: center; padding: 5px 6px; border-right: 1px solid #cbd5e1; width: 19mm;">Insert</th>
+              <th style="text-align: center; padding: 5px 6px; border-right: 1px solid #cbd5e1; width: 18mm;">Score</th>
+              <th style="text-align: left; padding: 5px 6px; width: 22mm;">Date Sat</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${suiteRows}
+            <tr style="background: #f8fafc;">
+              <td style="padding: 6px 7px; border-right: 1px solid #cbd5e1; font-weight: 800; white-space: nowrap;">Extra Space</td>
+              <td style="padding: 6px 7px; border-right: 1px solid #cbd5e1;">Additional Exam Continuation &amp; Redrafting Lines</td>
+              <td style="padding: 6px 6px; border-right: 1px solid #cbd5e1; text-align: center; font-weight: 800; white-space: nowrap;">pp. 18&ndash;19</td>
+              <td style="padding: 6px 6px; border-right: 1px solid #cbd5e1; text-align: center;">&mdash;</td>
+              <td style="padding: 6px 6px; border-right: 1px solid #cbd5e1; text-align: center;">&mdash;</td>
+              <td style="padding: 6px 6px;">&nbsp;</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 7. Compact Bottom Hub QR Strip -->
+      <div style="border-top: 1.2px solid #cbd5e1; padding-top: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-shrink: 0;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; line-height: 1.32; color: #334155;">
           <strong style="color: #0f172a;">HistoryStep Independent Curriculum Press</strong> &bull; <code>historystep.co.uk</code><br>
           Digital source audio tours &amp; Exam Trainer models link straight from the QR badges on the Loose Insert. Saddle-stitch A3 booklet: 5 sheets, 20 pages.
         </div>
-        <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
-          <div style="width: 16mm; height: 16mm; border: 1.1px solid #0f172a; padding: 1px; background: #ffffff;">${hubQr}</div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 800; color: #0f172a; line-height: 1.2; text-transform: uppercase;">Digital<br>Hub</div>
+        <div style="display: flex; align-items: center; gap: 6px; flex-shrink: 0;">
+          <div style="width: 13.5mm; height: 13.5mm; border: 1.1px solid #0f172a; padding: 1px; background: #ffffff;">${hubQr}</div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 800; color: #0f172a; line-height: 1.18; text-transform: uppercase;">Digital<br>Hub</div>
         </div>
       </div>
+
+      ${renderFooter(1, `${coverFooterLabel} • Companion Section B Assessment Pack`, 20)}
     </div>
   </div>`;
 
