@@ -3,13 +3,10 @@
  *
  * Compiles the FIVE Page-Matched Teacher Mark Scheme & Grade 9 WAGOLL Booklets for
  * Pearson Edexcel GCSE (9–1) History Paper 3 (Option 32 / 1HI0/32):
- * Mao's China, 1945–76 (KT1–KT4 + MASTER).
+ * Mao's China, 1945–76 — GCSE v3 12-Page Skills-First Classroom Workbooks (KT1–KT4 + MASTER).
  *
- * Outputs:
- *  - HTMLs in public/units/maos_china/ & units/maos_china/:
- *      workbook_markscheme_KT1.html .. workbook_markscheme_KT4.html, workbook_markscheme_MASTER.html
- *  - PDFs in public/pdfs/ (strictly < 24 MiB per KT; MASTER < 18 MiB):
- *      maos_china_workbook_markscheme_KT1.pdf .. KT4.pdf & maos_china_workbook_markscheme_MASTER.pdf
+ * Note: Full Section B Q3(a–d) marks live in the separate Companion Section B Mark Scheme
+ * (`maos_china_section_b_markscheme.pdf`).
  */
 
 const fs = require('fs');
@@ -25,8 +22,11 @@ const {
 } = require('./components/gcse_markscheme_nqt_helpers.cjs');
 const { MAOS_CHINA_KEY_TOPICS_METADATA } = require('./components/maos_china_workbook_metadata.cjs');
 const { MAOS_CHINA_ENQUIRY_CONFIGS } = require('./components/maos_china_enquiry_configs.cjs');
-const MAOS_CHINA_SECTION_B = require('./components/maos_china_section_b_data.cjs');
-const { COVER_DETAILS, MAOS_CHINA_SPINE_CANVAS } = require('./render_maos_china_workbooks.cjs');
+const {
+  COVER_DETAILS,
+  MAOS_CHINA_SPINE_CANVAS,
+  MAOS_CHINA_V3_LAB_CONFIGS,
+} = require('./render_maos_china_workbooks.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const PUBLIC_UNIT_DIR = path.join(ROOT_DIR, 'public', 'units', 'maos_china');
@@ -37,21 +37,7 @@ const UNIT_DATA = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'data', 'maos_c
 const STAGE_ANSWERS_JSON = JSON.parse(
   fs.readFileSync(path.join(ROOT_DIR, 'public', 'data', 'stage_answers', 'maos_china.json'), 'utf8'),
 );
-
-const LESSON_MAP = {};
-(UNIT_DATA.lessons || []).forEach((l, i) => {
-  const ktNum = Math.floor(i / 4) + 1;
-  const localNum = (i % 4) + 1;
-  LESSON_MAP[l.id] = l;
-  LESSON_MAP[`lesson_${ktNum}_${localNum}`] = l;
-});
-
-const CAPSTONE_LESSON_BY_KT = {
-  KT1: 'lesson_1_4',
-  KT2: 'lesson_2_4',
-  KT3: 'lesson_3_2',
-  KT4: 'lesson_4_3',
-};
+const LESSON_MAP = Object.fromEntries((UNIT_DATA.lessons || []).map((l) => [l.id, l]));
 
 const esc = cleanEsc;
 const stripTags = cleanStrip;
@@ -62,7 +48,6 @@ function formatProseHtml(text, mode = 'short') {
 
 function renderStageCribTable(lessonData, startPage) {
   const stageCribArr = (STAGE_ANSWERS_JSON.lessons && STAGE_ANSWERS_JSON.lessons[lessonData.id]) || [];
-  const isThematic = lessonData.spine_mode === 'thematic';
   const rowsHtml = (lessonData.workbook_stages || [])
     .map((st, idx) => {
       const cribObj = stageCribArr[idx] || {};
@@ -71,7 +56,7 @@ function renderStageCribTable(lessonData, startPage) {
       const passageBullets = (cribObj.passage || [])
         .map((p) => `<li>${highlightScanAnchors(p.bullet || '')}</li>`)
         .join('');
-      const badge = isThematic ? st.theme || st.date || '' : st.date || st.theme || '';
+      const badge = st.date || st.theme || '';
       const qText = (st.questionHeading || st.question || '').trim();
       return `
         <tr>
@@ -105,25 +90,107 @@ function renderStageCribTable(lessonData, startPage) {
     </div>`;
 }
 
+function renderRectoSkillLabKey(lessonId, lessonData, labPageNum) {
+  const lab = MAOS_CHINA_V3_LAB_CONFIGS[lessonId] || {};
+  const qs = (lessonData.exam_practice && lessonData.exam_practice.questions) || [];
+
+  if (lab.template === 'q1_source_lab') {
+    const q1 = qs[lab.qIdx] || qs[0] || {};
+    const m4 = (q1.model_tiers && q1.model_tiers.tier_4m && q1.model_tiers.tier_4m.text) || q1.model || '';
+    return `
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>Page ${labPageNum} &bull; Q1 Visual Source Inference Lab (AO3)</span>
+          <span class="tariff-chip">4 Marks (2 &times; Inference + Detail)</span>
+        </div>
+        <div class="stem-line">${esc(q1.question || '')}</div>
+        <div class="clue-box"><strong>Edexcel Paper 3 Q1 Tariff (4m):</strong> Award 1 mark per valid deduction going beyond literal description (max 2), plus 1 mark per matched visual detail from Source A (max 2). Zero own knowledge credited.</div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>${formatProseHtml(m4)}</div>
+      </div>`;
+  }
+
+  if (lab.template === 'q2_explain_why') {
+    const q2 = qs[1] || {};
+    const m12 = (q2.model_tiers && q2.model_tiers.tier_12m && q2.model_tiers.tier_12m.text) || q2.model || '';
+    return `
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>Page ${labPageNum} &bull; Q2 Explain Why — Causation Lab (AO1 + AO2)</span>
+          <span class="tariff-chip">12 Marks (AO1: 6, AO2: 6)</span>
+        </div>
+        <div class="stem-line">${esc(q2.question || '')}</div>
+        <div class="clue-box"><strong>Edexcel Paper 3 Q2 Tariff (12m):</strong> Level 1 (1–3m) generalised; Level 2 (4–6m) implicit/descriptive (capped at 5m without own knowledge beyond stimulus); Level 3 (7–9m) focused explanation; Level 4 (10–12m) coherent, sustained multi-factor analysis tied to the question.</div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>${formatProseHtml(m12, 'explain_why_12')}</div>
+      </div>`;
+  }
+
+  if (lab.template === 'q3a_utility_lab') {
+    const q3a = qs[2] || {};
+    const m8 = (q3a.model_tiers && q3a.model_tiers.tier_8m && q3a.model_tiers.tier_8m.text) || q3a.model || '';
+    return `
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>Page ${labPageNum} &bull; AO3 Single-Source Utility Practice Lab</span>
+          <span class="tariff-chip">Skill Practice (Full 8m in Section B Pack)</span>
+        </div>
+        <div class="stem-line">${esc(q3a.question || '')}</div>
+        <div class="clue-box"><strong>Edexcel Paper 3 Q3(a) Marking Focus:</strong> Pupils pick ONE source (Source B OR Source C) and write a single utility paragraph integrating <strong>Content + 1 specific Provenance point (Nature, Origin, Purpose) + Contextual Knowledge</strong>. Full paired model shown below.</div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Reference Model (Both Sources — 8 / 8 Marks):</div>${formatProseHtml(m8, 'utility_8m')}</div>
+      </div>`;
+  }
+
+  const qInt = qs[lab.qIdx] || {};
+  if (lab.mode === 'q3b') {
+    const m4 = (qInt.model_tiers && qInt.model_tiers.tier_4m && qInt.model_tiers.tier_4m.text) || qInt.model || '';
+    return `
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>Page ${labPageNum} &bull; Q3(b) Main Difference Lab (AO4)</span>
+          <span class="tariff-chip">4 Marks (AO4)</span>
+        </div>
+        <div class="stem-line">${esc(qInt.question || '')}</div>
+        <div class="clue-box"><strong>Edexcel Paper 3 Q3(b) Tariff (4m):</strong> State the core clash of view cleanly in sentence 1, then quote brief exact details from both Interpretations 1 and 2. Zero provenance or own knowledge.</div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>${formatProseHtml(m4)}</div>
+      </div>`;
+  }
+  if (lab.mode === 'q3c') {
+    const m4 = (qInt.model_tiers && qInt.model_tiers.tier_4m && qInt.model_tiers.tier_4m.text) || qInt.model || '';
+    return `
+      <div class="sub-q-block">
+        <div class="sub-q-header">
+          <span>Page ${labPageNum} &bull; Q3(c) Why Views Differ Lab (AO4)</span>
+          <span class="tariff-chip">4 Marks (AO4)</span>
+        </div>
+        <div class="stem-line">${esc(qInt.question || '')}</div>
+        <div class="clue-box"><strong>Edexcel Paper 3 Q3(c) Tariff (4m):</strong> Link each interpretation to the contrasting evidence historians weighted (Source B vs Source C) with brief quotes.</div>
+        <div class="model-box"><div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>${formatProseHtml(m4)}</div>
+      </div>`;
+  }
+  const m16 = (qInt.model_tiers && qInt.model_tiers.tier_16m && qInt.model_tiers.tier_16m.text) || qInt.model || '';
+  return `
+    <div class="sub-q-block">
+      <div class="sub-q-header">
+        <span>Page ${labPageNum} &bull; Q3(d) Verdict Micro-Lab (AO4)</span>
+        <span class="tariff-chip">Skill Practice (Full 16m+4 SPaG in Section B Pack)</span>
+      </div>
+      <div class="stem-line">${esc(qInt.question || '')}</div>
+      <div class="clue-box"><strong>Micro-Lab Focus:</strong> Pupils draft ONE balanced judgement paragraph stating criteria, weighing both interpretations with context, and noting how one historian conveys their view. Full Grade 9 essay reference below.</div>
+      <div class="model-box"><div class="wagoll-label">Grade 9 Reference Essay (16 / 16 + 4 SPaG):</div>${formatProseHtml(m16, 'evaluative_essay_16m')}</div>
+    </div>`;
+}
+
 function renderEnquiryLessonMarkScheme(cfg, lessonData, ktNum, idxInKt) {
-  const p1 = 4 + idxInKt * 3;
+  const p1 = 4 + idxInKt * 2;
   const p2 = p1 + 1;
-  const p3 = p1 + 2;
-  const epArr = Array.isArray(lessonData.exam_practice) ? lessonData.exam_practice : lessonData.exam_practice?.questions || [];
-  const q1 = epArr.find((q) => parseInt(q.marks, 10) === 4) || epArr[0] || {};
-  const q2 = epArr.find((q) => parseInt(q.marks, 10) === 12) || epArr[1] || {};
-  const q1Model = (q1.model_tiers && q1.model_tiers.tier_4m && q1.model_tiers.tier_4m.text) || q1.model || '';
-  const q2Model = (q2.model_tiers && q2.model_tiers.tier_12m && q2.model_tiers.tier_12m.text) || q2.model || '';
-  const fm = cfg.fourMark || {};
   const subTitle = (lessonData.title || cfg.title || '')
     .replace(/^(?:KT|Key Topic)\s*\d+(?:\.\d+)?\s*:?\s*/i, '')
     .trim();
 
   return `
-    <div class="q-card lesson-card">
+    <div class="q-card lesson-card break-page">
       <div class="page-pill-row">
-        <span class="page-pill">Printed Workbook pp. ${p1}–${p3}</span>
-        <span class="spec-pill">KT ${ktNum}.${cfg.lessonNum} &bull; Paper 3 (1HI0/32) Enquiry</span>
+        <span class="page-pill">Printed Workbook pp. ${p1}–${p2}</span>
+        <span class="spec-pill">KT ${ktNum}.${cfg.lessonNum} &bull; Paper 3 (1HI0/32) v3 Spread</span>
       </div>
       <div class="q-title">${esc(subTitle)}</div>
       <div style="font-size: 0.86rem; color: #334155; margin-bottom: 10px;">
@@ -131,51 +198,7 @@ function renderEnquiryLessonMarkScheme(cfg, lessonData, ktNum, idxInKt) {
       </div>
 
       ${renderStageCribTable(lessonData, p1)}
-
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages ${p2}–${p3} &bull; Question 2: Explain Why (Causation)</span>
-          <span class="tariff-chip">12 Marks (AO1: 6, AO2: 6)</span>
-        </div>
-        <div class="stem-line">${esc(cfg.examStem)}</div>
-        <div style="font-size: 0.81rem; color: #475569; margin-bottom: 6px;">
-          <strong>Stimulus bullets printed:</strong> &bull; ${esc((cfg.stimulus && cfg.stimulus[0]) || '')} &nbsp;&bull;&nbsp; ${esc((cfg.stimulus && cfg.stimulus[1]) || '')}
-        </div>
-        <div class="clue-box">
-          <strong>Edexcel Paper 3 Q2 Tariff (12 Marks — AO1: 6, AO2: 6):</strong><br>
-          &bull; <strong>Level 1 (1–3m):</strong> Simple or generalised statements about causes.<br>
-          &bull; <strong>Level 2 (4–6m):</strong> Descriptive explanation with implicit causal links (capped at 5m without own knowledge beyond the two stimulus bullets).<br>
-          &bull; <strong>Level 3 (7–9m):</strong> Directed causal explanation across multiple reasons supported by accurate factual detail.<br>
-          &bull; <strong>Level 4 (10–12m):</strong> Coherent, sustained multi-factor explanation showing how causes interacted, integrating precise own knowledge beyond stimulus.
-        </div>
-        <div class="model-box">
-          <div class="wagoll-label">Grade 9 Model Essay (12 / 12 Marks):</div>
-          ${formatProseHtml(q2Model, 'explain_why_12')}
-        </div>
-      </div>
-
-      <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page ${p3} &bull; ${esc(fm.tariffLabel || 'Question 1: Inference from Source [4 marks]')}</span>
-          <span class="tariff-chip">4 Marks (AO3)</span>
-        </div>
-        <div class="stem-line">${esc(fm.stem || q1.question || '')}</div>
-        ${
-          fm.sourceExcerpt
-            ? `<div style="font-size: 0.80rem; color: #475569; margin-bottom: 6px; font-style: italic;">
-                 <strong>Printed Source (${esc(fm.provenance || 'Contemporary Source')}):</strong> ${esc(stripTags(fm.sourceExcerpt))}
-               </div>`
-            : ''
-        }
-        <div class="clue-box">
-          <strong>Edexcel Paper 3 Q1 Tariff (4 Marks — 2 &times; (1m Valid Inference + 1m Supporting Detail)):</strong><br>
-          Award 1 mark for each distinct deduction going beyond surface paraphrase (max 2), plus 1 mark for each matching verbatim quote or precise visual/textual detail supporting it (max 2). Never award credit for quoting without stating an inference.
-        </div>
-        <div class="model-box">
-          <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          ${formatProseHtml(q1Model)}
-        </div>
-      </div>
+      ${renderRectoSkillLabKey(lessonData.id, lessonData, p2)}
     </div>`;
 }
 
@@ -218,98 +241,6 @@ function renderTimelineKeySection(ktId, ktNum, ktMeta) {
     </div>`;
 }
 
-function renderSectionBCapstoneMarkScheme(ktId, ktNum) {
-  const sb = MAOS_CHINA_SECTION_B[ktId];
-  if (!sb) throw new Error(`Missing Section B data for ${ktId}`);
-  const capLessonId = CAPSTONE_LESSON_BY_KT[ktId];
-
-  return `
-    <div class="q-card break-page" style="border-color: #0f284e;">
-      <div class="page-pill-row">
-        <span class="page-pill" style="background: #0f284e;">Printed Workbook Pages 16–19 &bull; Section B Capstone Key</span>
-        <span class="spec-pill">Key Topic ${ktNum} Assessment &bull; Linked Topic: ${esc(capLessonId)}</span>
-      </div>
-      <div class="q-title">Section B Capstone Mark Scheme &amp; Grade 9 WAGOLLs (32 Marks + 4 SPaG)</div>
-      <div style="font-size: 0.85rem; color: #334155; margin-bottom: 10px;">
-        <strong>Enquiry Focus:</strong> ${esc(sb.enquiryTopic)} &bull; Paper 3 (1HI0/32) Section B Sources B–C &amp; Interpretations 1–2.
-      </div>
-
-      <div class="sub-q-block">
-        <div class="sub-q-header">
-          <span>Pages 16–17 &bull; Question 3(a): Source Utility (Sources B &amp; C)</span>
-          <span class="tariff-chip">8 Marks (AO3 Source Evaluation)</span>
-        </div>
-        <div class="stem-line">${esc(sb.q3a.stem)}</div>
-        <div style="font-size: 0.80rem; color: #475569; margin-bottom: 6px;">
-          <strong>Printed Sources:</strong> Source B (<em>${esc(sb.sourceB.heading)}</em>) &amp; Source C (<em>${esc(sb.sourceC.heading)}</em>)
-        </div>
-        <div class="clue-box">
-          <strong>Edexcel Paper 3 Q3(a) Utility Tariff (8 Marks — AO3):</strong><br>
-          &bull; <strong>Level 1 (1–2m):</strong> Simple judgements on utility from surface content or undeveloped provenance statements.<br>
-          &bull; <strong>Level 2 (3–5m):</strong> Reasoned judgements supported by content OR provenance evaluation with some contextual knowledge.<br>
-          &bull; <strong>Level 3 (6–8m):</strong> Sustained evaluation of <strong>BOTH Sources B and C</strong> for the enquiry, balancing Content + Provenance (Nature, Origin, Purpose) + Contextual Knowledge. Note: Do not dismiss propaganda or partisan testimony as "useless"—explain what its motive reveals.
-        </div>
-        <div class="model-box">
-          <div class="wagoll-label">Grade 9 Model Answer (8 / 8 Marks):</div>
-          ${formatProseHtml(sb.q3a.model || '', 'utility_8m')}
-        </div>
-      </div>
-
-      <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 17 &bull; Question 3(b): Main Difference Between Interpretations 1 &amp; 2</span>
-          <span class="tariff-chip">4 Marks (AO4)</span>
-        </div>
-        <div class="stem-line">${esc(sb.q3b.stem)}</div>
-        <div class="clue-box">
-          <strong>Edexcel Paper 3 Q3(b) Tariff (4 Marks — AO4):</strong><br>
-          &bull; <strong>Level 1 (1–2m):</strong> Identifies a surface detail difference or supports only one interpretation.<br>
-          &bull; <strong>Level 2 (3–4m):</strong> Explains ONE fundamental difference in overall view/argument AND backs BOTH Interpretation 1 and Interpretation 2 with exact quotes or details.
-        </div>
-        <div class="model-box">
-          <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          ${formatProseHtml(sb.q3b.model || '')}
-        </div>
-      </div>
-
-      <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Page 18 &bull; Question 3(c): Why Interpretations 1 &amp; 2 Give Different Views</span>
-          <span class="tariff-chip">4 Marks (AO4)</span>
-        </div>
-        <div class="stem-line">${esc(sb.q3c.stem)}</div>
-        <div class="clue-box">
-          <strong>Edexcel Paper 3 Q3(c) Tariff (4 Marks — AO4):</strong><br>
-          Valid reasons include: historians placed different weight on Sources B &amp; C (match Interpretation 1 to one source and Interpretation 2 to the other), asked different historical questions, or wrote from contrasting focuses. Back the link with brief quotes from both interpretations and sources for 4/4.
-        </div>
-        <div class="model-box">
-          <div class="wagoll-label">Grade 9 Model Answer (4 / 4 Marks):</div>
-          ${formatProseHtml(sb.q3c.model || '')}
-        </div>
-      </div>
-
-      <div class="sub-q-block" style="margin-top: 12px;">
-        <div class="sub-q-header">
-          <span>Pages 18–19 &bull; Question 3(d): Evaluative Essay on Interpretations</span>
-          <span class="tariff-chip">16 Marks (AO4) + 4 SPaG = 20 Marks</span>
-        </div>
-        <div class="stem-line">${esc(sb.q3d.stem)}</div>
-        <div class="clue-box">
-          <strong>Edexcel Paper 3 Q3(d) Tariff (16 Marks + 4 SPaG):</strong><br>
-          &bull; <strong>Level 1 (1–4m):</strong> Simple agreement/disagreement using generalised statements.<br>
-          &bull; <strong>Level 2 (5–8m):</strong> Explains agreement/disagreement by selecting points from the extracts with limited own knowledge.<br>
-          &bull; <strong>Level 3 (9–12m):</strong> Evaluates both interpretations using accurate contextual knowledge to reach a supported judgement.<br>
-          &bull; <strong>Level 4 (13–16m):</strong> Sustained, criteria-led evaluation judging both interpretations side-by-side with precise own knowledge and an explicit verdict.<br>
-          &bull; <strong>SPaG (0–4m):</strong> Threshold (1m) &bull; Intermediate (2–3m) &bull; High performance with specialist historical terminology (4m).
-        </div>
-        <div class="model-box">
-          <div class="wagoll-label">Grade 9 Evaluative Essay WAGOLL (16 / 16 + 4 SPaG):</div>
-          ${formatProseHtml(sb.q3d.model || '', 'evaluative_essay_16m')}
-        </div>
-      </div>
-    </div>`;
-}
-
 function renderKtMarkSchemeBody(ktId) {
   const ktMeta = MAOS_CHINA_KEY_TOPICS_METADATA[ktId];
   const ktNum = ktMeta.keyTopicNum;
@@ -329,20 +260,20 @@ function renderKtMarkSchemeBody(ktId) {
         Key Topic ${ktNum}: ${esc(ktMeta.title)}
       </h1>
       <div style="font-size: 0.88rem; color: #fef2f2;">
-        Matches 20-Page Printed Pupil Workbook Page-for-Page (Pages 1–20) &bull; Pearson Edexcel GCSE History Paper 3 (Option 32 / 1HI0/32)
+        Matches 12-Page Skills-First Pupil Workbook Page-for-Page (Pages 1–12) &bull; Full Section B Key in Companion Assessment Pack Mark Scheme
       </div>
     </div>
 
     <div class="q-card" style="padding: 13px 18px;">
       <div class="page-pill-row">
-        <span class="page-pill" style="background: #334155;">Printed Front Cover (p.1) &amp; Back Cover (p.20)</span>
+        <span class="page-pill" style="background: #334155;">Printed Front Cover (p.1) &amp; Back Cover (p.12)</span>
         <span class="spec-pill">${esc(cov.title || '')} (${esc(cov.date || ktMeta.dateRange)})</span>
       </div>
       <div style="font-size: 0.87rem; line-height: 1.52; margin-bottom: 10px;">
         <strong>Cover Class Discussion Focus:</strong> <em>${esc(cov.discussionPrompt || cov.para1 || '')}</em>
       </div>
       <table class="level-table">
-        <thead><tr><th>Anchor Date (p.20)</th><th>Core Specification Event to Know Cold</th></tr></thead>
+        <thead><tr><th>Anchor Date (p.12)</th><th>Core Specification Event to Know Cold</th></tr></thead>
         <tbody>${anchorRows}</tbody>
       </table>
     </div>
@@ -351,12 +282,11 @@ function renderKtMarkSchemeBody(ktId) {
   out += renderTimelineKeySection(ktId, ktNum, ktMeta);
 
   cfgs.forEach((cfg, idxInKt) => {
-    const lessonData = LESSON_MAP[cfg.id];
-    if (!lessonData) throw new Error(`Missing lesson data for ${cfg.id}`);
+    const lessonData = LESSON_MAP[cfg.rawLessonId];
+    if (!lessonData) throw new Error(`Missing lesson data for ${cfg.rawLessonId}`);
     out += renderEnquiryLessonMarkScheme(cfg, lessonData, ktNum, idxInKt);
   });
 
-  out += renderSectionBCapstoneMarkScheme(ktId, ktNum);
   return out;
 }
 
@@ -430,7 +360,7 @@ async function run() {
       masterBodies.push(bodyHtml);
 
       const msHtml = wrapMarkSchemeHtml(
-        `Teacher Mark Scheme & WAGOLLs — Mao’s China 1945–76 ${ktId} Workbook`,
+        `Teacher Mark Scheme & WAGOLLs — Mao’s China 1945–76 ${ktId} (12p v3 Workbook)`,
         bodyHtml,
       );
       const pubMsPath = path.join(PUBLIC_UNIT_DIR, `workbook_markscheme_${ktId}.html`);
@@ -454,24 +384,20 @@ async function run() {
       fs.renameSync(tmpPdf, pdfPath);
 
       const szMiB = fs.statSync(pdfPath).size / (1024 * 1024);
-      if (szMiB >= 24) {
-        throw new Error(`❌ Mark Scheme PDF ${ktId} exceeded 24 MiB (${szMiB.toFixed(2)} MiB)!`);
-      }
+      if (szMiB >= 24) throw new Error(`Mark Scheme PDF ${ktId} exceeded 24 MiB (${szMiB.toFixed(2)} MiB)`);
       ktPdfPaths.push(pdfPath);
-      console.log(`✅ Compiled Mao’s China Mark Scheme ${ktId} (${szMiB.toFixed(2)} MiB) -> ${pdfPath}`);
+      console.log(`✅ Compiled Mao’s China v3 Mark Scheme ${ktId} (${szMiB.toFixed(2)} MiB) -> ${pdfPath}`);
     }
   } finally {
     await browser.close();
   }
 
   const masterMsHtml = wrapMarkSchemeHtml(
-    'Complete Teacher Mark Scheme & WAGOLLs — Mao’s China 1945–76 (KT1–KT4)',
+    'Complete Teacher Mark Scheme & WAGOLLs — Mao’s China 1945–76 (KT1–KT4 v3 Workbooks)',
     masterBodies.join('\n<div style="page-break-before: always; break-before: page;"></div>\n'),
   );
-  const pubMasterMs = path.join(PUBLIC_UNIT_DIR, 'workbook_markscheme_MASTER.html');
-  const unitMasterMs = path.join(UNIT_DIR, 'workbook_markscheme_MASTER.html');
-  fs.writeFileSync(pubMasterMs, masterMsHtml, 'utf8');
-  fs.writeFileSync(unitMasterMs, masterMsHtml, 'utf8');
+  fs.writeFileSync(path.join(PUBLIC_UNIT_DIR, 'workbook_markscheme_MASTER.html'), masterMsHtml, 'utf8');
+  fs.writeFileSync(path.join(UNIT_DIR, 'workbook_markscheme_MASTER.html'), masterMsHtml, 'utf8');
 
   const masterPdfPath = path.join(PDFS_DIR, 'maos_china_workbook_markscheme_MASTER.pdf');
   const mergedMs = await PDFDocument.create();
@@ -486,12 +412,8 @@ async function run() {
   try { fs.unlinkSync(masterPdfPath); } catch (_) {}
   fs.renameSync(tmpMaster, masterPdfPath);
   const masterMiB = masterBytes.length / (1024 * 1024);
-  if (masterMiB >= 18) {
-    throw new Error(`❌ Master Mark Scheme PDF exceeded 18 MiB (${masterMiB.toFixed(2)} MiB)!`);
-  }
-  console.log(
-    `✅ Merged Mao’s China Master Mark Scheme (${mergedMs.getPageCount()} pages, ${masterMiB.toFixed(2)} MiB) -> ${masterPdfPath}`,
-  );
+  if (masterMiB >= 18) throw new Error(`Master Mark Scheme PDF exceeded 18 MiB (${masterMiB.toFixed(2)} MiB)`);
+  console.log(`✅ Merged Mao’s China v3 Master Mark Scheme (${mergedMs.getPageCount()} pages, ${masterMiB.toFixed(2)} MiB)`);
 }
 
 if (require.main === module) {

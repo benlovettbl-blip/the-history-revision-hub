@@ -267,17 +267,13 @@ function buildCanonicalUnitMap(unitId, lessons) {
     lessons.forEach((l, idx) => {
       const ktNum = Math.floor(idx / 4) + 1;
       const localIdx = idx % 4;
-      const start = 4 + localIdx * 3;
-      const end = start + 2;
-      map[l.id || `lesson_${ktNum}_${localIdx + 1}`] = {
+      const start = 4 + localIdx * 2;
+      const end = start + 1;
+      map[l.id || `lesson_${idx + 1}`] = {
         page: start,
         endPage: end,
         spread: `pp. ${start}–${end}`,
-        notesPages: `p. ${start}`,
-        taskPage: start + 1,
-        writingPage: end,
-        taskSpread: `pp. ${start + 1}–${end}`,
-        booklet: `Key Topic ${ktNum} Booklet (20p)`,
+        booklet: `Key Topic ${ktNum} Booklet (12p)`,
         unitId,
         lessonIndex: idx,
       };
