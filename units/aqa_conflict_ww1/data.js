@@ -544,8 +544,8 @@ export default {
           "question": "How did rival alliances make a major war across Europe harder to contain?",
           "questionHeading": "How did rival alliances make a major war across Europe harder to contain?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Before 1914, many politicians claimed that two equal alliances deterred war through a balance of power. Yet in reality, alliances bred recklessness. Germany feared losing Austria-Hungary, its only reliable partner, while France feared losing Russian support against Germany’s huge army.</p>\n<p><span class=\"para-ref\">[5.2]</span> Consequently, leaders often backed reckless allies instead of restraining them. Secret military pledges—such as Britain’s 1912 naval agreement guarding France’s Atlantic coast—created expectations of automatic support even without formal parliamentary votes. When a real spark struck in summer 1914, Europe’s rival alliances snapped shut like a steel trap.</p>",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Before 1914, many politicians claimed that two equal alliances deterred war through a balance of power. Yet in reality, alliances bred recklessness. Germany feared losing Austria-Hungary, its only reliable partner, while France feared losing Russian support against Germany’s huge army.</p>\n<p><span class=\"para-ref\">[5.2]</span> Consequently, leaders often backed reckless allies instead of restraining them. Secret military pledges—such as Britain’s 1912 naval agreement guarding France’s Atlantic coast—created expectations of automatic support even without formal parliamentary votes. When a real spark struck in summer 1914, Europe’s rival alliances snapped shut like a steel trap.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Before 1914, many politicians claimed two rival blocs deterred war through a <strong>balance of power</strong>. Tracing back to the 1879 Dual Alliance, Germany led the Triple Alliance while France and Russia anchored the Triple Entente. Yet alliances bred recklessness instead of caution. Germany feared losing Austria-Hungary, while France feared losing Russian backing.</p>\n<p><span class=\"para-ref\">[5.2]</span> Consequently, great powers backed aggressive allies rather than restraining them during crises. Secret military pledges, including Britain’s 1912 naval agreement guarding France’s Atlantic coast, created expectations of automatic support without formal parliamentary votes. When crisis struck in summer 1914, Europe’s rival alliances snapped shut like a steel trap, pulling every member toward general war.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Before 1914, many politicians claimed two rival blocs deterred war through a <strong>balance of power</strong>. Tracing back to the 1879 Dual Alliance, Germany led the Triple Alliance while France and Russia anchored the Triple Entente. Yet alliances bred recklessness instead of caution. Germany feared losing Austria-Hungary, while France feared losing Russian backing.</p>\n<p><span class=\"para-ref\">[5.2]</span> Consequently, great powers backed aggressive allies rather than restraining them during crises. Secret military pledges, including Britain’s 1912 naval agreement guarding France’s Atlantic coast, created expectations of automatic support without formal parliamentary votes. When crisis struck in summer 1914, Europe’s rival alliances snapped shut like a steel trap, pulling every member toward general war.</p>",
           "level_4": "Because great powers feared losing prestige and abandoning vital allies, any local quarrel between Austria-Hungary and Russia risked pulling France, Germany, and Britain into general war.",
           "prose_hash": "68afe328f1",
           "concept_widget": {
@@ -576,7 +576,7 @@ export default {
             "outcome": "When a crisis struck in summer 1914, rival alliances dragged Europe’s great powers into war.",
             "title": "Did Alliances Keep Peace or Cause War?",
             "placement": "post_stage_5",
-            "prose_hash": "dacf2b7be735"
+            "prose_hash": "832e29918bea"
           },
           "theme_heading": "How Alliances Turned Local Crises Global",
           "act_title": "How Alliances Turned Local Crises Global"
@@ -660,7 +660,7 @@ export default {
           "trigger": "Chain-Reaction Commitments, turning regional quarrels into continental standoffs.",
           "desc": "blank-cheque loyalty • prestige • alliance domino effect • continental war",
           "connective": "Meant no great power dared back down in a crisis without losing its allies.",
-          "prose_hash": "68afe328f1",
+          "prose_hash": "3b2a93ce63",
           "heading": "How did rival alliances make a major war across Europe harder to contain?"
         }
       ],
@@ -731,7 +731,7 @@ export default {
             "desc": "blank-cheque loyalty • prestige • alliance domino effect • continental war",
             "connective": "Meant no great power dared back down in a crisis without losing its allies.",
             "question": "How did rival alliances make a major war across Europe harder to contain?",
-            "prose_hash": "68afe328f1"
+            "prose_hash": "3b2a93ce63"
           }
         ]
       },
@@ -2070,8 +2070,8 @@ export default {
           "question": "How did HMS Dreadnought intensify the Anglo-German naval race after 1906?",
           "questionHeading": "How did HMS Dreadnought intensify the Anglo-German naval race after 1906?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> In February <strong>1906</strong>, Britain launched <strong>HMS Dreadnought</strong>, a revolutionary all-big-gun, turbine-powered battleship faster and deadlier than anything afloat. Yet Dreadnought unexpectedly wiped out Britain’s huge lead in older warships overnight. Both nations now started a brand-new contest almost from zero.</p>\n<p><span class=\"para-ref\">[4.2]</span> The resulting <strong>Anglo-German naval race</strong> gripped public imagination. In 1909, fears of secret German building sparked British crowds to chant \"We want eight, and we won’t wait!\". Parliament funded eight new dreadnoughts in one year. By 1914, Britain led by 29 dreadnoughts to 17, yet bitter distrust lingered.</p>",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> In February <strong>1906</strong>, Britain launched <strong>HMS Dreadnought</strong>, a revolutionary all-big-gun, turbine-powered battleship faster and deadlier than anything afloat. Yet Dreadnought unexpectedly wiped out Britain’s huge lead in older warships overnight. Both nations now started a brand-new contest almost from zero.</p>\n<p><span class=\"para-ref\">[4.2]</span> The resulting <strong>Anglo-German naval race</strong> gripped public imagination. In 1909, fears of secret German building sparked British crowds to chant \"We want eight, and we won’t wait!\". Parliament funded eight new dreadnoughts in one year. By 1914, Britain led by 29 dreadnoughts to 17, yet bitter distrust lingered.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Britain had long maintained its <strong>Two-Power Standard</strong>, keeping a fleet larger than its next two rivals combined. When Admiral Tirpitz expanded Germany’s battlefleet through new Naval Laws, London struck back. In February 1906, Britain launched <strong>HMS Dreadnought</strong>, an all-big-gun turbine battleship. Yet Dreadnought wiped out Britain’s lead in older ships, restarting the contest almost from zero.</p>\n<p><span class=\"para-ref\">[4.2]</span> The fierce <strong>Anglo-German naval race</strong> gripped public opinion across both countries. In 1909, fears of secret German building sparked British crowds to chant \"We want eight, and we won’t wait!\". Parliament funded eight new dreadnoughts in one year. By 1914, Britain led by 29 dreadnoughts to 17, leaving deep mutual distrust.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Britain had long maintained its <strong>Two-Power Standard</strong>, keeping a fleet larger than its next two rivals combined. When Admiral Tirpitz expanded Germany’s battlefleet through new Naval Laws, London struck back. In February 1906, Britain launched <strong>HMS Dreadnought</strong>, an all-big-gun turbine battleship. Yet Dreadnought wiped out Britain’s lead in older ships, restarting the contest almost from zero.</p>\n<p><span class=\"para-ref\">[4.2]</span> The fierce <strong>Anglo-German naval race</strong> gripped public opinion across both countries. In 1909, fears of secret German building sparked British crowds to chant \"We want eight, and we won’t wait!\". Parliament funded eight new dreadnoughts in one year. By 1914, Britain led by 29 dreadnoughts to 17, leaving deep mutual distrust.</p>",
           "level_4": "Launching HMS Dreadnought in 1906 made older ships obsolete, allowing Germany to compete on equal footing and sparking a costly building race in which Britain built 29 dreadnoughts to Germany’s 17.",
           "prose_hash": "a910607fff",
           "image": "/images/aqa_conflict_ww1/l02_b4_hms_neptune_1909.jpg",
@@ -2214,7 +2214,7 @@ export default {
           "trigger": "Launch of HMS Dreadnought (1906), wiping out every older battleship overnight.",
           "desc": "HMS Dreadnought (1906) • Anglo-German naval race • We Want Eight • British 29–17 lead",
           "connective": "Turned battleship construction into a bitter public contest that soured British opinion.",
-          "prose_hash": "a910607fff",
+          "prose_hash": "935405bc7f",
           "heading": "How did HMS Dreadnought intensify the Anglo-German naval race after 1906?"
         },
         {
@@ -2288,7 +2288,7 @@ export default {
             "desc": "HMS Dreadnought (1906) • Anglo-German naval race • We Want Eight • British 29–17 lead",
             "connective": "Turned battleship construction into a bitter public contest that soured British opinion.",
             "question": "How did HMS Dreadnought intensify the Anglo-German naval race after 1906?",
-            "prose_hash": "a910607fff"
+            "prose_hash": "935405bc7f"
           },
           {
             "step": 5,
@@ -2998,7 +2998,7 @@ export default {
             "spag_marks": 0,
             "time_minutes": 15,
             "provenance_pill": "★ High-Yield Forecast",
-            "question": "Study Sources C and E. How useful are Sources C and E to a historian studying the causes and nature of the Anglo-German naval race? Explain your answer using Sources C and E and your contextual knowledge. [12 marks]",
+            "question": "Study Sources C and E. How useful are Sources C and E to a historian studying the Anglo-German naval race? Explain your answer using Sources C and E and your contextual knowledge. [12 marks]",
             "source_stimuli": [
               {
                 "label": "Source C",
@@ -5173,8 +5173,8 @@ export default {
           "question": "Why did Russian mobilisation in July trigger German declarations of war?",
           "questionHeading": "Why did Russian mobilisation in July trigger German declarations of war?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Remembering its 1908 Bosnian humiliation, Russia refused to abandon Serbia. On 30 July, Tsar Nicholas II ordered full Russian <strong>mobilisation</strong>—calling millions of reservists to railway stations. In Berlin, generals panicked: Germany’s entire strategy rested on striking France first while slow Russian railways were still gathering troops.</p>\n<p><span class=\"para-ref\">[3.2]</span> Because German commanders insisted mobilisation meant war, diplomacy collapsed within hours. Germany demanded Russia halt mobilisation, then issued rapid <strong>declarations of war</strong> against Russia on 1 August and France on 3 August. Now Berlin’s generals put their master war blueprint—the <strong>Schlieffen Plan</strong>—into immediate motion.</p>",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Remembering its 1908 Bosnian humiliation, Russia refused to abandon Serbia. On 30 July, Tsar Nicholas II ordered full Russian <strong>mobilisation</strong>—calling millions of reservists to railway stations. In Berlin, generals panicked: Germany’s entire strategy rested on striking France first while slow Russian railways were still gathering troops.</p>\n<p><span class=\"para-ref\">[3.2]</span> Because German commanders insisted mobilisation meant war, diplomacy collapsed within hours. Germany demanded Russia halt mobilisation, then issued rapid <strong>declarations of war</strong> against Russia on 1 August and France on 3 August. Now Berlin’s generals put their master war blueprint—the <strong>Schlieffen Plan</strong>—into immediate motion.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Remembering its 1908 Bosnian humiliation, Russia refused to abandon Serbia again. On 30 July, Tsar Nicholas II ordered full Russian <strong>mobilisation</strong>, calling millions of reservists to packed railway stations. Rigid military timetables left diplomats almost no room to pause. In Berlin, generals panicked because Germany needed to beat France quickly in a two-front war before slow Russian railways gathered troops.</p>\n<p><span class=\"para-ref\">[3.2]</span> Because German planners assumed Russian mobilisation meant war, diplomacy collapsed within hours. Berlin demanded Russia cancel mobilisation, then issued swift <strong>declarations of war</strong> against Russia on 1 August and France on 3 August. German generals immediately launched the <strong>Schlieffen Plan</strong>, gambling on crushing France quickly before slow Russian armies gathered strength.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Remembering its 1908 Bosnian humiliation, Russia refused to abandon Serbia again. On 30 July, Tsar Nicholas II ordered full Russian <strong>mobilisation</strong>, calling millions of reservists to packed railway stations. Rigid military timetables left diplomats almost no room to pause. In Berlin, generals panicked because Germany needed to beat France quickly in a two-front war before slow Russian railways gathered troops.</p>\n<p><span class=\"para-ref\">[3.2]</span> Because German planners assumed Russian mobilisation meant war, diplomacy collapsed within hours. Berlin demanded Russia cancel mobilisation, then issued swift <strong>declarations of war</strong> against Russia on 1 August and France on 3 August. German generals immediately launched the <strong>Schlieffen Plan</strong>, gambling on crushing France quickly before slow Russian armies gathered strength.</p>",
           "level_4": "When Russia ordered full mobilisation on 30 July to protect Serbia, German generals insisted mobilisation meant war, forcing Germany to activate the Schlieffen Plan and declare war on Russia and France.",
           "prose_hash": "dc85db510e",
           "image": "/images/aqa_conflict_ww1/l04_b4_mobilisation_trains_1914.jpg",
@@ -5293,7 +5293,7 @@ export default {
           "trigger": "Russian General Mobilisation (30 July), activating Germany’s Schlieffen timetable.",
           "desc": "Russian mobilisation • German declarations of war • France • Schlieffen Plan",
           "connective": "Put military railway schedules in charge of politics across Berlin, Paris, and St Petersburg.",
-          "prose_hash": "dc85db510e",
+          "prose_hash": "184b535880",
           "heading": "Why did Russian mobilisation in July trigger German declarations of war?"
         },
         {
@@ -5370,7 +5370,7 @@ export default {
             "desc": "Russian mobilisation • German declarations of war • France • Schlieffen Plan",
             "connective": "Put military railway schedules in charge of politics across Berlin, Paris, and St Petersburg.",
             "question": "Why did Russian mobilisation in July trigger German declarations of war?",
-            "prose_hash": "dc85db510e"
+            "prose_hash": "184b535880"
           },
           {
             "step": 4,
@@ -6790,8 +6790,8 @@ export default {
           "question": "How did the Race to the Sea create permanent trench stalemate in autumn 1914?",
           "questionHeading": "How did the Race to the Sea create permanent trench stalemate in autumn 1914?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Neither side planned to live underground for years. When Allied attacks stalled on high chalk ridges along the Aisne, both armies launched the <strong>Race to the Sea</strong>. Each side tried to swing north around its rival’s flank to reach Channel ports like Calais and Boulogne.</p>\n<p><span class=\"para-ref\">[5.2]</span> Throughout autumn 1914, British, French, Belgian, and Indian troops—including Sepoy Khudadad Khan’s 129th Baluchis—held Ypres against German breakthroughs. By winter, continuous zig-zagging trenches stretched 475 miles from Belgium to Switzerland, marking the establishment of <strong>trench stalemate</strong> across the <strong>Western Front</strong>.</p>",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Neither side planned to live underground for years. When Allied attacks stalled on high chalk ridges along the Aisne, both armies launched the <strong>Race to the Sea</strong>. Each side tried to swing north around its rival’s flank to reach Channel ports like Calais and Boulogne.</p>\n<p><span class=\"para-ref\">[5.2]</span> Throughout autumn 1914, British, French, Belgian, and Indian troops—including Sepoy Khudadad Khan’s 129th Baluchis—held Ypres against German breakthroughs. By winter, continuous zig-zagging trenches stretched 475 miles from Belgium to Switzerland, marking the establishment of <strong>trench stalemate</strong> across the <strong>Western Front</strong>.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Neither side planned to fight underground for four long years. When Allied attacks stalled along chalk ridges beside the Aisne, both armies launched the <strong>Race to the Sea</strong>. Each commander swung north around his opponent’s open flank, racing to capture vital Channel supply ports at Calais and Boulogne before winter arrived.</p>\n<p><span class=\"para-ref\">[5.2]</span> During the <strong>First Battle of Ypres</strong> in October and November 1914, British, French, Belgian, and Indian troops, including Sepoy Khudadad Khan’s 129th Baluchis, halted German breakthroughs. Rapid machine guns and thick barbed wire defeated cavalry charges. By winter, continuous trenches stretched 475 miles from Belgium to Switzerland, marking the establishment of <strong>trench stalemate</strong> across the <strong>Western Front</strong>.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Neither side planned to fight underground for four long years. When Allied attacks stalled along chalk ridges beside the Aisne, both armies launched the <strong>Race to the Sea</strong>. Each commander swung north around his opponent’s open flank, racing to capture vital Channel supply ports at Calais and Boulogne before winter arrived.</p>\n<p><span class=\"para-ref\">[5.2]</span> During the <strong>First Battle of Ypres</strong> in October and November 1914, British, French, Belgian, and Indian troops, including Sepoy Khudadad Khan’s 129th Baluchis, halted German breakthroughs. Rapid machine guns and thick barbed wire defeated cavalry charges. By winter, continuous trenches stretched 475 miles from Belgium to Switzerland, marking the establishment of <strong>trench stalemate</strong> across the <strong>Western Front</strong>.</p>",
           "level_4": "As both sides tried to outflank each other northward toward the Channel ports, desperate clashes at Ypres halted all movement and locked trenches from Switzerland to the North Sea.",
           "prose_hash": "ccbaf45f90",
           "image": "/images/aqa_conflict_ww1/l05_b5_baluchis_flanders_1914.jpg",
@@ -6880,7 +6880,7 @@ export default {
           "trigger": "Race to the Sea & First Battle of Ypres, locking a continuous trench line.",
           "desc": "Race to the Sea • trench stalemate • Western Front • Ypres & Channel ports",
           "connective": "Ended mobile warfare and condemned Europe to nearly four years of trench deadlock.",
-          "prose_hash": "ccbaf45f90",
+          "prose_hash": "99573aa4ef",
           "heading": "How did the Race to the Sea create permanent trench stalemate in autumn 1914?"
         }
       ],
@@ -6951,7 +6951,7 @@ export default {
             "desc": "Race to the Sea • trench stalemate • Western Front • Ypres & Channel ports",
             "connective": "Ended mobile warfare and condemned Europe to nearly four years of trench deadlock.",
             "question": "How did the Race to the Sea create permanent trench stalemate in autumn 1914?",
-            "prose_hash": "ccbaf45f90"
+            "prose_hash": "99573aa4ef"
           }
         ]
       },
@@ -9794,8 +9794,8 @@ export default {
           "question": "Why do historians disagree over General Haig’s leadership at the Somme?",
           "questionHeading": "Why do historians disagree over General Haig’s leadership at the Somme?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Fighting at the Somme dragged into November snow, sparking fierce <strong>tactical debates</strong> ever since. Critics condemn Haig as inflexible, noting Britain lost 420,000 casualties—and France 200,000—for seven miles of churned mud, while whole northern British towns mourned wiped-out Pals Battalions.</p>\n<p><span class=\"para-ref\">[3.2]</span> Defenders reply that Haig had no easy options. Britain’s attack saved France from collapse at Verdun and cost Germany roughly 465,000 veteran casualties. It also forced Haig’s commanders to adapt, introducing creeping barrages, light machine guns, and Mark I tanks by September 1916.</p>",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Fighting at the Somme dragged into November snow, sparking fierce <strong>tactical debates</strong> ever since. Critics condemn Haig as inflexible, noting Britain lost 420,000 casualties—and France 200,000—for seven miles of churned mud, while whole northern British towns mourned wiped-out Pals Battalions.</p>\n<p><span class=\"para-ref\">[3.2]</span> Defenders reply that Haig had no easy options. Britain’s attack saved France from collapse at Verdun and cost Germany roughly 465,000 veteran casualties. It also forced Haig’s commanders to adapt, introducing creeping barrages, light machine guns, and Mark I tanks by September 1916.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Somme disaster on 1 July 1916 brought 57,000 British casualties, including devastated troops at Beaumont-Hamel. Fighting dragged into November snow, sparking fierce <strong>tactical debates</strong> ever since. Critics condemn Haig as inflexible because Britain lost 420,000 men and France 200,000 for just seven miles of mud, while northern towns mourned shattered <strong>Pals Battalions</strong>.</p>\n<p><span class=\"para-ref\">[3.2]</span> Defenders argue Haig faced grim choices to rescue General Pétain’s exhausted French armies defending Verdun. The offensive relieved Verdun and inflicted roughly 465,000 German casualties, draining veteran regiments. Crucially, bitter lessons forced British commanders to adapt rapidly, adopting creeping barrages, light machine guns, and the first Mark I tanks by September 1916.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Somme disaster on 1 July 1916 brought 57,000 British casualties, including devastated troops at Beaumont-Hamel. Fighting dragged into November snow, sparking fierce <strong>tactical debates</strong> ever since. Critics condemn Haig as inflexible because Britain lost 420,000 men and France 200,000 for just seven miles of mud, while northern towns mourned shattered <strong>Pals Battalions</strong>.</p>\n<p><span class=\"para-ref\">[3.2]</span> Defenders argue Haig faced grim choices to rescue General Pétain’s exhausted French armies defending Verdun. The offensive relieved Verdun and inflicted roughly 465,000 German casualties, draining veteran regiments. Crucially, bitter lessons forced British commanders to adapt rapidly, adopting creeping barrages, light machine guns, and the first Mark I tanks by September 1916.</p>",
           "level_4": "Critics argue Haig wasted 420,000 British casualties for seven miles of mud using rigid tactics, while defenders argue the Somme saved Verdun, taught creeping-barrage tactics, and shattered Germany’s veteran army.",
           "prose_hash": "b91834ed05",
           "concept_widget": {
@@ -9825,7 +9825,7 @@ export default {
             },
             "title": "Was General Haig Inflexible or Adapting Under Pressure?",
             "placement": "post_stage_5",
-            "prose_hash": "e7c8fecf3e4b"
+            "prose_hash": "aa0a6e734151"
           },
           "theme_heading": "Debates Over Haig & the Somme Campaign",
           "act_title": "Debates Over Haig & the Somme Campaign"
@@ -9920,7 +9920,7 @@ export default {
           "trigger": "Somme Attrition Debate, weighing 420,000 British losses against German exhaustion.",
           "desc": "tactical debates • creeping barrage • German army bled • Lions led by Donkeys",
           "connective": "Left historians bitterly divided over whether Haig was a callous butcher or a learning commander.",
-          "prose_hash": "b91834ed05",
+          "prose_hash": "4bc63d3f2d",
           "heading": "Why do historians disagree over General Haig’s leadership at the Somme?"
         },
         {
@@ -9997,7 +9997,7 @@ export default {
             "desc": "tactical debates • creeping barrage • German army bled • Lions led by Donkeys",
             "connective": "Left historians bitterly divided over whether Haig was a callous butcher or a learning commander.",
             "question": "Why do historians disagree over General Haig’s leadership at the Somme?",
-            "prose_hash": "b91834ed05"
+            "prose_hash": "4bc63d3f2d"
           },
           {
             "step": 4,
@@ -14370,8 +14370,8 @@ export default {
           "question": "How did stormtrooper tactics achieve breakthroughs in Operation Michael?",
           "questionHeading": "How did stormtrooper tactics achieve breakthroughs in Operation Michael?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> At dawn on 21 March 1918, Ludendorff opened <strong>Operation Michael</strong> with brilliant new <strong>stormtrooper tactics</strong>. Instead of week-long bombardments that warned defenders, German guns unleashed a sudden five-hour hurricane storm of high explosive, smoke, and gas onto British trenches shrouded in thick spring fog.</p>\n<p><span class=\"para-ref\">[2.2]</span> Behind the smoke crept elite <strong>stormtrooper</strong> squads carrying flamethrowers, light machine guns, and grenades. Slipping around strongpoints, they cut phone lines and overran artillery guns from behind. Within days, these initial breakthroughs carried Germans forty miles toward Amiens, bringing Paris under shellfire.</p>",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> At dawn on 21 March 1918, Ludendorff opened <strong>Operation Michael</strong> with brilliant new <strong>stormtrooper tactics</strong>. Instead of week-long bombardments that warned defenders, German guns unleashed a sudden five-hour hurricane storm of high explosive, smoke, and gas onto British trenches shrouded in thick spring fog.</p>\n<p><span class=\"para-ref\">[2.2]</span> Behind the smoke crept elite <strong>stormtrooper</strong> squads carrying flamethrowers, light machine guns, and grenades. Slipping around strongpoints, they cut phone lines and overran artillery guns from behind. Within days, these initial breakthroughs carried Germans forty miles toward Amiens, bringing Paris under shellfire.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Reinforced by over 600,000 troops freed from the Eastern Front, Ludendorff opened <strong>Operation Michael</strong> on 21 March 1918. Instead of week-long bombardments warning defenders, German guns unleashed a five-hour hurricane storm of high explosive, smoke, and gas. Thick spring fog hid the sudden infantry advance and shattered the outnumbered British Fifth Army.</p>\n<p><span class=\"para-ref\">[2.2]</span> Behind the smoke crept elite <strong>stormtrooper</strong> squads armed with flamethrowers, light machine guns, and grenades. Using new <strong>stormtrooper tactics</strong>, small teams bypassed strongpoints, severed phone lines, and overran artillery batteries from behind. Within days, these initial breakthroughs carried Germans forty miles toward Amiens, bringing distant Paris within terrifying heavy shellfire once again.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Reinforced by over 600,000 troops freed from the Eastern Front, Ludendorff opened <strong>Operation Michael</strong> on 21 March 1918. Instead of week-long bombardments warning defenders, German guns unleashed a five-hour hurricane storm of high explosive, smoke, and gas. Thick spring fog hid the sudden infantry advance and shattered the outnumbered British Fifth Army.</p>\n<p><span class=\"para-ref\">[2.2]</span> Behind the smoke crept elite <strong>stormtrooper</strong> squads armed with flamethrowers, light machine guns, and grenades. Using new <strong>stormtrooper tactics</strong>, small teams bypassed strongpoints, severed phone lines, and overran artillery batteries from behind. Within days, these initial breakthroughs carried Germans forty miles toward Amiens, bringing distant Paris within terrifying heavy shellfire once again.</p>",
           "level_4": "After a short five-hour hurricane barrage, lightly armed German stormtrooper squads used morning fog to bypass strongpoints and hit rear headquarters, advancing forty miles across Operation Michael’s Somme front.",
           "prose_hash": "7ce9652cee",
           "image": "/images/aqa_conflict_ww1/l10_b2_operation_michael_1918.jpg",
@@ -14500,7 +14500,7 @@ export default {
           "trigger": "Operation Michael (21 March 1918), shattering three years of trench deadlock.",
           "desc": "Operation Michael • stormtrooper tactics • initial breakthroughs • 40-mile advance",
           "connective": "Restored open warfare across northern France for the first time since 1914.",
-          "prose_hash": "7ce9652cee",
+          "prose_hash": "fcdbdc398e",
           "heading": "How did stormtrooper tactics achieve breakthroughs in Operation Michael?"
         },
         {
@@ -14580,7 +14580,7 @@ export default {
             "desc": "Operation Michael • stormtrooper tactics • initial breakthroughs • 40-mile advance",
             "connective": "Restored open warfare across northern France for the first time since 1914.",
             "question": "How did stormtrooper tactics achieve breakthroughs in Operation Michael?",
-            "prose_hash": "7ce9652cee"
+            "prose_hash": "fcdbdc398e"
           },
           {
             "step": 3,
@@ -15983,8 +15983,8 @@ export default {
           "question": "Why could Allied logistics and labour outlast Germany’s war economy?",
           "questionHeading": "Why could Allied logistics and labour outlast Germany’s war economy?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Tactics alone could not win a hundred-day advance without vast industrial logistics. Behind advancing troops, Royal Engineers laid fresh narrow-gauge railways and bridged blown canals within hours. Thousands of petrol lorries—fuelled by American oil—kept shells, hot stew, and water flowing smoothly to the front.</p>\n<p><span class=\"para-ref\">[4.2]</span> Behind supply depots worked the British West Indies Regiment, Indian muleteers, and 140,000 Chinese Labour Corps workers unloading millions of shells at Channel docks. While Germany ran short of shell brass, lorry tyres, and horses, Allied factories buried German defences under unmatched industrial weight.</p>",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Tactics alone could not win a hundred-day advance without vast industrial logistics. Behind advancing troops, Royal Engineers laid fresh narrow-gauge railways and bridged blown canals within hours. Thousands of petrol lorries—fuelled by American oil—kept shells, hot stew, and water flowing smoothly to the front.</p>\n<p><span class=\"para-ref\">[4.2]</span> Behind supply depots worked the British West Indies Regiment, Indian muleteers, and 140,000 Chinese Labour Corps workers unloading millions of shells at Channel docks. While Germany ran short of shell brass, lorry tyres, and horses, Allied factories buried German defences under unmatched industrial weight.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Battlefield tactics alone could not sustain a hundred-day advance without vast industrial logistics. Behind advancing columns, Royal Engineers laid narrow-gauge railways and bridged blown canals within hours. Thousands of petrol lorries fuelled by American oil moved shells, hot rations, and water smoothly forward, backed by huge <strong>US loans</strong> and booming Allied factories.</p>\n<p><span class=\"para-ref\">[4.2]</span> Essential support units powered every busy depot: the British West Indies Regiment, Indian muleteers, and <strong>140,000 Chinese Labour Corps</strong> workers unloaded millions of shells across Channel docks. Meanwhile, the <strong>Allied naval blockade</strong> choked German imports. Short of shell brass, lorry tyres, and horses, exhausted German armies collapsed under unmatched industrial muscle.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Battlefield tactics alone could not sustain a hundred-day advance without vast industrial logistics. Behind advancing columns, Royal Engineers laid narrow-gauge railways and bridged blown canals within hours. Thousands of petrol lorries fuelled by American oil moved shells, hot rations, and water smoothly forward, backed by huge <strong>US loans</strong> and booming Allied factories.</p>\n<p><span class=\"para-ref\">[4.2]</span> Essential support units powered every busy depot: the British West Indies Regiment, Indian muleteers, and <strong>140,000 Chinese Labour Corps</strong> workers unloaded millions of shells across Channel docks. Meanwhile, the <strong>Allied naval blockade</strong> choked German imports. Short of shell brass, lorry tyres, and horses, exhausted German armies collapsed under unmatched industrial muscle.</p>",
           "level_4": "Backed by US factories, oil, and vast imperial labour including the Chinese Labour Corps, Allied engineers repaired railways and moved lorries steadily behind advancing troops, whereas Germany lacked fuel and shells.",
           "prose_hash": "01c4987ae8",
           "image": "/images/aqa_conflict_ww1/l11_b3_chinese_labour_corps_1917.jpg",
@@ -16074,7 +16074,7 @@ export default {
           "trigger": "Superior Allied Logistics, sustaining nonstop hundred-day movement.",
           "desc": "lorries • railways • Chinese Labour Corps • industrial superiority",
           "connective": "Kept guns, shells, and food rolling seamlessly behind advancing Allied divisions.",
-          "prose_hash": "01c4987ae8",
+          "prose_hash": "884382d4f9",
           "heading": "Why could Allied logistics and labour outlast Germany’s war economy?"
         },
         {
@@ -16148,7 +16148,7 @@ export default {
             "desc": "lorries • railways • Chinese Labour Corps • industrial superiority",
             "connective": "Kept guns, shells, and food rolling seamlessly behind advancing Allied divisions.",
             "question": "Why could Allied logistics and labour outlast Germany’s war economy?",
-            "prose_hash": "01c4987ae8"
+            "prose_hash": "884382d4f9"
           },
           {
             "step": 5,

@@ -6209,12 +6209,12 @@ const unitData = {
           "heading": "c1450–1660: Renaissance, Print & the Royal Society",
           "date": "c1450–1660",
           "title": "Renaissance, Print & the Royal Society",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> From around 1500, the European <strong>Renaissance</strong> (\"rebirth\") encouraged thinkers to test old ideas rather than copy them blindly. Johannes Gutenberg’s <strong>printing press</strong> transformed learning. Instead of monks copying manuscripts slowly by hand, printers reproduced cheap, identical books filled with accurate woodcut diagrams completely outside Church control.</p>\n<p><span class=\"para-ref\">[1.2]</span> Alongside print grew the <strong>scientific method</strong>: observing nature closely, running repeatable experiments, and testing theories against proof. In 1660 King Charles II granted a royal charter to London’s <strong>Royal Society</strong> under the motto \"take nobody’s word for it.\" Its journal shared microscope discoveries nationwide.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> From around 1500, the European <strong>Renaissance</strong> encouraged scholars to test ancient claims rather than copy them blindly. Johannes Gutenberg’s <strong>printing press</strong> transformed medical learning. Instead of monks copying manuscripts slowly by hand, printers produced cheap, identical books filled with accurate woodcut diagrams completely outside traditional Church control across Europe.</p>\n<p><span class=\"para-ref\">[1.2]</span> Alongside print grew the <strong>scientific method</strong>: observing nature closely, running repeatable experiments, and demanding proof. In 1660, King Charles II chartered London’s <strong>Royal Society</strong> under the motto \"take nobody’s word for it.\" Its journal, <em>Philosophical Transactions</em>, circulated new discoveries, while Robert Hooke’s 1665 book <em>Micrographia</em> revealed astonishing microscope drawings of insects and cells.</p>",
           "prose_hash": "632529f6c4",
           "image": "/images/aqa_health_people/l05_b1_printing_press.jpg",
           "image_alt": "Renaissance printing workshop showing typesetters, inkers, and wooden screw printing presses producing illustrated books",
           "caption": "A Renaissance printing house producing illustrated books rapidly and accurately—breaking monastic control over copying (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> From around 1500, the European <strong>Renaissance</strong> (\"rebirth\") encouraged thinkers to test old ideas rather than copy them blindly. Johannes Gutenberg’s <strong>printing press</strong> transformed learning. Instead of monks copying manuscripts slowly by hand, printers reproduced cheap, identical books filled with accurate woodcut diagrams completely outside Church control.</p>\n<p><span class=\"para-ref\">[1.2]</span> Alongside print grew the <strong>scientific method</strong>: observing nature closely, running repeatable experiments, and testing theories against proof. In 1660 King Charles II granted a royal charter to London’s <strong>Royal Society</strong> under the motto \"take nobody’s word for it.\" Its journal shared microscope discoveries nationwide.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> From around 1500, the European <strong>Renaissance</strong> encouraged scholars to test ancient claims rather than copy them blindly. Johannes Gutenberg’s <strong>printing press</strong> transformed medical learning. Instead of monks copying manuscripts slowly by hand, printers produced cheap, identical books filled with accurate woodcut diagrams completely outside traditional Church control across Europe.</p>\n<p><span class=\"para-ref\">[1.2]</span> Alongside print grew the <strong>scientific method</strong>: observing nature closely, running repeatable experiments, and demanding proof. In 1660, King Charles II chartered London’s <strong>Royal Society</strong> under the motto \"take nobody’s word for it.\" Its journal, <em>Philosophical Transactions</em>, circulated new discoveries, while Robert Hooke’s 1665 book <em>Micrographia</em> revealed astonishing microscope drawings of insects and cells.</p>",
           "theme_heading": "Renaissance, Print & the Royal Society",
           "act_title": "Renaissance, Print & the Royal Society"
         },
@@ -6301,7 +6301,7 @@ const unitData = {
             "title": "Why Discoveries Changed Textbooks Faster Than Sickrooms",
             "placement": "post_stage_5",
             "continuity_anchor": "Everyday cures barely changed: doctors still blamed humours and miasma, even bleeding dying King Charles II in 1685.",
-            "prose_hash": "17654140bddc"
+            "prose_hash": "58de50f733fa"
           },
           "content": "<p><span class=\"para-ref\">[5.1]</span> Despite brilliant breakthroughs, ordinary sick Britons saw little immediate change in everyday care. Traditional doctors mocked Harvey as \"crack-brained,\" and frightened patients left him. Universities kept Galen’s books for decades. Weak microscopes also meant Harvey could not show how arteries linked to veins until Marcello Malpighi spotted tiny <strong>capillaries</strong> in 1661.</p>\n<p><span class=\"para-ref\">[5.2]</span> Above all, sharper anatomy and blood circulation still could not explain infectious disease. Doctors blamed humours and bad air, so bleeding and purging continued; royal doctors even bled dying King Charles II in 1685. Yet in the long run, Vesalius, Paré, and Harvey proved that experiment and observation beat blind trust.</p>",
           "theme_heading": "Limits of Renaissance Change on Everyday Care",
@@ -6325,7 +6325,7 @@ const unitData = {
           "level_4": "The printing press spread accurate, cheap medical books and diagrams beyond Church control, while the Royal Society (1660) promoted the scientific method—testing claims through experiments and publishing Philosophical Transactions.",
           "spec_focus": "Renaissance • printing press • Royal Society • scientific method • Nullius in verba • microscopes",
           "heading": "How did the printing press and Royal Society encourage new medical ideas?",
-          "prose_hash": "632529f6c4"
+          "prose_hash": "56ad4b6a57"
         },
         {
           "step": 2,
@@ -6415,7 +6415,7 @@ const unitData = {
             "summary": "The printing press spread accurate, cheap medical books and diagrams beyond Church control, while the Royal Society (1660) promoted the scientific method—testing claims through experiments and publishing Philosophical Transactions.",
             "connective": "Allowed accurate anatomical drawings and experimental results to circulate cheaply across Europe and Britain.",
             "paraRef": "[1.1]–[1.2]",
-            "prose_hash": "632529f6c4"
+            "prose_hash": "56ad4b6a57"
           },
           {
             "step": 2,
@@ -7377,7 +7377,7 @@ const unitData = {
                 }
               ]
             },
-            "paired_prose_hash": "632529f6c4"
+            "paired_prose_hash": "56ad4b6a57"
           },
           {
             "id": "c2",
@@ -7690,12 +7690,12 @@ const unitData = {
           "heading": "1720–1760: Voluntary Hospitals: Guy’s & Foundling Hospital",
           "date": "1720–1760",
           "title": "Voluntary Hospitals: Guy’s & Foundling Hospital",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> When Henry VIII closed monasteries in the 1530s, almost every medieval hospital vanished, leaving five London sites. During the 1700s, wealthy philanthropists and private subscriptions funded new <strong>voluntary hospitals</strong> with doctors curing patients. London gained Westminster (1720), <strong>Guy’s Hospital</strong> (1724), St George’s (1733), and the London Hospital (1740).</p>\n<p><span class=\"para-ref\">[5.2]</span> In 1741, retired sea captain <strong>Thomas Coram</strong> opened London’s <strong>Foundling Hospital</strong> to rescue abandoned babies with nursing, food, and schooling. Unlike medieval hospices offering prayer alone, voluntary hospitals hired active surgeons and served as wards training students in real clinical illnesses.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> When Henry VIII closed monasteries in the 1530s, almost every medieval hospital vanished, leaving five London sites. During the 1700s, private subscriptions funded new <strong>voluntary hospitals</strong> aimed at curing patients rather than praying. London gained Westminster (1720), <strong>Guy’s Hospital</strong> (1724), St George’s (1733), and the London Hospital (1740), though infectious cases remained barred.</p>\n<p><span class=\"para-ref\">[5.2]</span> In 1741, retired captain <strong>Thomas Coram</strong> opened London’s <strong>Foundling Hospital</strong> to rescue abandoned babies with care and schooling. Free dispensaries handed out remedies to poor outpatients, unlike harsh conditions inside Bedlam asylum. Crucially, voluntary hospitals employed active surgeons and trained young doctors directly on wards filled with real clinical illnesses.</p>",
           "prose_hash": "c95e14a288",
           "image": "/images/aqa_health_people/l06_b5_foundling_hospital_coram.jpg",
           "image_alt": "Eighteenth-century architectural engraving titled A View of the Foundling Hospital showing Thomas Coram large brick London hospital courtyard",
           "caption": "Eighteenth-century engraving of Thomas Coram’s Foundling Hospital in London (opened 1741), caring for abandoned infants and children (Wellcome Collection, Public Domain).",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> When Henry VIII closed monasteries in the 1530s, almost every medieval hospital vanished, leaving five London sites. During the 1700s, wealthy philanthropists and private subscriptions funded new <strong>voluntary hospitals</strong> with doctors curing patients. London gained Westminster (1720), <strong>Guy’s Hospital</strong> (1724), St George’s (1733), and the London Hospital (1740).</p>\n<p><span class=\"para-ref\">[5.2]</span> In 1741, retired sea captain <strong>Thomas Coram</strong> opened London’s <strong>Foundling Hospital</strong> to rescue abandoned babies with nursing, food, and schooling. Unlike medieval hospices offering prayer alone, voluntary hospitals hired active surgeons and served as wards training students in real clinical illnesses.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> When Henry VIII closed monasteries in the 1530s, almost every medieval hospital vanished, leaving five London sites. During the 1700s, private subscriptions funded new <strong>voluntary hospitals</strong> aimed at curing patients rather than praying. London gained Westminster (1720), <strong>Guy’s Hospital</strong> (1724), St George’s (1733), and the London Hospital (1740), though infectious cases remained barred.</p>\n<p><span class=\"para-ref\">[5.2]</span> In 1741, retired captain <strong>Thomas Coram</strong> opened London’s <strong>Foundling Hospital</strong> to rescue abandoned babies with care and schooling. Free dispensaries handed out remedies to poor outpatients, unlike harsh conditions inside Bedlam asylum. Crucially, voluntary hospitals employed active surgeons and trained young doctors directly on wards filled with real clinical illnesses.</p>",
           "concept_widget": {
             "layout": "continuity",
             "placement": "post_stage_5",
@@ -7720,7 +7720,7 @@ const unitData = {
             ],
             "continuity_anchor": "People still blamed God and miasma, bought risky quack bottles, and practised bleeding and purging.",
             "discussion_prompt": "Had everyday healthcare improved more by 1750 through new hospital wards or through better medical ideas?",
-            "prose_hash": "30a7f9a0a709"
+            "prose_hash": "a1b9570765bc"
           },
           "theme_heading": "Voluntary Hospitals: Guy’s & Foundling Hospital",
           "act_title": "Voluntary Hospitals: Guy’s & Foundling Hospital"
@@ -7815,7 +7815,7 @@ const unitData = {
           "level_4": "Funded by wealthy donors, voluntary hospitals like Guy’s (1724) and Thomas Coram’s Foundling Hospital (1741) replaced closed monastic hospices, employed doctors to cure the sick, and became teaching centres.",
           "spec_focus": "voluntary hospitals • Guy’s Hospital (1724) • Thomas Coram • Foundling Hospital (1741) • treating and curing • training doctors",
           "heading": "How did eighteenth-century voluntary hospitals change British healthcare?",
-          "prose_hash": "c95e14a288"
+          "prose_hash": "0f0e6998bd"
         }
       ],
       "causal_domino_spine": {
@@ -7885,7 +7885,7 @@ const unitData = {
             "summary": "Funded by wealthy donors, voluntary hospitals like Guy’s (1724) and Thomas Coram’s Foundling Hospital (1741) replaced closed monastic hospices, employed doctors to cure the sick, and became teaching centres.",
             "connective": "Transformed British hospitals from medieval prayer hospices into medical centres dedicated to curing patients and training doctors.",
             "paraRef": "[5.1]–[5.2]",
-            "prose_hash": "c95e14a288"
+            "prose_hash": "0f0e6998bd"
           }
         ]
       },
@@ -8433,14 +8433,14 @@ const unitData = {
           "question": "How were eighteenth-century voluntary hospitals such as Guy’s (1724) funded?",
           "q": "How were eighteenth-century voluntary hospitals such as Guy’s (1724) funded?",
           "options": [
-            "By wealthy private philanthropists and subscribers",
+            "By private subscriptions funding new curing hospitals",
             "By compulsory parish taxes collected from workers",
             "By surviving monastic endowments held in chancery",
             "By heavy royal duties levied on imported tobacco"
           ],
-          "answer": "By wealthy private philanthropists and subscribers",
-          "a": "By wealthy private philanthropists and subscribers",
-          "explanation": "Rich merchants and subscribers funded voluntary hospitals like Westminster, Guy’s, and St George’s."
+          "answer": "By private subscriptions funding new curing hospitals",
+          "a": "By private subscriptions funding new curing hospitals",
+          "explanation": "Private subscriptions funded new voluntary hospitals like Westminster, Guy’s, and St George’s."
         },
         {
           "id": "aqa_health_people_l6_q19",
@@ -8898,7 +8898,7 @@ const unitData = {
                 "Trained student medics"
               ]
             },
-            "paired_prose_hash": "c95e14a288"
+            "paired_prose_hash": "0f0e6998bd"
           },
           {
             "id": "c6",
@@ -10460,12 +10460,12 @@ const unitData = {
           "heading": "14 May 1796: Edward Jenner’s 1796 Cowpox Vaccination",
           "date": "14 May 1796",
           "title": "Edward Jenner’s 1796 Cowpox Vaccination",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Gloucestershire doctor <strong>Edward Jenner</strong>, trained in London by John Hunter, heard stories that milkmaids catching harmless cowpox never caught smallpox. Testing this idea on 14 May 1796, Jenner scratched cowpox matter from milkmaid <strong>Sarah Nelmes’s</strong> hand into eight-year-old <strong>James Phipps</strong>.</p>\n<p><span class=\"para-ref\">[2.2]</span> Phipps ran a slight fever and recovered. Later Jenner exposed him to live smallpox, and Phipps stayed well. Unlike risky variolation, cowpox protected children safely without risking live deaths or epidemics. In 1798 Jenner published twenty-three cases, coining <strong>\"vaccination\"</strong> from <em>vacca</em>, the Latin word for cow.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Gloucestershire doctor <strong>Edward Jenner</strong>, trained in London by John Hunter, heard claims that milkmaids catching harmless cowpox avoided deadly smallpox. Testing this carefully on 14 May 1796, Jenner scratched cowpox matter from milkmaid <strong>Sarah Nelmes’s</strong> hand into eight-year-old <strong>James Phipps</strong>. After a slight fever, Phipps recovered cleanly and resisted later live smallpox exposure.</p>\n<p><span class=\"para-ref\">[2.2]</span> Unlike risky variolation, cowpox protected patients safely without sparking fresh outbreaks. Repeating tests across twenty-three cases, Jenner published his clinical findings in 1798. He coined <strong>\"vaccination\"</strong> from <em>vacca</em>, the Latin word for cow. Even so, without Pasteur’s future Germ Theory, Jenner could not yet explain scientifically why harmless cowpox stopped smallpox.</p>",
           "prose_hash": "1832101969",
           "image": "/images/aqa_health_people/l08_b2_sarah_nelmes_cowpox.jpg",
           "image_alt": "1798 hand-coloured engraving from Edward Jenner Inquiry showing cowpox pustules on the hand of Gloucestershire milkmaid Sarah Nelmes",
           "caption": "Plate from Edward Jenner’s 1798 Inquiry depicting cowpox blisters on the hand of milkmaid Sarah Nelmes, source of the 1796 vaccination matter (Wellcome Collection, CC BY 4.0).",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Gloucestershire doctor <strong>Edward Jenner</strong>, trained in London by John Hunter, heard stories that milkmaids catching harmless cowpox never caught smallpox. Testing this idea on 14 May 1796, Jenner scratched cowpox matter from milkmaid <strong>Sarah Nelmes’s</strong> hand into eight-year-old <strong>James Phipps</strong>.</p>\n<p><span class=\"para-ref\">[2.2]</span> Phipps ran a slight fever and recovered. Later Jenner exposed him to live smallpox, and Phipps stayed well. Unlike risky variolation, cowpox protected children safely without risking live deaths or epidemics. In 1798 Jenner published twenty-three cases, coining <strong>\"vaccination\"</strong> from <em>vacca</em>, the Latin word for cow.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Gloucestershire doctor <strong>Edward Jenner</strong>, trained in London by John Hunter, heard claims that milkmaids catching harmless cowpox avoided deadly smallpox. Testing this carefully on 14 May 1796, Jenner scratched cowpox matter from milkmaid <strong>Sarah Nelmes’s</strong> hand into eight-year-old <strong>James Phipps</strong>. After a slight fever, Phipps recovered cleanly and resisted later live smallpox exposure.</p>\n<p><span class=\"para-ref\">[2.2]</span> Unlike risky variolation, cowpox protected patients safely without sparking fresh outbreaks. Repeating tests across twenty-three cases, Jenner published his clinical findings in 1798. He coined <strong>\"vaccination\"</strong> from <em>vacca</em>, the Latin word for cow. Even so, without Pasteur’s future Germ Theory, Jenner could not yet explain scientifically why harmless cowpox stopped smallpox.</p>",
           "theme_heading": "Edward Jenner’s 1796 Cowpox Vaccination",
           "act_title": "Edward Jenner’s 1796 Cowpox Vaccination"
         },
@@ -10490,12 +10490,12 @@ const unitData = {
           "heading": "1802–1840: Parliament & the Royal Jennerian Society",
           "date": "1802–1840",
           "title": "Parliament & the Royal Jennerian Society",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Over time, falling smallpox deaths won allies. Parliament awarded Jenner £10,000 in 1802 and £20,000 in 1807 (£30,000 in grants) for a national clinic. In 1803, royal patrons and doctors launched the <strong>Royal Jennerian Society</strong>, vaccinating over 12,000 people free and slashing London deaths by two-thirds.</p>\n<p><span class=\"para-ref\">[4.2]</span> Abroad, Emperor Napoleon vaccinated the French army in 1805 while Spain shipped vaccine across the Atlantic. At home, a severe epidemic in 1837–1840 pushed Parliament to act. The <strong>1840 Vaccination Act</strong> outlawed smallpox inoculation completely and funded free cowpox vaccinations through Poor Law unions.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Falling smallpox deaths gradually won allies. Parliament awarded Jenner £10,000 in 1802 and £20,000 in 1807 (£30,000 in grants) for clinics. In 1803, royal patrons launched the <strong>Royal Jennerian Society</strong>, vaccinating over 12,000 people free and slashing London deaths by two-thirds. Abroad, Napoleon vaccinated French troops in 1805 while Spain shipped vaccine across the Atlantic.</p>\n<p><span class=\"para-ref\">[4.2]</span> At home, a severe epidemic in 1837–1840 pushed Parliament further. The <strong>1840 Vaccination Act</strong> outlawed smallpox inoculation and funded free cowpox vaccination through Poor Law unions. Later, the <strong>1853 Compulsory Vaccination Act</strong> required infant vaccination by law, triggering fierce protests from the Anti-Vaccination League over personal freedom and dirty needles.</p>",
           "prose_hash": "214b4bd0b7",
           "image": "/images/aqa_health_people/l08_b4_vaccination_dispensary.jpg",
           "image_alt": "Nineteenth-century French chromolithograph showing Dr Edward Jenner vaccinating children at a busy public vaccination dispensary",
           "caption": "Nineteenth-century print celebrating public vaccination clinics modelled on London’s Royal Jennerian Society (Wellcome Collection, CC BY 4.0).",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Over time, falling smallpox deaths won allies. Parliament awarded Jenner £10,000 in 1802 and £20,000 in 1807 (£30,000 in grants) for a national clinic. In 1803, royal patrons and doctors launched the <strong>Royal Jennerian Society</strong>, vaccinating over 12,000 people free and slashing London deaths by two-thirds.</p>\n<p><span class=\"para-ref\">[4.2]</span> Abroad, Emperor Napoleon vaccinated the French army in 1805 while Spain shipped vaccine across the Atlantic. At home, a severe epidemic in 1837–1840 pushed Parliament to act. The <strong>1840 Vaccination Act</strong> outlawed smallpox inoculation completely and funded free cowpox vaccinations through Poor Law unions.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Falling smallpox deaths gradually won allies. Parliament awarded Jenner £10,000 in 1802 and £20,000 in 1807 (£30,000 in grants) for clinics. In 1803, royal patrons launched the <strong>Royal Jennerian Society</strong>, vaccinating over 12,000 people free and slashing London deaths by two-thirds. Abroad, Napoleon vaccinated French troops in 1805 while Spain shipped vaccine across the Atlantic.</p>\n<p><span class=\"para-ref\">[4.2]</span> At home, a severe epidemic in 1837–1840 pushed Parliament further. The <strong>1840 Vaccination Act</strong> outlawed smallpox inoculation and funded free cowpox vaccination through Poor Law unions. Later, the <strong>1853 Compulsory Vaccination Act</strong> required infant vaccination by law, triggering fierce protests from the Anti-Vaccination League over personal freedom and dirty needles.</p>",
           "theme_heading": "Parliament & the Royal Jennerian Society",
           "act_title": "Parliament & the Royal Jennerian Society"
         },
@@ -10534,7 +10534,7 @@ const unitData = {
               }
             ],
             "discussion_prompt": "Why did Parliament need both the 1853 compulsory Act and 1871 Vaccination Officers to defeat smallpox?",
-            "prose_hash": "9e569d555652"
+            "prose_hash": "723d8fd097aa"
           },
           "theme_heading": "1853 Compulsory Act & Global Legacy",
           "act_title": "1853 Compulsory Act & Global Legacy"
@@ -10575,7 +10575,7 @@ const unitData = {
           "level_4": "In May 1796, Gloucestershire doctor Edward Jenner infected eight-year-old James Phipps with cowpox pus from milkmaid Sarah Nelmes, then proved six weeks later that live smallpox could no longer infect him, publishing his Inquiry in 1798.",
           "spec_focus": "Edward Jenner • 1796 cowpox vaccination • Sarah Nelmes • James Phipps • Inquiry (1798) • vacca",
           "heading": "How did Edward Jenner discover and test cowpox vaccination in 1796?",
-          "prose_hash": "1832101969"
+          "prose_hash": "144a621fe7"
         },
         {
           "step": 3,
@@ -10611,7 +10611,7 @@ const unitData = {
           "level_4": "Parliament awarded Jenner £30,000 in grants, the Royal Jennerian Society (1803) vaccinated 12,000 Londoners in eighteen months, Napoleon vaccinated his army, and the 1840 Vaccination Act banned risky inoculation and funded free vaccines.",
           "spec_focus": "Parliamentary grants (£10,000 & £20,000) • Royal Jennerian Society (1803) • 1840 Vaccination Act • inoculation banned",
           "heading": "How did the Royal Jennerian Society and Parliament help vaccination spread?",
-          "prose_hash": "214b4bd0b7"
+          "prose_hash": "9bf2f3aef4"
         },
         {
           "step": 5,
@@ -10660,7 +10660,7 @@ const unitData = {
             "summary": "In May 1796, Gloucestershire doctor Edward Jenner infected eight-year-old James Phipps with cowpox pus from milkmaid Sarah Nelmes, then proved six weeks later that live smallpox could no longer infect him, publishing his Inquiry in 1798.",
             "connective": "Created the world’s first safe vaccine using mild cowpox rather than live smallpox, opening a new era in disease prevention.",
             "paraRef": "[2.1]–[2.2]",
-            "prose_hash": "1832101969"
+            "prose_hash": "144a621fe7"
           },
           {
             "step": 3,
@@ -10686,7 +10686,7 @@ const unitData = {
             "summary": "Parliament awarded Jenner £30,000 in grants, the Royal Jennerian Society (1803) vaccinated 12,000 Londoners in eighteen months, Napoleon vaccinated his army, and the 1840 Vaccination Act banned risky inoculation and funded free vaccines.",
             "connective": "Marked Britain’s first major government intervention funding preventative medicine for ordinary citizens.",
             "paraRef": "[4.1]–[4.2]",
-            "prose_hash": "214b4bd0b7"
+            "prose_hash": "9bf2f3aef4"
           },
           {
             "step": 5,
@@ -11635,7 +11635,7 @@ const unitData = {
             "image": "/images/aqa_health_people/l08_b2_sarah_nelmes_cowpox.jpg",
             "alt": "1798 hand-coloured engraving from Edward Jenner Inquiry showing cowpox pustules on the hand of Gloucestershire milkmaid Sarah Nelmes",
             "caption": "Plate from Edward Jenner’s 1798 Inquiry depicting cowpox blisters on the hand of milkmaid Sarah Nelmes, source of the 1796 vaccination matter (Wellcome Collection, CC BY 4.0).",
-            "paired_prose_hash": "1832101969"
+            "paired_prose_hash": "144a621fe7"
           },
           {
             "id": "c3",
@@ -11689,7 +11689,7 @@ const unitData = {
                 }
               ]
             },
-            "paired_prose_hash": "214b4bd0b7"
+            "paired_prose_hash": "9bf2f3aef4"
           },
           {
             "id": "c5",
@@ -16142,12 +16142,12 @@ const unitData = {
           "heading": "1861–1867: Germ Theory & the 1867 Reform Act",
           "date": "1861–1867",
           "title": "Germ Theory & the 1867 Reform Act",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Even as Bazalgette transformed London, most northern industrial towns lacked compulsory hygiene rules. Two major forces broke the deadlock in the 1860s. First, <strong>Louis Pasteur’s Germ Theory (1861)</strong> proved sewage carried deadly microbes, silencing critics who dismissed clean water as an expensive fad.</p>\n<p><span class=\"para-ref\">[3.2]</span> Second, political democracy forced Parliament to listen. The <strong>1867 Reform Act</strong> doubled Britain’s voters by giving the ballot to over one million new urban working-class men. Needing working-class votes, rival parties had to promise clean cities and make bold sanitary pledges for better housing and water.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Even while Bazalgette rebuilt London, most northern industrial towns lacked compulsory hygiene laws. Two powerful forces broke that political deadlock during the 1860s. First, <strong>Louis Pasteur’s Germ Theory (1861)</strong> proved sewage carried deadly living microbes, silencing critics who dismissed clean drains and pure water as unnecessary, expensive fads.</p>\n<p><span class=\"para-ref\">[3.2]</span> Second, expanding democracy transformed Parliament’s priorities quickly. The <strong>1867 Reform Act</strong> doubled Britain’s electorate, handing votes to over one million new urban working-class men. Rival leaders Benjamin Disraeli and William Gladstone competed fiercely for these votes. Ending strict <strong>laissez-faire</strong>, both parties promised clean cities, firmer laws, and bold pledges for healthier housing and water.</p>",
           "prose_hash": "d41e09e6d1",
           "image": "/images/aqa_health_people/l12_b3_abbey_mills_pumping.jpg",
           "image_alt": "Photograph of the ornate Victorian Byzantine-style brick exterior of Sir Joseph Bazalgette Abbey Mills Sewage Pumping Station in East London",
           "caption": "Bazalgette’s cathedral-like Abbey Mills Pumping Station (1868), symbolising Victorian pride in municipal sanitary engineering (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Even as Bazalgette transformed London, most northern industrial towns lacked compulsory hygiene rules. Two major forces broke the deadlock in the 1860s. First, <strong>Louis Pasteur’s Germ Theory (1861)</strong> proved sewage carried deadly microbes, silencing critics who dismissed clean water as an expensive fad.</p>\n<p><span class=\"para-ref\">[3.2]</span> Second, political democracy forced Parliament to listen. The <strong>1867 Reform Act</strong> doubled Britain’s voters by giving the ballot to over one million new urban working-class men. Needing working-class votes, rival parties had to promise clean cities and make bold sanitary pledges for better housing and water.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Even while Bazalgette rebuilt London, most northern industrial towns lacked compulsory hygiene laws. Two powerful forces broke that political deadlock during the 1860s. First, <strong>Louis Pasteur’s Germ Theory (1861)</strong> proved sewage carried deadly living microbes, silencing critics who dismissed clean drains and pure water as unnecessary, expensive fads.</p>\n<p><span class=\"para-ref\">[3.2]</span> Second, expanding democracy transformed Parliament’s priorities quickly. The <strong>1867 Reform Act</strong> doubled Britain’s electorate, handing votes to over one million new urban working-class men. Rival leaders Benjamin Disraeli and William Gladstone competed fiercely for these votes. Ending strict <strong>laissez-faire</strong>, both parties promised clean cities, firmer laws, and bold pledges for healthier housing and water.</p>",
           "theme_heading": "Germ Theory & the 1867 Reform Act",
           "act_title": "Germ Theory & the 1867 Reform Act"
         },
@@ -16206,7 +16206,7 @@ const unitData = {
             "eyebrow": "Ending Laissez-Faire",
             "title": "How 1858–1875 Ended Laissez-Faire",
             "placement": "post_stage_5",
-            "prose_hash": "1d44db2245af"
+            "prose_hash": "e71e9d0a814a"
           },
           "content": "<p><span class=\"para-ref\">[5.1]</span> Together, Disraeli’s 1875 laws marked the decisive <strong>end of laissez-faire</strong> in public health. Parliament accepted that protecting citizens from deadly disease mattered more than landlords’ freedom to rent slums or dodge rates. Over twenty-five years, councils built reservoirs, piped clean water into poor streets, paved alleys, and replaced overflowing cesspits with flushed sewers.</p>\n<p><span class=\"para-ref\">[5.2]</span> Results were dramatic. Cholera vanished from Britain permanently, typhoid and scarlet fever fell fast, and average life expectancy climbed from forty in 1850 to nearly fifty by 1900. Yet clean streets could not solve poverty, hunger, or high medical bills—setting the stage for twentieth-century social surveys, Liberal reforms, and the NHS.</p>",
           "image": "/images/water_and_sanitation/museum_06_chamberland_water_filter_wellcome.jpg",
@@ -16269,7 +16269,7 @@ const unitData = {
           "level_4": "Pasteur’s 1861 Germ Theory proved dirty water directly bred killer microbes, removing scientific excuses, while the 1867 Reform Act gave skilled urban working-class men the vote—forcing MPs to promise sanitary reform to win elections.",
           "spec_focus": "Germ Theory (1861) • 1867 Reform Act • urban working-class voters • political competition • end of excuses",
           "heading": "How did Germ Theory and the 1867 Reform Act transform public health politics?",
-          "prose_hash": "d41e09e6d1"
+          "prose_hash": "223e10f7e7"
         },
         {
           "step": 4,
@@ -16349,7 +16349,7 @@ const unitData = {
             "summary": "Pasteur’s 1861 Germ Theory proved dirty water directly bred killer microbes, removing scientific excuses, while the 1867 Reform Act gave skilled urban working-class men the vote—forcing MPs to promise sanitary reform to win elections.",
             "connective": "Forced Conservative and Liberal leaders to compete for working-class votes by promising cleaner homes and cities.",
             "paraRef": "[3.1]–[3.2]",
-            "prose_hash": "d41e09e6d1"
+            "prose_hash": "223e10f7e7"
           },
           {
             "step": 4,
@@ -17411,7 +17411,7 @@ const unitData = {
                 }
               ]
             },
-            "paired_prose_hash": "d41e09e6d1"
+            "paired_prose_hash": "223e10f7e7"
           },
           {
             "id": "c4",

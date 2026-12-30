@@ -1323,6 +1323,15 @@
                         "stageIndex": 3,
                         "searchTerm": "1957",
                         "gloss": "Proved Soviet rocket power in orbit and terrified Americans about missile superiority."
+                      },
+                      {
+                        "id": "kt2_3_s2_c2_t_laika",
+                        "tier": 5,
+                        "label": "Laika (1957) & US NASA response (1958)",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "Laika",
+                        "gloss": "Sputnik 2 carried Laika into orbit in November 1957; the USA launched NASA in 1958."
                       }
                     ]
                   },
