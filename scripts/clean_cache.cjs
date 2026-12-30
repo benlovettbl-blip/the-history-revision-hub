@@ -101,6 +101,11 @@ function main() {
     path: path.join(workspaceRoot, 'node_modules', '.vite'),
     type: 'dir',
   });
+  targets.push({
+    name: 'Scratch QA screenshots older than 1h (scripts/qa_screenshots)',
+    path: path.join(workspaceRoot, 'scripts', 'qa_screenshots'),
+    type: 'user_temp',
+  });
 
   // Antigravity & Agent Caches
   targets.push({

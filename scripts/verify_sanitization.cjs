@@ -2,7 +2,14 @@ const fs = require('fs');
 const path = require('path');
 const { execSync } = require('child_process');
 
-const allFiles = execSync('git ls-files -z', { maxBuffer: 50 * 1024 * 1024 }).toString('utf8').split('\0').filter(Boolean);
+const isStagedOnly = process.argv.includes('--staged');
+const allFiles = execSync(
+  isStagedOnly ? 'git diff --cached --name-only --diff-filter=ACMR -z' : 'git ls-files -z',
+  { maxBuffer: 50 * 1024 * 1024 },
+)
+  .toString('utf8')
+  .split('\0')
+  .filter(Boolean);
 
 const TEXT_EXTS = new Set([
   '.js',
