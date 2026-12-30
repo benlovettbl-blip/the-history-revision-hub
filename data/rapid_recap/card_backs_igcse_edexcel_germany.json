@@ -1,0 +1,642 @@
+{
+  "unitId": "igcse_edexcel_germany",
+  "schemaVersion": "v1-card-backs-1to1",
+  "lessons": {
+    "lesson_1": [
+      [
+        {
+          "title": "British naval blockade",
+          "detail": "British warships sealed **German ports**, blocking vital food, fuel, and raw materials. Hungry families survived on turnips and sawdust bread through **1918**.",
+          "link": "Home-front starvation drained public patience with the Kaiser's wartime rule."
+        },
+        {
+          "title": "Kiel Mutiny (Oct 1918)",
+          "detail": "Sailors refused a **suicidal final battle** against the Royal Navy in late October 1918. Armed **workers' and soldiers' councils** spread rapidly across German cities.",
+          "link": "Mutiny triggered revolution that ended royal authority across ports and cities."
+        },
+        {
+          "title": "Kaiser Wilhelm II fled",
+          "detail": "Facing nationwide strikes and pressure from army generals, **Wilhelm II abdicated** on **9 November 1918** and fled into Dutch exile.",
+          "link": "His sudden exit forced an unprepared republic to govern during collapse."
+        }
+      ],
+      [
+        {
+          "title": "Ebert led new republic",
+          "detail": "Social Democrat leader **Friedrich Ebert** took charge after Philipp Scheidemann proclaimed a republic. Ebert moved quickly to halt bloodshed and **restore public order**.",
+          "link": "Moderate leaders inherited defeat without enjoying steady national trust or unity."
+        },
+        {
+          "title": "11 Nov 1918 Armistice",
+          "detail": "Ebert's representative signed the **Armistice** inside a railway carriage in **Compiègne Forest** on 11 November 1918, ending fighting while troops stayed abroad.",
+          "link": "Civilian signatures unfairly linked democratic politicians directly with wartime surrender."
+        },
+        {
+          "title": "Stab-in-the-back myth",
+          "detail": "Army generals and nationalists spread the **Dolchstoßlegende**, falsely claiming socialists and Jews betrayed an **undefeated German army** by signing peace.",
+          "link": "This myth branded Weimar leaders traitors and poisoned support for democracy."
+        }
+      ],
+      [
+        {
+          "title": "President & Article 48",
+          "detail": "Voters elected a **President every seven years** who chose Chancellors and led armies. **Article 48** allowed emergency decree rule without parliament.",
+          "link": "Emergency powers looked protective yet later enabled leaders to bypass democracy."
+        },
+        {
+          "title": "Proportional votes",
+          "detail": "Under **proportional representation**, every party received **Reichstag seats** matching its exact national vote share, including extreme communists and angry nationalists.",
+          "link": "Small rival parties flooded parliament, blocking stable one-party majorities throughout Weimar."
+        },
+        {
+          "title": "Fragile coalitions",
+          "detail": "No party won an outright majority, forcing rivals into **coalition governments** disagreeing over taxes and welfare. Weimar endured **twenty cabinets** in fourteen years.",
+          "link": "Constant cabinet collapses eroded public faith in elected democratic government."
+        }
+      ]
+    ],
+    "lesson_2": [
+      [
+        {
+          "title": "Diktat & war guilt",
+          "detail": "Signed without German negotiators present, Versailles felt like a **Diktat**. **Clause 231** forced Germany to accept sole guilt for starting war.",
+          "link": "Nationalist anger turned bitterly against the republic forced to sign it."
+        },
+        {
+          "title": "£6.6bn reparations bill",
+          "detail": "War guilt justified massive **reparations**, fixed at **£6.6 billion** in 1921. Many Germans saw the payment bill as unfair and economically impossible.",
+          "link": "Heavy annual demands strained Weimar budgets and sparked constant political rows."
+        },
+        {
+          "title": "13% territorial losses",
+          "detail": "Versailles removed **13 per cent** of European land, including **Alsace-Lorraine**, the Polish Corridor, and colonies. Armies shrank to 100,000 volunteers without tanks.",
+          "link": "Losing land, soldiers, and prestige deepened humiliation across every German class."
+        }
+      ],
+      [
+        {
+          "title": "Spartacists & Freikorps",
+          "detail": "In January 1919, communists **Karl Liebknecht** and Rosa Luxemburg launched Berlin barricades. Ebert hired right-wing **Freikorps** ex-soldiers who crushed and murdered them.",
+          "link": "Using violent ex-soldiers left Weimar dangerously reliant on anti-democratic armed groups."
+        },
+        {
+          "title": "Kapp Putsch (1920)",
+          "detail": "In March 1920, **Wolfgang Kapp** led Freikorps units into Berlin. Regular troops refused to fire, so a workers' **general strike** ended the coup.",
+          "link": "Survival through strikes proved the republic could not trust army loyalty."
+        },
+        {
+          "title": "Political murders",
+          "detail": "Right-wing gunmen assassinated **Matthias Erzberger** and Foreign Minister **Walther Rathenau** in 1922. Sympathetic conservative judges gave nationalist killers lenient sentences.",
+          "link": "Biased courts weakened law and exposed elite hostility toward democratic ministers."
+        }
+      ],
+      [
+        {
+          "title": "Ruhr occupied (Jan 1923)",
+          "detail": "After Germany missed coal and timber deliveries, **60,000 troops** from France and Belgium seized the industrial **Ruhr valley** in January 1923.",
+          "link": "Foreign occupation halted Germany's richest workshops and humiliated the weak government."
+        },
+        {
+          "title": "Passive resistance paid",
+          "detail": "Weimar urged Ruhr miners and rail workers to strike under **passive resistance**. To pay wages, leaders printed massive piles of **unbacked paper money**.",
+          "link": "Flooding circulation with empty banknotes destroyed confidence in Germany's currency rapidly."
+        },
+        {
+          "title": "200bn-mark bread loaf",
+          "detail": "A loaf costing 250 marks in January 1923 hit **200 billion marks** by November. Workers collected wages **twice daily** before prices doubled.",
+          "link": "Hyperinflation erased middle-class savings and drove bitter hatred of Weimar."
+        }
+      ]
+    ],
+    "lesson_3": [
+      [
+        {
+          "title": "Rentenmark (Nov 1923)",
+          "detail": "After ending passive resistance, **Gustav Stresemann** launched the **Rentenmark** in November 1923. Backed by land and industrial assets, it halted hyperinflation swiftly.",
+          "link": "Stable shop prices restored everyday confidence and calmed immediate revolutionary threats."
+        },
+        {
+          "title": "Dawes Plan (1924)",
+          "detail": "Negotiated with American banker **Charles Dawes**, the 1924 plan reduced annual payments and unlocked **800 million gold marks** in short-term US loans.",
+          "link": "Fresh American credit restarted factories and lifted employment across German cities."
+        },
+        {
+          "title": "Young Plan (1929)",
+          "detail": "The **1929 Young Plan** cut total reparations by **20 per cent** and stretched payments to 1988, while Allies left the Rhineland early.",
+          "link": "Lighter payments eased finances yet failed to silence fierce nationalist criticism."
+        }
+      ],
+      [
+        {
+          "title": "Locarno Pact (1925)",
+          "detail": "Under the **1925 Locarno Pact**, Germany voluntarily accepted its **western borders** with France and Belgium, breaking cleanly with angry postwar rejection.",
+          "link": "Voluntary agreement rebuilt diplomatic trust and eased French security fears."
+        },
+        {
+          "title": "League of Nations (1926)",
+          "detail": "Germany joined the **League of Nations** in 1926 and gained a **permanent Council seat**, restoring equal standing alongside Britain and France.",
+          "link": "International respect boosted moderate voters and reduced bitterness over earlier isolation."
+        },
+        {
+          "title": "Kellogg-Briand (1928)",
+          "detail": "In 1928, **sixty-two nations** signed the **Kellogg-Briand Pact**, promising never to use war to settle disputes, though no army enforced the pledge.",
+          "link": "Optimism grew abroad while underlying European tensions remained largely unsolved."
+        }
+      ],
+      [
+        {
+          "title": "Bauhaus, film & cabaret",
+          "detail": "Walter Gropius led **Bauhaus** design, Otto Dix and George Grosz painted raw scenes, and Fritz Lang filmed **Metropolis** amid jazz cabaret nightlife.",
+          "link": "City modernism excited liberals yet shocked traditional rural and conservative voters."
+        },
+        {
+          "title": "Short-term US loans",
+          "detail": "German roads, housing, and factories depended heavily on **short-term American loans**. Stresemann warned in October 1929 that Germany was **'dancing on a volcano'**.",
+          "link": "Any sudden Wall Street recall threatened to collapse Weimar prosperity overnight."
+        },
+        {
+          "title": "Farmers & 6 coalitions",
+          "detail": "Small farmers faced falling food prices while Weimar saw **six coalition changes** between 1924 and 1929. Voters elected monarchist **Hindenburg** President in 1925.",
+          "link": "Political cracks lingered silently behind the glittering surface of city recovery."
+        }
+      ]
+    ],
+    "lesson_4": [
+      [
+        {
+          "title": "DAP became NSDAP",
+          "detail": "Army spy **Adolf Hitler** joined Anton Drexler's tiny **German Workers' Party** in 1919, using fierce speeches to attract crowds before renaming it NSDAP.",
+          "link": "Rebranding widened a Munich club into a louder nationalist movement."
+        },
+        {
+          "title": "Adolf Hitler led (1921)",
+          "detail": "By **1921**, Hitler replaced Drexler as party leader through hypnotic beer-hall speaking. He demanded **total loyalty** inside the growing Bavarian organisation.",
+          "link": "Personal leadership kept the movement focused around Hitler's extreme message."
+        },
+        {
+          "title": "25-Point Programme",
+          "detail": "Issued in **February 1920**, the programme demanded scrapping Versailles and expanding German land. It also promised **pension protection** and limits on big stores.",
+          "link": "Mixing nationalism with worker promises attracted veterans, shopkeepers, and angry citizens."
+        }
+      ],
+      [
+        {
+          "title": "Munich Putsch (Nov 1923)",
+          "detail": "On **8–9 November 1923**, Hitler marched **2,000 Nazis** into Munich with Ludendorff. Police opened fire at the Feldherrnhalle, killing sixteen Nazis and four officers.",
+          "link": "Quick defeat proved armed revolution could not overthrow Weimar by force."
+        },
+        {
+          "title": "Lenient treason trial",
+          "detail": "Friendly right-wing judges allowed Hitler patriotic speeches during his **February 1924 trial**. Given a five-year sentence, he served **barely nine comfortable months**.",
+          "link": "Courtroom publicity turned a Bavarian rebel into a famous national politician."
+        },
+        {
+          "title": "Wrote Mein Kampf",
+          "detail": "Inside **Landsberg Fortress**, Hitler dictated **Mein Kampf**, outlining hatred of Jews and democracy plus eastern expansion. He resolved to win power legally.",
+          "link": "Choosing ballots over coups reshaped Nazi strategy for the next decade."
+        }
+      ],
+      [
+        {
+          "title": "Bamberg Conference, 1926",
+          "detail": "During the lean years, Hitler expanded regional **Gaue** offices nationwide. At **Bamberg in 1926**, he silenced northern socialist rivals and locked personal control.",
+          "link": "Party unity stopped splits and kept every branch loyal to Hitler."
+        },
+        {
+          "title": "SS bodyguard (1925)",
+          "detail": "In **1925**, Hitler created the black-shirted **SS** as his fiercely loyal personal bodyguard, distinct from the larger and more unruly SA street fighters.",
+          "link": "Loyal guards gave Hitler disciplined muscle inside his reorganised party structure."
+        },
+        {
+          "title": "2.6% vote in 1928",
+          "detail": "Despite reaching **100,000 members**, Stresemann's prosperous years starved extremism. In May 1928, the Nazis won just **2.6 per cent** and twelve seats.",
+          "link": "A ready party machine still needed economic crisis to attract voters."
+        }
+      ]
+    ],
+    "lesson_5": [
+      [
+        {
+          "title": "Wall Street Crash (1929)",
+          "detail": "In **October 1929**, the American stock market collapsed sharply. Banking panic spread quickly across Europe, striking Germany's **borrowed recovery** within weeks.",
+          "link": "Global collapse ended Weimar stability and destroyed moderate confidence almost overnight."
+        },
+        {
+          "title": "US loans recalled",
+          "detail": "Desperate American banks demanded **immediate loan repayments** propping up German industry. Factories slashed shifts while major banks closed during the **1931 bank run**.",
+          "link": "Loss of credit starved businesses and sent unemployment climbing relentlessly upward."
+        },
+        {
+          "title": "6 million unemployed",
+          "detail": "By **1932**, **six million Germans** queued outside labour exchanges without steady income. The Grand Coalition collapsed arguing over cuts to unemployment pay.",
+          "link": "Widespread despair pushed angry voters swiftly toward Nazis and communists alike."
+        }
+      ],
+      [
+        {
+          "title": "Goebbels' propaganda",
+          "detail": "**Joseph Goebbels** crafted posters, films, and rallies tailored to each group, offering **'Work and Bread'**. Hitler flew nationwide giving five speeches daily.",
+          "link": "Modern propaganda painted Hitler as Germany's bold hope amid tired rivals."
+        },
+        {
+          "title": "SA brawls & red fear",
+          "detail": "Growing to **400,000 fighters**, the SA clashed violently with communist units, killing nearly one hundred in July 1932. Elites deeply **feared Bolshevik revolution**.",
+          "link": "Middle-class terror of communism drove wealthy donors to fund Hitler's movement."
+        },
+        {
+          "title": "230 Nazi seats (1932)",
+          "detail": "Jumping from twelve seats in 1928, Nazis captured **230 Reichstag seats** in **July 1932**, becoming Germany's largest political party during crisis.",
+          "link": "Huge votes made Hitler impossible for president or elites to ignore."
+        }
+      ],
+      [
+        {
+          "title": "3 failed Chancellors",
+          "detail": "President Hindenburg bypassed parliament via **Article 48**. **Heinrich Brüning**, Franz von Papen, and Kurt von Schleicher each failed to hold stable majorities.",
+          "link": "Stalled presidential rule left elites searching desperately for a popular partner."
+        },
+        {
+          "title": "Backstairs intrigue",
+          "detail": "After Nazi seats fell to **196** in November 1932, **von Papen** plotted secretly with industrialists and Hindenburg's son Oskar to install Hitler.",
+          "link": "Secret bargaining rescued Hitler even when Nazi electoral momentum had slowed."
+        },
+        {
+          "title": "Hindenburg named Hitler",
+          "detail": "Trusting Papen's boast to trap Hitler with just three Nazis in cabinet, **Hindenburg appointed Hitler Chancellor** legally on **30 January 1933**.",
+          "link": "Conservative overconfidence handed constitutional office straight to democracy's fiercest enemy."
+        }
+      ]
+    ],
+    "lesson_6": [
+      [
+        {
+          "title": "Reichstag Fire (1933)",
+          "detail": "Flames burned Berlin's parliament on **27 February 1933**; police arrested Dutch communist **Marinus van der Lubbe**. Hindenburg signed an immediate emergency decree.",
+          "link": "Suspending free speech and trials let police jail 4,000 communist rivals."
+        },
+        {
+          "title": "March 1933 election",
+          "detail": "Despite violent SA intimidation and silenced rivals, the Nazis won **43.9 per cent** in **March 1933**, still missing an outright Reichstag majority.",
+          "link": "Needing allies pushed Hitler to remove democratic checks through legal change."
+        },
+        {
+          "title": "Enabling Act (444–94)",
+          "detail": "On **23 March 1933**, SA guards intimidated deputies inside the Kroll Opera House. Passing **444 to 94**, the Act allowed decree laws.",
+          "link": "Parliament voted itself powerless, handing Hitler four years of unchecked rule."
+        }
+      ],
+      [
+        {
+          "title": "Trade unions banned",
+          "detail": "In **May 1933**, SA units raided union offices and arrested leaders. The Nazi **German Labour Front** replaced free unions and banned strikes.",
+          "link": "Destroying unions stopped workers organising collective resistance against low wages."
+        },
+        {
+          "title": "One-party law (Jul 1933)",
+          "detail": "After banning socialists and communists, remaining parties dissolved under pressure. A **July 1933 law** left the **NSDAP** Germany's only legal party.",
+          "link": "Rival voices disappeared into Dachau, leaving voters zero lawful political choice."
+        },
+        {
+          "title": "Local parliaments ended",
+          "detail": "By **early 1934**, Hitler abolished regional parliaments in **Bavaria and Prussia**, replacing elected assemblies with loyal Nazi governors answering straight to Berlin.",
+          "link": "Ending state independence concentrated total authority inside one central Nazi dictatorship."
+        }
+      ],
+      [
+        {
+          "title": "Night of Long Knives",
+          "detail": "On **30 June 1934**, Himmler's SS arrested and shot SA chief **Ernst Röhm**, von Schleicher, and Strasser. Between 200 and 400 died.",
+          "link": "Purging unruly SA leaders won army support and boosted SS power."
+        },
+        {
+          "title": "Hindenburg died (1934)",
+          "detail": "President **Paul von Hindenburg** died on **2 August 1934**, removing the only person legally able to dismiss Hitler. Both offices merged immediately.",
+          "link": "No constitutional authority remained inside Germany capable of checking Hitler's power."
+        },
+        {
+          "title": "Army oath as Führer",
+          "detail": "Claiming 90 per cent plebiscite backing, Hitler required every soldier and officer to swear **personal obedience** to him as **Führer**, not Germany.",
+          "link": "Binding soldiers personally to Hitler sealed absolute dictatorship over state and army."
+        }
+      ]
+    ],
+    "lesson_7": [
+      [
+        {
+          "title": "Himmler & 250k SS",
+          "detail": "**Heinrich Himmler** expanded the black-shirted SS from a bodyguard into **250,000 officers** by 1939, running police forces, camps, and racial policies.",
+          "link": "Operating outside ordinary law placed SS power far beyond court checks."
+        },
+        {
+          "title": "Gestapo secret police",
+          "detail": "Led by **Reinhard Heydrich**, barely **30,000 Gestapo officers** tapped phones, read private post, and arrested critics into 'protective custody' without lawyers.",
+          "link": "Public fear made this small secret police feel watchful on every street."
+        },
+        {
+          "title": "Wardens & informers",
+          "detail": "Local **block wardens** checked flag flying and donations. Ordinary **informers** reported anti-Hitler jokes by neighbours or relatives to settle personal grudges.",
+          "link": "Fear of betrayal forced citizens into quiet silence and constant self-censorship."
+        }
+      ],
+      [
+        {
+          "title": "Dachau & brutal camps",
+          "detail": "**SS Death's Head** units ran early camps like **Dachau**, Buchenwald, and Sachsenhausen, punishing communists and critics with beatings, starvation, and forced labour.",
+          "link": "Terrifying rumours of camp cruelty frightened ordinary Germans out of resisting."
+        },
+        {
+          "title": "People's Court rigged",
+          "detail": "Judges joined the **Nazi League** and swore oaths to Hitler. The **People's Court** turned treason trials into rigged spectacles without fair appeals.",
+          "link": "Removing neutral justice meant criticism led swiftly toward harsh state punishment."
+        },
+        {
+          "title": "Judge Roland Freisler",
+          "detail": "Screaming zealot **Roland Freisler** presided over the **People's Court**, humiliating defendants before issuing thousands of death sentences for suspected treason against Hitler.",
+          "link": "Public courtroom terror warned citizens that opposition meant swift, brutal death."
+        }
+      ],
+      [
+        {
+          "title": "Concordat (July 1933)",
+          "detail": "In **July 1933**, Hitler signed the **Concordat** with Pope Pius XI protecting worship. Nazis soon broke terms, prompting the Pope's 1937 protest letter.",
+          "link": "Broken promises showed churches could not rely on deals for lasting freedom."
+        },
+        {
+          "title": "Nazi Reich Church",
+          "detail": "Hitler backed **Ludwig Müller's Reich Church**, uniting Protestants under pro-Nazi **'German Christians'** who displayed swastikas beside altars and dropped Old Testament scripture.",
+          "link": "Politicising religion divided believers between quiet compliance and brave theological refusal."
+        },
+        {
+          "title": "Confessional Church",
+          "detail": "Pastor **Martin Niemöller** led the breakaway **Confessional Church** defending traditional faith. Arrested in 1937, he spent eight years inside Nazi concentration camps.",
+          "link": "Jailing respected pastors proved Nazi police tightly monitored even private conscience."
+        }
+      ]
+    ],
+    "lesson_8": [
+      [
+        {
+          "title": "Propaganda Ministry",
+          "detail": "Appointed in March 1933, **Joseph Goebbels** led the Ministry of Enlightenment and Propaganda alongside the **Reich Chamber of Culture** censoring arts.",
+          "link": "Total media control drowned alternative opinions before ordinary citizens questioned Hitler."
+        },
+        {
+          "title": "Rallies, radio & press",
+          "detail": "Speer-lit Nuremberg rallies, Leni Riefenstahl films, and cheap **state radios** reached **70 per cent** of homes by 1939, shaping daily language.",
+          "link": "Repeating regime slogans constantly fostered unity while poisoning views of minorities."
+        },
+        {
+          "title": "Book burnings (May 1933)",
+          "detail": "On **10 May 1933**, Nazi students staged dramatic public **book burnings**, destroying Jewish, socialist, and anti-war books outside major German universities.",
+          "link": "Visual censorship warned writers and readers that free thought carried severe danger."
+        }
+      ],
+      [
+        {
+          "title": "1933 Jewish shop boycott",
+          "detail": "On **1 April 1933**, SA men stood outside **Jewish-owned shops** intimidating shoppers. New laws banned Jewish doctors, lawyers, teachers, and civil servants.",
+          "link": "Early bans isolated Jewish families economically long before mass violence erupted."
+        },
+        {
+          "title": "Nuremberg Laws (1935)",
+          "detail": "In **September 1935**, two laws stripped Jews of citizenship and voting rights, forbidding mixed marriages under the **Blood and Honour** law.",
+          "link": "Legal discrimination erased equal status, turning lifelong neighbours into state outcasts."
+        },
+        {
+          "title": "Kristallnacht (Nov 1938)",
+          "detail": "On **9–10 November 1938**, mobs burned **1,000 synagogues**, smashed 7,500 shops, killed nearly 100, and jailed 30,000 Jewish men inside camps.",
+          "link": "Violence sparked a one-billion-mark fine and urgent Kindertransport child rescues abroad."
+        }
+      ],
+      [
+        {
+          "title": "Roma, homosexuals jailed",
+          "detail": "Nazi racial rules imprisoned **Sinti and Roma** families, later murdering hundreds of thousands. Around **50,000 homosexual men** were convicted under harsher laws.",
+          "link": "Racial myths targeted every group excluded from Hitler's rigid 'pure' community."
+        },
+        {
+          "title": "T4 disabled killings",
+          "detail": "After 1933 forced sterilisations, the secret **1939 T4 programme** murdered over **70,000 disabled Germans** in clinics until Bishop Galen's protests slowed killings.",
+          "link": "Gas chambers inside clinics rehearsed methods expanded later during mass murder."
+        },
+        {
+          "title": "Final Solution (Shoah)",
+          "detail": "After ghettos and mobile SS killing squads, the **Wannsee Conference** coordinated Auschwitz-Birkenau, Treblinka, and Sobibór, murdering **six million Jews** during war.",
+          "link": "Wartime conquest turned years of persecution into industrial genocide across Europe."
+        }
+      ]
+    ],
+    "lesson_9": [
+      [
+        {
+          "title": "Hitler Youth (HJ)",
+          "detail": "Led by **Baldur von Schirach**, boys aged 14 to 18 joined the **HJ** for camping and hiking alongside marching, map reading, and rifle drills.",
+          "link": "Fun outdoor activities disguised steady training designed for loyal future soldiers."
+        },
+        {
+          "title": "Girls' BDM training",
+          "detail": "Girls joined the **League of German Girls** combining gymnastics with **cooking, sewing, and childcare**, preparing fit mothers for large 'Aryan' families.",
+          "link": "Shared uniforms blurred class lines while reinforcing rigid Nazi gender roles."
+        },
+        {
+          "title": "1939 compulsion (8m)",
+          "detail": "As boring drills reduced excitement, **March 1939 compulsion** forced every eligible child into HJ or BDM, swelling membership near **eight million**.",
+          "link": "Threatening parents with fines proved voluntary enthusiasm was clearly wearing thin."
+        }
+      ],
+      [
+        {
+          "title": "Eugenics & Nazi history",
+          "detail": "Biology taught false **eugenics** and racial ranking, while **Nazi history** glorified Hitler and taught pupils to despise Versailles and Weimar democracy.",
+          "link": "Controlled textbooks planted prejudice deeply inside young minds during formative years."
+        },
+        {
+          "title": "War-themed mathematics",
+          "detail": "**Mathematics** problems calculated **bomber speeds** or welfare costs for disabled citizens, weaving military and racial ideas straight into ordinary classroom sums.",
+          "link": "Everyday lessons quietly treated war and exclusion as normal national tasks."
+        },
+        {
+          "title": "15% physical fitness",
+          "detail": "Hitler prized tough bodies over books, raising **physical fitness** to **15 per cent** of timetables while academic university standards steadily dropped.",
+          "link": "Schools prioritised obedient fighters rather than independent thinkers or careful scholars."
+        }
+      ],
+      [
+        {
+          "title": "97% Teachers' League",
+          "detail": "Critical and Jewish teachers lost jobs in 1933. By **1937**, **97 per cent** joined the Nazi Teachers' League under watchful pupil informants.",
+          "link": "Fear of dismissal kept classroom teaching outwardly loyal across most schools."
+        },
+        {
+          "title": "Adolf Hitler Schools",
+          "detail": "Elite boarding academies called **Adolf Hitler Schools** and **Napolas** selected boys by racial purity, loyalty, and sport rather than exam results.",
+          "link": "Specialist schools groomed fanatical future SS officers and dedicated party leaders."
+        },
+        {
+          "title": "Enthusiasm vs resentment",
+          "detail": "Wartime teens fought hard in Berlin, yet parents grumbled about missed homework and church. **Truancy**, Pirates, and **Swing Youth** defied total control.",
+          "link": "Indoctrination shaped many children without silencing quiet doubt inside every home."
+        }
+      ]
+    ],
+    "lesson_10": [
+      [
+        {
+          "title": "Kinder, Küche, Kirche",
+          "detail": "Propaganda confined women to **Children, Kitchen, Church**. Female **doctors and lawyers** lost civil service posts to push up birth rates.",
+          "link": "Career bans reversed Weimar gains and narrowed women's public independence sharply."
+        },
+        {
+          "title": "Marriage loans & Cross",
+          "detail": "**Marriage loans** dropped by a quarter per child born, while bronze, silver, and gold **Mother's Cross** medals rewarded large German families.",
+          "link": "Cash incentives praised motherhood while keeping women tied financially inside homes."
+        },
+        {
+          "title": "1937 labour shortages",
+          "detail": "Rapid rearmament emptied workshops, forcing Nazis between **1937 and 1939** to urge women back to work for **lower wages** than men.",
+          "link": "Wartime preparation exposed Nazi contradictions, leaving mothers working double daily burdens."
+        }
+      ],
+      [
+        {
+          "title": "RAD & autobahns built",
+          "detail": "Men aged 18 to 25 served six months in **RAD** camps digging ditches while public works built **3,500 km** of autobahns and schools.",
+          "link": "Visible building projects boosted optimism even though wages stayed very low."
+        },
+        {
+          "title": "Conscription & arms",
+          "detail": "Hjalmar Schacht used secret **Mefo bills** to fund weapons. From 1935, military conscription absorbed over **one million men** from jobless queues.",
+          "link": "Preparing for war drove recovery far faster than peaceful consumer industries."
+        },
+        {
+          "title": "Invisible unemployment",
+          "detail": "Official figures omitted **sacked Jews**, married women, part-time workers, unpaid RAD conscripts, and **Dachau prisoners**, making job numbers look unrealistically clean.",
+          "link": "Propaganda exaggerated a real recovery by hiding excluded workers from statistics."
+        }
+      ],
+      [
+        {
+          "title": "DAF & zero strikes",
+          "detail": "Robert Ley's **German Labour Front** replaced banned unions, keeping **strikes illegal**, capping wages, and raising weekly hours from 43 to 47.",
+          "link": "Steady work came at the heavy price of lost worker freedom."
+        },
+        {
+          "title": "KdF & Beauty of Labour",
+          "detail": "**Strength Through Joy** offered cheap concerts yet delivered zero Volkswagens before war. **Beauty of Labour** upgraded washrooms using unpaid after-hours shifts.",
+          "link": "Propaganda perks cushioned strict rules without restoring genuine collective bargaining rights."
+        },
+        {
+          "title": "Prices rose 20 per cent",
+          "detail": "Göring's **Four-Year Plan** limited food imports under 'guns before butter'. Basic food prices rose **20 per cent**, leaving butter and coffee scarce.",
+          "link": "Real weekly earnings barely beat 1928, producing relief rather than true wealth."
+        }
+      ]
+    ],
+    "lesson_11": [
+      [
+        {
+          "title": "Edelweiss Pirates",
+          "detail": "Working-class **Edelweiss Pirates** wore checked shirts, sang mocking songs, and fought Hitler Youth patrols. Some Cologne teens sheltered **deserters** before 1944 hangings.",
+          "link": "Street defiance showed not every working-class teenager accepted Nazi regimentation."
+        },
+        {
+          "title": "Swing Youth & jazz",
+          "detail": "Middle-class **Swing Youth** ignored rallies to dance to banned **American jazz** like Louis Armstrong in secret clubs wearing British-style clothes.",
+          "link": "Cultural rebellion risked arrest yet focused on lifestyle over political revolution."
+        },
+        {
+          "title": "Passive non-conformity",
+          "detail": "Many Germans avoided rallies, told quiet jokes, or read Prague's smuggled **Neuer Vorwärts** paper, relying on **passive non-conformity** instead of open revolt.",
+          "link": "Quiet grumbling limited Nazi enthusiasm without threatening Hitler's grip on power."
+        }
+      ],
+      [
+        {
+          "title": "Bishop Galen (1941)",
+          "detail": "Catholic **Bishop Galen** of Münster preached fearlessly in **August 1941** condemning T4 murders of disabled Germans, too popular for wartime arrest.",
+          "link": "Unified moral pressure forced Hitler to halt official clinic killings temporarily."
+        },
+        {
+          "title": "Dietrich Bonhoeffer",
+          "detail": "Pastor **Dietrich Bonhoeffer** ran an underground seminary before joining intelligence plotters against Hitler. Arrested in 1943, Nazis hanged him in **April 1945**.",
+          "link": "His sacrifice proved Christian resistance sometimes moved beyond sermons into conspiracy."
+        },
+        {
+          "title": "Scholl & White Rose",
+          "detail": "Munich students **Sophie and Hans Scholl** printed six **White Rose** leaflets exposing atrocities. Caught on 18 February 1943, Freisler's court guillotined them.",
+          "link": "Swift execution silenced public student protest across German university halls immediately."
+        }
+      ],
+      [
+        {
+          "title": "Kreisau Circle plans",
+          "detail": "Led by **Helmuth James von Moltke**, diplomats, lawyers, and churchmen drafted peaceful democratic post-war plans inside the secret **Kreisau Circle**.",
+          "link": "Thoughtful plans lacked soldiers needed to remove Hitler by direct force."
+        },
+        {
+          "title": "Stauffenberg's briefcase",
+          "detail": "On **20 July 1944**, Colonel **Claus von Stauffenberg** hid a briefcase bomb beneath Hitler's Wolf's Lair map table during Operation Valkyrie.",
+          "link": "Military conspirators possessed real access and weapons to strike Hitler directly."
+        },
+        {
+          "title": "July 1944 Bomb Plot",
+          "detail": "An **oak table leg** deflected the blast, leaving Hitler alive on radio. The coup collapsed swiftly and SS reprisals executed **5,000 suspects**.",
+          "link": "Brutal revenge crushed internal opposition until Allied armies defeated Germany militarily."
+        }
+      ]
+    ],
+    "lesson_12": [
+      [
+        {
+          "title": "Rationing & black market",
+          "detail": "Days before September 1939, **ration cards** restricted bread, meat, soap, and clothes. Shortages fuelled an illegal **black market** trading coffee and butter.",
+          "link": "Widespread bartering exposed collapsing public trust in fair Nazi war management."
+        },
+        {
+          "title": "Evacuations & morale",
+          "detail": "Authorities moved city children into villages to escape **air raids**. Stretched country hosts clashed with anxious evacuees, draining **home front morale**.",
+          "link": "Broken family routines drained morale and challenged slogans about united community."
+        },
+        {
+          "title": "Speer's Total War (1943)",
+          "detail": "After Stalingrad, Minister **Albert Speer** closed cafés, theatres, and luxury shops for **Total War**, tripling German weapons output between 1942 and mid-1944.",
+          "link": "Higher factory output exhausted workers yet still lagged behind Allied strength."
+        }
+      ],
+      [
+        {
+          "title": "Vichy & occupied lands",
+          "detail": "Across **occupied territories**, Vichy France practised partial collaboration alongside Resistance sabotage. In eastern Europe, Poland suffered under the brutal **General Government**.",
+          "link": "Harsh occupation stripped conquered lands of food, freedom, and local safety."
+        },
+        {
+          "title": "7m forced labourers",
+          "detail": "By 1944, over **seven million enslaved** civilians from Poland, France, and the Soviet Union worked mines and factories under **SS brutality**.",
+          "link": "Wartime survival relied completely on ruthless exploitation across conquered European lands."
+        },
+        {
+          "title": "Final Solution (6m Jews)",
+          "detail": "From the January 1942 **Wannsee Conference**, Auschwitz-Birkenau, Treblinka, and Sobibór murdered **six million Jews** alongside millions of Roma, Poles, and prisoners.",
+          "link": "Systematic wartime genocide turned Nazi racial hatred into industrial mass murder."
+        }
+      ],
+      [
+        {
+          "title": "Hamburg & Dresden raids",
+          "detail": "Allied **area bombing** killed **40,000 in Hamburg** during July 1943 firestorms and roughly 25,000 in Dresden in February 1945, flattening historic districts.",
+          "link": "Burning cities proved Nazi leaders could no longer defend ordinary homes."
+        },
+        {
+          "title": "400k–500k raid deaths",
+          "detail": "Around **400,000 to 500,000 civilians** died in air raids and millions lost homes, sleeping nightly inside **damp basements** without power or water.",
+          "link": "Constant bombardment replaced wartime hope with numb exhaustion and quiet anger."
+        },
+        {
+          "title": "Collapse in May 1945",
+          "detail": "After SS squads hanged deserters and **Volkssturm** boys fell, Hitler died on **30 April 1945**. Surrender sealed total collapse on 8 May.",
+          "link": "Liberated camps revealed the Holocaust's full horror as ruined Germany surrendered."
+        }
+      ]
+    ]
+  }
+}

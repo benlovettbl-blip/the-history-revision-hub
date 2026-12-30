@@ -1,0 +1,642 @@
+{
+  "unitId": "igcse_edexcel_ww1",
+  "schemaVersion": "v1-card-backs-1to1",
+  "lessons": {
+    "lesson_1": [
+      [
+        {
+          "title": "Triple Alliance (1882)",
+          "detail": "**Germany, Austria-Hungary, and Italy** signed this defensive alliance in **1882**, aiming to isolate revenge-minded France after losing Alsace-Lorraine in 1871.",
+          "link": "Fixed military partnerships turned regional rivalries into rigid continental blocs."
+        },
+        {
+          "title": "Franco-Russian (1894)",
+          "detail": "Signed in **1894**, France poured loans into **Russian railways** and factories. Both armies promised war if Germany attacked either partner.",
+          "link": "Joint pledges ended French isolation and alarmed planners inside Berlin."
+        },
+        {
+          "title": "Two-front war fear",
+          "detail": "Facing France west and **Russia east**, German commanders feared crushing **two-front war** simultaneously, pushing strategy toward fast knockout strikes.",
+          "link": "Strategic panic later drove inflexible timetables during the 1914 crisis."
+        }
+      ],
+      [
+        {
+          "title": "Entente Cordiale (1904)",
+          "detail": "In **April 1904**, Britain accepted French aims in **Morocco** while France recognised British Egypt, launching regular Anglo-French army talks.",
+          "link": "Friendly colonial compromise quietly nudged Britain away from Splendid Isolation."
+        },
+        {
+          "title": "Anglo-Russian (1907)",
+          "detail": "Britain and Russia settled old **Asian rivalries** in **August 1907**, dividing influence in Persia and respecting Afghanistan and Tibet.",
+          "link": "Settling colonial disputes removed barriers separating London from St Petersburg."
+        },
+        {
+          "title": "Triple Entente formed",
+          "detail": "Linking 1894, 1904, and 1907 formed the **Triple Entente**. Though informal on paper, **joint military planning** deepened every year.",
+          "link": "Two opposing power blocs now faced each other across Europe."
+        }
+      ],
+      [
+        {
+          "title": "Fear of encirclement",
+          "detail": "Kaiser Wilhelm II viewed the Triple Entente as an **iron ring** trapping Germany, **fuelling intense fear** of encirclement across Berlin.",
+          "link": "Deep suspicion pushed Germany behind shaky ally Austria-Hungary during crises."
+        },
+        {
+          "title": "1912 naval agreement",
+          "detail": "Under Britain's **1912 naval agreement**, Royal Navy ships guarded **France's Atlantic coast**, while French fleets patrolled the Mediterranean Sea.",
+          "link": "Secret planning created automatic support expectations without parliamentary treaty votes."
+        },
+        {
+          "title": "Railway mobilisation",
+          "detail": "Generals trusted rigid **railway timetables** over patient diplomacy, believing any delay allowed rivals to strike first and crush **slow armies**.",
+          "link": "Strict mobilisation plans turned summer 1914 emergencies into hair-trigger war."
+        }
+      ]
+    ],
+    "lesson_2": [
+      [
+        {
+          "title": "Weltpolitik ambition",
+          "detail": "After dismissing Bismarck in **1890**, Kaiser Wilhelm II pursued **Weltpolitik**, demanding colonies, overseas markets, and 'a place in the sun'.",
+          "link": "Aggressive world ambitions alarmed established empires like Britain and France."
+        },
+        {
+          "title": "Imperial rivalry grew",
+          "detail": "Unified late in **1871**, Germany held smaller African and Pacific colonies. Berlin probed southern Africa and **Pacific islands**, sparking tensions.",
+          "link": "Clashes abroad drove uneasy London closer toward former rival France."
+        },
+        {
+          "title": "Berlin-Baghdad Railway",
+          "detail": "Germany backed the **Berlin-Baghdad Railway** into Ottoman lands. London feared German bases might threaten **Suez** and routes to India.",
+          "link": "Overland railway plans deepened British distrust of German global expansion."
+        }
+      ],
+      [
+        {
+          "title": "German Naval Laws",
+          "detail": "In **1898 and 1900**, Admiral Tirpitz passed **German Naval Laws** funding a large High Seas Fleet inside the North Sea.",
+          "link": "Direct sea challenges struck straight at Britain's vital food imports."
+        },
+        {
+          "title": "HMS Dreadnought (1906)",
+          "detail": "Launched in **February 1906**, turbine-powered **HMS Dreadnought** carried all big guns, instantly making older battleships obsolete and resetting naval contests.",
+          "link": "Both rivals began building brand-new fleets almost from zero again."
+        },
+        {
+          "title": "29 to 17 by 1914",
+          "detail": "After 1909 crowds demanded eight new ships, Britain led **29 dreadnoughts to 17** by **1914**, spending vast public sums.",
+          "link": "Winning the ship count never healed deep Anglo-German mutual distrust."
+        }
+      ],
+      [
+        {
+          "title": "German spend up 73%",
+          "detail": "Between 1910 and 1914, German military spending jumped **73 per cent**, while **Krupp factories** forged giant siege cannons smashing forts.",
+          "link": "Heavy weapons boosted confidence in Berlin while alarming neighbouring states."
+        },
+        {
+          "title": "France 3-year service",
+          "detail": "To match Germany's larger population, France extended compulsory army service from **two to three years** in **1913**, swelling trained reserves.",
+          "link": "Rapid manpower growth fed mutual suspicion across the western frontier."
+        },
+        {
+          "title": "Russia Great Programme",
+          "detail": "Funded by French loans, Russia's **1913 Great Programme** expanded armies and strategic railways, aiming to finish modernising by **1917**.",
+          "link": "Shrinking advantage bred a dangerous 'now or never' German mindset."
+        }
+      ]
+    ],
+    "lesson_3": [
+      [
+        {
+          "title": "Tangier crisis (1905)",
+          "detail": "Kaiser Wilhelm II rode into **Tangier** in **1905**, declaring Morocco independent to test whether Britain would truly back France.",
+          "link": "Bullying Morocco aimed to crack the brand-new 1904 Entente Cordiale."
+        },
+        {
+          "title": "Algeciras defeat (1906)",
+          "detail": "At **Algeciras in 1906**, Britain, Russia, Spain, and Italy backed **France**. Only Austria-Hungary stood beside an isolated, humiliated Germany.",
+          "link": "Germany's setback triggered secret Anglo-French army staff talks immediately afterwards."
+        },
+        {
+          "title": "Agadir gunboat (1911)",
+          "detail": "Germany sent gunboat **SMS Panther** to **Agadir in 1911**, demanding French Congo land. Lloyd George warned Britain would fight.",
+          "link": "Panic over Atlantic bases sealed the 1912 Anglo-French naval pact."
+        }
+      ],
+      [
+        {
+          "title": "Bosnian crisis (1908)",
+          "detail": "In **October 1908**, Austria-Hungary formally annexed **Bosnia-Herzegovina** from weakening Ottoman rule, shattering Serbian hopes of building Greater Serbia.",
+          "link": "Open seizure turned southeastern Europe into a bitter diplomatic crisis."
+        },
+        {
+          "title": "Slav nationalism fury",
+          "detail": "Independent Serbia promoted **Slav nationalism**, hoping to unite **Serbs, Croats, and Bosnians** living across Austria-Hungary's fragile multi-ethnic empire.",
+          "link": "Angry militants began smuggling weapons and plotting secretly across borders."
+        },
+        {
+          "title": "Russia humiliated",
+          "detail": "When Germany threatened war beside Vienna in **1909**, recovering **Russia backed down** in shame, vowing silently never to yield again.",
+          "link": "Past humiliation ensured Moscow risked war defending Serbia in 1914."
+        }
+      ],
+      [
+        {
+          "title": "First Balkan War (1912)",
+          "detail": "In **1912**, Serbia, Greece, Bulgaria, and Montenegro formed the **Balkan League**, driving weakened Ottoman forces from nearly all Europe.",
+          "link": "Swift victories removed Ottoman rule and reshaped tense Balkan borders."
+        },
+        {
+          "title": "Serbia doubled in size",
+          "detail": "After the 1913 Second Balkan War defeated Bulgaria, **Serbia nearly doubled** in land and population with a **battle-hardened army**.",
+          "link": "Confident Serbian power deeply alarmed generals governing fragile Austria-Hungary."
+        },
+        {
+          "title": "Albania blocked port",
+          "detail": "Austria-Hungary backed creating **Albania**, blocking victorious Serbia from gaining an **Adriatic seaport** and inflaming bitter regional hatred further.",
+          "link": "Constant Balkan friction primed Europe for summer 1914's fatal spark."
+        }
+      ]
+    ],
+    "lesson_4": [
+      [
+        {
+          "title": "Franz Ferdinand shot",
+          "detail": "On **28 June 1914**, Austrian heir **Archduke Franz Ferdinand** visited Sarajevo on Serbia's proud national anniversary, inviting militant anger.",
+          "link": "Killing the royal heir handed Vienna an irresistible war pretext."
+        },
+        {
+          "title": "Gavrilo Princip killed",
+          "detail": "After a wrong turn stalled the car beside a café, nineteen-year-old **Gavrilo Princip** fired two shots killing **Franz Ferdinand and Sophie**.",
+          "link": "Double murder shocked Europe's monarchs and unleashed the July Crisis."
+        },
+        {
+          "title": "Black Hand armed plot",
+          "detail": "Serbian intelligence officers secretly supplied bombs and pistols to the **Black Hand**, sworn to tear **Bosnia** from Austria-Hungary.",
+          "link": "Belgrade links convinced Vienna that crushing Serbia protected Habsburg survival."
+        }
+      ],
+      [
+        {
+          "title": "Blank Cheque (5 Jul)",
+          "detail": "On **5 July 1914**, Kaiser Wilhelm II issued the **Blank Cheque**, promising full German support whatever action Austria took.",
+          "link": "Unconditional backing encouraged Vienna to risk war with Russia directly."
+        },
+        {
+          "title": "48-hour ultimatum",
+          "detail": "On **23 July**, Vienna sent a humiliating **48-hour ultimatum** demanding Austrian police inside Serbia. Belgrade accepted nine of ten demands.",
+          "link": "Refusing compromise revealed Vienna wanted invasion rather than peaceful justice."
+        },
+        {
+          "title": "War declared 28 July",
+          "detail": "Rejecting Serbia's reply, **Austria-Hungary declared war** on **28 July 1914**, shelling Belgrade next day and drawing Russian alarm.",
+          "link": "Local bombardment swiftly triggered Europe's interlocking military alliance system."
+        }
+      ],
+      [
+        {
+          "title": "Russian call-up (30 Jul)",
+          "detail": "Refusing another 1908 defeat, **Tsar Nicholas II** ordered full **Russian mobilisation** on 30 July, calling millions toward railway stations.",
+          "link": "Berlin panicked because slow-army assumptions collapsed before war even began."
+        },
+        {
+          "title": "Belgium invaded (4 Aug)",
+          "detail": "After declaring war on Russia and France, Germany invaded **neutral Belgium** on **4 August**, defying brave King Albert I.",
+          "link": "Attacking neutral territory gave Britain clear legal grounds to fight."
+        },
+        {
+          "title": "1839 Treaty of London",
+          "detail": "Britain swore under the **1839 Treaty of London** to guard Belgian neutrality. Chancellor Bethmann-Hollweg dismissed it as a **'scrap of paper'**.",
+          "link": "Insulting the treaty united Britain behind entering war at 11 pm."
+        }
+      ]
+    ],
+    "lesson_5": [
+      [
+        {
+          "title": "Schlieffen Plan gamble",
+          "detail": "Germany's **Schlieffen Plan** swung behind Paris via Belgium to dodge heavy French border forts and avoid **two-front trench deadlock**.",
+          "link": "Gambling on rapid knockout left zero backup if schedules slipped."
+        },
+        {
+          "title": "6 weeks to beat France",
+          "detail": "Commanders budgeted **six tight weeks** to defeat France before rushing armies east by train to face slow **Russian forces**.",
+          "link": "Every single lost day endangered Germany's entire wartime survival plan."
+        },
+        {
+          "title": "False 1914 assumptions",
+          "detail": "Planners falsely assumed **Belgium wouldn't resist**, Britain would stay neutral, and **Russia needed six weeks** to mobilise conscript armies.",
+          "link": "All three key beliefs collapsed inside August 1914's first weeks."
+        }
+      ],
+      [
+        {
+          "title": "Belgian resistance",
+          "detail": "Defenders around **Liège** fought stubbornly against giant siege cannons, blowing **bridges and blocking railways** supplying westward German columns.",
+          "link": "Unexpected resistance bought precious days for Allied armies to regroup."
+        },
+        {
+          "title": "BEF rifles at Mons",
+          "detail": "On **23 August 1914**, Britain's small professional **BEF** fired accurately at Mons, briefly fooling stunned Germans into fearing machine guns.",
+          "link": "Skilled British fire slowed advances protecting retreating French southern flanks."
+        },
+        {
+          "title": "Russia hit in 10 days",
+          "detail": "Two Russian armies entered **East Prussia** within ten days. Panicking, Moltke sent **100,000 western troops** east, weakening Paris attacks.",
+          "link": "Irony grew when Germany won Tannenberg before transferred troops arrived."
+        }
+      ],
+      [
+        {
+          "title": "Battle of the Marne",
+          "detail": "In **September 1914**, French and British forces struck gaps between exhausted German armies, rushing reserves forward inside **Parisian taxis**.",
+          "link": "Stopping Germany thirty miles from Paris wrecked the knockout gamble."
+        },
+        {
+          "title": "Retreat to Aisne ridge",
+          "detail": "Moltke pulled back onto high chalk slopes along the **Aisne ridge**, digging deep **barbed-wire trenches** resisting repeated Allied assaults.",
+          "link": "Elevated defensive trenches immediately proved open charges could not break lines."
+        },
+        {
+          "title": "Trench stalemate (Nov)",
+          "detail": "After the northern **Race to the Sea** stalled at Ypres, unbroken **muddy trenches** stretched from Switzerland to the North Sea.",
+          "link": "Promises of Christmas victory vanished into four grinding siege years."
+        }
+      ]
+    ],
+    "lesson_6": [
+      [
+        {
+          "title": "Zig-zag trench system",
+          "detail": "Front, support, and reserve lines ran in **zig-zag patterns** so one shell could not sweep whole rows. **Duckboards** lifted boots.",
+          "link": "Smart engineering saved lives yet never kept freezing rainwater away."
+        },
+        {
+          "title": "Trench foot, rats, lice",
+          "detail": "Rats ate unburied remains while seam lice spread **trench fever**. Freezing clay mud caused swollen, sometimes amputated **trench foot**.",
+          "link": "Constant sickness drained battalion numbers far beyond active battle days."
+        },
+        {
+          "title": "No-man's-land craters",
+          "detail": "Between enemy lines stretched **no-man's-land**, littered with shattered trees, flooded shell craters, and **rusted barbed wire** under sniper watch.",
+          "link": "Crossing open ground exposed advancing infantry to deadly overlapping fire."
+        }
+      ],
+      [
+        {
+          "title": "500-round machine gun",
+          "detail": "One water-cooled **machine gun** fired roughly **500 bullets each minute**, sweeping advancing waves faster than men could cross mud.",
+          "link": "Rapid automatic firepower made defence vastly stronger than walking assaults."
+        },
+        {
+          "title": "Coiled barbed wire",
+          "detail": "Thick rusted coils of **barbed wire** snagged attacking infantry directly inside **sweeping crossfire lanes** facing concrete German bunkers.",
+          "link": "Uncut wire trapped thousands helplessly metres from enemy trench parapets."
+        },
+        {
+          "title": "Heavy artillery shells",
+          "detail": "**Heavy artillery** killed more soldiers than rifles, smashing drains and warning defenders precisely where coming **assaults would fall**.",
+          "link": "Long bombardments destroyed surprise and turned battlefields into sticky swamps."
+        }
+      ],
+      [
+        {
+          "title": "Chlorine & mustard gas",
+          "detail": "At **Ypres in 1915**, green **chlorine gas** choked troops, followed by phosgene and blistering mustard gas. Winds blew clouds back.",
+          "link": "Better masks blunted chemical terror without breaking sturdy enemy trenches."
+        },
+        {
+          "title": "Early tanks (Sep 1916)",
+          "detail": "First armoured **tanks** debuted on the **Somme in September 1916**, crawling slowly, breaking down frequently, and choking crews inside fumes.",
+          "link": "Promising machines lacked reliability needed for decisive breakthroughs before 1918."
+        },
+        {
+          "title": "Scout biplane aircraft",
+          "detail": "Lightweight **biplane aircraft** photographed trenches, spotted artillery batteries, and fought dogfights, yet carried tiny bombs and lacked **reliable radios**.",
+          "link": "Air power gathered vital intelligence without winning ground battles alone."
+        }
+      ]
+    ],
+    "lesson_7": [
+      [
+        {
+          "title": "Verdun trap (Feb 1916)",
+          "detail": "Commander **Erich von Falkenhayn** attacked historic **Verdun** aiming to bleed France white inside an inescapable ridge artillery trap.",
+          "link": "Attrition replaced quick victories with grinding, murderous casualty calculations."
+        },
+        {
+          "title": "Sacred Way supply road",
+          "detail": "General **Philippe Pétain** kept lorries rolling nonstop up the **Sacred Way**, rotating fresh French divisions through ruined fortress sectors.",
+          "link": "Steady logistics saved Verdun from falling despite relentless German shelling."
+        },
+        {
+          "title": "Over 700,000 casualties",
+          "detail": "Ten brutal months caused over **700,000 combined casualties**, draining **German reserves** almost as severely as exhausted French defenders.",
+          "link": "Heavy losses led directly to Britain opening the Somme offensive."
+        }
+      ],
+      [
+        {
+          "title": "57,470 British Day One",
+          "detail": "On **1 July 1916**, heavily laden volunteers walked into rising machine guns. Britain suffered **57,470 casualties**, including 19,240 killed.",
+          "link": "Hometown Pals battalions suffered shattering grief across British industrial towns."
+        },
+        {
+          "title": "Creeping barrage used",
+          "detail": "Learning from July's disaster, gunners fired a **creeping barrage**, moving timed shells steadily ahead to pin **German defenders underground**.",
+          "link": "Improved artillery timing boosted survival when infantry crossed open fields."
+        },
+        {
+          "title": "Over 1m total losses",
+          "detail": "Ending in November snow for seven gained miles, **combined losses** passed one million, gutting **veteran German officers** permanently.",
+          "link": "Severe attrition drew pressure off Verdun despite huge Allied suffering."
+        }
+      ],
+      [
+        {
+          "title": "Passchendaele (Jul 1917)",
+          "detail": "Haig launched **Third Ypres** in **July 1917**, hoping to push through Belgium and seize coastal German submarine harbours.",
+          "link": "Ambitious goals collapsed rapidly under brutal autumn rains and craters."
+        },
+        {
+          "title": "Smashed drain pipes",
+          "detail": "Intense preliminary shelling shattered ancient **underground drain pipes** before heavy rain flooded flat **Flanders clay** into bottomless bogs.",
+          "link": "Pack horses, guns, and soldiers vanished easily off wooden duckboards."
+        },
+        {
+          "title": "500,000+ lost in mud",
+          "detail": "Canadian corps captured **Passchendaele ridge** in November 1917, gaining five ruined miles at over **500,000 combined casualties** overall.",
+          "link": "Exhausting attrition strained British and German fighting morale to limits."
+        }
+      ]
+    ],
+    "lesson_8": [
+      [
+        {
+          "title": "British naval blockade",
+          "detail": "From **August 1914**, Grand Fleet cruisers stopped neutral ships bound for Germany, seizing wheat, meat, fats, **rubber, and nitrates**.",
+          "link": "Choking sea imports slowly eroded German crops, uniforms, and endurance."
+        },
+        {
+          "title": "Battle of Jutland (1916)",
+          "detail": "On **31 May 1916**, Jellicoe met Scheer in the sole dreadnought clash. Britain lost **fourteen ships**; Germany lost eleven.",
+          "link": "Tactical scoreboard bragging hid Germany's failure to break British control."
+        },
+        {
+          "title": "Fleet trapped in port",
+          "detail": "Battered **German warships fled home** under darkness after Jutland and never risked sailing into another major **North Sea battle**.",
+          "link": "Unbroken blockade mastery steadily choked Germany until November 1918 surrender."
+        }
+      ],
+      [
+        {
+          "title": "Lusitania sunk (1915)",
+          "detail": "Submarine **U-20** torpedoed passenger liner **Lusitania** off Ireland in May 1915, killing 1,198 civilians including 128 neutral Americans.",
+          "link": "American fury forced Berlin temporarily to curb open liner attacks."
+        },
+        {
+          "title": "U-boat campaign (1917)",
+          "detail": "Unrestricted attacks resumed in **February 1917**, sinking **860,000 tons** in April alone and leaving Britain six weeks of grain.",
+          "link": "Desperate submarine warfare came close to starving Britain before rescue."
+        },
+        {
+          "title": "Escorted convoy system",
+          "detail": "From **May 1917**, Lloyd George backed **escorted merchant convoys**. Shipping losses plunged while carrying two million US troops safely.",
+          "link": "Defeating U-boats kept vital Allied food and reinforcements flowing constantly."
+        }
+      ],
+      [
+        {
+          "title": "Gallipoli (Apr 1915)",
+          "detail": "After March sea mines sank three battleships in the **Dardanelles**, troops landed at **Gallipoli** aiming to reopen Black Sea routes.",
+          "link": "Cutting Ottoman ties hoped to supply struggling Tsarist Russian armies."
+        },
+        {
+          "title": "Anzac Cove landings",
+          "detail": "On **25 April 1915**, Anzac troops stormed steep beaches beneath fierce fire rallied by Ottoman commander **Mustafa Kemal**.",
+          "link": "Pinned beneath cliffs, cramped trenches repeated stagnant Western Front deadlock."
+        },
+        {
+          "title": "250,000+ Allied losses",
+          "detail": "Stalled August landings at **Suvla Bay** brought heat and dysentery before quiet **January 1916 evacuation** ended 250,000 Allied casualties.",
+          "link": "Failure left Russia cut off while forging lasting national memory."
+        }
+      ]
+    ],
+    "lesson_9": [
+      [
+        {
+          "title": "Turnip Winter (1916–17)",
+          "detail": "Autumn **potato blight** and bitter frost forced hungry families through **1916–17** eating coarse cattle turnips boiled in thin soup.",
+          "link": "Mass crop failure exposed how severely blockade crippled German farming."
+        },
+        {
+          "title": "1,000-calorie rations",
+          "detail": "Army priority took meat and flour first, shrinking average urban rations near **1,000 calories**—below half what **factory labourers** needed.",
+          "link": "Severe daily hunger exhausted workers shifting heavy wartime steel shells."
+        },
+        {
+          "title": "Ersatz food substitutes",
+          "detail": "Empty shops stocked **ersatz substitutes**: sawdust blended into flour, **roasted acorns for coffee**, and stinging nettles woven into rough cloth.",
+          "link": "Fake rations deepened public anger beside flourishing rich black markets."
+        }
+      ],
+      [
+        {
+          "title": "Coal shortages (1916)",
+          "detail": "Conscripting skilled miners and seizing locomotives sparked fierce **coal shortages**, leaving apartments unheated and **schools closed** across freezing cities.",
+          "link": "Cold darkened winters drained morale beside relentless wartime food queues."
+        },
+        {
+          "title": "420,000–760,000 died",
+          "detail": "Malnutrition shattered defences against pneumonia, rickets, and tuberculosis, causing **420,000 to 760,000** excess civilian deaths, especially **children and elders**.",
+          "link": "Silent blockade fatalities matched brutal suffering along active trench fronts."
+        },
+        {
+          "title": "Spanish flu (1918)",
+          "detail": "During **summer 1918**, lethal **Spanish flu** swept crowded factories and trenches, turning simple coughs into fatal fevers within days.",
+          "link": "Weakened bodies died swiftly, straining hospitals past total breaking point."
+        }
+      ],
+      [
+        {
+          "title": "1 million struck (1918)",
+          "detail": "In **January 1918**, roughly **one million workers** struck across Berlin factories demanding bread, fair votes, and immediate peace.",
+          "link": "Stopping weapons production revealed wartime obedience was collapsing inside cities."
+        },
+        {
+          "title": "Reichstag sidelined",
+          "detail": "By **1917**, Generals **Hindenburg and Ludendorff** directed state policy directly, silencing elected Parliament and censoring honest battlefield news.",
+          "link": "Victory headlines clashed sharply against empty plates and bleak letters."
+        },
+        {
+          "title": "Trust in Kaiser gone",
+          "detail": "Seeing wealthy **war profiteers** buy meat while children starved destroyed loyalty to **Kaiser Wilhelm II** across exhausted working families.",
+          "link": "Lost royal authority primed Germany swiftly for November 1918 revolution."
+        }
+      ]
+    ],
+    "lesson_10": [
+      [
+        {
+          "title": "Tsar abdicated (1917)",
+          "detail": "Staggering losses at Tannenberg, frozen trains, and hunger sparked collapse; **Tsar Nicholas II** abdicated in **March 1917** amid army desertions.",
+          "link": "Keeping Russia fighting afterwards doomed its temporary government to failure."
+        },
+        {
+          "title": "Lenin's revolution (Nov)",
+          "detail": "In **November 1917**, **Vladimir Lenin** seized Petrograd promising 'Peace, Land, and Bread', immediately calling a ceasefire ending eastern war.",
+          "link": "Revolution ended fighting eastwards yet alarmed surviving western Allied powers."
+        },
+        {
+          "title": "Russian withdrawal",
+          "detail": "**Russian withdrawal** freed nearly **one million veteran troops** and heavy guns to race westwards toward France on trains.",
+          "link": "Escaping two-front war briefly tilted land strength back toward Berlin."
+        }
+      ],
+      [
+        {
+          "title": "Brest-Litovsk (Mar 1918)",
+          "detail": "Forced in **March 1918**, the punishing **Treaty of Brest-Litovsk** showed how harshly Germany treated any defeated European rival.",
+          "link": "Brutal terms convinced Allies never to accept negotiated German peace."
+        },
+        {
+          "title": "Lost third of people",
+          "detail": "Russia surrendered **Ukraine, Poland, Finland**, and Baltic lands, losing a **third of its population** and half its farmland.",
+          "link": "Massive gains briefly promised Germany grain, coal, and iron supplies."
+        },
+        {
+          "title": "50 divisions sent west",
+          "detail": "Over **fifty German divisions** boarded trains westwards, creating a brief **192 to 178** division edge before America landed fully.",
+          "link": "New numbers sparked one last desperate offensive gamble in spring."
+        }
+      ],
+      [
+        {
+          "title": "Zimmermann Telegram",
+          "detail": "British **Room 40** codebreakers decoded Germany's **Zimmermann Telegram**, urging Mexico to invade America for Texas, New Mexico, and Arizona.",
+          "link": "Combined with U-boat sinkings, secret plotting destroyed lasting American neutrality."
+        },
+        {
+          "title": "US entry (6 Apr 1917)",
+          "detail": "Congress declared war on **6 April 1917**, immediately unlocking **billions in Allied loans**, steel, oil, grain, and Atlantic destroyers.",
+          "link": "Financial rescue saved Britain when dollar reserves stood nearly empty."
+        },
+        {
+          "title": "2 million US soldiers",
+          "detail": "By summer 1918, **10,000 fresh doughboys** landed daily, hitting **two million by November**, lifted by Wilson's Fourteen Points ideal.",
+          "link": "Unmatched manpower crushed German civilian hope of winning long wars."
+        }
+      ]
+    ],
+    "lesson_11": [
+      [
+        {
+          "title": "Operation Michael (1918)",
+          "detail": "On **21 March 1918**, **Operation Michael** launched German stormtroopers creeping through morning fog behind short surprise artillery barrages.",
+          "link": "Bypassing strongpoints revived fast mobile warfare absent since late 1914."
+        },
+        {
+          "title": "40-mile breakthroughs",
+          "detail": "Shocked Allies fell back across old Somme ground as advances carved **forty-mile breakthroughs** and **giant guns shelled Paris** afar.",
+          "link": "Brief panic shook Allied capitals before German stamina gave way."
+        },
+        {
+          "title": "Overstretched bulges",
+          "detail": "Infantry marched past heavy artillery, water, and food wagons across **ruined farmland**, repeating 1914's exact **Schlieffen supply flaw**.",
+          "link": "Long curved bulges without reserves left exhausted divisions dangerously exposed."
+        }
+      ],
+      [
+        {
+          "title": "Depots looted by troops",
+          "detail": "Starving German troops stopped attacking to loot **captured Allied depots** stacked with wine, tinned meat, chocolate, and boots.",
+          "link": "Halt proved blockade hunger weakened both bodies and battlefield discipline."
+        },
+        {
+          "title": "Foch united command",
+          "detail": "French General **Ferdinand Foch** took unified command of British, French, and US forces, coordinating reserves quickly across **threatened sectors**.",
+          "link": "Single command ended slow rival planning during Germany's heaviest push."
+        },
+        {
+          "title": "Second Marne halted",
+          "detail": "In **July 1918**, well-fed American reinforcements joined Foch's armies to stop Germany's final push dead at the **Second Marne**.",
+          "link": "Halting the offensive swung lasting initiative straight onto Allied sides."
+        }
+      ],
+      [
+        {
+          "title": "Black Day (8 Aug 1918)",
+          "detail": "At **Amiens** on 8 August 1918, swift Allied strikes shattered German morale—branded **'Black Day'** by General Erich Ludendorff.",
+          "link": "Surprise teamwork broke defenders far faster than earlier trench crawls."
+        },
+        {
+          "title": "Combined-arms attacks",
+          "detail": "Allied commanders united faster tanks, low-flying aircraft, and **pinpoint artillery**, backed behind lines by tireless **Chinese Labour Corps** workers.",
+          "link": "Relentless advances pushed retreating Germans steadily east without pausing once."
+        },
+        {
+          "title": "Hindenburg Line breached",
+          "detail": "By **late September 1918**, Allied forces smashed concrete bunkers and flooded canals of the **Hindenburg Line**, taking record prisoners.",
+          "link": "With German borders nearing, Ludendorff advised seeking an immediate armistice."
+        }
+      ]
+    ],
+    "lesson_12": [
+      [
+        {
+          "title": "Bulgaria quit (Sep 1918)",
+          "detail": "Exhausted **Bulgaria** surrendered first in **late September 1918**, leaving Germany's southern Balkan flank wide open to advancing Allies.",
+          "link": "Domino defeats triggered immediate panic inside German high command offices."
+        },
+        {
+          "title": "Ottomans (30 Oct 1918)",
+          "detail": "Beaten across Palestine and Mesopotamia by British and Arab forces, the **Ottoman Empire** signed an armistice on **30 October 1918**.",
+          "link": "Losing Ottoman allies stripped Berlin of eastern strategic war partners."
+        },
+        {
+          "title": "Austria-Hungary (3 Nov)",
+          "detail": "Splintering into separate nations seeking independence, **Austria-Hungary quit** on **3 November 1918**, exposing Germany's southern Alpine border completely.",
+          "link": "Standalone Germany faced closing Allied armies with zero partners left."
+        }
+      ],
+      [
+        {
+          "title": "Kiel Mutiny (Nov 1918)",
+          "detail": "Refusing admirals' secret suicide battle against the Royal Navy, sailors at **Wilhelmshaven and Kiel** ignited the **Kiel Mutiny**.",
+          "link": "Naval defiance sparked armed councils seizing town halls nationwide fast."
+        },
+        {
+          "title": "Kaiser abdicated (9 Nov)",
+          "detail": "With Berlin paralysed by strikes and armies refusing orders, **Wilhelm II abdicated** on **9 November 1918**, fleeing into Dutch exile.",
+          "link": "Hohenzollern rule ended instantly amid widespread hunger and urban revolution."
+        },
+        {
+          "title": "Republic proclaimed",
+          "detail": "Social Democrat **Philipp Scheidemann** leaned from a **Reichstag window**, proclaiming Germany a new democratic republic before cheering crowds.",
+          "link": "Unprepared civilians inherited defeat, hunger, and thankless surrender duties."
+        }
+      ],
+      [
+        {
+          "title": "Armistice (11 Nov 1918)",
+          "detail": "Inside Marshal Foch's **Compiègne railway carriage**, delegates signed at 5 am; guns fell quiet on **11 November 1918**.",
+          "link": "Four brutal years ended with roughly ten million soldiers dead."
+        },
+        {
+          "title": "5,000 heavy guns given",
+          "detail": "Terms forced immediate evacuation plus surrendering **5,000 heavy guns**, aircraft, lorries, and submarines while **Britain's naval blockade** continued.",
+          "link": "Allied occupation west of the Rhine confirmed total military defeat."
+        },
+        {
+          "title": "Stab-in-the-back myth",
+          "detail": "Fighting ended on foreign soil, letting nationalists falsely spread the **stab-in-the-back myth** claiming civilians betrayed **undefeated German troops**.",
+          "link": "This dishonest story poisoned fragile post-war democratic politics inside Germany."
+        }
+      ]
+    ]
+  }
+}

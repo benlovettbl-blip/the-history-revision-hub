@@ -1,0 +1,1511 @@
+{
+  "schemaVersion": "v3-rapid-map-2pass",
+  "unitId": "igcse_edexcel_cold_war",
+  "unitTitle": "A world divided: superpower relations, 1943–72",
+  "boards": [
+    "Pearson Edexcel International GCSE History (4HI1/01) • Option 6"
+  ],
+  "designNotes": "Board-neutral Book-First v2 2-pass 1-Min Recaps (Facts -> Box-by-Box Verdict) covering all 12 lessons of A world divided: superpower relations, 1943–72 (KT 1.1 to KT 5.2). Pure British English, zero exam-board names, mark tariffs, or meta tags inside spoken or printed strings.",
+  "lessons": [
+    {
+      "id": "lesson_1",
+      "lessonId": "lesson_1",
+      "kt": "KT 1.1",
+      "title": "Ideology & the Tehran Conference (1943)",
+      "lens": "causation",
+      "lensLabel": "3 CAUSES + VERDICT",
+      "hookQuestion": "Why Was Wartime Unity Fragile by 1943?",
+      "hookSpoken": "Why was wartime unity already fragile by 1943?",
+      "nodes": [
+        {
+          "tag": "IDEOLOGICAL CLASH",
+          "headline": "Capitalism vs Communism",
+          "chips": [
+            "Capitalism & free votes",
+            "Stalin's communism",
+            "1939 Nazi-Soviet Pact"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, ideological differences split capitalism and free votes from Stalin's communism, while old mistrust lingered from Western intervention in 1918 and the 1939 Nazi-Soviet Pact.",
+          "judgementLine": "Deep mistrust predated the wartime alliance",
+          "judgementSpoken": "Most decisively, point one, opposing beliefs in capitalism and communism left both sides deeply suspicious.",
+          "boost": [
+            "Private firms & liberty",
+            "One-party state economy",
+            "1918 Civil War intervention"
+          ],
+          "boostDetails": [
+            {
+              "title": "Western Capitalism & Liberty",
+              "detail": "Britain and the United States defended capitalism, private firms, free speech, and multi-party elections. Citizens chose leaders openly through competitive national votes.",
+              "link": "These beliefs clashed sharply with Stalin's strict control inside Soviet borders."
+            },
+            {
+              "title": "Soviet One-Party Communism",
+              "detail": "Joseph Stalin ruled the USSR through one-party communist dictatorship and a state-run economy. Private property was abolished while secret police silenced rivals.",
+              "link": "Western leaders feared Moscow wanted to spread one-party communism across Europe."
+            },
+            {
+              "title": "1918 Intervention & 1939 Pact",
+              "detail": "Stalin remembered Western troops backing anti-communist White armies during the 1918 Russian Civil War. Britain resented Stalin's 1939 Nazi-Soviet Pact with Hitler.",
+              "link": "Bitter memories made genuine wartime trust almost impossible between the allies."
+            }
+          ]
+        },
+        {
+          "tag": "MARRIAGE OF CONVENIENCE",
+          "headline": "The Grand Alliance (1941)",
+          "chips": [
+            "Hitler invaded (1941)",
+            "Delayed Second Front",
+            "Heavy Soviet war losses"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, after Hitler invaded the USSR in June 1941, allies formed a coalition, yet Stalin feared a delayed Second Front left heavy Soviet war losses unchecked.",
+          "judgementLine": "Shared enemy hid deep strategic suspicions",
+          "judgementSpoken": "On point two, arguments over the delayed Second Front sharpened Stalin's fear of Western betrayal.",
+          "boost": [
+            "Pearl Harbor united USA",
+            "Lend-Lease aid shipments",
+            "Stalin feared bleeding dry"
+          ],
+          "boostDetails": [
+            {
+              "title": "Pearl Harbor Brings America In",
+              "detail": "Hitler invaded the USSR in June 1941, and Japan bombed Pearl Harbor that December. Shared survival forced Britain, America, and Moscow into alliance.",
+              "link": "Defeating Germany united rivals temporarily without curing their deep political distrust."
+            },
+            {
+              "title": "Lend-Lease Wartime Aid",
+              "detail": "American factories shipped trucks, fuel, and food to Soviet armies through Lend-Lease convoys. Still, Stalin complained supplies never replaced an invasion of France.",
+              "link": "Material aid helped fight Hitler yet failed to calm Soviet security anxieties."
+            },
+            {
+              "title": "Second Front Suspicions",
+              "detail": "Red Army soldiers faced most German divisions from 1941 to 1944. Stalin suspected Churchill and Roosevelt delayed invading France to weaken the USSR.",
+              "link": "Delayed relief convinced Stalin that Moscow could rely only on itself."
+            }
+          ]
+        },
+        {
+          "tag": "NOVEMBER 1943",
+          "headline": "Tehran Conference Deals",
+          "chips": [
+            "France Second Front",
+            "Soviet war on Japan",
+            "Poland border shifts"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, at the Tehran Conference, leaders agreed a France Second Front by May 1944, Soviet war on Japan, and Poland border shifts favouring Moscow.",
+          "judgementLine": "Bought unity by trading eastern land away",
+          "judgementSpoken": "On point three, Tehran trades secured wartime teamwork while handing Stalin eastern Polish territory.",
+          "boost": [
+            "Roosevelt overruled Balkans",
+            "Backed new United Nations",
+            "USSR kept eastern Poland"
+          ],
+          "boostDetails": [
+            {
+              "title": "Roosevelt Overruled Churchill",
+              "detail": "At Tehran in November 1943, Churchill proposed invading through the Balkans to check Soviet growth. Roosevelt sided with Stalin, pledging a France landing instead.",
+              "link": "Backing Stalin pleased Moscow but left Churchill worried about Eastern Europe's future."
+            },
+            {
+              "title": "Backing the United Nations",
+              "detail": "In exchange for Western promises, Stalin promised to join the fight against Japan after Germany surrendered. He also agreed to Roosevelt's United Nations plan.",
+              "link": "Early cooperation gave hope that major powers could settle postwar disputes calmly."
+            },
+            {
+              "title": "Poland's Borders Moved West",
+              "detail": "Western leaders accepted that the USSR would keep eastern Poland, seized in 1939. Poland would receive German territory further west as compensation.",
+              "link": "Redrawing borders quietly signalled growing Soviet power inside postwar Eastern Europe."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 0,
+        "headline": "Opposing Ideologies Split Allies First",
+        "sub": "Tehran made deals — clashing beliefs bred distrust",
+        "introSpoken": "Verdict: Opposing ideologies split allies first. Let's weigh all three.",
+        "counter": "Stalin's anger over the delayed Second Front sharpened distrust far more immediately than abstract ideas during 1943."
+      }
+    },
+    {
+      "id": "lesson_2",
+      "lessonId": "lesson_2",
+      "kt": "KT 1.2",
+      "title": "Yalta, Potsdam & Rival Aims of Truman and Stalin (1945)",
+      "lens": "causation",
+      "lensLabel": "3 CAUSES + VERDICT",
+      "hookQuestion": "Why Did Potsdam Shatter the Alliance?",
+      "hookSpoken": "Why did the Potsdam Conference shatter the Grand Alliance?",
+      "nodes": [
+        {
+          "tag": "FEBRUARY 1945",
+          "headline": "Yalta Conference Peak",
+          "chips": [
+            "4 German zones agreed",
+            "Free elections pledged",
+            "Poland row divided Big 3"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, at the Yalta Conference, four German zones were agreed and free elections pledged, yet a bitter Poland row divided the Big Three leaders.",
+          "judgementLine": "Early compromises masked clash over Poland",
+          "judgementSpoken": "On point one, Yalta agreements hid serious disagreements over who should govern postwar Poland.",
+          "boost": [
+            "$20bn reparations figure",
+            "United Nations confirmed",
+            "Red Army held Poland"
+          ],
+          "boostDetails": [
+            {
+              "title": "20 Billion Dollar Reparations",
+              "detail": "At Yalta in February 1945, the Big Three discussed 20 billion dollars in reparations, half promised to rebuild devastated Soviet cities.",
+              "link": "Later quarrels over reparations crippled cooperation between Washington and Moscow."
+            },
+            {
+              "title": "Declaration on Liberated Europe",
+              "detail": "Stalin signed the Declaration on Liberated Europe promising free democratic elections across freed nations. Leaders also confirmed plans for the United Nations.",
+              "link": "Vague wording let Stalin and Western leaders interpret 'free elections' very differently."
+            },
+            {
+              "title": "Red Army Leverage in Poland",
+              "detail": "Soviet troops already occupied Poland, giving Stalin strong control on the ground. He backed pro-Soviet Lublin Poles while Churchill supported London exiles.",
+              "link": "Physical occupation made Stalin far harder to stop at later peace talks."
+            }
+          ]
+        },
+        {
+          "tag": "JULY 1945",
+          "headline": "New Leaders & Rival Aims",
+          "chips": [
+            "Truman replaced FDR",
+            "Attlee beat Churchill",
+            "Reparations clashed"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, at Potsdam conferences, blunt Truman replaced Franklin Roosevelt, FDR, while Attlee beat Churchill and rival aims clashed sharply over postwar German reparations.",
+          "judgementLine": "Harsher leaders had zero common enemy left",
+          "judgementSpoken": "On point two, Truman's blunt style and Germany's defeat ended patience for awkward compromises.",
+          "boost": [
+            "Germany surrendered May 1945",
+            "27m Soviet war dead",
+            "Own-zone reparations deal"
+          ],
+          "boostDetails": [
+            {
+              "title": "Hitler Defeated in May 1945",
+              "detail": "Germany surrendered on 8 May 1945, removing the shared Nazi threat that held allies together. Mutual suspicion quickly replaced urgent wartime teamwork.",
+              "link": "Without Hitler to fight, opposing postwar plans moved straight to the centre."
+            },
+            {
+              "title": "Stalin's 27 Million Dead",
+              "detail": "Having lost 27 million citizens, Stalin demanded harsh reparations and a friendly buffer zone across Eastern Europe to prevent another German invasion.",
+              "link": "Fear of future attack drove Stalin to demand strict control over neighbours."
+            },
+            {
+              "title": "Truman Blocked German Ruin",
+              "detail": "Remembering how harsh 1919 terms helped Hitler rise, Truman refused heavy reparations from western Germany. Each ally took payments from its own zone.",
+              "link": "Separate economic rules pushed Germany steadily toward permanent East-West division."
+            }
+          ]
+        },
+        {
+          "tag": "AUGUST 1945",
+          "headline": "Atomic Diplomacy & Fear",
+          "chips": [
+            "Trinity test (Jul 1945)",
+            "Hiroshima & Nagasaki",
+            "Soviet bomb race began"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, after the July 1945 Trinity test, Truman bombed Hiroshima and Nagasaki, sparking deep mistrust as Stalin ordered the Soviet bomb race immediately.",
+          "judgementLine": "Nuclear secrecy turned allies into rivals",
+          "judgementSpoken": "Most decisively, point three, America's atomic secrecy convinced Stalin he faced nuclear blackmail.",
+          "boost": [
+            "Spies knew of Manhattan",
+            "200,000 killed in Japan",
+            "USSR bomb tested (1949)"
+          ],
+          "boostDetails": [
+            {
+              "title": "Soviet Spies Inside Manhattan",
+              "detail": "On 24 July 1945, Truman casually mentioned a destructive new weapon to Stalin. Soviet spies inside the Manhattan Project had already warned Moscow.",
+              "link": "Hiding the bomb's power destroyed any lingering personal trust between the leaders."
+            },
+            {
+              "title": "Hiroshima & Nagasaki Blasts",
+              "detail": "Atomic bombs hit Hiroshima on 6 August and Nagasaki on 9 August 1945, killing over 200,000 civilians and ending Japan's war quickly.",
+              "link": "Victory without Soviet armies let America ignore Stalin's influence in postwar Asia."
+            },
+            {
+              "title": "The 1949 Soviet Atomic Bomb",
+              "detail": "Fearing American nuclear blackmail in Europe, Stalin tightened Eastern European control. He ordered Soviet scientists to test their own atomic bomb by 1949.",
+              "link": "Atomic secrecy launched a dangerous nuclear rivalry that shaped the Cold War."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 2,
+        "headline": "Atomic Secrecy Destroyed Last Trust",
+        "sub": "Poland & Truman split talks — bombs sparked fear",
+        "introSpoken": "Verdict: Atomic secrecy destroyed last trust. Let's weigh all three.",
+        "counter": "Even without atomic bombs, Truman and Stalin had already deadlocked over Poland and reparations after Nazi Germany surrendered."
+      }
+    },
+    {
+      "id": "lesson_3",
+      "lessonId": "lesson_3",
+      "kt": "KT 2.1",
+      "title": "Soviet Satellite States, Iron Curtain Speech & Cominform (1945–49)",
+      "lens": "consequence",
+      "lensLabel": "3 DEVELOPMENTS + VERDICT",
+      "hookQuestion": "How Did Stalin Lock Down Eastern Europe?",
+      "hookSpoken": "How did Stalin lock down Eastern Europe between 1945 and 1949?",
+      "nodes": [
+        {
+          "tag": "MARCH 1946",
+          "headline": "Iron Curtain Speech",
+          "chips": [
+            "Fulton speech (Mar 1946)",
+            "Stettin to Trieste line",
+            "Stalin lashed back"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Churchill's March 1946 Fulton Iron Curtain speech warned of police rule from Stettin to Trieste, and Stalin lashed back, comparing Churchill to Hitler.",
+          "judgementLine": "Named Europe's divide openly before the world",
+          "judgementSpoken": "On point one, Churchill's Iron Curtain speech ended polite wartime language across Europe.",
+          "boost": [
+            "Truman sat on stage",
+            "40,000 heard the warning",
+            "Compared to Hitler"
+          ],
+          "boostDetails": [
+            {
+              "title": "Truman Backed Churchill Quietly",
+              "detail": "On 5 March 1946, former leader Winston Churchill spoke in Fulton, Missouri, with President Truman seated behind him lending quiet official approval.",
+              "link": "Truman's presence warned Moscow that America now shared Britain's alarm openly."
+            },
+            {
+              "title": "Global Radio Audience Heard Warning",
+              "detail": "Forty thousand listeners heard Churchill warn of an iron curtain cutting capitals like Warsaw, Prague, and Budapest from freedom.",
+              "link": "The phrase gave ordinary Western voters a sharp picture of Europe's split."
+            },
+            {
+              "title": "Stalin's Angry Reply",
+              "detail": "Within days, Stalin angrily compared Churchill to Hitler and accused Western powers of plotting war against the USSR inside Eastern Europe.",
+              "link": "Hostile speeches hardened attitudes on both sides before major treaties collapsed."
+            }
+          ]
+        },
+        {
+          "tag": "1945–1948",
+          "headline": "Soviet Satellite States",
+          "chips": [
+            "Salami tactics spread",
+            "1947 rigged Poland vote",
+            "Czech coup (Feb 1948)"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, Soviet satellite states used salami tactics, backed by a rigged 1947 Poland vote and the February 1948 Czech coup, sealing Stalin's buffer zone.",
+          "judgementLine": "Turned freed neighbours into one-party states",
+          "judgementSpoken": "Most decisively, point two, salami tactics and the Czech coup built obedient one-party regimes.",
+          "boost": [
+            "Rákosi coined phrase",
+            "Jan Masaryk died (1948)",
+            "7 loyal satellite states"
+          ],
+          "boostDetails": [
+            {
+              "title": "Mátyás Rákosi's Salami Tactics",
+              "detail": "Communists joined coalition cabinets, seized police and radio, then removed rival parties slice by slice across Romania, Bulgaria, Hungary, and Poland.",
+              "link": "Gradual takeovers looked legal locally while crushing democratic opposition behind the scenes."
+            },
+            {
+              "title": "Death of Jan Masaryk (1948)",
+              "detail": "In February 1948, communist militias seized Prague offices under Klement Gottwald. Democratic minister Jan Masaryk fell to his death weeks later.",
+              "link": "Czechoslovakia's fall shocked the West because democracy had genuinely thrived there."
+            },
+            {
+              "title": "Seven-State Buffer Belt",
+              "detail": "By 1948, East Germany, Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and Albania formed a defensive belt shielding Russia's western border from invasion.",
+              "link": "Stalin gained security, yet Western capitals saw ruthless empire-building trampling Yalta."
+            }
+          ]
+        },
+        {
+          "tag": "1947–1949",
+          "headline": "Cominform & Tito's Split",
+          "chips": [
+            "Cominform (Sep 1947)",
+            "Tito expelled (Jun 1948)",
+            "Eastern bloc purges"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, Moscow founded Cominform in September 1947 to control parties, expelled Yugoslavia's Tito in June 1948, and launched bloody Eastern bloc purges against rebels.",
+          "judgementLine": "Enforced Kremlin obedience across satellites",
+          "judgementSpoken": "On point three, Cominform and purges stopped other satellite leaders copying Tito's defiance.",
+          "boost": [
+            "Coordinated strikes abroad",
+            "Partisans freed Yugoslavia",
+            "Independent Tito survived"
+          ],
+          "boostDetails": [
+            {
+              "title": "Cominform Controlled Allied Parties",
+              "detail": "Launched in September 1947, Cominform united European communist parties under Moscow's direction and encouraged French and Italian strikes against American aid.",
+              "link": "Stalin replaced loose cooperation with tight political discipline across every satellite state."
+            },
+            {
+              "title": "Why Tito Defied Stalin",
+              "detail": "Marshal Josip Broz Tito's Partisans liberated Yugoslavia from Nazi rule without Red Army rescue. Tito refused Soviet orders over Yugoslav trade.",
+              "link": "Local strength gave Tito freedom that Moscow-installed leaders elsewhere never possessed."
+            },
+            {
+              "title": "Tito Survived Without Moscow",
+              "detail": "After Stalin expelled Yugoslavia in June 1948, Tito traded with the West and ran independent communism. Stalin purged rival leaders elsewhere.",
+              "link": "Fearing 'new Titos', Moscow tightened secret police terror across every neighbour."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY IMPACT",
+        "winningNodeIndex": 1,
+        "headline": "Satellite Takeovers Built the Bloc",
+        "sub": "Churchill warned — coups sealed Soviet borders",
+        "introSpoken": "Verdict: Satellite takeovers built the bloc. Let's weigh all three.",
+        "counter": "Cominform and the 1948 purge of suspected Titos mattered more because they enforced permanent Kremlin obedience inside every satellite."
+      }
+    },
+    {
+      "id": "lesson_4",
+      "lessonId": "lesson_4",
+      "kt": "KT 2.2",
+      "title": "The Truman Doctrine & Marshall Plan (1947–48)",
+      "lens": "causation",
+      "lensLabel": "3 FACTORS + VERDICT",
+      "hookQuestion": "Why Did Containment Divide Europe?",
+      "hookSpoken": "Why did American containment divide Europe by 1949?",
+      "nodes": [
+        {
+          "tag": "MARCH 1947",
+          "headline": "Truman Doctrine & Aid",
+          "chips": [
+            "Kennan Long Telegram",
+            "$400m Greece & Turkey",
+            "Containment pledged"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Kennan's Long Telegram hardened policy before Truman sent 400 million dollars to Greece and Turkey, making containment America's pledge against communist growth.",
+          "judgementLine": "Ended US isolationism for global anti-communism",
+          "judgementSpoken": "Most decisively, point one, the Truman Doctrine committed America to stopping communism worldwide.",
+          "boost": [
+            "Novikov sent rival cable",
+            "Britain ran out of funds",
+            "Greek rebels lost (1949)"
+          ],
+          "boostDetails": [
+            {
+              "title": "Kennan & Novikov Telegrams",
+              "detail": "In February 1946, George Kennan's Long Telegram urged firm resistance to Soviet growth. Nikolai Novikov's reply accused America of chasing global domination.",
+              "link": "Both diplomatic cables convinced leaders that peaceful compromise had already failed."
+            },
+            {
+              "title": "Britain Pulled Out of Greece",
+              "detail": "Battered by war debt and harsh 1947 blizzards, Britain stopped funding troops fighting Greek communist rebels and withdrew protection from Turkey.",
+              "link": "British weakness pulled the United States straight into European security duties."
+            },
+            {
+              "title": "Defeating Greek Rebels by 1949",
+              "detail": "Congress approved 400 million dollars in military and economic aid on 12 March 1947. Royalist forces defeated Greek communist guerrillas by 1949.",
+              "link": "Early success proved Washington would back non-communist governments with real power."
+            }
+          ]
+        },
+        {
+          "tag": "JUNE 1947",
+          "headline": "Marshall Plan Recovery",
+          "chips": [
+            "$13.3bn Marshall Aid",
+            "16 Western economies",
+            "Stopped communist votes"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, the Marshall Plan sent 13.3 billion dollars in aid across 16 Western economies, reviving factories so prosperity stopped communist votes rising rapidly.",
+          "judgementLine": "Rebuilt Western wealth and starved red appeal",
+          "judgementSpoken": "On point two, Marshall Plan dollars restored prosperity and undercut Western communist parties.",
+          "boost": [
+            "Tractors, fuel & food",
+            "France & Italy boomed",
+            "American trade customers"
+          ],
+          "boostDetails": [
+            {
+              "title": "Tractors, Machinery & Food",
+              "detail": "In June 1947, Secretary of State George Marshall offered grants for coal, tractors, machinery, and food to prevent starvation sparking unrest.",
+              "link": "Practical aid rebuilt daily living standards faster than speeches or warnings."
+            },
+            {
+              "title": "French & Italian Communism Eased",
+              "detail": "Before Marshall Aid, unemployed workers in France and Italy heavily backed communist parties. Rising wages and refilled shops sharply reduced red votes.",
+              "link": "Economic recovery secured Western democracy without sending American troops into cities."
+            },
+            {
+              "title": "American Trade Benefits",
+              "detail": "Marshall funds were often spent buying American tools and farm produce. Wealthier European partners created dependable customers for booming US factories.",
+              "link": "Self-interest and European recovery reinforced each other inside a Western economic zone."
+            }
+          ]
+        },
+        {
+          "tag": "1947–1949",
+          "headline": "Stalin's Rival Blocs",
+          "chips": [
+            "'Dollar imperialism' ban",
+            "Cominform & Comecon",
+            "East-West trade split"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, Stalin condemned Marshall Aid as dollar imperialism, imposing a ban before launching Cominform and Comecon in 1949, creating an East-West trade split.",
+          "judgementLine": "Created two separate rival economic camps",
+          "judgementSpoken": "On point three, Stalin's Comecon bloc turned Europe into two sealed trading systems.",
+          "boost": [
+            "Czechs forced to withdraw",
+            "Comecon launched (Jan 1949)",
+            "Booming West magnet"
+          ],
+          "boostDetails": [
+            {
+              "title": "Poland & Czechoslovakia Blocked",
+              "detail": "Stalin feared American auditors checking Soviet budgets and tempting eastern allies. He ordered Poland and Czechoslovakia to withdraw Marshall Aid applications immediately.",
+              "link": "Forcing satellites to refuse aid proved Moscow put control above recovery."
+            },
+            {
+              "title": "Comecon Trading Bloc (1949)",
+              "detail": "In January 1949, Stalin answered with Comecon, uniting satellite economies under Moscow's control. Members traded mostly with the USSR on Soviet terms.",
+              "link": "Comecon sealed an economic wall beside Europe's emerging political iron curtain."
+            },
+            {
+              "title": "German Contrast Sharpened",
+              "detail": "By spring 1948, Marshall dollars refilled western German shops while eastern Germany faced rationing and dismantled factories. Tension converged sharply on Berlin.",
+              "link": "Uneven recovery made prosperous West Berlin a painful challenge for Stalin."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 0,
+        "headline": "Truman Doctrine Changed US Policy",
+        "sub": "Aid rebuilt West — Doctrine drew global line",
+        "introSpoken": "Verdict: Truman Doctrine changed US policy. Let's weigh all three.",
+        "counter": "Marshall Aid mattered more practically because 13.3 billion dollars rebuilt prosperous Western economies and triggered Comecon's rival bloc."
+      }
+    },
+    {
+      "id": "lesson_5",
+      "lessonId": "lesson_5",
+      "kt": "KT 2.3",
+      "title": "The Berlin Blockade, Airlift & Formation of NATO (1948–49)",
+      "lens": "consequence",
+      "lensLabel": "3 IMPACTS + VERDICT",
+      "hookQuestion": "What Did the Berlin Blockade Change?",
+      "hookSpoken": "What did the Berlin Blockade change across Europe by 1949?",
+      "nodes": [
+        {
+          "tag": "JUNE 1948",
+          "headline": "Currency & Blockade",
+          "chips": [
+            "Bizonia & Deutschmark",
+            "Roads & power cut",
+            "2m Berliners trapped"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Allies formed Bizonia and launched the Deutschmark, so Stalin cut Berlin roads and power on 24 June 1948, leaving 2 million Berliners trapped.",
+          "judgementLine": "Tested Western resolve without firing shots",
+          "judgementSpoken": "On point one, Stalin's blockade risked starvation to push Western forces out of Berlin.",
+          "boost": [
+            "Trizonia merged three zones",
+            "324-day city siege",
+            "Three 20-mile corridors"
+          ],
+          "boostDetails": [
+            {
+              "title": "From Bizonia to Trizonia",
+              "detail": "Britain and America joined zones as Bizonia before France added hers to form Trizonia. On 20 June 1948, the strong Deutschmark launched.",
+              "link": "Building a stable western economy frightened Stalin into hitting vulnerable West Berlin."
+            },
+            {
+              "title": "All Land Links Sealed (1948)",
+              "detail": "Four days later, Soviet troops blocked every canal, road, and rail route into West Berlin and cut electricity across the western sectors.",
+              "link": "Stalin gambled cold and hunger would force Allied troops out peacefully."
+            },
+            {
+              "title": "Agreed 1945 Air Corridors",
+              "detail": "Written 1945 agreements guaranteed Western planes three twenty-mile air corridors. Shooting down unarmed cargo crews risked immediate war and global outrage.",
+              "link": "Those legal air lanes let Truman answer force without starting battles."
+            }
+          ]
+        },
+        {
+          "tag": "1948–1949",
+          "headline": "Allied Berlin Airlift",
+          "chips": [
+            "277,000 supply flights",
+            "2.3m tons delivered",
+            "Stalin lifted siege"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, the Berlin Airlift flew 277,000 supply flights and delivered 2.3 million tons of coal and food, until Stalin lifted the siege in 1949.",
+          "judgementLine": "Won propaganda victory without starting war",
+          "judgementSpoken": "On point two, the Airlift defied Stalin peacefully and turned West Berlin into freedom's symbol.",
+          "boost": [
+            "Plane landed every 45s",
+            "B-29 bombers in Britain",
+            "Candy bomber Halvorsen"
+          ],
+          "boostDetails": [
+            {
+              "title": "Landing Every Forty-Five Seconds",
+              "detail": "American and British crews flew day and night into Tempelhof and Gatow airfields. At peak speed, cargo planes touched down every forty-five seconds.",
+              "link": "Unbroken flights kept West Berlin warm and fed through freezing winter months."
+            },
+            {
+              "title": "Nuclear B-29 Bombers Moved",
+              "detail": "In July 1948, President Truman stationed nuclear-capable B-29 bombers inside Britain. Stalin refused to shoot cargo aircraft down and spark war.",
+              "link": "Quiet military deterrence backed peaceful cargo deliveries throughout the tense standoff."
+            },
+            {
+              "title": "Chocolate Parachutes Won Hearts",
+              "detail": "Pilot Gail Halvorsen dropped sweets on tiny handkerchief parachutes to cheering children. West Berliners rejected Soviet rations before Stalin reopened roads in May 1949.",
+              "link": "Human kindness turned a crisis into lasting humiliation for Soviet policy."
+            }
+          ]
+        },
+        {
+          "tag": "APRIL–OCT 1949",
+          "headline": "Two Germanys & NATO",
+          "chips": [
+            "NATO formed (Apr 1949)",
+            "FRG & GDR split (1949)",
+            "Soviet A-bomb (Aug 1949)"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, NATO formed in April 1949, Germany split permanently into FRG and GDR states, and August's Soviet atomic bomb ended America's nuclear monopoly.",
+          "judgementLine": "Locked Europe into armed opposing alliances",
+          "judgementSpoken": "Most decisively, point three, NATO and two Germanys hardened Europe's split into military blocs.",
+          "boost": [
+            "12 NATO founding nations",
+            "Adenauer vs Ulbricht",
+            "Ended US nuclear monopoly"
+          ],
+          "boostDetails": [
+            {
+              "title": "Twelve NATO Founding Members",
+              "detail": "On 4 April 1949, twelve nations including the USA, Canada, Britain, and France signed the North Atlantic Treaty pledging collective military defence.",
+              "link": "America abandoned peacetime isolationism forever, anchoring troops permanently inside Western Europe."
+            },
+            {
+              "title": "Adenauer's FRG & Ulbricht's GDR",
+              "detail": "In May 1949, Western zones formed the democratic FRG under Konrad Adenauer. Moscow answered in October with Walter Ulbricht's communist GDR.",
+              "link": "Temporary 1945 occupation lines hardened into two hostile rival German nations."
+            },
+            {
+              "title": "End of US Nuclear Monopoly",
+              "detail": "In August 1949, the USSR detonated its first atomic bomb, shocking Washington and ending four years of unchallenged American nuclear power.",
+              "link": "Armed alliances plus rival nuclear bombs pushed the Cold War worldwide."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY IMPACT",
+        "winningNodeIndex": 2,
+        "headline": "NATO & Division Sealed Cold War",
+        "sub": "Airlift saved Berlin — 1949 froze Europe",
+        "introSpoken": "Verdict: NATO and division sealed Cold War. Let's weigh all three.",
+        "counter": "The Allied Airlift was the sharper turning point because defeating Stalin's siege convinced Western leaders to create NATO and West Germany."
+      }
+    },
+    {
+      "id": "lesson_6",
+      "lessonId": "lesson_6",
+      "kt": "KT 3.1",
+      "title": "The Nuclear Arms Race, Khrushchev & Peaceful Coexistence",
+      "lens": "importance",
+      "lensLabel": "3 SHIFTS + VERDICT",
+      "hookQuestion": "How Real Was 1950s Peaceful Coexistence?",
+      "hookSpoken": "How real was peaceful coexistence during the 1950s?",
+      "nodes": [
+        {
+          "tag": "ARMS & SPACE RACE",
+          "headline": "H-Bombs, ICBMs & MAD",
+          "chips": [
+            "H-bombs (1952 & 1953)",
+            "ICBMs & MAD balance",
+            "Sputnik & Gagarin"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, the nuclear arms race brought H-bombs in 1952 and 1953, ICBMs creating a MAD balance, plus space rivals Sputnik and Yuri Gagarin.",
+          "judgementLine": "Fast missiles made war unthinkable yet costly",
+          "judgementSpoken": "Most decisively, point one, hydrogen bombs and missiles kept competition deadly despite peace talk.",
+          "boost": [
+            "Castle Bravo (15 megatons)",
+            "Polaris nuclear submarines",
+            "Apollo 11 Moon (1969)"
+          ],
+          "boostDetails": [
+            {
+              "title": "Castle Bravo Fallout (1954)",
+              "detail": "America tested its first H-bomb in 1952 and the USSR followed in 1953. March 1954's Castle Bravo blast spread fallout across Pacific islands.",
+              "link": "Hydrogen blasts multiplied destructive power far beyond Hiroshima's atomic weapon."
+            },
+            {
+              "title": "Minuteman Silos & Polaris Subs",
+              "detail": "After 1957's first Soviet ICBM cut warning times to thirty minutes, America built Minuteman silos and Polaris submarines enforcing mutually assured destruction.",
+              "link": "Neither power dared strike first because retaliation promised total mutual ruin."
+            },
+            {
+              "title": "Sputnik to Apollo 11",
+              "detail": "Sergei Korolev launched Sputnik in October 1957 and Yuri Gagarin in April 1961. Kennedy pledged Apollo 11, landing Neil Armstrong in July 1969.",
+              "link": "Rocket breakthroughs doubled as thrilling prestige contests and frightening weapon tests."
+            }
+          ]
+        },
+        {
+          "tag": "1953–1955",
+          "headline": "Khrushchev & Summit Talk",
+          "chips": [
+            "Stalin died (Mar 1953)",
+            "Peaceful coexistence",
+            "Geneva Summit (1955)"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, after Stalin died in March 1953, Khrushchev championed peaceful coexistence, agreeing Austrian neutrality and meeting Eisenhower warmly at the 1955 Geneva Summit.",
+          "judgementLine": "Softened tone while rivalry continued quietly",
+          "judgementSpoken": "On point two, Khrushchev's peaceful coexistence lowered tension at summits without ending rivalry.",
+          "boost": [
+            "Austrian State Treaty",
+            "Eisenhower's New Look",
+            "Massive Retaliation threat"
+          ],
+          "boostDetails": [
+            {
+              "title": "Austrian State Treaty (1955)",
+              "detail": "Following Stalin's death, Moscow signed the 1955 Austrian State Treaty. Occupying armies pulled out, leaving Austria a unified neutral democracy.",
+              "link": "Peaceful withdrawal briefly hinted that Cold War borders might soften."
+            },
+            {
+              "title": "Geneva Big Four Talks (1955)",
+              "detail": "At the July 1955 Geneva Summit, Eisenhower and Khrushchev met in the first leader talks since Potsdam, smiling calmly for global cameras.",
+              "link": "Warm words eased public panic even though leaders settled zero German disputes."
+            },
+            {
+              "title": "Eisenhower's Massive Retaliation",
+              "detail": "Secretary John Foster Dulles backed Eisenhower's New Look strategy, threatening Massive Retaliation with nuclear weapons to save money on large armies.",
+              "link": "Relying on nuclear threats kept suspicion sharp beneath friendly summit photos."
+            }
+          ]
+        },
+        {
+          "tag": "1955–1956",
+          "headline": "Limits of the Thaw",
+          "chips": [
+            "FRG joined NATO (1955)",
+            "Arms bills drained cash",
+            "Secret Speech (Feb 1956)"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, West Germany's FRG joined NATO in 1955, massive arms bills drained consumer cash, and Khrushchev's February 1956 Secret Speech sparked Eastern unrest.",
+          "judgementLine": "Reforms stopped sharply at bloc borders",
+          "judgementSpoken": "On point three, massive spending and NATO expansion exposed peaceful coexistence as fragile.",
+          "boost": [
+            "Warsaw Pact response",
+            "Empty shops & housing cuts",
+            "De-Stalinisation hopes"
+          ],
+          "boostDetails": [
+            {
+              "title": "FRG Rearmed Inside NATO",
+              "detail": "Western allies admitted a rearmed West Germany into NATO on 6 May 1955. Moscow answered nine days later with the Warsaw Pact.",
+              "link": "Memories of 27 million war dead alarmed Russia and hardened opposing alliances."
+            },
+            {
+              "title": "Billions Drained Home Budgets",
+              "detail": "Both superpowers poured tens of billions into missiles, spy planes, and submarines, starving schools, housing, and everyday consumer goods inside both countries.",
+              "link": "Rising costs proved peace talk never halted expensive military preparation."
+            },
+            {
+              "title": "Denouncing Stalin (1956)",
+              "detail": "Khrushchev's February 1956 Secret Speech condemned Stalin's terror, promising de-Stalinisation. Reformers across Poland and Hungary mistakenly expected genuine freedom next.",
+              "link": "Raised hopes quickly collided with Moscow's firm control inside Eastern Europe."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • BIGGEST SHIFT",
+        "winningNodeIndex": 0,
+        "headline": "Arms Race Outweighed Peace Talk",
+        "sub": "Geneva smiled — H-bombs drove real fear",
+        "introSpoken": "Verdict: Arms race outweighed peace talk. Let's weigh all three.",
+        "counter": "Khrushchev's peaceful coexistence still delivered real change by signing Austria's neutrality treaty and reopening face-to-face leader talks at Geneva."
+      }
+    },
+    {
+      "id": "lesson_7",
+      "lessonId": "lesson_7",
+      "kt": "KT 3.2",
+      "title": "The Warsaw Pact & Hungarian Uprising (1955–56)",
+      "lens": "causation",
+      "lensLabel": "3 CAUSES + VERDICT",
+      "hookQuestion": "Why Did Moscow Crush Hungary in 1956?",
+      "hookSpoken": "Why did Moscow crush the Hungarian Uprising in 1956?",
+      "nodes": [
+        {
+          "tag": "1955–OCT 1956",
+          "headline": "Pact Control & Revolt",
+          "chips": [
+            "Warsaw Pact (May 1955)",
+            "Rákosi & ÁVH terror",
+            "Secret Speech & march"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Moscow's May 1955 Warsaw Pact stationed troops, while Rákosi's ÁVH terror, the Secret Speech, and a student march sparked the Hungarian Uprising.",
+          "judgementLine": "Harsh rule exploded once Stalin was criticised",
+          "judgementSpoken": "On point one, years of secret police terror ignited public anger once Moscow criticised Stalin.",
+          "boost": [
+            "8 communist member states",
+            "Cardinal Mindszenty jailed",
+            "Stalin statue pulled down"
+          ],
+          "boostDetails": [
+            {
+              "title": "Eight-State Warsaw Pact (1955)",
+              "detail": "Signed on 14 May 1955 by eight communist states excluding Yugoslavia, the Warsaw Pact kept Soviet troops legally stationed inside satellite borders.",
+              "link": "Moscow gained formal military authority to police allies against internal unrest."
+            },
+            {
+              "title": "Rákosi's Brutal Police State",
+              "detail": "Boss Mátyás Rákosi's ÁVH jailed over 380,000 citizens and imprisoned Cardinal Mindszenty. Meanwhile, Comecon exported Hungarian coal east for poor return.",
+              "link": "Poverty and late-night arrests built explosive hatred against Stalinist leadership."
+            },
+            {
+              "title": "23 October Budapest Revolt",
+              "detail": "Encouraged by Khrushchev's Secret Speech, students marched in Budapest on 23 October 1956, demanding free votes and sawing down Stalin's bronze statue.",
+              "link": "Peaceful marches quickly spread across factories, challenging Moscow's tight bloc rule."
+            }
+          ]
+        },
+        {
+          "tag": "1 NOV 1956",
+          "headline": "Nagy Crossed Moscow's Line",
+          "chips": [
+            "Nagy ended one-party",
+            "Left Warsaw Pact (1956)",
+            "Sought UN neutrality"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, reformer Imre Nagy ended one-party rule, left the Warsaw Pact in 1956, and sought United Nations neutrality, crossing Moscow's security limit.",
+          "judgementLine": "Threatened to break Moscow's defensive shield",
+          "judgementSpoken": "Most decisively, point two, quitting the Warsaw Pact threatened Moscow's entire Eastern defensive belt.",
+          "boost": [
+            "Coalition free votes vowed",
+            "1 Nov neutrality broadcast",
+            "Kremlin & Mao pressured"
+          ],
+          "boostDetails": [
+            {
+              "title": "Dissolving the Hated ÁVH",
+              "detail": "Named Prime Minister on 24 October 1956, Imre Nagy dissolved the ÁVH, released political prisoners, and invited non-communists into free coalition elections.",
+              "link": "Rapid multi-party reform alarmed hardliners watching anxiously from neighbouring communist capitals."
+            },
+            {
+              "title": "1 November Neutrality Broadcast",
+              "detail": "On 1 November 1956, Nagy announced Hungary would quit the Warsaw Pact as a neutral country like Austria, requesting United Nations protection.",
+              "link": "Losing Hungary threatened to split Moscow's military shield across Central Europe."
+            },
+            {
+              "title": "Mao & Kremlin Hawks Pushed",
+              "detail": "Conservative Soviet generals and Chinese leader Mao Zedong warned Khrushchev that tolerating Hungary's exit would invite revolts inside Poland and East Germany.",
+              "link": "Blocs fearing collapse pushed Khrushchev straight toward brutal military intervention."
+            }
+          ]
+        },
+        {
+          "tag": "NOV 1956",
+          "headline": "Tanks & Western Silence",
+          "chips": [
+            "1,000 tanks (4 Nov 1956)",
+            "Suez Crisis split West",
+            "Kádár & Nagy hanged"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, 1,000 Soviet tanks struck on 4 November 1956; distracted by the Suez Crisis, the West sent zero troops, and Kádár later hanged Nagy.",
+          "judgementLine": "Proved USA would not fight behind Iron Curtain",
+          "judgementSpoken": "On point three, Suez and nuclear fear stopped Western rescue, sealing Hungary's harsh defeat.",
+          "boost": [
+            "2,500 Hungarians killed",
+            "US feared nuclear war",
+            "35,000 activists jailed"
+          ],
+          "boostDetails": [
+            {
+              "title": "Operation Whirlwind (1956)",
+              "detail": "On 4 November 1956, over 1,000 Soviet tanks entered Budapest. Around 2,500 Hungarians and 700 soldiers died while 200,000 refugees fled west.",
+              "link": "Overwhelming firepower crushed rooftop petrol-bomb fighters within two brutal weeks."
+            },
+            {
+              "title": "Why NATO Never Intervened",
+              "detail": "Despite Radio Free Europe broadcasts raising hopes, Eisenhower feared nuclear war. Simultaneously, Britain, France, and Israel invaded Egypt during Suez.",
+              "link": "Western division limited aid to protests, 20 million dollars, and Olympic boycotts."
+            },
+            {
+              "title": "Nagy Executed in 1958",
+              "detail": "János Kádár restored communist rule, jailing 35,000 activists. Captured leaving Yugoslavia's embassy despite safe-passage promises, Nagy was secretly hanged in 1958.",
+              "link": "His execution warned every satellite leader against breaking free from Moscow."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 1,
+        "headline": "Quitting Warsaw Pact Forced Tanks",
+        "sub": "Terror lit revolt — neutrality broke Moscow's limit",
+        "introSpoken": "Verdict: Quitting Warsaw Pact forced tanks. Let's weigh all three.",
+        "counter": "Suez Crisis distraction mattered greatly too, removing any fear that NATO or the United Nations would risk stopping Khrushchev's tanks."
+      }
+    },
+    {
+      "id": "lesson_8",
+      "lessonId": "lesson_8",
+      "kt": "KT 4.1",
+      "title": "Berlin Ultimatum, Vienna Summit & Berlin Wall (1958–61)",
+      "lens": "narrative",
+      "lensLabel": "3 STAGES + VERDICT",
+      "hookQuestion": "Why Was the Berlin Wall Built in 1961?",
+      "hookSpoken": "Why was the Berlin Wall built in August 1961?",
+      "nodes": [
+        {
+          "tag": "1958–1960",
+          "headline": "Brain Drain & Ultimatum",
+          "chips": [
+            "2.7m East Germans fled",
+            "Berlin Ultimatum (1958)",
+            "U-2 ended Paris (1960)"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, 2.7 million East Germans fled west through Berlin, prompting Khrushchev's 1958 Berlin Ultimatum before the May 1960 U-2 spy incident wrecked Paris talks.",
+          "judgementLine": "Refugee losses pushed Moscow toward crisis",
+          "judgementSpoken": "On point one, skilled refugees drained East Germany while the U-2 crisis blocked diplomacy.",
+          "boost": [
+            "Skilled doctors & engineers",
+            "Camp David talks (1959)",
+            "Gary Powers shot down"
+          ],
+          "boostDetails": [
+            {
+              "title": "Skilled Workers Abandoned GDR",
+              "detail": "Between 1949 and 1961, nearly three million East Germans escaped Stasi spying and low pay, draining young doctors, teachers, and engineers.",
+              "link": "Prosperous West Berlin acted as an embarrassing escape hatch inside communist territory."
+            },
+            {
+              "title": "Khrushchev's Six-Month Deadline",
+              "detail": "On 27 November 1958, Khrushchev issued his Berlin Ultimatum giving Western troops six months to leave. Warm 1959 Camp David talks paused it.",
+              "link": "Temporary calm hid the fact that Moscow still needed to halt flight."
+            },
+            {
+              "title": "U-2 Spy Plane Crash (1960)",
+              "detail": "On 1 May 1960, Soviet missiles shot down Francis Gary Powers' U-2 spy plane. When Eisenhower refused an apology, Khrushchev left Paris.",
+              "link": "Collapsed summits killed trust before young John Kennedy entered the White House."
+            }
+          ]
+        },
+        {
+          "tag": "JUNE 1961",
+          "headline": "Vienna Summit Standoff",
+          "chips": [
+            "Vienna Summit (Jun 1961)",
+            "6-month ultimatum back",
+            "30,000 fled in July"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, at June 1961's Vienna Summit, Khrushchev pushed his six-month ultimatum back onto Kennedy, panicking 30,000 East Germans who fled that July.",
+          "judgementLine": "Summit threats triggered panic and escape surge",
+          "judgementSpoken": "On point two, Vienna's tough standoff sparked a frantic surge of East German refugees.",
+          "boost": [
+            "Kennedy bruised by Cuba",
+            "250,000 reservists called",
+            "40,000 fled in August"
+          ],
+          "boostDetails": [
+            {
+              "title": "Testing a Bruised Young President",
+              "detail": "In June 1961, Khrushchev met 44-year-old Kennedy, who was still shaken by April's failed Bay of Pigs landing. Threats flew across Vienna.",
+              "link": "Believing Kennedy looked weak encouraged Khrushchev to push harder on West Berlin."
+            },
+            {
+              "title": "Kennedy Stood Firm on Berlin",
+              "detail": "Returning home, Kennedy called up 250,000 reservists, urged fallout shelters, and added 3.2 billion dollars to US defence spending to show resolve.",
+              "link": "Firm American warnings ruled out surrendering Western access into West Berlin."
+            },
+            {
+              "title": "Panic Rush Before Gate Closed",
+              "detail": "Fearing borders would slam shut, 30,000 citizens fled west in July 1961, followed by 40,000 more inside twelve August days.",
+              "link": "Massive departures forced Walter Ulbricht to beg Moscow for immediate physical barriers."
+            }
+          ]
+        },
+        {
+          "tag": "AUG 1961–1963",
+          "headline": "Berlin Wall & Aftermath",
+          "chips": [
+            "Berlin Wall (Aug 1961)",
+            "Checkpoint Charlie, 1961",
+            "'Ich bin ein Berliner'"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, troops built the Berlin Wall in August 1961, tanks faced off at Checkpoint Charlie, and Kennedy cried Ich bin ein Berliner in 1963.",
+          "judgementLine": "Stopped refugees yet shamed communism globally",
+          "judgementSpoken": "Most decisively, point three, building the Wall halted escape without sparking nuclear war.",
+          "boost": [
+            "Death Strip & Peter Fechter",
+            "Tanks 100 metres apart",
+            "120,000 cheered (Jun 1963)"
+          ],
+          "boostDetails": [
+            {
+              "title": "Barbed Wire to Death Strip",
+              "detail": "Overnight on 13 August 1961, East German troops sealed streets with wire, concrete slabs, watchtowers, and mines. Peter Fechter died there in 1962.",
+              "link": "Blocking escape stabilised East Germany while exposing ruthless control over ordinary lives."
+            },
+            {
+              "title": "Checkpoint Charlie Tank Standoff",
+              "detail": "On 27 October 1961, American and Soviet tanks parked 100 metres apart at Checkpoint Charlie. Quiet back-channel talks pulled both armies back safely.",
+              "link": "Backing away peacefully eased Berlin as an instant trigger for nuclear war."
+            },
+            {
+              "title": "Kennedy's 1963 Speech",
+              "detail": "On 26 June 1963, 120,000 West Berliners roared as Kennedy cried 'Ich bin ein Berliner', praising freedom beside communism's stark concrete wall.",
+              "link": "Propaganda triumph made the Wall an unforgettable symbol of Cold War division."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • TURNING POINT",
+        "winningNodeIndex": 2,
+        "headline": "Wall Halted Flight Without War",
+        "sub": "Refugees pushed crisis — concrete settled Berlin",
+        "introSpoken": "Verdict: Wall halted flight without war. Let's weigh all three.",
+        "counter": "The refugee brain drain was the deeper root cause, since losing nearly three million skilled workers forced Ulbricht and Khrushchev to seal Berlin."
+      }
+    },
+    {
+      "id": "lesson_9",
+      "lessonId": "lesson_9",
+      "kt": "KT 4.2",
+      "title": "Castro, Bay of Pigs & Cuban Missile Crisis (1959–62)",
+      "lens": "narrative",
+      "lensLabel": "3 STAGES + VERDICT",
+      "hookQuestion": "How Close Did Cuba Come to Nuclear War?",
+      "hookSpoken": "How close did the Cuban Missile Crisis come to nuclear war?",
+      "nodes": [
+        {
+          "tag": "1959–1961",
+          "headline": "Castro & Bay of Pigs",
+          "chips": [
+            "Castro took Cuba (1959)",
+            "Bay of Pigs (Apr 1961)",
+            "Castro turned to USSR"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Fidel Castro took Cuba in 1959, America's April 1961 Bay of Pigs failed inside 72 hours, and Castro turned to the USSR for missiles.",
+          "judgementLine": "Botched exile landing drove Cuba to Moscow",
+          "judgementSpoken": "On point one, America's botched Bay of Pigs drove Castro straight into Soviet protection.",
+          "boost": [
+            "US sugar trade cut (1960)",
+            "1,400 CIA-trained exiles",
+            "Jupiter missiles in Turkey"
+          ],
+          "boostDetails": [
+            {
+              "title": "Revolution 90 Miles From Florida",
+              "detail": "Fidel Castro and Che Guevara ousted corrupt Batista in January 1959, seizing American sugar farms. Washington cut sugar buys and ended ties.",
+              "link": "Losing American buyers pushed Cuba to trade sugar for Soviet oil."
+            },
+            {
+              "title": "Bay of Pigs Collapse (1961)",
+              "detail": "On 17 April 1961, 1,400 CIA-trained exiles landed without promised air cover. Twenty thousand Cuban troops defeated the landing inside seventy-two hours.",
+              "link": "Humiliation embarrassed young Kennedy while convincing Castro America planned another invasion."
+            },
+            {
+              "title": "Balancing US Jupiter Missiles",
+              "detail": "In May 1962, Khrushchev secretly agreed to station nuclear missiles on Cuba to shield Castro and match American Jupiter rockets inside Turkey.",
+              "link": "Mutual fear placed deadly nuclear launchers just minutes from American cities."
+            }
+          ]
+        },
+        {
+          "tag": "16–24 OCT 1962",
+          "headline": "U-2 Photos & Quarantine",
+          "chips": [
+            "U-2 spy photos (16 Oct)",
+            "500-mile quarantine",
+            "Soviet ships stopped"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, October 1962 U-2 spy photos exposed missile sites, so Kennedy set a 500-mile naval quarantine on DEFCON 2, and Soviet ships stopped safely.",
+          "judgementLine": "Avoided instant airstrike yet braced for war",
+          "judgementSpoken": "Most decisively, point two, Kennedy's careful quarantine stopped escalation without firing on ships.",
+          "boost": [
+            "San Cristóbal launch photos",
+            "Avoided 'blockade' label",
+            "DEFCON 2 naval standoff"
+          ],
+          "boostDetails": [
+            {
+              "title": "San Cristóbal Launch Photos",
+              "detail": "On 16 October 1962, aides showed Kennedy U-2 spy photographs of Soviet nuclear missile pads being assembled at San Cristóbal in Cuba.",
+              "link": "Secret bases shocked Washington and launched the tense Thirteen Days crisis."
+            },
+            {
+              "title": "ExComm Chose 'Quarantine'",
+              "detail": "Kennedy's ExComm rejected immediate bombing, which risked killing Soviet crews. Calling a 500-mile naval stop a 'quarantine' avoided formally declaring war.",
+              "link": "Measured pressure bought precious hours for Khrushchev to pause approaching ships."
+            },
+            {
+              "title": "24 October Turnaround",
+              "detail": "With US bombers airborne on DEFCON 2, watching nations held their breath. On 24 October 1962, Soviet missile vessels slowed and turned back.",
+              "link": "Halting at sea prevented instant shooting, though missiles remained active ashore."
+            }
+          ]
+        },
+        {
+          "tag": "26–28 OCT 1962",
+          "headline": "Secret Deal & Consequences",
+          "chips": [
+            "U-2 pilot shot (27 Oct)",
+            "Secret Turkey swap",
+            "1963 Hotline & Test Ban"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, after a U-2 pilot died on 27 October 1962, Robert Kennedy's secret Turkey missile swap ended the crisis, yielding 1963's Hotline and Test Ban.",
+          "judgementLine": "Quiet diplomacy pulled rivals back from brink",
+          "judgementSpoken": "On point three, the hidden Turkey swap let both leaders retreat without public disgrace.",
+          "boost": [
+            "Major Rudolf Anderson",
+            "Public non-invasion vow",
+            "Khrushchev ousted (1964)"
+          ],
+          "boostDetails": [
+            {
+              "title": "Black Saturday (27 October 1962)",
+              "detail": "A second harsher Soviet letter demanded US missiles leave Turkey. The same day, Soviet fire downed American U-2 pilot Major Rudolf Anderson.",
+              "link": "Pressure to bomb Cuba soared, bringing the world closest to nuclear war."
+            },
+            {
+              "title": "Robert Kennedy's Secret Deal",
+              "detail": "Washington publicly vowed never to invade Cuba, answering Khrushchev's softer note. Privately, Robert Kennedy promised Ambassador Dobrynin Turkish missiles would go.",
+              "link": "Quiet compromise saved Khrushchev's pride and dismantled Soviet pads on 28 October."
+            },
+            {
+              "title": "Hotline & Khrushchev's Fall",
+              "detail": "After 1962, rivals built the 1963 Hotline and signed the Test Ban Treaty. Because Turkey stayed secret, angry Kremlin rivals ousted Khrushchev in 1964.",
+              "link": "Near-catastrophe taught leaders to manage rivalry through faster direct communication."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • TURNING POINT",
+        "winningNodeIndex": 1,
+        "headline": "Quarantine Bought Vital Breathing Space",
+        "sub": "Bay of Pigs sparked fear — pause enabled deal",
+        "introSpoken": "Verdict: Quarantine bought vital breathing space. Let's weigh all three.",
+        "counter": "Robert Kennedy's secret deal trading Jupiter missiles in Turkey was just as vital, giving Khrushchev a face-saving exit on 28 October."
+      }
+    },
+    {
+      "id": "lesson_10",
+      "lessonId": "lesson_10",
+      "kt": "KT 4.3",
+      "title": "Prague Spring, Soviet Invasion & Brezhnev Doctrine (1968)",
+      "lens": "causation",
+      "lensLabel": "3 CAUSES + VERDICT",
+      "hookQuestion": "Why Did Tanks Crush the Prague Spring?",
+      "hookSpoken": "Why did Soviet tanks crush the Prague Spring in 1968?",
+      "nodes": [
+        {
+          "tag": "JAN–APR 1968",
+          "headline": "Dubček & Prague Spring",
+          "chips": [
+            "Dubček replaced Novotný",
+            "Prague Spring (1968)",
+            "Stayed in Warsaw Pact"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, reformer Alexander Dubček replaced harsh Novotný, launching the 1968 Prague Spring with 'socialism with a human face' while promising Czechoslovakia stayed inside the Warsaw Pact.",
+          "judgementLine": "Free speech frightened nearby communist bosses",
+          "judgementSpoken": "On point one, Dubček's open press and free clubs scared hardliners across neighbouring states.",
+          "boost": [
+            "Low pay & student beats",
+            "End to state censorship",
+            "Two Thousand Words text"
+          ],
+          "boostDetails": [
+            {
+              "title": "Failure Under Antonín Novotný",
+              "detail": "Twenty years of central planning left wages stagnant and shops empty. Police beat protesting Prague students in 1967, forcing Novotný's removal.",
+              "link": "Economic frustration created strong public hunger for fairer, more open rule."
+            },
+            {
+              "title": "Socialism With a Human Face",
+              "detail": "Dubček's April 1968 reforms ended state censorship, curbed secret police arrests, permitted foreign travel, and supported small private shops and clubs.",
+              "link": "Free discussion blossomed fast, alarming Moscow despite Dubček's loyal Warsaw Pact pledge."
+            },
+            {
+              "title": "Ulbricht & Gomułka Urged Force",
+              "detail": "Ludvík Vaculík's Two Thousand Words manifesto called for quicker democracy. Neighbouring bosses Walter Ulbricht and Władysław Gomułka urged Brezhnev to intervene.",
+              "link": "Allied dictators feared Czech freedom would spark copycat demands inside their borders."
+            }
+          ]
+        },
+        {
+          "tag": "AUG 1968",
+          "headline": "Warsaw Pact Invasion",
+          "chips": [
+            "500k troops (Aug 1968)",
+            "Dubček seized & reversed",
+            "Passive Czech defiance"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, the August 1968 Soviet invasion sent 500,000 Warsaw Pact troops; unarmed citizens staged passive Czech defiance, yet soldiers seized Dubček and reversed reforms.",
+          "judgementLine": "Force crushed reform without risking civil war",
+          "judgementSpoken": "On point two, overwhelming invasion halted reforms quickly while civilians defied tanks peacefully.",
+          "boost": [
+            "Four allied armies marched",
+            "Street signs painted over",
+            "Moscow Protocol signed"
+          ],
+          "boostDetails": [
+            {
+              "title": "20 August Four-Nation Invasion",
+              "detail": "Late on 20 August 1968, 500,000 troops from the USSR, Poland, Hungary, and Bulgaria entered Czechoslovakia, seizing Prague airport immediately.",
+              "link": "Joint Warsaw Pact forces framed conquest as collective defence of communism."
+            },
+            {
+              "title": "Flowers, Signs & Pirate Radio",
+              "detail": "Remembering 1956 bloodshed, Dubček forbade army resistance. Citizens painted over road signs, offered flowers, and ran pirate radio. Over 100 died.",
+              "link": "Peaceful defiance won global sympathy yet could not turn back Soviet armour."
+            },
+            {
+              "title": "Forced Moscow Protocol",
+              "detail": "Arrested leaders flew to Moscow and signed the Moscow Protocol ending Prague Spring reforms. Gustáv Husák later enforced harsh 'normalisation' rule.",
+              "link": "Half a million lost party jobs, while Jan Palach protested by fire."
+            }
+          ]
+        },
+        {
+          "tag": "NOV 1968",
+          "headline": "Brezhnev Doctrine & Splits",
+          "chips": [
+            "Brezhnev Doctrine (1968)",
+            "US busy in Vietnam",
+            "China & bloc split"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, the November 1968 Brezhnev Doctrine justified invading reformers; America stayed busy in Vietnam, while China and the eastern bloc split from Moscow.",
+          "judgementLine": "Locked Eastern Europe yet cracked red unity",
+          "judgementSpoken": "Most decisively, point three, the Brezhnev Doctrine sealed Eastern Europe while dividing global communists.",
+          "boost": [
+            "No exit toward capitalism",
+            "Lyndon Johnson refused war",
+            "Ceaușescu & Mao condemned"
+          ],
+          "boostDetails": [
+            {
+              "title": "Moscow's New Invasion Rule",
+              "detail": "Unveiled in Warsaw in November 1968, the Brezhnev Doctrine declared that moving any socialist nation toward capitalism threatened every communist state.",
+              "link": "Moscow gave itself open permission to crush future reform anywhere inside Eastern Europe."
+            },
+            {
+              "title": "Vietnam Silenced US Response",
+              "detail": "Bogged down inside Vietnam, President Lyndon Johnson condemned the invasion at the United Nations yet refused military action inside Moscow's sphere.",
+              "link": "Western inaction proved once again that détente mattered more than satellite freedom."
+            },
+            {
+              "title": "Global Communist Backlash",
+              "detail": "Romania's Nicolae Ceaușescu, Yugoslavia's Tito, and Western European communist parties denounced the tanks. Mao's China feared attack and turned toward Washington.",
+              "link": "Crushing Prague quietly split communism and helped open Nixon's talks with China."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 2,
+        "headline": "Brezhnev Doctrine Sealed Fear Abroad",
+        "sub": "Reforms lit spark — Doctrine barred future exits",
+        "introSpoken": "Verdict: Brezhnev Doctrine sealed fear abroad. Let's weigh all three.",
+        "counter": "Fearing contagion into East Germany and Poland drove the August 1968 invasion first; the Brezhnev Doctrine merely justified force afterwards."
+      }
+    },
+    {
+      "id": "lesson_11",
+      "lessonId": "lesson_11",
+      "kt": "KT 5.1",
+      "title": "The Thaw & Pressures Behind Détente (1963–71)",
+      "lens": "causation",
+      "lensLabel": "3 FACTORS + VERDICT",
+      "hookQuestion": "Why Did Both Sides Seek Détente?",
+      "hookSpoken": "Why did both superpowers seek détente by 1971?",
+      "nodes": [
+        {
+          "tag": "1963–1968",
+          "headline": "Early Thaw Treaties",
+          "chips": [
+            "Moscow Hotline (1963)",
+            "Test Ban Treaty (1963)",
+            "Non-Proliferation (1968)"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, after Cuba, both powers installed the 1963 Moscow Hotline, signed the Limited Test Ban Treaty, and agreed 1968's Nuclear Non-Proliferation Treaty safely.",
+          "judgementLine": "Proved sworn enemies could sign binding rules",
+          "judgementSpoken": "On point one, early thaw treaties showed sworn rivals could cooperate to reduce danger.",
+          "boost": [
+            "Bypassed slow embassy codes",
+            "Outer Space Treaty (1967)",
+            "Stopped nuclear spread"
+          ],
+          "boostDetails": [
+            {
+              "title": "Direct Teletype Hotline (1963)",
+              "detail": "Activated in June 1963, the Moscow-Washington Hotline let leaders message instantly during crises without slow embassy codes or dangerous misunderstandings.",
+              "link": "Direct links lowered the risk of accidental war sparking during sudden tension."
+            },
+            {
+              "title": "Limited Test Ban & Space Treaties",
+              "detail": "August 1963's Limited Test Ban Treaty barred nuclear blasts in air, sea, and space. In 1967, the Outer Space Treaty kept nukes off orbit.",
+              "link": "Underground blasts continued, yet toxic fallout dropped sharply across populated continents."
+            },
+            {
+              "title": "1968 Non-Proliferation Treaty",
+              "detail": "Signed in July 1968, the Nuclear Non-Proliferation Treaty barred atomic nations sharing weapons with non-nuclear countries, protecting peaceful energy only.",
+              "link": "Even amid Vietnam and Prague, arms talks survived as steady diplomatic rails."
+            }
+          ]
+        },
+        {
+          "tag": "ECONOMIC STRAIN",
+          "headline": "Costs & Nuclear Parity",
+          "chips": [
+            "Rough nuclear parity",
+            "$150bn Vietnam War",
+            "Soviet wheat shortages"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, rough nuclear parity ended cheap wins while America's 150 billion dollar Vietnam War drained funds and Soviet wheat shortages emptied shelves.",
+          "judgementLine": "High costs made endless arms races impossible",
+          "judgementSpoken": "Most decisively, point two, punishing war and farm bills forced both leaders toward talks.",
+          "boost": [
+            "Defensive shield cost spiral",
+            "Anti-missile cost spiral",
+            "Needed Western machinery"
+          ],
+          "boostDetails": [
+            {
+              "title": "Costly ABM Shield Spiral",
+              "detail": "By the late 1960s, rough nuclear parity meant neither side could wipe out the other safely. Defensive shields threatened fresh billion-dollar spirals.",
+              "link": "Capping arms promised real budget relief without sacrificing basic national safety."
+            },
+            {
+              "title": "Vietnam Bleeding US Cash",
+              "detail": "America spent 150 billion dollars and lost 58,000 lives in Vietnam, fuelling inflation and anti-war marches. Nixon hoped Moscow helped exit Hanoi.",
+              "link": "Domestic fatigue pushed Washington to trade tension for calmer summit diplomacy."
+            },
+            {
+              "title": "Empty Shops & US Grain",
+              "detail": "Brezhnev's huge defence budgets starved Soviet farms and consumer goods. Poor harvests forced Moscow to seek American wheat and Western machinery.",
+              "link": "Economic weakness made easing Cold War hostility an urgent Soviet necessity."
+            }
+          ]
+        },
+        {
+          "tag": "1969–1971",
+          "headline": "Sino-Soviet Split",
+          "chips": [
+            "1969 border clashes",
+            "Pakistan secret channel",
+            "Triangular diplomacy"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, 1969 Sino-Soviet border clashes terrified Moscow, so Nixon used a secret Pakistan channel to build triangular diplomacy playing Beijing straight against Moscow.",
+          "judgementLine": "Fear of two fronts pushed Moscow to deal",
+          "judgementSpoken": "On point three, China's split from Moscow handed Nixon fresh leverage over Soviet talks.",
+          "boost": [
+            "Two-front Soviet terror",
+            "Kissinger's secret flight",
+            "Pragmatic power balance"
+          ],
+          "boostDetails": [
+            {
+              "title": "Clashes Along River Border",
+              "detail": "Communist allies USSR and China fought deadly 1969 clashes along their Asian river border, raising Soviet fears of facing two giant enemies.",
+              "link": "Protecting two massive frontiers stretched Moscow's army and budget near breaking point."
+            },
+            {
+              "title": "Kissinger's Secret Pakistan Route",
+              "detail": "Adviser Henry Kissinger quietly routed secret talks with Beijing through Pakistan. Careful secrecy stunned both allies and Soviet intelligence agencies.",
+              "link": "Back-channel talks reopened doors frozen since China's 1949 communist revolution."
+            },
+            {
+              "title": "Playing Beijing Against Moscow",
+              "detail": "Triangular diplomacy encouraged each communist rival to court Washington first, shifting rivalry away from 1950s threats toward calculated balance of power.",
+              "link": "Fresh flexibility paved the direct road to 1972's landmark superpower summits."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 1,
+        "headline": "Rising Costs Drove Both To Talks",
+        "sub": "Treaties built rails — Vietnam & farms pushed speed",
+        "introSpoken": "Verdict: Rising costs drove both to talks. Let's weigh all three.",
+        "counter": "The 1969 Sino-Soviet split mattered even more strategically, letting Nixon play Beijing off against Moscow to accelerate deals."
+      }
+    },
+    {
+      "id": "lesson_12",
+      "lessonId": "lesson_12",
+      "kt": "KT 5.2",
+      "title": "Ostpolitik, China & SALT 1 (1969–72)",
+      "lens": "importance",
+      "lensLabel": "3 SHIFTS + VERDICT",
+      "hookQuestion": "How Much Did Détente Change by 1972?",
+      "hookSpoken": "How much did détente really change relations by 1972?",
+      "nodes": [
+        {
+          "tag": "1969–1972",
+          "headline": "Ostpolitik & China Trip",
+          "chips": [
+            "Brandt's Ostpolitik",
+            "1971 Berlin Agreement",
+            "Nixon's visit to China"
+          ],
+          "color": "#38BDF8",
+          "spoken": "First, Willy Brandt's Ostpolitik accepted borders beside the 1971 Berlin Agreement, while Nixon's 1972 visit to China stunned Moscow into swift summit talks.",
+          "judgementLine": "Cooled Europe and transformed global triangle",
+          "judgementSpoken": "On point one, Ostpolitik and Nixon's visit to China reshaped Cold War diplomacy swiftly.",
+          "boost": [
+            "1970 Moscow & Warsaw pacts",
+            "Guaranteed West Berlin roads",
+            "Shanghai Communiqué (1972)"
+          ],
+          "boostDetails": [
+            {
+              "title": "1970 Moscow & Warsaw Treaties",
+              "detail": "West German Chancellor Willy Brandt signed 1970 treaties accepting post-1945 frontiers. December 1972's Basic Treaty mutually recognised East and West Germany.",
+              "link": "Accepting existing borders sharply lowered sudden war fears across Central Europe."
+            },
+            {
+              "title": "Four-Power Berlin Guarantee",
+              "detail": "In September 1971, the Four-Power Berlin Agreement formally guaranteed Western road and rail access into West Berlin, ending chronic blockade threats.",
+              "link": "Berlin stopped acting as an open flashpoint after twenty tense years."
+            },
+            {
+              "title": "Beijing & Shanghai Communiqué",
+              "detail": "On 21 February 1972, Nixon met Mao Zedong in Beijing, issuing the Shanghai Communiqué pledging trade and peaceful ties after 22 years.",
+              "link": "Fear of closer US-China links pushed Brezhnev to welcome Nixon warmly."
+            }
+          ]
+        },
+        {
+          "tag": "MAY 1972",
+          "headline": "SALT 1 & Moscow Summit",
+          "chips": [
+            "SALT 1 signed (May 1972)",
+            "ABM limited to 2 sites",
+            "Basic Principles pact"
+          ],
+          "color": "#F59E0B",
+          "spoken": "Second, at May 1972's Moscow Summit, SALT 1 was signed, the ABM Treaty limited two sites, and the Basic Principles pact pledged calm talks.",
+          "judgementLine": "First treaty ever to cap strategic arsenals",
+          "judgementSpoken": "Most decisively, point two, SALT 1 placed the first real limits on strategic missiles.",
+          "boost": [
+            "5-year launcher freeze",
+            "One capital & missile field",
+            "Apollo-Soyuz space plans"
+          ],
+          "boostDetails": [
+            {
+              "title": "Five-Year Interim Freeze",
+              "detail": "Inside the Kremlin in May 1972, Nixon and Brezhnev signed SALT 1's five-year Interim Agreement freezing land ICBM and submarine launcher tubes.",
+              "link": "Limiting strategic launchers marked historic progress compared with 1962's nuclear crisis."
+            },
+            {
+              "title": "Anti-Ballistic Missile Caps",
+              "detail": "The ABM Treaty limited each superpower to two defensive missile sites — one around its capital and one shielding a missile field.",
+              "link": "Restraining defences kept both sides safe from destabilising new shield races."
+            },
+            {
+              "title": "Grain Trade & Space Docking",
+              "detail": "On 29 May 1972, Basic Principles pledged peaceful negotiation. Practical deals followed: huge American wheat shipments plus Apollo-Soyuz joint space plans.",
+              "link": "Shared trade and science built friendlier routines between long-term rival governments."
+            }
+          ]
+        },
+        {
+          "tag": "CRACKS REMAINED",
+          "headline": "Serious Limits of Détente",
+          "chips": [
+            "MIRV warheads uncapped",
+            "Vietnam bombing went on",
+            "Dissidents still jailed"
+          ],
+          "color": "#FB7185",
+          "spoken": "Third, cracks remained: MIRV warheads stayed uncapped, American Vietnam bombing went on through 1972, and Soviet police still jailed dissidents like Solzhenitsyn.",
+          "judgementLine": "Managed rivalry without ending Cold War clash",
+          "judgementSpoken": "On point three, uncapped warheads and Vietnam proved deep rivalry still burned beneath smiles.",
+          "boost": [
+            "Bombers & cruise ignored",
+            "Soviet arms backed North",
+            "Solzhenitsyn silenced"
+          ],
+          "boostDetails": [
+            {
+              "title": "MIRVs & Bombers Left Free",
+              "detail": "SALT 1 counted missile tubes rather than warheads. Multiple warhead MIRV rockets, long-range bombers, and cruise missiles stayed completely free to expand.",
+              "link": "Total destructive stockpiles kept climbing rapidly despite friendly Moscow summit photographs."
+            },
+            {
+              "title": "Ongoing War in Vietnam",
+              "detail": "Even as Nixon shook Brezhnev's hand, American aircraft bombed Vietnam throughout 1972 while Soviet factories supplied weapons defending North Vietnam.",
+              "link": "Indirect proxy conflicts showed neither superpower abandoned global ideological rivalry."
+            },
+            {
+              "title": "Repression Inside USSR",
+              "detail": "Soviet police continued silencing outspoken writers like Aleksandr Solzhenitsyn despite warm international promises about peaceful coexistence and equal respect.",
+              "link": "Détente calmed immediate nuclear danger yet failed to transform rival beliefs."
+            }
+          ]
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • BIGGEST SHIFT",
+        "winningNodeIndex": 1,
+        "headline": "SALT 1 Capped Launchers First Time",
+        "sub": "MIRVs kept rising — talks lowered nuclear risk",
+        "introSpoken": "Verdict: SALT 1 capped launchers first time. Let's weigh all three.",
+        "counter": "Uncapped MIRVs, ongoing Vietnam bombing, and crushed Soviet dissent showed détente only paused danger without ending deep rivalry."
+      }
+    }
+  ]
+}

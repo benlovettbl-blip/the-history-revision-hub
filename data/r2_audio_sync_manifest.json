@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-30T00:09:05.148Z",
+  "updatedAt": "2026-12-30T00:42:55.247Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -273781,11 +273781,11 @@
       "uploadedAt": "2026-12-23T04:26:54.956Z"
     },
     "audio/rapid_recap/richard_and_john/rapid_map_lesson_2.mp3": {
-      "sha256": "fad9ba88aa0c0c078e06a5384f98c7a5c33a62d1c259c237cbb95a75ff650891",
-      "md5": "4b7517c1f4c7a6c94c3523976bee3f28",
-      "bytes": 1033389,
-      "mtimeMs": 1797998826340,
-      "uploadedAt": "2026-12-23T04:26:54.957Z"
+      "sha256": "08093d4833366ffce3c937143dccb5a59354fdc18ed45c7a4d0db5e733255e9f",
+      "md5": "9d3a8b9a4a488432c7b9cc444414aa00",
+      "bytes": 1205805,
+      "mtimeMs": 1798591352187,
+      "uploadedAt": "2026-12-30T00:42:55.221Z"
     },
     "audio/rapid_recap/richard_and_john/rapid_map_lesson_3.mp3": {
       "sha256": "4b5143418e74fad616a1d0018634594b54cf3a81d4c1ec900e7f3a5ea6773421",
@@ -273809,11 +273809,11 @@
       "uploadedAt": "2026-12-23T04:26:54.971Z"
     },
     "audio/rapid_recap/richard_and_john/rapid_map_lesson_1.mp3": {
-      "sha256": "03fcd38c502464262fc7957014ebbeae23c52b1c5f4b3480e17a48be5283bd50",
-      "md5": "4ed2b97e2bd3a5cfd3f01c08022cc2bc",
-      "bytes": 965421,
-      "mtimeMs": 1797998728587,
-      "uploadedAt": "2026-12-23T04:26:54.975Z"
+      "sha256": "5b6cbcd0d476b25a2632658a301768d780a5834c0a0f73743fbf8263448227c5",
+      "md5": "6f07bbf408eee712ed3a1ad087489e3d",
+      "bytes": 1163565,
+      "mtimeMs": 1798591245622,
+      "uploadedAt": "2026-12-30T00:42:55.244Z"
     },
     "audio/rapid_recap/richard_and_john/rapid_map_lesson_5.mp3": {
       "sha256": "0fed350dcd64ababead1352850de5a8212f683aa0a9842f50bbe4caf77c8961e",
@@ -274075,11 +274075,11 @@
       "uploadedAt": "2026-12-23T06:15:37.587Z"
     },
     "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_1_1.mp3": {
-      "sha256": "80949cafb009673e456bd35e818019304c91aee5475f12070e47610d65aac2eb",
-      "md5": "b251d1e6042d9cf05ecb20c3cc871b25",
-      "bytes": 990765,
-      "mtimeMs": 1798004899300,
-      "uploadedAt": "2026-12-23T06:15:37.592Z"
+      "sha256": "72de80ee9015014a38332a7208bc57043b20267373f667a5321390936d4c4e33",
+      "md5": "0c6a8f8d4708e0cd69415fa755cea89d",
+      "bytes": 1178925,
+      "mtimeMs": 1798591250823,
+      "uploadedAt": "2026-12-30T00:42:55.246Z"
     },
     "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_2_3.mp3": {
       "sha256": "ac9bd3b7d249dbae99a40277943b3c974fb56246e6bf3aac0c53bfdd17b98d04",
@@ -274096,11 +274096,11 @@
       "uploadedAt": "2026-12-23T06:15:37.613Z"
     },
     "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_1_2.mp3": {
-      "sha256": "e432c85e724b279e684ddb14d633301137219ff61e49bdea75d93e76a616e3d1",
-      "md5": "e382750d12788cd38ce760fc4ca0739e",
-      "bytes": 1003437,
-      "mtimeMs": 1798004969100,
-      "uploadedAt": "2026-12-23T06:15:37.616Z"
+      "sha256": "9a56ec1b2ba433bc0b496303c3422d180f08a6e99fcf9aa6bc36eca5e24007ae",
+      "md5": "2cb45caa0616bd20ed3d154cf81a3660",
+      "bytes": 1157805,
+      "mtimeMs": 1798591344032,
+      "uploadedAt": "2026-12-30T00:42:55.224Z"
     },
     "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_3_3.mp3": {
       "sha256": "c50cffa9577dd210b1a733c47acb805b243126302b765dfec3c903d977361ef6",
@@ -289095,6 +289095,510 @@
       "bytes": 1051437,
       "mtimeMs": 1798585793845,
       "uploadedAt": "2026-12-29T23:36:03.232Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_cold_war/rapid_map_lesson_12.mp3": {
+      "sha256": "dae13bd267b71efa88161d398787bd49a2d6666e85a2d6fc4178a4a365b0aba5",
+      "md5": "5246210fb5a4f2a1e1c9bf68a58840e6",
+      "bytes": 1166253,
+      "mtimeMs": 1798590075950,
+      "uploadedAt": "2026-12-30T00:42:53.862Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_cold_war/rapid_map_lesson_2.mp3": {
+      "sha256": "824c2ed21e60d7fef1c0225081a5c7fa561f9201f7d478e650e172a7df67ba74",
+      "md5": "c07e99e927c8a02acb8f929e0260018d",
+      "bytes": 1073709,
+      "mtimeMs": 1798589083673,
+      "uploadedAt": "2026-12-30T00:42:53.871Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_cold_war/rapid_map_lesson_6.mp3": {
+      "sha256": "d80e57d9e6fb5c3ebe6ec0843219f52e16b400a76f4fd1184837df4678db811a",
+      "md5": "8abc89d662aee2f6334919247dba3032",
+      "bytes": 1138221,
+      "mtimeMs": 1798589436032,
+      "uploadedAt": "2026-12-30T00:42:53.882Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_cold_war/rapid_map_lesson_10.mp3": {
+      "sha256": "e503ef6bb32f9bca8fdd80cd13e686cba8f8d7b25b9afeded935e4e2b3b5e452",
+      "md5": "9613bd550f33834c7787a415bee5523a",
+      "bytes": 1196973,
+      "mtimeMs": 1798589880810,
+      "uploadedAt": "2026-12-30T00:42:53.899Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_cold_war/rapid_map_lesson_5.mp3": {
+      "sha256": "aff680fbb5362f500a1d6209a966f10dd0a8684273272e1b0cc90cd031529732",
+      "md5": "c8a3378f625891c799eb36161e24682a",
+      "bytes": 1102125,
+      "mtimeMs": 1798589342564,
+      "uploadedAt": "2026-12-30T00:42:53.909Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_cold_war/rapid_map_lesson_11.mp3": {
+      "sha256": "c1a5f9c7a479098135a45c3f3fc22cbc04ed8dd68084e470049262b793a144c1",
+      "md5": "4e8e70b880664bd9b8b9b80ffc5f25e0",
+      "bytes": 1089453,
+      "mtimeMs": 1798589966732,
+      "uploadedAt": "2026-12-30T00:42:53.925Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_germany/rapid_map_lesson_1.mp3": {
+      "sha256": "661b8499809eda7e9b6e5b0d7331841cc7c1c20b0389ed45ea03b2e3137fb6cd",
+      "md5": "9e8233ae0a576bef0c76348412142913",
+      "bytes": 1091757,
+      "mtimeMs": 1798590092534,
+      "uploadedAt": "2026-12-30T00:42:53.935Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_cold_war/rapid_map_lesson_8.mp3": {
+      "sha256": "2557909351561703ff1674eafcab20e60fc2125f6e1d11ee106142c92085163f",
+      "md5": "8d9e5ba6d449cc8a5f96022166cc4f7c",
+      "bytes": 1106733,
+      "mtimeMs": 1798589657254,
+      "uploadedAt": "2026-12-30T00:42:53.947Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_germany/rapid_map_lesson_10.mp3": {
+      "sha256": "828e42dd7c39ca2f847e7a7ceed61e1ebf41d3b599cbff76b08f8c6f2acfd928",
+      "md5": "a475f0f84c353ca373f371a56ad69157",
+      "bytes": 1154349,
+      "mtimeMs": 1798591005816,
+      "uploadedAt": "2026-12-30T00:42:53.959Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_cold_war/rapid_map_lesson_3.mp3": {
+      "sha256": "bbafeb0bf1ab505e22f4f94f2356bb9eb56a78b6c776bcd0c9a4411d54c9de6f",
+      "md5": "576c3bd217520544c8e7152d8eac5c18",
+      "bytes": 1148589,
+      "mtimeMs": 1798589167690,
+      "uploadedAt": "2026-12-30T00:42:53.970Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_cold_war/rapid_map_lesson_4.mp3": {
+      "sha256": "9889f95a9c17219d4a26f2baeb18becf329a3fce5bddccb65c2d12fb9a4d5f90",
+      "md5": "3e4586f26a898ad8fe079eb0979b79cf",
+      "bytes": 1086381,
+      "mtimeMs": 1798589257084,
+      "uploadedAt": "2026-12-30T00:42:53.979Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_germany/rapid_map_lesson_11.mp3": {
+      "sha256": "c5ed2678ca9d2dfadaf256876cca97ec502434ee4bf0c59adf73be0c1425159c",
+      "md5": "dd5f23c271248ade6089eededdcce159",
+      "bytes": 1072557,
+      "mtimeMs": 1798591083693,
+      "uploadedAt": "2026-12-30T00:42:54.002Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_cold_war/rapid_map_lesson_1.mp3": {
+      "sha256": "fe6e6569efc5ced6da3ebf661a766c52e573ffc2295989bb3c7d4239cc1bba4c",
+      "md5": "456a725d9a3e16fd43288b35a07cd79b",
+      "bytes": 1143213,
+      "mtimeMs": 1798588988714,
+      "uploadedAt": "2026-12-30T00:42:54.023Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_cold_war/rapid_map_lesson_9.mp3": {
+      "sha256": "329a6346db0b7d1b0e42a37dcff17ade64063ff93553b9d8e9a47d3b17c41b0a",
+      "md5": "ac1397fae0f818bd05a2f45dc205289f",
+      "bytes": 1163949,
+      "mtimeMs": 1798589763429,
+      "uploadedAt": "2026-12-30T00:42:54.036Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_cold_war/rapid_map_lesson_7.mp3": {
+      "sha256": "17c22595ce614c9573839d9b771705abe23c2d21a85f6dc28d2a7d39c6ca7c96",
+      "md5": "e9bc190f897db293a0964d148a484394",
+      "bytes": 1139373,
+      "mtimeMs": 1798589535396,
+      "uploadedAt": "2026-12-30T00:42:54.046Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_germany/rapid_map_lesson_12.mp3": {
+      "sha256": "e6cfdb635b067b6578a5c5e391e121f5d9c9dc80c524311ce86b43dc7768f468",
+      "md5": "5b67831ad72f26aeddc976d13a84efdf",
+      "bytes": 1129773,
+      "mtimeMs": 1798591213659,
+      "uploadedAt": "2026-12-30T00:42:54.066Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_germany/rapid_map_lesson_3.mp3": {
+      "sha256": "923694c5a90dfc203322dc1d13ff423b170fec8f79fca8be3f89ee2c16c32934",
+      "md5": "78124a6bee53c74ce00771f288efafed",
+      "bytes": 1144749,
+      "mtimeMs": 1798590252363,
+      "uploadedAt": "2026-12-30T00:42:54.139Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_germany/rapid_map_lesson_5.mp3": {
+      "sha256": "a64200d299b267ae7656242277a4588c57558834669ad30deb39a960beefc8ad",
+      "md5": "ffea7175c13fdb3a636079966e9eeb06",
+      "bytes": 1090605,
+      "mtimeMs": 1798590424074,
+      "uploadedAt": "2026-12-30T00:42:54.199Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_germany/rapid_map_lesson_9.mp3": {
+      "sha256": "8661d6ea29fe7ee989c3edaf0d8c181cea7e5735ab232d2e6fcf9b13ac2a6372",
+      "md5": "8ac0792fc61f75d9fc596aaa80e73cb5",
+      "bytes": 1069869,
+      "mtimeMs": 1798590884384,
+      "uploadedAt": "2026-12-30T00:42:54.221Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_germany/rapid_map_lesson_7.mp3": {
+      "sha256": "1f84e5bfd0c09a0918fcfce56a67d4df08444619bd993d95fbc20a4fc8872c60",
+      "md5": "0448d28c0b20f538aa76c2142eafee8c",
+      "bytes": 1042989,
+      "mtimeMs": 1798590607631,
+      "uploadedAt": "2026-12-30T00:42:54.231Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_germany/rapid_map_lesson_4.mp3": {
+      "sha256": "90076b45553923496d4f3e3025f86117deabb4c0ed79f9087303d67e5db56d44",
+      "md5": "891a0be545af76603bd287eb0be661c3",
+      "bytes": 1122093,
+      "mtimeMs": 1798590328764,
+      "uploadedAt": "2026-12-30T00:42:54.241Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_germany/rapid_map_lesson_6.mp3": {
+      "sha256": "2878fe3c3fcf12eb8225db7799b9c58c735152116534ec778f1cae48d5fa1774",
+      "md5": "0e4c3dda2161c8041f935b0296bd73ff",
+      "bytes": 1097901,
+      "mtimeMs": 1798590519036,
+      "uploadedAt": "2026-12-30T00:42:54.250Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_medicine/rapid_map_lesson_1.mp3": {
+      "sha256": "00bd7fb4e0eecdfd7961e5564cf4003595d371ce234609349bc8e3229ffac298",
+      "md5": "10596bfa63c783381df06b7d3e861681",
+      "bytes": 1093293,
+      "mtimeMs": 1798588867657,
+      "uploadedAt": "2026-12-30T00:42:54.261Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_medicine/rapid_map_lesson_12.mp3": {
+      "sha256": "d939dbd340b15bcf0b9f89c47373782b8cec08781c3dfd5fd21a7b390470008b",
+      "md5": "acbf4a5fc406a76e6d6fb67ac8627684",
+      "bytes": 1224621,
+      "mtimeMs": 1798590003387,
+      "uploadedAt": "2026-12-30T00:42:54.313Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_medicine/rapid_map_lesson_3.mp3": {
+      "sha256": "0c92ec83fe385070fa441b00191bea9db69898705f8a0d18d4fefcb2597a6cee",
+      "md5": "b54594575189a99dda3f71c4c6ff8737",
+      "bytes": 1150125,
+      "mtimeMs": 1798589084820,
+      "uploadedAt": "2026-12-30T00:42:54.324Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_medicine/rapid_map_lesson_5.mp3": {
+      "sha256": "614003f5b725252f024dbaae20fed96bedc8435c246644c951449a866623d6cb",
+      "md5": "2ad8e296af63aaaa73f4e8a85e18ce56",
+      "bytes": 1120557,
+      "mtimeMs": 1798589261096,
+      "uploadedAt": "2026-12-30T00:42:54.335Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_germany/rapid_map_lesson_8.mp3": {
+      "sha256": "4325a63ba065b292af42c9f3853126bb9d5837b62b8d5865956e8082b1bef34e",
+      "md5": "4dbe4b5562cc25042fa7f17ac2488dcb",
+      "bytes": 1150125,
+      "mtimeMs": 1798590726687,
+      "uploadedAt": "2026-12-30T00:42:54.346Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_medicine/rapid_map_lesson_2.mp3": {
+      "sha256": "cf67a682754c844dc8b5fcaf9d47ced4426369874b090b288c17af143227f01b",
+      "md5": "4b3bd72e9208775857ad68694f88be5d",
+      "bytes": 1069485,
+      "mtimeMs": 1798588988548,
+      "uploadedAt": "2026-12-30T00:42:54.365Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_medicine/rapid_map_lesson_4.mp3": {
+      "sha256": "610deb551b2adfa203dfd6a28958d65a7099c0fba6b6f5cb6a1d9f2ff0ea3575",
+      "md5": "c23f74a99c259c66534d190183da8b1f",
+      "bytes": 1169325,
+      "mtimeMs": 1798589170312,
+      "uploadedAt": "2026-12-30T00:42:54.412Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_germany/rapid_map_lesson_2.mp3": {
+      "sha256": "0e82c807718f17708eac80beb3bb890c39637d53f931c9f60cab7d36608dcd37",
+      "md5": "c51eebce9040b300d4df790206d105e2",
+      "bytes": 1109037,
+      "mtimeMs": 1798590181988,
+      "uploadedAt": "2026-12-30T00:42:54.423Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_medicine/rapid_map_lesson_6.mp3": {
+      "sha256": "ff8035bde0018c8d2204bba1cc0015c8858ec251574132f9f5a74af43358cbb9",
+      "md5": "999e7e6fda5a109cdf926e3b62408587",
+      "bytes": 1112493,
+      "mtimeMs": 1798589347141,
+      "uploadedAt": "2026-12-30T00:42:54.446Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_medicine/rapid_map_lesson_11.mp3": {
+      "sha256": "28f8eec40c488c292758bcbd348e2b1fee15581702ad5e5c108d2083e42abcad",
+      "md5": "d773cc17719a2afb3e1cacbca3a2c261",
+      "bytes": 1160493,
+      "mtimeMs": 1798589915234,
+      "uploadedAt": "2026-12-30T00:42:54.457Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_medicine/rapid_map_lesson_10.mp3": {
+      "sha256": "714aa436c8fd8d06a084b9acc8bacdba60e44b1300cedacce81d751d2943bba7",
+      "md5": "66c039313a7b202e830046515501cf23",
+      "bytes": 1171245,
+      "mtimeMs": 1798589815996,
+      "uploadedAt": "2026-12-30T00:42:54.490Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_medicine/rapid_map_lesson_7.mp3": {
+      "sha256": "1657685c0ac1220813a95e99453cdf787f5157e54e3d177ed440a627ae5dc57b",
+      "md5": "a54d0ad30f001fa68e5390fc398e65c2",
+      "bytes": 1113645,
+      "mtimeMs": 1798589442413,
+      "uploadedAt": "2026-12-30T00:42:54.501Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_medicine/rapid_map_lesson_8.mp3": {
+      "sha256": "7725988dbab1e179d54df9946775810583e7acabda8396f25da5ab991079328d",
+      "md5": "0fbb1f8bf1105e5239cb33b1fe8c76d8",
+      "bytes": 1135917,
+      "mtimeMs": 1798589593581,
+      "uploadedAt": "2026-12-30T00:42:54.510Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_usa/rapid_map_lesson_1.mp3": {
+      "sha256": "84b55316960b02b39e47c40eb388fc30686da8a750439ac1ad64f8171eebf7b7",
+      "md5": "f886706946b17109089daa19de8d4537",
+      "bytes": 1090605,
+      "mtimeMs": 1798588990863,
+      "uploadedAt": "2026-12-30T00:42:54.526Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_usa/rapid_map_lesson_10.mp3": {
+      "sha256": "8aff38d6ba2f7b2ceed60c27a2d28fe18101a091fd5f17f59a7e1af29fed3ca3",
+      "md5": "8e6416cd001af04f3c71af5a949b5f98",
+      "bytes": 1181613,
+      "mtimeMs": 1798589912191,
+      "uploadedAt": "2026-12-30T00:42:54.557Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_medicine/rapid_map_lesson_9.mp3": {
+      "sha256": "ad8cb87cf4fe97c20178eba2369bf33a30bfe35f4d9a5884a24e69ba770c904e",
+      "md5": "579ac9108aad16ecebc3a65b347ee04d",
+      "bytes": 1094061,
+      "mtimeMs": 1798589696804,
+      "uploadedAt": "2026-12-30T00:42:54.565Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_usa/rapid_map_lesson_12.mp3": {
+      "sha256": "9a6eab0b233022f9bda867ff4e8f12029e5eb4cae4888470ae9d2db2690d41df",
+      "md5": "c39e4f45ba62c12aa61f67718625a71b",
+      "bytes": 1181613,
+      "mtimeMs": 1798590094629,
+      "uploadedAt": "2026-12-30T00:42:54.636Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_usa/rapid_map_lesson_4.mp3": {
+      "sha256": "80ecee6a8817d8a7f16eb5f10f587c3965fd56e29171c0547982e8644349c425",
+      "md5": "b6d43c127a1c0ac68280a645eb648310",
+      "bytes": 1158957,
+      "mtimeMs": 1798589260306,
+      "uploadedAt": "2026-12-30T00:42:54.644Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_usa/rapid_map_lesson_11.mp3": {
+      "sha256": "e79449299aa21fa332cc04b71d045ae094ad50265673c2911df63c0459ee1c62",
+      "md5": "9eb9c03199f3d9490f5c35765724751d",
+      "bytes": 1283757,
+      "mtimeMs": 1798589998948,
+      "uploadedAt": "2026-12-30T00:42:54.652Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_usa/rapid_map_lesson_2.mp3": {
+      "sha256": "c5b880f3c621d42d772610eeaefa61d115dd59adf3d1e2af2c7c62c3557de0c0",
+      "md5": "6eab7e7bdd0bf57b823dde26193fd804",
+      "bytes": 1168557,
+      "mtimeMs": 1798589084066,
+      "uploadedAt": "2026-12-30T00:42:54.662Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_usa/rapid_map_lesson_3.mp3": {
+      "sha256": "c8d2b2d37740d1596e9d582f63578b38f06c0fea51665231c88e2c34150ae6f8",
+      "md5": "30d6eadc2d42a861ed61cc4b3c08f9bf",
+      "bytes": 1153197,
+      "mtimeMs": 1798589167983,
+      "uploadedAt": "2026-12-30T00:42:54.676Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_usa/rapid_map_lesson_7.mp3": {
+      "sha256": "c84431e8deb3b58d2ea5b560972b450c3f2df9d3ac9327ff7bdd826e63ba8d88",
+      "md5": "3ccfd862983139d34775278027786e89",
+      "bytes": 1131693,
+      "mtimeMs": 1798589556810,
+      "uploadedAt": "2026-12-30T00:42:54.710Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_usa/rapid_map_lesson_5.mp3": {
+      "sha256": "0423feb5145768eaa4b2aec55577c6267a8437e115bab8c20bb6192d241ef886",
+      "md5": "e72e207ae806e7f4e6647f9f2e13e34b",
+      "bytes": 1215405,
+      "mtimeMs": 1798589349286,
+      "uploadedAt": "2026-12-30T00:42:54.718Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_usa/rapid_map_lesson_8.mp3": {
+      "sha256": "9721513f88dcd9a2de6a885b93e33efafc0bbe862d77a6ff5faeb9f21b3f2c9d",
+      "md5": "c5c4abc136b5521639599830085bbf6c",
+      "bytes": 1129773,
+      "mtimeMs": 1798589669007,
+      "uploadedAt": "2026-12-30T00:42:54.725Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_usa/rapid_map_lesson_6.mp3": {
+      "sha256": "6c67cb20cf8dc099e77dae45e8b2cbe9ef8c3072f74faafbac46b4dfd77766e4",
+      "md5": "c58fda3c676c6643c729f169b0cc1639",
+      "bytes": 1180845,
+      "mtimeMs": 1798589449836,
+      "uploadedAt": "2026-12-30T00:42:54.732Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_usa/rapid_map_lesson_9.mp3": {
+      "sha256": "1173c2ad81f0b3f7e95dbf2bdbf449a11261920d36a3b1e6114acb4e68eea288",
+      "md5": "2719fa699a4a9f541c7a46e74f49bd6a",
+      "bytes": 1158957,
+      "mtimeMs": 1798589794645,
+      "uploadedAt": "2026-12-30T00:42:54.756Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ussr/rapid_map_lesson_1.mp3": {
+      "sha256": "0a9392e2fb7d55c44cdb213d56ffd6562e254d422e53519e47cc3e2b9551e763",
+      "md5": "4bed2cea192bc0e2c2a71d64e0dce042",
+      "bytes": 1105197,
+      "mtimeMs": 1798590168486,
+      "uploadedAt": "2026-12-30T00:42:54.798Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ussr/rapid_map_lesson_11.mp3": {
+      "sha256": "e57df34302d6a61107d72ae0b4d14807fc94612b84605240edb9afecac7297e4",
+      "md5": "a4a4d2f55e4143c4ef40afbef0d86760",
+      "bytes": 1146285,
+      "mtimeMs": 1798591213982,
+      "uploadedAt": "2026-12-30T00:42:54.828Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ussr/rapid_map_lesson_2.mp3": {
+      "sha256": "374b48646066b4d58c21f42aa8312d1c1f5eddbf63de6b2da4448611bdd07a56",
+      "md5": "7ea26d93043c511c32a7b6053284c870",
+      "bytes": 1139373,
+      "mtimeMs": 1798590245967,
+      "uploadedAt": "2026-12-30T00:42:54.839Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ussr/rapid_map_lesson_12.mp3": {
+      "sha256": "e3f75ea0d17315230288d32c4aa8b652048504a01ea29ccc6a0a5410f0722efb",
+      "md5": "5ac10d16ee8216182a658b317ef157cf",
+      "bytes": 1250733,
+      "mtimeMs": 1798591318727,
+      "uploadedAt": "2026-12-30T00:42:54.848Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ussr/rapid_map_lesson_3.mp3": {
+      "sha256": "09dd1d3c7d3e3fab24247bbaadf8caebe67e2f23106cbf97b32736433d852216",
+      "md5": "5c37287a4b93de18922e374bd420bc83",
+      "bytes": 1167789,
+      "mtimeMs": 1798590324040,
+      "uploadedAt": "2026-12-30T00:42:54.858Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ussr/rapid_map_lesson_10.mp3": {
+      "sha256": "e12796642f627e8672cfdad563bc22ca90e1abc1b0e7aec8afd232b6a9cf396a",
+      "md5": "078a97fc9d813f6998368da3bb05acf5",
+      "bytes": 1172397,
+      "mtimeMs": 1798591077119,
+      "uploadedAt": "2026-12-30T00:42:54.877Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ussr/rapid_map_lesson_6.mp3": {
+      "sha256": "a284006adb9e454a933a8fbad022baf07cc8beeaef2a5a635034742ebd61a471",
+      "md5": "58803caa401897c6b36965fa4075bc28",
+      "bytes": 1175469,
+      "mtimeMs": 1798590633132,
+      "uploadedAt": "2026-12-30T00:42:54.932Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ussr/rapid_map_lesson_5.mp3": {
+      "sha256": "9d7a16d72e2374dec25c404e6a2011ffb1cea120b737fa64183641cedd85b132",
+      "md5": "c201fedf37397164ffc00c9d415f3b72",
+      "bytes": 1140525,
+      "mtimeMs": 1798590529032,
+      "uploadedAt": "2026-12-30T00:42:54.941Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ussr/rapid_map_lesson_7.mp3": {
+      "sha256": "b4692f0beb13d994132f15b3c84bce3f2cf230adcddaf059b6f1620e589697b2",
+      "md5": "16eba81d6eafb81cc073612ccb127e87",
+      "bytes": 1142445,
+      "mtimeMs": 1798590740375,
+      "uploadedAt": "2026-12-30T00:42:54.950Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ussr/rapid_map_lesson_4.mp3": {
+      "sha256": "375f68a646dc1ca2352fc3dcbc40a28389adb12ec533d23a4197757b33067d73",
+      "md5": "043441d09d603f4979d7627aa5890bda",
+      "bytes": 1177389,
+      "mtimeMs": 1798590424874,
+      "uploadedAt": "2026-12-30T00:42:54.959Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ussr/rapid_map_lesson_8.mp3": {
+      "sha256": "b9ac58dae239f9c7c569eab2af019bb76f7098d245678de07a3f6a5590c21724",
+      "md5": "e2cc3ca6edb48f4a87c9b4ad1740c5a7",
+      "bytes": 1132845,
+      "mtimeMs": 1798590849098,
+      "uploadedAt": "2026-12-30T00:42:54.970Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ww1/rapid_map_lesson_10.mp3": {
+      "sha256": "3dbd1ada482d67dd0a8a18ffa3612e5d37465bf4cb182d46ca8dbb04bd793d76",
+      "md5": "a0f5445cfbbf5c0308f6e6f8130b1722",
+      "bytes": 1075245,
+      "mtimeMs": 1798591054551,
+      "uploadedAt": "2026-12-30T00:42:55.004Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ww1/rapid_map_lesson_1.mp3": {
+      "sha256": "4ddfd8f9553ca96f50c6a83aeddd36b58d61797c45f2ff018c975584a042ac36",
+      "md5": "b486bc2b57fc5083ca0ef04a5e5a3716",
+      "bytes": 1121325,
+      "mtimeMs": 1798590182878,
+      "uploadedAt": "2026-12-30T00:42:55.030Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ww1/rapid_map_lesson_11.mp3": {
+      "sha256": "bff6ac76ef495927bf51f3baf1c5ac040e2a7ecdcb47ae5dd291d671249e7f6e",
+      "md5": "0cba342c1c14a3c9e8e3f2eb09872516",
+      "bytes": 1093293,
+      "mtimeMs": 1798591165412,
+      "uploadedAt": "2026-12-30T00:42:55.046Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ww1/rapid_map_lesson_12.mp3": {
+      "sha256": "8f9b13dd29aaf3d9047e0f589eb9ad37760b93d96cb379d2f8c9bf3f1c52bac4",
+      "md5": "0d1adf46bf24bad1f8cd7b2696fc2f52",
+      "bytes": 1108269,
+      "mtimeMs": 1798591294875,
+      "uploadedAt": "2026-12-30T00:42:55.063Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ussr/rapid_map_lesson_9.mp3": {
+      "sha256": "f4c12360c8b1669515dd89adc6207e2c72b144bf090675b02cbf3e25d96d4fbb",
+      "md5": "4f68a4b47a0e4ce94573f04e887c4651",
+      "bytes": 1177389,
+      "mtimeMs": 1798590994212,
+      "uploadedAt": "2026-12-30T00:42:55.063Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ww1/rapid_map_lesson_2.mp3": {
+      "sha256": "43d375cba1d6938dbcb6fe979d331b24c7b1ec8cb1b105f2c389fbd6b6f30808",
+      "md5": "aa9105238d4842618e04983684016ad4",
+      "bytes": 1148973,
+      "mtimeMs": 1798590252189,
+      "uploadedAt": "2026-12-30T00:42:55.088Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ww1/rapid_map_lesson_4.mp3": {
+      "sha256": "9c75c9e209c39740627086c95f2370c92272b6b03886299bbb195a823ef60ddb",
+      "md5": "4ae1ad1bcb2ff01db8f480f5f9217252",
+      "bytes": 1125933,
+      "mtimeMs": 1798590428319,
+      "uploadedAt": "2026-12-30T00:42:55.102Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ww1/rapid_map_lesson_3.mp3": {
+      "sha256": "03a65e0c406628c7dbc3266d58843c6331f2169cf7c03463f22f5e9a27bd6314",
+      "md5": "103d6750e6eb627805f2d9cdf86b7bff",
+      "bytes": 1149357,
+      "mtimeMs": 1798590329350,
+      "uploadedAt": "2026-12-30T00:42:55.129Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ww1/rapid_map_lesson_7.mp3": {
+      "sha256": "51b09319bb404da1256f2f3aa5a92cee20b593571601eb03ccf748be2971d51d",
+      "md5": "c027d44d0af3d5e5ff71c71d507b74b9",
+      "bytes": 1109037,
+      "mtimeMs": 1798590726655,
+      "uploadedAt": "2026-12-30T00:42:55.169Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ww1/rapid_map_lesson_8.mp3": {
+      "sha256": "0602946f0dad91c54b83b83afffd56816b83f73e5346accf6396aa81d90fd556",
+      "md5": "c5075c02078340144aa9dd2706e8e638",
+      "bytes": 1075245,
+      "mtimeMs": 1798590829388,
+      "uploadedAt": "2026-12-30T00:42:55.175Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ww1/rapid_map_lesson_5.mp3": {
+      "sha256": "e475ff6a9294d48f8751eb9735b3e7b8212bbe7a3700979346d8b6c6a566202f",
+      "md5": "7de1915ba3bdca4ff58d06e7dd8e499b",
+      "bytes": 1038765,
+      "mtimeMs": 1798590520929,
+      "uploadedAt": "2026-12-30T00:42:55.176Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ww1/rapid_map_lesson_6.mp3": {
+      "sha256": "805f6a66b198379070aa9e6e5520b148ce66eba7cb640619c5c5c55d8e4a9493",
+      "md5": "6fe65b5a73b4ea7f285bdd8b4f468da6",
+      "bytes": 1117101,
+      "mtimeMs": 1798590611545,
+      "uploadedAt": "2026-12-30T00:42:55.184Z"
+    },
+    "audio/rapid_recap/igcse_edexcel_ww1/rapid_map_lesson_9.mp3": {
+      "sha256": "68662512973035fc115cc7fdd1d21dc0899ef2c4321c87503e09e6eee452f4b7",
+      "md5": "966deece613b48ebe514f2c0dbcd24fe",
+      "bytes": 1125165,
+      "mtimeMs": 1798590960427,
+      "uploadedAt": "2026-12-30T00:42:55.227Z"
     }
   }
 }

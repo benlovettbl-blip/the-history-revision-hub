@@ -1,0 +1,642 @@
+{
+  "unitId": "igcse_edexcel_medicine",
+  "schemaVersion": "v1-card-backs-1to1",
+  "lessons": {
+    "lesson_1": [
+      [
+        {
+          "title": "Pain, blood & infection",
+          "detail": "In **1800**, surgery fought three lethal killers during every cut. Surgeons like **Robert Liston** sawed off legs rapidly while assistants pinned screaming patients.",
+          "link": "Uncontrolled pain and shock trapped Victorian surgery inside frantic short operations."
+        },
+        {
+          "title": "Ether (Dec 1846)",
+          "detail": "Imported from America, **ether** arrived in London during **December 1846**. Robert Liston performed Britain's first public painless amputation using the new gas.",
+          "link": "Ether proved unconscious surgery worked yet carried dangerous drawbacks near flames."
+        },
+        {
+          "title": "Fumes & explosion risk",
+          "detail": "Ether's harsh fumes irritated lungs and triggered violent **vomiting** during cuts. Worse, flammable vapours risked **exploding** beside open Victorian operating gas lamps.",
+          "link": "Serious safety hazards pushed doctors quickly toward safer calmer anaesthetic liquids."
+        }
+      ],
+      [
+        {
+          "title": "Simpson (Nov 1847)",
+          "detail": "Edinburgh professor **James Simpson** tested chemicals around his dining table in **November 1847**. Waking underneath, he realised smooth chloroform knocked sleepers out fast.",
+          "link": "A calm non-flammable liquid gave surgeons a practical rival to ether."
+        },
+        {
+          "title": "Chloroform & inhaler",
+          "detail": "After **Hannah Greener** died from an 1848 overdose, London doctor **John Snow** built a precise brass inhaler measuring exact safe chloroform doses.",
+          "link": "Accurate dosing calmed medical panic and cut accidental fatal heart failures."
+        },
+        {
+          "title": "Victoria (1853) praise",
+          "detail": "Clergy opposed easing birth pain on religious grounds until **Queen Victoria** used **chloroform** in 1853 and praised its relief during Prince Leopold's birth.",
+          "link": "Royal endorsement silenced conservative critics and rapidly spread chloroform across Britain."
+        }
+      ],
+      [
+        {
+          "title": "Miasma & weak lenses",
+          "detail": "Most Victorian doctors still blamed illness on **miasma**, foul smells from rotting waste. Early **weak microscopes** lacked clarity to reveal tiny bacteria.",
+          "link": "Without clear microbe proof, doctors clung stubbornly to outdated medical textbooks."
+        },
+        {
+          "title": "Laissez-faire refusal",
+          "detail": "Wealthy taxpayers backed **laissez-faire** policies keeping local taxes low and refusing funds for public sewers, cleaner hospitals, or medical research.",
+          "link": "Political hesitation starved towns of hygiene upgrades needed to cut epidemics."
+        },
+        {
+          "title": "Black Period 1847–1865",
+          "detail": "Unconscious patients let surgeons cut deeper using bare hands and **blood-caked coats**. Deadly sepsis pushed hospital **amputation deaths** close to fifty per cent.",
+          "link": "Solving pain alone unexpectedly worsened fatal infection until Lister introduced antiseptics."
+        }
+      ]
+    ],
+    "lesson_2": [
+      [
+        {
+          "title": "Dirty crowded wards",
+          "detail": "Early nineteenth-century hospitals crammed sick patients onto **dirty wooden beds** with shared linen. Stuffy rooms and unwashed coats spread **deadly ward fevers** quickly.",
+          "link": "Hospital squalor made entering charity wards far riskier than staying home."
+        },
+        {
+          "title": "Betsy Prig stereotype",
+          "detail": "Author **Charles Dickens** mocked careless nurses through his drunken character **Betsy Prig**. Society widely distrusted ward helpers as rough, uncaring domestic servants.",
+          "link": "Poor public reputation kept educated, disciplined women completely out of nursing."
+        },
+        {
+          "title": "No nurse training",
+          "detail": "Hospitals recruited cheap cleaners straight from **local poorhouses** with zero training. Ward helpers neglected scrubbing floors, feeding patients, or **dressing wounds cleanly**.",
+          "link": "Without trained nursing care, cleanliness and recovery stayed poor across Britain."
+        }
+      ],
+      [
+        {
+          "title": "38 nurses to Scutari",
+          "detail": "After press reports exposed filthy Crimean barracks in **1854**, War Minister **Sidney Herbert** sent Florence Nightingale and thirty-eight nurses directly to Scutari.",
+          "link": "Public outrage opened the door for organised female leadership inside military hospitals."
+        },
+        {
+          "title": "Deaths fell 42% to 2%",
+          "detail": "Scrubbing floors, boiling dirty sheets, and clearing drains transformed **Scutari**. Within months, army hospital death rates dropped sharply from **42% to 2%**.",
+          "link": "Dramatic survival numbers silenced doubting generals and won nationwide reform support."
+        },
+        {
+          "title": "Mary Seacole's hotel",
+          "detail": "Rejected by the War Office, Jamaican-British healer **Mary Seacole** funded her own **British Hotel** near Balaclava serving meals, remedies, and battlefield care.",
+          "link": "Her independent courage highlighted vital wartime nursing beyond official British teams."
+        }
+      ],
+      [
+        {
+          "title": "Notes on Nursing (1859)",
+          "detail": "Nightingale's bestselling **1859 book** urged five practical basics inside homes and wards: fresh air, clean water, drains, **strict cleanliness**, and bright daylight.",
+          "link": "Simple written rules improved everyday recovery before Germ Theory arrived later."
+        },
+        {
+          "title": "Pavilion plan wards",
+          "detail": "Using her **pavilion plan**, new hospitals like St Thomas' placed separate bright wings along airy walks with **opposite windows** and scrubbable tiled walls.",
+          "link": "Modern layout kept fevers apart from surgery and slashed cross-infection rates."
+        },
+        {
+          "title": "St Thomas' school (1860)",
+          "detail": "Public donations raised **£44,000** opening the **Nightingale Training School** in 1860. Trained matrons quickly spread disciplined hygiene across Britain's town hospitals.",
+          "link": "Formal training turned nursing permanently into a skilled, respected national profession."
+        }
+      ]
+    ],
+    "lesson_3": [
+      [
+        {
+          "title": "Back-to-back city slums",
+          "detail": "Factory towns packed rows of **back-to-back houses** sharing three damp walls. Twenty homes often shared **one overflowing toilet** inches beside drinking pumps.",
+          "link": "Cramped housing let sewage leak directly into crowded working-class drinking water."
+        },
+        {
+          "title": "53,000 dead (1848–49)",
+          "detail": "The second British **cholera epidemic** struck in **1848–49**, killing 53,000 citizens with violent vomiting, dehydration, and ghostly blue skin within hours.",
+          "link": "Sudden horrific deaths terrified rich suburbs enough to force parliamentary debate."
+        },
+        {
+          "title": "Laissez-faire MPs",
+          "detail": "Before **1867**, only wealthy property-owners could vote in elections. Most **laissez-faire MPs** refused to raise local rates or interfere with landlords' rents.",
+          "link": "Tax-saving politics repeatedly blocked vital sewer construction across industrial northern towns."
+        }
+      ],
+      [
+        {
+          "title": "Chadwick's 1842 Report",
+          "detail": "Civil servant **Edwin Chadwick** used doctor surveys in **1842** to link slum filth with poverty. Healthy workers, he argued, lowered expensive poor rates.",
+          "link": "Smart financial arguments gave taxpayers a practical reason to fund cleanliness."
+        },
+        {
+          "title": "1848 Public Health Act",
+          "detail": "Panicked by cholera, MPs passed the **1848 Public Health Act**. It created a **Central Board of Health** allowing towns to hire medical officers.",
+          "link": "Britain finally gained its first national law targeting dirty urban streets."
+        },
+        {
+          "title": "Voluntary — 182 towns",
+          "detail": "Rules remained **voluntary** unless deaths topped 23 per 1,000 yearly. Fought by the **Dirty Party**, only 182 towns acted before Chadwick's 1854 sacking.",
+          "link": "Weak voluntary wording left Britain's filthiest slums untouched for decades longer."
+        }
+      ],
+      [
+        {
+          "title": "John Snow spot map",
+          "detail": "Doubting miasma in **August 1854**, London doctor **John Snow** plotted every Soho cholera victim onto a street map clustering tightly near one pump.",
+          "link": "Careful geographical mapping proved deaths followed drinking water, not foul air."
+        },
+        {
+          "title": "Broad Street pump",
+          "detail": "Snow persuaded local leaders to remove the **Broad Street handle**. Digging soon revealed a **cracked cesspit** leaking sewage one metre beside the well.",
+          "link": "Halting deaths physically supported Snow's theory yet missed invisible microscope germs."
+        },
+        {
+          "title": "500 Soho deaths",
+          "detail": "In just ten days, cholera killed over **500 Soho neighbours**. Nearby **brewery workers** drank free beer instead of well water and escaped safely.",
+          "link": "Striking local survival contrasts finally challenged decades of official miasma dogma."
+        }
+      ]
+    ],
+    "lesson_4": [
+      [
+        {
+          "title": "Spontaneous generation",
+          "detail": "Before **1861**, doctors saw microbes inside rotting flesh and assumed decay **created the germs**. This backwards belief completely reversed cause and effect.",
+          "link": "Confusing effect with cause stopped medicine from hunting real disease agents."
+        },
+        {
+          "title": "Miasma foul air theory",
+          "detail": "Victorian doctors blamed cholera and typhus on poisonous **miasma smells** drifting from cesspits. City leaders feared bad air rather than invisible microbes.",
+          "link": "Wrong theory sent councils chasing smells instead of cleaning drinking pipes."
+        },
+        {
+          "title": "Limewashed city streets",
+          "detail": "Trusting bad-air beliefs, town councils flushed alleys with **white limewash** during outbreaks. Surface cleaning masked odours while **sewage-tainted wells** kept killing citizens.",
+          "link": "Wasted street cleaning left crowded towns helpless against repeating waterborne epidemics."
+        }
+      ],
+      [
+        {
+          "title": "Louis Pasteur (1861)",
+          "detail": "Asked by **Lille brewers** why beetroot vats soured, French chemist **Louis Pasteur** spotted living microbes under strong lenses and published discoveries in 1861.",
+          "link": "Brewery research launched the greatest scientific turning point in modern medicine."
+        },
+        {
+          "title": "Germ Theory published",
+          "detail": "Pasteur's **1861 Germ Theory** proved microscopic organisms floated in air and caused **spoiling and decay**, overturning centuries of spontaneous generation thinking.",
+          "link": "Knowing microbes caused rot unlocked Lister's antiseptics and Koch's germ hunting."
+        },
+        {
+          "title": "Swan-neck flask test",
+          "detail": "Curved **swan-neck glass flasks** let clean air enter boiled broth while trapping dust. Only **snapping a neck** let airborne germs spoil the liquid.",
+          "link": "Simple visual proof defeated rival claims that rotting broth grew life."
+        }
+      ],
+      [
+        {
+          "title": "Robert Koch bacteriology",
+          "detail": "From 1876, German doctor **Robert Koch** injected pure anthrax bacteria from sheep into mice. Matching one germ to one illness built **bacteriology**.",
+          "link": "Repeatable laboratory steps transformed broad Germ Theory into human microbe hunting."
+        },
+        {
+          "title": "Agar jelly & stains",
+          "detail": "Growing single germ types on **solid agar jelly** kept colonies unmixed. Dying clear bacteria with **methyl violet stain** revealed shapes clearly under lenses.",
+          "link": "Clever lab tools let scientists photograph and catalogue deadly human pathogens."
+        },
+        {
+          "title": "TB 1882 & cholera 1883",
+          "detail": "Koch isolated **tuberculosis** in 1882, disproving inherited weakness, then found comma-shaped **cholera bacteria** inside Egyptian and Indian water during 1883.",
+          "link": "Clear microscope photographs finally proved John Snow right over bad air."
+        }
+      ]
+    ],
+    "lesson_5": [
+      [
+        {
+          "title": "Pain relief raised cuts",
+          "detail": "Anaesthetics like **ether (1846)** and **chloroform (1847)** ended screaming amputations. With asleep patients lying still, Victorian surgeons cut far deeper inside bodies.",
+          "link": "Longer internal operations accidentally gave unseen microbes fresh paths inside wounds."
+        },
+        {
+          "title": "Dirty unwashed knives",
+          "detail": "Rejecting germ ideas, proud surgeons wore **blood-caked coats** and reused **unwashed steel knives** straight between patients without boiling or rinsing tools.",
+          "link": "Careless operating habits spread lethal hospital sepsis directly across every ward."
+        },
+        {
+          "title": "Near 50% ward deaths",
+          "detail": "Deep cuts triggered **hospital gangrene** and blood poisoning inside crowded wards. Amputation death rates climbed **near fifty per cent** during 1847–1865.",
+          "link": "Pain relief stayed fatally incomplete until antiseptics tackled post-operative wound infection."
+        }
+      ],
+      [
+        {
+          "title": "Joseph Lister (1865)",
+          "detail": "In 1865, Glasgow surgeon **Joseph Lister** connected Pasteur's Germ Theory with sewage chemical **carbolic acid** to treat Jamie Greenlees's crushed leg bone.",
+          "link": "Saving one boy's leg launched modern antiseptic protection against surgical infection."
+        },
+        {
+          "title": "Carbolic acid spray",
+          "detail": "Lister washed hands, soaked tools, and misted theatre air with **carbolic acid spray**. Rival doctors resented stinging fumes, **cracked hands**, and slower routines.",
+          "link": "Physical discomfort slowed acceptance despite clear survival drops on Lister's wards."
+        },
+        {
+          "title": "Deaths fell 46% to 15%",
+          "detail": "By **1867**, Lister reported ward amputation deaths plummeting from **46% down to 15%**. Koch's 1878 sepsis proof later silenced most doubting rivals.",
+          "link": "Hard statistical evidence finally forced British surgeons to embrace clean operations."
+        }
+      ],
+      [
+        {
+          "title": "Steam sterilisers 140°C",
+          "detail": "By the late **1880s**, surgeons boiled metal instruments inside **140°C steam chambers** before operations, killing tough germs completely rather than spraying acid.",
+          "link": "Heat sterilisation replaced harsh stinging sprays with safer germ-free preparation."
+        },
+        {
+          "title": "Rubber gloves & masks",
+          "detail": "Modern operating teams scrubbed hands, wore **tight rubber gloves**, clean white gowns, and **cloth masks** so skin and breath germs stayed out.",
+          "link": "Simple protective barriers stopped surgeons transferring unseen bacteria inside open cuts."
+        },
+        {
+          "title": "Tiled germ-free rooms",
+          "detail": "Wooden benches gave way to **white washable tiles** and metal tables inside bright **aseptic theatres** scrubbed spotless between every single patient.",
+          "link": "Within fifty years, surgery shifted from bloody terror to safe modern care."
+        }
+      ]
+    ],
+    "lesson_6": [
+      [
+        {
+          "title": "Anthrax & rabies shots",
+          "detail": "Using weakened germs first spotted in 1879 chicken cholera, **Louis Pasteur** created reliable vaccines preventing anthrax (1881) and deadly **rabies** (1885).",
+          "link": "Controlled weakened microbes turned Jenner's lucky smallpox trick into repeatable science."
+        },
+        {
+          "title": "Joseph Meister (1885)",
+          "detail": "Bitten badly by a rabid dog in **1885**, nine-year-old **Joseph Meister** received Pasteur's experimental vaccine course and survived completely without developing rabies.",
+          "link": "One dramatic rescue made Pasteur famous worldwide and boosted vaccine funding."
+        },
+        {
+          "title": "Typhoid vaccine (1896)",
+          "detail": "British army doctor **Almroth Wright** developed an **1896 typhoid vaccine** using killed germs. It sharply cut fatal fever outbreaks among soldiers serving overseas.",
+          "link": "Targeted shots began shielding entire armies long before antibiotic pills existed."
+        }
+      ],
+      [
+        {
+          "title": "Röntgen X-rays (1895)",
+          "detail": "German physicist **Wilhelm Röntgen** discovered **X-rays** in 1895, photographing living bones on glass plates without cutting a single inch of patient skin.",
+          "link": "Hospitals located buried bullets and complex fractures accurately before surgery began."
+        },
+        {
+          "title": "ABO blood groups (1901)",
+          "detail": "Austrian scientist **Karl Landsteiner** identified **ABO blood groups** (A, B, AB, and O) during 1901, explaining why mixed transfusions previously clotted fatally.",
+          "link": "Simple lab tests unlocked reliable knowledge for replacing dangerous blood loss."
+        },
+        {
+          "title": "Safe ABO transfusions",
+          "detail": "Matching donor and patient types stopped lethal **vein clumping** during operations. Surgeons gained confidence to operate longer without sudden **blood-loss death**.",
+          "link": "Landsteiner's discovery laid the vital foundation for wartime blood bank depots."
+        }
+      ],
+      [
+        {
+          "title": "Paul Ehrlich & Hata",
+          "detail": "Former Koch assistant **Paul Ehrlich** partnered with Japanese scientist **Sahachiro Hata**. Together they systematically tested 606 arsenic compounds hunting a syphilis killer.",
+          "link": "Patient team testing launched modern chemical drug research inside European labs."
+        },
+        {
+          "title": "Salvarsan 606 (1909)",
+          "detail": "After 605 failures, Hata proved **compound 606** killed deadly syphilis germs in 1909. Named **Salvarsan 606**, it demanded careful dosing avoiding arsenic harm.",
+          "link": "Targeted drugs moved medicine past prevention into killing live bloodstream infections."
+        },
+        {
+          "title": "First chemical cure",
+          "detail": "Inspired by industrial dyes staining specific microbes, Salvarsan acted as medicine's first **magic bullet**, leaving **healthy human cells** mostly untouched while attacking.",
+          "link": "Early chemotherapy paved the direct path toward 1930s sulphonamides and penicillin."
+        }
+      ]
+    ],
+    "lesson_7": [
+      [
+        {
+          "title": "Great Stink (July 1858)",
+          "detail": "Blazing **July 1858** heat baked raw sewage dumped inside the **River Thames**. Clerks soaked Parliament's curtains in lime while MPs covered faces.",
+          "link": "Immediate stench inside Westminster frightened MPs more than 50,000 poor deaths."
+        },
+        {
+          "title": "£3m passed in 18 days",
+          "detail": "Fearing deadly miasma beside debates, MPs rushed through **£3 million** inside just **18 days** to rescue London using modern intercepting brick sewers.",
+          "link": "Direct parliamentary fear achieved rapid funding that years of campaigning failed."
+        },
+        {
+          "title": "83 miles of brick sewers",
+          "detail": "Engineer **Joseph Bazalgette** built **83 miles** of main oval tunnels using 318 million bricks beneath new embankments, carrying waste east to sea tides.",
+          "link": "Extra-wide brick tunnels wiped out London cholera permanently after 1866."
+        }
+      ],
+      [
+        {
+          "title": "Germ Theory (1861)",
+          "detail": "Pasteur's **1861 Germ Theory** proved raw sewage carried living killer microbes. Tight-fisted councillors could no longer dismiss **clean water pipes** as guesswork.",
+          "link": "Hard science shattered Victorian excuses blocking expensive city drainage improvements."
+        },
+        {
+          "title": "1867 Reform Act votes",
+          "detail": "Britain's **1867 Reform Act** doubled voters across industrial towns. Political parties suddenly competed fiercely for **working-class ballots** demanding healthier living streets.",
+          "link": "Wider voting rights turned public health from charity into winning politics."
+        },
+        {
+          "title": "1m working-class men",
+          "detail": "Over **one million** urban working men gained the vote in **1867**. Conservatives led by Disraeli won power promising compulsory sanitary laws in 1874.",
+          "link": "New voters finally outnumbered landlords opposing higher local town sewer rates."
+        }
+      ],
+      [
+        {
+          "title": "1875 Public Health Act",
+          "detail": "Prime Minister **Benjamin Disraeli** passed the compulsory **1875 Public Health Act**. Unlike 1848's advice, every council faced strict legal duties nationwide.",
+          "link": "Compulsory national rules marked the decisive end of Victorian laissez-faire attitudes."
+        },
+        {
+          "title": "Clean water & officers",
+          "detail": "Councils had to supply **piped clean water**, sewers, street lights, rubbish clearing, and permanent **Medical Officers of Health** inspecting shops and drains.",
+          "link": "Paid local experts ended cholera and pushed life expectancy toward fifty."
+        },
+        {
+          "title": "Slum clearance powers",
+          "detail": "The companion **1875 Artisans' Dwellings Act** empowered councils to buy and demolish rotten slums, led boldly by **Joseph Chamberlain** across central Birmingham.",
+          "link": "Legal powers finally let cities replace damp courts with healthier housing."
+        }
+      ]
+    ],
+    "lesson_8": [
+      [
+        {
+          "title": "Booth 30%, Rowntree 28%",
+          "detail": "**Charles Booth** mapped London poverty at 30%, while **Seebohm Rowntree** showed 28% in York lacked food from low wages, age, or illness.",
+          "link": "Careful surveys smashed claims that poor Britons stayed hungry through laziness."
+        },
+        {
+          "title": "Boer War 40% unfit",
+          "detail": "During the **1899–1902 Boer War**, army doctors rejected roughly **40% of volunteers** suffering rickets, stunted frames, hunger, and rotting Victorian teeth.",
+          "link": "Alarming army rejection rates turned slum poverty into national security danger."
+        },
+        {
+          "title": "Fear of German rivals",
+          "detail": "Politicians feared unfit workers could never defend Britain's empire against **rising Germany**. Protecting national strength justified bold **state welfare spending** rapidly.",
+          "link": "Imperial defence fears persuaded cautious MPs to drop strict laissez-faire rules."
+        }
+      ],
+      [
+        {
+          "title": "School meals (1906)",
+          "detail": "The 1906 **Free School Meals Act** let councils feed hungry pupils, hitting 14 million yearly meals by **1914**, joined by medical checks (1907).",
+          "link": "Feeding children tackled rickets early and lifted learning inside city classrooms."
+        },
+        {
+          "title": "Pensions over 70 (1908)",
+          "detail": "Paid via **1909's People's Budget**, the 1908 **Old Age Pensions Act** gave five shillings weekly to poor Britons aged over seventy outside workhouses.",
+          "link": "Though many died younger, pensions ended complete dread of destitute old age."
+        },
+        {
+          "title": "National Insurance 1911",
+          "detail": "Workers paid 4d, employers 3d, and the state 2d weekly under **1911 National Insurance**. Only **insured male workers** got sick pay and doctors.",
+          "link": "Huge progress left wives, children, and pensioners paying steep doctor bills."
+        }
+      ],
+      [
+        {
+          "title": "1.5m children evacuated",
+          "detail": "In **September 1939**, **1.5 million city children** fled to country villages. Shocked rural hosts saw barefoot youngsters infested with lice and rickets.",
+          "link": "Mixing classes during evacuation exposed hidden slum poverty nationwide overnight."
+        },
+        {
+          "title": "EMS free war hospitals",
+          "detail": "The wartime **Emergency Medical Service** united council and charity hospitals under state command, treating bombed citizens **completely free** without charging bills.",
+          "link": "Unified wartime care proved one nationwide free health service worked smoothly."
+        },
+        {
+          "title": "Beveridge Report (1942)",
+          "detail": "Queued Britons bought **600,000 copies** of **William Beveridge's 1942 report** pledging to crush Five Giants — Want, Disease, Ignorance, Squalor, and Idleness.",
+          "link": "Overwhelming public enthusiasm carried Labour to victory promising Britain's 1948 NHS."
+        }
+      ]
+    ],
+    "lesson_9": [
+      [
+        {
+          "title": "Flanders mud sepsis",
+          "detail": "Fertilised **Flanders farm soil** packed gas gangrene bacteria deep into shrapnel wounds. Harsh **carbolic acid** burned living cells while missing deep pockets.",
+          "link": "Peacetime hospital habits collapsed fast against muddy trench infection surges."
+        },
+        {
+          "title": "Wound debridement cut",
+          "detail": "Frontline surgeons adopted **wound debridement**, cutting away dead flesh and muddy cloth under anaesthetic before leaving cuts open for **forty-eight hours**.",
+          "link": "Fresh air and dead-tissue trimming stopped deep soil germs multiplying indoors."
+        },
+        {
+          "title": "Carrel-Dakin bleach wash",
+          "detail": "French surgeon **Alexis Carrel** and chemist **Henry Dakin** gravity-fed mild fresh bleach solution through thin tubes every two hours sparing white blood cells.",
+          "link": "Gentle steady washing saved tens of thousands of shattered limbs safely."
+        }
+      ],
+      [
+        {
+          "title": "80% thigh breaks died",
+          "detail": "Early in **1914–15**, eighty per cent of soldiers with **broken thigh bones** died. Muscles pulled jagged ends across main arteries on bumpy stretchers.",
+          "link": "Extreme battlefield blood loss demanded urgent immobilisation right beside front trenches."
+        },
+        {
+          "title": "Thomas splint (Dec 1915)",
+          "detail": "In December 1915, Welsh surgeon **Robert Jones** deployed the rigid **Thomas splint** invented by his uncle, pulling broken legs straight and steady.",
+          "link": "Adapting a simple civilian metal frame halted deadly internal bleeding quickly."
+        },
+        {
+          "title": "Survival rose 20% to 82%",
+          "detail": "Training stretcher bearers to fit the splint rapidly lifted broken-thigh survival from **20% up to 82%** by **1916**, sparing thousands of lives.",
+          "link": "Fast simple teamwork achieved greater immediate impact than costly fragile machines."
+        }
+      ],
+      [
+        {
+          "title": "Mobile X-rays in trucks",
+          "detail": "RAMC teams mounted **mobile X-ray units** inside engine-powered trucks behind trenches, locating deep bullets without **blind metal probing** tearing arteries.",
+          "link": "Quicker pre-surgery scans sped operations and helped curb deadly gas gangrene."
+        },
+        {
+          "title": "20 petites Curies vans",
+          "detail": "Physicist **Marie Curie** fitted **twenty portable vans** nicknamed petites Curies along French lines, bringing battlefield radiography close to crowded clearing stations.",
+          "link": "Dedicated civilian scientists accelerated practical wartime imaging across Allied fronts."
+        },
+        {
+          "title": "Missed cloth & mud",
+          "detail": "Fragile glass tubes **overheated rapidly** while shell-torn roads shattered plates. Worse, X-rays passed straight through **wood, soil, and cloth** scraps.",
+          "link": "Surgeons still explored deep wounds manually because invisible cloth bred gangrene."
+        }
+      ]
+    ],
+    "lesson_10": [
+      [
+        {
+          "title": "Sodium citrate (1915)",
+          "detail": "Direct donor-to-patient tubes clotted swiftly during 1914 emergencies. In **1915**, Belgian and American doctors proved **sodium citrate** stopped bottling clots safely.",
+          "link": "Simple chemical additives freed medics from needing live donors bedside."
+        },
+        {
+          "title": "Glucose kept 4 weeks",
+          "detail": "Chilled citrated blood lasted just two days until **Rous and Turner (1916)** added **glucose sugar** feeding red cells inside iceboxes for four weeks.",
+          "link": "Longer shelf life let armies stockpile crates before major trench assaults."
+        },
+        {
+          "title": "Cambrai depot (Nov 1917)",
+          "detail": "Ahead of **November 1917's tank attack**, Captain **Oswald Robertson** packed twenty-two iced Type O bottles; eleven of twenty dying casualties survived.",
+          "link": "Robertson's battlefield blood bank transformed shock survival across modern medicine."
+        }
+      ],
+      [
+        {
+          "title": "Harvey Cushing (1917)",
+          "detail": "Operating near **Passchendaele** in 1917, American surgeon **Harvey Cushing** replaced risky ether with local pain injections avoiding dangerous brain swelling.",
+          "link": "Keeping skull patients awake made careful delicate neurosurgery finally survivable."
+        },
+        {
+          "title": "Magnets & silver clips",
+          "detail": "Cushing slid fine **surgical magnets** gently down wound tracks extracting steel shrapnel, then sealed tiny leaking blood vessels with **minute silver clips**.",
+          "link": "Gentle precision tools prevented lethal bleeding inside soft damaged brain tissue."
+        },
+        {
+          "title": "Deaths cut 54% to 29%",
+          "detail": "In three months, Cushing's slow skilled method slashed fatal **brain-surgery deaths** from **54% down to 29%**, reversing bleak 1914 expectations.",
+          "link": "Wartime skull techniques formed the lasting bedrock of peacetime neurosurgery."
+        }
+      ],
+      [
+        {
+          "title": "Harold Gillies (Sidcup)",
+          "detail": "New Zealand surgeon **Harold Gillies** opened **Queen's Hospital, Sidcup** in 1917, uniting dentists, sculptors, and mask-makers rebuilding shrapnel-torn faces.",
+          "link": "Focused specialist teamwork accelerated facial reconstruction far faster than peacetime wards."
+        },
+        {
+          "title": "Tubed pedicle grafts",
+          "detail": "Detached skin patches died without blood, so Gillies stitched chest or forehead flaps into **living tubes** keeping **blood flow intact** until healing.",
+          "link": "Tubed pedicle grafting prevented rot and revolutionised complex nose rebuilding."
+        },
+        {
+          "title": "Over 11,000 operations",
+          "detail": "Sidcup teams performed over **11,000 operations** restoring shattered jaws and cheeks. Artists also crafted **painted metal masks** hiding extreme bone loss.",
+          "link": "Plastic surgery gave badly scarred veterans confidence to face peacetime society."
+        }
+      ]
+    ],
+    "lesson_11": [
+      [
+        {
+          "title": "Alexander Fleming 1928",
+          "detail": "Haunted by harsh wartime carbolic failing inside deep wounds, Scottish scientist **Alexander Fleming** spotted bacteria-killing mould in September 1928 and named **penicillin**.",
+          "link": "Sharp observation turned a messy bench mistake into a medical landmark."
+        },
+        {
+          "title": "St Mary's mould spore",
+          "detail": "Returning to **St Mary's Hospital** in London, Fleming noticed a stray **green mould spore** clearing a sharp ring across dirty germ dishes.",
+          "link": "Gentle antibacterial mould showed promise against dangerous wound-infecting bacteria."
+        },
+        {
+          "title": "Unpurified & shelved",
+          "detail": "Fleming lacked chemistry skills to **purify crude juice**, which lost power fast inside animal blood. After **1929**, penicillin sat largely forgotten.",
+          "link": "Lucky discovery alone achieved nothing without later teams, funding, and factories."
+        }
+      ],
+      [
+        {
+          "title": "Florey & Chain (1938)",
+          "detail": "In 1938, Australian **Howard Florey** and chemist **Ernst Chain** revived Fleming's paper at Oxford, uniting skills and funds to extract pure penicillin.",
+          "link": "Dedicated chemical teamwork bridged the gap between lab dish and medicine."
+        },
+        {
+          "title": "8 mice test (May 1940)",
+          "detail": "In May 1940, Oxford infected **eight mice** with lethal germs. All **four treated mice** recovered briskly while the four untreated mice died.",
+          "link": "Decisive animal proof justified urgent human trials during dark wartime months."
+        },
+        {
+          "title": "Albert Alexander (1941)",
+          "detail": "Policeman **Albert Alexander** rallied in February 1941 after a septic rose-thorn scratch. Despite recycling urine doses, **supplies ran out** killing him.",
+          "link": "Tragic shortage proved tiny Oxford batches needed massive industrial factory backing."
+        }
+      ],
+      [
+        {
+          "title": "Peoria corn & melon",
+          "detail": "With Britain bombed, **Florey and Heatley** flew to Illinois in 1941. Growing mould in **corn-steep liquid** boosted yields two hundred times.",
+          "link": "American science solved bulk brewing faster than bombed British factories could."
+        },
+        {
+          "title": "2.3m D-Day doses (1944)",
+          "detail": "Huge US war cash funded **deep fermentation tanks** running nonstop. By **June 1944**, factories shipped 2.3 million doses straight to D-Day troops.",
+          "link": "Mass antibiotic output stopped wound gangrene and saved thousands of limbs."
+        },
+        {
+          "title": "1945 Nobel warning",
+          "detail": "Sharing the **1945 Nobel Prize** with Florey and Chain, Fleming warned half-finished doses bred tough **resistant microbes** surviving future treatments.",
+          "link": "His timely caution still shapes strict antibiotic prescriptions worldwide today."
+        }
+      ]
+    ],
+    "lesson_12": [
+      [
+        {
+          "title": "McIndoe saline baths",
+          "detail": "At East Grinstead, **Archibald McIndoe** replaced harsh tannic acid with gentle **saline baths** healing burned RAF pilots alongside his Guinea Pig Club.",
+          "link": "Modern burns reconstruction rebuilt both damaged faces and fragile emotional confidence."
+        },
+        {
+          "title": "Dried plasma banks",
+          "detail": "Britain's **National Blood Transfusion Service** produced volunteer **freeze-dried plasma** needing zero refrigeration, rescuing shocked casualties across deserts, oceans, and Normandy.",
+          "link": "Stable mobile storage smashed First World War limits on iced blood."
+        },
+        {
+          "title": "Prontosil pills (1932)",
+          "detail": "German chemist **Gerhard Domagk** proved red dye **Prontosil (1932)** cured blood poisoning. Cheap sulphonamide pills soon slashed childbed fever and pneumonia deaths.",
+          "link": "Synthetic antibacterial pills launched chemotherapy ahead of 1940s penicillin mass production."
+        }
+      ],
+      [
+        {
+          "title": "Ministry of Health 1919",
+          "detail": "Parliament formed the **Ministry of Health** in **1919** uniting hospital oversight, building on 1918 midwife training and Health Visitor infant programmes.",
+          "link": "Peacetime states permanently widened central responsibility for preventive public healthcare."
+        },
+        {
+          "title": "1930s slum clearance",
+          "detail": "Following **1919 Addison council homes**, **1930s slum clearance** laws demolished damp Victorian courts across major cities, replacing crowded cellars with airy estates.",
+          "link": "Cleaner family homes steadily lowered tuberculosis and deadly childhood chest fevers."
+        },
+        {
+          "title": "Immunisation campaigns",
+          "detail": "Wartime **diphtheria posters** urged parents to vaccinate youngsters, slashing deaths from over **3,000 toward hundreds**, alongside tetanus, whooping cough, and BCG.",
+          "link": "Free mass vaccination turned once-terrifying childhood killers into rare preventable illnesses."
+        }
+      ],
+      [
+        {
+          "title": "Aneurin Bevan (1946 Act)",
+          "detail": "Health Minister **Aneurin Bevan** steered the **1946 NHS Act** through Parliament following the 1942 Beveridge Report and Labour's decisive 1945 election win.",
+          "link": "Bold ministerial leadership turned wartime equality hopes into lasting national law."
+        },
+        {
+          "title": "90% doctors opposed",
+          "detail": "Over **90% of doctors** resisted via the **British Medical Association**, fearing state salaries. Bevan compromised using per-patient fees and private pay beds.",
+          "link": "Pragmatic deals ended fierce opposition without weakening free patient care rights."
+        },
+        {
+          "title": "NHS free (5 July 1948)",
+          "detail": "On **5 July 1948**, Britain's **NHS** opened hospitals, GPs, dentists, and spectacles free at point of use for every citizen nationwide.",
+          "link": "Unequal wage-based care ended, crowning a century from miasma to universal health."
+        }
+      ]
+    ]
+  }
+}

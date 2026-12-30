@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-29T23:36:04.525Z",
+  "updatedAt": "2026-12-30T00:42:57.587Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -19231,6 +19231,90 @@
       "bytes": 2129024,
       "mtimeMs": 1798585098102,
       "uploadedAt": "2026-12-29T23:36:04.525Z"
+    },
+    "pdfs/igcse_edexcel_cold_war_1min_revision_pack.pdf": {
+      "sha256": "061ef7f5c8e7dd00b86b16baf786b8bd9e86c350154caf202c2064d839f8dead",
+      "md5": "7bf687870a4223ec438d93b1c695dcbf",
+      "bytes": 1643805,
+      "mtimeMs": 1798588751594,
+      "uploadedAt": "2026-12-30T00:42:57.135Z"
+    },
+    "pdfs/igcse_edexcel_medicine_1min_revision_pack.pdf": {
+      "sha256": "1af2b02147d5920455a8740f332329605c920ad602459726727a1c8c850a5491",
+      "md5": "86f9250773c603cbc6cb73098d12d4c0",
+      "bytes": 1876622,
+      "mtimeMs": 1798588772063,
+      "uploadedAt": "2026-12-30T00:42:57.216Z"
+    },
+    "pdfs/igcse_edexcel_medicine_1min_revision_cards.pdf": {
+      "sha256": "e389a4dc9369471cd4630ded4568ebf9651b74be8585613ee5584d565bd0f8a0",
+      "md5": "fda192b6aa9b7d0d7e0841b26c067a6d",
+      "bytes": 2382285,
+      "mtimeMs": 1798588791267,
+      "uploadedAt": "2026-12-30T00:42:57.258Z"
+    },
+    "pdfs/igcse_edexcel_usa_1min_revision_pack.pdf": {
+      "sha256": "abe0785276092bdf5d289cb74f73c439f6f7a68682dfbe0ca8844980762c7dd3",
+      "md5": "8c70467d838176bc2f7f0e5be0c06f56",
+      "bytes": 1566914,
+      "mtimeMs": 1798588765002,
+      "uploadedAt": "2026-12-30T00:42:57.279Z"
+    },
+    "pdfs/igcse_edexcel_cold_war_1min_revision_cards.pdf": {
+      "sha256": "0ebf5e292763d2283108cefdbc4d2f2727c5091d809467a432ec2d54178c513d",
+      "md5": "1fe39e14c1f87ffeecbc46205a64e92a",
+      "bytes": 2149837,
+      "mtimeMs": 1798588766168,
+      "uploadedAt": "2026-12-30T00:42:57.296Z"
+    },
+    "pdfs/igcse_edexcel_germany_1min_revision_cards.pdf": {
+      "sha256": "2af0aeb1dae8d79010bbb73477e637578949667f36de4900acbc5536846b7e46",
+      "md5": "391880fdc72ee89099ce48894b6ccf91",
+      "bytes": 2243833,
+      "mtimeMs": 1798588758224,
+      "uploadedAt": "2026-12-30T00:42:57.297Z"
+    },
+    "pdfs/igcse_edexcel_germany_1min_revision_pack.pdf": {
+      "sha256": "158aa9cdf763b68c6f8b9ac50f1b077a6eefc1e7b350736bd767abcb05ecc461",
+      "md5": "b6ecf63e93905414bb8601e14efca81b",
+      "bytes": 1751640,
+      "mtimeMs": 1798588745754,
+      "uploadedAt": "2026-12-30T00:42:57.306Z"
+    },
+    "pdfs/igcse_edexcel_usa_1min_revision_cards.pdf": {
+      "sha256": "653227a95f8b33311951828beeef865b6e033d2beebdf73acc9c8e3677df5e0f",
+      "md5": "0b52be7b1932161d4365c40d7e481014",
+      "bytes": 2079042,
+      "mtimeMs": 1798588783303,
+      "uploadedAt": "2026-12-30T00:42:57.313Z"
+    },
+    "pdfs/igcse_edexcel_ussr_1min_revision_pack.pdf": {
+      "sha256": "6f647b59da8f8b1ec50ea91a7c1a5b0d9141c61e99d85feb90a505e15c08cf0b",
+      "md5": "9d82ebf6b48736aa2b94c41d7e9edadc",
+      "bytes": 1669246,
+      "mtimeMs": 1798588758258,
+      "uploadedAt": "2026-12-30T00:42:57.488Z"
+    },
+    "pdfs/igcse_edexcel_ussr_1min_revision_cards.pdf": {
+      "sha256": "b3d58a32a29d14e97572ee434af63aa8469093652989de3f70ec6141ca429842",
+      "md5": "e080ad41672e7d53f8b53a8a36b1364f",
+      "bytes": 2152328,
+      "mtimeMs": 1798588774416,
+      "uploadedAt": "2026-12-30T00:42:57.511Z"
+    },
+    "pdfs/igcse_edexcel_ww1_1min_revision_pack.pdf": {
+      "sha256": "9f4aab21519faadf059bae902d786c733143b42398b1845d3939dbc73e0d23c7",
+      "md5": "0767e5a51bb710daec8abd76e5065ef0",
+      "bytes": 1687980,
+      "mtimeMs": 1798588779769,
+      "uploadedAt": "2026-12-30T00:42:57.548Z"
+    },
+    "pdfs/igcse_edexcel_ww1_1min_revision_cards.pdf": {
+      "sha256": "31e6babc0fe9c105644eb1632529cbcefd81b596691d07ad02b7f0c22a2afa38",
+      "md5": "bfac6f2101a37c939fbc2baf41117fa8",
+      "bytes": 2172204,
+      "mtimeMs": 1798588799690,
+      "uploadedAt": "2026-12-30T00:42:57.586Z"
     }
   }
 }
