@@ -440,7 +440,7 @@ function renderFrontCover() {
           </div>
           <div style="display: flex; flex-direction: column; align-items: center; background: #ffffff; padding: 2.5px; border-radius: 3px; flex-shrink: 0;">
             <div style="width: 13mm; height: 13mm;">${hubQr}</div>
-            <span data-qr-caption style="font-family: 'Inter', sans-serif; font-size: 5.5pt; font-weight: 900; color: #0f172a; text-transform: uppercase; margin-top: 1px;">Audio &bull; App</span>
+            <span data-qr-caption style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; color: #0f172a; text-transform: uppercase; margin-top: 1px;">Audio &bull; App</span>
           </div>
         </div>
         <div style="display: grid; grid-template-columns: 1.4fr 0.9fr 0.7fr; gap: 8px; margin-top: 4px; padding-top: 4px; border-top: 1px solid rgba(255,255,255,0.28); font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700;">
@@ -514,32 +514,32 @@ function renderFrontCover() {
   </div>`;
 }
 
-function renderMonochromeSourceBox(src, heightMm = 36) {
+function renderMonochromeSourceBox(src, heightMm = 34) {
   const b64 = src.image ? getBase64Image(src.image) : '';
   if (b64) {
     return `
-      <div style="border: 1.2px solid #000000; border-radius: 2.5px; padding: 3px 5.5px; background: #f4f4f5; display: flex; flex-direction: column;">
-        <div style="font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 900; text-transform: uppercase; border-bottom: 0.8px solid #000000; padding-bottom: 1px; margin-bottom: 2px;">
+      <div style="border: 1.2px solid #000000; border-radius: 2.5px; padding: 4px 6px; background: #f4f4f5; display: flex; flex-direction: column;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-transform: uppercase; border-bottom: 0.9px solid #000000; padding-bottom: 1.5px; margin-bottom: 2.5px; line-height: 1.15;">
           Source ${esc(src.letter)} &bull; ${esc(src.title)}
         </div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 5.5pt; font-style: italic; color: #000000; line-height: 1.14; margin-bottom: 2px;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-style: italic; color: #000000; line-height: 1.2; margin-bottom: 3px;">
           ${esc(src.provenance)}
         </div>
-        <div style="height: ${heightMm}mm; background: #ffffff; border: 0.8px solid #000000; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 1.5px;">
+        <div style="height: ${heightMm}mm; background: #ffffff; border: 0.8px solid #000000; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 2px; margin-top: auto;">
           <img src="${b64}" alt="${esc(src.image_alt || src.title)}" style="max-width: 100%; max-height: 100%; object-fit: contain; filter: grayscale(100%) contrast(1.12);">
         </div>
       </div>`;
   }
   const quoteText = String(src.quote || src.text || src.caption || '').trim();
   return `
-      <div style="border: 1.2px solid #000000; border-radius: 2.5px; padding: 3.5px 6px; background: #f4f4f5; display: flex; flex-direction: column;">
-        <div style="font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 900; text-transform: uppercase; border-bottom: 0.8px solid #000000; padding-bottom: 1px; margin-bottom: 2px;">
+      <div style="border: 1.2px solid #000000; border-radius: 2.5px; padding: 5px 7.5px; background: #f4f4f5; display: flex; flex-direction: column;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-transform: uppercase; border-bottom: 0.9px solid #000000; padding-bottom: 1.5px; margin-bottom: 2.5px; line-height: 1.15;">
           Source ${esc(src.letter)} &bull; ${esc(src.title)}
         </div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 5.6pt; font-style: italic; color: #000000; line-height: 1.14; margin-bottom: 2.5px;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-style: italic; color: #000000; line-height: 1.2; margin-bottom: 3px;">
           ${esc(src.provenance)}
         </div>
-        <div style="font-family: 'Georgia', serif; font-size: 6.7pt; color: #000000; line-height: 1.26;">
+        <div style="font-family: 'Georgia', serif; font-size: 10.0pt; color: #000000; line-height: 1.38; padding-top: 4px;">
           &ldquo;${esc(quoteText)}&rdquo;
         </div>
       </div>`;
@@ -576,14 +576,14 @@ function renderLessonSpread(cfg) {
         ${cfg.task2.methodCells
           .map(
             ([h, b], idx) => `
-          <div style="padding: 2.5px 5px; ${idx < 2 ? 'border-right: 1px solid #000000;' : ''} font-family: 'Inter', sans-serif; font-size: 6.0pt; line-height: 1.15;">
+          <div style="padding: 3.5px 6px; ${idx < 2 ? 'border-right: 1px solid #000000;' : ''} font-family: 'Inter', sans-serif; font-size: 7.8pt; line-height: 1.2;">
             <strong style="display: block; text-transform: uppercase;">${h}</strong>
             <span>${b}</span>
           </div>`,
           )
           .join('')}
       </div>
-      <div style="padding: 2px 6px; background: #ffffff; font-family: 'Inter', sans-serif; font-size: 6.0pt; color: #000000; line-height: 1.15;">
+      <div style="padding: 3px 6px; background: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.8pt; color: #000000; line-height: 1.2;">
         <strong>Bridge From Left Page:</strong> Draw evidence from Stages 1–5 &bull; <strong>Connectives:</strong> ${cfg.task2.connectives}
       </div>`;
 
@@ -601,16 +601,16 @@ function renderLessonSpread(cfg) {
       ? `
       <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 3.5px 7px; margin-bottom: 3.5px; background: #ffffff; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px; gap: 8px;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase;">${cfg.task1.header}</strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 900; border: 1.3px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
+          <strong style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-transform: uppercase;">${cfg.task1.header}</strong>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; border: 1.3px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
         </div>
-        <div style="display: grid; grid-template-columns: 58mm 1fr; gap: 7px; align-items: start; margin-bottom: 2px;">
-          ${renderMonochromeSourceBox(src0, 34)}
+        <div style="display: grid; grid-template-columns: 62mm 1fr; gap: 7px; align-items: start; margin-bottom: 2px;">
+          ${renderMonochromeSourceBox(src0, 32)}
           <div style="display: flex; flex-direction: column;">
-            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.1pt; font-weight: 800; color: #000000; line-height: 1.16; margin-bottom: 2px;">
+            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.2pt; font-weight: 800; color: #000000; line-height: 1.18; margin-bottom: 2px;">
               ${formatMarksNowrap(esc(cfg.task1.stem))}
             </div>
-            <div style="font-family: 'Inter', sans-serif; font-size: 5.9pt; color: #000000; margin-bottom: 1.5px; border-top: 0.8px dashed #000000; padding-top: 1.5px;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; color: #000000; line-height: 1.18; margin-bottom: 1.5px; border-top: 0.8px dashed #000000; padding-top: 2px; margin-top: 3px;">
               ${cfg.task1.method}
             </div>
             <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000; box-sizing: border-box;"></div>
@@ -623,14 +623,14 @@ function renderLessonSpread(cfg) {
       : `
       <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 3.5px 7px; margin-bottom: 3.5px; background: #ffffff; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px; gap: 8px;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase;">${cfg.task1.header}</strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 900; border: 1.3px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
+          <strong style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-transform: uppercase;">${cfg.task1.header}</strong>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; border: 1.3px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
         </div>
         ${src0 ? `<div style="margin-bottom: 2.5px;">${renderMonochromeSourceBox(src0, 26)}</div>` : ''}
-        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.2pt; font-weight: 800; color: #000000; line-height: 1.15; margin-bottom: 1.5px;">
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.2pt; font-weight: 800; color: #000000; line-height: 1.18; margin-bottom: 1.5px;">
           ${formatMarksNowrap(esc(cfg.task1.stem))}
         </div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 5.9pt; color: #000000; margin-bottom: 1px; border-top: 0.8px dashed #000000; padding-top: 1.5px;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; color: #000000; line-height: 1.18; margin-bottom: 1px; border-top: 0.8px dashed #000000; padding-top: 2px; margin-top: 3px;">
           ${cfg.task1.method}
         </div>
         <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000; box-sizing: border-box;"></div>
@@ -642,12 +642,12 @@ function renderLessonSpread(cfg) {
     rectoContentHtml = `
       ${q1BlockHtml}
       <div style="border: 1.3px solid #000000; border-radius: 3px; overflow: hidden; margin-bottom: 2.5px; background: #ffffff; flex-shrink: 0;">
-        <div style="padding: 3px 7px; border-bottom: 1px solid #000000; background: #ffffff;">
+        <div style="padding: 3.5px 7px; border-bottom: 1px solid #000000; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px; gap: 8px;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase;">${cfg.task2.header}</strong>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 900; border: 1.3px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 8</span>
+            <strong style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-transform: uppercase;">${cfg.task2.header}</strong>
+            <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; border: 1.3px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 8</span>
           </div>
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.3pt; font-weight: 800; color: #000000; line-height: 1.16;">
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.4pt; font-weight: 800; color: #000000; line-height: 1.18;">
             ${formatMarksNowrap(esc(cfg.task2.stem))}
           </div>
         </div>
@@ -658,16 +658,16 @@ function renderLessonSpread(cfg) {
     rectoHeaderLabel = `${cfg.code} &bull; AQA Paper 1 Section B (8145/1B/A) Dedicated Source Utility Practice`;
     rectoRightBadge = '12 Marks &bull; 15 Minutes';
     rectoContentHtml = `
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5px; margin-bottom: 3.5px; flex-shrink: 0;">
-        ${cfg.printedSources.slice(0, 2).map((s) => renderMonochromeSourceBox(s, 36)).join('')}
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5px; margin-bottom: 4px; flex-shrink: 0;">
+        ${cfg.printedSources.slice(0, 2).map((s) => renderMonochromeSourceBox(s, 34)).join('')}
       </div>
       <div style="border: 1.3px solid #000000; border-radius: 3px; overflow: hidden; margin-bottom: 3px; background: #ffffff; flex-shrink: 0;">
-        <div style="padding: 3.5px 7px; border-bottom: 1px solid #000000; background: #ffffff;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px; gap: 8px;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase;">${cfg.task2.header}</strong>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.9pt; font-weight: 900; border: 1.3px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 12</span>
+        <div style="padding: 4px 7px; border-bottom: 1px solid #000000; background: #ffffff;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px; gap: 8px;">
+            <strong style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-transform: uppercase;">${cfg.task2.header}</strong>
+            <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; border: 1.3px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 12</span>
           </div>
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.5pt; font-weight: 800; color: #000000; line-height: 1.16;">
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.6pt; font-weight: 800; color: #000000; line-height: 1.2;">
             ${formatMarksNowrap(esc(cfg.task2.stem))}
           </div>
         </div>
@@ -681,23 +681,23 @@ function renderLessonSpread(cfg) {
       <div style="border: 1.5px solid #000000; border-radius: 3px; overflow: hidden; margin-bottom: 3.5px; background: #ffffff; flex-shrink: 0;">
         <div style="padding: 4.5px 8px; border-bottom: 1.1px solid #000000; background: #ffffff;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px; gap: 8px;">
-            <strong style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 900; text-transform: uppercase;">${cfg.task2.header}</strong>
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; border: 1.3px solid #000000; padding: 1px 7px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 16 &nbsp;+&nbsp; &nbsp;&nbsp;&nbsp; / 4 SPaG</span>
+            <strong style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-transform: uppercase;">${cfg.task2.header}</strong>
+            <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; border: 1.3px solid #000000; padding: 1px 7px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 16 &nbsp;+&nbsp; &nbsp;&nbsp;&nbsp; / 4 SPaG</span>
           </div>
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 900; color: #000000; line-height: 1.2;">
+          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.0pt; font-weight: 900; color: #000000; line-height: 1.22;">
             ${formatMarksNowrap(esc(cfg.task2.stem))}
           </div>
         </div>
         ${methodStripHtml}
         <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; border-top: 1px solid #000000; background: #ffffff;">
-          <div style="padding: 2.5px 6px; border-right: 1px solid #000000; min-height: 15mm;">
-            <div style="font-family: 'Inter', sans-serif; font-size: 5.8pt; font-weight: 900; text-transform: uppercase;">Plan Box 1 &bull; Named Factor Evidence:</div>
+          <div style="padding: 3px 6px; border-right: 1px solid #000000; min-height: 15mm;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; text-transform: uppercase; line-height: 1.16;">Plan Box 1 &bull; Named Factor Evidence:</div>
           </div>
-          <div style="padding: 2.5px 6px; border-right: 1px solid #000000; min-height: 15mm;">
-            <div style="font-family: 'Inter', sans-serif; font-size: 5.8pt; font-weight: 900; text-transform: uppercase;">Plan Box 2 &bull; Other Factor(s) Evidence:</div>
+          <div style="padding: 3px 6px; border-right: 1px solid #000000; min-height: 15mm;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; text-transform: uppercase; line-height: 1.16;">Plan Box 2 &bull; Other Factor(s) Evidence:</div>
           </div>
-          <div style="padding: 2.5px 6px; min-height: 15mm;">
-            <div style="font-family: 'Inter', sans-serif; font-size: 5.8pt; font-weight: 900; text-transform: uppercase;">Plan Box 3 &bull; Interaction &amp; Overall Verdict:</div>
+          <div style="padding: 3px 6px; min-height: 15mm;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 900; text-transform: uppercase; line-height: 1.16;">Plan Box 3 &bull; Interaction &amp; Overall Verdict:</div>
           </div>
         </div>
       </div>
@@ -709,10 +709,10 @@ function renderLessonSpread(cfg) {
   <div class="page page-container recto-page interior-monochrome" id="page-${cfg.rightPage}" style="padding: 4mm 6mm;">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
       <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 3px; flex-shrink: 0;">
-        <span style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px;">
+        <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-transform: uppercase; letter-spacing: 0.3px;">
           ${rectoHeaderLabel}
         </span>
-        <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase;">
+        <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 800; text-transform: uppercase;">
           ${rectoRightBadge}
         </span>
       </div>
@@ -731,16 +731,16 @@ function renderCentrefoldCanvas() {
       .map(
         (b) => `
       <div style="position: relative; z-index: 2; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 0; padding: 4px 0;">
-        <div style="display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%;">
-          <div style="flex: 1; text-align: right; font-family: 'Inter', sans-serif; font-size: 5.8pt; font-weight: 800; color: #000000; text-transform: uppercase; line-height: 1.14;">
+        <div style="display: flex; align-items: center; justify-content: center; gap: 4px; width: 100%;">
+          <div style="flex: 1; text-align: right; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #000000; text-transform: uppercase; line-height: 1.18;">
             &#9666; ${esc(b.leftCue)}
           </div>
-          <div style="background: #000000; color: #ffffff; padding: 3.5px 8px; border-radius: 20px; font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; text-align: center; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; box-shadow: 0 0 0 5px #ffffff; border: 1.4px solid #000000; flex-shrink: 0;">
-            <span style="background: #ffffff; color: #000000; padding: 1px 4.5px; border-radius: 10px; font-size: 5.8pt; font-weight: 900;">${esc(b.date)}</span>
+          <div style="background: #000000; color: #ffffff; padding: 3px 6.5px; border-radius: 20px; font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-align: center; white-space: nowrap; display: inline-flex; align-items: center; gap: 3px; box-shadow: 0 0 0 4px #ffffff; border: 1.4px solid #000000; flex-shrink: 0;">
+            <span style="background: #ffffff; color: #000000; padding: 1px 4px; border-radius: 10px; font-size: 7.5pt; font-weight: 900;">${esc(b.date)}</span>
             <span style="color: #ffffff;">${esc(b.title)}</span>
-            <span style="font-size: 5.6pt; font-weight: 700; color: #ffffff;">(${esc(b.part)})</span>
+            <span style="font-size: 7.5pt; font-weight: 700; color: #ffffff;">(${esc(b.part)})</span>
           </div>
-          <div style="flex: 1; text-align: left; font-family: 'Inter', sans-serif; font-size: 5.8pt; font-weight: 800; color: #000000; text-transform: uppercase; line-height: 1.14;">
+          <div style="flex: 1; text-align: left; font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 800; color: #000000; text-transform: uppercase; line-height: 1.18;">
             ${esc(b.rightCue)} &#9656;
           </div>
         </div>
@@ -753,13 +753,13 @@ function renderCentrefoldCanvas() {
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%; position: relative;">
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 4px; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">Master Mind-Map Canvas &bull; Part I</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 800; text-transform: uppercase;">1894–1917: Causes &amp; Trench Stalemate</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">Master Mind-Map Canvas &bull; Part I</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 800; text-transform: uppercase;">1894–1917: Causes &amp; Trench Stalemate</span>
         </div>
-        <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.4pt; color: #000000; margin: 1px 0 2px 0; font-weight: 900; line-height: 1.15;">
+        <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.6pt; color: #000000; margin: 1px 0 2px 0; font-weight: 900; line-height: 1.15;">
           Open Center-Spine Specification Canvas (Turning Points 1–6)
         </h2>
-        <div style="border: 1.2px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 6.5pt; color: #000000; line-height: 1.18;">
+        <div style="border: 1.2px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 2.5px 6px; font-family: 'Inter', sans-serif; font-size: 7.8pt; color: #000000; line-height: 1.2;">
           <strong>HOW TO USE THIS CANVAS (pp. 26–27):</strong> Branch key causes, alliances, and dates into the open space on the left, and direct military/diplomatic consequences into the open space on the right, using retrieval before checking your textbook.
         </div>
       </div>
@@ -768,7 +768,7 @@ function renderCentrefoldCanvas() {
         ${renderNodes(CENTREFOLD_DATA.leftNodes)}
       </div>
       <div style="display: flex; justify-content: flex-end; align-items: center; padding: 0 2px 1px 0; flex-shrink: 0;">
-        <span style="font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 800; text-transform: uppercase;">Continues Across Page 27 (1916–1918) &#10132;</span>
+        <span style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 800; text-transform: uppercase;">Continues Across Page 27 (1916–1918) &#10132;</span>
       </div>
       ${renderClassicFooter(26)}
     </div>
@@ -779,19 +779,19 @@ function renderCentrefoldCanvas() {
       <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #000000; padding-bottom: 2.5px; margin-bottom: 4px; flex-shrink: 0; gap: 8px;">
         <div style="flex: 1; min-width: 0;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-            <span style="font-family: 'Inter', sans-serif; font-size: 7.4pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">Master Mind-Map Canvas &bull; Part II</span>
-            <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase;">Interactive 5-Ring Mind Map &rarr;</span>
+            <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1.5px 7px; border-radius: 2px;">Master Mind-Map Canvas &bull; Part II</span>
+            <span style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 800; text-transform: uppercase;">Interactive 5-Ring Mind Map &rarr;</span>
           </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.4pt; color: #000000; margin: 1px 0 2px 0; font-weight: 900; line-height: 1.15;">
+          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.6pt; color: #000000; margin: 1px 0 2px 0; font-weight: 900; line-height: 1.15;">
             Attrition, Sea Power, 1917 Shifts &amp; Allied Victory (Turning Points 7–12)
           </h2>
-          <div style="border: 1.2px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 2px 6px; font-family: 'Inter', sans-serif; font-size: 6.5pt; color: #000000; line-height: 1.18;">
+          <div style="border: 1.2px solid #000000; border-radius: 2.5px; background: #ffffff; padding: 2.5px 6px; font-family: 'Inter', sans-serif; font-size: 7.8pt; color: #000000; line-height: 1.2;">
             <strong>CHECK &amp; REVISE:</strong> Test every causal link from Verdun (1916) to the Armistice (11 November 1918) before sitting the Consolidation Workout (pp. 28–29) and Closed-Book Mini-Mock (pp. 30–31).
           </div>
         </div>
         <div style="display: flex; flex-direction: column; align-items: center; flex-shrink: 0;">
           <div style="width: 12.5mm; height: 12.5mm; border: 1.1px solid #000000; padding: 1px; background: #ffffff;">${qrSvg}</div>
-          <span style="font-family: 'Inter', sans-serif; font-size: 4.8pt; font-weight: 900; text-transform: uppercase; margin-top: 1px; white-space: nowrap;">Course Hub</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 900; text-transform: uppercase; margin-top: 1px; white-space: nowrap;">Course Hub</span>
         </div>
       </div>
       <div style="position: relative; flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-height: 0; margin: 4px 0 2px 0;">
@@ -799,7 +799,7 @@ function renderCentrefoldCanvas() {
         ${renderNodes(CENTREFOLD_DATA.rightNodes)}
       </div>
       <div style="display: flex; justify-content: flex-end; align-items: center; padding: 0 2px 1px 0; flex-shrink: 0;">
-        <span style="font-family: 'Inter', sans-serif; font-size: 6.4pt; font-weight: 800; text-transform: uppercase;">24-Year WWI Arc Complete (1894–1918) &#10132;</span>
+        <span style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 800; text-transform: uppercase;">24-Year WWI Arc Complete (1894–1918) &#10132;</span>
       </div>
       ${renderClassicFooter(27)}
     </div>
@@ -811,8 +811,8 @@ function renderWorkoutSpread() {
     .map(
       (item) => `
       <tr style="border-bottom: 1px solid #000000;">
-        <td style="width: 8mm; text-align: center; font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; border-right: 1px solid #000000; padding: 2.5px 2px;">${item.letter}</td>
-        <td style="padding: 2.5px 5px; font-family: 'Georgia', serif; font-size: 7.0pt; line-height: 1.14; border-right: 1px solid #000000;">${esc(item.event)}</td>
+        <td style="width: 8mm; text-align: center; font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; border-right: 1px solid #000000; padding: 2px 2px;">${item.letter}</td>
+        <td style="padding: 2px 4.5px; font-family: 'Georgia', serif; font-size: 8.0pt; line-height: 1.18; border-right: 1px solid #000000;">${esc(item.event)}</td>
         <td style="width: 21mm; text-align: center; border-right: 1px solid #000000; padding: 2px 4px;"><div style="border-bottom: 1.1px solid #000000; height: 11px; width: 100%;"></div></td>
         <td style="width: 14mm; text-align: center; padding: 2px 3px;"><span style="display: inline-block; width: 16px; height: 14px; border: 1.2px solid #000000; border-radius: 2px;"></span></td>
       </tr>`,
@@ -824,8 +824,8 @@ function renderWorkoutSpread() {
       (row) => `
       <div style="border: 1.2px solid #000000; border-radius: 2.5px; padding: 2.5px 6px; background: #ffffff; flex: 1; min-height: 0; display: flex; flex-direction: column;">
         <div style="flex-shrink: 0; margin-bottom: 1px;">
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; color: #000000;">${esc(row.cause)}</div>
-          <div style="font-family: 'Inter', sans-serif; font-size: 6.0pt; font-style: italic; color: #000000;">${esc(row.prompt)}</div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; color: #000000; line-height: 1.15;">${esc(row.cause)}</div>
+          <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-style: italic; color: #000000; line-height: 1.15;">${esc(row.prompt)}</div>
         </div>
         <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start;"></div>
       </div>`,
@@ -835,20 +835,20 @@ function renderWorkoutSpread() {
   const renderVisualQ1Drill = (dr, idx) => {
     const b64 = getBase64Image(dr.image);
     return `
-      <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 3px 7px; margin-bottom: 3.5px; background: #ffffff; flex-shrink: 0;">
+      <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 3px 7px; margin-bottom: 3px; background: #ffffff; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 1.5px;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 6.7pt; font-weight: 900; text-transform: uppercase;">Q1 Visual Drill ${idx + 1} &bull; ${esc(dr.sourceTitle)} (5 mins)</strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; border: 1.2px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap; flex-shrink: 0;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
+          <strong style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; text-transform: uppercase;">Q1 Visual Drill ${idx + 1} &bull; ${esc(dr.sourceTitle)} (5 mins)</strong>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; border: 1.2px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5; white-space: nowrap; flex-shrink: 0;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
         </div>
-        <div style="display: grid; grid-template-columns: 58mm 1fr; gap: 6px; align-items: start;">
-          <div style="border: 1px solid #000000; padding: 2px; background: #f4f4f5;">
-            <div style="height: 36mm; background: #ffffff; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+        <div style="display: grid; grid-template-columns: 60mm 1fr; gap: 6px; align-items: start;">
+          <div style="border: 1px solid #000000; padding: 2px 3px; background: #f4f4f5;">
+            <div style="height: 30mm; background: #ffffff; display: flex; align-items: center; justify-content: center; overflow: hidden;">
               <img src="${b64}" alt="${esc(dr.sourceTitle)}" style="max-width: 100%; max-height: 100%; object-fit: contain; filter: grayscale(100%) contrast(1.12);">
             </div>
-            <div style="font-family: 'Inter', sans-serif; font-size: 5.0pt; font-style: italic; line-height: 1.12; margin-top: 1.5px;">${esc(dr.provenance)}</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-style: italic; line-height: 1.15; margin-top: 1.5px;">${esc(dr.provenance)}</div>
           </div>
           <div>
-            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.0pt; font-weight: 800; color: #000000; line-height: 1.15; margin-bottom: 1px;">${formatMarksNowrap(esc(dr.question))}</div>
+            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 800; color: #000000; line-height: 1.17; margin-bottom: 1.5px;">${formatMarksNowrap(esc(dr.question))}</div>
             <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000; box-sizing: border-box;"></div>
             <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000; box-sizing: border-box;"></div>
             <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000; box-sizing: border-box;"></div>
@@ -862,21 +862,21 @@ function renderWorkoutSpread() {
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
       <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 3.5px; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">Master Consolidation Workout &bull; Chronology &amp; Causation</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; border: 1.2px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5;">Score: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 14</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">Master Consolidation Workout &bull; Chronology &amp; Causation</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; border: 1.2px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5;">Score: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 14</span>
         </div>
-        <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.0pt; color: #000000; margin: 0; font-weight: 900; line-height: 1.14;">
+        <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.2pt; color: #000000; margin: 0; font-weight: 900; line-height: 1.14;">
           Sequencing the First World War (1894–1918) &amp; Causal Links
         </h2>
       </div>
-      <div style="border: 1.3px solid #000000; border-radius: 3px; overflow: hidden; margin-bottom: 3.5px; flex-shrink: 0;">
-        <div style="background: #f4f4f5; border-bottom: 1.2px solid #000000; padding: 2px 7px; font-family: 'Inter', sans-serif; font-size: 6.5pt; font-weight: 900; display: flex; justify-content: space-between;">
-          <span>TASK A &bull; Number Events A–J in Chronological Order (1 = Earliest, 10 = Latest) &amp; Write the Date</span>
+      <div style="border: 1.3px solid #000000; border-radius: 3px; overflow: hidden; margin-bottom: 3px; flex-shrink: 0;">
+        <div style="background: #f4f4f5; border-bottom: 1.2px solid #000000; padding: 2px 7px; font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; display: flex; justify-content: space-between;">
+          <span>TASK A &bull; Number Events A–J in Chronological Order (1–10) &amp; Write the Date</span>
           <span>[10 Marks]</span>
         </div>
         <table style="width: 100%; border-collapse: collapse;">
           <thead>
-            <tr style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 5.9pt; text-transform: uppercase;">
+            <tr style="background: #000000; color: #ffffff; font-family: 'Inter', sans-serif; font-size: 7.5pt; text-transform: uppercase;">
               <th style="padding: 1.5px; border-right: 1px solid #ffffff;">ID</th>
               <th style="padding: 1.5px 5px; text-align: left; border-right: 1px solid #ffffff;">AQA 8145/1B/A Specification Turning Point</th>
               <th style="padding: 1.5px; border-right: 1px solid #ffffff;">Month / Year</th>
@@ -887,8 +887,8 @@ function renderWorkoutSpread() {
         </table>
       </div>
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px; flex-shrink: 0;">
-        <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase;">TASK B &bull; Cause &rarr; Direct Strategic Consequence Chain</span>
-        <span style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 900;">[4 Marks]</span>
+        <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; text-transform: uppercase;">TASK B &bull; Cause &rarr; Direct Strategic Consequence Chain</span>
+        <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900;">[4 Marks]</span>
       </div>
       <div style="display: flex; flex-direction: column; flex: 1; min-height: 0; gap: 2.5px; margin-bottom: 2px;">${causeRowsHtml}</div>
       ${renderClassicFooter(28)}
@@ -897,12 +897,12 @@ function renderWorkoutSpread() {
 
   <div class="page page-container recto-page interior-monochrome" id="page-29" style="padding: 4mm 6mm;">
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
-      <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 3.5px; flex-shrink: 0;">
+      <div style="border-bottom: 2px solid #000000; padding-bottom: 2px; margin-bottom: 3px; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">Exam Workout &bull; AQA Q1 Visual Sources &amp; Q3 Account</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 800; text-transform: uppercase;">16 Marks Total &bull; 20 Minutes</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 6px; border-radius: 2px;">Exam Workout &bull; AQA Q1 Visual Sources &amp; Q3 Account</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 800; text-transform: uppercase;">16 Marks Total &bull; 20 Minutes</span>
         </div>
-        <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.0pt; color: #000000; margin: 0; font-weight: 900; line-height: 1.14;">
+        <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 10.2pt; color: #000000; margin: 0; font-weight: 900; line-height: 1.14;">
           Rapid AQA Paper 1B Visual Evidence &amp; Victory Account Drills
         </h2>
       </div>
@@ -910,13 +910,13 @@ function renderWorkoutSpread() {
       ${renderVisualQ1Drill(WORKOUT_DATA.q1Drill1, 0)}
       ${renderVisualQ1Drill(WORKOUT_DATA.q1Drill2, 1)}
 
-      <div style="flex: 1; min-height: 0; border: 1.3px solid #000000; border-radius: 3px; padding: 4px 7px; display: flex; flex-direction: column; background: #ffffff; margin-bottom: 2px;">
+      <div style="flex: 1; min-height: 0; border: 1.3px solid #000000; border-radius: 3px; padding: 3.5px 7px; display: flex; flex-direction: column; background: #ffffff; margin-bottom: 2px;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5px; flex-shrink: 0;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; text-transform: uppercase;">Q3 Drill &bull; Write an Account of 1918 Allied Victory (10 mins)</strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; border: 1.2px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 8</span>
+          <strong style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; text-transform: uppercase;">Q3 Drill &bull; Write an Account of 1918 Allied Victory (10 mins)</strong>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; border: 1.2px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 8</span>
         </div>
-        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.3pt; font-weight: 800; color: #000000; line-height: 1.16; margin-bottom: 2px; flex-shrink: 0;">${formatMarksNowrap(esc(WORKOUT_DATA.q3Drill.question))}</div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 6.0pt; border-top: 0.8px dashed #000000; padding-top: 1.5px; margin-bottom: 2px; flex-shrink: 0;">
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.2pt; font-weight: 800; color: #000000; line-height: 1.18; margin-bottom: 2px; flex-shrink: 0;">${formatMarksNowrap(esc(WORKOUT_DATA.q3Drill.question))}</div>
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.6pt; line-height: 1.18; border-top: 0.8px dashed #000000; padding-top: 1.5px; margin-bottom: 2px; flex-shrink: 0;">
           <strong>Checklist:</strong> &#9633; Trigger (8 Aug Amiens &amp; 500 tanks/RAF) &nbsp;&bull;&nbsp; &#9633; Tempo (Foch’s staggered Hundred Days) &nbsp;&bull;&nbsp; &#9633; Logistics &amp; Hindenburg Line (29 Sep)
         </div>
         <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start;"></div>
@@ -935,30 +935,30 @@ function renderColdMiniMockSpread() {
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
       <div style="border: 1.8px solid #000000; border-radius: 3px; padding: 4px 8px; margin-bottom: 4px; background: #f4f4f5; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1.2px solid #000000; padding-bottom: 2px; margin-bottom: 2px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.3pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 7px; border-radius: 2px;">Closed-Book Unscaffolded Mini-Mock</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 900; text-transform: uppercase;">40 Minutes &bull; Total (pp. 30–31): &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 28 + 4 SPaG</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-transform: uppercase; background: #000000; color: #ffffff; padding: 1px 7px; border-radius: 2px;">Closed-Book Unscaffolded Mini-Mock</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-transform: uppercase;">40 Mins &bull; Total (pp. 30–31): &nbsp;&nbsp;&nbsp;&nbsp; / 28 + 4 SPaG</span>
         </div>
         <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px;">
-          <span style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.0pt; font-weight: 900;">${esc(mm.title)}</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.2pt; font-weight: 700; white-space: nowrap;">Answer Q1, Q3 (p. 30) &amp; Q4 (p. 31) without notes.</span>
+          <span style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.2pt; font-weight: 900;">${esc(mm.title)}</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.6pt; font-weight: 700; white-space: nowrap;">Answer Q1, Q3 (p. 30) &amp; Q4 (p. 31) without notes.</span>
         </div>
       </div>
 
       <div style="border: 1.3px solid #000000; border-radius: 3px; padding: 4px 7px; margin-bottom: 4px; background: #ffffff; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 900; text-transform: uppercase;">Q1 &bull; Visual Source Analysis (5 mins &bull; Unscaffolded)</strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; border: 1.2px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
+          <strong style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-transform: uppercase;">Q1 &bull; Visual Source Analysis (5 mins &bull; Unscaffolded)</strong>
+          <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; border: 1.2px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 4</span>
         </div>
         <div style="display: grid; grid-template-columns: 72mm 1fr; gap: 7px; align-items: start;">
           <div style="border: 1.1px solid #000000; padding: 2.5px 4px; background: #f4f4f5;">
-            <div style="font-family: 'Inter', sans-serif; font-size: 6.0pt; font-weight: 900; text-transform: uppercase; border-bottom: 0.8px solid #000000; padding-bottom: 1px; margin-bottom: 2px;">${esc(mm.sourceA.label)} &bull; ${esc(mm.sourceA.title)}</div>
-            <div style="height: 46mm; background: #ffffff; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; text-transform: uppercase; border-bottom: 0.8px solid #000000; padding-bottom: 1px; margin-bottom: 2px; line-height: 1.15;">${esc(mm.sourceA.label)} &bull; ${esc(mm.sourceA.title)}</div>
+            <div style="height: 38mm; background: #ffffff; display: flex; align-items: center; justify-content: center; overflow: hidden;">
               <img src="${srcAB64}" alt="${esc(mm.sourceA.title)}" style="max-width: 100%; max-height: 100%; object-fit: contain; filter: grayscale(100%) contrast(1.12);">
             </div>
-            <div style="font-family: 'Inter', sans-serif; font-size: 5.2pt; font-style: italic; line-height: 1.12; margin-top: 1.5px;">${esc(mm.sourceA.provenance)}</div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-style: italic; line-height: 1.15; margin-top: 1.5px;">${esc(mm.sourceA.provenance)}</div>
           </div>
           <div>
-            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.2pt; font-weight: 800; line-height: 1.18; margin-bottom: 2px;">${formatMarksNowrap(esc(mm.q1.stem))}</div>
+            <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.2pt; font-weight: 800; line-height: 1.2; margin-bottom: 2px;">${formatMarksNowrap(esc(mm.q1.stem))}</div>
             <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000; box-sizing: border-box;"></div>
             <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000; box-sizing: border-box;"></div>
             <div class="task-line" style="height: 8.5mm; flex: none; border-bottom: 1.1px solid #000000; box-sizing: border-box;"></div>
@@ -969,10 +969,10 @@ function renderColdMiniMockSpread() {
 
       <div style="flex: 1; min-height: 0; border: 1.3px solid #000000; border-radius: 3px; padding: 4px 7px; display: flex; flex-direction: column; background: #ffffff; margin-bottom: 2px;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px; flex-shrink: 0;">
-          <strong style="font-family: 'Inter', sans-serif; font-size: 7.2pt; font-weight: 900; text-transform: uppercase;">Q3 &bull; Write an Account of an International Crisis (10 mins &bull; Unscaffolded)</strong>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.0pt; font-weight: 900; border: 1.2px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 8</span>
+          <strong style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-transform: uppercase;">Q3 &bull; Write an Account of an International Crisis (10 mins &bull; Unscaffolded)</strong>
+          <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; border: 1.2px solid #000000; padding: 0.5px 6px; border-radius: 2px; background: #f4f4f5;">Mark: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / 8</span>
         </div>
-        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.4pt; font-weight: 800; line-height: 1.18; margin-bottom: 2px; flex-shrink: 0;">${formatMarksNowrap(esc(mm.q3.stem))}</div>
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.4pt; font-weight: 800; line-height: 1.2; margin-bottom: 2px; flex-shrink: 0;">${formatMarksNowrap(esc(mm.q3.stem))}</div>
         <div data-auto-lines data-line-height="8.5" style="flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start;"></div>
       </div>
 
@@ -984,10 +984,10 @@ function renderColdMiniMockSpread() {
     <div class="page-body-full" style="display: flex; flex-direction: column; height: 100%;">
       <div style="border: 1.5px solid #000000; border-radius: 3px; padding: 4.5px 8px; margin-bottom: 3.5px; background: #ffffff; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px; gap: 8px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 900; text-transform: uppercase;">Q4 &bull; Extended Statement Evaluation Essay (25 mins &bull; Unscaffolded)</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 7.1pt; font-weight: 900; border: 1.3px solid #000000; padding: 1px 7px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 16 &nbsp;+&nbsp; &nbsp;&nbsp;&nbsp; / 4 SPaG</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 8.0pt; font-weight: 900; text-transform: uppercase;">Q4 &bull; Extended Statement Evaluation Essay (25 mins &bull; Unscaffolded)</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; border: 1.3px solid #000000; padding: 1px 7px; border-radius: 2px; background: #f4f4f5; white-space: nowrap;">Mark: &nbsp;&nbsp;&nbsp;&nbsp; / 16 &nbsp;+&nbsp; &nbsp;&nbsp;&nbsp; / 4 SPaG</span>
         </div>
-        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 8.9pt; font-weight: 900; color: #000000; line-height: 1.2;">
+        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 9.8pt; font-weight: 900; color: #000000; line-height: 1.22;">
           <strong>Q4</strong> &nbsp;${formatMarksNowrap(esc(mm.q4.stem))}
         </div>
       </div>
@@ -996,14 +996,14 @@ function renderColdMiniMockSpread() {
 
       <div style="border: 1.4px solid #000000; border-radius: 3px; padding: 3.5px 8px; background: #f4f4f5; margin-bottom: 2px; flex-shrink: 0;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.8pt; font-weight: 900; text-transform: uppercase;">Post-Mock Green-Pen Feedback &amp; Improvement Target (DIRT)</span>
-          <span style="font-family: 'Inter', sans-serif; font-size: 6.3pt; font-weight: 700;">Record total (/32) on Back Cover (Page 32)</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 900; text-transform: uppercase;">Post-Mock Green-Pen Feedback &amp; Improvement Target (DIRT)</span>
+          <span style="font-family: 'Inter', sans-serif; font-size: 7.5pt; font-weight: 700;">Record total (/32) on Back Cover (Page 32)</span>
         </div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 800; display: flex; align-items: baseline; gap: 5px; margin-bottom: 2px;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 800; display: flex; align-items: baseline; gap: 5px; margin-bottom: 2px;">
           <span style="white-space: nowrap;">Strength (WWW):</span>
           <div style="flex: 1; border-bottom: 1.1px solid #000000; height: 11px;"></div>
         </div>
-        <div style="font-family: 'Inter', sans-serif; font-size: 6.6pt; font-weight: 800; display: flex; align-items: baseline; gap: 5px; margin-bottom: 2px;">
+        <div style="font-family: 'Inter', sans-serif; font-size: 7.8pt; font-weight: 800; display: flex; align-items: baseline; gap: 5px; margin-bottom: 2px;">
           <span style="white-space: nowrap;">Target / Missing Detail to Add (EBI):</span>
           <div style="flex: 1; border-bottom: 1.1px solid #000000; height: 11px;"></div>
         </div>

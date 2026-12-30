@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-30T15:57:53.445Z",
+  "updatedAt": "2026-12-30T16:18:58.082Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -501,11 +501,11 @@
       "uploadedAt": "2026-12-17T12:00:33.322Z"
     },
     "pdfs/aqa_america_opportunity_pupil_workbook.pdf": {
-      "sha256": "7f07d3f056d9f14525daa0a3150982b457f598008971cf894b671755396957d9",
-      "md5": "49245b8ee3c747c64a7b642d9b855930",
-      "bytes": 2886845,
-      "mtimeMs": 1797507670514,
-      "uploadedAt": "2026-12-17T11:45:18.150Z"
+      "sha256": "c4a84e61d5c8f1d1da2711de90c806c66d4f6a172f654a6ca53c0245d0d6bcae",
+      "md5": "678717d16d197dd66388133cd310bde5",
+      "bytes": 2549401,
+      "mtimeMs": 1798647485983,
+      "uploadedAt": "2026-12-30T16:18:57.717Z"
     },
     "pdfs/aqa_america_opportunity_textbook_KT1_PUBLISHER.pdf": {
       "sha256": "40c572680b6b472398734d2f0b3871cbd20b4ab2e88c4a4c6429a7875545c032",
@@ -683,11 +683,11 @@
       "uploadedAt": "2026-12-12T13:56:21.043Z"
     },
     "pdfs/aqa_cold_war_pupil_workbook.pdf": {
-      "sha256": "6549c55fcb72794d7124807dc826d9b6c3db0c05d84d6533dfbb61005f8d5362",
-      "md5": "53ccf31670ef0b0751cdd12e49ef914d",
-      "bytes": 6278431,
-      "mtimeMs": 1798645518479,
-      "uploadedAt": "2026-12-30T15:57:49.238Z"
+      "sha256": "6b83fd66f1ddf344f14aece258907e6fc0e193aa6029e233cc95122d8370f09d",
+      "md5": "ae9a5cf377c3a7b5bdaa6462d7ade8e2",
+      "bytes": 5375472,
+      "mtimeMs": 1798647456356,
+      "uploadedAt": "2026-12-30T16:18:58.082Z"
     },
     "pdfs/aqa_cold_war_retrieval_answer_key.pdf": {
       "sha256": "7c6beae2016c6b4db2b698812389a0a2c1dcc65df5f09c03ef037c440e19c214",
@@ -879,11 +879,11 @@
       "uploadedAt": "2026-12-12T13:56:21.146Z"
     },
     "pdfs/aqa_conflict_interwar_pupil_workbook.pdf": {
-      "sha256": "ddcadd4f0a68c926848a4ea8ecf8d568bc36c1cb5209e1b3be5f943e10aaad59",
-      "md5": "2abb8bd784d204c35c7362deedfb48eb",
-      "bytes": 4252371,
-      "mtimeMs": 1797513287993,
-      "uploadedAt": "2026-12-17T13:16:38.962Z"
+      "sha256": "4fd5e4e790695395378adb75ddb43fbe0f9329f48a033b0f1d962dbe59cfcc86",
+      "md5": "a3af8e50d63b2d38ebd060b83f9538aa",
+      "bytes": 4308666,
+      "mtimeMs": 1798647445276,
+      "uploadedAt": "2026-12-30T16:18:57.729Z"
     },
     "pdfs/aqa_conflict_interwar_retrieval_answer_key.pdf": {
       "sha256": "773b5f625696ad77cbab6dcf0a80d9caed37903794dc9e3c31637f421ff7c297",
@@ -1089,11 +1089,11 @@
       "uploadedAt": "2026-12-12T13:56:21.342Z"
     },
     "pdfs/aqa_conflict_ww1_pupil_workbook.pdf": {
-      "sha256": "dd4fd169e70fd79770a62ea893bc81c5487bf4e7a153ee9139031da99a473655",
-      "md5": "2f2f7ab631fd1f01de4abeac295d65a5",
-      "bytes": 4864167,
-      "mtimeMs": 1798646165736,
-      "uploadedAt": "2026-12-30T15:57:50.134Z"
+      "sha256": "fc7d7f10bcbbfb50f7e2634fd00edd25d0d3cb8724f8bb022efc66a3f5eebfd4",
+      "md5": "2aa774c5112d3ff3838656356f63c7aa",
+      "bytes": 4130041,
+      "mtimeMs": 1798647433359,
+      "uploadedAt": "2026-12-30T16:18:57.911Z"
     },
     "pdfs/aqa_conflict_ww1_textbook_KT1_PUBLISHER.pdf": {
       "sha256": "bbd2e942410c22dc18ba4fd7dba9bdbcb58ca2f6e04a39c695445d8916b50a5b",
@@ -1537,11 +1537,11 @@
       "uploadedAt": "2026-12-26T22:48:02.957Z"
     },
     "pdfs/aqa_germany_pupil_workbook.pdf": {
-      "sha256": "f352a4669e7386742ba024a065cc867875420ab348e6d962ab5112d6864de79a",
-      "md5": "e67a7d71df283f240fb42db62c3b878d",
-      "bytes": 2891431,
-      "mtimeMs": 1797332175682,
-      "uploadedAt": "2026-12-15T10:59:45.087Z"
+      "sha256": "813ba3b0d86937ed8cf7d354ab2abcf8b6a14dc9ef230679a049fbbd5fd9f7c6",
+      "md5": "27a6fd8d750db6fb5eaa3f5d973e7aa4",
+      "bytes": 2548505,
+      "mtimeMs": 1798647477406,
+      "uploadedAt": "2026-12-30T16:18:57.667Z"
     },
     "pdfs/aqa_germany_textbook_KT3_PUBLISHER.pdf": {
       "sha256": "26a01f3a30d7af6782426c7eeb5c1573021077479132b9d1dec5beacde8ad588",
@@ -13164,11 +13164,11 @@
       "uploadedAt": "2026-12-12T11:59:24.670Z"
     },
     "pdfs/aqa_conflict_asia_pupil_workbook.pdf": {
-      "sha256": "dd7823a33d73f56a2d207d2235c45a3e07f1f85fbc8a41a7bb077c09a5fb8396",
-      "md5": "848dcc1d2465844e863f74aeb56d2682",
-      "bytes": 4952893,
-      "mtimeMs": 1797510188221,
-      "uploadedAt": "2026-12-17T12:28:04.833Z"
+      "sha256": "ae57ac3fd6ea305f4f9071f82fd43c9c90cb3cd942174ef0174a1b3961f28f0e",
+      "md5": "d9eb5574b60d21b7848678b42482fc39",
+      "bytes": 4585996,
+      "mtimeMs": 1798647467643,
+      "uploadedAt": "2026-12-30T16:18:57.785Z"
     },
     "pdfs/aqa_conflict_asia_mastery_pack_FULL.pdf": {
       "sha256": "e6bd5f09a2acdbaca43fbc76d513242c29681a77f26b5d4c2fb2e699e2b2df03",
