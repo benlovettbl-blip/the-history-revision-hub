@@ -743,10 +743,10 @@ export function renderSchoolsShowcase(options = {}) {
         { label: 'Read AQA Site Guide', guideKey: 'aqa-ocr' },
       ],
       points: [
-        { icon: 'fa-layer-group', title: '4-Tier Print & Digital', body: `${VERIFIED_STATS.pdfs.toLocaleString()} compiled PDFs: Textbooks, Workbooks, QR Retrieval Packs, ${VERIFIED_STATS.trioUnits}/${VERIFIED_STATS.trioUnits} Edexcel 1-Min Revision Trios, and unseen mocks with Grade 9 models.` },
+        { icon: 'fa-layer-group', title: '4-Tier Print & Digital', body: `${VERIFIED_STATS.pdfs.toLocaleString()} compiled PDFs: Textbooks, Workbooks, QR Retrieval Packs, ${VERIFIED_STATS.trioUnits}/${VERIFIED_STATS.trioUnits} GCSE & IGCSE 1-Min Revision Trios, and unseen mocks with Grade 9 models.` },
         { icon: 'fa-chalkboard-user', title: 'ECT & Cover Safety', body: 'Every lesson pairs a subject primer, 50-minute plan, misconceptions, and page-matched Teacher Copy.' },
         { icon: 'fa-palette', title: 'White-Label Covers', body: 'Put your school or trust name on booklet covers and match your exact KS3 grading scale.' },
-        { icon: 'fa-landmark', title: '0% AI Historical Art', body: `Rotating AQA 2027–2029 site packs and ${VERIFIED_STATS.registeredSources.toLocaleString()} registered source entries in the Rights Register.` },
+        { icon: 'fa-landmark', title: 'Verified Museum Archives', body: `Rotating AQA 2027–2029 site packs and ${VERIFIED_STATS.registeredSources.toLocaleString()} registered museum & archive entries in the Rights Register.` },
       ],
       ctaLabel: 'Plan Your KS3 → GCSE Pathway',
       ctaHref: '/planner/',
@@ -911,7 +911,7 @@ export function renderSchoolsShowcase(options = {}) {
       tabSub: '5–16',
       tag: `UK Home Education & Supporting Families • Years 1–11`,
       title: 'A calm, secular, museum-verified History path from ages 5 to 16',
-      pain: 'No overwhelming worksheets, no adverts, no account sign-ups, and no AI guesswork. Mix printable illustrated booklets, studio read-aloud stories, and private-candidate GCSE or IGCSE courses at a pace that suits your child.',
+      pain: 'Calm, museum-verified history with zero adverts or account sign-ups. Mix printable illustrated booklets, studio read-aloud stories, and private-candidate GCSE or IGCSE courses at a pace that suits your child.',
       thumb: '/images/schools_showcase/sample_ks1_great_fire_storybook.webp',
       thumbContain: true,
       thumbAlt: 'Illustrated double-page storybook spread from the KS1 Great Fire of London unit',
@@ -932,7 +932,7 @@ export function renderSchoolsShowcase(options = {}) {
       points: [
         { icon: 'fa-route', title: 'Years 1–11 Roadmap', body: `Calm progression across ${totalCourses} courses — including exact-spec GCSE and IGCSE for private exam candidates.` },
         { icon: 'fa-feather', title: 'Calm, SEND-First Design', body: 'Calm Read, gentle page tints, British studio narration, and Laptop Mode drafts saved only on your device.' },
-        { icon: 'fa-building-columns', title: 'Real Archives & Stories', body: `0% AI historical artwork, ${VERIFIED_STATS.libraryStories} read-aloud stories in The Library, and ${VERIFIED_STATS.stepIntoTrips} narrated Step Into field trips.` },
+        { icon: 'fa-building-columns', title: 'Real Archives & Stories', body: `Curated museum & archive plates, ${VERIFIED_STATS.libraryStories} read-aloud stories in The Library, and ${VERIFIED_STATS.stepIntoTrips} narrated Step Into field trips.` },
         { icon: 'fa-ban', title: 'Zero Logins, Zero Ads', body: 'Open directly in one click or print booklets for quiet screen-free study at the kitchen table.' },
       ],
       ctaLabel: 'Open Home-Ed Guide',
@@ -1558,7 +1558,7 @@ export function renderSchoolsShowcase(options = {}) {
               <span class="schools-proof-icon is-amber"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></span>
               <h3>Source Provenance &amp; Rights Register</h3>
             </div>
-            <p>${VERIFIED_STATS.registeredSources.toLocaleString()} registered source entries (${VERIFIED_STATS.verifiedAssets.toLocaleString()} verified assets) drawn from curated museum &amp; archive collections &mdash; 0% AI historical artwork.</p>
+            <p>${VERIFIED_STATS.registeredSources.toLocaleString()} registered source entries (${VERIFIED_STATS.verifiedAssets.toLocaleString()} verified assets) drawn from curated national museum &amp; archive collections with full public provenance.</p>
             <div class="schools-proof-links">
               <a href="/master_rights_register.html" class="schools-inline-link">Master Rights Register</a>
               <a href="/copyright" class="schools-inline-link">Copyright Policy</a>

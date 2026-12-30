@@ -1322,7 +1322,7 @@ async function main() {
       `${formatDurationMmSs(tourTotal)} EDUCATOR WALKTHROUGH`,
       '84 Courses Ready',
       'for Tomorrow',
-      ['KS1, KS2, KS3, GCSE & IGCSE', 'Zero logins • Zero AI historical art', 'British audio • Teacher Copies & models'],
+      ['KS1, KS2, KS3, GCSE & IGCSE', 'Zero logins • Verified museum archives', 'British audio • Teacher Copies & models'],
     );
 
     // --- MICRO-DEMO 1: Lesson -> Print -> Teacher Copy (zero #000000 dev jargon!) ---
