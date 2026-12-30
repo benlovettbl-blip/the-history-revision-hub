@@ -44,7 +44,7 @@ export const MOCK_BANK_CIE_RUSSIA = {
         },
         "pdfUrl": "/pdfs/mocks/cie_russia/cie_russia_mock_1_paper.pdf",
         "mockUrl": "/pdfs/mocks/cie_russia/cie_russia_mock_1_paper.pdf",
-        "examiner_tip": "Zero SPaG marks on Cambridge 0470/0977. Balance multiple factors clearly and finish with a direct, evidence-backed judgement."
+        "examiner_tip": "Zero SPaG marks on Cambridge 0470/0977. Balance multiple factors clearly and finish with a direct, evidence-backed judgement. For top bands on Tsarist society, mention Jewish legal limits inside the Pale of Settlement."
       }
     ],
     "lesson_2": [
@@ -341,7 +341,7 @@ export const MOCK_BANK_CIE_RUSSIA = {
         },
         "pdfUrl": "/pdfs/mocks/cie_russia/cie_russia_mock_3_paper.pdf",
         "mockUrl": "/pdfs/mocks/cie_russia/cie_russia_mock_3_paper.pdf",
-        "examiner_tip": "Cambridge 0470 Paper 4 (b) [25m • 35 mins]: Multi-facet AO2 analysis is essential — weigh 3–4 distinct dimensions on Bolshevik Consolidation of Power, 1917–1924 and conclude with a sustained comparative verdict. Zero SPaG."
+        "examiner_tip": "Cambridge 0470 Paper 4 (b) [25m • 35 mins]: Multi-facet AO2 analysis is essential — weigh 3–4 distinct dimensions on Bolshevik Consolidation of Power, 1917–1924 and conclude with a sustained comparative verdict. Zero SPaG. For top bands on the NEP, link partial recovery to the 1923 Scissors Crisis between industrial and grain prices."
       }
     ],
     "lesson_7": [
@@ -427,7 +427,7 @@ export const MOCK_BANK_CIE_RUSSIA = {
         },
         "pdfUrl": "/pdfs/mocks/cie_russia/cie_russia_mock_2_paper.pdf",
         "mockUrl": "/pdfs/mocks/cie_russia/cie_russia_mock_2_paper.pdf",
-        "examiner_tip": "Zero SPaG marks on Cambridge 0470/0977. Balance multiple factors clearly and finish with a direct, evidence-backed judgement."
+        "examiner_tip": "Zero SPaG marks on Cambridge 0470/0977. Balance multiple factors clearly and finish with a direct, evidence-backed judgement. For top bands on the Purges, name early party critic Ryutin and the 1932 Ryutin Platform, plus NKVD chief Genrikh Yagoda before Yezhov."
       }
     ],
     "lesson_9": [
@@ -511,7 +511,7 @@ export const MOCK_BANK_CIE_RUSSIA = {
         },
         "pdfUrl": "/pdfs/mocks/cie_russia/cie_russia_mock_3_paper.pdf",
         "mockUrl": "/pdfs/mocks/cie_russia/cie_russia_mock_3_paper.pdf",
-        "examiner_tip": "Cambridge 0470 Paper 4 (b) [25m • 35 mins]: Multi-facet AO2 analysis is essential — weigh 3–4 distinct dimensions on Stalin’s Terror, Propaganda and Cult of Personality, 1929–1941 and conclude with a sustained comparative verdict. Zero SPaG."
+        "examiner_tip": "Cambridge 0470 Paper 4 (b) [25m • 35 mins]: Multi-facet AO2 analysis is essential — weigh 3–4 distinct dimensions on Stalin’s Terror, Propaganda and Cult of Personality, 1929–1941 and conclude with a sustained comparative verdict. Zero SPaG. For top bands on propaganda, cite the rewritten 1938 Short Course history textbook and the Pavlik Morozov Pioneer myth."
       }
     ],
     "lesson_10": [
@@ -554,7 +554,7 @@ export const MOCK_BANK_CIE_RUSSIA = {
         },
         "pdfUrl": "/pdfs/mocks/cie_russia/cie_russia_mock_2_paper.pdf",
         "mockUrl": "/pdfs/mocks/cie_russia/cie_russia_mock_2_paper.pdf",
-        "examiner_tip": "Zero SPaG marks on Cambridge 0470/0977. Balance multiple factors clearly and finish with a direct, evidence-backed judgement."
+        "examiner_tip": "Zero SPaG marks on Cambridge 0470/0977. Balance multiple factors clearly and finish with a direct, evidence-backed judgement. For top bands on collectivisation, distinguish kolkhoz and sovkhoz state farms, explain Motor Tractor Stations (MTS), and cite Stalin’s March 1930 “Dizzy with Success” article."
       }
     ],
     "lesson_11": [

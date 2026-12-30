@@ -597,7 +597,7 @@ export const MOCK_BANK_CIE_GERMANY = {
         },
         "pdfUrl": "/pdfs/mocks/cie_germany/cie_germany_mock_2_paper.pdf",
         "mockUrl": "/pdfs/mocks/cie_germany/cie_germany_mock_2_paper.pdf",
-        "examiner_tip": "Zero SPaG marks on Cambridge 0470/0977. Balance multiple factors clearly and finish with a direct, evidence-backed judgement."
+        "examiner_tip": "Zero SPaG marks on Cambridge 0470/0977. Balance multiple factors clearly—cueing Hjalmar Schacht, his 1934 New Plan, secret Mefo bills, and Göring’s drive for autarky alongside DAF controls and living costs—and finish with a direct, evidence-backed judgement."
       }
     ],
     "lesson_12": [

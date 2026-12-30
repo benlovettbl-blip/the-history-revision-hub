@@ -300,7 +300,7 @@ export const MOCK_BANK_CIE_WW1 = {
         },
         "pdfUrl": "/pdfs/mocks/cie_ww1/cie_ww1_mock_3_paper.pdf",
         "mockUrl": "/pdfs/mocks/cie_ww1/cie_ww1_mock_3_paper.pdf",
-        "examiner_tip": "Cambridge 0470 Paper 4 (a) [15m • 20 mins]: Write a sequenced, factually rich AO1 account of Other Fronts and the War at Sea, 1915–1918. Link phases causally with dates and named figures; zero SPaG."
+        "examiner_tip": "Cambridge 0470 Paper 4 (a) [15m • 20 mins]: Write a sequenced, factually rich AO1 account of Other Fronts and the War at Sea, 1915–1918. Link phases causally with dates and named figures; zero SPaG. Include the Battle of Dogger Bank on 24 January 1915 before Jutland to sharpen early naval sequencing."
       },
       {
         "id": "cie_ww1_lesson_6_p4_25",
@@ -341,7 +341,7 @@ export const MOCK_BANK_CIE_WW1 = {
         },
         "pdfUrl": "/pdfs/mocks/cie_ww1/cie_ww1_mock_3_paper.pdf",
         "mockUrl": "/pdfs/mocks/cie_ww1/cie_ww1_mock_3_paper.pdf",
-        "examiner_tip": "Cambridge 0470 Paper 4 (b) [25m • 35 mins]: Multi-facet AO2 analysis is essential — weigh 3–4 distinct dimensions on Other Fronts and the War at Sea, 1915–1918 and conclude with a sustained comparative verdict. Zero SPaG."
+        "examiner_tip": "Cambridge 0470 Paper 4 (b) [25m • 35 mins]: Multi-facet AO2 analysis is essential — weigh 3–4 distinct dimensions on Other Fronts and the War at Sea, 1915–1918 and conclude with a sustained comparative verdict. Zero SPaG. Early clashes such as Dogger Bank on 24 January 1915 reinforce how Britain kept North Sea control throughout."
       }
     ],
     "lesson_7": [

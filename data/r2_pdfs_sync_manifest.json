@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-30T16:17:58.015Z",
+  "updatedAt": "2026-12-30T17:11:42.361Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -11897,39 +11897,39 @@
       "uploadedAt": "2026-12-28T03:09:11.849Z"
     },
     "pdfs/whole_school_curriculum_overview.pdf": {
-      "sha256": "978ef6874b412585946c35ab997833c08e6f52a60fbbaa15e33114fba2102cc2",
-      "md5": "b4bfbf0ff9b3951ff4e53ff9a8038efc",
+      "sha256": "59379c0c854f0f04bd58544e96f12a69a1100519b11eae317f8e11088b456f4e",
+      "md5": "7b7ad602ffa1ae1ed4c46278ef1c3f33",
       "bytes": 339448,
-      "mtimeMs": 1798602790069,
-      "uploadedAt": "2026-12-30T03:54:03.050Z"
+      "mtimeMs": 1798650641724,
+      "uploadedAt": "2026-12-30T17:11:42.171Z"
     },
     "pdfs/year_10_sow.pdf": {
-      "sha256": "32811ec1e0e48db3077f0000692c4390a2bc15c01fa995eb485447da1c48088e",
-      "md5": "ca463c66867dc0745d24cff5ee6b7252",
+      "sha256": "12f1f539da301691ed90f7a60402ad90f69aca778e9251c1070cc510d76520e1",
+      "md5": "c093410da2a9ac0b697c405175187809",
       "bytes": 1469422,
-      "mtimeMs": 1798602798233,
-      "uploadedAt": "2026-12-30T03:54:03.208Z"
+      "mtimeMs": 1798650650954,
+      "uploadedAt": "2026-12-30T17:11:42.345Z"
     },
     "pdfs/year_11_sow.pdf": {
-      "sha256": "8779118f3d4fcae2edf4fc9d5b911de85cc71ac88e4e00a9ed7e1d13dbe4136e",
-      "md5": "36617679dd5e0bbef6be8bb74f0ba44c",
+      "sha256": "4e28276dc532c96b11adf622155ec8c8b0d02595e7f93eccaab6b71828a1610b",
+      "md5": "a5b91db7090e1dc5f83be709fa4287b6",
       "bytes": 1682300,
-      "mtimeMs": 1798602800372,
-      "uploadedAt": "2026-12-30T03:54:03.307Z"
+      "mtimeMs": 1798650653187,
+      "uploadedAt": "2026-12-30T17:11:42.321Z"
     },
     "pdfs/year_7_sow.pdf": {
-      "sha256": "fd50b491cf21887ca301b03f65a634e06533791015e386dd76d273aca64cdd54",
-      "md5": "1db158e136f7e01dd67b4812595a90f0",
+      "sha256": "013fcd59db04d2b7cc48387bd5d997d4bab079a4ce78529214e4c133740658e4",
+      "md5": "f91fead0a7761cdba38ffe385a403354",
       "bytes": 1120007,
-      "mtimeMs": 1798602792061,
-      "uploadedAt": "2026-12-30T03:54:03.252Z"
+      "mtimeMs": 1798650643751,
+      "uploadedAt": "2026-12-30T17:11:42.270Z"
     },
     "pdfs/year_8_sow.pdf": {
-      "sha256": "b9f866896278706a62fc9e3b0a93893bf735a0a610d1e2d40868586e7bca1c75",
-      "md5": "0683d0a8e6e6126d8d8692e1bdad4eb2",
+      "sha256": "907910229826254471362fdb152fd76820bfd5795007c17f254eb87de32cd2c8",
+      "md5": "476d53d751da2cf712dee4b1b847b644",
       "bytes": 1318565,
-      "mtimeMs": 1798602793852,
-      "uploadedAt": "2026-12-30T03:54:03.377Z"
+      "mtimeMs": 1798650645883,
+      "uploadedAt": "2026-12-30T17:11:42.337Z"
     },
     "pdfs/year11_usa_overdue_booster.pdf": {
       "sha256": "ce69e5c59be33e680023d738c2e710d9477908fb33f59f626a6ddeed7b5ba5ee",
@@ -11946,11 +11946,11 @@
       "uploadedAt": "2026-12-09T23:56:01.411Z"
     },
     "pdfs/year_9_sow.pdf": {
-      "sha256": "622cc89717c5f4710a474054f7d3b39717035325d193e875a24055f200974426",
-      "md5": "d689ec692ed0ca1820d3a64e3871c029",
+      "sha256": "8e17c58f75e23281ed67797d67fc3e3eb684c0f482172e06d6a7933e45b1a974",
+      "md5": "ef4dc466300746117938f8e01913f2e5",
       "bytes": 1505766,
-      "mtimeMs": 1798602796143,
-      "uploadedAt": "2026-12-30T03:54:03.362Z"
+      "mtimeMs": 1798650648701,
+      "uploadedAt": "2026-12-30T17:11:42.360Z"
     },
     "pdfs/mocks/maos_china/maos_china_mock_kt3.pdf": {
       "sha256": "9cf075ab82883b89317fd301be7ffeedb84e8558515ba1f8ee4d71eb3e73dc5b",
@@ -14112,15 +14112,15 @@
       "sha256": "5a0575016b0769cd8c0649fb8d3d68ab703c1c873ef1f25694603154c0eb2aea",
       "md5": "d20fb2292c013609dc6111fef96f121f",
       "bytes": 12667311,
-      "mtimeMs": 1797771354196,
+      "mtimeMs": 1798648473383,
       "uploadedAt": "2026-12-20T02:27:03.763Z"
     },
     "pdfs/cie_20c_core_pupil_workbook_markscheme.pdf": {
-      "sha256": "ce65e538dd667d688bc23216e6f42ef9341954176635e4ac3c066aa7dc44fd36",
-      "md5": "930cc3ac7e1c535ae78359f8f7501436",
+      "sha256": "1b54320003765fd254bef51ac5c759c1bddbd1641d458d5e028166373f47636f",
+      "md5": "b58110a13b63ea81254993d4f3e71ce2",
       "bytes": 591576,
-      "mtimeMs": 1797773488977,
-      "uploadedAt": "2026-12-20T13:49:12.801Z"
+      "mtimeMs": 1798650091745,
+      "uploadedAt": "2026-12-30T17:11:38.490Z"
     },
     "pdfs/cie_20c_core_retrieval_answer_key.pdf": {
       "sha256": "b7b6e58a0a29f2023016f8fc6266717feade64745e22dde10c471c132bc4d1db",
@@ -14137,123 +14137,123 @@
       "uploadedAt": "2026-12-19T10:15:57.237Z"
     },
     "pdfs/cie_20c_core_textbook_KT1.pdf": {
-      "sha256": "ec731a13b63848674d1002a0cb19ba5de9e2074f81de88f37664dd324719d51f",
-      "md5": "6ee3ed8c2412c2e67e4ab9d9d8986ebb",
-      "bytes": 2359756,
-      "mtimeMs": 1797773493032,
-      "uploadedAt": "2026-12-20T13:49:12.916Z"
+      "sha256": "f63744ec296d5c0665f436b199df3bb080bb2f27c94745c1ef50ceea873e4a6c",
+      "md5": "b8d988d554c76cd7553497406d97d470",
+      "bytes": 2367034,
+      "mtimeMs": 1798650137237,
+      "uploadedAt": "2026-12-30T17:11:38.654Z"
     },
     "pdfs/cie_20c_core_textbook_KT2.pdf": {
-      "sha256": "90c18d5c1389a2881c3d4d1e5bcc4121ba6489da5c1bdd36788f6edc3bb86e39",
-      "md5": "cb1106176f213c021b8a92978a779b51",
-      "bytes": 2314500,
-      "mtimeMs": 1797773495425,
-      "uploadedAt": "2026-12-20T13:49:13.075Z"
+      "sha256": "850f86b30cff041d068f79d11480c0eeac626bde32a2018cdbe1bf1f02274b5c",
+      "md5": "e0e448e6da9d3a90fc847e411091da71",
+      "bytes": 2316685,
+      "mtimeMs": 1798650145385,
+      "uploadedAt": "2026-12-30T17:11:38.626Z"
     },
     "pdfs/cie_20c_core/cie_20c_core_lesson_01_workbook.pdf": {
-      "sha256": "0c4438f4d6683f3d81089063032883b538930697633502e8c7f215800451a91e",
-      "md5": "414751100526029b1910f3c51f002e37",
-      "bytes": 494917,
-      "mtimeMs": 1797773503239,
-      "uploadedAt": "2026-12-20T13:49:13.051Z"
+      "sha256": "c68973ebe934f5503a8b72d9cc2e288309ffb8023b838189d9df9e7b1fcc8e8c",
+      "md5": "ccde4d520a1461c46c90f1a6146ac49a",
+      "bytes": 494899,
+      "mtimeMs": 1798650113828,
+      "uploadedAt": "2026-12-30T17:11:38.842Z"
     },
     "pdfs/cie_20c_core_pupil_workbook.pdf": {
-      "sha256": "d106b6061f407e58079c220c48db9d8eb0beab0d6f102e2ff4d51007fdf2354b",
-      "md5": "3d4f832d661d1b282ffaf1df5174bd9c",
+      "sha256": "1eb3786d7355bb7d4528d9b8bc646dcfb24a85c4fd9beff81834e9cde4524aad",
+      "md5": "9e93d5b4631cdc79ee2398e18f849c91",
       "bytes": 2197321,
-      "mtimeMs": 1797773487695,
-      "uploadedAt": "2026-12-20T13:49:12.774Z"
+      "mtimeMs": 1798650090342,
+      "uploadedAt": "2026-12-30T17:11:38.683Z"
     },
     "pdfs/cie_20c_core/cie_20c_core_lesson_03_workbook.pdf": {
-      "sha256": "307a1e9c2e2c17754aad59378a3c4b628a11c697971b5760b49adfc8db209bd4",
-      "md5": "075b876cb56475abf0c86f4481ca1dcb",
-      "bytes": 461826,
-      "mtimeMs": 1797773503920,
-      "uploadedAt": "2026-12-20T13:49:13.017Z"
+      "sha256": "cbebd9ec104cbca48fc3c4415cd579260784328592723ca3849bb0e6e0d94987",
+      "md5": "64f88b902a936afa6bcc711384c94dd4",
+      "bytes": 461802,
+      "mtimeMs": 1798650114325,
+      "uploadedAt": "2026-12-30T17:11:38.848Z"
     },
     "pdfs/cie_20c_core_textbook_KT3.pdf": {
-      "sha256": "7bc717b292b6552497c7e277637517376eb63c0f2a0211d1a928d81ef1c77073",
-      "md5": "b2f6a8d72ebf9e517ca2eaca27e87cf1",
-      "bytes": 2462292,
-      "mtimeMs": 1797773497809,
-      "uploadedAt": "2026-12-20T13:49:12.857Z"
+      "sha256": "4d624db486db86e31020d8ad7c02354b653a79919c4c646605fe7f485da1876c",
+      "md5": "69ad059cb21eb46de367971216b4b37b",
+      "bytes": 2369217,
+      "mtimeMs": 1798650154248,
+      "uploadedAt": "2026-12-30T17:11:38.691Z"
     },
     "pdfs/cie_20c_core/cie_20c_core_lesson_04_workbook.pdf": {
-      "sha256": "5b3990064800adddcda325740bf98509511dae306937d538ac291dfe5e4cc2be",
-      "md5": "eca0fa5f9306e2de7dd83f54a634da18",
-      "bytes": 461914,
-      "mtimeMs": 1797773504284,
-      "uploadedAt": "2026-12-20T13:49:13.061Z"
+      "sha256": "2088be305b5960fc261c43ee3a1b0822878a0815e932d79b3c20470074477b8f",
+      "md5": "c226fa39731c7a7d522984e75516fb96",
+      "bytes": 461896,
+      "mtimeMs": 1798650114565,
+      "uploadedAt": "2026-12-30T17:11:38.837Z"
     },
     "pdfs/cie_20c_core_textbook.pdf": {
-      "sha256": "61f9cd217c8fc300abbeeba0ac7a469364d340f253c24d90fa3364d6dd963623",
-      "md5": "59f2963d5898b902bfa904fc75e6e69d",
-      "bytes": 2574770,
-      "mtimeMs": 1798325060950,
-      "uploadedAt": "2026-12-26T22:48:04.328Z"
+      "sha256": "271d26716198bdaa19eab7043b767b4ea49195745772b2248f2e512b806a8f3a",
+      "md5": "9ed37114826d6f1cf0fb51de55502cf9",
+      "bytes": 2647123,
+      "mtimeMs": 1798650127831,
+      "uploadedAt": "2026-12-30T17:11:39.017Z"
     },
     "pdfs/cie_20c_core/cie_20c_core_lesson_06_workbook.pdf": {
-      "sha256": "cfb5f8de2544e38761ad8089aa2999cf1d84a85c871ad97cf6c0a41bee6f4a45",
-      "md5": "6a501b87ec9459909c07e6dc7f578626",
-      "bytes": 462091,
-      "mtimeMs": 1797773505286,
-      "uploadedAt": "2026-12-20T13:49:13.171Z"
+      "sha256": "52ccba451e52fca9bd4fe21a5ea4d4bc74cad8ac2bf7389b124a2d3df09584a9",
+      "md5": "72a34e3e39148279762e3683bd9e5d3e",
+      "bytes": 462069,
+      "mtimeMs": 1798650115110,
+      "uploadedAt": "2026-12-30T17:11:38.897Z"
     },
     "pdfs/cie_20c_core/cie_20c_core_lesson_05_workbook.pdf": {
-      "sha256": "35c71954927c008e1c423eddb1741396c09119987721e2cf7c7bfb7f01655ff8",
-      "md5": "e33312e65748e0408fbec57a327a26b2",
-      "bytes": 536618,
-      "mtimeMs": 1797773504815,
-      "uploadedAt": "2026-12-20T13:49:13.120Z"
+      "sha256": "843e068b2f6feba8565823c5d74b2b2fd6c98eb87b68487c860f1b1a387133cf",
+      "md5": "1deb7f2edf822146e02d9a3c19cb9bd7",
+      "bytes": 536599,
+      "mtimeMs": 1798650114831,
+      "uploadedAt": "2026-12-30T17:11:38.862Z"
     },
     "pdfs/cie_20c_core/cie_20c_core_lesson_02_workbook.pdf": {
-      "sha256": "8e451342ebbe24dad5028b1d5ce0a574e65136c61c438751a4430536afb3aaed",
-      "md5": "8c3b31d83c0f4b391e697102585eece6",
-      "bytes": 536652,
-      "mtimeMs": 1797773503587,
-      "uploadedAt": "2026-12-20T13:49:13.026Z"
+      "sha256": "ae25a092d9445f983b3a6daeabe017b2de413611978ff35239a43c2878fc1d5d",
+      "md5": "ee373eefc9d09699f37e256055a16a09",
+      "bytes": 536634,
+      "mtimeMs": 1798650114092,
+      "uploadedAt": "2026-12-30T17:11:38.868Z"
     },
     "pdfs/cie_20c_core/cie_20c_core_lesson_09_workbook.pdf": {
-      "sha256": "f32333eb87e25e586807f30144a52c137c6a1cf35fe1230aa1f167499a7ee280",
-      "md5": "b9baa0a8e48c607e2c7758136c38121a",
-      "bytes": 461752,
-      "mtimeMs": 1797773506285,
-      "uploadedAt": "2026-12-20T13:49:13.267Z"
+      "sha256": "8060bfb50b2aaab604d8dfa613d5269d1659fe449baebca2a5c71f5e99d1f4a5",
+      "md5": "f0f699a3238687907e05f29dc9584a84",
+      "bytes": 461730,
+      "mtimeMs": 1798650115760,
+      "uploadedAt": "2026-12-30T17:11:38.979Z"
     },
     "pdfs/cie_20c_core/cie_20c_core_lesson_11_workbook.pdf": {
-      "sha256": "69ae22362899372dbe61091809d6464bba49b85e7b28a61ae6e0fb0efb2bd78e",
-      "md5": "c35147c90b0c6b251687db3da1ebf583",
-      "bytes": 541735,
-      "mtimeMs": 1797773506940,
-      "uploadedAt": "2026-12-20T13:49:13.379Z"
+      "sha256": "3bdaaba591e6f50df0fef624106abf83cee5b996ece4cc1641461cd23431d467",
+      "md5": "2ae60116720ec5e365402d1e4fcca271",
+      "bytes": 541707,
+      "mtimeMs": 1798650116258,
+      "uploadedAt": "2026-12-30T17:11:39.059Z"
     },
     "pdfs/cie_20c_core/cie_20c_core_lesson_10_workbook.pdf": {
-      "sha256": "e1a2a2b0e33a18309ccbc56b7fbf74ee1ef9a8f27cd28cb0c6c561b2c8a9ece4",
-      "md5": "683d594f608af2e70a6968b54c638749",
-      "bytes": 447007,
-      "mtimeMs": 1797773506618,
-      "uploadedAt": "2026-12-20T13:49:13.291Z"
+      "sha256": "1f7597835377055f807ec43a27b7d4c6ffdfa6da38f08fcef59da03157ab7680",
+      "md5": "ce6b0a0ea3f303b60f32d8801bd28d6a",
+      "bytes": 446984,
+      "mtimeMs": 1798650115959,
+      "uploadedAt": "2026-12-30T17:11:39.030Z"
     },
     "pdfs/cie_20c_core/cie_20c_core_lesson_12_workbook.pdf": {
-      "sha256": "5a4dfa268a11b96cab9ea4c2d790f694300eef5747e68dcc9bc64b83585f4080",
-      "md5": "534c11d5e98c5de4cbe817b56e16a106",
-      "bytes": 536689,
-      "mtimeMs": 1797773507447,
-      "uploadedAt": "2026-12-20T13:49:13.337Z"
+      "sha256": "9b00bc9906e3e70a7a171206d8694c9e5ed63b50f773d7bde0738f8ef2252936",
+      "md5": "9562cd3421b1905725ea29dd4dfe5ca2",
+      "bytes": 536666,
+      "mtimeMs": 1798650116598,
+      "uploadedAt": "2026-12-30T17:11:39.072Z"
     },
     "pdfs/cie_20c_core/cie_20c_core_lesson_08_workbook.pdf": {
-      "sha256": "9a2a919f6788a110a72067f5f7f2b7e229573aeba6c84a30eb02a3616e8d4ce0",
-      "md5": "a5f38048f2a17d4a364255c1a26d1f14",
-      "bytes": 461823,
-      "mtimeMs": 1797773505968,
-      "uploadedAt": "2026-12-20T13:49:13.229Z"
+      "sha256": "35a3bfe0c7e11ff68b71883d85fb2a5f62ef998dfabfa866b48261b9058db5b3",
+      "md5": "43337bb37580293f87ff6035534022bb",
+      "bytes": 461800,
+      "mtimeMs": 1798650115543,
+      "uploadedAt": "2026-12-30T17:11:39.044Z"
     },
     "pdfs/cie_20c_core/cie_20c_core_lesson_07_workbook.pdf": {
-      "sha256": "a9d7fa30cb0dd123b71bc702c670242cd901d068bc08f8dee56fed52a764eeb5",
-      "md5": "31894a3f1f4b73e96cf39715db838189",
-      "bytes": 536859,
-      "mtimeMs": 1797773505720,
-      "uploadedAt": "2026-12-20T13:49:13.208Z"
+      "sha256": "0b7151b638b7bbd265cc9884f00c0709efdbf8821afee9dae749f84b584d2062",
+      "md5": "dec78d1e8edd50e704b2f5b91c72aaa3",
+      "bytes": 536830,
+      "mtimeMs": 1798650115349,
+      "uploadedAt": "2026-12-30T17:11:39.118Z"
     },
     "pdfs/cie_20c_core_mastery_pack_FULL.pdf": {
       "sha256": "9b2dc937f5a9e2f057acb86ed4fac714b782d3b0da2df33d8deed87f0dccc521",
@@ -14319,18 +14319,18 @@
       "uploadedAt": "2026-12-28T03:09:10.043Z"
     },
     "pdfs/cie_germany_textbook.pdf": {
-      "sha256": "65c483b0cd8eebc567e413b8735d51a3f7eafb7db742e5eba640b73facae4bb2",
-      "md5": "e68b4032ead3d04edd99d338b478b482",
-      "bytes": 2735237,
-      "mtimeMs": 1798325071931,
-      "uploadedAt": "2026-12-26T22:48:04.451Z"
+      "sha256": "9245ee19e033fe200a2864ffba186be6ec5808812b4686ed8eee309ada09892e",
+      "md5": "ac9cce3cc269083dcdfab0d9c2c6d770",
+      "bytes": 2886197,
+      "mtimeMs": 1798650247786,
+      "uploadedAt": "2026-12-30T17:11:39.780Z"
     },
     "pdfs/cie_germany_textbook_KT1.pdf": {
-      "sha256": "ccc27411741a4fa7a27b48054b5db177fd05db04b4ad8086d25d07fe3197ab89",
-      "md5": "8846ddefd19a95eb003e619aed1c6341",
-      "bytes": 2547205,
-      "mtimeMs": 1797682006497,
-      "uploadedAt": "2026-12-19T12:07:04.105Z"
+      "sha256": "7d49a6bd9c4e34290d31ff9d4259634f71075ad5b78b3479fd1cae7eb4d75d0e",
+      "md5": "9ede050f780c1cc556af4604a37a9e3f",
+      "bytes": 2446613,
+      "mtimeMs": 1798650256451,
+      "uploadedAt": "2026-12-30T17:11:39.403Z"
     },
     "pdfs/cie_germany_scheme_of_work.pdf": {
       "sha256": "0dbd03ec592816aa99552a04fabca46b6997445d8363d9176b910fdccf193e22",
@@ -14354,39 +14354,39 @@
       "uploadedAt": "2026-12-19T11:39:47.177Z"
     },
     "pdfs/cie_germany_textbook_KT3.pdf": {
-      "sha256": "11b4284eb89b138235dd3da29742fd72b2b8952a192ccb8bab992bb90f79ebf6",
-      "md5": "7943e53e87c6196cb1d22ae8220ff8b7",
-      "bytes": 2533801,
-      "mtimeMs": 1797682020957,
-      "uploadedAt": "2026-12-19T12:07:04.104Z"
+      "sha256": "819913a63c9a3da4404bc6806597cdef346bb34b8a6d3e5aed75ed4098c2b9ef",
+      "md5": "08f829639eb4f19e3d5be999890622c8",
+      "bytes": 2365247,
+      "mtimeMs": 1798650273555,
+      "uploadedAt": "2026-12-30T17:11:39.495Z"
     },
     "pdfs/cie_germany_pupil_workbook_markscheme.pdf": {
-      "sha256": "5a7c31938fec3a9ffbd4624afcbbadd9da03993651dda29c8b17fd6e92c475d4",
-      "md5": "4ece73999f9ba8ff5de7d5b7359d5706",
+      "sha256": "eab23c5180e281717168a96f4f8ea5fd06539f561ac19f601a14ca59a2ecd614",
+      "md5": "2f24d2b8804e54427c4c6ec5301060ee",
       "bytes": 632480,
-      "mtimeMs": 1797679723109,
-      "uploadedAt": "2026-12-19T11:39:47.287Z"
+      "mtimeMs": 1798650216226,
+      "uploadedAt": "2026-12-30T17:11:39.150Z"
     },
     "pdfs/cie_germany/cie_germany_lesson_02_workbook.pdf": {
-      "sha256": "94cface4d0a7c638ab0c02a679387f0721d4fc42934adb48b853f86b21c60101",
-      "md5": "9dc50a3905205ac4b584584be5c93dc3",
-      "bytes": 452258,
-      "mtimeMs": 1797679730843,
-      "uploadedAt": "2026-12-19T11:39:47.297Z"
+      "sha256": "328068c9d23d6a9d5b326bd506afbcf77a6445e97ed3103e59bc743153a0f5ce",
+      "md5": "0159078aaafe4018badc98db2c5aa9bd",
+      "bytes": 452224,
+      "mtimeMs": 1798650234665,
+      "uploadedAt": "2026-12-30T17:11:39.583Z"
     },
     "pdfs/cie_germany_textbook_KT2.pdf": {
-      "sha256": "b5011415b8074030d8465d9c53cdfa0e01cbebea6a6b5110f961b4ac4c780f26",
-      "md5": "69596f48a07162ab2047c7d1e7784761",
-      "bytes": 2533373,
-      "mtimeMs": 1797682013993,
-      "uploadedAt": "2026-12-19T12:07:04.193Z"
+      "sha256": "5a431856ea78c678be5424e219bab84175ca1223cff82a3d0e246f8168940ecd",
+      "md5": "1bbb0ca9d0d546cb7a87d4913bd8ce2b",
+      "bytes": 2529059,
+      "mtimeMs": 1798650265495,
+      "uploadedAt": "2026-12-30T17:11:39.452Z"
     },
     "pdfs/cie_germany/cie_germany_lesson_01_workbook.pdf": {
-      "sha256": "1da56b2859f6ab463027edfb6f4d737c8e1846b0dc03132d780808c2ac370bf4",
-      "md5": "f519081b3d2af9b9bb6ff87e909dcbe6",
-      "bytes": 483247,
-      "mtimeMs": 1797679730343,
-      "uploadedAt": "2026-12-19T11:39:47.379Z"
+      "sha256": "bd7fe667bd5211b6eccd95e31c44374628ff87fc2aee128a10776d91b85104b5",
+      "md5": "0695b3e5b032c1a20cec8cfd44974c0c",
+      "bytes": 483219,
+      "mtimeMs": 1798650234421,
+      "uploadedAt": "2026-12-30T17:11:39.543Z"
     },
     "pdfs/cie_germany_retrieval_companion.pdf": {
       "sha256": "6355e20ee2840f50fc585beb9f0472f13bdd933a1d77f1794dc2e3c830d344fc",
@@ -14396,81 +14396,81 @@
       "uploadedAt": "2026-12-19T11:39:47.394Z"
     },
     "pdfs/cie_germany/cie_germany_lesson_05_workbook.pdf": {
-      "sha256": "3fb816b0415f8b3d7de8aadee80e0f05ff423ca5d1469a22060803fd1b899967",
-      "md5": "ced0fa55342d1d3893148669ad50d8fe",
-      "bytes": 452470,
-      "mtimeMs": 1797679732315,
-      "uploadedAt": "2026-12-19T11:39:47.428Z"
+      "sha256": "0b595ae08318db54ab96267070f4041accccd08d8d78ca93bd714128f6f93e84",
+      "md5": "4e88fd7463a456020a857e898b36f206",
+      "bytes": 452425,
+      "mtimeMs": 1798650235386,
+      "uploadedAt": "2026-12-30T17:11:39.657Z"
     },
     "pdfs/cie_germany/cie_germany_lesson_04_workbook.pdf": {
-      "sha256": "a36e5000f2e733eea6dd7d94714ffcf18a376ab58de43a9daea0a660534f06f4",
-      "md5": "9f27c87c55d9021a934671e0c0ddd341",
-      "bytes": 451919,
-      "mtimeMs": 1797679731811,
-      "uploadedAt": "2026-12-19T11:39:47.445Z"
+      "sha256": "5a1989f5761899cc0b2c8ae3c74ba9db1b3aec62facd0a0ebb4616a274d4ff81",
+      "md5": "02ac5fa0cf21d49f8b9b8ddad3087020",
+      "bytes": 451900,
+      "mtimeMs": 1798650235150,
+      "uploadedAt": "2026-12-30T17:11:39.663Z"
     },
     "pdfs/cie_germany/cie_germany_lesson_03_workbook.pdf": {
-      "sha256": "f8b3a143db465382b100ac83d69b7d75f895ec0b3cebb007a0781e3c40da912b",
-      "md5": "f6130dc9a84058ff1885564a2bdb3ed7",
-      "bytes": 438699,
-      "mtimeMs": 1797679731308,
-      "uploadedAt": "2026-12-19T11:39:47.456Z"
+      "sha256": "c99e34a1e8148cf57cca8fcc362b7f76bb96e38f8839271041ef7c104c321d59",
+      "md5": "cc6a44dde0921e1f667e9c15e69d847b",
+      "bytes": 438659,
+      "mtimeMs": 1798650234910,
+      "uploadedAt": "2026-12-30T17:11:39.599Z"
     },
     "pdfs/cie_germany/cie_germany_lesson_06_workbook.pdf": {
-      "sha256": "e0359dc90f33824e62239836e11a0ff2bffccde9f55e10cb07ca49ad1973619b",
-      "md5": "85d520ec20ed89e26f513167c213a9a5",
-      "bytes": 452560,
-      "mtimeMs": 1797679732819,
-      "uploadedAt": "2026-12-19T11:39:47.467Z"
+      "sha256": "6896fa49f00055db6529f6ba9f18d2b44bef934e5cf2de8105c010df88b643f6",
+      "md5": "f5a32371c6b7949b4832b6e56f4006bc",
+      "bytes": 452536,
+      "mtimeMs": 1798650235623,
+      "uploadedAt": "2026-12-30T17:11:39.692Z"
     },
     "pdfs/cie_germany_pupil_workbook.pdf": {
-      "sha256": "5536e9f1f93f9105ec04cbe915a3228e3d2d17f3b287cc345fc1d884d03d87bf",
-      "md5": "baf6f16fb5a8c7bf613d720a38e8ca4d",
-      "bytes": 2218328,
-      "mtimeMs": 1797679718977,
-      "uploadedAt": "2026-12-19T11:39:47.508Z"
+      "sha256": "ee2c67d6d845a988957ca34610d2e363f5893e67ca810d9423069cc36b755976",
+      "md5": "ae8172a070a7b321b3532fa74eb4205f",
+      "bytes": 2218289,
+      "mtimeMs": 1798650214896,
+      "uploadedAt": "2026-12-30T17:11:39.350Z"
     },
     "pdfs/cie_germany/cie_germany_lesson_07_workbook.pdf": {
-      "sha256": "afdb6221fab43c95619cfd9a915cc31bb59cebe9b06555040493a9222b82421c",
-      "md5": "5ca116578ce2dd485ff9ed171c2824df",
-      "bytes": 438522,
-      "mtimeMs": 1797679733210,
-      "uploadedAt": "2026-12-19T11:39:47.516Z"
+      "sha256": "fb188103cb4905161a3a695fdf19636fcb76f2b0ab1db10565998f3a1fad18bd",
+      "md5": "4780fb0c2a8bd045037554950e0f743f",
+      "bytes": 438477,
+      "mtimeMs": 1798650235879,
+      "uploadedAt": "2026-12-30T17:11:39.752Z"
     },
     "pdfs/cie_germany/cie_germany_lesson_08_workbook.pdf": {
-      "sha256": "2b903f58b430b9eb5c7d54108f3355d17726f3ac7b418dde1d1c91dece9d82c3",
-      "md5": "40f4adee6d54d0773ab94694ff3c8de0",
-      "bytes": 452314,
-      "mtimeMs": 1797679733724,
-      "uploadedAt": "2026-12-19T11:39:47.564Z"
+      "sha256": "f80aba1ff7836ffce40c63a8fc60c93181dcbd653f8183b49594f3ff7ca9385f",
+      "md5": "5a9c2d3e7c3ef2bf5c9813b4b76e59c5",
+      "bytes": 452284,
+      "mtimeMs": 1798650236227,
+      "uploadedAt": "2026-12-30T17:11:39.767Z"
     },
     "pdfs/cie_germany/cie_germany_lesson_09_workbook.pdf": {
-      "sha256": "fe3888219799f518be91de32ae590484e3bc789dd71297a07bcf1a08559d61ae",
-      "md5": "19c7a2dfe1f326427ed6d4839aada58e",
-      "bytes": 452617,
-      "mtimeMs": 1797679734236,
-      "uploadedAt": "2026-12-19T11:39:47.573Z"
+      "sha256": "0347cd4c8393ca5a01e51391b2fce307eb7d2d2d9a9149627b0ec3558938ef3f",
+      "md5": "3bf48bd22ab11b0b2bf3193a6e2a51bc",
+      "bytes": 452598,
+      "mtimeMs": 1798650236574,
+      "uploadedAt": "2026-12-30T17:11:39.799Z"
     },
     "pdfs/cie_germany/cie_germany_lesson_11_workbook.pdf": {
-      "sha256": "55b4333bb3bbfbea51bad7bb310f014a202c7939174482f087d56af198452bf4",
-      "md5": "1319b936fdfbd879c59d65a3179a2c09",
-      "bytes": 438548,
-      "mtimeMs": 1797679735224,
-      "uploadedAt": "2026-12-19T11:39:47.577Z"
+      "sha256": "d4306c8ed1250cd5ec4973d5a1e0c6a11ae1e8a63d2a9038b1bea2567c8c7132",
+      "md5": "093e50017befdf9a3fcceb53afa0a5c5",
+      "bytes": 438512,
+      "mtimeMs": 1798650237171,
+      "uploadedAt": "2026-12-30T17:11:39.830Z"
     },
     "pdfs/cie_germany/cie_germany_lesson_10_workbook.pdf": {
-      "sha256": "99324158f9815ba4949b9b6c0102a2620b966dfc0b5c93a85097b3c205239069",
-      "md5": "e5edd6bf1d1d665ee8c7de99df0d41c4",
-      "bytes": 438233,
-      "mtimeMs": 1797679734723,
-      "uploadedAt": "2026-12-19T11:39:47.596Z"
+      "sha256": "692392bcf64e7e9adbea5e88a8e066e951d8bb162919343ef39ea2fe1ff1215e",
+      "md5": "0e369066a9853f7e7c025fbd7ed6fc79",
+      "bytes": 438217,
+      "mtimeMs": 1798650236918,
+      "uploadedAt": "2026-12-30T17:11:39.812Z"
     },
     "pdfs/cie_germany/cie_germany_lesson_12_workbook.pdf": {
-      "sha256": "15eb95fbdf443838207bfd8fce09bcf1be659e765f41584f4b6f24e586bc1a8a",
-      "md5": "27521f2f19c62fd21fe6c031bc3027fb",
-      "bytes": 452334,
-      "mtimeMs": 1797679735726,
-      "uploadedAt": "2026-12-19T11:39:47.641Z"
+      "sha256": "db844e6d8c25962ae8676ce67e3e922cd5a25f4d867908dd32b9290054026d87",
+      "md5": "f646bcd1c7f065c6e4b58dd922ed45fa",
+      "bytes": 452305,
+      "mtimeMs": 1798650237407,
+      "uploadedAt": "2026-12-30T17:11:39.924Z"
     },
     "pdfs/mocks/cie_germany/cie_germany_mock_1_markscheme.pdf": {
       "sha256": "5b8414c4933ac7bde50845609df19c5157b550a65a7ef825ef42e08d168005ea",
@@ -14557,11 +14557,11 @@
       "uploadedAt": "2026-12-23T23:23:49.721Z"
     },
     "pdfs/cie_russia_pupil_workbook_markscheme.pdf": {
-      "sha256": "673f171bee9bf38ed3694e22518c1e2d65c5e0e5f6db2f1c0ad57bbab147d2cd",
-      "md5": "62de4ca3ac73541888e8ab4e1c137849",
+      "sha256": "ce6b97466db07cb6a113324681a8001a30a5184ef5848a27282ab2a8ed5aa4ba",
+      "md5": "5f697a9ecbe241505019395cdf95d003",
       "bytes": 597197,
-      "mtimeMs": 1798602480971,
-      "uploadedAt": "2026-12-30T03:54:01.698Z"
+      "mtimeMs": 1798650328187,
+      "uploadedAt": "2026-12-30T17:11:39.883Z"
     },
     "pdfs/cie_russia_mastery_pack_FULL.pdf": {
       "sha256": "409b6b96d26d9cd025bfab22c2bd4ec8f06cac8ddaf51bbb1d510e975db408ac",
@@ -14578,11 +14578,11 @@
       "uploadedAt": "2026-12-19T13:05:45.832Z"
     },
     "pdfs/cie_russia_pupil_workbook.pdf": {
-      "sha256": "ec1b70c048ef02df1b327154490ed67a72069b223a1a06c138a8544240878566",
-      "md5": "400bb9948ed2597d3317d8322cd77216",
+      "sha256": "dbdd87b297dba14b91c815ac11f8286c87c7fb3d6e911761323385f956fc8f0f",
+      "md5": "50358b20772645b5efdc18c18acaaf6f",
       "bytes": 2592234,
-      "mtimeMs": 1798602479651,
-      "uploadedAt": "2026-12-30T03:54:01.817Z"
+      "mtimeMs": 1798650326831,
+      "uploadedAt": "2026-12-30T17:11:40.271Z"
     },
     "pdfs/cie_russia_scheme_of_work.pdf": {
       "sha256": "f4828e561264956b439314976b092043982b3a0fe797d9d21b165abdbf474dd7",
@@ -14599,116 +14599,116 @@
       "uploadedAt": "2026-12-19T13:05:45.916Z"
     },
     "pdfs/cie_russia/cie_russia_lesson_03_workbook.pdf": {
-      "sha256": "09f2b3dce0c057744b6eba8e00c71539afa3f6ea5eecd49d62b6e525807d2b3f",
-      "md5": "43d97fab5d94fe13b26c1ce1d5fa63b6",
+      "sha256": "4c9579781a4356e3fc121fbb1c034056de2169a44f6b2bb943c8a4e0b1496ee2",
+      "md5": "0eaa9b1a63d60a015ee96ce163db5a86",
       "bytes": 462344,
-      "mtimeMs": 1798602500543,
-      "uploadedAt": "2026-12-30T03:54:02.014Z"
+      "mtimeMs": 1798650349498,
+      "uploadedAt": "2026-12-30T17:11:40.392Z"
     },
     "pdfs/cie_russia/cie_russia_lesson_01_workbook.pdf": {
-      "sha256": "3045da9564652198661659f934f0b119fec49f59db22a1599e3bdb38361f43b7",
-      "md5": "f8cc25f1ce847179ca20e678514bcb8b",
-      "bytes": 478482,
-      "mtimeMs": 1798602499945,
-      "uploadedAt": "2026-12-30T03:54:01.955Z"
+      "sha256": "6bc5db10f688ed123ec5376cb5bb304cf9e2e3e26a22d7809329f008e871294c",
+      "md5": "a3fbe2f5b461423488f016bb813a2cc0",
+      "bytes": 478483,
+      "mtimeMs": 1798650348941,
+      "uploadedAt": "2026-12-30T17:11:40.404Z"
     },
     "pdfs/cie_russia/cie_russia_lesson_04_workbook.pdf": {
-      "sha256": "d339c79c3efec2d220cb4475b73327ba8006097bfed165782d48e403d7f850c6",
-      "md5": "3f6d99fdcd09cd8793ff3d07c4fb1065",
-      "bytes": 462355,
-      "mtimeMs": 1798602500840,
-      "uploadedAt": "2026-12-30T03:54:02.018Z"
+      "sha256": "8ae9a57cdde396b5aec8e3404d80831a2ce471af1d40414e56ffa08f46eb4afa",
+      "md5": "f2eaa2da17bc3757ee908ea412152e60",
+      "bytes": 462356,
+      "mtimeMs": 1798650349745,
+      "uploadedAt": "2026-12-30T17:11:40.398Z"
     },
     "pdfs/cie_russia_textbook.pdf": {
-      "sha256": "195189518dd70ecb0034ac54c5c07b1fc32d338d88d174cfd7146378bcaf51e6",
-      "md5": "38951c26dccc596ab5f56509a05beac9",
-      "bytes": 3092891,
-      "mtimeMs": 1798602514042,
-      "uploadedAt": "2026-12-30T03:54:02.324Z"
+      "sha256": "af77ff371bf474ba015e5ba7d392e9f7ddbe4f3c953daa9549f3c0d7d8e09e12",
+      "md5": "b61f9117104ed14d96130bd695424845",
+      "bytes": 3299051,
+      "mtimeMs": 1798650365369,
+      "uploadedAt": "2026-12-30T17:11:40.633Z"
     },
     "pdfs/cie_russia/cie_russia_lesson_02_workbook.pdf": {
-      "sha256": "6040da178086b751aab2ced886ab23986e3d081768f7dd65b5cd0a27f150763e",
-      "md5": "268fbee48c97476c47c2e21e91ca4761",
-      "bytes": 462384,
-      "mtimeMs": 1798602500196,
-      "uploadedAt": "2026-12-30T03:54:02.005Z"
+      "sha256": "73d54f0d01ea899dae045c56e31339305d49ea330cc15717fc436a9667475226",
+      "md5": "61b5d2b2ffedf2f064597e2e1fa4e593",
+      "bytes": 462387,
+      "mtimeMs": 1798650349231,
+      "uploadedAt": "2026-12-30T17:11:40.387Z"
     },
     "pdfs/cie_russia_textbook_KT2.pdf": {
-      "sha256": "98afdce0c2068395a4fd0bd3e30da931665aa9b133c80e90f25b19660ddd0dc9",
-      "md5": "32ed60ec30bf804caf249f3276327665",
-      "bytes": 2380994,
-      "mtimeMs": 1798602531961,
-      "uploadedAt": "2026-12-30T03:54:02.047Z"
+      "sha256": "fb55799b0ed7f4cf3d3941f318c3e64506355d8d98e5a6afc65bcfa58a64b6df",
+      "md5": "b157c3d6d5e8169cfe2a456a5a15858c",
+      "bytes": 2298599,
+      "mtimeMs": 1798650387435,
+      "uploadedAt": "2026-12-30T17:11:40.245Z"
     },
     "pdfs/cie_russia_textbook_KT3.pdf": {
-      "sha256": "68797acfa70a2a78dec73e03fd516512a91679244b7f6406b38e37298b7aa487",
-      "md5": "8c8ab6573be15d50be015df13916bebf",
-      "bytes": 2004642,
-      "mtimeMs": 1798602540540,
-      "uploadedAt": "2026-12-30T03:54:01.744Z"
+      "sha256": "334fc8ef4e07f43720328a813e0f2fb0e94babd5f964d155ce2b2cc0cdc8880d",
+      "md5": "2be14269e3157da3558dcf0b97cf64a3",
+      "bytes": 2119808,
+      "mtimeMs": 1798650397046,
+      "uploadedAt": "2026-12-30T17:11:40.228Z"
     },
     "pdfs/cie_russia_textbook_KT1.pdf": {
-      "sha256": "b79a1a3017b5479fadfe6428124a3f376aa866a4e90515331b8158c55fd57883",
-      "md5": "36fedcc0ab621aceada2857cb300231c",
-      "bytes": 2474895,
-      "mtimeMs": 1798602522875,
-      "uploadedAt": "2026-12-30T03:54:01.837Z"
+      "sha256": "8d866cb0e2f2462ad93c3e20dfbdc646a1bfa92312e3ce1150b310010db1c865",
+      "md5": "16dd976f0fd640e793c83294e848a5f0",
+      "bytes": 2478830,
+      "mtimeMs": 1798650376399,
+      "uploadedAt": "2026-12-30T17:11:40.148Z"
     },
     "pdfs/cie_russia/cie_russia_lesson_06_workbook.pdf": {
-      "sha256": "98cb7c952af6ecd29d3b01d181dbdd517ac77604b4896bbef874fbce960155d6",
-      "md5": "00530917a7be72e00b5d049e4a2d983a",
-      "bytes": 462394,
-      "mtimeMs": 1798602501453,
-      "uploadedAt": "2026-12-30T03:54:02.120Z"
+      "sha256": "afe2577e4b6bb714e3a9c7fac108f58e0891383694d6ec96ea7ff45542f521ec",
+      "md5": "5313e209c56978c2630f3c0c815b5d09",
+      "bytes": 462397,
+      "mtimeMs": 1798650350231,
+      "uploadedAt": "2026-12-30T17:11:40.450Z"
     },
     "pdfs/cie_russia/cie_russia_lesson_05_workbook.pdf": {
-      "sha256": "588815d9a9b0ccf3879923068ac96759108c5095f54771251d044f618bdacd54",
-      "md5": "dc0dc743519dda996775e4c41f89c729",
-      "bytes": 462792,
-      "mtimeMs": 1798602501166,
-      "uploadedAt": "2026-12-30T03:54:02.087Z"
+      "sha256": "fe4adbf54211115bf40eedc67e330d0f05c6ad24eb657a50494494359e902a62",
+      "md5": "87e9b6827c8829d6c6ea4b285b3c14ee",
+      "bytes": 462793,
+      "mtimeMs": 1798650349988,
+      "uploadedAt": "2026-12-30T17:11:40.411Z"
     },
     "pdfs/cie_russia/cie_russia_lesson_07_workbook.pdf": {
-      "sha256": "0955d7f27c6e83df3db642d9b892a484a9695523d1723888b888f46f7fe40021",
-      "md5": "e3ce1286321d5242cf732bce72a705b8",
+      "sha256": "3b5a00225e69f7514098054e03458d0571b991f028fc17b68999630be73b805d",
+      "md5": "b7eb11bd572145e92d8819c8617aecfb",
       "bytes": 462528,
-      "mtimeMs": 1798602501715,
-      "uploadedAt": "2026-12-30T03:54:02.160Z"
+      "mtimeMs": 1798650350468,
+      "uploadedAt": "2026-12-30T17:11:40.577Z"
     },
     "pdfs/cie_russia/cie_russia_lesson_08_workbook.pdf": {
-      "sha256": "3d6345919c3fde5a4e18e4450e31a8c9fbe9b327c929d948fe15edc4173d39ae",
-      "md5": "17133a52c21fec472892e18e04958469",
-      "bytes": 462121,
-      "mtimeMs": 1798602501889,
-      "uploadedAt": "2026-12-30T03:54:02.229Z"
+      "sha256": "bc7ee427a7c0f89aa924291769f203182f9492165f125128c3843b5931eafa26",
+      "md5": "ad1c75a8320dafddaba449ec02092551",
+      "bytes": 462124,
+      "mtimeMs": 1798650350815,
+      "uploadedAt": "2026-12-30T17:11:40.543Z"
     },
     "pdfs/cie_russia/cie_russia_lesson_09_workbook.pdf": {
-      "sha256": "3fe503a63d15de756c780bc6ec027974a1404ed828fabbb62b628529e7c5d669",
-      "md5": "5f86b40838c6e71f0825a0aa52ada015",
-      "bytes": 462331,
-      "mtimeMs": 1798602502132,
-      "uploadedAt": "2026-12-30T03:54:02.202Z"
+      "sha256": "e262cdbce7319cf868dd1263e9eb88b679bab00c781b212f52659dc9a15ee53e",
+      "md5": "6934e5f48bfc1b876ceefe5b895de146",
+      "bytes": 462332,
+      "mtimeMs": 1798650351162,
+      "uploadedAt": "2026-12-30T17:11:40.565Z"
     },
     "pdfs/cie_russia/cie_russia_lesson_11_workbook.pdf": {
-      "sha256": "e2ae9cff8c653ad802836e1fb5b71b548e77f96091cfcafc9e6c20da70680088",
-      "md5": "2810d5a8d15826ff20b8d2c80bc82db8",
-      "bytes": 447794,
-      "mtimeMs": 1798602502625,
-      "uploadedAt": "2026-12-30T03:54:02.246Z"
+      "sha256": "0cd67c5358a98b6a214ddf0c882d948b88e70eebd5b832dc74130d4c8d9fd17c",
+      "md5": "150c52cec54e0d6d42670c742694384e",
+      "bytes": 447795,
+      "mtimeMs": 1798650351829,
+      "uploadedAt": "2026-12-30T17:11:40.593Z"
     },
     "pdfs/cie_russia/cie_russia_lesson_10_workbook.pdf": {
-      "sha256": "6f1a16ee3f5397dcc5fbef61ab2c0f2cbf7c7a7bf14f2ec54a130358f0d7b892",
-      "md5": "270fecbdf33880f5065ab5eac0152dce",
-      "bytes": 447595,
-      "mtimeMs": 1798602502389,
-      "uploadedAt": "2026-12-30T03:54:02.215Z"
+      "sha256": "4d9c2fa18daacf191904a20c392570070c525620552196d682c3fd85ecd32dbf",
+      "md5": "35ce5bc4892491aa5a18c93c91aeb882",
+      "bytes": 447598,
+      "mtimeMs": 1798650351502,
+      "uploadedAt": "2026-12-30T17:11:40.620Z"
     },
     "pdfs/cie_russia/cie_russia_lesson_12_workbook.pdf": {
-      "sha256": "e4b64cb29af1d616a8897c743543d82ebdb0927edc2af04e34ba7e748b6ae0d3",
-      "md5": "a0cf65ea22971d6e00784148558df242",
+      "sha256": "bf478b4942ca97d45e492175181bcaaacab520ba73596e76ad871a367be0c128",
+      "md5": "fa5d44bfaadbb17b69e690ec2e9e45b1",
       "bytes": 447876,
-      "mtimeMs": 1798602502889,
-      "uploadedAt": "2026-12-30T03:54:02.298Z"
+      "mtimeMs": 1798650352068,
+      "uploadedAt": "2026-12-30T17:11:40.607Z"
     },
     "pdfs/cie_russia/cie_russia_source_bibliography.pdf": {
       "sha256": "6d40a295738822613fbe23329652a19214cb31a58693512c20d58d270b54a898",
@@ -14788,130 +14788,130 @@
       "uploadedAt": "2026-12-19T13:12:27.878Z"
     },
     "pdfs/cie_usa_pupil_workbook_markscheme.pdf": {
-      "sha256": "865e2e57328f35ea03591da7f848e6688a7946b4479c9b96f289d526a8d3e426",
-      "md5": "0df5b5ffa14e90f8e00917957e07af99",
+      "sha256": "0608b3289f7d167ff4a9d1cc19df7b088d56b07f6ddb4b5b14fd1882723ff33d",
+      "md5": "02efbdc68b38d68b0dce015529d10748",
       "bytes": 585347,
-      "mtimeMs": 1797685714379,
-      "uploadedAt": "2026-12-19T13:12:27.885Z"
+      "mtimeMs": 1798650453117,
+      "uploadedAt": "2026-12-30T17:11:40.704Z"
     },
     "pdfs/cie_usa_textbook_KT1.pdf": {
-      "sha256": "d70b72327fe40df803cab690aa87c7c85bd780d7a7216cabc5db75ce3cc49505",
-      "md5": "26275a6a2b4c342e3feaffc4ead1b7d3",
-      "bytes": 1675444,
-      "mtimeMs": 1797685693031,
-      "uploadedAt": "2026-12-19T13:12:27.894Z"
+      "sha256": "ed161ae5ee2de0a5c378a3ae8aa8f1b417cdbaa353fb2c33503b0be5ac1b0e5d",
+      "md5": "d34f4bf31490c5053b7841f32b929ed6",
+      "bytes": 2292042,
+      "mtimeMs": 1798650495081,
+      "uploadedAt": "2026-12-30T17:11:40.946Z"
     },
     "pdfs/cie_usa_textbook_KT2.pdf": {
-      "sha256": "b8e5c7ef010c554916b935f4d7b77d18eae37736c4d997570226b1e42dd720d8",
-      "md5": "c7588f678b9115317ff9d8e226bb4a34",
-      "bytes": 1950000,
-      "mtimeMs": 1797685699192,
-      "uploadedAt": "2026-12-19T13:12:27.921Z"
+      "sha256": "2b75533fd107952f761c8c2e9024ebbda65d88a629c6ae0e15e26d26b55335fa",
+      "md5": "d0515bf3d871e79ebcb1e0d33ac827a6",
+      "bytes": 2353313,
+      "mtimeMs": 1798650503389,
+      "uploadedAt": "2026-12-30T17:11:41.059Z"
     },
     "pdfs/cie_usa_pupil_workbook.pdf": {
-      "sha256": "af87d0945fe498a3b08df85b4567b3c60a5c223602b4ec2d2d1d7a0af53cb180",
-      "md5": "a2fc27a4fe71fca7b8480df5309430e2",
-      "bytes": 2045753,
-      "mtimeMs": 1797685955268,
-      "uploadedAt": "2026-12-19T13:12:54.110Z"
+      "sha256": "bcf8ee990e90d9ed709ab811b164860804eb9757d62ec97409a09f95e7530b7e",
+      "md5": "d4026f238a036188b3a2a5f3ffd100fe",
+      "bytes": 2045688,
+      "mtimeMs": 1798650452055,
+      "uploadedAt": "2026-12-30T17:11:40.907Z"
     },
     "pdfs/cie_usa_textbook_KT3.pdf": {
-      "sha256": "4fbb08ad91f9994de45918ec9bf1ab0644a6f1feef92f40fcf34737baed5fbb8",
-      "md5": "9ffdbf8ee8aa96b3b30633952a16d598",
-      "bytes": 2221650,
-      "mtimeMs": 1797685705736,
-      "uploadedAt": "2026-12-19T13:12:27.998Z"
+      "sha256": "575b561c4735f468e3573526fd1da0f24cd93a6f626cb87e91f45fcd5ec32f9b",
+      "md5": "c6e6ea7f9826c3ec7f84e7ccbd7a4902",
+      "bytes": 2325628,
+      "mtimeMs": 1798650512161,
+      "uploadedAt": "2026-12-30T17:11:40.979Z"
     },
     "pdfs/cie_usa/cie_usa_lesson_01_workbook.pdf": {
-      "sha256": "899146cda9ea28f5c21cfeb8683b42b101a3088291a94bc0d082072628bee17f",
-      "md5": "4c175847d854472eea3615ac3becf5cb",
-      "bytes": 447056,
-      "mtimeMs": 1797685965876,
-      "uploadedAt": "2026-12-19T13:12:54.052Z"
+      "sha256": "bbe89bb0a2830e76fd13d9500f106781d633c88df0f700d08cb4e0c7fd9a903a",
+      "md5": "771efb910bdd0405ffb8827dc2f68714",
+      "bytes": 447032,
+      "mtimeMs": 1798650472111,
+      "uploadedAt": "2026-12-30T17:11:41.071Z"
     },
     "pdfs/cie_usa/cie_usa_lesson_04_workbook.pdf": {
-      "sha256": "e5dd5174856cdd7e137d95fd9d1e5b24dceac0f4bbc8ba24504d1d76acd5557c",
-      "md5": "fa8343d4d58e07c495fe63b9e98385a2",
-      "bytes": 422247,
-      "mtimeMs": 1797685967176,
-      "uploadedAt": "2026-12-19T13:12:54.200Z"
+      "sha256": "6b04d119dfdf2105d98023db7c4288d2187adc2944127271e995d9d98ba00145",
+      "md5": "c40addc54a4a5e929458ded062e5476b",
+      "bytes": 422206,
+      "mtimeMs": 1798650472908,
+      "uploadedAt": "2026-12-30T17:11:41.139Z"
     },
     "pdfs/cie_usa_textbook.pdf": {
-      "sha256": "19befab2bee1c37037b7de993fab3513bd8b5e0d934b2c369df8fa5701728600",
-      "md5": "99cb403e7d6e06fabc662f4a15c68390",
-      "bytes": 2351408,
-      "mtimeMs": 1798325094150,
-      "uploadedAt": "2026-12-26T22:48:04.434Z"
+      "sha256": "5a84089c687789448282e33997616fc615d60bd5e2362b909fd14bdb6fbc5ec6",
+      "md5": "89e8fbf0a04e03212396c0a4ab142bb2",
+      "bytes": 2669900,
+      "mtimeMs": 1798650486119,
+      "uploadedAt": "2026-12-30T17:11:41.373Z"
     },
     "pdfs/cie_usa/cie_usa_lesson_02_workbook.pdf": {
-      "sha256": "73ac32f3482768abf8635df1d98394efdb87e4d535a8fc68fd3438e4ec3b5b11",
-      "md5": "1e148b2a08ec7600528e5b6967768d54",
-      "bytes": 422233,
-      "mtimeMs": 1797685966353,
-      "uploadedAt": "2026-12-19T13:12:54.120Z"
+      "sha256": "87dae8548ca388a7e0aa5896b55a9032e87fd91c3eea234d85daae2e1f9b487c",
+      "md5": "451c4f0002e6dd5a91d1e154d27c2585",
+      "bytes": 422195,
+      "mtimeMs": 1798650472415,
+      "uploadedAt": "2026-12-30T17:11:41.147Z"
     },
     "pdfs/cie_usa/cie_usa_lesson_03_workbook.pdf": {
-      "sha256": "bdf2bd2d9bcf2f52e073ba2b34441c9930a92a9ff902c5441fd879074522745d",
-      "md5": "c138cd0847a43729776254634a0068d9",
-      "bytes": 422134,
-      "mtimeMs": 1797685966847,
-      "uploadedAt": "2026-12-19T13:12:54.155Z"
+      "sha256": "cddaacd51d583c27ee3ebbd24d76b9f7fb171c0327d62a9c4798f2961623a3e1",
+      "md5": "9a7c813aa921e5db0411549c0eae0974",
+      "bytes": 422107,
+      "mtimeMs": 1798650472672,
+      "uploadedAt": "2026-12-30T17:11:41.104Z"
     },
     "pdfs/cie_usa/cie_usa_lesson_06_workbook.pdf": {
-      "sha256": "06046d6ac7b9a8b0b6a0f64a460f678c19810a5efa0648faa9d53858e0ed0797",
-      "md5": "eb675a239ced3745971a4526444a5b61",
-      "bytes": 437851,
-      "mtimeMs": 1797685968147,
-      "uploadedAt": "2026-12-19T13:12:54.189Z"
+      "sha256": "419f87ac2f9da0c620de571a21e24ae418bca949219001ff4579ef7d318e4894",
+      "md5": "0af822276c7a7aa93f36eb6780567076",
+      "bytes": 437815,
+      "mtimeMs": 1798650473408,
+      "uploadedAt": "2026-12-30T17:11:41.237Z"
     },
     "pdfs/cie_usa/cie_usa_lesson_07_workbook.pdf": {
-      "sha256": "bfd53b97c051baccc8676d5a1db1757c507294380ed5b4ca8b742df1875cd0fd",
-      "md5": "a6b55204ede8f5769b56597c01c1d7c7",
-      "bytes": 438074,
-      "mtimeMs": 1797685968608,
-      "uploadedAt": "2026-12-19T13:12:54.221Z"
+      "sha256": "32b8b23cf5952d7e5305cd42a618b694f1d748ffad91a49ce3f7bd3388066142",
+      "md5": "951cab17891d552a0be1e5134d4dd1a7",
+      "bytes": 438037,
+      "mtimeMs": 1798650473637,
+      "uploadedAt": "2026-12-30T17:11:41.229Z"
     },
     "pdfs/cie_usa/cie_usa_lesson_05_workbook.pdf": {
-      "sha256": "2e93fbedda03e3e6d81ba8f7fbe5baf47534519c87eb98621879d9e222d96b73",
-      "md5": "905f72b91a073135f234c11c2223c7a7",
-      "bytes": 422008,
-      "mtimeMs": 1797685967661,
-      "uploadedAt": "2026-12-19T13:12:54.260Z"
+      "sha256": "257929a319f15022debea348f48ccb8d1007350b4371adaf3c8a6496e901fcee",
+      "md5": "99878838f8a03e042da911567790e8b9",
+      "bytes": 421971,
+      "mtimeMs": 1798650473151,
+      "uploadedAt": "2026-12-30T17:11:41.154Z"
     },
     "pdfs/cie_usa/cie_usa_lesson_08_workbook.pdf": {
-      "sha256": "9dac40755bc89c08c6646e313142cf565245ed417f2c27bede61ef91df2349e4",
-      "md5": "4eee53c4acda94b73d60c25527622075",
-      "bytes": 422218,
-      "mtimeMs": 1797685969091,
-      "uploadedAt": "2026-12-19T13:12:54.296Z"
+      "sha256": "741977d0145d244bf64a057c670c932adfc2e5e819338861a1af4ad5418e5adf",
+      "md5": "636188337b88dfc00433c85382898486",
+      "bytes": 422167,
+      "mtimeMs": 1798650473962,
+      "uploadedAt": "2026-12-30T17:11:41.262Z"
     },
     "pdfs/cie_usa/cie_usa_lesson_11_workbook.pdf": {
-      "sha256": "4624142d346b41a9e8c1da8ea9165fbaf237d149aa98d7518638b8668c7cec80",
-      "md5": "c39ede2e103b54380fe52114e1fb8c25",
-      "bytes": 422263,
-      "mtimeMs": 1797685970535,
-      "uploadedAt": "2026-12-19T13:12:54.341Z"
+      "sha256": "7bc32fd0b287dfdceb25bd18c003a523740e5bda7334080866cc6d17dd905bf8",
+      "md5": "3bd3c47067e1a08f20d7432065d231d2",
+      "bytes": 422238,
+      "mtimeMs": 1798650475213,
+      "uploadedAt": "2026-12-30T17:11:41.357Z"
     },
     "pdfs/cie_usa/cie_usa_lesson_10_workbook.pdf": {
-      "sha256": "c8e237009f290f1cf0707898f43023b95bb5577cbc0b4f98090bb7c636bd6c9e",
-      "md5": "8141a179a126ea7d151ce033de5a61f9",
-      "bytes": 437999,
-      "mtimeMs": 1797685970057,
-      "uploadedAt": "2026-12-19T13:12:54.322Z"
+      "sha256": "08bc57e5f69244781066b73066b064cd78b94d45075ed0041499d091288243cc",
+      "md5": "2d16245b4f7f010aee1b25f333823bca",
+      "bytes": 437967,
+      "mtimeMs": 1798650474920,
+      "uploadedAt": "2026-12-30T17:11:41.309Z"
     },
     "pdfs/cie_usa/cie_usa_lesson_09_workbook.pdf": {
-      "sha256": "244c081099cd6e0029dac126c1b15e57e42bf23cbfd78b528ee4770d5b9e1409",
-      "md5": "d7605f2e41d0be24ef2d2f8e54b00d55",
-      "bytes": 438110,
-      "mtimeMs": 1797685969550,
-      "uploadedAt": "2026-12-19T13:12:54.291Z"
+      "sha256": "b47fa823ac101ab724d36b3ed9ef9c1de109be0f3433964933c980cff13aaf43",
+      "md5": "2bcea83baad4f3fc43f82b1954065439",
+      "bytes": 438064,
+      "mtimeMs": 1798650474468,
+      "uploadedAt": "2026-12-30T17:11:41.292Z"
     },
     "pdfs/cie_usa/cie_usa_lesson_12_workbook.pdf": {
-      "sha256": "114201d99a080dc902557e1d7253c26de736c6863bd6f2b45d69fe3877077c5e",
-      "md5": "afa3db6476804658a4a40c5e069fc921",
-      "bytes": 437905,
-      "mtimeMs": 1797685971035,
-      "uploadedAt": "2026-12-19T13:12:54.463Z"
+      "sha256": "9f1296a809675d3f0bc7c78e02343a5686e3a6dcb68ea0a594721beb031c3b15",
+      "md5": "18347bd29cfb4fb302275d2a05c0ac7d",
+      "bytes": 437861,
+      "mtimeMs": 1798650475457,
+      "uploadedAt": "2026-12-30T17:11:41.332Z"
     },
     "pdfs/cie_usa/cie_usa_source_bibliography.pdf": {
       "sha256": "c2fee74a8314c2021878f3c1002d7db56ee0035d9e45c42182aafc07aa31b008",
@@ -14963,11 +14963,11 @@
       "uploadedAt": "2026-12-25T12:33:14.726Z"
     },
     "pdfs/cie_ww1_pupil_workbook_markscheme.pdf": {
-      "sha256": "7d759263bd0f8c295fe3ffd40e7e0d5e0d49c0d87203dc6ef4ac384ce266debf",
-      "md5": "15a1bc86de6dbda086dd387ed11d1078",
+      "sha256": "f9edb1a896af58420e2ef370240a24f14d05c74d71e5fc9dec96031f2f5e1642",
+      "md5": "38e423704de91fa40e0d931b463d8ee9",
       "bytes": 590886,
-      "mtimeMs": 1797687863482,
-      "uploadedAt": "2026-12-19T13:48:06.478Z"
+      "mtimeMs": 1798650562915,
+      "uploadedAt": "2026-12-30T17:11:41.418Z"
     },
     "pdfs/cie_ww1_retrieval_answer_key.pdf": {
       "sha256": "488c0e5a2d8cbeb5422cc47bec66f9a626437a8520bb4f4a6cbec7ed1e5b6f70",
@@ -14991,67 +14991,67 @@
       "uploadedAt": "2026-12-19T13:48:06.746Z"
     },
     "pdfs/cie_ww1_pupil_workbook.pdf": {
-      "sha256": "912d4a13fd775509b9716885835e23aa38bc00a34414741654bda368456bc976",
-      "md5": "04237abb1c75c36dabb606afee947c20",
-      "bytes": 2157287,
-      "mtimeMs": 1797687765495,
-      "uploadedAt": "2026-12-19T13:48:06.759Z"
+      "sha256": "994957023b2526e65632a085bcc8427e1cf43a197a4aff3d70db5b7a03212a66",
+      "md5": "94bd775068db2e47b31a479105c52143",
+      "bytes": 2157216,
+      "mtimeMs": 1798650562013,
+      "uploadedAt": "2026-12-30T17:11:41.675Z"
     },
     "pdfs/cie_ww1_textbook_KT1.pdf": {
-      "sha256": "0f056a9e7d1793b78c9710baf905c9995d285a85e98afb8fdd2439e73822e830",
-      "md5": "e787c63a4e3b7abe0b7365ced4727ecb",
-      "bytes": 2014527,
-      "mtimeMs": 1798478360766,
-      "uploadedAt": "2026-12-28T17:30:25.994Z"
+      "sha256": "447a9d2896b5dc5f4c480ecf12ef87828bc0c0cbaa4939e1376ea18492b28be3",
+      "md5": "976d9396ab449237c4af27d52e041176",
+      "bytes": 2254640,
+      "mtimeMs": 1798650602630,
+      "uploadedAt": "2026-12-30T17:11:41.659Z"
     },
     "pdfs/cie_ww1/cie_ww1_lesson_01_workbook.pdf": {
-      "sha256": "38aa711dfad2df7dbbac27a2723eca3e1d75cbb2eca99e9b7a3760a8b2fa57a6",
-      "md5": "7ecdc620863d8fcb0b4b799780e478f7",
-      "bytes": 482644,
-      "mtimeMs": 1797687795713,
-      "uploadedAt": "2026-12-19T13:48:06.912Z"
+      "sha256": "f30c544fffdd8dadd6504a8f527c9fbd4cf14ef8e6c7b3132af593de9d5ac05c",
+      "md5": "5d4519dfcb636febf0c2e4aff7300923",
+      "bytes": 482618,
+      "mtimeMs": 1798650580462,
+      "uploadedAt": "2026-12-30T17:11:41.852Z"
     },
     "pdfs/cie_ww1_textbook_KT2.pdf": {
-      "sha256": "b937e321a00a8444f815df786f7d4167fdd8c59994240635f3681e4f6c0aad9e",
-      "md5": "0d3fae3a67826a39eba22faac10686aa",
-      "bytes": 2129616,
-      "mtimeMs": 1798478369294,
-      "uploadedAt": "2026-12-28T17:30:26.066Z"
+      "sha256": "96f7756f2e39cb752800d65d128bfb961fef7f1ad40ec38c3c731210e773c442",
+      "md5": "c295d4ec3f1dbac7ed333e29c8129de6",
+      "bytes": 2135929,
+      "mtimeMs": 1798650610590,
+      "uploadedAt": "2026-12-30T17:11:41.708Z"
     },
     "pdfs/cie_ww1/cie_ww1_lesson_03_workbook.pdf": {
-      "sha256": "da89341eb33ffbd98af8aeb13ea7b7a5c1e7fe9269af34901a2a27d5d386f435",
-      "md5": "6960f7984566b5051ecb9ddeaf904ba3",
-      "bytes": 449600,
-      "mtimeMs": 1797687796526,
-      "uploadedAt": "2026-12-19T13:48:06.944Z"
+      "sha256": "5068cb81155e72a24ca154489a38fa966b73e0bfbe10fa8dc6b03be01a37299d",
+      "md5": "48bcdedf02ea38779c8f203d70a3a79d",
+      "bytes": 449569,
+      "mtimeMs": 1798650581121,
+      "uploadedAt": "2026-12-30T17:11:42.066Z"
     },
     "pdfs/cie_ww1_textbook.pdf": {
-      "sha256": "7d5ce99190d4a87763cff9991df6d06f9584e8c39795ac76e0efdacdb221a099",
-      "md5": "ec73b9705eefb0c1c0300ab6315d275a",
-      "bytes": 2552446,
-      "mtimeMs": 1798478351867,
-      "uploadedAt": "2026-12-28T17:30:26.133Z"
+      "sha256": "b88cc4ae83885730bf7f5cd429c4da8080baf39941db626d9a5a09582d07ce9d",
+      "md5": "f64ec5f1e075b3d1026fcaca5473f0b3",
+      "bytes": 2544847,
+      "mtimeMs": 1798650594152,
+      "uploadedAt": "2026-12-30T17:11:42.021Z"
     },
     "pdfs/cie_ww1_textbook_KT3.pdf": {
-      "sha256": "4fe0761efc4a72e761dd9ac1ab48a3531d4eaaa27917e026e4f8c511bddd8390",
-      "md5": "b16dee8c6db3014b9ea2a372472248a2",
-      "bytes": 2076092,
-      "mtimeMs": 1798478377521,
-      "uploadedAt": "2026-12-28T17:30:26.026Z"
+      "sha256": "9ce4b0e41e03ce2d53a0b2888b9befc23d25e04e6511d724be73de2d561e03a9",
+      "md5": "cfeb1fc55d340fc68b731cfcd19e9af6",
+      "bytes": 2199591,
+      "mtimeMs": 1798650617981,
+      "uploadedAt": "2026-12-30T17:11:41.704Z"
     },
     "pdfs/cie_ww1/cie_ww1_lesson_04_workbook.pdf": {
-      "sha256": "f1f3e24ae68ce1412e80a1838385a58b47bf9a0cb0f512f8379e1f9c2e82c97b",
-      "md5": "4885ba8b73dc83e8b4249d7413137a6a",
-      "bytes": 449910,
-      "mtimeMs": 1797687796998,
-      "uploadedAt": "2026-12-19T13:48:07.048Z"
+      "sha256": "c6a1ea28159526616a0ee27a146365ac2188b6067e87795967bfb4456daa2e2c",
+      "md5": "155e7fd2d3a0e41a43ece4c3693374f7",
+      "bytes": 449874,
+      "mtimeMs": 1798650581454,
+      "uploadedAt": "2026-12-30T17:11:41.967Z"
     },
     "pdfs/cie_ww1/cie_ww1_lesson_02_workbook.pdf": {
-      "sha256": "9f8d324d96ea9f47a6fdbad9c5caa3cd56adde9e3f6d20f2be4b73463b4b6f83",
-      "md5": "1bad27e3e850e0a9db8fb9436b17950b",
-      "bytes": 432073,
-      "mtimeMs": 1797687796075,
-      "uploadedAt": "2026-12-19T13:48:07.061Z"
+      "sha256": "9d4884bd8e6e66b704c23f5e6978d9d14bf705feff8b528d281209cd23288472",
+      "md5": "550344c565db2503804d84446bc8a27d",
+      "bytes": 432032,
+      "mtimeMs": 1798650580774,
+      "uploadedAt": "2026-12-30T17:11:41.856Z"
     },
     "pdfs/cie_ww1_mastery_pack_FULL.pdf": {
       "sha256": "5aeb408de8d8438961c06b1af6299c6d9ff145b43436d805395fb59322d5fd40",
@@ -15061,60 +15061,60 @@
       "uploadedAt": "2026-12-20T14:49:48.066Z"
     },
     "pdfs/cie_ww1/cie_ww1_lesson_06_workbook.pdf": {
-      "sha256": "94f6cacbfa6eaeb4c5ca7b4b9ed15e5b331a2527b247c76f8f6fd0cabf188261",
-      "md5": "bdc33eb04d09c422aa8d68615907039d",
-      "bytes": 449910,
-      "mtimeMs": 1797687797793,
-      "uploadedAt": "2026-12-19T13:48:07.089Z"
+      "sha256": "c62e072250ce4026c6743fcf0dd77e29df5162f461d5490004fed1e6c1e7046a",
+      "md5": "cee4c59a5886ce4c32df9a4f86176c90",
+      "bytes": 449877,
+      "mtimeMs": 1798650581906,
+      "uploadedAt": "2026-12-30T17:11:41.915Z"
     },
     "pdfs/cie_ww1/cie_ww1_lesson_05_workbook.pdf": {
-      "sha256": "f805ee77ad16a36abc18b23afa6170cb6c85eeb353e74aaee5b655a00fa6d521",
-      "md5": "bff98b3c1ae73562c02b608e436c49ac",
-      "bytes": 449726,
-      "mtimeMs": 1797687797410,
-      "uploadedAt": "2026-12-19T13:48:07.141Z"
+      "sha256": "39aec17f568d2426fc08a78c64be151664d1a002b9a42575d5d3d98d2ffd045e",
+      "md5": "eac67a968df3120a47a17ad65ba02609",
+      "bytes": 449688,
+      "mtimeMs": 1798650581670,
+      "uploadedAt": "2026-12-30T17:11:41.884Z"
     },
     "pdfs/cie_ww1/cie_ww1_lesson_08_workbook.pdf": {
-      "sha256": "cf8328608c98a03d21aa8e7564437d0ac3d304c4b167799a8f7bcf07efaacadf",
-      "md5": "2df88357b6932378cab197013510f5ed",
-      "bytes": 432519,
-      "mtimeMs": 1797687798461,
-      "uploadedAt": "2026-12-19T13:48:07.196Z"
+      "sha256": "53ecc5f52e7476e8345d027b2ee0e0409e74b7183f25ebc5c2fc6548b0aefc48",
+      "md5": "96d5c1efd607458de3822eb960a50987",
+      "bytes": 432488,
+      "mtimeMs": 1798650582308,
+      "uploadedAt": "2026-12-30T17:11:42.054Z"
     },
     "pdfs/cie_ww1/cie_ww1_lesson_09_workbook.pdf": {
-      "sha256": "577c825b63879acbfb9e05671db585e9fb3710e351122ebb3c985e3263fabdbe",
-      "md5": "d6b3c87eaa8f76e69d3f9bafd9a4a453",
-      "bytes": 432347,
-      "mtimeMs": 1797687798878,
-      "uploadedAt": "2026-12-19T13:48:07.226Z"
+      "sha256": "00925c8c6029af9fc6cfc105107aae5209760207f02ef12b8de8dbfbc62e0063",
+      "md5": "aa5b5a486c21e0e3c1ee0c83432099fe",
+      "bytes": 432328,
+      "mtimeMs": 1798650582538,
+      "uploadedAt": "2026-12-30T17:11:42.038Z"
     },
     "pdfs/cie_ww1/cie_ww1_lesson_10_workbook.pdf": {
-      "sha256": "79a0a455c0318fc886a1d0ea27500b61d3ac8535878ce7cc1d03c3143ac294e0",
-      "md5": "8972f0b99961a55a3ad91d9460765f83",
-      "bytes": 449694,
-      "mtimeMs": 1797687799295,
-      "uploadedAt": "2026-12-19T13:48:07.273Z"
+      "sha256": "899a12e4520cba542f7633a00737290c51a4adbd27f4e555e292f5520dd573d3",
+      "md5": "9842f8a1dd057f7ae5c6ad4d012838b6",
+      "bytes": 449664,
+      "mtimeMs": 1798650582774,
+      "uploadedAt": "2026-12-30T17:11:42.073Z"
     },
     "pdfs/cie_ww1/cie_ww1_lesson_11_workbook.pdf": {
-      "sha256": "0ba446b85c3c27bfc09ff89128ea7efc6edecbddac3182ee6903b949c3d5c1cc",
-      "md5": "b9df4edd4ad5c70b59813fd05cca3c18",
-      "bytes": 450167,
-      "mtimeMs": 1797687799711,
-      "uploadedAt": "2026-12-19T13:48:07.355Z"
+      "sha256": "7dbb28edd38c950320d4156802e583b67b8d90f61be32ac5ec30a3d272ad5c72",
+      "md5": "13e7a483ca7bfacf502eee7ed546861d",
+      "bytes": 450127,
+      "mtimeMs": 1798650583086,
+      "uploadedAt": "2026-12-30T17:11:42.091Z"
     },
     "pdfs/cie_ww1/cie_ww1_lesson_12_workbook.pdf": {
-      "sha256": "0a724ba722fada7083d1acf8574517289a795c516c05f0eee7e7d6bab0defa9b",
-      "md5": "27dfc596b1e28f882d266a14dc43953c",
-      "bytes": 450086,
-      "mtimeMs": 1797687800059,
-      "uploadedAt": "2026-12-19T13:48:07.404Z"
+      "sha256": "3986a31c5af2e5e1616696385167633881885250639b96e05e0cd20fcfc1f6d5",
+      "md5": "5c5378a2b28fb61a4923e4625679ca7b",
+      "bytes": 450056,
+      "mtimeMs": 1798650583421,
+      "uploadedAt": "2026-12-30T17:11:42.309Z"
     },
     "pdfs/cie_ww1/cie_ww1_lesson_07_workbook.pdf": {
-      "sha256": "50fbb38f51b85806c55de266498c116413e18847611e9aeba99ed717ed7e59e8",
-      "md5": "30c742c59fb7b9e98f49e6ea66d2e72c",
-      "bytes": 432391,
-      "mtimeMs": 1797687798087,
-      "uploadedAt": "2026-12-19T13:48:07.416Z"
+      "sha256": "5da7b7cedc0b6ed584ace8dc4421d35fd61cdc1e64d70757a51a452d21d4331c",
+      "md5": "a0e6e375c3943a390a6ac0001b2282e1",
+      "bytes": 432362,
+      "mtimeMs": 1798650582086,
+      "uploadedAt": "2026-12-30T17:11:41.997Z"
     },
     "pdfs/cie_ww1/cie_ww1_source_bibliography.pdf": {
       "sha256": "4c84c736a8def979a163d0fbfb01f2a9ea684aa9a0811e54eb5525d078141a16",
@@ -16681,7 +16681,7 @@
       "sha256": "564f9ebac0285f6d7847eef7b34868c36fef558ae826c4994d44e021cf50c606",
       "md5": "70fe599433b1cf143c070568f7f32374",
       "bytes": 8304298,
-      "mtimeMs": 1797771354287,
+      "mtimeMs": 1798648473472,
       "uploadedAt": "2026-12-20T02:50:03.292Z"
     },
     "pdfs/ks1_pioneers_flight_exploration/ks1_pioneers_flight_exploration_ko_and_working_wall.pdf": {
@@ -16695,7 +16695,7 @@
       "sha256": "953f83ffcdeed918d1ed214a4659b80a765c506d04cb8e2787afe7efb4dd6509",
       "md5": "378f6fd8834d6baaf26ff4d85996aa69",
       "bytes": 8723779,
-      "mtimeMs": 1797771354357,
+      "mtimeMs": 1798648473523,
       "uploadedAt": "2026-12-20T02:50:05.140Z"
     },
     "pdfs/ks1_pioneers_flight_exploration/ks1_pioneers_flight_exploration_table_cards.pdf": {
@@ -16793,7 +16793,7 @@
       "sha256": "fd6a1326872fc3835f199ebe2e776d2b46b021c59f9e8c58b9e9a43f493ca1f6",
       "md5": "c6bd6632503b342e1013cd33bd3e7b41",
       "bytes": 7597817,
-      "mtimeMs": 1797771354419,
+      "mtimeMs": 1798648473564,
       "uploadedAt": "2026-12-20T02:42:32.191Z"
     },
     "pdfs/ks1_local_history_doorstep/ks1_local_history_doorstep_teacher_quick_card.pdf": {
@@ -16842,7 +16842,7 @@
       "sha256": "f0c6ab00d05f0c692ad6c075994c2adedbc2a9118d54d78a625fc28217e93d5c",
       "md5": "1e6812a1b5dea41797046bd41aca6c63",
       "bytes": 7989354,
-      "mtimeMs": 1797771354236,
+      "mtimeMs": 1798648473424,
       "uploadedAt": "2026-12-20T02:56:44.129Z"
     },
     "pdfs/ks1_castles_and_monarchs/ks1_castles_and_monarchs_floorbook_topic_pack.pdf": {
@@ -16856,7 +16856,7 @@
       "sha256": "f3617061cb33b1987c16fc1ae606a7fa17ad9b4b7dcc570d0ae11f5de0564612",
       "md5": "ed6856089f6c6d2f155705cd98f4c940",
       "bytes": 10501145,
-      "mtimeMs": 1797771354115,
+      "mtimeMs": 1798648473302,
       "uploadedAt": "2026-12-20T02:56:51.305Z"
     },
     "pdfs/ks1_castles_and_monarchs/ks1_castles_and_monarchs_table_cards.pdf": {
@@ -16923,32 +16923,32 @@
       "uploadedAt": "2026-12-25T12:33:14.828Z"
     },
     "pdfs/cie_20c_core_textbook_KT3_PUBLISHER.pdf": {
-      "sha256": "afdcab3f73034a2d87813a2bb0e9f23981228fb662d1dcfbaec788dd00cb44ab",
-      "md5": "e0f2dd9d8168da01f1c400d6ebc33ff6",
-      "bytes": 2462292,
-      "mtimeMs": 1797773498895,
-      "uploadedAt": "2026-12-20T13:49:12.640Z"
+      "sha256": "4d624db486db86e31020d8ad7c02354b653a79919c4c646605fe7f485da1876c",
+      "md5": "69ad059cb21eb46de367971216b4b37b",
+      "bytes": 2369217,
+      "mtimeMs": 1798650154248,
+      "uploadedAt": "2026-12-30T17:11:38.734Z"
     },
     "pdfs/cie_20c_core_textbook_KT1_PUBLISHER.pdf": {
-      "sha256": "e57c3aea590cfac6da50e9e998d1faaa9ff036554b517cb6e8a52e697c7d04ce",
-      "md5": "d974305a961c34f756a71bf4e7ccea90",
-      "bytes": 2359756,
-      "mtimeMs": 1797773494029,
-      "uploadedAt": "2026-12-20T13:49:12.734Z"
+      "sha256": "f63744ec296d5c0665f436b199df3bb080bb2f27c94745c1ef50ceea873e4a6c",
+      "md5": "b8d988d554c76cd7553497406d97d470",
+      "bytes": 2367034,
+      "mtimeMs": 1798650137237,
+      "uploadedAt": "2026-12-30T17:11:38.645Z"
     },
     "pdfs/cie_20c_core_textbook_KT2_PUBLISHER.pdf": {
-      "sha256": "1d658af1a6a55bb5c0b3361ade50e681a46c6d77976d8252566247593fbd1108",
-      "md5": "b14cc4388c01b7b84fdd4e8e04386fc6",
-      "bytes": 2314500,
-      "mtimeMs": 1797773496442,
-      "uploadedAt": "2026-12-20T13:49:12.796Z"
+      "sha256": "850f86b30cff041d068f79d11480c0eeac626bde32a2018cdbe1bf1f02274b5c",
+      "md5": "e0e448e6da9d3a90fc847e411091da71",
+      "bytes": 2316685,
+      "mtimeMs": 1798650145385,
+      "uploadedAt": "2026-12-30T17:11:38.660Z"
     },
     "pdfs/cie_20c_core_textbook_UNIFIED.pdf": {
-      "sha256": "cb1d24f9ed6fb4ecb5acd2f6385f5ff92fa8c17abe2dfa499426dc8422cb2197",
-      "md5": "11dc0e252e959a96aec91bf76568eabb",
-      "bytes": 2500161,
-      "mtimeMs": 1797773501590,
-      "uploadedAt": "2026-12-20T13:49:13.007Z"
+      "sha256": "2e1a6e05002653a4d051d0f20f5d086c65b05e4b84e67fb2d15df4c4d59f0264",
+      "md5": "90106eeb748274a4a6bcdf2b7154639d",
+      "bytes": 2593913,
+      "mtimeMs": 1798650112584,
+      "uploadedAt": "2026-12-30T17:11:39.005Z"
     },
     "pdfs/step_into_divided_berlin/step_into_divided_berlin_source_bibliography.pdf": {
       "sha256": "005e95b64d628dff89e5cdf276072a8c46fbca8732f43399c0d69f6ace81bee3",
@@ -19317,32 +19317,116 @@
       "uploadedAt": "2026-12-30T00:42:57.586Z"
     },
     "pdfs/cie_russia_textbook_KT1_PUBLISHER.pdf": {
-      "sha256": "b79a1a3017b5479fadfe6428124a3f376aa866a4e90515331b8158c55fd57883",
-      "md5": "36fedcc0ab621aceada2857cb300231c",
-      "bytes": 2474895,
-      "mtimeMs": 1798602522875,
-      "uploadedAt": "2026-12-30T03:54:01.831Z"
+      "sha256": "8d866cb0e2f2462ad93c3e20dfbdc646a1bfa92312e3ce1150b310010db1c865",
+      "md5": "16dd976f0fd640e793c83294e848a5f0",
+      "bytes": 2478830,
+      "mtimeMs": 1798650376399,
+      "uploadedAt": "2026-12-30T17:11:40.183Z"
     },
     "pdfs/cie_russia_textbook_KT3_PUBLISHER.pdf": {
-      "sha256": "68797acfa70a2a78dec73e03fd516512a91679244b7f6406b38e37298b7aa487",
-      "md5": "8c8ab6573be15d50be015df13916bebf",
-      "bytes": 2004642,
-      "mtimeMs": 1798602540540,
-      "uploadedAt": "2026-12-30T03:54:01.868Z"
+      "sha256": "334fc8ef4e07f43720328a813e0f2fb0e94babd5f964d155ce2b2cc0cdc8880d",
+      "md5": "2be14269e3157da3558dcf0b97cf64a3",
+      "bytes": 2119808,
+      "mtimeMs": 1798650397046,
+      "uploadedAt": "2026-12-30T17:11:40.220Z"
     },
     "pdfs/cie_russia_textbook_KT2_PUBLISHER.pdf": {
-      "sha256": "98afdce0c2068395a4fd0bd3e30da931665aa9b133c80e90f25b19660ddd0dc9",
-      "md5": "32ed60ec30bf804caf249f3276327665",
-      "bytes": 2380994,
-      "mtimeMs": 1798602531961,
-      "uploadedAt": "2026-12-30T03:54:01.902Z"
+      "sha256": "fb55799b0ed7f4cf3d3941f318c3e64506355d8d98e5a6afc65bcfa58a64b6df",
+      "md5": "b157c3d6d5e8169cfe2a456a5a15858c",
+      "bytes": 2298599,
+      "mtimeMs": 1798650387435,
+      "uploadedAt": "2026-12-30T17:11:40.165Z"
     },
     "pdfs/cie_russia_textbook_UNIFIED.pdf": {
-      "sha256": "419c48d5c1ed1937a373b4fc79f72ed233b1e98f7d31709e80397f0843542a10",
-      "md5": "5913ab39e3f8d03369b8bb9b48994c14",
-      "bytes": 3111722,
-      "mtimeMs": 1798602498688,
-      "uploadedAt": "2026-12-30T03:54:02.281Z"
+      "sha256": "d339eb7a76f1e80b82b2c0d5a8a23feea41e7413ba38aa162a4d6c826202b9e3",
+      "md5": "8dc9f8f9bc90bca5dd1fa63397419bb8",
+      "bytes": 3112234,
+      "mtimeMs": 1798650347317,
+      "uploadedAt": "2026-12-30T17:11:40.504Z"
+    },
+    "pdfs/cie_germany_textbook_KT2_PUBLISHER.pdf": {
+      "sha256": "5a431856ea78c678be5424e219bab84175ca1223cff82a3d0e246f8168940ecd",
+      "md5": "1bbb0ca9d0d546cb7a87d4913bd8ce2b",
+      "bytes": 2529059,
+      "mtimeMs": 1798650265495,
+      "uploadedAt": "2026-12-30T17:11:39.407Z"
+    },
+    "pdfs/cie_germany_textbook_KT1_PUBLISHER.pdf": {
+      "sha256": "7d49a6bd9c4e34290d31ff9d4259634f71075ad5b78b3479fd1cae7eb4d75d0e",
+      "md5": "9ede050f780c1cc556af4604a37a9e3f",
+      "bytes": 2446613,
+      "mtimeMs": 1798650256451,
+      "uploadedAt": "2026-12-30T17:11:39.472Z"
+    },
+    "pdfs/cie_germany_textbook_KT3_PUBLISHER.pdf": {
+      "sha256": "819913a63c9a3da4404bc6806597cdef346bb34b8a6d3e5aed75ed4098c2b9ef",
+      "md5": "08f829639eb4f19e3d5be999890622c8",
+      "bytes": 2365247,
+      "mtimeMs": 1798650273555,
+      "uploadedAt": "2026-12-30T17:11:39.481Z"
+    },
+    "pdfs/cie_germany_textbook_UNIFIED.pdf": {
+      "sha256": "b48e58c7174d52efc31bfa0994d78de75ccacf06cb63bc1971ee6f1f08103360",
+      "md5": "f51c22eff034e432718622548d923128",
+      "bytes": 2754631,
+      "mtimeMs": 1798650233254,
+      "uploadedAt": "2026-12-30T17:11:39.720Z"
+    },
+    "pdfs/cie_usa_textbook_KT1_PUBLISHER.pdf": {
+      "sha256": "ed161ae5ee2de0a5c378a3ae8aa8f1b417cdbaa353fb2c33503b0be5ac1b0e5d",
+      "md5": "d34f4bf31490c5053b7841f32b929ed6",
+      "bytes": 2292042,
+      "mtimeMs": 1798650495081,
+      "uploadedAt": "2026-12-30T17:11:40.922Z"
+    },
+    "pdfs/cie_usa_textbook_KT3_PUBLISHER.pdf": {
+      "sha256": "575b561c4735f468e3573526fd1da0f24cd93a6f626cb87e91f45fcd5ec32f9b",
+      "md5": "c6e6ea7f9826c3ec7f84e7ccbd7a4902",
+      "bytes": 2325628,
+      "mtimeMs": 1798650512161,
+      "uploadedAt": "2026-12-30T17:11:40.949Z"
+    },
+    "pdfs/cie_usa_textbook_KT2_PUBLISHER.pdf": {
+      "sha256": "2b75533fd107952f761c8c2e9024ebbda65d88a629c6ae0e15e26d26b55335fa",
+      "md5": "d0515bf3d871e79ebcb1e0d33ac827a6",
+      "bytes": 2353313,
+      "mtimeMs": 1798650503389,
+      "uploadedAt": "2026-12-30T17:11:40.999Z"
+    },
+    "pdfs/cie_usa_textbook_UNIFIED.pdf": {
+      "sha256": "edb3c72bc43c71d785ca6bde3754b6c759f4c6a81e14b5078528a8cd640cfd80",
+      "md5": "de19dc7c46f1a6a535cf2ae94ae257b6",
+      "bytes": 2370804,
+      "mtimeMs": 1798650470808,
+      "uploadedAt": "2026-12-30T17:11:41.065Z"
+    },
+    "pdfs/cie_ww1_textbook_KT1_PUBLISHER.pdf": {
+      "sha256": "447a9d2896b5dc5f4c480ecf12ef87828bc0c0cbaa4939e1376ea18492b28be3",
+      "md5": "976d9396ab449237c4af27d52e041176",
+      "bytes": 2254640,
+      "mtimeMs": 1798650602630,
+      "uploadedAt": "2026-12-30T17:11:41.689Z"
+    },
+    "pdfs/cie_ww1_textbook_KT3_PUBLISHER.pdf": {
+      "sha256": "9ce4b0e41e03ce2d53a0b2888b9befc23d25e04e6511d724be73de2d561e03a9",
+      "md5": "cfeb1fc55d340fc68b731cfcd19e9af6",
+      "bytes": 2199591,
+      "mtimeMs": 1798650617981,
+      "uploadedAt": "2026-12-30T17:11:41.712Z"
+    },
+    "pdfs/cie_ww1_textbook_KT2_PUBLISHER.pdf": {
+      "sha256": "96f7756f2e39cb752800d65d128bfb961fef7f1ad40ec38c3c731210e773c442",
+      "md5": "c295d4ec3f1dbac7ed333e29c8129de6",
+      "bytes": 2135929,
+      "mtimeMs": 1798650610590,
+      "uploadedAt": "2026-12-30T17:11:41.744Z"
+    },
+    "pdfs/cie_ww1_textbook_UNIFIED.pdf": {
+      "sha256": "ea6758bd612d79db4a7651a27bf94f5b8e09b69f00650b3eeefb933c855db5f3",
+      "md5": "72b5f6058a0cd404e461319a9d9adf19",
+      "bytes": 2571813,
+      "mtimeMs": 1798650579005,
+      "uploadedAt": "2026-12-30T17:11:41.813Z"
     }
   }
 }
