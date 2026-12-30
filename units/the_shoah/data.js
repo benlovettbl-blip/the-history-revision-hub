@@ -11087,10 +11087,10 @@ export default {
             "title": "The Death Marches: Final Spasm of Terror",
             "actor": "SS Camp Guards",
             "tag": "❄️ DEATH MARCHES",
-            "trigger": "With Soviet forces advancing, SS authorities force 250,000 emaciated camp prisoners westward into Germany in freezing sub-zero winter conditions.",
-            "connective": "Murdered up to 70,000 prisoners through starvation, exhaustion, and roadside executions before Allied troops could reach them.",
+            "trigger": "With Soviet and Allied armies advancing, Himmler orders camps emptied and forces starving inmates westwards in thin cotton uniforms and wooden clogs.",
+            "connective": "Between 200,000 and 250,000 prisoners died from freezing cold, starvation, and SS shootings before Germany surrendered.",
             "question": "Why did Himmler force starving inmates onto freezing death marches?",
-            "prose_hash": "5a0f307cc9"
+            "prose_hash": "6e4603f051"
           },
           {
             "step": 2,
@@ -11212,7 +11212,7 @@ export default {
           }
         ],
         "source_context": {
-          "Source A": "Between late 1944 and May 1945, the SS forcibly marched over 250,000 camp prisoners westward into Germany in brutal winter conditions to prevent their liberation by the Red Army, murdering an estimated 70,000 to 100,000 people. **Class Discussion:** Why did the Nazi regime expend military resources to march dying prisoners into the interior of Germany when the war was already decisively lost?",
+          "Source A": "Between late 1944 and May 1945, as Soviet and Allied armies closed in, the SS forcibly evacuated hundreds of thousands of camp prisoners westwards in brutal winter conditions to hide crimes and keep slave labour, causing an estimated 200,000 to 250,000 deaths. **Class Discussion:** Why did the Nazi regime expend military resources to march dying prisoners into the interior of Germany when the war was already decisively lost?",
           "Source B": "Delivered to the German Bundestag at age 92, Lasker-Wallfisch’s testimony brings a female Jewish survivor’s voice to liberation alongside British liberators’ reports. **Class Discussion:** How does Anita Lasker-Wallfisch’s distinction between Auschwitz and Bergen-Belsen deepen our understanding of the Nazi camp system?",
           "Source C": "In the immediate aftermath of liberation, hundreds of thousands of surviving European Jews found themselves stateless displaced persons (DPs), unable or unwilling to return to homes and communities where anti-Semitic pogroms still erupted (such as the Kielce pogrom of July 1946). The plight of the SS Exodus passengers became an international symbol of the ongoing crisis of Jewish displacement. **Class Discussion:** Why did the plight of displaced Holocaust survivors between 1945 and 1948 accelerate international support for the United Nations Partition Plan for Palestine?",
           "Source D": "The Nuremberg Trials (1945–1946) established the historic precedent that individuals, regardless of state rank, could be held legally accountable for crimes against peace, war crimes, and crimes against humanity. Polish-Jewish jurist Raphael Lemkin coined the term 'genocide' in 1944, leading directly to the 1948 UN Convention on the Prevention and Punishment of the Crime of Genocide. **Class Discussion:** Why was conducting public, evidence-based trials at Nuremberg critical for establishing the historical truth of the Holocaust?",
@@ -11420,8 +11420,8 @@ export default {
         {
           "act": 1,
           "title": "The Death Marches: Winter Evacuations (1944–1945)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.1]</span> Thin cotton suits and wooden clogs offered no shelter against the snow of winter 1944. As Soviet armies closed from the east and Western Allies pushed toward Germany, SS chief Heinrich Himmler ordered eastern camps emptied. Seeking to hide crimes and keep slave workers, guards drove starving inmates onto freezing death marches.</p><p class=\"prose-p\">Weak inmates staggered across icy roads with almost no food or water. SS guards shot anyone who fell behind into roadside ditches. Including 70,000 from eastern camps, 200,000 to 250,000 prisoners died before Germany surrendered.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.1]</span> Thin cotton suits and wooden clogs offered no shelter against the snow of winter 1944. As Soviet armies closed from the east and Western Allies pushed toward Germany, SS chief Heinrich Himmler ordered eastern camps emptied. Seeking to hide crimes and keep slave workers, guards drove starving inmates onto freezing death marches.</p><p class=\"prose-p\">Weak inmates staggered across icy roads with almost no food or water. SS guards shot anyone who fell behind into roadside ditches. Including 70,000 from eastern camps, 200,000 to 250,000 prisoners died before Germany surrendered.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[7.1]</span> In the bitter winter of 1944–45, SS guards drove starving inmates from eastern camps in thin cotton uniforms and wooden clogs. Soviet armies were closing in from the east while British and American forces pushed towards Germany. Determined to hide Nazi crimes and keep slave workers, SS chief Heinrich Himmler forced prisoners westwards on freezing death marches.</p><p class=\"prose-p\">Exhausted columns staggered from camps like Auschwitz across icy roads with almost no food or water. Guards shot anyone who collapsed or fell behind. Between 200,000 and 250,000 prisoners died on these final marches before Germany surrendered.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.1]</span> In the bitter winter of 1944–45, SS guards drove starving inmates from eastern camps in thin cotton uniforms and wooden clogs. Soviet armies were closing in from the east while British and American forces pushed towards Germany. Determined to hide Nazi crimes and keep slave workers, SS chief Heinrich Himmler forced prisoners westwards on freezing death marches.</p><p class=\"prose-p\">Exhausted columns staggered from camps like Auschwitz across icy roads with almost no food or water. Guards shot anyone who collapsed or fell behind. Between 200,000 and 250,000 prisoners died on these final marches before Germany surrendered.</p>",
           "image": "/images/the_shoah/shoah_l7_b0_dachau_death_march_memorial_plaque.jpg",
           "image_alt": "Snow-covered memorial burial ground and inscribed stone plaque in Volary, Czechia, commemorating 95 Jewish women murdered by SS guards during a freezing 1945 death march",
           "caption": "In memory of the 1944–1945 winter death marches (Volary Death March Cemetery): Snow blankets the burial site and memorial plaque honouring 95 starving Jewish women marched hundreds of miles in freezing conditions and murdered by SS guards as Allied armies closed in.",
@@ -11433,15 +11433,15 @@ export default {
               "text": "Elie Wiesel (Night): \"An icy wind blew into our faces, freezing the blood in our veins. The SS yelled: 'Faster, you dogs, run!' Anyone who stopped for a single second was shot on the spot. Beside me, a young boy from Poland named Zalman had stomach cramps; he fell into the snow and the marchers trampled him. Pitch darkness, knee-deep snow. We were running without boots, our feet wrapped in rags. Hundreds fell into the frozen ditches along the road. It seemed as if we were not human beings, but automatons marching toward death.\"",
               "caption": "Exhausted and emaciated prisoners escorted by armed SS guards through Bavarian snow on the Dachau death march in late April 1945, secretly photographed from a roadside window.",
               "citation": "Elie Wiesel, Night (Les Éditions de Minuit, 1958; English trans. Stella Rodway / Marion Wiesel, Hill & Wang / Penguin) — short critical prose extract under CDPA 1988 s.30(1) & s.30(1ZA).",
-              "context": "Between late 1944 and May 1945, the SS forcibly marched over 250,000 camp prisoners westward into Germany in brutal winter conditions to prevent their liberation by the Red Army, murdering an estimated 70,000 to 100,000 people.",
+              "context": "Between late 1944 and May 1945, as Soviet and Allied armies closed in, the SS forcibly evacuated hundreds of thousands of camp prisoners westwards in brutal winter conditions to hide crimes and keep slave labour, causing an estimated 200,000 to 250,000 deaths.",
               "question_badge": "Death Marches",
               "question": "What can you learn from Elie Wiesel’s testimony about the brutality of the winter death marches?",
               "model_answer": "Wiesel recounts that starving prisoners were forced to run for miles through freezing snow, and SS guards immediately shot anyone who paused or fell behind.",
               "image": "/images/death_march_dachau_auschwitz_1945.jpg",
               "src": "/images/death_march_dachau_auschwitz_1945.jpg",
-              "source_context": "Between late 1944 and May 1945, the SS forcibly marched over 250,000 camp prisoners westward into Germany in brutal winter conditions to prevent their liberation by the Red Army, murdering an estimated 70,000 to 100,000 people.",
+              "source_context": "Between late 1944 and May 1945, as Soviet and Allied armies closed in, the SS forcibly evacuated hundreds of thousands of camp prisoners westwards in brutal winter conditions to hide crimes and keep slave labour, causing an estimated 200,000 to 250,000 deaths.",
               "teacher_notes": {
-                "source_context": "Between late 1944 and May 1945, the SS forcibly marched over 250,000 camp prisoners westward into Germany in brutal winter conditions to prevent their liberation by the Red Army, murdering an estimated 70,000 to 100,000 people. **Class Discussion:** Why did the Nazi regime expend military resources to march dying prisoners into the interior of Germany when the war was already decisively lost?",
+                "source_context": "Between late 1944 and May 1945, as Soviet and Allied armies closed in, the SS forcibly evacuated hundreds of thousands of camp prisoners westwards in brutal winter conditions to hide crimes and keep slave labour, causing an estimated 200,000 to 250,000 deaths. **Class Discussion:** Why did the Nazi regime expend military resources to march dying prisoners into the interior of Germany when the war was already decisively lost?",
                 "hinge_question": "Why did the Nazi regime expend military resources to march dying prisoners into the interior of Germany when the war was already decisively lost?"
               },
               "studio_audio": "/audio/sources/the_shoah/lesson_7_sA.mp3",
@@ -11657,7 +11657,7 @@ export default {
             "Voluntary migrations of German civilians"
           ],
           "answer": 1,
-          "explanation": "The SS forced 250,000 emaciated prisoners westward on foot in winter to prevent their liberation, resulting in up to 70,000 deaths."
+          "explanation": "The SS forced starving prisoners westwards on foot in winter 1944–45 to hide crimes and prevent liberation, killing between 200,000 and 250,000 people."
         },
         {
           "question": "Which British army division liberated Bergen-Belsen concentration camp on 15 April 1945?",
@@ -11712,15 +11712,15 @@ export default {
           "text": "Elie Wiesel (Night): \"An icy wind blew into our faces, freezing the blood in our veins. The SS yelled: 'Faster, you dogs, run!' Anyone who stopped for a single second was shot on the spot. Beside me, a young boy from Poland named Zalman had stomach cramps; he fell into the snow and the marchers trampled him. Pitch darkness, knee-deep snow. We were running without boots, our feet wrapped in rags. Hundreds fell into the frozen ditches along the road. It seemed as if we were not human beings, but automatons marching toward death.\"",
           "caption": "Exhausted and emaciated prisoners escorted by armed SS guards through Bavarian snow on the Dachau death march in late April 1945, secretly photographed from a roadside window.",
           "citation": "Elie Wiesel, Night (Les Éditions de Minuit, 1958; English trans. Stella Rodway / Marion Wiesel, Hill & Wang / Penguin) — short critical prose extract under CDPA 1988 s.30(1) & s.30(1ZA).",
-          "context": "Between late 1944 and May 1945, the SS forcibly marched over 250,000 camp prisoners westward into Germany in brutal winter conditions to prevent their liberation by the Red Army, murdering an estimated 70,000 to 100,000 people.",
+          "context": "Between late 1944 and May 1945, as Soviet and Allied armies closed in, the SS forcibly evacuated hundreds of thousands of camp prisoners westwards in brutal winter conditions to hide crimes and keep slave labour, causing an estimated 200,000 to 250,000 deaths.",
           "question_badge": "Death Marches",
           "question": "What can you learn from Elie Wiesel’s testimony about the brutality of the winter death marches?",
           "model_answer": "Wiesel recounts that starving prisoners were forced to run for miles through freezing snow, and SS guards immediately shot anyone who paused or fell behind.",
           "image": "/images/death_march_dachau_auschwitz_1945.jpg",
           "src": "/images/death_march_dachau_auschwitz_1945.jpg",
-          "source_context": "Between late 1944 and May 1945, the SS forcibly marched over 250,000 camp prisoners westward into Germany in brutal winter conditions to prevent their liberation by the Red Army, murdering an estimated 70,000 to 100,000 people.",
+          "source_context": "Between late 1944 and May 1945, as Soviet and Allied armies closed in, the SS forcibly evacuated hundreds of thousands of camp prisoners westwards in brutal winter conditions to hide crimes and keep slave labour, causing an estimated 200,000 to 250,000 deaths.",
           "teacher_notes": {
-            "source_context": "Between late 1944 and May 1945, the SS forcibly marched over 250,000 camp prisoners westward into Germany in brutal winter conditions to prevent their liberation by the Red Army, murdering an estimated 70,000 to 100,000 people. **Class Discussion:** Why did the Nazi regime expend military resources to march dying prisoners into the interior of Germany when the war was already decisively lost?",
+            "source_context": "Between late 1944 and May 1945, as Soviet and Allied armies closed in, the SS forcibly evacuated hundreds of thousands of camp prisoners westwards in brutal winter conditions to hide crimes and keep slave labour, causing an estimated 200,000 to 250,000 deaths. **Class Discussion:** Why did the Nazi regime expend military resources to march dying prisoners into the interior of Germany when the war was already decisively lost?",
             "hinge_question": "Why did the Nazi regime expend military resources to march dying prisoners into the interior of Germany when the war was already decisively lost?"
           },
           "studio_audio": "/audio/sources/the_shoah/lesson_7_sA.mp3",
@@ -12487,7 +12487,7 @@ export default {
           "focusClue": "Why did Himmler force starving inmates onto freezing death marches?",
           "para_ref": "[7.1]",
           "paraRef": "[7.1]",
-          "prose_hash": "5a0f307cc9",
+          "prose_hash": "6e4603f051",
           "dates": "Winter 1944–45"
         },
         {
@@ -13745,7 +13745,7 @@ export default {
           "answer": "Nearly fourteen thousand prisoners still died at Bergen-Belsen after British doctors arrived due to typhus and starvation, six million Jews (including one and a half million children) had been murdered, and hundreds of thousands of lone survivors waited years in Displaced Persons camps with no homes or families left."
         },
         {
-          "question": "At Nuremberg on 21 November 1945, Robert H. Jackson warned that civilization cannot tolerate these wrongs being ignored because it 'cannot survive their being repeated.' Why does remembering exact truth matter alongside courtroom justice?",
+          "question": "At Nuremberg on 21 November 1945, Robert H. Jackson warned that civilisation cannot tolerate these wrongs being ignored because it 'cannot survive their being repeated.' Why does remembering exact truth matter alongside courtroom justice?",
           "answer": "Accurate evidence and honest memory stand guard against denial and warn every generation to act early rather than ignore hatred and persecution."
         }
       ],
@@ -13777,16 +13777,16 @@ export default {
           "options": [
             "That wartime film reels should be sealed away from future public view",
             "That only lower-ranking soldiers should face trial in local German courts",
-            "That civilization cannot ignore these wrongs or survive them being repeated",
+            "That civilisation cannot ignore these wrongs or survive them being repeated",
             "That the camps had already been cleared safely before British troops arrived"
           ],
           "correctIndex": 2,
-          "feedback": "Robert H. Jackson warned that civilization cannot tolerate such calculated, devastating wrongs being ignored, because it cannot survive their being repeated."
+          "feedback": "Robert H. Jackson warned that civilisation cannot tolerate such calculated, devastating wrongs being ignored, because it cannot survive their being repeated."
         }
       ],
       "monday_cold_call": {
         "question": "Why did British Army medical teams and film crews document Bergen-Belsen so carefully in April 1945—and what warning did Robert H. Jackson deliver at Nuremberg that November?",
-        "answer": "They recorded every detail so no future liar could pretend the camps were wartime rumours, and Jackson warned at Nuremberg that civilization cannot ignore such wrongs because it cannot survive their being repeated."
+        "answer": "They recorded every detail so no future liar could pretend the camps were wartime rumours, and Jackson warned at Nuremberg that civilisation cannot ignore such wrongs because it cannot survive their being repeated."
       },
       "hinge_question": "<strong>Think:</strong> Which lawyer coined the word \"genocide\" in 1944, and why is 27 January marked worldwide as Holocaust Memorial Day?<br><br><strong>Pair:</strong> What landmark legal principle did the 1945–1946 Nuremberg Trials establish whenever a perpetrator claimed \"I was only following orders\"?<br><br><strong>Share:</strong> Looking at the Berlin Memorial on the cover, why did modern democratic Germany place this memorial right beside its Parliament?",
       "questions": [

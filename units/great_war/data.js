@@ -5563,7 +5563,7 @@ export default {
               },
               "citation": "M. Edith Durham, The Struggle for Scutari (Turk, Slav, and Albanian) (London: E. Arnold, 1914); European History Primary Sources, BYU (Public Domain).",
               "studio_audio": "/audio/sources/great_war/lesson_4_sD.mp3",
-              "studio_voice_label": "M. Edith Durham (1914)",
+              "studio_voice_label": "Living Archive Voice",
               "target_stage": 5,
               "evidential_move": "Documents Civilian Expulsions During Balkan Wars",
               "story_bridge": "Giving human depth to Stage 5’s 1912–1913 Balkan Wars, British relief worker Edith Durham records villages cleared by rival Balkan armies months before Sarajevo."
@@ -6072,7 +6072,7 @@ export default {
           },
           "citation": "M. Edith Durham, The Struggle for Scutari (Turk, Slav, and Albanian) (London: E. Arnold, 1914); European History Primary Sources, BYU (Public Domain).",
           "studio_audio": "/audio/sources/great_war/lesson_4_sD.mp3",
-          "studio_voice_label": "M. Edith Durham (1914)",
+          "studio_voice_label": "Living Archive Voice",
           "target_stage": 5,
           "evidential_move": "Documents Civilian Expulsions During Balkan Wars",
           "story_bridge": "Giving human depth to Stage 5’s 1912–1913 Balkan Wars, British relief worker Edith Durham records villages cleared by rival Balkan armies months before Sarajevo."
@@ -6942,7 +6942,7 @@ export default {
               "src": "",
               "image": "",
               "studio_audio": "/audio/sources/great_war/lesson_5_sC.mp3",
-              "studio_voice_label": "German \"Blank Cheque\" (6 July 1914)",
+              "studio_voice_label": "Vienna Ultimatum (23 July 1914)",
               "target_stage": 2,
               "evidential_move": "Confirms Berlin’s Unconditional July Backing",
               "story_bridge": "Directly matching Stage 2’s Potsdam meeting, this 6 July dispatch records Kaiser Wilhelm II’s blank cheque promising Vienna full German support even against Russia."
@@ -6978,7 +6978,7 @@ export default {
               "src": "",
               "image": "",
               "studio_audio": "/audio/sources/great_war/lesson_5_sD.mp3",
-              "studio_voice_label": "Vienna Ultimatum (23 July 1914)",
+              "studio_voice_label": "Jean Jaurès (25 July 1914)",
               "target_stage": 3,
               "evidential_move": "Exposes Sovereignty Trap in Vienna’s Ultimatum",
               "story_bridge": "Confirming Stage 3’s account of Clause Six, Vienna’s 23 July ultimatum deliberately demanded Austrian police operate inside Serbia to force a rejection and justify invasion."
@@ -7001,7 +7001,7 @@ export default {
               },
               "citation": "Oeuvres de Jean Jaurès, Tome V; Vaise Speech Archive (jaures.eu), 25 July 1914 (Public Domain, author died 1914).",
               "studio_audio": "/audio/sources/great_war/lesson_5_sE.mp3",
-              "studio_voice_label": "Jean Jaurès (25 July 1914)",
+              "studio_voice_label": "Living Archive Voice",
               "target_stage": 3,
               "evidential_move": "Proves Organised Working-Class Opposition to War",
               "story_bridge": "Spoken two days after Vienna’s ultimatum in Stage 3, French socialist Jean Jaurès urges Europe’s workers to unite against mobilisation six days before his own assassination."
@@ -7531,7 +7531,7 @@ export default {
           "src": "",
           "image": "",
           "studio_audio": "/audio/sources/great_war/lesson_5_sC.mp3",
-          "studio_voice_label": "German \"Blank Cheque\" (6 July 1914)",
+          "studio_voice_label": "Vienna Ultimatum (23 July 1914)",
           "target_stage": 2,
           "evidential_move": "Confirms Berlin’s Unconditional July Backing",
           "story_bridge": "Directly matching Stage 2’s Potsdam meeting, this 6 July dispatch records Kaiser Wilhelm II’s blank cheque promising Vienna full German support even against Russia."
@@ -7556,7 +7556,7 @@ export default {
           "src": "",
           "image": "",
           "studio_audio": "/audio/sources/great_war/lesson_5_sD.mp3",
-          "studio_voice_label": "Vienna Ultimatum (23 July 1914)",
+          "studio_voice_label": "Jean Jaurès (25 July 1914)",
           "target_stage": 3,
           "evidential_move": "Exposes Sovereignty Trap in Vienna’s Ultimatum",
           "story_bridge": "Confirming Stage 3’s account of Clause Six, Vienna’s 23 July ultimatum deliberately demanded Austrian police operate inside Serbia to force a rejection and justify invasion."
@@ -7579,7 +7579,7 @@ export default {
           },
           "citation": "Oeuvres de Jean Jaurès, Tome V; Vaise Speech Archive (jaures.eu), 25 July 1914 (Public Domain, author died 1914).",
           "studio_audio": "/audio/sources/great_war/lesson_5_sE.mp3",
-          "studio_voice_label": "Jean Jaurès (25 July 1914)",
+          "studio_voice_label": "Living Archive Voice",
           "target_stage": 3,
           "evidential_move": "Proves Organised Working-Class Opposition to War",
           "story_bridge": "Spoken two days after Vienna’s ultimatum in Stage 3, French socialist Jean Jaurès urges Europe’s workers to unite against mobilisation six days before his own assassination."
@@ -8036,14 +8036,14 @@ export default {
           {
             "step": 1,
             "para_ref": "[6.1]",
-            "date": "Essay Strategy",
-            "title": "Assessment Strategy: 3 Developed PEEL Paragraphs",
+            "date": "1871–1914",
+            "title": "Long-Term Pressures & the 1914 Spark",
             "actor": "Year 9 Historians",
             "tag": "📝 EXAM STRATEGY",
-            "trigger": "Students answer \"Why did war break out in 1914?\" in thirty minutes using three developed PEEL paragraphs analysing distinct historical factors.",
-            "connective": "Focuses on precise historical evidence and detailed causal explanation across three distinct themes with no conclusion required.",
-            "question": "How should you structure three PEEL paragraphs on the 1914 war outbreak?",
-            "prose_hash": "9358c1b541",
+            "trigger": "Between 1871 and 1914, German unification, imperial rivalry, a naval arms race, and rival alliances turned Europe into a powder keg.",
+            "connective": "When shots were fired in Sarajevo in June 1914, those linked long-term pressures turned a regional crisis into continental war.",
+            "question": "How did long-term rivalries and the 1914 Sarajevo spark combine to cause war?",
+            "prose_hash": "b1a2d383ee",
             "theme": "Essay Strategy"
           },
           {
@@ -8361,9 +8361,9 @@ export default {
       "narrative_blocks": [
         {
           "act": 1,
-          "title": "Deconstructing the Question: \"Why Did War Break Out in 1914?\"",
+          "title": "Long-Term Pressures and the 1914 Spark",
           "theme_heading": "Deconstructing the Question: \"Why Did War Break Out in 1914?\"",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Two fatal shots in Sarajevo during June 1914 lit forty years of European rivalry. Across thirty timed minutes, you will explain why general war broke out in August 1914. Top answers build <strong>three developed PEEL paragraphs</strong> weighing three clear causes.</p><p class=\"prose-p\">Back every opening point with sharp facts, exact dates, and clear causal links showing how each clash raised danger. Watch the clock steadily from line one. Write <strong>no separate conclusion</strong>, because this task rewards three crisp PEEL paragraphs only without repeating points at the finish.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Two fatal shots in Sarajevo during June 1914 lit forty years of European rivalry. Yet no single murder explains why one Balkan crisis grew into a world war. Between 1871 and 1914, <strong>German unification</strong>, <strong>imperial rivalry</strong>, a <strong>naval arms race</strong>, and <strong>rival alliances</strong> turned Europe into a powder keg.</p><p class=\"prose-p\">Each clash deepened fear across European capitals and left leaders less room to compromise. Old grudges, overseas empires, and giant battlefleets fed suspicion on every side. By August 1914, those linked long-term pressures turned a regional murder into continental war.</p>",
           "sources": [
             {
               "letter": "A",
@@ -8385,7 +8385,7 @@ export default {
               "src": "",
               "image": "",
               "studio_audio": "/audio/sources/great_war/lesson_6_sA.mp3",
-              "studio_voice_label": "Fischer Thesis · Summary",
+              "studio_voice_label": "Admiral von Müller Diary (1912)",
               "target_stage": 1,
               "evidential_move": "Argues Deliberate German Bid for Hegemony",
               "story_bridge": "Framing the causation debate introduced in Stage 1, German historian Fritz Fischer argues in 1961 that Berlin intentionally used the July Crisis to launch continental expansion."
@@ -8416,7 +8416,7 @@ export default {
               "story_bridge": "Challenging Fischer right at Stage 1’s central debate, Christopher Clark contends that leaders across all five European capitals recklessly sleepwalked into shared disaster in 1914."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Two fatal shots in Sarajevo during June 1914 lit forty years of European rivalry. Across thirty timed minutes, you will explain why general war broke out in August 1914. Top answers build <strong>three developed PEEL paragraphs</strong> weighing three clear causes.</p><p class=\"prose-p\">Back every opening point with sharp facts, exact dates, and clear causal links showing how each clash raised danger. Watch the clock steadily from line one. Write <strong>no separate conclusion</strong>, because this task rewards three crisp PEEL paragraphs only without repeating points at the finish.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Two fatal shots in Sarajevo during June 1914 lit forty years of European rivalry. Yet no single murder explains why one Balkan crisis grew into a world war. Between 1871 and 1914, <strong>German unification</strong>, <strong>imperial rivalry</strong>, a <strong>naval arms race</strong>, and <strong>rival alliances</strong> turned Europe into a powder keg.</p><p class=\"prose-p\">Each clash deepened fear across European capitals and left leaders less room to compromise. Old grudges, overseas empires, and giant battlefleets fed suspicion on every side. By August 1914, those linked long-term pressures turned a regional murder into continental war.</p>",
           "concept_widget": {
             "layout": "matrix",
             "placement": "post_stage_5",
@@ -8445,7 +8445,7 @@ export default {
               }
             ],
             "discussion_prompt": "Which of the four M-A-I-N causes made a local Balkan murder turn into a world war?",
-            "prose_hash": "cd8bce70281a"
+            "prose_hash": "b5e5abe99fb0"
           },
           "pair_bridge": "Fischer’s German war-guilt thesis vs Clark’s sleepwalkers"
         },
@@ -8495,7 +8495,7 @@ export default {
               },
               "id": "gw_l6_src_c",
               "studio_audio": "/audio/sources/great_war/lesson_6_sC.mp3",
-              "studio_voice_label": "Bertha von Suttner (1906)",
+              "studio_voice_label": "Fischer Thesis · Fritz Fischer",
               "target_stage": 4,
               "evidential_move": "Proves Contemporaries Foresaw Arms-Race Danger",
               "story_bridge": "Testing the pre-1914 arms competition reviewed in Stage 4, Nobel laureate Bertha von Suttner warns in 1906 that relentless European militarisation was undermining human survival."
@@ -8520,7 +8520,7 @@ export default {
               "src": "",
               "image": "",
               "studio_audio": "/audio/sources/great_war/lesson_6_sD.mp3",
-              "studio_voice_label": "Admiral von Müller Diary (1912)",
+              "studio_voice_label": "Bertha von Suttner (1906)",
               "target_stage": 4,
               "evidential_move": "Reveals Pre-Emptive War Mindset Around Dreadnoughts",
               "story_bridge": "Directly linking Stage 4’s Kiel Canal dreadnought timetable to Berlin’s military planning, Admiral von Müller’s 1912 diary records General von Moltke arguing war was inevitable."
@@ -8798,17 +8798,17 @@ export default {
       "quiz": [
         {
           "stage": 1,
-          "question": "Is a conclusion required in your 30-minute Year 9 assessment?",
-          "q": "Is a conclusion required in your 30-minute Year 9 assessment?",
+          "question": "Which June 1914 event lit forty years of built-up European rivalry?",
+          "q": "Which June 1914 event lit forty years of built-up European rivalry?",
           "options": [
-            "NO — strictly 3 developed PEEL paragraphs only",
-            "YES — you must spend 15 minutes on a conclusion",
-            "YES — a 2-page conclusion is mandatory",
-            "Only if you finish in the first 5 minutes"
+            "Two fatal shots in Sarajevo",
+            "The signing of the 1871 Treaty of Frankfurt",
+            "The launch of HMS Dreadnought at Portsmouth",
+            "The 1884 Berlin Conference on Africa"
           ],
-          "answer": "NO — strictly 3 developed PEEL paragraphs only",
-          "a": "NO — strictly 3 developed PEEL paragraphs only",
-          "explanation": "Full marks are awarded for 3 developed PEEL paragraphs. No conclusion is required for this 12-mark question."
+          "answer": "Two fatal shots in Sarajevo",
+          "a": "Two fatal shots in Sarajevo",
+          "explanation": "Two fatal shots in Sarajevo in June 1914 sparked a crisis across a Europe already primed by forty years of rivalry."
         },
         {
           "stage": 1,
@@ -8817,45 +8817,45 @@ export default {
             2
           ],
           "tier": "schema",
-          "question": "Why must students avoid writing a separate conclusion in the 1914 summative assessment?",
-          "q": "Why must students avoid writing a separate conclusion in the 1914 summative assessment?",
+          "question": "Why did one regional murder in the Balkans explode into a continental war by August 1914?",
+          "q": "Why did one regional murder in the Balkans explode into a continental war by August 1914?",
           "options": [
-            "This task rewards three crisp PEEL paragraphs without repeating points",
-            "Examiners award bonus marks only to essays that list every battle date",
-            "Students must spend half the assessment drawing European maps from memory",
-            "Writing a conclusion automatically deducts marks from the first two paragraphs"
+            "Long-term rivalries, empires, battlefleets, and alliances left leaders little room to compromise",
+            "European governments had signed a shared treaty agreeing to dissolve all peacetime armies",
+            "Every European king had retired in spring 1914 leaving parliaments unable to meet",
+            "Overseas colonies had cut off all telegraph lines linking London, Paris, and Berlin"
           ],
-          "answer": "This task rewards three crisp PEEL paragraphs without repeating points",
-          "a": "This task rewards three crisp PEEL paragraphs without repeating points",
-          "explanation": "No separate conclusion is needed because this 30-minute task rewards three crisp PEEL paragraphs only without repeating points."
+          "answer": "Long-term rivalries, empires, battlefleets, and alliances left leaders little room to compromise",
+          "a": "Long-term rivalries, empires, battlefleets, and alliances left leaders little room to compromise",
+          "explanation": "Forty years of German unification tensions, imperial rivalry, naval building, and rival alliances turned Europe into a powder keg."
         },
         {
           "stage": 1,
-          "question": "How many minutes are allocated to complete the summative assessment answering \"Why did war break out in 1914?\"?",
-          "q": "How many minutes are allocated to complete the summative assessment answering \"Why did war break out in 1914?\"?",
+          "question": "Across which four decades did long-term rivalries steadily turn Europe into a powder keg?",
+          "q": "Across which four decades did long-term rivalries steadily turn Europe into a powder keg?",
           "options": [
-            "Ten minutes",
-            "Sixty minutes",
-            "Thirty minutes",
-            "Ninety minutes"
+            "1871 to 1914",
+            "1815 to 1848",
+            "1919 to 1939",
+            "1789 to 1815"
           ],
-          "answer": "Thirty minutes",
-          "a": "Thirty minutes",
-          "explanation": "Students pace their writing across thirty minutes, devoting roughly ten minutes to each developed PEEL paragraph."
+          "answer": "1871 to 1914",
+          "a": "1871 to 1914",
+          "explanation": "Between 1871 and 1914, unification, imperial clashes, naval building, and rival alliances raised tension across Europe."
         },
         {
           "stage": 1,
-          "question": "Instead of spending time on a conclusion, what should students focus their effort on in the 1914 assessment?",
-          "q": "Instead of spending time on a conclusion, what should students focus their effort on in the 1914 assessment?",
+          "question": "Which four linked long-term pressures turned Europe into a powder keg before summer 1914?",
+          "q": "Which four linked long-term pressures turned Europe into a powder keg before summer 1914?",
           "options": [
-            "Drawing detailed battle maps of the Schlieffen Plan",
-            "Sharp facts, exact dates, and clear causal links",
-            "Listing every Hohenzollern king of Prussia since 1701",
-            "Copying out textbook subheadings word for word twice"
+            "German unification, imperial rivalry, a naval arms race, and rival alliances",
+            "Industrial strikes, railway gauges, gold mining, and polar exploration",
+            "Free trade treaties, Red Cross hospitals, postal unions, and Olympic games",
+            "Peasant revolts, church taxes, silver coins, and medieval guild charters"
           ],
-          "answer": "Sharp facts, exact dates, and clear causal links",
-          "a": "Sharp facts, exact dates, and clear causal links",
-          "explanation": "Marks reward backing every opening point with sharp facts, exact dates, and clear causal links."
+          "answer": "German unification, imperial rivalry, a naval arms race, and rival alliances",
+          "a": "German unification, imperial rivalry, a naval arms race, and rival alliances",
+          "explanation": "German unification, imperial rivalry, the naval arms race, and rival alliances interlocked to make the 1914 crisis lethal."
         },
         {
           "stage": 2,
@@ -9152,7 +9152,7 @@ export default {
           "src": "",
           "image": "",
           "studio_audio": "/audio/sources/great_war/lesson_6_sA.mp3",
-          "studio_voice_label": "Fischer Thesis · Summary",
+          "studio_voice_label": "Admiral von Müller Diary (1912)",
           "target_stage": 1,
           "evidential_move": "Argues Deliberate German Bid for Hegemony",
           "story_bridge": "Framing the causation debate introduced in Stage 1, German historian Fritz Fischer argues in 1961 that Berlin intentionally used the July Crisis to launch continental expansion."
@@ -9200,7 +9200,7 @@ export default {
           },
           "id": "gw_l6_src_c",
           "studio_audio": "/audio/sources/great_war/lesson_6_sC.mp3",
-          "studio_voice_label": "Bertha von Suttner (1906)",
+          "studio_voice_label": "Fischer Thesis · Fritz Fischer",
           "target_stage": 4,
           "evidential_move": "Proves Contemporaries Foresaw Arms-Race Danger",
           "story_bridge": "Testing the pre-1914 arms competition reviewed in Stage 4, Nobel laureate Bertha von Suttner warns in 1906 that relentless European militarisation was undermining human survival."
@@ -9225,7 +9225,7 @@ export default {
           "src": "",
           "image": "",
           "studio_audio": "/audio/sources/great_war/lesson_6_sD.mp3",
-          "studio_voice_label": "Admiral von Müller Diary (1912)",
+          "studio_voice_label": "Bertha von Suttner (1906)",
           "target_stage": 4,
           "evidential_move": "Reveals Pre-Emptive War Mindset Around Dreadnoughts",
           "story_bridge": "Directly linking Stage 4’s Kiel Canal dreadnought timetable to Berlin’s military planning, Admiral von Müller’s 1912 diary records General von Moltke arguing war was inevitable."
@@ -9256,9 +9256,9 @@ export default {
       "workbook_stages": [
         {
           "step": 1,
-          "date": "Essay Strategy",
-          "heading": "How should you structure three PEEL paragraphs on the 1914 war outbreak?",
-          "focus_clue": "How should you structure three PEEL paragraphs on the 1914 war outbreak?",
+          "date": "1871–1914",
+          "heading": "How did long-term rivalries and the 1914 Sarajevo spark combine to cause war?",
+          "focus_clue": "How did long-term rivalries and the 1914 Sarajevo spark combine to cause war?",
           "words": [
             {
               "term": "\"Why did war break out in 1914?\"",
@@ -9274,14 +9274,14 @@ export default {
             }
           ],
           "model_sentence": "In analysing the exam question <strong>\"Why did war break out in 1914?\"</strong>, candidates write <strong>strictly three developed PEEL paragraphs</strong> while remembering that <strong>NO conclusion is required!</strong>",
-          "title": "Deconstructing the Question: \"Why Did War Break Out in 1914?\"",
-          "dates": "Essay Strategy",
-          "question": "How should you structure three PEEL paragraphs on the 1914 war outbreak?",
-          "questionHeading": "How should you structure three PEEL paragraphs on the 1914 war outbreak?",
-          "focusClue": "How should you structure three PEEL paragraphs on the 1914 war outbreak?",
+          "title": "Long-Term Pressures & the 1914 Spark",
+          "dates": "1871–1914",
+          "question": "How did long-term rivalries and the 1914 Sarajevo spark combine to cause war?",
+          "questionHeading": "How did long-term rivalries and the 1914 Sarajevo spark combine to cause war?",
+          "focusClue": "How did long-term rivalries and the 1914 Sarajevo spark combine to cause war?",
           "para_ref": "[6.1]",
           "paraRef": "[6.1]",
-          "prose_hash": "9358c1b541",
+          "prose_hash": "b1a2d383ee",
           "theme": "Essay Strategy"
         },
         {
@@ -9424,28 +9424,37 @@ export default {
         ],
         "cards": [
           {
-            "heading": "Three PEEL Paragraphs (30 Mins)",
-            "date": "Essay Strategy",
+            "heading": "Long-Term Rivalries & 1914 Spark",
+            "date": "1871–1914",
             "img": "/units/great_war/assets/july_crisis.svg",
             "mode": "caviglioli_svg",
-            "stat": "3 Developed PEEL Paragraphs • Zero Conclusion",
-            "html": "To score top marks on <strong>“Why did war break out in 1914?”</strong>, write <strong>three PEEL paragraphs</strong> on distinct causes in 30 minutes—<strong>no conclusion</strong> is needed.",
-            "spoken": "How do all the long-term causes and 1914 triggers fit together in your essay? <short pause> To score top marks on “Why did war break out in 1914?” , write three PEEL paragraphs on distinct causes in 30 minutes, no conclusion is needed.",
+            "stat": "4 Interlocking Long-Term Pressures",
+            "html": "Between 1871 and 1914, <strong>German unification</strong>, <strong>imperial rivalry</strong>, a <strong>naval arms race</strong>, and <strong>rival alliances</strong> turned Europe into a powder keg before Sarajevo.",
+            "spoken": "How did long-term rivalries turn a single shooting in Sarajevo into a world war? <short pause> Between 1871 and 1914, German unification, imperial rivalry, a naval arms race, and rival alliances turned Europe into a powder keg.",
             "badge": "Stage 1",
-            "paired_prose_hash": "9358c1b541",
-            "connective": "How do all the long-term causes and 1914 triggers fit together in your essay?",
-            "prose_hash": "527ef1b535",
+            "paired_prose_hash": "b1a2d383ee",
+            "connective": "How did long-term rivalries turn a single shooting in Sarajevo into a world war?",
+            "prose_hash": "b1a2d383ee",
             "svgConfig": {
-              "type": "gauge",
-              "percent": 100,
-              "statText": "30m",
-              "gaugeLabel": "3 PEELS",
-              "ringColor": "#1e40af",
-              "color": "#1e40af",
-              "fromTitle": "ESSAY STRUCTURE",
-              "fromSub": "3 distinct causal paragraphs",
-              "toTitle": "EXAM TIMING RULE",
-              "toSub": "10 mins each • zero conclusion"
+              "type": "flow",
+              "kicker": "1871–1914 • POWDER KEG",
+              "steps": [
+                {
+                  "label": "1871–1914 Rivalries",
+                  "sub1": "Unification, empire,",
+                  "sub2": "navies & alliances"
+                },
+                {
+                  "label": "June 1914 Sarajevo",
+                  "sub1": "Two fatal shots",
+                  "sub2": "lit Europe's fuse"
+                },
+                {
+                  "label": "August 1914 War",
+                  "sub1": "Regional crisis became",
+                  "sub2": "continental war"
+                }
+              ]
             }
           },
           {
@@ -10851,7 +10860,7 @@ export default {
       ],
       "audio_file": "/audio/reading/great_war/r3.mp3",
       "studio_audio": "/audio/reading/great_war/r3.mp3",
-      "studio_voice_label": "Studio Male Historian · Historical Story"
+      "studio_voice_label": "Studio Historian · Sarajevo Micro-Story"
     },
     {
       "lesson_index": 4,
@@ -10954,7 +10963,7 @@ export default {
       ],
       "audio_file": "/audio/reading/great_war/r4.mp3",
       "studio_audio": "/audio/reading/great_war/r4.mp3",
-      "studio_voice_label": "Frontline Poets · Brooke & Sassoon",
+      "studio_voice_label": "War Poets · Brooke vs Sassoon",
       "plain_english": "When war began in late 1914, twenty-seven-year-old volunteer Rupert Brooke praised fighting as noble and pure. Three winters later, decorated frontline officer Siegfried Sassoon answered cheering home-front crowds with the grim truth of the trenches.\n\nIn “The Soldier” (1914), Brooke tells readers: if I die in battle, just remember that a corner of a foreign field will belong to England forever. He pictures his body enriching the soil with peaceful memories of English countryside, laughter, and friendship under a gentle “English heaven.”\n\nIn “Suicide in the Trenches” (1918), Sassoon tells a very different story. He knew a cheerful young soldier who smiled through life, slept soundly at night, and whistled early in the morning.\n\nThen came winter in the trenches: terrified, miserable, deafened by exploding shells (“crumps”), crawling with lice, and out of rum. The young soldier shot himself—and nobody ever spoke of him again.\n\nSassoon turns angrily on the comfortable, cheering crowds watching parades at home: go home quietly, he warns, and pray you never have to see the hell where young lives and laughter are destroyed.\n\nRead side by side, the two poems trace how Europe’s mood changed—from the patriotic confidence of August 1914 to winter mud, lice, and industrial artillery."
     },
     {
@@ -11058,7 +11067,7 @@ export default {
       ],
       "audio_file": "/audio/reading/great_war/r5.mp3",
       "studio_audio": "/audio/reading/great_war/r5.mp3",
-      "studio_voice_label": "Princess Evelyn Blücher · 1914 Diary"
+      "studio_voice_label": "Eyewitness · August 1914 Mobilisation"
     }
   ],
   "assessments": [

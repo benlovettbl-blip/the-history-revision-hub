@@ -1366,8 +1366,8 @@
     "lesson_7": [
       {
         "stage": 1,
-        "prose_hash": "4a93e503f1",
-        "prose_fp": "b5ca4a14",
+        "prose_hash": "78c29c16d3",
+        "prose_fp": "10ee0ea7",
         "question_hash": "1f23f4bbf9",
         "passage": [
           {
@@ -1376,11 +1376,11 @@
           },
           {
             "hint": "Freezing snow marches",
-            "bullet": "Starving inmates marched in thin cotton clothes and wooden clogs → walked through snow with almost no food or water"
+            "bullet": "Starving inmates marched from camps like Auschwitz in thin cotton uniforms and wooden clogs → walked icy roads with almost no food or water"
           },
           {
-            "hint": "Roadside shootings",
-            "bullet": "SS guards shot anyone who fell behind → 200,000 to 250,000 prisoners died before Germany surrendered"
+            "hint": "Deadly toll",
+            "bullet": "Guards shot anyone who collapsed or fell behind → between 200,000 and 250,000 prisoners died before Germany surrendered"
           }
         ],
         "context": [
@@ -1404,7 +1404,7 @@
           },
           {
             "badge": "HUGE DEATH TOLL",
-            "stem": "Guards shot stragglers into roadside ditches, killing between ____________ and 250,000 prisoners before Germany ____________."
+            "stem": "Guards shot anyone who collapsed or fell behind, and between ____________ and 250,000 prisoners died before Germany ____________."
           }
         ],
         "watch_out": "Nazi camp cruelty did not fade as Germany lost—around a quarter-million prisoners died on freezing death marches in 1944–1945."

@@ -314,7 +314,7 @@ export default {
             "trigger": "Flushing multi-seater public latrines lacked privacy and shared a communal sea sponge on a stick (tersorium), while standing bath water was rarely changed and lead pipes caused plumbism.",
             "connective": "Exposed that despite impressive stonework, Romans lacked microbiological knowledge, leaving citizens heavily infested with whipworms and toxic lead.",
             "question": "What hidden health dangers still spread disease in Roman towns?",
-            "prose_hash": "ee379964a5"
+            "prose_hash": "051290a795"
           },
           {
             "step": 5,
@@ -465,7 +465,7 @@ export default {
           "title": "Forensic Realities: Latrines, Tersorium & Plumbism",
           "dates": "c.AD 150",
           "question": "What hidden health dangers still spread disease in Roman towns?",
-          "prose_hash": "ee379964a5"
+          "prose_hash": "051290a795"
         },
         {
           "step": 5,
@@ -918,13 +918,13 @@ export default {
           "act": 4,
           "title": "Public Latrines, the Tersorium and the Lead Paradox",
           "theme_heading": "Public Latrines, the Tersorium and the Lead Paradox",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Gleaming stone hid nasty germs. At the <strong>Roman fort of Housesteads</strong> on Hadrian’s Wall, soldiers sat side by side on wooden toilet seats above flushing bath waste. Each man wiped with a shared sea sponge on a stick, called a <strong>tersorium</strong>, rinsed in a floor groove.</p><p class=\"prose-p\">Because firewood cost money, warm bath pools were rarely drained. Invisible <strong>gut worms</strong> and bloody stomach bugs spread easily from bather to bather. Worse still, water flowing through lead pipes caused slow <strong>lead poisoning</strong>, known as <strong>plumbism</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Even Rome’s grandest stone bathhouses and latrines spread hidden disease. At the <strong>Roman fort of Housesteads</strong> on Hadrian’s Wall, soldiers sat side by side on wooden toilet seats above flushing bath waste. Each man wiped with a shared sea sponge on a stick, called a <strong>tersorium</strong>, rinsed in a floor groove.</p><p class=\"prose-p\">Because firewood cost money, warm bath pools were rarely drained. Invisible <strong>gut worms</strong> and bloody stomach bugs spread easily from bather to bather. Worse still, water flowing through lead pipes caused slow <strong>lead poisoning</strong>, known as <strong>plumbism</strong>.</p>",
           "sources": [],
           "image": "/images/ks3_was/was_l1_b3_housesteads_roman_latrine.jpg",
           "image_alt": "Excavated stone multi-seater communal latrine benches, central water basins, and deep perimeter sewer drainage channels at Housesteads Roman Fort on Hadrian’s Wall",
           "caption": "Excavated Roman Communal Latrine at Housesteads Fort (Vercovicium, Hadrian’s Wall): Soldiers sat side by side above running bathhouse wastewater while rinsing a shared sea sponge on a stick (tersorium) in the shallow stone floor channel.",
           "isReversed": true,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Gleaming stone hid nasty germs. At the <strong>Roman fort of Housesteads</strong> on Hadrian’s Wall, soldiers sat side by side on wooden toilet seats above flushing bath waste. Each man wiped with a shared sea sponge on a stick, called a <strong>tersorium</strong>, rinsed in a floor groove.</p><p class=\"prose-p\">Because firewood cost money, warm bath pools were rarely drained. Invisible <strong>gut worms</strong> and bloody stomach bugs spread easily from bather to bather. Worse still, water flowing through lead pipes caused slow <strong>lead poisoning</strong>, known as <strong>plumbism</strong>.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Even Rome’s grandest stone bathhouses and latrines spread hidden disease. At the <strong>Roman fort of Housesteads</strong> on Hadrian’s Wall, soldiers sat side by side on wooden toilet seats above flushing bath waste. Each man wiped with a shared sea sponge on a stick, called a <strong>tersorium</strong>, rinsed in a floor groove.</p><p class=\"prose-p\">Because firewood cost money, warm bath pools were rarely drained. Invisible <strong>gut worms</strong> and bloody stomach bugs spread easily from bather to bather. Worse still, water flowing through lead pipes caused slow <strong>lead poisoning</strong>, known as <strong>plumbism</strong>.</p>"
         },
         {
           "act": 5,
@@ -2208,7 +2208,7 @@ export default {
             "trigger": "The rapid expansion of medieval trading towns outpaced rudimentary water infrastructure, forcing citizens into unpaved muddy lanes overhung by timber tenements.",
             "connective": "Resulted in widespread reliance on polluted rivers and shallow garden wells vulnerable to contamination from neighbouring latrines.",
             "question": "Why did growing medieval market towns pollute local streets and rivers?",
-            "prose_hash": "034ad4eae6"
+            "prose_hash": "240f643afe"
           },
           {
             "step": 2,
@@ -2293,7 +2293,7 @@ export default {
           "title": "The Vanishing Aqueducts & The Borough Boom",
           "dates": "1100–1250",
           "question": "Why did growing medieval market towns pollute local streets and rivers?",
-          "prose_hash": "034ad4eae6"
+          "prose_hash": "240f643afe"
         },
         {
           "step": 2,
@@ -2565,10 +2565,10 @@ export default {
           "act": 1,
           "title": "The Medieval Borough Boom and Polluted Lanes",
           "theme_heading": "The Medieval Borough Boom and Polluted Lanes",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Mud sucked at leather boots in narrow medieval market lanes. After Roman pipes crumbled, trade still revived walled towns granted royal charters, each known as a <strong>borough</strong>. By 1200, tall timber houses leaned over crowded alleys with no underground sewers.</p><p class=\"prose-p\">Backyard toilets sat steps away from shallow drinking wells. Worse still, butchers tossed animal guts into open gutters while tanners soaked hides in stale urine. Downstream, dyers dumped bright toxic waste straight into rivers used for drinking.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> After Roman pipes crumbled, reviving medieval trade packed walled market towns granted royal charters, each known as a <strong>borough</strong>. By 1200, tall timber houses leaned over narrow, muddy alleys with no underground sewers to carry away waste.</p><p class=\"prose-p\">Backyard toilets sat steps away from shallow drinking wells. Worse still, butchers tossed animal guts into open gutters while tanners soaked hides in stale urine. Downstream, dyers dumped bright toxic waste straight into rivers used for drinking.</p>",
           "sources": [],
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Mud sucked at leather boots in narrow medieval market lanes. After Roman pipes crumbled, trade still revived walled towns granted royal charters, each known as a <strong>borough</strong>. By 1200, tall timber houses leaned over crowded alleys with no underground sewers.</p><p class=\"prose-p\">Backyard toilets sat steps away from shallow drinking wells. Worse still, butchers tossed animal guts into open gutters while tanners soaked hides in stale urine. Downstream, dyers dumped bright toxic waste straight into rivers used for drinking.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> After Roman pipes crumbled, reviving medieval trade packed walled market towns granted royal charters, each known as a <strong>borough</strong>. By 1200, tall timber houses leaned over narrow, muddy alleys with no underground sewers to carry away waste.</p><p class=\"prose-p\">Backyard toilets sat steps away from shallow drinking wells. Worse still, butchers tossed animal guts into open gutters while tanners soaked hides in stale urine. Downstream, dyers dumped bright toxic waste straight into rivers used for drinking.</p>",
           "image": "/images/ks3_was/was_l2_b0_shambles_york_overhanging_jetties.jpg",
           "image_alt": "Narrow medieval lane of The Shambles in York lined with overhanging timber-framed jettied upper storeys reaching out across the cobbled street",
           "caption": "Overhanging Timber-Framed Jetties on The Shambles, York: Medieval market boroughs packed narrow butcher lanes with projecting upper storeys that blocked sunlight while blood, offal, and workshop waste ran down open street gutters."

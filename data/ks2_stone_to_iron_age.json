@@ -2406,8 +2406,8 @@
         {
           "act": 3,
           "title": "c. 2500–2200 BC: The Heel Stone & Solstice Sun Alignments",
-          "text": "<span class=\"para-ref\">[3.5]</span> Why did Neolithic people work without metal to raise Stonehenge and nearby Avebury? Nobody left written records, so archaeologists study buried clues and sky alignments. Outside the main circle stands a lone boulder called the **Heel Stone**.<br><br><span class=\"para-ref\">[3.6]</span> At the **Midsummer solstice**, the rising sun shines straight over the Heel Stone into Stonehenge! At the Midwinter solstice, the setting sun glows between the tallest trilithon. Aligning the stones with the sun created a giant **solar calendar** and ancestor shrine.",
-          "content": "<span class=\"para-ref\">[3.5]</span> Why did Neolithic people work without metal to raise Stonehenge and nearby Avebury? Nobody left written records, so archaeologists study buried clues and sky alignments. Outside the main circle stands a lone boulder called the **Heel Stone**.<br><br><span class=\"para-ref\">[3.6]</span> At the **Midsummer solstice**, the rising sun shines straight over the Heel Stone into Stonehenge! At the Midwinter solstice, the setting sun glows between the tallest trilithon. Aligning the stones with the sun created a giant **solar calendar** and ancestor shrine.",
+          "text": "<span class=\"para-ref\">[3.5]</span> Neolithic builders worked without metal tools to raise Stonehenge and nearby Avebury. Nobody left written records, so archaeologists study buried clues and sky alignments. Outside the main circle stands a lone boulder called the **Heel Stone**.<br><br><span class=\"para-ref\">[3.6]</span> At the **Midsummer solstice**, the rising sun shines straight over the Heel Stone into Stonehenge! At the Midwinter solstice, the setting sun glows between the tallest trilithon. Aligning the stones with the sun created a giant **solar calendar** and ancestor shrine.",
+          "content": "<span class=\"para-ref\">[3.5]</span> Neolithic builders worked without metal tools to raise Stonehenge and nearby Avebury. Nobody left written records, so archaeologists study buried clues and sky alignments. Outside the main circle stands a lone boulder called the **Heel Stone**.<br><br><span class=\"para-ref\">[3.6]</span> At the **Midsummer solstice**, the rising sun shines straight over the Heel Stone into Stonehenge! At the Midwinter solstice, the setting sun glows between the tallest trilithon. Aligning the stones with the sun created a giant **solar calendar** and ancestor shrine.",
           "image": "/units/ks2_stone_to_iron_age/assets/stonehenge_solstice_heel_stone.jpg",
           "image_alt": "Golden sunlight shining past the Heel Stone and between the standing stones of Stonehenge",
           "caption": "Sunlight glowing past the Heel Stone at Stonehenge — lined up carefully with Midsummer sunrise and Midwinter sunset.",
@@ -2557,7 +2557,7 @@
             "trigger": "Lined up with the Heel Stone, Stonehenge framed the Midsummer sunrise and Midwinter sunset across the changing farming year.",
             "connective": "Soon, newcomers bringing shiny copper and bronze metal would transform Britain again!",
             "question": "Why did Neolithic people align Stonehenge and the Heel Stone with the sun?",
-            "prose_hash": "c49de15de6"
+            "prose_hash": "a9903128e4"
           }
         ]
       },
@@ -2647,7 +2647,7 @@
           "dates": "c. 2500–2200 BC",
           "para_ref": "[3.5]",
           "paraRef": "[3.5]",
-          "prose_hash": "c49de15de6"
+          "prose_hash": "a9903128e4"
         }
       ],
       "tasks": [

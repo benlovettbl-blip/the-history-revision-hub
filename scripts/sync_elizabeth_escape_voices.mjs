@@ -163,6 +163,77 @@ async function synthesizeClip(apiKey, clip, voiceId) {
   console.log(`✅ [${clip.voiceKey}] ${clip.id}.mp3 (${(bytes / 1024).toFixed(1)} KB)`);
 }
 
+async function runBatchClips(apiKey, jobs) {
+  const inlineRequests = jobs.map(({ clip, voiceId }) => ({
+    request: {
+      contents: [
+        {
+          role: 'user',
+          parts: [{ text: `${clip.text} <short pause>`, speech_metadata: { style: clip.style } }],
+        },
+      ],
+      generationConfig: {
+        responseModalities: ['AUDIO'],
+        speechConfig: {
+          voiceConfig: { prebuiltVoiceConfig: { voiceName: voiceId } },
+        },
+      },
+    },
+  }));
+  const createRes = await fetch(
+    'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash-tts:batchGenerateContent',
+    {
+      method: 'POST',
+      headers: {
+        'x-goog-api-key': apiKey,
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        batch: {
+          display_name: `hrh-elizabeth-escape-${Date.now()}`,
+          input_config: { requests: { requests: inlineRequests } },
+        },
+      }),
+    },
+  );
+  if (!createRes.ok) {
+    throw new Error(`Batch create failed (${createRes.status}): ${(await createRes.text()).slice(0, 240)}`);
+  }
+  const created = await createRes.json();
+  const batchName = created.name;
+  console.log(`📦 Submitted Batch ${batchName} (${jobs.length} clips · 50% Batch discount)...`);
+  for (let poll = 1; poll <= 180; poll++) {
+    await new Promise((r) => setTimeout(r, 5000));
+    const pollRes = await fetch(`https://generativelanguage.googleapis.com/v1beta/${batchName}`, {
+      headers: { 'x-goog-api-key': apiKey },
+    }).catch(() => null);
+    if (!pollRes || !pollRes.ok) continue;
+    const pollJson = await pollRes.json();
+    const state = pollJson.metadata?.state || '';
+    if (state === 'BATCH_STATE_SUCCEEDED') {
+      const responses =
+        pollJson.response?.inlinedResponses?.inlinedResponses ||
+        pollJson.response?.inlinedResponses ||
+        [];
+      responses.forEach((entry, idx) => {
+        const job = jobs[idx];
+        if (!job) return;
+        const b64 = entry?.response?.candidates?.[0]?.content?.parts?.find((p) => p.inlineData?.data)
+          ?.inlineData?.data;
+        if (!b64) throw new Error(`Missing batch audio inlineData for ${job.clip.id}`);
+        const outMp3 = path.join(OUT_DIR, `${job.clip.id}.mp3`);
+        const bytes = encodeWavToMp3(Buffer.from(b64, 'base64'), outMp3);
+        console.log(`✅ [batch:${job.clip.voiceKey}] ${job.clip.id}.mp3 (${(bytes / 1024).toFixed(1)} KB)`);
+      });
+      return;
+    }
+    if (state === 'BATCH_STATE_FAILED' || state === 'BATCH_STATE_CANCELLED') {
+      throw new Error(`Batch ${batchName} failed: ${JSON.stringify(pollJson.error || {})}`);
+    }
+  }
+  throw new Error(`Timed out polling Batch ${batchName}`);
+}
+
 async function main() {
   const apiKey = resolveGeminiApiKey();
   if (!apiKey) throw new Error('Missing GEMINI_API_KEY');
@@ -175,6 +246,7 @@ async function main() {
     } catch (_) {}
   }
 
+  const useBatch = process.argv.includes('--batch');
   const pending = [];
   for (const clip of CLIPS) {
     const voiceId = await ensureHouseVoiceId(apiKey, clip.voiceKey);
@@ -188,12 +260,19 @@ async function main() {
   }
 
   if (pending.length > 0) {
-    await Promise.all(
-      pending.map(async ({ clip, voiceId, digest }) => {
-        await synthesizeClip(apiKey, clip, voiceId);
+    if (useBatch) {
+      await runBatchClips(apiKey, pending);
+      for (const { clip, digest } of pending) {
         hashes.clips[clip.id] = digest;
-      }),
-    );
+      }
+    } else {
+      await Promise.all(
+        pending.map(async ({ clip, voiceId, digest }) => {
+          await synthesizeClip(apiKey, clip, voiceId);
+          hashes.clips[clip.id] = digest;
+        }),
+      );
+    }
     fs.writeFileSync(HASH_PATH, JSON.stringify(hashes, null, 2) + '\n', 'utf8');
   }
 

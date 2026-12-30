@@ -145,8 +145,8 @@ window.UNIT_DATA = {
           "act": 1,
           "title": "Bloody Sunday and a Cracked Autocracy (1900–1905)",
           "theme_heading": "Bloody Sunday and a Cracked Autocracy (1900–1905)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Snow turned red outside the Winter Palace. On <strong>22 January 1905</strong>, priest <strong>Father Georgy Gapon</strong> led unarmed workers carrying icons and a humble petition to <strong>Tsar Nicholas II</strong>. Imperial troops opened fire, killing over a hundred marchers on <strong>Bloody Sunday</strong>.</p><p class=\"prose-p\">Eight in ten Russians were poor peasants hungry for land, while crowded factory hands worked twelve-hour shifts. Strikes swept the empire after Bloody Sunday. Nicholas survived by promising an elected <strong>Duma</strong> in October 1905, yet he quickly curbed its power. Trust in the Little Father was broken.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Snow turned red outside the Winter Palace. On <strong>22 January 1905</strong>, priest <strong>Father Georgy Gapon</strong> led unarmed workers carrying icons and a humble petition to <strong>Tsar Nicholas II</strong>. Imperial troops opened fire, killing over a hundred marchers on <strong>Bloody Sunday</strong>.</p><p class=\"prose-p\">Eight in ten Russians were poor peasants hungry for land, while crowded factory hands worked twelve-hour shifts. Strikes swept the empire after Bloody Sunday. Nicholas survived by promising an elected <strong>Duma</strong> in October 1905, yet he quickly curbed its power. Trust in the Little Father was broken.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On <strong>22 January 1905</strong>, priest <strong>Father Georgy Gapon</strong> led unarmed workers through snow to the Winter Palace. The crowd carried icons and a humble petition for <strong>Tsar Nicholas II</strong>. Imperial troops opened fire, killing over a hundred marchers on <strong>Bloody Sunday</strong>.</p><p class=\"prose-p\">Eight in ten Russians were poor peasants hungry for land, while crowded factory hands worked twelve-hour shifts. Strikes swept the empire after Bloody Sunday. Nicholas survived by promising an elected <strong>Duma</strong> in October 1905, yet he quickly curbed its power. Trust in the Little Father was broken.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On <strong>22 January 1905</strong>, priest <strong>Father Georgy Gapon</strong> led unarmed workers through snow to the Winter Palace. The crowd carried icons and a humble petition for <strong>Tsar Nicholas II</strong>. Imperial troops opened fire, killing over a hundred marchers on <strong>Bloody Sunday</strong>.</p><p class=\"prose-p\">Eight in ten Russians were poor peasants hungry for land, while crowded factory hands worked twelve-hour shifts. Strikes swept the empire after Bloody Sunday. Nicholas survived by promising an elected <strong>Duma</strong> in October 1905, yet he quickly curbed its power. Trust in the Little Father was broken.</p>",
           "isReversed": false,
           "image": "/images/russia_china_revolutions/rcr_l1_bloody_sunday_1905.jpg",
           "image_alt": "Wojciech Kossak painting of Cossack cavalry charging unarmed workers outside the Winter Palace on Bloody Sunday in January 1905",
@@ -293,7 +293,7 @@ window.UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Which caused the fall of the Tsar more directly: long-term anger after 1905 or the strain of the First World War?",
-            "prose_hash": "5f084f63af23"
+            "prose_hash": "24816334191d"
           },
           "plate_tabs": [
             {
@@ -478,7 +478,7 @@ window.UNIT_DATA = {
           "questionHeading": "Why did Bloody Sunday in 1905 shatter ordinary Russians’ trust in the Tsar?",
           "step": 1,
           "heading": "Why did Bloody Sunday in 1905 shatter ordinary Russians’ trust in the Tsar?",
-          "prose_hash": "6369731e64"
+          "prose_hash": "a3a4606990"
         },
         {
           "stage": 2,
@@ -530,7 +530,7 @@ window.UNIT_DATA = {
             "link": "Troops shot peaceful marchers, breaking faith in the Tsar and weak Duma.",
             "question": "Why did Bloody Sunday in 1905 shatter ordinary Russians’ trust in the Tsar?",
             "step": 1,
-            "prose_hash": "6369731e64"
+            "prose_hash": "a3a4606990"
           },
           {
             "stage": 2,
@@ -3538,8 +3538,8 @@ window.UNIT_DATA = {
           "act": 4,
           "title": "Backyard Furnaces, Lushan, and the Great Chinese Famine (1958–1962)",
           "theme_heading": "Backyard Furnaces, Lushan, and the Great Chinese Famine (1958–1962)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Smoke choked rural valleys. Millions of peasants built clay <strong>backyard furnaces</strong> and felled trees to melt iron woks and ploughs into brittle scrap. Meanwhile, autumn grain rotted unpicked in the fields. Scared local cadres faked huge crop boasts, so Beijing taxed away every last sack of food.</p><p class=\"prose-p\">At the <strong>Lushan Conference</strong> in July 1959, Defence Minister <strong>Peng Dehuai</strong> wrote to Mao warning of ruin. Mao purged him and silenced critics. From 1959 to 1962, the <strong>Great Chinese Famine</strong> killed 30 to 45 million people across provinces like Henan and Anhui.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Smoke choked rural valleys. Millions of peasants built clay <strong>backyard furnaces</strong> and felled trees to melt iron woks and ploughs into brittle scrap. Meanwhile, autumn grain rotted unpicked in the fields. Scared local cadres faked huge crop boasts, so Beijing taxed away every last sack of food.</p><p class=\"prose-p\">At the <strong>Lushan Conference</strong> in July 1959, Defence Minister <strong>Peng Dehuai</strong> wrote to Mao warning of ruin. Mao purged him and silenced critics. From 1959 to 1962, the <strong>Great Chinese Famine</strong> killed 30 to 45 million people across provinces like Henan and Anhui.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> During Mao’s 1958 Great Leap Forward, millions of peasants built clay <strong>backyard furnaces</strong> across rural China. Felling whole woods, families melted iron woks and ploughs into brittle scrap. Meanwhile, autumn grain rotted unpicked in the fields. Scared local cadres faked huge crop boasts, so Beijing taxed away every last sack of food.</p><p class=\"prose-p\">At the <strong>Lushan Conference</strong> in July 1959, Defence Minister <strong>Peng Dehuai</strong> wrote to Mao warning of ruin. Mao purged him and silenced critics. From 1959 to 1962, the <strong>Great Chinese Famine</strong> killed 30 to 45 million people across provinces like Henan and Anhui.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> During Mao’s 1958 Great Leap Forward, millions of peasants built clay <strong>backyard furnaces</strong> across rural China. Felling whole woods, families melted iron woks and ploughs into brittle scrap. Meanwhile, autumn grain rotted unpicked in the fields. Scared local cadres faked huge crop boasts, so Beijing taxed away every last sack of food.</p><p class=\"prose-p\">At the <strong>Lushan Conference</strong> in July 1959, Defence Minister <strong>Peng Dehuai</strong> wrote to Mao warning of ruin. Mao purged him and silenced critics. From 1959 to 1962, the <strong>Great Chinese Famine</strong> killed 30 to 45 million people across provinces like Henan and Anhui.</p>",
           "isReversed": true,
           "image": "/images/russia_china_revolutions/rcr_l4_backyard_furnaces_1958.jpg",
           "image_alt": "Rows of tall clay backyard blast furnaces tended by villagers during China’s Great Leap Forward in 1958",
@@ -3575,7 +3575,7 @@ window.UNIT_DATA = {
               }
             ],
             "discussion_prompt": "Why is it impossible to judge Mao’s first thirteen years fairly by looking only at 1950–1957 or only at 1958–1962?",
-            "prose_hash": "5ff4abf0b115"
+            "prose_hash": "0c2a9e83b78a"
           }
         }
       ],
@@ -3776,7 +3776,7 @@ window.UNIT_DATA = {
           "questionHeading": "How did backyard furnaces and silencing Peng Dehuai cause mass famine?",
           "step": 4,
           "heading": "How did backyard furnaces and silencing Peng Dehuai cause mass famine?",
-          "prose_hash": "2a0f01d688"
+          "prose_hash": "10298d8f6d"
         },
         {
           "stage": 5,
@@ -3821,7 +3821,7 @@ window.UNIT_DATA = {
             "link": "Backyard furnaces, false quotas, and purging Peng Dehuai killed 30–45 million.",
             "question": "How did backyard furnaces and silencing Peng Dehuai cause mass famine?",
             "step": 4,
-            "prose_hash": "2a0f01d688"
+            "prose_hash": "10298d8f6d"
           },
           {
             "stage": 5,

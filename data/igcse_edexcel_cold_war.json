@@ -3279,7 +3279,7 @@
           "heading": "1945–1948: Mapping Europe’s Divided Spheres",
           "question": "How did the map of Europe reflect both Soviet strength and hidden cracks by 1948?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Look at the map of Europe in 1948. Seven countries—East Germany, Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and Albania—formed a solid Soviet buffer of satellite states along Russia’s western border. To Stalin, this belt was defensive insurance against another German invasion; to Western leaders, it looked like ruthless empire-building trampling Yalta’s free-election pledges.</p>\n<p><span class=\"para-ref\">[4.2]</span> Yet Moscow’s eastern empire was never quite as uniform as Western observers feared. Unlike Polish or Hungarian leaders flown home in Soviet planes, one Balkan communist leader had liberated his own country from Nazi occupation. He had zero intention of taking orders from the Kremlin.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> By 1948, the map of Europe showed a sharp divide between East and West. Seven countries—East Germany, Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and Albania—formed a solid Soviet buffer of satellite states along Russia’s western border. To Stalin, this belt was defensive insurance against another German invasion; to Western leaders, it looked like ruthless empire-building trampling Yalta’s free-election pledges.</p>\n<p><span class=\"para-ref\">[4.2]</span> Yet Moscow’s eastern empire was never quite as uniform as Western observers feared. Unlike Polish or Hungarian leaders flown home in Soviet planes, one Balkan communist leader had liberated his own country from Nazi occupation. He had zero intention of taking orders from the Kremlin.</p>",
           "image": "/images/aqa_cold_war/atlas/aqa_cold_war_era_1_divided_europe_1945_1949.svg",
           "image_alt": "Reference map of Divided Europe 1945 to 1949 showing the Iron Curtain, Soviet satellite bloc, and Tito’s independent Yugoslavia",
           "caption": "Reference Map: Divided Europe (1945–1949) showing Churchill’s Iron Curtain line, Soviet satellite states, and Tito’s independent Yugoslavia (Hub GIS Studio).",
@@ -3289,7 +3289,7 @@
           "desc": "Look at the map of Europe in 1948.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "d099f08e49",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Look at the map of Europe in 1948. Seven countries—East Germany, Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and Albania—formed a solid Soviet buffer of satellite states along Russia’s western border. To Stalin, this belt was defensive insurance against another German invasion; to Western leaders, it looked like ruthless empire-building trampling Yalta’s free-election pledges.</p>\n<p><span class=\"para-ref\">[4.2]</span> Yet Moscow’s eastern empire was never quite as uniform as Western observers feared. Unlike Polish or Hungarian leaders flown home in Soviet planes, one Balkan communist leader had liberated his own country from Nazi occupation. He had zero intention of taking orders from the Kremlin.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> By 1948, the map of Europe showed a sharp divide between East and West. Seven countries—East Germany, Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and Albania—formed a solid Soviet buffer of satellite states along Russia’s western border. To Stalin, this belt was defensive insurance against another German invasion; to Western leaders, it looked like ruthless empire-building trampling Yalta’s free-election pledges.</p>\n<p><span class=\"para-ref\">[4.2]</span> Yet Moscow’s eastern empire was never quite as uniform as Western observers feared. Unlike Polish or Hungarian leaders flown home in Soviet planes, one Balkan communist leader had liberated his own country from Nazi occupation. He had zero intention of taking orders from the Kremlin.</p>",
           "theme_heading": "Mapping Europe’s Divided Spheres",
           "act_title": "Mapping Europe’s Divided Spheres"
         },
@@ -3359,7 +3359,7 @@
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "How did the map of Europe reflect both Soviet strength and hidden cracks by 1948?",
-          "prose_hash": "d099f08e49"
+          "prose_hash": "dd96d2caf5"
         },
         {
           "stage_num": 5,
@@ -3423,7 +3423,7 @@
             "desc": "Look at the map of Europe in 1948.",
             "connective": "Tensions soon deepened further.",
             "step": 4,
-            "prose_hash": "d099f08e49"
+            "prose_hash": "dd96d2caf5"
           },
           {
             "stage": 5,
@@ -9044,13 +9044,13 @@
             "stage": 3,
             "question": "Which policy did Nikita Khrushchev promote to avoid suicidal nuclear war?",
             "answer": "Peaceful coexistence",
-            "explanation": "Ballistic missiles slashed warning time from hours to minutes."
+            "explanation": "Khrushchev promoted ‘peaceful coexistence’ so the USA and USSR could compete economically and ideologically without triggering mutual nuclear annihilation."
           },
           {
             "stage": 3,
             "question": "Which neutral treaty did the superpowers agree in 1955 before the Geneva Summit?",
             "answer": "Austrian State Treaty",
-            "explanation": "Polaris submarines survived any surprise attack on land silos."
+            "explanation": "Signed in May 1955, the Austrian State Treaty withdrew Allied occupation forces and established Austria as a permanently neutral state."
           },
           {
             "stage": 4,
@@ -9074,7 +9074,7 @@
             "stage": 5,
             "question": "What did Khrushchev’s February 1956 “Secret Speech” do?",
             "answer": "Denouncing Stalin",
-            "explanation": "Apollo 11 landed on 20 July 1969 before a global television audience of 600 million."
+            "explanation": "In his February 1956 ‘Secret Speech’, Khrushchev attacked Stalin’s cult of personality and purges, launching de-Stalinisation across the bloc."
           },
           {
             "stage": 2,
@@ -15879,13 +15879,13 @@
             "stage": 5,
             "question": "Which bitter crack between communist allies unlocked diplomacy after 1969?",
             "answer": "Sino-Soviet split",
-            "explanation": "It formally removed West Berlin as an active flashpoint before Moscow 1972."
+            "explanation": "Clashes along the Ussuri River in 1969 widened the Sino-Soviet split, pushing both Beijing and Moscow to court Washington."
           },
           {
             "stage": 4,
             "question": "Why did President Richard Nixon want Soviet influence over Hanoi?",
             "answer": "Might speed American withdrawal",
-            "explanation": "High inflation and war fatigue made slowing the arms race vital for Washington."
+            "explanation": "Nixon hoped improved ties with Moscow would persuade Soviet leaders to press North Vietnam toward a negotiated peace settlement."
           }
         ]
       },

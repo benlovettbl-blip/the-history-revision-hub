@@ -4,33 +4,33 @@
   "clips": {
     "lesson_1_prologue": {
       "hash": "855bd21e1c1614469996f4dafd27f238a2e653eeead0aebce4f139af4094c2ab",
-      "bytes": 63500,
-      "updatedAt": "2026-12-15T11:39:35.065Z"
+      "bytes": 64941,
+      "updatedAt": "2026-12-30T03:54:37.155Z"
     },
     "lesson_2_prologue": {
       "hash": "ed6a18beb9cbafcc87c25b1c87e35cd3aaf46ce9dd8d67e751a5be6db4b62e9e",
-      "bytes": 63788,
-      "updatedAt": "2026-12-15T11:39:35.350Z"
+      "bytes": 65517,
+      "updatedAt": "2026-12-30T03:54:37.407Z"
     },
     "lesson_3_prologue": {
       "hash": "a8bf86f98ed965f5130987311a688eabd2193370e4297da4bc756b7620c68cbb",
-      "bytes": 73388,
-      "updatedAt": "2026-12-15T11:39:35.639Z"
+      "bytes": 72909,
+      "updatedAt": "2026-12-30T03:54:37.743Z"
     },
     "lesson_4_prologue": {
       "hash": "29ee4008342e8e9b316bd4401eaf149a400cb6abc9cf5cf83a078c0cabfa4112",
-      "bytes": 62348,
-      "updatedAt": "2026-12-15T11:39:35.937Z"
+      "bytes": 61197,
+      "updatedAt": "2026-12-30T03:54:38.002Z"
     },
     "lesson_5_prologue": {
       "hash": "a77a645fd270811f0258f4132b882c09f211119cac2d931c264e707920b16010",
-      "bytes": 62636,
-      "updatedAt": "2026-12-15T11:39:36.223Z"
+      "bytes": 64365,
+      "updatedAt": "2026-12-30T03:54:38.268Z"
     },
     "lesson_6_prologue": {
       "hash": "88232f77f2476c8516e559916e1168952ba98b6846e9616caa2623aa2050f97c",
-      "bytes": 57644,
-      "updatedAt": "2026-12-15T11:39:36.540Z"
+      "bytes": 61197,
+      "updatedAt": "2026-12-30T03:54:38.515Z"
     }
   }
 }

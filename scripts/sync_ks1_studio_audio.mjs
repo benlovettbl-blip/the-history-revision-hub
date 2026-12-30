@@ -330,6 +330,7 @@ async function main() {
   const unitId = args.find((a) => !a.startsWith('--'));
   const force = args.includes('--force');
   const realtime = args.includes('--realtime');
+  const dryRun = args.includes('--dry-run');
 
   if (!unitId) {
     console.error('Usage: node scripts/sync_ks1_studio_audio.mjs <unit_id> [--force] [--realtime]');
@@ -381,6 +382,19 @@ async function main() {
   const jobsByVoice = new Map();
   let skipped = 0;
 
+  const r2AudioKeys = new Set();
+  const r2ManifestPath = path.join(ROOT, 'data', 'r2_audio_sync_manifest.json');
+  if (fs.existsSync(r2ManifestPath)) {
+    try {
+      const r2Raw = JSON.parse(fs.readFileSync(r2ManifestPath, 'utf8'));
+      const files = r2Raw.files || r2Raw;
+      if (files && typeof files === 'object') {
+        for (const k of Object.keys(files)) r2AudioKeys.add(k);
+      }
+    } catch (_) {}
+  }
+  const R2_DIR_SUB = { lesson: 'lessons', source: 'sources', vocab: 'vocab', people: 'people', quiz: 'quiz' };
+
   function enqueue(kind, fileName, rawText, persona) {
     const cleanText = cleanTtsText(rawText);
     if (!cleanText) return;
@@ -388,10 +402,11 @@ async function main() {
       throw new Error(`Banned wording detected in ${kind}/${fileName}: ${cleanText.slice(0, 80)}`);
     }
     const outMp3Path = path.join(dirs[kind], fileName);
+    const r2RelKey = `audio/${R2_DIR_SUB[kind]}/${unitId}/${fileName}`;
     const hash = sha16(`${ENGINE}:${persona.key}:${cleanText}`);
     nextHashes[kind][fileName] = hash;
 
-    const existingOk = fs.existsSync(outMp3Path) && fs.statSync(outMp3Path).size >= 1500;
+    const existingOk = (fs.existsSync(outMp3Path) && fs.statSync(outMp3Path).size >= 1500) || r2AudioKeys.has(r2RelKey);
     if (!force && prevHashes[kind][fileName] === hash && existingOk) {
       skipped++;
       return;
@@ -465,6 +480,13 @@ async function main() {
   const totalJobs = [...jobsByVoice.values()].reduce((acc, arr) => acc + arr.length, 0);
   const totalExpected = Object.values(nextHashes).reduce((acc, obj) => acc + Object.keys(obj).length, 0);
   console.log(`📋 Plan: ${totalJobs} to synthesize, ${skipped} unchanged/skipped (${totalExpected} total MP3s).`);
+
+  if (dryRun) {
+    for (const [voiceKey, jobs] of jobsByVoice.entries()) {
+      for (const j of jobs) console.log(`   [DRY-RUN] ${voiceKey}: ${j.label}`);
+    }
+    return;
+  }
 
   for (const [voiceKey, jobs] of jobsByVoice.entries()) {
     const persona = voiceKey === mainPersona.key ? mainPersona : guestPersona;

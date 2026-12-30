@@ -4099,8 +4099,8 @@ export default {
           "act": 1,
           "title": "One Rule Broken: Weak Royal Power",
           "theme_heading": "One Rule Broken: Weak Royal Power",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Forget memorising giant family trees. Medieval England followed one plain rule: peace depended on a strong adult king holding noble trust. When defeat in France hit in 1453, <strong>King Henry VI</strong> suffered a severe mental collapse, leaving rival armed nobles fighting over who controlled the crown.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> That struggle became the <strong>Wars of the Roses</strong>. Snowy slaughter at <strong>Towton</strong> in 1461 killed thousands, while ordinary villages feared passing armies. Years later, Edward IV’s death in 1483 left two young princes inside the Tower of London — and their uncle Richard claimed the throne.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Forget memorising giant family trees. Medieval England followed one plain rule: peace depended on a strong adult king holding noble trust. When defeat in France hit in 1453, <strong>King Henry VI</strong> suffered a severe mental collapse, leaving rival armed nobles fighting over who controlled the crown.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> That struggle became the <strong>Wars of the Roses</strong>. Snowy slaughter at <strong>Towton</strong> in 1461 killed thousands, while ordinary villages feared passing armies. Years later, Edward IV’s death in 1483 left two young princes inside the Tower of London — and their uncle Richard claimed the throne.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Medieval England followed one plain political rule: peace depended on a strong adult king holding noble trust. When defeat in France hit in 1453, <strong>King Henry VI</strong> suffered a severe mental collapse, leaving rival armed nobles fighting over who controlled the crown.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> That struggle became the <strong>Wars of the Roses</strong>. Snowy slaughter at <strong>Towton</strong> in 1461 killed thousands, while ordinary villages feared passing armies. Years later, Edward IV’s death in 1483 left two young princes inside the Tower of London, and their uncle Richard claimed the throne.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Medieval England followed one plain political rule: peace depended on a strong adult king holding noble trust. When defeat in France hit in 1453, <strong>King Henry VI</strong> suffered a severe mental collapse, leaving rival armed nobles fighting over who controlled the crown.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> That struggle became the <strong>Wars of the Roses</strong>. Snowy slaughter at <strong>Towton</strong> in 1461 killed thousands, while ordinary villages feared passing armies. Years later, Edward IV’s death in 1483 left two young princes inside the Tower of London, and their uncle Richard claimed the throne.</p>",
           "image": "/images/medieval_lives_and_wars/mlw_l5_plate_towton.jpg",
           "image_alt": "Weathered stone medieval memorial cross standing beside flat green farmland at Towton battlefield, Yorkshire",
           "caption": "Dacre’s Cross marks the site of the bloody Battle of Towton (29 March 1461), fought in blinding snow.",
@@ -4124,8 +4124,8 @@ export default {
           "act": 2,
           "title": "The Traditional Tudor Story",
           "theme_heading": "The Traditional Tudor Story",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Winners write loudest after civil wars. On 22 August 1485, <strong>Henry Tudor</strong> beat <strong>Richard III</strong> at Bosworth when the Stanley family turned late in the fight. Soon Tudor writers like Thomas More shaped the <strong>Traditional View</strong> calling Richard a cruel usurper.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> More claimed Richard had “a withered arm,” hunched back, and plotted cold murders to grab power. Later plays locked that monster image into memory. Notice why Tudor writers loved that dark tale: making Richard evil made Henry VII look like England’s noble rescuer.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Winners write loudest after civil wars. On 22 August 1485, <strong>Henry Tudor</strong> beat <strong>Richard III</strong> at Bosworth when the Stanley family turned late in the fight. Soon Tudor writers like Thomas More shaped the <strong>Traditional View</strong> calling Richard a cruel usurper.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> More claimed Richard had “a withered arm,” hunched back, and plotted cold murders to grab power. Later plays locked that monster image into memory. Notice why Tudor writers loved that dark tale: making Richard evil made Henry VII look like England’s noble rescuer.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Winners write loudest after civil wars. On 22 August 1485, <strong>Henry Tudor</strong> beat <strong>Richard III</strong> at Bosworth when the Stanley family turned late in the fight. Soon Tudor writers like Thomas More shaped the <strong>Traditional View</strong> calling Richard a cruel usurper.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> More claimed Richard had “a withered arm,” hunched back, and plotted cold murders to grab power. Later plays locked that monster image into memory. Tudor writers had a clear motive for that dark tale: painting Richard as evil made Henry VII look like England’s noble rescuer.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Winners write loudest after civil wars. On 22 August 1485, <strong>Henry Tudor</strong> beat <strong>Richard III</strong> at Bosworth when the Stanley family turned late in the fight. Soon Tudor writers like Thomas More shaped the <strong>Traditional View</strong> calling Richard a cruel usurper.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> More claimed Richard had “a withered arm,” hunched back, and plotted cold murders to grab power. Later plays locked that monster image into memory. Tudor writers had a clear motive for that dark tale: painting Richard as evil made Henry VII look like England’s noble rescuer.</p>",
           "image": "",
           "image_alt": "",
           "caption": "",
@@ -4208,7 +4208,7 @@ export default {
                 "b": "Daily parish life stayed medieval while Henry VII rebuilt stability."
               }
             ],
-            "prose_hash": "d387546b2cf9"
+            "prose_hash": "d8066d948bbf"
           }
         }
       ],
@@ -4358,7 +4358,7 @@ export default {
           "questionHeading": "Why did Henry VI’s collapse after 1453 spark civil war among nobles?",
           "step": 1,
           "heading": "Why did Henry VI’s collapse after 1453 spark civil war among nobles?",
-          "prose_hash": "ec5b7c4a28"
+          "prose_hash": "3f2d2c39e4"
         },
         {
           "stage": 2,
@@ -4368,7 +4368,7 @@ export default {
           "questionHeading": "Why did Tudor writers like Thomas More paint Richard III as a monster?",
           "step": 2,
           "heading": "Why did Tudor writers like Thomas More paint Richard III as a monster?",
-          "prose_hash": "c87e18eb3e"
+          "prose_hash": "11fe1e7098"
         },
         {
           "stage": 3,
@@ -4409,7 +4409,7 @@ export default {
             "link": "Henry VI’s collapse after 1453 opened brutal noble clashes like Towton.",
             "question": "Why did Henry VI’s collapse after 1453 spark civil war among nobles?",
             "step": 1,
-            "prose_hash": "ec5b7c4a28"
+            "prose_hash": "3f2d2c39e4"
           },
           {
             "stage": 2,
@@ -4417,7 +4417,7 @@ export default {
             "link": "Victorious Tudor writers painted Richard as a twisted, evil usurper.",
             "question": "Why did Tudor writers like Thomas More paint Richard III as a monster?",
             "step": 2,
-            "prose_hash": "c87e18eb3e"
+            "prose_hash": "11fe1e7098"
           },
           {
             "stage": 3,

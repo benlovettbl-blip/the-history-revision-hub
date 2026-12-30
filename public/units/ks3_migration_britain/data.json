@@ -141,8 +141,8 @@
           "act": 1,
           "title": "Soldiers From Across the Empire (AD 43–250)",
           "theme_heading": "Soldiers From Across the Empire (AD 43–250)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Damp wooden ink letters lay buried in the mud at <strong>Vindolanda</strong> fort near Hadrian’s Wall. Those thin birch notes proved Britain belonged to a vast, mixed empire after <strong>AD 43</strong>. Rome sent soldiers from modern Germany, France, Spain, and North Africa to guard its cold northern border.</p><p class=\"prose-p\">An <strong>auxiliary</strong> troop from North Africa, the <strong>Aurelian Moors</strong>, stood watch beside the river at Aballava. Life on the wall brought together many tongues, faiths, and foods inside one stone <strong>garrison</strong>.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Damp wooden ink letters lay buried in the mud at <strong>Vindolanda</strong> fort near Hadrian’s Wall. Those thin birch notes proved Britain belonged to a vast, mixed empire after <strong>AD 43</strong>. Rome sent soldiers from modern Germany, France, Spain, and North Africa to guard its cold northern border.</p><p class=\"prose-p\">An <strong>auxiliary</strong> troop from North Africa, the <strong>Aurelian Moors</strong>, stood watch beside the river at Aballava. Life on the wall brought together many tongues, faiths, and foods inside one stone <strong>garrison</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Archaeologists excavating <strong>Vindolanda</strong> fort near Hadrian’s Wall uncovered thin wooden ink letters left behind by Roman soldiers. Those birch notes proved Britain belonged to a vast, mixed empire after <strong>AD 43</strong>. Rome sent soldiers from modern Germany, France, Spain, and North Africa to guard its cold northern border.</p><p class=\"prose-p\">An <strong>auxiliary</strong> troop from North Africa, the <strong>Aurelian Moors</strong>, stood watch beside the river at Aballava. Life on the wall brought together many tongues, faiths, and foods inside one stone <strong>garrison</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Archaeologists excavating <strong>Vindolanda</strong> fort near Hadrian’s Wall uncovered thin wooden ink letters left behind by Roman soldiers. Those birch notes proved Britain belonged to a vast, mixed empire after <strong>AD 43</strong>. Rome sent soldiers from modern Germany, France, Spain, and North Africa to guard its cold northern border.</p><p class=\"prose-p\">An <strong>auxiliary</strong> troop from North Africa, the <strong>Aurelian Moors</strong>, stood watch beside the river at Aballava. Life on the wall brought together many tongues, faiths, and foods inside one stone <strong>garrison</strong>.</p>",
           "isReversed": false,
           "sources": [],
           "image": "/images/upgraded/ks2-ancient/romans_l4_blk1_vindolanda_ruins.jpg",
@@ -312,7 +312,7 @@
               }
             ],
             "discussion_prompt": "Which type of evidence gives the fairest picture of everyday migrant life—a monk’s chronicle or a grave find?",
-            "prose_hash": "4c7676d2de89"
+            "prose_hash": "a98bd84f547f"
           }
         }
       ],
@@ -489,7 +489,7 @@
           "questionHeading": "Where did soldiers guarding Hadrian’s Wall come from?",
           "step": 1,
           "heading": "Where did soldiers guarding Hadrian’s Wall come from?",
-          "prose_hash": "09117f39e5"
+          "prose_hash": "232929a07e"
         },
         {
           "stage": 2,
@@ -540,7 +540,7 @@
             "link": "Troops from Europe and North Africa manned northern stone forts.",
             "question": "Where did soldiers guarding Hadrian’s Wall come from?",
             "step": 1,
-            "prose_hash": "09117f39e5"
+            "prose_hash": "232929a07e"
           },
           {
             "stage": 2,
@@ -2269,8 +2269,8 @@
           "act": 4,
           "title": "1685: Huguenots & Spitalfields Silk",
           "theme_heading": "1685: Huguenots & Spitalfields Silk",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Tall attic windows caught every scrap of winter daylight above London’s <strong>Spitalfields</strong> lanes. Those workshops rose after <strong>1685</strong>, when France’s King Louis XIV ended legal safety for Protestants. Nearly fifty thousand <strong>Huguenot</strong> men, women, and children slipped out by night boat or disguise.</p><p class=\"prose-p\">Many reached London with few coins yet remarkable craft skills. Working beneath those wide glass rows, they operated every wooden <strong>silk loom</strong> from dawn to dusk. Their floral silks transformed British fashion, clockmaking, and silver craft.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Tall attic windows caught every scrap of winter daylight above London’s <strong>Spitalfields</strong> lanes. Those workshops rose after <strong>1685</strong>, when France’s King Louis XIV ended legal safety for Protestants. Nearly fifty thousand <strong>Huguenot</strong> men, women, and children slipped out by night boat or disguise.</p><p class=\"prose-p\">Many reached London with few coins yet remarkable craft skills. Working beneath those wide glass rows, they operated every wooden <strong>silk loom</strong> from dawn to dusk. Their floral silks transformed British fashion, clockmaking, and silver craft.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> In <strong>1685</strong>, France’s King Louis XIV ended legal safety for French Protestants. Nearly fifty thousand <strong>Huguenot</strong> men, women, and children slipped out of France by night boat or disguise. Many settled in London’s <strong>Spitalfields</strong> lanes with few coins yet remarkable craft skills.</p><p class=\"prose-p\">Inside tall workshops lined with wide top-floor windows to catch winter daylight, these weavers worked every wooden <strong>silk loom</strong> from dawn to dusk. Their floral silks transformed British fashion, clockmaking, and silver craft.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> In <strong>1685</strong>, France’s King Louis XIV ended legal safety for French Protestants. Nearly fifty thousand <strong>Huguenot</strong> men, women, and children slipped out of France by night boat or disguise. Many settled in London’s <strong>Spitalfields</strong> lanes with few coins yet remarkable craft skills.</p><p class=\"prose-p\">Inside tall workshops lined with wide top-floor windows to catch winter daylight, these weavers worked every wooden <strong>silk loom</strong> from dawn to dusk. Their floral silks transformed British fashion, clockmaking, and silver craft.</p>",
           "isReversed": true,
           "sources": [],
           "image": "/images/migrants_britain/l08_b4_spitalfields_rococo_silk_1745.jpg",
@@ -2308,7 +2308,7 @@
               }
             ],
             "discussion_prompt": "Which mattered more in bringing Huguenots to London—being pushed out of France or pulled in by England?",
-            "prose_hash": "aded49428edd"
+            "prose_hash": "068d0c33bc98"
           }
         }
       ],
@@ -2515,7 +2515,7 @@
           "questionHeading": "Why did French Huguenots flee in 1685 and reshape Spitalfields?",
           "step": 4,
           "heading": "Why did French Huguenots flee in 1685 and reshape Spitalfields?",
-          "prose_hash": "85e555bc2f"
+          "prose_hash": "591cb1d86a"
         },
         {
           "stage": 5,
@@ -2560,7 +2560,7 @@
             "link": "Louis XIV’s ban drove 50,000 skilled Huguenots into Spitalfields.",
             "question": "Why did French Huguenots flee in 1685 and reshape Spitalfields?",
             "step": 4,
-            "prose_hash": "85e555bc2f"
+            "prose_hash": "591cb1d86a"
           },
           {
             "stage": 5,

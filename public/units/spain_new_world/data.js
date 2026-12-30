@@ -10230,8 +10230,8 @@ export default {
             "Remember the key exam rule: Hernán Cortés fought the Aztecs in Mexico, while Francisco Pizarro faced the Incas in Peru. Stretched across the high Andes mountains, the Inca Empire ruled roughly ten million people from its stone capital at Cuzco.",
             "Without wheels or iron, Inca rulers built over 25,000 miles of stone roads, rope bridges, and mountain storehouses. Officials tracked taxes and harvests using quipu, knotted cords of coloured wool. Under the mit’a labour system, villages owed farm and building work straight to the emperor. Stone storehouses fed whole armies across harsh mountain peaks."
           ],
-          "text": "<p>Remember the key exam rule: Hernán Cortés fought the Aztecs in Mexico, while Francisco Pizarro faced the Incas in Peru. Stretched across the high Andes mountains, the Inca Empire ruled roughly ten million people from its stone capital at Cuzco.</p><p>Without wheels or iron, Inca rulers built over 25,000 miles of stone roads, rope bridges, and mountain storehouses. Officials tracked taxes and harvests using quipu, knotted cords of coloured wool. Under the mit’a labour system, villages owed farm and building work straight to the emperor. Stone storehouses fed whole armies across harsh mountain peaks.</p>",
-          "content": "<p>Remember the key exam rule: Hernán Cortés fought the Aztecs in Mexico, while Francisco Pizarro faced the Incas in Peru. Stretched across the high Andes mountains, the Inca Empire ruled roughly ten million people from its stone capital at Cuzco.</p><p>Without wheels or iron, Inca rulers built over 25,000 miles of stone roads, rope bridges, and mountain storehouses. Officials tracked taxes and harvests using quipu, knotted cords of coloured wool. Under the mit’a labour system, villages owed farm and building work straight to the emperor. Stone storehouses fed whole armies across harsh mountain peaks.</p>",
+          "text": "<p>While Hernán Cortés conquered the Aztecs in Mexico, another Spanish commander, Francisco Pizarro, marched south into Peru to confront the Incas. Stretched across the high Andes mountains, the Inca Empire ruled roughly ten million people from its stone capital at Cuzco.</p><p>Without wheels or iron, Inca rulers built over 25,000 miles of stone roads, rope bridges, and mountain storehouses. Officials tracked taxes and harvests using quipu, knotted cords of coloured wool. Under the mit’a labour system, villages owed farm and building work straight to the emperor. Stone storehouses fed whole armies across harsh mountain peaks.</p>",
+          "content": "<p>While Hernán Cortés conquered the Aztecs in Mexico, another Spanish commander, Francisco Pizarro, marched south into Peru to confront the Incas. Stretched across the high Andes mountains, the Inca Empire ruled roughly ten million people from its stone capital at Cuzco.</p><p>Without wheels or iron, Inca rulers built over 25,000 miles of stone roads, rope bridges, and mountain storehouses. Officials tracked taxes and harvests using quipu, knotted cords of coloured wool. Under the mit’a labour system, villages owed farm and building work straight to the emperor. Stone storehouses fed whole armies across harsh mountain peaks.</p>",
           "plate_tabs": [
             {
               "label": "Inca Cuzco",
@@ -10354,7 +10354,7 @@ export default {
           "dates": "c1490–1527",
           "heading": "How did the Incas govern ten million people without wheels or books?",
           "model_sentence": "Remember the key exam rule: Hernán Cortés fought the Aztecs in Mexico, while Francisco Pizarro faced the Incas in Peru. Stretched across the high Andes mountains, the Inca Empire ruled roughly ten million people from its stone capital at Cuzco.",
-          "prose_hash": "4eb35dabe2"
+          "prose_hash": "20b1a0457c"
         },
         {
           "step": 2,
@@ -10440,7 +10440,7 @@ export default {
             "connective": "Down on the Pacific coast, Spanish scouts finally found Tumbes...",
             "exam_link": "Q3 Importance: Centralised rule meant seizing one king broke the chain.",
             "question": "How did the Incas govern ten million people without wheels or books?",
-            "prose_hash": "4eb35dabe2"
+            "prose_hash": "20b1a0457c"
           },
           {
             "step": 2,

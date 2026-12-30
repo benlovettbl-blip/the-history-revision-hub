@@ -130,7 +130,7 @@ export default {
           "act": 1,
           "title": "Three Estates & Broken Finances (Before May 1789)",
           "theme_heading": "Three Estates & Broken Finances (Before May 1789)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Silk robes rustled inside gilded church halls while ragged farm families worked muddy fields just miles away. Under France’s <strong>Ancien Régime</strong>, law divided society into three rigid orders. Clergy of the <strong>First Estate</strong> and nobles of the <strong>Second Estate</strong> owned vast lands yet skipped most direct taxes.</p><p class=\"prose-p\">Everyone else belonged to the <strong>Third Estate</strong>, nearly ninety-eight in every hundred French citizens. Exhausted peasants paid church tithes, noble rents, and steep salt taxes to the crown. Meanwhile, costly wars helping American rebels left King <strong>Louis XVI</strong> sinking deeply into debt.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 1789, stark inequality separated wealthy French nobles and bishops from millions of hungry peasant families. Under France’s <strong>Ancien Régime</strong>, law divided society into three rigid orders. Clergy of the <strong>First Estate</strong> and nobles of the <strong>Second Estate</strong> owned vast lands yet skipped most direct taxes.</p><p class=\"prose-p\">Everyone else belonged to the <strong>Third Estate</strong>, nearly ninety-eight in every hundred French citizens. Exhausted peasants paid church tithes, noble rents, and steep salt taxes to the crown. Meanwhile, costly wars helping American rebels left King <strong>Louis XVI</strong> sinking deeply into debt.</p>",
           "isReversed": false,
           "sources": [
             {
@@ -161,7 +161,7 @@ export default {
           "image": "/images/age_of_revolutions/l01_b1_awakening_third_estate_1789.jpg",
           "image_alt": "1789 satirical print showing a Third Estate peasant throwing off chains while a frightened priest and nobleman recoil",
           "caption": "Anonymous 1789 French etching, The Awakening of the Third Estate (Le Réveil du Tiers État), showing a shackled commoner rising while a clergyman and noble shrink back (Musée Carnavalet, CC0).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Silk robes rustled inside gilded church halls while ragged farm families worked muddy fields just miles away. Under France’s <strong>Ancien Régime</strong>, law divided society into three rigid orders. Clergy of the <strong>First Estate</strong> and nobles of the <strong>Second Estate</strong> owned vast lands yet skipped most direct taxes.</p><p class=\"prose-p\">Everyone else belonged to the <strong>Third Estate</strong>, nearly ninety-eight in every hundred French citizens. Exhausted peasants paid church tithes, noble rents, and steep salt taxes to the crown. Meanwhile, costly wars helping American rebels left King <strong>Louis XVI</strong> sinking deeply into debt.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 1789, stark inequality separated wealthy French nobles and bishops from millions of hungry peasant families. Under France’s <strong>Ancien Régime</strong>, law divided society into three rigid orders. Clergy of the <strong>First Estate</strong> and nobles of the <strong>Second Estate</strong> owned vast lands yet skipped most direct taxes.</p><p class=\"prose-p\">Everyone else belonged to the <strong>Third Estate</strong>, nearly ninety-eight in every hundred French citizens. Exhausted peasants paid church tithes, noble rents, and steep salt taxes to the crown. Meanwhile, costly wars helping American rebels left King <strong>Louis XVI</strong> sinking deeply into debt.</p>",
           "stage_hook_map": {
             "id": "aor-l1-old-regime-map",
             "image": "/images/age_of_revolutions/maps/aor_map_l1_fall_of_old_regime_1789.svg",
@@ -417,7 +417,7 @@ export default {
               }
             ],
             "discussion_prompt": "Was 1789 driven more by empty bread ovens in Paris or by the unfair two-to-one voting system?",
-            "prose_hash": "7c616baa87bf"
+            "prose_hash": "c625803e07b4"
           }
         }
       ],
@@ -1034,7 +1034,7 @@ export default {
           "focusClue": "Why did royal debt and unfair taxes anger the Third Estate?",
           "para_ref": "[1.1]",
           "paraRef": "[1.1]",
-          "prose_hash": "d88bd6b373",
+          "prose_hash": "491362ea1a",
           "heading": "Why did royal debt and unfair taxes anger the Third Estate?",
           "date": "Pre-1789"
         },
@@ -1104,7 +1104,7 @@ export default {
             "desc": "France’s First and Second Estates held land and avoided major taxes while 27 million commoners paid royal, church, and noble dues amidst soaring debt.",
             "connective": "Bad harvests in 1788 pushed bread prices sky-high just as Louis XVI ran out of cash.",
             "question": "Why did royal debt and unfair taxes anger the Third Estate?",
-            "prose_hash": "d88bd6b373"
+            "prose_hash": "491362ea1a"
           },
           {
             "step": 2,
@@ -5836,7 +5836,7 @@ export default {
           "act": 1,
           "title": "1866 Petition, Lydia Becker & Local Gains (1866–1896)",
           "theme_heading": "1866 Petition, Lydia Becker & Local Gains (1866–1896)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> One thick scroll tied with ribbon carried 1,499 women’s signatures into Parliament in 1866 via MP <strong>John Stuart Mill</strong>. MPs chuckled and voted his motion down, even while broadening male votes in 1867 and 1884.</p><p class=\"prose-p\">Manchester botanist <strong>Lydia Becker</strong> helped unmarried women ratepayers win town council votes in 1869 and school-board seats in 1870. Back in Westminster, however, polite speeches hit a brick wall. Opponents talked out every national women’s bill year after year.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In June 1866, MP <strong>John Stuart Mill</strong> presented Parliament with Britain’s first mass women’s suffrage petition, signed by 1,499 women. Most MPs laughed and voted his motion down, even while broadening male votes in 1867 and 1884.</p><p class=\"prose-p\">Manchester botanist <strong>Lydia Becker</strong> helped unmarried women ratepayers win town council votes in 1869 and school-board seats in 1870. Back in Westminster, however, polite speeches hit a brick wall. Opponents talked out every national women’s bill year after year.</p>",
           "isReversed": false,
           "sources": [
             {
@@ -5867,7 +5867,7 @@ export default {
           "image": "/images/age_of_revolutions/l05_b1_john_stuart_mill.jpg",
           "image_alt": "Portrait photograph of philosopher and MP John Stuart Mill seated with book, c. 1870",
           "caption": "John Stuart Mill (c. 1870 portrait, London Stereoscopic Company), who presented the 1866 Ladies’ Petition to the House of Commons.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> One thick scroll tied with ribbon carried 1,499 women’s signatures into Parliament in 1866 via MP <strong>John Stuart Mill</strong>. MPs chuckled and voted his motion down, even while broadening male votes in 1867 and 1884.</p><p class=\"prose-p\">Manchester botanist <strong>Lydia Becker</strong> helped unmarried women ratepayers win town council votes in 1869 and school-board seats in 1870. Back in Westminster, however, polite speeches hit a brick wall. Opponents talked out every national women’s bill year after year.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In June 1866, MP <strong>John Stuart Mill</strong> presented Parliament with Britain’s first mass women’s suffrage petition, signed by 1,499 women. Most MPs laughed and voted his motion down, even while broadening male votes in 1867 and 1884.</p><p class=\"prose-p\">Manchester botanist <strong>Lydia Becker</strong> helped unmarried women ratepayers win town council votes in 1869 and school-board seats in 1870. Back in Westminster, however, polite speeches hit a brick wall. Opponents talked out every national women’s bill year after year.</p>",
           "stage_hook_map": {
             "id": "aor-l5-suffrage-britain-map",
             "image": "/images/age_of_revolutions/maps/aor_map_l5_suffrage_campaigns_britain_1866_1910.svg",
@@ -6143,7 +6143,7 @@ export default {
             ],
             "outcome": "Both wings put Votes for Women on front pages while deeply dividing public opinion.",
             "discussion_prompt": "After forty years of peaceful petitions, why did Emmeline Pankhurst conclude that “deeds, not words” were necessary?",
-            "prose_hash": "90a02a5e2cc8"
+            "prose_hash": "a9ec1ea60030"
           }
         }
       ],
@@ -6761,7 +6761,7 @@ export default {
           "focusClue": "Why did polite petitions after 1866 still fail to win national votes?",
           "para_ref": "[5.1]",
           "paraRef": "[5.1]",
-          "prose_hash": "bff2936e30",
+          "prose_hash": "abf4c8cded",
           "heading": "Why did polite petitions after 1866 still fail to win national votes?",
           "date": "1866–1896"
         },
@@ -6831,7 +6831,7 @@ export default {
             "desc": "In 1866, 1,499 women presented a petition via MP John Stuart Mill; Lydia Becker and early clubs won local council and school-board votes, yet Parliament repeatedly blocked every national franchise bill.",
             "connective": "Faced with endless parliamentary talk-outs, divided local clubs formed one national federation in 1897.",
             "question": "Why did polite petitions after 1866 still fail to win national votes?",
-            "prose_hash": "bff2936e30"
+            "prose_hash": "abf4c8cded"
           },
           {
             "step": 2,

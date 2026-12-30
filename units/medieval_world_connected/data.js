@@ -6168,7 +6168,7 @@ export default {
           "act": 3,
           "title": "Mansa Musa’s 1324–25 Hajj",
           "theme_heading": "Mansa Musa’s 1324–25 Hajj",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Gold dust shimmered across Cairo when <strong>Mansa Musa</strong>, Mali’s king from roughly <strong>1312 to 1337</strong>, arrived on his <strong>1324–1325 Hajj</strong>. Modern dollar guesses have no tax records behind them, yet writer <strong>al-Umari</strong> captured his true pride.</p><p class=\"prose-p\">Before Cairo’s Sultan, Musa refused to kiss the ground, stating cleanly: “I came for the Pilgrimage.” His gifts pushed silver prices down. Even so, Musa borrowed silver back from Cairo lenders for his trip home.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> In 1324–1325, Mali’s ruler <strong>Mansa Musa</strong>, king from roughly 1312 to 1337, led a royal caravan to Cairo. He was crossing the Sahara on his Muslim <strong>Hajj</strong> to Mecca. Modern dollar guesses have no tax records behind them, yet writer <strong>al-Umari</strong> captured his true pride.</p><p class=\"prose-p\">Before Cairo’s Sultan, Musa refused to kiss the ground, stating cleanly: “I came for the Pilgrimage.” His gold gifts pushed silver prices down. Even so, Musa borrowed silver back from Cairo lenders for his trip home.</p>",
           "isReversed": false,
           "sources": [
             {
@@ -6196,7 +6196,7 @@ export default {
               "story_bridge": "Matching Stage 3’s 1324 Hajj diplomacy, Cairo scholar al-Umari records Mansa Musa refusing to kiss the ground while showing he later borrowed silver for his return."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Gold dust shimmered across Cairo when <strong>Mansa Musa</strong>, Mali’s king from roughly <strong>1312 to 1337</strong>, arrived on his <strong>1324–1325 Hajj</strong>. Modern dollar guesses have no tax records behind them, yet writer <strong>al-Umari</strong> captured his true pride.</p><p class=\"prose-p\">Before Cairo’s Sultan, Musa refused to kiss the ground, stating cleanly: “I came for the Pilgrimage.” His gifts pushed silver prices down. Even so, Musa borrowed silver back from Cairo lenders for his trip home.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> In 1324–1325, Mali’s ruler <strong>Mansa Musa</strong>, king from roughly 1312 to 1337, led a royal caravan to Cairo. He was crossing the Sahara on his Muslim <strong>Hajj</strong> to Mecca. Modern dollar guesses have no tax records behind them, yet writer <strong>al-Umari</strong> captured his true pride.</p><p class=\"prose-p\">Before Cairo’s Sultan, Musa refused to kiss the ground, stating cleanly: “I came for the Pilgrimage.” His gold gifts pushed silver prices down. Even so, Musa borrowed silver back from Cairo lenders for his trip home.</p>"
         },
         {
           "act": 4,
@@ -6325,7 +6325,7 @@ export default {
               }
             ],
             "discussion_prompt": "Why do modern archaeologists reject the myth that an Andalusian poet invented Timbuktu’s mud-brick architecture?",
-            "prose_hash": "643bcb1c47c5"
+            "prose_hash": "835947b08a66"
           }
         }
       ],
@@ -6946,7 +6946,7 @@ export default {
           "focusClue": "What happened during Mansa Musa’s 1324–1325 Hajj—and what is myth?",
           "para_ref": "[5.3]",
           "paraRef": "[5.3]",
-          "prose_hash": "ae13a9ba55",
+          "prose_hash": "bb9ea53f87",
           "heading": "What happened during Mansa Musa’s 1324–1325 Hajj—and what is myth?",
           "date": "1324–1325"
         },
@@ -7016,7 +7016,7 @@ export default {
             "desc": "Ruling c. 1312–1337, Mansa Musa travelled to Mecca in 1324–25, firmly refused to bow as an inferior to Cairo’s Sultan, and spent enough gold to shift Egypt’s exchange rate without collapsing its economy.",
             "connective": "Returning home, Musa poured trade ties and wealth into the Saharan crossroads of Timbuktu.",
             "question": "What happened during Mansa Musa’s 1324–1325 Hajj—and what is myth?",
-            "prose_hash": "ae13a9ba55"
+            "prose_hash": "bb9ea53f87"
           },
           {
             "step": 4,

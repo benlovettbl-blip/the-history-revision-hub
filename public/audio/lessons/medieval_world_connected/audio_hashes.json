@@ -135,10 +135,10 @@
       "updatedAt": "2026-12-13T10:30:32.591Z"
     },
     "l5_mansa_musa_mali_timbuktu_b3": {
-      "hash": "858cef147198a912",
-      "bytes": 159404,
-      "words": 74,
-      "updatedAt": "2026-12-13T10:30:32.958Z"
+      "hash": "4157aceed758edd8",
+      "bytes": 166701,
+      "words": 82,
+      "updatedAt": "2026-12-30T03:58:40.935Z"
     },
     "l5_mansa_musa_mali_timbuktu_b4": {
       "hash": "13ab04eff1992641",
@@ -153,10 +153,10 @@
       "updatedAt": "2026-12-13T10:30:33.692Z"
     },
     "l6_connected_worlds_before_1500_b1": {
-      "hash": "48d1866470045250",
-      "bytes": 173036,
+      "hash": "c975d0d942bdda75",
+      "bytes": 180429,
       "words": 83,
-      "updatedAt": "2026-12-18T09:35:21.866Z"
+      "updatedAt": "2026-12-30T03:58:41.296Z"
     },
     "l6_connected_worlds_before_1500_b2": {
       "hash": "42ea44313b7f805c",
@@ -165,22 +165,22 @@
       "updatedAt": "2026-12-28T22:18:46.449Z"
     },
     "l6_connected_worlds_before_1500_b3": {
-      "hash": "cd2450b7f9963ab2",
-      "bytes": 172076,
+      "hash": "461146f074736cc2",
+      "bytes": 181485,
       "words": 82,
-      "updatedAt": "2026-12-18T09:35:34.456Z"
+      "updatedAt": "2026-12-30T03:58:41.662Z"
     },
     "l6_connected_worlds_before_1500_b4": {
-      "hash": "c6bc389cc4d1f389",
-      "bytes": 179084,
+      "hash": "05c91f61d74ece94",
+      "bytes": 196269,
       "words": 87,
-      "updatedAt": "2026-12-18T09:35:40.854Z"
+      "updatedAt": "2026-12-30T03:58:42.050Z"
     },
     "l6_connected_worlds_before_1500_b5": {
-      "hash": "a342215ecfb64e6c",
-      "bytes": 181964,
+      "hash": "fd3996a27d0d87cf",
+      "bytes": 195117,
       "words": 87,
-      "updatedAt": "2026-12-18T09:35:47.076Z"
+      "updatedAt": "2026-12-30T03:58:42.422Z"
     }
   }
 }

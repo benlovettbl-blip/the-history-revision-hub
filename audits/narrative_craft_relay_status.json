@@ -1,0 +1,391 @@
+{
+  "mode": "applied_and_verified",
+  "timestamp": "2026-12-30T04:01:20.152Z",
+  "totalBlocksEdited": 28,
+  "totalUnitsTouched": 18,
+  "includedPriorUnit": "the_shoah (L7.B1 + Lesson 7 figure harmonisation)",
+  "gates": {
+    "narrativeCraft": "0/18 errors",
+    "readabilityStrict": "0/18 violations",
+    "answerabilityStrict": "0/17 errors (non-KS1)",
+    "spotlightAudit": "0/17 errors (non-KS1)",
+    "freshness": "18/18 100% FRESH",
+    "ks1NonGate4Audit": "0 violations (R2-hosted MP3s verified)"
+  },
+  "r2Sync": {
+    "pdfs": "17/17 units synced (0 failed)",
+    "audio": "20 prefixes synced — lessons/<18 units>, visual_sheets/great_war, sources/great_war (0 failed)"
+  },
+  "deltaTtsNote": "Synthesized via Gemini Studio TTS (sync_ks1_studio_audio.mjs patched to respect R2 manifest, saving 101 redundant clips; great_war also synced l06_s1.mp3 + 27 Living Voices + 2 root assessment sources).",
+  "preExistingUnrelatedNotes": [
+    "ks3_migration_britain pupil_workbook.html p.7 (8.9pt stage Q floor) & p.9 (+23px right spill) — textbook.html 16/16 OPTIMAL",
+    "great_war lesson_6 and water_and_sanitation stale workbook_page_map.js slice entries — master workbooks & textbooks compiled cleanly",
+    "spain_new_world lint_gcse_dok.cjs 9 pre-existing off-spec mock stems",
+    "ks2_stone_to_iron_age L1 baseline do_now count (5 vs >=10)"
+  ],
+  "gitStatus": "HELD (441 modified/staged paths including parallel session staged files in index; no git add/reset/commit/push executed)",
+  "units": [
+    {
+      "unitId": "great_war",
+      "ok": true,
+      "readOk": true,
+      "items": [
+        {
+          "id": "w1_01_great_war_l6_b1",
+          "loc": "L6.B1",
+          "wcBefore": 86,
+          "wcAfter": 92
+        }
+      ],
+      "targetedCraftErrors": [],
+      "readSummary": "📖 READABILITY AUDIT: great_war [KS3] — Avg 15.1 w/s | Avg 87 w/blk (cap 105w) | FK 13.7 (cap 14) | ProseFK 13 (cap 13.5) | 3+syl 10.4% (cap 13%) | ✅ 0 readability violations in great_war!",
+      "ansSummary": "▶ [great_war] (Year 9) — 30 stages | ✅ PASS | 📊 SUMMARY: 1 unit(s) | 30 stages | 0 error(s) | 0 warning(s)"
+    },
+    {
+      "unitId": "medieval_lives_and_wars",
+      "ok": true,
+      "readOk": true,
+      "items": [
+        {
+          "id": "w1_02_medieval_lives_and_wars_l5_b1",
+          "loc": "L5.B1",
+          "wcBefore": 93,
+          "wcAfter": 88
+        },
+        {
+          "id": "w1_03_medieval_lives_and_wars_l5_b2",
+          "loc": "L5.B2",
+          "wcBefore": 84,
+          "wcAfter": 87
+        }
+      ],
+      "targetedCraftErrors": [],
+      "readSummary": "📖 READABILITY AUDIT: medieval_lives_and_wars [KS3] — Avg 13.7 w/s | Avg 83 w/blk (cap 105w) | FK 12.5 (cap 14) | ProseFK 12.2 (cap 13.5) | 3+syl 8.8% (cap 13%) | ✅ 0 readability violations in medieval_lives_and_wars!",
+      "ansSummary": "▶ [medieval_lives_and_wars] (Year 7) — 25 stages | ✅ PASS | 📊 SUMMARY: 1 unit(s) | 25 stages | 0 error(s) | 0 warning(s)"
+    },
+    {
+      "unitId": "pre_1066_britain",
+      "ok": true,
+      "readOk": true,
+      "items": [
+        {
+          "id": "w1_04_pre_1066_britain_l3_b3",
+          "loc": "L3.B3",
+          "wcBefore": 91,
+          "wcAfter": 91
+        },
+        {
+          "id": "w1_05_pre_1066_britain_l4_b4",
+          "loc": "L4.B4",
+          "wcBefore": 82,
+          "wcAfter": 81
+        }
+      ],
+      "targetedCraftErrors": [],
+      "readSummary": "📖 READABILITY AUDIT: pre_1066_britain [KS3] — Avg 13.4 w/s | Avg 86 w/blk (cap 105w) | FK 12.3 (cap 14) | ProseFK 11.9 (cap 13.5) | 3+syl 8.4% (cap 13%) | ✅ 0 readability violations in pre_1066_britain!",
+      "ansSummary": "▶ [pre_1066_britain] (Year 7) — 25 stages | ✅ PASS | 📊 SUMMARY: 1 unit(s) | 25 stages | 0 error(s) | 0 warning(s)"
+    },
+    {
+      "unitId": "early_modern_empires",
+      "ok": true,
+      "readOk": true,
+      "items": [
+        {
+          "id": "w1_06_early_modern_empires_l6_b2",
+          "loc": "L6.B2",
+          "wcBefore": 100,
+          "wcAfter": 102
+        },
+        {
+          "id": "w2_08_early_modern_empires_l1_b1",
+          "loc": "L1.B1",
+          "wcBefore": 92,
+          "wcAfter": 95
+        },
+        {
+          "id": "w2_09_early_modern_empires_l3_b1",
+          "loc": "L3.B1",
+          "wcBefore": 101,
+          "wcAfter": 93
+        },
+        {
+          "id": "w2_10_early_modern_empires_l5_b1",
+          "loc": "L5.B1",
+          "wcBefore": 94,
+          "wcAfter": 93
+        }
+      ],
+      "targetedCraftErrors": [],
+      "readSummary": "📖 READABILITY AUDIT: early_modern_empires [KS3] — Avg 14.3 w/s | Avg 91 w/blk (cap 105w) | FK 12.2 (cap 14) | ProseFK 11.5 (cap 13.5) | 3+syl 8.4% (cap 13%) | ✅ 0 readability violations in early_modern_empires!",
+      "ansSummary": "▶ [early_modern_empires] (Year 8) — 30 stages | ✅ PASS | 📊 SUMMARY: 1 unit(s) | 30 stages | 0 error(s) | 0 warning(s)"
+    },
+    {
+      "unitId": "aqa_cold_war",
+      "ok": true,
+      "readOk": true,
+      "items": [
+        {
+          "id": "w1_07_aqa_cold_war_l2_b4",
+          "loc": "L2.B4",
+          "wcBefore": 97,
+          "wcAfter": 103
+        }
+      ],
+      "targetedCraftErrors": [],
+      "readSummary": "📖 READABILITY AUDIT: aqa_cold_war [GCSE] — Avg 17.4 w/s | Avg 105 w/blk (cap 115w) | FK 16.7 (cap 17.5) | ProseFK 15.8 (cap 16.8) | 3+syl 18.5% (cap 15%) | ✅ 0 readability violations in aqa_cold_war!",
+      "ansSummary": "▶ [aqa_cold_war] (GCSE (Y10–11)) — 60 stages | ✅ PASS | 📊 SUMMARY: 1 unit(s) | 60 stages | 0 error(s) | 0 warning(s)"
+    },
+    {
+      "unitId": "igcse_edexcel_cold_war",
+      "ok": true,
+      "readOk": true,
+      "items": [
+        {
+          "id": "w1_08_igcse_edexcel_cold_war_l3_b4",
+          "loc": "L3.B4",
+          "wcBefore": 97,
+          "wcAfter": 103
+        }
+      ],
+      "targetedCraftErrors": [],
+      "readSummary": "📖 READABILITY AUDIT: igcse_edexcel_cold_war [GCSE] — Avg 17.4 w/s | Avg 98 w/blk (cap 115w) | FK 16.4 (cap 17.5) | ProseFK 15.4 (cap 16.8) | 3+syl 17.6% (cap 15%) |   ⚠️ L11: 437w ( 87w/b) | avg 16.8 w/s | FK 17.9 | ProseFK 17.1 | 3+syl 21.3% | KT 5.1: The Thaw & Pressures Behind Détente  |   ⚠️ L12: 441w ( 88w/b) | avg 18.4 w/s | FK 18.1 | ProseFK 17.2 | 3+syl   24% | KT 5.2: Ostpolitik, China & SALT 1 (1969–72) | ✅ 0 readability violations in igcse_edexcel_cold_war!",
+      "ansSummary": "▶ [igcse_edexcel_cold_war] (GCSE (Y10–11)) — 60 stages | ✅ PASS | 📊 SUMMARY: 1 unit(s) | 60 stages | 0 error(s) | 0 warning(s)"
+    },
+    {
+      "unitId": "aqa_norman_england",
+      "ok": true,
+      "readOk": true,
+      "items": [
+        {
+          "id": "w1_09_aqa_norman_england_l7_b5",
+          "loc": "L7.B5",
+          "wcBefore": 103,
+          "wcAfter": 109
+        }
+      ],
+      "targetedCraftErrors": [],
+      "readSummary": "📖 READABILITY AUDIT: aqa_norman_england [GCSE] — Avg 17.2 w/s | Avg 107 w/blk (cap 115w) | FK 15.8 (cap 17.5) | ProseFK 15.3 (cap 16.8) | 3+syl 13.1% (cap 15%) | ✅ 0 readability violations in aqa_norman_england!",
+      "ansSummary": "▶ [aqa_norman_england] (GCSE (Y10–11)) — 65 stages | ✅ PASS | 📊 SUMMARY: 1 unit(s) | 65 stages | 0 error(s) | 0 warning(s)"
+    },
+    {
+      "unitId": "spain_new_world",
+      "ok": true,
+      "readOk": true,
+      "items": [
+        {
+          "id": "w1_10_spain_new_world_l10_b1",
+          "loc": "L10.B1",
+          "wcBefore": 94,
+          "wcAfter": 95
+        }
+      ],
+      "targetedCraftErrors": [],
+      "readSummary": "📖 READABILITY AUDIT: spain_new_world [GCSE] — Avg 14.5 w/s | Avg 101 w/blk (cap 115w) | FK 13.9 (cap 17.5) | ProseFK 13 (cap 16.8) | 3+syl 13.7% (cap 15%) | ✅ 0 readability violations in spain_new_world!",
+      "ansSummary": "▶ [spain_new_world] (GCSE (Y10–11)) — 70 stages | ✅ PASS | 📊 SUMMARY: 1 unit(s) | 70 stages | 0 error(s) | 0 warning(s)"
+    },
+    {
+      "unitId": "ks1_great_fire_of_london",
+      "ok": true,
+      "readOk": true,
+      "items": [
+        {
+          "id": "w1_11_ks1_great_fire_l2_b3",
+          "loc": "L2.B3",
+          "wcBefore": 37,
+          "wcAfter": 38
+        },
+        {
+          "id": "w1_12_ks1_great_fire_l6_b4",
+          "loc": "L6.B4",
+          "wcBefore": 41,
+          "wcAfter": 41
+        }
+      ],
+      "targetedCraftErrors": [],
+      "readSummary": "📖 READABILITY AUDIT: ks1_great_fire_of_london [KS1_Y2] — Avg 8.8 w/s | Avg 39 w/blk (cap 75w) | FK 8.1 (cap 9.2) | ProseFK 7.9 (cap 8.8) | 3+syl 5.1% (cap 10%) |   ⚠️ L 1: 172w ( 43w/b) | avg 10.8 w/s | FK  8.9 | ProseFK  8.9 | 3+syl  2.9% | Lesson 1: London Long Ago (1666) | ✅ 0 readability violations in ks1_great_fire_of_london!",
+      "ansSummary": "SKIP (KS1 unit)"
+    },
+    {
+      "unitId": "ks2_stone_to_iron_age",
+      "ok": true,
+      "readOk": true,
+      "items": [
+        {
+          "id": "w1_13_ks2_stone_to_iron_age_l3_b3",
+          "loc": "L3.B3",
+          "wcBefore": 78,
+          "wcAfter": 77
+        }
+      ],
+      "targetedCraftErrors": [],
+      "readSummary": "📖 READABILITY AUDIT: ks2_stone_to_iron_age [KS2_LOWER] — Avg 12.9 w/s | Avg 77 w/blk (cap 85w) | FK 11.5 (cap 12) | ProseFK 11.2 (cap 11.5) | 3+syl 7.7% (cap 10.5%) |   ⚠️ L 3: 223w ( 74w/b) | avg 13.1 w/s | FK 12.3 | ProseFK 11.7 | 3+syl 10.8% | Enquiry 3: Secrets of Stonehenge (c. 3000–22 | ✅ 0 readability violations in ks2_stone_to_iron_age!",
+      "ansSummary": "▶ [ks2_stone_to_iron_age] (KS2 (Y3–4)) — 18 stages | ✅ PASS | 📊 SUMMARY: 1 unit(s) | 18 stages | 0 error(s) | 0 warning(s)"
+    },
+    {
+      "unitId": "age_of_revolutions",
+      "ok": true,
+      "readOk": true,
+      "items": [
+        {
+          "id": "w2_01_age_of_revolutions_l1_b1",
+          "loc": "L1.B1",
+          "wcBefore": 91,
+          "wcAfter": 90
+        },
+        {
+          "id": "w2_02_age_of_revolutions_l5_b1",
+          "loc": "L5.B1",
+          "wcBefore": 75,
+          "wcAfter": 76
+        }
+      ],
+      "targetedCraftErrors": [],
+      "readSummary": "📖 READABILITY AUDIT: age_of_revolutions [KS3] — Avg 15 w/s | Avg 81 w/blk (cap 105w) | FK 13 (cap 14) | ProseFK 12.5 (cap 13.5) | 3+syl 10.7% (cap 13%) | ✅ 0 readability violations in age_of_revolutions!",
+      "ansSummary": "▶ [age_of_revolutions] (Year 8/9) — 35 stages | ✅ PASS | 📊 SUMMARY: 1 unit(s) | 35 stages | 0 error(s) | 0 warning(s)"
+    },
+    {
+      "unitId": "ks3_migration_britain",
+      "ok": true,
+      "readOk": true,
+      "items": [
+        {
+          "id": "w2_03_ks3_migration_britain_l1_b1",
+          "loc": "L1.B1",
+          "wcBefore": 81,
+          "wcAfter": 82
+        },
+        {
+          "id": "w2_04_ks3_migration_britain_l3_b4",
+          "loc": "L3.B4",
+          "wcBefore": 80,
+          "wcAfter": 76
+        }
+      ],
+      "targetedCraftErrors": [],
+      "readSummary": "📖 READABILITY AUDIT: ks3_migration_britain [KS3] — Avg 14.8 w/s | Avg 79 w/blk (cap 105w) | FK 13.4 (cap 14) | ProseFK 12.9 (cap 13.5) | 3+syl 10.1% (cap 13%) |   ⚠️ L 6: 393w ( 79w/b) | avg 15.7 w/s | FK 14.4 | ProseFK 13.8 | 3+syl 13.5% | Enquiry 6: Welcome and Hostility — The Big D | ✅ 0 readability violations in ks3_migration_britain!",
+      "ansSummary": "▶ [ks3_migration_britain] (Year 7) — 30 stages | ✅ PASS | 📊 SUMMARY: 1 unit(s) | 30 stages | 0 error(s) | 0 warning(s)"
+    },
+    {
+      "unitId": "first_british_empire",
+      "ok": true,
+      "readOk": true,
+      "items": [
+        {
+          "id": "w2_05_first_british_empire_l3_b4",
+          "loc": "L3.B4",
+          "wcBefore": 92,
+          "wcAfter": 98
+        }
+      ],
+      "targetedCraftErrors": [],
+      "readSummary": "📖 READABILITY AUDIT: first_british_empire [KS3] — Avg 15.1 w/s | Avg 92 w/blk (cap 105w) | FK 13.7 (cap 14) | ProseFK 13 (cap 13.5) | 3+syl 11.5% (cap 13%) | ✅ 0 readability violations in first_british_empire!",
+      "ansSummary": "▶ [first_british_empire] (Year 8) — 35 stages | ✅ PASS | 📊 SUMMARY: 1 unit(s) | 35 stages | 0 error(s) | 0 warning(s)"
+    },
+    {
+      "unitId": "water_and_sanitation",
+      "ok": true,
+      "readOk": true,
+      "items": [
+        {
+          "id": "w2_06_water_and_sanitation_l1_b4",
+          "loc": "L1.B4",
+          "wcBefore": 86,
+          "wcAfter": 91
+        },
+        {
+          "id": "w2_07_water_and_sanitation_l2_b1",
+          "loc": "L2.B1",
+          "wcBefore": 78,
+          "wcAfter": 75
+        }
+      ],
+      "targetedCraftErrors": [],
+      "readSummary": "📖 READABILITY AUDIT: water_and_sanitation [KS3] — Avg 14.4 w/s | Avg 80 w/blk (cap 105w) | FK 12.6 (cap 14) | ProseFK 12.3 (cap 13.5) | 3+syl 8.6% (cap 13%) | ✅ 0 readability violations in water_and_sanitation!",
+      "ansSummary": "▶ [water_and_sanitation] (Year 7) — 30 stages | ✅ PASS | 📊 SUMMARY: 1 unit(s) | 30 stages | 0 error(s) | 0 warning(s)"
+    },
+    {
+      "unitId": "russia_china_revolutions",
+      "ok": true,
+      "readOk": true,
+      "items": [
+        {
+          "id": "w2_11_russia_china_revolutions_l1_b1",
+          "loc": "L1.B1",
+          "wcBefore": 90,
+          "wcAfter": 91
+        },
+        {
+          "id": "w2_12_russia_china_revolutions_l4_b4",
+          "loc": "L4.B4",
+          "wcBefore": 90,
+          "wcAfter": 95
+        }
+      ],
+      "targetedCraftErrors": [],
+      "readSummary": "📖 READABILITY AUDIT: russia_china_revolutions [KS3] — Avg 14.3 w/s | Avg 89 w/blk (cap 105w) | FK 12.6 (cap 14) | ProseFK 12.2 (cap 13.5) | 3+syl 9.3% (cap 13%) | ✅ 0 readability violations in russia_china_revolutions!",
+      "ansSummary": "▶ [russia_china_revolutions] (Year 9) — 30 stages | ✅ PASS | 📊 SUMMARY: 1 unit(s) | 30 stages | 0 error(s) | 0 warning(s)"
+    },
+    {
+      "unitId": "medieval_world_connected",
+      "ok": true,
+      "readOk": true,
+      "items": [
+        {
+          "id": "w2_13_medieval_world_connected_l5_b3",
+          "loc": "L5.B3",
+          "wcBefore": 74,
+          "wcAfter": 82
+        }
+      ],
+      "targetedCraftErrors": [],
+      "readSummary": "📖 READABILITY AUDIT: medieval_world_connected [KS3] — Avg 13.4 w/s | Avg 76 w/blk (cap 105w) | FK 12.8 (cap 14) | ProseFK 12.1 (cap 13.5) | 3+syl 10.4% (cap 13%) | ✅ 0 readability violations in medieval_world_connected!",
+      "ansSummary": "▶ [medieval_world_connected] (Year 7/8) — 30 stages | ✅ PASS | 📊 SUMMARY: 1 unit(s) | 30 stages | 0 error(s) | 0 warning(s)"
+    },
+    {
+      "unitId": "second_british_empire",
+      "ok": true,
+      "readOk": true,
+      "items": [
+        {
+          "id": "w2_14_second_british_empire_l1_b5",
+          "loc": "L1.B5",
+          "wcBefore": 99,
+          "wcAfter": 97
+        }
+      ],
+      "targetedCraftErrors": [],
+      "readSummary": "📖 READABILITY AUDIT: second_british_empire [KS3] — Avg 14.4 w/s | Avg 89 w/blk (cap 105w) | FK 13.2 (cap 14) | ProseFK 12.5 (cap 13.5) | 3+syl 10.5% (cap 13%) | ✅ 0 readability violations in second_british_empire!",
+      "ansSummary": "▶ [second_british_empire] (Year 8) — 30 stages | ✅ PASS | 📊 SUMMARY: 1 unit(s) | 30 stages | 0 error(s) | 0 warning(s)"
+    }
+  ],
+  "deltaTtsClips": [
+    "the_shoah L7.B1",
+    "great_war L6.B1",
+    "medieval_lives_and_wars L5.B1",
+    "medieval_lives_and_wars L5.B2",
+    "pre_1066_britain L3.B3",
+    "pre_1066_britain L4.B4",
+    "early_modern_empires L6.B2",
+    "aqa_cold_war L2.B4",
+    "igcse_edexcel_cold_war L3.B4",
+    "aqa_norman_england L7.B5",
+    "spain_new_world L10.B1",
+    "ks1_great_fire_of_london L2.B3",
+    "ks1_great_fire_of_london L6.B4",
+    "ks2_stone_to_iron_age L3.B3",
+    "age_of_revolutions L1.B1",
+    "age_of_revolutions L5.B1",
+    "ks3_migration_britain L1.B1",
+    "ks3_migration_britain L3.B4",
+    "first_british_empire L3.B4",
+    "water_and_sanitation L1.B4",
+    "water_and_sanitation L2.B1",
+    "early_modern_empires L1.B1",
+    "early_modern_empires L3.B1",
+    "early_modern_empires L5.B1",
+    "russia_china_revolutions L1.B1",
+    "russia_china_revolutions L4.B4",
+    "medieval_world_connected L5.B3",
+    "second_british_empire L1.B5"
+  ]
+}

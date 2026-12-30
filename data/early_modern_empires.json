@@ -145,8 +145,8 @@
           "act": 1,
           "title": "Cannon Smoke Over Constantinople (1453)",
           "theme_heading": "Cannon Smoke Over Constantinople (1453)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Walls shook for fifty-three days straight. In spring <strong>1453</strong>, teams of oxen hauled giant cast-bronze cannons to the stone gates of <strong>Constantinople</strong>. Young <strong>Sultan Mehmed II</strong> also dragged wooden warships overland on greased logs to slip past the harbour chain.</p><p class=\"prose-p\">By <strong>29 May 1453</strong>, Ottoman troops broke through the breach and ended the Byzantine Empire. Mehmed made the city, known in Turkish speech as <strong>Istanbul</strong>, his imperial seat and turned Hagia Sophia into a mosque. Holding this narrow strait gave sultans the trade bridge linking Europe and Asia.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Walls shook for fifty-three days straight. In spring <strong>1453</strong>, teams of oxen hauled giant cast-bronze cannons to the stone gates of <strong>Constantinople</strong>. Young <strong>Sultan Mehmed II</strong> also dragged wooden warships overland on greased logs to slip past the harbour chain.</p><p class=\"prose-p\">By <strong>29 May 1453</strong>, Ottoman troops broke through the breach and ended the Byzantine Empire. Mehmed made the city, known in Turkish speech as <strong>Istanbul</strong>, his imperial seat and turned Hagia Sophia into a mosque. Holding this narrow strait gave sultans the trade bridge linking Europe and Asia.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In spring <strong>1453</strong>, Ottoman oxen hauled giant cast-bronze cannons to the stone gates of <strong>Constantinople</strong>. For fifty-three days, heavy iron shots battered the city walls. Young <strong>Sultan Mehmed II</strong> also dragged wooden warships overland on greased logs to slip past the harbour chain.</p><p class=\"prose-p\">By <strong>29 May 1453</strong>, Ottoman troops broke through the breach and ended the Byzantine Empire. Mehmed made the city, known in Turkish speech as <strong>Istanbul</strong>, his imperial seat and turned Hagia Sophia into a mosque. Holding this narrow strait gave sultans the trade bridge linking Europe and Asia.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In spring <strong>1453</strong>, Ottoman oxen hauled giant cast-bronze cannons to the stone gates of <strong>Constantinople</strong>. For fifty-three days, heavy iron shots battered the city walls. Young <strong>Sultan Mehmed II</strong> also dragged wooden warships overland on greased logs to slip past the harbour chain.</p><p class=\"prose-p\">By <strong>29 May 1453</strong>, Ottoman troops broke through the breach and ended the Byzantine Empire. Mehmed made the city, known in Turkish speech as <strong>Istanbul</strong>, his imperial seat and turned Hagia Sophia into a mosque. Holding this narrow strait gave sultans the trade bridge linking Europe and Asia.</p>",
           "isReversed": false
         },
         {
@@ -289,7 +289,7 @@
               }
             ],
             "discussion_prompt": "Which factor mattered most for keeping the Ottoman Empire stable over centuries—gunpowder armies, written Kanun law, or the millet system?",
-            "prose_hash": "ad4d196f0a2b"
+            "prose_hash": "facc419d5c9c"
           },
           "plate_tabs": [
             {
@@ -474,7 +474,7 @@
           "questionHeading": "How did Mehmed II capture Constantinople and why did it matter?",
           "step": 1,
           "heading": "How did Mehmed II capture Constantinople and why did it matter?",
-          "prose_hash": "8f2e43865b"
+          "prose_hash": "b872c1f73f"
         },
         {
           "stage": 2,
@@ -525,7 +525,7 @@
             "link": "Bronze cannons and dragged warships won Istanbul in May 1453.",
             "question": "How did Mehmed II capture Constantinople and why did it matter?",
             "step": 1,
-            "prose_hash": "8f2e43865b"
+            "prose_hash": "b872c1f73f"
           },
           {
             "stage": 2,
@@ -2269,8 +2269,8 @@
           "act": 1,
           "title": "Zheng He’s Giant Treasure Fleets (1405–1433)",
           "theme_heading": "Zheng He’s Giant Treasure Fleets (1405–1433)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Sails of ribbed red silk filled the sea. From 1405 to 1433, the Ming Yongle Emperor sent Muslim admiral <strong>Zheng He</strong> on seven great sea voyages from <strong>Nanjing</strong>. Over two hundred wooden ships took sailors, doctors, and guides to Melaka, Calicut, Aden, and <strong>Malindi</strong> in East Africa.</p><p class=\"prose-p\">Unlike later Western fleets, Zheng He did not seek lands to rule. He traded Chinese silk and bowls for pepper, tusks, and royal ties. In 1414 and 1415, gifts from Bengal and Malindi in East Africa brought live giraffes to China. Ming court artists painted one as a lucky sign of wise rule.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Sails of ribbed red silk filled the sea. From 1405 to 1433, the Ming Yongle Emperor sent Muslim admiral <strong>Zheng He</strong> on seven great sea voyages from <strong>Nanjing</strong>. Over two hundred wooden ships took sailors, doctors, and guides to Melaka, Calicut, Aden, and <strong>Malindi</strong> in East Africa.</p><p class=\"prose-p\">Unlike later Western fleets, Zheng He did not seek lands to rule. He traded Chinese silk and bowls for pepper, tusks, and royal ties. In 1414 and 1415, gifts from Bengal and Malindi in East Africa brought live giraffes to China. Ming court artists painted one as a lucky sign of wise rule.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Between 1405 and 1433, China’s Ming Yongle Emperor sent Muslim admiral <strong>Zheng He</strong> on seven great sea voyages from <strong>Nanjing</strong>. Over two hundred wooden ships carried sailors, doctors, and guides to Melaka, Calicut, Aden, and <strong>Malindi</strong> in East Africa.</p><p class=\"prose-p\">Unlike later Western fleets, Zheng He did not seek lands to rule. He traded Chinese silk and bowls for pepper, tusks, and royal ties. In 1414 and 1415, gifts from Bengal and Malindi in East Africa brought live giraffes to China. Ming court artists painted one as a lucky sign of wise rule.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Between 1405 and 1433, China’s Ming Yongle Emperor sent Muslim admiral <strong>Zheng He</strong> on seven great sea voyages from <strong>Nanjing</strong>. Over two hundred wooden ships carried sailors, doctors, and guides to Melaka, Calicut, Aden, and <strong>Malindi</strong> in East Africa.</p><p class=\"prose-p\">Unlike later Western fleets, Zheng He did not seek lands to rule. He traded Chinese silk and bowls for pepper, tusks, and royal ties. In 1414 and 1415, gifts from Bengal and Malindi in East Africa brought live giraffes to China. Ming court artists painted one as a lucky sign of wise rule.</p>",
           "isReversed": false,
           "image": "/images/early_modern_empires/eme_l3_zheng_he_giraffe.jpg",
           "image_alt": "Ming dynasty silk scroll painting of a giraffe presented via Bengal from East Africa led by an attendant, topped with red seals and Chinese calligraphy",
@@ -2414,7 +2414,7 @@
             ],
             "continuity_anchor": "Chinese workshops still anchored global silver demand even after state ocean fleets ended.",
             "discussion_prompt": "Was stopping Zheng He’s voyages in 1433 a mistake, or a sensible choice for an empire facing northern threats?",
-            "prose_hash": "ded784073f06"
+            "prose_hash": "0bec935096c4"
           },
           "image": "/images/early_modern_empires/museum/eme_mus_ming_porcelain_vase.jpg",
           "image_alt": "Tall cylindrical Ming blue-and-white porcelain vase painted with cobalt mountains and a scholar riding horseback under a silk canopy parasol",
@@ -2586,7 +2586,7 @@
           "questionHeading": "What made Zheng He’s 1405–1433 voyages to Calicut and Africa remarkable?",
           "step": 1,
           "heading": "What made Zheng He’s 1405–1433 voyages to Calicut and Africa remarkable?",
-          "prose_hash": "fbedc5a6e6"
+          "prose_hash": "b379874b40"
         },
         {
           "stage": 2,
@@ -2637,7 +2637,7 @@
             "link": "Seven Ming voyages linked Nanjing to India and East Africa (1405–33).",
             "question": "What made Zheng He’s 1405–1433 voyages to Calicut and Africa remarkable?",
             "step": 1,
-            "prose_hash": "fbedc5a6e6"
+            "prose_hash": "b379874b40"
           },
           {
             "stage": 2,
@@ -4401,8 +4401,8 @@
           "act": 1,
           "title": "Tenochtitlán and Tawantinsuyu Before Conquest (1492–1519)",
           "theme_heading": "Tenochtitlán and Tawantinsuyu Before Conquest (1492–1519)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> White stone temples rose straight out of blue lake water. When Spanish outsiders reached Mexico in 1519, the Mexica capital <strong>Tenochtitlán</strong> held over two hundred thousand people, far more than London. Stone pipes brought clean water to neat streets, while floating <strong>chinampas</strong> gardens grew corn all year.</p><p class=\"prose-p\">Far south across the Andes stretched <strong>Tawantinsuyu</strong>, the Quechua name for the Inca Empire ruled from <strong>Cusco (Qosqo)</strong>. With no horses or wheels, Inca builders fitted huge quake-proof stones at Sacsayhuamán so tightly no knife blade slipped between them. Paved roads linked ten million people.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> White stone temples rose straight out of blue lake water. When Spanish outsiders reached Mexico in 1519, the Mexica capital <strong>Tenochtitlán</strong> held over two hundred thousand people, far more than London. Stone pipes brought clean water to neat streets, while floating <strong>chinampas</strong> gardens grew corn all year.</p><p class=\"prose-p\">Far south across the Andes stretched <strong>Tawantinsuyu</strong>, the Quechua name for the Inca Empire ruled from <strong>Cusco (Qosqo)</strong>. With no horses or wheels, Inca builders fitted huge quake-proof stones at Sacsayhuamán so tightly no knife blade slipped between them. Paved roads linked ten million people.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> When Spanish outsiders reached Mexico in 1519, the Mexica island capital of <strong>Tenochtitlán</strong> rose across Lake Texcoco. Its stone causeways held over two hundred thousand people, far more than London. Stone pipes brought clean water to neat streets, while floating <strong>chinampas</strong> gardens grew corn all year.</p><p class=\"prose-p\">Far south across the Andes stretched <strong>Tawantinsuyu</strong>, the Quechua name for the Inca Empire ruled from <strong>Cusco (Qosqo)</strong>. With no horses or wheels, Inca builders fitted huge quake-proof stones at Sacsayhuamán so tightly no knife blade slipped between them. Paved roads linked ten million people.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> When Spanish outsiders reached Mexico in 1519, the Mexica island capital of <strong>Tenochtitlán</strong> rose across Lake Texcoco. Its stone causeways held over two hundred thousand people, far more than London. Stone pipes brought clean water to neat streets, while floating <strong>chinampas</strong> gardens grew corn all year.</p><p class=\"prose-p\">Far south across the Andes stretched <strong>Tawantinsuyu</strong>, the Quechua name for the Inca Empire ruled from <strong>Cusco (Qosqo)</strong>. With no horses or wheels, Inca builders fitted huge quake-proof stones at Sacsayhuamán so tightly no knife blade slipped between them. Paved roads linked ten million people.</p>",
           "isReversed": false,
           "image": "/images/early_modern_empires/eme_l5_florentine_codex_metal.png",
           "image_alt": "Sixteenth-century Nahua illustration from the Florentine Codex showing a skilled Mexica metalworker measuring gold on a stone block",
@@ -4563,7 +4563,7 @@
               }
             ],
             "discussion_prompt": "Why is combining Indigenous visual codices with Spanish letters essential before deciding why Aztec and Inca empires fell?",
-            "prose_hash": "88d301c59c9e"
+            "prose_hash": "0731c11d5279"
           }
         }
       ],
@@ -4734,7 +4734,7 @@
           "questionHeading": "What proved the skill of Mexica and Inca builders before 1519?",
           "step": 1,
           "heading": "What proved the skill of Mexica and Inca builders before 1519?",
-          "prose_hash": "6a34342f6d"
+          "prose_hash": "bb11237e74"
         },
         {
           "stage": 2,
@@ -4785,7 +4785,7 @@
             "link": "Chinampas gardens, stone highways, and tight masonry dazzled outsiders.",
             "question": "What proved the skill of Mexica and Inca builders before 1519?",
             "step": 1,
-            "prose_hash": "6a34342f6d"
+            "prose_hash": "bb11237e74"
           },
           {
             "stage": 2,
@@ -5565,8 +5565,8 @@
           "act": 2,
           "title": "One Silver Coin Around the World (1571–1700)",
           "theme_heading": "One Silver Coin Around the World (1571–1700)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Follow one stamped Spanish <strong>piece of eight</strong> to see who held true trade pull in 1700. Dug from rock at <strong>Potosí</strong>, the coin crossed the sea on a <strong>Manila galleon</strong>. Other coins crossed the Atlantic to Seville, London, and Dutch ports, yet silver rarely stayed in Europe long.</p><p class=\"prose-p\">Western traders had to ship full chests of silver straight to Surat, Dhaka, and Guangzhou. Asian buyers wanted almost no wool or iron from Europe. In return, Asian ports sent out fine muslin, green tea, silk, and Jingdezhen bowls. Europe sailed wide oceans, yet Asia ran the world’s top workshops.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Follow one stamped Spanish <strong>piece of eight</strong> to see who held true trade pull in 1700. Dug from rock at <strong>Potosí</strong>, the coin crossed the sea on a <strong>Manila galleon</strong>. Other coins crossed the Atlantic to Seville, London, and Dutch ports, yet silver rarely stayed in Europe long.</p><p class=\"prose-p\">Western traders had to ship full chests of silver straight to Surat, Dhaka, and Guangzhou. Asian buyers wanted almost no wool or iron from Europe. In return, Asian ports sent out fine muslin, green tea, silk, and Jingdezhen bowls. Europe sailed wide oceans, yet Asia ran the world’s top workshops.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> In 1700, the journey of a stamped Spanish <strong>piece of eight</strong> showed who truly held global trade pull. Dug from rock at <strong>Potosí</strong>, the coin crossed the Pacific on a <strong>Manila galleon</strong>. Other coins crossed the Atlantic to Seville, London, and Dutch ports, yet silver rarely stayed in Europe long.</p><p class=\"prose-p\">Western traders had to ship full chests of silver straight to Surat, Dhaka, and Guangzhou. Asian buyers wanted almost no wool or iron from Europe. In return, Asian ports sent out fine muslin, green tea, silk, and Jingdezhen bowls. Europe sailed wide oceans, yet Asia ran the world’s top workshops.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> In 1700, the journey of a stamped Spanish <strong>piece of eight</strong> showed who truly held global trade pull. Dug from rock at <strong>Potosí</strong>, the coin crossed the Pacific on a <strong>Manila galleon</strong>. Other coins crossed the Atlantic to Seville, London, and Dutch ports, yet silver rarely stayed in Europe long.</p><p class=\"prose-p\">Western traders had to ship full chests of silver straight to Surat, Dhaka, and Guangzhou. Asian buyers wanted almost no wool or iron from Europe. In return, Asian ports sent out fine muslin, green tea, silk, and Jingdezhen bowls. Europe sailed wide oceans, yet Asia ran the world’s top workshops.</p>",
           "isReversed": true,
           "image": "/images/early_modern_empires/museum/eme_mus_witte_leeuw_bowl.jpg",
           "image_alt": "Delicate white Chinese kraak porcelain cup painted in cobalt-blue panels with a jagged V-shaped break from the 1613 Witte Leeuw shipwreck",
@@ -5624,7 +5624,7 @@
               }
             ],
             "discussion_prompt": "Why did reading history backwards from Britain’s 1850 empire mislead older historians about the world of 1700?",
-            "prose_hash": "b3bb6f647a02",
+            "prose_hash": "4d60ee2aee43",
             "caption": "Total GDP combines services and farming (India ~24% + China ~23% = ~47% of global GDP); in manufactured goods alone, Asia exceeded 50% of world output."
           }
         }
@@ -5804,7 +5804,7 @@
           "questionHeading": "Why did Potosí silver keep flowing through Europe straight to Asia?",
           "step": 2,
           "heading": "Why did Potosí silver keep flowing through Europe straight to Asia?",
-          "prose_hash": "f6514dedfc"
+          "prose_hash": "1ef7001a33"
         },
         {
           "stage": 3,
@@ -5853,7 +5853,7 @@
             "link": "Potosí pieces of eight flowed to Surat and Guangzhou for Asian goods.",
             "question": "Why did Potosí silver keep flowing through Europe straight to Asia?",
             "step": 2,
-            "prose_hash": "f6514dedfc"
+            "prose_hash": "1ef7001a33"
           },
           {
             "stage": 3,

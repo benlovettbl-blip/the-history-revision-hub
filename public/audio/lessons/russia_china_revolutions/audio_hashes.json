@@ -3,10 +3,10 @@
   "voiceKey": "female_historian",
   "blocks": {
     "l1_tsarist_collapse_1917_b1": {
-      "hash": "be3232f939869934",
-      "bytes": 186957,
-      "words": 92,
-      "updatedAt": "2026-12-28T11:46:21.928Z"
+      "hash": "39254c0e61f4ed8a",
+      "bytes": 187533,
+      "words": 93,
+      "updatedAt": "2026-12-30T03:56:43.314Z"
     },
     "l1_tsarist_collapse_1917_b2": {
       "hash": "1b2255725bba13f7",
@@ -111,10 +111,10 @@
       "updatedAt": "2026-12-28T11:46:32.674Z"
     },
     "l4_red_china_great_leap_b4": {
-      "hash": "06c68558e5d33211",
-      "bytes": 186381,
-      "words": 90,
-      "updatedAt": "2026-12-28T11:46:33.058Z"
+      "hash": "158602d567e4cec1",
+      "bytes": 211245,
+      "words": 95,
+      "updatedAt": "2026-12-30T03:56:50.653Z"
     },
     "l4_red_china_great_leap_b5": {
       "hash": "e9125db66973d1aa",

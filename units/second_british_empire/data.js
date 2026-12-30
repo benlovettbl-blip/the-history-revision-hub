@@ -565,7 +565,7 @@ export default {
             "connective": "Institutionalised British naval supremacy into British law and triggered a massive late-Victorian naval building programme.",
             "question": "What did the 1889 Two-Power Standard require from the Royal Navy?",
             "para_ref": "[1.5]",
-            "prose_hash": "88235e12cf"
+            "prose_hash": "0dfdb784a0"
           }
         ]
       },
@@ -793,10 +793,10 @@ export default {
         },
         {
           "theme_heading": "The Two-Power Standard & Victorian Naval Deterrence (1889)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Smoke from rival shipyards soon rattled Westminster. By the late 1880s, Germany, France, and Russia were laying down modern steel battleships of their own. Anxious MPs passed the <strong>1889 Naval Defence Act</strong> to turn British sea power into law.</p>\n<p class=\"prose-p\">That law created the strict <strong>Two-Power Standard</strong>, forcing the Royal Navy to match the next two foreign fleets combined. Backed by £21.5 million, British yards built dozens of new battleships.</p>\n<p class=\"prose-p\">Portsmouth’s slipways clanged day and night so no rival alliance could starve Britain’s island empire. Yet matching two powers at once locked Europe into a fierce naval arms race.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> By the late 1880s, rival shipyards in Germany, France, and Russia were building modern steel battleships that alarmed British leaders. Anxious MPs responded by passing the <strong>1889 Naval Defence Act</strong> to turn British sea power into law.</p>\n<p class=\"prose-p\">That law created the strict <strong>Two-Power Standard</strong>, forcing the Royal Navy to match the next two foreign fleets combined. Backed by £21.5 million, British yards built dozens of new battleships.</p>\n<p class=\"prose-p\">Portsmouth’s slipways worked day and night so no rival alliance could starve Britain’s island empire. Yet matching two powers at once locked Europe into a fierce naval arms race.</p>",
           "title": "The Two-Power Standard & Victorian Naval Deterrence (1889)",
           "heading": "The Two-Power Standard & Victorian Naval Deterrence (1889)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Smoke from rival shipyards soon rattled Westminster. By the late 1880s, Germany, France, and Russia were laying down modern steel battleships of their own. Anxious MPs passed the <strong>1889 Naval Defence Act</strong> to turn British sea power into law.</p>\n<p class=\"prose-p\">That law created the strict <strong>Two-Power Standard</strong>, forcing the Royal Navy to match the next two foreign fleets combined. Backed by £21.5 million, British yards built dozens of new battleships.</p>\n<p class=\"prose-p\">Portsmouth’s slipways clanged day and night so no rival alliance could starve Britain’s island empire. Yet matching two powers at once locked Europe into a fierce naval arms race.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> By the late 1880s, rival shipyards in Germany, France, and Russia were building modern steel battleships that alarmed British leaders. Anxious MPs responded by passing the <strong>1889 Naval Defence Act</strong> to turn British sea power into law.</p>\n<p class=\"prose-p\">That law created the strict <strong>Two-Power Standard</strong>, forcing the Royal Navy to match the next two foreign fleets combined. Backed by £21.5 million, British yards built dozens of new battleships.</p>\n<p class=\"prose-p\">Portsmouth’s slipways worked day and night so no rival alliance could starve Britain’s island empire. Yet matching two powers at once locked Europe into a fierce naval arms race.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Smoke from rival shipyards soon rattled Westminster. By the late 1880s, Germany, France, and Russia were laying down modern steel battleships of their own. Anxious MPs passed the <strong>1889 Naval Defence Act</strong> to turn British sea power into law.</p>\n<p class=\"prose-p\">That law created the strict <strong>Two-Power Standard</strong>, forcing the Royal Navy to match the next two foreign fleets combined. Backed by £21.5 million, British yards built dozens of new battleships.</p>\n<p class=\"prose-p\">Portsmouth’s slipways clanged day and night so no rival alliance could starve Britain’s island empire. Yet matching two powers at once locked Europe into a fierce naval arms race.</p>",
           "image": "/images/ks3_sbe/sbe_l1_b4_royal_navy_spithead_fleet.jpg",
           "caption": "'Steam Tactics of the Reserve Squadron' — Royal Navy Armoured Warships HMS Thunderer, HMS Warspite, and HMS Galatea (Charles de Lacy, Illustrated London News, July 1897): Expanded under the £21.5 million Naval Defence Act of 1889 to uphold Britain’s Two-Power Standard.",
@@ -1574,7 +1574,7 @@ export default {
           "question": "What did the 1889 Two-Power Standard require from the Royal Navy?",
           "heading": "What did the 1889 Two-Power Standard require from the Royal Navy?",
           "focus_clue": "What did the 1889 Two-Power Standard require from the Royal Navy?",
-          "prose_hash": "88235e12cf",
+          "prose_hash": "0dfdb784a0",
           "para_ref": "[1.5]"
         }
       ],

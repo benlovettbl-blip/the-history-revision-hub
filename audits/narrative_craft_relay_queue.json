@@ -1,0 +1,401 @@
+{
+  "version": "1.0",
+  "created_at": "2026-12-30",
+  "description": "Two-wave narrative craft remediation relay queue. Wave 1 fixes hard voice/rubric/rhetorical breaches (13 blocks across 10 units); Wave 2 smooths KS3 object-first and synthetic stage-dressing openers (14 blocks across 8 units).",
+  "items": [
+    {
+      "id": "w1_01_great_war_l6_b1",
+      "wave": 1,
+      "category": "Exam-Rubric Leak",
+      "unitId": "great_war",
+      "lessonIndex": 6,
+      "blockIndex": 1,
+      "reason": "Removes 30-minute timed PEEL exam coaching ('Across thirty timed minutes, you will explain...', 'Watch the clock') from Layer 1 pure narrative prose and replaces it with pure historical synthesis of 1914 causes.",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Two fatal shots in Sarajevo during June 1914 lit forty years of European rivalry. Across thirty timed minutes, you will explain why general war broke out in August 1914. Top answers build <strong>three developed PEEL paragraphs</strong> weighing three clear causes.</p><p class=\"prose-p\">Back every opening point with sharp facts, exact dates, and clear causal links showing how each clash raised danger. Watch the clock steadily from line one. Write <strong>no separate conclusion</strong>, because this task rewards three crisp PEEL paragraphs only without repeating points at the finish.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[6.1]</span> Two fatal shots in Sarajevo during June 1914 lit forty years of European rivalry. Yet no single murder explains why one Balkan crisis grew into a world war. Between 1871 and 1914, <strong>German unification</strong>, <strong>imperial rivalry</strong>, a <strong>naval arms race</strong>, and <strong>rival alliances</strong> turned Europe into a powder keg.</p><p class=\"prose-p\">Each clash deepened fear across European capitals and left leaders less room to compromise. Old grudges, overseas empires, and giant battlefleets fed suspicion on every side. By August 1914, those linked long-term pressures turned a regional murder into continental war.</p>",
+      "coAdapt": {
+        "blockTitle": "Long-Term Pressures and the 1914 Spark",
+        "stageTitle": "Long-Term Pressures & the 1914 Spark",
+        "stageDate": "1871–1914",
+        "stageQuestion": "How did long-term rivalries and the 1914 Sarajevo spark combine to cause war?",
+        "spineTrigger": "Between 1871 and 1914, German unification, imperial rivalry, a naval arms race, and rival alliances turned Europe into a powder keg.",
+        "spineConnective": "When shots were fired in Sarajevo in June 1914, those linked long-term pressures turned a regional crisis into continental war.",
+        "vssCard1": {
+          "heading": "Long-Term Rivalries & 1914 Spark",
+          "date": "1871–1914",
+          "stat": "4 Interlocking Long-Term Pressures",
+          "html": "Between 1871 and 1914, <strong>German unification</strong>, <strong>imperial rivalry</strong>, a <strong>naval arms race</strong>, and <strong>rival alliances</strong> turned Europe into a powder keg before Sarajevo.",
+          "spoken": "How did long-term rivalries turn a single shooting in Sarajevo into a world war? <short pause> Between 1871 and 1914, German unification, imperial rivalry, a naval arms race, and rival alliances turned Europe into a powder keg.",
+          "connective": "How did long-term rivalries turn a single shooting in Sarajevo into a world war?",
+          "svgConfig": {
+            "type": "flow",
+            "kicker": "1871–1914 • POWDER KEG",
+            "steps": [
+              {
+                "label": "1871–1914 Rivalries",
+                "sub1": "Unification, empire,",
+                "sub2": "navies & alliances"
+              },
+              {
+                "label": "June 1914 Sarajevo",
+                "sub1": "Two fatal shots",
+                "sub2": "lit Europe's fuse"
+              },
+              {
+                "label": "August 1914 War",
+                "sub1": "Regional crisis became",
+                "sub2": "continental war"
+              }
+            ]
+          }
+        },
+        "replaceStageQuiz": [
+          {
+            "stage": 1,
+            "question": "Which June 1914 event lit forty years of built-up European rivalry?",
+            "q": "Which June 1914 event lit forty years of built-up European rivalry?",
+            "options": [
+              "Two fatal shots in Sarajevo",
+              "The signing of the 1871 Treaty of Frankfurt",
+              "The launch of HMS Dreadnought at Portsmouth",
+              "The 1884 Berlin Conference on Africa"
+            ],
+            "answer": "Two fatal shots in Sarajevo",
+            "a": "Two fatal shots in Sarajevo",
+            "explanation": "Two fatal shots in Sarajevo in June 1914 sparked a crisis across a Europe already primed by forty years of rivalry."
+          },
+          {
+            "stage": 1,
+            "stages": [1, 2],
+            "tier": "schema",
+            "question": "Why did one regional murder in the Balkans explode into a continental war by August 1914?",
+            "q": "Why did one regional murder in the Balkans explode into a continental war by August 1914?",
+            "options": [
+              "Long-term rivalries, empires, battlefleets, and alliances left leaders little room to compromise",
+              "European governments had signed a shared treaty agreeing to dissolve all peacetime armies",
+              "Every European king had retired in spring 1914 leaving parliaments unable to meet",
+              "Overseas colonies had cut off all telegraph lines linking London, Paris, and Berlin"
+            ],
+            "answer": "Long-term rivalries, empires, battlefleets, and alliances left leaders little room to compromise",
+            "a": "Long-term rivalries, empires, battlefleets, and alliances left leaders little room to compromise",
+            "explanation": "Forty years of German unification tensions, imperial rivalry, naval building, and rival alliances turned Europe into a powder keg."
+          },
+          {
+            "stage": 1,
+            "question": "Across which four decades did long-term rivalries steadily turn Europe into a powder keg?",
+            "q": "Across which four decades did long-term rivalries steadily turn Europe into a powder keg?",
+            "options": [
+              "1871 to 1914",
+              "1815 to 1848",
+              "1919 to 1939",
+              "1789 to 1815"
+            ],
+            "answer": "1871 to 1914",
+            "a": "1871 to 1914",
+            "explanation": "Between 1871 and 1914, unification, imperial clashes, naval building, and rival alliances raised tension across Europe."
+          },
+          {
+            "stage": 1,
+            "question": "Which four linked long-term pressures turned Europe into a powder keg before summer 1914?",
+            "q": "Which four linked long-term pressures turned Europe into a powder keg before summer 1914?",
+            "options": [
+              "German unification, imperial rivalry, a naval arms race, and rival alliances",
+              "Industrial strikes, railway gauges, gold mining, and polar exploration",
+              "Free trade treaties, Red Cross hospitals, postal unions, and Olympic games",
+              "Peasant revolts, church taxes, silver coins, and medieval guild charters"
+            ],
+            "answer": "German unification, imperial rivalry, a naval arms race, and rival alliances",
+            "a": "German unification, imperial rivalry, a naval arms race, and rival alliances",
+            "explanation": "German unification, imperial rivalry, the naval arms race, and rival alliances interlocked to make the 1914 crisis lethal."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w1_02_medieval_lives_and_wars_l5_b1",
+      "wave": 1,
+      "category": "Imperative Leak",
+      "unitId": "medieval_lives_and_wars",
+      "lessonIndex": 5,
+      "blockIndex": 1,
+      "reason": "Removes 2nd-person teacher imperative ('Forget memorising giant family trees.') from opening sentence.",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Forget memorising giant family trees. Medieval England followed one plain rule: peace depended on a strong adult king holding noble trust. When defeat in France hit in 1453, <strong>King Henry VI</strong> suffered a severe mental collapse, leaving rival armed nobles fighting over who controlled the crown.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> That struggle became the <strong>Wars of the Roses</strong>. Snowy slaughter at <strong>Towton</strong> in 1461 killed thousands, while ordinary villages feared passing armies. Years later, Edward IV’s death in 1483 left two young princes inside the Tower of London — and their uncle Richard claimed the throne.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Medieval England followed one plain political rule: peace depended on a strong adult king holding noble trust. When defeat in France hit in 1453, <strong>King Henry VI</strong> suffered a severe mental collapse, leaving rival armed nobles fighting over who controlled the crown.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> That struggle became the <strong>Wars of the Roses</strong>. Snowy slaughter at <strong>Towton</strong> in 1461 killed thousands, while ordinary villages feared passing armies. Years later, Edward IV’s death in 1483 left two young princes inside the Tower of London, and their uncle Richard claimed the throne.</p>"
+    },
+    {
+      "id": "w1_03_medieval_lives_and_wars_l5_b2",
+      "wave": 1,
+      "category": "Imperative Leak",
+      "unitId": "medieval_lives_and_wars",
+      "lessonIndex": 5,
+      "blockIndex": 2,
+      "reason": "Removes imperative 'Notice why Tudor writers loved that dark tale' in closing sentence.",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Winners write loudest after civil wars. On 22 August 1485, <strong>Henry Tudor</strong> beat <strong>Richard III</strong> at Bosworth when the Stanley family turned late in the fight. Soon Tudor writers like Thomas More shaped the <strong>Traditional View</strong> calling Richard a cruel usurper.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> More claimed Richard had “a withered arm,” hunched back, and plotted cold murders to grab power. Later plays locked that monster image into memory. Notice why Tudor writers loved that dark tale: making Richard evil made Henry VII look like England’s noble rescuer.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Winners write loudest after civil wars. On 22 August 1485, <strong>Henry Tudor</strong> beat <strong>Richard III</strong> at Bosworth when the Stanley family turned late in the fight. Soon Tudor writers like Thomas More shaped the <strong>Traditional View</strong> calling Richard a cruel usurper.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> More claimed Richard had “a withered arm,” hunched back, and plotted cold murders to grab power. Later plays locked that monster image into memory. Tudor writers had a clear motive for that dark tale: painting Richard as evil made Henry VII look like England’s noble rescuer.</p>"
+    },
+    {
+      "id": "w1_04_pre_1066_britain_l3_b3",
+      "wave": 1,
+      "category": "Imperative Leak",
+      "unitId": "pre_1066_britain",
+      "lessonIndex": 3,
+      "blockIndex": 3,
+      "reason": "Removes imperative 'Notice a strange silence in the records.' at start of Paragraph 2.",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Alfred’s daughter proved just as fierce. After her husband died, <strong>Æthelflæd</strong> ruled as Lady of the Mercians from AD 911 to 918. Working beside her brother Edward of Wessex, she repaired Roman walls at <strong>Chester</strong> and raised fortresses at Stafford and Tamworth to push back the Danelaw.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.6]</span> Notice a strange silence in the records. The main Wessex chronicle barely mentioned her victories, a clear <strong>omission</strong> protecting her brother’s fame. Only the separate <strong>Mercian Register</strong> preserved how she captured Derby, won Leicester without bloodshed, and commanded respect from Welsh and Scottish rulers.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Alfred’s daughter proved just as fierce. After her husband died, <strong>Æthelflæd</strong> ruled as Lady of the Mercians from AD 911 to 918. Working beside her brother Edward of Wessex, she repaired Roman walls at <strong>Chester</strong> and raised fortresses at Stafford and Tamworth to push back the Danelaw.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.6]</span> Yet a strange silence marked the main records. Wessex’s chief chronicle barely mentioned her victories, a clear <strong>omission</strong> protecting her brother’s fame. Only the separate <strong>Mercian Register</strong> preserved how she captured Derby, won Leicester without bloodshed, and commanded respect from Welsh and Scottish rulers.</p>"
+    },
+    {
+      "id": "w1_05_pre_1066_britain_l4_b4",
+      "wave": 1,
+      "category": "2nd-Person Imperative",
+      "unitId": "pre_1066_britain",
+      "lessonIndex": 4,
+      "blockIndex": 4,
+      "reason": "Removes 2nd-person imperative ('Ask two people... you hear...' and 'Which clues you select') while keeping Traditional vs Modern View intact.",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[4.7]</span> Ask two people about the Vikings and you hear opposite stories. Earlier Victorian writers followed the <strong>Traditional View</strong>, spotlighting frightened monks, bloody raids, and savage sea-wolves. Paintings showed wild warriors storming beaches while ordinary farmers vanished from view.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.8]</span> Modern scholars build a sharper <strong>Modern View</strong> using dug-up silver, stone crosses, Cnut’s own 1027 letter, and law codes. Looking at Emma and Cnut gifting a gold cross shows how fast Norse kings joined Christian life. Which clues you select flips the verdict.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[4.7]</span> Writers studying the Vikings have long told two opposite stories. Earlier Victorian writers followed the <strong>Traditional View</strong>, spotlighting frightened monks, bloody raids, and savage sea-wolves. Paintings showed wild warriors storming beaches while ordinary farmers vanished from view.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.8]</span> Modern scholars build a sharper <strong>Modern View</strong> using dug-up silver, stone crosses, Cnut’s own 1027 letter, and law codes. Looking at Emma and Cnut gifting a gold cross shows how fast Norse kings joined Christian life. Which clues historians select flips the verdict.</p>"
+    },
+    {
+      "id": "w1_06_early_modern_empires_l6_b2",
+      "wave": 1,
+      "category": "Imperative Leak",
+      "unitId": "early_modern_empires",
+      "lessonIndex": 6,
+      "blockIndex": 2,
+      "reason": "Removes imperative opener ('Follow one stamped Spanish piece of eight...').",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Follow one stamped Spanish <strong>piece of eight</strong> to see who held true trade pull in 1700. Dug from rock at <strong>Potosí</strong>, the coin crossed the sea on a <strong>Manila galleon</strong>. Other coins crossed the Atlantic to Seville, London, and Dutch ports, yet silver rarely stayed in Europe long.</p><p class=\"prose-p\">Western traders had to ship full chests of silver straight to Surat, Dhaka, and Guangzhou. Asian buyers wanted almost no wool or iron from Europe. In return, Asian ports sent out fine muslin, green tea, silk, and Jingdezhen bowls. Europe sailed wide oceans, yet Asia ran the world’s top workshops.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> In 1700, the journey of a stamped Spanish <strong>piece of eight</strong> showed who truly held global trade pull. Dug from rock at <strong>Potosí</strong>, the coin crossed the Pacific on a <strong>Manila galleon</strong>. Other coins crossed the Atlantic to Seville, London, and Dutch ports, yet silver rarely stayed in Europe long.</p><p class=\"prose-p\">Western traders had to ship full chests of silver straight to Surat, Dhaka, and Guangzhou. Asian buyers wanted almost no wool or iron from Europe. In return, Asian ports sent out fine muslin, green tea, silk, and Jingdezhen bowls. Europe sailed wide oceans, yet Asia ran the world’s top workshops.</p>"
+    },
+    {
+      "id": "w1_07_aqa_cold_war_l2_b4",
+      "wave": 1,
+      "category": "Imperative Leak",
+      "unitId": "aqa_cold_war",
+      "lessonIndex": 2,
+      "blockIndex": 4,
+      "reason": "Removes imperative opener ('Look at the map of Europe in 1948.').",
+      "before": "<p><span class=\"para-ref\">[4.1]</span> Look at the map of Europe in 1948. Seven countries—East Germany, Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and Albania—formed a solid Soviet buffer of satellite states along Russia’s western border. To Stalin, this belt was defensive insurance against another German invasion; to Western leaders, it looked like ruthless empire-building trampling Yalta’s free-election pledges.</p>\n<p><span class=\"para-ref\">[4.2]</span> Yet Moscow’s eastern empire was never quite as uniform as Western observers feared. Unlike Polish or Hungarian leaders flown home in Soviet planes, one Balkan communist leader had liberated his own country from Nazi occupation. He had zero intention of taking orders from the Kremlin.</p>",
+      "after": "<p><span class=\"para-ref\">[4.1]</span> By 1948, the map of Europe showed a sharp divide between East and West. Seven countries—East Germany, Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and Albania—formed a solid Soviet buffer of satellite states along Russia’s western border. To Stalin, this belt was defensive insurance against another German invasion; to Western leaders, it looked like ruthless empire-building trampling Yalta’s free-election pledges.</p>\n<p><span class=\"para-ref\">[4.2]</span> Yet Moscow’s eastern empire was never quite as uniform as Western observers feared. Unlike Polish or Hungarian leaders flown home in Soviet planes, one Balkan communist leader had liberated his own country from Nazi occupation. He had zero intention of taking orders from the Kremlin.</p>"
+    },
+    {
+      "id": "w1_08_igcse_edexcel_cold_war_l3_b4",
+      "wave": 1,
+      "category": "Imperative Leak",
+      "unitId": "igcse_edexcel_cold_war",
+      "lessonIndex": 3,
+      "blockIndex": 4,
+      "reason": "Removes imperative opener ('Look at the map of Europe in 1948.') in mirrored IGCSE block.",
+      "before": "<p><span class=\"para-ref\">[4.1]</span> Look at the map of Europe in 1948. Seven countries—East Germany, Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and Albania—formed a solid Soviet buffer of satellite states along Russia’s western border. To Stalin, this belt was defensive insurance against another German invasion; to Western leaders, it looked like ruthless empire-building trampling Yalta’s free-election pledges.</p>\n<p><span class=\"para-ref\">[4.2]</span> Yet Moscow’s eastern empire was never quite as uniform as Western observers feared. Unlike Polish or Hungarian leaders flown home in Soviet planes, one Balkan communist leader had liberated his own country from Nazi occupation. He had zero intention of taking orders from the Kremlin.</p>",
+      "after": "<p><span class=\"para-ref\">[4.1]</span> By 1948, the map of Europe showed a sharp divide between East and West. Seven countries—East Germany, Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and Albania—formed a solid Soviet buffer of satellite states along Russia’s western border. To Stalin, this belt was defensive insurance against another German invasion; to Western leaders, it looked like ruthless empire-building trampling Yalta’s free-election pledges.</p>\n<p><span class=\"para-ref\">[4.2]</span> Yet Moscow’s eastern empire was never quite as uniform as Western observers feared. Unlike Polish or Hungarian leaders flown home in Soviet planes, one Balkan communist leader had liberated his own country from Nazi occupation. He had zero intention of taking orders from the Kremlin.</p>"
+    },
+    {
+      "id": "w1_09_aqa_norman_england_l7_b5",
+      "wave": 1,
+      "category": "Imperative Leak",
+      "unitId": "aqa_norman_england",
+      "lessonIndex": 7,
+      "blockIndex": 5,
+      "reason": "Removes 'Imagine an Anglo-Saxon ploughman falling asleep in 1066 and waking in 1095...' thought-experiment imperative.",
+      "before": "<p><span class=\"para-ref\">[5.1]</span> Looking across <strong>rural England</strong> to c1100, historians balance steady <strong>continuity and change</strong> carefully. Imagine an Anglo-Saxon ploughman falling asleep in 1066 and waking in 1095 inside a peaceful Hampshire or Cambridgeshire hamlet. He would still recognise open strips, ox teams, barley bread, vegetable pottage, smoky wattle-and-daub cottages, and familiar English speech.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet waking up would bring bitter shocks too. Above the manor stood a French-speaking bailiff or stone tower demanding extra labour, mill tolls, and steeper rents. Outside lay royal Forest bounds guarded by harsh penalties, while Yorkshire valleys still carried the scar of 1069 devastation. Tools stayed English, yet freedom had shrunk.</p>",
+      "after": "<p><span class=\"para-ref\">[5.1]</span> Looking across <strong>rural England</strong> to c1100, historians balance steady <strong>continuity and change</strong> carefully. An Anglo-Saxon ploughman living from 1066 to 1095 inside a peaceful Hampshire or Cambridgeshire hamlet kept much of his daily routine. He still worked open strips with ox teams, ate barley bread and vegetable pottage in a smoky wattle-and-daub cottage, and heard familiar English speech.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet Norman rule brought bitter shocks too. Above the manor stood a French-speaking bailiff or stone tower demanding extra labour, mill tolls, and steeper rents. Outside lay royal Forest bounds guarded by harsh penalties, while Yorkshire valleys still carried the scar of 1069 devastation. Tools stayed English, yet freedom had shrunk.</p>"
+    },
+    {
+      "id": "w1_10_spain_new_world_l10_b1",
+      "wave": 1,
+      "category": "Exam-Rule / Imperative Leak",
+      "unitId": "spain_new_world",
+      "lessonIndex": 10,
+      "blockIndex": 1,
+      "reason": "Removes explicit exam-coaching leak ('Remember the key exam rule:') while preserving the Cortés/Aztecs vs Pizarro/Incas contrast.",
+      "before": "<p>Remember the key exam rule: Hernán Cortés fought the Aztecs in Mexico, while Francisco Pizarro faced the Incas in Peru. Stretched across the high Andes mountains, the Inca Empire ruled roughly ten million people from its stone capital at Cuzco.</p><p>Without wheels or iron, Inca rulers built over 25,000 miles of stone roads, rope bridges, and mountain storehouses. Officials tracked taxes and harvests using quipu, knotted cords of coloured wool. Under the mit’a labour system, villages owed farm and building work straight to the emperor. Stone storehouses fed whole armies across harsh mountain peaks.</p>",
+      "after": "<p>While Hernán Cortés conquered the Aztecs in Mexico, another Spanish commander, Francisco Pizarro, marched south into Peru to confront the Incas. Stretched across the high Andes mountains, the Inca Empire ruled roughly ten million people from its stone capital at Cuzco.</p><p>Without wheels or iron, Inca rulers built over 25,000 miles of stone roads, rope bridges, and mountain storehouses. Officials tracked taxes and harvests using quipu, knotted cords of coloured wool. Under the mit’a labour system, villages owed farm and building work straight to the emperor. Stone storehouses fed whole armies across harsh mountain peaks.</p>"
+    },
+    {
+      "id": "w1_11_ks1_great_fire_l2_b3",
+      "wave": 1,
+      "category": "Rhetorical Opener",
+      "unitId": "ks1_great_fire_of_london",
+      "lessonIndex": 2,
+      "blockIndex": 3,
+      "reason": "Replaces banned rhetorical 'Why did one bakery fire spread so far?' opener with a clean KS1 declarative statement.",
+      "before": "Why did one bakery fire **spread** so far? Three things worked together. First, houses were **dry wood**. Second, narrow lanes meant roofs almost touched. Third, a strong east wind blew sparks. Flames hopped from roof to roof.",
+      "after": "Three big things worked together to make the bakery fire **spread** so far. First, houses were **dry wood**. Second, narrow lanes meant roofs almost touched. Third, a strong east wind blew sparks. Flames hopped from roof to roof."
+    },
+    {
+      "id": "w1_12_ks1_great_fire_l6_b4",
+      "wave": 1,
+      "category": "Rhetorical Opener",
+      "unitId": "ks1_great_fire_of_london",
+      "lessonIndex": 6,
+      "blockIndex": 4,
+      "reason": "Replaces banned rhetorical 'Why did one bakery spark change London?' opener with a concrete KS1 opening.",
+      "before": "Why did one bakery spark change London? Dry **timber** houses and strong winds let the fire spread fast. Slow buckets could not stop it for four days. After 1666, **brick** streets, Wren’s St Paul’s, and **The Monument** changed London for good!",
+      "after": "One tiny bakery spark changed London forever. Dry **timber** houses and strong winds let the fire spread fast. Slow buckets could not stop it for four days. After 1666, **brick** streets, Wren’s St Paul’s, and **The Monument** changed London for good!"
+    },
+    {
+      "id": "w1_13_ks2_stone_to_iron_age_l3_b3",
+      "wave": 1,
+      "category": "Rhetorical Opener",
+      "unitId": "ks2_stone_to_iron_age",
+      "lessonIndex": 3,
+      "blockIndex": 3,
+      "reason": "Replaces banned rhetorical 'Why did Neolithic people work without metal...' opener with clean KS2 narrative prose.",
+      "before": "<span class=\"para-ref\">[3.5]</span> Why did Neolithic people work without metal to raise Stonehenge and nearby Avebury? Nobody left written records, so archaeologists study buried clues and sky alignments. Outside the main circle stands a lone boulder called the **Heel Stone**.<br><br><span class=\"para-ref\">[3.6]</span> At the **Midsummer solstice**, the rising sun shines straight over the Heel Stone into Stonehenge! At the Midwinter solstice, the setting sun glows between the tallest trilithon. Aligning the stones with the sun created a giant **solar calendar** and ancestor shrine.",
+      "after": "<span class=\"para-ref\">[3.5]</span> Neolithic builders worked without metal tools to raise Stonehenge and nearby Avebury. Nobody left written records, so archaeologists study buried clues and sky alignments. Outside the main circle stands a lone boulder called the **Heel Stone**.<br><br><span class=\"para-ref\">[3.6]</span> At the **Midsummer solstice**, the rising sun shines straight over the Heel Stone into Stonehenge! At the Midwinter solstice, the setting sun glows between the tallest trilithon. Aligning the stones with the sun created a giant **solar calendar** and ancestor shrine."
+    },
+    {
+      "id": "w2_01_age_of_revolutions_l1_b1",
+      "wave": 2,
+      "category": "Cold Sensory Opener",
+      "unitId": "age_of_revolutions",
+      "lessonIndex": 1,
+      "blockIndex": 1,
+      "reason": "Replaces craft-flagged 'cold_sensory_unit_opener' ('Silk robes rustled...') with a grounded pre-1789 human contrast.",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Silk robes rustled inside gilded church halls while ragged farm families worked muddy fields just miles away. Under France’s <strong>Ancien Régime</strong>, law divided society into three rigid orders. Clergy of the <strong>First Estate</strong> and nobles of the <strong>Second Estate</strong> owned vast lands yet skipped most direct taxes.</p><p class=\"prose-p\">Everyone else belonged to the <strong>Third Estate</strong>, nearly ninety-eight in every hundred French citizens. Exhausted peasants paid church tithes, noble rents, and steep salt taxes to the crown. Meanwhile, costly wars helping American rebels left King <strong>Louis XVI</strong> sinking deeply into debt.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 1789, stark inequality separated wealthy French nobles and bishops from millions of hungry peasant families. Under France’s <strong>Ancien Régime</strong>, law divided society into three rigid orders. Clergy of the <strong>First Estate</strong> and nobles of the <strong>Second Estate</strong> owned vast lands yet skipped most direct taxes.</p><p class=\"prose-p\">Everyone else belonged to the <strong>Third Estate</strong>, nearly ninety-eight in every hundred French citizens. Exhausted peasants paid church tithes, noble rents, and steep salt taxes to the crown. Meanwhile, costly wars helping American rebels left King <strong>Louis XVI</strong> sinking deeply into debt.</p>"
+    },
+    {
+      "id": "w2_02_age_of_revolutions_l5_b1",
+      "wave": 2,
+      "category": "Object-First + Synthetic Prop",
+      "unitId": "age_of_revolutions",
+      "lessonIndex": 5,
+      "blockIndex": 1,
+      "reason": "Removes synthetic 'One thick scroll tied with ribbon carried...' stage-dressing and leads cleanly with June 1866 + MP John Stuart Mill.",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> One thick scroll tied with ribbon carried 1,499 women’s signatures into Parliament in 1866 via MP <strong>John Stuart Mill</strong>. MPs chuckled and voted his motion down, even while broadening male votes in 1867 and 1884.</p><p class=\"prose-p\">Manchester botanist <strong>Lydia Becker</strong> helped unmarried women ratepayers win town council votes in 1869 and school-board seats in 1870. Back in Westminster, however, polite speeches hit a brick wall. Opponents talked out every national women’s bill year after year.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In June 1866, MP <strong>John Stuart Mill</strong> presented Parliament with Britain’s first mass women’s suffrage petition, signed by 1,499 women. Most MPs laughed and voted his motion down, even while broadening male votes in 1867 and 1884.</p><p class=\"prose-p\">Manchester botanist <strong>Lydia Becker</strong> helped unmarried women ratepayers win town council votes in 1869 and school-board seats in 1870. Back in Westminster, however, polite speeches hit a brick wall. Opponents talked out every national women’s bill year after year.</p>"
+    },
+    {
+      "id": "w2_03_ks3_migration_britain_l1_b1",
+      "wave": 2,
+      "category": "Cold Sensory Opener",
+      "unitId": "ks3_migration_britain",
+      "lessonIndex": 1,
+      "blockIndex": 1,
+      "reason": "Replaces craft-flagged 'cold_sensory_unit_opener' ('Damp wooden ink letters lay buried in the mud...') while preserving 'thin wooden ink letters' for Quiz Q1.",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Damp wooden ink letters lay buried in the mud at <strong>Vindolanda</strong> fort near Hadrian’s Wall. Those thin birch notes proved Britain belonged to a vast, mixed empire after <strong>AD 43</strong>. Rome sent soldiers from modern Germany, France, Spain, and North Africa to guard its cold northern border.</p><p class=\"prose-p\">An <strong>auxiliary</strong> troop from North Africa, the <strong>Aurelian Moors</strong>, stood watch beside the river at Aballava. Life on the wall brought together many tongues, faiths, and foods inside one stone <strong>garrison</strong>.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Archaeologists excavating <strong>Vindolanda</strong> fort near Hadrian’s Wall uncovered thin wooden ink letters left behind by Roman soldiers. Those birch notes proved Britain belonged to a vast, mixed empire after <strong>AD 43</strong>. Rome sent soldiers from modern Germany, France, Spain, and North Africa to guard its cold northern border.</p><p class=\"prose-p\">An <strong>auxiliary</strong> troop from North Africa, the <strong>Aurelian Moors</strong>, stood watch beside the river at Aballava. Life on the wall brought together many tongues, faiths, and foods inside one stone <strong>garrison</strong>.</p>"
+    },
+    {
+      "id": "w2_04_ks3_migration_britain_l3_b4",
+      "wave": 2,
+      "category": "Object-First Opener",
+      "unitId": "ks3_migration_britain",
+      "lessonIndex": 3,
+      "blockIndex": 4,
+      "reason": "Replaces window-first opener ('Tall attic windows caught...') with a 1685 human/event opener while preserving top-floor windows lighting silk looms in Paragraph 2.",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Tall attic windows caught every scrap of winter daylight above London’s <strong>Spitalfields</strong> lanes. Those workshops rose after <strong>1685</strong>, when France’s King Louis XIV ended legal safety for Protestants. Nearly fifty thousand <strong>Huguenot</strong> men, women, and children slipped out by night boat or disguise.</p><p class=\"prose-p\">Many reached London with few coins yet remarkable craft skills. Working beneath those wide glass rows, they operated every wooden <strong>silk loom</strong> from dawn to dusk. Their floral silks transformed British fashion, clockmaking, and silver craft.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> In <strong>1685</strong>, France’s King Louis XIV ended legal safety for French Protestants. Nearly fifty thousand <strong>Huguenot</strong> men, women, and children slipped out of France by night boat or disguise. Many settled in London’s <strong>Spitalfields</strong> lanes with few coins yet remarkable craft skills.</p><p class=\"prose-p\">Inside tall workshops lined with wide top-floor windows to catch winter daylight, these weavers worked every wooden <strong>silk loom</strong> from dawn to dusk. Their floral silks transformed British fashion, clockmaking, and silver craft.</p>"
+    },
+    {
+      "id": "w2_05_first_british_empire_l3_b4",
+      "wave": 2,
+      "category": "Clothing-First Opener",
+      "unitId": "first_british_empire",
+      "lessonIndex": 3,
+      "blockIndex": 4,
+      "reason": "Replaces clothing-first opener ('Bright red woollen coats made...') — closest structural cousin to old Shoah [7.1] — so Queen Nanny and the Maroons lead Sentence 1.",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Bright red woollen coats made British soldiers easy targets along narrow, rain-soaked mountain tracks. High in eastern Jamaica, Asante warrior and spiritual leader <strong>Queen Nanny</strong> commanded the Windward Maroons. On cliff lookouts, scouts blew coded warnings across the valleys on a curved cow-horn called the <strong>abeng</strong>.</p>\n<p class=\"prose-p\">Queen Nanny drilled her fighters to wrap themselves head-to-toe in living branch camouflage made of forest leaves. Using rapid ambush tactics, hidden Maroon marksmen struck from the trees and vanished before British lines could form. Again and again, redcoats fled down the ridges in panic.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> High in eastern Jamaica’s forested mountains, Asante warrior and spiritual leader <strong>Queen Nanny</strong> led the Windward Maroons against advancing British redcoats. Marching in bright woollen uniforms along narrow, rain-soaked tracks, British soldiers made easy targets. On cliff lookouts, scouts blew coded warnings across the valleys on a curved cow-horn called the <strong>abeng</strong>.</p>\n<p class=\"prose-p\">Queen Nanny drilled her fighters to wrap themselves head-to-toe in living branch camouflage made of forest leaves. Using rapid ambush tactics, hidden Maroon marksmen struck from the trees and vanished before British lines could form. Again and again, redcoats fled down the ridges in panic.</p>"
+    },
+    {
+      "id": "w2_06_water_and_sanitation_l1_b4",
+      "wave": 2,
+      "category": "Object-First Opener",
+      "unitId": "water_and_sanitation",
+      "lessonIndex": 1,
+      "blockIndex": 4,
+      "reason": "Replaces jaunty object-first opener ('Gleaming stone hid nasty germs.') with clear historical contrast.",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Gleaming stone hid nasty germs. At the <strong>Roman fort of Housesteads</strong> on Hadrian’s Wall, soldiers sat side by side on wooden toilet seats above flushing bath waste. Each man wiped with a shared sea sponge on a stick, called a <strong>tersorium</strong>, rinsed in a floor groove.</p><p class=\"prose-p\">Because firewood cost money, warm bath pools were rarely drained. Invisible <strong>gut worms</strong> and bloody stomach bugs spread easily from bather to bather. Worse still, water flowing through lead pipes caused slow <strong>lead poisoning</strong>, known as <strong>plumbism</strong>.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Even Rome’s grandest stone bathhouses and latrines spread hidden disease. At the <strong>Roman fort of Housesteads</strong> on Hadrian’s Wall, soldiers sat side by side on wooden toilet seats above flushing bath waste. Each man wiped with a shared sea sponge on a stick, called a <strong>tersorium</strong>, rinsed in a floor groove.</p><p class=\"prose-p\">Because firewood cost money, warm bath pools were rarely drained. Invisible <strong>gut worms</strong> and bloody stomach bugs spread easily from bather to bather. Worse still, water flowing through lead pipes caused slow <strong>lead poisoning</strong>, known as <strong>plumbism</strong>.</p>"
+    },
+    {
+      "id": "w2_07_water_and_sanitation_l2_b1",
+      "wave": 2,
+      "category": "Synthetic Sensory Opener",
+      "unitId": "water_and_sanitation",
+      "lessonIndex": 2,
+      "blockIndex": 1,
+      "reason": "Removes synthetic sensory filler ('Mud sucked at leather boots in narrow medieval market lanes.') and leads cleanly with medieval boroughs.",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Mud sucked at leather boots in narrow medieval market lanes. After Roman pipes crumbled, trade still revived walled towns granted royal charters, each known as a <strong>borough</strong>. By 1200, tall timber houses leaned over crowded alleys with no underground sewers.</p><p class=\"prose-p\">Backyard toilets sat steps away from shallow drinking wells. Worse still, butchers tossed animal guts into open gutters while tanners soaked hides in stale urine. Downstream, dyers dumped bright toxic waste straight into rivers used for drinking.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> After Roman pipes crumbled, reviving medieval trade packed walled market towns granted royal charters, each known as a <strong>borough</strong>. By 1200, tall timber houses leaned over narrow, muddy alleys with no underground sewers to carry away waste.</p><p class=\"prose-p\">Backyard toilets sat steps away from shallow drinking wells. Worse still, butchers tossed animal guts into open gutters while tanners soaked hides in stale urine. Downstream, dyers dumped bright toxic waste straight into rivers used for drinking.</p>"
+    },
+    {
+      "id": "w2_08_early_modern_empires_l1_b1",
+      "wave": 2,
+      "category": "Object-First Opener",
+      "unitId": "early_modern_empires",
+      "lessonIndex": 1,
+      "blockIndex": 1,
+      "reason": "Replaces disembodied 'Walls shook for fifty-three days straight.' with an immediate spring-1453 Ottoman anchor.",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Walls shook for fifty-three days straight. In spring <strong>1453</strong>, teams of oxen hauled giant cast-bronze cannons to the stone gates of <strong>Constantinople</strong>. Young <strong>Sultan Mehmed II</strong> also dragged wooden warships overland on greased logs to slip past the harbour chain.</p><p class=\"prose-p\">By <strong>29 May 1453</strong>, Ottoman troops broke through the breach and ended the Byzantine Empire. Mehmed made the city, known in Turkish speech as <strong>Istanbul</strong>, his imperial seat and turned Hagia Sophia into a mosque. Holding this narrow strait gave sultans the trade bridge linking Europe and Asia.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In spring <strong>1453</strong>, Ottoman oxen hauled giant cast-bronze cannons to the stone gates of <strong>Constantinople</strong>. For fifty-three days, heavy iron shots battered the city walls. Young <strong>Sultan Mehmed II</strong> also dragged wooden warships overland on greased logs to slip past the harbour chain.</p><p class=\"prose-p\">By <strong>29 May 1453</strong>, Ottoman troops broke through the breach and ended the Byzantine Empire. Mehmed made the city, known in Turkish speech as <strong>Istanbul</strong>, his imperial seat and turned Hagia Sophia into a mosque. Holding this narrow strait gave sultans the trade bridge linking Europe and Asia.</p>"
+    },
+    {
+      "id": "w2_09_early_modern_empires_l3_b1",
+      "wave": 2,
+      "category": "Unattested Sensory / Fact Fix",
+      "unitId": "early_modern_empires",
+      "lessonIndex": 3,
+      "blockIndex": 1,
+      "reason": "Removes unattested Hollywood detail ('Sails of ribbed red silk filled the sea.' — Ming junks used bamboo-battened mat/linen sails) and opens cleanly on the Yongle Emperor and Zheng He.",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Sails of ribbed red silk filled the sea. From 1405 to 1433, the Ming Yongle Emperor sent Muslim admiral <strong>Zheng He</strong> on seven great sea voyages from <strong>Nanjing</strong>. Over two hundred wooden ships took sailors, doctors, and guides to Melaka, Calicut, Aden, and <strong>Malindi</strong> in East Africa.</p><p class=\"prose-p\">Unlike later Western fleets, Zheng He did not seek lands to rule. He traded Chinese silk and bowls for pepper, tusks, and royal ties. In 1414 and 1415, gifts from Bengal and Malindi in East Africa brought live giraffes to China. Ming court artists painted one as a lucky sign of wise rule.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Between 1405 and 1433, China’s Ming Yongle Emperor sent Muslim admiral <strong>Zheng He</strong> on seven great sea voyages from <strong>Nanjing</strong>. Over two hundred wooden ships carried sailors, doctors, and guides to Melaka, Calicut, Aden, and <strong>Malindi</strong> in East Africa.</p><p class=\"prose-p\">Unlike later Western fleets, Zheng He did not seek lands to rule. He traded Chinese silk and bowls for pepper, tusks, and royal ties. In 1414 and 1415, gifts from Bengal and Malindi in East Africa brought live giraffes to China. Ming court artists painted one as a lucky sign of wise rule.</p>"
+    },
+    {
+      "id": "w2_10_early_modern_empires_l5_b1",
+      "wave": 2,
+      "category": "Object-First Opener + Fact Anchor",
+      "unitId": "early_modern_empires",
+      "lessonIndex": 5,
+      "blockIndex": 1,
+      "reason": "Replaces 'White stone temples rose straight out of blue lake water.' with a direct 1519 Mexica anchor naming Lake Texcoco (grounding Quiz Q1).",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> White stone temples rose straight out of blue lake water. When Spanish outsiders reached Mexico in 1519, the Mexica capital <strong>Tenochtitlán</strong> held over two hundred thousand people, far more than London. Stone pipes brought clean water to neat streets, while floating <strong>chinampas</strong> gardens grew corn all year.</p><p class=\"prose-p\">Far south across the Andes stretched <strong>Tawantinsuyu</strong>, the Quechua name for the Inca Empire ruled from <strong>Cusco (Qosqo)</strong>. With no horses or wheels, Inca builders fitted huge quake-proof stones at Sacsayhuamán so tightly no knife blade slipped between them. Paved roads linked ten million people.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> When Spanish outsiders reached Mexico in 1519, the Mexica island capital of <strong>Tenochtitlán</strong> rose across Lake Texcoco. Its stone causeways held over two hundred thousand people, far more than London. Stone pipes brought clean water to neat streets, while floating <strong>chinampas</strong> gardens grew corn all year.</p><p class=\"prose-p\">Far south across the Andes stretched <strong>Tawantinsuyu</strong>, the Quechua name for the Inca Empire ruled from <strong>Cusco (Qosqo)</strong>. With no horses or wheels, Inca builders fitted huge quake-proof stones at Sacsayhuamán so tightly no knife blade slipped between them. Paved roads linked ten million people.</p>"
+    },
+    {
+      "id": "w2_11_russia_china_revolutions_l1_b1",
+      "wave": 2,
+      "category": "Weather/Colour Cold-Open",
+      "unitId": "russia_china_revolutions",
+      "lessonIndex": 1,
+      "blockIndex": 1,
+      "reason": "Replaces melodramatic 'Snow turned red outside the Winter Palace.' with a direct 22 January 1905 opening anchored on Father Gapon and St Petersburg.",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Snow turned red outside the Winter Palace. On <strong>22 January 1905</strong>, priest <strong>Father Georgy Gapon</strong> led unarmed workers carrying icons and a humble petition to <strong>Tsar Nicholas II</strong>. Imperial troops opened fire, killing over a hundred marchers on <strong>Bloody Sunday</strong>.</p><p class=\"prose-p\">Eight in ten Russians were poor peasants hungry for land, while crowded factory hands worked twelve-hour shifts. Strikes swept the empire after Bloody Sunday. Nicholas survived by promising an elected <strong>Duma</strong> in October 1905, yet he quickly curbed its power. Trust in the Little Father was broken.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On <strong>22 January 1905</strong>, priest <strong>Father Georgy Gapon</strong> led unarmed workers through snow to the Winter Palace. The crowd carried icons and a humble petition for <strong>Tsar Nicholas II</strong>. Imperial troops opened fire, killing over a hundred marchers on <strong>Bloody Sunday</strong>.</p><p class=\"prose-p\">Eight in ten Russians were poor peasants hungry for land, while crowded factory hands worked twelve-hour shifts. Strikes swept the empire after Bloody Sunday. Nicholas survived by promising an elected <strong>Duma</strong> in October 1905, yet he quickly curbed its power. Trust in the Little Father was broken.</p>"
+    },
+    {
+      "id": "w2_12_russia_china_revolutions_l4_b4",
+      "wave": 2,
+      "category": "Smoke Cold-Open",
+      "unitId": "russia_china_revolutions",
+      "lessonIndex": 4,
+      "blockIndex": 4,
+      "reason": "Replaces disembodied 'Smoke choked rural valleys.' with a direct 1958 Great Leap Forward anchor.",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Smoke choked rural valleys. Millions of peasants built clay <strong>backyard furnaces</strong> and felled trees to melt iron woks and ploughs into brittle scrap. Meanwhile, autumn grain rotted unpicked in the fields. Scared local cadres faked huge crop boasts, so Beijing taxed away every last sack of food.</p><p class=\"prose-p\">At the <strong>Lushan Conference</strong> in July 1959, Defence Minister <strong>Peng Dehuai</strong> wrote to Mao warning of ruin. Mao purged him and silenced critics. From 1959 to 1962, the <strong>Great Chinese Famine</strong> killed 30 to 45 million people across provinces like Henan and Anhui.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> During Mao’s 1958 Great Leap Forward, millions of peasants built clay <strong>backyard furnaces</strong> across rural China. Felling whole woods, families melted iron woks and ploughs into brittle scrap. Meanwhile, autumn grain rotted unpicked in the fields. Scared local cadres faked huge crop boasts, so Beijing taxed away every last sack of food.</p><p class=\"prose-p\">At the <strong>Lushan Conference</strong> in July 1959, Defence Minister <strong>Peng Dehuai</strong> wrote to Mao warning of ruin. Mao purged him and silenced critics. From 1959 to 1962, the <strong>Great Chinese Famine</strong> killed 30 to 45 million people across provinces like Henan and Anhui.</p>"
+    },
+    {
+      "id": "w2_13_medieval_world_connected_l5_b3",
+      "wave": 2,
+      "category": "AI Sensory Opener",
+      "unitId": "medieval_world_connected",
+      "lessonIndex": 5,
+      "blockIndex": 3,
+      "reason": "Removes synthetic 'Gold dust shimmered across Cairo...' opener and lifts block from 74w to KS3 sweet spot with crisp Sahara/Mecca context.",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Gold dust shimmered across Cairo when <strong>Mansa Musa</strong>, Mali’s king from roughly <strong>1312 to 1337</strong>, arrived on his <strong>1324–1325 Hajj</strong>. Modern dollar guesses have no tax records behind them, yet writer <strong>al-Umari</strong> captured his true pride.</p><p class=\"prose-p\">Before Cairo’s Sultan, Musa refused to kiss the ground, stating cleanly: “I came for the Pilgrimage.” His gifts pushed silver prices down. Even so, Musa borrowed silver back from Cairo lenders for his trip home.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> In 1324–1325, Mali’s ruler <strong>Mansa Musa</strong>, king from roughly 1312 to 1337, led a royal caravan to Cairo. He was crossing the Sahara on his Muslim <strong>Hajj</strong> to Mecca. Modern dollar guesses have no tax records behind them, yet writer <strong>al-Umari</strong> captured his true pride.</p><p class=\"prose-p\">Before Cairo’s Sultan, Musa refused to kiss the ground, stating cleanly: “I came for the Pilgrimage.” His gold gifts pushed silver prices down. Even so, Musa borrowed silver back from Cairo lenders for his trip home.</p>"
+    },
+    {
+      "id": "w2_14_second_british_empire_l1_b5",
+      "wave": 2,
+      "category": "Metaphorical Smoke + Metonymy",
+      "unitId": "second_british_empire",
+      "lessonIndex": 1,
+      "blockIndex": 5,
+      "reason": "Removes metaphorical 'Smoke from rival shipyards soon rattled Westminster.' and opens directly on the late-1880s naval rivalry.",
+      "before": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Smoke from rival shipyards soon rattled Westminster. By the late 1880s, Germany, France, and Russia were laying down modern steel battleships of their own. Anxious MPs passed the <strong>1889 Naval Defence Act</strong> to turn British sea power into law.</p>\n<p class=\"prose-p\">That law created the strict <strong>Two-Power Standard</strong>, forcing the Royal Navy to match the next two foreign fleets combined. Backed by £21.5 million, British yards built dozens of new battleships.</p>\n<p class=\"prose-p\">Portsmouth’s slipways clanged day and night so no rival alliance could starve Britain’s island empire. Yet matching two powers at once locked Europe into a fierce naval arms race.</p>",
+      "after": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> By the late 1880s, rival shipyards in Germany, France, and Russia were building modern steel battleships that alarmed British leaders. Anxious MPs responded by passing the <strong>1889 Naval Defence Act</strong> to turn British sea power into law.</p>\n<p class=\"prose-p\">That law created the strict <strong>Two-Power Standard</strong>, forcing the Royal Navy to match the next two foreign fleets combined. Backed by £21.5 million, British yards built dozens of new battleships.</p>\n<p class=\"prose-p\">Portsmouth’s slipways worked day and night so no rival alliance could starve Britain’s island empire. Yet matching two powers at once locked Europe into a fierce naval arms race.</p>"
+    }
+  ]
+}
