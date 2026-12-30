@@ -430,3 +430,36 @@ Synthesized via `scripts/sync_unit_studio_media.mjs` (Gemini Batch API, 50% disc
 | `npm run build` | **PASS** (`dist/` clean, `13,538` files `< 20,000` cap, `0` files `>= 25 MiB`) |
 
 *Note: All changes remain local (uncommitted and unpushed) pending user review in the concurrent working tree.*
+
+---
+
+## 8. 30 Dec 2026 Edexcel 4HI1 Option D + `$0.00` Parity Closeout
+
+Executed strictly inside isolated git worktree `C:\Projects\historystep-edexcel-4hi1-patch` (branch `worktree/edexcel-4hi1-patch`) so concurrent board audits on `main` remained completely untouched. Zero non-4HI1 units were modified.
+
+### Final Live Edexcel 4HI1 Metrics (Pure Prose, Excluding `[X.Y]` Paragraph Markers)
+
+| Unit (`Code`) | Pure Words | Avg L / B | Range (`<80w`) | Hygiene (`--strict`) | Spec Lock (`N/I/M`) | Calibration | KI |
+|---|---:|---:|---|---:|---|---|---:|
+| `igcse_edexcel_germany` (`4HI1/01 Opt 3`) | `5,393w` | `449w / 90w` | `80–106w` (**`0`**) | `0 err, 0 warn` | `0 / 0 / 0` (`44`) | `36/36` | `18` |
+| `igcse_edexcel_cold_war` (`4HI1/01 Opt 6`) | `5,968w` | `497w / 99w` | `81–115w` (**`0`**) | `0 err, 0 warn` | `0 / 0 / 0` (`35`) | `36/36` | `18` |
+| `igcse_edexcel_ussr` (`4HI1/01 Opt 5`) | `5,470w` | `456w / 91w` | `80–107w` (**`0`**) | `0 err, 0 warn` | `0 / 0 / 0` (`36`) | `36/36` | `18` |
+| `igcse_edexcel_usa` (`4HI1/02 Opt A3`) | `5,340w` | `445w / 89w` | `80–106w` (**`0`**) | `0 err, 0 warn` | `0 / 0 / 0` (`34`) | `36/36` | `18` |
+| `igcse_edexcel_medicine` (`4HI1/02 Opt B2`) | `5,717w` | `476w / 95w` | `80–117w` (**`0`**) | `0 err, 0 warn` | `0 / 0 / 0` (`32`) | `36/36` | `18` |
+| `igcse_edexcel_ww1` (`4HI1/02 Opt A1`) | `5,694w` | `475w / 95w` | `83–114w` (**`0`**) | `0 err, 0 warn` | `0 / 0 / 0` (`27`) | `36/36` | `19` |
+| **Total (6 units)** | **`33,582w`** | **`466w / 93w`** | **`0 / 360 <80w`** | **`0 err, 0 warn`** | **`0 / 0 / 0`** | **`216/216`** | — |
+
+### Scope Executed
+- **Option D Accuracy & Lean-Block Remediation (`37` Lesson Blocks):**
+  - `igcse_edexcel_germany` (`9` blocks): fixed `L10 B2` (*Economics Minister* Hjalmar Schacht) and deepened `L3 B4`, `L9 B2/B3/B5`, `L10 B3`, `L11 B2`, `L12 B1/B2`.
+  - `igcse_edexcel_ussr` (`7` blocks): deepened `L5 B2`, `L7 B2–B5`, `L8 B4`, `L9 B3`.
+  - `igcse_edexcel_usa` (`21` blocks): fixed `L11 B2` (Frances Perkins → *first female Cabinet member*; synced Spotlight `lesson_11` S2) and deepened `L1 B1`, `L2 B1/B5`, `L3 B1/B3`, `L5 B4`, `L6 B1/B5`, `L7 B1/B4`, `L8 B1/B3`, `L9 B1/B4/B5`, `L10 B3–B5`, `L11 B5`, `L12 B3` (dropping USA readability FK from `17.6` → `16.7` / ProseFK `16.9` → `16.0`). Also cleared 3 pre-existing quiz readability flags (`L10 Q14`, `L11 Q8`, `L12 Q19`).
+- **`$0.00` Assessment & Source Parity (+1 Gallipoli Source Clip):**
+  - **`igcse_edexcel_ww1` `L8`:** updated `L8 B5` Layer 2 image to MRD-cleared `l08_banner_anzac_cove_1915.jpg`, moved `sD` `target_stage` `4 → 3`, replaced `sE` with *Mustafa Kemal’s Order at Chunuk Bair (25 April 1915)* (`target_stage: 5`, `image: null`), appended Key Individual **Mustafa Kemal** (`ki_mustafa_kemal.jpg`, `KI=19`), wove `Admiral Jellicoe`/`Admiral Scheer` into the convoy 16m mock model, and appended a standalone **Gallipoli 16m interpretation** mock-bank item (`igcse_edexcel_ww1_lesson_8_gallipoli_mock_practice`).
+  - **Mock-bank & `exam_practice` entity parity:** wove `Schacht`/`New Plan`/`Mefo bills`/`General Government` (`germany`), `Novikov Telegram`/`Austrian State Treaty`/`Massive Retaliation` (`cold_war`), `Order No. 227`/`Operation Bagration`/`Mingrelian Affair`/`Dizzy with Success`/`sovkhoz` + `L10` Tehran context (`ussr`), `subtitle` `(2027–2029)` + `Scopes Monkey Trial`/`FDIC`/`FERA`/`HOLC`/`NYA` (`usa`), and `Archibald McIndoe`/`freeze-dried plasma`/`Ministry of Health`/`NHS Act 1946`/`BCG`/`Prontosil` (`medicine`) with zero parentheses in `>= 8m` models.
+- **Downstream Sync & Hashes:** re-stamped `prose_hash` / `prose_fp` on `narrative_blocks`, `concept_widget` (including 10 `post_stage_5` whole-lesson hashes in `usa`/`ussr`), `visual_story_sheet.cards[*].paired_prose_hash`, and curated Spotlight entries (`public/data/stage_answers/`).
+- **Delta Studio TTS & Cloudflare R2 Sync:**
+  - `37` lesson clips via 50%-off Gemini Batch API (`9` `germany` + `7` `ussr` + `21` `usa`, exact acoustic timings merged, SHA-256 locked).
+  - `1` replaced WW1 Gallipoli source clip (`public/audio/sources/igcse_edexcel_ww1/lesson_8_sE.mp3`, `49 KB`, `12.52s`, `male_historian`, aligned timings + hash merged without re-synthesizing the other 95 R2-hosted clips).
+  - `npm run sync:audio:r2`: **`126 uploaded, 796 skipped, 0 failed`** (`8.1 MB`, `1.8s`).
+- **Verification Summary:** `0/0/0` spec word-lock gaps, `0` off-spec exam stems, `216/216` model calibration, `0` readability violations, `0 error(s) / 0 warning(s)` `audit_unit_hygiene.cjs --strict`, `0` answerability errors, `0` Do Now grounding issues repo-wide, `0` summative mock calibration issues across 43 units, `100%` WW1 image integrity, and `100% FRESH` across all 6 units.
