@@ -181,7 +181,7 @@ function isHubOwnedText(text) {
 
 function classifyCommercialLicense(
   rightsStatus,
-  { format = 'paperback', allowCcBySaPrintOnly = false, repository = '', sourceUrl = '', creator = '' } = {}
+  { format = 'paperback', allowCcBySaPrintOnly = false, repository = '', sourceUrl = '', creator = '', cutoffs = getDynamicCopyrightCutoffs() } = {}
 ) {
   const s = String(rightsStatus || '').trim();
   const repoAndUrl = `${repository} ${sourceUrl}`.trim();
@@ -305,7 +305,7 @@ function classifyCommercialLicense(
   }
   if (/crown\s+copyright/i.test(s) && /expired|163|public\s+domain/i.test(s)) {
     flags.isCrownExpired = true;
-    return { ok: true, rightsClass: 'UK Crown Copyright Expired (s.163)', code: 'OK_CROWN_EXPIRED', reason: 'UK Crown Copyright expired under CDPA 1988 s.163 (verify pre-1 Jun 1957 photo or pre-1976 publication).', flags };
+    return { ok: true, rightsClass: 'UK Crown Copyright Expired (s.163)', code: 'OK_CROWN_EXPIRED', reason: `UK Crown Copyright expired under CDPA 1988 s.163 (verify pre-1 Jun 1957 photo or pre-${cutoffs.crownMaxPubYear + 1} publication).`, flags };
   }
   if (/public\s+domain|\bpd\b|\bpd-|term\s+expired|copyright\s+expired|no\s+known\s+copyright|no\s+restrictions/i.test(s)) {
     if (/\bcc[\s-]*by(?:\s*\d\.\d)?\b/i.test(s)) {
@@ -633,6 +633,7 @@ function auditKdpCommercialRights({
       repository: entry.repository || entry.archive || '',
       sourceUrl: entry.source_url || entry.url || '',
       creator: entry.creator || '',
+      cutoffs,
     });
     if (!cls.ok) {
       errors.push(`[${cls.code}] ${rawAssetPath}: ${cls.reason} (status: "${entry.__rightsStatus}")`);

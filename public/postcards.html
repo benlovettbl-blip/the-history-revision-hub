@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>HistoryStep — Free Classroom Praise Postcards (Series I &amp; Unit Packs)</title>
 <meta name="description" content="Free UK History classroom praise postcards: 256 pure Public Domain and CC0 museum plates across Series I (16 cards) and 30 KS2–GCSE curriculum packs, with evergreen HistoryStep QR codes and zero student logins or PII." />
+<meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://historystep.co.uk/postcards" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Free Classroom Praise Postcards (256 Museum Plates) | HistoryStep" />
@@ -77,6 +78,41 @@ h1 {
   display: flex;
   flex-wrap: wrap;
   gap: 9px;
+}
+.header-breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.header-breadcrumbs a {
+  color: var(--navy);
+  font-weight: 600;
+  text-decoration: none;
+}
+.header-breadcrumbs a:hover {
+  text-decoration: underline;
+}
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 8px;
+  background: var(--navy);
+  color: #ffffff;
+  padding: 9px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  z-index: 9999;
+}
+.skip-link:focus { left: 12px; }
+a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 2px;
 }
 .btn {
   display: inline-flex;
@@ -280,11 +316,22 @@ h1 {
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  cursor: pointer;
   transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.12s ease;
 }
 .gcard:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08); }
 .gcard.is-selected { border-color: var(--navy); box-shadow: 0 0 0 2px rgba(27, 54, 93, 0.18); }
+.gcard-face-btn {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+}
 .gcard-face { aspect-ratio: 148.5 / 105; width: 100%; background: #ffffff; position: relative; overflow: hidden; }
 .gcard-front-pad { width: 100%; height: 100%; padding: 4% 7.4% 3.8%; display: flex; flex-direction: column; }
 .gcard-art { width: 100%; height: 77%; border: 1px solid #d4cfc3; overflow: hidden; display: flex; align-items: center; justify-content: center; }
@@ -300,8 +347,16 @@ h1 {
 .gcard-back-qr svg { width: 100%; height: 100%; display: block; }
 .gcard-foot { border-top: 1px solid #ebe6db; padding: 7px 10px; display: flex; justify-content: space-between; align-items: center; gap: 6px; font-size: 11.5px; background: #fcfbf8; margin-top: auto; }
 .gcard-foot-right { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
-.gcard-slot-pill { font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 4px; background: #e2e8f0; color: #334155; }
+.gcard-slot-pill { font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 700; padding: 3px 7px; border-radius: 4px; background: #e2e8f0; color: #334155; border: 1px solid transparent; cursor: pointer; }
 .gcard.is-selected .gcard-slot-pill { background: var(--navy); color: #ffffff; }
+@media (max-width: 600px) {
+  .app-header { padding: 16px 14px; }
+  .wrap { padding: 14px 14px 0; }
+  .panel { padding: 14px; }
+  .header-actions { width: 100%; }
+  .header-actions .btn { flex: 1 1 100%; }
+  .qr-badge-inline { margin-left: 0; width: 100%; }
+}
 
 .rights-notice {
   background: #f5f2eb;
@@ -430,9 +485,17 @@ h1 {
 </head>
 <body>
 <div class="screen-only">
+  <a href="#main-studio" class="skip-link">Skip to main content</a>
   <header class="app-header">
     <div class="app-header-inner">
       <div>
+        <nav class="header-breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">HistoryStep</a>
+          <span aria-hidden="true">&rsaquo;</span>
+          <a href="/praise-postcards/">Praise Postcards Overview</a>
+          <span aria-hidden="true">&rsaquo;</span>
+          <span aria-current="page">Studio Builder</span>
+        </nav>
         <div class="kicker">HistoryStep · Free Classroom Praise Postcards</div>
         <h1>Praise Postcards Studio</h1>
         <p class="lead">Pick Series I or any 8-card curriculum unit pack to download a ready-to-print duplex PDF, or build a custom 4-card A4 sheet — complete with an evergreen HistoryStep QR code linking families to free revision.</p>
@@ -445,7 +508,7 @@ h1 {
     </div>
   </header>
 
-  <main class="wrap">
+  <main class="wrap" id="main-studio" tabindex="-1">
     <div class="privacy-bar">
       <span><strong>Zero sign-up, zero tracking, zero pupil data:</strong> runs 100% locally in your browser. Every card prints with crisp blank writing lines and praise checkboxes ready for your handwritten note — nothing is ever typed, stored, or sent online.</span>
     </div>
@@ -454,8 +517,8 @@ h1 {
       <div class="panel-head">
         <h2 class="panel-title">Choose a Pack &amp; Print Mode</h2>
         <div style="display:flex; gap:8px; flex-wrap:wrap;">
-          <button class="btn btn-sm is-active" type="button" id="btn-view-front">Preview Fronts</button>
-          <button class="btn btn-sm" type="button" id="btn-view-back">Preview Backs</button>
+          <button class="btn btn-sm is-active" type="button" id="btn-view-front" aria-pressed="true">Preview Fronts</button>
+          <button class="btn btn-sm" type="button" id="btn-view-back" aria-pressed="false">Preview Backs</button>
         </div>
       </div>
 
@@ -514,7 +577,7 @@ h1 {
   </main>
 
   <footer class="studio-footer">
-    <span>HistoryStep · Free Classroom Praise Postcards · historystep.co.uk</span>
+    <span>&copy; HistoryStep · Free Classroom Praise Postcards · <a href="/" style="color:inherit;font-weight:600;">historystep.co.uk</a> · <a href="/schools/" style="color:inherit;font-weight:600;">For Teachers &amp; Schools</a> · <a href="/privacy" style="color:inherit;font-weight:600;">Privacy</a></span>
     <span>Printing tip: <strong>A4 Landscape</strong> · <strong>100% Actual Size</strong> · <strong>Flip on Short Edge</strong> · Colour Front / B&amp;W Back</span>
   </footer>
 </div>
@@ -787,9 +850,6 @@ h1 {
       const selected = slotIdx !== -1;
       const el = document.createElement('article');
       el.className = 'gcard' + (selected ? ' is-selected' : '');
-      el.setAttribute('tabindex', '0');
-      el.setAttribute('role', 'button');
-      el.setAttribute('aria-label', `Card ${card.num}: ${card.title}`);
 
       const accent = state.mono ? '#111827' : card.accentHex || pack.accentHex;
       const fit = card.fit === 'contain' ? 'contain' : 'cover';
@@ -846,12 +906,14 @@ h1 {
             </div>`;
 
       el.innerHTML = `
-        <div class="gcard-face">${faceHtml}</div>
+        <button type="button" class="gcard-face-btn" aria-label="Add Card ${esc(card.num)} (${esc(card.title)}) to sheet">
+          <div class="gcard-face">${faceHtml}</div>
+        </button>
         <div class="gcard-foot">
           <span style="font-weight:600; color:#334155; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${esc(card.motto)}</span>
           <span class="gcard-foot-right">
-            <button type="button" class="btn btn-xs btn-fill4" title="Fill all 4 slots with this card">×4</button>
-            <span class="gcard-slot-pill">${selected ? 'SLOT ' + (slotIdx + 1) : '+ ADD'}</span>
+            <button type="button" class="btn btn-xs btn-fill4" aria-label="Fill all 4 slots with Card ${esc(card.num)}: ${esc(card.title)}" title="Fill all 4 slots with this card">×4</button>
+            <button type="button" class="gcard-slot-pill btn-add-slot" aria-label="${selected ? 'Card ' + esc(card.num) + ' in Slot ' + (slotIdx + 1) + ', click to assign next slot' : 'Add Card ' + esc(card.num) + ' to next slot'}">${selected ? 'SLOT ' + (slotIdx + 1) : '+ ADD'}</button>
           </span>
         </div>
       `;
@@ -873,13 +935,8 @@ h1 {
         renderGallery();
         renderPrintSheet();
       };
-      el.addEventListener('click', pick);
-      el.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          pick();
-        }
-      });
+      el.querySelector('.gcard-face-btn').addEventListener('click', pick);
+      el.querySelector('.btn-add-slot').addEventListener('click', pick);
 
       host.appendChild(el);
     });
@@ -1061,13 +1118,17 @@ h1 {
     btnFront.addEventListener('click', () => {
       state.viewSide = 'front';
       btnFront.classList.add('is-active');
+      btnFront.setAttribute('aria-pressed', 'true');
       btnBack.classList.remove('is-active');
+      btnBack.setAttribute('aria-pressed', 'false');
       renderGallery();
     });
     btnBack.addEventListener('click', () => {
       state.viewSide = 'back';
       btnBack.classList.add('is-active');
+      btnBack.setAttribute('aria-pressed', 'true');
       btnFront.classList.remove('is-active');
+      btnFront.setAttribute('aria-pressed', 'false');
       renderGallery();
     });
 

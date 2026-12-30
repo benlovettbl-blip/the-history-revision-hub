@@ -590,8 +590,8 @@ function seoCoursePagesPlugin() {
 
           const lessonBodyHtml = `
           <article class="seo-lesson-prerender" style="max-width: 920px; margin: 24px auto; padding: 20px;">
-            <nav aria-label="Breadcrumb" style="font-size: 0.85rem; margin-bottom: 10px;">
-              <a href="/">All Courses</a> &rsaquo; <a href="/${escapeHtml(route.slug)}/">${escapeHtml(shortCourseTitle)}</a>
+            <nav aria-label="Breadcrumb" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 0.85rem; margin-bottom: 10px;">
+              <a href="/">All Courses</a> <span aria-hidden="true">&rsaquo;</span> <a href="/${escapeHtml(route.slug)}/">${escapeHtml(shortCourseTitle)}</a>
             </nav>
             <p style="font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.05em; opacity: 0.8; margin-bottom: 6px;">${escapeHtml(route.examBoard)} &bull; ${escapeHtml(route.keyStage)}</p>
             <h1 style="font-size: 1.7rem; margin-bottom: 10px;">${escapeHtml(rawLessonTitle)}</h1>
@@ -772,10 +772,10 @@ function seoCoursePagesPlugin() {
 
           const readingBodyHtml = `
           <article class="seo-reading-prerender" style="max-width: 900px; margin: 24px auto; padding: 20px;">
-            <nav aria-label="Breadcrumb" style="font-size: 0.85rem; margin-bottom: 10px;">
-              <a href="/">All Courses</a> &rsaquo; <a href="/${escapeHtml(route.slug)}/">${escapeHtml(shortCourseTitle)}</a>${
+            <nav aria-label="Breadcrumb" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 0.85rem; margin-bottom: 10px;">
+              <a href="/">All Courses</a> <span aria-hidden="true">&rsaquo;</span> <a href="/${escapeHtml(route.slug)}/">${escapeHtml(shortCourseTitle)}</a>${
                 pairedLessonSlug
-                  ? ` &rsaquo; <a href="/${escapeHtml(route.slug)}/${escapeHtml(pairedLessonSlug)}/">${escapeHtml(pairedLessonTitle)}</a>`
+                  ? ` <span aria-hidden="true">&rsaquo;</span> <a href="/${escapeHtml(route.slug)}/${escapeHtml(pairedLessonSlug)}/">${escapeHtml(pairedLessonTitle)}</a>`
                   : ''
               }
             </nav>
@@ -1470,6 +1470,7 @@ function seoCoursePagesPlugin() {
         `  <url>\n    <loc>${intlCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${escapeHtml(INTERNATIONAL_SEO_PAGE.priority)}</priority>\n  </url>`,
         `  <url>\n    <loc>${libraryHubCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${escapeHtml(LIBRARY_HUB_SEO.priority)}</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/home-ed/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.88</priority>\n  </url>`,
+        `  <url>\n    <loc>${SITE_ORIGIN}/praise-postcards/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.86</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/postcards</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.85</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/about</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.65</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/privacy</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>`,
@@ -1524,11 +1525,11 @@ function serviceWorkerVersionPlugin() {
         let swContent = fs.readFileSync(swPath, 'utf8');
         swContent = swContent.replace(
           /const CACHE_NAME = ['"][^'"]+['"];/,
-          `const CACHE_NAME = 'history-hub-cache-v20-gdpr-${buildTimestamp}';`,
+          `const CACHE_NAME = 'historystep-cache-v21-gdpr-${buildTimestamp}';`,
         );
         swContent = swContent.replace(
           /const DYNAMIC_CACHE = ['"][^'"]+['"];/,
-          `const DYNAMIC_CACHE = 'history-hub-dynamic-v20-gdpr-${buildTimestamp}';`,
+          `const DYNAMIC_CACHE = 'historystep-dynamic-v21-gdpr-${buildTimestamp}';`,
         );
         fs.writeFileSync(swPath, swContent, 'utf8');
         console.log(

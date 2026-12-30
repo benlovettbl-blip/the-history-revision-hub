@@ -5,7 +5,7 @@
  *   Band 2: URL-synced Role Switcher (?for=secondary|primary|teacher|international|home-ed)
  *   Band 3: 3-tab micro-demo videos (preload="none") + 6 live feature proofs + white-label cover preview
  *   Band 4: Forwardable SLT, Ofsted & Privacy Approval Pack (real live links only)
- *   Band 5: Collapsed 77-course directory (<details>) + free-sharing closing card
+ *   Band 5: Collapsed full-course directory (<details>) + free-sharing closing card
  */
 
 import './schools_showcase.css';
@@ -20,7 +20,7 @@ const VERIFIED_STATS = {
   audioTracks: 41516,
   sourceTours: 2451,
   museumCloseLooks: 330,
-  libraryStories: 190,
+  libraryStories: 212,
   plateTabs: 156,
   registeredSources: 9965,
   verifiedAssets: 9721,

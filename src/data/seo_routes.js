@@ -1534,7 +1534,7 @@ export const LIBRARY_HUB_SEO = {
   seoTitle: 'The Library: KS2 & KS3 History Audio Stories | HistoryStep',
   heading: 'The Library — Stories & Voices Through Time',
   metaDescription:
-    'Browse 173 British-voiced KS2 & KS3 history read-aloud stories and 28 printable Anthology PDFs from Prehistory to the 20th Century — zero login required.',
+    'Browse 212 British-voiced KS2 & KS3 history read-aloud stories and 35 printable Anthology PDFs from Prehistory to the 20th Century — zero login required.',
 };
 
 export function isLibraryPathname(pathname) {

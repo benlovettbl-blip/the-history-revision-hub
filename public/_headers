@@ -54,6 +54,9 @@
 /postcards*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
+/praise-postcards*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
 /edexcel-medicine*
   Cache-Control: no-cache, must-revalidate, max-age=0
 

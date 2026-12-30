@@ -1,5 +1,5 @@
 /**
- * Curriculum & Pedagogical Architecture View (All-Through Ages 7–16)
+ * Curriculum & Pedagogical Architecture View (All-Through Ages 5–16)
  *
  * Driven by:
  *  • /curriculum_meta.json (Course summaries, vocabulary, skills, assessment & SMSC)
@@ -146,7 +146,7 @@ export async function renderCurriculumMap() {
             Curriculum &amp; Pedagogical Architecture
           </h1>
           <p style="margin:4px 0 0; color:var(--text-muted); font-size:0.9rem;">
-            The History Department &mdash; Key Stage 2, Key Stage 3 &amp; GCSE (Ages 7&ndash;16 &middot; 30 Courses) &middot; 2026&ndash;2027
+            The History Department &mdash; Key Stage 1, Key Stage 2, Key Stage 3, GCSE &amp; IGCSE (Ages 5&ndash;16) &middot; 2026&ndash;2027
           </p>
         </div>
         <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
@@ -528,7 +528,7 @@ function renderGoldenThreadsView() {
       <!-- Banner -->
       <div style="background:linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color:#fff; border-radius:12px; padding:24px 28px; border-bottom:4px solid #38bdf8; box-shadow:0 4px 14px rgba(15,23,42,0.15);">
         <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(56,189,248,0.16); border:1px solid #38bdf8; color:#7dd3fc; font-size:0.74rem; font-weight:800; text-transform:uppercase; letter-spacing:0.08em; padding:4px 11px; border-radius:20px; margin-bottom:10px;">
-          <i class="fa-solid fa-link"></i> All-Through Vertical Schema Architecture (Ages 7&ndash;16)
+          <i class="fa-solid fa-link"></i> All-Through Vertical Schema Architecture (Ages 5&ndash;16)
         </div>
         <h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size:1.5rem; margin:0 0 8px 0; color:#fff;">
           Substantive Golden Threads: Key Stage 2 &rarr; Key Stage 3 &rarr; GCSE
@@ -689,7 +689,7 @@ function renderMatrixView() {
         <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:16px;">
           <div style="max-width:850px;">
             <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(250,204,21,0.15); border:1px solid #facc15; color:#facc15; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; padding:4px 10px; border-radius:20px; margin-bottom:10px;">
-              <i class="fa-solid fa-graduation-cap"></i> All-Through 7-Stage Disciplinary Progression (Ages 7&ndash;16)
+              <i class="fa-solid fa-graduation-cap"></i> All-Through 7-Stage Disciplinary Progression (Ages 5&ndash;16)
             </div>
             <h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size:1.5rem; margin:0 0 10px 0; color:#fff;">
               Historical Thinking &amp; Examination Mastery Matrix

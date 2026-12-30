@@ -1865,7 +1865,7 @@ function renderProvenanceAndHubAndBackCover(hubQr, schoolsQr, lookInsideUris) {
     <div class="hub-ecosystem">
       <div class="margin-kicker">Complete the HistoryStep Ecosystem</div>
       <div class="hub-eco-grid">
-        <div class="hub-eco-card"><strong>1-Min Knowledge &amp; Blurt Book</strong><span class="hec-tag">Companion 92p KDP Paperback</span><p>12 facing Blurt spreads, 120 quick-fire retrieval Qs, 4-map atlas, and 2 full unseen Paper 2B mocks.</p></div>
+        <div class="hub-eco-card"><strong>1-Min Knowledge &amp; Blurt Book</strong><span class="hec-tag">Companion 94p KDP Paperback</span><p>12 facing Blurt spreads, 120 quick-fire retrieval Qs, 4-map atlas, and 2 full unseen Paper 2B mocks.</p></div>
         <div class="hub-eco-card"><strong>Pupil Workbooks &amp; Mocks</strong><span class="hec-tag">Classroom &amp; Home Sets</span><p>Consumable writing spreads, printable Paper 2B mock papers, and mark schemes synced 1-to-1 to this book.</p></div>
         <div class="hub-eco-card"><strong>More Edexcel GCSE Units</strong><span class="hec-tag">Full 1HI0 Series</span><p>Medicine (11), Crime (10), Cold War (P4), Middle East (P5), American West (P3) &amp; Weimar/Nazi Germany (31).</p></div>
       </div>
@@ -1940,7 +1940,7 @@ function renderProvenanceAndHubAndBackCover(hubQr, schoolsQr, lookInsideUris) {
           </div>
         </div>
         <div class="bc-series-bar">
-          <strong>Also in this series:</strong> 1-Min Knowledge &amp; Blurt Revision Book (92p KDP) &middot; Synced Pupil Workbooks &middot; School Class Sets at <b>historystep.co.uk/schools</b>
+          <strong>Also in this series:</strong> 1-Min Knowledge &amp; Blurt Revision Book (94p KDP) &middot; Synced Pupil Workbooks &middot; School Class Sets at <b>historystep.co.uk/schools</b>
         </div>
       </div>
 
@@ -2305,7 +2305,7 @@ ${IS_LETTER ? `
             </div>
           </div>
           <div class="bk-series-bar">
-            <strong>Also in this series:</strong> 1-Min Knowledge &amp; Blurt Revision Book (92p KDP) &middot; Synced Pupil Workbooks &middot; School Class Sets at <b>historystep.co.uk/schools</b>
+            <strong>Also in this series:</strong> 1-Min Knowledge &amp; Blurt Revision Book (94p KDP) &middot; Synced Pupil Workbooks &middot; School Class Sets at <b>historystep.co.uk/schools</b>
           </div>
         </div>
 

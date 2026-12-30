@@ -941,7 +941,7 @@ body.ks2-mode-active:not(.staff-mode-active) .hh-public-teacher-only {
 .breadcrumbs {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   font-size: 0.85rem;
   font-weight: 500;
   color: var(--text-muted, #64748b);
@@ -1022,10 +1022,14 @@ body.ks2-mode-active:not(.staff-mode-active) .hh-public-teacher-only {
 }
 
 .breadcrumb-separator {
-  font-size: 0.65rem;
+  font-size: 1rem;
+  line-height: 1;
+  font-weight: 600;
+  padding: 0 2px;
   color: var(--text-muted, #94a3b8);
-  opacity: 0.7;
+  opacity: 0.8;
   flex-shrink: 0;
+  user-select: none;
 }
 
 /* Lesson Active Breadcrumb Real Estate Maximisation */
@@ -20294,6 +20298,97 @@ body.hh-mobile-dark .header-native-popover[popover] .swatch-none {
   min-width: 268px;
   max-width: min(310px, calc(100vw - 20px));
   padding: 12px 14px;
+}
+
+.hh-teacher-tools-wrap {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.hh-teacher-tools-trigger {
+  border-color: rgba(37, 99, 235, 0.35);
+  color: #1e3a8a;
+  background: rgba(239, 246, 255, 0.72);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.hh-teacher-tools-trigger[aria-expanded='true'] {
+  border-color: #2563eb;
+  background: #dbeafe;
+  color: #1e3a8a;
+}
+
+.hh-teacher-tools-popover.header-native-popover[popover] {
+  min-width: 248px;
+  max-width: min(290px, calc(100vw - 20px));
+  padding: 12px 14px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.16);
+}
+
+body:not(.hh-staff-verified) .hh-teacher-tools-popover .hh-da-section:first-child {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  border-bottom: none;
+}
+
+.hh-teacher-tools-popover .hh-da-section-head,
+.hh-display-access-popover .hh-da-section-head {
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted, #64748b);
+  margin-bottom: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hh-teacher-tools-popover .hh-da-stack,
+.hh-display-access-popover .hh-da-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hh-teacher-tools-popover .hh-da-row-btn {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: #0f172a;
+}
+
+.hh-teacher-tools-popover .hh-da-row-btn:hover {
+  background: #eff6ff;
+  border-color: #93c5fd;
+  color: #1e3a8a;
+}
+
+.hh-tt-link {
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.hh-teacher-tools-popover .hh-da-row-btn:focus-visible,
+.hh-teacher-tools-trigger:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+[data-theme='space'] .hh-teacher-tools-popover.header-native-popover[popover],
+body.dark-mode .hh-teacher-tools-popover.header-native-popover[popover] {
+  background: #0f172a;
+  border-color: #334155;
+}
+
+[data-theme='space'] .hh-teacher-tools-trigger,
+body.dark-mode .hh-teacher-tools-trigger {
+  background: rgba(30, 58, 138, 0.35);
+  border-color: rgba(96, 165, 250, 0.45);
+  color: #e0f2fe;
 }
 
 .hh-da-section {

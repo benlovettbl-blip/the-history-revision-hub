@@ -1,5 +1,5 @@
-const CACHE_NAME = 'history-hub-cache-v30-step-into-berlin-v2';
-const DYNAMIC_CACHE = 'history-hub-dynamic-v30-step-into-berlin-v2';
+const CACHE_NAME = 'historystep-cache-v31-step-into-berlin-v2';
+const DYNAMIC_CACHE = 'historystep-dynamic-v31-step-into-berlin-v2';
 
 const CORE_ASSETS = [
   '/',

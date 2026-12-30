@@ -1378,12 +1378,12 @@ export function updateBreadcrumbs(customTrail = null) {
     const isUnit = !isRoot && !isLast;
 
     if (idx > 0) {
-      html += `<span class="breadcrumb-separator"><i class="fa-solid fa-chevron-right"></i></span>`;
+      html += ` <span class="breadcrumb-separator" aria-hidden="true">&rsaquo;</span> `;
     }
     if (isLast) {
-      html += `<span class="breadcrumb-item active breadcrumb-lesson-active" title="${item.tooltip || item.label}">${item.label}</span>`;
+      html += `<span class="breadcrumb-item active breadcrumb-lesson-active" aria-current="page" title="${item.tooltip || item.label}">${item.label}</span>`;
     } else if (isRoot) {
-      const rootIcon = `<i class="fa-solid fa-house" style="font-size: 0.8rem; margin-right: 4px;"></i>`;
+      const rootIcon = `<i class="fa-solid fa-house" aria-hidden="true" style="font-size: 0.8rem; margin-right: 4px;"></i>`;
       const rootText = `<span class="breadcrumb-root-text">${item.label}</span>`;
       if (item.action) {
         html += `<span class="breadcrumb-item clickable breadcrumb-root-item" title="${item.label}" onclick="(${item.action.toString()})()">${rootIcon}${rootText}</span>`;

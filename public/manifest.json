@@ -2,7 +2,7 @@
   "id": "/?source=pwa",
   "name": "HistoryStep",
   "short_name": "HistoryStep",
-  "description": "Interactive UK KS2, KS3 & GCSE History learning (Edexcel, AQA & OCR), studio audio read-alouds, primary source enquiries, and spaced-retrieval revision.",
+  "description": "Interactive UK KS1, KS2, KS3, GCSE & IGCSE History learning (Edexcel, AQA, OCR & Cambridge), studio audio read-alouds, primary source enquiries, and spaced-retrieval revision.",
   "start_url": "/?source=pwa",
   "scope": "/",
   "display": "standalone",

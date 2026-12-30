@@ -284,7 +284,66 @@ export function syncStaffUiState() {
   const inUnit = Boolean(unitWorkspace && unitWorkspace.style.display !== 'none');
 
   const staffSection = document.getElementById('sidebar-staff-section');
-  if (staffSection) staffSection.style.display = active && !inUnit ? 'flex' : 'none';
+  if (staffSection) {
+    if (active && !inUnit) {
+      if (!staffSection.querySelector('#sidebar-staff-details')) {
+        staffSection.innerHTML = `
+          <details id="sidebar-staff-details" class="sidebar-staff-details">
+            <summary class="sidebar-staff-summary">
+              <span>Faculty &amp; Staff</span>
+              <i class="fa-solid fa-chevron-down sidebar-staff-chevron" aria-hidden="true"></i>
+            </summary>
+            <div class="sidebar-staff-content">
+              <div class="sidebar-unit-group-label">Administration</div>
+              <div
+                class="nav-item"
+                id="nav-department-portal"
+                onclick="window.switchView('department-portal')"
+                style="opacity: 0.92"
+              >
+                <i class="fa-solid fa-landmark" style="color: #60a5fa" aria-hidden="true"></i>
+                <span>Department Portal</span>
+              </div>
+              <a
+                class="nav-item"
+                id="nav-praise-postcards"
+                href="/praise-postcards/"
+                style="opacity: 0.92; text-decoration: none; color: inherit"
+              >
+                <i class="fa-solid fa-award" style="color: #fbbf24" aria-hidden="true"></i>
+                <span>Praise Postcards</span>
+              </a>
+              <div
+                class="nav-item"
+                id="nav-homework-studio"
+                onclick="window.openHomeworkStudio && window.openHomeworkStudio()"
+                style="opacity: 0.92"
+              >
+                <i class="fa-solid fa-clipboard-list" style="color: #60a5fa" aria-hidden="true"></i>
+                <span>Homework Studio</span>
+              </div>
+              <div
+                class="nav-item"
+                id="nav-cover-studio"
+                onclick="window.openCoverStudio && window.openCoverStudio()"
+                style="opacity: 0.92"
+              >
+                <i class="fa-solid fa-envelope-open-text" style="color: #fbbf24" aria-hidden="true"></i>
+                <span>Cover Studio</span>
+              </div>
+              <div
+                id="sidebar-verified-staff-tools"
+                style="display: flex; flex-direction: column; gap: 2px"
+              ></div>
+            </div>
+          </details>
+        `;
+      }
+      staffSection.style.display = 'flex';
+    } else {
+      staffSection.style.display = 'none';
+    }
+  }
 
   if (typeof window !== 'undefined' && typeof window.syncSidebarExploreDrawer === 'function') {
     window.syncSidebarExploreDrawer();
@@ -330,9 +389,17 @@ export function syncStaffUiState() {
     });
   }
 
+  const teacherToolsWrap = document.getElementById('header-teacher-tools-wrap');
+  if (teacherToolsWrap) {
+    teacherToolsWrap.style.display = active && !isLockedPupilSession ? 'inline-flex' : 'none';
+  }
   const hwStudioHeaderBtn = document.getElementById('btn-header-homework-studio');
   if (hwStudioHeaderBtn) {
     hwStudioHeaderBtn.style.display = staffVerified ? 'inline-flex' : 'none';
+  }
+  const coverStudioHeaderBtn = document.getElementById('btn-header-cover-studio');
+  if (coverStudioHeaderBtn) {
+    coverStudioHeaderBtn.style.display = staffVerified ? 'inline-flex' : 'none';
   }
   const verifiedStaffMount = document.getElementById('sidebar-verified-staff-tools');
   if (verifiedStaffMount) {

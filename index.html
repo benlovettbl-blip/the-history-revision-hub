@@ -129,9 +129,14 @@
       }
       body:not(.hh-staff-verified) .hh-hw-trigger-btn,
       body:not(.hh-staff-verified) #btn-header-homework-studio,
+      body:not(.hh-staff-verified) #btn-header-cover-studio,
+      body:not(.hh-staff-verified) #hh-tt-verified-section,
       body:not(.hh-staff-verified) #btn-header-staff-auth,
       body:not(.hh-staff-verified) #nav-homework-studio,
       body:not(.hh-staff-verified) #nav-cover-studio {
+        display: none !important;
+      }
+      body:not(.staff-mode-active) #header-teacher-tools-wrap {
         display: none !important;
       }
     </style>
@@ -740,61 +745,8 @@
             <!-- Units injected here -->
           </div>
 
-          <!-- Staff Gateway (Locked behind Staff Mode — hidden in Pupil View, tucked cleanly below Units of Study) -->
-          <div id="sidebar-staff-section" style="display: none; flex-direction: column; gap: 2px">
-            <details id="sidebar-staff-details" class="sidebar-staff-details">
-              <summary class="sidebar-staff-summary">
-                <span>Faculty &amp; Staff</span>
-                <i class="fa-solid fa-chevron-down sidebar-staff-chevron"></i>
-              </summary>
-              <div class="sidebar-staff-content">
-                <div class="sidebar-unit-group-label">Administration</div>
-                <div
-                  class="nav-item"
-                  id="nav-department-portal"
-                  onclick="window.switchView('department-portal')"
-                  style="opacity: 0.92"
-                >
-                  <i class="fa-solid fa-landmark" style="color: #60a5fa"></i>
-                  <span>Department Portal</span>
-                </div>
-                <a
-                  class="nav-item"
-                  id="nav-praise-postcards"
-                  href="/postcards.html"
-                  target="_blank"
-                  rel="noopener"
-                  style="opacity: 0.92; text-decoration: none; color: inherit"
-                >
-                  <i class="fa-solid fa-award" style="color: #fbbf24"></i>
-                  <span>Praise Postcards</span>
-                </a>
-                <div
-                  class="nav-item"
-                  id="nav-homework-studio"
-                  onclick="window.openHomeworkStudio && window.openHomeworkStudio()"
-                  style="opacity: 0.92"
-                >
-                  <i class="fa-solid fa-clipboard-list" style="color: #60a5fa"></i>
-                  <span>Homework Studio</span>
-                </div>
-                <div
-                  class="nav-item"
-                  id="nav-cover-studio"
-                  onclick="window.openCoverStudio && window.openCoverStudio()"
-                  style="opacity: 0.92"
-                >
-                  <i class="fa-solid fa-envelope-open-text" style="color: #fbbf24"></i>
-                  <span>Cover Studio</span>
-                </div>
-                <!-- Verified-Staff-Only Tools Mount (injected dynamically only after passkey verification) -->
-                <div
-                  id="sidebar-verified-staff-tools"
-                  style="display: flex; flex-direction: column; gap: 2px"
-                ></div>
-              </div>
-            </details>
-          </div>
+          <!-- Staff Gateway (Injected dynamically only when desktop Teacher Mode is active — never rendered in Pupil View or static HTML ahead of Dashboard) -->
+          <div id="sidebar-staff-section" style="display: none; flex-direction: column; gap: 2px"></div>
         </nav>
 
         <!-- Bottom Tools Cluster: Discreet Staff Lock -->
@@ -892,9 +844,14 @@
               ></span>
             </div>
             <button class="back-btn" id="header-back-btn" style="display: none">
-              <i class="fa-solid fa-arrow-left"></i> <span>Dashboard</span>
+              <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> <span>Dashboard</span>
             </button>
-            <div class="breadcrumbs" id="header-breadcrumbs" style="display: none"></div>
+            <nav
+              class="breadcrumbs"
+              id="header-breadcrumbs"
+              aria-label="Breadcrumb"
+              style="display: none"
+            ></nav>
           </div>
           <!-- Global Keyword & Lesson Quick-Search Bar -->
           <div
@@ -1151,26 +1108,119 @@
               <span class="btn-text" id="copy-class-link-label">Share</span>
             </button>
 
-            <!-- Verified Staff Only: Global Homework Studio & Teacher Diary Shortcut -->
-            <button
-              type="button"
-              id="btn-header-homework-studio"
-              class="header-tool-btn"
-              onclick="window.openHomeworkStudio && window.openHomeworkStudio()"
-              title="Open Homework Studio &amp; Teacher Diary (pre-loads current lesson)"
-              aria-label="Open Homework Studio"
-              style="
-                display: none;
-                white-space: nowrap;
-                border-color: rgba(37, 99, 235, 0.45);
-                color: #1d4ed8;
-                background: rgba(239, 246, 255, 0.85);
-                font-weight: 700;
-              "
+            <!-- Compact Teacher Tools Dropdown (Desktop Teacher Mode only; groups Praise Postcards, Homework & Cover Studios cleanly) -->
+            <div
+              id="header-teacher-tools-wrap"
+              class="hh-teacher-tools-wrap hh-public-teacher-only"
+              style="position: relative; display: none"
             >
-              <i class="fa-solid fa-clipboard-list"></i>
-              <span class="btn-text">Homework Studio</span>
-            </button>
+              <button
+                type="button"
+                id="btn-header-teacher-tools"
+                class="header-tool-btn hh-teacher-tools-trigger"
+                popovertarget="teacher-tools-popover"
+                aria-controls="teacher-tools-popover"
+                aria-expanded="false"
+                title="Teacher Tools: Praise Postcards, Teachers Hub, Planner, Department Portal &amp; Staff Studios"
+                aria-label="Teacher Tools menu"
+              >
+                <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+                <span class="btn-text">Teacher Tools</span>
+                <i
+                  class="fa-solid fa-chevron-down hh-da-caret"
+                  aria-hidden="true"
+                  style="font-size: 0.62rem; opacity: 0.65"
+                ></i>
+              </button>
+
+              <div
+                id="teacher-tools-popover"
+                class="header-native-popover hh-teacher-tools-popover"
+                popover="auto"
+                aria-label="Teacher Tools"
+              >
+                <div class="hh-da-section">
+                  <div class="hh-da-section-head">Classroom &amp; Department</div>
+                  <div class="hh-da-stack">
+                    <a
+                      href="/praise-postcards/"
+                      id="btn-header-praise-postcards"
+                      class="header-tool-btn hh-da-row-btn hh-tt-link"
+                    >
+                      <i class="fa-solid fa-award" style="color: #d97706" aria-hidden="true"></i>
+                      <span class="btn-text">Praise Postcards</span>
+                    </a>
+                    <a
+                      href="/schools/"
+                      class="header-tool-btn hh-da-row-btn hh-tt-link"
+                      onclick="if(window.switchView){event.preventDefault();window.switchView('schools', null, false, { forceSchoolsPath: true });}"
+                    >
+                      <i
+                        class="fa-solid fa-chalkboard-user"
+                        style="color: #0284c7"
+                        aria-hidden="true"
+                      ></i>
+                      <span class="btn-text">Teachers &amp; Schools Hub</span>
+                    </a>
+                    <a
+                      href="/planner/"
+                      class="header-tool-btn hh-da-row-btn hh-tt-link"
+                      onclick="if(window.switchView){event.preventDefault();window.switchView('planner');}"
+                    >
+                      <i class="fa-solid fa-route" style="color: #059669" aria-hidden="true"></i>
+                      <span class="btn-text">KS3&ndash;GCSE Planner</span>
+                    </a>
+                    <button
+                      type="button"
+                      class="header-tool-btn hh-da-row-btn"
+                      onclick="window.switchView && window.switchView('department-portal')"
+                    >
+                      <i class="fa-solid fa-landmark" style="color: #1d4ed8" aria-hidden="true"></i>
+                      <span class="btn-text">Department Portal</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div
+                  class="hh-da-section hh-da-section-last"
+                  id="hh-tt-verified-section"
+                >
+                  <div class="hh-da-section-head">Staff Studios</div>
+                  <div class="hh-da-stack">
+                    <button
+                      type="button"
+                      id="btn-header-homework-studio"
+                      class="header-tool-btn hh-da-row-btn"
+                      onclick="window.openHomeworkStudio && window.openHomeworkStudio()"
+                      title="Open Homework Studio &amp; Teacher Diary (pre-loads current lesson)"
+                      aria-label="Open Homework Studio"
+                    >
+                      <i
+                        class="fa-solid fa-clipboard-list"
+                        style="color: #2563eb"
+                        aria-hidden="true"
+                      ></i>
+                      <span class="btn-text">Homework Studio</span>
+                    </button>
+                    <button
+                      type="button"
+                      id="btn-header-cover-studio"
+                      class="header-tool-btn hh-da-row-btn"
+                      onclick="window.openCoverStudio && window.openCoverStudio()"
+                      title="Open 60-Second Cover Studio"
+                      aria-label="Open Cover Studio"
+                    >
+                      <i
+                        class="fa-solid fa-envelope-open-text"
+                        style="color: #d97706"
+                        aria-hidden="true"
+                      ></i>
+                      <span class="btn-text">Cover Studio</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
 
             <!-- Discreet Staff Login / Sign-Out Button (Unlocks Homework Studio & Lesson HW pills) -->
             <button

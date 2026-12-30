@@ -474,16 +474,62 @@ export function bindEvents() {
   // Unified Display & Access Popover legacy fallback (native popover="auto" handles modern browsers)
   const displayAccessBtn = document.getElementById('btn-display-access');
   const displayAccessPopover = document.getElementById('display-access-popover');
-  if (displayAccessBtn && displayAccessPopover && !supportsNativePopover) {
-    displayAccessPopover.style.display = 'none';
-    displayAccessBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      displayAccessPopover.style.display =
-        displayAccessPopover.style.display === 'none' ? 'block' : 'none';
-    });
-    document.addEventListener('click', (e) => {
-      if (!displayAccessBtn.contains(e.target) && !displayAccessPopover.contains(e.target)) {
-        displayAccessPopover.style.display = 'none';
+  if (displayAccessBtn && displayAccessPopover) {
+    if (supportsNativePopover) {
+      displayAccessPopover.addEventListener('toggle', (e) => {
+        displayAccessBtn.setAttribute('aria-expanded', e.newState === 'open' ? 'true' : 'false');
+      });
+    } else {
+      displayAccessPopover.style.display = 'none';
+      displayAccessBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const opening = displayAccessPopover.style.display === 'none';
+        displayAccessPopover.style.display = opening ? 'block' : 'none';
+        displayAccessBtn.setAttribute('aria-expanded', opening ? 'true' : 'false');
+      });
+      document.addEventListener('click', (e) => {
+        if (!displayAccessBtn.contains(e.target) && !displayAccessPopover.contains(e.target)) {
+          displayAccessPopover.style.display = 'none';
+          displayAccessBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+  }
+
+  // Compact Teacher Tools Dropdown Popover (aria-expanded sync + auto-close on selection + fallback)
+  const teacherToolsBtn = document.getElementById('btn-header-teacher-tools');
+  const teacherToolsPopover = document.getElementById('teacher-tools-popover');
+  if (teacherToolsBtn && teacherToolsPopover) {
+    if (supportsNativePopover) {
+      teacherToolsPopover.addEventListener('toggle', (e) => {
+        teacherToolsBtn.setAttribute('aria-expanded', e.newState === 'open' ? 'true' : 'false');
+      });
+    } else {
+      teacherToolsPopover.style.display = 'none';
+      teacherToolsBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const opening = teacherToolsPopover.style.display === 'none';
+        teacherToolsPopover.style.display = opening ? 'block' : 'none';
+        teacherToolsBtn.setAttribute('aria-expanded', opening ? 'true' : 'false');
+      });
+      document.addEventListener('click', (e) => {
+        if (!teacherToolsBtn.contains(e.target) && !teacherToolsPopover.contains(e.target)) {
+          teacherToolsPopover.style.display = 'none';
+          teacherToolsBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && teacherToolsPopover.style.display !== 'none') {
+          teacherToolsPopover.style.display = 'none';
+          teacherToolsBtn.setAttribute('aria-expanded', 'false');
+          teacherToolsBtn.focus();
+        }
+      });
+    }
+    teacherToolsPopover.addEventListener('click', (e) => {
+      if (e.target.closest('button, a')) {
+        hideHeaderPopover(teacherToolsPopover);
+        teacherToolsBtn.setAttribute('aria-expanded', 'false');
       }
     });
   }

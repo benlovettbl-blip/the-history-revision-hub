@@ -125,6 +125,24 @@ if (!fs.existsSync(path.join(distDir, 'postcards.html'))) {
 if (!sitemap.includes(`<loc>${SITE_ORIGIN}/postcards</loc>`)) {
   seoErrors.push(`Missing from dist/sitemap.xml: ${SITE_ORIGIN}/postcards`);
 }
+const praiseLandingPath = path.join(distDir, 'praise-postcards', 'index.html');
+const praiseLandingCanonical = `${SITE_ORIGIN}/praise-postcards/`;
+if (!fs.existsSync(praiseLandingPath)) {
+  seoErrors.push('Missing Praise Postcards landing page: dist/praise-postcards/index.html');
+} else {
+  const plHtml = fs.readFileSync(praiseLandingPath, 'utf8');
+  if (!plHtml.includes(`rel="canonical" href="${praiseLandingCanonical}"`)) {
+    seoErrors.push(
+      `Canonical mismatch on dist/praise-postcards/index.html (expected ${praiseLandingCanonical})`,
+    );
+  }
+}
+if (!sitemap.includes(`<loc>${praiseLandingCanonical}</loc>`)) {
+  seoErrors.push(`Missing from dist/sitemap.xml: ${praiseLandingCanonical}`);
+}
+if (!hasHeaderRule('praise-postcards')) {
+  seoErrors.push('Missing edge cache rule in _headers for /praise-postcards*');
+}
 // Verify /schools/, /international/, and /planner/ static SEO pages (100% free sharing)
 for (const hubMeta of [SCHOOLS_SEO_PAGE, INTERNATIONAL_SEO_PAGE, PLANNER_SEO_PAGE]) {
   const hubPath = path.join(distDir, hubMeta.slug, 'index.html');
