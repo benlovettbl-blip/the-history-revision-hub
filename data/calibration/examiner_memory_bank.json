@@ -531,7 +531,8 @@
       },
       "examiner_rules": [
         "Must be continuous prose — bullet-point lists cap below Level 3.",
-        "Three clear, developed features tied directly to the prompt focus secure 6/6 (Summer 2025 J198/01 Exemplar 1); zero AO3 reliability."
+        "Three clear, developed features tied directly to the prompt focus secure 6/6 (Summer 2025 J198/01 Exemplar 1); zero AO3 reliability.",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): OCR applies generous positive marking on Q2 (6m) — three concise developed points (~75-85w total) already achieve full 6/6 Level 3 even without exhaustive dates/figures (do not over-penalise minor omissions into Level 2)."
       ]
     },
     "ocr_passage_10": {
@@ -547,7 +548,8 @@
       },
       "examiner_rules": [
         "No requirement to evaluate Passage A reliability or provenance — 5 AO1 + 5 AO3 Limb 1 only.",
-        "Never split into separate 'source paragraph' vs 'knowledge paragraph'; weave Passage A quotes and AO1 inside every paragraph."
+        "Never split into separate 'source paragraph' vs 'knowledge paragraph'; weave Passage A quotes and AO1 inside every paragraph.",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): Real OCR J198/01 Q3 scripts credit relevant comparative Greek warfare examples (e.g. Thermopylae terrain/phalanx linked back to Salamis) positively inside Level 5 — do not cap valid cross-battle AO1 strictly to battle-specific naval facts."
       ]
     },
     "ocr_passage_15": {
@@ -643,7 +645,8 @@
       },
       "examiner_rules": [
         "0 marks for AO3 source reliability on Q9/14/19; 3 developed areas linked to prompt wording earn full Level 5 (Summer 2025 J198/01 Exemplar 3).",
-        "Stop strictly at 11 minutes so the 20-mark essay receives its full 24 minutes."
+        "Stop strictly at 11 minutes so the 20-mark essay receives its full 24 minutes.",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): Under positive best-fit marking, minor factual slips (e.g. Granicus crossing phrasing or omitting Patroclus's name) do not prevent a three-area comparative answer from reaching Level 5 (9-10/10)."
       ]
     },
     "ocr_depth_essay_20": {
@@ -660,7 +663,8 @@
       "examiner_rules": [
         "0 SPaG marks on Depth Study Q10/15/20*.",
         "Half of the marks (10/20) are AO3: omitting contextual source comparison/evaluation caps scripts in Level 2/3.",
-        "Ban 'Augustan propaganda' / 'all Romans xenophobic', Alexander battle mix-ups, and feature-film myths; tie Octavian's commemoration of Actium / source genres directly to argument."
+        "Ban 'Augustan propaganda' / 'all Romans xenophobic', Alexander battle mix-ups, and feature-film myths; tie Octavian's commemoration of Actium / source genres directly to argument.",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): OCR rewards strong author-context comparison (e.g. Polybius's eyewitness access and military background vs Livy's later date) warmly inside Level 5 (16/20+), even where chronological slips occur in passing; always preserve HistoryStep's factual accuracy while keeping natural author/genre analysis."
       ]
     }
   },
@@ -767,7 +771,8 @@
       },
       "examiner_rules": [
         "Focus purely on factual recall and description (AO1) — zero need for analysis or conclusion.",
-        "Zero SPaG marks on Cambridge IGCSE History."
+        "Zero SPaG marks on Cambridge IGCSE History.",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): Generalised slogans ('stable Germany', 'minimal navy') or unsupported claims score 1-2/4; every mark requires a specific, factually accurate detail (up to 4 valid items)."
       ]
     },
     "cie_p1_explain_6": {
@@ -782,7 +787,8 @@
       },
       "examiner_rules": [
         "Two separate paragraphs, each explicitly linking the factual cause to the outcome named in the question.",
-        "Avoid narrative storytelling — pure description caps at Level 2 (3/6)."
+        "Avoid narrative storytelling — pure description caps at Level 2 (3/6).",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): General references to tension/ethnicity without a specific named causal mechanism remain in Level 2 (2-3/6); Level 3 (4-5/6) requires one fully explained causal link, and Level 4 (6/6) requires two."
       ]
     },
     "cie_p1_agree_10": {
@@ -797,7 +803,8 @@
       },
       "examiner_rules": [
         "Must explicitly explain arguments FOR and AGAINST the statement before reaching a reasoned conclusion.",
-        "Conclusion must weigh relative importance/extent rather than merely repeating points."
+        "Conclusion must weigh relative importance/extent rather than merely repeating points.",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): Two-sided identification or assertion stays in Level 2-3 (3-5/10), NOT Level 4. A balanced 2+1 explanation with only a summary conclusion sits at Level 3-4 (5-8/10) — even 287-593w balanced essays stop at Level 4 (8/10) unless the conclusion delivers sustained evaluative weighing proving WHY one factor outweighed or enabled the other to unlock Level 5 (10/10)."
       ]
     },
     "cie_p2_source_7": {
@@ -812,7 +819,8 @@
       },
       "examiner_rules": [
         "Always link provenance (who, when, audience, purpose) to historical context — never write generic bias boilerplate.",
-        "Quote briefly from the source to anchor every deduction."
+        "Quote briefly from the source to anchor every deduction.",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): On Compare [7m], sequential summaries asserting 'similar meaning' or naive 'photo beats cartoon' claims stay at Level 1 (1/7). On Cartoon Message [8m], naming all depicted powers caps at Level 4 (6/8) unless the overarching cartoonist point of view is explained for Level 5 (7-8/8). On Believe/Utility [8m], cross-referencing reaches Level 5 (6/8); explicit 'unflattering admission' motive reasoning unlocks Level 6 (7/8) and provenance-era context unlocks Level 7 (8/8)."
       ]
     },
     "cie_p2_hypothesis_9": {
@@ -871,7 +879,8 @@
         "low_tier": { "min": 25, "max": 50, "note": "1-2/6: simple paraphrase of extract content." }
       },
       "examiner_rules": [
-        "Focus solely on the provided extract — zero credit for arguing with the author using own knowledge."
+        "Focus solely on the provided extract — zero credit for arguing with the author using own knowledge.",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): Level 3 (5-6/6) requires analysing HOW the author creates the impression (language/tone, emphasis, and especially selective omission of counter-context), never quoting alone."
       ]
     },
     "igcse_edexcel_effects_8": {
@@ -885,7 +894,8 @@
         "low_tier": { "min": 35, "max": 70, "note": "1-3/8: simple general assertions." }
       },
       "examiner_rules": [
-        "Must explain TWO distinct effects — a single effect is capped at 4/8."
+        "Must explain TWO distinct effects — a single effect is capped at 4/8.",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): Keep effects distinct and exact (e.g. Reichstag Fire Decree powers vs Enabling Act passage — conflating them or omitting dates/figures drops to Level 2 4/8)."
       ]
     },
     "igcse_edexcel_essay_16": {
@@ -900,7 +910,8 @@
       },
       "examiner_rules": [
         "Must address THREE aspects (e.g., 2 stimulus points + 1 own aspect) to unlock Level 4 (13-16).",
-        "No SPaG marks on 4HI1."
+        "No SPaG marks on 4HI1.",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): Conclusions must synthesise ONLY factors developed inside the body paragraphs (never introduce unargued external factors for the first time in the final sentence)."
       ]
     },
     "igcse_edexcel_features_6": {
@@ -914,7 +925,8 @@
         "low_tier": { "min": 22, "max": 48, "note": "1-2/6: simple general statement." }
       },
       "examiner_rules": [
-        "One feature alone is capped at 3/6."
+        "One feature alone is capped at 3/6.",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): Under Pearson 4HI1 positive marking, two developed features with strong overall knowledge still achieve Level 3 (5/6) even if a minor supporting role/date slip occurs (e.g. Trotsky's Commissar of War date)."
       ]
     },
     "igcse_edexcel_crossref_8": {
@@ -928,7 +940,8 @@
         "low_tier": { "min": 40, "max": 75, "note": "1-2/8: summarises sources separately without cross-referencing." }
       },
       "examiner_rules": [
-        "Must explicitly identify BOTH agreement and difference to access 5+ marks."
+        "Must explicitly identify BOTH agreement and difference to access 5+ marks.",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): Explicitly signal the DEGREE of support ('mainly disagrees, though agrees on...') using paired quotations from Sources A and B to lock top Level 3 (7-8/8)."
       ]
     },
     "igcse_edexcel_interp_16": {
@@ -942,7 +955,8 @@
         "low_tier": { "min": 75, "max": 135, "note": "3-6/16: paraphrases extract with limited context." }
       },
       "examiner_rules": [
-        "Integrate source differences and contextual knowledge directly to test the extract's interpretation."
+        "Integrate source differences and contextual knowledge directly to test the extract's interpretation.",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): Real 4HI1 Level 4 scripts (13-16/16) earn top-band credit via balanced synthesis of Extract C + Sources A/B + own contextual knowledge without requiring explicit factor-ranking formulae (prioritising factors is optional per June 2023 PEF)."
       ]
     },
     "igcse_edexcel_compare_6": {

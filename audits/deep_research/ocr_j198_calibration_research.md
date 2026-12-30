@@ -203,3 +203,20 @@ Depth Study sections cover *Alexander the Great, 356–323 BC* (J198/01 Section 
 | **Period Q5\* / Depth Q10/15/20\*** | 20m (+5 / 0 SPaG) | Summer 2024 Q15 Exemplar 2 (Level 3) ≈ **~285w** | **360–460w** |
 
 *Critical Rule Confirmed:* Period Study Q3 (`10m`) requires `"what can we learn"` using Passage A + own knowledge (zero reliability/bias commentary); Period Study Q4 (`15m`) tests second-order concepts; Depth Study Q10/15/20\* carries 0 SPaG and 10/20 AO3 marks comparing prescribed ancient sources by name/genre/context **without** book/chapter citations (`Plutarch`, NOT `Plutarch 53`).
+
+---
+
+## Double-Blind Standardisation Audit (30 December 2026)
+
+*Methodology & Copyright Hygiene:* 15 anonymised, randomly shuffled scripts (**5 real publicly available OCR `J198` Summer 2025 Examiners' Report exemplars** — Q2 `6/6`, Q3 `10/10` extract, Q19 `10/10`, Q10* `16/20` extract, and Q13 `5/5` — plus **10 disguised HistoryStep models**: 5 Summative Mock WAGOLLs and 5 In-Lesson Top Models) were graded blind by isolated subagents enforcing OCR's locked AO ratios (`5:5:10` on Depth 20m, zero reliability credit on Period Q3/Q4, `+5 SPaG` ONLY on Period Q5*). *(Availability note: OCR restricts full Candidate Exemplar booklets behind Teach Cambridge, so open-web real script sample size is `n = 5`.)* Temporary downloaded PDFs and scripts were deleted immediately after scoring (zero copyrighted prose retained).
+
+### 1. Real Official OCR J198 Exemplar Agreement (`n = 5`)
+* **Exact Level Agreement:** **1 / 5 (20.0%)** · **Within ±1 Level:** **3 / 5 (60.0%)**.
+* **Calibration Bias:** **Mean signed level error = `-1.400`** (all 4 misses were **strictly harsher** than official OCR examiners: `Q13` exact `L3 4/5`, `Q19` `-1L`, `Q2` `-1L`, `Q10* extract` `-2L`, `Q3 extract` `-3L`).
+* **Key Insight Locked into `examiner_memory_bank.json`:** Real OCR examiners apply markedly **more generous positive marking** than our blind rubric assumed — rewarding concise 3-point `Q2 6m` prose (`79w` = `6/6`), comparative cross-battle AO1 on `Q3 10m` (`Thermopylae` linked to `Salamis`), minor factual slips inside developed `Q19 10m` answers, and genuine author-context comparison (`Polybius` vs `Livy`) inside `Q10* 20m` Level 5.
+
+### 2. Blind Evaluation of HistoryStep's Own Disguised Models (`n = 10`)
+| HistoryStep Surface | Sampled Models | Blind Examiner Verdict | Key Finding |
+| :--- | :--- | :--- | :--- |
+| **Summative Mock WAGOLLs (`n = 5`)** | `alex 20m (417w)`, `rome 20m (385w)`, `cleo 10m (200w)`, `cleo 5m (105w)`, `pers 15m (286w)` | **5 / 5 Level 5 / Full (`19/20`, `19/20`, `10/10`, `5/5`, `14/15`)** | 100% unambiguous top-band models. |
+| **In-Lesson Top Models (`n = 5`)** | `pers 15m (226w)`, `cleo 10m (162w)`, `rome 20m (333w)`, `alex 20m (343w)`, `cleo 5m (88w)` | **5 / 5 Level 5 / Full (`14/15`, `9/10`, `18/20`, `19/20`, `5/5`)** | **100% Level 5 / Top Band** even under ultra-strict blind grading — zero unit model bloat needed. |

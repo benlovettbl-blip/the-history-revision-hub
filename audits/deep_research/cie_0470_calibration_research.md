@@ -25,3 +25,27 @@
 ## 3. Examiner Takeaways
 - Real Cambridge **High** Paper 1(c) answers can reach 8/10 around ~287w while missing Level 5 solely because they lacked a weighed `"how far"` conclusion — concise, balanced 220–295w models with a sharp final verdict hit 10/10 cleanly.
 - On Paper 2, high-band candidates pair short verbatim quotes with provenance/purpose and contextual knowledge rather than drifting into long narrative retelling.
+
+---
+
+## Double-Blind Standardisation Audit (30 December 2026)
+
+*Methodology & Copyright Hygiene:* 45 anonymised, randomly shuffled scripts (**32 real official Cambridge `0470/0977` Example Candidate Responses** — 16 Paper 1 and 16 Paper 2 — plus **13 disguised HistoryStep models**: 6 Summative Mock WAGOLLs and 7 In-Lesson Top Models) were stripped of all marks, tiers, and commentaries and graded blind by isolated subagents using HistoryStep's calibration files. Temporary official PDFs (including Paper 4 March 2020 ECR) and scripts were deleted immediately after scoring (zero copyrighted prose retained).
+
+### 1. Real Cambridge Candidate Script Agreement (`n = 32`)
+* **Exact Level Agreement:** **22 / 32 (68.8%)** (Paper 1: `10/16 = 62.5%`; Paper 2: `12/16 = 75.0%`).
+* **Within ±1 Level:** **32 / 32 (100.0%)** · **Within ±2 Marks:** **31 / 32 (96.9%)** · **Within ±1 Mark:** **23 / 32 (71.9%)**.
+* **Calibration Bias:** **Mean signed level error = `+0.250`** (`+0.563` marks; `9` of `10` level misses were `+1L` too generous!) — showing HistoryStep's examiners were **marking Cambridge Paper 1 `10m`/`6m`/`4m` and Paper 2 compare/cartoon/believe too generously**.
+* **Exact Boundary Refinements Locked into `examiner_memory_bank.json`:**
+  1. **P1(a) `4m`:** Generalised slogans or unsupported points score `1–2/4`; every mark requires a specific accurate detail.
+  2. **P1(b) `6m`:** General references without a named causal mechanism remain in Level 2 (`2–3/6`).
+  3. **P1(c) `10m`:** Two-sided assertion stays in Level 2–3 (`3–5/10`); balanced `2+1` explanation with a summary conclusion sits in Level 3–4 (`5–8/10`); even `287–593w` essays stop at Level 4 (`8/10`) unless the conclusion delivers sustained evaluative weighing for Level 5 (`10/10`).
+  4. **P2 Compare `7m`:** Sequential summaries asserting `"similar meaning"` or naive `"photo beats cartoon"` stay in Level 1 (`1/7`).
+  5. **P2 Cartoon `8m`:** Naming all depicted powers caps at Level 4 (`6/8`) unless the cartoonist's overarching POV is explained for Level 5 (`7–8/8`).
+  6. **P2 Believe/Utility `8m`:** Cross-referencing hits Level 5 (`6/8`); explicit `"unflattering admission"` motive analysis unlocks Level 6 (`7/8`); provenance-era context unlocks Level 7 (`8/8`).
+
+### 2. Blind Evaluation of HistoryStep's Own Disguised Models (`n = 13`)
+| HistoryStep Surface | Sampled Models | Blind Examiner Verdict | Key Finding |
+| :--- | :--- | :--- | :--- |
+| **Summative Mock WAGOLLs (`n = 6`)** | `P1(b) 6m`, `P1(c) 10m`, `P2 7m`, `P2 9m`, `P4(a) 15m`, `P4(b) 25m` | **6 / 6 Top Level (`6/6`, `10/10`, `7/7`, `9/9`, `14/15`, `23/25`)** | 100% locked at top band blind. |
+| **In-Lesson Top Models (`n = 7`)** | `ger l1 q2`, `usa l3 q2`, `rus l1 q3`, `ger l1 q3`, `core l2 q3`, `ger l3 q3`, `core l5 q3` | **7 / 7 Top Level (`6/6`, `14/15`, `9/10`, `10/10`, `9/9`, `24/25`, `7/7`)** | Caught 1 paraphrased repetition + missing 1905 trigger in `cie_russia_l1_q3` — fixed cleanly (`$0.00` TTS). |
