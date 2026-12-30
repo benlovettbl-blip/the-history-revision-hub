@@ -4550,4 +4550,676 @@ export const MASTERPIECES_DATA = [
       "reveal": "“Eventually every wall falls” — painted before November 1989 and literally splitting open right beneath the crane hook."
     }
   },
+  {
+    "id": "alexander_mosaic_pompeii",
+    "weekTitle": "Masterpiece Archive · Ancient Worlds",
+    "title": "The Alexander Mosaic",
+    "artist": "Roman Mosaic Workshop (after a Greek painting)",
+    "artistDates": "c. 100 BC (original c. 315 BC)",
+    "date": "c. 100 BC",
+    "medium": "Stone and glass tesserae floor mosaic",
+    "location": "House of the Faun, Pompeii (National Archaeological Museum, Naples)",
+    "dimensions": "272 cm × 513 cm",
+    "image": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
+    "curatorBadge": "Ancient Greece & Persia · Battle of Issus / Gaugamela",
+    "curatorHook": "Over a million tiny stone cubes freeze bareheaded Alexander charging straight at King Darius III, whose empty hand reaches back for a fallen guard.",
+    "thematicLinks": [
+      "Alexander the Great & the Fall of the Persian Empire",
+      "Ancient Military Propaganda & Macedonian Sarissa Tactics",
+      "Pompeii & Roman Reception of Greek History"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Compare Alexander’s face and posture on the left with Darius III standing in his chariot on the right.",
+        "teacherHint": "Alexander rides bareheaded locking eyes ahead; Darius looks back in alarm with one hand outstretched."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why did the artist place the driver’s whip, slanting pikes, and plunging horses all driving right?",
+        "teacherHint": "Strong diagonal lines build cinematic movement and force viewers to feel Darius’s defeat."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: Does this floor mosaic celebrate Alexander’s unstoppable genius — or ask viewers to pity a defeated king?",
+        "teacherHint": "Point to the human tragedy of the dying Persian guard and the soldier reflected in his own shield."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Look down near the spinning chariot wheel beneath the plunging black horses — what astonishing reflection did the mosaicist build?",
+      "reveal": "A fallen Persian soldier stares directly into his own polished bronze shield, showing his face reflected in tiny stone cubes."
+    }
+  },
+  {
+    "id": "cleopatra_berlin_bust",
+    "weekTitle": "Masterpiece Archive · Ptolemaic Egypt",
+    "title": "Marble Portrait Head of Cleopatra VII",
+    "artist": "Hellenistic Royal Sculptor (attributed)",
+    "artistDates": "c. 40–30 BC",
+    "date": "c. 40–30 BC",
+    "medium": "Carved marble",
+    "location": "Antikensammlung, Altes Museum, Berlin",
+    "dimensions": "Height c. 29 cm",
+    "image": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
+    "curatorBadge": "Ptolemaic Egypt · Politics & Royal Image",
+    "curatorHook": "No Hollywood eyeliner or jewelled cobra — just cool white marble, a hooked nose matching her coins, and the wide Greek royal diadem.",
+    "thematicLinks": [
+      "Cleopatra VII & Ptolemaic Rule in Egypt",
+      "Augustan Propaganda vs Contemporary Royal Portraits",
+      "Hellenistic Monarchy & Women in Ancient Politics"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Spot three details that make this portrait look very different from modern films about Cleopatra.",
+        "teacherHint": "Plain wide cloth diadem, braided melon hairstyle without jewellery, strong un-idealised nose and jaw."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why does matching this carved head to silver coins help historians identify an unlabelled statue?",
+        "teacherHint": "Her coins carry both her name and this distinctive nose, chin, hairstyle, and royal diadem."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: Why did Roman writers after 30 BC paint Cleopatra as an exotic seductress instead of a cool-headed monarch?",
+        "teacherHint": "Augustus framed the civil war against Antony as a fight against a dangerous foreign queen."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Which plain cloth detail wrapped above her forehead proves she claimed Greek royal authority rather than Roman office?",
+      "reveal": "The wide Hellenistic diadem ribbon — worn by Alexander the Great’s successors across the eastern Mediterranean."
+    }
+  },
+  {
+    "id": "rome_villanovan_hut_urn",
+    "weekTitle": "Masterpiece Archive · Early Rome",
+    "title": "Villanovan Bronze Hut Urn",
+    "artist": "Iron Age Central Italian Metalworker",
+    "artistDates": "9th–8th century BC",
+    "date": "9th–8th century BC",
+    "medium": "Hammered and riveted bronze",
+    "location": "Archaeological Museum (Iron Age Latium/Etruria)",
+    "dimensions": "Miniature cinerary vessel",
+    "image": "/images/ocr_ancient/rome_villanovan_hut_urn.jpg",
+    "curatorBadge": "Foundations of Rome · Archaeology vs Legend",
+    "curatorHook": "Before marble forums or Romulus and Remus, early central Italians buried wealthy leaders’ ashes inside miniature riveted bronze huts.",
+    "thematicLinks": [
+      "Origins of Rome: Myth vs Archaeology (Palatine Huts)",
+      "Villanovan & Etruscan Burial Practices",
+      "Wealth, Craft & Social Hierarchy in Early Latium"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Which real house features did the metalworker copy straight onto this small bronze container?",
+        "teacherHint": "Round wall, sloping roof, crossed horned ridge poles, and a latched doorway."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why does comparing this urn to clay examples help prove social inequality long before Rome had kings?",
+        "teacherHint": "Only rich families could afford skilled smiths hammering and riveting imported bronze sheets."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: What do archaeologists learn from a tiny hut urn that Roman legends about Romulus hide?",
+        "teacherHint": "Early Rome grew gradually from ordinary Iron Age farming villages, not an instant marble city."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Spot the little metal loops flanking the open doorway on the left — what everyday home feature are they copying?",
+      "reveal": "A wooden door bar! Families inserted a tiny metal pin through the loops to lock the deceased’s ashes safely inside their miniature home."
+    }
+  },
+  {
+    "id": "stonehenge_aerial_1928",
+    "weekTitle": "Masterpiece Archive · Prehistoric Britain",
+    "title": "Stonehenge from the Sky (1928)",
+    "artist": "Royal Air Force Aerial Photography Unit",
+    "artistDates": "12 July 1928",
+    "date": "12 July 1928",
+    "medium": "Silver gelatin aerial photograph (1,000 ft)",
+    "location": "Salisbury Plain, Wiltshire (Crown Copyright Expired)",
+    "dimensions": "Archival reconnaissance plate",
+    "image": "/units/ks2_stone_to_iron_age/assets/stonehenge_aerial_henge_ditch_1928.jpg",
+    "curatorBadge": "Stone Age to Iron Age · Aerial Archaeology",
+    "curatorHook": "Cars parked metres from the stones, WWI sheds up top — and a ring of tiny white chalk dots almost invisible from the ground.",
+    "thematicLinks": [
+      "Neolithic Britain & Monument Building",
+      "How Aerial Photography Unlocks Hidden Archaeology",
+      "Changing Heritage Protection (1928 vs Today)"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Spot two details in this photo that show it was taken in 1928 — not 3000 BC or today.",
+        "teacherHint": "Vintage motorcars parked beside the road, WWI aircraft hangars top-left, and the white RAF ink stamp."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why can a camera 1,000 feet up reveal ancient clues that hikers walking right past miss?",
+        "teacherHint": "Height lets the circular ditch, bank, and ring of white chalk Aubrey Holes stand out as a complete pattern."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: Should visitors still be allowed to park right beside ancient monuments like in 1928?",
+        "teacherHint": "Balance close access and wonder against protecting fragile chalk earthworks and archaeology."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Count along the curved bank left of the standing stones — what are those neat tiny white dots?",
+      "reveal": "The 56 Aubrey Holes! Neolithic builders dug them around 3000 BC using antler picks — long before the famous big stone circle stood."
+    }
+  },
+  {
+    "id": "palenque_temple_inscriptions",
+    "weekTitle": "Masterpiece Archive · Maya World",
+    "title": "Temple of the Inscriptions, Palenque",
+    "artist": "Classic Maya Royal Architects & Carvers",
+    "artistDates": "7th century AD (d. AD 683)",
+    "date": "c. AD 683",
+    "medium": "Stepped limestone pyramid and carved sanctuary",
+    "location": "Palenque, Chiapas, Mexico",
+    "dimensions": "Height c. 22.8 m (9 stepped layers)",
+    "image": "/units/ks2_maya_civilisation/assets/palenque_temple_of_inscriptions.jpg",
+    "curatorBadge": "Classic Maya · Royal Tombs & Engineering",
+    "curatorHook": "Nine steep limestone tiers rising from the rainforest — hiding a secret rubble-packed stair diving straight to King Pakal’s jade tomb.",
+    "thematicLinks": [
+      "Classic Maya Cities & Rainforest Architecture",
+      "King K’inich Janaab’ Pakal & Maya Hieroglyphs",
+      "Maya Beliefs About the Nine Layers of the Underworld"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Count the stone layers stepping up from the lawn and spot the five dark doorways at the very top.",
+        "teacherHint": "Nine stepped terraces echo the nine levels of the Maya underworld."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why did Maya builders pack the hidden staircase leading to King Pakal’s tomb solid with stones and rubble?",
+        "teacherHint": "To guard the royal tomb and keep grave robbers out for more than a thousand years."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: How does this temple challenge the myth that rainforest civilisations were less advanced than desert empires?",
+        "teacherHint": "Over 600 carved glyph blocks, precise corbel vaulting, and multi-generational stone engineering."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "What tiny clue on the stone floor of the top room helped archaeologists discover Pakal’s hidden staircase in 1952?",
+      "reveal": "Carved finger-holes in a large stone slab! Lifting it revealed a secret stairway diving 25 metres underground to a jade-masked king."
+    }
+  },
+  {
+    "id": "crystal_palace_hyde_park_1851",
+    "weekTitle": "Masterpiece Archive · Victorian Britain",
+    "title": "The Crystal Palace in Hyde Park",
+    "artist": "Joseph Paxton (architect) · Hand-coloured lithograph",
+    "artistDates": "1851",
+    "date": "1851",
+    "medium": "Hand-coloured lithograph",
+    "location": "Hyde Park, London (Great Exhibition)",
+    "dimensions": "564 m long · over 900,000 sq ft of glass",
+    "image": "/units/ks2_victorian_britain/assets/banner_l5_crystal_palace_hyde_park_1851.jpg",
+    "curatorBadge": "Victorian Britain · The Great Exhibition (1851)",
+    "curatorHook": "Two hundred famous architects failed — then a head gardener sketched a giant iron-and-glass box tall enough to save Hyde Park’s elm trees.",
+    "thematicLinks": [
+      "The Great Exhibition of 1851 & Victorian Innovation",
+      "Prefabricated Iron & Glass Architecture",
+      "Leisure, Railways & Britain’s Industrial Empire"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Look closely at the roof shape and the crowd outside. What makes this building unlike castles or brick mills?",
+        "teacherHint": "Bright glass bays repeating like Lego, soaring barrel arch, and both carriages and walkers gathered outside."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why did cheap ‘one-shilling days’ matter so much during the summer of 1851?",
+        "teacherHint": "Railways and shilling tickets turned an elite showcase into a trip ordinary working families could afford."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: Who gained most from the Great Exhibition — British inventors, visiting families, or the countries whose treasures were displayed?",
+        "teacherHint": "Celebrate engineering brilliance while noting empire wealth stayed sharply unequal."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Why does one giant curved glass arch stick up high above the flat roof near the right?",
+      "reveal": "To save Hyde Park’s full-grown elm trees! Instead of chopping them down, Paxton arched the glass roof straight over their branches."
+    }
+  },
+  {
+    "id": "great_fire_london_1666",
+    "weekTitle": "Masterpiece Archive · Stuart London",
+    "title": "The Great Fire of London",
+    "artist": "Dutch School",
+    "artistDates": "c. 1666–1675",
+    "date": "c. 1666–1675",
+    "medium": "Oil on canvas",
+    "location": "London (Public Domain painting)",
+    "dimensions": "Landscape oil panorama",
+    "image": "/images/stuarts_civil_war/scw_great_fire_london_1666.jpg",
+    "curatorBadge": "Restoration London · Disaster & Rebuilding",
+    "curatorHook": "Flames swallow Old St Paul’s beneath a smoky pale moon while crammed wooden boats race across the Thames and the Tower stands safe.",
+    "thematicLinks": [
+      "The Great Fire of London (2–6 September 1666)",
+      "Eyewitness Evidence & Stuart Urban Disaster",
+      "Firebreaks & Rebuilding London in Brick and Stone"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Spot three ways Londoners are trying to escape or save their belongings in the dark.",
+        "teacherHint": "Wooden boats packed on the Thames, horse carts piled along the bank, families moving east past the Tower."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why did Old St Paul’s Cathedral burn even though its thick walls were made of stone?",
+        "teacherHint": "Its wooden roof timbers, surrounding scaffolding, and books stored inside caught fiercely."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: Which saved more of London — the wind dying down, or blowing up houses near the Tower to make empty firebreaks?",
+        "teacherHint": "Both played a role alongside the lucky break of thick stone walls at the Tower of London."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Look all the way to the far right edge — which famous stone fortress escaped untouched?",
+      "reveal": "The Tower of London! Soldiers cleared wide empty gaps with gunpowder to starve the fire before it could reach the castle walls."
+    }
+  },
+  {
+    "id": "akbarnama_fatehpur_sikri_1590",
+    "weekTitle": "Masterpiece Archive · Mughal India",
+    "title": "Akbar Returning to Fatehpur Sikri",
+    "artist": "Kesav Kalan (design) & Narsingh (painting)",
+    "artistDates": "c. 1590–1595",
+    "date": "c. 1590–1595",
+    "medium": "Opaque watercolour and gold on paper (Akbarnama)",
+    "location": "Victoria and Albert Museum, London",
+    "dimensions": "Illustrated manuscript folio",
+    "image": "/images/early_modern_empires/eme_l2_akbar_fatehpur.jpg",
+    "curatorBadge": "Mughal Empire · Royal Power & Collaboration",
+    "curatorHook": "Emperor Akbar leans from horseback to embrace his young son — while red ink at the bottom credits two named Hindu master artists.",
+    "thematicLinks": [
+      "Emperor Akbar & Mughal Governance of Diverse Peoples",
+      "Imperial Art Workshops & Cultural Blending",
+      "Comparing Early Modern Global Powers (1590s)"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "How does the painter make your eye jump straight to Emperor Akbar in such a crowded courtyard?",
+        "teacherHint": "Embroidered royal parasol, central horse, leaning greeting, and swirling crowds framing him."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "What does naming Hindu artists in red ink inside a Muslim emperor’s official book reveal about Mughal rule?",
+        "teacherHint": "Akbar built legitimacy through skilled collaboration, religious dialogue, and shared court prestige."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: Compare Akbar’s Fatehpur Sikri with Elizabethan London in 1590 — which empire commanded more wealth, scale, and diversity?",
+        "teacherHint": "Mughal India dwarfed Tudor England in population, trade wealth, and architectural scale."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Slide right down to the pale border beneath the golden elephants — what secret does the tiny red script reveal?",
+      "reveal": "The workshop’s credit line: ‘Design by Kesav Kalan, painting by Narsingh’ — proudly signing two Hindu masters inside the emperor’s chronicle."
+    }
+  },
+  {
+    "id": "tupaia_pacific_chart_1769",
+    "weekTitle": "Masterpiece Archive · Pacific Navigation",
+    "title": "Tupaia’s Chart of the Pacific",
+    "artist": "Tupaia of Raiatea (with HMS Endeavour copyists)",
+    "artistDates": "1769",
+    "date": "1769",
+    "medium": "Pen, ink, and wash on paper",
+    "location": "British Library (Add MS 21593 C), London",
+    "dimensions": "Cartographic manuscript sheet",
+    "image": "/images/tupaia_map_1769.jpg",
+    "curatorBadge": "Polynesian Wayfinding · Encounter & Empire",
+    "curatorHook": "Over seventy islands mapped across 4,000 kilometres from stars, swells, and pure memory — misread by Europeans for 250 years.",
+    "thematicLinks": [
+      "Indigenous Navigation & Polynesian Ocean Mastery",
+      "Captain Cook, HMS Endeavour & Cultural Encounter (1769)",
+      "How Historians Decode Non-European Primary Sources"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Find the two tiny sailing ships and read one paired English–Tahitian compass word around the border.",
+        "teacherHint": "Ships at Ulietea (Raiatea) and Otaheite (Tahiti); ‘N / Opatoerow’ at top, ‘E / Tatahieta’ at right."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why did European mapmakers call Tupaia’s positions ‘wrong’ for centuries — and what changed their minds?",
+        "teacherHint": "He layered shifting sailing routes from island to island rather than projecting one fixed overhead grid."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: Does Tupaia’s chart change who deserves the title ‘great navigator’ on the 1769 Endeavour voyage?",
+        "teacherHint": "European exploration depended deeply on Indigenous pilots, translators, and deep ocean knowledge."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Read the faint label paired with the letter ‘N’ right at the top border — why are two languages squeezed onto one map?",
+      "reveal": "‘Opatoerow’ is the Tahitian compass word translated alongside British North — proving this chart was born from live collaboration aboard HMS Endeavour."
+    }
+  },
+  {
+    "id": "promontory_golden_spike_1869",
+    "weekTitle": "Masterpiece Archive · American West",
+    "title": "The Golden Spike at Promontory Summit",
+    "artist": "Andrew J. Russell",
+    "artistDates": "1829–1902",
+    "date": "10 May 1869",
+    "medium": "Albumen silver print photograph",
+    "location": "Promontory Summit, Utah",
+    "dimensions": "Wet-collodion archival plate",
+    "image": "/images/american_west/unit_cover_promontory_1869.jpg",
+    "curatorBadge": "American West · Transcontinental Railroad (1869)",
+    "curatorHook": "Two rival engines touch noses and champagne flies — yet 12,000 Chinese builders and the Plains nations pushed aside vanish outside the lens.",
+    "thematicLinks": [
+      "The Transcontinental Railroad & Homestead Expansion",
+      "Hidden Labour: Chinese Workers on the Central Pacific",
+      "Impact of Railroads on Buffalo Herds & Indigenous Lands"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Compare the two locomotive chimneys and spot the carefully posed toast and handshake at the centre.",
+        "teacherHint": "Wood-burning funnel stack on left (Central Pacific) vs coal-burning straight stack on right (Union Pacific)."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Who is conspicuously missing from this celebratory crowd — and why did the photographer’s frame matter?",
+        "teacherHint": "Over 12,000 Chinese labourers blasted the Sierra Nevada tunnels, and Shoshone/Paiute/Plains peoples lost homelands."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: Is a photograph a ‘reliable’ source when it records a real event accurately — yet leaves out who built it?",
+        "teacherHint": "Photographs always reflect framing choices: what sits inside AND who is left outside the edge."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Follow the engine headlight on the left straight across to the man waving overhead — what drink seals the iron link?",
+      "reveal": "Champagne bottles clinking in mid-air above the two chief engineers shaking hands — staged specifically for Eastern newspapers."
+    }
+  },
+  {
+    "id": "ford_assembly_line_1913",
+    "weekTitle": "Masterpiece Archive · 1920s America",
+    "title": "Ford’s Moving Assembly Line (1913)",
+    "artist": "Ford Motor Company Official Photographer",
+    "artistDates": "1913",
+    "date": "1913",
+    "medium": "Silver gelatin industrial photograph",
+    "location": "Highland Park Plant, Michigan",
+    "dimensions": "Factory documentary print",
+    "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
+    "curatorBadge": "USA 1919–1941 · Mass Production & Boom",
+    "curatorHook": "Bolt trays bolted right at waist height slashed one job from twenty minutes to five — turning cars affordable and work exhausting.",
+    "thematicLinks": [
+      "Henry Ford, Model T & the 1920s Economic Boom",
+      "Division of Labour & Consumer Mass Production",
+      "Worker Turnover & the 1914 Five-Dollar Day"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Spot three design tricks visible inside this factory aisle meant to save every possible second.",
+        "teacherHint": "Waist-high parts bins, tightly spaced workers, moving rail, and overhead belt-drive power shafts."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why did Henry Ford suddenly double wages to $5 a day barely months after this photo was taken?",
+        "teacherHint": "Endless identical repetition drove huge staff turnover; higher pay kept men on the relentless line."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: Did the moving assembly line free ordinary Americans through cheap cars — or trap workers inside machines?",
+        "teacherHint": "Weigh consumer revolution (cheaper Model Ts, boom jobs) against deskilling and fierce monotony."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Look straight underneath the steel magneto discs along the near rail — why are the metal bins fixed right against the men’s waists?",
+      "reveal": "Zero walking wasted! Ford’s engineers timed every arm movement so workers never took a single step away from the moving track."
+    }
+  },
+  {
+    "id": "petrograd_womens_day_1917",
+    "weekTitle": "Masterpiece Archive · Russian Revolution",
+    "title": "International Women’s Day, Petrograd",
+    "artist": "Anonymous Russian Street Photographer",
+    "artistDates": "23 February / 8 March 1917",
+    "date": "February 1917",
+    "medium": "Archival documentary street photograph",
+    "location": "Petrograd (St Petersburg), Russia",
+    "dimensions": "Silver gelatin glass-plate print",
+    "image": "/images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg",
+    "curatorBadge": "Russia 1917 · Fall of the Tsar",
+    "curatorHook": "Tired textile workers halt a tram demanding bread — and look left: armed Tsarist soldiers stand quietly beside them instead of shooting.",
+    "thematicLinks": [
+      "The February Revolution (1917) & Collapse of Tsarism",
+      "Bread Shortages, WWI Exhaustion & Women’s Protest",
+      "Army Mutiny & History From Below"
+    ],
+    "starterQuestions": [
+      {
+        "step": 1,
+        "timeRange": "03:00 – 02:00",
+        "phaseName": "Forensic Look",
+        "badge": "Silent Observation",
+        "color": "#f59e0b",
+        "icon": "fa-magnifying-glass",
+        "question": "Look closely at the marchers, the stalled tram, and the uniformed men on the far left edge.",
+        "teacherHint": "Headscarved women fill the street; garrison soldiers stand calmly alongside them, not aiming weapons."
+      },
+      {
+        "step": 2,
+        "timeRange": "02:00 – 00:30",
+        "phaseName": "Turn & Talk",
+        "badge": "Paired Discussion",
+        "color": "#8b5cf6",
+        "icon": "fa-comments",
+        "question": "Why does the banner appeal to ‘workers AND soldiers’ rather than attacking the Tsar directly at first?",
+        "teacherHint": "A protest wins only when the garrison refuses to fire — turning a strike into a revolution."
+      },
+      {
+        "step": 3,
+        "timeRange": "00:30 – 00:00",
+        "phaseName": "Final Verdict",
+        "badge": "Classroom Consensus",
+        "color": "#ef4444",
+        "icon": "fa-gavel",
+        "question": "Discussion Prompt: Who truly ended 300 years of Romanov rule — party leaders in exile, or ordinary women queuing for bread?",
+        "teacherHint": "Later Soviet posters centred leaders, yet this street photo records the spontaneous crowds."
+      }
+    ],
+    "detectiveRiddle": {
+      "title": "The Curator’s Detective Challenge",
+      "riddle": "Scan the far left edge behind the headscarved women — what unexpected detail proves the Tsar’s grip was already cracking?",
+      "reveal": "Uniformed Imperial Russian soldiers standing peacefully beside the demonstrators instead of clearing the street with rifles."
+    }
+  },
 ];

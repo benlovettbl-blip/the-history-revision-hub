@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-30T03:59:20.754Z",
+  "updatedAt": "2026-12-30T11:53:20.094Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -289599,6 +289599,90 @@
       "bytes": 1125165,
       "mtimeMs": 1798590960427,
       "uploadedAt": "2026-12-30T00:42:55.227Z"
+    },
+    "audio/source_tours/masterpiece_cleopatra_berlin_bust_v7.mp3": {
+      "sha256": "e20f02e5e05720bbb4f35095bc870a4597c62943f479829dc583461d2b5677f7",
+      "md5": "c327fcff18f23c463f53b3e1bafa8af4",
+      "bytes": 698349,
+      "mtimeMs": 1798631529492,
+      "uploadedAt": "2026-12-30T11:53:20.000Z"
+    },
+    "audio/source_tours/masterpiece_great_fire_london_1666_v7.mp3": {
+      "sha256": "1295db2668189b69f22acf2468fdb293aa3768d23c8df35e90130c1ba4e76308",
+      "md5": "a489c94646913dc396cc0ad5a735ac08",
+      "bytes": 639981,
+      "mtimeMs": 1798631536337,
+      "uploadedAt": "2026-12-30T11:53:20.001Z"
+    },
+    "audio/source_tours/masterpiece_crystal_palace_hyde_park_1851_v7.mp3": {
+      "sha256": "032a7767126bb5aa68233ea6fceb58d87c1d0315f93c80ec8dd926cd949b011f",
+      "md5": "d1c551d9713a4ab1eb9005fdab7915f2",
+      "bytes": 646125,
+      "mtimeMs": 1798631535051,
+      "uploadedAt": "2026-12-30T11:53:20.005Z"
+    },
+    "audio/source_tours/masterpiece_akbarnama_fatehpur_sikri_1590_v7.mp3": {
+      "sha256": "00e27036361fa5d58df16ec1dd74d12d584fcfcd44f04c1c6851d97a2008c910",
+      "md5": "b8cf1becb8e85d050b72bffe87e5fb10",
+      "bytes": 728301,
+      "mtimeMs": 1798631537894,
+      "uploadedAt": "2026-12-30T11:53:20.005Z"
+    },
+    "audio/source_tours/masterpiece_alexander_mosaic_pompeii_v7.mp3": {
+      "sha256": "663756e834a963ff326c11d7eb82e93f085fffd2d0a2f2ab0401729b5a9ed08f",
+      "md5": "949e16d715f0038f8b2de9af5fc9d488",
+      "bytes": 722541,
+      "mtimeMs": 1798631527963,
+      "uploadedAt": "2026-12-30T11:53:20.010Z"
+    },
+    "audio/source_tours/masterpiece_stonehenge_aerial_1928_v7.mp3": {
+      "sha256": "4982cb881c013dfc32d73199b3b58600d44782619c2f1e581c4a4878dd3c9d39",
+      "md5": "16e51126178d810ee52928a0d6a1952f",
+      "bytes": 614253,
+      "mtimeMs": 1798631532465,
+      "uploadedAt": "2026-12-30T11:53:20.019Z"
+    },
+    "audio/source_tours/masterpiece_promontory_golden_spike_1869_v7.mp3": {
+      "sha256": "977f2470bff5676200b2afbfc59418f996e9c6b8abddd3a1934754bb9cda94ee",
+      "md5": "8371b607973edcf0b5b4173324f53251",
+      "bytes": 689901,
+      "mtimeMs": 1798631540557,
+      "uploadedAt": "2026-12-30T11:53:20.046Z"
+    },
+    "audio/source_tours/masterpiece_ford_assembly_line_1913_v7.mp3": {
+      "sha256": "100882e9abac6954e31da535a9f80ca783e4479fd4439a6128dc525fc5c6aa72",
+      "md5": "b1f92c1e87c0222bd8efe1c54d049001",
+      "bytes": 660525,
+      "mtimeMs": 1798631541849,
+      "uploadedAt": "2026-12-30T11:53:20.049Z"
+    },
+    "audio/source_tours/masterpiece_petrograd_womens_day_1917_v7.mp3": {
+      "sha256": "625d569ce849151bd5774d2fe8e01defc1dcd97cf006f82808457a45fd9b41c5",
+      "md5": "186af5d0969c94018f083ae7a7cf64b3",
+      "bytes": 669165,
+      "mtimeMs": 1798631543173,
+      "uploadedAt": "2026-12-30T11:53:20.054Z"
+    },
+    "audio/source_tours/masterpiece_tupaia_pacific_chart_1769_v7.mp3": {
+      "sha256": "0c88cc585455415303871b2ec6f1f7f1db059891eb54ab6507a36b618f58955a",
+      "md5": "1fb41866c2332c2195d0b615f30f82fb",
+      "bytes": 739629,
+      "mtimeMs": 1798631539266,
+      "uploadedAt": "2026-12-30T11:53:20.054Z"
+    },
+    "audio/source_tours/masterpiece_palenque_temple_inscriptions_v7.mp3": {
+      "sha256": "8172199b4f8968be1a6d8ec895ad62ea03ce0f1e5af8f114fff116b81f15ea64",
+      "md5": "0d0ec33b2b6764432a0b690a182fd5b9",
+      "bytes": 707949,
+      "mtimeMs": 1798631533774,
+      "uploadedAt": "2026-12-30T11:53:20.065Z"
+    },
+    "audio/source_tours/masterpiece_rome_villanovan_hut_urn_v7.mp3": {
+      "sha256": "fbc55aa88161c2228140470081e4dae7360597009565da45e4c00b3fb77fc962",
+      "md5": "dc6b69eced1b53a345a3bef3f6707dd7",
+      "bytes": 737325,
+      "mtimeMs": 1798631531009,
+      "uploadedAt": "2026-12-30T11:53:20.094Z"
     }
   }
 }

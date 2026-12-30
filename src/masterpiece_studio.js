@@ -130,6 +130,18 @@ const MASTERPIECE_TOUR_IDS = {
   bletchley_colossus_1944: 'masterpiece_bletchley_colossus_1944',
   march_on_washington_1963: 'masterpiece_march_on_washington_1963',
   berlin_wall_crane_1989: 'masterpiece_berlin_wall_crane_1989',
+  alexander_mosaic_pompeii: 'masterpiece_alexander_mosaic_pompeii',
+  cleopatra_berlin_bust: 'masterpiece_cleopatra_berlin_bust',
+  rome_villanovan_hut_urn: 'masterpiece_rome_villanovan_hut_urn',
+  stonehenge_aerial_1928: 'masterpiece_stonehenge_aerial_1928',
+  palenque_temple_inscriptions: 'masterpiece_palenque_temple_inscriptions',
+  crystal_palace_hyde_park_1851: 'masterpiece_crystal_palace_hyde_park_1851',
+  great_fire_london_1666: 'masterpiece_great_fire_london_1666',
+  akbarnama_fatehpur_sikri_1590: 'masterpiece_akbarnama_fatehpur_sikri_1590',
+  tupaia_pacific_chart_1769: 'masterpiece_tupaia_pacific_chart_1769',
+  promontory_golden_spike_1869: 'masterpiece_promontory_golden_spike_1869',
+  ford_assembly_line_1913: 'masterpiece_ford_assembly_line_1913',
+  petrograd_womens_day_1917: 'masterpiece_petrograd_womens_day_1917',
 };
 
 // Razor-sharp 1-line teen intrigue hooks + Key Stage mapping (zero museum-placard bloat)
@@ -481,6 +493,66 @@ const GALLERY_CURATION_META = {
     stage: 'KS3',
     kind: 'photography',
     hook: 'A green crane plucks out a wall slab reading “Eventually every wall falls.”',
+  },
+  alexander_mosaic_pompeii: {
+    stage: 'GCSE',
+    kind: 'artefact',
+    hook: 'Over a million tiny stones freeze Darius’s outstretched hand mid-charge.',
+  },
+  cleopatra_berlin_bust: {
+    stage: 'GCSE',
+    kind: 'artefact',
+    hook: 'No Hollywood eyeliner — just cool marble, a hooked nose, and a royal Greek ribbon.',
+  },
+  rome_villanovan_hut_urn: {
+    stage: 'GCSE',
+    kind: 'artefact',
+    hook: 'A tiny hammered-bronze house with a latched door made to guard ashes before Rome existed.',
+  },
+  stonehenge_aerial_1928: {
+    stage: 'KS2',
+    kind: 'photography',
+    hook: 'Cars parked beside Stonehenge — and 56 chalk dots invisible from the grass.',
+  },
+  palenque_temple_inscriptions: {
+    stage: 'KS2',
+    kind: 'photography',
+    hook: 'Nine limestone steps and a hidden floor slab plunging to King Pakal’s jade tomb.',
+  },
+  crystal_palace_hyde_park_1851: {
+    stage: 'KS2',
+    kind: 'painting',
+    hook: 'A gardener’s blotting-paper doodle built tall enough to trap live park elms inside.',
+  },
+  great_fire_london_1666: {
+    stage: 'KS2',
+    kind: 'painting',
+    hook: 'Flames roar over Old St Paul’s while wooden boats rescue Londoners in the dark.',
+  },
+  akbarnama_fatehpur_sikri_1590: {
+    stage: 'KS3',
+    kind: 'painting',
+    hook: 'An emperor embraces his son — while red ink credits two named Hindu artists below.',
+  },
+  tupaia_pacific_chart_1769: {
+    stage: 'KS3',
+    kind: 'artefact',
+    hook: 'Seventy islands mapped across 4,000 kilometres from stars, swells, and pure memory.',
+  },
+  promontory_golden_spike_1869: {
+    stage: 'GCSE',
+    kind: 'photography',
+    hook: 'Two engines touch noses and champagne flies — spot who got left outside the lens.',
+  },
+  ford_assembly_line_1913: {
+    stage: 'GCSE',
+    kind: 'photography',
+    hook: 'Bolt bins at waist height cut twenty minutes to five — at a brutal human rhythm.',
+  },
+  petrograd_womens_day_1917: {
+    stage: 'GCSE',
+    kind: 'photography',
+    hook: 'Headscarved workers stop a tram — and armed Tsarist soldiers stand quietly beside them.',
   },
 };
 
@@ -5162,6 +5234,18 @@ const HOMEPAGE_SPOTLIGHT_POOL_ALL = [
   'bletchley_colossus_1944',
   'march_on_washington_1963',
   'berlin_wall_crane_1989',
+  'alexander_mosaic_pompeii',
+  'cleopatra_berlin_bust',
+  'rome_villanovan_hut_urn',
+  'stonehenge_aerial_1928',
+  'palenque_temple_inscriptions',
+  'crystal_palace_hyde_park_1851',
+  'great_fire_london_1666',
+  'akbarnama_fatehpur_sikri_1590',
+  'tupaia_pacific_chart_1769',
+  'promontory_golden_spike_1869',
+  'ford_assembly_line_1913',
+  'petrograd_womens_day_1917',
 ];
 const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'holbein_ambassadors',
@@ -5188,8 +5272,6 @@ const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'waaf_operations_room_duxford_1940',
   'david_napoleon_alps_1801',
   'kilburn_kennington_chartists_1848',
-  'haydon_antislavery_1840',
-  'pentagon_flower_power_1967',
   'turner_rain_steam_speed_1844',
   'gentileschi_saint_catherine_1615',
   'butler_scotland_for_ever_1881',
@@ -5205,6 +5287,16 @@ const HOMEPAGE_SPOTLIGHT_POOL_KS2 = [
   'bletchley_colossus_1944',
   'march_on_washington_1963',
   'berlin_wall_crane_1989',
+  'alexander_mosaic_pompeii',
+  'cleopatra_berlin_bust',
+  'rome_villanovan_hut_urn',
+  'stonehenge_aerial_1928',
+  'palenque_temple_inscriptions',
+  'crystal_palace_hyde_park_1851',
+  'great_fire_london_1666',
+  'akbarnama_fatehpur_sikri_1590',
+  'tupaia_pacific_chart_1769',
+  'ford_assembly_line_1913',
 ];
 
 function getSpotlightPool(ks2Only = false) {

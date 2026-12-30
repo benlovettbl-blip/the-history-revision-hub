@@ -56,7 +56,28 @@ export const UNIT_SHORT_LABELS = {
   ks2_early_islamic_baghdad: 'KS2 Early Islamic Baghdad',
   ks2_kingdom_of_benin: 'KS2 Kingdom of Benin',
   ks1_pioneers_flight_exploration: 'KS1 Pioneers of Flight',
+  ks1_nurses_who_changed_history: 'KS1 Nurses Who Changed History',
+  ks1_great_fire_of_london: 'KS1 Great Fire of London',
+  ks2_stone_to_iron_age: 'KS2 Stone to Iron Age',
+  ks2_maya_civilisation: 'KS2 Maya Civilisation',
+  ks2_victorian_britain: 'KS2 Victorian Britain',
   ks2_ww2: 'KS2 World War II',
+  ocr_alexander: 'OCR Alexander the Great',
+  ocr_cleopatra: 'OCR Cleopatra',
+  ocr_foundations_of_rome: 'OCR Foundations of Rome',
+  stuarts_civil_war: 'KS3 Stuarts & Civil War',
+  early_modern_empires: 'KS3 Early Modern Empires',
+  australia: 'KS3 History of Australia',
+  american_west: 'Edexcel American West',
+  aqa_america_opportunity: 'AQA America 1920–73',
+  cie_usa: 'CIE 0470 USA',
+  igcse_edexcel_usa: 'Edexcel 4HI1 USA',
+  russia_soviet_union: 'Edexcel Russia & Soviet Union',
+  russia_china_revolutions: 'KS3 Russia & China Revolutions',
+  cie_russia: 'CIE 0470 Russia',
+  aqa_norman_england: 'AQA Norman England',
+  igcse_edexcel_medicine: 'Edexcel 4HI1 Medicine',
+  igcse_edexcel_cold_war: 'Edexcel 4HI1 Cold War',
 };
 
 export const LESSON_MASTERPIECE_MAP = {
@@ -175,6 +196,11 @@ export const LESSON_MASTERPIECE_MAP = {
         duration: '1:31',
       },
     ],
+    lesson_3_3: {
+      id: 'nightingale_scutari_1856',
+      shortTitle: 'Nightingale at Scutari',
+      duration: '1:58',
+    },
     lesson_5_3: {
       id: 'sargent_gassed',
       shortTitle: 'Gassed',
@@ -303,12 +329,19 @@ export const LESSON_MASTERPIECE_MAP = {
     },
   },
   ks2_anglo_saxons_vikings: {
-    lesson_5: {
-      id: 'coppergate_helmet_c775',
-      kind: 'artefact',
-      shortTitle: 'Coppergate Helmet',
-      duration: '1:21',
-    },
+    lesson_5: [
+      {
+        id: 'coppergate_helmet_c775',
+        kind: 'artefact',
+        shortTitle: 'Coppergate Helmet',
+        duration: '1:21',
+      },
+      {
+        id: 'ribe_viking_longhouse',
+        shortTitle: 'Ribe Viking Longhouse',
+        duration: '1:51',
+      },
+    ],
     lesson_6: {
       id: 'bayeux_tapestry_1066',
       shortTitle: 'The Bayeux Tapestry',
@@ -602,12 +635,19 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: '1962: Protest & Quarantine',
       duration: '2:06',
     },
-    lesson_12: {
-      id: 'parallel_cw_1989_fall_of_wall',
-      kind: 'parallel_witness',
-      shortTitle: '1989: Open Crossings',
-      duration: '2:05',
-    },
+    lesson_12: [
+      {
+        id: 'parallel_cw_1989_fall_of_wall',
+        kind: 'parallel_witness',
+        shortTitle: '1989: Open Crossings',
+        duration: '2:05',
+      },
+      {
+        id: 'berlin_wall_crane_1989',
+        shortTitle: 'Lifting the Berlin Wall',
+        duration: '2:05',
+      },
+    ],
   },
   aqa_cold_war: {
     lesson_3: {
@@ -623,6 +663,11 @@ export const LESSON_MASTERPIECE_MAP = {
       kind: 'cartoon',
       shortTitle: 'Berryman: Greek Aid',
       duration: '1:25',
+    },
+    lesson_6: {
+      id: 'berlin_wall_crane_1989',
+      shortTitle: 'Lifting the Berlin Wall',
+      duration: '2:05',
     },
   },
   age_of_revolutions: {
@@ -669,6 +714,12 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'Temple of Poseidon',
       duration: '1:45',
     },
+    lesson_6: {
+      id: 'alexander_mosaic_pompeii',
+      kind: 'artefact',
+      shortTitle: 'The Alexander Mosaic',
+      duration: '1:30',
+    },
   },
   ks2_early_islamic_baghdad: {
     lesson_5: {
@@ -692,6 +743,17 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'The Rosetta Stone',
       duration: '1:19',
     },
+    lesson_4: {
+      id: 'philae_temple_isis',
+      shortTitle: 'Temple of Isis, Philae',
+      duration: '1:50',
+    },
+    lesson_6: {
+      id: 'cleopatra_berlin_bust',
+      kind: 'artefact',
+      shortTitle: 'Bust of Cleopatra VII',
+      duration: '1:27',
+    },
   },
   ks2_romans: {
     lesson_4: {
@@ -699,6 +761,171 @@ export const LESSON_MASTERPIECE_MAP = {
       kind: 'artefact',
       shortTitle: 'Vindolanda Tablet 291',
       duration: '1:21',
+    },
+  },
+  ks2_stone_to_iron_age: {
+    lesson_3: {
+      id: 'stonehenge_aerial_1928',
+      shortTitle: 'Stonehenge from the Sky',
+      duration: '1:17',
+    },
+  },
+  ks2_maya_civilisation: {
+    lesson_2: {
+      id: 'palenque_temple_inscriptions',
+      shortTitle: 'Palenque Temple',
+      duration: '1:28',
+    },
+  },
+  ks2_victorian_britain: {
+    lesson_5: {
+      id: 'crystal_palace_hyde_park_1851',
+      shortTitle: 'Crystal Palace (1851)',
+      duration: '1:21',
+    },
+  },
+  ks1_great_fire_of_london: {
+    gf_l02: {
+      id: 'great_fire_london_1666',
+      shortTitle: 'The Great Fire (1666)',
+      duration: '1:20',
+    },
+  },
+  ks1_nurses_who_changed_history: {
+    nh_l03: {
+      id: 'nightingale_scutari_1856',
+      shortTitle: 'Nightingale at Scutari',
+      duration: '1:58',
+    },
+  },
+  ks1_pioneers_flight_exploration: {
+    pf_l03: {
+      id: 'kitty_hawk_flight_1903',
+      shortTitle: 'First Flight, Kitty Hawk',
+      duration: '1:50',
+    },
+  },
+  stuarts_civil_war: {
+    l6_restoration_plague_fire_1689: {
+      id: 'great_fire_london_1666',
+      shortTitle: 'The Great Fire (1666)',
+      duration: '1:20',
+    },
+  },
+  early_modern_empires: {
+    l2_mughal_india_akbar_nur_jahan: {
+      id: 'akbarnama_fatehpur_sikri_1590',
+      shortTitle: 'Akbar at Fatehpur Sikri',
+      duration: '1:31',
+    },
+  },
+  australia: {
+    lesson_1: {
+      id: 'tupaia_pacific_chart_1769',
+      kind: 'artefact',
+      shortTitle: 'Tupaia’s Pacific Chart',
+      duration: '1:32',
+    },
+  },
+  ocr_alexander: {
+    lesson_2_2: {
+      id: 'alexander_mosaic_pompeii',
+      kind: 'artefact',
+      shortTitle: 'The Alexander Mosaic',
+      duration: '1:30',
+    },
+  },
+  ocr_cleopatra: {
+    lesson_2_1: {
+      id: 'cleopatra_berlin_bust',
+      kind: 'artefact',
+      shortTitle: 'Bust of Cleopatra VII',
+      duration: '1:27',
+    },
+  },
+  ocr_foundations_of_rome: {
+    lesson_1_1: {
+      id: 'rome_villanovan_hut_urn',
+      kind: 'artefact',
+      shortTitle: 'Villanovan Hut Urn',
+      duration: '1:32',
+    },
+  },
+  american_west: {
+    lesson_5: {
+      id: 'promontory_golden_spike_1869',
+      shortTitle: 'Golden Spike (1869)',
+      duration: '1:26',
+    },
+  },
+  aqa_america_opportunity: {
+    aqa_america_opportunity_l01: {
+      id: 'ford_assembly_line_1913',
+      shortTitle: 'Ford Assembly Line',
+      duration: '1:23',
+    },
+  },
+  cie_usa: {
+    lesson_2: {
+      id: 'ford_assembly_line_1913',
+      shortTitle: 'Ford Assembly Line',
+      duration: '1:23',
+    },
+  },
+  igcse_edexcel_usa: {
+    lesson_2: {
+      id: 'ford_assembly_line_1913',
+      shortTitle: 'Ford Assembly Line',
+      duration: '1:23',
+    },
+  },
+  russia_soviet_union: {
+    lesson_1_2: {
+      id: 'petrograd_womens_day_1917',
+      shortTitle: 'Petrograd, Feb 1917',
+      duration: '1:24',
+    },
+  },
+  russia_china_revolutions: {
+    l1_tsarist_collapse_1917: {
+      id: 'petrograd_womens_day_1917',
+      shortTitle: 'Petrograd, Feb 1917',
+      duration: '1:24',
+    },
+  },
+  cie_russia: {
+    lesson_3: {
+      id: 'petrograd_womens_day_1917',
+      shortTitle: 'Petrograd, Feb 1917',
+      duration: '1:24',
+    },
+  },
+  aqa_norman_england: {
+    lesson_2: {
+      id: 'bayeux_tapestry_1066',
+      shortTitle: 'The Bayeux Tapestry',
+      duration: '1:30',
+    },
+  },
+  igcse_edexcel_cold_war: {
+    lesson_4: {
+      id: 'berryman_greek_aid_1947',
+      kind: 'cartoon',
+      shortTitle: 'Berryman: Greek Aid',
+      duration: '1:25',
+    },
+  },
+  igcse_edexcel_medicine: {
+    lesson_2: {
+      id: 'nightingale_scutari_1856',
+      shortTitle: 'Nightingale at Scutari',
+      duration: '1:58',
+    },
+    lesson_7: {
+      id: 'leech_father_thames_1858',
+      kind: 'cartoon',
+      shortTitle: 'Father Thames (1858)',
+      duration: '1:31',
     },
   },
   medieval_world_connected: {
@@ -723,6 +950,11 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'WAAF Duxford Ops Room',
       duration: '1:40',
     },
+    lesson_9: {
+      id: 'bletchley_colossus_1944',
+      shortTitle: 'Bletchley Colossus',
+      duration: '1:54',
+    },
   },
   us_civil_rights: {
     l1_jim_crow_brown_till: {
@@ -731,6 +963,11 @@ export const LESSON_MASTERPIECE_MAP = {
       shortTitle: 'Belzoni Jim Crow Cinema',
       duration: '1:44',
     },
+    l4_birmingham_march_washington: {
+      id: 'march_on_washington_1963',
+      shortTitle: 'March on Washington',
+      duration: '2:10',
+    },
   },
   usa: {
     lesson_1_1: {
@@ -738,6 +975,11 @@ export const LESSON_MASTERPIECE_MAP = {
       kind: 'artefact',
       shortTitle: 'Belzoni Jim Crow Cinema',
       duration: '1:44',
+    },
+    lesson_2_2: {
+      id: 'march_on_washington_1963',
+      shortTitle: 'March on Washington',
+      duration: '2:10',
     },
   },
   aqa_conflict_asia: {
@@ -1500,6 +1742,90 @@ export const MASTERPIECE_IMAGE_INDEX = {
     duration: '1:30',
     kind: 'artefact',
     ks2Safe: true,
+  },
+  alexander_cover_mosaic: {
+    id: 'alexander_mosaic_pompeii',
+    shortTitle: 'The Alexander Mosaic',
+    duration: '1:30',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  cleopatra_cover_berlin_bust: {
+    id: 'cleopatra_berlin_bust',
+    shortTitle: 'Bust of Cleopatra VII',
+    duration: '1:27',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  rome_villanovan_hut_urn: {
+    id: 'rome_villanovan_hut_urn',
+    shortTitle: 'Villanovan Hut Urn',
+    duration: '1:32',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  stonehenge_aerial_henge_ditch_1928: {
+    id: 'stonehenge_aerial_1928',
+    shortTitle: 'Stonehenge from the Sky',
+    duration: '1:17',
+    kind: 'photography',
+    ks2Safe: true,
+  },
+  palenque_temple_of_inscriptions: {
+    id: 'palenque_temple_inscriptions',
+    shortTitle: 'Palenque Temple',
+    duration: '1:28',
+    kind: 'photography',
+    ks2Safe: true,
+  },
+  banner_l5_crystal_palace_hyde_park_1851: {
+    id: 'crystal_palace_hyde_park_1851',
+    shortTitle: 'Crystal Palace (1851)',
+    duration: '1:21',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+  scw_great_fire_london_1666: {
+    id: 'great_fire_london_1666',
+    shortTitle: 'The Great Fire (1666)',
+    duration: '1:20',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+  eme_l2_akbar_fatehpur: {
+    id: 'akbarnama_fatehpur_sikri_1590',
+    shortTitle: 'Akbar at Fatehpur Sikri',
+    duration: '1:31',
+    kind: 'painting',
+    ks2Safe: true,
+  },
+  tupaia_map_1769: {
+    id: 'tupaia_pacific_chart_1769',
+    shortTitle: 'Tupaia’s Pacific Chart',
+    duration: '1:32',
+    kind: 'artefact',
+    ks2Safe: true,
+  },
+  unit_cover_promontory_1869: {
+    id: 'promontory_golden_spike_1869',
+    shortTitle: 'Golden Spike (1869)',
+    duration: '1:26',
+    kind: 'photography',
+    ks2Safe: false,
+  },
+  l01_banner_ford_assembly_line: {
+    id: 'ford_assembly_line_1913',
+    shortTitle: 'Ford Assembly Line',
+    duration: '1:23',
+    kind: 'photography',
+    ks2Safe: true,
+  },
+  l01_b2_womens_day_petrograd: {
+    id: 'petrograd_womens_day_1917',
+    shortTitle: 'Petrograd, Feb 1917',
+    duration: '1:24',
+    kind: 'photography',
+    ks2Safe: false,
   },
 };
 

@@ -13784,6 +13784,1915 @@
           "subtitle": "Three days later, Berliners celebrated Christmas strolling straight through that gate as one city again. One crane hook, one concrete slab — and the Cold War division of Europe was finally coming home."
         }
       ]
+    },
+    "masterpiece_alexander_mosaic_pompeii": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:30)",
+      "matchSourceIds": [
+        "masterpiece_alexander_mosaic_pompeii"
+      ],
+      "matchImageSubstrings": [],
+      "title": "The Alexander Mosaic",
+      "eyebrow": "Roman Tesserae Copy after a Greek Painting · c. 100 BC",
+      "image": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
+      "audio": "/audio/source_tours/masterpiece_alexander_mosaic_pompeii_v7.mp3",
+      "credit": "The Alexander Mosaic (c. 100 BC, after a Greek painting of c. 315 BC), House of the Faun, Pompeii. National Archaeological Museum, Naples (Public Domain).",
+      "durationSec": 90.2,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the panicked king reaching out from his fleeing golden chariot — or press Listen.",
+        "targetX": 60,
+        "targetY": 33,
+        "radius": 15,
+        "hitText": "Straight onto Darius III — still looking back even as his driver whips the horses away!",
+        "missText": "Follow the slanted forest of spears right across to the tall yellow cap..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Wait — look at the faces of Alexander and Darius. Who does the artist make us feel sorrier for, and why might a victorious empire allow that?",
+          "tip": "Compare Alexander’s locked stare with Darius’s outstretched hand reaching toward a dying guard."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "The mosaic was made around 100 BC from more than one million tiny stone and glass cubes (tesserae), copying a lost Greek painting of around 315 BC.",
+            "It shows Alexander the Great crashing through the Persian line at Issus (333 BC) or Gaugamela (331 BC) to confront King Darius III.",
+            "It decorated the floor of the House of the Faun, a luxury Roman villa in Pompeii buried by Vesuvius in AD 79."
+          ],
+          "task": "Write a 3-sentence wall plaque explaining how a floor mosaic creates cinematic speed and tragedy. Use TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the detail that shows Darius’s concern for his own men, and Pin 2 on the weapon that creates the diagonal surge."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 19,
+          "y": 42,
+          "cue": "Alexander on horseback",
+          "prompt": "Notice he charges bareheaded — what does that tell you about the image he wanted?"
+        },
+        {
+          "num": 2,
+          "x": 60,
+          "y": 33,
+          "cue": "Darius III in yellow cap",
+          "prompt": "He is fleeing — yet where is his arm reaching?"
+        },
+        {
+          "num": 3,
+          "x": 70,
+          "y": 30,
+          "cue": "Chariot driver",
+          "prompt": "What is he whipping, and why is his decision so brutal?"
+        },
+        {
+          "num": 4,
+          "x": 52,
+          "y": 26,
+          "cue": "Slanting spears",
+          "prompt": "How do these pikes tilt the whole battle in one direction?"
+        },
+        {
+          "num": 5,
+          "x": 66,
+          "y": 67,
+          "cue": "Fallen Persian shield",
+          "prompt": "Look closely at the polished surface — what tiny ghost stares back?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. One Unblinking Eye",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 17.3,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 19,
+          "originY": 42,
+          "subtitle": "Forget the shattered plaster for a second and zoom straight onto this man’s eye. No helmet, wild windblown hair, Medusa roaring across his chestplate — Alexander rides straight into chaos like a shark locking onto prey."
+        },
+        {
+          "id": "b1",
+          "label": "2. Who Is He Hunting?",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 17.3,
+          "durSec": 11.47,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 60,
+          "originY": 33,
+          "subtitle": "King Darius the Third of Persia. Look at him towering above the panic in a tall golden tiara — yet instead of grabbing a sword, he stretches one empty hand back toward a bodyguard stepping into the spear."
+        },
+        {
+          "id": "b2",
+          "label": "3. The Whip",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 28.77,
+          "durSec": 6.23,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 70,
+          "originY": 30,
+          "subtitle": "While right behind him, his charioteer cracks the whip flat-out — dragging the king away before he can rescue anyone."
+        },
+        {
+          "id": "b3",
+          "label": "4. A Tilted Forest",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 35,
+          "durSec": 14.99,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 52,
+          "originY": 26,
+          "subtitle": "Notice how every Macedonian pike slashes diagonally from left to right. Even with half the mosaic ripped away by time, those angled spears act like giant cinema arrows slamming the entire Persian army into reverse."
+        },
+        {
+          "id": "b4",
+          "label": "5. Face in the Bronze",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 49.99,
+          "durSec": 19.86,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 66,
+          "originY": 67,
+          "subtitle": "And look down near the spinning chariot wheel. Beneath plunging black hooves, a fallen soldier stares straight into his own polished bronze shield — built from tiny specks of stone no wider than a grain of rice."
+        },
+        {
+          "id": "b5",
+          "label": "6. Victory or Warning?",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 69.85,
+          "durSec": 20.37,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "A Roman family walked across this battle every morning in Pompeii — made from over a million stone cubes. You expect a victory boast. Instead, the artist forced you to watch a terrified human king lose everything."
+        }
+      ]
+    },
+    "masterpiece_cleopatra_berlin_bust": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:27)",
+      "matchSourceIds": [
+        "masterpiece_cleopatra_berlin_bust"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Marble Portrait Head of Cleopatra VII",
+      "eyebrow": "Ptolemaic Royal Sculpture · c. 40–30 BC",
+      "image": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
+      "audio": "/audio/source_tours/masterpiece_cleopatra_berlin_bust_v7.mp3",
+      "credit": "Marble portrait head of Cleopatra VII (c. 40–30 BC). Antikensammlung, Altes Museum, Berlin (CC0 Public Domain).",
+      "durationSec": 87.2,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the single plain band that proves she is a Greek queen — or press Listen.",
+        "targetX": 46,
+        "targetY": 18,
+        "radius": 16,
+        "hitText": "Spot on — that wide royal diadem ribbon worn by Hellenistic kings and queens!",
+        "missText": "Look higher above her forehead — it isn’t a golden crown with jewels..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why does this sculpture show an un-idealised nose, sharp chin, and plain cloth ribbon instead of glowing jewellery like Hollywood movies?",
+          "tip": "Think about what ancient coins and Roman portrait busts used to signal authority and lineage."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Cleopatra VII belonged to the Greek-speaking Ptolemaic dynasty that ruled Egypt for nearly three centuries after Alexander the Great.",
+            "Her own silver and bronze coins show a hooked nose, strong chin, melon-styled hair, and the broad Hellenistic royal diadem.",
+            "Carved around 40–30 BC, this bust probably stood during her alliance with Julius Caesar or Mark Antony."
+          ],
+          "task": "Write a 3-sentence museum label comparing this calm marble portrait with later myths about Cleopatra. Include TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the hairstyle detail that links directly to her coins, and Pin 2 on the facial feature carved to look real rather than flattering."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 46,
+          "y": 18,
+          "cue": "Wide cloth ribbon",
+          "prompt": "Why would a royal ruler wear plain fabric instead of diamonds?"
+        },
+        {
+          "num": 2,
+          "x": 18,
+          "y": 42,
+          "cue": "Braided hair bun",
+          "prompt": "This famous ‘melon’ hairstyle appears on coins across the Mediterranean."
+        },
+        {
+          "num": 3,
+          "x": 80,
+          "y": 48,
+          "cue": "Aquiline nose",
+          "prompt": "Why did sculptors keep a hooked nose instead of smoothing it out?"
+        },
+        {
+          "num": 4,
+          "x": 74,
+          "y": 62,
+          "cue": "Firm mouth and chin",
+          "prompt": "Does she look like a helpless victim — or a sharp negotiator?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Not Hollywood",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 15.38,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 68,
+          "originY": 40,
+          "subtitle": "If you pictured sparkling eyeliner, gold cobras, and Hollywood glamour — pause right here. No painted eyebrows. No glittering jewels. Just cool white marble and an astonishingly steady stare."
+        },
+        {
+          "id": "b1",
+          "label": "2. How Do We Know?",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 15.38,
+          "durSec": 5.65,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 80,
+          "originY": 48,
+          "subtitle": "Wait — there’s no name carved on this head. So how can historians say it’s Cleopatra?"
+        },
+        {
+          "id": "b2",
+          "label": "3. Follow the Nose",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 21.03,
+          "durSec": 15.98,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 74,
+          "originY": 62,
+          "subtitle": "Line it up beside her real silver coins. That same bold hooked nose. The same firm jawline. Sculptors didn’t airbrush her into a generic goddess — they kept the sharp family profile that proved she was Ptolemaic royalty."
+        },
+        {
+          "id": "b3",
+          "label": "4. The Cloth Crown",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 37.01,
+          "durSec": 14.91,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 46,
+          "originY": 18,
+          "subtitle": "And look right above her forehead. That thick plain band is a Hellenistic diadem — the exact Greek cloth crown Alexander’s successors tied on to signal absolute royal power, long before Roman emperors existed."
+        },
+        {
+          "id": "b4",
+          "label": "5. Melon Hair",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 51.92,
+          "durSec": 18.01,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 18,
+          "originY": 42,
+          "subtitle": "Follow the waves back to the neat bun: classic Greek melon-slice braids, tight and practical. To Roman propaganda she was an exotic seductress — yet her own sculptors styled her like a cool-headed monarch who spoke seven languages."
+        },
+        {
+          "id": "b5",
+          "label": "6. Erasing the Queen",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 69.93,
+          "durSec": 17.27,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When Rome crushed Egypt in thirty BC, her rivals wanted history to remember her only as a villain. This quiet block of marble refuses — showing the ruler who sat across from Caesar and held her own."
+        }
+      ]
+    },
+    "masterpiece_rome_villanovan_hut_urn": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:32)",
+      "matchSourceIds": [
+        "masterpiece_rome_villanovan_hut_urn"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Villanovan Bronze Hut Urn",
+      "eyebrow": "Iron Age Latium & Etruria · 9th–8th Century BC",
+      "image": "/images/ocr_ancient/rome_villanovan_hut_urn.jpg",
+      "audio": "/audio/source_tours/masterpiece_rome_villanovan_hut_urn_v7.mp3",
+      "credit": "Villanovan bronze cinerary hut urn (9th–8th century BC), Iron Age Latium/Etruria. Archaeological Museum (CC0 Public Domain).",
+      "durationSec": 92.1,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the tiny working doorway with its metal latch loops — or press Listen.",
+        "targetX": 25,
+        "targetY": 72,
+        "radius": 15,
+        "hitText": "Right there! A miniature front door forged to seal a family member’s ashes safely inside.",
+        "missText": "Drop down to the far left side of the bronze drum wall..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Romans loved stories about marble temples and twin boys raised by a wolf. What surprising story does this tiny metal hut tell instead?",
+          "tip": "Think about what real early homes on Rome’s Palatine Hill actually looked like around 800 BC."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Early Iron Age communities in central Italy (the Villanovan culture) cremated their dead and buried the ashes inside miniature house-shaped urns.",
+            "The conical roofs and wattle-and-daub style copy the very same timber huts archaeologists found cut into the rock of Rome’s Palatine Hill.",
+            "Only wealthy elites could afford an urn hammered and riveted from thin sheets of bronze rather than plain clay."
+          ],
+          "task": "Write a 3-sentence wall plaque explaining why historians treat this small bronze hut as vital evidence for Rome’s real beginnings. Include TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the roof clue copied from wooden beams, and Pin 2 on the construction detail proving elite metalwork."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 46,
+          "y": 27,
+          "cue": "Horned roof crest",
+          "prompt": "Real timber huts crossed wooden ridge beams here to hold down heavy thatch."
+        },
+        {
+          "num": 2,
+          "x": 52,
+          "y": 48,
+          "cue": "Hammered bronze plates",
+          "prompt": "Notice the raised ribs and rivets holding separate sheets together."
+        },
+        {
+          "num": 3,
+          "x": 25,
+          "y": 72,
+          "cue": "Tiny latched doorway",
+          "prompt": "Why give an urn for ashes its own lockable front door?"
+        },
+        {
+          "num": 4,
+          "x": 55,
+          "y": 76,
+          "cue": "Lower rivet band",
+          "prompt": "What does costly riveted bronze say about the person buried inside?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. A House for Ashes",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 15.95,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "Forget glittering marble forums for a moment. This battered green kettle of hammered bronze is roughly the size of a footstool — and it is our sharpest clue to what early Rome really looked like."
+        },
+        {
+          "id": "b1",
+          "label": "2. The Front Door",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 15.95,
+          "durSec": 12.62,
+          "isPullBack": false,
+          "scale": 2.7,
+          "originX": 25,
+          "originY": 72,
+          "subtitle": "Look left. Someone fitted a miniature rectangular doorway with little metal pin loops, so a real bar could lock it shut. Because this wasn’t a toy hut — it was a tomb."
+        },
+        {
+          "id": "b2",
+          "label": "3. Real Thatch in Metal",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 28.57,
+          "durSec": 15.83,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 46,
+          "originY": 27,
+          "subtitle": "Trace those swooping horns crowning the peak. Real thatched huts in central Italy crossed wooden rafters at the ridge to keep storm winds from ripping off the roof — and metalworkers copied every detail right onto the lid."
+        },
+        {
+          "id": "b3",
+          "label": "4. Most Couldn’t Afford This",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 44.4,
+          "durSec": 14.55,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 55,
+          "originY": 76,
+          "subtitle": "Spot the tight row of bronze rivets running around the base. Ordinary families shaped house urns from cheap river clay. A riveted bronze model belonged to someone rich enough to command the very best smiths."
+        },
+        {
+          "id": "b4",
+          "label": "5. Before Romulus",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 58.95,
+          "durSec": 16.85,
+          "isPullBack": false,
+          "scale": 2.1,
+          "originX": 44,
+          "originY": 55,
+          "subtitle": "Centuries later, Roman poets invented Romulus and Remus tracing neat city walls in stone. Yet holes carved straight into Rome’s Palatine Hill prove the first Romans actually lived in smoky oval huts just like this one."
+        },
+        {
+          "id": "b5",
+          "label": "6. Home Forever",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 75.8,
+          "durSec": 16.28,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Before legions, before Caesar, before aqueducts — there were families building small homes out of timber and clay, who loved their dead enough to forge them a miniature house that outlasted an empire."
+        }
+      ]
+    },
+    "masterpiece_stonehenge_aerial_1928": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:17)",
+      "matchSourceIds": [
+        "masterpiece_stonehenge_aerial_1928"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Stonehenge from the Sky (1928)",
+      "eyebrow": "Royal Air Force Aerial Photograph · 12 July 1928",
+      "image": "/units/ks2_stone_to_iron_age/assets/stonehenge_aerial_henge_ditch_1928.jpg",
+      "audio": "/audio/source_tours/masterpiece_stonehenge_aerial_1928_v7.mp3",
+      "credit": "Royal Air Force aerial photograph of Stonehenge, 12 July 1928 (1,000 ft). Crown Copyright Expired / Public Domain.",
+      "durationSec": 76.7,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the ring of tiny white chalk dots hiding around the stones — or press Listen.",
+        "targetX": 38,
+        "targetY": 57,
+        "radius": 15,
+        "hitText": "Sharp eyes! Those white spots are the Aubrey Holes — 56 ancient pits filled with bright chalk!",
+        "missText": "Look just outside the central standing stones along the curved bank on the left..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Stonehenge is over 4,500 years old — yet look at the top and bottom of this photo. Why does a 1928 plane photo help archaeologists see clues invisible from the grass?",
+          "tip": "Compare the ring of tiny white Aubrey Holes with the cars parked right next to the stones."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Neolithic builders dug the round outer bank and ditch — and 56 pits called Aubrey Holes — around 3000 BC, using antlers and bone spades.",
+            "In 1928, the Royal Air Force photographed Stonehenge from 1,000 feet up, right beside First World War aircraft hangars.",
+            "Back then, ordinary cars could drive and park right beside the ancient stones along a dirt road."
+          ],
+          "task": "Write a 3-sentence museum label explaining how flying cameras revealed secrets hiding beneath Salisbury Plain. Use TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the oldest clue dug with antlers, and Pin 2 on a 1928 detail that would never be allowed today."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 50,
+          "y": 56,
+          "cue": "Central stone ring",
+          "prompt": "Notice how small the famous stones look inside the giant earth circle!"
+        },
+        {
+          "num": 2,
+          "x": 38,
+          "y": 57,
+          "cue": "White chalk dots",
+          "prompt": "Those pale spots mark the 56 mysterious Aubrey Holes."
+        },
+        {
+          "num": 3,
+          "x": 60,
+          "y": 73,
+          "cue": "Parked 1928 cars",
+          "prompt": "Imagine parking your car right next to the Heel Stone today!"
+        },
+        {
+          "num": 4,
+          "x": 38,
+          "y": 6,
+          "cue": "Giant aeroplane hangars",
+          "prompt": "Why were World War One sheds standing so close to Stonehenge?"
+        },
+        {
+          "num": 5,
+          "x": 90,
+          "y": 10,
+          "cue": "White RAF stamp",
+          "prompt": "Read the exact date and height scribbled onto the photo plate."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. One Thousand Feet Up",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 11.15,
+          "isPullBack": false,
+          "scale": 2.8,
+          "originX": 90,
+          "originY": 10,
+          "subtitle": "Read that white ink tucked in the top corner. Twelfth of July, nineteen twenty-eight — taken one thousand feet up from an open biplane."
+        },
+        {
+          "id": "b1",
+          "label": "2. Cars by the Stones",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 11.15,
+          "durSec": 11.08,
+          "isPullBack": false,
+          "scale": 2.7,
+          "originX": 60,
+          "originY": 73,
+          "subtitle": "Whoa — look straight down beside the old road! Back then, visitors could drive right up and park their shiny black cars metres from the ancient stones."
+        },
+        {
+          "id": "b2",
+          "label": "3. Old Sheds Up Top",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "startSec": 22.23,
+          "durSec": 9.23,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 38,
+          "originY": 6,
+          "subtitle": "And look right above the grass: giant aeroplane hangars left over from the First World War. From the ground, modern buildings stole all the attention."
+        },
+        {
+          "id": "b3",
+          "label": "4. The Secret White Dots",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 31.46,
+          "durSec": 16.21,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 38,
+          "originY": 57,
+          "subtitle": "Now glance down at the giant curved circle around the stones. See those tiny white chalk dots? Fifty-six ancient pits, dug by hand with deer antlers nearly five thousand years ago — and almost invisible unless you fly!"
+        },
+        {
+          "id": "b4",
+          "label": "5. Before the Big Stones",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "startSec": 47.67,
+          "durSec": 14.1,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Long before the famous giant stones were dragged into place, people worked together to dig that huge round ditch and bank. Flying cameras turned grass bumps into a giant map."
+        },
+        {
+          "id": "b5",
+          "label": "6. Hidden History Beneath",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 61.77,
+          "durSec": 14.92,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Next time you walk across an old green field, imagine seeing it from a plane. Every bump and pale circle might be a five-thousand-year-old story waiting to be spotted."
+        }
+      ]
+    },
+    "masterpiece_palenque_temple_inscriptions": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:28)",
+      "matchSourceIds": [
+        "masterpiece_palenque_temple_inscriptions"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Temple of the Inscriptions, Palenque",
+      "eyebrow": "Maya Classic Period · 7th Century AD",
+      "image": "/units/ks2_maya_civilisation/assets/palenque_temple_of_inscriptions.jpg",
+      "audio": "/audio/source_tours/masterpiece_palenque_temple_inscriptions_v7.mp3",
+      "credit": "Temple of the Inscriptions, Palenque (7th century AD), Chiapas, Mexico. Maya Classic Period funerary monument of K’inich Janaab’ Pakal (Public Domain).",
+      "durationSec": 88.4,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the five-doorway stone room at the top hiding a secret staircase — or press Listen.",
+        "targetX": 49,
+        "targetY": 24,
+        "radius": 16,
+        "hitText": "Bingo! Beneath those five doorways lay a hidden trapdoor leading deep down inside the pyramid!",
+        "missText": "Look right at the flat stone building perched on top of the steep steps..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Egypt’s pyramids were built in dry desert sand. What extra challenges did Maya builders face constructing this towering royal tomb inside a soaking rainforest?",
+          "tip": "Look at the giant green trees crowding right behind the limestone walls."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "The great Maya king Pakal ruled Palenque for 68 years, dying in AD 683 — this temple was built to hold his carved limestone tomb.",
+            "The pyramid rises in nine giant stepped layers, matching the nine levels of the Maya underworld.",
+            "In 1952, archaeologists lifted a hidden floor slab inside the top temple and found a secret rubble-filled staircase descending 25 metres underground."
+          ],
+          "task": "Write a 3-sentence museum label explaining how Maya engineers turned a steep mountain pyramid into a hidden royal vault. Use TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the top sanctuary where three carved glyph panels told Pakal’s story, and Pin 2 on the stepped layers."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 49,
+          "y": 24,
+          "cue": "Five dark doorways",
+          "prompt": "Inside this summit room stood over 600 carved Maya glyph blocks!"
+        },
+        {
+          "num": 2,
+          "x": 49,
+          "y": 13,
+          "cue": "Broken roof crest",
+          "prompt": "A tall decorative stone comb once made this temple look even higher."
+        },
+        {
+          "num": 3,
+          "x": 62,
+          "y": 52,
+          "cue": "Nine stepped terraces",
+          "prompt": "Count the stone layers rising straight up from the green grass."
+        },
+        {
+          "num": 4,
+          "x": 34,
+          "y": 46,
+          "cue": "Steep central stairway",
+          "prompt": "Only rulers and priests climbed right to the sky sanctuary."
+        },
+        {
+          "num": 5,
+          "x": 86,
+          "y": 24,
+          "cue": "Rainforest wall",
+          "prompt": "Giant trees swallowed this stone city for centuries after AD 900."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Five Dark Doors",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 17.53,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 49,
+          "originY": 24,
+          "subtitle": "Climb straight past the stone steps to those five dark doorways. Inside this hilltop room, Maya carvers covered the walls with over six hundred picture-glyphs telling the story of one extraordinary king."
+        },
+        {
+          "id": "b1",
+          "label": "2. A Hidden Trapdoor",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "startSec": 17.53,
+          "durSec": 14.51,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 49,
+          "originY": 13,
+          "subtitle": "Wait — experts once thought Maya pyramids were solid stone. Then someone spotted finger-holes in a floor slab. Lifting it revealed a secret rubble-packed stair diving deep below!"
+        },
+        {
+          "id": "b2",
+          "label": "3. Count Nine Steps",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 32.04,
+          "durSec": 10.49,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 62,
+          "originY": 52,
+          "subtitle": "Now count the giant limestone layers stepping upward: nine tall levels — designed to echo the nine layers of the Maya underworld below."
+        },
+        {
+          "id": "b3",
+          "label": "4. Built for the Sky",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "startSec": 42.53,
+          "durSec": 13.13,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 34,
+          "originY": 46,
+          "subtitle": "Picture standing at the bottom while priests in bright jade and feathers climbed straight toward the clouds. Every angle said one thing: our ruler talks to the gods."
+        },
+        {
+          "id": "b4",
+          "label": "5. Back from the Trees",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 55.66,
+          "durSec": 14.75,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 86,
+          "originY": 24,
+          "subtitle": "Look how tightly that green rainforest presses against the grey stone. After people left Palenque behind, tree roots climbed across the stairs until only the very tallest crests poked through the leaves."
+        },
+        {
+          "id": "b5",
+          "label": "6. King Pakal’s Stone Book",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "startSec": 70.41,
+          "durSec": 18,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Down at the bottom of that hidden stair lay King Pakal, crowned with a glowing green jade mask. More than a tomb, this mountain of limestone is a giant history book carved to last forever."
+        }
+      ]
+    },
+    "masterpiece_crystal_palace_hyde_park_1851": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:21)",
+      "matchSourceIds": [
+        "masterpiece_crystal_palace_hyde_park_1851"
+      ],
+      "matchImageSubstrings": [],
+      "title": "The Crystal Palace in Hyde Park",
+      "eyebrow": "Great Exhibition Lithograph · 1851",
+      "image": "/units/ks2_victorian_britain/assets/banner_l5_crystal_palace_hyde_park_1851.jpg",
+      "audio": "/audio/source_tours/masterpiece_crystal_palace_hyde_park_1851_v7.mp3",
+      "credit": "Joseph Paxton’s Crystal Palace in Hyde Park for the Great Exhibition (1851), hand-coloured lithograph (Public Domain).",
+      "durationSec": 80.7,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the giant curved glass roof built tall enough to trap live park trees inside — or press Listen.",
+        "targetX": 66,
+        "targetY": 52,
+        "radius": 15,
+        "hitText": "Nailed it! Queen Victoria hated cutting down Hyde Park’s elm trees — so Paxton built a giant glass arch right over them!",
+        "missText": "Look for the tall curved barrel roof flying a flag near the middle-right..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Six million visitors queued to see this building in just five months. Why did Victorians call a greenhouse made of iron and glass a ‘wonder of the world’?",
+          "tip": "Think about how fast workers bolted together factory-made iron parts and sheets of glass."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Gardener Joseph Paxton sketched the Crystal Palace on blotting paper in 1850, borrowing ideas from giant lily pads and greenhouses.",
+            "Workers put up over 900,000 square feet of glass in just nine months using factory-made iron frames all the same size.",
+            "In 1851, over six million people paid to explore inventions, steam engines, and treasures sent from across the world."
+          ],
+          "task": "Write a 3-sentence wall plaque explaining how a gardener solved an engineering problem that stumped famous architects. Use TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the repeating iron-and-glass bays, and Pin 2 on the crowd clue showing who visited Hyde Park in 1851."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 66,
+          "y": 52,
+          "cue": "Curved glass arch",
+          "prompt": "Built soaring high so full-grown Hyde Park elm trees stayed alive inside!"
+        },
+        {
+          "num": 2,
+          "x": 44,
+          "y": 55,
+          "cue": "Repeating glass bays",
+          "prompt": "Like giant Lego bricks — factories made thousands of identical iron parts."
+        },
+        {
+          "num": 3,
+          "x": 27,
+          "y": 42,
+          "cue": "Tall elm tree",
+          "prompt": "Imagine trying to persuade people not to chop down trees like this one."
+        },
+        {
+          "num": 4,
+          "x": 48,
+          "y": 71,
+          "cue": "Arriving carriages",
+          "prompt": "Trains and carriages poured visitors into London from all over Britain."
+        },
+        {
+          "num": 5,
+          "x": 58,
+          "y": 80,
+          "cue": "Families on the lawn",
+          "prompt": "Shilling ticket days let ordinary workers visit too!"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. A Gardener’s Doodle",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 13.64,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 44,
+          "originY": 55,
+          "subtitle": "Forget dusty brick castles. Over two hundred famous architects failed to design Britain’s eighteen fifty-one show hall. Then a head gardener sketched this iron-and-glass box on blotting paper."
+        },
+        {
+          "id": "b1",
+          "label": "2. Save the Trees!",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 13.64,
+          "durSec": 13.51,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 66,
+          "originY": 52,
+          "subtitle": "Why that giant curved glass arch on the right? Queen Victoria’s park already had towering old elm trees. Paxton refused to chop them down — so he built the glass roof straight over them!"
+        },
+        {
+          "id": "b2",
+          "label": "3. Like Giant Lego",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "startSec": 27.15,
+          "durSec": 7.95,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 27,
+          "originY": 42,
+          "subtitle": "Factories made every iron column and sheet of glass the exact same size. Workers bolted the whole giant hall together in just nine months."
+        },
+        {
+          "id": "b3",
+          "label": "4. Shilling Days",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 35.1,
+          "durSec": 13.3,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 48,
+          "originY": 71,
+          "subtitle": "At first, pricey tickets brought rich families in horse carriages. Then cheap one-shilling days opened the doors. Workers, miners, and children arrived by steam train for the first time."
+        },
+        {
+          "id": "b4",
+          "label": "5. Six Million Visitors",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "startSec": 48.4,
+          "durSec": 14.29,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 58,
+          "originY": 80,
+          "subtitle": "Spot the families chatting across the grass. Six million visitors saw steam engines, looms, and treasures from around the globe. Yet Britain’s empire kept the profits very unequal."
+        },
+        {
+          "id": "b5",
+          "label": "6. A New Glass World",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 62.69,
+          "durSec": 17.98,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When the show ended, workers unscrewed every pane, moved the whole palace south of the river, and rebuilt it again. Victorian Britain didn’t just build for one summer — it invented the glass-and-steel future."
+        }
+      ]
+    },
+    "masterpiece_great_fire_london_1666": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:20)",
+      "matchSourceIds": [
+        "masterpiece_great_fire_london_1666"
+      ],
+      "matchImageSubstrings": [],
+      "title": "The Great Fire of London",
+      "eyebrow": "Dutch School Oil on Canvas · c. 1666–1675",
+      "image": "/images/stuarts_civil_war/scw_great_fire_london_1666.jpg",
+      "audio": "/audio/source_tours/masterpiece_great_fire_london_1666_v7.mp3",
+      "credit": "Dutch School, The Great Fire of London (c. 1666–1675), oil on canvas (Public Domain).",
+      "durationSec": 79.9,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the white stone castle on the right that stopped the fire from reaching its walls — or press Listen.",
+        "targetX": 89,
+        "targetY": 52,
+        "radius": 15,
+        "hitText": "Spot on! The thick white stone walls of the Tower of London escaped as soldiers blew up houses to stop the flames!",
+        "missText": "Follow the glowing river bank all the way over to the far right edge..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Look at the water and the riverbank — people are escaping in two completely different ways. Which escape would you pick on a windy September night, and why?",
+          "tip": "Compare the wooden boats crowded on the Thames with the carts stacked high beside the Tower."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "The fire started in Thomas Farriner’s bakery on Pudding Lane on 2 September 1666 and burned for four days.",
+            "Hot dry summer weather, wooden overhanging houses, and a strong east wind helped the flames swallow over 13,000 homes and Old St Paul’s Cathedral.",
+            "Londoners packed belongings into river boats and carts; soldiers finally stopped the fire spreading east by blowing up houses near the Tower of London."
+          ],
+          "task": "Write a 3-sentence wall plaque explaining why London burned so fast in 1666 — and how people tried to save what mattered. Use TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the giant cathedral roof catching fire, and Pin 2 on an ordinary family escaping the flames."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 45,
+          "y": 58,
+          "cue": "Burning Old St Paul’s",
+          "prompt": "Everyone thought thick stone walls would save the cathedral — until its wooden roof caught!"
+        },
+        {
+          "num": 2,
+          "x": 14,
+          "y": 66,
+          "cue": "Old London Bridge & moon",
+          "prompt": "Look at that bright pale moon trapped behind thick black smoke."
+        },
+        {
+          "num": 3,
+          "x": 89,
+          "y": 52,
+          "cue": "Tower of London",
+          "prompt": "Its thick stone fortress walls stayed pale and safe on the far right."
+        },
+        {
+          "num": 4,
+          "x": 16,
+          "y": 88,
+          "cue": "Packed wooden boats",
+          "prompt": "The River Thames became London’s fastest escape road."
+        },
+        {
+          "num": 5,
+          "x": 83,
+          "y": 85,
+          "cue": "Loaded horse carts",
+          "prompt": "What single treasure would you grab first if fire reached your street?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Flames Turn Night to Day",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 17.67,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 45,
+          "originY": 58,
+          "subtitle": "Look straight into the orange heart of the storm. That giant stone building is Old St Paul’s Cathedral. Londoners packed treasures inside thinking stone was safe — until burning timber roofs crashed through."
+        },
+        {
+          "id": "b1",
+          "label": "2. Escape on the River",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "startSec": 17.67,
+          "durSec": 12.75,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 16,
+          "originY": 88,
+          "subtitle": "Now glance down at the black water. Scores of wooden rowboats groan under families saving chests, chairs, and even musical instruments. On the night of the Great Fire, the River Thames became the safest road in London."
+        },
+        {
+          "id": "b2",
+          "label": "3. Moon Behind Smoke",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 30.42,
+          "durSec": 7.17,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 14,
+          "originY": 66,
+          "subtitle": "Above the arches of Old London Bridge, a pale moon tries to shine straight through drifting black smoke."
+        },
+        {
+          "id": "b3",
+          "label": "4. Packing the Carts",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "startSec": 37.59,
+          "durSec": 9.26,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 83,
+          "originY": 85,
+          "subtitle": "Down on the bank, neighbours pile barrels and blankets high onto wooden horse carts. Nobody waited to see if the wind would change."
+        },
+        {
+          "id": "b4",
+          "label": "5. The Castle That Survived",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 46.85,
+          "durSec": 14.74,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 89,
+          "originY": 52,
+          "subtitle": "And look right behind them: the white walls of the Tower of London standing untouched. Soldiers blew up whole rows of houses with gunpowder to clear empty gaps — starving the flames before they could reach the castle."
+        },
+        {
+          "id": "b5",
+          "label": "6. A New Brick City",
+          "speaker": "History Detective",
+          "voiceKey": "female_historian",
+          "startSec": 61.59,
+          "durSec": 18.31,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Four terrifying days wiped out over thirteen thousand wooden homes. Yet from this smoky orange horizon rose a brand-new London — rebuilt in wide streets, brick, and stone."
+        }
+      ]
+    },
+    "masterpiece_akbarnama_fatehpur_sikri_1590": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:31)",
+      "matchSourceIds": [
+        "masterpiece_akbarnama_fatehpur_sikri_1590"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Akbar Returning to Fatehpur Sikri",
+      "eyebrow": "Kesav Kalan & Narsingh · Akbarnama, c. 1590–1595",
+      "image": "/images/early_modern_empires/eme_l2_akbar_fatehpur.jpg",
+      "audio": "/audio/source_tours/masterpiece_akbarnama_fatehpur_sikri_1590_v7.mp3",
+      "credit": "Kesav Kalan and Narsingh, Emperor Akbar Returning to Fatehpur Sikri (c. 1590–1595), Akbarnama illuminated manuscript. Victoria and Albert Museum, London (Public Domain).",
+      "durationSec": 91,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the tiny red ink line at the very bottom naming the artists who painted this royal scene — or press Listen.",
+        "targetX": 54,
+        "targetY": 95,
+        "radius": 14,
+        "hitText": "Sharp eyes! Right in the margin, Mughal scribes wrote the exact names of the Hindu artists who designed and painted it!",
+        "missText": "Drop all the way past the gilded elephants to the pale buff border at the bottom..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Most European rulers of the 1590s demanded everyone follow one religion. What clues inside this vibrant page suggest Akbar built a very different empire?",
+          "tip": "Look at the artist signatures, the palace architecture, and the faces lining the balcony."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Emperor Akbar (reigned 1556–1605) ruled a vast Mughal Empire in India where Muslim rulers governed a mostly Hindu population.",
+            "His official chronicle, the Akbarnama, was written in Persian court calligraphy and illustrated by mixed teams of Hindu and Muslim master painters.",
+            "Here Akbar leans down from horseback to greet his young son after a victorious campaign in Gujarat in 1573."
+          ],
+          "task": "Write a 3-sentence wall plaque showing how this single manuscript page reveals both Mughal power and cultural blending. Include TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the gesture showing Akbar as a father as well as a warrior, and Pin 2 on a symbol of imperial status."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 42,
+          "y": 54,
+          "cue": "Akbar leaning from horse",
+          "prompt": "Notice the emperor bending right down to kiss or greet his young son’s hand."
+        },
+        {
+          "num": 2,
+          "x": 43,
+          "y": 42,
+          "cue": "Embroidered royal parasol",
+          "prompt": "A golden canopy floats above one man only — marking the emperor instantly."
+        },
+        {
+          "num": 3,
+          "x": 42,
+          "y": 18,
+          "cue": "Persian calligraphy panel",
+          "prompt": "Flowing Nastaliq script frames the arrival like a jewel."
+        },
+        {
+          "num": 4,
+          "x": 72,
+          "y": 70,
+          "cue": "Gilded war elephants",
+          "prompt": "Try counting how many armed guards, musicians, and elephants pack one page!"
+        },
+        {
+          "num": 5,
+          "x": 54,
+          "y": 95,
+          "cue": "Red ink artist names",
+          "prompt": "Why did an imperial workshop proudly write the artists’ names in red?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. A King Bending Down",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 17.37,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 42,
+          "originY": 54,
+          "subtitle": "Don’t let the roaring trumpets distract you — zoom straight onto the chestnut horse in the middle. Fresh home from conquering Gujarat, Emperor Akbar leans way out of his saddle to embrace his young son like any relieved father."
+        },
+        {
+          "id": "b1",
+          "label": "2. Every Eye on One Parasol",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 17.37,
+          "durSec": 14.22,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 43,
+          "originY": 42,
+          "subtitle": "Yet you never forget who rules. Hovering directly above him is a shimmering embroidered parasol — the unmistakable royal spotlight separating one Mughal emperor from a sea of brightly robed courtiers."
+        },
+        {
+          "id": "b2",
+          "label": "3. Balcony Crowds",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 31.59,
+          "durSec": 6.9,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 42,
+          "originY": 18,
+          "subtitle": "Up beneath graceful flowing Persian script, palace officials pack the pink sandstone terraces to catch a glimpse."
+        },
+        {
+          "id": "b3",
+          "label": "4. Elephants and Energy",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 38.49,
+          "durSec": 14.31,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 72,
+          "originY": 70,
+          "subtitle": "While below the walls, armoured war elephants draped in bright silk push forward alongside drum-beaters and archers. Sixteen-century Mughal painting refuses to sit still — it bursts past every corner of the frame."
+        },
+        {
+          "id": "b4",
+          "label": "5. Two Signatures in Red",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 52.8,
+          "durSec": 20.09,
+          "isPullBack": false,
+          "scale": 2.8,
+          "originX": 54,
+          "originY": 95,
+          "subtitle": "Now slide right down to the pale border beneath the page. That crisp strip of red ink credits two named Hindu artists — Kesav Kalan designed the scene, Narsingh painted it — working proudly inside a Muslim emperor’s royal book."
+        },
+        {
+          "id": "b5",
+          "label": "6. A Larger World",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 72.89,
+          "durSec": 18.07,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "While Elizabeth the First ruled a small cold island at war over faith, Akbar’s dazzling workshops blended Persian poetry, Indian artistry, and named collaboration into one unforgettable royal page."
+        }
+      ]
+    },
+    "masterpiece_tupaia_pacific_chart_1769": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:32)",
+      "matchSourceIds": [
+        "masterpiece_tupaia_pacific_chart_1769"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Tupaia’s Chart of the Pacific",
+      "eyebrow": "Tupaia of Raiatea (HMS Endeavour) · 1769",
+      "image": "/images/tupaia_map_1769.jpg",
+      "audio": "/audio/source_tours/masterpiece_tupaia_pacific_chart_1769_v7.mp3",
+      "credit": "Tupaia’s Chart of the Society Islands and the Pacific (1769, copy after Tupaia of Raiatea, HMS Endeavour). British Library Add MS 21593 C (Public Domain).",
+      "durationSec": 92.4,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the tiny European sailing ship sitting near the centre of Tupaia’s ocean map — or press Listen.",
+        "targetX": 50,
+        "targetY": 44,
+        "radius": 14,
+        "hitText": "Sharp eyes — right at Raiatea, Tupaia’s home island at the heart of the Pacific!",
+        "missText": "Look dead centre along the faint pencil line dividing north from south..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "European sailors used brass compasses and sextants — yet Tupaia named over 70 islands across 4,000 kilometres purely from memory. Why did Europeans misunderstand this chart for 250 years?",
+          "tip": "Think about the difference between a fixed grid map and a travelling navigator’s star-and-swell chart."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "Tupaia was a high-ranking Tahitian priest and master navigator from Raiatea who joined Captain James Cook aboard HMS Endeavour in 1769.",
+            "Without a compass or printing press, Tupaia dictated over 70 Pacific islands stretching roughly 4,000 kilometres.",
+            "For centuries European scholars dismissed the positions as ‘wrong’ — until modern historians realised it mapped shifting sailing routes from island to island, not a single overhead grid."
+          ],
+          "task": "Write a 3-sentence wall plaque celebrating Tupaia’s Pacific knowledge — and correcting 250 years of European misunderstanding. Include TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on one paired Tahitian/English compass label, and Pin 2 on an island far out at the map’s edge."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 50,
+          "y": 44,
+          "cue": "Raiatea (Ulietea) ship",
+          "prompt": "Tupaia’s home island anchors the very heart of the chart."
+        },
+        {
+          "num": 2,
+          "x": 57,
+          "y": 52,
+          "cue": "Tahiti (Otaheite)",
+          "prompt": "Where Captain Cook’s crew first met Tupaia in 1769."
+        },
+        {
+          "num": 3,
+          "x": 48,
+          "y": 10,
+          "cue": "Dual compass label",
+          "prompt": "Notice ‘N’ paired with the Tahitian word ‘Opatoerow’!"
+        },
+        {
+          "num": 4,
+          "x": 10,
+          "y": 17,
+          "cue": "Far-flung outer islands",
+          "prompt": "How far could Polynesian double-hulled canoes really sail?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. A Map Nobody Could Read",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 19.3,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "At first glance this looks strangely empty — dozens of lonely specks adrift on blank paper. Yet zoom straight to that tiny hand-drawn sailing ship right in the middle, and you hit one of history’s greatest feats of human memory."
+        },
+        {
+          "id": "b1",
+          "label": "2. Who Drew This?",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 19.3,
+          "durSec": 10.39,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 57,
+          "originY": 52,
+          "subtitle": "Not Captain Cook. It was guided by Tupaia — a brilliant Tahitian priest and navigator who boarded Cook’s ship right here at Tahiti in seventeen sixty-nine."
+        },
+        {
+          "id": "b2",
+          "label": "3. Two Compass Languages",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 29.69,
+          "durSec": 15.76,
+          "isPullBack": false,
+          "scale": 2.8,
+          "originX": 48,
+          "originY": 10,
+          "subtitle": "Read the tiny ink note pressed along the top edge: the English letter N — paired beside Tupaia’s own Tahitian word, Opatoerow. Two worlds trying desperately to translate how to read an entire ocean."
+        },
+        {
+          "id": "b3",
+          "label": "4. Seventy Islands in His Head",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 45.45,
+          "durSec": 16.63,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 10,
+          "originY": 17,
+          "subtitle": "Across the borders sit more than seventy named islands stretching four thousand kilometres. Tupaia mapped them from stars, wind shifts, wave bounces, and song — zero brass compass needed."
+        },
+        {
+          "id": "b4",
+          "label": "5. Why Europeans Thought It Was Wrong",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 62.08,
+          "durSec": 15.54,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 85,
+          "originY": 79,
+          "subtitle": "For two hundred and fifty years, European mapmakers complained Tupaia got his islands backwards. Only recently did scholars crack the secret: he wasn’t drawing one fixed satellite picture — he layered multiple sailing paths from island to island."
+        },
+        {
+          "id": "b5",
+          "label": "6. Who Was Guiding Whom?",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 77.62,
+          "durSec": 14.74,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Textbooks love calling Cook the great explorer who discovered the Pacific. Look at Tupaia’s chart again — and ask who was really showing whom the way."
+        }
+      ]
+    },
+    "masterpiece_promontory_golden_spike_1869": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:26)",
+      "matchSourceIds": [
+        "masterpiece_promontory_golden_spike_1869"
+      ],
+      "matchImageSubstrings": [],
+      "title": "The Golden Spike at Promontory Summit",
+      "eyebrow": "Andrew J. Russell · 10 May 1869 Albumen Print",
+      "image": "/images/american_west/unit_cover_promontory_1869.jpg",
+      "audio": "/audio/source_tours/masterpiece_promontory_golden_spike_1869_v7.mp3",
+      "credit": "Andrew J. Russell, East and West Shaking Hands at Laying Last Rail, Promontory Summit, Utah (10 May 1869), albumen print (Public Domain).",
+      "durationSec": 86.2,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the tiny champagne bottles raised high above the shaking hands — or press Listen.",
+        "targetX": 44,
+        "targetY": 35,
+        "radius": 14,
+        "hitText": "Dead on — bottles raised overhead to toast the joining of America’s two coasts! Now listen for who got left out of the frame.",
+        "missText": "Look just above the two men shaking hands right between the engines..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "This famous photograph celebrates uniting America by rail — yet historians call it just as revealing for what it leaves OUT. Who is missing from this crowd?",
+          "tip": "Think about who blasted the Sierra Nevada tunnels — and whose ancestral plains those steel rails sliced straight through."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "On 10 May 1869, the Central Pacific and Union Pacific railroads met at Promontory Summit, Utah, cutting coast-to-coast travel from months to roughly one week.",
+            "Between 12,000 and 15,000 Chinese labourers built the toughest mountain stretch of the Central Pacific line, yet almost none appear in the official celebration photo.",
+            "For Plains Indigenous nations such as the Lakota, Cheyenne, and Shoshone, the railway split buffalo herds and opened their homelands to rapid settlement."
+          ],
+          "task": "Write a 3-sentence wall plaque explaining why this triumphant 1869 photograph tells only half the story of America’s transcontinental railroad. Include TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the two rival engines touching noses, and Pin 2 on the carefully posed handshake at the centre."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 18,
+          "y": 22,
+          "cue": "Central Pacific ‘Jupiter’",
+          "prompt": "Notice its wide funnel smokestack, built to burn wood from California forests."
+        },
+        {
+          "num": 2,
+          "x": 67,
+          "y": 22,
+          "cue": "Union Pacific ‘No. 119’",
+          "prompt": "Its straight narrow stack ran on coal hauled westward."
+        },
+        {
+          "num": 3,
+          "x": 44,
+          "y": 35,
+          "cue": "Champagne toast",
+          "prompt": "A staged victory pose built for newspapers back East."
+        },
+        {
+          "num": 4,
+          "x": 49,
+          "y": 54,
+          "cue": "Engineers shaking hands",
+          "prompt": "Samuel Montague and Grenville Dodge take the glory centre stage."
+        },
+        {
+          "num": 5,
+          "x": 68,
+          "y": 58,
+          "cue": "Who isn’t here?",
+          "prompt": "Over 12,000 Chinese workers laid the tracks — scan the faces closely."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. One Bottle in the Air",
+          "speaker": "Photographer’s Eye",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 13.37,
+          "isPullBack": false,
+          "scale": 2.8,
+          "originX": 44,
+          "originY": 35,
+          "subtitle": "Raise your eyes just above the crowd: a bottle swung out against pale Utah dust. Tenth of May, eighteen sixty-nine — east and west finally locked together by iron rail."
+        },
+        {
+          "id": "b1",
+          "label": "2. Two Rival Engines",
+          "speaker": "Historian",
+          "voiceKey": "female_historian",
+          "startSec": 13.37,
+          "durSec": 12.1,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 18,
+          "originY": 22,
+          "subtitle": "Spot the funnel-shaped chimney on the left? That’s wood-burning Jupiter, pushing east from California. Nose-to-nose across the track sits coal-burning Number One-One-Nine, puffing west from Omaha."
+        },
+        {
+          "id": "b2",
+          "label": "3. The Handshake",
+          "speaker": "Photographer’s Eye",
+          "voiceKey": "male_historian",
+          "startSec": 25.47,
+          "durSec": 9.09,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 49,
+          "originY": 54,
+          "subtitle": "Two chief engineers clasp hands dead centre — timed for the camera so newspapers could sell a neat triumph of American progress."
+        },
+        {
+          "id": "b3",
+          "label": "4. Scan Every Face",
+          "speaker": "Historian",
+          "voiceKey": "female_historian",
+          "startSec": 34.56,
+          "durSec": 16.93,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 68,
+          "originY": 58,
+          "subtitle": "Now stop cheering and actually count the faces. Where are the twelve thousand Chinese workers who hung off sheer mountain cliffs blasting granite tunnels with black powder? Almost completely missing from the triumphant frame."
+        },
+        {
+          "id": "b4",
+          "label": "5. Cutting a Continent",
+          "speaker": "Photographer’s Eye",
+          "voiceKey": "male_historian",
+          "startSec": 51.49,
+          "durSec": 18.72,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 67,
+          "originY": 22,
+          "subtitle": "And invisible beyond those gleaming rails lived the Shoshone, Paiute, and Plains nations whose grazing lands and buffalo herds this iron line sliced cleanly in two within a single decade."
+        },
+        {
+          "id": "b5",
+          "label": "6. What Cameras Leave Out",
+          "speaker": "Historian",
+          "voiceKey": "female_historian",
+          "startSec": 70.21,
+          "durSec": 15.94,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Railroads shrank a six-month wagon crossing into a single week. Always ask of any celebration photograph: who held the bottles — and who was quietly pushed outside the lens?"
+        }
+      ]
+    },
+    "masterpiece_ford_assembly_line_1913": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:22)",
+      "matchSourceIds": [
+        "masterpiece_ford_assembly_line_1913"
+      ],
+      "matchImageSubstrings": [],
+      "title": "Ford’s Moving Assembly Line (1913)",
+      "eyebrow": "Highland Park Plant Photograph · 1913",
+      "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
+      "audio": "/audio/source_tours/masterpiece_ford_assembly_line_1913_v7.mp3",
+      "credit": "Ford Motor Company Highland Park Plant, Flywheel Magneto Assembly Line (1913), photograph (Public Domain).",
+      "durationSec": 82.5,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the steel parts tray mounted at waist height so workers never wasted a single step — or press Listen.",
+        "targetX": 58,
+        "targetY": 80,
+        "radius": 16,
+        "hitText": "Got it! Zero walking, zero reaching — every bolt waited directly under each worker’s fingers!",
+        "missText": "Drop down below the moving round engine wheels along the front edge of the rail..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "This moving line cut car prices enough for ordinary families to buy a Model T — yet workers quit in huge numbers until Ford doubled pay. Was it a triumph or a trap?",
+          "tip": "Look at the workers’ shoulders, eyes, and identical tasks repeating straight down the room."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "In 1913, Henry Ford introduced the moving assembly line at Highland Park, cutting flywheel magneto assembly from 20 minutes down to 5 minutes.",
+            "Mass production slashed the Model T’s price from around $850 (1908) to under $300 by the mid-1920s.",
+            "Boredom and speed drove massive worker turnover — so in January 1914 Ford introduced the famous $5-a-day wage to keep men on the line."
+          ],
+          "task": "Write a 3-sentence wall plaque capturing both the brilliance and the human cost of Henry Ford’s moving line. Include TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on a detail designed to save seconds, and Pin 2 on a clue showing the physical strain on workers."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 37,
+          "y": 42,
+          "cue": "Foreground worker",
+          "prompt": "Instead of building a whole car, he repeats one tiny twist all shift."
+        },
+        {
+          "num": 2,
+          "x": 63,
+          "y": 38,
+          "cue": "Row of flat caps",
+          "prompt": "Look how tightly every man is spaced along the moving rail."
+        },
+        {
+          "num": 3,
+          "x": 58,
+          "y": 80,
+          "cue": "Steel bolt trays",
+          "prompt": "Why bolt overflowing bins right at belly height?"
+        },
+        {
+          "num": 4,
+          "x": 45,
+          "y": 10,
+          "cue": "Overhead drive belts",
+          "prompt": "Thick leather straps spinning from the ceiling power the whole machine age."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Follow One Bolt",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 16.53,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 37,
+          "originY": 42,
+          "subtitle": "Watch this man’s elbows — locked tight over a single steel disc. Before nineteen thirteen, one skilled mechanic spent twenty minutes assembling a car magneto start to finish. Now he does one tiny piece, and slides it straight on."
+        },
+        {
+          "id": "b1",
+          "label": "2. Every Step Deleted",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 16.53,
+          "durSec": 7.91,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 58,
+          "originY": 80,
+          "subtitle": "Zero trips across the floor. Overflowing iron trays sit right against each worker’s belt buckle so nothing slows the line."
+        },
+        {
+          "id": "b2",
+          "label": "3. Twenty Minutes to Five",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 24.44,
+          "durSec": 13.65,
+          "isPullBack": false,
+          "scale": 2.4,
+          "originX": 63,
+          "originY": 38,
+          "subtitle": "Twenty-nine men hunched shoulder to shoulder cut that job from twenty minutes down to five. Suddenly the price of a brand-new Model T collapsed — turning a millionaire’s toy into a family car."
+        },
+        {
+          "id": "b3",
+          "label": "4. Whirring Overhead",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 38.09,
+          "durSec": 12.84,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 45,
+          "originY": 10,
+          "subtitle": "Glance up into that forest of spinning shafts and leather belts. Noise shook the timber floor so fiercely that workers had to shout straight into each other’s ears just to be heard."
+        },
+        {
+          "id": "b4",
+          "label": "5. The Five-Dollar Fix",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 50.93,
+          "durSec": 17.41,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 48,
+          "originY": 52,
+          "subtitle": "And here’s the twist Henry Ford’s boosters rarely mention: the work grew so numbingly repetitive that thousands of men simply walked off the floor — forcing Ford to double pay to five dollars a day just to stop them quitting."
+        },
+        {
+          "id": "b5",
+          "label": "6. Speed Has a Price",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 68.34,
+          "durSec": 14.13,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "This single photograph explains the entire roaring twenties boom. Cheap goods, soaring profits — and human hands learning to keep pace with a ticking conveyor belt."
+        }
+      ]
+    },
+    "masterpiece_petrograd_womens_day_1917": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:24)",
+      "matchSourceIds": [
+        "masterpiece_petrograd_womens_day_1917"
+      ],
+      "matchImageSubstrings": [],
+      "title": "International Women’s Day, Petrograd",
+      "eyebrow": "Archival Street Photograph · February 1917",
+      "image": "/images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg",
+      "audio": "/audio/source_tours/masterpiece_petrograd_womens_day_1917_v7.mp3",
+      "credit": "International Women’s Day demonstration in Petrograd (23 February / 8 March 1917), archival photograph (Public Domain).",
+      "durationSec": 83.6,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Visual Dare: Tap the uniformed Tsarist soldiers on the far left — and check what they are NOT doing — or press Listen.",
+        "targetX": 14,
+        "targetY": 64,
+        "radius": 15,
+        "hitText": "Sharp eyes! Instead of raising rifles to scatter the protest, those uniformed soldiers stand peacefully right beside the women!",
+        "missText": "Look along the left edge of the photograph for long military greatcoats and peaked caps..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "No famous party leader planned the march that toppled the Tsar. Looking at this crowd and those calm soldiers, why did 300 years of Romanov rule suddenly collapse?",
+          "tip": "Connect freezing bread queues in wartime Russia to whether the army was still willing to fire on mothers."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "On 23 February 1917 (8 March in the Western calendar), women textile workers in Petrograd struck over freezing bread queues and wartime exhaustion.",
+            "Their banner reads: ‘Comrades workers and soldiers, support our demands!’ — turning a bread protest into a city-wide general strike.",
+            "Within days, Tsarist garrison soldiers mutinied rather than shoot unarmed demonstrators, forcing Tsar Nicholas II to abdicate."
+          ],
+          "task": "Write a 3-sentence wall plaque explaining how this single street photograph captures the exact tipping point of Russia’s February Revolution. Include TWO facts above AND TWO visual clues."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the dark protest banner calling out to soldiers, and Pin 2 on the tram frozen in the crowd."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 44,
+          "y": 20,
+          "cue": "Dark cloth banner",
+          "prompt": "White painted Cyrillic calls directly on workers AND soldiers to join!"
+        },
+        {
+          "num": 2,
+          "x": 56,
+          "y": 58,
+          "cue": "Headscarved marchers",
+          "prompt": "Ordinary factory women ignited a revolution nobody ordered from above."
+        },
+        {
+          "num": 3,
+          "x": 14,
+          "y": 64,
+          "cue": "Soldiers in peaked caps",
+          "prompt": "Are they charging the crowd — or calmly standing with them?"
+        },
+        {
+          "num": 4,
+          "x": 84,
+          "y": 24,
+          "cue": "Stalled tramcar",
+          "prompt": "When public transport stops moving, a whole capital grinds to a halt."
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Read the Banner",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 0,
+          "durSec": 12.97,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 44,
+          "originY": 20,
+          "subtitle": "Forget palace coups and famous bearded revolutionaries for a moment. Read the white painted letters on that shaking dark flag: Comrades workers and soldiers — support our demands!"
+        },
+        {
+          "id": "b1",
+          "label": "2. Who Started It?",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 12.97,
+          "durSec": 12.22,
+          "isPullBack": false,
+          "scale": 2.3,
+          "originX": 56,
+          "originY": 58,
+          "subtitle": "Ordinary women. Exhausted textile workers who stood four hours in freezing snow waiting for bread that never arrived — and walked straight off their factory shifts into central Petrograd."
+        },
+        {
+          "id": "b2",
+          "label": "3. The City Stops",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 25.19,
+          "durSec": 6.7,
+          "isPullBack": false,
+          "scale": 2.5,
+          "originX": 84,
+          "originY": 24,
+          "subtitle": "Right behind them sits a dead-stopped electric tramcar. No barricades, no rifles yet — just a crowd too vast to push past."
+        },
+        {
+          "id": "b3",
+          "label": "4. Check the Left Edge",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 31.89,
+          "durSec": 16.98,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 14,
+          "originY": 64,
+          "subtitle": "Now slide your eyes left. Uniformed Imperial soldiers in long winter coats and peaked caps. They aren’t raising bayonets. They aren’t clearing the street. They’re standing quietly shoulder to shoulder with the marchers."
+        },
+        {
+          "id": "b4",
+          "label": "5. Eight Days That Ended a Dynasty",
+          "speaker": "Curator’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 48.87,
+          "durSec": 17.62,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 38,
+          "originY": 50,
+          "subtitle": "Any ruler can survive angry speeches. No emperor survives when the garrison refuses to shoot its own neighbours’ mothers. Within days, soldiers joined the streets — and three hundred years of Romanov rule collapsed."
+        },
+        {
+          "id": "b5",
+          "label": "6. History From Below",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 66.49,
+          "durSec": 17.07,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Later posters turned nineteen seventeen into a neat story of heroic leaders. This blurred winter photograph remembers the truth: it began with tired women in headscarves demanding bread."
+        }
+      ]
     }
   }
 }
