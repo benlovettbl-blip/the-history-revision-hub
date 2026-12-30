@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-30T01:47:42.144Z",
+  "updatedAt": "2026-12-30T02:50:54.359Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -71236,11 +71236,11 @@
       "uploadedAt": "2026-12-05T19:08:13.419Z"
     },
     "audio/lessons/russia_soviet_union/lesson_1_3_b1.mp3": {
-      "sha256": "321a4926068d2bb38b649a60d64021b62aa74d96643852676126e07573679373",
-      "md5": "01b0f6ae3a790c04aaeddd39da624aca",
-      "bytes": 176589,
-      "mtimeMs": 1798567786160,
-      "uploadedAt": "2026-12-29T18:16:09.738Z"
+      "sha256": "52e5d503b24b7599e21a5c518d932f5d312a214af422f5c5a0393f00c127f4eb",
+      "md5": "6c8edec6d02d106d6f222a7043f10e66",
+      "bytes": 204045,
+      "mtimeMs": 1798598998125,
+      "uploadedAt": "2026-12-30T02:50:54.008Z"
     },
     "audio/lessons/russia_soviet_union/lesson_1_3_b3.mp3": {
       "sha256": "f1cb3740d2d96cd9be7b7bc1c0db5f7c3828dabf549ede014c93b1531ad8a49e",
@@ -71705,11 +71705,11 @@
       "uploadedAt": "2026-12-23T23:23:37.704Z"
     },
     "audio/lessons/russia_soviet_union/lesson_3_3_b5.mp3": {
-      "sha256": "746775db7a5f893a5466113bd057053e461c6456709fc50b16dda84b7a54ae7f",
-      "md5": "08e3748e4cc30c8832adeb4d3a005b66",
-      "bytes": 172077,
-      "mtimeMs": 1798567789804,
-      "uploadedAt": "2026-12-29T18:16:09.783Z"
+      "sha256": "8322be0c9b6c3c7d8e7e25b884ed4af0398d9d8c030e43e7d032770792b2edd8",
+      "md5": "54a175aaa503f3e8c4eb39b720de4fc3",
+      "bytes": 178893,
+      "mtimeMs": 1798599005068,
+      "uploadedAt": "2026-12-30T02:50:54.358Z"
     },
     "audio/lessons/russia_soviet_union/lesson_4_2_b1.mp3": {
       "sha256": "b41a3d66cf0dde63ebbd8b05b1745a49aba95f042f3c0a1464d0e7df26bb0059",
@@ -71845,11 +71845,11 @@
       "uploadedAt": "2026-12-18T16:17:28.668Z"
     },
     "audio/lessons/russia_soviet_union/timings.json": {
-      "sha256": "03f96faab68c6916d79a995b33fa8d9dd319f2584229bcadaf688e14f1843927",
-      "md5": "e5376fedf0c784d38723778274a7cf26",
-      "bytes": 28400,
-      "mtimeMs": 1798567801470,
-      "uploadedAt": "2026-12-29T18:16:09.770Z"
+      "sha256": "eca6ebf2591ccf9e8e1e4988361f8ef3dafc00a84a653bbc8c0caa9527665a1f",
+      "md5": "eb959ece82b4b1304f8bc9c820824e57",
+      "bytes": 28401,
+      "mtimeMs": 1798599009324,
+      "uploadedAt": "2026-12-30T02:50:54.045Z"
     },
     "audio/lessons/russia_soviet_union/lesson_4_4_b4.mp3": {
       "sha256": "bcd44efbb9c6aeeefb236a5ff51d3b417e1c6002aae347a40c5b03f99b6e8241",

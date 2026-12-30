@@ -545,7 +545,7 @@ window.unitData = {
             "placement": "stage",
             "prose_hash": "40a1ef8dcc0e"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> War disrupted the countryside, home to four-fifths of Russia’s population. Between 1915 and early 1917, conscripting 15 million <strong>peasants</strong> and requisitioning over two million horses stripped villages of farm labour. Growing discontent <strong>among peasants</strong> sharpened as casualty lists lengthened.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Economic chaos broke the food trade between countryside and towns. Printing paper money caused prices to treble by early 1917, making manufactured goods unaffordable. Rather than trade harvests for worthless paper roubles, millions of peasants hoarded surplus grain.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> War disrupted the countryside, home to four-fifths of Russia’s population. Between 1915 and early 1917, conscripting 15 million <strong>peasants</strong> and requisitioning over two million horses stripped villages of farm labour. Growing discontent <strong>among peasants</strong> sharpened as casualty lists lengthened.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Economic chaos broke the food trade between countryside and towns. Printing paper money caused prices to treble by early 1917, making manufactured goods unaffordable. Rather than trade harvests for worthless paper roubles, millions of peasants—already embittered by land hunger and shortages of boots, salt, and tools—hoarded grain and stopped paying rents and taxes.</p>",
           "theme_heading": "Rural Strain and Growing Peasant Discontent",
           "act_title": "Rural Strain and Growing Peasant Discontent"
         },
@@ -589,7 +589,7 @@ window.unitData = {
             ],
             "prose_hash": "222dd1011235"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In August 1915, against unanimous advice from cabinet ministers, <strong>Tsar Nicholas II</strong> dismissed Grand Duke Nikolai and named himself <strong>commander-in-chief</strong> at Mogilev headquarters. Nicholas lacked military training, yet believed a Romanov ruler must stand beside his soldiers during Russia’s darkest trial.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> The <strong>political effects</strong> were immediate and fatal. Previously, anger fell upon incompetent generals and corrupt officials rather than the throne. Now every casualty list and retreat damaged Nicholas directly, while his physical absence left Petrograd’s daily government adrift.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In August 1915, against unanimous advice from cabinet ministers, <strong>Tsar Nicholas II</strong> dismissed Grand Duke Nikolai and named himself <strong>commander-in-chief</strong> at Mogilev headquarters. Nicholas lacked military training, yet believed a Romanov ruler must stand beside his soldiers during Russia’s darkest trial.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> The <strong>political effects</strong> were immediate and fatal. Previously, anger fell upon incompetent generals and corrupt officials rather than the throne. Now every casualty list and retreat damaged Nicholas directly, while dismissing the Duma’s Progressive Bloc plea for competent ministers left Petrograd adrift under Tsarina Alexandra and Rasputin.</p>",
           "theme_heading": "The Tsar as Commander-in-Chief",
           "act_title": "The Tsar as Commander-in-Chief"
         },
@@ -671,7 +671,7 @@ window.unitData = {
           ],
           "model_sentence": "Conscripting 15 million peasants and requisitioning horses hurt villages from 1915 to 1917, while treble inflation led peasants to hoard grain rather than sell for paper roubles.",
           "level_4": "Conscripting 15 million peasants and requisitioning horses hurt villages from 1915 to 1917, while treble inflation led peasants to hoard grain rather than sell for paper roubles.",
-          "prose_hash": "732ffa32ac"
+          "prose_hash": "40a1ef8dcc"
         },
         {
           "step": 3,
@@ -737,7 +737,7 @@ window.unitData = {
           ],
           "model_sentence": "By naming himself commander-in-chief at Mogilev, Nicholas II took direct personal blame for every military failure and left Petrograd government in the hands of his unpopular wife.",
           "level_4": "By naming himself commander-in-chief at Mogilev, Nicholas II took direct personal blame for every military failure and left Petrograd government in the hands of his unpopular wife.",
-          "prose_hash": "0f46610ac1"
+          "prose_hash": "222dd10112"
         },
         {
           "step": 5,
@@ -800,7 +800,7 @@ window.unitData = {
             "connective": "reduced urban grain deliveries while turning exhausted villages sharply against tsarist officials.",
             "question": "Why did peasant discontent grow between 1915 and 1917?",
             "step": 2,
-            "prose_hash": "732ffa32ac"
+            "prose_hash": "40a1ef8dcc"
           },
           {
             "stage": 3,
@@ -826,7 +826,7 @@ window.unitData = {
             "connective": "tied every future defeat directly to the Tsar’s own name while destabilising Petrograd.",
             "question": "Why was taking command of the army in 1915 disastrous for Nicholas II?",
             "step": 4,
-            "prose_hash": "0f46610ac1"
+            "prose_hash": "222dd10112"
           },
           {
             "stage": 5,
@@ -3448,11 +3448,11 @@ window.unitData = {
         {
           "act": 1,
           "title": "Establishment of the Provisional Government",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Following Nicholas II’s abdication, twelve Duma deputies formed the <strong>Provisional Government</strong> on 2 March 1917—a temporary cabinet led by Prince Georgy Lvov alongside eloquent lawyer Alexander <strong>Kerensky</strong>. It was meant as a bridge until nationwide elections for a <strong>Constituent Assembly</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Initially, the cabinet passed popular liberal reforms: abolishing the Okhrana secret police, releasing political prisoners, granting free press and assembly, and ending religious discrimination. Yet those very freedoms allowed angry opponents to organise openly, while the ministers remained unelected landlords and industrialists out of touch with workers.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Following Nicholas II’s abdication, twelve Duma deputies oversaw the <strong>establishment</strong> of the <strong>Provisional Government</strong> on 2 March 1917—a temporary cabinet led by Prince Georgy Lvov alongside eloquent lawyer Alexander <strong>Kerensky</strong>. It was meant as a bridge until nationwide elections for a <strong>Constituent Assembly</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Initially, the cabinet passed popular liberal reforms: abolishing the Okhrana secret police, releasing political prisoners, granting free press and assembly, and ending religious discrimination. Yet those very freedoms allowed angry opponents to organise openly, while the ministers remained unelected landlords and industrialists out of touch with workers.</p>",
           "image": "/images/russia_soviet_union/l01_src_a_duma_february.jpg",
           "image_alt": "Pre-1917 Imperial Russian admission ticket number 39 printed in old Cyrillic for entry to the State Duma chamber",
           "caption": "Official admission pass to the Imperial State Duma—whose former deputies formed the Provisional Committee in February 1917 (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Following Nicholas II’s abdication, twelve Duma deputies formed the <strong>Provisional Government</strong> on 2 March 1917—an establishment led by Prince Georgy Lvov alongside eloquent lawyer Alexander <strong>Kerensky</strong>. This establishment was meant as a temporary bridge until nationwide elections for a <strong>Constituent Assembly</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Initially, the cabinet passed popular liberal reforms: abolishing the Okhrana secret police, releasing political prisoners, granting free press and assembly, and ending religious discrimination. Yet those very freedoms allowed angry opponents to organise openly, while the ministers remained unelected landlords and industrialists out of touch with workers.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Following Nicholas II’s abdication, twelve Duma deputies oversaw the <strong>establishment</strong> of the <strong>Provisional Government</strong> on 2 March 1917—a temporary cabinet led by Prince Georgy Lvov alongside eloquent lawyer Alexander <strong>Kerensky</strong>. It was meant as a bridge until nationwide elections for a <strong>Constituent Assembly</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Initially, the cabinet passed popular liberal reforms: abolishing the Okhrana secret police, releasing political prisoners, granting free press and assembly, and ending religious discrimination. Yet those very freedoms allowed angry opponents to organise openly, while the ministers remained unelected landlords and industrialists out of touch with workers.</p>",
           "theme_heading": "Establishment of the Provisional Government",
           "act_title": "Establishment of the Provisional Government"
         },
@@ -3560,7 +3560,7 @@ window.unitData = {
           ],
           "model_sentence": "Formed by unelected upper- and middle-class Duma politicians under Prince Lvov and Justice Minister Kerensky, the Provisional Government granted wide democratic freedoms yet lacked public legitimacy until an elected Constituent Assembly could meet.",
           "level_4": "Formed by unelected upper- and middle-class Duma politicians under Prince Lvov and Justice Minister Kerensky, the Provisional Government granted wide democratic freedoms yet lacked public legitimacy until an elected Constituent Assembly could meet.",
-          "prose_hash": "86ca9582be"
+          "prose_hash": "9a68a2b1cb"
         },
         {
           "step": 2,
@@ -3709,7 +3709,7 @@ window.unitData = {
             "connective": "granted sweeping civil liberties yet lacked any democratic mandate from voters.",
             "question": "What problems did the newly formed Provisional Government face in March 1917?",
             "step": 1,
-            "prose_hash": "86ca9582be"
+            "prose_hash": "9a68a2b1cb"
           },
           {
             "stage": 2,
@@ -11471,7 +11471,7 @@ window.unitData = {
           "image": "/images/russia_soviet_union/l08_b3_womens_congress_1920s.jpg",
           "image_alt": "Group of Soviet women seated at desks inside a 1920s Likbez adult literacy class under the guidance of a teacher",
           "caption": "Women attending a 1920s Likbez literacy class—expanding female education stood at the heart of early Bolshevik social reforms (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[8.5]</span> Early Bolshevik <strong>social changes</strong> brought dramatic legal gains for <strong>women</strong>. New family codes introduced civil marriage, legalised easy divorce on either partner’s request, and promised equal pay. In 1920, Soviet Russia became the first nation to legalise abortion on demand alongside planned public nurseries.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[8.6]</span> Led by Aleksandra Kollontai and Inessa Armand, <strong>Zhenotdel</strong> trained female delegates and campaigned for equal rights up to 1924. Yet everyday practice lagged behind laws: NEP unemployment hit female workers hardest, and easy \"postcard divorces\" abandoned many mothers alone. Meanwhile, conservative Central Asian villages violently resisted unveiling.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[8.5]</span> Early Bolshevik <strong>social changes</strong> brought dramatic legal gains for <strong>women</strong>. New family codes introduced civil marriage, legalised easy divorce on either partner’s request, and promised equal pay. In 1920, Soviet Russia became the first nation to legalise abortion on demand alongside planned public nurseries.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[8.6]</span> Led by Aleksandra Kollontai and Inessa Armand, <strong>Zhenotdel</strong> trained female delegates and campaigned for equal rights until Stalin abolished it in 1930. Yet everyday practice lagged behind laws: NEP unemployment hit female workers hardest, and easy \"postcard divorces\" abandoned many mothers alone. Meanwhile, conservative Central Asian villages violently resisted unveiling.</p>",
           "theme_heading": "Social Changes for Women & Family Life",
           "act_title": "Social Changes for Women & Family Life"
         },
@@ -11627,7 +11627,7 @@ window.unitData = {
           ],
           "model_sentence": "Early Bolshevik laws gave women legal equality, easy divorce and abortion rights, while Aleksandra Kollontai’s Zhenotdel built literacy and crèches, though rising divorce left many urban women raising children alone.",
           "level_4": "Early Bolshevik laws gave women legal equality, easy divorce and abortion rights, while Aleksandra Kollontai’s Zhenotdel built literacy and crèches, though rising divorce left many urban women raising children alone.",
-          "prose_hash": "ec67975b0d"
+          "prose_hash": "d52199bde9"
         },
         {
           "step": 4,
@@ -11738,7 +11738,7 @@ window.unitData = {
             "connective": "Reshaping marriage, work and tradition",
             "question": "How far did Bolshevik social changes improve the lives of women by 1924?",
             "step": 3,
-            "prose_hash": "ec67975b0d"
+            "prose_hash": "d52199bde9"
           },
           {
             "stage": 4,
@@ -13508,7 +13508,7 @@ window.unitData = {
             "placement": "post_stage_5",
             "prose_hash": "3e576e470a45"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[9.9]</span> In 1928, a serious grain procurement crisis struck as peasants hoarded harvests over low prices. Seizing the crisis, Stalin abandoned the NEP and stole Trotsky’s rapid industrialisation and forced grain policies. When <strong>Bukharin</strong> protested against peasant exploitation, Stalin attacked him as a soft \"Right Deviationist\".</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[9.10]</span> Backed by young Central Committee nominees from his Secretariat, Stalin expelled Bukharin, Rykov and Tomsky from the Politburo in 1929, sealing the removal of rivals for the leadership in 1924–28. By Stalin’s fiftieth birthday in December 1929, newspapers hailed his <strong>emergence</strong> as Lenin’s sole heir and supreme <strong>leader of the USSR</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[9.9]</span> In 1928, a serious grain procurement crisis struck as peasants hoarded harvests over low prices. Seizing the crisis, Stalin abandoned the NEP and stole Trotsky’s rapid industrialisation and forced grain policies. When <strong>Bukharin</strong> protested against peasant exploitation, Stalin attacked him as a soft \"Right Deviationist\".</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[9.10]</span> Backed by young Central Committee nominees from his Secretariat, Stalin expelled Bukharin, Rykov and Tomsky from the Politburo between November 1929 and December 1930, sealing the removal of rivals for the leadership in 1924–28. By Stalin’s fiftieth birthday in December 1929, newspapers hailed his <strong>emergence</strong> as Lenin’s sole heir and supreme <strong>leader of the USSR</strong>.</p>",
           "theme_heading": "Defeating Bukharin & Stalin’s Emergence as Leader",
           "act_title": "Defeating Bukharin & Stalin’s Emergence as Leader"
         }
@@ -13679,7 +13679,7 @@ window.unitData = {
           ],
           "model_sentence": "In 1928, a peasant grain procurement crisis over low prices let Stalin abandon the NEP, steal Trotsky’s forced grain and rapid industrialisation policies, expel \"Right Deviationist\" Bukharin from the Politburo in 1929 and emerge supreme leader.",
           "level_4": "In 1928, a peasant grain procurement crisis over low prices let Stalin abandon the NEP, steal Trotsky’s forced grain and rapid industrialisation policies, expel \"Right Deviationist\" Bukharin from the Politburo in 1929 and emerge supreme leader.",
-          "prose_hash": "b4c084016a"
+          "prose_hash": "67a02cfb83"
         }
       ],
       "causal_domino_spine": {
@@ -13748,7 +13748,7 @@ window.unitData = {
             "connective": "Backers from Stalin’s Secretariat expelled Right Deviationist Bukharin from the Politburo in 1929, completing the removal of leadership rivals.",
             "question": "How did the 1928 grain crisis complete Stalin’s rise over Bukharin?",
             "step": 5,
-            "prose_hash": "b4c084016a"
+            "prose_hash": "67a02cfb83"
           }
         ]
       },
@@ -14996,7 +14996,7 @@ window.unitData = {
           "image": "/images/russia_soviet_union/l10_scene_tukhachevsky_1930s.jpg",
           "image_alt": "Formal 1935 photograph of the five Marshals of the Soviet Union including Mikhail Tukhachevsky, Vasily Blyukher and Alexander Yegorov",
           "caption": "The USSR’s five Marshals in November 1935: three of these five top commanders—Tukhachevsky, Yegorov and Blyukher—were executed in Stalin’s 1937–38 armed forces purge (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[10.7]</span> Fearing a military coup by independent commanders, Stalin launched devastating <strong>purges of the armed forces</strong> in May 1937. Brilliant moderniser Marshal Mikhail Tukhachevsky and seven senior generals faced torture, false charges of German espionage and overnight execution on 11–12 June 1937.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[10.8]</span> Over eighteen months, NKVD teams purged roughly 35,000 officers—killing three of five Marshals, thirteen of fifteen army commanders and all eight Admirals. Untrained junior captains jumped into high command while political commissars overrode military orders, leaving Red Army forces dangerously weakened before 1941.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[10.7]</span> Fearing a military coup by independent commanders, Stalin launched devastating <strong>purges of the armed forces</strong> in May 1937. Brilliant moderniser Marshal Mikhail Tukhachevsky and seven senior generals faced torture, false charges of German espionage and overnight execution on 11–12 June 1937.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[10.8]</span> Over eighteen months, NKVD teams purged roughly 35,000 officers—killing three of five Marshals, thirteen of fifteen army commanders and eight of nine Admirals. Untrained junior captains jumped into high command while political commissars overrode military orders, leaving Red Army forces dangerously weakened before 1941.</p>",
           "theme_heading": "Purges of the Red Army & Armed Forces",
           "act_title": "Purges of the Red Army & Armed Forces"
         },
@@ -15146,7 +15146,7 @@ window.unitData = {
           ],
           "model_sentence": "In 1937–38 Stalin executed brilliant Marshal Tukhachevsky and purged roughly 35,000 Red Army, Navy and Air Force officers, destroying experienced command on the eve of war.",
           "level_4": "In 1937–38 Stalin executed brilliant Marshal Tukhachevsky and purged roughly 35,000 Red Army, Navy and Air Force officers, destroying experienced command on the eve of war.",
-          "prose_hash": "506b483057"
+          "prose_hash": "d43d46c48a"
         },
         {
           "step": 5,
@@ -15236,7 +15236,7 @@ window.unitData = {
             "connective": "Cripping military leadership on war’s eve",
             "question": "How did Stalin's 1937–38 purges hit the armed forces?",
             "step": 4,
-            "prose_hash": "506b483057"
+            "prose_hash": "d43d46c48a"
           },
           {
             "stage": 5,
@@ -16463,7 +16463,7 @@ window.unitData = {
         {
           "act": 5,
           "title": "The Cult of Stalin: Building a Secular God",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[11.9]</span> The <strong>Cult of Stalin</strong> turned one dictator into an infallible father figure—hailed as \"Great Leader\" and \"Best Friend of Children\". Introduced to unify the nation during brutal upheaval, it put his name on cities like <strong>Stalingrad</strong> while nobody dared stop applauding first.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[11.10]</span> Propaganda blended strict censorship with older traditions of revering a protective \"Little Father Tsar\". Sincere pride among newly promoted young workers reinforced state propaganda. Many ordinary citizens blamed cruel local bosses rather than Stalin himself for hardship.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[11.9]</span> The <strong>Cult of Stalin</strong> turned one dictator into an infallible father figure—its core meaning being a protective \"Great Leader\" and \"Best Friend of Children\". Behind its introduction lay a drive to unify the nation during brutal upheaval, putting his name on cities like <strong>Stalingrad</strong> while nobody dared stop applauding first.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[11.10]</span> This loyalty was achieved by blending strict censorship with older traditions of revering a \"Little Father Tsar\". Sincere pride among newly promoted young workers reinforced state propaganda. Many ordinary citizens blamed cruel local bosses rather than Stalin himself for hardship.</p>",
           "concept_widget": {
             "discussion_prompt": "Did the Cult of Stalin rely more on genuine pride or on fear of stopping applause first?",
             "shift_nodes": [
@@ -16488,9 +16488,9 @@ window.unitData = {
             "title": "How Older Reverence Became Stalin Worship",
             "placement": "stage",
             "continuity_anchor": "Just as under the Tsars, many citizens blamed cruel local bosses rather than Stalin himself for hardship.",
-            "prose_hash": "6908c5794430"
+            "prose_hash": "f9cc1be8d4d7"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[11.9]</span> The true meaning of the <strong>Cult of Stalin</strong> lay in turning one dictator into an infallible father figure—hailed as \"Great Leader\" and \"Best Friend of Children\". Reasons for its introduction centred on unifying the nation: cities like <strong>Stalingrad</strong> bore his name while nobody dared stop applauding first.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[11.10]</span> How the Cult of Stalin was achieved blended censorship with older traditions of revering a protective \"Little Father Tsar\". Sincere pride among newly promoted young workers reinforced state propaganda. Many ordinary citizens blamed cruel local bosses rather than Stalin himself for hardship.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[11.9]</span> The <strong>Cult of Stalin</strong> turned one dictator into an infallible father figure—its core meaning being a protective \"Great Leader\" and \"Best Friend of Children\". Behind its introduction lay a drive to unify the nation during brutal upheaval, putting his name on cities like <strong>Stalingrad</strong> while nobody dared stop applauding first.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[11.10]</span> This loyalty was achieved by blending strict censorship with older traditions of revering a \"Little Father Tsar\". Sincere pride among newly promoted young workers reinforced state propaganda. Many ordinary citizens blamed cruel local bosses rather than Stalin himself for hardship.</p>",
           "theme_heading": "The Cult of Stalin: Building a Secular God",
           "act_title": "The Cult of Stalin: Building a Secular God"
         }
@@ -16664,7 +16664,7 @@ window.unitData = {
           ],
           "model_sentence": "Portraits, statues, cities named Stalingrad and hymns glorifying Stalin as \"Father of Peoples\" filled every classroom; while built by censorship, real pride in industrial progress led many citizens to revere him.",
           "level_4": "Portraits, statues, cities named Stalingrad and hymns glorifying Stalin as \"Father of Peoples\" filled every classroom; while built by censorship, real pride in industrial progress led many citizens to revere him.",
-          "prose_hash": "241072908e"
+          "prose_hash": "f9cc1be8d4"
         }
       ],
       "causal_domino_spine": {
@@ -16733,7 +16733,7 @@ window.unitData = {
             "connective": "Turning fear into staged and real worship",
             "question": "How was the Cult of Stalin built, and why did many citizens admire him?",
             "step": 5,
-            "prose_hash": "241072908e"
+            "prose_hash": "f9cc1be8d4"
           }
         ]
       },
@@ -18036,7 +18036,7 @@ window.unitData = {
             "placement": "stage",
             "prose_hash": "aff9599bffa0"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[12.7]</span> Beneath roaring rallies, ordinary citizens learned careful self-censorship. Telling a political joke under Stalin risked ten years in the Gulag under Article 58. Families lowered voices behind communal kitchen walls and kept quiet whenever colleagues vanished overnight.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[12.8]</span> Yet recently opened 1930s diaries reveal mixed mindsets rather than blind loyalty. Enthusiastic student notebooks praised building dams, defeating illiteracy and mourning Kirov. Other secret pages recorded bitter anger over bread shortages and innocent arrests, proving propaganda never completely silenced thought.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[12.7]</span> Beneath roaring rallies, ordinary citizens learned careful self-censorship. Telling a political joke under Stalin risked ten years in the Gulag under Article 58. Families lowered voices behind communal kitchen walls and kept quiet whenever colleagues vanished overnight. Fear of secret informants (<em>stukachi</em>) denouncing neighbours for flat space pushed families to burn diaries and watch every word.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[12.8]</span> Yet recently opened 1930s diaries reveal mixed mindsets rather than blind loyalty. Enthusiastic student notebooks praised building dams, defeating illiteracy and mourning Kirov. Other secret pages recorded bitter anger over bread shortages and innocent arrests, proving propaganda never completely silenced thought.</p>",
           "theme_heading": "Everyday Conformity, Private Doubts & Survival",
           "act_title": "Everyday Conformity, Private Doubts & Survival"
         },
@@ -18187,7 +18187,7 @@ window.unitData = {
           ],
           "model_sentence": "Self-censorship and Article 58 punishments scared citizens into keeping silent behind communal kitchen walls, yet 1930s student diaries reveal mixed mindsets—combining pride in dams and mourning Kirov with anger over shortages and arrests.",
           "level_4": "Self-censorship and Article 58 punishments scared citizens into keeping silent behind communal kitchen walls, yet 1930s student diaries reveal mixed mindsets—combining pride in dams and mourning Kirov with anger over shortages and arrests.",
-          "prose_hash": "9a0dbe88f8"
+          "prose_hash": "aff9599bff"
         },
         {
           "step": 5,
@@ -18277,7 +18277,7 @@ window.unitData = {
             "connective": "Opening 1930s student diaries revealed mixed mindsets combining pride in dams and literacy with anger over bread shortages and innocent arrests.",
             "question": "How fully did Stalin’s propaganda and censorship persuade ordinary citizens?",
             "step": 4,
-            "prose_hash": "9a0dbe88f8"
+            "prose_hash": "aff9599bff"
           },
           {
             "stage": 5,
@@ -22936,7 +22936,7 @@ window.unitData = {
             "continuity_anchor": "Throughout 1930–40, strikes remained banned, real wages fell 40–50% below 1928, and faulty work risked sabotage arrest.",
             "prose_hash": "b5087a26cf09"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[15.3]</span> Urban <strong>working conditions</strong> mixed full employment with tough discipline and falling pay. Real urban wages dropped roughly forty to fifty per cent below 1928 levels. Because high job-hopping alarmed planners, Moscow imposed urban <strong>internal passports</strong> in December 1932; from 1938, bosses held every worker’s labour book to prevent quitting without permission.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[15.4]</span> Penalties hardened sharply as war neared. Unemployment pay ended in 1930, strikes remained banned and faulty work risked sabotage arrest. June 1940 decrees enforced eight-hour seven-day shifts and criminal prison terms for arriving over twenty minutes late.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[15.3]</span> Urban <strong>working conditions</strong> mixed full employment with tough discipline and falling pay. Real urban wages dropped roughly forty to fifty per cent below 1928 levels. Because high job-hopping alarmed planners, Moscow imposed urban <strong>internal passports</strong> in December 1932; from 1938, bosses held every worker’s labour book to prevent quitting without permission.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[15.4]</span> Penalties hardened sharply as war neared. Unemployment pay ended in 1930, strikes remained banned and faulty work risked sabotage arrest. June 1940 decrees enforced an eight-hour day across a six-day week with Sunday rest, plus criminal forced-labour cuts for arriving over twenty minutes late.</p>",
           "pair_bridge": "Compulsory passport control vs state-funded workers' club",
           "theme_heading": "Working Conditions, Discipline & Internal Passports",
           "act_title": "Working Conditions, Discipline & Internal Passports"
@@ -22992,7 +22992,7 @@ window.unitData = {
             "placement": "stage",
             "prose_hash": "403021f25a6e"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[15.7]</span> Although the 1936 Constitution claimed classlessness, differing experiences across <strong>social groups</strong> widened inequality after Stalin attacked equal pay in 1931. At the bottom lingered powerless collective farmers, Gulag prisoners and disenfranchised former elites lacking security or voice.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[15.8]</span> Above average labourers rose a privileged elite of engineers, army officers and senior Party officials—the <strong>nomenklatura</strong>. Alongside Stakhanovites, top bosses enjoyed chauffeur-driven cars, country <em>dachas</em> and Kremlin clinics. Curtained \"closed stores\" stocked butter and silk hidden from ordinary bread queues.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[15.7]</span> Although the 1936 Constitution claimed classlessness, differing experiences across <strong>social groups</strong> widened inequality after Stalin attacked equal pay in 1931. At the bottom lingered powerless collective farmers, Gulag prisoners and disenfranchised former elites lacking security or voice.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[15.8]</span> Above average labourers rose a privileged elite of engineers, army officers and senior Party officials—the <strong>nomenklatura</strong>. Alongside Stakhanovites, top bosses enjoyed chauffeur-driven cars, country <em>dachas</em> and Kremlin clinics. Curtained \"closed stores\" stocked butter and silk hidden from ordinary queues, while top engineers earned many times basic pay and locals traded favours (<em>blat</em>) to survive.</p>",
           "pair_bridge": "Deported exile barracks vs overcrowded Moscow kommunalka",
           "theme_heading": "Sharp Inequality Among Soviet Social Groups",
           "act_title": "Sharp Inequality Among Soviet Social Groups"
@@ -23076,7 +23076,7 @@ window.unitData = {
           ],
           "model_sentence": "To curb workers quitting harsh plants, Moscow imposed 1932 internal passports and 1938 labour work-books restricting jobs, while June 1940 decrees restored seven-day shifts and jailed workers arriving over twenty minutes late.",
           "level_4": "To curb workers quitting harsh plants, Moscow imposed 1932 internal passports and 1938 labour work-books restricting jobs, while June 1940 decrees restored seven-day shifts and jailed workers arriving over twenty minutes late.",
-          "prose_hash": "a16f800f39"
+          "prose_hash": "b5087a26cf"
         },
         {
           "step": 3,
@@ -23144,7 +23144,7 @@ window.unitData = {
           ],
           "model_sentence": "By condemning equal pay in 1931, Stalin created a clear hierarchy among social groups: Party nomenklatura officials, top engineers and Stakhanovites enjoyed dachas, closed shops and cars, while unskilled labourers and kolkhoz peasants endured scarcity.",
           "level_4": "By condemning equal pay in 1931, Stalin created a clear hierarchy among social groups: Party nomenklatura officials, top engineers and Stakhanovites enjoyed dachas, closed shops and cars, while unskilled labourers and kolkhoz peasants endured scarcity.",
-          "prose_hash": "738e5b00cf"
+          "prose_hash": "403021f25a"
         },
         {
           "step": 5,
@@ -23208,7 +23208,7 @@ window.unitData = {
             "connective": "Locking industrial workers to their machines",
             "question": "How did factory working conditions and discipline tighten between 1930 and 1940?",
             "step": 2,
-            "prose_hash": "a16f800f39"
+            "prose_hash": "b5087a26cf"
           },
           {
             "stage": 3,
@@ -23234,7 +23234,7 @@ window.unitData = {
             "connective": "Measuring winners and losers across classes",
             "question": "How did Stalin create differing experiences across Soviet social groups?",
             "step": 4,
-            "prose_hash": "738e5b00cf"
+            "prose_hash": "403021f25a"
           },
           {
             "stage": 5,
@@ -24477,7 +24477,7 @@ window.unitData = {
             "placement": "stage",
             "prose_hash": "565c5a4daf1a"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[16.1]</span> By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged. Determined to build stable homes raising workers and soldiers, Stalin abolished <strong>Zhenotdel</strong> in 1930 and swung policy back toward traditional <strong>family life</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[16.2]</span> Unveiled in June 1936, Stalin’s <strong>Family Code</strong> outlawed abortion except for severe medical danger, lifted divorce fees from 50 roubles to 300 roubles and paid large-family cash grants. State posters praised loyal motherhood, leaving women an exhausting double burden alongside factory shifts.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[16.1]</span> By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged. Determined to build stable homes raising workers and soldiers, Stalin abolished <strong>Zhenotdel</strong> in 1930 and swung policy back toward traditional <strong>family life</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[16.2]</span> Unveiled in June 1936, Stalin’s <strong>Family Code</strong> outlawed abortion except for severe medical danger, introduced steep divorce fees—50 roubles for a first divorce, rising to 150 for a second and 300 thereafter— and paid large-family cash grants. State posters praised loyal motherhood, leaving women an exhausting double burden alongside factory shifts.</p>",
           "theme_heading": "The “Great Retreat” & 1936 Family Code",
           "act_title": "The “Great Retreat” & 1936 Family Code"
         },
@@ -24531,7 +24531,7 @@ window.unitData = {
             ],
             "prose_hash": "1162ad563e72"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[16.5]</span> Despite posters hailing \"Soviet Women Equals\", the <strong>political position of women</strong> stayed sharply restricted. Women filled 43 per cent of industry and 79 per cent of doctors, yet closing Zhenotdel ended any Party lobby for female rights and kept membership below 15 per cent.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[16.6]</span> Women held around 19 per cent of seats in ceremonial Supreme Soviet assemblies and local welfare panels. However, zero women sat on Stalin’s decisive Politburo, NKVD command or Red Army leadership. Veteran feminist Aleksandra Kollontai stayed posted safely abroad.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[16.5]</span> Despite posters hailing \"Soviet Women Equals\", the <strong>political position of women</strong> stayed sharply restricted. Despite filling so much of industry and medicine, closing Zhenotdel ended any Party lobby for female rights and kept membership below 15 per cent.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[16.6]</span> Women held around 19 per cent of seats in ceremonial Supreme Soviet assemblies and local welfare panels. However, zero women sat on Stalin’s decisive Politburo, NKVD command or Red Army leadership. Veteran feminist Aleksandra Kollontai stayed posted safely abroad.</p>",
           "theme_heading": "The Political Position of Women",
           "act_title": "The Political Position of Women"
         },
@@ -24618,7 +24618,7 @@ window.unitData = {
           ],
           "model_sentence": "Worried by falling birth rates, teenage street gangs (bezprizorniki) and broken homes needed to raise future workers and soldiers, Stalin abolished Zhenotdel in 1930 and passed the 1936 Family Code banning abortion and taxing divorce.",
           "level_4": "Worried by falling birth rates, teenage street gangs (bezprizorniki) and broken homes needed to raise future workers and soldiers, Stalin abolished Zhenotdel in 1930 and passed the 1936 Family Code banning abortion and taxing divorce.",
-          "prose_hash": "396558c694"
+          "prose_hash": "565c5a4daf"
         },
         {
           "step": 2,
@@ -24686,7 +24686,7 @@ window.unitData = {
           ],
           "model_sentence": "Although women filled local welfare committees and comprised 19 per cent of the powerless Supreme Soviet after 1936, not a single woman sat on Stalin’s Politburo or commanded real state ministries after Zhenotdel’s closure.",
           "level_4": "Although women filled local welfare committees and comprised 19 per cent of the powerless Supreme Soviet after 1936, not a single woman sat on Stalin’s Politburo or commanded real state ministries after Zhenotdel’s closure.",
-          "prose_hash": "5a38195d49"
+          "prose_hash": "1162ad563e"
         },
         {
           "step": 4,
@@ -24771,7 +24771,7 @@ window.unitData = {
             "connective": "Restoring traditional marriage for population growth",
             "question": "Why did Stalin reverse early Bolshevik freedoms with the 1936 Family Code?",
             "step": 1,
-            "prose_hash": "396558c694"
+            "prose_hash": "565c5a4daf"
           },
           {
             "stage": 2,
@@ -24797,7 +24797,7 @@ window.unitData = {
             "connective": "Exposing the gap between workplace visibility and real power",
             "question": "Why did women's real political power remain weak under Stalin?",
             "step": 3,
-            "prose_hash": "5a38195d49"
+            "prose_hash": "1162ad563e"
           },
           {
             "stage": 4,

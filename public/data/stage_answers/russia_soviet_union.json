@@ -501,7 +501,7 @@
         "passage": [
           {
             "hint": "Provisional Government",
-            "bullet": "Following Nicholas II’s abdication, twelve Duma deputies formed the Provisional Government on 2 March 1917—an establishment led by Prince Georgy Lvov alongside eloquent lawyer Alexander Kerensky."
+            "bullet": "Following Nicholas II’s abdication, twelve Duma deputies oversaw the establishment of the Provisional Government on 2 March 1917."
           },
           {
             "hint": "Constituent Assembly",
@@ -541,7 +541,7 @@
           }
         ],
         "watch_out": "Formed by unelected upper- and middle-class Duma politicians under Prince Lvov and Justice Minister Kerensky. The Provisional Government granted wide democratic freedoms yet lacked public legitimacy until an elected Constituent Assembly could meet.",
-        "prose_hash": "fae5ef85f9",
+        "prose_hash": "9a68a2b1cb",
         "prose_fp": "d8aa74e7",
         "question_hash": "b0b0432bdd"
       },
@@ -2709,7 +2709,7 @@
           }
         ],
         "watch_out": "The Cult of Stalin was not purely forced obedience—censorship and giant rallies mixed with sincere pride among young workers who gained promotion and education.",
-        "prose_hash": "bfa087f70f",
+        "prose_hash": "f9cc1be8d4",
         "prose_fp": "fb8ac14f",
         "question_hash": "8460b53865"
       }
