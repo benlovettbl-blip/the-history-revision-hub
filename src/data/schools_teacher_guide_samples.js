@@ -52,8 +52,9 @@ export const SCHOOLS_TEACHER_GUIDE_SAMPLES = {
       modelAnswer:
         'Brick and stone do not catch fire easily like dry wood, and wider streets stopped sparks jumping from house to house, keeping London safer.',
     },
-    teacherCopyPath: '/pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_teacher_quick_card.pdf',
-    teacherCopyLabel: 'Open KS1 Teacher Quick Card (PDF)',
+    teacherCopyPath: '/ks1-great-fire-of-london/',
+    teacherCopyLabel: 'Open Live KS1 Great Fire Lesson',
+    openUnitId: 'ks1_great_fire_of_london',
   },
   ks2: {
     stageBadge: 'Key Stage 2 • Years 3–6 Sample',
@@ -98,8 +99,9 @@ export const SCHOOLS_TEACHER_GUIDE_SAMPLES = {
       modelAnswer:
         'Egyptians believed tomb paintings magically recreated favourite earthly comforts in the afterlife—water, shade, crops, and a peaceful Nile garden.',
     },
-    teacherCopyPath: '/pdfs/ks2_ancient_egypt_pupil_workbook_markscheme.pdf',
-    teacherCopyLabel: 'Open KS2 Teacher Copy (PDF)',
+    teacherCopyPath: '/ks2-ancient-egypt/',
+    teacherCopyLabel: 'Open Live KS2 Ancient Egypt Lesson',
+    openUnitId: 'ks2_ancient_egypt',
   },
   ks3: {
     stageBadge: 'Key Stage 3 • Year 9 Sample',
@@ -144,8 +146,8 @@ export const SCHOOLS_TEACHER_GUIDE_SAMPLES = {
       modelAnswer:
         'Germany relied on short-term American loans after 1924; when Wall Street crashed and US banks called in loans, German unemployment soared and voters turned to extreme parties.',
     },
-    teacherCopyPath: '/pdfs/interwar_ww2_pupil_workbook_markscheme.pdf',
-    teacherCopyLabel: 'Open KS3 Teacher Copy (PDF)',
+    teacherCopyPath: '/pdfs/interwar_ww2/interwar_ww2_lesson_01_workbook.pdf',
+    teacherCopyLabel: 'Open Free Lesson 1 Worksheet (PDF)',
   },
   edexcel: {
     stageBadge: 'GCSE Edexcel 1HI0 • Option 31 Sample',
@@ -190,19 +192,19 @@ export const SCHOOLS_TEACHER_GUIDE_SAMPLES = {
       modelAnswer:
         'Ebert wanted an elected national assembly—not a rushed street announcement—to decide Germany’s constitution, though Scheidemann acted to block communist leaders from declaring a Soviet republic first.',
     },
-    teacherCopyPath: '/pdfs/weimar_nazi_germany_workbook_markscheme_KT1.pdf',
-    teacherCopyLabel: 'Open Weimar KT1 Teacher Copy (PDF)',
+    teacherCopyPath: '/pdfs/weimar_nazi_germany/weimar_nazi_germany_lesson_01_workbook.pdf',
+    teacherCopyLabel: 'Open Free Weimar Lesson 1 Worksheet (PDF)',
   },
   'aqa-ocr': {
     stageBadge: 'GCSE AQA 8145 • Paper 2B Sample',
     unitTitle: 'Elizabethan England (c1568–1603)',
     lessonTitle: 'Rotating Historic Environment: Armada (2027), Kenilworth (2028) & Burghley (2029)',
     subjectPrimer:
-      'Takes the headache out of AQA’s rotating 16-mark Question 4 site study. Non-specialists and HoDs get all seven AQA assessment criteria mapped onto clickable site tours, British Historian audio guides, and three years of ready-to-print 8-page booklets.',
+      'Takes the headache out of AQA’s rotating 16-mark Question 4 site study. Non-specialists and HoDs get all seven AQA assessment criteria mapped onto clickable site tours, British Historian audio guides, and cohort-filtered Lesson 13 revision across 2027, 2028, and 2029 sites.',
     lessonPlan: [
       {
         time: '00–10m',
-        title: 'Interactive Cinema Photo Tour',
+        title: 'Interactive Site Photo Tour',
         detail: 'Play the guided audio walkthrough through the key physical features of the specified 2027, 2028, or 2029 site.',
       },
       {
@@ -213,12 +215,12 @@ export const SCHOOLS_TEACHER_GUIDE_SAMPLES = {
       {
         time: '25–42m',
         title: '16-Mark Question 4 Planning',
-        detail: 'Weigh the stated factor against two competing factors using the booklet’s planning grid and sentence signposts.',
+        detail: 'Weigh the stated factor against two competing factors using the on-screen planning grid and sentence signposts.',
       },
       {
         time: '42–50m',
         title: 'Level 2 to Level 4 Upgrade',
-        detail: 'Compare pupils’ paragraphs directly against the booklet’s Page 8 Answer Key, mark scheme, and Level 4 model answer.',
+        detail: 'Compare pupils’ paragraphs directly against the calibrated Level 4 model answer and mark-scheme bands on screen.',
       },
     ],
     misconceptions: [
@@ -228,7 +230,7 @@ export const SCHOOLS_TEACHER_GUIDE_SAMPLES = {
       },
       {
         myth: 'Writing about the wrong year’s site loses marks.',
-        reality: 'HistoryStep filters Lesson 13 audio, booklets, and essay statements cleanly by exam cohort (2027, 2028, or 2029) so pupils only revise their exact site.',
+        reality: 'HistoryStep filters Lesson 13 audio, quizzes, and essay statements cleanly by exam cohort (2027, 2028, or 2029) so pupils only revise their exact site.',
       },
     ],
     discussionPrompt: {
@@ -236,8 +238,9 @@ export const SCHOOLS_TEACHER_GUIDE_SAMPLES = {
       modelAnswer:
         'AQA examiners cap essays that ignore the named place; pupils must anchor every wider argument (such as English ship design or Tudor domestic peace) in concrete physical evidence from the site itself.',
     },
-    teacherCopyPath: '/pdfs/aqa_elizabethan_england/aqa_he_elizabeth_2027_spanish_armada_pack.pdf',
-    teacherCopyLabel: 'Open 2027 Armada Pack & Page 8 Mark Scheme (PDF)',
+    teacherCopyPath: '/aqa-elizabethan-england/',
+    teacherCopyLabel: 'Open Live AQA Elizabethan England Course',
+    openUnitId: 'aqa_elizabethan_england',
   },
   international: {
     stageBadge: 'Cambridge IGCSE 0470/0977 • Option B Core Sample',
@@ -282,15 +285,16 @@ export const SCHOOLS_TEACHER_GUIDE_SAMPLES = {
       modelAnswer:
         'France had suffered invasion and massive casualties on its own soil so Clemenceau demanded harsh security and reparations, whereas Wilson wanted lasting peace through the League of Nations and fair treatment.',
     },
-    teacherCopyPath: '/pdfs/cie_20c_core_pupil_workbook_markscheme.pdf',
-    teacherCopyLabel: 'Open Cambridge 0470 Teacher Copy (PDF)',
+    teacherCopyPath: '/cambridge-igcse-20th-century-core-1919-1989/',
+    teacherCopyLabel: 'Open Live Cambridge 0470 Core Lesson',
+    openUnitId: 'cie_20c_core',
   },
   'home-ed': {
     stageBadge: 'UK Home Education • Ages 5–16 Snapshot',
     unitTitle: 'Calm, Structured Progression from Years 1–11',
     lessonTitle: 'How Families Use One Lesson Across Primary, KS3 & Private-Candidate Exams',
     subjectPrimer:
-      'Designed so parents can sit beside a child without building lesson plans or setting up accounts. Every unit pairs calm, printable booklets with real British studio narration, gentle page tints, and verified museum archives—covering Primary curiosities right up to Edexcel, AQA, OCR, and Cambridge IGCSE.',
+      'Designed so parents can sit beside a child without building lesson plans or setting up accounts. Every unit pairs interactive Digital Flipbooks and printable single-lesson worksheets with British studio narration, gentle page tints, and verified museum archives—covering Primary curiosities right up to Edexcel, AQA, OCR, and Cambridge IGCSE.',
     lessonPlan: [
       {
         time: 'Step 1',
@@ -305,30 +309,30 @@ export const SCHOOLS_TEACHER_GUIDE_SAMPLES = {
       {
         time: 'Step 3',
         title: 'Write On Paper or Laptop (10–15 mins)',
-        detail: 'Complete one double-page booklet spread on paper, or use Laptop Mode and gentle Coach Lens prompts to draft and download a document.',
+        detail: 'Print the single-lesson worksheet for quiet desk work, or use Laptop Mode and gentle Coach Lens prompts to draft and download a document.',
       },
       {
         time: 'Step 4',
         title: 'Keep a Simple Record',
-        detail: 'Save completed booklets, printed quiz scores, or reading logs to show calm, coherent progress whenever helpful.',
+        detail: 'Save completed lesson sheets, downloaded drafts, or quiz scores to show calm, coherent progress whenever helpful.',
       },
     ],
     misconceptions: [
       {
         myth: 'Home-educated learners need complex logins or constant screen time.',
-        reality: 'Every lesson opens in one click with zero accounts, and printable Textbooks and Workbooks let families work completely away from screens.',
+        reality: 'Every lesson opens in one click with zero student accounts, and printable single-lesson worksheets plus British studio read-alouds let families work calmly away from busy screens.',
       },
       {
         myth: 'Private exam candidates cannot match school exam-board precision at home.',
-        reality: 'All 41 GCSE and IGCSE courses match official Edexcel (1HI0 & 4HI1), AQA (8145), OCR (J198), and Cambridge (0470/0977) specifications word-for-word, complete with unseen mocks and mark schemes.',
+        reality: 'All 43 GCSE and IGCSE courses match official Edexcel (1HI0 & 4HI1), AQA (8145), OCR (J198), and Cambridge (0470/0977) specifications word-for-word, complete with calibrated exam models and 1-Min Hide & Blurt audio.',
       },
     ],
     discussionPrompt: {
-      question: 'Which approach works best for your child this week—paper booklets, read-aloud listening, or exploring a narrated Step Into place?',
+      question: 'Which approach works best for your child this week—single-lesson sheets, read-aloud listening, or exploring a narrated Step Into place?',
       modelAnswer:
-        'You can mix all three freely: listen to one chapter together, print the matching spread for quiet desk work, and explore a Library story or Museum object when curiosity sparks.',
+        'You can mix all three freely: listen to one chapter together, print the matching single-lesson sheet for quiet desk work, and explore a Library story or Museum object when curiosity sparks.',
     },
-    teacherCopyPath: '/pdfs/ks2_ancient_egypt_textbook.pdf',
-    teacherCopyLabel: 'Open Illustrated Sample Book (PDF)',
+    teacherCopyPath: '/home-ed/',
+    teacherCopyLabel: 'Open Full Home-Education Guide',
   },
 };

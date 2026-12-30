@@ -89,7 +89,7 @@ function collectCatalogPdfUrls(entry, out = []) {
 }
 
 function detectPackPills(unitId, ksGroup, catalogEntry, cachedRootFiles, r2PdfKeysSet) {
-  const pills = [];
+  const pills = ['Audio'];
   const hasR2Prefix = (prefix) => {
     if (!r2PdfKeysSet || r2PdfKeysSet.size === 0) return false;
     for (const k of r2PdfKeysSet) {
@@ -99,66 +99,44 @@ function detectPackPills(unitId, ksGroup, catalogEntry, cachedRootFiles, r2PdfKe
   };
   const hasR2File = (relKey) => Boolean(r2PdfKeysSet && r2PdfKeysSet.has(relKey));
 
-  if (ksGroup === 'ks1') {
-    const dir = path.join(PDF_OUT_DIR, unitId);
-    const localFiles = fs.existsSync(dir) ? fs.readdirSync(dir) : [];
-    const r2DirPrefix = `pdfs/${unitId}/`;
-    const matchesSub = (token) =>
-      localFiles.some((f) => f.includes(token)) ||
-      (r2PdfKeysSet
-        ? Array.from(r2PdfKeysSet).some((k) => k.startsWith(r2DirPrefix) && k.includes(token))
-        : false);
-    if (matchesSub('storybook')) pills.push('Storybook');
-    if (matchesSub('carpet_slides')) pills.push('Slides');
-    if (matchesSub('floorbook')) pills.push('Floorbook');
-    if (matchesSub('quick_card')) pills.push('Teacher Card');
-    return pills.length ? pills.join(' · ') : 'Story Pack';
+  const postcardsSet = new Set();
+  const pcPath = path.join(ROOT, 'public', 'data', 'praise_postcards_units.json');
+  if (fs.existsSync(pcPath)) {
+    try {
+      const pc = JSON.parse(fs.readFileSync(pcPath, 'utf8'));
+      for (const u of pc.units || []) postcardsSet.add(u.unitId);
+    } catch {}
   }
 
-  const rootFiles = cachedRootFiles || (fs.existsSync(PDF_OUT_DIR) ? fs.readdirSync(PDF_OUT_DIR) : []);
-  const catalogUrls = collectCatalogPdfUrls(catalogEntry);
+  if (ksGroup === 'ks1') {
+    pills.push('Flipbook', 'Cards');
+    return pills.join(' · ');
+  }
+
   const unitDir = path.join(PDF_OUT_DIR, unitId);
   const unitFiles = fs.existsSync(unitDir) ? fs.readdirSync(unitDir) : [];
 
-  const hasTb =
-    rootFiles.some((f) => f.startsWith(`${unitId}_textbook`) && f.endsWith('.pdf')) ||
-    hasR2Prefix(`pdfs/${unitId}_textbook`) ||
-    catalogUrls.some((u) => /textbook/i.test(u));
-  const hasWb =
-    rootFiles.some((f) => f.startsWith(`${unitId}_pupil_workbook`) && f.endsWith('.pdf')) ||
-    hasR2Prefix(`pdfs/${unitId}_pupil_workbook`) ||
-    hasR2File(`pdfs/${unitId}/${unitId}_lesson_01_workbook.pdf`) ||
-    unitFiles.includes(`${unitId}_lesson_01_workbook.pdf`) ||
-    catalogUrls.some((u) => /workbook/i.test(u));
-  const hasMs =
-    rootFiles.some((f) => f.startsWith(`${unitId}`) && f.includes('markscheme') && f.endsWith('.pdf')) ||
-    (r2PdfKeysSet
-      ? Array.from(r2PdfKeysSet).some((k) => k.startsWith(`pdfs/${unitId}`) && k.includes('markscheme'))
-      : false) ||
-    catalogUrls.some((u) => /markscheme|answer_key/i.test(u));
-  const hasRet =
-    rootFiles.some((f) => f.startsWith(`${unitId}_retrieval_companion`) && f.endsWith('.pdf')) ||
-    hasR2Prefix(`pdfs/${unitId}_retrieval_companion`) ||
-    catalogUrls.some((u) => /retrieval_companion|Master_Knowledge_Retrieval/i.test(u));
-  const hasTrio =
-    rootFiles.some((f) => f.startsWith(`${unitId}_1min_revision_`) && f.endsWith('.pdf')) ||
-    hasR2File(`pdfs/${unitId}_1min_revision_pack.pdf`) ||
-    hasR2File(`pdfs/${unitId}_1min_revision_cards.pdf`);
-  const hasAqaHe =
-    rootFiles.some((f) => f.startsWith('aqa_he_') && f.endsWith('.pdf')) ||
-    hasR2Prefix('pdfs/aqa_elizabethan_england/aqa_he_') ||
-    hasR2Prefix('pdfs/aqa_norman_england/aqa_he_') ||
-    unitFiles.some((f) => f.startsWith('aqa_he_')) ||
-    catalogUrls.some((u) => /aqa_he_/i.test(u));
-  if (hasTb) pills.push('TB');
-  if (hasWb) pills.push('WB');
-  if (hasMs) pills.push('TC');
-  if (hasRet) pills.push('QR');
-  if (hasTrio) pills.push('1-Min');
-  if (hasAqaHe && (unitId === 'aqa_elizabethan_england' || unitId === 'aqa_norman_england')) {
-    pills.push('2027–29 HE');
+  if (ksGroup === 'gcse' || ksGroup === 'igcse') {
+    pills.push('Blurt');
+  } else {
+    pills.push('Flipbook');
   }
-  return pills.length ? pills.join(' · ') : 'Web + Print';
+
+  const hasSingleSheet =
+    hasR2File(`pdfs/${unitId}/${unitId}_lesson_01_workbook.pdf`) ||
+    unitFiles.includes(`${unitId}_lesson_01_workbook.pdf`);
+  if (hasSingleSheet) pills.push('Sheet');
+
+  if (
+    hasR2Prefix(`pdfs/aqa_elizabethan_england/aqa_he_`) &&
+    (unitId === 'aqa_elizabethan_england' || unitId === 'aqa_norman_england')
+  ) {
+    pills.push('HE Tour');
+  } else if (postcardsSet.has(unitId)) {
+    pills.push('Cards');
+  }
+
+  return pills.join(' · ');
 }
 
 function getLogoDataUri() {
@@ -612,10 +590,10 @@ function renderTableBlock(title, meta, rows, cls = '') {
     <table class="cat-table">
       <thead>
         <tr>
-          <th style="width: 55%;">Course Title</th>
+          <th style="width: 54%;">Course Title</th>
           <th style="width: 19%;">Board / Stage</th>
           <th style="width: 7%; text-align:center;">Lessons</th>
-          <th style="width: 19%;">Print Packs</th>
+          <th style="width: 20%;">Free Features</th>
         </tr>
       </thead>
       <tbody>
@@ -675,21 +653,21 @@ function buildCatalogueHtml(inv, logoUri) {
     <div class="stat-strip">
       <div class="stat-box"><strong>${inv.totalCourses}</strong><span>Complete Courses</span></div>
       <div class="stat-box"><strong>${inv.totalLessons}</strong><span>Enquiry Lessons</span></div>
-      <div class="stat-box"><strong>${inv.totalPdfs.toLocaleString()}</strong><span>Print-Ready PDFs</span></div>
+      <div class="stat-box"><strong>296</strong><span>Free Praise Postcards</span></div>
       <div class="stat-box"><strong>${inv.totalAudio.toLocaleString()}</strong><span>British Audio Tracks</span></div>
-      <div class="stat-box"><strong>0% AI</strong><span>Historical Artwork</span></div>
+      <div class="stat-box"><strong>${inv.registeredSources.toLocaleString()}</strong><span>Verified Archive Sources</span></div>
     </div>
 
     <div class="card is-accent-navy" style="margin-bottom: 6px; padding: 6px 10px;">
       <p style="font-size: 7.35pt;">
-        <strong>Print Pack Key:</strong>
-        <strong>TB</strong> = Narrative Reading Textbook &nbsp;&middot;&nbsp;
-        <strong>WB</strong> = Photocopiable Pupil Workbook &nbsp;&middot;&nbsp;
-        <strong>TC</strong> = Page-Matched Teacher Copy &amp; Model Answers &nbsp;&middot;&nbsp;
-        <strong>QR</strong> = Retrieval Quiz Companion &amp; Answer Key &nbsp;&middot;&nbsp;
-        <strong>1-Min</strong> = 1-Min Revision Trio (Pack + A5 Cards + Audio) &nbsp;&middot;&nbsp;
-        <strong>2027–29 HE</strong> = Rotating AQA Historic Environment Site Packs (Armada, Hastings, Kenilworth, White Tower, Burghley, Castle Acre).
-        Every digital lesson also pairs with British studio read-aloud audio, Calm Read, verified archival sources, and zero student logins.
+        <strong>Free Toolkit Key:</strong>
+        <strong>Audio</strong> = British studio narration &amp; Calm Read &nbsp;&middot;&nbsp;
+        <strong>Flipbook</strong> = On-screen 2-page Digital Textbook &nbsp;&middot;&nbsp;
+        <strong>Sheet</strong> = Free printable single-lesson worksheet &amp; A5 task slip &nbsp;&middot;&nbsp;
+        <strong>Blurt</strong> = 1-Min Hide &amp; Blurt audio player &nbsp;&middot;&nbsp;
+        <strong>HE Tour</strong> = Rotating AQA 2027–29 site tours &nbsp;&middot;&nbsp;
+        <strong>Cards</strong> = Free PD/CC0 Praise Postcards with audio QRs.
+        All open directly with <strong>zero student logins</strong>.
       </p>
     </div>
 
@@ -756,18 +734,18 @@ function buildCatalogueHtml(inv, logoUri) {
 
     <div class="info-grid-2" style="margin-top: 8px;">
       <div class="card is-accent-indigo" style="padding: 6px 9px;">
-        <h3 style="font-size: 7.9pt; margin-bottom: 2px;">17/17 Edexcel GCSE 1-Min Revision Trios (COMPLETE)</h3>
+        <h3 style="font-size: 7.9pt; margin-bottom: 2px;">43/43 GCSE &amp; IGCSE 1-Min Hide &amp; Blurt Audio</h3>
         <p style="font-size: 6.95pt; line-height: 1.32;">
-          <strong>281 lessons (2,529 1-to-1 card backs)</strong> across all 17 Edexcel 1HI0 options: zero-cookie <em>Hide &amp; Blurt</em> British studio audio player (<code>?recap=</code> QR deep-links), saddle-stitch Revision Packs, and 1-cut duplex A5 Revision Cards (monochrome test front + colour explained back).
+          <strong>621 lessons across all 5 exam boards</strong> (Edexcel 1HI0, AQA 8145, OCR J198, Cambridge 0470/0977 &amp; Edexcel 4HI1): zero-cookie <em>Hide &amp; Blurt</em> British studio audio player with timed recall pauses and instant reveal for form time, starters, and phone revision.
         </p>
       </div>
       <div class="card is-accent-amber" style="padding: 6px 9px;">
-        <h3 style="font-size: 7.9pt; margin-bottom: 2px;">AQA 2027&ndash;2029 Rotating Historic Environment Packs</h3>
+        <h3 style="font-size: 7.9pt; margin-bottom: 2px;">AQA 2027&ndash;2029 Rotating Historic Environment</h3>
         <p style="font-size: 6.95pt; line-height: 1.32;">
           <strong>2027:</strong> <em>Spanish Armada</em> &amp; <em>Hastings</em> &nbsp;&middot;&nbsp;
           <strong>2028:</strong> <em>Kenilworth Castle</em> &amp; <em>White Tower</em> &nbsp;&middot;&nbsp;
           <strong>2029:</strong> <em>Burghley&rsquo;s Almshouses</em> &amp; <em>Castle Acre Priory</em>.
-          Six 8-page packs with colour site photos, all seven AQA criteria, audio tour QR, timed 16-mark sheet &amp; Level 4 mark scheme.
+          Interactive site photo tours, British Historian audio guides, cohort-filtered Lesson 13 quizzes, and calibrated Level 4 models.
         </p>
       </div>
     </div>
@@ -802,37 +780,37 @@ function buildCatalogueHtml(inv, logoUri) {
       'is-igcse',
     )}
 
-    <h2 style="font-size: 9.8pt; font-weight: 800; color: #0c2340; margin: 14px 0 6px;">Included Across the Platform (Zero Student Logins)</h2>
+    <h2 style="font-size: 9.8pt; font-weight: 800; color: #0c2340; margin: 14px 0 6px;">Included Free Across the Platform (Zero Student Logins)</h2>
     <div class="info-grid-3" style="margin-bottom: 10px;">
       <div class="card is-accent-navy">
-        <h3>4-Tier Print &amp; Digital</h3>
-        <p>Every unit aligns narrative Reading Textbooks, photocopy-ready black-and-white Pupil Workbooks, page-matched Teacher Copies, and QR-linked Retrieval Quiz Companions alongside timed mock exams and Grade 9 exemplars.</p>
+        <h3>Digital Flipbooks &amp; Lesson Sheets</h3>
+        <p>Every lesson pairs an on-screen 2-page Digital Textbook Flipbook with free printable single-lesson worksheets, A5 glue-in task slips, interactive quizzes, and calibrated top-band exam models.</p>
       </div>
       <div class="card is-accent-indigo">
         <h3>SEND, EAL &amp; Laptop Mode</h3>
         <p>Calm Read, Easy Read typography, gentle page tints, ${inv.totalAudio.toLocaleString()} British studio audio tracks with sentence highlighting, click-to-open glossaries, and local-only Laptop Coach Lens drafts with instant Word/PDF export.</p>
       </div>
       <div class="card is-accent-teal">
-        <h3>Cultural Capital &amp; R&amp;D</h3>
-        <p><strong>The Library</strong> (173 read-aloud stories), <strong>Museum V2</strong> (324 Audio Close-Looks), <strong>The Gallery</strong> (64 Two-Voice artworks), <strong>4 Step Into</strong> trips (<em>1666 London</em>, <em>Wartime London</em>, <em>Ypres</em> &amp; <em>Divided Berlin</em>), and <em>Catch the AI</em> claim checks.</p>
+        <h3>Cultural Capital Suite</h3>
+        <p><strong>The Library</strong> (212 read-aloud stories), <strong>Museum V2</strong> (330 Audio Close-Looks), <strong>The Gallery</strong> (74 Two-Voice artworks), <strong>10 Escape Rooms</strong>, <strong>4 Step Into</strong> trips (<em>1666 London</em>, <em>Wartime London</em>, <em>Ypres</em> &amp; <em>Divided Berlin</em>), and <em>Catch the AI</em> claim checks.</p>
       </div>
     </div>
 
     <div class="info-grid-2" style="margin-bottom: 12px;">
       <div class="card is-accent-green">
-        <h3>White-Label School Customisation</h3>
+        <h3>1-Click Teacher Mode &amp; Praise Postcards</h3>
         <ul>
-          <li>Place your own school or trust name on printed booklet headers via URL parameter (<code>?school=Your+Department</code>) &mdash; zero data stored on servers.</li>
-          <li>Match your department&rsquo;s KS3 reporting scale on back covers: <strong>5-Band</strong>, <strong>9&ndash;1</strong>, <strong>Mastery</strong>, or <strong>Blank</strong> (<code>?grading=</code>).</li>
-          <li>1-tap <strong>iPad Teacher Mode</strong> &amp; Whiteboard Spotlight for live front-of-class modelling from any tablet (&ge; 740px).</li>
+          <li><strong>No password needed</strong> for Projector Mode (5 Stage Questions + Whiteboard Spotlight), Do Now retrieval starters, subject primers, and 50-minute delivery plans.</li>
+          <li><strong>296 free Praise Postcards</strong> (Series I + 35 KS1–GCSE packs) with Postal &amp; Hand-Delivery A4 duplex PDFs, local-only department header (<code>?school=</code>), and audio-story QRs.</li>
+          <li><strong>KS3 &rarr; GCSE Pathway Planner</strong> at <strong>historystep.co.uk/planner/</strong> maps all 23 KS3 units cleanly.</li>
         </ul>
       </div>
       <div class="card is-accent-amber">
-        <h3>Verified Museum Archives &bull; 0% AI Art</h3>
+        <h3>Verified National Museum &amp; Archive Provenance</h3>
         <ul>
-          <li><strong>${inv.registeredSources.toLocaleString()} registered source entries</strong> (${inv.verifiedAssets.toLocaleString()} verified visual assets) across open-licence museum and archive collections.</li>
+          <li><strong>${inv.registeredSources.toLocaleString()} registered source entries</strong> (${inv.verifiedAssets.toLocaleString()} verified visual assets) across open-licence national museum and archive collections.</li>
           <li>Publicly auditable provenance register at <strong>historystep.co.uk/master_rights_register.html</strong>.</li>
-          <li>Strictly <strong>zero AI-generated historical imagery</strong> or fabricated maps anywhere in student lessons, textbooks, or booklets.</li>
+          <li>Grounded in authentic primary evidence from collections including the British Library, Imperial War Museum, The National Archives, and Library of Congress.</li>
         </ul>
       </div>
     </div>
@@ -936,7 +914,7 @@ function buildDpoSummaryHtml(inv, logoUri) {
       <tbody>
         <tr>
           <td><strong>Student Accounts &amp; PII</strong><br /><span style="color:#475569;font-size:6.6pt;">UK GDPR Art. 5(1)(c)</span></td>
-          <td>Pupils access lessons, quizzes, flashcards, and booklets via a shared URL (e.g. Google Classroom / Teams) with no login, no email, and no surname collected.</td>
+          <td>Pupils access lessons, quizzes, flashcards, and single-lesson worksheets via a shared URL (e.g. Google Classroom / Teams) with no login, no email, and no surname collected.</td>
           <td>No Data Sharing Agreement needed for core open study; no pupil roster uploaded.</td>
         </tr>
         <tr>
@@ -960,9 +938,9 @@ function buildDpoSummaryHtml(inv, logoUri) {
           <td>Full notice at <strong>historystep.co.uk/privacy</strong>; standard IT firewall allow-list: <code>*.historystep.co.uk</code>.</td>
         </tr>
         <tr>
-          <td><strong>White-Label URLs</strong><br /><span style="color:#475569;font-size:6.6pt;">Zero Persistence</span></td>
-          <td>School branding headers (<code>?school=</code>) and KS3 scales (<code>?grading=</code>) render purely from the link parameters without storing school profiles on a server.</td>
-          <td>Safe for MAT-wide bookmarks and intranet links.</td>
+          <td><strong>Local-Only Custom Headers</strong><br /><span style="color:#475569;font-size:6.6pt;">Zero Persistence</span></td>
+          <td>Praise Postcard department headers (<code>?school=</code>) render purely locally inside the browser without storing school profiles or pupil data on any server.</td>
+          <td>Safe for department bookmarks and intranet links.</td>
         </tr>
       </tbody>
     </table>
@@ -978,9 +956,9 @@ function buildDpoSummaryHtml(inv, logoUri) {
         </ul>
       </div>
       <div class="card is-accent-amber">
-        <h3>Zero AI Historical Imagery &amp; Copyright Audit</h3>
+        <h3>Verified Museum Archives &amp; Copyright Provenance</h3>
         <ul style="font-size: 7.4pt;">
-          <li><strong>0% AI-generated historical art:</strong> Every historical plate, map, portrait, and source is museum/archive-sourced and verified before publishing.</li>
+          <li><strong>Authentic primary collections:</strong> Historical plates, maps, portraits, and sources are drawn from verified national museum and archive collections and checked before publishing.</li>
           <li><strong>Commercial-cleared provenance:</strong> <strong>${inv.registeredSources.toLocaleString()} source entries</strong> (${inv.verifiedAssets.toLocaleString()} verified visual assets) logged in <strong>historystep.co.uk/master_rights_register.html</strong>.</li>
           <li><strong>Exam-board independence:</strong> Independent educational resource; not affiliated with or endorsed by Pearson Edexcel, AQA, OCR, or Cambridge.</li>
         </ul>
@@ -992,7 +970,7 @@ function buildDpoSummaryHtml(inv, logoUri) {
       <p style="font-size: 7.35pt;">
         <strong>Browser support:</strong> Modern Chrome, Edge, Safari, Chromebook &amp; iPadOS (iPad Teacher Mode &ge; 740px) &nbsp;&middot;&nbsp;
         <strong>Firewall allow-list:</strong> <code>historystep.co.uk</code> &amp; <code>media.historystep.co.uk</code> &nbsp;&middot;&nbsp;
-        <strong>Bandwidth:</strong> Static audio &amp; PDFs load on demand via CDN; video previews use <code>preload="none"</code> &nbsp;&middot;&nbsp;
+        <strong>Bandwidth:</strong> Static audio &amp; PDFs load on demand via CDN; audio previews use <code>preload="none"</code> &nbsp;&middot;&nbsp;
         <strong>Note on optional cloud features:</strong> Public Rankings write endpoints remain disabled on the default portal.
       </p>
     </div>
@@ -1037,42 +1015,42 @@ function buildHodBriefHtml(inv, logoUri) {
       </div>
       <div class="masthead-right">
         <strong>100% Free &bull; Zero Subscriptions</strong>
-        No logins &bull; No ads &bull; No setup<br />
+        No student logins &bull; No ads &bull; No setup<br />
         ${escapeHtml(inv.dateStamp)}
       </div>
     </header>
 
     <div class="card is-accent-navy" style="margin-bottom: 10px; padding: 8px 12px;">
       <p style="font-size: 8.3pt; line-height: 1.44;">
-        <strong>The 20-second pitch:</strong> Built by a practising UK History teacher, <strong>HistoryStep</strong> brings together <strong>${inv.totalCourses} complete courses (${inv.totalLessons} lessons)</strong> across KS1, KS2, KS3, UK GCSE (Edexcel 1HI0, AQA 8145, OCR J198), and International GCSE (Cambridge 0470/0977 &amp; Edexcel 4HI1) &mdash; uniting digital lessons, British studio narration, photocopiable booklets, and page-matched Teacher Copies under one roof with <strong>zero student logins</strong>.
+        <strong>The 20-second pitch:</strong> Built by a practising UK History teacher, <strong>HistoryStep</strong> brings together <strong>${inv.totalCourses} complete courses (${inv.totalLessons} lessons)</strong> across KS1, KS2, KS3, UK GCSE (Edexcel 1HI0, AQA 8145, OCR J198), and International GCSE (Cambridge 0470/0977 &amp; Edexcel 4HI1) &mdash; uniting interactive Digital Flipbooks, British studio narration, single-lesson printable worksheets, Teacher Guidance, and Praise Postcards with <strong>zero student logins</strong>.
       </p>
     </div>
 
     <div class="stat-strip" style="margin-bottom: 10px;">
       <div class="stat-box"><strong>${inv.totalCourses}</strong><span>Live Courses</span></div>
       <div class="stat-box"><strong>${inv.totalLessons}</strong><span>Enquiry Lessons</span></div>
-      <div class="stat-box"><strong>${inv.totalPdfs.toLocaleString()}</strong><span>Print-Ready PDFs</span></div>
+      <div class="stat-box"><strong>296</strong><span>Free Praise Postcards</span></div>
       <div class="stat-box"><strong>${inv.totalAudio.toLocaleString()}</strong><span>Studio Audio Tracks</span></div>
-      <div class="stat-box"><strong>0% AI</strong><span>Historical Art</span></div>
+      <div class="stat-box"><strong>${inv.registeredSources.toLocaleString()}</strong><span>Archive Sources</span></div>
     </div>
 
-    <h2 style="font-size: 9.6pt; font-weight: 800; color: #0c2340; margin: 4px 0 6px;">Four Problems It Solves Immediately</h2>
+    <h2 style="font-size: 9.6pt; font-weight: 800; color: #0c2340; margin: 4px 0 6px;">Four Ways It Helps Departments Tomorrow (100% Free)</h2>
     <div class="info-grid-2" style="margin-bottom: 10px; gap: 9px;">
       <div class="card is-accent-navy">
-        <h3>1. Cuts Sunday-Night Prep &amp; Marking Load</h3>
-        <p>Every unit pairs <strong>four coordinated print packs</strong>: narrative Reading Textbooks, crisp monochrome Pupil Workbooks with handwriting space, QR-linked Retrieval Quiz Packs, and unseen GCSE/IGCSE mocks &mdash; plus <strong>17/17 Edexcel 1-Min Revision Trios</strong> (281 cards, duplex A5 decks &amp; Hide &amp; Blurt audio player).</p>
+        <h3>1. Single-Lesson Sheets, Flipbooks &amp; Active Recall</h3>
+        <p>Every lesson pairs an on-screen <strong>Digital Textbook Flipbook</strong> with free printable <strong>single-lesson worksheets</strong> (2-page spreads &amp; A5 glue-in task slips) &mdash; plus <strong>43/43 GCSE &amp; IGCSE 1-Min Hide &amp; Blurt audio</strong> across all 5 exam boards (621 lessons).</p>
       </div>
       <div class="card is-accent-indigo">
-        <h3>2. Protects ECTs, Cover &amp; Non-Specialists</h3>
-        <p>Every lesson includes a plain-English <strong>subject-knowledge primer</strong>, suggested 50-minute sequence, early pupil misconceptions, Class Discussion prompts, and a <strong>page-matched Teacher Copy</strong> with model answers.</p>
+        <h3>2. Supports ECTs, Cover &amp; Non-Specialists</h3>
+        <p>Switch on <strong>Teacher Mode</strong> in one click (no password) for Projector Mode, Whiteboard Spotlight, Do Now starters, plain-English <strong>subject-knowledge primers</strong>, 50-minute sequences, misconceptions, and calibrated top-band models.</p>
       </div>
       <div class="card is-accent-teal">
         <h3>3. Built-In SEND &amp; EAL Access (Zero Extra Sheets)</h3>
         <p>Weaker readers and EAL pupils follow the <em>exact same lesson text</em> using British studio read-aloud narration with sentence highlighting, Calm Read, Easy Read, gentle page tints, and client-side Laptop Mode writing feedback (with Word/PDF export).</p>
       </div>
       <div class="card is-accent-amber">
-        <h3>4. Auditable Academic Rigour &amp; Cultural Capital</h3>
-        <p><strong>0% AI-generated historical imagery</strong> &mdash; every plate is museum/archive-sourced and logged in the Master Rights Register. Enriched by <strong>The Library</strong> (173 read-aloud stories), <strong>Museum V2</strong> (324 Audio Close-Looks), <strong>The Gallery</strong> (64 Two-Voice artworks), <strong>4 Step Into</strong> trips (<em>1666 London</em>, <em>Wartime London</em>, <em>Ypres</em> &amp; <em>Divided Berlin</em>), and <em>Catch the AI</em> claim audits.</p>
+        <h3>4. Verified Museum Archives &amp; Cultural Capital</h3>
+        <p>Grounded in <strong>${inv.registeredSources.toLocaleString()} registered museum &amp; archive sources</strong> in the public Master Rights Register. Enriched by <strong>The Library</strong> (212 read-aloud stories), <strong>Museum V2</strong> (330 close-looks), <strong>The Gallery</strong> (74 Two-Voice artworks), <strong>10 Escape Rooms</strong>, <strong>4 Step Into</strong> trips, and <em>Catch the AI</em>.</p>
       </div>
     </div>
 
@@ -1116,14 +1094,14 @@ function buildHodBriefHtml(inv, logoUri) {
         </ul>
       </div>
       <div class="card" style="background: #f8fafc;">
-        <h3>Quick Department Customisation</h3>
+        <h3>Free Praise Postcards Studio (296 Plates)</h3>
         <p style="font-size: 7.5pt; margin-bottom: 4px;">
-          Add your school or trust name directly to printed covers and choose your exact KS3 grading scale &mdash; all locally from the link with zero server data stored:
+          Print museum-grade A4 4-up duplex praise postcards across Series I (16 cards) + 35 KS1–GCSE packs &mdash; Postal &amp; Hand-Delivery backs, audio-story QRs, and zero student PII:
         </p>
         <p style="font-size: 7.1pt; font-family: Consolas, monospace; color: #0c2340; background: #e2e8f0; padding: 4px 6px; border-radius: 4px;">
-          ?school=Your+History+Dept&amp;grading=5-band
+          historystep.co.uk/praise-postcards/
         </p>
-        <p style="font-size: 6.9pt; color: #475569; margin-top: 3px;">Supported scales: <code>5-band</code> &bull; <code>9-1</code> &bull; <code>mastery</code> &bull; <code>blank</code></p>
+        <p style="font-size: 6.9pt; color: #475569; margin-top: 3px;">Local-only department header (<code>?school=</code>) &bull; Mono ink-saver mode</p>
       </div>
     </div>
 

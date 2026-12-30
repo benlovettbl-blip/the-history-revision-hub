@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-30T21:40:19.577Z",
+  "updatedAt": "2026-12-30T23:41:19.345Z",
   "files": {
     "pdfs/Classroom_Video_Architecture_and_Master_Rollout_Plan.pdf": {
       "sha256": "830487324c26f5781f0ad5bc0f5d00e4f6d7657b22c4fc7e0594fcc21c994ee1",
@@ -7207,25 +7207,25 @@
       "uploadedAt": "2026-12-29T17:55:19.000Z"
     },
     "pdfs/historystep_school_dpo_safeguarding_summary.pdf": {
-      "sha256": "a86e3a53d91be735d48f908c52c4ce6b3910ef07d76e5201865f5c2884b0d441",
-      "md5": "49ee5c84720e6742615c857bc0146fd1",
-      "bytes": 149032,
-      "mtimeMs": 1798654695278,
-      "uploadedAt": "2026-12-30T18:18:28.899Z"
+      "sha256": "521bcbb821cd07a91cae4594d692e67ecf5207ff3e0117a1a9f283a994bd47f4",
+      "md5": "88f25ffd1e1877013350f6356f0420ca",
+      "bytes": 148936,
+      "mtimeMs": 1798674077227,
+      "uploadedAt": "2026-12-30T23:41:19.345Z"
     },
     "pdfs/historystep_teacher_hod_brief.pdf": {
-      "sha256": "d48cfdc1cb38d6440c36ac51fe313a28ba6fdd999bac99c0aabae357d2ebe65f",
-      "md5": "5e9c4a94b946490e25edb65148e9bbfe",
-      "bytes": 158757,
-      "mtimeMs": 1798654696118,
-      "uploadedAt": "2026-12-30T18:18:28.840Z"
+      "sha256": "73051787c75d9da350c9e9d839eacb58b793be0983c0d018c90fcb042fd7482f",
+      "md5": "088b24f9e47a20d208697164fc36e47e",
+      "bytes": 152333,
+      "mtimeMs": 1798674077790,
+      "uploadedAt": "2026-12-30T23:41:19.335Z"
     },
     "pdfs/historystep_whole_school_course_catalogue.pdf": {
-      "sha256": "5fe0e9ad55356fd28b3d2504bf9e9cd68ae9f3f7d26e54863d00d186423e4347",
-      "md5": "d6d154ebe17f034847d58af5e3674814",
-      "bytes": 345758,
-      "mtimeMs": 1798654693996,
-      "uploadedAt": "2026-12-30T18:18:28.868Z"
+      "sha256": "42dc48bfec32f7b5c8ce2d893e70dd01c8a95a73365b4fb006689b6a23a779cf",
+      "md5": "0ac610684da6af6ac6e88d113d0984ad",
+      "bytes": 336569,
+      "mtimeMs": 1798674076026,
+      "uploadedAt": "2026-12-30T23:41:19.344Z"
     },
     "pdfs/igcse_edexcel_cold_war/igcse_edexcel_cold_war_Guided_Quick_Story_Pack.pdf": {
       "sha256": "f6813fb0208efd2bac8e034b4db2c062be1bf065bb74a7eb5b1fbca54e25f5fd",

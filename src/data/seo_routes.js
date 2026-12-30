@@ -1122,7 +1122,7 @@ export const SCHOOLS_SEO_PAGE = {
   seoTitle:
     `Free History Lessons & Guides for Teachers & Schools | ${_dirCounts.total} Courses | HistoryStep`,
   metaDescription:
-    `100% free UK History hub built by a practising teacher across ${_dirCounts.total} courses (KS1–IGCSE): KS3–GCSE Spiral Mastery Planner, British studio audio, printable lesson sheets, Teacher Guides & zero logins.`,
+    `100% free UK History hub built by a practising teacher across ${_dirCounts.total} courses (KS1–IGCSE): KS3–GCSE Spiral Mastery Planner, British studio audio, printable lesson sheets, Teacher Guides & zero student logins.`,
   priority: '0.9',
 };
 
@@ -1132,7 +1132,7 @@ export const PLANNER_SEO_PAGE = {
   heading: 'Free KS3 to GCSE History Pathway Planner (Spiral Mastery)',
   seoTitle: 'Free KS3 to GCSE History Curriculum Planner | HistoryStep',
   metaDescription:
-    'Map HistoryStep’s 23 KS3 units to Edexcel, AQA or OCR GCSE papers in seconds. Free Spiral Mastery & National Curriculum checker — zero logins, print or share with SLT.',
+    'Map HistoryStep’s 23 KS3 units to Edexcel, AQA or OCR GCSE papers in seconds. Free Spiral Mastery & National Curriculum checker — zero student logins, print or share with SLT.',
   priority: '0.9',
 };
 
