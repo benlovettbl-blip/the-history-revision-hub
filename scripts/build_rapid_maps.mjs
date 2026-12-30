@@ -270,6 +270,11 @@ function applyTtsPronunciations(text = '') {
     .replace(/\b2,500\b/g, 'two thousand five hundred')
     .replace(/\b118,840\b/g, 'one hundred and eighteen thousand eight hundred and forty')
     .replace(/\b58,220\b/g, 'fifty-eight thousand two hundred and twenty')
+    // Wave 4 Book-First v2 comma-number overrides (Richard & John, Migrants, Warfare)
+    .replace(/\b2,700\b/g, 'two thousand seven hundred')
+    .replace(/\b2,821\b/g, 'two thousand eight hundred and twenty-one')
+    .replace(/\b12,500\b/g, 'twelve thousand five hundred')
+    .replace(/\b104,000\b/g, 'one hundred and four thousand')
     // Speak "c1850" as "circa 1850" instead of spelling "C"
     .replace(/\bc(\d{4})\b/g, 'circa $1');
 }

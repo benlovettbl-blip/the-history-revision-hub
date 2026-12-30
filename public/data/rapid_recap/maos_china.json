@@ -10,7 +10,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 16,
-  "totalDurationSec": 776.7,
+  "totalDurationSec": 1110.8,
   "lessons": [
     {
       "id": "lesson_1",
@@ -21,8 +21,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did Mao Defeat the Guomindang?",
       "audioPath": "/audio/rapid_recap/maos_china/rapid_map_lesson_1.mp3",
-      "totalAudioDuration": 44.02,
-      "avgWpm": 162.2,
+      "totalAudioDuration": 69.47,
+      "avgWpm": 136.5,
       "nodes": [
         {
           "tag": "MAO'S LEADERSHIP",
@@ -135,58 +135,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.723,
-          "voiceEnd": 4.583,
+          "dur": 5.44,
+          "voiceEnd": 4.94,
           "spoken": "Why did Mao and the Chinese Communist Party defeat the Guomindang by 1949?"
         },
         {
           "stageIdx": 1,
-          "start": 4.723,
-          "dur": 7.617,
-          "voiceEnd": 7.477,
-          "spoken": "First, despite weak relative strengths at the start of the Civil War, Mao's leadership won peasant backing, driving the causes of success."
+          "start": 5.44,
+          "dur": 10.68,
+          "voiceEnd": 10.26,
+          "spoken": "First, despite weak relative strengths at the start, Mao's leadership used 1947 Yan'an retreat and land handouts, gaining five million helpers behind causes of success."
         },
         {
           "stageIdx": 2,
-          "start": 12.341,
-          "dur": 8.42,
-          "voiceEnd": 8.28,
-          "spoken": "Second, military factors swung the war in 1948 as the People's Liberation Army crushed whole Guomindang armies at Manchuria and Huaihai."
+          "start": 16.12,
+          "dur": 10.7,
+          "voiceEnd": 10.28,
+          "spoken": "Second, military factors surged as Lin Biao in Manchuria led the People's Liberation Army through Huaihai encirclement, forcing mass troop surrenders by Guomindang armies."
         },
         {
           "stageIdx": 3,
-          "start": 20.761,
-          "dur": 7.882,
-          "voiceEnd": 7.642,
-          "spoken": "Third, runaway inflation, factory strikes, and brutal police crackdowns sparked unrest in the towns and cities that turned civilians against Chiang."
+          "start": 26.82,
+          "dur": 11.28,
+          "voiceEnd": 10.48,
+          "spoken": "Third, runaway hyperinflation, city strikes and protests, and police street crackdowns fuelled unrest in the towns and cities, turning ordinary civilians against Jiang Jieshi."
         },
         {
           "stageIdx": 4,
-          "start": 28.643,
-          "dur": 3.155,
-          "voiceEnd": 3.015,
-          "spoken": "Verdict: Mao's leadership won the war — here's why."
+          "start": 38.1,
+          "dur": 4.14,
+          "voiceEnd": 3.76,
+          "spoken": "Verdict: Mao's leadership won the war. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 31.798,
-          "dur": 4.009,
-          "voiceEnd": 3.869,
-          "spoken": "Smart retreats and land promises won Mao millions of loyal helpers."
+          "start": 42.24,
+          "dur": 6.62,
+          "voiceEnd": 6.24,
+          "spoken": "Most crucially, point one, retreats and land handouts built massive village loyalty behind every victory."
         },
         {
           "stageIdx": 6,
-          "start": 35.807,
-          "dur": 3.941,
-          "voiceEnd": 3.801,
-          "spoken": "Huge battlefield encirclements shattered Chiang Kai-shek's armies in just months."
+          "start": 48.86,
+          "dur": 6.5,
+          "voiceEnd": 6.12,
+          "spoken": "On point two, battlefield encirclements shattered Jiang Jieshi's armies in only a few decisive months."
         },
         {
           "stageIdx": 7,
-          "start": 39.749,
-          "dur": 4.271,
-          "voiceEnd": 4.131,
-          "spoken": "Price chaos and secret police brutality killed support behind the front lines."
+          "start": 55.36,
+          "dur": 5.98,
+          "voiceEnd": 5.48,
+          "spoken": "On point three, price chaos and police terror drained public trust behind Jiang Jieshi's lines."
+        },
+        {
+          "stageIdx": 8,
+          "start": 61.34,
+          "dur": 8.13,
+          "voiceEnd": 7.38,
+          "spoken": "Or argue: Military wins at Huaihai and Manchuria decided the war directly, while inflation emptied Chiang's support."
         }
       ]
     },
@@ -199,8 +206,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "How Did Mao & the CCP Keep Control?",
       "audioPath": "/audio/rapid_recap/maos_china/rapid_map_lesson_2.mp3",
-      "totalAudioDuration": 47.73,
-      "avgWpm": 150.8,
+      "totalAudioDuration": 68.36,
+      "avgWpm": 136.9,
       "nodes": [
         {
           "tag": "MAO'S POSITION",
@@ -313,58 +320,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.96,
-          "voiceEnd": 4.828,
+          "dur": 5.604,
+          "voiceEnd": 5.112,
           "spoken": "How did Mao Zedong and the Chinese Communist Party keep firm control by 1954?"
         },
         {
           "stageIdx": 1,
-          "start": 4.96,
-          "dur": 7.56,
-          "voiceEnd": 7.42,
-          "spoken": "First, Mao's ideology adapted Marxism to peasants, and holding Party, state, and army posts secured Mao's dominant position."
+          "start": 5.604,
+          "dur": 9.77,
+          "voiceEnd": 9.35,
+          "spoken": "First, Mao Zedong's ideology set a peasant revolution line, while he held three top posts and gained Korean War prestige, securing Mao's dominant position."
         },
         {
           "stageIdx": 2,
-          "start": 12.52,
-          "dur": 10.36,
-          "voiceEnd": 10.22,
-          "spoken": "Second, although the People's Political Consultative Conference looked united in 1949, Party chiefs ran all six regions and real policy stayed inside Mao's Politburo."
+          "start": 15.374,
+          "dur": 11.679,
+          "voiceEnd": 11.25,
+          "spoken": "Second, although the 1949 CPPCC united front and 1954 Constitution promised shared rule, Party chiefs ran the government of China while Mao's Politburo ruled."
         },
         {
           "stageIdx": 3,
-          "start": 22.88,
-          "dur": 8.97,
-          "voiceEnd": 8.73,
-          "spoken": "Third, new mass party membership, workplace danwei units, and democratic centralism forced total obedience from Beijing right down to village lanes."
+          "start": 27.054,
+          "dur": 11.38,
+          "voiceEnd": 10.58,
+          "spoken": "Third, new mass party membership hit ten million CCP members, while workplace danwei controlled life and democratic centralism forced obedience from Beijing to villages."
         },
         {
           "stageIdx": 4,
-          "start": 31.85,
-          "dur": 4.01,
-          "voiceEnd": 3.87,
-          "spoken": "Verdict: the Party machine locked Communist rule in — here's why."
+          "start": 38.434,
+          "dur": 4.78,
+          "voiceEnd": 4.4,
+          "spoken": "Verdict: the Party machine locked rule in. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 35.86,
-          "dur": 3.96,
-          "voiceEnd": 3.82,
-          "spoken": "Holding all three top posts gave Mao unmatched personal power."
+          "start": 43.214,
+          "dur": 5.9,
+          "voiceEnd": 5.52,
+          "spoken": "On point one, holding three top offices kept final decisions firmly in Mao Zedong's hands."
         },
         {
           "stageIdx": 6,
-          "start": 39.82,
-          "dur": 3.795,
-          "voiceEnd": 3.655,
-          "spoken": "Polite parliaments hid total Communist Party control over real power."
+          "start": 49.114,
+          "dur": 5.78,
+          "voiceEnd": 5.4,
+          "spoken": "On point two, polite assemblies disguised one-party rule as broad national unity across China."
         },
         {
           "stageIdx": 7,
-          "start": 43.616,
-          "dur": 4.115,
-          "voiceEnd": 3.984,
-          "spoken": "Work units and strict obedience rules pushed Party control into every home."
+          "start": 54.894,
+          "dur": 6.38,
+          "voiceEnd": 5.88,
+          "spoken": "Most crucially, point three, work units and strict obedience pushed Communist control into every home."
+        },
+        {
+          "stageIdx": 8,
+          "start": 61.274,
+          "dur": 7.09,
+          "voiceEnd": 6.34,
+          "spoken": "Or argue: Mao's personal authority kept top generals united, making the wider Party machine obedient."
         }
       ]
     },
@@ -377,8 +391,8 @@
       "lensLabel": "3 METHODS + VERDICT",
       "hookQuestion": "How Did Terror Tighten CCP Power?",
       "audioPath": "/audio/rapid_recap/maos_china/rapid_map_lesson_3.mp3",
-      "totalAudioDuration": 49.13,
-      "avgWpm": 140.5,
+      "totalAudioDuration": 69.88,
+      "avgWpm": 133.9,
       "nodes": [
         {
           "tag": "USE OF TERROR",
@@ -491,58 +505,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 6.56,
-          "voiceEnd": 6.42,
+          "dur": 7.1,
+          "voiceEnd": 6.6,
           "spoken": "How did terror and the three antis and five antis movements tighten Communist control in 1951 and 1952?"
         },
         {
           "stageIdx": 1,
-          "start": 6.56,
-          "dur": 9.158,
-          "voiceEnd": 9.018,
-          "spoken": "First, systematic use of terror against opponents of communist rule staged mass stadium trials and executed over 700,000 suspected enemies."
+          "start": 7.1,
+          "dur": 10.82,
+          "voiceEnd": 10.4,
+          "spoken": "First, the use of terror against opponents of communist rule followed 1951 terror regulations, staging stadium mass trials where over 700,000 were shot dead."
         },
         {
           "stageIdx": 2,
-          "start": 15.718,
-          "dur": 8.33,
-          "voiceEnd": 8.19,
-          "spoken": "Second, the three antis movement hit corruption, waste, and bureaucracy inside government, executing two veteran cadres in February 1952."
+          "start": 17.92,
+          "dur": 9.04,
+          "voiceEnd": 8.62,
+          "spoken": "Second, the three antis movement hit corruption, graft, waste, and sloth, targeting Party and army cadres before two veterans were shot in 1952."
         },
         {
           "stageIdx": 3,
-          "start": 24.048,
-          "dur": 8.639,
-          "voiceEnd": 8.399,
-          "spoken": "Third, the five antis movement sent workers to audit 450,000 private firms, crushing urban bosses with fines and state takeovers."
+          "start": 26.96,
+          "dur": 10.88,
+          "voiceEnd": 10.08,
+          "spoken": "Third, the five antis movement saw 450,000 firms checked as workers audited bosses, using heavy fines and takeover orders to break private urban business."
         },
         {
           "stageIdx": 4,
-          "start": 32.688,
-          "dur": 4.081,
-          "voiceEnd": 3.941,
-          "spoken": "Verdict: mass terror anchored every purge — here's why."
+          "start": 37.84,
+          "dur": 4.66,
+          "voiceEnd": 4.28,
+          "spoken": "Verdict: mass terror anchored every purge. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 36.769,
-          "dur": 4.067,
-          "voiceEnd": 3.927,
-          "spoken": "Public executions terrified opponents and wiped out armed resistance fast."
+          "start": 42.5,
+          "dur": 6.95,
+          "voiceEnd": 6.563,
+          "spoken": "Most decisively, point one, public executions terrified opponents and wiped out armed resistance rapidly."
         },
         {
           "stageIdx": 6,
-          "start": 40.836,
-          "dur": 4.009,
-          "voiceEnd": 3.869,
-          "spoken": "Executing senior veterans frightened junior officials into strict honesty."
+          "start": 49.45,
+          "dur": 6.18,
+          "voiceEnd": 5.8,
+          "spoken": "On point two, shooting senior veterans frightened junior officials into strict everyday honesty."
         },
         {
           "stageIdx": 7,
-          "start": 44.845,
-          "dur": 4.281,
-          "voiceEnd": 4.141,
-          "spoken": "Relentless audits and fines broke independent bosses across Chinese cities."
+          "start": 55.63,
+          "dur": 6.26,
+          "voiceEnd": 5.76,
+          "spoken": "On point three, relentless audits and heavy fines broke independent bosses across Chinese cities."
+        },
+        {
+          "stageIdx": 8,
+          "start": 61.89,
+          "dur": 7.99,
+          "voiceEnd": 7.24,
+          "spoken": "Or argue: The five antis broke rich city bosses economically, allowing socialism to expand without strikes."
         }
       ]
     },
@@ -555,8 +576,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did Hundred Flowers Turn Brutal?",
       "audioPath": "/audio/rapid_recap/maos_china/rapid_map_lesson_4.mp3",
-      "totalAudioDuration": 47.33,
-      "avgWpm": 154.6,
+      "totalAudioDuration": 65.86,
+      "avgWpm": 143,
       "nodes": [
         {
           "tag": "MAO'S REASONS",
@@ -669,58 +690,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.303,
-          "voiceEnd": 5.172,
+          "dur": 5.692,
+          "voiceEnd": 5.198,
           "spoken": "Why did Mao launch the Hundred Flowers campaign and then crush its critics in 1957?"
         },
         {
           "stageIdx": 1,
-          "start": 5.303,
-          "dur": 8.39,
-          "voiceEnd": 8.25,
-          "spoken": "First, Mao feared a revolt like Hungary in 1956, so he invited experts to spot minor official flaws without attacking Party rule."
+          "start": 5.692,
+          "dur": 9.92,
+          "voiceEnd": 9.5,
+          "spoken": "First, 1956 Hungary revolt fear shaped Mao's reasons, so his Contradictions speech invited gentle feedback from experts to fix flaws without attacking Party rule."
         },
         {
           "stageIdx": 2,
-          "start": 13.693,
-          "dur": 8.736,
-          "voiceEnd": 8.596,
-          "spoken": "Second, criticism of communist rule exploded onto Peking University walls in May 1957, attacking censorship, rigged votes, and Party control."
+          "start": 15.612,
+          "dur": 10.13,
+          "voiceEnd": 9.71,
+          "spoken": "Second, criticism of communist rule filled Peking University dazibao wall posters, raising rigged vote complaints and sharp Qin emperor jibes against Party control."
         },
         {
           "stageIdx": 3,
-          "start": 22.43,
-          "dur": 7.473,
-          "voiceEnd": 7.241,
-          "spoken": "Third, Mao ordered Deng Xiaoping to lead the Anti-Rightist purge, setting quotas that banished half a million thinkers to harsh camps."
+          "start": 25.742,
+          "dur": 10.16,
+          "voiceEnd": 9.36,
+          "spoken": "Third, Deng Xiaoping's Anti-Rightist purge enforced a five per cent quota, with 500,000 sent to camps and writers including Ding Ling and Lin Zhao silenced."
         },
         {
           "stageIdx": 4,
-          "start": 29.902,
-          "dur": 4.08,
-          "voiceEnd": 3.94,
-          "spoken": "Verdict: fierce criticism crossed Mao's limit — here's why."
+          "start": 35.902,
+          "dur": 4.38,
+          "voiceEnd": 4,
+          "spoken": "Verdict: criticism crossed Mao's limit. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 33.982,
-          "dur": 4.45,
-          "voiceEnd": 4.31,
-          "spoken": "Mao wanted polite warnings against lazy officials, not attacks on himself."
+          "start": 40.282,
+          "dur": 6.05,
+          "voiceEnd": 5.67,
+          "spoken": "On point one, Mao Zedong expected polite warnings about officials, not attacks on himself."
         },
         {
           "stageIdx": 6,
-          "start": 38.432,
-          "dur": 4.689,
-          "voiceEnd": 4.549,
-          "spoken": "Wall posters crossed Mao's red boundary by attacking Communist Party rule itself."
+          "start": 46.332,
+          "dur": 6.14,
+          "voiceEnd": 5.76,
+          "spoken": "Most crucially, point two, wall posters crossed Mao's red limit by attacking Communist Party rule."
         },
         {
           "stageIdx": 7,
-          "start": 43.122,
-          "dur": 4.213,
-          "voiceEnd": 4.073,
-          "spoken": "Silencing China's finest experts set up tragic mistakes just one year later."
+          "start": 52.472,
+          "dur": 6.12,
+          "voiceEnd": 5.62,
+          "spoken": "On point three, silencing China's finest experts set up tragic mistakes just one year later."
+        },
+        {
+          "stageIdx": 8,
+          "start": 58.592,
+          "dur": 7.27,
+          "voiceEnd": 6.52,
+          "spoken": "Or argue: The Anti-Rightist purge caused the lasting harm, silencing honest experts right before the Great Leap."
         }
       ]
     },
@@ -733,8 +761,8 @@
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "Why Did Farming Shift to Collectives?",
       "audioPath": "/audio/rapid_recap/maos_china/rapid_map_lesson_5.mp3",
-      "totalAudioDuration": 50.53,
-      "avgWpm": 146,
+      "totalAudioDuration": 72.36,
+      "avgWpm": 129.4,
       "nodes": [
         {
           "tag": "CHANGE",
@@ -847,58 +875,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.64,
-          "voiceEnd": 5.5,
+          "dur": 6.56,
+          "voiceEnd": 6.06,
           "spoken": "Why did Chinese farming change from private land handouts to enforced collectivisation by 1957?"
         },
         {
           "stageIdx": 1,
-          "start": 5.64,
-          "dur": 8.407,
-          "voiceEnd": 8.276,
-          "spoken": "First, attacks on landlordism and the redistribution of land under the 1950 Agrarian Reform Law handed forty per cent of farmland to poor peasants."
+          "start": 6.56,
+          "dur": 10.36,
+          "voiceEnd": 9.94,
+          "spoken": "First, attacks on landlordism and redistribution of land under the 1950 Agrarian Reform Law used Speak Bitterness trials, seeing 40 per cent of farmland shared out."
         },
         {
           "stageIdx": 2,
-          "start": 14.047,
-          "dur": 8.117,
-          "voiceEnd": 7.973,
-          "spoken": "Second, moves towards agricultural cooperation began gently, pooling tools inside Mutual Aid Teams and lower-stage agricultural producers' cooperatives."
+          "start": 16.92,
+          "dur": 11.371,
+          "voiceEnd": 10.944,
+          "spoken": "Second, moves towards agricultural cooperation began gently in 1951 with Mutual Aid Teams and 1953 lower-stage APCs, while peasants kept private land deeds."
         },
         {
           "stageIdx": 3,
-          "start": 22.164,
-          "dur": 10.19,
-          "voiceEnd": 9.95,
-          "spoken": "Third, causes of change from voluntary to enforced collectivisation came from city grain needs, putting ninety-five per cent into Higher-Stage cooperatives by 1956."
+          "start": 28.291,
+          "dur": 12.702,
+          "voiceEnd": 11.897,
+          "spoken": "Third, causes of change from voluntary to enforced collectivisation pushed 1955 compulsory orders and 1956 higher-stage APCs, leaving 95 per cent of farms collectivised fast."
         },
         {
           "stageIdx": 4,
-          "start": 32.354,
-          "dur": 5.453,
-          "voiceEnd": 5.309,
-          "spoken": "Verdict: compulsory collectivisation in 1955 brought the sharpest shift — here's why."
+          "start": 40.994,
+          "dur": 5.47,
+          "voiceEnd": 5.09,
+          "spoken": "Verdict: 1955 ended private farming fast. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 37.807,
-          "dur": 3.921,
-          "voiceEnd": 3.781,
-          "spoken": "Destroying landlords tied three hundred million peasants tightly to the Party."
+          "start": 46.464,
+          "dur": 5.532,
+          "voiceEnd": 5.185,
+          "spoken": "On point one, destroying landlords tied three hundred million peasants tightly to the Party."
         },
         {
           "stageIdx": 6,
-          "start": 41.729,
-          "dur": 4.193,
-          "voiceEnd": 4.053,
-          "spoken": "Voluntary sharing improved tools gently, yet most farmers kept private land."
+          "start": 51.995,
+          "dur": 6.1,
+          "voiceEnd": 5.72,
+          "spoken": "On point two, voluntary sharing improved teamwork gently, yet families kept their private plots."
         },
         {
           "stageIdx": 7,
-          "start": 45.922,
-          "dur": 4.61,
-          "voiceEnd": 4.47,
-          "spoken": "Enforced collectives ended private deeds fast, sparking quiet peasant anger."
+          "start": 58.095,
+          "dur": 7.07,
+          "voiceEnd": 6.563,
+          "spoken": "Most crucially, point three, enforced collectives ended private deeds rapidly, sparking quiet peasant resentment."
+        },
+        {
+          "stageIdx": 8,
+          "start": 65.165,
+          "dur": 7.19,
+          "voiceEnd": 6.44,
+          "spoken": "Or argue: The 1950 Land Reform Law mattered most first because it shattered landlord rule permanently."
         }
       ]
     },
@@ -911,8 +946,8 @@
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "How Successful Was the First Plan?",
       "audioPath": "/audio/rapid_recap/maos_china/rapid_map_lesson_6.mp3",
-      "totalAudioDuration": 49.4,
-      "avgWpm": 153,
+      "totalAudioDuration": 71.67,
+      "avgWpm": 132.3,
       "nodes": [
         {
           "tag": "CHANGE",
@@ -1025,58 +1060,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.92,
-          "voiceEnd": 4.78,
+          "dur": 5.64,
+          "voiceEnd": 5.14,
           "spoken": "How successful was China's first Five-Year Plan between 1953 and 1957?"
         },
         {
           "stageIdx": 1,
-          "start": 4.92,
-          "dur": 9.9,
-          "voiceEnd": 9.76,
-          "spoken": "First, the reasons for and targets of the first Five-Year Plan copied Stalin's model, using USSR financial and technical support for 156 heavy projects."
+          "start": 5.64,
+          "dur": 13.12,
+          "voiceEnd": 12.7,
+          "spoken": "First, under the 1950 Sino-Soviet Treaty, first Five-Year Plan targets used USSR financial and technical support for 156 major projects, putting 88 per cent into heavy industry."
         },
         {
           "stageIdx": 2,
-          "start": 14.82,
-          "dur": 8.746,
-          "voiceEnd": 8.606,
-          "spoken": "Second, successes of the first Five-Year Plan beat key targets, lifting steel to 5.35 million tonnes and opening the Wuhan Yangtze River Bridge."
+          "start": 18.76,
+          "dur": 12.4,
+          "voiceEnd": 11.98,
+          "spoken": "Second, successes of the first Five-Year Plan beat goals as steel hit 5.35 million tonnes, coal topped 130 million tonnes, and the Wuhan bridge opened in 1957."
         },
         {
           "stageIdx": 3,
-          "start": 23.566,
-          "dur": 8.8,
-          "voiceEnd": 8.56,
-          "spoken": "Third, failures of the first Five-Year Plan left families queuing for cloth and soap while farming lagged at four per cent yearly behind booming cities."
+          "start": 31.16,
+          "dur": 10.128,
+          "voiceEnd": 9.333,
+          "spoken": "Third, failures of the first Five-Year Plan brought soap and cloth shortages, poor quality and fake stats, while farms grew only 4 per cent a year."
         },
         {
           "stageIdx": 4,
-          "start": 32.366,
-          "dur": 4.487,
-          "voiceEnd": 4.347,
-          "spoken": "Verdict: the plan delivered a strong heavy-industry breakthrough — here's why."
+          "start": 41.288,
+          "dur": 4.87,
+          "voiceEnd": 4.49,
+          "spoken": "Verdict: a strong heavy-industry breakthrough. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 36.854,
-          "dur": 4.281,
-          "voiceEnd": 4.141,
-          "spoken": "Soviet loans and planners turned China toward modern heavy industry rapidly."
+          "start": 46.158,
+          "dur": 5.29,
+          "voiceEnd": 4.91,
+          "spoken": "On point one, Soviet loans drove Mao's reasons for building heavy industry rapidly."
         },
         {
           "stageIdx": 6,
-          "start": 41.135,
-          "dur": 4.213,
-          "voiceEnd": 4.073,
-          "spoken": "Beating coal, steel, and bridge goals transformed China's industrial strength."
+          "start": 51.448,
+          "dur": 6.59,
+          "voiceEnd": 6.21,
+          "spoken": "Most decisively, point two, beating steel, coal, and bridge goals transformed China's industrial strength."
         },
         {
           "stageIdx": 7,
-          "start": 45.348,
-          "dur": 4.051,
-          "voiceEnd": 3.911,
-          "spoken": "Neglecting shops and farms left living standards tight and Mao impatient."
+          "start": 58.038,
+          "dur": 6.12,
+          "voiceEnd": 5.62,
+          "spoken": "On point three, neglecting shops and farms left living standards tight and Mao Zedong impatient."
+        },
+        {
+          "stageIdx": 8,
+          "start": 64.158,
+          "dur": 7.51,
+          "voiceEnd": 6.76,
+          "spoken": "Or argue: Lagging 4% farm growth and soap shortages showed success came at ordinary families' expense."
         }
       ]
     },
@@ -1089,8 +1131,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did the Great Leap Turn Into Famine?",
       "audioPath": "/audio/rapid_recap/maos_china/rapid_map_lesson_7.mp3",
-      "totalAudioDuration": 48.46,
-      "avgWpm": 157.2,
+      "totalAudioDuration": 72.26,
+      "avgWpm": 132,
       "nodes": [
         {
           "tag": "COMMUNES & SCIENCE",
@@ -1203,58 +1245,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.93,
-          "voiceEnd": 5.79,
+          "dur": 7.09,
+          "voiceEnd": 6.59,
           "spoken": "Why did Mao's Great Leap Forward turn into the catastrophic Great Famine between 1958 and 1962?"
         },
         {
           "stageIdx": 1,
-          "start": 5.93,
-          "dur": 7.64,
-          "voiceEnd": 7.5,
-          "spoken": "First, organisation of the commune brought communal living and the abolition of private farming, while Lysenkoism and killing sparrows wrecked harvests."
+          "start": 7.09,
+          "dur": 11.74,
+          "voiceEnd": 11.32,
+          "spoken": "First, organisation of 26,000 People's Communes brought free canteens, no plots, communal living, and abolition of private farming, while Lysenkoism and Four Pests wrecked harvests."
         },
         {
           "stageIdx": 2,
-          "start": 13.57,
-          "dur": 9.03,
-          "voiceEnd": 8.89,
-          "spoken": "Second, at the Lushan Conference in 1959, purging Peng Dehuai scared cadres into faking grain numbers while Moscow withdrew 1,400 experts in 1960."
+          "start": 18.83,
+          "dur": 10.49,
+          "voiceEnd": 10.07,
+          "spoken": "Second, at the 1959 Lushan Conference, Peng Dehuai was purged, sparking fake bumper grain stats while Moscow left with 1,400 experts pulled in 1960."
         },
         {
           "stageIdx": 3,
-          "start": 22.6,
-          "dur": 7.815,
-          "voiceEnd": 7.586,
-          "spoken": "Third, causes and impact of the Great Famine mixed severe droughts and floods with militia cordons, leaving thirty to forty-five million dead."
+          "start": 29.32,
+          "dur": 11.9,
+          "voiceEnd": 11.1,
+          "spoken": "Third, causes and impact of the Great Famine combined 1959 to 1961 floods and drought with militias trapping hungry villagers, causing 30 to 45 million deaths."
         },
         {
           "stageIdx": 4,
-          "start": 30.415,
-          "dur": 4.67,
-          "voiceEnd": 4.53,
-          "spoken": "Verdict: fear after the Lushan Conference turned errors fatal — here's why."
+          "start": 41.22,
+          "dur": 5.12,
+          "voiceEnd": 4.74,
+          "spoken": "Verdict: fear and Lushan turned errors fatal. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 35.085,
-          "dur": 4.268,
-          "voiceEnd": 4.138,
-          "spoken": "Giant communes and fake crop science shattered Chinese farming within one year."
+          "start": 46.34,
+          "dur": 5.79,
+          "voiceEnd": 5.419,
+          "spoken": "On point one, giant communes and fake crop science shattered Chinese farming within one year."
         },
         {
           "stageIdx": 6,
-          "start": 39.352,
-          "dur": 4.621,
-          "voiceEnd": 4.481,
-          "spoken": "Punishing Peng Dehuai stopped honest warnings and kept doomed policies running."
+          "start": 52.13,
+          "dur": 6.86,
+          "voiceEnd": 6.48,
+          "spoken": "Most crucially, point two, silencing Peng Dehuai blocked honest warnings and prolonged deadly mistakes."
         },
         {
           "stageIdx": 7,
-          "start": 43.973,
-          "dur": 4.485,
-          "voiceEnd": 4.345,
-          "spoken": "Bad weather damaged crops, yet man-made cruelty multiplied deaths tenfold."
+          "start": 58.99,
+          "dur": 6.3,
+          "voiceEnd": 5.8,
+          "spoken": "On point three, bad weather damaged crops, yet man-made cruelty multiplied deaths tenfold."
+        },
+        {
+          "stageIdx": 8,
+          "start": 65.29,
+          "dur": 6.97,
+          "voiceEnd": 6.22,
+          "spoken": "Or argue: Abolishing private plots and enforcing Lysenkoism broke the harvests before Lushan even met."
         }
       ]
     },
@@ -1267,8 +1316,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "How Did Liu & Deng Rescue the Economy?",
       "audioPath": "/audio/rapid_recap/maos_china/rapid_map_lesson_8.mp3",
-      "totalAudioDuration": 50.54,
-      "avgWpm": 146,
+      "totalAudioDuration": 72.67,
+      "avgWpm": 128.8,
       "nodes": [
         {
           "tag": "MAO STEPS BACK",
@@ -1381,58 +1430,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.89,
-          "voiceEnd": 5.75,
+          "dur": 7.13,
+          "voiceEnd": 6.63,
           "spoken": "How did Liu Shaoqi and Deng Xiaoping rescue China's economy between 1962 and 1965?"
         },
         {
           "stageIdx": 1,
-          "start": 5.89,
-          "dur": 8.576,
-          "voiceEnd": 8.436,
-          "spoken": "First, at the 1962 Seven Thousand Cadres Conference, Liu Shaoqi blamed seventy per cent man-made errors, pushing Mao back while pragmatists ran policy."
+          "start": 7.13,
+          "dur": 9.75,
+          "voiceEnd": 9.33,
+          "spoken": "First, at the Seven Thousand Cadres conference, Liu Shaoqi put 70 per cent man-made blame on error, so Mao Zedong stepped back in 1962 for pragmatists."
         },
         {
           "stageIdx": 2,
-          "start": 14.466,
-          "dur": 8.823,
-          "voiceEnd": 8.683,
-          "spoken": "Second, causes of restoration of private farming included starvation and lazy communes, shutting canteens and letting Deng praise any cat that caught mice."
+          "start": 16.88,
+          "dur": 9.87,
+          "voiceEnd": 9.45,
+          "spoken": "Second, causes of restoration of private farming saw canteens shut forever and private plots restored, while Deng Xiaoping praised his black-or-white cat line."
         },
         {
           "stageIdx": 3,
-          "start": 23.29,
-          "dur": 9.638,
-          "voiceEnd": 9.398,
-          "spoken": "Third, reasons for and features of economic reform closed 25,000 failing workshops, rewarded skilled output, and made China oil self-sufficient at Daqing."
+          "start": 26.75,
+          "dur": 12.38,
+          "voiceEnd": 11.58,
+          "spoken": "Third, reasons for and features of economic reform saw 25,000 workshops closed, wage bonuses returned, and the Daqing Oilfield giving oil self-sufficiency by 1965."
         },
         {
           "stageIdx": 4,
-          "start": 32.928,
-          "dur": 4.487,
-          "voiceEnd": 4.348,
-          "spoken": "Verdict: restoring private incentives saved China's recovery — here's why."
+          "start": 39.13,
+          "dur": 4.34,
+          "voiceEnd": 3.96,
+          "spoken": "Verdict: private incentives saved recovery. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 37.415,
-          "dur": 4.281,
-          "voiceEnd": 4.141,
-          "spoken": "Letting pragmatists take daily charge stopped wild slogans ruining recovery."
+          "start": 43.47,
+          "dur": 6.46,
+          "voiceEnd": 6.08,
+          "spoken": "On point one, letting pragmatists lead daily policy halted wild slogans damaging recovery."
         },
         {
           "stageIdx": 6,
-          "start": 41.696,
-          "dur": 4.213,
-          "voiceEnd": 4.073,
-          "spoken": "Personal incentives revived village food output faster than slogans ever did."
+          "start": 49.93,
+          "dur": 7.38,
+          "voiceEnd": 7,
+          "spoken": "Most decisively, point two, personal incentives revived village food output faster than slogans ever did."
         },
         {
           "stageIdx": 7,
-          "start": 45.91,
-          "dur": 4.625,
-          "voiceEnd": 4.485,
-          "spoken": "Skilled managers rescued industry, yet wage bonuses alarmed Mao politically."
+          "start": 57.31,
+          "dur": 7.21,
+          "voiceEnd": 6.71,
+          "spoken": "On point three, skilled managers rescued industry, yet wage bonuses alarmed Mao Zedong politically."
+        },
+        {
+          "stageIdx": 8,
+          "start": 64.52,
+          "dur": 8.15,
+          "voiceEnd": 7.4,
+          "spoken": "Or argue: Factory reform and Daqing oil mattered long-term, yet starving cities needed food from private plots first."
         }
       ]
     },
@@ -1445,8 +1501,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did Mao Launch the Cultural Revolution?",
       "audioPath": "/audio/rapid_recap/maos_china/rapid_map_lesson_9.mp3",
-      "totalAudioDuration": 45.1,
-      "avgWpm": 161,
+      "totalAudioDuration": 64.66,
+      "avgWpm": 144.7,
       "nodes": [
         {
           "tag": "POWER STRUGGLE",
@@ -1559,58 +1615,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.05,
-          "voiceEnd": 3.91,
+          "dur": 4.73,
+          "voiceEnd": 4.23,
           "spoken": "Why did Mao Zedong launch the Cultural Revolution in 1966?"
         },
         {
           "stageIdx": 1,
-          "start": 4.05,
-          "dur": 7.893,
-          "voiceEnd": 7.763,
-          "spoken": "First, a power struggle pitted Mao against Liu Shaoqi and Deng Xiaoping, whose private plots and bonuses convinced Mao he had lost control."
+          "start": 4.73,
+          "dur": 9.78,
+          "voiceEnd": 9.36,
+          "spoken": "First, a power struggle pitted Mao Zedong against Liu Shaoqi and Deng Xiaoping, whose dead ancestor complaint and private plots hit Mao, who bypassed Party rivals."
         },
         {
           "stageIdx": 2,
-          "start": 11.943,
-          "dur": 8.277,
-          "voiceEnd": 8.137,
-          "spoken": "Second, Mao sought the purification of communism through the Socialist Education Movement and the reform of education, fearing softer Soviet-style ways."
+          "start": 14.51,
+          "dur": 10.3,
+          "voiceEnd": 9.88,
+          "spoken": "Second, purification of communism drove the Socialist Education Movement and the reform of education, fuelled by Mao Zedong's fear of Soviet copying inside softer ministries."
         },
         {
           "stageIdx": 3,
-          "start": 20.22,
-          "dur": 8.39,
-          "voiceEnd": 8.15,
-          "spoken": "Third, Wu Han's play sparked the May Sixteenth Circular purging Beijing's mayor, before Mao's poster urged youth to bombard the headquarters."
+          "start": 24.81,
+          "dur": 10.94,
+          "voiceEnd": 10.14,
+          "spoken": "Third, Wu Han's Hai Rui play sparked the May 16th Circular of 1966 purging Beijing's mayor, before Mao Zedong's poster cried Bombard the Headquarters."
         },
         {
           "stageIdx": 4,
-          "start": 28.61,
+          "start": 35.75,
           "dur": 4.09,
-          "voiceEnd": 3.95,
-          "spoken": "Verdict: the power struggle lit the fire — here's why."
+          "voiceEnd": 3.71,
+          "spoken": "Verdict: power struggle lit the fire. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 32.7,
-          "dur": 4.258,
-          "voiceEnd": 4.132,
-          "spoken": "Losing daily grip over the Party pushed Mao to destroy his own rivals."
+          "start": 39.84,
+          "dur": 6.14,
+          "voiceEnd": 5.76,
+          "spoken": "Most crucially, point one, losing daily grip pushed Mao Zedong to destroy his own rivals."
         },
         {
           "stageIdx": 6,
-          "start": 36.959,
-          "dur": 3.873,
-          "voiceEnd": 3.733,
-          "spoken": "Mao feared comfort and exam schools were breeding soft new elites."
+          "start": 45.98,
+          "dur": 5.557,
+          "voiceEnd": 5.185,
+          "spoken": "On point two, Mao Zedong feared comfortable exam schools were breeding soft new elites."
         },
         {
           "stageIdx": 7,
-          "start": 40.832,
-          "dur": 4.265,
-          "voiceEnd": 4.138,
-          "spoken": "That famous August poster turned a leadership feud into a national uprising."
+          "start": 51.537,
+          "dur": 5.397,
+          "voiceEnd": 4.903,
+          "spoken": "On point three, that bold August poster turned a leadership feud into mass upheaval."
+        },
+        {
+          "stageIdx": 8,
+          "start": 56.935,
+          "dur": 7.73,
+          "voiceEnd": 6.98,
+          "spoken": "Or argue: Mao's fear of losing ideological purity also drove the campaign, shaping its brutal attack on schools."
         }
       ]
     },
@@ -1623,8 +1686,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did the Red Guards Turn Into Terror?",
       "audioPath": "/audio/rapid_recap/maos_china/rapid_map_lesson_10.mp3",
-      "totalAudioDuration": 46.94,
-      "avgWpm": 163.6,
+      "totalAudioDuration": 68.09,
+      "avgWpm": 143.6,
       "nodes": [
         {
           "tag": "YOUTH & RALLIES",
@@ -1737,58 +1800,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 6.88,
-          "voiceEnd": 6.74,
+          "dur": 8.4,
+          "voiceEnd": 7.9,
           "spoken": "Why did Mao's Red Guards spiral into cultural destruction, anarchy, and Red Terror in 1966 and 1967?"
         },
         {
           "stageIdx": 1,
-          "start": 6.88,
-          "dur": 7.373,
-          "voiceEnd": 7.241,
-          "spoken": "First, Mao's hold on young people filled the eight mass rallies of 1966, unleashing Red Guard attacks on the four olds."
+          "start": 8.4,
+          "dur": 10.34,
+          "voiceEnd": 9.92,
+          "spoken": "First, Mao's hold on young people drew 11 million to eight mass rallies, giving free trains, no school, and four olds attacks saying to rebel is justified."
         },
         {
           "stageIdx": 2,
-          "start": 14.253,
-          "dur": 8.106,
-          "voiceEnd": 7.966,
-          "spoken": "Second, Jiang Qing directed the attack on the Chinese Communist Party during the January Storm, while violent struggle sessions spread terror across schools."
+          "start": 18.74,
+          "dur": 10.27,
+          "voiceEnd": 9.85,
+          "spoken": "Second, Jiang Qing led the attack on the CCP in January 1967's Shanghai Storm, unleashing jet-plane struggle mobs with Lao She driven to death by terror."
         },
         {
           "stageIdx": 3,
-          "start": 22.359,
-          "dur": 7.649,
-          "voiceEnd": 7.409,
-          "spoken": "Third, growth of anarchy exploded when rival Red Guard gangs raided army depots and fought bloody street battles across Wuhan and Chongqing."
+          "start": 29.01,
+          "dur": 10.25,
+          "voiceEnd": 9.45,
+          "spoken": "Third, growth of anarchy broke out when rival Red Guard gangs raided army depots for rifles, fighting deadly Wuhan July 1967 clashes across Chinese cities."
         },
         {
           "stageIdx": 4,
-          "start": 30.009,
-          "dur": 4.1,
-          "voiceEnd": 3.96,
-          "spoken": "Verdict: Mao's blessing unleashed the mob — here's why."
+          "start": 39.26,
+          "dur": 4.41,
+          "voiceEnd": 4.03,
+          "spoken": "Verdict: Mao's blessing unleashed the mob. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 34.109,
-          "dur": 4.27,
-          "voiceEnd": 4.13,
-          "spoken": "Free trains, closed schools, and Mao's blessing unleashed millions of eager youth."
+          "start": 43.67,
+          "dur": 6.02,
+          "voiceEnd": 5.64,
+          "spoken": "Most decisively, point one, free travel and closed schools unleashed millions of fearless teenagers."
         },
         {
           "stageIdx": 6,
-          "start": 38.379,
-          "dur": 4.417,
-          "voiceEnd": 4.277,
-          "spoken": "Encouraging attacks on mayors and teachers stripped away every barrier to cruelty."
+          "start": 49.69,
+          "dur": 6.03,
+          "voiceEnd": 5.65,
+          "spoken": "On point two, encouraging attacks on mayors and teachers stripped away every barrier to cruelty."
         },
         {
           "stageIdx": 7,
-          "start": 42.796,
-          "dur": 4.145,
-          "voiceEnd": 4.005,
-          "spoken": "Once enemies vanished, rival gangs turned rifles and artillery on one another."
+          "start": 55.72,
+          "dur": 5.63,
+          "voiceEnd": 5.13,
+          "spoken": "On point three, rival teenage gangs turned stolen rifles and artillery on one another."
+        },
+        {
+          "stageIdx": 8,
+          "start": 61.35,
+          "dur": 6.74,
+          "voiceEnd": 5.99,
+          "spoken": "Or argue: Jiang Qing's attack on Party offices turned youth passion into armed nationwide anarchy."
         }
       ]
     },
@@ -1801,8 +1871,8 @@
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "How Deeply Did Turmoil Reshape China?",
       "audioPath": "/audio/rapid_recap/maos_china/rapid_map_lesson_11.mp3",
-      "totalAudioDuration": 50.15,
-      "avgWpm": 155.5,
+      "totalAudioDuration": 72.15,
+      "avgWpm": 138,
       "nodes": [
         {
           "tag": "CHANGE",
@@ -1915,58 +1985,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.366,
-          "voiceEnd": 5.217,
+          "dur": 6.43,
+          "voiceEnd": 5.93,
           "spoken": "How deeply did the Cultural Revolution reshape China between 1966 and 1971?"
         },
         {
           "stageIdx": 1,
-          "start": 5.366,
-          "dur": 8.754,
-          "voiceEnd": 8.621,
-          "spoken": "First, political effects brought the purging of the Chinese Communist Party, Liu Shaoqi and Deng Xiaoping, plus the shocking rise and fall of Lin Biao."
+          "start": 6.43,
+          "dur": 11.49,
+          "voiceEnd": 11.07,
+          "spoken": "First, political effects brought purging of 60 per cent of top CCP leaders and Deng, while Liu Shaoqi died in his 1969 cell before Lin Biao's 1971 crash."
         },
         {
           "stageIdx": 2,
-          "start": 14.12,
-          "dur": 8.693,
-          "voiceEnd": 8.553,
-          "spoken": "Second, social effects split families as children denounced parents, while the impact on education kept 130 million pupils from normal classrooms."
+          "start": 17.92,
+          "dur": 10.07,
+          "voiceEnd": 9.65,
+          "spoken": "Second, social effects brought a harsh impact on education as colleges shut four years, leaving 130 million who missed schooling as a Lost Generation formed."
         },
         {
           "stageIdx": 3,
-          "start": 22.813,
-          "dur": 9.171,
-          "voiceEnd": 8.946,
-          "spoken": "Third, economic effects saw industry drop fourteen per cent after the removal of technicians, yet the move to the countryside left the impact on farming steady."
+          "start": 27.99,
+          "dur": 12.28,
+          "voiceEnd": 11.48,
+          "spoken": "Third, economic effects saw removal of technicians as industry experts swept floors, so 1967 output fell 14 per cent, yet in the countryside grain stayed steady."
         },
         {
           "stageIdx": 4,
-          "start": 31.984,
-          "dur": 5.343,
-          "voiceEnd": 5.203,
-          "spoken": "Verdict: scarring a whole generation of learners was the deepest shift — here's why."
+          "start": 40.27,
+          "dur": 5.23,
+          "voiceEnd": 4.85,
+          "spoken": "Verdict: the Lost Generation was the deepest scar. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 37.328,
-          "dur": 4.757,
-          "voiceEnd": 4.617,
-          "spoken": "Mass purges smashed civilian Party control and shattered trust inside Beijing."
+          "start": 45.5,
+          "dur": 5.877,
+          "voiceEnd": 5.505,
+          "spoken": "On point one, purging Deng Xiaoping and Lin Biao's rise and fall shattered civilian control."
         },
         {
           "stageIdx": 6,
-          "start": 42.085,
-          "dur": 3.985,
-          "voiceEnd": 3.845,
-          "spoken": "Closing colleges for years stole a whole generation of skilled professionals."
+          "start": 51.377,
+          "dur": 5.557,
+          "voiceEnd": 5.185,
+          "spoken": "Most crucially, point two, shutting colleges stole a whole generation of doctors and engineers."
         },
         {
           "stageIdx": 7,
-          "start": 46.07,
-          "dur": 4.077,
-          "voiceEnd": 3.937,
-          "spoken": "Factory output slumped badly, yet villages avoided another Great Famine."
+          "start": 56.934,
+          "dur": 6.45,
+          "voiceEnd": 5.95,
+          "spoken": "On point three, industry slumped after rural moves, yet the impact on farming avoided famine."
+        },
+        {
+          "stageIdx": 8,
+          "start": 63.384,
+          "dur": 8.77,
+          "voiceEnd": 8.02,
+          "spoken": "Or argue: Purging 60% of leaders and Lin Biao's 1971 death shook Beijing most immediately, breaking faith in Mao."
         }
       ]
     },
@@ -1979,8 +2056,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "How Did Chaos End & Who Won After Mao?",
       "audioPath": "/audio/rapid_recap/maos_china/rapid_map_lesson_12.mp3",
-      "totalAudioDuration": 48.73,
-      "avgWpm": 167.4,
+      "totalAudioDuration": 69.56,
+      "avgWpm": 141.5,
       "nodes": [
         {
           "tag": "ARMY & VILLAGES",
@@ -2093,58 +2170,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.949,
-          "voiceEnd": 4.815,
+          "dur": 5.893,
+          "voiceEnd": 5.403,
           "spoken": "How did the army end the Red Guards and who won power after Mao's death in 1976?"
         },
         {
           "stageIdx": 1,
-          "start": 4.949,
-          "dur": 9.176,
-          "voiceEnd": 9.036,
-          "spoken": "First, restoration of order by the People's Liberation Army ended Red Guard fighting in 1968, launching the Up to the mountains and down to the villages campaign."
+          "start": 5.893,
+          "dur": 10.31,
+          "voiceEnd": 9.89,
+          "spoken": "First, 1968 PLA campus takeovers and border clash fears sent 17 million zhiqing rural, restoring order via Up to the mountains and down to the villages."
         },
         {
           "stageIdx": 2,
-          "start": 14.125,
-          "dur": 8.406,
-          "voiceEnd": 8.276,
-          "spoken": "Second, the increased influence of Zhou Enlai welcomed President Nixon in 1972 and brought the return to power of Deng Xiaoping to rebuild China."
+          "start": 16.203,
+          "dur": 11.78,
+          "voiceEnd": 11.36,
+          "spoken": "Second, Zhou Enlai's increased influence secured the 1972 Nixon Beijing visit and Deng Xiaoping's 1973 to 1974 return to power, backing the Four Modernisations."
         },
         {
           "stageIdx": 3,
-          "start": 22.531,
-          "dur": 7.728,
-          "voiceEnd": 7.488,
-          "spoken": "Third, after the death of Mao in September 1976, Hua Guofeng arrested the Gang of Four within weeks, ending Cultural Revolution turmoil."
+          "start": 27.983,
+          "dur": 10.71,
+          "voiceEnd": 9.91,
+          "spoken": "Third, after Mao died on 9 September 1976, Hua Guofeng had the Gang of Four arrested within weeks, clearing the path until Deng won by 1978."
         },
         {
           "stageIdx": 4,
-          "start": 30.259,
-          "dur": 4.557,
-          "voiceEnd": 4.417,
-          "spoken": "Verdict: Mao's death finally broke radical power — here's why."
+          "start": 38.693,
+          "dur": 4.62,
+          "voiceEnd": 4.24,
+          "spoken": "Verdict: Mao's death ended radical power. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 34.816,
-          "dur": 4.893,
-          "voiceEnd": 4.753,
-          "spoken": "Soldiers disarmed teenage factions and emptied volatile cities onto distant farms."
+          "start": 43.313,
+          "dur": 6.78,
+          "voiceEnd": 6.4,
+          "spoken": "On point one, PLA restoration and that rural campaign disarmed teenage factions across volatile cities."
         },
         {
           "stageIdx": 6,
-          "start": 39.709,
-          "dur": 4.46,
-          "voiceEnd": 4.32,
-          "spoken": "Zhou Enlai and Deng Xiaoping steadied government while radicals kept propaganda."
+          "start": 50.093,
+          "dur": 5.46,
+          "voiceEnd": 5.08,
+          "spoken": "On point two, Zhou Enlai and Deng Xiaoping steadied government while radicals kept propaganda."
         },
         {
           "stageIdx": 7,
-          "start": 44.169,
-          "dur": 4.562,
-          "voiceEnd": 4.435,
-          "spoken": "Arresting the Gang of Four closed ten bitter years without a single shot fired."
+          "start": 55.553,
+          "dur": 5.541,
+          "voiceEnd": 5.054,
+          "spoken": "Most crucially, point three, the Gang of Four's fall ended ten bitter years bloodlessly."
+        },
+        {
+          "stageIdx": 8,
+          "start": 61.093,
+          "dur": 8.47,
+          "voiceEnd": 7.72,
+          "spoken": "Or argue: PLA intervention in 1968 had already ended Red Guard street anarchy eight years before Mao died."
         }
       ]
     },
@@ -2157,8 +2241,8 @@
       "lensLabel": "3 METHODS + VERDICT",
       "hookQuestion": "How Did the CCP Control Minds & Bodies?",
       "audioPath": "/audio/rapid_recap/maos_china/rapid_map_lesson_13.mp3",
-      "totalAudioDuration": 50,
-      "avgWpm": 150,
+      "totalAudioDuration": 70.21,
+      "avgWpm": 135,
       "nodes": [
         {
           "tag": "PROPAGANDA & CULT",
@@ -2271,58 +2355,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 7.14,
-          "voiceEnd": 7,
+          "dur": 7.97,
+          "voiceEnd": 7.47,
           "spoken": "How did the Chinese Communist Party control citizens' minds, speech, and freedom between 1949 and 1976?"
         },
         {
           "stageIdx": 1,
-          "start": 7.14,
-          "dur": 8.74,
-          "voiceEnd": 8.6,
-          "spoken": "First, propaganda, censorship, and the cult of Mao flooded every home with posters, jammed foreign radio, and distributed one billion Little Red Books."
+          "start": 7.97,
+          "dur": 10.52,
+          "voiceEnd": 10.1,
+          "spoken": "First, propaganda, censorship, and the cult of Mao used loudspeakers and posters, left BBC jammed beside Xinhua, and printed one billion Little Red Books."
         },
         {
           "stageIdx": 2,
-          "start": 15.88,
-          "dur": 8.414,
-          "voiceEnd": 8.261,
-          "spoken": "Second, thought control ran through workplace self-criticism meetings, secret dang'an personal dossiers, and neighbourhood street committees watching daily life."
+          "start": 18.49,
+          "dur": 11.06,
+          "voiceEnd": 10.64,
+          "spoken": "Second, everyday thought control worked through self-criticism sessions, secret dang'an dossiers, and danwei and street watches that kept every Chinese household under constant scrutiny."
         },
         {
           "stageIdx": 3,
-          "start": 24.294,
-          "dur": 7.95,
-          "voiceEnd": 7.71,
-          "spoken": "Third, the Reform Through Labour system built over one thousand laogai camps across deserts and mines, forcing ten million inmates into hard labour."
+          "start": 29.55,
+          "dur": 9.82,
+          "voiceEnd": 9.02,
+          "spoken": "Third, the Reform Through Labour system built over 1,000 prison camps, holding 10 million inmates at peak on brutal 14-hour forced labour shifts across deserts."
         },
         {
           "stageIdx": 4,
-          "start": 32.244,
-          "dur": 5.431,
-          "voiceEnd": 5.291,
-          "spoken": "Verdict: everyday thought control trapped citizens most effectively — here's why."
+          "start": 39.37,
+          "dur": 5.29,
+          "voiceEnd": 4.91,
+          "spoken": "Verdict: everyday thought control trapped minds. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 37.675,
-          "dur": 4.009,
-          "voiceEnd": 3.869,
-          "spoken": "Nonstop slogans and strict censorship closed off every outside view."
+          "start": 44.66,
+          "dur": 6.26,
+          "voiceEnd": 5.88,
+          "spoken": "On point one, nonstop slogans and strict censorship shut out every independent outside view."
         },
         {
           "stageIdx": 6,
-          "start": 41.684,
-          "dur": 3.829,
-          "voiceEnd": 3.707,
-          "spoken": "Mutual fear forced colleagues to police each other every single week."
+          "start": 50.92,
+          "dur": 5.59,
+          "voiceEnd": 5.21,
+          "spoken": "Most decisively, point two, mutual fear forced neighbours and colleagues to police one another."
         },
         {
           "stageIdx": 7,
-          "start": 45.514,
-          "dur": 4.485,
-          "voiceEnd": 4.345,
-          "spoken": "Harsh prison camps crushed rebels physically while supplying cheap coal and goods."
+          "start": 56.51,
+          "dur": 6.27,
+          "voiceEnd": 5.77,
+          "spoken": "On point three, harsh prison camps crushed dissenters physically while supplying cheap forced output."
+        },
+        {
+          "stageIdx": 8,
+          "start": 62.78,
+          "dur": 7.43,
+          "voiceEnd": 6.68,
+          "spoken": "Or argue: Laogai camps backed up thought control with real terror, punishing anyone who refused to conform."
         }
       ]
     },
@@ -2335,8 +2426,8 @@
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "How Far Did Women's Lives Change?",
       "audioPath": "/audio/rapid_recap/maos_china/rapid_map_lesson_14.mp3",
-      "totalAudioDuration": 50.57,
-      "avgWpm": 160.2,
+      "totalAudioDuration": 64.71,
+      "avgWpm": 147.4,
       "nodes": [
         {
           "tag": "CHANGE",
@@ -2449,58 +2540,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 6.15,
-          "voiceEnd": 6.01,
+          "dur": 6.86,
+          "voiceEnd": 6.36,
           "spoken": "How far did Mao's rule transform Chinese family life and improve the status of women by 1976?"
         },
         {
           "stageIdx": 1,
-          "start": 6.15,
-          "dur": 9.152,
-          "voiceEnd": 9.012,
-          "spoken": "First, causes of changes in the status of women included ending foot binding and passing the 1950 Marriage Law, sparking 400,000 divorce petitions."
+          "start": 6.86,
+          "dur": 8.82,
+          "voiceEnd": 8.4,
+          "spoken": "First, causes of changes in the status of women saw foot binding banned and the 1950 Marriage Law passed, sparking 400,000 divorce bids."
         },
         {
           "stageIdx": 2,
-          "start": 15.302,
-          "dur": 9.09,
-          "voiceEnd": 8.95,
-          "spoken": "Second, changes in family life in towns and countryside saw urban women reach thirty per cent of jobs, while collectivisation and communes disrupted elders."
+          "start": 15.68,
+          "dur": 9.96,
+          "voiceEnd": 9.54,
+          "spoken": "Second, family life changed in towns and countryside as women hit 30 per cent of urban jobs, danwei gave nurseries, and 1958 mess halls failed."
         },
         {
           "stageIdx": 3,
-          "start": 24.392,
-          "dur": 8.504,
-          "voiceEnd": 8.276,
-          "spoken": "Third, deep limits remained: communes paid women eight work-points to men's ten, under thirteen per cent of Party members were female, and housework stayed."
+          "start": 25.64,
+          "dur": 9.928,
+          "voiceEnd": 9.14,
+          "spoken": "Third, deep limits kept women at 8 versus 10 work-points and under 13 per cent of CCP members female, leaving mothers a full-time double burden."
         },
         {
           "stageIdx": 4,
-          "start": 32.896,
-          "dur": 3.99,
-          "voiceEnd": 3.85,
-          "spoken": "Verdict: new legal rights marked the biggest shift — here's why."
+          "start": 35.568,
+          "dur": 4.442,
+          "voiceEnd": 4.074,
+          "spoken": "Verdict: legal rights were a real breakthrough. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 36.886,
-          "dur": 4.262,
-          "voiceEnd": 4.132,
-          "spoken": "Outlawing foot binding and arranged marriage won women real new legal rights."
+          "start": 40.01,
+          "dur": 5.46,
+          "voiceEnd": 5.08,
+          "spoken": "Most crucially, point one, banning foot binding and forced marriage won women legal rights."
         },
         {
           "stageIdx": 6,
-          "start": 41.149,
-          "dur": 4.485,
-          "voiceEnd": 4.345,
-          "spoken": "Work units and collectives weakened elders while opening jobs to millions of women."
+          "start": 45.47,
+          "dur": 5.78,
+          "voiceEnd": 5.4,
+          "spoken": "On point two, collectivisation and communes weakened elders while work units opened jobs to women."
         },
         {
           "stageIdx": 7,
-          "start": 45.634,
-          "dur": 4.934,
-          "voiceEnd": 4.783,
-          "spoken": "Unfair pay and unpaid housework meant equality remained unfinished beneath slogans."
+          "start": 51.25,
+          "dur": 6.46,
+          "voiceEnd": 5.96,
+          "spoken": "On point three, unfair pay and unpaid housework kept equality incomplete beneath bold slogans."
+        },
+        {
+          "stageIdx": 8,
+          "start": 57.71,
+          "dur": 7,
+          "voiceEnd": 6.25,
+          "spoken": "Or argue: Eight-to-ten work-points and the exhausting double burden show old gender limits persisted firmly."
         }
       ]
     },
@@ -2513,8 +2611,8 @@
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "Why Did Health & Schools Shift So Sharply?",
       "audioPath": "/audio/rapid_recap/maos_china/rapid_map_lesson_15.mp3",
-      "totalAudioDuration": 49.39,
-      "avgWpm": 159.1,
+      "totalAudioDuration": 68.85,
+      "avgWpm": 140.3,
       "nodes": [
         {
           "tag": "CHANGE",
@@ -2627,58 +2725,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 6.532,
-          "voiceEnd": 6.392,
+          "dur": 7.83,
+          "voiceEnd": 7.33,
           "spoken": "Why did literacy and life expectancy rise sharply under Mao, yet why did education collapse after 1966?"
         },
         {
           "stageIdx": 1,
-          "start": 6.532,
-          "dur": 8.81,
-          "voiceEnd": 8.67,
-          "spoken": "First, causes of changes in education brought free schools, simplified writing, and Pinyin in 1958, lifting growth in literacy from twenty to seventy per cent."
+          "start": 7.83,
+          "dur": 10.87,
+          "voiceEnd": 10.45,
+          "spoken": "First, causes of changes in education saw over 500 symbols simplified and 1958 Hanyu Pinyin adopted, lifting growth in literacy from 20 per cent to 70 per cent."
         },
         {
           "stageIdx": 2,
-          "start": 15.342,
-          "dur": 8.039,
-          "voiceEnd": 7.899,
-          "spoken": "Second, causes of changes in health provision trained one million barefoot doctors, delivering big successes and real failures of healthcare reform."
+          "start": 18.7,
+          "dur": 10.84,
+          "voiceEnd": 10.42,
+          "spoken": "Second, health provision trained one million barefoot doctors with mass hygiene campaigns, raising lifespan 35 to 65 years, showing successes and failures of healthcare reform."
         },
         {
           "stageIdx": 3,
-          "start": 23.382,
-          "dur": 8.65,
-          "voiceEnd": 8.41,
-          "spoken": "Third, the collapse of education after 1966 shut colleges, banned exams, and closed medical schools while over one hundred million pupils lost schooling."
+          "start": 29.54,
+          "dur": 9.71,
+          "voiceEnd": 8.91,
+          "spoken": "Third, the collapse of education brought a 1966 exam ban and medical colleges shut, while over 100 million pupils missed lessons for years."
         },
         {
           "stageIdx": 4,
-          "start": 32.032,
-          "dur": 4.567,
-          "voiceEnd": 4.427,
-          "spoken": "Verdict: rural healthcare brought the biggest lasting shift — here's why."
+          "start": 39.25,
+          "dur": 5.05,
+          "voiceEnd": 4.67,
+          "spoken": "Verdict: rural health gains saved millions. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 36.599,
-          "dur": 4.281,
-          "voiceEnd": 4.141,
-          "spoken": "Simpler letters and night schools lifted reading rates dramatically across villages."
+          "start": 44.3,
+          "dur": 5.557,
+          "voiceEnd": 5.185,
+          "spoken": "On point one, simpler writing and night schools raised reading rates dramatically across villages."
         },
         {
           "stageIdx": 6,
-          "start": 40.88,
-          "dur": 4.182,
-          "voiceEnd": 4.058,
-          "spoken": "Basic vaccines and village clinics saved millions of lives at tiny cost."
+          "start": 49.857,
+          "dur": 5.58,
+          "voiceEnd": 5.2,
+          "spoken": "Most decisively, point two, basic vaccines and village clinics saved millions at tiny cost."
         },
         {
           "stageIdx": 7,
-          "start": 45.062,
-          "dur": 4.33,
-          "voiceEnd": 4.19,
-          "spoken": "Ideological purges wrecked higher learning and crippled China's supply of doctors."
+          "start": 55.437,
+          "dur": 5.82,
+          "voiceEnd": 5.32,
+          "spoken": "On point three, ideological purges wrecked higher learning and cut China's supply of doctors."
+        },
+        {
+          "stageIdx": 8,
+          "start": 61.257,
+          "dur": 7.59,
+          "voiceEnd": 6.84,
+          "spoken": "Or argue: Collapsing schools after 1966 wrecked higher learning and trained doctors for an entire generation."
         }
       ]
     },
@@ -2691,8 +2796,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did Mao Attack Culture & Religion?",
       "audioPath": "/audio/rapid_recap/maos_china/rapid_map_lesson_16.mp3",
-      "totalAudioDuration": 48.72,
-      "avgWpm": 152.7,
+      "totalAudioDuration": 70.03,
+      "avgWpm": 135.4,
       "nodes": [
         {
           "tag": "OLD CULTURE",
@@ -2805,58 +2910,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.493,
-          "voiceEnd": 5.353,
+          "dur": 5.912,
+          "voiceEnd": 5.424,
           "spoken": "Why did Mao's regime attack traditional culture and religion and impose Jiang Qing's revolutionary art?"
         },
         {
           "stageIdx": 1,
-          "start": 5.493,
-          "dur": 7.573,
-          "voiceEnd": 7.436,
-          "spoken": "First, causes of attacks on traditional culture smashed old operas to clear minds for the imposition of revolutionary art by Jiang Qing."
+          "start": 5.912,
+          "dur": 10.6,
+          "voiceEnd": 10.18,
+          "spoken": "First, attacks on traditional culture hit old operas and halls during 1966 Four Olds raids, driving the imposition of revolutionary art via Jiang Qing's eight operas."
         },
         {
           "stageIdx": 2,
-          "start": 13.066,
-          "dur": 9.028,
-          "voiceEnd": 8.888,
-          "spoken": "Second, attacks on Confucianism, Buddhism, and ancestor worship hit Qufu, Tibetan monasteries, and home spirit tablets to crush obedience to elders."
+          "start": 16.512,
+          "dur": 10.86,
+          "voiceEnd": 10.44,
+          "spoken": "Second, attacks on Confucianism, Buddhism, and ancestor worship saw Qufu's temple vandalised, Tibet monasteries hit, and ancestor tablets smashed to weaken elder loyalty."
         },
         {
           "stageIdx": 3,
-          "start": 22.095,
-          "dur": 8.06,
-          "voiceEnd": 7.82,
-          "spoken": "Third, attacks on Christianity expelled foreign missionaries under Three-Self committees, while attacks on Islam shut mosques across Xinjiang and Ningxia."
+          "start": 27.372,
+          "dur": 10.29,
+          "voiceEnd": 9.49,
+          "spoken": "Third, attacks on Christianity saw foreign missionaries expelled under Three-Self church rule, while attacks on Islam kept Xinjiang mosques shut to curb border identity."
         },
         {
           "stageIdx": 4,
-          "start": 30.155,
-          "dur": 5.16,
-          "voiceEnd": 5.02,
-          "spoken": "Verdict: demanding total loyalty drove every cultural attack — here's why."
+          "start": 37.662,
+          "dur": 5.02,
+          "voiceEnd": 4.64,
+          "spoken": "Verdict: total loyalty drove cultural war. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 35.315,
-          "dur": 4.8,
-          "voiceEnd": 4.66,
-          "spoken": "Erasing old songs and plays left pure loyalty as China's only permitted story."
+          "start": 42.682,
+          "dur": 7.26,
+          "voiceEnd": 6.88,
+          "spoken": "Most crucially, point one, the causes behind cultural attacks left Party loyalty as China's only story."
         },
         {
           "stageIdx": 6,
-          "start": 40.115,
-          "dur": 4.73,
-          "voiceEnd": 4.59,
-          "spoken": "Native beliefs taught respect for elders and spirits, rivalling loyalty to Mao."
+          "start": 49.942,
+          "dur": 5.95,
+          "voiceEnd": 5.57,
+          "spoken": "On point two, native beliefs taught respect for elders and spirits, rivalling Mao Zedong."
         },
         {
           "stageIdx": 7,
-          "start": 44.845,
-          "dur": 3.873,
-          "voiceEnd": 3.733,
-          "spoken": "Beijing feared foreign churches and border faiths threatened Party unity."
+          "start": 55.892,
+          "dur": 5.97,
+          "voiceEnd": 5.47,
+          "spoken": "On point three, Beijing feared foreign churches and border faiths threatened Communist unity."
+        },
+        {
+          "stageIdx": 8,
+          "start": 61.862,
+          "dur": 8.17,
+          "voiceEnd": 7.42,
+          "spoken": "Or argue: Strategic fears of foreign spies and western borders specifically intensified attacks on Christianity and Islam."
         }
       ]
     }

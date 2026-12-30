@@ -10,7 +10,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 16,
-  "totalDurationSec": 1091.7,
+  "totalDurationSec": 1198,
   "lessons": [
     {
       "id": "lesson_1_1",
@@ -21,8 +21,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Was the Tsar Weak by Early 1917?",
       "audioPath": "/audio/rapid_recap/russia_soviet_union/rapid_map_lesson_1_1.mp3",
-      "totalAudioDuration": 61.86,
-      "avgWpm": 146.5,
+      "totalAudioDuration": 73.62,
+      "avgWpm": 132,
       "nodes": [
         {
           "tag": "WORLD WAR",
@@ -135,58 +135,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.38,
-          "voiceEnd": 4.24,
+          "dur": 4.72,
+          "voiceEnd": 4.22,
           "spoken": "Why was Tsar Nicholas the Second facing collapse by early 1917?"
         },
         {
           "stageIdx": 1,
-          "start": 4.38,
-          "dur": 11.126,
-          "voiceEnd": 10.986,
-          "spoken": "First, First World War defeats cost over five million casualties and broke troop morale. When Tsar Nicholas made himself commander-in-chief in 1915, every defeat was blamed directly on him."
+          "start": 4.72,
+          "dur": 11.81,
+          "voiceEnd": 11.39,
+          "spoken": "First, First World War defeats brought severe shell shortages and five million casualties by 1916. As commander-in-chief from 1915, Tsar Nicholas the Second took direct blame."
         },
         {
           "stageIdx": 2,
-          "start": 15.506,
-          "dur": 15.007,
-          "voiceEnd": 14.867,
-          "spoken": "Second, growing discontent among peasants and town workers brought harsh economic and social effects. Drafting fifteen million peasants damaged harvests, while trebled food prices drove one hundred and forty-five thousand workers onto strike in January 1917."
+          "start": 16.53,
+          "dur": 14.358,
+          "voiceEnd": 13.935,
+          "spoken": "Second, economic and social effects drove growing discontent among peasants and town workers. Conscripting 15 million peasants pushed 1917 prices up 300 per cent, sparking 145,000 January strikes."
         },
         {
           "stageIdx": 3,
-          "start": 30.514,
-          "dur": 13.983,
-          "voiceEnd": 13.743,
-          "spoken": "Third, political anger grew as German-born Tsarina Alexandra relied on Siberian mystic Rasputin to advise ministers. Even after nobles murdered Rasputin in December 1916, Nicholas rejected State Duma calls for reform."
+          "start": 30.888,
+          "dur": 12.46,
+          "voiceEnd": 11.66,
+          "spoken": "Third, political anger rose as German-born Tsarina Alexandra relied on Rasputin's court sway. Nicholas the Second ignored State Duma calls for reform, alienating even loyal noble allies."
         },
         {
           "stageIdx": 4,
-          "start": 44.497,
-          "dur": 4.98,
-          "voiceEnd": 4.84,
-          "spoken": "Verdict: war defeats and personal command triggered collapse — here's why."
+          "start": 43.348,
+          "dur": 5.3,
+          "voiceEnd": 4.92,
+          "spoken": "Verdict: war defeats and personal command triggered collapse. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 49.477,
-          "dur": 3.601,
-          "voiceEnd": 3.461,
-          "spoken": "Taking army command tied every defeat straight to Nicholas personally."
+          "start": 48.648,
+          "dur": 6.3,
+          "voiceEnd": 5.92,
+          "spoken": "Most crucially, point one, taking army command tied every battlefield defeat straight to Nicholas personally."
         },
         {
           "stageIdx": 6,
-          "start": 53.078,
-          "dur": 3.884,
-          "voiceEnd": 3.762,
-          "spoken": "Hunger and frozen bread queues pushed ordinary workers toward open revolt."
+          "start": 54.948,
+          "dur": 5.38,
+          "voiceEnd": 5,
+          "spoken": "On point two, severe shortages turned city factory anger into widespread winter strikes."
         },
         {
           "stageIdx": 7,
-          "start": 56.962,
-          "dur": 4.893,
-          "voiceEnd": 4.753,
-          "spoken": "Court scandals and stubborn autocracy cost Nicholas his last loyal noble supporters."
+          "start": 60.328,
+          "dur": 6.58,
+          "voiceEnd": 6.08,
+          "spoken": "On point three, court scandals and stubborn autocracy cost Nicholas his last loyal noble allies."
+        },
+        {
+          "stageIdx": 8,
+          "start": 66.908,
+          "dur": 6.71,
+          "voiceEnd": 5.96,
+          "spoken": "Or argue: Economic hunger drove the actual strikes, turning angry crowds against a distant Tsar."
         }
       ]
     },
@@ -199,8 +206,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did the February Revolution Topple the Tsar?",
       "audioPath": "/audio/rapid_recap/russia_soviet_union/rapid_map_lesson_1_2.mp3",
-      "totalAudioDuration": 62.65,
-      "avgWpm": 155.1,
+      "totalAudioDuration": 72.31,
+      "avgWpm": 136.1,
       "nodes": [
         {
           "tag": "CITY STRIKES",
@@ -313,58 +320,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.272,
-          "voiceEnd": 4.138,
+          "dur": 4.971,
+          "voiceEnd": 4.478,
           "spoken": "Why did the February Revolution topple Tsar Nicholas in just eight days?"
         },
         {
           "stageIdx": 1,
-          "start": 4.272,
-          "dur": 13.66,
-          "voiceEnd": 13.52,
-          "spoken": "First, immediate street protests erupted in Petrograd after the Putilov steelworks locked out thirty thousand workers. On International Women's Day, bread rationing sparked marches that grew into a general strike of over two hundred thousand."
+          "start": 4.971,
+          "dur": 12.96,
+          "voiceEnd": 12.54,
+          "spoken": "First, immediate Petrograd unrest began when 30,000 workers were locked out on 22 February. On 23 February, Women's Day marches sparked a general strike exceeding 200,000 demonstrators."
         },
         {
           "stageIdx": 2,
-          "start": 17.932,
-          "dur": 13.48,
-          "voiceEnd": 13.34,
-          "spoken": "Second, the Tsar ordered troops to fire on crowds, killing roughly forty unarmed demonstrators. That night the Petrograd Garrison mutinied, starting with the Volynsky Regiment, until one hundred and seventy thousand armed soldiers joined protesters."
+          "start": 17.931,
+          "dur": 12.609,
+          "voiceEnd": 12.187,
+          "spoken": "Second, after troops were ordered to fire, killing 40 demonstrators on 26 February 1917, the Volynsky Regiment mutiny erupted, and 170,000 armed soldiers joined protesting workers."
         },
         {
           "stageIdx": 3,
-          "start": 31.412,
-          "dur": 14.6,
-          "voiceEnd": 14.36,
-          "spoken": "Third, the Tsar's absence at Mogilev prevented quick action. Twelve State Duma deputies stayed in the Tauride Palace beside the revived Petrograd Soviet, while railway workers stopped Nicholas's train so generals forced his abdication at Pskov."
+          "start": 30.54,
+          "dur": 11.91,
+          "voiceEnd": 11.11,
+          "spoken": "Third, the Tsar's absence at Mogilev blocked action. Duma deputies and the Petrograd Soviet formed rival bodies, while generals forced his abdication at Pskov on 2 March."
         },
         {
           "stageIdx": 4,
-          "start": 46.012,
-          "dur": 4.517,
-          "voiceEnd": 4.377,
-          "spoken": "Verdict: the garrison mutiny sealed the Tsar's fate — here's why."
+          "start": 42.45,
+          "dur": 5.22,
+          "voiceEnd": 4.84,
+          "spoken": "Verdict: the garrison mutiny sealed the Tsar's fate. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 50.529,
-          "dur": 4.145,
-          "voiceEnd": 4.005,
-          "spoken": "Mass strikes paralysed Petrograd within three bitterly cold winter days."
+          "start": 47.67,
+          "dur": 5.5,
+          "voiceEnd": 5.12,
+          "spoken": "On point one, mass city strikes brought Petrograd to a frozen standstill within days."
         },
         {
           "stageIdx": 6,
-          "start": 54.674,
-          "dur": 3.873,
-          "voiceEnd": 3.733,
-          "spoken": "The army mutiny turned a street protest into an unstoppable revolution."
+          "start": 53.17,
+          "dur": 6.26,
+          "voiceEnd": 5.88,
+          "spoken": "Most decisively, point two, the garrison mutiny turned street protests into an unstoppable revolution."
         },
         {
           "stageIdx": 7,
-          "start": 58.547,
-          "dur": 4.104,
-          "voiceEnd": 3.984,
-          "spoken": "Isolation at Pskov forced Nicholas to surrender the throne without a fight."
+          "start": 59.43,
+          "dur": 5.78,
+          "voiceEnd": 5.28,
+          "spoken": "On point three, isolation away from Petrograd ended three centuries of Romanov rule quickly."
+        },
+        {
+          "stageIdx": 8,
+          "start": 65.21,
+          "dur": 7.1,
+          "voiceEnd": 6.366,
+          "spoken": "Or argue: The Tsar's own absence and refusal to share power left generals no reason to defend him."
         }
       ]
     },
@@ -377,8 +391,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did the Provisional Government Fail in 1917?",
       "audioPath": "/audio/rapid_recap/russia_soviet_union/rapid_map_lesson_1_3.mp3",
-      "totalAudioDuration": 61.12,
-      "avgWpm": 156.1,
+      "totalAudioDuration": 73.81,
+      "avgWpm": 128.4,
       "nodes": [
         {
           "tag": "DUAL CONTROL",
@@ -491,58 +505,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.767,
-          "voiceEnd": 4.627,
+          "dur": 5.7,
+          "voiceEnd": 5.2,
           "spoken": "Why did Russia's Provisional Government lose control between March and September 1917?"
         },
         {
           "stageIdx": 1,
-          "start": 4.767,
-          "dur": 12.61,
-          "voiceEnd": 12.47,
-          "spoken": "First, the Provisional Government faced establishment problems from day one. Unelected ministers shared power in Dual Control with the Petrograd Soviet, and Soviet Order Number One told troops to obey orders only when the Soviet agreed."
+          "start": 5.7,
+          "dur": 12.83,
+          "voiceEnd": 12.41,
+          "spoken": "First, establishment problems weakened the Provisional Government's unelected Duma cabinet. Sharing Dual Control with the Petrograd Soviet, ministers faced Soviet Order Number One limiting army power."
         },
         {
           "stageIdx": 2,
-          "start": 17.377,
-          "dur": 13.06,
-          "voiceEnd": 12.92,
-          "spoken": "Second, weaknesses and failures alienated both soldiers and peasants. Ministers kept fighting Germany for Allied loans, told peasants to wait for land, and Kerensky's disastrous June Offensive lost four hundred thousand Russian troops."
+          "start": 18.53,
+          "dur": 11.679,
+          "voiceEnd": 11.25,
+          "spoken": "Second, weaknesses and failures alienated peasants and soldiers. Ministers kept fighting Germany, delayed land transfers, and Kerensky's failed June Offensive caused 400,000 Russian casualties."
         },
         {
           "stageIdx": 3,
-          "start": 30.437,
-          "dur": 12.98,
-          "voiceEnd": 12.74,
-          "spoken": "Third, the August 1917 Kornilov Revolt sealed the cabinet's doom. When General Kornilov marched troops on Petrograd, panicked Kerensky armed Red Guard workers with forty thousand rifles, making the Bolsheviks look heroic."
+          "start": 30.209,
+          "dur": 12.78,
+          "voiceEnd": 11.98,
+          "spoken": "Third, during the 27 August 1917 Kornilov Revolt coup, Kerensky panicked and handed 40,000 rifles to Red Guard workers, leaving the Bolsheviks hailed as revolutionary heroes."
         },
         {
           "stageIdx": 4,
-          "start": 43.417,
-          "dur": 4.941,
-          "voiceEnd": 4.801,
-          "spoken": "Verdict: Dual Control broke authority from day one — here's why."
+          "start": 42.989,
+          "dur": 5.66,
+          "voiceEnd": 5.28,
+          "spoken": "Verdict: Dual Control broke authority from day one. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 48.359,
-          "dur": 4.407,
-          "voiceEnd": 4.267,
-          "spoken": "Dual Control left ministers carrying blame while the Soviet held real obedience."
+          "start": 48.649,
+          "dur": 6.34,
+          "voiceEnd": 5.96,
+          "spoken": "Most crucially, point one, Dual Control left ministers taking blame while the Soviet held obedience."
         },
         {
           "stageIdx": 6,
-          "start": 52.766,
-          "dur": 3.873,
-          "voiceEnd": 3.733,
-          "spoken": "Staying in the war and delaying land destroyed public support completely."
+          "start": 54.989,
+          "dur": 5.46,
+          "voiceEnd": 5.08,
+          "spoken": "On point two, continuing war and delaying land destroyed public support across Russia."
         },
         {
           "stageIdx": 7,
-          "start": 56.639,
-          "dur": 4.485,
-          "voiceEnd": 4.345,
-          "spoken": "Panic during Kornilov's revolt armed the very Bolsheviks who later toppled Kerensky."
+          "start": 60.449,
+          "dur": 5.81,
+          "voiceEnd": 5.31,
+          "spoken": "On point three, arming Red Guards strengthened the very rivals who later overthrew Kerensky."
+        },
+        {
+          "stageIdx": 8,
+          "start": 66.259,
+          "dur": 7.55,
+          "voiceEnd": 6.8,
+          "spoken": "Or argue: The Kornilov Revolt was the fatal trigger, handing 40,000 rifles straight to Red Guards."
         }
       ]
     },
@@ -555,8 +576,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did the Bolsheviks Seize Power in Oct 1917?",
       "audioPath": "/audio/rapid_recap/russia_soviet_union/rapid_map_lesson_1_4.mp3",
-      "totalAudioDuration": 64.4,
-      "avgWpm": 155.6,
+      "totalAudioDuration": 72.35,
+      "avgWpm": 135.2,
       "nodes": [
         {
           "tag": "LENIN'S SLOGANS",
@@ -669,58 +690,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 3.88,
-          "voiceEnd": 3.74,
+          "dur": 4.75,
+          "voiceEnd": 4.25,
           "spoken": "Why did the Bolsheviks seize power so swiftly in October 1917?"
         },
         {
           "stageIdx": 1,
-          "start": 3.88,
-          "dur": 15.05,
-          "voiceEnd": 14.91,
-          "spoken": "First, Lenin's return in April 1917 transformed Bolshevik Party support. His April Theses promised Peace, Bread and Land plus All Power to the Soviets. Even after the failed July Days uprising, support surged before October's success."
+          "start": 4.75,
+          "dur": 13,
+          "voiceEnd": 12.58,
+          "spoken": "First, Lenin's sealed train return on 3 April 1917 boosted Bolshevik Party support. His April Theses demanded power, Peace, Bread and Land, recovering after the July Days."
         },
         {
           "stageIdx": 2,
-          "start": 18.93,
-          "dur": 13.577,
-          "voiceEnd": 13.448,
-          "spoken": "Second, the roles of Lenin and Trotsky proved decisive. Lenin drove his committee to vote ten to two for action, while Leon Trotsky used the Military Revolutionary Committee, or M R C, to seize bridges, banks, and railways overnight."
+          "start": 17.75,
+          "dur": 12.33,
+          "voiceEnd": 11.91,
+          "spoken": "Second, roles of Lenin and Trotsky won October. After Lenin's ten-to-two coup vote, Trotsky formed the Military Revolutionary Committee on 9 October, seizing key points on 24 October."
         },
         {
           "stageIdx": 3,
-          "start": 32.507,
-          "dur": 13.81,
-          "voiceEnd": 13.57,
-          "spoken": "Third, the reasons for their success also lay in weak defenders. Kerensky fled in a borrowed American car, cadets barely guarded the Winter Palace, and outraged rivals walked out of the Soviet Congress, handing Lenin victory."
+          "start": 30.08,
+          "dur": 12.06,
+          "voiceEnd": 11.26,
+          "spoken": "Third, reasons for Bolshevik success included weak defenders. Kerensky fled on 25 October, leaving a tiny palace guard, while outraged rivals walked out of the Soviet Congress."
         },
         {
           "stageIdx": 4,
-          "start": 46.317,
-          "dur": 4.88,
-          "voiceEnd": 4.74,
-          "spoken": "Verdict: Lenin and Trotsky's planning turned crisis into victory — here's why."
+          "start": 42.14,
+          "dur": 5.1,
+          "voiceEnd": 4.72,
+          "spoken": "Verdict: Lenin and Trotsky turned crisis into victory. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 51.197,
-          "dur": 4.451,
-          "voiceEnd": 4.311,
-          "spoken": "Clear promises won over exhausted soldiers and workers abandoning moderate parties."
+          "start": 47.24,
+          "dur": 5.97,
+          "voiceEnd": 5.59,
+          "spoken": "On point one, simple slogans won over exhausted soldiers and workers abandoning moderate parties."
         },
         {
           "stageIdx": 6,
-          "start": 55.648,
-          "dur": 4.485,
-          "voiceEnd": 4.345,
-          "spoken": "Lenin's willpower and Trotsky's planning executed a calm, targeted coup."
+          "start": 53.21,
+          "dur": 6.54,
+          "voiceEnd": 6.16,
+          "spoken": "Most crucially, point two, decisive leadership and careful planning executed a swift, targeted takeover."
         },
         {
           "stageIdx": 7,
-          "start": 60.133,
-          "dur": 4.263,
-          "voiceEnd": 4.132,
-          "spoken": "Collapse of defenders turned a small coup into a swift Bolshevik takeover."
+          "start": 59.75,
+          "dur": 5.58,
+          "voiceEnd": 5.08,
+          "spoken": "On point three, collapsing defences handed the Bolsheviks an almost bloodless capital takeover."
+        },
+        {
+          "stageIdx": 8,
+          "start": 65.33,
+          "dur": 7.024,
+          "voiceEnd": 6.29,
+          "spoken": "Or argue: The Provisional Government had already lost loyal troops, making October far easier to pull off."
         }
       ]
     },
@@ -733,8 +761,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "How Did Lenin Keep Power After Oct 1917?",
       "audioPath": "/audio/rapid_recap/russia_soviet_union/rapid_map_lesson_2_1.mp3",
-      "totalAudioDuration": 65.25,
-      "avgWpm": 151.7,
+      "totalAudioDuration": 69.91,
+      "avgWpm": 134.7,
       "nodes": [
         {
           "tag": "EARLY DECREES",
@@ -847,58 +875,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.75,
-          "voiceEnd": 5.61,
+          "dur": 6.68,
+          "voiceEnd": 6.18,
           "spoken": "How did Lenin secure Bolshevik power and exit the First World War after October 1917?"
         },
         {
           "stageIdx": 1,
-          "start": 5.75,
-          "dur": 13.52,
-          "voiceEnd": 13.38,
-          "spoken": "First, Lenin's new cabinet Sovnarkom issued early Bolshevik decrees of November–December 1917. The Decree on Peace asked for an armistice, the Decree on Land legalised peasant seizures, and workers gained an eight-hour day."
+          "start": 6.68,
+          "dur": 9.56,
+          "voiceEnd": 9.14,
+          "spoken": "First, early Bolshevik decrees in November-December 1917 brought the Decree on Peace, the Decree on Land, an eight-hour day, and promised social equality."
         },
         {
           "stageIdx": 2,
-          "start": 19.27,
-          "dur": 13.73,
-          "voiceEnd": 13.59,
-          "spoken": "Second, the removal of opposition moved fast. Lenin banned rival Kadet politicians and newspapers, created the Cheka secret police under Felix Dzerzhinsky, and shut down the elected Constituent Assembly after just one day in January 1918."
+          "start": 16.24,
+          "dur": 12.43,
+          "voiceEnd": 12.01,
+          "spoken": "Second, removal of opposition was ruthless. Lenin formed the Cheka in December 1917, banned Kadets and rival presses, and closed the elected Constituent Assembly in January 1918."
         },
         {
           "stageIdx": 3,
-          "start": 33,
-          "dur": 15.551,
-          "voiceEnd": 15.311,
-          "spoken": "Third, the March 1918 Treaty of Brest-Litovsk bought peace for survival. Its main terms stripped Ukraine, Finland, Poland, and eighty-nine per cent of coal, sparking different reactions as Left Socialist Revolutionaries resigned and Western Allies turned hostile."
+          "start": 28.67,
+          "dur": 12.19,
+          "voiceEnd": 11.39,
+          "spoken": "Third, the 3 March 1918 Treaty of Brest-Litovsk's main terms lost 34 per cent population, 89 per cent coal, sparking different reactions from Left SRs and Allies."
         },
         {
           "stageIdx": 4,
-          "start": 48.551,
-          "dur": 4.93,
-          "voiceEnd": 4.79,
-          "spoken": "Verdict: force and bans secured one-party rule first — here's why."
+          "start": 40.86,
+          "dur": 4.9,
+          "voiceEnd": 4.52,
+          "spoken": "Verdict: force secured one-party rule first. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 53.481,
-          "dur": 3.805,
-          "voiceEnd": 3.665,
-          "spoken": "Popular decrees delivered quick rewards that kept crowds behind Lenin."
+          "start": 45.76,
+          "dur": 5.46,
+          "voiceEnd": 5.08,
+          "spoken": "On point one, popular decrees bought vital goodwill across exhausted towns and villages."
         },
         {
           "stageIdx": 6,
-          "start": 57.287,
-          "dur": 3.753,
-          "voiceEnd": 3.614,
-          "spoken": "Closing the Assembly and founding the Cheka locked in one-party rule."
+          "start": 51.22,
+          "dur": 5.58,
+          "voiceEnd": 5.2,
+          "spoken": "Most crucially, point two, closing the Assembly and founding the Cheka secured one-party rule."
         },
         {
           "stageIdx": 7,
-          "start": 61.04,
-          "dur": 4.213,
-          "voiceEnd": 4.073,
-          "spoken": "Brest-Litovsk saved Bolshevik rule from Germany yet united bitter enemies at home."
+          "start": 56.8,
+          "dur": 5.74,
+          "voiceEnd": 5.24,
+          "spoken": "On point three, Brest-Litovsk bought peace abroad yet united bitter rivals inside Russia."
+        },
+        {
+          "stageIdx": 8,
+          "start": 62.54,
+          "dur": 7.37,
+          "voiceEnd": 6.62,
+          "spoken": "Or argue: Without Brest-Litovsk buying breathing space, German troops would have crushed Sovnarkom in 1918."
         }
       ]
     },
@@ -911,8 +946,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did the Reds Win the Russian Civil War?",
       "audioPath": "/audio/rapid_recap/russia_soviet_union/rapid_map_lesson_2_2.mp3",
-      "totalAudioDuration": 63.54,
-      "avgWpm": 156.8,
+      "totalAudioDuration": 73.68,
+      "avgWpm": 134.4,
       "nodes": [
         {
           "tag": "RED STRENGTHS",
@@ -1025,58 +1060,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.394,
-          "voiceEnd": 4.261,
+          "dur": 4.981,
+          "voiceEnd": 4.499,
           "spoken": "Why did the Red Army win the Russian Civil War against the Whites and foreign powers?"
         },
         {
           "stageIdx": 1,
-          "start": 4.394,
-          "dur": 13.43,
-          "voiceEnd": 13.29,
-          "spoken": "First, Red strengths dominated the Civil War. Holding Russia's central heartland gave Lenin factories and short rail hubs, while Leon Trotsky built a five-million-strong Red Army using fifty thousand former tsarist officers watched by commissars."
+          "start": 4.981,
+          "dur": 12.32,
+          "voiceEnd": 11.9,
+          "spoken": "First, Red strengths shaped the Civil War. Holding Moscow and Petrograd kept vital factories, while Trotsky built a five-million-strong Red Army using 50,000 former tsarist officers."
         },
         {
           "stageIdx": 2,
-          "start": 17.824,
-          "dur": 14.1,
-          "voiceEnd": 13.96,
-          "spoken": "Second, White weaknesses ruined their chances. Generals Kolchak, Denikin, and Yudenich fought separately with rival aims, looted villages, and handed seized land back to old landlords, driving peasants toward Red survival or Green rebels."
+          "start": 17.301,
+          "dur": 13.02,
+          "voiceEnd": 12.6,
+          "spoken": "Second, White weaknesses crippled their campaign. Split rival armies fought separately and restored old landlords, driving furious peasants away while independent Green rebel bands resisted both sides."
         },
         {
           "stageIdx": 3,
-          "start": 31.924,
-          "dur": 14.087,
-          "voiceEnd": 13.847,
-          "spoken": "Third, foreign intervention backfired badly. Britain, France, Japan, and the United States sent money, guns, and weary troops, but refused major battles and withdrew by 1920, letting Lenin pose as Russia's defender against foreign invaders."
+          "start": 30.321,
+          "dur": 12.62,
+          "voiceEnd": 11.82,
+          "spoken": "Third, foreign intervention backfired. Britain, America, France, and Japan sent supplies and troops, yet withdrew by 1920, helping Red propaganda paint Lenin as Russia's patriotic defender."
         },
         {
           "stageIdx": 4,
-          "start": 46.011,
-          "dur": 4.801,
-          "voiceEnd": 4.661,
-          "spoken": "Verdict: Red heartland control and Trotsky decided victory — here's why."
+          "start": 42.941,
+          "dur": 5.74,
+          "voiceEnd": 5.36,
+          "spoken": "Verdict: Red heartland control and Trotsky decided victory. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 50.813,
-          "dur": 4.417,
-          "voiceEnd": 4.277,
-          "spoken": "Central rail lines and Trotsky's discipline gave the Reds decisive military speed."
+          "start": 48.681,
+          "dur": 6.78,
+          "voiceEnd": 6.4,
+          "spoken": "Most crucially, point one, central railways and Trotsky's discipline gave the Reds decisive battlefield speed."
         },
         {
           "stageIdx": 6,
-          "start": 55.23,
-          "dur": 4.405,
-          "voiceEnd": 4.28,
-          "spoken": "Returning land to old nobles lost peasants and broke the White war effort."
+          "start": 55.461,
+          "dur": 5.82,
+          "voiceEnd": 5.44,
+          "spoken": "On point two, dividing rival fronts and backing old nobles alienated ordinary village families."
         },
         {
           "stageIdx": 7,
-          "start": 59.636,
-          "dur": 3.901,
-          "voiceEnd": 3.761,
-          "spoken": "Half-hearted Allied help strengthened Red propaganda more than White guns."
+          "start": 61.281,
+          "dur": 5.55,
+          "voiceEnd": 5.05,
+          "spoken": "On point three, patchy Allied support boosted Red propaganda more than White fighting strength."
+        },
+        {
+          "stageIdx": 8,
+          "start": 66.831,
+          "dur": 6.85,
+          "voiceEnd": 6.1,
+          "spoken": "Or argue: White disunity and returning estates to landlords drove crucial peasant support away first."
         }
       ]
     },
@@ -1089,8 +1131,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did Terror & War Communism Reshape Rule?",
       "audioPath": "/audio/rapid_recap/russia_soviet_union/rapid_map_lesson_2_3.mp3",
-      "totalAudioDuration": 69.99,
-      "avgWpm": 151.7,
+      "totalAudioDuration": 75.52,
+      "avgWpm": 131.1,
       "nodes": [
         {
           "tag": "RED TERROR",
@@ -1203,58 +1245,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.93,
-          "voiceEnd": 5.79,
+          "dur": 6.58,
+          "voiceEnd": 6.08,
           "spoken": "Why did the Red Terror, War Communism, and Kronstadt Mutiny transform Soviet government by 1922?"
         },
         {
           "stageIdx": 1,
-          "start": 5.93,
-          "dur": 15.57,
-          "voiceEnd": 15.43,
-          "spoken": "First, fear sparked the Red Terror after the execution of Tsar Nicholas II and his family at Yekaterinburg in July 1918. After Fanny Kaplan shot Lenin in August, the Cheka shot perhaps one hundred and forty thousand people by 1922."
+          "start": 6.58,
+          "dur": 11.49,
+          "voiceEnd": 11.07,
+          "spoken": "First, Red Terror began after Tsar Nicholas the Second's family execution in July 1918. After Lenin was shot in August, the Cheka killed around 140,000 people."
         },
         {
           "stageIdx": 2,
-          "start": 21.5,
-          "dur": 15,
-          "voiceEnd": 14.86,
-          "spoken": "Second, War Communism brought state control to feed Red soldiers. Factories were nationalised, private trade banned, and armed squads seized peasant grain. Bitter unpopularity cut sowing in half, and 1921 Volga drought caused famine killing five million people."
+          "start": 18.07,
+          "dur": 12.9,
+          "voiceEnd": 12.48,
+          "spoken": "Second, War Communism nationalised factories and used forced grain seizures to feed soldiers. Its fierce unpopularity slashed harvests, contributing to the 1921 famine killing five million people."
         },
         {
           "stageIdx": 3,
-          "start": 36.5,
-          "dur": 16.813,
-          "voiceEnd": 16.573,
-          "spoken": "Third, the March 1921 Kronstadt Mutiny shocked Lenin deeply. Sixteen thousand once-loyal sailors demanded Soviets without Bolsheviks. Though fifty thousand troops crushed them, Lenin banned Party factions, centred power in the Politburo, and formed the U S S R in December 1922."
+          "start": 30.97,
+          "dur": 14.11,
+          "voiceEnd": 13.31,
+          "spoken": "Third, in March 1921, 16,000 sailors led the Kronstadt mutiny against the Bolsheviks. Lenin banned factions, centred power in the Politburo, and formed the USSR in December 1922."
         },
         {
           "stageIdx": 4,
-          "start": 53.313,
-          "dur": 4.723,
-          "voiceEnd": 4.582,
-          "spoken": "Verdict: Kronstadt and centralisation locked in dictatorship — here's why."
+          "start": 45.08,
+          "dur": 5.78,
+          "voiceEnd": 5.4,
+          "spoken": "Verdict: Kronstadt and centralisation locked in dictatorship. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 58.036,
-          "dur": 3.601,
-          "voiceEnd": 3.461,
-          "spoken": "Using firing squads without trial made secret police power permanent."
+          "start": 50.86,
+          "dur": 5.87,
+          "voiceEnd": 5.49,
+          "spoken": "On point one, executions without trial made secret police terror permanent in Soviet life."
         },
         {
           "stageIdx": 6,
-          "start": 61.638,
-          "dur": 4.077,
-          "voiceEnd": 3.937,
-          "spoken": "Forced seizures kept soldiers fighting yet nearly collapsed the entire economy."
+          "start": 56.73,
+          "dur": 5.62,
+          "voiceEnd": 5.24,
+          "spoken": "On point two, forced seizures fed troops yet nearly shattered the entire rural economy."
         },
         {
           "stageIdx": 7,
-          "start": 65.715,
-          "dur": 4.271,
-          "voiceEnd": 4.131,
-          "spoken": "Crushing Kronstadt pushed Lenin to centralise all power inside the Politburo."
+          "start": 62.35,
+          "dur": 6.86,
+          "voiceEnd": 6.36,
+          "spoken": "Most crucially, point three, crushing Kronstadt pushed Lenin to centralise real power inside the Politburo."
+        },
+        {
+          "stageIdx": 8,
+          "start": 69.21,
+          "dur": 6.31,
+          "voiceEnd": 5.56,
+          "spoken": "Or argue: War Communism's famine and hunger were what pushed desperate sailors into mutiny first."
         }
       ]
     },
@@ -1267,8 +1316,8 @@
       "lensLabel": "CHANGE VS LIMITS + VERDICT",
       "hookQuestion": "How Far Did the NEP & Social Reforms Bring Change?",
       "audioPath": "/audio/rapid_recap/russia_soviet_union/rapid_map_lesson_2_4.mp3",
-      "totalAudioDuration": 71.62,
-      "avgWpm": 147.4,
+      "totalAudioDuration": 75.28,
+      "avgWpm": 134.7,
       "nodes": [
         {
           "tag": "NEP CHANGE",
@@ -1381,58 +1430,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.48,
-          "voiceEnd": 5.34,
+          "dur": 6.6,
+          "voiceEnd": 6.1,
           "spoken": "How far did the New Economic Policy and Bolshevik social reforms bring real change by 1924?"
         },
         {
           "stageIdx": 1,
-          "start": 5.48,
-          "dur": 15.49,
-          "voiceEnd": 15.35,
-          "spoken": "First, the New Economic Policy, or N E P, brought sharp change and different reactions after March 1921. Ending grain raids for a fixed tax let peasants sell surplus grain, lifting harvests to seventy-two million tonnes as private Nepmen reopened shops."
+          "start": 6.6,
+          "dur": 13.18,
+          "voiceEnd": 12.76,
+          "spoken": "First, the 1921 New Economic Policy, or NEP, drew different reactions. A fixed tax replaced grain raids, lifting harvests to 72 million tonnes as Nepmen reopened small shops."
         },
         {
           "stageIdx": 2,
-          "start": 20.97,
-          "dur": 17,
-          "voiceEnd": 16.86,
-          "spoken": "Second, social change reshaped women, education, and culture. Women gained civil marriage, easy divorce, and legal abortion in 1920, backed by Zhenotdel. Lunacharsky led Likbez literacy drives, Komsomol trained youth, and Sergei Eisenstein made bold Agitprop films."
+          "start": 19.78,
+          "dur": 12.46,
+          "voiceEnd": 12.04,
+          "spoken": "Second, social change reshaped women, education, and culture. New laws brought easy divorce and abortion, Likbez drove literacy campaigns, while Eisenstein films spread bold Agitprop messages."
         },
         {
           "stageIdx": 3,
-          "start": 37.97,
-          "dur": 16.25,
-          "voiceEnd": 16.01,
-          "spoken": "Third, clear limits held change back. Slow factory output triggered the 1923 Scissors Crisis, making goods too pricey for farmers. NEP job cuts hit women hardest, Central Asian villages fought unveiling, and Glavlit began censoring books from 1922."
+          "start": 32.24,
+          "dur": 11.94,
+          "voiceEnd": 11.14,
+          "spoken": "Third, limits held back change after the Civil War. The 1923 Scissors Crisis raised goods prices, job cuts hit women hardest, and Glavlit censored books from 1922."
         },
         {
           "stageIdx": 4,
-          "start": 54.22,
-          "dur": 4.713,
-          "voiceEnd": 4.573,
-          "spoken": "Verdict: N E P recovery was the biggest immediate shift — here's why."
+          "start": 44.18,
+          "dur": 6.14,
+          "voiceEnd": 5.76,
+          "spoken": "Verdict: New Economic Policy recovery was the biggest immediate shift. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 58.933,
-          "dur": 4.4,
-          "voiceEnd": 4.26,
-          "spoken": "Allowing small private trade revived harvests far faster than War Communism."
+          "start": 50.32,
+          "dur": 6.46,
+          "voiceEnd": 6.08,
+          "spoken": "Most decisively, point one, allowing small private trade revived harvests far faster than War Communism."
         },
         {
           "stageIdx": 6,
-          "start": 63.333,
-          "dur": 4.281,
-          "voiceEnd": 4.141,
-          "spoken": "Early Bolshevik laws pushed bold legal equality, reading drives, and cinema."
+          "start": 56.78,
+          "dur": 6.13,
+          "voiceEnd": 5.75,
+          "spoken": "On point two, early reforms pushed bold legal equality, reading drives, and modern cinema."
         },
         {
           "stageIdx": 7,
-          "start": 67.615,
-          "dur": 4.009,
-          "voiceEnd": 3.869,
-          "spoken": "Censorship and inequality showed limits behind bold Bolshevik promises."
+          "start": 62.91,
+          "dur": 5.53,
+          "voiceEnd": 5.03,
+          "spoken": "On point three, state censorship and job inequality exposed the limits behind bold promises."
+        },
+        {
+          "stageIdx": 8,
+          "start": 68.44,
+          "dur": 6.84,
+          "voiceEnd": 6.09,
+          "spoken": "Or argue: Glavlit censorship and female job cuts proved Party control and inequality never vanished."
         }
       ]
     },
@@ -1445,8 +1501,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did Stalin Defeat His Rivals by 1928?",
       "audioPath": "/audio/rapid_recap/russia_soviet_union/rapid_map_lesson_3_1.mp3",
-      "totalAudioDuration": 66.26,
-      "avgWpm": 153,
+      "totalAudioDuration": 73.72,
+      "avgWpm": 131.8,
       "nodes": [
         {
           "tag": "PARTY OFFICE",
@@ -1559,58 +1615,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.15,
-          "voiceEnd": 5.022,
+          "dur": 5.999,
+          "voiceEnd": 5.51,
           "spoken": "Why did Joseph Stalin defeat all his rivals to emerge as Soviet leader by 1928?"
         },
         {
           "stageIdx": 1,
-          "start": 5.15,
-          "dur": 14.92,
-          "voiceEnd": 14.78,
-          "spoken": "First, Stalin's job as General Secretary helped his emergence as leader of the USSR. After Lenin's 1924 death, rivals hid Lenin's Testament. Through the Lenin Enrolment, Stalin packed the Party with half a million loyal new worker members."
+          "start": 5.999,
+          "dur": 13.2,
+          "voiceEnd": 12.78,
+          "spoken": "First, Stalin's General Secretary role drove his emergence as USSR leader. After rivals hid Lenin's Testament in 1924, his 500,000 Lenin Enrolment packed meetings with loyal workers."
         },
         {
           "stageIdx": 2,
-          "start": 20.07,
-          "dur": 15.56,
-          "voiceEnd": 15.42,
-          "spoken": "Second, Stalin's rivals brought major weaknesses. Trotsky was brilliant yet looked arrogant, joined late in 1917, and missed Lenin's funeral after Stalin gave the wrong date. Kamenev and Zinoviev opposed October 1917 and underestimated quiet Stalin."
+          "start": 19.199,
+          "dur": 11.11,
+          "voiceEnd": 10.69,
+          "spoken": "Second, rival weaknesses helped Stalin win. Trotsky looked arrogant and missed Lenin's funeral, while Kamenev and Zinoviev underestimated Stalin until the Ban on Factions trapped them all."
         },
         {
           "stageIdx": 3,
-          "start": 35.63,
-          "dur": 13.81,
-          "voiceEnd": 13.57,
-          "spoken": "Third, policy shifts finished the removal of rivals for the leadership. Socialism in One Country beat Trotsky, and after the 1928 grain crisis Stalin abandoned the N E P and expelled Nikolai Bukharin as a weak Right Deviationist."
+          "start": 30.309,
+          "dur": 12.5,
+          "voiceEnd": 11.7,
+          "spoken": "Third, policy shifts finished leadership removal. Socialism in One Country backed the New Economic Policy, then Stalin turned and forced Bukharin out from 1928 to 1929."
         },
         {
           "stageIdx": 4,
-          "start": 49.44,
-          "dur": 4.557,
-          "voiceEnd": 4.417,
-          "spoken": "Verdict: General Secretary power beat every rival — here's why."
+          "start": 42.809,
+          "dur": 4.82,
+          "voiceEnd": 4.44,
+          "spoken": "Verdict: General Secretary power beat every rival. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 53.997,
-          "dur": 4.213,
-          "voiceEnd": 4.073,
-          "spoken": "Patronage gave Stalin loyal delegates who outvoted every famous rival."
+          "start": 47.629,
+          "dur": 7.1,
+          "voiceEnd": 6.72,
+          "spoken": "Most crucially, point one, patronage gave Stalin loyal delegates who outvoted every famous rival."
         },
         {
           "stageIdx": 6,
-          "start": 58.21,
-          "dur": 3.777,
-          "voiceEnd": 3.637,
-          "spoken": "Rivals handed Stalin excuses to portray them as disloyal splitters."
+          "start": 54.729,
+          "dur": 6.19,
+          "voiceEnd": 5.81,
+          "spoken": "On point two, tactical blunders let Stalin portray famous rivals as disloyal Party splitters."
         },
         {
           "stageIdx": 7,
-          "start": 61.988,
-          "dur": 4.269,
-          "voiceEnd": 4.138,
-          "spoken": "Flexible slogans let Stalin defeat the left first and the right second."
+          "start": 60.919,
+          "dur": 5.674,
+          "voiceEnd": 5.185,
+          "spoken": "On point three, flexible slogans let Stalin defeat the left first and right second."
+        },
+        {
+          "stageIdx": 8,
+          "start": 66.593,
+          "dur": 7.13,
+          "voiceEnd": 6.38,
+          "spoken": "Or argue: Rivals' arrogance and hiding Lenin's Testament handed Stalin his winning opening first."
         }
       ]
     },
@@ -1623,8 +1686,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did Stalin Launch the 1930s Great Terror?",
       "audioPath": "/audio/rapid_recap/russia_soviet_union/rapid_map_lesson_3_2.mp3",
-      "totalAudioDuration": 71.59,
-      "avgWpm": 154.2,
+      "totalAudioDuration": 77.72,
+      "avgWpm": 132.8,
       "nodes": [
         {
           "tag": "SHOW TRIALS",
@@ -1737,58 +1800,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.974,
-          "voiceEnd": 4.848,
+          "dur": 5.912,
+          "voiceEnd": 5.424,
           "spoken": "Why did Stalin unleash the Great Terror, and how did the N K V D enforce a police state?"
         },
         {
           "stageIdx": 1,
-          "start": 4.974,
-          "dur": 17.239,
-          "voiceEnd": 17.099,
-          "spoken": "First, purges grew from paranoia after Leningrad chief Sergei Kirov was murdered in December 1934. Showing the importance of public theatre, three Moscow show trials between 1936 and 1938 forced Kamenev, Zinoviev, and Bukharin to confess fake treason."
+          "start": 5.912,
+          "dur": 15.355,
+          "voiceEnd": 14.935,
+          "spoken": "First, after Kirov was shot on 1 December 1934, purges intensified. Showing their political importance, 1936 to 1938 show trials executed Old Bolsheviks like Kamenev, Zinoviev, and Bukharin."
         },
         {
           "stageIdx": 2,
-          "start": 22.213,
-          "dur": 16.4,
-          "voiceEnd": 16.26,
-          "spoken": "Second, the N K V D secret police enforced an inescapable police state. Under fanatic Nikolai Yezhov from 1936, Order 00447 set regional quotas to arrest and shoot fixed targets, while midnight Black Maria vans and three-man troikas silenced families."
+          "start": 21.266,
+          "dur": 13.22,
+          "voiceEnd": 12.8,
+          "spoken": "Second, Yezhov led the NKVD secret police from 1936. Order 00447 imposed brutal kill quotas, carried out through midnight Black Maria arrests without fair courts or defence."
         },
         {
           "stageIdx": 3,
-          "start": 38.613,
-          "dur": 15.205,
-          "voiceEnd": 14.965,
-          "spoken": "Third, Stalin devastated the armed forces and filled Gulag labour camps. Thirty-five thousand officers, including Marshal Tukhachevsky and all eight Admirals, were purged. Brutal conditions in Kolyma gold mines and Vorkuta coal pits caused twenty per cent winter death rates."
+          "start": 34.486,
+          "dur": 13.468,
+          "voiceEnd": 12.656,
+          "spoken": "Third, Stalin hit the armed forces, purging 35,000 officers and killing three of five Marshals. Brutal conditions inside Gulag labour camps like Kolyma cost countless prisoners' lives."
         },
         {
           "stageIdx": 4,
-          "start": 53.818,
-          "dur": 5.39,
-          "voiceEnd": 5.25,
-          "spoken": "Verdict: Yezhov's N K V D turned fear into total control — here's why."
+          "start": 47.954,
+          "dur": 5.66,
+          "voiceEnd": 5.28,
+          "spoken": "Verdict: Yezhov's secret police turned fear into total control. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 59.208,
-          "dur": 4.281,
-          "voiceEnd": 4.141,
-          "spoken": "Public show trials destroyed famous Old Bolsheviks and terrified every official."
+          "start": 53.614,
+          "dur": 5.94,
+          "voiceEnd": 5.56,
+          "spoken": "On point one, staged show trials destroyed Old Bolsheviks and terrified senior Party officials."
         },
         {
           "stageIdx": 6,
-          "start": 63.489,
-          "dur": 4.035,
-          "voiceEnd": 3.91,
-          "spoken": "Arrest quotas made every citizen afraid of a sudden knock at midnight."
+          "start": 59.554,
+          "dur": 5.58,
+          "voiceEnd": 5.2,
+          "spoken": "Most crucially, point two, mass arrest quotas made every citizen dread a midnight knock."
         },
         {
           "stageIdx": 7,
-          "start": 67.525,
-          "dur": 4.067,
-          "voiceEnd": 3.927,
-          "spoken": "Purging officers crippled Soviet command just years before Nazi invasion."
+          "start": 65.134,
+          "dur": 6.07,
+          "voiceEnd": 5.57,
+          "spoken": "On point three, purging army officers crippled Soviet command just before Hitler invaded Russia."
+        },
+        {
+          "stageIdx": 8,
+          "start": 71.204,
+          "dur": 6.52,
+          "voiceEnd": 5.77,
+          "spoken": "Or argue: Show trials removed the top Bolshevik rivals first, clearing the way for mass terror."
         }
       ]
     },
@@ -1801,8 +1871,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "How Did Propaganda & the 1936 Charter Build Control?",
       "audioPath": "/audio/rapid_recap/russia_soviet_union/rapid_map_lesson_3_3.mp3",
-      "totalAudioDuration": 74.75,
-      "avgWpm": 145.3,
+      "totalAudioDuration": 77.52,
+      "avgWpm": 126.2,
       "nodes": [
         {
           "tag": "MEDIA & FAITH",
@@ -1915,58 +1985,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 6.89,
-          "voiceEnd": 6.75,
+          "dur": 6.99,
+          "voiceEnd": 6.49,
           "spoken": "How did propaganda, socialist realism, attacks on religion, and the 1936 Constitution control Soviet life?"
         },
         {
           "stageIdx": 1,
-          "start": 6.89,
-          "dur": 16.16,
-          "voiceEnd": 16.02,
-          "spoken": "First, strict media censorship paired with attacks on religion. Pravda, Izvestia, and Glavlit hid famines and train crashes while wired loudspeakers boomed boasts. Only five hundred of fifty thousand Orthodox churches remained open by 1939, though half of adults stayed believers."
+          "start": 6.99,
+          "dur": 12.02,
+          "voiceEnd": 11.6,
+          "spoken": "First, strict media censorship via Pravda and Glavlit paired with attacks on religion. Only 500 out of 50,000 churches stayed open, while 80,000 priests were jailed or shot."
         },
         {
           "stageIdx": 2,
-          "start": 23.05,
-          "dur": 17.467,
-          "voiceEnd": 17.327,
-          "spoken": "Second, official culture ended bold 1920s experiments in April 1932. Creators joined state unions enforcing socialist realism, painting happy steelworkers and heroic dams like Vera Mukhina's Paris statue, while critics like poet Osip Mandelstam died en route to Gulags."
+          "start": 19.01,
+          "dur": 13.086,
+          "voiceEnd": 12.656,
+          "spoken": "Second, official culture from 1932 enforced socialist realism, celebrating steelworkers in statues like Worker and Kolkhoz Woman. Meanwhile, critics like poet Osip Mandelstam perished heading to Gulags."
         },
         {
           "stageIdx": 3,
-          "start": 40.517,
-          "dur": 16.076,
-          "voiceEnd": 15.836,
-          "spoken": "Third, the December 1936 New Constitution staged paper democracy right as show trials began. Bukharin's committees promised secret ballots, healthcare, and free speech for a Supreme Soviet, yet Article 126 kept the Communist Party supreme with one candidate per seat."
+          "start": 32.096,
+          "dur": 13.457,
+          "voiceEnd": 12.656,
+          "spoken": "Third, during the show trials, Bukharin helped draft the 1936 Constitution. It promised secret ballots, creating a Supreme Soviet, yet Article 126 enforced strict one-party Communist rule."
         },
         {
           "stageIdx": 4,
-          "start": 56.594,
-          "dur": 4.499,
-          "voiceEnd": 4.359,
-          "spoken": "Verdict: censorship and media control mattered most — here's why."
+          "start": 45.553,
+          "dur": 5.26,
+          "voiceEnd": 4.88,
+          "spoken": "Verdict: censorship and media controlled every view. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 61.093,
-          "dur": 4.485,
-          "voiceEnd": 4.345,
-          "spoken": "Shutting free media and churches left Moscow's story as the only voice heard."
+          "start": 50.813,
+          "dur": 5.98,
+          "voiceEnd": 5.6,
+          "spoken": "Most crucially, point one, silencing free media and churches left only Moscow's version heard."
         },
         {
           "stageIdx": 6,
-          "start": 65.578,
-          "dur": 4.55,
-          "voiceEnd": 4.41,
-          "spoken": "Socialist realism taught citizens to admire heroic dreams instead of gritty truth."
+          "start": 56.793,
+          "dur": 5.66,
+          "voiceEnd": 5.28,
+          "spoken": "On point two, radiant heroic art hid everyday hardship behind cheerful official images."
         },
         {
           "stageIdx": 7,
-          "start": 70.128,
-          "dur": 4.621,
-          "voiceEnd": 4.481,
-          "spoken": "Paper freedoms impressed foreign admirers without giving Soviet voters real choice."
+          "start": 62.453,
+          "dur": 6.18,
+          "voiceEnd": 5.68,
+          "spoken": "On point three, paper freedoms impressed outsiders without granting Soviet voters genuine choice."
+        },
+        {
+          "stageIdx": 8,
+          "start": 68.633,
+          "dur": 8.891,
+          "voiceEnd": 8.14,
+          "spoken": "Or argue: The 1936 Constitution helped fool Western observers while Article 126 protected one-party rule."
         }
       ]
     },
@@ -1979,8 +2056,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "How Was the Cult of Stalin Built by 1941?",
       "audioPath": "/audio/rapid_recap/russia_soviet_union/rapid_map_lesson_3_4.mp3",
-      "totalAudioDuration": 69,
-      "avgWpm": 161.7,
+      "totalAudioDuration": 74.24,
+      "avgWpm": 131.7,
       "nodes": [
         {
           "tag": "CULT OF STALIN",
@@ -2093,58 +2170,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.32,
-          "voiceEnd": 5.18,
+          "dur": 6.119,
+          "voiceEnd": 5.628,
           "spoken": "How was the Cult of Stalin achieved through propaganda, education, youth clubs, and rewriting history?"
         },
         {
           "stageIdx": 1,
-          "start": 5.32,
-          "dur": 14.4,
-          "voiceEnd": 14.26,
-          "spoken": "First, the meaning of the Cult of Stalin lay in turning one dictator into a unifying father figure. The reasons for its introduction centred on loyalty: Stalingrad bore his name, photos were airbrushed, and the 1938 Short Course sold forty million copies."
+          "start": 6.119,
+          "dur": 11.25,
+          "voiceEnd": 10.83,
+          "spoken": "First, the Cult's meaning and reasons for introduction sought unity. Named Great Leader, Stalin backed Stalingrad, airbrushing, and 40 million 1938 Short Course copies."
         },
         {
           "stageIdx": 2,
-          "start": 19.72,
-          "dur": 16.96,
-          "voiceEnd": 16.82,
-          "spoken": "Second, strict schools and youth groups shaped loyal minds. Exams, uniforms, and homework lifted adult literacy above eighty-seven per cent by 1939, while Young Pioneers and over ten million Komsomol youths worshipped martyr Pavlik Morozov for reporting his own father."
+          "start": 17.369,
+          "dur": 12.69,
+          "voiceEnd": 12.27,
+          "spoken": "Second, strict schools lifted literacy to 87 per cent by 1939. Over 10 million joined Komsomol by 1940, where the Pavlik Morozov legend praised reporting disloyal parents."
         },
         {
           "stageIdx": 3,
-          "start": 36.68,
-          "dur": 15.21,
-          "voiceEnd": 14.97,
-          "spoken": "Third, survival mixed silence with genuine pride. Political jokes risked ten years in a Gulag under Article 58, so families lowered voices in kitchens. Yet newly promoted workers admired dams and literacy, while secret diaries reveal private doubts stayed alive."
+          "start": 30.059,
+          "dur": 11.95,
+          "voiceEnd": 11.15,
+          "spoken": "Third, Article 58 jailed critics for ten years in Gulags, silencing kitchen complaints. Yet promoted loyal workers gained pride, even while secret diaries showed mixed views remained."
         },
         {
           "stageIdx": 4,
-          "start": 51.89,
-          "dur": 4.82,
-          "voiceEnd": 4.68,
-          "spoken": "Verdict: the Cult of Stalin and rewritten history built lasting unity — here's why."
+          "start": 42.009,
+          "dur": 5.91,
+          "voiceEnd": 5.53,
+          "spoken": "Verdict: the Cult and rewritten past unified support. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 56.71,
-          "dur": 4.145,
-          "voiceEnd": 4.005,
-          "spoken": "Rewriting books and photos taught young Soviets Stalin was always Lenin's partner."
+          "start": 47.919,
+          "dur": 6.3,
+          "voiceEnd": 5.92,
+          "spoken": "Most crucially, point one, rewriting history taught young Soviets Stalin was always Lenin's partner."
         },
         {
           "stageIdx": 6,
-          "start": 60.855,
-          "dur": 3.873,
-          "voiceEnd": 3.733,
-          "spoken": "Youth clubs blended fun sports camps with fierce political loyalty training."
+          "start": 54.219,
+          "dur": 5.69,
+          "voiceEnd": 5.31,
+          "spoken": "On point two, youth clubs blended fun sports camps with fierce political loyalty training."
         },
         {
           "stageIdx": 7,
-          "start": 64.729,
-          "dur": 4.268,
-          "voiceEnd": 4.138,
-          "spoken": "Fear kept critics silent while new jobs made loyal supporters defend Stalin."
+          "start": 59.909,
+          "dur": 6.86,
+          "voiceEnd": 6.36,
+          "spoken": "On point three, state fear muted criticism while upward mobility created sincere Stalin supporters."
+        },
+        {
+          "stageIdx": 8,
+          "start": 66.769,
+          "dur": 7.47,
+          "voiceEnd": 6.72,
+          "spoken": "Or argue: Without NKVD Article 58 terror, private doubts inside diaries would have been voiced openly."
         }
       ]
     },
@@ -2157,8 +2241,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Was Collectivisation So Costly by 1933?",
       "audioPath": "/audio/rapid_recap/russia_soviet_union/rapid_map_lesson_4_1.mp3",
-      "totalAudioDuration": 69.83,
-      "avgWpm": 151.2,
+      "totalAudioDuration": 77.31,
+      "avgWpm": 125,
       "nodes": [
         {
           "tag": "KOLKHOZES",
@@ -2271,58 +2355,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.81,
-          "voiceEnd": 5.67,
+          "dur": 6.71,
+          "voiceEnd": 6.21,
           "spoken": "Why did Stalin's collectivisation drive cause such widespread devastation and famine by 1933?"
         },
         {
           "stageIdx": 1,
-          "start": 5.81,
-          "dur": 14.392,
-          "voiceEnd": 14.252,
-          "spoken": "First, Stalin ended the N E P to change agriculture, feed city workers, and buy machines with exported grain. The organisation of collectives forced villagers into kolkhozes promising mechanisation through two thousand five hundred Machine Tractor Stations."
+          "start": 6.71,
+          "dur": 14.436,
+          "voiceEnd": 14.009,
+          "spoken": "First, 1928's New Economic Policy, or NEP, grain crisis drove agriculture organisation. Collectives held 90 per cent of farmland by 1937, using mechanisation via 2,500 Machine Tractor Stations."
         },
         {
           "stageIdx": 2,
-          "start": 20.202,
-          "dur": 14.901,
-          "voiceEnd": 14.761,
-          "spoken": "Second, Stalin launched a ruthless attack on the kulaks in December 1929, ordering them liquidated as a class. Anyone owning two cows or a tin roof risked arrest. Around one point eight million people were deported to Siberia, wrecking skilled farming."
+          "start": 21.146,
+          "dur": 11.95,
+          "voiceEnd": 11.53,
+          "spoken": "Second, Stalin's attack ordered kulaks liquidated as a class. OGPU secret police deported 1.8 million by train, leaving Soviet villages without their best farm skills."
         },
         {
           "stageIdx": 3,
-          "start": 35.104,
-          "dur": 16.442,
-          "voiceEnd": 16.202,
-          "spoken": "Third, widespread opposition collided with quotas. Peasants butchered half their cattle, leaving few successes beyond higher state seizures. During 1932 and 1933, impossible quotas caused the deadly Famine in Ukraine, killing up to seven million overall."
+          "start": 33.096,
+          "dur": 11.86,
+          "voiceEnd": 11.06,
+          "spoken": "Third, widespread opposition halved horses and cattle, leaving few successes. The 1932 to 1933 Ukraine famine killed up to seven million, four million Ukrainians."
         },
         {
           "stageIdx": 4,
-          "start": 51.546,
-          "dur": 5.17,
-          "voiceEnd": 5.03,
-          "spoken": "Verdict: forced quotas and the Ukraine famine caused the worst cost — here's why."
+          "start": 44.956,
+          "dur": 5.8,
+          "voiceEnd": 5.42,
+          "spoken": "Verdict: quotas and famine created the worst human cost. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 56.716,
-          "dur": 3.82,
-          "voiceEnd": 3.688,
-          "spoken": "Forced collectives put state grain quotas ahead of the families farming them."
+          "start": 50.756,
+          "dur": 6.38,
+          "voiceEnd": 6,
+          "spoken": "On point one, forced collectives placed Moscow grain quotas ahead of village families' needs."
         },
         {
           "stageIdx": 6,
-          "start": 60.536,
-          "dur": 4.73,
-          "voiceEnd": 4.59,
-          "spoken": "Deporting hard-working farmers stripped villages of the skills needed to grow food."
+          "start": 57.136,
+          "dur": 6.22,
+          "voiceEnd": 5.84,
+          "spoken": "On point two, deporting experienced farmers weakened villages right when collectives needed reliable harvests."
         },
         {
           "stageIdx": 7,
-          "start": 65.266,
-          "dur": 4.56,
-          "voiceEnd": 4.42,
-          "spoken": "Unbending quotas and cordoned borders turned falling harvests into mass starvation."
+          "start": 63.356,
+          "dur": 6.18,
+          "voiceEnd": 5.68,
+          "spoken": "Most crucially, point three, rigid state quotas and sealed borders turned falling yields into famine."
+        },
+        {
+          "stageIdx": 8,
+          "start": 69.536,
+          "dur": 7.77,
+          "voiceEnd": 7.02,
+          "spoken": "Or argue: Deporting 1.8 million skilled kulaks had already wrecked farming before 1932 drought struck."
         }
       ]
     },
@@ -2335,8 +2426,8 @@
       "lensLabel": "CHANGE VS LIMITS + VERDICT",
       "hookQuestion": "How Far Did the Five-Year Plans Succeed by 1941?",
       "audioPath": "/audio/rapid_recap/russia_soviet_union/rapid_map_lesson_4_2.mp3",
-      "totalAudioDuration": 72.49,
-      "avgWpm": 149.8,
+      "totalAudioDuration": 78.03,
+      "avgWpm": 127.6,
       "nodes": [
         {
           "tag": "OUTPUT CHANGE",
@@ -2449,58 +2540,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 6.29,
-          "voiceEnd": 6.15,
+          "dur": 6.99,
+          "voiceEnd": 6.49,
           "spoken": "How far did Gosplan, the Five-Year Plans, and Stakhanovites transform Soviet industry by 1941?"
         },
         {
           "stageIdx": 1,
-          "start": 6.29,
-          "dur": 16.42,
-          "voiceEnd": 16.28,
-          "spoken": "First, Stalin's motives for rapid industrialisation blended war fears with the failings of the NEP. Gosplan's three Five-Year Plans delivered major successes: coal hit one hundred and sixty-six million tonnes, steel hit eighteen million, and Magnitogorsk rose east of the Urals."
+          "start": 6.99,
+          "dur": 14.157,
+          "voiceEnd": 13.729,
+          "spoken": "First, New Economic Policy, or NEP, failings drove rapid industrialisation motives. Five-Year Plans quadrupled coal to 166 million tonnes, lifted steel to 18 million, adding Magnitogorsk and dams."
         },
         {
           "stageIdx": 2,
-          "start": 22.71,
-          "dur": 15.48,
-          "voiceEnd": 15.34,
-          "spoken": "Second, the 1935 Stakhanovite Movement changed shopfloor pressure. Donbas miner Alexei Stakhanov allegedly cut one hundred and two tonnes of coal in six hours. Record-breakers won medals and flats, yet Gosplan raised normal daily quotas up to thirty per cent."
+          "start": 21.147,
+          "dur": 12.23,
+          "voiceEnd": 11.81,
+          "spoken": "Second, Stalin's Stakhanovite Movement boosted coal successes. Stakhanov cut 102 tonnes for medals and Moscow flats, while Gosplan raised normal worker targets up to 30 per cent."
         },
         {
           "stageIdx": 3,
-          "start": 38.19,
-          "dur": 15.952,
-          "voiceEnd": 15.712,
-          "spoken": "Third, serious failures hid behind raw tonnage totals. Measuring weight encouraged brittle tractors and fake books, while shoes and soap stayed scarce. Megaprojects relied on Gulag prisoners: twenty-five thousand died digging the shallow Belomor Canal by hand in twenty months."
+          "start": 33.377,
+          "dur": 13.23,
+          "voiceEnd": 12.43,
+          "spoken": "Third, serious failures shadowed tonnage totals. Quotas bred poor goods and fake books, everyday clothes and soap stayed scarce, and 25,000 forced labourers died digging the Belomor Canal."
         },
         {
           "stageIdx": 4,
-          "start": 54.142,
-          "dur": 4.06,
-          "voiceEnd": 3.92,
-          "spoken": "Verdict: heavy output growth was the biggest shift — here's why."
+          "start": 46.607,
+          "dur": 5.33,
+          "voiceEnd": 4.95,
+          "spoken": "Verdict: heavy output was the biggest industrial shift. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 58.202,
-          "dur": 5.21,
-          "voiceEnd": 5.07,
-          "spoken": "Heavy industry grew enormously and armed the USSR ahead of the 1941 invasion."
+          "start": 51.937,
+          "dur": 6.942,
+          "voiceEnd": 6.563,
+          "spoken": "Most decisively, point one, massive heavy industry output armed the Soviet Union before 1941."
         },
         {
           "stageIdx": 6,
-          "start": 63.412,
-          "dur": 4.689,
-          "voiceEnd": 4.549,
-          "spoken": "Staged record shifts raised baseline targets across exhausted Soviet factories."
+          "start": 58.878,
+          "dur": 5.78,
+          "voiceEnd": 5.4,
+          "spoken": "On point two, staged record shifts piled exhausting targets onto ordinary factory workers."
         },
         {
           "stageIdx": 7,
-          "start": 68.102,
-          "dur": 4.39,
-          "voiceEnd": 4.25,
-          "spoken": "Weight quotas and forced labour wasted lives and left everyday goods scarce."
+          "start": 64.658,
+          "dur": 5.82,
+          "voiceEnd": 5.32,
+          "spoken": "On point three, chasing raw tonnage wasted resources and exacted a devastating human toll."
+        },
+        {
+          "stageIdx": 8,
+          "start": 70.478,
+          "dur": 7.55,
+          "voiceEnd": 6.8,
+          "spoken": "Or argue: Brittle quality, fake books, and 25,000 Belomor deaths exposed the steep price of rushing."
         }
       ]
     },
@@ -2513,8 +2611,8 @@
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "Did Soviet Living Standards Improve, 1928–41?",
       "audioPath": "/audio/rapid_recap/russia_soviet_union/rapid_map_lesson_4_3.mp3",
-      "totalAudioDuration": 75.54,
-      "avgWpm": 141.4,
+      "totalAudioDuration": 75.84,
+      "avgWpm": 129,
       "nodes": [
         {
           "tag": "URBAN CHANGE",
@@ -2627,58 +2725,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 6.23,
-          "voiceEnd": 6.09,
+          "dur": 7.27,
+          "voiceEnd": 6.77,
           "spoken": "Did living and working conditions really improve for different Soviet social groups between 1928 and 1941?"
         },
         {
           "stageIdx": 1,
-          "start": 6.23,
-          "dur": 17.43,
-          "voiceEnd": 17.29,
-          "spoken": "First, cities saw genuine welfare gains. Full employment wiped out 1920s dole queues, Soviet doctors tripled, and hospital beds doubled between 1928 and 1940. Opened in May 1935, the marble Moscow Metro offered tired workers grand Palaces for the People."
+          "start": 7.27,
+          "dur": 13.15,
+          "voiceEnd": 12.73,
+          "spoken": "First, full employment accompanied urban welfare gains. Soviet doctors tripled and hospital beds doubled from 1928 to 1940, while the Moscow Metro opened in May 1935."
         },
         {
           "stageIdx": 2,
-          "start": 23.66,
-          "dur": 17.544,
-          "voiceEnd": 17.404,
-          "spoken": "Second, everyday hardship stayed the main continuity in towns. Twenty million peasants poured into cramped kommunalki flats or wooden tents, with rationing lasting until 1935. Internal passports, labour books, and June 1940 prison terms for arriving twenty minutes late tightened control."
+          "start": 20.42,
+          "dur": 12.897,
+          "voiceEnd": 12.477,
+          "spoken": "Second, hardship persisted in towns. Families packed cramped kommunalki flats, 1932 internal passports tracked movement, and 1940 factory laws jailed workers arriving twenty minutes late."
         },
         {
           "stageIdx": 3,
-          "start": 41.205,
-          "dur": 16.717,
-          "voiceEnd": 16.468,
-          "spoken": "Third, stark inequality divided social groups. Collective farmers were denied 1932 internal passports, trapping them without fixed wages, paved roads, or electricity. Meanwhile, nomenklatura officials enjoyed chauffeur-driven cars, country dachas, Kremlin clinics, and curtained closed stores."
+          "start": 33.317,
+          "dur": 13.46,
+          "voiceEnd": 12.656,
+          "spoken": "Third, stark inequality divided social groups. Collective farmers lacked passports and received leftover grain pay only, while top Party elites enjoyed dachas, closed stores, and Kremlin clinics."
         },
         {
           "stageIdx": 4,
-          "start": 57.922,
-          "dur": 4.499,
-          "voiceEnd": 4.359,
-          "spoken": "Verdict: everyday hardship was the main continuity — here's why."
+          "start": 46.777,
+          "dur": 4.18,
+          "voiceEnd": 3.8,
+          "spoken": "Verdict: hardship was the main continuity. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 62.421,
-          "dur": 4.893,
-          "voiceEnd": 4.753,
-          "spoken": "New clinics, jobs, and the Metro gave urban families real everyday benefits."
+          "start": 50.957,
+          "dur": 5.73,
+          "voiceEnd": 5.35,
+          "spoken": "On point one, new clinics, steady jobs, and grand stations offered real urban gains."
         },
         {
           "stageIdx": 6,
-          "start": 67.314,
-          "dur": 3.873,
-          "voiceEnd": 3.733,
-          "spoken": "Severe housing shortages and tough factory laws kept daily life harsh."
+          "start": 56.687,
+          "dur": 6.35,
+          "voiceEnd": 5.97,
+          "spoken": "Most crucially, point two, severe overcrowding and harsh factory laws dominated daily city life."
         },
         {
           "stageIdx": 7,
-          "start": 71.187,
-          "dur": 4.351,
-          "voiceEnd": 4.211,
-          "spoken": "Farmers stayed trapped in poverty while top Party bosses enjoyed hidden luxury."
+          "start": 63.037,
+          "dur": 5.77,
+          "voiceEnd": 5.27,
+          "spoken": "On point three, farmers stayed trapped in poverty while Party officials enjoyed hidden privileges."
+        },
+        {
+          "stageIdx": 8,
+          "start": 68.807,
+          "dur": 7.03,
+          "voiceEnd": 6.28,
+          "spoken": "Or argue: Urban doctors tripling and the Moscow Metro show living standards did shift upward for some."
         }
       ]
     },
@@ -2691,8 +2796,8 @@
       "lensLabel": "CHANGE VS LIMITS + VERDICT",
       "hookQuestion": "How Far Did Women & Minorities Progress by 1941?",
       "audioPath": "/audio/rapid_recap/russia_soviet_union/rapid_map_lesson_4_4.mp3",
-      "totalAudioDuration": 71.85,
-      "avgWpm": 155.3,
+      "totalAudioDuration": 77.18,
+      "avgWpm": 131.4,
       "nodes": [
         {
           "tag": "WORK CHANGE",
@@ -2805,58 +2910,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.48,
-          "voiceEnd": 5.34,
+          "dur": 6.84,
+          "voiceEnd": 6.34,
           "spoken": "How far did women's lives and ethnic minority rights genuinely progress under Stalin by 1941?"
         },
         {
           "stageIdx": 1,
-          "start": 5.48,
-          "dur": 13.86,
-          "voiceEnd": 13.72,
-          "spoken": "First, women's employment shifted dramatically during Five-Year Plans. Female workers jumped from under three million to over thirteen million by 1940, filling forty-three per cent of industry and seventy-nine per cent of doctors, led by heroines like Pasha Angelina."
+          "start": 6.84,
+          "dur": 12.52,
+          "voiceEnd": 12.1,
+          "spoken": "First, women's employment surged during the Five-Year Plans. Over 13 million worked by 1940, filling 43 per cent of industry jobs and 79 per cent of Soviet doctors."
         },
         {
           "stageIdx": 2,
-          "start": 19.34,
-          "dur": 15.447,
-          "voiceEnd": 15.307,
-          "spoken": "Second, the Great Retreat capped the political position of women. Stalin shut Zhenotdel in 1930, and his 1936 Family Code banned abortion while hiking divorce fees to three hundred roubles. Women carried a double burden beneath a male-only Politburo."
+          "start": 19.36,
+          "dur": 11.49,
+          "voiceEnd": 11.07,
+          "spoken": "Second, Stalin limited the political position of women. He closed Zhenotdel in 1930, banned abortion under the 1936 Family Code, and kept a male-only Politburo in charge."
         },
         {
           "stageIdx": 3,
-          "start": 34.787,
-          "dur": 18.74,
-          "voiceEnd": 18.5,
-          "spoken": "Third, persecution of ethnic minorities crushed Lenin's earlier tolerance. Moscow closed Yiddish schools, made Russian compulsory in 1938, deported one hundred and seventy-two thousand Soviet Koreans in 1937, shot over one hundred and ten thousand Poles, and moved four hundred thousand Baltic and Polish families east."
+          "start": 30.85,
+          "dur": 15.35,
+          "voiceEnd": 14.542,
+          "spoken": "Third, persecution of ethnic minorities intensified sharply. Moscow made Russian compulsory in 1938, deported 172,000 Soviet Koreans, and shot over 110,000 Poles during sweeping borderland terror campaigns."
         },
         {
           "stageIdx": 4,
-          "start": 53.527,
-          "dur": 5.64,
-          "voiceEnd": 5.5,
-          "spoken": "Verdict: expanding work shifted life fastest, even as rights fell back — here's why."
+          "start": 46.2,
+          "dur": 4.81,
+          "voiceEnd": 4.43,
+          "spoken": "Verdict: work expanded faster than rights. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 59.167,
-          "dur": 3.923,
-          "voiceEnd": 3.793,
-          "spoken": "Industrial growth pulled millions of Soviet women into paid skilled work."
+          "start": 51.01,
+          "dur": 5.9,
+          "voiceEnd": 5.52,
+          "spoken": "Most crucially, point one, industrial growth pulled millions of Soviet women into skilled paid work."
         },
         {
           "stageIdx": 6,
-          "start": 63.09,
-          "dur": 4.067,
-          "voiceEnd": 3.927,
-          "spoken": "Traditional family laws and male-only leadership capped women's real equality."
+          "start": 56.91,
+          "dur": 5.557,
+          "voiceEnd": 5.185,
+          "spoken": "On point two, traditional family laws and male leadership capped genuine equality for women."
         },
         {
           "stageIdx": 7,
-          "start": 67.157,
-          "dur": 4.689,
-          "voiceEnd": 4.549,
-          "spoken": "National suspicion turned minority identity itself into grounds for exile or death."
+          "start": 62.467,
+          "dur": 6.18,
+          "voiceEnd": 5.68,
+          "spoken": "On point three, national suspicion turned minority heritage itself into grounds for exile or death."
+        },
+        {
+          "stageIdx": 8,
+          "start": 68.647,
+          "dur": 8.53,
+          "voiceEnd": 7.78,
+          "spoken": "Or argue: The 1936 Family Code and mass ethnic deportations hit real freedom far harder than job gains."
         }
       ]
     }

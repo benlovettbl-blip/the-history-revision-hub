@@ -41,6 +41,13 @@ const RAPID_RECAP_AUDIO_VERSIONS = {
   american_west: 'bfv2',
   henry_viii_ministers: 'bfv2',
   usa: 'bfv2',
+  richard_and_john: 'bfv2',
+  spain_new_world: 'bfv2',
+  british_america: 'bfv2',
+  maos_china: 'bfv2',
+  russia_soviet_union: 'bfv2',
+  migrants_britain: 'bfv2',
+  warfare_british_society: 'bfv2',
 };
 
 export function resolveAudioUrl(path) {

@@ -28,9 +28,9 @@
             "878 Danelaw boundary"
           ],
           "color": "#38BDF8",
-          "spoken": "First, steep mountains and sandy soils pushed Scandinavian Vikings across the North Sea for mild farmland and silver. After the 793 Lindisfarne raid, the 865 Great Heathen Army stayed, creating the Danelaw boundary in 878. These varied patterns of settlement reshaped northern shires.",
+          "spoken": "First, after the 793 Lindisfarne raid, the 865 Great Heathen Army stayed across northern towns. Creating the 878 Danelaw boundary set lasting patterns of settlement.",
           "judgementLine": "Broad peasant settlement fused town and farm",
-          "judgementSpoken": "Danish farmers settled northern shires, clearing ploughland and expanding towns inside the Five Boroughs.",
+          "judgementSpoken": "On point one, Danish farming settled northern shires deeply, yet blended steadily beside Anglo-Saxon villagers.",
           "boost": [
             "1,500 '-by' place names",
             "Five Boroughs trade hubs",
@@ -63,9 +63,9 @@
             "1066 Hastings victory"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, when childless Edward the Confessor died in January 1066, England stood inside Catholic Christendom. Duke William won Pope Alexander II's banner, recruiting 7,000 Normans, Bretons, and Flemings to win Hastings.",
+          "spoken": "Second, Edward died in January 1066 inside England as a part of Christendom. Pope Alexander's banner recruited fighters, bringing William victory at Hastings in 1066.",
           "judgementLine": "Replaced native kingship with French rule",
-          "judgementSpoken": "Papal backing and promised English estates turned a succession dispute into a total aristocratic takeover.",
+          "judgementSpoken": "On point two, papal backing turned a disputed throne into cross-Channel invasion, opening French rule.",
           "boost": [
             "7,000 invasion troops",
             "Pope Alexander II banner",
@@ -98,9 +98,9 @@
             "500 Norman castles built"
           ],
           "color": "#FB7185",
-          "spoken": "Third, fewer than 20,000 Normans dominated two million English people. Crushing rebellions, William seized over 4,000 estates, built 500 castles, and recorded barely five per cent native landownership in 1086 Domesday Book.",
+          "spoken": "Third, William seized 4,000 estates, built 500 Norman castles, and cut native landownership. The 1086 Domesday Book recorded barely 5 per cent left.",
           "judgementLine": "Tiny elite seized almost all English land",
-          "judgementSpoken": "French boroughs and stone castles locked native peasants beneath a new French-speaking aristocracy.",
+          "judgementSpoken": "Most crucially, point three, stone castles and seized estates replaced native lords faster than Viking farming.",
           "boost": [
             "190 tenants-in-chief",
             "French boroughs in towns",
@@ -130,7 +130,7 @@
         "winningNodeIndex": 2,
         "headline": "Norman Land Seizure Transformed Rule Fastest",
         "sub": "Vikings blended in — Normans replaced the elite",
-        "introSpoken": "Verdict: Norman feudal landownership transformed England fastest because a tiny elite took nearly every estate.",
+        "introSpoken": "Verdict: Norman land seizure transformed rule fastest. Let's weigh all three.",
         "counter": "Scandinavian settlement shaped everyday life just as deeply across northern shires through farming, towns, and shared language."
       }
     },
@@ -152,9 +152,9 @@
             "5,000 Jews by 1200"
           ],
           "color": "#38BDF8",
-          "spoken": "First, the need for royal finance drove William I to invite French-speaking Jews from Rouen around 1070. Catholic Church rules banned Christians from charging interest, called usury, leaving 5,000 Jewish lenders funding castles and abbeys.",
+          "spoken": "First, royal finance drove William, who invited Rouen Jews in 1070. The Church banned usury, leaving 5,000 Jews by 1200 funding royal castles and abbeys.",
           "judgementLine": "Financed royal stone keeps and abbey building",
-          "judgementSpoken": "Direct royal control let kings borrow swiftly yet left Jewish families open to heavy taxes.",
+          "judgementSpoken": "Most crucially, point one, constant royal cash needs gave Jewish families direct protection until kings switched lenders.",
           "boost": [
             "Aaron of Lincoln loans",
             "Licoricia of Winchester",
@@ -187,9 +187,9 @@
             "1337 cloth tax breaks"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, England's booming wool industry exported raw fleeces to Bruges and Ghent. To keep cloth profits home, Edward III gave Flemish weaver John Kempe royal protection in 1331 and offered craftsmen tax breaks in 1337.",
+          "spoken": "Second, raw wool sent to Ghent made Flanders rich. So Edward III granted Flemish weaver John Kempe a 1331 charter and 1337 cloth tax breaks.",
           "judgementLine": "Turned England into a cloth-making power",
-          "judgementSpoken": "Skilled Flemish families shifted England from exporting raw wool to selling finished luxury cloth.",
+          "judgementSpoken": "On point two, skilled Flemish craftsmen built England's cloth trade, yet followed earlier royal finance invites.",
           "boost": [
             "Flanders floods & unrest",
             "Norwich & York hubs",
@@ -222,9 +222,9 @@
             "Steelyard Hanse depot"
           ],
           "color": "#FB7185",
-          "spoken": "Third, England as a part of Christendom linked kings to European traders and craftsmen. Christian Lombard bankers lent Edward I £100,000, while German Hanseatic merchants at London's Steelyard won safe passage under the 1303 Carta Mercatoria.",
+          "spoken": "Third, Lombards bypassed usury, funding the monarchy. Under the 1303 Carta Mercatoria, German Hanse merchants ran London's Steelyard depot, expanding trade across Christendom.",
           "judgementLine": "Plugged England into European credit networks",
-          "judgementSpoken": "Italian credit, Baltic timber, and Roman artisans gave English kings cash, ships, and prestige.",
+          "judgementSpoken": "On point three, Italian bankers and Hanseatic merchants connected England to European credit and Baltic goods.",
           "boost": [
             "Lombard Street banking",
             "1474 Treaty of Utrecht",
@@ -254,7 +254,7 @@
         "winningNodeIndex": 0,
         "headline": "Royal Need for Finance Opened the Door",
         "sub": "Wool and faith helped — royal cash came first",
-        "introSpoken": "Verdict: the monarchy's constant need for royal finance was the biggest reason medieval kings invited migrants.",
+        "introSpoken": "Verdict: royal need for finance opened the door. Let's weigh all three.",
         "counter": "England's booming wool industry and shared place in Christendom also pulled thousands of Flemish weavers, monks, and Hanseatic traders."
       }
     },
@@ -276,9 +276,9 @@
             "1290 Edict of Expulsion"
           ],
           "color": "#38BDF8",
-          "spoken": "First, relations with the authorities turned deadly for Jews. False blood libels preceded the 1190 York massacre of 150 Jews. After crushing taxes and the 1275 Statute of Jewry, Edward I signed the 1290 Edict of Expulsion.",
+          "spoken": "First, relations with the authorities turned deadly. After the 1190 York tower deaths and 1275 Statute of Jewry, Edward I signed the 1290 Edict of Expulsion.",
           "judgementLine": "Ended Jewish life in England for 366 years",
-          "judgementSpoken": "Once kings borrowed from Lombards instead, anti-Jewish prejudice met royal tax deals to expel 3,000 survivors.",
+          "judgementSpoken": "Most decisively, point one, expelling England's Jews ended royal protection and drew the starkest medieval line.",
           "boost": [
             "1144 Norwich blood libel",
             "£116,000 Parliament tax",
@@ -311,9 +311,9 @@
             "1440 Alien Subsidy tax"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, the impact of the Black Death killed over a third of England, creating urgent worker shortages rather than mass blaming of foreigners. Yet laws tightened the legal status of 'alien', adding paid denization and the 1440 Alien Subsidy. Tension with the existing population rose when guilds feared competition.",
+          "spoken": "Second, 1348 to 1350 plague workers eased shortages after the Black Death. Yet laws tightened the legal status of 'alien' and imposed the 1440 Alien Subsidy tax.",
           "judgementLine": "Needed migrant labour yet taxed foreign birth",
-          "judgementSpoken": "Shortages pulled Irish and Dutch workers in, even as Parliament taxed 16,000 alien householders.",
+          "judgementSpoken": "On point two, labour needs drew Irish and Dutch workers despite tension with the existing population.",
           "boost": [
             "No mass plague blaming",
             "Letters of Denization",
@@ -346,9 +346,9 @@
             "Castles & stone abbeys"
           ],
           "color": "#FB7185",
-          "spoken": "Third, beneath riots and taxes lay lasting medieval impact on English culture, trade, and the built environment. Danelaw Norse and Norman French forged Chaucer's English, while weavers, bankers, and stone-masons reshaped towns permanently.",
+          "spoken": "Third, Danelaw and French words reshaped English, while cloth, banking, and brewing grew towns. Castles and stone abbeys permanently transformed England's built environment.",
           "judgementLine": "Everyday integration outlasted brief crises",
-          "judgementSpoken": "Most aliens married neighbours, worshipped in local parishes, and left words, crafts, and cathedrals behind.",
+          "judgementSpoken": "On point three, everyday parish life, trade, and shared words outlasted brief riots and royal taxes.",
           "boost": [
             "Sky, egg, law & justice",
             "Migrant women brewsters",
@@ -378,7 +378,7 @@
         "winningNodeIndex": 0,
         "headline": "Legal Exclusion & 1290 Expulsion Shifted Most",
         "sub": "Daily life blended — royal law drew harsher lines",
-        "introSpoken": "Verdict: rising legal exclusion, peaking in the 1290 Edict of Expulsion, was the starkest shift in medieval experience.",
+        "introSpoken": "Verdict: legal exclusion and the 1290 expulsion shifted experience most. Let's weigh all three.",
         "counter": "Everyday continuity remained strong too: the 1440 Alien Subsidy found 16,000 migrants living across every county, reshaping language and trade."
       }
     },
@@ -400,9 +400,9 @@
             "10,000–15,000 residents"
           ],
           "color": "#38BDF8",
-          "spoken": "First, in 866 Ivar the Boneless and Halfdan captured Eoforwic during Northumbria's civil war. Where the Rivers Ouse and Foss met, Roman roads linked ships to rich farmland, growing Jorvik to 15,000 residents.",
+          "spoken": "First, in 866 Vikings captured Eoforwic during civil war. Where the Ouse and Foss rivers met, Jorvik grew from 10,000 to 15,000 residents.",
           "judgementLine": "Turned a cathedral town into northern capital",
-          "judgementSpoken": "Earth walls, an Ouse bridge, and planned '-gate' streets powered rapid urban expansion.",
+          "judgementSpoken": "On point one, strong rivers and earth walls gave Jorvik vital shelter and busy urban routes.",
           "boost": [
             "All Saints' Day attack",
             "876 Yorkshire plots",
@@ -435,9 +435,9 @@
             "Samarkand coin & silk"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, digs at Coppergate uncovered smiths, cobblers, and antler comb-makers inside front-room workshops. River trade linked Jorvik to Baltic amber, Rhineland wine, Byzantine silk, a Red Sea cowrie shell, and a Samarkand dirham.",
+          "spoken": "Second, Coppergate workshops made combs, leather, and ironware for growing towns. Trade brought Baltic amber, Rhineland wine, a Samarkand coin, and fine Byzantine silk.",
           "judgementLine": "Connected Yorkshire directly to three continents",
-          "judgementSpoken": "Wet peat preserves rare Asian silk and Arab silver proving Jorvik stood at a world crossroads.",
+          "judgementSpoken": "Most crucially, point two, skilled crafts and three-continent trade created Jorvik's real wealth and lasting reach.",
           "boost": [
             "1976–81 peat dig finds",
             "Whitby jet & whetstones",
@@ -470,9 +470,9 @@
             "954 Eric Bloodaxe out"
           ],
           "color": "#FB7185",
-          "spoken": "Third, rulers allied with the Archbishop of York. King Guthfrith converted around 883, and Coppergate's mint stamped St Peter beside Thor's hammer. Tired of war, citizens expelled Eric Bloodaxe in 954 to protect trade.",
+          "spoken": "Third, Guthfrith was baptised around 883, blending Viking and Christian faith. Mints struck St Peter and Thor pennies before citizens drove Eric Bloodaxe out in 954.",
           "judgementLine": "Blended faiths kept Anglo-Danish peace strong",
-          "judgementSpoken": "Shared churches, hogback stones, and Anglo-Danish earls lasted until William's 1069–70 harrying.",
+          "judgementSpoken": "On point three, religious compromise and peaceful earls kept Anglo-Danish York stable to protect river trade.",
           "boost": [
             "York Minster burial 895",
             "Hogback stone carvings",
@@ -502,7 +502,7 @@
         "winningNodeIndex": 1,
         "headline": "Coppergate Craft & Global Trade Made Jorvik",
         "sub": "Rivers gave access — workshops built wealth",
-        "introSpoken": "Verdict: Coppergate's skilled workshops and global trade network were the biggest reason Viking York thrived.",
+        "introSpoken": "Verdict: Coppergate craft and global trade made Jorvik thrive. Let's weigh all three.",
         "counter": "Strategic location on the Ouse and Foss plus smart Christian conversion kept trade safe and peaceful for nearly two centuries."
       }
     },
@@ -524,9 +524,9 @@
             "1572 Paris Massacre"
           ],
           "color": "#38BDF8",
-          "spoken": "First, economic opportunity in the cloth industry continued, yet England's emergence as a predominantly Protestant nation reshaped patterns of settlement. Alba's 1567 Low Countries crackdown and France's 1572 St Bartholomew's Day Massacre sent thousands ashore.",
+          "spoken": "First, a predominantly Protestant nation by 1559 drew refugees after Alba's 1567 Dutch crackdown and the 1572 Paris Massacre, reshaping English patterns of settlement.",
           "judgementLine": "Turned England into Europe's Protestant refuge",
-          "judgementSpoken": "Shared faith turned economic migration into mass religious sanctuary for Dutch and French families.",
+          "judgementSpoken": "On point one, shared faith drew European Protestant families in large numbers, echoing earlier cloth ties.",
           "boost": [
             "One-third of Norwich",
             "1530 Egyptians Act",
@@ -559,9 +559,9 @@
             "Early ayahs & lascars"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, privateering and trade linked to global trading companies transformed who reached Britain. The 1600 East India Company brought Indian ayahs and lascars, while the 1660 Royal African Company grew slave-trading links.",
+          "spoken": "Second, the 1600 East India Company brought early ayahs and lascars ashore. From 1660, the Royal African Company expanded transatlantic slave-trading links across oceans.",
           "judgementLine": "Expanded arrival routes across three continents",
-          "judgementSpoken": "Ocean shipping pulled Britain's ports into Asia, Africa, and the Americas for the first time.",
+          "judgementSpoken": "Most decisively, point two, global trading companies connected English ports directly to Asia and Africa.",
           "boost": [
             "Diego aboard Golden Hind",
             "Ayahs & lascars in London",
@@ -594,9 +594,9 @@
             "1547 Jacques Francis"
           ],
           "color": "#FB7185",
-          "spoken": "Third, changing social structures created wage-earning opportunities as serfdom faded. Over 300 free migrants from Europe and Africa lived in Tudor records, including royal trumpeter John Blanke and diver Jacques Francis.",
+          "spoken": "Third, changing social structures supported over 300 African Tudors as free workers. Trumpeter John Blanke was paid double in 1511, and diver Jacques Francis testified in 1547.",
           "judgementLine": "Proved early Africans lived as free workers",
-          "judgementSpoken": "Parish records show wages, baptism, and court testimony before plantation slavery reshaped British law.",
+          "judgementSpoken": "On point three, Tudor parish records prove free African workers earned wages before plantation slavery hardened.",
           "boost": [
             "Blanke doubled daily pay",
             "Mary Rose cannon diver",
@@ -626,7 +626,7 @@
         "winningNodeIndex": 1,
         "headline": "Global Trading Companies Changed Origins Most",
         "sub": "Work stayed constant — oceans opened three continents",
-        "introSpoken": "Verdict: global trading companies and privateering produced the biggest change by linking England to Africa and Asia.",
+        "introSpoken": "Verdict: global trading companies changed migrant origins most. Let's weigh all three.",
         "counter": "Reformation faith mattered enormously too, making Protestant England a magnet for persecuted Flemish, Walloon, and Huguenot refugees."
       }
     },
@@ -648,9 +648,9 @@
             "1598 Steelyard closed"
           ],
           "color": "#38BDF8",
-          "spoken": "First, relations with the authorities swung sharply. On Evil May Day 1517, 1,000 apprentices attacked Flemish stalls, and Elizabeth closed the Hanse Steelyard in 1598. Yet Edward VI founded protective Stranger Churches in 1550. Guilds inside the existing population resented foreign rivals.",
+          "spoken": "First, the 1517 Evil May Day riot showed hostility from the existing population. Yet Edward VI founded Stranger Churches in 1550, before Elizabeth closed the 1598 Steelyard.",
           "judgementLine": "Self-policed churches kept Protestant towns calm",
-          "judgementSpoken": "Elders funded their own poor, helping Elizabeth's Privy Council defend refugees against guild jealousy.",
+          "judgementSpoken": "On point one, self-policed Stranger Churches calmed guilds while keeping Protestant refugees off local poor rates.",
           "boost": [
             "13 rioters hanged (1517)",
             "Stranger Church welfare",
@@ -683,9 +683,9 @@
             "1564 Keswick mines"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, migrant impact reshaped agriculture and industry. Dutch engineer Cornelius Vermuyden drained 40,000 Fenland acres from 1626, despite Fen Tigers sabotaging dykes. Weavers brought new draperies, and German miners opened Keswick copper in 1564.",
+          "spoken": "Second, Cornelius Vermuyden led 1626 Fenland drains despite angry villagers. Weavers introduced lighter new draperies and worsted cloth, while German miners opened Keswick mines in 1564.",
           "judgementLine": "Reclaimed farmland and launched new crafts",
-          "judgementSpoken": "Blast furnaces, clear glass, vegetables, and lighter cloth boosted English exports far beyond wool.",
+          "judgementSpoken": "Most crucially, point two, drained farmland, mines, and lighter cloth boosted English wealth far beyond raw wool.",
           "boost": [
             "Fen Tigers cut dykes",
             "500 French ironworkers",
@@ -718,9 +718,9 @@
             "1694 Bank of England"
           ],
           "color": "#FB7185",
-          "spoken": "Third, migrant impact transformed English culture and finance. Wynkyn de Worde ran Fleet Street printing in 1500, while Holbein and van Dyck reshaped portraiture. Huguenots subscribed £100,000 to launch the 1694 Bank of England.",
+          "spoken": "Third, Wynkyn de Worde ran a 1500 Fleet Street press, and Holbein and van Dyck shaped art. Huguenots funded the 1694 Bank of England.",
           "judgementLine": "Built Britain's early modern financial centre",
-          "judgementSpoken": "Affordable books, royal paintings, and merchant capital helped London outgrow Antwerp by 1700.",
+          "judgementSpoken": "On point three, affordable books, royal portraits, and refugee capital helped London overtake Antwerp's markets.",
           "boost": [
             "800 affordable books",
             "Holbein, van Dyck, Hollar",
@@ -750,7 +750,7 @@
         "winningNodeIndex": 1,
         "headline": "Industry & Agriculture Changed Daily Wealth Most",
         "sub": "Royal protection opened doors — skills transformed output",
-        "introSpoken": "Verdict: new draperies, ironworks, mines, and drained farmland produced the widest impact across early modern England.",
+        "introSpoken": "Verdict: industry and agriculture changed daily wealth most. Let's weigh all three.",
         "counter": "Protective Stranger Churches mattered too, keeping angry guilds from repeating Evil May Day riots while culture and banking boomed."
       }
     },
@@ -772,9 +772,9 @@
             "1575 Canterbury deal"
           ],
           "color": "#38BDF8",
-          "spoken": "First, local towns faced economic slump. Silt choked Sandwich's harbour before 1561 Letters Patent invited 406 Flemish and Walloon weavers. Canterbury lost pilgrimage trade in 1538, so aldermen signed 1575 articles welcoming Walloons.",
+          "spoken": "First, the River Stour had silted, pushing Sandwich to win the 1561 Patent for Flemish weavers. Canterbury followed with a 1575 deal welcoming Walloon families.",
           "judgementLine": "Matched foreign exile with empty Kent workshops",
-          "judgementSpoken": "Desperate mayors offered churches and stalls, turning Spanish persecution into local urban rescue.",
+          "judgementSpoken": "On point one, royal charters matched desperate, declining Kent ports directly with skilled Protestant refugees.",
           "boost": [
             "Parker & Cecil backing",
             "1538 Becket shrine lost",
@@ -807,9 +807,9 @@
             "800 Walloon silk looms"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, their role in the local economy transformed Kent. Sandwich Strangers trebled harbour customs weaving bays and says while farming carrots, celery, and teasels. By the 1590s, 3,000 Canterbury Walloons ran 800 silk looms.",
+          "spoken": "Second, bays and says trebled customs tax in Sandwich, while newcomers grew carrots, celery, and teasels. Canterbury Walloons ran 800 silk looms, employing local families.",
           "judgementLine": "Created jobs for over 1,000 English workers",
-          "judgementSpoken": "Lead quality seals, Thames produce boats, and silk spinning lifted whole English families off relief.",
+          "judgementSpoken": "Most decisively, point two, booming cloth, silk, and produce turned struggling towns into proud regional hubs.",
           "boost": [
             "2,400 Sandwich Strangers",
             "Lead cloth quality seals",
@@ -842,9 +842,9 @@
             "1588 Armada militia"
           ],
           "color": "#FB7185",
-          "spoken": "Third, smart rules prevented anti-stranger riots. When local shopkeepers protested, Sandwich passed 1569–81 bylaws barring non-denizens from baking and tailoring, upheld in 1582. Strangers funded poor relief and raised 1588 Armada militias.",
+          "spoken": "Third, 1569 to 1581 retail bans calmed local shops, backed by a 1582 Privy Council rule. Loyal Strangers also raised a 1588 Armada militia.",
           "judgementLine": "Compromise stopped unrest before riots began",
-          "judgementSpoken": "Clear trade boundaries, generous welfare, and shared Protestant loyalty produced lasting integration.",
+          "judgementSpoken": "On point three, fair guild boundaries and shared loyalty kept Kent free from anti-stranger violence.",
           "boost": [
             "1582 Council compromise",
             "Moved to nearby towns",
@@ -874,7 +874,7 @@
         "winningNodeIndex": 1,
         "headline": "Economic Value Anchored Kent's Welcome Best",
         "sub": "Patents let them in — silk and bays kept them safe",
-        "introSpoken": "Verdict: the huge economic boost from bays, says, market gardens, and silk mattered most for lasting success in Kent.",
+        "introSpoken": "Verdict: economic value anchored Kent's welcome best. Let's weigh all three.",
         "counter": "Privy Council compromise rules also stopped retail rivalries boiling over into violence, keeping both ports peaceful."
       }
     },
@@ -896,9 +896,9 @@
             "£64,000 Royal Bounty"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Catholic Louis XIV's 1681 dragonnades and October 1685 Revocation of the Edict of Nantes sent 50,000 Huguenots fleeing—coining the word 'refugee'. English parishes donated £64,000 to James II's Royal Bounty.",
+          "spoken": "First, 1681 dragonnades raids and the 1685 Edict of Nantes revoked sent 50,000 Huguenots fleeing. English parishes raised a £64,000 Royal Bounty for newcomers.",
           "judgementLine": "Won unmatched public and royal charity funding",
-          "judgementSpoken": "Outraged Protestant opinion forced Catholic James II—and later William and Mary—to fund free denization and looms.",
+          "judgementSpoken": "Most crucially, point one, fierce anti-Louis feeling pushed even Catholic James II to fund refugee relief.",
           "boost": [
             "1681 free denization",
             "James II yielded (1685)",
@@ -931,9 +931,9 @@
             "£104,000 Bank shares"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, half settled outside City guild limits: 20,000 weavers turned Spitalfields into Europe's silk hub while Soho made fine silver. English silk exports rose twentyfold, and Huguenots invested £104,000 in the 1694 Bank of England.",
+          "spoken": "Second, 20,000 Huguenots settled in Spitalfields outside city guilds, as English silk exports rose twentyfold. Wealthy refugees invested £104,000 in Bank of England shares.",
           "judgementLine": "Turned France's loss into Britain's silk boom",
-          "judgementSpoken": "Master weavers, silversmiths, hatters, and Royal Society scientists upgraded British luxury trades overnight.",
+          "judgementSpoken": "On point two, skilled silk weavers, silversmiths, and investors turned French exile into British luxury boom.",
           "boost": [
             "Paul de Lamerie silver",
             "1692 Lustring Company",
@@ -966,9 +966,9 @@
             "Le Blanc became White"
           ],
           "color": "#FB7185",
-          "spoken": "Third, anti-Huguenot violence stayed remarkably rare. Guilds admitted French masters and thirty London churches anchored community life. After 1712 repealed the Naturalisation Act, grandchildren still blended in, translating Le Blanc to White.",
+          "spoken": "Third, over 30 French churches anchored community life calmly. After 1712 repealed rights over poor Palatines, Huguenots still blended in, and Le Blanc became White.",
           "judgementLine": "Shared Protestant faith sped peaceful blending",
-          "judgementSpoken": "Within three generations French chapels closed, though Brick Lane's 1743 chapel still serves migrants today.",
+          "judgementSpoken": "On point three, contrast with poor Palatines shows skill and shared faith eased rapid Huguenot integration.",
           "boost": [
             "1718 La Providence home",
             "1712 Palatines repeal",
@@ -998,7 +998,7 @@
         "winningNodeIndex": 0,
         "headline": "Shared Protestant Sympathy Opened Every Door",
         "sub": "Skills brought boom — anti-Louis XIV feeling won hearts",
-        "introSpoken": "Verdict: fierce English Protestant sympathy against Catholic Louis XIV unlocked royal funds, low hostility, and rapid welcome.",
+        "introSpoken": "Verdict: shared Protestant sympathy opened every door. Let's weigh all three.",
         "counter": "Huguenot silk looms, silverwork, and £104,000 in Bank of England capital also made Britain desperate to keep their skills."
       }
     },
@@ -1020,9 +1020,9 @@
             "Boating & mill jobs"
           ],
           "color": "#38BDF8",
-          "spoken": "First, work and refuge stayed continuous reasons for migration, yet the Industrial Revolution and urbanisation transformed scale. Cheap steamships carried migrants from Ireland, Europe, and the Empire; over 805,000 Irish lived in Britain by 1861. These shifts transformed patterns of settlement nationwide.",
+          "spoken": "First, the Industrial Revolution and urbanisation drove steamships and railways carrying migrants from Ireland. By 1861, 805,000 Irish took boating, dock, and mill jobs nationwide.",
           "judgementLine": "Multiplied migration speed and northern reach",
-          "judgementSpoken": "Changing social structures in mills, mines, and docks drew hundreds of thousands far beyond the south-east.",
+          "judgementSpoken": "Most decisively, point one, changing social structures reshaped patterns of settlement far beyond London mills.",
           "boost": [
             "One-fifth of Liverpool",
             "Little Germany Bradford",
@@ -1055,9 +1055,9 @@
             "1869 Suez lascar boom"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, transatlantic slavery and the growth of the British Empire transformed global arrivals. Britain's 1772 Somerset ruling barred forced deportation, 1,000 Black Loyalists arrived in 1783, and 1869 Suez steamships brought lascars and ayahs.",
+          "spoken": "Second, transatlantic slavery met Empire links. After the 1772 Somerset ruling and 1783 Black Loyalists, the 1869 Suez lascar boom brought more lascars and ayahs.",
           "judgementLine": "Tied British cities to global colonial trade",
-          "judgementSpoken": "Four hundred million colonial subjects fed rising African and Asian communities around ports and London.",
+          "judgementSpoken": "On point two, expanding colonies tied British ports steadily to African, Indian, and Chinese maritime workers.",
           "boost": [
             "15,000 Black Britons",
             "Hackney Ayahs' Home",
@@ -1090,9 +1090,9 @@
             "120,000+ Jewish refugees"
           ],
           "color": "#FB7185",
-          "spoken": "Third, expanding civil liberties separated Britain from autocratic Europe. Between 1826 and 1905 Britain checked zero peacetime passports. That open door sheltered 1848 political exiles like Giuseppe Mazzini and Karl Marx, plus 120,000 Jews fleeing Russian pogroms.",
+          "spoken": "Third, with no passports from 1826 to 1905, Britain welcomed 1848 exiles like Karl Marx and Giuseppe Mazzini, plus over 120,000 Jewish refugees fleeing pogroms.",
           "judgementLine": "Turned Britain into Europe's top asylum haven",
-          "judgementSpoken": "Catholic Relief in 1829 and Jewish MPs in 1858 widened rights alongside zero political deportations.",
+          "judgementSpoken": "On point three, widening civil liberties made Britain Europe's safest peacetime refuge for political exiles.",
           "boost": [
             "1829 Catholic Relief Act",
             "Zero peacetime passports",
@@ -1122,7 +1122,7 @@
         "winningNodeIndex": 0,
         "headline": "Industrial Scale Transformed Migration Speed Most",
         "sub": "Empire widened origins — mills drove huge numbers",
-        "introSpoken": "Verdict: the Industrial Revolution and urbanisation created the biggest shift by turning small waves into mass migration.",
+        "introSpoken": "Verdict: industrial scale transformed migration speed most. Let's weigh all three.",
         "counter": "The growth of the British Empire and transatlantic slavery also transformed who arrived, pulling thousands of lascars, ayahs, and Black Britons."
       }
     },
@@ -1144,9 +1144,9 @@
             "Punch ape cartoons"
           ],
           "color": "#38BDF8",
-          "spoken": "First, relations with the authorities and existing population held sharp inequalities. The 1823 Merchant Shipping Act paid Indian lascars fraction wages, while anti-Catholic 1852 Stockport riots wrecked chapels. Cheap media like Punch drew Irishmen as violent apes.",
+          "spoken": "First, relations with the authorities showed bias. The 1823 lascar pay law cut wages, 1852 Stockport riots wrecked chapels, and Punch ape cartoons mocked Irish workers.",
           "judgementLine": "Media stereotypes fuelled street and pay bias",
-          "judgementSpoken": "Colonial exhibitions also spread Orientalism, portraying Asian societies as exotic and inferior to justify Empire.",
+          "judgementSpoken": "On point one, cheap newspapers and colonial shows spread Orientalism alongside unfair shipping laws and street hostility.",
           "boost": [
             "1823 lascar Act bias",
             "1852 Stockport & Fenians",
@@ -1179,9 +1179,9 @@
             "1892 Dadabhai Naoroji MP"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, migrant impact reshaped politics and trade and industry. Irish navvies formed a third of railway gangs, and Michael Marks founded Marks & Spencer in 1884. Black Chartist William Cuffay led rallies, and Dadabhai Naoroji became Britain's first Asian MP in 1892.",
+          "spoken": "Second, Irish navvies formed a third of railway gangs, while migrants founded Marks and Spencer in 1884. In 1892, Dadabhai Naoroji became Britain's first Asian MP.",
           "judgementLine": "Built railways, retail giants and democracy",
-          "judgementSpoken": "Rothschild finance, Reuters news, and Ludwig Mond chemicals kept Britain's industrial economy ahead globally.",
+          "judgementSpoken": "Most crucially, point two, railways, retail giants, Chartists, and Asian MPs rebuilt modern industry and democracy.",
           "boost": [
             "1848 Cuffay led Chartists",
             "Reuters & Rothschilds",
@@ -1214,9 +1214,9 @@
             "1889 first mosques built"
           ],
           "color": "#FB7185",
-          "spoken": "Third, migrants transformed British culture and the urban environment. Sake Dean Mahomed opened London's 1810 curry house, Joseph Malin blended fish and chips, and Mary Seacole tended Crimean wounded. By 1889 mosques opened in Woking and Liverpool.",
+          "spoken": "Third, London gained its 1810 Indian curry house, Mary Seacole's 1854 Crimean hotel, and 1889 first mosques built, reshaping daily culture and Britain's urban environment.",
           "judgementLine": "Redrew daily food, sport and city skylines",
-          "judgementSpoken": "Italian churches, Bradford's Little Germany, and Celtic FC turned industrial cities permanently multicultural.",
+          "judgementSpoken": "On point three, new dishes, nursing heroism, churches, and mosques transformed city skylines and everyday life.",
           "boost": [
             "1860 East End fish-chips",
             "Mary Seacole (1854–57)",
@@ -1246,7 +1246,7 @@
         "winningNodeIndex": 1,
         "headline": "Industry & Political Action Had Widest Impact",
         "sub": "Press spread prejudice — navvies and MPs reshaped Britain",
-        "introSpoken": "Verdict: migrant impact on trade, industry, and working-class politics reshaped nineteenth-century Britain most deeply.",
+        "introSpoken": "Verdict: industry and political action had widest impact. Let's weigh all three.",
         "counter": "Everyday culture and city landscapes mattered enormously too, bringing curry, fish and chips, Mary Seacole, Catholic churches, and Britain's first mosques."
       }
     },
@@ -1268,9 +1268,9 @@
             "Population hit 685,000"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Liverpool handled forty per cent of world sea trade after the 1807 slave-trade ban. Seven miles of docks including 1846 Albert Dock carried nine million emigrants onward, while dock work lifted population to 685,000.",
+          "spoken": "First, Liverpool handled 40 per cent of world sea trade. Nine million emigrants passed through Pier Head, while thriving docks saw population hit 685,000.",
           "judgementLine": "Dual role as gateway and magnet for labour",
-          "judgementSpoken": "Cotton, palm oil, and sugar refineries kept booming liners arriving beside busy northern dockyards.",
+          "judgementSpoken": "On point one, granite docks and global liners turned Liverpool into both gateway and worker magnet.",
           "boost": [
             "Jesse Hartley Albert Dock",
             "9 million Pier Head",
@@ -1303,9 +1303,9 @@
             "1847 Dr Duncan appointed"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, An Gorta Mór—the Great Irish Famine—sent nearly 300,000 Irish migrants to Clarence Dock in 1847 alone. By 1851, 22.3 per cent of Liverpool was Irish-born. Damp cellar slums sparked 1847 typhus, leading to Dr Duncan and public housing.",
+          "spoken": "Second, Great Famine refugees saw 300,000 landed in 1847, making Liverpool 22.3 per cent Irish-born by 1851. Typhus outbreaks saw Dr Duncan appointed.",
           "judgementLine": "Famine misery forced pioneering public health",
-          "judgementSpoken": "Overcrowded Scotland Road suffered sectarian clashes yet elected Irish Nationalist MP T.P. O'Connor from 1885.",
+          "judgementSpoken": "Most crucially, point two, famine overcrowding forced pioneering public health, early council flats, and Irish MPs.",
           "boost": [
             "6,000 typhus deaths 1847",
             "Kitty Wilkinson 1842",
@@ -1338,9 +1338,9 @@
             "50,000 Welsh, 70 chapels"
           ],
           "color": "#FB7185",
-          "spoken": "Third, global shipping drew diverse maritime communities. Elder Dempster hired West African Kru sailors, Blue Funnel steamers created Europe's oldest Chinatown on Pitt Street, and 50,000 Welsh migrants built seventy chapels.",
+          "spoken": "Third, Kru palm-oil mariners built historic communities, Blue Funnel ships created Pitt Street Chinatown, and 50,000 Welsh migrants opened 70 chapels across Victorian Liverpool.",
           "judgementLine": "Forged Britain's most cosmopolitan Atlantic port",
-          "judgementSpoken": "Sailors' lobscouse stew and blended accents gave Liverpudlians their proud Scouser identity.",
+          "judgementSpoken": "On point three, African, Chinese, and Welsh workers blended traditions into Liverpool's distinct Scouser identity.",
           "boost": [
             "Elder Dempster Kru crews",
             "Blue Funnel Pitt Street",
@@ -1370,7 +1370,7 @@
         "winningNodeIndex": 1,
         "headline": "Irish Famine Transformed Housing & Politics Most",
         "sub": "Docks created pull — Black 1847 remade health",
-        "introSpoken": "Verdict: mass Irish famine migration transformed Liverpool most deeply, driving Europe's first council flats and public health reforms.",
+        "introSpoken": "Verdict: Irish famine transformed housing and politics most. Let's weigh all three.",
         "counter": "Global maritime trade mattered equally, founding Pitt Street's Chinatown, historic Kru communities, and a mosque by 1889."
       }
     },
@@ -1392,9 +1392,9 @@
             "4,000 pupils at JFS"
           ],
           "color": "#38BDF8",
-          "spoken": "First, after Tsar Alexander II's 1881 assassination, violent pogroms and the 1882 May Laws drove 120,000 Yiddish-speaking Ashkenazi Jews to Britain, half in Whitechapel. Jewish Board of Guardians aid and 4,000-pupil Jews' Free School drove self-help.",
+          "spoken": "First, 1881 Russian pogroms drove over 120,000 Ashkenazi Jews to Britain, mostly in Whitechapel. Charity aid and 4,000 pupils at Jews' Free School, JFS, backed self-help.",
           "judgementLine": "Kept newcomers off parish relief completely",
-          "judgementSpoken": "Soup kitchens, tool loans, and strict English lessons at JFS sped rapid integration.",
+          "judgementSpoken": "Most decisively, point one, community charities and JFS English lessons kept families off parish relief completely.",
           "boost": [
             "1882 May Laws eviction",
             "Jewish Board of Guardians",
@@ -1427,9 +1427,9 @@
             "1898 Brick Lane shul"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, needing Saturday Sabbath off, over half worked in small tailoring 'sweating' workshops. In 1889, 10,000 Jewish tailors won a twelve-hour day. Upstairs shtiebels, Yiddish theatres, Israel Zangwill, and 1898's Brick Lane synagogue enriched life.",
+          "spoken": "Second, needing Saturdays off, many worked inside Sabbath sweating rooms. The 1889 Tailors' Strike won shorter hours, before 1898's Brick Lane shul opened proudly.",
           "judgementLine": "Built vibrant culture beside cheap clothing",
-          "judgementSpoken": "Dock strikers even donated £100 supporting Jewish tailors, showing strong cross-community solidarity.",
+          "judgementSpoken": "On point two, dock strike support and Yiddish theatres built vibrant pride inside tough workshop streets.",
           "boost": [
             "£100 dock strike gift",
             "Shtiebels & Brick Lane",
@@ -1462,9 +1462,9 @@
             "45,000 anti-alien names"
           ],
           "color": "#FB7185",
-          "spoken": "Third, railway demolitions squeezed housing, driving rents and landlord 'key-money' bribes upward. Although police recorded low crime, MP William Evans-Gordon founded the 1901 British Brothers' League, gathering 45,000 signatures leading to the 1905 Aliens Act.",
+          "spoken": "Third, railway clearances fuelled landlord key-money fees and anger from the existing population. The 1901 Brothers' League collected 45,000 anti-alien names, pushing the 1905 Act.",
           "judgementLine": "Rent fears sparked the 1905 border law",
-          "judgementSpoken": "Anti-alien rallies blamed Jewish newcomers instead of landlords demolishing East End cottages.",
+          "judgementSpoken": "On point three, anti-alien rallies blamed Jewish neighbours rather than landlords clearing overcrowded East End homes.",
           "boost": [
             "Railway cottage clearances",
             "Low Jewish crime rates",
@@ -1494,7 +1494,7 @@
         "winningNodeIndex": 0,
         "headline": "Self-Help & Schools Anchored Jewish Survival",
         "sub": "Hostility grew outside — community aid kept families strong",
-        "introSpoken": "Verdict: communal charities and Jews' Free School mattered most, lifting refugees rapidly without relying on parish relief.",
+        "introSpoken": "Verdict: self-help and schools anchored Jewish survival. Let's weigh all three.",
         "counter": "Housing shortages still gave the 1901 British Brothers' League ammunition, directly triggering the 1905 Aliens Act."
       }
     },
@@ -1516,9 +1516,9 @@
             "1962–81 entry curbs"
           ],
           "color": "#38BDF8",
-          "spoken": "First, legislation on immigration and nationality ended open doors. The Aliens Act (1905) barred poor steerage arrivals while sparing refugees. British Nationality Acts opened CUKC rights to 800 million in 1948, before 1962, 1968, and 1971 Acts restricted entry.",
+          "spoken": "First, legislation on immigration ended open doors. After the 1905 Aliens Act curb, 1948 gave CUKC rights to 800 million before 1962 to 1981 entry curbs.",
           "judgementLine": "Shifted from open Empire rights to strict visas",
-          "judgementSpoken": "Ironically, 1962 work vouchers encouraged solo workers to settle whole families permanently before rules tightened.",
+          "judgementSpoken": "Most crucially, point one, nationality Acts reversed imperial open entry, pushing solo workers to settle families.",
           "boost": [
             "1905 asylum clause kept",
             "1968 Kenyan Asians curb",
@@ -1551,9 +1551,9 @@
             "1947 Polish Act (160k)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, refuge and asylum seekers remained vital across the World Wars. Britain sheltered 250,000 Belgians in 1914, nearly 10,000 Jewish Kindertransport children in 1938, and 160,000 Poles under the 1947 Polish Resettlement Act.",
+          "spoken": "Second, asylum seekers remained vital across wartime. Britain sheltered 250,000 Belgians in 1914, 1938 Kindertransport children, and 160,000 Poles under the 1947 Polish Act.",
           "judgementLine": "Wartime solidarity sheltered waves of allies",
-          "judgementSpoken": "Under the 1951 UN Convention, Britain later welcomed Hungarians, Ugandan Asians, Vietnamese, Bosnians, Syrians, and Ukrainians.",
+          "judgementSpoken": "On point two, wartime allies and UN treaties kept humanitarian rescue alive alongside tougher peacetime borders.",
           "boost": [
             "No. 303 Polish Squadron",
             "1938 Kindertransport",
@@ -1586,9 +1586,9 @@
             "2004 800k East Europe"
           ],
           "color": "#FB7185",
-          "spoken": "Third, decolonisation and the end of the British Empire met post-war worker shortages. Migrants from Ireland, Europe, the British Empire and Commonwealth rebuilt Britain—led by Windrush in 1948. EU membership brought 800,000 Eastern Europeans after 2004, before Brexit. These waves reshaped patterns of settlement in rural towns.",
+          "spoken": "Third, after the 1948 Windrush arrival from Ireland, Europe, and the Commonwealth, 1973 EEC and EU movement brought 800,000 East Europeans after 2004, reshaping patterns of settlement.",
           "judgementLine": "Shifted migration from Empire to Europe and back",
-          "judgementSpoken": "Rebuilding demanded over a million workers, pulling Irish, Caribbean, South Asian, and later Polish families nationwide.",
+          "judgementSpoken": "On point three, post-war rebuilding and EU membership shifted labour waves from Empire to Europe.",
           "boost": [
             "500k Caribbean by 1971",
             "Partition & Mangla Dam",
@@ -1618,7 +1618,7 @@
         "winningNodeIndex": 0,
         "headline": "Immigration Laws Redrew British Belonging Most",
         "sub": "Jobs stayed vital — Acts reversed the open door",
-        "introSpoken": "Verdict: strict immigration and nationality laws created the biggest modern shift by closing the 1948 open door.",
+        "introSpoken": "Verdict: immigration laws redrew British belonging most. Let's weigh all three.",
         "counter": "Decolonisation, Windrush recruitment, and later EU membership drove massive waves of skilled newcomers across Britain's workforce."
       }
     },
@@ -1640,9 +1640,9 @@
             "1956 Barbados bus scheme"
           ],
           "color": "#38BDF8",
-          "spoken": "First, migrant impact rebuilt public services and the economy. The 1948 NHS lacked 50,000 nurses; Irish and Caribbean women staffed wards and thirty per cent of hospital doctors came from South Asia. London Transport recruited 4,500 Barbados staff.",
+          "spoken": "First, the 1948 NHS faced a 50,000 shortage, relying on Irish, Caribbean, and 30 per cent South Asian doctors. London Transport's 1956 Barbados bus scheme recruited 4,500.",
           "judgementLine": "Kept hospitals, buses and factories running",
-          "judgementSpoken": "Irish motorway crews, Polish miners, and Asian mill night shifts powered post-war British prosperity.",
+          "judgementSpoken": "Most decisively, point one, hospitals, buses, mines, and mills depended directly on post-war migrant workers.",
           "boost": [
             "5 July 1948 NHS launch",
             "4,500 Barbados recruits",
@@ -1675,9 +1675,9 @@
             "1976 Grunwick strike"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, anti-immigration politics and media met equal rights movements. After 1919 port riots, Enoch Powell's 1968 speech, and police 'sus' stops, campaigners pushed the Race Relations Act (1965), stronger 1968 and 1976 Acts, and Jayaben Desai's Grunwick strike. Relations with the authorities and the existing population shifted slowly.",
+          "spoken": "Second, relations with the authorities shifted after anti-immigration politics, media, and Powell's 1968 speech. Campaigners won the 1965 Race Relations Act and led the 1976 Grunwick strike.",
           "judgementLine": "Activism forced legal bans on racial bias",
-          "judgementSpoken": "Later, the 1999 Macpherson Report exposed institutional racism before the 2018 Windrush Scandal.",
+          "judgementSpoken": "On point two, strikes and campaigns won over the existing population, though policing tensions lasted.",
           "boost": [
             "1965–76 Race Acts",
             "1976 Grunwick strike",
@@ -1710,9 +1710,9 @@
             "1995 Neasden Mandir"
           ],
           "color": "#FB7185",
-          "spoken": "Third, migrant impact transformed politics, culture, and the urban environment. In 1987 Diane Abbott, Paul Boateng, Bernie Grant, and Keith Vaz won Commons seats. Refugees drove penicillin and the Paralympics, while mosques, gurdwaras, and Neasden's Mandir reshaped skylines.",
+          "spoken": "Third, 1987 brought four minority MPs to Westminster. Refugees drove penicillin and the Paralympics, while the 1995 Neasden Mandir and mosques transformed Britain's urban environment.",
           "judgementLine": "Redefined modern British leadership and life",
-          "judgementSpoken": "Curry houses, ska, bhangra, grime, Mo Farah, Sadiq Khan, and Rishi Sunak show lasting change.",
+          "judgementSpoken": "On point three, diverse MPs, Nobel science, and sacred buildings reshaped modern British leadership and skylines.",
           "boost": [
             "1987 MPs to Sunak",
             "Ernst Chain & Guttmann",
@@ -1742,7 +1742,7 @@
         "winningNodeIndex": 0,
         "headline": "Public Service Workers Sustained Post-War Britain",
         "sub": "Laws secured rights — NHS and buses saved daily life",
-        "introSpoken": "Verdict: migrant staff rebuilding the NHS, buses, and factories had the widest everyday impact across modern Britain.",
+        "introSpoken": "Verdict: public service workers sustained post-war Britain. Let's weigh all three.",
         "counter": "Equal rights movements forced crucial change too, winning the 1965–76 Race Relations Acts, union solidarity at Grunwick, and diverse Westminster MPs."
       }
     },
@@ -1764,9 +1764,9 @@
             "Patey barred Black crews"
           ],
           "color": "#38BDF8",
-          "spoken": "First, post-war rebuilding brought 3,000 Caribbean citizens to Bristol by 1962. Excluded from council lists and Clifton rentals, families bought St Paul's terraces. Meanwhile, the state-owned bus company enforced a 1955 TGWU union colour bar keeping Black workers in garages.",
+          "spoken": "First, 3,000 Caribbean Bristol residents faced housing bias and a 1955 TGWU bus bar vote. Manager Ian Patey barred Black crews from working double-deckers.",
           "judgementLine": "Exposed blatant racism in a state service",
-          "judgementSpoken": "Manager Ian Patey openly claimed white crews would quit if Black conductors boarded double-deckers.",
+          "judgementSpoken": "On point one, state-owned bus management hid behind union resistance, keeping Black staff inside hidden garages.",
           "boost": [
             "Pardner house deposits",
             "Canteen jobs only",
@@ -1799,9 +1799,9 @@
             "29 Apr 1963 boycott"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Roy Hackett's West Indian Development Council appointed Paul Stephenson to lead smart non-violent protest. Using a test interview for Guy Bailey, they exposed racism openly. Launched on 29 April 1963, the boycott united Black residents, students, and MP Tony Benn.",
+          "spoken": "Second, WIDC and Paul Stephenson led the 1963 Guy Bailey test exposing racism. On 29 April 1963 their boycott united residents, students, and MP Tony Benn.",
           "judgementLine": "Shamed managers in national newspapers daily",
-          "judgementSpoken": "Copying Rosa Parks's Montgomery tactic cost bus fares and forced national TGWU leader Frank Cousins to step in.",
+          "judgementSpoken": "Most crucially, point two, disciplined protest and national press pressure forced union leaders to drop the bar.",
           "boost": [
             "Guy Bailey test (1963)",
             "Student marches & Benn",
@@ -1834,9 +1834,9 @@
             "1968 St Paul's Festival"
           ],
           "color": "#FB7185",
-          "spoken": "Third, on 28 August 1963—the day of Martin Luther King Jr's speech—Patey ended the bar. On 17 September Sikh graduate Raghbir Singh became Bristol's first non-white conductor. Victory directly accelerated the 1965 Race Relations Act and 1968 St Paul's Festival.",
+          "spoken": "Third, on 28 August 1963 the bar ended. On 17 September Raghbir Singh became conductor, boosting equality laws and inspiring the 1968 St Paul's Festival.",
           "judgementLine": "Reshaped national equality law and city pride",
-          "judgementSpoken": "Stephenson's 1964 pub sit-in exposed further bars, paving 1968 laws and a formal 2013 union apology.",
+          "judgementSpoken": "On point three, Bristol's win sped national equality legislation and sparked proud local Caribbean celebration.",
           "boost": [
             "500 busmen voted yes",
             "Samuels & Edwards hired",
@@ -1866,7 +1866,7 @@
         "winningNodeIndex": 1,
         "headline": "Smart WIDC Strategy & Allies Won the Boycott",
         "sub": "Racism sparked anger — Guy Bailey's proof won Britain",
-        "introSpoken": "Verdict: WIDC's disciplined boycott strategy and national allies broke Bristol's colour bar on 28 August 1963.",
+        "introSpoken": "Verdict: smart WIDC strategy and allies won the boycott. Let's weigh all three.",
         "counter": "Broader impact mattered hugely too: victory accelerated Wilson's 1965 Race Relations Act and inspired St Paul's Carnival."
       }
     },
@@ -1888,9 +1888,9 @@
             "Uganda Argus advert"
           ],
           "color": "#38BDF8",
-          "spoken": "First, post-1945 Punjabi, Gujarati, and Kashmiri workers filled hosiery and foundry shifts around Highfields. Then Idi Amin expelled Ugandan Asians in 1972. Leicester Council's Uganda Argus advert warning refugees away backfired, pulling 10,000 arrivals by 1978.",
+          "spoken": "First, post-1945 workers staffed Highfields mills before Idi Amin's 1972 expulsion. Leicester's Uganda Argus advert warning refugees away backfired, drawing 10,000 Asians by 1978.",
           "judgementLine": "Backfired advert built a stronger Asian hub",
-          "judgementSpoken": "Telling families Leicester was full merely proved a warm, settled Asian community already lived there.",
+          "judgementSpoken": "On point one, council warnings merely proved an established, supportive Asian community already lived in Leicester.",
           "boost": [
             "1945 Highfields wave",
             "90 days & £55 limit",
@@ -1923,9 +1923,9 @@
             "1979 ANL 5,000 march"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, stripped of Ugandan savings, skilled refugees faced lower bonuses at Imperial Typewriters. Five hundred struck twelve weeks in 1974 without union pay. When the National Front won 18.5 per cent in 1976, 5,000 anti-fascist marchers rallied in 1979 to defeat them.",
+          "spoken": "Second, the 1974 Typewriters strike fought bias without union pay. After the National Front won an 18.5 per cent vote in 1976, 5,000 joined 1979's ANL march.",
           "judgementLine": "United anti-racists broke far-right politics",
-          "judgementSpoken": "Younger councillors, churches, and the Indian Workers' Association steered Leicester firmly toward multiculturalism.",
+          "judgementSpoken": "On point two, united anti-racist rallies crushed far-right support and steered city councils toward fairness.",
           "boost": [
             "Higher quotas, low bonus",
             "Missed seat by 63 votes",
@@ -1958,9 +1958,9 @@
             "1987 Mayor & Vaz MP"
           ],
           "color": "#FB7185",
-          "spoken": "Third, East African Asian entrepreneurs saved run-down Belgrave from demolition, turning boarded shops into Belgrave Road's 'Golden Mile'. From 1983 council-backed Diwali lights drew 35,000 visitors. In 1987 Leicester gained its first Asian Lord Mayor and MP Keith Vaz.",
+          "spoken": "Third, Asian entrepreneurs built Belgrave Golden Mile, reviving boarded streets. By 1983 Diwali drew 35,000, and 1987 brought Leicester's first Asian Mayor and Keith Vaz MP.",
           "judgementLine": "Turned warned-away refugees into city saviours",
-          "judgementSpoken": "Knitwear firms revived textiles, 1988 brought Europe's first Jain Centre, and 43% identified as British Asian by 2021.",
+          "judgementSpoken": "Most decisively, point three, business revival saved Belgrave and transformed Leicester's economy, festivals, and civic pride.",
           "boost": [
             "Saved slum-clearance area",
             "Gold jewellers & knitwear",
@@ -1990,7 +1990,7 @@
         "winningNodeIndex": 2,
         "headline": "Belgrave Enterprise Rebuilt Leicester's Future",
         "sub": "Council feared strain — refugees rescued whole streets",
-        "introSpoken": "Verdict: East African Asian entrepreneurship along Belgrave Road's Golden Mile had the biggest lasting impact on Leicester.",
+        "introSpoken": "Verdict: Belgrave enterprise rebuilt Leicester's future. Let's weigh all three.",
         "counter": "Defeating the National Front in 1979 was equally decisive, clearing the path for Diwali, Asian mayors, and MPs."
       }
     },
@@ -2012,9 +2012,9 @@
             "15–25 sharing one tap"
           ],
           "color": "#38BDF8",
-          "spoken": "First, in the national and regional context of Britain after the Second World War, reasons for Caribbean migration to the area met reconstruction labour demand via the connection to the British Empire and Commonwealth. Poverty in London drove workers into Notting Hill houses of multiple occupation, or HMOs.",
+          "spoken": "First, regional reconstruction and labour demand met Empire connection and Commonwealth migration. Amid poverty in London and five-year council wait rules, 15 to 25 shared one tap.",
           "judgementLine": "Trapped families inside damp single rooms",
-          "judgementSpoken": "Five-year council waiting rules and mortgage refusals forced whole families behind peeling stucco terraces.",
+          "judgementSpoken": "On point one, mortgage refusals forced overcrowding inside damp Notting Hill houses of multiple occupation.",
           "boost": [
             "Paddington & St Mary's",
             "Pearl Jephcott 1964 book",
@@ -2047,9 +2047,9 @@
             "£4–£6 weekly rent gouge"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, slum landlords exploited the 1957 Rent Act, lifting caps when protected tenants left. Peter Rachman bought over eighty houses using intimidation to force out white tenants, charging excluded Caribbean families £4 to £6 weekly.",
+          "spoken": "Second, exploiting 1957 Rent Act decontrol, Peter Rachman ran 80 slum houses in Notting Hill. Intimidation cleared white tenants before £4 to £6 weekly rent gouging.",
           "judgementLine": "Turned racial exclusion into huge illegal profit",
-          "judgementSpoken": "Shell companies hid repairs until 1963's scandal coined 'Rachmanism' and forced new 1964–65 Rent Acts.",
+          "judgementSpoken": "Most crucially, point two, Rachman's illegal intimidation turned racial exclusion into huge profits inside crumbling homes.",
           "boost": [
             "Dogs & smashed toilets",
             "Broken furniture loophole",
@@ -2082,9 +2082,9 @@
             "Portobello & Sixties"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Bruce Kenrick founded the Notting Hill Housing Trust in 1963, borrowing £10 before rehousing 1,000 residents cleanly. Meanwhile, development of Portobello Road market brought yams and okra beside fashionable Swinging Sixties antiques.",
+          "spoken": "Third, Bruce Kenrick's 1963 NHHT began with a £10 appeal, with 1,000 rehoused in five years. Nearby Portobello Road mixed yams with Swinging Sixties antiques.",
           "judgementLine": "Practical reform sat beside glamour and slums",
-          "judgementSpoken": "Kenrick co-founded Shelter in 1966 while antique hunters brushed past damp Colville terraces.",
+          "judgementSpoken": "On point three, local charity brought fair rents and launched Shelter, right beside glamorous London markets.",
           "boost": [
             "NHHT fair-rent flats",
             "1966 Shelter & 1967",
@@ -2114,7 +2114,7 @@
         "winningNodeIndex": 1,
         "headline": "Rachmanism & HMO Exclusion Hurt Families Most",
         "sub": "Charity brought hope — rigged housing trapped thousands",
-        "introSpoken": "Verdict: slum landlords like Peter Rachman exploiting the 1957 Rent Act created Notting Hill's sharpest housing challenge.",
+        "introSpoken": "Verdict: Rachmanism and HMO exclusion hurt families most. Let's weigh all three.",
         "counter": "Bruce Kenrick's Notting Hill Housing Trust showed local care could fight back, rehousing 1,000 families and launching Shelter in 1966."
       }
     },
@@ -2136,9 +2136,9 @@
             "1968 Mangrove (no. 8)"
           ],
           "color": "#38BDF8",
-          "spoken": "First, influence of Caribbean cultures sparked in particular the development of shops, markets, cafes and restaurants featuring Caribbean food. Development of All Saints Road featured El Rio bar and Crichlow’s 1968 Mangrove Restaurant.",
+          "spoken": "First, Notting Hill cafes and restaurants sold plantain, ackee, and roti, shaping culture in particular. All Saints Road featured 1959's El Rio coffee bar and 1968's Mangrove.",
           "judgementLine": "Turned excluded streets into proud living rooms",
-          "judgementSpoken": "With cramped gas-ring flats and pub bars, cafes gave shift workers warm meals, letters, and legal help.",
+          "judgementSpoken": "On point one, Black-owned cafes and restaurants gave shift workers warm meals, advice, and trusted meeting space.",
           "boost": [
             "Grocers stocked island food",
             "No. 8 All Saints welfare",
@@ -2171,9 +2171,9 @@
             "Calypso, pan & Island"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, pub colour bars inspired basement shebeens, nightclubs and entertainment which featured Caribbean food and music. Duke Vin built Britain’s first sound system in 1955, while calypso and steelpan drew crowds amid policing raids.",
+          "spoken": "Second, pub bars sparked basement blues shebeens, nightclubs, and entertainment which spread music. Duke Vin built Britain's 1955 sound system, playing calypso, steelpan, and Island Records.",
           "judgementLine": "Soundtracked Sixties London despite police raids",
-          "judgementSpoken": "White Mods loved ska and bluebeat at Count Suckle's clubs, yet officers smashed speakers on noise complaints.",
+          "judgementSpoken": "Most decisively, point two, officers raided lively interracial clubs repeatedly, clashing sharply with joyful Caribbean pride.",
           "boost": [
             "Shebeens & Duke Vin",
             "Kitchener & Henderson",
@@ -2206,9 +2206,9 @@
             "£100–£150 tax-free draw"
           ],
           "color": "#FB7185",
-          "spoken": "Third, mutual self-help organisations such as Jamaican 'pardner' schemes and Trinidadian 'sou-sou' pools beat bank refusals. Every Friday trusted neighbours paid £5 into one honest banker, funding £100 to £150 interest-free draws for houses and shops.",
+          "spoken": "Third, when banks refused loans, mutual self-help organisations stepped in. Weekly £5 cash hands funded pardner draws of £100 to £150 tax-free for homes and shops.",
           "judgementLine": "Funded home ownership on personal trust alone",
-          "judgementSpoken": "West African savings traditions paid W11 freehold deposits, boat fares for children, and All Saints businesses.",
+          "judgementSpoken": "On point three, trust-based savings pools paid freehold deposits and children's fares without relying on banks.",
           "boost": [
             "Banks refused loans",
             "Weekly £5 cash hands",
@@ -2238,7 +2238,7 @@
         "winningNodeIndex": 1,
         "headline": "Raids on Shebeens & Music Tested Community Pride",
         "sub": "Food and pardners built roots — nightlife drew police raids",
-        "introSpoken": "Verdict: racist pub bars and police raids on vibrant basement shebeens posed the sharpest daily clash in W11 cultural life.",
+        "introSpoken": "Verdict: raids on shebeens and music tested community pride. Let's weigh all three.",
         "counter": "Pardner savings pools proved equally vital, quietly turning weekly pay into lasting freehold homes and independent All Saints Road shops."
       }
     },
@@ -2260,9 +2260,9 @@
             "140 arrests & 9 jailed"
           ],
           "color": "#38BDF8",
-          "spoken": "First, racism and policing worsened under the 1824 'sus' law while Colin Jordan's White Defence League incited Teddy Boys. During the Notting Hill Riots (1958), mobs of 400 smashed windows seven nights. Judge Cyril Salmon jailed nine white attackers four years each.",
+          "spoken": "First, racism and policing worsened under 1824 'sus' law arrests. During 29 August to 5 September 1958 riots, police made 140 arrests and courts jailed nine.",
           "judgementLine": "Exposed police denial alongside mob violence",
-          "judgementSpoken": "Police called racist attacks 'hooliganism' and arrested forty Black defenders alongside attackers.",
+          "judgementSpoken": "Most crucially, point one, police downplayed racist attacks as hooliganism, shattering Black trust in local officers.",
           "boost": [
             "74 Princedale fascists",
             "1958 Blenheim defence",
@@ -2295,9 +2295,9 @@
             "1,200 silent mourners"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, the murder of Kelso Cochrane on 17 May 1959 stunned W11. Six white youths fatally stabbed the Antiguan carpenter, yet police claimed robbery and convicted nobody. Reaction of the local community brought 1,200 Black and white mourners marching peacefully.",
+          "spoken": "Second, the stabbing of Kelso Cochrane on 17 May 1959 shocked Notting Hill. Police claimed robbery and convicted nobody, while 1,200 silent mourners marched together peacefully.",
           "judgementLine": "Chose dignified unity over violent revenge",
-          "judgementSpoken": "Claudia Jones, Amy Ashwood Garvey, and Dr David Pitt pressed the Home Office through their Interracial Committee.",
+          "judgementSpoken": "On point two, dignified community unity denied fascists violence and pressed ministers toward fairer policing.",
           "boost": [
             "Zero money stolen",
             "No one ever convicted",
@@ -2330,9 +2330,9 @@
             "Dead last: 8.1% (2,821)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, anti-immigrant groups peaked with Oswald Mosley's Union Movement in the 1959 election campaign. Touring Golborne and Latimer Road demanding forced repatriation, Mosley finished dead last with just 8.1 per cent—losing his deposit to united local voters.",
+          "spoken": "Third, anti-immigrant groups peaked as Oswald Mosley's 1959 election campaign called for repatriation. United voters left him dead last with 8.1 per cent, just 2,821 votes.",
           "judgementLine": "Voters rejected fascism cleanly at ballot box",
-          "judgementSpoken": "Caribbean British voters teamed with anti-fascist Irish and English neighbours remembering Hitler's Blitz.",
+          "judgementSpoken": "On point three, Caribbean, Irish, and English voters crushed Oswald Mosley cleanly at the ballot box.",
           "boost": [
             "Loudspeaker van smears",
             "1948 voting rights used",
@@ -2362,7 +2362,7 @@
         "winningNodeIndex": 0,
         "headline": "Racist Policing & 1958 Riots Shook Trust Worst",
         "sub": "Voters beat Mosley — street terror scarred policing",
-        "introSpoken": "Verdict: biased 'sus' policing alongside the 1958 riots created the deepest challenge, eroding trust between W11 and authorities.",
+        "introSpoken": "Verdict: racist policing and 1958 riots shook trust worst. Let's weigh all three.",
         "counter": "Kelso Cochrane's 1959 funeral and Mosley's crushing 8.1 per cent defeat proved ordinary Black and white neighbours stood strongly united."
       }
     },
@@ -2384,9 +2384,9 @@
             "1966 Portobello Fayre"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Black activism in the Notting Hill area began with Claudia Jones launching the West Indian Gazette in 1958, reaching 15,000 readers. Her 1959 Caribbean Carnival healed morale before Rhaune Laslett's 1966 steelband march sparked Notting Hill Carnival.",
+          "spoken": "First, Claudia Jones launched the 1958 West Indian Gazette and 1959 Caribbean Carnival in this area. Rhaune Laslett's 1966 Portobello Fayre sparked Notting Hill Carnival.",
           "judgementLine": "United islands into one proud British voice",
-          "judgementSpoken": "Culture fought racism directly—Jones wrote 'a people's art is the genesis of their freedom'.",
+          "judgementSpoken": "On point one, cultural pride united islanders after 1958 riots and helped fund arrested youths' fines.",
           "boost": [
             "Deported from US (1955)",
             "St Pancras BBC TV 1959",
@@ -2419,9 +2419,9 @@
             "9 Aug 1970 march clash"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, younger activists built the British Black Panthers under Altheia Jones-LeCointe, Darcus Howe, and Barbara Beese. When PC Pulley raided Frank Crichlow's Mangrove Restaurant twelve times finding zero drugs, 150 marchers protested on 9 August 1970 against 500 police.",
+          "spoken": "Second, 1968 Black Panthers backed Frank Crichlow after 12 raids in 18 months hit his Mangrove Restaurant. On 9 August 1970, marchers clashed with police.",
           "judgementLine": "Confronted targeted police harassment directly",
-          "judgementSpoken": "Youth schools, bookshops, and 'Hands Off the Mangrove' placards stood up when Kensington stripped Crichlow's licence.",
+          "judgementSpoken": "On point two, younger activists confronted repeated empty police raids directly when officials threatened Mangrove's licence.",
           "boost": [
             "Panthers led from 1969",
             "12 raids on No. 8",
@@ -2454,9 +2454,9 @@
             "16 Dec 1971 acquitted"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the 'Mangrove Nine' stood trial at the Old Bailey in 1971. Howe and Jones-LeCointe defended themselves, challenging sixty-three jurors to seat two Black Londoners. On 16 December all nine were acquitted of incitement, exposing police racism officially.",
+          "spoken": "Third, the Mangrove Nine challenged 63 jurors during a 55-day self-defence at the Old Bailey. On 16 December 1971 jurors acquitted all nine of incitement.",
           "judgementLine": "Won Britain's first judicial racism admission",
-          "judgementSpoken": "Judge Edward Clarke noted 'evidence of racial hatred on both sides'—shaking Metropolitan Police authority forever.",
+          "judgementSpoken": "Most decisively, point three, clearing all nine won Britain's first courtroom admission of police racial hatred.",
           "boost": [
             "Marylebone tossed first",
             "Exposed PC Pulley lies",
@@ -2486,7 +2486,7 @@
         "winningNodeIndex": 2,
         "headline": "Mangrove Nine Exposed Police Racism in Court",
         "sub": "Gazette built unity — 1971 trial changed British law",
-        "introSpoken": "Verdict: defeating incitement charges in the 1971 Mangrove Nine trial dealt the biggest blow to targeted policing in Britain.",
+        "introSpoken": "Verdict: Mangrove Nine exposed police racism in court. Let's weigh all three.",
         "counter": "Claudia Jones's West Indian Gazette and Carnival laid essential foundations earlier, uniting Caribbean communities peacefully after 1958."
       }
     },
@@ -2508,9 +2508,9 @@
             "Housing, jobs & memoirs"
           ],
           "color": "#38BDF8",
-          "spoken": "First, local source types include local newspapers like Kensington News, publications written for the Caribbean community like the West Indian Gazette, local council and police records, housing and employment records, oral and written memoirs of local residents, and photographs.",
+          "spoken": "First, local press and the West Indian Gazette sit beside council and police records. Housing, employment records, photographs, and resident memoirs reveal lived Notting Hill voices.",
           "judgementLine": "Vivid W11 voices — watch bias and missing names",
-          "judgementSpoken": "Council logs track repairs yet miss fear; police files understate racist motives compared with resident memoirs.",
+          "judgementSpoken": "On point one, council logs track repairs yet miss fear compared with personal Caribbean resident memoirs.",
           "boost": [
             "Kensington News press",
             "NHHT & bus garage logs",
@@ -2543,9 +2543,9 @@
             "Opinion polls & memoirs"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, national source types include national newspapers, photographs, government records, census data, opinion polls, television reports, and memoirs. They track wider public mood yet often smooth over street-level W11 detail.",
+          "spoken": "Second, national press and TV track wider British mood. Government files, ten-yearly census data, opinion polls, and memoirs add scale yet miss local detail.",
           "judgementLine": "Broad British trends — check local blind spots",
-          "judgementSpoken": "Ten-yearly census data misses unregistered lodgers inside HMOs, while tabloids exaggerated migrant numbers.",
+          "judgementSpoken": "On point two, census records undercount crowded lodgers inside HMOs, while tabloids often exaggerate migrant numbers.",
           "boost": [
             "National press & TV",
             "1951–71 census undercount",
@@ -2578,9 +2578,9 @@
             "Pick archival sources"
           ],
           "color": "#FB7185",
-          "spoken": "Third, strong enquiries require evaluating source strengths and limitations, formulating targeted follow-up questions, and selecting relevant archival sources for follow-up investigations.",
+          "spoken": "Third, historians weigh source strengths and limitations before writing targeted follow-up questions. Always pick relevant archival sources that match the exact detail you test.",
           "judgementLine": "Match exact detail to single best archive",
-          "judgementSpoken": "Use census returns for overcrowding, police logs for raids, and resident memoirs for lived Caribbean experience.",
+          "judgementSpoken": "Most crucially, point three, matching each question to its best archive closes single-source blind spots cleanly.",
           "boost": [
             "Content plus provenance",
             "Targeted questions",
@@ -2610,7 +2610,7 @@
         "winningNodeIndex": 2,
         "headline": "Pairing Each Question to Its Best Archive",
         "sub": "Rich records exist — smart matching wins enquiries",
-        "introSpoken": "Verdict: weighing source limitations and selecting the exact right archival source is the biggest Notting Hill enquiry challenge.",
+        "introSpoken": "Verdict: pairing each question to its best archive wins enquiries. Let's weigh all three.",
         "counter": "Relying purely on national press or census data misses intimate street voices preserved in the West Indian Gazette and oral memoirs."
       },
       "hasQuickStory": false

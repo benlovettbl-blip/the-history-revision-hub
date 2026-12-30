@@ -29,9 +29,9 @@
             "Five million helpers"
           ],
           "color": "#38BDF8",
-          "spoken": "First, despite weak relative strengths at the start of the Civil War, Mao's leadership won peasant backing, driving the causes of success.",
+          "spoken": "First, despite weak relative strengths at the start, Mao's leadership used 1947 Yan'an retreat and land handouts, gaining five million helpers behind causes of success.",
           "judgementLine": "Built massive loyalty across northern villages",
-          "judgementSpoken": "Smart retreats and land promises won Mao millions of loyal helpers.",
+          "judgementSpoken": "Most crucially, point one, retreats and land handouts built massive village loyalty behind every victory.",
           "boost": [
             "Chiang's early advantage",
             "Guerrilla retreat tactic",
@@ -64,9 +64,9 @@
             "Mass troop surrenders"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, military factors swung the war in 1948 as the People's Liberation Army crushed whole Guomindang armies at Manchuria and Huaihai.",
+          "spoken": "Second, military factors surged as Lin Biao in Manchuria led the People's Liberation Army through Huaihai encirclement, forcing mass troop surrenders by Guomindang armies.",
           "judgementLine": "Shattered Chiang's army strength in months",
-          "judgementSpoken": "Huge battlefield encirclements shattered Chiang Kai-shek's armies in just months.",
+          "judgementSpoken": "On point two, battlefield encirclements shattered Jiang Jieshi's armies in only a few decisive months.",
           "boost": [
             "470,000 lost (1948)",
             "Huaihai victory (1949)",
@@ -99,9 +99,9 @@
             "Police street crackdowns"
           ],
           "color": "#FB7185",
-          "spoken": "Third, runaway inflation, factory strikes, and brutal police crackdowns sparked unrest in the towns and cities that turned civilians against Chiang.",
+          "spoken": "Third, runaway hyperinflation, city strikes and protests, and police street crackdowns fuelled unrest in the towns and cities, turning ordinary civilians against Jiang Jieshi.",
           "judgementLine": "Drained public trust behind front lines",
-          "judgementSpoken": "Price chaos and secret police brutality killed support behind the front lines.",
+          "judgementSpoken": "On point three, price chaos and police terror drained public trust behind Jiang Jieshi's lines.",
           "boost": [
             "Rice prices doubled fast",
             "Secret police terror",
@@ -131,7 +131,7 @@
         "winningNodeIndex": 0,
         "headline": "Mao's Leadership Won the War",
         "sub": "Peasant support powered victories as Chiang weakened",
-        "introSpoken": "Verdict: Mao's leadership won the war — here's why.",
+        "introSpoken": "Verdict: Mao's leadership won the war. Let's weigh all three.",
         "counter": "Military wins at Huaihai and Manchuria decided the war directly, while inflation emptied Chiang's support."
       }
     },
@@ -154,9 +154,9 @@
             "Korean War prestige"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Mao's ideology adapted Marxism to peasants, and holding Party, state, and army posts secured Mao's dominant position.",
+          "spoken": "First, Mao Zedong's ideology set a peasant revolution line, while he held three top posts and gained Korean War prestige, securing Mao's dominant position.",
           "judgementLine": "Kept final decisions in Mao's hands",
-          "judgementSpoken": "Holding all three top posts gave Mao unmatched personal power.",
+          "judgementSpoken": "On point one, holding three top offices kept final decisions firmly in Mao Zedong's hands.",
           "boost": [
             "Long March & Yan'an",
             "Role of Zhou Enlai",
@@ -189,9 +189,9 @@
             "Politburo ruled policy"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, although the People's Political Consultative Conference looked united in 1949, Party chiefs ran all six regions and real policy stayed inside Mao's Politburo.",
+          "spoken": "Second, although the 1949 CPPCC united front and 1954 Constitution promised shared rule, Party chiefs ran the government of China while Mao's Politburo ruled.",
           "judgementLine": "Disguised one-party rule as national unity",
-          "judgementSpoken": "Polite parliaments hid total Communist Party control over real power.",
+          "judgementSpoken": "On point two, polite assemblies disguised one-party rule as broad national unity across China.",
           "boost": [
             "Six regional committees",
             "National People's Congress",
@@ -224,9 +224,9 @@
             "Democratic centralism"
           ],
           "color": "#FB7185",
-          "spoken": "Third, new mass party membership, workplace danwei units, and democratic centralism forced total obedience from Beijing right down to village lanes.",
+          "spoken": "Third, new mass party membership hit ten million CCP members, while workplace danwei controlled life and democratic centralism forced obedience from Beijing to villages.",
           "judgementLine": "Reached every home and blocked dissent",
-          "judgementSpoken": "Work units and strict obedience rules pushed Party control into every home.",
+          "judgementSpoken": "Most crucially, point three, work units and strict obedience pushed Communist control into every home.",
           "boost": [
             "Youth League expansion",
             "Street committee watches",
@@ -256,7 +256,7 @@
         "winningNodeIndex": 2,
         "headline": "The Party Machine Locked Rule In",
         "sub": "Danwei and obedience rules reached every citizen",
-        "introSpoken": "Verdict: the Party machine locked Communist rule in — here's why.",
+        "introSpoken": "Verdict: the Party machine locked rule in. Let's weigh all three.",
         "counter": "Mao's personal authority kept top generals united, making the wider Party machine obedient."
       }
     },
@@ -279,9 +279,9 @@
             "700,000+ shot dead"
           ],
           "color": "#38BDF8",
-          "spoken": "First, systematic use of terror against opponents of communist rule staged mass stadium trials and executed over 700,000 suspected enemies.",
+          "spoken": "First, the use of terror against opponents of communist rule followed 1951 terror regulations, staging stadium mass trials where over 700,000 were shot dead.",
           "judgementLine": "Wiped out armed anti-CCP resistance fast",
-          "judgementSpoken": "Public executions terrified opponents and wiped out armed resistance fast.",
+          "judgementSpoken": "Most decisively, point one, public executions terrified opponents and wiped out armed resistance rapidly.",
           "boost": [
             "1950 Korea invasion fear",
             "1-in-1,000 death quotas",
@@ -314,9 +314,9 @@
             "Two veterans shot (1952)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, the three antis movement hit corruption, waste, and bureaucracy inside government, executing two veteran cadres in February 1952.",
+          "spoken": "Second, the three antis movement hit corruption, graft, waste, and sloth, targeting Party and army cadres before two veterans were shot in 1952.",
           "judgementLine": "Scared officials into strict obedience",
-          "judgementSpoken": "Executing senior veterans frightened junior officials into strict honesty.",
+          "judgementSpoken": "On point two, shooting senior veterans frightened junior officials into strict everyday honesty.",
           "boost": [
             "Bribery in rich cities",
             "Liu Qingshan trial (1952)",
@@ -349,9 +349,9 @@
             "Heavy fines & takeover"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the five antis movement sent workers to audit 450,000 private firms, crushing urban bosses with fines and state takeovers.",
+          "spoken": "Third, the five antis movement saw 450,000 firms checked as workers audited bosses, using heavy fines and takeover orders to break private urban business.",
           "judgementLine": "Turned private firms under state control",
-          "judgementSpoken": "Relentless audits and fines broke independent bosses across Chinese cities.",
+          "judgementSpoken": "On point three, relentless audits and heavy fines broke independent bosses across Chinese cities.",
           "boost": [
             "Five economic offences",
             "Shanghai boss suicides",
@@ -381,7 +381,7 @@
         "winningNodeIndex": 0,
         "headline": "Mass Terror Anchored Every Purge",
         "sub": "Public executions made both anti-campaigns frightening",
-        "introSpoken": "Verdict: mass terror anchored every purge — here's why.",
+        "introSpoken": "Verdict: mass terror anchored every purge. Let's weigh all three.",
         "counter": "The five antis broke rich city bosses economically, allowing socialism to expand without strikes."
       }
     },
@@ -404,9 +404,9 @@
             "Contradictions speech"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Mao feared a revolt like Hungary in 1956, so he invited experts to spot minor official flaws without attacking Party rule.",
+          "spoken": "First, 1956 Hungary revolt fear shaped Mao's reasons, so his Contradictions speech invited gentle feedback from experts to fix flaws without attacking Party rule.",
           "judgementLine": "Expected polite praise, not fierce attacks",
-          "judgementSpoken": "Mao wanted polite warnings against lazy officials, not attacks on himself.",
+          "judgementSpoken": "On point one, Mao Zedong expected polite warnings about officials, not attacks on himself.",
           "boost": [
             "Khrushchev attacked Stalin",
             "Hundred schools slogan",
@@ -439,9 +439,9 @@
             "Qin emperor jibes"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, criticism of communist rule exploded onto Peking University walls in May 1957, attacking censorship, rigged votes, and Party control.",
+          "spoken": "Second, criticism of communist rule filled Peking University dazibao wall posters, raising rigged vote complaints and sharp Qin emperor jibes against Party control.",
           "judgementLine": "Crossed Mao's line against CCP monopoly",
-          "judgementSpoken": "Wall posters crossed Mao's red boundary by attacking Communist Party rule itself.",
+          "judgementSpoken": "Most crucially, point two, wall posters crossed Mao's red limit by attacking Communist Party rule.",
           "boost": [
             "Peking Democracy Wall",
             "Soviet copying criticised",
@@ -474,9 +474,9 @@
             "Ding Ling & Lin Zhao"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Mao ordered Deng Xiaoping to lead the Anti-Rightist purge, setting quotas that banished half a million thinkers to harsh camps.",
+          "spoken": "Third, Deng Xiaoping's Anti-Rightist purge enforced a five per cent quota, with 500,000 sent to camps and writers including Ding Ling and Lin Zhao silenced.",
           "judgementLine": "Silenced experts before the Great Leap",
-          "judgementSpoken": "Silencing China's finest experts set up tragic mistakes just one year later.",
+          "judgementSpoken": "On point three, silencing China's finest experts set up tragic mistakes just one year later.",
           "boost": [
             "Deng Xiaoping ran purge",
             "Loyalty beat exam skill",
@@ -506,7 +506,7 @@
         "winningNodeIndex": 1,
         "headline": "Criticism Crossed Mao's Limit",
         "sub": "Free speech ended once the CCP monopoly was attacked",
-        "introSpoken": "Verdict: fierce criticism crossed Mao's limit — here's why.",
+        "introSpoken": "Verdict: criticism crossed Mao's limit. Let's weigh all three.",
         "counter": "The Anti-Rightist purge caused the lasting harm, silencing honest experts right before the Great Leap."
       }
     },
@@ -529,9 +529,9 @@
             "40% farmland shared out"
           ],
           "color": "#38BDF8",
-          "spoken": "First, attacks on landlordism and the redistribution of land under the 1950 Agrarian Reform Law handed forty per cent of farmland to poor peasants.",
+          "spoken": "First, attacks on landlordism and redistribution of land under the 1950 Agrarian Reform Law used Speak Bitterness trials, seeing 40 per cent of farmland shared out.",
           "judgementLine": "Ended landlord power and tied poor to CCP",
-          "judgementSpoken": "Destroying landlords tied three hundred million peasants tightly to the Party.",
+          "judgementSpoken": "On point one, destroying landlords tied three hundred million peasants tightly to the Party.",
           "boost": [
             "1–2 million landlords died",
             "Rich peasants spared first",
@@ -564,9 +564,9 @@
             "Kept private land deeds"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, moves towards agricultural cooperation began gently, pooling tools inside Mutual Aid Teams and lower-stage agricultural producers' cooperatives.",
+          "spoken": "Second, moves towards agricultural cooperation began gently in 1951 with Mutual Aid Teams and 1953 lower-stage APCs, while peasants kept private land deeds.",
           "judgementLine": "Shared labour gently without seizing deeds",
-          "judgementSpoken": "Voluntary sharing improved tools gently, yet most farmers kept private land.",
+          "judgementSpoken": "On point two, voluntary sharing improved teamwork gently, yet families kept their private plots.",
           "boost": [
             "6–10 homes shared oxen",
             "30–50 farms in APCs",
@@ -599,9 +599,9 @@
             "95% collectivised fast"
           ],
           "color": "#FB7185",
-          "spoken": "Third, causes of change from voluntary to enforced collectivisation came from city grain needs, putting ninety-five per cent into Higher-Stage cooperatives by 1956.",
+          "spoken": "Third, causes of change from voluntary to enforced collectivisation pushed 1955 compulsory orders and 1956 higher-stage APCs, leaving 95 per cent of farms collectivised fast.",
           "judgementLine": "Ended private rent — peasants still resented",
-          "judgementSpoken": "Enforced collectives ended private deeds fast, sparking quiet peasant anger.",
+          "judgementSpoken": "Most crucially, point three, enforced collectives ended private deeds rapidly, sparking quiet peasant resentment.",
           "boost": [
             "Bound-feet insult (1955)",
             "Paid only by work-points",
@@ -631,7 +631,7 @@
         "winningNodeIndex": 2,
         "headline": "1955 Ended Private Farming Fast",
         "sub": "Industry grain demands drove compulsory collectives",
-        "introSpoken": "Verdict: compulsory collectivisation in 1955 brought the sharpest shift — here's why.",
+        "introSpoken": "Verdict: 1955 ended private farming fast. Let's weigh all three.",
         "counter": "The 1950 Land Reform Law mattered most first because it shattered landlord rule permanently."
       }
     },
@@ -654,9 +654,9 @@
             "88% into heavy industry"
           ],
           "color": "#38BDF8",
-          "spoken": "First, the reasons for and targets of the first Five-Year Plan copied Stalin's model, using USSR financial and technical support for 156 heavy projects.",
+          "spoken": "First, under the 1950 Sino-Soviet Treaty, first Five-Year Plan targets used USSR financial and technical support for 156 major projects, putting 88 per cent into heavy industry.",
           "judgementLine": "Built modern steel, coal and rail fast",
-          "judgementSpoken": "Soviet loans and planners turned China toward modern heavy industry rapidly.",
+          "judgementSpoken": "On point one, Soviet loans drove Mao's reasons for building heavy industry rapidly.",
           "boost": [
             "$300m repayable loans",
             "10,000 Soviet engineers",
@@ -689,9 +689,9 @@
             "Wuhan bridge (1957)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, successes of the first Five-Year Plan beat key targets, lifting steel to 5.35 million tonnes and opening the Wuhan Yangtze River Bridge.",
+          "spoken": "Second, successes of the first Five-Year Plan beat goals as steel hit 5.35 million tonnes, coal topped 130 million tonnes, and the Wuhan bridge opened in 1957.",
           "judgementLine": "Output soared 19% yearly with city gains",
-          "judgementSpoken": "Beating coal, steel, and bridge goals transformed China's industrial strength.",
+          "judgementSpoken": "Most decisively, point two, beating steel, coal, and bridge goals transformed China's industrial strength.",
           "boost": [
             "19% yearly growth rate",
             "Changchun motor works",
@@ -724,9 +724,9 @@
             "Poor quality fake stats"
           ],
           "color": "#FB7185",
-          "spoken": "Third, failures of the first Five-Year Plan left families queuing for cloth and soap while farming lagged at four per cent yearly behind booming cities.",
+          "spoken": "Third, failures of the first Five-Year Plan brought soap and cloth shortages, poor quality and fake stats, while farms grew only 4 per cent a year.",
           "judgementLine": "Starved shoppers and frustrated impatient Mao",
-          "judgementSpoken": "Neglecting shops and farms left living standards tight and Mao impatient.",
+          "judgementSpoken": "On point three, neglecting shops and farms left living standards tight and Mao Zedong impatient.",
           "boost": [
             "40m urban population rise",
             "Raw tonnage hid defects",
@@ -756,7 +756,7 @@
         "winningNodeIndex": 1,
         "headline": "Strong Heavy-Industry Breakthrough",
         "sub": "Coal, steel and rail soared despite shop shortages",
-        "introSpoken": "Verdict: the plan delivered a strong heavy-industry breakthrough — here's why.",
+        "introSpoken": "Verdict: a strong heavy-industry breakthrough. Let's weigh all three.",
         "counter": "Lagging 4% farm growth and soap shortages showed success came at ordinary families' expense."
       }
     },
@@ -779,9 +779,9 @@
             "Lysenkoism & Four Pests"
           ],
           "color": "#38BDF8",
-          "spoken": "First, organisation of the commune brought communal living and the abolition of private farming, while Lysenkoism and killing sparrows wrecked harvests.",
+          "spoken": "First, organisation of 26,000 People's Communes brought free canteens, no plots, communal living, and abolition of private farming, while Lysenkoism and Four Pests wrecked harvests.",
           "judgementLine": "Removed incentives and ruined healthy crops",
-          "judgementSpoken": "Giant communes and fake crop science shattered Chinese farming within one year.",
+          "judgementSpoken": "On point one, giant communes and fake crop science shattered Chinese farming within one year.",
           "boost": [
             "Walk on two legs goal",
             "Backyard pig-iron waste",
@@ -814,9 +814,9 @@
             "1,400 experts pulled"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, at the Lushan Conference in 1959, purging Peng Dehuai scared cadres into faking grain numbers while Moscow withdrew 1,400 experts in 1960.",
+          "spoken": "Second, at the 1959 Lushan Conference, Peng Dehuai was purged, sparking fake bumper grain stats while Moscow left with 1,400 experts pulled in 1960.",
           "judgementLine": "Stopped Beijing fixing obvious starvation",
-          "judgementSpoken": "Punishing Peng Dehuai stopped honest warnings and kept doomed policies running.",
+          "judgementSpoken": "Most crucially, point two, silencing Peng Dehuai blocked honest warnings and prolonged deadly mistakes.",
           "boost": [
             "Lin Biao took army post",
             "Seed grain taken away",
@@ -849,9 +849,9 @@
             "30–45 million deaths"
           ],
           "color": "#FB7185",
-          "spoken": "Third, causes and impact of the Great Famine mixed severe droughts and floods with militia cordons, leaving thirty to forty-five million dead.",
+          "spoken": "Third, causes and impact of the Great Famine combined 1959 to 1961 floods and drought with militias trapping hungry villagers, causing 30 to 45 million deaths.",
           "judgementLine": "Weather hurt — politics made it catastrophic",
-          "judgementSpoken": "Bad weather damaged crops, yet man-made cruelty multiplied deaths tenfold.",
+          "judgementSpoken": "On point three, bad weather damaged crops, yet man-made cruelty multiplied deaths tenfold.",
           "boost": [
             "Henan, Anhui & Sichuan",
             "Bark, clay & wild grass",
@@ -881,7 +881,7 @@
         "winningNodeIndex": 1,
         "headline": "Fear & Lushan Turned Errors Fatal",
         "sub": "Silencing Peng Dehuai blocked rescue for three years",
-        "introSpoken": "Verdict: fear after the Lushan Conference turned errors fatal — here's why.",
+        "introSpoken": "Verdict: fear and Lushan turned errors fatal. Let's weigh all three.",
         "counter": "Abolishing private plots and enforcing Lysenkoism broke the harvests before Lushan even met."
       }
     },
@@ -904,9 +904,9 @@
             "Mao stepped back (1962)"
           ],
           "color": "#38BDF8",
-          "spoken": "First, at the 1962 Seven Thousand Cadres Conference, Liu Shaoqi blamed seventy per cent man-made errors, pushing Mao back while pragmatists ran policy.",
+          "spoken": "First, at the Seven Thousand Cadres conference, Liu Shaoqi put 70 per cent man-made blame on error, so Mao Zedong stepped back in 1962 for pragmatists.",
           "judgementLine": "Replaced wild slogans with realistic planning",
-          "judgementSpoken": "Letting pragmatists take daily charge stopped wild slogans ruining recovery.",
+          "judgementSpoken": "On point one, letting pragmatists lead daily policy halted wild slogans damaging recovery.",
           "boost": [
             "Foreign wheat imports",
             "Mao's Second Line exit",
@@ -939,9 +939,9 @@
             "Black-or-white cat line"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, causes of restoration of private farming included starvation and lazy communes, shutting canteens and letting Deng praise any cat that caught mice.",
+          "spoken": "Second, causes of restoration of private farming saw canteens shut forever and private plots restored, while Deng Xiaoping praised his black-or-white cat line.",
           "judgementLine": "Lifted food supply within two harvests",
-          "judgementSpoken": "Personal incentives revived village food output faster than slogans ever did.",
+          "judgementSpoken": "Most decisively, point two, personal incentives revived village food output faster than slogans ever did.",
           "boost": [
             "30-home production teams",
             "Anhui family contracts",
@@ -974,9 +974,9 @@
             "Daqing Oilfield (1965)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, reasons for and features of economic reform closed 25,000 failing workshops, rewarded skilled output, and made China oil self-sufficient at Daqing.",
+          "spoken": "Third, reasons for and features of economic reform saw 25,000 workshops closed, wage bonuses returned, and the Daqing Oilfield giving oil self-sufficiency by 1965.",
           "judgementLine": "Saved factories — yet angered Mao deeply",
-          "judgementSpoken": "Skilled managers rescued industry, yet wage bonuses alarmed Mao politically.",
+          "judgementSpoken": "On point three, skilled managers rescued industry, yet wage bonuses alarmed Mao Zedong politically.",
           "boost": [
             "20m moved back to farms",
             "First atomic bomb (1964)",
@@ -1006,7 +1006,7 @@
         "winningNodeIndex": 1,
         "headline": "Private Incentives Saved Recovery",
         "sub": "Small plots and markets ended famine within two harvests",
-        "introSpoken": "Verdict: restoring private incentives saved China's recovery — here's why.",
+        "introSpoken": "Verdict: private incentives saved recovery. Let's weigh all three.",
         "counter": "Factory reform and Daqing oil mattered long-term, yet starving cities needed food from private plots first."
       }
     },
@@ -1029,9 +1029,9 @@
             "Bypassed Party rivals"
           ],
           "color": "#38BDF8",
-          "spoken": "First, a power struggle pitted Mao against Liu Shaoqi and Deng Xiaoping, whose private plots and bonuses convinced Mao he had lost control.",
+          "spoken": "First, a power struggle pitted Mao Zedong against Liu Shaoqi and Deng Xiaoping, whose dead ancestor complaint and private plots hit Mao, who bypassed Party rivals.",
           "judgementLine": "Fierce rivalry drove Mao to strike back",
-          "judgementSpoken": "Losing daily grip over the Party pushed Mao to destroy his own rivals.",
+          "judgementSpoken": "Most crucially, point one, losing daily grip pushed Mao Zedong to destroy his own rivals.",
           "boost": [
             "Lin Biao & Little Red Book",
             "Jiang Qing in Shanghai",
@@ -1064,9 +1064,9 @@
             "Fear of Soviet copying"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Mao sought the purification of communism through the Socialist Education Movement and the reform of education, fearing softer Soviet-style ways.",
+          "spoken": "Second, purification of communism drove the Socialist Education Movement and the reform of education, fuelled by Mao Zedong's fear of Soviet copying inside softer ministries.",
           "judgementLine": "Wanted youth shaped by class struggle",
-          "judgementSpoken": "Mao feared comfort and exam schools were breeding soft new elites.",
+          "judgementSpoken": "On point two, Mao Zedong feared comfortable exam schools were breeding soft new elites.",
           "boost": [
             "1962–63 village crusade",
             "Officials' kids favoured",
@@ -1099,9 +1099,9 @@
             "Bombard the Headquarters"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Wu Han's play sparked the May Sixteenth Circular purging Beijing's mayor, before Mao's poster urged youth to bombard the headquarters.",
+          "spoken": "Third, Wu Han's Hai Rui play sparked the May 16th Circular of 1966 purging Beijing's mayor, before Mao Zedong's poster cried Bombard the Headquarters.",
           "judgementLine": "Turned elite feud into mass upheaval",
-          "judgementSpoken": "That famous August poster turned a leadership feud into a national uprising.",
+          "judgementSpoken": "On point three, that bold August poster turned a leadership feud into mass upheaval.",
           "boost": [
             "Peng Zhen purged (1966)",
             "Cultural Revolution Group",
@@ -1131,7 +1131,7 @@
         "winningNodeIndex": 0,
         "headline": "Power Struggle Lit the Fire",
         "sub": "Mao struck to reclaim control from Liu and Deng",
-        "introSpoken": "Verdict: the power struggle lit the fire — here's why.",
+        "introSpoken": "Verdict: power struggle lit the fire. Let's weigh all three.",
         "counter": "Mao's fear of losing ideological purity also drove the campaign, shaping its brutal attack on schools."
       }
     },
@@ -1154,9 +1154,9 @@
             "To rebel is justified"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Mao's hold on young people filled the eight mass rallies of 1966, unleashing Red Guard attacks on the four olds.",
+          "spoken": "First, Mao's hold on young people drew 11 million to eight mass rallies, giving free trains, no school, and four olds attacks saying to rebel is justified.",
           "judgementLine": "Turned students into fearless shock troops",
-          "judgementSpoken": "Free trains, closed schools, and Mao's blessing unleashed millions of eager youth.",
+          "judgementSpoken": "Most decisively, point one, free travel and closed schools unleashed millions of fearless teenagers.",
           "boost": [
             "Song Binbin armband",
             "Schools shut nationwide",
@@ -1189,9 +1189,9 @@
             "Lao She driven to death"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Jiang Qing directed the attack on the Chinese Communist Party during the January Storm, while violent struggle sessions spread terror across schools.",
+          "spoken": "Second, Jiang Qing led the attack on the CCP in January 1967's Shanghai Storm, unleashing jet-plane struggle mobs with Lao She driven to death by terror.",
           "judgementLine": "Removed police restraint and city order",
-          "judgementSpoken": "Encouraging attacks on mayors and teachers stripped away every barrier to cruelty.",
+          "judgementSpoken": "On point two, encouraging attacks on mayors and teachers stripped away every barrier to cruelty.",
           "boost": [
             "Radical Cultural Group",
             "January Storm (1967)",
@@ -1224,9 +1224,9 @@
             "Wuhan July 1967 clashes"
           ],
           "color": "#FB7185",
-          "spoken": "Third, growth of anarchy exploded when rival Red Guard gangs raided army depots and fought bloody street battles across Wuhan and Chongqing.",
+          "spoken": "Third, growth of anarchy broke out when rival Red Guard gangs raided army depots for rifles, fighting deadly Wuhan July 1967 clashes across Chinese cities.",
           "judgementLine": "Split China into armed teenage mini-wars",
-          "judgementSpoken": "Once enemies vanished, rival gangs turned rifles and artillery on one another.",
+          "judgementSpoken": "On point three, rival teenage gangs turned stolen rifles and artillery on one another.",
           "boost": [
             "Bloodline vs rebel splits",
             "Army depots raided (1967)",
@@ -1256,7 +1256,7 @@
         "winningNodeIndex": 0,
         "headline": "Mao's Blessing Unleashed the Mob",
         "sub": "Free rallies and police bans removed every brake",
-        "introSpoken": "Verdict: Mao's blessing unleashed the mob — here's why.",
+        "introSpoken": "Verdict: Mao's blessing unleashed the mob. Let's weigh all three.",
         "counter": "Jiang Qing's attack on Party offices turned youth passion into armed nationwide anarchy."
       }
     },
@@ -1279,9 +1279,9 @@
             "Lin Biao crash (1971)"
           ],
           "color": "#38BDF8",
-          "spoken": "First, political effects brought the purging of the Chinese Communist Party, Liu Shaoqi and Deng Xiaoping, plus the shocking rise and fall of Lin Biao.",
+          "spoken": "First, political effects brought purging of 60 per cent of top CCP leaders and Deng, while Liu Shaoqi died in his 1969 cell before Lin Biao's 1971 crash.",
           "judgementLine": "Replaced civil Party with army committees",
-          "judgementSpoken": "Mass purges smashed civilian Party control and shattered trust inside Beijing.",
+          "judgementSpoken": "On point one, purging Deng Xiaoping and Lin Biao's rise and fall shattered civilian control.",
           "boost": [
             "Deng sent to Jiangxi",
             "9th Congress (Apr 1969)",
@@ -1314,9 +1314,9 @@
             "Lost Generation formed"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, social effects split families as children denounced parents, while the impact on education kept 130 million pupils from normal classrooms.",
+          "spoken": "Second, social effects brought a harsh impact on education as colleges shut four years, leaving 130 million who missed schooling as a Lost Generation formed.",
           "judgementLine": "Cost China doctors, teachers and engineers",
-          "judgementSpoken": "Closing colleges for years stole a whole generation of skilled professionals.",
+          "judgementSpoken": "Most crucially, point two, shutting colleges stole a whole generation of doctors and engineers.",
           "boost": [
             "Exams banned until 1977",
             "Class label entry rule",
@@ -1349,9 +1349,9 @@
             "Grain stayed steady"
           ],
           "color": "#FB7185",
-          "spoken": "Third, economic effects saw industry drop fourteen per cent after the removal of technicians, yet the move to the countryside left the impact on farming steady.",
+          "spoken": "Third, economic effects saw removal of technicians as industry experts swept floors, so 1967 output fell 14 per cent, yet in the countryside grain stayed steady.",
           "judgementLine": "Factories stalled — no 1958-style famine",
-          "judgementSpoken": "Factory output slumped badly, yet villages avoided another Great Famine.",
+          "judgementSpoken": "On point three, industry slumped after rural moves, yet the impact on farming avoided famine.",
           "boost": [
             "Railways clogged free",
             "Engineers humiliated",
@@ -1381,7 +1381,7 @@
         "winningNodeIndex": 1,
         "headline": "Lost Generation Was Deepest Scar",
         "sub": "130m missed schooling — damage outlasted purges",
-        "introSpoken": "Verdict: scarring a whole generation of learners was the deepest shift — here's why.",
+        "introSpoken": "Verdict: the Lost Generation was the deepest scar. Let's weigh all three.",
         "counter": "Purging 60% of leaders and Lin Biao's 1971 death shook Beijing most immediately, breaking faith in Mao."
       }
     },
@@ -1404,9 +1404,9 @@
             "17m zhiqing sent rural"
           ],
           "color": "#38BDF8",
-          "spoken": "First, restoration of order by the People's Liberation Army ended Red Guard fighting in 1968, launching the Up to the mountains and down to the villages campaign.",
+          "spoken": "First, 1968 PLA campus takeovers and border clash fears sent 17 million zhiqing rural, restoring order via Up to the mountains and down to the villages.",
           "judgementLine": "Cleared streets and ended gang warfare",
-          "judgementSpoken": "Soldiers disarmed teenage factions and emptied volatile cities onto distant farms.",
+          "judgementSpoken": "On point one, PLA restoration and that rural campaign disarmed teenage factions across volatile cities.",
           "boost": [
             "Tsinghua teams disarmed",
             "Soviet border skirmish",
@@ -1439,9 +1439,9 @@
             "Four Modernisations"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, the increased influence of Zhou Enlai welcomed President Nixon in 1972 and brought the return to power of Deng Xiaoping to rebuild China.",
+          "spoken": "Second, Zhou Enlai's increased influence secured the 1972 Nixon Beijing visit and Deng Xiaoping's 1973 to 1974 return to power, backing the Four Modernisations.",
           "judgementLine": "Prepared China's practical recovery path",
-          "judgementSpoken": "Zhou Enlai and Deng Xiaoping steadied government while radicals kept propaganda.",
+          "judgementSpoken": "On point two, Zhou Enlai and Deng Xiaoping steadied government while radicals kept propaganda.",
           "boost": [
             "Nixon visit (Feb 1972)",
             "Four Modernisations",
@@ -1474,9 +1474,9 @@
             "Deng won by 1978"
           ],
           "color": "#FB7185",
-          "spoken": "Third, after the death of Mao in September 1976, Hua Guofeng arrested the Gang of Four within weeks, ending Cultural Revolution turmoil.",
+          "spoken": "Third, after Mao died on 9 September 1976, Hua Guofeng had the Gang of Four arrested within weeks, clearing the path until Deng won by 1978.",
           "judgementLine": "Ended ten radical years without gunfire",
-          "judgementSpoken": "Arresting the Gang of Four closed ten bitter years without a single shot fired.",
+          "judgementSpoken": "Most crucially, point three, the Gang of Four's fall ended ten bitter years bloodlessly.",
           "boost": [
             "Four Shanghai radicals",
             "6 Oct 1976 bloodless coup",
@@ -1506,7 +1506,7 @@
         "winningNodeIndex": 2,
         "headline": "Mao's Death Ended Radical Power",
         "sub": "Without Mao's shield, the Gang fell in four weeks",
-        "introSpoken": "Verdict: Mao's death finally broke radical power — here's why.",
+        "introSpoken": "Verdict: Mao's death ended radical power. Let's weigh all three.",
         "counter": "PLA intervention in 1968 had already ended Red Guard street anarchy eight years before Mao died."
       }
     },
@@ -1529,9 +1529,9 @@
             "1bn Little Red Books"
           ],
           "color": "#38BDF8",
-          "spoken": "First, propaganda, censorship, and the cult of Mao flooded every home with posters, jammed foreign radio, and distributed one billion Little Red Books.",
+          "spoken": "First, propaganda, censorship, and the cult of Mao used loudspeakers and posters, left BBC jammed beside Xinhua, and printed one billion Little Red Books.",
           "judgementLine": "Shaped daily beliefs from childhood upward",
-          "judgementSpoken": "Nonstop slogans and strict censorship closed off every outside view.",
+          "judgementSpoken": "On point one, nonstop slogans and strict censorship shut out every independent outside view.",
           "boost": [
             "Chen Boda's department",
             "Morning bows & badges",
@@ -1564,9 +1564,9 @@
             "Danwei & street watches"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, thought control ran through workplace self-criticism meetings, secret dang'an personal dossiers, and neighbourhood street committees watching daily life.",
+          "spoken": "Second, everyday thought control worked through self-criticism sessions, secret dang'an dossiers, and danwei and street watches that kept every Chinese household under constant scrutiny.",
           "judgementLine": "Turned neighbours and workmates into spies",
-          "judgementSpoken": "Mutual fear forced colleagues to police each other every single week.",
+          "judgementSpoken": "Most decisively, point two, mutual fear forced neighbours and colleagues to police one another.",
           "boost": [
             "Confess doubts aloud",
             "Family class labels",
@@ -1599,9 +1599,9 @@
             "14-hour forced labour"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the Reform Through Labour system built over one thousand laogai camps across deserts and mines, forcing ten million inmates into hard labour.",
+          "spoken": "Third, the Reform Through Labour system built over 1,000 prison camps, holding 10 million inmates at peak on brutal 14-hour forced labour shifts across deserts.",
           "judgementLine": "Terrified dissenters and fed cheap output",
-          "judgementSpoken": "Harsh prison camps crushed rebels physically while supplying cheap coal and goods.",
+          "judgementSpoken": "On point three, harsh prison camps crushed dissenters physically while supplying cheap forced output.",
           "boost": [
             "1954 Laogai regulations",
             "14-hour camp shifts",
@@ -1631,7 +1631,7 @@
         "winningNodeIndex": 1,
         "headline": "Everyday Thought Control Trapped Minds",
         "sub": "Files and self-criticism worked silently every week",
-        "introSpoken": "Verdict: everyday thought control trapped citizens most effectively — here's why.",
+        "introSpoken": "Verdict: everyday thought control trapped minds. Let's weigh all three.",
         "counter": "Laogai camps backed up thought control with real terror, punishing anyone who refused to conform."
       }
     },
@@ -1654,9 +1654,9 @@
             "400,000 divorce bids"
           ],
           "color": "#38BDF8",
-          "spoken": "First, causes of changes in the status of women included ending foot binding and passing the 1950 Marriage Law, sparking 400,000 divorce petitions.",
+          "spoken": "First, causes of changes in the status of women saw foot binding banned and the 1950 Marriage Law passed, sparking 400,000 divorce bids.",
           "judgementLine": "Ended child brides and gave legal rights",
-          "judgementSpoken": "Outlawing foot binding and arranged marriage won women real new legal rights.",
+          "judgementSpoken": "Most crucially, point one, banning foot binding and forced marriage won women legal rights.",
           "boost": [
             "Hold up half the sky",
             "Equal property & widows",
@@ -1689,9 +1689,9 @@
             "1958 mess halls failed"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, changes in family life in towns and countryside saw urban women reach thirty per cent of jobs, while collectivisation and communes disrupted elders.",
+          "spoken": "Second, family life changed in towns and countryside as women hit 30 per cent of urban jobs, danwei gave nurseries, and 1958 mess halls failed.",
           "judgementLine": "Cut elder power and widened work roles",
-          "judgementSpoken": "Work units and collectives weakened elders while opening jobs to millions of women.",
+          "judgementSpoken": "On point two, collectivisation and communes weakened elders while work units opened jobs to women.",
           "boost": [
             "Loss of ancestral land",
             "Danwei replaced family",
@@ -1724,9 +1724,9 @@
             "Full-time double burden"
           ],
           "color": "#FB7185",
-          "spoken": "Third, deep limits remained: communes paid women eight work-points to men's ten, under thirteen per cent of Party members were female, and housework stayed.",
+          "spoken": "Third, deep limits kept women at 8 versus 10 work-points and under 13 per cent of CCP members female, leaving mothers a full-time double burden.",
           "judgementLine": "Mothers worked full shifts plus all chores",
-          "judgementSpoken": "Unfair pay and unpaid housework meant equality remained unfinished beneath slogans.",
+          "judgementSpoken": "On point three, unfair pay and unpaid housework kept equality incomplete beneath bold slogans.",
           "boost": [
             "8 vs 10 work-points",
             "Under 13% CCP female",
@@ -1756,7 +1756,7 @@
         "winningNodeIndex": 0,
         "headline": "Legal Rights Were Real Breakthrough",
         "sub": "Yet pay gaps and housework kept equality incomplete",
-        "introSpoken": "Verdict: new legal rights marked the biggest shift — here's why.",
+        "introSpoken": "Verdict: legal rights were a real breakthrough. Let's weigh all three.",
         "counter": "Eight-to-ten work-points and the exhausting double burden show old gender limits persisted firmly."
       }
     },
@@ -1779,9 +1779,9 @@
             "Literacy 20% to 70%"
           ],
           "color": "#38BDF8",
-          "spoken": "First, causes of changes in education brought free schools, simplified writing, and Pinyin in 1958, lifting growth in literacy from twenty to seventy per cent.",
+          "spoken": "First, causes of changes in education saw over 500 symbols simplified and 1958 Hanyu Pinyin adopted, lifting growth in literacy from 20 per cent to 70 per cent.",
           "judgementLine": "Opened reading to hundreds of millions",
-          "judgementSpoken": "Simpler letters and night schools lifted reading rates dramatically across villages.",
+          "judgementSpoken": "On point one, simpler writing and night schools raised reading rates dramatically across villages.",
           "boost": [
             "80% rural illiteracy 1949",
             "Zhou Youguang's team",
@@ -1814,9 +1814,9 @@
             "Lifespan 35 to 65 yrs"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, causes of changes in health provision trained one million barefoot doctors, delivering big successes and real failures of healthcare reform.",
+          "spoken": "Second, health provision trained one million barefoot doctors with mass hygiene campaigns, raising lifespan 35 to 65 years, showing successes and failures of healthcare reform.",
           "judgementLine": "Halved infant deaths with low-cost care",
-          "judgementSpoken": "Basic vaccines and village clinics saved millions of lives at tiny cost.",
+          "judgementSpoken": "Most decisively, point two, basic vaccines and village clinics saved millions at tiny cost.",
           "boost": [
             "Ministry of Gentlemen jibe",
             "Vaccines & snail-fever",
@@ -1849,9 +1849,9 @@
             "Medical colleges shut"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the collapse of education after 1966 shut colleges, banned exams, and closed medical schools while over one hundred million pupils lost schooling.",
+          "spoken": "Third, the collapse of education brought a 1966 exam ban and medical colleges shut, while over 100 million pupils missed lessons for years.",
           "judgementLine": "Undid progress and hurt skilled care",
-          "judgementSpoken": "Ideological purges wrecked higher learning and crippled China's supply of doctors.",
+          "judgementSpoken": "On point three, ideological purges wrecked higher learning and cut China's supply of doctors.",
           "boost": [
             "Bourgeois expert attacks",
             "3-year farm degrees",
@@ -1881,7 +1881,7 @@
         "winningNodeIndex": 1,
         "headline": "Rural Health Gains Saved Millions",
         "sub": "Lifespan doubled nearly to 65 despite later limits",
-        "introSpoken": "Verdict: rural healthcare brought the biggest lasting shift — here's why.",
+        "introSpoken": "Verdict: rural health gains saved millions. Let's weigh all three.",
         "counter": "Collapsing schools after 1966 wrecked higher learning and trained doctors for an entire generation."
       }
     },
@@ -1904,9 +1904,9 @@
             "Jiang Qing's 8 operas"
           ],
           "color": "#38BDF8",
-          "spoken": "First, causes of attacks on traditional culture smashed old operas to clear minds for the imposition of revolutionary art by Jiang Qing.",
+          "spoken": "First, attacks on traditional culture hit old operas and halls during 1966 Four Olds raids, driving the imposition of revolutionary art via Jiang Qing's eight operas.",
           "judgementLine": "Replaced rich art with Party propaganda",
-          "judgementSpoken": "Erasing old songs and plays left pure loyalty as China's only permitted story.",
+          "judgementSpoken": "Most crucially, point one, the causes behind cultural attacks left Party loyalty as China's only story.",
           "boost": [
             "Old operas & clan halls",
             "Shakespeare & Mozart ban",
@@ -1939,9 +1939,9 @@
             "Ancestor tablets smashed"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, attacks on Confucianism, Buddhism, and ancestor worship hit Qufu, Tibetan monasteries, and home spirit tablets to crush obedience to elders.",
+          "spoken": "Second, attacks on Confucianism, Buddhism, and ancestor worship saw Qufu's temple vandalised, Tibet monasteries hit, and ancestor tablets smashed to weaken elder loyalty.",
           "judgementLine": "Fought rival loyalties inside every home",
-          "judgementSpoken": "Native beliefs taught respect for elders and spirits, rivalling loyalty to Mao.",
+          "judgementSpoken": "On point two, native beliefs taught respect for elders and spirits, rivalling Mao Zedong.",
           "boost": [
             "1973–74 Confucius attack",
             "1959 Tibet uprising",
@@ -1974,9 +1974,9 @@
             "Xinjiang mosques shut"
           ],
           "color": "#FB7185",
-          "spoken": "Third, attacks on Christianity expelled foreign missionaries under Three-Self committees, while attacks on Islam shut mosques across Xinjiang and Ningxia.",
+          "spoken": "Third, attacks on Christianity saw foreign missionaries expelled under Three-Self church rule, while attacks on Islam kept Xinjiang mosques shut to curb border identity.",
           "judgementLine": "Blocked foreign ties and border identity",
-          "judgementSpoken": "Beijing feared foreign churches and border faiths threatened Party unity.",
+          "judgementSpoken": "On point three, Beijing feared foreign churches and border faiths threatened Communist unity.",
           "boost": [
             "Korean War suspicion",
             "Bibles burnt & hidden",
@@ -2006,7 +2006,7 @@
         "winningNodeIndex": 0,
         "headline": "Total Loyalty Drove Cultural War",
         "sub": "Old art and five faiths rivalled CCP authority",
-        "introSpoken": "Verdict: demanding total loyalty drove every cultural attack — here's why.",
+        "introSpoken": "Verdict: total loyalty drove cultural war. Let's weigh all three.",
         "counter": "Strategic fears of foreign spies and western borders specifically intensified attacks on Christianity and Islam."
       }
     }

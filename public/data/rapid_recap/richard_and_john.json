@@ -10,7 +10,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 12,
-  "totalDurationSec": 808.2,
+  "totalDurationSec": 888.6,
   "lessons": [
     {
       "id": "lesson_1",
@@ -20,8 +20,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Feudalism & the Church Hold Power?",
       "audioPath": "/audio/rapid_recap/richard_and_john/rapid_map_lesson_1.mp3",
-      "totalAudioDuration": 60.29,
-      "avgWpm": 160.2,
+      "totalAudioDuration": 72.66,
+      "avgWpm": 142,
       "nodes": [
         {
           "tag": "FEUDAL HIERARCHY",
@@ -134,58 +134,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.643,
-          "voiceEnd": 5.517,
+          "dur": 6.412,
+          "voiceEnd": 5.919,
           "spoken": "Why did the feudal system and the medieval Church hold England together between 1189 and 1216?"
         },
         {
           "stageIdx": 1,
-          "start": 5.643,
-          "dur": 10.09,
-          "voiceEnd": 9.95,
-          "spoken": "First, the feudal hierarchy tied landholding to oaths: two hundred barons knelt in homage, supplying forty days of knight service, while unfree villeins owed unpaid labour service."
+          "start": 6.412,
+          "dur": 11.5,
+          "voiceEnd": 11.08,
+          "spoken": "First, the feudal hierarchy tied landholding to oaths. Two hundred barons knelt in homage, supplying forty days of knight service, while villeins owed unpaid labour service."
         },
         {
           "stageIdx": 2,
-          "start": 15.733,
-          "dur": 10.03,
-          "voiceEnd": 9.89,
-          "spoken": "Second, forfeiture gave kings terrifying leverage: any baron who broke his homage oath risked losing every acre under treason law, while wardship and noble marriages brought extra Crown profits."
+          "start": 17.912,
+          "dur": 12.47,
+          "voiceEnd": 12.05,
+          "spoken": "Second, forfeiture of estates punished oath-breaking as treason. Any baron breaking homage risked losing his lands, while wardship and noble marriages brought kings extra feudal profits."
         },
         {
           "stageIdx": 3,
-          "start": 25.763,
-          "dur": 10.67,
-          "voiceEnd": 10.43,
-          "spoken": "Third, the role and influence of the Church spanned a fifth of England’s farmland; Latin-literate clergy staffed royal government, yet bishops ultimately owed obedience to the Pope in Rome."
+          "start": 30.382,
+          "dur": 9.343,
+          "voiceEnd": 8.548,
+          "spoken": "Third, the Church's role and influence covered a fifth of English land. Clergy ran royal courts, yet bishops kept vital ties to the Pope in Rome."
         },
         {
           "stageIdx": 4,
-          "start": 36.433,
-          "dur": 4.98,
-          "voiceEnd": 4.84,
-          "spoken": "Verdict: feudal landholding and homage anchored everything first — here’s why."
+          "start": 39.725,
+          "dur": 4.18,
+          "voiceEnd": 3.8,
+          "spoken": "Verdict: feudal duty anchored everything. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 41.413,
-          "dur": 5.777,
-          "voiceEnd": 5.637,
-          "spoken": "Every acre carried clear obligations, binding nobles, knights, and peasants into one pyramid of duty."
+          "start": 43.905,
+          "dur": 6.26,
+          "voiceEnd": 5.88,
+          "spoken": "Most crucially, point one, feudal land oaths bound kings, barons, knights, and peasants together."
         },
         {
           "stageIdx": 6,
-          "start": 47.191,
-          "dur": 6.57,
-          "voiceEnd": 6.43,
-          "spoken": "Strict forfeiture stopped reckless rebellion, yet any king who abused feudal rules risked furious baronial resentment."
+          "start": 50.165,
+          "dur": 6.06,
+          "voiceEnd": 5.68,
+          "spoken": "On point two, strict forfeiture kept ambitious lords wary, yet abuse sparked bitter anger."
         },
         {
           "stageIdx": 7,
-          "start": 53.761,
-          "dur": 6.525,
-          "voiceEnd": 6.385,
-          "spoken": "The Church blessed royal rule and trained Crown clerks, yet dual loyalty to Rome left explosive conflict waiting."
+          "start": 56.225,
+          "dur": 6.045,
+          "voiceEnd": 5.556,
+          "spoken": "On point three, the Church supported royal rule, yet dual loyalty to Rome risked clashes."
+        },
+        {
+          "stageIdx": 8,
+          "start": 62.27,
+          "dur": 10.39,
+          "voiceEnd": 9.64,
+          "spoken": "Or argue: The Church controlled a fifth of farmland, literacy, and salvation itself, meaning kings could not govern or keep order without papal and clerical support."
         }
       ]
     },
@@ -197,8 +204,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Was Richard Backed While John Lost Trust?",
       "audioPath": "/audio/rapid_recap/richard_and_john/rapid_map_lesson_2.mp3",
-      "totalAudioDuration": 64.51,
-      "avgWpm": 163.7,
+      "totalAudioDuration": 75.3,
+      "avgWpm": 135.5,
       "nodes": [
         {
           "tag": "SACRED KINGSHIP",
@@ -311,58 +318,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.71,
-          "voiceEnd": 5.57,
+          "dur": 6.1,
+          "voiceEnd": 5.6,
           "spoken": "Why did Richard I command fierce loyalty while King John’s disputed succession stained his rule?"
         },
         {
           "stageIdx": 1,
-          "start": 5.71,
-          "dur": 12.39,
-          "voiceEnd": 12.25,
-          "spoken": "First, medieval kingship set strict duties, rights, and rituals: anointed with holy chrism at Westminster, a king swore a threefold coronation oath to defend the realm, protect the Church, and deliver honest justice."
+          "start": 6.1,
+          "dur": 12.16,
+          "voiceEnd": 11.74,
+          "spoken": "First, kingship combined duties, rights, and rituals. At a holy chrism coronation, rulers swore a threefold royal oath to defend England, protect the Church, and judge fairly."
         },
         {
           "stageIdx": 2,
-          "start": 18.1,
-          "dur": 11.858,
-          "voiceEnd": 11.724,
-          "spoken": "Second, Richard I held a clean claim to the throne as Henry II’s eldest surviving son, freed Eleanor of Aquitaine, and kept loyalty through his bold character despite spending only six months in England."
+          "start": 18.26,
+          "dur": 10.45,
+          "voiceEnd": 10.03,
+          "spoken": "Second, Richard the First secured the throne as eldest surviving son, freed Eleanor in 1189, and showed bold character despite only six months in England."
         },
         {
           "stageIdx": 3,
-          "start": 29.958,
-          "dur": 12.94,
-          "voiceEnd": 12.7,
-          "spoken": "Third, John’s rival claim to the throne clashed with Prince Arthur of Brittany; Eleanor and Marshal secured his crown in May 1199, yet John’s suspicious character and the April 1203 murder of Prince Arthur shocked Christendom."
+          "start": 28.71,
+          "dur": 12.38,
+          "voiceEnd": 11.58,
+          "spoken": "Third, John's rival Prince Arthur contested his claim. Moody, petty, and cruel in character, John had Arthur killed in April 1203, a murder shocking Norman barons."
         },
         {
           "stageIdx": 4,
-          "start": 42.898,
-          "dur": 5.39,
-          "voiceEnd": 5.25,
-          "spoken": "Verdict: John’s cruel murder of Prince Arthur poisoned his reign first — here’s why."
+          "start": 41.09,
+          "dur": 4.5,
+          "voiceEnd": 4.12,
+          "spoken": "Verdict: Arthur's murder poisoned John's rule. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 48.288,
-          "dur": 5.777,
-          "voiceEnd": 5.637,
-          "spoken": "Coronation rituals made royal power look sacred, yet barons judged kings harshly when duties failed."
+          "start": 45.59,
+          "dur": 5.94,
+          "voiceEnd": 5.56,
+          "spoken": "On point one, sacred coronation oaths set God's standard, so barons judged failures harshly."
         },
         {
           "stageIdx": 6,
-          "start": 54.065,
-          "dur": 5.08,
-          "voiceEnd": 4.94,
-          "spoken": "Barons excused Richard’s absences and taxes because his courage kept every French province safe."
+          "start": 51.53,
+          "dur": 6.06,
+          "voiceEnd": 5.68,
+          "spoken": "On point two, Richard's victories made barons forgive heavy absences and rising war taxes."
         },
         {
           "stageIdx": 7,
-          "start": 59.145,
-          "dur": 5.369,
-          "voiceEnd": 5.229,
-          "spoken": "Murdering a teenage nephew shattered Norman trust and turned doubtful nobles towards King Philip II."
+          "start": 57.59,
+          "dur": 6.98,
+          "voiceEnd": 6.48,
+          "spoken": "Most crucially, point three, murdering his teenage nephew shattered trust and pushed nobles towards France."
+        },
+        {
+          "stageIdx": 8,
+          "start": 64.57,
+          "dur": 10.73,
+          "voiceEnd": 9.98,
+          "spoken": "Or argue: Richard inherited an undisputed claim as eldest surviving son and won crusading glory, giving him legitimacy that John lacked even before 1203."
         }
       ]
     },
@@ -374,8 +388,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Royal Rule & Taxes Strain England?",
       "audioPath": "/audio/rapid_recap/richard_and_john/rapid_map_lesson_3.mp3",
-      "totalAudioDuration": 68.76,
-      "avgWpm": 148.3,
+      "totalAudioDuration": 74.18,
+      "avgWpm": 136.7,
       "nodes": [
         {
           "tag": "ABSENCE VS PRESENCE",
@@ -488,58 +502,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.495,
-          "voiceEnd": 5.364,
+          "dur": 6.144,
+          "voiceEnd": 5.65,
           "spoken": "Why did royal government run smoothly under absent Richard yet breed fury under present King John?"
         },
         {
           "stageIdx": 1,
-          "start": 5.495,
-          "dur": 14.96,
-          "voiceEnd": 14.82,
-          "spoken": "First, when Richard was absent from 1189 to 1199, England was governed smoothly by Chief Justiciar Hubert Walter; during John’s continued presence from 1199 to 1216, he rode thirty miles a day keeping strict Chancery Rolls."
+          "start": 6.144,
+          "dur": 10.22,
+          "voiceEnd": 9.8,
+          "spoken": "First, when Richard was absent, Hubert Walter governed England from 1193. During John's continued presence, he rode 30 miles a day keeping new Chancery Rolls."
         },
         {
           "stageIdx": 2,
-          "start": 20.455,
-          "dur": 12.54,
-          "voiceEnd": 12.4,
-          "spoken": "Second, royal revenues relied on the royal demesne—Crown farms, forests, and ports—collected by sheriffs reporting to Westminster’s Exchequer with tally sticks; both kings sold sheriffdoms to greedy captains."
+          "start": 16.364,
+          "dur": 10.72,
+          "voiceEnd": 10.3,
+          "spoken": "Second, royal revenues depended on royal demesne rents, collected by sheriffs using Exchequer tally sticks, though both kings sold sheriffdom offices to greedy outsiders."
         },
         {
           "stageIdx": 3,
-          "start": 32.995,
-          "dur": 13.15,
-          "voiceEnd": 12.91,
-          "spoken": "Third, John stretched feudal incidents to extremes, demanding eleven scutages and crushing reliefs; in 1207 his tax on moveables and income collected one-thirteenth of goods, raising sixty thousand pounds without invading France."
+          "start": 27.084,
+          "dur": 12.531,
+          "voiceEnd": 11.719,
+          "spoken": "Third, John abused feudal incidents, charging eleven brutal scutages and crushing feudal reliefs. His 1207 tax on moveables and income raised £60,000 without invading France."
         },
         {
           "stageIdx": 4,
-          "start": 46.145,
-          "dur": 5.77,
-          "voiceEnd": 5.63,
-          "spoken": "Verdict: record feudal taxes and the 1207 Thirteenth broke trust first — here’s why."
+          "start": 39.615,
+          "dur": 4.52,
+          "voiceEnd": 4.14,
+          "spoken": "Verdict: record taxes broke feudal trust. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 51.915,
-          "dur": 6.253,
-          "voiceEnd": 6.113,
-          "spoken": "Constant supervision pleased townsfolk seeking justice, yet left great earls zero buffer from John’s demands."
+          "start": 44.135,
+          "dur": 6.59,
+          "voiceEnd": 6.21,
+          "spoken": "On point one, constant royal supervision left earls facing John directly without any minister buffer."
         },
         {
           "stageIdx": 6,
-          "start": 58.169,
-          "dur": 5.301,
-          "voiceEnd": 5.161,
-          "spoken": "Selling sheriffdoms forced outsiders to squeeze villagers relentlessly just to earn back their outlay."
+          "start": 50.725,
+          "dur": 6.06,
+          "voiceEnd": 5.68,
+          "spoken": "On point two, selling sheriffdoms forced outsiders to squeeze villagers for every possible fine."
         },
         {
           "stageIdx": 7,
-          "start": 63.47,
-          "dur": 5.291,
-          "voiceEnd": 5.151,
-          "spoken": "Charging record taxes for wars that never sailed convinced England its king broke feudal custom."
+          "start": 56.785,
+          "dur": 6.74,
+          "voiceEnd": 6.24,
+          "spoken": "Most crucially, point three, demanding record taxes without invading France broke custom across England."
+        },
+        {
+          "stageIdx": 8,
+          "start": 63.525,
+          "dur": 10.66,
+          "voiceEnd": 9.91,
+          "spoken": "Or argue: John’s constant presence after 1204 removed the buffer Hubert Walter once gave Richard, forcing angry earls to blame the king face-to-face for every grievance."
         }
       ]
     },
@@ -551,8 +572,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Peasant, Town & Jewish Lives Differ?",
       "audioPath": "/audio/rapid_recap/richard_and_john/rapid_map_lesson_4.mp3",
-      "totalAudioDuration": 65.51,
-      "avgWpm": 165.8,
+      "totalAudioDuration": 78.19,
+      "avgWpm": 139.7,
       "nodes": [
         {
           "tag": "COUNTRYSIDE (90%)",
@@ -665,58 +686,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 7.368,
-          "voiceEnd": 7.241,
+          "dur": 8.172,
+          "voiceEnd": 7.682,
           "spoken": "Why did life in the countryside, towns, and Jewish communities differ so sharply—and why did Jews face pogroms and tax abuse?"
         },
         {
           "stageIdx": 1,
-          "start": 7.368,
-          "dur": 12.03,
-          "voiceEnd": 11.89,
-          "spoken": "First, nine out of ten English subjects lived in the countryside; peasant agriculture worked narrow open-field strips on wheat, barley, and fallow rotations while paying manor fees and risking hunger after wet summers."
+          "start": 8.172,
+          "dur": 10.43,
+          "voiceEnd": 10.01,
+          "spoken": "First, nine in ten people lived rurally in the countryside. Peasant life relied on agriculture through strip farming and fallow rotation, paying manor mill and oven fees."
         },
         {
           "stageIdx": 2,
-          "start": 19.398,
-          "dur": 10.64,
-          "voiceEnd": 10.5,
-          "spoken": "Second, growing towns drove England’s economy: runaway villeins gained freedom after a year and a day, craft guilds exported Yorkshire and Cotswold wool, and kings sold town charters for ready silver."
+          "start": 18.602,
+          "dur": 11.93,
+          "voiceEnd": 11.51,
+          "spoken": "Second, growing towns shaped England's economy. Runaway villeins won year-and-a-day freedom, craft guilds drove wool exports abroad, and cash-hungry kings sold royal charters for ready silver."
         },
         {
           "stageIdx": 3,
-          "start": 30.038,
-          "dur": 14.52,
-          "voiceEnd": 14.28,
-          "spoken": "Third, around four thousand Jews lived as royal wards allowed a role in moneylending; antisemitism sparked the 1189–90 pogroms at Richard’s coronation and York, followed by ruthless royal exploitation via taxes like the 1210 Bristol tallage."
+          "start": 30.532,
+          "dur": 14.123,
+          "voiceEnd": 13.318,
+          "spoken": "Third, legal status made Jews Crown wards and moneylenders. Antisemitism sparked 1189 to 1190 Richard's coronation and York pogroms, then royal exploitation via taxes including 1210's 66,000-mark tax."
         },
         {
           "stageIdx": 4,
-          "start": 44.558,
-          "dur": 5.191,
-          "voiceEnd": 5.051,
-          "spoken": "Verdict: legal dependence on the Crown exposed Jews to the harshest abuse — here’s why."
+          "start": 44.655,
+          "dur": 5.26,
+          "voiceEnd": 4.88,
+          "spoken": "Verdict: legal status exposed Jews to abuse. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 49.75,
-          "dur": 5.302,
-          "voiceEnd": 5.172,
-          "spoken": "Unfree villeins fed the realm yet depended wholly on harvest weather and their lord’s rules."
+          "start": 49.915,
+          "dur": 5.922,
+          "voiceEnd": 5.548,
+          "spoken": "On point one, unfree villeins fed England yet depended entirely on harvests and manor rules."
         },
         {
           "stageIdx": 6,
-          "start": 55.052,
-          "dur": 4.815,
-          "voiceEnd": 4.675,
-          "spoken": "Trade turned towns into silver-rich hubs where burghers bought self-government straight from the Crown."
+          "start": 55.837,
+          "dur": 5.38,
+          "voiceEnd": 5,
+          "spoken": "On point two, trade enriched growing towns where burghers bought freedom straight from kings."
         },
         {
           "stageIdx": 7,
-          "start": 59.867,
-          "dur": 5.647,
-          "voiceEnd": 5.517,
-          "spoken": "Crown protection turned into ruthless extortion once kings saw Jewish loans as a private cash reserve."
+          "start": 61.217,
+          "dur": 6.78,
+          "voiceEnd": 6.28,
+          "spoken": "Most crucially, point three, Crown ownership trapped Jews between violent debt hatred and royal extortion."
+        },
+        {
+          "stageIdx": 8,
+          "start": 67.997,
+          "dur": 10.19,
+          "voiceEnd": 9.44,
+          "spoken": "Or argue: Town charters and wool guilds steadily built wealth and freedom for Christian burghers, showing medieval society could reward trade even while exploiting outsiders."
         }
       ]
     },
@@ -728,8 +756,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did England Answer the Call to Crusade?",
       "audioPath": "/audio/rapid_recap/richard_and_john/rapid_map_lesson_5.mp3",
-      "totalAudioDuration": 65.36,
-      "avgWpm": 155.1,
+      "totalAudioDuration": 71.61,
+      "avgWpm": 145.8,
       "nodes": [
         {
           "tag": "CONCEPT & ATTITUDES",
@@ -842,58 +870,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.649,
-          "voiceEnd": 5.517,
+          "dur": 6.5,
+          "voiceEnd": 6.006,
           "spoken": "Why did medieval England answer the call to crusade, and who marched inside Richard’s crusading army?"
         },
         {
           "stageIdx": 1,
-          "start": 5.649,
-          "dur": 12.56,
-          "voiceEnd": 12.42,
-          "spoken": "First, the concept of crusade fused devout pilgrimage with holy war backed by a papal indulgence; in England, Baldwin’s preaching moved three thousand Welshmen, though the 1188 Saladin Tithe sparked bitter caution."
+          "start": 6.5,
+          "dur": 10.3,
+          "voiceEnd": 9.88,
+          "spoken": "First, the concept of crusade mixed pilgrimage and holy war with a full crusade indulgence, shaping attitudes in England alongside resentment of the 1188 Saladin Tithe."
         },
         {
           "stageIdx": 2,
-          "start": 18.209,
-          "dur": 11.627,
-          "voiceEnd": 11.487,
-          "spoken": "Second, the English crusading army included earls and knights, backed by thousands of archers, crossbowmen, siege miners, over a hundred coastal supply ships, and camp women serving as pilgrims and laundresses."
+          "start": 16.8,
+          "dur": 9.65,
+          "voiceEnd": 9.23,
+          "spoken": "Second, the English crusading army combined knights with archers and siege miners, over 100 coastal ships, and women pilgrims and nurses who kept soldiers healthy."
         },
         {
           "stageIdx": 3,
-          "start": 29.836,
-          "dur": 12.15,
-          "voiceEnd": 11.91,
-          "spoken": "Third, asking why they went reveals faith first alongside frozen mortgage interest and wages; Richard enforced harsh naval discipline at Chinon while the Templars and Hospitallers guarded English silver and castles."
+          "start": 26.45,
+          "dur": 11.16,
+          "voiceEnd": 10.36,
+          "spoken": "Third, explaining why they went combines fear of Hell and salvation with debt interest frozen by law, strict Chinon law for ships, and Templars guarding funds."
         },
         {
           "stageIdx": 4,
-          "start": 41.986,
-          "dur": 5.42,
-          "voiceEnd": 5.28,
-          "spoken": "Verdict: religious faith and papal indulgences powered the crusade first — here’s why."
+          "start": 37.61,
+          "dur": 4.58,
+          "voiceEnd": 4.2,
+          "spoken": "Verdict: religious faith powered the crusade. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 47.406,
-          "dur": 6.321,
-          "voiceEnd": 6.176,
-          "spoken": "Spiritual rewards thrilled pious recruits, yet steep stay-at-home taxes tested everyday attitudes across England."
+          "start": 42.19,
+          "dur": 7.02,
+          "voiceEnd": 6.64,
+          "spoken": "Most crucially, point one, promised salvation drew recruits despite steep taxes like the Saladin Tithe."
         },
         {
           "stageIdx": 6,
-          "start": 53.727,
-          "dur": 5.994,
-          "voiceEnd": 5.862,
-          "spoken": "Knights led the charges, yet sailors, miners, archers, and camp women kept the expedition fed and fighting."
+          "start": 49.21,
+          "dur": 6.26,
+          "voiceEnd": 5.88,
+          "spoken": "On point two, skilled commoners, sailors, and women kept mounted knights fed and fighting overseas."
         },
         {
           "stageIdx": 7,
-          "start": 59.721,
-          "dur": 5.641,
-          "voiceEnd": 5.501,
-          "spoken": "Strict vows, legal protections, and military orders stopped debt, mutiny, or starvation wrecking the voyage."
+          "start": 55.47,
+          "dur": 5.94,
+          "voiceEnd": 5.44,
+          "spoken": "On point three, frozen debts and tough discipline helped turn pious vows into reliable troops."
+        },
+        {
+          "stageIdx": 8,
+          "start": 61.41,
+          "dur": 10.2,
+          "voiceEnd": 9.45,
+          "spoken": "Or argue: Debt freezes, regular wages for archers, and strict Chinon naval law turned personal faith into a disciplined army able to cross three thousand miles."
         }
       ]
     },
@@ -905,8 +940,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Richard Fail to Retake Jerusalem?",
       "audioPath": "/audio/rapid_recap/richard_and_john/rapid_map_lesson_6.mp3",
-      "totalAudioDuration": 67,
-      "avgWpm": 149.5,
+      "totalAudioDuration": 73.77,
+      "avgWpm": 139.1,
       "nodes": [
         {
           "tag": "CAUSES & QUARREL",
@@ -1019,58 +1054,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.302,
-          "voiceEnd": 5.172,
+          "dur": 5.875,
+          "voiceEnd": 5.381,
           "spoken": "Why did Richard I win victories at Acre and Arsuf yet fail to recapture Jerusalem?"
         },
         {
           "stageIdx": 1,
-          "start": 5.302,
-          "dur": 13.81,
-          "voiceEnd": 13.67,
-          "spoken": "First, Saladin’s victory at Hattin in July 1187 formed the immediate cause of the Third Crusade; Richard conquered Cyprus and wed Berengaria, deepening his bitter quarrel with Philip II, who sailed home after Acre fell."
+          "start": 5.875,
+          "dur": 11.44,
+          "voiceEnd": 11.02,
+          "spoken": "First, Hattin and the 1187 fall were immediate causes of the Third Crusade. Richard seized Cyprus, married Berengaria, quarrelled with Philip the Second, who sailed home."
         },
         {
           "stageIdx": 2,
-          "start": 19.112,
-          "dur": 12.853,
-          "voiceEnd": 12.709,
-          "spoken": "Second, Richard’s tactical brilliance won Acre on 12 July 1191—executing 2,700 prisoners when ransom stalled—and crushed Saladin at Arsuf using a disciplined supply-box march beside his coastal fleet."
+          "start": 17.315,
+          "dur": 12.36,
+          "voiceEnd": 11.94,
+          "spoken": "Second, Richard's military victories shone when Acre fell on 12 July 1191, with 2,700 prisoners killed, followed by his Arsuf win on 7 September 1191."
         },
         {
           "stageIdx": 3,
-          "start": 31.965,
-          "dur": 13.87,
-          "voiceEnd": 13.63,
-          "spoken": "Third, twice stalling at Beit Nuba twelve miles from Jerusalem, Richard retreated: Saladin poisoned wells, freezing rain rotted food, returning crusaders would leave it undefended, and Normandy faced John’s plots before the Treaty of Jaffa."
+          "start": 29.675,
+          "dur": 11.03,
+          "voiceEnd": 10.23,
+          "spoken": "Third, failure to recapture Jerusalem began at Beit Nuba, 12 miles out. With wells poisoned and heavy rain, Richard signed the Treaty of Jaffa in 1192."
         },
         {
           "stageIdx": 4,
-          "start": 45.835,
-          "dur": 6.226,
-          "voiceEnd": 6.087,
-          "spoken": "Verdict: Saladin’s scorched-earth defence and supply limits stopped Jerusalem’s capture first — here’s why."
+          "start": 40.705,
+          "dur": 4.84,
+          "voiceEnd": 4.46,
+          "spoken": "Verdict: Saladin's defence and supply limits. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 52.061,
-          "dur": 4.485,
-          "voiceEnd": 4.345,
-          "spoken": "Personal insults and French withdrawal robbed Richard of troops before marching on Jerusalem."
+          "start": 45.545,
+          "dur": 5.5,
+          "voiceEnd": 5.12,
+          "spoken": "On point one, insults and French exit cut Richard's army before marching towards Jerusalem."
         },
         {
           "stageIdx": 6,
-          "start": 56.546,
-          "dur": 5.573,
-          "voiceEnd": 5.433,
-          "spoken": "Brilliant victories saved coastal ports, yet Saladin’s core army withdrew intact into the hills."
+          "start": 51.045,
+          "dur": 5.71,
+          "voiceEnd": 5.33,
+          "spoken": "On point two, Acre and Arsuf saved coastal ports without breaking Saladin's inland army."
         },
         {
           "stageIdx": 7,
-          "start": 62.119,
-          "dur": 4.883,
-          "voiceEnd": 4.743,
-          "spoken": "Supply ruin and homesick troops meant storming Jerusalem risked catastrophic loss within months."
+          "start": 56.755,
+          "dur": 5.9,
+          "voiceEnd": 5.4,
+          "spoken": "Most crucially, point three, poisoned wells and winter rain made holding Jerusalem unworkable."
+        },
+        {
+          "stageIdx": 8,
+          "start": 62.655,
+          "dur": 11.111,
+          "voiceEnd": 10.37,
+          "spoken": "Or argue: Christian divisions after Philip II’s early withdrawal and urgent threats to Normandy from Prince John left Richard without enough troops or time to finish the war."
         }
       ]
     },
@@ -1082,8 +1124,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Was Richard’s Ransom So Costly for England?",
       "audioPath": "/audio/rapid_recap/richard_and_john/rapid_map_lesson_7.mp3",
-      "totalAudioDuration": 72.07,
-      "avgWpm": 149.8,
+      "totalAudioDuration": 71.44,
+      "avgWpm": 140.3,
       "nodes": [
         {
           "tag": "RETURN & CAPTURE",
@@ -1196,58 +1238,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.649,
-          "voiceEnd": 5.517,
+          "dur": 6.105,
+          "voiceEnd": 5.618,
           "spoken": "Why was Richard I captured returning home, and why did his ransom burden England so heavily?"
         },
         {
           "stageIdx": 1,
-          "start": 5.649,
-          "dur": 12.89,
-          "voiceEnd": 12.75,
-          "spoken": "First, returning from the Holy Land, Richard dared not land at Marseille for fear of Philip II; shipwrecked near Aquileia, he crept north in disguise until eastern gold coins exposed him near Vienna on 21 December 1192."
+          "start": 6.105,
+          "dur": 10.92,
+          "voiceEnd": 10.5,
+          "spoken": "First, returning from the Holy Land, Richard avoided the Marseille trap, suffered shipwreck near Aquileia, and faced Vienna capture in December 1192 after coins betrayed him."
         },
         {
           "stageIdx": 2,
-          "start": 18.539,
-          "dur": 14.773,
-          "voiceEnd": 14.627,
-          "spoken": "Second, Philip II and Prince John bribed Emperor Henry VI to keep Richard locked up, driving the ransom to 150,000 silver marks—roughly £100,000, double yearly Crown income—plus 200 noble hostages and imperial homage."
+          "start": 17.025,
+          "dur": 12.287,
+          "voiceEnd": 11.86,
+          "spoken": "Second, rival bribes pushed Emperor Henry the Sixth's ransom to 150,000 silver marks, equal to £100,000 cash, alongside 200 noble hostages and humbling imperial homage."
         },
         {
           "stageIdx": 3,
-          "start": 33.312,
-          "dur": 15.463,
-          "voiceEnd": 15.217,
-          "spoken": "Third, Eleanor and Hubert Walter squeezed four tax waves across 1193–94: a 25% tax on rent and goods, Church chalices, Abbey wool, and 5,000 Jewish marks; freed in February 1194, Richard crushed John’s Nottingham rebels."
+          "start": 29.312,
+          "dur": 10.61,
+          "voiceEnd": 9.81,
+          "spoken": "Third, the burden demanded a 25% tax on rent and goods, plus Church silver and wool, before Richard was freed in 1194, landing at Sandwich."
         },
         {
           "stageIdx": 4,
-          "start": 48.775,
-          "dur": 6.36,
-          "voiceEnd": 6.216,
-          "spoken": "Verdict: rival bribes inflated the 150,000-mark ransom into England’s heaviest burden — here’s why."
+          "start": 39.922,
+          "dur": 4.79,
+          "voiceEnd": 4.41,
+          "spoken": "Verdict: rival bribes multiplied the ransom. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 55.135,
-          "dur": 5.296,
-          "voiceEnd": 5.167,
-          "spoken": "One servant’s careless coins handed a crusader straight to the Austrian duke he humiliated at Acre."
+          "start": 44.712,
+          "dur": 5.17,
+          "voiceEnd": 4.79,
+          "spoken": "On point one, one careless disguise slip handed Richard to enemies after Acre."
         },
         {
           "stageIdx": 6,
-          "start": 60.431,
-          "dur": 6.07,
-          "voiceEnd": 5.93,
-          "spoken": "Rival bribes inflated the price beyond normal royal income, straining every shire and monastery."
+          "start": 49.882,
+          "dur": 6.46,
+          "voiceEnd": 6.08,
+          "spoken": "Most crucially, point two, rival bribes inflated the ransom far above normal Crown income."
         },
         {
           "stageIdx": 7,
-          "start": 66.501,
-          "dur": 5.573,
-          "voiceEnd": 5.433,
-          "spoken": "Relentless tax waves drained England’s reserves, leaving smaller margin for the Norman wars that followed."
+          "start": 56.342,
+          "dur": 5.7,
+          "voiceEnd": 5.2,
+          "spoken": "On point three, draining English silver reserves left less margin for later Norman wars."
+        },
+        {
+          "stageIdx": 8,
+          "start": 62.042,
+          "dur": 9.4,
+          "voiceEnd": 8.65,
+          "spoken": "Or argue: Eleanor and Hubert Walter’s four relentless tax waves showed royal government could survive even a 25% levy without breaking into civil war."
         }
       ]
     },
@@ -1259,8 +1308,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did John Lose Normandy in 1204?",
       "audioPath": "/audio/rapid_recap/richard_and_john/rapid_map_lesson_8.mp3",
-      "totalAudioDuration": 71.8,
-      "avgWpm": 155.4,
+      "totalAudioDuration": 74.58,
+      "avgWpm": 138.4,
       "nodes": [
         {
           "tag": "COMPETING AIMS",
@@ -1373,58 +1422,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 6.284,
-          "voiceEnd": 6.152,
+          "dur": 7.013,
+          "voiceEnd": 6.521,
           "spoken": "Why did Richard build Chateau Gaillard to defend Normandy, and why did King John lose both in 1204?"
         },
         {
           "stageIdx": 1,
-          "start": 6.284,
-          "dur": 13.97,
-          "voiceEnd": 13.83,
-          "spoken": "First, competing aims clashed in Normandy: Philip II aimed to smash Angevin power along the Seine; Richard fought back fiercely, whereas John signed the costly 1200 Treaty of Le Goulet and angered France by marrying Isabella of Angoulême."
+          "start": 7.013,
+          "dur": 10.412,
+          "voiceEnd": 10,
+          "spoken": "First, competing aims in Normandy clashed as Philip the Second wanted the Seine, Richard resisted, and John signed the Treaty of Le Goulet before Isabella's 1200 marriage."
         },
         {
           "stageIdx": 2,
-          "start": 20.254,
-          "dur": 14.117,
-          "voiceEnd": 13.977,
-          "spoken": "Second, Chateau Gaillard’s cost reached £12,000 from 1196 to 1198—twice a decade’s normal budget—and its strategic importance towered three hundred feet above the Seine with chains blocking French ships from Rouen."
+          "start": 17.425,
+          "dur": 9.7,
+          "voiceEnd": 9.28,
+          "spoken": "Second, Chateau Gaillard's cost hit £12,000 in two years, proving its importance 300 feet above the Seine where chains blocked the French path to Rouen."
         },
         {
           "stageIdx": 3,
-          "start": 34.371,
-          "dur": 13.607,
-          "voiceEnd": 13.367,
-          "spoken": "Third, Constable Roger de Lacy held Chateau Gaillard for months, yet John’s mistimed river relief wrecked seventy boats and he sailed home in December 1203; French climbers entered on 6 March 1204, and Rouen fell by June."
+          "start": 27.125,
+          "dur": 13.18,
+          "voiceEnd": 12.38,
+          "spoken": "Third, John's mistimed boat relief failed, and John left in December 1203. Chateau Gaillard fell on 6 March 1204, bringing the loss of Normandy and Rouen."
         },
         {
           "stageIdx": 4,
-          "start": 47.978,
-          "dur": 5.463,
-          "voiceEnd": 5.323,
-          "spoken": "Verdict: John’s failed relief and early exit doomed Chateau Gaillard and Normandy — here’s why."
+          "start": 40.305,
+          "dur": 4.82,
+          "voiceEnd": 4.44,
+          "spoken": "Verdict: John's failed relief doomed Normandy. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 53.441,
-          "dur": 6.44,
-          "voiceEnd": 6.3,
-          "spoken": "Summoning John over Isabella’s broken betrothal let Philip legally declare Normandy forfeited in 1202."
+          "start": 45.125,
+          "dur": 5.488,
+          "voiceEnd": 5.118,
+          "spoken": "On point one, John's broken marriage promise handed France a legal excuse to invade."
         },
         {
           "stageIdx": 6,
-          "start": 59.881,
-          "dur": 5.921,
-          "voiceEnd": 5.795,
-          "spoken": "Masterpiece masonry acted as an arsenal 40 miles from Paris, yet still needed a king to relieve it."
+          "start": 50.613,
+          "dur": 5.556,
+          "voiceEnd": 5.185,
+          "spoken": "On point two, Chateau Gaillard blocked Paris until defenders lost hope of royal rescue."
         },
         {
           "stageIdx": 7,
-          "start": 65.803,
-          "dur": 5.997,
-          "voiceEnd": 5.857,
-          "spoken": "Losing Normandy slashed half of John’s revenues and drove relentless English war taxes towards 1215."
+          "start": 56.168,
+          "dur": 6.98,
+          "voiceEnd": 6.48,
+          "spoken": "Most crucially, point three, deserting loyal defenders caused Normandy's loss and sparked 1215 taxes."
+        },
+        {
+          "stageIdx": 8,
+          "start": 63.148,
+          "dur": 11.43,
+          "voiceEnd": 10.68,
+          "spoken": "Or argue: Debt left by Richard’s ransom and Chateau Gaillard—plus Philip II’s rising Capetian tax wealth—already tipped the long-term balance toward France before 1203."
         }
       ]
     },
@@ -1436,8 +1492,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did John Clash With Rome, Then Submit in 1213?",
       "audioPath": "/audio/rapid_recap/richard_and_john/rapid_map_lesson_9.mp3",
-      "totalAudioDuration": 68.56,
-      "avgWpm": 153.2,
+      "totalAudioDuration": 75.49,
+      "avgWpm": 135.1,
       "nodes": [
         {
           "tag": "CANTERBURY DISPUTE",
@@ -1550,58 +1606,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 6.343,
-          "voiceEnd": 6.207,
+          "dur": 6.85,
+          "voiceEnd": 6.36,
           "spoken": "Why did King John quarrel with Pope Innocent III, and why did he submit and reconcile in 1213?"
         },
         {
           "stageIdx": 1,
-          "start": 6.343,
-          "dur": 12.72,
-          "voiceEnd": 12.58,
-          "spoken": "First, after Hubert Walter died in July 1205, monks backed Reginald while John pushed John de Gray; Pope Innocent III chose scholar Stephen Langton in 1207, prompting John to seize Canterbury’s wealth and expel its monks."
+          "start": 6.85,
+          "dur": 10.28,
+          "voiceEnd": 9.86,
+          "spoken": "First, causes of the dispute began when Hubert died in July 1205. Pope Innocent the Third picked Langton, so John expelled Canterbury's monks in 1207."
         },
         {
           "stageIdx": 2,
-          "start": 19.063,
-          "dur": 14.2,
-          "voiceEnd": 14.06,
-          "spoken": "Second, the March 1208 Interdict closed churches, halting weddings and proper burials across everyday life; John seized roughly £100,000 of Church revenues and survived personal excommunication in November 1209 for years."
+          "start": 17.13,
+          "dur": 11.37,
+          "voiceEnd": 10.95,
+          "spoken": "Second, the March 1208 Interdict disrupted everyday life by closing churches. John seized £100,000 of Church wealth and endured being excommunicated in November 1209."
         },
         {
           "stageIdx": 3,
-          "start": 33.263,
-          "dur": 11.54,
-          "voiceEnd": 11.3,
-          "spoken": "Third, facing baronial plots and a French crusade threat, John achieved reconciliation at Dover on 15 May 1213: he accepted Langton and surrendered England as a papal fief for 1,000 marks yearly."
+          "start": 28.5,
+          "dur": 11.01,
+          "voiceEnd": 10.21,
+          "spoken": "Third, facing a French invasion threat, John sought reconciliation via his Dover oath on 15 May 1213, paying 1,000 marks yearly for a papal fief."
         },
         {
           "stageIdx": 4,
-          "start": 44.803,
-          "dur": 6.08,
-          "voiceEnd": 5.94,
-          "spoken": "Verdict: the 1213 French invasion threat and home plots forced John to reconcile — here’s why."
+          "start": 39.51,
+          "dur": 4.3,
+          "voiceEnd": 3.92,
+          "spoken": "Verdict: double threat forced submission. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 50.883,
-          "dur": 6.253,
-          "voiceEnd": 6.113,
-          "spoken": "Refusing Langton challenged papal supremacy directly, forcing Innocent III to answer with spiritual weapons."
+          "start": 43.81,
+          "dur": 6.41,
+          "voiceEnd": 6.03,
+          "spoken": "On point one, rejecting Langton openly challenged papal power and invited tough spiritual penalties."
         },
         {
           "stageIdx": 6,
-          "start": 57.136,
-          "dur": 5.641,
-          "voiceEnd": 5.501,
-          "spoken": "Ordinary families feared dying unblessed, while seized bishoprics actually filled John’s treasury."
+          "start": 50.22,
+          "dur": 6.38,
+          "voiceEnd": 6,
+          "spoken": "On point two, villagers feared dying unblessed while seized estates briefly enriched John's treasury."
         },
         {
           "stageIdx": 7,
-          "start": 62.778,
-          "dur": 5.781,
-          "voiceEnd": 5.641,
-          "spoken": "Turning England into a papal fief stopped Philip’s fleet and protected John against rebels in 1215."
+          "start": 56.6,
+          "dur": 7.066,
+          "voiceEnd": 6.563,
+          "spoken": "Most crucially, point three, papal reconciliation blocked French invasion and gave John strong protection."
+        },
+        {
+          "stageIdx": 8,
+          "start": 63.666,
+          "dur": 11.82,
+          "voiceEnd": 11.07,
+          "spoken": "Or argue: The five-year Interdict had already eroded loyal trust across English parishes and left John isolated after his 1209 excommunication, making submission his only safe escape."
         }
       ]
     },
@@ -1613,8 +1676,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did the Barons Rebel Against John in 1215?",
       "audioPath": "/audio/rapid_recap/richard_and_john/rapid_map_lesson_10.mp3",
-      "totalAudioDuration": 72.15,
-      "avgWpm": 148,
+      "totalAudioDuration": 75.15,
+      "avgWpm": 138.1,
       "nodes": [
         {
           "tag": "FINES & ARBITRARY RULE",
@@ -1727,58 +1790,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 6.64,
-          "voiceEnd": 6.5,
+          "dur": 7.25,
+          "voiceEnd": 6.75,
           "spoken": "Why did worsening relations, heavy fines, and defeat in 1214 drive English barons to rebel in 1215?"
         },
         {
           "stageIdx": 1,
-          "start": 6.64,
-          "dur": 15.495,
-          "voiceEnd": 15.355,
-          "spoken": "First, growing financial impositions and heavy taxation tried to raise money for war with France, while arbitrary power hit barons: a 20,000-mark fine hit Mandeville, Maud de Braose starved in 1210, and the 1212 plot exposed FitzWalter."
+          "start": 7.25,
+          "dur": 11.95,
+          "voiceEnd": 11.53,
+          "spoken": "First, growing financial impositions raised money via taxation for war with France, arbitrary power, a 20,000-mark heir fine, Braose starved 1210, and the plot of 1212 exposed."
         },
         {
           "stageIdx": 2,
-          "start": 22.135,
-          "dur": 14.43,
-          "voiceEnd": 14.29,
-          "spoken": "Second, John’s failure to regain Normandy in 1214 wrecked his £40,000 pincer plan: Poitevin allies deserted him and Philip II crushed Otto’s coalition at Bouvines, so demanding a massive three-mark scutage sparked open tax strikes."
+          "start": 19.2,
+          "dur": 12.47,
+          "voiceEnd": 12.05,
+          "spoken": "Second, John's failure to regain Normandy in 1214 wrecked his £40,000 pincer plan at Bouvines on 27 July 1214, turning his 3-mark scutage demand into revolt."
         },
         {
           "stageIdx": 3,
-          "start": 36.565,
-          "dur": 13.72,
-          "voiceEnd": 13.48,
-          "spoken": "Third, calling themselves the Army of God, rebels renounced homage on 5 May 1215; after stalling at Northampton and taking Lincoln, their march on London opened Aldgate on 17 May, cornering John."
+          "start": 31.67,
+          "dur": 10.25,
+          "voiceEnd": 9.45,
+          "spoken": "Third, in the rebellion of 1215, barons renounced homage in May, hit Northampton and Lincoln, and led a march on London, seized on 17 May."
         },
         {
           "stageIdx": 4,
-          "start": 50.285,
-          "dur": 5.55,
-          "voiceEnd": 5.41,
-          "spoken": "Verdict: the 1214 defeat at Bouvines sparked open rebellion first — here’s why."
+          "start": 41.92,
+          "dur": 4.62,
+          "voiceEnd": 4.24,
+          "spoken": "Verdict: Bouvines defeat was the spark. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 55.835,
-          "dur": 5.369,
-          "voiceEnd": 5.229,
-          "spoken": "When innocent lords faced dungeons and ruinous debts, armed defiance began looking safer than obedience."
+          "start": 46.54,
+          "dur": 5.547,
+          "voiceEnd": 5.185,
+          "spoken": "On point one, dungeons and ruinous debts made defiance look safer than loyal obedience."
         },
         {
           "stageIdx": 6,
-          "start": 61.205,
-          "dur": 5.573,
-          "voiceEnd": 5.433,
-          "spoken": "Losing decisively shattered royal fear and united angry northern and eastern lords against foreign wars."
+          "start": 52.087,
+          "dur": 6.14,
+          "voiceEnd": 5.76,
+          "spoken": "Most crucially, point two, decisive defeat shattered royal fear and united angry northern barons."
         },
         {
           "stageIdx": 7,
-          "start": 66.778,
-          "dur": 5.37,
-          "voiceEnd": 5.23,
-          "spoken": "Winning London handed rebels England’s richest port and left John unable to pay mercenaries."
+          "start": 58.227,
+          "dur": 5.53,
+          "voiceEnd": 5.03,
+          "spoken": "On point three, capturing London stripped John of cash and mercenaries before Runnymede."
+        },
+        {
+          "stageIdx": 8,
+          "start": 63.757,
+          "dur": 11.39,
+          "voiceEnd": 10.64,
+          "spoken": "Or argue: Years of crippling fines, eleven scutages, and arbitrary cruelties like Maud de Braose’s death had already poisoned noble loyalty long before John sailed for France."
         }
       ]
     },
@@ -1790,8 +1860,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Magna Carta Collapse Into Civil War?",
       "audioPath": "/audio/rapid_recap/richard_and_john/rapid_map_lesson_11.mp3",
-      "totalAudioDuration": 67.32,
-      "avgWpm": 161.3,
+      "totalAudioDuration": 73.59,
+      "avgWpm": 140.2,
       "nodes": [
         {
           "tag": "RUNNYMEDE MOTIVES",
@@ -1904,58 +1974,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.741,
-          "voiceEnd": 4.609,
+          "dur": 5.404,
+          "voiceEnd": 4.908,
           "spoken": "Why did Magna Carta fail at Runnymede, and how did the First Barons’ War erupt?"
         },
         {
           "stageIdx": 1,
-          "start": 4.741,
-          "dur": 12.24,
-          "voiceEnd": 12.1,
-          "spoken": "First, at Runnymede on 15 June 1215, barons sought binding written limits on taxes and arbitrary arrests; John sealed Magna Carta only to regain London while secretly asking Innocent III to annul it."
+          "start": 5.404,
+          "dur": 9.671,
+          "voiceEnd": 9.259,
+          "spoken": "First, at Runnymede on 15 June 1215, barons sought hard caps on taxes, yet John's motives showed when John asked Rome to void the charter."
         },
         {
           "stageIdx": 2,
-          "start": 16.981,
-          "dur": 15.015,
-          "voiceEnd": 14.875,
-          "spoken": "Second, the main provisions of Magna Carta spanned sixty-three clauses: protecting Church freedom, capping reliefs at £100, requiring common counsel for scutage, guaranteeing peer trial, and letting twenty-five barons seize castles under Clause 61."
+          "start": 15.075,
+          "dur": 12.04,
+          "voiceEnd": 11.62,
+          "spoken": "Second, Magna Carta's main provisions covered Clauses 1, 2, and 12 caps, fair Clauses 39 and 40 justice, and Clause 61 allowing 25 barons to enforce compliance."
         },
         {
           "stageIdx": 3,
-          "start": 31.997,
-          "dur": 13.1,
-          "voiceEnd": 12.86,
-          "spoken": "Third, Innocent III annulled the charter in late August 1215, causing the outbreak of the First Barons’ War: John’s siege of Rochester used burning bacon pigs on 30 November, driving rebels to invite Prince Louis in May 1216."
+          "start": 27.115,
+          "dur": 13.45,
+          "voiceEnd": 12.65,
+          "spoken": "Third, the Pope annulled Magna Carta in August 1215, causing First Barons' War outbreak. After siege and taking, Rochester fell 30 November; Louis landed May 1216."
         },
         {
           "stageIdx": 4,
-          "start": 45.097,
-          "dur": 5.67,
-          "voiceEnd": 5.53,
-          "spoken": "Verdict: bad faith and mutual distrust wrecked Magna Carta before war began — here’s why."
+          "start": 40.565,
+          "dur": 4.33,
+          "voiceEnd": 3.95,
+          "spoken": "Verdict: bad faith wrecked Runnymede first. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 50.767,
-          "dur": 5.297,
-          "voiceEnd": 5.172,
-          "spoken": "John treated the seal as a stalling tactic while rebels kept London’s gates firmly locked."
+          "start": 44.895,
+          "dur": 5.79,
+          "voiceEnd": 5.41,
+          "spoken": "Most crucially, point one, John treated sealing as a delay while rebels kept London locked."
         },
         {
           "stageIdx": 6,
-          "start": 56.064,
-          "dur": 6.253,
-          "voiceEnd": 6.113,
-          "spoken": "Letting twenty-five barons seize castles legally stripped John of kingship, guaranteeing Pope and king rejected it."
+          "start": 50.685,
+          "dur": 6.51,
+          "voiceEnd": 6.13,
+          "spoken": "On point two, letting twenty-five barons seize castles legally broke medieval kingship completely."
         },
         {
           "stageIdx": 7,
-          "start": 62.317,
-          "dur": 5.002,
-          "voiceEnd": 4.871,
-          "spoken": "Inviting France’s heir split the realm and put England’s crown within reach of Prince Louis."
+          "start": 57.195,
+          "dur": 5.54,
+          "voiceEnd": 5.04,
+          "spoken": "On point three, inviting Prince Louis split England and risked total foreign conquest."
+        },
+        {
+          "stageIdx": 8,
+          "start": 62.735,
+          "dur": 10.85,
+          "voiceEnd": 10.1,
+          "spoken": "Or argue: Clause 61’s committee of twenty-five barons went too far for any medieval king, handing Pope Innocent III the excuse to annul the charter in August 1215."
         }
       ]
     },
@@ -1967,8 +2044,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Henry III Defeat Louis’s Threat in 1216?",
       "audioPath": "/audio/rapid_recap/richard_and_john/rapid_map_lesson_12.mp3",
-      "totalAudioDuration": 64.9,
-      "avgWpm": 161.8,
+      "totalAudioDuration": 72.61,
+      "avgWpm": 143.8,
       "nodes": [
         {
           "tag": "JOHN’S DEATH (OCT 1216)",
@@ -2081,58 +2158,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.6,
-          "voiceEnd": 5.46,
+          "dur": 6,
+          "voiceEnd": 5.5,
           "spoken": "Why did nine-year-old Henry III defeat Prince Louis’s threat in 1216 after King John died?"
         },
         {
           "stageIdx": 1,
-          "start": 5.6,
-          "dur": 13,
-          "voiceEnd": 12.86,
-          "spoken": "First, the condition of England at the time of John’s death looked bleak with scorched harvests and French London; after losing treasure in the Wash, John died at Newark on 18–19 October 1216, leaving nine-year-old Henry III."
+          "start": 6,
+          "dur": 10.83,
+          "voiceEnd": 10.41,
+          "spoken": "First, at the time of John's death, England's condition worsened. The Wash lost treasure; John died at Newark, 18 to 19 October, leaving nine-year-old Henry the Third."
         },
         {
           "stageIdx": 2,
-          "start": 18.6,
-          "dur": 12.88,
-          "voiceEnd": 12.74,
-          "spoken": "Second, loyalists rushed Henry’s crowning at Gloucester on 28 October under Papal Legate Guala; seventy-year-old William Marshal became Protector and reissued Magna Carta at Bristol in November, dropping Clause 61."
+          "start": 16.83,
+          "dur": 12.42,
+          "voiceEnd": 12,
+          "spoken": "Second, Henry was crowned at Gloucester on 28 October 1216. William Marshal was made Protector, issuing the Bristol reissue in 1216 while dropping rebellious Clause 61."
         },
         {
           "stageIdx": 3,
-          "start": 31.48,
-          "dur": 12.455,
-          "voiceEnd": 12.215,
-          "spoken": "Third, Legate Guala turned war against Louis into a papal crusade with white crosses, Nicola de la Haye stubbornly defended Lincoln Castle all winter, and May 1217 victories at Lincoln and Sandwich ended Louis’s claim."
+          "start": 29.25,
+          "dur": 11,
+          "voiceEnd": 10.2,
+          "spoken": "Third, Guala's white crosses rallied loyalists while Nicola held Lincoln through winter, setting up the decisive 1217 Lincoln and Sandwich victories that ended Louis's English claim."
         },
         {
           "stageIdx": 4,
-          "start": 43.935,
-          "dur": 5.09,
-          "voiceEnd": 4.95,
-          "spoken": "Verdict: William Marshal’s Bristol Magna Carta turned the tide first — here’s why."
+          "start": 40.25,
+          "dur": 4.83,
+          "voiceEnd": 4.45,
+          "spoken": "Verdict: Marshal's Bristol Charter turned the tide. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 49.025,
-          "dur": 5.573,
-          "voiceEnd": 5.433,
-          "spoken": "Rebels had sworn war against cruel John, not an innocent child crowned beside papal support."
+          "start": 45.08,
+          "dur": 5.061,
+          "voiceEnd": 4.688,
+          "spoken": "On point one, rebels fought cruel John, not an innocent boy backed by Rome."
         },
         {
           "stageIdx": 6,
-          "start": 54.599,
-          "dur": 4.961,
-          "voiceEnd": 4.828,
-          "spoken": "Offering fair law under an English boy poisoned support inside Prince Louis’s French camp."
+          "start": 50.141,
+          "dur": 5.46,
+          "voiceEnd": 5.08,
+          "spoken": "Most crucially, point two, offering fair law under Henry drained support from Louis's camp."
         },
         {
           "stageIdx": 7,
-          "start": 59.56,
-          "dur": 5.342,
-          "voiceEnd": 5.206,
-          "spoken": "Holding key castles through winter let Marshal rally royalists and finish Louis by land and sea."
+          "start": 55.601,
+          "dur": 5.508,
+          "voiceEnd": 5.022,
+          "spoken": "On point three, holding key castles let royalists finish Louis by land and sea."
+        },
+        {
+          "stageIdx": 8,
+          "start": 61.109,
+          "dur": 11.5,
+          "voiceEnd": 10.75,
+          "spoken": "Or argue: John’s sudden October 1216 death removed the tyrant everyone hated, while Nicola de la Haye’s defence of Lincoln kept the royalist army alive until 1217."
         }
       ]
     }
