@@ -430,3 +430,31 @@ Synthesized via `scripts/sync_unit_studio_media.mjs` (Gemini Batch API, 50% disc
 | `npm run build` | **PASS** (`dist/` clean, `13,538` files `< 20,000` cap, `0` files `>= 25 MiB`) |
 
 *Note: All changes remain local (uncommitted and unpushed) pending user review in the concurrent working tree.*
+
+---
+
+## 8. CIE 0470/0977 Full Tier 3 (+ Tier 1 + Tier 0) Perfection Closeout (30 December 2026)
+
+Executed end-to-end inside isolated worktree `C:\Projects\historystep-cie-0470-tier3` (`worktree/cie-0470-tier3`, branched from `415491536`), keeping `c:\Projects\historystep` and parallel board worktrees untouched.
+
+### Before → After Narrative Density (`< 95w` Eliminated Across All 300 Blocks)
+| Unit | Before Words | After Words | Min–Max Block | `< 95w` Before → After | Untouched (`$0.00`) | Delta TTS Clips |
+|---|---:|---:|---|---|---:|---:|
+| `cie_20c_core` | `5,236w` | **`5,869w`** (`+633w`) | `95–105w` | `54/60 → 0/60` | `5` | **`55`** *(incl. `L3 B1` em-dash fix)* |
+| `cie_germany` | `5,278w` | **`5,829w`** (`+551w`) | `95–106w` | `51/60 → 0/60` | `9` | **`51`** |
+| `cie_russia` | `5,538w` | **`5,870w`** (`+332w`) | `95–103w` | `39/60 → 0/60` | `20` | **`40`** *(incl. `L6 B5` Scissors Crisis)* |
+| `cie_usa` | `5,102w` | **`5,817w`** (`+715w`) | `95–106w` | `41/60 → 0/60` | `19` | **`41`** |
+| `cie_ww1` | `4,831w` | **`5,807w`** (`+976w`) | `95–101w` | `56/60 → 0/60` | `4` | **`56`** *(incl. `L1 B2` BEF restoration)* |
+| **Total (5 Units)** | **`25,985w`** | **`29,192w`** (`+3,207w`) | **`95–106w`** | **`241/300 → 0/300`** | **`57`** | **`243`** *(50% Batch discount)* |
+
+### Tier 1, Tier 0 & Stale-Surface Cleanups Shipped
+- **Tier 1 Grade 8–9 Terms (Prose + Mind Maps + `examiner_tip`s):** `Stresa Front` (`cie_20c_core L4 B4`), `Battle of Dogger Bank` (`cie_ww1 L6 B1`), and all 9 `cie_russia` terms (`Pale of Settlement`, `Scissors Crisis`, `Ryutin` / `Ryutin Platform`, `Genrikh Yagoda`, `Short Course`, `Pavlik Morozov`, `“Dizzy with Success”`, `sovkhoz`, `Motor Tractor Stations (MTS)`). Zero post-1941 boundary bleed (`0` `Order No. 227` hits).
+- **Tier 0 (`$0.00` TTS):** Upgraded `cie_20c_core L5 Q3` & `L11 Q3` from `7m → 8m` (matching post-2024 Cambridge `0470` Paper 2 `7+8+8+8+9 = 40m`, `spag_marks: 0`, zero `()` in models); removed all remaining banned `syndicates` (`cie_usa` `L6 Q2` + 2 mock-bank hits → `organised crime gangs`, **`0`** remaining across all 5 units); tightened `13` `cie_usa` `1920–1929:` and `8` `cie_ww1` `1914–1918:` generic heading prefixes; reinforced `cie_germany L11` (`Schacht`, `New Plan`, `Mefo bills`, `autarky`) & `cie_20c_core L1–L4/L7/L11` `examiner_tip` cues.
+- **Hidden Non-Prose Defects Caught & Fixed:** Cleared stale legacy strings inside `visual_story_sheet` cards & connectives (`cie_20c_core L8` *"without asking Moscow"*, `cie_germany L4` *"led by Ernst Röhm"*, `cie_usa L1` *"slashed income tax cuts"* / *"ministers"*, `cie_ww1 L8/L10/L11` syntax fragments), restored *British Expeditionary Force* in `cie_ww1 L1 B2`, sharpened `cie_20c_core L4 Q19` to Disarmament Conference (`stage 1`), aligned `45` quiz answer/option groundings across all 5 units (`audit_donow_grounding.cjs`: `0` issues repo-wide), refreshed `3` protected-curated Spotlight entries to `<= 20w` bullets (`0` stale hashes, `0` parentheses), and re-stamped `12` `concept_widget.prose_hash` values across all mirrors.
+
+### Studio TTS, R2 Sync, Print Compiles & Gates
+- **Gemini Batch API TTS:** `243 / 243` clips synthesized at 50% discount (`0` failures), exact acoustic timings locked (`timings.json`).
+- **Cloudflare R2 Audio (`sync:audio:r2`):** **`331` uploaded, `796` skipped, `0` failed** (`50.5 MB`, `4.2s`).
+- **28-Page Master Textbooks & Workbooks (`sync_unit.cjs`):** All 5 `cie_*_textbook.pdf` (`28/28p` each) + `cie_russia_pupil_workbook.pdf` (`32p`) + 12 `cie_russia` lesson worksheets compiled with **`0` overflows and `0` pages exceeding 150px dead space**; PNG previews inspected (`cie_20c_core`, `cie_germany`, `cie_russia`, `cie_usa`, `cie_ww1`, `cie_russia_wb`).
+- **Cloudflare R2 PDFs (`sync:pdfs:r2`):** **`116` uploaded, `6` skipped, `0` failed** (`139.4 MB`, `4.3s`).
+- **Pre-TTS & Freshness Gates:** `audit_gcse_spec_word_lock --strict --include-mindmap` (`5/5 PASS`), `audit_exam_question_spec_lock --strict --stem-strict` (`5/5 PASS`), `audit_model_calibration --strict` (`5/5`, `36/36`), `audit_readability --strict --language-strict` (`5/5 PASS`), `audit_narrative_craft --strict` (`5/5 PASS`), `audit_narrative_question_answerability --strict` (`5/5 PASS`), `audit_unit_hygiene` (`5/5`, `0` errors / `0` warnings), `audit_all_workbook_app_questions cie_russia` (`PASS`), `audit_donow_grounding` (`PASS` repo-wide), `build_database.cjs` (`86` keys / `84` units, `76.39 MB`), `verify_unit_freshness.cjs` (`5/5 100% FRESH`).

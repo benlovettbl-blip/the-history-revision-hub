@@ -337,6 +337,16 @@
                 "stageIndex": 1,
                 "searchTerm": "Upper Silesia",
                 "gloss": "Successful League plebiscite partitioning industrial territory between Germany and Poland."
+              },
+              {
+                "id": "cie_20c_core_add_stresa_front",
+                "tier": 3,
+                "label": "Stresa Front",
+                "dateChip": "Apr 1935",
+                "lessonIndex": 3,
+                "stageIndex": 3,
+                "searchTerm": "Stresa Front",
+                "gloss": "April 1935 pact between Britain, France, and Italy agreeing to oppose German treaty violations."
               }
             ]
           }

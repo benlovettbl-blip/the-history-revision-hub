@@ -475,6 +475,16 @@
                     "stageIndex": 0,
                     "searchTerm": "Royal Navy",
                     "gloss": "The British naval blockade cut German imports of food, fuel, and raw materials, causing deep civilian hunger by 1916. (British naval blockade starving Germany of food, fuel, and raw materials)"
+                  },
+                  {
+                    "id": "f2_t3_p1_ev2",
+                    "tier": 4,
+                    "label": "Battle of Dogger Bank (Jan 1915)",
+                    "dateChip": "24 January 1915",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Dogger Bank",
+                    "gloss": "On 24 January 1915, Royal Navy battlecruisers intercepted German cruisers raiding the English coast at Dogger Bank, sinking one armoured cruiser and keeping Germany’s fleet trapped behind the blockade."
                   }
                 ]
               },

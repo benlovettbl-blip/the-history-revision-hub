@@ -421,7 +421,7 @@ window.unitData = {
           "heading": "1894–1905: Nicholas II & Tsarist Autocracy",
           "question": "How did Nicholas II enforce Tsarist autocracy in Russia?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> In 1905, <strong>Tsar Nicholas II</strong> enforced <strong>Tsarist autocracy</strong> across Russia without an elected parliament. He believed God had chosen him to rule, refusing to share power with ministers or voters. Across a vast empire of frozen tundra, steppes, and slow dirt roads, weak railways made governing hard.</p>\n<p><span class=\"para-ref\">[1.2]</span> To crush dissent, the regime relied on the <strong>Okhrana</strong> secret police, Cossack troops, and strict <strong>censorship</strong> of books and newspapers. Critics faced arrest, prison, or exile to Siberia, yet loyalty to the Russian Orthodox Church could not hide how outdated the empire remained.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> In 1905, <strong>Tsar Nicholas II</strong> enforced <strong>Tsarist autocracy</strong> across Russia without an elected parliament. Crowned in 1894, he believed God chose him to rule alone, refusing to share power with ministers or voters. Across a vast empire of frozen tundra, wide steppes, and slow dirt roads, weak railways made governing hard.</p>\n<p><span class=\"para-ref\">[1.2]</span> To crush dissent, the regime relied on the <strong>Okhrana</strong> secret police, Cossack troops, and strict <strong>censorship</strong> of books and newspapers. Police agents spied on unions and exiled critics. Opponents faced arrest, prison, and Siberian exile. Loyalty to the Russian Orthodox Church could not hide how outdated Russia remained.</p>",
           "image": "/images/russia_soviet_union/ki_nicholas_ii.jpg",
           "image_alt": "Formal painted portrait of Tsar Nicholas II of Russia in military uniform",
           "caption": "Portrait of Tsar Nicholas II by Earnest Lipgart, early 1900s, representing the Romanov autocracy (Public Domain).",
@@ -430,8 +430,8 @@ window.unitData = {
           "trigger": "Nicholas II ruled without a parliament, enforcing obedience through the Okhrana, censorship, Cossacks, and Siberian exile.",
           "desc": "Nicholas II ruled without a parliament, enforcing obedience through the Okhrana, censorship, Cossacks, and Siberian exile.",
           "connective": "Across the empire, ordinary people carried the heaviest burdens.",
-          "prose_hash": "4724f4b179",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> In 1905, <strong>Tsar Nicholas II</strong> enforced <strong>Tsarist autocracy</strong> across Russia without an elected parliament. He believed God had chosen him to rule, refusing to share power with ministers or voters. Across a vast empire of frozen tundra, steppes, and slow dirt roads, weak railways made governing hard.</p>\n<p><span class=\"para-ref\">[1.2]</span> To crush dissent, the regime relied on the <strong>Okhrana</strong> secret police, Cossack troops, and strict <strong>censorship</strong> of books and newspapers. Critics faced arrest, prison, or exile to Siberia, yet loyalty to the Russian Orthodox Church could not hide how outdated the empire remained.</p>",
+          "prose_hash": "af6043b2e2",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> In 1905, <strong>Tsar Nicholas II</strong> enforced <strong>Tsarist autocracy</strong> across Russia without an elected parliament. Crowned in 1894, he believed God chose him to rule alone, refusing to share power with ministers or voters. Across a vast empire of frozen tundra, wide steppes, and slow dirt roads, weak railways made governing hard.</p>\n<p><span class=\"para-ref\">[1.2]</span> To crush dissent, the regime relied on the <strong>Okhrana</strong> secret police, Cossack troops, and strict <strong>censorship</strong> of books and newspapers. Police agents spied on unions and exiled critics. Opponents faced arrest, prison, and Siberian exile. Loyalty to the Russian Orthodox Church could not hide how outdated Russia remained.</p>",
           "theme_heading": "Nicholas II & Tsarist Autocracy",
           "act_title": "Nicholas II & Tsarist Autocracy"
         },
@@ -443,7 +443,7 @@ window.unitData = {
           "heading": "1900–1905: Peasants & the Countryside",
           "question": "Why were Russian peasants impoverished and angry at the start of the twentieth?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Around four-fifths of Russia’s population were <strong>peasants</strong> living in crowded villages run by the <strong>mir</strong> commune. Although serfdom had ended in 1861, freed families still paid heavy redemption taxes for small, scattered strips of poor farmland. Most still farmed with wooden ploughs and suffered periodic famines.</p>\n<p><span class=\"para-ref\">[2.2]</span> As the rural population grew rapidly, land became even scarcer while nobles kept huge estates. Peasants remained deeply loyal to the idea of a kindly Tsar, yet blamed landlords and tax collectors for hunger and debt. Desperation sparked scattered arson attacks and land seizures across the countryside.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Around four-fifths of Russia’s population were <strong>peasants</strong> living in crowded villages run by the <strong>mir</strong> commune. Although serfdom ended in 1861, freed families still owed forty-nine years of heavy redemption taxes for scattered strips of poor farmland. Most farmed with wooden ploughs and endured periodic famines, such as the terrible 1891–92 disaster.</p>\n<p><span class=\"para-ref\">[2.2]</span> As the rural population grew rapidly, land became even scarcer while nobles kept huge estates. Periodic land redistribution inside the mir discouraged families from improving their plots. Peasants respected the idea of a kindly Tsar, yet blamed landlords and tax collectors for hunger. Desperation sparked arson attacks and land seizures.</p>",
           "image": "/images/russia_soviet_union/l13_b2_dekulakisation_1930.jpg",
           "image_alt": "Historical photograph of peasant families in rural Ukraine standing outside a village house",
           "caption": "Peasant villagers in rural eastern Europe facing harsh living conditions and deep poverty (Public Domain).",
@@ -452,8 +452,8 @@ window.unitData = {
           "trigger": "Over eighty per cent of Russians were peasants trapped by land shortages, redemption payments, outdated tools, and famine.",
           "desc": "Over eighty per cent of Russians were peasants trapped by land shortages, redemption payments, outdated tools, and famine.",
           "connective": "Rapid industrialisation created a second restless class inside Russia’s cities.",
-          "prose_hash": "a8fd105615",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Around four-fifths of Russia’s population were <strong>peasants</strong> living in crowded villages run by the <strong>mir</strong> commune. Although serfdom had ended in 1861, freed families still paid heavy redemption taxes for small, scattered strips of poor farmland. Most still farmed with wooden ploughs and suffered periodic famines.</p>\n<p><span class=\"para-ref\">[2.2]</span> As the rural population grew rapidly, land became even scarcer while nobles kept huge estates. Peasants remained deeply loyal to the idea of a kindly Tsar, yet blamed landlords and tax collectors for hunger and debt. Desperation sparked scattered arson attacks and land seizures across the countryside.</p>",
+          "prose_hash": "f87503a3e1",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Around four-fifths of Russia’s population were <strong>peasants</strong> living in crowded villages run by the <strong>mir</strong> commune. Although serfdom ended in 1861, freed families still owed forty-nine years of heavy redemption taxes for scattered strips of poor farmland. Most farmed with wooden ploughs and endured periodic famines, such as the terrible 1891–92 disaster.</p>\n<p><span class=\"para-ref\">[2.2]</span> As the rural population grew rapidly, land became even scarcer while nobles kept huge estates. Periodic land redistribution inside the mir discouraged families from improving their plots. Peasants respected the idea of a kindly Tsar, yet blamed landlords and tax collectors for hunger. Desperation sparked arson attacks and land seizures.</p>",
           "theme_heading": "Peasants & the Countryside",
           "act_title": "Peasants & the Countryside"
         },
@@ -465,7 +465,7 @@ window.unitData = {
           "heading": "1890–1905: Industrial Workers & City Hardship",
           "question": "What working and living conditions fuelled anger among urban industrial workers?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Late-nineteenth-century ministers expanded mines, railways, and steelworks to catch up with Western Europe. Millions of peasants crowded into fast-growing industrial towns such as St Petersburg and Moscow. Inside giant metal plants like Putilov, <strong>industrial workers</strong> laboured eleven hours a day for tiny wages under harsh foremen.</p>\n<p><span class=\"para-ref\">[3.2]</span> Trade unions were illegal and strikes could be broken by armed police. Families slept in damp barracks sharing beds in shifts, with dirty water and spreading disease. Because massive factories gathered thousands of angry workers together, revolutionary pamphlets spread quickly along workshop benches.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Late-nineteenth-century ministers such as Sergei Witte expanded mines, railways, and steelworks to catch up with Western Europe. Millions of peasants crowded into fast-growing industrial towns including St Petersburg and Moscow. Inside giant metal plants like Putilov, <strong>industrial workers</strong> laboured eleven hours a day for tiny wages under strict fines and harsh foremen.</p>\n<p><span class=\"para-ref\">[3.2]</span> Trade unions were illegal and strikes met armed police and Cossacks. Workplace accidents were common with little compensation. Families slept in damp barracks sharing beds in shifts, surrounded by dirty water and disease. Because massive factories gathered thousands of angry workers together, revolutionary pamphlets spread quickly along workshop benches.</p>",
           "image": "/images/russia_soviet_union/l01_scene_strikes_pitylov.jpg",
           "image_alt": "Snow-covered avenue in Petrograd with barricades, crowds, and artillery during unrest",
           "caption": "Artillery and barricades along Liteiny Prospekt during street unrest in Russia’s capital (Public Domain).",
@@ -474,8 +474,8 @@ window.unitData = {
           "trigger": "Urban workers endured eleven-hour shifts, banned unions, low pay, and overcrowded barracks, turning big factories into centres of protest.",
           "desc": "Urban workers endured eleven-hour shifts, banned unions, low pay, and overcrowded barracks, turning big factories into centres of protest.",
           "connective": "Meanwhile, growing middle classes and non-Russian peoples also chafed under autocracy.",
-          "prose_hash": "fc07882847",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Late-nineteenth-century ministers expanded mines, railways, and steelworks to catch up with Western Europe. Millions of peasants crowded into fast-growing industrial towns such as St Petersburg and Moscow. Inside giant metal plants like Putilov, <strong>industrial workers</strong> laboured eleven hours a day for tiny wages under harsh foremen.</p>\n<p><span class=\"para-ref\">[3.2]</span> Trade unions were illegal and strikes could be broken by armed police. Families slept in damp barracks sharing beds in shifts, with dirty water and spreading disease. Because massive factories gathered thousands of angry workers together, revolutionary pamphlets spread quickly along workshop benches.</p>",
+          "prose_hash": "0327d5414e",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Late-nineteenth-century ministers such as Sergei Witte expanded mines, railways, and steelworks to catch up with Western Europe. Millions of peasants crowded into fast-growing industrial towns including St Petersburg and Moscow. Inside giant metal plants like Putilov, <strong>industrial workers</strong> laboured eleven hours a day for tiny wages under strict fines and harsh foremen.</p>\n<p><span class=\"para-ref\">[3.2]</span> Trade unions were illegal and strikes met armed police and Cossacks. Workplace accidents were common with little compensation. Families slept in damp barracks sharing beds in shifts, surrounded by dirty water and disease. Because massive factories gathered thousands of angry workers together, revolutionary pamphlets spread quickly along workshop benches.</p>",
           "theme_heading": "Industrial Workers & City Hardship",
           "act_title": "Industrial Workers & City Hardship"
         },
@@ -487,7 +487,7 @@ window.unitData = {
           "heading": "1894–1905: Middle Classes & Ethnic Minorities",
           "question": "Why did middle classes and minorities resent Tsarist rule in 1905?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Russia’s small but rising <strong>middle classes</strong> (doctors, lawyers, teachers, and merchants) resented having no voice in law-making under <strong>Tsarist rule</strong> in 1905. They wanted civil liberties, an elected parliament, and honest government instead of corrupt nobles. Watching Britain and France prosper strengthened their call for modern reform.</p>\n<p><span class=\"para-ref\">[4.2]</span> Over half the empire’s subjects were <strong>ethnic minorities</strong>, including Poles, Ukrainians, Finns, Georgians, Baltic peoples, and Jews. Under <strong>Russification</strong>, officials forced schools and courts to use Russian while suppressing local languages. Jewish communities faced brutal discriminatory laws and violent state-tolerated attacks known as pogroms.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Russia’s small but rising <strong>middle classes</strong> of doctors, lawyers, teachers, and merchants resented having no voice in law-making under <strong>Tsarist rule</strong> in 1905. They wanted civil liberties, an elected parliament, and honest administration instead of corrupt nobles. Watching Britain and France prosper strengthened their call for modern political reform.</p>\n<p><span class=\"para-ref\">[4.2]</span> Over half the empire’s subjects were <strong>ethnic minorities</strong>, including Poles, Ukrainians, Finns, Georgians, Baltic peoples, and Jews. Under <strong>Russification</strong>, officials forced schools and courts to use Russian and suppressed local languages. Tsarist law restricted most Jewish families to the western <strong>Pale of Settlement</strong>, capping university places alongside violent pogroms.</p>",
           "image": "/images/cie_russia/atlas/cie_russia_era_1_tsarist_revolution_1905_1917.svg",
           "image_alt": "Historical map of European Russia showing the vast empire, capitals, and borders, 1905–1917",
           "caption": "Reference Map: European Russia, imperial capitals, and western borderlands during the late Tsarist era, 1905–1917 (HistoryStep GIS).",
@@ -496,8 +496,8 @@ window.unitData = {
           "trigger": "Middle classes demanded a parliament, while non-Russian peoples suffered Russification and Jewish communities endured pogroms.",
           "desc": "Middle classes demanded a parliament, while non-Russian peoples suffered Russification and Jewish communities endured pogroms.",
           "connective": "Shared hatred of autocracy fed four rival political opposition movements.",
-          "prose_hash": "8cb91e1d22",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Russia’s small but rising <strong>middle classes</strong> (doctors, lawyers, teachers, and merchants) resented having no voice in law-making under <strong>Tsarist rule</strong> in 1905. They wanted civil liberties, an elected parliament, and honest government instead of corrupt nobles. Watching Britain and France prosper strengthened their call for modern reform.</p>\n<p><span class=\"para-ref\">[4.2]</span> Over half the empire’s subjects were <strong>ethnic minorities</strong>, including Poles, Ukrainians, Finns, Georgians, Baltic peoples, and Jews. Under <strong>Russification</strong>, officials forced schools and courts to use Russian while suppressing local languages. Jewish communities faced brutal discriminatory laws and violent state-tolerated attacks known as pogroms.</p>",
+          "prose_hash": "39c73fd6c4",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Russia’s small but rising <strong>middle classes</strong> of doctors, lawyers, teachers, and merchants resented having no voice in law-making under <strong>Tsarist rule</strong> in 1905. They wanted civil liberties, an elected parliament, and honest administration instead of corrupt nobles. Watching Britain and France prosper strengthened their call for modern political reform.</p>\n<p><span class=\"para-ref\">[4.2]</span> Over half the empire’s subjects were <strong>ethnic minorities</strong>, including Poles, Ukrainians, Finns, Georgians, Baltic peoples, and Jews. Under <strong>Russification</strong>, officials forced schools and courts to use Russian and suppressed local languages. Tsarist law restricted most Jewish families to the western <strong>Pale of Settlement</strong>, capping university places alongside violent pogroms.</p>",
           "theme_heading": "Middle Classes & Ethnic Minorities",
           "act_title": "Middle Classes & Ethnic Minorities"
         },
@@ -509,7 +509,7 @@ window.unitData = {
           "heading": "1898–1905: Liberals, SRs, Mensheviks & Bolsheviks",
           "question": "How did Russia’s main opposition groups differ in their aims and methods?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Moderate <strong>Liberals</strong> (later Kadets and Octobrists) wanted peaceful change, giving Russia a parliament without revolution. By contrast, the <strong>Social Revolutionaries (SRs)</strong> looked to the countryside, demanding landlords’ estates be handed to peasants. Radical SR groups even carried out political assassinations against hated ministers.</p>\n<p><span class=\"para-ref\">[5.2]</span> Meanwhile, Marxist Social Democrats focused on factory workers rather than peasants. In 1903 they split into two rivals. <strong>Mensheviks</strong> favoured a broad mass party pushing gradual change through elections. <strong>Bolsheviks</strong>, led by Vladimir Lenin, built a small, secretive band of professional revolutionaries ready to seize power.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Moderate <strong>Liberals</strong>, later organised as Kadets and Octobrists, sought peaceful change giving Russia a parliament without revolution. By contrast, the <strong>Social Revolutionaries (SRs)</strong> looked to the countryside, demanding landlords’ estates pass directly to peasants. Radical SR groups even carried out political assassinations against hated ministers and provincial governors.</p>\n<p><span class=\"para-ref\">[5.2]</span> Meanwhile, Marxist Social Democrats focused on factory workers instead of peasants. In 1903 they split in London into two bitter rivals. <strong>Mensheviks</strong> favoured a broad mass party pushing gradual change through elections. <strong>Bolsheviks</strong>, led by Vladimir Lenin, built a small, secretive band of professional revolutionaries determined to seize power.</p>",
           "image": "/images/russia_soviet_union/ki_lenin.jpg",
           "image_alt": "Portrait photograph of Bolshevik leader Vladimir Lenin in 1920",
           "caption": "Vladimir Lenin, founder and leader of the Bolshevik wing of the Russian Social Democrats (Public Domain).",
@@ -518,7 +518,7 @@ window.unitData = {
           "trigger": "Liberals sought reform, SRs backed peasant land seizures, Mensheviks favoured a mass party, and Lenin’s Bolsheviks plotted a disciplined takeover.",
           "desc": "Liberals sought reform, SRs backed peasant land seizures, Mensheviks favoured a mass party, and Lenin’s Bolsheviks plotted a disciplined takeover.",
           "connective": "War with Japan soon pushed every grievance into open revolution.",
-          "prose_hash": "b58a7fcd39",
+          "prose_hash": "ec590a794f",
           "concept_widget": {
             "layout": "matrix",
             "eyebrow": "Political Spectrum, 1905",
@@ -546,9 +546,10 @@ window.unitData = {
                 "detail": "Small, disciplined cell of full-time revolutionaries aiming to overthrow Tsarism directly."
               }
             ],
-            "discussion_prompt": "Which opposition group posed the most realistic threat to Nicholas II in 1905, and why?"
+            "discussion_prompt": "Which opposition group posed the most realistic threat to Nicholas II in 1905, and why?",
+            "prose_hash": "f01022feeba1"
           },
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Moderate <strong>Liberals</strong> (later Kadets and Octobrists) wanted peaceful change, giving Russia a parliament without revolution. By contrast, the <strong>Social Revolutionaries (SRs)</strong> looked to the countryside, demanding landlords’ estates be handed to peasants. Radical SR groups even carried out political assassinations against hated ministers.</p>\n<p><span class=\"para-ref\">[5.2]</span> Meanwhile, Marxist Social Democrats focused on factory workers rather than peasants. In 1903 they split into two rivals. <strong>Mensheviks</strong> favoured a broad mass party pushing gradual change through elections. <strong>Bolsheviks</strong>, led by Vladimir Lenin, built a small, secretive band of professional revolutionaries ready to seize power.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Moderate <strong>Liberals</strong>, later organised as Kadets and Octobrists, sought peaceful change giving Russia a parliament without revolution. By contrast, the <strong>Social Revolutionaries (SRs)</strong> looked to the countryside, demanding landlords’ estates pass directly to peasants. Radical SR groups even carried out political assassinations against hated ministers and provincial governors.</p>\n<p><span class=\"para-ref\">[5.2]</span> Meanwhile, Marxist Social Democrats focused on factory workers instead of peasants. In 1903 they split in London into two bitter rivals. <strong>Mensheviks</strong> favoured a broad mass party pushing gradual change through elections. <strong>Bolsheviks</strong>, led by Vladimir Lenin, built a small, secretive band of professional revolutionaries determined to seize power.</p>",
           "theme_heading": "Liberals, SRs, Mensheviks & Bolsheviks",
           "act_title": "Liberals, SRs, Mensheviks & Bolsheviks"
         }
@@ -563,7 +564,7 @@ window.unitData = {
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did Nicholas II enforce Tsarist autocracy in Russia?",
-          "prose_hash": "4724f4b179"
+          "prose_hash": "af6043b2e2"
         },
         {
           "stage_num": 2,
@@ -574,7 +575,7 @@ window.unitData = {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "Why were Russian peasants impoverished and angry at the start of the twentieth?",
-          "prose_hash": "a8fd105615"
+          "prose_hash": "f87503a3e1"
         },
         {
           "stage_num": 3,
@@ -585,7 +586,7 @@ window.unitData = {
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "What working and living conditions fuelled anger among urban industrial workers?",
-          "prose_hash": "fc07882847"
+          "prose_hash": "0327d5414e"
         },
         {
           "stage_num": 4,
@@ -596,7 +597,7 @@ window.unitData = {
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "Why did middle classes and minorities resent Tsarist rule in 1905?",
-          "prose_hash": "5937d70eae"
+          "prose_hash": "39c73fd6c4"
         },
         {
           "stage_num": 5,
@@ -607,7 +608,7 @@ window.unitData = {
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "How did Russia’s main opposition groups differ in their aims and methods?",
-          "prose_hash": "2b7c2a4672"
+          "prose_hash": "ec590a794f"
         }
       ],
       "causal_domino_spine": {
@@ -624,7 +625,7 @@ window.unitData = {
             "desc": "In 1905, Tsar Nicholas II enforced Tsarist autocracy across Russia without an elected parliament.",
             "connective": "Across the empire, ordinary people carried the heaviest burdens.",
             "step": 1,
-            "prose_hash": "4724f4b179"
+            "prose_hash": "af6043b2e2"
           },
           {
             "stage": 2,
@@ -636,7 +637,7 @@ window.unitData = {
             "desc": "Around four-fifths of Russia’s population were peasants living in crowded villages run by the mir commune.",
             "connective": "Rapid industrialisation created a second restless class inside Russia’s cities.",
             "step": 2,
-            "prose_hash": "a8fd105615"
+            "prose_hash": "f87503a3e1"
           },
           {
             "stage": 3,
@@ -648,7 +649,7 @@ window.unitData = {
             "desc": "Late-nineteenth-century ministers expanded mines, railways, and steelworks to catch up with Western Europe.",
             "connective": "Meanwhile, growing middle classes and non-Russian peoples also chafed under autocracy.",
             "step": 3,
-            "prose_hash": "fc07882847"
+            "prose_hash": "0327d5414e"
           },
           {
             "stage": 4,
@@ -660,7 +661,7 @@ window.unitData = {
             "desc": "Russia’s small but rising middle classes (doctors, lawyers, teachers, and merchants) resented having no voice in law-making under Tsarist rule in 1905.",
             "connective": "Shared hatred of autocracy fed four rival political opposition movements.",
             "step": 4,
-            "prose_hash": "5937d70eae"
+            "prose_hash": "39c73fd6c4"
           },
           {
             "stage": 5,
@@ -672,7 +673,7 @@ window.unitData = {
             "desc": "Moderate Liberals (later Kadets and Octobrists) wanted peaceful change, giving Russia a parliament without revolution.",
             "connective": "War with Japan soon pushed every grievance into open revolution.",
             "step": 5,
-            "prose_hash": "2b7c2a4672"
+            "prose_hash": "ec590a794f"
           }
         ]
       },
@@ -1361,7 +1362,7 @@ window.unitData = {
               }
             },
             "model": "<p>On the one hand, political opposition groups gave Russia’s anger dangerous direction. Moderate Liberals pressed for an elected parliament and free press, winning respect from doctors, lawyers, and merchants. More radically, the Social Revolutionaries built deep sympathy among land-hungry peasants and assassinated hated ministers, while Marxist Social Democrats—split since 1903 into Mensheviks and Lenin’s disciplined Bolsheviks—organised underground cells inside major factories.</p>\n<p>On the other hand, in 1905 those opposition groups were fiercely divided over goals and methods, closely watched by the Okhrana, and led largely from foreign exile. The deeper weakness came from Tsarist Russia itself. Governing a huge empire with weak railways proved impossible without reform. Four-fifths of citizens remained impoverished peasants weighed down by redemption taxes and wooden ploughs, urban workers endured eleven-hour days with illegal unions, and over half the empire faced Russification or pogroms.</p>\n<p>Overall, I mostly disagree with the statement. Opposition parties shaped protests and strikes, yet their internal splits and exile leadership left them far weaker than the regime’s own structural flaws. Those deep economic and political cracks turned short-term shocks—most notably humiliation in the Russo-Japanese War and the Bloody Sunday shootings of January 1905—into a nationwide crisis. Therefore, Tsarist backwardness mattered far more than opposition parties, because it created the mass anger that divided revolutionaries could only react to once crisis struck.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Opposition parties were the main weakness of Nicholas II”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Opposition parties were the main weakness of Nicholas II”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG. For top bands on Tsarist society, mention Jewish legal limits inside the Pale of Settlement.",
             "scaffolding": {
               "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
               "button_label": "Starters & Connectives",
@@ -1803,7 +1804,7 @@ window.unitData = {
           "heading": "Oct 1905–Apr 1906: The October Manifesto & Fundamental Laws",
           "question": "How did Nicholas II use the October Manifesto and Fundamental Laws to survive?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Advised by Sergei Witte, Nicholas II signed the <strong>October Manifesto</strong> in October 1905. It promised civil liberties (free speech, religion, and trade unions) and an elected parliament called the <strong>State Duma</strong>. This promise satisfied moderate Liberals and split them away from angry workers.</p>\n<p><span class=\"para-ref\">[3.2]</span> Once the army returned from Japan, Nicholas crushed the Moscow workers’ uprising and jailed Soviet leaders. In April 1906, his <strong>Fundamental Laws</strong> clawed back real power. They declared the Tsar held “supreme autocratic power”, kept foreign policy and armies, and could dissolve any Duma.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Advised by Sergei Witte, Nicholas II signed the <strong>October Manifesto</strong> in October 1905. It promised civil liberties covering free speech, religion, and trade unions, plus an elected parliament called the <strong>State Duma</strong>. This concession satisfied moderate Octobrists and split Liberals away from angry factory workers and rural rebels.</p>\n<p><span class=\"para-ref\">[3.2]</span> Once loyal troops returned from Japan via the Trans-Siberian Railway, Nicholas crushed December’s Moscow workers’ uprising and jailed Soviet leaders. In April 1906, his <strong>Fundamental Laws</strong> clawed back real control. They affirmed the Tsar’s “supreme autocratic power”, kept foreign policy and armies, and let him rule by decree.</p>",
           "image": "/images/russia_soviet_union/l02_b2_petrograd_soviet_meeting.jpg",
           "image_alt": "Large indoor assembly hall packed with Russian political delegates and observers",
           "caption": "An elected assembly meeting in Petrograd—Russia’s short-lived parliamentary experiment struggled against tight Tsarist vetoes (Public Domain).",
@@ -1812,8 +1813,8 @@ window.unitData = {
           "trigger": "The October Manifesto won over Liberals with a Duma, while the 1906 Fundamental Laws restored the Tsar’s supreme power.",
           "desc": "The October Manifesto won over Liberals with a Duma, while the 1906 Fundamental Laws restored the Tsar’s supreme power.",
           "connective": "The reality of Russia’s four Dumas soon proved how shallow reform was.",
-          "prose_hash": "b00de0a533",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Advised by Sergei Witte, Nicholas II signed the <strong>October Manifesto</strong> in October 1905. It promised civil liberties (free speech, religion, and trade unions) and an elected parliament called the <strong>State Duma</strong>. This promise satisfied moderate Liberals and split them away from angry workers.</p>\n<p><span class=\"para-ref\">[3.2]</span> Once the army returned from Japan, Nicholas crushed the Moscow workers’ uprising and jailed Soviet leaders. In April 1906, his <strong>Fundamental Laws</strong> clawed back real power. They declared the Tsar held “supreme autocratic power”, kept foreign policy and armies, and could dissolve any Duma.</p>",
+          "prose_hash": "f164a96193",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Advised by Sergei Witte, Nicholas II signed the <strong>October Manifesto</strong> in October 1905. It promised civil liberties covering free speech, religion, and trade unions, plus an elected parliament called the <strong>State Duma</strong>. This concession satisfied moderate Octobrists and split Liberals away from angry factory workers and rural rebels.</p>\n<p><span class=\"para-ref\">[3.2]</span> Once loyal troops returned from Japan via the Trans-Siberian Railway, Nicholas crushed December’s Moscow workers’ uprising and jailed Soviet leaders. In April 1906, his <strong>Fundamental Laws</strong> clawed back real control. They affirmed the Tsar’s “supreme autocratic power”, kept foreign policy and armies, and let him rule by decree.</p>",
           "theme_heading": "The October Manifesto & Fundamental Laws",
           "act_title": "The October Manifesto & Fundamental Laws"
         },
@@ -1825,7 +1826,7 @@ window.unitData = {
           "heading": "1906–1911: The Four Dumas & Stolypin’s “Carrot and Stick”",
           "question": "How did the four Dumas and Stolypin’s reforms change Russia between 1906 and 1911?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Nicholas dissolved the First and Second Dumas within months because deputies demanded land reform and real authority. Between 1906 and 1911, Prime Minister <strong>Pyotr Stolypin</strong> rewrote Russia’s voting rules so wealthy nobles dominated the Third and Fourth Dumas. Even so, those conservative parliaments passed modest improvements in schooling and worker insurance.</p>\n<p><span class=\"para-ref\">[4.2]</span> Stolypin paired tough <strong>suppression</strong> with economic reform. Field courts hanged over 1,100 suspects, earning the noose the nickname “<strong>Stolypin’s necktie</strong>”. He also let peasants leave the mir commune to buy private farms, hoping prosperous <strong>kulaks</strong> would stay loyal to the Tsar.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Nicholas dissolved the First and Second Dumas within months because deputies demanded land reform and genuine authority. Between 1906 and 1911, Prime Minister <strong>Pyotr Stolypin</strong> altered Russia’s voting rules in 1907 so wealthy nobles dominated the Third and Fourth Dumas. Even so, those conservative parliaments passed modest improvements in primary schooling and worker insurance.</p>\n<p><span class=\"para-ref\">[4.2]</span> Stolypin paired tough <strong>suppression</strong> with rural reform. Field courts hanged over 1,100 suspects in 1906–07, earning the noose the nickname “<strong>Stolypin’s necktie</strong>”. He ended redemption debts and let peasants leave the mir to buy private farms, offering Siberian resettlement grants so loyal <strong>kulaks</strong> might anchor the regime.</p>",
           "image": "/images/russia_soviet_union/l01_scene_strikes_pitylov.jpg",
           "image_alt": "Barricades and artillery along a snowy Petrograd avenue during revolutionary unrest",
           "caption": "Armed barricades and crowds in the capital—repression failed to extinguish deeper urban unrest before 1914 (Public Domain).",
@@ -1834,7 +1835,7 @@ window.unitData = {
           "trigger": "Stolypin rigged Duma voting, enforced suppression hanging over 1,100 rebels, and backed private farms for loyal kulaks.",
           "desc": "Stolypin rigged Duma voting, enforced suppression hanging over 1,100 rebels, and backed private farms for loyal kulaks.",
           "connective": "Stolypin’s murder and renewed violence soon revealed fragile foundations.",
-          "prose_hash": "9f084e3b54",
+          "prose_hash": "182a1e8910",
           "concept_widget": {
             "layout": "clash",
             "eyebrow": "Stolypin’s Strategy, 1906–1911",
@@ -1862,9 +1863,10 @@ window.unitData = {
                 "detail": "The 1907 electoral law tilted seats heavily towards nobles, weakening ordinary voters’ voices."
               }
             ],
-            "discussion_prompt": "Did Stolypin’s “carrot” or his “stick” matter more in keeping Nicholas II on the throne until 1914?"
+            "discussion_prompt": "Did Stolypin’s “carrot” or his “stick” matter more in keeping Nicholas II on the throne until 1914?",
+            "prose_hash": "182a1e89108c"
           },
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Nicholas dissolved the First and Second Dumas within months because deputies demanded land reform and real authority. Between 1906 and 1911, Prime Minister <strong>Pyotr Stolypin</strong> rewrote Russia’s voting rules so wealthy nobles dominated the Third and Fourth Dumas. Even so, those conservative parliaments passed modest improvements in schooling and worker insurance.</p>\n<p><span class=\"para-ref\">[4.2]</span> Stolypin paired tough <strong>suppression</strong> with economic reform. Field courts hanged over 1,100 suspects, earning the noose the nickname “<strong>Stolypin’s necktie</strong>”. He also let peasants leave the mir commune to buy private farms, hoping prosperous <strong>kulaks</strong> would stay loyal to the Tsar.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Nicholas dissolved the First and Second Dumas within months because deputies demanded land reform and genuine authority. Between 1906 and 1911, Prime Minister <strong>Pyotr Stolypin</strong> altered Russia’s voting rules in 1907 so wealthy nobles dominated the Third and Fourth Dumas. Even so, those conservative parliaments passed modest improvements in primary schooling and worker insurance.</p>\n<p><span class=\"para-ref\">[4.2]</span> Stolypin paired tough <strong>suppression</strong> with rural reform. Field courts hanged over 1,100 suspects in 1906–07, earning the noose the nickname “<strong>Stolypin’s necktie</strong>”. He ended redemption debts and let peasants leave the mir to buy private farms, offering Siberian resettlement grants so loyal <strong>kulaks</strong> might anchor the regime.</p>",
           "theme_heading": "The Four Dumas & Stolypin’s “Carrot and Stick”",
           "act_title": "The Four Dumas & Stolypin’s “Carrot and Stick”"
         },
@@ -1876,7 +1878,7 @@ window.unitData = {
           "heading": "1911–1914: Lena Goldfields & Russia on the Eve of War",
           "question": "Why did worker unrest return violently between 1912 and 1914?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> In 1911, a revolutionary gunman assassinated Stolypin at a Kyiv opera house, ending Russia’s boldest reform push. Although heavy industry grew quickly and harvests improved for several years, most peasants remained too poor to afford modern machinery or leave the village commune behind.</p>\n<p><span class=\"para-ref\">[5.2]</span> In April 1912, troops shot dead over 200 striking Siberian miners at the <strong>Lena Goldfields massacre</strong>. Fury swept Russian cities, triggering more than two million days lost to strikes by 1914. Revolutionaries looked weak, yet beneath the surface of peace, Tsarism still sat atop deep anger waiting for war.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> In September 1911, a revolutionary gunman assassinated Stolypin at a Kyiv opera house, stalling Russia’s boldest reform push. Heavy industry expanded briskly and harvests improved for several years, yet most peasants stayed inside traditional communes. Many remained too poor to afford modern tools, horses, or fertiliser for private farming.</p>\n<p><span class=\"para-ref\">[5.2]</span> In April 1912, troops shot dead over 200 striking Siberian miners protesting rotten rations at the <strong>Lena Goldfields massacre</strong>. Fury swept Russian cities and revived organised labour protest. More than two million working days were lost to strikes by 1914. Beneath outward calm, Tsarism sat atop deep anger awaiting war.</p>",
           "image": "/images/cie_russia/atlas/cie_russia_era_1_tsarist_revolution_1905_1917.svg",
           "image_alt": "Map of the Russian Empire showing core cities, rail lines, and borders from 1905 to 1917",
           "caption": "Reference Map: Vast distances across the Russian Empire magnified the shock of unrest from St Petersburg to Siberia (HistoryStep GIS).",
@@ -1885,8 +1887,8 @@ window.unitData = {
           "trigger": "After Stolypin’s 1911 murder, the 1912 Lena Goldfields massacre sparked a surging wave of urban strikes right up to 1914.",
           "desc": "After Stolypin’s 1911 murder, the 1912 Lena Goldfields massacre sparked a surging wave of urban strikes right up to 1914.",
           "connective": "In August 1914, the First World War delivered the fatal blow.",
-          "prose_hash": "103aae43f0",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> In 1911, a revolutionary gunman assassinated Stolypin at a Kyiv opera house, ending Russia’s boldest reform push. Although heavy industry grew quickly and harvests improved for several years, most peasants remained too poor to afford modern machinery or leave the village commune behind.</p>\n<p><span class=\"para-ref\">[5.2]</span> In April 1912, troops shot dead over 200 striking Siberian miners at the <strong>Lena Goldfields massacre</strong>. Fury swept Russian cities, triggering more than two million days lost to strikes by 1914. Revolutionaries looked weak, yet beneath the surface of peace, Tsarism still sat atop deep anger waiting for war.</p>",
+          "prose_hash": "c2fbd3d683",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> In September 1911, a revolutionary gunman assassinated Stolypin at a Kyiv opera house, stalling Russia’s boldest reform push. Heavy industry expanded briskly and harvests improved for several years, yet most peasants stayed inside traditional communes. Many remained too poor to afford modern tools, horses, or fertiliser for private farming.</p>\n<p><span class=\"para-ref\">[5.2]</span> In April 1912, troops shot dead over 200 striking Siberian miners protesting rotten rations at the <strong>Lena Goldfields massacre</strong>. Fury swept Russian cities and revived organised labour protest. More than two million working days were lost to strikes by 1914. Beneath outward calm, Tsarism sat atop deep anger awaiting war.</p>",
           "theme_heading": "Lena Goldfields & Russia on the Eve of War",
           "act_title": "Lena Goldfields & Russia on the Eve of War"
         }
@@ -1923,7 +1925,7 @@ window.unitData = {
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How did Nicholas II use the October Manifesto and Fundamental Laws to survive?",
-          "prose_hash": "be506c50e4"
+          "prose_hash": "f164a96193"
         },
         {
           "stage_num": 4,
@@ -1934,7 +1936,7 @@ window.unitData = {
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "How did the four Dumas and Stolypin’s reforms change Russia between 1906 and 1911?",
-          "prose_hash": "9f084e3b54"
+          "prose_hash": "182a1e8910"
         },
         {
           "stage_num": 5,
@@ -1945,7 +1947,7 @@ window.unitData = {
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "Why did worker unrest return violently between 1912 and 1914?",
-          "prose_hash": "625233153a"
+          "prose_hash": "c2fbd3d683"
         }
       ],
       "causal_domino_spine": {
@@ -1986,7 +1988,7 @@ window.unitData = {
             "desc": "Advised by Sergei Witte, Nicholas II signed the October Manifesto in October 1905.",
             "connective": "The reality of Russia’s four Dumas soon proved how shallow reform was.",
             "step": 3,
-            "prose_hash": "be506c50e4"
+            "prose_hash": "f164a96193"
           },
           {
             "stage": 4,
@@ -1998,7 +2000,7 @@ window.unitData = {
             "desc": "Nicholas dissolved the First and Second Dumas within months because deputies demanded land reform and real authority.",
             "connective": "Stolypin’s murder and renewed violence soon revealed fragile foundations.",
             "step": 4,
-            "prose_hash": "9f084e3b54"
+            "prose_hash": "182a1e8910"
           },
           {
             "stage": 5,
@@ -2010,7 +2012,7 @@ window.unitData = {
             "desc": "In 1911, a revolutionary gunman assassinated Stolypin at a Kyiv opera house, ending Russia’s boldest reform push.",
             "connective": "In August 1914, the First World War delivered the fatal blow.",
             "step": 5,
-            "prose_hash": "625233153a"
+            "prose_hash": "c2fbd3d683"
           }
         ]
       },
@@ -3150,7 +3152,7 @@ window.unitData = {
           "heading": "8 Mar 1917: International Women’s Day & City Strikes",
           "question": "How did the International Women’s Day march spark revolution in Petrograd?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> The winter of 1916–17 brought bitter minus-twenty temperatures, silent factories lacking coal, and hours-long bread queues across Petrograd. On 8 March 1917 (23 February by Russia’s old calendar), angry textile workers marked <strong>International Women’s Day</strong> by walking out of mills and demanding bread, fuel, and peace.</p>\n<p><span class=\"para-ref\">[3.2]</span> Within two days, over 200,000 strikers (including Putilov metalworkers) swarmed Nevsky Prospekt singing revolutionary songs. Banners demanded not merely loaves, but “Down with the Tsar!” and “End the War!” From army headquarters, Nicholas misread the crisis and wired orders commanding troops to shoot demonstrators and restore order.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> The winter of 1916–17 brought bitter minus-twenty temperatures, silent factories lacking coal, and hours-long bread queues across Petrograd. When authorities announced bread rationing, tempers flared across working-class Vyborg. On 8 March 1917 (23 February by Russia’s old calendar), women textile workers marked <strong>International Women’s Day</strong> by walking out for bread, fuel, and peace.</p>\n<p><span class=\"para-ref\">[3.2]</span> Within two days, over 200,000 strikers including Putilov metalworkers swarmed Nevsky Prospekt singing revolutionary songs. Banners demanded not merely loaves, but “Down with the Tsar!” and “End the War!” From distant army headquarters, Nicholas misread the crisis and wired orders commanding troops to shoot demonstrators and restore order.</p>",
           "image": "/images/russia_soviet_union/l02_src_a_order_no1_soldiers.jpg",
           "image_alt": "Motorcar commandeered by armed revolutionaries on a Petrograd street in March 1917",
           "caption": "Armed Petrograd revolutionaries aboard a commandeered car during the March 1917 uprising (Public Domain).",
@@ -3159,8 +3161,8 @@ window.unitData = {
           "trigger": "Women textile workers sparked a 200,000-strong general strike across Petrograd, turning bread anger into anti-Tsarist revolution.",
           "desc": "Women textile workers sparked a 200,000-strong general strike across Petrograd, turning bread anger into anti-Tsarist revolution.",
           "connective": "Everything now depended on whether the capital’s soldiers obeyed orders.",
-          "prose_hash": "a4a5c7f5bb",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> The winter of 1916–17 brought bitter minus-twenty temperatures, silent factories lacking coal, and hours-long bread queues across Petrograd. On 8 March 1917 (23 February by Russia’s old calendar), angry textile workers marked <strong>International Women’s Day</strong> by walking out of mills and demanding bread, fuel, and peace.</p>\n<p><span class=\"para-ref\">[3.2]</span> Within two days, over 200,000 strikers (including Putilov metalworkers) swarmed Nevsky Prospekt singing revolutionary songs. Banners demanded not merely loaves, but “Down with the Tsar!” and “End the War!” From army headquarters, Nicholas misread the crisis and wired orders commanding troops to shoot demonstrators and restore order.</p>",
+          "prose_hash": "0626d94d75",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> The winter of 1916–17 brought bitter minus-twenty temperatures, silent factories lacking coal, and hours-long bread queues across Petrograd. When authorities announced bread rationing, tempers flared across working-class Vyborg. On 8 March 1917 (23 February by Russia’s old calendar), women textile workers marked <strong>International Women’s Day</strong> by walking out for bread, fuel, and peace.</p>\n<p><span class=\"para-ref\">[3.2]</span> Within two days, over 200,000 strikers including Putilov metalworkers swarmed Nevsky Prospekt singing revolutionary songs. Banners demanded not merely loaves, but “Down with the Tsar!” and “End the War!” From distant army headquarters, Nicholas misread the crisis and wired orders commanding troops to shoot demonstrators and restore order.</p>",
           "theme_heading": "International Women’s Day & City Strikes",
           "act_title": "International Women’s Day & City Strikes"
         },
@@ -3238,7 +3240,7 @@ window.unitData = {
               }
             ],
             "discussion_prompt": "Which turning point sealed Nicholas II’s fate more decisively: taking command in 1915 or the garrison mutiny in March 1917?",
-            "prose_hash": "11037695dc0b"
+            "prose_hash": "cd19d30d0199"
           },
           "theme_heading": "The Abdication of Nicholas II",
           "act_title": "The Abdication of Nicholas II"
@@ -3276,7 +3278,7 @@ window.unitData = {
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How did the International Women’s Day march spark revolution in Petrograd?",
-          "prose_hash": "a4a5c7f5bb"
+          "prose_hash": "0626d94d75"
         },
         {
           "stage_num": 4,
@@ -3339,7 +3341,7 @@ window.unitData = {
             "desc": "The winter of 1916–17 brought bitter minus-twenty temperatures, silent factories lacking coal, and hours-long bread queues across Petrograd.",
             "connective": "Everything now depended on whether the capital’s soldiers obeyed orders.",
             "step": 3,
-            "prose_hash": "a4a5c7f5bb"
+            "prose_hash": "0626d94d75"
           },
           {
             "stage": 4,
@@ -4449,7 +4451,7 @@ window.unitData = {
           "heading": "Mar 1917: Dual Power & Order No. 1",
           "question": "How did Dual Power and Order No. 1 weaken the Provisional Government from day one?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> After Nicholas II abdicated, two rival bodies shared authority in Petrograd—a clumsy arrangement called <strong>Dual Power</strong>. Former Duma politicians formed the temporary <strong>Provisional Government</strong> to prepare elections for a Constituent Assembly. Yet it was unelected and quickly granted free speech and freed political prisoners, helping its own critics organise.</p>\n<p><span class=\"para-ref\">[1.2]</span> Meanwhile, the elected <strong>Petrograd Soviet</strong> represented factory workers and soldiers, controlling railways, post offices, and key supplies. Its famous <strong>Order No. 1</strong> ordered troops to obey the Provisional Government only when orders matched Soviet decisions—stripping ministers of real command over the army.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> After Nicholas II abdicated, two rival bodies shared authority in Petrograd under a clumsy system called <strong>Dual Power</strong>. Former Duma politicians formed the temporary <strong>Provisional Government</strong>, led by Prince Lvov, to prepare Constituent Assembly elections. It was unelected. Yet ministers quickly granted free speech and freed political prisoners, helping critics organise openly.</p>\n<p><span class=\"para-ref\">[1.2]</span> Meanwhile, the elected <strong>Petrograd Soviet</strong> represented workers and soldiers. It controlled railways, post offices, and key city supplies. Its famous <strong>Order No. 1</strong> instructed troops to obey the Provisional Government only when orders matched Soviet decisions. Ministers lost reliable command over the army from day one.</p>",
           "image": "/images/russia_soviet_union/l02_b2_petrograd_soviet_meeting.jpg",
           "image_alt": "Large hall packed with delegates attending a session of the Petrograd Soviet in 1917",
           "caption": "Session of the Petrograd Soviet, 1917—rival authority under Dual Power crippled the Provisional Government (Public Domain).",
@@ -4458,8 +4460,8 @@ window.unitData = {
           "trigger": "The unelected Provisional Government had responsibility without full control, while Soviet Order No. 1 handed military obedience to elected councils.",
           "desc": "The unelected Provisional Government had responsibility without full control, while Soviet Order No. 1 handed military obedience to elected councils.",
           "connective": "Worse still, ministers made two fatal choices on war and land.",
-          "prose_hash": "ca923f5d06",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> After Nicholas II abdicated, two rival bodies shared authority in Petrograd—a clumsy arrangement called <strong>Dual Power</strong>. Former Duma politicians formed the temporary <strong>Provisional Government</strong> to prepare elections for a Constituent Assembly. Yet it was unelected and quickly granted free speech and freed political prisoners, helping its own critics organise.</p>\n<p><span class=\"para-ref\">[1.2]</span> Meanwhile, the elected <strong>Petrograd Soviet</strong> represented factory workers and soldiers, controlling railways, post offices, and key supplies. Its famous <strong>Order No. 1</strong> ordered troops to obey the Provisional Government only when orders matched Soviet decisions—stripping ministers of real command over the army.</p>",
+          "prose_hash": "7ff43aa503",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> After Nicholas II abdicated, two rival bodies shared authority in Petrograd under a clumsy system called <strong>Dual Power</strong>. Former Duma politicians formed the temporary <strong>Provisional Government</strong>, led by Prince Lvov, to prepare Constituent Assembly elections. It was unelected. Yet ministers quickly granted free speech and freed political prisoners, helping critics organise openly.</p>\n<p><span class=\"para-ref\">[1.2]</span> Meanwhile, the elected <strong>Petrograd Soviet</strong> represented workers and soldiers. It controlled railways, post offices, and key city supplies. Its famous <strong>Order No. 1</strong> instructed troops to obey the Provisional Government only when orders matched Soviet decisions. Ministers lost reliable command over the army from day one.</p>",
           "plate_tabs": [
             {
               "label": "Soviet Hall",
@@ -4484,7 +4486,7 @@ window.unitData = {
           "heading": "Mar–Jun 1917: Continuing the War & Delaying Land Reform",
           "question": "Why did war continuation and land delays hurt the Provisional Government?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Provisional Government ministers insisted on <strong>war continuation</strong> because Britain and France demanded Russia honour Allied loans. In June 1917, War Minister <strong>Alexander Kerensky</strong> launched a fresh offensive that collapsed with massive casualties. Soldiers deserted in droves, tearing up railway carriages to go home.</p>\n<p><span class=\"para-ref\">[2.2]</span> At the same time, ministers delayed land reform until an elected Constituent Assembly met, afraid mass seizures would spark chaos and break up the army. Furious peasants ignored Petrograd and seized noble estates anyway, while factory food shortages and soaring bread prices kept urban anger boiling.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Provisional Government ministers insisted on <strong>war continuation</strong>. Britain and France demanded Russia honour Allied loans and keep fighting Germany. In June 1917, War Minister <strong>Alexander Kerensky</strong> launched a fresh offensive against Austria-Hungary and Germany. It collapsed with massive casualties. Soldiers deserted in droves, crowding trains and marching home.</p>\n<p><span class=\"para-ref\">[2.2]</span> Ministers also delayed land reform until an elected Constituent Assembly met. They feared sudden seizures would spark chaos and break up the peasant army. Furious villagers ignored Petrograd and took noble estates anyway. Across Russian cities, worsening food shortages and soaring bread prices kept worker anger boiling.</p>",
           "image": "/images/russia_soviet_union/ki_kerensky.jpg",
           "image_alt": "Portrait photograph of Minister-Chairman Alexander Kerensky in 1917",
           "caption": "Alexander Kerensky, 1917—his failed June offensive deepened army desertion and shattered Provisional Government credibility (Public Domain).",
@@ -4493,8 +4495,8 @@ window.unitData = {
           "trigger": "War continuation through the failed June offensive and land delays drove soldiers, peasants, and workers away from the government.",
           "desc": "War continuation through the failed June offensive and land delays drove soldiers, peasants, and workers away from the government.",
           "connective": "Into this vacuum stepped Vladimir Lenin with a clear, electrifying message.",
-          "prose_hash": "77e59f9631",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Provisional Government ministers insisted on <strong>war continuation</strong> because Britain and France demanded Russia honour Allied loans. In June 1917, War Minister <strong>Alexander Kerensky</strong> launched a fresh offensive that collapsed with massive casualties. Soldiers deserted in droves, tearing up railway carriages to go home.</p>\n<p><span class=\"para-ref\">[2.2]</span> At the same time, ministers delayed land reform until an elected Constituent Assembly met, afraid mass seizures would spark chaos and break up the army. Furious peasants ignored Petrograd and seized noble estates anyway, while factory food shortages and soaring bread prices kept urban anger boiling.</p>",
+          "prose_hash": "7aa02b0140",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Provisional Government ministers insisted on <strong>war continuation</strong>. Britain and France demanded Russia honour Allied loans and keep fighting Germany. In June 1917, War Minister <strong>Alexander Kerensky</strong> launched a fresh offensive against Austria-Hungary and Germany. It collapsed with massive casualties. Soldiers deserted in droves, crowding trains and marching home.</p>\n<p><span class=\"para-ref\">[2.2]</span> Ministers also delayed land reform until an elected Constituent Assembly met. They feared sudden seizures would spark chaos and break up the peasant army. Furious villagers ignored Petrograd and took noble estates anyway. Across Russian cities, worsening food shortages and soaring bread prices kept worker anger boiling.</p>",
           "theme_heading": "Continuing the War & Delaying Land Reform",
           "act_title": "Continuing the War & Delaying Land Reform"
         },
@@ -4506,7 +4508,7 @@ window.unitData = {
           "heading": "Apr 1917: Lenin’s Return & the April Theses",
           "question": "How did Lenin’s April Theses transform the Bolsheviks into a serious rival?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Germany helped exiled Bolshevik leader <strong>Vladimir Lenin</strong> return through Europe in a sealed train, hoping he would disrupt Russia’s war effort. Arriving in Petrograd in April 1917, Lenin shocked even his own followers by publishing his radical <strong>April Theses</strong>.</p>\n<p><span class=\"para-ref\">[3.2]</span> Unlike Mensheviks and SRs who cooperated with ministers, Lenin demanded an immediate second revolution transferring “<strong>All Power to the Soviets</strong>”. His unforgettable slogan, <strong>“Peace, Bread, Land”</strong>, offered war-weary troops peace, starving cities bread, and impatient peasants instant land, setting the Bolsheviks starkly apart from every rival.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Germany helped exiled Bolshevik leader <strong>Vladimir Lenin</strong> travel from Switzerland in a sealed train. Berlin hoped he would disrupt Russia’s war effort. Lenin arrived at Petrograd’s Finland Station in April 1917. He shocked even his own followers by publishing his radical <strong>April Theses</strong> the very next day.</p>\n<p><span class=\"para-ref\">[3.2]</span> Mensheviks and SRs cooperated with ministers. Lenin refused. He demanded an immediate second revolution transferring “<strong>All Power to the Soviets</strong>”. His blunt slogan, <strong>“Peace, Bread, Land”</strong>, promised weary troops peace, starving cities bread, and peasants instant land. That sharp stance set Bolsheviks starkly apart from every rival party.</p>",
           "image": "/images/russia_soviet_union/l03_b1_lenin_finland_station.jpg",
           "image_alt": "Vladimir Lenin walking with colleagues outside Stockholm station en route back to Russia in April 1917",
           "caption": "Lenin in Stockholm in April 1917 on his sealed-train journey back to Petrograd to deliver the April Theses (Public Domain).",
@@ -4515,8 +4517,8 @@ window.unitData = {
           "trigger": "Lenin refused cooperation with the Provisional Government and promised “Peace, Bread, Land” plus “All Power to the Soviets”.",
           "desc": "Lenin refused cooperation with the Provisional Government and promised “Peace, Bread, Land” plus “All Power to the Soviets”.",
           "connective": "Yet one hasty summer rising almost wrecked the Bolsheviks before autumn arrived.",
-          "prose_hash": "963821a1f4",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Germany helped exiled Bolshevik leader <strong>Vladimir Lenin</strong> return through Europe in a sealed train, hoping he would disrupt Russia’s war effort. Arriving in Petrograd in April 1917, Lenin shocked even his own followers by publishing his radical <strong>April Theses</strong>.</p>\n<p><span class=\"para-ref\">[3.2]</span> Unlike Mensheviks and SRs who cooperated with ministers, Lenin demanded an immediate second revolution transferring “<strong>All Power to the Soviets</strong>”. His unforgettable slogan, <strong>“Peace, Bread, Land”</strong>, offered war-weary troops peace, starving cities bread, and impatient peasants instant land, setting the Bolsheviks starkly apart from every rival.</p>",
+          "prose_hash": "c722a3e640",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Germany helped exiled Bolshevik leader <strong>Vladimir Lenin</strong> travel from Switzerland in a sealed train. Berlin hoped he would disrupt Russia’s war effort. Lenin arrived at Petrograd’s Finland Station in April 1917. He shocked even his own followers by publishing his radical <strong>April Theses</strong> the very next day.</p>\n<p><span class=\"para-ref\">[3.2]</span> Mensheviks and SRs cooperated with ministers. Lenin refused. He demanded an immediate second revolution transferring “<strong>All Power to the Soviets</strong>”. His blunt slogan, <strong>“Peace, Bread, Land”</strong>, promised weary troops peace, starving cities bread, and peasants instant land. That sharp stance set Bolsheviks starkly apart from every rival party.</p>",
           "theme_heading": "Lenin’s Return & the April Theses",
           "act_title": "Lenin’s Return & the April Theses"
         },
@@ -4528,7 +4530,7 @@ window.unitData = {
           "heading": "Jul 1917: The July Days Setback",
           "question": "How did the July Days nearly destroy the Bolsheviks?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> After Kerensky’s failed June offensive, furious sailors, soldiers, and workers staged three days of armed demonstrations in Petrograd known as the <strong>July Days</strong>. Rioters demanded the Soviet seize power immediately, but Lenin hesitated, judging the timing premature before countrywide support existed.</p>\n<p><span class=\"para-ref\">[4.2]</span> Loyal troops quickly dispersed the crowds, leaving hundreds dead or wounded. Kerensky accused Lenin of taking German gold, closed the Bolshevik newspaper <em>Pravda</em>, and arrested leaders including Trotsky. Lenin fled disguised to Finland, and the Bolsheviks looked finished—until a general’s blunder revived them overnight.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> After Kerensky’s failed June offensive, furious sailors, soldiers, and workers staged armed protests across Petrograd. These three turbulent days became known as the <strong>July Days</strong>. Rioters demanded the Soviet seize power at once. Lenin hesitated, judging that countrywide Bolshevik support was not yet strong enough for a lasting coup.</p>\n<p><span class=\"para-ref\">[4.2]</span> Loyal troops soon cleared the streets, leaving hundreds dead or wounded. Kerensky accused Lenin of accepting German gold. Officials closed the Bolshevik paper <em>Pravda</em> and arrested key leaders, including Trotsky. Lenin fled disguised to Finland. The party looked beaten, until a general’s blunder revived it weeks later.</p>",
           "image": "/images/russia_soviet_union/l03_b2_july_days_shooting.jpg",
           "image_alt": "Crowds fleeing or lying flat along Nevsky Prospekt during the July Days shootings in Petrograd, 1917",
           "caption": "Street panic on Nevsky Prospekt during the July Days of 1917 when troops fired on armed protesters (Public Domain).",
@@ -4537,8 +4539,8 @@ window.unitData = {
           "trigger": "Failed July demonstrations led to crackdowns on Pravda, Trotsky’s arrest, and Lenin fleeing to Finland disguised.",
           "desc": "Failed July demonstrations led to crackdowns on Pravda, Trotsky’s arrest, and Lenin fleeing to Finland disguised.",
           "connective": "One month later, General Kornilov handed the Bolsheviks weapons and heroes’ status.",
-          "prose_hash": "d3c2d5402b",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> After Kerensky’s failed June offensive, furious sailors, soldiers, and workers staged three days of armed demonstrations in Petrograd known as the <strong>July Days</strong>. Rioters demanded the Soviet seize power immediately, but Lenin hesitated, judging the timing premature before countrywide support existed.</p>\n<p><span class=\"para-ref\">[4.2]</span> Loyal troops quickly dispersed the crowds, leaving hundreds dead or wounded. Kerensky accused Lenin of taking German gold, closed the Bolshevik newspaper <em>Pravda</em>, and arrested leaders including Trotsky. Lenin fled disguised to Finland, and the Bolsheviks looked finished—until a general’s blunder revived them overnight.</p>",
+          "prose_hash": "eb76e339e7",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> After Kerensky’s failed June offensive, furious sailors, soldiers, and workers staged armed protests across Petrograd. These three turbulent days became known as the <strong>July Days</strong>. Rioters demanded the Soviet seize power at once. Lenin hesitated, judging that countrywide Bolshevik support was not yet strong enough for a lasting coup.</p>\n<p><span class=\"para-ref\">[4.2]</span> Loyal troops soon cleared the streets, leaving hundreds dead or wounded. Kerensky accused Lenin of accepting German gold. Officials closed the Bolshevik paper <em>Pravda</em> and arrested key leaders, including Trotsky. Lenin fled disguised to Finland. The party looked beaten, until a general’s blunder revived it weeks later.</p>",
           "theme_heading": "The July Days Setback",
           "act_title": "The July Days Setback"
         },
@@ -4589,7 +4591,7 @@ window.unitData = {
             ],
             "outcome": "By September 1917, Kerensky’s authority lay shattered while armed Bolshevik Red Guards dominated Russia’s two biggest cities.",
             "discussion_prompt": "Could the Provisional Government have survived 1917 if it had left the war and granted land reform immediately?",
-            "prose_hash": "86b7e8daa6ce"
+            "prose_hash": "1557b81efbbe"
           },
           "theme_heading": "The Kornilov Affair & Armed Red Guards",
           "act_title": "The Kornilov Affair & Armed Red Guards"
@@ -4605,7 +4607,7 @@ window.unitData = {
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did Dual Power and Order No. 1 weaken the Provisional Government from day one?",
-          "prose_hash": "1e372acf8a"
+          "prose_hash": "7ff43aa503"
         },
         {
           "stage_num": 2,
@@ -4616,7 +4618,7 @@ window.unitData = {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "Why did war continuation and land delays hurt the Provisional Government?",
-          "prose_hash": "77e59f9631"
+          "prose_hash": "7aa02b0140"
         },
         {
           "stage_num": 3,
@@ -4627,7 +4629,7 @@ window.unitData = {
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How did Lenin’s April Theses transform the Bolsheviks into a serious rival?",
-          "prose_hash": "09d56665dc"
+          "prose_hash": "c722a3e640"
         },
         {
           "stage_num": 4,
@@ -4638,7 +4640,7 @@ window.unitData = {
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "How did the July Days nearly destroy the Bolsheviks?",
-          "prose_hash": "e03274ac77"
+          "prose_hash": "eb76e339e7"
         },
         {
           "stage_num": 5,
@@ -4666,7 +4668,7 @@ window.unitData = {
             "desc": "After Nicholas II abdicated, two rival bodies shared authority in Petrograd—a clumsy arrangement called Dual Power.",
             "connective": "Worse still, ministers made two fatal choices on war and land.",
             "step": 1,
-            "prose_hash": "1e372acf8a"
+            "prose_hash": "7ff43aa503"
           },
           {
             "stage": 2,
@@ -4678,7 +4680,7 @@ window.unitData = {
             "desc": "Provisional Government ministers insisted on war continuation because Britain and France demanded Russia honour Allied loans.",
             "connective": "Into this vacuum stepped Vladimir Lenin with a clear, electrifying message.",
             "step": 2,
-            "prose_hash": "77e59f9631"
+            "prose_hash": "7aa02b0140"
           },
           {
             "stage": 3,
@@ -4690,7 +4692,7 @@ window.unitData = {
             "desc": "Germany helped exiled Bolshevik leader Vladimir Lenin return through Europe in a sealed train, hoping he would disrupt Russia’s war effort.",
             "connective": "Yet one hasty summer rising almost wrecked the Bolsheviks before autumn arrived.",
             "step": 3,
-            "prose_hash": "09d56665dc"
+            "prose_hash": "c722a3e640"
           },
           {
             "stage": 4,
@@ -4702,7 +4704,7 @@ window.unitData = {
             "desc": "After Kerensky’s failed June offensive, furious sailors, soldiers, and workers staged three days of armed demonstrations in Petrograd known as the July Days.",
             "connective": "One month later, General Kornilov handed the Bolsheviks weapons and heroes’ status.",
             "step": 4,
-            "prose_hash": "e03274ac77"
+            "prose_hash": "eb76e339e7"
           },
           {
             "stage": 5,
@@ -5867,7 +5869,7 @@ window.unitData = {
           "heading": "Jan 1918: Closing the Constituent Assembly",
           "question": "Why did Lenin shut down the Constituent Assembly after just one day?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Promised free elections for Russia’s <strong>Constituent Assembly</strong> finally went ahead in November 1917. Peasants voted overwhelmingly for the Social Revolutionaries, giving the SRs around 370 seats out of 707. By contrast, the Bolsheviks won only about 175 seats—mostly in industrial towns and army units.</p>\n<p><span class=\"para-ref\">[3.2]</span> When the assembly met on 18 January 1918 and refused to accept Sovnarkom’s authority, Lenin called it an outdated “bourgeois” talking shop. Forcing its <strong>closure</strong>, armed Red Guard sailors marched in after one day’s debate and locked the doors. The Bolsheviks would rule by force, not votes.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Promised free elections for Russia’s <strong>Constituent Assembly</strong> finally went ahead in November 1917. Peasants voted heavily for the Social Revolutionaries, giving the SRs roughly 370 seats out of 707. By contrast, the Bolsheviks won only about 175 seats, drawn mostly from industrial towns and army units, while Kadets and Mensheviks trailed behind.</p>\n<p><span class=\"para-ref\">[3.2]</span> When deputies met at the Tauride Palace on 18 January 1918 and rejected Sovnarkom’s authority, Lenin dismissed the hall as a “bourgeois” talking shop. Forcing its <strong>closure</strong>, armed Red Guard sailors marched in after one day and locked the doors. Bolsheviks would rule by force, not votes.</p>",
           "image": "/images/russia_soviet_union/l05_b1_constituent_assembly_jan1918.jpg",
           "image_alt": "Armed Red Guard sailors who dispersed the Constituent Assembly in January 1918",
           "caption": "Red Guard sailors tasked with closing the elected Constituent Assembly in Petrograd, January 1918 (Public Domain).",
@@ -5876,8 +5878,8 @@ window.unitData = {
           "trigger": "When SRs won a clear majority, Lenin forced the closure of the Constituent Assembly after just one day.",
           "desc": "When SRs won a clear majority, Lenin forced the closure of the Constituent Assembly after just one day.",
           "connective": "Next came the painful price of keeping Lenin’s promise to end the war.",
-          "prose_hash": "fb27173326",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Promised free elections for Russia’s <strong>Constituent Assembly</strong> finally went ahead in November 1917. Peasants voted overwhelmingly for the Social Revolutionaries, giving the SRs around 370 seats out of 707. By contrast, the Bolsheviks won only about 175 seats—mostly in industrial towns and army units.</p>\n<p><span class=\"para-ref\">[3.2]</span> When the assembly met on 18 January 1918 and refused to accept Sovnarkom’s authority, Lenin called it an outdated “bourgeois” talking shop. Forcing its <strong>closure</strong>, armed Red Guard sailors marched in after one day’s debate and locked the doors. The Bolsheviks would rule by force, not votes.</p>",
+          "prose_hash": "bda0a555c8",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Promised free elections for Russia’s <strong>Constituent Assembly</strong> finally went ahead in November 1917. Peasants voted heavily for the Social Revolutionaries, giving the SRs roughly 370 seats out of 707. By contrast, the Bolsheviks won only about 175 seats, drawn mostly from industrial towns and army units, while Kadets and Mensheviks trailed behind.</p>\n<p><span class=\"para-ref\">[3.2]</span> When deputies met at the Tauride Palace on 18 January 1918 and rejected Sovnarkom’s authority, Lenin dismissed the hall as a “bourgeois” talking shop. Forcing its <strong>closure</strong>, armed Red Guard sailors marched in after one day and locked the doors. Bolsheviks would rule by force, not votes.</p>",
           "theme_heading": "Closing the Constituent Assembly",
           "act_title": "Closing the Constituent Assembly"
         },
@@ -5939,7 +5941,7 @@ window.unitData = {
           "heading": "Spring 1918: Opposition & the Capital Moves to Moscow",
           "question": "Why did early Bolshevik actions make civil war almost unavoidable by spring 1918?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Humiliating terms at Brest-Litovsk outraged patriotic army officers, monarchists, Liberals, and even former Left SR allies, who resigned from Sovnarkom in disgust. Western Allies (Britain, France, and the USA) felt betrayed after Russia left the war against Germany and worried about their unpaid wartime loans.</p>\n<p><span class=\"para-ref\">[5.2]</span> Fearing German troops were too close to Petrograd, Lenin moved the capital inland to <strong>Moscow</strong> inside the walled Kremlin in March 1918. Meanwhile, anti-Bolshevik generals began gathering loyal “White” armies on Russia’s outer fringes, turning political revolution into brutal, empire-wide civil war.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Humiliating terms at Brest-Litovsk outraged patriotic army officers, monarchists, Liberals, and former Left SR allies, who quit Sovnarkom in March 1918. Western Allies including Britain, France, and the USA felt betrayed by Russia’s exit. They also worried about unpaid wartime loans and Allied military stockpiles falling into German hands.</p>\n<p><span class=\"para-ref\">[5.2]</span> With German troops dangerously close to Petrograd, Lenin shifted the capital inland to <strong>Moscow</strong> inside the walled Kremlin during March 1918. Meanwhile, anti-Bolshevik generals began gathering loyal “White” volunteer armies across southern Russia, Ukraine, and Siberia. Bitter political divisions swiftly escalated into a brutal, empire-wide civil war.</p>",
           "image": "/images/cie_russia/atlas/cie_russia_era_2_civil_war_nep_1917_1928.svg",
           "image_alt": "Reference map showing Brest-Litovsk border changes, Moscow, and the Russian Civil War fronts, 1917–1928",
           "caption": "Reference Map: Western losses at Brest-Litovsk and the Red heartland around Moscow and Petrograd, 1917–1928 (HistoryStep GIS).",
@@ -5948,8 +5950,8 @@ window.unitData = {
           "trigger": "Anger over Brest-Litovsk and the closed assembly united domestic and foreign foes as Lenin relocated Russia’s capital to Moscow.",
           "desc": "Anger over Brest-Litovsk and the closed assembly united domestic and foreign foes as Lenin relocated Russia’s capital to Moscow.",
           "connective": "Between 1918 and 1921, Russia fought a merciless war for survival.",
-          "prose_hash": "62b4937880",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Humiliating terms at Brest-Litovsk outraged patriotic army officers, monarchists, Liberals, and even former Left SR allies, who resigned from Sovnarkom in disgust. Western Allies (Britain, France, and the USA) felt betrayed after Russia left the war against Germany and worried about their unpaid wartime loans.</p>\n<p><span class=\"para-ref\">[5.2]</span> Fearing German troops were too close to Petrograd, Lenin moved the capital inland to <strong>Moscow</strong> inside the walled Kremlin in March 1918. Meanwhile, anti-Bolshevik generals began gathering loyal “White” armies on Russia’s outer fringes, turning political revolution into brutal, empire-wide civil war.</p>",
+          "prose_hash": "f351bef497",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Humiliating terms at Brest-Litovsk outraged patriotic army officers, monarchists, Liberals, and former Left SR allies, who quit Sovnarkom in March 1918. Western Allies including Britain, France, and the USA felt betrayed by Russia’s exit. They also worried about unpaid wartime loans and Allied military stockpiles falling into German hands.</p>\n<p><span class=\"para-ref\">[5.2]</span> With German troops dangerously close to Petrograd, Lenin shifted the capital inland to <strong>Moscow</strong> inside the walled Kremlin during March 1918. Meanwhile, anti-Bolshevik generals began gathering loyal “White” volunteer armies across southern Russia, Ukraine, and Siberia. Bitter political divisions swiftly escalated into a brutal, empire-wide civil war.</p>",
           "theme_heading": "Opposition & the Capital Moves to Moscow",
           "act_title": "Opposition & the Capital Moves to Moscow"
         }
@@ -5986,7 +5988,7 @@ window.unitData = {
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did Lenin shut down the Constituent Assembly after just one day?",
-          "prose_hash": "cd026db8e8"
+          "prose_hash": "bda0a555c8"
         },
         {
           "stage_num": 4,
@@ -6008,7 +6010,7 @@ window.unitData = {
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "Why did early Bolshevik actions make civil war almost unavoidable by spring 1918?",
-          "prose_hash": "62b4937880"
+          "prose_hash": "f351bef497"
         }
       ],
       "causal_domino_spine": {
@@ -6049,7 +6051,7 @@ window.unitData = {
             "desc": "Promised free elections for Russia’s Constituent Assembly finally went ahead in November 1917.",
             "connective": "Next came the painful price of keeping Lenin’s promise to end the war.",
             "step": 3,
-            "prose_hash": "cd026db8e8"
+            "prose_hash": "bda0a555c8"
           },
           {
             "stage": 4,
@@ -6073,7 +6075,7 @@ window.unitData = {
             "desc": "Humiliating terms at Brest-Litovsk outraged patriotic army officers, monarchists, Liberals, and even former Left SR allies, who resigned from Sovnarkom in disgust.",
             "connective": "Between 1918 and 1921, Russia fought a merciless war for survival.",
             "step": 5,
-            "prose_hash": "62b4937880"
+            "prose_hash": "f351bef497"
           }
         ]
       },
@@ -7235,7 +7237,7 @@ window.unitData = {
           "heading": "Mar 1921: The Kronstadt Mutiny",
           "question": "Why did the 1921 Kronstadt mutiny force Lenin to change direction?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> In March 1921, sailors at the island naval fortress of <strong>Kronstadt</strong>—once hailed as the “pride and glory” of the 1917 revolution—mutinied against Bolshevik dictatorship. They demanded free speech, secret Soviet elections without Communist monopoly, an end to grain requisitioning, and fairer peasant rights.</p>\n<p><span class=\"para-ref\">[4.2]</span> Trotsky ordered Red Army units to attack across the frozen Gulf of Finland ice, crushing the rebellion with thousands dead or imprisoned. Even after winning militarily, Lenin was deeply shaken. If loyal Kronstadt sailors turned against him, War Communism could destroy Bolshevik rule completely.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> In March 1921, sailors at the island naval fortress of <strong>Kronstadt</strong> mutinied against Bolshevik dictatorship. Once hailed as the “pride and glory” of 1917, they now demanded “Soviets without Bolsheviks”. Their list called for free speech, secret elections, an end to grain requisitioning, and fairer peasant rights.</p>\n<p><span class=\"para-ref\">[4.2]</span> Trotsky sent tens of thousands of Red Army troops across the frozen Gulf of Finland under Mikhail Tukhachevsky. Fierce fighting crushed the rising, leaving thousands dead, executed, or imprisoned in Arctic camps. Even in victory, Lenin was shaken. If loyal Kronstadt sailors rebelled, War Communism threatened Bolshevik survival.</p>",
           "image": "/images/russia_soviet_union/l07_b3_kronstadt_ice_attack.jpg",
           "image_alt": "Red Army soldiers in white camouflage advancing across the frozen sea toward Kronstadt fortress in March 1921",
           "caption": "Red Army troops attacking across the frozen Gulf of Finland to crush the Kronstadt mutiny, March 1921 (Public Domain).",
@@ -7244,8 +7246,8 @@ window.unitData = {
           "trigger": "When loyal Kronstadt sailors demanded freer Soviets and less grain terror, Trotsky crushed them—yet Lenin realised he had to retreat.",
           "desc": "When loyal Kronstadt sailors demanded freer Soviets and less grain terror, Trotsky crushed them—yet Lenin realised he had to retreat.",
           "connective": "Within days, Lenin surprised his party with a bold temporary compromise.",
-          "prose_hash": "a146dde682",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> In March 1921, sailors at the island naval fortress of <strong>Kronstadt</strong>—once hailed as the “pride and glory” of the 1917 revolution—mutinied against Bolshevik dictatorship. They demanded free speech, secret Soviet elections without Communist monopoly, an end to grain requisitioning, and fairer peasant rights.</p>\n<p><span class=\"para-ref\">[4.2]</span> Trotsky ordered Red Army units to attack across the frozen Gulf of Finland ice, crushing the rebellion with thousands dead or imprisoned. Even after winning militarily, Lenin was deeply shaken. If loyal Kronstadt sailors turned against him, War Communism could destroy Bolshevik rule completely.</p>",
+          "prose_hash": "2d55a9c924",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> In March 1921, sailors at the island naval fortress of <strong>Kronstadt</strong> mutinied against Bolshevik dictatorship. Once hailed as the “pride and glory” of 1917, they now demanded “Soviets without Bolsheviks”. Their list called for free speech, secret elections, an end to grain requisitioning, and fairer peasant rights.</p>\n<p><span class=\"para-ref\">[4.2]</span> Trotsky sent tens of thousands of Red Army troops across the frozen Gulf of Finland under Mikhail Tukhachevsky. Fierce fighting crushed the rising, leaving thousands dead, executed, or imprisoned in Arctic camps. Even in victory, Lenin was shaken. If loyal Kronstadt sailors rebelled, War Communism threatened Bolshevik survival.</p>",
           "theme_heading": "The Kronstadt Mutiny",
           "act_title": "The Kronstadt Mutiny"
         },
@@ -7257,7 +7259,7 @@ window.unitData = {
           "heading": "1921–1924: The New Economic Policy & Birth of the USSR",
           "question": "How did the NEP revive the economy with one-party control?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> At the March 1921 Party Congress, Lenin introduced the <strong>New Economic Policy (NEP)</strong>, describing it as “one step backwards to take two steps forwards”. Grain requisitioning ended; peasants paid a fixed tax and could sell spare grain for profit. Small shops, workshops, and private traders called <strong>Nepmen</strong> reopened markets, though the state kept coal, steel, railways, and banks.</p>\n<p><span class=\"para-ref\">[5.2]</span> The NEP brought a <strong>partial recovery</strong> as food returned to shelves and harvests rose, though the state kept heavy industry. Strict one-party control tightened as Lenin banned rival factions. In December 1922, the Bolsheviks formed the <strong>USSR</strong> (Soviet Union), before Lenin died in January 1924.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> At the March 1921 Party Congress, Lenin introduced the <strong>New Economic Policy (NEP)</strong> as “one step backwards to take two steps forwards”. Grain requisitioning ended; peasants paid a fixed tax and sold spare grain for profit. Small shops and traders called <strong>Nepmen</strong> reopened, though the state kept heavy industry, railways, and banks.</p>\n<p><span class=\"para-ref\">[5.2]</span> The NEP brought a <strong>partial recovery</strong> as harvests rose and food returned. Yet the 1923 <strong>Scissors Crisis</strong> saw scarce factory goods soar far above cheap grain prices. Lenin banned rival factions to tighten control. In December 1922, Bolsheviks formed the <strong>USSR</strong>, before Lenin died in January 1924.</p>",
           "image": "/images/russia_soviet_union/l08_b2_goelro_electrification.jpg",
           "image_alt": "Soviet map/poster promoting the GOELRO regional electrification scheme in the early 1920s",
           "caption": "Early 1920s plan for southern electrification under GOELRO—paired with the NEP to rebuild Russia’s shattered economy (Public Domain).",
@@ -7266,7 +7268,7 @@ window.unitData = {
           "trigger": "The NEP brought partial recovery in markets and harvests while keeping heavy industry Communist; the USSR formed in 1922.",
           "desc": "The NEP brought partial recovery in markets and harvests while keeping heavy industry Communist; the USSR formed in 1922.",
           "connective": "When Lenin died in January 1924, a fierce struggle began to inherit his empire.",
-          "prose_hash": "2d3af0741c",
+          "prose_hash": "c5e124c07c",
           "concept_widget": {
             "layout": "clash",
             "eyebrow": "Economic Pivot, 1921",
@@ -7294,9 +7296,10 @@ window.unitData = {
                 "detail": "Nepmen ran small shops while the Communist Party kept heavy industry and banned rivals."
               }
             ],
-            "discussion_prompt": "Why did committed Communists reluctantly accept the NEP even though it looked like capitalism?"
+            "discussion_prompt": "Why did committed Communists reluctantly accept the NEP even though it looked like capitalism?",
+            "prose_hash": "43279d976241"
           },
-          "content": "<p><span class=\"para-ref\">[5.1]</span> At the March 1921 Party Congress, Lenin introduced the <strong>New Economic Policy (NEP)</strong>, describing it as “one step backwards to take two steps forwards”. Grain requisitioning ended; peasants paid a fixed tax and could sell spare grain for profit. Small shops, workshops, and private traders called <strong>Nepmen</strong> reopened markets, though the state kept coal, steel, railways, and banks.</p>\n<p><span class=\"para-ref\">[5.2]</span> The NEP brought a <strong>partial recovery</strong> as food returned to shelves and harvests rose, though the state kept heavy industry. Strict one-party control tightened as Lenin banned rival factions. In December 1922, the Bolsheviks formed the <strong>USSR</strong> (Soviet Union), before Lenin died in January 1924.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> At the March 1921 Party Congress, Lenin introduced the <strong>New Economic Policy (NEP)</strong> as “one step backwards to take two steps forwards”. Grain requisitioning ended; peasants paid a fixed tax and sold spare grain for profit. Small shops and traders called <strong>Nepmen</strong> reopened, though the state kept heavy industry, railways, and banks.</p>\n<p><span class=\"para-ref\">[5.2]</span> The NEP brought a <strong>partial recovery</strong> as harvests rose and food returned. Yet the 1923 <strong>Scissors Crisis</strong> saw scarce factory goods soar far above cheap grain prices. Lenin banned rival factions to tighten control. In December 1922, Bolsheviks formed the <strong>USSR</strong>, before Lenin died in January 1924.</p>",
           "theme_heading": "The New Economic Policy & Birth of the USSR",
           "act_title": "The New Economic Policy & Birth of the USSR"
         }
@@ -7344,7 +7347,7 @@ window.unitData = {
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "Why did the 1921 Kronstadt mutiny force Lenin to change direction?",
-          "prose_hash": "a146dde682"
+          "prose_hash": "2d55a9c924"
         },
         {
           "stage_num": 5,
@@ -7355,7 +7358,7 @@ window.unitData = {
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "How did the NEP revive the economy with one-party control?",
-          "prose_hash": "4d2babf15f"
+          "prose_hash": "c5e124c07c"
         }
       ],
       "causal_domino_spine": {
@@ -7408,7 +7411,7 @@ window.unitData = {
             "desc": "In March 1921, sailors at the island naval fortress of Kronstadt —once hailed as the “pride and glory” of the 1917 revolution—mutinied against Bolshevik dictatorship.",
             "connective": "Within days, Lenin surprised his party with a bold temporary compromise.",
             "step": 4,
-            "prose_hash": "a146dde682"
+            "prose_hash": "2d55a9c924"
           },
           {
             "stage": 5,
@@ -7420,7 +7423,7 @@ window.unitData = {
             "desc": "At the March 1921 Party Congress, Lenin introduced the New Economic Policy (NEP), describing it as “one step backwards to take two steps forwards”.",
             "connective": "When Lenin died in January 1924, a fierce struggle began to inherit his empire.",
             "step": 5,
-            "prose_hash": "4d2babf15f"
+            "prose_hash": "c5e124c07c"
           }
         ]
       },
@@ -7879,10 +7882,10 @@ window.unitData = {
             "Small bakeries and cafés",
             "Local tailoring shops",
             "Village vegetable stalls",
-            "Coal, steel, railways, and banks"
+            "Heavy industry, railways, and banks"
           ],
           "correct": 3,
-          "answer": "Coal, steel, railways, and banks",
+          "answer": "Heavy industry, railways, and banks",
           "explanation": "The Communist Party kept the “commanding heights” of the economy."
         },
         {
@@ -7892,11 +7895,11 @@ window.unitData = {
           "options": [
             "Weimar Republic",
             "Eastern Bloc",
-            "Soviet Union",
+            "USSR",
             "Russian Empire"
           ],
           "correct": 2,
-          "answer": "Soviet Union",
+          "answer": "USSR",
           "explanation": "It united Russia with neighbouring republics under Moscow’s grip."
         },
         {
@@ -8116,7 +8119,7 @@ window.unitData = {
               }
             },
             "model": "<p>Terror served as an essential shield enabling Bolshevik survival between 1917 and 1924, deployed from the earliest weeks of Sovnarkom rule. In December 1917, Lenin created the Cheka secret police under Felix Dzerzhinsky, closing opposition presses and arresting rivals swiftly. Weeks later in January 1918, armed Red Guards shut down Russia’s democratically elected Constituent Assembly after the Social Revolutionaries won 370 seats against 175 for the Bolsheviks. During the Civil War, an August 1918 attempt on Lenin’s life triggered the Red Terror: tens of thousands of suspected opponents died without trial, forced labour camps expanded, and Nicholas II’s family were shot at Ekaterinburg. Force again rescued the party in March 1921 when Red troops stormed frozen Kronstadt to silence demanding sailors.</p><p>However, terror alone could not have defeated massive armies across a shattered empire. Equally decisive was Bolshevik strategic positioning and White disunity. Holding central Russia around Moscow and Petrograd gave the Reds superior railways, factories, and population density. Leon Trotsky transformed raw recruits into a disciplined five-million-strong Red Army from his armoured train, reusing skilled Tsarist officers watched by commissars. By contrast, White generals Kolchak, Denikin, and Yudenich operated thousands of miles apart, mistreated villagers, and let Red propaganda brand them tools of British, French, American, and Japanese invaders.</p><p>Moreover, political promises and ruthless pragmatism won crucial breathing space that terror could never buy. In November 1917, the Decree on Land legalised peasant seizures while the Decree on Peace answered exhausted troops’ prayers. Accepting the punishing Treaty of Brest-Litovsk in March 1918 traded Ukraine and Baltic lands for immediate survival. Most tellingly of all, when ruthless War Communism grain squads sparked the 1921 Volga famine, Tambov uprisings, and Kronstadt mutiny, Lenin realised force had hit its ceiling. Launching the New Economic Policy ended requisitioning, reopened markets to Nepmen, revived food output, and defused nationwide revolt—all while banning internal party factions to protect one-party control inside the new USSR of December 1922.</p><p>Weighing every dimension, terror acted as the iron backbone that eliminated rival parties, forced discipline, and kept enemies off balance. Yet pure brutality nearly broke the regime in early 1921. Ultimately, the Bolsheviks stayed in power through a ruthless blend of Cheka force, Trotsky’s military efficiency, divided opponents, and Lenin’s sharp willingness to compromise economically whenever terror risked destroying the state.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 4 (b) [25m • 35 mins]: Multi-facet AO2 analysis is essential — weigh 3–4 distinct dimensions on Bolshevik Consolidation of Power, 1917–1924 and conclude with a sustained comparative verdict. Zero SPaG.",
+            "examiner_tip": "Cambridge 0470 Paper 4 (b) [25m • 35 mins]: Multi-facet AO2 analysis is essential — weigh 3–4 distinct dimensions on Bolshevik Consolidation of Power, 1917–1924 and conclude with a sustained comparative verdict. Zero SPaG. For top bands on the NEP, link partial recovery to the 1923 Scissors Crisis between industrial and grain prices.",
             "scaffolding": {
               "acronym": "Multi-Facet Analysis (3–4 Facets) + Sustained Comparative Verdict • 35 mins",
               "button_label": "Starters & Connectives",
@@ -8506,7 +8509,7 @@ window.unitData = {
           "heading": "1922–Jan 1924: Lenin’s Testament & the Funeral Trick",
           "question": "How did suppressing Lenin’s Testament and staging the funeral give Stalin an?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Before his death in January 1924, Lenin wrote a private letter—<strong>Lenin’s Testament</strong>—warning that Stalin had gathered dangerous power and urging comrades to remove him as General Secretary. Yet because the letter also criticised Trotsky, Zinoviev, Kamenev, and Bukharin, rival leaders agreed not to publish it, sparing Stalin’s career.</p>\n<p><span class=\"para-ref\">[1.2]</span> Stalin swiftly posed as Lenin’s closest disciple. Acting as chief mourner at <strong>Lenin’s funeral</strong>, he swore a solemn oath to guard Lenin’s teachings. Meanwhile, Trotsky missed the ceremony—reportedly because Stalin misled him about the date—making the Red Army hero look arrogant and disrespectful.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Before dying in January 1924, Lenin dictated a private letter called <strong>Lenin’s Testament</strong>. It warned that Stalin had gathered dangerous power and urged comrades to dismiss him as General Secretary. Yet the letter also criticised Trotsky, Zinoviev, Kamenev, and Bukharin. In May 1924, rival leaders suppressed it to protect themselves.</p>\n<p><span class=\"para-ref\">[1.2]</span> Stalin swiftly posed as Lenin’s truest heir. Acting as chief mourner at <strong>Lenin’s funeral</strong> in Moscow, he swore a solemn oath to guard Lenin’s teachings. Meanwhile, Trotsky missed the ceremony while recovering in the Caucasus after Stalin reportedly gave him the wrong date. The Red Army hero looked arrogant.</p>",
           "image": "/images/russia_soviet_union/ki_lenin.jpg",
           "image_alt": "Portrait photograph of Bolshevik founder Vladimir Lenin in 1920",
           "caption": "Vladimir Lenin in 1920—his secret Testament warned comrades against Stalin’s growing power (Public Domain).",
@@ -8515,8 +8518,8 @@ window.unitData = {
           "trigger": "Rivals kept Lenin’s Testament secret to shield themselves, while Stalin posed as chief mourner at Lenin’s funeral as Trotsky missed it.",
           "desc": "Rivals kept Lenin’s Testament secret to shield themselves, while Stalin posed as chief mourner at Lenin’s funeral as Trotsky missed it.",
           "connective": "Even more powerful than appearances was Stalin’s quiet desk job.",
-          "prose_hash": "65e261e8df",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Before his death in January 1924, Lenin wrote a private letter—<strong>Lenin’s Testament</strong>—warning that Stalin had gathered dangerous power and urging comrades to remove him as General Secretary. Yet because the letter also criticised Trotsky, Zinoviev, Kamenev, and Bukharin, rival leaders agreed not to publish it, sparing Stalin’s career.</p>\n<p><span class=\"para-ref\">[1.2]</span> Stalin swiftly posed as Lenin’s closest disciple. Acting as chief mourner at <strong>Lenin’s funeral</strong>, he swore a solemn oath to guard Lenin’s teachings. Meanwhile, Trotsky missed the ceremony—reportedly because Stalin misled him about the date—making the Red Army hero look arrogant and disrespectful.</p>",
+          "prose_hash": "09075c77b8",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Before dying in January 1924, Lenin dictated a private letter called <strong>Lenin’s Testament</strong>. It warned that Stalin had gathered dangerous power and urged comrades to dismiss him as General Secretary. Yet the letter also criticised Trotsky, Zinoviev, Kamenev, and Bukharin. In May 1924, rival leaders suppressed it to protect themselves.</p>\n<p><span class=\"para-ref\">[1.2]</span> Stalin swiftly posed as Lenin’s truest heir. Acting as chief mourner at <strong>Lenin’s funeral</strong> in Moscow, he swore a solemn oath to guard Lenin’s teachings. Meanwhile, Trotsky missed the ceremony while recovering in the Caucasus after Stalin reportedly gave him the wrong date. The Red Army hero looked arrogant.</p>",
           "plate_tabs": [
             {
               "label": "Lenin Portrait",
@@ -8541,7 +8544,7 @@ window.unitData = {
           "heading": "1922–1926: Stalin’s Power as General Secretary",
           "question": "Why did the job of General Secretary hand Stalin decisive control over party?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Ambitious rivals mocked Stalin as a dull bureaucrat, overlooking his appointment in 1922 as <strong>General Secretary</strong> of the Communist Party. That role gave him control over hiring, promoting, transferring, and expelling party officials across every city and republic of the Soviet Union.</p>\n<p><span class=\"para-ref\">[2.2]</span> Through the “Lenin Enrolment”, Stalin flooded the party with thousands of young, poorly educated workers grateful to him for their jobs and rations. Whenever Politburo rivals argued at party congresses, delegates loyal to Stalin cheered his speeches and voted down Trotsky every time.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Ambitious rivals mocked Stalin as a dull clerk. They fatally overlooked his 1922 appointment as <strong>General Secretary</strong> of the Communist Party. That desk controlled party files, hiring, promotion, transfer, and expulsion of officials across every city and Soviet republic. Regional secretaries owed their jobs directly to Stalin’s favour.</p>\n<p><span class=\"para-ref\">[2.2]</span> Through the 1924–25 Lenin Enrolment, Stalin flooded the party with hundreds of thousands of young, less-educated workers. Those recruits relied on him for careers, housing, and rations. Whenever Politburo rivals argued at party congresses, packed halls of Stalin’s loyal delegates cheered his speeches and voted down Trotsky.</p>",
           "image": "/images/russia_soviet_union/ki_stalin.jpg",
           "image_alt": "Drawn portrait of Joseph Stalin shortly after becoming General Secretary in May 1922",
           "caption": "Portrait of Joseph Stalin by Nikolai Andreev, May 1922, shortly after his appointment as General Secretary (Public Domain).",
@@ -8550,8 +8553,8 @@ window.unitData = {
           "trigger": "As General Secretary, Stalin packed party congresses with loyal appointees who owed their careers to him, guaranteeing majorities.",
           "desc": "As General Secretary, Stalin packed party congresses with loyal appointees who owed their careers to him, guaranteeing majorities.",
           "connective": "Next, Stalin turned ideology into a sharp weapon against Trotsky.",
-          "prose_hash": "581f7538a1",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Ambitious rivals mocked Stalin as a dull bureaucrat, overlooking his appointment in 1922 as <strong>General Secretary</strong> of the Communist Party. That role gave him control over hiring, promoting, transferring, and expelling party officials across every city and republic of the Soviet Union.</p>\n<p><span class=\"para-ref\">[2.2]</span> Through the “Lenin Enrolment”, Stalin flooded the party with thousands of young, poorly educated workers grateful to him for their jobs and rations. Whenever Politburo rivals argued at party congresses, delegates loyal to Stalin cheered his speeches and voted down Trotsky every time.</p>",
+          "prose_hash": "242e02a3a0",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Ambitious rivals mocked Stalin as a dull clerk. They fatally overlooked his 1922 appointment as <strong>General Secretary</strong> of the Communist Party. That desk controlled party files, hiring, promotion, transfer, and expulsion of officials across every city and Soviet republic. Regional secretaries owed their jobs directly to Stalin’s favour.</p>\n<p><span class=\"para-ref\">[2.2]</span> Through the 1924–25 Lenin Enrolment, Stalin flooded the party with hundreds of thousands of young, less-educated workers. Those recruits relied on him for careers, housing, and rations. Whenever Politburo rivals argued at party congresses, packed halls of Stalin’s loyal delegates cheered his speeches and voted down Trotsky.</p>",
           "theme_heading": "Stalin’s Power as General Secretary",
           "act_title": "Stalin’s Power as General Secretary"
         },
@@ -8563,7 +8566,7 @@ window.unitData = {
           "heading": "1924–1927: Socialism in One Country vs Permanent Revolution",
           "question": "Why did Stalin’s “Socialism in One Country” defeat Trotsky’s “Permanent?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Trotsky championed <strong>Permanent Revolution</strong>, arguing the USSR could only survive if Communism spread quickly across wealthy industrial Europe. Exhausted after years of world war, civil war, and famine, many Russians feared Trotsky’s ideas meant endless foreign fighting and fresh hardship.</p>\n<p><span class=\"para-ref\">[3.2]</span> Stalin countered with a rival slogan, <strong>Socialism in One Country</strong>, directly opposing Permanent Revolution. He told Soviet citizens they were strong enough to build a modern, self-sufficient socialist nation inside their own borders without waiting for foreigners. Patriotic pride made Stalin’s message far more popular inside the party.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Trotsky championed <strong>Permanent Revolution</strong>. He argued the USSR could survive only if Communism spread swiftly across industrial nations like Germany or Britain. Years of world war, civil war, and famine left Soviet citizens exhausted. Many feared Trotsky’s vision promised endless foreign fighting, wasted resources, and fresh hardship.</p>\n<p><span class=\"para-ref\">[3.2]</span> In late 1924, Stalin countered with a blunt rival slogan, <strong>Socialism in One Country</strong>, directly opposing Permanent Revolution. He promised Russia could build a strong, self-sufficient socialist nation inside its own borders without waiting for foreign workers. Pride and longing for stability made Stalin’s message far more popular.</p>",
           "image": "/images/russia_soviet_union/l09_b3_trotsky_opposition_1927.jpg",
           "image_alt": "Leon Trotsky alongside Mikhail Kalinin greeting Red Army troops during the early Soviet era",
           "caption": "Leon Trotsky (right) with Mikhail Kalinin—despite Trotsky’s Civil War fame, party members feared his Permanent Revolution theory (Public Domain).",
@@ -8572,8 +8575,8 @@ window.unitData = {
           "trigger": "Exhausted Soviets backed Socialism in One Country versus Trotsky’s risky Permanent Revolution.",
           "desc": "Exhausted Soviets backed Socialism in One Country versus Trotsky’s risky Permanent Revolution.",
           "connective": "Armed with votes and slogans, Stalin calmly destroyed his rivals one group at a time.",
-          "prose_hash": "7f2b1bea2b",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Trotsky championed <strong>Permanent Revolution</strong>, arguing the USSR could only survive if Communism spread quickly across wealthy industrial Europe. Exhausted after years of world war, civil war, and famine, many Russians feared Trotsky’s ideas meant endless foreign fighting and fresh hardship.</p>\n<p><span class=\"para-ref\">[3.2]</span> Stalin countered with a rival slogan, <strong>Socialism in One Country</strong>, directly opposing Permanent Revolution. He told Soviet citizens they were strong enough to build a modern, self-sufficient socialist nation inside their own borders without waiting for foreigners. Patriotic pride made Stalin’s message far more popular inside the party.</p>",
+          "prose_hash": "a8f618fc4e",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Trotsky championed <strong>Permanent Revolution</strong>. He argued the USSR could survive only if Communism spread swiftly across industrial nations like Germany or Britain. Years of world war, civil war, and famine left Soviet citizens exhausted. Many feared Trotsky’s vision promised endless foreign fighting, wasted resources, and fresh hardship.</p>\n<p><span class=\"para-ref\">[3.2]</span> In late 1924, Stalin countered with a blunt rival slogan, <strong>Socialism in One Country</strong>, directly opposing Permanent Revolution. He promised Russia could build a strong, self-sufficient socialist nation inside its own borders without waiting for foreign workers. Pride and longing for stability made Stalin’s message far more popular.</p>",
           "theme_heading": "Socialism in One Country vs Permanent Revolution",
           "act_title": "Socialism in One Country vs Permanent Revolution"
         },
@@ -8585,7 +8588,7 @@ window.unitData = {
           "heading": "1924–1927: Defeating Trotsky, Zinoviev & Kamenev",
           "question": "How did Stalin isolate Trotsky, Zinoviev, and Kamenev?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> First, Stalin allied with Left rivals <strong>Lev Kamenev</strong> and <strong>Grigory Zinoviev</strong> to attack Trotsky as a “Menshevik” newcomer plotting against the revolution. By 1925, Trotsky lost his post as War Commissar, stripping away any chance of using the Red Army against Stalin.</p>\n<p><span class=\"para-ref\">[4.2]</span> Once Trotsky was weakened, Stalin immediately switched sides to join Right leader <strong>Nikolai Bukharin</strong>—backing the NEP to isolate Zinoviev and Kamenev. By <strong>outmanoeuvring</strong> all three inside their “United Opposition”, Stalin accused them of breaking Lenin’s 1921 ban on factions and expelled them by 1927.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> First, Stalin joined Left rivals <strong>Lev Kamenev</strong> and <strong>Grigory Zinoviev</strong> against Trotsky. They attacked Trotsky’s past Menshevik ties and questioned his loyalty to Lenin. By January 1925, Trotsky lost his War Commissar post, stripping away any chance of rallying the Red Army against Stalin.</p>\n<p><span class=\"para-ref\">[4.2]</span> With Trotsky weakened, Stalin flipped sides at once to back Right leader <strong>Nikolai Bukharin</strong> and the NEP. That pivot isolated Zinoviev and Kamenev. When all three formed the United Opposition in 1926, Stalin kept <strong>outmanoeuvring</strong> them. In December 1927, he cited Lenin’s 1921 ban on factions and expelled them from the party.</p>",
           "image": "/images/russia_soviet_union/l09_b2_politburo_rivals_1920s.jpg",
           "image_alt": "Soviet Politburo leaders gathered at Mikhail Frunze’s funeral in Moscow, November 1925",
           "caption": "Top Soviet leaders standing together in Moscow, November 1925—hidden rivalries tore the Politburo apart within months (Public Domain).",
@@ -8594,8 +8597,8 @@ window.unitData = {
           "trigger": "Stalin first teamed with Zinoviev and Kamenev against Trotsky, then joined Bukharin to expel the entire Left Opposition by 1927.",
           "desc": "Stalin first teamed with Zinoviev and Kamenev against Trotsky, then joined Bukharin to expel the entire Left Opposition by 1927.",
           "connective": "Only one final obstacle separated Stalin from supreme dictatorship.",
-          "prose_hash": "1cc05c6f4f",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> First, Stalin allied with Left rivals <strong>Lev Kamenev</strong> and <strong>Grigory Zinoviev</strong> to attack Trotsky as a “Menshevik” newcomer plotting against the revolution. By 1925, Trotsky lost his post as War Commissar, stripping away any chance of using the Red Army against Stalin.</p>\n<p><span class=\"para-ref\">[4.2]</span> Once Trotsky was weakened, Stalin immediately switched sides to join Right leader <strong>Nikolai Bukharin</strong>—backing the NEP to isolate Zinoviev and Kamenev. By <strong>outmanoeuvring</strong> all three inside their “United Opposition”, Stalin accused them of breaking Lenin’s 1921 ban on factions and expelled them by 1927.</p>",
+          "prose_hash": "c45f633ffb",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> First, Stalin joined Left rivals <strong>Lev Kamenev</strong> and <strong>Grigory Zinoviev</strong> against Trotsky. They attacked Trotsky’s past Menshevik ties and questioned his loyalty to Lenin. By January 1925, Trotsky lost his War Commissar post, stripping away any chance of rallying the Red Army against Stalin.</p>\n<p><span class=\"para-ref\">[4.2]</span> With Trotsky weakened, Stalin flipped sides at once to back Right leader <strong>Nikolai Bukharin</strong> and the NEP. That pivot isolated Zinoviev and Kamenev. When all three formed the United Opposition in 1926, Stalin kept <strong>outmanoeuvring</strong> them. In December 1927, he cited Lenin’s 1921 ban on factions and expelled them from the party.</p>",
           "theme_heading": "Defeating Trotsky, Zinoviev & Kamenev",
           "act_title": "Defeating Trotsky, Zinoviev & Kamenev"
         },
@@ -8607,7 +8610,7 @@ window.unitData = {
           "heading": "1928–1929: Removing Bukharin & Total Politburo Control",
           "question": "How did Stalin eliminate Bukharin and secure unchallenged leadership by 1929?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> With the Left defeated, Stalin suddenly flipped again in 1928. Pointing to falling grain deliveries and threats of foreign war, he abandoned the NEP and demanded rapid collectivisation and heavy industry. <strong>Nikolai Bukharin</strong> and his Right allies protested furiously that peasants would be crushed.</p>\n<p><span class=\"para-ref\">[5.2]</span> Stalin used his loyal congress majority to brand Bukharin a traitor to socialism, removing him from the Politburo and <em>Pravda</em> editorship in 1929. That same year, Trotsky was exiled abroad from the USSR completely. By December 1929, Stalin stood unchallenged to <strong>dominate</strong> the Politburo and Soviet state.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> With the Left beaten, Stalin flipped sharply again in 1928. Pointing to the 1927–28 grain shortages and fears of foreign war, he abandoned the NEP and demanded rapid collectivisation plus heavy industry. <strong>Nikolai Bukharin</strong> and his Right allies protested fiercely that forced seizures would wreck agriculture and crush peasants.</p>\n<p><span class=\"para-ref\">[5.2]</span> Stalin used his loyal congress majority to brand Bukharin a “Right Deviationist” betraying socialism. In 1929, Stalin removed him from the Politburo and <em>Pravda</em> editorship. Trotsky was deported abroad that same year. By his fiftieth birthday in December 1929, Stalin stood unchallenged to <strong>dominate</strong> the Politburo and Soviet state.</p>",
           "image": "/images/russia_soviet_union/ki_bukharin.jpg",
           "image_alt": "Portrait drawing of Bolshevik theorist Nikolai Bukharin in 1920",
           "caption": "Nikolai Bukharin, drawn by Isaak Brodsky in 1920—outmanoeuvred by Stalin in 1928–29 after defending the NEP (Public Domain).",
@@ -8616,7 +8619,7 @@ window.unitData = {
           "trigger": "Flipping against the NEP let Stalin expel Bukharin, exile Trotsky, and dominate the Politburo by 1929.",
           "desc": "Flipping against the NEP let Stalin expel Bukharin, exile Trotsky, and dominate the Politburo by 1929.",
           "connective": "Secure at the top, Stalin soon launched a terror far deadlier than Lenin’s Cheka.",
-          "prose_hash": "863e204136",
+          "prose_hash": "ceff0da213",
           "concept_widget": {
             "layout": "domino",
             "eyebrow": "Succession Sequence, 1924–1929",
@@ -8644,9 +8647,10 @@ window.unitData = {
                 "detail": "Ditching the NEP isolated Bukharin; Stalin won unchallenged rule and exiled Trotsky."
               }
             ],
-            "discussion_prompt": "Was Stalin’s victory due mainly to his own cleverness or his rivals’ fatal mistakes?"
+            "discussion_prompt": "Was Stalin’s victory due mainly to his own cleverness or his rivals’ fatal mistakes?",
+            "prose_hash": "d461a1b26508"
           },
-          "content": "<p><span class=\"para-ref\">[5.1]</span> With the Left defeated, Stalin suddenly flipped again in 1928. Pointing to falling grain deliveries and threats of foreign war, he abandoned the NEP and demanded rapid collectivisation and heavy industry. <strong>Nikolai Bukharin</strong> and his Right allies protested furiously that peasants would be crushed.</p>\n<p><span class=\"para-ref\">[5.2]</span> Stalin used his loyal congress majority to brand Bukharin a traitor to socialism, removing him from the Politburo and <em>Pravda</em> editorship in 1929. That same year, Trotsky was exiled abroad from the USSR completely. By December 1929, Stalin stood unchallenged to <strong>dominate</strong> the Politburo and Soviet state.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> With the Left beaten, Stalin flipped sharply again in 1928. Pointing to the 1927–28 grain shortages and fears of foreign war, he abandoned the NEP and demanded rapid collectivisation plus heavy industry. <strong>Nikolai Bukharin</strong> and his Right allies protested fiercely that forced seizures would wreck agriculture and crush peasants.</p>\n<p><span class=\"para-ref\">[5.2]</span> Stalin used his loyal congress majority to brand Bukharin a “Right Deviationist” betraying socialism. In 1929, Stalin removed him from the Politburo and <em>Pravda</em> editorship. Trotsky was deported abroad that same year. By his fiftieth birthday in December 1929, Stalin stood unchallenged to <strong>dominate</strong> the Politburo and Soviet state.</p>",
           "theme_heading": "Removing Bukharin & Total Politburo Control",
           "act_title": "Removing Bukharin & Total Politburo Control"
         }
@@ -8661,7 +8665,7 @@ window.unitData = {
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did suppressing Lenin’s Testament and staging the funeral give Stalin an?",
-          "prose_hash": "c7960afbae"
+          "prose_hash": "09075c77b8"
         },
         {
           "stage_num": 2,
@@ -8672,7 +8676,7 @@ window.unitData = {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "Why did the job of General Secretary hand Stalin decisive control over party?",
-          "prose_hash": "581f7538a1"
+          "prose_hash": "242e02a3a0"
         },
         {
           "stage_num": 3,
@@ -8683,7 +8687,7 @@ window.unitData = {
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did Stalin’s “Socialism in One Country” defeat Trotsky’s “Permanent?",
-          "prose_hash": "7f2b1bea2b"
+          "prose_hash": "a8f618fc4e"
         },
         {
           "stage_num": 4,
@@ -8694,7 +8698,7 @@ window.unitData = {
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "How did Stalin isolate Trotsky, Zinoviev, and Kamenev?",
-          "prose_hash": "1cc05c6f4f"
+          "prose_hash": "c45f633ffb"
         },
         {
           "stage_num": 5,
@@ -8705,7 +8709,7 @@ window.unitData = {
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "How did Stalin eliminate Bukharin and secure unchallenged leadership by 1929?",
-          "prose_hash": "863e204136"
+          "prose_hash": "ceff0da213"
         }
       ],
       "causal_domino_spine": {
@@ -8722,7 +8726,7 @@ window.unitData = {
             "desc": "Before his death in January 1924, Lenin wrote a private letter— Lenin’s Testament —warning that Stalin had gathered dangerous power and urging comrades to remove him as General.",
             "connective": "Even more powerful than appearances was Stalin’s quiet desk job.",
             "step": 1,
-            "prose_hash": "c7960afbae"
+            "prose_hash": "09075c77b8"
           },
           {
             "stage": 2,
@@ -8734,7 +8738,7 @@ window.unitData = {
             "desc": "Ambitious rivals mocked Stalin as a dull bureaucrat, overlooking his appointment in 1922 as General Secretary of the Communist Party.",
             "connective": "Next, Stalin turned ideology into a sharp weapon against Trotsky.",
             "step": 2,
-            "prose_hash": "581f7538a1"
+            "prose_hash": "242e02a3a0"
           },
           {
             "stage": 3,
@@ -8746,7 +8750,7 @@ window.unitData = {
             "desc": "Trotsky championed Permanent Revolution, arguing the USSR could only survive if Communism spread quickly across wealthy industrial Europe.",
             "connective": "Armed with votes and slogans, Stalin calmly destroyed his rivals one group at a time.",
             "step": 3,
-            "prose_hash": "7f2b1bea2b"
+            "prose_hash": "a8f618fc4e"
           },
           {
             "stage": 4,
@@ -8758,7 +8762,7 @@ window.unitData = {
             "desc": "First, Stalin allied with Left rivals Lev Kamenev and Grigory Zinoviev to attack Trotsky as a “Menshevik” newcomer plotting against the revolution.",
             "connective": "Only one final obstacle separated Stalin from supreme dictatorship.",
             "step": 4,
-            "prose_hash": "1cc05c6f4f"
+            "prose_hash": "c45f633ffb"
           },
           {
             "stage": 5,
@@ -8770,7 +8774,7 @@ window.unitData = {
             "desc": "With the Left defeated, Stalin suddenly flipped again in 1928.",
             "connective": "Secure at the top, Stalin soon launched a terror far deadlier than Lenin’s Cheka.",
             "step": 5,
-            "prose_hash": "863e204136"
+            "prose_hash": "ceff0da213"
           }
         ]
       },
@@ -9170,13 +9174,13 @@ window.unitData = {
           "stage": 5,
           "question": "What happened to Leon Trotsky in 1929?",
           "options": [
-            "He was exiled from the USSR",
+            "Deported abroad in 1929",
             "He led the First Five-Year Plan",
             "He joined Bukharin’s cabinet",
             "He became Prime Minister"
           ],
           "correct": 0,
-          "answer": "He was exiled from the USSR",
+          "answer": "Deported abroad in 1929",
           "explanation": "He continued writing against Stalin from exile abroad."
         },
         {
@@ -9271,10 +9275,10 @@ window.unitData = {
             "Record surplus grain stocks",
             "Trotsky winning a congress",
             "Orders from British bankers",
-            "Falling grain deliveries and threats"
+            "1927–28 grain shortages and fears of foreign war"
           ],
           "correct": 3,
-          "answer": "Falling grain deliveries and threats",
+          "answer": "1927–28 grain shortages and fears of foreign war",
           "explanation": "Turning on the NEP isolated Bukharin and Right rivals."
         }
       ],
@@ -9866,7 +9870,7 @@ window.unitData = {
           "heading": "Dec 1934–1936: Kirov’s Assassination & the Great Terror Begins",
           "question": "How did the murder of Sergei Kirov in 1934 spark the Great Purges?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> By 1934, Stalin’s harsh policies had bred quiet resentment even inside the Communist Party. At the Seventeenth Party Congress, popular Leningrad leader <strong>Sergei Kirov</strong> reportedly received more approval votes than Stalin. On 1 December 1934, a lone gunman shot Kirov dead outside his office.</p>\n<p><span class=\"para-ref\">[1.2]</span> Historians still debate whether Stalin ordered Kirov’s death, yet he exploited it instantly. Blaming a vast “Trotskyite conspiracy”, Stalin passed emergency laws enabling swift arrests, secret trials, and immediate executions without appeal—turning party paranoia into the sweeping <strong>Great Purges</strong>.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> By 1932, Stalin’s harsh policies bred quiet anger inside the party. Former ally Martemyan <strong>Ryutin</strong> circulated the <strong>Ryutin Platform</strong> condemning Stalin, yet Politburo moderates rejected Stalin’s demand to execute him. At the 1934 Seventeenth Party Congress, Leningrad boss <strong>Sergei Kirov</strong> reportedly received more approval votes than Stalin. On 1 December 1934, a gunman shot Kirov dead.</p>\n<p><span class=\"para-ref\">[1.2]</span> Historians still debate Stalin’s role in Kirov’s murder, yet he exploited it instantly. Blaming a vast “Trotskyite conspiracy”, Stalin passed emergency laws allowing swift arrests, secret trials, and executions without appeal. Party paranoia swiftly became the sweeping <strong>Great Purges</strong>.</p>",
           "image": "/images/russia_soviet_union/ki_kirov.jpg",
           "image_alt": "Photograph of Leningrad party leader Sergei Kirov walking beside Joseph Stalin in 1934",
           "caption": "Sergei Kirov and Joseph Stalin in 1934—Kirov’s murder months later gave Stalin the pretext to launch mass terror (Public Domain).",
@@ -9875,8 +9879,8 @@ window.unitData = {
           "trigger": "Kirov’s December 1934 assassination handed Stalin the excuse to blame imaginary plots and launch sweeping Great Purges.",
           "desc": "Kirov’s December 1934 assassination handed Stalin the excuse to blame imaginary plots and launch sweeping Great Purges.",
           "connective": "Next, Stalin put Lenin’s oldest comrades on trial before the world.",
-          "prose_hash": "1a609acba1",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> By 1934, Stalin’s harsh policies had bred quiet resentment even inside the Communist Party. At the Seventeenth Party Congress, popular Leningrad leader <strong>Sergei Kirov</strong> reportedly received more approval votes than Stalin. On 1 December 1934, a lone gunman shot Kirov dead outside his office.</p>\n<p><span class=\"para-ref\">[1.2]</span> Historians still debate whether Stalin ordered Kirov’s death, yet he exploited it instantly. Blaming a vast “Trotskyite conspiracy”, Stalin passed emergency laws enabling swift arrests, secret trials, and immediate executions without appeal—turning party paranoia into the sweeping <strong>Great Purges</strong>.</p>",
+          "prose_hash": "75abb8204a",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> By 1932, Stalin’s harsh policies bred quiet anger inside the party. Former ally Martemyan <strong>Ryutin</strong> circulated the <strong>Ryutin Platform</strong> condemning Stalin, yet Politburo moderates rejected Stalin’s demand to execute him. At the 1934 Seventeenth Party Congress, Leningrad boss <strong>Sergei Kirov</strong> reportedly received more approval votes than Stalin. On 1 December 1934, a gunman shot Kirov dead.</p>\n<p><span class=\"para-ref\">[1.2]</span> Historians still debate Stalin’s role in Kirov’s murder, yet he exploited it instantly. Blaming a vast “Trotskyite conspiracy”, Stalin passed emergency laws allowing swift arrests, secret trials, and executions without appeal. Party paranoia swiftly became the sweeping <strong>Great Purges</strong>.</p>",
           "plate_tabs": [
             {
               "label": "Kirov Portrait",
@@ -9901,7 +9905,7 @@ window.unitData = {
           "heading": "1936–1938: Moscow Show Trials & Old Bolsheviks",
           "question": "Why did Stalin stage public Moscow Show Trials against Old Bolsheviks?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Stalin staged three <strong>Moscow Show Trials</strong> in 1936, 1937, and 1938. Former Lenin-era comrades (Zinoviev, Kamenev, and Bukharin) faced foreign journalists. They confessed to false plots of treason, sabotage, and spying for Trotsky or Nazi Germany.</p>\n<p><span class=\"para-ref\">[2.2]</span> After sleepless interrogation, beatings, and threats against their wives and children, proud revolutionaries broke down and begged for death. Their <strong>removal</strong> and execution wiped out the <strong>Old Bolsheviks</strong> who remembered Lenin’s party. Stalin blamed economic failures and factory accidents on fictional “wreckers”.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Stalin staged three <strong>Moscow Show Trials</strong> in 1936, 1937, and 1938. NKVD chief <strong>Genrikh Yagoda</strong> oversaw the first trial against Zinoviev and Kamenev before Stalin replaced him with Yezhov and later tried Yagoda himself in 1938. Facing foreign journalists, Lenin-era comrades including Bukharin confessed to absurd false plots involving treason, sabotage, and spying for Nazi Germany or Trotsky.</p>\n<p><span class=\"para-ref\">[2.2]</span> Sleepless interrogation, beatings, and threats against spouses and children broke proud revolutionaries until they begged for death. Their <strong>removal</strong> and execution destroyed the <strong>Old Bolsheviks</strong> who remembered Lenin’s party. State prosecutors blamed industrial failures and fatal factory accidents on fictional “wreckers”.</p>",
           "image": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
           "image_alt": "Typed NKVD troika sentencing protocol from November 1937 ordering execution and property confiscation",
           "caption": "Official NKVD troika death sentence extract (8 November 1937) condemning Ukrainian blind bard Ivan Kuchugura-Kucherenko to be shot (Public Domain).",
@@ -9910,8 +9914,8 @@ window.unitData = {
           "trigger": "Staged trials forced the removal of Old Bolsheviks including Zinoviev, Kamenev, and Bukharin.",
           "desc": "Staged trials forced the removal of Old Bolsheviks including Zinoviev, Kamenev, and Bukharin.",
           "connective": "Then Stalin turned the blade straight against his own generals.",
-          "prose_hash": "0213af8772",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Stalin staged three <strong>Moscow Show Trials</strong> in 1936, 1937, and 1938. Former Lenin-era comrades (Zinoviev, Kamenev, and Bukharin) faced foreign journalists. They confessed to false plots of treason, sabotage, and spying for Trotsky or Nazi Germany.</p>\n<p><span class=\"para-ref\">[2.2]</span> After sleepless interrogation, beatings, and threats against their wives and children, proud revolutionaries broke down and begged for death. Their <strong>removal</strong> and execution wiped out the <strong>Old Bolsheviks</strong> who remembered Lenin’s party. Stalin blamed economic failures and factory accidents on fictional “wreckers”.</p>",
+          "prose_hash": "784b72daa6",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Stalin staged three <strong>Moscow Show Trials</strong> in 1936, 1937, and 1938. NKVD chief <strong>Genrikh Yagoda</strong> oversaw the first trial against Zinoviev and Kamenev before Stalin replaced him with Yezhov and later tried Yagoda himself in 1938. Facing foreign journalists, Lenin-era comrades including Bukharin confessed to absurd false plots involving treason, sabotage, and spying for Nazi Germany or Trotsky.</p>\n<p><span class=\"para-ref\">[2.2]</span> Sleepless interrogation, beatings, and threats against spouses and children broke proud revolutionaries until they begged for death. Their <strong>removal</strong> and execution destroyed the <strong>Old Bolsheviks</strong> who remembered Lenin’s party. State prosecutors blamed industrial failures and fatal factory accidents on fictional “wreckers”.</p>",
           "theme_heading": "Moscow Show Trials & Old Bolsheviks",
           "act_title": "Moscow Show Trials & Old Bolsheviks"
         },
@@ -9923,7 +9927,7 @@ window.unitData = {
           "heading": "1937–1938: Purge of the Red Army",
           "question": "How severely did the purge weaken the Red Army?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Terrified that army officers might stage a coup, Stalin purged the armed forces in 1937–38. Brilliant commander <strong>Marshal Tukhachevsky</strong> was tortured into signing a blood-stained confession and shot alongside top generals. Three of the USSR’s five Marshals, nearly all naval admirals, and roughly 35,000 officers were arrested, imprisoned, or executed.</p>\n<p><span class=\"para-ref\">[3.2]</span> Replacing experienced veterans with timid political loyalists shattered Soviet military readiness. When Hitler invaded in 1941—and earlier against tiny Finland—the Red Army paid a terrible price for lacking skilled commanders able to think independently under fire.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Terrified that army officers might stage a coup, Stalin purged the armed forces in 1937–38. Brilliant commander <strong>Marshal Tukhachevsky</strong> was tortured into signing a blood-stained confession and shot alongside senior generals. Three of the USSR’s five Marshals, nearly all naval admirals, and roughly 35,000 officers faced arrest, prison, or execution.</p>\n<p><span class=\"para-ref\">[3.2]</span> Replacing seasoned veterans with nervous political loyalists shattered military readiness. During the 1939–40 Winter War against tiny Finland, clumsy Soviet tactics caused heavy losses. When Hitler invaded in June 1941, the Red Army suffered catastrophic defeats because it lacked skilled commanders able to think independently under fire.</p>",
           "image": "/images/russia_soviet_union/l10_scene_tukhachevsky_1930s.jpg",
           "image_alt": "Photograph of the first five Marshals of the Soviet Union seated and standing in November 1935",
           "caption": "The five Soviet Marshals in 1935—Stalin’s 1937–38 purge eliminated three of them and devastated the officer corps (Public Domain).",
@@ -9932,8 +9936,8 @@ window.unitData = {
           "trigger": "Executing Marshal Tukhachevsky and purging roughly 35,000 officers left the Red Army dangerously inexperienced before WWII.",
           "desc": "Executing Marshal Tukhachevsky and purging roughly 35,000 officers left the Red Army dangerously inexperienced before WWII.",
           "connective": "Soon the terror moved far beyond leaders into ordinary kitchens and offices.",
-          "prose_hash": "30d6f22452",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Terrified that army officers might stage a coup, Stalin purged the armed forces in 1937–38. Brilliant commander <strong>Marshal Tukhachevsky</strong> was tortured into signing a blood-stained confession and shot alongside top generals. Three of the USSR’s five Marshals, nearly all naval admirals, and roughly 35,000 officers were arrested, imprisoned, or executed.</p>\n<p><span class=\"para-ref\">[3.2]</span> Replacing experienced veterans with timid political loyalists shattered Soviet military readiness. When Hitler invaded in 1941—and earlier against tiny Finland—the Red Army paid a terrible price for lacking skilled commanders able to think independently under fire.</p>",
+          "prose_hash": "bbae8f046f",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Terrified that army officers might stage a coup, Stalin purged the armed forces in 1937–38. Brilliant commander <strong>Marshal Tukhachevsky</strong> was tortured into signing a blood-stained confession and shot alongside senior generals. Three of the USSR’s five Marshals, nearly all naval admirals, and roughly 35,000 officers faced arrest, prison, or execution.</p>\n<p><span class=\"para-ref\">[3.2]</span> Replacing seasoned veterans with nervous political loyalists shattered military readiness. During the 1939–40 Winter War against tiny Finland, clumsy Soviet tactics caused heavy losses. When Hitler invaded in June 1941, the Red Army suffered catastrophic defeats because it lacked skilled commanders able to think independently under fire.</p>",
           "theme_heading": "Purge of the Red Army",
           "act_title": "Purge of the Red Army"
         },
@@ -9945,7 +9949,7 @@ window.unitData = {
           "heading": "1936–1939: Yezhov, NKVD Arrests & Everyday Suspicion",
           "question": "How did Yezhov and the NKVD spread fear in daily life?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Under ruthless chief <strong>Nikolai Yezhov</strong>, the <strong>NKVD</strong> enforced fixed regional arrest quotas, detaining thousands whether guilty or innocent. Citizens dreaded the midnight knock on apartment doors. Neighbours, teachers, engineers, and factory clerks were arrested merely for telling a joke or meeting a foreigner.</p>\n<p><span class=\"para-ref\">[4.2]</span> Because torture forced victims to name conspirators, suspicion poisoned every family and workplace. People kept packed suitcases by their beds and burned old letters. Mass executions shot over 700,000 people in 1937–38 alone before Stalin scapegoated Yezhov, replacing him with Beria and executing Yezhov himself.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Replacing Yagoda in September 1936, ruthless chief <strong>Nikolai Yezhov</strong> turned the <strong>NKVD</strong> onto ordinary citizens. Special NKVD tribunals enforced fixed regional arrest quotas, sweeping up thousands regardless of guilt. Citizens dreaded the midnight knock. Neighbours, teachers, engineers, and clerks vanished merely for telling a joke or meeting a foreigner.</p>\n<p><span class=\"para-ref\">[4.2]</span> Torture forced prisoners to name imagined conspirators, poisoning every family and workplace with fear. Families kept packed suitcases beside beds and burned old letters. Mass executions shot over 700,000 people in 1937–38 alone before Stalin blamed Yezhov, replacing him with Lavrentiy Beria in late 1938 and executing Yezhov in 1940.</p>",
           "image": "/images/russia_soviet_union/ki_yezhov.jpg",
           "image_alt": "Photograph of NKVD chief Nikolai Yezhov conferring with Joseph Stalin in December 1937",
           "caption": "NKVD chief Nikolai Yezhov beside Stalin, December 1937—Yezhov drove the peak “Yezhovshchina” terror before being shot himself (Public Domain).",
@@ -9954,8 +9958,8 @@ window.unitData = {
           "trigger": "Yezhov’s NKVD enforced arrest quotas that shot over 700,000 people in 1937–38 and filled daily life with paranoia and informers.",
           "desc": "Yezhov’s NKVD enforced arrest quotas that shot over 700,000 people in 1937–38 and filled daily life with paranoia and informers.",
           "connective": "Millions who escaped execution vanished into frozen slave-labour camps.",
-          "prose_hash": "03f3ca2445",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Under ruthless chief <strong>Nikolai Yezhov</strong>, the <strong>NKVD</strong> enforced fixed regional arrest quotas, detaining thousands whether guilty or innocent. Citizens dreaded the midnight knock on apartment doors. Neighbours, teachers, engineers, and factory clerks were arrested merely for telling a joke or meeting a foreigner.</p>\n<p><span class=\"para-ref\">[4.2]</span> Because torture forced victims to name conspirators, suspicion poisoned every family and workplace. People kept packed suitcases by their beds and burned old letters. Mass executions shot over 700,000 people in 1937–38 alone before Stalin scapegoated Yezhov, replacing him with Beria and executing Yezhov himself.</p>",
+          "prose_hash": "0649bcd88b",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Replacing Yagoda in September 1936, ruthless chief <strong>Nikolai Yezhov</strong> turned the <strong>NKVD</strong> onto ordinary citizens. Special NKVD tribunals enforced fixed regional arrest quotas, sweeping up thousands regardless of guilt. Citizens dreaded the midnight knock. Neighbours, teachers, engineers, and clerks vanished merely for telling a joke or meeting a foreigner.</p>\n<p><span class=\"para-ref\">[4.2]</span> Torture forced prisoners to name imagined conspirators, poisoning every family and workplace with fear. Families kept packed suitcases beside beds and burned old letters. Mass executions shot over 700,000 people in 1937–38 alone before Stalin blamed Yezhov, replacing him with Lavrentiy Beria in late 1938 and executing Yezhov in 1940.</p>",
           "theme_heading": "Yezhov, NKVD Arrests & Everyday Suspicion",
           "act_title": "Yezhov, NKVD Arrests & Everyday Suspicion"
         },
@@ -10012,7 +10016,7 @@ window.unitData = {
               }
             ],
             "discussion_prompt": "Did the Great Purges make Stalin’s dictatorship stronger through total obedience, or dangerously weaker before 1941?",
-            "prose_hash": "159dec251ae2"
+            "prose_hash": "6cb5b5c0e613"
           },
           "theme_heading": "Forced Labour Inside the Gulag System",
           "act_title": "Forced Labour Inside the Gulag System"
@@ -10028,7 +10032,7 @@ window.unitData = {
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did the murder of Sergei Kirov in 1934 spark the Great Purges?",
-          "prose_hash": "21775a804b"
+          "prose_hash": "75abb8204a"
         },
         {
           "stage_num": 2,
@@ -10039,7 +10043,7 @@ window.unitData = {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "Why did Stalin stage public Moscow Show Trials against Old Bolsheviks?",
-          "prose_hash": "0213af8772"
+          "prose_hash": "784b72daa6"
         },
         {
           "stage_num": 3,
@@ -10050,7 +10054,7 @@ window.unitData = {
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How severely did the purge weaken the Red Army?",
-          "prose_hash": "30d6f22452"
+          "prose_hash": "bbae8f046f"
         },
         {
           "stage_num": 4,
@@ -10061,7 +10065,7 @@ window.unitData = {
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "How did Yezhov and the NKVD spread fear in daily life?",
-          "prose_hash": "9d1abf3dd4"
+          "prose_hash": "0649bcd88b"
         },
         {
           "stage_num": 5,
@@ -10089,7 +10093,7 @@ window.unitData = {
             "desc": "By 1934, Stalin’s harsh policies had bred quiet resentment even inside the Communist Party.",
             "connective": "Next, Stalin put Lenin’s oldest comrades on trial before the world.",
             "step": 1,
-            "prose_hash": "21775a804b"
+            "prose_hash": "75abb8204a"
           },
           {
             "stage": 2,
@@ -10101,7 +10105,7 @@ window.unitData = {
             "desc": "Stalin staged three Moscow Show Trials in 1936, 1937, and 1938.",
             "connective": "Then Stalin turned the blade straight against his own generals.",
             "step": 2,
-            "prose_hash": "0213af8772"
+            "prose_hash": "784b72daa6"
           },
           {
             "stage": 3,
@@ -10113,7 +10117,7 @@ window.unitData = {
             "desc": "Terrified that army officers might stage a coup, Stalin purged the armed forces in 1937–38.",
             "connective": "Soon the terror moved far beyond leaders into ordinary kitchens and offices.",
             "step": 3,
-            "prose_hash": "30d6f22452"
+            "prose_hash": "bbae8f046f"
           },
           {
             "stage": 4,
@@ -10125,7 +10129,7 @@ window.unitData = {
             "desc": "Under ruthless chief Nikolai Yezhov, the NKVD enforced fixed regional arrest quotas, detaining thousands whether guilty or innocent.",
             "connective": "Millions who escaped execution vanished into frozen slave-labour camps.",
             "step": 4,
-            "prose_hash": "9d1abf3dd4"
+            "prose_hash": "0649bcd88b"
           },
           {
             "stage": 5,
@@ -10352,7 +10356,7 @@ window.unitData = {
           {
             "stage": 5,
             "question": "What happened to Leon Trotsky in 1929?",
-            "answer": "He was exiled from the USSR",
+            "answer": "Deported abroad in 1929",
             "explanation": "He continued writing against Stalin from exile abroad."
           },
           {
@@ -10835,7 +10839,7 @@ window.unitData = {
               }
             },
             "model": "<p>On the one hand, the Great Purges forged absolute personal power for Stalin. The Moscow Show Trials wiped out Old Bolsheviks—including Zinoviev, Kamenev, and Bukharin—who might have questioned him using Lenin’s memory. Meanwhile, Yezhov’s NKVD quotas shot over 700,000 people in 1937–38 alone and poured millions into isolated Siberian Gulags like Butugychag. Everyday paranoia kept packed suitcases beside beds, destroying organised opposition while supplying cheap forced labour for canals and mines.</p>\n<p>On the other hand, Stalin paid a crippling price in national strength. Purging three of five Marshals—including Marshal Tukhachevsky—and roughly 35,000 officers devastated Red Army leadership right before the Second World War. Replacing experts with nervous loyalists caused clumsy blunders against Finland and catastrophic losses when Hitler invaded in 1941. Arresting talented engineers, teachers, and scientists also bred inefficiency and fear of taking initiative.</p>\n<p>Overall, I partly agree: the purges unmistakably strengthened Stalin’s <em>personal</em> dictatorship by silencing society, yet severely weakened the Soviet Union’s military and professional strength when survival mattered most. Terror silenced every rival inside the Politburo, army, and workplace permanently, securing unrivalled authority for Stalin. Yet executing competent defenders left the USSR dangerously vulnerable on the eve of the Second World War. Consequently, the Great Purges forged absolute personal security for Stalin while seriously weakening Soviet military readiness and professional skill before war erupted in 1941.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “The Great Purges strengthened Stalin”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “The Great Purges strengthened Stalin”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG. For top bands on the Purges, name early party critic Ryutin and the 1932 Ryutin Platform, plus NKVD chief Genrikh Yagoda before Yezhov.",
             "scaffolding": {
               "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
               "button_label": "Starters & Connectives",
@@ -11233,7 +11237,7 @@ window.unitData = {
           "heading": "1929–1941: The Cult of Personality & Rewriting History",
           "question": "How did Stalin build a godlike Cult of Personality and erase the past?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Every day, Soviet citizens saw Stalin hailed as the “Sun of Humanity”, “Great Architect”, and “Father of Nations”. Giant portraits draped factories, cities like Stalingrad bore his name, and parades erupted in timed applause—nobody dared stop clapping first. This deliberate <strong>cult of personality</strong> turned a cautious leader into an infallible hero.</p>\n<p><span class=\"para-ref\">[1.2]</span> Simultaneously, censors practised systematic <strong>rewriting of history</strong>. Schoolbooks and newspapers shrank Trotsky’s 1917 role while inventing a heroic Stalin at Lenin’s right hand. <strong>Erased photographs</strong> literally airbrushed disgraced rivals like Yezhov and Trotsky out of archival images so Stalin appeared timelessly supported.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Daily propaganda hailed Stalin as the “Sun of Humanity”, “Great Architect”, and “Father of Nations”. Giant portraits draped factories, cities like Stalingrad bore his name, and rallies erupted in timed applause because nobody dared stop clapping first. This deliberate <strong>cult of personality</strong> turned a cautious leader into an infallible hero.</p>\n<p><span class=\"para-ref\">[1.2]</span> Meanwhile, censors directed systematic <strong>rewriting of history</strong>. In 1938, the official <strong>Short Course</strong>, titled the <em>History of the Communist Party</em>, shrank Trotsky’s 1917 role while exaggerating Stalin beside Lenin. <strong>Erased photographs</strong> literally airbrushed disgraced rivals such as Yezhov and Trotsky out of archival images.</p>",
           "image": "/images/russia_soviet_union/l10_src_b_yezhov_erased_after.jpg",
           "image_alt": "Deputies gathered for the First Convocation of the USSR Supreme Soviet in 1938",
           "caption": "Supreme Soviet delegates in 1938—staged unanimous rallies reinforced Stalin’s infallible Cult of Personality (Public Domain).",
@@ -11242,8 +11246,8 @@ window.unitData = {
           "trigger": "Non-stop praise, giant portraits, rewritten textbooks, and airbrushed photos turned Stalin into an all-wise, unchallengeable legend.",
           "desc": "Non-stop praise, giant portraits, rewritten textbooks, and airbrushed photos turned Stalin into an all-wise, unchallengeable legend.",
           "connective": "Writers, painters, and filmmakers were ordered to match that exact illusion.",
-          "prose_hash": "aa51268156",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Every day, Soviet citizens saw Stalin hailed as the “Sun of Humanity”, “Great Architect”, and “Father of Nations”. Giant portraits draped factories, cities like Stalingrad bore his name, and parades erupted in timed applause—nobody dared stop clapping first. This deliberate <strong>cult of personality</strong> turned a cautious leader into an infallible hero.</p>\n<p><span class=\"para-ref\">[1.2]</span> Simultaneously, censors practised systematic <strong>rewriting of history</strong>. Schoolbooks and newspapers shrank Trotsky’s 1917 role while inventing a heroic Stalin at Lenin’s right hand. <strong>Erased photographs</strong> literally airbrushed disgraced rivals like Yezhov and Trotsky out of archival images so Stalin appeared timelessly supported.</p>",
+          "prose_hash": "a38c3476fc",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Daily propaganda hailed Stalin as the “Sun of Humanity”, “Great Architect”, and “Father of Nations”. Giant portraits draped factories, cities like Stalingrad bore his name, and rallies erupted in timed applause because nobody dared stop clapping first. This deliberate <strong>cult of personality</strong> turned a cautious leader into an infallible hero.</p>\n<p><span class=\"para-ref\">[1.2]</span> Meanwhile, censors directed systematic <strong>rewriting of history</strong>. In 1938, the official <strong>Short Course</strong>, titled the <em>History of the Communist Party</em>, shrank Trotsky’s 1917 role while exaggerating Stalin beside Lenin. <strong>Erased photographs</strong> literally airbrushed disgraced rivals such as Yezhov and Trotsky out of archival images.</p>",
           "theme_heading": "The Cult of Personality & Rewriting History",
           "act_title": "The Cult of Personality & Rewriting History"
         },
@@ -11255,7 +11259,7 @@ window.unitData = {
           "heading": "1932–1941: Socialist Realism & Censorship",
           "question": "How did Socialist Realism and Glavlit control art and culture?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> The state banned experimental 1920s modern art and enforced one compulsory style: <strong>Socialist Realism</strong>. Books, films, and posters had to be simple and cheerful. They showed smiling peasants, heroic factory workers, and Stalin guiding them all.</p>\n<p><span class=\"para-ref\">[2.2]</span> The state censorship board Glavlit checked every book, play, film, and radio broadcast before release. Artists who refused to conform risked losing pay, publishing rights, or their lives. Composers like Shostakovich and poets like Akhmatova worked under constant fear of official condemnation.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> The state banned experimental 1920s modern art and enforced one style: <strong>Socialist Realism</strong>. Books, films, and posters had to stay simple and upbeat. They celebrated smiling peasants, heroic workers, and Stalin guiding them. Myths even honoured <strong>Pavlik Morozov</strong>, a Pioneer boy praised in stories for reporting his own father in 1932.</p>\n<p><span class=\"para-ref\">[2.2]</span> The censorship board Glavlit checked every book, play, film, and radio broadcast before release. Artists who resisted lost pay, publishing rights, or their lives. Composers like Dmitri Shostakovich and poets like Anna Akhmatova worked under constant dread of official denunciation and midnight arrest.</p>",
           "image": "/images/russia_soviet_union/l11_b2_worker_kolkhoz_woman_1937.jpg",
           "image_alt": "Modern view of Vera Mukhina’s towering 1937 steel statue Worker and Kolkhoz Woman in Moscow",
           "caption": "Vera Mukhina’s 1937 sculpture <em>Worker and Kolkhoz Woman</em>—an iconic masterpiece of heroic Socialist Realism (CC BY-SA 4.0).",
@@ -11264,8 +11268,8 @@ window.unitData = {
           "trigger": "Socialist Realism and Glavlit censorship forced optimistic art while Shostakovich and Akhmatova lived in fear.",
           "desc": "Socialist Realism and Glavlit censorship forced optimistic art while Shostakovich and Akhmatova lived in fear.",
           "connective": "The regime aimed even harder to capture the minds of Russia’s children.",
-          "prose_hash": "cf13755ec9",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> The state banned experimental 1920s modern art and enforced one compulsory style: <strong>Socialist Realism</strong>. Books, films, and posters had to be simple and cheerful. They showed smiling peasants, heroic factory workers, and Stalin guiding them all.</p>\n<p><span class=\"para-ref\">[2.2]</span> The state censorship board Glavlit checked every book, play, film, and radio broadcast before release. Artists who refused to conform risked losing pay, publishing rights, or their lives. Composers like Shostakovich and poets like Akhmatova worked under constant fear of official condemnation.</p>",
+          "prose_hash": "202d6fd983",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> The state banned experimental 1920s modern art and enforced one style: <strong>Socialist Realism</strong>. Books, films, and posters had to stay simple and upbeat. They celebrated smiling peasants, heroic workers, and Stalin guiding them. Myths even honoured <strong>Pavlik Morozov</strong>, a Pioneer boy praised in stories for reporting his own father in 1932.</p>\n<p><span class=\"para-ref\">[2.2]</span> The censorship board Glavlit checked every book, play, film, and radio broadcast before release. Artists who resisted lost pay, publishing rights, or their lives. Composers like Dmitri Shostakovich and poets like Anna Akhmatova worked under constant dread of official denunciation and midnight arrest.</p>",
           "theme_heading": "Socialist Realism & Censorship",
           "act_title": "Socialist Realism & Censorship"
         },
@@ -11277,7 +11281,7 @@ window.unitData = {
           "heading": "1929–1941: Schools, Young Pioneers & Komsomol",
           "question": "How did schools, Pioneers, and Komsomol shape loyal youth?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Stalin reversed relaxed 1920s classroom freedom, restoring strict discipline, uniforms, formal exams, and daily praise of the leader. Literacy soared past eighty per cent across the USSR, yet textbooks taught strictly Stalinist history and praised loyalty to the party above even family ties.</p>\n<p><span class=\"para-ref\">[3.2]</span> Outside class, children joined the <strong>Young Pioneers</strong> (ages 10–15) wearing red neckerchiefs for camping, sports, and singing patriotic songs. Teenagers progressed into the <strong>Komsomol</strong> (ages 15–28), where volunteering on factories and railways taught discipline and opened doors to prized university places and party jobs.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Stalin reversed relaxed 1920s classroom freedom, restoring strict discipline, uniforms, formal exams, and regular homework. Literacy soared past eighty per cent across Soviet cities and villages. Yet compulsory textbooks taught strictly Stalinist history and praised loyalty to the Communist Party above even family ties, demanding daily gratitude toward the leader.</p>\n<p><span class=\"para-ref\">[3.2]</span> Outside class, children joined the <strong>Young Pioneers</strong> (ages 10–15) wearing red neckerchiefs for camping, sports, rallies, and patriotic songs. Older youths progressed into the <strong>Komsomol</strong> (ages 15–28), where volunteering on factories, mines, and railways proved loyalty and opened doors to prized university places and senior party careers.</p>",
           "image": "/images/russia_soviet_union/l12_b1_soviet_schoolroom_1930s.jpg",
           "image_alt": "Children seated neatly at wooden desks inside a Kazakh schoolroom in 1934",
           "caption": "Students inside a Kazakh schoolroom, 1934—Stalin’s literacy drive expanded schooling while tightening political indoctrination (Public Domain).",
@@ -11286,8 +11290,8 @@ window.unitData = {
           "trigger": "Strict schools expanded literacy while Young Pioneers and Komsomol trained youths in obedience, energy, and party loyalty.",
           "desc": "Strict schools expanded literacy while Young Pioneers and Komsomol trained youths in obedience, energy, and party loyalty.",
           "connective": "At the exact same time, the regime declared war on rival faiths.",
-          "prose_hash": "a27df5c16c",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Stalin reversed relaxed 1920s classroom freedom, restoring strict discipline, uniforms, formal exams, and daily praise of the leader. Literacy soared past eighty per cent across the USSR, yet textbooks taught strictly Stalinist history and praised loyalty to the party above even family ties.</p>\n<p><span class=\"para-ref\">[3.2]</span> Outside class, children joined the <strong>Young Pioneers</strong> (ages 10–15) wearing red neckerchiefs for camping, sports, and singing patriotic songs. Teenagers progressed into the <strong>Komsomol</strong> (ages 15–28), where volunteering on factories and railways taught discipline and opened doors to prized university places and party jobs.</p>",
+          "prose_hash": "c53be29c53",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Stalin reversed relaxed 1920s classroom freedom, restoring strict discipline, uniforms, formal exams, and regular homework. Literacy soared past eighty per cent across Soviet cities and villages. Yet compulsory textbooks taught strictly Stalinist history and praised loyalty to the Communist Party above even family ties, demanding daily gratitude toward the leader.</p>\n<p><span class=\"para-ref\">[3.2]</span> Outside class, children joined the <strong>Young Pioneers</strong> (ages 10–15) wearing red neckerchiefs for camping, sports, rallies, and patriotic songs. Older youths progressed into the <strong>Komsomol</strong> (ages 15–28), where volunteering on factories, mines, and railways proved loyalty and opened doors to prized university places and senior party careers.</p>",
           "theme_heading": "Schools, Young Pioneers & Komsomol",
           "act_title": "Schools, Young Pioneers & Komsomol"
         },
@@ -11299,7 +11303,7 @@ window.unitData = {
           "heading": "1929–1941: Attacking Religion & the Russian Orthodox Church",
           "question": "How did Stalin try to destroy the power of the Russian Orthodox Church and?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Communism rejected religion as an “opium” distracting workers from revolution, so Stalin launched brutal campaigns against the <strong>Russian Orthodox Church</strong>, mosques, and synagogues. Militants from the League of the Militant Godless smashed bells, confiscated treasures, closed thousands of places of worship, and arrested or shot priests.</p>\n<p><span class=\"para-ref\">[4.2]</span> In December 1931, engineers famously dynamited Moscow’s huge Cathedral of Christ the Saviour to make space for an enormous planned Palace of the Soviets—which was never built. Yet faith endured privately: the 1937 census shocked officials when over half of respondents still bravely declared themselves religious believers.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Communism rejected religion as an “opium” distracting workers from revolution, so Stalin attacked the <strong>Russian Orthodox Church</strong>, mosques, and synagogues. Militants from the League of the Militant Godless smashed bells, seized icons, closed thousands of buildings, and turned churches into clubs or warehouses. Priests faced arrest, labour camps, or execution.</p>\n<p><span class=\"para-ref\">[4.2]</span> In December 1931, engineers dynamited Moscow’s vast Cathedral of Christ the Saviour for an enormous Palace of the Soviets that remained unbuilt. Yet private faith endured. When the 1937 census showed over half of respondents still declared religious belief, officials suppressed the results and purged its organisers.</p>",
           "image": "/images/russia_soviet_union/l11_b3_cathedral_christ_saviour_demolished.jpg",
           "image_alt": "December 1931 photograph of the massive demolition blast destroying Moscow’s Cathedral of Christ the Saviour",
           "caption": "Demolition of Moscow’s Cathedral of Christ the Saviour, 5 December 1931—symbol of Stalin’s aggressive anti-religious drive (Public Domain).",
@@ -11308,8 +11312,8 @@ window.unitData = {
           "trigger": "Thousands of churches, mosques, and synagogues were shut or blasted, though over half of citizens still quietly kept religious faith.",
           "desc": "Thousands of churches, mosques, and synagogues were shut or blasted, though over half of citizens still quietly kept religious faith.",
           "connective": "In 1936, Stalin crowned this system with a dazzling paper promise.",
-          "prose_hash": "ec8845d855",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Communism rejected religion as an “opium” distracting workers from revolution, so Stalin launched brutal campaigns against the <strong>Russian Orthodox Church</strong>, mosques, and synagogues. Militants from the League of the Militant Godless smashed bells, confiscated treasures, closed thousands of places of worship, and arrested or shot priests.</p>\n<p><span class=\"para-ref\">[4.2]</span> In December 1931, engineers famously dynamited Moscow’s huge Cathedral of Christ the Saviour to make space for an enormous planned Palace of the Soviets—which was never built. Yet faith endured privately: the 1937 census shocked officials when over half of respondents still bravely declared themselves religious believers.</p>",
+          "prose_hash": "27e084c2b4",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Communism rejected religion as an “opium” distracting workers from revolution, so Stalin attacked the <strong>Russian Orthodox Church</strong>, mosques, and synagogues. Militants from the League of the Militant Godless smashed bells, seized icons, closed thousands of buildings, and turned churches into clubs or warehouses. Priests faced arrest, labour camps, or execution.</p>\n<p><span class=\"para-ref\">[4.2]</span> In December 1931, engineers dynamited Moscow’s vast Cathedral of Christ the Saviour for an enormous Palace of the Soviets that remained unbuilt. Yet private faith endured. When the 1937 census showed over half of respondents still declared religious belief, officials suppressed the results and purged its organisers.</p>",
           "theme_heading": "Attacking Religion & the Russian Orthodox Church",
           "act_title": "Attacking Religion & the Russian Orthodox Church"
         },
@@ -11321,7 +11325,7 @@ window.unitData = {
           "heading": "Dec 1936: The 1936 Soviet Constitution: Myth vs Reality",
           "question": "Why did the 1936 Soviet Constitution look democratic yet hide one-party?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> In December 1936, Stalin unveiled the <strong>1936 Soviet Constitution</strong>, staging democratic promises <strong>versus</strong> a harsh <strong>one-party dictatorship</strong>. On paper it promised free speech, free press, religious freedom, secret ballots, equal rights for women and ethnic republics, and guaranteed work, healthcare, and rest.</p>\n<p><span class=\"para-ref\">[5.2]</span> Reality mocked every promise. Only the <strong>Communist Party</strong> could stand candidates in elections, turning secret ballots into one-name rubber stamps. Free speech ended in NKVD arrest—literally as the Great Purges peaked. The constitution mainly served as international propaganda to impress nervous Western democracies facing Hitler.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> In December 1936, Stalin unveiled the <strong>1936 Soviet Constitution</strong>, praised loudly as democratic <strong>versus</strong> the reality of <strong>one-party dictatorship</strong>. On paper it promised free speech, free press, religious freedom, secret ballots, and equal rights across ethnic republics. It also pledged guaranteed work, healthcare, education, and paid rest.</p>\n<p><span class=\"para-ref\">[5.2]</span> Reality mocked every clause. Article 126 enshrined the <strong>Communist Party</strong> monopoly, ensuring only party-approved candidates stood on single-name ballots. Free speech ended in NKVD arrest while the Great Purges peaked. The document served mostly as foreign propaganda, reassuring Western democracies alarmed by Nazi Germany’s growing military threat.</p>",
           "image": "/images/russia_soviet_union/l11_src_b_palace_of_soviets_plan.jpg",
           "image_alt": "Grand architectural illustration of the unbuilt Palace of the Soviets topped by a colossal Lenin statue",
           "caption": "Architectural vision for the unbuilt Palace of the Soviets—monumental promises masking grim totalitarian reality (Public Domain).",
@@ -11330,7 +11334,7 @@ window.unitData = {
           "trigger": "The 1936 Constitution offered democratic promises versus one-party dictatorship and peak NKVD terror.",
           "desc": "The 1936 Constitution offered democratic promises versus one-party dictatorship and peak NKVD terror.",
           "connective": "Meanwhile, Stalin’s economic upheaval had already shattered millions of peasant and worker lives.",
-          "prose_hash": "abff14a6fc",
+          "prose_hash": "8239407696",
           "concept_widget": {
             "layout": "clash",
             "eyebrow": "December 1936 Audit",
@@ -11358,9 +11362,10 @@ window.unitData = {
                 "detail": "Passed during 1936–38 Show Trials while churches closed and critics vanished to Gulags."
               }
             ],
-            "discussion_prompt": "Why would a brutal dictator bother writing a Constitution full of freedoms he never respected?"
+            "discussion_prompt": "Why would a brutal dictator bother writing a Constitution full of freedoms he never respected?",
+            "prose_hash": "e5ddb6ba23fb"
           },
-          "content": "<p><span class=\"para-ref\">[5.1]</span> In December 1936, Stalin unveiled the <strong>1936 Soviet Constitution</strong>, staging democratic promises <strong>versus</strong> a harsh <strong>one-party dictatorship</strong>. On paper it promised free speech, free press, religious freedom, secret ballots, equal rights for women and ethnic republics, and guaranteed work, healthcare, and rest.</p>\n<p><span class=\"para-ref\">[5.2]</span> Reality mocked every promise. Only the <strong>Communist Party</strong> could stand candidates in elections, turning secret ballots into one-name rubber stamps. Free speech ended in NKVD arrest—literally as the Great Purges peaked. The constitution mainly served as international propaganda to impress nervous Western democracies facing Hitler.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> In December 1936, Stalin unveiled the <strong>1936 Soviet Constitution</strong>, praised loudly as democratic <strong>versus</strong> the reality of <strong>one-party dictatorship</strong>. On paper it promised free speech, free press, religious freedom, secret ballots, and equal rights across ethnic republics. It also pledged guaranteed work, healthcare, education, and paid rest.</p>\n<p><span class=\"para-ref\">[5.2]</span> Reality mocked every clause. Article 126 enshrined the <strong>Communist Party</strong> monopoly, ensuring only party-approved candidates stood on single-name ballots. Free speech ended in NKVD arrest while the Great Purges peaked. The document served mostly as foreign propaganda, reassuring Western democracies alarmed by Nazi Germany’s growing military threat.</p>",
           "theme_heading": "The 1936 Soviet Constitution: Myth vs Reality",
           "act_title": "The 1936 Soviet Constitution: Myth vs Reality"
         }
@@ -11375,7 +11380,7 @@ window.unitData = {
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did Stalin build a godlike Cult of Personality and erase the past?",
-          "prose_hash": "afae8e0c45"
+          "prose_hash": "a38c3476fc"
         },
         {
           "stage_num": 2,
@@ -11386,7 +11391,7 @@ window.unitData = {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did Socialist Realism and Glavlit control art and culture?",
-          "prose_hash": "9dbfa57a8c"
+          "prose_hash": "202d6fd983"
         },
         {
           "stage_num": 3,
@@ -11397,7 +11402,7 @@ window.unitData = {
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How did schools, Pioneers, and Komsomol shape loyal youth?",
-          "prose_hash": "a27df5c16c"
+          "prose_hash": "c53be29c53"
         },
         {
           "stage_num": 4,
@@ -11408,7 +11413,7 @@ window.unitData = {
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "How did Stalin try to destroy the power of the Russian Orthodox Church and?",
-          "prose_hash": "8fcdc49d40"
+          "prose_hash": "27e084c2b4"
         },
         {
           "stage_num": 5,
@@ -11419,7 +11424,7 @@ window.unitData = {
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "Why did the 1936 Soviet Constitution look democratic yet hide one-party?",
-          "prose_hash": "ef2bae2a4d"
+          "prose_hash": "8239407696"
         }
       ],
       "causal_domino_spine": {
@@ -11436,7 +11441,7 @@ window.unitData = {
             "desc": "Every day, Soviet citizens saw Stalin hailed as the “Sun of Humanity”, “Great Architect”, and “Father of Nations”.",
             "connective": "Writers, painters, and filmmakers were ordered to match that exact illusion.",
             "step": 1,
-            "prose_hash": "afae8e0c45"
+            "prose_hash": "a38c3476fc"
           },
           {
             "stage": 2,
@@ -11448,7 +11453,7 @@ window.unitData = {
             "desc": "The state banned experimental 1920s modern art and enforced one compulsory style: Socialist Realism.",
             "connective": "The regime aimed even harder to capture the minds of Russia’s children.",
             "step": 2,
-            "prose_hash": "9dbfa57a8c"
+            "prose_hash": "202d6fd983"
           },
           {
             "stage": 3,
@@ -11460,7 +11465,7 @@ window.unitData = {
             "desc": "Stalin reversed relaxed 1920s classroom freedom, restoring strict discipline, uniforms, formal exams, and daily praise of the leader.",
             "connective": "At the exact same time, the regime declared war on rival faiths.",
             "step": 3,
-            "prose_hash": "a27df5c16c"
+            "prose_hash": "c53be29c53"
           },
           {
             "stage": 4,
@@ -11472,7 +11477,7 @@ window.unitData = {
             "desc": "Communism rejected religion as an “opium” distracting workers from revolution, so Stalin launched brutal campaigns against the Russian Orthodox Church, mosques, and synagogues.",
             "connective": "In 1936, Stalin crowned this system with a dazzling paper promise.",
             "step": 4,
-            "prose_hash": "8fcdc49d40"
+            "prose_hash": "27e084c2b4"
           },
           {
             "stage": 5,
@@ -11484,7 +11489,7 @@ window.unitData = {
             "desc": "In December 1936, Stalin unveiled the 1936 Soviet Constitution, staging democratic promises versus a harsh one-party dictatorship.",
             "connective": "Meanwhile, Stalin’s economic upheaval had already shattered millions of peasant and worker lives.",
             "step": 5,
-            "prose_hash": "ef2bae2a4d"
+            "prose_hash": "8239407696"
           }
         ]
       },
@@ -11984,11 +11989,11 @@ window.unitData = {
           "options": [
             "It opened in 1932",
             "It became a church again",
-            "It was never built",
+            "Remained unbuilt",
             "It collapsed in 1935"
           ],
           "correct": 2,
-          "answer": "It was never built",
+          "answer": "Remained unbuilt",
           "explanation": "World war and swampy foundations halted the project."
         }
       ],
@@ -12180,7 +12185,7 @@ window.unitData = {
               }
             },
             "model": "<p>Persuasion and censorship worked relentlessly to manufacture consent across Stalin’s USSR between 1929 and 1941. Through the Cult of Personality, Stalin appeared daily as the infallible Sun of Humanity and Great Architect, honoured in renamed cities like Stalingrad and timed bursts of applause where nobody dared stop clapping first. Simultaneously, systematic rewriting of history shrank Trotsky’s 1917 contribution while inventing Stalin at Lenin’s side, aided by airbrushed photographs erasing Yezhov and fallen leaders completely. Censors at Glavlit policed every newspaper, radio broadcast, and book, enforcing upbeat Socialist Realism depicting smiling workers while threatening non-conformists like Shostakovich and Akhmatova. Youth organisations reinforced obedience early: strict classrooms drove literacy past eighty per cent, red-scarfed Young Pioneers trained ten-to-fifteen-year-olds, and Komsomol rewarded party loyalty with university places and careers.</p><p>Yet propaganda met clear real-world limits. Despite anti-religious campaigns by the League of the Militant Godless and dynamiting Moscow’s Cathedral of Christ the Saviour in December 1931, over half of respondents in the 1937 census still bravely declared religious faith. Likewise, the glossy 1936 Soviet Constitution—boasting secret ballots and civil rights—fooled few hungry workers queuing for one-name Communist ballots while purges raged outside.</p><p>Where persuasion stumbled, NKVD terror slammed the door shut. Exploiting Sergei Kirov’s December 1934 murder, Stalin dismantled every potential rival centre. Three Moscow Show Trials broke and executed Lenin’s Old Bolshevik comrades Zinoviev, Kamenev, and Bukharin. Purging 35,000 Red Army officers eliminated military coup risk at enormous defence cost. Under Nikolai Yezhov’s regional quotas, midnight arrests swept innocent families into torture chambers, shooting over 700,000 citizens in 1937–38 alone and driving millions into freezing Siberian and Arctic Gulag camps. Mutual suspicion poisoned kitchens and workplaces, making even a quiet political joke potentially fatal.</p><p>Comparing both mechanisms by reach and ultimate guarantee, propaganda achieved remarkable depth over time—shaping how literate Soviet youths viewed history, defence, and their leader without daily violence. Still, terror was the more decisive pillar of absolute control. Propaganda hid failures and built enthusiasm, yet only the NKVD and Gulag stopped workers, generals, and believers from turning private frustration into open opposition when rationing, repression, and lost freedoms bit hardest.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 4 (b) [25m • 35 mins]: Multi-facet AO2 analysis is essential — weigh 3–4 distinct dimensions on Stalin’s Terror, Propaganda and Cult of Personality, 1929–1941 and conclude with a sustained comparative verdict. Zero SPaG.",
+            "examiner_tip": "Cambridge 0470 Paper 4 (b) [25m • 35 mins]: Multi-facet AO2 analysis is essential — weigh 3–4 distinct dimensions on Stalin’s Terror, Propaganda and Cult of Personality, 1929–1941 and conclude with a sustained comparative verdict. Zero SPaG. For top bands on propaganda, cite the rewritten 1938 Short Course history textbook and the Pavlik Morozov Pioneer myth.",
             "scaffolding": {
               "acronym": "Multi-Facet Analysis (3–4 Facets) + Sustained Comparative Verdict • 35 mins",
               "button_label": "Starters & Connectives",
@@ -12592,7 +12597,7 @@ window.unitData = {
           "heading": "1929–1931: Dekulakisation & Terror in the Villages",
           "question": "How did dekulakisation shatter rural communities?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> In December 1929, Stalin vowed to destroy the kulaks as a class. Armed squads of urban workers and OGPU police marched into villages enforcing <strong>dekulakisation</strong>. Anyone labelled a rich peasant—even families owning merely two cows or hiring a neighbour—had land, homes, tools, and clothes seized immediately.</p>\n<p><span class=\"para-ref\">[2.2]</span> Targeted families were shot, jailed, or packed onto freezing cattle trains deported to barren Siberia and the northern forests. Hundreds of thousands died from cold, disease, and starvation in transit or remote settlements—removing Russia’s most experienced, productive farmers just when food was desperately needed.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> In December 1929, Stalin vowed to destroy the kulaks as a class. Armed squads of urban worker volunteers and OGPU police marched into villages enforcing <strong>dekulakisation</strong>. Families accused of wealth, sometimes owning only two cows or hiring help, lost land, homes, tools, and clothing immediately.</p>\n<p><span class=\"para-ref\">[2.2]</span> Targeted households were shot, jailed, or deported on freezing cattle trains to barren Siberia and northern forests. Hundreds of thousands died from cold, disease, and hunger in transit or remote camps. Facing chaos, Stalin published <strong>“Dizzy with Success”</strong> in March 1930, blaming local excesses and briefly pausing forced collectivisation before resuming ruthlessly.</p>",
           "image": "/images/russia_soviet_union/l13_b2_dekulakisation_1930.jpg",
           "image_alt": "Archival photograph of dekulakised peasant family standing outside their seized home in Donetsk region, 1930s",
           "caption": "Dekulakised peasants evicted from their village in the Donetsk region, early 1930s (Public Domain).",
@@ -12601,8 +12606,8 @@ window.unitData = {
           "trigger": "Armed squads evicted, shot, or deported millions labelled “kulaks” to Siberia, destroying rural leadership and farming skill.",
           "desc": "Armed squads evicted, shot, or deported millions labelled “kulaks” to Siberia, destroying rural leadership and farming skill.",
           "connective": "Ordinary villagers responded with desperate defiance.",
-          "prose_hash": "65a3f1f910",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> In December 1929, Stalin vowed to destroy the kulaks as a class. Armed squads of urban workers and OGPU police marched into villages enforcing <strong>dekulakisation</strong>. Anyone labelled a rich peasant—even families owning merely two cows or hiring a neighbour—had land, homes, tools, and clothes seized immediately.</p>\n<p><span class=\"para-ref\">[2.2]</span> Targeted families were shot, jailed, or packed onto freezing cattle trains deported to barren Siberia and the northern forests. Hundreds of thousands died from cold, disease, and starvation in transit or remote settlements—removing Russia’s most experienced, productive farmers just when food was desperately needed.</p>",
+          "prose_hash": "3f20e49333",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> In December 1929, Stalin vowed to destroy the kulaks as a class. Armed squads of urban worker volunteers and OGPU police marched into villages enforcing <strong>dekulakisation</strong>. Families accused of wealth, sometimes owning only two cows or hiring help, lost land, homes, tools, and clothing immediately.</p>\n<p><span class=\"para-ref\">[2.2]</span> Targeted households were shot, jailed, or deported on freezing cattle trains to barren Siberia and northern forests. Hundreds of thousands died from cold, disease, and hunger in transit or remote camps. Facing chaos, Stalin published <strong>“Dizzy with Success”</strong> in March 1930, blaming local excesses and briefly pausing forced collectivisation before resuming ruthlessly.</p>",
           "theme_heading": "Dekulakisation & Terror in the Villages",
           "act_title": "Dekulakisation & Terror in the Villages"
         },
@@ -12614,7 +12619,7 @@ window.unitData = {
           "heading": "1929–1932: Kolkhoz Collective Farms & Peasant Resistance",
           "question": "How did ordinary peasants resist forced entry into kolkhoz collective farms?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Forced into huge <strong>kolkhoz</strong> farms, peasants lost control of their own land, horses, and harvest. Party managers took crops straight for the state at rock-bottom prices, leaving villagers paid pitiful “workday” shares only after quotas were met. Tractors promised by Moscow remained scarce, while Motor Tractor Stations charged heavy grain fees.</p>\n<p><span class=\"para-ref\">[3.2]</span> Furious at losing everything, peasants launched bitter <strong>resistance</strong>—especially women staging “bab’i bunty” protests. Rather than surrender animals, families <strong>destroyed livestock</strong>—slaughtering cows, pigs, horses, and sheep. By 1933, Soviet cattle and horse numbers had plunged by nearly half—crippling ploughing for a decade.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Forced into huge <strong>kolkhoz</strong> collective farms, or wage-paying <strong>sovkhoz</strong> state farms, peasants lost control over land, horses, and grain. Party managers took crops at rock-bottom prices, paying pitiful “workday” shares after quotas. Scarce tractors stayed locked inside <strong>Motor Tractor Stations (MTS)</strong>, which charged heavy grain fees while spying politically.</p>\n<p><span class=\"para-ref\">[3.2]</span> Furious at losing everything, villagers launched fierce <strong>resistance</strong>, led notably by women staging “bab’i bunty” protests. Rather than surrender herds, families <strong>destroyed livestock</strong>, slaughtering cows, pigs, horses, and sheep. By 1933, Soviet cattle and horse numbers had plunged by nearly half, crippling ploughing for years.</p>",
           "image": "/images/russia_soviet_union/l14_src_a_stalingrad_tractor_1930.jpg",
           "image_alt": "Archival photograph of children of deported peasant families in northern Russia, 1930",
           "caption": "Children of deported “kulak” families relocated to Russia’s frozen northern regions, 1930 (Public Domain).",
@@ -12623,8 +12628,8 @@ window.unitData = {
           "trigger": "Outraged peasants fought back and slaughtered nearly half the USSR’s livestock rather than hand animals over to kolkhoz bosses.",
           "desc": "Outraged peasants fought back and slaughtered nearly half the USSR’s livestock rather than hand animals over to kolkhoz bosses.",
           "connective": "When Stalin refused to lower impossible grain targets, catastrophe struck.",
-          "prose_hash": "2a95b10f47",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Forced into huge <strong>kolkhoz</strong> farms, peasants lost control of their own land, horses, and harvest. Party managers took crops straight for the state at rock-bottom prices, leaving villagers paid pitiful “workday” shares only after quotas were met. Tractors promised by Moscow remained scarce, while Motor Tractor Stations charged heavy grain fees.</p>\n<p><span class=\"para-ref\">[3.2]</span> Furious at losing everything, peasants launched bitter <strong>resistance</strong>—especially women staging “bab’i bunty” protests. Rather than surrender animals, families <strong>destroyed livestock</strong>—slaughtering cows, pigs, horses, and sheep. By 1933, Soviet cattle and horse numbers had plunged by nearly half—crippling ploughing for a decade.</p>",
+          "prose_hash": "5385cc9bcb",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Forced into huge <strong>kolkhoz</strong> collective farms, or wage-paying <strong>sovkhoz</strong> state farms, peasants lost control over land, horses, and grain. Party managers took crops at rock-bottom prices, paying pitiful “workday” shares after quotas. Scarce tractors stayed locked inside <strong>Motor Tractor Stations (MTS)</strong>, which charged heavy grain fees while spying politically.</p>\n<p><span class=\"para-ref\">[3.2]</span> Furious at losing everything, villagers launched fierce <strong>resistance</strong>, led notably by women staging “bab’i bunty” protests. Rather than surrender herds, families <strong>destroyed livestock</strong>, slaughtering cows, pigs, horses, and sheep. By 1933, Soviet cattle and horse numbers had plunged by nearly half, crippling ploughing for years.</p>",
           "theme_heading": "Kolkhoz Collective Farms & Peasant Resistance",
           "act_title": "Kolkhoz Collective Farms & Peasant Resistance"
         },
@@ -12658,7 +12663,7 @@ window.unitData = {
           "heading": "1934–1941: Collectivisation’s Economic & Human Legacy",
           "question": "How far did collectivisation succeed economically despite its immense human cost?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Stalin ruthlessly crushed peasant independence forever. By 1939, over 95 per cent of Soviet farmland lay inside collective or state farms under firm party control. State grain procurement doubled compared with 1928, feeding urban workers and funding foreign machinery—while millions of displaced villagers poured into new factory towns.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet as agriculture itself, collectivisation was a grim failure. Total grain harvests did not surpass pre-war 1913 levels until the late 1930s, meat stayed scarce, and tiny private garden plots provided much of Russia’s vegetables and eggs. Modernisation was bought directly with mass human suffering.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Stalin crushed peasant independence permanently. By 1939, over 95 per cent of Soviet farmland lay inside kolkhoz or <strong>sovkhoz</strong> farms under firm party control. State grain procurement doubled compared with 1928, feeding expanding cities and funding foreign machinery exports. Millions of displaced villagers also moved to staff booming new factory towns.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet strictly as agriculture, collectivisation failed badly. Total grain harvests did not surpass pre-war 1913 levels until the late 1930s, and meat stayed scarce in shops. Tiny private garden plots supplied vital eggs, milk, and vegetables. Soviet modernisation rested directly upon mass rural suffering.</p>",
           "image": "/images/cie_russia/atlas/cie_russia_era_3_stalin_plans_terror_1928_1941.svg",
           "image_alt": "Reference map of Stalinist USSR showing famine regions, Gulags, and Five-Year Plan industrial hubs, 1928–1941",
           "caption": "Reference Map: Collectivisation famine zones, deportation routes, and industrial giants across the USSR, 1928–1941 (HistoryStep GIS).",
@@ -12667,8 +12672,8 @@ window.unitData = {
           "trigger": "Collectivisation boosted state grain exports and city labour—at the horrific price of millions dead, ruined herds, and lasting low yields.",
           "desc": "Collectivisation boosted state grain exports and city labour—at the horrific price of millions dead, ruined herds, and lasting low yields.",
           "connective": "Grain squeezed from starving villages paid straight for Stalin’s industrial revolution.",
-          "prose_hash": "d69492512c",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Stalin ruthlessly crushed peasant independence forever. By 1939, over 95 per cent of Soviet farmland lay inside collective or state farms under firm party control. State grain procurement doubled compared with 1928, feeding urban workers and funding foreign machinery—while millions of displaced villagers poured into new factory towns.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet as agriculture itself, collectivisation was a grim failure. Total grain harvests did not surpass pre-war 1913 levels until the late 1930s, meat stayed scarce, and tiny private garden plots provided much of Russia’s vegetables and eggs. Modernisation was bought directly with mass human suffering.</p>",
+          "prose_hash": "d818c3dbf7",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Stalin crushed peasant independence permanently. By 1939, over 95 per cent of Soviet farmland lay inside kolkhoz or <strong>sovkhoz</strong> farms under firm party control. State grain procurement doubled compared with 1928, feeding expanding cities and funding foreign machinery exports. Millions of displaced villagers also moved to staff booming new factory towns.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet strictly as agriculture, collectivisation failed badly. Total grain harvests did not surpass pre-war 1913 levels until the late 1930s, and meat stayed scarce in shops. Tiny private garden plots supplied vital eggs, milk, and vegetables. Soviet modernisation rested directly upon mass rural suffering.</p>",
           "concept_widget": {
             "layout": "ripple",
             "placement": "post_stage_5",
@@ -12692,7 +12697,7 @@ window.unitData = {
               }
             ],
             "discussion_prompt": "Can collectivisation be judged an economic success for industry when it caused millions of deaths and weak harvests?",
-            "prose_hash": "77db0f83eaf7"
+            "prose_hash": "2ce32449de8f"
           },
           "theme_heading": "Collectivisation’s Economic & Human Legacy",
           "act_title": "Collectivisation’s Economic & Human Legacy"
@@ -12719,7 +12724,7 @@ window.unitData = {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did dekulakisation shatter rural communities?",
-          "prose_hash": "9f477ed412"
+          "prose_hash": "3f20e49333"
         },
         {
           "stage_num": 3,
@@ -12730,7 +12735,7 @@ window.unitData = {
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How did ordinary peasants resist forced entry into kolkhoz collective farms?",
-          "prose_hash": "2a95b10f47"
+          "prose_hash": "5385cc9bcb"
         },
         {
           "stage_num": 4,
@@ -12752,7 +12757,7 @@ window.unitData = {
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "How far did collectivisation succeed economically despite its immense human cost?",
-          "prose_hash": "d69492512c"
+          "prose_hash": "d818c3dbf7"
         }
       ],
       "causal_domino_spine": {
@@ -12781,7 +12786,7 @@ window.unitData = {
             "desc": "In December 1929, Stalin vowed to destroy the kulaks as a class.",
             "connective": "Ordinary villagers responded with desperate defiance.",
             "step": 2,
-            "prose_hash": "9f477ed412"
+            "prose_hash": "3f20e49333"
           },
           {
             "stage": 3,
@@ -12793,7 +12798,7 @@ window.unitData = {
             "desc": "Forced into huge kolkhoz farms, peasants lost control of their own land, horses, and harvest.",
             "connective": "When Stalin refused to lower impossible grain targets, catastrophe struck.",
             "step": 3,
-            "prose_hash": "2a95b10f47"
+            "prose_hash": "5385cc9bcb"
           },
           {
             "stage": 4,
@@ -12817,7 +12822,7 @@ window.unitData = {
             "desc": "Stalin ruthlessly crushed peasant independence forever.",
             "connective": "Grain squeezed from starving villages paid straight for Stalin’s industrial revolution.",
             "step": 5,
-            "prose_hash": "d69492512c"
+            "prose_hash": "d818c3dbf7"
           }
         ]
       },
@@ -13119,13 +13124,13 @@ window.unitData = {
           "stage": 3,
           "question": "How did furious peasants resist forced collectivisation of livestock?",
           "options": [
-            "Slaughtering their own animals",
+            "Slaughtering cows, pigs, horses, and sheep",
             "Selling herds to Britain",
             "Moving livestock to Poland",
             "Hiding cows in Moscow"
           ],
           "correct": 0,
-          "answer": "Slaughtering their own animals",
+          "answer": "Slaughtering cows, pigs, horses, and sheep",
           "explanation": "Nearly half of cattle and horses vanished by 1933."
         },
         {
@@ -13515,7 +13520,7 @@ window.unitData = {
               }
             },
             "model": "<p>On the one hand, collectivisation inflicted catastrophic human and agricultural destruction. Dekulakisation shot or deported Russia’s most skilled farmers to Siberia. Desperate peasant resistance wiped out nearly half the USSR’s cattle and horses by 1933. Most devastatingly, unrelenting state grain quotas, the Law of Spikelets, and sealed borders unleashed the 1932–33 man-made famine across Ukraine, known as the Holodomor, Kazakhstan—which lost over a third of its population—and southern Russia, killing roughly four to seven million people. Harvests stayed below 1913 levels for years.</p>\n<p>On the other hand, strictly measured against Stalin’s ruthless political and industrial goals, collectivisation achieved partial success. By 1939, over 95 per cent of farmland lay inside party-controlled kolkhoz or state farms, crushing rural independence permanently. State grain procurement doubled compared with 1928, feeding booming factory cities and financing imported steel machinery while pushing millions of workers into industrial towns.</p>\n<p>Overall, I strongly agree it was a disaster for Soviet society and agriculture itself. Even though Stalin secured state grain and political obedience, modernising industry through deliberate mass starvation and destroyed herds proved a devastating, tragic failure. Although Moscow gained state grain exports and permanent control over 95 per cent of farmland, destroying nearly half of livestock and triggering millions of preventable deaths makes collectivisation a catastrophic failure in human terms. Thus, despite meeting narrow extraction targets, collectivisation stands as a catastrophic economic and humanitarian disaster.</p>",
-            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Collectivisation was a total disaster for the Soviet Union”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Collectivisation was a total disaster for the Soviet Union”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG. For top bands on collectivisation, distinguish kolkhoz and sovkhoz state farms, explain Motor Tractor Stations (MTS), and cite Stalin’s March 1930 “Dizzy with Success” article.",
             "scaffolding": {
               "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
               "button_label": "Starters & Connectives",
@@ -13913,7 +13918,7 @@ window.unitData = {
           "heading": "1928–1941: Gosplan & the Three Five-Year Plans",
           "question": "What did Gosplan’s three Five-Year Plans aim to achieve between 1928 and 1941?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Stalin warned that unless the USSR modernised in ten years, hostile capitalist nations would crush it. Central planners at <strong>Gosplan</strong> set staggering five-year targets for every mine, railway, and factory—focusing first on <strong>heavy industry</strong> rather than consumer luxuries like shoes or coats.</p>\n<p><span class=\"para-ref\">[1.2]</span> The <strong>First Five-Year Plan</strong> (1928–32) focused on coal, iron, steel, oil, and electricity. The <strong>Second Five-Year Plan</strong> (1933–37) expanded railways, tractors, and chemicals while promising slightly more everyday goods. The <strong>Third Five-Year Plan</strong> (1938–41) switched urgently toward tanks, aircraft, and weapons before Nazi Germany invaded in June 1941.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> In February 1931, Stalin warned that unless the USSR modernised within ten years, hostile capitalist nations would crush it. Central planners at <strong>Gosplan</strong> replaced market trade with rigid five-year targets for every mine, railway, and factory. Priority went strictly to <strong>heavy industry</strong> over everyday shoes or coats.</p>\n<p><span class=\"para-ref\">[1.2]</span> The <strong>First Five-Year Plan</strong> (1928–32) drove coal, iron, steel, oil, and electricity. The <strong>Second Five-Year Plan</strong> (1933–37) widened railways, tractors, and chemicals while promising slightly more consumer goods. The <strong>Third Five-Year Plan</strong> (1938–41) switched urgently toward tanks, aircraft, artillery, and weapons before Nazi Germany invaded in June 1941.</p>",
           "image": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
           "image_alt": "Commemorative 1931 Soviet badge honouring builders of the giant Magnitostroi steelworks at Magnitogorsk",
           "caption": "Official 1931 builder’s badge awarded at Magnitogorsk (“Magnet Mountain”) steelworks—symbol of First Five-Year Plan ambition (Public Domain).",
@@ -13922,8 +13927,8 @@ window.unitData = {
           "trigger": "Gosplan drove three Five-Year Plans multiplying coal, steel, oil, and electricity before shifting sharply to tanks and defence after 1938.",
           "desc": "Gosplan drove three Five-Year Plans multiplying coal, steel, oil, and electricity before shifting sharply to tanks and defence after 1938.",
           "connective": "Across steppes and rivers, monumental showpiece sites rose at breakneck speed.",
-          "prose_hash": "05c4215eb7",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Stalin warned that unless the USSR modernised in ten years, hostile capitalist nations would crush it. Central planners at <strong>Gosplan</strong> set staggering five-year targets for every mine, railway, and factory—focusing first on <strong>heavy industry</strong> rather than consumer luxuries like shoes or coats.</p>\n<p><span class=\"para-ref\">[1.2]</span> The <strong>First Five-Year Plan</strong> (1928–32) focused on coal, iron, steel, oil, and electricity. The <strong>Second Five-Year Plan</strong> (1933–37) expanded railways, tractors, and chemicals while promising slightly more everyday goods. The <strong>Third Five-Year Plan</strong> (1938–41) switched urgently toward tanks, aircraft, and weapons before Nazi Germany invaded in June 1941.</p>",
+          "prose_hash": "8204263bc1",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> In February 1931, Stalin warned that unless the USSR modernised within ten years, hostile capitalist nations would crush it. Central planners at <strong>Gosplan</strong> replaced market trade with rigid five-year targets for every mine, railway, and factory. Priority went strictly to <strong>heavy industry</strong> over everyday shoes or coats.</p>\n<p><span class=\"para-ref\">[1.2]</span> The <strong>First Five-Year Plan</strong> (1928–32) drove coal, iron, steel, oil, and electricity. The <strong>Second Five-Year Plan</strong> (1933–37) widened railways, tractors, and chemicals while promising slightly more consumer goods. The <strong>Third Five-Year Plan</strong> (1938–41) switched urgently toward tanks, aircraft, artillery, and weapons before Nazi Germany invaded in June 1941.</p>",
           "plate_tabs": [
             {
               "label": "Magnitogorsk",
@@ -13948,7 +13953,7 @@ window.unitData = {
           "heading": "1929–1937: Showpiece Projects: Magnitogorsk & Dnieproges",
           "question": "Why were Magnitogorsk and Dnieproges showpiece giants?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> East of the Ural Mountains—safely distant from foreign borders—workers built <strong>Magnitogorsk</strong> from bare frozen steppe into a colossal steel city feeding future tank factories. Foreign engineers from America and Germany helped design giant blast furnaces, while young volunteers laboured through biting minus-thirty blizzards living in tents and wooden huts.</p>\n<p><span class=\"para-ref\">[2.2]</span> Across Ukraine’s Dnieper River, the soaring <strong>Dnieproges dam</strong> became Europe’s largest hydroelectric power station, lighting factories and towns across southern USSR. Meanwhile, new railways like Turksib linked Central Asian cotton to Siberian grain—proving central planning could build staggering infrastructure fast.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> East of the Ural Mountains, far beyond foreign borders, workers built <strong>Magnitogorsk</strong> from bare frozen steppe into a colossal steel city feeding future tank factories. Foreign engineers from America and Germany helped design giant blast furnaces. Young volunteers laboured through minus-thirty blizzards while living inside tents and rough wooden huts.</p>\n<p><span class=\"para-ref\">[2.2]</span> Across Ukraine’s Dnieper River, the soaring <strong>Dnieproges dam</strong> became Europe’s largest hydroelectric power station, lighting factories and towns across southern USSR. Meanwhile, the 1930 Turksib railway linked Central Asian cotton directly to Siberian grain. These showpiece giants proved central planning could construct staggering infrastructure fast.</p>",
           "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
           "image_alt": "Concrete curve and spillways of the Dnieproges hydroelectric dam across the Dnieper River",
           "caption": "The massive Dnieproges hydroelectric dam across the Dnieper River—one of the flagship symbols of Stalinist engineering (CC BY-SA 3.0).",
@@ -13957,8 +13962,8 @@ window.unitData = {
           "trigger": "Magnitogorsk forged steel far beyond invaders’ reach while Dnieproges dam powered entire Soviet industrial regions.",
           "desc": "Magnitogorsk forged steel far beyond invaders’ reach while Dnieproges dam powered entire Soviet industrial regions.",
           "connective": "Other showpiece sites relied directly on brutal slave labour.",
-          "prose_hash": "7800d38406",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> East of the Ural Mountains—safely distant from foreign borders—workers built <strong>Magnitogorsk</strong> from bare frozen steppe into a colossal steel city feeding future tank factories. Foreign engineers from America and Germany helped design giant blast furnaces, while young volunteers laboured through biting minus-thirty blizzards living in tents and wooden huts.</p>\n<p><span class=\"para-ref\">[2.2]</span> Across Ukraine’s Dnieper River, the soaring <strong>Dnieproges dam</strong> became Europe’s largest hydroelectric power station, lighting factories and towns across southern USSR. Meanwhile, new railways like Turksib linked Central Asian cotton to Siberian grain—proving central planning could build staggering infrastructure fast.</p>",
+          "prose_hash": "9b0d5d95b6",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> East of the Ural Mountains, far beyond foreign borders, workers built <strong>Magnitogorsk</strong> from bare frozen steppe into a colossal steel city feeding future tank factories. Foreign engineers from America and Germany helped design giant blast furnaces. Young volunteers laboured through minus-thirty blizzards while living inside tents and rough wooden huts.</p>\n<p><span class=\"para-ref\">[2.2]</span> Across Ukraine’s Dnieper River, the soaring <strong>Dnieproges dam</strong> became Europe’s largest hydroelectric power station, lighting factories and towns across southern USSR. Meanwhile, the 1930 Turksib railway linked Central Asian cotton directly to Siberian grain. These showpiece giants proved central planning could construct staggering infrastructure fast.</p>",
           "theme_heading": "Showpiece Projects: Magnitogorsk & Dnieproges",
           "act_title": "Showpiece Projects: Magnitogorsk & Dnieproges"
         },
@@ -13970,7 +13975,7 @@ window.unitData = {
           "heading": "1931–1936: Belomor Canal & the Stakhanovite Drive",
           "question": "How did the Belomor Canal and Stakhanovites show both terror and propaganda?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Dug in just twenty months using picks, wheelbarrows, and bare hands, the <strong>Belomor Canal</strong> (White Sea–Baltic Canal) used tens of thousands of Gulag prisoners. Over 12,000–25,000 inmates died from freezing exhaustion—yet ironically the canal proved too shallow for modern naval ships or heavy cargo barges.</p>\n<p><span class=\"para-ref\">[3.2]</span> For free workers, propaganda championed coal miner <strong>Alexei Stakhanov</strong>, who supposedly mined 102 tonnes of coal in one shift during 1935—fourteen times his quota. <strong>Stakhanovites</strong> won medals, better flats, and bonuses, inspiring frantic target-raising that angered exhausted coworkers forced to keep up.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Dug in just twenty months between 1931 and 1933 using picks, wheelbarrows, and bare hands, the <strong>Belomor Canal</strong> (White Sea–Baltic Canal) exploited tens of thousands of Gulag prisoners. Roughly 12,000 to 25,000 inmates died from freezing exhaustion. Ironically, the waterway proved too shallow for modern naval ships or heavy cargo barges.</p>\n<p><span class=\"para-ref\">[3.2]</span> Among free workers, propaganda championed coal miner <strong>Alexei Stakhanov</strong>. With a supporting team, he supposedly cut 102 tonnes in one 1935 shift, fourteen times his quota. <strong>Stakhanovites</strong> won medals, better flats, and bonuses, triggering frantic target-raising that angered exhausted coworkers forced to keep pace.</p>",
           "image": "/images/russia_soviet_union/l14_b3_belomor_canal_gulag.jpg",
           "image_alt": "OGPU secret police chiefs overseeing construction of the White Sea–Baltic (Belomor) Canal in July 1932",
           "caption": "OGPU chiefs supervising the White Sea–Baltic (Belomor) Canal, July 1932—built by Gulag forced labour at devastating human cost (Public Domain).",
@@ -13979,8 +13984,8 @@ window.unitData = {
           "trigger": "Forced Gulag labour dug the shallow Belomor Canal while Stakhanovite propaganda pushed ordinary workers to exhausting quotas.",
           "desc": "Forced Gulag labour dug the shallow Belomor Canal while Stakhanovite propaganda pushed ordinary workers to exhausting quotas.",
           "connective": "Impressive headline statistics soon clashed with everyday factory reality.",
-          "prose_hash": "03ab52f602",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Dug in just twenty months using picks, wheelbarrows, and bare hands, the <strong>Belomor Canal</strong> (White Sea–Baltic Canal) used tens of thousands of Gulag prisoners. Over 12,000–25,000 inmates died from freezing exhaustion—yet ironically the canal proved too shallow for modern naval ships or heavy cargo barges.</p>\n<p><span class=\"para-ref\">[3.2]</span> For free workers, propaganda championed coal miner <strong>Alexei Stakhanov</strong>, who supposedly mined 102 tonnes of coal in one shift during 1935—fourteen times his quota. <strong>Stakhanovites</strong> won medals, better flats, and bonuses, inspiring frantic target-raising that angered exhausted coworkers forced to keep up.</p>",
+          "prose_hash": "8f1e2651fa",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Dug in just twenty months between 1931 and 1933 using picks, wheelbarrows, and bare hands, the <strong>Belomor Canal</strong> (White Sea–Baltic Canal) exploited tens of thousands of Gulag prisoners. Roughly 12,000 to 25,000 inmates died from freezing exhaustion. Ironically, the waterway proved too shallow for modern naval ships or heavy cargo barges.</p>\n<p><span class=\"para-ref\">[3.2]</span> Among free workers, propaganda championed coal miner <strong>Alexei Stakhanov</strong>. With a supporting team, he supposedly cut 102 tonnes in one 1935 shift, fourteen times his quota. <strong>Stakhanovites</strong> won medals, better flats, and bonuses, triggering frantic target-raising that angered exhausted coworkers forced to keep pace.</p>",
           "theme_heading": "Belomor Canal & the Stakhanovite Drive",
           "act_title": "Belomor Canal & the Stakhanovite Drive"
         },
@@ -13992,7 +13997,7 @@ window.unitData = {
           "heading": "1928–1941: Achievements in Output & Defence",
           "question": "What achievements did the plans deliver by 1941?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Even adjusting for exaggerated figures, Soviet heavy industry soared astonishingly. From 1928 to 1940, coal rose from 35 million to 166 million tonnes, and steel topped 18 million tonnes. Oil tripled and electricity grew tenfold, while the West faced Depression.</p>\n<p><span class=\"para-ref\">[4.2]</span> Crucially, remote Ural and Siberian factories gave the USSR industrial survival power when Nazi Germany invaded in June 1941. Without steelworks, mines, and power plants built during the 1930s, the Red Army could never have produced the T-34 tanks and aircraft needed to resist invasion in June 1941.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Even adjusting for exaggerated official reports, Soviet heavy industry soared astonishingly. Between 1928 and 1940, coal climbed from 35 million to 166 million tonnes, while steel jumped from roughly four to over 18 million tonnes. Oil output roughly tripled and electricity multiplied tenfold during the 1930s, while capitalist economies stagnated in the Great Depression.</p>\n<p><span class=\"para-ref\">[4.2]</span> Crucially, remote Ural and Siberian factories gave the USSR industrial survival power when Nazi Germany invaded in June 1941. Without 1930s steelworks, mines, artillery plants, and power stations, the Red Army could never have produced the T-34 tanks and aircraft needed to resist invasion.</p>",
           "image": "/images/russia_soviet_union/l08_b2_goelro_electrification.jpg",
           "image_alt": "Soviet map promoting regional electrification across the southern USSR",
           "caption": "Regional electrification plan—expanding energy output formed the backbone of Stalin’s Five-Year Plan industrial push (Public Domain).",
@@ -14001,8 +14006,8 @@ window.unitData = {
           "trigger": "Coal, steel, oil, and electricity multiplied dramatically, giving the USSR the defence base needed to survive Germany’s 1941 invasion.",
           "desc": "Coal, steel, oil, and electricity multiplied dramatically, giving the USSR the defence base needed to survive Germany’s 1941 invasion.",
           "connective": "Yet behind triumph posters hid colossal waste and shoddy workmanship.",
-          "prose_hash": "d5ee5001b4",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Even adjusting for exaggerated figures, Soviet heavy industry soared astonishingly. From 1928 to 1940, coal rose from 35 million to 166 million tonnes, and steel topped 18 million tonnes. Oil tripled and electricity grew tenfold, while the West faced Depression.</p>\n<p><span class=\"para-ref\">[4.2]</span> Crucially, remote Ural and Siberian factories gave the USSR industrial survival power when Nazi Germany invaded in June 1941. Without steelworks, mines, and power plants built during the 1930s, the Red Army could never have produced the T-34 tanks and aircraft needed to resist invasion in June 1941.</p>",
+          "prose_hash": "017553bf0f",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Even adjusting for exaggerated official reports, Soviet heavy industry soared astonishingly. Between 1928 and 1940, coal climbed from 35 million to 166 million tonnes, while steel jumped from roughly four to over 18 million tonnes. Oil output roughly tripled and electricity multiplied tenfold during the 1930s, while capitalist economies stagnated in the Great Depression.</p>\n<p><span class=\"para-ref\">[4.2]</span> Crucially, remote Ural and Siberian factories gave the USSR industrial survival power when Nazi Germany invaded in June 1941. Without 1930s steelworks, mines, artillery plants, and power stations, the Red Army could never have produced the T-34 tanks and aircraft needed to resist invasion.</p>",
           "theme_heading": "Achievements in Output & Defence",
           "act_title": "Achievements in Output & Defence"
         },
@@ -14051,7 +14056,8 @@ window.unitData = {
                 "detail": "Thousands died digging the shallow Belomor Canal while free workers faced punishing quotas."
               }
             ],
-            "discussion_prompt": "Did building a defence base for the June 1941 invasion justify the brutal methods of the Five-Year Plans?"
+            "discussion_prompt": "Did building a defence base for the June 1941 invasion justify the brutal methods of the Five-Year Plans?",
+            "prose_hash": "4c5b91d4ad37"
           },
           "content": "<p><span class=\"para-ref\">[5.1]</span> Output and defence <strong>versus</strong> waste defined the plans. Fearing arrest as “wreckers” if they missed quotas, managers chased raw numbers over quality. Factories churned out <strong>shoddy goods</strong>—tractors breaking down on day one, fragile steel plates, leaky shoes, and oversized nails—while raw materials rotted outside uncoordinated sites. Local bosses routinely bribed suppliers and falsified records.</p>\n<p><span class=\"para-ref\">[5.2]</span> Ordinary families paid dearly. Consumer goods stayed scarce, wages lagged far behind inflation, and strict rules punished lateness or absenteeism with fines and prison. Industrial pride was real, yet built atop freezing barracks, industrial accidents, Gulag deaths, and rural famine.</p>",
           "theme_heading": "Waste, Shoddy Goods & Human Cost",
@@ -14068,7 +14074,7 @@ window.unitData = {
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "What did Gosplan’s three Five-Year Plans aim to achieve between 1928 and 1941?",
-          "prose_hash": "05c4215eb7"
+          "prose_hash": "8204263bc1"
         },
         {
           "stage_num": 2,
@@ -14079,7 +14085,7 @@ window.unitData = {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "Why were Magnitogorsk and Dnieproges showpiece giants?",
-          "prose_hash": "7800d38406"
+          "prose_hash": "9b0d5d95b6"
         },
         {
           "stage_num": 3,
@@ -14090,7 +14096,7 @@ window.unitData = {
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How did the Belomor Canal and Stakhanovites show both terror and propaganda?",
-          "prose_hash": "6a4e53326b"
+          "prose_hash": "8f1e2651fa"
         },
         {
           "stage_num": 4,
@@ -14101,7 +14107,7 @@ window.unitData = {
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "What achievements did the plans deliver by 1941?",
-          "prose_hash": "d5ee5001b4"
+          "prose_hash": "017553bf0f"
         },
         {
           "stage_num": 5,
@@ -14129,7 +14135,7 @@ window.unitData = {
             "desc": "Stalin warned that unless the USSR modernised in ten years, hostile capitalist nations would crush it.",
             "connective": "Across steppes and rivers, monumental showpiece sites rose at breakneck speed.",
             "step": 1,
-            "prose_hash": "05c4215eb7"
+            "prose_hash": "8204263bc1"
           },
           {
             "stage": 2,
@@ -14141,7 +14147,7 @@ window.unitData = {
             "desc": "East of the Ural Mountains—safely distant from foreign borders—workers built Magnitogorsk from bare frozen steppe into a colossal steel city feeding future tank factories.",
             "connective": "Other showpiece sites relied directly on brutal slave labour.",
             "step": 2,
-            "prose_hash": "7800d38406"
+            "prose_hash": "9b0d5d95b6"
           },
           {
             "stage": 3,
@@ -14153,7 +14159,7 @@ window.unitData = {
             "desc": "Dug in just twenty months using picks, wheelbarrows, and bare hands, the Belomor Canal (White Sea–Baltic Canal) used tens of thousands of Gulag prisoners.",
             "connective": "Impressive headline statistics soon clashed with everyday factory reality.",
             "step": 3,
-            "prose_hash": "6a4e53326b"
+            "prose_hash": "8f1e2651fa"
           },
           {
             "stage": 4,
@@ -14165,7 +14171,7 @@ window.unitData = {
             "desc": "Even adjusting for exaggerated figures, Soviet heavy industry soared astonishingly.",
             "connective": "Yet behind triumph posters hid colossal waste and shoddy workmanship.",
             "step": 4,
-            "prose_hash": "d5ee5001b4"
+            "prose_hash": "017553bf0f"
           },
           {
             "stage": 5,
@@ -14392,7 +14398,7 @@ window.unitData = {
           {
             "stage": 3,
             "question": "How did furious peasants resist forced collectivisation of livestock?",
-            "answer": "Slaughtering their own animals",
+            "answer": "Slaughtering cows, pigs, horses, and sheep",
             "explanation": "Nearly half of cattle and horses vanished by 1933."
           },
           {
@@ -15308,7 +15314,7 @@ window.unitData = {
           "heading": "1932–1941: Internal Passports & Harsh Labour Discipline",
           "question": "How did passports and strict discipline restrict workers?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> To stop exhausted workers drifting from harsh plants to better ones, Stalin introduced <strong>internal passports</strong> in December 1932. City dwellers needed official stamps to move towns or take a new job—while collective farm peasants received no passports at all, effectively trapping them in villages like modern serfs.</p>\n<p><span class=\"para-ref\">[2.2]</span> Strict <strong>discipline</strong> tightened brutally as war neared. By 1940, arriving twenty minutes late for a shift brought pay cuts or prison; quitting a job without permission became a crime; and careless mistakes risked sabotage charges. Trade unions stopped defending workers and existed solely to push higher output.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> To stop exhausted workers drifting from harsh plants to better ones, Stalin introduced <strong>internal passports</strong> in December 1932. City dwellers needed official residence permits to move towns or take new jobs. Collective farm peasants received no passports at all, trapping millions in impoverished villages like modern serfs tied to land.</p>\n<p><span class=\"para-ref\">[2.2]</span> Strict <strong>discipline</strong> tightened brutally as European war neared. June 1940 decrees punished arriving twenty minutes late with pay cuts or prison. Quitting a job without permission became a criminal offence, and careless mistakes risked sabotage charges. State-run trade unions dropped worker protection and existed solely to drive higher output.</p>",
           "image": "/images/russia_soviet_union/l15_b3_torgsin_bread_queue_1930s.jpg",
           "image_alt": "Crowd queued outside food supplies during severe shortages in 1932 Ukraine",
           "caption": "Long food queues during severe shortages, 1932—strict internal passports controlled who could enter cities and claim ration cards (Public Domain).",
@@ -15317,8 +15323,8 @@ window.unitData = {
           "trigger": "Internal passports and strict discipline jailed workers for lateness or quitting jobs without permission.",
           "desc": "Internal passports and strict discipline jailed workers for lateness or quitting jobs without permission.",
           "connective": "No group felt Stalin’s contradictions more keenly than Soviet women.",
-          "prose_hash": "8cf17060b7",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> To stop exhausted workers drifting from harsh plants to better ones, Stalin introduced <strong>internal passports</strong> in December 1932. City dwellers needed official stamps to move towns or take a new job—while collective farm peasants received no passports at all, effectively trapping them in villages like modern serfs.</p>\n<p><span class=\"para-ref\">[2.2]</span> Strict <strong>discipline</strong> tightened brutally as war neared. By 1940, arriving twenty minutes late for a shift brought pay cuts or prison; quitting a job without permission became a crime; and careless mistakes risked sabotage charges. Trade unions stopped defending workers and existed solely to push higher output.</p>",
+          "prose_hash": "31ad8db074",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> To stop exhausted workers drifting from harsh plants to better ones, Stalin introduced <strong>internal passports</strong> in December 1932. City dwellers needed official residence permits to move towns or take new jobs. Collective farm peasants received no passports at all, trapping millions in impoverished villages like modern serfs tied to land.</p>\n<p><span class=\"para-ref\">[2.2]</span> Strict <strong>discipline</strong> tightened brutally as European war neared. June 1940 decrees punished arriving twenty minutes late with pay cuts or prison. Quitting a job without permission became a criminal offence, and careless mistakes risked sabotage charges. State-run trade unions dropped worker protection and existed solely to drive higher output.</p>",
           "theme_heading": "Internal Passports & Harsh Labour Discipline",
           "act_title": "Internal Passports & Harsh Labour Discipline"
         },
@@ -15352,7 +15358,7 @@ window.unitData = {
           "heading": "1930–1941: Russification & Ethnic Minority Deportations",
           "question": "How did Stalin treat ethnic minorities in the 1930s?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Stalin reversed early Bolshevik policy with <strong>repression</strong> and <strong>Russification</strong>. From 1938, Russian became compulsory in every school, and Cyrillic replaced Latin or Arabic scripts. Local poets, teachers, and leaders celebrating national identity were purged.</p>\n<p><span class=\"para-ref\">[4.2]</span> Even more chillingly, Stalin unleashed <strong>forced deportations</strong> against entire borderland ethnic groups he distrusted. In 1937, roughly 172,000 Soviet Koreans were packed onto trains from the Far East and dumped onto barren Kazakhstan and Uzbekistan steppes—foreshadowing even larger wartime deportations after 1941.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Early Bolshevik policy promoted minority languages and local schools, yet Stalin reversed course through harsh <strong>repression</strong> and <strong>Russification</strong>. From 1938, Russian became compulsory in every Soviet school, and Cyrillic replaced Latin or Arabic scripts across republics. Local poets, teachers, historians, and leaders celebrating national heritage were purged or silenced.</p>\n<p><span class=\"para-ref\">[4.2]</span> Even more chillingly, Stalin ordered <strong>forced deportations</strong> against entire borderland ethnic groups he distrusted as potential spies. In 1937, roughly 172,000 Soviet Koreans were packed onto trains from the Far East and dumped across barren Kazakhstan and Uzbekistan steppes, foreshadowing mass wartime deportations after 1941.</p>",
           "image": "/images/russia_soviet_union/l16_b3_soviet_ethnic_deportation_1937.jpg",
           "image_alt": "Archival view of the flour bazaar in Aulie-Ata (Taraz), Central Asia—destination region for deported minorities",
           "caption": "Flour bazaar in Aulie-Ata (modern Taraz), Kazakhstan—Central Asia became a vast resettlement zone for deported minorities in 1937 (Public Domain).",
@@ -15361,8 +15367,8 @@ window.unitData = {
           "trigger": "Stalin enforced Russification, repression of local leaders, and forced deportation of 172,000 Koreans in 1937.",
           "desc": "Stalin enforced Russification, repression of local leaders, and forced deportation of 172,000 Koreans in 1937.",
           "connective": "By 1941, one extraordinary verdict hung over forty years of upheaval.",
-          "prose_hash": "85c3f5bf22",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Stalin reversed early Bolshevik policy with <strong>repression</strong> and <strong>Russification</strong>. From 1938, Russian became compulsory in every school, and Cyrillic replaced Latin or Arabic scripts. Local poets, teachers, and leaders celebrating national identity were purged.</p>\n<p><span class=\"para-ref\">[4.2]</span> Even more chillingly, Stalin unleashed <strong>forced deportations</strong> against entire borderland ethnic groups he distrusted. In 1937, roughly 172,000 Soviet Koreans were packed onto trains from the Far East and dumped onto barren Kazakhstan and Uzbekistan steppes—foreshadowing even larger wartime deportations after 1941.</p>",
+          "prose_hash": "daa079d21f",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Early Bolshevik policy promoted minority languages and local schools, yet Stalin reversed course through harsh <strong>repression</strong> and <strong>Russification</strong>. From 1938, Russian became compulsory in every Soviet school, and Cyrillic replaced Latin or Arabic scripts across republics. Local poets, teachers, historians, and leaders celebrating national heritage were purged or silenced.</p>\n<p><span class=\"para-ref\">[4.2]</span> Even more chillingly, Stalin ordered <strong>forced deportations</strong> against entire borderland ethnic groups he distrusted as potential spies. In 1937, roughly 172,000 Soviet Koreans were packed onto trains from the Far East and dumped across barren Kazakhstan and Uzbekistan steppes, foreshadowing mass wartime deportations after 1941.</p>",
           "theme_heading": "Russification & Ethnic Minority Deportations",
           "act_title": "Russification & Ethnic Minority Deportations"
         },
@@ -15411,7 +15417,8 @@ window.unitData = {
                 "detail": "One-man rule, censorship, mandatory Russian, and minority oppression intensified starkly."
               }
             ],
-            "discussion_prompt": "Overall, was life for an ordinary Russian better or worse in 1941 than in 1905?"
+            "discussion_prompt": "Overall, was life for an ordinary Russian better or worse in 1941 than in 1905?",
+            "prose_hash": "31d626a36573"
           },
           "content": "<p><span class=\"para-ref\">[5.1]</span> Comparing Tsarist Russia in 1905 with the Soviet Union in 1941 reveals an astonishing economic and social transformation. A largely rural empire of wooden ploughs and widespread illiteracy had become an urban, literate industrial power. State plans built giant hydroelectric dams, sprawling steel cities, modern aircraft plants, and public hospitals that opened medicine and engineering to millions of women.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet stark continuities haunted everyday life across both eras. Absolute one-man autocracy, secret police surveillance, Siberian exile, and strict Russification had all returned. Under Stalin’s dictatorship, NKVD terror, internal passports, and Arctic Gulags operated on a vastly deadlier scale.</p>",
           "theme_heading": "From Tsar Nicholas II to Joseph Stalin",
@@ -15439,7 +15446,7 @@ window.unitData = {
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did passports and strict discipline restrict workers?",
-          "prose_hash": "8cf17060b7"
+          "prose_hash": "31ad8db074"
         },
         {
           "stage_num": 3,
@@ -15461,7 +15468,7 @@ window.unitData = {
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "How did Stalin treat ethnic minorities in the 1930s?",
-          "prose_hash": "3710de17c2"
+          "prose_hash": "daa079d21f"
         },
         {
           "stage_num": 5,
@@ -15501,7 +15508,7 @@ window.unitData = {
             "desc": "To stop exhausted workers drifting from harsh plants to better ones, Stalin introduced internal passports in December 1932.",
             "connective": "No group felt Stalin’s contradictions more keenly than Soviet women.",
             "step": 2,
-            "prose_hash": "8cf17060b7"
+            "prose_hash": "31ad8db074"
           },
           {
             "stage": 3,
@@ -15525,7 +15532,7 @@ window.unitData = {
             "desc": "Stalin reversed early Bolshevik policy with repression and Russification.",
             "connective": "By 1941, one extraordinary verdict hung over forty years of upheaval.",
             "step": 4,
-            "prose_hash": "3710de17c2"
+            "prose_hash": "daa079d21f"
           },
           {
             "stage": 5,
@@ -15925,11 +15932,11 @@ window.unitData = {
           "options": [
             "A cash bonus",
             "Shorter shifts",
-            "It became a crime",
+            "A criminal offence",
             "Free flat upgrade"
           ],
           "correct": 2,
-          "answer": "It became a crime",
+          "answer": "A criminal offence",
           "explanation": "Strict discipline tied exhausted workers to plants."
         },
         {
