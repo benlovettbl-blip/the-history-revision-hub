@@ -772,19 +772,19 @@ html, body {
 }
 .pb-credit {
   font-family: 'Inter', Arial, sans-serif;
-  font-size: 4.5pt;
-  line-height: 1.22;
-  color: #555555;
-  margin-top: 0.55mm;
+  font-size: 5.1pt;
+  line-height: 1.2;
+  color: #444444;
+  margin-top: 0.5mm;
   letter-spacing: 0.01em;
 }
 .pb-qr-promo {
   font-family: 'Inter', Arial, sans-serif;
-  font-size: 4.65pt;
+  font-size: 5.2pt;
   font-weight: 700;
-  line-height: 1.22;
+  line-height: 1.2;
   color: #111111;
-  margin-top: 0.5mm;
+  margin-top: 0.45mm;
 }
 .pb-qr-box {
   width: 12.2mm;

@@ -1431,8 +1431,8 @@ function renderTrackerTab(container) {
 
       <div style="padding: 12px 24px; background: #fffbeb; border-bottom: 1.5px solid #fde68a; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
         <div style="font-size: 0.83rem; color: #78350f; line-height: 1.45;">
-          <strong style="color: #92400e;"><i class="fa-solid fa-award"></i> Free Classroom Praise Postcards (256 Pure PD/CC0 Plates):</strong>
-          Series I (16 universal museum cards) + 30 KS2–GCSE curriculum packs with evergreen HistoryStep QR codes. Print <strong>A4 Landscape &bull; 100% Actual Size &bull; Flip Short Edge</strong>.
+          <strong style="color: #92400e;"><i class="fa-solid fa-award"></i> Free Classroom Praise Postcards (296 Pure PD/CC0 Plates):</strong>
+          Series I (16 universal museum cards) + 35 KS1–GCSE curriculum packs with evergreen HistoryStep QR codes. Print <strong>A4 Landscape &bull; 100% Actual Size &bull; Flip Short Edge</strong>.
         </div>
         <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center;">
           <a href="/postcards.html" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:5px;font-size:0.74rem;font-weight:800;padding:4px 10px;border-radius:5px;text-decoration:none;background:#b45309;color:#ffffff;border:1px solid #92400e;white-space:nowrap;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Launch Postcards Studio</a>
@@ -1739,7 +1739,7 @@ function renderGovernanceTab(container) {
               <h4 style="margin: 0; font-size: 0.95rem; font-weight: 800; color: #ffffff;">Praise Postcards Studio</h4>
             </div>
             <p style="margin: 0 0 14px 0; font-size: 0.82rem; color: #cbd5e1; line-height: 1.45;">
-              256 free, pure Public Domain &amp; CC0 museum praise postcards (Series I + 30 KS2–GCSE packs) with evergreen HistoryStep QR codes and custom 4-card sheets.
+              296 free, pure Public Domain &amp; CC0 museum praise postcards (Series I + 35 KS1–GCSE packs) with evergreen HistoryStep QR codes and custom 4-card sheets.
             </p>
           </div>
           <a href="/postcards.html" target="_blank" rel="noopener" style="width: 100%; padding: 8px 12px; background: #b45309; color: #ffffff; text-decoration: none; text-align: center; border-radius: 6px; font-size: 0.82rem; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; gap: 6px; box-sizing: border-box; white-space: nowrap;">
