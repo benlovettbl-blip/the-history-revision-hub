@@ -242,7 +242,8 @@
       },
       "examiner_rules": [
         "0 marks for provenance commentary on 1A Q1 — focus strictly on WHAT the interpretations say differently.",
-        "Do not summarise Interpretation A and B in isolation without drawing an explicit contrast."
+        "Do not summarise Interpretation A and B in isolation without drawing an explicit contrast.",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): Identifying two contrasting quotes via close paraphrase stays in Level 1 (max 2/4) — Level 2 (3-4/4) requires explicitly explaining the underlying conceptual difference in how the authors portray the topic."
       ]
     },
     "aqa_interp_why_4": {
@@ -369,6 +370,7 @@
       },
       "examiner_rules": [
         "'Write an account' requires cause-and-consequence escalation across 2+ developed stages, NOT flat storytelling.",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): Well-developed causal analysis of ONE escalation path reaches Level 3 (5-6/8); Level 4 (7-8/8) requires 2+ linked causal stages across 2 developed paragraphs (~185-235w — compressing 3+ crises under 140w risks dropping to Level 3).",
         "SINGLE-SENTENCE CEILING RULE (Drills & UI Feedback): Never claim a single causal sentence alone 'Scores Level 4' — label it as a Level 2-3 causal link on its own and remind pupils to chain 2+ developed stages across 2 paragraphs (~185-235w for full summative L4) to reach 7-8/8."
       ]
     },
@@ -400,7 +402,8 @@
         "low_tier": { "min": 35, "max": 65 }
       },
       "examiner_rules": [
-        "Level 4 requires BOTH content AND specific provenance linked to wider contextual knowledge (never dismiss cartoons as 'just funny')."
+        "Level 4 requires BOTH content AND specific provenance linked to wider contextual knowledge (never dismiss cartoons as 'just funny').",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): Developed contextual evaluation of content OR provenance alone already unlocks Level 3 (5-6/8); do not cap strong single-limb content+context evaluation at Level 2."
       ]
     },
     "aqa_significance_8": {
@@ -461,7 +464,8 @@
         "low_tier": { "min": 35, "max": 65 }
       },
       "examiner_rules": [
-        "0 marks for provenance on 2B Q1; testing only 1 aspect caps at Level 2 (4/8).",
+        "0 marks for provenance on 2B Q1; testing only 1 aspect with zero second aspect caps at Level 2 (4/8).",
+        "BLIND STANDARDISATION REFINEMENT (Dec 2026): Identifying 2+ aspects while evaluating one in depth with accurate contextual support unlocks low Level 3 (5/8); Level 4 (7-8/8) requires balanced evaluation of 2+ aspects plus a substantiated overall judgement (~185-235w for full summative 8/8).",
         "SINGLE-SENTENCE CEILING RULE (Drills & UI Feedback): Never award a Level 3-4 (5-8m) label to a single-sentence snippet or partial point, however accurate. Separate content accuracy from level reached: one well-evidenced claim (e.g. Globe 1599 + penny groundlings) is Level 2 quality (3-4m) standalone — label binary drill feedback as 'Scores marks (Level 2 quality as a standalone point; add a second point, a limitation, and a judgement to reach Level 3-4).'"
       ]
     },

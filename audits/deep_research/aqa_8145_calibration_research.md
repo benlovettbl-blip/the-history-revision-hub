@@ -129,3 +129,25 @@ Applies to **8145/2B/A (Norman England, c1066–c1100)** and **8145/2B/C (Elizab
 | **16 marks** | 1B Q4 (+4), 2A Q4 (+4), 2B Q4 (0) | 268–335w (n=3) | 452–466w (n=3) | 265–365w *(inside L3!)* | **360–435w** |
 
 *Key Takeaway:* Previous AQA 8m (`100–150w`) and 16m (`265–365w`) bands overlapped heavily with real Level 3 candidate scripts. Raising summative mock mark-scheme bands slightly into `word_envelope_override` in `data/calibration/board_rubric_tables.json` anchors top-band models unambiguously above Level 3 while staying noticeably tighter and cleaner for Year 11 pupils to replicate under timed conditions than 460–700w untimed outliers.
+
+---
+
+## Double-Blind Standardisation Audit (30 December 2026)
+
+*Methodology & Copyright Hygiene:* 40 anonymised, randomly shuffled scripts (**32 real official AQA `G00574` candidate answers** across Papers `1A/B`, `1B/B`, `2A/A`, `2B/A`, and `2B/C`, plus **8 disguised HistoryStep models**: 4 lean in-lesson Top Models and 4 Summative Mock WAGOLLs) were stripped of all marks, levels, and commentaries and graded blind by isolated subagents using HistoryStep's calibration files. All temporary PDFs and scripts were deleted immediately after quantitative scoring (zero copyrighted prose retained).
+
+### 1. Real AQA Candidate Script Agreement (`n = 32`)
+* **Exact Level Agreement:** **28 / 32 (87.5%)** (`13 / 14 = 92.9%` on Paper 2B: `6/6` Norman England, `7/8` Elizabethan England; `5/6` each on Papers 1A, 1B, and 2A).
+* **Within ±1 Level:** **32 / 32 (100.0%)**.
+* **Calibration Bias:** **Mean signed level error = `-0.063`** (`+1L` too generous on `1` script; `-1L` slightly harsh on `3` scripts) — confirming **zero systematic grade inflation**.
+* **Four Exact Boundary Refinements Locked into `examiner_memory_bank.json`:**
+  1. **1A Q1 (`4m`):** Close paraphrase naming two quotes caps at Level 1 (`2/4`); Level 2 (`3–4/4`) requires explaining the underlying conceptual difference.
+  2. **2A Q1 (`8m`):** Developed evaluation of content *or* provenance alone already accesses Level 3 (`5–6/8`); both are required for Level 4.
+  3. **1B/2B Q3 (`8m`):** Well-developed causal analysis of one escalation path already accesses Level 3 (`5–6/8`); 2+ linked stages unlock Level 4.
+  4. **2B Q1 (`8m`):** Identifying 2+ aspects while evaluating one with accurate contextual support accesses low Level 3 (`5/8`); balanced evaluation of 2+ aspects + judgement secures Level 4.
+
+### 2. Blind Evaluation of HistoryStep's Own Disguised Models (`n = 8`)
+| HistoryStep Surface | Sampled Models (`n = 4` each) | Blind Examiner Verdict | Key Finding |
+| :--- | :--- | :--- | :--- |
+| **Summative Mock WAGOLLs** | `2B/C Q1` (204w), `2B/A Q3` (186w), `2A/A Q2` (214w), `2B/C Q4` (391w) | **4 / 4 Full Marks (`8/8`, `8/8`, `8/8`, `16/16`)** | 100% locked at top Level 4 without hints. |
+| **In-Lesson Top Models** | `1B/B Q4` (322w), `2B/C Q1` (132w), `2A/A Q2` (133w), `2B/A Q3` (136w) | **`16/16`, `7/8`, `7/8`, and `6/8` (Level 3)** | Confirms that compressing multi-stage 8-markers into ~133w can trim `1–2` marks (`7/8` or upper `L3 6/8`) versus ~185–215w summative mocks. |
