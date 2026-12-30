@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-30T00:42:57.587Z",
+  "updatedAt": "2026-12-30T02:54:28.937Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -10637,18 +10637,18 @@
       "uploadedAt": "2026-12-11T13:18:10.816Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_02_workbook.pdf": {
-      "sha256": "9f067725446bf72f8dd61227a23e676ce958450b106a9ba8208903b022a6e9db",
-      "md5": "a69552ff5ccd6c8fb4a65a6e61539d40",
+      "sha256": "ddea4c44496d73aa0d31501d7e60e2fa11f65277a0b97ff0f17a7d0bb6b78224",
+      "md5": "fcf382da1d41ea35ab9e3350b1173c13",
       "bytes": 1071425,
-      "mtimeMs": 1798494356769,
-      "uploadedAt": "2026-12-28T21:49:01.731Z"
+      "mtimeMs": 1798599141889,
+      "uploadedAt": "2026-12-30T02:53:41.369Z"
     },
     "pdfs/the_shoah_pupil_workbook.pdf": {
-      "sha256": "d245e314f50902f45b05bc91063733dc61ba60379e56c4209ba6eabf3898ebc2",
-      "md5": "537a4090d12b6585ef45d936340f6809",
+      "sha256": "670b4610776a3faa210dc6764c6e01998d6b01f97221c64bf65842b87bcacdf7",
+      "md5": "9f1bf549824f73178a061be8e0563878",
       "bytes": 5518015,
-      "mtimeMs": 1798494352320,
-      "uploadedAt": "2026-12-28T21:49:02.230Z"
+      "mtimeMs": 1798599138364,
+      "uploadedAt": "2026-12-30T02:53:41.996Z"
     },
     "pdfs/the_shoah/the_shoah_Guided_Quick_Story_Pack.pdf": {
       "sha256": "c0b9484788cf65d6c338b5c6d9eb1e82181467ddf3395ffc8ae88c83e1ebeef8",
@@ -10658,46 +10658,46 @@
       "uploadedAt": "2026-12-09T23:55:53.583Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_04_workbook.pdf": {
-      "sha256": "2ce77385bbb3b31454772856742a4d063b835b85ad707bd16e5509a6006ec0d1",
-      "md5": "2e813037aef8d550148935d7eaa40067",
+      "sha256": "b197b827280252fe066563a138abe4f83d56775ee36f5618601d66f6c03baf5a",
+      "md5": "b7cef264ff61ec4f06377aa8b679cda3",
       "bytes": 1057338,
-      "mtimeMs": 1798494358902,
-      "uploadedAt": "2026-12-28T21:49:01.960Z"
+      "mtimeMs": 1798599143410,
+      "uploadedAt": "2026-12-30T02:53:41.550Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_03_workbook.pdf": {
-      "sha256": "4d88868fdadac67a269cdc7c4faec4935bb0f843eebe4ccfe67fd59a7d5b5ae1",
-      "md5": "2ab5fc42e7caedd6368907e83ac62dc6",
+      "sha256": "9e4ec8278f5db79ff019c1d4f38009a5249450d4328cb048fe57855c9424173e",
+      "md5": "58973022de082d49ca6d9439dfaaa557",
       "bytes": 1047484,
-      "mtimeMs": 1798494357862,
-      "uploadedAt": "2026-12-28T21:49:01.904Z"
+      "mtimeMs": 1798599142565,
+      "uploadedAt": "2026-12-30T02:53:41.380Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_05_workbook.pdf": {
-      "sha256": "a9241c8405f8555c2d16e140e46d21953bfa249ee45497d79042d1b8324d122d",
-      "md5": "91fa64c81563802ae78fc77824fe95f6",
+      "sha256": "a8df7d4c7d952b09705f7e9f3c0a3102031c7455e0af5645bb1aa23eaec9d590",
+      "md5": "e377ef2b8760fe80f652bd4289c515dd",
       "bytes": 1142543,
-      "mtimeMs": 1798494360691,
-      "uploadedAt": "2026-12-28T21:49:02.053Z"
+      "mtimeMs": 1798599144238,
+      "uploadedAt": "2026-12-30T02:53:41.435Z"
     },
     "pdfs/the_shoah_textbook.pdf": {
-      "sha256": "a2595d533b298add1a60962f799d252ee831e0f143ec3d5d61718df7495a04e8",
-      "md5": "74e35e7220f838a52bc6fe1b3220ca51",
-      "bytes": 3292569,
-      "mtimeMs": 1798500271982,
-      "uploadedAt": "2026-12-28T23:25:29.687Z"
+      "sha256": "d6788853d9809e0307a65e76c4ef6185cc13ddbf3b30bbe7375e288a63436786",
+      "md5": "493e084e0b05925eba4eb3d7d094e849",
+      "bytes": 3293312,
+      "mtimeMs": 1798599161839,
+      "uploadedAt": "2026-12-30T02:53:41.823Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_01_workbook.pdf": {
-      "sha256": "98d4ac21e323bb5cd463306f3d410d818fa591a715de16916abe63b99704cfad",
-      "md5": "b90e49309e170b56eff7be998a41a0be",
+      "sha256": "056e333e0ed68e4f0dc5a9f4262ce2b9369f8daadb9f27cdf81194f5ee739736",
+      "md5": "9cab748ccd867e142f79e12d939db659",
       "bytes": 1081566,
-      "mtimeMs": 1798494355931,
-      "uploadedAt": "2026-12-28T21:49:01.913Z"
+      "mtimeMs": 1798599141045,
+      "uploadedAt": "2026-12-30T02:53:41.521Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_06_workbook.pdf": {
-      "sha256": "2e4566c4ba1b27664d79ab4dc57b9abde8d2c8dd87c6244a2900ddc7588f1ea5",
-      "md5": "dcff360650cbbbd25f649835e97af788",
+      "sha256": "6bf787fa8609bcd45272d3f556459c63d0eaec3ff719a4fbfe2a49d94cc3bf58",
+      "md5": "24c6d3c06d2db9fc8aec8a2dedc64325",
       "bytes": 1077716,
-      "mtimeMs": 1798494362055,
-      "uploadedAt": "2026-12-28T21:49:02.141Z"
+      "mtimeMs": 1798599144924,
+      "uploadedAt": "2026-12-30T02:53:41.377Z"
     },
     "pdfs/the_shoah/the_shoah_source_bibliography.pdf": {
       "sha256": "4acef2e1fdee587a9704e0a4b4fd82f1f786ae0d9ad6999b152402f73968203f",
@@ -10707,11 +10707,11 @@
       "uploadedAt": "2026-12-28T03:09:11.621Z"
     },
     "pdfs/the_shoah/the_shoah_lesson_07_workbook.pdf": {
-      "sha256": "6662328a5e157cd91372c9afaa84ec83491787c5ceaab0349becb224f5dd6a07",
-      "md5": "61770d1e3e9294d587db538bebf10e9d",
+      "sha256": "e0475a932ea224ecf9e8f01aab8fdc3fd4475cd21885ebf68f158288352b6cfc",
+      "md5": "40b9ee910882f2ba86e66f6f5ee8617b",
       "bytes": 1037636,
-      "mtimeMs": 1798494363245,
-      "uploadedAt": "2026-12-28T21:49:02.162Z"
+      "mtimeMs": 1798599146008,
+      "uploadedAt": "2026-12-30T02:53:41.743Z"
     },
     "pdfs/usa_mastery_KT2.pdf": {
       "sha256": "5784728ad21088059f64616c0aa73dca766ec8d565e0293d7c7cee5cc62ce918",
@@ -11897,39 +11897,39 @@
       "uploadedAt": "2026-12-28T03:09:11.849Z"
     },
     "pdfs/whole_school_curriculum_overview.pdf": {
-      "sha256": "dce40a1cf646ed41d441a181d829d7374adc63e49ac85426c3dd7a93fda75c4d",
-      "md5": "cbc70dde4ad98a4d560e8bfd16b3f422",
+      "sha256": "3d96bf8d579389c3007d7a422b3e8ea271fa986783cce5b25751c76be106685c",
+      "md5": "4681cd099422a9c013eff16e7c8e22b0",
       "bytes": 339448,
-      "mtimeMs": 1798568263416,
-      "uploadedAt": "2026-12-29T21:24:48.271Z"
+      "mtimeMs": 1798599208214,
+      "uploadedAt": "2026-12-30T02:54:28.610Z"
     },
     "pdfs/year_10_sow.pdf": {
-      "sha256": "7e62184ce1db29b80c17f3311b991a2e2d003646f40d7af7d9dcc8ccf0db8ffb",
-      "md5": "c644d29f299796302044395704c5d740",
+      "sha256": "d9fac49a4dd08600c20e52ac645fe277c19170fa421dab8d4f63c4cee3e5b387",
+      "md5": "6dcf2d02802f2d188316af1eb214e487",
       "bytes": 1469422,
-      "mtimeMs": 1798568278672,
-      "uploadedAt": "2026-12-29T21:24:48.328Z"
+      "mtimeMs": 1798599217207,
+      "uploadedAt": "2026-12-30T02:54:28.822Z"
     },
     "pdfs/year_11_sow.pdf": {
-      "sha256": "bd5610861b4ef67c6fcc3fde9c1f058ef1f3dbea056e1bda76fb3c5b27bf4bac",
-      "md5": "69b3ccb630fc23bb933bc47896d75915",
+      "sha256": "e783aacac241710868dbb26d29816516c8aaec27ae244606eb027c1c6470c985",
+      "md5": "98b8fcf733e584ec9ac039ccbde02acf",
       "bytes": 1682300,
-      "mtimeMs": 1798568282731,
-      "uploadedAt": "2026-12-29T21:24:48.346Z"
+      "mtimeMs": 1798599219366,
+      "uploadedAt": "2026-12-30T02:54:28.808Z"
     },
     "pdfs/year_7_sow.pdf": {
-      "sha256": "372354a17b4e1649d540c3a1f75d734afd82d6565909f3bed999bfad9a89838f",
-      "md5": "ec91689813fa29a842387f817a80e8f3",
+      "sha256": "7de06a225b8c196507f088e16e82583c0613a324e73a825d0fad3a45a552b8f8",
+      "md5": "b5101c2c635e91db6a7cb1416c5ad886",
       "bytes": 1120007,
-      "mtimeMs": 1798568266352,
-      "uploadedAt": "2026-12-29T21:24:48.389Z"
+      "mtimeMs": 1798599210440,
+      "uploadedAt": "2026-12-30T02:54:28.797Z"
     },
     "pdfs/year_8_sow.pdf": {
-      "sha256": "2d5a4c262f868c7e1d39dfbe8d9bd5e689cce4dae4ca7a7d81123ab3a0e051c2",
-      "md5": "491a0b4e8b5b17499b523a625defd261",
+      "sha256": "725615b401d933791b278a30f34e453f4023c29c1a34296ad12ea30a07bf2669",
+      "md5": "9787c05f97be185553ec4ce33016c6ba",
       "bytes": 1318565,
-      "mtimeMs": 1798568270154,
-      "uploadedAt": "2026-12-29T21:24:48.431Z"
+      "mtimeMs": 1798599212510,
+      "uploadedAt": "2026-12-30T02:54:28.798Z"
     },
     "pdfs/year11_usa_overdue_booster.pdf": {
       "sha256": "ce69e5c59be33e680023d738c2e710d9477908fb33f59f626a6ddeed7b5ba5ee",
@@ -11946,11 +11946,11 @@
       "uploadedAt": "2026-12-09T23:56:01.411Z"
     },
     "pdfs/year_9_sow.pdf": {
-      "sha256": "784aa090639cbcd27079fb9ba445e309268ec49a2891f8e6a18e0bcf9669a2be",
-      "md5": "aef273dfaab67e4ef31789bb58fac1c7",
+      "sha256": "a054b4888bebaf18cc853b4c4f9804f80400d6779369ebf707dc2a49a7a08922",
+      "md5": "0f2be3f1e68b2f132c46cd5191ee0922",
       "bytes": 1505766,
-      "mtimeMs": 1798568274515,
-      "uploadedAt": "2026-12-29T21:24:48.441Z"
+      "mtimeMs": 1798599215017,
+      "uploadedAt": "2026-12-30T02:54:28.937Z"
     },
     "pdfs/mocks/maos_china/maos_china_mock_kt3.pdf": {
       "sha256": "9cf075ab82883b89317fd301be7ffeedb84e8558515ba1f8ee4d71eb3e73dc5b",
@@ -16167,11 +16167,11 @@
       "uploadedAt": "2026-12-25T09:56:59.012Z"
     },
     "pdfs/igcse_edexcel_ww1_pupil_workbook_markscheme.pdf": {
-      "sha256": "3f1ede8616d88a4a334292e443f85ed8f3e543239a593e6cc0fa2e84467f416a",
-      "md5": "28b95ba0c5912dcf27b7647faa00687c",
+      "sha256": "3f0c49b782174439d35de0d703c6b8044118bf8f5611fe6baed75b4eeb1e3ae2",
+      "md5": "340f74ec8dffde2fb54b9342840fa814",
       "bytes": 673126,
-      "mtimeMs": 1797705710397,
-      "uploadedAt": "2026-12-19T18:42:42.780Z"
+      "mtimeMs": 1798599122709,
+      "uploadedAt": "2026-12-30T02:54:27.979Z"
     },
     "pdfs/igcse_edexcel_ww1_retrieval_answer_key.pdf": {
       "sha256": "7034caaeb27a3e420823d8a6aab2891dc884695b1a431d42e8c4ede048d8ec7a",
@@ -16195,11 +16195,11 @@
       "uploadedAt": "2026-12-20T14:49:48.381Z"
     },
     "pdfs/igcse_edexcel_ww1_pupil_workbook.pdf": {
-      "sha256": "cc712c66b19c3cd0424804d5c016e459ef0a7812f8158bf0ef0f8b084ebe95c1",
-      "md5": "445a077e0666492809eb19fc8cfd7ddc",
+      "sha256": "14b012f9ebf6b493e4208eaf6b801aadc8d0e23a06b3446381c0f5cdd2650693",
+      "md5": "c6aab1d689a8d6c14e9089ad785e8f3c",
       "bytes": 2292442,
-      "mtimeMs": 1797705709101,
-      "uploadedAt": "2026-12-19T18:42:42.837Z"
+      "mtimeMs": 1798599121091,
+      "uploadedAt": "2026-12-30T02:54:28.244Z"
     },
     "pdfs/igcse_edexcel_ww1_retrieval_companion.pdf": {
       "sha256": "47a19834423db537b98eb8fd71f45bd629576a62dcca3f4a565ed619fe632c10",
@@ -16209,32 +16209,32 @@
       "uploadedAt": "2026-12-19T17:55:44.187Z"
     },
     "pdfs/igcse_edexcel_ww1_textbook_KT1.pdf": {
-      "sha256": "65670324d1019ef44d46f3ccdfd2e80a8a1664472fe779b0894b033b6cd805e9",
-      "md5": "fdef1d6622d201b9a847f9edf1408d57",
-      "bytes": 2411762,
-      "mtimeMs": 1798478278479,
-      "uploadedAt": "2026-12-28T17:30:26.963Z"
+      "sha256": "77c7f7be7263b190a89cba1204e2680af29692393480d66946a013165dc55fcf",
+      "md5": "3efd42371898a9f24ed739d4d07c2176",
+      "bytes": 2406266,
+      "mtimeMs": 1798599170305,
+      "uploadedAt": "2026-12-30T02:54:28.289Z"
     },
     "pdfs/igcse_edexcel_ww1_textbook_KT2.pdf": {
-      "sha256": "fc84e7e165582ec0c3ce43b448ef338d230482fcd2afcfa2b43d496404d86acc",
-      "md5": "cd0ee58c6ab6d7ce412a41a4272ad511",
-      "bytes": 2006220,
-      "mtimeMs": 1798478286848,
-      "uploadedAt": "2026-12-28T17:30:26.941Z"
+      "sha256": "8042dd06e4b1117e9cec8666f36405b705392389a45893728ed17c6c61571462",
+      "md5": "20f17cbbf321d56e11319a6b5e8c308f",
+      "bytes": 2012537,
+      "mtimeMs": 1798599179199,
+      "uploadedAt": "2026-12-30T02:54:28.265Z"
     },
     "pdfs/igcse_edexcel_ww1_textbook_KT3.pdf": {
-      "sha256": "809af8ab1c6e01bcdcadf0153344b8786638ec0bca3a11ca939c84769341b322",
-      "md5": "78400ca81a577ac833a454b0be90115c",
-      "bytes": 2180683,
-      "mtimeMs": 1798478294622,
-      "uploadedAt": "2026-12-28T17:30:26.999Z"
+      "sha256": "46d3686182fdd0d48d0b886679cc17f35841895a4921911b827987b6baf9940d",
+      "md5": "44dfbdd1beb83837bcb0380b74ab1bdf",
+      "bytes": 2175469,
+      "mtimeMs": 1798599187029,
+      "uploadedAt": "2026-12-30T02:54:28.252Z"
     },
     "pdfs/igcse_edexcel_ww1_textbook.pdf": {
-      "sha256": "a2cfebf7bab15b7d3d971f37d7e0567b580a5d708e102411bea1e9ae44f42875",
-      "md5": "518a18c789c6633bcfc1c5e4f614b75d",
-      "bytes": 2723397,
-      "mtimeMs": 1798478268702,
-      "uploadedAt": "2026-12-28T17:30:27.135Z"
+      "sha256": "8d2f42a296a5ce6997308919ed1846c4ae04127ded1cf9336a465e3b31d5d8f4",
+      "md5": "97fe1c779c6f0fb4a70e9c62ca0878a2",
+      "bytes": 2786588,
+      "mtimeMs": 1798599159047,
+      "uploadedAt": "2026-12-30T02:54:28.531Z"
     },
     "pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_source_bibliography.pdf": {
       "sha256": "95f8c54b71103dad7a31b3d0c9f4181a6ec28c39d79fba0df09768cc93ac2123",
@@ -16517,116 +16517,116 @@
       "uploadedAt": "2026-12-19T18:26:50.929Z"
     },
     "pdfs/igcse_edexcel_ww1_textbook_KT1_PUBLISHER.pdf": {
-      "sha256": "0c9f9d867197840f014e36e1fdce73288ebf63dd7df68b7668033f336dbe0495",
-      "md5": "72659a0d5ec2502f93128f92fb81ea10",
-      "bytes": 2414466,
-      "mtimeMs": 1797705715589,
-      "uploadedAt": "2026-12-19T18:42:42.854Z"
+      "sha256": "77c7f7be7263b190a89cba1204e2680af29692393480d66946a013165dc55fcf",
+      "md5": "3efd42371898a9f24ed739d4d07c2176",
+      "bytes": 2406266,
+      "mtimeMs": 1798599170305,
+      "uploadedAt": "2026-12-30T02:54:28.202Z"
     },
     "pdfs/igcse_edexcel_ww1_textbook_KT3_PUBLISHER.pdf": {
-      "sha256": "4be6c5dce4d16867d9b796f2794e72fdf482f9bd84cad71b2b766e905e1ee328",
-      "md5": "829470c101c3b31fa102d96ba73d136a",
-      "bytes": 1962834,
-      "mtimeMs": 1797705720246,
-      "uploadedAt": "2026-12-19T18:42:42.882Z"
+      "sha256": "46d3686182fdd0d48d0b886679cc17f35841895a4921911b827987b6baf9940d",
+      "md5": "44dfbdd1beb83837bcb0380b74ab1bdf",
+      "bytes": 2175469,
+      "mtimeMs": 1798599187029,
+      "uploadedAt": "2026-12-30T02:54:28.149Z"
     },
     "pdfs/igcse_edexcel_ww1_textbook_KT2_PUBLISHER.pdf": {
-      "sha256": "5cd9d42cbabd583e682d7675b3ef17502fc6acc0e09a3109fcf48ab8ec1c54d0",
-      "md5": "2ce9264951173d7224eb05709a82e6e3",
-      "bytes": 1979590,
-      "mtimeMs": 1797705717935,
-      "uploadedAt": "2026-12-19T18:42:42.915Z"
+      "sha256": "8042dd06e4b1117e9cec8666f36405b705392389a45893728ed17c6c61571462",
+      "md5": "20f17cbbf321d56e11319a6b5e8c308f",
+      "bytes": 2012537,
+      "mtimeMs": 1798599179199,
+      "uploadedAt": "2026-12-30T02:54:28.168Z"
     },
     "pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_03_workbook.pdf": {
-      "sha256": "dfc0a87d0ae38f40189ca2fcbd6f70b7a594bdc1885686be1efefce135e3210b",
-      "md5": "7d764585a628d867c673d321049435b1",
-      "bytes": 520145,
-      "mtimeMs": 1797705725401,
-      "uploadedAt": "2026-12-19T18:42:43.044Z"
+      "sha256": "d030f01753bf26e144574332627fe0bfb3778a7b5b77f461ca689f0d74d694b0",
+      "md5": "e75339fea9ef82c59a3e9f31055e7b13",
+      "bytes": 520122,
+      "mtimeMs": 1798599142542,
+      "uploadedAt": "2026-12-30T02:54:28.399Z"
     },
     "pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_04_workbook.pdf": {
-      "sha256": "8913ec5397b135534cf1ef54effa9fa50a57c0bc32fece699ac0f93fb15406d3",
-      "md5": "385ab7e9a22351eb63ad87a23d60434a",
-      "bytes": 535138,
-      "mtimeMs": 1797705725885,
-      "uploadedAt": "2026-12-19T18:42:43.077Z"
+      "sha256": "7f48eebb03185aa58c9d1bd106129bde3944afe89b5e5f224c3b426beb131d5c",
+      "md5": "923431ce3a53dc173af4e962688744f3",
+      "bytes": 535115,
+      "mtimeMs": 1798599142896,
+      "uploadedAt": "2026-12-30T02:54:28.407Z"
     },
     "pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_05_workbook.pdf": {
-      "sha256": "65913dceef29862b3716bc3a84405605c2176236f52afa650e75a87cffd19a02",
-      "md5": "413993d17670da2250673da3ddb3a606",
-      "bytes": 534511,
-      "mtimeMs": 1797705726402,
-      "uploadedAt": "2026-12-19T18:42:43.088Z"
+      "sha256": "ad7ca32522888f6a0b9e0e689ab24d2d4eeec6a7b2aece7aeeeb2359ce1d9809",
+      "md5": "e92d0ca1d070d9508fb858010ddb237d",
+      "bytes": 534497,
+      "mtimeMs": 1798599143238,
+      "uploadedAt": "2026-12-30T02:54:28.391Z"
     },
     "pdfs/igcse_edexcel_ww1_textbook_UNIFIED.pdf": {
-      "sha256": "392ef58551169bb8683cce5adf76b304a42147192d21b0ce9ba3f060b14f6bc9",
-      "md5": "137fe17851ee4e48b5f5f6aeaad1796c",
-      "bytes": 2439434,
-      "mtimeMs": 1797705722965,
-      "uploadedAt": "2026-12-19T18:42:43.098Z"
+      "sha256": "dcc2d4ac13792250fe27d8912e50d09bae6b30244382d6e63bf6025fe31734c2",
+      "md5": "e764a2930e0c460a61c30fd7890161a3",
+      "bytes": 2742780,
+      "mtimeMs": 1798599140641,
+      "uploadedAt": "2026-12-30T02:54:28.432Z"
     },
     "pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_02_workbook.pdf": {
-      "sha256": "1807d105386cf94e8373935479c53b69f56e0731da2ab6fcb97c709c00249a98",
-      "md5": "25e97917c950514400ef6f04f4fd6db2",
-      "bytes": 520644,
-      "mtimeMs": 1797705724969,
-      "uploadedAt": "2026-12-19T18:42:43.107Z"
+      "sha256": "205920c7e990ac002efa15f3d6ef7fe5aa450bc1c5c0d116884645948a3c12d7",
+      "md5": "0e2416a1d429aaf51dc7f3a64e9db7c8",
+      "bytes": 520635,
+      "mtimeMs": 1798599142243,
+      "uploadedAt": "2026-12-30T02:54:28.353Z"
     },
     "pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_06_workbook.pdf": {
-      "sha256": "ff27bdc206564751982520909b282eeaeb9b47159d2e91fe5d77cabfb76f3712",
-      "md5": "e593e408293f0688c03b932b1f859c21",
-      "bytes": 520084,
-      "mtimeMs": 1797705726840,
-      "uploadedAt": "2026-12-19T18:42:43.111Z"
+      "sha256": "92561b098a36771f78f6748ab36ed91ad0732f210fa96d43ce4ce86a9aaed176",
+      "md5": "d2450ac7999cdc2d7a308b942c531832",
+      "bytes": 520078,
+      "mtimeMs": 1798599143569,
+      "uploadedAt": "2026-12-30T02:54:28.459Z"
     },
     "pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_07_workbook.pdf": {
-      "sha256": "eceb91ca55753bc29523847a264b01e3aa12eb65fab9e28e30cadb005f149bfe",
-      "md5": "038b80ca38738c0c72446bcd81ec68ed",
-      "bytes": 534906,
-      "mtimeMs": 1797705727235,
-      "uploadedAt": "2026-12-19T18:42:43.176Z"
+      "sha256": "f74a4c1337897acacfdde4a71845f9c498d061ee3be1e31cab24cfdc50cd106e",
+      "md5": "b5eb4049088319b09ba220cae5e675ac",
+      "bytes": 534889,
+      "mtimeMs": 1798599143882,
+      "uploadedAt": "2026-12-30T02:54:28.484Z"
     },
     "pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_01_workbook.pdf": {
-      "sha256": "634635de81eb87c1086621b7e09fea90747eeee486a365c1ff61e332fbc447ad",
-      "md5": "87d26b7a571cd332f94ffad1db2a593c",
-      "bytes": 547062,
-      "mtimeMs": 1797705724452,
-      "uploadedAt": "2026-12-19T18:42:43.217Z"
+      "sha256": "0bfbd4d03887b04d4baf83ba6a8f9bbbd9842f770187da220d520d3d7eb421d0",
+      "md5": "c4becdfabf97f643cdc3e996c771ae46",
+      "bytes": 547051,
+      "mtimeMs": 1798599141917,
+      "uploadedAt": "2026-12-30T02:54:28.343Z"
     },
     "pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_08_workbook.pdf": {
-      "sha256": "ce851dbadf08daef530f4b01c926e999a640ba090d59505ad7cd02f3b75797b9",
-      "md5": "a31cb9d92783bf0afcbd7816de4da42a",
-      "bytes": 534896,
-      "mtimeMs": 1797705727734,
-      "uploadedAt": "2026-12-19T18:42:43.244Z"
+      "sha256": "26e5944cf14aac1a218f9c06aa2e63eeb94b4d13860f6b37d926790cf97e32ca",
+      "md5": "20924e2ccf5ec53110112717c5ccf811",
+      "bytes": 534875,
+      "mtimeMs": 1798599144208,
+      "uploadedAt": "2026-12-30T02:54:28.476Z"
     },
     "pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_09_workbook.pdf": {
-      "sha256": "7e2bc4f19b6bb6c530cbeb370f83b91429edc061b6239cb1e4c636f004656ef1",
-      "md5": "0f70d0f1430b7afc40a22c325089d9be",
-      "bytes": 534923,
-      "mtimeMs": 1797705728251,
-      "uploadedAt": "2026-12-19T18:42:43.262Z"
+      "sha256": "e7fe155d15c726ec2d5a1dfb7b684db0fcbf5f05052478ba951264829782e589",
+      "md5": "65ba42cbd69953444086b68d14a0adf2",
+      "bytes": 534913,
+      "mtimeMs": 1798599144548,
+      "uploadedAt": "2026-12-30T02:54:28.554Z"
     },
     "pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_10_workbook.pdf": {
-      "sha256": "d349aded4343c8192045e1436c7392b54ba22af8d25acf35ed920b7d331fcb35",
-      "md5": "bf16f7dd57e82c96072d3ea26b1e23c5",
-      "bytes": 535295,
-      "mtimeMs": 1797705728853,
-      "uploadedAt": "2026-12-19T18:42:43.285Z"
+      "sha256": "ed4d1e4d0cbf76f9309567a0c3a3a07a3516647854fa19500b6d3c688dd12bda",
+      "md5": "4cdc386cc82950c4b5b614cc1a7fc55e",
+      "bytes": 535285,
+      "mtimeMs": 1798599144875,
+      "uploadedAt": "2026-12-30T02:54:28.544Z"
     },
     "pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_12_workbook.pdf": {
-      "sha256": "0a61af374dc1723ad37e45aa183413f431a8780cf60352cfd64f84c11912f27a",
-      "md5": "41e58b1c360c9fb56ec9c483cb2d11f7",
-      "bytes": 534739,
-      "mtimeMs": 1797705729785,
-      "uploadedAt": "2026-12-19T18:42:43.325Z"
+      "sha256": "d09737cc4074e02dc604044f2ac439dba68f560f714b192e62a8ca02f45fc8db",
+      "md5": "47d5498e3a8c14e30d659f2baac01f8f",
+      "bytes": 534721,
+      "mtimeMs": 1798599145632,
+      "uploadedAt": "2026-12-30T02:54:28.584Z"
     },
     "pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_11_workbook.pdf": {
-      "sha256": "e0c5f710ad18abb4915869efc631395204e15633bb55a0ff2ac2d5d74bf8145c",
-      "md5": "7869f3e24d8d6956da0d5b3c96d064bc",
-      "bytes": 534888,
-      "mtimeMs": 1797705729320,
-      "uploadedAt": "2026-12-19T18:42:43.325Z"
+      "sha256": "c8adcc556094d1635869d22b120458c726de6a910a260ffcc9e9f90558674c1b",
+      "md5": "789e6b8d8c52b6fecedf3c0f0bbd3000",
+      "bytes": 534875,
+      "mtimeMs": 1798599145333,
+      "uploadedAt": "2026-12-30T02:54:28.565Z"
     },
     "pdfs/historystep_school_dpo_safeguarding_summary.pdf": {
       "sha256": "012de8a3bcbb748f31176e934aba33860ba4914fa34e49eaedb9278722cc5c48",

@@ -10242,64 +10242,64 @@
         {
           "id": "igcse_edexcel_ww1_l8_b3",
           "stage_num": 3,
-          "date": "Feb 1917",
-          "title": "German U-Boats & Sinking of the Lusitania",
+          "date": "May 1915–May 1917",
+          "title": "German U-Boats, Lusitania & Allied Convoy System",
           "heading": "May 1915–1918: German U-Boats, Lusitania & Allied Convoy System",
-          "question": "How did German U-boats and the Lusitania outrage world opinion?",
+          "question": "How did the convoy system defeat Germany’s U-boat campaign?",
           "para_ref": "[3.1–3.2]",
           "text": "<p>[3.1] Stealthy German <strong>U-boats</strong> hunted Allied merchant vessels carrying wheat and shells across the Atlantic. In May 1915, submarine U-20 torpedoed the passenger liner <strong>Lusitania</strong> off Ireland, killing 1,198 civilians including 128 Americans. Outrage in neutral America forced Berlin temporarily to restrict liner attacks.</p><p>[3.2] Desperate to starve Britain before US troops arrived, Germany launched <strong>unrestricted submarine warfare</strong> in February 1917, sinking over 860,000 tons in April alone and leaving barely six weeks of grain. Urged by Lloyd George, Britain adopted the escorted <strong>convoy system</strong> in May 1917, slashing losses and safely carrying two million American soldiers to France.</p>",
           "image": "/images/aqa_conflict_ww1/l08_b5_lusitania_warning_1915.jpg",
           "image_alt": "1915 New York newspaper warning notice printed by the Imperial German Embassy right beside Cunard sailings",
           "caption": "German Embassy newspaper warning advising Atlantic travellers of war-zone dangers—published beside Cunard’s Lusitania advert, 1915 (Public Domain).",
-          "actor": "German U-Boats",
-          "tag": "LUSITANIA",
-          "trigger": "Stealthy German U-boats hunted Allied merchant ships carrying wheat and munitions from North America.",
-          "desc": "Stealthy German U-boats hunted Allied merchant ships carrying wheat and munitions from North America.",
-          "connective": "By early 1917, starvation inside Germany pushed admirals into a final desperate gamble.",
+          "actor": "German U-Boats & Allied Convoys",
+          "tag": "U-BOATS & CONVOYS",
+          "trigger": "German U-boats torpedoed the Lusitania in May 1915 and resumed unrestricted warfare in February 1917.",
+          "desc": "German U-boats sank the Lusitania in May 1915 and over 860,000 tons in April 1917, until Britain’s escorted convoy system slashed losses and carried two million US soldiers safely.",
+          "connective": "Seeking to break the deadlock on land and aid Russia, Allied planners also looked east toward the Ottoman Empire.",
           "prose_hash": "89f61123d6",
           "content": "<p>[3.1] Stealthy German <strong>U-boats</strong> hunted Allied merchant vessels carrying wheat and shells across the Atlantic. In May 1915, submarine U-20 torpedoed the passenger liner <strong>Lusitania</strong> off Ireland, killing 1,198 civilians including 128 Americans. Outrage in neutral America forced Berlin temporarily to restrict liner attacks.</p><p>[3.2] Desperate to starve Britain before US troops arrived, Germany launched <strong>unrestricted submarine warfare</strong> in February 1917, sinking over 860,000 tons in April alone and leaving barely six weeks of grain. Urged by Lloyd George, Britain adopted the escorted <strong>convoy system</strong> in May 1917, slashing losses and safely carrying two million American soldiers to France.</p>",
-          "theme_heading": "German U-Boats & Sinking of the Lusitania",
-          "act_title": "German U-Boats & Sinking of the Lusitania"
+          "theme_heading": "German U-Boats, Lusitania & Allied Convoy System",
+          "act_title": "German U-Boats, Lusitania & Allied Convoy System"
         },
         {
           "id": "igcse_edexcel_ww1_l8_b4",
           "stage_num": 4,
-          "date": "May–Dec 1917",
-          "title": "Unrestricted Submarine Warfare",
+          "date": "Mar–Apr 1915",
+          "title": "Gallipoli & the Anzac Cove Landings",
           "heading": "Feb–Aug 1915: Gallipoli Campaign: Dardanelles & Anzac Cove",
-          "question": "Why did Germany restart unrestricted submarine warfare in February 1917?",
+          "question": "Why did Churchill launch the 1915 Gallipoli campaign against Ottoman forces?",
           "para_ref": "[4.1–4.2]",
           "text": "<p>[4.1] Seeking to bypass Western Front deadlock, Winston Churchill launched the 1915 <strong>Gallipoli campaign</strong> against the Ottoman Empire. Allied planners aimed to force the narrow <strong>Dardanelles</strong> strait, knock Ottoman forces out of the war, and reopen vital Black Sea supply routes carrying weapons straight to struggling Russian armies.</p><p>[4.2] However, hidden sea mines and cliffside forts sank three Allied battleships during March’s failed naval assault. Switching to land invasion on 25 April 1915, Allied and <strong>Anzac</strong> troops stormed steep beaches including <strong>Anzac Cove</strong>. Intense fire pinned them beneath towering Ottoman-held ridges.</p>",
           "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_2_sea_global_1914_1917.svg",
           "image_alt": "Reference Map: Jutland, U-Boats & Blockade, 1914–1917 (HistoryStep Cartography).",
           "caption": "Reference Map: Jutland, U-Boats & Blockade, 1914–1917 (HistoryStep Cartography).",
-          "actor": "German Admiralty",
-          "tag": "U-BOAT GAMBLE",
-          "trigger": "Desperate to knock Britain out through hunger before American armies could arrive, Germany declared unrestricted warfare in February 1917—sinking.",
-          "desc": "Desperate to knock Britain out through hunger before American armies could arrive, Germany declared unrestricted warfare in February 1917—sinking.",
-          "connective": "Sailing merchant ships together under armed escort transformed the battle overnight.",
+          "actor": "Churchill & Anzac Troops",
+          "tag": "GALLIPOLI 1915",
+          "trigger": "Planners sought to force the Dardanelles strait and reopen Black Sea supply routes to struggling Russia.",
+          "desc": "After sea mines and cliffside forts sank three Allied battleships in March 1915, Allied and Anzac troops stormed steep beaches at Anzac Cove on 25 April under fierce Ottoman fire.",
+          "connective": "Pinned beneath Ottoman-held ridges, fresh Allied landings tried once more to break the deadlock.",
           "prose_hash": "e5195388ae",
           "content": "<p>[4.1] Seeking to bypass Western Front deadlock, Winston Churchill launched the 1915 <strong>Gallipoli campaign</strong> against the Ottoman Empire. Allied planners aimed to force the narrow <strong>Dardanelles</strong> strait, knock Ottoman forces out of the war, and reopen vital Black Sea supply routes carrying weapons straight to struggling Russian armies.</p><p>[4.2] However, hidden sea mines and cliffside forts sank three Allied battleships during March’s failed naval assault. Switching to land invasion on 25 April 1915, Allied and <strong>Anzac</strong> troops stormed steep beaches including <strong>Anzac Cove</strong>. Intense fire pinned them beneath towering Ottoman-held ridges.</p>",
-          "theme_heading": "Unrestricted Submarine Warfare",
-          "act_title": "Unrestricted Submarine Warfare"
+          "theme_heading": "Gallipoli & the Anzac Cove Landings",
+          "act_title": "Gallipoli & the Anzac Cove Landings"
         },
         {
           "id": "igcse_edexcel_ww1_l8_b5",
           "stage_num": 5,
-          "date": "1914–1918",
-          "title": "The Allied Convoy System",
+          "date": "Aug 1915–Jan 1916",
+          "title": "Suvla Bay & the January 1916 Evacuation",
           "heading": "Aug 1915–Jan 1916: Suvla Bay, Ottoman Defence & Evacuation",
-          "question": "How did the Allied convoy system defeat the U-boat threat?",
+          "question": "Why did Suvla Bay stall and force evacuation by January 1916?",
           "para_ref": "[5.1–5.2]",
           "text": "<p>[5.1] Determined commander <strong>Mustafa Kemal</strong> rallied Ottoman defence along the steep cliffs, ordering soldiers not to retreat a single step. Fresh British landings at <strong>Suvla Bay</strong> in August 1915 stalled rapidly through hesitant leadership, blistering heat, swarming flies, and outbreaks of dysentery, locking both armies inside cramped coastal trenches.</p><p>[5.2] Unable to climb Ottoman ridges as freezing winter storms lashed dugouts, British commanders quietly staged a skilful <strong>evacuation</strong> completed by January 1916—the cleanest phase of a failed campaign. Over 250,000 Allied and similar Ottoman casualties fell, ending Russia’s hope of easy Mediterranean supplies while forging lasting national pride.</p>",
           "image": "/images/aqa_conflict_ww1/l02_b4_hms_neptune_1909.jpg",
           "image_alt": "Launch of British Dreadnought battleship HMS Neptune down the Portsmouth slipway before watching crowds",
           "caption": "Launch of British Dreadnought <em>HMS Neptune</em> at Portsmouth, 1909—symbolising the Royal Navy fleet guarding Atlantic convoys and North Sea lanes (Public Domain).",
-          "actor": "Allied Convoys",
-          "tag": "CONVOYS WIN",
-          "trigger": "Urged on by Prime Minister David Lloyd George, admirals adopted the Allied convoy system in May 1917.",
-          "desc": "Urged on by Prime Minister David Lloyd George, admirals adopted the Allied convoy system in May 1917.",
-          "connective": "While ships ruled the oceans, ordinary citizens faced total war on the home fronts.",
+          "actor": "Mustafa Kemal & British Forces",
+          "tag": "EVACUATION",
+          "trigger": "Mustafa Kemal held the cliffs while heat, flies, dysentery, and winter storms trapped troops on narrow beaches.",
+          "desc": "Fresh British landings at Suvla Bay stalled through hesitant leadership and disease, forcing a skilful January 1916 evacuation after over 250,000 Allied casualties.",
+          "connective": "With Gallipoli ended and sea lanes guarded, ordinary citizens faced total war on the home fronts.",
           "prose_hash": "84796a5760",
           "content": "<p>[5.1] Determined commander <strong>Mustafa Kemal</strong> rallied Ottoman defence along the steep cliffs, ordering soldiers not to retreat a single step. Fresh British landings at <strong>Suvla Bay</strong> in August 1915 stalled rapidly through hesitant leadership, blistering heat, swarming flies, and outbreaks of dysentery, locking both armies inside cramped coastal trenches.</p><p>[5.2] Unable to climb Ottoman ridges as freezing winter storms lashed dugouts, British commanders quietly staged a skilful <strong>evacuation</strong> completed by January 1916—the cleanest phase of a failed campaign. Over 250,000 Allied and similar Ottoman casualties fell, ending Russia’s hope of easy Mediterranean supplies while forging lasting national pride.</p>",
           "concept_widget": {
@@ -10333,8 +10333,8 @@
             "discussion_prompt": "Which mattered more to the wider war: defeating U-boats with convoys or failing at Gallipoli?",
             "prose_hash": "14636bc5041e"
           },
-          "theme_heading": "The Allied Convoy System",
-          "act_title": "The Allied Convoy System"
+          "theme_heading": "Suvla Bay & the January 1916 Evacuation",
+          "act_title": "Suvla Bay & the January 1916 Evacuation"
         }
       ],
       "workbook_stages": [
@@ -10395,8 +10395,8 @@
         }
       ],
       "causal_domino_spine": {
-        "title": "KT 4.3: War at Sea: Jutland, U-Boats & the Convoy System (1914–18)",
-        "subtitle": "How did Jutland, U-boat warfare, and the convoy system decide control of the seas?",
+        "title": "KT 4.3: War at Sea & the Gallipoli Campaign (1914–18)",
+        "subtitle": "How did naval warfare, convoys, and the Gallipoli campaign shape the wider war?",
         "stages": [
           {
             "stage": 1,
@@ -10430,7 +10430,7 @@
             "actor": "German U-Boats",
             "trigger": "Stealthy German U-boats hunted Allied merchant ships carrying wheat and munitions from North America.",
             "desc": "Stealthy German U-boats hunted Allied merchant ships carrying wheat and munitions from North America.",
-            "connective": "By early 1917, starvation inside Germany pushed admirals into a final desperate gamble.",
+            "connective": "Seeking to break the deadlock on land and aid Russia, Allied planners also looked east toward the Ottoman Empire.",
             "step": 3,
             "prose_hash": "6b58cda548"
           },
@@ -10442,7 +10442,7 @@
             "actor": "Churchill & Anzac Troops",
             "trigger": "Planners sought to force the Dardanelles strait and reopen Black Sea supply routes to struggling Russia.",
             "desc": "After sea mines and cliffside forts sank three battleships in March 1915, Allied and Anzac troops stormed steep beaches at Anzac Cove on 25 April under fierce Ottoman fire.",
-            "connective": "Sailing merchant ships together under armed escort transformed the battle overnight.",
+            "connective": "Pinned beneath Ottoman-held ridges, fresh Allied landings tried once more to break the deadlock.",
             "step": 4,
             "prose_hash": "adfb8b21ce"
           },
@@ -10454,7 +10454,7 @@
             "actor": "Mustafa Kemal & British Forces",
             "trigger": "Mustafa Kemal held the cliffs while heat, flies, dysentery, and winter storms trapped troops on narrow beaches.",
             "desc": "Fresh British landings at Suvla Bay stalled through hesitant leadership and disease, forcing a skilful January 1916 evacuation after over 250,000 Allied casualties.",
-            "connective": "While ships ruled the oceans, ordinary citizens faced total war on the home fronts.",
+            "connective": "With Gallipoli ended and sea lanes guarded, ordinary citizens faced total war on the home fronts.",
             "step": 5,
             "prose_hash": "65d8654d94"
           }
@@ -12033,25 +12033,25 @@
             "stage": 4,
             "question": "Which narrow strait did Allied planners aim to force during the 1915 Gallipoli campaign?",
             "answer": "Dardanelles strait",
-            "explanation": "Convoys launched widely starting May 1917."
+            "explanation": "Allied planners aimed to force warships through the narrow Dardanelles strait to capture Constantinople and open a sea supply route to Russia."
           },
           {
             "stage": 4,
             "question": "On what date did Allied and Anzac troops land at Anzac Cove?",
             "answer": "25 April 1915",
-            "explanation": "Twenty+ ships guarded closely by fast destroyers and planes."
+            "explanation": "On 25 April 1915, British, French, and ANZAC forces landed on Gallipoli’s steep beaches under heavy Ottoman fire from the cliffs above."
           },
           {
             "stage": 5,
             "question": "Which Ottoman commander rallied defence along the steep Gallipoli cliffs?",
             "answer": "Mustafa Kemal",
-            "explanation": "Armed destroyers and aircraft protected vital Atlantic lanes."
+            "explanation": "Ottoman commander Mustafa Kemal rallied defenders along the steep ridges above Anzac Cove, halting the Allied advance inland."
           },
           {
             "stage": 5,
             "question": "Where did fresh British landings stall in August 1915 amid heat, flies, and dysentery?",
             "answer": "Suvla Bay",
-            "explanation": "Sank without warning, killing 1,198 civilians."
+            "explanation": "Fresh British landings at Suvla Bay in August 1915 stalled rapidly in blistering heat, swarms of flies, and severe dysentery."
           }
         ]
       },
