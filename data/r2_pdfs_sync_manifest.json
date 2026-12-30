@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-30T02:54:28.937Z",
+  "updatedAt": "2026-12-30T03:01:34.069Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -6570,39 +6570,39 @@
       "uploadedAt": "2026-12-09T23:55:21.503Z"
     },
     "pdfs/maos_china_pupil_workbook_KT2.pdf": {
-      "sha256": "7e66dc3461c4a6efbad8a19e7d659fca2d6e5298dfc669cefa20327fd93283f6",
-      "md5": "c485224241b0a83e41fa314b4d9ee331",
+      "sha256": "0f8e806fe42bc5440b0d24a2770e9d52fb84e776a808cc4f338caf524d68b2ff",
+      "md5": "18a47724dfaba079aa16ccf22fcac511",
       "bytes": 3169200,
-      "mtimeMs": 1798511115487,
-      "uploadedAt": "2026-12-29T02:28:04.654Z"
+      "mtimeMs": 1798599588056,
+      "uploadedAt": "2026-12-30T03:01:32.355Z"
     },
     "pdfs/maos_china_pupil_workbook_KT1.pdf": {
-      "sha256": "439637c890fcd9100082bef03141cc408c5ce896682e0e9bdb9c396fd59502dc",
-      "md5": "abdfcf3af7d890e83d55acaeec598bf4",
+      "sha256": "08b48d7844646106d39208a69e6c26919671b2525a5e9c0463d2d7fafc3ebaaf",
+      "md5": "72a52a75940581ee3740645806ae1656",
       "bytes": 3218211,
-      "mtimeMs": 1798511109631,
-      "uploadedAt": "2026-12-29T02:28:04.882Z"
+      "mtimeMs": 1798599581840,
+      "uploadedAt": "2026-12-30T03:01:32.237Z"
     },
     "pdfs/maos_china_pupil_workbook_KT3.pdf": {
-      "sha256": "5d81af23ccf85aba19a00a704475e77261622a448dedb5aaeed0511ea754a11b",
-      "md5": "ca621ee1375da7fdc1936c46e962ba41",
-      "bytes": 3077121,
-      "mtimeMs": 1798511120787,
-      "uploadedAt": "2026-12-29T02:28:04.834Z"
+      "sha256": "259ddbfb5884a610d7c5ab10da52d1254595688b39ba439ba265f92da8676c81",
+      "md5": "3cfc8d503abbc4db09fa642b96b3464d",
+      "bytes": 3077097,
+      "mtimeMs": 1798599593671,
+      "uploadedAt": "2026-12-30T03:01:32.341Z"
     },
     "pdfs/maos_china_pupil_workbook_KT4.pdf": {
-      "sha256": "c2f5d5b5c9f1ab1b1b78c13f282af5f2f8311349fb700435cca65363a15bae84",
-      "md5": "a3a9b7e8ee9c3ee07e23549039e3f539",
+      "sha256": "70acecf6bdd1467168d2a23ce351132568d2bf60df405ac97d7a8efd36ed6ceb",
+      "md5": "60b3c195f273c939de681704977ed5dc",
       "bytes": 3112191,
-      "mtimeMs": 1798511125786,
-      "uploadedAt": "2026-12-29T02:28:04.769Z"
+      "mtimeMs": 1798599599488,
+      "uploadedAt": "2026-12-30T03:01:32.267Z"
     },
     "pdfs/maos_china_pupil_workbook_MASTER.pdf": {
-      "sha256": "07593aa645e5c29fbbc37c7097b5866bd9d50a6152964662f60b40d437f9aecc",
-      "md5": "ad18f2b4c3914e5b4479c5ec38ccdff0",
-      "bytes": 10947410,
-      "mtimeMs": 1798511135726,
-      "uploadedAt": "2026-12-29T02:28:05.458Z"
+      "sha256": "7a6480335e773b22face7982e090946fe6d233a717a32e3d16a3af9589121e0c",
+      "md5": "214b0a7ab36f263e7494ccd48b1eadc9",
+      "bytes": 10947370,
+      "mtimeMs": 1798599610758,
+      "uploadedAt": "2026-12-30T03:01:33.611Z"
     },
     "pdfs/maos_china_retrieval_companion.pdf": {
       "sha256": "fe79b2b384560198cb548ee9ef803016f3d846f8172f1ad53e5991065e39d5e9",
@@ -6626,11 +6626,11 @@
       "uploadedAt": "2026-12-12T13:56:27.086Z"
     },
     "pdfs/maos_china_pupil_workbook.pdf": {
-      "sha256": "07593aa645e5c29fbbc37c7097b5866bd9d50a6152964662f60b40d437f9aecc",
-      "md5": "ad18f2b4c3914e5b4479c5ec38ccdff0",
-      "bytes": 10947410,
-      "mtimeMs": 1798511135733,
-      "uploadedAt": "2026-12-29T02:28:05.838Z"
+      "sha256": "7a6480335e773b22face7982e090946fe6d233a717a32e3d16a3af9589121e0c",
+      "md5": "214b0a7ab36f263e7494ccd48b1eadc9",
+      "bytes": 10947370,
+      "mtimeMs": 1798599610764,
+      "uploadedAt": "2026-12-30T03:01:33.208Z"
     },
     "pdfs/maos_china_textbook_28p_MASTER.pdf": {
       "sha256": "a7cad7843c1a4d63ed3104ca17cfc8ac54b2161d1e9cfce302af158a602b2859",
@@ -6668,18 +6668,18 @@
       "uploadedAt": "2026-12-26T22:48:06.483Z"
     },
     "pdfs/maos_china_workbook_markscheme_KT1.pdf": {
-      "sha256": "2d8d472d5c917b11366861d998e8878b6cf8a11f98fccdc9447370844b3b1b18",
-      "md5": "784a96a08819912aedc55784521a586d",
+      "sha256": "7385a47257a3bdd1c68c9dc655b13237576d6c2c50b9a4edff0148203c6b9f32",
+      "md5": "c0e6b394e74978f7cd31dd887055529b",
       "bytes": 362627,
-      "mtimeMs": 1798511139762,
-      "uploadedAt": "2026-12-29T02:28:04.780Z"
+      "mtimeMs": 1798599615341,
+      "uploadedAt": "2026-12-30T03:01:31.983Z"
     },
     "pdfs/maos_china_workbook_markscheme_KT3.pdf": {
-      "sha256": "9a6d0d58711e03574a6b6ad9b877312dce51cbc2945485717364fa89f1382641",
-      "md5": "ac28b56f8665dcd9e0177e441f5d5c01",
-      "bytes": 372135,
-      "mtimeMs": 1798511142190,
-      "uploadedAt": "2026-12-29T02:28:04.912Z"
+      "sha256": "f2416c6c7068632778aad3ab4d5f987b07057c7a7960bc385795f4624ede6252",
+      "md5": "f6d88f529b67cdd1ae24541d79771053",
+      "bytes": 372559,
+      "mtimeMs": 1798599617593,
+      "uploadedAt": "2026-12-30T03:01:32.168Z"
     },
     "pdfs/maos_china_textbook_KT4.pdf": {
       "sha256": "f577704b445a5dc33777f7358830db873548f5d96c62a37bd21fd344ddb49f76",
@@ -6689,25 +6689,25 @@
       "uploadedAt": "2026-12-26T22:48:06.500Z"
     },
     "pdfs/maos_china_workbook_markscheme_KT4.pdf": {
-      "sha256": "f6d7a6dcacd944517625ae0b6378b183273b05c1127d16a86c2297a9fd500842",
-      "md5": "e8d3077f134cac80de94b6b18b61bd0d",
-      "bytes": 363636,
-      "mtimeMs": 1798511143407,
-      "uploadedAt": "2026-12-29T02:28:05.002Z"
+      "sha256": "4b1f92357329e9c120d6da3eb5cb4bd8bf9fc6399c2e40a5ebebd97bb34242df",
+      "md5": "7d53ecb23450ecee691483d80f7cdcab",
+      "bytes": 363642,
+      "mtimeMs": 1798599618820,
+      "uploadedAt": "2026-12-30T03:01:32.213Z"
     },
     "pdfs/maos_china_workbook_markscheme_KT2.pdf": {
-      "sha256": "866b5d0a482a86153230416fdab81c6a42ced92757bd6a7707078769c47fa228",
-      "md5": "52b7d09f49d2c74bd2870566a3bd31aa",
+      "sha256": "625b507e61e9e7db8094259efcba6768c9ed5e55903c6b9c2b04c58dc763a617",
+      "md5": "b1bef26cd3f7b0762d154004c38b98ff",
       "bytes": 360182,
-      "mtimeMs": 1798511140976,
-      "uploadedAt": "2026-12-29T02:28:04.827Z"
+      "mtimeMs": 1798599616349,
+      "uploadedAt": "2026-12-30T03:01:31.975Z"
     },
     "pdfs/maos_china_workbook_markscheme_MASTER.pdf": {
-      "sha256": "0dc64dab64c041bd7b0f91916e7437627aa0ff8b95e34fef319ecd7e7844aa80",
-      "md5": "9c19aaa7e0c65c14a524cc4cad55dde0",
-      "bytes": 944417,
-      "mtimeMs": 1798511144202,
-      "uploadedAt": "2026-12-29T02:28:05.058Z"
+      "sha256": "db52875f9cbad59180614af61208000917874df84009894cb323590ff91f95b8",
+      "md5": "8ceae1c54f92192523a87a1ee19646be",
+      "bytes": 944512,
+      "mtimeMs": 1798599619603,
+      "uploadedAt": "2026-12-30T03:01:32.404Z"
     },
     "pdfs/maos_china/maos_china_kt2_mastery_pack.pdf": {
       "sha256": "3ec0559a7057fd5fe2e7dbb9d743596f8b9a1fe05531f137a4439a10b060a4ee",
@@ -10168,32 +10168,32 @@
       "uploadedAt": "2026-12-09T23:55:49.646Z"
     },
     "pdfs/russia_soviet_union_pupil_workbook_KT1.pdf": {
-      "sha256": "f0ca3a946f43f40e6ea3daebabc20ea8cec5a015b2fd48547c0fdd5bbba5a32a",
-      "md5": "d0a533c6dee8589c83447718af42b391",
+      "sha256": "1af5532e727b805d01f8f049b4e10599225fd50cfb5e34cdb1509bf9183568c2",
+      "md5": "fc18a07cdbd868de09da05922ddbb65f",
       "bytes": 3328431,
-      "mtimeMs": 1798507800835,
-      "uploadedAt": "2026-12-29T01:32:53.229Z"
+      "mtimeMs": 1798599570578,
+      "uploadedAt": "2026-12-30T03:01:32.834Z"
     },
     "pdfs/russia_soviet_union_pupil_workbook_KT2.pdf": {
-      "sha256": "d05e87b3fef80490b266c0c5a7eb240d0f2f98746f5e51787bc2244ca83ca47b",
-      "md5": "842f56b22d81d64f9d3cd13adb175250",
-      "bytes": 3126244,
-      "mtimeMs": 1798507807658,
-      "uploadedAt": "2026-12-29T01:32:53.207Z"
+      "sha256": "7c9242c84de96965725e9698a295b23a8f627e75d9095af91566fd8fd4c1d501",
+      "md5": "bca3c5c4fcec972c456caff8756d12d9",
+      "bytes": 3125967,
+      "mtimeMs": 1798599578801,
+      "uploadedAt": "2026-12-30T03:01:32.857Z"
     },
     "pdfs/russia_soviet_union_pupil_workbook_KT3.pdf": {
-      "sha256": "92f7cc5c25a39255f47cebdc64120a380271c3c3157c9fd1af29e8ca93e1199f",
-      "md5": "aa3e825d5f8b933eea8ee8af19628528",
+      "sha256": "662696749f8ac40849f51ddcbc7edd9ecee84a402244ae37e3ce5f6f0ae0979f",
+      "md5": "4d02d02ab9ebb2029e4318fc13378459",
       "bytes": 3238373,
-      "mtimeMs": 1798507814575,
-      "uploadedAt": "2026-12-29T01:32:53.258Z"
+      "mtimeMs": 1798599584619,
+      "uploadedAt": "2026-12-30T03:01:32.889Z"
     },
     "pdfs/russia_soviet_union_pupil_workbook_KT4.pdf": {
-      "sha256": "e965ef8831d0c45db3898e42963c17b47623e9e0241bc8de696a1ad5cfd8c4a6",
-      "md5": "13a50b7585ac38c45da317d948c8ac65",
+      "sha256": "4552b308375d928952198d3ec6c8e7362c0f85a91bde3190d89148f4abc59d40",
+      "md5": "9eaa3007caa16e0381e65d971cf74c6b",
       "bytes": 3012725,
-      "mtimeMs": 1798507820845,
-      "uploadedAt": "2026-12-29T01:32:53.166Z"
+      "mtimeMs": 1798599590406,
+      "uploadedAt": "2026-12-30T03:01:32.895Z"
     },
     "pdfs/russia_soviet_union_pupil_workbook_MASTER.pdf": {
       "sha256": "e6a0bce72beac2aaee560437977d76dbc4a3a2f3a79d6611e3194ae5d029b282",
@@ -10210,11 +10210,11 @@
       "uploadedAt": "2026-12-12T13:56:28.599Z"
     },
     "pdfs/russia_soviet_union_pupil_workbook.pdf": {
-      "sha256": "e0f51e280fbe8c038d233a750d040b45b7ce1280868b3837150e89474d69c460",
-      "md5": "0d5bff693b0a5861231682d1674febe4",
-      "bytes": 11124321,
-      "mtimeMs": 1798507830565,
-      "uploadedAt": "2026-12-29T01:32:53.956Z"
+      "sha256": "8f69ed825fedbe8f799f075f16f7bbcb03bd6676ad9f1146654e25535dd7159e",
+      "md5": "f5d3ace2d8b8d5792c8da3dba5dec027",
+      "bytes": 11124008,
+      "mtimeMs": 1798599601108,
+      "uploadedAt": "2026-12-30T03:01:34.006Z"
     },
     "pdfs/russia_soviet_union_retrieval_companion.pdf": {
       "sha256": "2d758096738298a9d2eb52fb5a52740303adbe9b6fb2d3fab3b762db023c5d6f",
@@ -10301,39 +10301,39 @@
       "uploadedAt": "2026-12-26T22:48:08.109Z"
     },
     "pdfs/russia_soviet_union_workbook_markscheme_KT1.pdf": {
-      "sha256": "45ec2fa0abf8fa6fd1420cd1439d5e691671a035119ff9e7c9d1b36b8a6c62e2",
-      "md5": "8795ac6c0159f73d64c75b90d42ed17a",
-      "bytes": 348643,
-      "mtimeMs": 1798507834102,
-      "uploadedAt": "2026-12-29T01:32:53.154Z"
+      "sha256": "11e8c1bcd907ae290e16669853c63580593031391e428678101c8f436700774b",
+      "md5": "05dafbf81a62e7e358c2c57398ad38e4",
+      "bytes": 348594,
+      "mtimeMs": 1798599606300,
+      "uploadedAt": "2026-12-30T03:01:33.055Z"
     },
     "pdfs/russia_soviet_union_workbook_markscheme_KT3.pdf": {
-      "sha256": "58bb626ecd71c9af14ac6fc0c9345dab6341bc0471bb95724274903066602417",
-      "md5": "e416f7d2a2c04a6247a66c3d1a1173f5",
+      "sha256": "04829bd34e0bee8a9911abc931e599ad6645db53bbd78fea5f57d8c37cbf488e",
+      "md5": "e25c976898bdeda1505203a134bdab6a",
       "bytes": 360010,
-      "mtimeMs": 1798507837010,
-      "uploadedAt": "2026-12-29T01:32:53.299Z"
+      "mtimeMs": 1798599609259,
+      "uploadedAt": "2026-12-30T03:01:33.090Z"
     },
     "pdfs/russia_soviet_union_workbook_markscheme_KT4.pdf": {
-      "sha256": "74ab03146464f0c0fc7bb03df848ecd5643e8ca0cd11b591aef98f6daa57a6b0",
-      "md5": "762881714f9c1ddd4f1d5d211d8ea460",
+      "sha256": "dd3325b5b818ec108ddeded8cb2cf1a216867301330708fe723153557a2a08b6",
+      "md5": "136ff18d23a6249817e64119410f0b4c",
       "bytes": 353515,
-      "mtimeMs": 1798507838279,
-      "uploadedAt": "2026-12-29T01:32:53.455Z"
+      "mtimeMs": 1798599610586,
+      "uploadedAt": "2026-12-30T03:01:33.038Z"
     },
     "pdfs/russia_soviet_union_workbook_markscheme_KT2.pdf": {
-      "sha256": "d4f1436c319c325a6837e647c1deffe04c7191b69ba93f19f7298af23bdc21e9",
-      "md5": "daf87831efc94990bf3ad6a3a301bf58",
-      "bytes": 354488,
-      "mtimeMs": 1798507835574,
-      "uploadedAt": "2026-12-29T01:32:53.303Z"
+      "sha256": "9cffdb8f12fff9e42996de6a8f5dd6aca335ecfd1ef36fe3ff7edf1d1c765084",
+      "md5": "eb3457ebf8e4568aa9acf2748b381e85",
+      "bytes": 354527,
+      "mtimeMs": 1798599607792,
+      "uploadedAt": "2026-12-30T03:01:33.014Z"
     },
     "pdfs/russia_soviet_union_workbook_markscheme_MASTER.pdf": {
-      "sha256": "ba98c7fff06236ca555ae1d43b355083f957ae5d4dc8a17ff32eebabc4066001",
-      "md5": "f309a48cfc208e36c65f165e66096301",
-      "bytes": 920396,
-      "mtimeMs": 1798507839133,
-      "uploadedAt": "2026-12-29T01:32:53.516Z"
+      "sha256": "37b3de5f20be17cae11c4c5c5a025ed38e7b6896a2e769031ca954f9894a9a91",
+      "md5": "98a802f33fcad5cc608c021c00a11e0b",
+      "bytes": 920381,
+      "mtimeMs": 1798599611548,
+      "uploadedAt": "2026-12-30T03:01:33.192Z"
     },
     "pdfs/russia_soviet_union/russia_soviet_union_kt1_mastery_pack.pdf": {
       "sha256": "27d5da7b10da100dbaf8807f1e39fb272a9c26dbda85813806f97f3c38fec44d",
@@ -18869,11 +18869,11 @@
       "uploadedAt": "2026-12-29T17:14:22.845Z"
     },
     "pdfs/russia_soviet_union_pupil_workbook_master.pdf": {
-      "sha256": "e0f51e280fbe8c038d233a750d040b45b7ce1280868b3837150e89474d69c460",
-      "md5": "0d5bff693b0a5861231682d1674febe4",
-      "bytes": 11124321,
-      "mtimeMs": 1798507830560,
-      "uploadedAt": "2026-12-29T01:32:54.031Z"
+      "sha256": "8f69ed825fedbe8f799f075f16f7bbcb03bd6676ad9f1146654e25535dd7159e",
+      "md5": "f5d3ace2d8b8d5792c8da3dba5dec027",
+      "bytes": 11124008,
+      "mtimeMs": 1798599601102,
+      "uploadedAt": "2026-12-30T03:01:34.068Z"
     },
     "pdfs/eee_assessment_pack_markscheme.pdf": {
       "sha256": "74a713003b638cc10d5ef153587d9e3ae146dcfd5ea42bc39064485616381983",

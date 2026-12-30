@@ -96,8 +96,8 @@
           }
         ],
         "watch_out": "Conscripting 15 million peasants and requisitioning horses hurt villages from 1915 to 1917. Treble inflation led peasants to hoard grain rather than sell for paper roubles.",
-        "prose_hash": "6e07682e49",
-        "prose_fp": "0bd0710b",
+        "prose_hash": "4576986e84",
+        "prose_fp": "5b43258c",
         "question_hash": "8f254e17a0"
       },
       {
@@ -194,8 +194,8 @@
           }
         ],
         "watch_out": "Nicholas II did not strengthen morale by moving to Mogilev—personal command tied every military defeat directly to the Tsar while leaving Petrograd leaderless.",
-        "prose_hash": "f98f4f5c84",
-        "prose_fp": "09c8782f",
+        "prose_hash": "9268a486cc",
+        "prose_fp": "5ede9ddf",
         "question_hash": "115cd218b1"
       },
       {
@@ -541,8 +541,8 @@
           }
         ],
         "watch_out": "Formed by unelected upper- and middle-class Duma politicians under Prince Lvov and Justice Minister Kerensky. The Provisional Government granted wide democratic freedoms yet lacked public legitimacy until an elected Constituent Assembly could meet.",
-        "prose_hash": "9a68a2b1cb",
-        "prose_fp": "d8aa74e7",
+        "prose_hash": "4aae2771a0",
+        "prose_fp": "36838101",
         "question_hash": "b0b0432bdd"
       },
       {
@@ -2219,8 +2219,8 @@
           }
         ],
         "watch_out": "Stalin did not stick consistently to one ideology—he defended the NEP against Trotsky first, then adopted forced grain and fast industry in 1928 to crush Bukharin.",
-        "prose_hash": "a57ffc4dff",
-        "prose_fp": "ec2cedc4",
+        "prose_hash": "7cb8de68df",
+        "prose_fp": "e4a1900c",
         "question_hash": "a00e97032f"
       }
     ],
@@ -2374,7 +2374,7 @@
       },
       {
         "stage": 4,
-        "prose_hash": "8c95f96b0d",
+        "prose_hash": "33196c332b",
         "question_hash": "33a72dc7e0",
         "passage": [
           {
@@ -2415,7 +2415,7 @@
           }
         ],
         "watch_out": "Name both the senior commanders killed and the impact of untrained captains before 1941.",
-        "prose_fp": "2ff37bdc"
+        "prose_fp": "0e446382"
       },
       {
         "stage": 5,
@@ -2709,8 +2709,8 @@
           }
         ],
         "watch_out": "The Cult of Stalin was not purely forced obedience—censorship and giant rallies mixed with sincere pride among young workers who gained promotion and education.",
-        "prose_hash": "f9cc1be8d4",
-        "prose_fp": "fb8ac14f",
+        "prose_hash": "12bde74578",
+        "prose_fp": "310b709a",
         "question_hash": "8460b53865"
       }
     ],
@@ -2907,8 +2907,8 @@
           }
         ],
         "watch_out": "Self-censorship and Article 58 punishments scared citizens into keeping silent behind communal kitchen walls. 1930s student diaries reveal mixed mindsets—combining pride in dams and mourning Kirov with anger over shortages and arrests.",
-        "prose_hash": "1648bc51de",
-        "prose_fp": "dd86d199",
+        "prose_hash": "53b2ee966e",
+        "prose_fp": "3994dca7",
         "question_hash": "4fc0f2acb2"
       },
       {
@@ -3541,9 +3541,9 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "To curb workers quitting harsh plants, Moscow imposed 1932 internal passports and 1938 labour work-books restricting jobs. June 1940 decrees restored seven-day shifts and jailed workers arriving over twenty minutes late.",
-        "prose_hash": "a9e6d8f2c0",
-        "prose_fp": "c4babad1",
+        "watch_out": "To curb workers quitting harsh plants, Moscow imposed 1932 internal passports and 1938 labour work-books restricting jobs. June 1940 decrees enforced six-day shifts and imposed forced-labour cuts on workers arriving over twenty minutes late.",
+        "prose_hash": "c3c7837b76",
+        "prose_fp": "b4a4c921",
         "question_hash": "12890fa3d5"
       },
       {
@@ -3597,7 +3597,7 @@
       },
       {
         "stage": 4,
-        "prose_hash": "f915596f19",
+        "prose_hash": "77c0ef91ff",
         "question_hash": "50f966b389",
         "passage": [
           {
@@ -3638,7 +3638,7 @@
           }
         ],
         "watch_out": "Contrast the nomenklatura’s closed stores and dachas against powerless collective farmers.",
-        "prose_fp": "95f0325b"
+        "prose_fp": "0b0d527d"
       },
       {
         "stage": 5,
@@ -3736,8 +3736,8 @@
           }
         ],
         "watch_out": "Worried by falling birth rates, teenage street gangs and broken homes needed to raise future workers and soldiers. Stalin abolished Zhenotdel in 1930 and passed the 1936 Family Code banning abortion and taxing divorce.",
-        "prose_hash": "101dbfa26b",
-        "prose_fp": "c99dfde2",
+        "prose_hash": "6dd5ab09d6",
+        "prose_fp": "32e0035f",
         "question_hash": "6951fed9a2"
       },
       {
@@ -3791,7 +3791,7 @@
       },
       {
         "stage": 3,
-        "prose_hash": "f2c5df2ccf",
+        "prose_hash": "9c978c07a3",
         "question_hash": "fe23bf43cc",
         "passage": [
           {
@@ -3832,7 +3832,7 @@
           }
         ],
         "watch_out": "Balance mass female employment in factories and medicine against total exclusion from the Politburo.",
-        "prose_fp": "06590d3f"
+        "prose_fp": "debea66b"
       },
       {
         "stage": 4,

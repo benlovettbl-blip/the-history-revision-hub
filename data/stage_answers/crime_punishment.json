@@ -412,8 +412,8 @@
       },
       {
         "stage": 5,
-        "prose_hash": "26872ba8be",
-        "prose_fp": "8e489353",
+        "prose_hash": "298802e91a",
+        "prose_fp": "905b68bf",
         "question_hash": "41323451f6",
         "passage": [
           {
@@ -436,7 +436,7 @@
           },
           {
             "hint": "Greenwood outlaw bands",
-            "bullet": "Dispossessed rebels hiding in forests survived by robbing travellers → turned outlawry into popular folklaw legends"
+            "bullet": "Dispossessed rebels hiding in forests survived by robbing travellers → turned outlawry into popular outlaw legends"
           }
         ],
         "stems": [
@@ -3183,8 +3183,8 @@
     "lesson_4_3": [
       {
         "stage": 1,
-        "prose_hash": "ccb95858d6",
-        "prose_fp": "a1f94c3d",
+        "prose_hash": "d65cfa0c69",
+        "prose_fp": "6aa16d8e",
         "question_hash": "47f31db5b0",
         "passage": [
           {
@@ -3410,8 +3410,8 @@
     "lesson_4_4": [
       {
         "stage": 1,
-        "prose_hash": "91768946c0",
-        "prose_fp": "fad8d8c7",
+        "prose_hash": "2c418f4833",
+        "prose_fp": "fa5bc6ce",
         "question_hash": "9a945011a1",
         "passage": [
           {

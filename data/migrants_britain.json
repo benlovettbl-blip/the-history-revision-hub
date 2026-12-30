@@ -611,7 +611,7 @@
             "<span class=\"para-ref\">[3.2]</span> Because England stood inside Catholic <strong>Christendom</strong>, William won Pope Alexander II’s consecrated banner by promising Church reform. That papal blessing helped recruit 7,000 <strong>Normans</strong>, Bretons, and Flemings with promises of rich English estates. On 14 October 1066, William’s mounted knights defeated and killed King Harold at <strong>Hastings</strong>. Victory at Hastings opened England to a sweeping military and aristocratic takeover."
           ],
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Fifty years later, a very different wave of migrants crossed the English Channel from northern France. Childless King Edward the Confessor died in January 1066, and the central <strong>role of the monarchy</strong> sparked a crisis. Duke William of Normandy claimed Edward had promised him the English crown. He also argued that Earl Harold Godwinson had broken a sacred oath sworn in Normandy.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Because England stood inside Catholic <strong>Christendom</strong>, William won Pope Alexander II’s consecrated banner by promising Church reform. That papal blessing helped recruit 7,000 <strong>Normans</strong>, Bretons, and Flemings with promises of rich English estates. On 14 October 1066, William’s mounted knights defeated and killed King Harold at <strong>Hastings</strong>. Victory at Hastings opened England to a sweeping military and aristocratic takeover.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Forty years later, a very different wave of migrants crossed the English Channel from northern France. Childless King Edward the Confessor died in January 1066, and the central <strong>role of the monarchy</strong> sparked a crisis. Duke William of Normandy claimed Edward had promised him the English crown. He also argued that Earl Harold Godwinson had broken a sacred oath sworn in Normandy.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Because England stood inside Catholic <strong>Christendom</strong>, William won Pope Alexander II’s consecrated banner by promising Church reform. That papal blessing helped recruit 7,000 <strong>Normans</strong>, Bretons, and Flemings with promises of rich English estates. On 14 October 1066, William’s mounted knights defeated and killed King Harold at <strong>Hastings</strong>. Victory at Hastings opened England to a sweeping military and aristocratic takeover.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Fifty years later, a very different wave of migrants crossed the English Channel from northern France. Childless King Edward the Confessor died in January 1066, and the central <strong>role of the monarchy</strong> sparked a crisis. Duke William of Normandy claimed Edward had promised him the English crown. He also argued that Earl Harold Godwinson had broken a sacred oath sworn in Normandy.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Because England stood inside Catholic <strong>Christendom</strong>, William won Pope Alexander II’s consecrated banner by promising Church reform. That papal blessing helped recruit 7,000 <strong>Normans</strong>, Bretons, and Flemings with promises of rich English estates. On 14 October 1066, William’s mounted knights defeated and killed King Harold at <strong>Hastings</strong>. Victory at Hastings opened England to a sweeping military and aristocratic takeover.</p>",
           "level_4": "When Edward the Confessor died childless in January 1066, Duke William of Normandy claimed the English crown with papal support, defeated Harold II at Hastings, and brought thousands of northern French nobles and knights to rule England.",
           "isReversed": false,
           "image": "/images/migrants_britain/l01_b3_bayeux_norman_knights_hastings.jpg",
@@ -737,7 +737,7 @@
           "trigger": "5 January 1066 Succession Crisis, bringing 7,000 French invaders to Hastings.",
           "desc": "Normans • role of the monarchy • Hastings 1066 • papal banner",
           "connective": "Replaced Anglo-Saxon kingship at the top with a French-speaking military elite backed by Rome.",
-          "prose_hash": "015541a6a9"
+          "prose_hash": "2b537d5563"
         },
         {
           "stage": 4,
@@ -813,7 +813,7 @@
             "desc": "Normans • role of the monarchy • Hastings 1066 • papal banner",
             "connective": "Replaced Anglo-Saxon kingship at the top with a French-speaking military elite backed by Rome.",
             "question": "How did the 1066 succession crisis bring Normans to conquer England?",
-            "prose_hash": "015541a6a9"
+            "prose_hash": "2b537d5563"
           },
           {
             "step": 4,

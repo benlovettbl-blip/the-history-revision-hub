@@ -47,8 +47,8 @@
           }
         ],
         "watch_out": "At the start of the Civil War, the Guomindang outnumbered the CCP three-to-one with US weapons and cities, whereas Mao held one million rural fighters.",
-        "prose_hash": "94de638532",
-        "prose_fp": "bbf8fb24",
+        "prose_hash": "1246d18b75",
+        "prose_fp": "8eff16d9",
         "question_hash": "af5172b811"
       },
       {
@@ -1870,8 +1870,8 @@
           }
         ],
         "watch_out": "Features of rural economic reform closed canteens, shrank communes, restored 30-family production teams, and allowed private plots and village markets.",
-        "prose_hash": "f27368d950",
-        "prose_fp": "5e16a28b",
+        "prose_hash": "0eddfa2409",
+        "prose_fp": "4924a2c8",
         "question_hash": "85178c91f1"
       },
       {
@@ -1919,8 +1919,8 @@
           }
         ],
         "watch_out": "Industrial reform shut 25,000 weak workshops, sent 20m workers back to farms, restored engineers and wage bonuses, and built Daqing oil self-sufficiency.",
-        "prose_hash": "96bea8038c",
-        "prose_fp": "5eb4c6d9",
+        "prose_hash": "4570bf6fa7",
+        "prose_fp": "46de54e3",
         "question_hash": "b4056c2666"
       },
       {
@@ -2405,8 +2405,8 @@
           }
         ],
         "watch_out": "The use of terror featured house raids, struggle sessions, heavy placards, and belt beatings—driving Beijing novelist Lao She and thousands to their deaths.",
-        "prose_hash": "5df25ce9a8",
-        "prose_fp": "f50f98f5",
+        "prose_hash": "a385cea9af",
+        "prose_fp": "689fe0d7",
         "question_hash": "dbb3805101"
       },
       {
@@ -2708,25 +2708,25 @@
         "passage": [
           {
             "hint": "Halted railways",
-            "bullet": "By mid-1968, key causes of the end of the Red Guards forced Mao’s hand."
+            "bullet": "By mid-1968, factional street battles had halted railways and coal mines, forcing Mao to act."
           },
           {
             "hint": "Soviet border fears",
-            "bullet": "Factional street battles had halted railways and coal mines, while Soviet border skirmishes loomed dangerously in the north."
+            "bullet": "Urgency deepened after the deadly 1969 Ussuri River border clash with Soviet troops."
           },
           {
             "hint": "rivals smashed",
-            "bullet": "Realising teenagers had smashed Party rivals, Mao ordered restoration of order by the People’s Liberation Army."
+            "bullet": "Fearing both anarchy and invasion, Mao ordered restoration of order by the People’s Liberation Army."
           },
           {
             "hint": "PLA disarmed universities",
-            "bullet": "Soldiers occupied universities and disarmed rival gangs; at Tsinghua University, PLA-backed teams crushed student resistance directly."
+            "bullet": "Armed soldiers occupied university campuses and disarmed rival youth gangs; PLA officers chaired provincial Revolutionary Committees to restore discipline."
           }
         ],
         "context": [
           {
             "hint": "Period Context",
-            "bullet": "Halted railways, Soviet border fears, rivals smashed & PLA disarmed universities"
+            "bullet": "Factional street battles, 1969 Ussuri River border clash & PLA campus occupation"
           },
           {
             "hint": "Causal Bridge",
@@ -2747,10 +2747,10 @@
             "stem": "As a result, pressure pushed China directly toward __________."
           }
         ],
-        "watch_out": "Causes of ending the Red Guards included stalled railways, Soviet border fears, and smashed rivals, prompting restoration of order by the PLA across universities and factories.",
-        "prose_hash": "85d8a1706e",
-        "prose_fp": "6f7e8677",
-        "question_hash": "3f845a20f5"
+        "watch_out": "Halted railways, fear of anarchy, and the 1969 Ussuri River Soviet border clash drove Mao to restore order with the People’s Liberation Army across universities and factories.",
+        "prose_hash": "8742d49e5d",
+        "prose_fp": "c504e98c",
+        "question_hash": "cce2af1208"
       },
       {
         "stage": 2,
@@ -2995,8 +2995,8 @@
           }
         ],
         "watch_out": "CCP propaganda used posters, radio loudspeakers, and newspapers like the People’s Daily to broadcast uniform slogans across cities and illiterate villages alike.",
-        "prose_hash": "10c2c293af",
-        "prose_fp": "44ceaec6",
+        "prose_hash": "44edd0ebe7",
+        "prose_fp": "a74bf4d7",
         "question_hash": "14266437c1"
       },
       {
@@ -3438,8 +3438,8 @@
           }
         ],
         "watch_out": "Although legal equality and female employment grew greatly, lower rural work-points, scarce Party power, and unpaid housework preserved gender gaps.",
-        "prose_hash": "128dc48185",
-        "prose_fp": "d1ecdf6a",
+        "prose_hash": "6b081d9180",
+        "prose_fp": "b37f98b5",
         "question_hash": "a3e06bbb4f"
       }
     ],
@@ -3489,8 +3489,8 @@
           }
         ],
         "watch_out": "With 80% peasant illiteracy blocking economic plans and propaganda, key causes of changes in education pushed the CCP to triple primary enrolments and run winter classes.",
-        "prose_hash": "b358e4fb03",
-        "prose_fp": "ba52df1d",
+        "prose_hash": "8f7f22d2fc",
+        "prose_fp": "c1516893",
         "question_hash": "d11c8b2398"
       },
       {
@@ -3593,7 +3593,7 @@
       },
       {
         "stage": 4,
-        "prose_hash": "44c26a9953",
+        "prose_hash": "e2d876e185",
         "question_hash": "3739afc06d",
         "passage": [
           {
@@ -3634,7 +3634,7 @@
           }
         ],
         "watch_out": "Include both the 1949 disease crisis and Mao’s 1965 attack on urban medical bias.",
-        "prose_fp": "9dcefcc3"
+        "prose_fp": "c6e5a888"
       },
       {
         "stage": 5,
@@ -3732,8 +3732,8 @@
           }
         ],
         "watch_out": "Attacks on traditional culture in towns and countryside targeted old operas, paintings, and clan halls seen as landlord-era distractions blocking socialist loyalty.",
-        "prose_hash": "b04f542bbe",
-        "prose_fp": "d23c93b2",
+        "prose_hash": "7973c450a6",
+        "prose_fp": "15e404fd",
         "question_hash": "f54266090f"
       },
       {
@@ -3830,8 +3830,8 @@
           }
         ],
         "watch_out": "Seeing Christianity as a tool of Western imperialism during the Korean War, Beijing expelled missionaries, forced state-controlled Patriotic churches, and shut chapels in 1966.",
-        "prose_hash": "3883e6ea1d",
-        "prose_fp": "a0aaa439",
+        "prose_hash": "5a8d4d2c0c",
+        "prose_fp": "a3a69440",
         "question_hash": "b39ac80fb6"
       },
       {
@@ -3928,8 +3928,8 @@
           }
         ],
         "watch_out": "Fear of frontier separatism drove attacks closing Islamic mosques and desecrating Qurans after 1966, though hidden worship and family memory survived until 1976.",
-        "prose_hash": "c1d5cbb928",
-        "prose_fp": "db7569cf",
+        "prose_hash": "d53d5a6c60",
+        "prose_fp": "3d652c56",
         "question_hash": "e10767af0a"
       }
     ]

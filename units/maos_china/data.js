@@ -15238,8 +15238,8 @@ window.unitData = {
           "date": "1967–1968",
           "dates": "1967–1968",
           "title": "End of Red Guards & PLA Order",
-          "question": "Why did Mao end the Red Guards and bring in the PLA by 1968?",
-          "questionHeading": "Why did Mao end the Red Guards and bring in the PLA by 1968?",
+          "question": "Why did Mao bring in the PLA to restore order in 1968?",
+          "questionHeading": "Why did Mao bring in the PLA to restore order in 1968?",
           "paraRef": "[1.1–1.2]",
           "actor": "Mao & the PLA",
           "trigger": "Halted railways, Soviet border fears, rivals smashed & PLA disarmed universities",
@@ -15248,7 +15248,7 @@ window.unitData = {
           "level_4": "Causes of ending the Red Guards included stalled railways, Soviet border fears, and smashed rivals, prompting restoration of order by the PLA across universities and factories.",
           "spec_focus": "Causes of end of the Red Guards & restoration of order by the PLA.",
           "prose_hash": "588bfcc5d2",
-          "heading": "Why did Mao end the Red Guards and bring in the PLA by 1968?"
+          "heading": "Why did Mao bring in the PLA to restore order in 1968?"
         },
         {
           "step": 2,
@@ -16683,7 +16683,7 @@ window.unitData = {
             "date": "1967–1968",
             "title": "End of Red Guards & PLA Order",
             "tag": "🐉 MAO & THE PLA",
-            "question": "Why did Mao end the Red Guards and bring in the PLA by 1968?",
+            "question": "Why did Mao bring in the PLA to restore order in 1968?",
             "trigger": "Halted railways, Soviet border fears, rivals smashed & PLA disarmed universities",
             "desc": "Halted railways, Soviet border fears, rivals smashed & PLA disarmed universities",
             "summary": "With railways halted, Soviet border tension rising, and CCP rivals already beaten, Mao ordered the PLA to disarm gangs and run Revolutionary Committees.",

@@ -2333,7 +2333,7 @@ window.unitData = {
             "<span class=\"para-ref\">[5.2]</span> Fugitives aged over fourteen who fled **the hue and cry** and ignored court summonses were proclaimed **outlaws**. Placed outside legal protection, outlaws could be killed on sight without penalty, while fleeing women were declared \"waived\". Dispossessed bands hid inside greenwood forests as **folklaw** robbers, inspiring later **Robin Hood** legends."
           ],
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Norman punishment intensified **deterrence** and **retribution** whenever royal authority was defied. During the Harrying of the North in 1069–70, William’s troops burned crops and villages across Yorkshire, causing devastating famine. Although William initially favoured corporal blinding and castration, **capital punishment** soon expanded for poaching, theft, and rebellion.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Fugitives aged over fourteen who fled **the hue and cry** and ignored court summonses were proclaimed **outlaws**. Placed outside legal protection, outlaws could be killed on sight without penalty, while fleeing women were declared \"waived\". Dispossessed bands hid inside greenwood forests as **outlaw** robbers, inspiring later **Robin Hood** legends.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Norman punishment intensified **deterrence** and **retribution** whenever royal authority was defied. During the Harrying of the North in 1069–70, William’s troops burned crops and villages across Yorkshire, causing devastating famine. Although William initially favoured corporal blinding and castration, **capital punishment** soon expanded for poaching, theft, and rebellion.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Fugitives aged over fourteen who fled **the hue and cry** and ignored court summonses were proclaimed **outlaws**. Placed outside legal protection, outlaws could be killed on sight without penalty, while fleeing women were declared \"waived\". Dispossessed bands hid inside greenwood forests as **folklaw** robbers, inspiring later **Robin Hood** legends.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Norman punishment intensified **deterrence** and **retribution** whenever royal authority was defied. During the Harrying of the North in 1069–70, William’s troops burned crops and villages across Yorkshire, causing devastating famine. Although William initially favoured corporal blinding and castration, **capital punishment** soon expanded for poaching, theft, and rebellion.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Fugitives aged over fourteen who fled **the hue and cry** and ignored court summonses were proclaimed **outlaws**. Placed outside legal protection, outlaws could be killed on sight without penalty, while fleeing women were declared \"waived\". Dispossessed bands hid inside greenwood forests as **outlaw** robbers, inspiring later **Robin Hood** legends.</p>",
           "isReversed": false,
           "image": "/images/crime_punishment/kt1_domesday_book_page.jpg",
           "image_alt": "Illuminated Latin parchment folio from the 1086 Domesday Book listing Devonshire holdings of Baldwin the Sheriff",
@@ -2469,7 +2469,7 @@ window.unitData = {
             }
           ],
           "model_sentence": "Through the <strong>Harrying of the North</strong>, <strong>blinding</strong> poachers, and declaring fugitives <strong>outlaws</strong>, Norman rulers used fierce deterrence to secure obedience.",
-          "prose_hash": "987f266090"
+          "prose_hash": "47fc62d29f"
         }
       ],
       "causal_domino_spine": {
@@ -2543,7 +2543,7 @@ window.unitData = {
             "connective": "Over the next two centuries, later medieval kings built permanent royal circuit courts and JPs...",
             "exam_link": "Q5/Q6 Evaluation: Weigh harsher Forest/rebellion punishments against continuity in stocks and hanging.",
             "question": "How did Norman punishments reinforce royal deterrence?",
-            "prose_hash": "987f266090"
+            "prose_hash": "47fc62d29f"
           }
         ]
       },
@@ -20469,7 +20469,7 @@ window.unitData = {
             "<span class=\"para-ref\">[1.2]</span> Roughly 12,000 **alternativists** accepted non-fighting roles such as stretcher-bearing in the Friends’ Ambulance Unit or Non-Combatant Corps. However, around 1,500 **absolutists** refused all military orders and endured solitary cells and granite-quarry hard labour at **Dartmoor** and Dyce, where seventy-three died. Campaigners handed objectors **white feathers** in the street, and Parliament stripped imprisoned men of the vote until 1926."
           ],
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Under the **March 1916 Military Service Act**, First World War conscription called unmarried men into the army before a second Act in May 1916 extended conscription to married men. Around **16,000** Quakers, pacifists, and socialists refused combat, yet biased **military tribunals** granted barely four hundred unconditional exemptions.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Roughly 12,000 **alternativists** accepted non-fighting roles such as stretcher-bearing in the Friends’ Ambulance Unit or Non-Combatant Corps. However, around 1,500 **absolutists** refused all military orders and endured hard labour at prisons like Dartmoor and Dyce; seventy-three died in custody or soon after release. Campaigners handed objectors **white feathers** in the street, and Parliament stripped imprisoned men of the vote until 1926.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Comparing the treatment of Conscientious Objectors in the First and Second World Wars shows how wartime crisis briefly criminalised pacifist belief. Under the **March 1916 Military Service Act**, First World War conscription called unmarried men into the army before a second Act in May 1916 extended conscription to married men. Around **16,000** religious Quakers, pacifists, and socialists refused combat, yet biased **military tribunals** granted barely four hundred unconditional exemptions.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Roughly 12,000 **alternativists** accepted non-fighting roles such as stretcher-bearing in the Friends’ Ambulance Unit or Non-Combatant Corps. However, around 1,500 **absolutists** refused all military orders and endured solitary cells and granite-quarry hard labour at Dartmoor and Dyce, where seventy-three died. Campaigners handed objectors **white feathers** in the street, and Parliament stripped imprisoned men of the vote until 1926.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Under the **March 1916 Military Service Act**, First World War conscription called unmarried men into the army before a second Act in May 1916 extended conscription to married men. Around **16,000** Quakers, pacifists, and socialists refused combat, yet biased **military tribunals** granted barely four hundred unconditional exemptions.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Roughly 12,000 **alternativists** accepted non-fighting roles such as stretcher-bearing in the Friends’ Ambulance Unit or Non-Combatant Corps. However, around 1,500 **absolutists** refused all military orders and endured hard labour at prisons like Dartmoor and Dyce; seventy-three died in custody or soon after release. Campaigners handed objectors **white feathers** in the street, and Parliament stripped imprisoned men of the vote until 1926.</p>",
           "isReversed": false,
           "image": "/images/crime_punishment/kt4_ww1_conscientious_objectors_dyce_dartmoor.jpg",
           "image_alt": "Sepia group photograph of dozens of First World War Conscientious Objectors seated on broken quarry granite at Dyce Camp in October 1916",
@@ -20651,7 +20651,7 @@ window.unitData = {
             }
           ],
           "model_sentence": "Under the 1916 <strong>Military Service Act</strong>, <strong>alternativists</strong> joined ambulance units whereas <strong>absolutists</strong> faced brutal hard labour.",
-          "prose_hash": "35af4cf916"
+          "prose_hash": "961a475722"
         },
         {
           "step": 2,
@@ -20773,7 +20773,7 @@ window.unitData = {
             "connective": "Shocked by seventy-three prisoner deaths, the government handled conscription very differently in 1939...",
             "exam_link": "Case Study Half 1: March 1916 Military Service Act, ~16,000 COs, biased military tribunals, absolutists vs alternativists, white feathers.",
             "question": "Why were First World War conscientious objectors treated so harshly?",
-            "prose_hash": "35af4cf916"
+            "prose_hash": "961a475722"
           },
           {
             "step": 2,
@@ -21895,7 +21895,7 @@ window.unitData = {
             "<span class=\"para-ref\">[1.2]</span> Public faith that British courts never executed an innocent person shattered after **Timothy Evans** was hanged in **1950** for murders at **10 Rillington Place**, London. Evans had been convicted of strangling his wife Beryl and baby daughter Geraldine. In 1953, police discovered six strangled women hidden by chief prosecution witness **John Christie**, winning Evans a posthumous pardon in 1966."
           ],
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across early twentieth-century Britain, MPs steadily narrowed the **death penalty** long before full abolition arrived. The **1908 Children Act** barred hanging children under sixteen, and the 1922 Infanticide Act spared mothers suffering post-birth mental distress. Next, the **1933 Children and Young Persons Act** raised the minimum execution age to eighteen.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Public faith that British courts never executed an innocent person shattered after **Timothy Evans** was hanged in **1950** for murders at 10 Rillington Place, London. Evans had been convicted of strangling his wife Beryl and baby daughter Geraldine. In 1953, police discovered six strangled women hidden by chief prosecution witness John Christie, winning Evans a posthumous pardon in 1966.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across early twentieth-century Britain, MPs steadily narrowed the **death penalty** long before full abolition of the death penalty arrived. The **1908 Children Act** barred hanging children under sixteen, and the 1922 Infanticide Act spared mothers suffering post-birth mental distress. Next, the **1933 Children and Young Persons Act** raised the minimum execution age to eighteen.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Public faith that British courts never executed an innocent person shattered after **Timothy Evans** was hanged in **1950** for murders at 10 Rillington Place, London. Evans had been convicted of strangling his wife Beryl and baby daughter Geraldine. In 1953, police discovered six strangled women hidden by chief prosecution witness John Christie, winning Evans a posthumous pardon in 1966.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across early twentieth-century Britain, MPs steadily narrowed the **death penalty** long before full abolition arrived. The **1908 Children Act** barred hanging children under sixteen, and the 1922 Infanticide Act spared mothers suffering post-birth mental distress. Next, the **1933 Children and Young Persons Act** raised the minimum execution age to eighteen.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Public faith that British courts never executed an innocent person shattered after **Timothy Evans** was hanged in **1950** for murders at 10 Rillington Place, London. Evans had been convicted of strangling his wife Beryl and baby daughter Geraldine. In 1953, police discovered six strangled women hidden by chief prosecution witness John Christie, winning Evans a posthumous pardon in 1966.</p>",
           "isReversed": false,
           "image": "/images/crime_punishment/kt3_tyburn_public_execution_hogarth.jpg",
           "image_alt": "William Hogarth’s 1747 engraving The Idle Prentice Executed at Tyburn showing a crowded public hanging",
@@ -22048,7 +22048,7 @@ window.unitData = {
             }
           ],
           "model_sentence": "After the <strong>1933 Act</strong> barred under-18 hangings, serial killer <strong>John Christie</strong> exposed the wrongful 1950 execution of <strong>Timothy Evans</strong>.",
-          "prose_hash": "cf445bf072"
+          "prose_hash": "b23bee6a1f"
         },
         {
           "step": 2,
@@ -22170,7 +22170,7 @@ window.unitData = {
             "connective": "In the very same winter of 1952–53, a Croydon warehouse burglary exposed an equally troubling injustice...",
             "exam_link": "Controversial Case 1: Timothy Evans hanged 1950 (10 Rillington Place / John Christie uncovered 1953, Evans pardoned 1966).",
             "question": "Why did Timothy Evans’s 1950 hanging shake faith in capital justice?",
-            "prose_hash": "cf445bf072"
+            "prose_hash": "b23bee6a1f"
           },
           {
             "step": 2,
