@@ -308,6 +308,48 @@ async function runSuite() {
         hasPostWar: /Post-War Britain/i.test(document.querySelector('.planner-years-grid')?.innerText || ''),
       }));
 
+      // Verify Swap dialog centers in viewport
+      await page.click('[data-open-swap="medieval_england"]');
+      await new Promise((r) => setTimeout(r, 150));
+      const swapDialogRect = await page.evaluate(() => {
+        const d = document.getElementById('planner-swap-dialog');
+        const r = d?.getBoundingClientRect();
+        const open = Boolean(d?.open);
+        if (d?.open) d.close();
+        return { open, left: Math.round(r?.left || 0), top: Math.round(r?.top || 0) };
+      });
+
+      // Verify sidebar highlight clearing on /schools/ -> /planner/ & Back button restores global nav
+      await page.goto(`${origin}/schools/`, { waitUntil: 'networkidle2', timeout: 30000 });
+      await page.waitForSelector('#nav-teachers-hub', { timeout: 15000 });
+      await page.click('#nav-ks3-planner');
+      await page.waitForSelector('.planner-wrap', { timeout: 15000 });
+      await new Promise((r) => setTimeout(r, 150));
+      const navHighlightCheck = await page.evaluate(() => ({
+        teachersActive: document.getElementById('nav-teachers-hub')?.classList.contains('active') || false,
+        plannerActive: document.getElementById('nav-ks3-planner')?.classList.contains('active') || false,
+      }));
+      await page.click('.planner-unit-card a.planner-card-btn.is-primary');
+      await new Promise((r) => setTimeout(r, 450));
+      await page.goBack({ waitUntil: 'networkidle2' });
+      await new Promise((r) => setTimeout(r, 350));
+      const backSidebarCheck = await page.evaluate(() => ({
+        globalVisible: window.getComputedStyle(document.getElementById('sidebar-global-nav')).display !== 'none',
+        unitHidden: window.getComputedStyle(document.getElementById('sidebar-unit-workspace')).display === 'none',
+      }));
+
+      // Verify era-specific missing NC fallback text (Core + Minimal Overlap -> 1509–1745)
+      await page.goto(`${origin}/planner/?board=edexcel&papers=edexcel_medicine,eee,cme_new,usa&size=core&mode=hinterland`, { waitUntil: 'networkidle2', timeout: 30000 });
+      await page.waitForSelector('.planner-nc-item', { timeout: 15000 });
+      const ncFallbackCheck = await page.evaluate(() => {
+        const missingItems = Array.from(document.querySelectorAll('.planner-nc-item.is-missing'));
+        const nonLocal = missingItems.filter((el) => !/Local History/i.test(el.innerText || ''));
+        return {
+          nonLocalCount: nonLocal.length,
+          wrongLocalCopy: nonLocal.some((el) => /add Local History Toolkit/i.test(el.innerText || '')),
+        };
+      });
+
       // Desktop Weimar (Staff OFF) -> PDFs & Booklets button hidden
       await page.goto(`${origin}/weimar-nazi-germany/`, { waitUntil: 'networkidle2', timeout: 30000 });
       await new Promise((r) => setTimeout(r, 500));
@@ -381,6 +423,14 @@ async function runSuite() {
         fail('Firewall & Legal Pages', `Unexpected /international/ state: ${JSON.stringify(intlCheck)}`);
       } else if (plannerCheck.cards !== 12 || plannerCheck.ncDone !== 7 || !plannerCheck.hasTwinSwap || !plannerAfterSwap.hasSwapsParam || !plannerAfterSwap.hasPostWar) {
         fail('Firewall & Legal Pages', `Unexpected /planner/ state: ${JSON.stringify({ plannerCheck, plannerAfterSwap })}`);
+      } else if (!swapDialogRect.open || swapDialogRect.left < 100 || swapDialogRect.top < 40) {
+        fail('Firewall & Legal Pages', `Swap dialog not centered: ${JSON.stringify(swapDialogRect)}`);
+      } else if (navHighlightCheck.teachersActive || !navHighlightCheck.plannerActive) {
+        fail('Firewall & Legal Pages', `Stale sidebar highlight on /schools/ -> /planner/: ${JSON.stringify(navHighlightCheck)}`);
+      } else if (!backSidebarCheck.globalVisible || !backSidebarCheck.unitHidden) {
+        fail('Firewall & Legal Pages', `Back from KS3 unit to /planner/ left unit sidebar open: ${JSON.stringify(backSidebarCheck)}`);
+      } else if (ncFallbackCheck.wrongLocalCopy) {
+        fail('Firewall & Legal Pages', `Non-local missing NC slot showed Local History fallback text: ${JSON.stringify(ncFallbackCheck)}`);
       } else if (!weimarPdfBtnHidden) {
         fail('Firewall & Legal Pages', 'Expected Weimar #unit-bar-btn-booklets hidden for public visitors');
       } else if (!weimarTeacherModeStillLocked) {

@@ -17,42 +17,49 @@ export const NC_REQUIREMENTS = [
     id: '1066_1509',
     label: '1066–1509',
     detail: 'Medieval Britain: Church, state & society',
+    missingTip: 'Not slotted — swap in Medieval England (1066–1485) or Medieval Lives & Wars.',
     statutory: true,
   },
   {
     id: '1509_1745',
     label: '1509–1745',
     detail: 'Early modern Britain: Reformation to 1745',
+    missingTip: 'Not slotted — swap in Crown, Church or Parliament or Stuarts & Civil War.',
     statutory: true,
   },
   {
     id: '1745_1901',
     label: '1745–1901',
     detail: 'Ideas, political power, industry & empire',
+    missingTip: 'Not slotted — swap in Industrial Revolution or First British Empire.',
     statutory: true,
   },
   {
     id: '1901_present',
     label: '1901–Present',
     detail: 'Challenges for Britain, Europe & the wider world',
+    missingTip: 'Not slotted — swap in Great War 1914–1919 or Post-War Britain.',
     statutory: true,
   },
   {
     id: 'holocaust',
     label: 'The Holocaust',
     detail: 'Statutory KS3 study (The Shoah)',
+    missingTip: 'Statutory KS3 study — keep The Shoah in Year 9.',
     statutory: true,
   },
   {
     id: 'world_study',
     label: 'World Study',
     detail: 'Significant society or issue in world history',
+    missingTip: 'Not slotted — swap in Medieval World Connected or Gunpowder & Oceanic Empires.',
     statutory: true,
   },
   {
     id: 'local_study',
     label: 'Local History',
     detail: 'Local study or adaptable doorstep toolkit',
+    missingTip: 'Not slotted — add Local History Toolkit or teach your own local study.',
     statutory: true,
   },
 ];
@@ -394,120 +401,120 @@ export const KS3_UNITS_BY_ID = Object.fromEntries(
 export const GCSE_BOARDS_CATALOG = [
   {
     id: 'edexcel',
-    label: 'Edexcel 9–1',
+    label: 'Edexcel (1HI0)',
     fullName: 'Pearson Edexcel GCSE History (1HI0)',
     slots: [
       {
         id: 'p1',
         label: 'Paper 1 · Thematic & Historic Environment',
         papers: [
-          { id: 'edexcel_medicine', label: 'Medicine in Britain & Western Front (1250–Present)' },
-          { id: 'crime_punishment', label: 'Crime & Punishment & Whitechapel (1000–Present)' },
-          { id: 'warfare_british_society', label: 'Warfare & London in WWII (1250–Present)' },
-          { id: 'migrants_britain', label: 'Migrants in Britain & Notting Hill (800–Present)' },
+          { id: 'edexcel_medicine', label: '11 · Medicine in Britain & Western Front (1250–Present)' },
+          { id: 'crime_punishment', label: '10 · Crime & Punishment & Whitechapel (1000–Present)' },
+          { id: 'warfare_british_society', label: '12 · Warfare & London in WWII (1250–Present)' },
+          { id: 'migrants_britain', label: '13 · Migrants in Britain & Notting Hill (800–Present)' },
         ],
       },
       {
         id: 'p2b',
         label: 'Paper 2 · British Depth Study',
         papers: [
-          { id: 'eee', label: 'Early Elizabethan England (1558–88)' },
-          { id: 'anglo_saxon_norman', label: 'Anglo-Saxon & Norman England (1060–88)' },
-          { id: 'richard_and_john', label: 'King Richard I & King John (1189–1216)' },
-          { id: 'henry_viii_ministers', label: 'Henry VIII & his Ministers (1509–40)' },
+          { id: 'eee', label: 'B4 · Early Elizabethan England (1558–88)' },
+          { id: 'anglo_saxon_norman', label: 'B1 · Anglo-Saxon & Norman England (1060–88)' },
+          { id: 'richard_and_john', label: 'B2 · King Richard I & King John (1189–1216)' },
+          { id: 'henry_viii_ministers', label: 'B3 · Henry VIII & his Ministers (1509–40)' },
         ],
       },
       {
         id: 'p2p',
         label: 'Paper 2 · Period Study',
         papers: [
-          { id: 'gcse_cold_war', label: 'Superpower Relations & Cold War (1941–91)' },
-          { id: 'cme_new', label: 'Conflict in the Middle East (1945–95)' },
-          { id: 'american_west', label: 'The American West (1835–95)' },
-          { id: 'spain_new_world', label: 'Spain & the “New World” (1490–1555)' },
-          { id: 'british_america', label: 'British America: Empire & Revolution (1713–83)' },
+          { id: 'gcse_cold_war', label: 'P4 · Superpower Relations & Cold War (1941–91)' },
+          { id: 'cme_new', label: 'P5 · Conflict in the Middle East (1945–95)' },
+          { id: 'american_west', label: 'P3 · The American West (1835–95)' },
+          { id: 'spain_new_world', label: 'P1 · Spain & the “New World” (1490–1555)' },
+          { id: 'british_america', label: 'P2 · British America: Empire & Revolution (1713–83)' },
         ],
       },
       {
         id: 'p3',
         label: 'Paper 3 · Modern Depth Study',
         papers: [
-          { id: 'weimar_nazi_germany', label: 'Weimar & Nazi Germany (1918–39)' },
-          { id: 'usa', label: 'The USA: Conflict at Home & Abroad (1954–75)' },
-          { id: 'russia_soviet_union', label: 'Russia & the Soviet Union (1917–41)' },
-          { id: 'maos_china', label: 'Mao’s China (1945–76)' },
+          { id: 'weimar_nazi_germany', label: '31 · Weimar & Nazi Germany (1918–39)' },
+          { id: 'usa', label: '33 · The USA: Conflict at Home & Abroad (1954–75)' },
+          { id: 'russia_soviet_union', label: '30 · Russia & the Soviet Union (1917–41)' },
+          { id: 'maos_china', label: '32 · Mao’s China (1945–76)' },
         ],
       },
     ],
   },
   {
     id: 'aqa',
-    label: 'AQA 9–1',
+    label: 'AQA (8145)',
     fullName: 'AQA GCSE History (8145)',
     slots: [
       {
         id: 'p1a',
         label: 'Paper 1A · Period Study',
         papers: [
-          { id: 'aqa_germany', label: 'Germany: Democracy & Dictatorship (1890–1945)' },
-          { id: 'aqa_america_opportunity', label: 'America: Opportunity & Inequality (1920–73)' },
+          { id: 'aqa_germany', label: '1A/B · Germany: Democracy & Dictatorship (1890–1945)' },
+          { id: 'aqa_america_opportunity', label: '1A/D · America: Opportunity & Inequality (1920–73)' },
         ],
       },
       {
         id: 'p1b',
         label: 'Paper 1B · Wider World Depth',
         papers: [
-          { id: 'aqa_conflict_ww1', label: 'First World War (1894–1918)' },
-          { id: 'aqa_conflict_interwar', label: 'The Inter-War Years (1918–39)' },
-          { id: 'aqa_cold_war', label: 'East & West Cold War (1945–72)' },
-          { id: 'aqa_conflict_asia', label: 'Conflict in Asia: Korea & Vietnam (1950–75)' },
+          { id: 'aqa_conflict_ww1', label: '1B/A · First World War (1894–1918)' },
+          { id: 'aqa_conflict_interwar', label: '1B/B · The Inter-War Years (1918–39)' },
+          { id: 'aqa_cold_war', label: '1B/C · East & West Cold War (1945–72)' },
+          { id: 'aqa_conflict_asia', label: '1B/D · Conflict in Asia: Korea & Vietnam (1950–75)' },
         ],
       },
       {
         id: 'p2a',
         label: 'Paper 2A · Thematic Study',
         papers: [
-          { id: 'aqa_health_people', label: 'Health & the People (c1000–Present)' },
-          { id: 'aqa_power_people', label: 'Power & the People (c1170–Present)' },
-          { id: 'aqa_migration_empires', label: 'Migration, Empires & People (c790–Present)' },
+          { id: 'aqa_health_people', label: '2A/A · Health & the People (c1000–Present)' },
+          { id: 'aqa_power_people', label: '2A/B · Power & the People (c1170–Present)' },
+          { id: 'aqa_migration_empires', label: '2A/C · Migration, Empires & People (c790–Present)' },
         ],
       },
       {
         id: 'p2b',
         label: 'Paper 2B · British Depth',
         papers: [
-          { id: 'aqa_elizabethan_england', label: 'Elizabethan England (c1568–1603)' },
-          { id: 'aqa_norman_england', label: 'Norman England (c1066–1100)' },
+          { id: 'aqa_elizabethan_england', label: '2B/C · Elizabethan England (c1568–1603)' },
+          { id: 'aqa_norman_england', label: '2B/A · Norman England (c1066–1100)' },
         ],
       },
     ],
   },
   {
     id: 'ocr',
-    label: 'OCR Ancient',
+    label: 'OCR Ancient (J198)',
     fullName: 'OCR GCSE Ancient History (J198)',
     slots: [
       {
         id: 'j198_p1',
         label: 'Paper 1 · Greece & Persia',
         papers: [
-          { id: 'ocr_persian_empire', label: 'The Persian Empire (559–465 BC)' },
-          { id: 'ocr_alexander', label: 'Alexander the Great (356–323 BC)' },
+          { id: 'ocr_persian_empire', label: '01 Sec A · The Persian Empire (559–465 BC)' },
+          { id: 'ocr_alexander', label: '01 Sec D · Alexander the Great (356–323 BC)' },
         ],
       },
       {
         id: 'j198_p2',
         label: 'Paper 2 · Rome & Neighbours',
         papers: [
-          { id: 'ocr_foundations_of_rome', label: 'Foundations of Rome (753–440 BC)' },
-          { id: 'ocr_cleopatra', label: 'Cleopatra: Rome & Egypt (69–30 BC)' },
+          { id: 'ocr_foundations_of_rome', label: '02 Sec A · Foundations of Rome (753–440 BC)' },
+          { id: 'ocr_cleopatra', label: '02 Sec C · Cleopatra: Rome & Egypt (69–30 BC)' },
         ],
       },
     ],
   },
   {
     id: 'general',
-    label: 'General KS3',
+    label: 'General KS3 (NC)',
     fullName: 'Balanced UK National Curriculum KS3 (No GCSE Tie-In)',
     slots: [],
   },
@@ -530,42 +537,42 @@ for (const board of GCSE_BOARDS_CATALOG) {
 export const PLANNER_PRESETS = [
   {
     id: 'edexcel_classic',
-    label: 'Edexcel Classic',
-    subtitle: 'Medicine · Elizabeth · Cold War · Weimar',
+    label: 'Edexcel 1HI0 · Classic',
+    subtitle: '11 Medicine · B4 Elizabeth · P4 Cold War · 31 Weimar',
     board: 'edexcel',
     papers: ['edexcel_medicine', 'eee', 'gcse_cold_war', 'weimar_nazi_germany'],
   },
   {
     id: 'edexcel_global',
-    label: 'Edexcel Global',
-    subtitle: 'Medicine · Elizabeth · Middle East · USA',
+    label: 'Edexcel 1HI0 · Global',
+    subtitle: '11 Medicine · B4 Elizabeth · P5 Middle East · 33 USA',
     board: 'edexcel',
     papers: ['edexcel_medicine', 'eee', 'cme_new', 'usa'],
   },
   {
     id: 'edexcel_crime_norman',
-    label: 'Edexcel Crime & Norman',
-    subtitle: 'Crime · Normans · American West · Weimar',
+    label: 'Edexcel 1HI0 · Crime & Norman',
+    subtitle: '10 Crime · B1 Normans · P3 American West · 31 Weimar',
     board: 'edexcel',
     papers: ['crime_punishment', 'anglo_saxon_norman', 'american_west', 'weimar_nazi_germany'],
   },
   {
     id: 'aqa_classic',
-    label: 'AQA Classic',
-    subtitle: 'Germany · Inter-War · Health · Elizabeth',
+    label: 'AQA 8145 · Classic',
+    subtitle: '1A/B Germany · 1B/B Inter-War · 2A/A Health · 2B/C Elizabeth',
     board: 'aqa',
     papers: ['aqa_germany', 'aqa_conflict_interwar', 'aqa_health_people', 'aqa_elizabethan_england'],
   },
   {
     id: 'aqa_power_america',
-    label: 'AQA Power & America',
-    subtitle: 'America · Cold War · Power · Normans',
+    label: 'AQA 8145 · Power & America',
+    subtitle: '1A/D America · 1B/C Cold War · 2A/B Power · 2B/A Normans',
     board: 'aqa',
     papers: ['aqa_america_opportunity', 'aqa_cold_war', 'aqa_power_people', 'aqa_norman_england'],
   },
   {
     id: 'general_nc',
-    label: 'General KS3 NC',
+    label: 'General KS3 · NC',
     subtitle: 'Broad 3-Year National Curriculum',
     board: 'general',
     papers: [],
@@ -1030,7 +1037,7 @@ export function computeKs3Pathway({
     const paperMeta = GCSE_PAPERS_BY_ID[pid];
     const links = GCSE_TO_KS3_LINKS[pid];
     if (!links || !paperMeta) continue;
-    const shortPaper = paperMeta.label.split('(')[0].split(':')[0].trim();
+    const shortPaper = paperMeta.label.replace(/^[^·]+·\s*/, '').split('(')[0].split(':')[0].trim();
 
     for (const item of links.spiral || []) {
       if (!spiralReasons.has(item.ks3Id)) spiralReasons.set(item.ks3Id, []);

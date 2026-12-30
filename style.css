@@ -898,7 +898,10 @@ details.lesson-tasks-accordion[open] > summary .accordion-arrow {
   display: flex;
   flex-direction: column;
   gap: 3px;
-  padding-bottom: 6px;
+  margin-top: 6px;
+  padding-top: 6px;
+  padding-bottom: 4px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 @media (max-width: 932px) {

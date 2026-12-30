@@ -63,8 +63,25 @@ if (totalFiles > MAX_CF_FILES) {
 
 const sitemapPath = path.join(distDir, 'sitemap.xml');
 const headersPath = path.join(distDir, '_headers');
+const redirectsPath = path.join(distDir, '_redirects');
 const sitemap = fs.existsSync(sitemapPath) ? fs.readFileSync(sitemapPath, 'utf8') : '';
 const headersTxt = fs.existsSync(headersPath) ? fs.readFileSync(headersPath, 'utf8') : '';
+const redirectsTxt = fs.existsSync(redirectsPath) ? fs.readFileSync(redirectsPath, 'utf8') : '';
+for (const line of redirectsTxt.split(/\r?\n/)) {
+  const trimmed = line.trim();
+  if (!trimmed || trimmed.startsWith('#')) continue;
+  const parts = trimmed.split(/\s+/);
+  const src = parts[0] || '';
+  const dst = parts[1] || '';
+  if (
+    /^\/(?:schools|international|planner)(?:\/\*|\/)?$/i.test(src) &&
+    dst === '/'
+  ) {
+    seoErrors.push(
+      `Forbidden redirect in dist/_redirects blocks free hub route: "${trimmed}"`,
+    );
+  }
+}
 const headerPatterns = headersTxt
   .split(/\r?\n/)
   .map((line) => line.trim())

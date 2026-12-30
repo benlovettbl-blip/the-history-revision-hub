@@ -1,11 +1,9 @@
 # Dual-Compatible Clean Course Redirects (Cloudflare Pages & Netlify)
-/for-schools                    /                              302
-/departments                    /                              302
-/for-departments                /                              302
-/schools                        /                              302
-/schools/*                      /                              302
-/international                  /                              302
-/international/*                /                              302
+/for-schools                    /schools/                      301
+/departments                    /schools/                      301
+/for-departments                /schools/                      301
+/ks3-planner                    /planner/                      301
+/curriculum-planner             /planner/                      301
 /usa/*                          /usa-1954-1975/                301
 /usa                            /usa-1954-1975/                301
 /usa-conflict-home-and-abroad   /usa-1954-1975/                301

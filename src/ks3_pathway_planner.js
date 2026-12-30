@@ -32,7 +32,7 @@ export function renderTeacherHubSubnav(activeKey = 'schools') {
   const items = [
     {
       key: 'schools',
-      label: 'Overview & Free Guides',
+      label: 'Overview & Guides',
       href: '/schools/',
       icon: 'fa-chalkboard-user',
       onclick: "if(window.switchView){event.preventDefault();window.switchView('schools', null, false, { forceSchoolsPath: true });}",
@@ -398,7 +398,7 @@ export function renderKs3PathwayPlanner() {
                 <span class="planner-nc-units">${
                   nc.covered
                     ? esc(nc.units.slice(0, 2).join(', '))
-                    : 'Not slotted — add Local History Toolkit or teach your own local study.'
+                    : esc(nc.missingTip || 'Not slotted — add an alternative KS3 unit.')
                 }</span>
               </div>`,
               )

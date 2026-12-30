@@ -532,6 +532,32 @@
               <i class="fa-solid fa-puzzle-piece" style="color: #94a3b8"></i>
               <span>Games</span>
             </div>
+            <div
+              id="sidebar-public-teacher-links"
+              class="sidebar-public-teacher-links hh-public-teacher-only"
+            >
+              <div class="sidebar-nav-group-label" aria-hidden="true">For Teachers</div>
+              <a
+                class="nav-item"
+                id="nav-teachers-hub"
+                href="/schools/"
+                onclick="if(window.switchView){event.preventDefault();window.switchView('schools', null, false, { forceSchoolsPath: true });}"
+                style="text-decoration: none; color: inherit"
+              >
+                <i class="fa-solid fa-chalkboard-user" style="color: #38bdf8" aria-hidden="true"></i>
+                <span>Teachers &amp; Schools</span>
+              </a>
+              <a
+                class="nav-item"
+                id="nav-ks3-planner"
+                href="/planner/"
+                onclick="if(window.switchView){event.preventDefault();window.switchView('planner');}"
+                style="text-decoration: none; color: inherit"
+              >
+                <i class="fa-solid fa-route" style="color: #34d399" aria-hidden="true"></i>
+                <span>KS3&ndash;GCSE Planner</span>
+              </a>
+            </div>
           </div>
 
           <!-- Unit Workspace Mode (Visible when inside a Unit / Scheme of Work) -->
@@ -771,7 +797,7 @@
           </div>
         </nav>
 
-        <!-- Bottom Tools Cluster: Discreet Public Teacher Doorways & Staff Lock -->
+        <!-- Bottom Tools Cluster: Discreet Staff Lock -->
         <div
           style="
             margin-top: auto;
@@ -782,32 +808,6 @@
             border-top: 1px solid rgba(255, 255, 255, 0.06);
           "
         >
-          <div
-            id="sidebar-public-teacher-links"
-            class="sidebar-public-teacher-links hh-public-teacher-only"
-          >
-            <div class="sidebar-nav-group-label" aria-hidden="true">For Teachers</div>
-            <a
-              class="nav-item"
-              id="nav-teachers-hub"
-              href="/schools/"
-              onclick="if(window.switchView){event.preventDefault();window.switchView('schools', null, false, { forceSchoolsPath: true });}"
-              style="text-decoration: none; color: inherit"
-            >
-              <i class="fa-solid fa-chalkboard-user" style="color: #38bdf8" aria-hidden="true"></i>
-              <span>Teachers &amp; Schools</span>
-            </a>
-            <a
-              class="nav-item"
-              id="nav-ks3-planner"
-              href="/planner/"
-              onclick="if(window.switchView){event.preventDefault();window.switchView('planner');}"
-              style="text-decoration: none; color: inherit"
-            >
-              <i class="fa-solid fa-route" style="color: #34d399" aria-hidden="true"></i>
-              <span>KS3&ndash;GCSE Planner</span>
-            </a>
-          </div>
           <button
             type="button"
             class="nav-item"

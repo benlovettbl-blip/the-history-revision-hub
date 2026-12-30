@@ -2361,6 +2361,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   const isGlobalView =
     viewName === 'dashboard' ||
     viewName === 'schools' ||
+    viewName === 'planner' ||
     viewName === 'escape-rooms' ||
     viewName === 'research-labs' ||
     viewName === 'profile' ||
@@ -2419,7 +2420,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
 
     const isKs2NavMode = isKs2PortalSession() || hasOnlyKs2PinnedUnits();
     const hideRestrictedGlobalForKs2 = !isStaffModeActive() && isKs2NavMode;
-    ['nav-global-research-labs', 'nav-schools'].forEach((navId) => {
+    ['nav-global-research-labs', 'nav-teachers-hub', 'nav-ks3-planner'].forEach((navId) => {
       const navEl = document.getElementById(navId);
       if (!navEl) return;
       if (hideRestrictedGlobalForKs2) {
@@ -2464,7 +2465,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     }
 
     document
-      .querySelectorAll('#sidebar-global-nav .nav-item, #sidebar-staff-section .nav-item')
+      .querySelectorAll('#sidebar-global-nav .nav-item, #sidebar-staff-section .nav-item, #sidebar-public-teacher-links .nav-item')
       .forEach((el) => el.classList.remove('active'));
 
     const activeGlobalId =

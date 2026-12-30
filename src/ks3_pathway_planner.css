@@ -3,29 +3,23 @@
 /* ── Shared Public Teacher Hub Navigation Strip (/schools/ & /planner/) ─────── */
 .hs-teacher-hub-nav {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
-  overflow-x: auto;
+  gap: 6px;
   padding: 6px 8px;
   border-radius: 12px;
   background: #f1f5f9;
   border: 1px solid #cbd5e1;
-  scrollbar-width: none;
-  -webkit-overflow-scrolling: touch;
-}
-
-.hs-teacher-hub-nav::-webkit-scrollbar {
-  display: none;
 }
 
 .hs-teacher-hub-link {
   flex: 0 0 auto;
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 8px 13px;
+  gap: 6px;
+  padding: 7px 11px;
   border-radius: 9px;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 700;
   line-height: 1.2;
   color: #334155;
@@ -215,9 +209,15 @@
 /* ── Board Tabs / Segmented Radios ──────────────────────────────────────────── */
 .planner-controls-top {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
   margin-bottom: 16px;
+}
+
+@media (min-width: 960px) {
+  .planner-controls-top {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 .planner-fieldset {
@@ -597,6 +597,12 @@
   margin-bottom: 16px;
 }
 
+@media (min-width: 1120px) {
+  .planner-nc-grid {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+  }
+}
+
 .planner-nc-item {
   padding: 10px 12px;
   border-radius: 10px;
@@ -684,6 +690,8 @@
 
 /* ── Native Swap Dialog ─────────────────────────────────────────────────────── */
 .planner-swap-dialog {
+  margin: auto;
+  overscroll-behavior: contain;
   width: min(640px, calc(100vw - 24px));
   max-height: min(82vh, 720px);
   padding: 0;
