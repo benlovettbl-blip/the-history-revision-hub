@@ -23,6 +23,7 @@ import {
   renderCalibrationMirrorHTML,
 } from './engine/confidence_calibration.js';
 import { isKs2UnitId } from './utils/ks2_mode.js';
+import { filterAqaHeLessonQuiz } from './engine/aqa_he_cohort_filter.js';
 
 export function renderQuizZone(container, unitData) {
   // --- 1. DATA PREPARATION ---
@@ -61,7 +62,8 @@ export function renderQuizZone(container, unitData) {
       };
 
       // For quizPack (structured quizzes)
-      const lessonQuiz = l.quiz || l.quick_quiz || l.quiz_questions;
+      const rawLessonQuiz = l.quiz || l.quick_quiz || l.quiz_questions;
+      const lessonQuiz = filterAqaHeLessonQuiz(curUnit, l.id || `lesson_${lIdx + 1}`, rawLessonQuiz);
       if (lessonQuiz && Array.isArray(lessonQuiz)) {
         lessonQuiz.forEach((q) => {
           const qText = q.question || q.q;

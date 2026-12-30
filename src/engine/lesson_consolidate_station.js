@@ -15,6 +15,7 @@ import { isStaffModeActive } from '../data/unit_resources_catalog.js';
 import { isGamesHubEnabledForSchool, isArcadeGameAllowedForSchool } from './school_config.js';
 import { renderConsolidateLabPillHTML } from '../interactive_labs/lab_registry.js';
 import { isKs2ActiveContext } from '../utils/ks2_mode.js';
+import { filterAqaHeLessonQuiz } from './aqa_he_cohort_filter.js';
 import './confidence_calibration.css';
 import {
   isCalibrationEnabled,
@@ -242,9 +243,9 @@ function closeProjectorPortal(state) {
 
 export function renderConsolidateStationHTML(lesson) {
   if (!lesson) return '';
-  const rawQuiz = lesson.quiz || lesson.quick_quiz || lesson.quiz_questions || [];
+  const rawQuizUnfiltered = lesson.quiz || lesson.quick_quiz || lesson.quiz_questions || [];
   const rawVocab = lesson.vocab || [];
-  if (rawQuiz.length === 0 && rawVocab.length === 0) return '';
+  if (rawQuizUnfiltered.length === 0 && rawVocab.length === 0) return '';
 
   const activeUnit = appStore?.state?.activeUnitData;
   const lessonsList = (activeUnit && (activeUnit.lessons || activeUnit.subtopics)) || [];
@@ -255,6 +256,7 @@ export function renderConsolidateStationHTML(lesson) {
     appStore?.state?.selectedUnitId ||
     (typeof window !== 'undefined' && window.currentUnitId) ||
     '';
+  const rawQuiz = filterAqaHeLessonQuiz(unitId, lesson.id || `lesson_${currentIdx + 1}`, rawQuizUnfiltered);
 
   const quickCount = Math.min(5, rawQuiz.length);
   const gamesHubOn = isGamesHubEnabledForSchool();
@@ -422,7 +424,6 @@ function buildLessonClozeState(lesson, currentIdx, lessonsList) {
 
 export function initConsolidateStation(lesson) {
   if (!lesson) return;
-  const rawQuiz = lesson.quiz || lesson.quick_quiz || lesson.quiz_questions || [];
   const activeUnit = appStore?.state?.activeUnitData;
   const lessonsList = (activeUnit && (activeUnit.lessons || activeUnit.subtopics)) || [];
   const lessonIndex = lessonsList.findIndex((l) => l.id === lesson.id);
@@ -438,6 +439,11 @@ export function initConsolidateStation(lesson) {
     Boolean(activeUnit && (activeUnit.is_ks2 || activeUnit.stage === 'ks2' || activeUnit.keyStage === 'KS2')) ||
     Boolean(lesson && lesson.is_ks2);
 
+  const rawQuiz = filterAqaHeLessonQuiz(
+    unitId,
+    lesson.id || `lesson_${currentIdx + 1}`,
+    lesson.quiz || lesson.quick_quiz || lesson.quiz_questions || [],
+  );
   const allQuestions = normalizeQuestions(rawQuiz, unitId, lesson.title || `Lesson ${currentIdx + 1}`);
   const sampled = sampleQuickFive(allQuestions);
 

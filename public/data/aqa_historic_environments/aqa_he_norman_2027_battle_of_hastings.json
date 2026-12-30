@@ -500,5 +500,533 @@
       "weak": "Years later William built a big abbey right on the battlefield.",
       "upgrade": "Placing Battle Abbey’s high altar on the ridge spot tradition identifies with Harold’s death fused battlefield slaughter with papal penance and enduring Norman religious propaganda stamped onto Sussex soil."
     }
+  ],
+  "rapid_recall_quiz": [
+    {
+      "setNum": 1,
+      "badge": "SET 1",
+      "title": "Set 1: Location, March & Landing",
+      "subtitle": "Criterion 1 — Stamford Bridge, Pevensey & the London bottleneck",
+      "questions": [
+        {
+          "id": "q_1",
+          "num": 1,
+          "q": "From which Norman port did Duke William’s fleet sail at the end of September?",
+          "aHtml": "<b>St-Valery-sur-Somme</b> across the Channel.",
+          "era": "C1"
+        },
+        {
+          "id": "q_2",
+          "num": 2,
+          "q": "Inside which earlier fortification did William land unopposed on 28 September?",
+          "aHtml": "Ruined Roman walls of <b>Pevensey</b>.",
+          "era": "C1"
+        },
+        {
+          "id": "q_3",
+          "num": 3,
+          "q": "Which northern battle did Harold win in Yorkshire before turning south?",
+          "aHtml": "The Battle of <b>Stamford Bridge</b>.",
+          "era": "C1"
+        },
+        {
+          "id": "q_4",
+          "num": 4,
+          "q": "Which Norwegian king did Harold defeat in Yorkshire before Hastings?",
+          "aHtml": "<b>Harald Hardrada</b> on 25 September.",
+          "era": "C1"
+        },
+        {
+          "id": "q_5",
+          "num": 5,
+          "q": "Roughly how far did Harold march north from London to fight Hardrada?",
+          "aHtml": "About <b>190 miles</b> northwards.",
+          "era": "C1"
+        },
+        {
+          "id": "q_6",
+          "num": 6,
+          "q": "Roughly how far did Harold race south from Yorkshire to Senlac Ridge?",
+          "aHtml": "About <b>250 miles</b> in under two weeks.",
+          "era": "C1"
+        },
+        {
+          "id": "q_7",
+          "num": 7,
+          "q": "Why did Harold fight Hastings without fresh northern earls?",
+          "aHtml": "<b>Edwin and Morcar</b> lagged after Fulford and Stamford.",
+          "era": "C1"
+        },
+        {
+          "id": "q_8",
+          "num": 8,
+          "q": "Which dense woodland ringed the northern side of Hastings peninsula?",
+          "aHtml": "The thick <b>Anderida Weald</b> forest.",
+          "era": "C1"
+        },
+        {
+          "id": "q_9",
+          "num": 9,
+          "q": "Why did Harold halt specifically along Senlac’s narrow dry track?",
+          "aHtml": "To block the sole road towards <b>London</b>.",
+          "era": "C1"
+        },
+        {
+          "id": "q_10",
+          "num": 10,
+          "q": "On what date did Harold disband his southern coastal fyrd?",
+          "aHtml": "On <b>8 September</b> as harvest loomed.",
+          "era": "C1"
+        }
+      ]
+    },
+    {
+      "setNum": 2,
+      "badge": "SET 2",
+      "title": "Set 2: Function & Competing Aims",
+      "subtitle": "Criterion 2 — Blocking the road vs winning quickly before winter",
+      "questions": [
+        {
+          "id": "q_11",
+          "num": 11,
+          "q": "What simple outcome did King Harold need atop Senlac Ridge to win?",
+          "aHtml": "Hold the ridge until <b>dusk and reinforcements</b>.",
+          "era": "C2"
+        },
+        {
+          "id": "q_12",
+          "num": 12,
+          "q": "Why could Duke William not settle for a stalemate on 14 October?",
+          "aHtml": "Hostile country and <b>dwindling coastal supplies</b>.",
+          "era": "C2"
+        },
+        {
+          "id": "q_13",
+          "num": 13,
+          "q": "How did William bait Harold into rushing south to Sussex immediately?",
+          "aHtml": "By <b>burning Harold’s local estates</b> near Hastings.",
+          "era": "C2"
+        },
+        {
+          "id": "q_14",
+          "num": 14,
+          "q": "Why was Harold’s ridge formation called a defensive cork?",
+          "aHtml": "It sealed the exit <b>blocking the capital</b>.",
+          "era": "C2"
+        },
+        {
+          "id": "q_15",
+          "num": 15,
+          "q": "What religious building did William vow to raise on the battlefield for penance?",
+          "aHtml": "A <b>Benedictine abbey</b> dedicated to the slain.",
+          "era": "C2"
+        },
+        {
+          "id": "q_16",
+          "num": 16,
+          "q": "Whose 1064 oath claim gave William moral justification for conquest?",
+          "aHtml": "Harold’s alleged <b>broken oath on relics</b>.",
+          "era": "C2"
+        },
+        {
+          "id": "q_17",
+          "num": 17,
+          "q": "Which two brothers fought and died beside Harold’s dragon banner?",
+          "aHtml": "Earls <b>Gyrth and Leofwine</b> Godwinson.",
+          "era": "C2"
+        },
+        {
+          "id": "q_18",
+          "num": 18,
+          "q": "What date was the Battle of Hastings fought?",
+          "aHtml": "<b>14 October 1066</b>, lasting roughly nine hours.",
+          "era": "C2"
+        },
+        {
+          "id": "q_19",
+          "num": 19,
+          "q": "Approximately how long did Harold’s shieldwall hold unbroken uphill attacks?",
+          "aHtml": "For roughly <b>six straight hours</b>.",
+          "era": "C2"
+        },
+        {
+          "id": "q_20",
+          "num": 20,
+          "q": "Which special exemption later elevated the conquest monastery above local bishops?",
+          "aHtml": "It answered directly to the <b>English Crown</b>.",
+          "era": "C2"
+        }
+      ]
+    },
+    {
+      "setNum": 3,
+      "badge": "SET 3",
+      "title": "Set 3: Structure, Terrain & Senlac Ridge",
+      "subtitle": "Criterion 3 — Crest height, marshy flanks, Anderida Weald & Telham Hill",
+      "questions": [
+        {
+          "id": "q_21",
+          "num": 21,
+          "q": "Roughly how long was the sandstone ridge crest at Senlac?",
+          "aHtml": "About <b>750 metres</b> running east-west.",
+          "era": "C3"
+        },
+        {
+          "id": "q_22",
+          "num": 22,
+          "q": "Roughly how high above sea level stood Senlac Ridge?",
+          "aHtml": "Around <b>275 feet</b> high, overlooking boggy valleys.",
+          "era": "C3"
+        },
+        {
+          "id": "q_23",
+          "num": 23,
+          "q": "Name the higher hill standing directly opposite Senlac Ridge.",
+          "aHtml": "<b>Telham Hill</b> (around 337–360 feet).",
+          "era": "C3"
+        },
+        {
+          "id": "q_24",
+          "num": 24,
+          "q": "What wet natural features blocked Norman cavalry sweeping round Harold’s flanks?",
+          "aHtml": "<b>Marshy stream valleys</b> on both sides.",
+          "era": "C3"
+        },
+        {
+          "id": "q_25",
+          "num": 25,
+          "q": "How did woodland behind Harold’s rear affect retreating English troops at dusk?",
+          "aHtml": "It <b>trapped fleeing soldiers</b> in darkness.",
+          "era": "C3"
+        },
+        {
+          "id": "q_26",
+          "num": 26,
+          "q": "What defensive tactic stood shoulder to shoulder along Senlac’s crest?",
+          "aHtml": "An interlocked <b>shield-to-shield line</b>.",
+          "era": "C3"
+        },
+        {
+          "id": "q_27",
+          "num": 27,
+          "q": "Which elite professional soldiers anchored the centre of Harold’s wall?",
+          "aHtml": "King Harold’s trained <b>housecarls</b>.",
+          "era": "C3"
+        },
+        {
+          "id": "q_28",
+          "num": 28,
+          "q": "Which part-time militia filled the weaker flanks of Harold’s line?",
+          "aHtml": "Less disciplined local <b>fyrd soldiers</b>.",
+          "era": "C3"
+        },
+        {
+          "id": "q_29",
+          "num": 29,
+          "q": "Which three regional divisions fought inside William’s attacking army?",
+          "aHtml": "<b>Norman, Breton, and Franco-Flemish</b> troops.",
+          "era": "C3"
+        },
+        {
+          "id": "q_30",
+          "num": 30,
+          "q": "Why did the opposite southern hill help Duke William coordinate his army?",
+          "aHtml": "It offered a clear <b>panoramic battle view</b>.",
+          "era": "C3"
+        }
+      ]
+    },
+    {
+      "setNum": 4,
+      "badge": "SET 4",
+      "title": "Set 4: Design, Fortifications & Warfare",
+      "subtitle": "Criterion 4 — Hastings motte, Danish axes, cavalry & feigned retreats",
+      "questions": [
+        {
+          "id": "q_31",
+          "num": 31,
+          "q": "What type of timber castle did William raise at Hastings after landing?",
+          "aHtml": "A pre-cut <b>motte-and-bailey</b> fort.",
+          "era": "C4"
+        },
+        {
+          "id": "q_32",
+          "num": 32,
+          "q": "Which devastating two-handed weapon did housecarls swing downward from Senlac?",
+          "aHtml": "Heavy <b>Danish axes</b> cutting horses and mail.",
+          "era": "C4"
+        },
+        {
+          "id": "q_33",
+          "num": 33,
+          "q": "How did Anglo-Saxon housecarls use horses during the 1066 campaign?",
+          "aHtml": "Rode to battle, then <b>dismounted to fight</b>.",
+          "era": "C4"
+        },
+        {
+          "id": "q_34",
+          "num": 34,
+          "q": "Which three military arms did Duke William coordinate together?",
+          "aHtml": "<b>Archers, infantry, and heavy cavalry</b>.",
+          "era": "C4"
+        },
+        {
+          "id": "q_35",
+          "num": 35,
+          "q": "Which tricky cavalry manoeuvre drew fyrdmen down Senlac’s muddy slope?",
+          "aHtml": "Deliberate Norman <b>feigned retreats</b>.",
+          "era": "C4"
+        },
+        {
+          "id": "q_36",
+          "num": 36,
+          "q": "How did Norman archers overcome raised English kite shields late afternoon?",
+          "aHtml": "Fired <b>high-angle volleys</b> plunging downward.",
+          "era": "C4"
+        },
+        {
+          "id": "q_37",
+          "num": 37,
+          "q": "Which curved wooden shield protected warriors from shoulder to knee?",
+          "aHtml": "The teardrop <b>kite shield</b>.",
+          "era": "C4"
+        },
+        {
+          "id": "q_38",
+          "num": 38,
+          "q": "What long ring-mail shirt protected wealthy knights and housecarls?",
+          "aHtml": "A heavy <b>chainmail hauberk</b>.",
+          "era": "C4"
+        },
+        {
+          "id": "q_39",
+          "num": 39,
+          "q": "What distinctive metal piece extended downward across Norman conical helmets?",
+          "aHtml": "A steel nose-guard on a <b>nasal helmet</b>.",
+          "era": "C4"
+        },
+        {
+          "id": "q_40",
+          "num": 40,
+          "q": "Why did fyrd pursuit down towards Telham turn fatal for defenders?",
+          "aHtml": "<b>Horsemen wheeled back</b> on exposed flat ground.",
+          "era": "C4"
+        }
+      ]
+    },
+    {
+      "setNum": 5,
+      "badge": "SET 5",
+      "title": "Set 5: Key People & Culture / Legacy",
+      "subtitle": "Criteria 5 & 6 — Helmet rally, papal banner, Bayeux & Battle Abbey",
+      "questions": [
+        {
+          "id": "q_41",
+          "num": 41,
+          "q": "Which cavalry wing panicked early afternoon sparking rumours William died?",
+          "aHtml": "The <b>Breton left flank</b> recoiling downhill.",
+          "era": "C5"
+        },
+        {
+          "id": "q_42",
+          "num": 42,
+          "q": "What instant gesture stopped Breton panic during the afternoon crisis?",
+          "aHtml": "William <b>lifted his nasal helmet</b> to show life.",
+          "era": "C5"
+        },
+        {
+          "id": "q_43",
+          "num": 43,
+          "q": "Which warrior half-brother of William rallied knights carrying a club?",
+          "aHtml": "<b>Bishop Odo of Bayeux</b>.",
+          "era": "C5"
+        },
+        {
+          "id": "q_44",
+          "num": 44,
+          "q": "Which Pope blessed William’s invasion with a consecrated banner?",
+          "aHtml": "<b>Pope Alexander II</b> backing the crusade.",
+          "era": "C6"
+        },
+        {
+          "id": "q_45",
+          "num": 45,
+          "q": "Which sky omen in April 1066 warned medieval readers of upheaval?",
+          "aHtml": "<b>Halley’s Comet</b> stitched into Bayeux.",
+          "era": "C6"
+        },
+        {
+          "id": "q_46",
+          "num": 46,
+          "q": "Roughly how long is the embroidered Bayeux Tapestry narrative cloth?",
+          "aHtml": "About <b>70 metres long</b> on linen.",
+          "era": "C6"
+        },
+        {
+          "id": "q_47",
+          "num": 47,
+          "q": "What Latin words mark the English king’s fall at Bayeux’s finale?",
+          "aHtml": "<b>Harold Rex Interfectus Est</b>.",
+          "era": "C6"
+        },
+        {
+          "id": "q_48",
+          "num": 48,
+          "q": "Which two sources link the abbey’s high altar to Harold’s death spot?",
+          "aHtml": "Tradition and the <b>Battle Abbey Chronicle</b>.",
+          "era": "C6"
+        },
+        {
+          "id": "q_49",
+          "num": 49,
+          "q": "Which architectural style arrived with Norman stone churches and abbeys?",
+          "aHtml": "Pale continental <b>Romanesque</b> architecture.",
+          "era": "C6"
+        },
+        {
+          "id": "q_50",
+          "num": 50,
+          "q": "Why must historians treat the Bayeux embroidery with caution?",
+          "aHtml": "Funded by <b>Odo</b> to glorify Norman victory.",
+          "era": "C6"
+        }
+      ]
+    },
+    {
+      "setNum": 6,
+      "badge": "MIXED",
+      "title": "Set 6: Aftermath & Mixed Challenge",
+      "subtitle": "Criterion 7 & synoptic links across c1066–c1100",
+      "questions": [
+        {
+          "id": "q_51",
+          "num": 51,
+          "q": "Which Channel cliff fort did William capture straight after Hastings?",
+          "aHtml": "<b>Dover</b>, locking Normandy supply lines.",
+          "era": "C7"
+        },
+        {
+          "id": "q_52",
+          "num": 52,
+          "q": "Which city surrendered England’s royal silver treasury to William?",
+          "aHtml": "<b>Winchester</b>, the ancient Saxon capital.",
+          "era": "C7"
+        },
+        {
+          "id": "q_53",
+          "num": 53,
+          "q": "Where did Edgar Ætheling and surviving earls formally submit in December?",
+          "aHtml": "Submitted at <b>Berkhamsted</b> outside London.",
+          "era": "C7"
+        },
+        {
+          "id": "q_54",
+          "num": 54,
+          "q": "Where and when was William crowned King of England?",
+          "aHtml": "<b>Westminster Abbey</b> on 25 December 1066.",
+          "era": "C7"
+        },
+        {
+          "id": "q_55",
+          "num": 55,
+          "q": "Roughly how many Norman castles rose after Hastings to hold England?",
+          "aHtml": "Over <b>500 motte-and-bailey castles</b>.",
+          "era": "C7"
+        },
+        {
+          "id": "q_56",
+          "num": 56,
+          "q": "Which brutal 1069–70 campaign crushed northern rebellion across Yorkshire?",
+          "aHtml": "The <b>Harrying of the North</b>.",
+          "era": "C7"
+        },
+        {
+          "id": "q_57",
+          "num": 57,
+          "q": "Which 1085–86 royal survey mapped English landholding after conquest?",
+          "aHtml": "The <b>Domesday Book</b>.",
+          "era": "C7"
+        },
+        {
+          "id": "q_58",
+          "num": 58,
+          "q": "By 1086, roughly what share of English land remained Anglo-Saxon?",
+          "aHtml": "<b>Under 5%</b> remained in Saxon hands.",
+          "era": "C7"
+        },
+        {
+          "id": "q_59",
+          "num": 59,
+          "q": "Which Norman Archbishop replaced Stigand to reform English monasteries?",
+          "aHtml": "<b>Archbishop Lanfranc</b> enforcing synods and celibacy.",
+          "era": "C7"
+        },
+        {
+          "id": "q_60",
+          "num": 60,
+          "q": "In what approximate year was William’s penance monastery consecrated under Rufus?",
+          "aHtml": "Around <b>1094</b> under King William II.",
+          "era": "C7"
+        }
+      ]
+    }
+  ],
+  "source_plates": [
+    {
+      "id": "plate_1",
+      "imageUrl": "/images/aqa_norman_england/l01_bayeux_harold_coronation.jpg",
+      "title": "Harold’s Coronation (Scene 30)",
+      "caption": "Bayeux Tapestry (c. 1070s). Shows Stigand beside crowned Harold — framing contested 1066 legitimacy.",
+      "examHook": "Use for Criterion 6: Bayeux shows Archbishop Stigand beside crowned Harold to frame Harold’s accession as contested in papal eyes.",
+      "rightsBadge": "Public Domain Archive"
+    },
+    {
+      "id": "plate_2",
+      "imageUrl": "/images/aqa_norman_england/ki_harald_hardrada.jpg",
+      "title": "Stamford Bridge (25 Sept)",
+      "caption": "Peter Nicolai Arbo (1870). Illustrates the Viking threat that exhausted Harold before racing south.",
+      "examHook": "Use for Criterion 1 & 5: Stamford Bridge (25 Sept) explains why Harold fought Hastings exhausted and without northern levies.",
+      "rightsBadge": "Public Domain Archive"
+    },
+    {
+      "id": "plate_3",
+      "imageUrl": "/images/aqa_norman_england/l02_bayeux_norman_fleet.jpg",
+      "title": "Landing at Pevensey (Scene 38)",
+      "caption": "Bayeux Tapestry (c. 1070s). Norman warhorses & ships crossing unopposed (“AD PEVENE[S]”).",
+      "examHook": "Use for Criterion 1 & 4: unopposed landing at Pevensey (28 Sept) showed William’s disciplined logistics and Harold’s disbanded fyrd.",
+      "rightsBadge": "Public Domain Archive"
+    },
+    {
+      "id": "plate_4",
+      "imageUrl": "/images/aqa_norman_england/l02_bayeux_hastings_motte.jpg",
+      "title": "Hastings Fort (Scene 45)",
+      "caption": "Bayeux Tapestry (c. 1070s). Norman troops raising the timber motte-and-bailey castle at Hastings.",
+      "examHook": "Use for Criterion 4: pre-cut timber motte-and-bailey construction at Hastings secured Norman supply lines and baited Harold south.",
+      "rightsBadge": "Public Domain Archive"
+    },
+    {
+      "id": "plate_5",
+      "imageUrl": "/images/aqa_norman_england/l02_bayeux_william_unmasks.jpg",
+      "title": "William’s Helmet Rally (Scene 55)",
+      "caption": "Bayeux Tapestry (c. 1070s). Duke William lifting his nasal helmet to stop Breton cavalry panic.",
+      "examHook": "Use for Criterion 5: lifting his nasal helmet to stop Breton panic proves William’s personal nerve kept combined arms intact.",
+      "rightsBadge": "Public Domain Archive"
+    },
+    {
+      "id": "plate_6",
+      "imageUrl": "/images/aqa_norman_england/l02_bayeux_harold_death.jpg",
+      "title": "Harold’s Fall (Scene 57)",
+      "caption": "Bayeux Tapestry (c. 1070s). “Harold Rex Interfectus Est” — collapse of English resistance at dusk.",
+      "examHook": "Use for Criterion 5 & 6: Bayeux Scene 57 (“Harold Rex Interfectus Est”) marks resistance collapse — treat exact death method cautiously.",
+      "rightsBadge": "Public Domain Archive"
+    },
+    {
+      "id": "plate_7",
+      "imageUrl": "/images/aqa_norman_england/he_2027_battle_abbey_pd.jpg",
+      "title": "Battle Abbey Ruins (1865)",
+      "caption": "1865 engraving of later Victorian Abbot’s Hall over Battle Abbey ruins. Tradition & the Battle Abbey Chronicle place the high altar over Harold’s fall.",
+      "examHook": "Use for Criterion 6 & 7: qualify carefully that tradition and the Battle Abbey Chronicle place the high altar where Harold fell.",
+      "rightsBadge": "Public Domain Archive"
+    }
   ]
 }

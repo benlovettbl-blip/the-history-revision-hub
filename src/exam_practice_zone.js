@@ -916,6 +916,7 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
       </div>
 
       <div id="epz-controls" ${examBank.length === 0 ? 'style="display:none;"' : ''}>
+        <div id="epz-aqa-p2b-skills-slot"></div>
         ${isOcrUnit ? `
         <!-- OCR J198 Practice Bank Banner -->
         <div style="background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%); border: 1.5px solid #bfdbfe; border-radius: 12px; padding: 10px 16px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
@@ -1045,6 +1046,19 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
   };
 
   // 4. Elements
+  if (
+    activeUnitIdForZone === 'aqa_elizabethan_england' ||
+    activeUnitIdForZone === 'aqa_norman_england'
+  ) {
+    const p2bSlot = document.getElementById('epz-aqa-p2b-skills-slot');
+    if (p2bSlot) {
+      import('./aqa_paper2b_skills_lab.js')
+        .then(({ mountAqaPaper2BSkillsLab }) => {
+          if (p2bSlot.isConnected) mountAqaPaper2BSkillsLab(p2bSlot, activeUnitIdForZone);
+        })
+        .catch((err) => console.warn('AQA Paper 2B Skills Lab load failed:', err));
+    }
+  }
   let currentSelectedType = 'all';
   const typePills = document.getElementById('epz-type-pills');
   const specificFilter = document.getElementById('epz-specific-filter');

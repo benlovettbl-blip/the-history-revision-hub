@@ -1968,6 +1968,20 @@ async function mountActiveTabContent(options = {}) {
       bpMount.innerHTML = renderBlueprintStripHTML(unitId, specProgress);
     }
 
+    const aqaSkillsMount = document.getElementById('ehub-aqa-p2b-skills-mount');
+    if (aqaSkillsMount) {
+      if (unitId === 'aqa_elizabethan_england' || unitId === 'aqa_norman_england') {
+        if (aqaSkillsMount.dataset.mountedUnit !== unitId) {
+          aqaSkillsMount.dataset.mountedUnit = unitId;
+          const { mountAqaPaper2BSkillsLab } = await import('./aqa_paper2b_skills_lab.js');
+          mountAqaPaper2BSkillsLab(aqaSkillsMount, unitId);
+        }
+      } else {
+        delete aqaSkillsMount.dataset.mountedUnit;
+        aqaSkillsMount.innerHTML = '';
+      }
+    }
+
     const bp = PAPER_BLUEPRINTS[unitId] || PAPER_BLUEPRINTS.cme_new;
     const activeSlot = bp.slots.find((s) => s.id === hubState.activeSlotId) || null;
 
@@ -2118,6 +2132,7 @@ function renderHubShellDOM(mainEl) {
 
       <div id="ehub-panel-questions">
         <div id="ehub-blueprint-mount"></div>
+        <div id="ehub-aqa-p2b-skills-mount"></div>
         <div id="ehub-trainer-mount"></div>
       </div>
 

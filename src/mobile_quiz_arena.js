@@ -11,6 +11,7 @@ import {
 } from './mobile_gamification.js';
 import { recordRetrievalXp, recordFlashcardCardMastery } from './engine/study_xp_tracker.js';
 import { notifyLessonProgressUpdated } from './engine/lesson_progress.js';
+import { filterAqaHeLessonQuiz } from './engine/aqa_he_cohort_filter.js';
 import './mobile_quiz_arena.css';
 import './engine/confidence_calibration.css';
 import { state } from './state.js';
@@ -167,7 +168,11 @@ function extractMcqPool(unitId, unitData, lessonScope = 'all') {
   targetLessons.forEach(({ lesson, index }) => {
     const lessonTitle = lesson.title || `Lesson ${index + 1}`;
     const lessonId = lesson.id || `lesson_${index + 1}`;
-    const rawQuiz = lesson.quiz || lesson.quick_quiz || lesson.quiz_questions || [];
+    const rawQuiz = filterAqaHeLessonQuiz(
+      unitId,
+      lessonId,
+      lesson.quiz || lesson.quick_quiz || lesson.quiz_questions || [],
+    );
 
     const beforeLessonCount = pool.length;
     if (Array.isArray(rawQuiz)) {

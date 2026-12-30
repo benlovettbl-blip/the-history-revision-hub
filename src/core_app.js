@@ -21,6 +21,7 @@ import { renderKeyTopicLessonsHTML } from './lesson_cards.js';
 import { resolveAudioUrl } from './engine/assets.js';
 import { getNormalizedExamQuestions, hasLessonExamPractice } from './engine/exam_practice_adapter.js';
 import { notifyLessonProgressUpdated } from './engine/lesson_progress.js';
+import { filterAqaHeLessonQuiz } from './engine/aqa_he_cohort_filter.js';
 
 window.examTimers = {};
 
@@ -1929,7 +1930,11 @@ window.startQuiz = function (lessonId, isFullscreen = false) {
   }
   if (!lesson) return;
 
-  const rawQuiz = lesson.quiz || lesson.quick_quiz || lesson.quiz_questions || [];
+  const rawQuiz = filterAqaHeLessonQuiz(
+    unitData.id || window.currentUnitId || '',
+    lesson.id || lessonId,
+    lesson.quiz || lesson.quick_quiz || lesson.quiz_questions || [],
+  );
   if (!rawQuiz || rawQuiz.length === 0) return;
 
   // Set topic badge with clean concise Key Topic text for mobile

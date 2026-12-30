@@ -36,6 +36,82 @@ function esc(val) {
     .replace(/'/g, '&#39;');
 }
 
+function renderBoldSafeHtml(val) {
+  return esc(val)
+    .replace(/&lt;b&gt;/gi, '<strong>')
+    .replace(/&lt;\/b&gt;/gi, '</strong>');
+}
+
+function loadRecallProgress(siteId) {
+  try {
+    const raw = sessionStorage.getItem(`hh_aqa_he_recall_${siteId}`);
+    if (!raw) return { got: [], missed: [] };
+    const p = JSON.parse(raw);
+    return {
+      got: Array.isArray(p?.got) ? p.got : [],
+      missed: Array.isArray(p?.missed) ? p.missed : [],
+    };
+  } catch (e) {
+    return { got: [], missed: [] };
+  }
+}
+
+function saveRecallProgress(siteId, gotIds, missedIds) {
+  try {
+    sessionStorage.setItem(
+      `hh_aqa_he_recall_${siteId}`,
+      JSON.stringify({
+        got: Array.from(new Set(gotIds)),
+        missed: Array.from(new Set(missedIds)),
+      })
+    );
+  } catch (e) {}
+}
+
+function openPlateLightbox(plate) {
+  if (typeof document === 'undefined' || !plate?.imageUrl) return;
+  document.getElementById('aqa-he-plate-lightbox')?.remove();
+  const dlg = document.createElement('dialog');
+  dlg.id = 'aqa-he-plate-lightbox';
+  dlg.className = 'aqa-he-plate-dialog';
+  dlg.setAttribute('aria-label', plate.title || 'Historical Plate');
+  dlg.setAttribute('closedby', 'any');
+  dlg.innerHTML = `
+    <div class="aqa-he-plate-dialog-shell">
+      <div class="aqa-he-plate-dialog-head">
+        <div>
+          <span class="aqa-he-plate-badge">${esc(plate.rightsBadge || 'Public Domain Archive')}</span>
+          <h3>${esc(plate.title)}</h3>
+        </div>
+        <button type="button" class="aqa-he-plate-close" aria-label="Close plate viewer" autofocus>
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i> Close
+        </button>
+      </div>
+      <div class="aqa-he-plate-dialog-imgwrap">
+        <img src="${esc(plate.imageUrl)}" alt="${esc(plate.title)}" />
+      </div>
+      <div class="aqa-he-plate-dialog-body">
+        <p class="aqa-he-plate-dialog-cap">${esc(plate.caption || '')}</p>
+        ${plate.examHook ? `<div class="aqa-he-plate-dialog-hook"><strong>How to use in Q4 (16 marks):</strong> ${esc(plate.examHook)}</div>` : ''}
+      </div>
+    </div>
+  `;
+  const closeDlg = () => {
+    try {
+      if (dlg.open) dlg.close();
+    } catch (e) {}
+    dlg.remove();
+  };
+  dlg.addEventListener('close', () => dlg.remove());
+  dlg.addEventListener('click', (ev) => {
+    if (ev.target === dlg) closeDlg();
+  });
+  dlg.querySelector('.aqa-he-plate-close')?.addEventListener('click', closeDlg);
+  document.body.appendChild(dlg);
+  if (typeof dlg.showModal === 'function') dlg.showModal();
+  else dlg.setAttribute('open', '');
+}
+
 function formatAudioTime(sec) {
   const s = Math.max(0, Math.floor(Number(sec) || 0));
   const m = Math.floor(s / 60);
@@ -217,7 +293,14 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     challengeIdx: 0,
     challengeStep: 'locate', // 'locate' | 'link' | 'complete'
     challengeFeedback: null,
-    // Context (5 Lenses & Linker) state
+    // 60-Q Book Flash-Recall sub-mode inside Site Quiz
+    quizSubMode: 'inspector', // 'inspector' | 'recall'
+    recallSetIdx: 0, // 0..5 or -1 for Missed Review
+    recallCardIdx: 0,
+    recallRevealed: false,
+    recallGotIds: [],
+    recallMissedIds: [],
+    // Context (7 Criteria, Linker & Archival Plates) state
     activeLensIdx: 0,
     showAllLenses: false,
     // Linker state
@@ -307,6 +390,13 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
       const { hotspots } = getActivePhaseAndHotspots();
       studioState.activePinId = hotspots[0]?.id || null;
       studioState.unlockedSeals = loadSavedSeals(meta.siteId);
+      const recallProg = loadRecallProgress(meta.siteId);
+      studioState.recallGotIds = recallProg.got;
+      studioState.recallMissedIds = recallProg.missed;
+      studioState.recallSetIdx = 0;
+      studioState.recallCardIdx = 0;
+      studioState.recallRevealed = false;
+      studioState.quizSubMode = 'inspector';
       studioState.challengeIdx = Math.min(
         studioState.unlockedSeals.length,
         Math.max(0, (data.inspector_missions || []).length - 1)
@@ -998,6 +1088,145 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
               : ''
           }
         </div>
+        ${
+          Array.isArray(data.source_plates) && data.source_plates.length > 0
+            ? `
+          <div class="aqa-he-plates-section">
+            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+              <strong style="font-size:0.9rem;color:#2e1065;">3. Contemporary Sources &amp; Archival Plates (${data.source_plates.length})</strong>
+              <span style="font-size:0.74rem;font-weight:700;color:#64748b;">Tap any plate to zoom full screen</span>
+            </div>
+            <p style="margin:0 0 11px 0;font-size:0.84rem;color:#334155;">
+              Genuine Public Domain paintings, engravings, and charts matching your 2027 edition — use these physical details as concrete AO1 evidence.
+            </p>
+            <div class="aqa-he-plates-grid">
+              ${data.source_plates
+                .map(
+                  (pl, idx) => `
+                <article class="aqa-he-plate-card">
+                  <button type="button" class="aqa-he-plate-thumb-btn" data-he-action="open-plate" data-plate-idx="${idx}" aria-label="Zoom ${esc(pl.title)}">
+                    <img src="${esc(pl.imageUrl)}" alt="${esc(pl.title)}" loading="lazy" />
+                    <span class="aqa-he-plate-zoom-tag"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Zoom</span>
+                  </button>
+                  <div class="aqa-he-plate-meta">
+                    <div class="aqa-he-plate-title">${esc(pl.title)}</div>
+                    <p class="aqa-he-plate-cap">${esc(pl.caption)}</p>
+                    ${pl.examHook ? `<div class="aqa-he-plate-hook"><strong>Q4 Hook:</strong> ${esc(pl.examHook)}</div>` : ''}
+                  </div>
+                </article>
+              `
+                )
+                .join('')}
+            </div>
+          </div>
+        `
+            : ''
+        }
+      </div>
+    `;
+  }
+
+  function renderRapidRecallQuizView() {
+    const data = studioState.siteData;
+    const sets = Array.isArray(data?.rapid_recall_quiz) ? data.rapid_recall_quiz : [];
+    if (sets.length === 0) {
+      return `<div class="aqa-he-workbench"><p style="color:#64748b;">Rapid-recall book questions are available for 2027 editions.</p></div>`;
+    }
+    const allQs = sets.flatMap((s) => (s.questions || []).map((q) => ({ ...q, setTitle: s.title, badge: s.badge })));
+    const isMissedMode = studioState.recallSetIdx === -1;
+    const activeSet = isMissedMode ? null : sets[studioState.recallSetIdx] || sets[0];
+    const deck = isMissedMode
+      ? allQs.filter((q) => studioState.recallMissedIds.includes(q.id))
+      : activeSet?.questions || [];
+    const safeIdx = deck.length > 0 ? Math.min(Math.max(0, studioState.recallCardIdx), deck.length - 1) : 0;
+    const curQ = deck[safeIdx] || null;
+    const totalGot = studioState.recallGotIds.length;
+    const totalMissed = studioState.recallMissedIds.length;
+    const setGotCount = deck.filter((q) => studioState.recallGotIds.includes(q.id)).length;
+    const curStatus = curQ
+      ? studioState.recallGotIds.includes(curQ.id)
+        ? 'got'
+        : studioState.recallMissedIds.includes(curQ.id)
+          ? 'missed'
+          : ''
+      : '';
+
+    return `
+      <div class="aqa-he-workbench aqa-he-recall-wrap">
+        <div class="aqa-he-recall-top">
+          <div>
+            <strong style="font-size:0.94rem;color:#2e1065;">60-Question Book Flash-Recall (${totalGot}/${allQs.length} locked in)</strong>
+            <p style="margin:2px 0 0 0;font-size:0.82rem;color:#475569;">Matches the 6 Rapid-Recall Quiz Sets in your 2027 book — say the bolded keyword aloud before revealing.</p>
+          </div>
+          <button type="button" class="aqa-he-btn-secondary" style="padding:6px 10px;font-size:0.76rem;min-height:36px;" data-he-action="reset-recall-set">
+            <i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Reset ${isMissedMode ? 'All' : 'Set'}
+          </button>
+        </div>
+
+        <div class="aqa-he-recall-sets" role="tablist" aria-label="Recall Question Sets">
+          ${sets
+            .map((s, idx) => {
+              const sGot = (s.questions || []).filter((q) => studioState.recallGotIds.includes(q.id)).length;
+              return `
+              <button type="button" class="aqa-he-lens-pill ${!isMissedMode && idx === studioState.recallSetIdx ? 'is-active' : ''}" data-he-action="pick-recall-set" data-set-idx="${idx}">
+                ${esc(s.badge)} (${sGot}/${(s.questions || []).length})
+              </button>`;
+            })
+            .join('')}
+          <button type="button" class="aqa-he-lens-pill ${isMissedMode ? 'is-active' : ''}" data-he-action="pick-recall-set" data-set-idx="-1">
+            <i class="fa-solid fa-rotate" aria-hidden="true"></i> Missed (${totalMissed})
+          </button>
+        </div>
+
+        ${
+          !curQ
+            ? `<div class="aqa-he-feedback-banner is-ok" style="margin-top:10px;">
+                ${isMissedMode ? 'Zero missed questions right now — pick any Set above to test yourself!' : 'No questions in this set.'}
+              </div>`
+            : `
+          <div class="aqa-he-recall-card ${curStatus ? `is-${curStatus}` : ''}">
+            <div class="aqa-he-recall-card-meta">
+              <span class="aqa-he-recall-pill">${esc(isMissedMode ? curQ.badge : activeSet.badge)} &middot; Q${safeIdx + 1} of ${deck.length}</span>
+              <span class="aqa-he-recall-score">${isMissedMode ? `${totalMissed} to review` : `Set score: ${setGotCount}/${deck.length}`}</span>
+            </div>
+            <div class="aqa-he-recall-set-sub">${esc(isMissedMode ? curQ.setTitle : activeSet.title)}</div>
+            <h4 class="aqa-he-recall-q">${esc(curQ.q)}</h4>
+
+            ${
+              studioState.recallRevealed
+                ? `
+              <div class="aqa-he-recall-ans">
+                <div class="aqa-he-recall-ans-lbl"><i class="fa-solid fa-key" aria-hidden="true"></i> Mark-Bearing Keyword</div>
+                <p>${renderBoldSafeHtml(curQ.aHtml)}</p>
+              </div>
+              <div class="aqa-he-recall-grade-row">
+                <button type="button" class="aqa-he-recall-btn is-got ${curStatus === 'got' ? 'is-picked' : ''}" data-he-action="grade-recall" data-grade="got" data-qid="${esc(curQ.id)}">
+                  <i class="fa-solid fa-check" aria-hidden="true"></i> Got It
+                </button>
+                <button type="button" class="aqa-he-recall-btn is-missed ${curStatus === 'missed' ? 'is-picked' : ''}" data-he-action="grade-recall" data-grade="missed" data-qid="${esc(curQ.id)}">
+                  <i class="fa-solid fa-rotate" aria-hidden="true"></i> Review Again
+                </button>
+              </div>
+            `
+                : `
+              <button type="button" class="aqa-he-recall-reveal-btn" data-he-action="reveal-recall">
+                <i class="fa-solid fa-eye" aria-hidden="true"></i> Reveal Bolded Answer
+              </button>
+            `
+            }
+
+            <div class="aqa-he-recall-nav">
+              <button type="button" class="aqa-he-btn-secondary" data-he-action="step-recall" data-delta="-1" ${safeIdx <= 0 ? 'disabled' : ''}>
+                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i> Prev
+              </button>
+              <span style="font-size:0.78rem;font-weight:700;color:#64748b;">Card ${safeIdx + 1} / ${deck.length}</span>
+              <button type="button" class="aqa-he-btn-secondary" data-he-action="step-recall" data-delta="1" ${safeIdx >= deck.length - 1 ? 'disabled' : ''}>
+                Next <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        `
+        }
       </div>
     `;
   }
@@ -1246,6 +1475,26 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
       if (studioState.mode === 'tour') {
         viewHtml = renderCinemaTourSection(phase, imageUrl, imageAlt, hotspots);
       } else if (studioState.mode === 'quiz') {
+        const hasRecallSets = Array.isArray(data.rapid_recall_quiz) && data.rapid_recall_quiz.length > 0;
+        const totalRecallQs = hasRecallSets
+          ? data.rapid_recall_quiz.reduce((s, sec) => s + (sec.questions || []).length, 0)
+          : 0;
+        const quizSubBarHtml = hasRecallSets
+          ? `
+            <div class="aqa-he-quiz-subbar" role="tablist" aria-label="Quiz Mode">
+              <button type="button" class="aqa-he-quiz-subbtn ${studioState.quizSubMode === 'inspector' ? 'is-active' : ''}" data-he-action="set-quiz-submode" data-submode="inspector">
+                <i class="fa-solid fa-map-pin" aria-hidden="true"></i> Map Inspector (${studioState.unlockedSeals.length}/${(data.inspector_missions || []).length})
+              </button>
+              <button type="button" class="aqa-he-quiz-subbtn ${studioState.quizSubMode === 'recall' ? 'is-active' : ''}" data-he-action="set-quiz-submode" data-submode="recall">
+                <i class="fa-solid fa-bolt" aria-hidden="true"></i> ${totalRecallQs}-Q Book Recall (${studioState.recallGotIds.length}/${totalRecallQs})
+              </button>
+            </div>
+          `
+          : '';
+
+        if (hasRecallSets && studioState.quizSubMode === 'recall') {
+          viewHtml = `${quizSubBarHtml}${renderRapidRecallQuizView()}`;
+        } else {
         const phaseBarHtml =
           data.mode === 'battle' && Array.isArray(data.phases) && data.phases.length > 0
             ? `
@@ -1287,6 +1536,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
           .join('');
 
         viewHtml = `
+          ${quizSubBarHtml}
           <div class="aqa-he-workspace">
             <div class="aqa-he-viewport-col">
               ${phaseBarHtml}
@@ -1309,6 +1559,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
             </div>
           </div>
         `;
+        }
       } else if (studioState.mode === 'context') {
         viewHtml = renderContextView();
       } else {
@@ -1851,6 +2102,92 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
         }
         if (action === 'toggle-all-lenses') {
           studioState.showAllLenses = !studioState.showAllLenses;
+          render();
+          return;
+        }
+
+        if (action === 'open-plate') {
+          const idx = Number(el.getAttribute('data-plate-idx') || 0);
+          const pl = (data?.source_plates || [])[idx];
+          if (pl) openPlateLightbox(pl);
+          return;
+        }
+
+        if (action === 'set-quiz-submode') {
+          studioState.quizSubMode = el.getAttribute('data-submode') || 'inspector';
+          render();
+          return;
+        }
+
+        if (action === 'pick-recall-set') {
+          studioState.recallSetIdx = Number(el.getAttribute('data-set-idx') || 0);
+          studioState.recallCardIdx = 0;
+          studioState.recallRevealed = false;
+          render();
+          return;
+        }
+
+        if (action === 'reveal-recall') {
+          studioState.recallRevealed = true;
+          render();
+          return;
+        }
+
+        if (action === 'grade-recall') {
+          const grade = el.getAttribute('data-grade');
+          const qid = el.getAttribute('data-qid');
+          const meta = getActiveSiteMeta();
+          if (qid) {
+            if (grade === 'got') {
+              studioState.recallGotIds = Array.from(new Set([...studioState.recallGotIds, qid]));
+              studioState.recallMissedIds = studioState.recallMissedIds.filter((id) => id !== qid);
+            } else {
+              studioState.recallMissedIds = Array.from(new Set([...studioState.recallMissedIds, qid]));
+              studioState.recallGotIds = studioState.recallGotIds.filter((id) => id !== qid);
+            }
+            if (meta?.siteId) saveRecallProgress(meta.siteId, studioState.recallGotIds, studioState.recallMissedIds);
+            // Auto-advance smoothly to next card in deck
+            const sets = Array.isArray(data?.rapid_recall_quiz) ? data.rapid_recall_quiz : [];
+            const deckLen =
+              studioState.recallSetIdx === -1
+                ? studioState.recallMissedIds.length
+                : (sets[studioState.recallSetIdx]?.questions || []).length;
+            if (studioState.recallCardIdx + 1 < deckLen) {
+              studioState.recallCardIdx += 1;
+            }
+            studioState.recallRevealed = false;
+          }
+          render();
+          return;
+        }
+
+        if (action === 'step-recall') {
+          const delta = Number(el.getAttribute('data-delta') || 0);
+          const sets = Array.isArray(data?.rapid_recall_quiz) ? data.rapid_recall_quiz : [];
+          const deckLen =
+            studioState.recallSetIdx === -1
+              ? studioState.recallMissedIds.length
+              : (sets[studioState.recallSetIdx]?.questions || []).length;
+          studioState.recallCardIdx = Math.max(0, Math.min(Math.max(0, deckLen - 1), studioState.recallCardIdx + delta));
+          studioState.recallRevealed = false;
+          render();
+          return;
+        }
+
+        if (action === 'reset-recall-set') {
+          const meta = getActiveSiteMeta();
+          const sets = Array.isArray(data?.rapid_recall_quiz) ? data.rapid_recall_quiz : [];
+          if (studioState.recallSetIdx === -1) {
+            studioState.recallGotIds = [];
+            studioState.recallMissedIds = [];
+          } else {
+            const setIds = new Set((sets[studioState.recallSetIdx]?.questions || []).map((q) => q.id));
+            studioState.recallGotIds = studioState.recallGotIds.filter((id) => !setIds.has(id));
+            studioState.recallMissedIds = studioState.recallMissedIds.filter((id) => !setIds.has(id));
+          }
+          studioState.recallCardIdx = 0;
+          studioState.recallRevealed = false;
+          if (meta?.siteId) saveRecallProgress(meta.siteId, studioState.recallGotIds, studioState.recallMissedIds);
           render();
           return;
         }

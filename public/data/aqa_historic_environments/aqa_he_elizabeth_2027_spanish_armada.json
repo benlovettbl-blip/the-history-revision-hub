@@ -498,5 +498,533 @@
       "weak": "Queen Elizabeth visited Tilbury Fort in August 1588 to give a speech to soldiers.",
       "upgrade": "Elizabeth’s Tilbury appearance on 9 Aug OS (19 Aug NS) alongside militia defences projected fearless Protestant majesty and cemented domestic loyalty just as Gravelines ended invasion peril."
     }
+  ],
+  "rapid_recall_quiz": [
+    {
+      "setNum": 1,
+      "badge": "SET 1",
+      "title": "Set 1: Location, Shoals & Weather",
+      "subtitle": "Criterion 1 — Channel chokepoints, Flemish sands & Atlantic storm coasts",
+      "questions": [
+        {
+          "id": "q_1",
+          "num": 1,
+          "q": "Roughly how wide is the Strait of Dover chokepoint between England and France?",
+          "aHtml": "About <b>21 miles</b> wide, close to English ports.",
+          "era": "C1"
+        },
+        {
+          "id": "q_2",
+          "num": 2,
+          "q": "Which harbour did Howard and Drake warp out of against the tide on 30 July 1588?",
+          "aHtml": "<b>Plymouth Sound</b>, escaping under night cover.",
+          "era": "C1"
+        },
+        {
+          "id": "q_3",
+          "num": 3,
+          "q": "What wind direction normally dominated the English Channel in summer 1588?",
+          "aHtml": "Prevailing <b>south-westerly</b> winds blowing east.",
+          "era": "C1"
+        },
+        {
+          "id": "q_4",
+          "num": 4,
+          "q": "What vital naval facility did Spain lack between Lisbon and Antwerp?",
+          "aHtml": "A friendly <b>deep-water northern port</b> for shelter.",
+          "era": "C1"
+        },
+        {
+          "id": "q_5",
+          "num": 5,
+          "q": "Why could deep Spanish galleons not sail right into Dunkirk?",
+          "aHtml": "Blocked by <b>shallow Flemish sandbanks</b> off shore.",
+          "era": "C1"
+        },
+        {
+          "id": "q_6",
+          "num": 6,
+          "q": "Which sheltered English waters were probed by Spain on 3–4 August 1588?",
+          "aHtml": "The Solent beside the <b>Isle of Wight</b>.",
+          "era": "C1"
+        },
+        {
+          "id": "q_7",
+          "num": 7,
+          "q": "Which long sea route was the beaten Armada forced to sail home?",
+          "aHtml": "North past <b>Scotland and Ireland</b> in autumn.",
+          "era": "C1"
+        },
+        {
+          "id": "q_8",
+          "num": 8,
+          "q": "Roughly how many Spanish ships wrecked in September gales off northern coasts?",
+          "aHtml": "Over <b>24 vessels</b> smashed onto rocky shores.",
+          "era": "C1"
+        },
+        {
+          "id": "q_9",
+          "num": 9,
+          "q": "Why did wrecked Spanish sailors face immediate danger ashore in Ireland?",
+          "aHtml": "England ruled there with <b>hostile garrisons</b>.",
+          "era": "C1"
+        },
+        {
+          "id": "q_10",
+          "num": 10,
+          "q": "What major mapping weakness plagued Spanish captains fleeing through the North Atlantic?",
+          "aHtml": "<b>Inaccurate charts</b> of Scottish and Irish reefs.",
+          "era": "C1"
+        }
+      ]
+    },
+    {
+      "setNum": 2,
+      "badge": "SET 2",
+      "title": "Set 2: Function, Strategy & Dutch Alliance",
+      "subtitle": "Criterion 2 — Escort mission, Treaty of Nonsuch & home defence",
+      "questions": [
+        {
+          "id": "q_11",
+          "num": 11,
+          "q": "What was the core purpose of Philip II’s 1588 Armada fleet?",
+          "aHtml": "A <b>floating escort</b> protecting Parma’s invasion troops.",
+          "era": "C2"
+        },
+        {
+          "id": "q_12",
+          "num": 12,
+          "q": "Roughly how many troops stood ready to embark at Dunkirk in August 1588?",
+          "aHtml": "About <b>17,000 troops</b> waiting to cross.",
+          "era": "C2"
+        },
+        {
+          "id": "q_13",
+          "num": 13,
+          "q": "How large was the Duke of Parma’s wider Army of Flanders?",
+          "aHtml": "Roughly <b>27,000 veteran soldiers</b> in Flanders.",
+          "era": "C2"
+        },
+        {
+          "id": "q_14",
+          "num": 14,
+          "q": "Which August 1585 treaty tied England directly to Dutch Protestant rebels?",
+          "aHtml": "The <b>Treaty of Nonsuch</b> (1585).",
+          "era": "C2"
+        },
+        {
+          "id": "q_15",
+          "num": 15,
+          "q": "Which Dutch rebel admiral blockaded Parma outside Dunkirk?",
+          "aHtml": "<b>Justin of Nassau</b> patrolling shallow creeks.",
+          "era": "C2"
+        },
+        {
+          "id": "q_16",
+          "num": 16,
+          "q": "What type of shallow-draught warships did Dutch blockaders use off Flanders?",
+          "aHtml": "Flat-bottomed <b>Dutch flyboats</b> crossing shoals.",
+          "era": "C2"
+        },
+        {
+          "id": "q_17",
+          "num": 17,
+          "q": "What simple goal did England need to achieve to stop invasion?",
+          "aHtml": "<b>Block the rendezvous</b> between fleet and army.",
+          "era": "C2"
+        },
+        {
+          "id": "q_18",
+          "num": 18,
+          "q": "What nationwide early-warning system linked Cornwall to London in 1588?",
+          "aHtml": "A chain of hilltop <b>warning beacons</b>.",
+          "era": "C2"
+        },
+        {
+          "id": "q_19",
+          "num": 19,
+          "q": "Which English minister led Privy Council spy networks and warning intelligence?",
+          "aHtml": "<b>Sir Francis Walsingham</b> alongside Lord Burghley.",
+          "era": "C2"
+        },
+        {
+          "id": "q_20",
+          "num": 20,
+          "q": "Which defensive river obstacle guarded the Thames estuary beside Tilbury Fort?",
+          "aHtml": "An earthwork fort and <b>river chain boom</b>.",
+          "era": "C2"
+        }
+      ]
+    },
+    {
+      "setNum": 3,
+      "badge": "SET 3",
+      "title": "Set 3: Structure, Crescent & Calais Fireships",
+      "subtitle": "Criterion 3 — Fleet sizes, defensive formation & midnight scatter",
+      "questions": [
+        {
+          "id": "q_21",
+          "num": 21,
+          "q": "Approximately how many ships sailed from Lisbon in the 1588 Spanish Armada?",
+          "aHtml": "Around <b>130 ships</b> of mixed speed.",
+          "era": "C3"
+        },
+        {
+          "id": "q_22",
+          "num": 22,
+          "q": "How wide did Medina Sidonia’s defensive Spanish crescent stretch?",
+          "aHtml": "A tight <b>7-mile crescent</b> formation.",
+          "era": "C3"
+        },
+        {
+          "id": "q_23",
+          "num": 23,
+          "q": "Which vulnerable Spanish vessels hid inside the middle of the crescent?",
+          "aHtml": "Slow <b>supply hulks</b> carrying land gear.",
+          "era": "C3"
+        },
+        {
+          "id": "q_24",
+          "num": 24,
+          "q": "What combat tactic did tall Spanish ships hope to force in battle?",
+          "aHtml": "Close <b>grappling and boarding</b> by soldiers.",
+          "era": "C3"
+        },
+        {
+          "id": "q_25",
+          "num": 25,
+          "q": "What tactical term describes England’s upwind position behind the Armada?",
+          "aHtml": "Holding the <b>weather gauge</b> upwind.",
+          "era": "C3"
+        },
+        {
+          "id": "q_26",
+          "num": 26,
+          "q": "Approximately how many royal warships formed the core of Howard’s fleet?",
+          "aHtml": "Around <b>34 royal warships</b> plus merchantmen.",
+          "era": "C3"
+        },
+        {
+          "id": "q_27",
+          "num": 27,
+          "q": "How many blazing English fireships drifted into Calais on 7–8 August?",
+          "aHtml": "<b>8 pitch-soaked hulks</b> sent at midnight.",
+          "era": "C3"
+        },
+        {
+          "id": "q_28",
+          "num": 28,
+          "q": "How many Spanish vessels actually burned at Calais Roads?",
+          "aHtml": "<b>None — zero</b> hulls caught fire.",
+          "era": "C3"
+        },
+        {
+          "id": "q_29",
+          "num": 29,
+          "q": "What critical piece of gear did panicked Spanish captains hack away at Calais?",
+          "aHtml": "Their heavy <b>anchor cables</b> and anchors.",
+          "era": "C3"
+        },
+        {
+          "id": "q_30",
+          "num": 30,
+          "q": "Why did low English gunpowder fail to save the broken Armada?",
+          "aHtml": "Spain <b>fled north</b> before discovering empty magazines.",
+          "era": "C3"
+        }
+      ]
+    },
+    {
+      "setNum": 4,
+      "badge": "SET 4",
+      "title": "Set 4: Design, Gunnery & Cadiz 1587",
+      "subtitle": "Criterion 4 — Race-built galleons, truck carriages & supply sabotage",
+      "questions": [
+        {
+          "id": "q_31",
+          "num": 31,
+          "q": "Which Treasurer of the Navy reformed English warships from the 1570s?",
+          "aHtml": "<b>Sir John Hawkins</b> leading dockyard reform.",
+          "era": "C4"
+        },
+        {
+          "id": "q_32",
+          "num": 32,
+          "q": "Which master shipwright designed England’s sleek race-built galleons?",
+          "aHtml": "<b>Matthew Baker</b> designing longer hulls.",
+          "era": "C4"
+        },
+        {
+          "id": "q_33",
+          "num": 33,
+          "q": "Name two famous race-built English galleons that fought in 1588.",
+          "aHtml": "<b>Ark Royal</b> and <b>Revenge</b>.",
+          "era": "C4"
+        },
+        {
+          "id": "q_34",
+          "num": 34,
+          "q": "What visual hull change gave race-built ships faster sailing?",
+          "aHtml": "<b>Lower wooden castles</b> and longer keels.",
+          "era": "C4"
+        },
+        {
+          "id": "q_35",
+          "num": 35,
+          "q": "What gun-carriage innovation sped up English reloading at Gravelines?",
+          "aHtml": "Compact <b>four-wheeled truck carriages</b>.",
+          "era": "C4"
+        },
+        {
+          "id": "q_36",
+          "num": 36,
+          "q": "Why were Spanish heavy gun carriages slow during Channel fighting?",
+          "aHtml": "Bulky <b>two-wheeled siege carts</b> meant for land.",
+          "era": "C4"
+        },
+        {
+          "id": "q_37",
+          "num": 37,
+          "q": "Which August coastal battle proved English rapid-fire broadsides decisive?",
+          "aHtml": "The <b>Battle of Gravelines</b> on 8 August.",
+          "era": "C4"
+        },
+        {
+          "id": "q_38",
+          "num": 38,
+          "q": "How many Spanish ships sank or beached directly during Gravelines?",
+          "aHtml": "<b>Five hulls</b> sunk or driven ashore.",
+          "era": "C4"
+        },
+        {
+          "id": "q_39",
+          "num": 39,
+          "q": "Where did Drake raid in April 1587 to delay Spain’s sailing?",
+          "aHtml": "<b>Cadiz harbour</b>, destroying stores and ships.",
+          "era": "C4"
+        },
+        {
+          "id": "q_40",
+          "num": 40,
+          "q": "Which unglamorous item burned at Cadiz caused Spanish food to rot?",
+          "aHtml": "Seasoned oak <b>barrel staves</b> for casks.",
+          "era": "C4"
+        }
+      ]
+    },
+    {
+      "setNum": 5,
+      "badge": "SET 5",
+      "title": "Set 5: Key People & Faith / Propaganda",
+      "subtitle": "Criteria 5 & 6 — Commanders, Tilbury dates & Flavit Jehovah medals",
+      "questions": [
+        {
+          "id": "q_41",
+          "num": 41,
+          "q": "Who served as English Lord High Admiral commanding Ark Royal?",
+          "aHtml": "<b>Charles Howard</b>, Baron Howard of Effingham.",
+          "era": "C5"
+        },
+        {
+          "id": "q_42",
+          "num": 42,
+          "q": "Who replaced the veteran Santa Cruz to command Spain’s Armada?",
+          "aHtml": "The <b>Duke of Medina Sidonia</b>.",
+          "era": "C5"
+        },
+        {
+          "id": "q_43",
+          "num": 43,
+          "q": "Which commander oversaw Tilbury’s militia army (up to 16,000 planned)?",
+          "aHtml": "Robert Dudley, <b>Earl of Leicester</b>.",
+          "era": "C5"
+        },
+        {
+          "id": "q_44",
+          "num": 44,
+          "q": "How did the Privy Council help maintain ships before 1588?",
+          "aHtml": "<b>Burghley and Walsingham</b> coordinated taxes and dockyards.",
+          "era": "C5"
+        },
+        {
+          "id": "q_45",
+          "num": 45,
+          "q": "Which 1587 royal execution pushed Philip II into final invasion plans?",
+          "aHtml": "Execution of <b>Mary, Queen of Scots</b>.",
+          "era": "C6"
+        },
+        {
+          "id": "q_46",
+          "num": 46,
+          "q": "Give both calendar dates for Elizabeth’s Tilbury speech in 1588.",
+          "aHtml": "<b>9 Aug OS</b> (Julian) / <b>19 Aug NS</b> (Gregorian).",
+          "era": "C6"
+        },
+        {
+          "id": "q_47",
+          "num": 47,
+          "q": "What martial garment did Elizabeth wear addressing Tilbury militia?",
+          "aHtml": "A burnished <b>steel breastplate</b> over white velvet.",
+          "era": "C6"
+        },
+        {
+          "id": "q_48",
+          "num": 48,
+          "q": "What Latin motto appeared on Dutch Armada victory medals?",
+          "aHtml": "<b>Flavit Jehovah</b> — God blew and scattered them.",
+          "era": "C6"
+        },
+        {
+          "id": "q_49",
+          "num": 49,
+          "q": "Which London cathedral hosted Elizabeth’s November 1588 thanksgiving service?",
+          "aHtml": "<b>St Paul’s Cathedral</b> hung with banners.",
+          "era": "C6"
+        },
+        {
+          "id": "q_50",
+          "num": 50,
+          "q": "How did most English Catholics respond during the 1588 crisis?",
+          "aHtml": "They stayed <b>loyal to Elizabeth</b> and defended home.",
+          "era": "C6"
+        }
+      ]
+    },
+    {
+      "setNum": 6,
+      "badge": "MIXED",
+      "title": "Set 6: Wider Context & Mixed Challenge",
+      "subtitle": "Criterion 7 & synoptic recall across c1568–1603",
+      "questions": [
+        {
+          "id": "q_51",
+          "num": 51,
+          "q": "Which 1577–80 voyage inflamed Anglo-Spanish silver rivalry before 1588?",
+          "aHtml": "<b>Drake’s circumnavigation</b> raiding treasure fleets.",
+          "era": "C7"
+        },
+        {
+          "id": "q_52",
+          "num": 52,
+          "q": "What phrase did Drake use to describe his 1587 Cadiz attack?",
+          "aHtml": "<b>Singeing the King</b> of Spain’s beard.",
+          "era": "C7"
+        },
+        {
+          "id": "q_53",
+          "num": 53,
+          "q": "Roughly what share of the 1588 Armada was wrecked at sea?",
+          "aHtml": "About <b>one-third wrecked</b> at sea.",
+          "era": "C7"
+        },
+        {
+          "id": "q_54",
+          "num": 54,
+          "q": "Roughly what fraction of the Armada failed to return to Spain?",
+          "aHtml": "<b>Nearly half</b> never returned home.",
+          "era": "C7"
+        },
+        {
+          "id": "q_55",
+          "num": 55,
+          "q": "Why did England’s 1589 Counter-Armada against Portugal fail?",
+          "aHtml": "Struck by heavy <b>disease and storm losses</b>.",
+          "era": "C7"
+        },
+        {
+          "id": "q_56",
+          "num": 56,
+          "q": "Until what year did the wider Anglo-Spanish war actually continue?",
+          "aHtml": "Continued until peace in <b>1604</b>.",
+          "era": "C7"
+        },
+        {
+          "id": "q_57",
+          "num": 57,
+          "q": "Which English trading company grew from post-1588 maritime confidence?",
+          "aHtml": "The <b>East India Company</b> (1600).",
+          "era": "C7"
+        },
+        {
+          "id": "q_58",
+          "num": 58,
+          "q": "In which two later years did Philip II send further Armadas that were scattered by gales?",
+          "aHtml": "<b>1596 and 1597</b>, showing war did not end in 1588.",
+          "era": "C7"
+        },
+        {
+          "id": "q_59",
+          "num": 59,
+          "q": "Which famous English warship was captured by Spain’s rebuilt Atlantic fleet in 1591?",
+          "aHtml": "<b>Revenge</b>, proving Spanish sea power remained formidable.",
+          "era": "C7"
+        },
+        {
+          "id": "q_60",
+          "num": 60,
+          "q": "What range advantage did long-barrelled English culverins hold over heavier Spanish cannon?",
+          "aHtml": "Fired smaller shot at <b>longer range</b> with flatter paths.",
+          "era": "C7"
+        }
+      ]
+    }
+  ],
+  "source_plates": [
+    {
+      "id": "plate_1",
+      "imageUrl": "/images/aqa_elizabethan_england/l12_pine_armada_crescent.jpg",
+      "title": "Crescent Formation (Plate II)",
+      "caption": "John Pine & C. Lemprière (1739, after 1590 tapestries). Shows tight defensive half-moon facing nimble English squadrons.",
+      "examHook": "Use to prove Medina Sidonia kept disciplined 7-mile formation for eight days — refuting the myth of an easy early English rout.",
+      "rightsBadge": "Public Domain Archive"
+    },
+    {
+      "id": "plate_2",
+      "imageUrl": "/images/aqa_elizabethan_england/l12_siege_of_antwerp_1585.jpg",
+      "title": "Flanders Blockade (Antwerp)",
+      "caption": "Jan Luyken (1679, depicting 1584–85 Siege of Antwerp). Illustrates Flanders war & coastal blockade trapping Parma’s army.",
+      "examHook": "Use to link English survival to the 1585 Treaty of Nonsuch and Dutch flyboats bottling Parma’s army inside Flanders.",
+      "rightsBadge": "Public Domain Archive"
+    },
+    {
+      "id": "plate_3",
+      "imageUrl": "/images/aqa_elizabethan_england/l12_pine_armada_calais.jpg",
+      "title": "Calais Fireships (7–8 Aug)",
+      "caption": "John Pine (1739). Midnight blazing English hulks drifting downwind into crowded Spanish anchorage off Calais.",
+      "examHook": "Use to explain the turning point: zero hulls burned at Calais, yet midnight fireship panic cost Spain its heavy storm anchors.",
+      "rightsBadge": "Public Domain Archive"
+    },
+    {
+      "id": "plate_4",
+      "imageUrl": "/images/aqa_elizabethan_england/l12_gravelines_broadsides.jpg",
+      "title": "Battle of Gravelines (8 Aug)",
+      "caption": "Anonymous English School (late 16th c.). Close-range broadsides shattering scattered galleons off Flanders sands.",
+      "examHook": "Use to evidence English four-wheeled gun carriages and close-range rapid reloading smashing scattered galleons on 8 August.",
+      "rightsBadge": "Public Domain Archive"
+    },
+    {
+      "id": "plate_5",
+      "imageUrl": "/images/aqa_elizabethan_england/l12_drake_cadiz_1587.jpg",
+      "title": "Cadiz Raid Chart (April 1587)",
+      "caption": "Contemporary William Borough manuscript chart, State Paper Office. Shows harbour where Drake burned seasoned barrel staves.",
+      "examHook": "Use to show long-term logistics mattered: Drake’s April 1587 Cadiz raid burned seasoned barrel staves, rotting Spanish rations.",
+      "rightsBadge": "Public Domain Archive"
+    },
+    {
+      "id": "plate_6",
+      "imageUrl": "/images/aqa_elizabethan_england/l12_elizabeth_tilbury_speech.jpg",
+      "title": "Tilbury Speech (9 Aug OS)",
+      "caption": "19th-c. hand-coloured illustration depicting Elizabeth I addressing militia at Tilbury Fort (19 Aug NS).",
+      "examHook": "Use for Criterion 6 (propaganda & morale): Elizabeth’s 9 Aug OS / 19 Aug NS Tilbury address projected fearless Protestant unity.",
+      "rightsBadge": "Public Domain Archive"
+    },
+    {
+      "id": "plate_7",
+      "imageUrl": "/images/aqa_elizabethan_england/l12_armada_thanksgiving_st_pauls.jpg",
+      "title": "St Paul’s Thanksgiving",
+      "caption": "19th-c. engraving (\"T. R.\") depicting November 1588 victory procession to St Paul’s Cathedral.",
+      "examHook": "Use for Criterion 6 & 7: St Paul’s Thanksgiving and divine-wind medals turned narrow military survival into lasting Tudor myth.",
+      "rightsBadge": "Public Domain Archive"
+    }
   ]
 }
