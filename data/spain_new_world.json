@@ -2687,8 +2687,8 @@
             "Spanish and Portuguese diplomats met at **Tordesillas** to negotiate without the Pope. On **7 June 1494** they signed the **Treaty of Tordesillas**. It moved the dividing line **370 leagues** west of Cape Verde, giving Portugal safer Atlantic winds toward Africa and India.",
             "Spain claimed almost all the Americas—leaving the Caribbean, Mexico, and Peru free from Portuguese rivals. By geographic surprise, Portugal’s ships reached eastern **Brazil** in 1500, which fell inside Portugal’s half. Neither crown invited England, France, or any Indigenous nation to speak. Even so, the treaty shaped two empires across centuries."
           ],
-          "text": "<p>Spanish and Portuguese diplomats met at <strong>Tordesillas</strong> to negotiate without the Pope. On <strong>7 June 1494</strong> they signed the <strong>Treaty of Tordesillas</strong>. It moved the dividing line <strong>370 leagues</strong> west of Cape Verde, giving Portugal safer Atlantic winds toward Africa and India.</p><p>Spain claimed almost all the Americas—leaving the Caribbean, Mexico, and Peru free from Portuguese rivals. By geographic surprise, Portugal’s ships reached eastern <strong>Brazil</strong> in 1500, which fell inside Portugal’s half. Neither crown invited England, France, or any Indigenous nation to speak. Even so, the treaty shaped two empires across centuries.</p>",
-          "content": "<p>Spanish and Portuguese diplomats met at <strong>Tordesillas</strong> to negotiate without the Pope. On <strong>7 June 1494</strong> they signed the <strong>Treaty of Tordesillas</strong>. It moved the dividing line <strong>370 leagues</strong> west of Cape Verde, giving Portugal safer Atlantic winds toward Africa and India.</p><p>Spain claimed almost all the Americas—leaving the Caribbean, Mexico, and Peru free from Portuguese rivals. By geographic surprise, Portugal’s ships reached eastern <strong>Brazil</strong> in 1500, which fell inside Portugal’s half. Neither crown invited England, France, or any Indigenous nation to speak. Even so, the treaty shaped two empires across centuries.</p>"
+          "text": "<p>Spanish and Portuguese diplomats met at <strong>Tordesillas</strong> to negotiate without the Pope. On <strong>7 June 1494</strong> they signed the <strong>Treaty of Tordesillas</strong>. It shifted Pope Alexander VI’s 1493 dividing line 270 leagues further west, to <strong>370 leagues</strong> west of Cape Verde. That gave Portugal safer Atlantic winds around the Cape of Good Hope toward India.</p><p>Spain claimed almost all the Americas—leaving the Caribbean, Mexico, and Peru free from Portuguese rivals. By geographic surprise, Portugal’s ships reached eastern <strong>Brazil</strong> in 1500, which fell inside Portugal’s half. Neither crown invited England, France, or any Indigenous nation to speak. Even so, the treaty shaped two empires across centuries.</p>",
+          "content": "<p>Spanish and Portuguese diplomats met at <strong>Tordesillas</strong> to negotiate without the Pope. On <strong>7 June 1494</strong> they signed the <strong>Treaty of Tordesillas</strong>. It shifted Pope Alexander VI’s 1493 dividing line 270 leagues further west, to <strong>370 leagues</strong> west of Cape Verde. That gave Portugal safer Atlantic winds around the Cape of Good Hope toward India.</p><p>Spain claimed almost all the Americas—leaving the Caribbean, Mexico, and Peru free from Portuguese rivals. By geographic surprise, Portugal’s ships reached eastern <strong>Brazil</strong> in 1500, which fell inside Portugal’s half. Neither crown invited England, France, or any Indigenous nation to speak. Even so, the treaty shaped two empires across centuries.</p>"
         }
       ],
       "workbook_stages": [
@@ -2775,7 +2775,7 @@
           "dates": "Jun 1494",
           "heading": "What did the 1494 Treaty of Tordesillas give to Spain and Portugal?",
           "model_sentence": "Spanish and Portuguese diplomats met at Tordesillas to negotiate without the Pope. On 7 June 1494 they signed the Treaty of Tordesillas.",
-          "prose_hash": "d8f19e2d57"
+          "prose_hash": "42547d33d2"
         }
       ],
       "causal_domino_spine": {
@@ -2849,7 +2849,7 @@
             "connective": "Spain now turned to building a lasting colony at Santo Domingo...",
             "exam_link": "Bridge to KT 1.4: Sets the legal stage for permanent Spanish rule.",
             "question": "What did the 1494 Treaty of Tordesillas give to Spain and Portugal?",
-            "prose_hash": "d8f19e2d57"
+            "prose_hash": "42547d33d2"
           }
         ]
       },

@@ -31,12 +31,12 @@ const MOCK_PAPERS = [
     subtitle: 'Granada, Columbus, Tenochtitlan & Potosí Silver',
     q1a: {
       tag: 'Key Topic 1: Spanish Exploration (Fall of Granada 1492)',
-      stem: 'Explain one consequence of the fall of Granada in January 1492 for Spanish exploration.',
+      stem: 'Explain one consequence of the crusading spirit in Spain c1490 for Spanish exploration.',
       model: 'One consequence of Granada’s surrender in January 1492 was that Spain gained both the royal focus and restless fighters needed to sponsor Atlantic voyages. Centuries of Reconquista warfare ended overnight, leaving thousands of trained soldiers seeking new land, honour, and Catholic conquest overseas. Consequently, Queen Isabella approved Columbus’s Capitulations of Santa Fe in April 1492.',
     },
     q1b: {
       tag: 'Key Topic 3: Silver Boom (Potosí 1545)',
-      stem: 'Explain one consequence of the discovery of silver at Potosí in 1545 for Spain’s economy.',
+      stem: 'Explain one consequence of the discovery of silver in Bolivia in 1545 for Spain’s economy.',
       model: 'One consequence of Potosí’s silver veins was a massive surge in royal income alongside damaging inflation inside Spain. The royal fifth tax delivered twenty per cent of stamped silver bars straight to Madrid, paying for Charles V’s wars across Europe. Yet flooding Spain with coins while workshops shrank triggered the Price Revolution, doubling and tripling everyday food prices.',
     },
     q2: {
@@ -58,7 +58,7 @@ const MOCK_PAPERS = [
       },
       {
         letter: 'Option C',
-        stem: 'The importance of Bartolomé de las Casas for Spanish government in the 1540s.',
+        stem: 'The importance of Las Casas for Spanish government in the 1540s.',
         model: 'First, Bartolomé de las Casas forced Spain’s royal court to confront colonial brutality because he spoke as a former Cuban encomendero turned Dominican friar. Presenting A Short Account of the Destruction of the Indies to Charles I in 1542 gave vivid firsthand evidence of massacres and unpaid work that royal ministers could no longer dismiss as distant rumours.<br><br>Second, his lobbying directly drove the New Laws of November 1542, which banned creating new Indigenous slaves, outlawed unpaid forced labour, and ended inherited encomiendas. Although settler revolt in Peru forced Charles I to repeal the inheritance rule, thousands gained freedom from formal slavery and Crown debate over justice reshaped imperial law.',
       },
     ],
@@ -107,17 +107,17 @@ const MOCK_PAPERS = [
     subtitle: 'Columbus 1492, New Spain, Silver & Imperial Government',
     q1a: {
       tag: 'Key Topic 1: First Contact (Discovery of Gold 1493)',
-      stem: 'Explain one consequence of the discovery of gold on Hispaniola for Taino communities.',
+      stem: 'Explain one consequence of the discovery of gold in the Caribbean for the Tainos.',
       model: 'One consequence of discovering gold on Hispaniola was the collapse of peaceful trade into forced labour and brutal violence. Columbus demanded heavy quarterly gold tributes from Taino villages, punishing shortfalls with mutilation or death while armed settlers raided food stores. Combined with European smallpox, forced mining drove steep demographic collapse across the Caribbean.',
     },
     q1b: {
       tag: 'Key Topic 2: Aftermath in Mexico (Audiencia 1528)',
-      stem: 'Explain one consequence of appointing the Royal Audiencia in New Spain in 1528.',
-      model: 'One consequence of installing the Royal Audiencia in 1528 was curbing Hernán Cortés’s independent political power. Alarmed that victorious conquistadors might carve out rival kingdoms, Charles I sent royal judges to hear appeals, oversee taxes, and govern directly in the Crown’s name—preparing the way for Viceroy Antonio de Mendoza in 1535.',
+      stem: 'Explain one consequence of Cortes’s actions as Governor and Captain-General of New Spain (1523–28).',
+      model: 'One consequence of Hernán Cortés’s independent rule as Governor and Captain-General of New Spain was the Crown’s decision to install the Royal Audiencia in 1528. Alarmed that victorious conquistadors might carve out rival kingdoms, Charles I sent royal judges to hear appeals, oversee taxes, and govern directly in the Crown’s name—preparing the way for Viceroy Antonio de Mendoza in 1535.',
     },
     q2: {
       tag: 'Key Topic 1: First Voyage & Tordesillas (1492–94)',
-      stem: 'Write a narrative account analysing the key events in Spain’s Atlantic claims in the years 1492–94.',
+      stem: 'Write a narrative account analysing the key events of Spanish claims in the Caribbean in the years 1492–94.',
       stimulus: ['Columbus’s departure from Palos (August 1492)', 'the Papal Bull (May 1493)'],
       model: 'After signing the Capitulations of Santa Fe in April 1492, Columbus left Palos in August with three caravels—the Niña, Pinta, and Santa María. Following rudder repairs in the Canary Islands, steady westward trade winds alarmed his crew until Columbus kept a false smaller logbook to prevent mutiny. On 12 October 1492 he reached Guanahani in the Bahamas, built Fort La Navidad from the wrecked Santa María on Hispaniola, and returned to Europe in early 1493.<br><br>Stopping briefly in Lisbon sparked an immediate diplomatic crisis. King John II argued the islands lay inside Portugal’s 1479 treaty sphere and prepared warships. Seeking peace between two Catholic kingdoms, Ferdinand and Isabella appealed to Spanish-born Pope Alexander VI, whose May 1493 Papal Bull drew a dividing line 100 leagues west of Cape Verde.<br><br>King John II furiously rejected the papal line as far too tight for Portuguese ships sailing around Africa. Diplomats therefore met at Tordesillas and signed a binding treaty on 7 June 1494, pushing the meridian 270 leagues further west to 370 leagues west of Cape Verde. This compromise averted war, handed Spain most of the Americas, and later left eastern Brazil Portuguese.',
     },
@@ -145,7 +145,7 @@ const MOCK_PAPERS = [
     subtitle: 'Laws of Burgos, Smallpox, La Navidad & Slave Trade',
     q1a: {
       tag: 'Key Topic 1: Imperial Policy (Laws of Burgos 1512)',
-      stem: 'Explain one consequence of the Laws of Burgos (December 1512) for Indigenous peoples in the Caribbean.',
+      stem: 'Explain one consequence of the work of Catholic missionaries for Indigenous peoples in the Caribbean.',
       model: 'One consequence of the 1512 Laws of Burgos was establishing the legal principle of Crown protection—yet with very little real improvement in daily life. Sparked by Montesinos’s 1511 sermon, the laws mandated Catholic teaching and limits on harsh work, but weak royal oversight across the Atlantic let settlers ignore most protections while populations kept falling.',
     },
     q1b: {

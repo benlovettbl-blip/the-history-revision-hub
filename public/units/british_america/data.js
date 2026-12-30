@@ -465,8 +465,8 @@ export default {
             "In **1713**, the Treaty of Utrecht reshaped the pattern of settlement across North America. Along the Atlantic stretched twelve British colonies, joined by Georgia in 1733 to form **the thirteen colonies**. Around 360,000 people lived there, mostly hugging tidal rivers within fifty miles of the sea.",
             "Geography shaped three distinct regions. **New England** built ships, felled timber, and fished northern waters. The **Middle Colonies**, including New York and Pennsylvania, exported grain via Philadelphia. Further south, Virginia, Maryland, and the Carolinas turned coastal plains into tobacco and rice estates supplying Britain."
           ],
-          "text": "<p>In <strong>1713</strong>, the Treaty of Utrecht reshaped the pattern of settlement across North America. Along the Atlantic stretched twelve British colonies, joined by Georgia in 1733 to form <strong>the thirteen colonies</strong>. Around 360,000 people lived there, mostly hugging tidal rivers within fifty miles of the sea.</p><p>Geography shaped three distinct regions. <strong>New England</strong> built ships, felled timber, and fished northern waters. The <strong>Middle Colonies</strong>, including New York and Pennsylvania, exported grain via Philadelphia. Further south, Virginia, Maryland, and the Carolinas turned coastal plains into tobacco and rice estates supplying Britain.</p>",
-          "content": "<p>In <strong>1713</strong>, the Treaty of Utrecht reshaped the pattern of settlement across North America. Along the Atlantic stretched twelve British colonies, joined by Georgia in 1733 to form <strong>the thirteen colonies</strong>. Around 360,000 people lived there, mostly hugging tidal rivers within fifty miles of the sea.</p><p>Geography shaped three distinct regions. <strong>New England</strong> built ships, felled timber, and fished northern waters. The <strong>Middle Colonies</strong>, including New York and Pennsylvania, exported grain via Philadelphia. Further south, Virginia, Maryland, and the Carolinas turned coastal plains into tobacco and rice estates supplying Britain.</p>",
+          "text": "<p>In <strong>1713</strong>, the Treaty of Utrecht reshaped the pattern of settlement across North America. Along the Atlantic stretched twelve British colonies, joined by Georgia in 1733 to form <strong>the thirteen colonies</strong>. Around 360,000 people lived there, mostly hugging tidal rivers within fifty miles of the sea while Indigenous nations held the inland forests.</p><p>Geography shaped three distinct regions. <strong>New England</strong> built ships, felled timber, and fished northern waters. The <strong>Middle Colonies</strong>, including New York and Pennsylvania, exported grain via busy Philadelphia. Further south, Virginia, Maryland, and the Carolinas turned coastal plains into tobacco and rice estates supplying Britain’s growing ports.</p>",
+          "content": "<p>In <strong>1713</strong>, the Treaty of Utrecht reshaped the pattern of settlement across North America. Along the Atlantic stretched twelve British colonies, joined by Georgia in 1733 to form <strong>the thirteen colonies</strong>. Around 360,000 people lived there, mostly hugging tidal rivers within fifty miles of the sea while Indigenous nations held the inland forests.</p><p>Geography shaped three distinct regions. <strong>New England</strong> built ships, felled timber, and fished northern waters. The <strong>Middle Colonies</strong>, including New York and Pennsylvania, exported grain via busy Philadelphia. Further south, Virginia, Maryland, and the Carolinas turned coastal plains into tobacco and rice estates supplying Britain’s growing ports.</p>",
           "is_map": true
         },
         {
@@ -586,7 +586,7 @@ export default {
           "dates": "1713–33",
           "heading": "How did geography shape the three colonial regions after 1713?",
           "model_sentence": "In 1713 , the Treaty of Utrecht opened decades of peace in North America. Along the Atlantic stretched twelve British colonies, joined by Georgia in 1733 to form the thirteen colonies .",
-          "prose_hash": "b1fc8970b0"
+          "prose_hash": "4cbdcb29ab"
         },
         {
           "step": 2,
@@ -672,7 +672,7 @@ export default {
             "because": "Ships and families cross the Atlantic safely.",
             "therefore": "Coastal towns grow into three distinct regions.",
             "outcome": "Coastal towns grow into three distinct regions.",
-            "prose_hash": "b1fc8970b0",
+            "prose_hash": "4cbdcb29ab",
             "question": "How did geography shape the three colonial regions after 1713?"
           },
           {
@@ -3894,8 +3894,8 @@ export default {
             "On Sunday, 9 September 1739, while planters attended church, roughly twenty enslaved men led by **Jemmy** (also recorded as Cato) met beside the Stono River outside Charleston. Many were trained fighters captured in the Kingdom of Kongo who knew weapons and war drums.",
             "They raided Hutchinson’s store for guns, killed the keepers, and marched south shouting “Liberty!” Numbers grew near eighty to one hundred rebels. Lieutenant Governor William Bull spotted them and summoned an armed **White colonial militia** on horseback. By nightfall, riders surrounded the rebels, killing dozens and hanging survivors."
           ],
-          "text": "<p>On Sunday, 9 September 1739, while planters attended church, roughly twenty enslaved men led by <strong>Jemmy</strong> (also recorded as Cato) met beside the Stono River outside Charleston. Many were trained fighters captured in the Kingdom of Kongo who knew weapons and war drums.</p><p>They raided Hutchinson’s store for guns, killed the keepers, and marched south shouting “Liberty!” Numbers grew near eighty to one hundred rebels. Lieutenant Governor William Bull spotted them and summoned an armed <strong>White colonial militia</strong> on horseback. By nightfall, riders surrounded the rebels, killing dozens and hanging survivors.</p>",
-          "content": "<p>On Sunday, 9 September 1739, while planters attended church, roughly twenty enslaved men led by <strong>Jemmy</strong> (also recorded as Cato) met beside the Stono River outside Charleston. Many were trained fighters captured in the Kingdom of Kongo who knew weapons and war drums.</p><p>They raided Hutchinson’s store for guns, killed the keepers, and marched south shouting “Liberty!” Numbers grew near eighty to one hundred rebels. Lieutenant Governor William Bull spotted them and summoned an armed <strong>White colonial militia</strong> on horseback. By nightfall, riders surrounded the rebels, killing dozens and hanging survivors.</p>"
+          "text": "<p>On Sunday, 9 September 1739, while planters attended church, roughly twenty enslaved men led by <strong>Jemmy</strong> (also recorded as Cato) met beside the Stono River outside Charleston. Many were trained fighters captured in the Kingdom of Kongo who understood firearms, battlefield tactics, and war drums.</p><p>They raided Hutchinson’s store for guns, killed the keepers, and marched south toward Spanish Florida shouting “Liberty!” Numbers grew near eighty to one hundred rebels. Lieutenant Governor William Bull spotted them and summoned an armed <strong>White colonial militia</strong> on horseback. By nightfall, riders surrounded the rebels, killing dozens, hanging survivors, and displaying severed heads along roads.</p>",
+          "content": "<p>On Sunday, 9 September 1739, while planters attended church, roughly twenty enslaved men led by <strong>Jemmy</strong> (also recorded as Cato) met beside the Stono River outside Charleston. Many were trained fighters captured in the Kingdom of Kongo who understood firearms, battlefield tactics, and war drums.</p><p>They raided Hutchinson’s store for guns, killed the keepers, and marched south toward Spanish Florida shouting “Liberty!” Numbers grew near eighty to one hundred rebels. Lieutenant Governor William Bull spotted them and summoned an armed <strong>White colonial militia</strong> on horseback. By nightfall, riders surrounded the rebels, killing dozens, hanging survivors, and displaying severed heads along roads.</p>"
         },
         {
           "act": 3,
@@ -3939,8 +3939,8 @@ export default {
             "When Burton hinted Catholic spies backed the fires, prosecutors arrested teacher **John Ury** as a suspected Spanish priest. Judge Daniel Horsmanden pushed the **New York Conspiracy (1741)** trials ahead swiftly. Terrified juries accepted forced confessions: thirty Black men and four whites were executed, and seventy were banished.",
             "Once Burton started naming wealthy citizens, magistrates abruptly ended the trials in August 1741. Historians still debate whether any grand plot existed beyond theft and arson. Stono and New York exposed one stark truth: colonial wealth depended on nervous surveillance and harsh terror."
           ],
-          "text": "<p>When Burton hinted Catholic spies backed the fires, prosecutors arrested teacher <strong>John Ury</strong> as a suspected Spanish priest. Judge Daniel Horsmanden pushed the <strong>New York Conspiracy (1741)</strong> trials ahead swiftly. Terrified juries accepted forced confessions: thirty Black men and four whites were executed, and seventy were banished.</p><p>Once Burton started naming wealthy citizens, magistrates abruptly ended the trials in August 1741. Historians still debate whether any grand plot existed beyond theft and arson. Stono and New York exposed one stark truth: colonial wealth depended on nervous surveillance and harsh terror.</p>",
-          "content": "<p>When Burton hinted Catholic spies backed the fires, prosecutors arrested teacher <strong>John Ury</strong> as a suspected Spanish priest. Judge Daniel Horsmanden pushed the <strong>New York Conspiracy (1741)</strong> trials ahead swiftly. Terrified juries accepted forced confessions: thirty Black men and four whites were executed, and seventy were banished.</p><p>Once Burton started naming wealthy citizens, magistrates abruptly ended the trials in August 1741. Historians still debate whether any grand plot existed beyond theft and arson. Stono and New York exposed one stark truth: colonial wealth depended on nervous surveillance and harsh terror.</p>",
+          "text": "<p>When Burton hinted Catholic spies backed the fires, prosecutors arrested schoolteacher <strong>John Ury</strong> as a suspected Spanish priest. Judge Daniel Horsmanden pushed the <strong>New York Conspiracy (1741)</strong> trials ahead swiftly. Terrified juries accepted forced confessions: thirty Black men and four whites were executed by hanging or burning, and seventy enslaved people were banished abroad.</p><p>Once Burton started naming wealthy citizens, magistrates abruptly ended the trials in August 1741. Historians still debate whether any grand plot existed beyond theft and arson. Stono and New York exposed one stark truth: colonial wealth depended on nervous surveillance, racial suspicion, and harsh legal terror.</p>",
+          "content": "<p>When Burton hinted Catholic spies backed the fires, prosecutors arrested schoolteacher <strong>John Ury</strong> as a suspected Spanish priest. Judge Daniel Horsmanden pushed the <strong>New York Conspiracy (1741)</strong> trials ahead swiftly. Terrified juries accepted forced confessions: thirty Black men and four whites were executed by hanging or burning, and seventy enslaved people were banished abroad.</p><p>Once Burton started naming wealthy citizens, magistrates abruptly ended the trials in August 1741. Historians still debate whether any grand plot existed beyond theft and arson. Stono and New York exposed one stark truth: colonial wealth depended on nervous surveillance, racial suspicion, and harsh legal terror.</p>",
           "concept_widget": {
             "layout": "domino",
             "placement": "stage",
@@ -3973,7 +3973,7 @@ export default {
                 "detail": "34 executed, ~70 banished; white fear deepens."
               }
             ],
-            "prose_hash": "bbfaf9d424a3"
+            "prose_hash": "de1181eda34e"
           }
         }
       ],
@@ -4011,7 +4011,7 @@ export default {
           "dates": "Sep 1739",
           "heading": "How did the Stono Rebellion unfold in September 1739?",
           "model_sentence": "On Sunday, 9 September 1739, while planters attended church, roughly twenty enslaved men led by Jemmy (also recorded as Cato) met beside the Stono River outside Charleston. Many were trained fighters captured in the Kingdom of Kongo who knew weapons and war drums.",
-          "prose_hash": "93adb66814"
+          "prose_hash": "eebc667b9d"
         },
         {
           "step": 3,
@@ -4062,7 +4062,7 @@ export default {
           "dates": "1741",
           "heading": "Why did Judge Horsmanden’s trials finally collapse in August 1741?",
           "model_sentence": "When Burton hinted Catholic spies backed the fires, prosecutors arrested teacher John Ury as a suspected Spanish priest. Judge Daniel Horsmanden pushed the New York Conspiracy (1741) trials ahead swiftly.",
-          "prose_hash": "bbfaf9d424"
+          "prose_hash": "de1181eda3"
         }
       ],
       "causal_domino_spine": {
@@ -4091,7 +4091,7 @@ export default {
             "because": "March south shouting “Liberty!” toward Florida.",
             "therefore": "White colonial militia crushes the march.",
             "outcome": "White colonial militia crushes the march.",
-            "prose_hash": "93adb66814",
+            "prose_hash": "eebc667b9d",
             "question": "How did the Stono Rebellion unfold in September 1739?"
           },
           {
@@ -4130,7 +4130,7 @@ export default {
             "because": "Burton begins accusing wealthy white leaders.",
             "therefore": "Magistrates abruptly stop the trials.",
             "outcome": "Magistrates abruptly stop the trials.",
-            "prose_hash": "bbfaf9d424",
+            "prose_hash": "de1181eda3",
             "question": "Why did Judge Horsmanden’s trials finally collapse in August 1741?"
           }
         ]
@@ -6152,8 +6152,8 @@ export default {
             "In 1734, a Northampton minister named **Jonathan Edwards** sparked dramatic conversions in western Massachusetts. Instead of soothing lectures, Edwards warned listeners that sin hung over humanity like a fragile thread over hellfire. His famous 1741 sermon, *Sinners in the Hands of an Angry God*, left congregations weeping and begging for mercy.",
             "Edwards preached that salvation required a heartfelt personal “new birth” rather than simply paying church taxes or belonging to a wealthy family. News of these emotional gatherings spread through letters and printed pamphlets, preparing the ground for a much larger colonial wave."
           ],
-          "text": "<p>In 1734, a Northampton minister named <strong>Jonathan Edwards</strong> sparked dramatic conversions in western Massachusetts. Instead of soothing lectures, Edwards warned listeners that sin hung over humanity like a fragile thread over hellfire. His famous 1741 sermon, <em>Sinners in the Hands of an Angry God</em>, left congregations weeping and begging for mercy.</p><p>Edwards preached that salvation required a heartfelt personal “new birth” rather than simply paying church taxes or belonging to a wealthy family. News of these emotional gatherings spread through letters and printed pamphlets, preparing the ground for a much larger colonial wave.</p>",
-          "content": "<p>In 1734, a Northampton minister named <strong>Jonathan Edwards</strong> sparked dramatic conversions in western Massachusetts. Instead of soothing lectures, Edwards warned listeners that sin hung over humanity like a fragile thread over hellfire. His famous 1741 sermon, <em>Sinners in the Hands of an Angry God</em>, left congregations weeping and begging for mercy.</p><p>Edwards preached that salvation required a heartfelt personal “new birth” rather than simply paying church taxes or belonging to a wealthy family. News of these emotional gatherings spread through letters and printed pamphlets, preparing the ground for a much larger colonial wave.</p>"
+          "text": "<p>In 1734, a Northampton minister named <strong>Jonathan Edwards</strong> sparked dramatic conversions in western Massachusetts. Instead of soothing lectures, Edwards warned listeners that sin hung over humanity like a fragile thread over hellfire. His famous 1741 sermon, <em>Sinners in the Hands of an Angry God</em>, left congregations weeping and begging aloud for mercy.</p><p>Edwards preached that salvation required a heartfelt personal “new birth” rather than simply paying church taxes or belonging to a wealthy family. News of these emotional gatherings spread swiftly through letters, diaries, and printed pamphlets across New England, preparing the ground for a much larger colonial revival wave.</p>",
+          "content": "<p>In 1734, a Northampton minister named <strong>Jonathan Edwards</strong> sparked dramatic conversions in western Massachusetts. Instead of soothing lectures, Edwards warned listeners that sin hung over humanity like a fragile thread over hellfire. His famous 1741 sermon, <em>Sinners in the Hands of an Angry God</em>, left congregations weeping and begging aloud for mercy.</p><p>Edwards preached that salvation required a heartfelt personal “new birth” rather than simply paying church taxes or belonging to a wealthy family. News of these emotional gatherings spread swiftly through letters, diaries, and printed pamphlets across New England, preparing the ground for a much larger colonial revival wave.</p>"
         },
         {
           "act": 3,
@@ -6182,8 +6182,8 @@ export default {
             "The Great Awakening split colonial churches sharply, and established ministers reacted furiously. Traditional “**Old Lights**” accused revivalists of stirring hysteria, ruining church order, and letting untrained preachers steal collections. Enthusiastic supporters—called “**New Lights**”—answered that sleepy formal clergy cared only for salaries while souls went unsaved.",
             "Churches across New England and the Middle Colonies split down the middle. Baptists and Methodists grew rapidly, especially in the South. To train fresh New Light ministers, revivalists founded new colleges—including Princeton, Brown, Rutgers, and Dartmouth—expanding higher education far beyond older Harvard and Yale."
           ],
-          "text": "<p>The Great Awakening split colonial churches sharply, and established ministers reacted furiously. Traditional “<strong>Old Lights</strong>” accused revivalists of stirring hysteria, ruining church order, and letting untrained preachers steal collections. Enthusiastic supporters—called “<strong>New Lights</strong>”—answered that sleepy formal clergy cared only for salaries while souls went unsaved.</p><p>Churches across New England and the Middle Colonies split down the middle. Baptists and Methodists grew rapidly, especially in the South. To train fresh New Light ministers, revivalists founded new colleges—including Princeton, Brown, Rutgers, and Dartmouth—expanding higher education far beyond older Harvard and Yale.</p>",
-          "content": "<p>The Great Awakening split colonial churches sharply, and established ministers reacted furiously. Traditional “<strong>Old Lights</strong>” accused revivalists of stirring hysteria, ruining church order, and letting untrained preachers steal collections. Enthusiastic supporters—called “<strong>New Lights</strong>”—answered that sleepy formal clergy cared only for salaries while souls went unsaved.</p><p>Churches across New England and the Middle Colonies split down the middle. Baptists and Methodists grew rapidly, especially in the South. To train fresh New Light ministers, revivalists founded new colleges—including Princeton, Brown, Rutgers, and Dartmouth—expanding higher education far beyond older Harvard and Yale.</p>",
+          "text": "<p>The Great Awakening split colonial churches sharply, and established ministers reacted furiously. Traditional “<strong>Old Lights</strong>” accused revivalists of stirring hysteria, ruining church order, and letting untrained preachers steal collections. Enthusiastic supporters—called “<strong>New Lights</strong>”—answered that sleepy formal clergy cared only for salaries while ordinary souls went unsaved.</p><p>Churches across New England and the Middle Colonies split down the middle into rival congregations. Baptists and Methodists grew rapidly, especially across the rural South. To train fresh New Light ministers, revivalists founded new colleges—including Princeton, Brown, Rutgers, and Dartmouth—expanding higher education far beyond older Harvard and Yale.</p>",
+          "content": "<p>The Great Awakening split colonial churches sharply, and established ministers reacted furiously. Traditional “<strong>Old Lights</strong>” accused revivalists of stirring hysteria, ruining church order, and letting untrained preachers steal collections. Enthusiastic supporters—called “<strong>New Lights</strong>”—answered that sleepy formal clergy cared only for salaries while ordinary souls went unsaved.</p><p>Churches across New England and the Middle Colonies split down the middle into rival congregations. Baptists and Methodists grew rapidly, especially across the rural South. To train fresh New Light ministers, revivalists founded new colleges—including Princeton, Brown, Rutgers, and Dartmouth—expanding higher education far beyond older Harvard and Yale.</p>",
           "concept_widget": {
             "layout": "clash",
             "placement": "stage",
@@ -6215,7 +6215,7 @@ export default {
                 "b": "Founded Princeton, Brown, Rutgers & Dartmouth."
               }
             ],
-            "prose_hash": "3d368b2af628"
+            "prose_hash": "d6c7ba8c7f6f"
           }
         },
         {
@@ -6230,8 +6230,8 @@ export default {
             "The Great Awakening reshaped far more than Sunday worship. By urging ordinary people to judge their own ministers and reject distant church leaders, revivals weakened blind obedience to traditional elites. Some preachers even challenged slavery directly, while many enslaved Africans blended Christian faith with African song and spirit.",
             "Even more remarkably, George Whitefield’s seven tours created British America’s first shared cultural experience from Georgia to Maine. Colonists reading newspapers about the same preacher felt connected across colonial borders. Questioning religious authority in the 1740s made questioning political authority far easier twenty years later."
           ],
-          "text": "<p>The Great Awakening reshaped far more than Sunday worship. By urging ordinary people to judge their own ministers and reject distant church leaders, revivals weakened blind obedience to traditional elites. Some preachers even challenged slavery directly, while many enslaved Africans blended Christian faith with African song and spirit.</p><p>Even more remarkably, George Whitefield’s seven tours created British America’s first shared cultural experience from Georgia to Maine. Colonists reading newspapers about the same preacher felt connected across colonial borders. Questioning religious authority in the 1740s made questioning political authority far easier twenty years later.</p>",
-          "content": "<p>The Great Awakening reshaped far more than Sunday worship. By urging ordinary people to judge their own ministers and reject distant church leaders, revivals weakened blind obedience to traditional elites. Some preachers even challenged slavery directly, while many enslaved Africans blended Christian faith with African song and spirit.</p><p>Even more remarkably, George Whitefield’s seven tours created British America’s first shared cultural experience from Georgia to Maine. Colonists reading newspapers about the same preacher felt connected across colonial borders. Questioning religious authority in the 1740s made questioning political authority far easier twenty years later.</p>"
+          "text": "<p>The Great Awakening reshaped far more than Sunday worship. By urging ordinary people to judge their own ministers and reject distant church leaders, revivals weakened blind obedience to traditional elites and social rank. Some preachers even challenged slavery directly, while many enslaved Africans blended Christian faith with African song and spirit.</p><p>Even more remarkably, George Whitefield’s seven tours created British America’s first shared cultural experience from Georgia to Maine. Colonists reading newspapers about the same sermons began recognising one another as part of a single wider American public, long before political resistance against Parliament began.</p>",
+          "content": "<p>The Great Awakening reshaped far more than Sunday worship. By urging ordinary people to judge their own ministers and reject distant church leaders, revivals weakened blind obedience to traditional elites and social rank. Some preachers even challenged slavery directly, while many enslaved Africans blended Christian faith with African song and spirit.</p><p>Even more remarkably, George Whitefield’s seven tours created British America’s first shared cultural experience from Georgia to Maine. Colonists reading newspapers about the same sermons began recognising one another as part of a single wider American public, long before political resistance against Parliament began.</p>"
         }
       ],
       "workbook_stages": [
@@ -6265,7 +6265,7 @@ export default {
           "dates": "1734–41",
           "heading": "How did Jonathan Edwards change colonial preaching?",
           "model_sentence": "In 1734, a Northampton minister named Jonathan Edwards sparked dramatic conversions in western Massachusetts. Instead of soothing lectures, Edwards warned listeners that sin hung over humanity like a fragile thread over hellfire.",
-          "prose_hash": "e731974e16"
+          "prose_hash": "11e02753eb"
         },
         {
           "step": 3,
@@ -6299,7 +6299,7 @@ export default {
           "dates": "1740s",
           "heading": "How did the Great Awakening divide colonial churches?",
           "model_sentence": "Established ministers reacted furiously. Traditional “ Old Lights ” accused revivalists of stirring hysteria, ruining church order, and letting untrained preachers steal collections.",
-          "prose_hash": "3d368b2af6"
+          "prose_hash": "d6c7ba8c7f"
         },
         {
           "step": 5,
@@ -6315,7 +6315,7 @@ export default {
           "dates": "1740s–60s",
           "heading": "Why did the Great Awakening matter beyond religion?",
           "model_sentence": "The Great Awakening reshaped far more than Sunday worship. By urging ordinary people to judge their own ministers and reject distant church leaders, revivals weakened blind obedience to traditional elites.",
-          "prose_hash": "30e1d7b7a1"
+          "prose_hash": "41fedf7924"
         }
       ],
       "causal_domino_spine": {
@@ -6344,7 +6344,7 @@ export default {
             "because": "Emotional gatherings spread across New England.",
             "therefore": "Prepares colonies for mass revivalism.",
             "outcome": "Prepares colonies for mass revivalism.",
-            "prose_hash": "e731974e16",
+            "prose_hash": "11e02753eb",
             "question": "How did Jonathan Edwards change colonial preaching?"
           },
           {
@@ -6370,7 +6370,7 @@ export default {
             "because": "Churches split; Baptists & Methodists grow.",
             "therefore": "New colleges founded to train clergy.",
             "outcome": "New colleges founded to train clergy.",
-            "prose_hash": "3d368b2af6",
+            "prose_hash": "d6c7ba8c7f",
             "question": "How did the Great Awakening divide colonial churches?"
           },
           {
@@ -6383,7 +6383,7 @@ export default {
             "because": "Shared press links colonies together.",
             "therefore": "Easier to question British politics later.",
             "outcome": "Easier to question British politics later.",
-            "prose_hash": "30e1d7b7a1",
+            "prose_hash": "41fedf7924",
             "question": "Why did the Great Awakening matter beyond religion?"
           }
         ]
@@ -7267,8 +7267,8 @@ export default {
             "Alongside religious revivals, a cooler intellectual movement crossed the Atlantic from Europe: **the Enlightenment**. Thinkers such as John Locke and Isaac Newton argued that the universe obeyed natural laws discovered through observation, experiment, and human reason rather than blind superstition or royal decree.",
             "Educated colonists loved Locke’s bold political claim that governments held power only to protect people’s natural rights—life, liberty, and property. If a king or Parliament broke that contract, citizens had a right to resist. Those ideas quietly trained a new generation of colonial lawyers, printers, and planters."
           ],
-          "text": "<p>Alongside religious revivals, a cooler intellectual movement crossed the Atlantic from Europe: <strong>the Enlightenment</strong>. Thinkers such as John Locke and Isaac Newton argued that the universe obeyed natural laws discovered through observation, experiment, and human reason rather than blind superstition or royal decree.</p><p>Educated colonists loved Locke’s bold political claim that governments held power only to protect people’s natural rights—life, liberty, and property. If a king or Parliament broke that contract, citizens had a right to resist. Those ideas quietly trained a new generation of colonial lawyers, printers, and planters.</p>",
-          "content": "<p>Alongside religious revivals, a cooler intellectual movement crossed the Atlantic from Europe: <strong>the Enlightenment</strong>. Thinkers such as John Locke and Isaac Newton argued that the universe obeyed natural laws discovered through observation, experiment, and human reason rather than blind superstition or royal decree.</p><p>Educated colonists loved Locke’s bold political claim that governments held power only to protect people’s natural rights—life, liberty, and property. If a king or Parliament broke that contract, citizens had a right to resist. Those ideas quietly trained a new generation of colonial lawyers, printers, and planters.</p>"
+          "text": "<p>Alongside religious revivals, a cooler intellectual movement crossed the Atlantic from Europe: <strong>the Enlightenment</strong>. Thinkers such as John Locke and Isaac Newton argued that the universe obeyed natural laws discovered through observation, experiment, and human reason. They rejected blind superstition, inherited privilege, and royal decree.</p><p>Educated colonists loved Locke’s bold political claim that governments held power only to protect people’s natural rights—life, liberty, and property. If a king or Parliament broke that social contract, citizens had a rightful duty to resist. Those ideas quietly trained a new generation of colonial lawyers, printers, merchants, and planters.</p>",
+          "content": "<p>Alongside religious revivals, a cooler intellectual movement crossed the Atlantic from Europe: <strong>the Enlightenment</strong>. Thinkers such as John Locke and Isaac Newton argued that the universe obeyed natural laws discovered through observation, experiment, and human reason. They rejected blind superstition, inherited privilege, and royal decree.</p><p>Educated colonists loved Locke’s bold political claim that governments held power only to protect people’s natural rights—life, liberty, and property. If a king or Parliament broke that social contract, citizens had a rightful duty to resist. Those ideas quietly trained a new generation of colonial lawyers, printers, merchants, and planters.</p>"
         },
         {
           "act": 2,
@@ -7282,8 +7282,8 @@ export default {
             "Enlightenment thinkers placed huge **emphasis on education** and practical learning. Literacy rates in British America—especially New England—stood among the highest in the world. By 1763, nine colonial colleges taught science, mathematics, and law alongside theology, shaping future leaders including Thomas Jefferson and John Adams.",
             "Print carried ideas far beyond college walls. The colonies went from just one newspaper in 1704 to over twenty-five busy **newspapers** by 1763, spreading political debate and trade news quickly. Meanwhile, **public libraries**—starting with subscription lending libraries—let ordinary tradesmen borrow expensive history and science books for pennies a year."
           ],
-          "text": "<p>Enlightenment thinkers placed huge <strong>emphasis on education</strong> and practical learning. Literacy rates in British America—especially New England—stood among the highest in the world. By 1763, nine colonial colleges taught science, mathematics, and law alongside theology, shaping future leaders including Thomas Jefferson and John Adams.</p><p>Print carried ideas far beyond college walls. The colonies went from just one newspaper in 1704 to over twenty-five busy <strong>newspapers</strong> by 1763, spreading political debate and trade news quickly. Meanwhile, <strong>public libraries</strong>—starting with subscription lending libraries—let ordinary tradesmen borrow expensive history and science books for pennies a year.</p>",
-          "content": "<p>Enlightenment thinkers placed huge <strong>emphasis on education</strong> and practical learning. Literacy rates in British America—especially New England—stood among the highest in the world. By 1763, nine colonial colleges taught science, mathematics, and law alongside theology, shaping future leaders including Thomas Jefferson and John Adams.</p><p>Print carried ideas far beyond college walls. The colonies went from just one newspaper in 1704 to over twenty-five busy <strong>newspapers</strong> by 1763, spreading political debate and trade news quickly. Meanwhile, <strong>public libraries</strong>—starting with subscription lending libraries—let ordinary tradesmen borrow expensive history and science books for pennies a year.</p>"
+          "text": "<p>Enlightenment thinkers placed huge <strong>emphasis on education</strong> and practical learning. Literacy rates in British America—especially New England—stood among the highest in the world. By 1763, nine colonial colleges taught science, mathematics, and law alongside theology, shaping future leaders including Thomas Jefferson and John Adams.</p><p>Print carried ideas far beyond college walls. Colonies grew from one newspaper in 1704 to over twenty-five busy <strong>newspapers</strong> by 1763, boosted after John Peter Zenger’s 1735 acquittal defended press freedom. Meanwhile, <strong>public libraries</strong>—starting with subscription lending libraries—let ordinary tradesmen borrow expensive history and science books for pennies a year.</p>",
+          "content": "<p>Enlightenment thinkers placed huge <strong>emphasis on education</strong> and practical learning. Literacy rates in British America—especially New England—stood among the highest in the world. By 1763, nine colonial colleges taught science, mathematics, and law alongside theology, shaping future leaders including Thomas Jefferson and John Adams.</p><p>Print carried ideas far beyond college walls. Colonies grew from one newspaper in 1704 to over twenty-five busy <strong>newspapers</strong> by 1763, boosted after John Peter Zenger’s 1735 acquittal defended press freedom. Meanwhile, <strong>public libraries</strong>—starting with subscription lending libraries—let ordinary tradesmen borrow expensive history and science books for pennies a year.</p>"
         },
         {
           "act": 3,
@@ -7297,8 +7297,8 @@ export default {
             "No individual captured the American Enlightenment better than **Benjamin Franklin**. Arriving in Philadelphia as a teenage runaway printer in 1723, he built a thriving printing empire. As a **writer**, Franklin transformed the *Pennsylvania Gazette* into the colonies’ sharpest newspaper, packing its pages with witty essays, local news, and bold cartoons.",
             "In 1732, he launched *Poor Richard’s Almanack*, selling up to 10,000 copies annually with memorable advice on hard work and thrift. Writing under catchy nicknames, Franklin mocked lazy aristocrats and taught ordinary readers to value self-improvement, curiosity, and plain common sense."
           ],
-          "text": "<p>No individual captured the American Enlightenment better than <strong>Benjamin Franklin</strong>. Arriving in Philadelphia as a teenage runaway printer in 1723, he built a thriving printing empire. As a <strong>writer</strong>, Franklin transformed the <em>Pennsylvania Gazette</em> into the colonies’ sharpest newspaper, packing its pages with witty essays, local news, and bold cartoons.</p><p>In 1732, he launched <em>Poor Richard’s Almanack</em>, selling up to 10,000 copies annually with memorable advice on hard work and thrift. Writing under catchy nicknames, Franklin mocked lazy aristocrats and taught ordinary readers to value self-improvement, curiosity, and plain common sense.</p>",
-          "content": "<p>No individual captured the American Enlightenment better than <strong>Benjamin Franklin</strong>. Arriving in Philadelphia as a teenage runaway printer in 1723, he built a thriving printing empire. As a <strong>writer</strong>, Franklin transformed the <em>Pennsylvania Gazette</em> into the colonies’ sharpest newspaper, packing its pages with witty essays, local news, and bold cartoons.</p><p>In 1732, he launched <em>Poor Richard’s Almanack</em>, selling up to 10,000 copies annually with memorable advice on hard work and thrift. Writing under catchy nicknames, Franklin mocked lazy aristocrats and taught ordinary readers to value self-improvement, curiosity, and plain common sense.</p>"
+          "text": "<p>No individual captured the American Enlightenment better than <strong>Benjamin Franklin</strong>. Arriving in Philadelphia as a teenage runaway printer in 1723, he built a thriving printing empire across the Middle Colonies. As a <strong>writer</strong>, Franklin transformed the <em>Pennsylvania Gazette</em> into the colonies’ sharpest newspaper, packing its pages with witty essays, local news, and bold cartoons.</p><p>In 1732, he launched <em>Poor Richard’s Almanack</em>, selling up to 10,000 copies annually with memorable advice on hard work, honesty, and thrift. Writing under catchy nicknames, Franklin mocked lazy aristocrats and taught ordinary readers to value self-improvement, curiosity, and plain common sense.</p>",
+          "content": "<p>No individual captured the American Enlightenment better than <strong>Benjamin Franklin</strong>. Arriving in Philadelphia as a teenage runaway printer in 1723, he built a thriving printing empire across the Middle Colonies. As a <strong>writer</strong>, Franklin transformed the <em>Pennsylvania Gazette</em> into the colonies’ sharpest newspaper, packing its pages with witty essays, local news, and bold cartoons.</p><p>In 1732, he launched <em>Poor Richard’s Almanack</em>, selling up to 10,000 copies annually with memorable advice on hard work, honesty, and thrift. Writing under catchy nicknames, Franklin mocked lazy aristocrats and taught ordinary readers to value self-improvement, curiosity, and plain common sense.</p>"
         },
         {
           "act": 4,
@@ -7312,8 +7312,8 @@ export default {
             "Franklin believed knowledge meant nothing unless it helped neighbours. As a tireless **philanthropist**, he organised Philadelphia’s first volunteer fire company (1736) and paved muddy streets. He also raised funds for Pennsylvania Hospital in 1751, the first public hospital serving poor colonists.",
             "He also transformed colonial learning directly. In 1731, Franklin founded the Library Company of Philadelphia—America’s first lending library—and in 1749–51 helped launch the Academy of Philadelphia, which grew into the University of Pennsylvania. Every project proved colonists could solve real civic problems together without waiting for London."
           ],
-          "text": "<p>Franklin believed knowledge meant nothing unless it helped neighbours. As a tireless <strong>philanthropist</strong>, he organised Philadelphia’s first volunteer fire company (1736) and paved muddy streets. He also raised funds for Pennsylvania Hospital in 1751, the first public hospital serving poor colonists.</p><p>He also transformed colonial learning directly. In 1731, Franklin founded the Library Company of Philadelphia—America’s first lending library—and in 1749–51 helped launch the Academy of Philadelphia, which grew into the University of Pennsylvania. Every project proved colonists could solve real civic problems together without waiting for London.</p>",
-          "content": "<p>Franklin believed knowledge meant nothing unless it helped neighbours. As a tireless <strong>philanthropist</strong>, he organised Philadelphia’s first volunteer fire company (1736) and paved muddy streets. He also raised funds for Pennsylvania Hospital in 1751, the first public hospital serving poor colonists.</p><p>He also transformed colonial learning directly. In 1731, Franklin founded the Library Company of Philadelphia—America’s first lending library—and in 1749–51 helped launch the Academy of Philadelphia, which grew into the University of Pennsylvania. Every project proved colonists could solve real civic problems together without waiting for London.</p>"
+          "text": "<p>Franklin believed knowledge meant nothing unless it helped neighbours. As a tireless <strong>philanthropist</strong>, he formed the <em>Junto</em> discussion club, organised Philadelphia’s first volunteer fire company (1736), and paved muddy city streets. He also raised public funds for Pennsylvania Hospital in 1751, the first public hospital serving poor colonists.</p><p>He transformed colonial learning directly too. In 1731, Franklin founded the Library Company of Philadelphia—America’s first lending library—and in 1749–51 helped launch the Academy of Philadelphia, which grew into the University of Pennsylvania. Every project proved colonists could solve real civic problems together without waiting for London.</p>",
+          "content": "<p>Franklin believed knowledge meant nothing unless it helped neighbours. As a tireless <strong>philanthropist</strong>, he formed the <em>Junto</em> discussion club, organised Philadelphia’s first volunteer fire company (1736), and paved muddy city streets. He also raised public funds for Pennsylvania Hospital in 1751, the first public hospital serving poor colonists.</p><p>He transformed colonial learning directly too. In 1731, Franklin founded the Library Company of Philadelphia—America’s first lending library—and in 1749–51 helped launch the Academy of Philadelphia, which grew into the University of Pennsylvania. Every project proved colonists could solve real civic problems together without waiting for London.</p>"
         },
         {
           "act": 5,
@@ -7327,8 +7327,8 @@ export default {
             "As an **intellectual** and scientist, Franklin won worldwide fame. His 1752 kite experiment proved lightning was electricity, leading him to invent the protective lightning rod—plus bifocal spectacles and the fuel-saving Franklin stove. Yet he refused to patent them, insisting useful inventions belonged freely to humanity.",
             "In 1754, Franklin turned science into politics at the Albany Congress, publishing his famous ***Join, or Die*** cartoon and proposing a united colonial council for defence against France. Assemblies rejected the plan as too bold—yet the divided snake symbol waited ready for reuse eleven years later."
           ],
-          "text": "<p>As an <strong>intellectual</strong> and scientist, Franklin won worldwide fame. His 1752 kite experiment proved lightning was electricity, leading him to invent the protective lightning rod—plus bifocal spectacles and the fuel-saving Franklin stove. Yet he refused to patent them, insisting useful inventions belonged freely to humanity.</p><p>In 1754, Franklin turned science into politics at the Albany Congress, publishing his famous <strong><em>Join, or Die</em></strong> cartoon and proposing a united colonial council for defence against France. Assemblies rejected the plan as too bold—yet the divided snake symbol waited ready for reuse eleven years later.</p>",
-          "content": "<p>As an <strong>intellectual</strong> and scientist, Franklin won worldwide fame. His 1752 kite experiment proved lightning was electricity, leading him to invent the protective lightning rod—plus bifocal spectacles and the fuel-saving Franklin stove. Yet he refused to patent them, insisting useful inventions belonged freely to humanity.</p><p>In 1754, Franklin turned science into politics at the Albany Congress, publishing his famous <strong><em>Join, or Die</em></strong> cartoon and proposing a united colonial council for defence against France. Assemblies rejected the plan as too bold—yet the divided snake symbol waited ready for reuse eleven years later.</p>",
+          "text": "<p>As an <strong>intellectual</strong> and scientist, Franklin won worldwide fame across Europe and America. His 1752 kite experiment proved lightning was electricity, leading him to invent the protective lightning rod—plus bifocal spectacles and the fuel-saving Franklin stove. Yet he refused to patent them, insisting useful inventions belonged freely to all humanity.</p><p>In 1754, Franklin turned science into politics at the Albany Congress, publishing his famous <strong><em>Join, or Die</em></strong> cartoon and proposing a united colonial council for defence against France. Assemblies rejected the plan as too bold—yet the divided snake symbol waited ready for reuse eleven years later.</p>",
+          "content": "<p>As an <strong>intellectual</strong> and scientist, Franklin won worldwide fame across Europe and America. His 1752 kite experiment proved lightning was electricity, leading him to invent the protective lightning rod—plus bifocal spectacles and the fuel-saving Franklin stove. Yet he refused to patent them, insisting useful inventions belonged freely to all humanity.</p><p>In 1754, Franklin turned science into politics at the Albany Congress, publishing his famous <strong><em>Join, or Die</em></strong> cartoon and proposing a united colonial council for defence against France. Assemblies rejected the plan as too bold—yet the divided snake symbol waited ready for reuse eleven years later.</p>",
           "concept_widget": {
             "layout": "pyramid",
             "placement": "stage",
@@ -7348,7 +7348,7 @@ export default {
                 "text": "Pennsylvania Gazette, Poor Richard’s Almanack & Join, or Die."
               }
             ],
-            "prose_hash": "d5302506f1bc"
+            "prose_hash": "6595c7bf8121"
           }
         }
       ],
@@ -7368,7 +7368,7 @@ export default {
           "dates": "1740s",
           "heading": "What core ideas did the Enlightenment bring to British America?",
           "model_sentence": "Alongside religious revivals, a cooler intellectual movement crossed the Atlantic from Europe: the Enlightenment . Thinkers such as John Locke and Isaac Newton argued that the universe obeyed natural laws discovered through observation, experiment, and human reason rather than blind superstition or royal decree.",
-          "prose_hash": "d368568ec0"
+          "prose_hash": "36bfb9e9dd"
         },
         {
           "step": 2,
@@ -7385,7 +7385,7 @@ export default {
           "dates": "1731–63",
           "heading": "How did education, newspapers, and libraries spread new ideas?",
           "model_sentence": "Enlightenment thinkers placed huge emphasis on education and practical learning. Literacy rates in British America—especially New England—stood among the highest in the world.",
-          "prose_hash": "3e444fe9de"
+          "prose_hash": "bfbb4308f7"
         },
         {
           "step": 3,
@@ -7402,7 +7402,7 @@ export default {
           "dates": "1723–48",
           "heading": "How did Benjamin Franklin influence colonists as a writer?",
           "model_sentence": "No individual captured the American Enlightenment better than Benjamin Franklin . Arriving in Philadelphia as a teenage runaway printer in 1723, he built a thriving printing empire.",
-          "prose_hash": "53c45a78e2"
+          "prose_hash": "1911b46bbf"
         },
         {
           "step": 4,
@@ -7419,7 +7419,7 @@ export default {
           "dates": "1731–51",
           "heading": "How did Franklin improve daily life as a philanthropist?",
           "model_sentence": "Franklin believed knowledge meant nothing unless it helped neighbours. As a tireless philanthropist , he organised Philadelphia’s first volunteer fire company (1736), paved and lit muddy city streets, and raised funds to open Pennsylvania Hospital in 1751—the first public hospital treating poor citizens in British America.",
-          "prose_hash": "3a9b48f850"
+          "prose_hash": "3e7babeb0c"
         },
         {
           "step": 5,
@@ -7436,7 +7436,7 @@ export default {
           "dates": "1752–54",
           "heading": "Why did Franklin’s science and Join, or Die matter so much?",
           "model_sentence": "As an intellectual and scientist, Franklin won worldwide fame. His 1752 kite experiment proved lightning was electricity, leading him to invent the protective lightning rod—plus bifocal spectacles and the fuel-saving Franklin stove.",
-          "prose_hash": "d5302506f1"
+          "prose_hash": "6595c7bf81"
         }
       ],
       "causal_domino_spine": {
@@ -7452,7 +7452,7 @@ export default {
             "because": "Reason tests old claims of kings and churches.",
             "therefore": "Colonists value evidence and natural rights.",
             "outcome": "Colonists value evidence and natural rights.",
-            "prose_hash": "d368568ec0",
+            "prose_hash": "36bfb9e9dd",
             "question": "What core ideas did the Enlightenment bring to British America?"
           },
           {
@@ -7465,7 +7465,7 @@ export default {
             "because": "High literacy lets middling readers join debates.",
             "therefore": "Ideas race swiftly between all 13 colonies.",
             "outcome": "Ideas race swiftly between all 13 colonies.",
-            "prose_hash": "3e444fe9de",
+            "prose_hash": "bfbb4308f7",
             "question": "How did education, newspapers, and libraries spread new ideas?"
           },
           {
@@ -7478,7 +7478,7 @@ export default {
             "because": "Plain humour promotes thrift and curiosity.",
             "therefore": "Shapes a confident colonial reading public.",
             "outcome": "Shapes a confident colonial reading public.",
-            "prose_hash": "53c45a78e2",
+            "prose_hash": "1911b46bbf",
             "question": "How did Benjamin Franklin influence colonists as a writer?"
           },
           {
@@ -7491,7 +7491,7 @@ export default {
             "because": "Colonists fund public services themselves.",
             "therefore": "Proves self-reliance works without London.",
             "outcome": "Proves self-reliance works without London.",
-            "prose_hash": "3a9b48f850",
+            "prose_hash": "3e7babeb0c",
             "question": "How did Franklin improve daily life as a philanthropist?"
           },
           {
@@ -7504,7 +7504,7 @@ export default {
             "because": "Colonies imagine acting as one body.",
             "therefore": "Builds tools and confidence for later resistance.",
             "outcome": "Builds tools and confidence for later resistance.",
-            "prose_hash": "d5302506f1",
+            "prose_hash": "6595c7bf81",
             "question": "Why did Franklin’s science and Join, or Die matter so much?"
           }
         ]
@@ -8399,8 +8399,8 @@ export default {
             "After 1748, peace barely lasted. Colonial land companies eyed the fertile **Ohio River Valley** west of the Appalachians, eager to sell plots to advancing settlers. Meanwhile, France built a chain of timber forts—crowned by Fort Duquesne—to link Canada with Louisiana and keep British traders out.",
             "Both empires relied heavily on **relations with Indigenous peoples**. France kept stronger early ties across the Great Lakes through generous diplomatic gifts and fewer farm settlements. Most Ohio Valley nations initially allied with France, fearing British farmers would steal their land permanently once British soldiers arrived."
           ],
-          "text": "<p>After 1748, peace barely lasted. Colonial land companies eyed the fertile <strong>Ohio River Valley</strong> west of the Appalachians, eager to sell plots to advancing settlers. Meanwhile, France built a chain of timber forts—crowned by Fort Duquesne—to link Canada with Louisiana and keep British traders out.</p><p>Both empires relied heavily on <strong>relations with Indigenous peoples</strong>. France kept stronger early ties across the Great Lakes through generous diplomatic gifts and fewer farm settlements. Most Ohio Valley nations initially allied with France, fearing British farmers would steal their land permanently once British soldiers arrived.</p>",
-          "content": "<p>After 1748, peace barely lasted. Colonial land companies eyed the fertile <strong>Ohio River Valley</strong> west of the Appalachians, eager to sell plots to advancing settlers. Meanwhile, France built a chain of timber forts—crowned by Fort Duquesne—to link Canada with Louisiana and keep British traders out.</p><p>Both empires relied heavily on <strong>relations with Indigenous peoples</strong>. France kept stronger early ties across the Great Lakes through generous diplomatic gifts and fewer farm settlements. Most Ohio Valley nations initially allied with France, fearing British farmers would steal their land permanently once British soldiers arrived.</p>",
+          "text": "<p>After 1748, peace barely lasted. Colonial land companies eyed the fertile <strong>Ohio River Valley</strong> west of the Appalachians, eager to survey and sell plots to advancing settlers. Meanwhile, France built a chain of timber forts—crowned by Fort Duquesne—to link Canada with Louisiana and keep British traders out.</p><p>Both empires relied heavily on <strong>relations with Indigenous peoples</strong>. France kept stronger early ties across the Great Lakes through generous diplomatic gifts, respectful trade, and fewer farm settlements. Most Ohio Valley nations initially allied with France, fearing British farmers would steal their land permanently once British soldiers arrived.</p>",
+          "content": "<p>After 1748, peace barely lasted. Colonial land companies eyed the fertile <strong>Ohio River Valley</strong> west of the Appalachians, eager to survey and sell plots to advancing settlers. Meanwhile, France built a chain of timber forts—crowned by Fort Duquesne—to link Canada with Louisiana and keep British traders out.</p><p>Both empires relied heavily on <strong>relations with Indigenous peoples</strong>. France kept stronger early ties across the Great Lakes through generous diplomatic gifts, respectful trade, and fewer farm settlements. Most Ohio Valley nations initially allied with France, fearing British farmers would steal their land permanently once British soldiers arrived.</p>",
           "is_map": true
         },
         {
@@ -8415,8 +8415,8 @@ export default {
             "In 1754, Virginia’s governor sent twenty-two-year-old militia officer **George Washington** west to warn France away from the Ohio Valley. Washington’s patrol ambushed a French diplomatic scouting party, killing its commander, before hastily throwing up a flimsy log ring named Fort Necessity in a flooded meadow.",
             "Outnumbered French and Indigenous fighters forced Washington to surrender on 4 July 1754. Ironically, Britain’s first spark of the **French and Indian War (1754–63)** began inside an American forest—and quickly widened into Europe’s massive Seven Years’ War."
           ],
-          "text": "<p>In 1754, Virginia’s governor sent twenty-two-year-old militia officer <strong>George Washington</strong> west to warn France away from the Ohio Valley. Washington’s patrol ambushed a French diplomatic scouting party, killing its commander, before hastily throwing up a flimsy log ring named Fort Necessity in a flooded meadow.</p><p>Outnumbered French and Indigenous fighters forced Washington to surrender on 4 July 1754. Ironically, Britain’s first spark of the <strong>French and Indian War (1754–63)</strong> began inside an American forest—and quickly widened into Europe’s massive Seven Years’ War.</p>",
-          "content": "<p>In 1754, Virginia’s governor sent twenty-two-year-old militia officer <strong>George Washington</strong> west to warn France away from the Ohio Valley. Washington’s patrol ambushed a French diplomatic scouting party, killing its commander, before hastily throwing up a flimsy log ring named Fort Necessity in a flooded meadow.</p><p>Outnumbered French and Indigenous fighters forced Washington to surrender on 4 July 1754. Ironically, Britain’s first spark of the <strong>French and Indian War (1754–63)</strong> began inside an American forest—and quickly widened into Europe’s massive Seven Years’ War.</p>"
+          "text": "<p>In 1754, Virginia’s governor sent twenty-two-year-old militia officer <strong>George Washington</strong> west to warn France away from the strategic forks of the Ohio River. At Jumonville Glen, Washington’s patrol ambushed a French diplomatic scouting party and killed its commander, before hastily throwing up a flimsy log ring named Fort Necessity inside a flooded meadow.</p><p>Outnumbered French and Indigenous fighters surrounded the wooden fort and forced Washington to surrender on 4 July 1754. Ironically, Britain’s first spark of the <strong>French and Indian War (1754–63)</strong> began inside an American forest—and quickly widened into Europe’s massive global Seven Years’ War.</p>",
+          "content": "<p>In 1754, Virginia’s governor sent twenty-two-year-old militia officer <strong>George Washington</strong> west to warn France away from the strategic forks of the Ohio River. At Jumonville Glen, Washington’s patrol ambushed a French diplomatic scouting party and killed its commander, before hastily throwing up a flimsy log ring named Fort Necessity inside a flooded meadow.</p><p>Outnumbered French and Indigenous fighters surrounded the wooden fort and forced Washington to surrender on 4 July 1754. Ironically, Britain’s first spark of the <strong>French and Indian War (1754–63)</strong> began inside an American forest—and quickly widened into Europe’s massive global Seven Years’ War.</p>"
         },
         {
           "act": 4,
@@ -8445,8 +8445,8 @@ export default {
             "Between 1755 and 1757, the French and Indian War went disastrously for Britain. Colonial assemblies argued bitterly over paying for troops, leaving frontier towns terrified of sudden raids. British generals lost key forts across New York, culminating in the surrender of **Fort William Henry** in August 1757.",
             "After the surrender, France’s Indigenous allies—angered by broken promises of plunder—attacked retreating British prisoners, causing over a hundred deaths and fuelling savage colonial propaganda. By late 1757, Britain looked dangerously close to losing North America unless bold new leadership arrived from London."
           ],
-          "text": "<p>Between 1755 and 1757, the French and Indian War went disastrously for Britain. Colonial assemblies argued bitterly over paying for troops, leaving frontier towns terrified of sudden raids. British generals lost key forts across New York, culminating in the surrender of <strong>Fort William Henry</strong> in August 1757.</p><p>After the surrender, France’s Indigenous allies—angered by broken promises of plunder—attacked retreating British prisoners, causing over a hundred deaths and fuelling savage colonial propaganda. By late 1757, Britain looked dangerously close to losing North America unless bold new leadership arrived from London.</p>",
-          "content": "<p>Between 1755 and 1757, the French and Indian War went disastrously for Britain. Colonial assemblies argued bitterly over paying for troops, leaving frontier towns terrified of sudden raids. British generals lost key forts across New York, culminating in the surrender of <strong>Fort William Henry</strong> in August 1757.</p><p>After the surrender, France’s Indigenous allies—angered by broken promises of plunder—attacked retreating British prisoners, causing over a hundred deaths and fuelling savage colonial propaganda. By late 1757, Britain looked dangerously close to losing North America unless bold new leadership arrived from London.</p>",
+          "text": "<p>Between 1755 and 1757, the French and Indian War went disastrously for Britain. Colonial assemblies argued bitterly over paying for troops and supplies, leaving frontier towns terrified of sudden raids. British generals lost key forts across New York, culminating in the grim surrender of <strong>Fort William Henry</strong> in August 1757.</p><p>After the surrender, France’s Indigenous allies—angered by broken promises of plunder—attacked retreating British prisoners, causing over a hundred deaths and fuelling savage colonial propaganda. By late 1757, Britain looked dangerously close to losing North America entirely unless bold new political leadership arrived swiftly from London.</p>",
+          "content": "<p>Between 1755 and 1757, the French and Indian War went disastrously for Britain. Colonial assemblies argued bitterly over paying for troops and supplies, leaving frontier towns terrified of sudden raids. British generals lost key forts across New York, culminating in the grim surrender of <strong>Fort William Henry</strong> in August 1757.</p><p>After the surrender, France’s Indigenous allies—angered by broken promises of plunder—attacked retreating British prisoners, causing over a hundred deaths and fuelling savage colonial propaganda. By late 1757, Britain looked dangerously close to losing North America entirely unless bold new political leadership arrived swiftly from London.</p>",
           "concept_widget": {
             "layout": "domino",
             "placement": "stage",
@@ -8479,7 +8479,7 @@ export default {
                 "detail": "French allies strike; Britain faces defeat."
               }
             ],
-            "prose_hash": "12544a7df140"
+            "prose_hash": "84c51afb02ab"
           }
         }
       ],
@@ -8515,7 +8515,7 @@ export default {
           "dates": "1748–54",
           "heading": "Why did most Ohio Valley nations side with France at first?",
           "model_sentence": "After 1748, peace barely lasted. Colonial land companies eyed the fertile Ohio River Valley west of the Appalachians, eager to sell plots to advancing settlers.",
-          "prose_hash": "06f60db9a6"
+          "prose_hash": "0c3a71cc8a"
         },
         {
           "step": 3,
@@ -8532,7 +8532,7 @@ export default {
           "dates": "1754",
           "heading": "How did events at Fort Necessity spark a wider war?",
           "model_sentence": "In 1754, Virginia’s governor sent twenty-two-year-old militia officer George Washington west to warn France away from the Ohio Valley. Washington’s patrol ambushed a French diplomatic scouting party, killing its commander, before hastily throwing up a flimsy log ring named Fort Necessity in a flooded meadow.",
-          "prose_hash": "eefe1ccc9e"
+          "prose_hash": "428f283a4d"
         },
         {
           "step": 4,
@@ -8566,7 +8566,7 @@ export default {
           "dates": "1755–57",
           "heading": "Why was Britain losing the war across America by 1757?",
           "model_sentence": "Between 1755 and 1757, the French and Indian War went disastrously for Britain. Colonial assemblies argued bitterly over paying for troops, leaving frontier towns terrified of sudden raids.",
-          "prose_hash": "12544a7df1"
+          "prose_hash": "84c51afb02"
         }
       ],
       "causal_domino_spine": {
@@ -8595,7 +8595,7 @@ export default {
             "because": "Indigenous nations fear British farmland loss.",
             "therefore": "Most Great Lakes nations ally with France.",
             "outcome": "Most Great Lakes nations ally with France.",
-            "prose_hash": "06f60db9a6",
+            "prose_hash": "0c3a71cc8a",
             "question": "Why did most Ohio Valley nations side with France at first?"
           },
           {
@@ -8608,7 +8608,7 @@ export default {
             "because": "Clashes trigger full colonial mobilisation.",
             "therefore": "French & Indian War widens into global conflict.",
             "outcome": "French & Indian War widens into global conflict.",
-            "prose_hash": "eefe1ccc9e",
+            "prose_hash": "428f283a4d",
             "question": "How did events at Fort Necessity spark a wider war?"
           },
           {
@@ -8634,7 +8634,7 @@ export default {
             "because": "Allies attack retreating British column.",
             "therefore": "Britain sits on the brink of losing America.",
             "outcome": "Britain sits on the brink of losing America.",
-            "prose_hash": "12544a7df1",
+            "prose_hash": "84c51afb02",
             "question": "Why was Britain losing the war across America by 1757?"
           }
         ]
@@ -9516,8 +9516,8 @@ export default {
             "In late 1757 and through 1758, decisive minister **William Pitt** seized control of Britain’s war strategy. While rivals fought mostly in Europe, Pitt gambled Britain’s future on winning North America. He borrowed heavily—sending Britain’s national debt soaring—to pay colonial assemblies directly for raising troops, supplies, and wagons.",
             "Pitt also replaced ageing generals with young energetic commanders and ordered the Royal Navy to blockade French ports in Europe. Cut off from fresh soldiers, gunpowder, and food, New France began starving while British and colonial armies surged ahead to unprecedented strength."
           ],
-          "text": "<p>In late 1757 and through 1758, decisive minister <strong>William Pitt</strong> seized control of Britain’s war strategy. While rivals fought mostly in Europe, Pitt gambled Britain’s future on winning North America. He borrowed heavily—sending Britain’s national debt soaring—to pay colonial assemblies directly for raising troops, supplies, and wagons.</p><p>Pitt also replaced ageing generals with young energetic commanders and ordered the Royal Navy to blockade French ports in Europe. Cut off from fresh soldiers, gunpowder, and food, New France began starving while British and colonial armies surged ahead to unprecedented strength.</p>",
-          "content": "<p>In late 1757 and through 1758, decisive minister <strong>William Pitt</strong> seized control of Britain’s war strategy. While rivals fought mostly in Europe, Pitt gambled Britain’s future on winning North America. He borrowed heavily—sending Britain’s national debt soaring—to pay colonial assemblies directly for raising troops, supplies, and wagons.</p><p>Pitt also replaced ageing generals with young energetic commanders and ordered the Royal Navy to blockade French ports in Europe. Cut off from fresh soldiers, gunpowder, and food, New France began starving while British and colonial armies surged ahead to unprecedented strength.</p>"
+          "text": "<p>In late 1757 and through 1758, decisive minister <strong>William Pitt</strong> seized control of Britain’s war strategy. While European rivals fought mostly on the continent, Pitt gambled Britain’s future on winning North America. He borrowed heavily—sending Britain’s national debt soaring—to reimburse colonial assemblies directly for raising troops, supplies, and wagons.</p><p>Pitt also replaced ageing cautious generals with young energetic commanders and ordered the Royal Navy to blockade French Atlantic ports in Europe. Cut off from fresh soldiers, gunpowder, and food, New France began starving while British and colonial armies surged ahead across every front to unprecedented strength.</p>",
+          "content": "<p>In late 1757 and through 1758, decisive minister <strong>William Pitt</strong> seized control of Britain’s war strategy. While European rivals fought mostly on the continent, Pitt gambled Britain’s future on winning North America. He borrowed heavily—sending Britain’s national debt soaring—to reimburse colonial assemblies directly for raising troops, supplies, and wagons.</p><p>Pitt also replaced ageing cautious generals with young energetic commanders and ordered the Royal Navy to blockade French Atlantic ports in Europe. Cut off from fresh soldiers, gunpowder, and food, New France began starving while British and colonial armies surged ahead across every front to unprecedented strength.</p>"
         },
         {
           "act": 2,
@@ -9531,8 +9531,8 @@ export default {
             "Crucially, Pitt repaired broken frontier diplomacy. In October 1758, British officials signed the **Treaty of Easton** with thirteen Indigenous nations, including the Haudenosaunee, Delaware, and Shawnee. Britain promised to stop colonial settlements west of the Appalachians once France fell.",
             "With French trade supplies choked by Britain’s navy, those nations stepped back from defending France. That summer, Britain recaptured **Louisbourg**, opening the St. Lawrence River, and seized abandoned Fort Duquesne—promptly renaming it **Fort Pitt**. Backed by fresh troops, ships, and colonial supplies, Britain flipped wartime momentum completely within twelve months."
           ],
-          "text": "<p>Crucially, Pitt repaired broken frontier diplomacy. In October 1758, British officials signed the <strong>Treaty of Easton</strong> with thirteen Indigenous nations, including the Haudenosaunee, Delaware, and Shawnee. Britain promised to stop colonial settlements west of the Appalachians once France fell.</p><p>With French trade supplies choked by Britain’s navy, those nations stepped back from defending France. That summer, Britain recaptured <strong>Louisbourg</strong>, opening the St. Lawrence River, and seized abandoned Fort Duquesne—promptly renaming it <strong>Fort Pitt</strong>. Backed by fresh troops, ships, and colonial supplies, Britain flipped wartime momentum completely within twelve months.</p>",
-          "content": "<p>Crucially, Pitt repaired broken frontier diplomacy. In October 1758, British officials signed the <strong>Treaty of Easton</strong> with thirteen Indigenous nations, including the Haudenosaunee, Delaware, and Shawnee. Britain promised to stop colonial settlements west of the Appalachians once France fell.</p><p>With French trade supplies choked by Britain’s navy, those nations stepped back from defending France. That summer, Britain recaptured <strong>Louisbourg</strong>, opening the St. Lawrence River, and seized abandoned Fort Duquesne—promptly renaming it <strong>Fort Pitt</strong>. Backed by fresh troops, ships, and colonial supplies, Britain flipped wartime momentum completely within twelve months.</p>",
+          "text": "<p>Crucially, Pitt repaired broken frontier diplomacy. In October 1758, British officials signed the <strong>Treaty of Easton</strong> with thirteen Indigenous nations, including the Haudenosaunee, Delaware, and Shawnee. Britain solemnly promised to stop colonial settlements pushing west of the Appalachians once France fell.</p><p>With French trade supplies choked by Britain’s navy, those nations stepped back from defending France. That same year, Britain recaptured <strong>Louisbourg</strong>, opening the St. Lawrence River, and seized abandoned Fort Duquesne—promptly renaming it <strong>Fort Pitt</strong>. Backed by fresh troops, ships, and colonial supplies, Britain flipped wartime momentum decisively across the continent within twelve months.</p>",
+          "content": "<p>Crucially, Pitt repaired broken frontier diplomacy. In October 1758, British officials signed the <strong>Treaty of Easton</strong> with thirteen Indigenous nations, including the Haudenosaunee, Delaware, and Shawnee. Britain solemnly promised to stop colonial settlements pushing west of the Appalachians once France fell.</p><p>With French trade supplies choked by Britain’s navy, those nations stepped back from defending France. That same year, Britain recaptured <strong>Louisbourg</strong>, opening the St. Lawrence River, and seized abandoned Fort Duquesne—promptly renaming it <strong>Fort Pitt</strong>. Backed by fresh troops, ships, and colonial supplies, Britain flipped wartime momentum decisively across the continent within twelve months.</p>",
           "is_map": true
         },
         {
@@ -9562,8 +9562,8 @@ export default {
             "With Quebec gone and the Royal Navy sealing off French reinforcements, Britain converged three armies on **Montreal**, forcing New France’s final surrender in September 1760. Fighting dragged on elsewhere across the Caribbean, India, and Europe until the **Treaty of Paris (1763)** finally ended the global Seven Years’ War.",
             "Britain gained all of Canada and French land east of the Mississippi River, plus Florida from Spain. Overnight, the thirteen colonies doubled their safe western horizon—yet France’s departure removed the very enemy that had kept colonists leaning on British redcoats for protection."
           ],
-          "text": "<p>With Quebec gone and the Royal Navy sealing off French reinforcements, Britain converged three armies on <strong>Montreal</strong>, forcing New France’s final surrender in September 1760. Fighting dragged on elsewhere across the Caribbean, India, and Europe until the <strong>Treaty of Paris (1763)</strong> finally ended the global Seven Years’ War.</p><p>Britain gained all of Canada and French land east of the Mississippi River, plus Florida from Spain. Overnight, the thirteen colonies doubled their safe western horizon—yet France’s departure removed the very enemy that had kept colonists leaning on British redcoats for protection.</p>",
-          "content": "<p>With Quebec gone and the Royal Navy sealing off French reinforcements, Britain converged three armies on <strong>Montreal</strong>, forcing New France’s final surrender in September 1760. Fighting dragged on elsewhere across the Caribbean, India, and Europe until the <strong>Treaty of Paris (1763)</strong> finally ended the global Seven Years’ War.</p><p>Britain gained all of Canada and French land east of the Mississippi River, plus Florida from Spain. Overnight, the thirteen colonies doubled their safe western horizon—yet France’s departure removed the very enemy that had kept colonists leaning on British redcoats for protection.</p>"
+          "text": "<p>With Quebec gone and the Royal Navy sealing off French reinforcements, Britain converged three armies on <strong>Montreal</strong>, forcing New France’s final surrender in September 1760. Fighting dragged on elsewhere across the Caribbean, India, and Europe until the <strong>Treaty of Paris (1763)</strong> finally ended the global Seven Years’ War.</p><p>Under its terms, Britain gained all of Canada and every French land east of the Mississippi River, plus Florida from Spain. Overnight, the thirteen colonies doubled their safe western horizon—yet France’s departure removed the very rival empire that had kept colonists leaning on British redcoats for constant military protection.</p>",
+          "content": "<p>With Quebec gone and the Royal Navy sealing off French reinforcements, Britain converged three armies on <strong>Montreal</strong>, forcing New France’s final surrender in September 1760. Fighting dragged on elsewhere across the Caribbean, India, and Europe until the <strong>Treaty of Paris (1763)</strong> finally ended the global Seven Years’ War.</p><p>Under its terms, Britain gained all of Canada and every French land east of the Mississippi River, plus Florida from Spain. Overnight, the thirteen colonies doubled their safe western horizon—yet France’s departure removed the very rival empire that had kept colonists leaning on British redcoats for constant military protection.</p>"
         },
         {
           "act": 5,
@@ -9622,7 +9622,7 @@ export default {
           "dates": "1757–58",
           "heading": "How did William Pitt reverse Britain’s fortunes in 1758?",
           "model_sentence": "In late 1757, decisive minister William Pitt seized control of Britain’s war strategy. While rivals fought mostly in Europe, Pitt gambled Britain’s future on winning North America.",
-          "prose_hash": "b1655b350a"
+          "prose_hash": "4df68d7ba1"
         },
         {
           "step": 2,
@@ -9639,7 +9639,7 @@ export default {
           "dates": "1758",
           "heading": "Why did the Treaty of Easton help Britain take Fort Duquesne?",
           "model_sentence": "Crucially, Pitt repaired broken frontier diplomacy. In October 1758, British officials signed the Treaty of Easton with thirteen Indigenous nations—including the Haudenosaunee, Delaware, and Shawnee—promising to stop colonial settlements west of the Appalachians once France fell.",
-          "prose_hash": "402da3d2a9"
+          "prose_hash": "9f981e57bd"
         },
         {
           "step": 3,
@@ -9673,7 +9673,7 @@ export default {
           "dates": "1760–63",
           "heading": "How did the Treaty of Paris (1763) redraw North America?",
           "model_sentence": "With Quebec gone and the Royal Navy sealing off French reinforcements, Britain converged three armies on Montreal , forcing New France’s final surrender in September 1760. Fighting dragged on elsewhere across the Caribbean, India, and Europe until the Treaty of Paris (1763) finally ended the global Seven Years’ War.",
-          "prose_hash": "b0fe569d89"
+          "prose_hash": "53b950f25d"
         },
         {
           "step": 5,
@@ -9706,7 +9706,7 @@ export default {
             "because": "Royal Navy starves New France of supplies.",
             "therefore": "British momentum flips rapidly.",
             "outcome": "British momentum flips rapidly.",
-            "prose_hash": "b1655b350a",
+            "prose_hash": "4df68d7ba1",
             "question": "How did William Pitt reverse Britain’s fortunes in 1758?"
           },
           {
@@ -9719,7 +9719,7 @@ export default {
             "because": "Indigenous nations withdraw from French forts.",
             "therefore": "Louisbourg & Fort Duquesne fall swiftly.",
             "outcome": "Louisbourg & Fort Duquesne fall swiftly.",
-            "prose_hash": "402da3d2a9",
+            "prose_hash": "9f981e57bd",
             "question": "Why did the Treaty of Easton help Britain take Fort Duquesne?"
           },
           {
@@ -9745,7 +9745,7 @@ export default {
             "because": "France cedes Canada & lands east of Mississippi.",
             "therefore": "Britain gains a massive mainland empire.",
             "outcome": "Britain gains a massive mainland empire.",
-            "prose_hash": "b0fe569d89",
+            "prose_hash": "53b950f25d",
             "question": "How did the Treaty of Paris (1763) redraw North America?"
           },
           {
@@ -10638,8 +10638,8 @@ export default {
             "The ink on the 1763 Treaty of Paris was barely dry when British policy ignited a massive frontier war. To save money, commander-in-chief **General Jeffery Amherst** ended traditional gifts of cloth, rum, and gunpowder to Great Lakes nations. He treated proud allies as defeated subjects just as settlers poured west.",
             "Without gunpowder, hunters could not feed their families through winter. Across the region, a Lenape (Delaware) spiritual prophet named **Neolin** urged Indigenous peoples to reject European goods, end alcohol, and drive British redcoats out together. His call gave military anger a unifying spiritual purpose."
           ],
-          "text": "<p>The ink on the 1763 Treaty of Paris was barely dry when British policy ignited a massive frontier war. To save money, commander-in-chief <strong>General Jeffery Amherst</strong> ended traditional gifts of cloth, rum, and gunpowder to Great Lakes nations. He treated proud allies as defeated subjects just as settlers poured west.</p><p>Without gunpowder, hunters could not feed their families through winter. Across the region, a Lenape (Delaware) spiritual prophet named <strong>Neolin</strong> urged Indigenous peoples to reject European goods, end alcohol, and drive British redcoats out together. His call gave military anger a unifying spiritual purpose.</p>",
-          "content": "<p>The ink on the 1763 Treaty of Paris was barely dry when British policy ignited a massive frontier war. To save money, commander-in-chief <strong>General Jeffery Amherst</strong> ended traditional gifts of cloth, rum, and gunpowder to Great Lakes nations. He treated proud allies as defeated subjects just as settlers poured west.</p><p>Without gunpowder, hunters could not feed their families through winter. Across the region, a Lenape (Delaware) spiritual prophet named <strong>Neolin</strong> urged Indigenous peoples to reject European goods, end alcohol, and drive British redcoats out together. His call gave military anger a unifying spiritual purpose.</p>"
+          "text": "<p>The ink on the 1763 Treaty of Paris was barely dry when British policy ignited a massive frontier war. To save money, commander-in-chief <strong>General Jeffery Amherst</strong> ended traditional gifts of cloth, rum, and gunpowder to Great Lakes nations. He treated proud former allies as defeated subjects just as settlers poured west.</p><p>Without gunpowder, hunters could not feed their families through harsh winter months. Across the region, a Lenape (Delaware) spiritual prophet named <strong>Neolin</strong> urged Indigenous peoples to reject European goods, end alcohol, and drive British redcoats out together. His message gave military anger a unifying spiritual purpose.</p>",
+          "content": "<p>The ink on the 1763 Treaty of Paris was barely dry when British policy ignited a massive frontier war. To save money, commander-in-chief <strong>General Jeffery Amherst</strong> ended traditional gifts of cloth, rum, and gunpowder to Great Lakes nations. He treated proud former allies as defeated subjects just as settlers poured west.</p><p>Without gunpowder, hunters could not feed their families through harsh winter months. Across the region, a Lenape (Delaware) spiritual prophet named <strong>Neolin</strong> urged Indigenous peoples to reject European goods, end alcohol, and drive British redcoats out together. His message gave military anger a unifying spiritual purpose.</p>"
         },
         {
           "act": 2,
@@ -10684,8 +10684,8 @@ export default {
             "In Pennsylvania, fear turned into savage vigilante crime. Angry Scots-Irish frontiersmen—calling themselves **the Paxton Boys**—blamed Philadelphia’s pacifist Quaker Assembly for failing to send forts or rangers during Pontiac’s raids. In December 1763, armed riders attacked the peaceful Christian **Conestoga** community in Lancaster County.",
             "They murdered six unarmed men, women, and children first. When magistrates locked fourteen survivors inside the Lancaster workhouse for safety, fifty riders broke in two weeks later and killed them all. Not one member of the Paxton Boys was ever convicted in colonial courts."
           ],
-          "text": "<p>In Pennsylvania, fear turned into savage vigilante crime. Angry Scots-Irish frontiersmen—calling themselves <strong>the Paxton Boys</strong>—blamed Philadelphia’s pacifist Quaker Assembly for failing to send forts or rangers during Pontiac’s raids. In December 1763, armed riders attacked the peaceful Christian <strong>Conestoga</strong> community in Lancaster County.</p><p>They murdered six unarmed men, women, and children first. When magistrates locked fourteen survivors inside the Lancaster workhouse for safety, fifty riders broke in two weeks later and killed them all. Not one member of the Paxton Boys was ever convicted in colonial courts.</p>",
-          "content": "<p>In Pennsylvania, fear turned into savage vigilante crime. Angry Scots-Irish frontiersmen—calling themselves <strong>the Paxton Boys</strong>—blamed Philadelphia’s pacifist Quaker Assembly for failing to send forts or rangers during Pontiac’s raids. In December 1763, armed riders attacked the peaceful Christian <strong>Conestoga</strong> community in Lancaster County.</p><p>They murdered six unarmed men, women, and children first. When magistrates locked fourteen survivors inside the Lancaster workhouse for safety, fifty riders broke in two weeks later and killed them all. Not one member of the Paxton Boys was ever convicted in colonial courts.</p>"
+          "text": "<p>In Pennsylvania, frontier fear turned into savage vigilante crime. Angry Scots-Irish frontiersmen—calling themselves <strong>the Paxton Boys</strong>—blamed Philadelphia’s pacifist Quaker Assembly for refusing to send forts or armed rangers during Pontiac’s raids. In December 1763, armed riders attacked the peaceful Christian <strong>Conestoga</strong> community in Lancaster County.</p><p>They murdered six unarmed men, women, and children first. When county magistrates locked fourteen survivors inside the Lancaster workhouse for safety, fifty riders broke in two weeks later and killed them all. Protected by local sympathy, not one member of the Paxton Boys was ever convicted in colonial courts.</p>",
+          "content": "<p>In Pennsylvania, frontier fear turned into savage vigilante crime. Angry Scots-Irish frontiersmen—calling themselves <strong>the Paxton Boys</strong>—blamed Philadelphia’s pacifist Quaker Assembly for refusing to send forts or armed rangers during Pontiac’s raids. In December 1763, armed riders attacked the peaceful Christian <strong>Conestoga</strong> community in Lancaster County.</p><p>They murdered six unarmed men, women, and children first. When county magistrates locked fourteen survivors inside the Lancaster workhouse for safety, fifty riders broke in two weeks later and killed them all. Protected by local sympathy, not one member of the Paxton Boys was ever convicted in colonial courts.</p>"
         },
         {
           "act": 5,
@@ -10699,8 +10699,8 @@ export default {
             "Emboldened by silence, roughly 250 armed Paxton Boys began a dramatic **march on Philadelphia** in February 1764, threatening to kill protected Moravian Indigenous converts sheltering inside the city. Terrified Quaker leaders armed citizens hastily while **Benjamin Franklin** rode out to Germantown to meet the rioters face to face.",
             "Franklin persuaded them to turn back with promises that their frontier complaints would be heard. The crisis sparked an explosive pamphlet war exposing deep splits between eastern elites and backcountry settlers. It also proved Pennsylvania’s government could barely enforce the law across angry western counties."
           ],
-          "text": "<p>Emboldened by silence, roughly 250 armed Paxton Boys began a dramatic <strong>march on Philadelphia</strong> in February 1764, threatening to kill protected Moravian Indigenous converts sheltering inside the city. Terrified Quaker leaders armed citizens hastily while <strong>Benjamin Franklin</strong> rode out to Germantown to meet the rioters face to face.</p><p>Franklin persuaded them to turn back with promises that their frontier complaints would be heard. The crisis sparked an explosive pamphlet war exposing deep splits between eastern elites and backcountry settlers. It also proved Pennsylvania’s government could barely enforce the law across angry western counties.</p>",
-          "content": "<p>Emboldened by silence, roughly 250 armed Paxton Boys began a dramatic <strong>march on Philadelphia</strong> in February 1764, threatening to kill protected Moravian Indigenous converts sheltering inside the city. Terrified Quaker leaders armed citizens hastily while <strong>Benjamin Franklin</strong> rode out to Germantown to meet the rioters face to face.</p><p>Franklin persuaded them to turn back with promises that their frontier complaints would be heard. The crisis sparked an explosive pamphlet war exposing deep splits between eastern elites and backcountry settlers. It also proved Pennsylvania’s government could barely enforce the law across angry western counties.</p>",
+          "text": "<p>Emboldened by silence, roughly 250 armed Paxton Boys began a dramatic <strong>march on Philadelphia</strong> in February 1764, threatening to kill protected Moravian Indigenous converts sheltering inside the city. Terrified Quaker leaders armed citizens hastily while <strong>Benjamin Franklin</strong> rode out to Germantown to meet the angry rioters face to face.</p><p>Franklin persuaded them to turn back with careful promises that their frontier complaints would be heard in the Assembly. The crisis sparked an explosive pamphlet war exposing deep splits between eastern elites and backcountry settlers. It also proved Pennsylvania’s government could barely enforce law across western counties.</p>",
+          "content": "<p>Emboldened by silence, roughly 250 armed Paxton Boys began a dramatic <strong>march on Philadelphia</strong> in February 1764, threatening to kill protected Moravian Indigenous converts sheltering inside the city. Terrified Quaker leaders armed citizens hastily while <strong>Benjamin Franklin</strong> rode out to Germantown to meet the angry rioters face to face.</p><p>Franklin persuaded them to turn back with careful promises that their frontier complaints would be heard in the Assembly. The crisis sparked an explosive pamphlet war exposing deep splits between eastern elites and backcountry settlers. It also proved Pennsylvania’s government could barely enforce law across western counties.</p>",
           "concept_widget": {
             "layout": "scale",
             "placement": "stage",
@@ -10726,7 +10726,7 @@ export default {
                 "text": "Paxton Boys raged against Quaker leaders & peaceful Conestoga."
               }
             ],
-            "prose_hash": "a1f99addeb05"
+            "prose_hash": "4836645de3c4"
           }
         }
       ],
@@ -10746,7 +10746,7 @@ export default {
           "dates": "1763",
           "heading": "Why did Great Lakes nations grow furious with Britain in 1763?",
           "model_sentence": "The ink on the 1763 Treaty of Paris was barely dry when British policy ignited a massive frontier war. To save money, commander-in-chief General Jeffery Amherst stopped giving traditional diplomatic gifts of cloth, rum, and gunpowder to Indigenous nations—treating proud allies as conquered subjects while settlers poured over the mountains.",
-          "prose_hash": "5da311bc61"
+          "prose_hash": "f1cc44b291"
         },
         {
           "step": 2,
@@ -10797,7 +10797,7 @@ export default {
           "dates": "Dec 1763",
           "heading": "Why did the Paxton Boys attack the peaceful Conestoga in 1763?",
           "model_sentence": "In Pennsylvania, fear turned into savage vigilante crime. Angry Scots-Irish frontiersmen—calling themselves the Paxton Boys —blamed Philadelphia’s pacifist Quaker Assembly for failing to send forts or rangers during Pontiac’s raids.",
-          "prose_hash": "65bd75bcef"
+          "prose_hash": "833fd4f4eb"
         },
         {
           "step": 5,
@@ -10814,7 +10814,7 @@ export default {
           "dates": "Feb 1764",
           "heading": "What did the 1764 march on Philadelphia reveal about Pennsylvania?",
           "model_sentence": "Emboldened by silence, roughly 250 armed Paxton Boys began a dramatic march on Philadelphia in February 1764, threatening to kill protected Moravian Indigenous converts sheltering inside the city. Terrified Quaker leaders armed citizens hastily while Benjamin Franklin rode out to Germantown to meet the rioters face to face.",
-          "prose_hash": "a1f99addeb"
+          "prose_hash": "4836645de3"
         }
       ],
       "causal_domino_spine": {
@@ -10830,7 +10830,7 @@ export default {
             "because": "Amherst treats nations as defeated subjects.",
             "therefore": "Neolin inspires united Indigenous resistance.",
             "outcome": "Neolin inspires united Indigenous resistance.",
-            "prose_hash": "5da311bc61",
+            "prose_hash": "f1cc44b291",
             "question": "Why did Great Lakes nations grow furious with Britain in 1763?"
           },
           {
@@ -10869,7 +10869,7 @@ export default {
             "because": "Kill 20 peaceful Conestoga in Lancaster.",
             "therefore": "Exposes breakdown of colonial justice.",
             "outcome": "Exposes breakdown of colonial justice.",
-            "prose_hash": "65bd75bcef",
+            "prose_hash": "833fd4f4eb",
             "question": "Why did the Paxton Boys attack the peaceful Conestoga in 1763?"
           },
           {
@@ -10882,7 +10882,7 @@ export default {
             "because": "Franklin negotiates retreat at Germantown.",
             "therefore": "Government weakness & deep splits exposed.",
             "outcome": "Government weakness & deep splits exposed.",
-            "prose_hash": "a1f99addeb",
+            "prose_hash": "4836645de3",
             "question": "What did the 1764 march on Philadelphia reveal about Pennsylvania?"
           }
         ]
@@ -11770,8 +11770,8 @@ export default {
             "The French and Indian War radically reshaped **impact of the war** on American colonists’ relations with Britain. During the fighting, British officers had looked down on colonial militia as sloppy amateurs, while colonists resented arrogant redcoats who beat volunteers and ignored local customs.",
             "By 1763, Britain’s national debt had doubled past £130 million. British taxpayers at home already paid heavy land and cider taxes, rioting in protest. New Prime Minister **George Grenville** saw booming colonial ports escaping cheaply and ended salutary neglect permanently—insisting America pay its fair share of imperial defence."
           ],
-          "text": "<p>The French and Indian War radically reshaped <strong>impact of the war</strong> on American colonists’ relations with Britain. During the fighting, British officers had looked down on colonial militia as sloppy amateurs, while colonists resented arrogant redcoats who beat volunteers and ignored local customs.</p><p>By 1763, Britain’s national debt had doubled past £130 million. British taxpayers at home already paid heavy land and cider taxes, rioting in protest. New Prime Minister <strong>George Grenville</strong> saw booming colonial ports escaping cheaply and ended salutary neglect permanently—insisting America pay its fair share of imperial defence.</p>",
-          "content": "<p>The French and Indian War radically reshaped <strong>impact of the war</strong> on American colonists’ relations with Britain. During the fighting, British officers had looked down on colonial militia as sloppy amateurs, while colonists resented arrogant redcoats who beat volunteers and ignored local customs.</p><p>By 1763, Britain’s national debt had doubled past £130 million. British taxpayers at home already paid heavy land and cider taxes, rioting in protest. New Prime Minister <strong>George Grenville</strong> saw booming colonial ports escaping cheaply and ended salutary neglect permanently—insisting America pay its fair share of imperial defence.</p>"
+          "text": "<p>The French and Indian War radically reshaped the <strong>impact of the war</strong> on American colonists’ relations with Britain. During the fighting, British officers had looked down on colonial militia as sloppy amateurs, while colonists resented arrogant redcoats who beat volunteers, enforced harsh discipline, and ignored local customs.</p><p>By 1763, Britain’s national debt had doubled past £130 million. British taxpayers at home already paid heavy land and cider taxes, sparking angry riots across rural England. New Prime Minister <strong>George Grenville</strong> saw booming colonial ports escaping cheaply and ended salutary neglect permanently—insisting America pay its share of imperial defence.</p>",
+          "content": "<p>The French and Indian War radically reshaped the <strong>impact of the war</strong> on American colonists’ relations with Britain. During the fighting, British officers had looked down on colonial militia as sloppy amateurs, while colonists resented arrogant redcoats who beat volunteers, enforced harsh discipline, and ignored local customs.</p><p>By 1763, Britain’s national debt had doubled past £130 million. British taxpayers at home already paid heavy land and cider taxes, sparking angry riots across rural England. New Prime Minister <strong>George Grenville</strong> saw booming colonial ports escaping cheaply and ended salutary neglect permanently—insisting America pay its share of imperial defence.</p>"
         },
         {
           "act": 2,
@@ -11785,8 +11785,8 @@ export default {
             "After Pontiac’s Rebellion shook the frontier in 1763, London stationed a permanent peacetime **standing army** of roughly ten thousand British redcoats in North America—costing roughly £350,000 a year. Officials insisted the troops guarded the Proclamation Line and prevented future French or Spanish attacks.",
             "Many colonists read those troops very differently. With France completely gone from Canada, suspicious Boston and New York merchants asked who those soldiers were really meant to watch. In British tradition, peacetime standing armies threatened free citizens’ liberties—deepening mistrust even before a single new tax arrived."
           ],
-          "text": "<p>After Pontiac’s Rebellion shook the frontier in 1763, London stationed a permanent peacetime <strong>standing army</strong> of roughly ten thousand British redcoats in North America—costing roughly £350,000 a year. Officials insisted the troops guarded the Proclamation Line and prevented future French or Spanish attacks.</p><p>Many colonists read those troops very differently. With France completely gone from Canada, suspicious Boston and New York merchants asked who those soldiers were really meant to watch. In British tradition, peacetime standing armies threatened free citizens’ liberties—deepening mistrust even before a single new tax arrived.</p>",
-          "content": "<p>After Pontiac’s Rebellion shook the frontier in 1763, London stationed a permanent peacetime <strong>standing army</strong> of roughly ten thousand British redcoats in North America—costing roughly £350,000 a year. Officials insisted the troops guarded the Proclamation Line and prevented future French or Spanish attacks.</p><p>Many colonists read those troops very differently. With France completely gone from Canada, suspicious Boston and New York merchants asked who those soldiers were really meant to watch. In British tradition, peacetime standing armies threatened free citizens’ liberties—deepening mistrust even before a single new tax arrived.</p>"
+          "text": "<p>After Pontiac’s Rebellion shook the frontier in 1763, London stationed a permanent peacetime <strong>standing army</strong> of roughly ten thousand British redcoats in North America—costing nearly £350,000 a year. Officials insisted the troops guarded the Proclamation Line, kept peace with Indigenous nations, and deterred future French or Spanish attacks.</p><p>Many colonists read those troops very differently. With France completely gone from Canada, suspicious Boston and New York merchants asked who those soldiers were really meant to watch. In British political tradition, peacetime standing armies threatened free citizens’ liberties—deepening mistrust even before Parliament passed a single new tax.</p>",
+          "content": "<p>After Pontiac’s Rebellion shook the frontier in 1763, London stationed a permanent peacetime <strong>standing army</strong> of roughly ten thousand British redcoats in North America—costing nearly £350,000 a year. Officials insisted the troops guarded the Proclamation Line, kept peace with Indigenous nations, and deterred future French or Spanish attacks.</p><p>Many colonists read those troops very differently. With France completely gone from Canada, suspicious Boston and New York merchants asked who those soldiers were really meant to watch. In British political tradition, peacetime standing armies threatened free citizens’ liberties—deepening mistrust even before Parliament passed a single new tax.</p>"
         },
         {
           "act": 3,
@@ -11800,8 +11800,8 @@ export default {
             "In April 1764, Parliament passed the **Sugar Act (1764)**. Cleverly, Grenville actually *cut* the old 1733 Molasses Act duty in half—from sixpence per gallon down to threepence—hoping merchants would pay honestly instead of smuggling. Yet it also taxed foreign sugar, wine, coffee, and silk for the first time.",
             "More explosively, the Act declared its real aim: raising revenue directly in America. Paired with the 1764 Currency Act, which drained scarce paper money, it struck colonial trade during a sharp postwar slump."
           ],
-          "text": "<p>In April 1764, Parliament passed the <strong>Sugar Act (1764)</strong>. Cleverly, Grenville actually <em>cut</em> the old 1733 Molasses Act duty in half—from sixpence per gallon down to threepence—hoping merchants would pay honestly instead of smuggling. Yet it also taxed foreign sugar, wine, coffee, and silk for the first time.</p><p>More explosively, the Act declared its real aim: raising revenue directly in America. Paired with the 1764 Currency Act, which drained scarce paper money, it struck colonial trade during a sharp postwar slump.</p>",
-          "content": "<p>In April 1764, Parliament passed the <strong>Sugar Act (1764)</strong>. Cleverly, Grenville actually <em>cut</em> the old 1733 Molasses Act duty in half—from sixpence per gallon down to threepence—hoping merchants would pay honestly instead of smuggling. Yet it also taxed foreign sugar, wine, coffee, and silk for the first time.</p><p>More explosively, the Act declared its real aim: raising revenue directly in America. Paired with the 1764 Currency Act, which drained scarce paper money, it struck colonial trade during a sharp postwar slump.</p>"
+          "text": "<p>In April 1764, Parliament passed the <strong>Sugar Act (1764)</strong>. Cleverly, Grenville actually <em>cut</em> the old 1733 Molasses Act duty in half—from sixpence per gallon down to threepence—hoping merchants would pay honestly instead of smuggling. Yet it also taxed foreign sugar, wine, coffee, and silk for the first time, raising daily costs on busy colonial ports.</p><p>More explosively, the Act openly declared its real aim: raising revenue directly in America to fund British troops. Paired with the 1764 Currency Act, which drained scarce colonial paper money, it struck Atlantic trade sharply during a painful postwar economic slump.</p>",
+          "content": "<p>In April 1764, Parliament passed the <strong>Sugar Act (1764)</strong>. Cleverly, Grenville actually <em>cut</em> the old 1733 Molasses Act duty in half—from sixpence per gallon down to threepence—hoping merchants would pay honestly instead of smuggling. Yet it also taxed foreign sugar, wine, coffee, and silk for the first time, raising daily costs on busy colonial ports.</p><p>More explosively, the Act openly declared its real aim: raising revenue directly in America to fund British troops. Paired with the 1764 Currency Act, which drained scarce colonial paper money, it struck Atlantic trade sharply during a painful postwar economic slump.</p>"
         },
         {
           "act": 4,
@@ -11815,8 +11815,8 @@ export default {
             "Grenville meant every word of enforcement. Royal Navy ships patrolled colonial coves hunting smugglers, while accused captains were dragged to a brand-new **vice-admiralty court** in Halifax, Nova Scotia—far from sympathetic neighbours. No colonial jury sat, and judges pocketed five per cent of seized cargo.",
             "**Boston merchants** felt targeted directly. Rum distilleries, barrel makers, and shipowners suffered heavy losses in a shrinking postwar economy. James Otis and Samuel Adams warned town meetings that taxing colonists without elected MPs violated sacred rights: if London could take threepence today without consent, why not every shilling tomorrow?"
           ],
-          "text": "<p>Grenville meant every word of enforcement. Royal Navy ships patrolled colonial coves hunting smugglers, while accused captains were dragged to a brand-new <strong>vice-admiralty court</strong> in Halifax, Nova Scotia—far from sympathetic neighbours. No colonial jury sat, and judges pocketed five per cent of seized cargo.</p><p><strong>Boston merchants</strong> felt targeted directly. Rum distilleries, barrel makers, and shipowners suffered heavy losses in a shrinking postwar economy. James Otis and Samuel Adams warned town meetings that taxing colonists without elected MPs violated sacred rights: if London could take threepence today without consent, why not every shilling tomorrow?</p>",
-          "content": "<p>Grenville meant every word of enforcement. Royal Navy ships patrolled colonial coves hunting smugglers, while accused captains were dragged to a brand-new <strong>vice-admiralty court</strong> in Halifax, Nova Scotia—far from sympathetic neighbours. No colonial jury sat, and judges pocketed five per cent of seized cargo.</p><p><strong>Boston merchants</strong> felt targeted directly. Rum distilleries, barrel makers, and shipowners suffered heavy losses in a shrinking postwar economy. James Otis and Samuel Adams warned town meetings that taxing colonists without elected MPs violated sacred rights: if London could take threepence today without consent, why not every shilling tomorrow?</p>"
+          "text": "<p>Grenville meant every word of strict enforcement. Royal Navy ships patrolled colonial coves hunting smugglers, while accused captains were dragged to a brand-new <strong>vice-admiralty court</strong> in Halifax, Nova Scotia—far from sympathetic neighbours. No colonial jury sat there, and judges pocketed five per cent of every seized cargo.</p><p><strong>Boston merchants</strong> felt targeted directly. Rum distilleries, barrel makers, and shipowners suffered heavy losses in a shrinking postwar economy. James Otis and Samuel Adams warned packed town meetings that taxing colonists without elected MPs violated sacred rights. If London could take threepence today without consent, why not every shilling tomorrow?</p>",
+          "content": "<p>Grenville meant every word of strict enforcement. Royal Navy ships patrolled colonial coves hunting smugglers, while accused captains were dragged to a brand-new <strong>vice-admiralty court</strong> in Halifax, Nova Scotia—far from sympathetic neighbours. No colonial jury sat there, and judges pocketed five per cent of every seized cargo.</p><p><strong>Boston merchants</strong> felt targeted directly. Rum distilleries, barrel makers, and shipowners suffered heavy losses in a shrinking postwar economy. James Otis and Samuel Adams warned packed town meetings that taxing colonists without elected MPs violated sacred rights. If London could take threepence today without consent, why not every shilling tomorrow?</p>"
         },
         {
           "act": 5,
@@ -11830,8 +11830,8 @@ export default {
             "**Opposition to the Sugar Act (1764)** began quietly yet set the blueprint for revolution. Boston merchants signed agreements stopping luxury imports of British lace and gloves, while nine colonial assemblies sent formal protests to London. Lawyer James Otis published the fiery slogan soon echoing everywhere: “taxation without representation is tyranny.”",
             "Britain dismissed these 1764 complaints as selfish whining by wealthy smugglers. Grenville pressed straight ahead, preparing a far bigger direct internal tax for 1765. Key Topic 2 closed with British America no longer merely prosperous and divided—it stood on the edge of open defiance."
           ],
-          "text": "<p><strong>Opposition to the Sugar Act (1764)</strong> began quietly yet set the blueprint for revolution. Boston merchants signed agreements stopping luxury imports of British lace and gloves, while nine colonial assemblies sent formal protests to London. Lawyer James Otis published the fiery slogan soon echoing everywhere: “taxation without representation is tyranny.”</p><p>Britain dismissed these 1764 complaints as selfish whining by wealthy smugglers. Grenville pressed straight ahead, preparing a far bigger direct internal tax for 1765. Key Topic 2 closed with British America no longer merely prosperous and divided—it stood on the edge of open defiance.</p>",
-          "content": "<p><strong>Opposition to the Sugar Act (1764)</strong> began quietly yet set the blueprint for revolution. Boston merchants signed agreements stopping luxury imports of British lace and gloves, while nine colonial assemblies sent formal protests to London. Lawyer James Otis published the fiery slogan soon echoing everywhere: “taxation without representation is tyranny.”</p><p>Britain dismissed these 1764 complaints as selfish whining by wealthy smugglers. Grenville pressed straight ahead, preparing a far bigger direct internal tax for 1765. Key Topic 2 closed with British America no longer merely prosperous and divided—it stood on the edge of open defiance.</p>",
+          "text": "<p><strong>Opposition to the Sugar Act (1764)</strong> began quietly yet set the lasting blueprint for revolution. Boston merchants signed agreements stopping luxury imports of British lace, gloves, and clothing, while nine colonial assemblies sent formal protests to London. Lawyer James Otis published the fiery slogan soon echoing everywhere: “taxation without representation is tyranny.”</p><p>Britain dismissed these 1764 complaints as selfish whining by wealthy smugglers. Grenville pressed straight ahead, preparing a far bigger direct internal tax for 1765. Key Topic 2 closed with British America no longer merely prosperous and divided—it stood squarely on the edge of open defiance.</p>",
+          "content": "<p><strong>Opposition to the Sugar Act (1764)</strong> began quietly yet set the lasting blueprint for revolution. Boston merchants signed agreements stopping luxury imports of British lace, gloves, and clothing, while nine colonial assemblies sent formal protests to London. Lawyer James Otis published the fiery slogan soon echoing everywhere: “taxation without representation is tyranny.”</p><p>Britain dismissed these 1764 complaints as selfish whining by wealthy smugglers. Grenville pressed straight ahead, preparing a far bigger direct internal tax for 1765. Key Topic 2 closed with British America no longer merely prosperous and divided—it stood squarely on the edge of open defiance.</p>",
           "concept_widget": {
             "layout": "continuity",
             "placement": "stage",
@@ -11846,7 +11846,7 @@ export default {
               "text": "3d tax openly to raise revenue; Royal Navy patrols; Halifax non-jury courts with 5% judge cuts."
             },
             "turningPoint": "Britain ended salutary neglect right as postwar debt and economic slump hit.",
-            "prose_hash": "5d1af31175d8"
+            "prose_hash": "9fa896b05ba7"
           }
         }
       ],
@@ -11866,7 +11866,7 @@ export default {
           "dates": "1763",
           "heading": "Why did Britain end salutary neglect after 1763?",
           "model_sentence": "The French and Indian War radically reshaped impact of the war on American colonists’ relations with Britain . During the fighting, British officers had looked down on colonial militia as sloppy amateurs, while colonists resented arrogant redcoats who beat volunteers and ignored local customs.",
-          "prose_hash": "b34e00be62"
+          "prose_hash": "6ce6114953"
         },
         {
           "step": 2,
@@ -11883,7 +11883,7 @@ export default {
           "dates": "1763–64",
           "heading": "Why did 10,000 peacetime redcoats alarm American colonists?",
           "model_sentence": "After Pontiac’s Rebellion shook the frontier in 1763, London stationed a permanent peacetime standing army of roughly ten thousand British redcoats in North America—costing roughly £350,000 a year. Officials insisted the troops guarded the Proclamation Line and prevented future French or Spanish attacks.",
-          "prose_hash": "ff812dff04"
+          "prose_hash": "1204ec259b"
         },
         {
           "step": 3,
@@ -11900,7 +11900,7 @@ export default {
           "dates": "Apr 1764",
           "heading": "How did the Sugar Act (1764) differ from the Molasses Act?",
           "model_sentence": "In April 1764, Parliament passed the Sugar Act (1764) . Cleverly, Grenville actually cut the old 1733 Molasses Act duty in half—from sixpence per gallon down to threepence—hoping merchants would pay honestly instead of smuggling.",
-          "prose_hash": "47c8c17d6d"
+          "prose_hash": "ce0af16a4e"
         },
         {
           "step": 4,
@@ -11917,7 +11917,7 @@ export default {
           "dates": "1764",
           "heading": "Why did Boston merchants bitterly resist Halifax courts?",
           "model_sentence": "Grenville meant every word of enforcement. Royal Navy ships patrolled colonial coves hunting smugglers, while accused captains were dragged to a brand-new vice-admiralty court in Halifax, Nova Scotia—far from sympathetic neighbours.",
-          "prose_hash": "1121e52b46"
+          "prose_hash": "281abe60fc"
         },
         {
           "step": 5,
@@ -11934,7 +11934,7 @@ export default {
           "dates": "1764",
           "heading": "How did colonists protest the Sugar Act during 1764?",
           "model_sentence": "Opposition to the Sugar Act (1764) began quietly yet set the blueprint for revolution. Boston merchants signed agreements stopping luxury imports of British lace and gloves, while nine colonial assemblies sent formal protests to London.",
-          "prose_hash": "5d1af31175"
+          "prose_hash": "9fa896b05b"
         }
       ],
       "causal_domino_spine": {
@@ -11950,7 +11950,7 @@ export default {
             "because": "Grenville demands colonies pay defence share.",
             "therefore": "Salutary neglect ends permanently.",
             "outcome": "Salutary neglect ends permanently.",
-            "prose_hash": "b34e00be62",
+            "prose_hash": "6ce6114953",
             "question": "Why did Britain end salutary neglect after 1763?"
           },
           {
@@ -11963,7 +11963,7 @@ export default {
             "because": "France is gone; colonists fear liberty loss.",
             "therefore": "Mutual distrust deepens across ports.",
             "outcome": "Mutual distrust deepens across ports.",
-            "prose_hash": "ff812dff04",
+            "prose_hash": "1204ec259b",
             "question": "Why did 10,000 peacetime redcoats alarm American colonists?"
           },
           {
@@ -11976,7 +11976,7 @@ export default {
             "because": "Hits colonial trade during postwar slump.",
             "therefore": "Economic pain strikes northern ports.",
             "outcome": "Economic pain strikes northern ports.",
-            "prose_hash": "47c8c17d6d",
+            "prose_hash": "ce0af16a4e",
             "question": "How did the Sugar Act (1764) differ from the Molasses Act?"
           },
           {
@@ -11989,7 +11989,7 @@ export default {
             "because": "Boston merchants face ruinous fines.",
             "therefore": "Merchants unite with colonial lawyers.",
             "outcome": "Merchants unite with colonial lawyers.",
-            "prose_hash": "1121e52b46",
+            "prose_hash": "281abe60fc",
             "question": "Why did Boston merchants bitterly resist Halifax courts?"
           },
           {
@@ -12002,7 +12002,7 @@ export default {
             "because": "Slogan: “no taxation without representation.”",
             "therefore": "Sets protest blueprint for 1765 Stamp Act.",
             "outcome": "Sets protest blueprint for 1765 Stamp Act.",
-            "prose_hash": "5d1af31175",
+            "prose_hash": "9fa896b05b",
             "question": "How did colonists protest the Sugar Act during 1764?"
           }
         ]
@@ -12900,8 +12900,8 @@ export default {
             "In March 1765, Prime Minister George Grenville pushed through the **Stamp Act (1765)**, Britain’s first direct internal tax on British America. Every newspaper, almanac, legal deed, marriage licence, and pack of playing cards needed an embossed royal stamp paid for in scarce silver coin.",
             "Because the tax hit lawyers, printers, merchants, and tavern-goers alike across all thirteen colonies, anger erupted instantly. Nine colonies joined the Stamp Act Congress in October 1765. Delegates declared that only elected colonial assemblies, never London MPs, could levy direct taxes inside America."
           ],
-          "text": "<p>In March 1765, Prime Minister George Grenville pushed through the <strong>Stamp Act (1765)</strong>, Britain’s first direct internal tax on British America. Every newspaper, almanac, legal deed, marriage licence, and pack of playing cards needed an embossed royal stamp paid for in scarce silver coin.</p><p>Because the tax hit lawyers, printers, merchants, and tavern-goers alike across all thirteen colonies, anger erupted instantly. Nine colonies joined the Stamp Act Congress in October 1765. Delegates declared that only elected colonial assemblies, never London MPs, could levy direct taxes inside America.</p>",
-          "content": "<p>In March 1765, Prime Minister George Grenville pushed through the <strong>Stamp Act (1765)</strong>, Britain’s first direct internal tax on British America. Every newspaper, almanac, legal deed, marriage licence, and pack of playing cards needed an embossed royal stamp paid for in scarce silver coin.</p><p>Because the tax hit lawyers, printers, merchants, and tavern-goers alike across all thirteen colonies, anger erupted instantly. Nine colonies joined the Stamp Act Congress in October 1765. Delegates declared that only elected colonial assemblies, never London MPs, could levy direct taxes inside America.</p>"
+          "text": "<p>In March 1765, Prime Minister George Grenville pushed through the <strong>Stamp Act (1765)</strong>, Britain’s first direct internal tax on British America. Every newspaper, almanac, legal deed, marriage licence, and pack of playing cards needed an embossed royal stamp paid for in scarce silver coin.</p><p>Because the tax hit lawyers, printers, merchants, and tavern-goers alike across all thirteen colonies, anger erupted instantly. Patrick Henry’s fiery Virginia Resolves condemned Parliament’s claim, while nine colonies joined the Stamp Act Congress in October 1765. Delegates declared that only elected colonial assemblies, never distant London MPs, could levy direct taxes inside America.</p>",
+          "content": "<p>In March 1765, Prime Minister George Grenville pushed through the <strong>Stamp Act (1765)</strong>, Britain’s first direct internal tax on British America. Every newspaper, almanac, legal deed, marriage licence, and pack of playing cards needed an embossed royal stamp paid for in scarce silver coin.</p><p>Because the tax hit lawyers, printers, merchants, and tavern-goers alike across all thirteen colonies, anger erupted instantly. Patrick Henry’s fiery Virginia Resolves condemned Parliament’s claim, while nine colonies joined the Stamp Act Congress in October 1765. Delegates declared that only elected colonial assemblies, never distant London MPs, could levy direct taxes inside America.</p>"
         },
         {
           "act": 2,
@@ -12915,8 +12915,8 @@ export default {
             "Street activists calling themselves **the Sons of Liberty**—led in Boston by Samuel Adams—turned legal protests into fierce pressure. Crowds hanged dummy tax collectors from Liberty Trees, marched past officials’ homes, and intimidated stamp distributors into resigning before a single stamp sold. Meanwhile, **Daughters of Liberty** wove homespun cloth to replace British imports.",
             "Trade plummeted as colonial boycotts squeezed British factories. In March 1766, Parliament repealed the Stamp Act. Yet it quietly passed the **Declaratory Act**, claiming power to bind America in all cases. Colonists celebrated, missing London’s warning."
           ],
-          "text": "<p>Street activists calling themselves <strong>the Sons of Liberty</strong>—led in Boston by Samuel Adams—turned legal protests into fierce pressure. Crowds hanged dummy tax collectors from Liberty Trees, marched past officials’ homes, and intimidated stamp distributors into resigning before a single stamp sold. Meanwhile, <strong>Daughters of Liberty</strong> wove homespun cloth to replace British imports.</p><p>Trade plummeted as colonial boycotts squeezed British factories. In March 1766, Parliament repealed the Stamp Act. Yet it quietly passed the <strong>Declaratory Act</strong>, claiming power to bind America in all cases. Colonists celebrated, missing London’s warning.</p>",
-          "content": "<p>Street activists calling themselves <strong>the Sons of Liberty</strong>—led in Boston by Samuel Adams—turned legal protests into fierce pressure. Crowds hanged dummy tax collectors from Liberty Trees, marched past officials’ homes, and intimidated stamp distributors into resigning before a single stamp sold. Meanwhile, <strong>Daughters of Liberty</strong> wove homespun cloth to replace British imports.</p><p>Trade plummeted as colonial boycotts squeezed British factories. In March 1766, Parliament repealed the Stamp Act. Yet it quietly passed the <strong>Declaratory Act</strong>, claiming power to bind America in all cases. Colonists celebrated, missing London’s warning.</p>",
+          "text": "<p>Street activists calling themselves <strong>the Sons of Liberty</strong>—led in Boston by Samuel Adams—turned legal protests into fierce pressure. Crowds hanged dummy tax collectors from Liberty Trees, marched past officials’ homes, and intimidated stamp distributors into resigning before a single stamp sold. Meanwhile, <strong>Daughters of Liberty</strong> wove homespun cloth to replace British imports.</p><p>Transatlantic trade plummeted as colonial boycotts squeezed British factories and threw weavers out of work. In March 1766, Parliament repealed the Stamp Act. Yet it quietly passed the <strong>Declaratory Act</strong>, claiming power to bind America in all cases. Colonists celebrated wildly, missing London’s warning.</p>",
+          "content": "<p>Street activists calling themselves <strong>the Sons of Liberty</strong>—led in Boston by Samuel Adams—turned legal protests into fierce pressure. Crowds hanged dummy tax collectors from Liberty Trees, marched past officials’ homes, and intimidated stamp distributors into resigning before a single stamp sold. Meanwhile, <strong>Daughters of Liberty</strong> wove homespun cloth to replace British imports.</p><p>Transatlantic trade plummeted as colonial boycotts squeezed British factories and threw weavers out of work. In March 1766, Parliament repealed the Stamp Act. Yet it quietly passed the <strong>Declaratory Act</strong>, claiming power to bind America in all cases. Colonists celebrated wildly, missing London’s warning.</p>",
           "concept_widget": {
             "layout": "domino",
             "placement": "stage",
@@ -12949,7 +12949,7 @@ export default {
                 "detail": "Five killed incl. Crispus Attucks; Revere print spreads."
               }
             ],
-            "prose_hash": "0270cd53822b"
+            "prose_hash": "96339f07a54f"
           }
         },
         {
@@ -12979,8 +12979,8 @@ export default {
             "When furious crowds attacked customs officers seizing John Hancock’s sloop *Liberty* in 1768, Britain sent roughly four thousand redcoats into Boston—a crowded town of just sixteen thousand residents. The **British troops in Boston (1768)** turned a constitutional argument into a bitter daily standoff.",
             "Off-duty soldiers competed angrily with dockworkers for scarce spare-time jobs. Redcoats guarded street corners with fixed bayonets, shouted back at jeering apprentices, and stirred resentment inside every tavern. With sparks flying across narrow snowy lanes, serious violence felt only one careless night away."
           ],
-          "text": "<p>When furious crowds attacked customs officers seizing John Hancock’s sloop <em>Liberty</em> in 1768, Britain sent roughly four thousand redcoats into Boston—a crowded town of just sixteen thousand residents. The <strong>British troops in Boston (1768)</strong> turned a constitutional argument into a bitter daily standoff.</p><p>Off-duty soldiers competed angrily with dockworkers for scarce spare-time jobs. Redcoats guarded street corners with fixed bayonets, shouted back at jeering apprentices, and stirred resentment inside every tavern. With sparks flying across narrow snowy lanes, serious violence felt only one careless night away.</p>",
-          "content": "<p>When furious crowds attacked customs officers seizing John Hancock’s sloop <em>Liberty</em> in 1768, Britain sent roughly four thousand redcoats into Boston—a crowded town of just sixteen thousand residents. The <strong>British troops in Boston (1768)</strong> turned a constitutional argument into a bitter daily standoff.</p><p>Off-duty soldiers competed angrily with dockworkers for scarce spare-time jobs. Redcoats guarded street corners with fixed bayonets, shouted back at jeering apprentices, and stirred resentment inside every tavern. With sparks flying across narrow snowy lanes, serious violence felt only one careless night away.</p>"
+          "text": "<p>When furious crowds attacked customs officers seizing John Hancock’s sloop <em>Liberty</em> in 1768, Britain sent roughly four thousand redcoats into Boston—a crowded port town of just sixteen thousand residents. The <strong>British troops in Boston (1768)</strong> turned a constitutional argument over taxes into a bitter daily street standoff.</p><p>Off-duty soldiers competed angrily with local dockworkers for scarce spare-time jobs to boost tiny wages. Redcoats guarded street corners with fixed bayonets, shouted back at jeering apprentices, and stirred resentment inside every waterfront tavern. With sparks flying across narrow snowy lanes, serious bloodshed felt only one careless night away.</p>",
+          "content": "<p>When furious crowds attacked customs officers seizing John Hancock’s sloop <em>Liberty</em> in 1768, Britain sent roughly four thousand redcoats into Boston—a crowded port town of just sixteen thousand residents. The <strong>British troops in Boston (1768)</strong> turned a constitutional argument over taxes into a bitter daily street standoff.</p><p>Off-duty soldiers competed angrily with local dockworkers for scarce spare-time jobs to boost tiny wages. Redcoats guarded street corners with fixed bayonets, shouted back at jeering apprentices, and stirred resentment inside every waterfront tavern. With sparks flying across narrow snowy lanes, serious bloodshed felt only one careless night away.</p>"
         },
         {
           "act": 5,
@@ -13014,7 +13014,7 @@ export default {
           "dates": "1765",
           "heading": "Why did the Stamp Act (1765) trigger anger in all 13 colonies?",
           "model_sentence": "In March 1765, Prime Minister George Grenville pushed through the Stamp Act (1765) , Britain’s first direct internal tax on British America. Every newspaper, almanac, legal deed, marriage licence, and pack of playing cards needed an embossed royal stamp paid for in scarce silver coin.",
-          "prose_hash": "e943415290"
+          "prose_hash": "6ee98aceda"
         },
         {
           "step": 2,
@@ -13031,7 +13031,7 @@ export default {
           "dates": "1765–66",
           "heading": "How did the Sons of Liberty force repeal of the Stamp Act?",
           "model_sentence": "Street activists calling themselves the Sons of Liberty —led in Boston by Samuel Adams—turned legal protests into fierce pressure. Crowds hanged dummy tax collectors from Liberty Trees, marched past officials’ homes, and intimidated stamp distributors into resigning before a single stamp sold.",
-          "prose_hash": "0270cd5382"
+          "prose_hash": "96339f07a5"
         },
         {
           "step": 3,
@@ -13065,7 +13065,7 @@ export default {
           "dates": "1768",
           "heading": "Why did sending British troops to Boston (1768) raise tension?",
           "model_sentence": "When furious crowds attacked customs officers seizing John Hancock’s sloop Liberty in 1768, Britain sent roughly four thousand redcoats into Boston—a crowded town of just sixteen thousand residents. The arrival of British troops in Boston (1768) turned a constitutional argument into a bitter daily standoff.",
-          "prose_hash": "40f716d658"
+          "prose_hash": "aafc52faf7"
         },
         {
           "step": 5,
@@ -13098,7 +13098,7 @@ export default {
             "because": "Unites lawyers, printers & ordinary shoppers.",
             "therefore": "Nine colonies meet at Stamp Act Congress.",
             "outcome": "Nine colonies meet at Stamp Act Congress.",
-            "prose_hash": "e943415290",
+            "prose_hash": "6ee98aceda",
             "question": "Why did the Stamp Act (1765) trigger anger in all 13 colonies?"
           },
           {
@@ -13111,7 +13111,7 @@ export default {
             "because": "Parliament repeals tax yet passes Declaratory Act.",
             "therefore": "Colonists learn pressure works; issue unresolved.",
             "outcome": "Colonists learn pressure works; issue unresolved.",
-            "prose_hash": "0270cd5382",
+            "prose_hash": "96339f07a5",
             "question": "How did the Sons of Liberty force repeal of the Stamp Act?"
           },
           {
@@ -13137,7 +13137,7 @@ export default {
             "because": "Competitors for jobs & angry street patrols.",
             "therefore": "Daily friction ignites taverns and docks.",
             "outcome": "Daily friction ignites taverns and docks.",
-            "prose_hash": "40f716d658",
+            "prose_hash": "aafc52faf7",
             "question": "Why did sending British troops to Boston (1768) raise tension?"
           },
           {
@@ -14049,8 +14049,8 @@ export default {
             "King George III and Parliament exploded with fury over destroyed private property. Determined to isolate and crush Massachusetts, London passed four harsh Coercive Acts in spring 1774—which outraged Americans immediately nicknamed **the Intolerable Acts (1774)**.",
             "The laws shut Boston Harbour until the tea was paid for and curtailed local town meetings. Accused British officials could face trial in Britain, and redcoats were housed in empty buildings. Alongside them came the Quebec Act extending Catholic French Canada down into Ohio lands, terrifying Protestant colonists everywhere."
           ],
-          "text": "<p>King George III and Parliament exploded with fury over destroyed private property. Determined to isolate and crush Massachusetts, London passed four harsh Coercive Acts in spring 1774—which outraged Americans immediately nicknamed <strong>the Intolerable Acts (1774)</strong>.</p><p>The laws shut Boston Harbour until the tea was paid for and curtailed local town meetings. Accused British officials could face trial in Britain, and redcoats were housed in empty buildings. Alongside them came the Quebec Act extending Catholic French Canada down into Ohio lands, terrifying Protestant colonists everywhere.</p>",
-          "content": "<p>King George III and Parliament exploded with fury over destroyed private property. Determined to isolate and crush Massachusetts, London passed four harsh Coercive Acts in spring 1774—which outraged Americans immediately nicknamed <strong>the Intolerable Acts (1774)</strong>.</p><p>The laws shut Boston Harbour until the tea was paid for and curtailed local town meetings. Accused British officials could face trial in Britain, and redcoats were housed in empty buildings. Alongside them came the Quebec Act extending Catholic French Canada down into Ohio lands, terrifying Protestant colonists everywhere.</p>"
+          "text": "<p>King George III and Parliament exploded with fury over destroyed private property. Determined to isolate and crush Massachusetts, London passed four harsh Coercive Acts in spring 1774—which outraged Americans immediately nicknamed <strong>the Intolerable Acts (1774)</strong>.</p><p>The Boston Port Act shut Boston Harbour until the tea was paid for, while the Massachusetts Government Act curtailed town meetings. Under the Administration of Justice Act, accused British officials could face trial in Britain, and the Quartering Act housed redcoats in empty buildings. Alongside them, the Quebec Act extended Catholic French Canada into Ohio lands, terrifying Protestant colonists.</p>",
+          "content": "<p>King George III and Parliament exploded with fury over destroyed private property. Determined to isolate and crush Massachusetts, London passed four harsh Coercive Acts in spring 1774—which outraged Americans immediately nicknamed <strong>the Intolerable Acts (1774)</strong>.</p><p>The Boston Port Act shut Boston Harbour until the tea was paid for, while the Massachusetts Government Act curtailed town meetings. Under the Administration of Justice Act, accused British officials could face trial in Britain, and the Quartering Act housed redcoats in empty buildings. Alongside them, the Quebec Act extended Catholic French Canada into Ohio lands, terrifying Protestant colonists.</p>"
         },
         {
           "act": 3,
@@ -14064,8 +14064,8 @@ export default {
             "Britain’s plan backfired completely. Fearing London could revoke *any* colony’s charter next, food carts poured into starving Boston from Virginia and South Carolina. In September 1774, fifty-six delegates from twelve colonies—all except Georgia—assembled in Philadelphia for the **First Continental Congress**.",
             "Delegates were not yet seeking independence, yet they acted together like one united voice. They demanded repeal of the Intolerable Acts, launched a total colony-wide trade boycott enforced by local committees, and advised every town to drill local militia. The divided thirteen colonies were learning to stand shoulder to shoulder."
           ],
-          "text": "<p>Britain’s plan backfired completely. Fearing London could revoke <em>any</em> colony’s charter next, food carts poured into starving Boston from Virginia and South Carolina. In September 1774, fifty-six delegates from twelve colonies—all except Georgia—assembled in Philadelphia for the <strong>First Continental Congress</strong>.</p><p>Delegates were not yet seeking independence, yet they acted together like one united voice. They demanded repeal of the Intolerable Acts, launched a total colony-wide trade boycott enforced by local committees, and advised every town to drill local militia. The divided thirteen colonies were learning to stand shoulder to shoulder.</p>",
-          "content": "<p>Britain’s plan backfired completely. Fearing London could revoke <em>any</em> colony’s charter next, food carts poured into starving Boston from Virginia and South Carolina. In September 1774, fifty-six delegates from twelve colonies—all except Georgia—assembled in Philadelphia for the <strong>First Continental Congress</strong>.</p><p>Delegates were not yet seeking independence, yet they acted together like one united voice. They demanded repeal of the Intolerable Acts, launched a total colony-wide trade boycott enforced by local committees, and advised every town to drill local militia. The divided thirteen colonies were learning to stand shoulder to shoulder.</p>"
+          "text": "<p>Britain’s harsh plan backfired completely. Fearing London could revoke <em>any</em> colony’s charter next, food carts poured into starving Boston from Virginia and South Carolina. In September 1774, fifty-six delegates from twelve colonies—all except Georgia—assembled in Philadelphia for the <strong>First Continental Congress</strong>.</p><p>Delegates were not yet seeking independence, yet they acted together like one united political voice. They demanded repeal of the Intolerable Acts, launched a total colony-wide trade boycott enforced by local inspection committees, and advised every town to drill local militia. The divided thirteen colonies were steadily learning to stand shoulder to shoulder.</p>",
+          "content": "<p>Britain’s harsh plan backfired completely. Fearing London could revoke <em>any</em> colony’s charter next, food carts poured into starving Boston from Virginia and South Carolina. In September 1774, fifty-six delegates from twelve colonies—all except Georgia—assembled in Philadelphia for the <strong>First Continental Congress</strong>.</p><p>Delegates were not yet seeking independence, yet they acted together like one united political voice. They demanded repeal of the Intolerable Acts, launched a total colony-wide trade boycott enforced by local inspection committees, and advised every town to drill local militia. The divided thirteen colonies were steadily learning to stand shoulder to shoulder.</p>"
         },
         {
           "act": 4,
@@ -14079,8 +14079,8 @@ export default {
             "By spring 1775, Massachusetts stored gunpowder secretly outside Boston. Before dawn on 19 April, General Thomas Gage sent 700 redcoats marching to seize supplies at Concord. Riders including Paul Revere warned the countryside, drawing armed local “minutemen” onto Lexington Green.",
             "Nobody knows who fired the first shot—the famous “shot heard round the world”—yet eight colonists lay dead within seconds. At Concord’s North Bridge, colonial militia forced redcoats back. On the brutal retreat to Boston, thousands of farmers fired from stone walls, inflicting 273 British casualties. Protest had exploded into open war."
           ],
-          "text": "<p>By spring 1775, Massachusetts stored gunpowder secretly outside Boston. Before dawn on 19 April, General Thomas Gage sent 700 redcoats marching to seize supplies at Concord. Riders including Paul Revere warned the countryside, drawing armed local “minutemen” onto Lexington Green.</p><p>Nobody knows who fired the first shot—the famous “shot heard round the world”—yet eight colonists lay dead within seconds. At Concord’s North Bridge, colonial militia forced redcoats back. On the brutal retreat to Boston, thousands of farmers fired from stone walls, inflicting 273 British casualties. Protest had exploded into open war.</p>",
-          "content": "<p>By spring 1775, Massachusetts stored gunpowder secretly outside Boston. Before dawn on 19 April, General Thomas Gage sent 700 redcoats marching to seize supplies at Concord. Riders including Paul Revere warned the countryside, drawing armed local “minutemen” onto Lexington Green.</p><p>Nobody knows who fired the first shot—the famous “shot heard round the world”—yet eight colonists lay dead within seconds. At Concord’s North Bridge, colonial militia forced redcoats back. On the brutal retreat to Boston, thousands of farmers fired from stone walls, inflicting 273 British casualties. Protest had exploded into open war.</p>"
+          "text": "<p>By spring 1775, Massachusetts Patriots stored gunpowder and muskets secretly outside Boston. Before dawn on 19 April, General Thomas Gage sent 700 redcoats marching to seize supplies at Concord. Midnight riders including Paul Revere warned the countryside, drawing armed local “minutemen” onto Lexington Green.</p><p>Nobody knows who fired the first shot—the famous “shot heard round the world”—yet eight colonists lay dead within seconds. At Concord’s North Bridge, colonial militia forced redcoats back. On the brutal retreat to Boston, thousands of farmers fired from behind stone walls, inflicting 273 British casualties. Protest had exploded into open war.</p>",
+          "content": "<p>By spring 1775, Massachusetts Patriots stored gunpowder and muskets secretly outside Boston. Before dawn on 19 April, General Thomas Gage sent 700 redcoats marching to seize supplies at Concord. Midnight riders including Paul Revere warned the countryside, drawing armed local “minutemen” onto Lexington Green.</p><p>Nobody knows who fired the first shot—the famous “shot heard round the world”—yet eight colonists lay dead within seconds. At Concord’s North Bridge, colonial militia forced redcoats back. On the brutal retreat to Boston, thousands of farmers fired from behind stone walls, inflicting 273 British casualties. Protest had exploded into open war.</p>"
         },
         {
           "act": 5,
@@ -14094,8 +14094,8 @@ export default {
             "Weeks after Lexington and Concord, delegates reconvened in Philadelphia for the **Second Continental Congress (1775)**. Acting as an emergency government, Congress created the Continental Army and printed paper money. It also named Virginian **George Washington** commander-in-chief, tying southern colonies directly to New England’s fight.",
             "Even then, moderates sent King George III one final Olive Branch Petition begging for reconciliation. After fierce bloodshed at Bunker Hill in June 1775, the King refused even to read it and declared the colonies in open rebellion. The door to compromise slammed shut for good."
           ],
-          "text": "<p>Weeks after Lexington and Concord, delegates reconvened in Philadelphia for the <strong>Second Continental Congress (1775)</strong>. Acting as an emergency government, Congress created the Continental Army and printed paper money. It also named Virginian <strong>George Washington</strong> commander-in-chief, tying southern colonies directly to New England’s fight.</p><p>Even then, moderates sent King George III one final Olive Branch Petition begging for reconciliation. After fierce bloodshed at Bunker Hill in June 1775, the King refused even to read it and declared the colonies in open rebellion. The door to compromise slammed shut for good.</p>",
-          "content": "<p>Weeks after Lexington and Concord, delegates reconvened in Philadelphia for the <strong>Second Continental Congress (1775)</strong>. Acting as an emergency government, Congress created the Continental Army and printed paper money. It also named Virginian <strong>George Washington</strong> commander-in-chief, tying southern colonies directly to New England’s fight.</p><p>Even then, moderates sent King George III one final Olive Branch Petition begging for reconciliation. After fierce bloodshed at Bunker Hill in June 1775, the King refused even to read it and declared the colonies in open rebellion. The door to compromise slammed shut for good.</p>",
+          "text": "<p>Weeks after Lexington and Concord, delegates reconvened in Philadelphia for the <strong>Second Continental Congress (1775)</strong>. Acting as an emergency national government, Congress created the Continental Army and printed paper money to pay troops. It also named Virginian <strong>George Washington</strong> commander-in-chief, tying southern colonies directly to New England’s fight.</p><p>Even then, cautious moderates sent King George III one final Olive Branch Petition begging for peaceful reconciliation. After fierce bloodshed at Bunker Hill in June 1775, the King refused even to read it and declared the colonies in open rebellion. The door to compromise slammed shut for good.</p>",
+          "content": "<p>Weeks after Lexington and Concord, delegates reconvened in Philadelphia for the <strong>Second Continental Congress (1775)</strong>. Acting as an emergency national government, Congress created the Continental Army and printed paper money to pay troops. It also named Virginian <strong>George Washington</strong> commander-in-chief, tying southern colonies directly to New England’s fight.</p><p>Even then, cautious moderates sent King George III one final Olive Branch Petition begging for peaceful reconciliation. After fierce bloodshed at Bunker Hill in June 1775, the King refused even to read it and declared the colonies in open rebellion. The door to compromise slammed shut for good.</p>",
           "concept_widget": {
             "layout": "ripple",
             "placement": "stage",
@@ -14119,7 +14119,7 @@ export default {
                 "text": "Lexington, Concord & Second Congress build an army."
               }
             ],
-            "prose_hash": "fc9ab4bacf86"
+            "prose_hash": "3bd894f122fd"
           }
         }
       ],
@@ -14156,7 +14156,7 @@ export default {
           "dates": "Spring 1774",
           "heading": "How did the Intolerable Acts punish Massachusetts?",
           "model_sentence": "King George III and Parliament exploded with fury over destroyed private property. Determined to isolate and crush Massachusetts, London passed four harsh Coercive Acts in spring 1774—which outraged Americans immediately nicknamed the Intolerable Acts (1774) .",
-          "prose_hash": "48a4e1f303"
+          "prose_hash": "98c3631300"
         },
         {
           "step": 3,
@@ -14172,7 +14172,7 @@ export default {
           "dates": "Sep 1774",
           "heading": "Why was the First Continental Congress (1774) a turning point?",
           "model_sentence": "Britain’s plan backfired completely. Fearing London could revoke any colony’s charter next, food carts poured into starving Boston from Virginia and South Carolina.",
-          "prose_hash": "c6b3c4e9a2"
+          "prose_hash": "0cec707b17"
         },
         {
           "step": 4,
@@ -14189,7 +14189,7 @@ export default {
           "dates": "Apr 1775",
           "heading": "How did fighting erupt at Lexington and Concord in April 1775?",
           "model_sentence": "By spring 1775, Massachusetts stored gunpowder secretly outside Boston. Before dawn on 19 April, General Thomas Gage sent 700 redcoats marching to seize supplies at Concord.",
-          "prose_hash": "96f14fa8e0"
+          "prose_hash": "cc6f7e5fa7"
         },
         {
           "step": 5,
@@ -14206,7 +14206,7 @@ export default {
           "dates": "May 1775",
           "heading": "How did the Second Continental Congress prepare for war?",
           "model_sentence": "Weeks after Lexington and Concord, delegates reconvened in Philadelphia for the Second Continental Congress (1775) . Acting as an emergency government, Congress voted to create the Continental Army, printed paper money to fund supplies, and appointed Virginian veteran George Washington commander-in-chief—binding southern support directly to New England’s fight.",
-          "prose_hash": "fc9ab4bacf"
+          "prose_hash": "3bd894f122"
         }
       ],
       "causal_domino_spine": {
@@ -14235,7 +14235,7 @@ export default {
             "because": "Quebec Act scares Protestant colonies too.",
             "therefore": "Other colonies fear losing their charters next.",
             "outcome": "Other colonies fear losing their charters next.",
-            "prose_hash": "48a4e1f303",
+            "prose_hash": "98c3631300",
             "question": "How did the Intolerable Acts punish Massachusetts?"
           },
           {
@@ -14248,7 +14248,7 @@ export default {
             "because": "Launch colony-wide boycott & militia drills.",
             "therefore": "Isolated Boston becomes shared American cause.",
             "outcome": "Isolated Boston becomes shared American cause.",
-            "prose_hash": "c6b3c4e9a2",
+            "prose_hash": "0cec707b17",
             "question": "Why was the First Continental Congress (1774) a turning point?"
           },
           {
@@ -14261,7 +14261,7 @@ export default {
             "because": "Farmers ambush retreat: 273 British losses.",
             "therefore": "Political crisis flips into armed war.",
             "outcome": "Political crisis flips into armed war.",
-            "prose_hash": "96f14fa8e0",
+            "prose_hash": "cc6f7e5fa7",
             "question": "How did fighting erupt at Lexington and Concord in April 1775?"
           },
           {
@@ -14274,7 +14274,7 @@ export default {
             "because": "Declares colonies in open rebellion.",
             "therefore": "Full War of Independence begins.",
             "outcome": "Full War of Independence begins.",
-            "prose_hash": "fc9ab4bacf",
+            "prose_hash": "3bd894f122",
             "question": "How did the Second Continental Congress prepare for war?"
           }
         ]
@@ -15154,8 +15154,8 @@ export default {
             "Even as bullets flew in 1775, many colonists still blamed Parliament while clinging loyally to King George III. One newcomer shattered that spell overnight. In January 1776, English-born radical **Thomas Paine** published a forty-seven-page pamphlet called ***Common Sense***.",
             "Avoiding fancy Latin quotes, Paine spoke plainly to farmers and sailors: why should a tiny island rule a giant continent? He attacked monarchy itself as absurd, mocked King George as a “Royal Brute,” and declared independence America’s only sensible future. Selling over 120,000 copies, *Common Sense* swung public opinion swiftly toward total separation."
           ],
-          "text": "<p>Even as bullets flew in 1775, many colonists still blamed Parliament while clinging loyally to King George III. One newcomer shattered that spell overnight. In January 1776, English-born radical <strong>Thomas Paine</strong> published a forty-seven-page pamphlet called <strong><em>Common Sense</em></strong>.</p><p>Avoiding fancy Latin quotes, Paine spoke plainly to farmers and sailors: why should a tiny island rule a giant continent? He attacked monarchy itself as absurd, mocked King George as a “Royal Brute,” and declared independence America’s only sensible future. Selling over 120,000 copies, <em>Common Sense</em> swung public opinion swiftly toward total separation.</p>",
-          "content": "<p>Even as bullets flew in 1775, many colonists still blamed Parliament while clinging loyally to King George III. One newcomer shattered that spell overnight. In January 1776, English-born radical <strong>Thomas Paine</strong> published a forty-seven-page pamphlet called <strong><em>Common Sense</em></strong>.</p><p>Avoiding fancy Latin quotes, Paine spoke plainly to farmers and sailors: why should a tiny island rule a giant continent? He attacked monarchy itself as absurd, mocked King George as a “Royal Brute,” and declared independence America’s only sensible future. Selling over 120,000 copies, <em>Common Sense</em> swung public opinion swiftly toward total separation.</p>"
+          "text": "<p>Even as bullets flew in 1775, many colonists still blamed Parliament while clinging loyally to King George III. One newcomer shattered that spell overnight. In January 1776, English-born radical <strong>Thomas Paine</strong> published a forceful forty-seven-page pamphlet called <strong><em>Common Sense</em></strong>.</p><p>Avoiding fancy Latin quotes, Paine spoke plainly to farmers, artisans, and sailors: why should a tiny distant island rule a giant continent? He attacked monarchy itself as absurd, mocked King George as a “Royal Brute,” and declared independence America’s only sensible future. Selling over 120,000 copies, <em>Common Sense</em> swung public opinion swiftly toward total separation.</p>",
+          "content": "<p>Even as bullets flew in 1775, many colonists still blamed Parliament while clinging loyally to King George III. One newcomer shattered that spell overnight. In January 1776, English-born radical <strong>Thomas Paine</strong> published a forceful forty-seven-page pamphlet called <strong><em>Common Sense</em></strong>.</p><p>Avoiding fancy Latin quotes, Paine spoke plainly to farmers, artisans, and sailors: why should a tiny distant island rule a giant continent? He attacked monarchy itself as absurd, mocked King George as a “Royal Brute,” and declared independence America’s only sensible future. Selling over 120,000 copies, <em>Common Sense</em> swung public opinion swiftly toward total separation.</p>"
         },
         {
           "act": 2,
@@ -15184,8 +15184,8 @@ export default {
             "Independence sounded grand on paper, yet 1776 nearly ended the rebellion in disaster. Britain’s massive fleet captured New York City, chasing **George Washington’s** ragged army across New Jersey in freezing snow as enlistments expired. Knowing the cause faced collapse, Washington gambled boldly on Christmas night 1776, crossing the icy Delaware River to surprise Hessian mercenaries at Trenton.",
             "That morale-saving win lifted the Continental Army. Next winter at **Valley Forge** (1777–78), Baron von Steuben drilled starved recruits into disciplined soldiers, proving Washington excelled at keeping an exhausted army alive until allies arrived."
           ],
-          "text": "<p>Independence sounded grand on paper, yet 1776 nearly ended the rebellion in disaster. Britain’s massive fleet captured New York City, chasing <strong>George Washington’s</strong> ragged army across New Jersey in freezing snow as enlistments expired. Knowing the cause faced collapse, Washington gambled boldly on Christmas night 1776, crossing the icy Delaware River to surprise Hessian mercenaries at Trenton.</p><p>That morale-saving win lifted the Continental Army. Next winter at <strong>Valley Forge</strong> (1777–78), Baron von Steuben drilled starved recruits into disciplined soldiers, proving Washington excelled at keeping an exhausted army alive until allies arrived.</p>",
-          "content": "<p>Independence sounded grand on paper, yet 1776 nearly ended the rebellion in disaster. Britain’s massive fleet captured New York City, chasing <strong>George Washington’s</strong> ragged army across New Jersey in freezing snow as enlistments expired. Knowing the cause faced collapse, Washington gambled boldly on Christmas night 1776, crossing the icy Delaware River to surprise Hessian mercenaries at Trenton.</p><p>That morale-saving win lifted the Continental Army. Next winter at <strong>Valley Forge</strong> (1777–78), Baron von Steuben drilled starved recruits into disciplined soldiers, proving Washington excelled at keeping an exhausted army alive until allies arrived.</p>"
+          "text": "<p>Independence sounded grand on paper, yet 1776 nearly ended the rebellion in disaster. Britain’s massive fleet captured New York City, chasing <strong>George Washington’s</strong> ragged army across New Jersey in freezing snow as enlistments expired. Knowing the cause faced collapse, Washington gambled boldly on Christmas night 1776, crossing the icy Delaware River to surprise Hessian mercenaries at Trenton.</p><p>That morale-saving win lifted the Continental Army and restored fragile public faith in Patriot resistance. Next winter at <strong>Valley Forge</strong> (1777–78), Baron von Steuben drilled starved recruits into disciplined soldiers, proving Washington excelled at keeping an exhausted army alive until foreign allies arrived.</p>",
+          "content": "<p>Independence sounded grand on paper, yet 1776 nearly ended the rebellion in disaster. Britain’s massive fleet captured New York City, chasing <strong>George Washington’s</strong> ragged army across New Jersey in freezing snow as enlistments expired. Knowing the cause faced collapse, Washington gambled boldly on Christmas night 1776, crossing the icy Delaware River to surprise Hessian mercenaries at Trenton.</p><p>That morale-saving win lifted the Continental Army and restored fragile public faith in Patriot resistance. Next winter at <strong>Valley Forge</strong> (1777–78), Baron von Steuben drilled starved recruits into disciplined soldiers, proving Washington excelled at keeping an exhausted army alive until foreign allies arrived.</p>"
         },
         {
           "act": 4,
@@ -15199,8 +15199,8 @@ export default {
             "In autumn 1777, Britain attempted a bold pincer plan to split New England off along the Hudson River. General John Burgoyne marched south from Canada expecting General William Howe to push north from New York. Instead, Howe sailed south on his own to capture Philadelphia—leaving Burgoyne stranded deep in American forests short of food.",
             "Surrounded by swelling American militia and regulars under Gates and Arnold, Burgoyne surrendered nearly 6,000 British soldiers at **Saratoga (1777)** on 17 October. Saratoga proved key American victories could capture a full royal army."
           ],
-          "text": "<p>In autumn 1777, Britain attempted a bold pincer plan to split New England off along the Hudson River. General John Burgoyne marched south from Canada expecting General William Howe to push north from New York. Instead, Howe sailed south on his own to capture Philadelphia—leaving Burgoyne stranded deep in American forests short of food.</p><p>Surrounded by swelling American militia and regulars under Gates and Arnold, Burgoyne surrendered nearly 6,000 British soldiers at <strong>Saratoga (1777)</strong> on 17 October. Saratoga proved key American victories could capture a full royal army.</p>",
-          "content": "<p>In autumn 1777, Britain attempted a bold pincer plan to split New England off along the Hudson River. General John Burgoyne marched south from Canada expecting General William Howe to push north from New York. Instead, Howe sailed south on his own to capture Philadelphia—leaving Burgoyne stranded deep in American forests short of food.</p><p>Surrounded by swelling American militia and regulars under Gates and Arnold, Burgoyne surrendered nearly 6,000 British soldiers at <strong>Saratoga (1777)</strong> on 17 October. Saratoga proved key American victories could capture a full royal army.</p>"
+          "text": "<p>In autumn 1777, Britain attempted a bold pincer plan to split New England off along the Hudson River. General John Burgoyne marched south from Canada expecting General William Howe to push north from New York City. Instead, Howe sailed south on his own to capture Philadelphia—leaving Burgoyne stranded deep in dense American forests short of food and horses.</p><p>Surrounded by swelling American militia and Continental regulars under Generals Gates and Arnold, Burgoyne surrendered nearly 6,000 British soldiers at <strong>Saratoga (1777)</strong> on 17 October. Saratoga proved key American victories could trap and capture a complete royal field army.</p>",
+          "content": "<p>In autumn 1777, Britain attempted a bold pincer plan to split New England off along the Hudson River. General John Burgoyne marched south from Canada expecting General William Howe to push north from New York City. Instead, Howe sailed south on his own to capture Philadelphia—leaving Burgoyne stranded deep in dense American forests short of food and horses.</p><p>Surrounded by swelling American militia and Continental regulars under Generals Gates and Arnold, Burgoyne surrendered nearly 6,000 British soldiers at <strong>Saratoga (1777)</strong> on 17 October. Saratoga proved key American victories could trap and capture a complete royal field army.</p>"
         },
         {
           "act": 5,
@@ -15214,8 +15214,8 @@ export default {
             "Saratoga unlocked the decisive prize Benjamin Franklin had chased in Paris: foreign allies eager to avenge Britain’s 1763 triumph. In February 1778, **France** formally allied with the United States, sending troops under Rochambeau, young volunteer Lafayette, warships, gunpowder, and massive loans.",
             "In 1779, Spanish involvement expanded the war as Spain attacked British forts along the Gulf Coast and besieged Gibraltar. Later the Dutch Republic joined too. Overnight, Britain’s quiet colonial rebellion exploded into a global naval war stretching from India to Jamaica—forcing London to fight everywhere at once."
           ],
-          "text": "<p>Saratoga unlocked the decisive prize Benjamin Franklin had chased in Paris: foreign allies eager to avenge Britain’s 1763 triumph. In February 1778, <strong>France</strong> formally allied with the United States, sending troops under Rochambeau, young volunteer Lafayette, warships, gunpowder, and massive loans.</p><p>In 1779, Spanish involvement expanded the war as Spain attacked British forts along the Gulf Coast and besieged Gibraltar. Later the Dutch Republic joined too. Overnight, Britain’s quiet colonial rebellion exploded into a global naval war stretching from India to Jamaica—forcing London to fight everywhere at once.</p>",
-          "content": "<p>Saratoga unlocked the decisive prize Benjamin Franklin had chased in Paris: foreign allies eager to avenge Britain’s 1763 triumph. In February 1778, <strong>France</strong> formally allied with the United States, sending troops under Rochambeau, young volunteer Lafayette, warships, gunpowder, and massive loans.</p><p>In 1779, Spanish involvement expanded the war as Spain attacked British forts along the Gulf Coast and besieged Gibraltar. Later the Dutch Republic joined too. Overnight, Britain’s quiet colonial rebellion exploded into a global naval war stretching from India to Jamaica—forcing London to fight everywhere at once.</p>",
+          "text": "<p>Saratoga unlocked the decisive prize Benjamin Franklin had chased patiently in Paris: foreign allies eager to avenge Britain’s 1763 triumph. In February 1778, <strong>France</strong> formally allied with the United States, sending regular troops under Rochambeau, young volunteer Lafayette, warships, gunpowder, and massive financial loans.</p><p>In 1779, Spanish involvement expanded the war as Spanish governor Bernardo de Gálvez attacked British forts along the Gulf Coast while Spanish fleets besieged Gibraltar. Later the Dutch Republic joined too. Overnight, Britain’s colonial rebellion exploded into a wide global naval war stretching from India to Jamaica—forcing London to fight everywhere at once.</p>",
+          "content": "<p>Saratoga unlocked the decisive prize Benjamin Franklin had chased patiently in Paris: foreign allies eager to avenge Britain’s 1763 triumph. In February 1778, <strong>France</strong> formally allied with the United States, sending regular troops under Rochambeau, young volunteer Lafayette, warships, gunpowder, and massive financial loans.</p><p>In 1779, Spanish involvement expanded the war as Spanish governor Bernardo de Gálvez attacked British forts along the Gulf Coast while Spanish fleets besieged Gibraltar. Later the Dutch Republic joined too. Overnight, Britain’s colonial rebellion exploded into a wide global naval war stretching from India to Jamaica—forcing London to fight everywhere at once.</p>",
           "concept_widget": {
             "layout": "scale",
             "placement": "stage",
@@ -15241,7 +15241,7 @@ export default {
                 "text": "France (1778) & Spain (1779) gave ships, cash & global pressure."
               }
             ],
-            "prose_hash": "7b60b5d5d957"
+            "prose_hash": "70d3ba10e613"
           },
           "is_map": true
         }
@@ -15262,7 +15262,7 @@ export default {
           "dates": "Jan 1776",
           "heading": "Why was Common Sense so persuasive in early 1776?",
           "model_sentence": "Even as bullets flew in 1775, many colonists still blamed Parliament while clinging loyally to King George III. One newcomer shattered that spell overnight.",
-          "prose_hash": "e67f0a1b98"
+          "prose_hash": "8122fbe931"
         },
         {
           "step": 2,
@@ -15296,7 +15296,7 @@ export default {
           "dates": "1776–78",
           "heading": "How did Washington keep the Continental Army alive?",
           "model_sentence": "Independence sounded grand on paper, yet 1776 nearly ended the rebellion in disaster. Britain’s massive fleet captured New York City, chasing George Washington’s ragged army across New Jersey in freezing snow as enlistments expired.",
-          "prose_hash": "536b4afe5a"
+          "prose_hash": "01ea138c1b"
         },
         {
           "step": 4,
@@ -15313,7 +15313,7 @@ export default {
           "dates": "Oct 1777",
           "heading": "Why did British General Burgoyne surrender at Saratoga?",
           "model_sentence": "In autumn 1777, Britain attempted a bold pincer plan to split New England off along the Hudson River. General John Burgoyne marched south from Canada expecting General William Howe to push north from New York.",
-          "prose_hash": "c986a1be5a"
+          "prose_hash": "5e43bb0b9f"
         },
         {
           "step": 5,
@@ -15330,7 +15330,7 @@ export default {
           "dates": "1778–79",
           "heading": "How did French and Spanish entry change the war?",
           "model_sentence": "Saratoga unlocked the decisive prize Benjamin Franklin had chased in Paris: foreign allies eager to avenge Britain’s 1763 triumph. In February 1778, France formally allied with the United States, sending troops under Rochambeau, young volunteer Lafayette, warships, gunpowder, and massive loans.",
-          "prose_hash": "7b60b5d5d9"
+          "prose_hash": "70d3ba10e6"
         }
       ],
       "causal_domino_spine": {
@@ -15346,7 +15346,7 @@ export default {
             "because": "Breaks lingering colonial loyalty to Crown.",
             "therefore": "Public opinion swings to independence.",
             "outcome": "Public opinion swings to independence.",
-            "prose_hash": "e67f0a1b98",
+            "prose_hash": "8122fbe931",
             "question": "Why was Common Sense so persuasive in early 1776?"
           },
           {
@@ -15372,7 +15372,7 @@ export default {
             "because": "Von Steuben turns militia into regulars.",
             "therefore": "Patriot army survives worst British blows.",
             "outcome": "Patriot army survives worst British blows.",
-            "prose_hash": "536b4afe5a",
+            "prose_hash": "01ea138c1b",
             "question": "How did Washington keep the Continental Army alive?"
           },
           {
@@ -15385,7 +15385,7 @@ export default {
             "because": "6,000 British soldiers surrender.",
             "therefore": "Proves America can win the war.",
             "outcome": "Proves America can win the war.",
-            "prose_hash": "c986a1be5a",
+            "prose_hash": "5e43bb0b9f",
             "question": "Why did British General Burgoyne surrender at Saratoga?"
           },
           {
@@ -15398,7 +15398,7 @@ export default {
             "because": "Want revenge for 1763 Treaty of Paris.",
             "therefore": "Britain stretched thinly around the globe.",
             "outcome": "Britain stretched thinly around the globe.",
-            "prose_hash": "7b60b5d5d9",
+            "prose_hash": "70d3ba10e6",
             "question": "How did French and Spanish entry change the war?"
           }
         ]
@@ -16278,8 +16278,8 @@ export default {
             "Britain entered the war richer and stronger, yet crippling **British mistakes** steadily threw away its lead. Every musket, boot, and biscuit had to cross three thousand miles of ocean taking up to three months. Worse, senior generals Howe, Clinton, and Burgoyne rarely agreed on one unified plan.",
             "Even worse, London gravely underestimated colonial commitment. Holding coastal towns like New York or Philadelphia never crushed the rebellion inland; the moment redcoats marched onward, local Patriot militia returned. Burning farms and hiring German Hessian mercenaries only turned undecided neighbours into angry Patriots."
           ],
-          "text": "<p>Britain entered the war richer and stronger, yet crippling <strong>British mistakes</strong> steadily threw away its lead. Every musket, boot, and biscuit had to cross three thousand miles of ocean taking up to three months. Worse, senior generals Howe, Clinton, and Burgoyne rarely agreed on one unified plan.</p><p>Even worse, London gravely underestimated colonial commitment. Holding coastal towns like New York or Philadelphia never crushed the rebellion inland; the moment redcoats marched onward, local Patriot militia returned. Burning farms and hiring German Hessian mercenaries only turned undecided neighbours into angry Patriots.</p>",
-          "content": "<p>Britain entered the war richer and stronger, yet crippling <strong>British mistakes</strong> steadily threw away its lead. Every musket, boot, and biscuit had to cross three thousand miles of ocean taking up to three months. Worse, senior generals Howe, Clinton, and Burgoyne rarely agreed on one unified plan.</p><p>Even worse, London gravely underestimated colonial commitment. Holding coastal towns like New York or Philadelphia never crushed the rebellion inland; the moment redcoats marched onward, local Patriot militia returned. Burning farms and hiring German Hessian mercenaries only turned undecided neighbours into angry Patriots.</p>"
+          "text": "<p>Britain entered the war richer and stronger, yet crippling <strong>British mistakes</strong> steadily threw away its lead. Every musket, boot, and biscuit had to cross three thousand miles of Atlantic ocean taking up to three months. Worse, senior generals Howe, Clinton, and Burgoyne rarely agreed on one unified campaign plan.</p><p>Even worse, London gravely underestimated colonial commitment. Holding coastal towns like New York or Philadelphia never crushed the rebellion inland; the moment redcoats marched onward, local Patriot militia returned promptly. Burning farms and hiring German Hessian mercenaries only turned undecided colonial neighbours into angry committed Patriots.</p>",
+          "content": "<p>Britain entered the war richer and stronger, yet crippling <strong>British mistakes</strong> steadily threw away its lead. Every musket, boot, and biscuit had to cross three thousand miles of Atlantic ocean taking up to three months. Worse, senior generals Howe, Clinton, and Burgoyne rarely agreed on one unified campaign plan.</p><p>Even worse, London gravely underestimated colonial commitment. Holding coastal towns like New York or Philadelphia never crushed the rebellion inland; the moment redcoats marched onward, local Patriot militia returned promptly. Burning farms and hiring German Hessian mercenaries only turned undecided colonial neighbours into angry committed Patriots.</p>"
         },
         {
           "act": 2,
@@ -16293,8 +16293,8 @@ export default {
             "After France entered in 1778, Britain launched its Southern Strategy to rally **Loyalists** in Georgia and the Carolinas. Initially redcoats captured Savannah and Charleston (1780), yet General **Charles Cornwallis** discovered Loyalists were badly outnumbered by fierce backcountry Patriot guerrillas who ambushed supply wagons relentlessly.",
             "Along the western frontier, British-allied Indigenous nations fought hard to defend their homelands from encroaching American settlements. Brutal scorched-earth raids ravaged both sides. Exhausted and bleeding supplies, Cornwallis marched north into Virginia in 1781—unknowingly stepping straight onto a coastal peninsula trap."
           ],
-          "text": "<p>After France entered in 1778, Britain launched its Southern Strategy to rally <strong>Loyalists</strong> in Georgia and the Carolinas. Initially redcoats captured Savannah and Charleston (1780), yet General <strong>Charles Cornwallis</strong> discovered Loyalists were badly outnumbered by fierce backcountry Patriot guerrillas who ambushed supply wagons relentlessly.</p><p>Along the western frontier, British-allied Indigenous nations fought hard to defend their homelands from encroaching American settlements. Brutal scorched-earth raids ravaged both sides. Exhausted and bleeding supplies, Cornwallis marched north into Virginia in 1781—unknowingly stepping straight onto a coastal peninsula trap.</p>",
-          "content": "<p>After France entered in 1778, Britain launched its Southern Strategy to rally <strong>Loyalists</strong> in Georgia and the Carolinas. Initially redcoats captured Savannah and Charleston (1780), yet General <strong>Charles Cornwallis</strong> discovered Loyalists were badly outnumbered by fierce backcountry Patriot guerrillas who ambushed supply wagons relentlessly.</p><p>Along the western frontier, British-allied Indigenous nations fought hard to defend their homelands from encroaching American settlements. Brutal scorched-earth raids ravaged both sides. Exhausted and bleeding supplies, Cornwallis marched north into Virginia in 1781—unknowingly stepping straight onto a coastal peninsula trap.</p>"
+          "text": "<p>After France entered in 1778, Britain launched its Southern Strategy to rally loyalist support across Georgia and the Carolinas. Initially redcoats captured Savannah (1778) and Charleston (1780). Yet General <strong>Charles Cornwallis</strong> soon discovered <strong>Loyalists</strong> were badly outnumbered by fierce backcountry Patriot guerrillas who ambushed supply wagons across wooded swamps.</p><p>Along the western frontier, British-allied Indigenous nations fought fiercely to defend their ancient homelands from encroaching American settlements. Brutal scorched-earth raids ravaged both sides equally. Exhausted and bleeding vital supplies, Cornwallis marched north into Virginia during 1781—unknowingly stepping straight onto a vulnerable coastal peninsula trap at Yorktown.</p>",
+          "content": "<p>After France entered in 1778, Britain launched its Southern Strategy to rally loyalist support across Georgia and the Carolinas. Initially redcoats captured Savannah (1778) and Charleston (1780). Yet General <strong>Charles Cornwallis</strong> soon discovered <strong>Loyalists</strong> were badly outnumbered by fierce backcountry Patriot guerrillas who ambushed supply wagons across wooded swamps.</p><p>Along the western frontier, British-allied Indigenous nations fought fiercely to defend their ancient homelands from encroaching American settlements. Brutal scorched-earth raids ravaged both sides equally. Exhausted and bleeding vital supplies, Cornwallis marched north into Virginia during 1781—unknowingly stepping straight onto a vulnerable coastal peninsula trap at Yorktown.</p>"
         },
         {
           "act": 3,
@@ -16323,8 +16323,8 @@ export default {
             "News of Yorktown shattered Lord North’s government in London. Exhausted British taxpayers—facing global debts and war against France, Spain, and the Dutch—exclaimed “Oh God, it is all over!” Parliament voted to halt offensive operations in America and open peace negotiations in Paris.",
             "Experienced American diplomats—**Benjamin Franklin**, John Adams, and John Jay—played Britain cleverly against wary French allies. Negotiating in Paris to split America from France, Franklin won generous terms extending the United States west to the Mississippi River."
           ],
-          "text": "<p>News of Yorktown shattered Lord North’s government in London. Exhausted British taxpayers—facing global debts and war against France, Spain, and the Dutch—exclaimed “Oh God, it is all over!” Parliament voted to halt offensive operations in America and open peace negotiations in Paris.</p><p>Experienced American diplomats—<strong>Benjamin Franklin</strong>, John Adams, and John Jay—played Britain cleverly against wary French allies. Negotiating in Paris to split America from France, Franklin won generous terms extending the United States west to the Mississippi River.</p>",
-          "content": "<p>News of Yorktown shattered Lord North’s government in London. Exhausted British taxpayers—facing global debts and war against France, Spain, and the Dutch—exclaimed “Oh God, it is all over!” Parliament voted to halt offensive operations in America and open peace negotiations in Paris.</p><p>Experienced American diplomats—<strong>Benjamin Franklin</strong>, John Adams, and John Jay—played Britain cleverly against wary French allies. Negotiating in Paris to split America from France, Franklin won generous terms extending the United States west to the Mississippi River.</p>"
+          "text": "<p>News of Yorktown shattered Prime Minister Lord North’s government in London, forcing his resignation in March 1782. Exhausted British taxpayers—facing heavy global debts and war against France, Spain, and the Dutch—heard North exclaim “Oh God, it is all over!” Parliament voted promptly to halt offensive operations in America and open formal peace negotiations in Paris.</p><p>Experienced American diplomats—<strong>Benjamin Franklin</strong>, John Adams, and John Jay—played Britain cleverly against wary French allies. Negotiating directly in Paris to split America from France, Franklin secured generous terms, Newfoundland fishing rights, and United States borders extending west to the Mississippi River.</p>",
+          "content": "<p>News of Yorktown shattered Prime Minister Lord North’s government in London, forcing his resignation in March 1782. Exhausted British taxpayers—facing heavy global debts and war against France, Spain, and the Dutch—heard North exclaim “Oh God, it is all over!” Parliament voted promptly to halt offensive operations in America and open formal peace negotiations in Paris.</p><p>Experienced American diplomats—<strong>Benjamin Franklin</strong>, John Adams, and John Jay—played Britain cleverly against wary French allies. Negotiating directly in Paris to split America from France, Franklin secured generous terms, Newfoundland fishing rights, and United States borders extending west to the Mississippi River.</p>"
         },
         {
           "act": 5,
@@ -16401,7 +16401,7 @@ export default {
           "dates": "1775–81",
           "heading": "Why did British mistakes undermine a richer, stronger empire?",
           "model_sentence": "Britain entered the war richer and stronger, yet crippling British mistakes steadily threw away its lead. Every musket, boot, and biscuit had to cross three thousand miles of Atlantic ocean taking up to three months—while senior generals Howe, Clinton, and Burgoyne rarely agreed on a single unified plan.",
-          "prose_hash": "b6c5120a17"
+          "prose_hash": "bce13ea065"
         },
         {
           "step": 2,
@@ -16418,7 +16418,7 @@ export default {
           "dates": "1778–81",
           "heading": "Why did Britain’s Southern Strategy stall under Cornwallis?",
           "model_sentence": "After France entered in 1778, Britain pivoted south hoping to rally secret Loyalists in Georgia and the Carolinas. Initially redcoats captured Savannah and Charleston (1780), yet General Charles Cornwallis discovered Loyalists were badly outnumbered by fierce backcountry Patriot guerrillas who ambushed supply wagons relentlessly.",
-          "prose_hash": "b0c54e3b54"
+          "prose_hash": "b5506d9e87"
         },
         {
           "step": 3,
@@ -16452,7 +16452,7 @@ export default {
           "dates": "1782–83",
           "heading": "How did Franklin win generous terms in Paris?",
           "model_sentence": "News of Yorktown shattered Lord North’s government in London. Exhausted British taxpayers—facing global debts and war against France, Spain, and the Dutch—exclaimed “Oh God, it is all over!” Parliament voted to halt offensive operations in America and open peace negotiations in Paris.",
-          "prose_hash": "14f2603361"
+          "prose_hash": "deeb32f005"
         },
         {
           "step": 5,
@@ -16485,7 +16485,7 @@ export default {
             "because": "Cities won yet countryside stays Patriot.",
             "therefore": "Redcoats bleed men and cash steadily.",
             "outcome": "Redcoats bleed men and cash steadily.",
-            "prose_hash": "b6c5120a17",
+            "prose_hash": "bce13ea065",
             "question": "Why did British mistakes undermine a richer, stronger empire?"
           },
           {
@@ -16498,7 +16498,7 @@ export default {
             "because": "Backcountry raids wear British army down.",
             "therefore": "Cornwallis retreats into Yorktown peninsula.",
             "outcome": "Cornwallis retreats into Yorktown peninsula.",
-            "prose_hash": "b0c54e3b54",
+            "prose_hash": "b5506d9e87",
             "question": "Why did Britain’s Southern Strategy stall under Cornwallis?"
           },
           {
@@ -16524,7 +16524,7 @@ export default {
             "because": "Votes to halt American offensives.",
             "therefore": "Opens direct peace talks in Paris.",
             "outcome": "Opens direct peace talks in Paris.",
-            "prose_hash": "14f2603361",
+            "prose_hash": "deeb32f005",
             "question": "How did Franklin win generous terms in Paris?"
           },
           {
@@ -17417,8 +17417,8 @@ export default {
             "The War of Independence reshaped **American independence for slavery** in sharply opposite directions. In November 1775, Virginia’s governor issued **Lord Dunmore’s Proclamation**. It offered freedom to rebel-owned enslaved people who joined Britain, drawing tens of thousands off plantations.",
             "After 1783, northern states—pressured by Quaker activists and revolutionary words about equality—began gradual abolition, starting with Pennsylvania’s 1780 law and court rulings in Massachusetts. Yet further south, slavery survived completely intact. Planters rebuilt tobacco and rice estates rapidly, leaving roughly 700,000 people still enslaved inside a republic boasting of liberty."
           ],
-          "text": "<p>The War of Independence reshaped <strong>American independence for slavery</strong> in sharply opposite directions. In November 1775, Virginia’s governor issued <strong>Lord Dunmore’s Proclamation</strong>. It offered freedom to rebel-owned enslaved people who joined Britain, drawing tens of thousands off plantations.</p><p>After 1783, northern states—pressured by Quaker activists and revolutionary words about equality—began gradual abolition, starting with Pennsylvania’s 1780 law and court rulings in Massachusetts. Yet further south, slavery survived completely intact. Planters rebuilt tobacco and rice estates rapidly, leaving roughly 700,000 people still enslaved inside a republic boasting of liberty.</p>",
-          "content": "<p>The War of Independence reshaped <strong>American independence for slavery</strong> in sharply opposite directions. In November 1775, Virginia’s governor issued <strong>Lord Dunmore’s Proclamation</strong>. It offered freedom to rebel-owned enslaved people who joined Britain, drawing tens of thousands off plantations.</p><p>After 1783, northern states—pressured by Quaker activists and revolutionary words about equality—began gradual abolition, starting with Pennsylvania’s 1780 law and court rulings in Massachusetts. Yet further south, slavery survived completely intact. Planters rebuilt tobacco and rice estates rapidly, leaving roughly 700,000 people still enslaved inside a republic boasting of liberty.</p>"
+          "text": "<p>The War of Independence reshaped <strong>American independence for slavery</strong> in sharply opposite directions. In November 1775, Virginia’s governor issued <strong>Lord Dunmore’s Proclamation</strong>. It offered freedom to rebel-owned enslaved people who joined Britain, drawing tens of thousands away from southern plantations toward British lines.</p><p>After 1783, northern states—pressured by Quaker activists and revolutionary words about equality—began gradual emancipation, starting with Pennsylvania’s 1780 law and court rulings in Massachusetts. Yet further south, slavery survived completely intact. Planters rebuilt tobacco and rice estates rapidly, leaving roughly 700,000 people still enslaved inside a young republic boasting loudly of liberty.</p>",
+          "content": "<p>The War of Independence reshaped <strong>American independence for slavery</strong> in sharply opposite directions. In November 1775, Virginia’s governor issued <strong>Lord Dunmore’s Proclamation</strong>. It offered freedom to rebel-owned enslaved people who joined Britain, drawing tens of thousands away from southern plantations toward British lines.</p><p>After 1783, northern states—pressured by Quaker activists and revolutionary words about equality—began gradual emancipation, starting with Pennsylvania’s 1780 law and court rulings in Massachusetts. Yet further south, slavery survived completely intact. Planters rebuilt tobacco and rice estates rapidly, leaving roughly 700,000 people still enslaved inside a young republic boasting loudly of liberty.</p>"
         },
         {
           "act": 2,
@@ -17447,8 +17447,8 @@ export default {
             "For **Indigenous peoples**, the **consequences of the war** proved devastating. Four of six Haudenosaunee nations backed Britain under Mohawk diplomat **Thayendanegea (Joseph Brant)**. They feared an independent United States would destroy the Proclamation Line forever. Oneida and Tuscarora backed Patriots, splitting the centuries-old confederacy.",
             "In 1779, Washington’s Sullivan Expedition burned forty Iroquois towns and winter crops to starve resistance. Worse still came in 1783: Britain surrendered all land east of the Mississippi without consulting its allies. Floods of white settlers surged straight into Ohio and Kentucky, triggering bitter dispossession lasting generations."
           ],
-          "text": "<p>For <strong>Indigenous peoples</strong>, the <strong>consequences of the war</strong> proved devastating. Four of six Haudenosaunee nations backed Britain under Mohawk diplomat <strong>Thayendanegea (Joseph Brant)</strong>. They feared an independent United States would destroy the Proclamation Line forever. Oneida and Tuscarora backed Patriots, splitting the centuries-old confederacy.</p><p>In 1779, Washington’s Sullivan Expedition burned forty Iroquois towns and winter crops to starve resistance. Worse still came in 1783: Britain surrendered all land east of the Mississippi without consulting its allies. Floods of white settlers surged straight into Ohio and Kentucky, triggering bitter dispossession lasting generations.</p>",
-          "content": "<p>For <strong>Indigenous peoples</strong>, the <strong>consequences of the war</strong> proved devastating. Four of six Haudenosaunee nations backed Britain under Mohawk diplomat <strong>Thayendanegea (Joseph Brant)</strong>. They feared an independent United States would destroy the Proclamation Line forever. Oneida and Tuscarora backed Patriots, splitting the centuries-old confederacy.</p><p>In 1779, Washington’s Sullivan Expedition burned forty Iroquois towns and winter crops to starve resistance. Worse still came in 1783: Britain surrendered all land east of the Mississippi without consulting its allies. Floods of white settlers surged straight into Ohio and Kentucky, triggering bitter dispossession lasting generations.</p>"
+          "text": "<p>For <strong>Indigenous peoples</strong>, the <strong>consequences of the war</strong> proved devastating. Four of six Haudenosaunee nations backed Britain under Mohawk diplomat <strong>Thayendanegea (Joseph Brant)</strong>. They feared an independent United States would destroy the Proclamation Line forever. Oneida and Tuscarora backed Patriots, splitting the centuries-old confederacy.</p><p>In 1779, Washington’s Sullivan Expedition burned forty Iroquois towns and winter crops to starve resistance. Worse still came in 1783: Britain surrendered all land east of the Mississippi without consulting its allies. Forced into unequal deals like the 1784 Treaty of Fort Stanwix, Indigenous nations faced decades of rapid settler dispossession.</p>",
+          "content": "<p>For <strong>Indigenous peoples</strong>, the <strong>consequences of the war</strong> proved devastating. Four of six Haudenosaunee nations backed Britain under Mohawk diplomat <strong>Thayendanegea (Joseph Brant)</strong>. They feared an independent United States would destroy the Proclamation Line forever. Oneida and Tuscarora backed Patriots, splitting the centuries-old confederacy.</p><p>In 1779, Washington’s Sullivan Expedition burned forty Iroquois towns and winter crops to starve resistance. Worse still came in 1783: Britain surrendered all land east of the Mississippi without consulting its allies. Forced into unequal deals like the 1784 Treaty of Fort Stanwix, Indigenous nations faced decades of rapid settler dispossession.</p>"
         },
         {
           "act": 4,
@@ -17462,8 +17462,8 @@ export default {
             "Around one in five white colonists stayed **Loyalists** during the war—merchants, farmers, Anglican clergy, and ordinary labourers who stayed true to the Crown. Patriots seized Loyalist homes, stripped voting rights, banned them from courts, and occasionally tarred and feathered outspoken neighbours.",
             "Despite Britain’s 1783 Paris pledge encouraging fair treatment, angry states ignored refunds for lost farms. Fearing revenge across the United States, **60,000 to 80,000 Loyalists** sailed from New York, Charleston, and Savannah into exile. Most headed to Britain, the Caribbean, or north into Canada."
           ],
-          "text": "<p>Around one in five white colonists stayed <strong>Loyalists</strong> during the war—merchants, farmers, Anglican clergy, and ordinary labourers who stayed true to the Crown. Patriots seized Loyalist homes, stripped voting rights, banned them from courts, and occasionally tarred and feathered outspoken neighbours.</p><p>Despite Britain’s 1783 Paris pledge encouraging fair treatment, angry states ignored refunds for lost farms. Fearing revenge across the United States, <strong>60,000 to 80,000 Loyalists</strong> sailed from New York, Charleston, and Savannah into exile. Most headed to Britain, the Caribbean, or north into Canada.</p>",
-          "content": "<p>Around one in five white colonists stayed <strong>Loyalists</strong> during the war—merchants, farmers, Anglican clergy, and ordinary labourers who stayed true to the Crown. Patriots seized Loyalist homes, stripped voting rights, banned them from courts, and occasionally tarred and feathered outspoken neighbours.</p><p>Despite Britain’s 1783 Paris pledge encouraging fair treatment, angry states ignored refunds for lost farms. Fearing revenge across the United States, <strong>60,000 to 80,000 Loyalists</strong> sailed from New York, Charleston, and Savannah into exile. Most headed to Britain, the Caribbean, or north into Canada.</p>"
+          "text": "<p>Around one in five white colonists stayed <strong>Loyalists</strong> during the war—merchants, farmers, Anglican clergy, and ordinary labourers who remained true to the Crown. Patriots seized Loyalist homes, stripped voting rights, banned them from courts, and occasionally tarred and feathered outspoken neighbours during bitter local feuds.</p><p>Despite Britain’s 1783 Paris pledge encouraging fair treatment and compensation, angry state assemblies ignored refunds for lost farms and confiscated estates. Fearing revenge across the new United States, <strong>60,000 to 80,000 Loyalists</strong> sailed away from New York, Charleston, and Savannah into exile. Most headed to Britain, the British Caribbean, or north into Canada.</p>",
+          "content": "<p>Around one in five white colonists stayed <strong>Loyalists</strong> during the war—merchants, farmers, Anglican clergy, and ordinary labourers who remained true to the Crown. Patriots seized Loyalist homes, stripped voting rights, banned them from courts, and occasionally tarred and feathered outspoken neighbours during bitter local feuds.</p><p>Despite Britain’s 1783 Paris pledge encouraging fair treatment and compensation, angry state assemblies ignored refunds for lost farms and confiscated estates. Fearing revenge across the new United States, <strong>60,000 to 80,000 Loyalists</strong> sailed away from New York, Charleston, and Savannah into exile. Most headed to Britain, the British Caribbean, or north into Canada.</p>"
         },
         {
           "act": 5,
@@ -17533,7 +17533,7 @@ export default {
           "dates": "1775–83",
           "heading": "How did independence affect slavery differently in North and South?",
           "model_sentence": "The War of Independence reshaped American independence for slavery in sharply opposite directions. During fighting, Virginia’s royal governor issued Lord Dunmore’s Proclamation (November 1775), offering freedom to enslaved people owned by rebels who joined British lines—drawing tens of thousands to flee plantations seeking liberty.",
-          "prose_hash": "cf72922c94"
+          "prose_hash": "2f04cf0806"
         },
         {
           "step": 2,
@@ -17567,7 +17567,7 @@ export default {
           "dates": "1779–83",
           "heading": "Why was American independence devastating for Indigenous peoples?",
           "model_sentence": "For Indigenous peoples , the consequences of the war proved devastating. Most nations—including four of six nations inside the Haudenosaunee (Iroquois Confederacy)—sided with Britain under leaders like Mohawk diplomat Thayendanegea (Joseph Brant) , fearing an independent United States would strip away the Proclamation Line forever.",
-          "prose_hash": "22202cd8d5"
+          "prose_hash": "9a041238f0"
         },
         {
           "step": 4,
@@ -17584,7 +17584,7 @@ export default {
           "dates": "1775–83",
           "heading": "Why did 60,000 to 80,000 Loyalists flee the United States?",
           "model_sentence": "Around one in five white colonists stayed Loyalists during the war—merchants, farmers, Anglican clergy, and ordinary labourers who stayed true to the Crown. Patriots seized Loyalist homes, stripped voting rights, banned them from courts, and occasionally tarred and feathered outspoken neighbours.",
-          "prose_hash": "8f9b92d349"
+          "prose_hash": "ca865b846f"
         },
         {
           "step": 5,
@@ -17617,7 +17617,7 @@ export default {
             "because": "Tens of thousands flee plantations in wartime.",
             "therefore": "Slavery disrupted yet survives in South.",
             "outcome": "Slavery disrupted yet survives in South.",
-            "prose_hash": "cf72922c94",
+            "prose_hash": "2f04cf0806",
             "question": "How did independence affect slavery differently in North and South?"
           },
           {
@@ -17643,7 +17643,7 @@ export default {
             "because": "US settlers flood over Appalachians.",
             "therefore": "Rapid dispossession across Ohio & NY.",
             "outcome": "Rapid dispossession across Ohio & NY.",
-            "prose_hash": "22202cd8d5",
+            "prose_hash": "9a041238f0",
             "question": "Why was American independence devastating for Indigenous peoples?"
           },
           {
@@ -17656,7 +17656,7 @@ export default {
             "because": "Paris pledges go largely ignored.",
             "therefore": "Mass evacuation from NY & Charleston.",
             "outcome": "Mass evacuation from NY & Charleston.",
-            "prose_hash": "8f9b92d349",
+            "prose_hash": "ca865b846f",
             "question": "Why did 60,000 to 80,000 Loyalists flee the United States?"
           },
           {
