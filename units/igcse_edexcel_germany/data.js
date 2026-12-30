@@ -2128,7 +2128,7 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3,
+          "target_stage": 2,
           "studio_audio": "/audio/sources/igcse_edexcel_germany/lesson_2_sC.mp3",
           "studio_voice_label": "General Hans von Seeckt on the K…"
         },
@@ -2166,7 +2166,7 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5,
+          "target_stage": 4,
           "studio_audio": "/audio/sources/igcse_edexcel_germany/lesson_2_sE.mp3",
           "studio_voice_label": "A German Housewife on Shopping i…"
         }
@@ -3512,7 +3512,7 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4,
+          "target_stage": 1,
           "studio_audio": "/audio/sources/igcse_edexcel_germany/lesson_3_sD.mp3",
           "studio_voice_label": "A Bavarian Smallholder on Late-1…"
         },
@@ -6228,7 +6228,7 @@ export default {
           "image": "/images/aqa_germany/l07_src_b_papen_hitler_punch_cartoon_1933.jpg",
           "image_alt": "British Cartoon: \"The Temporary Triangle\" (Punch, Feb 1933) — archival source",
           "caption": "",
-          "target_stage": 5,
+          "target_stage": 4,
           "studio_audio": "/audio/sources/igcse_edexcel_germany/lesson_5_sD.mp3",
           "studio_voice_label": "British Cartoon"
         },
@@ -11622,7 +11622,7 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1,
+          "target_stage": 5,
           "studio_audio": "/audio/sources/igcse_edexcel_germany/lesson_9_sB.mp3",
           "studio_voice_label": "A Former Hitler Youth Member Rec…"
         },
@@ -11679,7 +11679,7 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3,
+          "target_stage": 4,
           "studio_audio": "/audio/sources/igcse_edexcel_germany/lesson_9_sE.mp3",
           "studio_voice_label": "Sample Nazi School Mathematics P…"
         }

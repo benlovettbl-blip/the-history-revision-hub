@@ -658,7 +658,34 @@ export default {
           "image": "/images/siraj_ud_daulah.jpg",
           "image_alt": "Eighteenth-century Mughal miniature painting showing Nawab Siraj ud-Daulah of Bengal seated on gold-brocade cushions on a palace terrace beneath a starry night sky",
           "caption": "Nawab Siraj ud-Daulah of Bengal (r. 1756–1757, Mughal court miniature): In June 1756, the young ruler marched 50,000 soldiers to capture Calcutta after East India Company officials mounted unauthorised cannons on Fort William.",
-          "sources": [],
+          "sources": [
+            {
+              "id": "fbe_l1_src_c",
+              "letter": "C",
+              "type": "written",
+              "text_type": "verbatim",
+              "title": "Source C (Bengali Eyewitness Chronicle): Ghulam Husain Khan Tabatabai on Company Rule in Bengal (Seir Mutaqherin, 1781)",
+              "text": "“And the first is, that these new Rulers are quite alien to this country, both in customs and manners; and quite strangers to the methods of raising tribute, as well as to the maxims of estimating the revenues, or of comprehending the ways of tax-gathering...”\n\n[Plain-English Gloss: Writing in Patna and Murshidabad in 1781, Bengali nobleman Ghulam Husain Khan explained that unlike earlier Mughal rulers who lived in India and spent taxes locally, East India Company officials arrived as temporary strangers who squeezed villages dry and shipped Bengal’s silver back to Britain.]",
+              "caption": "Translated extract from Ghulam Husain Khan Tabatabai’s Persian chronicle Seir Mutaqherin (\"Review of Modern Times\", completed 1781; English translation published in Calcutta, 1789, Vol. III).",
+              "citation": "Ghulam Husain Khan Tabatabai, Seir Mutaqherin; or, View of Modern Times (Calcutta, 1789), Vol. III.",
+              "provenance": "Written in 1781 by Bengali court historian Ghulam Husain Khan, an Indian eyewitness who lived through Plassey (1757), the 1765 Diwani, and the 1770 famine.",
+              "context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
+              "source_context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
+              "question_badge": "BENGALI EYEWITNESS VOICE",
+              "disciplinary_focus": "BENGALI EYEWITNESS VOICE",
+              "question": "From Ghulam Husain Khan’s description of Company officials as “quite alien” and “strangers to the methods of raising tribute”, what can we infer about why Company rule damaged Bengal more severely than earlier Mughal rule?",
+              "model_answer": "Because Company officials were temporary foreigners ignorant of local customs and harvest realities, they treated Bengal purely as an estate to be squeezed for tribute rather than a homeland to govern. Writing as a Bengali court insider in 1781, Khan also reveals how indigenous elites judged British rule as extractive rather than protective.",
+              "teacher_notes": {
+                "source_context": "Ghulam Husain Khan Tabatabai (1727–c. 1806) served Mughal and Bengali courts and witnessed the Company’s rise firsthand. His Seir Mutaqherin (1781) is the most important contemporary Indian critique of early Company rule, contrasting Mughal rulers who reinvested revenue inside Bengal with Company \"strangers\" who shipped profits to London. **Class Discussion:** Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?",
+                "hinge_question": "Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?"
+              },
+              "studio_audio": "/audio/sources/first_british_empire/lesson_1_sC.mp3",
+              "studio_voice_label": "Ghulam Husain Khan Tabatabai on…",
+              "target_stage": 3,
+              "evidential_move": "Presents Bengali Verdict on Takeover",
+              "story_bridge": "While Clive’s map celebrates military triumph at Plassey, Bengali court historian Ghulam Husain Khan shows how indigenous observers experienced the new foreign rulers who seized power after 1757."
+            }
+          ],
           "theme_heading": "The Storm at Calcutta & The Black Hole Myth (1756)",
           "heading": "The Storm at Calcutta & The Black Hole Myth (1756)",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Bold Company clerks mounted heavy cannons on Fort William in Calcutta in 1756 without asking Bengal’s ruler. Central Mughal rule had faded after 1707, leaving regional princes called <strong>Nawabs</strong> in charge. Furious at this armed defiance in his province, twenty-three-year-old Nawab Siraj ud-Daulah marched 50,000 soldiers on Calcutta.</p>\n<p class=\"prose-p\">After a three-day siege, guards locked captured British troops overnight inside a tiny, airless guardroom known as the Black Hole dungeon. Dozens died of suffocation in the summer heat. London Company writers exaggerated that tragedy to hide their own unauthorised cannons and stir calls for conquest.</p>",
@@ -693,32 +720,6 @@ export default {
               "target_stage": 4,
               "evidential_move": "Maps Betrayal Behind Battle Victory",
               "story_bridge": "Supporting the story of Plassey in Stage 4, this battle plan lets you spot Mir Jafar’s huge cavalry wing standing detached from Clive’s small force beneath the mango groves."
-            },
-            {
-              "id": "fbe_l1_src_c",
-              "letter": "C",
-              "type": "written",
-              "text_type": "verbatim",
-              "title": "Source C (Bengali Eyewitness Chronicle): Ghulam Husain Khan Tabatabai on Company Rule in Bengal (Seir Mutaqherin, 1781)",
-              "text": "“And the first is, that these new Rulers are quite alien to this country, both in customs and manners; and quite strangers to the methods of raising tribute, as well as to the maxims of estimating the revenues, or of comprehending the ways of tax-gathering...”\n\n[Plain-English Gloss: Writing in Patna and Murshidabad in 1781, Bengali nobleman Ghulam Husain Khan explained that unlike earlier Mughal rulers who lived in India and spent taxes locally, East India Company officials arrived as temporary strangers who squeezed villages dry and shipped Bengal’s silver back to Britain.]",
-              "caption": "Translated extract from Ghulam Husain Khan Tabatabai’s Persian chronicle Seir Mutaqherin (\"Review of Modern Times\", completed 1781; English translation published in Calcutta, 1789, Vol. III).",
-              "citation": "Ghulam Husain Khan Tabatabai, Seir Mutaqherin; or, View of Modern Times (Calcutta, 1789), Vol. III.",
-              "provenance": "Written in 1781 by Bengali court historian Ghulam Husain Khan, an Indian eyewitness who lived through Plassey (1757), the 1765 Diwani, and the 1770 famine.",
-              "context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
-              "source_context": "Most British sources praised Robert Clive’s conquest as a commercial triumph. Ghulam Husain Khan’s Persian chronicle preserves how educated Bengalis experienced Company rule from the receiving end: as a ruthless tax machine run by foreign officials who had no understanding of local farming life.",
-              "question_badge": "BENGALI EYEWITNESS VOICE",
-              "disciplinary_focus": "BENGALI EYEWITNESS VOICE",
-              "question": "From Ghulam Husain Khan’s description of Company officials as “quite alien” and “strangers to the methods of raising tribute”, what can we infer about why Company rule damaged Bengal more severely than earlier Mughal rule?",
-              "model_answer": "Because Company officials were temporary foreigners ignorant of local customs and harvest realities, they treated Bengal purely as an estate to be squeezed for tribute rather than a homeland to govern. Writing as a Bengali court insider in 1781, Khan also reveals how indigenous elites judged British rule as extractive rather than protective.",
-              "teacher_notes": {
-                "source_context": "Ghulam Husain Khan Tabatabai (1727–c. 1806) served Mughal and Bengali courts and witnessed the Company’s rise firsthand. His Seir Mutaqherin (1781) is the most important contemporary Indian critique of early Company rule, contrasting Mughal rulers who reinvested revenue inside Bengal with Company \"strangers\" who shipped profits to London. **Class Discussion:** Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?",
-                "hinge_question": "Why would our understanding of the 1765 Diwani be distorted if we only studied British Company records and ignored Indian chroniclers like Ghulam Husain Khan?"
-              },
-              "studio_audio": "/audio/sources/first_british_empire/lesson_1_sC.mp3",
-              "studio_voice_label": "Ghulam Husain Khan Tabatabai on…",
-              "target_stage": 4,
-              "evidential_move": "Presents Bengali Verdict on Takeover",
-              "story_bridge": "While Clive’s map celebrates military triumph at Plassey, Bengali court historian Ghulam Husain Khan shows how indigenous observers experienced the new foreign rulers who seized power after 1757."
             }
           ],
           "theme_heading": "Treachery at Plassey & Mir Jafar's Betrayal (June 1757)",
@@ -1079,7 +1080,7 @@ export default {
           },
           "studio_audio": "/audio/sources/first_british_empire/lesson_1_sC.mp3",
           "studio_voice_label": "Ghulam Husain Khan Tabatabai on…",
-          "target_stage": 4,
+          "target_stage": 3,
           "evidential_move": "Presents Bengali Verdict on Takeover",
           "story_bridge": "While Clive’s map celebrates military triumph at Plassey, Bengali court historian Ghulam Husain Khan shows how indigenous observers experienced the new foreign rulers who seized power after 1757."
         },
@@ -2875,31 +2876,6 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Pitch-black ship holds turned the eight-week <strong>Middle Passage</strong> into a floating nightmare. Hundreds of captives lay chained on wooden shelves below deck with barely sixteen inches of width, less room than inside a wooden coffin. Stifling heat and filth spread terrible seasickness, deadly dysentery, and fevers.</p>\n<p class=\"prose-p\">Crews kept nets and whips ready because desperate captives fought back in frequent shipboard revolts. Roughly one in six enslaved Africans died during the crossing. Sailors threw their bodies straight into the Atlantic Ocean.</p>",
           "sources": [
             {
-              "id": "fbe_l2_src_b",
-              "letter": "B",
-              "type": "visual",
-              "src": "/images/ks3_fbe/fbe_l2_s1_charleston_slave_auction_broadside_1769.jpg",
-              "image": "/images/ks3_fbe/fbe_l2_s1_charleston_slave_auction_broadside_1769.jpg",
-              "title": "Source B (The Slave Auction Market): Charleston Slave Auction Broadside: Cargo of 94 Prime Negroes (July 1769)",
-              "caption": "Original Charleston slave auction broadside dated 24 July 1769 and printed for merchants David & John Deas, advertising the sale of ninety-four captive African men, boys, women, and girls newly arrived from Sierra Leone aboard the brigantine Dembia.",
-              "citation": "Library of Congress, Rare Book and Special Collections Division (Broadside Collection, portfolio 172, no. 13).",
-              "provenance": "Printed in Charleston, South Carolina on 24 July 1769 to advertise a slave arrival auction.",
-              "context": "Upon surviving the Middle Passage, captive Africans were washed, oiled with lard to conceal illness, and sold at public auctions. This broadside highlighted that the captives were free from smallpox to entice wealthy plantation owners.",
-              "question": "How does the language and typographic design of this 1769 broadside reflect the treating human beings as commercial property in the colonial economy?",
-              "disciplinary_focus": "HUMAN PROPERTY",
-              "question_badge": "HUMAN PROPERTY",
-              "model_answer": "The broadside lists captive men, women, and children alongside livestock and trade goods, emphasising their physical fitness, smallpox immunity, and agricultural utility to attract colonial buyers.",
-              "source_context": "Upon surviving the Middle Passage, captive Africans were washed, oiled with lard to conceal illness, and sold at public auctions. This broadside highlighted that the captives were free from smallpox to entice wealthy plantation owners.",
-              "teacher_notes": {
-                "source_context": "Upon surviving the Middle Passage, captive Africans were washed, oiled with lard to conceal illness, and sold at public auctions. This broadside highlighted that the captives were free from smallpox to entice wealthy plantation owners. **Class Discussion:** What strategies did colonial slave merchants use to strip human beings of their names, cultures, and identities upon arrival?",
-                "hinge_question": "What strategies did colonial slave merchants use to strip human beings of their names, cultures, and identities upon arrival?"
-              },
-              "image_alt": "Original 24 July 1769 Charleston printed slave auction broadside reading TO BE SOLD On Thursday the third Day of August next A CARGO OF NINETY-FOUR PRIME HEALTHY NEGROES consisting of Thirty-nine Men, Fifteen Boys, Twenty-four Women, and Sixteen Girls just arrived in the Brigantine Dembia from Sierra-Leon by David & John Deas",
-              "target_stage": 3,
-              "evidential_move": "Shows Human Beings Priced Like Goods",
-              "story_bridge": "Waiting at the far end of the Middle Passage described in Stage 3, this 1769 Charleston broadside shows how survivors of the crossing were advertised for plantation sale as commercial property."
-            },
-            {
               "id": "fbe_l2_src_c",
               "letter": "C",
               "type": "written",
@@ -2939,7 +2915,33 @@ export default {
           "act": 4,
           "title": "Slavery and Runaway Notices Inside Britain (1750s–1772)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Enslaved Africans were not held only on distant overseas estates. Throughout the 1700s, returning planters, sea captains, and merchants brought captives into London, Bristol, Liverpool, and Portsmouth. Over eight hundred British newspaper adverts offered gold guineas to catch young people who escaped.</p>\n<p class=\"prose-p\">Those runaway notices name teenagers like Hannibal in London and Pembroke in Liverpool fleeing into busy streets for freedom. In June 1772, senior judge Lord Mansfield heard the James Somerset case. He ruled that masters in England could not force an escaped person onto a slave ship.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "fbe_l2_src_b",
+              "letter": "B",
+              "type": "visual",
+              "src": "/images/ks3_fbe/fbe_l2_s1_charleston_slave_auction_broadside_1769.jpg",
+              "image": "/images/ks3_fbe/fbe_l2_s1_charleston_slave_auction_broadside_1769.jpg",
+              "title": "Source B (The Slave Auction Market): Charleston Slave Auction Broadside: Cargo of 94 Prime Negroes (July 1769)",
+              "caption": "Original Charleston slave auction broadside dated 24 July 1769 and printed for merchants David & John Deas, advertising the sale of ninety-four captive African men, boys, women, and girls newly arrived from Sierra Leone aboard the brigantine Dembia.",
+              "citation": "Library of Congress, Rare Book and Special Collections Division (Broadside Collection, portfolio 172, no. 13).",
+              "provenance": "Printed in Charleston, South Carolina on 24 July 1769 to advertise a slave arrival auction.",
+              "context": "Upon surviving the Middle Passage, captive Africans were washed, oiled with lard to conceal illness, and sold at public auctions. This broadside highlighted that the captives were free from smallpox to entice wealthy plantation owners.",
+              "question": "How does the language and typographic design of this 1769 broadside reflect the treating human beings as commercial property in the colonial economy?",
+              "disciplinary_focus": "HUMAN PROPERTY",
+              "question_badge": "HUMAN PROPERTY",
+              "model_answer": "The broadside lists captive men, women, and children alongside livestock and trade goods, emphasising their physical fitness, smallpox immunity, and agricultural utility to attract colonial buyers.",
+              "source_context": "Upon surviving the Middle Passage, captive Africans were washed, oiled with lard to conceal illness, and sold at public auctions. This broadside highlighted that the captives were free from smallpox to entice wealthy plantation owners.",
+              "teacher_notes": {
+                "source_context": "Upon surviving the Middle Passage, captive Africans were washed, oiled with lard to conceal illness, and sold at public auctions. This broadside highlighted that the captives were free from smallpox to entice wealthy plantation owners. **Class Discussion:** What strategies did colonial slave merchants use to strip human beings of their names, cultures, and identities upon arrival?",
+                "hinge_question": "What strategies did colonial slave merchants use to strip human beings of their names, cultures, and identities upon arrival?"
+              },
+              "image_alt": "Original 24 July 1769 Charleston printed slave auction broadside reading TO BE SOLD On Thursday the third Day of August next A CARGO OF NINETY-FOUR PRIME HEALTHY NEGROES consisting of Thirty-nine Men, Fifteen Boys, Twenty-four Women, and Sixteen Girls just arrived in the Brigantine Dembia from Sierra-Leon by David & John Deas",
+              "target_stage": 4,
+              "evidential_move": "Shows Human Beings Priced Like Goods",
+              "story_bridge": "Waiting at the far end of the Middle Passage described in Stage 3, this 1769 Charleston broadside shows how survivors of the crossing were advertised for plantation sale as commercial property."
+            }
+          ],
           "theme_heading": "Slavery and Runaway Notices Inside Britain (1750s–1772)",
           "heading": "Slavery and Runaway Notices Inside Britain (1750s–1772)",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Enslaved Africans were not held only on distant overseas estates. Throughout the 1700s, returning planters, sea captains, and merchants brought captives into London, Bristol, Liverpool, and Portsmouth. Over eight hundred British newspaper adverts offered gold guineas to catch young people who escaped.</p>\n<p class=\"prose-p\">Those runaway notices name teenagers like Hannibal in London and Pembroke in Liverpool fleeing into busy streets for freedom. In June 1772, senior judge Lord Mansfield heard the James Somerset case. He ruled that masters in England could not force an escaped person onto a slave ship.</p>",
@@ -3090,7 +3092,7 @@ export default {
             "hinge_question": "What strategies did colonial slave merchants use to strip human beings of their names, cultures, and identities upon arrival?"
           },
           "image_alt": "Original 24 July 1769 Charleston printed slave auction broadside reading TO BE SOLD On Thursday the third Day of August next A CARGO OF NINETY-FOUR PRIME HEALTHY NEGROES consisting of Thirty-nine Men, Fifteen Boys, Twenty-four Women, and Sixteen Girls just arrived in the Brigantine Dembia from Sierra-Leon by David & John Deas",
-          "target_stage": 3,
+          "target_stage": 4,
           "evidential_move": "Shows Human Beings Priced Like Goods",
           "story_bridge": "Waiting at the far end of the Middle Passage described in Stage 3, this 1769 Charleston broadside shows how survivors of the crossing were advertised for plantation sale as commercial property."
         },
@@ -4676,7 +4678,25 @@ export default {
               "target_stage": 2,
               "evidential_move": "Tests Planter Art Against Reality",
               "story_bridge": "William Clark’s 1823 aquatint depicts the rigid sugar gang system outlined in Stage 2, yet offers a calm planter-friendly view of forced field labour that demands closer scrutiny."
-            },
+            }
+          ],
+          "theme_heading": "The Sugar Industrial Complex & The Gang System (1670–1720)",
+          "heading": "The Sugar Industrial Complex & The Gang System (1670–1720)",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Brutal sugar production turned Jamaica’s coastal plains into a deadly work camp. Armed overseers drove enslaved field gangs with cowhide whips to cut tall cane from dawn to dusk. During harvest, exhausted workers laboured eighteen hours a day so cut stalks would not rot.</p>\n<p class=\"prose-p\">Inside scorching mills and boiling houses, tired hands fed cane into heavy iron crushing rollers that easily maimed workers. Starvation and extreme overwork killed thousands. Rich absentee planters in British mansions simply bought fresh captives each year instead of easing the toil.</p>",
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Brutal sugar production turned Jamaica’s coastal plains into a deadly work camp. Armed overseers drove enslaved field gangs with cowhide whips to cut tall cane from dawn to dusk. During harvest, exhausted workers laboured eighteen hours a day so cut stalks would not rot.</p>\n<p class=\"prose-p\">Inside scorching mills and boiling houses, tired hands fed cane into heavy iron crushing rollers that easily maimed workers. Starvation and extreme overwork killed thousands. Rich absentee planters in British mansions simply bought fresh captives each year instead of easing the toil.</p>",
+          "image": "/images/ks3_fbe/fbe_l3_b1_antigua_sugar_mill_yard_clark_1823.jpg",
+          "image_alt": "1823 hand-coloured aquatint by William Clark titled The Mill Yard showing enslaved men and women hauling bundles of cut sugarcane by ox-cart and feeding stalks into the stone windmill crushing rollers under an overseer",
+          "caption": "The Mill Yard (William Clark, Ten Views in the Island of Antigua, 1823, British Library): Enslaved plantation gangs haul harvested sugarcane to the stone mill where workers fed stalks by hand into heavy crushing rollers.",
+          "pair_bridge": "Planter-friendly painting vs Mary Prince’s testimony"
+        },
+        {
+          "act": 3,
+          "title": "Daily Sabotage, Boiling Houses & Cultural Survival (1680–1720)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Even with no weapons, quiet daily <strong>sabotage</strong> defied planter control on every estate. Field hands cut sugar profits by breaking tool handles, working slowly, and feigning sudden sickness. Inside boiling houses, workers cracked copper pans or ruined hot syrup batches on purpose.</p>\n<p class=\"prose-p\">After dark inside wooden cabins, families preserved West African songs, traditions, and herbal healing. Around evening fires, elders told stories of Anansi the spider, celebrating a clever trickster who outwits cruel and mighty foes.</p>",
+          "image": "/images/sugar_boiling_house.jpg",
+          "image_alt": "1823 hand-coloured aquatint by William Clark showing enslaved workers tending billowing steam-filled copper sugar vats with long skimmers inside a Caribbean plantation boiling house",
+          "caption": "Interior of a Caribbean Sugar Plantation Boiling House (William Clark, 1823): Enslaved labourers worked through searing heat and choking steam beside boiling copper cauldrons—a choke-point where covert sabotage of tools or vats could halt an estate’s harvest.",
+          "sources": [
             {
               "id": "fbe_l3_src_b",
               "letter": "B",
@@ -4699,28 +4719,11 @@ export default {
               },
               "studio_audio": "/audio/sources/first_british_empire/lesson_3_sB.mp3",
               "studio_voice_label": "Mary Prince Rebukes Claims That…",
-              "target_stage": 2,
+              "target_stage": 3,
               "evidential_move": "Refutes Claims of Happy Enslavement",
               "story_bridge": "Read right beside Clark’s sunlit Antiguan cane field, formerly enslaved eyewitness Mary Prince tears apart pro-slavery claims that plantation workers felt content under the gang system."
             }
           ],
-          "theme_heading": "The Sugar Industrial Complex & The Gang System (1670–1720)",
-          "heading": "The Sugar Industrial Complex & The Gang System (1670–1720)",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Brutal sugar production turned Jamaica’s coastal plains into a deadly work camp. Armed overseers drove enslaved field gangs with cowhide whips to cut tall cane from dawn to dusk. During harvest, exhausted workers laboured eighteen hours a day so cut stalks would not rot.</p>\n<p class=\"prose-p\">Inside scorching mills and boiling houses, tired hands fed cane into heavy iron crushing rollers that easily maimed workers. Starvation and extreme overwork killed thousands. Rich absentee planters in British mansions simply bought fresh captives each year instead of easing the toil.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Brutal sugar production turned Jamaica’s coastal plains into a deadly work camp. Armed overseers drove enslaved field gangs with cowhide whips to cut tall cane from dawn to dusk. During harvest, exhausted workers laboured eighteen hours a day so cut stalks would not rot.</p>\n<p class=\"prose-p\">Inside scorching mills and boiling houses, tired hands fed cane into heavy iron crushing rollers that easily maimed workers. Starvation and extreme overwork killed thousands. Rich absentee planters in British mansions simply bought fresh captives each year instead of easing the toil.</p>",
-          "image": "/images/ks3_fbe/fbe_l3_b1_antigua_sugar_mill_yard_clark_1823.jpg",
-          "image_alt": "1823 hand-coloured aquatint by William Clark titled The Mill Yard showing enslaved men and women hauling bundles of cut sugarcane by ox-cart and feeding stalks into the stone windmill crushing rollers under an overseer",
-          "caption": "The Mill Yard (William Clark, Ten Views in the Island of Antigua, 1823, British Library): Enslaved plantation gangs haul harvested sugarcane to the stone mill where workers fed stalks by hand into heavy crushing rollers.",
-          "pair_bridge": "Planter-friendly painting vs Mary Prince’s testimony"
-        },
-        {
-          "act": 3,
-          "title": "Daily Sabotage, Boiling Houses & Cultural Survival (1680–1720)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Even with no weapons, quiet daily <strong>sabotage</strong> defied planter control on every estate. Field hands cut sugar profits by breaking tool handles, working slowly, and feigning sudden sickness. Inside boiling houses, workers cracked copper pans or ruined hot syrup batches on purpose.</p>\n<p class=\"prose-p\">After dark inside wooden cabins, families preserved West African songs, traditions, and herbal healing. Around evening fires, elders told stories of Anansi the spider, celebrating a clever trickster who outwits cruel and mighty foes.</p>",
-          "image": "/images/sugar_boiling_house.jpg",
-          "image_alt": "1823 hand-coloured aquatint by William Clark showing enslaved workers tending billowing steam-filled copper sugar vats with long skimmers inside a Caribbean plantation boiling house",
-          "caption": "Interior of a Caribbean Sugar Plantation Boiling House (William Clark, 1823): Enslaved labourers worked through searing heat and choking steam beside boiling copper cauldrons—a choke-point where covert sabotage of tools or vats could halt an estate’s harvest.",
-          "sources": [],
           "theme_heading": "Daily Sabotage, Boiling Houses & Cultural Survival (1680–1720)",
           "heading": "Daily Sabotage, Boiling Houses & Cultural Survival (1680–1720)",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Even with no weapons, quiet daily <strong>sabotage</strong> defied planter control on every estate. Field hands cut sugar profits by breaking tool handles, working slowly, and feigning sudden sickness. Inside boiling houses, workers cracked copper pans or ruined hot syrup batches on purpose.</p>\n<p class=\"prose-p\">After dark inside wooden cabins, families preserved West African songs, traditions, and herbal healing. Around evening fires, elders told stories of Anansi the spider, celebrating a clever trickster who outwits cruel and mighty foes.</p>",
@@ -4971,7 +4974,7 @@ export default {
           },
           "studio_audio": "/audio/sources/first_british_empire/lesson_3_sB.mp3",
           "studio_voice_label": "Mary Prince Rebukes Claims That…",
-          "target_stage": 2,
+          "target_stage": 3,
           "evidential_move": "Refutes Claims of Happy Enslavement",
           "story_bridge": "Read right beside Clark’s sunlit Antiguan cane field, formerly enslaved eyewitness Mary Prince tears apart pro-slavery claims that plantation workers felt content under the gang system."
         },
@@ -6866,7 +6869,32 @@ export default {
           "act": 4,
           "title": "The 1773 Tea Act & The Monopoly Threat (May 1773)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Around 18m pounds of surplus East India Company tea sat unsold inside London warehouses by May 1773. Many MPs owned Company shares, so Parliament passed the <strong>Tea Act</strong> to rescue the firm. The law gave the Company a monopoly to sell tea straight to America, cheaper than smuggled Dutch leaf.</p>\n<p class=\"prose-p\">London assumed settlers would accept a tiny tax if tea prices fell. Instead, colonists saw a trap: bypassing local merchants and enforcing taxes without consent let Parliament rule trade at will. Port crowds blocked tea ships from unloading.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "fbe_l4_src_e",
+              "letter": "E",
+              "type": "visual",
+              "src": "/images/first_british_empire/able_doctor_cartoon_1774.jpg",
+              "image": "/images/first_british_empire/able_doctor_cartoon_1774.jpg",
+              "title": "Source E (Satirical Resistance): 'The Able Doctor, or America Swallowing the Bitter Draught' (London Magazine, May 1774)",
+              "caption": "British satirical cartoon showing Prime Minister Lord North pouring tea down the throat of a restrained female figure symbolising America, while Lord Mansfield holds her arms and Britannia weeps in the background.",
+              "citation": "Metropolitan Museum of Art, New York (Accession: DP876952) / British Museum (BM 1855,0609.1926).",
+              "provenance": "Published in London in The London Magazine (May 1774); copied and reprinted by Paul Revere in Boston.",
+              "context": "Following the Boston Tea Party, Parliament passed the Coercive (Intolerable) Acts to punish Massachusetts. This cartoon by British sympathizers exposed Lord North's aggressive military measures as an assault on American liberty.",
+              "question": "How does this satirical cartoon represent British colonial policy toward America as an act of physical violation?",
+              "disciplinary_focus": "SATIRICAL RESISTANCE",
+              "question_badge": "SATIRICAL RESISTANCE",
+              "model_answer": "It portrays America as a helpless Native American woman being held down by Lord Mansfield and Lord Sandwich while Prime Minister Lord North forces boiling tea down her throat, symbolising the Coercive Acts.",
+              "source_context": "Following the Boston Tea Party, Parliament passed the Coercive (Intolerable) Acts to punish Massachusetts. This cartoon by British sympathizers exposed Lord North's aggressive military measures as an assault on American liberty.",
+              "teacher_notes": {
+                "source_context": "Following the Boston Tea Party, Parliament passed the Coercive (Intolerable) Acts to punish Massachusetts. This cartoon by British sympathizers exposed Lord North's aggressive military measures as an assault on American liberty. **Class Discussion:** Why did many British politicians and cartoonists in London actively support the American colonists against their own government?",
+                "hinge_question": "Why did many British politicians and cartoonists in London actively support the American colonists against their own government?"
+              },
+              "target_stage": 4,
+              "evidential_move": "Satirises Coercive Acts Backlash",
+              "story_bridge": "Responding to Parliament’s 1774 Coercive Acts after the Boston Tea Party in Stage 5, this London cartoon attacks Lord North’s crackdown on Massachusetts as violent political bullying."
+            }
+          ],
           "theme_heading": "The 1773 Tea Act & The Monopoly Threat (May 1773)",
           "heading": "The 1773 Tea Act & The Monopoly Threat (May 1773)",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Around 18m pounds of surplus East India Company tea sat unsold inside London warehouses by May 1773. Many MPs owned Company shares, so Parliament passed the <strong>Tea Act</strong> to rescue the firm. The law gave the Company a monopoly to sell tea straight to America, cheaper than smuggled Dutch leaf.</p>\n<p class=\"prose-p\">London assumed settlers would accept a tiny tax if tea prices fell. Instead, colonists saw a trap: bypassing local merchants and enforcing taxes without consent let Parliament rule trade at will. Port crowds blocked tea ships from unloading.</p>",
@@ -6938,30 +6966,6 @@ export default {
               "target_stage": 5,
               "evidential_move": "Challenges Patriot Liberty With Hypocrisy",
               "story_bridge": "Written in Boston two months after Stage 5’s Tea Party, formerly enslaved poet Phillis Wheatley exposes the double standard of colonial slaveholders demanding freedom from Britain."
-            },
-            {
-              "id": "fbe_l4_src_e",
-              "letter": "E",
-              "type": "visual",
-              "src": "/images/first_british_empire/able_doctor_cartoon_1774.jpg",
-              "image": "/images/first_british_empire/able_doctor_cartoon_1774.jpg",
-              "title": "Source E (Satirical Resistance): 'The Able Doctor, or America Swallowing the Bitter Draught' (London Magazine, May 1774)",
-              "caption": "British satirical cartoon showing Prime Minister Lord North pouring tea down the throat of a restrained female figure symbolising America, while Lord Mansfield holds her arms and Britannia weeps in the background.",
-              "citation": "Metropolitan Museum of Art, New York (Accession: DP876952) / British Museum (BM 1855,0609.1926).",
-              "provenance": "Published in London in The London Magazine (May 1774); copied and reprinted by Paul Revere in Boston.",
-              "context": "Following the Boston Tea Party, Parliament passed the Coercive (Intolerable) Acts to punish Massachusetts. This cartoon by British sympathizers exposed Lord North's aggressive military measures as an assault on American liberty.",
-              "question": "How does this satirical cartoon represent British colonial policy toward America as an act of physical violation?",
-              "disciplinary_focus": "SATIRICAL RESISTANCE",
-              "question_badge": "SATIRICAL RESISTANCE",
-              "model_answer": "It portrays America as a helpless Native American woman being held down by Lord Mansfield and Lord Sandwich while Prime Minister Lord North forces boiling tea down her throat, symbolising the Coercive Acts.",
-              "source_context": "Following the Boston Tea Party, Parliament passed the Coercive (Intolerable) Acts to punish Massachusetts. This cartoon by British sympathizers exposed Lord North's aggressive military measures as an assault on American liberty.",
-              "teacher_notes": {
-                "source_context": "Following the Boston Tea Party, Parliament passed the Coercive (Intolerable) Acts to punish Massachusetts. This cartoon by British sympathizers exposed Lord North's aggressive military measures as an assault on American liberty. **Class Discussion:** Why did many British politicians and cartoonists in London actively support the American colonists against their own government?",
-                "hinge_question": "Why did many British politicians and cartoonists in London actively support the American colonists against their own government?"
-              },
-              "target_stage": 5,
-              "evidential_move": "Satirises Coercive Acts Backlash",
-              "story_bridge": "Responding to Parliament’s 1774 Coercive Acts after the Boston Tea Party in Stage 5, this London cartoon attacks Lord North’s crackdown on Massachusetts as violent political bullying."
             }
           ],
           "theme_heading": "342 Chests in the Harbour: The Boston Tea Party (December 1773)",
@@ -7095,7 +7099,7 @@ export default {
             "source_context": "Following the Boston Tea Party, Parliament passed the Coercive (Intolerable) Acts to punish Massachusetts. This cartoon by British sympathizers exposed Lord North's aggressive military measures as an assault on American liberty. **Class Discussion:** Why did many British politicians and cartoonists in London actively support the American colonists against their own government?",
             "hinge_question": "Why did many British politicians and cartoonists in London actively support the American colonists against their own government?"
           },
-          "target_stage": 5,
+          "target_stage": 4,
           "evidential_move": "Satirises Coercive Acts Backlash",
           "story_bridge": "Responding to Parliament’s 1774 Coercive Acts after the Boston Tea Party in Stage 5, this London cartoon attacks Lord North’s crackdown on Massachusetts as violent political bullying."
         }
@@ -8641,32 +8645,6 @@ export default {
               "target_stage": 1,
               "evidential_move": "Recruits Enslaved Workers for Crown",
               "story_bridge": "Matched straight to Stage 1, Lord Dunmore’s November 1775 broadside promised liberty to enslaved people fleeing rebel masters, pushing angry Virginia planters towards full independence."
-            },
-            {
-              "id": "fbe_l5_src_b",
-              "letter": "B",
-              "type": "written",
-              "title": "Source B (Indigenous Diplomacy): Speech of Thayendanegea (Joseph Brant) to Lord George Germain (14 March 1776)",
-              "caption": "Verbatim speech delivered in London by Mohawk leader Thayendanegea (Joseph Brant) to British Colonial Secretary Lord George Germain, invoking the Haudenosaunee Covenant Chain alliance.",
-              "citation": "Documents Relative to the Colonial History of the State of New-York, Vol. 8 (Albany, 1857), pp. 670–671.",
-              "provenance": "Spoken in London on 14 March 1776 by Mohawk leader Thayendanegea (Joseph Brant) before British Colonial Secretary Lord George Germain.",
-              "context": "Educated in English and fluent in Covenant Chain diplomacy, Mohawk leader Thayendanegea (Joseph Brant) travelled to London in 1776 to negotiate directly with British ministers as an equal ally seeking Crown protection for Haudenosaunee homelands against Patriot settlers.",
-              "question": "How does Thayendanegea’s decision to address the British minister as \"Brother\" rather than \"Master\" show that the Haudenosaunee negotiated as equal allies?",
-              "disciplinary_focus": "INDIGENOUS DIPLOMACY",
-              "question_badge": "INDIGENOUS DIPLOMACY",
-              "model_answer": "Addressing Germain as \"Brother\" drew on the Covenant Chain tradition of mutual respect between sovereign nations, reminding Britain that Six Nations warriors had defended Canada alone and expected their homelands to be protected in return.",
-              "source_context": "Educated in English and fluent in Covenant Chain diplomacy, Mohawk leader Thayendanegea (Joseph Brant) travelled to London in 1776 to negotiate directly with British ministers as an equal ally seeking Crown protection for Haudenosaunee homelands against Patriot settlers.",
-              "teacher_notes": {
-                "source_context": "Mohawk leader Thayendanegea (Joseph Brant) travelled to London in March 1776 to negotiate directly with Colonial Secretary Lord George Germain as an equal Covenant Chain ally protecting Haudenosaunee territory. **Class Discussion:** Why did the Six Nations side primarily with Britain rather than the American Patriots—and how did the 1783 Treaty of Paris later betray their trust?",
-                "hinge_question": "Why did the Six Nations side primarily with Britain rather than the American Patriots—and how did the 1783 Treaty of Paris later betray their trust?"
-              },
-              "text": "Brother Gorah, We have cross’d the great Lake and come to this kingdom with our Superintendent Col. Johnson from our Confederacy the Six Nations and their allies, that we might see our Father the Great King, and joyn in informing him, his Councilors and wise men, of the good intentions of the Indians our brethren, and of their attachment to His Majesty and his Government... The Six Nations who always loved the King, sent a number of their Chiefs and Warriors with their Superintendent to Canada last summer... and when it was invaded by the New England people, they alone defeated them.",
-              "text_type": "verbatim",
-              "studio_audio": "/audio/sources/first_british_empire/lesson_5_sB.mp3",
-              "studio_voice_label": "Speech of Thayendanegea (Joseph…",
-              "target_stage": 1,
-              "evidential_move": "Negotiates Haudenosaunee Alliance as Equals",
-              "story_bridge": "Showing that enslaved people were not Britain’s only wartime allies in Stage 1, Mohawk leader Thayendanegea travelled to London in March 1776 to press the Crown for Haudenosaunee land protection."
             }
           ],
           "theme_heading": "The Shot Heard ’Round the World: Lexington & Concord (April 1775)",
@@ -8744,7 +8722,34 @@ export default {
           "act": 3,
           "title": "Thomas Paine’s Common Sense & The Global Alliance (1776–1778)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Thomas Paine’s plain-English pamphlet <em>Common Sense</em> urged settlers in 1776 to reject kings completely. Even so, poorly supplied rebel troops struggled until October 1777, when American forces trapped a British army at <strong>Saratoga</strong> in New York. That shock victory proved the rebels could win.</p>\n<p class=\"prose-p\">Eager for revenge after losing Canada, France’s King Louis XVI entered the war in 1778 as an ally with warships and troops. Valuing sugar profits above mainland lands, Britain pulled vital warships south to guard its Caribbean islands.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "fbe_l5_src_b",
+              "letter": "B",
+              "type": "written",
+              "title": "Source B (Indigenous Diplomacy): Speech of Thayendanegea (Joseph Brant) to Lord George Germain (14 March 1776)",
+              "caption": "Verbatim speech delivered in London by Mohawk leader Thayendanegea (Joseph Brant) to British Colonial Secretary Lord George Germain, invoking the Haudenosaunee Covenant Chain alliance.",
+              "citation": "Documents Relative to the Colonial History of the State of New-York, Vol. 8 (Albany, 1857), pp. 670–671.",
+              "provenance": "Spoken in London on 14 March 1776 by Mohawk leader Thayendanegea (Joseph Brant) before British Colonial Secretary Lord George Germain.",
+              "context": "Educated in English and fluent in Covenant Chain diplomacy, Mohawk leader Thayendanegea (Joseph Brant) travelled to London in 1776 to negotiate directly with British ministers as an equal ally seeking Crown protection for Haudenosaunee homelands against Patriot settlers.",
+              "question": "How does Thayendanegea’s decision to address the British minister as \"Brother\" rather than \"Master\" show that the Haudenosaunee negotiated as equal allies?",
+              "disciplinary_focus": "INDIGENOUS DIPLOMACY",
+              "question_badge": "INDIGENOUS DIPLOMACY",
+              "model_answer": "Addressing Germain as \"Brother\" drew on the Covenant Chain tradition of mutual respect between sovereign nations, reminding Britain that Six Nations warriors had defended Canada alone and expected their homelands to be protected in return.",
+              "source_context": "Educated in English and fluent in Covenant Chain diplomacy, Mohawk leader Thayendanegea (Joseph Brant) travelled to London in 1776 to negotiate directly with British ministers as an equal ally seeking Crown protection for Haudenosaunee homelands against Patriot settlers.",
+              "teacher_notes": {
+                "source_context": "Mohawk leader Thayendanegea (Joseph Brant) travelled to London in March 1776 to negotiate directly with Colonial Secretary Lord George Germain as an equal Covenant Chain ally protecting Haudenosaunee territory. **Class Discussion:** Why did the Six Nations side primarily with Britain rather than the American Patriots—and how did the 1783 Treaty of Paris later betray their trust?",
+                "hinge_question": "Why did the Six Nations side primarily with Britain rather than the American Patriots—and how did the 1783 Treaty of Paris later betray their trust?"
+              },
+              "text": "Brother Gorah, We have cross’d the great Lake and come to this kingdom with our Superintendent Col. Johnson from our Confederacy the Six Nations and their allies, that we might see our Father the Great King, and joyn in informing him, his Councilors and wise men, of the good intentions of the Indians our brethren, and of their attachment to His Majesty and his Government... The Six Nations who always loved the King, sent a number of their Chiefs and Warriors with their Superintendent to Canada last summer... and when it was invaded by the New England people, they alone defeated them.",
+              "text_type": "verbatim",
+              "studio_audio": "/audio/sources/first_british_empire/lesson_5_sB.mp3",
+              "studio_voice_label": "Speech of Thayendanegea (Joseph…",
+              "target_stage": 3,
+              "evidential_move": "Negotiates Haudenosaunee Alliance as Equals",
+              "story_bridge": "Showing that enslaved people were not Britain’s only wartime allies in Stage 1, Mohawk leader Thayendanegea travelled to London in March 1776 to press the Crown for Haudenosaunee land protection."
+            }
+          ],
           "theme_heading": "Thomas Paine’s Common Sense & The Global Alliance (1776–1778)",
           "heading": "Thomas Paine’s Common Sense & The Global Alliance (1776–1778)",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Thomas Paine’s plain-English pamphlet <em>Common Sense</em> urged settlers in 1776 to reject kings completely. Even so, poorly supplied rebel troops struggled until October 1777, when American forces trapped a British army at <strong>Saratoga</strong> in New York. That shock victory proved the rebels could win.</p>\n<p class=\"prose-p\">Eager for revenge after losing Canada, France’s King Louis XVI entered the war in 1778 as an ally with warships and troops. Valuing sugar profits above mainland lands, Britain pulled vital warships south to guard its Caribbean islands.</p>",
@@ -8922,7 +8927,7 @@ export default {
           "text_type": "verbatim",
           "studio_audio": "/audio/sources/first_british_empire/lesson_5_sB.mp3",
           "studio_voice_label": "Speech of Thayendanegea (Joseph…",
-          "target_stage": 1,
+          "target_stage": 3,
           "evidential_move": "Negotiates Haudenosaunee Alliance as Equals",
           "story_bridge": "Showing that enslaved people were not Britain’s only wartime allies in Stage 1, Mohawk leader Thayendanegea travelled to London in March 1776 to press the Crown for Haudenosaunee land protection."
         },

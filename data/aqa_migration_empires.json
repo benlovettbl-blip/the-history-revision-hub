@@ -729,8 +729,8 @@
           "image": "/images/aqa_migration_empires/l01_s1_lindisfarne_raider_stone.jpg",
           "excerpt": "9th-century carved sandstone grave marker from Lindisfarne Priory showing seven armed warriors advancing in tight rank with raised swords and axes.",
           "citation": "Lindisfarne Priory Collection, English Heritage (Public Domain).",
-          "question": "What does Source A reveal about how the 793 raid on Lindisfarne was remembered by the English Church?",
-          "model": "The stone’s front face depicts coordinated raiders brandishing swords and axes, while its unpictured reverse bears Christian Last Judgement symbols showing monks viewed the attack as a terrifying judgement on England. Surviving on Holy Island itself, it also confirms monastic memory endured after the raid.",
+          "question": "Why do the raised weapons on the Lindisfarne stone and its grave-marker setting point to how monks remembered the 793 raid?",
+          "model": "The stone’s front face shows seven armed warriors marching tightly with raised swords and axes, while its reverse carries Christian Last Judgement symbols framing the attack as God’s warning to England. Surviving at Lindisfarne Priory itself, it shows monastic memory of the raid endured well into the ninth century.",
           "text": "9th-century carved sandstone grave marker from Lindisfarne Priory showing seven armed warriors advancing in tight rank with raised swords and axes.",
           "extract": "9th-century carved sandstone grave marker from Lindisfarne Priory showing seven armed warriors advancing in tight rank with raised swords and axes.",
           "caption": "9th-century carved sandstone grave marker from Lindisfarne Priory showing seven armed warriors advancing in tight rank with raised swords and axes.",
@@ -742,7 +742,10 @@
           "id": "aqa_me_l1_source_a",
           "target_stage": 1,
           "evidential_move": "Preserves Monastic Memory of Lindisfarne Raid",
-          "story_bridge": "Inspect this carved Lindisfarne sandstone grave marker to see how coastal monks remembered the shock of the 793 Viking raid."
+          "story_bridge": "Inspect this carved Lindisfarne sandstone grave marker to see how coastal monks remembered the shock of the 793 Viking raid.",
+          "question_badge": "Archaeological Evidence",
+          "model_answer": "The stone’s front face shows seven armed warriors marching tightly with raised swords and axes, while its reverse carries Christian Last Judgement symbols framing the attack as God’s warning to England. Surviving at Lindisfarne Priory itself, it shows monastic memory of the raid endured well into the ninth century.",
+          "source_context": "Carved stone monument surviving from Lindisfarne Priory showing armed Norse raiders marching in formation (with Christian Last Judgement symbols carved on the reverse face)."
         },
         {
           "label": "Source B",
@@ -763,7 +766,10 @@
           "id": "aqa_me_l1_source_b",
           "target_stage": 2,
           "evidential_move": "Explains Norse Push Factors From Rocky Homeland",
-          "story_bridge": "Read Norwegian traveller Ohthere's account to King Alfred to understand why narrow, rocky Scandinavian farmland pushed younger sons toward fertile eastern England."
+          "story_bridge": "Read Norwegian traveller Ohthere's account to King Alfred to understand why narrow, rocky Scandinavian farmland pushed younger sons toward fertile eastern England.",
+          "question_badge": "Author’s Purpose",
+          "model_answer": "Ohthere was a wealthy northern merchant-farmer, so his description of rocky ground and narrow strips of coastal farmland confirms scarcity at home was a genuine push factor. Sharing trade routes directly with Alfred also shows shared North Sea commerce.",
+          "source_context": "Eyewitness northern description recorded at Alfred’s Winchester court."
         },
         {
           "label": "Source C",
@@ -784,7 +790,10 @@
           "id": "aqa_me_l1_source_c",
           "target_stage": 3,
           "evidential_move": "Celebrates Alfred's Naval Defence With Court Bias",
-          "story_bridge": "Read Bishop Asser's 893 court biography to see how Alfred built larger warships against Danish fleets while weighing royal flattery carefully."
+          "story_bridge": "Read Bishop Asser's 893 court biography to see how Alfred built larger warships against Danish fleets while weighing royal flattery carefully.",
+          "question_badge": "Utility & Bias",
+          "model_answer": "Asser wrote at court to glorify Alfred to Welsh and English priests, so he likely overstated how fast and original Wessex ships were. Still, other records confirm Alfred built coastal naval patrols and burh forts that checked fresh raids.",
+          "source_context": "Court biography written by Welsh monk Asser to champion Alfred’s Christian kingship."
         },
         {
           "label": "Source D",
@@ -807,7 +816,10 @@
           "id": "aqa_me_l1_source_d",
           "target_stage": 4,
           "evidential_move": "Establishes Shared Danelaw Borders and Legal Value",
-          "story_bridge": "Examine the c886 Treaty of Alfred and Guthrum to see how both rulers drew the Watling Street frontier and valued English and Danish lives equally."
+          "story_bridge": "Examine the c886 Treaty of Alfred and Guthrum to see how both rulers drew the Watling Street frontier and valued English and Danish lives equally.",
+          "question_badge": "Cross-Referencing",
+          "model_answer": "By naming exact borders along Watling Street and granting equal legal compensation to both Danish and English subjects, the treaty proves Alfred and Guthrum sought peaceful trade rather than endless war. However, royal treaties hide daily tension felt by ordinary villagers.",
+          "source_context": "Formal peace frontier drawn up after Edington, defining rivers and equal legal worth."
         },
         {
           "label": "Source E",
@@ -817,8 +829,8 @@
           "image": "/images/aqa_migration_empires/l01_s4_cuerdale_hoard_bm.jpg",
           "excerpt": "More than 8,600 silver items—including Islamic dirhams from Baghdad, European pennies, Irish Viking arm-rings, and Alfred’s coins—buried beside the River Ribble.",
           "citation": "British Museum Collection (buried c905 near Preston, Lancashire).",
-          "question": "How useful is Source E to an historian studying the wider world connections of Viking-Age settlers?",
-          "model": "The hoard is hugely useful because mixed Baghdad silver, Irish arm-rings, and Alfred’s pennies prove Norse settlers plugged Britain into wide Eurasian trade networks. However, as an emergency war hoard buried around 905, it shows warrior wealth rather than ordinary village farms.",
+          "question": "Why does the mix of silver found inside the Cuerdale Hoard prove Viking-Age settlers connected Lancashire to wider world trade?",
+          "model": "Over 8,600 silver items—including Islamic dirhams from Baghdad, European pennies, Irish Viking arm-rings and Alfred’s coins—link north-west England directly to Eurasian silver routes. Buried beside the River Ribble around 905, however, this emergency war hoard reflects warrior wealth rather than typical peasant farming.",
           "text": "More than 8,600 silver items—including Islamic dirhams from Baghdad, European pennies, Irish Viking arm-rings, and Alfred’s coins—buried beside the River Ribble.",
           "extract": "More than 8,600 silver items—including Islamic dirhams from Baghdad, European pennies, Irish Viking arm-rings, and Alfred’s coins—buried beside the River Ribble.",
           "caption": "More than 8,600 silver items—including Islamic dirhams from Baghdad, European pennies, Irish Viking arm-rings, and Alfred’s coins—buried beside the River Ribble.",
@@ -830,7 +842,10 @@
           "id": "aqa_me_l1_source_e",
           "target_stage": 5,
           "evidential_move": "Reveals Global Silver Trade Across Viking Britain",
-          "story_bridge": "Study the 8,600 silver pieces in the Cuerdale Hoard to trace how settled Norse traders linked York and Lancashire with Baghdad and Europe."
+          "story_bridge": "Study the 8,600 silver pieces in the Cuerdale Hoard to trace how settled Norse traders linked York and Lancashire with Baghdad and Europe.",
+          "question_badge": "Reliability & Provenance",
+          "model_answer": "Over 8,600 silver items—including Islamic dirhams from Baghdad, European pennies, Irish Viking arm-rings and Alfred’s coins—link north-west England directly to Eurasian silver routes. Buried beside the River Ribble around 905, however, this emergency war hoard reflects warrior wealth rather than typical peasant farming.",
+          "source_context": "Lancashire hoard weighing over 40 kg linking Baghdad to Anglo-Saxon Lancashire."
         }
       ],
       "do_now": {
@@ -1527,10 +1542,10 @@
         },
         "source_context": {
           "Source A": "Carved stone monument surviving from Lindisfarne Priory showing armed Norse raiders marching in formation (with Christian Last Judgement symbols carved on the reverse face). Class Discussion: Why might monks have carved armed warriors on one side of a priory stone and the Last Judgement on the back?",
-          "Source B": "Formal peace frontier drawn up after Edington, defining rivers and equal legal worth. Class Discussion: How does equal legal worth disprove myths of total separation?",
-          "Source C": "Eyewitness northern description recorded at Alfred’s Winchester court. Class Discussion: How does Ohthere’s farming struggle explain 865 settlement?",
-          "Source D": "Lancashire hoard weighing over 40 kg linking Baghdad to Anglo-Saxon Lancashire. Class Discussion: Why does Islamic silver appear in Viking Lancashire?",
-          "Source E": "Court biography written by Welsh monk Asser to champion Alfred’s Christian kingship. Class Discussion: Where would we cross-check Asser’s claims about Alfred’s ships?"
+          "Source B": "Eyewitness northern description recorded at Alfred’s Winchester court. Class Discussion: How does Ohthere’s farming struggle explain 865 settlement?",
+          "Source C": "Court biography written by Welsh monk Asser to champion Alfred’s Christian kingship. Class Discussion: Where would we cross-check Asser’s claims about Alfred’s ships?",
+          "Source D": "Formal peace frontier drawn up after Edington, defining rivers and equal legal worth. Class Discussion: How does equal legal worth disprove myths of total separation?",
+          "Source E": "Lancashire hoard weighing over 40 kg linking Baghdad to Anglo-Saxon Lancashire. Class Discussion: Why does Islamic silver appear in Viking Lancashire?"
         }
       },
       "visual_story_sheet": {
@@ -2081,8 +2096,8 @@
           "image": "/images/aqa_migration_empires/l02_s1_cnut_silver_penny.jpg",
           "excerpt": "Silver penny struck in England showing King Cnut in a pointed Anglo-Saxon crown with the Latin legend CNVT REX ANGLORVM.",
           "citation": "British Museum / Portable Antiquities Scheme (Public Domain).",
-          "question": "What does Source A show about how King Cnut presented his rule to ordinary English subjects?",
-          "model": "Cnut chose familiar English royal portraiture, the Latin title \"King of the English\", and reliable silver weight instead of imposing foreign runes. This reassured merchants and villagers that he ruled as a lawful Christian successor to Wessex kings.",
+          "question": "Why did King Cnut strike his York silver pennies with an Anglo-Saxon crown and the Latin title “CNVT REX ANGLORVM”?",
+          "model": "By copying the familiar pointed Anglo-Saxon crown and naming himself “King of the English” on reliable silver pennies, Cnut avoided looking like a foreign raider. That careful messaging reassured English traders and subjects that he ruled as a lawful Christian successor to Wessex kings.",
           "text": "Silver penny struck in England showing King Cnut in a pointed Anglo-Saxon crown with the Latin legend CNVT REX ANGLORVM.",
           "extract": "Silver penny struck in England showing King Cnut in a pointed Anglo-Saxon crown with the Latin legend CNVT REX ANGLORVM.",
           "caption": "Silver penny struck in England showing King Cnut in a pointed Anglo-Saxon crown with the Latin legend CNVT REX ANGLORVM.",
@@ -2094,7 +2109,10 @@
           "id": "aqa_me_l2_source_a",
           "target_stage": 1,
           "evidential_move": "Projects Continuity Through Traditional English Coinage",
-          "story_bridge": "Inspect this York silver penny of King Cnut to see how the Danish conqueror presented himself in an Anglo-Saxon crown to reassure English subjects."
+          "story_bridge": "Inspect this York silver penny of King Cnut to see how the Danish conqueror presented himself in an Anglo-Saxon crown to reassure English subjects.",
+          "question_badge": "Material Culture",
+          "model_answer": "By copying the familiar pointed Anglo-Saxon crown and naming himself “King of the English” on reliable silver pennies, Cnut avoided looking like a foreign raider. That careful messaging reassured English traders and subjects that he ruled as a lawful Christian successor to Wessex kings.",
+          "source_context": "York-minted silver penny adopting classic Anglo-Saxon royal imagery."
         },
         {
           "label": "Source B",
@@ -2115,7 +2133,10 @@
           "id": "aqa_me_l2_source_b",
           "target_stage": 2,
           "evidential_move": "Highlights Emma's Diplomatic Bridge Between Courts",
-          "story_bridge": "Read this 1041 royal chronicle to see how Emma of Normandy linked Danish kingship with Norman dukes while weighing court-commissioned praise."
+          "story_bridge": "Read this 1041 royal chronicle to see how Emma of Normandy linked Danish kingship with Norman dukes while weighing court-commissioned praise.",
+          "question_badge": "Author’s Purpose",
+          "model_answer": "Emma personally paid for this biography during tense power struggles after Cnut’s death, so the writer flatters her and hides court rivalries. Still, it shows accurately how a Norman queen acted as a diplomatic bridge preventing war in 1017.",
+          "source_context": "Court chronicle sponsored directly by Queen Emma to defend her family claims."
         },
         {
           "label": "Source C",
@@ -2136,7 +2157,10 @@
           "id": "aqa_me_l2_source_c",
           "target_stage": 4,
           "evidential_move": "Captures Blended Anglo-Norman Identity Within Monasteries",
-          "story_bridge": "Read monk Orderic Vitalis's mixed English-Norman upbringing to understand how cross-Channel nobility slowly merged English and French life after 1066."
+          "story_bridge": "Read monk Orderic Vitalis's mixed English-Norman upbringing to understand how cross-Channel nobility slowly merged English and French life after 1066.",
+          "question_badge": "Reliability & Provenance",
+          "model_answer": "Orderic’s own life—an English mother, a Norman father, and childhood tears over unfamiliar French—humanises how painfully 1066 divided homes at first. Writing two generations later, his blend proves intermarriage steadily forged a shared Anglo-Norman culture.",
+          "source_context": "Memoir of Orderic Vitalis, son of a French priest and English mother."
         },
         {
           "label": "Source D",
@@ -2159,7 +2183,10 @@
           "id": "aqa_me_l2_source_d",
           "target_stage": 4,
           "evidential_move": "Demonstrates Castle Power Securing Northern Conquest",
-          "story_bridge": "Examine York's Clifford's Tower motte beside Orderic's memoir to see how Norman fortresses crushed northern revolts where Cnut's empire relied on earls."
+          "story_bridge": "Examine York's Clifford's Tower motte beside Orderic's memoir to see how Norman fortresses crushed northern revolts where Cnut's empire relied on earls.",
+          "question_badge": "Long-Term Continuity",
+          "model_answer": "Unlike Cnut, who kept native earls and ruled from existing English halls, William planted permanent earth-and-stone forts inside restless cities like York so small garrisons could crush revolts and police trade routes for centuries.",
+          "source_context": "York Castle motte dominating city trade and river crossings."
         },
         {
           "label": "Source E",
@@ -2169,8 +2196,8 @@
           "image": "/images/aqa_migration_empires/l02_s3_great_domesday_folio.jpg",
           "excerpt": "1783 printed facsimile of Domesday Book for Wallington Hundred in Surrey showing Archbishop Lanfranc holding Croydon and Cheam, whose values jumped from twelve and eight pounds before 1066 to twenty-seven and fourteen pounds in 1086.",
           "citation": "Great Domesday Book (Surrey entries), 1783 Abraham Farley printed edition of TNA E 31/2 (Open Government Licence v3.0 / Public Domain).",
-          "question": "How useful is Source E to an historian studying the impact of the Norman Conquest on England?",
-          "model": "Source E is remarkably useful because dry Latin tax entries prove how completely Norman overlords like Archbishop Lanfranc took over wealthy English estates and raised revenues sharply by 1086. Compiled from sworn local juries, it avoids monastic bias, though tax columns omit ordinary villagers’ hardship and Yorkshire’s devastated estates.",
+          "question": "In what ways do the Surrey tax entries in Domesday Book illustrate the transfer of land and wealth after 1066—and what do they leave out?",
+          "model": "Sworn jury records for Wallington Hundred show Archbishop Lanfranc holding Croydon and Cheam, whose taxable values jumped from £12 and £8 before 1066 to £27 and £14 by 1086. Such dry Latin columns expose deep Norman takeover of elite land, though they hide ordinary villagers’ hardship and northern devastation.",
           "text": "1783 printed facsimile of Domesday Book for Wallington Hundred in Surrey showing Archbishop Lanfranc holding Croydon and Cheam, whose values jumped from twelve and eight pounds before 1066 to twenty-seven and fourteen pounds in 1086.",
           "extract": "1783 printed facsimile of Domesday Book for Wallington Hundred in Surrey showing Archbishop Lanfranc holding Croydon and Cheam, whose values jumped from twelve and eight pounds before 1066 to twenty-seven and fourteen pounds in 1086.",
           "caption": "1783 printed facsimile of Domesday Book for Wallington Hundred in Surrey showing Archbishop Lanfranc holding Croydon and Cheam, whose values jumped from twelve and eight pounds before 1066 to twenty-seven and fourteen pounds in 1086.",
@@ -2182,7 +2209,10 @@
           "id": "aqa_me_l2_source_e",
           "target_stage": 5,
           "evidential_move": "Measures Feudal Land Transfers and Rising Taxes",
-          "story_bridge": "Study this Surrey Domesday folio to trace how William's 1086 survey recorded conquered land transfers and surging feudal tax values."
+          "story_bridge": "Study this Surrey Domesday folio to trace how William's 1086 survey recorded conquered land transfers and surging feudal tax values.",
+          "question_badge": "Inference & Impact",
+          "model_answer": "Sworn jury records for Wallington Hundred show Archbishop Lanfranc holding Croydon and Cheam, whose taxable values jumped from £12 and £8 before 1066 to £27 and £14 by 1086. Such dry Latin columns expose deep Norman takeover of elite land, though they hide ordinary villagers’ hardship and northern devastation.",
+          "source_context": "1783 printed record-type edition of the 1086 royal tax register for Surrey (Archbishop Lanfranc’s estates in Croydon and Cheam)."
         }
       ],
       "do_now": {
@@ -2814,9 +2844,9 @@
         "source_context": {
           "Source A": "York-minted silver penny adopting classic Anglo-Saxon royal imagery. Class Discussion: Why would a conqueror copy the exact coin look of his defeated enemy?",
           "Source B": "Court chronicle sponsored directly by Queen Emma to defend her family claims. Class Discussion: What did Emma hope to prove to rival nobles in 1041?",
-          "Source C": "1783 printed record-type edition of the 1086 royal tax register for Surrey (Archbishop Lanfranc’s estates in Croydon and Cheam). Class Discussion: Why is an official tax register stronger evidence of Norman takeover than a monk’s sermon?",
-          "Source D": "Memoir of Orderic Vitalis, son of a French priest and English mother. Class Discussion: How did mixed families transform conquered societies within two generations?",
-          "Source E": "York Castle motte dominating city trade and river crossings. Class Discussion: Why did stone keeps succeed where wooden halls failed?"
+          "Source C": "Memoir of Orderic Vitalis, son of a French priest and English mother. Class Discussion: How did mixed families transform conquered societies within two generations?",
+          "Source D": "York Castle motte dominating city trade and river crossings. Class Discussion: Why did stone keeps succeed where wooden halls failed?",
+          "Source E": "1783 printed record-type edition of the 1086 royal tax register for Surrey (Archbishop Lanfranc’s estates in Croydon and Cheam). Class Discussion: Why is an official tax register stronger evidence of Norman takeover than a monk’s sermon?"
         }
       },
       "visual_story_sheet": {
@@ -3374,7 +3404,10 @@
           "id": "aqa_me_l3_source_a",
           "target_stage": 1,
           "evidential_move": "Displays Sprawling Cross-Channel Titles on Royal Seal",
-          "story_bridge": "Examine King John's double-sided Great Seal to picture the vast Plantagenet domains stretching from England and Ireland across Normandy and Aquitaine."
+          "story_bridge": "Examine King John's double-sided Great Seal to picture the vast Plantagenet domains stretching from England and Ireland across Normandy and Aquitaine.",
+          "question_badge": "Utility & Context",
+          "model_answer": "Naming England, Ireland, Normandy, and Aquitaine equally proves Angevin kings viewed England as just one part of a huge western empire. Keeping those French titles even after 1204 also reveals refusal to accept defeat.",
+          "source_context": "Double-sided wax Great Seal listing four competing realms around John."
         },
         {
           "label": "Source B",
@@ -3384,8 +3417,8 @@
           "image": "/images/aqa_migration_empires/l03_s1_richard_i_silver_penny.jpg",
           "excerpt": "Silver penny struck in England under Richard I to pay French fortress wages, ransom costs, and the building of Château Gaillard on the Seine.",
           "citation": "Portable Antiquities Scheme / Fitzwilliam Collection (CC BY-SA 4.0).",
-          "question": "What does Source B reveal about how English economic resources sustained the Angevin Empire?",
-          "model": "Standardised English silver pennies gave Angevin kings reliable cash to hire mercenaries and raise vast French forts like Château Gaillard. However, constant silver drain left English taxpayers bitter over foreign wars.",
+          "question": "How did the standardised silver penny in Source B help Angevin kings hold together lands on both sides of the Channel?",
+          "model": "English Short Cross silver pennies gave Richard I steady, trusted coin to hire mercenaries, meet ransom demands and fund Château Gaillard on the Seine. Yet draining silver abroad also bred growing resentment among English taxpayers asked to bankroll French wars.",
           "text": "Silver penny struck in England under Richard I to pay French fortress wages, ransom costs, and the building of Château Gaillard on the Seine.",
           "extract": "Silver penny struck in England under Richard I to pay French fortress wages, ransom costs, and the building of Château Gaillard on the Seine.",
           "caption": "Silver penny struck in England under Richard I to pay French fortress wages, ransom costs, and the building of Château Gaillard on the Seine.",
@@ -3397,7 +3430,10 @@
           "id": "aqa_me_l3_source_b",
           "target_stage": 2,
           "evidential_move": "Shows English Silver Funding French Border Wars",
-          "story_bridge": "Inspect this English silver penny of Richard I to understand how royal taxes paid fortress garrisons and Château Gaillard across the Channel."
+          "story_bridge": "Inspect this English silver penny of Richard I to understand how royal taxes paid fortress garrisons and Château Gaillard across the Channel.",
+          "question_badge": "Inference & Economy",
+          "model_answer": "English Short Cross silver pennies gave Richard I steady, trusted coin to hire mercenaries, meet ransom demands and fund Château Gaillard on the Seine. Yet draining silver abroad also bred growing resentment among English taxpayers asked to bankroll French wars.",
+          "source_context": "English silver coin minted under Richard I to fund continental warfare."
         },
         {
           "label": "Source C",
@@ -3418,7 +3454,10 @@
           "id": "aqa_me_l3_source_c",
           "target_stage": 3,
           "evidential_move": "Exposes Colonial Prejudice Justifying Irish Conquest",
-          "story_bridge": "Read Gerald of Wales's 1189 chronicle to detect how Anglo-Norman invaders dismissed Gaelic customs as barbarous to justify seizing Irish land."
+          "story_bridge": "Read Gerald of Wales's 1189 chronicle to detect how Anglo-Norman invaders dismissed Gaelic customs as barbarous to justify seizing Irish land.",
+          "question_badge": "Author’s Purpose",
+          "model_answer": "Gerald was kin to Anglo-Norman invaders like Strongbow and wrote to win favour from Henry II. Calling Irish society \"barbarous\" excused violent land seizure while hiding skilled Gaelic towns, cattle wealth, and learning.",
+          "source_context": "Pro-Norman chronicle justifying Strongbow’s Leinster conquest to Henry II."
         },
         {
           "label": "Source D",
@@ -3428,8 +3467,8 @@
           "image": "/images/aqa_migration_empires/l03_s5_battle_of_bouvines_1214.jpg",
           "excerpt": "Fifteenth-century French chronicle scene showing King Philip II Augustus’s royal troops routing King John’s coalition at Bouvines.",
           "citation": "Loyset Liédet, Chroniques abrégées, Bibliothèque de l’Arsenal MS 5090, c1470 (Public Domain).",
-          "question": "How useful is Source D to an historian studying why England’s European empire shrank under King John?",
-          "model": "Source D spotlights the turning point at Bouvines in July 1214, where Philip II’s triumph ended John’s last hope of retaking Normandy and Anjou. Though this later French miniature glorifies Philip’s knights rather than John’s supply troubles, it explains directly why broke English barons forced Magna Carta in 1215.",
+          "question": "Why did Philip II’s triumph at Bouvines in 1214 matter for the collapse of John’s French empire—and what limits come with this 1470 miniature?",
+          "model": "Routing John’s coalition at Bouvines ended his last realistic bid to recover Normandy and Anjou, leaving broke English barons furious enough to force Magna Carta in 1215. Because Loyset Liédet painted the scene around 1470 for a French chronicle, it glorifies royal French knights rather than examining John’s supply and funding failures.",
           "text": "Fifteenth-century French chronicle scene showing King Philip II Augustus’s royal troops routing King John’s coalition at Bouvines.",
           "extract": "Fifteenth-century French chronicle scene showing King Philip II Augustus’s royal troops routing King John’s coalition at Bouvines.",
           "caption": "Fifteenth-century French chronicle scene showing King Philip II Augustus’s royal troops routing King John’s coalition at Bouvines.",
@@ -3441,7 +3480,10 @@
           "id": "aqa_me_l3_source_d",
           "target_stage": 4,
           "evidential_move": "Illustrates Defeat Sealing Loss of Continental Lands",
-          "story_bridge": "Look at this illumination of the 1214 Battle of Bouvines to see the crushing French victory that shattered King John's hope of regaining Normandy."
+          "story_bridge": "Look at this illumination of the 1214 Battle of Bouvines to see the crushing French victory that shattered King John's hope of regaining Normandy.",
+          "question_badge": "Causal Impact",
+          "model_answer": "Routing John’s coalition at Bouvines ended his last realistic bid to recover Normandy and Anjou, leaving broke English barons furious enough to force Magna Carta in 1215. Because Loyset Liédet painted the scene around 1470 for a French chronicle, it glorifies royal French knights rather than examining John’s supply and funding failures.",
+          "source_context": "French chronicle illustration of Philip II’s triumph at Bouvines in 1214."
         },
         {
           "label": "Source E",
@@ -3462,7 +3504,10 @@
           "id": "aqa_me_l3_source_e",
           "target_stage": 5,
           "evidential_move": "Contrasts Gaelic Displacement Against English Turning Inward",
-          "story_bridge": "Read the Gaelic Annals of Loch Cé alongside Magna Carta's English roots to remember that Irish colonisation endured even after France was lost."
+          "story_bridge": "Read the Gaelic Annals of Loch Cé alongside Magna Carta's English roots to remember that Irish colonisation endured even after France was lost.",
+          "question_badge": "Cross-Referencing",
+          "model_answer": "Where Gerald claimed Normans brought order to wild lands, Gaelic annals expose the invasion as violent land theft backed by iron mail and stone forts. Read side-by-side, they prove conquest met immediate resistance.",
+          "source_context": "Indigenous Irish record reacting to armoured settlement in Leinster."
         }
       ],
       "do_now": {
@@ -4092,11 +4137,11 @@
           }
         },
         "source_context": {
-          "Source A": "English silver coin minted under Richard I to fund continental warfare. Class Discussion: How did high coin quality help Angevin armies fight abroad?",
-          "Source B": "Pro-Norman chronicle justifying Strongbow’s Leinster conquest to Henry II. Class Discussion: Which phrases reveal Gerald’s bias against Irish farmers?",
-          "Source C": "Double-sided wax Great Seal listing four competing realms around John. Class Discussion: Why was it impossible for one medieval king to guard Dublin and Bordeaux together?",
-          "Source D": "Indigenous Irish record reacting to armoured settlement in Leinster. Class Discussion: How does reading Source E alongside Source C reshape our verdict?",
-          "Source E": "French chronicle illustration of Philip II’s triumph at Bouvines in 1214. Class Discussion: How did victory in France change French kingship as well as English?"
+          "Source A": "Double-sided wax Great Seal listing four competing realms around John. Class Discussion: Why was it impossible for one medieval king to guard Dublin and Bordeaux together?",
+          "Source B": "English silver coin minted under Richard I to fund continental warfare. Class Discussion: How did high coin quality help Angevin armies fight abroad?",
+          "Source C": "Pro-Norman chronicle justifying Strongbow’s Leinster conquest to Henry II. Class Discussion: Which phrases reveal Gerald’s bias against Irish farmers?",
+          "Source D": "French chronicle illustration of Philip II’s triumph at Bouvines in 1214. Class Discussion: How did victory in France change French kingship as well as English?",
+          "Source E": "Indigenous Irish record reacting to armoured settlement in Leinster. Class Discussion: How does reading Source E alongside Source C reshape our verdict?"
         }
       },
       "visual_story_sheet": {
@@ -4624,8 +4669,8 @@
           "image": "/images/aqa_migration_empires/l04_s1_agincourt_archers.jpg",
           "excerpt": "Fifteenth-century painting depicting unarmoured English yeomen archers firing volleys beside knights holding royal banners at Agincourt.",
           "citation": "Chronicle of Enguerrand de Monstrelet / St Alban’s Chronicle tradition (Public Domain).",
-          "question": "What does Source A suggest about why war tactics and social roles changed during the Hundred Years’ War?",
-          "model": "Source A puts humble yeoman archers at the front of battle rather than noble knights alone, mirroring how longbowmen won Crécy and Agincourt. Because ordinary soldiers gained pride and pay, war helped unite commoners and lords behind one English cause.",
+          "question": "Why does putting unarmoured yeoman archers beside noble banners in Source A mark a shift in medieval warfare and status?",
+          "model": "The fifteenth-century miniature places ordinary English longbowmen at the heart of Agincourt alongside armoured knights, reflecting how massed bow volleys decided victories like Crécy and Agincourt. Earning steady wages and battlefield pride helped draw commoners and lords closer behind one English cause.",
           "text": "Fifteenth-century painting depicting unarmoured English yeomen archers firing volleys beside knights holding royal banners at Agincourt.",
           "extract": "Fifteenth-century painting depicting unarmoured English yeomen archers firing volleys beside knights holding royal banners at Agincourt.",
           "caption": "Fifteenth-century painting depicting unarmoured English yeomen archers firing volleys beside knights holding royal banners at Agincourt.",
@@ -4637,7 +4682,10 @@
           "src": "/images/aqa_migration_empires/l04_s1_agincourt_archers.jpg",
           "target_stage": 2,
           "evidential_move": "Depicts Yeoman Longbowmen Reshaping Battle Tactics",
-          "story_bridge": "Examine this fifteenth-century painting of Agincourt to see unarmoured English yeomen archers standing beside noble knights during Henry V's 1415 campaign."
+          "story_bridge": "Examine this fifteenth-century painting of Agincourt to see unarmoured English yeomen archers standing beside noble knights during Henry V's 1415 campaign.",
+          "question_badge": "Utility & Context",
+          "model_answer": "The fifteenth-century miniature places ordinary English longbowmen at the heart of Agincourt alongside armoured knights, reflecting how massed bow volleys decided victories like Crécy and Agincourt. Earning steady wages and battlefield pride helped draw commoners and lords closer behind one English cause.",
+          "source_context": "Fifteenth-century painting spotlighting yeoman archers beside noble banners."
         },
         {
           "label": "Source B",
@@ -4660,7 +4708,10 @@
           "src": "/images/aqa_migration_empires/l04_s2_joan_of_arc_orleans.jpg",
           "target_stage": 3,
           "evidential_move": "Tests Nineteenth-Century Patriotism Against Medieval Revival",
-          "story_bridge": "Look closely at Jules Lenepveu's 1889 mural of Joan of Arc at Orléans to separate her 1429 morale impact from later French patriotism."
+          "story_bridge": "Look closely at Jules Lenepveu's 1889 mural of Joan of Arc at Orléans to separate her 1429 morale impact from later French patriotism.",
+          "question_badge": "Inference & Interpretation",
+          "model_answer": "Painted in 1889 to lift French pride after losing a later war to Germany, Source B turns Joan into a saintly national symbol. Still, trial records confirm her banner truly inspired French troops at Orléans in 1429, sparking France’s revival.",
+          "source_context": "Late nineteenth-century Panthéon painting romanticising Joan of Arc for French schoolchildren."
         },
         {
           "label": "Source C",
@@ -4681,7 +4732,10 @@
           "letter": "C",
           "target_stage": 4,
           "evidential_move": "Elevates Spoken English Inside Parliamentary Law Courts",
-          "story_bridge": "Read the 1362 Statute of Pleading to see a growing wartime Parliament ordering English courts to judge cases in the people's own language."
+          "story_bridge": "Read the 1362 Statute of Pleading to see a growing wartime Parliament ordering English courts to judge cases in the people's own language.",
+          "question_badge": "Provenance & Change",
+          "model_answer": "Passed by Parliament itself during war with France, Source C proves that nearly three centuries after 1066, Norman French was finally treated as a foreign tongue inside England’s own courts. Making English official turned everyday speech into a badge of national unity.",
+          "source_context": "Actual 1362 statute requiring English in royal courts across England."
         },
         {
           "label": "Source D",
@@ -4704,7 +4758,10 @@
           "src": "/images/aqa_migration_empires/l04_s4_medieval_trading_cog.jpg",
           "target_stage": 4,
           "evidential_move": "Illustrates Channel Vessels Carrying Wool and Cloth",
-          "story_bridge": "Pair this medieval trading cog with the 1362 parliamentary statute to connect rising Commons influence with England's shift from raw wool to woven cloth."
+          "story_bridge": "Pair this medieval trading cog with the 1362 parliamentary statute to connect rising Commons influence with England's shift from raw wool to woven cloth.",
+          "question_badge": "Economic Continuity",
+          "model_answer": "Sturdy trading cogs like Source D show how vital sea commerce had become: Flemish weavers needed English fleece while Bordeaux sold claret wine. Guarding Channel sea routes and wool ports like Calais drove merchant support for war.",
+          "source_context": "Illuminated manuscript showing medieval clinker-built cargo ships in northern waters."
         },
         {
           "label": "Source E",
@@ -4714,8 +4771,8 @@
           "image": "/images/aqa_migration_empires/l04_s5_geoffrey_chaucer_portrait.jpg",
           "excerpt": "Thomas Hoccleve’s early fifteenth-century manuscript painting of poet Geoffrey Chaucer (c1343–1400), who wrote in English despite serving kings in France.",
           "citation": "British Library Harley MS 4866, fol. 88 (Public Domain).",
-          "question": "How useful is Source E to an historian assessing cultural change in England by 1453?",
-          "model": "Source E is very useful because Chaucer—himself a veteran captured in France and royal customs officer—wrote masterpiece verse in everyday English rather than court French, showing elites prized native culture. Made for Henry V’s circle, it proves court pride in English, though literacy remained mostly limited to townsfolk and gentry.",
+          "question": "Why does Hoccleve’s manuscript portrait of Geoffrey Chaucer point to growing confidence in English culture by the early 1400s?",
+          "model": "Chaucer served kings in France yet chose everyday English rather than court French for his major poetry, and Thomas Hoccleve preserved his likeness in Harley MS 4866 under Henry V. That royal-circle admiration marks rising elite pride in native English, even though reading stayed confined largely to townsfolk and gentry.",
           "text": "Thomas Hoccleve’s early fifteenth-century manuscript painting of poet Geoffrey Chaucer (c1343–1400), who wrote in English despite serving kings in France.",
           "extract": "Thomas Hoccleve’s early fifteenth-century manuscript painting of poet Geoffrey Chaucer (c1343–1400), who wrote in English despite serving kings in France.",
           "caption": "Thomas Hoccleve’s early fifteenth-century manuscript painting of poet Geoffrey Chaucer (c1343–1400), who wrote in English despite serving kings in France.",
@@ -4727,7 +4784,10 @@
           "src": "/images/aqa_migration_empires/l04_s5_geoffrey_chaucer_portrait.jpg",
           "target_stage": 5,
           "evidential_move": "Celebrates English Vernacular Literature After Continental Loss",
-          "story_bridge": "Inspect Thomas Hoccleve's portrait of Geoffrey Chaucer to see how English-language poetry came to rival French court culture by 1453."
+          "story_bridge": "Inspect Thomas Hoccleve's portrait of Geoffrey Chaucer to see how English-language poetry came to rival French court culture by 1453.",
+          "question_badge": "Cultural Legacy",
+          "model_answer": "Chaucer served kings in France yet chose everyday English rather than court French for his major poetry, and Thomas Hoccleve preserved his likeness in Harley MS 4866 under Henry V. That royal-circle admiration marks rising elite pride in native English, even though reading stayed confined largely to townsfolk and gentry.",
+          "source_context": "Manuscript portrait commissioned by Chaucer’s admirer Thomas Hoccleve under Henry V."
         }
       ],
       "do_now": {
@@ -5862,8 +5922,8 @@
           "image": "/images/aqa_migration_empires/l05_s1_elmina_castle_coast.jpg",
           "excerpt": "Whitewashed stone bastions and dungeons at Elmina Castle overlooking the Atlantic surf in modern Ghana, where traders imprisoned captives before boarding ships.",
           "citation": "UNESCO Heritage Site Photographic Archive (CC BY-SA 4.0).",
-          "question": "What does Source A reveal about how the Atlantic slave trade operated on the West African coast?",
-          "model": "Massive stone forts like Elmina show that slave trading was an organised European business rather than casual kidnapping. Dark stone dungeons held hundreds of captives securely until British or Dutch vessels dropped anchor offshore.",
+          "question": "Why do the stone walls and dungeons of Elmina Castle show that Atlantic slave trading was an organised commercial operation?",
+          "model": "Elmina’s whitewashed stone bastions and locked holding dungeons overlooking the Atlantic enabled European trading companies to imprison hundreds of captives steadily until ships arrived offshore. Such permanent coastal infrastructure scaled forced migration far beyond small, occasional raiding.",
           "text": "Whitewashed stone bastions and dungeons at Elmina Castle overlooking the Atlantic surf in modern Ghana, where traders imprisoned captives before boarding ships.",
           "extract": "Whitewashed stone bastions and dungeons at Elmina Castle overlooking the Atlantic surf in modern Ghana, where traders imprisoned captives before boarding ships.",
           "caption": "Whitewashed stone bastions and dungeons at Elmina Castle overlooking the Atlantic surf in modern Ghana, where traders imprisoned captives before boarding ships.",
@@ -5875,7 +5935,10 @@
           "id": "aqa_me_l5_source_a",
           "target_stage": 1,
           "evidential_move": "Locates Coastal Dungeons Powering Early Slave Voyages",
-          "story_bridge": "Examine Elmina Castle on the Gold Coast to picture the fortified West African slave forts where European traders held captives before Atlantic voyages."
+          "story_bridge": "Examine Elmina Castle on the Gold Coast to picture the fortified West African slave forts where European traders held captives before Atlantic voyages.",
+          "question_badge": "Material Evidence",
+          "model_answer": "Elmina’s whitewashed stone bastions and locked holding dungeons overlooking the Atlantic enabled European trading companies to imprison hundreds of captives steadily until ships arrived offshore. Such permanent coastal infrastructure scaled forced migration far beyond small, occasional raiding.",
+          "source_context": "Coastal West African castle built by European companies to hold enslaved captives."
         },
         {
           "label": "Source B",
@@ -5885,8 +5948,8 @@
           "image": "/images/aqa_migration_empires/l05_s2_mary_prince_cover_1831.jpg",
           "excerpt": "\"I was put to the boiling house and the salt ponds... How the English people can bear to drink sweet tea and eat sugar bought with our blood, I cannot understand.\"",
           "citation": "Mary Prince, dictated autobiography published in London, 1831 (Public Domain).",
-          "question": "How useful is Source B to an historian studying the link between Caribbean slavery and British daily life?",
-          "model": "Mary Prince’s rare firsthand story as an enslaved Caribbean woman exposes both brutal sugar-house toil and the direct link to British teacups. Dictated to London campaigners in 1831 to persuade MPs, its details match official court punishment records.",
+          "question": "How does Mary Prince’s 1831 testimony link Caribbean boiling houses directly to everyday life in Britain?",
+          "model": "Her firsthand words challenge British tea-drinkers to confront the sugar “bought with our blood” inside boiling houses and salt ponds. Dictated in London to support abolitionists lobbying MPs, her personal experience still matches official colonial court punishment records.",
           "text": "\"I was put to the boiling house and the salt ponds... How the English people can bear to drink sweet tea and eat sugar bought with our blood, I cannot understand.\"",
           "extract": "\"I was put to the boiling house and the salt ponds... How the English people can bear to drink sweet tea and eat sugar bought with our blood, I cannot understand.\"",
           "caption": "\"I was put to the boiling house and the salt ponds... How the English people can bear to drink sweet tea and eat sugar bought with our blood, I cannot understand.\"",
@@ -5898,7 +5961,10 @@
           "id": "aqa_me_l5_source_b",
           "target_stage": 2,
           "evidential_move": "Links Caribbean Cane Plantations to British Tea",
-          "story_bridge": "Read Mary Prince's 1831 testimony to hear an enslaved woman indict sweet British sugar bought with brutal boiling-house labour in the West Indies."
+          "story_bridge": "Read Mary Prince's 1831 testimony to hear an enslaved woman indict sweet British sugar bought with brutal boiling-house labour in the West Indies.",
+          "question_badge": "Eyewitness Perspective",
+          "model_answer": "Her firsthand words challenge British tea-drinkers to confront the sugar “bought with our blood” inside boiling houses and salt ponds. Dictated in London to support abolitionists lobbying MPs, her personal experience still matches official colonial court punishment records.",
+          "source_context": "Dictated testimony of Mary Prince linking colonial boiling houses directly to British consumers."
         },
         {
           "label": "Source C",
@@ -5908,8 +5974,8 @@
           "image": "/images/aqa_migration_empires/l05_s5_queen_nanny_maroons.jpg",
           "excerpt": "Bronze memorial bust honouring Queen Nanny (c1686–c1755), military commander of Nanny Town in Jamaica’s Blue Mountains who forced British governors into the 1739–40 Maroon Treaties.",
           "citation": "National Heroes Park, Kingston, Jamaica (CC0 / Jamaican Copyright Act s.64).",
-          "question": "What does Source C show about African resistance during Britain’s Caribbean expansion?",
-          "model": "Honouring Queen Nanny reminds historians that Britain never ruled the West Indies peacefully: escaped Maroon fighters used mountain guerrilla raids so effectively that colonial governors granted Nanny Town free independent land in 1739–40.",
+          "question": "Why does the Kingston monument to Queen Nanny challenge the idea that Britain easily ruled its Caribbean colonies?",
+          "model": "Queen Nanny commanded Maroon guerrilla fighters in Jamaica’s Blue Mountains from Nanny Town, defeating British expeditions until governors signed the 1739–40 Maroon Treaties granting independent land. Her memorial proves African resistance shaped Caribbean borders and limited colonial power directly.",
           "text": "Bronze memorial bust honouring Queen Nanny (c1686–c1755), military commander of Nanny Town in Jamaica’s Blue Mountains who forced British governors into the 1739–40 Maroon Treaties.",
           "extract": "Bronze memorial bust honouring Queen Nanny (c1686–c1755), military commander of Nanny Town in Jamaica’s Blue Mountains who forced British governors into the 1739–40 Maroon Treaties.",
           "caption": "Bronze memorial bust honouring Queen Nanny (c1686–c1755), military commander of Nanny Town in Jamaica’s Blue Mountains who forced British governors into the 1739–40 Maroon Treaties.",
@@ -5921,7 +5987,10 @@
           "id": "aqa_me_l5_source_c",
           "target_stage": 3,
           "evidential_move": "Commemorates Armed Maroon Resistance in Mountain Towns",
-          "story_bridge": "Look at this bronze memorial to Queen Nanny of Jamaica's Blue Mountains to see how Maroon fighters forced British governors into peace treaties."
+          "story_bridge": "Look at this bronze memorial to Queen Nanny of Jamaica's Blue Mountains to see how Maroon fighters forced British governors into peace treaties.",
+          "question_badge": "Resistance & Agency",
+          "model_answer": "Queen Nanny commanded Maroon guerrilla fighters in Jamaica’s Blue Mountains from Nanny Town, defeating British expeditions until governors signed the 1739–40 Maroon Treaties granting independent land. Her memorial proves African resistance shaped Caribbean borders and limited colonial power directly.",
+          "source_context": "Jamaican national monument honouring Maroon guerrilla leader Queen Nanny."
         },
         {
           "label": "Source D",
@@ -5944,7 +6013,10 @@
           "id": "aqa_me_l5_source_d",
           "target_stage": 3,
           "evidential_move": "Quantifies Middle Passage Overcrowding Using Naval Measurements",
-          "story_bridge": "Study the 1788 Brookes ship diagram beside Queen Nanny's memorial to contrast horrific Middle Passage confinement with fierce African resistance."
+          "story_bridge": "Study the 1788 Brookes ship diagram beside Queen Nanny's memorial to contrast horrific Middle Passage confinement with fierce African resistance.",
+          "question_badge": "Utility & Limits",
+          "model_answer": "Measured directly from a real Liverpool vessel by naval officers, Source D strips away traders’ excuses by proving bodies were crammed into tiny deck spaces like cargo. Its provenance is strong because Parliament inspected the ship’s real sizes, though the clean drawing hides heat, disease, and cries below deck.",
+          "source_context": "Royal Navy-measured scale plan published by British abolitionists in 1788."
         },
         {
           "label": "Source E",
@@ -5967,7 +6039,10 @@
           "id": "aqa_me_l5_source_e",
           "target_stage": 5,
           "evidential_move": "Brings Survivor's Voice Into British Abolition Debate",
-          "story_bridge": "Read Olaudah Equiano's 1789 memoir to see how Black British writers forced sugar-drinking Londoners to confront the Middle Passage inside their own cities."
+          "story_bridge": "Read Olaudah Equiano's 1789 memoir to see how Black British writers forced sugar-drinking Londoners to confront the Middle Passage inside their own cities.",
+          "question_badge": "African Voice",
+          "model_answer": "Ledgers count human beings only as numbers and sugar barrels as cash, whereas Equiano shares firsthand eyewitness terror, stench, and suffocation aboard British ships. As a Black London author who bought his own freedom, his book powerfully educated British readers.",
+          "source_context": "Eyewitness survival testimony published in London in 1789 by Olaudah Equiano."
         }
       ],
       "do_now": {
@@ -6647,9 +6722,9 @@
         "source_context": {
           "Source A": "Coastal West African castle built by European companies to hold enslaved captives. Class Discussion: Why did stone forts make Atlantic slavery far larger than earlier raiding?",
           "Source B": "Dictated testimony of Mary Prince linking colonial boiling houses directly to British consumers. Class Discussion: How does Mary Prince challenge British claims of moral goodness?",
-          "Source C": "Royal Navy-measured scale plan published by British abolitionists in 1788. Class Discussion: Why was a technical diagram sometimes more persuasive than an angry speech?",
-          "Source D": "Eyewitness survival testimony published in London in 1789 by Olaudah Equiano. Class Discussion: How does Equiano expose what ledgers leave blank?",
-          "Source E": "Jamaican national monument honouring Maroon guerrilla leader Queen Nanny. Class Discussion: What does the 1739 treaty prove about British military limits?"
+          "Source C": "Jamaican national monument honouring Maroon guerrilla leader Queen Nanny. Class Discussion: What does the 1739 treaty prove about British military limits?",
+          "Source D": "Royal Navy-measured scale plan published by British abolitionists in 1788. Class Discussion: Why was a technical diagram sometimes more persuasive than an angry speech?",
+          "Source E": "Eyewitness survival testimony published in London in 1789 by Olaudah Equiano. Class Discussion: How does Equiano expose what ledgers leave blank?"
         }
       },
       "visual_story_sheet": {
@@ -7200,7 +7275,10 @@
           "id": "aqa_me_l6_source_a",
           "target_stage": 1,
           "evidential_move": "Captures Courtier Ambition Driving First Roanoke Ventures",
-          "story_bridge": "Inspect this 1588 portrait of Sir Walter Raleigh wearing pearls to reflect the private courtly ambition behind England's failed Roanoke settlements."
+          "story_bridge": "Inspect this 1588 portrait of Sir Walter Raleigh wearing pearls to reflect the private courtly ambition behind England's failed Roanoke settlements.",
+          "question_badge": "Inference & Motives",
+          "model_answer": "Raleigh’s rich courtly dress reflects an ambitious Elizabethan noble chasing fame, treasure bases, and prestige rather than patient farming. His fortune launched Roanoke in 1585, yet single courtiers could not afford lasting transatlantic supply lines.",
+          "source_context": "Elizabethan court portrait showing Walter Raleigh’s wealth and ambition."
         },
         {
           "label": "Source B",
@@ -7210,8 +7288,8 @@
           "image": "/images/aqa_migration_empires/l06_s1_pocahontas_engraving_1616.jpg",
           "excerpt": "Engraved in London during her 1616 visit, inscribed in Latin: \"Matoaka als Rebecca filia potentiss. Princ: Powhatani Imp. Virginiae\" (Daughter of Prince Powhatan, Emperor of Virginia).",
           "citation": "Simon van de Passe, National Portrait Gallery / British Museum, 1616 (Public Domain).",
-          "question": "What does Source B reveal about how English promoters wanted Londoners to see North American colonisation?",
-          "model": "Dressing Matoaka (Pocahontas) in fine English lace and calling her \"Rebecca\" pictured Powhatan’s daughter welcoming English rule, reassuring wary investors. Yet calling Powhatan \"Emperor\" still quietly admits Jamestown relied on Indigenous strength.",
+          "question": "Why did Simon van de Passe dress Matoaka in English lace yet keep her father’s Latin title “Emperor of Virginia” on the 1616 engraving?",
+          "model": "Portraying Matoaka (Pocahontas) as “Rebecca” in fine English lace reassured London investors that Indigenous leaders welcomed English civilisation and Christian faith. At the same time, inscribing Powhatan as “Emperor” quietly admitted Jamestown still depended on powerful Algonquian neighbours.",
           "text": "Engraved in London during her 1616 visit, inscribed in Latin: \"Matoaka als Rebecca filia potentiss. Princ: Powhatani Imp. Virginiae\" (Daughter of Prince Powhatan, Emperor of Virginia).",
           "extract": "Engraved in London during her 1616 visit, inscribed in Latin: \"Matoaka als Rebecca filia potentiss. Princ: Powhatani Imp. Virginiae\" (Daughter of Prince Powhatan, Emperor of Virginia).",
           "caption": "Engraved in London during her 1616 visit, inscribed in Latin: \"Matoaka als Rebecca filia potentiss. Princ: Powhatani Imp. Virginiae\" (Daughter of Prince Powhatan, Emperor of Virginia).",
@@ -7223,7 +7301,10 @@
           "id": "aqa_me_l6_source_b",
           "target_stage": 2,
           "evidential_move": "Promotes Indigenous Diplomacy to London Investors",
-          "story_bridge": "Examine Simon van de Passe's 1616 engraving of Matoaka in London dress to see how Virginia promoters advertised peaceful Indigenous alliances."
+          "story_bridge": "Examine Simon van de Passe's 1616 engraving of Matoaka in London dress to see how Virginia promoters advertised peaceful Indigenous alliances.",
+          "question_badge": "Indigenous Diplomacy",
+          "model_answer": "Portraying Matoaka (Pocahontas) as “Rebecca” in fine English lace reassured London investors that Indigenous leaders welcomed English civilisation and Christian faith. At the same time, inscribing Powhatan as “Emperor” quietly admitted Jamestown still depended on powerful Algonquian neighbours.",
+          "source_context": "Engraved 1616 portrait of Matoaka (Pocahontas) in Jacobean London."
         },
         {
           "label": "Source C",
@@ -7233,8 +7314,8 @@
           "image": "/images/aqa_migration_empires/l06_s4_tobacco_cultivation_virginia.jpg",
           "excerpt": "Commercial tobacco label showing a wealthy planter smoking a clay pipe beneath a shade while enslaved workers carry hoes past packed tobacco hogshead barrels.",
           "citation": "Virginia Planters Tobacco Print, Wikimedia Commons (CC BY-SA 4.0).",
-          "question": "How useful is Source C to an historian studying the consequences of Virginia’s tobacco boom?",
-          "model": "Source C clearly reveals how tobacco reshaped both Britain and Virginia: packed wooden barrels enriched merchants and spread British pipe smoking, while proving plantations moved brutally from white indentured servants to enslaved African field workers.",
+          "question": "Which commercial and labour shifts of Virginia’s tobacco boom are captured in Source C’s eighteenth-century trade print?",
+          "model": "The label pairs a leisured planter smoking a clay pipe with packed tobacco hogshead barrels ready for British ports, linking colonial profits directly to rising British pipe smoking. Placing enslaved African workers with hoes in the fields also highlights how plantations shifted decisively away from white indentured servants.",
           "text": "Commercial tobacco label showing a wealthy planter smoking a clay pipe beneath a shade while enslaved workers carry hoes past packed tobacco hogshead barrels.",
           "extract": "Commercial tobacco label showing a wealthy planter smoking a clay pipe beneath a shade while enslaved workers carry hoes past packed tobacco hogshead barrels.",
           "caption": "Commercial tobacco label showing a wealthy planter smoking a clay pipe beneath a shade while enslaved workers carry hoes past packed tobacco hogshead barrels. Exam Note (June 2024 Q3): After the deadly 1622 Powhatan uprising and financial collapse of the Virginia Company, King James I revoked its charter in 1624 and made Virginia a royal colony under direct Crown rule — paralleling Parliament’s 1773 Regulating Act curbing the East India Company.",
@@ -7246,7 +7327,10 @@
           "id": "aqa_me_l6_source_c",
           "target_stage": 3,
           "evidential_move": "Exposes Bound Labour Behind Tobacco Trade Wealth",
-          "story_bridge": "Inspect this tobacco trade label to see wealthy planters prospering in London and Virginia from enslaved and bound field labour."
+          "story_bridge": "Inspect this tobacco trade label to see wealthy planters prospering in London and Virginia from enslaved and bound field labour.",
+          "question_badge": "Labour & Commodities",
+          "model_answer": "The label pairs a leisured planter smoking a clay pipe with packed tobacco hogshead barrels ready for British ports, linking colonial profits directly to rising British pipe smoking. Placing enslaved African workers with hoes in the fields also highlights how plantations shifted decisively away from white indentured servants.",
+          "source_context": "Tobacco trade print contrasting leisured planter against Black field workers."
         },
         {
           "label": "Source D",
@@ -7267,7 +7351,10 @@
           "id": "aqa_me_l6_source_d",
           "target_stage": 3,
           "evidential_move": "Records Powhatan's Warning Over Land and Food",
-          "story_bridge": "Read Chief Powhatan's c1609 speech beside the tobacco label to understand how English hunger for crop land threatened fragile Indigenous trade."
+          "story_bridge": "Read Chief Powhatan's c1609 speech beside the tobacco label to understand how English hunger for crop land threatened fragile Indigenous trade.",
+          "question_badge": "Utility & Context",
+          "model_answer": "Because soldier John Smith wrote these words years later to boost his own fame, historians cannot prove exact phrasing. Still, it mirrors Jamestown’s 1609–10 \"Starving Time\" well, exposing Powhatan’s leverage over maize food and clear warning against violent land grabs.",
+          "source_context": "Recorded challenge from Chief Powhatan defending Algonquian land and grain leverage."
         },
         {
           "label": "Source E",
@@ -7288,7 +7375,10 @@
           "id": "aqa_me_l6_source_e",
           "target_stage": 5,
           "evidential_move": "Reveals Hunger and Misery of Indentured Servants",
-          "story_bridge": "Read teenager Richard Frethorne's desperate 1623 letter home to test glowing Virginia recruitment adverts against the grim life of bound servants."
+          "story_bridge": "Read teenager Richard Frethorne's desperate 1623 letter home to test glowing Virginia recruitment adverts against the grim life of bound servants.",
+          "question_badge": "Working-Class Experience",
+          "model_answer": "Written privately by a starving teenager begging his parents to buy out his contract, Frethorne’s raw letter exposes hunger, sickness, and exhaustion that London recruiters covered up. Together with rising tobacco export figures, it proves Virginia’s boom cost ordinary British workers dearly.",
+          "source_context": "Private teenage plea from Jamestown during the 1623 famine."
         }
       ],
       "do_now": {
@@ -7409,7 +7499,7 @@
             "Single courtiers lacked funds to keep distant colonies alive",
             "English merchant hulls could not survive Atlantic storms",
             "Virginia’s coastal plains held no soil fit for planting",
-            "Spanish bullion fleets had abandoned the Caribbean routes"
+            "Spanish gold and silver fleets had abandoned the Caribbean routes"
           ],
           "explanation": "Future settlements needed pooled merchant money through joint-stock companies.",
           "answer": "Single courtiers lacked funds to keep distant colonies alive"
@@ -7966,10 +8056,10 @@
           }
         },
         "source_context": {
-          "Source A": "Engraved 1616 portrait of Matoaka (Pocahontas) in Jacobean London. Class Discussion: Why did Virginia promoters dress Pocahontas like an English lady?",
-          "Source B": "Recorded challenge from Chief Powhatan defending Algonquian land and grain leverage. Class Discussion: What makes Powhatan’s warning logically clear to John Smith?",
-          "Source C": "Elizabethan court portrait showing Walter Raleigh’s wealth and ambition. Class Discussion: Why could single courtiers rarely sustain permanent colonies?",
-          "Source D": "Tobacco trade print contrasting leisured planter against Black field workers. Class Discussion: What shift in colonial labour does this label capture?",
+          "Source A": "Elizabethan court portrait showing Walter Raleigh’s wealth and ambition. Class Discussion: Why could single courtiers rarely sustain permanent colonies?",
+          "Source B": "Engraved 1616 portrait of Matoaka (Pocahontas) in Jacobean London. Class Discussion: Why did Virginia promoters dress Pocahontas like an English lady?",
+          "Source C": "Tobacco trade print contrasting leisured planter against Black field workers. Class Discussion: What shift in colonial labour does this label capture?",
+          "Source D": "Recorded challenge from Chief Powhatan defending Algonquian land and grain leverage. Class Discussion: What makes Powhatan’s warning logically clear to John Smith?",
           "Source E": "Private teenage plea from Jamestown during the 1623 famine. Class Discussion: How does Source E balance heroic colonial stories?"
         }
       },
@@ -8521,8 +8611,8 @@
           "image": "/images/aqa_migration_empires/l07_s1_stamp_act_skull_1765.jpg",
           "excerpt": "October 1765 newspaper page printing a skull and crossbones in place of the British tax stamp: \"An Emblem of the Effects of the STAMP — O! the fatal STAMP.\"",
           "citation": "Pennsylvania Journal and Weekly Advertiser, 31 October 1765 (LOC Public Domain).",
-          "question": "What does Source A show about why colonial anger erupted so fiercely against the 1765 Stamp Act?",
-          "model": "Placing a death skull right where London’s tax stamp went turned a minor paper duty into an urgent threat to press liberty. Because printers and lawyers were taxed most, newspapers spread unified outrage quickly.",
+          "question": "Why did the Pennsylvania Journal replace Britain’s tax stamp with a skull and crossbones on 31 October 1765?",
+          "model": "Calling the Stamp Act “O! the fatal STAMP” turned a paper duty into a dramatic symbol of dying press liberty. Because printers, lawyers and merchants paid directly on everyday documents, angry newspapers quickly coordinated protest across all thirteen colonies.",
           "text": "October 1765 newspaper page printing a skull and crossbones in place of the British tax stamp: \"An Emblem of the Effects of the STAMP — O! the fatal STAMP.\"",
           "extract": "October 1765 newspaper page printing a skull and crossbones in place of the British tax stamp: \"An Emblem of the Effects of the STAMP — O! the fatal STAMP.\"",
           "caption": "October 1765 newspaper page printing a skull and crossbones in place of the British tax stamp: \"An Emblem of the Effects of the STAMP — O! the fatal STAMP.\"",
@@ -8534,7 +8624,10 @@
           "src": "/images/aqa_migration_empires/l07_s1_stamp_act_skull_1765.jpg",
           "target_stage": 1,
           "evidential_move": "Dramatises Colonial Fury Over 1765 Stamp Tax",
-          "story_bridge": "Look at this October 1765 Pennsylvania Journal skull-and-crossbones woodcut to feel how fiercely American printers rallied settlers against Westminster's Stamp Act."
+          "story_bridge": "Look at this October 1765 Pennsylvania Journal skull-and-crossbones woodcut to feel how fiercely American printers rallied settlers against Westminster's Stamp Act.",
+          "question_badge": "Author’s Purpose",
+          "model_answer": "Calling the Stamp Act “O! the fatal STAMP” turned a paper duty into a dramatic symbol of dying press liberty. Because printers, lawyers and merchants paid directly on everyday documents, angry newspapers quickly coordinated protest across all thirteen colonies.",
+          "source_context": "Newspaper skull-and-crossbones border opposing Westminster’s Stamp Act."
         },
         {
           "label": "Source B",
@@ -8557,7 +8650,10 @@
           "src": "/images/aqa_migration_empires/l07_s2_thomas_paine_common_sense.jpg",
           "target_stage": 2,
           "evidential_move": "Argues for Complete Break From Monarchy",
-          "story_bridge": "Read Thomas Paine's January 1776 pamphlet Common Sense to see how revolutionary ideas convinced colonists to reject George III altogether."
+          "story_bridge": "Read Thomas Paine's January 1776 pamphlet Common Sense to see how revolutionary ideas convinced colonists to reject George III altogether.",
+          "question_badge": "Role of Ideas",
+          "model_answer": "Before 1776 many colonists blamed MPs while staying loyal to George III, yet Paine mocked monarchy directly in clear everyday speech. Selling over 100,000 copies fast, his pamphlet turned tax anger into confident republican independence.",
+          "source_context": "Plain-English best-seller by English-born radical Thomas Paine."
         },
         {
           "label": "Source C",
@@ -8578,7 +8674,10 @@
           "letter": "C",
           "target_stage": 4,
           "evidential_move": "Explains Iroquois Alliance Defending Frontier Hunting Grounds",
-          "story_bridge": "Read Mohawk leader Joseph Brant's 1776 address to understand why most Iroquois nations fought beside Britain to shield their western lands."
+          "story_bridge": "Read Mohawk leader Joseph Brant's 1776 address to understand why most Iroquois nations fought beside Britain to shield their western lands.",
+          "question_badge": "Indigenous Perspective",
+          "model_answer": "Thayendanegea points to George III’s 1763 Royal Proclamation banning settler land grabs beyond the Appalachians. Indigenous nations judged wisely that an independent US settler republic would seize their hunting grounds far faster than distant Crown governors.",
+          "source_context": "Recorded appeal by Mohawk war leader Joseph Brant in London."
         },
         {
           "label": "Source D",
@@ -8588,8 +8687,8 @@
           "image": "/images/aqa_migration_empires/l07_s4_dunmore_proclamation_1775.jpg",
           "excerpt": "\"I do hereby further declare all indented Servants, Negroes, or others, (appertaining to Rebels,) free that are able and willing to bear Arms, they joining His Majesty’s Troops.\"",
           "citation": "Proclamation by John Earl of Dunmore, Royal Governor of Virginia, November 1775 (Public Domain).",
-          "question": "How useful is Source D to an historian studying British war aims and enslaved people’s choices in 1775?",
-          "model": "Source D is deeply useful: it proves British officials offered tactical freedom to weaken Virginia rebel estates while explaining why 20,000 enslaved people fled toward Crown armies. However, provenance reveals strict limits—Dunmore freed only rebels’ captives to gain soldiers, leaving Loyalist plantations untouched.",
+          "question": "Why does Lord Dunmore’s wording “(appertaining to Rebels)” prove his November 1775 proclamation served war aims rather than universal freedom?",
+          "model": "Offering freedom to “indented Servants, Negroes, or others” encouraged roughly 20,000 enslaved people to flee towards British lines while crippling Virginia rebel plantations. Restricting the promise solely to rebels’ property, however, left Loyalist enslavers untouched and exposes Dunmore’s move as a tactical wartime weapon.",
           "text": "\"I do hereby further declare all indented Servants, Negroes, or others, (appertaining to Rebels,) free that are able and willing to bear Arms, they joining His Majesty’s Troops.\"",
           "extract": "\"I do hereby further declare all indented Servants, Negroes, or others, (appertaining to Rebels,) free that are able and willing to bear Arms, they joining His Majesty’s Troops.\"",
           "caption": "\"I do hereby further declare all indented Servants, Negroes, or others, (appertaining to Rebels,) free that are able and willing to bear Arms, they joining His Majesty’s Troops.\"",
@@ -8601,7 +8700,10 @@
           "src": "/images/aqa_migration_empires/l07_s4_dunmore_proclamation_1775.jpg",
           "target_stage": 4,
           "evidential_move": "Uses Wartime Emancipation to Split Rebel Plantations",
-          "story_bridge": "Pair Lord Dunmore's November 1775 proclamation beside Brant's speech to see how Britain offered enslaved workers freedom to weaken Patriot masters."
+          "story_bridge": "Pair Lord Dunmore's November 1775 proclamation beside Brant's speech to see how Britain offered enslaved workers freedom to weaken Patriot masters.",
+          "question_badge": "Utility & Context",
+          "model_answer": "Offering freedom to “indented Servants, Negroes, or others” encouraged roughly 20,000 enslaved people to flee towards British lines while crippling Virginia rebel plantations. Restricting the promise solely to rebels’ property, however, left Loyalist enslavers untouched and exposes Dunmore’s move as a tactical wartime weapon.",
+          "source_context": "1775 royal decree offering freedom to rebels’ enslaved workers."
         },
         {
           "label": "Source E",
@@ -8611,8 +8713,8 @@
           "image": "/images/aqa_migration_empires/l07_s5_black_loyalist_nova_scotia.jpg",
           "excerpt": "1788 watercolour by British officer William Booth depicting a freed Black woodcutter working at a wooden sawhorse beside cut logs at Shelburne, Nova Scotia.",
           "citation": "Library and Archives Canada, William Booth Watercolour, 1788 (Public Domain).",
-          "question": "What does Source E reveal about daily reality for Black Loyalists evacuated in 1783?",
-          "model": "While Britain kept its word in the 1783 Book of Negroes by shipping 3,000 freed families north to Nova Scotia, Source E reveals hard poverty on rocky woodland plots rather than easy equality, leading many Black Loyalists to sail on to Sierra Leone in 1792.",
+          "question": "How does William Booth’s 1788 Shelburne watercolour complicate Britain’s promise of freedom to evacuated Black Loyalists?",
+          "model": "Although Britain honoured the 1783 Book of Negroes by shipping 3,000 freed people to Nova Scotia, Booth’s image of a lone Black woodcutter beside cut logs shows gruelling labour on marginal woodland plots rather than secure prosperity. Deep post-war poverty pushed many Black Loyalists to sail on to Sierra Leone in 1792.",
           "text": "1788 watercolour by British officer William Booth depicting a freed Black woodcutter working at a wooden sawhorse beside cut logs at Shelburne, Nova Scotia.",
           "extract": "1788 watercolour by British officer William Booth depicting a freed Black woodcutter working at a wooden sawhorse beside cut logs at Shelburne, Nova Scotia.",
           "caption": "1788 watercolour by British officer William Booth depicting a freed Black woodcutter working at a wooden sawhorse beside cut logs at Shelburne, Nova Scotia.",
@@ -8624,7 +8726,10 @@
           "src": "/images/aqa_migration_empires/l07_s5_black_loyalist_nova_scotia.jpg",
           "target_stage": 5,
           "evidential_move": "Records Hard Reality for Evacuated Black Loyalists",
-          "story_bridge": "Study this 1788 Shelburne watercolour to witness a freed Black Loyalist building a new life through hard timber labour after 1783."
+          "story_bridge": "Study this 1788 Shelburne watercolour to witness a freed Black Loyalist building a new life through hard timber labour after 1783.",
+          "question_badge": "Aftermath & Migration",
+          "model_answer": "Although Britain honoured the 1783 Book of Negroes by shipping 3,000 freed people to Nova Scotia, Booth’s image of a lone Black woodcutter beside cut logs shows gruelling labour on marginal woodland plots rather than secure prosperity. Deep post-war poverty pushed many Black Loyalists to sail on to Sierra Leone in 1792.",
+          "source_context": "Eyewitness watercolour of a freed Black woodcutter cutting logs at a sawhorse in Shelburne, Nova Scotia."
         }
       ],
       "do_now": {
@@ -9809,7 +9914,10 @@
           "src": "/images/aqa_migration_empires/l08_s1_huguenot_persecution_1686.jpg",
           "target_stage": 1,
           "evidential_move": "Documents Violent Dragoon Persecution Driving Refugee Flight",
-          "story_bridge": "Examine this 1686 Dutch etching to see why French Protestants risked dangerous Channel crossings after Louis XIV revoked the Edict of Nantes."
+          "story_bridge": "Examine this 1686 Dutch etching to see why French Protestants risked dangerous Channel crossings after Louis XIV revoked the Edict of Nantes.",
+          "question_badge": "Inference & Empathy",
+          "model_answer": "Showing armed soldiers invading homes and tearing families apart proves Huguenots fled mortal terror rather than simple job hunting. Drawn by Dutch Protestants in 1686 to denounce Louis XIV, its scenes nonetheless capture real cruelty driving 50,000 skilled migrants west.",
+          "source_context": "1686 Dutch protest print exposing French dragoons enforcing conversion."
         },
         {
           "label": "Source B",
@@ -9819,8 +9927,8 @@
           "image": "/images/aqa_migration_empires/l08_s2_hogarth_noon_huguenots.jpg",
           "excerpt": "Hogarth’s busy London street scene showing smart French Huguenot families leaving L’Église des Grecs chapel in Soho beside noisy English market stalls.",
           "citation": "William Hogarth, Four Times of the Day: Noon, 1738 (Public Domain).",
-          "question": "What does Source B suggest about how Huguenots settled into eighteenth-century London?",
-          "model": "Showing neat French worship beside London street vendors proves Huguenots kept proud chapel identity and skills while living calmly among native Britons. Although Hogarth gently mocks stiff French fashions, the print reveals peaceful coexistence.",
+          "question": "How does William Hogarth’s 1738 scene outside L’Église des Grecs reflect Huguenot settlement in eighteenth-century Soho?",
+          "model": "Hogarth shows smartly dressed French Huguenots leaving their own Soho chapel right alongside lively English market stalls, proving refugees retained distinct faith and crafts while living peaceably beside London neighbours. Even his gentle satire of stiff French fashions suggests everyday familiarity rather than violent hostility.",
           "text": "Hogarth’s busy London street scene showing smart French Huguenot families leaving L’Église des Grecs chapel in Soho beside noisy English market stalls.",
           "extract": "Hogarth’s busy London street scene showing smart French Huguenot families leaving L’Église des Grecs chapel in Soho beside noisy English market stalls.",
           "caption": "Hogarth’s busy London street scene showing smart French Huguenot families leaving L’Église des Grecs chapel in Soho beside noisy English market stalls.",
@@ -9832,7 +9940,10 @@
           "src": "/images/aqa_migration_empires/l08_s2_hogarth_noon_huguenots.jpg",
           "target_stage": 2,
           "evidential_move": "Captures Prosperous Huguenot Integration Inside Eighteenth-Century London",
-          "story_bridge": "Study William Hogarth's 1738 print of Soho churchgoers to see prosperous French Huguenot families woven into London street life alongside Spitalfields weavers."
+          "story_bridge": "Study William Hogarth's 1738 print of Soho churchgoers to see prosperous French Huguenot families woven into London street life alongside Spitalfields weavers.",
+          "question_badge": "Utility & Context",
+          "model_answer": "Hogarth shows smartly dressed French Huguenots leaving their own Soho chapel right alongside lively English market stalls, proving refugees retained distinct faith and crafts while living peaceably beside London neighbours. Even his gentle satire of stiff French fashions suggests everyday familiarity rather than violent hostility.",
+          "source_context": "Hogarth’s 1738 street scene outside a Soho Huguenot chapel."
         },
         {
           "label": "Source C",
@@ -9842,8 +9953,8 @@
           "image": "/images/aqa_migration_empires/l08_s3_derry_walls_ulster_1622.jpg",
           "excerpt": "1622 Crown map by Thomas Raven showing thick stone walls, cross streets (\"Queenes Streete\", \"Silver Streete\"), church, free school, and lists counting 109 stone houses alongside 12 Irish cabins.",
           "citation": "Public Record Office / British Library MS, 1622 (No Known Restrictions).",
-          "question": "How useful is Source C to an historian studying the impact of the Ulster Plantations on Ireland?",
-          "model": "Source C is deeply useful because it captures both planned plantation walls and social separation: thick stone gates built by London guilds shut Protestant townsfolk inside while pushing displaced Irish families into outer cabins. Built as a report for James I, it boasts of tidy streets while hiding Catholic anger outside.",
+          "question": "What does the contrast between “109 stone houses” and “12 Irish cabins” on Thomas Raven’s 1622 plan tell historians about the Ulster Plantation?",
+          "model": "Raven’s fortified walls, cross streets (“Queenes Streete”, “Silver Streete”), church and free school show London guilds building a secure Protestant stronghold inside Derry/Londonderry while pushing displaced Irish families into outer cabins. Prepared as a Crown report for James I, the tidy street plan omits the lasting resentment felt beyond the walls.",
           "text": "1622 Crown map by Thomas Raven showing thick stone walls, cross streets (\"Queenes Streete\", \"Silver Streete\"), church, free school, and lists counting 109 stone houses alongside 12 Irish cabins.",
           "extract": "1622 Crown map by Thomas Raven showing thick stone walls, cross streets (\"Queenes Streete\", \"Silver Streete\"), church, free school, and lists counting 109 stone houses alongside 12 Irish cabins.",
           "caption": "1622 Crown map by Thomas Raven showing thick stone walls, cross streets (\"Queenes Streete\", \"Silver Streete\"), church, free school, and lists counting 109 stone houses alongside 12 Irish cabins.",
@@ -9855,7 +9966,10 @@
           "src": "/images/aqa_migration_empires/l08_s3_derry_walls_ulster_1622.jpg",
           "target_stage": 3,
           "evidential_move": "Maps Walled Plantation Separating Settlers From Irish",
-          "story_bridge": "Inspect Thomas Raven's 1622 plan of Derry to trace how fortified walls and street grids physically separated British planters from Irish cabins."
+          "story_bridge": "Inspect Thomas Raven's 1622 plan of Derry to trace how fortified walls and street grids physically separated British planters from Irish cabins.",
+          "question_badge": "Colonial Town Planning",
+          "model_answer": "Raven’s fortified walls, cross streets (“Queenes Streete”, “Silver Streete”), church and free school show London guilds building a secure Protestant stronghold inside Derry/Londonderry while pushing displaced Irish families into outer cabins. Prepared as a Crown report for James I, the tidy street plan omits the lasting resentment felt beyond the walls.",
+          "source_context": "Thomas Raven’s 1622 plantation map of fortified Derry/Londonderry."
         },
         {
           "label": "Source D",
@@ -9878,7 +9992,10 @@
           "src": "/images/aqa_migration_empires/l08_s4_highland_clearances_faed.jpg",
           "target_stage": 5,
           "evidential_move": "Portrays Collective Grief of Evicted Highland Families",
-          "story_bridge": "Look closely at Thomas Faed's 1865 painting of grieving villagers waiting on a cold quayside to feel the human cost of sheep clearances."
+          "story_bridge": "Look closely at Thomas Faed's 1865 painting of grieving villagers waiting on a cold quayside to feel the human cost of sheep clearances.",
+          "question_badge": "Long-Term Impact",
+          "model_answer": "Faed’s packed crates and weeping elders capture how ruthless sheep evictions shattered entire Gaelic villages rather than moving lone young adventurers. Painted in 1865 as a nostalgic Victorian lament, it reflects faithfully why cleared Scots peopled Nova Scotia and Australia.",
+          "source_context": "Thomas Faed’s 1865 Highland embarkation painting showing all generations exiled together."
         },
         {
           "label": "Source E",
@@ -9899,7 +10016,10 @@
           "letter": "E",
           "target_stage": 5,
           "evidential_move": "Preserves Firsthand Crofter Testimony of House Burnings",
-          "story_bridge": "Read stonemason Donald MacLeod's eyewitness account beside Faed's painting to verify how landlord agents burned heather cottages in Sutherland."
+          "story_bridge": "Read stonemason Donald MacLeod's eyewitness account beside Faed's painting to verify how landlord agents burned heather cottages in Sutherland.",
+          "question_badge": "Reliability & Provenance",
+          "model_answer": "MacLeod saw the 1814 Sutherland evictions firsthand as a local stonemason, preserving rare working-class evidence of burned homes. Though written years later to expose the Duke of Sutherland’s agents, his dates and valleys match local parish records closely.",
+          "source_context": "Eyewitness stonemason account of burning Strathnaver crofts in 1814."
         }
       ],
       "do_now": {
@@ -11018,8 +11138,8 @@
           "image": "/images/aqa_migration_empires/l09_s5_bengal_silver_rupee.jpg",
           "excerpt": "Hand-struck silver rupee issued under EIC authority while keeping Persian script naming Mughal Emperor Shah Alam II rather than King George III.",
           "citation": "Calcutta Mint Coinage Collection (Public Domain).",
-          "question": "What does Source A reveal about how the Company hid its real power in late 1700s India?",
-          "model": "Even while holding Bengal’s taxes and armies after 1765, the Company kept the Mughal Emperor’s name on coins to avoid sparking open revolt—gradually taking power from within until dropping the mask before 1857.",
+          "question": "Why did the East India Company keep Persian script naming Mughal Emperor Shah Alam II on Bengal silver rupees during the 1770s?",
+          "model": "Although the Company already controlled Bengal’s taxes and armies after 1765, striking rupees under Shah Alam II’s name preserved the outward appearance of Mughal authority. That careful disguise avoided triggering unified revolt while British rule tightened quietly from within.",
           "text": "Hand-struck silver rupee issued under EIC authority while keeping Persian script naming Mughal Emperor Shah Alam II rather than King George III.",
           "extract": "Hand-struck silver rupee issued under EIC authority while keeping Persian script naming Mughal Emperor Shah Alam II rather than King George III.",
           "caption": "Hand-struck silver rupee issued under EIC authority while keeping Persian script naming Mughal Emperor Shah Alam II rather than King George III.",
@@ -11031,7 +11151,10 @@
           "id": "aqa_me_l9_source_a",
           "target_stage": 1,
           "evidential_move": "Reveals Company Rule Disguised Under Mughal Titles",
-          "story_bridge": "Inspect this silver rupee stamped with Mughal Emperor Shah Alam II's name to see how the East India Company masked growing power behind Mughal authority."
+          "story_bridge": "Inspect this silver rupee stamped with Mughal Emperor Shah Alam II's name to see how the East India Company masked growing power behind Mughal authority.",
+          "question_badge": "Cross-Referencing",
+          "model_answer": "Although the Company already controlled Bengal’s taxes and armies after 1765, striking rupees under Shah Alam II’s name preserved the outward appearance of Mughal authority. That careful disguise avoided triggering unified revolt while British rule tightened quietly from within.",
+          "source_context": "Company silver rupee coined in Calcutta bearing Mughal emperor Shah Alam’s name."
         },
         {
           "label": "Source B",
@@ -11054,7 +11177,10 @@
           "id": "aqa_me_l9_source_b",
           "target_stage": 2,
           "evidential_move": "Recovers Bengal Ruler's Stand Before Plassey Betrayal",
-          "story_bridge": "Look at this contemporary portrait of Nawab Siraj ud-Daulah to challenge one-sided British claims about Calcutta before Clive's victory at Plassey."
+          "story_bridge": "Look at this contemporary portrait of Nawab Siraj ud-Daulah to challenge one-sided British claims about Calcutta before Clive's victory at Plassey.",
+          "question_badge": "Indian Rulers’ View",
+          "model_answer": "Seeing Siraj ud-Daulah as a lawful Bengali ruler challenges Victorian tales of the \"Black Hole of Calcutta\": he marched on Fort William because East India Company merchants fortified walls unlawfully and dodged Bengal customs taxes.",
+          "source_context": "18th-century Indian court miniature of young Nawab Siraj ud-Daulah."
         },
         {
           "label": "Source C",
@@ -11063,8 +11189,8 @@
           "badge": "Political Accountability",
           "excerpt": "\"We have brought before you the head of the whole system of corruption in India... We accuse Warren Hastings of plundering the princes of Oudh and ruling by arbitrary power.\"",
           "citation": "Edmund Burke, Speech in Westminster Hall, 15 February 1788.",
-          "question": "What does Source C show about how British politicians viewed EIC expansion by the 1780s?",
-          "model": "Burke’s fiery attack proves many British MPs worried over unchecked Company greed and wars in India. Though Hastings was cleared in 1795, public scrutiny helped drive tighter Westminster control via the 1784 India Act.",
+          "question": "Why did Edmund Burke accuse Warren Hastings of “plundering the princes of Oudh” before Westminster Hall in February 1788?",
+          "model": "Burke’s dramatic prosecution shows British MPs were increasingly alarmed by unchecked Company greed, arbitrary rule and expensive wars in India. Even though Hastings was acquitted in 1795, the long public trial reinforced Westminster oversight set up under the 1784 India Act.",
           "text": "\"We have brought before you the head of the whole system of corruption in India... We accuse Warren Hastings of plundering the princes of Oudh and ruling by arbitrary power.\"",
           "extract": "\"We have brought before you the head of the whole system of corruption in India... We accuse Warren Hastings of plundering the princes of Oudh and ruling by arbitrary power.\"",
           "caption": "",
@@ -11075,7 +11201,10 @@
           "id": "aqa_me_l9_source_c",
           "target_stage": 3,
           "evidential_move": "Indicts Company Plunder During Parliamentary Impeachment Trial",
-          "story_bridge": "Read Edmund Burke's 1788 impeachment speech against Warren Hastings to hear MPs attacking nabob corruption and reckless Company wars."
+          "story_bridge": "Read Edmund Burke's 1788 impeachment speech against Warren Hastings to hear MPs attacking nabob corruption and reckless Company wars.",
+          "question_badge": "Political Accountability",
+          "model_answer": "Burke’s dramatic prosecution shows British MPs were increasingly alarmed by unchecked Company greed, arbitrary rule and expensive wars in India. Even though Hastings was acquitted in 1795, the long public trial reinforced Westminster oversight set up under the 1784 India Act.",
+          "source_context": "Edmund Burke’s 1788 speech prosecuting Warren Hastings in Westminster Hall."
         },
         {
           "label": "Source D",
@@ -11098,7 +11227,10 @@
           "id": "aqa_me_l9_source_d",
           "target_stage": 4,
           "evidential_move": "Stages Legal Pageantry Over Armed Bengal Takeover",
-          "story_bridge": "Examine Benjamin West's 1795 painting of the 1765 Diwani scroll to see how British leaders wrapped Company tax power in royal respectability before Crown regulation."
+          "story_bridge": "Examine Benjamin West's 1795 painting of the 1765 Diwani scroll to see how British leaders wrapped Company tax power in royal respectability before Crown regulation.",
+          "question_badge": "Author’s Purpose",
+          "model_answer": "Painted in London for Company directors thirty years later, Benjamin West makes the handover look calm and polite—hiding that Shah Alam had just lost at Buxar and signed away Bengal’s taxes under armed pressure.",
+          "source_context": "Benjamin West’s Company-paid oil painting of the 1765 Diwani scroll."
         },
         {
           "label": "Source E",
@@ -11108,8 +11240,8 @@
           "image": "/images/aqa_migration_empires/l09_s4_dhaka_muslin_sari.jpg",
           "excerpt": "Fine handmade cotton jamdani muslin woven in Dacca (Dhaka), prized worldwide before heavy British duties and Lancashire steam mills ruined Bengal’s cloth trade.",
           "citation": "Metropolitan Museum of Art Open Access Collection (CC0 1.0).",
-          "question": "How useful is Source E to an historian judging the economic effect of British control on India?",
-          "model": "Source E shows clearly why Bengal led world cotton weaving before 1757, revealing rare skill among Bengali weavers. Paired with Company tax figures, it proves British industrial growth actively wrecked Indian cloth towns.",
+          "question": "How does surviving Dhaka jamdani muslin undermine claims that British trade simply modernised Bengal’s economy?",
+          "model": "Fine handwoven Dhaka muslin proves Bengali weavers led global luxury cotton production before East India Company rule took hold. Set alongside heavy British import duties and steam-driven Lancashire mills, its collapse illustrates how British industrial dominance actively destroyed Indian textile towns.",
           "text": "Fine handmade cotton jamdani muslin woven in Dacca (Dhaka), prized worldwide before heavy British duties and Lancashire steam mills ruined Bengal’s cloth trade.",
           "extract": "Fine handmade cotton jamdani muslin woven in Dacca (Dhaka), prized worldwide before heavy British duties and Lancashire steam mills ruined Bengal’s cloth trade.",
           "caption": "Fine handmade cotton jamdani muslin woven in Dacca (Dhaka), prized worldwide before heavy British duties and Lancashire steam mills ruined Bengal’s cloth trade.",
@@ -11121,7 +11253,10 @@
           "id": "aqa_me_l9_source_e",
           "target_stage": 5,
           "evidential_move": "Evidences Skilled Indian Weaving Destroyed by Duties",
-          "story_bridge": "Inspect this handwoven Dhaka muslin sari to appreciate the world-famous Bengal craft ruined by British tariffs and Lancashire steam mills."
+          "story_bridge": "Inspect this handwoven Dhaka muslin sari to appreciate the world-famous Bengal craft ruined by British tariffs and Lancashire steam mills.",
+          "question_badge": "Economic Impact",
+          "model_answer": "Fine handwoven Dhaka muslin proves Bengali weavers led global luxury cotton production before East India Company rule took hold. Set alongside heavy British import duties and steam-driven Lancashire mills, its collapse illustrates how British industrial dominance actively destroyed Indian textile towns.",
+          "source_context": "Hand-loomed Dhaka muslin jamdani cloth preserved at the Met."
         }
       ],
       "do_now": {
@@ -11751,11 +11886,11 @@
           }
         },
         "source_context": {
-          "Source A": "18th-century Indian court miniature of young Nawab Siraj ud-Daulah. Class Discussion: Why did Siraj see Fort William’s new walls as breaking Bengal law?",
-          "Source B": "Benjamin West’s Company-paid oil painting of the 1765 Diwani scroll. Class Discussion: Which details turn armed defeat into calm consent?",
+          "Source A": "Company silver rupee coined in Calcutta bearing Mughal emperor Shah Alam’s name. Class Discussion: Why did the EIC pretend Mughal emperors still ruled?",
+          "Source B": "18th-century Indian court miniature of young Nawab Siraj ud-Daulah. Class Discussion: Why did Siraj see Fort William’s new walls as breaking Bengal law?",
           "Source C": "Edmund Burke’s 1788 speech prosecuting Warren Hastings in Westminster Hall. Class Discussion: Why did MPs fear Indian tyranny might harm British liberty?",
-          "Source D": "Hand-loomed Dhaka muslin jamdani cloth preserved at the Met. Class Discussion: How did British cotton duties change Indian towns?",
-          "Source E": "Company silver rupee coined in Calcutta bearing Mughal emperor Shah Alam’s name. Class Discussion: Why did the EIC pretend Mughal emperors still ruled?"
+          "Source D": "Benjamin West’s Company-paid oil painting of the 1765 Diwani scroll. Class Discussion: Which details turn armed defeat into calm consent?",
+          "Source E": "Hand-loomed Dhaka muslin jamdani cloth preserved at the Met. Class Discussion: How did British cotton duties change Indian towns?"
         }
       },
       "visual_story_sheet": {
@@ -12306,8 +12441,8 @@
           "image": "/images/aqa_migration_empires/l10_s1_cashmere_gate_delhi_1858.jpg",
           "excerpt": "Archival 1858 photo by Felice Beato showing shattered stone arches and cannon-blasted masonry at Delhi’s Kashmir Gate after British troops stormed the city.",
           "citation": "Felice Beato Photographic Album, 1858 (Public Domain).",
-          "question": "What does Source A show about how fiercely Delhi was defended during the 1857 Rebellion?",
-          "model": "Blown-out stone gates prove retaking Delhi took heavy artillery battering rather than quick policing, revealing wide sepoy and civilian resistance. Taken after conquest by war photographer Beato, it skips cleared corpses yet shows the brutal scale of suppression.",
+          "question": "What does the cannon-blasted masonry in Felice Beato’s 1858 photograph of Delhi’s Cashmere Gate indicate about the 1857 Rebellion?",
+          "model": "Shattered stone arches prove British forces needed heavy siege artillery to break back into Delhi, confirming determined resistance by sepoys and city defenders. Because Beato arrived after the assault, cleared streets leave out dead bodies while still capturing the fierce scale of suppression.",
           "text": "Archival 1858 photo by Felice Beato showing shattered stone arches and cannon-blasted masonry at Delhi’s Kashmir Gate after British troops stormed the city.",
           "extract": "Archival 1858 photo by Felice Beato showing shattered stone arches and cannon-blasted masonry at Delhi’s Kashmir Gate after British troops stormed the city.",
           "caption": "Archival 1858 photo by Felice Beato showing shattered stone arches and cannon-blasted masonry at Delhi’s Kashmir Gate after British troops stormed the city.",
@@ -12319,7 +12454,10 @@
           "id": "aqa_me_l10_source_a",
           "target_stage": 1,
           "evidential_move": "Records Shattered Delhi Walls After Rebellion Siege",
-          "story_bridge": "Examine Felice Beato's 1858 photograph of Delhi's cannon-blasted Cashmere Gate as a stark warning of the violence that Dalhousie-era grievances soon unleashed."
+          "story_bridge": "Examine Felice Beato's 1858 photograph of Delhi's cannon-blasted Cashmere Gate as a stark warning of the violence that Dalhousie-era grievances soon unleashed.",
+          "question_badge": "Material Destruction",
+          "model_answer": "Shattered stone arches prove British forces needed heavy siege artillery to break back into Delhi, confirming determined resistance by sepoys and city defenders. Because Beato arrived after the assault, cleared streets leave out dead bodies while still capturing the fierce scale of suppression.",
+          "source_context": "1858 post-assault photo of Delhi’s battered Cashmere Gate by Felice Beato."
         },
         {
           "label": "Source B",
@@ -12340,7 +12478,10 @@
           "id": "aqa_me_l10_source_b",
           "target_stage": 1,
           "evidential_move": "Unites Hindu and Muslim Grievances Against Rule",
-          "story_bridge": "Read the August 1857 Azamgarh Rebel Proclamation alongside the Delhi gate to uncover the tax, land, and religious grievances driving widespread revolt."
+          "story_bridge": "Read the August 1857 Azamgarh Rebel Proclamation alongside the Delhi gate to uncover the tax, land, and religious grievances driving widespread revolt.",
+          "question_badge": "Causes & Voices",
+          "model_answer": "Speaking to Hindus and Muslims together, this rebel appeal unites taxed landowners, ruined Indian weavers, and angry sepoys against economic and religious interference—proving broad social outrage rather than simple barracks superstition.",
+          "source_context": "Rebel manifesto issued in Mughal Delhi’s name appealing across Hindu and Muslim classes."
         },
         {
           "label": "Source C",
@@ -12350,8 +12491,8 @@
           "image": "/images/aqa_migration_empires/l10_s2_indian_rebellion_map_1857.jpg",
           "excerpt": "Campaign map plotting main revolt towns—Meerut, Delhi, Kanpur, Lucknow, and Jhansi—along the Ganges river while Madras, Bombay, and Punjab stayed calmer.",
           "citation": "Cambridge Modern History Atlas, Plate 123 (Published 1912, Public Domain).",
-          "question": "How useful is Source C to an historian explaining why the 1857 Rebellion failed?",
-          "model": "Source C shows clearly that fighting stayed boxed inside northern India (Meerut, Delhi, Lucknow, Jhansi), leaving rich southern ports intact while Sikh and Gurkha soldiers helped British commanders crush the revolt. However, troop maps miss deeper village poverty.",
+          "question": "Which geographic pattern on Source C helps explain why British forces regained control of India after 1857?",
+          "model": "Revolt centres such as Meerut, Delhi, Kanpur, Lucknow and Jhansi clustered along the northern Ganges belt while Bombay, Madras and Punjab stayed largely loyal. Keeping southern ports open and recruiting Sikh and Gurkha troops allowed Britain to isolate and defeat the uprising, though troop maps omit wider rural hardship.",
           "text": "Campaign map plotting main revolt towns—Meerut, Delhi, Kanpur, Lucknow, and Jhansi—along the Ganges river while Madras, Bombay, and Punjab stayed calmer.",
           "extract": "Campaign map plotting main revolt towns—Meerut, Delhi, Kanpur, Lucknow, and Jhansi—along the Ganges river while Madras, Bombay, and Punjab stayed calmer.",
           "caption": "Campaign map plotting main revolt towns—Meerut, Delhi, Kanpur, Lucknow, and Jhansi—along the Ganges river while Madras, Bombay, and Punjab stayed calmer.",
@@ -12363,7 +12504,10 @@
           "id": "aqa_me_l10_source_c",
           "target_stage": 3,
           "evidential_move": "Plots Regional Boundaries Explaining Rebel Defeat",
-          "story_bridge": "Study this 1857 campaign map to see why fighting clustered across the northern Ganges belt while Madras, Bombay, and Punjab helped Britain survive."
+          "story_bridge": "Study this 1857 campaign map to see why fighting clustered across the northern Ganges belt while Madras, Bombay, and Punjab helped Britain survive.",
+          "question_badge": "Geographic Limits",
+          "model_answer": "Revolt centres such as Meerut, Delhi, Kanpur, Lucknow and Jhansi clustered along the northern Ganges belt while Bombay, Madras and Punjab stayed largely loyal. Keeping southern ports open and recruiting Sikh and Gurkha troops allowed Britain to isolate and defeat the uprising, though troop maps omit wider rural hardship.",
+          "source_context": "Regional campaign map pinpointing northern uprising hubs vs loyal southern/Punjabi lands."
         },
         {
           "label": "Source D",
@@ -12372,8 +12516,8 @@
           "badge": "Author’s Purpose",
           "excerpt": "\"We desire no extension of our present lands... We refuse the right to force Our faith on any subjects. All shall alike enjoy equal and fair protection of the law.\"",
           "citation": "Royal Proclamation read at Allahabad, 1 November 1858.",
-          "question": "How useful is Source D for studying how Britain changed how it ruled India after 1857?",
-          "model": "Source D shows a sharp turn in policy: ending Dalhousie’s annexations and promising religious freedom won loyal Indian princes back to Britain’s side. Still, historians must test these warm words against racial barriers barring Indians from high Raj jobs.",
+          "question": "Why did Queen Victoria’s November 1858 proclamation pledge “no extension of our present lands” and non-interference in religion?",
+          "model": "After the 1857 Rebellion exposed deep anger at Company annexations and missionary fears, the new Crown Raj promised religious toleration and royal protection to win back loyal Indian princes. Historians still test those soothing pledges against strict racial barriers barring Indians from senior Raj offices.",
           "text": "\"We desire no extension of our present lands... We refuse the right to force Our faith on any subjects. All shall alike enjoy equal and fair protection of the law.\"",
           "extract": "\"We desire no extension of our present lands... We refuse the right to force Our faith on any subjects. All shall alike enjoy equal and fair protection of the law.\"",
           "caption": "",
@@ -12384,7 +12528,10 @@
           "id": "aqa_me_l10_source_d",
           "target_stage": 4,
           "evidential_move": "Promises Land Protection to Pacify Indian Princes",
-          "story_bridge": "Read Queen Victoria's November 1858 Proclamation to trace how the new British Raj halted annexation and promised religious neutrality after ending Company rule."
+          "story_bridge": "Read Queen Victoria's November 1858 Proclamation to trace how the new British Raj halted annexation and promised religious neutrality after ending Company rule.",
+          "question_badge": "Author’s Purpose",
+          "model_answer": "After the 1857 Rebellion exposed deep anger at Company annexations and missionary fears, the new Crown Raj promised religious toleration and royal protection to win back loyal Indian princes. Historians still test those soothing pledges against strict racial barriers barring Indians from senior Raj offices.",
+          "source_context": "Queen Victoria’s November 1858 imperial decree ending annexations."
         },
         {
           "label": "Source E",
@@ -12407,7 +12554,10 @@
           "id": "aqa_me_l10_source_e",
           "target_stage": 5,
           "evidential_move": "Challenges Claims of Fair Prosperity Under Raj",
-          "story_bridge": "Look closely at this 1877 Bellary famine engraving to weigh proud claims of Raj railways against deadly grain exports and mass starvation."
+          "story_bridge": "Look closely at this 1877 Bellary famine engraving to weigh proud claims of Raj railways against deadly grain exports and mass starvation.",
+          "question_badge": "Economic Impact of Raj",
+          "model_answer": "While the Raj boasted of 25,000 miles of steel railways, officials kept shipping Indian wheat out to London rather than feeding starving families at home in Madras. Printed in London itself, this image exposed tragedy that later drove Dadabhai Naoroji’s protest.",
+          "source_context": "1877 British newspaper engraving of starving South Indian families at Bellary."
         }
       ],
       "do_now": {
@@ -13038,10 +13188,10 @@
         },
         "source_context": {
           "Source A": "1858 post-assault photo of Delhi’s battered Cashmere Gate by Felice Beato. Class Discussion: How does early war photography shape our view differently from heroic paintings?",
-          "Source B": "Regional campaign map pinpointing northern uprising hubs vs loyal southern/Punjabi lands. Class Discussion: Why was geography decisive in 1857–58?",
-          "Source C": "Rebel manifesto issued in Mughal Delhi’s name appealing across Hindu and Muslim classes. Class Discussion: Which complaint in Source B mattered most to ordinary families?",
-          "Source D": "1877 British newspaper engraving of starving South Indian families at Bellary. Class Discussion: Why did huge food famines happen even after Britain built 25,000 miles of railway?",
-          "Source E": "Queen Victoria’s November 1858 imperial decree ending annexations. Class Discussion: How sincere was \"equal and fair protection\" inside the later Raj?"
+          "Source B": "Rebel manifesto issued in Mughal Delhi’s name appealing across Hindu and Muslim classes. Class Discussion: Which complaint in Source B mattered most to ordinary families?",
+          "Source C": "Regional campaign map pinpointing northern uprising hubs vs loyal southern/Punjabi lands. Class Discussion: Why was geography decisive in 1857–58?",
+          "Source D": "Queen Victoria’s November 1858 imperial decree ending annexations. Class Discussion: How sincere was \"equal and fair protection\" inside the later Raj?",
+          "Source E": "1877 British newspaper engraving of starving South Indian families at Bellary. Class Discussion: Why did huge food famines happen even after Britain built 25,000 miles of railway?"
         }
       },
       "visual_story_sheet": {
@@ -13590,8 +13740,8 @@
           "image": "/images/aqa_migration_empires/l11_s1_pears_soap_advert_1899.jpg",
           "excerpt": "1899 magazine advert showing a white naval admiral washing his hands: \"The first step towards lightening The White Man’s Burden is teaching cleanliness. Pears’ Soap is potent in brightening the dark corners of the earth.\"",
           "citation": "McClure’s Magazine / Graphic Advert, 1899 (Public Domain).",
-          "question": "How useful is Source A to an historian studying imperial propaganda and British attitudes toward Africa?",
-          "model": "Source A is extraordinarily useful because it links household soap sales directly to racist Social Darwinist slogans about \"dark corners of the earth\". Printed in popular 1899 magazines, it shows companies eagerly sold empire as a noble mission, though it omits critics like Emily Hobhouse.",
+          "question": "How does Pears’ 1899 soap advert link everyday British shopping to imperial ideology about Africa?",
+          "model": "Pairing a white naval admiral washing his hands with Kipling’s phrase “The White Man’s Burden” and talk of “dark corners of the earth” sold empire to ordinary magazine readers as a noble civilising mission. Because it is commercial advertising, however, it hides anti-imperial critics such as Emily Hobhouse.",
           "text": "1899 magazine advert showing a white naval admiral washing his hands: \"The first step towards lightening The White Man’s Burden is teaching cleanliness. Pears’ Soap is potent in brightening the dark corners of the earth.\"",
           "extract": "1899 magazine advert showing a white naval admiral washing his hands: \"The first step towards lightening The White Man’s Burden is teaching cleanliness. Pears’ Soap is potent in brightening the dark corners of the earth.\"",
           "caption": "1899 magazine advert showing a white naval admiral washing his hands: \"The first step towards lightening The White Man’s Burden is teaching cleanliness. Pears’ Soap is potent in brightening the dark corners of the earth.\" Exam Note: Victorian empire propaganda also celebrated heroes such as General Charles Gordon, killed during the 1885 siege of Khartoum in Sudan, turning imperial setbacks into rallying cries across British newspapers and household wares.",
@@ -13603,7 +13753,10 @@
           "src": "/images/aqa_migration_empires/l11_s1_pears_soap_advert_1899.jpg",
           "target_stage": 1,
           "evidential_move": "Sells Imperial Civilising Mission Through Everyday Goods",
-          "story_bridge": "Examine this 1899 Pears' Soap advertisement to see how Victorian commerce echoed missionary rhetoric about brightening distant corners of Africa."
+          "story_bridge": "Examine this 1899 Pears' Soap advertisement to see how Victorian commerce echoed missionary rhetoric about brightening distant corners of Africa.",
+          "question_badge": "Imperial Propaganda",
+          "model_answer": "Pairing a white naval admiral washing his hands with Kipling’s phrase “The White Man’s Burden” and talk of “dark corners of the earth” sold empire to ordinary magazine readers as a noble civilising mission. Because it is commercial advertising, however, it hides anti-imperial critics such as Emily Hobhouse.",
+          "source_context": "1899 soap advert weaving hygiene imagery with Kipling’s poetry."
         },
         {
           "label": "Source B",
@@ -13626,7 +13779,10 @@
           "src": "/images/aqa_migration_empires/l11_s2_maxim_machine_gun_1895.jpg",
           "target_stage": 2,
           "evidential_move": "Highlights Industrial Firepower Behind Rapid Conquest",
-          "story_bridge": "Look at inventor Hiram Maxim beside his 770-round-per-minute machine gun to understand how industrial weapons crushed African resistance during the Scramble."
+          "story_bridge": "Look at inventor Hiram Maxim beside his 770-round-per-minute machine gun to understand how industrial weapons crushed African resistance during the Scramble.",
+          "question_badge": "Role of Technology",
+          "model_answer": "Maxim’s belt-fed machine gun gave small British units massive firepower—breaking charging fighters in Rhodesia (1893) and mowing down 11,000 Sudanese troops at Omdurman (1898), proving industrial weapons decided battles far more than courage.",
+          "source_context": "Press photo of Hiram Maxim’s rapid-fire gun."
         },
         {
           "label": "Source C",
@@ -13647,7 +13803,10 @@
           "letter": "C",
           "target_stage": 2,
           "evidential_move": "Rebuts Imperial Pretexts With Zulu Defensive Testimony",
-          "story_bridge": "Read Zulu commander Mehlokazulu's 1879 statement beside Maxim's weapon to hear African defenders reject British excuses for invading Zululand."
+          "story_bridge": "Read Zulu commander Mehlokazulu's 1879 statement beside Maxim's weapon to hear African defenders reject British excuses for invading Zululand.",
+          "question_badge": "African Resistance",
+          "model_answer": "Mehlokazulu exposes that British commanders provoked the 1879 Zulu war by invading Zululand with harsh ultimatums, while Zulu troops fought lawfully to defend homes and cattle—overturning British newspapers calling Zulus unprovoked attackers.",
+          "source_context": "Recorded Zulu voice contesting British excuses for invading Zululand."
         },
         {
           "label": "Source D",
@@ -13670,7 +13829,10 @@
           "src": "/images/aqa_migration_empires/l11_s4_berlin_cartoon_leopold_1884.jpg",
           "target_stage": 3,
           "evidential_move": "Mocks European Powers Carving African Territory Together",
-          "story_bridge": "Study this 1884 Berlin Conference cartoon to see the European territory scramble that soon empowered Cecil Rhodes's grab for southern African lands."
+          "story_bridge": "Study this 1884 Berlin Conference cartoon to see the European territory scramble that soon empowered Cecil Rhodes's grab for southern African lands.",
+          "question_badge": "Inference & Provenance",
+          "model_answer": "Drawing statesmen carving Africa up like a pastry cake mocks smooth claims of ending slavery or spreading faith—exposing naked greed for land, minerals, and prestige behind the Scramble for Africa.",
+          "source_context": "1884 Belgian cartoon showing diplomats slicing Africa like a cake."
         },
         {
           "label": "Source E",
@@ -13693,7 +13855,10 @@
           "src": "/images/aqa_migration_empires/l11_s5_emily_hobhouse_bloemfontein.jpg",
           "target_stage": 4,
           "evidential_move": "Exposes Concentration Camp Suffering to British Public",
-          "story_bridge": "Read Emily Hobhouse's 1901 Bloemfontein report to witness how Kitchener's deadly Boer War camps shocked British voters out of blind imperial confidence."
+          "story_bridge": "Read Emily Hobhouse's 1901 Bloemfontein report to witness how Kitchener's deadly Boer War camps shocked British voters out of blind imperial confidence.",
+          "question_badge": "Boer War Impact",
+          "model_answer": "Visiting Bloemfontein camp herself past army censors, Hobhouse published shocking proof of dying mothers and children under Kitchener’s scorched-earth tactics. Her outcry split Parliament and dented Victorian pride—though separate, deadlier camps holding Black Africans still received far less aid.",
+          "source_context": "Eyewitness camp report by Emily Hobhouse exposing child deaths in Bloemfontein."
         }
       ],
       "do_now": {
@@ -14877,8 +15042,8 @@
           "image": "/images/aqa_migration_empires/l12_s1_tring_railway_navvies.jpg",
           "excerpt": "1839 drawing showing teams of migrant navvies pushing heavy barrows up narrow wooden planks on the London & Birmingham Railway.",
           "citation": "John Cooke Bourne, Drawings of the London and Birmingham Railway, 1839 (Public Domain).",
-          "question": "What does Source A show about how migrant labour built Victorian railways?",
-          "model": "Steep dangerous plank runs show Britain’s railway boom depended directly on mobile gangs of British and Irish navvies digging huge earth cuts by muscle power despite constant risks of cave-ins and poverty.",
+          "question": "Why does John Cooke Bourne’s 1839 drawing of Tring Cutting tie internal and Irish migration directly to Britain’s railway boom?",
+          "model": "Teams of mobile navvies hauling heavy barrows up narrow wooden planks show that massive earthworks depended on migratory muscle power rather than steam engines alone. High injury rates, cave-ins and low pay formed the hidden human price beneath Victorian rail progress.",
           "text": "1839 drawing showing teams of migrant navvies pushing heavy barrows up narrow wooden planks on the London & Birmingham Railway.",
           "extract": "1839 drawing showing teams of migrant navvies pushing heavy barrows up narrow wooden planks on the London & Birmingham Railway.",
           "caption": "1839 drawing showing teams of migrant navvies pushing heavy barrows up narrow wooden planks on the London & Birmingham Railway. Exam Note (June 2022 Q1): John Leech’s 1848 Punch cartoon \"Emigration — a remedy?\" mocked arguments that shipping Britain’s unemployed poor overseas would cure poverty, reflecting heated Victorian debates over Irish Famine emigration and state-funded schemes.",
@@ -14890,7 +15055,10 @@
           "id": "aqa_me_l12_source_a",
           "target_stage": 1,
           "evidential_move": "Shows Mobile Navvy Gangs Digging Victorian Infrastructure",
-          "story_bridge": "Inspect this 1839 lithograph of navvies excavating the Tring Cutting to picture the dangerous manual work that drew rural migrants into rail camps."
+          "story_bridge": "Inspect this 1839 lithograph of navvies excavating the Tring Cutting to picture the dangerous manual work that drew rural migrants into rail camps.",
+          "question_badge": "Internal Labour",
+          "model_answer": "Teams of mobile navvies hauling heavy barrows up narrow wooden planks show that massive earthworks depended on migratory muscle power rather than steam engines alone. High injury rates, cave-ins and low pay formed the hidden human price beneath Victorian rail progress.",
+          "source_context": "1839 lithograph of migrant navvies cutting railway embankments by muscle power."
         },
         {
           "label": "Source B",
@@ -14900,8 +15068,8 @@
           "image": "/images/aqa_migration_empires/l12_s2_whitechapel_tenements_1888.jpg",
           "excerpt": "October 1888 engraving showing East End Vigilance Committee patrollers watching a lone stranger pass a \"MURDER\" notice on a Whitechapel street corner during the Jack the Ripper scare.",
           "citation": "Illustrated London News, 13 October 1888 (Public Domain).",
-          "question": "How useful is Source B to an historian studying reactions to Jewish and Irish migration in Victorian cities?",
-          "model": "Source B captures the tense, suspicious atmosphere on Whitechapel streets during the 1888 Jack the Ripper panic, showing how press illustrations fuelled fear of unfamiliar strangers in crowded migrant districts. Yet editors dramatised night-time crime rather than showing the ordinary daily lives of poor Jewish refugees and English neighbours.",
+          "question": "How does the October 1888 Illustrated London News patrol scene reflect public suspicion inside Whitechapel during the Ripper scare?",
+          "model": "Depicting Vigilance Committee patrollers watching a lone stranger pass a “MURDER” notice captures anxious mistrust toward unfamiliar arrivals in crowded East End streets. As a dramatic weekly engraving aimed at nervous readers, it spotlights crime fear rather than peaceful day-to-day coexistence between Jewish refugees and English neighbours.",
           "text": "October 1888 engraving showing East End Vigilance Committee patrollers watching a lone stranger pass a \"MURDER\" notice on a Whitechapel street corner during the Jack the Ripper scare.",
           "extract": "October 1888 engraving showing East End Vigilance Committee patrollers watching a lone stranger pass a \"MURDER\" notice on a Whitechapel street corner during the Jack the Ripper scare.",
           "caption": "October 1888 engraving showing East End Vigilance Committee patrollers watching a lone stranger pass a \"MURDER\" notice on a Whitechapel street corner during the Jack the Ripper scare.",
@@ -14913,7 +15081,10 @@
           "id": "aqa_me_l12_source_b",
           "target_stage": 2,
           "evidential_move": "Reveals Sensationalist Urban Suspicion Toward Poor Newcomers",
-          "story_bridge": "Look ahead to this 1888 Whitechapel engraving to sense how Victorian city papers stirred suspicion against poor Irish and Jewish migrant neighbourhoods."
+          "story_bridge": "Look ahead to this 1888 Whitechapel engraving to sense how Victorian city papers stirred suspicion against poor Irish and Jewish migrant neighbourhoods.",
+          "question_badge": "Utility & Context",
+          "model_answer": "Depicting Vigilance Committee patrollers watching a lone stranger pass a “MURDER” notice captures anxious mistrust toward unfamiliar arrivals in crowded East End streets. As a dramatic weekly engraving aimed at nervous readers, it spotlights crime fear rather than peaceful day-to-day coexistence between Jewish refugees and English neighbours.",
+          "source_context": "1888 Illustrated London News street engraving capturing East End suspicion during the Jack the Ripper panic."
         },
         {
           "label": "Source C",
@@ -14934,7 +15105,10 @@
           "id": "aqa_me_l12_source_c",
           "target_stage": 3,
           "evidential_move": "Blames Jewish Refugees for East End Wages",
-          "story_bridge": "Read this 1905 House of Commons speech to hear anti-immigrant campaigners scapegoating Jewish tailors as pressure mounted for the Aliens Act."
+          "story_bridge": "Read this 1905 House of Commons speech to hear anti-immigrant campaigners scapegoating Jewish tailors as pressure mounted for the Aliens Act.",
+          "question_badge": "Author’s Purpose",
+          "model_answer": "Campaigning as Stepney’s MP to win angry East End votes, Evans-Gordon blamed poor Jewish refugees for low sweatshop pay while ignoring greedy slum landlords. Still, his words expose the exact fears that led Parliament to pass Britain’s landmark 1905 border law.",
+          "source_context": "East End MP’s 1905 Commons speech blaming poor refugees for low pay."
         },
         {
           "label": "Source D",
@@ -14957,7 +15131,10 @@
           "id": "aqa_me_l12_source_d",
           "target_stage": 3,
           "evidential_move": "Proves Migrant Community Self-Help Without Taxpayer Aid",
-          "story_bridge": "Compare Spitalfields' Brune Street Soup Kitchen with the 1905 parliamentary speech to test claims that Jewish arrivals drained local poor rates."
+          "story_bridge": "Compare Spitalfields' Brune Street Soup Kitchen with the 1905 parliamentary speech to test claims that Jewish arrivals drained local poor rates.",
+          "question_badge": "Community Resilience",
+          "model_answer": "Built and paid for by older Anglo-Jewish charities, places like the Brune Street Soup Kitchen fed thousands privately without straining local parish poor rates—proving immigrant communities looked after their own newcomers proudly.",
+          "source_context": "Whitechapel community soup kitchen funded inside Anglo-Jewry."
         },
         {
           "label": "Source E",
@@ -14980,7 +15157,10 @@
           "id": "aqa_me_l12_source_e",
           "target_stage": 5,
           "evidential_move": "Documents South Asian Workers Building African Railways",
-          "story_bridge": "Examine this Nairobi railway postcard to trace how 32,000 Punjabi and Gujarati builders shaped East Africa within the wider Victorian Empire."
+          "story_bridge": "Examine this Nairobi railway postcard to trace how 32,000 Punjabi and Gujarati builders shaped East Africa within the wider Victorian Empire.",
+          "question_badge": "South Asians in Africa",
+          "model_answer": "Source E proves empire moved Asian citizens sideways as well as white Britons outward: Britain relied on 32,000 Punjabi and Gujarati builders plus Asian clerks and traders to lay Kenya’s railways and found Nairobi—seeding permanent East African Asian communities decades before 1972.",
+          "source_context": "Early Nairobi Station postcard by Goan photographer D. V. Figueira."
         }
       ],
       "do_now": {
@@ -15568,9 +15748,9 @@
         },
         "source_context": {
           "Source A": "1839 lithograph of migrant navvies cutting railway embankments by muscle power. Class Discussion: Why was internal migration needed before trains could run?",
-          "Source C": "1888 Illustrated London News street engraving capturing East End suspicion during the Jack the Ripper panic. Class Discussion: How did dramatic press pictures stir unfair fear toward unfamiliar neighbours in Whitechapel?",
-          "Source D": "East End MP’s 1905 Commons speech blaming poor refugees for low pay. Class Discussion: Who actually set low sweatshop wages—refugees or employers?",
-          "Source B": "Whitechapel community soup kitchen funded inside Anglo-Jewry. Class Discussion: How does Source D challenge Source C’s claim about taxpayer burdens?",
+          "Source B": "1888 Illustrated London News street engraving capturing East End suspicion during the Jack the Ripper panic. Class Discussion: How did dramatic press pictures stir unfair fear toward unfamiliar neighbours in Whitechapel?",
+          "Source C": "East End MP’s 1905 Commons speech blaming poor refugees for low pay. Class Discussion: Who actually set low sweatshop wages—refugees or employers?",
+          "Source D": "Whitechapel community soup kitchen funded inside Anglo-Jewry. Class Discussion: How does Source D challenge Source C’s claim about taxpayer burdens?",
           "Source E": "Early Nairobi Station postcard by Goan photographer D. V. Figueira. Class Discussion: Why does Nairobi’s early origin help explain 1970s migration from Uganda?"
         }
       },
@@ -16098,8 +16278,8 @@
           "image": "/images/aqa_migration_empires/l13_s1_indian_soldiers_brighton_1915.jpg",
           "excerpt": "1915 photo showing wounded Indian Army soldiers playing cards inside Brighton’s Royal Pavilion garden while recovering from the Western Front.",
           "citation": "British Library / Brighton Royal Pavilion Archive Photo 24-20 (Public Domain).",
-          "question": "What does Source A show about how WWI changed colonised peoples’ relationship with Britain?",
-          "model": "Over a million Indian troops fought beside Britons in Flanders and Gallipoli, bringing colonial soldiers onto English soil at Brighton. That loyalty bred fierce hopes for self-rule after 1918—making broken British promises deeply bitter.",
+          "question": "Why does seeing wounded Indian soldiers recover inside Brighton Pavilion in 1915 help explain rising demands for self-rule after 1918?",
+          "model": "The photograph brings home how over one million Indian Army soldiers fought across Europe and Gallipoli for Britain, stepping onto English soil at Brighton. Shared wartime sacrifice raised strong expectations of self-government afterwards, sharpening Indian anger when British reforms disappointed.",
           "text": "1915 photo showing wounded Indian Army soldiers playing cards inside Brighton’s Royal Pavilion garden while recovering from the Western Front.",
           "extract": "1915 photo showing wounded Indian Army soldiers playing cards inside Brighton’s Royal Pavilion garden while recovering from the Western Front.",
           "caption": "1915 photo showing wounded Indian Army soldiers playing cards inside Brighton’s Royal Pavilion garden while recovering from the Western Front.",
@@ -16111,7 +16291,10 @@
           "id": "aqa_me_l13_source_a",
           "target_stage": 1,
           "evidential_move": "Honours Colonial Soldiers Fighting Britain's World Wars",
-          "story_bridge": "Look at this 1915 photograph of wounded Indian soldiers in Brighton to recall the huge imperial sacrifice that sharpened demands for home rule."
+          "story_bridge": "Look at this 1915 photograph of wounded Indian soldiers in Brighton to recall the huge imperial sacrifice that sharpened demands for home rule.",
+          "question_badge": "Colonial Contribution",
+          "model_answer": "The photograph brings home how over one million Indian Army soldiers fought across Europe and Gallipoli for Britain, stepping onto English soil at Brighton. Shared wartime sacrifice raised strong expectations of self-government afterwards, sharpening Indian anger when British reforms disappointed.",
+          "source_context": "1915 Brighton photo showing wounded Indian troops far from Flanders trenches."
         },
         {
           "label": "Source B",
@@ -16121,8 +16304,8 @@
           "image": "/images/aqa_migration_empires/l13_s5_indian_partition_1947.jpg",
           "excerpt": "August 1947 photograph showing hundreds of Hindu, Sikh, and Muslim refugees clinging to roofs and doors on crowded Partition trains between India and Pakistan.",
           "citation": "1947 Partition Archive Photographic Record (Public Domain).",
-          "question": "How useful is Source B to an historian studying the human cost of Britain’s 1947 withdrawal from India?",
-          "model": "Source B captures the tragic chaos unleashed when Britain rushed departure to August 1947 and drew hurried Punjab borders: fifteen million people fled homes and up to one million died—seeding lasting pain and later South Asian migration to Britain.",
+          "question": "How does this August 1947 Punjab railway photograph illustrate the human price of Britain’s hurried departure from India?",
+          "model": "Hundreds of Hindu, Sikh and Muslim refugees clinging to train roofs and doors capture the frantic flight sparked by a rushed August 1947 handover and hurriedly drawn borders. Up to one million people died and roughly fifteen million lost homes, driving lasting pain and later migration to Britain.",
           "text": "August 1947 photograph showing hundreds of Hindu, Sikh, and Muslim refugees clinging to roofs and doors on crowded Partition trains between India and Pakistan.",
           "extract": "August 1947 photograph showing hundreds of Hindu, Sikh, and Muslim refugees clinging to roofs and doors on crowded Partition trains between India and Pakistan.",
           "caption": "August 1947 photograph showing hundreds of Hindu, Sikh, and Muslim refugees clinging to roofs and doors on crowded Partition trains between India and Pakistan. Exam Note (June 2025 Q3): When comparing decolonisation in America and Africa, recall also that Muhammad Ali Jinnah’s Muslim League pushed for Partition creating Pakistan in August 1947, and Prime Minister Harold Macmillan’s 1960 \"Winds of Change\" speech accepted that African independence could no longer be resisted.",
@@ -16134,7 +16317,10 @@
           "id": "aqa_me_l13_source_b",
           "target_stage": 2,
           "evidential_move": "Captures Mass Refugee Trauma Following Hurried Partition",
-          "story_bridge": "Examine this August 1947 Punjab train photograph to weigh the immense human tragedy triggered when Britain rushed out of partitioned India."
+          "story_bridge": "Examine this August 1947 Punjab train photograph to weigh the immense human tragedy triggered when Britain rushed out of partitioned India.",
+          "question_badge": "Cost of Hasty Retreat",
+          "model_answer": "Hundreds of Hindu, Sikh and Muslim refugees clinging to train roofs and doors capture the frantic flight sparked by a rushed August 1947 handover and hurriedly drawn borders. Up to one million people died and roughly fifteen million lost homes, driving lasting pain and later migration to Britain.",
+          "source_context": "August 1947 refugee train crowded with families across Punjab."
         },
         {
           "label": "Source C",
@@ -16144,8 +16330,8 @@
           "image": "/images/aqa_migration_empires/l13_s2_suez_campaign_map_1956.jpg",
           "excerpt": "Campaign map showing Anglo-French airborne and sea landings at Port Said alongside Israeli advances across Sinai before UN-backed pullout.",
           "citation": "Historical Military Cartography Archive (Public Domain).",
-          "question": "How useful is Source C to an historian explaining why Britain pulled back from Egypt in 1956?",
-          "model": "Source C shows British and French forces took Port Said militarily on the ground—proving Britain did not fail from weak troops alone. Pairing the map with US threats against the pound reveals financial and political forces forced retreat anyway.",
+          "question": "Why does the 1956 Suez campaign map prove Britain’s retreat from Egypt was forced by politics and money rather than battlefield defeat?",
+          "model": "The operational map shows Anglo-French sea and airborne landings securing Port Said alongside Israeli advances across Sinai. Taking military ground only to pull back highlights how US financial pressure on the pound and UN condemnation overrode British troop success.",
           "text": "Campaign map showing Anglo-French airborne and sea landings at Port Said alongside Israeli advances across Sinai before UN-backed pullout.",
           "extract": "Campaign map showing Anglo-French airborne and sea landings at Port Said alongside Israeli advances across Sinai before UN-backed pullout.",
           "caption": "Campaign map showing Anglo-French airborne and sea landings at Port Said alongside Israeli advances across Sinai before UN-backed pullout.",
@@ -16157,7 +16343,10 @@
           "id": "aqa_me_l13_source_c",
           "target_stage": 3,
           "evidential_move": "Maps Military Gain Reversed by Financial Weakness",
-          "story_bridge": "Study this 1956 Suez campaign map to see why taking Port Said militarily still ended in humiliating withdrawal under American financial pressure."
+          "story_bridge": "Study this 1956 Suez campaign map to see why taking Port Said militarily still ended in humiliating withdrawal under American financial pressure.",
+          "question_badge": "Strategic Failure",
+          "model_answer": "The operational map shows Anglo-French sea and airborne landings securing Port Said alongside Israeli advances across Sinai. Taking military ground only to pull back highlights how US financial pressure on the pound and UN condemnation overrode British troop success.",
+          "source_context": "1956 campaign map showing troops capturing Port Said before political collapse."
         },
         {
           "label": "Source D",
@@ -16178,7 +16367,10 @@
           "id": "aqa_me_l13_source_d",
           "target_stage": 4,
           "evidential_move": "Broadcasts Ghanaian Freedom Inspiring Continental Liberation",
-          "story_bridge": "Read Kwame Nkrumah's March 1957 Accra address to hear Ghana's first Prime Minister link independence directly to freeing all British Africa."
+          "story_bridge": "Read Kwame Nkrumah's March 1957 Accra address to hear Ghana's first Prime Minister link independence directly to freeing all British Africa.",
+          "question_badge": "Author’s Purpose",
+          "model_answer": "Speaking triumphantly to Accra crowds, Nkrumah tied Ghana’s 1957 freedom directly to freeing every colony across Africa. His words fired up movements in Kenya and Nigeria, speeding Britain’s exit across the continent.",
+          "source_context": "Accra midnight rally speech by Kwame Nkrumah tying Ghana to all Africa."
         },
         {
           "label": "Source E",
@@ -16201,7 +16393,10 @@
           "id": "aqa_me_l13_source_e",
           "target_stage": 5,
           "evidential_move": "Shows Former Colonial Prisoner Leading Independent Kenya",
-          "story_bridge": "Look at this portrait of Jomo Kenyatta to mark how Mau Mau war costs forced Britain to negotiate independence with Kenya's former prisoner."
+          "story_bridge": "Look at this portrait of Jomo Kenyatta to mark how Mau Mau war costs forced Britain to negotiate independence with Kenya's former prisoner.",
+          "question_badge": "African Agency",
+          "model_answer": "That governors first locked Kenyatta away in 1953 yet handed power to him ten years later proves brutal detention camps failed to stop Kenyan nationalism, forcing London to work with African leaders.",
+          "source_context": "Formal photo of Jomo Kenyatta after colonial prison to lead Kenya."
         }
       ],
       "do_now": {
@@ -16880,10 +17075,10 @@
         },
         "source_context": {
           "Source A": "1915 Brighton photo showing wounded Indian troops far from Flanders trenches. Class Discussion: How did wartime loyalty raise self-rule hopes afterwards?",
-          "Source B": "1956 campaign map showing troops capturing Port Said before political collapse. Class Discussion: How can an army win battles on a map yet lose the crisis?",
-          "Source C": "Formal photo of Jomo Kenyatta after colonial prison to lead Kenya. Class Discussion: Why did London release and deal with Kenyatta?",
+          "Source B": "August 1947 refugee train crowded with families across Punjab. Class Discussion: Why did rushing departure in 1947 cause huge human tragedy?",
+          "Source C": "1956 campaign map showing troops capturing Port Said before political collapse. Class Discussion: How can an army win battles on a map yet lose the crisis?",
           "Source D": "Accra midnight rally speech by Kwame Nkrumah tying Ghana to all Africa. Class Discussion: Why did London watch 1957 Ghana so nervously?",
-          "Source E": "August 1947 refugee train crowded with families across Punjab. Class Discussion: Why did rushing departure in 1947 cause huge human tragedy?"
+          "Source E": "Formal photo of Jomo Kenyatta after colonial prison to lead Kenya. Class Discussion: Why did London release and deal with Kenyatta?"
         }
       },
       "visual_story_sheet": {
@@ -17447,7 +17642,10 @@
           "id": "aqa_me_l14_source_a",
           "target_stage": 1,
           "evidential_move": "Voices Citizenship Pride Driving 1948 Windrush Arrivals",
-          "story_bridge": "Read RAF veteran Sam King's account of sailing aboard Empire Windrush in 1948 to feel why Caribbean British citizens answered Britain's labour call."
+          "story_bridge": "Read RAF veteran Sam King's account of sailing aboard Empire Windrush in 1948 to feel why Caribbean British citizens answered Britain's labour call.",
+          "question_badge": "Inference & Motives",
+          "model_answer": "Sam King shows Windrush travellers were loyal WWII RAF veterans holding full British citizenship responding to official UK job calls—making housing colour bars and 1958 riots feel like bitter betrayal.",
+          "source_context": "1948 Empire Windrush RAF veteran Sam King explaining his journey."
         },
         {
           "label": "Source B",
@@ -17457,8 +17655,8 @@
           "image": "/images/aqa_migration_empires/l14_s1_claudia_jones_portrait.jpg",
           "excerpt": "Archival portrait of Trinidadian journalist and activist Claudia Jones (1915–1964), editor of the West Indian Gazette in Brixton and founder of the 1959 St Pancras Caribbean Carnival.",
           "citation": "Archival Press Collection (Public Domain).",
-          "question": "What does Source B show about how Black British women led resilience in 1950s London?",
-          "model": "Refusing to let the 1958 Notting Hill attacks silence Caribbean people, Claudia Jones paired print journalism with festive joy—giving Black Britons an independent newspaper voice and founding London’s Carnival tradition.",
+          "question": "How did Claudia Jones combine print media and community celebration to resist 1958 racism in London?",
+          "model": "Editing Brixton’s West Indian Gazette gave Caribbean Britons an independent newspaper voice against street attacks, while launching the 1959 St Pancras Caribbean Carnival turned pride and joy into public resistance. Her dual strategy seeded London’s enduring Carnival tradition.",
           "text": "Archival portrait of Trinidadian journalist and activist Claudia Jones (1915–1964), editor of the West Indian Gazette in Brixton and founder of the 1959 St Pancras Caribbean Carnival.",
           "extract": "Archival portrait of Trinidadian journalist and activist Claudia Jones (1915–1964), editor of the West Indian Gazette in Brixton and founder of the 1959 St Pancras Caribbean Carnival.",
           "caption": "Archival portrait of Trinidadian journalist and activist Claudia Jones (1915–1964), editor of the West Indian Gazette in Brixton and founder of the 1959 St Pancras Caribbean Carnival.",
@@ -17470,7 +17668,10 @@
           "id": "aqa_me_l14_source_b",
           "target_stage": 2,
           "evidential_move": "Spotlights Black Journalism Challenging 1950s Colour Bar",
-          "story_bridge": "Inspect this portrait of activist Claudia Jones, who launched the West Indian Gazette and London's first Caribbean carnival after the 1958 riots."
+          "story_bridge": "Inspect this portrait of activist Claudia Jones, who launched the West Indian Gazette and London's first Caribbean carnival after the 1958 riots.",
+          "question_badge": "Community Leadership",
+          "model_answer": "Editing Brixton’s West Indian Gazette gave Caribbean Britons an independent newspaper voice against street attacks, while launching the 1959 St Pancras Caribbean Carnival turned pride and joy into public resistance. Her dual strategy seeded London’s enduring Carnival tradition.",
+          "source_context": "Archival portrait of Claudia Jones, founder of Britain’s first Black newspaper and Carnival."
         },
         {
           "label": "Source C",
@@ -17493,7 +17694,10 @@
           "id": "aqa_me_l14_source_c",
           "target_stage": 2,
           "evidential_move": "Celebrates Lasting Caribbean Culture Shaping British Streets",
-          "story_bridge": "Pair this 1989 Notting Hill Carnival photograph beside Claudia Jones's portrait to trace how community pride turned street hostility into vibrant British culture."
+          "story_bridge": "Pair this 1989 Notting Hill Carnival photograph beside Claudia Jones's portrait to trace how community pride turned street hostility into vibrant British culture.",
+          "question_badge": "Cultural Legacy",
+          "model_answer": "Growing from a small town-hall event into Europe’s biggest street festival, Notting Hill Carnival turned 1958 exclusion into shared celebration—changing London’s music, food, and culture permanently.",
+          "source_context": "1989 Notting Hill Carnival masquerade in W11 streets."
         },
         {
           "label": "Source D",
@@ -17503,8 +17707,8 @@
           "image": "/images/aqa_migration_empires/l14_s5_idi_amin_uganda.jpg",
           "excerpt": "1973 archival photo of Ugandan ruler General Idi Amin, whose August 1972 decree gave 80,000 South Asians ninety days to quit Uganda.",
           "citation": "Archives New Zealand Photographic Collection (CC BY 2.0).",
-          "question": "How useful is Source D for showing why 1972 Ugandan Asian migration differed from 1948 Windrush arrivals?",
-          "model": "Unlike 1948 volunteers pulled by NHS and bus jobs, 28,000 Ugandan Asians arrived in 1972 as urgent political refugees stripped of homes by Idi Amin’s decree—testing Britain’s pledge to honour colonial passports forged during Uganda Railway days.",
+          "question": "Why does Idi Amin’s August 1972 expulsion decree mark a sharp contrast between Ugandan Asian migration and 1948 Windrush arrivals?",
+          "model": "Whereas 1948 Caribbean volunteers travelled to fill NHS and transport shortages, roughly 28,000 Ugandan Asians fled as urgent political refugees given ninety days to leave after Idi Amin’s decree. Their arrival tested Britain’s promise to honour passports rooted in the old colonial Uganda Railway.",
           "text": "1973 archival photo of Ugandan ruler General Idi Amin, whose August 1972 decree gave 80,000 South Asians ninety days to quit Uganda.",
           "extract": "1973 archival photo of Ugandan ruler General Idi Amin, whose August 1972 decree gave 80,000 South Asians ninety days to quit Uganda.",
           "caption": "1973 archival photo of Ugandan ruler General Idi Amin, whose August 1972 decree gave 80,000 South Asians ninety days to quit Uganda.",
@@ -17516,7 +17720,10 @@
           "id": "aqa_me_l14_source_d",
           "target_stage": 4,
           "evidential_move": "Identifies Expulsion Decree Driving Ugandan Asian Flight",
-          "story_bridge": "Look at this 1973 photograph of General Idi Amin to recall why 80,000 Ugandan Asians fled sudden expulsion toward Britain in 1972."
+          "story_bridge": "Look at this 1973 photograph of General Idi Amin to recall why 80,000 Ugandan Asians fled sudden expulsion toward Britain in 1972.",
+          "question_badge": "Push Factors in 1972",
+          "model_answer": "Whereas 1948 Caribbean volunteers travelled to fill NHS and transport shortages, roughly 28,000 Ugandan Asians fled as urgent political refugees given ninety days to leave after Idi Amin’s decree. Their arrival tested Britain’s promise to honour passports rooted in the old colonial Uganda Railway.",
+          "source_context": "1973 press portrait of Ugandan dictator Idi Amin."
         },
         {
           "label": "Source E",
@@ -17526,8 +17733,8 @@
           "image": "/images/aqa_migration_empires/l14_s3_jayaben_desai_grunwick.jpg",
           "excerpt": "North London street mural honouring tiny striker Jayaben Desai leading sari-clad women workers outside Grunwick Film Processing (1976–78).",
           "citation": "Brent Historic Mural / Geograph (CC BY-SA 2.0).",
-          "question": "How useful is Source E for challenging clichés about South Asian women in 1970s Britain?",
-          "model": "Press stories often dismissed South Asian women as shy or quiet cheap labour, yet Jayaben Desai rallied 2,000 supportive British unionists onto north London picket lines—weaving migrant dignity straight into British trade-union history.",
+          "question": "How does the Willesden mural of Jayaben Desai picket lines challenge 1970s press stereotypes of South Asian women?",
+          "model": "Contemporary reporting often portrayed South Asian women workers as passive cheap labour, yet Desai led sari-clad Grunwick strikers firmly outside Film Processing from 1976 to 1978 and rallied 2,000 British trade unionists behind them. Commemorating her on a public street mural weaves migrant leadership into Britain’s wider labour history.",
           "text": "North London street mural honouring tiny striker Jayaben Desai leading sari-clad women workers outside Grunwick Film Processing (1976–78).",
           "extract": "North London street mural honouring tiny striker Jayaben Desai leading sari-clad women workers outside Grunwick Film Processing (1976–78).",
           "caption": "North London street mural honouring tiny striker Jayaben Desai leading sari-clad women workers outside Grunwick Film Processing (1976–78).",
@@ -17539,7 +17746,10 @@
           "id": "aqa_me_l14_source_e",
           "target_stage": 5,
           "evidential_move": "Honours South Asian Women Leading Workplace Solidarity",
-          "story_bridge": "Examine this Willesden street mural of Jayaben Desai leading the 1976 to 1978 Grunwick strike to see South Asian workers reshaping British union rights."
+          "story_bridge": "Examine this Willesden street mural of Jayaben Desai leading the 1976 to 1978 Grunwick strike to see South Asian workers reshaping British union rights.",
+          "question_badge": "Workers’ Rights",
+          "model_answer": "Contemporary reporting often portrayed South Asian women workers as passive cheap labour, yet Desai led sari-clad Grunwick strikers firmly outside Film Processing from 1976 to 1978 and rallied 2,000 British trade unionists behind them. Commemorating her on a public street mural weaves migrant leadership into Britain’s wider labour history.",
+          "source_context": "Willesden street mural honouring tiny striker Jayaben Desai at Grunwick."
         }
       ],
       "do_now": {
@@ -18169,11 +18379,11 @@
           }
         },
         "source_context": {
-          "Source A": "Archival portrait of Claudia Jones, founder of Britain’s first Black newspaper and Carnival. Class Discussion: Why was culture such an effective answer to 1958 violence?",
-          "Source B": "1989 Notting Hill Carnival masquerade in W11 streets. Class Discussion: How has Caribbean heritage reshaped London’s shared identity?",
-          "Source C": "Willesden street mural honouring tiny striker Jayaben Desai at Grunwick. Class Discussion: Why did white British miners and postmen march behind Desai?",
-          "Source D": "1948 Empire Windrush RAF veteran Sam King explaining his journey. Class Discussion: How does Sam King’s wartime service change views of 1948?",
-          "Source E": "1973 press portrait of Ugandan dictator Idi Amin. Class Discussion: How did Britain’s imperial Uganda Railway in the 1890s make Britain responsible in 1972?"
+          "Source A": "1948 Empire Windrush RAF veteran Sam King explaining his journey. Class Discussion: How does Sam King’s wartime service change views of 1948?",
+          "Source B": "Archival portrait of Claudia Jones, founder of Britain’s first Black newspaper and Carnival. Class Discussion: Why was culture such an effective answer to 1958 violence?",
+          "Source C": "1989 Notting Hill Carnival masquerade in W11 streets. Class Discussion: How has Caribbean heritage reshaped London’s shared identity?",
+          "Source D": "1973 press portrait of Ugandan dictator Idi Amin. Class Discussion: How did Britain’s imperial Uganda Railway in the 1890s make Britain responsible in 1972?",
+          "Source E": "Willesden street mural honouring tiny striker Jayaben Desai at Grunwick. Class Discussion: Why did white British miners and postmen march behind Desai?"
         }
       },
       "visual_story_sheet": {
@@ -18711,8 +18921,8 @@
           "badge": "Post-Imperial Shift",
           "excerpt": "\"The Governments of the United Kingdom, Canada, Australia, New Zealand, South Africa, India, Pakistan and Ceylon declare they remain united as free and equal members of the Commonwealth of Nations.\"",
           "citation": "Commonwealth Prime Ministers’ Conference Communiqué, 28 April 1949.",
-          "question": "What does Source A show about how Britain kept global ties even after losing India?",
-          "model": "Dropping the word \"British\" and naming members \"free and equal\" shows London accepted republican independence in India wisely while saving peaceful trade ties, shared law, and global respect.",
+          "question": "Why did removing the word “British” in the April 1949 London Declaration keep India inside the Commonwealth?",
+          "model": "Naming Britain, India, Pakistan, Ceylon and the Dominions “free and equal members” allowed newly republican India to stay connected without swearing loyalty to the British monarch. That flexible compromise preserved trade links, legal ties and global dialogue after formal empire receded.",
           "text": "\"The Governments of the United Kingdom, Canada, Australia, New Zealand, South Africa, India, Pakistan and Ceylon declare they remain united as free and equal members of the Commonwealth of Nations.\"",
           "extract": "\"The Governments of the United Kingdom, Canada, Australia, New Zealand, South Africa, India, Pakistan and Ceylon declare they remain united as free and equal members of the Commonwealth of Nations.\"",
           "caption": "",
@@ -18723,7 +18933,10 @@
           "id": "aqa_me_l15_source_a",
           "target_stage": 1,
           "evidential_move": "Establishes Voluntary Commonwealth of Free Equal Nations",
-          "story_bridge": "Read the April 1949 London Declaration to see how Britain reshaped old imperial hierarchy into a voluntary Commonwealth of equal member nations."
+          "story_bridge": "Read the April 1949 London Declaration to see how Britain reshaped old imperial hierarchy into a voluntary Commonwealth of equal member nations.",
+          "question_badge": "Post-Imperial Shift",
+          "model_answer": "Naming Britain, India, Pakistan, Ceylon and the Dominions “free and equal members” allowed newly republican India to stay connected without swearing loyalty to the British monarch. That flexible compromise preserved trade links, legal ties and global dialogue after formal empire receded.",
+          "source_context": "1949 pledge creating equal voluntary Commonwealth membership."
         },
         {
           "label": "Source B",
@@ -18744,7 +18957,10 @@
           "id": "aqa_me_l15_source_b",
           "target_stage": 2,
           "evidential_move": "Asserts African Commonwealth Pressure Against British Policy",
-          "story_bridge": "Read Tanzanian President Julius Nyerere's 1985 warning to see former colonies challenging Thatcher directly over anti-apartheid sanctions."
+          "story_bridge": "Read Tanzanian President Julius Nyerere's 1985 warning to see former colonies challenging Thatcher directly over anti-apartheid sanctions.",
+          "question_badge": "Cross-Referencing",
+          "model_answer": "Nyerere’s sharp challenge to Thatcher proves newly independent nations refused to act like polite puppets: they used Britain’s own post-imperial club to fight apartheid and demand honest equality from London.",
+          "source_context": "President Nyerere of Tanzania pressing Britain over South Africa in 1985."
         },
         {
           "label": "Source C",
@@ -18767,7 +18983,10 @@
           "id": "aqa_me_l15_source_c",
           "target_stage": 3,
           "evidential_move": "Illustrates Resurgent Imperial Mood During Falklands Crisis",
-          "story_bridge": "Inspect this portrait of Margaret Thatcher alongside her July 1982 victory speech to judge why the Falklands War revived imperial pride in Britain."
+          "story_bridge": "Inspect this portrait of Margaret Thatcher alongside her July 1982 victory speech to judge why the Falklands War revived imperial pride in Britain.",
+          "question_badge": "Role of Individuals",
+          "model_answer": "Thatcher framed liberating distant South Atlantic islands as ending \"a nation in retreat\"—a clear echo of 1956 Suez humiliation—proving how deeply imperial memory still moved British politics and won her 1983 election.",
+          "source_context": "Margaret Thatcher’s triumph claim framing 1982 as reversing post-Suez decline."
         },
         {
           "label": "Source D",
@@ -18788,7 +19007,10 @@
           "id": "aqa_me_l15_source_d",
           "target_stage": 4,
           "evidential_move": "Contrasts Frontline Hardship Against Triumphant London Headlines",
-          "story_bridge": "Read this Royal Marine's June 1982 letter from East Falkland to feel the freezing peat-bog exhaustion behind victorious British headlines."
+          "story_bridge": "Read this Royal Marine's June 1982 letter from East Falkland to feel the freezing peat-bog exhaustion behind victorious British headlines.",
+          "question_badge": "Reality of War",
+          "model_answer": "While tabloid newspapers celebrated easy victory headlines, an exhausted Marine slogging through freezing peat exposes real frostbite, mud, and fear—reminding historians this distant conflict exacted heavy human suffering.",
+          "source_context": "Front-line soldier letter exposing mud, sleet, and fear behind London headlines."
         },
         {
           "label": "Source E",
@@ -18798,8 +19020,8 @@
           "image": "/images/aqa_migration_empires/l15_s4_windrush_square_brixton.jpg",
           "excerpt": "Civic square outside Brixton Tate Library renamed Windrush Square in 1998 to honour Caribbean pioneers who reshaped South London from 1948.",
           "citation": "Windrush Square, London Borough of Lambeth (CC0 Public Domain Dedication).",
-          "question": "What does Source E suggest is the deepest legacy of Empire in modern Britain?",
-          "model": "Rather than distant South Atlantic flags or empty colonies, permanent civic squares like Brixton’s Windrush Square prove Empire’s truest legacy lives inside Britain’s own cities, diversity, and shared democracy.",
+          "question": "Why does renaming Brixton’s plaza Windrush Square in 1998 point to a lasting domestic legacy of Empire in Britain?",
+          "model": "Honouring post-1948 Caribbean pioneers in front of Brixton Tate Library locates imperial history inside London streets rather than distant flags or lost colonies. It highlights how modern British cities, culture and democracy grew directly out of migration from the former Empire.",
           "text": "Civic square outside Brixton Tate Library renamed Windrush Square in 1998 to honour Caribbean pioneers who reshaped South London from 1948.",
           "extract": "Civic square outside Brixton Tate Library renamed Windrush Square in 1998 to honour Caribbean pioneers who reshaped South London from 1948.",
           "caption": "Civic square outside Brixton Tate Library renamed Windrush Square in 1998 to honour Caribbean pioneers who reshaped South London from 1948.",
@@ -18811,7 +19033,10 @@
           "id": "aqa_me_l15_source_e",
           "target_stage": 5,
           "evidential_move": "Anchors Empire's Living Legacy Inside Modern Brixton",
-          "story_bridge": "Examine Brixton's Windrush Square to see how diverse post-war British communities remain the deepest everyday legacy of Britain's global empire."
+          "story_bridge": "Examine Brixton's Windrush Square to see how diverse post-war British communities remain the deepest everyday legacy of Britain's global empire.",
+          "question_badge": "Home Legacy",
+          "model_answer": "Honouring post-1948 Caribbean pioneers in front of Brixton Tate Library locates imperial history inside London streets rather than distant flags or lost colonies. It highlights how modern British cities, culture and democracy grew directly out of migration from the former Empire.",
+          "source_context": "Brixton civic square renamed Windrush Square in 1998."
         }
       ],
       "do_now": {
@@ -19490,10 +19715,10 @@
         },
         "source_context": {
           "Source A": "1949 pledge creating equal voluntary Commonwealth membership. Class Discussion: Why did allowing an Indian Republic save the Commonwealth?",
-          "Source B": "Margaret Thatcher’s triumph claim framing 1982 as reversing post-Suez decline. Class Discussion: How did Thatcher use victory to reshape British politics?",
-          "Source C": "Front-line soldier letter exposing mud, sleet, and fear behind London headlines. Class Discussion: Why is infantry testimony needed beside press headlines?",
-          "Source D": "Brixton civic square renamed Windrush Square in 1998. Class Discussion: How does Windrush Square represent a different British identity than Falklands flags?",
-          "Source E": "President Nyerere of Tanzania pressing Britain over South Africa in 1985. Class Discussion: How did former colonies reshape Britain’s moral debate?"
+          "Source B": "President Nyerere of Tanzania pressing Britain over South Africa in 1985. Class Discussion: How did former colonies reshape Britain’s moral debate?",
+          "Source C": "Margaret Thatcher’s triumph claim framing 1982 as reversing post-Suez decline. Class Discussion: How did Thatcher use victory to reshape British politics?",
+          "Source D": "Front-line soldier letter exposing mud, sleet, and fear behind London headlines. Class Discussion: Why is infantry testimony needed beside press headlines?",
+          "Source E": "Brixton civic square renamed Windrush Square in 1998. Class Discussion: How does Windrush Square represent a different British identity than Falklands flags?"
         }
       },
       "visual_story_sheet": {
@@ -20044,7 +20269,10 @@
           "id": "aqa_me_l16_source_a",
           "target_stage": 1,
           "evidential_move": "Links Cold War Displacement to Polish Resettlement",
-          "story_bridge": "Examine this 1945 British Army photograph of a Polish family in Hamburg to link post-war Soviet takeover with the 1947 Polish Resettlement Act."
+          "story_bridge": "Examine this 1945 British Army photograph of a Polish family in Hamburg to link post-war Soviet takeover with the 1947 Polish Resettlement Act.",
+          "question_badge": "Cold War Origins",
+          "model_answer": "Because Soviet rule made returning home unsafe for democratic Poles in 1945, Britain’s 1947 Resettlement Act rewarded wartime allies with homes across Bradford, London, and camps—fifty years before 2004 EU entry brought fresh Polish workers.",
+          "source_context": "1945 British Army photo of displaced Polish refugees barred by Soviet rule."
         },
         {
           "label": "Source B",
@@ -20054,8 +20282,8 @@
           "image": "/images/aqa_migration_empires/l16_s1_kindertransport_harwich_1938.jpg",
           "excerpt": "December 1938 press photo showing Jewish children landing at Harwich from Nazi Germany under Britain’s Kindertransport rescue scheme.",
           "citation": "Library of Congress Archival Press Photo (Public Domain).",
-          "question": "What does Source B show about Britain’s mixed record toward European refugees?",
-          "model": "Admitting nearly 10,000 lone children after Kristallnacht showed real British compassion despite tough 1905/1919 immigration limits—yet adult parents mostly failed to obtain visas, showing sanctuary always stayed strictly rationed.",
+          "question": "Why does the December 1938 Kindertransport arrival at Harwich capture both compassion and limits in British refugee policy?",
+          "model": "Rescuing nearly 10,000 lone Jewish children after Kristallnacht reflects genuine public sympathy despite tough 1905 and 1919 immigration laws. Yet refusing visas to most adult parents shows humanitarian sanctuary in Britain remained strictly rationed.",
           "text": "December 1938 press photo showing Jewish children landing at Harwich from Nazi Germany under Britain’s Kindertransport rescue scheme.",
           "extract": "December 1938 press photo showing Jewish children landing at Harwich from Nazi Germany under Britain’s Kindertransport rescue scheme.",
           "caption": "December 1938 press photo showing Jewish children landing at Harwich from Nazi Germany under Britain’s Kindertransport rescue scheme.",
@@ -20067,7 +20295,10 @@
           "id": "aqa_me_l16_source_b",
           "target_stage": 1,
           "evidential_move": "Shows Rationed Sanctuary for 1938 Refugee Children",
-          "story_bridge": "Place this December 1938 Harwich Kindertransport photograph beside the 1945 Polish family to compare pre-war and post-war European refuge in Britain."
+          "story_bridge": "Place this December 1938 Harwich Kindertransport photograph beside the 1945 Polish family to compare pre-war and post-war European refuge in Britain.",
+          "question_badge": "European Sanctuary",
+          "model_answer": "Rescuing nearly 10,000 lone Jewish children after Kristallnacht reflects genuine public sympathy despite tough 1905 and 1919 immigration laws. Yet refusing visas to most adult parents shows humanitarian sanctuary in Britain remained strictly rationed.",
+          "source_context": "1938 photo of lone Jewish children landing at Harwich."
         },
         {
           "label": "Source C",
@@ -20090,7 +20321,10 @@
           "id": "aqa_me_l16_source_c",
           "target_stage": 2,
           "evidential_move": "Symbolises Shared Sovereignty Inside Post-1992 Union",
-          "story_bridge": "Look at European Union stars flying outside Westminster to trace Britain's constitutional partnership from EEC membership through post-Cold War EU enlargement."
+          "story_bridge": "Look at European Union stars flying outside Westminster to trace Britain's constitutional partnership from EEC membership through post-Cold War EU enlargement.",
+          "question_badge": "Dual Identities",
+          "model_answer": "EU stars beside Westminster stand for 47 years of Common Market trade and peace alongside steady constitutional clash—culminating in 2016 over whether Brussels laws overruled elected British MPs.",
+          "source_context": "European Union flag flying outside Westminster before 2020 Brexit."
         },
         {
           "label": "Source D",
@@ -20113,7 +20347,10 @@
           "id": "aqa_me_l16_source_d",
           "target_stage": 4,
           "evidential_move": "Documents Non-European Britons Defending Equal Civil Justice",
-          "story_bridge": "Inspect this 1970 Notting Hill march photograph to connect ongoing non-European migration with Black Britons' courtroom victories for equal justice."
+          "story_bridge": "Inspect this 1970 Notting Hill march photograph to connect ongoing non-European migration with Black Britons' courtroom victories for equal justice.",
+          "question_badge": "Non-European Rights",
+          "model_answer": "Even as Britain turned diplomatically toward Europe in 1970, Black Britons still fought police harassment in streets and courts—forcing the landmark 1971 Mangrove Nine acquittal that proved racial bias in public policing.",
+          "source_context": "Police photo of the 1970 Mangrove Nine march in Notting Hill."
         },
         {
           "label": "Source E",
@@ -20134,7 +20371,10 @@
           "id": "aqa_me_l16_source_e",
           "target_stage": 5,
           "evidential_move": "Contrasts Rival Arguments Behind 2016 Brexit Vote",
-          "story_bridge": "Weigh these paired 2016 Leave and Remain claims critically to understand how border control and Single Market trade collided in the Brexit referendum."
+          "story_bridge": "Weigh these paired 2016 Leave and Remain claims critically to understand how border control and Single Market trade collided in the Brexit referendum.",
+          "question_badge": "Cross-Referencing",
+          "model_answer": "Written purely to sway June 2016 voters, Vote Leave exaggerated gross EU payments (ignoring Britain’s rebate) while Remain stressed worst-case trade warnings. Together, they capture the exact battle between border sovereignty and Single Market prosperity.",
+          "source_context": "Paired Leave and Remain campaign arguments from 2016."
         }
       ],
       "do_now": {
@@ -20722,11 +20962,11 @@
           }
         },
         "source_context": {
-          "Source A": "1938 photo of lone Jewish children landing at Harwich. Class Discussion: How did Kindertransport balance compassion against tight border limits?",
-          "Source C": "1945 British Army photo of displaced Polish refugees barred by Soviet rule. Class Discussion: Why did Polish families stay loyal to Britain across generations?",
-          "Source B": "European Union flag flying outside Westminster before 2020 Brexit. Class Discussion: Why did Parliament and Brussels clash over sovereignty?",
-          "Source D": "Paired Leave and Remain campaign arguments from 2016. Class Discussion: Which campaign claims held up to facts afterwards?",
-          "Source E": "Police photo of the 1970 Mangrove Nine march in Notting Hill. Class Discussion: Why did Black Britons keep fighting in courtrooms during the 1970s?"
+          "Source A": "1945 British Army photo of displaced Polish refugees barred by Soviet rule. Class Discussion: Why did Polish families stay loyal to Britain across generations?",
+          "Source B": "1938 photo of lone Jewish children landing at Harwich. Class Discussion: How did Kindertransport balance compassion against tight border limits?",
+          "Source C": "European Union flag flying outside Westminster before 2020 Brexit. Class Discussion: Why did Parliament and Brussels clash over sovereignty?",
+          "Source D": "Police photo of the 1970 Mangrove Nine march in Notting Hill. Class Discussion: Why did Black Britons keep fighting in courtrooms during the 1970s?",
+          "Source E": "Paired Leave and Remain campaign arguments from 2016. Class Discussion: Which campaign claims held up to facts afterwards?"
         }
       },
       "visual_story_sheet": {

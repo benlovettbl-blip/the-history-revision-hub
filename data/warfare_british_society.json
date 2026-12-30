@@ -614,10 +614,10 @@
           "act_title": "Stage 5: Weighing Continuity & Change by 1500 — How far had English warfare genuinely changed between 1250 and 1500?",
           "paragraphs": [
             "<span class=\"para-ref\">[5.1]</span> Across English warfare from 1250 to 1500, continuity sat beside sharp change. High social rank still determined army command as kings trusted wealthy landowners to lead retainers. Yet beneath royal banners, the actual shape of <strong>combat</strong> turned upside down.",
-            "<span class=\"para-ref\">[5.2]</span> Foot archers made up three-quarters to four-fifths of Henry V’s army at Agincourt, proving yeomen toppled proud knights. Slow reload speed suited static castle walls better than moving troops, so gunpowder cannon changed sieges faster than field battles before 1500."
+            "<span class=\"para-ref\">[5.2]</span> Foot archers made up three-quarters to four-fifths of Henry V’s army at Agincourt, proving yeomen toppled proud knights. Slow reload speed suited static castle walls better than moving troops. Heavy cannon therefore shattered siege walls like Harfleur (1415) and Castillon (1453) far sooner than they reshaped field battles before 1500."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across English warfare from 1250 to 1500, continuity sat beside sharp change. High social rank still determined army command as kings trusted wealthy landowners to lead retainers. Yet beneath royal banners, the actual shape of <strong>combat</strong> turned upside down.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Foot archers made up three-quarters to four-fifths of Henry V’s army at Agincourt, proving yeomen toppled proud knights. Slow reload speed suited static castle walls better than moving troops, so heavy cannon shattered siege walls like Harfleur (1415) and Castillon (1453) far sooner than they reshaped moving field battles before 1500.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across English warfare from 1250 to 1500, continuity sat beside sharp change. High social rank still determined army command as kings trusted wealthy landowners to lead retainers. Yet beneath royal banners, the actual shape of <strong>combat</strong> turned upside down.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Foot archers made up three-quarters to four-fifths of Henry V’s army at Agincourt, proving yeomen toppled proud knights. Slow reload speed suited static castle walls better than moving troops, so heavy cannon shattered siege walls like Harfleur (1415) and Castillon (1453) far sooner than they reshaped moving field battles before 1500.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across English warfare from 1250 to 1500, continuity sat beside sharp change. High social rank still determined army command as kings trusted wealthy landowners to lead retainers. Yet beneath royal banners, the actual shape of <strong>combat</strong> turned upside down.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Foot archers made up three-quarters to four-fifths of Henry V’s army at Agincourt, proving yeomen toppled proud knights. Slow reload speed suited static castle walls better than moving troops. Heavy cannon therefore shattered siege walls like Harfleur (1415) and Castillon (1453) far sooner than they reshaped field battles before 1500.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across English warfare from 1250 to 1500, continuity sat beside sharp change. High social rank still determined army command as kings trusted wealthy landowners to lead retainers. Yet beneath royal banners, the actual shape of <strong>combat</strong> turned upside down.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Foot archers made up three-quarters to four-fifths of Henry V’s army at Agincourt, proving yeomen toppled proud knights. Slow reload speed suited static castle walls better than moving troops. Heavy cannon therefore shattered siege walls like Harfleur (1415) and Castillon (1453) far sooner than they reshaped field battles before 1500.</p>",
           "level_4": "Combat changed sharply as longbows, schiltrons, and cannon cut cavalry ratios from one-quarter to roughly one-tenth, though feudal social hierarchy still kept noble lords in command.",
           "isReversed": false,
           "concept_widget": {
@@ -649,7 +649,7 @@
             "title": "Continuity and Change in English Warfare, 1250–1500",
             "placement": "stage",
             "continuity_anchor": "High social rank still decided army command, as kings trusted wealthy landowners to lead retainers.",
-            "prose_hash": "aa45c5584c39"
+            "prose_hash": "fe56a276e613"
           }
         }
       ],
@@ -8759,7 +8759,7 @@
           "src": "/images/warfare_british_society/l07_src_a_hollar_london_1647.jpg",
           "image_alt": "Detailed 1647 panoramic etching by Wenceslaus Hollar looking across River Thames toward London Bridge and St Pauls",
           "caption": "Wenceslaus Hollar’s 1647 Long View of London: the capital mobilised tens of thousands of citizens in 1643 to ring itself in earthen forts (Public Domain).",
-          "target_stage": 2,
+          "target_stage": 1,
           "evidential_move": "Connects London's Commerce to Parliament's Finances",
           "story_bridge": "Stage 2 noted Westminster drew regular taxes from London's banks and ports; Hollar's 1647 panorama reveals the vast commercial capital behind Parliament's war chest."
         },
@@ -10109,7 +10109,7 @@
           "content": "The foot on either side hardly saw each other till they were within shot, and so only made one volley; our falling in with sword and butt end of the musket did notable execution until their horse fell upon our bare flanks.",
           "studio_audio": "/audio/sources/warfare_british_society/lesson_8_sC.mp3",
           "studio_voice_label": "Sir Edward Walker (Royalist) on…",
-          "target_stage": 3,
+          "target_stage": 2,
           "evidential_move": "Corroborates Brutal Close Combat From Royalists",
           "story_bridge": "Matching Stage 3's account of one volley before musket-butt melee, Royalist secretary Sir Edward Walker confirms the fierce centre clash before cavalry struck their flanks."
         },
@@ -12509,10 +12509,10 @@
           "act_title": "Stage 1: Volunteer Recruitment, Harsh Discipline & Purchased Ranks — Why did British recruitment and leadership face criticism before 1870?",
           "paragraphs": [
             "<span class=\"para-ref\">[1.1]</span> Before 1870, Britain avoided conscription and relied on volunteer <strong>recruitment</strong>. Recruiting sergeants tricked poor men into twenty-one years (later twelve years) inside grim barracks, keeping redcoat conditions miserable. Harsh flogging, low pay, and heavy barrack drinking bred rough reputations.",
-            "<span class=\"para-ref\">[1.2]</span> Worse still, aristocratic officer command stayed blocked by wealth. Dukes simply bought army commissions openly with thousands of pounds—an amateur command exposed badly in Crimean humiliation and Indian Mutiny shocks before Prussia’s rapid industrialised victory over France."
+            "<span class=\"para-ref\">[1.2]</span> Worse still, aristocratic officer command stayed blocked by wealth. Wealthy gentlemen bought army commissions openly for thousands of pounds, shutting out poorer military talent. This amateur system stood exposed in Crimean humiliation, the Indian Mutiny, and Prussia’s rapid industrialised victory over France."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 1870, Britain avoided conscription and relied on volunteer <strong>recruitment</strong>. Recruiting sergeants tricked poor men into twenty-one years (later twelve years) inside grim barracks, keeping redcoat conditions miserable. Harsh flogging, low pay, and heavy barrack drinking bred rough reputations.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Worse still, aristocratic officer command stayed blocked by wealth. Wealthy gentlemen bought army commissions openly for thousands of pounds—an amateur system that shut out poor talent and stood exposed in Crimean humiliation and Indian Mutiny shocks before Prussia’s rapid industrialised victory over France.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 1870, Britain avoided conscription and relied on volunteer <strong>recruitment</strong>. Recruiting sergeants tricked poor men into twenty-one years (later twelve years) inside grim barracks, keeping redcoat conditions miserable. Harsh flogging, low pay, and heavy barrack drinking bred rough reputations.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Worse still, aristocratic officer command stayed blocked by wealth. Wealthy gentlemen bought army commissions openly for thousands of pounds—an amateur system that shut out poor talent and stood exposed in Crimean humiliation and Indian Mutiny shocks before Prussia’s rapid industrialised victory over France.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 1870, Britain avoided conscription and relied on volunteer <strong>recruitment</strong>. Recruiting sergeants tricked poor men into twenty-one years (later twelve years) inside grim barracks, keeping redcoat conditions miserable. Harsh flogging, low pay, and heavy barrack drinking bred rough reputations.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Worse still, aristocratic officer command stayed blocked by wealth. Wealthy gentlemen bought army commissions openly for thousands of pounds, shutting out poorer military talent. This amateur system stood exposed in Crimean humiliation, the Indian Mutiny, and Prussia’s rapid industrialised victory over France.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Before 1870, Britain avoided conscription and relied on volunteer <strong>recruitment</strong>. Recruiting sergeants tricked poor men into twenty-one years (later twelve years) inside grim barracks, keeping redcoat conditions miserable. Harsh flogging, low pay, and heavy barrack drinking bred rough reputations.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Worse still, aristocratic officer command stayed blocked by wealth. Wealthy gentlemen bought army commissions openly for thousands of pounds, shutting out poorer military talent. This amateur system stood exposed in Crimean humiliation, the Indian Mutiny, and Prussia’s rapid industrialised victory over France.</p>",
           "level_4": "Before 1870, poor soldiers tricked into taking the King’s Shilling signed up for twenty-one years on low pay under brutal flogging, while untrained aristocrats bought senior officer commissions with cash.",
           "isReversed": false,
           "image": "/images/warfare_british_society/l10_b1_edward_cardwell.jpg",
@@ -12878,7 +12878,7 @@
           "content": "In Manchester recruitment rooms, out of eleven thousand eager young city volunteers coming forward to serve against the Boers, eight thousand failed the basic medical test for chest size, bad teeth, or stunted legs.",
           "studio_audio": "/audio/sources/warfare_british_society/lesson_10_sD.mp3",
           "studio_voice_label": "Recruitment Poster / Testimony o…",
-          "target_stage": 5,
+          "target_stage": 3,
           "evidential_move": "Connects Boer Recruitment Failure to Reform",
           "story_bridge": "Stage 5 noted over half of working-class Boer War volunteers failed basic fitness checks; these Manchester figures show how slum poverty suddenly alarmed national politicians."
         },
@@ -19468,7 +19468,7 @@
           "src": "/images/warfare_british_society/l15_src_a_somme_trench_mud.jpg",
           "image_alt": "Archival Imperial War Museum photograph showing British soldiers struggling beside a horse-drawn water cart after a horse slipped off a brushwood track into axle-deep mud at St Eloi, August 1917",
           "caption": "British troops beside a horse-drawn water cart whose horse has slipped off a brushwood track into axle-deep mud at St Eloi (August 1917): mud crippled supply lines on both the Somme and Passchendaele (IWM Q 5943, Public Domain).",
-          "target_stage": 4,
+          "target_stage": 3,
           "evidential_move": "Illustrates Mud Crippling Five-Month Advances",
           "story_bridge": "Stage 4 weighed Haig's costly autumn assaults to advance barely six miles; this 1917 water-cart photograph reveals how shell-shattered clay turned every offensive into mud."
         },
@@ -22157,7 +22157,7 @@
           "content": "My mum wouldn’t let us go away to strangers down in Devon after my brother came back crying with chilblains; anyway, who would help Dad rescue our street furniture and put out small incendiaries along Wapping docks?",
           "studio_audio": "/audio/sources/warfare_british_society/lesson_17_sA.mp3",
           "studio_voice_label": "Wapping Boy \"Dead End Kids\" Resi…",
-          "target_stage": 3,
+          "target_stage": 2,
           "evidential_move": "Explains Why East End Youths Stayed",
           "story_bridge": "Stage 3 showed homesickness and rural host clashes driving half of London's evacuees home; this Wapping teenager explains why family loyalty kept youths on the docks."
         },
@@ -22209,7 +22209,7 @@
           "content": "We stood lined up along the village hall wall while rich ladies walked down eyeing us like cattle at market, choosing clean tall girls first while we little East End sisters clung tight together terrified we’d be split up.",
           "studio_audio": "/audio/sources/warfare_british_society/lesson_17_sC.mp3",
           "studio_voice_label": "Evacuee Peggy Terry Recalls Arri…",
-          "target_stage": 4,
+          "target_stage": 3,
           "evidential_move": "Links Rural Rejection to Stay-Put Precautions",
           "story_bridge": "Alongside shelter failures in Stage 4, Peggy Terry's memory of cruel village billeting explains why returning children pushed East End families into flawed local refuges."
         },
@@ -22903,7 +22903,7 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 7",
-            "question": "2(b). Study Source C. How could you follow up Source C to find out more about air-raid shelter difficulties facing civilians in the East End of London? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
+            "question": "2(b). Study Source C. How could you follow up Source C to find out more about air-raid shelter difficulties facing civilians in the East End of London? Complete all four parts: (i) Detail in Source C that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
             "followup_rows": {
               "detail": "“three hundred Anderson shelters in South Poplar have filled knee-deep with water”",
               "question_ask": "Did other East End boroughs like Stepney and West Ham suffer similar Anderson shelter flooding or garden shortages, forcing people into street refuges?",
@@ -25910,7 +25910,7 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 15",
-            "question": "2(b). Study Source E. How could you follow up Source E to find out more about the causes and public reaction to the Bethnal Green shelter disaster (1943)? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
+            "question": "2(b). Study Source E. How could you follow up Source E to find out more about the causes and public reaction to the Bethnal Green shelter disaster (1943)? Complete all four parts: (i) Detail in Source E that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
             "followup_rows": {
               "detail": "“ARP marshals locked outer barriers too late and hundreds died”",
               "question_ask": "Did locked barriers cause the Bethnal Green crash, or were dim lighting, absent steel rails, and Victoria Park anti-aircraft rocket fire responsible?",
@@ -26665,7 +26665,7 @@
           "src": "/images/warfare_british_society/l20_src_a_holland_house_library.jpg",
           "image_alt": "Iconic 1940 photograph showing three British men standing calmly browsing intact bookshelves inside roofless splintered Holland House library",
           "caption": "Famous 1940 photograph inside bombed-out Holland House library in Kensington showing Londoners calmly selecting books amidst ceiling beams (Public Domain).",
-          "target_stage": 2,
+          "target_stage": 1,
           "evidential_move": "Contrasts Blitz-Spirit Image With Class Geography",
           "story_bridge": "Stage 2 showed Londoners keeping businesses and routines running amidst rubble; this staged Kensington library photograph captures calm cultural resilience alongside hidden class disparities."
         },
@@ -27415,7 +27415,7 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 19",
-            "question": "2(b). Study Source C. How could you follow up Source C to find out more about the scale of disruption to West End leisure and everyday commuting during the 1940–41 Blitz? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
+            "question": "2(b). Study Source C. How could you follow up Source C to find out more about the scale of disruption to West End leisure and everyday commuting during the 1940–41 Blitz? Complete all four parts: (i) Detail in Source C that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
             "followup_rows": {
               "detail": "“sharp resentment targets uneven West End hotel shelters and looting of bombed furniture shops”",
               "question_ask": "Did working-class commuters and blackout pedestrians experience widespread resentment, blackout crime, and pub/dancehall changes across different boroughs?",
@@ -28925,7 +28925,7 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 23",
-            "question": "2(b). Study Source C. How could you follow up Source C to find out more about how successfully working-class East London boroughs without gardens adopted ‘Dig for Victory’? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
+            "question": "2(b). Study Source C. How could you follow up Source C to find out more about how successfully working-class East London boroughs without gardens adopted ‘Dig for Victory’? Complete all four parts: (i) Detail in Source C that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
             "followup_rows": {
               "detail": "“people complain seeds cost dearly and soil near old bricks takes backbreaking digging”",
               "question_ask": "Did East End groups in places like Victoria Park and Bethnal Green clear bomb rubble and grow substantial vegetables or raise pigs?",
@@ -30425,7 +30425,7 @@
             "marks": 4,
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 27",
-            "question": "2(b). Study Source C. How could you follow up Source C to find out more about how civilians in London reacted to censored news of shelter disasters and bombing raids? Complete all four parts: (i) Detail in Source B that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
+            "question": "2(b). Study Source C. How could you follow up Source C to find out more about how civilians in London reacted to censored news of shelter disasters and bombing raids? Complete all four parts: (i) Detail in Source C that I would follow up; (ii) Question I would ask; (iii) What type of source I could use; (iv) How this might help answer my question. [4 marks]",
             "followup_rows": {
               "detail": "“editors knew exact D-Notice secrets never to print, such as exact V2 rocket streets or Bethnal Green crowd tolls”",
               "question_ask": "Did withholding exact disaster figures and V2 streets calm Londoners, or did it cause anger, cynicism, and shelter rumours?",

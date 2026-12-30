@@ -816,13 +816,13 @@
         {
           "type": "youtube",
           "url": "https://www.youtube.com/watch?v=TMYcLVDAeD4",
-          "title": "The Cold War: Ideological Differences | I'm Stuck GCSE History",
+          "title": "The Cold War: Ideological Differences | I'm Stuck History",
           "duration": "5 mins 37 secs",
           "pathway": "Starter Hook",
           "teacher_guidance": "Direct contrast of the opposing ideological, political, and economic pillars of the USA and USSR: liberal democracy and free markets versus Marxist-Leninist command economy. Recommended Watch Window: 00:00–04:15 • Lesson Phase: Quick Starter Check (0–3m). Tone Alert: Fast, accessible animated educational summary comparing democratic capitalism and totalitarian communism.",
           "viewing_task": "<ol><li><strong>[01:10] Quick Check:</strong> What were the fundamental political differences between the democratic multi-party system of the USA and the one-party communist state of the USSR?</li><li><strong>[03:20] Hinge Question:</strong> Why did the economic philosophy of free-market capitalism (private profit and competition) make long-term peaceful coexistence with Soviet state-directed communism fundamentally impossible?</li></ol>",
           "model_answer": "<ol><li><strong>Quick Check:</strong> The USA operated as a liberal democracy with free, multi-party elections, freedom of speech, and constitutional civil rights. In contrast, the USSR was a totalitarian one-party state governed exclusively by the Communist Party (CPSU), where political dissent was outlawed, media was strictly censored, and the secret police (NKVD/KGB) eliminated opposition.</li><li><strong>Hinge Question:</strong> Capitalist ideology required free trade, private property, and open international markets to thrive, while Marxist-Leninist ideology taught that capitalism was an inherently exploitative system destined to collapse and that communism must actively spread worldwide. Each superpower saw the other's existence as an existential, irreconcilable threat to its own survival.</li></ol>",
-          "channel": "I'm Stuck - GCSE and A-Level Revision",
+          "channel": "I'm Stuck - History Revision",
           "block_index": 2,
           "moment": "After Block 2"
         },
@@ -2479,18 +2479,6 @@
           "act_title": "Stage 3: Potsdam Leadership Transition — How did Truman and Attlee alter diplomacy with Stalin at Potsdam?",
           "date_badge": "July 1945",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Roosevelt died in April 1945, putting blunt Vice-President <strong>Harry S. Truman</strong> in the White House. Days later, Truman scolded Soviet envoy Vyacheslav Molotov over broken Polish vows.</p><p class=\"prose-p\">When leaders met at <strong>Potsdam</strong> near ruined Berlin in July, British voters changed the table too. Labour’s <strong>Clement Attlee</strong> took Churchill’s seat after winning Britain’s general election. With the common Nazi foe gone, wartime unity vanished as only Stalin stayed from Yalta to face new rivals.</p>",
-          "sources": []
-        },
-        {
-          "act": 4,
-          "title": "The Trinity Test and Truman’s Atomic Diplomatic Leverage",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> A coded wire reached Truman at Potsdam on 16 July 1945: the <strong>Trinity nuclear test</strong> had worked in New Mexico. Armed with America’s atomic edge, Truman grew much firmer across the table.</p><p class=\"prose-p\">On 24 July, Truman told Stalin lightly that America held “a new weapon of unusual destructive force”. Stalin kept calm because <strong>Soviet spies</strong> inside the US bomb team had already warned him. Even so, hiding the weapon convinced Moscow that Washington meant to threaten Russia.</p>",
-          "act_title": "Stage 4: The Trinity Test and Atomic Leverage — Why did Truman’s atomic warning at Potsdam deepen Stalin’s suspicion?",
-          "date_badge": "July 1945",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> A coded wire reached Truman at Potsdam on 16 July 1945: the <strong>Trinity nuclear test</strong> had worked in New Mexico. Armed with America’s atomic edge, Truman grew much firmer across the table.</p><p class=\"prose-p\">On 24 July, Truman told Stalin lightly that America held “a new weapon of unusual destructive force”. Stalin kept calm because <strong>Soviet spies</strong> inside the US bomb team had already warned him. Even so, hiding the weapon convinced Moscow that Washington meant to threaten Russia.</p>",
-          "image": "/images/gcse_cold_war/kt1/cw_l1_b4_trinity_fireball_july_1945.jpg",
-          "image_alt": "High-speed Los Alamos photograph capturing the glowing hemispherical atomic fireball dome 0.016 seconds after detonation on the New Mexico desert floor during the Trinity nuclear test on 16 July 1945",
-          "caption": "The Trinity Atomic Test Fireball at 0.016 Seconds, New Mexico (16 July 1945, Berlyn Brixner, Los Alamos National Laboratory): Detonated on the eve of Potsdam, America’s secret weapon stiffened Truman’s diplomacy when he hinted to Stalin on 24 July about \"a new weapon of unusual destructive force\".",
           "sources": [
             {
               "id": "cw_l2_src_d",
@@ -2515,10 +2503,23 @@
               },
               "studio_audio": "/audio/sources/cold_war/lesson_2_sD.mp3",
               "studio_voice_label": "The Atomic Bomb and Truman’s Pot…",
-              "target_stage": 4,
+              "target_stage": 3,
               "evidential_move": "Uncovers Nuclear Leverage at Potsdam",
               "story_bridge": "Written right after the Trinity nuclear test worked, Truman’s diary reveals how atomic power stiffened his bargaining stance across the Potsdam table."
-            },
+            }
+          ]
+        },
+        {
+          "act": 4,
+          "title": "The Trinity Test and Truman’s Atomic Diplomatic Leverage",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> A coded wire reached Truman at Potsdam on 16 July 1945: the <strong>Trinity nuclear test</strong> had worked in New Mexico. Armed with America’s atomic edge, Truman grew much firmer across the table.</p><p class=\"prose-p\">On 24 July, Truman told Stalin lightly that America held “a new weapon of unusual destructive force”. Stalin kept calm because <strong>Soviet spies</strong> inside the US bomb team had already warned him. Even so, hiding the weapon convinced Moscow that Washington meant to threaten Russia.</p>",
+          "act_title": "Stage 4: The Trinity Test and Atomic Leverage — Why did Truman’s atomic warning at Potsdam deepen Stalin’s suspicion?",
+          "date_badge": "July 1945",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> A coded wire reached Truman at Potsdam on 16 July 1945: the <strong>Trinity nuclear test</strong> had worked in New Mexico. Armed with America’s atomic edge, Truman grew much firmer across the table.</p><p class=\"prose-p\">On 24 July, Truman told Stalin lightly that America held “a new weapon of unusual destructive force”. Stalin kept calm because <strong>Soviet spies</strong> inside the US bomb team had already warned him. Even so, hiding the weapon convinced Moscow that Washington meant to threaten Russia.</p>",
+          "image": "/images/gcse_cold_war/kt1/cw_l1_b4_trinity_fireball_july_1945.jpg",
+          "image_alt": "High-speed Los Alamos photograph capturing the glowing hemispherical atomic fireball dome 0.016 seconds after detonation on the New Mexico desert floor during the Trinity nuclear test on 16 July 1945",
+          "caption": "The Trinity Atomic Test Fireball at 0.016 Seconds, New Mexico (16 July 1945, Berlyn Brixner, Los Alamos National Laboratory): Detonated on the eve of Potsdam, America’s secret weapon stiffened Truman’s diplomacy when he hinted to Stalin on 24 July about \"a new weapon of unusual destructive force\".",
+          "sources": [
             {
               "id": "cw_l2_src_e",
               "letter": "E",
@@ -2612,7 +2613,7 @@
           "title": "The Three Conferences: Superpower Relations | The History Teacher",
           "duration": "6 mins 55 secs",
           "pathway": "Enquiry Evidence",
-          "teacher_guidance": "Detailed comparison between the Yalta and Potsdam conferences: Roosevelt's death, Churchill's electoral defeat, Truman's \"atomic diplomacy\", and the breakdown of allied cooperation. Recommended Watch Window: 01:00–06:15 • Lesson Phase: Guided Instruction & Archival Investigation. Tone Alert: Structured GCSE syllabus breakdown with archival photographs and conference documents.",
+          "teacher_guidance": "Detailed comparison between the Yalta and Potsdam conferences: Roosevelt's death, Churchill's electoral defeat, Truman's \"atomic diplomacy\", and the breakdown of allied cooperation. Recommended Watch Window: 01:00–06:15 • Lesson Phase: Guided Instruction & Archival Investigation. Tone Alert: Structured Year 9 syllabus breakdown with archival photographs and conference documents.",
           "viewing_task": "<ol><li><strong>[01:45] Recall:</strong> Name the two major Western leadership changes that occurred between the Yalta Conference (February 1945) and the Potsdam Conference (July–August 1945).</li><li><strong>[03:30] Explain:</strong> How did President Harry S. Truman's notification to Stalin at Potsdam that the US had successfully detonated an atomic bomb (the Trinity test) heighten Soviet suspicion and accelerate the nuclear arms race?</li><li><strong>[05:40] Challenge:</strong> Evaluate why Potsdam marked the formal end of the Grand Alliance: why were the Allies unable to agree on reparations and the permanent political future of Germany?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> Franklin D. Roosevelt died and was succeeded by Harry S. Truman; Winston Churchill lost the British general election midway through the conference and was replaced by Clement Attlee.</li><li><strong>Explain:</strong> Truman deliberately hinted to Stalin about a \"new weapon of extraordinary destructive power\" to intimidate him into political concessions in Poland and Eastern Europe. Stalin, whose spy network (including Klaus Fuchs) had already informed him of the Manhattan Project, viewed Truman's atomic diplomacy as nuclear blackmail, immediately ordering Soviet physicists to accelerate their own atomic bomb programme at all costs.</li><li><strong>Challenge:</strong> Stalin demanded devastating reparations ($20 billion, half to the USSR) and wanted Germany stripped of all industrial capacity to permanently prevent German resurgence. Truman and Attlee, mindful of how the harsh Treaty of Versailles had fostered Nazism and determined not to subsidise starving German civilians, insisted that each power take reparations primarily from its own occupation zone, permanently splitting Germany into capitalist and communist halves.</li></ol>",
           "channel": "The History Teacher",
@@ -2733,7 +2734,7 @@
           },
           "studio_audio": "/audio/sources/cold_war/lesson_2_sD.mp3",
           "studio_voice_label": "The Atomic Bomb and Truman’s Pot…",
-          "target_stage": 4,
+          "target_stage": 3,
           "evidential_move": "Uncovers Nuclear Leverage at Potsdam",
           "story_bridge": "Written right after the Trinity nuclear test worked, Truman’s diary reveals how atomic power stiffened his bargaining stance across the Potsdam table."
         },
@@ -4582,7 +4583,7 @@
           "title": "The Berlin Blockade and Airlift | The History Teacher",
           "duration": "6 mins 45 secs",
           "pathway": "Enquiry Evidence",
-          "teacher_guidance": "Deconstructs the first major military standoff of the Cold War: Bizonia, the introduction of the Deutsche Mark, Stalin's land blockade of West Berlin, Operation Plainfare/Vittles, and the founding of NATO (1949). Recommended Watch Window: 00:45–05:50 • Lesson Phase: Guided Instruction & Archival Investigation. Tone Alert: Structured GCSE syllabus breakdown with newsreel footage of C-47 and C-54 transport planes.",
+          "teacher_guidance": "Deconstructs the first major military standoff of the Cold War: Bizonia, the introduction of the Deutsche Mark, Stalin's land blockade of West Berlin, Operation Plainfare/Vittles, and the founding of NATO (1949). Recommended Watch Window: 00:45–05:50 • Lesson Phase: Guided Instruction & Archival Investigation. Tone Alert: Structured Year 9 syllabus breakdown with newsreel footage of C-47 and C-54 transport planes.",
           "viewing_task": "<ol><li><strong>[01:15] Recall:</strong> What Western economic reform in June 1948 directly prompted Stalin to sever all road, rail, and barge access routes between West Germany and West Berlin?</li><li><strong>[03:20] Explain:</strong> Explain the logistical scale and tactical brilliance of the Anglo-American Berlin Airlift (Operation Plainfare / Vittles): how did the Allies supply 2.5 million citizens for eleven months without firing a shot?</li><li><strong>[05:10] Challenge:</strong> Evaluate the long-term geopolitical consequences of the Berlin Blockade: how did Stalin's failed gamble lead directly to the permanent partition of Germany and the creation of NATO?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> The Western Allies merged their zones (creating Bizonia/Trizonia) and introduced a stable new currency, the <em>Deutsche Mark</em>, into West Germany and West Berlin without Soviet approval.</li><li><strong>Explain:</strong> The US Air Force and British RAF flew round-the-clock air corridors guaranteed by 1945 treaties. At the peak of the airlift, a cargo plane landed at Tempelhof or Gatow airport every 90 seconds, delivering over 2.3 million tons of food, flour, coal, and medical supplies in 278,000 flights. By relying purely on air transport, the Allies put the moral burden of firing the first shot on Stalin, who backed down and lifted the blockade in May 1949.</li><li><strong>Challenge:</strong> Stalin's aggressive intimidation backfired completely. It accelerated the formal creation of the Federal Republic of Germany (West Germany, FRG) in May 1949, followed by the Soviet creation of the German Democratic Republic (East Germany, GDR) in October 1949. Crucially, fear of Soviet military aggression convinced twelve Western nations to form the North Atlantic Treaty Organization (NATO) in April 1949, committing the US to military defence of Western Europe under Article 5.</li></ol>",
           "channel": "The History Teacher",
@@ -6418,33 +6419,6 @@
               "target_stage": 4,
               "evidential_move": "Contrasts Surface Photo With Crew Testimony",
               "story_bridge": "Surfacing beneath a US Navy helicopter, submarine B-59 looks trapped from above, yet only Soviet crew testimony reveals how Arkhipov halted a nuclear torpedo."
-            },
-            {
-              "id": "cw_l4_src_e",
-              "letter": "E",
-              "type": "written",
-              "title": "Source E (Cuban Diplomatic Telegram): Fidel Castro to Nikita Khrushchev (26 October 1962)",
-              "text": "“If the second variant takes place and the imperialists invade Cuba with the aim of occupying it... the Soviet Union must never allow circumstances in which the imperialists could carry out a nuclear first strike against it... that would be the moment to eliminate this danger forever, in an act of the most legitimate self-defense.”",
-              "caption": "Urgent ciphered telegram sent by Cuban leader Fidel Castro to Soviet Premier Nikita Khrushchev on \"Black Saturday\", 26 October 1962, at the climax of the Cuban Missile Crisis.",
-              "citation": "Telegram from Fidel Castro to N.S. Khrushchev (26 October 1962), Wilson Center Digital Archive, Document 114501 (Foreign Government Document / UK CDPA 1988 s.30(1ZA), 55 words).",
-              "provenance": "Dictated in Havana during the night of 26–27 October 1962 as US invasion preparations peaked, and transmitted via the Soviet Embassy in Havana.",
-              "context": "Most accounts of the 13 days focus exclusively on Washington and Moscow, leaving out Cuba’s own leadership and population. Expecting an imminent US invasion, Castro sent this desperate telegram urging Khrushchev to launch a pre-emptive nuclear strike if US troops landed—shocking Moscow into seeking a rapid deal with Kennedy.",
-              "question": "Why was Fidel Castro willing to urge a nuclear response during the crisis even though Cuba itself faced total destruction?",
-              "disciplinary_focus": "CUBAN PERSPECTIVE & BRINKMANSHIP",
-              "question_badge": "Source Inference",
-              "model_answer": "Castro believed a full-scale US invasion to overthrow his revolution was imminent and regarded nuclear retaliation as \"legitimate self-defense\" against American imperialism. Ironically, his willingness to risk nuclear war alarmed Khrushchev and pushed Moscow toward a quick compromise with Kennedy.",
-              "source_context": "Declassified after the Cold War, Castro’s telegram restores Cuban agency to Lesson 4 and shows why Khrushchev hurried to settle directly with Kennedy on 28 October.",
-              "teacher_notes": {
-                "source_context": "Declassified after the Cold War, Castro’s telegram restores Cuban agency to Lesson 4 and shows why Khrushchev hurried to settle directly with Kennedy on 28 October. **Class Discussion:** How did Castro’s view of the crisis on 26 October differ from Khrushchev’s priorities in Moscow?",
-                "hinge_question": "How did Castro’s view of the crisis on 26 October differ from Khrushchev’s priorities in Moscow?"
-              },
-              "author": "Fidel Castro (Prime Minister of Cuba)",
-              "date": "26 October 1962",
-              "studio_audio": "/audio/sources/cold_war/lesson_4_sE.mp3",
-              "studio_voice_label": "Fidel Castro to Nikita Khrushche…",
-              "target_stage": 4,
-              "evidential_move": "Restores Cuban Agency During Nuclear Climax",
-              "story_bridge": "Cabled on Black Saturday, Castro’s readiness to urge nuclear retaliation horrified Khrushchev and pushed Moscow toward settling quickly with Washington."
             }
           ],
           "pair_bridge": "Submarine nuclear veto vs Havana’s telegram"
@@ -6481,7 +6455,35 @@
             "discussion_prompt": "Why did thirteen days of nuclear terror produce faster communication treaties than years of polite summits?",
             "prose_hash": "d70e92969790"
           },
-          "sources": []
+          "sources": [
+            {
+              "id": "cw_l4_src_e",
+              "letter": "E",
+              "type": "written",
+              "title": "Source E (Cuban Diplomatic Telegram): Fidel Castro to Nikita Khrushchev (26 October 1962)",
+              "text": "“If the second variant takes place and the imperialists invade Cuba with the aim of occupying it... the Soviet Union must never allow circumstances in which the imperialists could carry out a nuclear first strike against it... that would be the moment to eliminate this danger forever, in an act of the most legitimate self-defense.”",
+              "caption": "Urgent ciphered telegram sent by Cuban leader Fidel Castro to Soviet Premier Nikita Khrushchev on \"Black Saturday\", 26 October 1962, at the climax of the Cuban Missile Crisis.",
+              "citation": "Telegram from Fidel Castro to N.S. Khrushchev (26 October 1962), Wilson Center Digital Archive, Document 114501 (Foreign Government Document / UK CDPA 1988 s.30(1ZA), 55 words).",
+              "provenance": "Dictated in Havana during the night of 26–27 October 1962 as US invasion preparations peaked, and transmitted via the Soviet Embassy in Havana.",
+              "context": "Most accounts of the 13 days focus exclusively on Washington and Moscow, leaving out Cuba’s own leadership and population. Expecting an imminent US invasion, Castro sent this desperate telegram urging Khrushchev to launch a pre-emptive nuclear strike if US troops landed—shocking Moscow into seeking a rapid deal with Kennedy.",
+              "question": "Why was Fidel Castro willing to urge a nuclear response during the crisis even though Cuba itself faced total destruction?",
+              "disciplinary_focus": "CUBAN PERSPECTIVE & BRINKMANSHIP",
+              "question_badge": "Source Inference",
+              "model_answer": "Castro believed a full-scale US invasion to overthrow his revolution was imminent and regarded nuclear retaliation as \"legitimate self-defense\" against American imperialism. Ironically, his willingness to risk nuclear war alarmed Khrushchev and pushed Moscow toward a quick compromise with Kennedy.",
+              "source_context": "Declassified after the Cold War, Castro’s telegram restores Cuban agency to Lesson 4 and shows why Khrushchev hurried to settle directly with Kennedy on 28 October.",
+              "teacher_notes": {
+                "source_context": "Declassified after the Cold War, Castro’s telegram restores Cuban agency to Lesson 4 and shows why Khrushchev hurried to settle directly with Kennedy on 28 October. **Class Discussion:** How did Castro’s view of the crisis on 26 October differ from Khrushchev’s priorities in Moscow?",
+                "hinge_question": "How did Castro’s view of the crisis on 26 October differ from Khrushchev’s priorities in Moscow?"
+              },
+              "author": "Fidel Castro (Prime Minister of Cuba)",
+              "date": "26 October 1962",
+              "studio_audio": "/audio/sources/cold_war/lesson_4_sE.mp3",
+              "studio_voice_label": "Fidel Castro to Nikita Khrushche…",
+              "target_stage": 5,
+              "evidential_move": "Restores Cuban Agency During Nuclear Climax",
+              "story_bridge": "Cabled on Black Saturday, Castro’s readiness to urge nuclear retaliation horrified Khrushchev and pushed Moscow toward settling quickly with Washington."
+            }
+          ]
         }
       ],
       "video": [
@@ -6651,7 +6653,7 @@
           "date": "26 October 1962",
           "studio_audio": "/audio/sources/cold_war/lesson_4_sE.mp3",
           "studio_voice_label": "Fidel Castro to Nikita Khrushche…",
-          "target_stage": 4,
+          "target_stage": 5,
           "evidential_move": "Restores Cuban Agency During Nuclear Climax",
           "story_bridge": "Cabled on Black Saturday, Castro’s readiness to urge nuclear retaliation horrified Khrushchev and pushed Moscow toward settling quickly with Washington."
         }
@@ -8308,7 +8310,32 @@
           "image": "/images/usa/kt3/usa_l10_b2_lbj_signing_tonkin_resolution_1964.jpg",
           "image_alt": "White House photograph of President Lyndon B. Johnson seated at a table flanked by the Stars and Stripes and presidential flag signing the Gulf of Tonkin Resolution into law on 10 August 1964",
           "caption": "Escalation Into Vietnam — President Lyndon B. Johnson Signing the Gulf of Tonkin Resolution (10 August 1964, Cecil Stoughton, NARA 192484): Following France’s 1954 defeat at Dien Bien Phu and Vietnam’s split at the 17th Parallel, the August 1964 Tonkin resolution gave Johnson sweeping authority to send over 500,000 U.S. troops.",
-          "sources": []
+          "sources": [
+            {
+              "id": "cw_l5_src_e",
+              "letter": "E",
+              "type": "visual",
+              "src": "/images/vietnam_war_tet_offensive_theater_map.png",
+              "image": "/images/vietnam_war_tet_offensive_theater_map.png",
+              "title": "Source E (Strategic Military Map): Nationwide Strikes of the Tet Offensive and the Ho Chi Minh Trail (1968)",
+              "caption": "Strategic theatre map plotting the coordinated Viet Cong and North Vietnamese assault across 100 cities, towns, and provincial capitals during the lunar new year holiday of Tet in January 1968.",
+              "citation": "United States Military Academy (West Point Department of History Cartographic Archive).",
+              "provenance": "Compiled by military historians at the Department of History, United States Military Academy at West Point, from declassified MACV combat logs.",
+              "context": "On 31 January 1968, during the Vietnamese lunar new year (Tet), over 80,000 communist troops launched coordinated surprise attacks across South Vietnam, even breaching the US Embassy in Saigon. While militarily crushed by US firepower, Tet shattered the American public's belief that victory was near.",
+              "question": "Why did the simultaneous strikes plotted on this map shock the American public and shatter confidence in US military leadership?",
+              "disciplinary_focus": "Strategic Topography & Psychological Turning Points",
+              "question_badge": "STRATEGIC TURNING POINT",
+              "model_answer": "It proved that despite years of bombing and over 500,000 US troops deployed, the communist forces retained the capability to strike every major urban centre in the country simultaneously.",
+              "source_context": "On 31 January 1968, during the Vietnamese lunar new year (Tet), over 80,000 communist troops launched coordinated surprise attacks across South Vietnam, even breaching the US Embassy in Saigon. While militarily crushed by US firepower, Tet shattered the American public's belief that victory was near.",
+              "teacher_notes": {
+                "source_context": "On 31 January 1968, during the Vietnamese lunar new year (Tet), over 80,000 communist troops launched coordinated surprise attacks across South Vietnam, even breaching the US Embassy in Saigon. While militarily crushed by US firepower, Tet shattered the American public's belief that victory was near. **Class Discussion:** The US military defeated the Viet Cong militarily during Tet. Why was the offensive still considered a catastrophic political and psychological defeat for the United States?",
+                "hinge_question": "The US military defeated the Viet Cong militarily during Tet. Why was the offensive still considered a catastrophic political and psychological defeat for the United States?"
+              },
+              "target_stage": 3,
+              "evidential_move": "Maps Simultaneous Strikes Breaking US Morale",
+              "story_bridge": "Plotting coordinated attacks across a hundred southern towns, this theatre map reveals how Tet shattered American claims that Vietnam victory was close."
+            }
+          ]
         },
         {
           "act": 4,
@@ -8432,30 +8459,6 @@
               "target_stage": 5,
               "evidential_move": "Reveals Nationalist Endurance Beneath B-52 Raids",
               "story_bridge": "Kept inside a bombed jungle clinic during 1968, Dr Trâm’s diary exposes the fierce anti-colonial conviction that wore down superpower military might."
-            },
-            {
-              "id": "cw_l5_src_e",
-              "letter": "E",
-              "type": "visual",
-              "src": "/images/vietnam_war_tet_offensive_theater_map.png",
-              "image": "/images/vietnam_war_tet_offensive_theater_map.png",
-              "title": "Source E (Strategic Military Map): Nationwide Strikes of the Tet Offensive and the Ho Chi Minh Trail (1968)",
-              "caption": "Strategic theatre map plotting the coordinated Viet Cong and North Vietnamese assault across 100 cities, towns, and provincial capitals during the lunar new year holiday of Tet in January 1968.",
-              "citation": "United States Military Academy (West Point Department of History Cartographic Archive).",
-              "provenance": "Compiled by military historians at the Department of History, United States Military Academy at West Point, from declassified MACV combat logs.",
-              "context": "On 31 January 1968, during the Vietnamese lunar new year (Tet), over 80,000 communist troops launched coordinated surprise attacks across South Vietnam, even breaching the US Embassy in Saigon. While militarily crushed by US firepower, Tet shattered the American public's belief that victory was near.",
-              "question": "Why did the simultaneous strikes plotted on this map shock the American public and shatter confidence in US military leadership?",
-              "disciplinary_focus": "Strategic Topography & Psychological Turning Points",
-              "question_badge": "STRATEGIC TURNING POINT",
-              "model_answer": "It proved that despite years of bombing and over 500,000 US troops deployed, the communist forces retained the capability to strike every major urban centre in the country simultaneously.",
-              "source_context": "On 31 January 1968, during the Vietnamese lunar new year (Tet), over 80,000 communist troops launched coordinated surprise attacks across South Vietnam, even breaching the US Embassy in Saigon. While militarily crushed by US firepower, Tet shattered the American public's belief that victory was near.",
-              "teacher_notes": {
-                "source_context": "On 31 January 1968, during the Vietnamese lunar new year (Tet), over 80,000 communist troops launched coordinated surprise attacks across South Vietnam, even breaching the US Embassy in Saigon. While militarily crushed by US firepower, Tet shattered the American public's belief that victory was near. **Class Discussion:** The US military defeated the Viet Cong militarily during Tet. Why was the offensive still considered a catastrophic political and psychological defeat for the United States?",
-                "hinge_question": "The US military defeated the Viet Cong militarily during Tet. Why was the offensive still considered a catastrophic political and psychological defeat for the United States?"
-              },
-              "target_stage": 5,
-              "evidential_move": "Maps Simultaneous Strikes Breaking US Morale",
-              "story_bridge": "Plotting coordinated attacks across a hundred southern towns, this theatre map reveals how Tet shattered American claims that Vietnam victory was close."
             }
           ],
           "pair_bridge": "Jungle surgeon’s diary vs Tet strike map"
@@ -8613,7 +8616,7 @@
             "source_context": "On 31 January 1968, during the Vietnamese lunar new year (Tet), over 80,000 communist troops launched coordinated surprise attacks across South Vietnam, even breaching the US Embassy in Saigon. While militarily crushed by US firepower, Tet shattered the American public's belief that victory was near. **Class Discussion:** The US military defeated the Viet Cong militarily during Tet. Why was the offensive still considered a catastrophic political and psychological defeat for the United States?",
             "hinge_question": "The US military defeated the Viet Cong militarily during Tet. Why was the offensive still considered a catastrophic political and psychological defeat for the United States?"
           },
-          "target_stage": 5,
+          "target_stage": 3,
           "evidential_move": "Maps Simultaneous Strikes Breaking US Morale",
           "story_bridge": "Plotting coordinated attacks across a hundred southern towns, this theatre map reveals how Tet shattered American claims that Vietnam victory was close."
         }
@@ -10114,7 +10117,35 @@
           "act_title": "Stage 3: Glasnost, Perestroika, and Ending Force — How did Glasnost, Perestroika, and ending force weaken Soviet control?",
           "date_badge": "1985–1988",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Fifty-four-year-old <strong>Mikhail Gorbachev</strong> took power in March 1985 hoping to save Soviet rule through bold change. He launched <strong>Glasnost</strong> to bring openness, lifting bans on free speech and critical news. Alongside it came <strong>Perestroika</strong>, letting small private firms open yet hurting state supply lines.</p><p class=\"prose-p\">Most of all, Gorbachev dropped the Brezhnev Doctrine. Nicknamed the <strong>Sinatra Doctrine</strong> after singer Frank Sinatra, his policy ended Red Army force abroad, letting millions demand free votes peacefully.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "cw_l6_src_c",
+              "letter": "C",
+              "type": "written",
+              "title": "Source C (Protest Leaflet): Leipzig Monday Demonstration Secret Leaflet (9 October 1989)",
+              "text": "“We are one people. Violence between us will leave eternal wounds. It is up to us today to prevent a further escalation of violence. Our future depends on that.”",
+              "caption": "Excerpt from a secretly printed leaflet distributed by peaceful demonstrators to East German police and fellow citizens in Leipzig on 9 October 1989.",
+              "citation": "Leipzig Monday Demonstration Leaflet (9 October 1989); quoted in Deutschland.de, \"German reunification: We are the people\" (Public Domain / UK CDPA 1988 s.30(1ZA), 29 words).",
+              "provenance": "Printed clandestinely and handed out in Leipzig around the Nikolaikirche as 70,000 unarmed citizens faced armed East German police and army units.",
+              "context": "On 9 October 1989, just months after China’s Tiananmen Square massacre, East German security forces stockpiled blood bags in Leipzig hospitals for a violent crackdown on Monday protesters. Roughly 70,000 unarmed citizens marched peacefully anyway, appealing directly to police not to shoot.",
+              "question": "Why was it vital for the Leipzig protesters on 9 October 1989 to appeal directly to East German police for non-violence?",
+              "disciplinary_focus": "GRASSROOTS NON-VIOLENT RESISTANCE",
+              "question_badge": "Author’s Purpose",
+              "model_answer": "Protesters knew the regime was ready to crush them with armed force, so reminding soldiers and police \"we are one people\" aimed to break the state’s willingness to shoot. When security forces held their fire that night, the East German dictatorship collapsed within weeks.",
+              "source_context": "Replacing a state magazine cartoon with an authentic grassroots protest leaflet shows pupils that ordinary East Germans—not just superpower summits—brought down the Berlin Wall.",
+              "teacher_notes": {
+                "source_context": "Replacing a state magazine cartoon with an authentic grassroots protest leaflet shows pupils that ordinary East Germans—not just superpower summits—brought down the Berlin Wall. **Class Discussion:** Why did the peaceful outcome of the 9 October Leipzig march prove to be a decisive turning point before 9 November 1989?",
+                "hinge_question": "Why did the peaceful outcome of the 9 October Leipzig march prove to be a decisive turning point before 9 November 1989?"
+              },
+              "author": "Anonymous Protesters, Leipzig Monday Demonstration",
+              "date": "9 October 1989",
+              "studio_audio": "/audio/sources/cold_war/lesson_6_sC.mp3",
+              "studio_voice_label": "Leipzig Monday Demonstration Sec…",
+              "target_stage": 3,
+              "evidential_move": "Credits Grassroots Non-Violence for Wall Fall",
+              "story_bridge": "Pressed quietly into policemen’s hands in Leipzig, this 1989 protest leaflet shows how peaceful citizens persuaded East German security forces not to shoot."
+            }
+          ],
           "plate_tabs": [
             {
               "label": "Geneva 1985",
@@ -10141,33 +10172,6 @@
           "date_badge": "1989–1990",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Change raced across Europe in June 1989 when Lech Wałęsa’s free union, <strong>Solidarity</strong>, swept Polish polls. In September, Hungary cut its Austrian border fence, letting thousands flee west while huge marches filled Leipzig streets.</p><p class=\"prose-p\">On 9 November 1989, East German spokesman Günter Schabowski fumbled on live TV, saying travel gates opened “at once, without delay”. Joyful crowds swarmed checkpoints, guards stood aside, and hammers broke the <strong>Berlin Wall</strong>, uniting Germany peacefully in 1990.</p>",
           "sources": [
-            {
-              "id": "cw_l6_src_c",
-              "letter": "C",
-              "type": "written",
-              "title": "Source C (Protest Leaflet): Leipzig Monday Demonstration Secret Leaflet (9 October 1989)",
-              "text": "“We are one people. Violence between us will leave eternal wounds. It is up to us today to prevent a further escalation of violence. Our future depends on that.”",
-              "caption": "Excerpt from a secretly printed leaflet distributed by peaceful demonstrators to East German police and fellow citizens in Leipzig on 9 October 1989.",
-              "citation": "Leipzig Monday Demonstration Leaflet (9 October 1989); quoted in Deutschland.de, \"German reunification: We are the people\" (Public Domain / UK CDPA 1988 s.30(1ZA), 29 words).",
-              "provenance": "Printed clandestinely and handed out in Leipzig around the Nikolaikirche as 70,000 unarmed citizens faced armed East German police and army units.",
-              "context": "On 9 October 1989, just months after China’s Tiananmen Square massacre, East German security forces stockpiled blood bags in Leipzig hospitals for a violent crackdown on Monday protesters. Roughly 70,000 unarmed citizens marched peacefully anyway, appealing directly to police not to shoot.",
-              "question": "Why was it vital for the Leipzig protesters on 9 October 1989 to appeal directly to East German police for non-violence?",
-              "disciplinary_focus": "GRASSROOTS NON-VIOLENT RESISTANCE",
-              "question_badge": "Author’s Purpose",
-              "model_answer": "Protesters knew the regime was ready to crush them with armed force, so reminding soldiers and police \"we are one people\" aimed to break the state’s willingness to shoot. When security forces held their fire that night, the East German dictatorship collapsed within weeks.",
-              "source_context": "Replacing a state magazine cartoon with an authentic grassroots protest leaflet shows pupils that ordinary East Germans—not just superpower summits—brought down the Berlin Wall.",
-              "teacher_notes": {
-                "source_context": "Replacing a state magazine cartoon with an authentic grassroots protest leaflet shows pupils that ordinary East Germans—not just superpower summits—brought down the Berlin Wall. **Class Discussion:** Why did the peaceful outcome of the 9 October Leipzig march prove to be a decisive turning point before 9 November 1989?",
-                "hinge_question": "Why did the peaceful outcome of the 9 October Leipzig march prove to be a decisive turning point before 9 November 1989?"
-              },
-              "author": "Anonymous Protesters, Leipzig Monday Demonstration",
-              "date": "9 October 1989",
-              "studio_audio": "/audio/sources/cold_war/lesson_6_sC.mp3",
-              "studio_voice_label": "Leipzig Monday Demonstration Sec…",
-              "target_stage": 4,
-              "evidential_move": "Credits Grassroots Non-Violence for Wall Fall",
-              "story_bridge": "Pressed quietly into policemen’s hands in Leipzig, this 1989 protest leaflet shows how peaceful citizens persuaded East German security forces not to shoot."
-            },
             {
               "id": "cw_l6_src_d",
               "letter": "D",
@@ -10373,7 +10377,7 @@
           "date": "9 October 1989",
           "studio_audio": "/audio/sources/cold_war/lesson_6_sC.mp3",
           "studio_voice_label": "Leipzig Monday Demonstration Sec…",
-          "target_stage": 4,
+          "target_stage": 3,
           "evidential_move": "Credits Grassroots Non-Violence for Wall Fall",
           "story_bridge": "Pressed quietly into policemen’s hands in Leipzig, this 1989 protest leaflet shows how peaceful citizens persuaded East German security forces not to shoot."
         },

@@ -931,7 +931,7 @@ export default {
           "question": "What can you infer from Source D about Truman’s attitude toward Stalin and the Soviet Union at Potsdam in July 1945?",
           "studio_audio": "/audio/sources/gcse_cold_war/lesson_1_sD.mp3",
           "studio_voice_label": "President Harry S. Truman’s Pots…",
-          "target_stage": 5,
+          "target_stage": 4,
           "evidential_move": "Exposes Private Atomic Leverage At Potsdam",
           "story_bridge": "Truman's private Potsdam diary shows how America's successful atomic test hardened his distrust of Stalin even before speaking openly."
         },
@@ -2476,7 +2476,7 @@ export default {
             "hinge_question": "Which famous 8,000-word American dispatch was written just thirteen days later directly in response to this speech?"
           },
           "question": "Why did Stalin’s 9 February 1946 Bolshoi speech (Source B) alarm policy-makers in Washington so deeply?",
-          "target_stage": 1,
+          "target_stage": 5,
           "evidential_move": "Captures Kremlin Speech Alarming Washington",
           "story_bridge": "Stalin's February 1946 Bolshoi speech claiming capitalism bred war prompted alarmed US officials to cable Moscow asking what the Kremlin wanted."
         },
@@ -2500,7 +2500,7 @@ export default {
           "question": "When cross-referenced with Source A, how does Source C show why US–Soviet distrust escalated so rapidly in 1946?",
           "studio_audio": "/audio/sources/gcse_cold_war/lesson_2_sC.mp3",
           "studio_voice_label": "Soviet Ambassador Nikolai Noviko…",
-          "target_stage": 2,
+          "target_stage": 1,
           "evidential_move": "Mirrors Western Fear In Moscow",
           "story_bridge": "Cross-referenced with Kennan's dispatch, Novikov's September 1946 telegram shows how Washington's bases convinced Stalin a tighter Eastern European buffer was vital."
         },
@@ -4138,7 +4138,7 @@ export default {
           "question": "What specific Western action in May 1955 does Source E cite to justify Khrushchev creating the Warsaw Pact?",
           "studio_audio": "/audio/sources/gcse_cold_war/lesson_3_sE.mp3",
           "studio_voice_label": "Preamble to the Warsaw Pact Trea…",
-          "target_stage": 5,
+          "target_stage": 4,
           "evidential_move": "Frames Warsaw Pact As Defensive Shield",
           "story_bridge": "Citing West Germany's entry into NATO in May 1955, Khrushchev justified binding seven Eastern Bloc armies beneath unified Soviet command."
         }
@@ -4321,7 +4321,7 @@ export default {
             "13,000 tons of coal and flour daily",
             "Tanks, heavy shells, and fighter jets",
             "Steel girders, cement, and warplanes",
-            "Gold bullion, banknotes, and grain seed"
+            "Gold reserves, banknotes, and grain seed"
           ],
           "answer": "13,000 tons of coal and flour daily",
           "a": "13,000 tons of coal and flour daily",
@@ -10549,7 +10549,7 @@ export default {
           "question": "When cross-referenced with Source A, what does Source D reveal about why summer summit diplomacy at Čierna nad Tisou and Bratislava broke down by mid-August 1968?",
           "studio_audio": "/audio/sources/gcse_cold_war/lesson_7_sD.mp3",
           "studio_voice_label": "Kremlin Transcript of Leonid Bre…",
-          "target_stage": 5,
+          "target_stage": 4,
           "evidential_move": "Captures Final Breakdown Before Invasion",
           "story_bridge": "Recorded days before Soviet tanks rolled in, Brezhnev's exasperated phone call exposes his final verdict that Dubček would never restore censorship."
         },
@@ -17062,7 +17062,7 @@ export default {
             "hinge_question": "Why had cautious State Department diplomats tried to cut the line \"tear down this wall\" from Reagan’s draft speech?"
           },
           "question": "Why did President Reagan choose the Brandenburg Gate (Source B) in June 1987 to test the sincerity of Gorbachev’s Glasnost?",
-          "target_stage": 4,
+          "target_stage": 2,
           "evidential_move": "Tests Soviet Openness At Divided Wall",
           "story_bridge": "Standing before West Berlin's Brandenburg Gate in June 1987, Reagan challenged Gorbachev to prove New Thinking meant real freedom in Europe."
         },

@@ -2140,7 +2140,7 @@ const unitData = {
           "context": "Burghley annotated Saxton’s county maps personally with notes on defensive coasts and local Catholic families.",
           "discussion_prompt": "Why was reliable geography vital for both local government and national security after 1570?",
           "src": "/images/aqa_elizabethan_england/l02_saxton_map_1579.jpg",
-          "target_stage": 5,
+          "target_stage": 1,
           "evidential_move": "Maps Shire Network Burghley Directed",
           "story_bridge": "Burghley kept Saxton’s county maps on hand to track coastal defences, muster lists, and the unpaid local elites running every shire."
         },
@@ -7535,7 +7535,7 @@ const unitData = {
           "question_type": "History from Below",
           "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_6_sA.mp3",
           "studio_voice_label": "Testimony of a London Silk-Weave…",
-          "target_stage": 3,
+          "target_stage": 2,
           "evidential_move": "Captures Young Workers Prioritising Penny Plays",
           "story_bridge": "Read this silk-weaver apprentice’s 1596 memory to understand why young Londoners risked beatings just to stand as penny groundlings."
         },
@@ -14568,7 +14568,7 @@ const unitData = {
           "discussion_prompt": "Did Elizabeth’s reluctance show weak indecisiveness or wise political caution about protecting monarchy itself?",
           "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_11_sD.mp3",
           "studio_voice_label": "Elizabeth Explains Her Hesitatio…",
-          "target_stage": 5,
+          "target_stage": 1,
           "evidential_move": "Reveals Royal Dread of Executing Queens",
           "story_bridge": "Read Elizabeth’s anguished 1586 reflection to understand why she stalled for months even after Mary’s Fotheringhay trial ended in guilt."
         },
@@ -17355,7 +17355,7 @@ const unitData = {
           "discussion_prompt": "Class Discussion: How far did private charities like Burghley’s 13-man almshouses need the 1597 and 1601 Poor Laws to tackle national 1590s poverty?",
           "studio_audio": "/audio/sources/aqa_elizabethan_england/lesson_13_sE.mp3",
           "studio_voice_label": "Poor Relief Act 1601 (43 Eliz. I)",
-          "target_stage": 4,
+          "target_stage": 5,
           "evidential_move": "Links Local Almshouse to National Poor Law",
           "story_bridge": "Read this 1601 Poor Law extract beside Burghley’s 1597 Stamford statutes to link local noble charity to national Elizabethan legislation."
         }

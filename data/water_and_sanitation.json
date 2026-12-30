@@ -795,34 +795,6 @@
               "target_stage": 2,
               "evidential_move": "Illustrates Roman Luxury In Elite Villas",
               "story_bridge": "Fishbourne Palace's dolphin mosaic reveals the lavish private bath suites supplied when Roman engineers piped fresh spring water into elite British villas."
-            },
-            {
-              "id": "water_l1_src_b",
-              "letter": "B",
-              "type": "visual",
-              "src": "/images/roman_lead_water_pipe_bath.jpg",
-              "image": "/images/roman_lead_water_pipe_bath.jpg",
-              "title": "Source B: Inscribed Roman Lead Water Pipe (Fistula) from Aquae Sulis (c.75 AD)",
-              "caption": "Excavated lead pipe stamped with imperial foundry inscriptions and soldered joints, recovered from the Roman Baths at Bath (Roman Baths Museum / Historic England).",
-              "author": "Imperial Roman Military Plumbing Corps",
-              "date": "c. 75 AD",
-              "question_badge": "HYDRAULIC METALLURGY & DISTRIBUTION",
-              "question": "What does this lead pipe reveal about Roman technical methods for distributing pressurised water in cities?",
-              "model_answer": "Source B shows a heavy lead pipe cast with imperial stamps and welded seams. This tells us the Romans engineered standardised plumbing networks to pipe fresh spring water under pressure directly to fountains, bathhouses, and private villas.",
-              "context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. Thousands of miles of lead pipe carried pressurised water beneath Roman streets across the Empire.",
-              "teacher_notes": {
-                "hinge_question": "Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
-                "source_context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. **Class Discussion:** Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
-                "provenance_breakdown": {
-                  "author": "Imperial Roman foundry craftsmen casting plumbing infrastructure.",
-                  "audience": "Municipal engineers and imperial administrative overseers.",
-                  "motive": "Supplying pressurized hot spring water to the public thermae at Aquae Sulis."
-                }
-              },
-              "source_context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy.",
-              "target_stage": 2,
-              "evidential_move": "Evidences Standardised Plumbing Behind Aqueduct Networks",
-              "story_bridge": "This stamped lead pipe from Aquae Sulis shows the soldered plumbing network used to distribute pressurised aqueduct water beneath Roman streets."
             }
           ],
           "image": "/images/ks3_was/was_l1_b1_pont_du_gard_aqueduct.jpg",
@@ -919,7 +891,36 @@
           "title": "Public Latrines, the Tersorium and the Lead Paradox",
           "theme_heading": "Public Latrines, the Tersorium and the Lead Paradox",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Even Rome’s grandest stone bathhouses and latrines spread hidden disease. At the <strong>Roman fort of Housesteads</strong> on Hadrian’s Wall, soldiers sat side by side on wooden toilet seats above flushing bath waste. Each man wiped with a shared sea sponge on a stick, called a <strong>tersorium</strong>, rinsed in a floor groove.</p><p class=\"prose-p\">Because firewood cost money, warm bath pools were rarely drained. Invisible <strong>gut worms</strong> and bloody stomach bugs spread easily from bather to bather. Worse still, water flowing through lead pipes caused slow <strong>lead poisoning</strong>, known as <strong>plumbism</strong>.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "water_l1_src_b",
+              "letter": "B",
+              "type": "visual",
+              "src": "/images/roman_lead_water_pipe_bath.jpg",
+              "image": "/images/roman_lead_water_pipe_bath.jpg",
+              "title": "Source B: Inscribed Roman Lead Water Pipe (Fistula) from Aquae Sulis (c.75 AD)",
+              "caption": "Excavated lead pipe stamped with imperial foundry inscriptions and soldered joints, recovered from the Roman Baths at Bath (Roman Baths Museum / Historic England).",
+              "author": "Imperial Roman Military Plumbing Corps",
+              "date": "c. 75 AD",
+              "question_badge": "HYDRAULIC METALLURGY & DISTRIBUTION",
+              "question": "What does this lead pipe reveal about Roman technical methods for distributing pressurised water in cities?",
+              "model_answer": "Source B shows a heavy lead pipe cast with imperial stamps and welded seams. This tells us the Romans engineered standardised plumbing networks to pipe fresh spring water under pressure directly to fountains, bathhouses, and private villas.",
+              "context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. Thousands of miles of lead pipe carried pressurised water beneath Roman streets across the Empire.",
+              "teacher_notes": {
+                "hinge_question": "Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
+                "source_context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy. **Class Discussion:** Why did the Romans continue using lead pipes even though writers like Vitruvius warned that lead water caused workers to become pale, sick, and poisoned?",
+                "provenance_breakdown": {
+                  "author": "Imperial Roman foundry craftsmen casting plumbing infrastructure.",
+                  "audience": "Municipal engineers and imperial administrative overseers.",
+                  "motive": "Supplying pressurized hot spring water to the public thermae at Aquae Sulis."
+                }
+              },
+              "source_context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy.",
+              "target_stage": 4,
+              "evidential_move": "Evidences Standardised Plumbing Behind Aqueduct Networks",
+              "story_bridge": "This stamped lead pipe from Aquae Sulis shows the soldered plumbing network used to distribute pressurised aqueduct water beneath Roman streets."
+            }
+          ],
           "image": "/images/ks3_was/was_l1_b3_housesteads_roman_latrine.jpg",
           "image_alt": "Excavated stone multi-seater communal latrine benches, central water basins, and deep perimeter sewer drainage channels at Housesteads Roman Fort on Hadrian’s Wall",
           "caption": "Excavated Roman Communal Latrine at Housesteads Fort (Vercovicium, Hadrian’s Wall): Soldiers sat side by side above running bathhouse wastewater while rinsing a shared sea sponge on a stick (tersorium) in the shallow stone floor channel.",
@@ -1833,7 +1834,7 @@
             }
           },
           "source_context": "Roman plumbers cast flat lead sheets and folded them into teardrop-shaped pipes (fistulae) soldered with lead-tin alloy.",
-          "target_stage": 2,
+          "target_stage": 4,
           "evidential_move": "Evidences Standardised Plumbing Behind Aqueduct Networks",
           "story_bridge": "This stamped lead pipe from Aquae Sulis shows the soldered plumbing network used to distribute pressurised aqueduct water beneath Roman streets."
         },
@@ -9718,7 +9719,7 @@
           "citation": "Mary Seacole, Wonderful Adventures of Mrs. Seacole in Many Lands (London: James Blackwood, 1857); Project MUSE / Internet Archive (Public Domain).",
           "studio_audio": "/audio/sources/water_and_sanitation/lesson_6_sB.mp3",
           "studio_voice_label": "Mary Seacole on Cholera Contagio…",
-          "target_stage": 4,
+          "target_stage": 1,
           "evidential_move": "Contrasts Practical Caribbean Insight With Professors",
           "story_bridge": "Mary Seacole's 1857 memoir shows Caribbean communities recognising cholera contagion years before European laboratories confirmed germs under microscopes."
         },

@@ -15135,7 +15135,36 @@ window.UNIT_DATA = {
             "<span class=\"para-ref\">[2.1]</span> Seeing that Southern voting laws had not improved northern ghettos, **Martin Luther King** launched his campaign in the North in January 1966. Moving his family into a damp West Side Chicago flat, he led the **Chicago Freedom Movement** to challenge segregation in Northern housing, employment, and education. Volunteers tested white estate agents who routinely turned Black families away.",
             "<span class=\"para-ref\">[2.2]</span> In August 1966, King led peaceful open-housing marches into all-white **Marquette Park** on Chicago's Southwest Side. Angry crowds waved swastika placards and hurled bricks and bottles, striking King on the head. Shaken by street hatred worse than in Mississippi, King won only a paper housing agreement that **Mayor Richard Daley** quietly shelved."
           ],
-          "sources": [],
+          "sources": [
+            {
+              "id": "usa_lesson_2_4_e",
+              "letter": "D",
+              "type": "legislative_statute",
+              "title": "Source D: Excerpt from the Civil Rights Act of 1968 (The Fair Housing Act) Signed by President Johnson (11 April 1968)",
+              "date": "11 April 1968",
+              "image": "/images/usa/kt2/usa_l2_4_s3_lbj_signing_fair_housing_act_1968.jpg",
+              "image_url": "/units/usa/assets/sources/lbj-mlk-signing-1964.jpg",
+              "attribution": "Public Law 90-284, 90th United States Congress, 82 Stat. 73 (11 April 1968)",
+              "question_badge": "Cross-Referencing",
+              "question": "How does the passage of the Fair Housing Act in Source D corroborate the analysis of urban segregation presented in the Kerner Report (Source B)?",
+              "model_answer": "Source D directly corroborates the Kerner Report's warning about divided societies by outlawing racial discrimination in the sale and rental of housing. Stalled in Congress for months, the bill was swiftly passed only after King's murder and the national uprisings demonstrated that residential segregation was destroying American cities.",
+              "teacher_notes": {
+                "source_context": "United States Statutes at Large, 82 Stat. 73, Public Law 90-284. The 90th United States Congress, signed into law by President Lyndon B. Johnson for The American real estate industry, financial lenders, and the public with the objective: To provide a federal legislative memorial to Dr King and dismantle the legal mechanisms of residential ghettoisation.. **Class Discussion:** Why did fair housing legislation encounter far fiercer resistance among northern white homeowners than voting rights in the South?",
+                "hinge_question": "Why did fair housing legislation encounter far fiercer resistance among northern white homeowners than voting rights in the South?"
+              },
+              "source_context": "United States Statutes at Large, 82 Stat. 73, Public Law 90-284. The 90th United States Congress, signed into law by President Lyndon B. Johnson for The American real estate industry, financial lenders, and the public with the objective: To provide a federal legislative memorial to Dr King and dismantle the legal mechanisms of residential ghettoisation..",
+              "src": "/images/usa/kt2/usa_l2_4_s3_lbj_signing_fair_housing_act_1968.jpg",
+              "source": "/units/usa/assets/sources/portraits/johnson.jpg",
+              "caption": "President Lyndon B. Johnson signing the Civil Rights Act of 1968 (Fair Housing Act) in the East Room of the White House on 11 April 1968—one week after Dr King’s murder—watched by Senator Edward Brooke, NAACP lobbyist Clarence Mitchell Jr., and Vice President Hubert Humphrey (Library of Congress).",
+              "text": "An Act to prescribe penalties for certain acts of violence or intimidation, and for other purposes. Be it enacted by the Senate and House of Representatives: Section 804. It shall be unlawful—(a) To refuse to sell or rent after the making of a bona fide offer, or to refuse to negotiate for the sale or rental of, or otherwise make unavailable or deny, a dwelling to any person because of race, color, religion, or national origin. (b) To discriminate against any person in the terms, conditions, or privileges of sale or rental of a dwelling... because of race, color, religion, or national origin.",
+              "image_alt": "President Lyndon B. Johnson seated at a desk in the East Room of the White House on 11 April 1968 signing the Civil Rights Act of 1968 (Fair Housing Act) surrounded by Justice Thurgood Marshall, Senator Edward Brooke, Clarence Mitchell Jr., and Vice President Hubert Humphrey",
+              "studio_audio": "/audio/sources/usa/lesson_2_4_sD.mp3",
+              "studio_voice_label": "Excerpt from the Civil Rights Ac…",
+              "target_stage": 2,
+              "evidential_move": "Outlaws Racial Discrimination in Housing Sales",
+              "story_bridge": "Read the 11 April 1968 Fair Housing Act passed seven days after Dr King's murder to see how urban turmoil finally forced Congress to target housing bias."
+            }
+          ],
           "isReversed": true,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Seeing that Southern voting laws had not improved northern ghettos, **Martin Luther King** launched his campaign in the North in January 1966. Moving his family into a damp West Side Chicago flat, he led the **Chicago Freedom Movement** to challenge segregation in Northern housing, employment, and education. Volunteers tested white estate agents who routinely turned Black families away.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In August 1966, King led peaceful open-housing marches into all-white Marquette Park on Chicago's Southwest Side. Angry crowds waved swastika placards and hurled bricks and bottles, striking King on the head. Shaken by street hatred worse than in Mississippi, King won only a paper housing agreement that **Mayor Richard Daley** quietly shelved.</p>",
           "image": "/images/usa/kt2/usa_l2_4_b1_chicago_west_side_housing_nara.jpg",
@@ -15197,34 +15226,6 @@ window.UNIT_DATA = {
               "target_stage": 4,
               "evidential_move": "Indicts White Institutions for Polarised Cities",
               "story_bridge": "Read the February 1968 Kerner Commission summary to see why federal investigators warned America was splitting into two separate and unequal societies."
-            },
-            {
-              "id": "usa_lesson_2_4_d",
-              "letter": "C",
-              "type": "speech_transcript",
-              "title": "Source C: Senator Robert F. Kennedy Announcing the Assassination of Martin Luther King Jr. to a Crowd in Indianapolis (4 April 1968)",
-              "date": "4 April 1968",
-              "image": "/images/usa/kt2/usa_l2_4_s2_rfk_campaign_crowd_1968.jpg",
-              "image_url": "/units/usa/assets/sources/mourners-mlk-assassination.jpg",
-              "attribution": "Senator Robert F. Kennedy, Remarks on the Death of Martin Luther King Jr., Indianapolis, Indiana (4 April 1968)",
-              "question_badge": "Historical Context",
-              "question": "Explain why Indianapolis remained peaceful on the night of 4 April 1968 while over 100 other American cities erupted in flames.",
-              "model_answer": "Indianapolis remained peaceful because Robert Kennedy delivered an unscripted, deeply empathetic address directly to a predominantly Black crowd, sharing his personal pain over his brother's assassination. He appealed for reconciliation rather than division, quoting Aeschylus and urging Americans to 'tame the savageness of man and make gentle the life of this world.'",
-              "teacher_notes": {
-                "source_context": "Robert F. Kennedy Presidential Campaign Sound Archives, JFK Library, Boston. Senator Robert F. Kennedy, presidential candidate and former Attorney General for Several thousand Black citizens gathered for a campaign rally in inner-city Indianapolis with the objective: To convey the devastating news of King's murder, prevent retaliatory violence, and appeal for national unity.. **Class Discussion:** What does the violent national reaction to King's murder reveal about the state of American racial consensus in 1968?",
-                "hinge_question": "What does the violent national reaction to King's murder reveal about the state of American racial consensus in 1968?"
-              },
-              "source_context": "Robert F. Kennedy Presidential Campaign Sound Archives, JFK Library, Boston. Senator Robert F. Kennedy, presidential candidate and former Attorney General for Several thousand Black citizens gathered for a campaign rally in inner-city Indianapolis with the objective: To convey the devastating news of King's murder, prevent retaliatory violence, and appeal for national unity..",
-              "src": "/images/usa/kt2/usa_l2_4_s2_rfk_campaign_crowd_1968.jpg",
-              "source": "/units/usa/assets/sources/mourners-mlk-assassination.jpg",
-              "caption": "Senator Robert F. Kennedy addressing a 1968 presidential campaign crowd (Evan Freed): On the night of 4 April 1968 in inner-city Indianapolis, Kennedy’s unscripted plea for compassion and wisdom helped keep Indianapolis peaceful while over 100 cities erupted.",
-              "text": "I have very sad news for all of you, and I think sad news for all of our fellow citizens, and people who love peace all over the world, and that is that Martin Luther King was shot and was killed tonight in Memphis, Tennessee. Martin Luther King dedicated his life to love and to justice between fellow human beings. For those of you who are black—considering the evidence evidently that there were white people who were responsible—you can be filled with bitterness, and with hatred, and a desire for revenge. But what we need in the United States is not division; what we need in the United States is not hatred; what we need in the United States is not violence and lawlessness, but is love, and wisdom, and compassion toward one another.",
-              "image_alt": "Senator Robert F. Kennedy speaking earnestly in shirtsleeves into a cluster of microphones at an outdoor presidential campaign rally in 1968",
-              "studio_audio": "/audio/sources/usa/lesson_2_4_sC.mp3",
-              "studio_voice_label": "Senator Robert F. Kennedy Announ…",
-              "target_stage": 4,
-              "evidential_move": "Pleads Against Division After King's Murder",
-              "story_bridge": "Follow Robert Kennedy's unscripted 4 April 1968 Indianapolis appeal alongside the Kerner Report to test whether calls for compassion could halt the racial division Kerner feared."
             }
           ],
           "isReversed": true,
@@ -15276,32 +15277,32 @@ window.UNIT_DATA = {
           ],
           "sources": [
             {
-              "id": "usa_lesson_2_4_e",
-              "letter": "D",
-              "type": "legislative_statute",
-              "title": "Source D: Excerpt from the Civil Rights Act of 1968 (The Fair Housing Act) Signed by President Johnson (11 April 1968)",
-              "date": "11 April 1968",
-              "image": "/images/usa/kt2/usa_l2_4_s3_lbj_signing_fair_housing_act_1968.jpg",
-              "image_url": "/units/usa/assets/sources/lbj-mlk-signing-1964.jpg",
-              "attribution": "Public Law 90-284, 90th United States Congress, 82 Stat. 73 (11 April 1968)",
-              "question_badge": "Cross-Referencing",
-              "question": "How does the passage of the Fair Housing Act in Source D corroborate the analysis of urban segregation presented in the Kerner Report (Source B)?",
-              "model_answer": "Source D directly corroborates the Kerner Report's warning about divided societies by outlawing racial discrimination in the sale and rental of housing. Stalled in Congress for months, the bill was swiftly passed only after King's murder and the national uprisings demonstrated that residential segregation was destroying American cities.",
+              "id": "usa_lesson_2_4_d",
+              "letter": "C",
+              "type": "speech_transcript",
+              "title": "Source C: Senator Robert F. Kennedy Announcing the Assassination of Martin Luther King Jr. to a Crowd in Indianapolis (4 April 1968)",
+              "date": "4 April 1968",
+              "image": "/images/usa/kt2/usa_l2_4_s2_rfk_campaign_crowd_1968.jpg",
+              "image_url": "/units/usa/assets/sources/mourners-mlk-assassination.jpg",
+              "attribution": "Senator Robert F. Kennedy, Remarks on the Death of Martin Luther King Jr., Indianapolis, Indiana (4 April 1968)",
+              "question_badge": "Historical Context",
+              "question": "Explain why Indianapolis remained peaceful on the night of 4 April 1968 while over 100 other American cities erupted in flames.",
+              "model_answer": "Indianapolis remained peaceful because Robert Kennedy delivered an unscripted, deeply empathetic address directly to a predominantly Black crowd, sharing his personal pain over his brother's assassination. He appealed for reconciliation rather than division, quoting Aeschylus and urging Americans to 'tame the savageness of man and make gentle the life of this world.'",
               "teacher_notes": {
-                "source_context": "United States Statutes at Large, 82 Stat. 73, Public Law 90-284. The 90th United States Congress, signed into law by President Lyndon B. Johnson for The American real estate industry, financial lenders, and the public with the objective: To provide a federal legislative memorial to Dr King and dismantle the legal mechanisms of residential ghettoisation.. **Class Discussion:** Why did fair housing legislation encounter far fiercer resistance among northern white homeowners than voting rights in the South?",
-                "hinge_question": "Why did fair housing legislation encounter far fiercer resistance among northern white homeowners than voting rights in the South?"
+                "source_context": "Robert F. Kennedy Presidential Campaign Sound Archives, JFK Library, Boston. Senator Robert F. Kennedy, presidential candidate and former Attorney General for Several thousand Black citizens gathered for a campaign rally in inner-city Indianapolis with the objective: To convey the devastating news of King's murder, prevent retaliatory violence, and appeal for national unity.. **Class Discussion:** What does the violent national reaction to King's murder reveal about the state of American racial consensus in 1968?",
+                "hinge_question": "What does the violent national reaction to King's murder reveal about the state of American racial consensus in 1968?"
               },
-              "source_context": "United States Statutes at Large, 82 Stat. 73, Public Law 90-284. The 90th United States Congress, signed into law by President Lyndon B. Johnson for The American real estate industry, financial lenders, and the public with the objective: To provide a federal legislative memorial to Dr King and dismantle the legal mechanisms of residential ghettoisation..",
-              "src": "/images/usa/kt2/usa_l2_4_s3_lbj_signing_fair_housing_act_1968.jpg",
-              "source": "/units/usa/assets/sources/portraits/johnson.jpg",
-              "caption": "President Lyndon B. Johnson signing the Civil Rights Act of 1968 (Fair Housing Act) in the East Room of the White House on 11 April 1968—one week after Dr King’s murder—watched by Senator Edward Brooke, NAACP lobbyist Clarence Mitchell Jr., and Vice President Hubert Humphrey (Library of Congress).",
-              "text": "An Act to prescribe penalties for certain acts of violence or intimidation, and for other purposes. Be it enacted by the Senate and House of Representatives: Section 804. It shall be unlawful—(a) To refuse to sell or rent after the making of a bona fide offer, or to refuse to negotiate for the sale or rental of, or otherwise make unavailable or deny, a dwelling to any person because of race, color, religion, or national origin. (b) To discriminate against any person in the terms, conditions, or privileges of sale or rental of a dwelling... because of race, color, religion, or national origin.",
-              "image_alt": "President Lyndon B. Johnson seated at a desk in the East Room of the White House on 11 April 1968 signing the Civil Rights Act of 1968 (Fair Housing Act) surrounded by Justice Thurgood Marshall, Senator Edward Brooke, Clarence Mitchell Jr., and Vice President Hubert Humphrey",
-              "studio_audio": "/audio/sources/usa/lesson_2_4_sD.mp3",
-              "studio_voice_label": "Excerpt from the Civil Rights Ac…",
+              "source_context": "Robert F. Kennedy Presidential Campaign Sound Archives, JFK Library, Boston. Senator Robert F. Kennedy, presidential candidate and former Attorney General for Several thousand Black citizens gathered for a campaign rally in inner-city Indianapolis with the objective: To convey the devastating news of King's murder, prevent retaliatory violence, and appeal for national unity..",
+              "src": "/images/usa/kt2/usa_l2_4_s2_rfk_campaign_crowd_1968.jpg",
+              "source": "/units/usa/assets/sources/mourners-mlk-assassination.jpg",
+              "caption": "Senator Robert F. Kennedy addressing a 1968 presidential campaign crowd (Evan Freed): On the night of 4 April 1968 in inner-city Indianapolis, Kennedy’s unscripted plea for compassion and wisdom helped keep Indianapolis peaceful while over 100 cities erupted.",
+              "text": "I have very sad news for all of you, and I think sad news for all of our fellow citizens, and people who love peace all over the world, and that is that Martin Luther King was shot and was killed tonight in Memphis, Tennessee. Martin Luther King dedicated his life to love and to justice between fellow human beings. For those of you who are black—considering the evidence evidently that there were white people who were responsible—you can be filled with bitterness, and with hatred, and a desire for revenge. But what we need in the United States is not division; what we need in the United States is not hatred; what we need in the United States is not violence and lawlessness, but is love, and wisdom, and compassion toward one another.",
+              "image_alt": "Senator Robert F. Kennedy speaking earnestly in shirtsleeves into a cluster of microphones at an outdoor presidential campaign rally in 1968",
+              "studio_audio": "/audio/sources/usa/lesson_2_4_sC.mp3",
+              "studio_voice_label": "Senator Robert F. Kennedy Announ…",
               "target_stage": 5,
-              "evidential_move": "Outlaws Racial Discrimination in Housing Sales",
-              "story_bridge": "Read the 11 April 1968 Fair Housing Act passed seven days after Dr King's murder to see how urban turmoil finally forced Congress to target housing bias."
+              "evidential_move": "Pleads Against Division After King's Murder",
+              "story_bridge": "Follow Robert Kennedy's unscripted 4 April 1968 Indianapolis appeal alongside the Kerner Report to test whether calls for compassion could halt the racial division Kerner feared."
             },
             {
               "id": "usa_lesson_2_4_b",
@@ -16759,7 +16760,7 @@ window.UNIT_DATA = {
           "image_alt": "Senator Robert F. Kennedy speaking earnestly in shirtsleeves into a cluster of microphones at an outdoor presidential campaign rally in 1968",
           "studio_audio": "/audio/sources/usa/lesson_2_4_sC.mp3",
           "studio_voice_label": "Senator Robert F. Kennedy Announ…",
-          "target_stage": 4,
+          "target_stage": 5,
           "evidential_move": "Pleads Against Division After King's Murder",
           "story_bridge": "Follow Robert Kennedy's unscripted 4 April 1968 Indianapolis appeal alongside the Kerner Report to test whether calls for compassion could halt the racial division Kerner feared."
         },
@@ -16787,7 +16788,7 @@ window.UNIT_DATA = {
           "image_alt": "President Lyndon B. Johnson seated at a desk in the East Room of the White House on 11 April 1968 signing the Civil Rights Act of 1968 (Fair Housing Act) surrounded by Justice Thurgood Marshall, Senator Edward Brooke, Clarence Mitchell Jr., and Vice President Hubert Humphrey",
           "studio_audio": "/audio/sources/usa/lesson_2_4_sD.mp3",
           "studio_voice_label": "Excerpt from the Civil Rights Ac…",
-          "target_stage": 5,
+          "target_stage": 2,
           "evidential_move": "Outlaws Racial Discrimination in Housing Sales",
           "story_bridge": "Read the 11 April 1968 Fair Housing Act passed seven days after Dr King's murder to see how urban turmoil finally forced Congress to target housing bias."
         },
@@ -21242,7 +21243,30 @@ window.UNIT_DATA = {
             "<span class=\"para-ref\">[1.1]</span> Outmatched by American jets, helicopters, and heavy artillery, North Vietnamese commander **General Vo Nguyen Giap** and Southern insurgents waged patient **guerrilla warfare**. Avoiding set-piece battles where US firepower would crush them, **Vietcong** guerrilla tactics relied on plain peasant clothes without uniforms. Daytime rice farmers became night fighters who ambushed patrols and melted back into nearby villages.",
             "<span class=\"para-ref\">[1.2]</span> Insurgents neutralised US air strikes and **napalm** by **\"hanging on US belt buckles\"**. By keeping firefights within metres of US infantrymen, guerrillas stopped American pilots dropping bombs near their own soldiers. Following Ho Chi Minh's strict code to respect peasants and help with harvests, guerrillas turned the southern jungle into an exhausting war without front lines."
           ],
-          "sources": [],
+          "sources": [
+            {
+              "id": "usa_lesson_3_3_c",
+              "letter": "B",
+              "type": "written",
+              "title": "Source B: Excerpt from US Military Assistance Command Vietnam (MACV) Field Manual: 'Viet Cong Booby Traps and Mines' (1967)",
+              "date": "1967",
+              "attribution": "Department of the Army, FM 5-31 Field Manual Series, Washington D.C.",
+              "question_badge": "Reliability & Provenance",
+              "question": "How does the military field guide in Source B explain the psychological toll inflicted by Vietcong guerrilla warfare on American conscripts?",
+              "model_answer": "Source B provides an authentic military record of the constant psychological terror faced by American patrols. Over 11% of US deaths and 15% of wounds were caused by concealed booby traps, punji stakes coated with excrement, and tripwires, forcing soldiers to operate in relentless fear of an invisible enemy without ever seeing combat.",
+              "teacher_notes": {
+                "source_context": "Department of the Army, FM 5-31 Field Manual Series, Washington D.C.. Office of the Chief of Engineers, Department of the Army for Junior officers, non-commissioned officers, and infantry riflemen deploying to Vietnam with the objective: To provide critical tactical instruction on recognising, disarming, and surviving concealed insurgent booby traps.. **Class Discussion:** Why did the invisible nature of booby trap warfare cause American soldiers to develop deep resentment and paranoia toward all Vietnamese villagers?",
+                "hinge_question": "Why did the invisible nature of booby trap warfare cause American soldiers to develop deep resentment and paranoia toward all Vietnamese villagers?"
+              },
+              "source_context": "Department of the Army, FM 5-31 Field Manual Series, Washington D.C.. Office of the Chief of Engineers, Department of the Army for Junior officers, non-commissioned officers, and infantry riflemen deploying to Vietnam with the objective: To provide critical tactical instruction on recognising, disarming, and surviving concealed insurgent booby traps..",
+              "text": "From MACV Field Manual (FM 5-31): The Viet Cong employ simple, highly lethal booby traps constructed from local bamboo, barbed wire, and unexploded American ordnance. The punji stake pit consists of sharpened bamboo sticks hardened over fire and smeared with human or animal excrement to cause rapid gangrenous infection. These are concealed under thin layers of leaves along jungle tracks, designed not only to inflict casualties but to shatter the patrol's psychological morale.",
+              "studio_audio": "/audio/sources/usa/lesson_3_3_sB.mp3",
+              "studio_voice_label": "Excerpt from US Military Assista…",
+              "target_stage": 1,
+              "evidential_move": "Details Concealed Booby Traps Eroding Troop Morale",
+              "story_bridge": "Read this 1967 US Army field manual alongside the Cu Chi shaft photo to understand how spiked punji pits turned every jungle footstep into terror."
+            }
+          ],
           "isReversed": false,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Outmatched by American jets, helicopters, and heavy artillery, North Vietnamese commander General Vo Nguyen Giap and Southern insurgents waged patient **guerrilla warfare**. Avoiding set-piece battles where US firepower would crush them, **Vietcong** guerrilla tactics relied on plain peasant clothes without uniforms. Daytime rice farmers became night fighters who ambushed patrols and melted back into nearby villages.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Insurgents neutralised US air strikes and **napalm** by \"hanging on US belt buckles\". By keeping firefights within metres of US infantrymen, guerrillas stopped American pilots dropping bombs near their own soldiers. Following Ho Chi Minh's strict code to respect peasants and help with harvests, guerrillas turned the southern jungle into an exhausting war without front lines.</p>",
           "concept_widget": {
@@ -21315,28 +21339,6 @@ window.UNIT_DATA = {
               "target_stage": 2,
               "evidential_move": "Exposes Narrow Underground Warfare at Cu Chi",
               "story_bridge": "Examine this 1967 photograph of US Tunnel Rats emerging from a cramped shaft to see why heavy bombing could not collapse Vietcong underground networks."
-            },
-            {
-              "id": "usa_lesson_3_3_c",
-              "letter": "B",
-              "type": "written",
-              "title": "Source B: Excerpt from US Military Assistance Command Vietnam (MACV) Field Manual: 'Viet Cong Booby Traps and Mines' (1967)",
-              "date": "1967",
-              "attribution": "Department of the Army, FM 5-31 Field Manual Series, Washington D.C.",
-              "question_badge": "Reliability & Provenance",
-              "question": "How does the military field guide in Source B explain the psychological toll inflicted by Vietcong guerrilla warfare on American conscripts?",
-              "model_answer": "Source B provides an authentic military record of the constant psychological terror faced by American patrols. Over 11% of US deaths and 15% of wounds were caused by concealed booby traps, punji stakes coated with excrement, and tripwires, forcing soldiers to operate in relentless fear of an invisible enemy without ever seeing combat.",
-              "teacher_notes": {
-                "source_context": "Department of the Army, FM 5-31 Field Manual Series, Washington D.C.. Office of the Chief of Engineers, Department of the Army for Junior officers, non-commissioned officers, and infantry riflemen deploying to Vietnam with the objective: To provide critical tactical instruction on recognising, disarming, and surviving concealed insurgent booby traps.. **Class Discussion:** Why did the invisible nature of booby trap warfare cause American soldiers to develop deep resentment and paranoia toward all Vietnamese villagers?",
-                "hinge_question": "Why did the invisible nature of booby trap warfare cause American soldiers to develop deep resentment and paranoia toward all Vietnamese villagers?"
-              },
-              "source_context": "Department of the Army, FM 5-31 Field Manual Series, Washington D.C.. Office of the Chief of Engineers, Department of the Army for Junior officers, non-commissioned officers, and infantry riflemen deploying to Vietnam with the objective: To provide critical tactical instruction on recognising, disarming, and surviving concealed insurgent booby traps..",
-              "text": "From MACV Field Manual (FM 5-31): The Viet Cong employ simple, highly lethal booby traps constructed from local bamboo, barbed wire, and unexploded American ordnance. The punji stake pit consists of sharpened bamboo sticks hardened over fire and smeared with human or animal excrement to cause rapid gangrenous infection. These are concealed under thin layers of leaves along jungle tracks, designed not only to inflict casualties but to shatter the patrol's psychological morale.",
-              "studio_audio": "/audio/sources/usa/lesson_3_3_sB.mp3",
-              "studio_voice_label": "Excerpt from US Military Assista…",
-              "target_stage": 2,
-              "evidential_move": "Details Concealed Booby Traps Eroding Troop Morale",
-              "story_bridge": "Read this 1967 US Army field manual alongside the Cu Chi shaft photo to understand how spiked punji pits turned every jungle footstep into terror."
             }
           ],
           "isReversed": true,
@@ -22883,7 +22885,7 @@ window.UNIT_DATA = {
           "text": "From MACV Field Manual (FM 5-31): The Viet Cong employ simple, highly lethal booby traps constructed from local bamboo, barbed wire, and unexploded American ordnance. The punji stake pit consists of sharpened bamboo sticks hardened over fire and smeared with human or animal excrement to cause rapid gangrenous infection. These are concealed under thin layers of leaves along jungle tracks, designed not only to inflict casualties but to shatter the patrol's psychological morale.",
           "studio_audio": "/audio/sources/usa/lesson_3_3_sB.mp3",
           "studio_voice_label": "Excerpt from US Military Assista…",
-          "target_stage": 2,
+          "target_stage": 1,
           "evidential_move": "Details Concealed Booby Traps Eroding Troop Morale",
           "story_bridge": "Read this 1967 US Army field manual alongside the Cu Chi shaft photo to understand how spiked punji pits turned every jungle footstep into terror."
         },
@@ -26258,7 +26260,32 @@ window.UNIT_DATA = {
             "<span class=\"para-ref\">[2.1]</span> Bitter public anger centred on **the draft system**, which conscripted over two million young American men through local Selective Service boards between 1964 and 1973. Wealthy and middle-class white students routinely escaped combat through **college student deferments**, medical notes, or National Guard places. Working-class, low-income, and Black youths consequently bore a disproportionate share of front-line jungle deaths.",
             "<span class=\"para-ref\">[2.2]</span> On university campuses nationwide, **the student movement** swelled into a mass protest force led by Students for a Democratic Society. Demonstrators held all-night teach-ins, marched on Washington, and staged public **draft card burning** rallies outside federal courthouses. Meanwhile, more than thirty thousand draft-age men crossed into Canada and Sweden rather than fight in Vietnam."
           ],
-          "sources": [],
+          "sources": [
+            {
+              "id": "usa_lesson_4_1_a",
+              "letter": "C",
+              "type": "photograph",
+              "title": "Source C: Drawing Birthdate Capsules from Glass Urn During the First US Selective Service Draft Lottery (1 December 1969)",
+              "date": "1 December 1969",
+              "caption": "Officials drawing plastic birthdate capsules from a large glass urn during the first Selective Service draft lottery broadcast live on national television (1 December 1969).",
+              "image": "/units/usa/assets/sources/vietnam-draft-lottery.jpg",
+              "image_url": "/units/usa/assets/sources/vietnam-draft-lottery.jpg",
+              "attribution": "National Archives and Records Administration (NARA), Selective Service System Records",
+              "question_badge": "Source Inference",
+              "question": "What can you infer from Source C regarding the widespread unpopularity and personal anxiety generated by the military draft?",
+              "model_answer": "Source C illustrates how the military draft directly subjected millions of ordinary young men to the terrifying roulette of combat conscription. Broadcast live on television, the lottery determined who would be called up to fight in Vietnam based on birthdates, transforming abstract anti-war sentiment into acute personal panic across American families.",
+              "teacher_notes": {
+                "source_context": "National Archives and Records Administration (NARA), Selective Service System Records. Washington Post / Associated Press wire photographer for Millions of anxious young men of draft age and the American public with the objective: To document the federal government's attempt to reform the draft into a supposedly fair, random lottery system.. **Class Discussion:** Why did draft deferments for college students create deep working-class resentment against the anti-war movement?",
+                "hinge_question": "Why did draft deferments for college students create deep working-class resentment against the anti-war movement?"
+              },
+              "source_context": "National Archives and Records Administration (NARA), Selective Service System Records. Washington Post / Associated Press wire photographer for Millions of anxious young men of draft age and the American public with the objective: To document the federal government's attempt to reform the draft into a supposedly fair, random lottery system..",
+              "src": "/units/usa/assets/sources/vietnam-draft-lottery.jpg",
+              "source": "/units/usa/assets/sources/vietnam-draft-lottery.jpg",
+              "target_stage": 2,
+              "evidential_move": "Captures Televised Draft Lottery Fuelling Youth Fear",
+              "story_bridge": "Study the December 1969 televised draft lottery to understand the personal conscription anxiety already boiling on campuses before Cambodia ignited the Kent State protests."
+            }
+          ],
           "isReversed": true,
           "theme": "The Draft System & Class Inequity",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Bitter public anger centred on **the draft system**, which conscripted over two million young men through Selective Service boards between 1964 and 1973. Wealthy white students escaped combat through **college student deferments**, medical notes, or National Guard places. Working-class and Black youths bore a disproportionate share of deaths, even after the televised **December 1969 draft lottery** replaced local picks.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> On university campuses nationwide, **the student movement** swelled into a mass protest force led by Students for a Democratic Society. Demonstrators held all-night teach-ins, marched on Washington, and staged public **draft card burning** rallies outside federal courthouses. Meanwhile, over thirty thousand draft-age men fled to Canada and Sweden rather than fight.</p>",
@@ -26367,30 +26394,6 @@ window.UNIT_DATA = {
             "<span class=\"para-ref\">[4.2]</span> Ohio's governor ordered exhausted, armed National Guardsmen onto the university commons. On 4 May 1970, guardsmen fired sixty-seven live rifle rounds into an unarmed crowd during the **Kent State University shootings**. Four students died — two merely walking between classes — and nine were wounded, prompting over 2 million students to strike across 400 campuses nationwide."
           ],
           "sources": [
-            {
-              "id": "usa_lesson_4_1_a",
-              "letter": "C",
-              "type": "photograph",
-              "title": "Source C: Drawing Birthdate Capsules from Glass Urn During the First US Selective Service Draft Lottery (1 December 1969)",
-              "date": "1 December 1969",
-              "caption": "Officials drawing plastic birthdate capsules from a large glass urn during the first Selective Service draft lottery broadcast live on national television (1 December 1969).",
-              "image": "/units/usa/assets/sources/vietnam-draft-lottery.jpg",
-              "image_url": "/units/usa/assets/sources/vietnam-draft-lottery.jpg",
-              "attribution": "National Archives and Records Administration (NARA), Selective Service System Records",
-              "question_badge": "Source Inference",
-              "question": "What can you infer from Source C regarding the widespread unpopularity and personal anxiety generated by the military draft?",
-              "model_answer": "Source C illustrates how the military draft directly subjected millions of ordinary young men to the terrifying roulette of combat conscription. Broadcast live on television, the lottery determined who would be called up to fight in Vietnam based on birthdates, transforming abstract anti-war sentiment into acute personal panic across American families.",
-              "teacher_notes": {
-                "source_context": "National Archives and Records Administration (NARA), Selective Service System Records. Washington Post / Associated Press wire photographer for Millions of anxious young men of draft age and the American public with the objective: To document the federal government's attempt to reform the draft into a supposedly fair, random lottery system.. **Class Discussion:** Why did draft deferments for college students create deep working-class resentment against the anti-war movement?",
-                "hinge_question": "Why did draft deferments for college students create deep working-class resentment against the anti-war movement?"
-              },
-              "source_context": "National Archives and Records Administration (NARA), Selective Service System Records. Washington Post / Associated Press wire photographer for Millions of anxious young men of draft age and the American public with the objective: To document the federal government's attempt to reform the draft into a supposedly fair, random lottery system..",
-              "src": "/units/usa/assets/sources/vietnam-draft-lottery.jpg",
-              "source": "/units/usa/assets/sources/vietnam-draft-lottery.jpg",
-              "target_stage": 4,
-              "evidential_move": "Captures Televised Draft Lottery Fuelling Youth Fear",
-              "story_bridge": "Study the December 1969 televised draft lottery to understand the personal conscription anxiety already boiling on campuses before Cambodia ignited the Kent State protests."
-            },
             {
               "id": "usa_lesson_4_1_b",
               "letter": "D",
@@ -27814,7 +27817,7 @@ window.UNIT_DATA = {
           "source_context": "National Archives and Records Administration (NARA), Selective Service System Records. Washington Post / Associated Press wire photographer for Millions of anxious young men of draft age and the American public with the objective: To document the federal government's attempt to reform the draft into a supposedly fair, random lottery system..",
           "src": "/units/usa/assets/sources/vietnam-draft-lottery.jpg",
           "source": "/units/usa/assets/sources/vietnam-draft-lottery.jpg",
-          "target_stage": 4,
+          "target_stage": 2,
           "evidential_move": "Captures Televised Draft Lottery Fuelling Youth Fear",
           "story_bridge": "Study the December 1969 televised draft lottery to understand the personal conscription anxiety already boiling on campuses before Cambodia ignited the Kent State protests."
         },
@@ -30350,7 +30353,30 @@ window.UNIT_DATA = {
             "<span class=\"para-ref\">[1.1]</span> Formal four-party peace talks in Paris dragged on for years over minor protocol disputes like the shape of the negotiating table. Secret **peace negotiations** therefore began in **August 1969** without Saigon's knowledge. Meeting privately in quiet suburban villas outside Paris, Nixon's adviser **Henry Kissinger** bargained directly with North Vietnamese diplomat Le Duc Tho.",
             "<span class=\"para-ref\">[1.2]</span> Decisive breakthroughs finally came during the intense 1972–73 talks. In October 1972, Hanoi dropped its demand to oust Thieu, and Kissinger agreed **150,000 North Vietnamese soldiers** of the NVA could stay inside South Vietnam after US departure. Allowing Northern regiments to remain in place proved fatal, paving the way for the **Fall of Saigon** to North Vietnamese forces in 1975."
           ],
-          "sources": [],
+          "sources": [
+            {
+              "id": "usa_lesson_4_3_b",
+              "letter": "B",
+              "type": "written",
+              "title": "Source B: Key Articles from the 'Agreement on Ending the War and Restoring Peace in Viet-Nam' (27 January 1973)",
+              "date": "27 January 1973",
+              "attribution": "United States Treaties and Other International Agreements, 24 UST 1, TIAS 7542",
+              "question_badge": "Author's Purpose",
+              "question": "What was the critical concession made by the United States in the treaty text in Source B that sealed South Vietnam's eventual fate?",
+              "model_answer": "The fatal concession was Article 1, which required all American combat forces to withdraw and dismantle bases within 60 days, while crucially permitting approximately 150,000 North Vietnamese troops (NVA) to remain in place inside South Vietnam. This left the Thieu regime surrounded by heavily armed communist divisions once US air cover was gone.",
+              "teacher_notes": {
+                "source_context": "United States Treaties and Other International Agreements, 24 UST 1, TIAS 7542. Chief negotiators William P. Rogers, Nguyen Duy Trinh, Tran Van Lam, and Nguyen Thi Binh for The United Nations, international governments, and the combatant nations with the objective: To legally codify the terms of immediate American military withdrawal and prisoner-of-war repatriation.. **Class Discussion:** Why did North Vietnam agree to sign the Paris Accords in January 1973 after having rejected identical terms months earlier?",
+                "hinge_question": "Why did North Vietnam agree to sign the Paris Accords in January 1973 after having rejected identical terms months earlier?"
+              },
+              "source_context": "United States Treaties and Other International Agreements, 24 UST 1, TIAS 7542. Chief negotiators William P. Rogers, Nguyen Duy Trinh, Tran Van Lam, and Nguyen Thi Binh for The United Nations, international governments, and the combatant nations with the objective: To legally codify the terms of immediate American military withdrawal and prisoner-of-war repatriation..",
+              "text": "Agreement on Ending the War and Restoring Peace in Viet-Nam (Signed 27 January 1973):\nArticle 2: A cease-fire shall be observed throughout South Viet-Nam as of 24:00 hours G.M.T. on January 27, 1973.\nArticle 3: The United States will stop all its military activities against the territory of the Democratic Republic of Viet-Nam.\nArticle 5: Within sixty days of the signing of this Agreement, there will be a complete withdrawal from South Viet-Nam of all troops, military personnel, weapons, and war material of the United States.\nArticle 8: The return of captured military personnel and foreign civilians shall be completed within the same sixty-day time limit.",
+              "studio_audio": "/audio/sources/usa/lesson_4_3_sB.mp3",
+              "studio_voice_label": "Key Articles from the 'Agreement…",
+              "target_stage": 1,
+              "evidential_move": "Codifies Sixty-Day Withdrawal Leaving NVA Intact",
+              "story_bridge": "Read the treaty articles alongside the Hotel Majestic signing photograph to identify the crucial sixty-day troop withdrawal terms that left Hanoi's regiments inside the South."
+            }
+          ],
           "image": "/images/usa/kt4/usa_kt4_l15_b0_nixon_kissinger_camp_david_nara.jpg",
           "image_alt": "National Security Advisor Henry Kissinger holding briefing papers across a wooden desk from President Richard Nixon and an aide during Vietnam peace strategy talks at Camp David",
           "caption": "Planning the Secret Paris Terms: National Security Advisor Dr Henry Kissinger (left) reviewing confidential negotiating papers with President Richard Nixon at Camp David—operating through covert suburban Paris backchannels with North Vietnam’s Le Duc Tho from August 1969, Kissinger ultimately conceded in October 1972 that ~150,000 NVA troops could remain inside South Vietnam.",
@@ -30409,28 +30435,6 @@ window.UNIT_DATA = {
               "target_stage": 3,
               "evidential_move": "Projects Dignified Diplomatic Exit in Paris",
               "story_bridge": "Examine Secretary Rogers signing the January 1973 Paris Peace Accords to see how Washington staged an honourable diplomatic ceremony to close direct US combat."
-            },
-            {
-              "id": "usa_lesson_4_3_b",
-              "letter": "B",
-              "type": "written",
-              "title": "Source B: Key Articles from the 'Agreement on Ending the War and Restoring Peace in Viet-Nam' (27 January 1973)",
-              "date": "27 January 1973",
-              "attribution": "United States Treaties and Other International Agreements, 24 UST 1, TIAS 7542",
-              "question_badge": "Author's Purpose",
-              "question": "What was the critical concession made by the United States in the treaty text in Source B that sealed South Vietnam's eventual fate?",
-              "model_answer": "The fatal concession was Article 1, which required all American combat forces to withdraw and dismantle bases within 60 days, while crucially permitting approximately 150,000 North Vietnamese troops (NVA) to remain in place inside South Vietnam. This left the Thieu regime surrounded by heavily armed communist divisions once US air cover was gone.",
-              "teacher_notes": {
-                "source_context": "United States Treaties and Other International Agreements, 24 UST 1, TIAS 7542. Chief negotiators William P. Rogers, Nguyen Duy Trinh, Tran Van Lam, and Nguyen Thi Binh for The United Nations, international governments, and the combatant nations with the objective: To legally codify the terms of immediate American military withdrawal and prisoner-of-war repatriation.. **Class Discussion:** Why did North Vietnam agree to sign the Paris Accords in January 1973 after having rejected identical terms months earlier?",
-                "hinge_question": "Why did North Vietnam agree to sign the Paris Accords in January 1973 after having rejected identical terms months earlier?"
-              },
-              "source_context": "United States Treaties and Other International Agreements, 24 UST 1, TIAS 7542. Chief negotiators William P. Rogers, Nguyen Duy Trinh, Tran Van Lam, and Nguyen Thi Binh for The United Nations, international governments, and the combatant nations with the objective: To legally codify the terms of immediate American military withdrawal and prisoner-of-war repatriation..",
-              "text": "Agreement on Ending the War and Restoring Peace in Viet-Nam (Signed 27 January 1973):\nArticle 2: A cease-fire shall be observed throughout South Viet-Nam as of 24:00 hours G.M.T. on January 27, 1973.\nArticle 3: The United States will stop all its military activities against the territory of the Democratic Republic of Viet-Nam.\nArticle 5: Within sixty days of the signing of this Agreement, there will be a complete withdrawal from South Viet-Nam of all troops, military personnel, weapons, and war material of the United States.\nArticle 8: The return of captured military personnel and foreign civilians shall be completed within the same sixty-day time limit.",
-              "studio_audio": "/audio/sources/usa/lesson_4_3_sB.mp3",
-              "studio_voice_label": "Key Articles from the 'Agreement…",
-              "target_stage": 3,
-              "evidential_move": "Codifies Sixty-Day Withdrawal Leaving NVA Intact",
-              "story_bridge": "Read the treaty articles alongside the Hotel Majestic signing photograph to identify the crucial sixty-day troop withdrawal terms that left Hanoi's regiments inside the South."
             }
           ],
           "isReversed": true,
@@ -31329,7 +31333,7 @@ window.UNIT_DATA = {
           "text": "Agreement on Ending the War and Restoring Peace in Viet-Nam (Signed 27 January 1973):\nArticle 2: A cease-fire shall be observed throughout South Viet-Nam as of 24:00 hours G.M.T. on January 27, 1973.\nArticle 3: The United States will stop all its military activities against the territory of the Democratic Republic of Viet-Nam.\nArticle 5: Within sixty days of the signing of this Agreement, there will be a complete withdrawal from South Viet-Nam of all troops, military personnel, weapons, and war material of the United States.\nArticle 8: The return of captured military personnel and foreign civilians shall be completed within the same sixty-day time limit.",
           "studio_audio": "/audio/sources/usa/lesson_4_3_sB.mp3",
           "studio_voice_label": "Key Articles from the 'Agreement…",
-          "target_stage": 3,
+          "target_stage": 1,
           "evidential_move": "Codifies Sixty-Day Withdrawal Leaving NVA Intact",
           "story_bridge": "Read the treaty articles alongside the Hotel Majestic signing photograph to identify the crucial sixty-day troop withdrawal terms that left Hanoi's regiments inside the South."
         },
@@ -32120,7 +32124,34 @@ window.UNIT_DATA = {
             "<span class=\"para-ref\">[1.1]</span> By late 1974, South Vietnam's fragile economy reeled from global oil price shocks and deep US congressional aid cuts. Starved of fuel, spare parts, and artillery shells, ARVN units grew hollowed out. Confident post-Watergate Washington would not intervene as it had during the 1968 **Tet Offensive**, Hanoi planned a decisive conventional invasion for spring 1975.",
             "<span class=\"para-ref\">[1.2]</span> Commanded by **General Van Tien Dung**, North Vietnamese tank and heavy artillery divisions stormed Ban Me Thuot in the Central Highlands in March 1975. President Thieu ordered a panicked northern retreat that collapsed into **the 'Convoy of Tears'**. Fleeing soldiers and terrified civilian families came under heavy shellfire along jammed highways as ARVN defences disintegrated."
           ],
-          "sources": [],
+          "sources": [
+            {
+              "id": "usa_lesson_4_4_b",
+              "letter": "B",
+              "type": "photograph",
+              "title": "Source B: Porters Hauling Heavy Supply Crates Up Steep Mountain Ladders Along the Truong Son (Ho Chi Minh Trail)",
+              "date": "c. 1968",
+              "caption": "Captured wartime photograph showing North Vietnamese and NLF porters carrying heavy wooden supply crates up steep pole ladders built into the dense jungle slopes of the Truong Son mountains along the Ho Chi Minh Trail (Public Domain).",
+              "image": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+              "image_url": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+              "attribution": "Captured PAVN/NLF Photograph via Wikimedia Commons (Public Domain)",
+              "question_badge": "Historical Context",
+              "question": "Explain how the relentless flow of supplies illustrated in Source B neutralised the military superiority of the United States.",
+              "model_answer": "Source B illustrates the fatal asymmetry of the conflict. While the United States deployed advanced jet bombers, helicopters, and millions of tons of artillery, North Vietnam matched it with patient, low-tech logistical resilience; the Ho Chi Minh Trail was continually repaired by hundreds of thousands of volunteers, ensuring that communist troops in the South were always resupplied.",
+              "teacher_notes": {
+                "source_context": "Captured PAVN/NLF wartime photograph documenting mountain logistics along the Truong Son range (Ho Chi Minh Trail). Where rocky ridges and jungle slopes stopped motor trucks, teams built pole ladders and carried hundreds of pounds of ammunition, food, and medical supplies southward by foot. Class Discussion: Could the United States have ever cut the Ho Chi Minh Trail without invading Laos and Cambodia and risking war with China?",
+                "hinge_question": "Could the United States have ever cut the Ho Chi Minh Trail without invading Laos and Cambodia and risking war with China?"
+              },
+              "source_context": "Captured PAVN/NLF wartime photograph documenting mountain logistics along the Truong Son range (Ho Chi Minh Trail). Where rocky ridges and jungle slopes stopped motor trucks, teams built pole ladders and carried hundreds of pounds of ammunition, food, and medical supplies southward by foot. Class Discussion: Could the United States have ever cut the Ho Chi Minh Trail without invading Laos and Cambodia and risking war with China?",
+              "src": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+              "source": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
+              "image_alt": "Black-and-white photograph of porters with large shoulder-borne supply crates climbing steep log ladders through dense mountain jungle along the Ho Chi Minh Trail.",
+              "hinge_question": "Could the United States have ever cut the Ho Chi Minh Trail without invading Laos and Cambodia and risking war with China?",
+              "target_stage": 1,
+              "evidential_move": "Captures Persistent Mountain Supply Along Trail",
+              "story_bridge": "Contrast this captured Ho Chi Minh Trail photograph with the burdened US machine-gunner to see how human stamina kept communist fighters supplied across mountain ridges."
+            }
+          ],
           "image": "/images/usa/kt4/usa_kt4_l15_b3_tan_son_nhut_troop_departure_1973.jpg",
           "image_alt": "Departing American troops climbing boarding stairs at Tan Son Nhut Air Base in Saigon in March 1973 watched by ceasefire observers",
           "caption": "Final US Combat Troops Departing Tan Son Nhut Air Base, Saigon (March 1973): After US ground withdrawal and Congressional funding cuts, South Vietnam’s ARVN collapsed rapidly before North Vietnam’s 1975 Spring Offensive.",
@@ -32259,32 +32290,6 @@ window.UNIT_DATA = {
               "target_stage": 3,
               "evidential_move": "Reveals Heavy Equipment Burden in Flooded Jungle",
               "story_bridge": "Inspect this Mekong Delta patrol photograph to understand why waterlogged terrain and guerrilla cover blunted the firepower of young American infantrymen."
-            },
-            {
-              "id": "usa_lesson_4_4_b",
-              "letter": "B",
-              "type": "photograph",
-              "title": "Source B: Porters Hauling Heavy Supply Crates Up Steep Mountain Ladders Along the Truong Son (Ho Chi Minh Trail)",
-              "date": "c. 1968",
-              "caption": "Captured wartime photograph showing North Vietnamese and NLF porters carrying heavy wooden supply crates up steep pole ladders built into the dense jungle slopes of the Truong Son mountains along the Ho Chi Minh Trail (Public Domain).",
-              "image": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
-              "image_url": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
-              "attribution": "Captured PAVN/NLF Photograph via Wikimedia Commons (Public Domain)",
-              "question_badge": "Historical Context",
-              "question": "Explain how the relentless flow of supplies illustrated in Source B neutralised the military superiority of the United States.",
-              "model_answer": "Source B illustrates the fatal asymmetry of the conflict. While the United States deployed advanced jet bombers, helicopters, and millions of tons of artillery, North Vietnam matched it with patient, low-tech logistical resilience; the Ho Chi Minh Trail was continually repaired by hundreds of thousands of volunteers, ensuring that communist troops in the South were always resupplied.",
-              "teacher_notes": {
-                "source_context": "Captured PAVN/NLF wartime photograph documenting mountain logistics along the Truong Son range (Ho Chi Minh Trail). Where rocky ridges and jungle slopes stopped motor trucks, teams built pole ladders and carried hundreds of pounds of ammunition, food, and medical supplies southward by foot. Class Discussion: Could the United States have ever cut the Ho Chi Minh Trail without invading Laos and Cambodia and risking war with China?",
-                "hinge_question": "Could the United States have ever cut the Ho Chi Minh Trail without invading Laos and Cambodia and risking war with China?"
-              },
-              "source_context": "Captured PAVN/NLF wartime photograph documenting mountain logistics along the Truong Son range (Ho Chi Minh Trail). Where rocky ridges and jungle slopes stopped motor trucks, teams built pole ladders and carried hundreds of pounds of ammunition, food, and medical supplies southward by foot. Class Discussion: Could the United States have ever cut the Ho Chi Minh Trail without invading Laos and Cambodia and risking war with China?",
-              "src": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
-              "source": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
-              "image_alt": "Black-and-white photograph of porters with large shoulder-borne supply crates climbing steep log ladders through dense mountain jungle along the Ho Chi Minh Trail.",
-              "hinge_question": "Could the United States have ever cut the Ho Chi Minh Trail without invading Laos and Cambodia and risking war with China?",
-              "target_stage": 3,
-              "evidential_move": "Captures Persistent Mountain Supply Along Trail",
-              "story_bridge": "Contrast this captured Ho Chi Minh Trail photograph with the burdened US machine-gunner to see how human stamina kept communist fighters supplied across mountain ridges."
             }
           ],
           "image": "/images/usa/kt4/usa_kt4_l16_b2_vc_flag_fighters_1973.jpg",
@@ -32332,6 +32337,31 @@ window.UNIT_DATA = {
               "target_stage": 4,
               "evidential_move": "Limits Presidential War-Making After Military Failure",
               "story_bridge": "Read the November 1973 War Powers Resolution to see how years of failed tactical escalation and congressional distrust prompted lawmakers to curb future presidential interventions."
+            },
+            {
+              "id": "usa_lesson_4_4_d",
+              "letter": "E",
+              "type": "historian_analysis",
+              "title": "Source E: Modern Historical Assessment of US Defeat in Vietnam",
+              "date": "Modern Assessment",
+              "attribution": "From a modern political and military history of the Vietnam War.",
+              "question_badge": "Reliability & Provenance",
+              "question": "How does this modern historical assessment in Source E combine the military and political causes of American defeat?",
+              "model_answer": "Source E provides a balanced synthesis that avoids simple scapegoating. It argues that American defeat was caused by a fatal mismatch: the US relied on conventional industrial firepower to solve what was fundamentally a complex political struggle, while underestimating the revolutionary nationalism and tenacity of a Vietnamese adversary fighting on its own soil.",
+              "teacher_notes": {
+                "source_context": "A modern historiographical assessment weighing US military firepower against the political legitimacy of the Saigon government and Vietnamese nationalism. **Class Discussion:** Was American defeat primarily caused by military failures in Vietnam or political collapse at home?",
+                "class_discussion": "Was American defeat primarily caused by military failures in Vietnam or political collapse at home?"
+              },
+              "source_context": "A modern historiographical assessment weighing US military firepower against the political legitimacy of the Saigon government and Vietnamese nationalism.",
+              "source": "/units/usa/assets/sources/portraits/westmoreland.jpg",
+              "caption": "US soldiers wading through swamp under thick canopy in the Mekong Delta (US Army Combat Art Programme).",
+              "text": "The United States intervened in Vietnam to contain communist expansion, but it fundamentally misperceived the nature of the conflict. Washington viewed the struggle through the rigid ideological lens of the global Cold War, failing to recognize that Vietnamese communism was deeply rooted in a century-long, ferocious struggle for national independence against foreign colonial domination. By intervening to prop up an artificial, corrupt, and illegitimate client regime in Saigon, the United States embarked upon an unwinnable war in which no amount of modern industrial technology or high-explosive firepower could compensate for the lack of political legitimacy.",
+              "studio_audio": "/audio/sources/usa/lesson_4_4_sE.mp3",
+              "studio_voice_label": "Modern Historical View · Vietnam Defeat",
+              "target_stage": 4,
+              "evidential_move": "Synthesises Political Misperception and Firepower Limits",
+              "story_bridge": "Read this modern historical assessment alongside the Pentagon balance sheet to weigh how political failure in Saigon and war-weariness at home combined to defeat Washington.",
+              "provenance": "From a modern political and military history of the Vietnam War."
             }
           ],
           "isReversed": true,
@@ -32378,31 +32408,6 @@ window.UNIT_DATA = {
               "target_stage": 5,
               "evidential_move": "Tallies Human Casualties and Financial War Cost",
               "story_bridge": "Examine the 1975 Defense Department casualty and budget summary to measure the human and economic toll of 58,220 deaths and 168 billion dollars on America's home front."
-            },
-            {
-              "id": "usa_lesson_4_4_d",
-              "letter": "E",
-              "type": "historian_analysis",
-              "title": "Source E: Modern Historical Assessment of US Defeat in Vietnam",
-              "date": "Modern Assessment",
-              "attribution": "From a modern political and military history of the Vietnam War.",
-              "question_badge": "Reliability & Provenance",
-              "question": "How does this modern historical assessment in Source E combine the military and political causes of American defeat?",
-              "model_answer": "Source E provides a balanced synthesis that avoids simple scapegoating. It argues that American defeat was caused by a fatal mismatch: the US relied on conventional industrial firepower to solve what was fundamentally a complex political struggle, while underestimating the revolutionary nationalism and tenacity of a Vietnamese adversary fighting on its own soil.",
-              "teacher_notes": {
-                "source_context": "A modern historiographical assessment weighing US military firepower against the political legitimacy of the Saigon government and Vietnamese nationalism. **Class Discussion:** Was American defeat primarily caused by military failures in Vietnam or political collapse at home?",
-                "class_discussion": "Was American defeat primarily caused by military failures in Vietnam or political collapse at home?"
-              },
-              "source_context": "A modern historiographical assessment weighing US military firepower against the political legitimacy of the Saigon government and Vietnamese nationalism.",
-              "source": "/units/usa/assets/sources/portraits/westmoreland.jpg",
-              "caption": "US soldiers wading through swamp under thick canopy in the Mekong Delta (US Army Combat Art Programme).",
-              "text": "The United States intervened in Vietnam to contain communist expansion, but it fundamentally misperceived the nature of the conflict. Washington viewed the struggle through the rigid ideological lens of the global Cold War, failing to recognize that Vietnamese communism was deeply rooted in a century-long, ferocious struggle for national independence against foreign colonial domination. By intervening to prop up an artificial, corrupt, and illegitimate client regime in Saigon, the United States embarked upon an unwinnable war in which no amount of modern industrial technology or high-explosive firepower could compensate for the lack of political legitimacy.",
-              "studio_audio": "/audio/sources/usa/lesson_4_4_sE.mp3",
-              "studio_voice_label": "Modern Historical View · Vietnam Defeat",
-              "target_stage": 5,
-              "evidential_move": "Synthesises Political Misperception and Firepower Limits",
-              "story_bridge": "Read this modern historical assessment alongside the Pentagon balance sheet to weigh how political failure in Saigon and war-weariness at home combined to defeat Washington.",
-              "provenance": "From a modern political and military history of the Vietnam War."
             }
           ],
           "isReversed": false,
@@ -33799,7 +33804,7 @@ window.UNIT_DATA = {
           "source": "/images/usa/kt4/usa_kt4_l16_ho_chi_minh_trail_truong_son_ladder.jpg",
           "image_alt": "Black-and-white photograph of porters with large shoulder-borne supply crates climbing steep log ladders through dense mountain jungle along the Ho Chi Minh Trail.",
           "hinge_question": "Could the United States have ever cut the Ho Chi Minh Trail without invading Laos and Cambodia and risking war with China?",
-          "target_stage": 3,
+          "target_stage": 1,
           "evidential_move": "Captures Persistent Mountain Supply Along Trail",
           "story_bridge": "Contrast this captured Ho Chi Minh Trail photograph with the burdened US machine-gunner to see how human stamina kept communist fighters supplied across mountain ridges."
         },
@@ -33879,7 +33884,7 @@ window.UNIT_DATA = {
           "text": "The United States intervened in Vietnam to contain communist expansion, but it fundamentally misperceived the nature of the conflict. Washington viewed the struggle through the rigid ideological lens of the global Cold War, failing to recognize that Vietnamese communism was deeply rooted in a century-long, ferocious struggle for national independence against foreign colonial domination. By intervening to prop up an artificial, corrupt, and illegitimate client regime in Saigon, the United States embarked upon an unwinnable war in which no amount of modern industrial technology or high-explosive firepower could compensate for the lack of political legitimacy.",
           "studio_audio": "/audio/sources/usa/lesson_4_4_sE.mp3",
           "studio_voice_label": "Modern Historical View · Vietnam Defeat",
-          "target_stage": 5,
+          "target_stage": 4,
           "evidential_move": "Synthesises Political Misperception and Firepower Limits",
           "story_bridge": "Read this modern historical assessment alongside the Pentagon balance sheet to weigh how political failure in Saigon and war-weariness at home combined to defeat Washington.",
           "provenance": "From a modern political and military history of the Vietnam War."

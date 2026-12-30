@@ -121,6 +121,65 @@ export function renderExamTrendMatrix(container, unitId = 'edexcel_medicine') {
     });
 }
 
+const EDEXCEL_P1_UNITS = new Set([
+  'edexcel_medicine',
+  'crime_punishment',
+  'migrants_britain',
+  'warfare_british_society',
+]);
+const EDEXCEL_P2_PERIOD_UNITS = new Set([
+  'cme_new',
+  'spain_new_world',
+  'british_america',
+  'american_west',
+  'gcse_cold_war',
+]);
+const EDEXCEL_P2_DEPTH_UNITS = new Set([
+  'eee',
+  'anglo_saxon_norman',
+  'richard_and_john',
+  'henry_viii_ministers',
+]);
+const EDEXCEL_P3_UNITS = new Set([
+  'weimar_nazi_germany',
+  'usa',
+  'russia_soviet_union',
+  'maos_china',
+]);
+const AQA_1A_UNITS = new Set(['aqa_germany', 'aqa_america_opportunity']);
+const AQA_1B_UNITS = new Set([
+  'aqa_conflict_ww1',
+  'aqa_conflict_interwar',
+  'aqa_cold_war',
+  'aqa_conflict_asia',
+]);
+const AQA_2A_UNITS = new Set([
+  'aqa_health_people',
+  'aqa_power_people',
+  'aqa_migration_empires',
+]);
+const AQA_2B_UNITS = new Set(['aqa_elizabethan_england', 'aqa_norman_england']);
+const OCR_PERIOD_UNITS = new Set(['ocr_persian_empire', 'ocr_foundations_of_rome']);
+const OCR_DEPTH_UNITS = new Set(['ocr_alexander', 'ocr_cleopatra']);
+
+function getHighTariffGapLabel(unitId = '') {
+  const uid = String(unitId || '');
+  if (EDEXCEL_P2_PERIOD_UNITS.has(uid)) return '8-Mark High-Tariff Gaps';
+  if (OCR_PERIOD_UNITS.has(uid) || OCR_DEPTH_UNITS.has(uid)) return '20-Mark High-Tariff Gaps';
+  if (AQA_1A_UNITS.has(uid)) return '12-Mark High-Tariff Gaps';
+  if (uid.startsWith('cie_')) return '10-Mark High-Tariff Gaps';
+  return 'High-Tariff Essay Gaps';
+}
+
+function getBoardLabelForRadar(unitId = '') {
+  const uid = String(unitId || '');
+  if (uid.startsWith('aqa_')) return 'AQA 8145';
+  if (uid.startsWith('ocr_')) return 'OCR J198';
+  if (uid.startsWith('cie_')) return 'Cambridge IGCSE 0470';
+  if (uid.startsWith('igcse_edexcel_')) return 'Edexcel IGCSE 4HI1';
+  return 'Edexcel 1HI0';
+}
+
 /**
  * Constructs an original Hub exam-style practice question directly from a specification radar point.
  */
@@ -131,100 +190,230 @@ function constructRadarPracticeQuestion(params = {}) {
   const lastExamined = params.last_examined || params.lastExamined || params.last || 'Never';
   const highTariffGap = Boolean(params.high_tariff_gap || params.highTariffGap);
   const teacherNote = params.teacher_note || params.teacherNote || '';
-  const unitId = params.unitId || '';
+  const unitId = String(params.unitId || '');
 
   const cleanPoint = pointText.replace(/\*\*/g, '').replace(/:\s*$/, '').trim();
   const cleanTopic = topicTitle.replace(/^\d+\.?\s*/, '').trim();
+  const cleanStemTarget = cleanPoint.replace(/\.$/, '');
+  const pointLow = cleanPoint.toLowerCase();
+  const secLow = secTitle.toLowerCase();
 
   let marks = 4;
   let type = 'consequence';
   let questionStem = '';
 
-  if (unitId === 'cme_new') {
-    if (
-      highTariffGap ||
-      cleanPoint.toLowerCase().includes('war') ||
-      cleanPoint.toLowerCase().includes('accord') ||
-      cleanPoint.toLowerCase().includes('crisis') ||
-      cleanPoint.toLowerCase().includes('mandate')
-    ) {
-      marks = 8;
-      type = 'importance';
-      questionStem = `Explain the importance of ${cleanPoint.replace(/\.$/, '')} for developments in the Middle East.`;
-    } else {
-      marks = 4;
-      type = 'consequence';
-      questionStem = `Explain one consequence of ${cleanPoint.replace(/\.$/, '')}.`;
-    }
-  } else if (unitId === 'weimar_nazi_germany' || unitId === 'usa' || unitId === 'russia_soviet_union' || unitId === 'maos_china') {
-    if (
-      cleanPoint.toLowerCase().includes('situation') ||
-      cleanPoint.toLowerCase().includes('reasons') ||
-      cleanPoint.toLowerCase().includes('challenges') ||
-      cleanPoint.toLowerCase().includes('growth') ||
-      cleanPoint.toLowerCase().includes('tactics') ||
-      cleanPoint.toLowerCase().includes('campaigns')
-    ) {
-      marks = 12;
-      type = 'causation';
-      questionStem = `Explain why ${cleanPoint.replace(/\.$/, '')} was significant.`;
-    } else if (highTariffGap) {
-      marks = 16;
-      type = 'interpretation-evaluation';
-      questionStem = `Evaluate the view that ${cleanPoint.replace(/\.$/, '')} was the decisive factor in this period. Explain your answer using your historical context.`;
-    } else {
-      marks = 4;
-      type = 'inference';
-      questionStem = `Identify two key historical inferences about ${cleanPoint.replace(/\.$/, '')} using contextual evidence.`;
-    }
-  } else if (unitId === 'eee') {
-    if (
-      cleanPoint.toLowerCase().includes('features') ||
-      cleanPoint.toLowerCase().includes('plots') ||
-      cleanPoint.toLowerCase().includes('exploration') ||
-      cleanPoint.toLowerCase().includes('theatre')
-    ) {
-      marks = 2;
-      type = 'feature';
-      questionStem = `Describe one feature of ${cleanPoint.replace(/\.$/, '')}.`;
-    } else if (highTariffGap) {
-      marks = 16;
-      type = 'judgement-essay';
-      questionStem = `'${cleanPoint.replace(/\.$/, '')} was the greatest challenge Elizabeth I faced.' How far do you agree? Explain your answer.`;
-    } else {
-      marks = 12;
-      type = 'causation';
-      questionStem = `Explain why ${cleanPoint.replace(/\.$/, '')} caused problems for Elizabeth I.`;
-    }
-  } else if (unitId === 'edexcel_medicine') {
-    if (secTitle.toLowerCase().includes('western front')) {
+  if (EDEXCEL_P1_UNITS.has(unitId)) {
+    const isHistoricEnv =
+      secLow.includes('western front') ||
+      secLow.includes('whitechapel') ||
+      secLow.includes('notting hill') ||
+      secLow.includes('historic environment') ||
+      secLow.includes('london') ||
+      secLow.includes('blitz');
+    if (isHistoricEnv) {
       if (
         highTariffGap ||
-        cleanPoint.toLowerCase().includes('treatment') ||
-        cleanPoint.toLowerCase().includes('trench') ||
-        cleanPoint.toLowerCase().includes('injuries')
+        pointLow.includes('treatment') ||
+        pointLow.includes('trench') ||
+        pointLow.includes('injuries') ||
+        pointLow.includes('police') ||
+        pointLow.includes('housing') ||
+        pointLow.includes('source')
       ) {
         marks = 8;
         type = 'utility';
-        questionStem = `Assess how contemporary medical records could be used to investigate ${cleanPoint.replace(/\.$/, '')}.`;
+        questionStem = `Assess how contemporary primary records could be used to investigate ${cleanStemTarget}.`;
       } else {
-        marks = 2;
-        type = 'feature';
-        questionStem = `Describe one feature of ${cleanPoint.replace(/\.$/, '')}.`;
+        marks = 4;
+        type = 'features';
+        questionStem = `Describe two features of ${cleanStemTarget}.`;
       }
     } else if (highTariffGap) {
       marks = 16;
       type = 'essay';
-      questionStem = `'${cleanPoint.replace(/\.$/, '')} was the main turning point.' How far do you agree? Explain your answer.`;
+      questionStem = `‘${cleanStemTarget} was the main turning point.’ How far do you agree? Explain your answer.`;
+    } else if (pointLow.includes('similar') || pointLow.includes('different') || pointLow.includes('continuity')) {
+      marks = 4;
+      type = 'comparison';
+      questionStem = `Explain one way in which ${cleanStemTarget} showed continuity or change across two periods.`;
     } else {
       marks = 12;
       type = 'causation';
-      questionStem = `Explain why there were changes in ${cleanPoint.replace(/\.$/, '')}.`;
+      questionStem = `Explain why there were changes in ${cleanStemTarget}.`;
+    }
+  } else if (EDEXCEL_P2_PERIOD_UNITS.has(unitId)) {
+    if (
+      highTariffGap ||
+      pointLow.includes('war') ||
+      pointLow.includes('accord') ||
+      pointLow.includes('crisis') ||
+      pointLow.includes('treaty') ||
+      pointLow.includes('mandate')
+    ) {
+      marks = 8;
+      type = 'importance';
+      questionStem = `Explain the importance of ${cleanStemTarget} for developments in ${cleanTopic || 'this period'}.`;
+    } else if (
+      pointLow.includes('development') ||
+      pointLow.includes('events') ||
+      pointLow.includes('sequence') ||
+      pointLow.includes('campaign')
+    ) {
+      marks = 8;
+      type = 'narrative';
+      questionStem = `Write a narrative account analysing the key events surrounding ${cleanStemTarget}.`;
+    } else {
+      marks = 4;
+      type = 'consequence';
+      questionStem = `Explain one consequence of ${cleanStemTarget}.`;
+    }
+  } else if (EDEXCEL_P2_DEPTH_UNITS.has(unitId)) {
+    if (highTariffGap) {
+      marks = 16;
+      type = 'judgement-essay';
+      questionStem = `‘${cleanStemTarget} was the greatest challenge of this period.’ How far do you agree? Explain your answer.`;
+    } else if (
+      pointLow.includes('features') ||
+      pointLow.includes('plots') ||
+      pointLow.includes('exploration') ||
+      pointLow.includes('theatre') ||
+      pointLow.includes('government')
+    ) {
+      marks = 4;
+      type = 'features';
+      questionStem = `Describe two features of ${cleanStemTarget}.`;
+    } else {
+      marks = 12;
+      type = 'causation';
+      questionStem = `Explain why ${cleanStemTarget} was significant in this period.`;
+    }
+  } else if (EDEXCEL_P3_UNITS.has(unitId)) {
+    if (highTariffGap) {
+      marks = 16;
+      type = 'interpretation-evaluation';
+      questionStem = `Evaluate the view that ${cleanStemTarget} was the decisive factor in this period. Explain your answer using your historical context.`;
+    } else if (
+      pointLow.includes('situation') ||
+      pointLow.includes('reasons') ||
+      pointLow.includes('challenges') ||
+      pointLow.includes('growth') ||
+      pointLow.includes('tactics') ||
+      pointLow.includes('campaigns')
+    ) {
+      marks = 12;
+      type = 'causation';
+      questionStem = `Explain why ${cleanStemTarget} was significant.`;
+    } else {
+      marks = 4;
+      type = 'inference';
+      questionStem = `Identify two key historical inferences about ${cleanStemTarget} using contextual evidence.`;
+    }
+  } else if (AQA_1A_UNITS.has(unitId)) {
+    if (highTariffGap) {
+      marks = 12;
+      type = 'aqa_two_bullets_12';
+      questionStem = `Which of the following was the more important reason for developments in ${cleanTopic || 'this period'}: ${cleanStemTarget} or wider opposition/economic change? Explain your answer with reference to both.`;
+    } else if (pointLow.includes('lives') || pointLow.includes('affected') || pointLow.includes('impact')) {
+      marks = 8;
+      type = 'aqa_in_what_ways_8';
+      questionStem = `In what ways were people’s lives affected by ${cleanStemTarget}? Explain your answer.`;
+    } else {
+      marks = 4;
+      type = 'aqa_describe_4';
+      questionStem = `Describe two problems or features associated with ${cleanStemTarget}.`;
+    }
+  } else if (AQA_1B_UNITS.has(unitId)) {
+    if (highTariffGap) {
+      marks = 16;
+      type = 'aqa_essay_16_spag';
+      questionStem = `‘${cleanStemTarget} was the main reason for increasing tension in this period.’ How far do you agree with this statement? Explain your answer.`;
+    } else if (pointLow.includes('crisis') || pointLow.includes('escalation') || pointLow.includes('events')) {
+      marks = 8;
+      type = 'aqa_account_8';
+      questionStem = `Write an account of how ${cleanStemTarget} became a wider international crisis.`;
+    } else if (pointLow.includes('source') || pointLow.includes('reaction') || pointLow.includes('propaganda')) {
+      marks = 12;
+      type = 'aqa_utility_12';
+      questionStem = `How useful are contemporary sources to a historian studying ${cleanStemTarget}? Explain your answer.`;
+    } else {
+      marks = 4;
+      type = 'aqa_source_know_4';
+      questionStem = `Explain how contextual knowledge supports a contemporary source’s view of ${cleanStemTarget}.`;
+    }
+  } else if (AQA_2A_UNITS.has(unitId) || AQA_2B_UNITS.has(unitId)) {
+    if (highTariffGap) {
+      marks = 16;
+      type = AQA_2B_UNITS.has(unitId) ? 'aqa_historic_env_16' : 'aqa_factors_16_spag';
+      questionStem = `‘${cleanStemTarget} was the main factor explaining change in this period.’ How far do you agree? Explain your answer.`;
+    } else {
+      marks = 8;
+      type = AQA_2B_UNITS.has(unitId) ? 'aqa_importance_8' : 'aqa_significance_8';
+      questionStem = `Explain the significance of ${cleanStemTarget} for developments in ${cleanTopic || 'this period'}.`;
+    }
+  } else if (OCR_PERIOD_UNITS.has(unitId)) {
+    if (highTariffGap) {
+      marks = 20;
+      type = 'ocr_period_essay_20';
+      questionStem = `‘${cleanStemTarget} was the most important factor in shaping this period.’ How far do you agree with this view?`;
+    } else if (pointLow.includes('source') || pointLow.includes('evidence') || pointLow.includes('account')) {
+      marks = 15;
+      type = 'ocr_passage_15';
+      questionStem = `Using historical context and ancient sources, evaluate how far the evidence supports views of ${cleanStemTarget}.`;
+    } else if (pointLow.includes('why') || pointLow.includes('impact') || pointLow.includes('consequence')) {
+      marks = 10;
+      type = 'ocr_passage_10';
+      questionStem = `Using details from ancient accounts and your own knowledge, explain the impact of ${cleanStemTarget}.`;
+    } else {
+      marks = 6;
+      type = 'ocr_outline_6';
+      questionStem = `Outline the main features of ${cleanStemTarget}.`;
+    }
+  } else if (OCR_DEPTH_UNITS.has(unitId)) {
+    if (highTariffGap) {
+      marks = 20;
+      type = 'ocr_depth_essay_20';
+      questionStem = `‘${cleanStemTarget} was the decisive turning point of this depth study.’ How far do you agree?`;
+    } else if (pointLow.includes('why') || pointLow.includes('significance') || pointLow.includes('impact')) {
+      marks = 10;
+      type = 'ocr_depth_explain_10';
+      questionStem = `Explain the historical significance of ${cleanStemTarget} using ancient evidence and your own knowledge.`;
+    } else {
+      marks = 5;
+      type = 'ocr_discrete_5';
+      questionStem = `Explain what ancient sources reveal about ${cleanStemTarget}.`;
+    }
+  } else if (unitId.startsWith('cie_')) {
+    if (highTariffGap) {
+      marks = 10;
+      type = 'cie_p1_agree_10';
+      questionStem = `‘${cleanStemTarget} was the main reason for change in this period.’ How far do you agree? Explain your answer.`;
+    } else if (pointLow.includes('why') || pointLow.includes('cause') || pointLow.includes('impact')) {
+      marks = 6;
+      type = 'cie_p1_explain_6';
+      questionStem = `Why was ${cleanStemTarget} important in this period? Explain your answer.`;
+    } else {
+      marks = 4;
+      type = 'cie_p1_describe_4';
+      questionStem = `Describe the main features of ${cleanStemTarget}.`;
+    }
+  } else if (unitId.startsWith('igcse_edexcel_')) {
+    if (highTariffGap) {
+      marks = 16;
+      type = 'igcse_edexcel_essay_16';
+      questionStem = `‘${cleanStemTarget} was the main reason for change in this period.’ How far do you agree? Explain your answer.`;
+    } else if (pointLow.includes('source') || pointLow.includes('impression') || pointLow.includes('extract')) {
+      marks = 6;
+      type = 'igcse_edexcel_impression_6';
+      questionStem = `What impression does a contemporary extract give about ${cleanStemTarget}? Explain your answer.`;
+    } else {
+      marks = 8;
+      type = 'igcse_edexcel_effects_8';
+      questionStem = `Explain two effects of ${cleanStemTarget} on developments in this period.`;
     }
   } else {
     marks = highTariffGap ? 16 : 12;
     type = highTariffGap ? 'essay' : 'causation';
-    questionStem = `Explain why ${cleanPoint.replace(/\.$/, '')} was historically significant.`;
+    questionStem = `Explain why ${cleanStemTarget} was historically significant.`;
   }
 
   return {
@@ -247,7 +436,7 @@ function constructRadarPracticeQuestion(params = {}) {
       `HUB SPECIFICATION REVISION GUIDE:`,
       `• Specification Point: ${cleanPoint}`,
       `• Historical Context: Review relevant classroom notes and textbook coverage for ${cleanTopic}.`,
-      `• Required Structure: Aligns with Edexcel 1HI0 marking criteria — refer to the Structure Strip Hint for the ${marks}-mark target.`,
+      `• Required Structure: Aligns with ${getBoardLabelForRadar(unitId)} marking criteria — refer to the Structure Strip Hint for the ${marks}-mark target.`,
     ],
     source_context: secTitle,
     provenance_clue:
@@ -449,7 +638,7 @@ function buildTrendMatrixUI(container, trendData, unitId, cfg) {
           <span style="color: #cbd5e1;">|</span>
           <span><strong style="color: #0f172a; font-weight: 800;">${overdueCount}</strong> Overdue Topics</span>
           <span style="color: #cbd5e1;">|</span>
-          <span><strong style="color: #0f172a; font-weight: 800;">${highTariffGaps}</strong> ${unitId === 'cme_new' ? '8-Mark High-Tariff Gaps' : 'High-Tariff Essay Gaps'}</span>
+          <span><strong style="color: #0f172a; font-weight: 800;">${highTariffGaps}</strong> ${getHighTariffGapLabel(unitId)}</span>
           <span style="color: #cbd5e1;">|</span>
           <span><strong style="color: #0f172a; font-weight: 800;">${totalPoints}</strong> Syllabus Points Mapped</span>
         </div>
@@ -485,7 +674,7 @@ function buildTrendMatrixUI(container, trendData, unitId, cfg) {
             <div style="display: flex; gap: 8px; flex-wrap: wrap;" id="etm-radar-filters">
               <button class="etm-pill active" data-filter="all" style="padding: 7px 16px; border-radius: 20px; border: 1px solid #cbd5e1; background: #0f172a; color: white; cursor: pointer; font-weight: 600; font-size: 0.85rem;">All Topics (${totalPoints})</button>
               <button class="etm-pill" data-filter="high" style="padding: 7px 16px; border-radius: 20px; border: 1px solid #fca5a5; background: #fee2e2; color: #991b1b; cursor: pointer; font-weight: 700; font-size: 0.85rem;">🔴 Highly Overdue / Unexamined (${overdueCount})</button>
-              <button class="etm-pill" data-filter="gaps" style="padding: 7px 16px; border-radius: 20px; border: 1px solid #fde68a; background: #fef3c7; color: #92400e; cursor: pointer; font-weight: 700; font-size: 0.85rem;">🎯 ${unitId === 'cme_new' ? '8-Mark High-Tariff Gaps' : 'High-Tariff Essay Gaps'} (${highTariffGaps})</button>
+              <button class="etm-pill" data-filter="gaps" style="padding: 7px 16px; border-radius: 20px; border: 1px solid #fde68a; background: #fef3c7; color: #92400e; cursor: pointer; font-weight: 700; font-size: 0.85rem;">🎯 ${getHighTariffGapLabel(unitId)} (${highTariffGaps})</button>
             </div>
           </div>
         </div>

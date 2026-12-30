@@ -2252,7 +2252,32 @@ export default {
           "theme_heading": "Slaying the Five Giants: William Beveridge & The Blueprint for Welfare (1942)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Londoners queued in winter fog outside the state bookshop on Kingsway in December 1942 to buy a thick white report. Economist <strong>Sir William Beveridge</strong> had written <em>Social Insurance and Allied Services</em>. Known as the <strong>Beveridge Report</strong>, it sold over 630,000 copies to hopeful families within weeks.</p><p class=\"prose-p\">Beveridge urged Britain to slay <strong>five giants</strong> blocking progress: Want or poverty, Disease, Ignorance, Squalor in slum homes, and Idleness from joblessness. Paid through weekly shared insurance, his plan promised <strong>cradle to grave</strong> care for all citizens. Illness, old age, or lost work would no longer ruin families.</p>",
           "isReversed": true,
-          "sources": [],
+          "sources": [
+            {
+              "letter": "C",
+              "title": "Source C (Parliamentary Speech): Aneurin Bevan on the Moral Foundation of the NHS (1946)",
+              "text": "“No society can legitimately call itself civilised if a sick person is denied medical aid because of lack of means. Society becomes more wholesome, more serene, and spiritually healthier if it knows that its citizens have at the back of their consciousness the knowledge that not only themselves, but all their fellows, have access, when ill, to the best that medical skill can provide without payment.”",
+              "citation": "Aneurin Bevan, Minister of Health, House of Commons Speech on the Second Reading of the National Health Service Bill (30 April 1946).",
+              "question_badge": "Reliability & Provenance",
+              "model_answer": "It is directly authored by the architect of the NHS, Aneurin Bevan, articulating the core egalitarian principle that healthcare is a universal moral right rather than a commercial commodity.",
+              "source_context": "Speech delivered in Parliament by Health Minister Aneurin Bevan introducing the National Health Service Bill on 30 April 1946.",
+              "teacher_notes": {
+                "source_context": "Speech delivered in Parliament by Health Minister Aneurin Bevan introducing the National Health Service Bill on 30 April 1946. **Class Discussion:** Why did Bevan insist that healthcare must be free for everyone, including the wealthy, rather than means-tested only for the poor?",
+                "hinge_question": "Why did Bevan insist that healthcare must be free for everyone, including the wealthy, rather than means-tested only for the poor?"
+              },
+              "id": "pwb_l2_src_c",
+              "type": "written",
+              "src": "",
+              "image": "",
+              "context": "Speech delivered in Parliament by Health Minister Aneurin Bevan introducing the National Health Service Bill on 30 April 1946.",
+              "question": "Why is this parliamentary speech highly valuable for a historian investigating the core founding philosophy of the NHS?",
+              "studio_audio": "/audio/sources/post_war_britain/lesson_2_sC.mp3",
+              "studio_voice_label": "Aneurin Bevan on the Moral Found…",
+              "target_stage": 2,
+              "evidential_move": "Articulates Universal Moral Right to Care",
+              "story_bridge": "Presenting his health bill alongside Attlee’s 1946 National Insurance reforms, Health Minister Aneurin Bevan argues that a civilised nation must never deny medical help for lack of money."
+            }
+          ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Londoners queued in winter fog outside the state bookshop on Kingsway in December 1942 to buy a thick white report. Economist <strong>Sir William Beveridge</strong> had written <em>Social Insurance and Allied Services</em>. Known as the <strong>Beveridge Report</strong>, it sold over 630,000 copies to hopeful families within weeks.</p><p class=\"prose-p\">Beveridge urged Britain to slay <strong>five giants</strong> blocking progress: Want or poverty, Disease, Ignorance, Squalor in slum homes, and Idleness from joblessness. Paid through weekly shared insurance, his plan promised <strong>cradle to grave</strong> care for all citizens. Illness, old age, or lost work would no longer ruin families.</p>",
           "image": "/images/aqa_health_people/l15_b5_beveridge_report_1942.jpg",
           "image_alt": "Original November 1942 HMSO title page of Social Insurance and Allied Services, Report by Sir William Beveridge (Cmd. 6404)",
@@ -2347,30 +2372,6 @@ export default {
               "target_stage": 4,
               "evidential_move": "Demonstrates Immediate Demand for Free Care",
               "story_bridge": "Issued free under the new welfare system that replaced Poor Law charity in 1948, over five million pairs of NHS spectacles proved how much unmet illness families had endured."
-            },
-            {
-              "letter": "C",
-              "title": "Source C (Parliamentary Speech): Aneurin Bevan on the Moral Foundation of the NHS (1946)",
-              "text": "“No society can legitimately call itself civilised if a sick person is denied medical aid because of lack of means. Society becomes more wholesome, more serene, and spiritually healthier if it knows that its citizens have at the back of their consciousness the knowledge that not only themselves, but all their fellows, have access, when ill, to the best that medical skill can provide without payment.”",
-              "citation": "Aneurin Bevan, Minister of Health, House of Commons Speech on the Second Reading of the National Health Service Bill (30 April 1946).",
-              "question_badge": "Reliability & Provenance",
-              "model_answer": "It is directly authored by the architect of the NHS, Aneurin Bevan, articulating the core egalitarian principle that healthcare is a universal moral right rather than a commercial commodity.",
-              "source_context": "Speech delivered in Parliament by Health Minister Aneurin Bevan introducing the National Health Service Bill on 30 April 1946.",
-              "teacher_notes": {
-                "source_context": "Speech delivered in Parliament by Health Minister Aneurin Bevan introducing the National Health Service Bill on 30 April 1946. **Class Discussion:** Why did Bevan insist that healthcare must be free for everyone, including the wealthy, rather than means-tested only for the poor?",
-                "hinge_question": "Why did Bevan insist that healthcare must be free for everyone, including the wealthy, rather than means-tested only for the poor?"
-              },
-              "id": "pwb_l2_src_c",
-              "type": "written",
-              "src": "",
-              "image": "",
-              "context": "Speech delivered in Parliament by Health Minister Aneurin Bevan introducing the National Health Service Bill on 30 April 1946.",
-              "question": "Why is this parliamentary speech highly valuable for a historian investigating the core founding philosophy of the NHS?",
-              "studio_audio": "/audio/sources/post_war_britain/lesson_2_sC.mp3",
-              "studio_voice_label": "Aneurin Bevan on the Moral Found…",
-              "target_stage": 4,
-              "evidential_move": "Articulates Universal Moral Right to Care",
-              "story_bridge": "Presenting his health bill alongside Attlee’s 1946 National Insurance reforms, Health Minister Aneurin Bevan argues that a civilised nation must never deny medical help for lack of money."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> For over a century, losing wages meant fearing Victorian <strong>Poor Law workhouses</strong>, where poor families were split up. Attlee’s government swept that harsh world away with the <strong>National Insurance Act 1946</strong>. Workers, bosses, and the state paid weekly sums into one shared pot for sick pay, jobless aid, and old-age pensions.</p><p class=\"prose-p\">Two years later, the <strong>National Assistance Act 1948</strong> shut the old workhouses for good. A new national safety net gave cash help to older, sick, or poorer people lacking enough weekly credits. At last, legal rights replaced charity and shame.</p>",
@@ -2541,7 +2542,7 @@ export default {
           "question": "Why is this parliamentary speech highly valuable for a historian investigating the core founding philosophy of the NHS?",
           "studio_audio": "/audio/sources/post_war_britain/lesson_2_sC.mp3",
           "studio_voice_label": "Aneurin Bevan on the Moral Found…",
-          "target_stage": 4,
+          "target_stage": 2,
           "evidential_move": "Articulates Universal Moral Right to Care",
           "story_bridge": "Presenting his health bill alongside Attlee’s 1946 National Insurance reforms, Health Minister Aneurin Bevan argues that a civilised nation must never deny medical help for lack of money."
         },
@@ -2634,11 +2635,11 @@ export default {
           }
         ],
         "source_context": {
-          "Source B": "Vernesta Cyril later received an OBE for services to midwifery and community care in Wales; her testimony connects the creation of the NHS directly to the Windrush generation. **Class Discussion:** Why must historians examine both cabinet ministers’ speeches and migrant nurses’ oral histories to tell the full story of the NHS?",
-          "Source D": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience. **Class Discussion:** How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?",
           "Source A": "Official portrait of Clement Attlee taking office as Prime Minister in July 1945. **Class Discussion:** Why did British voters reject Churchill as a peacetime leader despite his victorious war leadership?",
+          "Source B": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients. **Class Discussion:** How does this simple pair of glasses prove that healthcare in Britain was deeply unequal prior to 1948?",
           "Source C": "Speech delivered in Parliament by Health Minister Aneurin Bevan introducing the National Health Service Bill on 30 April 1946. **Class Discussion:** Why did Bevan insist that healthcare must be free for everyone, including the wealthy, rather than means-tested only for the poor?",
-          "Source E": "Physical medical artifact: 1948 standard NHS spectacles. Within the first nine months, the NHS supplied over 5.25 million pairs of glasses and treated 6.5 million dental patients. **Class Discussion:** How does this simple pair of glasses prove that healthcare in Britain was deeply unequal prior to 1948?"
+          "Source D": "Vernesta Cyril later received an OBE for services to midwifery and community care in Wales; her testimony connects the creation of the NHS directly to the Windrush generation. **Class Discussion:** Why must historians examine both cabinet ministers’ speeches and migrant nurses’ oral histories to tell the full story of the NHS?",
+          "Source E": "Pairing Sylvia Diggory’s patient memory with Aneurin Bevan’s 1946 Commons speech allows pupils to test grand political promises against ordinary children’s lived experience. **Class Discussion:** How does interviewing someone decades later (1988) affect both the strengths and limits of Sylvia Diggory’s 1948 memory?"
         },
         "delivery_plan": {
           "format": "2-Lesson Sequence (50 mins each)",
@@ -4657,8 +4658,8 @@ export default {
           }
         ],
         "source_context": {
-          "Source A": "The statutory text of the British Nationality Act 1948 passed by Parliament. **Class Discussion:** Why did British politicians celebrate imperial citizenship in theory, yet express private alarm when non-white citizens actually arrived to live in Britain?",
-          "Source B": "Original Board of Trade passenger shipping manifest for the Empire Windrush preserved at The National Archives, Kew (BT 26/1237). **Class Discussion:** Why does this administrative document challenge the hostile contemporary stereotype that Commonwealth arrivals were unskilled economic dependents?",
+          "Source A": "Original Board of Trade passenger shipping manifest for the Empire Windrush preserved at The National Archives, Kew (BT 26/1237). **Class Discussion:** Why does this administrative document challenge the hostile contemporary stereotype that Commonwealth arrivals were unskilled economic dependents?",
+          "Source B": "The statutory text of the British Nationality Act 1948 passed by Parliament. **Class Discussion:** Why did British politicians celebrate imperial citizenship in theory, yet express private alarm when non-white citizens actually arrived to live in Britain?",
           "Source C": "Photograph of young Lord Kitchener, the renowned calypso artist who sang 'London is the Place for Me' on the quayside at Tilbury in June 1948. **Class Discussion:** How did the reality of British racial hostility contrast with the boundless optimism expressed in Kitchener's calypso?",
           "Source D": "Oral history interview with Alford Gardner, who served in the RAF during WWII and arrived on the Empire Windrush in 1948. **Class Discussion:** Why was overt racial discrimination completely legal in housing and employment in Britain throughout the 1950s?",
           "Source E": "Editorial written by Claudia Jones in the West Indian Gazette launching the first London Caribbean Carnival at St Pancras Town Hall in January 1959. **Class Discussion:** Why was a cultural celebration like Carnival an effective political response to violent racial riots?"
@@ -6531,9 +6532,9 @@ export default {
         ],
         "source_context": {
           "Source A": "Public press statement issued by the General Manager of the state-owned Bristol Omnibus Company on 3 May 1963. **Class Discussion:** Why did the bus management and trade union shop stewards attempt to blame each other for the colour bar?",
+          "Source B": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4. **Class Discussion:** Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?",
           "Source C": "On 1 May 1963, youth worker Paul Stephenson and the West Indian Development Council announced a total passenger boycott of Bristol buses after Guy Bailey was rejected for an interview solely because he was Black. **Class Discussion:** Why did the West Indian Development Council adopt non-violent boycott tactics inspired by Martin Luther King rather than relying on existing trade union mechanisms?",
-          "Source B": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963. **Class Discussion:** Why was student solidarity and media coverage vital in pressuring the bus company to abandon its colour bar?",
-          "Source D": "Note for teachers: this extract combines retrospective journalism with Roy Hackett’s direct spoken ultimatum (\"If he can’t drive it, then the bus won’t be moving, will it?\"), centring local Caribbean leadership in Lesson 4. **Class Discussion:** Why is it important to read grassroots organisers’ accounts alongside official press statements and Acts of Parliament?",
+          "Source D": "Archival photograph of university students holding public protest demonstrations in central Bristol in support of the boycott in May 1963. **Class Discussion:** Why was student solidarity and media coverage vital in pressuring the bus company to abandon its colour bar?",
           "Source E": "The statutory text of the Race Relations Act 1965, the first legislation in British history addressing racial discrimination. **Class Discussion:** Why did the British Parliament choose conciliation rather than criminal penalties when enforcing the 1965 Act?"
         },
         "delivery_plan": {
@@ -8032,7 +8033,32 @@ export default {
           "image_alt": "Black-and-white archival portrait of philosopher Bertrand Russell smoking a pipe beside shelves of books in 1950",
           "caption": "Bertrand Russell (1950, Rijksmuseum Amsterdam): Founding president of the Campaign for Nuclear Disarmament (CND) in 1958, Russell helped mobilise tens of thousands of citizens in Britain’s anti-nuclear peace movement.",
           "isReversed": true,
-          "sources": [],
+          "sources": [
+            {
+              "letter": "E",
+              "title": "Source E (Political Pamphlet): E. P. Thompson, \"Protest and Survive\" (1980)",
+              "text": "“The booklet 'Protect and Survive' is a cruel and dangerous deception. It is designed not to protect human lives, but to protect the nuclear strategy of our rulers from democratic scrutiny. By pretending that a war fought with thermonuclear megaton weapons can be weathered beneath cardboard and mattresses, the government is attempting to condition the British people into accepting nuclear weapons as normal. There is no survival in nuclear war: our only defence is to protest and dismantle these machines of doom.”",
+              "citation": "E. P. Thompson, Protest and Survive, CND Pamphlet (1980).",
+              "question_badge": "Cross-Referencing",
+              "model_answer": "Thompson contends that nuclear war is unsurvivable, accusing the government of using civil defence instructions as psychological propaganda to fool the public into accepting nuclear weapons rather than demanding peace.",
+              "source_context": "Pamphlet written by historian and CND leader E. P. Thompson responding to the government's Protect and Survive booklet.",
+              "teacher_notes": {
+                "source_context": "Pamphlet written by historian and CND leader E. P. Thompson responding to the government's Protect and Survive booklet. **Class Discussion:** Why did anti-nuclear campaigners argue that civil defence made nuclear war more likely rather than less likely?",
+                "hinge_question": "Why did anti-nuclear campaigners argue that civil defence made nuclear war more likely rather than less likely?"
+              },
+              "id": "pwb_l5_src_e",
+              "type": "written",
+              "src": "",
+              "image": "",
+              "context": "Pamphlet written by historian and CND leader E. P. Thompson responding to the government's Protect and Survive booklet.",
+              "question": "How does E. P. Thompson's argument in Source E directly challenge the Home Office guidance in Source B?",
+              "studio_audio": "/audio/sources/post_war_britain/lesson_5_sE.mp3",
+              "studio_voice_label": "E. P. Thompson (1980)",
+              "target_stage": 2,
+              "evidential_move": "Dismantles Civil Defence Claims as Propaganda",
+              "story_bridge": "Replying directly to the Home Office booklet in 1980, historian E. P. Thompson dismisses makeshift indoor shelters as dangerous propaganda meant to quiet anti-nuclear dissent."
+            }
+          ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Artist <strong>Gerald Holtom</strong> bent over his London drawing board in early 1958 to sketch a stark black-and-white circle for peace marchers. Inside the ring, straight bars merged the naval flag signs <strong>N for Nuclear</strong> and <strong>D for Disarmament</strong>. Holtom refused copyright so anyone on Earth could paint his badge on banners.</p><p class=\"prose-p\">That February, campaigners set up the <strong>Campaign for Nuclear Disarmament</strong>, known as <strong>CND</strong>, and chose Holtom’s sign. Led by thinker <strong>Bertrand Russell</strong> and Canon John Collins, CND warned against deadly fallout and urged one-sided arms cuts.</p>",
           "stage_hook_map": {
             "id": "ks3-pwb-l5-protest-rights-nuclear-britain-map",
@@ -8207,29 +8233,6 @@ export default {
           "isReversed": true,
           "sources": [
             {
-              "letter": "B",
-              "title": "Source B (Official Pamphlet Cover): UK Home Office \"Protect and Survive\" Civil Defence Booklet (1980)",
-              "src": "/images/upgraded/ks3-modern/pwb_l5_src_d_protect_and_survive_cover_1980.jpg",
-              "image": "/images/upgraded/ks3-modern/pwb_l5_src_d_protect_and_survive_cover_1980.jpg",
-              "caption": "Front cover of the British government civil defence booklet 'Protect and Survive', published by HMSO for the Home Office in May 1980.",
-              "citation": "Home Office & Central Office of Information, HMSO, London, May 1980.",
-              "question_badge": "Author's Purpose",
-              "model_answer": "The government aimed to reassure citizens that nuclear war was survivable through disciplined domestic civil defence preparations, maintaining public calm and sustaining political support for Britain's nuclear deterrent.",
-              "source_context": "Official publication cover of the Home Office manual Protect and Survive.",
-              "teacher_notes": {
-                "source_context": "Official publication cover of the Home Office manual Protect and Survive. **Class Discussion:** Did publishing survival guides reassure the British public or increase civilian dread and cynicism towards nuclear strategy?",
-                "hinge_question": "Did publishing survival guides reassure the British public or increase civilian dread and cynicism towards nuclear strategy?"
-              },
-              "id": "pwb_l5_src_b",
-              "type": "visual",
-              "context": "Official publication cover of the Home Office manual Protect and Survive.",
-              "image_alt": "Front cover of the May 1980 UK Home Office booklet PROTECT AND SURVIVE showing a white silhouette of two parents and two children inside a protective ring on an orange-and-black background above the subtitle This booklet tells you how to make your home and your family as safe as possible under nuclear attack",
-              "question": "What message did the Home Office intend to convey to British families through the publication of 'Protect and Survive' in 1980?",
-              "target_stage": 4,
-              "evidential_move": "Promotes Domestic Survival Against Nuclear Attack",
-              "story_bridge": "Contrasting sharply with secret state bunkers, the Home Office’s 1980 leaflet urged ordinary households to weather atomic blasts behind propped inner doors and cushions."
-            },
-            {
               "letter": "C",
               "title": "Source C (Architectural Photograph): The Royal Observer Corps Bunker at York (1961)",
               "src": "/images/york_cold_war_bunker.jpg",
@@ -8297,6 +8300,29 @@ export default {
           "isReversed": false,
           "sources": [
             {
+              "letter": "B",
+              "title": "Source B (Official Pamphlet Cover): UK Home Office \"Protect and Survive\" Civil Defence Booklet (1980)",
+              "src": "/images/upgraded/ks3-modern/pwb_l5_src_d_protect_and_survive_cover_1980.jpg",
+              "image": "/images/upgraded/ks3-modern/pwb_l5_src_d_protect_and_survive_cover_1980.jpg",
+              "caption": "Front cover of the British government civil defence booklet 'Protect and Survive', published by HMSO for the Home Office in May 1980.",
+              "citation": "Home Office & Central Office of Information, HMSO, London, May 1980.",
+              "question_badge": "Author's Purpose",
+              "model_answer": "The government aimed to reassure citizens that nuclear war was survivable through disciplined domestic civil defence preparations, maintaining public calm and sustaining political support for Britain's nuclear deterrent.",
+              "source_context": "Official publication cover of the Home Office manual Protect and Survive.",
+              "teacher_notes": {
+                "source_context": "Official publication cover of the Home Office manual Protect and Survive. **Class Discussion:** Did publishing survival guides reassure the British public or increase civilian dread and cynicism towards nuclear strategy?",
+                "hinge_question": "Did publishing survival guides reassure the British public or increase civilian dread and cynicism towards nuclear strategy?"
+              },
+              "id": "pwb_l5_src_b",
+              "type": "visual",
+              "context": "Official publication cover of the Home Office manual Protect and Survive.",
+              "image_alt": "Front cover of the May 1980 UK Home Office booklet PROTECT AND SURVIVE showing a white silhouette of two parents and two children inside a protective ring on an orange-and-black background above the subtitle This booklet tells you how to make your home and your family as safe as possible under nuclear attack",
+              "question": "What message did the Home Office intend to convey to British families through the publication of 'Protect and Survive' in 1980?",
+              "target_stage": 5,
+              "evidential_move": "Promotes Domestic Survival Against Nuclear Attack",
+              "story_bridge": "Contrasting sharply with secret state bunkers, the Home Office’s 1980 leaflet urged ordinary households to weather atomic blasts behind propped inner doors and cushions."
+            },
+            {
               "letter": "D",
               "title": "Source D (Peace Camp Memoir): Ann Pettitt, Walking to Greenham (Recollection of 1981)",
               "caption": "Welsh mother and peace activist Ann Pettitt explaining why she helped organise the 1981 women’s march from Cardiff to RAF Greenham Common, which sparked a 19-year women’s peace camp.",
@@ -8318,30 +8344,6 @@ export default {
               "target_stage": 5,
               "evidential_move": "Captures Maternal Dread Driving Greenham Protest",
               "story_bridge": "Remembering why she helped march women from Cardiff to Berkshire in 1981, Ann Pettitt shows how fear for children’s futures sparked the Greenham Common peace camp."
-            },
-            {
-              "letter": "E",
-              "title": "Source E (Political Pamphlet): E. P. Thompson, \"Protest and Survive\" (1980)",
-              "text": "“The booklet 'Protect and Survive' is a cruel and dangerous deception. It is designed not to protect human lives, but to protect the nuclear strategy of our rulers from democratic scrutiny. By pretending that a war fought with thermonuclear megaton weapons can be weathered beneath cardboard and mattresses, the government is attempting to condition the British people into accepting nuclear weapons as normal. There is no survival in nuclear war: our only defence is to protest and dismantle these machines of doom.”",
-              "citation": "E. P. Thompson, Protest and Survive, CND Pamphlet (1980).",
-              "question_badge": "Cross-Referencing",
-              "model_answer": "Thompson contends that nuclear war is unsurvivable, accusing the government of using civil defence instructions as psychological propaganda to fool the public into accepting nuclear weapons rather than demanding peace.",
-              "source_context": "Pamphlet written by historian and CND leader E. P. Thompson responding to the government's Protect and Survive booklet.",
-              "teacher_notes": {
-                "source_context": "Pamphlet written by historian and CND leader E. P. Thompson responding to the government's Protect and Survive booklet. **Class Discussion:** Why did anti-nuclear campaigners argue that civil defence made nuclear war more likely rather than less likely?",
-                "hinge_question": "Why did anti-nuclear campaigners argue that civil defence made nuclear war more likely rather than less likely?"
-              },
-              "id": "pwb_l5_src_e",
-              "type": "written",
-              "src": "",
-              "image": "",
-              "context": "Pamphlet written by historian and CND leader E. P. Thompson responding to the government's Protect and Survive booklet.",
-              "question": "How does E. P. Thompson's argument in Source E directly challenge the Home Office guidance in Source B?",
-              "studio_audio": "/audio/sources/post_war_britain/lesson_5_sE.mp3",
-              "studio_voice_label": "E. P. Thompson (1980)",
-              "target_stage": 5,
-              "evidential_move": "Dismantles Civil Defence Claims as Propaganda",
-              "story_bridge": "Replying directly to the Home Office booklet in 1980, historian E. P. Thompson dismisses makeshift indoor shelters as dangerous propaganda meant to quiet anti-nuclear dissent."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Unscrew inner doors, stack mattresses, and crouch indoors if four-minute warning sirens wailed. That was the advice inside <strong>Protect and Survive</strong>, a 32-page civil defence leaflet sent out by Margaret Thatcher’s government in 1980. Facing huge city-destroying missiles, millions found this plan grimly absurd.</p><p class=\"prose-p\">Writer <strong>E. P. Thompson</strong> hit back with <em>Protest and Survive</em>, sparking fresh mass CND rallies. At <strong>RAF Greenham Common</strong> in December 1982, 30,000 women linked hands around the nine-mile fence against American cruise missiles.</p><p class=\"prose-p\">Ministers kept Britain’s bombs in place, yet Greenham showed ordinary Britons refused to face atomic fear in silence.</p>",
@@ -8391,7 +8393,7 @@ export default {
           "context": "Official publication cover of the Home Office manual Protect and Survive.",
           "image_alt": "Front cover of the May 1980 UK Home Office booklet PROTECT AND SURVIVE showing a white silhouette of two parents and two children inside a protective ring on an orange-and-black background above the subtitle This booklet tells you how to make your home and your family as safe as possible under nuclear attack",
           "question": "What message did the Home Office intend to convey to British families through the publication of 'Protect and Survive' in 1980?",
-          "target_stage": 4,
+          "target_stage": 5,
           "evidential_move": "Promotes Domestic Survival Against Nuclear Attack",
           "story_bridge": "Contrasting sharply with secret state bunkers, the Home Office’s 1980 leaflet urged ordinary households to weather atomic blasts behind propped inner doors and cushions."
         },
@@ -8461,7 +8463,7 @@ export default {
           "question": "How does E. P. Thompson's argument in Source E directly challenge the Home Office guidance in Source B?",
           "studio_audio": "/audio/sources/post_war_britain/lesson_5_sE.mp3",
           "studio_voice_label": "E. P. Thompson (1980)",
-          "target_stage": 5,
+          "target_stage": 2,
           "evidential_move": "Dismantles Civil Defence Claims as Propaganda",
           "story_bridge": "Replying directly to the Home Office booklet in 1980, historian E. P. Thompson dismisses makeshift indoor shelters as dangerous propaganda meant to quiet anti-nuclear dissent."
         }
@@ -8509,9 +8511,9 @@ export default {
         ],
         "source_context": {
           "Source A": "Operation Grapple Y (28 April 1958) was Britain’s largest atmospheric thermonuclear test; Kiritome’s testimony connects Cold War nuclear history directly to Britain’s late-colonial Pacific footprint. **Class Discussion:** Why did Britain carry out its 1950s nuclear weapons tests in Australia and Pacific islands rather than closer to home?",
-          "Source B": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest. **Class Discussion:** How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?",
-          "Source D": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire. **Class Discussion:** Why did the British government build fortified underground command bunkers for officials while advising ordinary families to shelter beneath wooden doors?",
-          "Source C": "Official publication cover of the Home Office manual Protect and Survive. **Class Discussion:** Did publishing survival guides reassure the British public or increase civilian dread and cynicism towards nuclear strategy?",
+          "Source B": "Official publication cover of the Home Office manual Protect and Survive. **Class Discussion:** Did publishing survival guides reassure the British public or increase civilian dread and cynicism towards nuclear strategy?",
+          "Source C": "Physical Cold War command structure: York ROC Bunker. Volunteers were prepared to be locked underground for thirty days to map nuclear blast yields and fallout clouds across Yorkshire. **Class Discussion:** Why did the British government build fortified underground command bunkers for officials while advising ordinary families to shelter beneath wooden doors?",
+          "Source D": "In December 1982, around 30,000 women linked hands around the nine-mile perimeter fence of RAF Greenham Common in the \"Embrace the Base\" protest. **Class Discussion:** How did the Greenham Common protesters’ tactics differ from the earlier CND Aldermaston marches of the 1950s?",
           "Source E": "Pamphlet written by historian and CND leader E. P. Thompson responding to the government's Protect and Survive booklet. **Class Discussion:** Why did anti-nuclear campaigners argue that civil defence made nuclear war more likely rather than less likely?"
         },
         "delivery_plan": {
@@ -10118,7 +10120,9 @@ export default {
           "src": "/images/aqa_power_people/l14_s1_ford_works_1973.jpg",
           "target_stage": 1,
           "evidential_move": "Shows Assembly Scale Empowering Women Strikers",
-          "story_bridge": "Showing the vast riverside car plant at Dagenham, this photograph explains why a strike by 187 female seat-stitchers could halt assembly lines and force equal-pay talks."
+          "story_bridge": "Showing the vast riverside car plant at Dagenham, this photograph explains why a strike by 187 female seat-stitchers could halt assembly lines and force equal-pay talks.",
+          "question_badge": "Economic Leverage",
+          "source_context": "Photograph showing the vast scale of Ford’s Dagenham assembly plant alongside the Thames, illustrating why halting seat-cover supplies gave 187 female machinists massive leverage."
         },
         {
           "id": "pwb_l6_src_b",
@@ -10136,7 +10140,9 @@ export default {
           "studio_voice_label": "The Sexual Offences Act 1967",
           "target_stage": 2,
           "evidential_move": "Reveals Tight Legal Limits After 1967",
-          "story_bridge": "Reading the strict privacy and age clauses in 1967’s statute reveals why gay Britons still marched at Pride in 1972 against ongoing raids and regional bans."
+          "story_bridge": "Reading the strict privacy and age clauses in 1967’s statute reveals why gay Britons still marched at Pride in 1972 against ongoing raids and regional bans.",
+          "question_badge": "Statutory Limits",
+          "source_context": "Section 1 of the Sexual Offences Act 1967 reveals both partial decriminalisation and strict private-space/age limits (21+, England & Wales only)."
         },
         {
           "id": "pwb_l6_src_c",
@@ -10154,7 +10160,9 @@ export default {
           "studio_voice_label": "Jayaben Desai Confronts Grunwick…",
           "target_stage": 3,
           "evidential_move": "Asserts Migrant Women’s Defiance on Picket",
-          "story_bridge": "Confronting Grunwick managers in August 1976, Jayaben Desai rejects factory bullying with unforgettable defiance, rallying thousands of postal and trade union pickets to Willesden."
+          "story_bridge": "Confronting Grunwick managers in August 1976, Jayaben Desai rejects factory bullying with unforgettable defiance, rallying thousands of postal and trade union pickets to Willesden.",
+          "question_badge": "Author’s Purpose",
+          "source_context": "Jayaben Desai’s verified 1976 speech at Grunwick directly confronted assumptions that migrant women would tolerate bullying and low pay."
         },
         {
           "id": "pwb_l6_src_d",
@@ -10172,7 +10180,9 @@ export default {
           "src": "/images/aqa_power_people/l15_s2_arthur_scargill.jpg",
           "target_stage": 4,
           "evidential_move": "Documents Urban Union Aid for Miners",
-          "story_bridge": "Photographed inside Islington Town Hall in 1984, print and public-service union banners match London’s LGSM collections in raising vital funds for striking mining towns."
+          "story_bridge": "Photographed inside Islington Town Hall in 1984, print and public-service union banners match London’s LGSM collections in raising vital funds for striking mining towns.",
+          "question_badge": "Cross-Referencing",
+          "source_context": "Color photograph from Islington Town Hall showing urban print and public-sector unions supporting Welsh and northern miners in 1984."
         },
         {
           "id": "pwb_l6_src_e",
@@ -10190,7 +10200,9 @@ export default {
           "studio_voice_label": "The Disability Discrimination Ac…",
           "target_stage": 5,
           "evidential_move": "Traces Direct Action Into Civil Law",
-          "story_bridge": "Pairing DAN’s bus-blockade slogans with Parliament’s 1995 statute proves how disabled campaigners turned street disruption into Britain’s first enforceable anti-discrimination law."
+          "story_bridge": "Pairing DAN’s bus-blockade slogans with Parliament’s 1995 statute proves how disabled campaigners turned street disruption into Britain’s first enforceable anti-discrimination law.",
+          "question_badge": "Significance & Change",
+          "source_context": "Long title of the Disability Discrimination Act 1995 paired with DAN’s direct-action slogans (“Rights not charity” / “Piss on pity”)."
         }
       ],
       "workbook_stages": [

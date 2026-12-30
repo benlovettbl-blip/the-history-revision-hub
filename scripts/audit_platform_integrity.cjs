@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 
 const rootDir = path.resolve(__dirname, '..');
+const dataDir = path.join(rootDir, 'data');
 const dbPath = path.join(rootDir, 'public/database.json');
 
 if (!fs.existsSync(dbPath)) {
@@ -12,15 +13,53 @@ if (!fs.existsSync(dbPath)) {
 const db = JSON.parse(fs.readFileSync(dbPath, 'utf8'));
 const unitKeys = Object.keys(db);
 
+function isGcseUnit(unitId, unitMeta) {
+  const s = String(
+    (unitMeta && (unitMeta.stage || unitMeta.key_stage || unitMeta.level || unitMeta.keyStage)) ||
+      '',
+  ).toLowerCase();
+  if (unitId.startsWith('ks1_') || s === 'ks1') return false;
+  if (unitId.startsWith('ks2_') || s === 'ks2') return false;
+  if (s === 'gcse' || s === 'ks4' || /^(aqa_|ocr_|cie_|igcse_|gcse_)/.test(unitId)) return true;
+  return false;
+}
+
+// Dynamically discover all GCSE/iGCSE units from canonical data/*.json + database.json fallback
+const GCSE_UNITS = new Set();
+if (fs.existsSync(dataDir)) {
+  for (const f of fs.readdirSync(dataDir)) {
+    if (
+      !f.endsWith('.json') ||
+      f.endsWith('_spec.json') ||
+      f.includes('backup') ||
+      f.includes('manifest') ||
+      f === 'first_fleet.json'
+    ) {
+      continue;
+    }
+    try {
+      const raw = JSON.parse(fs.readFileSync(path.join(dataDir, f), 'utf8'));
+      const u = raw && (raw.data || raw);
+      if (!u || !Array.isArray(u.lessons)) continue;
+      const id = f.replace(/\.json$/, '');
+      if (isGcseUnit(id, u)) GCSE_UNITS.add(id);
+    } catch (_) {}
+  }
+}
+for (const id of unitKeys) {
+  if (isGcseUnit(id, db[id] && db[id].data)) GCSE_UNITS.add(id);
+}
+
 console.log('================================================================');
 console.log('🏛️  HISTORYSTEP — GLOBAL PLATFORM INTEGRITY AUDIT');
 console.log('================================================================\n');
 console.log(
-  `🔍 Deep-auditing all ${unitKeys.length} curriculum units across all 160 lessons in 1 swoop...\n`,
+  `🔍 Deep-auditing all ${unitKeys.length} curriculum units (${GCSE_UNITS.size} GCSE/iGCSE units in language scope)...\n`,
 );
 
 const report = {
   totalUnits: unitKeys.length,
+  totalGcseUnits: GCSE_UNITS.size,
   totalLessons: 0,
   totalNarrativePlates: 0,
   totalSources: 0,
@@ -55,14 +94,6 @@ function fileExistsOnDisk(relPath, unitId) {
 }
 
 // Banned / Niche A-Level jargon for GCSE units
-const GCSE_UNITS = new Set([
-  'cme_new',
-  'usa',
-  'edexcel_medicine',
-  'weimar_nazi_germany',
-  'eee',
-  'cold_war',
-]);
 const NICHE_JARGON = [
   'Gush Emunim',
   'DEFCON 3',
@@ -249,11 +280,11 @@ scanDirForCropping(srcDir);
 // ---------------------------------------------------------------------------
 console.log('--- [1. VISUAL ASSET INTEGRITY & DE-DUPLICATION] ---');
 console.log(
-  `Inspected ${report.totalLessons} Lessons, ${report.totalNarrativePlates} Narrative Illustration Plates, and ${report.totalSources} Primary Sources across 18 Units.`,
+  `Inspected ${report.totalLessons} Lessons, ${report.totalNarrativePlates} Narrative Illustration Plates, and ${report.totalSources} Primary Sources across ${report.totalUnits} Units.`,
 );
 
 if (report.intraLessonDuplicates.length === 0) {
-  console.log('✅ ZERO Layer 2 vs Layer 3 duplicates detected across all 18 units!');
+  console.log(`✅ ZERO Layer 2 vs Layer 3 duplicates detected across all ${report.totalUnits} units!`);
 } else {
   console.log(
     `⚠️ Detected ${report.intraLessonDuplicates.length} Layer 2 vs Layer 3 Duplicates (Narrative Plate reused as Source):`,
@@ -266,7 +297,9 @@ if (report.intraLessonDuplicates.length === 0) {
 }
 
 if (report.sourceToSourceDuplicates.length === 0) {
-  console.log('✅ ZERO duplicate primary sources within the same lesson across all 18 units!');
+  console.log(
+    `✅ ZERO duplicate primary sources within the same lesson across all ${report.totalUnits} units!`,
+  );
 } else {
   console.log(
     `⚠️ Detected ${report.sourceToSourceDuplicates.length} Duplicate Sources in Same Lesson:`,
@@ -279,7 +312,7 @@ if (report.sourceToSourceDuplicates.length === 0) {
 }
 
 if (report.missingFiles.length === 0) {
-  console.log('✅ ZERO missing or broken visual assets across all 18 units!');
+  console.log(`✅ ZERO missing or broken visual assets across all ${report.totalUnits} units!`);
 } else {
   console.log(`⚠️ Detected ${report.missingFiles.length} Missing or Broken File References:`);
   report.missingFiles.forEach((m) => {
@@ -290,7 +323,7 @@ if (report.missingFiles.length === 0) {
 console.log('\n--- [2. DISCIPLINARY LANGUAGE & GCSE VOCABULARY AUDIT] ---');
 if (report.languageAlerts.length === 0) {
   console.log(
-    '✅ ZERO out-of-scope academic jargon or corporate buzzwords found in GCSE model answers!',
+    `✅ ZERO out-of-scope academic jargon or corporate buzzwords found across ${report.totalGcseUnits} GCSE/iGCSE units' model answers!`,
   );
 } else {
   console.log(`⚠️ Detected ${report.languageAlerts.length} Language Alerts:`);
@@ -325,6 +358,7 @@ console.log('\n================================================================'
 console.log('📊 GLOBAL PLATFORM INTEGRITY AUDIT SUMMARY');
 console.log('================================================================');
 console.log(`Total Units Audited:        ${report.totalUnits}`);
+console.log(`GCSE/iGCSE Units Scanned:   ${report.totalGcseUnits}`);
 console.log(`Total Lessons Scanned:      ${report.totalLessons}`);
 console.log(`Narrative Plates Inspected: ${report.totalNarrativePlates}`);
 console.log(`Primary Sources Inspected:  ${report.totalSources}`);

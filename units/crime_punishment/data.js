@@ -1295,7 +1295,7 @@ window.unitData = {
           "source": "/units/ks2_crime_and_punishment/assets/anglo_saxon_silver_pennies_hoard.jpg",
           "image_alt": "Archaeological photograph of a hammered Anglo-Saxon silver penny stamped with a Christian cross",
           "caption": "Hammered Anglo-Saxon silver penny recorded by the Portable Antiquities Scheme (FindID 571134); silver pennies and livestock measured Wergild and tithing fines.",
-          "target_stage": 4,
+          "target_stage": 5,
           "evidential_move": "Links Regulated Silver Coinage to Fines",
           "story_bridge": "Inspect this hammered Anglo-Saxon silver penny to understand why reliable royal currency underpinned both peaceful Wergild compensation and shared tithing fines."
         }
@@ -2569,7 +2569,7 @@ window.unitData = {
           "content": "I desire that all the men whom I brought with me, or who have come after me, shall be under my peace and protection. And if any one of them shall be slain, let the lord of the killer seize him within five days; and if he fail, let him begin to pay to me forty-six marks of silver... I also forbid that anyone be killed or hanged for any fault, but let his eyes be plucked out and his testicles cut off.",
           "studio_audio": "/audio/sources/crime_punishment/lesson_1_2_sA.mp3",
           "studio_voice_label": "Laws of William the Conqueror on…",
-          "target_stage": 1,
+          "target_stage": 4,
           "evidential_move": "Connects Murdrum Fines to Corporal Deterrence",
           "story_bridge": "Read William the Conqueror's own decree to trace how collective 46-mark Murdrum fines forced conquered English hundreds to police attacks on Norman soldiers."
         },
@@ -2595,7 +2595,7 @@ window.unitData = {
           "source": "/units/ks2_crime_and_punishment/assets/tower_of_london_traitors_gate.jpg",
           "image_alt": "Stone archway and iron portcullis bars of Traitors’ Gate at the Tower of London above the River Thames",
           "caption": "The fortified river entrance at the Tower of London (founded by William the Conqueror c1078 to overawe London and hold high-status traitors against royal authority).",
-          "target_stage": 1,
+          "target_stage": 5,
           "evidential_move": "Illustrates Stone Fortresses Projecting Royal Power",
           "story_bridge": "Look at the Tower of London beside William's Murdrum decree to see how intimidating royal fortresses reinforced village-level collective punishment."
         },
@@ -2671,7 +2671,7 @@ window.unitData = {
           "content": "The King stopped at nothing to hunt his enemies. He cut down many people and destroyed homes and land. Nowhere else had he shown such cruelty... In his anger he commanded that all crops and herds, chattels and food of every kind should be burned to ashes, so that more than a hundred thousand Christian folk perished of hunger across the north.",
           "studio_audio": "/audio/sources/crime_punishment/lesson_1_2_sE.mp3",
           "studio_voice_label": "Orderic Vitalis on the Harrying…",
-          "target_stage": 5,
+          "target_stage": 1,
           "evidential_move": "Evaluates Anglo-Norman Witness on Retribution",
           "story_bridge": "Weigh Orderic Vitalis's mixed Anglo-Norman perspective when examining his grim account of William I crushing northern rebellion through famine and scorched crops."
         }
@@ -9573,7 +9573,7 @@ window.unitData = {
           "source": "/images/crime_punishment/kt2_monteagle_letter_1605.jpg",
           "image_alt": "Original October 1605 handwritten warning letter sent to Lord Monteagle held at The National Archives",
           "caption": "The original anonymous letter delivered to Catholic peer Lord Monteagle on 26 October 1605 (The National Archives, SP 14/216/2): \"they shall receyve a terrible blowe this parleament and yet they shall not see who hurts them.\"",
-          "target_stage": 2,
+          "target_stage": 1,
           "evidential_move": "Documents Tip-Off That Foiled Gunpowder Plot",
           "story_bridge": "Examine the original October 1605 Monteagle letter to trace how one leaked warning enabled Robert Cecil to catch Guy Fawkes beside the gunpowder."
         },
@@ -12390,7 +12390,7 @@ window.unitData = {
           "content": "One is forced to travel, even at noon, as if one were going to battle! Sitting in my chariot in Hyde Park on a moonlit November night, two horsemen rode up; James Maclean’s pistol went off accidentally through the roof, Missing my cheek by half an inch and stunning me with powder, before he politely took my gold watch and eight guineas.",
           "studio_audio": "/audio/sources/crime_punishment/lesson_3_1_sB.mp3",
           "studio_voice_label": "Horace Walpole on Being Shot at…",
-          "target_stage": 1,
+          "target_stage": 2,
           "evidential_move": "Grounds Coach Danger in Eyewitness Testimony",
           "story_bridge": "Read Horace Walpole's 1750 account of being shot at in Hyde Park to appreciate how routine armed coach hold-ups alarmed even wealthy Londoners."
         },
@@ -18042,7 +18042,7 @@ window.unitData = {
           "source": "/units/ks2_crime_and_punishment/assets/dna_forensic_laboratory_pipette.jpg",
           "image_alt": "Modern forensic laboratory bench displaying gel electrophoresis chamber, power pack, and micropipette",
           "caption": "Modern forensic DNA electrophoresis equipment—illustrating how scientific analysis countered mobile, anonymous crime after 1984.",
-          "target_stage": 1,
+          "target_stage": 2,
           "evidential_move": "Connects Mobile Crime to Forensic Lab",
           "story_bridge": "Look at this forensic DNA electrophoresis bench beside roadside deterrence to understand why mobile modern theft and violent crime demanded scientific identification."
         },
@@ -20502,11 +20502,11 @@ window.unitData = {
           "theme_heading": "Second World War Conscientious Objectors: Civilian Tribunals vs Public Hostility",
           "act_title": "Stage 2: Second World War Conscientious Objectors: Civilian Tribunals vs Public Hostility — Why did official treatment of conscientious objectors soften in 1939?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> When conscription returned in April 1939—and extended to women in December 1941—for the Second World War, official government policy had softened markedly. Ashamed of First World War prison deaths and determined to contrast British liberty with Nazi tyranny, ministers barred army officers from **civilian tribunals**. Over 59,000 male and female **Conscientious Objectors**, many linked to the 1934 **Peace Pledge Union**, registered claims.",
+            "<span class=\"para-ref\">[2.1]</span> When conscription returned in April 1939—and extended to women in December 1941—official government policy softened markedly across the First and Second World Wars. Ashamed of First World War prison deaths and determined to contrast British liberty with Nazi tyranny, ministers barred army officers from **civilian tribunals**. Over 59,000 male and female **Conscientious Objectors**, many linked to the 1934 **Peace Pledge Union**, registered claims.",
             "<span class=\"para-ref\">[2.2]</span> Judge-led panels granted complete or conditional exemption to nearly three-quarters of applicants, keeping prison strictly as a last resort. Exempted objectors served constructively in **farm work**, hospitals, **Blitz civil defence**, ambulance crews, or dangerous **bomb disposal**. Even so, grieving neighbours and hostile newspapers still abused many pacifists in the street, and local councils sacked objectors from teaching jobs."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> When conscription returned in April 1939—and extended to women in December 1941—for the Second World War, official government policy had softened markedly. Ashamed of First World War prison deaths and determined to contrast British liberty with Nazi tyranny, ministers barred army officers from **civilian tribunals**. Over 59,000 male and female **Conscientious Objectors**, many linked to the 1934 Peace Pledge Union, registered claims.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Judge-led panels granted complete or conditional exemption to nearly three-quarters of applicants, keeping prison strictly as a last resort. Exempted objectors served constructively in **farm work**, hospitals, Blitz civil defence, ambulance crews, or dangerous **bomb disposal**. Even so, grieving neighbours and hostile newspapers still abused many pacifists in the street, and local councils sacked objectors from teaching jobs.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> When conscription returned in April 1939—and extended to women in December 1941—for the Second World War, official government policy had softened markedly. Ashamed of First World War prison deaths and determined to contrast British liberty with Nazi tyranny, ministers barred army officers from **civilian tribunals**. Over 59,000 male and female **Conscientious Objectors**, many linked to the 1934 Peace Pledge Union, registered claims.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Judge-led panels granted complete or conditional exemption to nearly three-quarters of applicants, keeping prison strictly as a last resort. Exempted objectors served constructively in **farm work**, hospitals, Blitz civil defence, ambulance crews, or dangerous **bomb disposal**. Even so, grieving neighbours and hostile newspapers still abused many pacifists in the street, and local councils sacked objectors from teaching jobs.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> When conscription returned in April 1939—and extended to women in December 1941—official government policy softened markedly across the First and Second World Wars. Ashamed of First World War prison deaths and determined to contrast British liberty with Nazi tyranny, ministers barred army officers from **civilian tribunals**. Over 59,000 male and female **Conscientious Objectors**, many linked to the 1934 Peace Pledge Union, registered claims.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Judge-led panels granted complete or conditional exemption to nearly three-quarters of applicants, keeping prison strictly as a last resort. Exempted objectors served constructively in **farm work**, hospitals, Blitz civil defence, ambulance crews, or dangerous **bomb disposal**. Even so, grieving neighbours and hostile newspapers still abused many pacifists in the street, and local councils sacked objectors from teaching jobs.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> When conscription returned in April 1939—and extended to women in December 1941—official government policy softened markedly across the First and Second World Wars. Ashamed of First World War prison deaths and determined to contrast British liberty with Nazi tyranny, ministers barred army officers from **civilian tribunals**. Over 59,000 male and female **Conscientious Objectors**, many linked to the 1934 Peace Pledge Union, registered claims.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Judge-led panels granted complete or conditional exemption to nearly three-quarters of applicants, keeping prison strictly as a last resort. Exempted objectors served constructively in **farm work**, hospitals, Blitz civil defence, ambulance crews, or dangerous **bomb disposal**. Even so, grieving neighbours and hostile newspapers still abused many pacifists in the street, and local councils sacked objectors from teaching jobs.</p>",
           "isReversed": false,
           "concept_widget": {
             "discussion_prompt": "Why did civilian hostility and teaching sackings continue in the Second World War even after government tribunals became far fairer?",
@@ -20545,7 +20545,7 @@ window.unitData = {
                 "value_label": "Barely 400"
               }
             ],
-            "prose_hash": "b4595730c496"
+            "prose_hash": "f8e6a3110396"
           }
         },
         {
@@ -20957,7 +20957,7 @@ window.unitData = {
           "source": "/images/crime_punishment/kt3_john_howard_portrait.jpg",
           "image_alt": "Oval oil portrait of prison reformer John Howard wearing a powdered wig and plain dark coat",
           "caption": "Portrait of John Howard (c1789), whose inspection of squalid county gaols began a long reform journey culminating in twentieth-century Borstals, open prisons, and probation.",
-          "target_stage": 3,
+          "target_stage": 5,
           "evidential_move": "Traces Long Arc From Howard to Paterson",
           "story_bridge": "Compare this 1789 portrait of John Howard with Paterson's 1930s reforms to trace how early anti-squalor campaigning evolved into modern open prisons."
         }
@@ -23744,7 +23744,7 @@ window.unitData = {
           "source": "/images/crime_punishment/kt5_booth_poverty_map_whitechapel_1889.jpg",
           "image_alt": "Colour-coded 1889 Charles Booth Descriptive Map of London Poverty showing solid black blocks on Flower and Dean Street and Dorset Street north of Whitechapel High Street",
           "caption": "Extract from Charles Booth’s Descriptive Map of London Poverty (1889) centred on Whitechapel High Street and Commercial Street; solid black blocks mark Flower and Dean Street and Dorset Street (\"Lowest class. Vicious, semi-criminal\").",
-          "target_stage": 4,
+          "target_stage": 5,
           "evidential_move": "Maps Spatial Poverty Clustering With Class Bias",
           "story_bridge": "Inspect Charles Booth's 1889 poverty sheet around Flower and Dean Street to see how survey researchers mapped severe deprivation alongside Victorian moral labels."
         },
@@ -28626,7 +28626,7 @@ window.unitData = {
           "source": "/images/crime_punishment/kt5_whitechapel_police_notice_handbill_1888.jpg",
           "image_alt": "Archival photograph of original printed Metropolitan Police handbill dated 30th September 1888 headed POLICE NOTICE TO THE OCCUPIER appealing for Whitechapel murder leads",
           "caption": "Original printed Metropolitan Police handbill (\"POLICE NOTICE. TO THE OCCUPIER.\", 30th September 1888): 80,000 copies were delivered door-to-door across Whitechapel appealing for suspicion against local residents.",
-          "target_stage": 1,
+          "target_stage": 2,
           "evidential_move": "Demonstrates Scale and Limits of Handbills",
           "story_bridge": "Inspect this 30 September 1888 house-to-house handbill alongside Chapman's inquest to weigh massive CID legwork against the lack of any suspect description."
         },

@@ -1,21 +1,58 @@
 const fs = require('fs');
 const path = require('path');
 
-const units = ['edexcel_medicine', 'cme_new', 'eee', 'usa', 'cold_war', 'weimar_nazi_germany'];
+const DATA_DIR = path.resolve(__dirname, '..', 'data');
+const SKIP_NON_UNIT_JSONS = new Set(['first_fleet.json', 'temp_water_backup.json']);
+
+function isSkippedNonUnitFile(fileName) {
+  return (
+    !fileName.endsWith('.json') ||
+    SKIP_NON_UNIT_JSONS.has(fileName) ||
+    fileName.endsWith('_spec.json') ||
+    fileName.includes('backup') ||
+    fileName.includes('manifest')
+  );
+}
+
+function discoverGcseUnits() {
+  return fs
+    .readdirSync(DATA_DIR)
+    .filter((f) => !isSkippedNonUnitFile(f))
+    .sort()
+    .map((f) => {
+      try {
+        const raw = JSON.parse(fs.readFileSync(path.join(DATA_DIR, f), 'utf8'));
+        const u = raw && (raw.data || raw);
+        if (!u || !Array.isArray(u.lessons)) return null;
+        const id = f.replace(/\.json$/, '');
+        const s = String(u.stage || u.key_stage || u.level || u.keyStage || '').toLowerCase();
+        if (id.startsWith('ks1_') || s === 'ks1') return null;
+        if (id.startsWith('ks2_') || s === 'ks2') return null;
+        if (s === 'gcse' || s === 'ks4' || /^(aqa_|ocr_|cie_|igcse_|gcse_)/.test(id)) return id;
+        return null;
+      } catch (_) {
+        return null;
+      }
+    })
+    .filter(Boolean);
+}
 
 async function scanGhostPrompts() {
+  const units = discoverGcseUnits();
   console.log('======================================================');
-  console.log('🔍 AUDITING GCSE UNITS FOR GHOST SOURCE PROMPTS');
+  console.log(`🔍 AUDITING ${units.length} GCSE/iGCSE UNITS FOR GHOST SOURCE PROMPTS`);
   console.log('======================================================');
 
   let totalGhosts = 0;
+  let totalLessons = 0;
 
   for (const u of units) {
-    const jsonPath = path.resolve(__dirname, '..', 'data', `${u}.json`);
+    const jsonPath = path.join(DATA_DIR, `${u}.json`);
     if (!fs.existsSync(jsonPath)) continue;
     const raw = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
     const d = raw.data || raw;
     const lessons = Array.isArray(d) ? d : d.lessons || [];
+    totalLessons += lessons.length;
 
     console.log(`\n▶ Unit: [${u}] (${lessons.length} lessons)`);
     let unitGhosts = 0;
@@ -53,13 +90,13 @@ async function scanGhostPrompts() {
         });
       }
 
-      // Check tasks
+      // Check tasks (case-sensitive so prose like "what type of source I could use" is not misread as "Source I")
       tasks.forEach((t, tIdx) => {
         const q = t.question || t.prompt || '';
-        const matches = q.match(/\bSource\s+([A-Z])\b/gi);
+        const matches = q.match(/\bSource\s+([A-Z])\b/g);
         if (matches) {
           matches.forEach((m) => {
-            const letter = m.replace(/Source\s+/i, '').toUpperCase();
+            const letter = m.replace(/Source\s+/, '').toUpperCase();
             if (!sourcesAvailable.has(letter)) {
               console.log(
                 `  ❌ [L${lessonNum} Task ${tIdx + 1}] Ghost reference to "${m}" in question: "${q.slice(0, 70)}..."`,
@@ -78,10 +115,10 @@ async function scanGhostPrompts() {
       const examQuestions = (l.exam_practice && l.exam_practice.questions) || [];
       examQuestions.forEach((eq, eqIdx) => {
         const q = eq.question || eq.prompt || '';
-        const matches = q.match(/\bSource\s+([A-Z])\b/gi);
+        const matches = q.match(/\bSource\s+([A-Z])\b/g);
         if (matches) {
           matches.forEach((m) => {
-            const letter = m.replace(/Source\s+/i, '').toUpperCase();
+            const letter = m.replace(/Source\s+/, '').toUpperCase();
             if (!sourcesAvailable.has(letter)) {
               console.log(
                 `  ❌ [L${lessonNum} Exam Q${eqIdx + 1}] Ghost reference to "${m}" in exam question: "${q.slice(0, 70)}..."`,
@@ -104,11 +141,15 @@ async function scanGhostPrompts() {
     }
   }
 
+  console.log('\n======================================================');
+  console.log(`Audited ${units.length} GCSE/iGCSE units (${totalLessons} lessons).`);
   if (totalGhosts > 0) {
     console.error(`❌ Audit failed: ${totalGhosts} ghost source prompt(s) detected!`);
     process.exit(1);
   } else {
-    console.log(`🎉 100% CLEAN: All GCSE tasks and exam questions have valid source residency.`);
+    console.log(
+      `🎉 100% CLEAN: All ${units.length} GCSE/iGCSE units' tasks and exam questions have valid source residency.`,
+    );
     process.exit(0);
   }
 }

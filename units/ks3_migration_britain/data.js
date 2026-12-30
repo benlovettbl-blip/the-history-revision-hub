@@ -4501,7 +4501,7 @@ export default {
             "source_context": "Israel Zangwill grew up in East End Jewish London before becoming a celebrated novelist. **Class Discussion:** Why does reading insider fiction help balance outsider newspaper cartoons?",
             "discussion_question": "Why does reading insider fiction help balance outsider newspaper cartoons?"
           },
-          "target_stage": 4,
+          "target_stage": 3,
           "evidential_move": "Restores dignity and hope of migrant parents in Whitechapel",
           "story_bridge": "Pairs directly with Source C and Stage 4’s Brune Street soup kitchen.",
           "studio_audio": "/audio/sources/ks3_migration_britain/l5_irish_east_end_jewish_sD.mp3",
@@ -5477,7 +5477,7 @@ export default {
             "source_context": "Similar Dutch-gabled roofs survive today across Kent and East Anglia. **Class Discussion:** Why do surviving houses often feel warmer than angry guild petitions?",
             "discussion_question": "Why do surviving houses often feel warmer than angry guild petitions?"
           },
-          "target_stage": 2,
+          "target_stage": 1,
           "evidential_move": "Uses Kent architecture to evidence lasting integration",
           "story_bridge": "Pairs with Brick Lane in Stage 1 and Winder’s view in Stage 2.",
           "studio_audio": "/audio/sources/ks3_migration_britain/l6_island_of_migrants_debate_sB.mp3",

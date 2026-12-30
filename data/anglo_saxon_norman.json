@@ -2083,7 +2083,7 @@
           "content": "Harold swore of his own free will to William in clear words: that he would act as Duke William’s vicar at King Edward’s court, that he would strive with all his authority and wealth to secure the English monarchy for William after Edward’s death, and that he would hand over Dover Castle with a garrison.",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_2_sA.mp3",
           "studio_voice_label": "William of Poitiers on Harold’s…",
-          "target_stage": 3,
+          "target_stage": 2,
           "evidential_move": "Presents Norman Case For Voluntary Oath",
           "story_bridge": "Writing after 1066, Duke William's chaplain William of Poitiers insists Harold freely swore to hand England and Dover Castle to Normandy upon Edward's death."
         },
@@ -4994,7 +4994,7 @@
           "src": "/images/anglo_saxon_norman/l04_src_d_battle_abbey_gatehouse.jpg",
           "image_alt": "Medieval stone abbey gatehouse of Battle Abbey standing at the crest of the town of Battle on Senlac Hill in East Sussex",
           "caption": "Gatehouse of Battle Abbey in East Sussex, founded by King William on Senlac Hill with its high altar placed on the exact spot where King Harold fell (CC BY-SA 4.0).",
-          "target_stage": 5,
+          "target_stage": 3,
           "evidential_move": "Proclaims Conquest And Penance On Senlac",
           "story_bridge": "Founded on the very ridge where Harold fell as William consolidated victory on his march to London, Battle Abbey turned Senlac Hill into an enduring monument of conquest."
         },
@@ -5111,7 +5111,7 @@
           {
             "stage": 2,
             "question": "Where was Harold Godwinson crowned King on 6 January 1066?",
-            "answer": "In London right after Edward’s burial",
+            "answer": "Westminster Abbey",
             "explanation": "Harold was crowned at newly consecrated Westminster Abbey on 6 January 1066."
           },
           {
@@ -7877,7 +7877,7 @@
           "src": "/images/anglo_saxon_norman/atlas/asn_atlas_era_2_rebellions_harrying_marches_1066_75.svg",
           "image_alt": "Natural Earth GIS historical map showing Berkhamsted, the three Welsh Marcher earldoms, Exeter (1068), the Harrying of the North zone (1069–70), Danish fleet routes, Ely (1070–71), and Norwich (1075)",
           "caption": "Reference Map: Berkhamsted (1066), Marcher Earldoms, Exeter (1068), Harrying of the North (1069–70), Ely (1070–71) & 1075 Revolt.",
-          "target_stage": 3,
+          "target_stage": 5,
           "evidential_move": "Maps Autumn 1069 Multi-Front Encirclement",
           "story_bridge": "Comparing Exeter against 1069 on this reference map shows how Danish fleets in the Humber, Edgar Aethling at York, and border risings threatened simultaneous encirclement."
         },
@@ -10771,7 +10771,7 @@
           "content": "Early in the morning while the townsfolk of Winchester still slept—lest they wake and rescue so noble a countryman—Norman guards led Earl Waltheof up St Giles’s Hill. Kneeling in prayer, he had reached the words \"Lead us not into temptation\" when the impatient executioner struck off his head; and men standing nearby swore they heard the severed head finish softly in a clear voice: \"But deliver us from evil. Amen.\"",
           "studio_audio": "/audio/sources/anglo_saxon_norman/lesson_8_sE.mp3",
           "studio_voice_label": "Orderic Vitalis on the Execution…",
-          "target_stage": 3,
+          "target_stage": 4,
           "evidential_move": "Captures Martyrdom Legend Around Waltheof's Execution",
           "story_bridge": "Orderic Vitalis records how Normans executed Earl Waltheof before dawn to avoid Winchester protests while English followers soon honoured him as a wronged martyr."
         }
@@ -15106,7 +15106,7 @@
           "src": "/images/anglo_saxon_norman/atlas/asn_atlas_era_3_castles_cathedrals_domesday_1066_88.svg",
           "image_alt": "Natural Earth GIS historical map of Norman England showing major royal castles, Lanfranc’s reformed cathedrals, the New Forest hunting reserve, un-surveyed lands north of the Tees, Gloucester, Salisbury, Rochester, and Caen",
           "caption": "Reference Map: White Tower, Lanfranc’s Cathedrals, New Forest (1079), Domesday Survey (1085–86) & Odo’s 1088 Defeat.",
-          "target_stage": 4,
+          "target_stage": 5,
           "evidential_move": "Maps Administrative Triangle And Northern Limits",
           "story_bridge": "This reference map links Gloucester, Winchester, and Salisbury while explaining why Durham's church liberty and frontier Northumberland stayed outside the 1086 survey."
         }
@@ -16595,7 +16595,7 @@
           },
           {
             "stage": 4,
-            "question": "Roughly how many individual settlements across England were recorded in Domesday Book?",
+            "question": "How many individual settlements across England were recorded in Domesday Book?",
             "answer": "13,418 settlements",
             "explanation": "Domesday audited 13,418 named settlements south of the River Tees in just eight months."
           },

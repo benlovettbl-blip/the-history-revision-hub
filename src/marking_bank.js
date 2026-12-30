@@ -2301,10 +2301,10 @@ export function renderDepartmentMarkingBank(container, unitId, unitData = {}) {
             isKs2
               ? `
           <a href="/units/${unitId}/textbook.html" target="_blank" class="btn" style="background: rgba(255,255,255,0.12); color: #ffffff; border: 1px solid rgba(255,255,255,0.25); font-weight: 700; font-size: 0.88rem; padding: 8px 14px; border-radius: 6px; display: inline-flex; align-items: center; gap: 8px; text-decoration: none;">
-            <i class="fa-solid fa-book-open" style="color: #38bdf8;"></i> <span>${unitId === 'ks2_ww2' ? '16-Page Textbook' : '12-Page Textbook'}</span>
+            <i class="fa-solid fa-book-open" style="color: #38bdf8;"></i> <span>16-Page Illustrated Textbook</span>
           </a>
           <a href="/units/${unitId}/quiz_pack.html" target="_blank" class="btn" style="background: rgba(255,255,255,0.12); color: #ffffff; border: 1px solid rgba(255,255,255,0.25); font-weight: 700; font-size: 0.88rem; padding: 8px 14px; border-radius: 6px; display: inline-flex; align-items: center; gap: 8px; text-decoration: none;">
-            <i class="fa-solid fa-list-check" style="color: #fbbf24;"></i> <span>4-Page Quiz Pack</span>
+            <i class="fa-solid fa-list-check" style="color: #fbbf24;"></i> <span>Retrieval Companion</span>
           </a>
           `
               : `
@@ -2329,6 +2329,9 @@ export function renderDepartmentMarkingBank(container, unitId, unitData = {}) {
       </div>
 
       <!-- Enquiries Filter Tabs -->
+      ${
+        data.enquiries.length > 0
+          ? `
       <div id="marking-tabs" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px;">
         <button type="button" class="btn marking-filter-btn" data-enquiry="all" style="padding: 8px 16px; font-size: 0.88rem; font-weight: 700; background: #1e3a8a; color: #ffffff; border: 1.5px solid #1e3a8a; border-radius: 6px; cursor: pointer;">
           All Enquiries (${totalQuestions} Questions)
@@ -2343,6 +2346,26 @@ export function renderDepartmentMarkingBank(container, unitId, unitData = {}) {
           )
           .join('')}
       </div>
+      `
+          : `
+      <div style="background: #ffffff; border: 1.5px solid #cbd5e1; border-top: 4px solid #1e3a8a; border-radius: 12px; padding: 28px 26px; margin-bottom: 24px; box-shadow: 0 2px 10px rgba(0,0,0,0.04); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 18px;">
+        <div style="max-width: 660px;">
+          <div style="font-size: 0.74rem; font-weight: 800; letter-spacing: 0.9px; text-transform: uppercase; color: #1e3a8a; margin-bottom: 6px;">
+            Live Retrieval Answer Key
+          </div>
+          <h2 style="margin: 0 0 8px 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.38rem; font-weight: 800; color: #0f172a;">
+            Interactive Web Answer Key Available
+          </h2>
+          <p style="margin: 0; font-size: 0.92rem; color: #475569; line-height: 1.55;">
+            Verified model answers and explanations for every lesson in <strong>${data.unitTitle}</strong> are served directly in the live Master Knowledge Retrieval Answer Key.
+          </p>
+        </div>
+        <a href="/retrieval_answers.html?unit=${encodeURIComponent(unitId)}" style="background: #1e3a8a; color: #ffffff; text-decoration: none; font-weight: 800; font-size: 0.9rem; padding: 11px 18px; border-radius: 8px; display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; box-shadow: 0 3px 10px rgba(30,58,138,0.22);">
+          <i class="fa-solid fa-up-right-from-square"></i> <span>Open Interactive Web Answer Key</span>
+        </a>
+      </div>
+      `
+      }
 
       <!-- Questions List Container -->
       <div id="marking-questions-container" style="display: flex; flex-direction: column; gap: 24px;">

@@ -650,7 +650,9 @@ export default {
           "image": "/images/aqa_conflict_ww1/l05_src_b_louvain_ruins_1914.jpg",
           "image_alt": "Ruin of Leuven University Library (August 1914) — archival source",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_1_sA.mp3",
+          "studio_voice_label": "Ruin of Leuven University Librar…"
         },
         {
           "id": "cie_ww1_l1_src_b",
@@ -667,7 +669,9 @@ export default {
           "image": "/images/aqa_conflict_ww1/l05_src_d_recruits_1914.jpg",
           "image_alt": "British Volunteers Enlisting at a Racecourse (1914) — archival source",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_1_sB.mp3",
+          "studio_voice_label": "British Volunteers Enlisting at…"
         },
         {
           "id": "cie_ww1_l1_src_c",
@@ -684,7 +688,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_1_sC.mp3",
+          "studio_voice_label": "Belgian Nurse’s Letter From Lièg…"
         },
         {
           "id": "cie_ww1_l1_src_d",
@@ -701,7 +707,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_1_sD.mp3",
+          "studio_voice_label": "Helmuth von Moltke’s Message to…"
         },
         {
           "id": "cie_ww1_l1_src_e",
@@ -718,7 +726,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_1_sE.mp3",
+          "studio_voice_label": "French Infantryman’s Diary on th…"
         }
       ],
       "vocab": [
@@ -1659,7 +1669,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "The Race to the Sea ended all open flanks, locking Europe into stalemate from the Swiss border to the North Sea."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_ww1/lesson_1_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -1996,7 +2008,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_2_sA.mp3",
+          "studio_voice_label": "Private’s Letter on Rats and Tre…"
         },
         {
           "id": "cie_ww1_l2_src_b",
@@ -2013,7 +2027,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_2_sB.mp3",
+          "studio_voice_label": "British War Office Order on Barb…"
         },
         {
           "id": "cie_ww1_l2_src_c",
@@ -2030,7 +2046,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_2_sC.mp3",
+          "studio_voice_label": "Nurse’s Account of Mustard Gas V…"
         },
         {
           "id": "cie_ww1_l2_src_d",
@@ -2047,7 +2065,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_2_sD.mp3",
+          "studio_voice_label": "German Soldier’s Warning on Pois…"
         },
         {
           "id": "cie_ww1_l2_src_e",
@@ -2064,7 +2084,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_2_sE.mp3",
+          "studio_voice_label": "Tank Commander’s Report From the…"
         }
       ],
       "vocab": [
@@ -3014,7 +3036,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Early tanks broke down in mud and fragile aircraft lacked radios, leaving breakthroughs limited before 1918."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_ww1/lesson_2_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -3344,7 +3368,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_3_sA.mp3",
+          "studio_voice_label": "French Soldier’s Account of the…"
         },
         {
           "id": "cie_ww1_l3_src_b",
@@ -3361,7 +3387,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_3_sB.mp3",
+          "studio_voice_label": "Private’s Diary From the First D…"
         },
         {
           "id": "cie_ww1_l3_src_c",
@@ -3378,7 +3406,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_3_sC.mp3",
+          "studio_voice_label": "Field Marshal Haig’s Diary Defen…"
         },
         {
           "id": "cie_ww1_l3_src_d",
@@ -3395,7 +3425,9 @@ export default {
           "image": "/images/aqa_conflict_ww1/l07_src_b_passchendaele_chateau_wood_1917.jpg",
           "image_alt": "British Artillerymen Hauling a Gun at Passchendaele (1917) — archival source",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_3_sD.mp3",
+          "studio_voice_label": "British Artillerymen Hauling a G…"
         },
         {
           "id": "cie_ww1_l3_src_e",
@@ -3412,7 +3444,9 @@ export default {
           "image": "/images/aqa_conflict_ww1/l07_src_d_thiepval_somme.jpg",
           "image_alt": "Thiepval Memorial to the Missing of the Somme — archival source",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_3_sE.mp3",
+          "studio_voice_label": "Thiepval Memorial to the Missing…"
         }
       ],
       "vocab": [
@@ -4352,7 +4386,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Attrition broke neither line cleanly yet hollowed Germany’s veteran army and drew global imperial soldiers into immense sacrifice."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_ww1/lesson_3_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -4675,7 +4711,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_4_sA.mp3",
+          "studio_voice_label": "Intercepted Radio Signal Warning…"
         },
         {
           "id": "cie_ww1_l4_src_b",
@@ -4692,7 +4730,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_4_sB.mp3",
+          "studio_voice_label": "Russian Peasant Soldier’s Letter…"
         },
         {
           "id": "cie_ww1_l4_src_c",
@@ -4709,7 +4749,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_4_sC.mp3",
+          "studio_voice_label": "Woman Textile Worker’s Account F…"
         },
         {
           "id": "cie_ww1_l4_src_d",
@@ -4726,7 +4768,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_4_sD.mp3",
+          "studio_voice_label": "Lenin’s Appeal for Immediate Pea…"
         },
         {
           "id": "cie_ww1_l4_src_e",
@@ -4743,7 +4787,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_4_sE.mp3",
+          "studio_voice_label": "Summary of Losses Under Brest-Li…"
         }
       ],
       "vocab": [
@@ -5693,7 +5739,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "The March 1918 Treaty of Brest-Litovsk cost Russia huge lands while freeing a million German soldiers for the Western Front."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_ww1/lesson_4_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -6025,7 +6073,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_5_sA.mp3",
+          "studio_voice_label": "ANZAC Soldier’s Diary at Anzac C…"
         },
         {
           "id": "cie_ww1_l5_src_b",
@@ -6042,7 +6092,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_5_sB.mp3",
+          "studio_voice_label": "Mustafa Kemal’s Famous Order to…"
         },
         {
           "id": "cie_ww1_l5_src_c",
@@ -6059,7 +6111,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_5_sC.mp3",
+          "studio_voice_label": "T. E. Lawrence on Guerrilla Raid…"
         },
         {
           "id": "cie_ww1_l5_src_d",
@@ -6076,7 +6130,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_5_sD.mp3",
+          "studio_voice_label": "African Carrier Corps Porter Acc…"
         },
         {
           "id": "cie_ww1_l5_src_e",
@@ -6093,7 +6149,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_5_sE.mp3",
+          "studio_voice_label": "Indian Sepoy’s Letter From Franc…"
         }
       ],
       "vocab": [
@@ -7043,7 +7101,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Indian, African, Canadian, ANZAC, and Caribbean troops and workers provided essential fighting and supply strength."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_ww1/lesson_5_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -7366,7 +7426,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_6_sA.mp3",
+          "studio_voice_label": "Royal Navy Seaman’s Account of J…"
         },
         {
           "id": "cie_ww1_l6_src_b",
@@ -7383,7 +7445,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_6_sB.mp3",
+          "studio_voice_label": "British Newspaper Headline vs Re…"
         },
         {
           "id": "cie_ww1_l6_src_c",
@@ -7400,7 +7464,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_6_sC.mp3",
+          "studio_voice_label": "Lusitania Survivor’s Testimony (…"
         },
         {
           "id": "cie_ww1_l6_src_d",
@@ -7417,7 +7483,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_6_sD.mp3",
+          "studio_voice_label": "German Admiral’s Argument for U-…"
         },
         {
           "id": "cie_ww1_l6_src_e",
@@ -7434,7 +7502,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_6_sE.mp3",
+          "studio_voice_label": "Merchant Ship Losses Table (1917…"
         }
       ],
       "vocab": [
@@ -8375,7 +8445,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Armed escorts under the Allied convoy system slashed shipping losses and carried vital food and American troops to Europe."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_ww1/lesson_6_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -8708,7 +8780,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_7_sA.mp3",
+          "studio_voice_label": "DORA Regulations Notice (1915)"
         },
         {
           "id": "cie_ww1_l7_src_b",
@@ -8725,7 +8799,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_7_sB.mp3",
+          "studio_voice_label": "London Mother’s Diary on Food Qu…"
         },
         {
           "id": "cie_ww1_l7_src_c",
@@ -8742,7 +8818,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_7_sC.mp3",
+          "studio_voice_label": "Munitionette’s Letter on Yellow…"
         },
         {
           "id": "cie_ww1_l7_src_d",
@@ -8759,7 +8837,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_7_sD.mp3",
+          "studio_voice_label": "David Lloyd George on the Shell…"
         },
         {
           "id": "cie_ww1_l7_src_e",
@@ -8776,7 +8856,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_7_sE.mp3",
+          "studio_voice_label": "Representation of the People Act…"
         }
       ],
       "vocab": [
@@ -9726,7 +9808,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Essential work in transport, farming, munitions, and nursing helped win the partial 1918 vote for women over thirty."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_ww1/lesson_7_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -10050,7 +10134,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_8_sA.mp3",
+          "studio_voice_label": "German Weekly Urban Food Rations…"
         },
         {
           "id": "cie_ww1_l8_src_b",
@@ -10067,7 +10153,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_8_sB.mp3",
+          "studio_voice_label": "Berlin Mother’s Diary During the…"
         },
         {
           "id": "cie_ww1_l8_src_c",
@@ -10084,7 +10172,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_8_sC.mp3",
+          "studio_voice_label": "German Medical Officer’s Report…"
         },
         {
           "id": "cie_ww1_l8_src_d",
@@ -10101,7 +10191,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_8_sD.mp3",
+          "studio_voice_label": "Berlin Munitions Striker’s Leafl…"
         },
         {
           "id": "cie_ww1_l8_src_e",
@@ -10118,7 +10210,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_8_sE.mp3",
+          "studio_voice_label": "Soldiers’ Letter Contrasting Cen…"
         }
       ],
       "vocab": [
@@ -11068,7 +11162,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Censored victory headlines, generals sidelining Parliament, and bitter inequality shattered trust in Kaiser Wilhelm II by autumn 1918."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_ww1/lesson_8_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -11386,7 +11482,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_9_sA.mp3",
+          "studio_voice_label": "Viewer’s Memory of The Battle of…"
         },
         {
           "id": "cie_ww1_l9_src_b",
@@ -11403,7 +11501,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_9_sB.mp3",
+          "studio_voice_label": "Siegfried Sassoon’s Soldier’s De…"
         },
         {
           "id": "cie_ww1_l9_src_c",
@@ -11420,7 +11520,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_9_sC.mp3",
+          "studio_voice_label": "Wounded Veteran Receiving a Whit…"
         },
         {
           "id": "cie_ww1_l9_src_d",
@@ -11437,7 +11539,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_9_sD.mp3",
+          "studio_voice_label": "Quaker Witness Before a Local Tr…"
         },
         {
           "id": "cie_ww1_l9_src_e",
@@ -11454,7 +11558,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_9_sE.mp3",
+          "studio_voice_label": "Richmond Sixteen Pencil Graffiti…"
         }
       ],
       "vocab": [
@@ -12394,7 +12500,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Over 6,000 objectors endured brutal prison terms, with the Richmond Sixteen briefly facing death sentences in France."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_ww1/lesson_9_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -12712,7 +12820,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_10_sA.mp3",
+          "studio_voice_label": "Allied Loans & Trade Table (1914…"
         },
         {
           "id": "cie_ww1_l10_src_b",
@@ -12729,7 +12839,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_10_sB.mp3",
+          "studio_voice_label": "Decoded Zimmermann Telegram Extr…"
         },
         {
           "id": "cie_ww1_l10_src_c",
@@ -12746,7 +12858,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_10_sC.mp3",
+          "studio_voice_label": "Woodrow Wilson’s War Message to…"
         },
         {
           "id": "cie_ww1_l10_src_d",
@@ -12763,7 +12877,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_10_sD.mp3",
+          "studio_voice_label": "French Soldier Watching US Dough…"
         },
         {
           "id": "cie_ww1_l10_src_e",
@@ -12780,7 +12896,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_10_sE.mp3",
+          "studio_voice_label": "German Soldier’s Letter on Seein…"
         }
       ],
       "vocab": [
@@ -13730,7 +13848,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Two million fresh American troops boosted shattered Allied morale and convinced Germany attrition was unwinnable."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_ww1/lesson_10_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_11",
@@ -14053,7 +14173,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_11_sA.mp3",
+          "studio_voice_label": "German Infantryman Looting a Cap…"
         },
         {
           "id": "cie_ww1_l11_src_b",
@@ -14070,7 +14192,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_11_sB.mp3",
+          "studio_voice_label": "Ludendorff on the “Black Day” at…"
         },
         {
           "id": "cie_ww1_l11_src_c",
@@ -14087,7 +14211,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_11_sC.mp3",
+          "studio_voice_label": "Marshal Ferdinand Foch’s Combine…"
         },
         {
           "id": "cie_ww1_l11_src_d",
@@ -14104,7 +14230,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_11_sD.mp3",
+          "studio_voice_label": "British Tank Crew Log at Amiens…"
         },
         {
           "id": "cie_ww1_l11_src_e",
@@ -14121,7 +14249,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_11_sE.mp3",
+          "studio_voice_label": "Chinese Labour Corps Worker Near…"
         }
       ],
       "vocab": [
@@ -15071,7 +15201,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Breaching the Hindenburg Line triggered mass German surrenders, forcing Ludendorff to admit defeat."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_ww1/lesson_11_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_12",
@@ -15398,7 +15530,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_12_sA.mp3",
+          "studio_voice_label": "German Sailor’s Account of the K…"
         },
         {
           "id": "cie_ww1_l12_src_b",
@@ -15415,7 +15549,9 @@ export default {
           "image": "/images/aqa_conflict_ww1/l12_src_b_abdication_decree_1918.jpg",
           "image_alt": "Official Abdication Notice in Berlin Newspaper (9 November 1918) — archival source",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_12_sB.mp3",
+          "studio_voice_label": "Official Abdication Notice in Be…"
         },
         {
           "id": "cie_ww1_l12_src_c",
@@ -15432,7 +15568,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_12_sC.mp3",
+          "studio_voice_label": "Main Military Terms of the Compi…"
         },
         {
           "id": "cie_ww1_l12_src_d",
@@ -15449,7 +15587,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_12_sD.mp3",
+          "studio_voice_label": "Allied Soldier Remembering 11 a.…"
         },
         {
           "id": "cie_ww1_l12_src_e",
@@ -15466,7 +15606,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_ww1/lesson_12_sE.mp3",
+          "studio_voice_label": "German Civilian’s Reaction to Ex…"
         }
       ],
       "vocab": [
@@ -16406,7 +16548,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Ten million troops lay dead and four empires collapsed, ending the First World War amid relief, grief, and fragile peace."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_ww1/lesson_12_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ]
 }

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="620 155 385 330" width="385" height="330" role="img" aria-label="Blank monochrome 1854 Soho street grid">
+  <style>svg g { opacity: 1 !important; }</style>
   <rect x="620" y="155" width="385" height="330" fill="#ffffff" />
   <g fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round">
     <path d="M640.7,238.2 L778.1,198.1 L890.5,183 L977.9,173" stroke-width="18" />

@@ -1629,9 +1629,9 @@ export async function renderInteractiveQuiz(options = {}) {
     data.is_ks2 || unitId === 'ks2_ww2' || String(unitId || '').toLowerCase().startsWith('ks2_'),
   );
   const catalogRetrieval = CURRICULAR_PILLARS_CATALOG[unitId]?.retrieval || {};
-  const retrievalTitle = isKs2Quiz
-    ? '16-Page Master Textbook, 28-Page Pupil Workbook'
-    : catalogRetrieval.title || `${data.title || 'Curriculum'} Master Knowledge Retrieval Companion`;
+  const retrievalTitle =
+    catalogRetrieval.title ||
+    `${data.title || (isKs2Quiz ? 'Key Stage 2' : 'Curriculum')} Master Knowledge Retrieval Companion`;
   const retrievalPdf = catalogRetrieval.pdfUrl || `/pdfs/${unitId}_quiz_pack.pdf`;
 
   // Build topic dropdown options
@@ -1654,12 +1654,11 @@ export async function renderInteractiveQuiz(options = {}) {
   }
 
   if (lessons.length > 0) {
-    const groupLabel =
-      data.is_ks2 || unitId === 'ks2_ww2'
-        ? 'Enquiry Lessons (Key Stage 2)'
-        : data.isGCSE
-          ? 'Individual Enquiry Lessons'
-          : 'Enquiry Lessons';
+    const groupLabel = isKs2Quiz
+      ? 'Enquiry Lessons (Key Stage 2)'
+      : data.isGCSE
+        ? 'Individual Enquiry Lessons'
+        : 'Enquiry Lessons';
 
     topicOptionsHtml += `
       <optgroup label="${groupLabel}">

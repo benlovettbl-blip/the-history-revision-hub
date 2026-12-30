@@ -2461,7 +2461,7 @@ window.UNIT_DATA = {
             "source_context": "Contrasts peaceful communal farming against the harsh reaction of landowners. **Class Discussion:** Why did the new Commonwealth suppress groups like the Diggers even after executing the King?",
             "discussion_question": "Why did the new Commonwealth suppress groups like the Diggers even after executing the King?"
           },
-          "target_stage": 2,
+          "target_stage": 5,
           "evidential_move": "Distinguishes Leveller voting reforms from Digger land equality",
           "story_bridge": "Extends Stage 2’s radical ideas.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l3_world_turned_upside_down_sE.mp3",
@@ -4513,7 +4513,7 @@ window.UNIT_DATA = {
             "source_context": "Look closely at the ruler’s torso made of tiny human figures consenting to one sovereign. **Class Discussion:** After nine years of war, why might stability matter more to some people than voting?",
             "discussion_question": "After nine years of war, why might stability matter more to some people than voting?"
           },
-          "target_stage": 4,
+          "target_stage": 3,
           "evidential_move": "Connects visual political theory to war-weary support for strong rule",
           "story_bridge": "Illuminates Stage 4’s Protectorate appeal.",
           "studio_audio": "/audio/sources/stuarts_civil_war/l5_cromwell_ireland_and_republic_sC.mp3",

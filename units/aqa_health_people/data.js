@@ -12259,7 +12259,7 @@ const unitData = {
           "content": "When I was a student in 1864, our chief wore a stiff black frock coat caked with ten years of dried blood, threaded silk ligatures through his buttonhole, and washed his hands only after cutting. Today, in our white-tiled theatre, we scrub for ten minutes, wear boiled linen gowns and rubber gloves, and open the abdomen with calm confidence.",
           "studio_audio": "/audio/sources/aqa_health_people/lesson_9_sE.mp3",
           "studio_voice_label": "A British Surgeon Recalls Operat…",
-          "target_stage": 5,
+          "target_stage": 4,
           "evidential_move": "Contrasts Blood-Caked Coats With Aseptic Theatres",
           "story_bridge": "Read this 1902 surgeon's memoir alongside Garrett Anderson's struggle to grasp the extraordinary transformation from filthy 1864 wards to sterile white-tiled theatres."
         }
@@ -13641,7 +13641,7 @@ const unitData = {
           "content": "No careful British physician should rush to embrace M. Pasteur’s French speculations about floating air-germs. My own heated flasks still generate living organisms from decaying organic matter, proving that microscopic life arises spontaneously from sickness itself rather than arriving from outside.",
           "studio_audio": "/audio/sources/aqa_health_people/lesson_10_sD.mp3",
           "studio_voice_label": "Dr Henry Bastian Defends Spontan…",
-          "target_stage": 3,
+          "target_stage": 1,
           "evidential_move": "Reveals Stubborn British Defence of Spontaneous Generation",
           "story_bridge": "Read Dr Henry Bastian's 1872 argument beside Pasteur's rabies breakthrough to see how fiercely conservative London doctors clung to spontaneous generation."
         },

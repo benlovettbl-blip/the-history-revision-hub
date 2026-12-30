@@ -1799,9 +1799,9 @@
         "stretch_challenge": "Evaluate how local Asian politics, military tactics, and US domestic politics interacted in: Why did the division of Korea at the 38th parallel erupt into war in June 1950?",
         "source_context": {
           "Source A": "After decades in US exile, Rhee relied on American support to build an anti-communist state south of the 38th parallel. **Class Discussion:** Why might ordinary Koreans view US armed guards on stage differently from Washington officials?",
-          "Source B": "Though aimed first at Europe and the eastern Mediterranean, this 1947 speech forged the language of containment used in Korea and Vietnam. **Class Discussion:** Once Truman promised global containment, could he afford to let South Korea fall?",
-          "Source C": "Stalin stalled Kim throughout 1949 before meeting him in Moscow in April 1950. **Class Discussion:** Why did Kim need Stalin’s permission before sending tanks south?",
-          "Source D": "Kim led Korean fighters along Manchuria’s border against Japan before returning with Soviet officers in 1945. **Class Discussion:** Why do historians argue the Korean War had deep Korean roots alongside superpower rivalry?",
+          "Source B": "Kim led Korean fighters along Manchuria’s border against Japan before returning with Soviet officers in 1945. **Class Discussion:** Why do historians argue the Korean War had deep Korean roots alongside superpower rivalry?",
+          "Source C": "Though aimed first at Europe and the eastern Mediterranean, this 1947 speech forged the language of containment used in Korea and Vietnam. **Class Discussion:** Once Truman promised global containment, could he afford to let South Korea fall?",
+          "Source D": "Stalin stalled Kim throughout 1949 before meeting him in Moscow in April 1950. **Class Discussion:** Why did Kim need Stalin’s permission before sending tanks south?",
           "Source E": "Hundreds of Korean civilians died on 28 June 1950 when southern engineers blew the Han River bridges early to slow enemy tanks. **Class Discussion:** What voices get left out if we study only Washington and Moscow telegrams?"
         }
       },
@@ -2321,8 +2321,8 @@
           "citation": "Official US Army Signal Corps photograph during defence of the Pusan Perimeter, August 1950.",
           "question_badge": "Inference",
           "question_type": "Inference",
-          "question": "What does Source A suggest about the difficulties faced by UN troops during the summer of 1950?",
-          "model_answer": "Source A shows UN troops stretched thin and crossing the wide Naktong River in small canvas boats without heavy bridges. With northern troops pressing from three sides, units had to rush constantly across sectors to hold Pusan.",
+          "question": "Which details in Source A highlight the strain on UN forces defending the Pusan Perimeter in August 1950?",
+          "model_answer": "US infantry paddling small canvas assault boats across the wide Naktong River without permanent bridges show stretched troops rushing to plug gaps inside a shrinking 140-mile perimeter. Northern pressure from three sides left little margin for error before Inchon.",
           "context": "In August 1950 the Pusan Perimeter shrank to a defensive arc only about 140 miles long.",
           "source_context": "In August 1950 the Pusan Perimeter shrank to a defensive arc only about 140 miles long.",
           "teacher_notes": {
@@ -2372,8 +2372,8 @@
           "citation": "Official US Navy photograph taken aboard USS Mount McKinley during Operation Chromite, September 1950.",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
-          "question": "How useful is Source C for understanding General MacArthur’s prestige and confidence in autumn 1950?",
-          "model_answer": "Source C shows MacArthur radiating complete calm right after his bold Inchon landing succeeded. While it is a posed Navy photo meant to boost morale, that prestige explains why Truman feared overruling him before the Yalu push.",
+          "question": "Why does MacArthur’s confident pose off Inchon help explain why President Truman hesitated to restrain him in autumn 1950?",
+          "model_answer": "Smiling calmly with binoculars aboard command flagship USS Mount McKinley beside staff officers, this staged Navy photo projected effortless triumph right after Inchon succeeded. That wartime prestige made overruling MacArthur politically risky before UN forces marched toward the Yalu.",
           "context": "After Inchon, MacArthur became a press hero in the USA, making civilian restraint risky for Truman.",
           "source_context": "After Inchon, MacArthur became a press hero in the USA, making civilian restraint risky for Truman.",
           "teacher_notes": {
@@ -3859,8 +3859,8 @@
           "citation": "Translated from Chinese Foreign Ministry archives, 13 October 1950.",
           "question_badge": "Inference",
           "question_type": "Inference",
-          "question": "What does Source A reveal about Mao Zedong’s motives for sending troops into Korea in October 1950?",
-          "model_answer": "Source A shows Mao feared letting US troops reach the Yalu River would embolden rivals at home and in Taiwan, putting Beijing’s new rule at risk. Stepping in protected China’s northern belt and raised Chinese status across Asia.",
+          "question": "Why did Mao Zedong argue in his 13 October 1950 telegram that Chinese intervention was “greatly advantageous” despite US firepower?",
+          "model_answer": "Mao feared American troops on the Yalu River would embolden “international and domestic reactionaries” and threaten Beijing’s young Communist rule. Entering Korea aimed to shield China’s northern border while lifting China’s stature across Asia.",
           "context": "Mao overruled wary generals who feared US weapons, betting high morale and Soviet air cover could check UN forces.",
           "source_context": "Mao overruled wary generals who feared US weapons, betting high morale and Soviet air cover could check UN forces.",
           "teacher_notes": {
@@ -4862,8 +4862,8 @@
         "source_context": {
           "Source A": "Mao overruled wary generals who feared US weapons, betting high morale and Soviet air cover could check UN forces. **Class Discussion:** How differently did Beijing and Washington view crossing the 38th parallel?",
           "Source B": "East of Chosin, US Marines relied on one icy mountain track in bitter cold. **Class Discussion:** Why was Inchon-style speed ineffective in northern mountains against huge infantry armies?",
-          "Source C": "Both sides suffered severe frostbite at Chosin; many Chinese troops wore thin cotton coats and rubber shoes. **Class Discussion:** Why did US commanders fail to spot 300,000 troops entering Korea?",
-          "Source D": "Polls showed sixty-nine per cent of Americans backed MacArthur right after his dismissal, though Senate hearings shifted views later. **Class Discussion:** Why did Truman accept short-term unpopularity rather than widen the war?",
+          "Source C": "Polls showed sixty-nine per cent of Americans backed MacArthur right after his dismissal, though Senate hearings shifted views later. **Class Discussion:** Why did Truman accept short-term unpopularity rather than widen the war?",
+          "Source D": "Both sides suffered severe frostbite at Chosin; many Chinese troops wore thin cotton coats and rubber shoes. **Class Discussion:** Why did US commanders fail to spot 300,000 troops entering Korea?",
           "Source E": "General Omar Bradley told Congress that fighting China would be “the wrong war, at the wrong place, at the wrong time”. **Class Discussion:** What does Bradley’s quote show about US priorities between Europe and Asia?"
         }
       },
@@ -5349,8 +5349,8 @@
           "citation": "Authenticated Panmunjom truce text signed by Kim Il Sung, Peng Dehuai and Mark W. Clark, 27 July 1953.",
           "question_badge": "Inference",
           "question_type": "Inference",
-          "question": "What does Source A reveal—both by who signed and who is missing—about the ending of the Korean War?",
-          "model_answer": "Source A shows the ceasefire was sealed directly by North Korea’s Kim Il Sung, China’s Peng Dehuai and UN chief Mark Clark, proving China’s key role. Noticeably missing is South Korea’s Syngman Rhee, who boycotted signing because Korea stayed split.",
+          "question": "What does the contrast between who signed—and who boycotted—Source A indicate about the fragility of the 1953 Armistice?",
+          "model_answer": "Signatures in English, Korean and Chinese by Kim Il Sung, Peng Dehuai and Mark W. Clark confirm North Korea, China and the UN sealed the ceasefire. Syngman Rhee’s absence shows South Korea rejected a divided peninsula, leaving only a truce rather than a lasting peace treaty.",
           "context": "Because South Korea refused to sign and 1954 talks failed, the 1953 Armistice gave only a truce, not a final treaty.",
           "source_context": "Because South Korea refused to sign and 1954 talks failed, the 1953 Armistice gave only a truce, not a final treaty.",
           "teacher_notes": {
@@ -5361,7 +5361,7 @@
           "src": "/images/aqa_conflict_asia/l04_banner_panmunjom_armistice_1953.jpg",
           "image_alt": "Signature Page of the Korean Armistice Agreement (27 July 1953)",
           "caption": "Official 27 July 1953 Panmunjom truce page printed in English, Korean and Chinese and signed by North Korean, Chinese and UN representatives.",
-          "target_stage": 1,
+          "target_stage": 4,
           "evidential_move": "Previews Incomplete Truce Freezing Stalemate Lines",
           "story_bridge": "Examine the 1953 Korean Armistice signature page early to see how two years of stalemate ended in a truce that South Korea still refused to sign."
         },
@@ -5426,8 +5426,8 @@
           "citation": "Adapted from Korean writer Pak Wan-so’s wartime memoirs recording civilian life in divided Seoul.",
           "question_badge": "Civilian Perspective",
           "question_type": "Civilian Perspective",
-          "question": "What does Source D reveal about the human impact of the Korean War that armistice maps overlook?",
-          "model_answer": "Source D shows ordinary Koreans faced police terror under both flags and lost loved ones forever once the 1953 DMZ sealed the peninsula. While battle maps trace tidy border lines, civilian life meant trauma and broken homes.",
+          "question": "Which human costs of the Korean War are exposed in Pak Wan-so’s memoir that official ceasefire maps leave out?",
+          "model_answer": "Hiding “behind false walls in terror of both armies’ police” and losing her brother “behind barbed wire nobody could cross” highlights terror and permanent family separation for civilians in Seoul. Neat armistice lines on maps miss the trauma inflicted on over ten million split relatives.",
           "context": "Over ten million Korean family members were cut off across the 38th parallel after July 1953.",
           "source_context": "Over ten million Korean family members were cut off across the 38th parallel after July 1953.",
           "teacher_notes": {
@@ -6868,8 +6868,8 @@
           "citation": "Archival Vietnamese photograph captured on 7 May 1954 at Dien Bien Phu.",
           "question_badge": "Inference",
           "question_type": "Inference",
-          "question": "What does Source A suggest about why the Viet Minh victory at Dien Bien Phu mattered in 1954?",
-          "model_answer": "Source A shows lightly armed Viet Minh fighters taking France’s main fort, proving a colonised Asian movement could defeat a Western power. That triumph boosted Ho Chi Minh across Vietnam and alarmed Washington into backing the South.",
+          "question": "Why did the photograph of the Viet Minh flag flying over de Castries’ bunker matter well beyond Dien Bien Phu in May 1954?",
+          "model_answer": "Raising the gold-star red flag atop France’s strongest fortified bunker proved an Asian anti-colonial force could defeat a Western army decisively. That shock strengthened Ho Chi Minh’s standing and pushed Washington deeper into backing South Vietnam.",
           "context": "French commanders thought heavy cannon could never reach the steep rim above Dien Bien Phu; Giap proved them wrong with bicycle convoys and porters.",
           "source_context": "French commanders thought heavy cannon could never reach the steep rim above Dien Bien Phu; Giap proved them wrong with bicycle convoys and porters.",
           "teacher_notes": {
@@ -6949,8 +6949,8 @@
           "citation": "Adapted from memoir of Nguyen Thi Dinh, southern organiser and future NLF deputy commander.",
           "question_badge": "Civilian Perspective",
           "question_type": "Civilian Perspective",
-          "question": "What does Source D reveal about why southern villagers joined the Vietcong around 1959–1960?",
-          "model_answer": "Source D shows rural anger sprang from lost land, harsh rents and police beatings under Diem, not just orders from Hanoi. For poor farmers, Diem’s officials threatened their family rice plots and village safety.",
+          "question": "How does Nguyen Thi Dinh’s 1959 memoir link southern villagers joining the Vietcong to local grievances rather than orders from Hanoi?",
+          "model_answer": "She describes Diem’s district chiefs demanding “three years of back-rent” with landlords’ deeds while troops arrested husbands and beat elders after peaceful petitions. Threatening family rice plots and village safety drove farmers directly toward resistance.",
           "context": "Nguyen Thi Dinh lost her husband in colonial jail and helped lead the 1960 Ben Tre uprising.",
           "source_context": "Nguyen Thi Dinh lost her husband in colonial jail and helped lead the 1960 Ben Tre uprising.",
           "teacher_notes": {
@@ -6975,8 +6975,8 @@
           "citation": "HistoryStep GIS Atlas using Natural Earth borders and 1954 Geneva lines.",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
-          "question": "How useful is Source E to an historian studying why fighting resumed in South Vietnam despite the 17th parallel border?",
-          "model_answer": "Source E highlights how short the 17th parallel line was beside Vietnam’s long jungle border with Laos and Cambodia. That terrain let Hanoi open the Ho Chi Minh Trail around the DMZ from 1959 to supply southern rebels.",
+          "question": "Which geographic features on Source E explain why the 17th parallel failed to stop fighting spreading across South Vietnam after 1954?",
+          "model_answer": "The short DMZ line sits beside long, forested borders with neutral Laos and Cambodia, letting Hanoi build the Ho Chi Minh Trail right around the barrier from 1959. Mountainous jungle terrain left southern patrols unable to seal supply lines.",
           "context": "Because Laos and Cambodia were neutral under Geneva, southern troops could not easily patrol mountain trails along the border.",
           "source_context": "Because Laos and Cambodia were neutral under Geneva, southern troops could not easily patrol mountain trails along the border.",
           "teacher_notes": {
@@ -8489,8 +8489,8 @@
           "citation": "Joint resolution of the 88th US Congress approved by President Johnson on 10 August 1964.",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
-          "question": "How useful is Source D for explaining why President Johnson could escalate the Vietnam War in 1965 without a formal declaration of war?",
-          "model_answer": "Source D is direct legal proof because “all necessary measures” handed Johnson open-ended war powers. Knowing only two senators voted no shows why Congress later regretted giving up control until the 1973 War Powers Act.",
+          "question": "Which exact wording in the Gulf of Tonkin Resolution gave President Johnson sweeping power to widen the war without declaring war?",
+          "model_answer": "Authorising the President to “take all necessary measures” handed Johnson an open-ended blank cheque to deploy bombers and ground troops in 1965. Knowing only two senators voted no helps explain why Congress later fought to reclaim war powers in 1973.",
           "context": "Johnson joked in private that the resolution was “like grandma’s nightshirt—it covered everything.”",
           "source_context": "Johnson joked in private that the resolution was “like grandma’s nightshirt—it covered everything.”",
           "teacher_notes": {
@@ -9418,10 +9418,10 @@
         "send_adaptation": "Project the 6-card Quick Story Sheet alongside the collapsed Visual Organiser Step-by-Step mode and Classroom Spotlight prompts.",
         "stretch_challenge": "Evaluate how local Asian politics, military tactics, and US domestic politics interacted in: How did Kennedy’s advisers and Johnson’s Tonkin Resolution turn South Vietnam into a US war?",
         "source_context": {
-          "Source A": "President Kennedy was reportedly shocked when Diem and Nhu were murdered during the coup rather than exiled. **Class Discussion:** Once Washington helped remove Diem, did the USA inherit direct responsibility for South Vietnam?",
-          "Source B": "Later NSA files (2005) confirmed Captain John Herrick of USS Maddox had wired warnings that storm weather and “overeager sonarmen” made a second attack doubtful. **Class Discussion:** Why was McNamara willing to act on uncertain radar reports in 1964?",
-          "Source C": "Johnson joked in private that the resolution was “like grandma’s nightshirt—it covered everything.” **Class Discussion:** Why did US lawmakers later repeal the Tonkin Resolution in 1971?",
-          "Source D": "Diem banned Buddhist flags on Vesak while allowing Vatican flags weeks earlier during his brother Archbishop Thuc’s celebrations. **Class Discussion:** Why was losing urban Buddhist trust as damaging to Diem as rural guerrilla war?",
+          "Source A": "Diem banned Buddhist flags on Vesak while allowing Vatican flags weeks earlier during his brother Archbishop Thuc’s celebrations. **Class Discussion:** Why was losing urban Buddhist trust as damaging to Diem as rural guerrilla war?",
+          "Source B": "President Kennedy was reportedly shocked when Diem and Nhu were murdered during the coup rather than exiled. **Class Discussion:** Once Washington helped remove Diem, did the USA inherit direct responsibility for South Vietnam?",
+          "Source C": "Later NSA files (2005) confirmed Captain John Herrick of USS Maddox had wired warnings that storm weather and “overeager sonarmen” made a second attack doubtful. **Class Discussion:** Why was McNamara willing to act on uncertain radar reports in 1964?",
+          "Source D": "Johnson joked in private that the resolution was “like grandma’s nightshirt—it covered everything.” **Class Discussion:** Why did US lawmakers later repeal the Tonkin Resolution in 1971?",
           "Source E": "Saigon commanders had not even been warned beforehand that 3,500 Marines would storm Da Nang beach in full combat gear. **Class Discussion:** Why did friendly coastal welcomes hide rural anger?"
         }
       },
@@ -9963,8 +9963,8 @@
           "citation": "Official US Air Force photograph of B-52 bombing operations over Indochina.",
           "question_badge": "Inference",
           "question_type": "Inference",
-          "question": "What does Source A suggest about the mismatch between US military technology and guerrilla warfare in Vietnam?",
-          "model_answer": "Source A shows giant high-altitude B-52 bombers built for industrial targets dropping dense rows of bombs blindly through clouds. Against dispersed guerrillas, Cu Chi tunnels and jungle bikes, heavy bombing ruined land at huge cost without halting supplies.",
+          "question": "Why does the B-52 Stratofortress photograph expose a mismatch between US industrial power and guerrilla warfare in Vietnam?",
+          "model_answer": "Eight-engine bombers dropping heavy payloads blindly through clouds were designed for cities and factories rather than scattered guerrillas, tunnels and jungle bicycle trails. Massive tonnage wrecked land at high financial cost without cutting off Hanoi’s supplies.",
           "context": "Operation Rolling Thunder cost roughly $900 million for around $600 million of North Vietnamese damage.",
           "source_context": "Operation Rolling Thunder cost roughly $900 million for around $600 million of North Vietnamese damage.",
           "teacher_notes": {
@@ -9975,7 +9975,7 @@
           "src": "/images/aqa_conflict_asia/l07_s1_b52_rolling_thunder.jpg",
           "image_alt": "US Air Force B-52 Stratofortress Dropping Bombs During Operation Rolling Thunder",
           "caption": "A giant eight-engine US B-52 bomber releasing dozens of heavy bombs from high above clouds.",
-          "target_stage": 1,
+          "target_stage": 4,
           "evidential_move": "Contrasts Heavy Bombers Against Guerrilla Evasion",
           "story_bridge": "Examine this high-altitude B-52 releasing bombs to measure the mismatch between industrial air power and elusive guerrilla fighters on the ground."
         },
@@ -10001,7 +10001,7 @@
           "content": "“The bombs shake the dirt floor of our clinic every night while we operate without painkillers on eighteen-year-old boys with shattered legs. Yet though helicopters hunt us over every ridge, our villagers still carry rice through darkness so the clinic stays open.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_7_sB.mp3",
           "studio_voice_label": "Diary of Hanoi Surgeon Dr Đặng T…",
-          "target_stage": 2,
+          "target_stage": 5,
           "evidential_move": "Reveals Civilian Support Sustaining Trail Clinics",
           "story_bridge": "Read Dr Đặng Thùy Trâm's 1968 jungle diary to witness how night-time rice deliveries from local villagers kept hidden trail clinics operating under constant raids."
         },
@@ -10040,8 +10040,8 @@
           "citation": "Official US photograph showing a Black combat medic bandaging a wounded infantryman in tall grass, 1966.",
           "question_badge": "Participant Perspective",
           "question_type": "Participant Perspective",
-          "question": "What does Source D reveal about the daily conditions faced by ordinary American soldiers and medics in Vietnam?",
-          "model_answer": "Source D shows the gruelling daily strain on young US troops and medics—many working-class and Black draftees—fighting hidden booby traps, heat and ambushes. Unlike cold body-count charts, it exposes fear and close camaraderie on the ground.",
+          "question": "How does the 1966 combat-medic photograph humanise the daily strain facing ordinary US troops in Vietnam?",
+          "model_answer": "A Black combat medic kneeling in dense grass to bandage a comrade’s knee brings out close camaraderie amid hidden mines, heat and ambushes. Visualising everyday injury contrasts starkly with abstract White House body-count charts.",
           "context": "Around a third of US casualties came from mines and booby traps rather than pitched battles.",
           "source_context": "Around a third of US casualties came from mines and booby traps rather than pitched battles.",
           "teacher_notes": {
@@ -11543,7 +11543,7 @@
           "src": "/images/aqa_conflict_asia/l08_s3_my_lai_burning_1968.jpg",
           "image_alt": "US Army Combat Photographer Ronald Haeberle’s Picture of Burning Homes at My Lai (16 March 1968)",
           "caption": "Official US Army black-and-white print showing a US soldier setting fire to a villager’s thatched hut during the 16 March 1968 My Lai sweep.",
-          "target_stage": 4,
+          "target_stage": 2,
           "evidential_move": "Documents Burning Hamlet With Camera Proof",
           "story_bridge": "Inspect Ronald Haeberle's 16 March 1968 photograph beside Pham Thi Thuan's testimony to verify how burning homes exposed the official cover-up once published."
         },
@@ -11556,8 +11556,8 @@
           "citation": "Adapted from Warrant Officer Hugh Thompson’s testimonies to Army inquiries, 1969–1970.",
           "question_badge": "Inference",
           "question_type": "Inference",
-          "question": "What does Source D reveal about moral choice and leadership breakdown inside Charlie Company at My Lai?",
-          "model_answer": "Source D proves My Lai was no blind accident of combat: Thompson saw murder right away and risked his career and life to stop it. His courage next to Lieutenant Calley shows soldiers kept personal choice even under fierce guerrilla stress.",
+          "question": "Why does Warrant Officer Hugh Thompson’s decision to land between US troops and villagers expose leadership failure inside Charlie Company?",
+          "model_answer": "Spotting “a ditch choked with bleeding children and women” while an officer fired at survivors, Thompson immediately recognised murder and ordered his crew chief to protect the bunker. His refusal proves soldiers still faced real moral choices even under intense guerrilla stress.",
           "context": "Thompson faced death threats at home after testifying against Calley before receiving the Soldier’s Medal in 1998.",
           "source_context": "Thompson faced death threats at home after testifying against Calley before receiving the Soldier’s Medal in 1998.",
           "teacher_notes": {
@@ -13064,7 +13064,7 @@
           "content": "“If, when the chips are down, the world’s most powerful nation acts like a pitiful, helpless giant, the forces of totalitarianism and anarchy will threaten free nations everywhere… We take this action not for the purpose of expanding the war into Cambodia, but for ending the war in Vietnam.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_9_sA.mp3",
           "studio_voice_label": "President Nixon’s Speech Announc…",
-          "target_stage": 1,
+          "target_stage": 4,
           "evidential_move": "Defends Credibility Behind Peace With Honour",
           "story_bridge": "Read Nixon's warning against acting like a helpless giant to grasp why preserving US prestige shaped both his gradual drawdown and wider strikes."
         },
@@ -13089,7 +13089,7 @@
           "src": "/images/aqa_conflict_asia/l09_s2_nixon_beijing_1972.jpg",
           "image_alt": "President Nixon Shaking Hands With Chairman Mao Zedong in Beijing (February 1972)",
           "caption": "White House photo showing President Richard Nixon shaking hands warmly with Chinese Chairman Mao Zedong in Beijing (February 1972).",
-          "target_stage": 1,
+          "target_stage": 5,
           "evidential_move": "Leverages China Rivalry to Pressure Hanoi",
           "story_bridge": "Study Nixon shaking hands with Mao Zedong in 1972 beside his credibility speech to see how superpower summitry underpinned Peace with Honour."
         },
@@ -13102,8 +13102,8 @@
           "citation": "Adapted from Cambodian civilian oral testimonies during Operation Menu and later air raids.",
           "question_badge": "Civilian Perspective",
           "question_type": "Civilian Perspective",
-          "question": "What does Source C reveal about the unintended consequences of Nixon’s secret bombing in Cambodia?",
-          "model_answer": "Source C reveals that high-flying B-52 strikes terrified and killed neutral Cambodian farmers who did not control border trails. Rather than securing Cambodia, bombing wrecked village life and drove angry youths into the brutal Khmer Rouge.",
+          "question": "Why did US B-52 bombing raids backfire politically inside neutral Cambodia according to Sophal Leng’s testimony?",
+          "model_answer": "Silent high-altitude strikes shattered rice villages—killing cattle and grandparents in bomb craters—even though no American soldiers stood nearby. Terror and loss pushed angry Cambodian youths straight into the ranks of the Khmer Rouge promising revenge.",
           "context": "Over 500,000 tons of US bombs hit Cambodia in 1969–1973; early raids stayed secret from Congress until 1973 leaks.",
           "source_context": "Over 500,000 tons of US bombs hit Cambodia in 1969–1973; early raids stayed secret from Congress until 1973 leaks.",
           "teacher_notes": {
@@ -13115,7 +13115,7 @@
           "content": "“We never saw an American soldier in our rice village, only tiny silver dots so high in the sky we heard nothing until the earth erupted and blew cattle and grandparents into craters. Soon black-clad Khmer Rouge recruits walked into terrified villages promising revenge.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_9_sC.mp3",
           "studio_voice_label": "Recollection of Cambodian Villag…",
-          "target_stage": 4,
+          "target_stage": 3,
           "evidential_move": "Reveals Bombing Driving Peasants to Extremists",
           "story_bridge": "Read Cambodian villager Sophal Leng's memory to see how American B-52 craters devastated neutral villages and pushed survivors toward the Khmer Rouge."
         },
@@ -13141,7 +13141,7 @@
           "content": "“Without US ground troops beside us, North Vietnamese tanks and anti-aircraft guns cut our supply road quickly. Television crews filmed frightened ARVN soldiers clinging to US helicopter skids to escape Laos—proving our army was not yet ready to stand alone.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_9_sD.mp3",
           "studio_voice_label": "South Vietnamese Officer’s Refle…",
-          "target_stage": 4,
+          "target_stage": 2,
           "evidential_move": "Exposes Vietnamisation Collapse Inside Laos Raid",
           "story_bridge": "Read this ARVN officer's 1971 Laos reflection alongside Cambodia's devastation to prove South Vietnamese units still faltered without American infantry."
         },
@@ -13154,8 +13154,8 @@
           "citation": "HistoryStep GIS Atlas using Natural Earth coastlines and 1969–1975 campaign records.",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
-          "question": "How useful is Source E for understanding why Nixon both widened the war geographically and still faced failure in Vietnamisation?",
-          "model_answer": "Source E shows how the Ho Chi Minh Trail forced Nixon to hit both Laos and Cambodia even while withdrawing US troops from Vietnam. Yet tracing Hanoi’s 1975 advance to Saigon proves those border raids only delayed defeat once US air cover ended.",
+          "question": "How does tracing 1969–75 campaign arrows on Source E show both why Nixon crossed into Laos and Cambodia and why Vietnamisation failed?",
+          "model_answer": "The Ho Chi Minh Trail ran through both neighbours, compelling Nixon to widen strikes across three countries even as US ground troops pulled back. Showing Hanoi’s 1975 sweep down to Saigon proves those border raids only delayed defeat once American air power departed.",
           "context": "From 1969 to 1972, Nixon tried to hold South Vietnam across three nations while halving US troops yearly.",
           "source_context": "From 1969 to 1972, Nixon tried to hold South Vietnam across three nations while halving US troops yearly.",
           "teacher_notes": {
@@ -14612,7 +14612,7 @@
           "src": "/images/aqa_conflict_asia/l10_s2_nixon_hardhat_1970.jpg",
           "image_alt": "President Richard Nixon standing outdoors beside naval and security aides reaching up to shake hands with a hard-hat worker leaning down from shipyard scaffolding in San Diego on 4 January 1972",
           "caption": "Hard-hat shipyard workers leaning from scaffolding to shake hands warmly with President Richard Nixon at National Steel and Shipbuilding in San Diego, 4 January 1972 (NARA NAID 194751).",
-          "target_stage": 3,
+          "target_stage": 5,
           "evidential_move": "Shows Blue-Collar Backlash Against Campus Strikes",
           "story_bridge": "Look closely at shipyard Hard-Hat workers greeting Nixon to understand why militant student strikes alienated many working-class voters after May 1970."
         },
@@ -14625,8 +14625,8 @@
           "citation": "Contemporary poster distributed across US campuses after the 4 May 1970 Kent State shootings.",
           "question_badge": "Participant Voice",
           "question_type": "Participant Voice",
-          "question": "What does Source C reveal about how student activists responded immediately to Cambodia and Kent State in May 1970?",
-          "model_answer": "Source C shows youths linking Black civil rights raised fists directly to college strikes after 4 May 1970. Over four million students walked out and 400 colleges shut, though militant slogans alienated conservative voters.",
+          "question": "Which visual choices on the May 1970 student strike poster tie anti-war anger to wider protest movements after Kent State?",
+          "model_answer": "Raised fists paired with “Dare to Struggle, Dare to Win! Strike May 4th.” borrowed militant civil-rights imagery to rally campus walkouts right after the Ohio shootings. While four million students joined strikes across 400 colleges, aggressive slogans also alienated conservative voters.",
           "context": "Ten days after Kent State, police shot dead two Black students at Jackson State College in Mississippi, receiving far less press notice.",
           "source_context": "Ten days after Kent State, police shot dead two Black students at Jackson State College in Mississippi, receiving far less press notice.",
           "teacher_notes": {
@@ -14650,8 +14650,8 @@
           "citation": "Official map in the Scranton Commission Report on Campus Unrest, 1970.",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
-          "question": "How useful is Source D to an historian evaluating official responsibility for the Kent State shootings of May 1970?",
-          "model_answer": "Source D is deeply reliable since it was drawn by a bipartisan presidential inquiry checking bullet holes and exact yardage after 4 May 1970. Showing dead students lying hundreds of feet away across car parks proved the Guard’s thirteen-second volley hit unarmed targets without cause.",
+          "question": "Why does the Scranton Commission’s mapped ballistics diagram carry heavy weight when judging responsibility for Kent State?",
+          "model_answer": "Produced by a bipartisan presidential inquiry, the crime-scene map plots Guard positions, bullet strikes and exact distances to where four unarmed students died. Showing victims struck hundreds of feet away contradicted claims that Guardsmen fired solely in immediate self-defence.",
           "context": "A 1970 Gallup poll showed 58% of Americans initially blamed the students rather than Guardsmen, exposing stark national divides.",
           "source_context": "A 1970 Gallup poll showed 58% of Americans initially blamed the students rather than Guardsmen, exposing stark national divides.",
           "teacher_notes": {
@@ -14662,7 +14662,7 @@
           "src": "/images/aqa_conflict_asia/l10_b4_kent_state_scranton_map_1970.jpg",
           "image_alt": "Scranton Commission Official Investigation Map of the Kent State Shootings (September 1970)",
           "caption": "Crime-scene diagram mapping Ohio National Guard movements, bullet strikes, and where four students died.",
-          "target_stage": 5,
+          "target_stage": 3,
           "evidential_move": "Charts Official Inquiry Into Divided Blame",
           "story_bridge": "Study the Scranton Commission's Kent State map alongside public opinion polls showing most voters blamed students rather than Guardsmen."
         },
@@ -14687,7 +14687,7 @@
           "src": "/images/aqa_conflict_asia/l10_s4_nixon_silent_majority_1969.jpg",
           "image_alt": "President Nixon Seated Behind Stacks of “Silent Majority” Telegrams (4 November 1969)",
           "caption": "Richard Nixon smiling behind high stacks of letters cheering his 3 November 1969 Silent Majority speech.",
-          "target_stage": 5,
+          "target_stage": 1,
           "evidential_move": "Stages Silent Majority Support for Nixon",
           "story_bridge": "Inspect Nixon behind staged telegram stacks in November 1969 beside the Kent State inquiry to see how he mobilised conservative voters against anti-war crowds."
         }
@@ -15553,7 +15553,7 @@
         "stretch_challenge": "Evaluate how local Asian politics, military tactics, and US domestic politics interacted in: How deeply did media coverage and anti-war protests weaken the US war effort?",
         "source_context": {
           "Source A": "In 1965–1967, Black soldiers made up 11% of US people yet suffered over 16% of battle deaths before 1969–72 lottery changes. **Class Discussion:** Why was the draft such a strong driver of anti-war anger?",
-          "Source B": "Union leaders handed Nixon a white hard hat at the White House days after Kent State. **Class Discussion:** Why did class anger divide builders from student protesters?",
+          "Source B": "After New York construction workers staged pro-Nixon \"Hard Hat\" rallies in May 1970, Nixon courted blue-collar support on industrial visits such as this January 1972 San Diego shipyard stop. **Class Discussion:** Why did class anger divide builders and shipyard workers from student protesters?",
           "Source C": "Ten days after Kent State, police shot dead two Black students at Jackson State College in Mississippi, receiving far less press notice. **Class Discussion:** Why did civil rights groups and student strikers unite against the war?",
           "Source D": "A 1970 Gallup poll showed 58% of Americans initially blamed the students rather than Guardsmen, exposing stark national divides. **Class Discussion:** Why did voters split so harshly over Kent State?",
           "Source E": "Days after Nixon’s broadcast, over 500,000 people marched in the November 1969 Moratorium. **Class Discussion:** Who shaped Washington policy more in 1969–73: street marchers or the Silent Majority?"
@@ -16048,8 +16048,8 @@
           "citation": "NARA photo of US Secretary of State William Rogers signing the Paris Accords, 27 January 1973.",
           "question_badge": "Inference",
           "question_type": "Inference",
-          "question": "What does Source A reveal about the public importance yet underlying weakness of the January 1973 Paris settlement?",
-          "model_answer": "Source A displays a formal Paris signing meant to project “Peace with Honour” and wrap up US combat. Yet Kissinger and Le Duc Tho settled core terms in secret leaving NVA divisions inside South Vietnam—meaning only a pause, not lasting safety for Saigon.",
+          "question": "How did the formal Paris signing photo mask the main weakness of the January 1973 peace settlement?",
+          "model_answer": "Photographed formally as Secretary of State William Rogers signed, the ceremony projected “Peace with Honour” as US combat ended. Behind the cameras, secret Kissinger–Le Duc Tho terms left 100,000 NVA troops inside South Vietnam, leaving Saigon deeply exposed.",
           "context": "Kissinger and Le Duc Tho won the 1973 Nobel Peace Prize jointly, though Le Duc Tho declined because real peace had not reached Vietnam.",
           "source_context": "Kissinger and Le Duc Tho won the 1973 Nobel Peace Prize jointly, though Le Duc Tho declined because real peace had not reached Vietnam.",
           "teacher_notes": {
@@ -16098,8 +16098,8 @@
           "citation": "Act of the 93rd US Congress passed over Nixon’s veto, 7 November 1973.",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
-          "question": "How useful is Source C to an historian explaining why South Vietnam collapsed so quickly in 1975?",
-          "model_answer": "Source C is key constitutional proof showing Congress winning back war powers lost in 1964, passing the 1973 War Powers Act over Nixon’s veto. Paired with Watergate and aid cuts, it prevented President Ford from sending B-52 air cover when Hanoi struck in 1975.",
+          "question": "Why did the November 1973 War Powers Resolution restrict President Ford when South Vietnam faced collapse in 1975?",
+          "model_answer": "Passed over Nixon’s veto to restore “collective judgment of both the Congress and the President”, the 60-day rule stripped the White House of free-handed war powers gained in 1964. Together with Watergate and aid cuts, it blocked emergency US air intervention during spring 1975.",
           "context": "Because of the 60-day War Powers rule and budget cuts, President Ford could not rescue Thieu in spring 1975.",
           "source_context": "Because of the 60-day War Powers rule and budget cuts, President Ford could not rescue Thieu in spring 1975.",
           "teacher_notes": {
@@ -16128,8 +16128,8 @@
           "citation": "Paris Peace Accords signature and statement by Nguyễn Thị Bình, PRG Foreign Minister.",
           "question_badge": "Female & Vietnamese Voice",
           "question_type": "Female & Vietnamese Voice",
-          "question": "What does Source D reveal about the role and outlook of Vietnamese negotiators like Nguyễn Thị Bình at Paris?",
-          "model_answer": "Source D proves southern anti-Saigon revolutionaries had a forceful female voice at the main Paris table beside Washington and Hanoi. Nguyễn Thị Bình treated the Accords not as US victory (“Peace with Honour”) but as triumph forcing foreign armies to depart.",
+          "question": "How does Nguyễn Thị Bình’s Paris statement frame the 1973 Accords differently from Washington’s claim of “Peace with Honour”?",
+          "model_answer": "Signing as PRG Foreign Minister, she credited decades of struggle for “independence, sovereignty and peace so foreign armies leave our soil.” Her prominent role proves southern Vietnamese women diplomats actively shaped Paris talks rather than passively accepting superpower deals.",
           "context": "Leading the PRG team from 1969 to 1973, Nguyễn Thị Bình became one of the Cold War’s top women diplomats and later Vietnam’s Vice President.",
           "source_context": "Leading the PRG team from 1969 to 1973, Nguyễn Thị Bình became one of the Cold War’s top women diplomats and later Vietnam’s Vice President.",
           "teacher_notes": {
@@ -17621,8 +17621,8 @@
           "citation": "Official USAF photo of Operation Rolling Thunder strikes over North Vietnam, c. 1966.",
           "question_badge": "Inference",
           "question_type": "Inference",
-          "question": "What does Source A show about why superior US industrial technology still failed to defeat North Vietnam?",
-          "model_answer": "Source A shows supersonic US jets dropping rows of bombs over forested hills, displaying huge technical power. Yet against dispersed rural guerrillas, Soviet air defence missiles and hidden jungle trails, colossal bomb loads failed to break Hanoi’s resolve and drained billions.",
+          "question": "Why did supersonic F-105 Thunderchief raids fail to break North Vietnam’s resistance despite overwhelming US air power?",
+          "model_answer": "Four fast jets releasing strings of heavy bombs across hazy hills could not stop decentralised jungle trails, tunnels or Soviet-supplied SAM-2 missiles that downed over 900 US aircraft. Huge bomb tonnage drained US funds without shaking Hanoi’s political resolve.",
           "context": "North Vietnam shot down over 900 US jets during Rolling Thunder using Soviet radar and SAM-2 missiles.",
           "source_context": "North Vietnam shot down over 900 US jets during Rolling Thunder using Soviet radar and SAM-2 missiles.",
           "teacher_notes": {
@@ -17646,8 +17646,8 @@
           "citation": "From Robert S. McNamara’s memoir In Retrospect (1995), former US Secretary of Defense.",
           "question_badge": "Reliability & Provenance",
           "question_type": "Reliability & Provenance",
-          "question": "How useful is Robert McNamara’s 1995 memoir as evidence of why the USA failed in Vietnam?",
-          "model_answer": "McNamara’s confession carries deep insider value because he ran Rolling Thunder, body counts and troop build-ups from 1961 to 1968 before admitting Washington mistook Vietnamese nationalism for Soviet–Chinese puppetry. Written thirty years later to defend himself, however, it downplays how he hid Tonkin and Saigon doubts in 1964–67.",
+          "question": "Why does McNamara’s admission that Washington “underestimated the power of nationalism” carry insider value—and what bias limits his 1995 memoir?",
+          "model_answer": "As Defense Secretary from 1961 to 1968 overseeing Rolling Thunder and escalation, McNamara offers rare insider proof that US leaders misread Vietnamese independence as purely Cold War expansion. Writing thirty years later to defend his legacy, however, softens his own role hiding doubts during 1964–67.",
           "context": "McNamara secretly commissioned the Pentagon Papers in 1967 once he privately doubted victory was possible.",
           "source_context": "McNamara secretly commissioned the Pentagon Papers in 1967 once he privately doubted victory was possible.",
           "teacher_notes": {
@@ -17672,8 +17672,8 @@
           "citation": "Adapted from Vietnamese rural survivor stories reflecting village life and flight.",
           "question_badge": "Civilian Perspective",
           "question_type": "Civilian Perspective",
-          "question": "What does Source C reveal about why South Vietnam’s government failed to keep peasant loyalty throughout the war?",
-          "model_answer": "Source C shows villagers trapped between night-time Vietcong taxes and daytime US choppers, bombs and poisoned rice fields, making farmers view Saigon and the USA as bringing immediate ruin rather than peace. Without peasant trust, no southern army could stand alone.",
+          "question": "How does Le Ly Hayslip’s memory of villagers caught between choppers and night-time cadres explain Saigon’s loss of rural loyalty?",
+          "model_answer": "Facing Vietcong taxes at night alongside US daytime raids and poisoned ancestral rice paddies, ordinary farmers experienced Saigon and Washington as immediate danger rather than security. Without trusted support in rural villages, South Vietnam’s army could not hold once US forces left.",
           "context": "Over half of South Vietnam’s rural population was uprooted into slums or refugee camps during the war.",
           "source_context": "Over half of South Vietnam’s rural population was uprooted into slums or refugee camps during the war.",
           "teacher_notes": {

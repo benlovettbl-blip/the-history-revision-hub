@@ -2,49 +2,64 @@
  * scripts/audit_stage_terminology.cjs
  *
  * Automated Quality Gate & Linter for Key Stage Stage Detection, Disciplinary Terminology,
- * and Workbook Task Parity across the platform.
+ * and Workbook Task Parity across all canonical data/*.json units.
  *
  * Enforces:
- * 1. ZERO "GCSE" terminology leakage across Key Stage 2 (ks2_ww2) and all 11 Key Stage 3 units.
- * 2. 100% Task Parity: Every KS2 and KS3 lesson must have active, authentic workbook tasks in database.json.
+ * 1. ZERO "GCSE" terminology leakage across all Key Stage 2 and Key Stage 3 units.
+ * 2. 100% Task Parity: Every KS2 and KS3 lesson must have active, authentic workbook tasks in data/*.json.
  * 3. Task Disciplinary Integrity: Valid task types, prompt texts, and model answers.
  * 4. Zero Examiner-Grade Phrasing in KS2/KS3 (no "GCSE Analytical Masterclass", "GCSE Paragraph Builder", etc.).
- * 5. GCSE Preservation: Ensures GCSE units maintain appropriate specification branding.
+ * 5. GCSE & KS1 Preservation: Ensures GCSE and KS1 units exist and contain lessons.
  */
 
 const fs = require('fs');
 const path = require('path');
 
 const ROOT_DIR = path.join(__dirname, '..');
-const DB_PATH = path.join(ROOT_DIR, 'public', 'database.json');
+const DATA_DIR = path.join(ROOT_DIR, 'data');
 
-if (!fs.existsSync(DB_PATH)) {
-  console.error(
-    `❌ Error: database.json not found at ${DB_PATH}. Run 'node scripts/build_database.cjs' first.`,
+const SKIP_NON_UNIT_JSONS = new Set(['first_fleet.json', 'temp_water_backup.json']);
+
+function isSkippedNonUnitFile(fileName) {
+  return (
+    !fileName.endsWith('.json') ||
+    SKIP_NON_UNIT_JSONS.has(fileName) ||
+    fileName.endsWith('_spec.json') ||
+    fileName.includes('backup') ||
+    fileName.includes('manifest')
   );
-  process.exit(1);
 }
 
-const db = JSON.parse(fs.readFileSync(DB_PATH, 'utf8'));
+function classifyStage(id, u) {
+  const s = String(u.stage || u.key_stage || u.level || u.keyStage || '').toLowerCase();
+  if (id.startsWith('ks1_') || s === 'ks1') return 'ks1';
+  if (id.startsWith('ks2_') || s === 'ks2') return 'ks2';
+  if (s === 'gcse' || s === 'ks4' || /^(aqa_|ocr_|cie_|igcse_|gcse_)/.test(id)) return 'gcse';
+  if (s === 'ks3' || id.startsWith('ks3_')) return 'ks3';
+  return 'ks3';
+}
 
-// Canonical Taxonomies
-const KS2_UNITS = ['ks2_ww2'];
+const unitDataMap = new Map();
+const KS1_UNITS = [];
+const KS2_UNITS = [];
+const KS3_UNITS = [];
+const GCSE_UNITS = [];
 
-const KS3_UNITS = [
-  'medieval_england',
-  'monarchy_religion_power',
-  'first_british_empire',
-  'second_british_empire',
-  'industrialisation_and_empire',
-  'great_war',
-  'great_war_part2',
-  'australia',
-  'the_shoah',
-  'water_and_sanitation',
-  'post_war_britain',
-];
-
-const GCSE_UNITS = ['eee', 'weimar_nazi_germany', 'edexcel_medicine', 'cme_new', 'usa', 'cold_war'];
+for (const f of fs.readdirSync(DATA_DIR).sort()) {
+  if (isSkippedNonUnitFile(f)) continue;
+  try {
+    const raw = JSON.parse(fs.readFileSync(path.join(DATA_DIR, f), 'utf8'));
+    const u = raw && (raw.data || raw);
+    if (!u || !Array.isArray(u.lessons)) continue;
+    const id = f.replace(/\.json$/, '');
+    unitDataMap.set(id, u);
+    const stage = classifyStage(id, u);
+    if (stage === 'ks1') KS1_UNITS.push(id);
+    else if (stage === 'ks2') KS2_UNITS.push(id);
+    else if (stage === 'ks3') KS3_UNITS.push(id);
+    else GCSE_UNITS.push(id);
+  } catch (_) {}
+}
 
 const NON_GCSE_UNITS = [...KS2_UNITS, ...KS3_UNITS];
 
@@ -58,26 +73,33 @@ function recordFailure(gate, unitId, lessonId, details) {
 console.log('======================================================================');
 console.log('🛡️  PLATFORM DISCIPLINARY STAGE TERMINOLOGY & TASK PARITY LINTER');
 console.log('======================================================================\n');
+console.log(
+  `Auto-discovered ${unitDataMap.size} canonical units: KS1=${KS1_UNITS.length}, KS2=${KS2_UNITS.length}, KS3=${KS3_UNITS.length}, GCSE/iGCSE=${GCSE_UNITS.length}\n`,
+);
 
 // -----------------------------------------------------------------------------
 // GATE 1: Zero "GCSE" Terminology Leakage in KS2 & KS3
 // -----------------------------------------------------------------------------
-console.log('🔍 [GATE 1] Auditing for Zero "GCSE" terminology leakage in KS2 & KS3 units...');
+console.log(
+  `🔍 [GATE 1] Auditing for Zero "GCSE" terminology leakage in ${NON_GCSE_UNITS.length} KS2 & KS3 units...`,
+);
 const gcseRegex = /\bGCSE\b/i;
 
 NON_GCSE_UNITS.forEach((unitId) => {
-  const unitEntry = db[unitId];
-  if (!unitEntry || !unitEntry.data) {
-    recordFailure('GATE 1', unitId, 'N/A', `Unit missing from database.json`);
+  const unitData = unitDataMap.get(unitId);
+  if (!unitData) {
+    recordFailure('GATE 1', unitId, 'N/A', `Unit missing from data/`);
     return;
   }
-  const lessons = unitEntry.data.lessons || [];
+  const lessons = unitData.lessons || [];
 
   lessons.forEach((lesson, lIdx) => {
     const lId = lesson.id || `lesson_${lIdx + 1}`;
 
     function checkString(str, fieldPath) {
       if (typeof str !== 'string') return;
+      // Ignore asset file URLs/paths (e.g. /images/upgraded/gcse-p3/...) which are not visible learner prose
+      if (/^\/?(?:images|audio|pdfs|units|assets)\//i.test(str.trim()) && /\.(?:jpg|jpeg|png|webp|svg|gif|mp3|pdf|html)$/i.test(str.trim())) return;
       totalChecks++;
       if (gcseRegex.test(str)) {
         const snippet = str.length > 80 ? str.slice(0, 80) + '...' : str;
@@ -114,12 +136,14 @@ NON_GCSE_UNITS.forEach((unitId) => {
 // -----------------------------------------------------------------------------
 // GATE 2: 100% In-App Task Parity across KS2 & KS3
 // -----------------------------------------------------------------------------
-console.log('🔍 [GATE 2] Verifying 100% in-app task parity across all KS2 & KS3 lessons...');
+console.log(
+  `🔍 [GATE 2] Verifying 100% in-app task parity across all ${NON_GCSE_UNITS.length} KS2 & KS3 units...`,
+);
 
 NON_GCSE_UNITS.forEach((unitId) => {
-  const unitEntry = db[unitId];
-  if (!unitEntry || !unitEntry.data) return;
-  const lessons = unitEntry.data.lessons || [];
+  const unitData = unitDataMap.get(unitId);
+  if (!unitData) return;
+  const lessons = unitData.lessons || [];
 
   lessons.forEach((lesson, lIdx) => {
     const lId = lesson.id || `lesson_${lIdx + 1}`;
@@ -150,9 +174,9 @@ const VALID_TASK_TYPES = new Set([
 ]);
 
 NON_GCSE_UNITS.forEach((unitId) => {
-  const unitEntry = db[unitId];
-  if (!unitEntry || !unitEntry.data) return;
-  const lessons = unitEntry.data.lessons || [];
+  const unitData = unitDataMap.get(unitId);
+  if (!unitData) return;
+  const lessons = unitData.lessons || [];
 
   lessons.forEach((lesson, lIdx) => {
     const lId = lesson.id || `lesson_${lIdx + 1}`;
@@ -175,10 +199,10 @@ NON_GCSE_UNITS.forEach((unitId) => {
       // Check prompt
       const hasPrompt = Boolean(
         task.question ||
-        task.text ||
-        task.prompt ||
-        (task.feature_1 && task.feature_1.prompt) ||
-        (task.sub_question_b && task.sub_question_b.prompt),
+          task.text ||
+          task.prompt ||
+          (task.feature_1 && task.feature_1.prompt) ||
+          (task.sub_question_b && task.sub_question_b.prompt),
       );
       if (!hasPrompt) {
         recordFailure('GATE 3', unitId, lId, `Task '${tPath}' is missing question/prompt content`);
@@ -187,9 +211,9 @@ NON_GCSE_UNITS.forEach((unitId) => {
       // Check model answer
       const hasModel = Boolean(
         task.model_answer ||
-        task.model ||
-        (task.feature_1 && task.feature_1.model) ||
-        (task.sub_question_b && task.sub_question_b.model),
+          task.model ||
+          (task.feature_1 && task.feature_1.model) ||
+          (task.sub_question_b && task.sub_question_b.model),
       );
       if (!hasModel) {
         recordFailure('GATE 3', unitId, lId, `Task '${tPath}' is missing model answer`);
@@ -213,9 +237,9 @@ const PROHIBITED_PHRASES = [
 ];
 
 NON_GCSE_UNITS.forEach((unitId) => {
-  const unitEntry = db[unitId];
-  if (!unitEntry || !unitEntry.data) return;
-  const lessons = unitEntry.data.lessons || [];
+  const unitData = unitDataMap.get(unitId);
+  if (!unitData) return;
+  const lessons = unitData.lessons || [];
 
   lessons.forEach((lesson, lIdx) => {
     const lId = lesson.id || `lesson_${lIdx + 1}`;
@@ -232,20 +256,22 @@ NON_GCSE_UNITS.forEach((unitId) => {
 });
 
 // -----------------------------------------------------------------------------
-// GATE 5: GCSE Specification Integrity
+// GATE 5: GCSE & KS1 Specification Integrity
 // -----------------------------------------------------------------------------
-console.log('🔍 [GATE 5] Verifying GCSE specification and exam practice integrity...');
+console.log(
+  `🔍 [GATE 5] Verifying ${GCSE_UNITS.length} GCSE/iGCSE and ${KS1_UNITS.length} KS1 unit lesson integrity...`,
+);
 
-GCSE_UNITS.forEach((unitId) => {
-  const unitEntry = db[unitId];
-  if (!unitEntry || !unitEntry.data) {
-    recordFailure('GATE 5', unitId, 'N/A', `GCSE unit missing from database.json`);
+[...GCSE_UNITS, ...KS1_UNITS].forEach((unitId) => {
+  const unitData = unitDataMap.get(unitId);
+  if (!unitData) {
+    recordFailure('GATE 5', unitId, 'N/A', `Unit missing from data/`);
     return;
   }
-  const lessons = unitEntry.data.lessons || [];
+  const lessons = unitData.lessons || [];
   totalChecks++;
   if (lessons.length === 0) {
-    recordFailure('GATE 5', unitId, 'N/A', `GCSE unit has 0 lessons in database.json`);
+    recordFailure('GATE 5', unitId, 'N/A', `Unit has 0 lessons in data/${unitId}.json`);
   }
 });
 
@@ -256,9 +282,11 @@ console.log('\n=================================================================
 console.log('📊 AUDIT SUMMARY REPORT');
 console.log('======================================================================');
 console.log(`Total Quality Checks Performed: ${totalChecks}`);
-console.log(`Key Stage 2 Units Audited:      ${KS2_UNITS.length} (ks2_ww2)`);
-console.log(`Key Stage 3 Units Audited:      ${KS3_UNITS.length} (${KS3_UNITS.join(', ')})`);
-console.log(`GCSE Units Verified:            ${GCSE_UNITS.length} (${GCSE_UNITS.join(', ')})`);
+console.log(`Key Stage 1 Units Verified:     ${KS1_UNITS.length}`);
+console.log(`Key Stage 2 Units Audited:      ${KS2_UNITS.length}`);
+console.log(`Key Stage 3 Units Audited:      ${KS3_UNITS.length}`);
+console.log(`GCSE/iGCSE Units Verified:      ${GCSE_UNITS.length}`);
+console.log(`Total Canonical Units:          ${unitDataMap.size}`);
 console.log(`Total Violations / Failures:    ${failures.length}`);
 
 if (failures.length > 0) {

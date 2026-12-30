@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" width="560" height="420" role="img" aria-label="Blank monochrome outline map of Britain and Ireland for pupils to plot industrial protest sites">
+  <style>svg g { opacity: 1 !important; }</style>
   <defs>
     <clipPath id="map-clip">
       <rect x="0" y="0" width="560" height="420" />

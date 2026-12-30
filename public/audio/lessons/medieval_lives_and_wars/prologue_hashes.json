@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "clips": {
+    "l1_parish_faith_calendars_prologue": {
+      "hash": "168f2fa13f3524d9",
+      "bytes": 72525,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-30T11:53:12.349Z"
+    },
+    "l2_medieval_women_agency_prologue": {
+      "hash": "17bcfa5f7c90c11e",
+      "bytes": 62829,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-30T11:53:13.237Z"
+    },
+    "l3_four_nations_wales_scotland_prologue": {
+      "hash": "93c3ec815a4a9cb3",
+      "bytes": 75597,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-30T11:53:13.459Z"
+    },
+    "l4_hundred_years_war_joan_prologue": {
+      "hash": "824af47d5da10413",
+      "bytes": 73677,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-30T11:53:17.311Z"
+    },
+    "l5_wars_of_roses_bosworth_prologue": {
+      "hash": "7511dfc3ebe999f4",
+      "bytes": 82125,
+      "voiceKey": "male_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-30T11:53:18.245Z"
+    }
+  }
+}

@@ -4631,7 +4631,18 @@
               "target_stage": 2,
               "evidential_move": "Complicates Crusade Stereotypes With Friendly Border Ties",
               "story_bridge": "Matching Stage 2’s borderland friendships, Syrian noble Usama ibn Munqidh praises settled Frankish neighbours and describes a Frankish doctor cleaning wounds with strong vinegar."
-            },
+            }
+          ],
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Border raids never stopped neighbours from hunting, trading, or sharing cures. Syrian noble <strong>Usama ibn Munqidh</strong> battled Frankish knights for years. Still, he hunted beside Christian friends and praised a Frankish doctor who cleaned cuts with strong vinegar.</p><p class=\"prose-p\">In <strong>1184</strong>, Muslim traveller <strong>Ibn Jubayr</strong> passed through Crusader Acre and Tyre. Though hating Frankish rule, he saw Muslim caravans cross roads safely. Christian clerks kept port accounts in <strong>Arabic</strong>, and villagers praised fair Frankish rents.</p>",
+          "pair_bridge": "Syrian nobleman’s memoirs vs reluctant Granada traveller"
+        },
+        {
+          "act": 3,
+          "title": "Saladin’s Rise, Hattin & Jerusalem (1169–1187)",
+          "theme_heading": "Saladin’s Rise, Hattin & Jerusalem (1169–1187)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Fine speeches alone could not break the Crusader States. Kurdish general <strong>Saladin</strong> took power in Egypt in 1169. He spent fifteen long years fighting rival Muslim governors in Syria and Iraq before marching against Frankish armies.</p><p class=\"prose-p\">On <strong>4 July 1187</strong>, Saladin cut knights off from water and crushed them at <strong>Hattin</strong>. <strong>Jerusalem</strong> surrendered on <strong>2 October 1187</strong>. Saladin set fixed ransoms without a massacre, though unpaid poor citizens were enslaved.</p>",
+          "isReversed": false,
+          "sources": [
             {
               "id": "l4_crusader_states_coexistence_src_b",
               "letter": "B",
@@ -4652,21 +4663,11 @@
                 "discussion_question": "Why did Frankish ports keep their tax accounts in Arabic rather than Latin?"
               },
               "studio_voice_label": "Ibn Jubayr’s Travelogue in Crusa…",
-              "target_stage": 2,
+              "target_stage": 3,
               "evidential_move": "Verifies Peaceful Outremer Trade Through Hostile Eyes",
               "story_bridge": "Confirming Stage 2’s 1184 journey through Acre and Tyre, reluctant witness Ibn Jubayr admits Muslim caravans passed safely and Christian clerks kept Arabic accounts."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Border raids never stopped neighbours from hunting, trading, or sharing cures. Syrian noble <strong>Usama ibn Munqidh</strong> battled Frankish knights for years. Still, he hunted beside Christian friends and praised a Frankish doctor who cleaned cuts with strong vinegar.</p><p class=\"prose-p\">In <strong>1184</strong>, Muslim traveller <strong>Ibn Jubayr</strong> passed through Crusader Acre and Tyre. Though hating Frankish rule, he saw Muslim caravans cross roads safely. Christian clerks kept port accounts in <strong>Arabic</strong>, and villagers praised fair Frankish rents.</p>",
-          "pair_bridge": "Syrian nobleman’s memoirs vs reluctant Granada traveller"
-        },
-        {
-          "act": 3,
-          "title": "Saladin’s Rise, Hattin & Jerusalem (1169–1187)",
-          "theme_heading": "Saladin’s Rise, Hattin & Jerusalem (1169–1187)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Fine speeches alone could not break the Crusader States. Kurdish general <strong>Saladin</strong> took power in Egypt in 1169. He spent fifteen long years fighting rival Muslim governors in Syria and Iraq before marching against Frankish armies.</p><p class=\"prose-p\">On <strong>4 July 1187</strong>, Saladin cut knights off from water and crushed them at <strong>Hattin</strong>. <strong>Jerusalem</strong> surrendered on <strong>2 October 1187</strong>. Saladin set fixed ransoms without a massacre, though unpaid poor citizens were enslaved.</p>",
-          "isReversed": false,
-          "sources": [],
           "image": "/images/medieval_world_connected/l04_b3_saladin_hattin.jpg",
           "image_alt": "Medieval chronicle painting by Matthew Paris showing Saladin seizing the True Cross from King Guy at Hattin in 1187",
           "caption": "Matthew Paris’s thirteenth-century English manuscript depicts Saladin capturing the True Cross at Hattin on 4 July 1187 (Public Domain).",
@@ -4878,7 +4879,7 @@
             "discussion_question": "Why did Frankish ports keep their tax accounts in Arabic rather than Latin?"
           },
           "studio_voice_label": "Ibn Jubayr’s Travelogue in Crusa…",
-          "target_stage": 2,
+          "target_stage": 3,
           "evidential_move": "Verifies Peaceful Outremer Trade Through Hostile Eyes",
           "story_bridge": "Confirming Stage 2’s 1184 journey through Acre and Tyre, reluctant witness Ibn Jubayr admits Muslim caravans passed safely and Christian clerks kept Arabic accounts."
         },

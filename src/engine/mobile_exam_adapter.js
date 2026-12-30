@@ -2490,6 +2490,316 @@ export function buildTryItConfig(qInfo, lesson) {
   };
 }
 
+function buildIgcseExaminerDrillOverride(qInfo, rawQObj) {
+  const uid = String(qInfo.unitId || '');
+  const isCie = uid.startsWith('cie_');
+  const isIgcseEdexcel = uid.startsWith('igcse_edexcel_');
+  if (!isCie && !isIgcseEdexcel) return null;
+
+  const qType = String(rawQObj?.type || '').toLowerCase();
+  const marks = Number(qInfo.marks || 0);
+
+  if (isCie) {
+    if (qType.includes('describe_4') || (marks === 4 && !qType.includes('p2'))) {
+      return {
+        options: [
+          {
+            id: 'cap_cie_4m_detail',
+            label: 'Gave general statements without four distinct, accurate historical details (caps at 2/4)',
+            isCorrect: true,
+          },
+          {
+            id: 'trap_cie_4m_eval',
+            label: 'Forgot to write a balanced conclusion weighing two competing arguments',
+            isCorrect: false,
+          },
+          {
+            id: 'trap_cie_4m_prov',
+            label: 'Missed an evaluation of source origin and purpose',
+            isCorrect: false,
+          },
+        ],
+        examinerVerdict:
+          'Cambridge IGCSE 4-mark Describe questions are point-marked (1 mark per relevant point, up to 4). Add precise dates, terms, or named details for every point.',
+      };
+    }
+    if (qType.includes('explain_6') || (marks === 6 && !qType.includes('p2'))) {
+      return {
+        options: [
+          {
+            id: 'cap_cie_6m_desc',
+            label: 'Described what happened instead of developing two distinct causal explanations (caps at 3/6)',
+            isCorrect: true,
+          },
+          {
+            id: 'trap_cie_6m_quote',
+            label: 'Forgot to quote a primary source extract in both paragraphs',
+            isCorrect: false,
+          },
+          {
+            id: 'trap_cie_6m_verdict',
+            label: 'Omitted an overall comparative verdict deciding the most important factor',
+            isCorrect: false,
+          },
+        ],
+        examinerVerdict:
+          'Cambridge IGCSE 6-mark Explain questions cap narrative description at Level 2 (2–3/6). Write two separate, developed reasons linking precise evidence directly to the question.',
+      };
+    }
+    if (qType.includes('agree_10') || marks === 10) {
+      return {
+        options: [
+          {
+            id: 'cap_cie_10m_balance',
+            label: 'Remained one-sided or listed factors without a supported, comparative judgement (caps at 6/10)',
+            isCorrect: true,
+          },
+          {
+            id: 'trap_cie_10m_features',
+            label: 'Only named two features instead of four short factual points',
+            isCorrect: false,
+          },
+          {
+            id: 'trap_cie_10m_archive',
+            label: 'Forgot to propose an archival follow-up record for an enquiry',
+            isCorrect: false,
+          },
+        ],
+        examinerVerdict:
+          'Cambridge IGCSE 10-mark evaluation questions require explained arguments on both sides (Level 3, 7–9/10) plus a clear, evidence-backed overall judgement for 10/10.',
+      };
+    }
+    if (qType.includes('account_15') || marks === 15) {
+      return {
+        options: [
+          {
+            id: 'cap_cie_15m_narr',
+            label: 'Narrated events chronologically without analysing why key aspects mattered (caps at Level 2)',
+            isCorrect: true,
+          },
+          {
+            id: 'trap_cie_15m_sources',
+            label: 'Failed to cross-reference two opposing primary sources from Paper 2',
+            isCorrect: false,
+          },
+          {
+            id: 'trap_cie_15m_fourpts',
+            label: 'Did not stick to a single 4-sentence point-marked paragraph',
+            isCorrect: false,
+          },
+        ],
+        examinerVerdict:
+          'Cambridge IGCSE Paper 4 15-mark structured accounts reward multi-faceted, well-supported narrative that explicitly links events to their wider historical impact.',
+      };
+    }
+    if (qType.includes('discuss_25') || marks === 25) {
+      return {
+        options: [
+          {
+            id: 'cap_cie_25m_weigh',
+            label: 'Stated both sides without weighing relative importance or sustaining a criteria-led verdict',
+            isCorrect: true,
+          },
+          {
+            id: 'trap_cie_25m_short',
+            label: 'Missed short point-marked definitions of four isolated facts',
+            isCorrect: false,
+          },
+          {
+            id: 'trap_cie_25m_prov',
+            label: 'Forgot to interrogate the cartoonist’s motive in a Paper 2 source extract',
+            isCorrect: false,
+          },
+        ],
+        examinerVerdict:
+          'Cambridge IGCSE Paper 4 25-mark Discuss essays require sustained depth, balanced analysis of competing factors, and an argued overall judgement across the whole period.',
+      };
+    }
+    if (qType.includes('hypothesis_9') || marks === 9) {
+      return {
+        options: [
+          {
+            id: 'cap_cie_9m_eval',
+            label: 'Grouped sources by claim without evaluating provenance and reliability against the hypothesis',
+            isCorrect: true,
+          },
+          {
+            id: 'trap_cie_9m_no_context',
+            label: 'Relied solely on memory without citing any source letters',
+            isCorrect: false,
+          },
+          {
+            id: 'trap_cie_9m_desc',
+            label: 'Used too many short quotations instead of writing a 15-mark chronological account',
+            isCorrect: false,
+          },
+        ],
+        examinerVerdict:
+          'Cambridge IGCSE Paper 2 hypothesis questions require grouping sources on both sides AND testing source provenance/purpose in context to unlock top-band evaluation marks.',
+      };
+    }
+    return {
+      options: [
+        {
+          id: 'cap_cie_p2_prov',
+          label: 'Paraphrased surface source content without analysing purpose, context, or message (caps at mid-level)',
+          isCorrect: true,
+        },
+        {
+          id: 'trap_cie_p2_essay',
+          label: 'Forgot to cover three thematic centuries in a balanced essay',
+          isCorrect: false,
+        },
+        {
+          id: 'trap_cie_p2_list',
+          label: 'Did not list four standalone bullet points without explanation',
+          isCorrect: false,
+        },
+      ],
+      examinerVerdict:
+        'Cambridge IGCSE Paper 2 source questions reward inference supported by specific source detail, contextual knowledge, and an evaluation of why the source was produced.',
+    };
+  }
+
+  // Edexcel International GCSE (4HI1)
+  if (qType.includes('impression_6')) {
+    return {
+      options: [
+        {
+          id: 'cap_4hi1_imp_6',
+          label: 'Copied or summarised extract content without analysing tone, language choice, and overall impression',
+          isCorrect: true,
+        },
+        {
+          id: 'trap_4hi1_imp_own',
+          label: 'Left out a long balanced essay weighing three competing interpretations',
+          isCorrect: false,
+        },
+        {
+          id: 'trap_4hi1_imp_two',
+          label: 'Forgot to compare two separate unseen extracts side-by-side',
+          isCorrect: false,
+        },
+      ],
+      examinerVerdict:
+        'Edexcel 4HI1 6-mark Impression questions reward identifying the author’s clear overall impression and analysing how specific language choices and tone convey it.',
+    };
+  }
+  if (qType.includes('compare_6')) {
+    return {
+      options: [
+        {
+          id: 'cap_4hi1_cmp_6',
+          label: 'Summarised the extracts separately without directly comparing how far they support each other',
+          isCorrect: true,
+        },
+        {
+          id: 'trap_4hi1_cmp_essay',
+          label: 'Omitted a sustained criteria-led essay conclusion across multiple decades',
+          isCorrect: false,
+        },
+        {
+          id: 'trap_4hi1_cmp_eff',
+          label: 'Did not explain two knock-on effects on later events',
+          isCorrect: false,
+        },
+      ],
+      examinerVerdict:
+        'Edexcel 4HI1 6-mark Extract Comparison questions require direct matching of agreements and differences on specific points, backed by short quotes from both extracts.',
+    };
+  }
+  if (qType.includes('features_6')) {
+    return {
+      options: [
+        {
+          id: 'cap_4hi1_feat_6',
+          label: 'Identified features briefly without developing precise supporting historical detail for both',
+          isCorrect: true,
+        },
+        {
+          id: 'trap_4hi1_feat_prov',
+          label: 'Forgot to evaluate the reliability of a wartime propaganda cartoon',
+          isCorrect: false,
+        },
+        {
+          id: 'trap_4hi1_feat_judge',
+          label: 'Lacked an overall comparative judgement across two rival historians',
+          isCorrect: false,
+        },
+      ],
+      examinerVerdict:
+        'Edexcel 4HI1 6-mark Two Features questions award full marks only when two distinct features are clearly identified and backed by developed, accurate knowledge.',
+    };
+  }
+  if (qType.includes('effects_8') || qType.includes('causes_8')) {
+    return {
+      options: [
+        {
+          id: 'cap_4hi1_eff_8',
+          label: 'Narrated events instead of developing two distinct causal explanations with precise evidence (caps at 4/8)',
+          isCorrect: true,
+        },
+        {
+          id: 'trap_4hi1_eff_quote',
+          label: 'Forgot to evaluate the tone and language of an unseen extract',
+          isCorrect: false,
+        },
+        {
+          id: 'trap_4hi1_eff_judge',
+          label: 'Missed a long overall judgement paragraph comparing opposite viewpoints',
+          isCorrect: false,
+        },
+      ],
+      examinerVerdict:
+        'Edexcel 4HI1 8-mark Explanation questions cap simple description at Level 2 (3–5/8). Develop two distinct, analytically linked points supported by exact dates and facts.',
+    };
+  }
+  if (qType.includes('crossref_8')) {
+    return {
+      options: [
+        {
+          id: 'cap_4hi1_xref_8',
+          label: 'Described the sources separately without cross-referencing support/challenge and provenance',
+          isCorrect: true,
+        },
+        {
+          id: 'trap_4hi1_xref_feat',
+          label: 'Forgot to write two standalone factual feature paragraphs',
+          isCorrect: false,
+        },
+        {
+          id: 'trap_4hi1_xref_verdict',
+          label: 'Omitted a multi-decade essay evaluating three thematic factors',
+          isCorrect: false,
+        },
+      ],
+      examinerVerdict:
+        'Edexcel 4HI1 8-mark Cross-referencing questions reward direct comparison across sources supported by brief quotes and evaluation of source origin and purpose.',
+    };
+  }
+  return {
+    options: [
+      {
+        id: 'cap_4hi1_essay_16',
+        label: 'Argued one side heavily or lacked explicit judgement criteria weighing competing factors (caps at Level 3)',
+        isCorrect: true,
+      },
+      {
+        id: 'trap_4hi1_essay_quote',
+        label: 'Failed to copy full sentences from the source extract into every paragraph',
+        isCorrect: false,
+      },
+      {
+        id: 'trap_4hi1_essay_list',
+        label: 'Only wrote short bullet points instead of two separate 4-mark consequence paragraphs',
+        isCorrect: false,
+      },
+    ],
+    examinerVerdict:
+      'Edexcel 4HI1 16-mark Essays require balanced analysis across both sides with precise supporting evidence and a sustained, criteria-led overall verdict.',
+  };
+}
+
 /**
  * Builds "Spot the Cap" ONLY when a genuine lower-band `model_tiers` script exists.
  * Never fabricates or pads a student script.
@@ -2499,11 +2809,15 @@ function buildExaminerDrill(rawQObj, qInfo) {
   let pickedTier = null;
   let pickedTierKey = '';
 
+  const uid = String(qInfo.unitId || '');
+  const isAqa = uid.startsWith('aqa_');
+  const isOcr = uid.startsWith('ocr_');
+  const isCie = uid.startsWith('cie_');
+  const isIgcseEdexcel = uid.startsWith('igcse_edexcel_');
+
   if (tiers && typeof tiers === 'object') {
     const tierKeys = Object.keys(tiers);
     const lastKey = tierKeys.length >= 2 ? tierKeys[tierKeys.length - 1] : '';
-    const isAqa = String(qInfo.unitId || '').startsWith('aqa_');
-    const isOcr = String(qInfo.unitId || '').startsWith('ocr_');
 
     const preferredOrder = isAqa
       ? [
@@ -2523,20 +2837,24 @@ function buildExaminerDrill(rawQObj, qInfo) {
         ? qInfo.marks >= 20
           ? ['tier_low', 'tier_mid', 'tier_l2', 'tier_10m', 'tier_8m', 'tier_6m', 'tier_5m', 'tier_4m', 'tier_3m', 'tier_2m', 'tier_1m']
           : ['tier_mid', 'tier_low', 'tier_l2', 'tier_10m', 'tier_8m', 'tier_6m', 'tier_5m', 'tier_4m', 'tier_3m', 'tier_2m', 'tier_1m']
-        : [
-            'tier_l2',
-            'tier_11m',
-            'tier_10m',
-            'tier_8m',
-            'tier_6m',
-            'tier_5m',
-            'tier_4m',
-            'tier_3m',
-            'tier_2m',
-            'tier_1m',
-            'tier_mid',
-            'tier_low',
-          ];
+        : isCie || isIgcseEdexcel
+          ? ['tier_2', 'tier_1', 'tier_l2', 'tier_mid', 'tier_low']
+          : [
+              'tier_l2',
+              'tier_11m',
+              'tier_10m',
+              'tier_8m',
+              'tier_6m',
+              'tier_5m',
+              'tier_4m',
+              'tier_3m',
+              'tier_2m',
+              'tier_1m',
+              'tier_2',
+              'tier_1',
+              'tier_mid',
+              'tier_low',
+            ];
 
     for (const key of preferredOrder) {
       if (!tiers[key] || key === 'tier_top' || key === lastKey) continue;
@@ -2565,16 +2883,17 @@ function buildExaminerDrill(rawQObj, qInfo) {
   const attemptBadge = `${pickedTier.title || 'Mid-Level Attempt'} · ${pickedTier.score || `${Math.max(1, Math.floor(qInfo.marks / 2))} / ${qInfo.marks} Marks`}`;
   let examinerVerdict = stripHtml(pickedTier.verdict || pickedTier.critique || '');
 
-  const boardOverride = buildBoardExaminerDrillOverride({
-    unitId: qInfo.unitId,
-    family: qInfo.family,
-    qType: rawQObj?.type || '',
-    questionText: qInfo.question,
-    marks: qInfo.marks,
-    qCode: rawQObj?.qCode || rawQObj?.q_number || '',
-    pickedTier,
-    pickedTierKey,
-  });
+  const boardOverride =
+    buildBoardExaminerDrillOverride({
+      unitId: qInfo.unitId,
+      family: qInfo.family,
+      qType: rawQObj?.type || '',
+      questionText: qInfo.question,
+      marks: qInfo.marks,
+      qCode: rawQObj?.qCode || rawQObj?.q_number || '',
+      pickedTier,
+      pickedTierKey,
+    }) || buildIgcseExaminerDrillOverride(qInfo, rawQObj);
 
   let options;
   if (boardOverride && Array.isArray(boardOverride.options) && boardOverride.options.length === 3) {

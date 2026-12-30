@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "clips": {
+    "l1_parish_faith_calendars_sA": {
+      "hash": "91b6ddd204f6f6c0",
+      "bytes": 92877,
+      "voiceKey": "male_historian",
+      "badge": "Doom Painting",
+      "updatedAt": "2026-12-30T11:53:12.598Z"
+    },
+    "l1_parish_faith_calendars_sC": {
+      "hash": "7f748e1f78ad43b8",
+      "bytes": 69165,
+      "voiceKey": "male_historian",
+      "badge": "Model Summary of English Churchw…",
+      "updatedAt": "2026-12-30T11:53:12.814Z"
+    },
+    "l1_parish_faith_calendars_sE": {
+      "hash": "b934e849f1d82412",
+      "bytes": 79533,
+      "voiceKey": "male_historian",
+      "badge": "Carved Oak Swan Misericord",
+      "updatedAt": "2026-12-30T11:53:13.046Z"
+    },
+    "l3_four_nations_wales_scotland_sA": {
+      "hash": "5c9f58312d753f74",
+      "bytes": 83469,
+      "voiceKey": "male_historian",
+      "badge": "Cyfraith Hywel (c. 1250)",
+      "updatedAt": "2026-12-30T11:53:13.685Z"
+    },
+    "l3_four_nations_wales_scotland_sB": {
+      "hash": "b1ba9f2c8e2c0a59",
+      "bytes": 72813,
+      "voiceKey": "male_historian",
+      "badge": "The Statute of Rhuddlan",
+      "updatedAt": "2026-12-30T11:53:13.906Z"
+    },
+    "l5_wars_of_roses_bosworth_sB": {
+      "hash": "38d9aec255208c78",
+      "bytes": 95853,
+      "voiceKey": "male_historian",
+      "badge": "Richard III Panel (Early 16th C.…",
+      "updatedAt": "2026-12-30T11:53:16.140Z"
+    },
+    "l5_wars_of_roses_bosworth_sC": {
+      "hash": "5051253dfcedcffa",
+      "bytes": 78861,
+      "voiceKey": "male_historian",
+      "badge": "Bosworth Survey Findings",
+      "updatedAt": "2026-12-30T11:53:16.350Z"
+    },
+    "l5_wars_of_roses_bosworth_sE": {
+      "hash": "26b541624d0bec08",
+      "bytes": 96237,
+      "voiceKey": "male_historian",
+      "badge": "Portrait of King Henry VII",
+      "updatedAt": "2026-12-30T11:53:16.589Z"
+    },
+    "l3_four_nations_wales_scotland_sC": {
+      "hash": "621413d7caf1999c",
+      "bytes": 73197,
+      "voiceKey": "male_historian",
+      "badge": "Rhuddlan Castle Ruins",
+      "updatedAt": "2026-12-30T11:53:16.887Z"
+    },
+    "l3_four_nations_wales_scotland_sE": {
+      "hash": "f5cc6f638a2592d2",
+      "bytes": 74349,
+      "voiceKey": "male_historian",
+      "badge": "Owain Glyndŵr’s Pennal Letter (3…",
+      "updatedAt": "2026-12-30T11:53:17.099Z"
+    },
+    "l4_hundred_years_war_joan_sA": {
+      "hash": "e11a257895a16120",
+      "bytes": 91053,
+      "voiceKey": "male_historian",
+      "badge": "1415 Agincourt Indenture Summary…",
+      "updatedAt": "2026-12-30T11:53:17.549Z"
+    },
+    "l4_hundred_years_war_joan_sC": {
+      "hash": "515d64eb87650667",
+      "bytes": 68301,
+      "voiceKey": "male_historian",
+      "badge": "Journal of a Bourgeois of Paris…",
+      "updatedAt": "2026-12-30T11:53:17.768Z"
+    },
+    "l4_hundred_years_war_joan_sE": {
+      "hash": "0549cc10303d0fd0",
+      "bytes": 90861,
+      "voiceKey": "male_historian",
+      "badge": "Joan of Arc in Armour",
+      "updatedAt": "2026-12-30T11:53:18.011Z"
+    },
+    "l5_wars_of_roses_bosworth_sA": {
+      "hash": "fa2873afc7edf2f8",
+      "bytes": 106221,
+      "voiceKey": "male_historian",
+      "badge": "Battle of Barnet Miniature (c. 1…",
+      "updatedAt": "2026-12-30T11:53:18.508Z"
+    },
+    "l4_hundred_years_war_joan_sB": {
+      "hash": "1dcbdab2462117eb",
+      "bytes": 91341,
+      "voiceKey": "female_historian",
+      "badge": "The Agincourt Carol Manuscript (…",
+      "updatedAt": "2026-12-30T11:53:19.060Z"
+    },
+    "l4_hundred_years_war_joan_sD": {
+      "hash": "1869ed388802a3be",
+      "bytes": 99789,
+      "voiceKey": "female_historian",
+      "badge": "Joan of Arc",
+      "updatedAt": "2026-12-30T11:53:19.341Z"
+    },
+    "l5_wars_of_roses_bosworth_sD": {
+      "hash": "e43d107bf9856d98",
+      "bytes": 114381,
+      "voiceKey": "female_historian",
+      "badge": "Richard III’s Tomb",
+      "updatedAt": "2026-12-30T11:53:19.619Z"
+    },
+    "l1_parish_faith_calendars_sB": {
+      "hash": "64e2cde2c095f095",
+      "bytes": 82989,
+      "voiceKey": "female_historian",
+      "badge": "Très Riches Heures",
+      "updatedAt": "2026-12-30T11:53:21.182Z"
+    },
+    "l1_parish_faith_calendars_sD": {
+      "hash": "8577f9fd268b2373",
+      "bytes": 82989,
+      "voiceKey": "female_historian",
+      "badge": "Ordinary Bequest to a Village Li…",
+      "updatedAt": "2026-12-30T11:53:21.468Z"
+    },
+    "l2_medieval_women_agency_sA": {
+      "hash": "0024de1e39f4f278",
+      "bytes": 84237,
+      "voiceKey": "female_historian",
+      "badge": "Donor Portrait (c. 1185)",
+      "updatedAt": "2026-12-30T11:53:21.710Z"
+    },
+    "l2_medieval_women_agency_sB": {
+      "hash": "f3a96962d7279775",
+      "bytes": 78477,
+      "voiceKey": "female_historian",
+      "badge": "The Book of Margery Kempe Before…",
+      "updatedAt": "2026-12-30T11:53:21.940Z"
+    },
+    "l2_medieval_women_agency_sC": {
+      "hash": "652db748518ffca3",
+      "bytes": 95181,
+      "voiceKey": "female_historian",
+      "badge": "Margaret Paston to John Paston I…",
+      "updatedAt": "2026-12-30T11:53:22.175Z"
+    },
+    "l2_medieval_women_agency_sD": {
+      "hash": "5bc0bdf08bc016df",
+      "bytes": 82029,
+      "voiceKey": "female_historian",
+      "badge": "Royal Feast & Musicians",
+      "updatedAt": "2026-12-30T11:53:22.394Z"
+    },
+    "l2_medieval_women_agency_sE": {
+      "hash": "e22943196a35be0e",
+      "bytes": 91821,
+      "voiceKey": "female_historian",
+      "badge": "Folio from The Book of Margery K…",
+      "updatedAt": "2026-12-30T11:53:22.625Z"
+    },
+    "l3_four_nations_wales_scotland_sD": {
+      "hash": "32806fbac28bd532",
+      "bytes": 120621,
+      "voiceKey": "female_historian",
+      "badge": "The Declaration of Arbroath",
+      "updatedAt": "2026-12-30T11:53:22.921Z"
+    }
+  }
+}

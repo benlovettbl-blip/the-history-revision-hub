@@ -727,5 +727,70 @@
         47.3
       ]
     ]
+  },
+  "l1_parish_faith_calendars_prologue": {
+    "dur": 18.04,
+    "sentences": [
+      [
+        0.3,
+        12.94
+      ],
+      [
+        13.7,
+        17.64
+      ]
+    ]
+  },
+  "l2_medieval_women_agency_prologue": {
+    "dur": 15.62,
+    "sentences": [
+      [
+        0.08,
+        12.67
+      ],
+      [
+        13.33,
+        15.32
+      ]
+    ]
+  },
+  "l3_four_nations_wales_scotland_prologue": {
+    "dur": 18.79,
+    "sentences": [
+      [
+        0.08,
+        9.56
+      ],
+      [
+        10.3,
+        18.48
+      ]
+    ]
+  },
+  "l4_hundred_years_war_joan_prologue": {
+    "dur": 18.31,
+    "sentences": [
+      [
+        0.08,
+        6.29
+      ],
+      [
+        7.36,
+        17.97
+      ]
+    ]
+  },
+  "l5_wars_of_roses_bosworth_prologue": {
+    "dur": 20.43,
+    "sentences": [
+      [
+        0.08,
+        15.85
+      ],
+      [
+        16.71,
+        20.05
+      ]
+    ]
   }
 }

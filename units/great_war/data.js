@@ -1758,7 +1758,7 @@ export default {
           "teacher_guidance": "Focused breakdown of Kaiser Wilhelm II's 1905 Tangier speech, the Algeciras Conference, and the 1911 Agadir gunboat crisis (SMS Panther), demonstrating how German Weltpolitik backfired by driving Britain and France closer together. Recommended Watch Window: 00:00–05:02 • Lesson Phase: Core Case Study.",
           "viewing_task": "<ol><li><strong>[00:50] Recall:</strong> Why did Kaiser Wilhelm II visit Tangier in 1905 and send the gunboat SMS Panther to Agadir in 1911?</li><li><strong>[02:30] Explain:</strong> Explain how Germany's attempt to split the 1904 Entente Cordiale between Britain and France completely backfired.</li><li><strong>[04:10] Challenge:</strong> Why did colonial clashes in North Africa make a European war more likely by 1914 even though neither Moroccan Crisis caused immediate war?</li></ol>",
           "model_answer": "<ol><li><strong>Recall:</strong> To challenge French expansion in Morocco, demand 'a place in the sun' for German Weltpolitik, and test whether Britain would stand by France.</li><li><strong>Explain:</strong> Instead of breaking the Entente Cordiale, German bullying alarmed London (especially Lloyd George's Mansion House speech in 1911) and led Britain and France into secret joint naval and military staff talks.</li><li><strong>Challenge:</strong> Each humiliation left Berlin feeling encircled and determined not to back down in the next diplomatic crisis, turning rival alliances into hair-trigger military blocs before July 1914.</li></ol>",
-          "channel": "I'm Stuck - GCSE and A-Level Revision",
+          "channel": "I'm Stuck - History Revision",
           "block_index": 3,
           "moment": "After Block 3"
         },
@@ -5504,7 +5504,32 @@ export default {
           "act": 3,
           "title": "The \"Balkan Powder Keg\", Ottoman Decline & Pan-Slavism (1900–1908)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Mountainous south-east Europe grew so tense before 1914 that envoys called the Balkans the <strong>\"powder keg of Europe\"</strong>. For centuries, Turkish Ottoman sultans had ruled those valleys, yet Ottoman grip was rotting fast. Rising Balkan states scrambled fiercely to seize newly freed territory.</p><p class=\"prose-p\">Millions of Slavic peoples backed <strong>Pan-Slavism</strong>, the shared belief that all Slavs formed one nation. Tiny Serbia aimed to unite nearby Slavs with help from Slavic Russia. Because Slav pride threatened to crack Austria-Hungary’s mixed empire apart, Vienna and Moscow locked horns over Balkan control.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "letter": "E",
+              "type": "visual",
+              "title": "Source E (Political Cartoon): \"The Boiling Point\" (Punch, October 1912)",
+              "image": "/images/great_war/gw1_l4_s3_punch_boiling_point_1912.jpg",
+              "src": "/images/great_war/gw1_l4_s3_punch_boiling_point_1912.jpg",
+              "is_artwork": true,
+              "caption": "Leonard Raven-Hill’s cartoon \"The Boiling Point\" (Punch, 2 October 1912, p. 275), depicting the five European Great Powers desperately trying to keep the lid on the seething cauldron of \"Balkan Troubles\" on the eve of the First Balkan War.",
+              "citation": "Punch, or the London Charivari, London (Vol. 143, 2 October 1912, p. 283).",
+              "context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Raven-Hill’s cartoon shows the five Great Power leaders pressing down together on the lid of a blazing cauldron labelled 'BALKAN TROUBLES' while steam escapes beneath them; what does this London Punch caricature reliably capture about European fears in October 1912, and what crucial rivalry among those powers does it leave out?",
+              "model_answer": "The cartoon reliably reflects British alarm in October 1912 that nationalist conflicts in the Balkans were boiling out of control and could engulf all five Great Powers. However, by depicting the five rulers working together to hold the lid down, it oversimplifies the crisis and hides the fact that rivals such as Austria-Hungary and Russia were actively competing for influence in the region.",
+              "source_context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
+              "teacher_notes": {
+                "source_context": "The First Balkan War (1912) broke out when the Balkan League attacked the decaying Ottoman Empire. The cartoon illustrates how the violent nationalist passions of the Balkans threatened to boil over and engulf the Great Powers, who desperately tried to contain the flames while pursuing conflicting regional ambitions. **Class Discussion:** Why was the metaphor of a 'boiling pot' an accurate description of how Balkan regional conflicts dragged the Great Powers into disaster?",
+                "hinge_question": "Why was the metaphor of a 'boiling pot' an accurate description of how Balkan regional conflicts dragged the Great Powers into disaster?"
+              },
+              "id": "gw_l4_src_e",
+              "image_alt": "Full-page political cartoon THE BOILING POINT by Leonard Raven-Hill in Punch, or the London Charivari (2 October 1912, p. 275) showing the leaders of Russia, Britain, Germany, Austria-Hungary, and France struggling to sit on the lid of a steaming cauldron labelled BALKAN TROUBLES",
+              "target_stage": 3,
+              "evidential_move": "Captures Great-Power Alarm Over Balkan Boil-Over",
+              "story_bridge": "Published on the eve of the First Balkan War in Stage 5, Leonard Raven-Hill’s Punch cartoon shows five uneasy Great Powers straining to keep Balkan nationalism bottled down."
+            }
+          ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Mountainous south-east Europe grew so tense before 1914 that envoys called the Balkans the <strong>\"powder keg of Europe\"</strong>. For centuries, Turkish Ottoman sultans had ruled those valleys, yet Ottoman grip was rotting fast. Rising Balkan states scrambled fiercely to seize newly freed territory.</p><p class=\"prose-p\">Millions of Slavic peoples backed <strong>Pan-Slavism</strong>, the shared belief that all Slavs formed one nation. Tiny Serbia aimed to unite nearby Slavs with help from Slavic Russia. Because Slav pride threatened to crack Austria-Hungary’s mixed empire apart, Vienna and Moscow locked horns over Balkan control.</p>",
           "image": "/images/great_war/gw1_l4_b2_ottoman_balkans_petit_journal.jpg",
           "image_alt": "Colour front cover of Le Petit Journal Supplément Illustré (21 February 1897) titled ABDUL-HAMID KHAN Souverain de l’Empire ottoman showing Sultan Abdul Hamid II seated in gold-braided uniform and red fez",
@@ -5567,30 +5592,6 @@ export default {
               "target_stage": 5,
               "evidential_move": "Documents Civilian Expulsions During Balkan Wars",
               "story_bridge": "Giving human depth to Stage 5’s 1912–1913 Balkan Wars, British relief worker Edith Durham records villages cleared by rival Balkan armies months before Sarajevo."
-            },
-            {
-              "letter": "E",
-              "type": "visual",
-              "title": "Source E (Political Cartoon): \"The Boiling Point\" (Punch, October 1912)",
-              "image": "/images/great_war/gw1_l4_s3_punch_boiling_point_1912.jpg",
-              "src": "/images/great_war/gw1_l4_s3_punch_boiling_point_1912.jpg",
-              "is_artwork": true,
-              "caption": "Leonard Raven-Hill’s cartoon \"The Boiling Point\" (Punch, 2 October 1912, p. 275), depicting the five European Great Powers desperately trying to keep the lid on the seething cauldron of \"Balkan Troubles\" on the eve of the First Balkan War.",
-              "citation": "Punch, or the London Charivari, London (Vol. 143, 2 October 1912, p. 283).",
-              "context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
-              "question_badge": "Reliability & Provenance",
-              "question": "Raven-Hill’s cartoon shows the five Great Power leaders pressing down together on the lid of a blazing cauldron labelled 'BALKAN TROUBLES' while steam escapes beneath them; what does this London Punch caricature reliably capture about European fears in October 1912, and what crucial rivalry among those powers does it leave out?",
-              "model_answer": "The cartoon reliably reflects British alarm in October 1912 that nationalist conflicts in the Balkans were boiling out of control and could engulf all five Great Powers. However, by depicting the five rulers working together to hold the lid down, it oversimplifies the crisis and hides the fact that rivals such as Austria-Hungary and Russia were actively competing for influence in the region.",
-              "source_context": "Published in Punch on 2 October 1912 by cartoonist Leonard Raven-Hill on the eve of the First Balkan War, as Montenegro, Serbia, Bulgaria, and Greece mobilised their armies against the Ottoman Empire’s remaining European provinces.",
-              "teacher_notes": {
-                "source_context": "The First Balkan War (1912) broke out when the Balkan League attacked the decaying Ottoman Empire. The cartoon illustrates how the violent nationalist passions of the Balkans threatened to boil over and engulf the Great Powers, who desperately tried to contain the flames while pursuing conflicting regional ambitions. **Class Discussion:** Why was the metaphor of a 'boiling pot' an accurate description of how Balkan regional conflicts dragged the Great Powers into disaster?",
-                "hinge_question": "Why was the metaphor of a 'boiling pot' an accurate description of how Balkan regional conflicts dragged the Great Powers into disaster?"
-              },
-              "id": "gw_l4_src_e",
-              "image_alt": "Full-page political cartoon THE BOILING POINT by Leonard Raven-Hill in Punch, or the London Charivari (2 October 1912, p. 275) showing the leaders of Russia, Britain, Germany, Austria-Hungary, and France struggling to sit on the lid of a steaming cauldron labelled BALKAN TROUBLES",
-              "target_stage": 5,
-              "evidential_move": "Captures Great-Power Alarm Over Balkan Boil-Over",
-              "story_bridge": "Published on the eve of the First Balkan War in Stage 5, Leonard Raven-Hill’s Punch cartoon shows five uneasy Great Powers straining to keep Balkan nationalism bottled down."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Mud-caked Serbian soldiers marched home as heroes after the <strong>1912–1913 Balkan Wars</strong> swept Ottoman armies nearly out of Europe. Two swift campaigns doubled Serbia’s territory and battlefield strength in less than eighteen months.</p><p class=\"prose-p\">Watching from Vienna, Austrian ministers saw triumphant Serbian pride inspire restless Slavs inside their own borders. Fearing ethnic break-up, war-minded Austrian generals urged crushing Serbia in a swift strike before Russia grew stronger. By late 1913, Vienna’s commanders waited only for an excuse to march.</p>",
@@ -6097,7 +6098,7 @@ export default {
           },
           "id": "gw_l4_src_e",
           "image_alt": "Full-page political cartoon THE BOILING POINT by Leonard Raven-Hill in Punch, or the London Charivari (2 October 1912, p. 275) showing the leaders of Russia, Britain, Germany, Austria-Hungary, and France struggling to sit on the lid of a steaming cauldron labelled BALKAN TROUBLES",
-          "target_stage": 5,
+          "target_stage": 3,
           "evidential_move": "Captures Great-Power Alarm Over Balkan Boil-Over",
           "story_bridge": "Published on the eve of the First Balkan War in Stage 5, Leonard Raven-Hill’s Punch cartoon shows five uneasy Great Powers straining to keep Balkan nationalism bottled down."
         }
@@ -6982,29 +6983,6 @@ export default {
               "target_stage": 3,
               "evidential_move": "Exposes Sovereignty Trap in Vienna’s Ultimatum",
               "story_bridge": "Confirming Stage 3’s account of Clause Six, Vienna’s 23 July ultimatum deliberately demanded Austrian police operate inside Serbia to force a rejection and justify invasion."
-            },
-            {
-              "letter": "E",
-              "id": "gw_l5_src_e",
-              "type": "written",
-              "title": "Source E (Anti-War Rally Speech): Jean Jaurès at Lyon-Vaise (25 July 1914)",
-              "context": "During the tense July Crisis of 1914, while emperors and generals prepared mobilisation orders, European socialist and labour movements held urgent peace rallies. In this speech, Jaurès appealed to \"proletarians\"—meaning working-class people—across all the Great Powers to unite against war; six days later, a nationalist extremist assassinated him in Paris.",
-              "text": "“In this moment when we are threatened with murder and savagery the only chance for the maintenance of peace and the salvation of civilisation is for the working class [to] gather all the strength of its numerous brothers and that all the proletarians, French, English, German, Italian, Russian and we ourselves ask of these thousands of men to unite so that the unanimous beat of their hearts should thrust back this horrible nightmare.”",
-              "caption": "French socialist leader Jean Jaurès speaking to an anti-war crowd at Vaise, Lyon, on 25 July 1914—two days after Austria-Hungary’s ultimatum to Serbia and six days before his assassination.",
-              "question_badge": "Reliability & Provenance",
-              "question": "Why did Jean Jaurès argue on 25 July 1914 that ordinary workers across Europe had the power to stop the outbreak of war?",
-              "model_answer": "Jaurès believed that European armies and factories could not fight if working-class men and women in France, Germany, Britain, and Russia united in a mass refusal to support war. His speech shows that mobilisation was fiercely contested rather than welcomed by everyone.",
-              "source_context": "Delivered at the height of the July Crisis, Jaurès’s final major speech proves that Europe’s descent into war was opposed by millions of organised workers—before nationalist panic and his assassination on 31 July shattered international socialist unity.",
-              "teacher_notes": {
-                "source_context": "Delivered at the height of the July Crisis, Jaurès’s final major speech proves that Europe’s descent into war was opposed by millions of organised workers—before nationalist panic and his assassination on 31 July shattered international socialist unity. **Class Discussion:** Why did a French nationalist extremist murder Jean Jaurès six days after this speech was delivered?",
-                "hinge_question": "Why did a French nationalist extremist murder Jean Jaurès six days after this speech was delivered?"
-              },
-              "citation": "Oeuvres de Jean Jaurès, Tome V; Vaise Speech Archive (jaures.eu), 25 July 1914 (Public Domain, author died 1914).",
-              "studio_audio": "/audio/sources/great_war/lesson_5_sE.mp3",
-              "studio_voice_label": "Living Archive Voice",
-              "target_stage": 3,
-              "evidential_move": "Proves Organised Working-Class Opposition to War",
-              "story_bridge": "Spoken two days after Vienna’s ultimatum in Stage 3, French socialist Jean Jaurès urges Europe’s workers to unite against mobilisation six days before his own assassination."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Armed with Berlin’s promise, Vienna sent a stinging <strong>ten-point ultimatum</strong> to Belgrade on 23 July 1914, giving Serbia just forty-eight hours to yield. Austrian ministers drafted terms harsh enough to force rejection and hand Vienna an excuse for invasion.</p><p class=\"prose-p\">Eager to avert war, Serbia accepted nine demands yet refused <strong>Clause Six</strong>. That term threatened Serbian freedom by letting Austrian police cross Belgrade’s borders to hunt suspects. Rejecting peace talks, Austria-Hungary declared war on <strong>28 July 1914</strong> and shelled Belgrade across the River Danube.</p>",
@@ -7050,7 +7028,31 @@ export default {
           "image": "/images/great_war/gw1_l5_b3_mobilisation_trains_august_1914.jpg",
           "image_alt": "August 1914 press photograph showing mobilised soldiers leaning and waving from the windows of a long railway troop train while a woman in white waves farewell from the station platform",
           "caption": "Rigid Railway Timetables — Mobilised Troops Departing by Train (August 1914): Once Tsar Nicholas II ordered general mobilisation on 30 July, millions of European reservists boarded scheduled troop trains that generals claimed could not be halted without chaos.",
-          "sources": [],
+          "sources": [
+            {
+              "letter": "E",
+              "id": "gw_l5_src_e",
+              "type": "written",
+              "title": "Source E (Anti-War Rally Speech): Jean Jaurès at Lyon-Vaise (25 July 1914)",
+              "context": "During the tense July Crisis of 1914, while emperors and generals prepared mobilisation orders, European socialist and labour movements held urgent peace rallies. In this speech, Jaurès appealed to \"proletarians\"—meaning working-class people—across all the Great Powers to unite against war; six days later, a nationalist extremist assassinated him in Paris.",
+              "text": "“In this moment when we are threatened with murder and savagery the only chance for the maintenance of peace and the salvation of civilisation is for the working class [to] gather all the strength of its numerous brothers and that all the proletarians, French, English, German, Italian, Russian and we ourselves ask of these thousands of men to unite so that the unanimous beat of their hearts should thrust back this horrible nightmare.”",
+              "caption": "French socialist leader Jean Jaurès speaking to an anti-war crowd at Vaise, Lyon, on 25 July 1914—two days after Austria-Hungary’s ultimatum to Serbia and six days before his assassination.",
+              "question_badge": "Reliability & Provenance",
+              "question": "Why did Jean Jaurès argue on 25 July 1914 that ordinary workers across Europe had the power to stop the outbreak of war?",
+              "model_answer": "Jaurès believed that European armies and factories could not fight if working-class men and women in France, Germany, Britain, and Russia united in a mass refusal to support war. His speech shows that mobilisation was fiercely contested rather than welcomed by everyone.",
+              "source_context": "Delivered at the height of the July Crisis, Jaurès’s final major speech proves that Europe’s descent into war was opposed by millions of organised workers—before nationalist panic and his assassination on 31 July shattered international socialist unity.",
+              "teacher_notes": {
+                "source_context": "Delivered at the height of the July Crisis, Jaurès’s final major speech proves that Europe’s descent into war was opposed by millions of organised workers—before nationalist panic and his assassination on 31 July shattered international socialist unity. **Class Discussion:** Why did a French nationalist extremist murder Jean Jaurès six days after this speech was delivered?",
+                "hinge_question": "Why did a French nationalist extremist murder Jean Jaurès six days after this speech was delivered?"
+              },
+              "citation": "Oeuvres de Jean Jaurès, Tome V; Vaise Speech Archive (jaures.eu), 25 July 1914 (Public Domain, author died 1914).",
+              "studio_audio": "/audio/sources/great_war/lesson_5_sE.mp3",
+              "studio_voice_label": "Living Archive Voice",
+              "target_stage": 4,
+              "evidential_move": "Proves Organised Working-Class Opposition to War",
+              "story_bridge": "Spoken two days after Vienna’s ultimatum in Stage 3, French socialist Jean Jaurès urges Europe’s workers to unite against mobilisation six days before his own assassination."
+            }
+          ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Urgent telegrams clicked between palaces all night, yet diplomats quickly lost command to generals and pocket watches. Haunted by Russia’s 1908 shame, Tsar Nicholas II felt duty-bound to shield Slavic Serbia. As July closed, he ordered <strong>full Russian army call-up</strong>.</p><p class=\"prose-p\">Shipping millions of troops toward borders depended on rigid <strong>railway war timetables</strong>. Generals warned rulers that troop trains could never halt mid-journey. Stopping halfway meant empty border forts and certain defeat, pressing every capital to move first.</p>",
           "plate_tabs": [
             {
@@ -7580,7 +7582,7 @@ export default {
           "citation": "Oeuvres de Jean Jaurès, Tome V; Vaise Speech Archive (jaures.eu), 25 July 1914 (Public Domain, author died 1914).",
           "studio_audio": "/audio/sources/great_war/lesson_5_sE.mp3",
           "studio_voice_label": "Living Archive Voice",
-          "target_stage": 3,
+          "target_stage": 4,
           "evidential_move": "Proves Organised Working-Class Opposition to War",
           "story_bridge": "Spoken two days after Vienna’s ultimatum in Stage 3, French socialist Jean Jaurès urges Europe’s workers to unite against mobilisation six days before his own assassination."
         }
@@ -8465,17 +8467,6 @@ export default {
           "title": "Reason 2: Imperial Rivalry & The Scramble for Africa (1884–1911)",
           "theme_heading": "Reason 2: Imperial Rivalry & The Scramble for Africa (1884–1911)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Between 1884 and 1911, fierce overseas races steadily poisoned trust between Europe’s empires. Following the <strong>1884 Berlin Conference</strong>, European powers carved up Africa during the Scramble for Africa. Industrial empires wanted African rubber, copper, and cotton for expanding factories.</p><p class=\"prose-p\">Sacking Bismarck in 1890, Kaiser Wilhelm II pushed <strong><em>Weltpolitik</em></strong>, demanding Germany’s own \"place in the sun\". Yet noisy German meddling in Morocco during 1905 and 1911 badly backfired. Rather than splitting Britain and France, German pressure drove London and Paris into joint war planning.</p>",
-          "sources": [],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Between 1884 and 1911, fierce overseas races steadily poisoned trust between Europe’s empires. Following the <strong>1884 Berlin Conference</strong>, European powers carved up Africa during the Scramble for Africa. Industrial empires wanted African rubber, copper, and cotton for expanding factories.</p><p class=\"prose-p\">Sacking Bismarck in 1890, Kaiser Wilhelm II pushed <strong><em>Weltpolitik</em></strong>, demanding Germany’s own \"place in the sun\". Yet noisy German meddling in Morocco during 1905 and 1911 badly backfired. Rather than splitting Britain and France, German pressure drove London and Paris into joint war planning.</p>",
-          "image": "/images/great_war/gw1_l6_b2_berlin_conference_1884.jpg",
-          "image_alt": "1884 engraving by Adalbert von Roessler showing European diplomats seated around a horseshoe table in Berlin with Chancellor Otto von Bismarck foreground right beneath a giant wall map of the African continent",
-          "caption": "Reason 2: Imperial Rivalry — The Berlin Conference (1884–1885, engraving by Adalbert von Roessler): Carving up Africa set the stage for Kaiser Wilhelm II’s later quest for \"a place in the sun\" and the 1905 and 1911 Moroccan Crises."
-        },
-        {
-          "act": 4,
-          "title": "Reason 3: The Anglo-German Naval Arms Race & HMS Dreadnought (1898–1914)",
-          "theme_heading": "Reason 3: The Anglo-German Naval Arms Race & HMS Dreadnought (1898–1914)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Island Britain relied on sea lanes for food and kept the <strong>Two-Power Standard</strong> so its navy matched its two nearest rivals combined. Launching <strong><em>HMS Dreadnought</em></strong> at Portsmouth in 1906 introduced fast steam turbines and all-big-gun power, making older warships weak overnight.</p><p class=\"prose-p\">Because older fleets lost their edge, Germany widened the Kiel Canal and raced Britain on level terms. Admiral Tirpitz built a North Sea battlefleet hoping to frighten London into staying neutral. Instead, German dreadnoughts stoked public panic and war readiness across Britain.</p>",
           "sources": [
             {
               "letter": "C",
@@ -8496,10 +8487,22 @@ export default {
               "id": "gw_l6_src_c",
               "studio_audio": "/audio/sources/great_war/lesson_6_sC.mp3",
               "studio_voice_label": "Fischer Thesis · Fritz Fischer",
-              "target_stage": 4,
+              "target_stage": 3,
               "evidential_move": "Proves Contemporaries Foresaw Arms-Race Danger",
               "story_bridge": "Testing the pre-1914 arms competition reviewed in Stage 4, Nobel laureate Bertha von Suttner warns in 1906 that relentless European militarisation was undermining human survival."
-            },
+            }
+          ],
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Between 1884 and 1911, fierce overseas races steadily poisoned trust between Europe’s empires. Following the <strong>1884 Berlin Conference</strong>, European powers carved up Africa during the Scramble for Africa. Industrial empires wanted African rubber, copper, and cotton for expanding factories.</p><p class=\"prose-p\">Sacking Bismarck in 1890, Kaiser Wilhelm II pushed <strong><em>Weltpolitik</em></strong>, demanding Germany’s own \"place in the sun\". Yet noisy German meddling in Morocco during 1905 and 1911 badly backfired. Rather than splitting Britain and France, German pressure drove London and Paris into joint war planning.</p>",
+          "image": "/images/great_war/gw1_l6_b2_berlin_conference_1884.jpg",
+          "image_alt": "1884 engraving by Adalbert von Roessler showing European diplomats seated around a horseshoe table in Berlin with Chancellor Otto von Bismarck foreground right beneath a giant wall map of the African continent",
+          "caption": "Reason 2: Imperial Rivalry — The Berlin Conference (1884–1885, engraving by Adalbert von Roessler): Carving up Africa set the stage for Kaiser Wilhelm II’s later quest for \"a place in the sun\" and the 1905 and 1911 Moroccan Crises."
+        },
+        {
+          "act": 4,
+          "title": "Reason 3: The Anglo-German Naval Arms Race & HMS Dreadnought (1898–1914)",
+          "theme_heading": "Reason 3: The Anglo-German Naval Arms Race & HMS Dreadnought (1898–1914)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.4]</span> Island Britain relied on sea lanes for food and kept the <strong>Two-Power Standard</strong> so its navy matched its two nearest rivals combined. Launching <strong><em>HMS Dreadnought</em></strong> at Portsmouth in 1906 introduced fast steam turbines and all-big-gun power, making older warships weak overnight.</p><p class=\"prose-p\">Because older fleets lost their edge, Germany widened the Kiel Canal and raced Britain on level terms. Admiral Tirpitz built a North Sea battlefleet hoping to frighten London into staying neutral. Instead, German dreadnoughts stoked public panic and war readiness across Britain.</p>",
+          "sources": [
             {
               "letter": "D",
               "type": "written",
@@ -9201,7 +9204,7 @@ export default {
           "id": "gw_l6_src_c",
           "studio_audio": "/audio/sources/great_war/lesson_6_sC.mp3",
           "studio_voice_label": "Fischer Thesis · Fritz Fischer",
-          "target_stage": 4,
+          "target_stage": 3,
           "evidential_move": "Proves Contemporaries Foresaw Arms-Race Danger",
           "story_bridge": "Testing the pre-1914 arms competition reviewed in Stage 4, Nobel laureate Bertha von Suttner warns in 1906 that relentless European militarisation was undermining human survival."
         },

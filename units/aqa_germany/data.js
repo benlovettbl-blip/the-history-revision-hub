@@ -10021,7 +10021,7 @@ window.UNIT_DATA = {
           "content": "May 1928: NSDAP 12 seats, SPD 153, KPD 54. Sept 1930: NSDAP 107, SPD 143, KPD 77. July 1932: NSDAP 230, SPD 133, KPD 89. Nov 1932: NSDAP 196, SPD 121, KPD 100 (Total seats: 584–608).",
           "studio_audio": "/audio/sources/aqa_germany/lesson_7_sA.mp3",
           "studio_voice_label": "Reichstag Election Results",
-          "target_stage": 2,
+          "target_stage": 1,
           "evidential_move": "Disproves Myth of Simple Electoral Landslide",
           "story_bridge": "Study these 1928 to November 1932 Reichstag seat totals to prove Nazi votes had actually fallen before backstairs deals handed Hitler power."
         },
@@ -10047,7 +10047,7 @@ window.UNIT_DATA = {
           "content": "We recognise in the national movement a promising beginning to a time which can overcome class conflict and create the foundation for economic recovery. Transferring responsible leadership of a presidential cabinet to the leader of the largest national group will eliminate the weaknesses of parliamentary government.",
           "studio_audio": "/audio/sources/aqa_germany/lesson_7_sB.mp3",
           "studio_voice_label": "Industrialists’ Petition Urging…",
-          "target_stage": 4,
+          "target_stage": 3,
           "evidential_move": "Documents Elite Business Pressure on Hindenburg",
           "story_bridge": "Read this November 1932 industrialists' petition to see how bankers and factory bosses urged Hindenburg to hand Hitler the Chancellorship."
         },

@@ -3573,7 +3573,7 @@
           "discussion_prompt": "Why did William repeatedly bribe Danish fleets to sail home instead of fighting them at sea?",
           "id": "aqa_norman_england_l03_source_c",
           "src": "/images/aqa_norman_england/l03_viking_sword_axe.jpg",
-          "target_stage": 3,
+          "target_stage": 2,
           "evidential_move": "Highlights Danish Threat Behind 1069 Rising",
           "story_bridge": "Inspect this Scandinavian silver-inlaid sword hilt to appreciate why King Sweyn’s Danish fleets made the 1069 northern rising so perilous."
         },
@@ -7715,7 +7715,7 @@
           "id": "aqa_norman_england_l06_source_a",
           "studio_audio": "/audio/sources/aqa_norman_england/lesson_6_sA.mp3",
           "studio_voice_label": "English Complaints About William…",
-          "target_stage": 3,
+          "target_stage": 2,
           "evidential_move": "Shows Cross-Class Anger at Deer Laws",
           "story_bridge": "Read the Anglo-Saxon Chronicle’s complaint that rich and poor alike hated William’s blinding penalties guarding royal hunting deer."
         },
@@ -17457,7 +17457,7 @@
           "id": "aqa_norman_england_l13_source_e",
           "studio_audio": "/audio/sources/aqa_norman_england/lesson_13_sE.mp3",
           "studio_voice_label": "William de Warenne II’s Foundati…",
-          "target_stage": 4,
+          "target_stage": 5,
           "evidential_move": "Ties Priories to Baronial Lordship Assets",
           "story_bridge": "Read Warenne’s foundation charter naming mills, meadows, and family souls to see how Castle Acre Priory partnered his nearby castle."
         }

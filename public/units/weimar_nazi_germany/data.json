@@ -15471,7 +15471,35 @@
           "act": 2,
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Back in May 1932, Hindenburg had named upper-class schemer **Franz von Papen** to lead an unelected ‘Cabinet of Barons’. Hoping to buy Nazi backing in parliament, Papen lifted the ban on the **SA**, sparking bloody summer street riots. He also used decrees to sack Prussia’s elected socialist state cabinet.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Opposed by nearly ninety percent of MPs even after November’s poll, Papen urged Hindenburg to rule by military force. Defence chief **General Kurt von Schleicher** warned army rule would spark civil war and strikes. Hindenburg replaced Papen with Schleicher in **December 1932**, leaving bitter Papen plotting revenge from outside the cabinet.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Back in May 1932, Hindenburg had named upper-class schemer **Franz von Papen** to lead an unelected ‘Cabinet of Barons’. Hoping to buy Nazi backing in parliament, Papen lifted the ban on the **SA**, sparking bloody summer street riots. He also used decrees to sack Prussia’s elected socialist state cabinet.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Opposed by nearly ninety percent of MPs even after November’s poll, Papen urged Hindenburg to rule by military force. Defence chief **General Kurt von Schleicher** warned army rule would spark civil war and strikes. Hindenburg replaced Papen with Schleicher in **December 1932**, leaving bitter Papen plotting revenge from outside the cabinet.</p>",
-          "sources": [],
+          "sources": [
+            {
+              "id": "weimar_l8_source_c",
+              "letter": "C",
+              "title": "Source C: General Kurt von Schleicher, Chancellor of Germany (December 1932–January 1933)",
+              "src": "/images/upgraded/gcse-p3/weimar_l08_s1_kurt_von_schleicher_1932.jpg",
+              "image": "/images/upgraded/gcse-p3/weimar_l08_s1_kurt_von_schleicher_1932.jpg",
+              "source": "/images/weimar_kurt_von_schleicher.jpg",
+              "caption": "Official press portrait of General Kurt von Schleicher (late 1932), the Reichswehr political strategist whose 57-day chancellorship collapsed in January 1933 after failing to split the Nazi Party.",
+              "desc": "Official portrait photograph of Reich Chancellor General Kurt von Schleicher, Berlin, December 1932.",
+              "provenance": "Bundesarchiv Bild 183-B0527-0001-020, Berlin, December 1932.",
+              "citation": "German Federal Archives (Bundesarchiv), Koblenz.",
+              "source_context": "General Kurt von Schleicher served as Chancellor for just 57 days; his failure to build a parliamentary majority and his alienation of wealthy Prussian landowners led directly to Hindenburg turning to Hitler.",
+              "context": "Official portrait photograph of General Kurt von Schleicher, Chancellor from December 1932 to January 1933.",
+              "question_badge": "Source Inference",
+              "question_type": "Source Inference",
+              "model_answer": "Turning to an army general with no parliamentary majority showed real power had already passed from elected Reichstag voters into President Hindenburg’s backroom circle. Yet Schleicher’s uniform could not save him once he failed to split the Nazis via Gregor Strasser or hold Prussian landowners’ trust.",
+              "teacher_notes": {
+                "source_context": "General Kurt von Schleicher served as Chancellor for just 57 days; his failure to build a parliamentary majority and his alienation of wealthy Prussian landowners led directly to Hindenburg turning to Hitler. **Class Discussion:** Why did Hindenburg’s refusal to grant Schleicher emergency powers to rule by military decree leave Franz von Papen’s backstairs intrigue as the President’s last option?",
+                "hinge_question": "Why did Hindenburg’s refusal to grant Schleicher emergency powers to rule by military decree leave Franz von Papen’s backstairs intrigue as the President’s last option?"
+              },
+              "type": "visual",
+              "question": "Look at the formal studio portrait of General Kurt von Schleicher in Source C — peaked army cap, general’s collar tabs, and braided shoulder straps — appointed Chancellor in December 1932. What does relying on an army general behind closed doors tell us about the state of Weimar democracy before Hitler was appointed?",
+              "hinge_question": "Why did Hindenburg’s refusal to grant Schleicher emergency powers to rule by military decree leave Franz von Papen’s backstairs intrigue as the President’s last option?",
+              "target_stage": 2,
+              "evidential_move": "Portrays Failed Military Broker Before Cabinet Deal",
+              "story_bridge": "Examine this official portrait of General Kurt von Schleicher alongside Papen's boast to recall the ousted military chancellor whose 28 January resignation cleared Hitler's path."
+            }
+          ],
           "act_title": "Stage 2: General von Schleicher’s Failed Chancellor Gamble",
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Back in May 1932, Hindenburg had named upper-class schemer **Franz von Papen** to lead an unelected ‘Cabinet of Barons’. Hoping to buy Nazi backing in parliament, Papen lifted the ban on the **SA**, sparking bloody summer street riots. He also used decrees to sack Prussia’s elected socialist state cabinet.</p>",
@@ -15532,33 +15560,6 @@
               "target_stage": 4,
               "evidential_move": "Exposes Conservative Hubris Over Controlling Hitler",
               "story_bridge": "Read Franz von Papen's late January 1933 boast to see how elitist confidence in an eleven-to-three cabinet majority blinded conservatives to Nazi control of policing."
-            },
-            {
-              "id": "weimar_l8_source_c",
-              "letter": "C",
-              "title": "Source C: General Kurt von Schleicher, Chancellor of Germany (December 1932–January 1933)",
-              "src": "/images/upgraded/gcse-p3/weimar_l08_s1_kurt_von_schleicher_1932.jpg",
-              "image": "/images/upgraded/gcse-p3/weimar_l08_s1_kurt_von_schleicher_1932.jpg",
-              "source": "/images/weimar_kurt_von_schleicher.jpg",
-              "caption": "Official press portrait of General Kurt von Schleicher (late 1932), the Reichswehr political strategist whose 57-day chancellorship collapsed in January 1933 after failing to split the Nazi Party.",
-              "desc": "Official portrait photograph of Reich Chancellor General Kurt von Schleicher, Berlin, December 1932.",
-              "provenance": "Bundesarchiv Bild 183-B0527-0001-020, Berlin, December 1932.",
-              "citation": "German Federal Archives (Bundesarchiv), Koblenz.",
-              "source_context": "General Kurt von Schleicher served as Chancellor for just 57 days; his failure to build a parliamentary majority and his alienation of wealthy Prussian landowners led directly to Hindenburg turning to Hitler.",
-              "context": "Official portrait photograph of General Kurt von Schleicher, Chancellor from December 1932 to January 1933.",
-              "question_badge": "Source Inference",
-              "question_type": "Source Inference",
-              "model_answer": "Turning to an army general with no parliamentary majority showed real power had already passed from elected Reichstag voters into President Hindenburg’s backroom circle. Yet Schleicher’s uniform could not save him once he failed to split the Nazis via Gregor Strasser or hold Prussian landowners’ trust.",
-              "teacher_notes": {
-                "source_context": "General Kurt von Schleicher served as Chancellor for just 57 days; his failure to build a parliamentary majority and his alienation of wealthy Prussian landowners led directly to Hindenburg turning to Hitler. **Class Discussion:** Why did Hindenburg’s refusal to grant Schleicher emergency powers to rule by military decree leave Franz von Papen’s backstairs intrigue as the President’s last option?",
-                "hinge_question": "Why did Hindenburg’s refusal to grant Schleicher emergency powers to rule by military decree leave Franz von Papen’s backstairs intrigue as the President’s last option?"
-              },
-              "type": "visual",
-              "question": "Look at the formal studio portrait of General Kurt von Schleicher in Source C — peaked army cap, general’s collar tabs, and braided shoulder straps — appointed Chancellor in December 1932. What does relying on an army general behind closed doors tell us about the state of Weimar democracy before Hitler was appointed?",
-              "hinge_question": "Why did Hindenburg’s refusal to grant Schleicher emergency powers to rule by military decree leave Franz von Papen’s backstairs intrigue as the President’s last option?",
-              "target_stage": 4,
-              "evidential_move": "Portrays Failed Military Broker Before Cabinet Deal",
-              "story_bridge": "Examine this official portrait of General Kurt von Schleicher alongside Papen's boast to recall the ousted military chancellor whose 28 January resignation cleared Hitler's path."
             }
           ],
           "act_title": "Stage 4: The Backstairs Plot & Hindenburg’s Capitulation",
@@ -16681,7 +16682,7 @@
           "type": "visual",
           "question": "Look at the formal studio portrait of General Kurt von Schleicher in Source C — peaked army cap, general’s collar tabs, and braided shoulder straps — appointed Chancellor in December 1932. What does relying on an army general behind closed doors tell us about the state of Weimar democracy before Hitler was appointed?",
           "hinge_question": "Why did Hindenburg’s refusal to grant Schleicher emergency powers to rule by military decree leave Franz von Papen’s backstairs intrigue as the President’s last option?",
-          "target_stage": 4,
+          "target_stage": 2,
           "evidential_move": "Portrays Failed Military Broker Before Cabinet Deal",
           "story_bridge": "Examine this official portrait of General Kurt von Schleicher alongside Papen's boast to recall the ousted military chancellor whose 28 January resignation cleared Hitler's path."
         },

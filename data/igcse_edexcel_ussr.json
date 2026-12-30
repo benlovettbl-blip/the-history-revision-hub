@@ -3577,7 +3577,7 @@
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4,
+          "target_stage": 5,
           "studio_audio": "/audio/sources/igcse_edexcel_ussr/lesson_3_sE.mp3",
           "studio_voice_label": "Kazakh Pastoralist Account of Lo…"
         }
@@ -6270,7 +6270,7 @@
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4,
+          "target_stage": 1,
           "studio_audio": "/audio/sources/igcse_edexcel_ussr/lesson_5_sC.mp3",
           "studio_voice_label": "Family Waiting Outside a Leningr…"
         },
@@ -9002,7 +9002,7 @@
           "image": "/images/russia_soviet_union/l15_src_a_internal_passport_ussr.jpg",
           "image_alt": "Soviet Bilingual Identity and Residence Booklet (Post-War Example of the 1932 Passport Regime) — archival source",
           "caption": "Soviet bilingual identity and residence booklet stamped by the USSR Ministry of Foreign Affairs—illustrating the strict passport and movement-control bureaucracy that grew out of Stalin’s December 1932 internal passport decree (Public Domain).",
-          "target_stage": 2,
+          "target_stage": 3,
           "studio_audio": "/audio/sources/igcse_edexcel_ussr/lesson_7_sA.mp3",
           "studio_voice_label": "Soviet Bilingual Identity and Re…"
         },
@@ -9021,7 +9021,7 @@
           "image": "/images/russia_soviet_union/l15_src_b_workers_club_sports_1930s.jpg",
           "image_alt": "Soviet Constructivist Workers’ Club Exterior (1930s) — archival source",
           "caption": "Serp i Molot (\"Hammer and Sickle\") Factory Workers’ Club in 1930s Moscow—offering cheap leisure, sports and cinema alongside exhausting shifts (Public Domain).",
-          "target_stage": 2,
+          "target_stage": 5,
           "studio_audio": "/audio/sources/igcse_edexcel_ussr/lesson_7_sB.mp3",
           "studio_voice_label": "Soviet Constructivist Workers’ C…"
         },
@@ -9059,7 +9059,7 @@
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4,
+          "target_stage": 1,
           "studio_audio": "/audio/sources/igcse_edexcel_ussr/lesson_7_sD.mp3",
           "studio_voice_label": "Resident’s Account of Life Insid…"
         },
@@ -9078,7 +9078,7 @@
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5,
+          "target_stage": 2,
           "studio_audio": "/audio/sources/igcse_edexcel_ussr/lesson_7_sE.mp3",
           "studio_voice_label": "Supreme Soviet Work-Discipline D…"
         }

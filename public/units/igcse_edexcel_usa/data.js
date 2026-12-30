@@ -739,7 +739,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_1_sA.mp3",
+          "studio_voice_label": "Sears, Roebuck Advertising Appea…"
         },
         {
           "id": "igcse_edexcel_usa_l1_src_b",
@@ -756,7 +758,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_1_sB.mp3",
+          "studio_voice_label": "President Coolidge’s Speech to N…"
         },
         {
           "id": "igcse_edexcel_usa_l1_src_c",
@@ -773,7 +777,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_1_sC.mp3",
+          "studio_voice_label": "Fordney-McCumber Tariff Act Rati…"
         },
         {
           "id": "igcse_edexcel_usa_l1_src_d",
@@ -790,7 +796,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_1_sD.mp3",
+          "studio_voice_label": "Rural Wife Receiving the Sears,…"
         },
         {
           "id": "igcse_edexcel_usa_l1_src_e",
@@ -807,7 +815,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_1_sE.mp3",
+          "studio_voice_label": "Midwestern Homemaker on Buying o…"
         }
       ],
       "vocab": [
@@ -1790,7 +1800,9 @@ window.unitData = {
           "label": "Long-Term Consequence",
           "detail": "Shoppers no longer waited years to save full cash."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/igcse_edexcel_usa/lesson_1_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -2103,7 +2115,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_2_sA.mp3",
+          "studio_voice_label": "Henry Ford’s Justification for t…"
         },
         {
           "id": "igcse_edexcel_usa_l2_src_b",
@@ -2120,7 +2134,9 @@ window.unitData = {
           "image": "/images/aqa_america_opportunity/l01_cameo_model_t_advert.jpg",
           "image_alt": "Model T Advertising Campaign (1920) — archival source",
           "caption": "Model T Advertising Campaign (1920)",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_2_sB.mp3",
+          "studio_voice_label": "Model T Advertising Campaign (19…"
         },
         {
           "id": "igcse_edexcel_usa_l2_src_c",
@@ -2137,7 +2153,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_2_sC.mp3",
+          "studio_voice_label": "Motor Industry Share of US Raw M…"
         },
         {
           "id": "igcse_edexcel_usa_l2_src_d",
@@ -2154,7 +2172,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_2_sD.mp3",
+          "studio_voice_label": "Suburban Mother on Owning a Fami…"
         },
         {
           "id": "igcse_edexcel_usa_l2_src_e",
@@ -2171,7 +2191,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_2_sE.mp3",
+          "studio_voice_label": "Ford Worker’s Complaint About th…"
         }
       ],
       "vocab": [
@@ -3143,7 +3165,9 @@ window.unitData = {
           "label": "Long-Term Consequence",
           "detail": "Staring at the endless belt drove exhausted staff to quit quickly."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/igcse_edexcel_usa/lesson_2_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -3466,7 +3490,9 @@ window.unitData = {
           "image": "/images/aqa_america_opportunity/l02_ex_jazz_broadcast_1924.jpg",
           "image_alt": "April 1924 Radio Broadcast Listing (Indiana) — archival source",
           "caption": "April 1924 Radio Broadcast Listing (Indiana)",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_3_sA.mp3",
+          "studio_voice_label": "April 1924 Radio Broadcast Listi…"
         },
         {
           "id": "igcse_edexcel_usa_l3_src_b",
@@ -3483,7 +3509,9 @@ window.unitData = {
           "image": "/images/aqa_america_opportunity/l02_src_b_silent_movie_theatre.jpg",
           "image_alt": "Silent Movie Theatre Marquee (1920s) — archival source",
           "caption": "Silent Movie Theatre Marquee (1920s)",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_3_sB.mp3",
+          "studio_voice_label": "Silent Movie Theatre Marquee (19…"
         },
         {
           "id": "igcse_edexcel_usa_l3_src_c",
@@ -3500,7 +3528,9 @@ window.unitData = {
           "image": "/images/aqa_america_opportunity/l02_ex_charleston_dancers_1920s.jpg",
           "image_alt": "Charleston Dancers Outside the US Capitol (1920s) — archival source",
           "caption": "Charleston Dancers Outside the US Capitol (1920s)",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_3_sC.mp3",
+          "studio_voice_label": "Charleston Dancers Outside the U…"
         },
         {
           "id": "igcse_edexcel_usa_l3_src_d",
@@ -3517,7 +3547,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_3_sD.mp3",
+          "studio_voice_label": "Young Chicago Typist on Flapper…"
         },
         {
           "id": "igcse_edexcel_usa_l3_src_e",
@@ -3534,7 +3566,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_3_sE.mp3",
+          "studio_voice_label": "Small-Town Farm Woman on Househo…"
         }
       ],
       "vocab": [
@@ -3850,13 +3884,13 @@ window.unitData = {
           "stage": 4,
           "question": "What old garments did flappers cast aside?",
           "options": [
-            "Tight corsets, long skirts",
+            "Rigid corsets, ankle-length skirts",
             "Canvas working boots",
             "Leather driving coats",
             "Wool winter scarves"
           ],
           "correct": 0,
-          "answer": "Tight corsets, long skirts",
+          "answer": "Rigid corsets, ankle-length skirts",
           "explanation": "Lighter clothes matched jazz-hall nightlife."
         },
         {
@@ -4506,7 +4540,9 @@ window.unitData = {
           "label": "Long-Term Consequence",
           "detail": "Millions outside big cities held firm traditional rural views , condemning jazz, short skirts, and late nights as sinful."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/igcse_edexcel_usa/lesson_3_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -4843,7 +4879,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_4_sA.mp3",
+          "studio_voice_label": "Iowa Wheat Farmer’s Letter on Fa…"
         },
         {
           "id": "igcse_edexcel_usa_l4_src_b",
@@ -4860,7 +4898,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_4_sB.mp3",
+          "studio_voice_label": "Appalachian Coal Miner’s Account…"
         },
         {
           "id": "igcse_edexcel_usa_l4_src_c",
@@ -4877,7 +4917,9 @@ window.unitData = {
           "image": "/images/aqa_america_opportunity/l02_src_e_rural_farm_woman.jpg",
           "image_alt": "Rural Farm Woman’s Laundry Chore (Archival Photo) — archival source",
           "caption": "Rural Farm Woman’s Laundry Chore (Archival Photo)",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_4_sC.mp3",
+          "studio_voice_label": "Rural Farm Woman’s Laundry Chore…"
         },
         {
           "id": "igcse_edexcel_usa_l4_src_d",
@@ -4894,7 +4936,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_4_sD.mp3",
+          "studio_voice_label": "US Income Distribution Summary (…"
         },
         {
           "id": "igcse_edexcel_usa_l4_src_e",
@@ -4911,7 +4955,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_4_sE.mp3",
+          "studio_voice_label": "Zitkala-Sa’s Warning on Reservat…"
         }
       ],
       "vocab": [
@@ -5076,10 +5122,10 @@ window.unitData = {
             "Wheat became illegal abroad",
             "Prices doubled automatically",
             "Ships refused to sail",
-            "Foreign buyers stopped purchasing"
+            "Foreign governments retaliate, blocking wheat"
           ],
           "correct": 3,
-          "answer": "Foreign buyers stopped purchasing",
+          "answer": "Foreign governments retaliate, blocking wheat",
           "explanation": "Matching tariffs blocked US wheat and cotton."
         },
         {
@@ -5243,11 +5289,11 @@ window.unitData = {
           "options": [
             "Top bank directorships",
             "Federal judgeships",
-            "Lowest-paid dirty jobs",
+            "Lowest-paid, harshest casual work",
             "Steel firm ownership"
           ],
           "correct": 2,
-          "answer": "Lowest-paid dirty jobs",
+          "answer": "Lowest-paid, harshest casual work",
           "explanation": "Racism meant they were first fired when sales dipped."
         },
         {
@@ -5883,7 +5929,9 @@ window.unitData = {
           "label": "Long-Term Consequence",
           "detail": "Most Native Americans lived on poor, dry reservations stripped of rich hunting and farming lands decades earlier."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/igcse_edexcel_usa/lesson_4_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -6196,7 +6244,9 @@ window.unitData = {
           "image": "/images/aqa_america_opportunity/l03_cameo_moonshine_still_seized.jpg",
           "image_alt": "Seized Moonshine Still (1921) — archival source",
           "caption": "Seized Moonshine Still (1921)",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_5_sA.mp3",
+          "studio_voice_label": "Seized Moonshine Still (1921)"
         },
         {
           "id": "igcse_edexcel_usa_l5_src_b",
@@ -6213,7 +6263,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_5_sB.mp3",
+          "studio_voice_label": "Chicago Resident’s Letter on Bri…"
         },
         {
           "id": "igcse_edexcel_usa_l5_src_c",
@@ -6230,7 +6282,9 @@ window.unitData = {
           "image": "/images/aqa_america_opportunity/l03_ex_chicago_police_raid_1920s.jpg",
           "image_alt": "Chicago Police Raid on the Krazy Kat Speakeasy (1921) — archival source",
           "caption": "Chicago Police Raid on the Krazy Kat Speakeasy (1921)",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_5_sC.mp3",
+          "studio_voice_label": "Chicago Police Raid on the Krazy…"
         },
         {
           "id": "igcse_edexcel_usa_l5_src_d",
@@ -6247,7 +6301,9 @@ window.unitData = {
           "image": "/images/aqa_america_opportunity/ki_al_capone.jpg",
           "image_alt": "Al Capone Police Mugshot & Record (1930) — archival source",
           "caption": "Al Capone Police Mugshot & Record (1930)",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_5_sD.mp3",
+          "studio_voice_label": "Al Capone Police Mugshot & Recor…"
         },
         {
           "id": "igcse_edexcel_usa_l5_src_e",
@@ -6264,7 +6320,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_5_sE.mp3",
+          "studio_voice_label": "Woman Campaigning for Repeal (19…"
         }
       ],
       "vocab": [
@@ -6482,13 +6540,13 @@ window.unitData = {
           "stage": 2,
           "question": "What danger lurked inside cheap homemade moonshine?",
           "options": [
-            "Toxic industrial poisons",
+            "Contaminated industrial spirits",
             "Uncooked grain bacteria",
             "Excess refined cane sugar",
             "Unfiltered mountain water"
           ],
           "correct": 0,
-          "answer": "Toxic industrial poisons",
+          "answer": "Contaminated industrial spirits",
           "explanation": "Bad liquor blinded or killed thousands."
         },
         {
@@ -7236,7 +7294,9 @@ window.unitData = {
           "label": "Long-Term Consequence",
           "detail": "Federal officers finally jailed Al Capone in 1931—not for murder, but for unpaid income tax."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/igcse_edexcel_usa/lesson_5_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -7567,7 +7627,9 @@ window.unitData = {
           "image": "/images/aqa_america_opportunity/ki_sacco_vanzetti.jpg",
           "image_alt": "Bartolomeo Vanzetti & Nicola Sacco (1923) — archival source",
           "caption": "Bartolomeo Vanzetti & Nicola Sacco (1923)",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_6_sA.mp3",
+          "studio_voice_label": "Bartolomeo Vanzetti & Nicola Sac…"
         },
         {
           "id": "igcse_edexcel_usa_l6_src_b",
@@ -7584,7 +7646,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_6_sB.mp3",
+          "studio_voice_label": "Vanzetti’s Last Statement Before…"
         },
         {
           "id": "igcse_edexcel_usa_l6_src_c",
@@ -7601,7 +7665,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_6_sC.mp3",
+          "studio_voice_label": "Protest Against the 1924 Immigra…"
         },
         {
           "id": "igcse_edexcel_usa_l6_src_d",
@@ -7618,7 +7684,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_6_sD.mp3",
+          "studio_voice_label": "Black Migrant’s Letter From Chic…"
         },
         {
           "id": "igcse_edexcel_usa_l6_src_e",
@@ -7635,7 +7703,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_6_sE.mp3",
+          "studio_voice_label": "Clarence Darrow & Bryan Clash at…"
         }
       ],
       "vocab": [
@@ -8607,7 +8677,9 @@ window.unitData = {
           "label": "Long-Term Consequence",
           "detail": "Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/igcse_edexcel_usa/lesson_6_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -8930,7 +9002,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_7_sA.mp3",
+          "studio_voice_label": "Economist Warning Against Overpr…"
         },
         {
           "id": "igcse_edexcel_usa_l7_src_b",
@@ -8947,7 +9021,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_7_sB.mp3",
+          "studio_voice_label": "New York Secretary’s Diary on Ma…"
         },
         {
           "id": "igcse_edexcel_usa_l7_src_c",
@@ -8964,7 +9040,9 @@ window.unitData = {
           "image": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
           "image_alt": "Commerce Secretary & President Herbert Hoover (Archival Portrait) — archival source",
           "caption": "Commerce Secretary & President Herbert Hoover (Archival Portrait)",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_7_sC.mp3",
+          "studio_voice_label": "Commerce Secretary & President H…"
         },
         {
           "id": "igcse_edexcel_usa_l7_src_d",
@@ -8981,7 +9059,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_7_sD.mp3",
+          "studio_voice_label": "Trading Floor Clerk on Black Tue…"
         },
         {
           "id": "igcse_edexcel_usa_l7_src_e",
@@ -8998,7 +9078,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_7_sE.mp3",
+          "studio_voice_label": "Small-Town Widow Losing Bank Dep…"
         }
       ],
       "vocab": [
@@ -9970,7 +10052,9 @@ window.unitData = {
           "label": "Long-Term Consequence",
           "detail": "The instant collapse of fortunes wiped out thirty billion dollars in market value within weeks."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/igcse_edexcel_usa/lesson_7_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -10299,7 +10383,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_8_sA.mp3",
+          "studio_voice_label": "Relief Bureau Survey of Unemploy…"
         },
         {
           "id": "igcse_edexcel_usa_l8_src_b",
@@ -10316,7 +10402,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_8_sB.mp3",
+          "studio_voice_label": "Mother in a Chicago Breadline (1…"
         },
         {
           "id": "igcse_edexcel_usa_l8_src_c",
@@ -10333,7 +10421,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_8_sC.mp3",
+          "studio_voice_label": "Black Sharecropper in Mississipp…"
         },
         {
           "id": "igcse_edexcel_usa_l8_src_d",
@@ -10350,7 +10440,9 @@ window.unitData = {
           "image": "/images/aqa_america_opportunity/l01_ex_midwest_farm_1920s.jpg",
           "image_alt": "1935 Archival Photograph of Dust Bowl Refugees — archival source",
           "caption": "1935 Archival Photograph of Dust Bowl Refugees",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_8_sD.mp3",
+          "studio_voice_label": "1935 Archival Photograph of Dust…"
         },
         {
           "id": "igcse_edexcel_usa_l8_src_e",
@@ -10367,7 +10459,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_8_sE.mp3",
+          "studio_voice_label": "Oklahoma Tenant Farmer Leaving o…"
         }
       ],
       "vocab": [
@@ -11339,7 +11433,9 @@ window.unitData = {
           "label": "Long-Term Consequence",
           "detail": "Nearly three million desperate residents abandoned the Plains—many from Oklahoma, earning the nickname “Okies.” This Okie migration to California."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/igcse_edexcel_usa/lesson_8_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -11662,7 +11758,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_9_sA.mp3",
+          "studio_voice_label": "Hoover’s Defence of Rugged Indiv…"
         },
         {
           "id": "igcse_edexcel_usa_l9_src_b",
@@ -11679,7 +11777,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_9_sB.mp3",
+          "studio_voice_label": "Economists’ Open Letter on Smoot…"
         },
         {
           "id": "igcse_edexcel_usa_l9_src_c",
@@ -11696,7 +11796,9 @@ window.unitData = {
           "image": "/images/aqa_america_opportunity/l05_b2_bank_run_depression.jpg",
           "image_alt": "Crowds Outside the American Union Bank (1930) — archival source",
           "caption": "Crowds Outside the American Union Bank (1930)",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_9_sC.mp3",
+          "studio_voice_label": "Crowds Outside the American Unio…"
         },
         {
           "id": "igcse_edexcel_usa_l9_src_d",
@@ -11713,7 +11815,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_9_sD.mp3",
+          "studio_voice_label": "First World War Veteran at Anaco…"
         },
         {
           "id": "igcse_edexcel_usa_l9_src_e",
@@ -11730,7 +11834,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_9_sE.mp3",
+          "studio_voice_label": "Democratic Voter Leaving a 1932…"
         }
       ],
       "vocab": [
@@ -11935,12 +12041,12 @@ window.unitData = {
           "question": "What happened because of the Smoot-Hawley backlash?",
           "options": [
             "American exports doubled fast",
-            "World trade shrank sharply",
+            "Global trade collapsed sharply",
             "European debts vanished wholly",
             "Foreign banks rescued US farms"
           ],
           "correct": 1,
-          "answer": "World trade shrank sharply",
+          "answer": "Global trade collapsed sharply",
           "explanation": "Foreign tariffs blocked American grain and cars."
         },
         {
@@ -12702,7 +12808,9 @@ window.unitData = {
           "label": "Long-Term Consequence",
           "detail": "Democrat Franklin D. Roosevelt promised a bold New Deal and won forty-two of forty-eight states."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/igcse_edexcel_usa/lesson_9_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -13033,7 +13141,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_10_sA.mp3",
+          "studio_voice_label": "Roosevelt’s First Fireside Chat…"
         },
         {
           "id": "igcse_edexcel_usa_l10_src_b",
@@ -13050,7 +13160,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_10_sB.mp3",
+          "studio_voice_label": "CCC Recruit Writing Home to Ohio…"
         },
         {
           "id": "igcse_edexcel_usa_l10_src_c",
@@ -13067,7 +13179,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_10_sC.mp3",
+          "studio_voice_label": "Sharecropper Family on the AAA (…"
         },
         {
           "id": "igcse_edexcel_usa_l10_src_d",
@@ -13084,7 +13198,9 @@ window.unitData = {
           "image": "/images/aqa_america_opportunity/l06_cameo_nra_blue_eagle.jpg",
           "image_alt": "NRA Blue Eagle Emblem (1933) — archival source",
           "caption": "NRA Blue Eagle Emblem (1933)",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_10_sD.mp3",
+          "studio_voice_label": "NRA Blue Eagle Emblem (1933)"
         },
         {
           "id": "igcse_edexcel_usa_l10_src_e",
@@ -13101,7 +13217,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_10_sE.mp3",
+          "studio_voice_label": "Tennessee Valley Farmer on Elect…"
         }
       ],
       "vocab": [
@@ -14073,7 +14191,9 @@ window.unitData = {
           "label": "Long-Term Consequence",
           "detail": "Together, the Hundred Days balanced three aims: relief, recovery, and reform ."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/igcse_edexcel_usa/lesson_10_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_11",
@@ -14405,7 +14525,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_11_sA.mp3",
+          "studio_voice_label": "US Unemployment Statistics (1929…"
         },
         {
           "id": "igcse_edexcel_usa_l11_src_b",
@@ -14422,7 +14544,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_11_sB.mp3",
+          "studio_voice_label": "Mary McLeod Bethune on Black New…"
         },
         {
           "id": "igcse_edexcel_usa_l11_src_c",
@@ -14439,7 +14563,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_11_sC.mp3",
+          "studio_voice_label": "Female Office Worker on Lower NR…"
         },
         {
           "id": "igcse_edexcel_usa_l11_src_d",
@@ -14456,7 +14582,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_11_sD.mp3",
+          "studio_voice_label": "Navajo Council Member on the Ind…"
         },
         {
           "id": "igcse_edexcel_usa_l11_src_e",
@@ -14473,7 +14601,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_11_sE.mp3",
+          "studio_voice_label": "Roosevelt’s “Arsenal of Democrac…"
         }
       ],
       "vocab": [
@@ -15445,7 +15575,9 @@ window.unitData = {
           "label": "Long-Term Consequence",
           "detail": "On 7 December 1941, Japan bombed Pearl Harbor, pulling the United States directly into the Second World War ."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/igcse_edexcel_usa/lesson_11_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_12",
@@ -15763,7 +15895,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_12_sA.mp3",
+          "studio_voice_label": "Retired Widow Receiving Early So…"
         },
         {
           "id": "igcse_edexcel_usa_l12_src_b",
@@ -15780,7 +15914,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_12_sB.mp3",
+          "studio_voice_label": "Flint Sit-Down Striker on the Wa…"
         },
         {
           "id": "igcse_edexcel_usa_l12_src_c",
@@ -15797,7 +15933,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_12_sC.mp3",
+          "studio_voice_label": "American Liberty League Critique…"
         },
         {
           "id": "igcse_edexcel_usa_l12_src_d",
@@ -15814,7 +15952,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_12_sD.mp3",
+          "studio_voice_label": "Huey Long’s “Share Our Wealth” A…"
         },
         {
           "id": "igcse_edexcel_usa_l12_src_e",
@@ -15831,7 +15971,9 @@ window.unitData = {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/igcse_edexcel_usa/lesson_12_sE.mp3",
+          "studio_voice_label": "Supreme Court Ruling on the Sche…"
         }
       ],
       "vocab": [
@@ -16803,7 +16945,9 @@ window.unitData = {
           "label": "Long-Term Consequence",
           "detail": "In May 1935’s Schechter case (the “Sick Chicken” case), conservative judges ruled the NRA unconstitutional because federal rules overstepped."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/igcse_edexcel_usa/lesson_12_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ]
 }

@@ -259,7 +259,9 @@ export default {
           "teacher_notes": "Ask pupils which half grabs attention first from the back pew. Class Discussion: Would standing under this painting feel frightening, fair, or both?",
           "target_stage": 1,
           "evidential_move": "Reading visual sermons for non-readers",
-          "story_bridge": "Sets the Fear & Warning baseline tested by Sources B–E."
+          "story_bridge": "Sets the Fear & Warning baseline tested by Sources B–E.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l1_parish_faith_calendars_sA.mp3",
+          "studio_voice_label": "Doom Painting"
         },
         {
           "id": "mlw_l1_src_b",
@@ -279,7 +281,9 @@ export default {
           "teacher_notes": "Point out that this is a rich French duke’s book, not a peasant’s cottage wall. Class Discussion: What might ordinary English villagers see differently about August harvest?",
           "target_stage": 2,
           "evidential_move": "Checking provenance of elite calendar art",
-          "story_bridge": "Shows how the liturgical year framed farm work and noble leisure."
+          "story_bridge": "Shows how the liturgical year framed farm work and noble leisure.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l1_parish_faith_calendars_sB.mp3",
+          "studio_voice_label": "Très Riches Heures"
         },
         {
           "id": "mlw_l1_src_c",
@@ -299,7 +303,9 @@ export default {
           "teacher_notes": "Highlight that these are everyday village budgets, not royal orders. Class Discussion: Why does a receipt for mending a bell challenge stereotypes about passive peasants?",
           "target_stage": 3,
           "evidential_move": "Recovering ordinary financial agency",
-          "story_bridge": "Proves the church acted as a community-owned space."
+          "story_bridge": "Proves the church acted as a community-owned space.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l1_parish_faith_calendars_sC.mp3",
+          "studio_voice_label": "Model Summary of English Churchw…"
         },
         {
           "id": "mlw_l1_src_d",
@@ -319,7 +325,9 @@ export default {
           "teacher_notes": "Note the mix of practical road repair and spiritual hope. Class Discussion: Does this will sound driven by terror, affection for the village, or a blend of both?",
           "target_stage": 4,
           "evidential_move": "Connecting charity and purgatory belief",
-          "story_bridge": "Balances Doom fear with everyday generosity."
+          "story_bridge": "Balances Doom fear with everyday generosity.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l1_parish_faith_calendars_sD.mp3",
+          "studio_voice_label": "Ordinary Bequest to a Village Li…"
         },
         {
           "id": "mlw_l1_src_e",
@@ -339,7 +347,9 @@ export default {
           "teacher_notes": "Show how misericords flip up like secret shelves. Class Discussion: Why might historians miss medieval humour if they read only sermons?",
           "target_stage": 4,
           "evidential_move": "Using everyday craft to test stereotypes",
-          "story_bridge": "Completes the contrast with Source A’s fiery Doom mural."
+          "story_bridge": "Completes the contrast with Source A’s fiery Doom mural.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l1_parish_faith_calendars_sE.mp3",
+          "studio_voice_label": "Carved Oak Swan Misericord"
         }
       ],
       "comprehension": [
@@ -982,7 +992,9 @@ export default {
           "Colour, Craft & Shrines",
           "Fear Beside Belonging"
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/medieval_lives_and_wars/l1_parish_faith_calendars_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l2_medieval_women_agency",
@@ -1256,7 +1268,9 @@ export default {
           "teacher_notes": "Notice she stands alone inside the arch rather than behind a king. Class Discussion: Why might a medieval queen invest money in fine prayer books?",
           "target_stage": 1,
           "evidential_move": "Reading noble patronage clues",
-          "story_bridge": "Introduces royal female power before turning to towns and manors."
+          "story_bridge": "Introduces royal female power before turning to towns and manors.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l2_medieval_women_agency_sA.mp3",
+          "studio_voice_label": "Donor Portrait (c. 1185)"
         },
         {
           "id": "mlw_l2_src_b",
@@ -1276,7 +1290,9 @@ export default {
           "teacher_notes": "Ask pupils to spot her clever word-choice (“no pulpit”). Class Discussion: Was Margery brave, reckless, or politically smart?",
           "target_stage": 2,
           "evidential_move": "Analysing spoken strategy under pressure",
-          "story_bridge": "Contrasts urban spiritual voice with Eleanor’s crown power."
+          "story_bridge": "Contrasts urban spiritual voice with Eleanor’s crown power.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l2_medieval_women_agency_sB.mp3",
+          "studio_voice_label": "The Book of Margery Kempe Before…"
         },
         {
           "id": "mlw_l2_src_c",
@@ -1296,7 +1312,9 @@ export default {
           "teacher_notes": "Notice she gives exact tactical reasoning about low ceilings! Class Discussion: What does this prove about who really managed gentry estates when husbands worked away?",
           "target_stage": 3,
           "evidential_move": "Inferring daily authority from letters",
-          "story_bridge": "Brings gentry household and legal agency vividly alive."
+          "story_bridge": "Brings gentry household and legal agency vividly alive.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l2_medieval_women_agency_sC.mp3",
+          "studio_voice_label": "Margaret Paston to John Paston I…"
         },
         {
           "id": "mlw_l2_src_d",
@@ -1316,7 +1334,9 @@ export default {
           "teacher_notes": "Check who paid artists to make these costly books. Class Discussion: How does surviving art skew whose voices we remember first?",
           "target_stage": 3,
           "evidential_move": "Evaluating representation gaps in art",
-          "story_bridge": "Warns pupils that elite sources hide most working women."
+          "story_bridge": "Warns pupils that elite sources hide most working women.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l2_medieval_women_agency_sD.mp3",
+          "studio_voice_label": "Royal Feast & Musicians"
         },
         {
           "id": "mlw_l2_src_e",
@@ -1336,7 +1356,9 @@ export default {
           "teacher_notes": "Point out the red mark highlighting Julian of Norwich, a famous woman thinker. Class Discussion: How much medieval history might still be missing because paper rotted or vanished?",
           "target_stage": 4,
           "evidential_move": "Testing archive survival bias",
-          "story_bridge": "Connects literacy, scribes, and modern discovery together."
+          "story_bridge": "Connects literacy, scribes, and modern discovery together.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l2_medieval_women_agency_sE.mp3",
+          "studio_voice_label": "Folio from The Book of Margery K…"
         }
       ],
       "comprehension": [
@@ -1990,7 +2012,9 @@ export default {
           "Ordinary Work & Survival",
           "Comparing Female Agency"
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/medieval_lives_and_wars/l2_medieval_women_agency_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l3_four_nations_wales_scotland",
@@ -2260,7 +2284,9 @@ export default {
           "teacher_notes": "Highlight that Peniarth MS 28 was small enough to carry between courts. Class Discussion: Why might English conquerors want to wipe out native laws first?",
           "target_stage": 1,
           "evidential_move": "Challenging Anglocentric “empty land” myths",
-          "story_bridge": "Establishes Welsh legal sovereignty prior to 1282."
+          "story_bridge": "Establishes Welsh legal sovereignty prior to 1282.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l3_four_nations_wales_scotland_sA.mp3",
+          "studio_voice_label": "Cyfraith Hywel (c. 1250)"
         },
         {
           "id": "mlw_l3_src_b",
@@ -2280,7 +2306,9 @@ export default {
           "teacher_notes": "Note Edward calls conquest “God’s grace” — check royal tone! Class Discussion: How would a Welsh judge reading this feel compared with an English sheriff?",
           "target_stage": 2,
           "evidential_move": "Evaluating conqueror justification language",
-          "story_bridge": "Shows law working alongside castles to lock down Wales."
+          "story_bridge": "Shows law working alongside castles to lock down Wales.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l3_four_nations_wales_scotland_sB.mp3",
+          "studio_voice_label": "The Statute of Rhuddlan"
         },
         {
           "id": "mlw_l3_src_c",
@@ -2300,7 +2328,9 @@ export default {
           "teacher_notes": "Link this straight to L3’s coastal map of Conwy, Caernarfon, and Harlech. Class Discussion: Why was building sea castles much harder to copy deep inside northern Scotland?",
           "target_stage": 2,
           "evidential_move": "Connecting geography and logistics",
-          "story_bridge": "Visualises the physical engineering behind conquest."
+          "story_bridge": "Visualises the physical engineering behind conquest.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l3_four_nations_wales_scotland_sC.mp3",
+          "studio_voice_label": "Rhuddlan Castle Ruins"
         },
         {
           "id": "mlw_l3_src_d",
@@ -2320,7 +2350,9 @@ export default {
           "teacher_notes": "Point out the hanging wax seals of dozens of nobles. Class Discussion: Do you think ordinary Scottish farmers shared the nobles’ exact view of “freedom”?",
           "target_stage": 3,
           "evidential_move": "Reading diplomacy as a weapon",
-          "story_bridge": "Pairs ink with Bannockburn spears."
+          "story_bridge": "Pairs ink with Bannockburn spears.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l3_four_nations_wales_scotland_sD.mp3",
+          "studio_voice_label": "The Declaration of Arbroath"
         },
         {
           "id": "mlw_l3_src_e",
@@ -2340,7 +2372,9 @@ export default {
           "teacher_notes": "Note the original letter rests in Paris today — proving international links! Class Discussion: What makes a country independent beyond winning one fight?",
           "target_stage": 4,
           "evidential_move": "Testing long-term state vision",
-          "story_bridge": "Shows Four Nations aspirations stretched far past 1284."
+          "story_bridge": "Shows Four Nations aspirations stretched far past 1284.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l3_four_nations_wales_scotland_sE.mp3",
+          "studio_voice_label": "Owain Glyndŵr’s Pennal Letter (3…"
         }
       ],
       "comprehension": [
@@ -2966,7 +3000,9 @@ export default {
           "Arbroath 1320 & Pennal 1406",
           "Weighing Causes of Freedom"
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/medieval_lives_and_wars/l3_four_nations_wales_scotland_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l4_hundred_years_war_joan",
@@ -3232,7 +3268,9 @@ export default {
           "teacher_notes": "Point out sixpence was a good daily wage — higher than a ploughman’s! Class Discussion: Who deserves more credit for Agincourt: Henry V’s speech or the paid clerks and archers?",
           "target_stage": 1,
           "evidential_move": "Reading administrative evidence for warfare",
-          "story_bridge": "Replaces chivalric myths with real logistics."
+          "story_bridge": "Replaces chivalric myths with real logistics.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l4_hundred_years_war_joan_sA.mp3",
+          "studio_voice_label": "1415 Agincourt Indenture Summary…"
         },
         {
           "id": "mlw_l4_src_b",
@@ -3252,7 +3290,9 @@ export default {
           "teacher_notes": "Compare Source B directly with Source A. Class Discussion: Why do victory songs leave ordinary soldiers and muddy fields out of the chorus?",
           "target_stage": 2,
           "evidential_move": "Auditing celebratory tone and omission",
-          "story_bridge": "Shows how memory turned logistics into myth."
+          "story_bridge": "Shows how memory turned logistics into myth.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l4_hundred_years_war_joan_sB.mp3",
+          "studio_voice_label": "The Agincourt Carol Manuscript (…"
         },
         {
           "id": "mlw_l4_src_c",
@@ -3272,7 +3312,9 @@ export default {
           "teacher_notes": "Pair with Source B for contrasting perspectives. Class Discussion: Why is a French town dweller’s diary essential when judging whether English wins were “glorious”?",
           "target_stage": 3,
           "evidential_move": "Balancing national triumph with civilian cost",
-          "story_bridge": "Sets the stage for why Joan’s arrival mattered so deeply."
+          "story_bridge": "Sets the stage for why Joan’s arrival mattered so deeply.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l4_hundred_years_war_joan_sC.mp3",
+          "studio_voice_label": "Journal of a Bourgeois of Paris…"
         },
         {
           "id": "mlw_l4_src_d",
@@ -3292,7 +3334,9 @@ export default {
           "teacher_notes": "Note the artist never met Joan in person and drew from rumour! Class Discussion: What makes this sketch still priceless despite being inaccurate about her hair or dress?",
           "target_stage": 4,
           "evidential_move": "Evaluating contemporary rumour vs real letter",
-          "story_bridge": "Connects Joan straight back to Enquiry 2’s female agency."
+          "story_bridge": "Connects Joan straight back to Enquiry 2’s female agency.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l4_hundred_years_war_joan_sD.mp3",
+          "studio_voice_label": "Joan of Arc"
         },
         {
           "id": "mlw_l4_src_e",
@@ -3312,7 +3356,9 @@ export default {
           "teacher_notes": "Notice the gold leaf celebrating a girl burned twenty-five years earlier. Class Discussion: Who gets to decide whether a wartime fighter is called a criminal or a hero?",
           "target_stage": 4,
           "evidential_move": "Tracking reputation change across power shifts",
-          "story_bridge": "Prepares Year 7 directly for Enquiry 5’s Tudor propaganda audit."
+          "story_bridge": "Prepares Year 7 directly for Enquiry 5’s Tudor propaganda audit.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l4_hundred_years_war_joan_sE.mp3",
+          "studio_voice_label": "Joan of Arc in Armour"
         }
       ],
       "comprehension": [
@@ -3947,7 +3993,9 @@ export default {
           "Rouen Trial & Cannons 1453",
           "Significance Past 1453"
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/medieval_lives_and_wars/l4_hundred_years_war_joan_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l5_wars_of_roses_bosworth",
@@ -4231,7 +4279,9 @@ export default {
           "teacher_notes": "Spot how both sides used art and chronicles during war. Class Discussion: Can a writer close to the event still leave out secrets on purpose?",
           "target_stage": 1,
           "evidential_move": "Weighing proximity and caution in chronicles",
-          "story_bridge": "Sets a contemporary baseline before Tudor hindsight."
+          "story_bridge": "Sets a contemporary baseline before Tudor hindsight.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l5_wars_of_roses_bosworth_sA.mp3",
+          "studio_voice_label": "Battle of Barnet Miniature (c. 1…"
         },
         {
           "id": "mlw_l5_src_b",
@@ -4251,7 +4301,9 @@ export default {
           "teacher_notes": "Compare More’s quote against the panel painting beside it (notice right vs left shoulder!). Class Discussion: Why might a clever author link ugliness directly to cruelty?",
           "target_stage": 2,
           "evidential_move": "Spotting hindsight bias in Tudor histories",
-          "story_bridge": "Anchors the Traditional View inside our Historian Audit."
+          "story_bridge": "Anchors the Traditional View inside our Historian Audit.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l5_wars_of_roses_bosworth_sB.mp3",
+          "studio_voice_label": "Richard III Panel (Early 16th C.…"
         },
         {
           "id": "mlw_l5_src_c",
@@ -4271,7 +4323,9 @@ export default {
           "teacher_notes": "Remind pupils archaeology works like crime-scene mapping. Class Discussion: Does finding a boar badge prove who killed the princes in the Tower?",
           "target_stage": 3,
           "evidential_move": "Distinguishing what objects can and cannot prove",
-          "story_bridge": "Demonstrates how science updates textbook certainty."
+          "story_bridge": "Demonstrates how science updates textbook certainty.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l5_wars_of_roses_bosworth_sC.mp3",
+          "studio_voice_label": "Bosworth Survey Findings"
         },
         {
           "id": "mlw_l5_src_d",
@@ -4291,7 +4345,9 @@ export default {
           "teacher_notes": "Notice the engraved motto “Loyaulte me lie” (“Loyalty binds me”) along the tomb plinth. Class Discussion: Does disproving a myth about his arm automatically make Richard innocent?",
           "target_stage": 4,
           "evidential_move": "Weighing nuance instead of hero/villain swaps",
-          "story_bridge": "Directly tests the Modern View fairly."
+          "story_bridge": "Directly tests the Modern View fairly.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l5_wars_of_roses_bosworth_sD.mp3",
+          "studio_voice_label": "Richard III’s Tomb"
         },
         {
           "id": "mlw_l5_src_e",
@@ -4311,7 +4367,9 @@ export default {
           "teacher_notes": "Point straight ahead to Year 8 Monarchy, Religion & Power L1 (1517). Class Discussion: Why was calm stability Henry VII’s biggest gift to his teenage son?",
           "target_stage": 4,
           "evidential_move": "Connecting medieval exit to Tudor opening",
-          "story_bridge": "Hands off seamlessly into Year 8 Reformation unit."
+          "story_bridge": "Hands off seamlessly into Year 8 Reformation unit.",
+          "studio_audio": "/audio/sources/medieval_lives_and_wars/l5_wars_of_roses_bosworth_sE.mp3",
+          "studio_voice_label": "Portrait of King Henry VII"
         }
       ],
       "comprehension": [
@@ -4962,7 +5020,9 @@ export default {
           "Leicester Dig & 1485–1517",
           "Weighing Both Views"
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/medieval_lives_and_wars/l5_wars_of_roses_bosworth_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ],
   "guided_reading": [

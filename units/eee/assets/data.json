@@ -2643,33 +2643,6 @@
               "target_stage": 3,
               "evidential_move": "Encodes Calculated Ambiguity In Worship",
               "story_bridge": "Once the bill passed, this revised English prayer book deliberately blended Protestant and Catholic wording to hold parishes together."
-            },
-            {
-              "id": "eee_l2_source_d",
-              "letter": "D",
-              "title": "Source D: Passing the Act of Uniformity in the House of Lords (April 1559)",
-              "caption": "Sir William Cecil's confidential memorandum calculating the required votes in the House of Lords to pass the controversial 1559 Act of Uniformity despite Catholic episcopal opposition.",
-              "desc": "Cecil's parliamentary management notes for the Elizabethan Religious Settlement.",
-              "provenance": "Summary of parliamentary records and Privy Council proceedings on the 1559 Uniformity Bill (April 1559).",
-              "citation": "Parliamentary & Privy Council records, April 1559.",
-              "source_context": "Drafted by Queen Elizabeth I’s Principal Secretary Sir William Cecil during the Easter 1559 parliamentary session at Westminster, while the Catholic bishops appointed by Mary I seated in the House of Lords opposed the government’s new religious bills.",
-              "context": "Drafted by Queen Elizabeth I’s Principal Secretary Sir William Cecil during the Easter 1559 parliamentary session at Westminster, while the Catholic bishops appointed by Mary I seated in the House of Lords opposed the government’s new religious bills.",
-              "question_badge": "Author's Purpose",
-              "question_type": "Author's Purpose",
-              "model_answer": "The narrow 21–18 margin in the House of Lords—secured only while two leading Catholic bishops were held in the Tower—shows that Elizabeth’s Protestant settlement faced fierce conservative opposition and was far from guaranteed in 1559.",
-              "teacher_notes": {
-                "source_context": "The House of Lords was dominated by Catholic peers and Mary I's bishops. By imprisoning Bishops White and Watson in the Tower and obtaining the decisive abstention of the Abbot of Westminster, Cecil engineered a narrow three-vote victory for Protestant liturgy. **Class Discussion:** How does Cecil's tactical imprisonment of two Catholic bishops demonstrate that the Elizabethan Settlement was established through political coercion rather than parliamentary consensus?",
-                "hinge_question": "How does Cecil's parliamentary strategy reveal the intense resistance the Elizabethan Settlement faced in the House of Lords?"
-              },
-              "type": "written",
-              "text": "In April 1559, the Bill of Uniformity faced intense opposition from Catholic bishops appointed by Mary and conservative peers in the House of Lords. Following the Westminster Disputation, Bishops White of Winchester and Watson of Lincoln were committed to the Tower of London for defiance; with them absent, the bill narrowly passed the Lords by 21 votes to 18.",
-              "question": "What does Source D reveal about the fragility of the 1559 Religious Settlement in Parliament?",
-              "studio_audio": "/audio/sources/eee/lesson_1_2_sD.mp3",
-              "studio_voice_label": "Passing the Act of Uniformity in…",
-              "target_stage": 3,
-              "evidential_move": "Reveals Narrow Margins In Lords",
-              "story_bridge": "Cecil's private notes expose the political manoeuvring needed to push the 1559 Act of Uniformity through a hostile House of Lords.",
-              "text_type": "summary"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Alongside royal control, Parliament passed the **Act of Uniformity** in May 1559 to set one standard service in every parish. All churches had to use a revised English **Book of Common Prayer**, and every subject had to attend Sunday worship. Anyone absent paid a **one shilling** (twelve pence) fine each week as a **recusant**, given to the parish poor.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To win over moderates who accepted the Oath, the prayer book blended Protestant and Catholic communion words. Worshippers could treat bread and wine either as Christ’s real body or as a simple memorial meal. Meanwhile, church rules kept traditional robes and ornaments, reassuring country parishes.</p>",
@@ -2722,7 +2695,35 @@
           "image_alt": "The Ermine Portrait of Queen Elizabeth I (1585, Hatfield House), showing the Queen in a jewel-studded black gown holding an olive branch of peace with a crowned white ermine resting on her sleeve beside the sword of state",
           "caption": "The Ermine Portrait of Queen Elizabeth I (1585, attributed to William Segar, Hatfield House): Depicting Elizabeth holding an olive branch of peace beside the sword of state and a crowned white ermine symbolising spotless royal purity.",
           "isReversed": true,
-          "sources": [],
+          "sources": [
+            {
+              "id": "eee_l2_source_d",
+              "letter": "D",
+              "title": "Source D: Passing the Act of Uniformity in the House of Lords (April 1559)",
+              "caption": "Sir William Cecil's confidential memorandum calculating the required votes in the House of Lords to pass the controversial 1559 Act of Uniformity despite Catholic episcopal opposition.",
+              "desc": "Cecil's parliamentary management notes for the Elizabethan Religious Settlement.",
+              "provenance": "Summary of parliamentary records and Privy Council proceedings on the 1559 Uniformity Bill (April 1559).",
+              "citation": "Parliamentary & Privy Council records, April 1559.",
+              "source_context": "Drafted by Queen Elizabeth I’s Principal Secretary Sir William Cecil during the Easter 1559 parliamentary session at Westminster, while the Catholic bishops appointed by Mary I seated in the House of Lords opposed the government’s new religious bills.",
+              "context": "Drafted by Queen Elizabeth I’s Principal Secretary Sir William Cecil during the Easter 1559 parliamentary session at Westminster, while the Catholic bishops appointed by Mary I seated in the House of Lords opposed the government’s new religious bills.",
+              "question_badge": "Author's Purpose",
+              "question_type": "Author's Purpose",
+              "model_answer": "The narrow 21–18 margin in the House of Lords—secured only while two leading Catholic bishops were held in the Tower—shows that Elizabeth’s Protestant settlement faced fierce conservative opposition and was far from guaranteed in 1559.",
+              "teacher_notes": {
+                "source_context": "The House of Lords was dominated by Catholic peers and Mary I's bishops. By imprisoning Bishops White and Watson in the Tower and obtaining the decisive abstention of the Abbot of Westminster, Cecil engineered a narrow three-vote victory for Protestant liturgy. **Class Discussion:** How does Cecil's tactical imprisonment of two Catholic bishops demonstrate that the Elizabethan Settlement was established through political coercion rather than parliamentary consensus?",
+                "hinge_question": "How does Cecil's parliamentary strategy reveal the intense resistance the Elizabethan Settlement faced in the House of Lords?"
+              },
+              "type": "written",
+              "text": "In April 1559, the Bill of Uniformity faced intense opposition from Catholic bishops appointed by Mary and conservative peers in the House of Lords. Following the Westminster Disputation, Bishops White of Winchester and Watson of Lincoln were committed to the Tower of London for defiance; with them absent, the bill narrowly passed the Lords by 21 votes to 18.",
+              "question": "What does Source D reveal about the fragility of the 1559 Religious Settlement in Parliament?",
+              "studio_audio": "/audio/sources/eee/lesson_1_2_sD.mp3",
+              "studio_voice_label": "Passing the Act of Uniformity in…",
+              "target_stage": 4,
+              "evidential_move": "Reveals Narrow Margins In Lords",
+              "story_bridge": "Cecil's private notes expose the political manoeuvring needed to push the 1559 Act of Uniformity through a hostile House of Lords.",
+              "text_type": "summary"
+            }
+          ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In summer 1559, Sir William Cecil issued fifty-seven **Royal Injunctions** giving parish clergy clear rules to run Elizabeth’s religious settlement. Licensed preachers had to defend royal supremacy four times a year and reject papal rule. Every parish also had to place an **English Bible** in church alongside plain scripture guides.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> To curb traditional Catholic devotion, the Injunctions banned **pilgrimages**, ‘feigned’ miracles, and burning candles before carved statues. Yet Elizabeth kept church hymns, kneeling for prayer, and the white linen **surplice** worn by priests. Nationwide **Royal Visitations** soon inspected church districts to check how priests ran services.</p>",
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In summer 1559, Sir William Cecil issued fifty-seven **Royal Injunctions** giving parish clergy clear rules to run Elizabeth’s religious settlement. Licensed preachers had to defend royal supremacy four times a year and reject papal rule. Every parish also had to place an **English Bible** in church alongside plain scripture guides.</p>",
@@ -3195,7 +3196,7 @@
           "question": "What does Source D reveal about the fragility of the 1559 Religious Settlement in Parliament?",
           "studio_audio": "/audio/sources/eee/lesson_1_2_sD.mp3",
           "studio_voice_label": "Passing the Act of Uniformity in…",
-          "target_stage": 3,
+          "target_stage": 4,
           "evidential_move": "Reveals Narrow Margins In Lords",
           "story_bridge": "Cecil's private notes expose the political manoeuvring needed to push the 1559 Act of Uniformity through a hostile House of Lords.",
           "text_type": "summary"
@@ -6765,7 +6766,35 @@
           "theme_heading": "The Murder of Lord Darnley",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Mary’s sudden flight followed scandal and bloodshed in Scotland. In 1565 she wed her cousin **Lord Darnley (Henry Stuart)** and soon bore a son, **James**, strengthening her Tudor succession claim. Yet the marriage quickly soured into hatred, and in 1567 Darnley was murdered at Kirk o’ Field in suspicious circumstances.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Scottish shock turned to fury three months later when Mary married the chief suspect, the ambitious **Earl of Bothwell**. Convinced Mary had helped kill her husband, Protestant Scottish lords raised an army against the couple. As her troops deserted, Mary surrendered to the rebel lords in June 1567.</p>",
           "level_4": "In February 1567, Mary's unpopular husband Lord Darnley was murdered at Kirk o' Field. When Mary married the chief suspect, the Earl of Bothwell, Scottish nobles rebelled against her.",
-          "sources": [],
+          "sources": [
+            {
+              "id": "eee_l4_source_b",
+              "letter": "B",
+              "title": "Source B: Mary’s Abdication at Lochleven Castle (24 July 1567)",
+              "caption": "Official deed of abdication signed under duress by Mary Stuart at Lochleven Castle on 24 July 1567, renouncing the Scottish throne in favour of her infant son James VI.",
+              "desc": "Deed of abdication signed by Mary, Queen of Scots at Lochleven Castle on 24 July 1567.",
+              "provenance": "Summary of the Deed of Abdication signed by Mary, Queen of Scots at Lochleven Castle, 24 July 1567 (Scottish parliamentary records).",
+              "citation": "Deed of Abdication, Lochleven Castle, 24 July 1567.",
+              "source_context": "The Guise family was the most militant Catholic faction in France. English Protestants feared that Mary Stuart would act as a puppet for her French Guise uncles, who possessed the military resources to invade England from Scotland.",
+              "context": "",
+              "question_badge": "Historical Evidence",
+              "question_type": "Historical Evidence",
+              "model_answer": "Source B was signed under direct duress while Mary was imprisoned on an island in Lochleven Castle, with Lord Lindsay threatening to cut her throat unless she signed away her crown.",
+              "teacher_notes": {
+                "source_context": "Following the scandal of her marriage to Bothwell (the prime suspect in Darnley's murder), Protestant Scottish confederate lords imprisoned Mary in Lochleven Castle and forced her signature. Mary immediately revoked her abdication upon escaping from the island in May 1568. **Class Discussion:** Why did Mary's forced abdication create a dangerous constitutional dilemma for Queen Elizabeth when Mary fled across the Solway Firth into England?",
+                "hinge_question": "How did Mary Stuart's blood ties to the powerful French Guise family amplify English Protestant fears of a Continental invasion?"
+              },
+              "type": "written",
+              "text": "Signed while Mary was held prisoner on Lochleven island by rebel Scottish Protestant lords, the deed formally stated that sickness and weariness of rule led Mary to resign the Scottish Crown to her infant son, James VI, and appoint her Protestant half-brother, the Earl of Moray, as Regent. Mary later insisted she signed only under threat to her life.",
+              "question": "How does the provenance of Source B undermine its reliability as evidence that Mary Stuart freely renounced the Scottish Crown?",
+              "studio_audio": "/audio/sources/eee/lesson_1_4_sB.mp3",
+              "studio_voice_label": "Mary’s Abdication at Lochleven C…",
+              "target_stage": 2,
+              "evidential_move": "Tests Coerced Consent Under Imprisonment",
+              "story_bridge": "Signed while locked inside Lochleven Castle, this 1567 abdication deed launched the bitter Scottish struggle that drove Mary across the Solway Firth.",
+              "text_type": "summary"
+            }
+          ],
           "image": "/images/eee/kt1/kirk_o_field_darnley_1567.jpg",
           "image_alt": "Contemporary 1567 bird’s-eye ink and wash drawing of the Kirk o’ Field murder scene in Edinburgh.",
           "caption": "Contemporary Eyewitness Sketch of Kirk o’ Field, Edinburgh (1567, The National Archives): Depicting the ruined house after the gunpowder blast, Lord Darnley’s body in the garden, and infant James praying for justice.",
@@ -6817,33 +6846,6 @@
               "evidential_move": "Frames Elizabeth's Impossible Diplomatic Trap",
               "story_bridge": "Mary's May 1568 plea from Carlisle forced Elizabeth into the exact dilemma between restoring her, freeing her to France, or detaining her.",
               "text_type": "verbatim"
-            },
-            {
-              "id": "eee_l4_source_b",
-              "letter": "B",
-              "title": "Source B: Mary’s Abdication at Lochleven Castle (24 July 1567)",
-              "caption": "Official deed of abdication signed under duress by Mary Stuart at Lochleven Castle on 24 July 1567, renouncing the Scottish throne in favour of her infant son James VI.",
-              "desc": "Deed of abdication signed by Mary, Queen of Scots at Lochleven Castle on 24 July 1567.",
-              "provenance": "Summary of the Deed of Abdication signed by Mary, Queen of Scots at Lochleven Castle, 24 July 1567 (Scottish parliamentary records).",
-              "citation": "Deed of Abdication, Lochleven Castle, 24 July 1567.",
-              "source_context": "The Guise family was the most militant Catholic faction in France. English Protestants feared that Mary Stuart would act as a puppet for her French Guise uncles, who possessed the military resources to invade England from Scotland.",
-              "context": "",
-              "question_badge": "Historical Evidence",
-              "question_type": "Historical Evidence",
-              "model_answer": "Source B was signed under direct duress while Mary was imprisoned on an island in Lochleven Castle, with Lord Lindsay threatening to cut her throat unless she signed away her crown.",
-              "teacher_notes": {
-                "source_context": "Following the scandal of her marriage to Bothwell (the prime suspect in Darnley's murder), Protestant Scottish confederate lords imprisoned Mary in Lochleven Castle and forced her signature. Mary immediately revoked her abdication upon escaping from the island in May 1568. **Class Discussion:** Why did Mary's forced abdication create a dangerous constitutional dilemma for Queen Elizabeth when Mary fled across the Solway Firth into England?",
-                "hinge_question": "How did Mary Stuart's blood ties to the powerful French Guise family amplify English Protestant fears of a Continental invasion?"
-              },
-              "type": "written",
-              "text": "Signed while Mary was held prisoner on Lochleven island by rebel Scottish Protestant lords, the deed formally stated that sickness and weariness of rule led Mary to resign the Scottish Crown to her infant son, James VI, and appoint her Protestant half-brother, the Earl of Moray, as Regent. Mary later insisted she signed only under threat to her life.",
-              "question": "How does the provenance of Source B undermine its reliability as evidence that Mary Stuart freely renounced the Scottish Crown?",
-              "studio_audio": "/audio/sources/eee/lesson_1_4_sB.mp3",
-              "studio_voice_label": "Mary’s Abdication at Lochleven C…",
-              "target_stage": 3,
-              "evidential_move": "Tests Coerced Consent Under Imprisonment",
-              "story_bridge": "Signed while locked inside Lochleven Castle, this 1567 abdication deed launched the bitter Scottish struggle that drove Mary across the Solway Firth.",
-              "text_type": "summary"
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Locked inside Lochleven Castle, Mary was forced in July 1567 to give up her crown to her infant son **James**. Her Protestant half-brother ruled Scotland as Regent. In May 1568, Mary escaped captivity, raised a small army, lost at **Langside** near Glasgow, and fled south to England seeking Elizabeth’s aid.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Her arrival trapped **relations between Elizabeth and Mary** in an impossible choice. Sending English troops to restore a Catholic queen would wreck England’s friendship with Protestant Scotland. Yet executing a fellow anointed queen risked outrage, letting her reach France invited invasion, and keeping her in England invited Catholic plots.</p>",
@@ -7456,7 +7458,7 @@
           "question": "How does the provenance of Source B undermine its reliability as evidence that Mary Stuart freely renounced the Scottish Crown?",
           "studio_audio": "/audio/sources/eee/lesson_1_4_sB.mp3",
           "studio_voice_label": "Mary’s Abdication at Lochleven C…",
-          "target_stage": 3,
+          "target_stage": 2,
           "evidential_move": "Tests Coerced Consent Under Imprisonment",
           "story_bridge": "Signed while locked inside Lochleven Castle, this 1567 abdication deed launched the bitter Scottish struggle that drove Mary across the Solway Firth.",
           "text_type": "summary"
@@ -10886,7 +10888,35 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By 1580, **King Philip II** had seized **Portugal**, gaining Lisbon’s deep Atlantic harbour and powerful ocean warships. Furious over Drake’s Pacific raids, Philip demanded that Elizabeth return the stolen silver and execute Drake as a common pirate. Instead, in 1581, Elizabeth boarded the ***Golden Hind*** at Deptford to give a bold public reply.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> **Knighting Francis Drake** openly on his flagship’s deck turned a wanted raider into an English hero. Elizabeth also kept sending money to keep **Dutch Protestant rebels** fighting Spain. To Philip II, honouring Drake proved Elizabeth backed **privateering** and **the activities of Drake**, turning trade disputes into a royal insult.</p>",
           "level_4": "In 1581, Elizabeth knighted Drake on the Golden Hind, infuriating Philip II. Meanwhile, Spain annexed Portugal and advanced across the Netherlands under the Duke of Parma.",
           "isReversed": true,
-          "sources": [],
+          "sources": [
+            {
+              "id": "eee_l6_source_d",
+              "letter": "D",
+              "title": "Source D: Philip II’s Decision for the ‘Enterprise of England’ (1585–86)",
+              "caption": "Spanish strategic shift after Elizabeth signed the 1585 Treaty of Nonsuch and Drake raided Spanish Caribbean ports.",
+              "desc": "Confidential military dispatch from the Duke of Parma warning Philip II of shallow Flemish ports, January 1588.",
+              "provenance": "Summary of Spanish royal council deliberations following the Anglo-Dutch Treaty of Nonsuch, 1585–86 (Spanish State Archives).",
+              "citation": "Spanish royal council records, 1585–86.",
+              "source_context": "Following the 1585 Treaty of Nonsuch and Drake’s 1585–86 Caribbean raids, Philip II concluded that England could no longer be deterred through diplomacy alone and ordered preparations for a combined naval and military invasion.",
+              "context": "",
+              "question_badge": "Author's Purpose",
+              "question_type": "Author's Purpose",
+              "model_answer": "Open English military intervention in the Netherlands convinced Philip II that he could not defeat the Dutch rebels or protect Spain’s treasure empire unless he first overthrew Elizabeth through a direct invasion.",
+              "teacher_notes": {
+                "source_context": "Following the 1585 Treaty of Nonsuch and Drake’s 1585–86 Caribbean raids, Philip II concluded that England could no longer be deterred through diplomacy alone and ordered preparations for a combined naval and military invasion. **Class Discussion:** How did Parma's brutal reconquest of Dutch cities like Antwerp compel Elizabeth to sign the 1585 Treaty of Nonsuch?",
+                "hinge_question": "How did Parma's brutal reconquest of Dutch cities like Antwerp compel Elizabeth to sign the 1585 Treaty of Nonsuch?"
+              },
+              "type": "written",
+              "text": "After Elizabeth signed the Treaty of Nonsuch in August 1585 to send English troops to the Dutch rebels, Philip II treated England as an open enemy. Concluding he could never crush the Dutch Revolt while England funded rebels and raided Spanish treasure fleets, Philip began planning the \"Enterprise of England\"—combining a great Spanish fleet from Lisbon with the Duke of Parma’s veteran army in Flanders.",
+              "question": "Why did the 1585 Treaty of Nonsuch persuade Philip II to shift from cold hostility to planning an invasion of England?",
+              "studio_audio": "/audio/sources/eee/lesson_2_2_sD.mp3",
+              "studio_voice_label": "Philip II’s Decision for the ‘En…",
+              "target_stage": 4,
+              "evidential_move": "Confirms Strategic Limits Of Flanders",
+              "story_bridge": "See how Elizabeth’s 1585 intervention in the Netherlands pushed Philip II from covert plotting to preparing a full-scale invasion fleet.",
+              "text_type": "summary"
+            }
+          ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By 1580, **King Philip II** had seized **Portugal**, gaining Lisbon’s deep Atlantic harbour and powerful ocean warships. Furious over Drake’s Pacific raids, Philip demanded that Elizabeth return the stolen silver and execute Drake as a common pirate. Instead, in 1581, Elizabeth boarded the ***Golden Hind*** at Deptford to give a bold public reply.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> **Knighting Francis Drake** openly on his flagship’s deck turned a wanted raider into an English hero. Elizabeth also kept sending money to keep **Dutch Protestant rebels** fighting Spain. To Philip II, honouring Drake proved Elizabeth backed **privateering** and **the activities of Drake**, turning trade disputes into a royal insult.</p>",
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By 1580, Philip II had annexed **Portugal**, gaining Lisbon’s deep Atlantic harbour and oceangoing warships. Outraged by Drake’s Pacific raids, Philip demanded that Elizabeth return the silver and hang Drake as a pirate. Instead, in April 1581, Elizabeth boarded the **<em>Golden Hind</em>** at **Deptford** on the Thames to deliver a public answer.</p>",
@@ -10934,33 +10964,6 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Between 1581 and 1585, growing **political, religious, and commercial rivalry** pushed England and Spain towards open war. Spanish diplomats backed Catholic plots around Mary, Queen of Scots, while the **Duke of Parma** steadily recaptured Dutch rebel towns. Worse still, **William of Orange** was assassinated in July 1584, and in December 1584 Spain and the French Catholic League signed the **Treaty of Joinville**, uniting against Protestantism.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> With Dutch forces crumbling and **Antwerp** falling to Parma in 1585, Elizabeth’s policy of quiet loans had failed. If Philip II crushed the revolt, Spain would hold every deep-water port opposite southern England. By mid-1585, Elizabeth faced a stark choice: abandon Dutch Protestants or intervene directly and risk war.</p>",
           "level_4": "The assassination of William of Orange and the Franco-Spanish Treaty of Joinville in 1584 forced Elizabeth to act. In August 1585, she signed the Treaty of Nonsuch, committing troops and going to war with Spain.",
           "sources": [
-            {
-              "id": "eee_l6_source_d",
-              "letter": "D",
-              "title": "Source D: Philip II’s Decision for the ‘Enterprise of England’ (1585–86)",
-              "caption": "Spanish strategic shift after Elizabeth signed the 1585 Treaty of Nonsuch and Drake raided Spanish Caribbean ports.",
-              "desc": "Confidential military dispatch from the Duke of Parma warning Philip II of shallow Flemish ports, January 1588.",
-              "provenance": "Summary of Spanish royal council deliberations following the Anglo-Dutch Treaty of Nonsuch, 1585–86 (Spanish State Archives).",
-              "citation": "Spanish royal council records, 1585–86.",
-              "source_context": "Following the 1585 Treaty of Nonsuch and Drake’s 1585–86 Caribbean raids, Philip II concluded that England could no longer be deterred through diplomacy alone and ordered preparations for a combined naval and military invasion.",
-              "context": "",
-              "question_badge": "Author's Purpose",
-              "question_type": "Author's Purpose",
-              "model_answer": "Open English military intervention in the Netherlands convinced Philip II that he could not defeat the Dutch rebels or protect Spain’s treasure empire unless he first overthrew Elizabeth through a direct invasion.",
-              "teacher_notes": {
-                "source_context": "Following the 1585 Treaty of Nonsuch and Drake’s 1585–86 Caribbean raids, Philip II concluded that England could no longer be deterred through diplomacy alone and ordered preparations for a combined naval and military invasion. **Class Discussion:** How did Parma's brutal reconquest of Dutch cities like Antwerp compel Elizabeth to sign the 1585 Treaty of Nonsuch?",
-                "hinge_question": "How did Parma's brutal reconquest of Dutch cities like Antwerp compel Elizabeth to sign the 1585 Treaty of Nonsuch?"
-              },
-              "type": "written",
-              "text": "After Elizabeth signed the Treaty of Nonsuch in August 1585 to send English troops to the Dutch rebels, Philip II treated England as an open enemy. Concluding he could never crush the Dutch Revolt while England funded rebels and raided Spanish treasure fleets, Philip began planning the \"Enterprise of England\"—combining a great Spanish fleet from Lisbon with the Duke of Parma’s veteran army in Flanders.",
-              "question": "Why did the 1585 Treaty of Nonsuch persuade Philip II to shift from cold hostility to planning an invasion of England?",
-              "studio_audio": "/audio/sources/eee/lesson_2_2_sD.mp3",
-              "studio_voice_label": "Philip II’s Decision for the ‘En…",
-              "target_stage": 5,
-              "evidential_move": "Confirms Strategic Limits Of Flanders",
-              "story_bridge": "See how Elizabeth’s 1585 intervention in the Netherlands pushed Philip II from covert plotting to preparing a full-scale invasion fleet.",
-              "text_type": "summary"
-            },
             {
               "id": "eee_l6_source_e",
               "letter": "E",
@@ -11418,7 +11421,7 @@
           "question": "Why did the 1585 Treaty of Nonsuch persuade Philip II to shift from cold hostility to planning an invasion of England?",
           "studio_audio": "/audio/sources/eee/lesson_2_2_sD.mp3",
           "studio_voice_label": "Philip II’s Decision for the ‘En…",
-          "target_stage": 5,
+          "target_stage": 4,
           "evidential_move": "Confirms Strategic Limits Of Flanders",
           "story_bridge": "See how Elizabeth’s 1585 intervention in the Netherlands pushed Philip II from covert plotting to preparing a full-scale invasion fleet.",
           "text_type": "summary"
@@ -14984,7 +14987,35 @@
           "theme_heading": "Spanish Invasion Plans & Channel Battles",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In May 1588, Philip II launched his **Spanish invasion plans** with an Armada of 130 ships carrying 30,000 men under the **Duke of Medina Sidonia**. Medina Sidonia had orders to sail up the English Channel, meet the **Duke of Parma’s** 27,000 troops in Flanders, and escort barges to **Kent** to march on London.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Yet Philip’s plan held a fatal flaw because Parma controlled **no deep-water port** where large galleons could shelter. Entering the Channel in late July in a tight crescent formation, the **Spanish Armada** met swift English attacks. Admiral **Lord Howard** and Francis Drake harried Spain past **the Isle of Wight** towards Calais.</p>",
           "level_4": "The Armada sailed up the Channel in a tight 7-mile crescent. English ships engaged in long-range artillery battles, preventing the Spanish from capturing an anchorage at the Isle of Wight.",
-          "sources": [],
+          "sources": [
+            {
+              "id": "eee_l8_source_c",
+              "letter": "C",
+              "type": "map",
+              "title": "Source C: Cartographic Routes and Shipwrecks of the Spanish Armada (1588)",
+              "src": "/images/spanish_armada_west_point_routes_map_auth.png",
+              "image": "/images/spanish_armada_west_point_routes_map_auth.png",
+              "source": "/images/spanish_armada_west_point_routes_map_auth.png",
+              "caption": "Modern cartographic reconstruction tracing the voyage and retreat of the Spanish Armada: the running Channel battles (Plymouth, Portland, Isle of Wight, Gravelines), the flight around Scotland, and the concentrated shipwrecks along the Atlantic coast of Ireland.",
+              "desc": "Cartographic map of the Spanish Armada routes, channel engagements, and shipwreck sites.",
+              "provenance": "Department of History, United States Military Academy (West Point). Cartographic Series: European Military History.",
+              "citation": "Department of History, United States Military Academy (West Point).",
+              "source_context": "With the English Channel blocked by Howard and Drake following the Battle of Gravelines, Medina Sidonia was forced to sail north around Scotland and down past Ireland. Damaged ships, lacking anchors and fresh water, encountered ferocious unseasonal Atlantic gales; over 30 galleons were wrecked on the Irish coast.",
+              "context": "With the English Channel blocked by Howard and Drake following the Battle of Gravelines, Medina Sidonia was forced to sail north around Scotland and down past Ireland.",
+              "question_badge": "Source Inference",
+              "question_type": "Source Inference",
+              "model_answer": "Only four crossed-sword battle icons appear in the English Channel, whereas eleven wreck silhouettes cluster around Fair Isle, the Hebrides, and Ireland's exposed Atlantic shore. Unable to return down the Channel, storm-battered Spanish galleons lacking anchors and supplies were driven onto rocky western coastlines by severe gales.",
+              "teacher_notes": {
+                "source_context": "With the English Channel blocked by Howard and Drake following the Battle of Gravelines, Medina Sidonia was forced to sail north around Scotland and down past Ireland. Damaged ships, lacking anchors and fresh water, encountered ferocious unseasonal Atlantic gales; over 30 galleons were wrecked on the Irish coast. **Class Discussion:** Why did severe Atlantic gales and uncharted rocky coastlines inflict catastrophic losses on the retreating Spanish fleet off Ireland?",
+                "hinge_question": "Why did severe Atlantic gales and uncharted rocky coastlines inflict catastrophic losses on the retreating Spanish fleet off Ireland?"
+              },
+              "question": "From the contrast between the four Channel battle icons and the dense chain of shipwreck symbols off Ireland in Source C, why did the Armada’s northern retreat prove far deadlier than combat?",
+              "image_alt": "Modern route map titled 'Routes of the Armada' showing dashed navy arrows entering the English Channel past four crossed-sword battle icons (Plymouth, Portland, Isle of Wight, Margate/Gravelines), looping north past Fair Isle, and passing a dense cluster of sinking-ship wreck icons down the western coast of Ireland.",
+              "target_stage": 1,
+              "evidential_move": "Contrasts Channel Skirmishes With Shipwrecks",
+              "story_bridge": "Comparing four Channel battle markers against dozens of Atlantic wreck icons shows why storms off Scotland and Ireland proved deadliest."
+            }
+          ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In May 1588, Philip II launched his **Spanish invasion plans** with an Armada of 130 ships carrying 30,000 men under the **Duke of Medina Sidonia**. Medina Sidonia had orders to sail up the English Channel, meet the **Duke of Parma’s** 27,000 troops in Flanders, and escort barges to **Kent** to march on London.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Yet Philip’s plan held a fatal flaw because Parma controlled **no deep-water port** where large galleons could shelter. Entering the Channel in late July in a tight crescent formation, the **Spanish Armada** met swift English attacks. Admiral **Lord Howard** and Francis Drake harried Spain past **the Isle of Wight** towards Calais.</p>",
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Warning beacons blazed across southern hills in July 1588 as the **Spanish Armada** of 130 ships entered the Channel off **The Lizard** in Cornwall. Medina Sidonia sailed in a tight crescent formation spanning seven miles, guarding supply ships inside. Warping out of Plymouth by night, Admiral **Lord Howard of Effingham**, Drake, and Hawkins gained the wind behind Spain.</p>",
@@ -15097,33 +15128,6 @@
               "evidential_move": "Details Supply Collapse And Storms",
               "story_bridge": "Reaching Santander in September 1588, Medina Sidonia blamed unseasoned water casks, lost anchors, absent Parma barges, and savage northern gales.",
               "text_type": "summary"
-            },
-            {
-              "id": "eee_l8_source_c",
-              "letter": "C",
-              "type": "map",
-              "title": "Source C: Cartographic Routes and Shipwrecks of the Spanish Armada (1588)",
-              "src": "/images/spanish_armada_west_point_routes_map_auth.png",
-              "image": "/images/spanish_armada_west_point_routes_map_auth.png",
-              "source": "/images/spanish_armada_west_point_routes_map_auth.png",
-              "caption": "Modern cartographic reconstruction tracing the voyage and retreat of the Spanish Armada: the running Channel battles (Plymouth, Portland, Isle of Wight, Gravelines), the flight around Scotland, and the concentrated shipwrecks along the Atlantic coast of Ireland.",
-              "desc": "Cartographic map of the Spanish Armada routes, channel engagements, and shipwreck sites.",
-              "provenance": "Department of History, United States Military Academy (West Point). Cartographic Series: European Military History.",
-              "citation": "Department of History, United States Military Academy (West Point).",
-              "source_context": "With the English Channel blocked by Howard and Drake following the Battle of Gravelines, Medina Sidonia was forced to sail north around Scotland and down past Ireland. Damaged ships, lacking anchors and fresh water, encountered ferocious unseasonal Atlantic gales; over 30 galleons were wrecked on the Irish coast.",
-              "context": "With the English Channel blocked by Howard and Drake following the Battle of Gravelines, Medina Sidonia was forced to sail north around Scotland and down past Ireland.",
-              "question_badge": "Source Inference",
-              "question_type": "Source Inference",
-              "model_answer": "Only four crossed-sword battle icons appear in the English Channel, whereas eleven wreck silhouettes cluster around Fair Isle, the Hebrides, and Ireland's exposed Atlantic shore. Unable to return down the Channel, storm-battered Spanish galleons lacking anchors and supplies were driven onto rocky western coastlines by severe gales.",
-              "teacher_notes": {
-                "source_context": "With the English Channel blocked by Howard and Drake following the Battle of Gravelines, Medina Sidonia was forced to sail north around Scotland and down past Ireland. Damaged ships, lacking anchors and fresh water, encountered ferocious unseasonal Atlantic gales; over 30 galleons were wrecked on the Irish coast. **Class Discussion:** Why did severe Atlantic gales and uncharted rocky coastlines inflict catastrophic losses on the retreating Spanish fleet off Ireland?",
-                "hinge_question": "Why did severe Atlantic gales and uncharted rocky coastlines inflict catastrophic losses on the retreating Spanish fleet off Ireland?"
-              },
-              "question": "From the contrast between the four Channel battle icons and the dense chain of shipwreck symbols off Ireland in Source C, why did the Armada’s northern retreat prove far deadlier than combat?",
-              "image_alt": "Modern route map titled 'Routes of the Armada' showing dashed navy arrows entering the English Channel past four crossed-sword battle icons (Plymouth, Portland, Isle of Wight, Margate/Gravelines), looping north past Fair Isle, and passing a dense cluster of sinking-ship wreck icons down the western coast of Ireland.",
-              "target_stage": 4,
-              "evidential_move": "Contrasts Channel Skirmishes With Shipwrecks",
-              "story_bridge": "Comparing four Channel battle markers against dozens of Atlantic wreck icons shows why storms off Scotland and Ireland proved deadliest."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Driven past Calais and Dunkirk, Medina Sidonia lost all chance of joining Parma’s 27,000 soldiers. Swept north by fierce gales known as the **‘Protestant Wind’**, Spain’s battered fleet could not tack south back down the Channel. Short of water and shot, Medina Sidonia steered north around Scotland and western **Ireland**.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Starving sailors died daily from thirst and sickness before Atlantic storms battered the **Irish coast**. Without spare anchors and using poor charts, over twenty-five Spanish ships smashed onto rocky headlands. Thousands drowned or were killed ashore, and barely **67 ships** limped home to Spain.</p>",
@@ -15724,7 +15728,7 @@
           },
           "question": "From the contrast between the four Channel battle icons and the dense chain of shipwreck symbols off Ireland in Source C, why did the Armada’s northern retreat prove far deadlier than combat?",
           "image_alt": "Modern route map titled 'Routes of the Armada' showing dashed navy arrows entering the English Channel past four crossed-sword battle icons (Plymouth, Portland, Isle of Wight, Margate/Gravelines), looping north past Fair Isle, and passing a dense cluster of sinking-ship wreck icons down the western coast of Ireland.",
-          "target_stage": 4,
+          "target_stage": 1,
           "evidential_move": "Contrasts Channel Skirmishes With Shipwrecks",
           "story_bridge": "Comparing four Channel battle markers against dozens of Atlantic wreck icons shows why storms off Scotland and Ireland proved deadliest."
         },
@@ -20814,7 +20818,35 @@
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> **Sir Francis Drake**’s circumnavigation of the globe mixed revenge for San Juan de Ulúa, hunting Spanish silver, and seeking Pacific trade. Sailing from Plymouth in December 1577 with five ships, Drake fought icy gales through South America’s Strait of Magellan. Only the *Golden Hind* reached the Pacific in September 1578.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Raiding unguarded Spanish ports along Chile and Peru, Drake seized the silver galleon *Cacafuego* in March 1579. Sailing north that June, he repaired his ship on California’s welcoming coast and claimed **<em>Nova Albion</em>** for Elizabeth. Crossing the **Pacific Ocean** and rounding Africa, he reached Plymouth in September 1580.</p>",
           "level_4": "In 1577-80, Drake sailed the Golden Hind through the Strait of Magellan, plundered Spanish Pacific ports, claimed Nova Albion in California, and traded for spices in the Moluccas, circumnavigating the globe.",
           "isReversed": true,
-          "sources": [],
+          "sources": [
+            {
+              "id": "eee_l11_source_e",
+              "letter": "E",
+              "title": "Source E: Spanish Ambassador Mendoza’s Protests Over Drake’s Return (1580–81)",
+              "caption": "Spanish Ambassador Mendoza’s diplomatic protests after Francis Drake returned to Plymouth in September 1580 carrying captured Spanish silver and gold.",
+              "desc": "Mendoza dispatch reporting Drake's return from the Pacific.",
+              "provenance": "Summary of dispatches from Spanish Ambassador Bernardino de Mendoza to King Philip II after Drake’s return to Plymouth, October 1580–April 1581.",
+              "citation": "Calendar of State Papers, Spanish, 1580–81.",
+              "source_context": "",
+              "context": "",
+              "question_badge": "Author's Purpose",
+              "question_type": "Author's Purpose",
+              "model_answer": "Mendoza intended to portray Elizabeth as an unprincipled sponsor of piracy who personally profited from stolen Spanish treasure, urging Philip II to treat England's state-sponsored plunder as an act of open war.",
+              "teacher_notes": {
+                "source_context": "Drake's plunder was so vast that Elizabeth's 50% royal share exceeded the entire Crown revenue for a year, allowing her to pay off England's foreign debt and invest in the Levant Company. In April 1581, Elizabeth boarded the Golden Hind at Deptford and knighted Drake in full view of the French ambassador. **Class Discussion:** Why was Elizabeth's decision to knight Drake on the Golden Hind in front of foreign diplomats considered a calculated act of defiance against Spain?",
+                "hinge_question": "How does Grenville's dual career as a naval combatant and colonial commander reflect the militarised nature of Elizabethan maritime expansion?"
+              },
+              "type": "written",
+              "text": "Following Drake’s return to Plymouth in September 1580, Spanish Ambassador Bernardino de Mendoza furiously protested to Philip II and Elizabeth that Drake was a pirate who had plundered Spanish ships and towns in Peru, including treasure from the Cacafuego. Far from punishing Drake or returning the silver, Elizabeth secretly took a major share for the royal treasury and publicly knighted Drake aboard the Golden Hind in April 1581.",
+              "question": "What was Mendoza's purpose in writing this dispatch to King Philip II upon Drake's return in 1580?",
+              "studio_audio": "/audio/sources/eee/lesson_3_3_sE.mp3",
+              "studio_voice_label": "Spanish Ambassador Mendoza’s Pro…",
+              "target_stage": 4,
+              "evidential_move": "Reveals Spanish Fury At Plunder",
+              "story_bridge": "Ambassador Mendoza's furious dispatch shows how Elizabeth's warm welcome and share of Drake's silver drove Philip II toward war.",
+              "text_type": "summary"
+            }
+          ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> **Sir Francis Drake**’s circumnavigation of the globe mixed revenge for San Juan de Ulúa, hunting Spanish silver, and seeking Pacific trade. Sailing from Plymouth in December 1577 with five ships, Drake fought icy gales through South America’s Strait of Magellan. Only the *Golden Hind* reached the Pacific in September 1578.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Raiding unguarded Spanish ports along Chile and Peru, Drake seized the silver galleon *Cacafuego* in March 1579. Sailing north that June, he repaired his ship on California’s welcoming coast and claimed **<em>Nova Albion</em>** for Elizabeth. Crossing the **Pacific Ocean** and rounding Africa, he reached Plymouth in September 1580.</p>",
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> **Sir Francis Drake**’s circumnavigation of the globe combined revenge for San Juan de Ulúa, plundering Spanish silver, and seeking Pacific trade. Sailing from **Plymouth Sound** in December 1577 with five ships, Drake battled icy gales through South America’s **Strait of Magellan**. Only the <em>Golden Hind</em> reached the open Pacific Ocean in September 1578.</p>",
@@ -20978,33 +21010,6 @@
               "target_stage": 5,
               "evidential_move": "Celebrates Global Prestige And Trade",
               "story_bridge": "Printing eyewitness accounts in 1589, Hakluyt used Drake's voyage to boast of English maritime skill and attract investors.",
-              "text_type": "summary"
-            },
-            {
-              "id": "eee_l11_source_e",
-              "letter": "E",
-              "title": "Source E: Spanish Ambassador Mendoza’s Protests Over Drake’s Return (1580–81)",
-              "caption": "Spanish Ambassador Mendoza’s diplomatic protests after Francis Drake returned to Plymouth in September 1580 carrying captured Spanish silver and gold.",
-              "desc": "Mendoza dispatch reporting Drake's return from the Pacific.",
-              "provenance": "Summary of dispatches from Spanish Ambassador Bernardino de Mendoza to King Philip II after Drake’s return to Plymouth, October 1580–April 1581.",
-              "citation": "Calendar of State Papers, Spanish, 1580–81.",
-              "source_context": "",
-              "context": "",
-              "question_badge": "Author's Purpose",
-              "question_type": "Author's Purpose",
-              "model_answer": "Mendoza intended to portray Elizabeth as an unprincipled sponsor of piracy who personally profited from stolen Spanish treasure, urging Philip II to treat England's state-sponsored plunder as an act of open war.",
-              "teacher_notes": {
-                "source_context": "Drake's plunder was so vast that Elizabeth's 50% royal share exceeded the entire Crown revenue for a year, allowing her to pay off England's foreign debt and invest in the Levant Company. In April 1581, Elizabeth boarded the Golden Hind at Deptford and knighted Drake in full view of the French ambassador. **Class Discussion:** Why was Elizabeth's decision to knight Drake on the Golden Hind in front of foreign diplomats considered a calculated act of defiance against Spain?",
-                "hinge_question": "How does Grenville's dual career as a naval combatant and colonial commander reflect the militarised nature of Elizabethan maritime expansion?"
-              },
-              "type": "written",
-              "text": "Following Drake’s return to Plymouth in September 1580, Spanish Ambassador Bernardino de Mendoza furiously protested to Philip II and Elizabeth that Drake was a pirate who had plundered Spanish ships and towns in Peru, including treasure from the Cacafuego. Far from punishing Drake or returning the silver, Elizabeth secretly took a major share for the royal treasury and publicly knighted Drake aboard the Golden Hind in April 1581.",
-              "question": "What was Mendoza's purpose in writing this dispatch to King Philip II upon Drake's return in 1580?",
-              "studio_audio": "/audio/sources/eee/lesson_3_3_sE.mp3",
-              "studio_voice_label": "Spanish Ambassador Mendoza’s Pro…",
-              "target_stage": 5,
-              "evidential_move": "Reveals Spanish Fury At Plunder",
-              "story_bridge": "Ambassador Mendoza's furious dispatch shows how Elizabeth's warm welcome and share of Drake's silver drove Philip II toward war.",
               "text_type": "summary"
             }
           ],
@@ -21447,7 +21452,7 @@
           "question": "What was Mendoza's purpose in writing this dispatch to King Philip II upon Drake's return in 1580?",
           "studio_audio": "/audio/sources/eee/lesson_3_3_sE.mp3",
           "studio_voice_label": "Spanish Ambassador Mendoza’s Pro…",
-          "target_stage": 5,
+          "target_stage": 4,
           "evidential_move": "Reveals Spanish Fury At Plunder",
           "story_bridge": "Ambassador Mendoza's furious dispatch shows how Elizabeth's warm welcome and share of Drake's silver drove Philip II toward war.",
           "text_type": "summary"

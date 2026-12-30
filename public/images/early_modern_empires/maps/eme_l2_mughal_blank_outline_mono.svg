@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 265" width="680" height="265" preserveAspectRatio="xMidYMid meet">
+  <style>svg g { opacity: 1 !important; }</style>
   <defs><clipPath id="eme-map-clip"><rect x="0" y="0" width="680" height="265"/></clipPath></defs>
   <rect x="0" y="0" width="680" height="265" fill="#ffffff"/>
   <g clip-path="url(#eme-map-clip)">

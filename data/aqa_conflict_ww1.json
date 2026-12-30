@@ -10074,7 +10074,7 @@
           "src": "/images/aqa_conflict_ww1/l07_src_d_thiepval_somme.jpg",
           "image_alt": "Monumental brick and stone arches of the Thiepval Memorial overlooking Somme battlefield graves in northern France",
           "caption": "The Thiepval Memorial to the Missing of the Somme, bearing the carved names of over 72,000 British and South African soldiers with no known grave (CC BY-SA 4.0).",
-          "target_stage": 2,
+          "target_stage": 3,
           "evidential_move": "Memorialises Scale of Unrecovered Somme Dead",
           "story_bridge": "Look up at Lutyens’s towering Thiepval arches to sense the human void behind seventy-two thousand missing Somme soldiers."
         },
@@ -11629,7 +11629,7 @@
           "content": "I do not order you to attack; I order you to die! In the time which passes until we die, other troops and commanders can come forward and take our places to hold the heights.",
           "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_8_sC.mp3",
           "studio_voice_label": "Mustafa Kemal’s Order to His Tur…",
-          "target_stage": 2,
+          "target_stage": 1,
           "evidential_move": "Shows Fierce Ottoman Command Defying Allies",
           "story_bridge": "Read Mustafa Kemal’s famous 25 April order alongside India’s global service to see why Ottoman armies fought so stubbornly across the wider war."
         },
@@ -11680,7 +11680,7 @@
           "content": "Over one thousand innocent civilians, including more than a hundred American citizens, were drowned without warning by a German submarine. No nation may lawfully torpedo unarmed passenger vessels on the open seas.",
           "studio_audio": "/audio/sources/aqa_conflict_ww1/lesson_8_sE.mp3",
           "studio_voice_label": "US Secretary of State Condemns t…",
-          "target_stage": 4,
+          "target_stage": 5,
           "evidential_move": "Records Diplomatic Outrage Over Civilian Drownings",
           "story_bridge": "Read Washington’s furious May 1915 protest beside the U-boat diagram to see why unrestricted submarine warfare risked bringing America into the war."
         }

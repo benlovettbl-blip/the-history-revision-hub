@@ -2,9 +2,57 @@ const fs = require('fs');
 const path = require('path');
 const { pathToFileURL } = require('url');
 
+const ROOT_DIR = path.resolve(__dirname, '..');
+const DATA_DIR = path.join(ROOT_DIR, 'data');
+const UNITS_DIR = path.join(ROOT_DIR, 'units');
+
+const SKIP_NON_UNIT_JSONS = new Set(['first_fleet.json', 'temp_water_backup.json']);
+
+function isSkippedNonUnitFile(fileName) {
+  return (
+    !fileName.endsWith('.json') ||
+    SKIP_NON_UNIT_JSONS.has(fileName) ||
+    fileName.endsWith('_spec.json') ||
+    fileName.includes('backup') ||
+    fileName.includes('manifest')
+  );
+}
+
+function discoverCanonicalUnits() {
+  return fs
+    .readdirSync(DATA_DIR)
+    .filter((f) => !isSkippedNonUnitFile(f))
+    .sort()
+    .map((f) => {
+      try {
+        const raw = JSON.parse(fs.readFileSync(path.join(DATA_DIR, f), 'utf8'));
+        const u = raw && (raw.data || raw);
+        if (!u || !Array.isArray(u.lessons)) return null;
+        return f.replace(/\.json$/, '');
+      } catch (_) {
+        return null;
+      }
+    })
+    .filter(Boolean);
+}
+
+async function loadUnitData(unitId) {
+  const jsonPath = path.join(DATA_DIR, `${unitId}.json`);
+  if (fs.existsSync(jsonPath)) {
+    const raw = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+    return raw && (raw.data || raw);
+  }
+  const dataPath = path.join(UNITS_DIR, unitId, 'data.js');
+  if (!fs.existsSync(dataPath)) return null;
+  globalThis.window = globalThis.window || {};
+  globalThis.window.UNIT_DATA = undefined;
+  const mod = await import(pathToFileURL(dataPath).href);
+  return mod.default || mod.unitData || globalThis.window.UNIT_DATA;
+}
+
 /**
  * Universal Source Lettering & Sequencing Linter
- * Ensures across all units:
+ * Ensures across all canonical units:
  * 1. Zero forbidden sub-indices (e.g., Source A2, B2, C1).
  * 2. Strictly sequential source lettering (Source A, Source B, Source C...).
  * 3. Zero duplicate source letters within any individual lesson.
@@ -13,54 +61,28 @@ const { pathToFileURL } = require('url');
  */
 async function runLinter() {
   const targetUnitArg = process.argv[2];
-  const unitsDir = path.resolve(__dirname, '../units');
-
-  // List of active core curriculum units to validate
-  const defaultUnits = [
-    'cme_new',
-    'early_modern_world',
-    'great_war',
-    'medieval_england',
-    'industrialisation_and_empire',
-    'edexcel_medicine',
-    'weimar_germany',
-    'eee',
-    'cold_war',
-    'usa',
-    'water_and_sanitation',
-  ];
-
-  const unitsToAudit = targetUnitArg
-    ? [targetUnitArg]
-    : defaultUnits.filter((u) => fs.existsSync(path.join(unitsDir, u, 'data.js')));
+  const unitsToAudit = targetUnitArg ? [targetUnitArg] : discoverCanonicalUnits();
 
   console.log('====================================================');
   console.log('📜 CURRICULUM SOURCE LETTERING & SEQUENCE LINTER');
   console.log('====================================================');
-  console.log(`Auditing units: ${unitsToAudit.join(', ')}\n`);
+  console.log(`Auditing ${unitsToAudit.length} unit(s)...\n`);
 
   let totalErrors = 0;
   let totalSourcesAudited = 0;
   let totalLessonsAudited = 0;
+  let totalUnitsAudited = 0;
 
   for (const unitId of unitsToAudit) {
-    const dataPath = path.join(unitsDir, unitId, 'data.js');
-    if (!fs.existsSync(dataPath)) {
-      console.warn(`⚠️ Unit "${unitId}" has no data.js file, skipping.`);
-      continue;
-    }
-
     try {
-      globalThis.window = globalThis.window || {};
-      globalThis.window.UNIT_DATA = undefined;
-      const mod = await import(pathToFileURL(dataPath).href);
-      const unitData = mod.default || mod.unitData || globalThis.window.UNIT_DATA;
+      const unitData = await loadUnitData(unitId);
       if (!unitData || !Array.isArray(unitData.lessons)) {
-        console.warn(`⚠️ Unit "${unitId}" exports no valid lessons array, skipping.`);
+        console.warn(`⚠️ Unit "${unitId}" has no valid lessons array, skipping.`);
         continue;
       }
 
-      console.log(`\n▶ Unit: [${unitId}] (${unitData.lessons.length} lessons)`);
+      totalUnitsAudited++;
+      console.log(`▶ Unit: [${unitId}] (${unitData.lessons.length} lessons)`);
 
       unitData.lessons.forEach((lesson, lIdx) => {
         totalLessonsAudited++;
@@ -116,19 +138,29 @@ async function runLinter() {
           lesson.sources.forEach((s, sIdx) => {
             const sTitle = (s.title || '').trim();
             const sLetterMatch = sTitle.match(/Source\s+([A-Z]\d?)\b/i);
-            const sLetter = sLetterMatch ? sLetterMatch[1].toUpperCase() : null;
+            const sLetter =
+              (sLetterMatch && sLetterMatch[1].toUpperCase()) ||
+              (s.letter && String(s.letter).trim().toUpperCase()) ||
+              null;
 
             // Check if this source letter is already present in sourceEntries
-            const alreadyPresent = sourceEntries.some((existing) => {
-              const exMatch = (existing.title || '').match(/Source\s+([A-Z]\d?)\b/i);
-              return exMatch && exMatch[1].toUpperCase() === sLetter;
-            });
+            const alreadyPresent =
+              Boolean(sLetter) &&
+              sourceEntries.some((existing) => {
+                const exMatch = (existing.title || '').match(/Source\s+([A-Z]\d?)\b/i);
+                const exLetter =
+                  (exMatch && exMatch[1].toUpperCase()) ||
+                  (existing.letter && String(existing.letter).trim().toUpperCase()) ||
+                  null;
+                return exLetter === sLetter;
+              });
 
             if (!alreadyPresent) {
               sourceEntries.push({
                 location: `sources[${sIdx}]`,
                 title: s.title || '',
                 caption: s.caption || '',
+                letter: s.letter ? String(s.letter).trim().toUpperCase() : null,
               });
             }
           });
@@ -160,16 +192,24 @@ async function runLinter() {
           }
 
           // Extract primary source letter: "Source A", "Source B", etc.
-          // Require it to start with "Source X" or be at the start of a clause
+          // Fall back to explicit entry.letter (e.g., "Reference Map:" sources) when title omits "Source X"
           const letterMatches = [...textToCheck.matchAll(/(?:^|[^a-zA-Z0-9])Source\s+([A-Z])\b/gi)];
-          letterMatches.forEach((m) => {
-            const letter = m[1].toUpperCase();
+          if (letterMatches.length > 0) {
+            letterMatches.forEach((m) => {
+              const letter = m[1].toUpperCase();
+              parsedLetters.push({
+                letter,
+                location: entry.location,
+                snippet: entry.title.slice(0, 55).trim(),
+              });
+            });
+          } else if (entry.letter && /^[A-Z]$/.test(entry.letter)) {
             parsedLetters.push({
-              letter,
+              letter: entry.letter,
               location: entry.location,
               snippet: entry.title.slice(0, 55).trim(),
             });
-          });
+          }
         });
 
         // Check for duplicates
@@ -281,7 +321,7 @@ async function runLinter() {
   }
 
   console.log('\n====================================================');
-  console.log(`Audited ${totalLessonsAudited} lessons across ${unitsToAudit.length} units.`);
+  console.log(`Audited ${totalLessonsAudited} lessons across ${totalUnitsAudited} units.`);
   console.log(`Total source elements examined: ${totalSourcesAudited}`);
 
   if (totalErrors === 0) {

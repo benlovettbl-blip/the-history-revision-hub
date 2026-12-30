@@ -727,7 +727,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_germany/lesson_1_sA.mp3",
+          "studio_voice_label": "A Berlin Worker’s Wife on the 19…"
         },
         {
           "id": "cie_germany_l1_src_b",
@@ -744,7 +746,9 @@ export default {
           "image": "/images/aqa_germany/l02_src_a_abdication_decree_1918.jpg",
           "image_alt": "Imperial Abdication Proclamation (9 November 1918) — archival source",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_germany/lesson_1_sB.mp3",
+          "studio_voice_label": "Imperial Abdication Proclamation…"
         },
         {
           "id": "cie_germany_l1_src_c",
@@ -761,7 +765,9 @@ export default {
           "image": "/images/aqa_germany/l02_src_e_dolchstoss_postcard_1919.jpg",
           "image_alt": "Stab-in-the-Back Postcard (1919) — archival source",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_germany/lesson_1_sC.mp3",
+          "studio_voice_label": "Stab-in-the-Back Postcard (1919)"
         },
         {
           "id": "cie_germany_l1_src_d",
@@ -778,7 +784,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_germany/lesson_1_sD.mp3",
+          "studio_voice_label": "Marie Juchacz’s Maiden Speech (1…"
         },
         {
           "id": "cie_germany_l1_src_e",
@@ -795,7 +803,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_germany/lesson_1_sE.mp3",
+          "studio_voice_label": "Article 48 of the Weimar Constit…"
         }
       ],
       "vocab": [
@@ -1736,7 +1746,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Fair proportional voting splintered parliament into rivals, forcing weak coalitions that collapsed repeatedly."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_germany/lesson_1_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_2",
@@ -2067,7 +2079,9 @@ export default {
           "image": "/images/aqa_germany/l03_src_a_reichstag_versailles_protest_1919.jpg",
           "image_alt": "Berlin Crowds Protesting Versailles (May 1919) — archival source",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_germany/lesson_2_sA.mp3",
+          "studio_voice_label": "Berlin Crowds Protesting Versail…"
         },
         {
           "id": "cie_germany_l2_src_b",
@@ -2084,7 +2098,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_germany/lesson_2_sB.mp3",
+          "studio_voice_label": "SPD & Trade Union General Strike…"
         },
         {
           "id": "cie_germany_l2_src_c",
@@ -2101,7 +2117,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_germany/lesson_2_sC.mp3",
+          "studio_voice_label": "General Hans von Seeckt on the K…"
         },
         {
           "id": "cie_germany_l2_src_d",
@@ -2118,7 +2136,9 @@ export default {
           "image": "/images/aqa_germany/l03_src_d_hyperinflation_billion_note_1923.jpg",
           "image_alt": "One-Billion-Mark Reichsbank Note (5 November 1923) — archival source",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_germany/lesson_2_sD.mp3",
+          "studio_voice_label": "One-Billion-Mark Reichsbank Note…"
         },
         {
           "id": "cie_germany_l2_src_e",
@@ -2135,7 +2155,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_germany/lesson_2_sE.mp3",
+          "studio_voice_label": "A German Housewife on Shopping i…"
         }
       ],
       "vocab": [
@@ -3085,7 +3107,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Runaway prices wiped out pensions and middle-class savings, leaving deep bitterness towards democracy."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_germany/lesson_2_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_3",
@@ -3416,7 +3440,9 @@ export default {
           "image": "/images/aqa_germany/l04_src_d_metropolis_1927_poster.jpg",
           "image_alt": "Metropolis Theatrical Film Poster (1927) — archival source",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_germany/lesson_3_sA.mp3",
+          "studio_voice_label": "Metropolis Theatrical Film Poste…"
         },
         {
           "id": "cie_germany_l3_src_b",
@@ -3433,7 +3459,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_germany/lesson_3_sB.mp3",
+          "studio_voice_label": "A Berlin Woman on Weimar Nightli…"
         },
         {
           "id": "cie_germany_l3_src_c",
@@ -3450,7 +3478,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_germany/lesson_3_sC.mp3",
+          "studio_voice_label": "Gustav Stresemann’s \"Dancing on…"
         },
         {
           "id": "cie_germany_l3_src_d",
@@ -3467,7 +3497,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_germany/lesson_3_sD.mp3",
+          "studio_voice_label": "A Bavarian Smallholder on Late-1…"
         },
         {
           "id": "cie_germany_l3_src_e",
@@ -3484,7 +3516,9 @@ export default {
           "image": "/images/aqa_germany/l04_src_e_anti_young_plan_poster_1929.jpg",
           "image_alt": "Anti-Young Plan Nationalist Poster (1929) — archival source",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_germany/lesson_3_sE.mp3",
+          "studio_voice_label": "Anti-Young Plan Nationalist Post…"
         }
       ],
       "vocab": [
@@ -4440,7 +4474,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Coalition churn, monarchist president Hindenburg, and angry farmers left Weimar vulnerable to sudden shock."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_germany/lesson_3_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_4",
@@ -4757,7 +4793,9 @@ export default {
           "image": "/images/weimar_nazi_germany/kt2/wng_l2_1_b0_anton_drexler_desk.jpg",
           "image_alt": "Anton Drexler at His Desk (1920) — archival source",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_germany/lesson_4_sA.mp3",
+          "studio_voice_label": "Anton Drexler at His Desk (1920)"
         },
         {
           "id": "cie_germany_l4_src_b",
@@ -4774,7 +4812,9 @@ export default {
           "image": "/images/weimar_nazi_germany/kt2/wng_l2_1_s2_volkischer_beobachter_1920.jpg",
           "image_alt": "Front Page of Völkischer Beobachter (10 March 1920) — archival source",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_germany/lesson_4_sB.mp3",
+          "studio_voice_label": "Front Page of Völkischer Beobach…"
         },
         {
           "id": "cie_germany_l4_src_c",
@@ -4791,7 +4831,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_germany/lesson_4_sC.mp3",
+          "studio_voice_label": "An SPD Trade Unionist Warning Ab…"
         },
         {
           "id": "cie_germany_l4_src_d",
@@ -4808,7 +4850,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_germany/lesson_4_sD.mp3",
+          "studio_voice_label": "A Munich Shopkeeper on the Beer…"
         },
         {
           "id": "cie_germany_l4_src_e",
@@ -4825,7 +4869,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_germany/lesson_4_sE.mp3",
+          "studio_voice_label": "Hitler’s Speech at His Munich Tr…"
         }
       ],
       "vocab": [
@@ -5775,7 +5821,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Bamberg locked in Hitler’s leadership and Gaue spread nationwide, though 1928 prosperity capped votes at 2.6%."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_germany/lesson_4_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_5",
@@ -6106,7 +6154,9 @@ export default {
           "image": "/images/aqa_germany/l05_b2_unemployment_queue_berlin_1930.jpg",
           "image_alt": "Unemployed Men Outside Berlin Labour Exchange (May 1932) — archival source",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_germany/lesson_5_sA.mp3",
+          "studio_voice_label": "Unemployed Men Outside Berlin La…"
         },
         {
           "id": "cie_germany_l5_src_b",
@@ -6123,7 +6173,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_germany/lesson_5_sB.mp3",
+          "studio_voice_label": "A Hamburg Dockworker’s Wife on D…"
         },
         {
           "id": "cie_germany_l5_src_c",
@@ -6140,7 +6192,9 @@ export default {
           "image": "/images/aqa_germany/l06_src_a_nazi_poster_our_last_hope_1932.jpg",
           "image_alt": "Nazi Poster: \"Our Last Hope: Hitler\" (1932) — archival source",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_germany/lesson_5_sC.mp3",
+          "studio_voice_label": "Nazi Poster: \"Our Last Hope: Hit…"
         },
         {
           "id": "cie_germany_l5_src_d",
@@ -6157,7 +6211,9 @@ export default {
           "image": "/images/aqa_germany/l07_src_b_papen_hitler_punch_cartoon_1933.jpg",
           "image_alt": "British Cartoon: \"The Temporary Triangle\" (Punch, Feb 1933) — archival source",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_germany/lesson_5_sD.mp3",
+          "studio_voice_label": "British Cartoon: \"The Temporary…"
         },
         {
           "id": "cie_germany_l5_src_e",
@@ -6174,7 +6230,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_germany/lesson_5_sE.mp3",
+          "studio_voice_label": "Franz von Papen’s Boast (January…"
         }
       ],
       "vocab": [
@@ -7124,7 +7182,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Papen and Hindenburg appointed Hitler Chancellor believing conservative ministers could easily control him."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_germany/lesson_5_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_6",
@@ -7441,7 +7501,9 @@ export default {
           "image": "/images/aqa_germany/l08_src_a_reichstag_fire_decree_1933.jpg",
           "image_alt": "Reichstag Fire Emergency Decree (28 February 1933) — archival source",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_germany/lesson_6_sA.mp3",
+          "studio_voice_label": "Reichstag Fire Emergency Decree…"
         },
         {
           "id": "cie_germany_l6_src_b",
@@ -7458,7 +7520,9 @@ export default {
           "image": "/images/aqa_germany/l08_src_c_van_der_lubbe_trial_1933.jpg",
           "image_alt": "Marinus van der Lubbe in Custody (September 1933) — archival source",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_germany/lesson_6_sB.mp3",
+          "studio_voice_label": "Marinus van der Lubbe in Custody…"
         },
         {
           "id": "cie_germany_l6_src_c",
@@ -7475,7 +7539,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_germany/lesson_6_sC.mp3",
+          "studio_voice_label": "Otto Wels Defying the Enabling A…"
         },
         {
           "id": "cie_germany_l6_src_d",
@@ -7492,7 +7558,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_germany/lesson_6_sD.mp3",
+          "studio_voice_label": "A Trade Unionist on the May 1933…"
         },
         {
           "id": "cie_germany_l6_src_e",
@@ -7509,7 +7577,9 @@ export default {
           "image": "/images/aqa_germany/cinema/l08_reichswehr_oath_hitler_1934.jpg",
           "image_alt": "Personal Army Oath to Hitler (August 1934) — archival source",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_germany/lesson_6_sE.mp3",
+          "studio_voice_label": "Personal Army Oath to Hitler (Au…"
         }
       ],
       "vocab": [
@@ -8465,7 +8535,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Combining Chancellor and President plus the personal army oath locked in Hitler’s total dictatorship."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_germany/lesson_6_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_7",
@@ -8782,7 +8854,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_germany/lesson_7_sA.mp3",
+          "studio_voice_label": "A Worker on Gestapo Fear & Infor…"
         },
         {
           "id": "cie_germany_l7_src_b",
@@ -8799,7 +8873,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_germany/lesson_7_sB.mp3",
+          "studio_voice_label": "Roland Freisler & the People’s C…"
         },
         {
           "id": "cie_germany_l7_src_c",
@@ -8816,7 +8892,9 @@ export default {
           "image": "/images/weimar_nazi_germany/kt3/wng_l10_b3_pope_pius_xi_laszlo_bodleian.jpg",
           "image_alt": "Pope Pius XI Portrait (1924) — archival source",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_germany/lesson_7_sC.mp3",
+          "studio_voice_label": "Pope Pius XI Portrait (1924)"
         },
         {
           "id": "cie_germany_l7_src_d",
@@ -8833,7 +8911,9 @@ export default {
           "image": "/images/aqa_germany/l10_src_e_confessing_church_red_card_1934.jpg",
           "image_alt": "Confessing Church \"Red Card\" (19 July 1934) — archival source",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_germany/lesson_7_sD.mp3",
+          "studio_voice_label": "Confessing Church \"Red Card\" (19…"
         },
         {
           "id": "cie_germany_l7_src_e",
@@ -8850,7 +8930,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_germany/lesson_7_sE.mp3",
+          "studio_voice_label": "Martin Niemöller’s Post-War Refl…"
         }
       ],
       "vocab": [
@@ -9800,7 +9882,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "While Müller’s Reich Church backed Hitler, Niemöller’s Confessional Church resisted state takeover of belief."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_germany/lesson_7_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_8",
@@ -10131,7 +10215,9 @@ export default {
           "image": "/images/aqa_germany/l12_src_b_volksempfaenger_ve301.jpg",
           "image_alt": "Volksempfänger VE 301 State Radio (c. 1938) — archival source",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_germany/lesson_8_sA.mp3",
+          "studio_voice_label": "Volksempfänger VE 301 State Radi…"
         },
         {
           "id": "cie_germany_l8_src_b",
@@ -10148,7 +10234,9 @@ export default {
           "image": "/images/aqa_germany/l11_src_b_nuremberg_laws_chart_1935.jpg",
           "image_alt": "Nuremberg Laws Racial Chart (September 1935) — archival source",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_germany/lesson_8_sB.mp3",
+          "studio_voice_label": "Nuremberg Laws Racial Chart (Sep…"
         },
         {
           "id": "cie_germany_l8_src_c",
@@ -10165,7 +10253,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_germany/lesson_8_sC.mp3",
+          "studio_voice_label": "Victor Klemperer’s Diary on Ever…"
         },
         {
           "id": "cie_germany_l8_src_d",
@@ -10182,7 +10272,9 @@ export default {
           "image": "/images/aqa_germany/cinema/l11_kindertransport_harwich_1938.jpg",
           "image_alt": "Kindertransport Arrival at Harwich (December 1938) — archival source",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_germany/lesson_8_sD.mp3",
+          "studio_voice_label": "Kindertransport Arrival at Harwi…"
         },
         {
           "id": "cie_germany_l8_src_e",
@@ -10199,7 +10291,9 @@ export default {
           "image": "/images/aqa_germany/cinema/l11_wannsee_protocol_list_1942.jpg",
           "image_alt": "Wannsee Protocol Population Table (20 January 1942) — archival source",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_germany/lesson_8_sE.mp3",
+          "studio_voice_label": "Wannsee Protocol Population Tabl…"
         }
       ],
       "vocab": [
@@ -11149,7 +11243,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Wannsee coordinated extermination camps like Auschwitz-Birkenau, murdering six million European Jews."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_germany/lesson_8_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_9",
@@ -11466,7 +11562,9 @@ export default {
           "image": "/images/weimar_nazi_germany/kt3/wng_l12_b3_louis_armstrong_swing_loc.jpg",
           "image_alt": "Louis Armstrong Jazz Photograph (c. 1938) — archival source",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_germany/lesson_9_sA.mp3",
+          "studio_voice_label": "Louis Armstrong Jazz Photograph…"
         },
         {
           "id": "cie_germany_l9_src_b",
@@ -11483,7 +11581,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_germany/lesson_9_sB.mp3",
+          "studio_voice_label": "Bishop Galen’s Sermon Against T4…"
         },
         {
           "id": "cie_germany_l9_src_c",
@@ -11500,7 +11600,9 @@ export default {
           "image": "/images/weimar_nazi_germany/kt3/wng_l12_s4_bonhoeffer_monument_hamburg.jpg",
           "image_alt": "Bonhoeffer Memorial Sculpture, Hamburg — archival source",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_germany/lesson_9_sC.mp3",
+          "studio_voice_label": "Bonhoeffer Memorial Sculpture, H…"
         },
         {
           "id": "cie_germany_l9_src_d",
@@ -11517,7 +11619,9 @@ export default {
           "image": "/images/aqa_germany/l12_src_d_white_rose_leaflet_1943.jpg",
           "image_alt": "The Sixth White Rose Leaflet (February 1943) — archival source",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_germany/lesson_9_sD.mp3",
+          "studio_voice_label": "The Sixth White Rose Leaflet (Fe…"
         },
         {
           "id": "cie_germany_l9_src_e",
@@ -11534,7 +11638,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_germany/lesson_9_sE.mp3",
+          "studio_voice_label": "Claus von Stauffenberg’s Last Wo…"
         }
       ],
       "vocab": [
@@ -12490,7 +12596,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Oak table shielded Hitler; the coup collapsed, and reprisals executed ~5,000 suspected opponents."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_germany/lesson_9_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_10",
@@ -12821,7 +12929,9 @@ export default {
           "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l14_cameo_baldur_von_schirach_1937.jpg",
           "image_alt": "Baldur von Schirach Inspecting Youth Rally (1937) — archival source",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_germany/lesson_10_sA.mp3",
+          "studio_voice_label": "Baldur von Schirach Inspecting Y…"
         },
         {
           "id": "cie_germany_l10_src_b",
@@ -12838,7 +12948,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_germany/lesson_10_sB.mp3",
+          "studio_voice_label": "A Former Hitler Youth Member Rec…"
         },
         {
           "id": "cie_germany_l10_src_c",
@@ -12855,7 +12967,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_germany/lesson_10_sC.mp3",
+          "studio_voice_label": "A Mother’s Frustration Over Sund…"
         },
         {
           "id": "cie_germany_l10_src_d",
@@ -12872,7 +12986,9 @@ export default {
           "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l13_b1_aryan_family_erbkunde.jpg",
           "image_alt": "Nazi Pedagogical Wallchart on Family & Race (c. 1935) — archival source",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_germany/lesson_10_sD.mp3",
+          "studio_voice_label": "Nazi Pedagogical Wallchart on Fa…"
         },
         {
           "id": "cie_germany_l10_src_e",
@@ -12889,7 +13005,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_germany/lesson_10_sE.mp3",
+          "studio_voice_label": "Sample Nazi School Mathematics P…"
         }
       ],
       "vocab": [
@@ -13839,7 +13957,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Genuine fun and fierce loyalty coexisted with bored truants, grumbling parents, and teen rebellion."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_germany/lesson_10_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_11",
@@ -14170,7 +14290,9 @@ export default {
           "image": "/images/aqa_germany/l10_src_a_mutter_und_kind_poster_1934.jpg",
           "image_alt": "NSV Welfare Poster: \"Mother and Child\" (1934) — archival source",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_germany/lesson_11_sA.mp3",
+          "studio_voice_label": "NSV Welfare Poster: \"Mother and…"
         },
         {
           "id": "cie_germany_l11_src_b",
@@ -14187,7 +14309,9 @@ export default {
           "image": "/images/aqa_germany/cinema/l10_ns_frauenschaft_meeting.jpg",
           "image_alt": "NS-Frauenschaft Meeting in Sigmaringen (c. 1935) — archival source",
           "caption": "",
-          "target_stage": 1
+          "target_stage": 1,
+          "studio_audio": "/audio/sources/cie_germany/lesson_11_sB.mp3",
+          "studio_voice_label": "NS-Frauenschaft Meeting in Sigma…"
         },
         {
           "id": "cie_germany_l11_src_c",
@@ -14204,7 +14328,9 @@ export default {
           "image": "/images/aqa_germany/l09_b3_goering_nuremberg_1937.jpg",
           "image_alt": "Hermann Göring at Nuremberg (September 1937) — archival source",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_germany/lesson_11_sC.mp3",
+          "studio_voice_label": "Hermann Göring at Nuremberg (Sep…"
         },
         {
           "id": "cie_germany_l11_src_d",
@@ -14221,7 +14347,9 @@ export default {
           "image": "/images/aqa_germany/cinema/l09_kdf_wagen_prototype_1938.jpg",
           "image_alt": "KdF-Wagen (Volkswagen) Prototype Display (1938) — archival source",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_germany/lesson_11_sD.mp3",
+          "studio_voice_label": "KdF-Wagen (Volkswagen) Prototype…"
         },
         {
           "id": "cie_germany_l11_src_e",
@@ -14238,7 +14366,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_germany/lesson_11_sE.mp3",
+          "studio_voice_label": "A Ruhr Miner’s Wife on Grocery P…"
         }
       ],
       "vocab": [
@@ -15188,7 +15318,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Steady jobs beat 1932 despair, yet higher hours, scarce butter, and rising prices curbed real spending power."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_germany/lesson_11_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "lesson_12",
@@ -15505,7 +15637,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2
+          "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_germany/lesson_12_sA.mp3",
+          "studio_voice_label": "Joseph Goebbels’s Sportpalast Sp…"
         },
         {
           "id": "cie_germany_l12_src_b",
@@ -15522,7 +15656,9 @@ export default {
           "image": "/images/weimar_nazi_germany/museum/museum_06_passport_j_stamp_1939.jpg",
           "image_alt": "German Passport Stamped \"J\" (April 1939) — archival source",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_germany/lesson_12_sB.mp3",
+          "studio_voice_label": "German Passport Stamped \"J\" (Apr…"
         },
         {
           "id": "cie_germany_l12_src_c",
@@ -15539,7 +15675,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3
+          "target_stage": 3,
+          "studio_audio": "/audio/sources/cie_germany/lesson_12_sC.mp3",
+          "studio_voice_label": "A Polish Forced Labourer’s Testi…"
         },
         {
           "id": "cie_germany_l12_src_d",
@@ -15556,7 +15694,9 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4
+          "target_stage": 4,
+          "studio_audio": "/audio/sources/cie_germany/lesson_12_sD.mp3",
+          "studio_voice_label": "A Berlin Mother on Bombing & Bas…"
         },
         {
           "id": "cie_germany_l12_src_e",
@@ -15573,7 +15713,9 @@ export default {
           "image": "/images/weimar_nazi_germany/museum/museum_03_reichstag_ballot_nov1932.jpg",
           "image_alt": "Weimar Reichstag Election Ballot (Contrast: Nov 1932) — archival source",
           "caption": "",
-          "target_stage": 5
+          "target_stage": 5,
+          "studio_audio": "/audio/sources/cie_germany/lesson_12_sE.mp3",
+          "studio_voice_label": "Weimar Reichstag Election Ballot…"
         }
       ],
       "vocab": [
@@ -16529,7 +16671,9 @@ export default {
           "label": "Long-Term Consequence",
           "detail": "Hitler killed himself on 30 April 1945; unconditional surrender on 8 May ended the Third Reich in total ruin."
         }
-      ]
+      ],
+      "prologue_audio": "/audio/lessons/cie_germany/lesson_12_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ]
 }

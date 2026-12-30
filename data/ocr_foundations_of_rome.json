@@ -10560,7 +10560,7 @@
           "studio_voice_label": "The Golden Pyrgi Tablets (c. 500…",
           "question_badge": "Cause & Consequence",
           "src": "/images/ocr_ancient/rome_pyrgi_tablets.jpg",
-          "target_stage": 3,
+          "target_stage": 5,
           "evidential_move": "Anchors Diplomatic Standing With Archaic Treaties",
           "story_bridge": "Contemporary Pyrgi gold and Polybius' archaic Carthaginian treaty prove Rome negotiated Mediterranean pacts even amid Etruscan border crises."
         }
@@ -11841,7 +11841,7 @@
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_3_sA.mp3",
           "studio_voice_label": "Livy",
           "question_badge": "Cause & Consequence",
-          "target_stage": 3,
+          "target_stage": 2,
           "evidential_move": "Traces Debt Bondage Behind Veteran Anger",
           "story_bridge": "Through the scarred centurion's speech, Livy links unpaid hoplite service and wartime tributum directly to brutal nexum chains."
         },

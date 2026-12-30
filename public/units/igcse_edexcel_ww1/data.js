@@ -6340,7 +6340,7 @@ export default {
           "image": "/images/aqa_conflict_ww1/l05_src_d_recruits_1914.jpg",
           "image_alt": "British Volunteers Enlisting at a Racecourse (1914) — archival source",
           "caption": "British Volunteers Enlisting at a Racecourse (1914)",
-          "target_stage": 2,
+          "target_stage": 1,
           "studio_audio": "/audio/sources/igcse_edexcel_ww1/lesson_5_sB.mp3",
           "studio_voice_label": "British Volunteers Enlisting at…"
         },
@@ -14622,7 +14622,7 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4,
+          "target_stage": 1,
           "studio_audio": "/audio/sources/igcse_edexcel_ww1/lesson_11_sB.mp3",
           "studio_voice_label": "Ludendorff on the “Black Day” at…"
         },

@@ -171,6 +171,13 @@ export function resolveWorkbookTaskMeta(unitId, lessonId, qObj, qText, qIdx, les
       note: qObj.workbook_note || '',
     };
   }
+  if (qObj?.workbook_badge && typeof qObj.workbook_badge === 'string' && qObj.workbook_badge.trim()) {
+    return {
+      inWorkbook: true,
+      label: qObj.workbook_badge.trim(),
+      note: qObj.workbook_note || '',
+    };
+  }
 
   const type = String(qObj?.type || qObj?.question_type || '').toLowerCase();
   const text = String(qText || '').toLowerCase();
@@ -366,8 +373,32 @@ export function resolveWorkbookTaskMeta(unitId, lessonId, qObj, qText, qIdx, les
     };
   }
 
-  if (WORKBOOK_PAGE_MAP?.[unitId] || UNITS_WITH_COMPANION_WORKBOOKS.has(unitId)) {
-    const anchor = getWorkbookPageAnchor(unitId, lessonId, Math.max(0, lNum - 1));
+  const unitWbMap = WORKBOOK_PAGE_MAP?.[unitId];
+  if (unitWbMap || UNITS_WITH_COMPANION_WORKBOOKS.has(unitId)) {
+    const mapEntry = unitWbMap
+      ? unitWbMap[lessonId] ||
+        unitWbMap[`lesson_${ktNum}_${lNum}`] ||
+        unitWbMap[`lesson_${lNum}`] ||
+        (lesson?.id ? unitWbMap[lesson.id] : null)
+      : null;
+    if (mapEntry) {
+      const startPg = mapEntry.examPage || mapEntry.page;
+      const endPg = mapEntry.examEndPage || mapEntry.endPage || startPg;
+      const booklet = mapEntry.booklet ? ` (${mapEntry.booklet})` : '';
+      if (startPg && endPg && endPg > startPg) {
+        return {
+          inWorkbook: true,
+          label: `In Printed Workbook • Pages ${startPg}–${endPg}${booklet}`,
+        };
+      }
+      if (startPg) {
+        return {
+          inWorkbook: true,
+          label: `In Printed Workbook • Page ${startPg}${booklet}`,
+        };
+      }
+    }
+    const anchor = getWorkbookPageAnchor(unitId, lesson || lessonId, Math.max(0, lNum - 1));
     if (anchor?.label) {
       return { inWorkbook: true, label: `In Printed Workbook • ${anchor.label}` };
     }

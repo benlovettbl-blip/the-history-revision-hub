@@ -24,11 +24,16 @@ import {
 } from './engine/confidence_calibration.js';
 import { isKs2UnitId } from './utils/ks2_mode.js';
 import { filterAqaHeLessonQuiz } from './engine/aqa_he_cohort_filter.js';
+import { isPeopleStudioV2Unit } from './people_v2_data.js';
 
 export function renderQuizZone(container, unitData) {
   // --- 1. DATA PREPARATION ---
   const curUnit = unitData.id || window.currentUnitId || '';
   const isKs2Quiz = isKs2UnitId(curUnit, unitData);
+  const hasPeopleStudio =
+    isPeopleStudioV2Unit(curUnit) &&
+    Array.isArray(unitData?.key_individuals) &&
+    unitData.key_individuals.length > 0;
   const calCopy = getCalibrationCopy(isKs2Quiz);
   let quizPack = [];
   let masterBank = [];
@@ -316,12 +321,12 @@ export function renderQuizZone(container, unitData) {
                         : ''
                     }
                     ${
-                      window.currentUnitId === 'usa'
+                      hasPeopleStudio
                         ? `
                     <div style="border: 2px solid #0d9488; border-radius: 12px; padding: 25px; text-align: center; cursor: pointer; transition: 0.2s; background: rgba(13, 148, 136, 0.05);" onmouseover="this.style.borderColor='#0f766e'; this.style.background='rgba(13, 148, 136, 0.1)';" onmouseout="this.style.borderColor='#0d9488'; this.style.background='rgba(13, 148, 136, 0.05)';" id="btn-mode-trading-cards">
                         <i class="fa-solid fa-users-rectangle" style="font-size: 3rem; color: #0d9488; margin-bottom: 15px;"></i>
                         <h3 style="margin:0 0 10px 0; color: #0f766e; font-size: 1.5rem;">People &amp; Organisations</h3>
-                        <p style="color: #64748b; margin:0;">Specification-anchored archival dossiers for Civil Rights &amp; Vietnam War figures.</p>
+                        <p style="color: #64748b; margin:0;">Specification-anchored archival dossiers for the key people and organisations of this unit.</p>
                     </div>
                     `
                         : ''
@@ -554,12 +559,12 @@ export function renderQuizZone(container, unitData) {
     });
   }
 
-  if (window.currentUnitId === 'usa') {
+  if (hasPeopleStudio) {
     const btnTrading = container.querySelector('#btn-mode-trading-cards');
     if (btnTrading) {
       btnTrading.addEventListener('click', () => {
         if (typeof window.switchView === 'function') {
-          window.switchView('individuals', 'usa');
+          window.switchView('individuals', curUnit || window.currentUnitId);
         }
       });
     }

@@ -93,6 +93,7 @@
     "audit:literary": "node scripts/audit_literary_companions.cjs",
     "sync:literary": "node scripts/sync_literary_companion.cjs",
     "audit:sources": "node scripts/audit_layer3_sources.cjs",
+    "audit:source-distribution": "node scripts/audit_source_stage_distribution.cjs",
     "manifest:reprint": "node scripts/prepare_vacation_reprint_manifest.cjs",
     "audit:textbook-budget": "node scripts/audit_narrative_budget.cjs",
     "build:textbook:eee": "node scripts/render_eee_28page_master_textbook.cjs",

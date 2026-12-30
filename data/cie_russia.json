@@ -10195,7 +10195,7 @@
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4,
+          "target_stage": 1,
           "studio_audio": "/audio/sources/cie_russia/lesson_8_sC.mp3",
           "studio_voice_label": "Family Waiting Outside a Leningr…"
         },
@@ -11561,7 +11561,7 @@
           "image": "/images/russia_soviet_union/l11_src_a_bezbozhnik_poster.jpg",
           "image_alt": "Anti-Religious Poster by Dmitry Moor (1920s) — archival source",
           "caption": "",
-          "target_stage": 4,
+          "target_stage": 2,
           "studio_audio": "/audio/sources/cie_russia/lesson_9_sD.mp3",
           "studio_voice_label": "Anti-Religious Poster by Dmitry…"
         },
@@ -12913,7 +12913,7 @@
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4,
+          "target_stage": 5,
           "studio_audio": "/audio/sources/cie_russia/lesson_10_sE.mp3",
           "studio_voice_label": "Kazakh Pastoralist Account of Lo…"
         }
@@ -15557,7 +15557,7 @@
           "image": "/images/russia_soviet_union/l15_src_b_workers_club_sports_1930s.jpg",
           "image_alt": "The Serp i Molot Workers’ Club in Moscow (1930s) — archival source",
           "caption": "",
-          "target_stage": 1,
+          "target_stage": 5,
           "studio_audio": "/audio/sources/cie_russia/lesson_12_sA.mp3",
           "studio_voice_label": "The Serp i Molot Workers’ Club i…"
         },
@@ -15576,7 +15576,7 @@
           "image": "/images/russia_soviet_union/l16_src_a_motherhood_hospital_1930s.jpg",
           "image_alt": "Female Factory Workers’ Dormitory, Ural Plant (1935) — archival source",
           "caption": "",
-          "target_stage": 3,
+          "target_stage": 1,
           "studio_audio": "/audio/sources/cie_russia/lesson_12_sB.mp3",
           "studio_voice_label": "Female Factory Workers’ Dormitor…"
         },

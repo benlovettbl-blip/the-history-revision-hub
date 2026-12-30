@@ -550,7 +550,32 @@ export default {
           "image": "/images/ks3_mrp/mrp_l1_b2_cardinal_thomas_wolsey_portrait.jpg",
           "image_alt": "Tudor oval oil portrait of Cardinal Thomas Wolsey in profile wearing scarlet cardinal's mozzetta and biretta while holding a rolled state petition (after Sampson Strong, National Trust Blickling Hall NT 129751).",
           "caption": "Cardinal Thomas Wolsey (c. 1473–1530) in scarlet cardinal's robes holding a rolled petition (after Sampson Strong, National Trust NT 129751): Charged by Henry VIII with securing an annulment from Pope Clement VII, Wolsey fell from power in 1529 when Rome revoked the Blackfriars legatine trial.",
-          "sources": [],
+          "sources": [
+            {
+              "id": "monarchy_religion_power_l1_src_c",
+              "letter": "C",
+              "type": "visual",
+              "src": "/images/ks3_mrp/mrp_l1_s3_great_bible_frontispiece_1539.jpg",
+              "image": "/images/ks3_mrp/mrp_l1_s3_great_bible_frontispiece_1539.jpg",
+              "title": "Source C (Vernacular Scripture & Statecraft): Title Page of the Great Bible (Hans Holbein the Younger, 1539)",
+              "caption": "Hand-coloured 1539 woodcut title page of the Great Bible ('The Byble in Englyshe', National Library of Wales), showing King Henry VIII receiving the Word of God directly from heaven and handing Scripture downward to Archbishop Cranmer and Thomas Cromwell while loyal subjects cry 'God Save the Kynge'.",
+              "author": "Hans Holbein the Younger / Thomas Cromwell",
+              "date": "1539",
+              "question_badge": "STATE-SANCTIONED REFORMATION & HIERARCHY",
+              "question": "How does the frontispiece of the Great Bible illustrate the new hierarchy of power established by Henry VIII's Reformation?",
+              "model_answer": "God appears at the top passing scripture directly to King Henry, completely bypassing the Pope. Henry distributes the Bible to Cranmer (clergy) and Cromwell (nobility), while ordinary subjects shout 'Vivat Rex!' below; this frames the King as God's sole terrestrial vicar on earth.",
+              "context": "In 1538, Cromwell ordered every parish church in England to purchase a copy of the English Great Bible, placing vernacular scripture under royal oversight.",
+              "teacher_notes": {
+                "hinge_question": "Why did Henry VIII allow the Bible in English while brutally burning Protestants who challenged Catholic doctrine?",
+                "source_context": "In 1539, the Great Bible placed English scripture under royal authority, bypassing Rome. **Class Discussion:** Why did Henry VIII allow the Bible in English while brutally burning Protestants who challenged Catholic doctrine?"
+              },
+              "source_context": "In 1538, Cromwell ordered every parish church in England to purchase a copy of the English Great Bible, placing vernacular scripture under royal oversight.",
+              "image_alt": "Hand-coloured 1539 woodcut title page inscribed The Byble in Englyshe (Great Bible), showing King Henry VIII enthroned at the top handing Verbum Dei Bibles to Archbishop Thomas Cranmer and Thomas Cromwell above English subjects crying Vivat Rex and God Save the Kynge.",
+              "target_stage": 3,
+              "evidential_move": "Visualises Royal Authority Replacing Rome",
+              "story_bridge": "Printed to enforce Cromwell’s new church laws, Holbein’s 1539 title page places King Henry directly beneath heaven handing English scripture to Cranmer and Cromwell without any Pope."
+            }
+          ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> Popes had ended royal marriages before, yet Pope Clement VII in Rome was trapped. In May 1527, Holy Roman Emperor Charles V sent troops who attacked and looted Rome. Because Charles was Catherine’s powerful nephew, his soldiers held the Pope prisoner inside Castel Sant’Angelo.</p><p class=\"prose-p\">Charles warned the <strong>papacy</strong> never to shame his aunt by ending her marriage. Henry’s chief minister, Cardinal Thomas Wolsey, opened a church trial in London, yet Clement stopped the case. Angry at Wolsey’s failure, Henry stripped him of his titles and ordered his arrest.</p>",
           "plate_tabs": [
             {
@@ -600,30 +625,6 @@ export default {
               "target_stage": 4,
               "evidential_move": "Exposes Popular Backlash Against Cromwell",
               "story_bridge": "As Thomas Cromwell steered England away from Rome through Parliament, this October 1536 northern rebel oath vowed loyalty to King Henry while demanding he expel evil councillors."
-            },
-            {
-              "id": "monarchy_religion_power_l1_src_c",
-              "letter": "C",
-              "type": "visual",
-              "src": "/images/ks3_mrp/mrp_l1_s3_great_bible_frontispiece_1539.jpg",
-              "image": "/images/ks3_mrp/mrp_l1_s3_great_bible_frontispiece_1539.jpg",
-              "title": "Source C (Vernacular Scripture & Statecraft): Title Page of the Great Bible (Hans Holbein the Younger, 1539)",
-              "caption": "Hand-coloured 1539 woodcut title page of the Great Bible ('The Byble in Englyshe', National Library of Wales), showing King Henry VIII receiving the Word of God directly from heaven and handing Scripture downward to Archbishop Cranmer and Thomas Cromwell while loyal subjects cry 'God Save the Kynge'.",
-              "author": "Hans Holbein the Younger / Thomas Cromwell",
-              "date": "1539",
-              "question_badge": "STATE-SANCTIONED REFORMATION & HIERARCHY",
-              "question": "How does the frontispiece of the Great Bible illustrate the new hierarchy of power established by Henry VIII's Reformation?",
-              "model_answer": "God appears at the top passing scripture directly to King Henry, completely bypassing the Pope. Henry distributes the Bible to Cranmer (clergy) and Cromwell (nobility), while ordinary subjects shout 'Vivat Rex!' below; this frames the King as God's sole terrestrial vicar on earth.",
-              "context": "In 1538, Cromwell ordered every parish church in England to purchase a copy of the English Great Bible, placing vernacular scripture under royal oversight.",
-              "teacher_notes": {
-                "hinge_question": "Why did Henry VIII allow the Bible in English while brutally burning Protestants who challenged Catholic doctrine?",
-                "source_context": "In 1539, the Great Bible placed English scripture under royal authority, bypassing Rome. **Class Discussion:** Why did Henry VIII allow the Bible in English while brutally burning Protestants who challenged Catholic doctrine?"
-              },
-              "source_context": "In 1538, Cromwell ordered every parish church in England to purchase a copy of the English Great Bible, placing vernacular scripture under royal oversight.",
-              "image_alt": "Hand-coloured 1539 woodcut title page inscribed The Byble in Englyshe (Great Bible), showing King Henry VIII enthroned at the top handing Verbum Dei Bibles to Archbishop Thomas Cranmer and Thomas Cromwell above English subjects crying Vivat Rex and God Save the Kynge.",
-              "target_stage": 4,
-              "evidential_move": "Visualises Royal Authority Replacing Rome",
-              "story_bridge": "Printed to enforce Cromwell’s new church laws, Holbein’s 1539 title page places King Henry directly beneath heaven handing English scripture to Cranmer and Cromwell without any Pope."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> A shrewd royal lawyer named Thomas Cromwell showed Henry VIII that England was an \"Empire\" answerable to no foreign Pope. Cromwell used the Reformation Parliament at Westminster to pass bold new <strong>statute</strong> laws. Henry frightened English bishops with heavy fines until the clergy bowed to royal control.</p><p class=\"prose-p\">Parliament halted church taxes paid to Rome, called <strong>annates</strong>, and passed the 1533 Act in Restraint of Appeals. That landmark statute outlawed all legal appeals from English courts to the Pope, paving the way for the 1534 Act of Supremacy. Newly appointed Archbishop Thomas Cranmer ended Henry’s marriage and crowned Anne Boleyn queen.</p>",
@@ -782,7 +783,7 @@ export default {
           },
           "source_context": "In 1538, Cromwell ordered every parish church in England to purchase a copy of the English Great Bible, placing vernacular scripture under royal oversight.",
           "image_alt": "Hand-coloured 1539 woodcut title page inscribed The Byble in Englyshe (Great Bible), showing King Henry VIII enthroned at the top handing Verbum Dei Bibles to Archbishop Thomas Cranmer and Thomas Cromwell above English subjects crying Vivat Rex and God Save the Kynge.",
-          "target_stage": 4,
+          "target_stage": 3,
           "evidential_move": "Visualises Royal Authority Replacing Rome",
           "story_bridge": "Printed to enforce Cromwell’s new church laws, Holbein’s 1539 title page places King Henry directly beneath heaven handing English scripture to Cranmer and Cromwell without any Pope."
         },

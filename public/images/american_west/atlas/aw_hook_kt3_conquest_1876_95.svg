@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 740" width="1080" height="740">
+  <style>svg g { opacity: 1 !important; }</style>
     
     <defs>
       <clipPath id="clip_aw_1080_740">

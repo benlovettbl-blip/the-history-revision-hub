@@ -1318,7 +1318,7 @@
         }
       ],
       "teacher_notes": {
-        "primer": "This opening Year 9 enquiry compares how democratic institutions buckled across post-1919 Europe—contrasting Fascist Italy, Stalin’s USSR, and Weimar’s collapse into Nazi dictatorship without duplicating full GCSE Weimar depth.",
+        "primer": "This opening Year 9 enquiry compares how democratic institutions buckled across post-1919 Europe—contrasting Fascist Italy, Stalin’s USSR, and Weimar’s collapse into Nazi dictatorship without duplicating upper-school Weimar depth.",
         "objectives": [
           {
             "objective": "Explain how post-1919 instability and the 1929 Wall Street Crash eroded trust in moderate coalition governments.",
@@ -2326,30 +2326,6 @@
           "isReversed": false,
           "sources": [
             {
-              "id": "l2_appeasement_road_to_war_src_a",
-              "letter": "A",
-              "title": "Source A (Speech): Emperor Haile Selassie Appeals to the League of Nations (30 June 1936)",
-              "text": "“I assert that the problem submitted to the Assembly today is a much wider one. It is not merely a question of the settlement of Italian aggression. It is collective security: it is the very existence of the League of Nations... God and history will remember your judgment. It is us today. It will be you tomorrow.”",
-              "citation": "Emperor Haile Selassie I of Ethiopia, address to the League of Nations Assembly, Geneva, 30 June 1936.",
-              "question_badge": "Source Inference",
-              "question": "What warning did Emperor Haile Selassie give European nations in Source A?",
-              "model_answer": "Haile Selassie warned that failing to defend Ethiopia against Italian invasion destroyed collective security, predicting that European nations would soon face the same aggression themselves.",
-              "source_context": "Delivered in Amharic while Italian journalists jeered from the gallery; Ethiopia received no effective League help.",
-              "context": "Delivered in Amharic while Italian journalists jeered from the gallery; Ethiopia received no effective League help.",
-              "type": "visual",
-              "src": "/images/interwar_ww2/l02_src_a_haile_selassie_geneva_1936.jpg",
-              "image": "/images/interwar_ww2/l02_src_a_haile_selassie_geneva_1936.jpg",
-              "studio_audio": "/audio/sources/interwar_ww2/l2_appeasement_road_to_war_sA.mp3",
-              "teacher_notes": {
-                "source_context": "Delivered in Amharic while Italian journalists jeered from the gallery; Ethiopia received no effective League help. **Class Discussion:** Why did Haile Selassie’s warning “It is us today; it will be you tomorrow” prove tragically accurate by 1939?",
-                "discussion_question": "Why did Haile Selassie’s warning “It is us today; it will be you tomorrow” prove tragically accurate by 1939?"
-              },
-              "studio_voice_label": "Emperor Haile Selassie Appeals t…",
-              "target_stage": 1,
-              "evidential_move": "Delivers Prophetic Warning to Europe",
-              "story_bridge": "Standing before the League in June 1936, Haile Selassie explains firsthand why failing to halt Italian aggression in Abyssinia threatened every small nation next."
-            },
-            {
               "id": "l2_appeasement_road_to_war_src_b",
               "letter": "B",
               "title": "Source B (Photograph): Ethiopian Defenders at War Against Italian Aggression (1936)",
@@ -2471,7 +2447,32 @@
           "theme_heading": "Rearmament, Spain & The Austrian Anschluss (1936–1938)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> During the Spanish Civil War, Hitler and Mussolini tested bombers for General Franco. In April 1937, German planes flattened the market town of <strong>Guernica</strong>, shocking British voters who feared London would burn next. Prime Minister <strong>Neville Chamberlain</strong> argued Britain’s air force was still too weak to fight.</p><p class=\"prose-p\">At home, Hitler rebuilt tanks and warplanes openly. In March 1938, Nazi troops entered Vienna to force the <strong>Anschluss</strong>, uniting Austria with Germany. By taking Austria, Germany boxed Czechoslovakia in on three borders and edged closer to war.</p>",
           "isReversed": true,
-          "sources": [],
+          "sources": [
+            {
+              "id": "l2_appeasement_road_to_war_src_a",
+              "letter": "A",
+              "title": "Source A (Speech): Emperor Haile Selassie Appeals to the League of Nations (30 June 1936)",
+              "text": "“I assert that the problem submitted to the Assembly today is a much wider one. It is not merely a question of the settlement of Italian aggression. It is collective security: it is the very existence of the League of Nations... God and history will remember your judgment. It is us today. It will be you tomorrow.”",
+              "citation": "Emperor Haile Selassie I of Ethiopia, address to the League of Nations Assembly, Geneva, 30 June 1936.",
+              "question_badge": "Source Inference",
+              "question": "What warning did Emperor Haile Selassie give European nations in Source A?",
+              "model_answer": "Haile Selassie warned that failing to defend Ethiopia against Italian invasion destroyed collective security, predicting that European nations would soon face the same aggression themselves.",
+              "source_context": "Delivered in Amharic while Italian journalists jeered from the gallery; Ethiopia received no effective League help.",
+              "context": "Delivered in Amharic while Italian journalists jeered from the gallery; Ethiopia received no effective League help.",
+              "type": "visual",
+              "src": "/images/interwar_ww2/l02_src_a_haile_selassie_geneva_1936.jpg",
+              "image": "/images/interwar_ww2/l02_src_a_haile_selassie_geneva_1936.jpg",
+              "studio_audio": "/audio/sources/interwar_ww2/l2_appeasement_road_to_war_sA.mp3",
+              "teacher_notes": {
+                "source_context": "Delivered in Amharic while Italian journalists jeered from the gallery; Ethiopia received no effective League help. **Class Discussion:** Why did Haile Selassie’s warning “It is us today; it will be you tomorrow” prove tragically accurate by 1939?",
+                "discussion_question": "Why did Haile Selassie’s warning “It is us today; it will be you tomorrow” prove tragically accurate by 1939?"
+              },
+              "studio_voice_label": "Emperor Haile Selassie Appeals t…",
+              "target_stage": 2,
+              "evidential_move": "Delivers Prophetic Warning to Europe",
+              "story_bridge": "Standing before the League in June 1936, Haile Selassie explains firsthand why failing to halt Italian aggression in Abyssinia threatened every small nation next."
+            }
+          ],
           "image": "/images/interwar_ww2/l02_b2_guernica_ruins_1937.jpg",
           "image_alt": "Bombed ruins of the Basque town of Guernica in Spain after the April 1937 air raid",
           "caption": "Ruins of Guernica (April 1937): Pictures of civilian terror convinced many Britons that avoiding an aerial war justified diplomatic concessions.",
@@ -2637,7 +2638,7 @@
             "discussion_question": "Why did Haile Selassie’s warning “It is us today; it will be you tomorrow” prove tragically accurate by 1939?"
           },
           "studio_voice_label": "Emperor Haile Selassie Appeals t…",
-          "target_stage": 1,
+          "target_stage": 2,
           "evidential_move": "Delivers Prophetic Warning to Europe",
           "story_bridge": "Standing before the League in June 1936, Haile Selassie explains firsthand why failing to halt Italian aggression in Abyssinia threatened every small nation next."
         },
@@ -3782,7 +3783,32 @@
           "theme_heading": "Blitzkrieg & The Dunkirk Evacuation (May–June 1940)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> After months of quiet “Phoney War”, German <strong>Blitzkrieg</strong> struck western Europe in May 1940. Fast tank columns punched through the Ardennes forest, trapping Allied armies on the coast. France surrendered in June. New Prime Minister <strong>Winston Churchill</strong> vowed Britain would “never surrender.”</p><p class=\"prose-p\">In Operation Dynamo, Royal Navy destroyers and civilian <strong>Little Ships</strong> crossed shell-swept waters off <strong>Dunkirk</strong>. Under Luftwaffe attack, crews rescued <strong>338,000 British and French soldiers</strong>, leaving heavy guns and trucks behind. Britain’s core army lived to fight on.</p>",
           "isReversed": false,
-          "sources": [],
+          "sources": [
+            {
+              "id": "l3_1940_survival_and_blitz_src_e",
+              "letter": "E",
+              "title": "Source E (Government Poster): Ministry of Information “Keep Calm and Carry On” Poster (1939)",
+              "text": "Designed in 1939 beneath King George VI’s Tudor Crown, this Ministry of Information poster urged British civilians to stay disciplined and carry on daily work if heavy air raids struck—though 2.45 million copies were held in reserve and never widely displayed.",
+              "citation": "Ministry of Information Home Publicity poster, designed 1939 (Public Domain).",
+              "question_badge": "Author’s Purpose",
+              "question": "What attitude was Source E designed to encourage among civilians if German bombing began in 1939–1940?",
+              "model_answer": "Using the royal crown and brief instructions, the poster aimed to prevent panic on the Home Front by urging ordinary citizens to remain calm, loyal, and disciplined during air raids.",
+              "source_context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war.",
+              "context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war.",
+              "type": "visual",
+              "src": "/images/interwar_ww2/l03_src_e_moi_blitz_poster.jpg",
+              "image": "/images/interwar_ww2/l03_src_e_moi_blitz_poster.jpg",
+              "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sE.mp3",
+              "teacher_notes": {
+                "source_context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war. **Class Discussion:** How could both official calls for calm unity (Source D and Source E) and sharp class anger over shelters (Source C) exist in the very same streets?",
+                "discussion_question": "How could both official calls for calm unity (Source D and Source E) and sharp class anger over shelters (Source C) exist in the very same streets?"
+              },
+              "studio_voice_label": "Ministry of Information “Keep Ca…",
+              "target_stage": 1,
+              "evidential_move": "Illustrates State Messaging for Civilians",
+              "story_bridge": "Alongside rationing and industrial controls, this reserve Ministry of Information poster shows how the British state planned to steady Home Front morale under attack."
+            }
+          ],
           "image": "/images/interwar_ww2/l03_b1_dunkirk_beaches_1940.jpg",
           "image_alt": "Long queues of British and Allied soldiers waiting on the beach at Dunkirk for evacuation ships in May 1940",
           "caption": "Dunkirk beach, May 1940: Navy crews and civilian boats rescued 338,000 troops, though heavy weapons and vehicles were abandoned across France.",
@@ -3985,7 +4011,21 @@
               "target_stage": 3,
               "evidential_move": "Challenges Cheerful Blitz Myth Underground",
               "story_bridge": "Recorded anonymously in Stepney, this Mass Observation diary tests whether the Blitz truly united rich and poor in shared comfort."
-            },
+            }
+          ],
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> From September 1940 to May 1941, German <strong>Blitz</strong> bombers hit London, Coventry, Belfast, and Clydebank, killing over <strong>forty thousand civilians</strong>. Neighbours pulled strangers from rubble. Wardens and women volunteers kept tea vans and fire pumps running.</p><p class=\"prose-p\">Yet <strong>Ministry of Information</strong> posters showing smiling Londoners hid sharp class divides. Rich guests slept in dry West End hotel cellars, while East End dockers packed damp railway arches lacking toilets. Private <strong>Mass Observation</strong> diaries recorded exhaustion, anger at high black-market prices, and quiet fear.</p>",
+          "pair_bridge": "Uncensored East End diary vs official press photo",
+          "image": "/images/interwar_ww2/museum_02_arp_gas_rattle_iwm.jpg",
+          "image_alt": "Black-and-white 1941 photograph showing a Civil Defence warden’s shiny gas-proof gauntlet holding a slatted wooden gas-warning rattle upright.",
+          "caption": "British ARP Warden’s Wooden Gas-Warning Rattle (1938–1941): A gloved warden’s wooden clacker poised for a poison gas raid that never came."
+        },
+        {
+          "act": 4,
+          "title": "Women’s Mobilisation & Wartime Control (1940–1941)",
+          "theme_heading": "Women’s Mobilisation & Wartime Control (1940–1941)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Keeping Britain alive during the <strong>Blitz</strong> demanded total effort at home. Parliament brought in strict <strong>rationing</strong> of butter, meat, sugar, and petrol so families ate fairly while shops ran low. Citizens dug allotments on bomb sites and gave scrap iron.</p><p class=\"prose-p\">Record numbers of women stepped into wartime jobs. Millions worked long shifts filling shells at Woolwich, farming in the <strong>Women’s Land Army</strong>, and guiding guns with <strong>ATS crews</strong>. Pay still trailed men’s wages, yet women’s labour kept Britain’s war works open.</p>",
+          "isReversed": true,
+          "sources": [
             {
               "id": "l3_1940_survival_and_blitz_src_d",
               "letter": "D",
@@ -4006,47 +4046,9 @@
                 "discussion_question": "How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?"
               },
               "studio_voice_label": "“The Current Is Carried On” (1940)",
-              "target_stage": 3,
+              "target_stage": 4,
               "evidential_move": "Shows Censors Crafting Calm Image",
               "story_bridge": "Put straight beside the Stepney shelter diary, this official Ministry of Information scene shows the calm civilian determination censors wanted on display."
-            }
-          ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> From September 1940 to May 1941, German <strong>Blitz</strong> bombers hit London, Coventry, Belfast, and Clydebank, killing over <strong>forty thousand civilians</strong>. Neighbours pulled strangers from rubble. Wardens and women volunteers kept tea vans and fire pumps running.</p><p class=\"prose-p\">Yet <strong>Ministry of Information</strong> posters showing smiling Londoners hid sharp class divides. Rich guests slept in dry West End hotel cellars, while East End dockers packed damp railway arches lacking toilets. Private <strong>Mass Observation</strong> diaries recorded exhaustion, anger at high black-market prices, and quiet fear.</p>",
-          "pair_bridge": "Uncensored East End diary vs official press photo",
-          "image": "/images/interwar_ww2/museum_02_arp_gas_rattle_iwm.jpg",
-          "image_alt": "Black-and-white 1941 photograph showing a Civil Defence warden’s shiny gas-proof gauntlet holding a slatted wooden gas-warning rattle upright.",
-          "caption": "British ARP Warden’s Wooden Gas-Warning Rattle (1938–1941): A gloved warden’s wooden clacker poised for a poison gas raid that never came."
-        },
-        {
-          "act": 4,
-          "title": "Women’s Mobilisation & Wartime Control (1940–1941)",
-          "theme_heading": "Women’s Mobilisation & Wartime Control (1940–1941)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Keeping Britain alive during the <strong>Blitz</strong> demanded total effort at home. Parliament brought in strict <strong>rationing</strong> of butter, meat, sugar, and petrol so families ate fairly while shops ran low. Citizens dug allotments on bomb sites and gave scrap iron.</p><p class=\"prose-p\">Record numbers of women stepped into wartime jobs. Millions worked long shifts filling shells at Woolwich, farming in the <strong>Women’s Land Army</strong>, and guiding guns with <strong>ATS crews</strong>. Pay still trailed men’s wages, yet women’s labour kept Britain’s war works open.</p>",
-          "isReversed": true,
-          "sources": [
-            {
-              "id": "l3_1940_survival_and_blitz_src_e",
-              "letter": "E",
-              "title": "Source E (Government Poster): Ministry of Information “Keep Calm and Carry On” Poster (1939)",
-              "text": "Designed in 1939 beneath King George VI’s Tudor Crown, this Ministry of Information poster urged British civilians to stay disciplined and carry on daily work if heavy air raids struck—though 2.45 million copies were held in reserve and never widely displayed.",
-              "citation": "Ministry of Information Home Publicity poster, designed 1939 (Public Domain).",
-              "question_badge": "Author’s Purpose",
-              "question": "What attitude was Source E designed to encourage among civilians if German bombing began in 1939–1940?",
-              "model_answer": "Using the royal crown and brief instructions, the poster aimed to prevent panic on the Home Front by urging ordinary citizens to remain calm, loyal, and disciplined during air raids.",
-              "source_context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war.",
-              "context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war.",
-              "type": "visual",
-              "src": "/images/interwar_ww2/l03_src_e_moi_blitz_poster.jpg",
-              "image": "/images/interwar_ww2/l03_src_e_moi_blitz_poster.jpg",
-              "studio_audio": "/audio/sources/interwar_ww2/l3_1940_survival_and_blitz_sE.mp3",
-              "teacher_notes": {
-                "source_context": "Prepared alongside “Your Courage, Your Cheerfulness, Your Resolution Will Bring Us Victory” before war broke out in September 1939, most “Keep Calm” posters were pulped later in the war. **Class Discussion:** How could both official calls for calm unity (Source D and Source E) and sharp class anger over shelters (Source C) exist in the very same streets?",
-                "discussion_question": "How could both official calls for calm unity (Source D and Source E) and sharp class anger over shelters (Source C) exist in the very same streets?"
-              },
-              "studio_voice_label": "Ministry of Information “Keep Ca…",
-              "target_stage": 4,
-              "evidential_move": "Illustrates State Messaging for Civilians",
-              "story_bridge": "Alongside rationing and industrial controls, this reserve Ministry of Information poster shows how the British state planned to steady Home Front morale under attack."
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Keeping Britain alive during the <strong>Blitz</strong> demanded total effort at home. Parliament brought in strict <strong>rationing</strong> of butter, meat, sugar, and petrol so families ate fairly while shops ran low. Citizens dug allotments on bomb sites and gave scrap iron.</p><p class=\"prose-p\">Record numbers of women stepped into wartime jobs. Millions worked long shifts filling shells at Woolwich, farming in the <strong>Women’s Land Army</strong>, and guiding guns with <strong>ATS crews</strong>. Pay still trailed men’s wages, yet women’s labour kept Britain’s war works open.</p>"
@@ -4187,7 +4189,7 @@
             "discussion_question": "How does knowing a photograph was published by the Ministry of Information change the way historians judge its evidence of Blitz morale?"
           },
           "studio_voice_label": "“The Current Is Carried On” (1940)",
-          "target_stage": 3,
+          "target_stage": 4,
           "evidential_move": "Shows Censors Crafting Calm Image",
           "story_bridge": "Put straight beside the Stepney shelter diary, this official Ministry of Information scene shows the calm civilian determination censors wanted on display."
         },
@@ -4211,7 +4213,7 @@
             "discussion_question": "How could both official calls for calm unity (Source D and Source E) and sharp class anger over shelters (Source C) exist in the very same streets?"
           },
           "studio_voice_label": "Ministry of Information “Keep Ca…",
-          "target_stage": 4,
+          "target_stage": 1,
           "evidential_move": "Illustrates State Messaging for Civilians",
           "story_bridge": "Alongside rationing and industrial controls, this reserve Ministry of Information poster shows how the British state planned to steady Home Front morale under attack."
         }
@@ -8233,18 +8235,6 @@
           "theme_heading": "Island-Hopping & The Cost of Invasion (1942–1945)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> At the Battle of Midway in June 1942, US Navy carriers sank four Japanese aircraft carriers and turned the Pacific tide. Slowly, Allied forces began <strong>island-hopping</strong>, skipping strong Japanese bases to seize key airstrips closer to Tokyo.</p><p class=\"prose-p\">Resistance grew fiercer near Japan’s home soil. At <strong>Okinawa</strong> in spring 1945, twelve thousand US troops and over one hundred thousand Japanese soldiers and civilians died amid kamikaze strikes. Warnings reached President <strong>Harry Truman</strong> that invading mainland Japan could cost massive Allied and Japanese lives.</p>",
           "isReversed": true,
-          "sources": [],
-          "image": "/images/interwar_ww2/l06_b2_singapore_surrender_1942.jpg",
-          "image_alt": "British General Arthur Percival negotiating the surrender of Singapore with Japanese General Tomoyuki Yamashita on 15 February 1942",
-          "caption": "Singapore surrender talks, 15 February 1942: Britain’s worst defeat initiated three bitter years of island-hopping before Allied ships neared Japan.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> At the Battle of Midway in June 1942, US Navy carriers sank four Japanese aircraft carriers and turned the Pacific tide. Slowly, Allied forces began <strong>island-hopping</strong>, skipping strong Japanese bases to seize key airstrips closer to Tokyo.</p><p class=\"prose-p\">Resistance grew fiercer near Japan’s home soil. At <strong>Okinawa</strong> in spring 1945, twelve thousand US troops and over one hundred thousand Japanese soldiers and civilians died amid kamikaze strikes. Warnings reached President <strong>Harry Truman</strong> that invading mainland Japan could cost massive Allied and Japanese lives.</p>"
-        },
-        {
-          "act": 3,
-          "title": "Hiroshima & Nagasaki: The Atomic Dawn (6–9 August 1945)",
-          "theme_heading": "Hiroshima & Nagasaki: The Atomic Dawn (6–9 August 1945)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Since 1942, British, Canadian, and US teams on the secret <strong>Manhattan Project</strong> had built the first atomic bombs. Turning down a harmless warning blast, President Truman ordered nuclear strikes to force rapid surrender.</p><p class=\"prose-p\">At 8:15 am on 6 August 1945, an atomic bomb flattened <strong>Hiroshima</strong>, killing eighty thousand people in blinding heat and blast waves. Three days later, a second bomb struck <strong>Nagasaki</strong>. Over two hundred thousand died by year’s end, while <strong>Hibakusha</strong> survivors bore lifelong sickness.</p>",
-          "isReversed": false,
           "sources": [
             {
               "id": "l6_pacific_atomic_aftermath_src_a",
@@ -8266,10 +8256,23 @@
                 "discussion_question": "Look closely at the phrase “surrounded by workers’ homes”: what does Source B prove planners knew about civilian casualties?"
               },
               "studio_voice_label": "US Interim Committee Recommends…",
-              "target_stage": 3,
+              "target_stage": 2,
               "evidential_move": "Reveals Top Planners Rejecting Warning",
               "story_bridge": "This June 1945 US committee record explains the exact strategic calculation behind Truman’s decision to strike a city without warning."
-            },
+            }
+          ],
+          "image": "/images/interwar_ww2/l06_b2_singapore_surrender_1942.jpg",
+          "image_alt": "British General Arthur Percival negotiating the surrender of Singapore with Japanese General Tomoyuki Yamashita on 15 February 1942",
+          "caption": "Singapore surrender talks, 15 February 1942: Britain’s worst defeat initiated three bitter years of island-hopping before Allied ships neared Japan.",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> At the Battle of Midway in June 1942, US Navy carriers sank four Japanese aircraft carriers and turned the Pacific tide. Slowly, Allied forces began <strong>island-hopping</strong>, skipping strong Japanese bases to seize key airstrips closer to Tokyo.</p><p class=\"prose-p\">Resistance grew fiercer near Japan’s home soil. At <strong>Okinawa</strong> in spring 1945, twelve thousand US troops and over one hundred thousand Japanese soldiers and civilians died amid kamikaze strikes. Warnings reached President <strong>Harry Truman</strong> that invading mainland Japan could cost massive Allied and Japanese lives.</p>"
+        },
+        {
+          "act": 3,
+          "title": "Hiroshima & Nagasaki: The Atomic Dawn (6–9 August 1945)",
+          "theme_heading": "Hiroshima & Nagasaki: The Atomic Dawn (6–9 August 1945)",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Since 1942, British, Canadian, and US teams on the secret <strong>Manhattan Project</strong> had built the first atomic bombs. Turning down a harmless warning blast, President Truman ordered nuclear strikes to force rapid surrender.</p><p class=\"prose-p\">At 8:15 am on 6 August 1945, an atomic bomb flattened <strong>Hiroshima</strong>, killing eighty thousand people in blinding heat and blast waves. Three days later, a second bomb struck <strong>Nagasaki</strong>. Over two hundred thousand died by year’s end, while <strong>Hibakusha</strong> survivors bore lifelong sickness.</p>",
+          "isReversed": false,
+          "sources": [
             {
               "id": "l6_pacific_atomic_aftermath_src_b",
               "letter": "B",
@@ -8472,7 +8475,7 @@
             "discussion_question": "Look closely at the phrase “surrounded by workers’ homes”: what does Source B prove planners knew about civilian casualties?"
           },
           "studio_voice_label": "US Interim Committee Recommends…",
-          "target_stage": 3,
+          "target_stage": 2,
           "evidential_move": "Reveals Top Planners Rejecting Warning",
           "story_bridge": "This June 1945 US committee record explains the exact strategic calculation behind Truman’s decision to strike a city without warning."
         },

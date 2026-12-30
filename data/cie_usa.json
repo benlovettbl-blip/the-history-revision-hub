@@ -3559,10 +3559,10 @@
             "Wheat became illegal abroad",
             "Ships refused to sail",
             "Prices doubled automatically",
-            "Foreign buyers stopped purchasing"
+            "Foreign governments retaliate, blocking wheat"
           ],
           "correct": 3,
-          "answer": "Foreign buyers stopped purchasing",
+          "answer": "Foreign governments retaliate, blocking wheat",
           "explanation": "Matching tariffs blocked US wheat and cotton."
         },
         {
@@ -3726,11 +3726,11 @@
           "options": [
             "Federal judgeships",
             "Top bank directorships",
-            "Lowest-paid dirty jobs",
+            "Lowest-paid, harshest casual work",
             "Steel firm ownership"
           ],
           "correct": 2,
-          "answer": "Lowest-paid dirty jobs",
+          "answer": "Lowest-paid, harshest casual work",
           "explanation": "Racism meant they were first fired when sales dipped."
         },
         {
@@ -5046,11 +5046,11 @@
           "options": [
             "Wool winter scarves",
             "Leather driving coats",
-            "Tight corsets, long skirts",
+            "Rigid corsets, ankle-length skirts",
             "Canvas working boots"
           ],
           "correct": 2,
-          "answer": "Tight corsets, long skirts",
+          "answer": "Rigid corsets, ankle-length skirts",
           "explanation": "Lighter clothes matched jazz-hall nightlife."
         },
         {
@@ -6301,12 +6301,12 @@
           "question": "What danger lurked inside cheap homemade moonshine?",
           "options": [
             "Excessive cold brine salt",
-            "Toxic industrial poisons",
+            "Contaminated industrial spirits",
             "High refined cane sugar",
             "Over-filtered spring water"
           ],
           "correct": 1,
-          "answer": "Toxic industrial poisons",
+          "answer": "Contaminated industrial spirits",
           "explanation": "Bad liquor blinded or killed thousands."
         },
         {
@@ -9006,7 +9006,7 @@
           "options": [
             "Capped low by federal rules",
             "Below factory production cost",
-            "Tied strictly to gold bullion",
+            "Tied strictly to gold reserves",
             "Above true company earnings"
           ],
           "correct": 3,
@@ -11245,31 +11245,31 @@
           "concept_widget": {
             "layout": "clash",
             "placement": "post_stage_5",
-            "eyebrow": "Presidential Showdown, 1932",
-            "title": "Hoover’s Depression Record vs Roosevelt’s New Deal",
+            "eyebrow": "Election Showdown, 1932",
+            "title": "Hoover’s Record vs Roosevelt’s New Deal",
             "sides": {
-              "a": "Herbert Hoover’s Record",
-              "b": "Franklin D. Roosevelt’s Promise"
+              "a": "Hoover’s Record",
+              "b": "Roosevelt’s Promise"
             },
             "rows": [
               {
-                "criterion": "Role of Federal Help",
-                "a": "Backed rugged individualism and voluntary charity relief, insisting direct federal handouts weakened American self-reliance.",
-                "b": "Promised an active federal New Deal providing direct jobs, relief for forgotten citizens, and strict bank regulation."
+                "criterion": "Federal Help",
+                "a": "Backed rugged individualism and charity relief; opposed direct federal handouts.",
+                "b": "Promised a New Deal: federal jobs, relief, and bank regulation."
               },
               {
                 "criterion": "Economic Policy",
-                "a": "Signed the Smoot-Hawley tariff, triggering trade retaliation, and lent two billion dollars to banks via the RFC.",
-                "b": "Pledged bold federal intervention targeting ordinary households rather than rescuing big banks while families starved in Hoovervilles."
+                "a": "Smoot-Hawley tariff sparked retaliation; RFC lent $2 billion to banks.",
+                "b": "Pledged bold aid for ordinary families struggling inside Hoovervilles."
               },
               {
-                "criterion": "Public Confidence",
-                "a": "MacArthur’s tanks and tear gas burning the peaceful Bonus Army’s camp destroyed sympathy for Hoover nationwide.",
-                "b": "Warm, tireless whistle-stop campaigning radiated hope despite polio, winning forty-two of forty-eight states in November 1932."
+                "criterion": "Public Trust",
+                "a": "MacArthur’s tanks and tear gas cleared the Bonus Army camp, destroying sympathy.",
+                "b": "Energetic whistle-stop campaigning won 42 of 48 states in 1932."
               }
             ],
-            "outcome": "Exhausted voters handed Democrats overwhelming Congressional majorities, launching America’s biggest peacetime expansion of federal government power.",
-            "discussion_prompt": "Did Hoover lose the 1932 election mainly because of his economic beliefs or the Bonus Army crackdown?",
+            "outcome": "Voters gave Democrats huge majorities, expanding peacetime federal power.",
+            "discussion_prompt": "Did Hoover lose mainly over economic beliefs or the Bonus Army crackdown?",
             "prose_hash": "65de2c21f212"
           },
           "theme_heading": "FDR’s Landslide Election Victory",
@@ -11697,13 +11697,13 @@
           "stage": 2,
           "question": "What happened because of the Smoot-Hawley backlash?",
           "options": [
-            "World trade shrank sharply",
+            "Global trade collapsed sharply",
             "US farm exports doubled fast",
             "Foreign rivals cut duties",
             "Global shipping orders rose"
           ],
           "correct": 0,
-          "answer": "World trade shrank sharply",
+          "answer": "Global trade collapsed sharply",
           "explanation": "Foreign tariffs blocked American grain and cars."
         },
         {
@@ -14559,12 +14559,12 @@
           "question": "Who won the 1936 presidential election?",
           "options": [
             "Alf Landon in close race",
-            "FDR in bigger landslide",
+            "Roosevelt in steeper landslide",
             "Herbert Hoover re-elected",
             "Huey Long as third party"
           ],
           "correct": 1,
-          "answer": "FDR in bigger landslide",
+          "answer": "Roosevelt in steeper landslide",
           "explanation": "Democrats carried 46 of 48 states."
         },
         {

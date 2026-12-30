@@ -5119,10 +5119,6 @@
           "evidential_move": "Supports Stage 4: Historical Significance",
           "story_bridge": "Source D illustrates Balboa’s Proclamation on the Pacific Shore (September 1513) in relation to Balboa Crosses Panama to the Pacific (1513).",
           "studio_voice_label": "Balboa’s Proclamation on the Pac…",
-          "image": "/images/spain_new_world/portrait_balboa.jpg",
-          "image_alt": "Engraved portrait of Vasco Núñez de Balboa",
-          "image_caption": "Ruins of Spain’s Pacific stone port on Panama’s coast following Balboa’s 1513 crossing.",
-          "caption": "Vasco Núñez de Balboa, first European to claim the Pacific shore in September 1513.",
           "studio_audio": "/audio/sources/spain_new_world/lesson_5_sD.mp3"
         },
         {
@@ -8439,9 +8435,6 @@
           "evidential_move": "Supports Stage 5: What Changed?",
           "story_bridge": "Source E illustrates Cortés’s Third Letter on Destroying Tenochtitlan (1522) in relation to Cuauhtémoc and the Aztec Surrender (August 1521).",
           "studio_voice_label": "Cortés’s Third Letter on Destroy…",
-          "image": "/images/spain_new_world/portrait_cuauhtemoc.jpg",
-          "image_alt": "Historic portrait depicting Cuauhtémoc, the last independent Aztec emperor",
-          "image_caption": "Cuauhtémoc led Tenochtitlan’s final 75-day defence until captured in August 1521; Cortés described the destruction in his third letter dated 15 May 1522.",
           "studio_audio": "/audio/sources/spain_new_world/lesson_8_sE.mp3"
         }
       ],
@@ -13528,9 +13521,9 @@
           "title": "The Human Cost: Mit’a and Mercury",
           "theme_heading": "Poisoned Lungs Beneath Cerro Rico",
           "act_title": "The Human Cost: Mit’a and Mercury",
-          "image": "/images/spain_new_world/l13_p4_patio_process_silver.jpg",
-          "image_alt": "Nineteenth-century photograph showing the Spanish-invented patio mercury process used to extract silver from crushed ore",
-          "caption": "Mixing crushed ore with liquid mercury freed vast silver output—at a deadly cost to workers.",
+          "image": "/images/spain_new_world/l13_p3_potosi_cerro_rico_view.jpg",
+          "image_alt": "View of Cerro Rico towering above the town of Potosí",
+          "caption": "Cerro Rico, the silver mountain above Potosí where forced mit’a labourers worked in freezing shafts.",
           "paragraphs": [
             "Digging silver out of **Cerro Rico** demanded huge numbers of workers. Spanish authorities twisted the old Inca **mit’a** system into brutal forced labour. **Andean** villages across Peru were forced to send men every few years to climb down slick ladders into freezing dark shafts, hauling heavy ore sacks back up.",
             "Dust wrecked miners’ lungs, tunnels collapsed, and accidents killed thousands. Later, miners crushed rock and mixed it with liquid **mercury** in open courtyards to pull pure silver from ore. Toxic mercury fumes poisoned workers slowly, turning Potosí into what Spaniards themselves called the *\"mouth of hell.\"* Every shiny silver coin carried an immense hidden human price."
@@ -13784,10 +13777,6 @@
           "evidential_move": "Supports Stage 1: What Can We Infer?",
           "story_bridge": "Source A illustrates Pedro Cieza de León Describing Potosí (1553) in relation to Silver Strike at Potosí (1545).",
           "studio_voice_label": "Pedro Cieza de León Describing P…",
-          "image": "/images/spain_new_world/l13_p3_potosi_cerro_rico_view.jpg",
-          "image_alt": "Historical view of Cerro Rico towering above the silver town of Potosí",
-          "image_caption": "Silver mined at Potosí and Zacatecas was stamped into trusted global Spanish coins.",
-          "caption": "The towering silver mountain Cerro Rico above Potosí in Upper Peru, modern Bolivia.",
           "studio_audio": "/audio/sources/spain_new_world/lesson_13_sA.mp3"
         },
         {
@@ -13884,10 +13873,10 @@
           "evidential_move": "Supports Stage 5: Linking Cause & Effect",
           "story_bridge": "Source E illustrates Reference Plate: Silver Bar Extraction via Mercury (Patio Process) in relation to La Paz and the Silver Corridor.",
           "studio_voice_label": "Reference Plate",
-          "image": "/images/spain_new_world/l11_p3_potosi_painting_1758.jpg",
-          "image_alt": "Eighteenth-century colonial painting of Potosí and its rich mountain processing yards",
-          "image_caption": "Colonial view illustrating the massive scale of Potosí’s silver refining economy.",
-          "caption": "Colonial view of Potosí showing ore mills and silver extraction from Cerro Rico.",
+          "image": "/images/spain_new_world/l13_p4_patio_process_silver.jpg",
+          "image_alt": "Nineteenth-century photograph of mules walking in circles during the patio mercury process at Gould & Curry Mill",
+          "image_caption": "Nineteenth-century albumen photograph showing mules mixing crushed silver ore, salt, and mercury in the patio process.",
+          "caption": "Mules walking in circles to mix crushed ore with salt and mercury in the patio process.",
           "studio_audio": "/audio/sources/spain_new_world/lesson_13_sE.mp3"
         }
       ],

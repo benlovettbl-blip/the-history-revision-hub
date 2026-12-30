@@ -773,7 +773,7 @@ export default {
           "image": "/images/aqa_conflict_interwar/l02_b2_orpen_versailles_1919.jpg",
           "image_alt": "The Signing of Peace in the Hall of Mirrors (1919) — archival source",
           "caption": "",
-          "target_stage": 5,
+          "target_stage": 4,
           "studio_audio": "/audio/sources/cie_20c_core/lesson_1_sD.mp3",
           "studio_voice_label": "The Signing of Peace in the Hall…"
         },
@@ -1900,35 +1900,35 @@ export default {
             "layout": "clash",
             "placement": "post_stage_5",
             "eyebrow": "Versailles Debate, 1919–1923",
-            "title": "Was Versailles an Unfair Diktat or Justified Peace?",
+            "title": "Unfair Diktat or Justified Peace?",
             "sides": {
-              "a": "Versailles Was Unfair",
-              "b": "Versailles Was Justified"
+              "a": "Unfair Diktat",
+              "b": "Justified Peace"
             },
             "rows": [
               {
-                "criterion": "War Guilt and Blame",
-                "a": "Critics argued War Guilt blamed Germany alone while ignoring the shared blunders of all European empires in 1914.",
-                "b": "Allied emotions ran raw after ten million war deaths, making strict terms and accountability feel unavoidable in 1919."
+                "criterion": "War Guilt",
+                "a": "Blamed Germany alone, ignoring shared pre-1914 European mistakes.",
+                "b": "After ten million dead, strict terms felt essential."
               },
               {
-                "criterion": "Reparations and Economy",
-                "a": "Keynes warned huge reparations would ruin Europe; default triggered the 1923 Ruhr occupation and 200-billion-mark bread hyperinflation.",
-                "b": "German factories and farms stayed intact while France and Belgium lay in ruins, needing reparations to repair damage."
+                "criterion": "Reparations",
+                "a": "Default sparked 1923 Ruhr occupation and hyperinflation.",
+                "b": "France and Belgium lay ruined; German factories stayed intact."
               },
               {
-                "criterion": "Land and Fairness",
-                "a": "Millions of Germans fell under foreign rule without self-determination while losing vital coalfields and overseas colonies.",
-                "b": "Germany’s own 1918 Treaty of Brest-Litovsk seized a third of Russia’s people, making Allied terms look far milder."
+                "criterion": "Territory",
+                "a": "Millions of Germans lost self-determination, coalfields, and colonies.",
+                "b": "Germany’s harsh 1918 Brest-Litovsk treaty dwarfed Allied terms."
               },
               {
-                "criterion": "Impact on Germany",
-                "a": "Anger over army cuts and humiliation fuelled the Kapp Putsch, over 350 political murders, and wiped-out middle-class savings.",
-                "b": "Stresemann restored stability by ending passive resistance and launching the Rentenmark, showing Weimar could survive economic shocks."
+                "criterion": "Impact",
+                "a": "Fuelled Kapp Putsch, 350 murders, and wiped-out savings.",
+                "b": "Stresemann’s Rentenmark showed Weimar could restore stability."
               }
             ],
-            "outcome": "Versailles answered Allied grievances on paper yet bred deep German bitterness that shook Weimar democracy until 1923.",
-            "discussion_prompt": "Does comparing Versailles with the 1918 Treaty of Brest-Litovsk make the Allied peace terms seem fair?",
+            "outcome": "Versailles satisfied Allied anger yet bred deep German bitterness.",
+            "discussion_prompt": "Does Brest-Litovsk (1918) make Versailles look fairer?",
             "prose_hash": "b39a7ba3e12d"
           },
           "theme_heading": "Arguments That Versailles Was Justified",
@@ -6150,7 +6150,7 @@ export default {
           "image": "/images/aqa_conflict_interwar/l09_src_c_rearmament_rhineland_cartoon.jpg",
           "image_alt": "British Cartoon on Rearmament & the Rhineland (1936) — archival source",
           "caption": "",
-          "target_stage": 3,
+          "target_stage": 2,
           "studio_audio": "/audio/sources/cie_20c_core/lesson_5_sB.mp3",
           "studio_voice_label": "British Cartoon on Rearmament &…"
         },
@@ -8850,7 +8850,7 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3,
+          "target_stage": 5,
           "studio_audio": "/audio/sources/cie_20c_core/lesson_7_sB.mp3",
           "studio_voice_label": "Joseph Stalin’s Reply to Churchi…"
         },
@@ -10018,30 +10018,30 @@ export default {
             "layout": "clash",
             "placement": "post_stage_5",
             "eyebrow": "Cold War Origins, 1947–1949",
-            "title": "Who Started the Cold War: USSR or USA?",
+            "title": "Who Started the Cold War?",
             "sides": {
-              "a": "Case Against the USSR",
-              "b": "Case Against the USA"
+              "a": "Case Against USSR",
+              "b": "Case Against USA"
             },
             "rows": [
               {
-                "criterion": "Eastern Europe and Aid",
-                "a": "Rigged elections, satellite states, and banning Marshall aid via Comecon looked like relentless communist expansion breaking Yalta’s promises.",
-                "b": "The Truman Doctrine and $13 billion Marshall Plan looked to Moscow like aggressive dollar imperialism isolating Soviet allies."
+                "criterion": "Eastern Europe",
+                "a": "Rigged elections, satellite states, and Comecon broke Yalta promises.",
+                "b": "Truman Doctrine and $13B Marshall Plan looked like dollar imperialism."
               },
               {
-                "criterion": "Berlin Crisis, 1948–1949",
-                "a": "Stalin cut roads, railways, canals, and power to starve 2.2 million West Berliners until the 324-day Airlift prevailed.",
-                "b": "Western powers unilaterally merged German zones and introduced the Deutschmark without consulting Moscow, provoking Stalin’s furious blockade."
+                "criterion": "Berlin, 1948–49",
+                "a": "Stalin cut supplies to 2.2 million Berliners until the Airlift won.",
+                "b": "Western powers merged zones and launched the Deutschmark unilaterally."
               },
               {
-                "criterion": "Security and Alliances",
-                "a": "Moscow created East Germany in 1949 and founded the Warsaw Pact after West Germany joined NATO in 1955.",
-                "b": "Truman’s atomic secrecy, harsh tone, and forming NATO alarmed a USSR recovering from 27 million war deaths."
+                "criterion": "Alliances",
+                "a": "Moscow created East Germany (1949) and the Warsaw Pact (1955).",
+                "b": "Atomic secrecy and NATO alarmed a USSR mourning 27 million dead."
               }
             ],
-            "outcome": "Both superpowers acted from deep security fears and misread each other’s moves, locking Europe into Cold War.",
-            "discussion_prompt": "Was Stalin’s Berlin Blockade an act of aggressive expansion or a desperate reaction to Western actions in Germany?",
+            "outcome": "Both superpowers acted from fear, misreading rivals into Cold War.",
+            "discussion_prompt": "Was the Berlin Blockade aggressive expansion or defensive reaction?",
             "prose_hash": "c6f0bea5a7d1"
           },
           "theme_heading": "Assessing Cold War Responsibility",
@@ -10225,7 +10225,7 @@ export default {
           "image": "/images/aqa_cold_war/l03_s3_marshall_plan_berlin_poster_1949.jpg",
           "image_alt": "Marshall Plan Poster in West Berlin (1949) — archival source",
           "caption": "",
-          "target_stage": 1,
+          "target_stage": 2,
           "studio_audio": "/audio/sources/cie_20c_core/lesson_8_sC.mp3",
           "studio_voice_label": "Marshall Plan Poster in West Ber…"
         },
@@ -10244,7 +10244,7 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 1,
+          "target_stage": 5,
           "studio_audio": "/audio/sources/cie_20c_core/lesson_8_sD.mp3",
           "studio_voice_label": "Vyshinsky’s UN Attack on the Mar…"
         },
@@ -11549,7 +11549,7 @@ export default {
           "image": "/images/aqa_conflict_asia/l02_banner_inchon_landing_1950.jpg",
           "image_alt": "MacArthur Landing at Inchon (September 1950) — archival source",
           "caption": "",
-          "target_stage": 2,
+          "target_stage": 1,
           "studio_audio": "/audio/sources/cie_20c_core/lesson_9_sA.mp3",
           "studio_voice_label": "MacArthur Landing at Inchon"
         },
@@ -11625,7 +11625,7 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4,
+          "target_stage": 5,
           "studio_audio": "/audio/sources/cie_20c_core/lesson_9_sE.mp3",
           "studio_voice_label": "Khrushchev’s Private Letter to K…"
         }
@@ -12742,30 +12742,30 @@ export default {
             "layout": "clash",
             "placement": "post_stage_5",
             "eyebrow": "Vietnam War, 1955–1975",
-            "title": "Why US Firepower Failed Against Vietcong Tactics",
+            "title": "Why US Firepower Failed",
             "sides": {
-              "a": "Vietcong and North Vietnam",
-              "b": "United States Forces"
+              "a": "Vietcong & North",
+              "b": "United States"
             },
             "rows": [
               {
-                "criterion": "Battlefield Tactics",
-                "a": "Avoided open battles using ambushes, booby traps, Củ Chi tunnels, and supplies along the Ho Chi Minh Trail.",
-                "b": "Deployed over 500,000 troops with Operation Rolling Thunder bombing, napalm, Agent Orange, Huey helicopters, and search-and-destroy raids."
+                "criterion": "Tactics",
+                "a": "Ambushes, traps, Củ Chi tunnels, and Ho Chi Minh Trail.",
+                "b": "500,000 troops, Rolling Thunder bombing, napalm, Agent Orange, helicopters."
               },
               {
-                "criterion": "Villagers and Support",
-                "a": "Blended seamlessly into rural villages, winning recruits wherever heavy US bombing destroyed farms and killed ordinary civilians.",
-                "b": "Heavy firepower and the 1968 My Lai massacre alienated Vietnamese villagers and shattered moral backing back home."
+                "criterion": "Villagers",
+                "a": "Blended into villages; US bombing drove farmers to join.",
+                "b": "Firepower and My Lai (1968) destroyed local and home support."
               },
               {
-                "criterion": "Media and Resolve",
-                "a": "Despite heavy Tet Offensive losses across 100 cities, relentless local determination proved American claims of quick victory false.",
-                "b": "Nightly television, $30 billion yearly costs, draft protests, Kent State shootings, and Pentagon Papers destroyed American public support."
+                "criterion": "Resolve",
+                "a": "Despite Tet losses, local determination disproved US victory claims.",
+                "b": "TV coverage, $30B yearly cost, protests, and Pentagon Papers broke morale."
               }
             ],
-            "outcome": "Nixon’s Vietnamisation and the 1973 Paris Peace Accords preceded North Vietnamese tanks uniting Saigon under communism in 1975.",
-            "discussion_prompt": "Was America defeated in Vietnam mainly by Vietcong guerrilla tactics or by collapsing political support at home?",
+            "outcome": "After 1973 withdrawal, North Vietnamese tanks captured Saigon in 1975.",
+            "discussion_prompt": "Did US defeat come more from guerrilla tactics or lost home support?",
             "prose_hash": "f7752846ea1f"
           },
           "theme_heading": "Withdrawal, Fall of Saigon & Reasons for Defeat",
@@ -13224,7 +13224,7 @@ export default {
             "Civilian deaths and ruined farms drove villagers to back the Vietcong",
             "Heavy bombing quickly convinced northern leaders to abandon the trail",
             "Chemical spraying stopped American journalists filming combat patrols",
-            "South Vietnamese peasants rapidly gained wealth from US farm programs"
+            "South Vietnamese peasants rapidly gained wealth from US farm programmes"
           ],
           "correct": 0,
           "answer": "Civilian deaths and ruined farms drove villagers to back the Vietcong",
@@ -14331,7 +14331,7 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4,
+          "target_stage": 5,
           "studio_audio": "/audio/sources/cie_20c_core/lesson_11_sE.mp3",
           "studio_voice_label": "The Brezhnev Doctrine"
         }

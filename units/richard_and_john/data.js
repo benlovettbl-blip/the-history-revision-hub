@@ -10473,7 +10473,7 @@ window.unitData = {
           "src": "/images/richard_and_john/l08_src_b_caen_castle_normandy.jpg",
           "image_alt": "Broad pale limestone defensive ramparts and flanking towers of medieval Château de Caen in Normandy",
           "caption": "Limestone curtain walls of William the Conqueror’s ducal castle at Caen in Normandy, surrendered rapidly to Philip II once John withdrew to England in 1204 (CC BY-SA 4.0).",
-          "target_stage": 5,
+          "target_stage": 3,
           "evidential_move": "Shows Ducal Strongholds Yielding After Gaillard",
           "story_bridge": "Look at Caen Castle's formidable limestone walls to appreciate how swiftly Norman magnates opened ducal fortresses once John fled across the Channel."
         }

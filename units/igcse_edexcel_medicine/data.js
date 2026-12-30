@@ -770,7 +770,7 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 2,
+          "target_stage": 1,
           "studio_audio": "/audio/sources/igcse_edexcel_medicine/lesson_1_sB.mp3",
           "studio_voice_label": "Dr John Hall Opposes Chloroform…"
         },
@@ -3254,36 +3254,36 @@ export default {
           "concept_widget": {
             "layout": "clash",
             "placement": "post_stage_5",
-            "eyebrow": "Public Health 1842–1854",
-            "title": "Public Health Reformers Versus Laissez-Faire and Miasma",
+            "eyebrow": "Public Health, 1842–1854",
+            "title": "Reformers vs Laissez-Faire and Miasma",
             "sides": {
-              "a": "Reformers and Water Evidence",
-              "b": "Laissez-Faire and Miasma Resistance"
+              "a": "Reformers & Evidence",
+              "b": "Laissez-Faire & Miasma"
             },
             "rows": [
               {
-                "criterion": "Explaining Cholera",
-                "a": "John Snow’s 1854 spot map linked over 500 Soho deaths to a sewage-polluted Broad Street water pump.",
-                "b": "Officials still clung to miasma bad-air beliefs because Snow could not show invisible cholera germs under microscopes."
+                "criterion": "Cholera Cause",
+                "a": "Snow’s 1854 map linked 500 Soho deaths to the Broad Street pump.",
+                "b": "Officials blamed miasma because invisible germs were not yet proven."
               },
               {
-                "criterion": "Case for State Action",
-                "a": "Edwin Chadwick’s 1842 Report proved filthy slums killed young breadwinners and argued clean sewers would save taxpayers money.",
-                "b": "Early Victorian MPs defended laissez-faire and low taxes while only wealthy property-owners held the vote before 1867."
+                "criterion": "State Action",
+                "a": "Chadwick’s 1842 Report argued clean sewers would save taxpayers money.",
+                "b": "Property-owning MPs backed laissez-faire and opposed higher local taxes."
               },
               {
-                "criterion": "Enforcing the 1848 Act",
-                "a": "Liverpool and 181 other towns used Local Boards and Medical Officers to build sewers and clean water pipes.",
-                "b": "Action stayed mostly voluntary, letting the rate-hating Dirty Party block clean-ups and shut Chadwick’s Board down in 1854."
+                "criterion": "1848 Act",
+                "a": "Liverpool and 181 towns hired Medical Officers to build sewers.",
+                "b": "Voluntary rules let the Dirty Party block reforms and end Chadwick’s Board."
               },
               {
-                "criterion": "Testing Water Companies",
-                "a": "Snow proved Southwark and Vauxhall water customers died fourteen times faster than Lambeth customers while brewery workers escaped.",
-                "b": "Private water firms and landlords avoided strict controls, leaving back-to-back slums sharing overflowing toilets beside drinking pumps."
+                "criterion": "Water Tests",
+                "a": "Southwark and Vauxhall customers died 14 times faster than Lambeth’s.",
+                "b": "Private water firms resisted controls; slums kept overflowing toilets beside pumps."
               }
             ],
-            "outcome": "Chadwick and Snow exposed deadly slum water, yet compulsory clean-ups waited until Pasteur and Koch later proved germs.",
-            "discussion_prompt": "Why did proving a link between polluted water and cholera in 1854 fail to end government laissez-faire immediately?",
+            "outcome": "Compulsory clean-ups waited until Pasteur and Koch later proved germs.",
+            "discussion_prompt": "Why did Snow’s 1854 cholera evidence not end laissez-faire immediately?",
             "prose_hash": "5ab51c2c2deb"
           },
           "plate_tabs": [
@@ -7475,7 +7475,7 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 3,
+          "target_stage": 1,
           "studio_audio": "/audio/sources/igcse_edexcel_medicine/lesson_6_sD.mp3",
           "studio_voice_label": "Dr Henry Bastian Defends Spontan…"
         },
@@ -10511,7 +10511,7 @@ export default {
           "options": [
             "Fair shares, cod-liver oil, and orange juice improved nutrition",
             "Strict sugar shortages rapidly increased severe childhood rickets",
-            "Wartime austerity forced councils to suspend free school dinners",
+            "Wartime spending cuts forced councils to suspend free school dinners",
             "Convoy blockades triggered widespread starvation in industrial towns"
           ],
           "correct": 0,

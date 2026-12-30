@@ -2,67 +2,100 @@ const fs = require('fs');
 const path = require('path');
 const { pathToFileURL } = require('url');
 
+const ROOT_DIR = path.resolve(__dirname, '..');
+const DATA_DIR = path.join(ROOT_DIR, 'data');
+const UNITS_DIR = path.join(ROOT_DIR, 'units');
+
+const SKIP_NON_UNIT_JSONS = new Set(['first_fleet.json', 'temp_water_backup.json']);
+
+function isSkippedNonUnitFile(fileName) {
+  return (
+    !fileName.endsWith('.json') ||
+    SKIP_NON_UNIT_JSONS.has(fileName) ||
+    fileName.endsWith('_spec.json') ||
+    fileName.includes('backup') ||
+    fileName.includes('manifest')
+  );
+}
+
+function discoverCanonicalUnits() {
+  return fs
+    .readdirSync(DATA_DIR)
+    .filter((f) => !isSkippedNonUnitFile(f))
+    .sort()
+    .map((f) => {
+      try {
+        const raw = JSON.parse(fs.readFileSync(path.join(DATA_DIR, f), 'utf8'));
+        const u = raw && (raw.data || raw);
+        if (!u || !Array.isArray(u.lessons)) return null;
+        return f.replace(/\.json$/, '');
+      } catch (_) {
+        return null;
+      }
+    })
+    .filter(Boolean);
+}
+
+function discoverV2Units() {
+  if (!fs.existsSync(UNITS_DIR)) return [];
+  return fs
+    .readdirSync(UNITS_DIR)
+    .filter((u) => fs.existsSync(path.join(UNITS_DIR, u, 'data_v2_4act.js')))
+    .sort();
+}
+
+async function loadUnitData(unitId, isV2, targetFileName) {
+  if (!isV2) {
+    const jsonPath = path.join(DATA_DIR, `${unitId}.json`);
+    if (fs.existsSync(jsonPath)) {
+      const raw = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+      return raw && (raw.data || raw);
+    }
+  }
+  const dataPath = path.join(UNITS_DIR, unitId, targetFileName);
+  if (!fs.existsSync(dataPath)) return null;
+  globalThis.window = globalThis.window || {};
+  globalThis.window.UNIT_DATA = undefined;
+  const mod = await import(pathToFileURL(dataPath).href);
+  return mod.default || mod.unitData || globalThis.window.UNIT_DATA;
+}
+
 /**
  * Automated Source-to-Act Alignment Guardrail
  * Verifies that every (<span class="archival-meta-tag">Source X</span>) text citation
  * in an Act narrative block has a corresponding block.source attached to that exact block
- * with a matching source letter.
+ * (or in lesson.sources) with a matching source letter.
  */
 async function runAudit() {
   const args = process.argv.slice(2);
   const isV2 = args.includes('--v2');
   const targetUnitArg = args.find((a) => !a.startsWith('--'));
   const targetFileName = isV2 ? 'data_v2_4act.js' : 'data.js';
-  const unitsDir = path.resolve(__dirname, '../units');
-
-  const defaultUnits = [
-    'australia',
-    'cme_new',
-    'cold_war',
-    'edexcel_medicine',
-    'eee',
-    'first_british_empire',
-    'great_war',
-    'great_war_part2',
-    'industrialisation_and_empire',
-    'ks2_ww2',
-    'medieval_england',
-    'monarchy_religion_power',
-    'post_war_britain',
-    'second_british_empire',
-    'the_shoah',
-    'trip_ypres',
-    'usa',
-    'water_and_sanitation',
-    'weimar_nazi_germany',
-  ];
 
   const unitsToAudit = targetUnitArg
     ? [targetUnitArg]
-    : defaultUnits.filter((u) => fs.existsSync(path.join(unitsDir, u, targetFileName)));
+    : isV2
+      ? discoverV2Units()
+      : discoverCanonicalUnits();
 
   console.log('====================================================');
   console.log(`🔍 SOURCE-TO-ACT ALIGNMENT AUDITOR${isV2 ? ' (4-Act V2)' : ''}`);
   console.log('====================================================');
-  console.log(`Auditing units: ${unitsToAudit.join(', ')}\n`);
+  console.log(`Auditing ${unitsToAudit.length} unit(s)...\n`);
 
   let totalErrors = 0;
   let totalCitationsChecked = 0;
   let totalBlocksChecked = 0;
+  let totalUnitsAudited = 0;
 
   for (const unitId of unitsToAudit) {
-    const dataPath = path.join(unitsDir, unitId, targetFileName);
-    if (!fs.existsSync(dataPath)) {
-      continue;
-    }
-
     try {
-      const mod = await import(pathToFileURL(dataPath).href);
-      const unitData = mod.default || mod.unitData;
+      const unitData = await loadUnitData(unitId, isV2, targetFileName);
       if (!unitData || !Array.isArray(unitData.lessons)) {
         continue;
       }
 
+      totalUnitsAudited++;
       let unitErrors = 0;
       console.log(`▶ Unit: [${unitId}] (${unitData.lessons.length} lessons)`);
 
@@ -81,7 +114,7 @@ async function runAudit() {
             totalCitationsChecked++;
             const citedLetter = m[1].toUpperCase();
 
-            // Check block.source (legacy) or lesson.sources (3-layer gold standard)
+            // Check block.source (legacy), block.sources, or lesson.sources (3-layer gold standard)
             let matchingSource = null;
             if (block.source) {
               const blockLetter =
@@ -90,6 +123,15 @@ async function runAudit() {
               if (blockLetter === citedLetter) {
                 matchingSource = block.source;
               }
+            }
+
+            if (!matchingSource && Array.isArray(block.sources)) {
+              matchingSource = block.sources.find((s) => {
+                const sLetter =
+                  s.letter?.toUpperCase() ||
+                  (s.title || '').match(/Source\s+([A-Z])\b/i)?.[1]?.toUpperCase();
+                return sLetter === citedLetter;
+              });
             }
 
             if (!matchingSource && Array.isArray(lesson.sources)) {
@@ -103,7 +145,7 @@ async function runAudit() {
 
             if (!matchingSource) {
               console.error(
-                `  ❌ [${unitId} | ${lessonId} | Act ${actNum}] Text cites Source ${citedLetter} via archival-meta-tag, but NO matching source found in block.source or lesson.sources!`,
+                `  ❌ [${unitId} | ${lessonId} | Act ${actNum}] Text cites Source ${citedLetter} via archival-meta-tag, but NO matching source found in block.source, block.sources, or lesson.sources!`,
               );
               unitErrors++;
               totalErrors++;
@@ -123,7 +165,7 @@ async function runAudit() {
 
   console.log('\n====================================================');
   console.log(
-    `Audited ${totalBlocksChecked} narrative blocks. Verified ${totalCitationsChecked} archival source citations.`,
+    `Audited ${totalUnitsAudited} unit(s), ${totalBlocksChecked} narrative blocks. Verified ${totalCitationsChecked} archival source citations.`,
   );
 
   if (totalErrors > 0) {

@@ -4705,7 +4705,7 @@ export default {
         }
       ],
       "teacher_notes": {
-        "primer": "100% original Year 8 Evidential Enquiry (zero copy-paste from GCSE Spain & the New World). Pairs Matthew Restall and Camilla Townsend scholarship with Indigenous primary sources (Lienzo de Tlaxcala, Florentine Codex, khipu, Guaman Poma) to dismantle the “handful of Spaniards” myth and link Potosí silver straight into global trade.",
+        "primer": "100% original Year 8 Evidential Enquiry (zero copy-paste from upper-school Spain & the New World). Pairs Matthew Restall and Camilla Townsend scholarship with Indigenous primary sources (Lienzo de Tlaxcala, Florentine Codex, khipu, Guaman Poma) to dismantle the “handful of Spaniards” myth and link Potosí silver straight into global trade.",
         "objectives": [
           {
             "objective": "Use eyewitness and archaeological evidence to evaluate the sophistication of Tenochtitlán and Cusco before conquest.",

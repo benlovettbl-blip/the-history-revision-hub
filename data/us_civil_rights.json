@@ -1603,7 +1603,23 @@
               "target_stage": 4,
               "evidential_move": "Captures Courtroom Courage Against White Terror",
               "story_bridge": "Sharecropper Mose Wright's courtroom accusation shows extraordinary courage inside the same Mississippi trial where an all-white jury freed Emmett Till's killers."
-            },
+            }
+          ],
+          "image": "/images/usa/kt1/usa_l04_b1_mamie_till_funeral_burr_oak_1955.jpg",
+          "image_alt": "Mamie Till-Mobley weeping beside family members at Emmett Till’s burial, September 1955",
+          "caption": "Mamie Till-Mobley (centre) supported by family at Burr Oak Cemetery, Illinois, during Emmett Till’s funeral (6 September 1955, Smithsonian NMAAHC, CC0).",
+          "pair_bridge": "Mississippi courtroom witness vs Chicago open-casket grief"
+        },
+        {
+          "act": 5,
+          "act_title": "Why 1954–1955 Marked a Turning Point",
+          "title": "Why 1954–1955 Marked a Turning Point",
+          "theme_heading": "Why 1954–1955 Marked a Turning Point",
+          "heading": "Why 1954–1955 Marked a Turning Point",
+          "text": "<p><span class=\"para-ref\">[1.5]</span> Together, <strong>Brown v. Board</strong> and <strong>Emmett Till’s</strong> killing taught a hard lesson. Winning a Supreme Court vote in Washington could not shield Black children in Mississippi. Local white juries, police, and governors simply ignored federal law.</p>\n<p>Yet the cruelty of 1955 did not break Black resolve. Instead, it fired up a new generation. Young readers who saw Emmett Till’s photo vowed never to accept <strong>lynching</strong> and <strong>segregation</strong>, and ten weeks later Montgomery riders acted.</p>",
+          "content": "<p><span class=\"para-ref\">[1.5]</span> Together, <strong>Brown v. Board</strong> and <strong>Emmett Till’s</strong> killing taught a hard lesson. Winning a Supreme Court vote in Washington could not shield Black children in Mississippi. Local white juries, police, and governors simply ignored federal law.</p>\n<p>Yet the cruelty of 1955 did not break Black resolve. Instead, it fired up a new generation. Young readers who saw Emmett Till’s photo vowed never to accept <strong>lynching</strong> and <strong>segregation</strong>, and ten weeks later Montgomery riders acted.</p>",
+          "body": "<p><span class=\"para-ref\">[1.5]</span> Together, <strong>Brown v. Board</strong> and <strong>Emmett Till’s</strong> killing taught a hard lesson. Winning a Supreme Court vote in Washington could not shield Black children in Mississippi. Local white juries, police, and governors simply ignored federal law.</p>\n<p>Yet the cruelty of 1955 did not break Black resolve. Instead, it fired up a new generation. Young readers who saw Emmett Till’s photo vowed never to accept <strong>lynching</strong> and <strong>segregation</strong>, and ten weeks later Montgomery riders acted.</p>",
+          "sources": [
             {
               "id": "l1_jim_crow_brown_till_source_e",
               "letter": "E",
@@ -1625,26 +1641,11 @@
                 "discussion_question": "Why did photographs in newspapers and magazines change public feeling faster than written speeches?"
               },
               "studio_voice_label": "Mamie Till-Mobley Explains Why S…",
-              "target_stage": 4,
+              "target_stage": 5,
               "evidential_move": "Shows Grief Turning Into Public Proof",
               "story_bridge": "Mamie Till-Mobley's words explain why she opened her son's Chicago casket so magazine photographs forced America to confront Mississippi racial violence."
             }
           ],
-          "image": "/images/usa/kt1/usa_l04_b1_mamie_till_funeral_burr_oak_1955.jpg",
-          "image_alt": "Mamie Till-Mobley weeping beside family members at Emmett Till’s burial, September 1955",
-          "caption": "Mamie Till-Mobley (centre) supported by family at Burr Oak Cemetery, Illinois, during Emmett Till’s funeral (6 September 1955, Smithsonian NMAAHC, CC0).",
-          "pair_bridge": "Mississippi courtroom witness vs Chicago open-casket grief"
-        },
-        {
-          "act": 5,
-          "act_title": "Why 1954–1955 Marked a Turning Point",
-          "title": "Why 1954–1955 Marked a Turning Point",
-          "theme_heading": "Why 1954–1955 Marked a Turning Point",
-          "heading": "Why 1954–1955 Marked a Turning Point",
-          "text": "<p><span class=\"para-ref\">[1.5]</span> Together, <strong>Brown v. Board</strong> and <strong>Emmett Till’s</strong> killing taught a hard lesson. Winning a Supreme Court vote in Washington could not shield Black children in Mississippi. Local white juries, police, and governors simply ignored federal law.</p>\n<p>Yet the cruelty of 1955 did not break Black resolve. Instead, it fired up a new generation. Young readers who saw Emmett Till’s photo vowed never to accept <strong>lynching</strong> and <strong>segregation</strong>, and ten weeks later Montgomery riders acted.</p>",
-          "content": "<p><span class=\"para-ref\">[1.5]</span> Together, <strong>Brown v. Board</strong> and <strong>Emmett Till’s</strong> killing taught a hard lesson. Winning a Supreme Court vote in Washington could not shield Black children in Mississippi. Local white juries, police, and governors simply ignored federal law.</p>\n<p>Yet the cruelty of 1955 did not break Black resolve. Instead, it fired up a new generation. Young readers who saw Emmett Till’s photo vowed never to accept <strong>lynching</strong> and <strong>segregation</strong>, and ten weeks later Montgomery riders acted.</p>",
-          "body": "<p><span class=\"para-ref\">[1.5]</span> Together, <strong>Brown v. Board</strong> and <strong>Emmett Till’s</strong> killing taught a hard lesson. Winning a Supreme Court vote in Washington could not shield Black children in Mississippi. Local white juries, police, and governors simply ignored federal law.</p>\n<p>Yet the cruelty of 1955 did not break Black resolve. Instead, it fired up a new generation. Young readers who saw Emmett Till’s photo vowed never to accept <strong>lynching</strong> and <strong>segregation</strong>, and ten weeks later Montgomery riders acted.</p>",
-          "sources": [],
           "image": "/images/usa/kt1/usa_l01_b3_naacp_leaders_poster_1956.jpg",
           "image_alt": "NAACP leaders holding a poster titled Stamp Out Mississippi-ism listing Emmett Till among four 1955 murder victims",
           "caption": "NAACP leaders display a 1956 recruitment poster (\"Stamp Out Mississippi-ism!\") naming George W. Lee, Lamar Smith, Emmett Till, and Clinton Melton (Public Domain).",
@@ -1798,7 +1799,7 @@
             "discussion_question": "Why did photographs in newspapers and magazines change public feeling faster than written speeches?"
           },
           "studio_voice_label": "Mamie Till-Mobley Explains Why S…",
-          "target_stage": 4,
+          "target_stage": 5,
           "evidential_move": "Shows Grief Turning Into Public Proof",
           "story_bridge": "Mamie Till-Mobley's words explain why she opened her son's Chicago casket so magazine photographs forced America to confront Mississippi racial violence."
         }

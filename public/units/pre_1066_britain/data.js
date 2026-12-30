@@ -273,7 +273,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Challenge pupils’ first impression of “primitive Celts” by pointing out zero battle damage. Class Discussion: Why might a rich tribe sink a gleaming shield into a river instead of carrying it into battle?",
           "target_stage": 1,
           "evidential_move": "Material craft vs Roman stereotype",
-          "story_bridge": "Opens Enquiry 1 by putting a real Iron Age object beside Julius Caesar’s words."
+          "story_bridge": "Opens Enquiry 1 by putting a real Iron Age object beside Julius Caesar’s words.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l1_iron_age_roman_voices_sA.mp3",
+          "studio_voice_label": "Source A (Bronze Artefact): The…"
         },
         {
           "id": "p1066_l1_src_b",
@@ -293,7 +295,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Help Year 7 separate “biased” from “useless”. Class Discussion: If Caesar wrote this for politicians in Rome, what parts of British life would he leave out?",
           "target_stage": 1,
           "evidential_move": "Testing author purpose",
-          "story_bridge": "Contrasts directly with Source A’s skilled bronze and red-glass shield."
+          "story_bridge": "Contrasts directly with Source A’s skilled bronze and red-glass shield.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l1_iron_age_roman_voices_sB.mp3",
+          "studio_voice_label": "Source B (Written History): Juli…"
         },
         {
           "id": "p1066_l1_src_c",
@@ -313,7 +317,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Point out Tacitus was also criticising Rome’s own greed when writing this. Class Discussion: Did accepting Roman towns always make leaders weak, or could rulers like Queen Cartimandua gain power from Rome?",
           "target_stage": 2,
           "evidential_move": "Unpacking Romanisation claims",
-          "story_bridge": "Links to Block 2’s client-ruler diplomacy under Cartimandua."
+          "story_bridge": "Links to Block 2’s client-ruler diplomacy under Cartimandua.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l1_iron_age_roman_voices_sC.mp3",
+          "studio_voice_label": "Source C (Roman Account): Tacitu…"
         },
         {
           "id": "p1066_l1_src_d",
@@ -333,7 +339,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Highlight how thin lead costs far less than carved marble monuments. Class Discussion: Why do these tiny tablets survive in wet mud when wooden letters and spoken complaints disappear?",
           "target_stage": 3,
           "evidential_move": "Recovering non-elite voices",
-          "story_bridge": "Centrepiece source anchoring Enquiry 1’s Right-Page Source Halo."
+          "story_bridge": "Centrepiece source anchoring Enquiry 1’s Right-Page Source Halo.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l1_iron_age_roman_voices_sD.mp3",
+          "studio_voice_label": "Source D (Lead Tablet): Curse Ta…"
         },
         {
           "id": "p1066_l1_src_e",
@@ -353,7 +361,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Note the difference between a single coin and a sealed chest with datable latest coins. Class Discussion: What reasons might stop a wealthy family from digging up their own chest after AD 408?",
           "target_stage": 4,
           "evidential_move": "Dating collapse via archaeology",
-          "story_bridge": "Sets up Enquiry 2’s question about what changed after Rome pulled out."
+          "story_bridge": "Sets up Enquiry 2’s question about what changed after Rome pulled out.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l1_iron_age_roman_voices_sE.mp3",
+          "studio_voice_label": "Source E (Buried Hoard): The Hox…"
         }
       ],
       "comprehension": [
@@ -979,7 +989,9 @@ window.UNIT_DATA = {
           "Silver Buried in Panic",
           "Bias & Buried Clues"
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/pre_1066_britain/l1_iron_age_roman_voices_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l2_kingdoms_faith_global_links",
@@ -1253,7 +1265,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Notice we use a distinct Sutton Hoo object from KS2’s famous helmet. Class Discussion: Why would an East Anglian king want eastern Mediterranean metal buried inside his own grave?",
           "target_stage": 1,
           "evidential_move": "Testing trade continuity",
-          "story_bridge": "Shows Material Evidence widening the frame far beyond East Anglia."
+          "story_bridge": "Shows Material Evidence widening the frame far beyond East Anglia.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l2_kingdoms_faith_global_links_sA.mp3",
+          "studio_voice_label": "Source A (Metal Vessel Detail):…"
         },
         {
           "id": "p1066_l2_src_b",
@@ -1273,7 +1287,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Also mention Bede’s purpose: promoting Christian unity. Class Discussion: Which language in Bede’s list kept a direct link alive to the old Roman world?",
           "target_stage": 2,
           "evidential_move": "Spotting cultural continuity",
-          "story_bridge": "Directly connects Block 2’s Latin learning to Block 3’s Four Nations."
+          "story_bridge": "Directly connects Block 2’s Latin learning to Block 3’s Four Nations.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l2_kingdoms_faith_global_links_sB.mp3",
+          "studio_voice_label": "Source B (Monastic Book): Bede,…"
         },
         {
           "id": "p1066_l2_src_c",
@@ -1293,7 +1309,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Avoid turning pre-1066 history into an England-only story. Class Discussion: How does a stone battle picture tell a different story from a Northumbrian monk’s written book?",
           "target_stage": 3,
           "evidential_move": "Including Pictland / Alba",
-          "story_bridge": "Balances Bede’s Northumbrian lens with northern British evidence."
+          "story_bridge": "Balances Bede’s Northumbrian lens with northern British evidence.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l2_kingdoms_faith_global_links_sC.mp3",
+          "studio_voice_label": "Source C (Carved Stone): Aberlem…"
         },
         {
           "id": "p1066_l2_src_d",
@@ -1313,7 +1331,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Compare Offa’s earthwork border with Cyngen’s stone monument. Class Discussion: How do borders change meaning when both sides leave a monument behind?",
           "target_stage": 3,
           "evidential_move": "Welsh counter-narrative",
-          "story_bridge": "Pairs with Offa’s Dyke to show two sides of the Mercian frontier."
+          "story_bridge": "Pairs with Offa’s Dyke to show two sides of the Mercian frontier.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l2_kingdoms_faith_global_links_sD.mp3",
+          "studio_voice_label": "Source D (Inscribed Cross-Shaft)…"
         },
         {
           "id": "p1066_l2_src_e",
@@ -1333,7 +1353,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Point out the die-cutter probably could not read Arabic, which explains why OFFA REX sits inverted! Class Discussion: What might Offa have used such a rare gold coin to pay for?",
           "target_stage": 4,
           "evidential_move": "Global connection proof",
-          "story_bridge": "Shatters the myth of an isolated island before 1066."
+          "story_bridge": "Shatters the myth of an isolated island before 1066.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l2_kingdoms_faith_global_links_sE.mp3",
+          "studio_voice_label": "Source E (Gold Coin): King Offa’…"
         }
       ],
       "comprehension": [
@@ -1969,7 +1991,9 @@ window.UNIT_DATA = {
           "Offa’s Gold Dinar & Dyke",
           "Rethinking the Dark Ages"
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/pre_1066_britain/l2_kingdoms_faith_global_links_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l3_alfred_aethelflaed_england",
@@ -2239,7 +2263,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Show pupils it is only six centimetres tall — a practical tool, not a giant crown. Class Discussion: Why would a king threatened by Vikings spend gold on reading pointers?",
           "target_stage": 2,
           "evidential_move": "Material link to literacy reform",
-          "story_bridge": "Pairs with Source B’s written preface explaining the aestel."
+          "story_bridge": "Pairs with Source B’s written preface explaining the aestel.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l3_alfred_aethelflaed_england_sA.mp3",
+          "studio_voice_label": "Source A (Royal Object): The Alf…"
         },
         {
           "id": "p1066_l3_src_b",
@@ -2259,7 +2285,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Check who Alfred included (“free-born children” — mainly boys of higher rank, not enslaved labourers). Class Discussion: How does writing in English instead of Latin change who holds knowledge?",
           "target_stage": 2,
           "evidential_move": "Linking literacy to state-building",
-          "story_bridge": "Explains the practical job of Source A’s Alfred Jewel."
+          "story_bridge": "Explains the practical job of Source A’s Alfred Jewel.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l3_alfred_aethelflaed_england_sB.mp3",
+          "studio_voice_label": "Source B (Royal Letter): Alfred’…"
         },
         {
           "id": "p1066_l3_src_c",
@@ -2279,7 +2307,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Contrast MS A (Wessex court focus) with MSS B & C (Mercian memory). Class Discussion: Why might Wessex royal writers downplay Alfred’s daughter after her death?",
           "target_stage": 3,
           "evidential_move": "Comparing chronicle silences",
-          "story_bridge": "Introduces Year 7 to reading omission as real evidence."
+          "story_bridge": "Introduces Year 7 to reading omission as real evidence.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l3_alfred_aethelflaed_england_sC.mp3",
+          "studio_voice_label": "Source C (Rival Chronicles): The…"
         },
         {
           "id": "p1066_l3_src_d",
@@ -2299,7 +2329,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Zoom into the rows of witnessing names at the foot of Charter S416. Class Discussion: Why do winners and neighbours write such different memories of the same battle?",
           "target_stage": 4,
           "evidential_move": "Four Nations check on victory",
-          "story_bridge": "Closes Enquiry 3 by linking military success to contested memory."
+          "story_bridge": "Closes Enquiry 3 by linking military success to contested memory.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l3_alfred_aethelflaed_england_sD.mp3",
+          "studio_voice_label": "Source D (Charter & Rival Report…"
         },
         {
           "id": "p1066_l3_src_e",
@@ -2319,7 +2351,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Help Year 7 see that boring-looking lists can be explosive evidence! Class Discussion: What happens to a Viking army when farmers always have a walled town one day away?",
           "target_stage": 5,
           "evidential_move": "Using administrative records",
-          "story_bridge": "Explains how Wareham’s earth walls stayed manned."
+          "story_bridge": "Explains how Wareham’s earth walls stayed manned.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l3_alfred_aethelflaed_england_sE.mp3",
+          "studio_voice_label": "Source E (Tax & Wall List): The…"
         }
       ],
       "comprehension": [
@@ -2950,7 +2984,9 @@ window.UNIT_DATA = {
           "Brunanburh & One Crown",
           "Forging One Kingdom"
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/pre_1066_britain/l3_alfred_aethelflaed_england_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l4_vikings_cnut_dark_ages_myth",
@@ -3220,7 +3256,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Remind pupils it was found in Lancashire, distinct from Migration L1’s York finds. Class Discussion: Why would traders cut shiny silver jewellery into scrap pieces before burying it?",
           "target_stage": 1,
           "evidential_move": "Material proof of global exchange",
-          "story_bridge": "Anchors the Modern View beside Source B’s stone carving."
+          "story_bridge": "Anchors the Modern View beside Source B’s stone carving.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l4_vikings_cnut_dark_ages_myth_sA.mp3",
+          "studio_voice_label": "Source A (Silver Hoard): The Cue…"
         },
         {
           "id": "p1066_l4_src_b",
@@ -3240,7 +3278,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Zoom in on the slender carved shaft. Class Discussion: Does this stone fit the Traditional View of savage enemies or the Modern View of settled neighbours?",
           "target_stage": 1,
           "evidential_move": "Testing coexistence vs raid myth",
-          "story_bridge": "Balances stories of destruction with lasting shared culture."
+          "story_bridge": "Balances stories of destruction with lasting shared culture.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l4_vikings_cnut_dark_ages_myth_sB.mp3",
+          "studio_voice_label": "Source B (Carved Monument): The…"
         },
         {
           "id": "p1066_l4_src_c",
@@ -3260,7 +3300,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Highlight Wulfstan’s job as a preacher warning a frightened crowd. Class Discussion: Is Wulfstan exaggerating danger, accurately recording fear, or doing both?",
           "target_stage": 2,
           "evidential_move": "Evaluating wartime rhetoric",
-          "story_bridge": "Explains why writers leaning on sermons reach a dark verdict."
+          "story_bridge": "Explains why writers leaning on sermons reach a dark verdict.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l4_vikings_cnut_dark_ages_myth_sC.mp3",
+          "studio_voice_label": "Source C (Wartime Sermon): Archb…"
         },
         {
           "id": "p1066_l4_src_d",
@@ -3280,7 +3322,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Also test provenance: letters from kings are crafted to sound good! Class Discussion: What might Cnut have wanted English nobles to feel when they heard this read aloud?",
           "target_stage": 3,
           "evidential_move": "Checking royal self-image",
-          "story_bridge": "Shows Cnut stepping into Christian European kingship."
+          "story_bridge": "Shows Cnut stepping into Christian European kingship.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l4_vikings_cnut_dark_ages_myth_sD.mp3",
+          "studio_voice_label": "Source D (Royal Letter): King Cn…"
         },
         {
           "id": "p1066_l4_src_e",
@@ -3298,9 +3342,11 @@ window.UNIT_DATA = {
           "src": "/images/pre_1066_britain/pre1066_l4_cnut_tide.png",
           "image": "/images/pre_1066_britain/pre1066_l4_cnut_tide.png",
           "teacher_notes": "Spot how pupils often remember the myth backwards (thinking Cnut was foolish instead of teaching a lesson!). Class Discussion: How do later paintings lock a legend into public memory?",
-          "target_stage": 3,
+          "target_stage": 4,
           "evidential_move": "Separating legend from record",
-          "story_bridge": "Prepares pupils directly for Enquiry 5’s royal propaganda check."
+          "story_bridge": "Prepares pupils directly for Enquiry 5’s royal propaganda check.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l4_vikings_cnut_dark_ages_myth_sE.mp3",
+          "studio_voice_label": "Source E (Later Legend): Henry o…"
         }
       ],
       "comprehension": [
@@ -3931,7 +3977,9 @@ window.UNIT_DATA = {
           "Victorian Tales vs Modern Finds",
           "Why Historians Disagree"
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/pre_1066_britain/l4_vikings_cnut_dark_ages_myth_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     },
     {
       "id": "l5_emma_godwin_prize_1066",
@@ -4197,7 +4245,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Contrast this crisp national coin with myths of “muddy backward Saxons”. Class Discussion: Why would a ruler like Duke William care about capturing a kingdom with a trusted silver penny?",
           "target_stage": 1,
           "evidential_move": "Material proof of state capacity",
-          "story_bridge": "Opens the Significance check with hard economic evidence."
+          "story_bridge": "Opens the Significance check with hard economic evidence.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l5_emma_godwin_prize_1066_sA.mp3",
+          "studio_voice_label": "Source A (Royal Coin): Silver Pe…"
         },
         {
           "id": "p1066_l5_src_b",
@@ -4217,7 +4267,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Notice it is written in Old English rather than Latin — Alfred’s literacy legacy surviving 150 years later! Class Discussion: What makes a wax seal so useful when few people can read?",
           "target_stage": 1,
           "evidential_move": "Linking Alfred’s legacy to 1066",
-          "story_bridge": "Connects Enquiry 3 directly to late Anglo-Saxon government."
+          "story_bridge": "Connects Enquiry 3 directly to late Anglo-Saxon government.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l5_emma_godwin_prize_1066_sB.mp3",
+          "studio_voice_label": "Source B (Royal Order): Wax-Seal…"
         },
         {
           "id": "p1066_l5_src_c",
@@ -4237,7 +4289,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Point out Emma literally sits centre-stage wearing a crown — taller than the kneeling writer! Class Discussion: How does paying for your own history book change what survives?",
           "target_stage": 2,
           "evidential_move": "Evaluating female royal spin",
-          "story_bridge": "Unpacks the cross-Channel tie and royal propaganda together."
+          "story_bridge": "Unpacks the cross-Channel tie and royal propaganda together.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l5_emma_godwin_prize_1066_sC.mp3",
+          "studio_voice_label": "Source C (Royal Spin Book): Fron…"
         },
         {
           "id": "p1066_l5_src_d",
@@ -4257,7 +4311,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Handoff point — stop cleanly before Hastings! Class Discussion: When Edward died on 5 January 1066, which factor left England most exposed: wealth, foreign family ties, or having no child?",
           "target_stage": 4,
           "evidential_move": "Comparing royal patronage & crisis",
-          "story_bridge": "Bridges directly into medieval_england Lesson 1 (5 January 1066)."
+          "story_bridge": "Bridges directly into medieval_england Lesson 1 (5 January 1066).",
+          "studio_audio": "/audio/sources/pre_1066_britain/l5_emma_godwin_prize_1066_sD.mp3",
+          "studio_voice_label": "Source D (Queen’s Book): Life of…"
         },
         {
           "id": "p1066_l5_src_e",
@@ -4277,7 +4333,9 @@ window.UNIT_DATA = {
           "teacher_notes": "Ensure pupils never think wealth grew out of palaces alone. Class Discussion: Why are farm workers often harder to trace by name than kings and queens?",
           "target_stage": 5,
           "evidential_move": "Balancing elite and peasant history",
-          "story_bridge": "Honours ordinary workers alongside Westminster politics."
+          "story_bridge": "Honours ordinary workers alongside Westminster politics.",
+          "studio_audio": "/audio/sources/pre_1066_britain/l5_emma_godwin_prize_1066_sE.mp3",
+          "studio_voice_label": "Source E (Manuscript Art): Ploug…"
         }
       ],
       "comprehension": [
@@ -4897,7 +4955,9 @@ window.UNIT_DATA = {
           "Queen Edith & Empty Cradle",
           "Threshold of a Storm"
         ]
-      }
+      },
+      "prologue_audio": "/audio/lessons/pre_1066_britain/l5_emma_godwin_prize_1066_prologue.mp3",
+      "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ],
   "guided_reading": [

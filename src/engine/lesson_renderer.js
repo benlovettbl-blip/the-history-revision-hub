@@ -1568,20 +1568,7 @@ export function renderLesson(lesson) {
     lesson.sources.forEach((source, sIdx) => {
       const sLetterMatch = (source.title || '').match(/(?:Source|Map|Diagram)\s+([A-Z0-9]+)/i);
       const sLetter = sLetterMatch ? sLetterMatch[1].toUpperCase() : '';
-      const isInteractiveSourceUnit =
-        isGCSEInteractiveUnit(window.currentUnitId || unitId) ||
-        window.currentUnitId === 'monarchy_religion_power' ||
-        unitId === 'monarchy_religion_power' ||
-        window.currentUnitId === 'first_british_empire' ||
-        unitId === 'first_british_empire' ||
-        window.currentUnitId === 'medieval_england' ||
-        unitId === 'medieval_england' ||
-        window.currentUnitId === 'industrialisation_and_empire' ||
-        unitId === 'industrialisation_and_empire' ||
-        window.currentUnitId === 'great_war' ||
-        unitId === 'great_war' ||
-        window.currentUnitId === 'great_war_part2' ||
-        unitId === 'great_war_part2';
+      const isInteractiveSourceUnit = !isKs1 && !isKs2 && !isTrip;
       const cardIdAttr = sLetter
         ? `id="source-card-${sLetter}" data-source-letter="${sLetter}"`
         : '';
@@ -6034,6 +6021,8 @@ export function renderLesson(lesson) {
             });
           });
         });
+      } else if (rawSourcesList.length >= 3) {
+        blockSourceHtml = `<div class="hh-multi-sources-stack" data-source-count="${rawSourcesList.length}" style="display:flex;flex-direction:column;gap:8px;">${rawSourcesList.map((s) => renderSingleArchivalSource(s)).join('')}</div>`;
       } else {
         blockSourceHtml = rawSourcesList.map((s) => renderSingleArchivalSource(s)).join('');
       }
@@ -6078,12 +6067,6 @@ export function renderLesson(lesson) {
           `;
         }
       }
-
-      const isSourceAfter =
-        window.currentUnitId === 'monarchy_religion_power' ||
-        unitId === 'monarchy_religion_power' ||
-        window.currentUnitId === 'first_british_empire' ||
-        unitId === 'first_british_empire';
 
       let effectiveImage =
         typeof block.image === 'string' &&

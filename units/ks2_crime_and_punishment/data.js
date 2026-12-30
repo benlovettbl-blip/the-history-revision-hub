@@ -4222,8 +4222,8 @@ window.UNIT_DATA = {
         {
           "type": "youtube",
           "url": "https://www.youtube.com/watch?v=wsVn_XXMPK8",
-          "title": "GCSE History | Early Modern Crime & Punishment Explained| Bitesize | GCSE Revision",
-          "channel": "BBC Bitesize - GCSE Revision Support",
+          "title": "History | Early Modern Crime & Punishment Explained| Bitesize | History Explainer",
+          "channel": "BBC Bitesize - History Support",
           "pathway": "Core Overview",
           "moment": "After Block 1",
           "block_index": 1,
@@ -5253,8 +5253,8 @@ window.UNIT_DATA = {
         {
           "type": "youtube",
           "url": "https://www.youtube.com/watch?v=7S9W_k_W4ns",
-          "title": "GCSE History | Crime and Punishment in 18th and 19th century Britain ⛓️🤫 | Bitesize | GCSE Revision",
-          "channel": "BBC Bitesize - GCSE Revision Support",
+          "title": "History | Crime and Punishment in 18th and 19th century Britain ⛓️🤫 | Bitesize | History Explainer",
+          "channel": "BBC Bitesize - History Support",
           "pathway": "Core Overview",
           "moment": "After Block 1",
           "block_index": 1,

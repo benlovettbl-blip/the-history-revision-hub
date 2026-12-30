@@ -517,7 +517,7 @@ window.unitData = {
         {
           "act": 2,
           "title": "Rural Strain and Growing Peasant Discontent",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> War disrupted the countryside, home to four-fifths of Russia’s population. Between 1915 and early 1917, conscripting 15 million <strong>peasants</strong> and requisitioning over two million horses stripped villages of farm labour. Growing discontent <strong>among peasants</strong> sharpened as casualty lists lengthened.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Economic chaos broke the food trade between countryside and towns. Printing paper money caused prices to treble by early 1917, making manufactured goods unaffordable. Rather than trade harvests for worthless paper roubles, millions of peasants—already embittered by land hunger and shortages of boots, salt, and tools—hoarded grain and stopped paying rents and taxes.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> War disrupted the countryside, home to four-fifths of Russia’s population. Between 1915 and early 1917, conscripting 15 million <strong>peasants</strong> and requisitioning over two million horses stripped villages of farm labour. Growing discontent <strong>among peasants</strong> sharpened as casualty lists lengthened.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Economic chaos broke the food trade between countryside and towns. Printing paper money caused prices to treble by early 1917, making manufactured goods unaffordable. Millions of peasants were already embittered by land hunger and shortages of boots, salt, and tools. Rather than trade harvests for worthless paper roubles, they hoarded grain and stopped paying rents and taxes.</p>",
           "concept_widget": {
             "discussion_prompt": "Did peasant grain hoarding result more from lost farm labour or from worthless paper money?",
             "nodes": [
@@ -543,9 +543,9 @@ window.unitData = {
             "eyebrow": "RURAL CRISIS • 1915–17",
             "title": "How War Broke Russia’s Food Trade",
             "placement": "stage",
-            "prose_hash": "40a1ef8dcc0e"
+            "prose_hash": "ed3139366dbb"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> War disrupted the countryside, home to four-fifths of Russia’s population. Between 1915 and early 1917, conscripting 15 million <strong>peasants</strong> and requisitioning over two million horses stripped villages of farm labour. Growing discontent <strong>among peasants</strong> sharpened as casualty lists lengthened.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Economic chaos broke the food trade between countryside and towns. Printing paper money caused prices to treble by early 1917, making manufactured goods unaffordable. Rather than trade harvests for worthless paper roubles, millions of peasants—already embittered by land hunger and shortages of boots, salt, and tools—hoarded grain and stopped paying rents and taxes.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> War disrupted the countryside, home to four-fifths of Russia’s population. Between 1915 and early 1917, conscripting 15 million <strong>peasants</strong> and requisitioning over two million horses stripped villages of farm labour. Growing discontent <strong>among peasants</strong> sharpened as casualty lists lengthened.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Economic chaos broke the food trade between countryside and towns. Printing paper money caused prices to treble by early 1917, making manufactured goods unaffordable. Millions of peasants were already embittered by land hunger and shortages of boots, salt, and tools. Rather than trade harvests for worthless paper roubles, they hoarded grain and stopped paying rents and taxes.</p>",
           "theme_heading": "Rural Strain and Growing Peasant Discontent",
           "act_title": "Rural Strain and Growing Peasant Discontent"
         },
@@ -3448,11 +3448,11 @@ window.unitData = {
         {
           "act": 1,
           "title": "Establishment of the Provisional Government",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Following Nicholas II’s abdication, twelve Duma deputies oversaw the <strong>establishment</strong> of the <strong>Provisional Government</strong> on 2 March 1917—a temporary cabinet led by Prince Georgy Lvov alongside eloquent lawyer Alexander <strong>Kerensky</strong>. It was meant as a bridge until nationwide elections for a <strong>Constituent Assembly</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Initially, the cabinet passed popular liberal reforms: abolishing the Okhrana secret police, releasing political prisoners, granting free press and assembly, and ending religious discrimination. Yet those very freedoms allowed angry opponents to organise openly, while the ministers remained unelected landlords and industrialists out of touch with workers.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Following Nicholas II’s abdication, twelve Duma deputies oversaw the <strong>establishment</strong> of the <strong>Provisional Government</strong> on 2 March 1917. This temporary cabinet was led by Prince Georgy Lvov alongside eloquent lawyer Alexander <strong>Kerensky</strong>. It was meant as a bridge until nationwide elections for a <strong>Constituent Assembly</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Initially, the cabinet passed popular liberal reforms: abolishing the Okhrana secret police, releasing political prisoners, granting free press and assembly, and ending religious discrimination. Yet those very freedoms allowed angry opponents to organise openly, while the ministers remained unelected landlords and industrialists out of touch with workers.</p>",
           "image": "/images/russia_soviet_union/l01_src_a_duma_february.jpg",
           "image_alt": "Pre-1917 Imperial Russian admission ticket number 39 printed in old Cyrillic for entry to the State Duma chamber",
           "caption": "Official admission pass to the Imperial State Duma—whose former deputies formed the Provisional Committee in February 1917 (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Following Nicholas II’s abdication, twelve Duma deputies oversaw the <strong>establishment</strong> of the <strong>Provisional Government</strong> on 2 March 1917—a temporary cabinet led by Prince Georgy Lvov alongside eloquent lawyer Alexander <strong>Kerensky</strong>. It was meant as a bridge until nationwide elections for a <strong>Constituent Assembly</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Initially, the cabinet passed popular liberal reforms: abolishing the Okhrana secret police, releasing political prisoners, granting free press and assembly, and ending religious discrimination. Yet those very freedoms allowed angry opponents to organise openly, while the ministers remained unelected landlords and industrialists out of touch with workers.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Following Nicholas II’s abdication, twelve Duma deputies oversaw the <strong>establishment</strong> of the <strong>Provisional Government</strong> on 2 March 1917. This temporary cabinet was led by Prince Georgy Lvov alongside eloquent lawyer Alexander <strong>Kerensky</strong>. It was meant as a bridge until nationwide elections for a <strong>Constituent Assembly</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Initially, the cabinet passed popular liberal reforms: abolishing the Okhrana secret police, releasing political prisoners, granting free press and assembly, and ending religious discrimination. Yet those very freedoms allowed angry opponents to organise openly, while the ministers remained unelected landlords and industrialists out of touch with workers.</p>",
           "theme_heading": "Establishment of the Provisional Government",
           "act_title": "Establishment of the Provisional Government"
         },
@@ -7267,7 +7267,7 @@ window.unitData = {
           "source": "/images/russia_soviet_union/l05_src_a_brest_map_1918.png",
           "caption": "Territories severed from Soviet Russia under the March 1918 Treaty of Brest-Litovsk (Public Domain).",
           "desc": "Historical map showing western Russian territories lost under the March 1918 Treaty of Brest-Litovsk",
-          "target_stage": 1,
+          "target_stage": 5,
           "evidential_move": "Maps Harsh Territorial Price of Peace",
           "story_bridge": "Examine this Brest-Litovsk map alongside Sovnarkom's initial Decree on Peace to see the vast western farmland and industry Russia later sacrificed to stop fighting."
         },
@@ -13474,7 +13474,7 @@ window.unitData = {
         {
           "act": 5,
           "title": "Defeating Bukharin & Stalin’s Emergence as Leader",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[9.9]</span> In 1928, a serious grain procurement crisis struck as peasants hoarded harvests over low prices. Seizing the crisis, Stalin abandoned the NEP and stole Trotsky’s rapid industrialisation and forced grain policies. When <strong>Bukharin</strong> protested against peasant exploitation, Stalin attacked him as a soft \"Right Deviationist\".</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[9.10]</span> Backed by young Central Committee nominees from his Secretariat, Stalin expelled Bukharin, Rykov and Tomsky from the Politburo between November 1929 and December 1930, sealing the removal of rivals for the leadership in 1924–28. By Stalin’s fiftieth birthday in December 1929, newspapers hailed his <strong>emergence</strong> as Lenin’s sole heir and supreme <strong>leader of the USSR</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[9.9]</span> In 1928, a serious grain procurement crisis struck as peasants hoarded harvests over low prices. Seizing the crisis, Stalin abandoned the NEP and stole Trotsky’s rapid industrialisation and forced grain policies. When <strong>Bukharin</strong> protested against peasant exploitation, Stalin attacked him as a soft \"Right Deviationist\".</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[9.10]</span> Backed by young Central Committee nominees from his Secretariat, Stalin expelled Bukharin, Rykov and Tomsky from the Politburo between November 1929 and December 1930. This sealed the removal of rivals for the leadership in 1924–28. By Stalin’s fiftieth birthday in December 1929, newspapers hailed his <strong>emergence</strong> as Lenin’s sole heir and supreme <strong>leader of the USSR</strong>.</p>",
           "concept_widget": {
             "discussion_prompt": "Did Stalin win mainly through clever alliances or because rivals underestimated his Secretariat?",
             "nodes": [
@@ -13506,9 +13506,9 @@ window.unitData = {
             "eyebrow": "STALIN’S RISE • 1924–29",
             "title": "How Stalin Eliminated Every Rival",
             "placement": "post_stage_5",
-            "prose_hash": "3e576e470a45"
+            "prose_hash": "4b278f6ece0a"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[9.9]</span> In 1928, a serious grain procurement crisis struck as peasants hoarded harvests over low prices. Seizing the crisis, Stalin abandoned the NEP and stole Trotsky’s rapid industrialisation and forced grain policies. When <strong>Bukharin</strong> protested against peasant exploitation, Stalin attacked him as a soft \"Right Deviationist\".</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[9.10]</span> Backed by young Central Committee nominees from his Secretariat, Stalin expelled Bukharin, Rykov and Tomsky from the Politburo between November 1929 and December 1930, sealing the removal of rivals for the leadership in 1924–28. By Stalin’s fiftieth birthday in December 1929, newspapers hailed his <strong>emergence</strong> as Lenin’s sole heir and supreme <strong>leader of the USSR</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[9.9]</span> In 1928, a serious grain procurement crisis struck as peasants hoarded harvests over low prices. Seizing the crisis, Stalin abandoned the NEP and stole Trotsky’s rapid industrialisation and forced grain policies. When <strong>Bukharin</strong> protested against peasant exploitation, Stalin attacked him as a soft \"Right Deviationist\".</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[9.10]</span> Backed by young Central Committee nominees from his Secretariat, Stalin expelled Bukharin, Rykov and Tomsky from the Politburo between November 1929 and December 1930. This sealed the removal of rivals for the leadership in 1924–28. By Stalin’s fiftieth birthday in December 1929, newspapers hailed his <strong>emergence</strong> as Lenin’s sole heir and supreme <strong>leader of the USSR</strong>.</p>",
           "theme_heading": "Defeating Bukharin & Stalin’s Emergence as Leader",
           "act_title": "Defeating Bukharin & Stalin’s Emergence as Leader"
         }
@@ -15316,7 +15316,7 @@ window.unitData = {
           "text": "“In the terrible years of the Yezhov terror I spent seventeen months waiting in queues outside Leningrad prisons. Once a blue-lipped woman whispered in my ear: ‘Can you describe this?’ And I answered: ‘I can.’ Then something like a smile slid across her face.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_2_sA.mp3",
           "studio_voice_label": "Poet Anna Akhmatova Remembering…",
-          "target_stage": 2,
+          "target_stage": 1,
           "evidential_move": "Preserves Private Anguish Outside Prison Gates",
           "story_bridge": "Read poet Anna Akhmatova's memory of seventeen months in Leningrad prison queues to contrast silent family dread against public Moscow courtroom theatre."
         },
@@ -23342,7 +23342,7 @@ window.unitData = {
           "source": "/images/russia_soviet_union/l15_src_b_workers_club_sports_1930s.jpg",
           "caption": "Serp i Molot (\"Hammer and Sickle\") Factory Workers’ Club in 1930s Moscow—offering cheap leisure, sports and cinema alongside exhausting shifts (Public Domain).",
           "desc": "Modernist 1930s Moscow workers club building housing factory sports halls, cinema screenings, evening lectures and reading rooms",
-          "target_stage": 2,
+          "target_stage": 5,
           "evidential_move": "Balances Exhausting Shifts With Monumental Leisure",
           "story_bridge": "Examine Moscow's modernist Hammer and Sickle Workers' Club to see how state workplace amenities accompanied harsh discipline and banned strikes."
         },
@@ -23396,7 +23396,7 @@ window.unitData = {
           "text": "“Thirty-two people shared our six-room flat and one gas ring in the hall. Everyone hung their own enamel pan on a nail by the wall with little padlocks on tea canisters, and you had to schedule five minutes in the lavatory before seven o’clock factory sirens rang.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_3_sD.mp3",
           "studio_voice_label": "Resident’s Account of Life Insid…",
-          "target_stage": 4,
+          "target_stage": 1,
           "evidential_move": "Reveals Overcrowded Communal Living Behind Claims",
           "story_bridge": "Read this Moscow kommunalka resident's account of thirty-two sharers and padlocked tea tins to compare ordinary urban crowding against closed elite stores."
         },
@@ -23423,7 +23423,7 @@ window.unitData = {
           "text": "“Unauthorised departure by manual or clerical workers from factories and offices is hereby prohibited under penalty of two to four months’ imprisonment. Truancy without valid excuse—including lateness exceeding twenty minutes—shall be punished by corrective labour at the workplace with wage deductions up to twenty-five per cent.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_3_sE.mp3",
           "studio_voice_label": "Supreme Soviet Work-Discipline D…",
-          "target_stage": 5,
+          "target_stage": 2,
           "evidential_move": "Criminalises Lateness Amid Pre-War Welfare Gains",
           "story_bridge": "Balance the Metro halls and extra doctors of 1935 to 1940 against this harsh June 1940 decree criminalising lateness over twenty minutes."
         }
@@ -24443,7 +24443,7 @@ window.unitData = {
         {
           "act": 1,
           "title": "The “Great Retreat” & 1936 Family Code",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[16.1]</span> By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged. Determined to build stable homes raising workers and soldiers, Stalin abolished <strong>Zhenotdel</strong> in 1930 and swung policy back toward traditional <strong>family life</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[16.2]</span> Unveiled in June 1936, Stalin’s <strong>Family Code</strong> outlawed abortion except for severe medical danger, introduced steep divorce fees—50 roubles for a first divorce, rising to 150 for a second and 300 thereafter— and paid large-family cash grants. State posters praised loyal motherhood, leaving women an exhausting double burden alongside factory shifts.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[16.1]</span> By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged. Determined to build stable homes raising workers and soldiers, Stalin abolished <strong>Zhenotdel</strong> in 1930 and swung policy back toward traditional <strong>family life</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[16.2]</span> Unveiled in June 1936, Stalin’s <strong>Family Code</strong> outlawed abortion except for severe medical danger and paid large-family cash grants. It also introduced steep divorce fees: 50 roubles for a first divorce, rising to 150 for a second and 300 thereafter. State posters praised loyal motherhood, leaving women an exhausting double burden alongside factory shifts.</p>",
           "concept_widget": {
             "discussion_prompt": "Was the 1936 Family Code driven more by demographic panic or ideological conservatism?",
             "nodes": [
@@ -24475,9 +24475,9 @@ window.unitData = {
             "eyebrow": "THE ‘GREAT RETREAT’ • 1930–36",
             "title": "Why Stalin Reversed Revolutionary Family Law",
             "placement": "stage",
-            "prose_hash": "565c5a4daf1a"
+            "prose_hash": "8fd36f44433e"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[16.1]</span> By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged. Determined to build stable homes raising workers and soldiers, Stalin abolished <strong>Zhenotdel</strong> in 1930 and swung policy back toward traditional <strong>family life</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[16.2]</span> Unveiled in June 1936, Stalin’s <strong>Family Code</strong> outlawed abortion except for severe medical danger, introduced steep divorce fees—50 roubles for a first divorce, rising to 150 for a second and 300 thereafter— and paid large-family cash grants. State posters praised loyal motherhood, leaving women an exhausting double burden alongside factory shifts.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[16.1]</span> By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged. Determined to build stable homes raising workers and soldiers, Stalin abolished <strong>Zhenotdel</strong> in 1930 and swung policy back toward traditional <strong>family life</strong>.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[16.2]</span> Unveiled in June 1936, Stalin’s <strong>Family Code</strong> outlawed abortion except for severe medical danger and paid large-family cash grants. It also introduced steep divorce fees: 50 roubles for a first divorce, rising to 150 for a second and 300 thereafter. State posters praised loyal motherhood, leaving women an exhausting double burden alongside factory shifts.</p>",
           "theme_heading": "The “Great Retreat” & 1936 Family Code",
           "act_title": "The “Great Retreat” & 1936 Family Code"
         },

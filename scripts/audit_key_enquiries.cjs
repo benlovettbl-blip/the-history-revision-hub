@@ -3,7 +3,7 @@
  *
  * Automated Age-Calibrated Key Enquiry & Title Architecture Gate
  *
- * Enforces across KS2, KS3, and GCSE units:
+ * Enforces across all non-KS1 KS2, KS3, and GCSE/iGCSE units auto-discovered from data/*.json:
  *   1. Clean Topic Title: `lesson.title` must NOT contain `?` (prevents stacked double-questions),
  *      unless explicitly marked as an Assessment Masterclass.
  *   2. Canonical `lesson.enquiry` Populated: Must be non-empty and end with `?` (or valid assessment tag).
@@ -20,77 +20,54 @@ const path = require('path');
 const { loadUnitDataSync, resolveLessonEnquiry } = require('./components/resolve_unit_enquiries.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
+const DATA_DIR = path.join(ROOT_DIR, 'data');
 
-const STAGE_MAP = {
-  ks2: [
-    'ks2_stone_to_iron_age',
-    'ks2_ancient_egypt',
-    'ks2_ancient_greece',
-    'ks2_romans',
-    'ks2_anglo_saxons_vikings',
-    'ks2_early_islamic_baghdad',
-    'ks2_maya_civilisation',
-    'ks2_kingdom_of_benin',
-    'ks2_victorian_britain',
-    'ks2_crime_and_punishment',
-    'ks2_local_history_detective',
-    'ks2_ww2',
-  ],
-  ks3: [
-    'medieval_england',
-    'monarchy_religion_power',
-    'water_and_sanitation',
-    'first_british_empire',
-    'industrialisation_and_empire',
-    'second_british_empire',
-    'australia',
-    'great_war',
-    'great_war_part2',
-    'the_shoah',
-    'cold_war',
-    'post_war_britain',
-  ],
-  gcse: [
-    'american_west',
-    'british_america',
-    'spain_new_world',
-    'anglo_saxon_norman',
-    'cme_new',
-    'crime_punishment',
-    'edexcel_medicine',
-    'eee',
-    'gcse_cold_war',
-    'henry_viii_ministers',
-    'richard_and_john',
-    'warfare_british_society',
-    'usa',
-    'weimar_nazi_germany',
-    'russia_soviet_union',
-    'ocr_persian_empire',
-    'ocr_alexander',
-    'ocr_cleopatra',
-    'ocr_foundations_of_rome',
-    'maos_china',
-    'aqa_germany',
-    'aqa_america_opportunity',
-    'aqa_conflict_ww1',
-    'aqa_conflict_interwar',
-    'aqa_conflict_asia',
-    'aqa_cold_war',
-    'aqa_health_people',
-    'aqa_power_people',
-    'aqa_migration_empires',
-    'aqa_elizabethan_england',
-    'aqa_norman_england',
-    'cie_20c_core',
-  ],
-};
+const SKIP_NON_UNIT_JSONS = new Set(['first_fleet.json', 'temp_water_backup.json']);
+
+function isSkippedNonUnitFile(fileName) {
+  return (
+    !fileName.endsWith('.json') ||
+    SKIP_NON_UNIT_JSONS.has(fileName) ||
+    fileName.endsWith('_spec.json') ||
+    fileName.includes('backup') ||
+    fileName.includes('manifest')
+  );
+}
+
+function classifyStage(id, u) {
+  const s = String(u.stage || u.key_stage || u.level || u.keyStage || '').toLowerCase();
+  if (id.startsWith('ks1_') || s === 'ks1') return 'ks1';
+  if (id.startsWith('ks2_') || s === 'ks2') return 'ks2';
+  if (s === 'gcse' || s === 'ks4' || /^(aqa_|ocr_|cie_|igcse_|gcse_)/.test(id)) return 'gcse';
+  if (s === 'ks3' || id.startsWith('ks3_')) return 'ks3';
+  return 'ks3';
+}
+
+function buildStageMap() {
+  const map = { ks2: [], ks3: [], gcse: [] };
+  for (const f of fs.readdirSync(DATA_DIR).sort()) {
+    if (isSkippedNonUnitFile(f)) continue;
+    try {
+      const raw = JSON.parse(fs.readFileSync(path.join(DATA_DIR, f), 'utf8'));
+      const u = raw && (raw.data || raw);
+      if (!u || !Array.isArray(u.lessons)) continue;
+      const id = f.replace(/\.json$/, '');
+      const stage = classifyStage(id, u);
+      if (stage === 'ks1') continue;
+      map[stage].push(id);
+    } catch (_) {}
+  }
+  return map;
+}
+
+const STAGE_MAP = buildStageMap();
 
 const AGE_RULES = {
   ks2: {
     minWords: 6,
     maxWords: 14,
-    bannedJargon: /\b(hegemony|subjugate|subjugation|ideological|geopolitical|laissez-faire|orthodoxy|historiography|demographic|eurocentric|asymmetric|monoculture|proletariat)\b/i,
+    bannedJargon:
+      /\b(hegemony|subjugate|subjugation|ideological|geopolitical|laissez-faire|orthodoxy|historiography|demographic|eurocentric|asymmetric|monoculture|proletariat)\b/i,
   },
   ks3: {
     minWords: 6,
@@ -100,7 +77,8 @@ const AGE_RULES = {
   gcse: {
     minWords: 7,
     maxWords: 18,
-    bannedJargon: /\b(acute foreign encirclement|enduring theological compromise|covert proxy intervention|vagabondage)\b/i,
+    bannedJargon:
+      /\b(acute foreign encirclement|enduring theological compromise|covert proxy intervention|vagabondage)\b/i,
   },
 };
 
@@ -140,7 +118,9 @@ function auditUnit(unitId) {
     // Check internal key drift
     for (const k of ['enquiry', 'enquiry_question', 'enquiryQuestion', 'inquiry_question']) {
       if (typeof lesson[k] === 'string' && lesson[k].trim() && lesson[k].trim() !== enq) {
-        issues.push(`${label}: Key mismatch between canonical enquiry and ${k} ("${lesson[k].trim()}")`);
+        issues.push(
+          `${label}: Key mismatch between canonical enquiry and ${k} ("${lesson[k].trim()}")`,
+        );
       }
     }
 
@@ -186,7 +166,9 @@ if (require.main === module) {
   }
 
   console.log(`\n======================================================`);
-  console.log(`🧭 KEY ENQUIRY & AGE-CALIBRATION AUDIT (${targets.length} unit[s])`);
+  console.log(
+    `🧭 KEY ENQUIRY & AGE-CALIBRATION AUDIT (${targets.length} unit[s]: KS2=${STAGE_MAP.ks2.length}, KS3=${STAGE_MAP.ks3.length}, GCSE=${STAGE_MAP.gcse.length})`,
+  );
   console.log(`======================================================`);
 
   let totalIssues = 0;
@@ -203,7 +185,9 @@ if (require.main === module) {
 
   console.log(`======================================================`);
   if (totalIssues === 0) {
-    console.log(`🎉 100% CLEAN: All ${targets.length} unit(s) pass Key Enquiry & Age-Calibration gates!\n`);
+    console.log(
+      `🎉 100% CLEAN: All ${targets.length} unit(s) pass Key Enquiry & Age-Calibration gates!\n`,
+    );
     process.exit(0);
   } else {
     console.log(`📊 Total issues flagged: ${totalIssues}\n`);
