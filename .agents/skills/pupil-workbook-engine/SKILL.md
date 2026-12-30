@@ -142,10 +142,10 @@ Every lesson Verso page pairs 1-to-1 with the 5 `narrative_blocks` (`[X.1]`–`[
 ---
 
 ## 6. Mandatory Before/After Approval Gate, Automated Audit & Desktop Tracker Sync
-- **Step 0 — Mandatory Before/After Preview & Right-Page Task Sign-Off (Before Editing Anything):** Whenever creating or upgrading ANY pupil workbook (and especially KS3 First Empire `32p` rollouts), you MUST pause BEFORE editing code or compiling and present to the user:
+- **Step 0 — Upfront Preview & Right-Page Task Sign-Off (Brand-New Templates / Redesigns Only):** When creating a **brand-new workbook template** or doing a **first-time structural redesign** of a workbook, pause once upfront and present to the user:
   1. **The Old Workbook:** Render/show screenshots or a clear visual summary of the current workbook's Front Cover, Verso, Recto, and Back Cover.
   2. **The Intended Improvements (Lesson-by-Lesson Recto Pitch):** List the exact planned upgrades—and for every KS3 lesson, explicitly name the proposed **topic-led Right-Page Deep Thinking Task & visual graphic** (e.g. *Causal Pie*, *`d3-geo` Map*, *Living Tension Graph*, *Clash of Historians*, *Priority Pyramid*, *Myth vs Reality*) so the user can double-check the pedagogy and visual variety before you build.
-  3. **Wait for Explicit Approval:** Do not edit compiler scripts or generate PDFs until the user approves or tweaks the proposed tasks.
+  3. **Upfront Approval Scope:** Wait for approval only on those brand-new redesigns. **Bypass Step 0 automatically** for bug fixes, data/parity syncs, layout repairs, recompiles, and rollouts following an already-approved template (`AGENTS.md` §2.1) — run the full chain (JSON → `sync_unit` → compile → PNG inspection → R2 sync → trackers → push) without pausing.
 - **Single-Source-of-Truth Workbook ↔ Web App Task Sync ("Touch-It, Wire-It" Rule):**
   - **Content vs. Layout Split:** Historical content (stage questions, exam stems, Sources A–D, images, captions, model answers) belongs exclusively in `data/<unit_id>.json`. Workbook renderer scripts (`scripts/render_*_workbook.cjs`) hold print-layout chrome only (margins, quips, connectives, line pitch, image sizing).
   - **No Big-Bang Rewrites / Mandatory On-Touch Migration:** Do NOT mass-refactor untouched frozen legacy workbooks. Instead, whenever ANY legacy hardcoded workbook (`render_*_workbook.cjs`) is next opened for edits or reprints, convert its exam/task data loading to read directly from `data/<unit_id>.json` as Step 1 before adding or modifying tasks.

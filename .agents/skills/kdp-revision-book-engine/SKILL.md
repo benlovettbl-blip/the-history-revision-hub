@@ -9,9 +9,9 @@ description: Canonical Amazon KDP A4 Paperback GCSE 1-Min Knowledge & Blurt Revi
 
 ---
 
-## 1. Mandatory Step-0 Sign-Off (Before Building Books 6–17 & Other Boards)
+## 1. Mandatory Step-0 Sign-Off (Before Building Any Brand-New KDP Book)
 
-**NEVER write full model answers or compile a 96p/104p PDF for a new unit until the user approves a 1-screen Sign-Off Table** containing:
+**NEVER write full model answers or compile a 96p/104p PDF for a brand-new KDP book until the user approves a 1-screen Sign-Off Table** *(keep this 1 upfront gate for every new Amazon book; bypass it for post-approval fixes, layout/overflow repairs, cover tweaks, A+ updates, or recompiles of an already-approved book — run those end-to-end automatically per `AGENTS.md` §2.1, while still never submitting live to KDP without user confirmation)* containing:
 1. **4-Column Stem Sign-Off Table** (Worked Models + Unseen Mock 1 + Unseen Mock 2 if Paper 2), cross-checked against `public/data/mock_review_index/<unitId>.json`, `data/<unitId>.json`, and `data/calibration/past_paper_recency_ledger.json`:
    `| Slot | Proposed Stem | Verbatim Official Spec Bullet | Last Tested Series (2018–25+) |`
    — **zero overlap** between Models and Unseen Mocks, **zero duplicated events** on `Q1(a)/Q1(b)`, **zero direct repeats** of the last 2 live exam series on Unseen slots.

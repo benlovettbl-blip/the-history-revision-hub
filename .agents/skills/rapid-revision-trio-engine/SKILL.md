@@ -153,7 +153,7 @@ Keep every card board-neutral while matching the thinking pupils actually need o
 
 Never author 20+ lessons in one mega-pass. Follow these 5 waves in order:
 
-### Wave 0 — Prep & 1-Lesson Pilot (Pause for Sign-Off!)
+### Wave 0 — Prep & 1-Lesson Pilot (Pause Only for New Boards / `> 15` Paid TTS Clips)
 1. Read `data/<unitId>.json`, `public/data/specifications/<specFile>.json`, **all unit mock papers** (`public/units/<unitId>/*mock*.html`, `*notebook*.html`, `*minimock*.html` plus `exam_practice` prompts), and 1 exemplar lesson from `data/rapid_recap/weimar_nazi_germany.json` + `data/rapid_recap/card_backs_weimar_nazi_germany.json`. Ground every proposed lens in how that exact topic is actually examined.
 2. Present the complete lesson & lens map (noting any gap-closer cards needed for 100% verbatim spec lock, e.g. `KT 5.7` Sources).
 3. Add any new lens footer labels, 5-KT Pack/Card metadata support, and `applyTtsPronunciations()` overrides in:
@@ -162,7 +162,7 @@ Never author 20+ lessons in one mega-pass. Follow these 5 waves in order:
    - `scripts/generate_rapid_revision_pack.mjs`
    - `scripts/generate_rapid_revision_cards.mjs`
 4. Author **1 pilot lesson per distinct lens** (including a continuity-winning `change_continuity` card if the unit has one, plus Recap + 1-to-1 Card Back), run `node scripts/audit_rapid_recap_quality.mjs --unit=<unitId>`, compile its audio (`--lesson=<pilotId> --tts=gcp_chirp3 --skip-spec-gate`), listen to the MP3 end-to-end via `read_file`, visually inspect `frame_verdict.png`, Pack Sheet PNG, and A5 Card Front + Back PNGs via `read_file`.
-5. **STOP and show the user the pilot previews & full lesson/lens map** for sign-off before authoring the remaining lessons.
+5. **Sign-Off Gate (`AGENTS.md` §2.1):** Pause and show pilot previews + lesson/lens map **only** for a brand-new exam board / unproven layout template or before spending `> 15` new paid Studio TTS clips. **Bypass the pause automatically** for routine fixes, card-back/PDF updates, `<= 15`-clip delta TTS patches, or approved-template repeat waves — run straight through to R2 sync, QA, and push.
 
 ### Wave 1 — Parallel KT Authoring Subagents
 - Split remaining lessons into focused batches of **`5–6` lessons per Key Topic**.

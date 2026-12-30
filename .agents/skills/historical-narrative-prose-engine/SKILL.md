@@ -11,7 +11,7 @@ Activate this skill whenever:
 - auditing, remediating, or rewriting existing narrative blocks for factual, chronological, clarity, or craft flaws;
 - reviewing prose quality before committing to paid Studio TTS (`sync_unit_studio_media.mjs`) or textbook/workbook compilation.
 
-> **Prose Lock & Freeze Guard:** Always check `.agents/classroom_freeze.json` first and honour `AGENTS.md` §4.3. **Never** rewrite voiced `narrative_blocks` *solely* to chase cosmetic Flesch-Kincaid or 3+ syllable tenths. Fix real historical inaccuracies, unintroduced actors, backwards reveals, exam-spec gaps, rubric leaks, or safeguarding flaws — then co-adapt hashes/Spotlight/Visual Story Sheets and run delta Studio TTS only with user sign-off.
+> **Prose Lock & Freeze Guard:** Always check `.agents/classroom_freeze.json` first and honour `AGENTS.md` §4.3. **Never** rewrite voiced `narrative_blocks` *solely* to chase cosmetic Flesch-Kincaid or 3+ syllable tenths. Fix real historical inaccuracies, unintroduced actors, backwards reveals, exam-spec gaps, rubric leaks, or safeguarding flaws — then co-adapt hashes/Spotlight/Visual Story Sheets and auto-run delta Studio TTS (`--batch` where supported) for `<= 15` clips; pause for user sign-off only when `> 15` new paid Studio TTS clips are required (`AGENTS.md` §2.1).
 
 ---
 

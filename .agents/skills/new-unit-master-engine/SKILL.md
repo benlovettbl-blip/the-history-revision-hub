@@ -147,7 +147,7 @@ Never jump straight to TTS or PDF compiles before prose and images are locked.
      - **Inline Stage-Embedded Sources (Zero Empty `sources: []` Shadowing):** Never emit placeholder `"sources": []` on `narrative_blocks` when Layer 3 sources use root `lesson.sources[].target_stage` (omitting `block.sources` matches `spain_new_world` / `british_america` cleanly), keep `1–2` sources per stage (unlocking the 2-source Side-by-Side Compare bar), and during Wave-2 Open-Drawer Browser QA explicitly assert **zero** `.further-primary-sources-section` bottom dump on lessons whose sources all carry `target_stage`.
      - **In-Lesson `d3-geo` Map Placement:** Do not dump maps exclusively into the Top-Bar Interactive Atlas. Embed zoomed Natural Earth `d3-geo` SVG maps directly inside Layer 2 narrative blocks at first-learning moments **and** mirror them in `eraAtlases` (`src/data/unit_resources_catalog.js`).
      - **Mandatory Wave-2 Open-Drawer Browser Verification Gate:** Before starting Wave 3 (paid Studio TTS / print compiles), open 3–4 sample lessons on the local dev server and **click open** `Answers`, `Hints`, `View Source` + `Reveal Answer`, `Sentence Starters & Word Bank`, in-lesson maps, and the Top-Bar Atlas — inspecting screenshots via `read_file`.
-   - Get user sign-off on lesson plan & prose before paying for Studio TTS.
+   - For a **brand-new unit blueprint** or full-unit paid Studio TTS (`> 15` new clips), get 1 upfront user sign-off on the lesson plan & prose before paying for Studio TTS; once approved (or for `<= 15`-clip delta fixes), execute Waves 3–5 end-to-end automatically without mid-wave pauses (`AGENTS.md` §2.1).
 3. **Wave 3 — Studio Audio, Canonical Print Suite & Cloudflare R2 Sync:**
    - `node scripts/sync_unit_studio_media.mjs <unit_id>` (Gemini Studio Voices; `edge-tts` fallback only if credits run out, logged in `.agents/tts_backlog.md`).
    - Compile canonical Textbook, Pupil Workbook + Mark Scheme + 1-lesson slices, Retrieval Companion + Answer Key, and (KS2/KS3) Literary Companion + reading audio.
@@ -162,7 +162,7 @@ Never jump straight to TTS or PDF compiles before prose and images are locked.
      - `npm run audit:security` & `node scripts/verify_sanitization.cjs`
      - `npm run build`
    - Spot-check desktop + `390px` mobile + 1 neighbour surface in Chromium.
-   - Commit locally at each clean milestone; batch `git push origin main` to save Cloudflare build minutes.
+   - Commit locally at each clean milestone during build; run **1 automatic batched `git push origin main`** once the completed unit/wave passes `audit:pre-push` (unless user says `"hold push"`).
 5. **Wave 5 — Flagship Multimedia Pillars & Completion Scorecard (Never Skip Silently):**
    - Before declaring any KS2, KS3, GCSE, IGCSE, or A-Level unit "completely finished", verify all **3 flagship multimedia pillars** surfaced in the `FM:` scorecard of `audit_new_unit_completeness.cjs <unit_id>` (either build them or log an explicit user decision to skip):
      1. **Guided Source Tours & Unit Trailer** (`guided-source-tour-engine/SKILL.md` → `public/data/source_tours/<unit_id>.json` **with** `unitCoverTour` powering the Hero *"Unit Trailer · The Big Story"* button).
