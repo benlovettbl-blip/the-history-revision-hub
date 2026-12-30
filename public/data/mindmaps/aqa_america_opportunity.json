@@ -1481,6 +1481,15 @@
                         "stageIndex": 2,
                         "searchTerm": "Lend-Lease",
                         "gloss": "Replaced the lingering 1930s slump with booming full employment, tripled factories, and massive farm exports."
+                      },
+                      {
+                        "id": "kt2_4_s2_c1_t_wpb",
+                        "tier": 5,
+                        "label": "WPB & war bonds financed wartime boom",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "War Production Board",
+                        "gloss": "War Production Board directed factory output while war bonds funded the US war effort."
                       }
                     ]
                   },
@@ -1541,6 +1550,24 @@
                         "stageIndex": 4,
                         "searchTerm": "Double V",
                         "gloss": "Turned wartime hypocrisy over segregation into an organised civil rights campaign ready to challenge post-war America."
+                      },
+                      {
+                        "id": "kt2_4_s2_c3_t_eo9066",
+                        "tier": 5,
+                        "label": "EO 9066 interned 110k Japanese Americans",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "Executive Order 9066",
+                        "gloss": "1942 order relocating Japanese Americans into remote camps; 1943 Zoot Suit Riots hit Mexican-American youth."
+                      },
+                      {
+                        "id": "kt2_4_s2_c3_t_zoot",
+                        "tier": 5,
+                        "label": "1943 Zoot Suit Riots in Los Angeles",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "Zoot Suit Riots",
+                        "gloss": "1943 racial clashes targeting Mexican-American youth in wartime Los Angeles."
                       }
                     ]
                   }
