@@ -1383,7 +1383,7 @@ function seoCoursePagesPlugin() {
           <article class="seo-schools-prerender" style="max-width: 960px; margin: 24px auto; padding: 20px;">
             <h1 style="font-size: 1.85rem; margin-bottom: 10px;">${escapeHtml(SCHOOLS_SEO_PAGE.heading)}</h1>
             <p style="line-height: 1.65; margin-bottom: 16px;">${escapeHtml(SCHOOLS_SEO_PAGE.metaDescription)}</p>
-            <p style="line-height: 1.65; margin-bottom: 16px;">Every online lesson, studio audio track, quiz, Teacher Guide, and single-lesson printable sheet is 100% free to use and share — zero subscriptions, zero logins, and zero ads. Optional printed HistoryStep books are published on Amazon.</p>
+            <p style="line-height: 1.65; margin-bottom: 16px;">Every online lesson, studio audio track, quiz, Teacher Guide, and single-lesson printable sheet is 100% free to use and share — zero subscriptions, zero logins, and zero ads.</p>
             <nav aria-label="Teacher Hub Links" style="font-size: 0.92rem; line-height: 1.9;">
               <a href="/planner/" style="font-weight: 700; margin-right: 14px;">KS3 &rarr; GCSE Pathway Planner</a>
               <a href="/international/" style="margin-right: 14px;">International Schools (IGCSE)</a>

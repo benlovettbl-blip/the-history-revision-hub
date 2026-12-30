@@ -1627,7 +1627,7 @@ export function renderSchoolsShowcase(options = {}) {
             Free to use and share &mdash; zero subscriptions, zero school licences
           </h2>
           <p class="schools-card-body">
-            All ${totalCourses} courses (${VERIFIED_STATS.lessons} lessons), British studio audio, quizzes, Teacher Guides, and single-lesson printable sheets are completely free to use and share with zero student logins, zero adverts, and zero school paywalls. Optional printed <strong>HistoryStep</strong> revision and classroom books are published on Amazon for pupils or departments who want bound physical copies &mdash; helping keep the website free for everyone. Email <a href="mailto:contact@historystep.co.uk" class="schools-inline-link">contact@historystep.co.uk</a> with feedback, corrections, or topic requests.
+            All ${totalCourses} courses (${VERIFIED_STATS.lessons} lessons), British studio audio, quizzes, Teacher Guides, and single-lesson printable sheets are completely free to use and share with zero student logins, zero adverts, and zero school paywalls. Email <a href="mailto:contact@historystep.co.uk" class="schools-inline-link">contact@historystep.co.uk</a> with feedback, corrections, or topic requests.
           </p>
         </div>
         <div class="schools-footer-actions">
