@@ -269,8 +269,8 @@
       "spag_marks": 0,
       "marking_mode": "Level of Response (AO4a, AO4d — contextual testing only)",
       "word_budget": {
-        "top_tier": { "min": 120, "max": 150, "note": "3 tight paragraphs: test Interpretation A, test Interpretation B, then analyse their relationship + sustained judgement." },
-        "mid_tier": { "min": 80, "max": 120 },
+        "top_tier": { "min": 185, "max": 235, "note": "3 developed paragraphs calibrated to real AQA G00574 Level 4 scripts (201-274w): test Interpretation A with exact own knowledge, test Interpretation B, then analyse their relationship + sustained judgement." },
+        "mid_tier": { "min": 80, "max": 135 },
         "low_tier": { "min": 40, "max": 70 }
       },
       "examiner_rules": [
@@ -300,8 +300,8 @@
       "spag_marks": 0,
       "marking_mode": "Level of Response (AO1:4, AO2:4)",
       "word_budget": {
-        "top_tier": { "min": 130, "max": 170, "note": "2-3 focused paragraphs covering 2+ distinct impact areas plus complexity across sub-groups, time, or unintended consequences." },
-        "mid_tier": { "min": 90, "max": 130 },
+        "top_tier": { "min": 185, "max": 235, "note": "2-3 developed paragraphs calibrated to real AQA G00574 Level 4 scripts (201-274w), covering 2+ distinct impact areas plus complexity across sub-groups, shifts over time, or unintended consequences." },
+        "mid_tier": { "min": 90, "max": 140 },
         "low_tier": { "min": 45, "max": 80 }
       },
       "examiner_rules": [
@@ -364,8 +364,8 @@
       "spag_marks": 0,
       "marking_mode": "Level of Response (AO1:4, AO2:4 — analytical causal sequence)",
       "word_budget": {
-        "top_tier": { "min": 120, "max": 150, "note": "2 chronologically linked analytical paragraphs showing how Stage 1 triggered Stage 2 and escalated the wider crisis/change." },
-        "mid_tier": { "min": 80, "max": 120 },
+        "top_tier": { "min": 185, "max": 235, "note": "2-3 chronologically linked analytical paragraphs calibrated to real AQA G00574 Level 4 scripts (201-274w), showing how Stage 1 triggered Stage 2 and escalated the wider crisis/change." },
+        "mid_tier": { "min": 80, "max": 135 },
         "low_tier": { "min": 40, "max": 75 }
       },
       "examiner_rules": [
@@ -397,8 +397,8 @@
       "spag_marks": 0,
       "marking_mode": "Level of Response (AO3a, AO3b)",
       "word_budget": {
-        "top_tier": { "min": 100, "max": 140, "note": "2 paragraphs: Content + Context, then Provenance/purpose + balanced overall judgement." },
-        "mid_tier": { "min": 70, "max": 105 },
+        "top_tier": { "min": 185, "max": 235, "note": "2-3 developed paragraphs calibrated to real AQA G00574 Level 4 scripts (201-274w): Content + Context, then specific Provenance/purpose + balanced overall judgement." },
+        "mid_tier": { "min": 70, "max": 125 },
         "low_tier": { "min": 35, "max": 65 }
       },
       "examiner_rules": [
@@ -413,8 +413,8 @@
       "spag_marks": 0,
       "marking_mode": "Level of Response (AO1:2, AO2:6 — 75% analytical significance)",
       "word_budget": {
-        "top_tier": { "min": 120, "max": 150, "note": "2 analytical paragraphs: short-term turning point at the time + long-term impact across other medical areas." },
-        "mid_tier": { "min": 80, "max": 120 },
+        "top_tier": { "min": 185, "max": 235, "note": "2-3 analytical paragraphs calibrated to real AQA G00574 Level 4 scripts (201-274w): short-term turning point at the time + long-term impact across later eras and related developments." },
+        "mid_tier": { "min": 80, "max": 135 },
         "low_tier": { "min": 40, "max": 75 }
       },
       "examiner_rules": [
@@ -428,8 +428,8 @@
       "spag_marks": 0,
       "marking_mode": "Level of Response (AO1:4, AO2:4)",
       "word_budget": {
-        "top_tier": { "min": 120, "max": 150, "note": "2 clearly signposted paragraphs, each pairing X and Y directly on a shared theme + broader historical context." },
-        "mid_tier": { "min": 80, "max": 120 },
+        "top_tier": { "min": 185, "max": 235, "note": "2-3 clearly signposted paragraphs calibrated to real AQA G00574 Level 4 scripts (201-274w), each pairing X and Y directly on a shared theme + broader historical context." },
+        "mid_tier": { "min": 80, "max": 135 },
         "low_tier": { "min": 40, "max": 75 }
       },
       "examiner_rules": [
@@ -459,8 +459,8 @@
       "spag_marks": 0,
       "marking_mode": "Level of Response (AO4a, AO4d — contextual testing only)",
       "word_budget": {
-        "top_tier": { "min": 100, "max": 140, "note": "2 paragraphs: two claims tested as convincing with exact context, then limits/exaggeration + overall verdict." },
-        "mid_tier": { "min": 70, "max": 105 },
+        "top_tier": { "min": 185, "max": 235, "note": "2-3 developed paragraphs calibrated to real AQA G00574 Level 4 scripts (201-274w): test convincing claims with exact context, then challenge limitations/exaggerations + substantiated overall verdict." },
+        "mid_tier": { "min": 70, "max": 125 },
         "low_tier": { "min": 35, "max": 65 }
       },
       "examiner_rules": [
@@ -476,8 +476,8 @@
       "spag_marks": 0,
       "marking_mode": "Level of Response (AO1:4, AO2:4 — consequences)",
       "word_budget": {
-        "top_tier": { "min": 120, "max": 150, "note": "2 analytical paragraphs explaining 2+ concrete consequences + tie to broader context of the reign." },
-        "mid_tier": { "min": 80, "max": 120 },
+        "top_tier": { "min": 185, "max": 235, "note": "2-3 analytical paragraphs calibrated to real AQA G00574 Level 4 scripts (201-274w), explaining 2+ concrete consequences + explicit tie to broader context of the reign." },
+        "mid_tier": { "min": 80, "max": 135 },
         "low_tier": { "min": 40, "max": 75 }
       },
       "examiner_rules": [

@@ -151,3 +151,7 @@ Applies to **8145/2B/A (Norman England, c1066–c1100)** and **8145/2B/C (Elizab
 | :--- | :--- | :--- | :--- |
 | **Summative Mock WAGOLLs** | `2B/C Q1` (204w), `2B/A Q3` (186w), `2A/A Q2` (214w), `2B/C Q4` (391w) | **4 / 4 Full Marks (`8/8`, `8/8`, `8/8`, `16/16`)** | 100% locked at top Level 4 without hints. |
 | **In-Lesson Top Models** | `1B/B Q4` (322w), `2B/C Q1` (132w), `2A/A Q2` (133w), `2B/A Q3` (136w) | **`16/16`, `7/8`, `7/8`, and `6/8` (Level 3)** | Confirms that compressing multi-stage 8-markers into ~133w can trim `1–2` marks (`7/8` or upper `L3 6/8`) versus ~185–215w summative mocks. |
+
+### 3. Post-Upgrade Blind Re-Verification (`227/227` In-Lesson 8-Mark Models Upgraded to `185–235w`)
+* All **227** in-lesson AQA 8-mark top models across all **11 AQA units** (`aqa_germany`, `aqa_america_opportunity`, `aqa_conflict_ww1`, `aqa_conflict_interwar`, `aqa_conflict_asia`, `aqa_cold_war`, `aqa_health_people`, `aqa_power_people`, `aqa_migration_empires`, `aqa_elizabethan_england`, `aqa_norman_england`) were expanded to **`193–218w`** (`432/432` strict calibration gates + Interactive Exam Lab Guard passing, `0` issues).
+* **Blind Re-Verification (`n = 10`: 8 upgraded Top Models + 2 `tier_5m` decoys, shuffled):** **8 / 8 upgraded Top Models scored `8/8` Level 4** completely blind — upgrading all 3 previously capped models (`2B/C Q1`: `7/8 → 8/8`, `2A/A Q2`: `7/8 → 8/8`, `2B/A Q3`: `6/8 L3 → 8/8 L4`) — while the 2 lower-tier decoys scored `4/8` (L2) and `5/8` (L3).
