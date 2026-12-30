@@ -343,6 +343,10 @@
   color: #0f172a;
 }
 
+.aqa-p2b-comp p + p {
+  margin-top: 8px;
+}
+
 .aqa-p2b-toggle-btn:focus-visible,
 .aqa-p2b-tab:focus-visible,
 .aqa-p2b-pick:focus-visible,

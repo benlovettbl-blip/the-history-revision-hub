@@ -15,7 +15,7 @@ const LAB_DATA = {
       {
         text: '“Interpretation A is convincing because theatres such as the Globe (1599) and Rose drew all social classes for as little as a penny in the pit, showing culture genuinely flourished.”',
         scores: true,
-        why: 'Scores Level 3–4: tests a specific claim inside Interpretation A against precise Elizabethan own knowledge (theatres, penny groundlings).',
+        why: 'Scores marks (Level 2 quality as a standalone point): tests one claim in Interpretation A against precise Elizabethan knowledge (theatres, penny groundlings). Add a second point, a limitation, and an overall judgement to reach Level 3–4 (5–8/8).',
       },
       {
         text: '“Interpretation A is not very convincing because it was written by a modern historian in 2014 who was not alive in Elizabethan England and may be biased.”',
@@ -25,7 +25,7 @@ const LAB_DATA = {
       {
         text: '“However, the interpretation exaggerates prosperity because four consecutive harvest failures in 1594–97 drove up bread prices and forced the 1601 Poor Law to tackle rising vagrancy.”',
         scores: true,
-        why: 'Scores Level 4: challenges the interpretation’s limits using exact counter-knowledge (1594–97 harvests, 1601 Poor Law).',
+        why: 'Scores marks (Level 2 quality as a standalone point): challenges one limitation using exact counter-knowledge (1594–97 harvests, 1601 Poor Law). Pair with what IS convincing plus a substantiated verdict to reach Level 3–4 (5–8/8).',
       },
       {
         text: '“The author probably wrote this textbook extract to make students think Elizabeth was a great queen, which makes the source less reliable.”',
@@ -35,7 +35,7 @@ const LAB_DATA = {
       {
         text: '“Interpretation A is also convincing about gentry wealth: prodigy houses like Hardwick Hall and Burghley House displayed symmetrical Renaissance architecture and expensive glass.”',
         scores: true,
-        why: 'Scores Level 3–4: backs up the interpretation’s gentry-wealth claim with named concrete Elizabethan examples.',
+        why: 'Scores marks (Level 2 quality as a standalone point): tests the gentry-wealth claim with named Elizabethan examples (Hardwick Hall, Burghley House). Combine with another point, a limitation, and a judgement to reach Level 3–4.',
       },
       {
         text: '“Interpretation A says Elizabethan England was a Golden Age with rich nobles building big houses and lots of theatre plays, so it is quite convincing.”',
@@ -52,7 +52,7 @@ const LAB_DATA = {
           {
             label: 'Because Mary was a Catholic with a strong Tudor claim, her presence gave disaffected northern earls a figurehead to replace Elizabeth and restore Catholicism — turning a local grievance into a dynastic threat.',
             ok: true,
-            feedback: 'Strong analytical account! Explains WHY arrival triggered rebellion (Catholic claimant + dynastic threat).',
+            feedback: 'Scores marks (Level 2–3 causal link on its own): explains WHY arrival triggered rebellion (Catholic claimant + dynastic threat). Chain 2+ developed stages like this across 2 paragraphs to reach Level 4 (7–8/8).',
           },
           {
             label: 'Mary stayed at Tutbury Castle and after that the Pope issued a Papal Bull in 1570 which excommunicated Elizabeth.',
@@ -68,7 +68,7 @@ const LAB_DATA = {
           {
             label: 'Each plot drew in stronger foreign backing — from Spain and the Pope to France’s Duke of Guise — convincing Walsingham and Parliament that Elizabeth’s life was never safe while Mary lived.',
             ok: true,
-            feedback: 'Hits Level 4 cause-and-consequence! Shows escalation from domestic unrest to foreign invasion danger.',
+            feedback: 'Scores marks (strong causal link): shows escalation from domestic unrest to foreign invasion danger across the plots — chain with earlier and later stages to reach Level 4 (7–8/8).',
           },
           {
             label: 'Anthony Babington wrote coded letters hidden in beer barrels and Sir Francis Walsingham read them.',
@@ -84,7 +84,7 @@ const LAB_DATA = {
           {
             label: 'Executing a fellow anointed Catholic monarch finally removed Philip II’s hesitation about putting a French-backed rival on England’s throne, giving Spain religious and political pretext to launch the 1588 Armada.',
             ok: true,
-            feedback: 'Top-band Level 4 finish! Connects domestic execution directly to international war.',
+            feedback: 'Scores marks (strong causal link): connects domestic execution directly to the 1588 Armada — combined with the earlier stages across 2 developed paragraphs, this secures Level 4 (7–8/8).',
           },
           {
             label: 'Mary was beheaded at Fotheringhay Castle and Elizabeth was very angry with William Davison afterwards.',
@@ -95,7 +95,7 @@ const LAB_DATA = {
       },
     ],
     q3L2: 'Mary, Queen of Scots fled Scotland and arrived in England in May 1568. Elizabeth kept her locked up in castles. In 1569 the Northern Earls rebelled to free her. Then came the Ridolfi Plot in 1571, the Throckmorton Plot in 1583, and the Babington Plot in 1586 where Walsingham cracked coded letters. Finally, Mary was executed at Fotheringhay in February 1587.',
-    q3L4: 'Mary’s arrival in May 1568 immediately destabilised Elizabeth’s settlement because, as an anointed Catholic with a legitimate Tudor claim, she gave discontented nobles a rival claimant. This directly triggered the 1569 Northern Rebellion, shifting Catholic opposition from quiet recusancy to armed revolt. After Pope Pius V excommunicated Elizabeth in 1570, successive plots (Ridolfi 1571, Throckmorton 1583) escalated the crisis by tying Mary to Spanish and French invasion plans. Once Walsingham’s decoded Babington letters (1586) proved Mary consented to assassination, the Privy Council forced her 1587 execution — resolving the domestic succession crisis yet removing Philip II’s last hesitation over launching the 1588 Armada.',
+    q3L4: 'Mary’s arrival in May 1568 immediately turned England’s religious divisions into a direct dynastic crisis because she was an anointed Catholic queen with a legitimate Tudor claim to the throne. Before 1568, discontented Catholics had no realistic rival to replace Elizabeth; Mary’s presence gave alienated northern magnates a clear figurehead. This directly triggered the 1569 Northern Rebellion, as the Earls of Northumberland and Westmorland marched to Durham Cathedral to restore Catholic Mass and free Mary. Although royal troops crushed the rising, Pope Pius V’s 1570 Papal Bull excommunicating Elizabeth encouraged English Catholics to regard rebellion as a religious duty, permanently raising the threat level.\n\nConsequently, the crisis escalated from regional unrest into a series of foreign-backed assassination plots. The Ridolfi Plot (1571) and Throckmorton Plot (1583) linked Mary to Spain, the Pope, and France’s Duke of Guise, convincing Parliament and Sir Francis Walsingham that Elizabeth’s life was unsafe while Mary lived. When Walsingham’s spy network decoded the 1586 Babington letters proving Mary consented to Elizabeth’s murder, the Privy Council finally secured her execution at Fotheringhay in February 1587. That act solved the immediate domestic succession crisis, yet it removed Philip II’s last hesitation over putting a French-backed rival on England’s throne — directly triggering Spain’s 1588 Armada invasion.',
   },
   aqa_norman_england: {
     unitLabel: 'AQA 8145/2B/A · Norman England, c1066–c1100',
@@ -104,7 +104,7 @@ const LAB_DATA = {
       {
         text: '“Interpretation A is convincing because Domesday Book (1086) proves over 95% of English land had passed from Anglo-Saxon thegns to fewer than 200 Norman barons and bishops.”',
         scores: true,
-        why: 'Scores Level 3–4: tests a concrete claim in Interpretation A directly against Domesday 1086 own knowledge.',
+        why: 'Scores marks (Level 2 quality as a standalone point): tests one concrete claim against Domesday 1086 own knowledge. Add a second point, a limitation/continuity point, and an overall judgement to reach Level 3–4 (5–8/8).',
       },
       {
         text: '“Interpretation A is not convincing because it is from a recent textbook and the author might be exaggerating Norman power to make the chapter dramatic.”',
@@ -114,7 +114,7 @@ const LAB_DATA = {
       {
         text: '“However, the interpretation overlooks deep continuity for ordinary peasants: roughly 90% of people still farmed open fields in rural villages using Anglo-Saxon shire courts and writs.”',
         scores: true,
-        why: 'Scores Level 4: balances the interpretation by testing what it misses using accurate continuity knowledge.',
+        why: 'Scores marks (Level 2 quality as a standalone point): challenges one limitation using accurate peasant continuity knowledge. Pair with what IS convincing plus an overall verdict to reach Level 3–4 (5–8/8).',
       },
       {
         text: '“Because the historian did not live in 1066 and relies on biased Norman chroniclers like William of Poitiers, the interpretation cannot be trusted.”',
@@ -124,7 +124,7 @@ const LAB_DATA = {
       {
         text: '“Interpretation A is also convincing about Church change: Archbishop Lanfranc replaced almost all English bishops, moved cathedrals to major towns, and rebuilt them in Romanesque stone.”',
         scores: true,
-        why: 'Scores Level 3–4: substantiates the claim of transformation with exact post-1070 Lanfranc reforms.',
+        why: 'Scores marks (Level 2 quality as a standalone point): tests the Church-change claim with exact post-1070 Lanfranc reforms. Combine with another aspect, a limitation, and a judgement to reach Level 3–4.',
       },
       {
         text: '“Interpretation A says William changed lots of things in England like castles and landholding, which shows it is fairly convincing.”',
@@ -141,7 +141,7 @@ const LAB_DATA = {
           {
             label: 'When William broke promises over land and raised heavy geld taxes, Edwin, Morcar, and northern rebels joined Danish invaders at York (1069) — convincing William that ruling through English earls had failed.',
             ok: true,
-            feedback: 'Strong causal bridge! Shows how broken conciliation triggered a shift in William’s whole governing strategy.',
+            feedback: 'Scores marks (Level 2–3 causal link on its own): shows how broken conciliation triggered a shift in William’s governing strategy. Chain 2+ developed stages like this across 2 paragraphs to reach Level 4 (7–8/8).',
           },
           {
             label: 'Robert Cumin was killed at Durham and then Edgar Ætheling marched towards York with Scottish allies.',
@@ -157,7 +157,7 @@ const LAB_DATA = {
           {
             label: 'By destroying crops, livestock, and villages across Yorkshire, William turned terror into permanent deterrence — eliminating northern Danish bases and replacing remaining English earls with loyal Norman barons.',
             ok: true,
-            feedback: 'Level 4 analytical account! Links brutal devastation directly to long-term landholding and political security.',
+            feedback: 'Scores marks (strong causal link): links brutal devastation directly to long-term landholding and political security — chain with earlier and later stages to reach Level 4 (7–8/8).',
           },
           {
             label: 'Soldiers burned houses and salted fields in winter so roughly 100,000 people starved to death.',
@@ -173,7 +173,7 @@ const LAB_DATA = {
           {
             label: 'Crushing the final Fenland resistance at Ely ended coordinated Anglo-Saxon revolt, letting William lock down shires with over 500 motte-and-bailey castles and formalise total Norman ownership in Domesday Book (1086).',
             ok: true,
-            feedback: 'Top-band Level 4 finish! Connects ending rebellion directly to structural feudal and architectural control.',
+            feedback: 'Scores marks (strong causal link): connects ending rebellion directly to structural castle and Domesday control — combined with the earlier stages across 2 developed paragraphs, this secures Level 4 (7–8/8).',
           },
           {
             label: 'Monks at Ely showed William a secret path through the marshes and Morcar was captured.',
@@ -184,7 +184,7 @@ const LAB_DATA = {
       },
     ],
     q3L2: 'In 1068 Earls Edwin and Morcar rebelled against William. Then in 1069 rebels joined King Sweyn of Denmark and attacked York. William marched north and carried out the Harrying of the North in winter 1069–70, burning crops and villages. Next, in 1070–71, Hereward the Wake led a revolt on the Isle of Ely until monks betrayed him and William won.',
-    q3L4: 'Between 1068 and 1071, English rebellions forced William to abandon conciliation for total Norman replacement. When heavy taxation and lost estates provoked Edwin, Morcar, and northern rebels to ally with Danish invaders at York (1069), William recognised that leaving Anglo-Saxon earls in power threatened his crown. His response — the Harrying of the North (1069–70) — devastated Yorkshire’s food supply, removing any future northern base for invasion and allowing him to confiscate surviving English earldoms. After crushing the final Fenland holdout under Hereward at Ely (1071), coordinated English revolt collapsed, enabling William to cement lasting rule through over 500 motte-and-bailey castles, Norman knights’ service, and the 1086 Domesday land settlement.',
+    q3L4: 'Immediately after Hastings, William tried to govern through conciliation, allowing surviving Anglo-Saxon earls such as Edwin and Morcar to keep their titles and estates. However, broken promises over land, castle-building, and heavy geld taxation quickly provoked rebellion in 1068, followed by a far more dangerous northern rising in 1069 when English rebels allied with Edgar Ætheling and King Sweyn’s Danish fleet to capture York. That alliance proved a decisive turning point: William realised he could no longer trust Anglo-Saxon aristocrats to guard England’s frontiers, abandoning conciliation for brutal military suppression and permanent replacement of the native ruling class.\n\nConsequently, William launched the Harrying of the North in winter 1069–70, destroying crops, livestock, and villages across Yorkshire so completely that future Danish invasions had no local food supply or support base. This terror broke organised northern resistance and let William confiscate English earldoms, dividing them among loyal Norman barons in return for knight service. After crushing the last Fenland holdout under Hereward the Wake at Ely in 1071, large-scale English revolt collapsed altogether. William then locked down every shire with over 500 motte-and-bailey castles, replaced Anglo-Saxon bishops under Lanfranc, and recorded near-total Norman land ownership in the 1086 Domesday Book.',
   },
 };
 
@@ -346,8 +346,11 @@ export function mountAqaPaper2BSkillsLab(container, unitId) {
                     <p>${esc(cfg.q3L2)}</p>
                   </div>
                   <div class="aqa-p2b-comp is-l4">
-                    <h5><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Level 4 Analytical Account (8/8)</h5>
-                    <p>${esc(cfg.q3L4)}</p>
+                    <h5><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Level 4 Analytical Account (8/8 &middot; 2 Paragraphs)</h5>
+                    ${cfg.q3L4
+                      .split(/\n\n+/)
+                      .map((para) => `<p>${esc(para)}</p>`)
+                      .join('')}
                   </div>
                 </div>
               `
