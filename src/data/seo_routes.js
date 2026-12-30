@@ -1118,30 +1118,47 @@ const _dirCounts = getCourseDirectoryCounts();
 export const SCHOOLS_SEO_PAGE = {
   slug: 'schools',
   aliases: ['for-schools', 'departments', 'for-departments'],
-  heading: 'For UK Primary (KS1–KS2), KS3, GCSE & IGCSE History Teachers',
+  heading: 'Free History Lessons, Guides & Planner for UK Teachers & Schools',
   seoTitle:
-    `For UK Primary, KS3, GCSE & IGCSE History Teachers | ${_dirCounts.total} Courses | HistoryStep`,
+    `Free History Lessons & Guides for Teachers & Schools | ${_dirCounts.total} Courses | HistoryStep`,
   metaDescription:
-    `Built by a practising UK History teacher across ${_dirCounts.total} courses (802 lessons) for KS1 (${_dirCounts.ks1} units), KS2 (${_dirCounts.ks2} units), KS3, GCSE (Edexcel 1HI0, AQA 8145 & OCR J198) & IGCSE: 17/17 Edexcel 1-Min Revision Trios, studio audio, printable booklets, and zero student logins.`,
+    `100% free UK History hub built by a practising teacher across ${_dirCounts.total} courses (KS1–IGCSE): KS3–GCSE Spiral Mastery Planner, British studio audio, printable lesson sheets, Teacher Guides & zero logins.`,
+  priority: '0.9',
+};
+
+export const PLANNER_SEO_PAGE = {
+  slug: 'planner',
+  aliases: ['ks3-planner', 'curriculum-planner', 'ks3-gcse-planner'],
+  heading: 'Free KS3 to GCSE History Pathway Planner (Spiral Mastery)',
+  seoTitle: 'Free KS3 to GCSE History Curriculum Planner | HistoryStep',
+  metaDescription:
+    'Map HistoryStep’s 23 KS3 units to Edexcel, AQA or OCR GCSE papers in seconds. Free Spiral Mastery & National Curriculum checker — zero logins, print or share with SLT.',
   priority: '0.9',
 };
 
 export const INTERNATIONAL_SEO_PAGE = {
   slug: 'international',
   aliases: ['international-schools', 'igcse-schools'],
-  heading: 'For International Schools: Cambridge IGCSE (0470/0977) & Edexcel International GCSE (4HI1) History',
+  heading: 'Free International GCSE History: Cambridge (0470/0977) & Edexcel (4HI1)',
   seoTitle:
-    'International Schools History | Cambridge IGCSE 0470 & Edexcel 4HI1 | HistoryStep',
+    'Free International GCSE History | Cambridge 0470 & Edexcel 4HI1 | HistoryStep',
   metaDescription:
-    `${_dirCounts.igcse} complete International GCSE History courses (${_dirCounts.cie} Cambridge 0470/0977 & ${_dirCounts.edexcelIgcse} Edexcel 4HI1) with British studio audio for EAL learners, print-anywhere booklets, zero overseas shipping, and zero student logins.`,
+    `${_dirCounts.igcse} free International GCSE History courses (${_dirCounts.cie} Cambridge 0470/0977 & ${_dirCounts.edexcelIgcse} Edexcel 4HI1) with British studio audio for EAL learners, print-anywhere lesson sheets, and zero student logins.`,
   priority: '0.88',
 };
 
 const SCHOOLS_SLUGS = new Set([SCHOOLS_SEO_PAGE.slug, ...SCHOOLS_SEO_PAGE.aliases]);
+const PLANNER_SLUGS = new Set([PLANNER_SEO_PAGE.slug, ...PLANNER_SEO_PAGE.aliases]);
 const INTERNATIONAL_SLUGS = new Set([
   INTERNATIONAL_SEO_PAGE.slug,
   ...INTERNATIONAL_SEO_PAGE.aliases,
 ]);
+
+export function isPlannerPathname(pathname) {
+  if (!pathname || typeof pathname !== 'string') return false;
+  const cleaned = pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
+  return PLANNER_SLUGS.has(cleaned);
+}
 
 export function isInternationalPathname(pathname) {
   if (!pathname || typeof pathname !== 'string') return false;

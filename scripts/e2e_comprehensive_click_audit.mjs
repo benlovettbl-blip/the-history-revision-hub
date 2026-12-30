@@ -689,6 +689,29 @@ async function runSuite() {
         record('2f. /schools/ Showcase (5 Roles, Modals, Demos & Customizer)', issues.length === 0, issues.length ? issues.join(' ; ') : `5 roles, ${demoBtns.length} demos, ${scaleBtns.length} customizer scales OK`);
       }
 
+      // 2g. /planner/ KS3 → GCSE Pathway Planner
+      tracker.reset();
+      {
+        const localFail = [];
+        await page.goto(`${origin}/planner/`, { waitUntil: 'networkidle2', timeout: 30000 });
+        await page.waitForSelector('.planner-wrap', { timeout: 15000 });
+        await safeClick(page, '[data-preset-id="edexcel_global"]', 'Planner Preset Edexcel Global');
+        await wait(120);
+        const cards = await page.evaluate(() => document.querySelectorAll('.planner-unit-card').length);
+        if (cards !== 12) localFail.push(`Expected 12 planner cards, got ${cards}`);
+        await safeClick(page, '[data-size-id="core"]', 'Planner Size Core');
+        await wait(120);
+        const coreCards = await page.evaluate(() => document.querySelectorAll('.planner-unit-card').length);
+        if (coreCards !== 6) localFail.push(`Expected 6 core planner cards, got ${coreCards}`);
+        await safeClick(page, '[data-mode-id="hinterland"]', 'Planner Mode Hinterland');
+        await wait(120);
+        await safeClick(page, '[data-size-id="full"]', 'Planner Size Full');
+        await wait(120);
+        await safeClick(page, '#planner-copy-link-btn', 'Planner Copy Link');
+        const issues = [...localFail, ...tracker.issues()];
+        record('2g. /planner/ KS3→GCSE Pathway Planner', issues.length === 0, issues.length ? issues.join(' ; ') : 'Presets, size, mode & share link OK');
+      }
+
       await page.close();
     }
 

@@ -887,8 +887,50 @@ details.lesson-tasks-accordion[open] > summary .accordion-arrow {
 
 @media (min-width: 933px) {
   .app-header.is-unit-overview #header-back-btn,
-  body.hh-schools-view #header-back-btn {
+  body.hh-schools-view #header-back-btn,
+  body.hh-planner-view #header-back-btn {
     display: none !important;
+  }
+}
+
+/* Discreet public teacher doorways — hidden on mobile pupil mode & KS1/KS2 pupil sessions */
+.sidebar-public-teacher-links {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding-bottom: 6px;
+}
+
+@media (max-width: 932px) {
+  .hh-public-teacher-only {
+    display: none !important;
+  }
+}
+
+body.hh-mobile-pupil-mode:not(.staff-mode-active) .hh-public-teacher-only,
+body.ks1-mode-active:not(.staff-mode-active) .hh-public-teacher-only,
+body.ks2-mode-active:not(.staff-mode-active) .hh-public-teacher-only {
+  display: none !important;
+}
+
+@media print {
+  body.hh-planner-view .app-sidebar,
+  body.hh-planner-view .app-header,
+  body.hh-planner-view #app-global-footer,
+  body.hh-planner-view #mobile-bottom-nav,
+  body.hh-planner-view .skip-link {
+    display: none !important;
+  }
+
+  body.hh-planner-view .app-layout,
+  body.hh-planner-view .app-body,
+  body.hh-planner-view .content-container {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+    background: #ffffff !important;
   }
 }
 

@@ -263,23 +263,50 @@ async function runSuite() {
       await page.close();
     }
 
-    // 5. Zero-Risk Pupil Site Firewall (/schools/ & /international/ mothballed, YouTube removed, PDF gating w/ ks2_ww2 allowlist) & Legal Pages
+    // 5. Public Free-Sharing Teacher Hub (/schools/, /international/, /planner/) + PDF Passkey Firewall + Legal Pages
     {
       const { page, pageErrors, failedLocal } = await createMonitoredPage({ width: 1280, height: 800 });
       await page.goto(`${origin}/`, { waitUntil: 'networkidle2', timeout: 30000 });
       const firewallCheck = await page.evaluate(() => ({
-        hasNavSchools: Boolean(document.getElementById('nav-schools')),
-        hasFooterSchools: Boolean(document.getElementById('footer-schools-link-wrap')),
+        hasTeachersHub: Boolean(document.getElementById('nav-teachers-hub')),
+        hasFooterTeachers: Boolean(document.getElementById('footer-teachers-links')),
         hasYoutubeLink: Boolean(document.querySelector('a[href*="youtube.com/@historystep"]')),
       }));
 
       await page.goto(`${origin}/schools/`, { waitUntil: 'networkidle2', timeout: 30000 });
-      await new Promise((r) => setTimeout(r, 400));
-      const schoolsRedirected = await page.evaluate(() => !document.querySelector('.schools-showcase-wrap'));
+      await page.waitForSelector('.schools-showcase-wrap', { timeout: 15000 });
+      const schoolsCheck = await page.evaluate(() => {
+        const text = (document.body.innerText || '');
+        return {
+          hasShowcase: Boolean(document.querySelector('.schools-showcase-wrap')),
+          hasPlannerLink: Boolean(document.querySelector('a[href="/planner/"]')),
+          hasPilotPitch: /\bopen pilot\b|\bdepartment pilot\b|\bemail about a .* pilot\b|\bzero-risk department pilot\b/i.test(text),
+        };
+      });
 
       await page.goto(`${origin}/international/`, { waitUntil: 'networkidle2', timeout: 30000 });
-      await new Promise((r) => setTimeout(r, 400));
-      const intlRedirected = await page.evaluate(() => !document.querySelector('.schools-showcase-wrap'));
+      await page.waitForSelector('.schools-showcase-wrap', { timeout: 15000 });
+      const intlCheck = await page.evaluate(() => ({
+        hasShowcase: Boolean(document.querySelector('.schools-showcase-wrap')),
+        intlSelected: document.getElementById('role-tab-international')?.getAttribute('aria-selected') === 'true',
+      }));
+
+      await page.goto(`${origin}/planner/?board=edexcel&papers=edexcel_medicine,eee,cme_new,usa`, { waitUntil: 'networkidle2', timeout: 30000 });
+      await page.waitForSelector('.planner-wrap', { timeout: 15000 });
+      const plannerCheck = await page.evaluate(() => {
+        const cards = document.querySelectorAll('.planner-unit-card').length;
+        const ncDone = document.querySelectorAll('.planner-nc-item:not(.is-missing)').length;
+        const hasTwinSwap = Boolean(document.querySelector('[data-quick-swap-from="us_civil_rights"][data-quick-swap-to="post_war_britain"]'));
+        return { cards, ncDone, hasTwinSwap };
+      });
+      if (plannerCheck.hasTwinSwap) {
+        await page.click('[data-quick-swap-from="us_civil_rights"][data-quick-swap-to="post_war_britain"]');
+        await new Promise((r) => setTimeout(r, 200));
+      }
+      const plannerAfterSwap = await page.evaluate(() => ({
+        hasSwapsParam: window.location.search.includes('swaps=us_civil_rights%3Apost_war_britain') || window.location.search.includes('swaps=us_civil_rights:post_war_britain'),
+        hasPostWar: /Post-War Britain/i.test(document.querySelector('.planner-years-grid')?.innerText || ''),
+      }));
 
       // Desktop Weimar (Staff OFF) -> PDFs & Booklets button hidden
       await page.goto(`${origin}/weimar-nazi-germany/`, { waitUntil: 'networkidle2', timeout: 30000 });
@@ -346,10 +373,14 @@ async function runSuite() {
 
       if (pageErrors.length) fail('Firewall & Legal Pages', `Uncaught JS errors: ${pageErrors.join(' | ')}`);
       else if (failedLocal.length) fail('Firewall & Legal Pages', `Failed local assets: ${failedLocal.slice(0, 5).join(', ')}`);
-      else if (firewallCheck.hasNavSchools || firewallCheck.hasFooterSchools || firewallCheck.hasYoutubeLink) {
-        fail('Firewall & Legal Pages', `Unexpected exposed links: ${JSON.stringify(firewallCheck)}`);
-      } else if (!schoolsRedirected || !intlRedirected) {
-        fail('Firewall & Legal Pages', `Expected /schools/ & /international/ redirected (schools=${schoolsRedirected}, intl=${intlRedirected})`);
+      else if (!firewallCheck.hasTeachersHub || !firewallCheck.hasFooterTeachers || firewallCheck.hasYoutubeLink) {
+        fail('Firewall & Legal Pages', `Unexpected home doorway/link state: ${JSON.stringify(firewallCheck)}`);
+      } else if (!schoolsCheck.hasShowcase || !schoolsCheck.hasPlannerLink || schoolsCheck.hasPilotPitch) {
+        fail('Firewall & Legal Pages', `Unexpected /schools/ free-sharing state: ${JSON.stringify(schoolsCheck)}`);
+      } else if (!intlCheck.hasShowcase || !intlCheck.intlSelected) {
+        fail('Firewall & Legal Pages', `Unexpected /international/ state: ${JSON.stringify(intlCheck)}`);
+      } else if (plannerCheck.cards !== 12 || plannerCheck.ncDone !== 7 || !plannerCheck.hasTwinSwap || !plannerAfterSwap.hasSwapsParam || !plannerAfterSwap.hasPostWar) {
+        fail('Firewall & Legal Pages', `Unexpected /planner/ state: ${JSON.stringify({ plannerCheck, plannerAfterSwap })}`);
       } else if (!weimarPdfBtnHidden) {
         fail('Firewall & Legal Pages', 'Expected Weimar #unit-bar-btn-booklets hidden for public visitors');
       } else if (!weimarTeacherModeStillLocked) {
@@ -367,7 +398,7 @@ async function runSuite() {
       } else {
         pass(
           'Firewall & Legal Pages',
-          'Full PDFs passkey-locked (Teacher Mode alone blocked); free single-lesson worksheets open on Weimar/KS3/KS2; ks2_ww2 allowlist intact; /schools/ & /international/ redirect; Privacy & Terms OK',
+          'Free /schools/, /international/ & /planner/ (12u, 7/7 NC, depth-twin swap) live with 0 pilot copy; full PDFs passkey-locked; ks2_ww2 allowlist intact; Privacy & Terms OK',
         );
       }
       await page.close();

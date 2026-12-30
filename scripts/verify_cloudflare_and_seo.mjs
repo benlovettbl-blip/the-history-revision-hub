@@ -3,6 +3,7 @@ import path from 'node:path';
 import {
   SEO_UNIT_ROUTES,
   SCHOOLS_SEO_PAGE,
+  PLANNER_SEO_PAGE,
   INTERNATIONAL_SEO_PAGE,
   LIBRARY_HUB_SEO,
   ESCAPE_ROOMS_GALLERY_SEO,
@@ -107,23 +108,26 @@ if (!fs.existsSync(path.join(distDir, 'postcards.html'))) {
 if (!sitemap.includes(`<loc>${SITE_ORIGIN}/postcards</loc>`)) {
   seoErrors.push(`Missing from dist/sitemap.xml: ${SITE_ORIGIN}/postcards`);
 }
-// Verify /schools/ and /international/ remain mothballed (zero-risk pupil site firewall)
-const schoolsPath = path.join(distDir, SCHOOLS_SEO_PAGE.slug, 'index.html');
-const schoolsCanonical = `${SITE_ORIGIN}/${SCHOOLS_SEO_PAGE.slug}/`;
-if (fs.existsSync(schoolsPath)) {
-  seoErrors.push(`Expected mothballed page absent: dist/${SCHOOLS_SEO_PAGE.slug}/index.html`);
-}
-if (sitemap.includes(`<loc>${schoolsCanonical}</loc>`)) {
-  seoErrors.push(`Mothballed URL should not be in dist/sitemap.xml: ${schoolsCanonical}`);
-}
-
-const intlPath = path.join(distDir, INTERNATIONAL_SEO_PAGE.slug, 'index.html');
-const intlCanonical = `${SITE_ORIGIN}/${INTERNATIONAL_SEO_PAGE.slug}/`;
-if (fs.existsSync(intlPath)) {
-  seoErrors.push(`Expected mothballed page absent: dist/${INTERNATIONAL_SEO_PAGE.slug}/index.html`);
-}
-if (sitemap.includes(`<loc>${intlCanonical}</loc>`)) {
-  seoErrors.push(`Mothballed URL should not be in dist/sitemap.xml: ${intlCanonical}`);
+// Verify /schools/, /international/, and /planner/ static SEO pages (100% free sharing)
+for (const hubMeta of [SCHOOLS_SEO_PAGE, INTERNATIONAL_SEO_PAGE, PLANNER_SEO_PAGE]) {
+  const hubPath = path.join(distDir, hubMeta.slug, 'index.html');
+  const hubCanonical = `${SITE_ORIGIN}/${hubMeta.slug}/`;
+  if (!fs.existsSync(hubPath)) {
+    seoErrors.push(`Missing static SEO page: dist/${hubMeta.slug}/index.html`);
+  } else {
+    const hHtml = fs.readFileSync(hubPath, 'utf8');
+    if (!hHtml.includes(`rel="canonical" href="${hubCanonical}"`)) {
+      seoErrors.push(
+        `Canonical mismatch on dist/${hubMeta.slug}/index.html (expected ${hubCanonical})`,
+      );
+    }
+  }
+  if (!sitemap.includes(`<loc>${hubCanonical}</loc>`)) {
+    seoErrors.push(`Missing from dist/sitemap.xml: ${hubCanonical}`);
+  }
+  if (!hasHeaderRule(hubMeta.slug)) {
+    seoErrors.push(`Missing edge cache rule in _headers for /${hubMeta.slug}*`);
+  }
 }
 
 for (const route of SEO_UNIT_ROUTES) {
@@ -295,5 +299,5 @@ if (overAsset.length || overJs.length || seoErrors.length) {
 }
 
 console.log(
-  `✅ Cloudflare Edge (${totalFiles.toLocaleString()} / 20,000 files, ${headerPatterns.length} / 100 _headers rules + security headers, <25 MiB assets, <500 kB JS) & ${SEO_UNIT_ROUTES.length} courses + ${verifiedLessonRoutes} lesson SEO pages + /library/ + privacy/terms + ${RESEARCH_LABS_SEO_PAGES.length + 1} research-labs + ${ESCAPE_ROOMS_CATALOG.length + 1} escape-rooms + mothballed /schools/ & /international/ firewall + sitemap.xml verified!`,
+  `✅ Cloudflare Edge (${totalFiles.toLocaleString()} / 20,000 files, ${headerPatterns.length} / 100 _headers rules + security headers, <25 MiB assets, <500 kB JS) & ${SEO_UNIT_ROUTES.length} courses + ${verifiedLessonRoutes} lesson SEO pages + /library/ + privacy/terms + ${RESEARCH_LABS_SEO_PAGES.length + 1} research-labs + ${ESCAPE_ROOMS_CATALOG.length + 1} escape-rooms + /schools/, /international/ & /planner/ free hubs + sitemap.xml verified!`,
 );

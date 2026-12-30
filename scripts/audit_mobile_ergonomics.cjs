@@ -20,7 +20,8 @@ const TARGET_ROUTES = [
   { name: 'GCSE Middle East Lesson', path: '/?unit=cme_new&lesson=1' },
   { name: 'GCSE Weimar Germany Lesson', path: '/?unit=weimar_nazi_germany&lesson=1' },
   { name: 'Quizzing Hub', path: '/?view=quizzing' },
-  { name: 'GCSE Exam Practice Hub', path: '/?view=mock-exams&unit=weimar_nazi_germany' }
+  { name: 'GCSE Exam Practice Hub', path: '/?view=mock-exams&unit=weimar_nazi_germany' },
+  { name: 'KS3–GCSE Planner', path: '/planner/' }
 ];
 
 const MIME_TYPES = {
@@ -209,7 +210,7 @@ async function runMobileAudit() {
           );
         }
 
-        if (route.path !== '/schools/') {
+        if (route.path !== '/schools/' && route.path !== '/planner/') {
           assertCheck(
             metrics.bottomNavVisible,
             `[${vp.name}] ${route.name}: Mobile bottom navigation is active & visible`,

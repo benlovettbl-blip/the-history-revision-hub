@@ -786,7 +786,7 @@ function buildCatalogueHtml(inv, logoUri) {
         ${logoUri ? `<img class="masthead-logo" src="${logoUri}" alt="HistoryStep" style="width:24px;height:24px;" />` : ''}
         <div>
           <h1 class="masthead-title" style="font-size: 11.5pt;">International GCSE (IGCSE) &amp; Platform Overview</h1>
-          <p class="masthead-sub">Cambridge 0470/0977 &bull; Pearson Edexcel 4HI1 &bull; Cultural Capital &amp; Pilot Access</p>
+          <p class="masthead-sub">Cambridge 0470/0977 &bull; Pearson Edexcel 4HI1 &bull; Free Sharing &amp; Cultural Capital</p>
         </div>
       </div>
       <div class="masthead-right">
@@ -850,7 +850,7 @@ function buildCatalogueHtml(inv, logoUri) {
       <tbody>
         <tr><td><strong>Key Stage 1 (Years 1–2)</strong></td><td style="text-align:center;"><strong>${ks1.length}</strong></td><td style="text-align:center;">${sumLessons(ks1)}</td><td>historystep.co.uk/schools/?for=primary</td></tr>
         <tr><td><strong>Key Stage 2 Primary (Years 3–6)</strong></td><td style="text-align:center;"><strong>${ks2.length}</strong></td><td style="text-align:center;">${sumLessons(ks2)}</td><td>historystep.co.uk/schools/?for=primary</td></tr>
-        <tr><td><strong>Key Stage 3 (Years 7–9)</strong></td><td style="text-align:center;"><strong>${ks3.length}</strong></td><td style="text-align:center;">${sumLessons(ks3)}</td><td>historystep.co.uk/schools/?for=secondary</td></tr>
+        <tr><td><strong>Key Stage 3 (Years 7–9)</strong></td><td style="text-align:center;"><strong>${ks3.length}</strong></td><td style="text-align:center;">${sumLessons(ks3)}</td><td>historystep.co.uk/planner/</td></tr>
         <tr><td><strong>UK GCSE (Edexcel 1HI0, AQA 8145, OCR J198)</strong></td><td style="text-align:center;"><strong>${gcseEdexcel.length + gcseAqa.length + gcseOcr.length}</strong></td><td style="text-align:center;">${sumLessons([...gcseEdexcel, ...gcseAqa, ...gcseOcr])}</td><td>historystep.co.uk/schools/?for=secondary</td></tr>
         <tr><td><strong>International GCSE (CIE 0470/0977 &amp; Edexcel 4HI1)</strong></td><td style="text-align:center;"><strong>${igcse.length}</strong></td><td style="text-align:center;">${sumLessons(igcse)}</td><td>historystep.co.uk/international/</td></tr>
         <tr><td><strong>UK Home Education &amp; Families (Ages 5–16)</strong></td><td style="text-align:center;"><strong>${inv.totalCourses}</strong></td><td style="text-align:center;">${inv.totalLessons}</td><td>historystep.co.uk/home-ed/</td></tr>
@@ -859,8 +859,8 @@ function buildCatalogueHtml(inv, logoUri) {
 
     <div class="cta-banner">
       <div>
-        <h3>Open Pilot Access for Schools, MATs &amp; International Departments</h3>
-        <p>All ${inv.totalCourses} courses (${inv.totalLessons} lessons) and ${inv.totalPdfs.toLocaleString()} PDFs are open to explore now with zero student logins, zero card details, and zero mid-term lockouts. Email us with one unit you are teaching next term to run a structured department pilot.</p>
+        <h3>Free Forever for Teachers, Departments &amp; Families</h3>
+        <p>All ${inv.totalCourses} courses (${inv.totalLessons} lessons), British studio audio, Teacher Guides, and the KS3 &rarr; GCSE Pathway Planner (<strong>historystep.co.uk/planner/</strong>) are free to use and share with zero subscriptions, zero student logins, and zero ads. Optional printed HistoryStep books are published on Amazon for pupils or departments who want bound physical copies.</p>
       </div>
       <div class="cta-pill">contact@historystep.co.uk</div>
     </div>
@@ -1031,13 +1031,13 @@ function buildHodBriefHtml(inv, logoUri) {
       <div class="masthead-brand">
         ${logoUri ? `<img class="masthead-logo" src="${logoUri}" alt="HistoryStep" />` : ''}
         <div>
-          <h1 class="masthead-title">Why We Should Pilot HistoryStep Next Half-Term</h1>
-          <p class="masthead-sub">1-Page Department Summary for Heads of History, Primary Leads &amp; SLT</p>
+          <h1 class="masthead-title">HistoryStep &mdash; Free 1-Page Department Overview &amp; Sharing Guide</h1>
+          <p class="masthead-sub">1-Page Briefing for Heads of History, Primary Leads, Colleagues &amp; SLT</p>
         </div>
       </div>
       <div class="masthead-right">
-        <strong>Zero-Risk Department Pilot</strong>
-        No logins &bull; No card &bull; No setup<br />
+        <strong>100% Free &bull; Zero Subscriptions</strong>
+        No logins &bull; No ads &bull; No setup<br />
         ${escapeHtml(inv.dateStamp)}
       </div>
     </header>
@@ -1076,30 +1076,30 @@ function buildHodBriefHtml(inv, logoUri) {
       </div>
     </div>
 
-    <h2 style="font-size: 9.6pt; font-weight: 800; color: #0c2340; margin: 6px 0 6px;">What a 1-Unit Department Pilot Looks Like (Zero IT Overhead)</h2>
+    <h2 style="font-size: 9.6pt; font-weight: 800; color: #0c2340; margin: 6px 0 6px;">How a Department Can Try One Unit Tomorrow (Zero IT Overhead)</h2>
     <table class="compact-table" style="margin-bottom: 10px;">
       <thead>
         <tr>
-          <th style="width: 16%;">Week</th>
+          <th style="width: 16%;">Stage</th>
           <th style="width: 44%;">What the Department Does</th>
           <th style="width: 40%;">Time &amp; IT Required</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td><strong>Day 1 (5 mins)</strong></td>
-          <td>Pick one upcoming unit (e.g. <em>KS2 Ancient Egypt</em>, <em>KS3 Interwar</em>, <em>Edexcel Weimar</em>, <em>AQA 2027 Armada</em>, or <em>Cambridge 0470</em>). Bookmark its white-label link (<code>?school=</code>).</td>
+          <td><strong>Step 1 (2 mins)</strong></td>
+          <td>Open <strong>historystep.co.uk/planner/</strong>, pick your GCSE papers, and see which KS3 units build Spiral Mastery without missing statutory National Curriculum breadth.</td>
           <td><strong>Zero IT setup.</strong> No passwords, MIS sync, or student accounts.</td>
         </tr>
         <tr>
-          <td><strong>Weeks 1&ndash;4</strong></td>
-          <td>Print the matching pupil booklet (or share one link in Google Classroom/Teams). Project lessons live or drive Spotlight from a portrait iPad. Use the Teacher Copy for live modelling.</td>
+          <td><strong>Step 2 (1 lesson)</strong></td>
+          <td>Bookmark one upcoming unit (e.g. <em>KS2 Ancient Egypt</em>, <em>KS3 Interwar</em>, <em>Edexcel Weimar</em>, or <em>Cambridge 0470</em>). Share the link in Google Classroom/Teams and print its Lesson 1 sheet.</td>
           <td><strong>Ready straight off the copier.</strong> Same text on screen, paper, and audio.</td>
         </tr>
         <tr>
-          <td><strong>Week 5&ndash;6</strong></td>
-          <td>Compare pupil written depth, SEND/EAL access, and staff prep time against your current scheme. Decide calmly whether to expand across the department.</td>
-          <td><strong>Zero lock-in, zero card, zero mid-term disruption.</strong></td>
+          <td><strong>Step 3 (Ongoing)</strong></td>
+          <td>Use HistoryStep freely with zero subscriptions or lock-ins. Pupils or departments who want bound physical books can pick up optional printed <strong>HistoryStep</strong> paperbacks on Amazon.</td>
+          <td><strong>100% free online.</strong> Optional Amazon paperbacks keep the site free.</td>
         </tr>
       </tbody>
     </table>
@@ -1108,7 +1108,8 @@ function buildHodBriefHtml(inv, logoUri) {
       <div class="card is-accent-green">
         <h3>Key Links to Preview Right Now</h3>
         <ul style="font-size: 7.5pt;">
-          <li><strong>Educator Role-Switcher Hub:</strong> historystep.co.uk/schools/</li>
+          <li><strong>Teachers &amp; Schools Hub:</strong> historystep.co.uk/schools/</li>
+          <li><strong>KS3 &rarr; GCSE Pathway Planner:</strong> historystep.co.uk/planner/</li>
           <li><strong>International (Cambridge &amp; Edexcel):</strong> historystep.co.uk/international/</li>
           <li><strong>Full ${inv.totalCourses}-Course Catalogue PDF:</strong> media.historystep.co.uk/pdfs/historystep_whole_school_course_catalogue.pdf</li>
           <li><strong>1-Page DPO &amp; Safeguarding PDF:</strong> media.historystep.co.uk/pdfs/historystep_school_dpo_safeguarding_summary.pdf</li>
@@ -1128,8 +1129,8 @@ function buildHodBriefHtml(inv, logoUri) {
 
     <div class="cta-banner">
       <div>
-        <h3>Want tailored unit links for your department&rsquo;s next half-term?</h3>
-        <p>Email us with your Key Stage or exam board and one unit you&rsquo;re teaching next &mdash; we&rsquo;ll send the direct booklet, Teacher Guide, and Classroom link bundle straight over. No sales call required.</p>
+        <h3>100% free to share &mdash; feedback and topic requests welcome</h3>
+        <p>Email us anytime with typo reports, broken links, or a topic your department would love to see next. Optional printed HistoryStep companion books are published on Amazon, keeping every online lesson free for everyone.</p>
       </div>
       <div class="cta-pill">contact@historystep.co.uk</div>
     </div>

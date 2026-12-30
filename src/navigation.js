@@ -45,10 +45,12 @@ import {
   resolveUnitIdFromPathname,
   resolveUnlistedPathname,
   isSchoolsPathname,
+  isPlannerPathname,
   isInternationalPathname,
   isLibraryPathname,
   LIBRARY_HUB_SEO,
   SCHOOLS_SEO_PAGE,
+  PLANNER_SEO_PAGE,
   INTERNATIONAL_SEO_PAGE,
   ESCAPE_ROOMS_GALLERY_SEO,
   resolveEscapeRoomPathname,
@@ -123,6 +125,7 @@ const DEFAULT_META_DESCRIPTION =
 function syncDynamicSeoMetadata(viewName, unitId, options = {}) {
   if (typeof document === 'undefined') return;
   const isSchools = viewName === 'schools';
+  const isPlanner = viewName === 'planner';
   const isInternational =
     isSchools &&
     Boolean(
@@ -142,6 +145,7 @@ function syncDynamicSeoMetadata(viewName, unitId, options = {}) {
       : null;
   const route =
     !isSchools &&
+    !isPlanner &&
     !isEscapeGallery &&
     !isResearchLabs &&
     !activeEscape &&
@@ -149,7 +153,9 @@ function syncDynamicSeoMetadata(viewName, unitId, options = {}) {
     unitId
       ? getSeoRouteForUnit(unitId)
       : null;
-  const nextTitle = isInternational
+  const nextTitle = isPlanner
+    ? PLANNER_SEO_PAGE.seoTitle
+    : isInternational
     ? INTERNATIONAL_SEO_PAGE.seoTitle
     : isSchools
       ? SCHOOLS_SEO_PAGE.seoTitle
@@ -164,7 +170,9 @@ function syncDynamicSeoMetadata(viewName, unitId, options = {}) {
           : route
             ? route.seoTitle
             : DEFAULT_DOCUMENT_TITLE;
-  const nextDesc = isInternational
+  const nextDesc = isPlanner
+    ? PLANNER_SEO_PAGE.metaDescription
+    : isInternational
     ? INTERNATIONAL_SEO_PAGE.metaDescription
     : isSchools
       ? SCHOOLS_SEO_PAGE.metaDescription
@@ -179,7 +187,9 @@ function syncDynamicSeoMetadata(viewName, unitId, options = {}) {
           : route
             ? route.metaDescription
             : DEFAULT_META_DESCRIPTION;
-  const nextCanonical = isInternational
+  const nextCanonical = isPlanner
+    ? `${SITE_ORIGIN}/${PLANNER_SEO_PAGE.slug}/`
+    : isInternational
     ? `${SITE_ORIGIN}/${INTERNATIONAL_SEO_PAGE.slug}/`
     : isSchools
       ? `${SITE_ORIGIN}/schools/`
@@ -237,6 +247,7 @@ export function syncKs2PortalState(unitId = null, unitData = null, viewName = nu
   const isGlobalHubView =
     activeView === 'dashboard' ||
     activeView === 'schools' ||
+    activeView === 'planner' ||
     activeView === 'curriculum' ||
     activeView === 'department-portal' ||
     activeView === 'competitions' ||
@@ -932,6 +943,7 @@ export function initNavigationUI() {
             ? popRoute.unitId
             : resolveUnitIdFromPathname(window.location.pathname);
       const pathIsSchools = isSchoolsPathname(window.location.pathname);
+      const pathIsPlanner = isPlannerPathname(window.location.pathname);
       const pathIsLibrary = !popReading && isLibraryPathname(window.location.pathname);
       const pathUnlisted = resolveUnlistedPathname(window.location.pathname);
       const urlView =
@@ -946,9 +958,11 @@ export function initNavigationUI() {
               ? 'reading'
               : pathIsLibrary
                 ? 'library'
-                : pathIsSchools
-                  ? 'dashboard'
-                  : pathUnlisted || null);
+                : pathIsPlanner
+                  ? 'planner'
+                  : pathIsSchools
+                    ? 'schools'
+                    : pathUnlisted || null);
       const urlUnit = currentUrlParams.get('unit') || pathUnit;
       const urlLesson = currentUrlParams.get('lesson') ?? (popRoute ? popRoute.lessonSlug : null);
       const targetScrollY = typeof poppedState.scrollY === 'number' ? poppedState.scrollY : 0;
@@ -1274,7 +1288,8 @@ export function updateBreadcrumbs(customTrail = null) {
       currentSectionLabel = 'Exam Practice';
     else if (viewName === 'profile') currentSectionLabel = 'Student Profile';
     else if (viewName === 'curriculum') currentSectionLabel = 'Curriculum Map';
-    else if (viewName === 'schools') currentSectionLabel = 'For Schools & HoDs';
+    else if (viewName === 'schools') currentSectionLabel = 'For Teachers & Schools';
+    else if (viewName === 'planner') currentSectionLabel = 'KS3–GCSE Planner';
     else if (viewName === 'escape-rooms')
       currentSectionLabel = 'Escape Rooms';
     else if (viewName === 'research-labs')
@@ -1554,14 +1569,16 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     rawView === 'departments' ||
     rawView === 'for-departments'
   ) {
-    // Mothballed during zero-risk pupil site firewall: redirect silently to Home Dashboard
-    viewName = 'dashboard';
+    viewName = 'schools';
     param = null;
-    if (typeof window !== 'undefined' && (isSchoolsPathname(window.location.pathname) || isInternationalPathname(window.location.pathname))) {
-      try {
-        window.history.replaceState({ view: 'dashboard', unitId: null }, '', '/');
-      } catch (_) {}
-    }
+  } else if (
+    rawView === 'planner' ||
+    rawView === 'ks3-planner' ||
+    rawView === 'curriculum-planner' ||
+    rawView === 'ks3-gcse-planner'
+  ) {
+    viewName = 'planner';
+    param = null;
   } else if (
     rawView === 'escape-rooms' ||
     rawView === 'escape-room' ||
@@ -1760,6 +1777,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     const restrictedViews = [
       'dashboard',
       'schools',
+      'planner',
       'profile',
       'curriculum',
       'department-portal',
@@ -1950,7 +1968,8 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       if (viewName !== 'arcade') {
         document.body.classList.remove('hh-arcade-playing', 'cc-fullscreen-body-lock');
       }
-      document.body.classList.toggle('hh-schools-view', viewName === 'schools');
+      document.body.classList.toggle('hh-schools-view', viewName === 'schools' || viewName === 'planner');
+      document.body.classList.toggle('hh-planner-view', viewName === 'planner');
     }
   }
 
@@ -2094,6 +2113,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     const cleanUnitPath = getCleanPathForUnit(effectiveTargetUnit);
     const isPureDashboard = viewName === 'dashboard' && !effectiveTargetUnit && !isLockedSession;
     const isPureSchools = viewName === 'schools' && !isLockedSession;
+    const isPurePlanner = viewName === 'planner' && !isLockedSession;
     const isPureLibrary = viewName === 'library' && !isLockedSession;
     const isPureEscapeRooms = viewName === 'escape-rooms' && !isLockedSession;
     const isPureResearchLabs = viewName === 'research-labs' && !isLockedSession;
@@ -2126,6 +2146,15 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       } else if (keepForParam) {
         url.searchParams.set('for', keepForParam);
       }
+    } else if (isPurePlanner) {
+      const keepKeys = ['board', 'papers', 'size', 'mode', 'swaps'];
+      const kept = new URLSearchParams();
+      keepKeys.forEach((k) => {
+        const v = url.searchParams.get(k);
+        if (v) kept.set(k, v);
+      });
+      url.pathname = '/planner/';
+      url.search = kept.toString() ? `?${kept.toString()}` : '';
     } else if (isPureLibrary) {
       const keepPortal = url.searchParams.get('portal') || url.searchParams.get('stage') || '';
       url.pathname = '/library/';
@@ -2440,8 +2469,10 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
 
     const activeGlobalId =
       viewName === 'schools'
-        ? 'nav-schools'
-        : viewName === 'library'
+        ? 'nav-teachers-hub'
+        : viewName === 'planner'
+          ? 'nav-ks3-planner'
+          : viewName === 'library'
           ? 'nav-global-library'
           : viewName === 'escape-rooms'
             ? 'nav-global-escape-rooms'
@@ -2500,8 +2531,20 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   if (viewName === 'dashboard' || viewName === 'profile') {
     renderDashboard();
   } else if (viewName === 'schools') {
-    // Mothballed: always fall back to Home Dashboard (never dynamically load schools_showcase.js)
-    renderDashboard();
+    const isIntlRoute = Boolean(
+      options?.internationalRoute ||
+        (!options?.forceSchoolsPath &&
+          typeof window !== 'undefined' &&
+          isInternationalPathname(window.location.pathname)),
+    );
+    const { renderSchoolsShowcase } = await import('./schools_showcase.js');
+    renderSchoolsShowcase({
+      ...(options || {}),
+      initialRoleOverride: options?.role || (isIntlRoute ? 'international' : undefined),
+    });
+  } else if (viewName === 'planner') {
+    const { renderKs3PathwayPlanner } = await import('./ks3_pathway_planner.js');
+    renderKs3PathwayPlanner(options || {});
   } else if (viewName === 'escape-rooms') {
     const { renderEscapeRoomsGallery } = await import('./escape_rooms_gallery.js');
     renderEscapeRoomsGallery(options || {});
@@ -2827,6 +2870,8 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
               isInternationalPathname(window.location.pathname)),
         );
         document.title = isIntlRoute ? INTERNATIONAL_SEO_PAGE.seoTitle : SCHOOLS_SEO_PAGE.seoTitle;
+      } else if (viewName === 'planner') {
+        document.title = PLANNER_SEO_PAGE.seoTitle;
       } else if (viewName === 'library') {
         document.title =
           isKs2PortalSession() || hasOnlyKs2PinnedUnits()

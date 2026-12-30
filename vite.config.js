@@ -4,6 +4,7 @@ import path from 'node:path';
 import {
   SEO_UNIT_ROUTES,
   SCHOOLS_SEO_PAGE,
+  PLANNER_SEO_PAGE,
   INTERNATIONAL_SEO_PAGE,
   LIBRARY_HUB_SEO,
   ESCAPE_ROOMS_GALLERY_SEO,
@@ -228,6 +229,8 @@ function seoCoursePagesPlugin() {
               <a href="/research-labs/historians-cut/" style="margin-right: 12px;">The Historian’s Cut</a>
               <a href="/research-labs/causal-bridge/" style="margin-right: 12px;">Causal Bridge Lab</a>
               <a href="/escape-rooms/" style="font-weight: 700; margin-right: 12px;">History Escape Rooms</a>
+              <a href="/schools/" style="font-weight: 700; margin-right: 12px;">For Teachers &amp; Schools</a>
+              <a href="/planner/" style="font-weight: 700; margin-right: 12px;">KS3&ndash;GCSE Planner</a>
               <a href="/about" style="margin-right: 12px;">About &amp; Standards</a>
               <a href="/privacy" style="margin-right: 12px;">Privacy &amp; Cookies</a>
               <a href="/terms" style="margin-right: 12px;">Terms of Use</a>
@@ -1329,10 +1332,142 @@ function seoCoursePagesPlugin() {
       fs.mkdirSync(libraryOutDir, { recursive: true });
       fs.writeFileSync(path.join(libraryOutDir, 'index.html'), libraryHubHtml, 'utf8');
 
-      // 4. Auto-generate dist/sitemap.xml directly from SEO_UNIT_ROUTES + /library/ + /research-labs/ + /escape-rooms/ (Zero Drift)
+      // 3e. Generate static SEO hubs for /schools/, /international/ & /planner/ (100% Free Sharing)
+      const schoolsCanonical = `${SITE_ORIGIN}/${SCHOOLS_SEO_PAGE.slug}/`;
+      const intlCanonical = `${SITE_ORIGIN}/${INTERNATIONAL_SEO_PAGE.slug}/`;
+      const plannerCanonical = `${SITE_ORIGIN}/${PLANNER_SEO_PAGE.slug}/`;
+      const ks3SeoRoutes = SEO_UNIT_ROUTES.filter((r) => r.keyStage.startsWith('Key Stage 3'));
+
+      const buildStaticHubHtml = (seoMeta, canonicalUrl, schemaObj, bodyHtml) =>
+        baseHtml
+          .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(seoMeta.seoTitle)}</title>`)
+          .replace(
+            /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/,
+            `<meta name="description" content="${escapeHtml(seoMeta.metaDescription)}" />`,
+          )
+          .replace(
+            /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/,
+            `<link rel="canonical" href="${escapeHtml(canonicalUrl)}" />`,
+          )
+          .replace(
+            /<meta\s+property="og:title"\s+content="[^"]*"\s*\/?>/,
+            `<meta property="og:title" content="${escapeHtml(seoMeta.seoTitle)}" />`,
+          )
+          .replace(
+            /<meta\s+property="og:description"\s+content="[^"]*"\s*\/?>/,
+            `<meta property="og:description" content="${escapeHtml(seoMeta.metaDescription)}" />`,
+          )
+          .replace(
+            /<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/,
+            `<meta property="og:url" content="${escapeHtml(canonicalUrl)}" />`,
+          )
+          .replace(
+            '</head>',
+            `    <meta name="twitter:card" content="summary" />\n    <script type="application/ld+json">${JSON.stringify(schemaObj)}</script>\n  </head>`,
+          )
+          .replace(
+            /(<div class="content-container" id="main-content" tabindex="-1">)[\s\S]*?(<\/div>\s*<!-- Global Independent Publisher)/,
+            `$1\n${bodyHtml}\n        $2`,
+          );
+
+      const schoolsSchema = {
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        name: SCHOOLS_SEO_PAGE.seoTitle,
+        description: SCHOOLS_SEO_PAGE.metaDescription,
+        url: schoolsCanonical,
+        inLanguage: 'en-GB',
+        isAccessibleForFree: true,
+      };
+      const schoolsBodyHtml = `
+          <article class="seo-schools-prerender" style="max-width: 960px; margin: 24px auto; padding: 20px;">
+            <h1 style="font-size: 1.85rem; margin-bottom: 10px;">${escapeHtml(SCHOOLS_SEO_PAGE.heading)}</h1>
+            <p style="line-height: 1.65; margin-bottom: 16px;">${escapeHtml(SCHOOLS_SEO_PAGE.metaDescription)}</p>
+            <p style="line-height: 1.65; margin-bottom: 16px;">Every online lesson, studio audio track, quiz, Teacher Guide, and single-lesson printable sheet is 100% free to use and share — zero subscriptions, zero logins, and zero ads. Optional printed HistoryStep books are published on Amazon.</p>
+            <nav aria-label="Teacher Hub Links" style="font-size: 0.92rem; line-height: 1.9;">
+              <a href="/planner/" style="font-weight: 700; margin-right: 14px;">KS3 &rarr; GCSE Pathway Planner</a>
+              <a href="/international/" style="margin-right: 14px;">International Schools (IGCSE)</a>
+              <a href="/home-ed/" style="margin-right: 14px;">Home Education Guide</a>
+              <a href="/">Browse All ${SEO_UNIT_ROUTES.length} Courses</a>
+            </nav>
+          </article>`;
+      fs.mkdirSync(path.join(distDir, SCHOOLS_SEO_PAGE.slug), { recursive: true });
+      fs.writeFileSync(
+        path.join(distDir, SCHOOLS_SEO_PAGE.slug, 'index.html'),
+        buildStaticHubHtml(SCHOOLS_SEO_PAGE, schoolsCanonical, schoolsSchema, schoolsBodyHtml),
+        'utf8',
+      );
+
+      const intlSchema = {
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        name: INTERNATIONAL_SEO_PAGE.seoTitle,
+        description: INTERNATIONAL_SEO_PAGE.metaDescription,
+        url: intlCanonical,
+        inLanguage: 'en-GB',
+        isAccessibleForFree: true,
+      };
+      const intlBodyHtml = `
+          <article class="seo-international-prerender" style="max-width: 960px; margin: 24px auto; padding: 20px;">
+            <h1 style="font-size: 1.85rem; margin-bottom: 10px;">${escapeHtml(INTERNATIONAL_SEO_PAGE.heading)}</h1>
+            <p style="line-height: 1.65; margin-bottom: 16px;">${escapeHtml(INTERNATIONAL_SEO_PAGE.metaDescription)}</p>
+            <nav aria-label="International Teacher Links" style="font-size: 0.92rem; line-height: 1.9;">
+              <a href="/schools/" style="font-weight: 700; margin-right: 14px;">Teachers &amp; Schools Hub</a>
+              <a href="/planner/" style="margin-right: 14px;">KS3 &rarr; GCSE Pathway Planner</a>
+              <a href="/">Browse All ${SEO_UNIT_ROUTES.length} Courses</a>
+            </nav>
+          </article>`;
+      fs.mkdirSync(path.join(distDir, INTERNATIONAL_SEO_PAGE.slug), { recursive: true });
+      fs.writeFileSync(
+        path.join(distDir, INTERNATIONAL_SEO_PAGE.slug, 'index.html'),
+        buildStaticHubHtml(INTERNATIONAL_SEO_PAGE, intlCanonical, intlSchema, intlBodyHtml),
+        'utf8',
+      );
+
+      const plannerSchema = {
+        '@context': 'https://schema.org',
+        '@type': 'WebApplication',
+        name: PLANNER_SEO_PAGE.heading,
+        description: PLANNER_SEO_PAGE.metaDescription,
+        url: plannerCanonical,
+        applicationCategory: 'EducationalApplication',
+        operatingSystem: 'Any',
+        inLanguage: 'en-GB',
+        isAccessibleForFree: true,
+        offers: { '@type': 'Offer', price: '0', priceCurrency: 'GBP' },
+      };
+      const plannerBodyHtml = `
+          <article class="seo-planner-prerender" style="max-width: 960px; margin: 24px auto; padding: 20px;">
+            <h1 style="font-size: 1.85rem; margin-bottom: 10px;">${escapeHtml(PLANNER_SEO_PAGE.heading)}</h1>
+            <p style="line-height: 1.65; margin-bottom: 16px;">${escapeHtml(PLANNER_SEO_PAGE.metaDescription)}</p>
+            <h2 style="font-size: 1.2rem; margin-bottom: 8px;">All ${ks3SeoRoutes.length} Key Stage 3 Units</h2>
+            <ul style="line-height: 1.8; padding-left: 22px; margin-bottom: 18px;">
+              ${ks3SeoRoutes
+                .map(
+                  (r) =>
+                    `<li><a href="/${escapeHtml(r.slug)}/"><strong>${escapeHtml(r.heading)}</strong></a></li>`,
+                )
+                .join('\n              ')}
+            </ul>
+            <nav aria-label="Teacher Hub Links" style="font-size: 0.92rem; line-height: 1.9;">
+              <a href="/schools/" style="font-weight: 700; margin-right: 14px;">&larr; Teachers &amp; Schools Hub</a>
+              <a href="/">Browse All ${SEO_UNIT_ROUTES.length} Courses</a>
+            </nav>
+          </article>`;
+      fs.mkdirSync(path.join(distDir, PLANNER_SEO_PAGE.slug), { recursive: true });
+      fs.writeFileSync(
+        path.join(distDir, PLANNER_SEO_PAGE.slug, 'index.html'),
+        buildStaticHubHtml(PLANNER_SEO_PAGE, plannerCanonical, plannerSchema, plannerBodyHtml),
+        'utf8',
+      );
+
+      // 4. Auto-generate dist/sitemap.xml directly from SEO_UNIT_ROUTES + /schools/ + /international/ + /planner/ + /library/ + /research-labs/ + /escape-rooms/ (Zero Drift)
       const buildDateIso = new Date().toISOString().slice(0, 10);
       const sitemapEntries = [
         `  <url>\n    <loc>${SITE_ORIGIN}/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>`,
+        `  <url>\n    <loc>${schoolsCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${escapeHtml(SCHOOLS_SEO_PAGE.priority)}</priority>\n  </url>`,
+        `  <url>\n    <loc>${plannerCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${escapeHtml(PLANNER_SEO_PAGE.priority)}</priority>\n  </url>`,
+        `  <url>\n    <loc>${intlCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${escapeHtml(INTERNATIONAL_SEO_PAGE.priority)}</priority>\n  </url>`,
         `  <url>\n    <loc>${libraryHubCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${escapeHtml(LIBRARY_HUB_SEO.priority)}</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/home-ed/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.88</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/postcards</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.85</priority>\n  </url>`,

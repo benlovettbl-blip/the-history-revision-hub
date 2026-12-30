@@ -771,7 +771,7 @@
           </div>
         </nav>
 
-        <!-- Bottom Tools Cluster: Discreet Staff Lock -->
+        <!-- Bottom Tools Cluster: Discreet Public Teacher Doorways & Staff Lock -->
         <div
           style="
             margin-top: auto;
@@ -782,6 +782,32 @@
             border-top: 1px solid rgba(255, 255, 255, 0.06);
           "
         >
+          <div
+            id="sidebar-public-teacher-links"
+            class="sidebar-public-teacher-links hh-public-teacher-only"
+          >
+            <div class="sidebar-nav-group-label" aria-hidden="true">For Teachers</div>
+            <a
+              class="nav-item"
+              id="nav-teachers-hub"
+              href="/schools/"
+              onclick="if(window.switchView){event.preventDefault();window.switchView('schools', null, false, { forceSchoolsPath: true });}"
+              style="text-decoration: none; color: inherit"
+            >
+              <i class="fa-solid fa-chalkboard-user" style="color: #38bdf8" aria-hidden="true"></i>
+              <span>Teachers &amp; Schools</span>
+            </a>
+            <a
+              class="nav-item"
+              id="nav-ks3-planner"
+              href="/planner/"
+              onclick="if(window.switchView){event.preventDefault();window.switchView('planner');}"
+              style="text-decoration: none; color: inherit"
+            >
+              <i class="fa-solid fa-route" style="color: #34d399" aria-hidden="true"></i>
+              <span>KS3&ndash;GCSE Planner</span>
+            </a>
+          </div>
           <button
             type="button"
             class="nav-item"
@@ -1245,6 +1271,22 @@
             >
               <span>HistoryStep &bull; Independent History Study Portal</span>
               <span aria-hidden="true">&bull;</span>
+              <span id="footer-teachers-links" class="hh-public-teacher-only">
+                <a
+                  href="/schools/"
+                  onclick="if(window.switchView){event.preventDefault();window.switchView('schools', null, false, { forceSchoolsPath: true });}"
+                  style="color: inherit; text-decoration: underline; text-underline-offset: 2px"
+                  >For Teachers &amp; Schools</a
+                >
+                <span aria-hidden="true">&bull;</span>
+                <a
+                  href="/planner/"
+                  onclick="if(window.switchView){event.preventDefault();window.switchView('planner');}"
+                  style="color: inherit; text-decoration: underline; text-underline-offset: 2px"
+                  >KS3&ndash;GCSE Planner</a
+                >
+                <span aria-hidden="true">&bull;</span>
+              </span>
               <a
                 href="/about"
                 style="color: inherit; text-decoration: underline; text-underline-offset: 2px"

@@ -21,6 +21,8 @@ const spaCleanRoutes = new Set([
   '/',
   '/schools',
   '/schools/',
+  '/planner',
+  '/planner/',
   '/international',
   '/international/',
   '/home-ed',

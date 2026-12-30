@@ -1,0 +1,948 @@
+/* HistoryStep — Shared Teacher Hub Sub-Nav & KS3 → GCSE Pathway Planner Styles */
+
+/* ── Shared Public Teacher Hub Navigation Strip (/schools/ & /planner/) ─────── */
+.hs-teacher-hub-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 6px 8px;
+  border-radius: 12px;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.hs-teacher-hub-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.hs-teacher-hub-link {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 13px;
+  border-radius: 9px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #334155;
+  text-decoration: none;
+  white-space: nowrap;
+  border: 1px solid transparent;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.hs-teacher-hub-link:hover {
+  background: #ffffff;
+  color: #0f172a;
+  border-color: #cbd5e1;
+}
+
+.hs-teacher-hub-link[aria-current='page'] {
+  background: #0f172a;
+  color: #f8fafc;
+  border-color: #0f172a;
+}
+
+.hs-teacher-hub-link:focus-visible {
+  outline: 3px solid #0369a1;
+  outline-offset: 2px;
+}
+
+/* ── Planner Page Shell ─────────────────────────────────────────────────────── */
+.planner-wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 16px 16px 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-sizing: border-box;
+  overflow-x: clip;
+  color: #0f172a;
+}
+
+.planner-hero {
+  background: linear-gradient(135deg, #0c2340 0%, #153459 55%, #0f4c5c 100%);
+  color: #f8fafc;
+  border-radius: 18px;
+  padding: 26px 28px;
+  box-shadow: 0 10px 28px rgba(12, 35, 64, 0.16);
+}
+
+.planner-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #e0f2fe;
+  margin-bottom: 12px;
+}
+
+.planner-title {
+  margin: 0 0 10px;
+  font-size: clamp(1.55rem, 2.7vw, 2.2rem);
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+.planner-lead {
+  margin: 0;
+  max-width: 780px;
+  font-size: 0.96rem;
+  line-height: 1.58;
+  color: #dbeafe;
+}
+
+/* ── Step Cards ─────────────────────────────────────────────────────────────── */
+.planner-panel {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 16px;
+  padding: 20px 22px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+.planner-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 14px;
+}
+
+.planner-section-title {
+  margin: 0;
+  font-size: 1.12rem;
+  font-weight: 800;
+  color: #0c2340;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.planner-section-sub {
+  margin: 0;
+  font-size: 0.84rem;
+  color: #475569;
+}
+
+.planner-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: #0369a1;
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+/* ── Presets Row ────────────────────────────────────────────────────────────── */
+.planner-presets-label {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #475569;
+  margin-bottom: 8px;
+}
+
+.planner-presets-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.planner-preset-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1.5px solid #cbd5e1;
+  background: #f8fafc;
+  color: #0f172a;
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.12s ease;
+}
+
+.planner-preset-btn strong {
+  font-size: 0.82rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.planner-preset-btn span {
+  font-size: 0.72rem;
+  color: #475569;
+  line-height: 1.2;
+}
+
+.planner-preset-btn:hover {
+  border-color: #0369a1;
+  background: #f0f9ff;
+}
+
+.planner-preset-btn.is-active {
+  border-color: #0369a1;
+  background: #e0f2fe;
+  color: #0c4a6e;
+}
+
+.planner-preset-btn.is-active span {
+  color: #075985;
+}
+
+/* ── Board Tabs / Segmented Radios ──────────────────────────────────────────── */
+.planner-controls-top {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.planner-fieldset {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+  min-width: 0;
+}
+
+.planner-fieldset legend {
+  padding: 0 6px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #334155;
+}
+
+.planner-chip-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.planner-chip-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 0.81rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.planner-chip-btn:hover {
+  border-color: #0369a1;
+  color: #0c4a6e;
+}
+
+.planner-chip-btn[aria-pressed='true'] {
+  background: #0369a1;
+  border-color: #0369a1;
+  color: #ffffff;
+}
+
+/* ── Paper Slot Selects ─────────────────────────────────────────────────────── */
+.planner-papers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.planner-select-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.planner-select-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #334155;
+}
+
+.planner-select {
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 0.84rem;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.planner-select:focus-visible,
+.planner-preset-btn:focus-visible,
+.planner-chip-btn:focus-visible,
+.planner-btn:focus-visible,
+.planner-card-btn:focus-visible,
+.planner-swap-option:focus-visible {
+  outline: 3px solid #0369a1;
+  outline-offset: 2px;
+}
+
+/* ── Summary Strip & Year 7/8/9 Columns ─────────────────────────────────────── */
+.planner-summary-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 18px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  color: #0c4a6e;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.planner-summary-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+
+.planner-summary-stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.planner-years-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+.planner-year-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 14px;
+  min-width: 0;
+}
+
+.planner-year-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #0c2340;
+}
+
+.planner-year-header.is-y8 {
+  border-bottom-color: #166534;
+}
+
+.planner-year-header.is-y9 {
+  border-bottom-color: #5b21b6;
+}
+
+.planner-year-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.planner-year-meta {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #475569;
+  white-space: nowrap;
+}
+
+/* ── Unit Card (Modern Web Guidance <article> card structure) ───────────────── */
+.planner-unit-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.planner-unit-card.is-statutory {
+  border-color: #475569;
+  background: #f8fafc;
+}
+
+.planner-unit-card header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.planner-unit-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.planner-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.planner-badge-era {
+  background: #e2e8f0;
+  color: #1e293b;
+}
+
+.planner-badge-lessons {
+  background: #eff6ff;
+  color: #1e40af;
+}
+
+.planner-badge-stat {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+.planner-badge-spiral {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.planner-unit-heading {
+  margin: 0;
+  font-size: 0.94rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.planner-unit-heading a {
+  color: #0c2340;
+  text-decoration: none;
+}
+
+.planner-unit-heading a:hover {
+  color: #0369a1;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.planner-unit-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: #334155;
+}
+
+.planner-unit-entitlement {
+  margin: 0;
+}
+
+.planner-links-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.planner-link-item {
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #14532d;
+  font-size: 0.76rem;
+  line-height: 1.38;
+}
+
+.planner-link-item.is-hinterland {
+  background: #f0f9ff;
+  border-color: #bae6fd;
+  color: #0c4a6e;
+}
+
+.planner-link-item strong {
+  font-weight: 800;
+}
+
+.planner-twin-box {
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #fffbeb;
+  border: 1px solid #fcd34d;
+  color: #78350f;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.planner-twin-swap-btn {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 7px;
+  border: 1px solid #d97706;
+  background: #ffffff;
+  color: #92400e;
+  font-size: 0.73rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.planner-twin-swap-btn:hover {
+  background: #fef3c7;
+}
+
+.planner-unit-card footer {
+  margin-top: auto;
+  padding-top: 8px;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.planner-card-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 32px;
+  padding: 5px 10px;
+  border-radius: 7px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+.planner-card-btn:hover {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.planner-card-btn.is-primary {
+  background: #0369a1;
+  border-color: #0369a1;
+  color: #ffffff;
+}
+
+.planner-card-btn.is-primary:hover {
+  background: #075985;
+}
+
+/* ── Statutory NC Coverage Bar & Actions ────────────────────────────────────── */
+.planner-nc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(128px, 1fr));
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.planner-nc-item {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #bbf7d0;
+  background: #f0fdf4;
+  color: #14532d;
+  font-size: 0.77rem;
+  line-height: 1.35;
+}
+
+.planner-nc-item.is-missing {
+  border-color: #fcd34d;
+  background: #fffbeb;
+  color: #78350f;
+}
+
+.planner-nc-item-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 800;
+  font-size: 0.8rem;
+  margin-bottom: 3px;
+}
+
+.planner-nc-units {
+  display: block;
+  font-size: 0.72rem;
+  opacity: 0.9;
+}
+
+.planner-actions-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.planner-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+}
+
+.planner-btn:hover {
+  background: #f1f5f9;
+}
+
+.planner-btn.is-primary {
+  background: #0369a1;
+  border-color: #0369a1;
+  color: #ffffff;
+}
+
+.planner-btn.is-primary:hover {
+  background: #075985;
+}
+
+.planner-free-note {
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: #334155;
+}
+
+.planner-free-note strong {
+  color: #0c2340;
+}
+
+/* ── Native Swap Dialog ─────────────────────────────────────────────────────── */
+.planner-swap-dialog {
+  width: min(640px, calc(100vw - 24px));
+  max-height: min(82vh, 720px);
+  padding: 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 16px;
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.28);
+}
+
+.planner-swap-dialog::backdrop {
+  background: rgba(15, 23, 42, 0.56);
+}
+
+.planner-swap-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+.planner-swap-head h2 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #0c2340;
+}
+
+.planner-swap-list {
+  padding: 14px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 58vh;
+  overflow-y: auto;
+}
+
+.planner-swap-option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  text-align: left;
+  cursor: pointer;
+}
+
+.planner-swap-option:hover {
+  border-color: #0369a1;
+  background: #f0f9ff;
+}
+
+.planner-swap-option strong {
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+.planner-swap-option span {
+  font-size: 0.77rem;
+  color: #475569;
+}
+
+/* ── Print-Only Header ──────────────────────────────────────────────────────── */
+.planner-print-header {
+  display: none;
+}
+
+/* ── Responsive ─────────────────────────────────────────────────────────────── */
+@media (max-width: 1040px) {
+  .planner-years-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .planner-wrap {
+    padding: 10px 10px 44px;
+    gap: 14px;
+  }
+
+  .planner-hero {
+    padding: 18px 16px;
+  }
+
+  .planner-panel {
+    padding: 14px 12px;
+  }
+
+  .planner-nc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ── Crisp 1-Page Printable SLT Summary ─────────────────────────────────────── */
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 7mm;
+  }
+
+  .planner-wrap {
+    max-width: none;
+    padding: 0;
+    gap: 5px;
+  }
+
+  .planner-hero,
+  .planner-controls-panel,
+  .planner-actions-bar,
+  .planner-card-btn,
+  .planner-twin-box,
+  .planner-twin-swap-btn,
+  .planner-free-note,
+  .hs-teacher-hub-nav,
+  .planner-section-head {
+    display: none !important;
+  }
+
+  .planner-print-header {
+    display: block !important;
+    border-bottom: 2px solid #0c2340;
+    padding-bottom: 4px;
+    margin-bottom: 4px;
+  }
+
+  .planner-print-header h1 {
+    margin: 0 0 1px;
+    font-size: 12.5pt;
+    color: #0c2340;
+  }
+
+  .planner-print-header p {
+    margin: 0;
+    font-size: 7.4pt;
+    color: #334155;
+  }
+
+  .planner-panel {
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .planner-summary-bar {
+    padding: 4px 8px;
+    font-size: 7.2pt;
+    margin-bottom: 5px;
+    background: #f1f5f9 !important;
+    border: 1px solid #94a3b8 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .planner-years-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 6px;
+    margin-top: 0 !important;
+  }
+
+  .planner-year-col {
+    padding: 5px;
+    gap: 4px;
+    background: #ffffff !important;
+    border: 1px solid #94a3b8;
+    break-inside: auto;
+  }
+
+  .planner-year-header {
+    padding-bottom: 3px;
+  }
+
+  .planner-year-title {
+    font-size: 9pt;
+  }
+
+  .planner-year-meta {
+    font-size: 6.5pt;
+  }
+
+  .planner-unit-card {
+    padding: 4px 6px;
+    gap: 2.5px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    break-inside: avoid;
+    box-shadow: none;
+  }
+
+  .planner-unit-card header {
+    gap: 2px;
+  }
+
+  .planner-unit-meta-row {
+    gap: 3px;
+  }
+
+  .planner-badge {
+    padding: 1px 5px;
+    font-size: 5.8pt;
+  }
+
+  .planner-unit-card footer {
+    display: none !important;
+  }
+
+  .planner-unit-heading {
+    font-size: 7.5pt;
+    line-height: 1.2;
+  }
+
+  .planner-unit-body {
+    gap: 2.5px;
+  }
+
+  .planner-unit-entitlement {
+    font-size: 6.3pt;
+    line-height: 1.22;
+  }
+
+  .planner-links-list {
+    gap: 2px;
+  }
+
+  .planner-link-item {
+    font-size: 6pt;
+    line-height: 1.2;
+    padding: 2px 4px;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .planner-nc-grid {
+    grid-template-columns: repeat(7, minmax(0, 1fr)) !important;
+    gap: 4px;
+    margin-bottom: 0;
+    margin-top: 2px;
+  }
+
+  .planner-nc-item {
+    padding: 3px 5px;
+    font-size: 6pt;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .planner-nc-item-head {
+    font-size: 6.4pt;
+    margin-bottom: 1px;
+  }
+
+  .planner-nc-units {
+    font-size: 5.7pt;
+  }
+}

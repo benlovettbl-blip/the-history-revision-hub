@@ -5,24 +5,25 @@
  *   Band 2: URL-synced Role Switcher (?for=secondary|primary|teacher|international|home-ed)
  *   Band 3: 3-tab micro-demo videos (preload="none") + 6 live feature proofs + white-label cover preview
  *   Band 4: Forwardable SLT, Ofsted & Privacy Approval Pack (real live links only)
- *   Band 5: Collapsed 77-course directory (<details>) + role-matched open-pilot card
+ *   Band 5: Collapsed 77-course directory (<details>) + free-sharing closing card
  */
 
 import './schools_showcase.css';
 import { SEO_UNIT_ROUTES, getCourseDirectoryCounts, isInternationalPathname } from './data/seo_routes.js';
 import { SCHOOLS_TEACHER_GUIDE_SAMPLES } from './data/schools_teacher_guide_samples.js';
 import { resolvePdfUrl, resolveVideoUrl } from './engine/assets.js';
+import { renderTeacherHubSubnav } from './ks3_pathway_planner.js';
 
 const VERIFIED_STATS = {
-  lessons: 807,
-  pdfs: 2563,
-  audioTracks: 40029,
+  lessons: 841,
+  pdfs: 2763,
+  audioTracks: 41516,
   sourceTours: 2451,
   museumCloseLooks: 330,
   libraryStories: 190,
   plateTabs: 156,
-  registeredSources: 9752,
-  verifiedAssets: 4733,
+  registeredSources: 9965,
+  verifiedAssets: 9721,
   keyPeopleUnits: 67,
   stepIntoTrips: 4,
   galleryArtworks: 64,
@@ -407,7 +408,7 @@ function wireShowcaseInteractions(root, { roleDemoDefaults, pilotMetaByRole }) {
   const syncPilotCta = (roleId) => {
     const meta = pilotMetaByRole[roleId] || pilotMetaByRole.secondary;
     if (pilotCtaLink && meta) pilotCtaLink.href = meta.mailto;
-    if (pilotCtaLabel && meta) pilotCtaLabel.textContent = meta.ctaLabel;
+    if (pilotCtaLabel && meta) pilotCtaLabel.textContent = meta.footerCtaLabel || meta.ctaLabel;
   };
 
   wireTabGroup(root, {
@@ -747,8 +748,12 @@ export function renderSchoolsShowcase(options = {}) {
         { icon: 'fa-palette', title: 'White-Label Covers', body: 'Put your school or trust name on booklet covers and match your exact KS3 grading scale.' },
         { icon: 'fa-landmark', title: '0% AI Historical Art', body: `Rotating AQA 2027–2029 site packs and ${VERIFIED_STATS.registeredSources.toLocaleString()} registered source entries in the Rights Register.` },
       ],
-      ctaLabel: 'Email About a Secondary Pilot',
-      mailto: 'mailto:contact@historystep.co.uk?subject=HistoryStep%20Secondary%20Department%20Pilot%20Enquiry',
+      ctaLabel: 'Plan Your KS3 → GCSE Pathway',
+      ctaHref: '/planner/',
+      ctaOnclick: "if(window.switchView){event.preventDefault();window.switchView('planner');}",
+      ctaIcon: 'fa-route',
+      footerCtaLabel: 'Email Feedback or Request',
+      mailto: 'mailto:contact@historystep.co.uk?subject=HistoryStep%20Secondary%20Teacher%20Feedback',
     },
     {
       id: 'primary',
@@ -817,8 +822,12 @@ export function renderSchoolsShowcase(options = {}) {
         { icon: 'fa-lightbulb', title: 'Non-Specialist Support', body: 'Clear subject primers, ready-to-teach lesson steps, quick checks, and common mix-ups.' },
         { icon: 'fa-shield-halved', title: 'Primary Safeguarding Fence', body: `Strict separation from Secondary topics, with Step Into: 1666 London (KS1) & Wartime London (KS2) plus age-safe stories in The Library.` },
       ],
-      ctaLabel: 'Email About a Primary Pilot',
-      mailto: 'mailto:contact@historystep.co.uk?subject=HistoryStep%20Primary%20KS1-KS2%20Pilot%20Enquiry',
+      ctaLabel: 'Explore Primary Courses',
+      ctaHref: '/ks1-great-fire-of-london/',
+      ctaOnclick: "if(window.switchView){event.preventDefault();window.switchView('lessons','ks1_great_fire_of_london');}",
+      ctaIcon: 'fa-compass',
+      footerCtaLabel: 'Email a Primary Question',
+      mailto: 'mailto:contact@historystep.co.uk?subject=HistoryStep%20Primary%20KS1-KS2%20Question',
     },
     {
       id: 'teacher',
@@ -852,11 +861,12 @@ export function renderSchoolsShowcase(options = {}) {
         { icon: 'fa-universal-access', title: 'SEND & Laptop Coach Lens', body: 'Calm Read, Easy Read, gentle page tints, and local-only writing feedback with instant document export.' },
         { icon: 'fa-wand-magic-sparkles', title: 'Built-In Class Hooks', body: `1-Min Revision Trios (${VERIFIED_STATS.trioCards} Hide & Blurt audio cards + A5 duplex decks), Two-Voice Gallery tours (${VERIFIED_STATS.galleryArtworks}), Catch the AI, and map-to-photo plates.` },
       ],
-      ctaLabel: 'Forward to Your HoD (1-Page PDF)',
+      ctaLabel: 'Share 1-Page Dept Guide (PDF)',
       ctaHref: hodBriefPdf,
       ctaExternal: true,
       ctaIcon: 'fa-file-pdf',
-      mailto: 'mailto:contact@historystep.co.uk?subject=HistoryStep%201-Page%20HoD%20Summary%20Request',
+      footerCtaLabel: 'Email Teacher Feedback',
+      mailto: 'mailto:contact@historystep.co.uk?subject=HistoryStep%201-Page%20Department%20Guide%20Feedback',
     },
     {
       id: 'international',
@@ -888,8 +898,12 @@ export function renderSchoolsShowcase(options = {}) {
         { icon: 'fa-laptop', title: 'Print Locally or 1-to-1', body: 'Zero overseas shipping delays — run completely digitally on Chromebooks/iPads or print PDFs on site.' },
         { icon: 'fa-user-check', title: 'Fast New-Staff Onboarding', body: 'Lesson primers, exact board mark schemes (incl. zero-SPaG Cambridge guidance), and unseen mocks.' },
       ],
-      ctaLabel: 'Email About an International Pilot',
-      mailto: 'mailto:contact@historystep.co.uk?subject=HistoryStep%20International%20IGCSE%20Pilot%20Enquiry',
+      ctaLabel: 'Open Cambridge 0470 Core',
+      ctaHref: '/cambridge-igcse-20th-century-core-1919-1989/',
+      ctaOnclick: "if(window.switchView){event.preventDefault();window.switchView('lessons','cie_20c_core');}",
+      ctaIcon: 'fa-globe',
+      footerCtaLabel: 'Email an IGCSE Question',
+      mailto: 'mailto:contact@historystep.co.uk?subject=HistoryStep%20International%20IGCSE%20Question',
     },
     {
       id: 'home-ed',
@@ -921,13 +935,16 @@ export function renderSchoolsShowcase(options = {}) {
         { icon: 'fa-building-columns', title: 'Real Archives & Stories', body: `0% AI historical artwork, ${VERIFIED_STATS.libraryStories} read-aloud stories in The Library, and ${VERIFIED_STATS.stepIntoTrips} narrated Step Into field trips.` },
         { icon: 'fa-ban', title: 'Zero Logins, Zero Ads', body: 'Open directly in one click or print booklets for quiet screen-free study at the kitchen table.' },
       ],
-      ctaLabel: 'Ask a Home-Ed Question',
+      ctaLabel: 'Open Home-Ed Guide',
+      ctaHref: '/home-ed/',
+      ctaIcon: 'fa-house-user',
+      footerCtaLabel: 'Ask a Home-Ed Question',
       mailto: 'mailto:contact@historystep.co.uk?subject=HistoryStep%20Home%20Education%20Question',
     },
   ];
 
   const pilotMetaByRole = Object.fromEntries(
-    roleConfigs.map((rc) => [rc.id, { ctaLabel: rc.ctaLabel, mailto: rc.mailto }]),
+    roleConfigs.map((rc) => [rc.id, { ctaLabel: rc.ctaLabel, footerCtaLabel: rc.footerCtaLabel || rc.ctaLabel, mailto: rc.mailto }]),
   );
 
   const demoTabs = [
@@ -961,6 +978,14 @@ export function renderSchoolsShowcase(options = {}) {
   ];
 
   const liveProofCards = [
+    {
+      title: 'KS3 → GCSE Planner',
+      count: 'Free Tool',
+      icon: 'fa-route',
+      desc: 'Pick your GCSE papers to map all 23 KS3 units into a coherent Year 7–9 Spiral Mastery plan.',
+      href: '/planner/',
+      onclick: "if(window.switchView){event.preventDefault();window.switchView('planner');}",
+    },
     {
       title: 'The Library',
       count: `${VERIFIED_STATS.libraryStories} stories`,
@@ -1013,8 +1038,15 @@ export function renderSchoolsShowcase(options = {}) {
 
   const activePilot = pilotMetaByRole[initialRole] || pilotMetaByRole.secondary;
 
+  const isIntlActive =
+    initialRole === 'international' &&
+    typeof window !== 'undefined' &&
+    isInternationalPathname(window.location.pathname);
+
   container.innerHTML = `
     <article class="schools-showcase-wrap" aria-labelledby="schools-hero-heading">
+      ${renderTeacherHubSubnav(isIntlActive ? 'international' : 'schools')}
+
       <!-- BAND 1: Split Above-the-Fold Hero + Playable 1:39 Tour -->
       <section class="schools-hero">
         <span id="schools-tour" class="schools-anchor-alias" aria-hidden="true"></span>
@@ -1022,16 +1054,24 @@ export function renderSchoolsShowcase(options = {}) {
           <div class="schools-hero-copy">
             <div class="schools-hero-eyebrow">
               <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i>
-              <span>UK teacher-built &bull; Ages 5–16 &bull; Zero logins</span>
+              <span>100% free &bull; Built by a UK teacher to share &bull; Zero logins</span>
             </div>
             <h1 id="schools-hero-heading" class="schools-hero-title">
-              Complete history lessons, booklets, and teacher guides &mdash; KS1 to GCSE &amp; IGCSE
+              Free history lessons, printable sheets, and teacher guides &mdash; KS1 to GCSE &amp; IGCSE
             </h1>
             <p class="schools-hero-lead">
-              <strong>${totalCourses} courses</strong> (${VERIFIED_STATS.lessons.toLocaleString()} lessons) across KS1, KS2, KS3, UK GCSE (Edexcel, AQA &amp; OCR), and <strong>${igcseRoutes.length} International GCSE units</strong> (Cambridge 0470/0977 &amp; Edexcel 4HI1) &mdash; paired with British studio audio and verified museum archives (zero AI art).
+              <strong>${totalCourses} free courses</strong> (${VERIFIED_STATS.lessons.toLocaleString()} lessons) across KS1, KS2, KS3, UK GCSE (Edexcel, AQA &amp; OCR), and <strong>${igcseRoutes.length} International GCSE units</strong> (Cambridge 0470/0977 &amp; Edexcel 4HI1) &mdash; zero subscriptions, zero ads, British studio audio, and verified museum archives.
             </p>
             <div class="schools-hero-actions">
-              <a href="#schools-tour" class="schools-btn schools-btn-primary">
+              <a
+                href="/planner/"
+                class="schools-btn schools-btn-primary"
+                onclick="if(window.switchView){event.preventDefault();window.switchView('planner');}"
+              >
+                <i class="fa-solid fa-route" aria-hidden="true"></i>
+                <span>Plan Your KS3 &rarr; GCSE Pathway</span>
+              </a>
+              <a href="#schools-tour" class="schools-btn schools-btn-glass">
                 <i class="fa-solid fa-circle-play" aria-hidden="true"></i>
                 <span>Watch 1:39 Tour</span>
               </a>
@@ -1270,7 +1310,7 @@ export function renderSchoolsShowcase(options = {}) {
                         .join('')}
                     </div>
                     <div class="schools-role-cta-bar">
-                      <a href="${escapeHtml(rc.ctaHref || rc.mailto)}"${rc.ctaExternal ? ' target="_blank" rel="noopener"' : ''} class="schools-btn schools-btn-primary">
+                      <a href="${escapeHtml(rc.ctaHref || rc.mailto)}"${rc.ctaExternal ? ' target="_blank" rel="noopener"' : ''}${rc.ctaOnclick ? ` onclick="${rc.ctaOnclick}"` : ''} class="schools-btn schools-btn-primary">
                         <i class="fa-solid ${escapeHtml(rc.ctaIcon || 'fa-paper-plane')}" aria-hidden="true"></i>
                         <span>${escapeHtml(rc.ctaLabel)}</span>
                       </a>
@@ -1465,15 +1505,16 @@ export function renderSchoolsShowcase(options = {}) {
 
         <div class="schools-practitioner-bar">
           <div class="schools-practitioner-copy">
-            <strong>Built by a practising UK History teacher &mdash; inspect everything openly</strong>
+            <strong>Built by a practising UK History teacher to share freely &mdash; zero subscriptions, zero paywalls</strong>
             <p>
-              No sales calls, no locked demos, and no made-up testimonials. Built for real UK classrooms across Years 1&ndash;11 &mdash; open any of our ${totalCourses} live courses, ${VERIFIED_STATS.pdfs.toLocaleString()} PDFs, or ${VERIFIED_STATS.registeredSources.toLocaleString()} museum archive credits right now before sharing HistoryStep with your department.
+              No school licences, no sales calls, no locked demos, and no made-up testimonials. Built for real UK classrooms across Years 1&ndash;11 &mdash; open any of our ${totalCourses} live courses, printable Lesson 1 sheets, or ${VERIFIED_STATS.registeredSources.toLocaleString()} museum archive credits right now before sharing HistoryStep with colleagues or your DPO.
             </p>
           </div>
           <div class="schools-practitioner-links">
+            <a href="/planner/" class="schools-inline-link" onclick="if(window.switchView){event.preventDefault();window.switchView('planner');}">KS3 &rarr; GCSE Planner</a>
             <a href="/" class="schools-inline-link" onclick="if(window.switchView){event.preventDefault();window.switchView('dashboard');}">Inspect All ${totalCourses} Courses</a>
             <a href="/master_rights_register.html" class="schools-inline-link">Audit Rights Register</a>
-            <a href="${escapeHtml(hodBriefPdf)}" target="_blank" rel="noopener" class="schools-inline-link">1-Page HoD Brief (PDF)</a>
+            <a href="${escapeHtml(hodBriefPdf)}" target="_blank" rel="noopener" class="schools-inline-link">1-Page Dept Guide (PDF)</a>
           </div>
         </div>
 
@@ -1486,7 +1527,7 @@ export function renderSchoolsShowcase(options = {}) {
             <p>Printable 3-page summary across all ${dirCounts.total} courses (${dirCounts.ks1} KS1, ${dirCounts.ks2} KS2, ${dirCounts.ks3} KS3, ${dirCounts.gcse} GCSE &amp; ${dirCounts.igcse} IGCSE) — plus the KS1 Teacher Quick Card.</p>
             <div class="schools-proof-links">
               <a href="${escapeHtml(wholeSchoolOverviewPdf)}" target="_blank" rel="noopener" class="schools-inline-link">Course Catalogue (3p PDF)</a>
-              <a href="${escapeHtml(hodBriefPdf)}" target="_blank" rel="noopener" class="schools-inline-link">1-Page HoD Brief (PDF)</a>
+              <a href="${escapeHtml(hodBriefPdf)}" target="_blank" rel="noopener" class="schools-inline-link">1-Page Dept Guide (PDF)</a>
               <a href="${escapeHtml(ks1QuickCardPdf)}" target="_blank" rel="noopener" class="schools-inline-link">KS1 Quick Card (PDF)</a>
             </div>
           </div>
@@ -1519,7 +1560,7 @@ export function renderSchoolsShowcase(options = {}) {
         </div>
       </section>
 
-      <!-- BAND 5: Collapsed 77-Course Directory + Open-Pilot Card -->
+      <!-- BAND 5: Collapsed 77-Course Directory + Free-Sharing Card -->
       <details id="schools-directory" class="schools-directory-details">
         <summary class="schools-directory-summary">
           <span class="schools-directory-summary-title">
@@ -1583,13 +1624,21 @@ export function renderSchoolsShowcase(options = {}) {
       <section class="schools-footer-card">
         <div class="schools-footer-copy">
           <h2 class="schools-card-title">
-            How open pilot access works
+            Free to use and share &mdash; zero subscriptions, zero school licences
           </h2>
           <p class="schools-card-body">
-            All ${totalCourses} courses (${VERIFIED_STATS.lessons} lessons) and ${VERIFIED_STATS.pdfs.toLocaleString()} PDFs are open to explore with zero student logins, zero card details, and zero mid-term lockouts. Email <a href="mailto:contact@historystep.co.uk" class="schools-inline-link">contact@historystep.co.uk</a> to run a pilot unit with your department and share feedback.
+            All ${totalCourses} courses (${VERIFIED_STATS.lessons} lessons), British studio audio, quizzes, Teacher Guides, and single-lesson printable sheets are completely free to use and share with zero student logins, zero adverts, and zero school paywalls. Optional printed <strong>HistoryStep</strong> revision and classroom books are published on Amazon for pupils or departments who want bound physical copies &mdash; helping keep the website free for everyone. Email <a href="mailto:contact@historystep.co.uk" class="schools-inline-link">contact@historystep.co.uk</a> with feedback, corrections, or topic requests.
           </p>
         </div>
         <div class="schools-footer-actions">
+          <a
+            href="/planner/"
+            class="schools-btn schools-btn-primary"
+            onclick="if(window.switchView){event.preventDefault();window.switchView('planner');}"
+          >
+            <i class="fa-solid fa-route" aria-hidden="true"></i>
+            <span>Open KS3 &rarr; GCSE Planner</span>
+          </a>
           <a
             href="https://www.youtube.com/@historystep"
             target="_blank"
@@ -1602,10 +1651,10 @@ export function renderSchoolsShowcase(options = {}) {
           <a
             id="schools-pilot-mailto"
             href="${escapeHtml(activePilot.mailto)}"
-            class="schools-btn schools-btn-primary"
+            class="schools-btn schools-btn-light"
           >
             <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
-            <span id="schools-pilot-mailto-label">${escapeHtml(activePilot.ctaLabel)}</span>
+            <span id="schools-pilot-mailto-label">${escapeHtml(activePilot.footerCtaLabel || 'Email Feedback')}</span>
           </a>
           <button
             type="button"
