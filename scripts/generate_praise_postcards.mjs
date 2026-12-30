@@ -320,8 +320,13 @@ function renderBackCard(card, habits, brandUrl, rotate180, packMeta, mode, cardQ
     ? `HISTORYSTEP · PRAISE POSTCARD · ${packMeta.packTag} · ${card.num}/${String(packMeta.totalCards).padStart(2, '0')}`
     : `HISTORYSTEP · PRAISE POSTCARD · ${packMeta.seriesUpper} · NO. ${card.num}`;
 
+  const qrSvgHtml = (cardQrMap && cardQrMap.get(card.num)) || card.qrSvg || packMeta.qrSvg;
+  const qrTargetUrl = card.qrUrl || packMeta.qrUrl;
+  const qrPromoLabel = card.qrCaption || packMeta.qrCaption;
+  const isHand = mode === 'hand';
+
   const rightColumnHtml =
-    mode === 'hand'
+    isHand
       ? `
         <div class="pb-right pb-right-hand">
           <div class="pb-hand-seal">${postmarkSvg('hand-' + card.num, true)}</div>
@@ -330,10 +335,14 @@ function renderBackCard(card, habits, brandUrl, rotate180, packMeta, mode, cardQ
             <div class="pb-award-line"><span class="pb-award-lbl">Pupil:</span><span class="pb-addr-rule"></span></div>
             <div class="pb-award-line"><span class="pb-award-lbl">Class:</span><span class="pb-addr-rule"></span></div>
           </div>
-          <div class="pb-collector-box">
-            <div class="pb-coll-kicker">KEEP &amp; COLLECT</div>
-            <div class="pb-coll-pack">${esc(packMeta.shortLabel)} · Card ${esc(card.num)}/${String(packMeta.totalCards).padStart(2, '0')}</div>
-            <div class="pb-coll-url">${esc(brandUrl)}</div>
+          <div class="pb-collector-box pb-collector-qr">
+            <div class="pb-coll-copy">
+              <div class="pb-coll-kicker">KEEP &amp; COLLECT</div>
+              <div class="pb-coll-pack">${esc(packMeta.shortLabel)} · ${esc(card.num)}/${String(packMeta.totalCards).padStart(2, '0')}</div>
+              <div class="pb-coll-promo">${esc(qrPromoLabel)}</div>
+              <div class="pb-coll-url">${esc(brandUrl)}</div>
+            </div>
+            <div class="pb-qr-box pb-qr-box-lg" aria-label="QR code to ${esc(qrTargetUrl)}">${qrSvgHtml}</div>
           </div>
         </div>`
       : `
@@ -357,8 +366,28 @@ function renderBackCard(card, habits, brandUrl, rotate180, packMeta, mode, cardQ
           <div class="pb-clear-zone" aria-hidden="true"></div>
         </div>`;
 
+  const linesHtml = isHand
+    ? `<div class="pb-lines pb-lines-hand"><div class="pb-line"></div><div class="pb-line"></div><div class="pb-line"></div><div class="pb-line"></div><div class="pb-line"></div></div>`
+    : `<div class="pb-lines"><div class="pb-line"></div><div class="pb-line"></div><div class="pb-line"></div><div class="pb-line"></div></div>`;
+
+  const curatorHtml = isHand
+    ? `<div class="pb-curator">
+            <div class="pb-curator-copy">
+              <div class="pb-curator-text"><strong>${esc(card.title)}:</strong> ${esc(card.curatorsNote)}</div>
+              <div class="pb-credit">${esc(card.credit)}</div>
+            </div>
+          </div>`
+    : `<div class="pb-curator">
+            <div class="pb-curator-copy">
+              <div class="pb-curator-text"><strong>${esc(card.title)}:</strong> ${esc(card.curatorsNote)}</div>
+              <div class="pb-credit">${esc(card.credit)}</div>
+              <div class="pb-qr-promo">HistoryStep · ${esc(qrPromoLabel)} (${esc(brandUrl)})</div>
+            </div>
+            <div class="pb-qr-box" aria-label="QR code to ${esc(qrTargetUrl)}">${qrSvgHtml}</div>
+          </div>`;
+
   return `
-    <div class="postcard-back ${rotate180 ? 'rot-180' : ''}" data-card="${esc(card.num)}">
+    <div class="postcard-back ${isHand ? 'postcard-back--hand ' : ''}${rotate180 ? 'rot-180' : ''}" data-card="${esc(card.num)}">
       <div class="pb-inner">
         <div class="pb-left">
           <div class="pb-header-row">
@@ -368,24 +397,12 @@ function renderBackCard(card, habits, brandUrl, rotate180, packMeta, mode, cardQ
             </div>
           </div>
           <div class="pb-habits">${habitItems}</div>
-          <div class="pb-lines">
-            <div class="pb-line"></div>
-            <div class="pb-line"></div>
-            <div class="pb-line"></div>
-            <div class="pb-line"></div>
-          </div>
+          ${linesHtml}
           <div class="pb-sig-row">
             <div class="pb-sig-field"><span>Signed:</span><span class="pb-sig-rule"></span></div>
             <div class="pb-sig-field pb-date-field"><span>Date:</span><span class="pb-sig-rule"></span></div>
           </div>
-          <div class="pb-curator">
-            <div class="pb-curator-copy">
-              <div class="pb-curator-text"><strong>${esc(card.title)}:</strong> ${esc(card.curatorsNote)}</div>
-              <div class="pb-credit">${esc(card.credit)}</div>
-              <div class="pb-qr-promo">HistoryStep · ${esc(card.qrCaption || packMeta.qrCaption)} (${esc(brandUrl)})</div>
-            </div>
-            <div class="pb-qr-box" aria-label="QR code to ${esc(card.qrUrl || packMeta.qrUrl)}">${(cardQrMap && cardQrMap.get(card.num)) || card.qrSvg || packMeta.qrSvg}</div>
-          </div>
+          ${curatorHtml}
         </div>
         <div class="pb-divider"></div>
         ${rightColumnHtml}
@@ -879,22 +896,29 @@ html, body {
 }
 
 /* HAND-DELIVERY PRAISE MODE (right column, pure monochrome) */
+.pb-lines-hand .pb-line {
+  height: 6.7mm;
+}
 .pb-right-hand {
   align-items: stretch;
   justify-content: space-between;
-  padding: 1mm 0 0.5mm;
+  padding: 0.5mm 0 0.3mm;
 }
 .pb-hand-seal {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding-top: 1mm;
+  padding-top: 0.4mm;
+}
+.pb-hand-seal svg {
+  width: 19.5mm;
+  height: 19.5mm;
 }
 .pb-award-card {
   border-top: 0.9pt solid #111111;
   border-bottom: 0.9pt solid #111111;
-  padding: 3.6mm 1mm 4mm;
-  margin-top: 2mm;
+  padding: 2.8mm 1mm 3.2mm;
+  margin-top: 1.4mm;
 }
 .pb-award-kicker {
   font-family: 'Cinzel', Georgia, serif;
@@ -903,10 +927,10 @@ html, body {
   letter-spacing: 0.14em;
   color: #111111;
   text-align: center;
-  margin-bottom: 3mm;
+  margin-bottom: 2.2mm;
 }
 .pb-award-line {
-  height: 9mm;
+  height: 8.2mm;
   display: flex;
   align-items: flex-end;
   gap: 1.8mm;
@@ -924,10 +948,36 @@ html, body {
   padding: 2.8mm 2mm;
   text-align: center;
 }
+.pb-collector-qr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.2mm;
+  padding: 2mm 2.2mm;
+  text-align: left;
+}
+.pb-coll-copy {
+  flex: 1;
+  min-width: 0;
+}
 .pb-coll-kicker {
   font-family: 'Cinzel', Georgia, serif;
-  font-size: 5.5pt;
+  font-size: 5.3pt;
   font-weight: 700;
+}
+.pb-coll-promo {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 5.1pt;
+  font-weight: 700;
+  color: #111111;
+  line-height: 1.2;
+  margin-top: 1mm;
+}
+.pb-qr-box-lg {
+  width: 16.5mm;
+  height: 16.5mm;
+  padding: 0.65mm;
+}
   letter-spacing: 0.12em;
   color: #111111;
 }
