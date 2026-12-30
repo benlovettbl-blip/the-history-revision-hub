@@ -1320,7 +1320,7 @@ async function main() {
       guideShot,
       armadaShot,
       `${formatDurationMmSs(tourTotal)} EDUCATOR WALKTHROUGH`,
-      '75 Courses Ready',
+      '84 Courses Ready',
       'for Tomorrow',
       ['KS1, KS2, KS3, GCSE & IGCSE', 'Zero logins • Zero AI historical art', 'British audio • Teacher Copies & models'],
     );

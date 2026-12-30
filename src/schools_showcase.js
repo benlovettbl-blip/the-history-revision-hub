@@ -27,9 +27,9 @@ const VERIFIED_STATS = {
   keyPeopleUnits: 67,
   stepIntoTrips: 4,
   galleryArtworks: 64,
-  trioUnits: 17,
-  trioCards: 281,
-  trioBacks: 2529,
+  trioUnits: 43,
+  trioCards: 621,
+  trioBacks: 5589,
 };
 
 const ROLE_ALIASES = {
@@ -1034,6 +1034,13 @@ export function renderSchoolsShowcase(options = {}) {
       href: '/research-labs/evidence-audit/',
       onclick: "if(window.switchView){event.preventDefault();window.switchView('research-labs',null,false,{lab:'audit'});}",
     },
+    {
+      title: 'Praise Postcards',
+      count: '296 plates',
+      icon: 'fa-award',
+      desc: 'Free KS1–GCSE Public Domain museum postcards with audio-story QRs and zero student PII.',
+      href: '/praise-postcards/',
+    },
   ];
 
   const activePilot = pilotMetaByRole[initialRole] || pilotMetaByRole.secondary;
@@ -1346,7 +1353,7 @@ export function renderSchoolsShowcase(options = {}) {
           <div class="schools-trio-copy">
             <span class="schools-trio-badge">
               <i class="fa-solid fa-bolt" aria-hidden="true"></i>
-              <span>NEW &middot; ${VERIFIED_STATS.trioUnits}/${VERIFIED_STATS.trioUnits} Edexcel GCSE (1HI0)</span>
+              <span>ALL 5 BOARDS &middot; ${VERIFIED_STATS.trioUnits}/${VERIFIED_STATS.trioUnits} GCSE &amp; IGCSE UNITS</span>
             </span>
             <h3 id="schools-trio-heading" class="schools-trio-title">
               1-Min Revision Trios &mdash; ${VERIFIED_STATS.trioCards} lessons, ${VERIFIED_STATS.trioBacks.toLocaleString()} 1-to-1 card backs
