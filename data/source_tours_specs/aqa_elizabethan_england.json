@@ -1360,6 +1360,172 @@
           "text": "Modern 2027 study stresses Medina Sidonia begged Philip II for a fitter admiral, yet held Spain’s crescent intact until shallow Calais waters trapped Parma ashore."
         }
       ]
+    },
+    {
+      "id": "aqaeliz_pc_01_tudor_allegory",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_scottish_gb",
+      "title": "Allegory of the Tudor Succession",
+      "eyebrow": "Oil on Panel · c. 1572",
+      "image": "/images/aqa_elizabethan_england/cinema/c05_allegory_tudor_succession.jpg",
+      "credit": "Lucas de Heere (attrib.), Allegory of the Tudor Succession · Public Domain",
+      "matchImageSubstrings": [
+        "c05_allegory_tudor_succession"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "voiceKey": "rev_female_scottish_gb",
+          "speaker": "Curator",
+          "label": "1. Henry Hands Over the Sword",
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 48,
+          "text": "Dead centre sits Henry the Eighth, passing his sword of justice to young Edward the Sixth — skipping forward through time in one painted family tree."
+        },
+        {
+          "id": "b2",
+          "voiceKey": "rev_male_modern_gb",
+          "speaker": "Historian",
+          "label": "2. War Follows Mary",
+          "scale": 1.65,
+          "originX": 20,
+          "originY": 56,
+          "pauseAfterSec": 0.14,
+          "text": "Look left! Catholic Mary and her husband Philip of Spain stand right beside Mars, the armoured god of war, bringing flames and trouble onto English soil."
+        },
+        {
+          "id": "b3",
+          "voiceKey": "rev_female_scottish_gb",
+          "speaker": "Curator",
+          "label": "3. Peace and Plenty With Elizabeth",
+          "scale": 1.7,
+          "originX": 80,
+          "originY": 56,
+          "text": "Now swing right. Elizabeth walks hand in hand with Peace — trampling weapons underfoot — and Plenty carrying an overflowing horn of fruit. Pure Tudor propaganda."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_pc_05_agas_map",
+      "mode": "source_tour",
+      "voiceKey": "rev_male_northern_gb",
+      "title": "The Agas Map of Elizabethan London",
+      "eyebrow": "Woodcut Bird’s-Eye Map · c. 1561",
+      "image": "/images/aqa_elizabethan_england/cinema/c04_agas_map_london_strand.jpg",
+      "credit": "Ralph Agas (18th-c. copy after 1561 woodcut), Civitas Londinum · Public Domain",
+      "matchImageSubstrings": [
+        "c04_agas_map_london_strand"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Highway Made of Water",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 52,
+          "text": "Follow the wide curved sweep of the River Thames packed with tiny ferries and barges. In Elizabethan London, muddy streets were slow — the river was the real motorway linking palace to port."
+        },
+        {
+          "id": "b2",
+          "label": "2. Deer Outside the Palace",
+          "scale": 1.85,
+          "originX": 14,
+          "originY": 26,
+          "text": "Look top left at Saint James’s Park. Wild deer graze right behind the royal gardens at Whitehall, steps away from Westminster Hall and the bustling Strand."
+        },
+        {
+          "id": "b3",
+          "label": "3. Check the Bottom Right Note",
+          "scale": 1.75,
+          "originX": 74,
+          "originY": 70,
+          "text": "That ornate scroll warns us carefully: this is an eighteenth-century copy looking back at Elizabeth’s city — always check when a map was printed, not just when it claims to show."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_pc_06_roanoke_chart",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_modern_gb",
+      "title": "John White’s Painted Chart of Virginia",
+      "eyebrow": "Watercolour Chart · c. 1585",
+      "image": "/images/aqa_elizabethan_england/l08_roanoke_colony_chart.jpg",
+      "credit": "John White, Chart of the Atlantic coast to Virginia · Public Domain",
+      "matchImageSubstrings": [
+        "l08_roanoke_colony_chart"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Claiming a Coastline",
+          "scale": 1.65,
+          "originX": 40,
+          "originY": 28,
+          "text": "Right over the green coastline hangs Sir Walter Ralegh’s bright red coat of arms, stamping English ambition onto land Algonquian peoples had farmed and fished for generations."
+        },
+        {
+          "id": "b2",
+          "label": "2. Whales in the Margins",
+          "scale": 1.85,
+          "originX": 90,
+          "originY": 32,
+          "text": "Follow the far right border down the Atlantic edge — John White painted huge spouting sea monsters, flying fish, and red-cross galleons navigating uncharted currents."
+        },
+        {
+          "id": "b3",
+          "label": "3. Navigation Before Satellites",
+          "scale": 1.6,
+          "originX": 62,
+          "originY": 56,
+          "text": "Every compass line radiating from that bright painted rose helped Elizabethan sailors guess where sandbars and safe harbours waited beyond the horizon."
+        }
+      ]
+    },
+    {
+      "id": "aqaeliz_pc_07_adams_armada_chart",
+      "mode": "source_tour",
+      "voiceKey": "yt_teacher_male",
+      "title": "Robert Adams’s Armada Battle Charts",
+      "eyebrow": "Engraved Plates · 1739 Copy of 1590 Tapestry Charts",
+      "image": "/images/aqa_elizabethan_england/cinema/c26_adams_armada_chart_1588.jpg",
+      "credit": "John Pine after Robert Adams & Hendrik Vroom, Armada Charts · Public Domain",
+      "matchImageSubstrings": [
+        "c26_adams_armada_chart_1588"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "voiceKey": "yt_teacher_male",
+          "speaker": "Historian",
+          "label": "1. Twin Sea Charts",
+          "scale": 1.75,
+          "originX": 28,
+          "originY": 36,
+          "text": "Look inside the left engraved plate first: tiny specks off Calais and Picardy trace the crescent of Spanish galleons anchoring before fireships broke their formation."
+        },
+        {
+          "id": "b2",
+          "voiceKey": "yt_examiner_female",
+          "speaker": "Map Reader",
+          "label": "2. Fleet Formation Shifts",
+          "scale": 1.8,
+          "originX": 72,
+          "originY": 32,
+          "pauseAfterSec": 0.14,
+          "text": "Jump across to the right plate! Now the ships scatter north past Flanders in desperate chaos, framed above by cherubs and medallions celebrating English command."
+        },
+        {
+          "id": "b3",
+          "voiceKey": "yt_teacher_male",
+          "speaker": "Historian",
+          "label": "3. Portraits Holding the Frame",
+          "scale": 1.8,
+          "originX": 50,
+          "originY": 56,
+          "text": "These charts were drawn soon after fifteen eighty-eight to guide Parliament’s famous Armada tapestries — blending careful naval plotting with unmistakable Tudor victory celebration."
+        }
+      ]
     }
   ]
 }

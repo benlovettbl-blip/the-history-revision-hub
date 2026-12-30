@@ -1076,6 +1076,240 @@
         }
       ],
       "audioHash": "bf16452fa5e0"
+    },
+    "ks2ben_pc_02_benin_sketch": {
+      "mode": "source_tour",
+      "voice": "KS2 Primary Storyteller (Female)",
+      "voiceKey": "ks2_storyteller_female",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "benin_city_sketch_walls_1897"
+      ],
+      "title": "The Wide Streets of Benin City",
+      "eyebrow": "Drawn Plan · 1897",
+      "image": "/units/ks2_kingdom_of_benin/assets/benin_city_sketch_walls_1897.jpg",
+      "audio": "/audio/source_tours/ks2ben_pc_02_benin_sketch.mp3",
+      "audioHash": "b8845c090c4aa2a8",
+      "credit": "Published 1897 architectural view of Benin City · Public Domain",
+      "durationSec": 37.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Straight, Tidy Avenues",
+          "startSec": 0,
+          "scale": 1.65,
+          "originX": 38,
+          "originY": 56,
+          "subtitle": "Look at that broad dead-straight road stretching past courtyard homes and tall palm trees. Visitors from Europe were amazed at how neatly planned Benin City was!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Steep Roofs for Rain",
+          "startSec": 13.7,
+          "scale": 1.75,
+          "originX": 60,
+          "originY": 74,
+          "subtitle": "Zoom in on those angled thatched roofs with open square holes inside. They caught cooling tropical rainwater right inside each family courtyard!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Remember Who Drew It",
+          "startSec": 25.3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "This sketch appeared in eighteen ninety-seven after British soldiers raided Benin City. It reminds us to protect and respect Benin’s real history."
+        }
+      ]
+    },
+    "ks2ben_pc_04_ivory_tusk": {
+      "mode": "source_tour",
+      "voice": "Clara — Warm Yorkshire Storyteller",
+      "voiceKey": "ks1_yorkshire_female",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "benin_carved_altar_ivory_tusk"
+      ],
+      "title": "Stories Carved Into an Elephant Tusk",
+      "eyebrow": "Carved Royal Ivory · c. 1820",
+      "image": "/units/ks2_kingdom_of_benin/assets/benin_carved_altar_ivory_tusk.jpg",
+      "audio": "/audio/source_tours/ks2ben_pc_04_ivory_tusk.mp3",
+      "audioHash": "0400339c99a72542",
+      "credit": "Carved Edo altar tusk · Public Domain / CC0",
+      "durationSec": 38.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Read From Bottom Up",
+          "startSec": 0,
+          "scale": 1.7,
+          "originX": 82,
+          "originY": 82,
+          "subtitle": "Slide over to the close-up on the right. Every band around this curved ivory tusk packs tiny carved kings, warriors, leopards, and crocodiles!"
+        },
+        {
+          "id": "b2",
+          "label": "2. History Without Paper",
+          "startSec": 13.3,
+          "scale": 1.7,
+          "originX": 82,
+          "originY": 28,
+          "subtitle": "Royal carvers kept Benin’s history alive right on palace tusks. Each picture remembered brave Obas and great victories for centuries."
+        },
+        {
+          "id": "b3",
+          "label": "3. Standing on Brass Heads",
+          "startSec": 24.8,
+          "scale": 1.2,
+          "originX": 46,
+          "originY": 48,
+          "subtitle": "At the royal palace, tusks like this stood upright right inside gleaming cast-brass heads, honouring wise ancestors who watched over the kingdom."
+        }
+      ]
+    },
+    "ks2ben_pc_05_oba_head": {
+      "mode": "source_tour",
+      "voice": "KS2 Primary Storyteller (Male)",
+      "voiceKey": "ks2_storyteller_male",
+      "voiceGender": "male",
+      "matchImageSubstrings": [
+        "benin_brass_commemorative_oba_head"
+      ],
+      "title": "A Cast Brass Head of an Oba",
+      "eyebrow": "Lost-Wax Brass Casting · 15th–16th Century",
+      "image": "/units/ks2_kingdom_of_benin/assets/benin_brass_commemorative_oba_head.jpg",
+      "audio": "/audio/source_tours/ks2ben_pc_05_oba_head.mp3",
+      "audioHash": "c0367fe9be3669a4",
+      "credit": "Cast brass commemorative head of an Oba · Public Domain / CC0",
+      "durationSec": 36.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Woven Coral Cap",
+          "startSec": 0,
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 26,
+          "subtitle": "Look carefully at the crisscrossing net pattern resting across the king’s forehead. It shows hundreds of precious red coral beads worn only by the mighty Oba!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Calm, Steady Eyes",
+          "startSec": 13.3,
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "Feel the quiet dignity in that smooth dark metal face. Royal metalworkers shaped wax first, packed it in clay, and poured glowing melted brass inside."
+        },
+        {
+          "id": "b3",
+          "label": "3. Master Artists",
+          "startSec": 26.2,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When European visitors saw these castings, many were stunned. Benin’s skilled guilds had mastered brass casting long before!"
+        }
+      ]
+    },
+    "ks2ben_pc_07_hornblower": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Curator Dialogue",
+      "voiceKey": "ks2_storyteller_female",
+      "voiceGender": "mixed",
+      "matchImageSubstrings": [
+        "benin_hornblower_musician_figure"
+      ],
+      "title": "The Brass Court Horn-Player",
+      "eyebrow": "Cast Brass Figure · 16th–17th Century",
+      "image": "/units/ks2_kingdom_of_benin/assets/benin_hornblower_musician_figure.jpg",
+      "audio": "/audio/source_tours/ks2ben_pc_07_hornblower.mp3",
+      "audioHash": "5fcdd0dceb385bc5",
+      "credit": "Benin brass court hornblower figure · Public Domain / CC0",
+      "durationSec": 36.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sounding the Royal Call",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "startSec": 0,
+          "durSec": 12.1,
+          "scale": 1.75,
+          "originX": 52,
+          "originY": 22,
+          "subtitle": "See how this musician raises a long smooth horn sideways to his lips! Whenever the Oba stepped out into the palace courtyard, music announced him to the crowd."
+        },
+        {
+          "id": "b2",
+          "label": "2. Spot the Hidden Animal!",
+          "speaker": "Art Detective",
+          "voiceKey": "ks2_storyteller_male",
+          "startSec": 12.1,
+          "durSec": 12.01,
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 68,
+          "subtitle": "Whoa — drop your eyes down to his wrapped skirt! Hidden right in the tiny metal dots is a grinning leopard face — the royal symbol of the Oba’s strength!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Palace Life Frozen in Metal",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "startSec": 24.11,
+          "durSec": 12.67,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Notice his beaded necklaces and bare feet planted firmly together. Objects like this let us hear the rhythm and celebration of Benin’s royal court!"
+        }
+      ]
+    },
+    "ks2ben_pc_08_ivory_saltcellar": {
+      "mode": "source_tour",
+      "voice": "Sam — Lively London Explorer",
+      "voiceKey": "ks1_london_male",
+      "voiceGender": "male",
+      "matchImageSubstrings": [
+        "benin_ivory_saltcellar_portuguese"
+      ],
+      "title": "The Carved Saltcellar of Two Worlds",
+      "eyebrow": "Edo-Portuguese Ivory · c. 1525",
+      "image": "/units/ks2_kingdom_of_benin/assets/benin_ivory_saltcellar_portuguese.jpg",
+      "audio": "/audio/source_tours/ks2ben_pc_08_ivory_saltcellar.mp3",
+      "audioHash": "820562ff897ab607",
+      "credit": "Edo-Portuguese carved ivory saltcellar · Public Domain / CC0",
+      "durationSec": 36.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Curious Visitor Carved in Ivory",
+          "startSec": 0,
+          "scale": 1.8,
+          "originX": 46,
+          "originY": 36,
+          "subtitle": "Look closely at the bearded man carrying the round lid! He wears a feathered cap, puffed sleeves, and a little cross hanging on his chest — a Portuguese sailor!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Trade Between Equals",
+          "startSec": 14.7,
+          "scale": 1.75,
+          "originX": 48,
+          "originY": 64,
+          "subtitle": "Benin carvers studied the sailors’ swords, buttons, and coats closely. Then they carved fine ivory saltcellars to sell back to Portugal."
+        },
+        {
+          "id": "b3",
+          "label": "3. Meeting Across the Ocean",
+          "startSec": 25.3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Over five hundred years ago, rich African artists and European sailors were already trading skills, spices, and treasure across the sea!"
+        }
+      ]
     }
   }
 }

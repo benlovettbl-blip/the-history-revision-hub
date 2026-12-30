@@ -1495,6 +1495,203 @@
           "text": "With buffalo herds exterminated by 1885, the 1887 Dawes Act broke tribal reservations into small individual plots—pushing Plains despair toward Wounded Knee in 1890."
         }
       ]
+    },
+    {
+      "id": "aw_pc_01_catlin_buffalo",
+      "mode": "source_tour",
+      "voiceKey": "aw_lakota_narrator",
+      "title": "George Catlin’s Buffalo Surround",
+      "eyebrow": "Oil Painting · 1832",
+      "image": "/images/american_west/l01_p1_catlin_buffalo_chase.jpg",
+      "credit": "George Catlin, Buffalo Chase / Surround · Public Domain",
+      "matchImageSubstrings": [
+        "l01_p1_catlin_buffalo_chase"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Riding Into the Herd",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 70,
+          "text": "Inside the dark swirling knot of bison, mounted Plains hunters wheel around the herd together — relying on horses, bows, and precise teamwork across open grass."
+        },
+        {
+          "id": "b2",
+          "label": "2. More Than Meat",
+          "scale": 1.9,
+          "originX": 28,
+          "originY": 74,
+          "text": "A single buffalo sustained entire communities: hides became tipi covers and robes, sinew became bowstrings, bones became scrapers, and dung heated winter camps."
+        },
+        {
+          "id": "b3",
+          "label": "3. Painted Before the Loss",
+          "scale": 1.4,
+          "originX": 52,
+          "originY": 62,
+          "text": "George Catlin painted scenes like this in the eighteen thirties, fearing that westward settlement would wipe out both the herds and the Plains nations who lived in balance with them."
+        }
+      ]
+    },
+    {
+      "id": "aw_pc_03_oregon_wagons",
+      "mode": "source_tour",
+      "voiceKey": "aw_homestead_woman",
+      "title": "Walking Beside the Oregon Trail Wagon",
+      "eyebrow": "Wood Engraving · c. 1859",
+      "image": "/images/american_west/cinema/cinema_l02_oregon_trail_wagons.png",
+      "credit": "19th-century engraving of Overland Trail emigrants · Public Domain",
+      "matchImageSubstrings": [
+        "cinema_l02_oregon_trail_wagons"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Full Inside, Walking Outside",
+          "scale": 1.65,
+          "originX": 58,
+          "originY": 42,
+          "text": "Look closely under that curved canvas bonnet. Wagons carried flour, tools, and small children — which meant almost every fit adult and older child walked two thousand miles on foot."
+        },
+        {
+          "id": "b2",
+          "label": "2. Carrying Child and Rifle",
+          "scale": 1.8,
+          "originX": 42,
+          "originY": 56,
+          "text": "A father balances a toddler on one arm and a long rifle in the other, while mules strain against the wooden yoke and the family hound pads quietly beside the ruts."
+        },
+        {
+          "id": "b3",
+          "label": "3. Alone on the Horizon",
+          "scale": 1.7,
+          "originX": 90,
+          "originY": 66,
+          "text": "Off to the right sits one tiny distant wagon crossing empty prairie — reminding us how fragile every single breakdown, river crossing, or summer fever could be."
+        }
+      ]
+    },
+    {
+      "id": "aw_pc_04_san_francisco_1851",
+      "mode": "source_tour",
+      "voiceKey": "aw_frontier_editor",
+      "title": "San Francisco During the Gold Rush",
+      "eyebrow": "Daguerreotype · 1851",
+      "image": "/images/american_west/cinema/cinema_l03_san_francisco_1851.jpg",
+      "credit": "1851 daguerreotype of Portsmouth Square, San Francisco · Public Domain",
+      "matchImageSubstrings": [
+        "cinema_l03_san_francisco_1851"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Printers and Apothecary",
+          "scale": 1.8,
+          "originX": 28,
+          "originY": 54,
+          "text": "Read the painted shopfronts lining the muddy plaza: Alta California newspaper, Book and Job Printing, Drugs and Medicines. Boom towns needed printers and medicine just as fast as shovels."
+        },
+        {
+          "id": "b2",
+          "label": "2. Saloons Overnight",
+          "scale": 1.8,
+          "originX": 60,
+          "originY": 52,
+          "text": "Two doors down glows the Louisiana saloon, facing wooden sidewalks across bare earth where fortune-seekers from China, Europe, Latin America, and the East gathered to spend gold dust."
+        },
+        {
+          "id": "b3",
+          "label": "3. Climbing the Bare Hill",
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 22,
+          "text": "Raise your gaze to that dusty ridge dotted with shacks and a wooden windmill. Within three years of the first strike, a sleepy village exploded into a chaotic Pacific city."
+        }
+      ]
+    },
+    {
+      "id": "aw_pc_05_union_pacific",
+      "mode": "source_tour",
+      "voiceKey": "aw_frontier_editor",
+      "title": "Union Pacific Supply Camp, 1868",
+      "eyebrow": "Photograph · 1868",
+      "image": "/images/american_west/cinema/cinema_l07_union_pacific_camp_1868.jpg",
+      "credit": "Andrew J. Russell, Union Pacific Railroad camp · Public Domain",
+      "matchImageSubstrings": [
+        "cinema_l07_union_pacific_camp_1868"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "voiceKey": "aw_frontier_editor",
+          "speaker": "Editor",
+          "label": "1. Iron Meets Canvas",
+          "scale": 1.65,
+          "originX": 72,
+          "originY": 32,
+          "text": "Look at that giant diamond-stack steam locomotive smoking along newly spiked rails right behind lines of canvas wagons. Two eras of American transport crossed paths in a single frame."
+        },
+        {
+          "id": "b2",
+          "voiceKey": "aw_homestead_woman",
+          "speaker": "Settler’s Eye",
+          "label": "2. Crews Along the Bank",
+          "scale": 1.75,
+          "originX": 24,
+          "originY": 62,
+          "pauseAfterSec": 0.14,
+          "text": "Down in front, horses haul crates and timber up the dirt embankment. Thousands of Irish, Chinese, and Civil War veteran labourers laid track across desert and mountain at breakneck speed."
+        },
+        {
+          "id": "b3",
+          "voiceKey": "aw_frontier_editor",
+          "speaker": "Editor",
+          "label": "3. Shrinking a Continent",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "text": "Once tracks crossed the Plains, a six-month wagon trek dropped to a single week by train — transforming settlement, cattle drives, and Indigenous survival forever."
+        }
+      ]
+    },
+    {
+      "id": "aw_pc_08_windmill_sod",
+      "mode": "source_tour",
+      "voiceKey": "aw_homestead_woman",
+      "title": "Homesteaders and Wind Pump in Nebraska",
+      "eyebrow": "Cabinet Photograph · c. 1884–85",
+      "image": "/images/american_west/l05_p3_windmill_sod_farm.jpg",
+      "credit": "Solomon D. Butcher, Custer County, Nebraska · Public Domain",
+      "matchImageSubstrings": [
+        "l05_p3_windmill_sod_farm"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bricks Cut From Grass",
+          "scale": 1.65,
+          "originX": 36,
+          "originY": 50,
+          "text": "With barely a tree in sight across the Plains, homesteaders sliced dense prairie turf into chunky sod bricks — building cool, thick-walled homes that resisted wildfire and freezing wind."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Tall Lifesaver Right",
+          "scale": 1.8,
+          "originX": 86,
+          "originY": 28,
+          "text": "Check that towering timber wind pump on the right. Prairie wind spun its wooden blades day and night, dragging fresh groundwater up from deep wells where shallow streams dried out."
+        },
+        {
+          "id": "b3",
+          "label": "3. Dressed in Sunday Best",
+          "scale": 1.7,
+          "originX": 38,
+          "originY": 66,
+          "text": "The whole family dragged indoor chairs straight outside onto raw ploughed earth for the photographer — proud proof that stubborn work had anchored them onto a harsh frontier."
+        }
+      ]
     }
   ]
 }

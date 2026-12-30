@@ -2018,6 +2018,52 @@
       ],
       "targetStage": 4,
       "audioHash": "3c24fd580240"
+    },
+    "asn_pc_04_cliffords_tower": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Educated Scottish (30s)",
+      "voiceKey": "rev_female_scottish_gb",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "l06_b2_cliffords_tower_york",
+        "med7_l2_card_cliffords_tower_york_motte"
+      ],
+      "title": "Clifford’s Tower Above York",
+      "eyebrow": "Norman Motte & Shell Keep · Founded 1068",
+      "image": "/images/anglo_saxon_norman/l06_b2_cliffords_tower_york.jpg",
+      "audio": "/audio/source_tours/asn_pc_04_cliffords_tower.mp3",
+      "audioHash": "18091dceaa38f203",
+      "credit": "Clifford’s Tower, York · Public Domain",
+      "durationSec": 32,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Steep Earth Mound",
+          "startSec": 0,
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 78,
+          "subtitle": "Start down on the steep green slope rather than the stone top. Local workers were forced to pile up thousands of tonnes of earth to build this motte after northern rebels challenged King William."
+        },
+        {
+          "id": "b2",
+          "label": "2. Four-Lobed Stone Crown",
+          "startSec": 12.5,
+          "scale": 1.65,
+          "originX": 49,
+          "originY": 44,
+          "subtitle": "The pale limestone keep crowning the hill is actually a thirteenth-century rebuild shaped like a four-leaf clover, replacing William’s timber towers that twice burned down."
+        },
+        {
+          "id": "b3",
+          "label": "3. Watching Every Street",
+          "startSec": 21.7,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Cast across York in low evening shadows, this single silhouette taught every citizen a blunt lesson: Norman rule stood higher than every roof in the city."
+        }
+      ]
     }
   }
 }

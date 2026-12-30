@@ -1016,6 +1016,240 @@
         "question": "Most British newspapers cheered harsh punishment for Germany in May 1919. Why did socialist cartoonist Will Dyson publish such a bleak warning instead?"
       },
       "audioHash": "1db004f15e7f"
+    },
+    "gw2_pc_02_garhwal_rifles": {
+      "mode": "source_tour",
+      "voice": "Indian Army Sepoy Voice",
+      "voiceKey": "ww1_indian_sepoy",
+      "voiceGender": "male",
+      "matchImageSubstrings": [
+        "gw2_gr2_garhwal_riflemen_france_1915"
+      ],
+      "title": "The 39th Garhwal Rifles in France",
+      "eyebrow": "Archival Photograph · 1915",
+      "image": "/images/great_war_part2/gw2_gr2_garhwal_riflemen_france_1915.jpg",
+      "audio": "/audio/source_tours/gw2_pc_02_garhwal_rifles.mp3",
+      "audioHash": "4e1d395e460ca259",
+      "credit": "Imperial War Museum / Archival Photograph · Public Domain",
+      "durationSec": 41.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Four Men Against Brick",
+          "startSec": 0,
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Four mountain soldiers of the Thirty-Ninth Garhwal Rifles kneel steadily in front of shattered brick and broken glass, thousands of miles from their Himalayan homes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hats and Woollen Puttees",
+          "startSec": 12.2,
+          "scale": 1.8,
+          "originX": 28,
+          "originY": 32,
+          "subtitle": "Notice the broad slouch hats and tightly wound leg puttees beneath damp European skies. Over one million Indian troops sailed across oceans to fight along the Western Front and beyond."
+        },
+        {
+          "id": "b3",
+          "label": "3. Letters Carrying Two Worlds",
+          "startSec": 26.9,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Their letters home spoke of freezing mud, deafening guns, and fierce loyalty to one another — reminding us that the First World War truly drew upon a global empire."
+        }
+      ]
+    },
+    "gw2_pc_03_bwir_somme": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Educated Scottish (30s)",
+      "voiceKey": "rev_female_scottish_gb",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "gw2_l3_b2_bwir_camp_somme_1916_q1202"
+      ],
+      "title": "British West Indies Regiment on the Somme",
+      "eyebrow": "Official Photograph · September 1916",
+      "image": "/images/great_war_part2/gw2_l3_b2_bwir_camp_somme_1916_q1202.jpg",
+      "audio": "/audio/source_tours/gw2_pc_03_bwir_somme.mp3",
+      "audioHash": "54915e9ba8ce1773",
+      "credit": "Official War Office Photograph (Q1202) · Crown Copyright Expired",
+      "durationSec": 32.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Smiles Outside the Bell Tent",
+          "startSec": 0,
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 36,
+          "subtitle": "Packed closely before a canvas bell tent, volunteers from across Jamaica, Trinidad, Barbados, and neighbouring islands smile proudly into the camera with rifles angled upward."
+        },
+        {
+          "id": "b2",
+          "label": "2. Unequal Roles Under Fire",
+          "startSec": 9.6,
+          "scale": 1.7,
+          "originX": 22,
+          "originY": 66,
+          "subtitle": "Yet official policy often restricted Caribbean troops on the Western Front to carrying shells, digging trenches, and hauling timber through mud — doing vital dangerous labour under artillery fire."
+        },
+        {
+          "id": "b3",
+          "label": "3. Remembering Global Service",
+          "startSec": 20.8,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "More than fifteen thousand volunteered for the British West Indies Regiment. After the war, many returned home demanding fairer treatment and a stronger voice in their own future."
+        }
+      ]
+    },
+    "gw2_pc_04_walter_tull": {
+      "mode": "source_tour",
+      "voice": "Wartime VAD Nurse & Home Front Voice",
+      "voiceKey": "ww1_british_woman",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "gw2_l3_srcc_walter_tull_1917"
+      ],
+      "title": "Second Lieutenant Walter Tull",
+      "eyebrow": "Studio Portrait · 1917",
+      "image": "/images/upgraded/ks3-empire-gw/gw2_l3_srcc_walter_tull_1917.jpg",
+      "audio": "/audio/source_tours/gw2_pc_04_walter_tull.mp3",
+      "audioHash": "f566bf344839e56e",
+      "credit": "Archival portrait of Walter Tull, Middlesex Regiment · Public Domain",
+      "durationSec": 33.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look at the Collar Badges",
+          "startSec": 0,
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "Check the brass badges stitched onto his collar and the diagonal leather Sam Browne belt across his chest — the uniform of a commissioned British Army officer."
+        },
+        {
+          "id": "b2",
+          "label": "2. Breaking an Unwritten Rule",
+          "startSec": 11.2,
+          "scale": 1.65,
+          "originX": 46,
+          "originY": 32,
+          "subtitle": "Son of a Barbadian carpenter and orphaned young in London, Walter Tull became one of Britain’s first Black professional footballers before breaking official army rules to lead infantrymen into battle."
+        },
+        {
+          "id": "b3",
+          "label": "3. Praised for Cool Courage",
+          "startSec": 23.5,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Commanders commended his bravery in Italy before he was killed on the Somme in nineteen eighteen — remembered with quiet respect ever since."
+        }
+      ]
+    },
+    "gw2_pc_05_munition_girls": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Curator Dialogue",
+      "voiceKey": "ww1_british_woman",
+      "voiceGender": "mixed",
+      "matchImageSubstrings": [
+        "gw2_l4_b3_forbes_the_munition_girls_1918"
+      ],
+      "title": "The Munition Girls at Kilnhurst",
+      "eyebrow": "Oil Painting · 1918",
+      "image": "/images/great_war_part2/gw2_l4_b3_forbes_the_munition_girls_1918.jpg",
+      "audio": "/audio/source_tours/gw2_pc_05_munition_girls.mp3",
+      "audioHash": "00bb24ec1bb5a776",
+      "credit": "Stanhope Forbes, The Munition Girls · Public Domain",
+      "durationSec": 37.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stacking Heavy Steel",
+          "speaker": "Home Front Voice",
+          "voiceKey": "ww1_british_woman",
+          "startSec": 0,
+          "durSec": 12.57,
+          "scale": 1.75,
+          "originX": 70,
+          "originY": 80,
+          "subtitle": "Start down in the right corner. Two young women in headscarves push rows of heavy steel shell casings across the grease-slick table — work many insisted women could never handle."
+        },
+        {
+          "id": "b2",
+          "label": "2. Furnaces Behind Them",
+          "speaker": "Soldier’s Eye",
+          "voiceKey": "ww1_british_tommy",
+          "startSec": 12.57,
+          "durSec": 13.39,
+          "scale": 1.7,
+          "originX": 34,
+          "originY": 38,
+          "subtitle": "Look back past that glowing furnace and giant steam hammer. Every shell we relied on at the front passed straight through hands just like these in roaring Yorkshire sheds."
+        },
+        {
+          "id": "b3",
+          "label": "3. Work That Changed Britain",
+          "speaker": "Home Front Voice",
+          "voiceKey": "ww1_british_woman",
+          "startSec": 25.96,
+          "durSec": 11.87,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Stanhope Forbes painted real factory shifts inside Kilnhurst Steelworks — proof of how wartime industry shattered old beliefs about what women could achieve."
+        }
+      ]
+    },
+    "gw2_pc_07_big_four_paris": {
+      "mode": "source_tour",
+      "voice": "Edwardian Officer & Statesman",
+      "voiceKey": "ww1_british_officer",
+      "voiceGender": "male",
+      "matchImageSubstrings": [
+        "gw2_l5_s2_big_four_paris_1919"
+      ],
+      "title": "The Council of Four in Paris",
+      "eyebrow": "Official Photograph · May 1919",
+      "image": "/images/great_war_part2/gw2_l5_s2_big_four_paris_1919.jpg",
+      "audio": "/audio/source_tours/gw2_pc_07_big_four_paris.mp3",
+      "audioHash": "571236e2de57d082",
+      "credit": "US Signal Corps, Council of Four at Paris · Public Domain (17 U.S.C. § 105)",
+      "durationSec": 31.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Four Men, One Doorway",
+          "startSec": 0,
+          "scale": 1.5,
+          "originX": 24,
+          "originY": 34,
+          "subtitle": "Standing outside Woodrow Wilson’s Paris residence: Britain’s Lloyd George listens on the left as Italy’s Vittorio Orlando wags a determined finger."
+        },
+        {
+          "id": "b2",
+          "label": "2. Clemenceau and Wilson",
+          "startSec": 9.4,
+          "scale": 1.6,
+          "originX": 68,
+          "originY": 34,
+          "subtitle": "On the right, stern French leader Georges Clemenceau faces forward beside a smiling American president — four statesmen carrying wildly different fears and promises."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Was Left Out?",
+          "startSec": 20.2,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Notice who is missing from those stone steps: no German delegates, no Soviet leader, and no colonised peoples invited to decide their own borders."
+        }
+      ]
     }
   }
 }

@@ -2290,6 +2290,241 @@
         "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
         "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
       }
+    },
+    {
+      "id": "wng_pc_01_weimar_assembly",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_modern_gb",
+      "title": "Opening of the Weimar Assembly",
+      "eyebrow": "Photograph · February 1919",
+      "image": "/images/weimar_assembly_1919.jpg",
+      "credit": "Archival photograph, National Theatre, Weimar · Public Domain",
+      "matchImageSubstrings": [
+        "weimar_assembly_1919"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Parliament in a Theatre",
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 24,
+          "text": "Notice the draped stage curtains and hanging garlands. Germany’s brand-new democratic assembly could not even meet in Berlin — street violence forced delegates to shelter inside Weimar’s opera house."
+        },
+        {
+          "id": "b2",
+          "label": "2. At the Flowered Lectern",
+          "scale": 1.85,
+          "originX": 49,
+          "originY": 54,
+          "text": "Center stage stands the speaker surrounded by banks of flowers and formal black-coated politicians, all trying to project calm order after defeat, revolution, and the Kaiser’s abdication."
+        },
+        {
+          "id": "b3",
+          "label": "3. Reporters at the Front",
+          "scale": 1.75,
+          "originX": 72,
+          "originY": 84,
+          "text": "Down in the foreground, journalists bend over sheets and newspapers. Every word spoken on this stage would shape a fragile republic born under immense pressure."
+        }
+      ]
+    },
+    {
+      "id": "wng_pc_03_bauhaus_dessau",
+      "mode": "source_tour",
+      "voiceKey": "rev_male_modern_gb",
+      "title": "The Bauhaus Building at Dessau",
+      "eyebrow": "Modernist Architecture · 1925–26",
+      "image": "/images/aqa_germany/l04_b4_bauhaus_dessau_gropius.jpg",
+      "credit": "Walter Gropius Bauhaus complex, Dessau · Public Domain / CC0 archival record",
+      "matchImageSubstrings": [
+        "l04_b4_bauhaus_dessau_gropius"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Letters Without Ornaments",
+          "scale": 1.65,
+          "originX": 41,
+          "originY": 36,
+          "text": "Read the bold vertical sign down that pale concrete wall: BAUHAUS. No stone angels, no curly carvings — just clean modern geometry announcing a brand-new Germany."
+        },
+        {
+          "id": "b2",
+          "label": "2. Walls Made of Glass",
+          "scale": 1.7,
+          "originX": 19,
+          "originY": 46,
+          "text": "Wrap around the corner to the left and the brick vanishes behind a sheer curtain of glass, flooding workshops with daylight so designers could build sleek chairs, lamps, and housing."
+        },
+        {
+          "id": "b3",
+          "label": "3. Bold Symbol, Bitter Backlash",
+          "scale": 1.45,
+          "originX": 44,
+          "originY": 72,
+          "text": "Even that bright crimson doorway shouted confidence. Yet to conservative traditionalists in the nineteen-twenties, glass boxes like this looked dangerously foreign — and the Nazis shut the school down."
+        }
+      ]
+    },
+    {
+      "id": "wng_pc_04_cafe_wien",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_scottish_gb",
+      "title": "Golden Twenties Berlin: Café Wien",
+      "eyebrow": "Interior Photograph · 1920s",
+      "image": "/images/upgraded/gcse-p3/weimar_l04_banner_kurfuerstendamm_cafe_wien_1920s.jpg",
+      "credit": "Archival interior photograph, Kurfürstendamm, Berlin · Public Domain",
+      "matchImageSubstrings": [
+        "weimar_l04_banner_kurfuerstendamm_cafe_wien_1920s"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Brass, Marble and Light",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 34,
+          "text": "Look straight up to that coffered ceiling and hanging chandelier. Along Berlin’s Kurfürstendamm, glossy cafés promised bright relief after years of hunger and hyperinflation."
+        },
+        {
+          "id": "b2",
+          "label": "2. Waiting for the Band",
+          "scale": 1.75,
+          "originX": 38,
+          "originY": 66,
+          "text": "Tucked beside the classical columns stands a dark upright piano overlooking crisp white tablecloths — a stage for writers, jazz musicians, and evening crowds debating politics late into the night."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Germanies Side by Side",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Yet keep perspective in mind: the gleaming nightlife of western Berlin rarely reached rural farms or unemployed workers waiting outside factories only miles away."
+        }
+      ]
+    },
+    {
+      "id": "wng_pc_06_weimar_constitution",
+      "mode": "source_tour",
+      "voiceKey": "yt_examiner_female",
+      "title": "Signed into Law: The 1919 Constitution",
+      "eyebrow": "Official Document · 11 August 1919",
+      "image": "/images/upgraded/gcse-p3/weimar_l01_s4_weimar_constitution_1919.jpg",
+      "credit": "Weimar Constitution signing page, August 1919 · Public Domain",
+      "matchImageSubstrings": [
+        "weimar_l01_s4_weimar_constitution_1919"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Power From the People",
+          "scale": 1.85,
+          "originX": 24,
+          "originY": 50,
+          "text": "Look down the left page to Article One. In crisp black print it declares Germany a republic whose power flows from the people — giving both men and women the vote at twenty."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ebert’s Bold Signature",
+          "scale": 1.8,
+          "originX": 74,
+          "originY": 56,
+          "text": "Across the fold, President Friedrich Ebert signed on eleven August nineteen nineteen, flanked by cabinet ministers whose coalition rested on proportional representation."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Built-In Dilemma",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "It was one of the most democratic rulebooks on earth — yet hidden inside Article forty-eight lay an emergency clause that let a president bypass parliament whenever crisis struck."
+        }
+      ]
+    },
+    {
+      "id": "wng_pc_07_kellogg_briand",
+      "mode": "source_tour",
+      "voiceKey": "rev_male_northern_gb",
+      "title": "The Kellogg–Briand Peace Pact",
+      "eyebrow": "Diplomatic Treaty · August 1928",
+      "image": "/images/weimar_kellogg_briand_1928.jpg",
+      "credit": "Kellogg–Briand Pact signature pages, Paris · Public Domain",
+      "matchImageSubstrings": [
+        "weimar_kellogg_briand_1928"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "voiceKey": "rev_male_northern_gb",
+          "speaker": "Historian",
+          "label": "1. Wax Seals Down the Spine",
+          "scale": 1.65,
+          "originX": 59,
+          "originY": 52,
+          "text": "Trace that thick braided ribbon holding a line of dark wax seals straight down the centre page. Sixty-two countries pledged to give up war as a tool of policy."
+        },
+        {
+          "id": "b2",
+          "voiceKey": "rev_female_modern_gb",
+          "speaker": "Curator",
+          "label": "2. Stresemann’s Name at the Top",
+          "scale": 1.9,
+          "originX": 28,
+          "originY": 47,
+          "pauseAfterSec": 0.14,
+          "text": "Wait — look right near the top left signature! That’s Gustav Stresemann signing directly above America’s Frank Kellogg. Only ten years after the First World War, Germany sat back at the top table."
+        },
+        {
+          "id": "b3",
+          "voiceKey": "rev_male_northern_gb",
+          "speaker": "Historian",
+          "label": "3. Paper Without Teeth",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "It looked triumphant in nineteen twenty-eight — yet there was not a single army or punishment written in to stop a nation that chose to break its promise."
+        }
+      ]
+    },
+    {
+      "id": "wng_pc_08_stresemann",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_modern_gb",
+      "title": "Gustav Stresemann in Colour",
+      "eyebrow": "Autochrome Portrait · c. 1929",
+      "image": "/images/aqa_germany/ki_gustav_stresemann.jpg",
+      "credit": "Early colour Autochrome portrait of Gustav Stresemann · Public Domain",
+      "matchImageSubstrings": [
+        "ki_gustav_stresemann"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Rare Colour Glimpse",
+          "scale": 1.55,
+          "originX": 43,
+          "originY": 40,
+          "text": "Because this is an early glass-plate Autochrome, the late-afternoon sunlight spills in warm amber across the carpet — turning a textbook name back into a living statesman."
+        },
+        {
+          "id": "b2",
+          "label": "2. Quiet Determination",
+          "scale": 1.8,
+          "originX": 43,
+          "originY": 52,
+          "text": "Notice the clasped hands and tired eyes. Stresemann steered Germany out of hyperinflation, renegotiated reparations, and won the Nobel Peace Prize — while extremists at home hurled insults at him."
+        },
+        {
+          "id": "b3",
+          "label": "3. Before the Storm",
+          "scale": 1.35,
+          "originX": 82,
+          "originY": 70,
+          "text": "Taken near the end of his life, just months before the Wall Street Crash, it captures the calm autumn before Weimar’s hardest years began."
+        }
+      ]
     }
   ]
 }

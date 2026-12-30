@@ -3397,6 +3397,7 @@ export async function openProjectorMode(targetItemOrId) {
             <i class="fa-regular fa-closed-captioning"></i>
             <span>CC</span>
           </button>
+          <button type="button" class="hrh-cbtn" data-cinema-speed title="Cycle playback speed (0.85×, 1×, 1.15×)" aria-label="Playback speed 1×">1×</button>
         `
             : isDynamicFallback
               ? `
@@ -3465,6 +3466,7 @@ export async function openProjectorMode(targetItemOrId) {
   const teacherDrawer = dialog.querySelector('[data-teacher-drawer]');
   const playBtn = dialog.querySelector('[data-cinema-play]');
   const ccBtn = dialog.querySelector('[data-cinema-cc]');
+  const speedBtn = dialog.querySelector('[data-cinema-speed]');
   const secretBtn = dialog.querySelector('[data-reveal-secret]');
   const painterBtn = dialog.querySelector('[data-toggle-painter]');
   const headingEl = dialog.querySelector('[data-cinema-heading]');
@@ -3720,7 +3722,9 @@ export async function openProjectorMode(targetItemOrId) {
     const sig = `${activeTrackMode}|${beatIdx}|${chunkText}`;
     if (sig === lastRenderedChunk) return;
     lastRenderedChunk = sig;
-    const isB = beat.voiceKey === 'male_historian';
+    const isB =
+      beat.voiceKey === 'male_historian' ||
+      (beat.voiceKey && !/female|woman|clara|isla|mary/i.test(beat.voiceKey) && beat.speaker !== 'Painter’s Eye');
     subEl.innerHTML = `<span class="hrh-speaker-tag ${isB ? 'hrh-speaker-b' : 'hrh-speaker-a'}">● ${beat.speaker || (isB ? 'Historian' : 'Painter’s Eye')}</span>${chunkText}`;
   };
 
@@ -3778,6 +3782,35 @@ export async function openProjectorMode(targetItemOrId) {
   if (tour) {
     audio = new Audio(getAssetUrl(tour.audio));
     audio.preload = 'auto';
+    audio.preservesPitch = true;
+    const GALLERY_SPEEDS = [0.85, 1, 1.15];
+    let gallerySpeed = 1;
+    try {
+      const saved = Number(localStorage.getItem('hrh_gallery_speed'));
+      if (GALLERY_SPEEDS.includes(saved)) gallerySpeed = saved;
+    } catch (_) {}
+    const applyGallerySpeed = (val) => {
+      gallerySpeed = val;
+      if (audio) {
+        audio.preservesPitch = true;
+        audio.playbackRate = val;
+      }
+      if (speedBtn) {
+        speedBtn.textContent = `${val}×`;
+        speedBtn.setAttribute('aria-label', `Playback speed ${val}×`);
+        speedBtn.classList.toggle('is-on', val !== 1);
+      }
+      try {
+        localStorage.setItem('hrh_gallery_speed', String(val));
+      } catch (_) {}
+    };
+    applyGallerySpeed(gallerySpeed);
+    if (speedBtn) {
+      speedBtn.onclick = () => {
+        const next = GALLERY_SPEEDS[(GALLERY_SPEEDS.indexOf(gallerySpeed) + 1) % GALLERY_SPEEDS.length];
+        applyGallerySpeed(next);
+      };
+    }
 
     let lastPlayBtnIcon = '';
     let lastPlayBtnText = '';
@@ -3871,6 +3904,8 @@ export async function openProjectorMode(targetItemOrId) {
       glideCameraTo({ dx: 0, dy: 0, scale: 1 }, { instant: true });
       imgEl.src = currentImgUrl;
       audio.src = getAssetUrl(track.audio);
+      audio.preservesPitch = true;
+      audio.playbackRate = gallerySpeed;
 
       if (dotsWrap) {
         dotsWrap.innerHTML = track.beats

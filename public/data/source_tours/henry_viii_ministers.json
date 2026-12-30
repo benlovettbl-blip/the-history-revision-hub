@@ -2035,6 +2035,195 @@
       ],
       "targetStage": 2,
       "audioHash": "567fafa1b745"
+    },
+    "h8_pc_03_star_chamber": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Modern British (30s)",
+      "voiceKey": "rev_female_modern_gb",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "l02_b3_court_of_star_chamber_westminster"
+      ],
+      "title": "Inside the Court of Star Chamber",
+      "eyebrow": "Engraving · July 1848",
+      "image": "/images/henry_viii_ministers/l02_b3_court_of_star_chamber_westminster.jpg",
+      "audio": "/audio/source_tours/h8_pc_03_star_chamber.mp3",
+      "audioHash": "c750eb9d1f85744a",
+      "credit": "Interior of the Star Chamber, Westminster (1848 plate) · Public Domain",
+      "durationSec": 31,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Straight Up",
+          "startSec": 0,
+          "scale": 1.7,
+          "originX": 52,
+          "originY": 18,
+          "subtitle": "Raise your eyes to the intricate geometric ceiling. Golden stars once glittered across those carved beams — giving this royal court at Westminster its famous name."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wolsey’s Weapon Against Nobles",
+          "startSec": 10,
+          "scale": 1.65,
+          "originX": 28,
+          "originY": 62,
+          "subtitle": "Beneath those tall leaded windows, Cardinal Wolsey listened to complaints from ordinary tenants who could not afford regular courts — dragging rich, bullying nobles before royal judges."
+        },
+        {
+          "id": "b3",
+          "label": "3. Empty Room, Heavy Legacy",
+          "startSec": 20.4,
+          "scale": 1.25,
+          "originX": 66,
+          "originY": 64,
+          "subtitle": "Drawn centuries later as a quiet empty chamber, the Star Chamber eventually gained a darker reputation under Stuart kings as a symbol of unchecked royal power."
+        }
+      ]
+    },
+    "h8_pc_04_thomas_more_family": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Curator Dialogue",
+      "voiceKey": "rev_female_scottish_gb",
+      "voiceGender": "mixed",
+      "matchImageSubstrings": [
+        "l10_b2_thomas_more_family_lockey_holbein"
+      ],
+      "title": "Thomas More and His Educated Household",
+      "eyebrow": "Oil Painting after Holbein · c. 1593",
+      "image": "/images/henry_viii_ministers/l10_b2_thomas_more_family_lockey_holbein.jpg",
+      "audio": "/audio/source_tours/h8_pc_04_thomas_more_family.mp3",
+      "audioHash": "b890464e84c0670a",
+      "credit": "Rowland Lockey after Hans Holbein, Sir Thomas More and His Family · Public Domain",
+      "durationSec": 34.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Scholar’s Clock and Books",
+          "speaker": "Curator",
+          "voiceKey": "rev_female_scottish_gb",
+          "startSec": 0,
+          "durSec": 11.6,
+          "scale": 1.65,
+          "originX": 46,
+          "originY": 20,
+          "subtitle": "A brass hanging clock ticks above Sir Thomas More’s head, flanked by flowers, lutes, and bookshelves — signalling a wealthy Renaissance home driven by learning rather than armour."
+        },
+        {
+          "id": "b2",
+          "label": "2. Daughters Reading Latin",
+          "speaker": "Historian",
+          "voiceKey": "rev_male_modern_gb",
+          "startSec": 11.6,
+          "durSec": 10.19,
+          "scale": 1.8,
+          "originX": 78,
+          "originY": 70,
+          "subtitle": "Spot the surprise in the bottom right? More educated his daughters just as rigorously as his son. That is Margaret Roper clutching an open Latin volume — rare in Tudor England."
+        },
+        {
+          "id": "b3",
+          "label": "3. Family Pets in the Shadows",
+          "speaker": "Curator",
+          "voiceKey": "rev_female_scottish_gb",
+          "startSec": 21.79,
+          "durSec": 12.66,
+          "scale": 1.75,
+          "originX": 34,
+          "originY": 86,
+          "subtitle": "Look closely along the carpet too: a spaniel, a little white rabbit, and even a tiny pet monkey tucked by the skirts turn a formal status portrait into a living family room."
+        }
+      ]
+    },
+    "h8_pc_07_mary_rose": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Male — Warm Northern English (30s)",
+      "voiceKey": "rev_male_northern_gb",
+      "voiceGender": "male",
+      "matchImageSubstrings": [
+        "q09_anthony_roll_mary_rose"
+      ],
+      "title": "The Mary Rose in the Anthony Roll",
+      "eyebrow": "Illustrated Naval Roll · 1546",
+      "image": "/images/henry_viii_ministers/q09_anthony_roll_mary_rose.jpg",
+      "audio": "/audio/source_tours/h8_pc_07_mary_rose.mp3",
+      "audioHash": "afcc00e47724083a",
+      "credit": "Anthony Anthony, The Anthony Roll (Mary Rose) · Public Domain",
+      "durationSec": 33.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Banners Streaming in Wind",
+          "startSec": 0,
+          "scale": 1.6,
+          "originX": 24,
+          "originY": 26,
+          "subtitle": "Curling green-and-white Tudor pennants whip across the parchment above towering masts. This painted inventory showed King Henry the Eighth every flagship inside his brand-new navy."
+        },
+        {
+          "id": "b2",
+          "label": "2. Counting the Gunports",
+          "startSec": 9.9,
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 62,
+          "subtitle": "Count those neat rows of square holes along her wooden hull. Heavy bronze and iron cannons firing right through the ship’s side turned sea battles into artillery duels."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Ink Shopping List",
+          "startSec": 20.9,
+          "scale": 1.75,
+          "originX": 48,
+          "originY": 92,
+          "subtitle": "Drop beneath the waves to the crisp red lettering: gunpowder, iron shot, lead shot, and longbows — proving the Mary Rose carried both medieval weapons and modern cannons side by side."
+        }
+      ]
+    },
+    "h8_pc_08_anne_cleves_house": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Modern British (30s)",
+      "voiceKey": "rev_female_modern_gb",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "l08_b3_anne_of_cleves_house_lewes"
+      ],
+      "title": "Anne of Cleves House in Lewes",
+      "eyebrow": "Tudor Timber-Framed House · Sussex",
+      "image": "/images/henry_viii_ministers/l08_b3_anne_of_cleves_house_lewes.jpg",
+      "audio": "/audio/source_tours/h8_pc_08_anne_cleves_house.mp3",
+      "audioHash": "a1b0b40058cb21f5",
+      "credit": "Anne of Cleves House, Lewes · Public Domain / CC0",
+      "durationSec": 29.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Weather-Tiled Timber",
+          "startSec": 0,
+          "scale": 1.55,
+          "originX": 46,
+          "originY": 48,
+          "subtitle": "Notice the warm hung clay tiles and dark timber beams leaning gracefully over Southover High Street — classic craftsmanship from the heart of Tudor Sussex."
+        },
+        {
+          "id": "b2",
+          "label": "2. Chequered Porch Detail",
+          "startSec": 8.8,
+          "scale": 1.8,
+          "originX": 24,
+          "originY": 66,
+          "subtitle": "Zoom onto the entrance porch: alternating squares of grey flint and red brick show off wealth without a single marble pillar."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Queen Who Survived",
+          "startSec": 16.2,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Anne of Cleves never actually lived inside this house — Henry gifted it to her as part of a generous annulment settlement in fifteen forty, making her one of the smartest survivors of his court."
+        }
+      ]
     }
   }
 }

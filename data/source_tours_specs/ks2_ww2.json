@@ -1025,6 +1025,82 @@
           "text": "Spot the military stencil painted on the dark metal fuselage. Royal Air Force bombers had become life-saving rescue planes!"
         }
       ]
+    },
+    {
+      "id": "ks2ww2_pc_02_evacuee_pigs",
+      "mode": "source_tour",
+      "voiceKey": "ks2_storyteller_female",
+      "title": "A City Boy Feeding Devon Pigs",
+      "eyebrow": "Wartime Photograph · 1941",
+      "image": "/units/ks2_ww2/assets/evacuee_feeding_farm_pigs_devon_1941.jpg",
+      "credit": "Ministry of Information official photograph · Crown Copyright Expired",
+      "matchImageSubstrings": [
+        "evacuee_feeding_farm_pigs_devon_1941"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Big Wooden Bucket",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 28,
+          "text": "Meet an evacuated boy sent far away from city air-raids to stay safe in Devon. Look at that concentrated face pouring dinner straight over the fence!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Six Hungry Backs",
+          "scale": 1.65,
+          "originX": 48,
+          "originY": 76,
+          "text": "Count those plump pink pigs jostling in a tidy line at the trough. Many city children had never seen a live farm animal before wartime evacuation!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Helping Feed Britain",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "With ships blocked at sea, farms grew vital extra food. Even young evacuees pitched in to keep families fed."
+        }
+      ]
+    },
+    {
+      "id": "ks2ww2_pc_05_ata_pilots",
+      "mode": "source_tour",
+      "voiceKey": "ks1_scottish_female",
+      "title": "Four Amazing Women Ferry Pilots",
+      "eyebrow": "Official Photograph · 1943",
+      "image": "/images/upgraded/ks2-ww2/l08_src3_ata_women_ferry_pilots_ch8945.jpg",
+      "credit": "Air Transport Auxiliary official photograph (CH8945) · Crown Copyright Expired",
+      "matchImageSubstrings": [
+        "l08_src3_ata_women_ferry_pilots_ch8945"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Arm in Arm",
+          "scale": 1.6,
+          "originX": 38,
+          "originY": 46,
+          "text": "Striding proudly across the gravel walk four pilots of the Air Transport Auxiliary. Notice their leather helmets, big parachutes, and wide confident smiles!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Giant Fighter Behind",
+          "scale": 1.65,
+          "originX": 68,
+          "originY": 34,
+          "text": "Right behind their shoulders looms a huge Hawker Hurricane fighter plane. These brave women flew brand-new bombers and fighters from factories straight to busy airfields — all by themselves!"
+        },
+        {
+          "id": "b3",
+          "label": "3. No Radios, No Guns",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "text": "They often flew without radios, guns, or navigation lights. Quiet teamwork like theirs helped keep Britain’s air force in the sky."
+        }
+      ]
     }
   ]
 }

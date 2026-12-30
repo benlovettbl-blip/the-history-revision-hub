@@ -1464,6 +1464,44 @@
           "text": "Finally scan the vast crimson expanse of the Soviet Union itself. After a failed hardline coup in August 1991, Gorbachev resigned on Christmas Day, ending the USSR."
         }
       ]
+    },
+    {
+      "id": "gcw_pc_08_inf_treaty",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_scottish_gb",
+      "title": "Signing the INF Nuclear Treaty",
+      "eyebrow": "White House Photograph · December 1987",
+      "image": "/images/gcse_cold_war/reagan_gorbachev_inf_treaty_1987.jpg",
+      "credit": "White House Photographic Office · Public Domain (17 U.S.C. § 105)",
+      "matchImageSubstrings": [
+        "reagan_gorbachev_inf_treaty_1987"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pens Down in the East Room",
+          "scale": 1.6,
+          "originX": 24,
+          "originY": 44,
+          "text": "Mikhail Gorbachev leans over a thick crimson binder while Ronald Reagan smiles beside him. Beneath those fountain pens lay a first in nuclear history: scrapping an entire class of land-based missiles."
+        },
+        {
+          "id": "b2",
+          "label": "2. Flags Side by Side",
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 22,
+          "text": "Behind their shoulders rise the Stars and Stripes and the red Soviet banner, framed in calm white panelling. Just four years earlier, Reagan had called Moscow an evil empire."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Microphone Wire",
+          "scale": 1.85,
+          "originX": 39,
+          "originY": 84,
+          "text": "Look at that tiny black wire snaking across the shiny mahogany table. Unlike earlier secret talks, this treaty was staged for television — and backed by mutual on-site weapons inspections."
+        }
+      ]
     }
   ]
 }

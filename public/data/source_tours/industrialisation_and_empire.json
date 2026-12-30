@@ -1122,6 +1122,150 @@
         }
       ],
       "audioHash": "03a9915ff1c6"
+    },
+    "ind_pc_04_hms_victory": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Modern British (30s)",
+      "voiceKey": "rev_female_modern_gb",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "ind_l1_b4_hms_victory_portsmouth_carmichael"
+      ],
+      "title": "HMS Victory at Portsmouth",
+      "eyebrow": "Oil Painting · c. 1840s",
+      "image": "/images/ks3_ind/ind_l1_b4_hms_victory_portsmouth_carmichael.jpg",
+      "audio": "/audio/source_tours/ind_pc_04_hms_victory.mp3",
+      "audioHash": "b01877ab3b4ec41a",
+      "credit": "John Wilson Carmichael, HMS Victory at Portsmouth · Public Domain",
+      "durationSec": 31.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Three Decks of Timber",
+          "startSec": 0,
+          "scale": 1.6,
+          "originX": 56,
+          "originY": 46,
+          "subtitle": "Count those dark rows of square gunports stacked along the stern of HMS Victory. Built of thousands of oak trees, warships like this guarded the sea lanes of Britain’s expanding empire."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crowds on the Water",
+          "startSec": 11.6,
+          "scale": 1.75,
+          "originX": 44,
+          "originY": 84,
+          "subtitle": "Down in the glowing sunset tide, packed rowing boats swarm past her shadow — sailors, families, and sightseers celebrating naval fame long after Trafalgar."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sail Meets Steam Soon",
+          "startSec": 20.6,
+          "scale": 1.25,
+          "originX": 28,
+          "originY": 48,
+          "subtitle": "Enjoy that golden haze over the harbour. Within a single lifetime, iron hulls and coal-fired steam engines would make even this towering wooden giant look ancient."
+        }
+      ]
+    },
+    "ind_pc_06_powerloom_1835": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Male — Warm Northern English (30s)",
+      "voiceKey": "rev_male_northern_gb",
+      "voiceGender": "male",
+      "matchImageSubstrings": [
+        "ind_l2_s0_allom_powerloom_weaving_1835"
+      ],
+      "title": "Powerloom Weaving in Lancashire",
+      "eyebrow": "Steel Engraving · 1835",
+      "image": "/images/ks3_ind/ind_l2_s0_allom_powerloom_weaving_1835.jpg",
+      "audio": "/audio/source_tours/ind_pc_06_powerloom_1835.mp3",
+      "audioHash": "a0b09f7821caddb6",
+      "credit": "After Thomas Allom, Power Loom Weaving · Public Domain",
+      "durationSec": 34.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Belts Overhead",
+          "startSec": 0,
+          "scale": 1.65,
+          "originX": 84,
+          "originY": 22,
+          "subtitle": "Look straight up to the rafters. Spinning leather drive-belts drop from a single giant shaft, linking dozens of iron looms to one roaring steam engine downstairs."
+        },
+        {
+          "id": "b2",
+          "label": "2. Right Beside the Gears",
+          "startSec": 10.7,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 74,
+          "subtitle": "One young weaver crouches inches from exposed toothed cogwheels while a male overseer leans close behind her. There were no modern safety guards and no earplugs against the deafening clatter."
+        },
+        {
+          "id": "b3",
+          "label": "3. Tidy Lines on Paper",
+          "startSec": 23,
+          "scale": 1.4,
+          "originX": 28,
+          "originY": 50,
+          "subtitle": "Notice how spotless the floor looks here. This illustration was published to praise British manufacturing — leaving out the lint-filled air, bruising heat, and twelve-hour shifts."
+        }
+      ]
+    },
+    "ind_pc_08_bazalgette_photo": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Curator Dialogue",
+      "voiceKey": "rev_female_scottish_gb",
+      "voiceGender": "mixed",
+      "matchImageSubstrings": [
+        "bazalgette_sewer"
+      ],
+      "title": "Building London’s Brick Super-Sewers",
+      "eyebrow": "Photograph · c. 1862",
+      "image": "/images/bazalgette_sewer.jpg",
+      "audio": "/audio/source_tours/ind_pc_08_bazalgette_photo.mp3",
+      "audioHash": "abc3e5e6c0bcf207",
+      "credit": "Archival photograph, Northern Outfall Sewer construction · Public Domain",
+      "durationSec": 36.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Three Giant Arches",
+          "speaker": "Curator",
+          "voiceKey": "rev_female_scottish_gb",
+          "startSec": 0,
+          "durSec": 11.62,
+          "scale": 1.65,
+          "originX": 24,
+          "originY": 48,
+          "subtitle": "Stand back and gasp at the scale of those three brick tunnels side by side. Each curved barrel could swallow a railway carriage whole — built to catch London’s filth before it reached the Thames."
+        },
+        {
+          "id": "b2",
+          "label": "2. Top Hats and Boots",
+          "speaker": "Engineer’s Eye",
+          "voiceKey": "rev_male_northern_gb",
+          "startSec": 11.62,
+          "durSec": 11.36,
+          "scale": 1.7,
+          "originX": 36,
+          "originY": 26,
+          "subtitle": "Spot the contrast? Four engineers in smart top hats stand right on top looking like conquerors, while down to the right the bricklayers in flat caps do the back-breaking mud work."
+        },
+        {
+          "id": "b3",
+          "label": "3. Bricks by the Million",
+          "speaker": "Curator",
+          "voiceKey": "rev_female_scottish_gb",
+          "startSec": 22.98,
+          "durSec": 13.71,
+          "scale": 1.65,
+          "originX": 84,
+          "originY": 64,
+          "subtitle": "Joseph Bazalgette insisted on ultra-hard Portland cement and millions of bricks stacked right there in the foreground. Over a century and a half later, London still flushes through these exact tunnels."
+        }
+      ]
     }
   }
 }

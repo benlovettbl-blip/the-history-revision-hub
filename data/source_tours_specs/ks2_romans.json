@@ -27,7 +27,7 @@
         {
           "id": "b2",
           "label": "2. Dug With Antler Picks",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 40,
           "text": "Iron Age tribes dug these earth banks using deer-antler picks and shoulder-blade shovels, guarding their families and cattle."
@@ -144,7 +144,7 @@
         {
           "id": "b1",
           "label": "1. Wall of White Chalk",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 75,
           "text": "In AD 43, forty thousand Roman soldiers stared across the waves at these towering white chalk cliffs in Kent."
@@ -185,7 +185,7 @@
         {
           "id": "b1",
           "label": "1. An Unlikely Emperor",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 49,
           "originY": 38,
           "text": "Meet Emperor Claudius, carved in white marble! Relatives once mocked his limp and stammer, never expecting him to rule Rome."
@@ -201,7 +201,7 @@
         {
           "id": "b3",
           "label": "3. Hungry for Victory",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 49,
           "originY": 52,
           "text": "Look at that stern jaw! Claudius invaded Britain in AD 43—bringing war elephants—to win respect from Rome’s army."
@@ -228,7 +228,7 @@
         {
           "id": "b1",
           "label": "1. Overlapping Iron Hoops",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 49,
           "originY": 58,
           "text": "Look how this reconstructed Roman body armour wraps the chest in overlapping iron hoops tied with leather laces."
@@ -244,7 +244,7 @@
         {
           "id": "b3",
           "label": "3. Brass Cheek-Guards",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 19,
           "text": "Topped with wide brass cheek-guards and a tall horsehair crest, legionaries marched like a wall of steel!"
@@ -353,7 +353,7 @@
         {
           "id": "b1",
           "label": "1. Squared Ragstone Blocks",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 28,
           "text": "After Boudicca torched Londinium, Rome eventually wrapped the rebuilt port in thick grey stone shipped upriver by barge."
@@ -394,7 +394,7 @@
         {
           "id": "b1",
           "label": "1. Climbing Sheer Cliffs",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 28,
           "originY": 36,
           "text": "Follow that stone wall climbing straight up sheer cliffs! In AD 122, Emperor Hadrian ordered a barrier across Britain."
@@ -603,7 +603,7 @@
         {
           "id": "b1",
           "label": "1. Guarding the Coast",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 50,
           "text": "Across a quiet Norfolk field stands Burgh Castle, one of Rome’s mighty coastal forts built against sea raiders."
@@ -707,6 +707,127 @@
           "originX": 49,
           "originY": 89,
           "text": "Spot the little knob underneath for sprinkling spice! Buried in Suffolk around AD 407, her owners never returned."
+        }
+      ]
+    },
+    {
+      "id": "ks2rom_pc_06_temple_vesta",
+      "mode": "source_tour",
+      "voiceKey": "ks2_storyteller_female",
+      "title": "The Round Temple of Vesta",
+      "eyebrow": "Roman Forum · Ancient Marble",
+      "image": "/images/ocr_ancient/rome_temple_vesta.jpg",
+      "credit": "Temple of Vesta ruins, Roman Forum · Public Domain / CC0",
+      "matchImageSubstrings": [
+        "rome_temple_vesta"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Circle of White Marble",
+          "scale": 1.65,
+          "originX": 40,
+          "originY": 36,
+          "text": "Most Roman temples were long rectangles. This little marble temple was built as a round circle instead! It looked like the cosy round huts of Rome’s very first settlers."
+        },
+        {
+          "id": "b2",
+          "label": "2. Guarding the Sacred Fire",
+          "scale": 1.75,
+          "originX": 42,
+          "originY": 64,
+          "text": "Inside its stone ring burned a tiny sacred flame that was never allowed to go out. Young women called Vestal Virgins watched that fire day and night."
+        },
+        {
+          "id": "b3",
+          "label": "3. Old and New Together",
+          "scale": 1.15,
+          "originX": 60,
+          "originY": 46,
+          "text": "Look right behind the broken marble columns. Tall brick churches and city bells grew up right beside ancient Rome!"
+        }
+      ]
+    },
+    {
+      "id": "ks2rom_pc_07_cloaca_maxima",
+      "mode": "source_tour",
+      "voiceKey": "ks2_storyteller_male",
+      "title": "Rome’s Giant Underground Drain",
+      "eyebrow": "Roman Engineering · River Tiber",
+      "image": "/images/ocr_ancient/rome_cloaca_maxima.jpg",
+      "credit": "Mouth of the Cloaca Maxima on the River Tiber · Public Domain / CC0",
+      "matchImageSubstrings": [
+        "rome_cloaca_maxima"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. An Arch by the Water",
+          "scale": 1.6,
+          "originX": 56,
+          "originY": 40,
+          "text": "See that huge dark half-circle right above the muddy water? It is the outlet of one of the oldest sewers on earth — the Cloaca Maxima!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Keeping Rome Dry",
+          "scale": 1.75,
+          "originX": 58,
+          "originY": 62,
+          "text": "Over two thousand five hundred years ago, Roman builders drained wet marshes so crowds could gather in the Forum. Dirty rainwater and waste rushed straight out into the River Tiber."
+        },
+        {
+          "id": "b3",
+          "label": "3. Still Standing Today",
+          "scale": 1.25,
+          "originX": 16,
+          "originY": 28,
+          "text": "Cars rumble over a modern bridge right beside it. Yet that strong curved Roman stone arch still holds up the street above!"
+        }
+      ]
+    },
+    {
+      "id": "ks2rom_pc_08_roman_senate",
+      "mode": "source_tour",
+      "voiceKey": "ks2_storyteller_female",
+      "title": "All Alone in the Roman Senate",
+      "eyebrow": "Fresco Painting · 1889",
+      "image": "/images/ocr_cleopatra/cinema/c01_roman_senate_maccari.jpg",
+      "credit": "Cesare Maccari, Cicero Denounces Catiline · Public Domain",
+      "matchImageSubstrings": [
+        "c01_roman_senate_maccari"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "voiceKey": "ks2_storyteller_female",
+          "speaker": "Storyteller",
+          "label": "1. Speaking Out Loud",
+          "scale": 1.65,
+          "originX": 18,
+          "originY": 54,
+          "text": "Look over on the left beside the curling smoke. That is Cicero, a famous Roman speaker, pointing angrily across the marble floor."
+        },
+        {
+          "id": "b2",
+          "voiceKey": "ks2_storyteller_male",
+          "speaker": "History Detective",
+          "label": "2. Wait — Spot the Lonely Man!",
+          "scale": 1.8,
+          "originX": 86,
+          "originY": 62,
+          "pauseAfterSec": 0.14,
+          "text": "Whoa — slide all the way to the right! One man sits totally by himself on an empty wooden bench. Everyone else shuffled away from him!"
+        },
+        {
+          "id": "b3",
+          "voiceKey": "ks2_storyteller_female",
+          "speaker": "Storyteller",
+          "label": "3. Words Instead of Swords",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 48,
+          "text": "His name was Catiline, accused of plotting against Rome. Without a single sword drawn, Cicero’s speech turned the whole room against him!"
         }
       ]
     }

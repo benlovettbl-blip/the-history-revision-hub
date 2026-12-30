@@ -2234,6 +2234,46 @@
         "holdEyebrow": "60-SECOND EXAM THINK • UTILITY JUDGEMENT",
         "holdTip": "Share one detail this source proves, how its origin or purpose shapes its value, and one fact from own knowledge that tests it."
       }
+    },
+    {
+      "id": "usa_pc_01_naacp_poster_1956",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_modern_gb",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "title": "NAACP Leaders & the 1956 Poster",
+      "eyebrow": "Archival Photograph · 1956",
+      "image": "/images/usa/kt1/usa_l01_b3_naacp_leaders_poster_1956.jpg",
+      "credit": "Library of Congress, NAACP poster campaign photograph · Public Domain",
+      "matchImageSubstrings": [
+        "usa_l01_b3_naacp_leaders_poster_1956"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Names on the Map",
+          "scale": 1.85,
+          "originX": 52,
+          "originY": 60,
+          "text": "Look calmly at the white shape of Mississippi on this poster. Printed inside the tablet are four real names of Black Americans murdered in nineteen fifty-five — including fourteen-year-old Emmett Till."
+        },
+        {
+          "id": "b2",
+          "label": "2. Four Leaders Standing Firm",
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 30,
+          "text": "Four civil rights organisers hold the placard straight toward the press cameras, turning grief into public pressure across the northern states."
+        },
+        {
+          "id": "b3",
+          "label": "3. Law, Press, and Courage",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "text": "Long before television brought marches into living rooms, campaigns like this forced Americans to confront racial violence and join the growing fight for equal citizenship."
+        }
+      ]
     }
   ]
 }

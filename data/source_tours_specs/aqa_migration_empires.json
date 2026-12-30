@@ -1313,6 +1313,165 @@
           "text": "Pull back to hold both truth and tragedy together. Following Kristallnacht, Britain admitted nearly ten thousand Kindertransport children, saving their lives — yet strict visa rules left most of their parents trapped in Nazi Europe."
         }
       ]
+    },
+    {
+      "id": "aqame_pc_01_roanoke_fort",
+      "mode": "source_tour",
+      "voiceKey": "rev_male_modern_gb",
+      "title": "Fort Raleigh at Roanoke",
+      "eyebrow": "Archaeological Reconstruction Sketch · Depicting 1585",
+      "image": "/images/aqa_migration_empires/l06_b1_raleigh_roanoke_fort.jpg",
+      "credit": "National Park Service reconstruction drawing, Fort Raleigh · Public Domain",
+      "matchImageSubstrings": [
+        "l06_b1_raleigh_roanoke_fort"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Shaped Like a Star",
+          "scale": 1.55,
+          "originX": 48,
+          "originY": 46,
+          "text": "Check the sharp triangular earthen points jutting outward around this tiny fort. Military engineers designed bastion shapes like this so musketeers could fire along every wall without blind spots."
+        },
+        {
+          "id": "b2",
+          "label": "2. Just One Timber Hut Inside",
+          "scale": 1.85,
+          "originX": 42,
+          "originY": 28,
+          "text": "Yet inside the moat stood scarcely more than a single storehouse packed with barrels of gunpowder and salt pork — proof of how small and fragile England’s first Atlantic foothold really was."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Roanoke Vanished",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "When supply ships returned three years later after the Spanish Armada crisis, the colony was empty — leaving only the single word Croatoan carved into a wooden post."
+        }
+      ]
+    },
+    {
+      "id": "aqame_pc_02_spitalfields_silk",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_modern_gb",
+      "title": "Spitalfields Huguenot Silk",
+      "eyebrow": "Woven & Embroidered Silk · c. 1745",
+      "image": "/images/aqa_migration_empires/l08_b3_spitalfields_silk_1745.jpg",
+      "credit": "18th-century Spitalfields silk textile detail · Public Domain / CC0",
+      "matchImageSubstrings": [
+        "l08_b3_spitalfields_silk_1745"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Patterns Within Patterns",
+          "scale": 1.75,
+          "originX": 34,
+          "originY": 56,
+          "text": "Look past the bright red flowers right into the cream cloth underneath. Tiny white woven leaves shimmer as light shifts — masterwork damask created on narrow wooden looms."
+        },
+        {
+          "id": "b2",
+          "label": "2. Skill Brought by Refugees",
+          "scale": 1.75,
+          "originX": 64,
+          "originY": 36,
+          "text": "After King Louis the Fourteenth outlawed Protestantism in France, thousands of Huguenot weavers fled to East London’s Spitalfields — bringing luxury silk skills that made England Europe’s rival."
+        },
+        {
+          "id": "b3",
+          "label": "3. Migration Shaping Craft",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Every petal stitched across this delicate cloth shows how refugees fleeing persecution reshaped Britain’s economy, fashion, and language."
+        }
+      ]
+    },
+    {
+      "id": "aqame_pc_05_black_loyalist",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_scottish_gb",
+      "title": "Black Loyalist Wood Cutter, 1788",
+      "eyebrow": "Watercolour · William Booth, Nova Scotia",
+      "image": "/images/aqa_migration_empires/l07_s5_black_loyalist_nova_scotia.jpg",
+      "credit": "William Booth, Black Wood Cutter at Shelburne, Nova Scotia (1788) · Public Domain",
+      "matchImageSubstrings": [
+        "l07_s5_black_loyalist_nova_scotia"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "voiceKey": "rev_female_scottish_gb",
+          "speaker": "Curator",
+          "label": "1. Hard Winter Work",
+          "scale": 1.75,
+          "originX": 40,
+          "originY": 56,
+          "text": "A lone figure bends across a heavy timber log resting on a wooden trestle — sawing firewood by hand across bare frozen ground in Nova Scotia."
+        },
+        {
+          "id": "b2",
+          "voiceKey": "rev_male_northern_gb",
+          "speaker": "Historian",
+          "label": "2. Promises Broken on Arrival",
+          "scale": 1.8,
+          "originX": 16,
+          "originY": 22,
+          "pauseAfterSec": 0.14,
+          "text": "Notice the faded pencil title in the corner: A Black Wood Cutter at Shelburne, seventeen eighty-eight. Thousands escaped American slavery to fight for Britain, promised freedom and good land."
+        },
+        {
+          "id": "b3",
+          "voiceKey": "rev_female_scottish_gb",
+          "speaker": "Curator",
+          "label": "3. Resilience in Deep Shadow",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Most received rocky scraps or waited years for plots while white Loyalists took the best farms — yet communities like Shelburne endured, and many later sailed onward to help build Sierra Leone."
+        }
+      ]
+    },
+    {
+      "id": "aqame_pc_08_windrush_square",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_modern_gb",
+      "title": "Windrush Square, Brixton",
+      "eyebrow": "Contemporary View · South London",
+      "image": "/images/aqa_migration_empires/l15_s4_windrush_square_brixton.jpg",
+      "credit": "Windrush Square, Brixton (Tate Library & Ritzy) · Public Domain / CC0",
+      "matchImageSubstrings": [
+        "l15_s4_windrush_square_brixton"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Library and Gathering Ground",
+          "scale": 1.55,
+          "originX": 64,
+          "originY": 44,
+          "text": "Across the bright open plaza stands the red-brick Tate Central Library, facing tree-shaded benches where generations of South London families meet, celebrate, and remember."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Cinema Next Door",
+          "scale": 1.7,
+          "originX": 20,
+          "originY": 64,
+          "text": "Just beneath the green plane tree sits the historic Ritzy cinema — a beloved neighbourhood landmark linking post-war Caribbean migrants with Brixton’s everyday cultural heartbeat."
+        },
+        {
+          "id": "b3",
+          "label": "3. Naming a Shared History",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Officially named Windrush Square in nineteen ninety-eight, this pavement honours the Empire Windrush generation who helped rebuild Britain’s hospitals, railways, and public life after nineteen forty-eight."
+        }
+      ]
     }
   ]
 }

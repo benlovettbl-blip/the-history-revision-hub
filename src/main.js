@@ -1428,6 +1428,23 @@ const bootHistoryHubApp = async () => {
       .catch(() => {});
   }
 
+  // Direct Museum V2 Exhibit Audio Deep-Link (?unit=...&view=museum&exhibit=...)
+  const exhibitParam = (urlParams.get('exhibit') || '').trim();
+  if (exhibitParam && !tourParam) {
+    const exUnit = unit || '';
+    let exTries = 0;
+    const launchExhibit = () => {
+      import('./engine/museum_v2.js')
+        .then(({ openMuseumV2Exhibit }) => {
+          openMuseumV2Exhibit(exhibitParam, exUnit ? { unitId: exUnit } : undefined);
+        })
+        .catch(() => {
+          if (++exTries < 4) setTimeout(launchExhibit, 250);
+        });
+    };
+    setTimeout(launchExhibit, 260);
+  }
+
   // Direct Primary Source Drawer QR Deep-Link (?unit=...&lesson=...&source=D)
   const sourceParam = (urlParams.get('source') || '').trim().toUpperCase();
   if (sourceParam) {

@@ -2282,6 +2282,51 @@
       ],
       "targetStage": 5,
       "audioHash": "4b27e0fadb89"
+    },
+    "rj_pc_06_runnymede_island": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Modern British (30s)",
+      "voiceKey": "rev_female_modern_gb",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "l11_b1_runnymede_island"
+      ],
+      "title": "Magna Carta Island on the Thames",
+      "eyebrow": "Painted Postcard · H. B. Wimbush",
+      "image": "/images/richard_and_john/l11_b1_runnymede_island.jpg",
+      "audio": "/audio/source_tours/rj_pc_06_runnymede_island.mp3",
+      "audioHash": "1d4b20057aa3f72f",
+      "credit": "Henry B. Wimbush, Magna Charta Island postcard · Public Domain",
+      "durationSec": 31.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Red Parasol on the River",
+          "startSec": 0,
+          "scale": 1.65,
+          "originX": 68,
+          "originY": 72,
+          "subtitle": "At first sight this looks like an ordinary sunny afternoon — rowboats drifting gently across the River Thames under a bright red parasol."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tradition Behind the Willows",
+          "startSec": 8.6,
+          "scale": 1.75,
+          "originX": 46,
+          "originY": 36,
+          "subtitle": "Tucked among flowering trees stands the little cottage of Magna Carta Island. For centuries, locals pointed to this quiet eyot beside Runnymede meadow as the spot where King John faced his rebel barons in twelve fifteen."
+        },
+        {
+          "id": "b3",
+          "label": "3. Myth Meets Meadow",
+          "startSec": 22.1,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Historians note the charter itself says simply Runnymede — reminding us how peacefully later generations imagined the birth of limits on royal power."
+        }
+      ]
     }
   }
 }

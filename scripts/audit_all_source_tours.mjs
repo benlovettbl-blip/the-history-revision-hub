@@ -132,7 +132,15 @@ async function main() {
     let unitFemale = 0;
 
     for (const [tid, t] of tourEntries) {
-      if (t.voice === 'British Female Historian') {
+      if (t.voiceGender === 'mixed') {
+        unitMale += 0.5;
+        unitFemale += 0.5;
+        totalMale += 0.5;
+        totalFemale += 0.5;
+      } else if (
+        t.voiceGender === 'female' ||
+        /female|woman|clara|isla|mary/i.test(String(t.voice || ''))
+      ) {
         unitFemale++;
         totalFemale++;
       } else {

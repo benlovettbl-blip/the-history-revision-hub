@@ -2028,6 +2028,141 @@
         "question": "How does an architectural floorplan help historians prove the White Tower served as a royal palace as well as a fortress?"
       },
       "audioHash": "4a269babfa26"
+    },
+    "aqanorm_pc_02_battle_abbey": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Modern British (30s)",
+      "voiceKey": "rev_female_modern_gb",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "he_2027_battle_abbey_pd"
+      ],
+      "title": "Battle Abbey After the Monastery Fell",
+      "eyebrow": "19th-Century Engraving · Built on 1066 Battlefield",
+      "image": "/images/aqa_norman_england/he_2027_battle_abbey_pd.jpg",
+      "audio": "/audio/source_tours/aqanorm_pc_02_battle_abbey.mp3",
+      "audioHash": "621abac2f94fff5a",
+      "credit": "19th-century engraving of Battle Abbey, East Sussex · Public Domain",
+      "durationSec": 31.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Built Over a Battlefield",
+          "startSec": 0,
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "Duke William vowed to build a great monastery right on the ridge where King Harold fell — turning victory over England into a lasting stone monument to God’s favour."
+        },
+        {
+          "id": "b2",
+          "label": "2. Arches Beneath a Mansion",
+          "startSec": 10.2,
+          "scale": 1.7,
+          "originX": 52,
+          "originY": 66,
+          "subtitle": "Look closely along the ground floor. Those pointed medieval cloister arches survived even after Henry the Eighth dissolved the abbey and nobles turned the site into a private country house."
+        },
+        {
+          "id": "b3",
+          "label": "3. Victorian Strollers",
+          "startSec": 20.8,
+          "scale": 1.75,
+          "originX": 78,
+          "originY": 80,
+          "subtitle": "Down in the neat walled garden, two Victorian visitors stroll beside a gardener’s watering can — showing how layers of history stack atop one another across nine centuries."
+        }
+      ]
+    },
+    "aqanorm_pc_03_odo_feast": {
+      "mode": "source_tour",
+      "voice": "Brother Aldwin (Winchester Chronicler)",
+      "voiceKey": "domesday_monk_aldwin",
+      "voiceGender": "male",
+      "matchImageSubstrings": [
+        "l09_bayeux_odo_blessing"
+      ],
+      "title": "Bishop Odo Blesses the Norman Feast",
+      "eyebrow": "Bayeux Tapestry · c. 1070s",
+      "image": "/images/aqa_norman_england/l09_bayeux_odo_blessing.jpg",
+      "audio": "/audio/source_tours/aqanorm_pc_03_odo_feast.mp3",
+      "audioHash": "3081956bd1585e49",
+      "credit": "Bayeux Tapestry, Scene 43 (public domain reproduction)",
+      "durationSec": 49.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Read the Stitched Latin",
+          "startSec": 0,
+          "scale": 1.7,
+          "originX": 58,
+          "originY": 26,
+          "subtitle": "Stitched right above the guests’ heads are the Latin words explaining this feast: And here the bishop blesses the food and drink. Before battle, William wants God unmistakably on his side."
+        },
+        {
+          "id": "b2",
+          "label": "2. Odo at the Centre Table",
+          "startSec": 16.7,
+          "scale": 1.8,
+          "originX": 48,
+          "originY": 46,
+          "subtitle": "Look for William’s half-brother Bishop Odo raising a bowl in the middle, while a servant slips beneath the curving table carrying bowls and fish straight off the spit."
+        },
+        {
+          "id": "b3",
+          "label": "3. Drinking Horn on the Left",
+          "startSec": 31.8,
+          "scale": 1.85,
+          "originX": 20,
+          "originY": 42,
+          "subtitle": "Off to the left, a Norman raises a curved drinking horn beneath the word Prandium — breakfast or midday meal — showing the calm confidence stitched into the tapestry by its winners."
+        }
+      ]
+    },
+    "aqanorm_pc_08_wareham_burh": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Educated Scottish (30s)",
+      "voiceKey": "rev_female_scottish_gb",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "l08_wareham_burh"
+      ],
+      "title": "The Earth Walls of Wareham",
+      "eyebrow": "Anglo-Saxon Burh Ramparts · Dorset",
+      "image": "/images/aqa_norman_england/l08_wareham_burh.jpg",
+      "audio": "/audio/source_tours/aqanorm_pc_08_wareham_burh.mp3",
+      "audioHash": "7c3c2c6325ef6a04",
+      "credit": "Wareham town ramparts photograph · Public Domain / CC0",
+      "durationSec": 33,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Grass Covering Old Strength",
+          "startSec": 0,
+          "scale": 1.5,
+          "originX": 48,
+          "originY": 56,
+          "subtitle": "At first glance it looks like quiet green parkland. Yet this steep earth bank was part of an Anglo-Saxon burh — a fortified town built under King Alfred to stop Viking raids."
+        },
+        {
+          "id": "b2",
+          "label": "2. Before Stone Castles",
+          "startSec": 12.6,
+          "scale": 1.65,
+          "originX": 70,
+          "originY": 52,
+          "subtitle": "Long before the Normans raised stone keeps, Saxons defended whole communities behind earth ditches topped with timber palisades — protecting markets, mints, and refugees together."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Survived 1066",
+          "startSec": 22.4,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "William built a Norman castle inside Wareham’s existing walls, proving that Norman control relied just as much on taking over Anglo-Saxon foundations as replacing them."
+        }
+      ]
     }
   }
 }

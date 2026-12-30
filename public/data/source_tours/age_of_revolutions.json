@@ -2272,6 +2272,150 @@
           "subtitle": "Her quiet family portrait reminds us that suffrage campaigners lived full lives beyond prison hunger strikes—continuing to campaign against fascism abroad."
         }
       ]
+    },
+    "aor_pc_01_tennis_court_oath": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Male — Modern British (30s)",
+      "voiceKey": "rev_male_modern_gb",
+      "voiceGender": "male",
+      "matchImageSubstrings": [
+        "l01_b3_tennis_court_oath_1789"
+      ],
+      "title": "The Tennis Court Oath, June 1789",
+      "eyebrow": "Drawing & Study · Jacques-Louis David",
+      "image": "/images/age_of_revolutions/l01_b3_tennis_court_oath_1789.jpg",
+      "audio": "/audio/source_tours/aor_pc_01_tennis_court_oath.mp3",
+      "audioHash": "0dc7f29986f0112c",
+      "credit": "Jacques-Louis David, The Tennis Court Oath · Public Domain",
+      "durationSec": 28.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wind of Revolution",
+          "startSec": 0,
+          "scale": 1.7,
+          "originX": 28,
+          "originY": 22,
+          "subtitle": "Look straight up to the high windows. Violent curtains billow inward across an indoor real-tennis court as spectators cling to the ledges to watch history break open."
+        },
+        {
+          "id": "b2",
+          "label": "2. One Raised Right Hand",
+          "startSec": 9.3,
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 40,
+          "subtitle": "Locked out of their meeting hall by the king’s guards, deputies crowd round Jean-Sylvain Bailly standing on a table — swearing never to disband until France wins a constitution."
+        },
+        {
+          "id": "b3",
+          "label": "3. Embracing Across Divides",
+          "startSec": 19.2,
+          "scale": 1.8,
+          "originX": 46,
+          "originY": 82,
+          "subtitle": "Down in front, a Catholic monk, a Protestant pastor, and a citizen clasp hands together — David’s hopeful dream of unity before terror divided the revolutionaries."
+        }
+      ]
+    },
+    "aor_pc_07_canary_girls": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Curator Dialogue",
+      "voiceKey": "rev_female_modern_gb",
+      "voiceGender": "mixed",
+      "matchImageSubstrings": [
+        "l07_b1_canary_girls_1917"
+      ],
+      "title": "Inside the Shell Shed at Chilwell",
+      "eyebrow": "Official Photograph · 1917",
+      "image": "/images/age_of_revolutions/l07_b1_canary_girls_1917.jpg",
+      "audio": "/audio/source_tours/aor_pc_07_canary_girls.mp3",
+      "audioHash": "0260e0c205a76240",
+      "credit": "Imperial War Museum archival photo, Chilwell Filling Factory · Public Domain",
+      "durationSec": 29.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Sea of Artillery Shells",
+          "speaker": "Curator",
+          "voiceKey": "rev_female_modern_gb",
+          "startSec": 0,
+          "durSec": 8.08,
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 78,
+          "subtitle": "Stare across that floor for a second — row after endless row of painted iron shells stretching right out of focus toward the back wall."
+        },
+        {
+          "id": "b2",
+          "label": "2. Suspended Over Their Heads",
+          "speaker": "Witness Voice",
+          "voiceKey": "ww1_british_woman",
+          "startSec": 8.08,
+          "durSec": 12.04,
+          "scale": 1.75,
+          "originX": 30,
+          "originY": 30,
+          "subtitle": "Three young women stand calmly inside that sea of metal lifting shells onto overhead hooks. Filling explosives risked deadly blasts every single shift."
+        },
+        {
+          "id": "b3",
+          "label": "3. Earning the Case for Votes",
+          "speaker": "Curator",
+          "voiceKey": "rev_female_modern_gb",
+          "startSec": 20.12,
+          "durSec": 9.44,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Working alongside millions of women across wartime Britain, their visible courage helped sweep away old excuses against women’s political rights."
+        }
+      ]
+    },
+    "aor_pc_08_equal_franchise_1928": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Educated Scottish (30s)",
+      "voiceKey": "rev_female_scottish_gb",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "l07_b5_equal_franchise_postcard_1928"
+      ],
+      "title": "Celebrating Equal Franchise, July 1928",
+      "eyebrow": "Printed Postcard · 2 July 1928",
+      "image": "/images/age_of_revolutions/l07_b5_equal_franchise_postcard_1928.jpg",
+      "audio": "/audio/source_tours/aor_pc_08_equal_franchise_1928.mp3",
+      "audioHash": "3f977bdfbba57bc5",
+      "credit": "Printed celebratory postcard, 2 July 1928 · Public Domain",
+      "durationSec": 31.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Four Smiles in an Open Car",
+          "startSec": 0,
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 28,
+          "subtitle": "No angry police lines here — just four radiant suffragists riding through London in an open-top touring car the very afternoon the Equal Franchise Act became law."
+        },
+        {
+          "id": "b2",
+          "label": "2. Read the Caption Below",
+          "startSec": 10.4,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 94,
+          "subtitle": "Right beneath the running board, the printed label names Dame Millicent Fawcett alongside family and fellow campaigners — decades after she first petitioned Parliament."
+        },
+        {
+          "id": "b3",
+          "label": "3. Equal at Twenty-One",
+          "startSec": 19.6,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "From two July nineteen twenty-eight onwards, British women finally held the exact same voting right as men at age twenty-one — closing a campaign spanning more than sixty years."
+        }
+      ]
     }
   }
 }

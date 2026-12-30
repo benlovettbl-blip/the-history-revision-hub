@@ -1050,6 +1050,150 @@
         }
       ],
       "audioHash": "afe4510f0781"
+    },
+    "ks2rom_pc_06_temple_vesta": {
+      "mode": "source_tour",
+      "voice": "KS2 Primary Storyteller (Female)",
+      "voiceKey": "ks2_storyteller_female",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "rome_temple_vesta"
+      ],
+      "title": "The Round Temple of Vesta",
+      "eyebrow": "Roman Forum · Ancient Marble",
+      "image": "/images/ocr_ancient/rome_temple_vesta.jpg",
+      "audio": "/audio/source_tours/ks2rom_pc_06_temple_vesta.mp3",
+      "audioHash": "d5256681fcc88f6a",
+      "credit": "Temple of Vesta ruins, Roman Forum · Public Domain / CC0",
+      "durationSec": 34.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Circle of White Marble",
+          "startSec": 0,
+          "scale": 1.65,
+          "originX": 40,
+          "originY": 36,
+          "subtitle": "Most Roman temples were long rectangles. This little marble temple was built as a round circle instead! It looked like the cosy round huts of Rome’s very first settlers."
+        },
+        {
+          "id": "b2",
+          "label": "2. Guarding the Sacred Fire",
+          "startSec": 12.9,
+          "scale": 1.75,
+          "originX": 42,
+          "originY": 64,
+          "subtitle": "Inside its stone ring burned a tiny sacred flame that was never allowed to go out. Young women called Vestal Virgins watched that fire day and night."
+        },
+        {
+          "id": "b3",
+          "label": "3. Old and New Together",
+          "startSec": 25,
+          "scale": 1.15,
+          "originX": 60,
+          "originY": 46,
+          "subtitle": "Look right behind the broken marble columns. Tall brick churches and city bells grew up right beside ancient Rome!"
+        }
+      ]
+    },
+    "ks2rom_pc_07_cloaca_maxima": {
+      "mode": "source_tour",
+      "voice": "KS2 Primary Storyteller (Male)",
+      "voiceKey": "ks2_storyteller_male",
+      "voiceGender": "male",
+      "matchImageSubstrings": [
+        "rome_cloaca_maxima"
+      ],
+      "title": "Rome’s Giant Underground Drain",
+      "eyebrow": "Roman Engineering · River Tiber",
+      "image": "/images/ocr_ancient/rome_cloaca_maxima.jpg",
+      "audio": "/audio/source_tours/ks2rom_pc_07_cloaca_maxima.mp3",
+      "audioHash": "7737a0c327b3d21d",
+      "credit": "Mouth of the Cloaca Maxima on the River Tiber · Public Domain / CC0",
+      "durationSec": 35.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. An Arch by the Water",
+          "startSec": 0,
+          "scale": 1.6,
+          "originX": 56,
+          "originY": 40,
+          "subtitle": "See that huge dark half-circle right above the muddy water? It is the outlet of one of the oldest sewers on earth — the Cloaca Maxima!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Keeping Rome Dry",
+          "startSec": 11.7,
+          "scale": 1.75,
+          "originX": 58,
+          "originY": 62,
+          "subtitle": "Over two thousand five hundred years ago, Roman builders drained wet marshes so crowds could gather in the Forum. Dirty rainwater and waste rushed straight out into the River Tiber."
+        },
+        {
+          "id": "b3",
+          "label": "3. Still Standing Today",
+          "startSec": 25.3,
+          "scale": 1.25,
+          "originX": 16,
+          "originY": 28,
+          "subtitle": "Cars rumble over a modern bridge right beside it. Yet that strong curved Roman stone arch still holds up the street above!"
+        }
+      ]
+    },
+    "ks2rom_pc_08_roman_senate": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Curator Dialogue",
+      "voiceKey": "ks2_storyteller_female",
+      "voiceGender": "mixed",
+      "matchImageSubstrings": [
+        "c01_roman_senate_maccari"
+      ],
+      "title": "All Alone in the Roman Senate",
+      "eyebrow": "Fresco Painting · 1889",
+      "image": "/images/ocr_cleopatra/cinema/c01_roman_senate_maccari.jpg",
+      "audio": "/audio/source_tours/ks2rom_pc_08_roman_senate.mp3",
+      "audioHash": "34bf1990a3a136ac",
+      "credit": "Cesare Maccari, Cicero Denounces Catiline · Public Domain",
+      "durationSec": 34.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Speaking Out Loud",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "startSec": 0,
+          "durSec": 10.73,
+          "scale": 1.65,
+          "originX": 18,
+          "originY": 54,
+          "subtitle": "Look over on the left beside the curling smoke. That is Cicero, a famous Roman speaker, pointing angrily across the marble floor."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wait — Spot the Lonely Man!",
+          "speaker": "History Detective",
+          "voiceKey": "ks2_storyteller_male",
+          "startSec": 10.73,
+          "durSec": 10.62,
+          "scale": 1.8,
+          "originX": 86,
+          "originY": 62,
+          "subtitle": "Whoa — slide all the way to the right! One man sits totally by himself on an empty wooden bench. Everyone else shuffled away from him!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Words Instead of Swords",
+          "speaker": "Storyteller",
+          "voiceKey": "ks2_storyteller_female",
+          "startSec": 21.35,
+          "durSec": 12.74,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "His name was Catiline, accused of plotting against Rome. Without a single sword drawn, Cicero’s speech turned the whole room against him!"
+        }
+      ]
     }
   }
 }

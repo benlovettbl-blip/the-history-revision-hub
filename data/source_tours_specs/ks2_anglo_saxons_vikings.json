@@ -672,6 +672,82 @@
         "watchCue": "Compare the crowned king in the centre with the crowd on the right.",
         "question": "Norman winners paid for this embroidery years later. Why did they stitch anxious onlookers beside Harold’s coronation, right before Halley’s Comet appears in the next scene?"
       }
+    },
+    {
+      "id": "ks2asv_pc_02_bede",
+      "mode": "source_tour",
+      "voiceKey": "ks1_story_grandad",
+      "title": "The Venerable Bede at His Desk",
+      "eyebrow": "Illuminated Manuscript · 12th Century",
+      "image": "/images/callsigns/the-venerable-bede.jpg",
+      "credit": "Medieval illuminated manuscript portrait of Bede · Public Domain",
+      "matchImageSubstrings": [
+        "the-venerable-bede"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Clever Tools",
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 38,
+          "text": "Look right at Bede’s busy hands! He holds a feather quill in one hand to write. In his other hand sits a small knife to hold the page flat and scrape off ink slips!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Books by Candlelight",
+          "scale": 1.65,
+          "originX": 46,
+          "originY": 42,
+          "text": "Bede was a monk in Northumbria over a thousand years ago. He asked questions, checked old letters, and wrote down England’s early history so stories were never lost."
+        },
+        {
+          "id": "b3",
+          "label": "3. Real Gold Behind Him",
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 46,
+          "text": "Shiny gold leaf glows behind his head. That tells us medieval readers treasured Bede as one of the wisest teachers of his age."
+        }
+      ]
+    },
+    {
+      "id": "ks2asv_pc_06_wareham_burh",
+      "mode": "source_tour",
+      "voiceKey": "ks2_storyteller_female",
+      "title": "Alfred’s Earth Walls at Wareham",
+      "eyebrow": "Anglo-Saxon Burh · Dorset",
+      "image": "/units/ks2_anglo_saxons_vikings/assets/wareham_saxon_burh_walls.jpg",
+      "credit": "Wareham Saxon burh ramparts · Public Domain / CC0",
+      "matchImageSubstrings": [
+        "wareham_saxon_burh_walls"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Not Just a Grassy Hill",
+          "scale": 1.55,
+          "originX": 46,
+          "originY": 56,
+          "text": "It looks like a peaceful green bank for picnics! Really, this tall earth wall was built more than eleven hundred years ago to keep Viking raiders out."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wooden Walls on Top",
+          "scale": 1.65,
+          "originX": 70,
+          "originY": 52,
+          "text": "King Alfred built safe walled towns called burhs all across Wessex. Long wooden fences once stood along that grassy ridge while lookout guards watched the horizon."
+        },
+        {
+          "id": "b3",
+          "label": "3. Safe Places for Families",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Whenever dragon-ships appeared near the coast, nearby farmers hurried inside these earth walls with their families and animals!"
+        }
+      ]
     }
   ]
 }

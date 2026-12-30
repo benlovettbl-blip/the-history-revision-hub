@@ -34,7 +34,7 @@
         {
           "id": "b3",
           "label": "3. White Kitbags and High Hopes",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 70,
           "originY": 61,
           "text": "Clutching white canvas kitbags in everyday suits and flat caps, what persuaded these ordinary workers to leave home so eagerly?"
@@ -218,7 +218,7 @@
         {
           "id": "b1",
           "label": "1. The Sandbagged Parapet",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 42,
           "originY": 34,
           "text": "Open the British War Office’s 1914 trench manual. A rifleman stands on a neat earth fire-step, peering safely over a low sandbagged parapet."
@@ -266,7 +266,7 @@
         {
           "id": "b2",
           "label": "2. Ridges Above the Beach",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 46,
           "originY": 67,
           "text": "Look at the steep, tangled scrub rising straight from the water’s edge, where Ottoman defenders held the high ridges directly above them."
@@ -298,7 +298,7 @@
         {
           "id": "b1",
           "label": "1. The Rajput Plume",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 47,
           "originY": 33,
           "text": "Framed in gilded bronze, this hand-painted miniature depicts Maharaja Sir Pratap Singh of Idar, wearing a jewelled Rajput turban plume."
@@ -354,7 +354,7 @@
         {
           "id": "b3",
           "label": "3. Essential Yet Erased",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 83,
           "originY": 39,
           "text": "On the right, a British corporal supervises. Nearly 140,000 Chinese labourers kept Allied guns supplied, yet almost none appeared in post-war victory parades."
@@ -598,6 +598,203 @@
           "originX": 26,
           "originY": 91,
           "text": "At the child’s feet lies the Peace Treaty scroll, warning with eerie accuracy that today’s toddlers would fight another war by 1940."
+        }
+      ]
+    },
+    {
+      "id": "gw2_pc_02_garhwal_rifles",
+      "mode": "source_tour",
+      "voiceKey": "ww1_indian_sepoy",
+      "title": "The 39th Garhwal Rifles in France",
+      "eyebrow": "Archival Photograph · 1915",
+      "image": "/images/great_war_part2/gw2_gr2_garhwal_riflemen_france_1915.jpg",
+      "credit": "Imperial War Museum / Archival Photograph · Public Domain",
+      "matchImageSubstrings": [
+        "gw2_gr2_garhwal_riflemen_france_1915"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Four Men Against Brick",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 44,
+          "text": "Four mountain soldiers of the Thirty-Ninth Garhwal Rifles kneel steadily in front of shattered brick and broken glass, thousands of miles from their Himalayan homes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hats and Woollen Puttees",
+          "scale": 1.8,
+          "originX": 28,
+          "originY": 32,
+          "text": "Notice the broad slouch hats and tightly wound leg puttees beneath damp European skies. Over one million Indian troops sailed across oceans to fight along the Western Front and beyond."
+        },
+        {
+          "id": "b3",
+          "label": "3. Letters Carrying Two Worlds",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "text": "Their letters home spoke of freezing mud, deafening guns, and fierce loyalty to one another — reminding us that the First World War truly drew upon a global empire."
+        }
+      ]
+    },
+    {
+      "id": "gw2_pc_03_bwir_somme",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_scottish_gb",
+      "title": "British West Indies Regiment on the Somme",
+      "eyebrow": "Official Photograph · September 1916",
+      "image": "/images/great_war_part2/gw2_l3_b2_bwir_camp_somme_1916_q1202.jpg",
+      "credit": "Official War Office Photograph (Q1202) · Crown Copyright Expired",
+      "matchImageSubstrings": [
+        "gw2_l3_b2_bwir_camp_somme_1916_q1202"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Smiles Outside the Bell Tent",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 36,
+          "text": "Packed closely before a canvas bell tent, volunteers from across Jamaica, Trinidad, Barbados, and neighbouring islands smile proudly into the camera with rifles angled upward."
+        },
+        {
+          "id": "b2",
+          "label": "2. Unequal Roles Under Fire",
+          "scale": 1.7,
+          "originX": 22,
+          "originY": 66,
+          "text": "Yet official policy often restricted Caribbean troops on the Western Front to carrying shells, digging trenches, and hauling timber through mud — doing vital dangerous labour under artillery fire."
+        },
+        {
+          "id": "b3",
+          "label": "3. Remembering Global Service",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "More than fifteen thousand volunteered for the British West Indies Regiment. After the war, many returned home demanding fairer treatment and a stronger voice in their own future."
+        }
+      ]
+    },
+    {
+      "id": "gw2_pc_04_walter_tull",
+      "mode": "source_tour",
+      "voiceKey": "ww1_british_woman",
+      "title": "Second Lieutenant Walter Tull",
+      "eyebrow": "Studio Portrait · 1917",
+      "image": "/images/upgraded/ks3-empire-gw/gw2_l3_srcc_walter_tull_1917.jpg",
+      "credit": "Archival portrait of Walter Tull, Middlesex Regiment · Public Domain",
+      "matchImageSubstrings": [
+        "gw2_l3_srcc_walter_tull_1917"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look at the Collar Badges",
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 56,
+          "text": "Check the brass badges stitched onto his collar and the diagonal leather Sam Browne belt across his chest — the uniform of a commissioned British Army officer."
+        },
+        {
+          "id": "b2",
+          "label": "2. Breaking an Unwritten Rule",
+          "scale": 1.65,
+          "originX": 46,
+          "originY": 32,
+          "text": "Son of a Barbadian carpenter and orphaned young in London, Walter Tull became one of Britain’s first Black professional footballers before breaking official army rules to lead infantrymen into battle."
+        },
+        {
+          "id": "b3",
+          "label": "3. Praised for Cool Courage",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 46,
+          "text": "Commanders commended his bravery in Italy before he was killed on the Somme in nineteen eighteen — remembered with quiet respect ever since."
+        }
+      ]
+    },
+    {
+      "id": "gw2_pc_05_munition_girls",
+      "mode": "source_tour",
+      "voiceKey": "ww1_british_woman",
+      "title": "The Munition Girls at Kilnhurst",
+      "eyebrow": "Oil Painting · 1918",
+      "image": "/images/great_war_part2/gw2_l4_b3_forbes_the_munition_girls_1918.jpg",
+      "credit": "Stanhope Forbes, The Munition Girls · Public Domain",
+      "matchImageSubstrings": [
+        "gw2_l4_b3_forbes_the_munition_girls_1918"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "voiceKey": "ww1_british_woman",
+          "speaker": "Home Front Voice",
+          "label": "1. Stacking Heavy Steel",
+          "scale": 1.75,
+          "originX": 70,
+          "originY": 80,
+          "text": "Start down in the right corner. Two young women in headscarves push rows of heavy steel shell casings across the grease-slick table — work many insisted women could never handle."
+        },
+        {
+          "id": "b2",
+          "voiceKey": "ww1_british_tommy",
+          "speaker": "Soldier’s Eye",
+          "label": "2. Furnaces Behind Them",
+          "scale": 1.7,
+          "originX": 34,
+          "originY": 38,
+          "pauseAfterSec": 0.14,
+          "text": "Look back past that glowing furnace and giant steam hammer. Every shell we relied on at the front passed straight through hands just like these in roaring Yorkshire sheds."
+        },
+        {
+          "id": "b3",
+          "voiceKey": "ww1_british_woman",
+          "speaker": "Home Front Voice",
+          "label": "3. Work That Changed Britain",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Stanhope Forbes painted real factory shifts inside Kilnhurst Steelworks — proof of how wartime industry shattered old beliefs about what women could achieve."
+        }
+      ]
+    },
+    {
+      "id": "gw2_pc_07_big_four_paris",
+      "mode": "source_tour",
+      "voiceKey": "ww1_british_officer",
+      "title": "The Council of Four in Paris",
+      "eyebrow": "Official Photograph · May 1919",
+      "image": "/images/great_war_part2/gw2_l5_s2_big_four_paris_1919.jpg",
+      "credit": "US Signal Corps, Council of Four at Paris · Public Domain (17 U.S.C. § 105)",
+      "matchImageSubstrings": [
+        "gw2_l5_s2_big_four_paris_1919"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Four Men, One Doorway",
+          "scale": 1.5,
+          "originX": 24,
+          "originY": 34,
+          "text": "Standing outside Woodrow Wilson’s Paris residence: Britain’s Lloyd George listens on the left as Italy’s Vittorio Orlando wags a determined finger."
+        },
+        {
+          "id": "b2",
+          "label": "2. Clemenceau and Wilson",
+          "scale": 1.6,
+          "originX": 68,
+          "originY": 34,
+          "text": "On the right, stern French leader Georges Clemenceau faces forward beside a smiling American president — four statesmen carrying wildly different fears and promises."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Was Left Out?",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "text": "Notice who is missing from those stone steps: no German delegates, no Soviet leader, and no colonised peoples invited to decide their own borders."
         }
       ]
     }

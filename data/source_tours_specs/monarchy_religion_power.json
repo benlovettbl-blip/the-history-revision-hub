@@ -610,6 +610,82 @@
           "text": "Down below, five military panels on the left mirror five church panels on the right, capturing Britain’s century-long struggle over supreme power."
         }
       ]
+    },
+    {
+      "id": "mrp_pc_04_charles_commons",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_modern_gb",
+      "title": "Charles I Enters the House of Commons",
+      "eyebrow": "Sepia Oil Sketch · Depicting January 1642",
+      "image": "/images/ks3_mrp/mrp_l5_card_charles_i_house_of_commons_copley.jpg",
+      "credit": "John Singleton Copley, Charles I Demanding the Five Members (sketch) · Public Domain",
+      "matchImageSubstrings": [
+        "mrp_l5_card_charles_i_house_of_commons_copley"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. No King Allowed Inside",
+          "scale": 1.75,
+          "originX": 31,
+          "originY": 44,
+          "text": "In his hat on the left stands King Charles the First — breaking centuries of custom by marching armed soldiers into the elected House of Commons to arrest five outspoken critics."
+        },
+        {
+          "id": "b2",
+          "label": "2. Kneeling in Defiance",
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 56,
+          "text": "Right in front of him kneels Speaker William Lenthall. When Charles asked where the five men had fled, Lenthall famously replied that he had neither eyes to see nor tongue to speak except as the House directed."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sketched in One Colour",
+          "scale": 1.2,
+          "originX": 54,
+          "originY": 44,
+          "text": "Notice the dramatic light streaming through that tall window across packed benches — turning one afternoon’s failed arrest into the spark that pushed England toward Civil War."
+        }
+      ]
+    },
+    {
+      "id": "mrp_pc_07_trial_charles",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_scottish_gb",
+      "title": "The Trial of King Charles I",
+      "eyebrow": "Engraving · Depicting January 1649",
+      "image": "/images/monarchy_religion_power/trial_charles_i_westminster_1649.jpg",
+      "credit": "Engraving of the Trial of Charles I, Westminster Hall · Public Domain",
+      "matchImageSubstrings": [
+        "trial_charles_i_westminster_1649"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A King on the Witness Stand",
+          "scale": 1.75,
+          "originX": 32,
+          "originY": 45,
+          "text": "Look at that tall wide-brimmed hat left of centre. King Charles refuses to remove it for his accusers, flanked by parliamentary guards holding halberds and drawn swords."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crowds Packing the Balcony",
+          "scale": 1.65,
+          "originX": 52,
+          "originY": 24,
+          "text": "Lift your eyes to the wooden gallery overhead. Spectators crowd every rail to watch an unthinkable legal drama: a crowned monarch put on trial for treason against his own people."
+        },
+        {
+          "id": "b3",
+          "label": "3. Even the Tiny Dog",
+          "scale": 1.85,
+          "originX": 12,
+          "originY": 82,
+          "text": "Down in the shadows at the far left crouches a small dog beneath the soldiers’ boots — a quiet artist’s touch inside one of the loudest constitutional clashes in British history."
+        }
+      ]
     }
   ]
 }

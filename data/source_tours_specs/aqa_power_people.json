@@ -62,7 +62,7 @@
         {
           "id": "b1",
           "label": "1. Armed King on Horseback",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 46,
           "text": "Look closely at the brown beeswax impression: King John rides armed on horseback across England, projecting relentless warrior command over every baron."
@@ -146,7 +146,7 @@
         {
           "id": "b1",
           "label": "1. Boy King Rowed Out",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 30,
           "originY": 52,
           "text": "Spot fourteen-year-old King Richard II crowned inside the gilded royal barge, protected on open Thames water while London gates opened behind."
@@ -154,7 +154,7 @@
         {
           "id": "b2",
           "label": "2. Rebels Along the Bank",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 74,
           "originY": 60,
           "text": "Facing him stand Essex and Kent villagers beneath tall red English and royal banners—drawn cautiously by aristocratic chroniclers to look orderly yet threatening."
@@ -196,7 +196,7 @@
         {
           "id": "b2",
           "label": "2. Disciplined Host Marching",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 56,
           "originY": 68,
           "text": "Look along closed ranks of Yorkshire farmers, monks, and gentry stepping deliberately southward without looting villages along the road to Doncaster."
@@ -230,7 +230,7 @@
         {
           "id": "b1",
           "label": "1. Ermine Robes & Garter Collar",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 36,
           "text": "Fix on Charles I standing aloof in green velvet, white ermine, and the gold Garter collar—commissioned during eleven years without Parliament to radiate serene Divine Right."
@@ -280,7 +280,7 @@
         {
           "id": "b2",
           "label": "2. Fifty-Nine Wax Signatures",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 46,
           "originY": 72,
           "text": "Scan the clustered rows of signatures and crimson wax seals at the base—Oliver Cromwell signing third above hesitant regicides fearing future vengeance."
@@ -448,7 +448,7 @@
         {
           "id": "b2",
           "label": "2. Sea of Stovepipe Hats",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 24,
           "originY": 62,
           "text": "Examine orderly rows of artisans standing calmly in Sunday coats—contradicting Tory newspaper lies painting Chartists as violent incendiaries."
@@ -490,7 +490,7 @@
         {
           "id": "b2",
           "label": "2. Grimacing Young Princesses",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 74,
           "originY": 50,
           "text": "Over right sit their young princesses gagging on bitter cups—a cynical cartoonist twisting Britain’s real moral boycott of Caribbean slave sugar."
@@ -524,7 +524,7 @@
         {
           "id": "b1",
           "label": "1. Carved Twin Oval Plaques",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 34,
           "originY": 46,
           "text": "Read the weathered marble inscription honouring George Loveless, Dorset ploughman transported to Australia in 1834 for swearing an early farm union oath."
@@ -532,7 +532,7 @@
         {
           "id": "b2",
           "label": "2. Buried Far From Dorset",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 68,
           "originY": 48,
           "text": "Beside him lies his wife Elizabeth in Ontario, Canada—revealing why five pardoned Tolpuddle families emigrated when angry Dorset landlords blacklisted them."
@@ -566,7 +566,7 @@
         {
           "id": "b1",
           "label": "1. Giant Helmeted Bobbies",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 34,
           "originY": 48,
           "text": "Spot twenty huge burly London policemen huddled nervously behind wooden railings, exaggerating official male panic over Edith Garrud’s Suffragette self-defence classes."
@@ -650,7 +650,7 @@
         {
           "id": "b1",
           "label": "1. Official British Citizens Stamp",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 34,
           "originY": 32,
           "text": "Check the official London port stamp confirming Empire Windrush docked at Tilbury from Kingston on 22 June 1948 carrying legal British subjects."
@@ -658,7 +658,7 @@
         {
           "id": "b2",
           "label": "2. Nurses, Veterans & Trades",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 62,
           "originY": 66,
           "text": "Down typed rows wait carpenters, clerks, RAF servicemen, and nurses answering postwar Britain’s urgent calls to rebuild transport and the new NHS."
@@ -829,7 +829,7 @@
         {
           "id": "b1",
           "label": "1. Dropped Mitre & Raised Sword",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 30,
           "originY": 62,
           "text": "On the chequered flagstones kneels crimson-cloaked Archbishop Simon Sudbury beside his fallen mitre while an armoured rebel raises a long steel blade."
@@ -964,7 +964,7 @@
         {
           "id": "b1",
           "label": "1. The Gothic Gable on the Left",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 20,
           "originY": 56,
           "text": "Study the tall arched doorway on the left. Inside that ancient hall in January 1649, elected judges tried an anointed English King for treason."
@@ -972,7 +972,7 @@
         {
           "id": "b2",
           "label": "2. Coaches, Stalls & Bystanders",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 32,
           "originY": 84,
           "text": "Along the wide yard wait wooden market stalls and noble carriages—recorded in 1647 while Levellers demanded equal male votes at Putney."
@@ -1144,7 +1144,7 @@
         {
           "id": "b1",
           "label": "1. Old Thomas Clarkson’s Gesture",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 32,
           "originY": 36,
           "text": "Standing under tall classical pillars raises eighty-year-old Thomas Clarkson, addressing abolitionists after fifty years of collecting slave-ship shackles, petitions, and boycotts."
@@ -1323,7 +1323,7 @@
         {
           "id": "b1",
           "label": "1. Wire Fence & Winter Mud",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 84,
           "originY": 32,
           "text": "Scan up that tall angled barbed-wire perimeter fence cutting across rainy Berkshire woodland where American nuclear cruise missiles were due to arrive."
@@ -1368,7 +1368,7 @@
         {
           "id": "b1",
           "label": "1. Steel Turrets Down Whitehall",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 38,
           "originY": 56,
           "text": "A dark British Army Peerless armoured car rolls past classical Whitehall buildings with twin steel turrets open and solid tyres pounding empty streets."
@@ -1376,7 +1376,7 @@
         {
           "id": "b2",
           "label": "2. Troops Escorting Convoys",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 88,
           "originY": 56,
           "text": "Behind it follow two more armoured vehicles on standby in May 1926, guarding food lorries manned by university students and middle-class volunteers."
@@ -1420,7 +1420,7 @@
         {
           "id": "b2",
           "label": "2. Helmeted Britannia & Emblems",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 64,
           "originY": 44,
           "text": "Resting beside a round shield sits helmeted Britannia offering an olive branch beneath English rose, Scottish thistle, and maritime crest symbols."
@@ -1477,6 +1477,120 @@
           "originX": 58,
           "originY": 78,
           "text": "Today’s public memorial square recalls both the 1948 Windrush pioneers and how the 1981 Brixton crisis forced Lord Scarman to overhaul policing rules."
+        }
+      ]
+    },
+    {
+      "id": "aqapp_pc_05_matchgirls",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_modern_gb",
+      "title": "The Matchgirls’ Strike Committee, 1888",
+      "eyebrow": "Archival Photograph · July 1888",
+      "image": "/images/aqa_power_people/l12_b3_matchgirls_committee_1888.jpg",
+      "credit": "Bryant & May Matchgirls Strike Committee, 1888 · Public Domain",
+      "matchImageSubstrings": [
+        "l12_b3_matchgirls_committee_1888"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Teenage Strikers Stare Back",
+          "scale": 1.55,
+          "originX": 46,
+          "originY": 76,
+          "text": "Meet the young women who defied one of London’s biggest factory bosses. In worn shawls and dark aprons, they walked out of Bryant and May over toxic phosphorus fumes and cruel wage fines."
+        },
+        {
+          "id": "b2",
+          "label": "2. Allies at the Rail",
+          "scale": 1.75,
+          "originX": 52,
+          "originY": 30,
+          "text": "Standing behind the wooden barrier are journalist Annie Besant holding open papers beside Herbert Burrows — helping turn a local dispute into a national newspaper storm."
+        },
+        {
+          "id": "b3",
+          "label": "3. Victory Without a Big Union",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "text": "They won back sacked workers and scrapped unfair fines — sparking a wave of new unionism among Britain’s lowest-paid labourers."
+        }
+      ]
+    },
+    {
+      "id": "aqapp_pc_07_monet_parliament",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_scottish_gb",
+      "title": "Monet’s Houses of Parliament in Fog",
+      "eyebrow": "Oil on Canvas · 1902",
+      "image": "/images/migrants_britain/cinema/mb_l13_monet_parliament_1902.jpg",
+      "credit": "Claude Monet, Houses of Parliament, Sunset · Public Domain",
+      "matchImageSubstrings": [
+        "mb_l13_monet_parliament_1902"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fiery Smoke Above Stone",
+          "scale": 1.65,
+          "originX": 68,
+          "originY": 36,
+          "text": "Look at those blazing coral-pink clouds swirling around Victoria Tower. French painter Claude Monet painted Westminster over and over in thick London coal fog — turning power itself into shifting shadow."
+        },
+        {
+          "id": "b2",
+          "label": "2. Melting Into Water",
+          "scale": 1.7,
+          "originX": 34,
+          "originY": 68,
+          "text": "Below, the River Thames mirrors purples and amber in broken brushstrokes. Even Britain’s proudest seat of government looks fleeting inside industrial smog."
+        },
+        {
+          "id": "b3",
+          "label": "3. Signed in 1902",
+          "scale": 1.25,
+          "originX": 16,
+          "originY": 90,
+          "text": "Right in the bottom corner sits Monet’s quiet signature: nineteen oh two — the very decade suffragettes began chaining themselves outside those shadowed stone gates demanding a voice."
+        }
+      ]
+    },
+    {
+      "id": "aqapp_pc_08_tillett_wilkinson",
+      "mode": "source_tour",
+      "voiceKey": "rev_male_northern_gb",
+      "title": "Ben Tillett and Ellen Wilkinson, 1926",
+      "eyebrow": "Archival Photograph · May 1926",
+      "image": "/images/aqa_power_people/l15_s1_tillett_wilkinson_1926.jpg",
+      "credit": "National Photo Company / Archival portrait · Public Domain",
+      "matchImageSubstrings": [
+        "l15_s1_tillett_wilkinson_1926"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Veteran of the Docks",
+          "scale": 1.65,
+          "originX": 32,
+          "originY": 34,
+          "text": "On the left stands Ben Tillett clutching a white straw hat — veteran organiser of the great eighteen eighty-nine London Dock Strike, now a familiar voice inside Labour politics."
+        },
+        {
+          "id": "b2",
+          "label": "2. Red Ellen Steps Forward",
+          "scale": 1.7,
+          "originX": 66,
+          "originY": 40,
+          "text": "Smiling beside him is Ellen Wilkinson — one of Britain’s earliest women MPs, fiercely championing miners and working families throughout the nineteen twenties General Strike and Jarrow March."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Generations Side by Side",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 46,
+          "text": "Together in one frame, Victorian street protests and twentieth-century Parliament stand shoulder to shoulder — showing how long the road to labour representation ran."
         }
       ]
     }

@@ -18,7 +18,7 @@ import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { expandBritishDatesForSpeech } from './spoken_date_normalizer.mjs';
-import { resolveGeminiApiKey, ensureHouseVoiceId } from './studio_voice_registry.mjs';
+import { resolveGeminiApiKey, ensureHouseVoiceId, ALL_STUDIO_VOICES } from './studio_voice_registry.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -198,7 +198,7 @@ function getDurationSec(filePath) {
   );
 }
 
-async function compileBeatsToMp3({ apiKey, maleId, femaleId, id, outMp3Name, beats, defaultVoice, defaultStyle, finalPad }) {
+async function compileBeatsToMp3({ apiKey, voiceIdMap, id, outMp3Name, beats, defaultVoice, defaultStyle, finalPad }) {
   const outMp3Path = path.join(AUDIO_DIR, outMp3Name);
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), `hrh-gal-${id}-`));
   try {
@@ -210,7 +210,7 @@ async function compileBeatsToMp3({ apiKey, maleId, femaleId, id, outMp3Name, bea
     let usedEdgeFallback = false;
     const beatMeta = beats.map((beat, idx) => {
       const vKey = beat.voiceKey || defaultVoice || 'female_historian';
-      const vId = vKey === 'male_historian' ? maleId : femaleId;
+      const vId = voiceIdMap?.get(vKey) || voiceIdMap?.get('female_historian');
       const style = beat.style || defaultStyle || 'engaging British art critic';
       const beatHash = crypto
         .createHash('sha256')
@@ -263,12 +263,14 @@ async function compileBeatsToMp3({ apiKey, maleId, femaleId, id, outMp3Name, bea
         };
         await Promise.all(Array.from({ length: Math.min(3, missingJobs.length) }, () => runWorker()));
         if (batchFallback.length) {
-          const maleJobs = batchFallback.filter((j) => j.vKey === 'male_historian');
-          const femaleJobs = batchFallback.filter((j) => j.vKey !== 'male_historian');
-          await Promise.all([
-            runBatchForBeats(apiKey, maleId, maleJobs),
-            runBatchForBeats(apiKey, femaleId, femaleJobs),
-          ]);
+          const byVoice = new Map();
+          for (const j of batchFallback) {
+            if (!byVoice.has(j.vKey)) byVoice.set(j.vKey, []);
+            byVoice.get(j.vKey).push(j);
+          }
+          await Promise.all(
+            [...byVoice.entries()].map(([vk, jobs]) => runBatchForBeats(apiKey, voiceIdMap.get(vk), jobs))
+          );
         }
       }
     }
@@ -402,9 +404,12 @@ const ONLY_TOUR_IDS = ONLY_ARG
 const VERSION_ARG = process.argv.find((a) => a.startsWith('--ver='));
 const MAIN_VER = VERSION_ARG ? VERSION_ARG.slice('--ver='.length).trim() : 'v7';
 
-function collectBeatJob(beat, defaultVoice, defaultStyle, maleId, femaleId) {
+function collectBeatJob(beat, defaultVoice, defaultStyle, voiceIdMap) {
   const vKey = beat.voiceKey || defaultVoice || 'female_historian';
-  const vId = vKey === 'male_historian' ? maleId : femaleId;
+  if (!ALL_STUDIO_VOICES[vKey]) {
+    throw new Error(`Unknown gallery voiceKey: ${vKey}`);
+  }
+  const vId = voiceIdMap.get(vKey);
   const style = beat.style || defaultStyle || 'engaging British art critic';
   const beatHash = crypto
     .createHash('sha256')
@@ -415,17 +420,16 @@ function collectBeatJob(beat, defaultVoice, defaultStyle, maleId, femaleId) {
   return { vKey, vId, style, text: beat.text, cachedRawWav };
 }
 
-async function prewarmAllMissingBeatsViaBatch(apiKey, maleId, femaleId, spec) {
+async function prewarmAllMissingBeatsViaBatch(apiKey, voiceIdMap, spec) {
   const seen = new Set();
-  const maleJobs = [];
-  const femaleJobs = [];
+  const byVoice = new Map();
   const enqueue = (beat, defaultVoice, defaultStyle) => {
-    const job = collectBeatJob(beat, defaultVoice, defaultStyle, maleId, femaleId);
+    const job = collectBeatJob(beat, defaultVoice, defaultStyle, voiceIdMap);
     if (seen.has(job.cachedRawWav)) return;
     if (fs.existsSync(job.cachedRawWav) && fs.statSync(job.cachedRawWav).size >= 4000) return;
     seen.add(job.cachedRawWav);
-    if (job.vKey === 'male_historian') maleJobs.push(job);
-    else femaleJobs.push(job);
+    if (!byVoice.has(job.vKey)) byVoice.set(job.vKey, []);
+    byVoice.get(job.vKey).push(job);
   };
   for (const tour of spec.tours || []) {
     for (const b of tour.beats || []) enqueue(b, tour.voiceKey, tour.styleSuffix);
@@ -435,32 +439,21 @@ async function prewarmAllMissingBeatsViaBatch(apiKey, maleId, femaleId, spec) {
       }
     }
   }
-  const totalMissing = maleJobs.length + femaleJobs.length;
+  const totalMissing = [...byVoice.values()].reduce((a, b) => a + b.length, 0);
   if (!totalMissing) {
     console.log('✅ All gallery beat WAVs are already cached ($0.00).');
     return;
   }
-  console.log(`🚀 Global Batch Pre-warm: ${totalMissing} beats (${maleJobs.length} male, ${femaleJobs.length} female) in 2 parallel batches...`);
-  await Promise.all([
-    runBatchForBeats(apiKey, maleId, maleJobs),
-    runBatchForBeats(apiKey, femaleId, femaleJobs),
-  ]);
+  console.log(`🚀 Global Batch Pre-warm: ${totalMissing} beats across ${byVoice.size} voice(s) in parallel batches...`);
+  await Promise.all(
+    [...byVoice.entries()].map(([vk, jobs]) => runBatchForBeats(apiKey, voiceIdMap.get(vk), jobs))
+  );
   console.log('✅ Global Batch Pre-warm complete!');
 }
 
 async function main() {
   let apiKey = null;
-  let maleId = null;
-  let femaleId = null;
-  if (!USE_EDGE_FALLBACK) {
-    apiKey = resolveGeminiApiKey();
-    if (!apiKey) throw new Error('Missing GEMINI_API_KEY.');
-    maleId = await ensureHouseVoiceId(apiKey, 'male_historian');
-    femaleId = await ensureHouseVoiceId(apiKey, 'female_historian');
-  } else {
-    console.log('🎙️  Edge Neural TTS Fallback mode enabled (en-GB-SoniaNeural / en-GB-RyanNeural, separate cache).');
-  }
-
+  const voiceIdMap = new Map();
   const spec = JSON.parse(fs.readFileSync(SPEC_PATH, 'utf8'));
   fs.mkdirSync(AUDIO_DIR, { recursive: true });
   fs.mkdirSync(BEAT_CACHE_DIR, { recursive: true });
@@ -472,8 +465,28 @@ async function main() {
     throw new Error(`Tour(s) not found in spec: ${[...ONLY_TOUR_IDS].join(', ')}`);
   }
 
+  if (!USE_EDGE_FALLBACK) {
+    apiKey = resolveGeminiApiKey();
+    if (!apiKey) throw new Error('Missing GEMINI_API_KEY.');
+    const neededKeys = new Set(['male_historian', 'female_historian']);
+    for (const t of targetTours) {
+      if (t.voiceKey) neededKeys.add(t.voiceKey);
+      for (const b of t.beats || []) if (b.voiceKey) neededKeys.add(b.voiceKey);
+      if (t.painterTrack) {
+        if (t.painterTrack.voiceKey) neededKeys.add(t.painterTrack.voiceKey);
+        for (const pb of t.painterTrack.beats || []) if (pb.voiceKey) neededKeys.add(pb.voiceKey);
+      }
+    }
+    for (const vk of neededKeys) {
+      if (!ALL_STUDIO_VOICES[vk]) throw new Error(`Unknown gallery voiceKey: ${vk}`);
+      voiceIdMap.set(vk, await ensureHouseVoiceId(apiKey, vk));
+    }
+  } else {
+    console.log('🎙️  Edge Neural TTS Fallback mode enabled (en-GB-SoniaNeural / en-GB-RyanNeural, separate cache).');
+  }
+
   if (FORCE_BATCH && !USE_EDGE_FALLBACK) {
-    await prewarmAllMissingBeatsViaBatch(apiKey, maleId, femaleId, { tours: targetTours });
+    await prewarmAllMissingBeatsViaBatch(apiKey, voiceIdMap, { tours: targetTours });
   }
 
   const existingOut = fs.existsSync(OUT_JSON_PATH)
@@ -485,8 +498,7 @@ async function main() {
     console.log(`🎙️  Compiling Main Story: ${tour.id} (${tour.beats.length} beats)...`);
     const mainRes = await compileBeatsToMp3({
       apiKey,
-      maleId,
-      femaleId,
+      voiceIdMap,
       id: tour.id,
       outMp3Name: `${tour.id}_${MAIN_VER}.mp3`,
       beats: tour.beats,
@@ -504,8 +516,7 @@ async function main() {
       console.log(`🎨  Compiling Meet the Painter: ${tour.painterTrack.id}...`);
       const pRes = await compileBeatsToMp3({
         apiKey,
-        maleId,
-        femaleId,
+        voiceIdMap,
         id: tour.painterTrack.id,
         outMp3Name: `${tour.painterTrack.id}_v2.mp3`,
         beats: tour.painterTrack.beats,

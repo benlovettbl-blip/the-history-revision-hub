@@ -1,0 +1,119 @@
+{
+  "unitId": "medieval_england",
+  "tours": [
+    {
+      "id": "med_pc_03_becket_leaves",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_modern_gb",
+      "title": "Becket Confronts Two Kings",
+      "eyebrow": "Illuminated Chronicle · c. 1220–40",
+      "image": "/images/medieval_england/source_c_becket_excommunicates_kings.jpg",
+      "credit": "Matthew Paris circle, The Becket Leaves · Public Domain",
+      "matchImageSubstrings": [
+        "source_c_becket_excommunicates_kings"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Split Down the Middle",
+          "scale": 1.5,
+          "originX": 49,
+          "originY": 50,
+          "text": "A bright wavy border chops this manuscript straight in two — showing Thomas Becket’s clash with royal power playing out like twin comic-book panels."
+        },
+        {
+          "id": "b2",
+          "label": "2. Left Panel: Reading Out",
+          "scale": 1.75,
+          "originX": 16,
+          "originY": 36,
+          "text": "On the left, Becket wears his tall bishop’s mitre and lifts a book aloud as churchmen lean forward gesturing in alarm."
+        },
+        {
+          "id": "b3",
+          "label": "3. Right Panel: Challenging Crowns",
+          "scale": 1.7,
+          "originX": 80,
+          "originY": 36,
+          "text": "Cross the wavy bar and Becket waves a Latin scroll straight at Henry the Second and his crowned son — proof that a clash between Church and Crown risked tearing the whole kingdom apart."
+        }
+      ]
+    },
+    {
+      "id": "med_pc_04_john_ball_march",
+      "mode": "source_tour",
+      "voiceKey": "rev_male_northern_gb",
+      "title": "John Ball and Wat Tyler Lead the Rebels",
+      "eyebrow": "Illuminated Chronicle · c. 1470s",
+      "image": "/images/medieval_england/source_c_john_ball_preaching.jpg",
+      "credit": "Jean Froissart, Chronicles (Harley MS) · Public Domain",
+      "matchImageSubstrings": [
+        "source_c_john_ball_preaching"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Named on the Parchment",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 48,
+          "text": "Zoom right onto the hooded rider’s brown cloak. Tiny black ink reads John Ball — the radical priest who asked who was a gentleman when Adam delved and Eve span."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wat Tyler on the Left",
+          "scale": 1.8,
+          "originX": 14,
+          "originY": 60,
+          "text": "Over in red stands Wat Tyler, labelled beside rows of heavily armed villagers carrying the Cross of Saint George — trying to look loyal to the young king, not like traitors."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Painted This?",
+          "scale": 1.25,
+          "originX": 76,
+          "originY": 30,
+          "text": "Remember, this chronicle was illustrated for rich nobles nearly a century later — notice the tidy brick wall and neat rows of soldiers making ordinary rebels look strangely grand."
+        }
+      ]
+    },
+    {
+      "id": "med_pc_07_becket_chasse",
+      "mode": "source_tour",
+      "voiceKey": "domesday_grandma_saxon",
+      "title": "The Enamel Casket of Thomas Becket",
+      "eyebrow": "Limoges Reliquary · c. 1190",
+      "image": "/images/medieval_england/source_e_becket_limoges_chasse.jpg",
+      "credit": "Limoges gilt-copper & champlevé enamel reliquary · Public Domain",
+      "matchImageSubstrings": [
+        "source_e_becket_limoges_chasse"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cobalt Blue and Gold",
+          "scale": 1.65,
+          "originX": 54,
+          "originY": 68,
+          "text": "This small jewel-bright chest was built to hold precious relics of Thomas Becket. On the lower panel, armed knights raise bright gold swords directly in front of the cathedral altar."
+        },
+        {
+          "id": "b2",
+          "label": "2. Up Into the Roof",
+          "scale": 1.7,
+          "originX": 50,
+          "originY": 24,
+          "text": "Lift your eyes to the sloping lid above: kneeling angels cradle Becket’s soul in a cloth and lift it toward heaven, turning a brutal murder into a saint’s triumph."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Pilgrims Paid",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Crafted in southern France only twenty years after his death, objects like this carried the story of Canterbury right across Europe — and showed how swiftly King Henry lost the battle for public opinion."
+        }
+      ]
+    }
+  ]
+}

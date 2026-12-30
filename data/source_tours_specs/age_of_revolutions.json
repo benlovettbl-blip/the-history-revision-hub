@@ -937,6 +937,127 @@
           "text": "Glance toward the 1918 London imprint and British Library of Political Science stamp below. Even in this landmark law, women faced an age-thirty and property bar—leaving young twenty-something Canary Girls shut out until the Equal Franchise Act of July 1928."
         }
       ]
+    },
+    {
+      "id": "aor_pc_01_tennis_court_oath",
+      "mode": "source_tour",
+      "voiceKey": "rev_male_modern_gb",
+      "title": "The Tennis Court Oath, June 1789",
+      "eyebrow": "Drawing & Study · Jacques-Louis David",
+      "image": "/images/age_of_revolutions/l01_b3_tennis_court_oath_1789.jpg",
+      "credit": "Jacques-Louis David, The Tennis Court Oath · Public Domain",
+      "matchImageSubstrings": [
+        "l01_b3_tennis_court_oath_1789"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Wind of Revolution",
+          "scale": 1.7,
+          "originX": 28,
+          "originY": 22,
+          "text": "Look straight up to the high windows. Violent curtains billow inward across an indoor real-tennis court as spectators cling to the ledges to watch history break open."
+        },
+        {
+          "id": "b2",
+          "label": "2. One Raised Right Hand",
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 40,
+          "text": "Locked out of their meeting hall by the king’s guards, deputies crowd round Jean-Sylvain Bailly standing on a table — swearing never to disband until France wins a constitution."
+        },
+        {
+          "id": "b3",
+          "label": "3. Embracing Across Divides",
+          "scale": 1.8,
+          "originX": 46,
+          "originY": 82,
+          "text": "Down in front, a Catholic monk, a Protestant pastor, and a citizen clasp hands together — David’s hopeful dream of unity before terror divided the revolutionaries."
+        }
+      ]
+    },
+    {
+      "id": "aor_pc_07_canary_girls",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_modern_gb",
+      "title": "Inside the Shell Shed at Chilwell",
+      "eyebrow": "Official Photograph · 1917",
+      "image": "/images/age_of_revolutions/l07_b1_canary_girls_1917.jpg",
+      "credit": "Imperial War Museum archival photo, Chilwell Filling Factory · Public Domain",
+      "matchImageSubstrings": [
+        "l07_b1_canary_girls_1917"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "voiceKey": "rev_female_modern_gb",
+          "speaker": "Curator",
+          "label": "1. A Sea of Artillery Shells",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 78,
+          "text": "Stare across that floor for a second — row after endless row of painted iron shells stretching right out of focus toward the back wall."
+        },
+        {
+          "id": "b2",
+          "voiceKey": "ww1_british_woman",
+          "speaker": "Witness Voice",
+          "label": "2. Suspended Over Their Heads",
+          "scale": 1.75,
+          "originX": 30,
+          "originY": 30,
+          "pauseAfterSec": 0.14,
+          "text": "Three young women stand calmly inside that sea of metal lifting shells onto overhead hooks. Filling explosives risked deadly blasts every single shift."
+        },
+        {
+          "id": "b3",
+          "voiceKey": "rev_female_modern_gb",
+          "speaker": "Curator",
+          "label": "3. Earning the Case for Votes",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Working alongside millions of women across wartime Britain, their visible courage helped sweep away old excuses against women’s political rights."
+        }
+      ]
+    },
+    {
+      "id": "aor_pc_08_equal_franchise_1928",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_scottish_gb",
+      "title": "Celebrating Equal Franchise, July 1928",
+      "eyebrow": "Printed Postcard · 2 July 1928",
+      "image": "/images/age_of_revolutions/l07_b5_equal_franchise_postcard_1928.jpg",
+      "credit": "Printed celebratory postcard, 2 July 1928 · Public Domain",
+      "matchImageSubstrings": [
+        "l07_b5_equal_franchise_postcard_1928"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Four Smiles in an Open Car",
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 28,
+          "text": "No angry police lines here — just four radiant suffragists riding through London in an open-top touring car the very afternoon the Equal Franchise Act became law."
+        },
+        {
+          "id": "b2",
+          "label": "2. Read the Caption Below",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 94,
+          "text": "Right beneath the running board, the printed label names Dame Millicent Fawcett alongside family and fellow campaigners — decades after she first petitioned Parliament."
+        },
+        {
+          "id": "b3",
+          "label": "3. Equal at Twenty-One",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "From two July nineteen twenty-eight onwards, British women finally held the exact same voting right as men at age twenty-one — closing a campaign spanning more than sixty years."
+        }
+      ]
     }
   ]
 }

@@ -3432,6 +3432,242 @@
         "holdEyebrow": "60-SECOND EXAM THINK • UTILITY → FOLLOW-UP",
         "holdTip": "Name one detail this source proves, one provenance limit, and one detail you would follow up in an archive."
       }
+    },
+    {
+      "id": "med_pc_01_physician_bedside",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_modern_gb",
+      "title": "Four Doctors, One Wrist",
+      "eyebrow": "Woodcut · c. 1440",
+      "image": "/images/medieval_physician_bedside.jpg",
+      "credit": "Woodcut illustration after Matthaeus Silvaticus · Public Domain",
+      "matchImageSubstrings": [
+        "medieval_physician_bedside"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Crowd Round the Bed",
+          "scale": 1.55,
+          "originX": 44,
+          "originY": 36,
+          "text": "Count the scholars pressed around that sickbed. Four university-trained physicians crowd behind the canopy, yet only one reaches out to touch the patient’s wrist."
+        },
+        {
+          "id": "b2",
+          "label": "2. Checking the Pulse",
+          "scale": 1.9,
+          "originX": 68,
+          "originY": 44,
+          "text": "In medieval Europe, book-learning came before surgery. Doctors read the beat of the pulse and inspected urine flasks, leaving bleeding and cutting to barber-surgeons."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Domestic Details",
+          "scale": 1.65,
+          "originX": 16,
+          "originY": 74,
+          "text": "Look down on the chequered floor: a house cat trots right past the bed while a potted herb sits inside the arch. Illness unfolded inside ordinary homes."
+        }
+      ]
+    },
+    {
+      "id": "med_pc_02_harvey_heart",
+      "mode": "source_tour",
+      "voiceKey": "rev_male_northern_gb",
+      "title": "William Harvey Shows the King",
+      "eyebrow": "Oil Painting · Royal Demonstration",
+      "image": "/images/harvey_demonstrating_heart.jpg",
+      "credit": "Robert Hannah, William Harvey demonstrating to Charles I · Public Domain",
+      "matchImageSubstrings": [
+        "harvey_demonstrating_heart"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Heart in a Cloth",
+          "scale": 1.85,
+          "originX": 39,
+          "originY": 49,
+          "text": "No Latin lecture here — just a small red heart resting on white linen. William Harvey shows King Charles the First proof you can actually hold."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Branching Chart",
+          "scale": 1.95,
+          "originX": 18,
+          "originY": 70,
+          "text": "Follow the pale sheet draped across the table beside him. Those red branching tubes trace blood flowing in one continuous loop, overturning Galen’s belief that the liver kept making new blood."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why the King Mattered",
+          "scale": 1.6,
+          "originX": 62,
+          "originY": 50,
+          "text": "Winning royal backing mattered hugely in seventeenth-century England. It kept Harvey’s radical book from being dismissed — even though physicians could not yet see the microscopic capillaries linking veins and arteries."
+        }
+      ]
+    },
+    {
+      "id": "med_pc_04_nhs_first_day",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_scottish_gb",
+      "title": "The First Morning of the NHS",
+      "eyebrow": "Archival Photograph · 5 July 1948",
+      "image": "/images/bevan_first_day_nhs_1948.jpg",
+      "credit": "Press photograph, Park Hospital, Davyhulme · Public Domain / Crown Copyright Expired",
+      "matchImageSubstrings": [
+        "bevan_first_day_nhs_1948"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bedside on Day One",
+          "scale": 1.45,
+          "originX": 28,
+          "originY": 52,
+          "text": "Thirteen-year-old Sylvia Diggory looks straight up at Health Minister Aneurin Bevan on the very morning Britain’s National Health Service opened its doors."
+        },
+        {
+          "id": "b2",
+          "label": "2. Matron and Sister",
+          "scale": 1.6,
+          "originX": 68,
+          "originY": 42,
+          "text": "Flanked by smiling nurses in crisp white caps, the photograph was carefully staged to show calm confidence — reassuring families worried that hospitals would fall into chaos."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Quiet Revolution",
+          "scale": 1.15,
+          "originX": 48,
+          "originY": 46,
+          "text": "Behind those bright glass panes stood a promise Britain had never made before: care judged by medical need alone, free at the point of use, funded out of taxation."
+        }
+      ]
+    },
+    {
+      "id": "med_pc_05_printing_house",
+      "mode": "source_tour",
+      "voiceKey": "rev_male_modern_gb",
+      "title": "Inside a Renaissance Printing House",
+      "eyebrow": "Engraving · c. 1580",
+      "image": "/images/renaissance_printing_house_stradanus.jpg",
+      "credit": "After Jan van der Straet (Stradanus), Nova Reperta · Public Domain",
+      "matchImageSubstrings": [
+        "renaissance_printing_house_stradanus"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Metal Letters by Hand",
+          "scale": 1.8,
+          "originX": 18,
+          "originY": 52,
+          "text": "Watch the left bench first. Compositors pluck tiny metal letters from divided trays and lock them backwards into wooden frames so every page prints identically."
+        },
+        {
+          "id": "b2",
+          "label": "2. Checking the Proofs",
+          "scale": 1.9,
+          "originX": 31,
+          "originY": 54,
+          "text": "That gentleman with a dagger at his belt is reading a wet proof against a master copy. One slipped line could twist a medical diagram for thousands of readers."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Screw Press Turn",
+          "scale": 1.75,
+          "originX": 70,
+          "originY": 38,
+          "text": "On the right, a pressman throws his full weight behind the oak lever. The Latin motto beneath boasts that a single press can print a thousand pages a day."
+        },
+        {
+          "id": "b4",
+          "label": "4. Speeding Up Discovery",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 52,
+          "text": "Without workshops like this, Vesalius’s anatomy drawings could never have raced across Europe’s universities in a single generation."
+        }
+      ]
+    },
+    {
+      "id": "med_pc_06_jenner_phipps",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_modern_gb",
+      "title": "Edward Jenner and James Phipps",
+      "eyebrow": "Oil Painting · Depicting 1796",
+      "image": "/images/postcards/jenner_phipps_board.jpg",
+      "credit": "Ernest Board, Dr Jenner vaccinating James Phipps · Public Domain",
+      "matchImageSubstrings": [
+        "jenner_phipps_board"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Lancet Moment",
+          "scale": 1.8,
+          "originX": 46,
+          "originY": 48,
+          "text": "Notice how quiet this painting is. Country doctor Edward Jenner makes two shallow scratches in eight-year-old James Phipps’s arm, using matter taken from cowpox blisters."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Mother’s Trust",
+          "scale": 1.65,
+          "originX": 25,
+          "originY": 36,
+          "text": "Beside him stands a woman steadying the boy’s shoulder. Remember — Jenner did not yet understand germs or viruses. He worked entirely from careful observation."
+        },
+        {
+          "id": "b3",
+          "label": "3. Painted a Century Later",
+          "scale": 1.25,
+          "originX": 84,
+          "originY": 62,
+          "text": "Because Ernest Board painted this scene over a hundred years afterwards, the warm glowing lamp and tidy medicine jar turn a daring gamble into a heroic calm."
+        }
+      ]
+    },
+    {
+      "id": "med_pc_07_pasteur_lab",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "title": "Louis Pasteur in His Laboratory",
+      "eyebrow": "Oil Portrait · 1885",
+      "image": "/images/postcards/pasteur_edelfelt_1885.jpg",
+      "credit": "Albert Edelfelt, Portrait of Louis Pasteur · Public Domain",
+      "matchImageSubstrings": [
+        "pasteur_edelfelt_1885"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Inside the Sealed Jar",
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 42,
+          "text": "Look right inside the glass bottle Louis Pasteur holds up to the window. Suspended on a thread beneath cotton wool hangs a dried strip of infected rabbit spinal cord."
+        },
+        {
+          "id": "b2",
+          "label": "2. Weakening a Killer",
+          "scale": 1.7,
+          "originX": 80,
+          "originY": 72,
+          "text": "Alongside the gleaming bench flasks, Edelfelt captures the exact moment Pasteur worked out how to weaken the deadly rabies germ with dry air so it could train the body safely."
+        },
+        {
+          "id": "b3",
+          "label": "3. Science Moves Indoors",
+          "scale": 1.15,
+          "originX": 48,
+          "originY": 46,
+          "text": "Compare this sunlit lab with a medieval bedside. By eighteen eighty-five, finding cures meant microscopes, sterile glass, and measured experiments — not guesswork."
+        }
+      ]
     }
   ]
 }

@@ -1476,6 +1476,203 @@
           "text": "Twisted neck tendons tilt his head sideways: speechless at thirty-two in June 323 BC, Alexander could only raise his eyes as veterans filed silently past."
         }
       ]
+    },
+    {
+      "id": "ocralex_pc_02_phalanx",
+      "mode": "source_tour",
+      "voiceKey": "classical_literary_reader",
+      "title": "The Macedonian Sarissa Phalanx",
+      "eyebrow": "19th-Century Hand-Coloured Print · 1865",
+      "image": "/images/ocr_ancient/alex_macedonian_phalanx.jpg",
+      "credit": "Hand-coloured historical print, The Phalanx against Persians (1865) · Public Domain",
+      "matchImageSubstrings": [
+        "alex_macedonian_phalanx"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Forest of Iron Points",
+          "scale": 1.75,
+          "originX": 74,
+          "originY": 48,
+          "text": "Follow those endless straight wooden shafts jutting right across the page. Macedonian foot soldiers held sarissa pikes nearly six metres long, stacking rows of spear-tips into a moving hedge."
+        },
+        {
+          "id": "b2",
+          "label": "2. When Horses Hit the Wall",
+          "scale": 1.7,
+          "originX": 38,
+          "originY": 58,
+          "text": "Left of centre, scythed chariots and charging horsemen collapse in chaos against the bristling iron edge — unable to reach a single man inside the front rank."
+        },
+        {
+          "id": "b3",
+          "label": "3. Teamwork Won Battles",
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 50,
+          "text": "Remember this is a nineteenth-century German illustration — yet it nails why Philip and Alexander’s disciplined infantry pinned huge armies in place while cavalry struck the flanks."
+        }
+      ]
+    },
+    {
+      "id": "ocralex_pc_03_granicus",
+      "mode": "source_tour",
+      "voiceKey": "classical_historian_female",
+      "title": "Crossing the River Granicus",
+      "eyebrow": "Oil Painting · Charles Le Brun, c. 1665",
+      "image": "/images/ocr_alexander/cinema/c04_lebrun_passage_granicus.jpg",
+      "credit": "Charles Le Brun, The Crossing of the Granicus · Public Domain",
+      "matchImageSubstrings": [
+        "c04_lebrun_passage_granicus"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The White-Plumed Helmet",
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 36,
+          "text": "Your eye jumps straight to the white-feathered helmet in the exact centre. Painted for Louis the Fourteenth of France, Alexander bursts uphill on horseback straight through swirling river spray."
+        },
+        {
+          "id": "b2",
+          "label": "2. Steep Banks Below",
+          "scale": 1.7,
+          "originX": 28,
+          "originY": 80,
+          "text": "Down in the churned foam foreground, soldiers haul comrades onto slippery clay banks — echoing ancient accounts by Arrian that Persian satraps hoped the river itself would break the invasion."
+        },
+        {
+          "id": "b3",
+          "label": "3. Glorifying Two Kings",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "text": "Always weigh Baroque battle paintings carefully: Le Brun celebrated a Greek conqueror mainly to flatter his own French king as a modern Alexander."
+        }
+      ]
+    },
+    {
+      "id": "ocralex_pc_06_darius_tent",
+      "mode": "source_tour",
+      "voiceKey": "classical_historian_female",
+      "title": "The Queens of Persia at Darius’s Tent",
+      "eyebrow": "Oil Painting · Charles Le Brun, c. 1661",
+      "image": "/images/ocr_alexander/cinema/c11_lebrun_queens_persia_darius_tent.jpg",
+      "credit": "Charles Le Brun, The Queens of Persia at the Feet of Alexander · Public Domain",
+      "matchImageSubstrings": [
+        "c11_lebrun_queens_persia_darius_tent"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "voiceKey": "classical_historian_female",
+          "speaker": "Classical Historian",
+          "label": "1. The Famous Mistake",
+          "scale": 1.7,
+          "originX": 26,
+          "originY": 44,
+          "text": "Look at those two Macedonian leaders standing left. Because Hephaestion in red stood taller than Alexander, Darius’s mother knelt straight before the wrong man."
+        },
+        {
+          "id": "b2",
+          "voiceKey": "classical_literary_reader",
+          "speaker": "Ancient Account",
+          "label": "2. Mercy as Strategy",
+          "scale": 1.75,
+          "originX": 40,
+          "originY": 78,
+          "pauseAfterSec": 0.14,
+          "text": "As Plutarch later wrote, Alexander simply smiled and replied: You were not mistaken — he too is Alexander. Treating captured royal women with honour signalled he sought to rule Persia, not merely raid it."
+        },
+        {
+          "id": "b3",
+          "voiceKey": "classical_historian_female",
+          "speaker": "Classical Historian",
+          "label": "3. Grief Inside the Tent",
+          "scale": 1.6,
+          "originX": 74,
+          "originY": 56,
+          "text": "Across the right half kneel Darius’s wife, daughters, and weeping attendants — painted in European silk drapes by a court artist who never stepped foot in ancient Persia."
+        }
+      ]
+    },
+    {
+      "id": "ocralex_pc_07_porus_hydaspes",
+      "mode": "source_tour",
+      "voiceKey": "classical_literary_reader",
+      "title": "King Porus at the River Hydaspes",
+      "eyebrow": "Illustration · André Castaigne, 1899",
+      "image": "/images/ocr_alexander/cinema/c09_surrender_of_porus_castaigne.jpg",
+      "credit": "André Castaigne, Surrender of Porus · Public Domain",
+      "matchImageSubstrings": [
+        "c09_surrender_of_porus_castaigne"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Standing Tall Beside War Elephants",
+          "scale": 1.65,
+          "originX": 26,
+          "originY": 42,
+          "text": "Towering behind King Porus stands a massive decorated Indian war elephant carrying a domed howdah — the fearsome weapon that terrified Macedonian cavalry in monsoon mud."
+        },
+        {
+          "id": "b2",
+          "label": "2. Asked How to Be Treated",
+          "scale": 1.75,
+          "originX": 74,
+          "originY": 56,
+          "text": "Face to face with Alexander on the right, ancient historians recall Porus offering a defiant answer when asked how he wished to be treated: Like a king."
+        },
+        {
+          "id": "b3",
+          "label": "3. Turning Rival Into Ally",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "text": "Impressed — and exhausted far from Greece — Alexander restored Porus’s kingdom and even expanded it, turning a dangerous enemy into a loyal frontier guardian."
+        }
+      ]
+    },
+    {
+      "id": "ocralex_pc_08_babylon_diary",
+      "mode": "source_tour",
+      "voiceKey": "classical_epigraphic_reader",
+      "title": "The Babylonian Diary Recording 323 BC",
+      "eyebrow": "Clay Cuneiform Tablet · 323 BC",
+      "image": "/images/ocr_alexander/cinema/c12_babylon_diary_alexander_death.jpg",
+      "credit": "Babylonian Astronomical Diary fragment, 323 BC · Public Domain / CC0",
+      "matchImageSubstrings": [
+        "c12_babylon_diary_alexander_death"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Smaller Than Your Palm",
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 46,
+          "text": "No marble statue or sweeping oil painting here — just a broken lump of sun-dried river clay no bigger than a biscuit, pressed with tiny wedge-shaped cuneiform signs."
+        },
+        {
+          "id": "b2",
+          "label": "2. Recorded Beside the Stars",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 42,
+          "text": "Babylonian temple astronomers logged planets, river heights, grain prices, and royal news together. Buried inside those dry rows sits the brief contemporary notice that the king died in June three twenty-three BC."
+        },
+        {
+          "id": "b3",
+          "label": "3. Closest Witness on Earth",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Greek biographies like Arrian and Plutarch were written centuries later — making this quiet sliver of clay the closest surviving record of Alexander’s death."
+        }
+      ]
     }
   ]
 }

@@ -2035,6 +2035,51 @@
         "question": "How does viewing Europe’s borders alongside distant proxy wars on one global map explain why Soviet power unravelled from within between 1989 and 1991?"
       },
       "audioHash": "3220f5076426"
+    },
+    "gcw_pc_08_inf_treaty": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Educated Scottish (30s)",
+      "voiceKey": "rev_female_scottish_gb",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "reagan_gorbachev_inf_treaty_1987"
+      ],
+      "title": "Signing the INF Nuclear Treaty",
+      "eyebrow": "White House Photograph · December 1987",
+      "image": "/images/gcse_cold_war/reagan_gorbachev_inf_treaty_1987.jpg",
+      "audio": "/audio/source_tours/gcw_pc_08_inf_treaty.mp3",
+      "audioHash": "a54777228a0f2a63",
+      "credit": "White House Photographic Office · Public Domain (17 U.S.C. § 105)",
+      "durationSec": 35.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pens Down in the East Room",
+          "startSec": 0,
+          "scale": 1.6,
+          "originX": 24,
+          "originY": 44,
+          "subtitle": "Mikhail Gorbachev leans over a thick crimson binder while Ronald Reagan smiles beside him. Beneath those fountain pens lay a first in nuclear history: scrapping an entire class of land-based missiles."
+        },
+        {
+          "id": "b2",
+          "label": "2. Flags Side by Side",
+          "startSec": 12.1,
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 22,
+          "subtitle": "Behind their shoulders rise the Stars and Stripes and the red Soviet banner, framed in calm white panelling. Just four years earlier, Reagan had called Moscow an evil empire."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Microphone Wire",
+          "startSec": 23.5,
+          "scale": 1.85,
+          "originX": 39,
+          "originY": 84,
+          "subtitle": "Look at that tiny black wire snaking across the shiny mahogany table. Unlike earlier secret talks, this treaty was staged for television — and backed by mutual on-site weapons inspections."
+        }
+      ]
     }
   }
 }

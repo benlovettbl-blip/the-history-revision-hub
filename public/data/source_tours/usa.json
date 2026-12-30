@@ -2774,6 +2774,53 @@
           "subtitle": "Spot both the grievance and the activist bias inside this October 1969 campus pamphlet. Calling for draft-card burning ahead of the Moratorium reveals real anger over unfair college deferments, thirty-five thousand American deaths, and distrust of Washington. Yet Students for a Democratic Society spoke for radical youth—never forget the Silent Majority who still backed Nixon’s plan for honourable withdrawal."
         }
       ]
+    },
+    "usa_pc_01_naacp_poster_1956": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Modern British (30s)",
+      "voiceKey": "rev_female_modern_gb",
+      "voiceGender": "female",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:29)",
+      "matchImageSubstrings": [
+        "usa_l01_b3_naacp_leaders_poster_1956"
+      ],
+      "title": "NAACP Leaders & the 1956 Poster",
+      "eyebrow": "Archival Photograph · 1956",
+      "image": "/images/usa/kt1/usa_l01_b3_naacp_leaders_poster_1956.jpg",
+      "audio": "/audio/source_tours/usa_pc_01_naacp_poster_1956.mp3",
+      "audioHash": "6c88ae9ff763e686",
+      "credit": "Library of Congress, NAACP poster campaign photograph · Public Domain",
+      "durationSec": 28.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Names on the Map",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 52,
+          "originY": 60,
+          "subtitle": "Look calmly at the white shape of Mississippi on this poster. Printed inside the tablet are four real names of Black Americans murdered in nineteen fifty-five — including fourteen-year-old Emmett Till."
+        },
+        {
+          "id": "b2",
+          "label": "2. Four Leaders Standing Firm",
+          "startSec": 11.3,
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 30,
+          "subtitle": "Four civil rights organisers hold the placard straight toward the press cameras, turning grief into public pressure across the northern states."
+        },
+        {
+          "id": "b3",
+          "label": "3. Law, Press, and Courage",
+          "startSec": 19,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Long before television brought marches into living rooms, campaigns like this forced Americans to confront racial violence and join the growing fight for equal citizenship."
+        }
+      ]
     }
   }
 }

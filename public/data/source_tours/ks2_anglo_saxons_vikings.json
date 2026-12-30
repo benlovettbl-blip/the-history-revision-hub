@@ -975,6 +975,96 @@
         }
       ],
       "audioHash": "f5921b18ce53"
+    },
+    "ks2asv_pc_02_bede": {
+      "mode": "source_tour",
+      "voice": "Arthur — Cosy Storytelling Grandad",
+      "voiceKey": "ks1_story_grandad",
+      "voiceGender": "male",
+      "matchImageSubstrings": [
+        "the-venerable-bede"
+      ],
+      "title": "The Venerable Bede at His Desk",
+      "eyebrow": "Illuminated Manuscript · 12th Century",
+      "image": "/images/callsigns/the-venerable-bede.jpg",
+      "audio": "/audio/source_tours/ks2asv_pc_02_bede.mp3",
+      "audioHash": "928f85cdb12ebddd",
+      "credit": "Medieval illuminated manuscript portrait of Bede · Public Domain",
+      "durationSec": 42.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Clever Tools",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 38,
+          "subtitle": "Look right at Bede’s busy hands! He holds a feather quill in one hand to write. In his other hand sits a small knife to hold the page flat and scrape off ink slips!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Books by Candlelight",
+          "startSec": 16.8,
+          "scale": 1.65,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Bede was a monk in Northumbria over a thousand years ago. He asked questions, checked old letters, and wrote down England’s early history so stories were never lost."
+        },
+        {
+          "id": "b3",
+          "label": "3. Real Gold Behind Him",
+          "startSec": 30.7,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Shiny gold leaf glows behind his head. That tells us medieval readers treasured Bede as one of the wisest teachers of his age."
+        }
+      ]
+    },
+    "ks2asv_pc_06_wareham_burh": {
+      "mode": "source_tour",
+      "voice": "KS2 Primary Storyteller (Female)",
+      "voiceKey": "ks2_storyteller_female",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "wareham_saxon_burh_walls"
+      ],
+      "title": "Alfred’s Earth Walls at Wareham",
+      "eyebrow": "Anglo-Saxon Burh · Dorset",
+      "image": "/units/ks2_anglo_saxons_vikings/assets/wareham_saxon_burh_walls.jpg",
+      "audio": "/audio/source_tours/ks2asv_pc_06_wareham_burh.mp3",
+      "audioHash": "9bf69c85690a5b8e",
+      "credit": "Wareham Saxon burh ramparts · Public Domain / CC0",
+      "durationSec": 33.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Not Just a Grassy Hill",
+          "startSec": 0,
+          "scale": 1.55,
+          "originX": 46,
+          "originY": 56,
+          "subtitle": "It looks like a peaceful green bank for picnics! Really, this tall earth wall was built more than eleven hundred years ago to keep Viking raiders out."
+        },
+        {
+          "id": "b2",
+          "label": "2. Wooden Walls on Top",
+          "startSec": 12.4,
+          "scale": 1.65,
+          "originX": 70,
+          "originY": 52,
+          "subtitle": "King Alfred built safe walled towns called burhs all across Wessex. Long wooden fences once stood along that grassy ridge while lookout guards watched the horizon."
+        },
+        {
+          "id": "b3",
+          "label": "3. Safe Places for Families",
+          "startSec": 24.3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Whenever dragon-ships appeared near the coast, nearby farmers hurried inside these earth walls with their families and animals!"
+        }
+      ]
     }
   }
 }

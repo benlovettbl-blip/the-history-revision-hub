@@ -397,11 +397,11 @@
         {
           "id": "b1",
           "label": "1. Armed King on Horseback",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 46,
           "subtitle": "Look closely at the brown beeswax impression: King John rides armed on horseback across England, projecting relentless warrior command over every baron.",
-          "startSec": 0.0
+          "startSec": 0
         },
         {
           "id": "b2",
@@ -581,11 +581,11 @@
         {
           "id": "b1",
           "label": "1. Ermine Robes & Garter Collar",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 36,
           "subtitle": "Fix on Charles I standing aloof in green velvet, white ermine, and the gold Garter collar—commissioned during eleven years without Parliament to radiate serene Divine Right.",
-          "startSec": 0.0
+          "startSec": 0
         },
         {
           "id": "b2",
@@ -769,7 +769,7 @@
           "originX": 52,
           "originY": 52,
           "subtitle": "Look right at mounted yeomanry horsemen hacking downward with raised sabres through dense unarmed crowds clutching Universal Suffrage and Liberty standards.",
-          "startSec": 0.0
+          "startSec": 0
         },
         {
           "id": "b2",
@@ -1930,6 +1930,141 @@
         }
       ],
       "audioHash": "d200f4c0db48"
+    },
+    "aqapp_pc_05_matchgirls": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Modern British (30s)",
+      "voiceKey": "rev_female_modern_gb",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "l12_b3_matchgirls_committee_1888"
+      ],
+      "title": "The Matchgirls’ Strike Committee, 1888",
+      "eyebrow": "Archival Photograph · July 1888",
+      "image": "/images/aqa_power_people/l12_b3_matchgirls_committee_1888.jpg",
+      "audio": "/audio/source_tours/aqapp_pc_05_matchgirls.mp3",
+      "audioHash": "16a9de6d9e0a194b",
+      "credit": "Bryant & May Matchgirls Strike Committee, 1888 · Public Domain",
+      "durationSec": 28.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Teenage Strikers Stare Back",
+          "startSec": 0,
+          "scale": 1.55,
+          "originX": 46,
+          "originY": 76,
+          "subtitle": "Meet the young women who defied one of London’s biggest factory bosses. In worn shawls and dark aprons, they walked out of Bryant and May over toxic phosphorus fumes and cruel wage fines."
+        },
+        {
+          "id": "b2",
+          "label": "2. Allies at the Rail",
+          "startSec": 11.4,
+          "scale": 1.75,
+          "originX": 52,
+          "originY": 30,
+          "subtitle": "Standing behind the wooden barrier are journalist Annie Besant holding open papers beside Herbert Burrows — helping turn a local dispute into a national newspaper storm."
+        },
+        {
+          "id": "b3",
+          "label": "3. Victory Without a Big Union",
+          "startSec": 20.4,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "They won back sacked workers and scrapped unfair fines — sparking a wave of new unionism among Britain’s lowest-paid labourers."
+        }
+      ]
+    },
+    "aqapp_pc_07_monet_parliament": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Educated Scottish (30s)",
+      "voiceKey": "rev_female_scottish_gb",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "mb_l13_monet_parliament_1902"
+      ],
+      "title": "Monet’s Houses of Parliament in Fog",
+      "eyebrow": "Oil on Canvas · 1902",
+      "image": "/images/migrants_britain/cinema/mb_l13_monet_parliament_1902.jpg",
+      "audio": "/audio/source_tours/aqapp_pc_07_monet_parliament.mp3",
+      "audioHash": "17efd3e0b09f90e0",
+      "credit": "Claude Monet, Houses of Parliament, Sunset · Public Domain",
+      "durationSec": 36.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fiery Smoke Above Stone",
+          "startSec": 0,
+          "scale": 1.65,
+          "originX": 68,
+          "originY": 36,
+          "subtitle": "Look at those blazing coral-pink clouds swirling around Victoria Tower. French painter Claude Monet painted Westminster over and over in thick London coal fog — turning power itself into shifting shadow."
+        },
+        {
+          "id": "b2",
+          "label": "2. Melting Into Water",
+          "startSec": 13.6,
+          "scale": 1.7,
+          "originX": 34,
+          "originY": 68,
+          "subtitle": "Below, the River Thames mirrors purples and amber in broken brushstrokes. Even Britain’s proudest seat of government looks fleeting inside industrial smog."
+        },
+        {
+          "id": "b3",
+          "label": "3. Signed in 1902",
+          "startSec": 23.2,
+          "scale": 1.25,
+          "originX": 16,
+          "originY": 90,
+          "subtitle": "Right in the bottom corner sits Monet’s quiet signature: nineteen oh two — the very decade suffragettes began chaining themselves outside those shadowed stone gates demanding a voice."
+        }
+      ]
+    },
+    "aqapp_pc_08_tillett_wilkinson": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Male — Warm Northern English (30s)",
+      "voiceKey": "rev_male_northern_gb",
+      "voiceGender": "male",
+      "matchImageSubstrings": [
+        "l15_s1_tillett_wilkinson_1926"
+      ],
+      "title": "Ben Tillett and Ellen Wilkinson, 1926",
+      "eyebrow": "Archival Photograph · May 1926",
+      "image": "/images/aqa_power_people/l15_s1_tillett_wilkinson_1926.jpg",
+      "audio": "/audio/source_tours/aqapp_pc_08_tillett_wilkinson.mp3",
+      "audioHash": "d191216657de17af",
+      "credit": "National Photo Company / Archival portrait · Public Domain",
+      "durationSec": 32.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Veteran of the Docks",
+          "startSec": 0,
+          "scale": 1.65,
+          "originX": 32,
+          "originY": 34,
+          "subtitle": "On the left stands Ben Tillett clutching a white straw hat — veteran organiser of the great eighteen eighty-nine London Dock Strike, now a familiar voice inside Labour politics."
+        },
+        {
+          "id": "b2",
+          "label": "2. Red Ellen Steps Forward",
+          "startSec": 11.3,
+          "scale": 1.7,
+          "originX": 66,
+          "originY": 40,
+          "subtitle": "Smiling beside him is Ellen Wilkinson — one of Britain’s earliest women MPs, fiercely championing miners and working families throughout the nineteen twenties General Strike and Jarrow March."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Generations Side by Side",
+          "startSec": 22.3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Together in one frame, Victorian street protests and twentieth-century Parliament stand shoulder to shoulder — showing how long the road to labour representation ran."
+        }
+      ]
     }
   }
 }

@@ -820,6 +820,120 @@
           "text": "Four centuries after Lieferinxe’s frantic burial pit, Germ Theory convinced British parliaments and councils that piped clean water and covered sewers saved lives."
         }
       ]
+    },
+    {
+      "id": "was_pc_01_shambles_york",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_modern_gb",
+      "title": "The Overhanging Jetties of the Shambles",
+      "eyebrow": "Medieval Timber Street · York",
+      "image": "/images/ks3_was/was_l2_b0_shambles_york_overhanging_jetties.jpg",
+      "credit": "The Shambles, York · Public Domain / CC0",
+      "matchImageSubstrings": [
+        "was_l2_b0_shambles_york_overhanging_jetties"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Leaning Upper Rooms",
+          "scale": 1.65,
+          "originX": 30,
+          "originY": 28,
+          "text": "Look straight up at those leaning timber-framed floors. Medieval builders squeezed extra room overhead — almost blocking daylight from reaching the narrow cobbled butcher’s lane below."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gutters Underfoot",
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 82,
+          "text": "Before underground sewers, rainwater and animal scraps flowed straight down open stone channels between shops while modern tourists now stroll under hanging baskets and tea-room signs."
+        },
+        {
+          "id": "b3",
+          "label": "3. Built for Shade, Not Health",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Even the name Shambles comes from old wooden meat-shelves. Cool shadow kept joints fresher — though rats, smells, and dirty wells stayed close behind."
+        }
+      ]
+    },
+    {
+      "id": "was_pc_03_pepys_portrait",
+      "mode": "source_tour",
+      "voiceKey": "rev_male_northern_gb",
+      "title": "Samuel Pepys Holding His Own Song",
+      "eyebrow": "Oil Portrait · John Hayls, 1666",
+      "image": "/images/ks3_was/was_l3_b3_samuel_pepys_hayls_1666.jpg",
+      "credit": "John Hayls, Portrait of Samuel Pepys (1666) · Public Domain",
+      "matchImageSubstrings": [
+        "was_l3_b3_samuel_pepys_hayls_1666"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Not His Famous Diary!",
+          "scale": 1.85,
+          "originX": 16,
+          "originY": 68,
+          "text": "Wait — zoom in on the folded sheet Pepys holds out in his fingers. That is not his secret diary! It is sheet music for Beauty Retire, a song he wrote himself."
+        },
+        {
+          "id": "b2",
+          "label": "2. Dressed in Hired Finery",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 38,
+          "text": "Painted in sixteen sixty-six — the very year of the Great Fire — Pepys even recorded in his diary renting that shiny brown gown to look grander for the artist."
+        },
+        {
+          "id": "b3",
+          "label": "3. An Eyewitness to Plague and Fire",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "text": "Yet through the candid shorthand diary he kept private, ordinary fear during the Great Plague of sixteen sixty-five and London’s fiery rebuild comes roaring vividly back to life."
+        }
+      ]
+    },
+    {
+      "id": "was_pc_06_crossness_opening",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_scottish_gb",
+      "title": "Opening Day at Crossness Pumping Station",
+      "eyebrow": "Wood Engraving · April 1865",
+      "image": "/images/ks3_was/was_l6_card_crossness_main_drainage_1865.jpg",
+      "credit": "Illustrated London News engraving, Crossness opening (1865) · Public Domain",
+      "matchImageSubstrings": [
+        "was_l6_card_crossness_main_drainage_1865"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Top Hats Raised in Cheers",
+          "scale": 1.65,
+          "originX": 28,
+          "originY": 70,
+          "text": "Hold on — why are gentlemen in silk top hats cheering like fans at a match? Because this cathedral of painted cast iron is actually a sewage pumping station!"
+        },
+        {
+          "id": "b2",
+          "label": "2. A Prince Pulls the Lever",
+          "scale": 1.8,
+          "originX": 68,
+          "originY": 60,
+          "text": "Over on the right stands the Prince of Wales gripping a polished brass handle. One turn started giant beam engines lifting London’s wastewater out toward the tidal estuary."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ornate Pride in Clean Cities",
+          "scale": 1.6,
+          "originX": 84,
+          "originY": 28,
+          "text": "Look at those carved iron arches overhead. Victorians decorated Crossness like a palace — celebrating engineering that helped conquer cholera across the capital."
+        }
+      ]
     }
   ]
 }

@@ -2528,6 +2528,7 @@ export function openSourceTour(tourId) {
                 </button>`
               : ''
           }
+          <button type="button" class="hrh-tour-btn hrh-tour-btn-secondary" data-tour-speed title="Cycle playback speed (0.85×, 1×, 1.15×)" aria-label="Playback speed 1×">1×</button>
           <input type="range" class="hrh-tour-progress" min="0" max="${tour.durationSec}" step="0.1" value="0" aria-label="Tour playback progress" />
           <div class="hrh-tour-time">0:00 / ${fmtTime(tour.durationSec)}</div>
           ${
@@ -2583,6 +2584,7 @@ export function openSourceTour(tourId) {
   const headerPlayBtn = modal.querySelector('[data-tour-header-play]');
   const replayBtn = modal.querySelector('[data-tour-replay]');
   const pausePredictBtn = modal.querySelector('[data-tour-pause-predict]');
+  const speedBtn = modal.querySelector('[data-tour-speed]');
   const fullscreenBtn = modal.querySelector('[data-tour-fullscreen]');
   const modeBtns = Array.from(modal.querySelectorAll('[data-tour-mode]'));
   const controlsEl = modal.querySelector('.hrh-tour-controls');
@@ -2625,6 +2627,34 @@ export function openSourceTour(tourId) {
 
   const audio = new Audio(audioUrl);
   audio.preload = 'auto';
+  audio.preservesPitch = true;
+  const SPEED_STEPS = [0.85, 1, 1.15];
+  let tourSpeed = 1;
+  try {
+    const saved = Number(window.localStorage.getItem('hrh_tour_speed'));
+    if (SPEED_STEPS.includes(saved)) tourSpeed = saved;
+  } catch (_) {}
+  const applyTourSpeed = (val) => {
+    tourSpeed = val;
+    audio.preservesPitch = true;
+    audio.playbackRate = val;
+    if (speedBtn) {
+      speedBtn.textContent = `${val}×`;
+      speedBtn.setAttribute('aria-label', `Playback speed ${val}×`);
+      speedBtn.classList.toggle('is-active', val !== 1);
+    }
+    try {
+      window.localStorage.setItem('hrh_tour_speed', String(val));
+    } catch (_) {}
+  };
+  applyTourSpeed(tourSpeed);
+  if (speedBtn) {
+    speedBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const next = SPEED_STEPS[(SPEED_STEPS.indexOf(tourSpeed) + 1) % SPEED_STEPS.length];
+      applyTourSpeed(next);
+    });
+  }
   activeTourAudioEl = audio;
   window.__hrhActiveTourAudio = audio;
 

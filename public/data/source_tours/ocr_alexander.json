@@ -2027,6 +2027,240 @@
         "question": "Why did Alexander’s sudden death without a clear heir leave ancient writers divided between illness and poison?"
       },
       "audioHash": "f3185f2f4333"
+    },
+    "ocralex_pc_02_phalanx": {
+      "mode": "source_tour",
+      "voice": "Ancient Literary Source",
+      "voiceKey": "classical_literary_reader",
+      "voiceGender": "male",
+      "matchImageSubstrings": [
+        "alex_macedonian_phalanx"
+      ],
+      "title": "The Macedonian Sarissa Phalanx",
+      "eyebrow": "19th-Century Hand-Coloured Print · 1865",
+      "image": "/images/ocr_ancient/alex_macedonian_phalanx.jpg",
+      "audio": "/audio/source_tours/ocralex_pc_02_phalanx.mp3",
+      "audioHash": "0dacade287e257c0",
+      "credit": "Hand-coloured historical print, The Phalanx against Persians (1865) · Public Domain",
+      "durationSec": 42.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Forest of Iron Points",
+          "startSec": 0,
+          "scale": 1.75,
+          "originX": 74,
+          "originY": 48,
+          "subtitle": "Follow those endless straight wooden shafts jutting right across the page. Macedonian foot soldiers held sarissa pikes nearly six metres long, stacking rows of spear-tips into a moving hedge."
+        },
+        {
+          "id": "b2",
+          "label": "2. When Horses Hit the Wall",
+          "startSec": 14.5,
+          "scale": 1.7,
+          "originX": 38,
+          "originY": 58,
+          "subtitle": "Left of centre, scythed chariots and charging horsemen collapse in chaos against the bristling iron edge — unable to reach a single man inside the front rank."
+        },
+        {
+          "id": "b3",
+          "label": "3. Teamwork Won Battles",
+          "startSec": 28,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Remember this is a nineteenth-century German illustration — yet it nails why Philip and Alexander’s disciplined infantry pinned huge armies in place while cavalry struck the flanks."
+        }
+      ]
+    },
+    "ocralex_pc_03_granicus": {
+      "mode": "source_tour",
+      "voice": "Lead Classical Historian",
+      "voiceKey": "classical_historian_female",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "c04_lebrun_passage_granicus"
+      ],
+      "title": "Crossing the River Granicus",
+      "eyebrow": "Oil Painting · Charles Le Brun, c. 1665",
+      "image": "/images/ocr_alexander/cinema/c04_lebrun_passage_granicus.jpg",
+      "audio": "/audio/source_tours/ocralex_pc_03_granicus.mp3",
+      "audioHash": "3068ae167ab0d86d",
+      "credit": "Charles Le Brun, The Crossing of the Granicus · Public Domain",
+      "durationSec": 40.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The White-Plumed Helmet",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 36,
+          "subtitle": "Your eye jumps straight to the white-feathered helmet in the exact centre. Painted for Louis the Fourteenth of France, Alexander bursts uphill on horseback straight through swirling river spray."
+        },
+        {
+          "id": "b2",
+          "label": "2. Steep Banks Below",
+          "startSec": 14,
+          "scale": 1.7,
+          "originX": 28,
+          "originY": 80,
+          "subtitle": "Down in the churned foam foreground, soldiers haul comrades onto slippery clay banks — echoing ancient accounts by Arrian that Persian satraps hoped the river itself would break the invasion."
+        },
+        {
+          "id": "b3",
+          "label": "3. Glorifying Two Kings",
+          "startSec": 28.6,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Always weigh Baroque battle paintings carefully: Le Brun celebrated a Greek conqueror mainly to flatter his own French king as a modern Alexander."
+        }
+      ]
+    },
+    "ocralex_pc_06_darius_tent": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Curator Dialogue",
+      "voiceKey": "classical_historian_female",
+      "voiceGender": "mixed",
+      "matchImageSubstrings": [
+        "c11_lebrun_queens_persia_darius_tent"
+      ],
+      "title": "The Queens of Persia at Darius’s Tent",
+      "eyebrow": "Oil Painting · Charles Le Brun, c. 1661",
+      "image": "/images/ocr_alexander/cinema/c11_lebrun_queens_persia_darius_tent.jpg",
+      "audio": "/audio/source_tours/ocralex_pc_06_darius_tent.mp3",
+      "audioHash": "3b568b49f4d1e2e4",
+      "credit": "Charles Le Brun, The Queens of Persia at the Feet of Alexander · Public Domain",
+      "durationSec": 44.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Famous Mistake",
+          "speaker": "Classical Historian",
+          "voiceKey": "classical_historian_female",
+          "startSec": 0,
+          "durSec": 13.01,
+          "scale": 1.7,
+          "originX": 26,
+          "originY": 44,
+          "subtitle": "Look at those two Macedonian leaders standing left. Because Hephaestion in red stood taller than Alexander, Darius’s mother knelt straight before the wrong man."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mercy as Strategy",
+          "speaker": "Ancient Account",
+          "voiceKey": "classical_literary_reader",
+          "startSec": 13.01,
+          "durSec": 17.82,
+          "scale": 1.75,
+          "originX": 40,
+          "originY": 78,
+          "subtitle": "As Plutarch later wrote, Alexander simply smiled and replied: You were not mistaken — he too is Alexander. Treating captured royal women with honour signalled he sought to rule Persia, not merely raid it."
+        },
+        {
+          "id": "b3",
+          "label": "3. Grief Inside the Tent",
+          "speaker": "Classical Historian",
+          "voiceKey": "classical_historian_female",
+          "startSec": 30.83,
+          "durSec": 13.91,
+          "scale": 1.6,
+          "originX": 74,
+          "originY": 56,
+          "subtitle": "Across the right half kneel Darius’s wife, daughters, and weeping attendants — painted in European silk drapes by a court artist who never stepped foot in ancient Persia."
+        }
+      ]
+    },
+    "ocralex_pc_07_porus_hydaspes": {
+      "mode": "source_tour",
+      "voice": "Ancient Literary Source",
+      "voiceKey": "classical_literary_reader",
+      "voiceGender": "male",
+      "matchImageSubstrings": [
+        "c09_surrender_of_porus_castaigne"
+      ],
+      "title": "King Porus at the River Hydaspes",
+      "eyebrow": "Illustration · André Castaigne, 1899",
+      "image": "/images/ocr_alexander/cinema/c09_surrender_of_porus_castaigne.jpg",
+      "audio": "/audio/source_tours/ocralex_pc_07_porus_hydaspes.mp3",
+      "audioHash": "7cb99aeb553fe713",
+      "credit": "André Castaigne, Surrender of Porus · Public Domain",
+      "durationSec": 40.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Standing Tall Beside War Elephants",
+          "startSec": 0,
+          "scale": 1.65,
+          "originX": 26,
+          "originY": 42,
+          "subtitle": "Towering behind King Porus stands a massive decorated Indian war elephant carrying a domed howdah — the fearsome weapon that terrified Macedonian cavalry in monsoon mud."
+        },
+        {
+          "id": "b2",
+          "label": "2. Asked How to Be Treated",
+          "startSec": 13.4,
+          "scale": 1.75,
+          "originX": 74,
+          "originY": 56,
+          "subtitle": "Face to face with Alexander on the right, ancient historians recall Porus offering a defiant answer when asked how he wished to be treated: Like a king."
+        },
+        {
+          "id": "b3",
+          "label": "3. Turning Rival Into Ally",
+          "startSec": 27.3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Impressed — and exhausted far from Greece — Alexander restored Porus’s kingdom and even expanded it, turning a dangerous enemy into a loyal frontier guardian."
+        }
+      ]
+    },
+    "ocralex_pc_08_babylon_diary": {
+      "mode": "source_tour",
+      "voice": "Babylonian Cuneiform Chronicle",
+      "voiceKey": "classical_epigraphic_reader",
+      "voiceGender": "male",
+      "matchImageSubstrings": [
+        "c12_babylon_diary_alexander_death"
+      ],
+      "title": "The Babylonian Diary Recording 323 BC",
+      "eyebrow": "Clay Cuneiform Tablet · 323 BC",
+      "image": "/images/ocr_alexander/cinema/c12_babylon_diary_alexander_death.jpg",
+      "audio": "/audio/source_tours/ocralex_pc_08_babylon_diary.mp3",
+      "audioHash": "c7803534b180daa0",
+      "credit": "Babylonian Astronomical Diary fragment, 323 BC · Public Domain / CC0",
+      "durationSec": 50.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Smaller Than Your Palm",
+          "startSec": 0,
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "No marble statue or sweeping oil painting here — just a broken lump of sun-dried river clay no bigger than a biscuit, pressed with tiny wedge-shaped cuneiform signs."
+        },
+        {
+          "id": "b2",
+          "label": "2. Recorded Beside the Stars",
+          "startSec": 16.5,
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Babylonian temple astronomers logged planets, river heights, grain prices, and royal news together. Buried inside those dry rows sits the brief contemporary notice that the king died in June three twenty-three BC."
+        },
+        {
+          "id": "b3",
+          "label": "3. Closest Witness on Earth",
+          "startSec": 35.4,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Greek biographies like Arrian and Plutarch were written centuries later — making this quiet sliver of clay the closest surviving record of Alexander’s death."
+        }
+      ]
     }
   }
 }

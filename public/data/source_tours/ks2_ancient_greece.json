@@ -978,6 +978,141 @@
         }
       ],
       "audioHash": "d25541636ef6"
+    },
+    "ks2ag_pc_03_chigi_hoplites": {
+      "mode": "source_tour",
+      "voice": "KS2 Primary Storyteller (Female)",
+      "voiceKey": "ks2_storyteller_female",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "c03_hoplites_chigi_vase"
+      ],
+      "title": "Marching Soldiers on the Chigi Vase",
+      "eyebrow": "Painted Greek Vase · c. 640 BC",
+      "image": "/images/ocr_alexander/cinema/c03_hoplites_chigi_vase.jpg",
+      "audio": "/audio/source_tours/ks2ag_pc_03_chigi_hoplites.mp3",
+      "audioHash": "58a188c0e8a1b1d7",
+      "credit": "Chigi Vase hoplite battle frieze · Public Domain",
+      "durationSec": 31.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Spot the Music Player!",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 12,
+          "originY": 28,
+          "subtitle": "Look behind the left row of soldiers! One young man carries no shield. He blows double flutes so everyone marches in step!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Overlapping Shields",
+          "startSec": 9.6,
+          "scale": 1.65,
+          "originX": 52,
+          "originY": 58,
+          "subtitle": "These foot soldiers are Greek hoplites. Their big round shields lock close together like a solid turtle shell as long spears tip forward."
+        },
+        {
+          "id": "b3",
+          "label": "3. Scary Shield Pictures",
+          "startSec": 19.7,
+          "scale": 1.8,
+          "originX": 90,
+          "originY": 58,
+          "subtitle": "Peek at the right side! Artists painted eagles, bulls, and a wide-eyed Gorgon face on the bronze shields to startle enemies before a clash began."
+        }
+      ]
+    },
+    "ks2ag_pc_06_euclid_papyrus": {
+      "mode": "source_tour",
+      "voice": "Clara — Warm Yorkshire Storyteller",
+      "voiceKey": "ks1_yorkshire_female",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "euclid_geometry_papyrus_diagram"
+      ],
+      "title": "Euclid’s Maths on Torn Papyrus",
+      "eyebrow": "Oxyrhynchus Papyrus · Ancient Egypt",
+      "image": "/units/ks2_ancient_greece/assets/euclid_geometry_papyrus_diagram.jpg",
+      "audio": "/audio/source_tours/ks2ag_pc_06_euclid_papyrus.mp3",
+      "audioHash": "d549c90debb0790b",
+      "credit": "Oxyrhynchus Papyrus fragment of Euclid’s Elements · Public Domain",
+      "durationSec": 34.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hand-Drawn Shapes",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 74,
+          "originY": 74,
+          "subtitle": "Look in the bottom right corner of this torn scrap of plant-paper. A student drew boxes and lines by hand to solve a tricky geometry puzzle!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Greek Maths Writing",
+          "startSec": 13,
+          "scale": 1.75,
+          "originX": 32,
+          "originY": 40,
+          "subtitle": "To the left sit neat lines of ancient Greek letters. They were copied from Euclid, a brilliant maths teacher from Alexandria."
+        },
+        {
+          "id": "b3",
+          "label": "3. Still Used in School",
+          "startSec": 23.4,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Dry desert sand kept this fragile sheet safe for centuries. You still learn Euclid’s clever shape rules in school maths today!"
+        }
+      ]
+    },
+    "ks2ag_pc_08_alexandria_founding": {
+      "mode": "source_tour",
+      "voice": "KS2 Primary Storyteller (Male)",
+      "voiceKey": "ks2_storyteller_male",
+      "voiceGender": "male",
+      "matchImageSubstrings": [
+        "c05_alexandria_castaigne"
+      ],
+      "title": "Planning the City of Alexandria",
+      "eyebrow": "Historical Engraving · 1899",
+      "image": "/images/ocr_alexander/cinema/c05_alexandria_castaigne.jpg",
+      "audio": "/audio/source_tours/ks2ag_pc_08_alexandria_founding.mp3",
+      "audioHash": "e65ec971e60b0c15",
+      "credit": "André Castaigne, Founding of Alexandria · Public Domain",
+      "durationSec": 33.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Flour Instead of Chalk!",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 90,
+          "originY": 50,
+          "subtitle": "Watch that worker over on the right pouring a thin white line straight across the sand. Legend says builders ran out of chalk, so they marked the streets with barley flour!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Unrolling the Plan",
+          "startSec": 13.2,
+          "scale": 1.75,
+          "originX": 48,
+          "originY": 74,
+          "subtitle": "Down in front, architects flatten a rolled map showing straight criss-crossing streets and cool open squares beside the sea."
+        },
+        {
+          "id": "b3",
+          "label": "3. A City for Books",
+          "startSec": 21.3,
+          "scale": 1.65,
+          "originX": 74,
+          "originY": 38,
+          "subtitle": "Watching from horseback is Alexander the Great. This new city by the Nile soon grew famous for its towering lighthouse and giant library packed with scrolls!"
+        }
+      ]
     }
   }
 }

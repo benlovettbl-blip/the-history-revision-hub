@@ -652,6 +652,203 @@
           "text": "Copied from Baghdad scholar Hunayn ibn Ishaq’s guide, eye diagrams like this taught doctors across continents for centuries."
         }
       ]
+    },
+    {
+      "id": "ks2bag_pc_01_quffa_boats",
+      "mode": "source_tour",
+      "voiceKey": "ks2_storyteller_female",
+      "title": "Round Quffa Boats on the Tigris",
+      "eyebrow": "Historical Photograph · Baghdad River Trade",
+      "image": "/units/ks2_early_islamic_baghdad/assets/quffa_round_boats_tigris_baghdad.jpg",
+      "credit": "Historical photograph, round quffa coracle boats on the Tigris · Public Domain",
+      "matchImageSubstrings": [
+        "quffa_round_boats_tigris_baghdad"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Shaped Like a Giant Basket",
+          "scale": 1.6,
+          "originX": 52,
+          "originY": 58,
+          "text": "Meet a boat shaped like a giant round soup bowl! Builders wove bendy branches into deep curved baskets and coated the outside in sticky dark tar."
+        },
+        {
+          "id": "b2",
+          "label": "2. Two Smiling Boatmen",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 36,
+          "text": "Even in deep flowing river water, a round quffa could carry heavy sacks of melons, spice, or bricks without tipping over!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Floating Through Centuries",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "People floated boats just like this down the River Tigris to busy Baghdad markets for thousands of years!"
+        }
+      ]
+    },
+    {
+      "id": "ks2bag_pc_02_samarkand_domes",
+      "mode": "source_tour",
+      "voiceKey": "ks1_scottish_female",
+      "title": "The Turquoise Domes of Samarkand",
+      "eyebrow": "Silk Road Oasis · Central Asia",
+      "image": "/units/ks2_early_islamic_baghdad/assets/samarkand_shah_i_zinda_domes.jpg",
+      "credit": "Shah-i-Zinda domes, Samarkand · Public Domain / CC0",
+      "matchImageSubstrings": [
+        "samarkand_shah_i_zinda_domes"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bright Blue Tiles",
+          "scale": 1.7,
+          "originX": 49,
+          "originY": 28,
+          "text": "Look up at that sparkling turquoise dome rising against bright blue sky! Builders fitted thousands of glazed clay tiles together like dazzling jigsaw pieces."
+        },
+        {
+          "id": "b2",
+          "label": "2. Writing Around the Arch",
+          "scale": 1.75,
+          "originX": 30,
+          "originY": 44,
+          "text": "Follow the sweeping gateway frame decorated with neat gold and white Arabic lettering. Travelling merchants and scholars stopped here along the famous Silk Road."
+        },
+        {
+          "id": "b3",
+          "label": "3. Where Paper Travelled West",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Skilled makers in Samarkand learned to turn rags into smooth paper. Soon cheaper books travelled straight across the road to Baghdad!"
+        }
+      ]
+    },
+    {
+      "id": "ks2bag_pc_04_baghdad_library",
+      "mode": "source_tour",
+      "voiceKey": "ks2_storyteller_male",
+      "title": "Scholars Inside a Baghdad Library",
+      "eyebrow": "Painted Manuscript · AD 1237",
+      "image": "/units/ks2_early_islamic_baghdad/assets/yahya_al_wasiti_baghdad_library.jpg",
+      "credit": "Yahya al-Wasiti, Maqamat al-Hariri library scene (1237) · Public Domain",
+      "matchImageSubstrings": [
+        "yahya_al_wasiti_baghdad_library"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cubbyholes Full of Books",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 38,
+          "text": "Count those neat red square shelves stacking sideways piles of books from wall to wall! In golden-age Baghdad, libraries buzzed with readers every day."
+        },
+        {
+          "id": "b2",
+          "label": "2. Talking and Sharing",
+          "scale": 1.65,
+          "originX": 60,
+          "originY": 74,
+          "text": "Down below sit turbaned scholars leaning close with hand gestures and open scrolls. They translated Greek, Persian, and Indian books into Arabic so everyone could share ideas!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Books Worth Treasure",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Artist Yahya al-Wasiti painted this lively room nearly eight hundred years ago. Curiosity made Baghdad a shining centre of learning!"
+        }
+      ]
+    },
+    {
+      "id": "ks2bag_pc_05_elephant_clock",
+      "mode": "source_tour",
+      "voiceKey": "ks2_storyteller_female",
+      "title": "Al-Jazari’s Amazing Elephant Clock",
+      "eyebrow": "Engineering Manuscript · Early 14th-Century Copy",
+      "image": "/units/ks2_early_islamic_baghdad/assets/al_jazari_elephant_water_clock.jpg",
+      "credit": "Al-Jazari, Book of Knowledge of Ingenious Mechanical Devices · Public Domain / CC0",
+      "matchImageSubstrings": [
+        "al_jazari_elephant_water_clock"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "voiceKey": "ks2_storyteller_female",
+          "speaker": "Storyteller",
+          "label": "1. Dragons and a Sinking Bowl!",
+          "scale": 1.75,
+          "originX": 40,
+          "originY": 44,
+          "text": "Hold on — why are bright pink dragons twisted inside a clock? Every half hour, a hidden water bowl filled inside the elephant and dropped a metal ball!"
+        },
+        {
+          "id": "b2",
+          "voiceKey": "ks2_storyteller_male",
+          "speaker": "Inventor’s Eye",
+          "label": "2. Tap! Whirr! Tweet!",
+          "scale": 1.75,
+          "originX": 24,
+          "originY": 72,
+          "pauseAfterSec": 0.14,
+          "text": "Then watch the chain reaction! The ball spun the dragons and made the bird whistle. Down below, the driver tapped the elephant’s head!"
+        },
+        {
+          "id": "b3",
+          "voiceKey": "ks2_storyteller_female",
+          "speaker": "Storyteller",
+          "label": "3. Built Without Batteries",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Clever engineer al-Jazari blended ideas from India, China, Greece, and Egypt into one joyful water machine — zero electricity needed!"
+        }
+      ]
+    },
+    {
+      "id": "ks2bag_pc_07_kufic_bowl",
+      "mode": "source_tour",
+      "voiceKey": "ks1_story_grandad",
+      "title": "A Bowl Painted With Words",
+      "eyebrow": "Ceramic Bowl · 10th Century",
+      "image": "/units/ks2_early_islamic_baghdad/assets/nishapur_kufic_calligraphy_bowl.jpg",
+      "credit": "Nishapur Kufic-inscribed earthenware bowl · Metropolitan Museum CC0",
+      "matchImageSubstrings": [
+        "nishapur_kufic_calligraphy_bowl"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Not Just Pretty Stripes",
+          "scale": 1.65,
+          "originX": 48,
+          "originY": 22,
+          "text": "Stop and trace those sharp black ink strokes sweeping all the way around this creamy white dish. They are not zigzags — they are real Arabic letters!"
+        },
+        {
+          "id": "b2",
+          "label": "2. A Blessing for Guests",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 78,
+          "text": "Potters stretched tall letters carefully around the rim. The friendly proverb reminds guests that wisdom and planning bring sweet rewards."
+        },
+        {
+          "id": "b3",
+          "label": "3. Simple Beauty",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "No monsters or battles needed here! Just black ink, crisp white clay, and a steady brush over a thousand years ago."
+        }
+      ]
     }
   ]
 }

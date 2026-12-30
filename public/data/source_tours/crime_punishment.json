@@ -3416,6 +3416,195 @@
           "subtitle": "Do not dismiss the red-ink \"Dear Boss\" letter just because detectives suspected a journalist hoax. Sent to the Central News Agency in September 1888, its publication coined \"Jack the Ripper\" and unleashed hundreds of copycat letters that drowned CID in false leads. It cannot reveal the killer’s mind—so which detail would you follow up, and which police file would measure how much time hoaxes wasted?"
         }
       ]
+    },
+    "cp_pc_01_edward_writ": {
+      "mode": "source_tour",
+      "voice": "Brother Aldwin (Winchester Chronicler)",
+      "voiceKey": "domesday_monk_aldwin",
+      "voiceGender": "male",
+      "matchImageSubstrings": [
+        "kt1_edward_confessor_writ_seal"
+      ],
+      "title": "A Royal Writ of Edward the Confessor",
+      "eyebrow": "Parchment & Wax Seal · c. 1053–66",
+      "image": "/images/crime_punishment/cinema/kt1_edward_confessor_writ_seal.jpg",
+      "audio": "/audio/source_tours/cp_pc_01_edward_writ.mp3",
+      "audioHash": "19310b94940cfb15",
+      "credit": "Anglo-Saxon royal writ of Edward the Confessor · Public Domain",
+      "durationSec": 52.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Written in Everyday English",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 36,
+          "originY": 22,
+          "subtitle": "Those neat dark ink lines do not use Latin — they open in Old English: King Edward greets his earls and all his thanes in friendship. Ordinary villagers could understand a royal order read aloud."
+        },
+        {
+          "id": "b2",
+          "label": "2. The King’s Hanging Seal",
+          "startSec": 20.7,
+          "scale": 1.85,
+          "originX": 26,
+          "originY": 78,
+          "subtitle": "Hanging beneath on a torn parchment tongue sits the round wax Great Seal. In a world with no police force, that seal told every shire court the message truly came from the king."
+        },
+        {
+          "id": "b3",
+          "label": "3. Law Travelled on Horseback",
+          "startSec": 40.2,
+          "scale": 1.15,
+          "originX": 48,
+          "originY": 48,
+          "subtitle": "Tiny, foldable, and impossible to forge easily — a single slip of sheepskin carried royal justice across Anglo-Saxon England."
+        }
+      ]
+    },
+    "cp_pc_02_durham_sanctuary": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Educated Scottish (30s)",
+      "voiceKey": "rev_female_scottish_gb",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "kt1_durham_cathedral_norman_nave"
+      ],
+      "title": "Seeking Sanctuary at Durham",
+      "eyebrow": "Norman Cathedral Nave · 12th Century",
+      "image": "/images/crime_punishment/cinema/kt1_durham_cathedral_norman_nave.jpg",
+      "audio": "/audio/source_tours/cp_pc_02_durham_sanctuary.mp3",
+      "audioHash": "d3fb57a871030a5c",
+      "credit": "Durham Cathedral nave · Public Domain / CC0",
+      "durationSec": 29.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Carved Stone Giants",
+          "startSec": 0,
+          "scale": 1.55,
+          "originX": 22,
+          "originY": 56,
+          "subtitle": "Look at the massive diamond and zigzag carvings wrapping those rounded Norman pillars. Imagine fleeing a hue-and-cry mob in the dark and bursting through these doors for safety."
+        },
+        {
+          "id": "b2",
+          "label": "2. Forty Days Under God’s Roof",
+          "startSec": 9.9,
+          "scale": 1.7,
+          "originX": 54,
+          "originY": 66,
+          "subtitle": "Down the aisle toward that glowing circular rose window lay medieval sanctuary. Once a suspect seized the knocker and claimed refuge inside, no sheriff could drag them out."
+        },
+        {
+          "id": "b3",
+          "label": "3. Trial or Exile",
+          "startSec": 19.9,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "For forty days the Church protected the accused — after which they had to face royal justice or swear an oath to leave the kingdom forever."
+        }
+      ]
+    },
+    "cp_pc_05_mail_stagecoach": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Modern British (30s)",
+      "voiceKey": "rev_female_modern_gb",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "eighteenth_century_mail_stagecoach"
+      ],
+      "title": "The Royal Mail Stagecoach at Full Gallop",
+      "eyebrow": "Oil Painting · c. 1825",
+      "image": "/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg",
+      "audio": "/audio/source_tours/cp_pc_05_mail_stagecoach.mp3",
+      "audioHash": "fded45616ac98a40",
+      "credit": "Charles Cooper Henderson, Royal Mail Stagecoach · Public Domain",
+      "durationSec": 28.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Four Horses Flat Out",
+          "startSec": 0,
+          "scale": 1.6,
+          "originX": 30,
+          "originY": 72,
+          "subtitle": "Check the pounding hooves kicking up dust across that open moor. Fresh horse teams kept Royal Mail coaches thundering down rough turnpike roads at almost ten miles an hour."
+        },
+        {
+          "id": "b2",
+          "label": "2. Guard on the Back Box",
+          "startSec": 10.6,
+          "scale": 1.85,
+          "originX": 78,
+          "originY": 36,
+          "subtitle": "Standing tall at the rear in a heavy overcoat is the armed guard — watching the lonely hedgerows for highwaymen while cradling his horn and blunderbuss."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Highway Robbery Soared",
+          "startSec": 20,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Before railways and reliable banks, wealthy travellers carried gold and banknotes right through empty countryside — turning stagecoaches into irresistible targets."
+        }
+      ]
+    },
+    "cp_pc_06_bow_street": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Curator Dialogue",
+      "voiceKey": "rev_male_northern_gb",
+      "voiceGender": "mixed",
+      "matchImageSubstrings": [
+        "kt3_bow_street_public_office"
+      ],
+      "title": "Inside Bow Street Magistrates’ Office",
+      "eyebrow": "Hand-Coloured Aquatint · 1808",
+      "image": "/images/crime_punishment/kt3_bow_street_public_office.jpg",
+      "audio": "/audio/source_tours/cp_pc_06_bow_street.mp3",
+      "audioHash": "6c4605510c2746d0",
+      "credit": "Thomas Rowlandson & Augustus Pugin, Bow Street Office · Public Domain",
+      "durationSec": 28.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Light Above, Crowds Below",
+          "speaker": "Historian",
+          "voiceKey": "rev_male_northern_gb",
+          "startSec": 0,
+          "durSec": 8.56,
+          "scale": 1.65,
+          "originX": 46,
+          "originY": 16,
+          "subtitle": "An oval glass skylight floods bright daytime straight onto a chaotic Georgian courtroom — far removed from hushed modern trials."
+        },
+        {
+          "id": "b2",
+          "label": "2. Separated by Iron Bars",
+          "speaker": "Curator",
+          "voiceKey": "rev_female_modern_gb",
+          "startSec": 8.56,
+          "durSec": 9.19,
+          "scale": 1.75,
+          "originX": 38,
+          "originY": 66,
+          "subtitle": "Look at the red-cloaked woman dabbing her eyes against the metal railing. Behind that rail stand the accused, victims, and pickpockets all jostling shoulder to shoulder."
+        },
+        {
+          "id": "b3",
+          "label": "3. Birth of Paid Detectives",
+          "speaker": "Historian",
+          "voiceKey": "rev_male_northern_gb",
+          "startSec": 17.75,
+          "durSec": 10.78,
+          "scale": 1.65,
+          "originX": 38,
+          "originY": 46,
+          "subtitle": "From this very desk, Henry and John Fielding organised the Bow Street Runners — Britain’s first paid, organised detective team chasing thieves across London."
+        }
+      ]
     }
   }
 }

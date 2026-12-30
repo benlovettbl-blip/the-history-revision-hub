@@ -1464,6 +1464,216 @@
           "text": "Out in the Atlantic sail English ships: when the 1588 Armada requisitioned every vessel, John White’s 1587 Roanoke settlers were stranded and vanished."
         }
       ]
+    },
+    {
+      "id": "eee_pc_03_gravelines_1588",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_scottish_gb",
+      "title": "The Spanish Armada Off Gravelines",
+      "eyebrow": "Oil on Panel · Late 16th Century",
+      "image": "/images/eee/kt2/gravelines_broadsides_rmg_bhc0262.jpg",
+      "credit": "Anonymous English School, Spanish Armada (BHC0262) · Public Domain",
+      "matchImageSubstrings": [
+        "gravelines_broadsides_rmg_bhc0262",
+        "mrp_l3_card_armada_gravelines_broadsides_1588",
+        "l12_gravelines_broadsides"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "voiceKey": "rev_female_scottish_gb",
+          "speaker": "Curator",
+          "label": "1. Three Floating Castles",
+          "scale": 1.65,
+          "originX": 46,
+          "originY": 82,
+          "text": "Look along the bottom edge first — those three huge stern hulls act like heraldic posters. Royal lions on the left, a rowed Spanish galley between them, and English flags streaming right."
+        },
+        {
+          "id": "b2",
+          "voiceKey": "rev_male_northern_gb",
+          "speaker": "Historian",
+          "label": "2. Why Is Everyone So Close?",
+          "scale": 1.7,
+          "originX": 66,
+          "originY": 36,
+          "pauseAfterSec": 0.14,
+          "text": "Wait — this looks completely chaotic! Ships practically touching rails while cannon smoke billows out to the right. Was the real Channel battle really packed wall to wall like that?"
+        },
+        {
+          "id": "b3",
+          "voiceKey": "rev_female_scottish_gb",
+          "speaker": "Curator",
+          "label": "3. Propaganda Over Maps",
+          "scale": 1.7,
+          "originX": 28,
+          "originY": 38,
+          "pauseAfterSec": 0.25,
+          "text": "No — the artist wanted drama, not distance. Real English ships stayed fast and far enough out to hammer the heavy Spanish hulls without ever letting soldiers leap across."
+        },
+        {
+          "id": "b4",
+          "voiceKey": "rev_male_northern_gb",
+          "speaker": "Historian",
+          "label": "4. Painted to Celebrate",
+          "scale": 1.08,
+          "originX": 50,
+          "originY": 50,
+          "text": "And because it dates from the Tudor age itself, every streamer and blazing gun turns a hard-fought escape into a glittering miracle of English survival."
+        }
+      ]
+    },
+    {
+      "id": "eee_pc_05_antwerp_bourse",
+      "mode": "source_tour",
+      "voiceKey": "rev_male_modern_gb",
+      "title": "Inside the Old Bourse of Antwerp",
+      "eyebrow": "Engraving · 1531 / Late 16th Century",
+      "image": "/images/eee/kt1/antwerp_bourse_1531_borcht.jpg",
+      "credit": "Pieter van der Borcht, Old Exchange of Antwerp · Public Domain",
+      "matchImageSubstrings": [
+        "antwerp_bourse_1531_borcht"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The World’s Counting House",
+          "scale": 1.65,
+          "originX": 48,
+          "originY": 56,
+          "text": "Zoom straight into that crowded square courtyard. Merchants in cloaks and wide hats haggle under covered arches, trading English woollen cloth for silver, pepper, and silk from across the globe."
+        },
+        {
+          "id": "b2",
+          "label": "2. Built for Every Tongue",
+          "scale": 1.85,
+          "originX": 16,
+          "originY": 86,
+          "text": "The Latin plaque in the bottom corner dedicates the building to merchants of every nation and language — proof of how closely Tudor England depended on one harbour across the North Sea."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Antwerp Mattered",
+          "scale": 1.55,
+          "originX": 69,
+          "originY": 66,
+          "text": "When war in the Spanish Netherlands disrupted Antwerp’s trade, English merchants panicked — pushing London financiers to found the Royal Exchange and look far beyond Europe."
+        }
+      ]
+    },
+    {
+      "id": "eee_pc_06_nonsuch_palace",
+      "mode": "source_tour",
+      "voiceKey": "mary_queen_of_scots",
+      "title": "Nonsuch Palace and Tudor Women",
+      "eyebrow": "Hand-Coloured Engraving · 1582",
+      "image": "/images/eee/kt2/nonsuch_palace_hoefnagel_1568.jpg",
+      "credit": "After Joris Hoefnagel, Civitates Orbis Terrarum · Public Domain",
+      "matchImageSubstrings": [
+        "nonsuch_palace_hoefnagel_1568"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Towers Built to Rival France",
+          "scale": 1.7,
+          "originX": 48,
+          "originY": 25,
+          "text": "Henry the Eighth built Nonsuch in Surrey to have no equal anywhere in Europe — towering turrets topped with gilded weathervanes and dazzling white stucco walls."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Queen on the Move",
+          "scale": 1.85,
+          "originX": 67,
+          "originY": 42,
+          "text": "Down the sunlit lane rolls a scarlet royal coach ringed with armed horsemen, carrying the ageing court across the countryside while crowds hurry to stare."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Strip Nobody Notices",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 84,
+          "text": "Now slide down beneath the red divider line. Hoefnagel tucked in real Tudor women: silk-clad nobles, merchants’ wives, a market woman carrying birds, and washerwomen scrubbing linen outdoors."
+        }
+      ]
+    },
+    {
+      "id": "eee_pc_07_drake_map",
+      "mode": "source_tour",
+      "voiceKey": "rev_male_northern_gb",
+      "title": "Hondius Map of Drake’s Circumnavigation",
+      "eyebrow": "Engraved World Map · c. 1595",
+      "image": "/images/francis_drake_circumnavigation.jpg",
+      "credit": "Jodocus Hondius, Vera Totius Expeditionis Nauticae · Public Domain",
+      "matchImageSubstrings": [
+        "francis_drake_circumnavigation"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Halves of a Globe",
+          "scale": 1.5,
+          "originX": 49,
+          "originY": 26,
+          "text": "Right between the two spheres sits Elizabeth’s royal coat of arms, claiming this voyage for England. The thin dotted track weaves round South America, north past California, and home across the Indian Ocean."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Mystery Continent",
+          "scale": 1.75,
+          "originX": 22,
+          "originY": 75,
+          "text": "Look at how little Europeans still knew. A colossal imaginary land called Terra Australis stretches right across the bottom of the world to balance out the northern continents."
+        },
+        {
+          "id": "b3",
+          "label": "3. Tiny Vignettes in the Corners",
+          "scale": 1.9,
+          "originX": 11,
+          "originY": 86,
+          "text": "Down in the corner panel floats a miniature portrait of Drake’s ship, celebrating plundered Spanish treasure — even though Spain called the very same captain a pirate."
+        }
+      ]
+    },
+    {
+      "id": "eee_pc_08_algonquian_meal",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_modern_gb",
+      "title": "Algonquian Supper in Virginia",
+      "eyebrow": "Engraving after John White · 1590",
+      "image": "/images/john_white_sitting_at_meat.jpg",
+      "credit": "Theodor de Bry after John White, Virginia · Public Domain",
+      "matchImageSubstrings": [
+        "john_white_sitting_at_meat"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sharing the Central Platter",
+          "scale": 1.6,
+          "originX": 49,
+          "originY": 62,
+          "text": "Instead of battling raiders, this engraving shows calm everyday hospitality. A man and woman sit cross-legged on woven reed mats, dipping into a wooden platter heaped with corn and boiled nuts."
+        },
+        {
+          "id": "b2",
+          "label": "2. Clues Along the Mat",
+          "scale": 1.9,
+          "originX": 78,
+          "originY": 82,
+          "text": "Trace the neat row of food along the front edge: roasted fish, plump ears of maize, a tobacco pipe, a shell spoon, and a rounded clay water vessel on the far left."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Hands Behind One Image",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 42,
+          "text": "Remember, English colonist John White sketched the people at Roanoke, and a European engraver reshaped their poses like classical statues to persuade investors back home that Virginia was inviting and abundant."
+        }
+      ]
     }
   ]
 }

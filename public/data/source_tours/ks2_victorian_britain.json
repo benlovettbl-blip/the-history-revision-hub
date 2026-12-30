@@ -1083,6 +1083,141 @@
         }
       ],
       "audioHash": "667a5dad34d5"
+    },
+    "ks2vb_pc_01_victoria_coronation": {
+      "mode": "source_tour",
+      "voice": "KS2 Primary Storyteller (Female)",
+      "voiceKey": "ks2_storyteller_female",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "queen_victoria_coronation_1838_hayter"
+      ],
+      "title": "Young Queen Victoria’s Coronation",
+      "eyebrow": "Oil Painting · 1838",
+      "image": "/units/ks2_victorian_britain/assets/queen_victoria_coronation_1838_hayter.jpg",
+      "audio": "/audio/source_tours/ks2vb_pc_01_victoria_coronation.mp3",
+      "audioHash": "6c0a366450629c74",
+      "credit": "Sir George Hayter, Coronation of Queen Victoria · Public Domain",
+      "durationSec": 33,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Only Nineteen Years Old",
+          "startSec": 0,
+          "scale": 1.8,
+          "originX": 60,
+          "originY": 44,
+          "subtitle": "Find the young woman sitting upright on that shining gold throne. Victoria was only nineteen when she became Queen of Britain and wore the heavy sparkling crown!"
+        },
+        {
+          "id": "b2",
+          "label": "2. Little Hats in the Air",
+          "startSec": 12.8,
+          "scale": 1.65,
+          "originX": 76,
+          "originY": 66,
+          "subtitle": "All around her stand lords and ladies in bright red cloaks. They hold up little silver crowns and cheer!"
+        },
+        {
+          "id": "b3",
+          "label": "3. A Huge Era Begins",
+          "startSec": 21.9,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "She ruled for sixty-three busy years! During her reign, steam trains, electric lights, and free primary schools changed life right across Britain."
+        }
+      ]
+    },
+    "ks2vb_pc_04_crystal_palace_inside": {
+      "mode": "source_tour",
+      "voice": "KS2 Primary Storyteller (Male)",
+      "voiceKey": "ks2_storyteller_male",
+      "voiceGender": "male",
+      "matchImageSubstrings": [
+        "src_l5_a_crystal_palace_transept_interior_1851"
+      ],
+      "title": "Inside the Crystal Palace, 1851",
+      "eyebrow": "Coloured Print · 1851",
+      "image": "/units/ks2_victorian_britain/assets/src_l5_a_crystal_palace_transept_interior_1851.jpg",
+      "audio": "/audio/source_tours/ks2vb_pc_04_crystal_palace_inside.mp3",
+      "audioHash": "2dfb96786d271567",
+      "credit": "The Great Industrial Exhibition, The Transept · Public Domain",
+      "durationSec": 40.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Tree Inside a Building!",
+          "startSec": 0,
+          "scale": 1.75,
+          "originX": 66,
+          "originY": 36,
+          "subtitle": "Stop and blink at that tall green tree growing indoors! Builders wrapped the giant glass roof right over full-grown park elms instead of chopping them down."
+        },
+        {
+          "id": "b2",
+          "label": "2. Treasures From Everywhere",
+          "startSec": 13.6,
+          "scale": 1.75,
+          "originX": 20,
+          "originY": 34,
+          "subtitle": "Read the red signs along the balcony: India, Silks, and sculptures below! Six million amazed visitors poured in to stare at gleaming machines, jewels, and a sparkling crystal fountain."
+        },
+        {
+          "id": "b3",
+          "label": "3. Bright Victorian Pride",
+          "startSec": 28.8,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "For many ordinary families arriving by cheap excursion train, walking beneath this giant glass ceiling felt like stepping into the future!"
+        }
+      ]
+    },
+    "ks2vb_pc_06_board_school": {
+      "mode": "source_tour",
+      "voice": "Clara — Warm Yorkshire Storyteller",
+      "voiceKey": "ks1_yorkshire_female",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "london_board_school_building_1870s"
+      ],
+      "title": "A Victorian London Board School",
+      "eyebrow": "Archival Photograph · c. 1890s",
+      "image": "/units/ks2_victorian_britain/assets/london_board_school_building_1870s.jpg",
+      "audio": "/audio/source_tours/ks2vb_pc_06_board_school.mp3",
+      "audioHash": "fede9b26e88f97cd",
+      "credit": "Cassell & Co., Victorian London Board School · Public Domain",
+      "durationSec": 45.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tall Windows for Reading",
+          "startSec": 0,
+          "scale": 1.6,
+          "originX": 50,
+          "originY": 40,
+          "subtitle": "Look at those rows of bright tall windows climbing three brick storeys high! Before electric classroom bulbs, children needed floods of daylight to read their slates."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tiny Pupils Below",
+          "startSec": 13.8,
+          "scale": 1.8,
+          "originX": 64,
+          "originY": 74,
+          "subtitle": "Down in the huge open playground, tiny boys and girls play miles from traffic. New Victorian laws made primary school open to every child — not just rich ones!"
+        },
+        {
+          "id": "b3",
+          "label": "3. Spot the Watcher!",
+          "startSec": 29.2,
+          "scale": 1.9,
+          "originX": 5,
+          "originY": 74,
+          "subtitle": "Peek at the far left edge by the iron railings. One curious child stands outside staring right into the camera! Schools like this still stand on London streets today."
+        }
+      ]
     }
   }
 }

@@ -238,7 +238,7 @@
         {
           "id": "b3",
           "label": "3. A Forgotten Code",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 88,
           "originY": 28,
           "text": "For centuries nobody could read these picture signs at all. Ready to find out how detectives cracked the code?"
@@ -270,7 +270,7 @@
         {
           "id": "b2",
           "label": "2. Everyday Egyptian Ink-Script",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 46,
           "text": "Across the middle run thirty-two speedy lines of Demotic, the everyday script busy Egyptian scribes used."
@@ -360,7 +360,7 @@
         {
           "id": "b3",
           "label": "3. Welcomed by Osiris",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 82,
           "originY": 56,
           "text": "Hunefer passes the test! On the right, green-skinned Osiris welcomes him into Egypt’s peaceful afterlife."
@@ -506,7 +506,7 @@
         {
           "id": "b1",
           "label": "1. Her Tall Blue Crown",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 22,
           "text": "Over three thousand years ago, royal sculptor Thutmose carved Queen Nefertiti wearing this tall, flat-topped blue crown trimmed with gold."
@@ -596,7 +596,7 @@
         {
           "id": "b2",
           "label": "2. Hiding From Tomb Robbers",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 44,
           "text": "After thieves raided Giza’s pyramids, later pharaohs tunnelled secret royal tombs deep inside these baking limestone cliffs."
@@ -636,7 +636,7 @@
         {
           "id": "b2",
           "label": "2. Eleven Kilos of Gold",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 32,
           "text": "Royal goldsmiths beat solid gold and inlaid deep-blue lapis lazuli stone to protect the nineteen-year-old king’s mummy."
@@ -670,7 +670,7 @@
         {
           "id": "b1",
           "label": "1. Relaxing Young Pharaoh",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 30,
           "originY": 42,
           "text": "Most royal art looks stiff, yet look how relaxed young Tutankhamun sits on his cushioned blue chair!"
@@ -690,6 +690,120 @@
           "originX": 52,
           "originY": 12,
           "text": "Now look right at the top! Golden sunbeams stream down from the sky, ending in tiny blessing hands."
+        }
+      ]
+    },
+    {
+      "id": "ks2egy_pc_01_nile_delta",
+      "mode": "source_tour",
+      "voiceKey": "ks2_storyteller_female",
+      "title": "The Green Triangle of the Nile",
+      "eyebrow": "Satellite View · River Nile Delta",
+      "image": "/images/ocr_cleopatra/cinema/c01_nile_delta_modis.jpg",
+      "credit": "NASA MODIS satellite view of the Nile Delta · Public Domain",
+      "matchImageSubstrings": [
+        "c01_nile_delta_modis"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Green Fan in the Sand",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 36,
+          "text": "Spot that giant green triangle meeting the dark blue sea! Every drop of water in the River Nile feeds those green farms. Outside the green edge lies hot yellow desert."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Thin Life Line",
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 74,
+          "text": "Follow the narrow green ribbon heading south. Thousands of years ago, rich black mud flooded those banks every summer. That mud let Ancient Egyptians grow wheat and barley."
+        },
+        {
+          "id": "b3",
+          "label": "3. Land Meets Sea",
+          "scale": 1.2,
+          "originX": 78,
+          "originY": 66,
+          "text": "Over to the right sits the deep blue Red Sea. Without the Nile, no pyramids, temples, or great Egyptian cities could ever have been built!"
+        }
+      ]
+    },
+    {
+      "id": "ks2egy_pc_07_pharos",
+      "mode": "source_tour",
+      "voiceKey": "ks2_storyteller_male",
+      "title": "The Great Lighthouse of Alexandria",
+      "eyebrow": "Imaginary Engraving · 1721",
+      "image": "/images/ocr_cleopatra/cinema/c01_pharos_alexandria_erlach.jpg",
+      "credit": "Johann Bernhard Fischer von Erlach, Pharos of Alexandria · Public Domain",
+      "matchImageSubstrings": [
+        "c01_pharos_alexandria_erlach"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Fire in the Sky",
+          "scale": 1.7,
+          "originX": 49,
+          "originY": 20,
+          "text": "Look right at the very top of that giant stone tower. Bright flames and thick smoke burn to guide wooden sailing ships safely through dark harbour waters."
+        },
+        {
+          "id": "b2",
+          "label": "2. Built in Three Steps",
+          "scale": 1.75,
+          "originX": 49,
+          "originY": 54,
+          "text": "Real ancient builders stacked this lighthouse on a rocky island using white stone blocks. It stood over a hundred metres tall. People named it one of the Seven Wonders."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Clever Guess",
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 76,
+          "text": "Hold on — earthquakes toppled the real lighthouse centuries before this picture was drawn. The artist used old traveller tales to imagine how it might have looked!"
+        }
+      ]
+    },
+    {
+      "id": "ks2egy_pc_08_philae_colonnade",
+      "mode": "source_tour",
+      "voiceKey": "ks1_scottish_female",
+      "title": "The Old Columns of Philae",
+      "eyebrow": "Early Photograph · c. 1870s",
+      "image": "/images/ocr_cleopatra/cinema/c02_philae_bonfils_turin.jpg",
+      "credit": "Félix Bonfils, Colonnade at Philae · Public Domain",
+      "matchImageSubstrings": [
+        "c02_philae_bonfils_turin"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Giant Carved Tops",
+          "scale": 1.7,
+          "originX": 72,
+          "originY": 44,
+          "text": "Zoom in on those sunlit stone pillars. Not one of them has a plain top! Skilled ancient stonecutters carved palm leaves and flower buds right into the rock."
+        },
+        {
+          "id": "b2",
+          "label": "2. Deep Shadows and Rubble",
+          "scale": 1.65,
+          "originX": 30,
+          "originY": 70,
+          "text": "Look at all the broken stone lying across the ground. This old black-and-white photo was taken more than a hundred and fifty years ago, long before modern visitors arrived."
+        },
+        {
+          "id": "b3",
+          "label": "3. Saved from Rising Water",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Years later, a huge river dam threatened to drown these pillars forever. Teams carefully lifted every carved block to higher ground so people can still walk beneath them!"
         }
       ]
     }

@@ -35,6 +35,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import os from 'node:os';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
@@ -44,12 +45,17 @@ import {
   resolveGeminiApiKey,
   ensureHouseVoiceId,
   HOUSE_VOICES,
+  ALL_STUDIO_VOICES,
 } from './studio_voice_registry.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const AUDIO_DIR = path.join(ROOT, 'public', 'audio', 'source_tours');
 const HASH_CACHE_DIR = path.join(ROOT, 'data', 'source_tours_hashes');
+const UNIT_BEAT_CACHE_DIR = path.join(ROOT, 'data', 'source_tours_hashes', 'unit_beat_wavs');
+const FORCE_BATCH = process.argv.includes('--batch');
+const MULTI_BREATH_SEC = 0.18;
+const MULTI_FINAL_LINGER_SEC = 1.2;
 
 const BANNED_SPOKEN_PATTERNS = [
   new RegExp('\\b' + 'meon' + 'cross\\b', 'i'),
@@ -92,8 +98,13 @@ function validateTourSpec(unitId, t) {
       throw new Error(`[${unitId}] Missing image on disk for ${t.id}: ${diskImg}`);
     }
   }
-  if (!['male_historian', 'female_historian'].includes(t.voiceKey)) {
-    throw new Error(`[${unitId}] ${t.id}: voiceKey must be male_historian or female_historian`);
+  if (!ALL_STUDIO_VOICES[t.voiceKey]) {
+    throw new Error(`[${unitId}] ${t.id}: unknown voiceKey "${t.voiceKey}" (must exist in ALL_STUDIO_VOICES)`);
+  }
+  for (const b of t.beats || []) {
+    if (b.voiceKey && !ALL_STUDIO_VOICES[b.voiceKey]) {
+      throw new Error(`[${unitId}] ${t.id}/${b.id || 'beat'}: unknown beat voiceKey "${b.voiceKey}"`);
+    }
   }
   const fullText = t.beats.map((b) => b.text || b.subtitle || '').join(' ');
   for (const pat of BANNED_SPOKEN_PATTERNS) {
@@ -102,6 +113,21 @@ function validateTourSpec(unitId, t) {
     }
   }
   assertCleanSpokenBeats(`${unitId}/${t.id}`, t.beats, { checkCaption: false });
+}
+
+function getMediaDurationSec(filePath) {
+  return Number(
+    execFileSync(
+      'ffprobe',
+      ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=noprint_wrappers=1:nokey=1', filePath],
+      { encoding: 'utf8' }
+    ).trim()
+  );
+}
+
+function isMultiVoiceTour(t) {
+  const keys = new Set((t.beats || []).map((b) => b.voiceKey || t.voiceKey).filter(Boolean));
+  return keys.size > 1;
 }
 
 function encodeWavBufferToMp3(wavBuffer, outMp3Path) {
@@ -244,8 +270,14 @@ async function runBatchChunk(apiKey, voiceId, jobs, labelPrefix) {
         if (!job) return;
         const b64 = entry?.response?.candidates?.[0]?.content?.parts?.find((p) => p.inlineData?.data)
           ?.inlineData?.data;
-        if (!b64) throw new Error(`Missing audio in batch response for ${job.tour.id}`);
-        encodeWavBufferToMp3(Buffer.from(b64, 'base64'), job.outMp3Path);
+        if (!b64) throw new Error(`Missing audio in batch response for ${job.tour?.id || job.label || idx}`);
+        const buf = Buffer.from(b64, 'base64');
+        if (job.rawWavOutPath) {
+          fs.mkdirSync(path.dirname(job.rawWavOutPath), { recursive: true });
+          fs.writeFileSync(job.rawWavOutPath, buf);
+        } else {
+          encodeWavBufferToMp3(buf, job.outMp3Path);
+        }
       });
       return;
     }
@@ -256,8 +288,14 @@ async function runBatchChunk(apiKey, voiceId, jobs, labelPrefix) {
   throw new Error(`Timed out polling Batch ${batchName}`);
 }
 
-async function synthesizeQueue(apiKey, voiceId, jobs, labelPrefix) {
+async function synthesizeQueue(apiKey, voiceId, jobs, labelPrefix, forceBatch = false) {
   if (jobs.length === 0) return;
+  if (forceBatch) {
+    for (let offset = 0; offset < jobs.length; offset += 36) {
+      await runBatchChunk(apiKey, voiceId, jobs.slice(offset, offset + 36), labelPrefix);
+    }
+    return;
+  }
   // Fast parallel real-time lane via gemini-3.8-flash-lite-tts (concurrency 3), with automatic 50%-off Batch fallback on 429!
   const remainingForBatch = [];
   let cursor = 0;
@@ -293,7 +331,55 @@ async function synthesizeQueue(apiKey, voiceId, jobs, labelPrefix) {
   }
 }
 
-async function compileSingleUnit(unitId, apiKey, maleId, femaleId, onlySet = null) {
+async function stitchMultiVoiceTour(tour, beatWavPaths, outMp3Path) {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), `hrh-utour-${tour.id}-`));
+  try {
+    const normWavs = [];
+    const beatDurs = [];
+    for (let idx = 0; idx < tour.beats.length; idx++) {
+      const b = tour.beats[idx];
+      const normWav = path.join(tmpDir, `norm_${idx}.wav`);
+      const hasExplicitAfter =
+        b.pauseAfterSec !== undefined &&
+        b.pauseAfterSec !== null &&
+        Number.isFinite(Number(b.pauseAfterSec)) &&
+        Number(b.pauseAfterSec) >= 0;
+      const trailSec =
+        idx === tour.beats.length - 1
+          ? hasExplicitAfter
+            ? Number(b.pauseAfterSec)
+            : MULTI_FINAL_LINGER_SEC
+          : hasExplicitAfter
+            ? Number(b.pauseAfterSec)
+            : MULTI_BREATH_SEC;
+      const filters = ['silenceremove=start_periods=1:start_silence=0.05:start_threshold=-45dB'];
+      if (trailSec > 0) filters.push(`apad=pad_dur=${trailSec}`);
+      execFileSync(
+        'ffmpeg',
+        ['-y', '-i', beatWavPaths[idx], '-af', filters.join(','), '-ar', '24000', '-ac', '1', normWav],
+        { stdio: 'pipe' }
+      );
+      normWavs.push(normWav);
+      beatDurs.push(getMediaDurationSec(normWav));
+    }
+    const concatList = path.join(tmpDir, 'concat.txt');
+    fs.writeFileSync(
+      concatList,
+      normWavs.map((p) => `file '${p.replace(/\\/g, '/')}'`).join('\n') + '\n',
+      'utf8'
+    );
+    execFileSync(
+      'ffmpeg',
+      ['-y', '-f', 'concat', '-safe', '0', '-i', concatList, '-codec:a', 'libmp3lame', '-ar', '24000', '-ac', '1', '-b:a', '56k', outMp3Path],
+      { stdio: 'pipe' }
+    );
+    return beatDurs;
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+}
+
+async function compileSingleUnit(unitId, apiKey, voiceIdMap, onlySet = null, dryRun = false) {
   const specPath = path.join(ROOT, 'data', 'source_tours_specs', `${unitId}.json`);
   if (!fs.existsSync(specPath)) {
     throw new Error(`Spec file not found: ${specPath}`);
@@ -304,27 +390,35 @@ async function compileSingleUnit(unitId, apiKey, maleId, femaleId, onlySet = nul
   const toursList = onlySet ? allToursList.filter((t) => onlySet.has(t.id)) : allToursList;
   if (onlySet && toursList.length === 0) {
     console.log(`⏭️ [${unitId}] No tours matched --only filter; skipping.`);
-    return;
+    return { singleByVoice: new Map(), multiBeatByVoice: new Map(), pendingMulti: [], toursList: [], unitId, nextHashes: {}, hashFile: '', existingOutPath: '', prevExistingTours: {} };
   }
 
   toursList.forEach((t) => validateTourSpec(unitId, t));
 
   fs.mkdirSync(AUDIO_DIR, { recursive: true });
   fs.mkdirSync(HASH_CACHE_DIR, { recursive: true });
+  fs.mkdirSync(UNIT_BEAT_CACHE_DIR, { recursive: true });
   const hashFile = path.join(HASH_CACHE_DIR, `${unitId}.json`);
   const prevHashes = fs.existsSync(hashFile) ? JSON.parse(fs.readFileSync(hashFile, 'utf8')) : {};
   const nextHashes = { ...prevHashes };
 
-  const maleJobs = [];
-  const femaleJobs = [];
+  const singleByVoice = new Map();
+  const multiBeatByVoice = new Map();
+  const pendingMulti = [];
+  const existingOutPath = path.join(ROOT, 'public', 'data', 'source_tours', `${unitId}.json`);
+  const prevExistingTours = fs.existsSync(existingOutPath)
+    ? JSON.parse(fs.readFileSync(existingOutPath, 'utf8')).tours || {}
+    : {};
 
   for (const tour of toursList) {
     const outMp3Path = path.join(AUDIO_DIR, `${tour.id}.mp3`);
-    const persona = HOUSE_VOICES[tour.voiceKey];
+    const multi = isMultiVoiceTour(tour);
+    const persona = ALL_STUDIO_VOICES[tour.voiceKey] || HOUSE_VOICES.male_historian;
     const stylePrompt = tour.styleSuffix ? `${persona.style}, ${tour.styleSuffix}` : persona.style;
-    const rawScript =
-      tour.beats.map((b) => String(b.text || b.subtitle).trim()).join(' <short pause> ') + ' <short pause>';
-    const fullScript = expandBritishDatesForSpeech(rawScript);
+    const rawScript = multi
+      ? tour.beats.map((b) => `${b.voiceKey || tour.voiceKey}:${String(b.text || b.subtitle).trim()}`).join('|')
+      : tour.beats.map((b) => String(b.text || b.subtitle).trim()).join(' <short pause> ') + ' <short pause>';
+    const fullScript = multi ? rawScript : expandBritishDatesForSpeech(rawScript);
     const hash = crypto
       .createHash('sha256')
       .update(`${tour.voiceKey}|${stylePrompt}|${fullScript}`)
@@ -358,61 +452,115 @@ async function compileSingleUnit(unitId, apiKey, maleId, femaleId, onlySet = nul
         );
       }
     }
-    if (isCached) {
-      continue;
+    if (isCached) continue;
+
+    if (multi) {
+      const beatWavPaths = [];
+      for (let bi = 0; bi < tour.beats.length; bi++) {
+        const b = tour.beats[bi];
+        const bVoiceKey = b.voiceKey || tour.voiceKey;
+        const bPersona = ALL_STUDIO_VOICES[bVoiceKey] || persona;
+        const bStyle = b.style || (tour.styleSuffix ? `${bPersona.style}, ${tour.styleSuffix}` : bPersona.style);
+        const bSpoken = expandBritishDatesForSpeech(String(b.text || b.subtitle).trim());
+        const bHash = crypto.createHash('sha256').update(`${bVoiceKey}|${bStyle}|${bSpoken}`).digest('hex').slice(0, 20);
+        const wavPath = path.join(UNIT_BEAT_CACHE_DIR, `${bHash}.wav`);
+        beatWavPaths.push(wavPath);
+        if (!fs.existsSync(wavPath) || fs.statSync(wavPath).size < 4000) {
+          if (!multiBeatByVoice.has(bVoiceKey)) multiBeatByVoice.set(bVoiceKey, []);
+          multiBeatByVoice.get(bVoiceKey).push({
+            label: `${tour.id}:${b.id || bi + 1}`,
+            stylePrompt: bStyle,
+            fullScript: bSpoken,
+            rawWavOutPath: wavPath,
+          });
+        }
+      }
+      pendingMulti.push({ tour, outMp3Path, beatWavPaths });
+    } else {
+      if (!singleByVoice.has(tour.voiceKey)) singleByVoice.set(tour.voiceKey, []);
+      singleByVoice.get(tour.voiceKey).push({ tour, outMp3Path, stylePrompt, fullScript });
     }
-    const job = { tour, outMp3Path, stylePrompt, fullScript };
-    if (tour.voiceKey === 'female_historian') femaleJobs.push(job);
-    else maleJobs.push(job);
   }
 
-  console.log(
-    `🎙️ [${unitId}] Synthesizing ${maleJobs.length} Male + ${femaleJobs.length} Female new/updated tour(s) (${toursList.length} total)...`
-  );
-  await Promise.all([
-    synthesizeQueue(apiKey, maleId, maleJobs, `${unitId}-M`),
-    synthesizeQueue(apiKey, femaleId, femaleJobs, `${unitId}-F`),
-  ]);
+  return { unitId, toursList, singleByVoice, multiBeatByVoice, pendingMulti, nextHashes, hashFile, existingOutPath, prevExistingTours };
+}
 
-  // Build final public/data/source_tours/<unit_id>.json with exact ffprobe durations & beat timings
-  const existingOutPath = path.join(ROOT, 'public', 'data', 'source_tours', `${unitId}.json`);
-  const prevExistingTours = fs.existsSync(existingOutPath)
-    ? JSON.parse(fs.readFileSync(existingOutPath, 'utf8')).tours || {}
-    : {};
-  // Always preserve existing tour keys not declared in spec.tours (e.g. unit_cover overtures & plate tours)
+async function finalizeCompiledUnit(plan, multiBeatDursMap) {
+  const { unitId, toursList, nextHashes, hashFile, existingOutPath, prevExistingTours } = plan;
+  if (!toursList.length) return;
   const outTours = { ...prevExistingTours };
 
   for (const tour of toursList) {
     const outMp3Path = path.join(AUDIO_DIR, `${tour.id}.mp3`);
-    const dur = Number(
-      execFileSync(
-        'ffprobe',
-        ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=noprint_wrappers=1:nokey=1', outMp3Path],
-        { encoding: 'utf8' }
-      ).trim()
-    );
-    const wordCounts = tour.beats.map((b) => String(b.text || b.subtitle).trim().split(/\s+/).length);
-    const totalWords = wordCounts.reduce((a, b) => a + b, 0);
-    const speechDur = Math.max(4, dur - 0.7);
-    let cumWords = 0;
-    const computedBeats = tour.beats.map((b, idx) => {
-      const startSec = idx === 0 ? 0 : Number(((cumWords / totalWords) * speechDur).toFixed(1));
-      cumWords += wordCounts[idx];
-      return {
-        id: b.id || `beat_${idx + 1}`,
-        label: b.label,
-        startSec,
-        scale: Number(b.scale) || 1.85,
-        originX: Number(b.originX ?? 50),
-        originY: Number(b.originY ?? 50),
-        subtitle: String(b.text || b.subtitle).trim(),
-      };
-    });
+    const dur = getMediaDurationSec(outMp3Path);
+    const multi = isMultiVoiceTour(tour);
+    let computedBeats;
+    if (multi && multiBeatDursMap.has(tour.id)) {
+      const durs = multiBeatDursMap.get(tour.id);
+      let cursor = 0;
+      computedBeats = tour.beats.map((b, idx) => {
+        const bVoiceKey = b.voiceKey || tour.voiceKey;
+        const bPersona = ALL_STUDIO_VOICES[bVoiceKey] || HOUSE_VOICES.male_historian;
+        const startSec = Number(cursor.toFixed(2));
+        const durSec = Number(durs[idx].toFixed(2));
+        cursor += durs[idx];
+        return {
+          id: b.id || `beat_${idx + 1}`,
+          label: b.label,
+          speaker: b.speaker || bPersona.label,
+          voiceKey: bVoiceKey,
+          startSec,
+          durSec,
+          scale: Number(b.scale) || 1.85,
+          originX: Number(b.originX ?? 50),
+          originY: Number(b.originY ?? 50),
+          subtitle: String(b.text || b.subtitle).trim(),
+        };
+      });
+    } else if (multi && prevExistingTours[tour.id]?.beats?.length === tour.beats.length) {
+      computedBeats = tour.beats.map((b, idx) => {
+        const prevB = prevExistingTours[tour.id].beats[idx];
+        const bVoiceKey = b.voiceKey || tour.voiceKey;
+        const bPersona = ALL_STUDIO_VOICES[bVoiceKey] || HOUSE_VOICES.male_historian;
+        return {
+          id: b.id || prevB.id || `beat_${idx + 1}`,
+          label: b.label,
+          speaker: b.speaker || prevB.speaker || bPersona.label,
+          voiceKey: bVoiceKey,
+          startSec: Number(prevB.startSec ?? 0),
+          ...(prevB.durSec != null ? { durSec: Number(prevB.durSec) } : {}),
+          scale: Number(b.scale) || 1.85,
+          originX: Number(b.originX ?? 50),
+          originY: Number(b.originY ?? 50),
+          subtitle: String(b.text || b.subtitle).trim(),
+        };
+      });
+    } else {
+      const wordCounts = tour.beats.map((b) => String(b.text || b.subtitle).trim().split(/\s+/).length);
+      const totalWords = wordCounts.reduce((a, b) => a + b, 0);
+      const speechDur = Math.max(4, dur - 0.7);
+      let cumWords = 0;
+      computedBeats = tour.beats.map((b, idx) => {
+        const startSec = idx === 0 ? 0 : Number(((cumWords / totalWords) * speechDur).toFixed(1));
+        cumWords += wordCounts[idx];
+        return {
+          id: b.id || `beat_${idx + 1}`,
+          label: b.label,
+          startSec,
+          scale: Number(b.scale) || 1.85,
+          originX: Number(b.originX ?? 50),
+          originY: Number(b.originY ?? 50),
+          subtitle: String(b.text || b.subtitle).trim(),
+        };
+      });
+    }
 
     const mins = Math.floor(Math.round(dur) / 60);
     const secs = Math.round(dur) % 60;
     const durFmt = `${mins}:${secs < 10 ? '0' : ''}${secs}`;
-    const voiceLabel = tour.voiceKey === 'female_historian' ? 'British Female Historian' : 'British Male Historian';
+    const persona = ALL_STUDIO_VOICES[tour.voiceKey] || HOUSE_VOICES.male_historian;
+    const voiceLabel = multi ? 'Two-Voice Curator Dialogue' : persona.label;
+    const voiceGender = multi ? 'mixed' : persona.gender;
     const isSolemn = tour.tone === 'solemn' || unitId === 'the_shoah';
     let ctaLabel = tour.ctaLabel || '';
     if (!ctaLabel && tour.mode === 'banner_intro') {
@@ -428,6 +576,8 @@ async function compileSingleUnit(unitId, apiKey, maleId, femaleId, onlySet = nul
     outTours[tour.id] = {
       mode: tour.mode,
       voice: voiceLabel,
+      voiceKey: tour.voiceKey,
+      voiceGender,
       ...(isSolemn ? { tone: 'solemn' } : {}),
       ...(ctaLabel ? { ctaLabel } : {}),
       ...(watchQuestion ? { watchQuestion } : {}),
@@ -456,22 +606,80 @@ async function compileSingleUnit(unitId, apiKey, maleId, femaleId, onlySet = nul
 
 async function main() {
   const rawArgs = process.argv.slice(2);
+  const dryRun = rawArgs.includes('--dry-run');
   const onlyArg = rawArgs.find((a) => a.startsWith('--only='));
   const onlySet = onlyArg
     ? new Set(onlyArg.slice('--only='.length).split(',').map((s) => s.trim()).filter(Boolean))
     : null;
   const unitIds = rawArgs.filter((a) => !a.startsWith('--'));
   if (unitIds.length === 0) {
-    console.error('Usage: node scripts/compile_unit_source_tours.mjs <unit_id> [unit_id_2 ...] [--only=id1,id2]');
+    console.error('Usage: node scripts/compile_unit_source_tours.mjs <unit_id> [unit_id_2 ...] [--only=id1,id2] [--batch] [--dry-run]');
     process.exit(1);
   }
-  const apiKey = resolveGeminiApiKey();
-  if (!apiKey) throw new Error('No GEMINI_API_KEY resolved.');
-  const maleId = await ensureHouseVoiceId(apiKey, 'male_historian');
-  const femaleId = await ensureHouseVoiceId(apiKey, 'female_historian');
 
+  const plans = [];
+  const globalSingleByVoice = new Map();
+  const globalMultiByVoice = new Map();
   for (const unitId of unitIds) {
-    await compileSingleUnit(unitId, apiKey, maleId, femaleId, onlySet);
+    const plan = await compileSingleUnit(unitId, null, null, onlySet, dryRun);
+    plans.push(plan);
+    for (const [vk, list] of plan.singleByVoice.entries()) {
+      if (!globalSingleByVoice.has(vk)) globalSingleByVoice.set(vk, []);
+      globalSingleByVoice.get(vk).push(...list);
+    }
+    for (const [vk, list] of plan.multiBeatByVoice.entries()) {
+      if (!globalMultiByVoice.has(vk)) globalMultiByVoice.set(vk, []);
+      globalMultiByVoice.get(vk).push(...list);
+    }
+  }
+
+  const totalSingle = [...globalSingleByVoice.values()].reduce((a, b) => a + b.length, 0);
+  const totalMultiBeats = [...globalMultiByVoice.values()].reduce((a, b) => a + b.length, 0);
+  const allVoiceKeys = new Set([...globalSingleByVoice.keys(), ...globalMultiByVoice.keys()]);
+  console.log(
+    `🎙️ Planned TTS: ${totalSingle} single-voice tour(s) + ${totalMultiBeats} multi-voice beat(s) across ${allVoiceKeys.size} voice(s) (${FORCE_BATCH ? 'BATCH 50%-OFF' : 'realtime+batch fallback'})`
+  );
+
+  if (dryRun) {
+    for (const vk of [...allVoiceKeys].sort()) {
+      console.log(`   - ${vk}: single=${globalSingleByVoice.get(vk)?.length || 0}, multiBeats=${globalMultiByVoice.get(vk)?.length || 0}`);
+    }
+    console.log('✅ Dry-run validation passed (0 TTS credits spent).');
+    return;
+  }
+
+  if (totalSingle > 0 || totalMultiBeats > 0) {
+    const apiKey = resolveGeminiApiKey();
+    if (!apiKey) throw new Error('No GEMINI_API_KEY resolved.');
+    const voiceIdMap = new Map();
+    for (const vk of allVoiceKeys) {
+      voiceIdMap.set(vk, await ensureHouseVoiceId(apiKey, vk));
+    }
+
+    const tasks = [];
+    for (const vk of [...allVoiceKeys].sort()) {
+      const voiceId = voiceIdMap.get(vk);
+      const combined = [
+        ...(globalSingleByVoice.get(vk) || []),
+        ...(globalMultiByVoice.get(vk) || []),
+      ];
+      if (!combined.length) continue;
+      tasks.push(synthesizeQueue(apiKey, voiceId, combined, vk, FORCE_BATCH));
+    }
+    // Run voice batches in bounded waves of 4 so we stay fast & gentle on API limits
+    for (let i = 0; i < tasks.length; i += 4) {
+      // eslint-disable-next-line no-await-in-loop
+      await Promise.all(tasks.slice(i, i + 4));
+    }
+  }
+
+  const multiBeatDursMap = new Map();
+  for (const plan of plans) {
+    for (const m of plan.pendingMulti) {
+      const durs = await stitchMultiVoiceTour(m.tour, m.beatWavPaths, m.outMp3Path);
+      multiBeatDursMap.set(m.tour.id, durs);
+    }
+    await finalizeCompiledUnit(plan, multiBeatDursMap);
   }
 }
 

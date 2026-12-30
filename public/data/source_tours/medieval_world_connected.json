@@ -1159,6 +1159,195 @@
       "matchImageSubstrings": [
         "l06_src_b_kilwa_coins.jpg"
       ]
+    },
+    "mwc_pc_01_tiraz_textile": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Modern British (30s)",
+      "voiceKey": "rev_female_modern_gb",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "l01_b3_tiraz_met"
+      ],
+      "title": "Woven Tiraz Silk From the Abbasid World",
+      "eyebrow": "Textile Fragment · 11th Century",
+      "image": "/images/medieval_world_connected/l01_b3_tiraz_met.jpg",
+      "audio": "/audio/source_tours/mwc_pc_01_tiraz_textile.mp3",
+      "audioHash": "658c84651c099114",
+      "credit": "Abbasid/Fatimid woven tiraz textile fragment · Metropolitan Museum CC0",
+      "durationSec": 32.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Birds Inside Woven Rings",
+          "startSec": 0,
+          "scale": 1.8,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "Look right along the pale middle band. Tiny woven birds face one another between curved heart-shaped leaves — astonishing detail worked thread by thread inside royal workshops."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cloth Like a Passport",
+          "startSec": 10.5,
+          "scale": 1.7,
+          "originX": 54,
+          "originY": 66,
+          "subtitle": "Called tiraz, fabrics like this carried embroidered blessings and rulers’ names. Caliphs gifted them to diplomats and merchants, linking Baghdad, Cairo, Spain, and the Indian Ocean."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fragile Survivors",
+          "startSec": 20.5,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Only the dry desert sands of Egypt saved frayed threads like these — reminding us that luxury cloth once mattered just as much as gold coin along medieval trade routes."
+        }
+      ]
+    },
+    "mwc_pc_06_djenne_equestrian": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Male — Modern British (30s)",
+      "voiceKey": "rev_male_modern_gb",
+      "voiceGender": "male",
+      "matchImageSubstrings": [
+        "l05_b2_djenne_equestrian_met"
+      ],
+      "title": "Cast Brass Horseman of Djenné",
+      "eyebrow": "Copper-Alloy Sculpture · 13th–15th Century",
+      "image": "/images/medieval_world_connected/l05_b2_djenne_equestrian_met.jpg",
+      "audio": "/audio/source_tours/mwc_pc_06_djenne_equestrian.mp3",
+      "audioHash": "8bee10c2efc9fef7",
+      "credit": "Djenné copper-alloy equestrian figure · Metropolitan Museum CC0",
+      "durationSec": 29,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Small Sculpture, Huge Power",
+          "startSec": 0,
+          "scale": 1.75,
+          "originX": 64,
+          "originY": 32,
+          "subtitle": "This tiny cast-metal figure weighs hardly anything — yet notice the warrior’s upright posture, arched back, and raised weapon perched atop a sleek sweeping horse."
+        },
+        {
+          "id": "b2",
+          "label": "2. Horses Meant Wealth",
+          "startSec": 9.7,
+          "scale": 1.7,
+          "originX": 46,
+          "originY": 56,
+          "subtitle": "In medieval West Africa’s Mali Empire, prized horses travelled south across the Sahara traded against gold and salt — turning cavalry into an unforgettable badge of royal strength."
+        },
+        {
+          "id": "b3",
+          "label": "3. Masters of Lost-Wax Metal",
+          "startSec": 20.5,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Forged along the Inland Niger Delta, delicate metalwork like this proved thriving urban workshops connected local rivers to trans-Saharan caravans."
+        }
+      ]
+    },
+    "mwc_pc_07_djenne_terracotta": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Educated Scottish (30s)",
+      "voiceKey": "rev_female_scottish_gb",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "l05_b5_djenne_terracotta_met"
+      ],
+      "title": "Seated Terracotta Figure from Djenné",
+      "eyebrow": "Fired Clay Sculpture · c. 13th Century",
+      "image": "/images/medieval_world_connected/l05_b5_djenne_terracotta_met.jpg",
+      "audio": "/audio/source_tours/mwc_pc_07_djenne_terracotta.mp3",
+      "audioHash": "9e828de279e04fca",
+      "credit": "Djenné terracotta seated figure · Metropolitan Museum CC0",
+      "durationSec": 34.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Quiet Grief or Deep Thought?",
+          "startSec": 0,
+          "scale": 1.7,
+          "originX": 34,
+          "originY": 44,
+          "subtitle": "Rested chin on bent knees, eyes closed, lips slightly parted — this clay figure feels shockingly human more than seven hundred years after a potter shaped it beside the River Niger."
+        },
+        {
+          "id": "b2",
+          "label": "2. Coiled Forms Down the Back",
+          "startSec": 13.4,
+          "scale": 1.85,
+          "originX": 68,
+          "originY": 44,
+          "subtitle": "Look closely along the curved spine. Sculptors added raised clay discs and serpents across many Djenné figures — thought to mark spiritual protection or healing rituals."
+        },
+        {
+          "id": "b3",
+          "label": "3. Unwritten Worlds Speak",
+          "startSec": 24.7,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Because clay endures centuries in damp earth, sculptures like this tell African stories far richer than any outside traveller’s diary alone."
+        }
+      ]
+    },
+    "mwc_pc_08_timbuktu_astronomy": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Curator Dialogue",
+      "voiceKey": "rev_female_modern_gb",
+      "voiceGender": "mixed",
+      "matchImageSubstrings": [
+        "l05_cameo_timbuktu_astronomy_math"
+      ],
+      "title": "Star Charts from Timbuktu’s Libraries",
+      "eyebrow": "Arabic Scientific Manuscript · West Africa",
+      "image": "/images/medieval_world_connected/l05_cameo_timbuktu_astronomy_math.jpg",
+      "audio": "/audio/source_tours/mwc_pc_08_timbuktu_astronomy.mp3",
+      "audioHash": "a71385c0a346f81d",
+      "credit": "Timbuktu astronomical and mathematical manuscript · Public Domain",
+      "durationSec": 33.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Nested Star Rings",
+          "speaker": "Curator",
+          "voiceKey": "rev_female_modern_gb",
+          "startSec": 0,
+          "durSec": 10.14,
+          "scale": 1.7,
+          "originX": 28,
+          "originY": 48,
+          "subtitle": "Look at those hand-drawn concentric circles on the left page — carefully mapping constellations, seasons, and the path of the moon in crisp red and brown ink."
+        },
+        {
+          "id": "b2",
+          "label": "2. Maths Right Beside It",
+          "speaker": "Historian",
+          "voiceKey": "rev_male_northern_gb",
+          "startSec": 10.14,
+          "durSec": 11.36,
+          "scale": 1.75,
+          "originX": 74,
+          "originY": 36,
+          "subtitle": "Jump to the right leaf! Detailed Arabic commentary tracks lunar stations and calculations beneath — proving Timbuktu traded manuscripts and ideas as passionately as gold and salt."
+        },
+        {
+          "id": "b3",
+          "label": "3. Family Libraries Endure",
+          "speaker": "Curator",
+          "voiceKey": "rev_female_modern_gb",
+          "startSec": 21.5,
+          "durSec": 12.09,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Over centuries, scholars in Timbuktu copied hundreds of thousands of pages on law, poetry, medicine, and astronomy — shattering any myth that medieval Africa lacked written learning."
+        }
+      ]
     }
   }
 }

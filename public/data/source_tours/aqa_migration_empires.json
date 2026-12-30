@@ -1763,6 +1763,195 @@
           "subtitle": "Pull back to hold both truth and tragedy together. Following Kristallnacht, Britain admitted nearly ten thousand Kindertransport children, saving their lives — yet strict visa rules left most of their parents trapped in Nazi Europe."
         }
       ]
+    },
+    "aqame_pc_01_roanoke_fort": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Male — Modern British (30s)",
+      "voiceKey": "rev_male_modern_gb",
+      "voiceGender": "male",
+      "matchImageSubstrings": [
+        "l06_b1_raleigh_roanoke_fort"
+      ],
+      "title": "Fort Raleigh at Roanoke",
+      "eyebrow": "Archaeological Reconstruction Sketch · Depicting 1585",
+      "image": "/images/aqa_migration_empires/l06_b1_raleigh_roanoke_fort.jpg",
+      "audio": "/audio/source_tours/aqame_pc_01_roanoke_fort.mp3",
+      "audioHash": "04a733bfe82aff85",
+      "credit": "National Park Service reconstruction drawing, Fort Raleigh · Public Domain",
+      "durationSec": 31.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Shaped Like a Star",
+          "startSec": 0,
+          "scale": 1.55,
+          "originX": 48,
+          "originY": 46,
+          "subtitle": "Check the sharp triangular earthen points jutting outward around this tiny fort. Military engineers designed bastion shapes like this so musketeers could fire along every wall without blind spots."
+        },
+        {
+          "id": "b2",
+          "label": "2. Just One Timber Hut Inside",
+          "startSec": 10,
+          "scale": 1.85,
+          "originX": 42,
+          "originY": 28,
+          "subtitle": "Yet inside the moat stood scarcely more than a single storehouse packed with barrels of gunpowder and salt pork — proof of how small and fragile England’s first Atlantic foothold really was."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Roanoke Vanished",
+          "startSec": 21,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "When supply ships returned three years later after the Spanish Armada crisis, the colony was empty — leaving only the single word Croatoan carved into a wooden post."
+        }
+      ]
+    },
+    "aqame_pc_02_spitalfields_silk": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Modern British (30s)",
+      "voiceKey": "rev_female_modern_gb",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "l08_b3_spitalfields_silk_1745"
+      ],
+      "title": "Spitalfields Huguenot Silk",
+      "eyebrow": "Woven & Embroidered Silk · c. 1745",
+      "image": "/images/aqa_migration_empires/l08_b3_spitalfields_silk_1745.jpg",
+      "audio": "/audio/source_tours/aqame_pc_02_spitalfields_silk.mp3",
+      "audioHash": "2945b9208ffbd68d",
+      "credit": "18th-century Spitalfields silk textile detail · Public Domain / CC0",
+      "durationSec": 31.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Patterns Within Patterns",
+          "startSec": 0,
+          "scale": 1.75,
+          "originX": 34,
+          "originY": 56,
+          "subtitle": "Look past the bright red flowers right into the cream cloth underneath. Tiny white woven leaves shimmer as light shifts — masterwork damask created on narrow wooden looms."
+        },
+        {
+          "id": "b2",
+          "label": "2. Skill Brought by Refugees",
+          "startSec": 11.7,
+          "scale": 1.75,
+          "originX": 64,
+          "originY": 36,
+          "subtitle": "After King Louis the Fourteenth outlawed Protestantism in France, thousands of Huguenot weavers fled to East London’s Spitalfields — bringing luxury silk skills that made England Europe’s rival."
+        },
+        {
+          "id": "b3",
+          "label": "3. Migration Shaping Craft",
+          "startSec": 23.4,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Every petal stitched across this delicate cloth shows how refugees fleeing persecution reshaped Britain’s economy, fashion, and language."
+        }
+      ]
+    },
+    "aqame_pc_05_black_loyalist": {
+      "mode": "source_tour",
+      "voice": "Two-Voice Curator Dialogue",
+      "voiceKey": "rev_female_scottish_gb",
+      "voiceGender": "mixed",
+      "matchImageSubstrings": [
+        "l07_s5_black_loyalist_nova_scotia"
+      ],
+      "title": "Black Loyalist Wood Cutter, 1788",
+      "eyebrow": "Watercolour · William Booth, Nova Scotia",
+      "image": "/images/aqa_migration_empires/l07_s5_black_loyalist_nova_scotia.jpg",
+      "audio": "/audio/source_tours/aqame_pc_05_black_loyalist.mp3",
+      "audioHash": "c54fc98b7333a4e4",
+      "credit": "William Booth, Black Wood Cutter at Shelburne, Nova Scotia (1788) · Public Domain",
+      "durationSec": 35,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hard Winter Work",
+          "speaker": "Curator",
+          "voiceKey": "rev_female_scottish_gb",
+          "startSec": 0,
+          "durSec": 9.31,
+          "scale": 1.75,
+          "originX": 40,
+          "originY": 56,
+          "subtitle": "A lone figure bends across a heavy timber log resting on a wooden trestle — sawing firewood by hand across bare frozen ground in Nova Scotia."
+        },
+        {
+          "id": "b2",
+          "label": "2. Promises Broken on Arrival",
+          "speaker": "Historian",
+          "voiceKey": "rev_male_northern_gb",
+          "startSec": 9.31,
+          "durSec": 12.29,
+          "scale": 1.8,
+          "originX": 16,
+          "originY": 22,
+          "subtitle": "Notice the faded pencil title in the corner: A Black Wood Cutter at Shelburne, seventeen eighty-eight. Thousands escaped American slavery to fight for Britain, promised freedom and good land."
+        },
+        {
+          "id": "b3",
+          "label": "3. Resilience in Deep Shadow",
+          "speaker": "Curator",
+          "voiceKey": "rev_female_scottish_gb",
+          "startSec": 21.6,
+          "durSec": 13.37,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Most received rocky scraps or waited years for plots while white Loyalists took the best farms — yet communities like Shelburne endured, and many later sailed onward to help build Sierra Leone."
+        }
+      ]
+    },
+    "aqame_pc_08_windrush_square": {
+      "mode": "source_tour",
+      "voice": "HistoryStep Female — Modern British (30s)",
+      "voiceKey": "rev_female_modern_gb",
+      "voiceGender": "female",
+      "matchImageSubstrings": [
+        "l15_s4_windrush_square_brixton"
+      ],
+      "title": "Windrush Square, Brixton",
+      "eyebrow": "Contemporary View · South London",
+      "image": "/images/aqa_migration_empires/l15_s4_windrush_square_brixton.jpg",
+      "audio": "/audio/source_tours/aqame_pc_08_windrush_square.mp3",
+      "audioHash": "f824a1c78c49bbd1",
+      "credit": "Windrush Square, Brixton (Tate Library & Ritzy) · Public Domain / CC0",
+      "durationSec": 32.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Library and Gathering Ground",
+          "startSec": 0,
+          "scale": 1.55,
+          "originX": 64,
+          "originY": 44,
+          "subtitle": "Across the bright open plaza stands the red-brick Tate Central Library, facing tree-shaded benches where generations of South London families meet, celebrate, and remember."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Cinema Next Door",
+          "startSec": 10.1,
+          "scale": 1.7,
+          "originX": 20,
+          "originY": 64,
+          "subtitle": "Just beneath the green plane tree sits the historic Ritzy cinema — a beloved neighbourhood landmark linking post-war Caribbean migrants with Brixton’s everyday cultural heartbeat."
+        },
+        {
+          "id": "b3",
+          "label": "3. Naming a Shared History",
+          "startSec": 20.6,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Officially named Windrush Square in nineteen ninety-eight, this pavement honours the Empire Windrush generation who helped rebuild Britain’s hospitals, railways, and public life after nineteen forty-eight."
+        }
+      ]
     }
   }
 }

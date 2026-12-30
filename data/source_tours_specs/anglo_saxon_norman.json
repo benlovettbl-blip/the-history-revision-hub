@@ -1460,6 +1460,45 @@
           "text": "Dying in Rouen, William I left Normandy to eldest son Robert Curthose and England to Rufus. How would barons holding cross-Channel lands react in Bishop Odo’s 1088 revolt?"
         }
       ]
+    },
+    {
+      "id": "asn_pc_04_cliffords_tower",
+      "mode": "source_tour",
+      "voiceKey": "rev_female_scottish_gb",
+      "title": "Clifford’s Tower Above York",
+      "eyebrow": "Norman Motte & Shell Keep · Founded 1068",
+      "image": "/images/anglo_saxon_norman/l06_b2_cliffords_tower_york.jpg",
+      "credit": "Clifford’s Tower, York · Public Domain",
+      "matchImageSubstrings": [
+        "l06_b2_cliffords_tower_york",
+        "med7_l2_card_cliffords_tower_york_motte"
+      ],
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Steep Earth Mound",
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 78,
+          "text": "Start down on the steep green slope rather than the stone top. Local workers were forced to pile up thousands of tonnes of earth to build this motte after northern rebels challenged King William."
+        },
+        {
+          "id": "b2",
+          "label": "2. Four-Lobed Stone Crown",
+          "scale": 1.65,
+          "originX": 49,
+          "originY": 44,
+          "text": "The pale limestone keep crowning the hill is actually a thirteenth-century rebuild shaped like a four-leaf clover, replacing William’s timber towers that twice burned down."
+        },
+        {
+          "id": "b3",
+          "label": "3. Watching Every Street",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Cast across York in low evening shadows, this single silhouette taught every citizen a blunt lesson: Norman rule stood higher than every roof in the city."
+        }
+      ]
     }
   ]
 }
