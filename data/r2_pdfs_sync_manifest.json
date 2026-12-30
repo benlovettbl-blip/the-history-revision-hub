@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-30T17:13:08.498Z",
+  "updatedAt": "2026-12-30T18:03:41.174Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -9055,11 +9055,11 @@
       "uploadedAt": "2026-12-11T12:10:04.956Z"
     },
     "pdfs/ocr_alexander_textbook.pdf": {
-      "sha256": "4736c189415b83b8972d297ff496fdf551a058be7ecbfbba79d544baa0fbb467",
-      "md5": "475727b3f6b8a3e3c8b71ecd9f068968",
-      "bytes": 3260640,
-      "mtimeMs": 1798325035634,
-      "uploadedAt": "2026-12-26T22:48:07.152Z"
+      "sha256": "4651f41560c8480430d22f35609375d14ddf7315e644c4a210143c2e02c2545b",
+      "md5": "0a489313f9cba32caa9d9b79339793ea",
+      "bytes": 3262075,
+      "mtimeMs": 1798652592770,
+      "uploadedAt": "2026-12-30T18:03:40.239Z"
     },
     "pdfs/ocr_alexander/ocr_alexander_lesson_02_workbook.pdf": {
       "sha256": "aeebca15b255362408bb712b8a3646b6ae01b6db76b7ccd84472c6601b43fee2",
@@ -9181,18 +9181,18 @@
       "uploadedAt": "2026-12-09T23:55:38.584Z"
     },
     "pdfs/ocr_cleopatra_pupil_workbook_KT2.pdf": {
-      "sha256": "6802159bd94112c4a87c5e66c7ae2c2b9b01c7952a5bf638555aa9554d84f4fb",
-      "md5": "3fe407f4006a710cd1ae8b4d8288b27c",
-      "bytes": 1962374,
-      "mtimeMs": 1798080942751,
-      "uploadedAt": "2026-12-24T03:02:40.778Z"
+      "sha256": "e2069f916355736304fa6fd24fcdbf68f0578694eb59424a767a89d6985f14d0",
+      "md5": "8adb956d3d29d14ad187aafd88d82575",
+      "bytes": 1962326,
+      "mtimeMs": 1798652617045,
+      "uploadedAt": "2026-12-30T18:03:40.099Z"
     },
     "pdfs/ocr_cleopatra_pupil_workbook_KT1.pdf": {
-      "sha256": "be5417b55be03bf4f49faf0e0b1e1d6bab8cfb39f9cca2576fd103d53f0b8279",
-      "md5": "817f85fda1fdcc8ffdde429a36ad79da",
-      "bytes": 2274393,
-      "mtimeMs": 1798080939817,
-      "uploadedAt": "2026-12-24T03:02:40.812Z"
+      "sha256": "2eacc526b773571a31d82c35b422069fe521681549869b1bbb37658c552e3942",
+      "md5": "93e7015acc66f2cbfc2a342463bb1db5",
+      "bytes": 2274397,
+      "mtimeMs": 1798652614672,
+      "uploadedAt": "2026-12-30T18:03:40.189Z"
     },
     "pdfs/ocr_cleopatra_pupil_workbook_KT4_markscheme.pdf": {
       "sha256": "6aee5ebc7110d13e7ca0a929038fccb2b08af73a44871b3c762bcd950a1418fd",
@@ -9209,11 +9209,11 @@
       "uploadedAt": "2026-12-24T03:02:40.607Z"
     },
     "pdfs/ocr_cleopatra_pupil_workbook_KT4.pdf": {
-      "sha256": "32b0025dd9d815703ba5897991e5c5fa58d1bd791a9fecd9f2a96773b5a9228d",
-      "md5": "14ad5c9e74c663ca31a85809efc92aed",
-      "bytes": 2004107,
-      "mtimeMs": 1798080947467,
-      "uploadedAt": "2026-12-24T03:02:40.962Z"
+      "sha256": "4aa05298ad69f80524e39b59704a423231b2883839f4f6df15ae595bc44e43dd",
+      "md5": "4392da9ee8346755013b728656a56700",
+      "bytes": 2004119,
+      "mtimeMs": 1798652621546,
+      "uploadedAt": "2026-12-30T18:03:40.122Z"
     },
     "pdfs/ocr_cleopatra_pupil_workbook_master_markscheme.pdf": {
       "sha256": "ce1fff038ef4bae3dc59db0f7476e5da4fa831ba89734f8927bfc5067ab5719f",
@@ -9223,18 +9223,18 @@
       "uploadedAt": "2026-12-24T03:02:40.831Z"
     },
     "pdfs/ocr_cleopatra_pupil_workbook_KT3.pdf": {
-      "sha256": "74d93259f4f68dd7ba2b45d869edd886e9af41e270e21596a48895bc3601a511",
-      "md5": "4bb335d0a9519848216a5f7826fc5139",
-      "bytes": 2155744,
-      "mtimeMs": 1798080944969,
-      "uploadedAt": "2026-12-24T03:02:40.959Z"
+      "sha256": "35bc85d24c84d7d601c6079ae4515bf816a66ab8938fe895886d3117c1d25588",
+      "md5": "59f6d44775e950ebb71d3c0ca9fe91e0",
+      "bytes": 2155757,
+      "mtimeMs": 1798652619212,
+      "uploadedAt": "2026-12-30T18:03:40.334Z"
     },
     "pdfs/ocr_cleopatra_pupil_workbook_master.pdf": {
-      "sha256": "6cfec695d1d7377652530b939d98b3a09c5bf6efa3ff90d39517a4502e4900b6",
-      "md5": "715a8a6307436200b5baa1dc160e0ca9",
-      "bytes": 7126005,
-      "mtimeMs": 1798080412669,
-      "uploadedAt": "2026-12-24T03:02:41.532Z"
+      "sha256": "8cca941ca38f75adfa42610933ff10bda91154b5ff12fc7710b328d0edfc6a86",
+      "md5": "ebcaeae9aaef7ebaec04680f7cd8f2cf",
+      "bytes": 7125881,
+      "mtimeMs": 1798652627786,
+      "uploadedAt": "2026-12-30T18:03:41.017Z"
     },
     "pdfs/ocr_cleopatra_retrieval_answer_key.pdf": {
       "sha256": "20fdfa1ade05e8d415de43b49567034f20243baf0fc3f42821d8ee973b3dd191",
@@ -9265,18 +9265,18 @@
       "uploadedAt": "2026-12-12T13:56:27.878Z"
     },
     "pdfs/ocr_cleopatra_textbook.pdf": {
-      "sha256": "a42a7705dd7492dc9a23a19c1bc7d7bb8d22e405b24af29e2741b0bab8dd97d3",
-      "md5": "463197697fa7d8b495b7eb7077ef9d30",
-      "bytes": 3387433,
-      "mtimeMs": 1798325049437,
-      "uploadedAt": "2026-12-26T22:48:07.483Z"
+      "sha256": "27a5f01f030f4afbca66880555eb050f8496f297fcc505df9a669b6aa1b3de85",
+      "md5": "4a362901d8eda32d2ba7a94357e66b9b",
+      "bytes": 3388897,
+      "mtimeMs": 1798652608274,
+      "uploadedAt": "2026-12-30T18:03:40.403Z"
     },
     "pdfs/ocr_cleopatra_pupil_workbook.pdf": {
-      "sha256": "fa17a549ab7103d3ab88c0c8813a9743d84e04c22dad3cce02a6d22f77fe60b9",
-      "md5": "93b0388291e7df433e284d578a0765e0",
-      "bytes": 4401768,
-      "mtimeMs": 1798080938130,
-      "uploadedAt": "2026-12-24T03:02:41.151Z"
+      "sha256": "8cca941ca38f75adfa42610933ff10bda91154b5ff12fc7710b328d0edfc6a86",
+      "md5": "ebcaeae9aaef7ebaec04680f7cd8f2cf",
+      "bytes": 7125881,
+      "mtimeMs": 1798652627788,
+      "uploadedAt": "2026-12-30T18:03:41.174Z"
     },
     "pdfs/ocr_cleopatra/ocr_cleopatra_lesson_01_workbook.pdf": {
       "sha256": "cc3132367bfe1e32e9abb1f05bacb151e72f182bd52222551aa304d1d13d0977",
@@ -9475,11 +9475,11 @@
       "uploadedAt": "2026-12-12T13:56:27.963Z"
     },
     "pdfs/ocr_foundations_of_rome_textbook.pdf": {
-      "sha256": "570355d0aa0accb9f27c9790c383c6d537b9ff22ac3c816e34c66473e4fb1386",
-      "md5": "930e774711f62e7d7e60e9b6ba76b9ed",
-      "bytes": 3228009,
-      "mtimeMs": 1798325042500,
-      "uploadedAt": "2026-12-26T22:48:07.340Z"
+      "sha256": "bbbb68f596b71d3ee0a2dfb1d4d824f65aff1ef97ced90804ea6ee7dd8a27527",
+      "md5": "b9704102bb90be650eb35f180ede9f8d",
+      "bytes": 3241258,
+      "mtimeMs": 1798652600940,
+      "uploadedAt": "2026-12-30T18:03:40.791Z"
     },
     "pdfs/ocr_foundations_of_rome_revision_guide.pdf": {
       "sha256": "4b30176eb5eaf701945bc36964430a713364d005f8645f5687a2a91692bfe8cc",
@@ -9699,11 +9699,11 @@
       "uploadedAt": "2026-12-11T12:10:09.507Z"
     },
     "pdfs/ocr_persian_empire_textbook.pdf": {
-      "sha256": "a1b1ae9d960ac528ecafd50deffa22adc0a87f3ce9c9194bc7cb20a83f747da2",
-      "md5": "7269755c1ebcb7f1a13d51dc1e539a06",
-      "bytes": 3291532,
-      "mtimeMs": 1798325028355,
-      "uploadedAt": "2026-12-26T22:48:07.457Z"
+      "sha256": "24798edcc7b59a789b2cb23ae800f56553f026dcf954e14e8904351a99bea38a",
+      "md5": "c59be2155a94f9b6887230a26f871995",
+      "bytes": 3292024,
+      "mtimeMs": 1798652584687,
+      "uploadedAt": "2026-12-30T18:03:40.674Z"
     },
     "pdfs/ocr_persian_empire_revision_guide.pdf": {
       "sha256": "77c731af4c8c780d41e721a145134c867326affad64745438e08cd0e0a6aeb25",
@@ -11897,39 +11897,39 @@
       "uploadedAt": "2026-12-28T03:09:11.849Z"
     },
     "pdfs/whole_school_curriculum_overview.pdf": {
-      "sha256": "9486274f098d53e00a381c57cdedd27b64880a091661079352924431d93b3df7",
-      "md5": "a68adda17a7656cf3800a7931a531bee",
+      "sha256": "d68f031379328936d2cc41c7dee8ccfc1bded9137b84fc9a23cfcf555d5eb613",
+      "md5": "c9b1c0d8e2a354a5ef44db725bd92749",
       "bytes": 339448,
-      "mtimeMs": 1798631444049,
-      "uploadedAt": "2026-12-30T16:55:15.157Z"
+      "mtimeMs": 1798653749238,
+      "uploadedAt": "2026-12-30T18:03:40.373Z"
     },
     "pdfs/year_10_sow.pdf": {
-      "sha256": "d8c712abd2fd51af3b6f30d9c333052564d542d6e98d5b17d5faa43d1e612110",
-      "md5": "f967450dfe02c32ce678e6688f5c4632",
+      "sha256": "ec794272660c472300c9306505e0e63a85a7d4cf2ee5158564f96e239b686d4f",
+      "md5": "c4b87a5409e69d228d88bc9e446c3b15",
       "bytes": 1469422,
-      "mtimeMs": 1798631453199,
-      "uploadedAt": "2026-12-30T16:55:15.257Z"
+      "mtimeMs": 1798653761626,
+      "uploadedAt": "2026-12-30T18:03:40.639Z"
     },
     "pdfs/year_11_sow.pdf": {
-      "sha256": "31e882eb28cf1aba9b33eb64479b7dde0c48c12768c265144df447ca5ad83d81",
-      "md5": "3f6ab098ce50efb4c90551cd4de8dea3",
+      "sha256": "11fc3c8d867924e3448b2c5b003175c3628d0f6ef951392a4ea14991950e246e",
+      "md5": "ddebbc041373a5f7c2cfcf04e4ad2659",
       "bytes": 1682300,
-      "mtimeMs": 1798631455456,
-      "uploadedAt": "2026-12-30T16:55:15.346Z"
+      "mtimeMs": 1798653764163,
+      "uploadedAt": "2026-12-30T18:03:40.657Z"
     },
     "pdfs/year_7_sow.pdf": {
-      "sha256": "2ff59aa0363b88d6208a67b94b10ef7de58a2dbff8bd31e146c03eb09222d322",
-      "md5": "7742d2eba98e4a523b5082beba1e6800",
+      "sha256": "6cb46346750b062b40e89577b56c5eec713a6559234dce4871769e2e1877d92d",
+      "md5": "190dd522f6c98d3022f660aaad45e3a0",
       "bytes": 1120007,
-      "mtimeMs": 1798631446111,
-      "uploadedAt": "2026-12-30T16:55:15.174Z"
+      "mtimeMs": 1798653751861,
+      "uploadedAt": "2026-12-30T18:03:40.656Z"
     },
     "pdfs/year_8_sow.pdf": {
-      "sha256": "5d196f96d354f9ee41f503b28da9979c2f0801963e5311c08061f1d87a7b9455",
-      "md5": "7c74a3048c215109d57f2b1cb20e08db",
+      "sha256": "f36f238565ffac69b11d32842445fe1ca93893a2234120094f3e6420b0b984a8",
+      "md5": "d867c53ced3591bb92773e3ccbaa1ec8",
       "bytes": 1318565,
-      "mtimeMs": 1798631448186,
-      "uploadedAt": "2026-12-30T16:55:15.162Z"
+      "mtimeMs": 1798653755176,
+      "uploadedAt": "2026-12-30T18:03:40.697Z"
     },
     "pdfs/year11_usa_overdue_booster.pdf": {
       "sha256": "ce69e5c59be33e680023d738c2e710d9477908fb33f59f626a6ddeed7b5ba5ee",
@@ -11946,11 +11946,11 @@
       "uploadedAt": "2026-12-09T23:56:01.411Z"
     },
     "pdfs/year_9_sow.pdf": {
-      "sha256": "2967033db383eef88bf13163fff4d8583fbd898b15702b1c57a2eda9f0df9020",
-      "md5": "6e952a06cd41029eb6cfc9fa7d61161a",
+      "sha256": "4183471c923ded97499136e99c4751ade45c9b65f735b82fef064a8d10e0b695",
+      "md5": "a9d66cf67a9841ea3844aef161454b12",
       "bytes": 1505766,
-      "mtimeMs": 1798631450678,
-      "uploadedAt": "2026-12-30T16:55:15.499Z"
+      "mtimeMs": 1798653758172,
+      "uploadedAt": "2026-12-30T18:03:40.977Z"
     },
     "pdfs/mocks/maos_china/maos_china_mock_kt3.pdf": {
       "sha256": "9cf075ab82883b89317fd301be7ffeedb84e8558515ba1f8ee4d71eb3e73dc5b",
@@ -14112,7 +14112,7 @@
       "sha256": "5a0575016b0769cd8c0649fb8d3d68ab703c1c873ef1f25694603154c0eb2aea",
       "md5": "d20fb2292c013609dc6111fef96f121f",
       "bytes": 12667311,
-      "mtimeMs": 1797771354196,
+      "mtimeMs": 1798652253664,
       "uploadedAt": "2026-12-20T02:27:03.763Z"
     },
     "pdfs/cie_20c_core_pupil_workbook_markscheme.pdf": {
@@ -16681,7 +16681,7 @@
       "sha256": "564f9ebac0285f6d7847eef7b34868c36fef558ae826c4994d44e021cf50c606",
       "md5": "70fe599433b1cf143c070568f7f32374",
       "bytes": 8304298,
-      "mtimeMs": 1797771354287,
+      "mtimeMs": 1798652253781,
       "uploadedAt": "2026-12-20T02:50:03.292Z"
     },
     "pdfs/ks1_pioneers_flight_exploration/ks1_pioneers_flight_exploration_ko_and_working_wall.pdf": {
@@ -16695,7 +16695,7 @@
       "sha256": "953f83ffcdeed918d1ed214a4659b80a765c506d04cb8e2787afe7efb4dd6509",
       "md5": "378f6fd8834d6baaf26ff4d85996aa69",
       "bytes": 8723779,
-      "mtimeMs": 1797771354357,
+      "mtimeMs": 1798652253842,
       "uploadedAt": "2026-12-20T02:50:05.140Z"
     },
     "pdfs/ks1_pioneers_flight_exploration/ks1_pioneers_flight_exploration_table_cards.pdf": {
@@ -16793,7 +16793,7 @@
       "sha256": "fd6a1326872fc3835f199ebe2e776d2b46b021c59f9e8c58b9e9a43f493ca1f6",
       "md5": "c6bd6632503b342e1013cd33bd3e7b41",
       "bytes": 7597817,
-      "mtimeMs": 1797771354419,
+      "mtimeMs": 1798652253897,
       "uploadedAt": "2026-12-20T02:42:32.191Z"
     },
     "pdfs/ks1_local_history_doorstep/ks1_local_history_doorstep_teacher_quick_card.pdf": {
@@ -16842,7 +16842,7 @@
       "sha256": "f0c6ab00d05f0c692ad6c075994c2adedbc2a9118d54d78a625fc28217e93d5c",
       "md5": "1e6812a1b5dea41797046bd41aca6c63",
       "bytes": 7989354,
-      "mtimeMs": 1797771354236,
+      "mtimeMs": 1798652253722,
       "uploadedAt": "2026-12-20T02:56:44.129Z"
     },
     "pdfs/ks1_castles_and_monarchs/ks1_castles_and_monarchs_floorbook_topic_pack.pdf": {
@@ -16856,7 +16856,7 @@
       "sha256": "f3617061cb33b1987c16fc1ae606a7fa17ad9b4b7dcc570d0ae11f5de0564612",
       "md5": "ed6856089f6c6d2f155705cd98f4c940",
       "bytes": 10501145,
-      "mtimeMs": 1797771354115,
+      "mtimeMs": 1798652253555,
       "uploadedAt": "2026-12-20T02:56:51.305Z"
     },
     "pdfs/ks1_castles_and_monarchs/ks1_castles_and_monarchs_table_cards.pdf": {
