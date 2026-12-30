@@ -338,3 +338,26 @@
   - `verify_sanitization.cjs`: **`20,111 files inspected, 0 issues`**
   - `npm run audit:security` & `npm run audit:privacy`: **`100% PASS`**
   - `npm run build`: **Passed (`17.00s`, `13,538` files, `0 >= 25 MiB`)**
+
+---
+
+## 6. Phase 2 Optional Narrative & Stem Polish (30 Dec 2026)
+
+> **Status:** ✅ **COMPLETE & R2-LIVE** — Executed cleanly inside isolated worktree `C:\Projects\historystep-ocr-j198-polish` (branch `worktree/ocr-j198-polish`; zero collisions with concurrent `main` KDP edits or sibling board worktrees).
+
+### Delta Studio TTS (`12` Exact Clips · `10` Batch 50%-Off + `2` Realtime · `0` Failures)
+- **`ocr_persian_empire` (`4` batch @ 50% off):** Raised all 4 borderline `<95w` blocks above floor (`L1.B2`: `94w → 98w`, `L3.B1`: `94w → 99w`, `L3.B5`: `93w → 103w`, `L9.B3`: `93w → 100w`; `lesson_1_1_b2` 223 KB, `lesson_1_3_b1` 217 KB, `lesson_1_3_b5` 219 KB, `lesson_3_3_b3` 196 KB).
+- **`ocr_cleopatra` (`1` realtime):** Raised lone `<95w` block (`L5.B3`: `94w → 101w`; `lesson_2_2_b3` 246 KB).
+- **`ocr_foundations_of_rome` (`6` batch @ 50% off):** Smoothed syllabus-paste echoes, removed `"exam boundary"` meta-phrase, kept 100% KT verbatim spec word-lock (incl. `"for this era"` / `"in this time"` & `"Ancus Marcius"`), trimmed blocks `<= 115w`, and converted to curly apostrophes (`L1.B3`: `122w → 100w`, `L3.B2`: `119w → 110w`, `L3.B4`: `116w → 105w`, `L3.B5`: `118w → 109w`, `L9.B4`: `111w → 109w`, `L12.B4`: `122w → 110w`; `lesson_1_1_b3` 233 KB, `lesson_1_3_b2` 216 KB, `lesson_1_3_b4` 216 KB, `lesson_1_3_b5` 211 KB, `lesson_3_3_b4` 242 KB, `lesson_4_3_b4` 256 KB).
+- **`ocr_alexander` (`1` realtime):** Voiced `Cleitarchus` and the `Vulgate` tradition inside `L12.B4` (`110w → 115w`; `lesson_4_3_b4` 238 KB).
+
+### `$0.00` TTS Hygiene & Co-Adaptation
+- **`ocr_cleopatra` `--stem-strict` fixes:** Removed `"so strongly"` (`L4` Q14 `cleo_l4_q14`) and `"such strong"` (`L6` Q14 `cleo_l6_q14`); replaced off-topic Actium figures boilerplate on `10/12` Q14 `examiner_tip` fields (`L1–L9`, `L12`; kept on `L10–L11`).
+- **`ocr_foundations_of_rome` apostrophe normalisation:** Converted all remaining `24` straight-apostrophe blocks (`L1–L7`) to curly `‘`/`’` (`0` straight apostrophes across all 60 blocks) and refreshed their `24` SHA-256 hashes in `audio_hashes.json` at `$0.00` TTS (pre-TTS dry-run confirmed exact `12` delta clips).
+- **`ocr_alexander` Mind Map:** Added Ring 5 mastery pill `kt4_3_s2_c1_t3` (*Cleitarchus & Vulgate poison drama*) at `lessonIndex: 11, stageIndex: 3` in `data/` & `public/data/`.
+- **Co-Adaptation:** Updated `concept_widget` cards (`Rome L1.B3`, `Alex L12.B4`) & re-stamped all affected `prose_hash` values (incl. `ocr_cleopatra L5.S4` `post_stage_5` → `42a8b4be553f`), `visual_story_sheet` `paired_prose_hash` values, `sync_stage_questions.cjs`, and `sync_unit.cjs --skip-pdfs` across all 4 units (`timings=72`, `hashes=60` preserved per unit).
+
+### Print Recompiles, Visual QA, R2 & Final Gates
+- **Structural & 5-Gate Pre-TTS Suite (4/4 OCR Units):** `0` `<95w` blocks across `240` blocks · `0` cross-block 9-gram overlaps in Rome · `0` straight apostrophes · `0` `"exam boundary"` meta-phrases · `Cleitarchus`/`Vulgate` live in Alexander NB · `0` Narrative/Infographic/Mind-Map KT gaps (`231` clauses) · **`0` `--stem-strict` warnings** · `240/240` calibration pass · `0` readability violations · `0` hygiene errors/warnings · `240/240` stage answerability pass · `48/48` Do Now grounded · `0` Spotlight issues.
+- **Print & Visual QA:** `render_ocr_28page_master_textbooks.cjs all` (`4 × 28/28p`, `0px` overflow, verbatim `60/60`) · `render_ocr_workbooks.cjs ocr_cleopatra` (`KT1–KT4` `12/12p` + `48/48p` Master, `0px` overflow) · `check_overflows.cjs --strict` (`0` overflows, `0` pages `>150px` dead space across all 4 units) · 5 rendered PNG pages inspected (`persia_l1_tb`, `rome_l12_tb`, `alex_l12_tb`, `cleo_l5_tb`, `cleo_kt2_q14_wb`).
+- **Freshness & R2 Live Sync:** `verify_unit_freshness.cjs` **`100% FRESH`** across all 4 OCR units · `npm run sync:audio:r2` (`100 uploaded, 796 skipped, 0 failed`, `1.6s`) · `npm run sync:pdfs:r2` (`16 uploaded, 6 skipped, 0 failed`, `1.9s`).
