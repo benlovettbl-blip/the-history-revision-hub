@@ -1348,9 +1348,9 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
                       <div class="aqa-he-trap-note"><strong>Why AQA caps this:</strong> ${esc(data.trap_vs_upgrade.level2WhyCapped)}</div>
                     </div>
                     <div class="aqa-he-trap-card is-upgrade">
-                      <h5><i class="fa-solid fa-circle-check"></i> ${esc(data.trap_vs_upgrade.level4Title || 'Level 4 Analytical Upgrade (15–16/16)')}</h5>
+                      <h5><i class="fa-solid fa-circle-check"></i> ${esc(data.trap_vs_upgrade.level4Title || 'Level 4 Paragraph Style (1 of 3–4 Essay Paragraphs)')}</h5>
                       <p>${esc(data.trap_vs_upgrade.level4Paragraph)}</p>
-                      <div class="aqa-he-trap-note"><strong>Why this hits Level 4:</strong> ${esc(data.trap_vs_upgrade.level4WhyTopBand)}</div>
+                      <div class="aqa-he-trap-note"><strong>Why this builds toward Level 4 (combine with rival factors + verdict for 13–16/16):</strong> ${esc(data.trap_vs_upgrade.level4WhyTopBand)}</div>
                     </div>
                   </div>
                 </div>

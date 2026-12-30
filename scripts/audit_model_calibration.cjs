@@ -421,13 +421,134 @@ function parseArgs(argv) {
   else if (flags.has('--paper2')) units = PAPER2_UNITS;
   else if (flags.has('--paper1')) units = PAPER1_UNITS;
 
-  return { units, strict: flags.has('--strict'), verbose: flags.has('--verbose') };
+  return {
+    units,
+    strict: flags.has('--strict'),
+    verbose: flags.has('--verbose'),
+    labsOnly: flags.has('--labs'),
+    includeLabs: flags.has('--labs') || flags.has('--aqa') || units.some((u) => String(u).startsWith('aqa_')),
+  };
+}
+
+/**
+ * Automated calibration guard for interactive exam labs & drill UI in src/ + HE JSONs.
+ * Enforces the Single-Sentence Level Ceiling Rule and empirical G00574 Level 4 word floors
+ * so interactive skills labs cannot grade-inflate short snippets or under-length models.
+ */
+function auditInteractiveExamLabs(rootDir) {
+  const issues = [];
+  const srcDir = path.join(rootDir, 'src');
+  const targetJsFiles = [];
+
+  if (fs.existsSync(srcDir)) {
+    for (const name of fs.readdirSync(srcDir)) {
+      if (/skills_lab\.js$|aqa_historic_environment\.js$/i.test(name)) {
+        targetJsFiles.push(path.join(srcDir, name));
+      }
+    }
+    const capRulesPath = path.join(srcDir, 'engine', 'examiner_cap_rules.js');
+    if (fs.existsSync(capRulesPath)) targetJsFiles.push(capRulesPath);
+  }
+
+  const OVERGRADE_PATTERNS = [
+    {
+      label: 'single_snippet_level_inflation',
+      rx: /\b(?:Scores|Hits|Earns|Reaches|Gets)\s+Level\s*[34]\b/i,
+    },
+    {
+      label: 'single_snippet_top_band_claim',
+      rx: /\b(?:Top-band\s+Level\s*4\s+(?:finish|answer|account)|Level\s*4\s+analytical\s+account)!/i,
+    },
+    {
+      label: 'single_para_hits_level4_label',
+      rx: /Why this hits Level 4:/i,
+    },
+  ];
+
+  const FEEDBACK_LINE_RX = /(?:why|feedback|cappedLine|watchLine|drillVerdict)\s*:|Why this hits Level 4:/i;
+
+  for (const filePath of targetJsFiles) {
+    const rel = path.relative(rootDir, filePath).replace(/\\/g, '/');
+    const raw = fs.readFileSync(filePath, 'utf8');
+    const lines = raw.split(/\r?\n/);
+
+    lines.forEach((line, idx) => {
+      if (!FEEDBACK_LINE_RX.test(line)) return;
+      for (const pat of OVERGRADE_PATTERNS) {
+        if (pat.rx.test(line)) {
+          issues.push(`${rel}:${idx + 1} [${pat.label}] ${line.trim().slice(0, 120)}`);
+        }
+      }
+    });
+
+    // Enforce empirical G00574 Level 4 minimum word counts on interactive full comparison models
+    const l4LiteralRx = /\b(q[1-4]L4)\s*:\s*(['"`])((?:\\.|(?!\2)[\s\S])*)\2/g;
+    let match;
+    while ((match = l4LiteralRx.exec(raw)) !== null) {
+      const key = match[1];
+      const text = match[3].replace(/\\n/g, '\n');
+      const wc = countWords(text);
+      const is16m = key === 'q4L4';
+      const minW = is16m ? 340 : 180;
+      const paraCount = text.split(/\n\s*\n/).filter((p) => p.trim().length > 0).length;
+      if (wc < minW) {
+        issues.push(`${rel} [${key}_under_g00574_l4_floor] ${wc}w < ${minW}w minimum`);
+      }
+      if (!is16m && paraCount < 2) {
+        issues.push(`${rel} [${key}_single_paragraph] Level 4 8-mark model must be >=2 paragraphs (found ${paraCount})`);
+      }
+    }
+  }
+
+  // Audit Historic Environment Tour-Guide Trap single-paragraph score claims
+  const heDir = path.join(rootDir, 'public', 'data', 'aqa_historic_environments');
+  let heChecked = 0;
+  if (fs.existsSync(heDir)) {
+    for (const f of fs.readdirSync(heDir).filter((x) => x.endsWith('.json'))) {
+      const full = path.join(heDir, f);
+      const data = JSON.parse(fs.readFileSync(full, 'utf8'));
+      const trap = data.trap_vs_upgrade;
+      if (!trap) continue;
+      heChecked++;
+      const pWc = countWords(trap.level4Paragraph || '');
+      const title = String(trap.level4Title || '');
+      if (pWc < 300 && /(?:13|14|15|16)\s*[–-]\s*16\/16|\b16\/16\b/.test(title)) {
+        issues.push(
+          `public/data/aqa_historic_environments/${f} [single_para_16m_score_inflation] title "${title}" claims full 16m score on a ${pWc}w paragraph`,
+        );
+      }
+    }
+  }
+
+  return {
+    checkedJsFiles: targetJsFiles.length,
+    checkedHeFiles: heChecked,
+    issues,
+  };
 }
 
 function main() {
-  const memoryPath = path.join(__dirname, '..', 'data', 'calibration', 'examiner_memory_bank.json');
+  const rootDir = path.join(__dirname, '..');
+  const memoryPath = path.join(rootDir, 'data', 'calibration', 'examiner_memory_bank.json');
   const memoryBank = JSON.parse(fs.readFileSync(memoryPath, 'utf8'));
-  const { units, strict, verbose } = parseArgs(process.argv);
+  const { units, strict, verbose, labsOnly, includeLabs } = parseArgs(process.argv);
+
+  if (labsOnly) {
+    const labRes = auditInteractiveExamLabs(rootDir);
+    console.log('\n==========================================================================================');
+    console.log('INTERACTIVE EXAM LAB & DRILL CALIBRATION GUARD (src/ + AQA HE Studios)');
+    console.log('==========================================================================================');
+    console.log(
+      `Checked ${labRes.checkedJsFiles} interactive src/ exam-lab file(s) & ${labRes.checkedHeFiles} AQA Historic Environment JSON(s) | Issues: ${labRes.issues.length}`,
+    );
+    if (labRes.issues.length > 0) {
+      for (const item of labRes.issues) console.log(`  ❌ ${item}`);
+      if (strict) process.exit(1);
+    } else {
+      console.log('✅ PASSED — 0 single-sentence level inflation flags, 0 under-floor Level 4 models, 0 inflated single-paragraph score claims.');
+    }
+    return;
+  }
 
   let grandTotal = 0;
   let grandPass = 0;
@@ -924,7 +1045,22 @@ function main() {
   if (totalBracketWarn > 0 || totalSheenWarn > 0) {
     console.log(`PHASE 2B HARD GATES: bracket_in_essay=${totalBracketWarn} | expanded_llm_sheen=${totalSheenWarn}`);
   }
-  if (strict && grandPass < grandTotal) {
+
+  let labFails = 0;
+  if (includeLabs) {
+    const labRes = auditInteractiveExamLabs(rootDir);
+    labFails = labRes.issues.length;
+    console.log(
+      `\nINTERACTIVE EXAM LAB GUARD: ${labRes.checkedJsFiles} src/ file(s) & ${labRes.checkedHeFiles} HE JSON(s) | Issues: ${labFails}`,
+    );
+    if (labFails > 0) {
+      for (const item of labRes.issues) console.log(`  ❌ ${item}`);
+    } else {
+      console.log('  ✅ PASSED — 0 interactive grade-inflation or Level 4 word-floor violations.');
+    }
+  }
+
+  if (strict && (grandPass < grandTotal || labFails > 0)) {
     process.exit(1);
   }
 }
