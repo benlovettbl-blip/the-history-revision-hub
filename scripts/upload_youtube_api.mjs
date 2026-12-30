@@ -61,6 +61,8 @@ function buildAmazonDescriptionUpdates(video, books) {
 
   let nextDesc = origDesc
     .replace(/https?:\/\/(?:www\.)?historyrevisionhub\.co\.uk/gi, 'https://historystep.co.uk')
+    .replace(/#TheHistoryRevisionHub\b/gi, '#HistoryStep')
+    .replace(/(#HistoryStep)(?:\s+#HistoryStep)+/gi, '$1')
     .replace(/\bprintable workbooks\b/gi, 'interactive studio audio & quizzes')
     .replace(/\bprintable booklets\b/gi, 'interactive studio audio & quizzes')
     .replace(/\bprintable packs\b/gi, 'interactive studio audio & quizzes');
@@ -1298,9 +1300,11 @@ async function main() {
     console.log(`\n📚 ${stripOnly ? 'Stripping Amazon links from' : 'Syncing'} YouTube descriptions (${liveBooks.length} live book(s), dryRun=${dryRun})...`);
     const token = await getAccessToken();
     const playlistItems = await listChannelVideos(token, 200);
-    const allIds = playlistItems
-      .map((it) => it.contentDetails?.videoId || it.snippet?.resourceId?.videoId)
-      .filter(Boolean);
+    const allIds = [...new Set(
+      playlistItems
+        .map((it) => it.contentDetails?.videoId || it.snippet?.resourceId?.videoId)
+        .filter(Boolean)
+    )];
 
     let updatedCount = 0;
     let skippedPrivate = 0;
