@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-29T23:36:03.233Z",
+  "updatedAt": "2026-12-30T00:09:05.148Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -273610,168 +273610,168 @@
       "md5": "6e2108777e44f65a804c3124b71ee122",
       "bytes": 1148205,
       "mtimeMs": 1798587217566,
-      "uploadedAt": "2026-12-29T23:36:01.969Z"
+      "uploadedAt": "2026-12-30T00:09:02.173Z"
     },
     "audio/rapid_recap/american_west/rapid_map_lesson_2.mp3": {
       "sha256": "8fa3ae1c8f73fdfd15f5155778e5b337db0f78dd9a67c2496a406654814039a9",
       "md5": "dc11eaf4e529edef288cb4425cafa659",
       "bytes": 1123245,
       "mtimeMs": 1798586597546,
-      "uploadedAt": "2026-12-29T23:36:01.957Z"
+      "uploadedAt": "2026-12-30T00:09:02.196Z"
     },
     "audio/rapid_recap/american_west/rapid_map_lesson_1.mp3": {
       "sha256": "5037f226c2f94c037a8144e6218721a7d0f4621cc286e7fdbacbd36a2d29e4ff",
       "md5": "8238a8a3ff86472113e00cef522938c8",
       "bytes": 1052589,
       "mtimeMs": 1798586496237,
-      "uploadedAt": "2026-12-29T23:36:01.807Z"
+      "uploadedAt": "2026-12-30T00:09:02.201Z"
     },
     "audio/rapid_recap/american_west/rapid_map_lesson_12.mp3": {
-      "sha256": "0cf6abd598053fd77bd59b90d3f8df771702778aeab3f795a93de50f81e9b719",
-      "md5": "c9a8aa63836fe43d6e0ac3b9aea608f5",
-      "bytes": 1167405,
-      "mtimeMs": 1797996454306,
-      "uploadedAt": "2026-12-23T03:29:40.476Z"
+      "sha256": "ee53b292f698945ed16095baab65688de9736b5e6a9b5469f8b8d939fa98dd3c",
+      "md5": "4247457ee41b1264e87845dd8b431fe0",
+      "bytes": 1190445,
+      "mtimeMs": 1798587374079,
+      "uploadedAt": "2026-12-30T00:09:02.184Z"
     },
     "audio/rapid_recap/american_west/rapid_map_lesson_5.mp3": {
       "sha256": "cd573afd65c60c50432f8902f66530df8bbccbc4e7e9632c187eb6acc1877d6a",
       "md5": "7c3b19c39c6c80084dc3d5e1c1742801",
       "bytes": 1143213,
       "mtimeMs": 1798586863706,
-      "uploadedAt": "2026-12-29T23:36:01.866Z"
+      "uploadedAt": "2026-12-30T00:09:02.160Z"
     },
     "audio/rapid_recap/american_west/rapid_map_lesson_9.mp3": {
       "sha256": "5ae09ba664c8701e2301f5dcf65e2a75f1be43060f6f258097781a651f772063",
       "md5": "5766d49e8cda5157f4077257d66af49e",
       "bytes": 1215405,
       "mtimeMs": 1798587146342,
-      "uploadedAt": "2026-12-29T23:36:01.917Z"
+      "uploadedAt": "2026-12-30T00:09:02.248Z"
     },
     "audio/rapid_recap/american_west/rapid_map_lesson_11.mp3": {
       "sha256": "e77d32efd9f1d7bdaaad82a51575edd3510c7fcfa4f0b6d921b86cb7aec3762e",
       "md5": "f1d1153e351e8d571410de2c3648d9c6",
       "bytes": 1209261,
       "mtimeMs": 1798587314381,
-      "uploadedAt": "2026-12-29T23:36:01.856Z"
+      "uploadedAt": "2026-12-30T00:09:02.139Z"
     },
     "audio/rapid_recap/american_west/rapid_map_lesson_8.mp3": {
       "sha256": "b18bf336adc8dcdecc5fcc7aa45cf9796a96675051ab72ce7d02aca974c69b48",
       "md5": "1539f5ebcfb385cc815a5d677850b1a8",
       "bytes": 1272237,
       "mtimeMs": 1798587073432,
-      "uploadedAt": "2026-12-29T23:36:01.888Z"
+      "uploadedAt": "2026-12-30T00:09:02.312Z"
     },
     "audio/rapid_recap/american_west/rapid_map_lesson_7.mp3": {
       "sha256": "fa8854ca51d605eba60ae2d47e728cc8032002f830a41aa5da1acf3c8db932fe",
       "md5": "5815161d9843243a6353562c2ccbc435",
       "bytes": 1114029,
       "mtimeMs": 1798586998364,
-      "uploadedAt": "2026-12-29T23:36:02.036Z"
+      "uploadedAt": "2026-12-30T00:09:02.141Z"
     },
     "audio/rapid_recap/american_west/rapid_map_lesson_6.mp3": {
       "sha256": "a9d01a6b909794547a293e9052705c856ce01c5ebfba503dddaf8a66af529d10",
       "md5": "643b562345ad23a908c7345df713a497",
       "bytes": 1099821,
       "mtimeMs": 1798586933421,
-      "uploadedAt": "2026-12-29T23:36:01.924Z"
+      "uploadedAt": "2026-12-30T00:09:02.172Z"
     },
     "audio/rapid_recap/american_west/rapid_map_lesson_4.mp3": {
       "sha256": "60c04f29c4d8bbf303a49ec72f9a2c3d6c1de14e9e31f339812baab64b53ae7f",
       "md5": "2fa96df3151782d5facab191e9a0c778",
       "bytes": 1218477,
       "mtimeMs": 1798586779432,
-      "uploadedAt": "2026-12-29T23:36:01.931Z"
+      "uploadedAt": "2026-12-30T00:09:02.256Z"
     },
     "audio/rapid_recap/american_west/rapid_map_lesson_3.mp3": {
       "sha256": "b195b1e35ceddbc90c8be170532f72b0128ea0e898e39b3db26465f06a608309",
       "md5": "62d8ade58eb2cc83c2c02e2fd795ddad",
       "bytes": 1106349,
       "mtimeMs": 1798586671562,
-      "uploadedAt": "2026-12-29T23:36:01.848Z"
+      "uploadedAt": "2026-12-30T00:09:02.180Z"
     },
     "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_5.mp3": {
       "sha256": "35dbe78e6874521d28ce7bd5728d940fe215910cd6418cbe8f0c8e974310358b",
       "md5": "70ed1d3f40123cd7a615a90a74255cdd",
       "bytes": 1131309,
       "mtimeMs": 1798585726565,
-      "uploadedAt": "2026-12-29T23:36:02.168Z"
+      "uploadedAt": "2026-12-30T00:09:00.677Z"
     },
     "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_10.mp3": {
       "sha256": "7c58021ec084cc7e3d4630cfe68388eca7cc18953083b508ccb579965d6179a4",
       "md5": "d326a2ac85d16c8b2b0b85e38b8660ca",
       "bytes": 1152429,
       "mtimeMs": 1798586238313,
-      "uploadedAt": "2026-12-29T23:36:01.829Z"
+      "uploadedAt": "2026-12-30T00:09:00.683Z"
     },
     "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_11.mp3": {
       "sha256": "6b47a5dcdff82423cddebedbfc292fd8420afb13bb5a4ee7e098e9b08fa92e17",
       "md5": "6f8a613333951da232c25a6237597d25",
       "bytes": 1094061,
       "mtimeMs": 1798586335821,
-      "uploadedAt": "2026-12-29T23:36:01.876Z"
+      "uploadedAt": "2026-12-30T00:09:00.663Z"
     },
     "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_8.mp3": {
       "sha256": "a2d07b05ecae501a98223ac6aad8ebda344ffacc3de0d89c4067bc3f3f9ae6e2",
       "md5": "f253222dbd10f7dc9fa509b78140dd0e",
       "bytes": 1167405,
       "mtimeMs": 1798586045749,
-      "uploadedAt": "2026-12-29T23:36:02.176Z"
+      "uploadedAt": "2026-12-30T00:09:00.795Z"
     },
     "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_7.mp3": {
       "sha256": "4c0b16940fe79480aaa66f1c96217266e26fe63e6820f6656e898d9c696895d4",
       "md5": "522b5d4af7a352fec2381aba9ac40f2f",
       "bytes": 1160877,
       "mtimeMs": 1798585915878,
-      "uploadedAt": "2026-12-29T23:36:02.433Z"
+      "uploadedAt": "2026-12-30T00:09:00.844Z"
     },
     "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_2.mp3": {
       "sha256": "83c4fb1472efe3f0bd6d88ae4a6bb558634557a9453c0fc4a13ef4233bf919da",
       "md5": "0833e780d15a1633fe3db3403c40aac1",
       "bytes": 1198509,
       "mtimeMs": 1798585412460,
-      "uploadedAt": "2026-12-29T23:36:01.951Z"
+      "uploadedAt": "2026-12-30T00:09:00.658Z"
     },
     "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_4.mp3": {
       "sha256": "8a64e2e87d1740676d0d9eb1ba93642b1c3f0699f56c08d60be6e742b49b0d71",
       "md5": "7e38816f3921b84503e92611de5ceb1c",
       "bytes": 1120557,
       "mtimeMs": 1798585638705,
-      "uploadedAt": "2026-12-29T23:36:02.154Z"
+      "uploadedAt": "2026-12-30T00:09:00.758Z"
     },
     "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_9.mp3": {
       "sha256": "75cd0a1c9377506cb6b54d5485170fe2032f37f13b5e8b9af227ebc41c851da6",
       "md5": "459154cb5baa079b6f9cd11814bf527a",
       "bytes": 1221933,
       "mtimeMs": 1798586143683,
-      "uploadedAt": "2026-12-29T23:36:02.212Z"
+      "uploadedAt": "2026-12-30T00:09:00.736Z"
     },
     "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_12.mp3": {
       "sha256": "6d5a13cfac5d00ab80b2a42278306984a8cb33a7c77d37a03db41f37fb6e930a",
       "md5": "a627d42ba15527ac2db758854416a1fa",
       "bytes": 1216557,
       "mtimeMs": 1798586419005,
-      "uploadedAt": "2026-12-29T23:36:01.940Z"
+      "uploadedAt": "2026-12-30T00:09:00.800Z"
     },
     "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_3.mp3": {
       "sha256": "3bcc6ef7975078f5b7ee1e94606ba711bac7c28580c0f3efd423911691be5c1c",
       "md5": "2f74460727ae0fc62ff2bcc33c54dba8",
       "bytes": 1180077,
       "mtimeMs": 1798585520176,
-      "uploadedAt": "2026-12-29T23:36:02.148Z"
+      "uploadedAt": "2026-12-30T00:09:00.712Z"
     },
     "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_1.mp3": {
       "sha256": "213844668359b9f883c1d76a30388087c3d24270f4fd8b03e21fdf1eaa2229e6",
       "md5": "fe1bc0f0a6ae4c5cf0571e343e8e47bb",
       "bytes": 1098669,
       "mtimeMs": 1798585314571,
-      "uploadedAt": "2026-12-29T23:36:01.839Z"
+      "uploadedAt": "2026-12-30T00:09:00.724Z"
     },
     "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_6.mp3": {
       "sha256": "298ee0ff20a981a771ed280d3791d4ac86af099982c8ce142149ad5c95998e13",
       "md5": "95e55901b1bba7dde4f629a56ef50830",
       "bytes": 1215021,
       "mtimeMs": 1798585821170,
-      "uploadedAt": "2026-12-29T23:36:02.160Z"
+      "uploadedAt": "2026-12-30T00:09:00.662Z"
     },
     "audio/rapid_recap/richard_and_john/rapid_map_lesson_10.mp3": {
       "sha256": "0824bd37953a3c8f84d860356f6ade9efe15a1cef291e2e362af4b96f0123d8c",
@@ -273858,200 +273858,200 @@
       "uploadedAt": "2026-12-23T04:26:55.032Z"
     },
     "audio/rapid_recap/henry_viii_ministers/rapid_map_lesson_10.mp3": {
-      "sha256": "6e83d30b36f796f903b328951c4fe7740ea3379a8265b1efc304a80f04a3b96d",
-      "md5": "37f090a6bac9897498e63641a2160fa0",
-      "bytes": 1263021,
-      "mtimeMs": 1798002178792,
-      "uploadedAt": "2026-12-23T05:03:37.555Z"
+      "sha256": "17b1fd16cb4f379d32f5c3d706a1feb388f5d6ed49ec86540eea6b431b563981",
+      "md5": "03b062aa87092f7f6de35071ec99db11",
+      "bytes": 1274925,
+      "mtimeMs": 1798587990274,
+      "uploadedAt": "2026-12-30T00:09:03.693Z"
     },
     "audio/rapid_recap/henry_viii_ministers/rapid_map_lesson_1.mp3": {
-      "sha256": "a290cc61a6d81bc7c299b4d1a0ad9700df36ce4420a0c23698458e0967b70970",
-      "md5": "7dd971c612bca4d812e2c378ce07b01a",
-      "bytes": 1088301,
-      "mtimeMs": 1798002085235,
-      "uploadedAt": "2026-12-23T05:03:37.591Z"
+      "sha256": "f64c521d46f601ec385e13e87c33891ebbeec455b53aeb409d6fd2518c91a61b",
+      "md5": "32d125efdcb4a7043ad381e72ddd6df6",
+      "bytes": 1168557,
+      "mtimeMs": 1798587421035,
+      "uploadedAt": "2026-12-30T00:09:03.648Z"
     },
     "audio/rapid_recap/henry_viii_ministers/rapid_map_lesson_12.mp3": {
-      "sha256": "7ba07e5ce9854b789dfd8704f010153dbcb77d96471531f8c9fc8809f65a2512",
-      "md5": "70e4807944581d45974c8f74400f8d98",
-      "bytes": 1289133,
-      "mtimeMs": 1798002200206,
-      "uploadedAt": "2026-12-23T05:03:37.592Z"
+      "sha256": "6edce3ccca0d7cbd2dbc3077204904d819612312a8a9d92d1923d39cc6aca741",
+      "md5": "bb062c2a199cd2ad5a903047a7417dc8",
+      "bytes": 1320237,
+      "mtimeMs": 1798589299654,
+      "uploadedAt": "2026-12-30T00:09:03.707Z"
     },
     "audio/rapid_recap/henry_viii_ministers/rapid_map_lesson_6.mp3": {
-      "sha256": "6ca65dea09c28bc4a51b0bf5743000ddd3ea02c2a155592d5fa87ecf42791843",
-      "md5": "d01e2915961fa7cf7b2fd4f5f5c7d899",
-      "bytes": 1183533,
-      "mtimeMs": 1798002137502,
-      "uploadedAt": "2026-12-23T05:03:37.596Z"
+      "sha256": "ddaf12646ac91b0f6f07fd6ece8d6be086c9a64dc2bb7ab0bebda282a8ae41d3",
+      "md5": "f132e22de1234e1f4598d84b5841d7c1",
+      "bytes": 1276461,
+      "mtimeMs": 1798587719746,
+      "uploadedAt": "2026-12-30T00:09:03.681Z"
     },
     "audio/rapid_recap/henry_viii_ministers/rapid_map_lesson_7.mp3": {
-      "sha256": "51e67573a18b270f5dae2a8f3d8116e23b68affda38285d0311e42d868fe9b59",
-      "md5": "da8dad149b5dccbf09d933471ba17719",
-      "bytes": 1201581,
-      "mtimeMs": 1798002147841,
-      "uploadedAt": "2026-12-23T05:03:37.599Z"
+      "sha256": "a97bc8271ccaba27f7b895d6ff1ce7d56f3aee93476a23c6b6bba65ac190a9f0",
+      "md5": "7c986b782fdefe6821b39dff84accb9e",
+      "bytes": 1298733,
+      "mtimeMs": 1798587784029,
+      "uploadedAt": "2026-12-30T00:09:03.722Z"
     },
     "audio/rapid_recap/henry_viii_ministers/rapid_map_lesson_9.mp3": {
-      "sha256": "8c5f97a047224df29fd6c3001be71a3ca7efd4b33cd4523f0347d0c514ba0723",
-      "md5": "2168712c329258856b95b8a7183c71b1",
-      "bytes": 1189293,
-      "mtimeMs": 1798002168211,
-      "uploadedAt": "2026-12-23T05:03:37.606Z"
+      "sha256": "c56648c269df15a5f2e6f44dd39b1a809edf7884a8b99ee2d011f6653c9922e0",
+      "md5": "c933fd7e86998952a645bcb616ef2e25",
+      "bytes": 1153581,
+      "mtimeMs": 1798587916007,
+      "uploadedAt": "2026-12-30T00:09:03.667Z"
     },
     "audio/rapid_recap/henry_viii_ministers/rapid_map_lesson_5.mp3": {
-      "sha256": "72857c179ff2bef5d28c9426d57f8a4cd6028a7356afbf1d96f17580adca8c00",
-      "md5": "55bfa532bcaf4658121a93ef33a06b88",
-      "bytes": 1196973,
-      "mtimeMs": 1798002127432,
-      "uploadedAt": "2026-12-23T05:03:37.615Z"
+      "sha256": "332f7ec1ba0589d04d5ac4e8868c4f724a318d6e4fcbe5895a0fab83c397acc8",
+      "md5": "7ea4407aa6b004f361b60470b5a9980d",
+      "bytes": 1198509,
+      "mtimeMs": 1798587650611,
+      "uploadedAt": "2026-12-30T00:09:03.667Z"
     },
     "audio/rapid_recap/henry_viii_ministers/rapid_map_lesson_4.mp3": {
-      "sha256": "92e2d61702cc8f81a6cb21d79458a2ac8c077dc2f51d97c666dfbf4a1a06d40e",
-      "md5": "f3c102cc8f2d50111a6405d295c34e2e",
-      "bytes": 1323693,
-      "mtimeMs": 1798002117173,
-      "uploadedAt": "2026-12-23T05:03:37.618Z"
+      "sha256": "3e466af0035d0e85f3c43bfaa90d6971401a883a6eaf65fbec36cc7c108cf1ef",
+      "md5": "3627fc843ff55e5f85a6e12e83c07b70",
+      "bytes": 1233453,
+      "mtimeMs": 1798587586229,
+      "uploadedAt": "2026-12-30T00:09:03.645Z"
     },
     "audio/rapid_recap/henry_viii_ministers/rapid_map_lesson_8.mp3": {
-      "sha256": "51c5139f909d3a9eeac8f2043fb7a10046ec75eae37d237e3cb3426212274464",
-      "md5": "e188a63ad31494c14f668aeace196a80",
-      "bytes": 1224237,
-      "mtimeMs": 1798002158088,
-      "uploadedAt": "2026-12-23T05:03:37.626Z"
+      "sha256": "4c8bb076bf303b56c5773ab9de693c92259ad5ae829ebfc6c38564f3f54d3af9",
+      "md5": "d9fa482b894440c9303fdabe9ef6044c",
+      "bytes": 1228845,
+      "mtimeMs": 1798589233022,
+      "uploadedAt": "2026-12-30T00:09:03.704Z"
     },
     "audio/rapid_recap/henry_viii_ministers/rapid_map_lesson_3.mp3": {
-      "sha256": "52d1e193131c855626ef8f34de64203f7c5e69472c7b3c0093d85f056cb0567b",
-      "md5": "f93b48092faf4c08502af0330ac36e02",
-      "bytes": 1237677,
-      "mtimeMs": 1798002106280,
-      "uploadedAt": "2026-12-23T05:03:37.630Z"
+      "sha256": "f5cbdb9b20901895cdf53e7055369738ad0f24ef2af49f9b5d5153429c1ba2a5",
+      "md5": "c3fd7af03ade62791bf253d0a4432bee",
+      "bytes": 1307181,
+      "mtimeMs": 1798587524063,
+      "uploadedAt": "2026-12-30T00:09:03.640Z"
     },
     "audio/rapid_recap/henry_viii_ministers/rapid_map_lesson_2.mp3": {
-      "sha256": "c691ec8d281df48a9ba55bf8e0e25e180cc8c589ffae87de08dd474f20fef57b",
-      "md5": "ba8ac505cd3d9c5eb50cb5164aa1e4dd",
-      "bytes": 1226157,
-      "mtimeMs": 1798002095775,
-      "uploadedAt": "2026-12-23T05:03:37.656Z"
+      "sha256": "9eb5a6aa9f27cdfc784fc1d40c7f5bf3d6f822efd3c72382e51a3c10a33f5491",
+      "md5": "abd70a5355ca7fb944783ac0b6c96ccf",
+      "bytes": 1221165,
+      "mtimeMs": 1798587468014,
+      "uploadedAt": "2026-12-30T00:09:03.703Z"
     },
     "audio/rapid_recap/henry_viii_ministers/rapid_map_lesson_11.mp3": {
-      "sha256": "b104c74aeefeaac81e0ce8a89cc0ae97909a3e106597e624d4fa1055620f798c",
-      "md5": "ba4d33598790edefe68ee4bf94746e1c",
-      "bytes": 1258413,
-      "mtimeMs": 1798002189351,
-      "uploadedAt": "2026-12-23T05:03:37.670Z"
+      "sha256": "157d32cea391117c2f3db91bae0be03d49dead9081a2ccf979d48f889bad0b7c",
+      "md5": "79d3a0d898fc93421e21232d08b91de5",
+      "bytes": 1247661,
+      "mtimeMs": 1798588044616,
+      "uploadedAt": "2026-12-30T00:09:03.657Z"
     },
     "audio/rapid_recap/usa/rapid_map_lesson_1_3.mp3": {
-      "sha256": "fbfb831c374f3f378db580e3187cc96d8bacfe83fff599e87bf1ccc95cb25835",
-      "md5": "2f3a49e526bb76cadfdfe520dd5fe25a",
-      "bytes": 859821,
-      "mtimeMs": 1798002839135,
-      "uploadedAt": "2026-12-23T05:34:31.070Z"
+      "sha256": "db980691f914c8c262157312445a5c9b91548e8cb80b743093204f9b522836b8",
+      "md5": "4da9c67b9abcbe8584cac7c7069d9204",
+      "bytes": 1186221,
+      "mtimeMs": 1798588300612,
+      "uploadedAt": "2026-12-30T00:09:04.998Z"
     },
     "audio/rapid_recap/usa/rapid_map_lesson_4_1.mp3": {
-      "sha256": "fc105109f08e5fcc7148fe2bfea00ff0b41138a6d07b2a35a7fd13114e87dfe4",
-      "md5": "78fd7fef327a5a055e2e39e8e417493f",
-      "bytes": 866349,
-      "mtimeMs": 1798003711269,
-      "uploadedAt": "2026-12-23T05:34:31.083Z"
+      "sha256": "41831d5a922919462de33a20cede7591de6a4547b7054ee2bd490cd0649a0c00",
+      "md5": "d77b89c8bd24ab8e132cf457eeeb76e9",
+      "bytes": 1177005,
+      "mtimeMs": 1798588818092,
+      "uploadedAt": "2026-12-30T00:09:04.930Z"
     },
     "audio/rapid_recap/usa/rapid_map_lesson_3_3.mp3": {
-      "sha256": "ef87568330684453fb38f93deb97216a8bc10123c8c87d876c08c748b70b497c",
-      "md5": "272dec0f4db91cf2750aa84c7a864d65",
-      "bytes": 847533,
-      "mtimeMs": 1798003534130,
-      "uploadedAt": "2026-12-23T05:34:31.083Z"
+      "sha256": "548d8befd24bc554c224a95629e94186d5f53a5fac0525b8ed1734a36e79dc3b",
+      "md5": "dd5331a1835ed7ae6d953562010e7be5",
+      "bytes": 1114029,
+      "mtimeMs": 1798588701096,
+      "uploadedAt": "2026-12-30T00:09:05.026Z"
     },
     "audio/rapid_recap/usa/rapid_map_lesson_2_1.mp3": {
-      "sha256": "a56a812cd423bef6efcfea6f07e6892f61610efa5d6e034bcf85d631f06c15bb",
-      "md5": "f6ee9a789046a0ff51e60b8871ec97ec",
-      "bytes": 832941,
-      "mtimeMs": 1798003012934,
-      "uploadedAt": "2026-12-23T05:34:31.107Z"
+      "sha256": "1b331c37b4a9c37c30735c7a728260c7b33249fa799a3ab2bf2e870b664c5a72",
+      "md5": "1f443b2a7ef0798f12acfbf53ddbdd67",
+      "bytes": 1132461,
+      "mtimeMs": 1798588404237,
+      "uploadedAt": "2026-12-30T00:09:05.048Z"
     },
     "audio/rapid_recap/usa/rapid_map_lesson_1_1.mp3": {
-      "sha256": "c73181c0fa76bbc282f4b2b7a9f61e2aeea60937f8e469edece0fc3afa33a65f",
-      "md5": "7c05d3a69d4e52d9cdf233f903662ca9",
-      "bytes": 890157,
-      "mtimeMs": 1798002660390,
-      "uploadedAt": "2026-12-23T05:34:31.124Z"
+      "sha256": "cec2c39c8730220d7802b0e4cb77f6499b419b6b4069d7ae433356dbab06aa32",
+      "md5": "9fd20032c1a695a4c1430d464bb803cf",
+      "bytes": 1192365,
+      "mtimeMs": 1798588179515,
+      "uploadedAt": "2026-12-30T00:09:04.895Z"
     },
     "audio/rapid_recap/usa/rapid_map_lesson_2_4.mp3": {
-      "sha256": "b16a5b9a45e6c483f9c5e56b56cda7c6fdea4baa09d2eeb762194737a2846107",
-      "md5": "7e0d4c555501a82746fef87dcdfc6be4",
-      "bytes": 855981,
-      "mtimeMs": 1798003269913,
-      "uploadedAt": "2026-12-23T05:34:31.128Z"
+      "sha256": "ae9dc2bd09998486f6894ae3bd551d060be90a6e350515c3c159ef3de8215cce",
+      "md5": "a631b92482f7eb8c72bd4470d37fc0d4",
+      "bytes": 1104045,
+      "mtimeMs": 1798588560191,
+      "uploadedAt": "2026-12-30T00:09:04.925Z"
     },
     "audio/rapid_recap/usa/rapid_map_lesson_3_2.mp3": {
-      "sha256": "50958dc486173d99dbe50b631298ab7cdb5be19859f02ae3be003c5a3cd57421",
-      "md5": "cc6941e645d68de053f524a475fdd0c7",
-      "bytes": 895533,
-      "mtimeMs": 1798003445204,
-      "uploadedAt": "2026-12-23T05:34:31.137Z"
+      "sha256": "e94857f4808caed56943ee4aedb750b60e92c5d671b8739104fa0fa7ecb0ca79",
+      "md5": "b6b7526b8b8e92f07d3ed78e49430eac",
+      "bytes": 1139373,
+      "mtimeMs": 1798588655199,
+      "uploadedAt": "2026-12-30T00:09:05.095Z"
     },
     "audio/rapid_recap/usa/rapid_map_lesson_1_4.mp3": {
-      "sha256": "d033f50bf4beac06d24579fe3180817d16395a0d03f67475adadf69d2487889f",
-      "md5": "7a2e6b7fd48b1e32b854cdd16e2f0b6f",
-      "bytes": 799149,
-      "mtimeMs": 1798002925833,
-      "uploadedAt": "2026-12-23T05:34:31.138Z"
+      "sha256": "dc551f6e8ec9cb6d0048ce7571d1b3655be86305b8a45f4ae5d9cab8736847a0",
+      "md5": "66fbacffdd29dcc392c344fa91659683",
+      "bytes": 1104813,
+      "mtimeMs": 1798588354532,
+      "uploadedAt": "2026-12-30T00:09:04.968Z"
     },
     "audio/rapid_recap/usa/rapid_map_lesson_2_2.mp3": {
-      "sha256": "20ed2d4329d93708d168eb2caecc0349a67c7b0a98eb762d270520ea71ccf188",
-      "md5": "8718eb12523758f91105ffa1bdfccbcd",
-      "bytes": 827949,
-      "mtimeMs": 1798003099099,
-      "uploadedAt": "2026-12-23T05:34:31.151Z"
+      "sha256": "0b304bc357dc30d30b9582a92c7453c58d131946e892d7d00a3b4d7dbb83251c",
+      "md5": "373e0849a946969a11b31f891406c15b",
+      "bytes": 1110189,
+      "mtimeMs": 1798588463052,
+      "uploadedAt": "2026-12-30T00:09:04.938Z"
     },
     "audio/rapid_recap/usa/rapid_map_lesson_3_1.mp3": {
-      "sha256": "0f7ec10d42f0d27b9f749d36658b389a25a71de25277f3865961b8ca11a642e2",
-      "md5": "48b009013881774fbcb10c7bcafb863b",
-      "bytes": 861357,
-      "mtimeMs": 1798003356718,
-      "uploadedAt": "2026-12-23T05:34:31.157Z"
+      "sha256": "bb245d9b65000f32f9fbd3266b98db4e8b326e8c97553b5accbbf3cb0440a7d6",
+      "md5": "dfb418349bcddd53d8c261615670768f",
+      "bytes": 1090605,
+      "mtimeMs": 1798588606311,
+      "uploadedAt": "2026-12-30T00:09:04.885Z"
     },
     "audio/rapid_recap/usa/rapid_map_lesson_4_3.mp3": {
-      "sha256": "43a25b5197ee3c9ced6bc614a889dc02269b3e0a5862e76c207b6f27256b5c75",
-      "md5": "65fa2d6e004c19e39eb1b3b351eff894",
-      "bytes": 973485,
-      "mtimeMs": 1798003890421,
-      "uploadedAt": "2026-12-23T05:34:31.163Z"
+      "sha256": "16e9ec69d1d2ab7dc99ba48ed9379417913314e7d46a16d08c2ac5d3d30d84d1",
+      "md5": "49a1c329a65d566c0d61ae6163f66989",
+      "bytes": 1177773,
+      "mtimeMs": 1798588985130,
+      "uploadedAt": "2026-12-30T00:09:04.994Z"
     },
     "audio/rapid_recap/usa/rapid_map_lesson_1_2.mp3": {
-      "sha256": "8ab87d408b12254b28d3420af110254cc64a188fde5a851e9808063a92113e92",
-      "md5": "4b1a4befde12a35c56390d29d3dcc5cc",
-      "bytes": 868653,
-      "mtimeMs": 1798002751868,
-      "uploadedAt": "2026-12-23T05:34:31.164Z"
+      "sha256": "22f907d9e60edd3752bfa7acd2a399ef82f11b3d48ffdb346afc5972ab60762b",
+      "md5": "741803bf06a69d05ee412053fec42618",
+      "bytes": 1111725,
+      "mtimeMs": 1798588245748,
+      "uploadedAt": "2026-12-30T00:09:04.899Z"
     },
     "audio/rapid_recap/usa/rapid_map_lesson_3_4.mp3": {
-      "sha256": "19d01d9ee5c398ca5256cc011891993aef21f2ea08185efc2655f96c6936b87c",
-      "md5": "b693f9bc52ac73e89d0fef9bbe3d1f6f",
-      "bytes": 906285,
-      "mtimeMs": 1798003621633,
-      "uploadedAt": "2026-12-23T05:34:31.179Z"
+      "sha256": "8b3e1aef13d86cbbf66cef44c31414e64a276bffcdac56fb16e3d9a33d120455",
+      "md5": "20b001ca4548591382188211b6082613",
+      "bytes": 1149741,
+      "mtimeMs": 1798588752836,
+      "uploadedAt": "2026-12-30T00:09:04.952Z"
     },
     "audio/rapid_recap/usa/rapid_map_lesson_4_4.mp3": {
-      "sha256": "e8374218aee98f8591671e6baa001f1bd02c7e9aa2bb02b77ab4d668b973eaaf",
-      "md5": "d53c94a76b2fb5fc66097198015e87a1",
-      "bytes": 877101,
-      "mtimeMs": 1798003984098,
-      "uploadedAt": "2026-12-23T05:34:31.179Z"
+      "sha256": "c2575e31057517d4cba56434c36e376c093d11c0aa180a7db11a47d7d5e63eaa",
+      "md5": "ef05cda7baa1fbc2796bfb5a2d252e41",
+      "bytes": 1114029,
+      "mtimeMs": 1798589075131,
+      "uploadedAt": "2026-12-30T00:09:05.147Z"
     },
     "audio/rapid_recap/usa/rapid_map_lesson_4_2.mp3": {
-      "sha256": "db87033fa93e8219cb5491f072e05d2e243af3021b76e1423a13344017690568",
-      "md5": "c9c829fe519f43b4235134dcc346c00d",
-      "bytes": 879021,
-      "mtimeMs": 1798003798777,
-      "uploadedAt": "2026-12-23T05:34:31.191Z"
+      "sha256": "e6659f297628a9bf4ff167fc1481cbde051b7b719b88fdbd45285f9e98aec607",
+      "md5": "99fd6e4b58305ce73e6f3c2c17554be3",
+      "bytes": 1141293,
+      "mtimeMs": 1798588874597,
+      "uploadedAt": "2026-12-30T00:09:05.036Z"
     },
     "audio/rapid_recap/usa/rapid_map_lesson_2_3.mp3": {
-      "sha256": "4fc5f6427113f68c32ad36925425183561b640da57811e8680c1f4c098163bea",
-      "md5": "451283bc739361bb494c91f7734aec51",
-      "bytes": 839085,
-      "mtimeMs": 1798003183998,
-      "uploadedAt": "2026-12-23T05:34:31.205Z"
+      "sha256": "522eb172541bccb71bbf273c024ab9ad648b53ce1d5e3f867ac8b1665e5bc4e7",
+      "md5": "3ce424d52b104ffef820eee7d312e224",
+      "bytes": 1163181,
+      "mtimeMs": 1798588515244,
+      "uploadedAt": "2026-12-30T00:09:05.083Z"
     },
     "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_2_1.mp3": {
       "sha256": "eb0a6d343684f5084886fa635cb967ca63014936ef19e1b8b40fcc2e4dda38ec",

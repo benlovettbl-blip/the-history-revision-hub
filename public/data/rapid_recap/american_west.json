@@ -10,7 +10,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 12,
-  "totalDurationSec": 833.1,
+  "totalDurationSec": 867.6,
   "lessons": [
     {
       "id": "lesson_1",
@@ -21,8 +21,8 @@
       "lensLabel": "3 WAYS IT MATTERED + VERDICT",
       "hookQuestion": "How Did Plains Beliefs Shape Survival?",
       "audioPath": "/audio/rapid_recap/american_west/rapid_map_lesson_1.mp3",
-      "totalAudioDuration": 59.96,
-      "avgWpm": 160.1,
+      "totalAudioDuration": 65.73,
+      "avgWpm": 144.2,
       "nodes": [
         {
           "tag": "TRIBAL STRUCTURE",
@@ -135,58 +135,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 3.123,
-          "voiceEnd": 2.991,
+          "dur": 3.75,
+          "voiceEnd": 3.25,
           "spoken": "How did Plains beliefs and ways of life shape survival?"
         },
         {
           "stageIdx": 1,
-          "start": 3.123,
-          "dur": 13.63,
-          "voiceEnd": 13.49,
-          "spoken": "First, Plains social and tribal structures split nations like the Lakota Sioux and Cheyenne into bands of thirty to fifty families. Chiefs led through wisdom rather than force, and zero-waste buffalo hunting shaped their means of survival on the Plains."
+          "start": 3.75,
+          "dur": 10.711,
+          "voiceEnd": 10.301,
+          "spoken": "First, social and tribal structures put bands of 30 to 50 families under chiefs led by wisdom, a zero-waste buffalo hunt ensuring means of survival on the Plains."
         },
         {
           "stageIdx": 2,
-          "start": 16.753,
-          "dur": 13.21,
-          "voiceEnd": 13.07,
-          "spoken": "Second, spiritual beliefs revered Wakan Tanka, the Great Spirit, teaching that all life shared one sacred circle. Nobody could buy, fence, or plough Mother Earth, and Pahá Sápa—the Black Hills—was sacred creation land."
+          "start": 14.461,
+          "dur": 10.78,
+          "voiceEnd": 10.36,
+          "spoken": "Second, Wakan Tanka, the Great Spirit, shaped beliefs about land and nature. With no private land owning, Pahá Sápa, the Black Hills, remained held sacred forever."
         },
         {
           "stageIdx": 3,
-          "start": 29.963,
-          "dur": 12.82,
-          "voiceEnd": 12.58,
-          "spoken": "Third, attitudes to war and property prized horses and warrior survival over land conquest. The highest honour was counting coup—tapping a live enemy and escaping unharmed—keeping raids short so bands stayed safe."
+          "start": 25.241,
+          "dur": 9.73,
+          "voiceEnd": 8.93,
+          "spoken": "Third, attitudes to war and property saw wealth held in horses and counting coup as the top honour, keeping conflicts as small, low-death raids."
         },
         {
           "stageIdx": 4,
-          "start": 42.783,
-          "dur": 4.27,
-          "voiceEnd": 4.13,
-          "spoken": "Verdict: sacred land beliefs mattered most — here's why."
+          "start": 34.971,
+          "dur": 4.5,
+          "voiceEnd": 4.12,
+          "spoken": "Verdict: Land beliefs sparked the deepest clash. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 47.053,
-          "dur": 4.251,
-          "voiceEnd": 4.111,
-          "spoken": "Flexible bands and the buffalo hunt kept families fed across harsh grasslands."
+          "start": 39.471,
+          "dur": 6.19,
+          "voiceEnd": 5.81,
+          "spoken": "On point one, flexible bands and shared buffalo hunts kept families fed across harsh grasslands."
         },
         {
           "stageIdx": 6,
-          "start": 51.304,
-          "dur": 3.897,
-          "voiceEnd": 3.762,
-          "spoken": "Sacred land beliefs ruled out buying, fencing, or ploughing the prairie."
+          "start": 45.661,
+          "dur": 6.46,
+          "voiceEnd": 6.08,
+          "spoken": "Most crucially, point two, sacred land beliefs ruled out buying, fencing, or ploughing the prairie."
         },
         {
           "stageIdx": 7,
-          "start": 55.201,
-          "dur": 4.76,
-          "voiceEnd": 4.62,
-          "spoken": "Honour-based raids could not match later US Army campaigns aimed at whole villages."
+          "start": 52.121,
+          "dur": 6.14,
+          "voiceEnd": 5.64,
+          "spoken": "On point three, honour-based raids could not withstand later US Army total winter warfare."
+        },
+        {
+          "stageIdx": 8,
+          "start": 58.261,
+          "dur": 7.47,
+          "voiceEnd": 6.72,
+          "spoken": "Or argue: Buffalo dependence made survival fragile once railroads and hide hunters destroyed the herds."
         }
       ]
     },
@@ -199,8 +206,8 @@
       "lensLabel": "3 CONSEQUENCES + VERDICT",
       "hookQuestion": "What Were the Results of Moving West?",
       "audioPath": "/audio/rapid_recap/american_west/rapid_map_lesson_2.mp3",
-      "totalAudioDuration": 69.14,
-      "avgWpm": 147.5,
+      "totalAudioDuration": 70.13,
+      "avgWpm": 135.2,
       "nodes": [
         {
           "tag": "PUSH & PULL (1836–45)",
@@ -313,58 +320,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 3.008,
-          "voiceEnd": 2.88,
+          "dur": 3.59,
+          "voiceEnd": 3.09,
           "spoken": "What were the results of moving west in the 1840s?"
         },
         {
           "stageIdx": 1,
-          "start": 3.008,
-          "dur": 15.93,
-          "voiceEnd": 15.79,
-          "spoken": "First, factors encouraging migration pushed jobless easterners after the 1837 crash onto the Oregon Trail, open to wagons from 1836. Meanwhile, the 1845 belief in Manifest Destiny convinced white Americans God wanted them to settle the entire continent."
+          "start": 3.59,
+          "dur": 12.8,
+          "voiceEnd": 12.38,
+          "spoken": "First, factors encouraging migration after the 1837 crash pushed easterners onto the Oregon Trail from 1836. By 1845, the belief in Manifest Destiny drove continental expansion."
         },
         {
           "stageIdx": 2,
-          "start": 18.938,
-          "dur": 15.34,
-          "voiceEnd": 15.2,
-          "spoken": "Second, early migration to c1850 contrasted the deadly experiences of the Donner Party in 1846 to 47 with Brigham Young's disciplined Mormon migration. Planning at Winter Quarters and shared irrigation turned Utah into a thriving settlement."
+          "start": 16.39,
+          "dur": 11.32,
+          "voiceEnd": 10.9,
+          "spoken": "Second, early migration to c1850 saw tragic experiences for the Donner Party in 1846 to 47, while the Mormon migration built thriving Salt Lake irrigation."
         },
         {
           "stageIdx": 3,
-          "start": 34.278,
-          "dur": 14.77,
-          "voiceEnd": 14.53,
-          "spoken": "Third, the California Gold Rush of 1849 drew around one hundred thousand Forty-Niners from America, Europe, Latin America, and China. Yet droughts, snapped ploughs, and missing timber left early settlers crossing the Plains instead of farming them."
+          "start": 27.71,
+          "dur": 11.13,
+          "voiceEnd": 10.33,
+          "spoken": "Third, the California Gold Rush of 1849 drew 100,000 Forty-Niners west. Yet drought and missing timber left the Plains bypassed to 1862."
         },
         {
           "stageIdx": 4,
-          "start": 49.048,
-          "dur": 5.1,
-          "voiceEnd": 4.96,
-          "spoken": "Verdict: the 1849 Gold Rush had the biggest impact — here's why."
+          "start": 38.84,
+          "dur": 4.82,
+          "voiceEnd": 4.44,
+          "spoken": "Verdict: The Gold Rush accelerated western takeover. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 54.148,
-          "dur": 4.757,
-          "voiceEnd": 4.617,
-          "spoken": "Economic misery and Manifest Destiny turned western migration into a national mission."
+          "start": 43.66,
+          "dur": 5.76,
+          "voiceEnd": 5.38,
+          "spoken": "On point one, economic hardship and Manifest Destiny turned moving west into a national duty."
         },
         {
           "stageIdx": 6,
-          "start": 58.906,
-          "dur": 4.99,
-          "voiceEnd": 4.85,
-          "spoken": "Strict Mormon planning saved thousands, while Donner shortcuts trapped eighty-one in snow."
+          "start": 49.42,
+          "dur": 6.38,
+          "voiceEnd": 6,
+          "spoken": "On point two, disciplined Mormon planning saved thousands, whereas risky shortcuts trapped the Donner Party."
         },
         {
           "stageIdx": 7,
-          "start": 63.896,
-          "dur": 5.247,
-          "voiceEnd": 5.107,
-          "spoken": "Gold boomed California rapidly while heavy trail traffic cut straight through Plains homelands."
+          "start": 55.8,
+          "dur": 6.38,
+          "voiceEnd": 5.88,
+          "spoken": "Most decisively, point three, Gold Rush crowds flooded California and cut straight across Plains homelands."
+        },
+        {
+          "stageIdx": 8,
+          "start": 62.18,
+          "dur": 7.95,
+          "voiceEnd": 7.2,
+          "spoken": "Or argue: Manifest Destiny gave Washington the long-term excuse to claim Oregon, Texas, and California before gold was found."
         }
       ]
     },
@@ -377,8 +391,8 @@
       "lensLabel": "3 CONSEQUENCES + VERDICT",
       "hookQuestion": "Why Were Early Mining Camps So Lawless?",
       "audioPath": "/audio/rapid_recap/american_west/rapid_map_lesson_3.mp3",
-      "totalAudioDuration": 63.13,
-      "avgWpm": 148.3,
+      "totalAudioDuration": 69.09,
+      "avgWpm": 135.5,
       "nodes": [
         {
           "tag": "BOOMTOWN CHAOS",
@@ -491,58 +505,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 2.997,
+          "dur": 3.37,
           "voiceEnd": 2.87,
           "spoken": "Why were early mining camps and towns so lawless?"
         },
         {
           "stageIdx": 1,
-          "start": 2.997,
-          "dur": 14.43,
-          "voiceEnd": 14.29,
-          "spoken": "First, instant Gold Rush mining camps packed young, armed, unmarried men beside saloons without jails or families. Fierce rivalry over shrinking gold dust sparked claim jumping and racist mob violence against Chinese and Mexican prospectors."
+          "start": 3.37,
+          "dur": 10.36,
+          "voiceEnd": 9.94,
+          "spoken": "First, early town lawlessness saw young armed men crowded inside mining camps without jails. Claim jumping rose fast, and violent mobs saw minorities driven out."
         },
         {
           "stageIdx": 2,
-          "start": 17.427,
-          "dur": 12.9,
-          "voiceEnd": 12.76,
-          "spoken": "Second, Washington appointed just three federal judges and one US Marshal across huge territories with slow horseback communication. Poorly paid sheriffs collected taxes or took saloon bribes while suspects escaped across county lines."
+          "start": 13.73,
+          "dur": 11.19,
+          "voiceEnd": 10.77,
+          "spoken": "Second, huge territories had just 3 judges and 1 US Marshal relying on slow horseback messaging, leaving corrupt, low-paid lawmen unable to stop escaping outlaws."
         },
         {
           "stageIdx": 3,
-          "start": 30.327,
-          "dur": 14.27,
-          "voiceEnd": 14.03,
-          "spoken": "Third, settlers improvised open-air miners' courts and San Francisco Vigilance Committees in 1851 and 1856 to tackle gangs. Yet vigilante hangings bypassed fair trials and frequently targeted innocent Mexican and Chinese residents."
+          "start": 24.92,
+          "dur": 11.88,
+          "voiceEnd": 11.08,
+          "spoken": "Third, attempts to tackle lawlessness built open-air miners' courts and San Francisco Vigilance Committees in 1851 and 1856, though hangings offered no fair vigilante trial."
         },
         {
           "stageIdx": 4,
-          "start": 44.597,
-          "dur": 4.63,
-          "voiceEnd": 4.49,
-          "spoken": "Verdict: weak federal authority was the core consequence — here's why."
+          "start": 36.8,
+          "dur": 4.34,
+          "voiceEnd": 3.96,
+          "spoken": "Verdict: Weak federal law fed all chaos. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 49.227,
-          "dur": 4.815,
-          "voiceEnd": 4.675,
-          "spoken": "Crowded male camps and shrinking surface gold quickly turned disputes into shootings."
+          "start": 41.14,
+          "dur": 6.06,
+          "voiceEnd": 5.68,
+          "spoken": "On point one, shrinking surface gold swiftly turned crowded mining camps into violent disputes."
         },
         {
           "stageIdx": 6,
-          "start": 54.042,
-          "dur": 4.417,
-          "voiceEnd": 4.277,
-          "spoken": "Tiny federal teams and slow messages left sheriffs helpless across vast mountains."
+          "start": 47.2,
+          "dur": 6.62,
+          "voiceEnd": 6.24,
+          "spoken": "Most crucially, point two, stretched federal authority left distant sheriffs helpless against frontier disorder."
         },
         {
           "stageIdx": 7,
-          "start": 58.46,
-          "dur": 4.669,
-          "voiceEnd": 4.529,
-          "spoken": "Vigilantes scared off gangs but replaced official justice with biased mob rule."
+          "start": 53.82,
+          "dur": 5.94,
+          "voiceEnd": 5.44,
+          "spoken": "On point three, vigilantes deterred some gangs but replaced proper courts with biased mob rule."
+        },
+        {
+          "stageIdx": 8,
+          "start": 59.76,
+          "dur": 9.33,
+          "voiceEnd": 8.58,
+          "spoken": "Or argue: Once families, churches, and the 1861 telegraph arrived, settled towns demanded proper courts over vigilante committees."
         }
       ]
     },
@@ -555,8 +576,8 @@
       "lensLabel": "3 TURNING POINTS + VERDICT",
       "hookQuestion": "Why Did the 1851 Treaties Break Down?",
       "audioPath": "/audio/rapid_recap/american_west/rapid_map_lesson_4.mp3",
-      "totalAudioDuration": 68.96,
-      "avgWpm": 158.3,
+      "totalAudioDuration": 76.1,
+      "avgWpm": 129.3,
       "nodes": [
         {
           "tag": "1834–1848 SHIFT",
@@ -669,58 +690,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.61,
-          "voiceEnd": 4.47,
+          "dur": 5.31,
+          "voiceEnd": 4.81,
           "spoken": "Why did migration break the Permanent Indian Frontier and 1851 treaties?"
         },
         {
           "stageIdx": 1,
-          "start": 4.61,
-          "dur": 15.75,
-          "voiceEnd": 15.61,
-          "spoken": "First, US government policy shifted after an 1834 law promised a Permanent Indian Frontier keeping white settlers out of the Plains forever. By 1848, Oregon and Mexican lands created causes of tension with Indigenous peoples of the Plains as wagons crossed straight through."
+          "start": 5.31,
+          "dur": 14.14,
+          "voiceEnd": 13.72,
+          "spoken": "First, US government policy set the 1834 Permanent Indian Frontier law. Yet 1846 Oregon and 1848 West trails split the Plains, creating causes of tension with Indigenous peoples."
         },
         {
           "stageIdx": 2,
-          "start": 20.36,
-          "dur": 15.658,
-          "voiceEnd": 15.518,
-          "spoken": "Second, in February 1851 Congress passed the Indian Appropriations Act, voting one hundred thousand dollars to move displaced nations onto fixed reservations. Officials claimed smaller borders protected families while schools pushed farming and rations created dependency."
+          "start": 19.45,
+          "dur": 12.79,
+          "voiceEnd": 12.37,
+          "spoken": "Second, the 1851 Indian Appropriations Act passed a hundred-thousand-dollar reservation fund, confining displaced Indigenous nations behind fixed borders using farms and ration control to force dependence."
         },
         {
           "stageIdx": 3,
-          "start": 36.018,
-          "dur": 15.1,
-          "voiceEnd": 14.86,
-          "spoken": "Third, the first Fort Laramie Treaty of September 1851 promised safe wagon passage and army forts for fixed tribal lands and fifty thousand dollars a year. Yet poor translation, one-chief rules, and the Senate slashing payments from fifty years to ten doomed peace."
+          "start": 32.24,
+          "dur": 10.5,
+          "voiceEnd": 9.7,
+          "spoken": "Third, the first Fort Laramie Treaty of 1851 traded a safe trail for a fifty-thousand-dollar annuity, yet the Senate cut 50 years to 10 without agreement."
         },
         {
           "stageIdx": 4,
-          "start": 51.118,
-          "dur": 4.829,
-          "voiceEnd": 4.696,
-          "spoken": "Verdict: the first Fort Laramie Treaty was the key turning point — here's why."
+          "start": 42.74,
+          "dur": 6.26,
+          "voiceEnd": 5.88,
+          "spoken": "Verdict: The 1851 treaty turned policy toward conflict. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 55.948,
-          "dur": 4.267,
-          "voiceEnd": 4.138,
-          "spoken": "Expanding to the Pacific wrecked Washington's plan to keep white settlers east."
+          "start": 49,
+          "dur": 5.549,
+          "voiceEnd": 5.185,
+          "spoken": "On point one, reaching the Pacific wrecked Washington's plan to keep white settlers east."
         },
         {
           "stageIdx": 6,
-          "start": 60.215,
-          "dur": 4.485,
-          "voiceEnd": 4.345,
-          "spoken": "Washington switched from separating peoples to confining them inside smaller reservations."
+          "start": 54.549,
+          "dur": 5.86,
+          "voiceEnd": 5.48,
+          "spoken": "On point two, Washington switched from broad separation to confining families on smaller reservations."
         },
         {
           "stageIdx": 7,
-          "start": 64.7,
-          "dur": 4.264,
-          "voiceEnd": 4.138,
-          "spoken": "Unfair Senate cuts and English-only terms broke trust right from the start."
+          "start": 60.409,
+          "dur": 6.5,
+          "voiceEnd": 6,
+          "spoken": "Most decisively, point three, unfair Senate cuts and English-only terms broke trust from the start."
+        },
+        {
+          "stageIdx": 8,
+          "start": 66.909,
+          "dur": 9.191,
+          "voiceEnd": 8.437,
+          "spoken": "Or argue: Winning California and Oregon in 1848 made keeping the 1834 Permanent Indian Frontier impossible before 1851."
         }
       ]
     },
@@ -733,8 +761,8 @@
       "lensLabel": "3 WAYS IT MATTERED + VERDICT",
       "hookQuestion": "What Finally Opened the Plains to Farms?",
       "audioPath": "/audio/rapid_recap/american_west/rapid_map_lesson_5.mp3",
-      "totalAudioDuration": 69.55,
-      "avgWpm": 146.7,
+      "totalAudioDuration": 71.39,
+      "avgWpm": 138.7,
       "nodes": [
         {
           "tag": "RAILROADS (1862–69)",
@@ -847,58 +875,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.272,
-          "voiceEnd": 4.138,
+          "dur": 4.764,
+          "voiceEnd": 4.274,
           "spoken": "What mattered most in opening the Great Plains to farming by 1876?"
         },
         {
           "stageIdx": 1,
-          "start": 4.272,
-          "dur": 13.919,
-          "voiceEnd": 13.779,
-          "spoken": "First, the 1862 Pacific Railroad Act funded the completion of the First Transcontinental Railroad in 1869 at Promontory Summit. The spread of the railroad network carried settlers safely west and sold two hundred million acres beside stations."
+          "start": 4.764,
+          "dur": 10.59,
+          "voiceEnd": 10.17,
+          "spoken": "First, the 1862 Pacific Railroad Act brought completion of the First Transcontinental Railroad at Promontory Summit in 1869, with 200 million acres sold by rail."
         },
         {
           "stageIdx": 2,
-          "start": 18.192,
-          "dur": 16.67,
-          "voiceEnd": 16.53,
-          "spoken": "Second, the 1862 Homestead Act offered 160 acres for ten dollars if farmed for five years, settling six million acres by 1876. Congress added the 1873 Timber Culture Act for extra land, though drought and speculators limited success."
+          "start": 15.354,
+          "dur": 12.49,
+          "voiceEnd": 12.07,
+          "spoken": "Second, the 1862 Homestead Act offered 160 acres for ten dollars after 5 years. Later, the 1873 Timber Culture Act added land, though drought curbed success."
         },
         {
           "stageIdx": 3,
-          "start": 34.862,
-          "dur": 14.88,
-          "voiceEnd": 14.64,
-          "spoken": "Third, new technology and methods solved daily prairie hazards after eastern iron tools failed. Steel sod-buster ploughs sliced tough grass, wind pumps raised deep water, Joseph Glidden's 1874 barbed wire fenced crops, and dry farming saved moisture."
+          "start": 27.844,
+          "dur": 10.84,
+          "voiceEnd": 10.04,
+          "spoken": "Third, new methods and new technology brought the steel sod-buster plough, Joseph Glidden's 1874 barbed wire, wind pumps, and dry farming for problems faced by homesteaders."
         },
         {
           "stageIdx": 4,
-          "start": 49.742,
-          "dur": 3.64,
-          "voiceEnd": 3.5,
-          "spoken": "Verdict: railroads made the biggest shift — here's why."
+          "start": 38.684,
+          "dur": 4.84,
+          "voiceEnd": 4.46,
+          "spoken": "Verdict: Railroads powered every other solution. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 53.382,
-          "dur": 5.54,
-          "voiceEnd": 5.4,
-          "spoken": "Railroads solved distance by shipping families, steel tools, and prairie grain both ways."
+          "start": 43.524,
+          "dur": 6.3,
+          "voiceEnd": 5.92,
+          "spoken": "Most crucially, point one, the spread of the railroad network moved families, steel tools, and crops."
         },
         {
           "stageIdx": 6,
-          "start": 58.922,
-          "dur": 5.606,
-          "voiceEnd": 5.464,
-          "spoken": "Cheap acreage attracted millions, yet 160 dry acres often bankrupted small families."
+          "start": 49.824,
+          "dur": 6.53,
+          "voiceEnd": 6.15,
+          "spoken": "On point two, cheap acreage drew millions, yet 160 dry acres often bankrupted small families."
         },
         {
           "stageIdx": 7,
-          "start": 64.527,
-          "dur": 5.02,
-          "voiceEnd": 4.88,
-          "spoken": "Practical prairie inventions finally let families protect water, soil, and growing wheat."
+          "start": 56.354,
+          "dur": 6.9,
+          "voiceEnd": 6.4,
+          "spoken": "On point three, practical prairie inventions finally helped homesteaders protect water, soil, and growing crops."
+        },
+        {
+          "stageIdx": 8,
+          "start": 63.254,
+          "dur": 8.14,
+          "voiceEnd": 7.407,
+          "spoken": "Or argue: Without Glidden's barbed wire and dry farming, settlers arriving by train still lost crops to cattle and drought."
         }
       ]
     },
@@ -911,8 +946,8 @@
       "lensLabel": "3 WAYS IT MATTERED + VERDICT",
       "hookQuestion": "How Did Cattle Barons Build the Beef Boom?",
       "audioPath": "/audio/rapid_recap/american_west/rapid_map_lesson_6.mp3",
-      "totalAudioDuration": 68.77,
-      "avgWpm": 149.2,
+      "totalAudioDuration": 68.67,
+      "avgWpm": 142.4,
       "nodes": [
         {
           "tag": "TRAILS & RAIL (1866–67)",
@@ -1025,58 +1060,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 3.368,
-          "voiceEnd": 3.238,
+          "dur": 4.13,
+          "voiceEnd": 3.63,
           "spoken": "How did railroads, Abilene, and ranching build the cattle boom?"
         },
         {
           "stageIdx": 1,
-          "start": 3.368,
-          "dur": 14.65,
-          "voiceEnd": 14.51,
-          "spoken": "First, five million Texas Longhorns fetched forty dollars in northern cities compared with four dollars in Texas. Charles Goodnight blazed western trails to army forts, while Joseph McCoy built Abilene stockyards beside the Kansas Pacific Railroad in 1867."
+          "start": 4.13,
+          "dur": 10.53,
+          "voiceEnd": 10.11,
+          "spoken": "First, cattle jumped from four dollars in Texas to forty north. The Goodnight-Loving Trail and McCoy's Abilene yards linked herds to the Kansas Pacific Railroad in 1867."
         },
         {
           "stageIdx": 2,
-          "start": 18.018,
-          "dur": 14.69,
-          "voiceEnd": 14.55,
-          "spoken": "Second, John Iliff shifted cattle north to graze year-round on Colorado's unfenced open range, raising twenty-six thousand steers near Denver. Crossbred Hereford beef and refrigerated railcars drew rich eastern and Scottish investors across Wyoming and Montana."
+          "start": 14.66,
+          "dur": 11.36,
+          "voiceEnd": 10.94,
+          "spoken": "Second, John Iliff pioneered open range grazing in the cattle industry, raising 26,000 Colorado steers. Crossbred Herefords and fridge cars drew rich northern ranching investors."
         },
         {
           "stageIdx": 3,
-          "start": 32.708,
-          "dur": 17.04,
-          "voiceEnd": 16.8,
-          "spoken": "Third, cowboys—including around one in four Black riders like Nat Love and Mexican vaqueros—shifted from tough trail drives to year-round bunkhouse ranch hands. Meanwhile, relations between ranchers and homesteaders soured over barbed wire, rustling claims, and quarantine lines."
+          "start": 26.02,
+          "dur": 10.67,
+          "voiceEnd": 9.87,
+          "spoken": "Third, cowboys, about one in four Black, shifted from trails to ranch hands. Relations between ranchers and homesteaders soured over barbed wire versus rustling claims."
         },
         {
           "stageIdx": 4,
-          "start": 49.748,
-          "dur": 4.79,
-          "voiceEnd": 4.65,
-          "spoken": "Verdict: northern open-range ranching made the biggest shift — here's why."
+          "start": 36.69,
+          "dur": 4.94,
+          "voiceEnd": 4.56,
+          "spoken": "Verdict: Open-range ranching transformed the Plains. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 54.538,
-          "dur": 4.553,
-          "voiceEnd": 4.413,
-          "spoken": "Trailblazers and Abilene's railroad yards turned wild herds into a booming industry."
+          "start": 41.63,
+          "dur": 5.98,
+          "voiceEnd": 5.6,
+          "spoken": "On point one, early trailblazers and Abilene stockyards turned wild Texas steers into northern cash."
         },
         {
           "stageIdx": 6,
-          "start": 59.091,
-          "dur": 4.893,
-          "voiceEnd": 4.753,
-          "spoken": "Open-range ranching ended reliance on dusty Texas trails and built wealthy cattle empires."
+          "start": 47.61,
+          "dur": 7.5,
+          "voiceEnd": 7.12,
+          "spoken": "Most decisively, point two, Iliff's role built northern open-range ranching empires and ended costly long drives."
         },
         {
           "stageIdx": 7,
-          "start": 63.984,
-          "dur": 4.79,
-          "voiceEnd": 4.65,
-          "spoken": "Wire fences and ranch rules tamed cowboy life while deepening anger against farmers."
+          "start": 55.11,
+          "dur": 5.873,
+          "voiceEnd": 5.387,
+          "spoken": "On point three, the changing role of the cowboy tamed drives while deepening feuds with farmers."
+        },
+        {
+          "stageIdx": 8,
+          "start": 60.983,
+          "dur": 7.69,
+          "voiceEnd": 6.94,
+          "spoken": "Or argue: Without McCoy's Abilene yards and Kansas Pacific rail links, Texas herds would never have reached northern profits."
         }
       ]
     },
@@ -1089,8 +1131,8 @@
       "lensLabel": "3 CONSEQUENCES + VERDICT",
       "hookQuestion": "How Effectively Were Cow Towns Tamed?",
       "audioPath": "/audio/rapid_recap/american_west/rapid_map_lesson_7.mp3",
-      "totalAudioDuration": 68.65,
-      "avgWpm": 151.2,
+      "totalAudioDuration": 69.57,
+      "avgWpm": 141.4,
       "nodes": [
         {
           "tag": "BOOM & GUN BANS",
@@ -1203,58 +1245,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 3.57,
-          "voiceEnd": 3.43,
+          "dur": 4.21,
+          "voiceEnd": 3.71,
           "spoken": "How effectively were cow towns tamed by 1876?"
         },
         {
           "stageIdx": 1,
-          "start": 3.57,
-          "dur": 15.15,
-          "voiceEnd": 15.01,
-          "spoken": "First, introducing law and order in settlements proved tough as Hell on Wheels camps and Abilene saloons filled with armed drovers. Marshal Bear River Smith enforced gun bans with fists before being killed, while Wild Bill Hickok accidentally shot his own deputy."
+          "start": 4.21,
+          "dur": 10.15,
+          "voiceEnd": 9.73,
+          "spoken": "First, introducing law and order in settlements hit Hell on Wheels camps. Bear River Smith enforced Abilene's gun ban, while Wild Bill Hickok was fired in 1871."
         },
         {
           "stageIdx": 2,
-          "start": 18.72,
-          "dur": 15.342,
-          "voiceEnd": 15.202,
-          "spoken": "Second, the roles of law officers and increases in federal government influence tackled border-jumping train robbers like the Reno and James-Younger gangs. Railroads hired Pinkerton detectives, while Federal Judge Isaac Parker backed two hundred deputy marshals—including Bass Reeves."
+          "start": 14.36,
+          "dur": 10.75,
+          "voiceEnd": 10.33,
+          "spoken": "Second, wider roles of law officers and increases in federal government influence chased Reno and James train gangs, tracked by the Pinkerton Agency, Judge Parker, and Bass Reeves."
         },
         {
           "stageIdx": 3,
-          "start": 34.062,
-          "dur": 15.46,
-          "voiceEnd": 15.22,
-          "spoken": "Third, Dodge City separated gun-carrying drovers south of its railroad Dead Line while taxing saloons to fund deputies like Wyatt Earp. Ultimately, growing homesteader families, churches, and brick courthouses did most to tame Kansas towns by 1876."
+          "start": 25.11,
+          "dur": 11.67,
+          "voiceEnd": 10.87,
+          "spoken": "Third, the Dodge City Dead Line split gunmen from shops while a saloon tax paid deputies. Soon permanent families shut wild yards, taming Kansas towns by 1876."
         },
         {
           "stageIdx": 4,
-          "start": 49.522,
-          "dur": 4.72,
-          "voiceEnd": 4.58,
-          "spoken": "Verdict: settled families had the most lasting impact — here's why."
+          "start": 36.78,
+          "dur": 5.5,
+          "voiceEnd": 5.12,
+          "spoken": "Verdict: Settled families tamed towns most lastingly. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 54.242,
-          "dur": 5.165,
-          "voiceEnd": 5.025,
-          "spoken": "Fierce gunfighter marshals brought trouble, pushing Abilene to ban Texas cattle entirely."
+          "start": 42.28,
+          "dur": 6.29,
+          "voiceEnd": 5.91,
+          "spoken": "On point one, firm gun bans kept order far better than hiring volatile gunfighter marshals."
         },
         {
           "stageIdx": 6,
-          "start": 59.408,
-          "dur": 4.485,
-          "voiceEnd": 4.345,
-          "spoken": "Private detectives and federal marshals closed the border gaps outlaws used to hide."
+          "start": 48.57,
+          "dur": 5.923,
+          "voiceEnd": 5.556,
+          "spoken": "On point two, detectives and federal marshals closed the border gaps outlaws used to escape."
         },
         {
           "stageIdx": 7,
-          "start": 63.893,
-          "dur": 4.757,
-          "voiceEnd": 4.617,
-          "spoken": "Families and taxpayers demanded steady courts, though low pay still risked corruption."
+          "start": 54.493,
+          "dur": 6.78,
+          "voiceEnd": 6.28,
+          "spoken": "Most crucially, point three, permanent family voters demanded lasting courts that outlived seasonal cattle drives."
+        },
+        {
+          "stageIdx": 8,
+          "start": 61.273,
+          "dur": 8.3,
+          "voiceEnd": 7.55,
+          "spoken": "Or argue: In remote territories without family towns, federal marshals like Bass Reeves stayed vital against border-jumping gangs."
         }
       ]
     },
@@ -1267,8 +1316,8 @@
       "lensLabel": "3 TURNING POINTS + VERDICT",
       "hookQuestion": "How Did Broken Promises Spark Plains Wars?",
       "audioPath": "/audio/rapid_recap/american_west/rapid_map_lesson_8.mp3",
-      "totalAudioDuration": 75.26,
-      "avgWpm": 150.7,
+      "totalAudioDuration": 79.45,
+      "avgWpm": 132.2,
       "nodes": [
         {
           "tag": "1862–1864 WARS",
@@ -1381,58 +1430,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.07,
-          "voiceEnd": 4.93,
+          "dur": 6.23,
+          "voiceEnd": 5.73,
           "spoken": "How did broken treaties and gold rushes trigger Plains wars, 1862 to 1875?"
         },
         {
           "stageIdx": 1,
-          "start": 5.07,
-          "dur": 15.269,
-          "voiceEnd": 15.129,
-          "spoken": "First, the impact of US government policy towards Indigenous peoples and broken annuities sparked Little Crow's War in 1862, ending with thirty-eight Dakota men hanged. Two years later, Chivington's militia attacked Chief Black Kettle's camp during the Sand Creek Massacre."
+          "start": 6.23,
+          "dur": 10.97,
+          "voiceEnd": 10.55,
+          "spoken": "First, US government policy towards Indigenous peoples sparked Little Crow's War in 1862, leaving 38 Dakota men hanged, before militia committed the Sand Creek Massacre of 1864."
         },
         {
           "stageIdx": 2,
-          "start": 20.339,
-          "dur": 15.51,
-          "voiceEnd": 15.37,
-          "spoken": "Second, Montana gold prospecting blazed the Bozeman Trail across Lakota treaty land, sparking Red Cloud's War from 1866 to 68. Crazy Horse wiped out Fetterman's eighty-one troops, forcing Washington to sign the second Fort Laramie Treaty guaranteeing Pahá Sápa."
+          "start": 17.2,
+          "dur": 13.549,
+          "voiceEnd": 13.125,
+          "spoken": "Second, gold prospecting drove Bozeman Trail forts, igniting Red Cloud's War from 1866 to 68. Lakota resistance forced the second Fort Laramie Treaty of 1868 protecting Pahá Sápa."
         },
         {
           "stageIdx": 3,
-          "start": 35.849,
-          "dur": 18.2,
-          "voiceEnd": 17.96,
-          "spoken": "Third, Grant's 1869 Peace Policy used Quaker agents but warned off-reservation bands faced war, before Congress ended treaty making in 1871. Then Custer's 1874 expedition found gold inside sacred Pahá Sápa, triggering mining floods and an ultimatum by January 1876."
+          "start": 30.749,
+          "dur": 13.41,
+          "voiceEnd": 12.61,
+          "spoken": "Third, Grant's Peace Policy of 1869 tightened reservations before Congress ended treaty making in 1871. Then Custer's gold breach of 1874 tore up the 1868 treaty."
         },
         {
           "stageIdx": 4,
-          "start": 54.05,
-          "dur": 5.798,
-          "voiceEnd": 5.652,
-          "spoken": "Verdict: Custer's 1874 gold breach was the decisive turning point — here's why."
+          "start": 44.159,
+          "dur": 6.76,
+          "voiceEnd": 6.38,
+          "spoken": "Verdict: The 1874 gold breach made final war certain. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 59.847,
-          "dur": 4.953,
-          "voiceEnd": 4.828,
-          "spoken": "Broken food deals and the Sand Creek Massacre convinced warriors white vows meant death."
+          "start": 50.919,
+          "dur": 5.926,
+          "voiceEnd": 5.556,
+          "spoken": "On point one, broken food deals and Sand Creek convinced warriors peace promises meant betrayal."
         },
         {
           "stageIdx": 6,
-          "start": 64.8,
-          "dur": 5.32,
-          "voiceEnd": 5.196,
-          "spoken": "Military success forced the US Army to burn its forts and grant the Great Sioux Reservation."
+          "start": 56.845,
+          "dur": 6.14,
+          "voiceEnd": 5.76,
+          "spoken": "On point two, united warriors forced the US Army to burn forts and guarantee Lakota land."
         },
         {
           "stageIdx": 7,
-          "start": 70.12,
-          "dur": 5.14,
-          "voiceEnd": 5,
-          "spoken": "Custer's gold discovery wrecked peace and pushed both sides toward total war in 1876."
+          "start": 62.985,
+          "dur": 8.012,
+          "voiceEnd": 7.5,
+          "spoken": "Most decisively, point three, Custer's 1874 gold discovery destroyed peace and guaranteed total war in 1876."
+        },
+        {
+          "stageIdx": 8,
+          "start": 70.997,
+          "dur": 8.45,
+          "voiceEnd": 7.7,
+          "spoken": "Or argue: The 1864 Sand Creek Massacre had already convinced younger Dog Soldiers never to trust US Army peace flags again."
         }
       ]
     },
@@ -1445,8 +1501,8 @@
       "lensLabel": "3 CONSEQUENCES + VERDICT",
       "hookQuestion": "What Ended the Open Range & Frontier?",
       "audioPath": "/audio/rapid_recap/american_west/rapid_map_lesson_9.mp3",
-      "totalAudioDuration": 72.66,
-      "avgWpm": 150.3,
+      "totalAudioDuration": 75.89,
+      "avgWpm": 134.4,
       "nodes": [
         {
           "tag": "FARMING & WINTER",
@@ -1559,58 +1615,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.58,
-          "voiceEnd": 5.44,
+          "dur": 6.07,
+          "voiceEnd": 5.57,
           "spoken": "What were the consequences of new farming, the 1886 to 87 winter, and late settlement?"
         },
         {
           "stageIdx": 1,
-          "start": 5.58,
-          "dur": 16.08,
-          "voiceEnd": 15.94,
-          "spoken": "First, cheaper all-metal wind pumps, sulky ploughs, and McCormick reaper-binders transformed farming into huge wheat operations. Meanwhile, changes in the cattle industry saw overstocked open ranges collapse in the winter of 1886 to 87, freezing up to half of northern herds."
+          "start": 6.07,
+          "dur": 12,
+          "voiceEnd": 11.58,
+          "spoken": "First, all-metal wind pumps and reapers boosted farming. Meanwhile, changes in the cattle industry hit an overstocked open range, ending in the winter 1886 to 87 Die-Up."
         },
         {
           "stageIdx": 2,
-          "start": 21.66,
-          "dur": 16.03,
-          "voiceEnd": 15.89,
-          "spoken": "Second, after Reconstruction ended in 1877, Ku Klux Klan terror and rigged sharecropping pushed freed Black families north. In the Exoduster movement led by Benjamin 'Pap' Singleton, over forty thousand migrants reached Kansas in 1879 seeking independence."
+          "start": 18.07,
+          "dur": 12.148,
+          "voiceEnd": 11.719,
+          "spoken": "Second, when Reconstruction ended in 1877, Pap Singleton led the Exoduster movement. Around 40,000 Exodusters reached Kansas in 1879, fleeing southern terror for independent land."
         },
         {
           "stageIdx": 3,
-          "start": 37.69,
-          "dur": 14.75,
-          "voiceEnd": 14.51,
-          "spoken": "Third, lobbyists opened Indian Territory with cannon shots launching Oklahoma runs from 1889. In 1890 the US Census marked the closure of the 'Indian Frontier', before one hundred thousand settlers surged into the 1893 Oklahoma Land Rush."
+          "start": 30.218,
+          "dur": 12.11,
+          "voiceEnd": 11.31,
+          "spoken": "Third, the 1889 first Oklahoma run led to 1890 marking the Indian Frontier closed, followed by 100,000 settlers in the 1893 Oklahoma Land Rush."
         },
         {
           "stageIdx": 4,
-          "start": 52.44,
-          "dur": 5.259,
-          "voiceEnd": 5.119,
-          "spoken": "Verdict: the 1886 to 87 winter had the biggest impact — here's why."
+          "start": 42.328,
+          "dur": 5.77,
+          "voiceEnd": 5.39,
+          "spoken": "Verdict: The 1886 to 87 winter ended the open-range era. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 57.699,
-          "dur": 4.689,
-          "voiceEnd": 4.549,
-          "spoken": "The Great Die-Up bankrupted cattle barons and forced smaller fenced ranches growing hay."
+          "start": 48.098,
+          "dur": 5.9,
+          "voiceEnd": 5.52,
+          "spoken": "Most crucially, point one, the Great Die-Up ruined cattle barons and forced smaller fenced ranches."
         },
         {
           "stageIdx": 6,
-          "start": 62.389,
-          "dur": 5.303,
-          "voiceEnd": 5.163,
-          "spoken": "Despite dry land and rumours, Exodusters founded durable Black farming towns like Nicodemus."
+          "start": 53.998,
+          "dur": 6.82,
+          "voiceEnd": 6.44,
+          "spoken": "On point two, despite drought and poverty, Exodusters built lasting Black farming towns like Nicodemus."
         },
         {
           "stageIdx": 7,
-          "start": 67.692,
-          "dur": 4.97,
-          "voiceEnd": 4.83,
-          "spoken": "Mass land rushes erased the last open Indian Frontier across the central Plains."
+          "start": 60.818,
+          "dur": 6.191,
+          "voiceEnd": 5.699,
+          "spoken": "On point three, mass Oklahoma runs sealed the closure of the Indian Frontier on US maps."
+        },
+        {
+          "stageIdx": 8,
+          "start": 67.009,
+          "dur": 8.88,
+          "voiceEnd": 8.13,
+          "spoken": "Or argue: Even without the blizzard, barbed wire and 100,000 Oklahoma settlers were steadily closing the open prairie anyway."
         }
       ]
     },
@@ -1623,8 +1686,8 @@
       "lensLabel": "3 TURNING POINTS + VERDICT",
       "hookQuestion": "Why Did Law Break Down in Late Range Wars?",
       "audioPath": "/audio/rapid_recap/american_west/rapid_map_lesson_10.mp3",
-      "totalAudioDuration": 71.86,
-      "avgWpm": 152.8,
+      "totalAudioDuration": 71.71,
+      "avgWpm": 141.4,
       "nodes": [
         {
           "tag": "LINCOLN COUNTY (1878)",
@@ -1737,58 +1800,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.32,
-          "voiceEnd": 4.18,
+          "dur": 5.015,
+          "voiceEnd": 4.524,
           "spoken": "Why did rivalries between barons and small settlers spark late range wars?"
         },
         {
           "stageIdx": 1,
-          "start": 4.32,
-          "dur": 16.037,
-          "voiceEnd": 15.897,
-          "spoken": "First, responses to law and order failed in Lincoln County, New Mexico, where corrupt Sheriff Brady backed the Murphy-Dolan monopoly and ordered John Tunstall killed. Teenage outlaw Billy the Kid joined armed Regulators in revenge until Sheriff Pat Garrett shot him in July 1881."
+          "start": 5.015,
+          "dur": 10.26,
+          "voiceEnd": 9.84,
+          "spoken": "First, responses to law and order broke under corrupt marshals and the Murphy-Dolan monopoly, as Billy the Kid joined Regulators until Pat Garrett shot him in 1881."
         },
         {
           "stageIdx": 2,
-          "start": 20.357,
-          "dur": 15.45,
-          "voiceEnd": 15.31,
-          "spoken": "Second, in booming Tombstone, Arizona, town marshal Virgil Earp and Wyatt Earp backed mine owners against Democrat Sheriff Behan and Clanton ranchers. The thirty-second OK Corral gunfight in October 1881 killed three Cowboys and triggered Wyatt's illegal vendetta ride."
+          "start": 15.275,
+          "dur": 11.5,
+          "voiceEnd": 11.08,
+          "spoken": "Second, in Tombstone, the Earps versus Sheriff Behan clashed at the OK Corral on 26 October 1881. Wyatt Earp then led an illegal vendetta ride."
         },
         {
           "stageIdx": 3,
-          "start": 35.807,
-          "dur": 17.71,
-          "voiceEnd": 17.47,
-          "spoken": "Third, after the 1886 die-up, the Wyoming Stock Growers Association blamed smallholders for rustling and hanged Ella Watson in 1889. In April 1892 fifty Invaders besieged Nate Champion before a three-hundred-man posse trapped them, yet bought trials freed every baron."
+          "start": 26.775,
+          "dur": 11.47,
+          "voiceEnd": 10.67,
+          "spoken": "Third, in the 1892 Johnson County War, the WSGA hired 22 gunmen to kill settlers, leading to Nate Champion's KC siege before a rigged trial freed all."
         },
         {
           "stageIdx": 4,
-          "start": 53.517,
-          "dur": 4.781,
-          "voiceEnd": 4.641,
-          "spoken": "Verdict: the Johnson County War was the biggest turning point — here's why."
+          "start": 38.245,
+          "dur": 5.46,
+          "voiceEnd": 5.08,
+          "spoken": "Verdict: Johnson County turned public opinion against gun law. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 58.299,
-          "dur": 4.213,
-          "voiceEnd": 4.073,
-          "spoken": "When sheriffs backed rich monopolies, locals sheltered outlaws like Billy the Kid."
+          "start": 43.705,
+          "dur": 6.3,
+          "voiceEnd": 5.92,
+          "spoken": "On point one, corrupt sheriffs backing monopolies drove ordinary locals to shelter outlaw Billy the Kid."
         },
         {
           "stageIdx": 6,
-          "start": 62.512,
-          "dur": 4.86,
-          "voiceEnd": 4.72,
-          "spoken": "The OK Corral solved nothing and dragged Tombstone into ambush and lawless revenge."
+          "start": 50.005,
+          "dur": 5.722,
+          "voiceEnd": 5.355,
+          "spoken": "On point two, the OK Corral settled nothing and dragged Tombstone into ambush and revenge."
         },
         {
           "stageIdx": 7,
-          "start": 67.372,
-          "dur": 4.485,
-          "voiceEnd": 4.345,
-          "spoken": "Barons escaped jail, yet nationwide outrage broke cattle-ring power forever."
+          "start": 55.727,
+          "dur": 7.38,
+          "voiceEnd": 6.88,
+          "spoken": "Most decisively, point three, national horror over Champion's siege shattered wealthy cattle-ring authority for good."
+        },
+        {
+          "stageIdx": 8,
+          "start": 63.107,
+          "dur": 8.6,
+          "voiceEnd": 7.85,
+          "spoken": "Or argue: Courtroom acquittals proved rich cattlemen could still dodge prison even when 300 angry citizens caught them red-handed."
         }
       ]
     },
@@ -1801,8 +1871,8 @@
       "lensLabel": "3 TURNING POINTS + VERDICT",
       "hookQuestion": "How Did 1876 Victory Lead to Wounded Knee?",
       "audioPath": "/audio/rapid_recap/american_west/rapid_map_lesson_11.mp3",
-      "totalAudioDuration": 72.25,
-      "avgWpm": 160.3,
+      "totalAudioDuration": 75.52,
+      "avgWpm": 137.5,
       "nodes": [
         {
           "tag": "JUNE 1876",
@@ -1915,58 +1985,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.957,
-          "voiceEnd": 4.828,
+          "dur": 5.68,
+          "voiceEnd": 5.18,
           "spoken": "How did victory at Little Bighorn in 1876 lead to Wounded Knee by 1890?"
         },
         {
           "stageIdx": 1,
-          "start": 4.957,
-          "dur": 15.86,
-          "voiceEnd": 15.72,
-          "spoken": "First, conflict on the Plains peaked after Crazy Horse halted Crook at the Rosebud, and Custer hit the camp along the Greasy Grass—Little Bighorn—on 25 June 1876. Refusing extra troops and splitting his force, Custer and all two hundred and ten men under him died."
+          "start": 5.68,
+          "dur": 11.96,
+          "voiceEnd": 11.54,
+          "spoken": "First, conflict on the Plains peaked after Rosebud stopped Crook. At the Battle of Little Bighorn, Greasy Grass, on 25 June 1876, Custer and 210 men were killed."
         },
         {
           "stageIdx": 2,
-          "start": 20.817,
-          "dur": 14.998,
-          "voiceEnd": 14.858,
-          "spoken": "Second, news during America's centenary turned public sympathy against peace overnight. Congress funded twenty-five hundred extra cavalry, hunted bands through freezing winter war, and used an 1877 sell-or-starve ration cut to seize sacred Pahá Sápa."
+          "start": 17.64,
+          "dur": 12.377,
+          "voiceEnd": 11.953,
+          "spoken": "Second, Congress sent 2,500 extra US cavalry into winter war. An 1877 sell-or-starve ration cut then forced surrender, leaving sacred Pahá Sápa seized in 1877."
         },
         {
           "stageIdx": 3,
-          "start": 35.815,
-          "dur": 17.41,
-          "voiceEnd": 17.17,
-          "spoken": "Third, after Washington split the Great Sioux Reservation and cut beef rations in 1890, Wovoka's peaceful Ghost Dance alarmed settlers. Agency police shot Sitting Bull on 15 December, and days later Custer's old Seventh Cavalry killed up to three hundred Lakota in the Wounded Knee Massacre of 1890."
+          "start": 30.017,
+          "dur": 10.91,
+          "voiceEnd": 10.11,
+          "spoken": "Third, the 1890 Ghost Dance offered hope before police shot Sitting Bull on 15 December, triggering the Wounded Knee Massacre with over 250 Lakota dead."
         },
         {
           "stageIdx": 4,
-          "start": 53.225,
-          "dur": 6.03,
-          "voiceEnd": 5.89,
-          "spoken": "Verdict: the 1876 to 77 backlash was the decisive turning point — here's why."
+          "start": 40.927,
+          "dur": 6.55,
+          "voiceEnd": 6.17,
+          "spoken": "Verdict: The 1876 to 77 backlash sealed Plains dispossession. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 59.255,
-          "dur": 4.621,
-          "voiceEnd": 4.481,
-          "spoken": "Tactical blunders and unified warriors won Greasy Grass, yet shocked white America."
+          "start": 47.477,
+          "dur": 6.06,
+          "voiceEnd": 5.68,
+          "spoken": "On point one, Custer's blunders and united warriors won Greasy Grass but stunned white America."
         },
         {
           "stageIdx": 6,
-          "start": 63.877,
-          "dur": 4.485,
-          "voiceEnd": 4.345,
-          "spoken": "Military winter raids and starvation forced Lakota surrender of their sacred hills."
+          "start": 53.537,
+          "dur": 6.98,
+          "voiceEnd": 6.6,
+          "spoken": "Most crucially, point two, winter army raids and starvation broke Lakota resistance and seized sacred hills."
         },
         {
           "stageIdx": 7,
-          "start": 68.362,
-          "dur": 3.886,
-          "voiceEnd": 3.751,
-          "spoken": "Panic over the Ghost Dance ended in mass slaughter at Wounded Knee Creek."
+          "start": 60.517,
+          "dur": 5.821,
+          "voiceEnd": 5.333,
+          "spoken": "On point three, panic over peaceful Ghost Dancing ended in brutal slaughter at Wounded Knee Creek."
+        },
+        {
+          "stageIdx": 8,
+          "start": 66.338,
+          "dur": 9.18,
+          "voiceEnd": 8.43,
+          "spoken": "Or argue: Wounded Knee on 29 December 1890 formed the final brutal blow that ended every last hope of armed survival."
         }
       ]
     },
@@ -1979,8 +2056,8 @@
       "lensLabel": "3 WAYS IT MATTERED + VERDICT",
       "hookQuestion": "What Destroyed Plains Independence by 1895?",
       "audioPath": "/audio/rapid_recap/american_west/rapid_map_lesson_12.mp3",
-      "totalAudioDuration": 72.89,
-      "avgWpm": 142.4,
+      "totalAudioDuration": 74.33,
+      "avgWpm": 133.2,
       "nodes": [
         {
           "tag": "BUFFALO (1871–83)",
@@ -2093,58 +2170,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 3.84,
-          "voiceEnd": 3.7,
+          "dur": 4.52,
+          "voiceEnd": 4.02,
           "spoken": "What mattered most in destroying Plains independence by 1895?"
         },
         {
           "stageIdx": 1,
-          "start": 3.84,
-          "dur": 16.542,
-          "voiceEnd": 16.402,
-          "spoken": "First, hunting and extermination of the buffalo exploded after 1871 when tanners turned hides into factory leather belts, unleashing Sharps-rifle hunters supported by railroads. The southern herd vanished by 1875 and the northern herd by 1883, starving Plains nations."
+          "start": 4.52,
+          "dur": 11.14,
+          "voiceEnd": 10.72,
+          "spoken": "First, hunting and extermination of the buffalo boomed after an 1871 hide-tanning method, leaving the southern herd gone in 1875 and the northern herd gone by 1883."
         },
         {
           "stageIdx": 2,
-          "start": 20.382,
-          "dur": 15.31,
-          "voiceEnd": 15.17,
-          "spoken": "Second, Indigenous people's lives on the reservations stripped chiefs' authority via family rations and Indian Agency Police. The 1883 code banned the Sun Dance, while Carlisle Indian Industrial School took children away to cut hair and erase native languages."
+          "start": 15.66,
+          "dur": 11.22,
+          "voiceEnd": 10.8,
+          "spoken": "Second, Indigenous people's lives on the reservations shifted as rations bypassed chiefs, agents banned the 1883 Sun Dance, and Carlisle boarding school took children away."
         },
         {
           "stageIdx": 3,
-          "start": 35.692,
-          "dur": 18.55,
-          "voiceEnd": 18.31,
-          "spoken": "Third, changing government attitudes to Indigenous peoples united reformers and settlers behind the 1887 Dawes Act, splitting tribal land into 160-acre plots. Leftover 'surplus' land went to white buyers, slashing Indigenous holdings from 138 million acres to under half by 1900."
+          "start": 26.88,
+          "dur": 13.66,
+          "voiceEnd": 12.86,
+          "spoken": "Third, changing government attitudes to Indigenous peoples drove the Dawes Act of 8 February 1887, creating 160-acre family plots that saw 138 million acres cut in half."
         },
         {
           "stageIdx": 4,
-          "start": 54.242,
-          "dur": 4.65,
-          "voiceEnd": 4.51,
-          "spoken": "Verdict: buffalo extermination made the biggest shift — here's why."
+          "start": 40.54,
+          "dur": 4.74,
+          "voiceEnd": 4.36,
+          "spoken": "Verdict: Buffalo loss forced every other defeat. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 58.892,
-          "dur": 4.213,
-          "voiceEnd": 4.073,
-          "spoken": "Destroying the buffalo wrecked Indigenous self-sufficiency faster than any army battle."
+          "start": 45.28,
+          "dur": 6.18,
+          "voiceEnd": 5.8,
+          "spoken": "Most crucially, point one, wiping out the buffalo destroyed Indigenous independence faster than any battle."
         },
         {
           "stageIdx": 6,
-          "start": 63.106,
-          "dur": 5.165,
-          "voiceEnd": 5.025,
-          "spoken": "Reservations tried to wipe out tribal authority, sacred ceremonies, and children's identity."
+          "start": 51.46,
+          "dur": 7.46,
+          "voiceEnd": 7.08,
+          "spoken": "On point two, reservation rules attacked tribal leadership, sacred ceremonies, and the next generation's identity."
         },
         {
           "stageIdx": 7,
-          "start": 68.271,
-          "dur": 4.621,
-          "voiceEnd": 4.481,
-          "spoken": "The Dawes Act broke tribal homelands forever while poverty pushed desperate sales."
+          "start": 58.92,
+          "dur": 6.46,
+          "voiceEnd": 5.96,
+          "spoken": "On point three, forced allotments broke communal homelands while dry plots pushed desperate families to sell."
+        },
+        {
+          "stageIdx": 8,
+          "start": 65.38,
+          "dur": 8.95,
+          "voiceEnd": 8.2,
+          "spoken": "Or argue: The 1887 Dawes Act sealed permanent legal dispossession by breaking up communal reservation land even after herds died."
         }
       ]
     }

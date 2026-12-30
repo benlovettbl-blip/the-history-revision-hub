@@ -10,7 +10,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 12,
-  "totalDurationSec": 654.7,
+  "totalDurationSec": 871.6,
   "lessons": [
     {
       "id": "lesson_1",
@@ -20,8 +20,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Was Anglo-Saxon England Strong in c1060?",
       "audioPath": "/audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_1.mp3",
-      "totalAudioDuration": 52.44,
-      "avgWpm": 154.5,
+      "totalAudioDuration": 68.61,
+      "avgWpm": 143.4,
       "nodes": [
         {
           "tag": "ROYAL GOVERNMENT",
@@ -134,58 +134,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.2,
-          "voiceEnd": 4.06,
+          "dur": 4.52,
+          "voiceEnd": 4.02,
           "spoken": "Why was Anglo-Saxon England so well governed and wealthy in 1060?"
         },
         {
           "stageIdx": 1,
-          "start": 4.2,
-          "dur": 8.808,
-          "voiceEnd": 8.668,
-          "spoken": "First, monarchy and government ran through Edward the Confessor's power over sixty silver mints, the geld tax, the fyrd army, writs, and the Witan."
+          "start": 4.52,
+          "dur": 10.05,
+          "voiceEnd": 9.63,
+          "spoken": "First, monarchy and government ran through Edward the Confessor's power over sixty royal silver mints, the geld tax, the fyrd army, writs, and the Witan council."
         },
         {
           "stageIdx": 2,
-          "start": 13.008,
-          "dur": 8.06,
-          "voiceEnd": 7.931,
-          "spoken": "Second, earldoms and local government linked forty shires under sheriffs to a legal system using tithings, the hue and cry, and wergild payments."
+          "start": 14.57,
+          "dur": 9.91,
+          "voiceEnd": 9.49,
+          "spoken": "Second, earldoms and local government linked forty shires and sheriffs into a legal system using tithings, the hue and cry, and fixed wergild payments."
         },
         {
           "stageIdx": 3,
-          "start": 21.068,
-          "dur": 9.52,
-          "voiceEnd": 9.28,
-          "spoken": "Third, the economy and social system united thegns, free ceorls, and enslaved people across six thousand villages, fortified towns called burhs, and the Church."
+          "start": 24.48,
+          "dur": 10.51,
+          "voiceEnd": 9.71,
+          "spoken": "Third, the economy and social system united thegns, ceorls, and slaves across 6,000 villages, towns called burhs, and Church estates guarding local relics."
         },
         {
           "stageIdx": 4,
-          "start": 30.588,
-          "dur": 5.2,
-          "voiceEnd": 5.06,
-          "spoken": "Verdict: royal government machinery held England together best — here's why."
+          "start": 34.99,
+          "dur": 4.42,
+          "voiceEnd": 4.04,
+          "spoken": "Verdict: royal machinery held England together. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 35.788,
-          "dur": 5.563,
-          "voiceEnd": 5.423,
-          "spoken": "Centralised writs, coins, and taxes gave England's king stronger national reach than most rivals."
+          "start": 39.41,
+          "dur": 6.42,
+          "voiceEnd": 6.04,
+          "spoken": "Most decisively, point one, centralised writs, coins, and taxes gave the king stronger national reach."
         },
         {
           "stageIdx": 6,
-          "start": 41.352,
-          "dur": 5.296,
-          "voiceEnd": 5.172,
-          "spoken": "Shared village duties and shire courts kept order across two million people without paid police."
+          "start": 45.83,
+          "dur": 5.915,
+          "voiceEnd": 5.548,
+          "spoken": "On point two, shared village duties and shire courts policed two million people without paid police."
         },
         {
           "stageIdx": 7,
-          "start": 46.647,
-          "dur": 5.79,
-          "voiceEnd": 5.65,
-          "spoken": "Prosperous burhs, wool trade, and Church estates enriched England yet tempted foreign conquerors."
+          "start": 51.745,
+          "dur": 6.5,
+          "voiceEnd": 6,
+          "spoken": "On point three, prosperous burhs, wool trade, and Church estates enriched England yet tempted foreign conquerors."
+        },
+        {
+          "stageIdx": 8,
+          "start": 58.245,
+          "dur": 10.37,
+          "voiceEnd": 9.62,
+          "spoken": "Or argue: Without tithings, sheriffs, and monthly hundred courts, royal writs would have stayed parchment promises with nobody enforcing them in the villages."
         }
       ]
     },
@@ -197,8 +204,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did Succession Collapse in January 1066?",
       "audioPath": "/audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_2.mp3",
-      "totalAudioDuration": 53.88,
-      "avgWpm": 159.2,
+      "totalAudioDuration": 74.84,
+      "avgWpm": 140.3,
       "nodes": [
         {
           "tag": "GODWIN DOMINANCE",
@@ -311,58 +318,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.42,
-          "voiceEnd": 5.28,
+          "dur": 6.08,
+          "voiceEnd": 5.58,
           "spoken": "Why did England plunge into a dangerous succession crisis when Edward died in January 1066?"
         },
         {
           "stageIdx": 1,
-          "start": 5.42,
-          "dur": 9.321,
-          "voiceEnd": 9.196,
-          "spoken": "First, the House of Godwin grew wealthier than the Crown after Harold Godwinson became Earl of Wessex, before his 1064 embassy to Normandy sparked a disputed oath."
+          "start": 6.08,
+          "dur": 10.21,
+          "voiceEnd": 9.79,
+          "spoken": "First, the House of Godwin held 7,500 pounds of land under Earl of Wessex Harold Godwinson, whose 1064 embassy to Normandy saw a sacred relic oath sworn."
         },
         {
           "stageIdx": 2,
-          "start": 14.741,
-          "dur": 8.54,
-          "voiceEnd": 8.4,
-          "spoken": "Second, the rising against Tostig in October 1065 shattered Godwin unity when Harold refused civil war and forced his brother into exile."
+          "start": 16.29,
+          "dur": 11.45,
+          "voiceEnd": 11.03,
+          "spoken": "Second, the rising against Tostig in October 1065 saw Morcar named new earl, while Harold prevented civil war by ordering Tostig exiled in November 1065."
         },
         {
           "stageIdx": 3,
-          "start": 23.281,
-          "dur": 8.76,
-          "voiceEnd": 8.52,
-          "spoken": "Third, the death of Edward the Confessor on 5 January 1066 left zero children and only fourteen-year-old Edgar Aethling without lands or warriors."
+          "start": 27.74,
+          "dur": 10.34,
+          "voiceEnd": 9.54,
+          "spoken": "Third, when Edward the Confessor died on 5 January 1066, his childless marriage left teen Edgar Aethling who lacked power, land, or warriors."
         },
         {
           "stageIdx": 4,
-          "start": 32.041,
-          "dur": 4.934,
-          "voiceEnd": 4.785,
-          "spoken": "Verdict: Edward's childlessness triggered the succession crisis first — here's why."
+          "start": 38.08,
+          "dur": 5.02,
+          "voiceEnd": 4.64,
+          "spoken": "Verdict: childlessness triggered the succession crisis. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 36.975,
-          "dur": 6.18,
-          "voiceEnd": 6.04,
-          "spoken": "Godwin wealth made Harold powerful, yet his 1064 Normandy oath armed William with a moral claim."
+          "start": 43.1,
+          "dur": 7.09,
+          "voiceEnd": 6.71,
+          "spoken": "On point one, Godwin wealth made Harold powerful, yet his 1064 Normandy oath armed William's claim."
         },
         {
           "stageIdx": 6,
-          "start": 43.155,
-          "dur": 6.165,
-          "voiceEnd": 6.025,
-          "spoken": "Exiling Tostig stopped civil war in 1065 yet turned him into an ally for Norway's invasion."
+          "start": 50.19,
+          "dur": 5.931,
+          "voiceEnd": 5.556,
+          "spoken": "On point two, exiling Tostig stopped civil war, yet turned him into Norway's invasion ally."
         },
         {
           "stageIdx": 7,
-          "start": 49.32,
-          "dur": 4.56,
-          "voiceEnd": 4.428,
-          "spoken": "Leaving no adult royal son invited every rival claimant to gamble on war."
+          "start": 56.121,
+          "dur": 7.5,
+          "voiceEnd": 7,
+          "spoken": "Most decisively, point three, Edward's death left no adult son, inviting rival claimants to gamble on war."
+        },
+        {
+          "stageIdx": 8,
+          "start": 63.621,
+          "dur": 11.22,
+          "voiceEnd": 10.47,
+          "spoken": "Or argue: Had Harold never sworn the 1064 relic oath or exiled Tostig, England could have united behind an adult earl without facing twin invasions in 1066."
         }
       ]
     },
@@ -374,8 +388,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did September’s Battles Weaken King Harold?",
       "audioPath": "/audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_3.mp3",
-      "totalAudioDuration": 54.48,
-      "avgWpm": 156.4,
+      "totalAudioDuration": 73.7,
+      "avgWpm": 141.7,
       "nodes": [
         {
           "tag": "CLAIMANTS & CORONATION",
@@ -488,58 +502,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.24,
-          "voiceEnd": 5.1,
+          "dur": 6.31,
+          "voiceEnd": 5.81,
           "spoken": "Why did winning the northern battles in September 1066 still leave King Harold dangerously weak?"
         },
         {
           "stageIdx": 1,
-          "start": 5.24,
-          "dur": 10.48,
-          "voiceEnd": 10.34,
-          "spoken": "First, rival motives drove William of Normandy, Harald Hardrada, and Edgar the Aethling against Harold Godwinson after the Witan backed his coronation and reign on 6 January 1066."
+          "start": 6.31,
+          "dur": 11.89,
+          "voiceEnd": 11.47,
+          "spoken": "First, William of Normandy got a papal banner, Harald Hardrada cited a 1038 treaty, and Edgar the Aethling challenged Harold Godwinson's 6 January 1066 coronation and reign."
         },
         {
           "stageIdx": 2,
-          "start": 15.72,
-          "dur": 10.22,
-          "voiceEnd": 10.08,
-          "spoken": "Second, at the Battle of Gate Fulford on 20 September 1066, Hardrada and Tostig crushed Earls Edwin and Morcar, an outcome forcing York to surrender."
+          "start": 18.2,
+          "dur": 9.94,
+          "voiceEnd": 9.52,
+          "spoken": "Second, 300 Viking ships landed before the Battle of Gate Fulford saw Edwin and Morcar defeated, an outcome where York surrendered on 24 September."
         },
         {
           "stageIdx": 3,
-          "start": 25.94,
-          "dur": 9.93,
-          "voiceEnd": 9.69,
-          "spoken": "Third, Stamford Bridge killed Hardrada and Tostig after a 185-mile forced march, yet heavy losses coincided with William landing at Pevensey on 28 September."
+          "start": 28.14,
+          "dur": 10.98,
+          "voiceEnd": 10.18,
+          "spoken": "Third, after a 185-mile march in five days, Stamford Bridge left Hardrada and Tostig slain, just as William landed at Pevensey on 28 September."
         },
         {
           "stageIdx": 4,
-          "start": 35.87,
-          "dur": 4.68,
-          "voiceEnd": 4.54,
-          "spoken": "Verdict: Stamford Bridge's hidden cost weakened Harold most — here's why."
+          "start": 39.12,
+          "dur": 4.98,
+          "voiceEnd": 4.6,
+          "spoken": "Verdict: Stamford Bridge drained Harold before Sussex. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 40.55,
-          "dur": 4.485,
-          "voiceEnd": 4.345,
-          "spoken": "Competing foreign claims stretched England's defenders across both the Channel and North Sea."
+          "start": 44.1,
+          "dur": 6.58,
+          "voiceEnd": 6.2,
+          "spoken": "On point one, rival motives and Witan backing stretched England's defenders across two distant seas."
         },
         {
           "stageIdx": 6,
-          "start": 45.035,
-          "dur": 4.961,
-          "voiceEnd": 4.821,
-          "spoken": "Defeat at Fulford shattered northern levies, leaving Harold without those earls at Hastings."
+          "start": 50.68,
+          "dur": 6.54,
+          "voiceEnd": 6.16,
+          "spoken": "On point two, defeat at Fulford shattered northern levies, leaving Harold without those earls at Hastings."
         },
         {
           "stageIdx": 7,
-          "start": 49.997,
-          "dur": 4.485,
-          "voiceEnd": 4.345,
-          "spoken": "Victory killed Norway's king yet drained Harold's elite housecarls just before William landed."
+          "start": 57.22,
+          "dur": 7.14,
+          "voiceEnd": 6.64,
+          "spoken": "Most decisively, point three, victory drained Harold's elite housecarls just days before William landed at Pevensey."
+        },
+        {
+          "stageIdx": 8,
+          "start": 64.36,
+          "dur": 9.336,
+          "voiceEnd": 8.602,
+          "spoken": "Or argue: Gate Fulford forced Harold north in the first place and cost him Edwin and Morcar's whole northern army for the coming campaign in Sussex."
         }
       ]
     },
@@ -551,8 +572,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did William Win the Battle of Hastings?",
       "audioPath": "/audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_4.mp3",
-      "totalAudioDuration": 51.19,
-      "avgWpm": 164.1,
+      "totalAudioDuration": 69.98,
+      "avgWpm": 146.6,
       "nodes": [
         {
           "tag": "HAROLD’S MISTAKES",
@@ -665,58 +686,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.643,
-          "voiceEnd": 5.517,
+          "dur": 6.498,
+          "voiceEnd": 6.006,
           "spoken": "Why did Duke William defeat King Harold at the Battle of Hastings on 14 October 1066?"
         },
         {
           "stageIdx": 1,
-          "start": 5.643,
-          "dur": 9.15,
-          "voiceEnd": 9.01,
-          "spoken": "First, Harold's leadership skills failed under pressure as he rushed 190 miles south, ignored Gyrth's warning to wait, and fielded English troops with almost no archers."
+          "start": 6.498,
+          "dur": 9.92,
+          "voiceEnd": 9.5,
+          "spoken": "First, Harold's leadership skills faltered after a 190-mile rush south, as he refused Gyrth's delay and fielded English troops whose shield wall lacked bows."
         },
         {
           "stageIdx": 2,
-          "start": 14.793,
-          "dur": 8.28,
-          "voiceEnd": 8.14,
-          "spoken": "Second, William's leadership skills steadied 2,000 Norman mounted knights when panic spread, then won England via his March on London to Berkhamsted."
+          "start": 16.418,
+          "dur": 9.47,
+          "voiceEnd": 9.05,
+          "spoken": "Second, William's leadership skills saw his helmet lifted to rally 2,000 mounted knights, before his March on London forced surrender at Berkhamsted."
         },
         {
           "stageIdx": 3,
-          "start": 23.073,
-          "dur": 7.817,
-          "voiceEnd": 7.586,
-          "spoken": "Third, Norman tactics broke the stubborn shield wall through two feigned retreats, plunging arrows, and Harold's death beneath his banner at twilight."
+          "start": 25.888,
+          "dur": 9.679,
+          "voiceEnd": 8.889,
+          "spoken": "Third, Norman tactics broke the shield wall with two feigned retreats and plunging arrow volleys, leaving Harold killed at dusk beneath his fighting-man banner."
         },
         {
           "stageIdx": 4,
-          "start": 30.89,
-          "dur": 5.7,
-          "voiceEnd": 5.56,
-          "spoken": "Verdict: William's feigned retreat tactics decided the Battle of Hastings — here's why."
+          "start": 35.567,
+          "dur": 4.86,
+          "voiceEnd": 4.48,
+          "spoken": "Verdict: feigned retreats cracked the shield wall. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 36.59,
-          "dur": 5.4,
-          "voiceEnd": 5.26,
-          "spoken": "Rushing into battle deprived Harold of fresh archers, rested housecarls, and northern earls."
+          "start": 40.427,
+          "dur": 6.42,
+          "voiceEnd": 6.04,
+          "spoken": "On point one, rushing into battle deprived Harold of fresh archers, rested housecarls, and northern earls."
         },
         {
           "stageIdx": 6,
-          "start": 41.99,
-          "dur": 4.631,
-          "voiceEnd": 4.501,
-          "spoken": "Raising his helmet halted a fatal rout and kept William's mixed army fighting as one."
+          "start": 46.847,
+          "dur": 5.871,
+          "voiceEnd": 5.505,
+          "spoken": "On point two, raising his helmet halted a rout and kept William's mixed army united."
         },
         {
           "stageIdx": 7,
-          "start": 46.621,
-          "dur": 4.571,
-          "voiceEnd": 4.445,
-          "spoken": "Feigned retreats lured Englishmen downhill onto level ground where knights wiped them out."
+          "start": 52.719,
+          "dur": 6.73,
+          "voiceEnd": 6.23,
+          "spoken": "Most decisively, point three, feigned retreats at Hastings lured Englishmen downhill where knights wiped them out."
+        },
+        {
+          "stageIdx": 8,
+          "start": 59.449,
+          "dur": 10.53,
+          "voiceEnd": 9.78,
+          "spoken": "Or argue: Had Harold stayed in London until fresh northern troops and archers joined him, Norman feigned retreats would have hit a far larger, rested English army."
         }
       ]
     },
@@ -728,8 +756,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did William Secure Control Quickly by 1068?",
       "audioPath": "/audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_5.mp3",
-      "totalAudioDuration": 51.95,
-      "avgWpm": 165.2,
+      "totalAudioDuration": 70.64,
+      "avgWpm": 141.9,
       "nodes": [
         {
           "tag": "SUBMISSION & REWARDS",
@@ -842,58 +870,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.91,
-          "voiceEnd": 4.77,
+          "dur": 6.24,
+          "voiceEnd": 5.74,
           "spoken": "Why did William secure firm early control over England between 1066 and 1068?"
         },
         {
           "stageIdx": 1,
-          "start": 4.91,
-          "dur": 9.52,
-          "voiceEnd": 9.38,
-          "spoken": "First, the submission of the earls in 1066 led to coronation on Christmas Day, rewarding followers with confiscated Godwin land while taking English earls as hostages."
+          "start": 6.24,
+          "dur": 11.66,
+          "voiceEnd": 11.24,
+          "spoken": "First, the submission of the earls brought Berkhamsted oaths in 1066, William crowned on 25 December 1066, plus noble hostages and land rewards for followers."
         },
         {
           "stageIdx": 2,
-          "start": 14.43,
-          "dur": 8.039,
-          "voiceEnd": 7.899,
-          "spoken": "Second, establishing control on the borderlands broke up Mercia into three Marcher earldoms at Hereford, Shrewsbury, and Chester with sweeping special powers."
+          "start": 17.9,
+          "dur": 10.25,
+          "voiceEnd": 9.83,
+          "spoken": "Second, establishing control on the borderlands created Marcher earldoms from Hereford through Shrewsbury to Chester with zero geld, their own courts, and unlicensed border forts."
         },
         {
           "stageIdx": 3,
-          "start": 22.469,
-          "dur": 8.334,
-          "voiceEnd": 8.094,
-          "spoken": "Third, the building of castles raised roughly five hundred motte-and-bailey forts with key features like mottes, keeps, and baileys, proving their importance to control."
+          "start": 28.15,
+          "dur": 10.12,
+          "voiceEnd": 9.32,
+          "spoken": "Third, the building of castles raised 500 forced-labour forts with key features like motte, keep, and bailey, clearing houses in towns to show their importance."
         },
         {
           "stageIdx": 4,
-          "start": 30.804,
-          "dur": 5.12,
-          "voiceEnd": 4.98,
-          "spoken": "Verdict: castle building gave William the strongest early grip — here's why."
+          "start": 38.27,
+          "dur": 4.407,
+          "voiceEnd": 4.032,
+          "spoken": "Verdict: castles locked down every key shire. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 35.924,
-          "dur": 5.165,
-          "voiceEnd": 5.025,
-          "spoken": "Mixing royal oaths with confiscated land and noble hostages bought quick peace without losing power."
+          "start": 42.677,
+          "dur": 6.62,
+          "voiceEnd": 6.24,
+          "spoken": "On point one, coronation oaths, rewarding followers with land, and hostages bought quick early peace."
         },
         {
           "stageIdx": 6,
-          "start": 41.089,
-          "dur": 5.287,
-          "voiceEnd": 5.167,
-          "spoken": "Trusted Marcher earls paid no geld so every penny funded troops and castles guarding Wales."
+          "start": 49.297,
+          "dur": 5.58,
+          "voiceEnd": 5.2,
+          "spoken": "On point two, Marcher earls paid no geld, funding troops and castles guarding Wales."
         },
         {
           "stageIdx": 7,
-          "start": 46.376,
-          "dur": 5.573,
-          "voiceEnd": 5.447,
-          "spoken": "Every castle turned a small band of mounted knights into masters over a whole English shire."
+          "start": 54.877,
+          "dur": 6.34,
+          "voiceEnd": 5.84,
+          "spoken": "Most decisively, point three, each castle let a few mounted knights dominate a whole shire."
+        },
+        {
+          "stageIdx": 8,
+          "start": 61.217,
+          "dur": 9.42,
+          "voiceEnd": 8.67,
+          "spoken": "Or argue: Without the submission at Berkhamsted and loyal Marcher earls holding the Welsh border, scattered wooden castles would have been attacked before completion."
         }
       ]
     },
@@ -905,8 +940,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did Anglo-Saxon Rebellions Fail by 1071?",
       "audioPath": "/audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_6.mp3",
-      "totalAudioDuration": 56.62,
-      "avgWpm": 151.5,
+      "totalAudioDuration": 75.87,
+      "avgWpm": 136,
       "nodes": [
         {
           "tag": "DISUNITED REVOLTS",
@@ -1019,58 +1054,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.87,
-          "voiceEnd": 5.73,
+          "dur": 6.75,
+          "voiceEnd": 6.25,
           "spoken": "Why did fierce Anglo-Saxon resistance between 1068 and 1071 fail to overthrow King William?"
         },
         {
           "stageIdx": 1,
-          "start": 5.87,
-          "dur": 11.75,
-          "voiceEnd": 11.61,
-          "spoken": "First, Anglo-Saxon resistance stayed split across Exeter, the revolt of Earls Edwin and Morcar in 1068, northern rebellions in 1069, and Hereward the Wake at Ely in 1070–71."
+          "start": 6.75,
+          "dur": 12.35,
+          "voiceEnd": 11.93,
+          "spoken": "First, Anglo-Saxon resistance split across Exeter under Countess Gytha, Earls Edwin and Morcar in 1068, northern rebellions, and Hereward the Wake at Ely, 1070 to 1071."
         },
         {
           "stageIdx": 2,
-          "start": 17.62,
-          "dur": 9.8,
-          "voiceEnd": 9.66,
-          "spoken": "Second, Edgar the Aethling and the 1069 rebellions in the North looked deadly when 240 Danish ships joined them, yet King Sweyn accepted silver instead of fighting."
+          "start": 19.1,
+          "dur": 10.63,
+          "voiceEnd": 10.21,
+          "spoken": "Second, Cumin burned at Durham before Edgar the Aethling's 1069 northern rising saw 3,000 killed in York, yet 240 Danish ships were paid off with silver."
         },
         {
           "stageIdx": 3,
-          "start": 27.42,
-          "dur": 8.2,
-          "voiceEnd": 7.96,
-          "spoken": "Third, William adapted brutally across every season using winter marches, new castles at Warwick, York, and Lincoln, and loyal southern fyrd levies."
+          "start": 29.73,
+          "dur": 9.78,
+          "voiceEnd": 8.98,
+          "spoken": "Third, William relied on winter marches and forts at Warwick, York, and Lincoln, the loyal English fyrd used in Devon, and mercy mixed with terror."
         },
         {
           "stageIdx": 4,
-          "start": 35.62,
-          "dur": 5.854,
-          "voiceEnd": 5.709,
-          "spoken": "Verdict: rebel disunity caused Anglo-Saxon resistance to fail most clearly — here's why."
+          "start": 39.51,
+          "dur": 4.73,
+          "voiceEnd": 4.35,
+          "spoken": "Verdict: rebel disunity doomed every uprising. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 41.474,
-          "dur": 4.962,
-          "voiceEnd": 4.828,
-          "spoken": "Without one national leader or shared plan, regional rebels fell cleanly to William's army."
+          "start": 44.24,
+          "dur": 6.54,
+          "voiceEnd": 6.16,
+          "spoken": "Most crucially, point one, without one national leader or plan, every regional revolt fell cleanly."
         },
         {
           "stageIdx": 6,
-          "start": 46.436,
-          "dur": 4.821,
-          "voiceEnd": 4.681,
-          "spoken": "Paying off Danish raiders left northern rebels and Hereward isolated without foreign fleets."
+          "start": 50.78,
+          "dur": 5.87,
+          "voiceEnd": 5.49,
+          "spoken": "On point two, paying off Danish raiders left northern rebels and Hereward without foreign fleets."
         },
         {
           "stageIdx": 7,
-          "start": 51.258,
-          "dur": 5.365,
-          "voiceEnd": 5.217,
-          "spoken": "Relentless marches, castles, and royal cash outlasted every English rising by 1071."
+          "start": 56.65,
+          "dur": 7.3,
+          "voiceEnd": 6.8,
+          "spoken": "On point three, relentless marches, castles, and royal cash outlasted every English rising by 1071."
+        },
+        {
+          "stageIdx": 8,
+          "start": 63.95,
+          "dur": 11.92,
+          "voiceEnd": 11.17,
+          "spoken": "Or argue: Had William not bought off Sweyn's 240 Danish ships with silver, coordinated northern and Fenland pressure in 1069–71 could still have overwhelmed his garrisons."
         }
       ]
     },
@@ -1082,8 +1124,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did 1069–87 Lock Down Norman Control?",
       "audioPath": "/audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_7.mp3",
-      "totalAudioDuration": 53.56,
-      "avgWpm": 155.7,
+      "totalAudioDuration": 72.5,
+      "avgWpm": 144,
       "nodes": [
         {
           "tag": "HARRYING (1069–70)",
@@ -1196,58 +1238,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.987,
-          "voiceEnd": 5.862,
+          "dur": 6.329,
+          "voiceEnd": 5.843,
           "spoken": "Why did the Harrying of the North and changes in landownership lock down William’s control by 1087?"
         },
         {
           "stageIdx": 1,
-          "start": 5.987,
-          "dur": 9.7,
-          "voiceEnd": 9.56,
-          "spoken": "First, the Harrying of the North in 1069–70 brought brutal reasons and features as soldiers burned villages, seed-corn, and oxen across winter from the Humber to the Tees."
+          "start": 6.329,
+          "dur": 11.04,
+          "voiceEnd": 10.62,
+          "spoken": "First, the Harrying of the North, 1069 to 1070, brought harsh features as soldiers burned Humber to Tees, ruined seed-corn and oxen, leaving over 100,000 feared dead."
         },
         {
           "stageIdx": 2,
-          "start": 15.687,
-          "dur": 8.932,
-          "voiceEnd": 8.782,
-          "spoken": "Second, changes in landownership from Anglo-Saxon to Norman hands replaced four thousand English thegns with roughly 190 tenants-in-chief by 1086."
+          "start": 17.369,
+          "dur": 12.04,
+          "voiceEnd": 11.62,
+          "spoken": "Second, changes in landownership from Anglo-Saxon to Norman hands saw 4,000 thegns replaced by 190 tenants-in-chief, leaving under five per cent English land by 1086."
         },
         {
           "stageIdx": 3,
-          "start": 24.619,
-          "dur": 9.5,
-          "voiceEnd": 9.26,
-          "spoken": "Third, new land law declared William owned every acre through conditional reliefs and forfeiture, backed by public crown-wearings, Latin writs, and silver pennies."
+          "start": 29.409,
+          "dur": 9.683,
+          "voiceEnd": 8.889,
+          "spoken": "Third, new law declared the king owned all land, enforcing reliefs and forfeiture backed by public crown-wearings and Latin writs across every Norman shire."
         },
         {
           "stageIdx": 4,
-          "start": 34.119,
-          "dur": 4.933,
-          "voiceEnd": 4.793,
-          "spoken": "Verdict: replacing English landowners secured William's power longest — here's why."
+          "start": 39.092,
+          "dur": 4.7,
+          "voiceEnd": 4.32,
+          "spoken": "Verdict: land transfer secured long-term power. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 39.052,
-          "dur": 4.961,
-          "voiceEnd": 4.821,
-          "spoken": "Wiping out northern food bases caused massive immediate and long-term impact that crushed defiance."
+          "start": 43.792,
+          "dur": 5.876,
+          "voiceEnd": 5.505,
+          "spoken": "On point one, wiping out food bases caused massive immediate and long-term impact across Yorkshire."
         },
         {
           "stageIdx": 6,
-          "start": 44.014,
-          "dur": 4.27,
-          "voiceEnd": 4.138,
-          "spoken": "Stripping English lords of land handed every major estate to loyal Normans."
+          "start": 49.668,
+          "dur": 6.77,
+          "voiceEnd": 6.39,
+          "spoken": "Most decisively, point two, stripping English lords handed every major estate directly to loyal Normans."
         },
         {
           "stageIdx": 7,
-          "start": 48.284,
-          "dur": 5.281,
-          "voiceEnd": 5.141,
-          "spoken": "Conditional tenure and royal rituals forced Norman elites to obey William just as tightly."
+          "start": 56.438,
+          "dur": 6.3,
+          "voiceEnd": 5.8,
+          "spoken": "On point three, conditional tenure and royal rituals forced Norman elites to obey William tightly."
+        },
+        {
+          "stageIdx": 8,
+          "start": 62.738,
+          "dur": 9.765,
+          "voiceEnd": 9.032,
+          "spoken": "Or argue: The Harrying of the North crushed immediate defiance in Yorkshire so thoroughly that Norman barons could safely take over and hold those northern estates."
         }
       ]
     },
@@ -1259,8 +1308,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did the 1075 Revolt of the Earls Fail?",
       "audioPath": "/audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_8.mp3",
-      "totalAudioDuration": 57.14,
-      "avgWpm": 148.1,
+      "totalAudioDuration": 72.89,
+      "avgWpm": 142.4,
       "nodes": [
         {
           "tag": "PLOT & BETRAYAL",
@@ -1373,58 +1422,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.512,
-          "voiceEnd": 5.38,
+          "dur": 6.398,
+          "voiceEnd": 5.908,
           "spoken": "Why did the 1075 Revolt of the Earls collapse so quickly, and what were its effects?"
         },
         {
           "stageIdx": 1,
-          "start": 5.512,
-          "dur": 9.89,
-          "voiceEnd": 9.75,
-          "spoken": "First, causes and features of the Revolt of the Earls in 1075 began inside William's ruling circle at Exning, yet collapsed once Waltheof confessed early."
+          "start": 6.398,
+          "dur": 9.809,
+          "voiceEnd": 9.398,
+          "spoken": "First, causes and features of the 1075 Revolt of the Earls began with Ralph, Roger, and Waltheof's wedding plot at Exning, until Waltheof confessed the plot."
         },
         {
           "stageIdx": 2,
-          "start": 15.402,
-          "dur": 10.451,
-          "voiceEnd": 10.311,
-          "spoken": "Second, defeat of the revolt came before William even returned, as Archbishop Lanfranc excommunicated Roger while Bishop Wulfstan and English fyrd levies blocked the Severn."
+          "start": 16.207,
+          "dur": 10.37,
+          "voiceEnd": 9.95,
+          "spoken": "Second, defeat of the revolt came quickly as Archbishop Lanfranc excommunicated Roger, the English fyrd blocked the Severn, and Norwich Castle was besieged for months."
         },
         {
           "stageIdx": 3,
-          "start": 25.854,
-          "dur": 10.772,
-          "voiceEnd": 10.527,
-          "spoken": "Third, its effects were harsh and lasting: Roger faced life prison, Waltheof was executed in 1076, earldoms shrank, and England stayed revolt-free until 1087."
+          "start": 26.577,
+          "dur": 11.15,
+          "voiceEnd": 10.35,
+          "spoken": "Third, harsh effects followed as Roger was jailed for life, Waltheof was beheaded in 1076, and England saw zero revolts from 1076 to 1087."
         },
         {
           "stageIdx": 4,
-          "start": 36.626,
-          "dur": 6.2,
-          "voiceEnd": 6.06,
-          "spoken": "Verdict: Lanfranc's regency and loyal English forces defeated the 1075 revolt — here's why."
+          "start": 37.727,
+          "dur": 4.94,
+          "voiceEnd": 4.56,
+          "spoken": "Verdict: Lanfranc and loyal fyrd stopped the revolt. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 42.826,
-          "dur": 4.757,
-          "voiceEnd": 4.617,
-          "spoken": "Waltheof's warning stripped the conspirators of surprise while William stayed across the Channel."
+          "start": 42.667,
+          "dur": 6.3,
+          "voiceEnd": 5.92,
+          "spoken": "On point one, Waltheof's warning shattered secrecy and stripped conspirators of surprise before uniting."
         },
         {
           "stageIdx": 6,
-          "start": 47.583,
-          "dur": 4.417,
-          "voiceEnd": 4.277,
-          "spoken": "Loyal English bishops, sheriffs, and fyrd levies trapped both rebel earls separately."
+          "start": 48.967,
+          "dur": 7.06,
+          "voiceEnd": 6.68,
+          "spoken": "Most decisively, point two, loyal English bishops, sheriffs, and fyrd trapped both rebel earls separately."
         },
         {
           "stageIdx": 7,
-          "start": 52.001,
-          "dur": 5.141,
-          "voiceEnd": 5.001,
-          "spoken": "Crushing 1075 without William proved royal peace could withstand even great earls."
+          "start": 56.027,
+          "dur": 6.12,
+          "voiceEnd": 5.62,
+          "spoken": "On point three, crushing 1075 without William proved royal peace could withstand great earls."
+        },
+        {
+          "stageIdx": 8,
+          "start": 62.147,
+          "dur": 10.744,
+          "voiceEnd": 10,
+          "spoken": "Or argue: Had Waltheof never confessed to Lanfranc in summer 1075, Roger and Ralph might have linked up before sheriffs and the fyrd could guard the Severn."
         }
       ]
     },
@@ -1436,8 +1492,8 @@
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
       "hookQuestion": "How Much Did Feudalism & Government Change?",
       "audioPath": "/audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_9.mp3",
-      "totalAudioDuration": 58.24,
-      "avgWpm": 144.2,
+      "totalAudioDuration": 76.3,
+      "avgWpm": 133.7,
       "nodes": [
         {
           "tag": "CHANGE • FEUDALISM",
@@ -1550,58 +1606,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.22,
-          "voiceEnd": 5.08,
+          "dur": 6.02,
+          "voiceEnd": 5.52,
           "spoken": "How deeply did feudalism and centralised rule change Anglo-Saxon society, economy, and government?"
         },
         {
           "stageIdx": 1,
-          "start": 5.22,
-          "dur": 11.447,
-          "voiceEnd": 11.304,
-          "spoken": "First, after the Conquest, feudalism transformed society and economy: the importance of 190 tenants-in-chief rested on homage, knight service of 5,000 knights, labour service, and forfeiture."
+          "start": 6.02,
+          "dur": 11.9,
+          "voiceEnd": 11.48,
+          "spoken": "First, after the Conquest, feudalism changed society and economy as 190 tenants-in-chief owed 5,000 knights and homage, plus peasant labour service and strict royal forfeiture."
         },
         {
           "stageIdx": 2,
-          "start": 16.667,
-          "dur": 10.03,
-          "voiceEnd": 9.89,
-          "spoken": "Second, Norman government brought centralised power: limited use of earls, capable regents during William's absences, Latin writs, trial by combat, and the murdrum fine."
+          "start": 17.92,
+          "dur": 12.56,
+          "voiceEnd": 12.14,
+          "spoken": "Second, Norman government brought centralised power, shrunk earls, and capable regents during William's absences, alongside Latin writs, trial by combat, and the 46-mark murdrum fine."
         },
         {
           "stageIdx": 3,
-          "start": 26.697,
-          "dur": 10.64,
-          "voiceEnd": 10.4,
-          "spoken": "Third, continuity lasted locally inside hundred courts, ten-man tithings, hue and cry, geld taxes, PAXS silver pennies, and the office of sheriff over royal demesne."
+          "start": 30.48,
+          "dur": 10.24,
+          "voiceEnd": 9.44,
+          "spoken": "Third, continuity kept the office of sheriff as sheriffs ran the demesne, alongside tithings, the hue and cry, the geld tax, and silver PAXS pennies."
         },
         {
           "stageIdx": 4,
-          "start": 37.337,
-          "dur": 5.42,
-          "voiceEnd": 5.28,
-          "spoken": "Verdict: feudalism caused the deepest real shift after 1066 — here's why."
+          "start": 40.72,
+          "dur": 5.46,
+          "voiceEnd": 5.08,
+          "spoken": "Verdict: feudal tenure reshaped power and society. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 42.757,
-          "dur": 5.019,
-          "voiceEnd": 4.879,
-          "spoken": "Feudal hierarchy replaced free landholding with conditional loyalty backed by knights and forfeiture."
+          "start": 46.18,
+          "dur": 6.9,
+          "voiceEnd": 6.52,
+          "spoken": "Most decisively, point one, feudal hierarchy proved the importance of tenant-in-chief homage, loyalty, and knight service."
         },
         {
           "stageIdx": 6,
-          "start": 47.776,
-          "dur": 5.233,
-          "voiceEnd": 5.093,
-          "spoken": "Shrinking earldoms and harsh new laws protected Normans while strengthening central royal power."
+          "start": 53.08,
+          "dur": 6.38,
+          "voiceEnd": 6,
+          "spoken": "On point two, limited earls and harsh laws protected Normans while strengthening central royal power."
         },
         {
           "stageIdx": 7,
-          "start": 53.009,
-          "dur": 5.233,
-          "voiceEnd": 5.093,
-          "spoken": "William kept Anglo-Saxon village courts, geld tax, and coins, swapping Saxons for tougher Normans."
+          "start": 59.46,
+          "dur": 6.3,
+          "voiceEnd": 5.8,
+          "spoken": "On point three, William kept Anglo-Saxon hundred courts, taxes, and coins under tougher Norman sheriffs."
+        },
+        {
+          "stageIdx": 8,
+          "start": 65.76,
+          "dur": 10.54,
+          "voiceEnd": 9.79,
+          "spoken": "Or argue: Everyday village life kept tithings, hundred courts, farming seasons, geld taxes, and silver pennies from Edward's reign with little visible change for peasants."
         }
       ]
     },
@@ -1613,8 +1676,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did William & Lanfranc Reform the Church?",
       "audioPath": "/audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_10.mp3",
-      "totalAudioDuration": 55.3,
-      "avgWpm": 154.1,
+      "totalAudioDuration": 71.97,
+      "avgWpm": 138.4,
       "nodes": [
         {
           "tag": "LANFRANC’S REFORMS",
@@ -1727,58 +1790,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.821,
-          "voiceEnd": 5.696,
+          "dur": 6.479,
+          "voiceEnd": 5.994,
           "spoken": "Why did William and Lanfranc reform the English Church, and how did Norman culture reshape elite life?"
         },
         {
           "stageIdx": 1,
-          "start": 5.821,
-          "dur": 11.11,
-          "voiceEnd": 10.97,
-          "spoken": "First, during the reign of William I, the Church in England underwent Lanfranc’s reforms and Normanisation: Stigand fell in 1070, bringing separate Church courts and stone cathedrals."
+          "start": 6.479,
+          "dur": 11.17,
+          "voiceEnd": 10.75,
+          "spoken": "First, in William I's reign, Lanfranc led Church reform and Normanisation, with Stigand replaced in 1070, separate Church courts created, and towering stone cathedrals built."
         },
         {
           "stageIdx": 2,
-          "start": 16.931,
-          "dur": 9.111,
-          "voiceEnd": 8.971,
-          "spoken": "Second, the Church's relationship to government kept bishops supplying knights while William chose prelates, vetted papal letters, and refused Pope Gregory VII's fealty demand."
+          "start": 17.649,
+          "dur": 9.14,
+          "voiceEnd": 8.72,
+          "spoken": "Second, the Church's relationship to government stayed royal as the king chose all bishops, kept papal letters vetted, and refused the Pope's fealty demand."
         },
         {
           "stageIdx": 3,
-          "start": 26.043,
-          "dur": 8.998,
-          "voiceEnd": 8.758,
-          "spoken": "Third, the culture and language of the Norman aristocracy spread French, Latin, primogeniture, and chivalry, epitomised by the rise and fall of Bishop Odo."
+          "start": 26.789,
+          "dur": 9.23,
+          "voiceEnd": 8.43,
+          "spoken": "Third, the culture and language of the Norman aristocracy meant French and Latin ruled, spreading primogeniture and chivalry, seen in Bishop Odo's career."
         },
         {
           "stageIdx": 4,
-          "start": 35.041,
-          "dur": 4.869,
-          "voiceEnd": 4.729,
-          "spoken": "Verdict: strengthening royal control drove Church reform hardest — here's why."
+          "start": 36.019,
+          "dur": 5.02,
+          "voiceEnd": 4.64,
+          "spoken": "Verdict: royal control steered every Church reform. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 39.91,
-          "dur": 5.57,
-          "voiceEnd": 5.43,
-          "spoken": "Replacing Saxon bishops and banning simony raised discipline while securing loyal royal allies."
+          "start": 41.039,
+          "dur": 7.02,
+          "voiceEnd": 6.64,
+          "spoken": "On point one, Lanfranc's reforms ended simony, raised clerical discipline, and secured loyal royal allies."
         },
         {
           "stageIdx": 6,
-          "start": 45.48,
-          "dur": 4.618,
-          "voiceEnd": 4.483,
-          "spoken": "William backed religious reform strictly as long as it never weakened royal authority."
+          "start": 48.059,
+          "dur": 5.98,
+          "voiceEnd": 5.6,
+          "spoken": "Most decisively, point two, William backed Church reform only while it preserved royal authority."
         },
         {
           "stageIdx": 7,
-          "start": 50.098,
-          "dur": 5.203,
-          "voiceEnd": 5.063,
-          "spoken": "French speech, primogeniture, and Odo's huge wealth forged an exclusive Norman ruling caste."
+          "start": 54.039,
+          "dur": 6.98,
+          "voiceEnd": 6.48,
+          "spoken": "On point three, French speech, primogeniture, and Odo's wealth forged an exclusive Norman ruling caste."
+        },
+        {
+          "stageIdx": 8,
+          "start": 61.019,
+          "dur": 10.95,
+          "voiceEnd": 10.2,
+          "spoken": "Or argue: Lanfranc was genuinely committed to ending simony, clerical marriage, and pluralism, raising spiritual discipline across English parishes and revived monasteries."
         }
       ]
     },
@@ -1790,8 +1860,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Was Domesday Book Vital for Norman Rule?",
       "audioPath": "/audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_11.mp3",
-      "totalAudioDuration": 53.41,
-      "avgWpm": 164,
+      "totalAudioDuration": 68.31,
+      "avgWpm": 147.6,
       "nodes": [
         {
           "tag": "FOREST & SHERIFFS",
@@ -1904,58 +1974,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.957,
-          "voiceEnd": 4.828,
+          "dur": 5.496,
+          "voiceEnd": 5.005,
           "spoken": "Why did William impose strict Forest laws and compile the Domesday Book in 1086?"
         },
         {
           "stageIdx": 1,
-          "start": 4.957,
-          "dur": 9.5,
-          "voiceEnd": 9.36,
-          "spoken": "First, introduction and significance of the Forest placed eighteen per cent of England under royal Forest laws protecting venison and vert, policed by hated sheriffs and foresters."
+          "start": 5.496,
+          "dur": 9.603,
+          "voiceEnd": 9.194,
+          "spoken": "First, the Forest saw eighteen per cent placed under Forest law, with venison and vert protected and blinding for deer crime enforced by hated sheriffs."
         },
         {
           "stageIdx": 2,
-          "start": 14.457,
-          "dur": 9.1,
-          "voiceEnd": 8.966,
-          "spoken": "Second, the Domesday survey and Domesday Book gave Norman government and finance exact tax audits across seven circuits, ending disputes through sworn English and French juries."
+          "start": 15.099,
+          "dur": 9.58,
+          "voiceEnd": 9.16,
+          "spoken": "Second, after the Gloucester order in 1085, the Domesday survey used seven circuits and a mixed jury for Norman finance, fixing max geld and clamores."
         },
         {
           "stageIdx": 3,
-          "start": 23.557,
-          "dur": 10.51,
-          "voiceEnd": 10.27,
-          "spoken": "Third, Domesday carried vital military power alongside finance, mapping who held each manor before thousands swore direct loyalty at the Oath of Salisbury on 1 August 1086."
+          "start": 24.679,
+          "dur": 10.051,
+          "voiceEnd": 9.259,
+          "spoken": "Third, Domesday mapped every manor lord and checked knight quotas for defence, before the Oath of Salisbury in 1086 bound every knight directly to William."
         },
         {
           "stageIdx": 4,
-          "start": 34.067,
-          "dur": 4.477,
-          "voiceEnd": 4.337,
-          "spoken": "Verdict: Domesday's financial and legal grip mattered most — here's why."
+          "start": 34.73,
+          "dur": 4.93,
+          "voiceEnd": 4.55,
+          "spoken": "Verdict: Domesday locked down finance and law. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 38.544,
-          "dur": 5.369,
-          "voiceEnd": 5.229,
-          "spoken": "Harsh Forest laws proved even Norman barons obeyed William's private pleasure and paid steep fines."
+          "start": 39.66,
+          "dur": 6.05,
+          "voiceEnd": 5.67,
+          "spoken": "On point one, the Forest's introduction proved even barons obeyed William and paid steep fines."
         },
         {
           "stageIdx": 6,
-          "start": 43.914,
-          "dur": 5.303,
-          "voiceEnd": 5.172,
-          "spoken": "Checking hides and ploughs squeezed every tax penny while giving Latin land titles zero appeal."
+          "start": 45.71,
+          "dur": 6.38,
+          "voiceEnd": 6,
+          "spoken": "Most crucially, point two, Domesday Book gave Norman government exact audits with zero legal appeal."
         },
         {
           "stageIdx": 7,
-          "start": 49.217,
-          "dur": 4.193,
-          "voiceEnd": 4.053,
-          "spoken": "Direct royal oaths stopped barons turning feudal knights against the king."
+          "start": 52.09,
+          "dur": 5.672,
+          "voiceEnd": 5.185,
+          "spoken": "On point three, direct royal oaths stopped barons turning feudal knights against the king."
+        },
+        {
+          "stageIdx": 8,
+          "start": 57.763,
+          "dur": 10.55,
+          "voiceEnd": 9.8,
+          "spoken": "Or argue: Triggered by Knut IV's 1085 invasion scare and capped by the Oath of Salisbury, Domesday also served urgent military control across England."
         }
       ]
     },
@@ -1967,8 +2044,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "Why Did William Rufus Defeat the 1088 Revolt?",
       "audioPath": "/audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_12.mp3",
-      "totalAudioDuration": 56.53,
-      "avgWpm": 153.9,
+      "totalAudioDuration": 75.98,
+      "avgWpm": 142.1,
       "nodes": [
         {
           "tag": "PERSONALITY & ROBERT",
@@ -2081,58 +2158,65 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 5.767,
-          "voiceEnd": 5.641,
+          "dur": 6.592,
+          "voiceEnd": 6.102,
           "spoken": "Why did William I clash with Robert, and how did William Rufus defeat Robert and Odo in 1088?"
         },
         {
           "stageIdx": 1,
-          "start": 5.767,
-          "dur": 10.56,
-          "voiceEnd": 10.42,
-          "spoken": "First, William I's character and personality soured relations with Robert, sparking Robert's revolt in Normandy across 1077–80 until Matilda brokered peace after Gerberoy."
+          "start": 6.592,
+          "dur": 11.98,
+          "voiceEnd": 11.56,
+          "spoken": "First, William's harsh, pious, and greedy personality soured relations with Robert, sparking Robert's revolt from 1077 to 1080 in Normandy until William was unhorsed at Gerberoy."
         },
         {
           "stageIdx": 2,
-          "start": 16.327,
-          "dur": 9.87,
-          "voiceEnd": 9.73,
-          "spoken": "Second, William's death in September 1087 left a disputed succession splitting Normandy and England, driving Bishop Odo and six rich barons to rebel at Easter 1088."
+          "start": 18.572,
+          "dur": 11.19,
+          "voiceEnd": 10.77,
+          "spoken": "Second, when William died on 9 September 1087, the disputed 1087 succession split Normandy and England, so six of ten barons rebelled alongside Bishop Odo."
         },
         {
           "stageIdx": 3,
-          "start": 26.197,
-          "dur": 10.41,
-          "voiceEnd": 10.17,
-          "spoken": "Third, William Rufus achieved defeat of Robert and Odo in 1088 using Lanfranc's backing, wooing Roger de Montgomery, summoning the English fyrd, and starving Kent castles."
+          "start": 29.762,
+          "dur": 10.243,
+          "voiceEnd": 9.452,
+          "spoken": "Third, William Rufus secured the defeat of Robert and Odo using Lanfranc and Wulfstan's aid, with the fyrd promised fair laws, and Odo banished from Kent."
         },
         {
           "stageIdx": 4,
-          "start": 36.607,
-          "dur": 5.763,
-          "voiceEnd": 5.623,
-          "spoken": "Verdict: William Rufus's swift action and English backing defeated 1088 — here's why."
+          "start": 40.005,
+          "dur": 6.07,
+          "voiceEnd": 5.69,
+          "spoken": "Verdict: Rufus's speed and English backing won 1088. Let's weigh all three."
         },
         {
           "stageIdx": 5,
-          "start": 42.37,
-          "dur": 4.855,
-          "voiceEnd": 4.723,
-          "spoken": "Refusing to share castles drove eldest son Robert into open rebellion against his father."
+          "start": 46.075,
+          "dur": 6.02,
+          "voiceEnd": 5.64,
+          "spoken": "On point one, William's unyielding character drove eldest son Robert into open rebellion against him."
         },
         {
           "stageIdx": 6,
-          "start": 47.225,
-          "dur": 4.453,
-          "voiceEnd": 4.313,
-          "spoken": "Splitting England from Normandy threatened barons holding lands under two rival brothers."
+          "start": 52.096,
+          "dur": 6.34,
+          "voiceEnd": 5.96,
+          "spoken": "On point two, William's death split two realms, threatening barons holding lands under rival brothers."
         },
         {
           "stageIdx": 7,
-          "start": 51.678,
-          "dur": 4.853,
-          "voiceEnd": 4.713,
-          "spoken": "Fast English support and Rufus's sharp diplomacy crushed the rebellion before Normandy acted."
+          "start": 58.436,
+          "dur": 7.34,
+          "voiceEnd": 6.84,
+          "spoken": "Most decisively, point three, swift English support and Rufus's diplomacy crushed the rising before Normandy acted."
+        },
+        {
+          "stageIdx": 8,
+          "start": 65.776,
+          "dur": 10.203,
+          "voiceEnd": 9.462,
+          "spoken": "Or argue: Had Duke Robert Curthose sailed promptly from Normandy with an army, Rufus would have faced a deadly two-front war against six of England's richest barons."
         }
       ]
     }

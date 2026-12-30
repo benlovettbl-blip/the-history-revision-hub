@@ -28,12 +28,12 @@
             "Unpaid JPs kept order"
           ],
           "color": "#38BDF8",
-          "spoken": "First, England in 1509 held roughly 2.3 million people under the Great Chain of Being: fifty noble lords and five thousand gentry kept order as unpaid Justices of the Peace, since the Crown had no army.",
+          "spoken": "First, England in 1509 held 2.3 million people under a strict hierarchy, where fifty nobles and five thousand gentry as unpaid JPs kept order.",
           "judgementLine": "Relied on nobles and gentry to obey",
-          "judgementSpoken": "Without paid police or a standing army, Tudor government stalled whenever nobles or gentry refused to obey.",
+          "judgementSpoken": "On point one, Tudor government stalled whenever local nobles or gentry refused to obey the Crown.",
           "boost": [
             "Great Chain of Being",
-            "Royal Council & Privy Chamber",
+            "Council & Privy Chamber",
             "Parliament & war tax"
           ],
           "boostDetails": [
@@ -63,9 +63,9 @@
             "Wed Catherine (Jun 1509)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, the eighteen-year-old's accession sparked celebration. Henry inherited £300,000, cancelled 175 harsh bonds, jailed his father's tax enforcers Empson and Dudley, and wed Catherine of Aragon in June 1509.",
+          "spoken": "Second, his accession brought £300,000 in the royal treasury, 175 noble bonds axed, Empson and Dudley jailed, and he wed Catherine of Aragon in June 1509.",
           "judgementLine": "Won instant love but emptied goodwill",
-          "judgementSpoken": "Cancelling debts bought instant cheers from nobles, yet threw away Henry the Seventh's careful financial grip.",
+          "judgementSpoken": "On point two, cancelling debts won instant cheers yet weakened Henry the Seventh's careful financial grip.",
           "boost": [
             "First peaceful handover",
             "Empson & Dudley jailed",
@@ -98,9 +98,9 @@
             "Divine right & war aims"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Henry's character, personal style, and views on sovereignty and monarchy mixed brilliance with danger. This Renaissance Prince spoke Latin and French yet hated paperwork, aiming as monarch for Agincourt-style war glory against France.",
+          "spoken": "Third, Henry's character, views, and personal sovereignty showed a Renaissance Prince who spoke Latin and French, hated reading paperwork, and chased divine right war aims.",
           "judgementLine": "Handed daily power to ambitious ministers",
-          "judgementSpoken": "Disliking routine desk work while demanding absolute obedience created space for mighty ministers like Wolsey.",
+          "judgementSpoken": "Most crucially, point three, his personal style hating desk work yet guarding monarchy created space for Wolsey.",
           "boost": [
             "Renaissance Prince aims",
             "Closed imperial crown",
@@ -130,7 +130,7 @@
         "winningNodeIndex": 2,
         "headline": "Henry’s Character Drove Every Risk",
         "sub": "A rich, stable realm met an impulsive young king",
-        "introSpoken": "Verdict: Henry's own character and style drove the real risks — here's why.",
+        "introSpoken": "Verdict: Henry's character drove every risk. Let's weigh all three.",
         "counter": "England lacked a standing army or paid police, so noble and gentry resentment could limit any monarch's power regardless of personality."
       }
     },
@@ -152,9 +152,9 @@
             "£35,000 yearly wealth"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Thomas Wolsey's rise came from tireless skill and charming personality. This Ipswich butcher's son supplied 30,000 troops in 1513, becoming Lord Chancellor, Cardinal, and Papal Legate, earning £35,000 yearly and building Hampton Court.",
+          "spoken": "First, Wolsey's charming personality drove his rise, supplying 30,000 troops in 1513 as Cardinal, Lord Chancellor, and Papal Legate, earning £35,000 yearly wealth.",
           "judgementLine": "Delighted Henry yet enraged jealous peers",
-          "judgementSpoken": "Wolsey's brilliance freed Henry from desk work, yet low birth and vast wealth angered proud nobles.",
+          "judgementSpoken": "On point one, Wolsey's skill freed Henry from paperwork, yet low birth and wealth angered nobles.",
           "boost": [
             "Royal Almoner (1509)",
             "Alter rex label",
@@ -187,9 +187,9 @@
             "264 enclosure trials"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Wolsey's reforms overhauled finance, raising over £320,000 via the Tudor subsidy, lifting Star Chamber cases to 120 a year, and charging 264 landowners over illegal enclosures. In 1526, his Eltham Ordinances cut Privy Chamber rivals.",
+          "spoken": "Second, Wolsey's finance reforms raised £320,000 via the Tudor subsidy, heard 120 Star Chamber cases, ran 264 enclosure trials, and passed 1526 Eltham Ordinances.",
           "judgementLine": "Helped poor litigants but alienated elites",
-          "judgementSpoken": "Fairer taxes, strict courts, and palace cuts improved order yet stored up bitter grudges among landowners.",
+          "judgementSpoken": "On point two, fairer taxes, Star Chamber justice, and targeting enclosures improved order yet angered proud landowners.",
           "boost": [
             "Subsidy & 1522 loans",
             "Star Chamber & Requests",
@@ -222,9 +222,9 @@
             "Cancelled without cash"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the Amicable Grant sparked fierce reactions in 1525. Bypassing Parliament, Wolsey demanded one-sixth of lay property within ten weeks. Four thousand weavers gathered at Lavenham, forcing Henry to cancel the tax and blame Wolsey.",
+          "spoken": "Third, the 1525 Amicable Grant sparked fierce reactions, demanding a one-sixth lay gift without Parliament until 4,000 gathered at Lavenham, leaving it cancelled without cash.",
           "judgementLine": "Destroyed Wolsey’s reputation for control",
-          "judgementSpoken": "Backing down before unarmed protesters proved royal taxes needed consent and cracked Henry's trust in Wolsey.",
+          "judgementSpoken": "Most crucially, point three, backing down before unarmed protesters cracked Henry's trust in Wolsey's control.",
           "boost": [
             "Bypassed Parliament",
             "Cloth trade layoffs",
@@ -254,7 +254,7 @@
         "winningNodeIndex": 2,
         "headline": "Amicable Grant Broke Public Trust",
         "sub": "Elites hated his rise — 1525 forced retreat",
-        "introSpoken": "Verdict: the 1525 Amicable Grant caused the sharpest backlash — here's why.",
+        "introSpoken": "Verdict: the Amicable Grant broke public trust. Let's weigh all three.",
         "counter": "Long-running noble anger over Star Chamber, 1517 enclosure trials, and low birth built the grudge that erupted once Wolsey stumbled."
       }
     },
@@ -276,9 +276,9 @@
             "Tournai sold to France"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Wolsey's foreign policy aims matched England's smaller wealth compared to France and the Holy Roman Empire. At 1518's Treaty of London, twenty rulers signed peace pacts, putting England centre-stage while France bought back costly Tournai.",
+          "spoken": "First, Wolsey's foreign policy aims knew 1513 war cost £900,000, so 20 rulers signed 1518's Treaty of London while Tournai was sold to France.",
           "judgementLine": "Won huge prestige without fighting wars",
-          "judgementSpoken": "Turning Pope Leo's truce plan into a London treaty won Henry glory at a fraction of war's cost.",
+          "judgementSpoken": "On point one, balancing France and the Holy Roman Empire won prestige cheaply without fresh war.",
           "boost": [
             "Battle of the Spurs",
             "Treaty of London (1518)",
@@ -311,9 +311,9 @@
             "Gravelines secret talks"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, the Field of the Cloth of Gold in June 1520 ran eighteen days near Calais, costing £15,000 for 6,000 guests and golden tents. Yet diplomatically it achieved little, as Henry met Charles V at Dover and Gravelines.",
+          "spoken": "Second, June 1520's Field of the Cloth of Gold was an eighteen-day summit with £15,000 gold pavilions, undermined by Gravelines secret talks with Charles the Fifth.",
           "judgementLine": "Looked dazzling yet settled zero rivalry",
-          "judgementSpoken": "Pageants and wrestling matches advertised English pride, yet secret Habsburg talks undermined the French friendship.",
+          "judgementSpoken": "On point two, dazzling pageants hid zero real agreement, as secret talks tilted England towards Spain.",
           "boost": [
             "Charles V elected (1519)",
             "Wrestling with Francis",
@@ -346,9 +346,9 @@
             "Cambrai peace (Aug 1529)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, 1520s difficulties exposed English weakness. Backing Charles V wasted £430,000 in 1522 and 1523. Charles won Pavia alone in 1525 and snubbed Henry. Sack of Rome trapped the Pope, and 1529's Treaty of Cambrai shut England out.",
+          "spoken": "Third, increasing 1520s difficulties saw £430,000 wasted across 1522 to 1523, Charles the Fifth's February 1525 Pavia snub, and the August 1529 Cambrai peace excluding England.",
           "judgementLine": "Left Wolsey zero leverage for annulment",
-          "judgementSpoken": "Outspent and ignored by both giants, Wolsey had no foreign bargaining chips left to free Pope Clement.",
+          "judgementSpoken": "Most crucially, point three, outspent and ignored, Wolsey lost leverage to free Pope Clement the Seventh.",
           "boost": [
             "Treaty of Bruges (1521)",
             "League of Cognac (1526)",
@@ -378,7 +378,7 @@
         "winningNodeIndex": 2,
         "headline": "1520s War Exposed English Weakness",
         "sub": "Summit glory faded when giants ignored England",
-        "introSpoken": "Verdict: increasing 1520s difficulties turned showy diplomacy into failure — here's why.",
+        "introSpoken": "Verdict: 1520s war exposed English weakness. Let's weigh all three.",
         "counter": "Henry's own war demands and the 1521 Treaty of Bruges abandoned Wolsey's cheap neutrality, making Pavia and Cambrai disasters far harder to avoid."
       }
     },
@@ -400,9 +400,9 @@
             "17 letters to Anne"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Catherine of Aragon bore at least six pregnancies, yet only Princess Mary survived. By 1525, forty-year-old Catherine could have no more children. Reading Leviticus 20:21 and courting Anne Boleyn, Henry demanded an annulment of his 1503 dispensation.",
+          "spoken": "First, Catherine of Aragon saw only Mary lived past 1516, so citing the Leviticus 20 verse 21 curse, Henry wrote 17 letters to Anne seeking an annulment.",
           "judgementLine": "Turned private doubt into urgent royal crisis",
-          "judgementSpoken": "Fearing civil war without a legitimate son fused Henry's religious guilt with passionate obsession for Anne.",
+          "judgementSpoken": "On point one, succession fears fused religious guilt with Henry's urgent desire to marry Anne Boleyn.",
           "boost": [
             "Henry FitzRoy (1525)",
             "Julius II dispensation",
@@ -435,9 +435,9 @@
             "Blackfriars shut (1529)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, fierce opposition blocked every bid. Catherine swore her first marriage was unconsummated, citing Deuteronomy 25:5. Catherine's nephew Emperor Charles V controlled Pope Clement VII. On 30 July 1529, Cardinal Campeggio ended London's divorce proceedings at Blackfriars.",
+          "spoken": "Second, opposition used the Deuteronomy 25 verse 5 reply while Charles the Fifth held Pope Clement the Seventh, leaving London divorce proceedings at Blackfriars shut in 1529.",
           "judgementLine": "Left Wolsey zero lawful route in England",
-          "judgementSpoken": "Because Charles dominated Italy, Pope Clement ordered Campeggio to stall forever, wrecking Wolsey's Blackfriars gamble.",
+          "judgementSpoken": "Most crucially, point two, Charles's Italian power let Pope Clement the Seventh freeze Wolsey's Blackfriars plan.",
           "boost": [
             "Catherine knelt (21 Jun)",
             "Campeggio stalling orders",
@@ -470,9 +470,9 @@
             "Died at Leicester (1530)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Wolsey's fall accelerated through court enemies. The Boleyns and Anne's uncle, the Duke of Norfolk, whispered that Papal Legate Wolsey served Rome over Henry. Charged with Praemunire in October 1529, Wolsey lost York Place and died facing treason in 1530.",
+          "spoken": "Third, Wolsey's fall followed a Boleyns and Norfolk plot using his papal role. Facing a Praemunire charge in 1529, he died at Leicester in 1530 facing treason.",
           "judgementLine": "Turned delayed divorce into total ruin",
-          "judgementSpoken": "Combined with the Peace of Cambrai, noble and Boleyn whispers turned Henry's anger directly onto his Cardinal.",
+          "judgementSpoken": "On point three, court enemies and foreign failure turned Henry's frustration straight against his Cardinal.",
           "boost": [
             "Boleyn & Norfolk faction",
             "Praemunire charge (1529)",
@@ -502,7 +502,7 @@
         "winningNodeIndex": 1,
         "headline": "Papal Deadlock Destroyed Wolsey",
         "sub": "Boleyns pushed hard — Clement froze London",
-        "introSpoken": "Verdict: Pope Clement's stall at Blackfriars was the decisive blow — here's why.",
+        "introSpoken": "Verdict: papal deadlock destroyed Wolsey. Let's weigh all three.",
         "counter": "Even without foreign politics, the Boleyn faction and noble grudges from 1525 meant Henry was already eager to blame his low-born Cardinal."
       }
     },
@@ -524,9 +524,9 @@
             "Taunton MP (Nov 1529)"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Cromwell's personality and early career trained him abroad as soldier, banker, and merchant. Entering service to Wolsey, he dissolved 29 priories, won election as MP for Taunton in 1529, and gained eventual membership of the Royal Council.",
+          "spoken": "First, this Putney son's Europe years shaped an early career in service to Wolsey. He closed 29 tiny priories before election as Taunton MP in November 1529.",
           "judgementLine": "Proved skill and rare loyalty under pressure",
-          "judgementSpoken": "Defending fallen Wolsey impressed Henry while practical priory experience taught Cromwell valuable legal tricks.",
+          "judgementSpoken": "On point one, steady personality and defending Wolsey earned Cromwell eventual membership of the Royal Council.",
           "boost": [
             "Soldier, banker & trader",
             "Saved Wolsey from Attainder",
@@ -559,9 +559,9 @@
             "Cranmer wed/crowned Anne"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Cromwell's handling of the annulment broke the deadlock. Using Parliament, he backed the £118,840 clergy fine, the 1533 Act in Restraint of Appeals, and Archbishop Cranmer's Dunstable annulment so pregnant Anne was crowned Queen.",
+          "spoken": "Second, handling the annulment via Parliament, Cromwell pushed the £118,840 clergy fine and March 1533 Appeals Act, letting Cranmer wed and see Anne crowned Queen.",
           "judgementLine": "Delivered what Wolsey never could in Rome",
-          "judgementSpoken": "Moving the divorce from Rome to English statute law solved Henry's crisis and handed him imperial power.",
+          "judgementSpoken": "Most crucially, point two, shifting the divorce into English statute law broke Rome's deadlock for Henry.",
           "boost": [
             "Submission of Clergy (1532)",
             "'This realm is an empire'",
@@ -594,9 +594,9 @@
             "Austin Friars work ethic"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Cromwell's influence over Henry rested on smart restraint. As Chief Minister from 1534, he avoided cardinal pomp, stacking flexible roles like Principal Secretary and Vicegerent in Spirituals while working quietly at Austin Friars.",
+          "spoken": "Third, in his role as Chief Minister, his influence over King Henry used Chief Secretary in 1534, Vicegerent in Spirituals, and Austin Friars work ethic.",
           "judgementLine": "Controlled every lever while flattering Henry",
-          "judgementSpoken": "Posing as a humble clerk kept noble jealousy lower while running every letter, bill, and bishopric.",
+          "judgementSpoken": "On point three, seeming a humble clerk lowered noble jealousy while Cromwell steered every royal letter.",
           "boost": [
             "Exchequer & Master of Rolls",
             "Austin Friars nerve centre",
@@ -626,7 +626,7 @@
         "winningNodeIndex": 1,
         "headline": "Solving the Annulment Made Cromwell",
         "sub": "Loyalty opened doors — 1533 statute won Henry",
-        "introSpoken": "Verdict: solving Henry's annulment through Parliament was decisive — here's why.",
+        "introSpoken": "Verdict: solving the annulment made Cromwell. Let's weigh all three.",
         "counter": "Early legal skills and calm loyalty to Wolsey had already placed Cromwell inside the Royal Council before his bold 1533 breakthrough."
       }
     },
@@ -648,9 +648,9 @@
             "Beheaded (19 May 1536)"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Anne Boleyn fell in May 1536. Catherine of Aragon died on 7 January, Henry survived a jousting crash, and Anne miscarried a boy. Fearing her pro-French allies, Cromwell tortured Mark Smeaton and arrested courtiers before Anne's beheading.",
+          "spoken": "First, Catherine died in 1536 and a boy miscarried in 1536. Fearing Anne's French allies, Cromwell helped her fall, and Anne was beheaded on 19 May 1536.",
           "judgementLine": "Cleared a legal path for a new queen",
-          "judgementSpoken": "Catherine's death removed any risk of restoring Rome, letting Henry and Cromwell swiftly destroy Anne.",
+          "judgementSpoken": "On point one, Catherine's death removed Catholic comeback risks, freeing Henry to remove Anne Boleyn fast.",
           "boost": [
             "January 1536 shocks",
             "Cromwell & Anne’s fall",
@@ -683,9 +683,9 @@
             "Died 12 days after birth"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Henry married quiet Jane Seymour on 30 May 1536, loving her motto 'Bound to obey and serve'. She helped welcome Lady Mary back and bore legitimate Prince Edward on 12 October 1537 before dying twelve days later.",
+          "spoken": "Second, Henry wed Jane Seymour on 30 May 1536, welcoming Mary back. Gentle Jane bore healthy Prince Edward in October 1537, then died 12 days after birth.",
           "judgementLine": "Secured the Tudor dynasty at last",
-          "judgementSpoken": "With both earlier wives dead, Prince Edward gave Henry an undisputed male heir nobody could challenge.",
+          "judgementSpoken": "Most crucially, point two, Jane's quiet influence brought Prince Edward, giving Henry an undisputed male heir.",
           "boost": [
             "Gentle influence (1536)",
             "Lady Mary reconciled",
@@ -718,9 +718,9 @@
             "Treaty signed (Oct 1539)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the causes of the Anne of Cleves marriage lay in danger abroad. After Francis and Charles signed the June 1538 Nice truce and Pope Paul called a crusade, Cromwell sought German allies via Holbein's portrait and October 1539's treaty.",
+          "spoken": "Third, causes of the Anne of Cleves marriage included June 1538's Nice truce, a 1539 Holbein portrait, and the treaty signed in October 1539 for allies.",
           "judgementLine": "Put diplomacy ahead of Henry’s desires",
-          "judgementSpoken": "Needing a spare son and a shield against Catholic invasion pushed Cromwell into a risky foreign match.",
+          "judgementSpoken": "On point three, needing foreign German friends pushed Cromwell to put diplomacy ahead of royal taste.",
           "boost": [
             "Pope Paul III crusade",
             "Duke William of Cleves",
@@ -750,7 +750,7 @@
         "winningNodeIndex": 1,
         "headline": "Male-Heir Need Shaped Every Match",
         "sub": "Faction ruined Anne — heir drove Jane & Cleves",
-        "introSpoken": "Verdict: securing an undisputed male heir drove all three marriages — here's why.",
+        "introSpoken": "Verdict: male-heir need shaped every match. Let's weigh all three.",
         "counter": "In 1536, Cromwell's political fear of Anne Boleyn and in 1539 the Catholic invasion scare turned dynastic wishes into urgent action."
       }
     },
@@ -772,9 +772,9 @@
             "Augmentations (Apr 1536)"
           ],
           "color": "#38BDF8",
-          "spoken": "First, real change transformed royal finance. The 1534 First Fruits Act and 1535 Valor Ecclesiasticus added £40,000 yearly, while monastic sales lifted income past £250,000 inside permanent courts like Augmentations and Wards.",
+          "spoken": "First, royal finance changed as 1535's Valor raised £40,000 a year, and income hit over £250,000 a year inside new courts including April 1536's Augmentations.",
           "judgementLine": "Replaced chamber cash with audited offices",
-          "judgementSpoken": "Salaried lawyers and permanent revenue courts replaced informal household purses that vanished when ministers fell.",
+          "judgementSpoken": "On point one, permanent salaried revenue courts replaced informal household purses that vanished under Wolsey.",
           "boost": [
             "First Fruits & Tenths",
             "Valor Ecclesiasticus (1535)",
@@ -807,9 +807,9 @@
             "Wales Act & Liberties"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, major change hit government and management of Parliament. Cromwell trimmed the old council to twenty Privy Councillors with a minute book, united Wales and Durham, and used seven Reformation Parliament sessions to pass 137 supreme statutes.",
+          "spoken": "Second, government and management of Parliament shifted via a twenty-man Privy Council, the Wales Act and Liberties ending Durham zones, and 137 statutes passed across 1529 to 1536.",
           "judgementLine": "Made King-in-Parliament sovereign lawmaker",
-          "judgementSpoken": "Regular sessions, Wales shires, and a tighter Privy Council expanded central control across the whole realm.",
+          "judgementSpoken": "Most crucially, point two, steady Parliament sessions and a tight council expanded central control nationwide.",
           "boost": [
             "Privy Council minute book",
             "1536 Liberties & Wales",
@@ -842,9 +842,9 @@
             "King’s ear ruled court"
           ],
           "color": "#FB7185",
-          "spoken": "Third, continuity lingered underneath. The Modern View argues reforms reacted hastily to crises like 1536's revolt, Henry drained abbey windfalls on coastal forts, and minute books never stopped court faction from toppling Cromwell.",
+          "spoken": "Third, continuity remained beneath reform. The Modern View notes crisis-driven changes reacting to revolt, cash spent on coastal forts, and that the King's ear ruled court.",
           "judgementLine": "Bureaucracy never replaced personal monarchy",
-          "judgementSpoken": "Whatever records clerks kept, access to Henry's bedroom and royal favour still decided who lived or died.",
+          "judgementSpoken": "On point three, neat minute books never ended Henry's habit of listening inside the Privy Chamber.",
           "boost": [
             "Traditional vs Modern",
             "Artillery forts drained",
@@ -874,7 +874,7 @@
         "winningNodeIndex": 1,
         "headline": "Parliament & Council Shifted Furthest",
         "sub": "Faction survived — law & council changed lasting",
-        "introSpoken": "Verdict: turning Parliament and the Privy Council into steady engines changed England furthest — here's why.",
+        "introSpoken": "Verdict: Parliament and the Privy Council shifted furthest. Let's weigh all three.",
         "counter": "Court faction stayed fiercely decisive and Henry still ruled personally, proving Tudor government had not become a fully modern state by 1540."
       }
     },
@@ -896,9 +896,9 @@
             "Heresy smears spread"
           ],
           "color": "#38BDF8",
-          "spoken": "First, religious backlash eroded Cromwell's shield. Alarmed by radical preachers, Henry personally backed June 1539's Act of Six Articles, nicknamed the whip with six strings, forcing reformist bishops Latimer and Shaxton to resign.",
+          "spoken": "First, religious backlash hit when Henry backed June 1539's Six Articles, making reformist bishops Latimer and Shaxton quit while dangerous heresy smears spread around Cromwell.",
           "judgementLine": "Turned Henry’s faith against his minister",
-          "judgementSpoken": "Reaffirming the Catholic Mass let conservative rivals paint Cromwell as a dangerous protector of heretics.",
+          "judgementSpoken": "On point one, reaffirming Catholic worship let conservative rivals paint Cromwell as a protector of heretics.",
           "boost": [
             "Act of Six Articles (1539)",
             "Reformist bishops quit",
@@ -931,9 +931,9 @@
             "Rivals split (1540)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, the failed Anne of Cleves marriage enraged Henry. On 1 January 1540 at Rochester, startled Anne snubbed Henry's disguise, so he groaned 'I like her not!' Married unconsummated on 6 January, the alliance turned pointless when France and Spain quarrelled again.",
+          "spoken": "Second, failure of the Anne of Cleves marriage started with the 1540 Rochester snub. Married 6 January unconsummated, it looked pointless once European rivals split in 1540.",
           "judgementLine": "Destroyed Henry’s trust in Cromwell’s judgement",
-          "judgementSpoken": "Trapping an aging, proud king inside a hated marriage—once danger abroad eased—sealed Henry's fury.",
+          "judgementSpoken": "Most crucially, point two, trapping proud Henry in a hated match ruined trust in Cromwell's judgement.",
           "boost": [
             "'I like her not!' shock",
             "Neck in a yoke wedding",
@@ -966,9 +966,9 @@
             "Beheaded (28 Jul 1540)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Thomas Howard, Duke of Norfolk, replayed the 1529 Boleyn trap. Though Cromwell became Earl of Essex in April, guards seized him on 10 June 1540. Condemned unheard by Act of Attainder, he was beheaded on 28 July—then Henry regretted it.",
+          "spoken": "Third, the Duke of Norfolk struck fast. Arrested on 10 June 1540 and condemned by Attainder without trial, Cromwell was beheaded on 28 July 1540.",
           "judgementLine": "Executed without trial by noble rivals",
-          "judgementSpoken": "Using Attainder stopped a master lawyer defending himself, proving noble faction still ruled Tudor politics.",
+          "judgementSpoken": "On point three, Attainder silenced a brilliant lawyer, proving noble faction still ruled Tudor politics.",
           "boost": [
             "Catherine Howard bait",
             "St George medal ripped",
@@ -998,7 +998,7 @@
         "winningNodeIndex": 1,
         "headline": "Cleves Fiasco Opened the Kill",
         "sub": "Norfolk struck hard — Cleves angered Henry first",
-        "introSpoken": "Verdict: the disastrous Cleves marriage turned Henry decisively against Cromwell — here's why.",
+        "introSpoken": "Verdict: the Cleves fiasco opened the kill. Let's weigh all three.",
         "counter": "Without Norfolk, Gardiner, and the 1539 Act of Six Articles, heresy smears and Catherine Howard would never have turned a failed match into execution."
       }
     },
@@ -1020,9 +1020,9 @@
             "1530 ancient-king book"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Henry went from Defender of the Faith in 1521 to campaigning against Rome between 1529 and 1533. The stalled annulment, anger over burial fees and Richard Hunne's death, 1530's imperial-kingship book, and Church wealth drove the split.",
+          "spoken": "First, 1521's Defender of the Faith led a campaign against the Catholic Church, fuelled by Richard Hunne, anticlericalism, and the 1530 ancient-king book.",
           "judgementLine": "Turned private frustration into royal crusade",
-          "judgementSpoken": "Money, anticlerical lawyers, and imperial-crown scholarship gave Henry arguments to defy a Pope he once defended.",
+          "judgementSpoken": "On point one, money, anticlerical anger, and scholarship gave Henry arguments to defy the Pope.",
           "boost": [
             "Assertio book (May 1521)",
             "Anticlericalism & Hunne",
@@ -1055,9 +1055,9 @@
             "Supremacy Act (Nov 1534)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Cromwell's 1534 laws sealed the break with Rome. After ending Peter's Pence, March's Act of Succession backed Elizabeth over Mary, and November's unconditional Act of Supremacy made Henry only Supreme Head of England's Church.",
+          "spoken": "Second, Peter's Pence ended before 1534's Act of Succession and November 1534's Act of Supremacy sealed the break with Rome, making Henry Supreme Head.",
           "judgementLine": "Severed papal power permanently in law",
-          "judgementSpoken": "Dropping every loophole handed Parliament's King full control over bishops, Church taxes, and heresy trials.",
+          "judgementSpoken": "Most crucially, point two, dropping old loopholes handed Henry legal command over bishops, taxes, and trials.",
           "boost": [
             "Papal payments ended",
             "Act of Succession (1534)",
@@ -1090,9 +1090,9 @@
             "Pope erased from books"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Cromwell led enforcement of obedience through oaths and treason laws. Adult males swore the Oath of Succession, November 1534's Treason Act made calling Henry a tyrant or heretic high treason, and priests erased the Pope from prayer books.",
+          "spoken": "Third, Cromwell led enforcement with oaths like the 1534 Succession Oath, treason laws via November 1534's Treason Act, and the Pope erased from prayer books.",
           "judgementLine": "Punished even spoken doubts with death",
-          "judgementSpoken": "Turning private words into high treason silenced most critics across nine thousand English parishes.",
+          "judgementSpoken": "On point three, making spoken doubts treason silenced critics across nine thousand English parishes.",
           "boost": [
             "Adult males swore aloud",
             "Spoken words = treason",
@@ -1122,7 +1122,7 @@
         "winningNodeIndex": 1,
         "headline": "1534 Statutes Sealed the Break",
         "sub": "Grievances sparked attack — Supremacy ended Rome",
-        "introSpoken": "Verdict: the 1534 Acts of Succession and Supremacy sealed the break permanently — here's why.",
+        "introSpoken": "Verdict: the 1534 statutes sealed the break. Let's weigh all three.",
         "counter": "Without Cromwell's oaths and November 1534 Treason Act enforcing those laws on the ground, written statutes alone might have faced open defiance."
       }
     },
@@ -1144,9 +1144,9 @@
             "Six Articles kept Mass"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Catholic continuity and brave resistance endured. Elizabeth Barton, the Nun of Kent, was hanged in 1534. Bishop John Fisher and Thomas More died in 1535 alongside Carthusian monks, and 1539's Six Articles kept Mass and celibacy.",
+          "spoken": "First, Elizabeth Barton, the Nun of Kent, died hanged in April 1534, John Fisher and More in 1535, yet Six Articles kept Mass and celibacy.",
           "judgementLine": "Killed top critics yet kept Catholic core",
-          "judgementSpoken": "Terror silenced wider Catholic dissent, yet Henry himself kept the heart of traditional worship intact.",
+          "judgementSpoken": "On point one, executions silenced Catholic dissent while Henry kept traditional belief largely intact.",
           "boost": [
             "Nun of Kent prophecies",
             "More kept legal silence",
@@ -1179,9 +1179,9 @@
             "Becket’s tomb (1538)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, real change reached village pews through Archbishop Thomas Cranmer and Cromwell. July 1536's Ten Articles kept three sacraments, 1536 and 1538 Injunctions cut saint's days and started parish registers, and royal carts stripped Becket's shrine.",
+          "spoken": "Second, Thomas Cranmer and Cromwell reshaped parishes via July 1536's Ten Articles, the 1536 and 1538 Injunctions, parish registers, and stripping Becket's tomb in 1538.",
           "judgementLine": "Attacked saints, pilgrimages & old habits",
-          "judgementSpoken": "Ending shrine candles and recording English prayers slowly pushed ordinary parish habits away from Rome.",
+          "judgementSpoken": "On point two, ending shrines and ordering English prayers slowly pushed parish habits away from Rome.",
           "boost": [
             "3 sacraments (1536)",
             "Parish registers begun",
@@ -1214,9 +1214,9 @@
             "Giant Henry frontispiece"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the biggest lasting Protestant change was Scripture in English. Twelve years after bishops burned Tyndale's Bibles, Cromwell funded the 1539 Great Bible for every parish, showing Henry handing God's Word through Cranmer and Cromwell.",
+          "spoken": "Third, years after bishops burned Tyndale Bibles, Cromwell funded the April 1539 Great Bible for every parish, with a giant Henry frontispiece passing Scripture down.",
           "judgementLine": "Let ordinary people read Scripture directly",
-          "judgementSpoken": "Putting plain English Bibles on parish lecterns lit ideas that even Henry's Six Articles could never erase.",
+          "judgementSpoken": "Most crucially, point three, placing plain English Bibles in parishes spread ideas Henry could never erase.",
           "boost": [
             "Paid by Thomas Cromwell",
             "Frontispiece (1539)",
@@ -1246,7 +1246,7 @@
         "winningNodeIndex": 2,
         "headline": "Halfway Church, Not Truly Protestant",
         "sub": "Mass stayed — English Bible changed faith forever",
-        "introSpoken": "Verdict: the 1539 Great Bible was the deepest lasting change, yet England stayed only halfway Protestant — here's why.",
+        "introSpoken": "Verdict: England became a halfway church, not truly Protestant. Let's weigh all three.",
         "counter": "Henry's own 1539 Act of Six Articles kept transubstantiation and priestly celibacy under pain of burning, blocking full Protestant doctrine throughout his reign."
       }
     },
@@ -1268,9 +1268,9 @@
             "Compendium allegations"
           ],
           "color": "#38BDF8",
-          "spoken": "First, over 800 religious houses held nearly a quarter of England's farmland, offering alms, infirmaries, schools, and inns locally. In autumn 1535, Cromwell's visitation commissions led by Layton and Legh compiled the Compendium alleging corruption and fake relics.",
+          "spoken": "First, over 800 religious houses held 25 per cent of land serving local communities. Cromwell's 1535 Layton and Legh tour commissions compiled Compendium allegations of corruption.",
           "judgementLine": "Gave Parliament moral cover to close houses",
-          "judgementSpoken": "Fast-riding commissioners delivered scandal stories turning rich community abbeys into targets for closure.",
+          "judgementSpoken": "Most crucially, point one, scandal reports turned wealthy community abbeys into easy targets for parliamentary closure.",
           "boost": [
             "Alms, sick & travellers",
             "10,000 monks, nuns, friars",
@@ -1303,9 +1303,9 @@
             "Waltham fell (Mar 1540)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, closures hit in two smart waves. March 1536's Act shut lesser houses under £200 yearly while praising great abbeys. After 1536's revolt, commissioners forced voluntary surrenders and hanged three abbots before Waltham fell in March 1540.",
+          "spoken": "Second, the 1536 Act closed lesser houses under £200 yearly, before deals forced across 1537 to 1539 shut great abbeys until Waltham fell in March 1540.",
           "judgementLine": "Divided resistance until none remained",
-          "judgementSpoken": "Praising large abbeys in 1536 calmed great abbots until Cromwell cleared the final giant houses safely.",
+          "judgementSpoken": "On point two, praising large abbeys first split resistance until the dissolutions cleared every giant house.",
           "boost": [
             "Great abbeys praised (1536)",
             "Second Act (1539)",
@@ -1338,9 +1338,9 @@
             "Lost alms & abbey jobs"
           ],
           "color": "#FB7185",
-          "spoken": "Third, impact split England into sharp beneficiaries and losers. Henry built coastal forts while gentry bought manors like Lacock Abbey, locking them against Rome. Meanwhile, 2,000 nuns scraped by on £2 yearly and poor villagers lost alms and jobs.",
+          "spoken": "Third, impact split beneficiaries gaining forts and the Lacock sale from losers, as 2,000 nuns got £2 a year and poor lost alms and abbey jobs.",
           "judgementLine": "Bound new landowners permanently to Henry",
-          "judgementSpoken": "Selling abbey land turned gentry into loyal Reformation allies while leaving nuns, servants, and poor adrift.",
+          "judgementSpoken": "On point three, selling abbey lands bound gentry to Henry while leaving nuns and workers adrift.",
           "boost": [
             "Deal & Walmer stone forts",
             "Sir William Sharington",
@@ -1370,7 +1370,7 @@
         "winningNodeIndex": 0,
         "headline": "Wealth & Scandal Drove Every Closure",
         "sub": "Gentry benefited — £160k cash lured Henry",
-        "introSpoken": "Verdict: royal greed for monastic wealth backed by 1535 scandal reports drove the dissolutions — here's why.",
+        "introSpoken": "Verdict: wealth and scandal drove every closure. Let's weigh all three.",
         "counter": "Selling estates to gentry families locked England's Break with Rome in place long after 1540, making reversal financially unthinkable."
       }
     },
@@ -1392,9 +1392,9 @@
             "Failed to march together"
           ],
           "color": "#38BDF8",
-          "spoken": "First, causes united closed abbeys, Ten Articles fears, wet 1535 harvests, enclosures, and peacetime taxes. Ten thousand rose at Louth in Lincolnshire on 1 October, then thirty thousand joined Robert Aske in Yorkshire—yet they never marched south together.",
+          "spoken": "First, religious and tax causes sparked October 1536's Louth rising in Lincolnshire, then 30,000 under Robert Aske in Yorkshire, yet they fatally failed to march together.",
           "judgementLine": "Missed the one chance to strike London",
-          "judgementSpoken": "Uncoordinated Lincolnshire and Yorkshire risings threw away a four-to-one advantage while London lay exposed.",
+          "judgementSpoken": "On point one, uncoordinated Lincolnshire and Yorkshire risings wasted a huge advantage while London lay exposed.",
           "boost": [
             "Religious & cash causes",
             "Lincolnshire rising (1536)",
@@ -1427,9 +1427,9 @@
             "Truce signed (Dec 1536)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Robert Aske's trust in Henry sealed failure. Outnumbered at Doncaster Bridge with barely 8,000 troops, the Duke of Norfolk stalled with fake promises. Facing the 24 Pontefract Articles on 6 December, Aske accepted pardon and sent his army home.",
+          "spoken": "Second, at Doncaster the Duke of Norfolk had 8,000 men against Aske's host. Facing 24 Pontefract Articles, Aske trusted a December 1536 truce signed on promises.",
           "judgementLine": "Disbanded massive strength on fake words",
-          "judgementSpoken": "Believing Henry was misled by evil councillors, Aske gave away unbeatable numbers without signed laws.",
+          "judgementSpoken": "Most crucially, point two, trusting royal promises made Aske disband unbeatable numbers without signed laws.",
           "boost": [
             "Norfolk’s bluff (1536)",
             "York Parliament promised",
@@ -1462,9 +1462,9 @@
             "Aske hanged (Jul 1537)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, divisions handed Henry his excuse. Distrusting Norfolk, Sir Francis Bigod raised 1,000 men in January 1537. Henry tore up the pardon, executing 178 rebels and hanging Aske in chains at York—then closed all remaining great abbeys.",
+          "spoken": "Third, January 1537's Bigod rising broke unity and handed Henry his excuse, leaving 178 rebels executed, Aske hanged in July 1537, and every great abbey closed.",
           "judgementLine": "Produced the exact opposite of rebel aims",
-          "judgementSpoken": "Crushing the uprising killed northern independence and sped up total monastery closures by 1540.",
+          "judgementSpoken": "On point three, crushing the uprising sped up total monastery closures and tightened northern royal control.",
           "boost": [
             "Bigod’s rising (1537)",
             "Council of the North",
@@ -1494,7 +1494,7 @@
         "winningNodeIndex": 1,
         "headline": "Trusting Henry’s Promises Lost Everything",
         "sub": "Bigod gave the excuse — Aske disarmed first",
-        "introSpoken": "Verdict: Robert Aske's trust in Henry's Doncaster promises doomed the Pilgrimage of Grace — here's why.",
+        "introSpoken": "Verdict: trusting Henry's promises caused the Pilgrimage of Grace's failure. Let's weigh all three.",
         "counter": "Separate October risings and Bigod's January 1537 breakaway ruined unity and handed Henry the legal excuse for 178 executions."
       }
     }

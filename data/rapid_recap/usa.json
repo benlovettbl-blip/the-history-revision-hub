@@ -29,9 +29,9 @@
             "Run-down Black schools"
           ],
           "color": "#38BDF8",
-          "spoken": "First, segregation and discrimination were legal across seventeen Southern states under the 1896 Plessy ruling, forcing Black citizens into worse separate schools and buses.",
+          "spoken": "First, segregation and discrimination meant separate but equal laws under the 1896 Plessy ruling forced Black citizens across Southern states into run-down Black schools and buses.",
           "judgementLine": "Locked daily inequality inside state law",
-          "judgementSpoken": "Separate but equal laws locked unfair daily treatment across the entire South.",
+          "judgementSpoken": "On point one, separate but equal state laws locked daily racial inequality across the South.",
           "boost": [
             "17 Southern states + D.C.",
             "Jim Crow public spaces",
@@ -64,9 +64,9 @@
             "Vigilante violence"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, voting rights were stripped away using poll taxes, rigged literacy tests, and armed violence, stopping Black citizens joining juries or choosing fair sheriffs.",
+          "spoken": "Second, voting rights were blocked through poll taxes and fees, rigged literacy tests, and vigilante violence, stopping Black citizens from joining juries or electing fair sheriffs.",
           "judgementLine": "Cut off peaceful ways to change unfair laws",
-          "judgementSpoken": "Shutting the ballot box stopped Black Southerners from voting unfair laws out.",
+          "judgementSpoken": "Most crucially, point two, losing the ballot box stopped Black Southerners changing unfair laws peacefully.",
           "boost": [
             "Grandfather clauses",
             "No criminal jury duty",
@@ -99,9 +99,9 @@
             "Truman Order 9981 (1948)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, civil rights organisations like the N A A C P — the oldest Black rights legal group — and CORE, the Congress of Racial Equality, fought bravely through courts and early bus protests, yet federal orders barely touched state segregation.",
+          "spoken": "Third, civil rights organisations like the NAACP legal group filed court lawsuits, and CORE's Congress of Racial Equality ran 1947 bus protests alongside Truman's 1948 Order 9981.",
           "judgementLine": "Built foundations — couldn't beat Jim Crow fast",
-          "judgementSpoken": "Early groups won court cases yet lacked power to overturn state laws overnight.",
+          "judgementSpoken": "On point three, early rights groups won court cases yet lacked power to end segregation quickly.",
           "boost": [
             "Thurgood Marshall cases",
             "Double V war campaign",
@@ -131,7 +131,7 @@
         "winningNodeIndex": 1,
         "headline": "Blocked Votes Locked Every Rule In",
         "sub": "Jim Crow ruled life — lost votes kept it safe",
-        "introSpoken": "Verdict: blocked voting rights locked unfair laws in place — here's why.",
+        "introSpoken": "Verdict: blocked votes locked every rule in. Let's weigh all three.",
         "counter": "The 1896 Plessy ruling mattered more because federal courts gave white states legal cover first."
       }
     },
@@ -154,9 +154,9 @@
             "Brown II vague phrasing"
           ],
           "color": "#38BDF8",
-          "spoken": "First, in education, the 1954 Brown v. Topeka case ended legal school segregation, yet the 1955 Brown Two ruling set no firm deadline, helping states stall.",
+          "spoken": "First, in education, the 1954 Brown v. Topeka case achieved a nine to zero Supreme Court win, yet Brown Two's vague phrasing left states no firm deadline.",
           "judgementLine": "Won the law — left huge delays open",
-          "judgementSpoken": "Brown changed the law, yet vague follow-up wording let Southern states stall.",
+          "judgementSpoken": "On point one, Brown ended legal school segregation, yet vague follow-up wording created big delays.",
           "boost": [
             "Doll tests hurt pride",
             "Earl Warren 9–0 verdict",
@@ -189,9 +189,9 @@
             "Under 2% mixed by 1957"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Massive Resistance united white politicians, with 101 congressmen signing the 1956 Southern Manifesto while White Citizens' Councils sacked Black parents.",
+          "spoken": "Second, Massive Resistance united 101 Congress signers behind the 1956 Southern Manifesto, leaving under two percent of Southern Black pupils in mixed schools by 1957.",
           "judgementLine": "Turned delays into organised defiance",
-          "judgementSpoken": "Politicians and local councils turned foot-dragging into fierce, organised defiance.",
+          "judgementSpoken": "Most crucially, point two, organised politicians and local councils turned slow delays into fierce defiance.",
           "boost": [
             "Senator Harry Byrd's plan",
             "Parents lost jobs & loans",
@@ -224,9 +224,9 @@
             "101st Airborne sent in"
           ],
           "color": "#FB7185",
-          "spoken": "Third, at Little Rock High School in 1957, Governor Orval Faubus sent soldiers to block nine Black teenagers until President Eisenhower flew in the 101st Airborne.",
+          "spoken": "Third, at Little Rock High School in 1957, Governor Faubus used National Guard troops against the Little Rock Nine until Eisenhower sent in the 101st Airborne.",
           "judgementLine": "Showed force was needed to enforce courts",
-          "judgementSpoken": "Little Rock proved court rulings meant little without federal troops backing them.",
+          "judgementSpoken": "On point three, Little Rock proved court orders meant little without federal troops backing them.",
           "boost": [
             "Elizabeth Eckford alone",
             "Lost Year closure (1958)",
@@ -256,7 +256,7 @@
         "winningNodeIndex": 1,
         "headline": "Political Resistance Stalled Integration",
         "sub": "Weak deadlines helped — organised leaders blocked it",
-        "introSpoken": "Verdict: organised political resistance was the biggest cause of fierce opposition — here's why.",
+        "introSpoken": "Verdict: political resistance stalled integration. Let's weigh all three.",
         "counter": "Brown II's vague wording came first because it invited white politicians to stall legally."
       }
     },
@@ -279,9 +279,9 @@
             "300-vehicle carpool"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Rosa Parks sparked the Montgomery Bus Boycott in December 1955, and a tight carpool kept forty thousand Black riders off buses for 381 days.",
+          "spoken": "First, Rosa Parks sparked the Montgomery Bus Boycott on 1 December 1955, with 52,000 leaflets printed overnight and a 300-vehicle carpool keeping riders off buses.",
           "judgementLine": "Cut bus company revenue by 65%",
-          "judgementSpoken": "Superb community planning kept steady economic pressure on Montgomery for over a year.",
+          "judgementSpoken": "On point one, careful community planning kept strong economic pressure on Montgomery for over a year.",
           "boost": [
             "Jo Ann Robinson & WPC",
             "48 carpool pickup stops",
@@ -314,9 +314,9 @@
             "SCLC founded (Jan 1957)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Martin Luther King led the Montgomery Improvement Association with calm non-violence, winning national sympathy before founding the S C L C — Southern Christian Leadership Conference — in 1957.",
+          "spoken": "Second, Dr Martin Luther King led the Montgomery Improvement Association, the MIA, using non-violent discipline before founding the Southern Christian Leadership Conference, or SCLC, in January 1957.",
           "judgementLine": "Kept protesters united and drew TV support",
-          "judgementSpoken": "King's peaceful leadership held the boycott together and won hearts across America.",
+          "judgementSpoken": "On point two, King's peaceful leadership united protesters and won vital sympathy across America.",
           "boost": [
             "Holt Street rally (5,000)",
             "Churches raised weekly cash",
@@ -349,9 +349,9 @@
             "Civil Rights Act (1957)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the Supreme Court ruling in Browder v. Gayle struck down segregated buses in November 1956, pushing Congress towards the Civil Rights Act of 1957.",
+          "spoken": "Third, the Supreme Court ruling in 1956, Browder v. Gayle, struck down segregated bus laws and pushed Congress to pass the Civil Rights Act of 1957.",
           "judgementLine": "Sealed legal victory when talks deadlocked",
-          "judgementSpoken": "City talks went nowhere, so the federal court verdict sealed the real success.",
+          "judgementSpoken": "Most decisively, point three, deadlocked city talks meant the federal court ruling delivered final success.",
           "boost": [
             "Four women sued city",
             "Buses integrated Dec 1956",
@@ -381,7 +381,7 @@
         "winningNodeIndex": 2,
         "headline": "Supreme Court Ruling Forced Final Win",
         "sub": "Boycott built pressure — federal law broke deadlock",
-        "introSpoken": "Verdict: the Supreme Court ruling delivered the decisive victory — here's why.",
+        "introSpoken": "Verdict: the Supreme Court ruling forced the final win. Let's weigh all three.",
         "counter": "Community carpooling mattered most because it kept pressure alive until judges finally acted."
       }
     },
@@ -404,9 +404,9 @@
             "50+ Birmingham bombs"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Ku Klux Klan violence surged, highlighted by the murder of Emmett Till in 1955, where an all-white jury cleared his killers in sixty-seven minutes.",
+          "spoken": "First, Ku Klux Klan violence exploded with over 50 Birmingham bombs and the August 1955 murder of Emmett Till, ending in an all-white jury acquittal.",
           "judgementLine": "Spread deadly fear while courts shielded killers",
-          "judgementSpoken": "Violent terror scared activists while biased courts protected white attackers from jail.",
+          "judgementSpoken": "On point one, racist terror frightened activists while biased juries shielded attackers from punishment.",
           "boost": [
             "Open-casket funeral (50k)",
             "Look magazine $4,000 deal",
@@ -439,9 +439,9 @@
             "Jobs & loans cut off"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, founding White Citizens' Councils used respectable bankers and employers to sack, evict, and deny loans to Black activists across the South.",
+          "spoken": "Second, founding White Citizens' Councils in July 1954 built 60,000 members by 1956, cutting off jobs and loans to punish Black activists across the South.",
           "judgementLine": "Crushed protests cleanly without hooded robes",
-          "judgementSpoken": "Respectable councils stopped activism quietly by threatening jobs, homes, and bank loans.",
+          "judgementSpoken": "On point two, respectable councils crushed activism quietly by threatening families' jobs, homes, and credit.",
           "boost": [
             "Robert Patterson (Indianola)",
             "Nicknamed 'uptown Klan'",
@@ -474,9 +474,9 @@
             "Under 3% new voters"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Dixiecrats blocked desegregation in the South from inside Congress, watering down the 1957 Civil Rights Act until Black voting barely rose.",
+          "spoken": "Third, Dixiecrats led opposition to desegregation in the South via a Senate block and 24-hour Thurmond speech, weakening 1957 reforms to under three percent new voters.",
           "judgementLine": "Protected segregation inside US lawmaking",
-          "judgementSpoken": "Southern Democrats used Senate rules to keep federal civil rights laws toothless.",
+          "judgementSpoken": "Most crucially, point three, Southern Democrats used Senate rules to keep federal civil rights laws weak.",
           "boost": [
             "Strom Thurmond filibuster",
             "All-white jury loophole",
@@ -506,7 +506,7 @@
         "winningNodeIndex": 2,
         "headline": "Political Blocking Made Terror Safe",
         "sub": "Klan spread fear — Dixiecrats kept laws weak",
-        "introSpoken": "Verdict: Dixiecrat political power protected segregation most effectively — here's why.",
+        "introSpoken": "Verdict: political blocking made terror safe. Let's weigh all three.",
         "counter": "Klan violence and lynchings stopped more Black families from acting by risking their lives."
       }
     },
@@ -529,9 +529,9 @@
             "SNCC founded (Apr 1960)"
           ],
           "color": "#38BDF8",
-          "spoken": "First, the Greensboro sit-in movement spread to seventy thousand protesters, inspiring Ella Baker to help launch S N C C — the Student Nonviolent Coordinating Committee.",
+          "spoken": "First, the 1960 Greensboro Four sparked the sit-in movement as 70,000 protesters joined, founding SNCC, the Student Nonviolent Coordinating Committee, in April 1960.",
           "judgementLine": "Turned slow court fights into youth action",
-          "judgementSpoken": "Student sit-ins brought bold young energy into towns across the whole South.",
+          "judgementSpoken": "On point one, peaceful student sit-ins brought bold young energy into segregated towns nationwide.",
           "boost": [
             "55 cities in 13 states",
             "100+ towns integrated",
@@ -564,9 +564,9 @@
             "600 marshals sent in"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Freedom Riders faced Ku Klux Klan violence and the Anniston bomb in 1961, forcing Robert Kennedy to send six hundred marshals and integrate interstate buses.",
+          "spoken": "Second, CORE's Congress of Racial Equality Freedom Riders faced Ku Klux Klan violence and the 1961 Anniston bomb, forcing Washington to send in 600 marshals.",
           "judgementLine": "Forced federal enforcement on Southern buses",
-          "judgementSpoken": "Brutal bus attacks left Washington no choice but to enforce interstate law.",
+          "judgementSpoken": "Most crucially, point two, brutal bus attacks left Washington no choice but to enforce interstate law.",
           "boost": [
             "Tested Boynton v. Virginia",
             "400+ jailed in Jackson",
@@ -599,9 +599,9 @@
             "Federal troops sent in"
           ],
           "color": "#FB7185",
-          "spoken": "Third, in the 1962 James Meredith case, white campus riots broke out in Mississippi, forcing President Kennedy to send federal troops so Meredith could attend university.",
+          "spoken": "Third, in the 1962 James Meredith case, Mississippi's governor blocked entry and sparked riots, forcing President Kennedy to send federal troops in to protect him.",
           "judgementLine": "Backed court rights against state defiance",
-          "judgementSpoken": "Sending troops to Mississippi proved presidents would crush open state defiance.",
+          "judgementSpoken": "On point three, sending troops to Mississippi proved presidents would defeat open state defiance.",
           "boost": [
             "Air Force veteran student",
             "Governor Ross Barnett",
@@ -631,7 +631,7 @@
         "winningNodeIndex": 1,
         "headline": "Freedom Rides Forced Federal Action",
         "sub": "Sit-ins lit spark — bus attacks forced Washington in",
-        "introSpoken": "Verdict: the Freedom Rides forced federal change fastest — here's why.",
+        "introSpoken": "Verdict: the Freedom Rides forced federal action. Let's weigh all three.",
         "counter": "Greensboro sit-ins mattered most because they created SNCC and supplied the brave student volunteers."
       }
     },
@@ -654,9 +654,9 @@
             "Dream speech on live TV"
           ],
           "color": "#38BDF8",
-          "spoken": "First, King led the peace marches of 1963 in Birmingham and Washington, exposing police dogs on TV before 250,000 citizens heard his Dream speech.",
+          "spoken": "First, King led the peace marches of 1963, exposing Birmingham hoses before 250,000 in Washington heard his I Have a Dream speech on live TV.",
           "judgementLine": "Turned civil rights into urgent moral issue",
-          "judgementSpoken": "Shocking TV scenes and huge crowds built massive public support for change.",
+          "judgementSpoken": "Most crucially, point one, shocking television scenes and huge crowds forced leaders to stop ignoring injustice.",
           "boost": [
             "Project C vs Bull Connor",
             "Children's Crusade (May)",
@@ -689,9 +689,9 @@
             "TV shocked the nation"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Freedom Summer and the Mississippi murders joined the 1965 Selma march, where Bloody Sunday trooper attacks stunned television viewers across America.",
+          "spoken": "Second, Freedom Summer's 1964 Mississippi deaths and murders, followed by Selma's Bloody Sunday beatings, sent footage on TV that shocked the entire nation.",
           "judgementLine": "Proved Southern voting needed federal rules",
-          "judgementSpoken": "Beaten peaceful marchers convinced Congress that voting rights needed urgent federal protection.",
+          "judgementSpoken": "On point two, brutal scenes at Selma convinced Congress that voting rights needed urgent protection.",
           "boost": [
             "3 volunteers murdered",
             "2% Selma Black voters",
@@ -724,9 +724,9 @@
             "Voting Rights Act (1965)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Presidents Kennedy and Johnson drove the Civil Rights Act of 1964 and the Voting Rights Act of 1965 through Congress, banning segregation and literacy tests.",
+          "spoken": "Third, Presidents Kennedy and Johnson pushed through the Civil Rights Act of 1964, as LBJ broke a 54-day block, and the Voting Rights Act of 1965.",
           "judgementLine": "Turned street pressure into permanent law",
-          "judgementSpoken": "Without Kennedy's push and Johnson's Senate skill, marches would never become law.",
+          "judgementSpoken": "On point three, presidential backing turned peaceful protests into lasting federal laws across every state.",
           "boost": [
             "EEOC set up (July 1964)",
             "LBJ 'We shall overcome'",
@@ -756,7 +756,7 @@
         "winningNodeIndex": 0,
         "headline": "TV Marches Broke National Silence",
         "sub": "Presidents passed laws — TV pressure forced action",
-        "introSpoken": "Verdict: televised peaceful marches forced Washington to act — here's why.",
+        "introSpoken": "Verdict: TV marches broke national silence. Let's weigh all three.",
         "counter": "President Johnson was decisive because he had the Senate skill to break the 54-day Southern filibuster."
       }
     },
@@ -779,9 +779,9 @@
             "Assassinated Feb 1965"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Malcolm X joined the Black Muslims — the Nation of Islam — preaching pride and self-defence before changing his views after Mecca and facing assassination in 1965.",
+          "spoken": "First, Malcolm X was a Nation of Islam Black Muslims voice, preaching self-defence methods before changing his attitude after Mecca and facing assassination in February 1965.",
           "judgementLine": "Spoke to ghetto anger King's marches missed",
-          "judgementSpoken": "Malcolm X voiced northern frustration that polite Southern marches had never solved.",
+          "judgementSpoken": "Most crucially, point one, Malcolm X voiced northern frustration that peaceful Southern marches never solved.",
           "boost": [
             "Elijah Muhammad leader",
             "1964 Mecca pilgrimage",
@@ -814,9 +814,9 @@
             "1968 Mexico salute"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Black Power grew after Stokely Carmichael led chants in 1966, before the 1968 Mexico Olympics salute sent Black pride to four hundred million viewers.",
+          "spoken": "Second, Black Power grew when Stokely Carmichael rallied crowds in June 1966, splitting the non-violent group, before the 1968 Mexico Olympics salute shocked viewers worldwide.",
           "judgementLine": "Gave angry youth a proud, global slogan",
-          "judgementSpoken": "Black Power shifted focus from winning white acceptance to proud self-reliance.",
+          "judgementSpoken": "On point two, Black Power shifted focus from winning acceptance towards proud, global self-reliance.",
           "boost": [
             "Meredith March (1966)",
             "Smith & Carlos 200m",
@@ -849,9 +849,9 @@
             "FBI raids crushed group"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the Black Panther movement used armed police patrols and free breakfast schemes to tackle ghetto poverty, until F B I — Federal Bureau of Investigation — raids broke them.",
+          "spoken": "Third, launched in Oakland in 1966, the Black Panther movement ran free breakfasts for 20,000 children until FBI, Federal Bureau of Investigation, raids crushed the group.",
           "judgementLine": "Blended local aid with fierce police clash",
-          "judgementSpoken": "Practical meals won trust, yet armed patrols drew deadly federal repression.",
+          "judgementSpoken": "On point three, armed patrols drew heavy federal raids that broke the Panthers' leadership apart.",
           "boost": [
             "Newton & Seale Ten-Point",
             "50-city survival schemes",
@@ -881,7 +881,7 @@
         "winningNodeIndex": 0,
         "headline": "Malcolm X Ignited Radical Pride First",
         "sub": "Others spread it — Malcolm voiced ghetto reality",
-        "introSpoken": "Verdict: Malcolm X sparked the rise of radical Black protest — here's why.",
+        "introSpoken": "Verdict: Malcolm X ignited radical pride first. Let's weigh all three.",
         "counter": "The Black Panthers mattered more because their free breakfasts solved real poverty across fifty cities."
       }
     },
@@ -904,9 +904,9 @@
             "Black voters & officials"
           ],
           "color": "#38BDF8",
-          "spoken": "First, genuine progress came as legal Jim Crow vanished, Black voters multiplied, and the assassination of Martin Luther King pushed Congress to pass the 1968 Fair Housing Act.",
+          "spoken": "First, Black voters and officials grew, and the assassination of Martin Luther King on 4 April 1968 pushed Congress to pass the 1968 Fair Housing Act.",
           "judgementLine": "Transformed Southern laws and politics",
-          "judgementSpoken": "Legal rights and growing Black voting power transformed everyday life across the South.",
+          "judgementSpoken": "Most crucially, point one, new laws and rising Black voting power transformed Southern public life.",
           "boost": [
             "Memphis strike (Apr 1968)",
             "100+ cities rioted",
@@ -939,9 +939,9 @@
             "Detroit: 43 dead (1967)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, riots of 1965 to 1967 exploded in Watts and Detroit, while King's campaign in the North hit brick-throwing white mobs in Chicago.",
+          "spoken": "Second, riots of 1965 to 1967 left 34 dead in Watts and 43 dead in Detroit, while King's 1966 Chicago march during his campaign in the North stalled.",
           "judgementLine": "Exposed fierce hatred outside the South",
-          "judgementSpoken": "Northern unrest revealed brutal racism that Southern voting laws never touched.",
+          "judgementSpoken": "On point two, northern riots exposed bitter racism that Southern voting laws never touched.",
           "boost": [
             "Marquette Frye (Aug 1965)",
             "Mayor Daley stalled deal",
@@ -974,9 +974,9 @@
             "Vietnam drained funds"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the 1968 Kerner Report warned America was splitting into two unequal societies, yet Vietnam war costs blocked funds to fix inner-city poverty by 1975.",
+          "spoken": "Third, the February 1968 Kerner Report warned of two unequal societies, yet Vietnam drained funds needed to finish civil rights progress in poor cities by 1975.",
           "judgementLine": "Legal wins failed to close economic gap",
-          "judgementSpoken": "Poverty, school busing clashes, and joblessness persisted long after laws changed.",
+          "judgementSpoken": "On point three, joblessness and housing gaps persisted long after Southern segregation signs came down.",
           "boost": [
             "White institutional racism",
             "Funds spent on Vietnam",
@@ -1006,7 +1006,7 @@
         "winningNodeIndex": 0,
         "headline": "Big Legal Change, Unfinished Equality",
         "sub": "Jim Crow ended — deep poverty gap remained",
-        "introSpoken": "Verdict: legal progress by 1975 was huge, even though economic gaps remained — here's why.",
+        "introSpoken": "Verdict: big legal change, unfinished equality. Let's weigh all three.",
         "counter": "Deep continuity mattered more because ghetto poverty and white resistance kept daily life unequal."
       }
     },
@@ -1029,9 +1029,9 @@
             "Domino theory fear"
           ],
           "color": "#38BDF8",
-          "spoken": "First, under Eisenhower, French defeat at Dien Bien Phu and the domino theory expanded US involvement to fund South Vietnam and block 1956 reunification elections.",
+          "spoken": "First, after 1954 Dien Bien Phu and the 17th Parallel split, fear of the domino theory expanded US involvement under Eisenhower to prop up South Vietnam.",
           "judgementLine": "Made Vietnam a Cold War test case",
-          "judgementSpoken": "Cold War fear of falling nations pulled American money and advisers straight into Saigon.",
+          "judgementSpoken": "Most crucially, point one, Cold War fear pulled American money and advisers straight into Saigon.",
           "boost": [
             "Geneva Accords (1954)",
             "Domino fear in Asia",
@@ -1064,9 +1064,9 @@
             "Vietcong formed (1960)"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, weaknesses of the Diem government — rigged votes, family corruption, and crushing Buddhists — drove southern peasants to form the Vietcong in December 1960.",
+          "spoken": "Second, weaknesses of the Diem government, including the rigged 1955 referendum and harsh anti-Buddhist repression, drove southern anger as the Vietcong formed in 1960.",
           "judgementLine": "Drove peasants directly into rebel ranks",
-          "judgementSpoken": "Diem's corrupt and harsh rule turned ordinary farmers into enemies of Saigon.",
+          "judgementSpoken": "On point two, corrupt and harsh rule turned ordinary farmers against the Saigon government.",
           "boost": [
             "98.2% Saigon vote fraud",
             "40,000 critics jailed",
@@ -1099,9 +1099,9 @@
             "Overthrow of Diem (1963)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, under Kennedy, advisers topped sixteen thousand, the Strategic Hamlet Programme backfired badly, and America secretly backed the overthrow of Diem in November 1963.",
+          "spoken": "Third, under Kennedy, over 16,000 US advisers arrived, the Strategic Hamlet Programme failed badly, and America secretly backed the overthrow of Diem in November 1963.",
           "judgementLine": "Deepened commitment without winning order",
-          "judgementSpoken": "More advisers and a bloody coup left Saigon weaker and America trapped deeper.",
+          "judgementSpoken": "On point three, extra advisers and a bloody coup left Saigon weaker and America trapped.",
           "boost": [
             "Advisers: 900 to 16,000",
             "Forced wired villages",
@@ -1131,7 +1131,7 @@
         "winningNodeIndex": 0,
         "headline": "Domino Theory Pulled America In",
         "sub": "Diem failed locally — Cold War fear drove US aid",
-        "introSpoken": "Verdict: the domino theory was the biggest reason US involvement grew — here's why.",
+        "introSpoken": "Verdict: the domino theory pulled America in. Let's weigh all three.",
         "counter": "Diem's weak rule mattered more because it created the Vietcong rebellion America had to fight."
       }
     },
@@ -1154,9 +1154,9 @@
             "Rising ARVN desertions"
           ],
           "color": "#38BDF8",
-          "spoken": "First, Saigon suffered ten coups in eighteen months and heavy desertions in the Army of the Republic of Vietnam, letting the increasing threat of the Vietcong seize forty percent of rural villages.",
+          "spoken": "First, 10 coups in 18 months, rising ARVN desertions in South Vietnam's army, and the increasing threat of the Vietcong left 40 percent of rural villages lost.",
           "judgementLine": "Left South Vietnam close to total collapse",
-          "judgementSpoken": "A failing Southern army convinced Johnson that only American force could save Saigon.",
+          "judgementSpoken": "On point one, a crumbling Southern army pushed Johnson towards using direct American military power.",
           "boost": [
             "Generals fought for power",
             "Mekong Delta lost fast",
@@ -1189,9 +1189,9 @@
             "Resolution: 416–0, 88–2"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, the disputed Gulf of Tonkin incident in August 1964 let Johnson win a Congress blank cheque to wage war without declaring it formally.",
+          "spoken": "Second, the August 1964 Gulf of Tonkin incident, around USS Maddox and a disputed second attack, passed Congress's Resolution 416 to 0 and 88 to 2.",
           "judgementLine": "Gave Johnson total power to widen war",
-          "judgementSpoken": "Tonkin turned a murky sea clash into legal authority for massive war.",
+          "judgementSpoken": "Most decisively, point two, Tonkin handed Johnson legal power to widen war without formal votes.",
           "boost": [
             "2 Aug radar & storms",
             "2 senators voted against",
@@ -1224,9 +1224,9 @@
             "3,500 Marines Da Nang"
           ],
           "color": "#FB7185",
-          "spoken": "Third, after the Pleiku attack in 1965, Operation Rolling Thunder bombed North Vietnam and 3,500 Marines landed at Da Nang, surging past 536,000 troops by 1968.",
+          "spoken": "Third, after the February 1965 Pleiku raid, March brought Operation Rolling Thunder bombing raids and 3,500 Marines landing at Da Nang, driving rapid escalation past 536,000 troops.",
           "judgementLine": "Locked America into full ground combat",
-          "judgementSpoken": "Air raids needed airfield guards, quickly pulling hundreds of thousands of troops ashore.",
+          "judgementSpoken": "On point three, base protection quickly grew into a massive, costly ground war ashore.",
           "boost": [
             "864,000 tons of bombs",
             "Westmoreland ground sweeps",
@@ -1256,7 +1256,7 @@
         "winningNodeIndex": 1,
         "headline": "Tonkin Opened the Door to Full War",
         "sub": "Weak Saigon drove urgency — Tonkin gave power",
-        "introSpoken": "Verdict: the Gulf of Tonkin Resolution was the key turning point for escalation — here's why.",
+        "introSpoken": "Verdict: Tonkin opened the door to full war. Let's weigh all three.",
         "counter": "Vietcong expansion mattered more because Saigon would have collapsed without urgent US troops."
       }
     },
@@ -1279,9 +1279,9 @@
             "Booby & punji traps"
           ],
           "color": "#38BDF8",
-          "spoken": "First, guerrilla tactics used by the Vietcong blended farmers with fighters, dug 250-kilometre Cu Chi tunnels, and hid punji traps that blunted jets and artillery.",
+          "spoken": "First, guerrilla tactics used by the Vietcong meant no front line or uniform, 250-kilometre Cu Chi tunnels, and hidden booby and punji traps blunting heavy firepower.",
           "judgementLine": "Turned US firepower against an unseen foe",
-          "judgementSpoken": "Close ambushes and hidden tunnels left massive American jets almost useless.",
+          "judgementSpoken": "Most crucially, point one, hidden fighters and close ambushes left mighty American jets almost useless.",
           "boost": [
             "'Hang on belt buckles'",
             "Traps caused 10%+ losses",
@@ -1314,9 +1314,9 @@
             "Napalm burned villages"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, US methods — Search and Destroy sweeps, Operation Rolling Thunder, and chemical weapons like Agent Orange and napalm — wrecked farmland and drove angry peasants into Vietcong ranks.",
+          "spoken": "Second, US methods combined Search and Destroy raids, Operation Rolling Thunder, and chemical weapons, spraying 20 million gallons of Agent Orange while napalm burned villages.",
           "judgementLine": "Won small battles while losing local hearts",
-          "judgementSpoken": "Burned hamlets and poisoned crops created more new rebels than soldiers killed.",
+          "judgementSpoken": "On point two, destructive raids wrecked farmland and lost local hearts across the South.",
           "boost": [
             "'Zippo raids' & body count",
             "Operation Ranch Hand",
@@ -1349,9 +1349,9 @@
             "50k rebel dead, TV shock"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the 1968 Tet Offensive struck over one hundred cities including the Saigon Embassy, losing fifty thousand communist fighters yet shattering US public belief in victory.",
+          "spoken": "Third, in the 1968 Tet Offensive, 80,000 fighters hit over 100 sites and the US Embassy courtyard, leaving 50,000 rebels dead alongside massive TV shock.",
           "judgementLine": "Proved US victory claims were hollow lies",
-          "judgementSpoken": "Tet failed militarily yet broke American trust in their own leaders' upbeat briefings.",
+          "judgementSpoken": "On point three, Tet failed militarily yet broke public trust in Pentagon victory claims.",
           "boost": [
             "30 Jan holiday truce raid",
             "4 weeks fighting in Hue",
@@ -1381,7 +1381,7 @@
         "winningNodeIndex": 0,
         "headline": "Guerrilla Tactics Neutralised US Power",
         "sub": "Tet broke morale — hidden tactics stalled war first",
-        "introSpoken": "Verdict: Vietcong guerrilla tactics were the main reason US methods failed — here's why.",
+        "introSpoken": "Verdict: guerrilla tactics neutralised US power. Let's weigh all three.",
         "counter": "US village burnings and chemicals backfired worse by driving ordinary peasants to support the rebels."
       }
     },
@@ -1404,9 +1404,9 @@
             "Peace with Honour goal"
           ],
           "color": "#38BDF8",
-          "spoken": "First, the 1969 Nixon Doctrine drove a major withdrawal of US troops, cutting forces from 543,000 down to under 156,000 by late 1971.",
+          "spoken": "First, the 1969 Nixon Doctrine set a Peace with Honour goal, driving the withdrawal of US troops from 543,000 down to under 156,000 by late 1971.",
           "judgementLine": "Shifted fighting burden off US draftees",
-          "judgementSpoken": "Nixon genuinely cut ground troops fast, though remaining soldiers grew deeply demoralised.",
+          "judgementSpoken": "Most crucially, point one, phased withdrawals cut US draftees sharply even as morale declined.",
           "boost": [
             "Guam speech (July 1969)",
             "Forces: 543k to 156k",
@@ -1439,9 +1439,9 @@
             "ARVN broke in Laos"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, Vietnamisation trained South Vietnam's army past one million, yet corruption, ghost soldiers, and poor officers caused failure during attacks on Cambodia and Laos.",
+          "spoken": "Second, Vietnamisation saw South Vietnam's ARVN army pass one million, yet ghost soldiers and graft caused failure when ARVN broke inside Laos without US ground help.",
           "judgementLine": "Saigon could not fight alone without US",
-          "judgementSpoken": "Big troop numbers hid weak leadership that broke fast without American backing.",
+          "judgementSpoken": "On point two, large paper armies hid weak leadership that crumbled without American support.",
           "boost": [
             "ARVN trained past 1M",
             "Payrolls listed fake troops",
@@ -1474,9 +1474,9 @@
             "North bombed (1972)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Nixon kept wide warfare going with attacks on Cambodia in 1970, Laos in 1971, and massive bombing of North Vietnam in 1972 to save Saigon.",
+          "spoken": "Third, Nixon launched attacks on Cambodia in 1970 and Laos in 1971, plus heavy bombing of North Vietnam in 1972 to prop up Saigon's army.",
           "judgementLine": "Widened war into neutral neighbouring states",
-          "judgementSpoken": "Even while pulling troops home, Nixon actually spread bombs into two neutral nations.",
+          "judgementSpoken": "On point three, air raids quietly spread fighting across two neighbouring neutral countries.",
           "boost": [
             "Secret raids (March 1969)",
             "30k US troops Cambodia",
@@ -1506,7 +1506,7 @@
         "winningNodeIndex": 0,
         "headline": "Big Ground Shift, Air War Continued",
         "sub": "Troops pulled out — bombs spread wider",
-        "introSpoken": "Verdict: troop withdrawals changed the ground war most, yet bombing actually spread wider — here's why.",
+        "introSpoken": "Verdict: a big ground shift, yet the air war continued. Let's weigh all three.",
         "counter": "Bombing Cambodia, Laos, and Hanoi showed Nixon continued wide warfare instead of ending it cleanly."
       }
     },
@@ -1529,9 +1529,9 @@
             "Draft cards & marches"
           ],
           "color": "#38BDF8",
-          "spoken": "First, uncensored TV and media coverage reached ninety percent of homes while the unfair draft system pushed the student movement into burning cards and mass marches.",
+          "spoken": "First, TV and media coverage hit 90 percent of homes, and the draft system called two million, 1964 to 1973, sparking student movement marches over draft cards.",
           "judgementLine": "Brought jungle horror into family dinners",
-          "judgementSpoken": "Nightly images and unfair call-ups turned distant fighting into a fierce home battle.",
+          "judgementSpoken": "Most crucially, point one, nightly footage and unfair call-ups built relentless opposition every week.",
           "boost": [
             "Living Room War cameras",
             "Muhammad Ali (Apr 1967)",
@@ -1564,9 +1564,9 @@
             "Lt. Calley tried alone"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, public reaction to the 1968 My Lai Massacre exploded after 1969 reports exposed murdered villagers, and the trial of Lieutenant Calley convicted him alone.",
+          "spoken": "Second, public reaction followed the 1968 My Lai Massacre, where 347 to 504 civilians were killed, a 20-month cover-up, and the trial of Lieutenant Calley alone.",
           "judgementLine": "Destroyed claim America fought a moral war",
-          "judgementSpoken": "My Lai sickened citizens who believed American soldiers protected innocent villagers.",
+          "judgementSpoken": "On point two, My Lai shocked families who believed American troops protected innocent civilians.",
           "boost": [
             "Charlie Company (16 Mar)",
             "Hersh & Life photos (1969)",
@@ -1599,9 +1599,9 @@
             "Pentagon Papers (1971)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the 1970 Kent State University shootings killed four students, sparking two million strikers before the 1971 Pentagon Papers proved four presidents misled voters.",
+          "spoken": "Third, the 1970 Kent State University shootings left four students shot dead, as 400 campuses struck before the 1971 Pentagon Papers exposed official lies.",
           "judgementLine": "Turned campus rage into nationwide shock",
-          "judgementSpoken": "Troops killing American students proved war division was tearing the country apart.",
+          "judgementSpoken": "On point three, shooting unarmed students showed war divisions were tearing America apart.",
           "boost": [
             "67 live rounds fired",
             "400 campuses struck (1970)",
@@ -1631,7 +1631,7 @@
         "winningNodeIndex": 0,
         "headline": "TV & Draft Built Sustained Mass Protest",
         "sub": "My Lai & Kent State shocked — TV fuelled rage daily",
-        "introSpoken": "Verdict: nightly TV coverage and the unfair draft drove the biggest opposition — here's why.",
+        "introSpoken": "Verdict: TV and the draft built sustained mass protest. Let's weigh all three.",
         "counter": "My Lai and Kent State hit harder because they destroyed moral trust in both army and government."
       }
     },
@@ -1654,9 +1654,9 @@
             "Veteran flag rallies"
           ],
           "color": "#38BDF8",
-          "spoken": "First, deep fear of communism and Cold War patriotism backed support for the war among older voters, veterans, and hawks warning Saigon must not fall.",
+          "spoken": "First, fear of communism drove support for the war through Cold War red fear, Munich and Korea memories, and veteran flag rallies warning against retreat.",
           "judgementLine": "Framed withdrawal as betrayal and weak nerve",
-          "judgementSpoken": "For millions raised in the Cold War, walking away meant surrendering to tyranny.",
+          "judgementSpoken": "On point one, Cold War voters saw walking away as surrendering weakly to communism.",
           "boost": [
             "American Legion backing",
             "YAF campus supporters",
@@ -1689,9 +1689,9 @@
             "Blue-collar resentment"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, in May 1970, two hundred construction hard hats attacked Manhattan anti-war students, exposing fierce working-class resentment against richer college boys dodging the draft.",
+          "spoken": "Second, the 8 May 1970 New York City clash saw 200 hard hats chase 1,000 students, exposing fierce blue-collar resentment over unfair college draft deferments.",
           "judgementLine": "Turned war debate into angry class divide",
-          "judgementSpoken": "Factory families saw campus protesters insulting the working-class sons actually fighting.",
+          "judgementSpoken": "On point two, working-class families resented privileged students insulting sons sent off to fight.",
           "boost": [
             "Manhattan tower site",
             "Police barely stepped in",
@@ -1724,9 +1724,9 @@
             "49 of 50 states (1972)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, Nixon rallied the silent majority in November 1969 with 77 percent approval, then won 49 out of 50 states in 1972 promising peace with honour.",
+          "spoken": "Third, Nixon's 3 November 1969 TV speech rallied the silent majority to 77 percent poll approval, then carried 49 of 50 states in 1972.",
           "judgementLine": "Gave quiet moderates a proud political voice",
-          "judgementSpoken": "Nixon bypassed campus noise to win over taxpaying suburban and conservative voters.",
+          "judgementSpoken": "Most decisively, point three, Nixon bypassed campus noise to unite cautious suburban taxpayers behind him.",
           "boost": [
             "Warning of Saigon bloodbath",
             "Beijing & Moscow summits",
@@ -1756,7 +1756,7 @@
         "winningNodeIndex": 2,
         "headline": "Silent Majority Rally Won Over Moderates",
         "sub": "Cold War fear set stage — Nixon united quiet voters",
-        "introSpoken": "Verdict: Nixon's silent majority appeal turned quiet unease into strong political backing — here's why.",
+        "introSpoken": "Verdict: the silent majority rally won over moderates. Let's weigh all three.",
         "counter": "Deep fear of communism came first because without Cold War panic few would back Vietnam at all."
       }
     },
@@ -1779,9 +1779,9 @@
             "Linebacker II (Dec 1972)"
           ],
           "color": "#38BDF8",
-          "spoken": "First, secret peace negotiations between Henry Kissinger and Le Duc Tho broke deadlocks in 1972 to 1973, letting 150,000 North Vietnamese troops stay in the South alongside December Christmas bombings of Hanoi.",
+          "spoken": "First, 1972 to 1973 peace negotiations between Kissinger and Le Duc Tho saw 150,000 North Vietnamese Army troops stay South, alongside December 1972 Linebacker Two bombing.",
           "judgementLine": "Forced deal by letting NVA stay in South",
-          "judgementSpoken": "Secret concessions unlocked talks yet quietly doomed South Vietnam in the long run.",
+          "judgementSpoken": "On point one, leaving Northern forces inside the South weakened Saigon's survival long term.",
           "boost": [
             "Suburban Paris villa talks",
             "Thieu hated Oct draft",
@@ -1814,9 +1814,9 @@
             "591 US POWs freed"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, the 1973 Paris Peace Agreement ordered a ceasefire, pulled out remaining US troops inside sixty days, and freed 591 American prisoners of war.",
+          "spoken": "Second, the Paris Peace Agreement, signed 27 January 1973, sealed a 60-day US troop exit and freed 591 US prisoners of war, or POWs.",
           "judgementLine": "Ended US combat — left fragile truce behind",
-          "judgementSpoken": "The treaty rescued American troops and prisoners, yet never delivered lasting Vietnamese peace.",
+          "judgementSpoken": "On point two, the treaty brought soldiers home yet never secured lasting Vietnamese peace.",
           "boost": [
             "Majestic Hotel signing",
             "Last troops 29 Mar 1973",
@@ -1849,9 +1849,9 @@
             "War Powers Act (1973)"
           ],
           "color": "#FB7185",
-          "spoken": "Third, huge economic and human costs — 58,220 dead, 168 billion dollars spent, and high inflation — pushed Congress to block future undeclared wars via the 1973 War Powers Act.",
+          "spoken": "Third, economic and human costs hit 58,220 dead, 300,000 hurt, and a 168 billion dollar war bill, driving the 1973 War Powers Act.",
           "judgementLine": "Drained cash and halted presidential power",
-          "judgementSpoken": "Crushing bills and Watergate made lawmakers shut the door on returning to Vietnam.",
+          "judgementSpoken": "Most crucially, point three, crushing bills and public exhaustion stopped lawmakers backing further combat.",
           "boost": [
             "Great Society cash drained",
             "PTSD hit returning troops",
@@ -1881,7 +1881,7 @@
         "winningNodeIndex": 2,
         "headline": "Economic & Human Costs Forced Exit",
         "sub": "Talks wrote terms — exhaustion forced peace",
-        "introSpoken": "Verdict: crushing human and economic costs made ending the war unavoidable — here's why.",
+        "introSpoken": "Verdict: economic and human costs forced exit. Let's weigh all three.",
         "counter": "Kissinger's secret 1972 concession broke the deadlock fastest by letting North Vietnamese troops stay."
       }
     },
@@ -1904,9 +1904,9 @@
             "1M+ died, never quit"
           ],
           "color": "#38BDF8",
-          "spoken": "First, strengths of North Vietnam included steady Russian and Chinese support, clever Vietcong tactics, and the Ho Chi Minh Trail keeping weapons flowing despite heavy bombing.",
+          "spoken": "First, strengths of North Vietnam included Russian and Chinese support, Vietcong tactics, and the Ho Chi Minh Trail, as over one million died yet never quit.",
           "judgementLine": "Fought for home with unbeatable resolve",
-          "judgementSpoken": "Dedicated fighters backed by powerful allies simply outlasted American willpower.",
+          "judgementSpoken": "Most crucially, point one, determined fighters backed by superpower allies simply outlasted American willpower.",
           "boost": [
             "SAM missiles & artillery",
             "One million dead, never quit",
@@ -1939,9 +1939,9 @@
             "Corrupt Saigon regime"
           ],
           "color": "#F59E0B",
-          "spoken": "Second, weaknesses of the US armed forces and the failure of US tactics — short draft tours, village burnings, and corrupt Saigon allies — turned rural peasants against America.",
+          "spoken": "Second, weaknesses of the US armed forces and the failure of US tactics mixed 12-month rookie tours, brutal raids, and a corrupt Saigon regime alienating peasants.",
           "judgementLine": "Firepower ruined villages without winning trust",
-          "judgementSpoken": "Rookie rotations, fragile morale, and harsh raids broke the fight inside South Vietnam.",
+          "judgementSpoken": "On point two, rookie rotations and fragile morale hollowed out American fighting effectiveness.",
           "boost": [
             "Heroin & fragging morale",
             "Aid stolen, black market",
@@ -1974,9 +1974,9 @@
             "Congress cut Saigon aid"
           ],
           "color": "#FB7185",
-          "spoken": "Third, the impact of opposition to the war in the USA broke home support after TV scenes, My Lai, and Kent State, pushing Congress to slash Saigon funding.",
+          "spoken": "Third, the impact of opposition to the war in the USA grew after 58,220 war deaths, TV, My Lai, and Kent State, until Congress cut Saigon aid.",
           "judgementLine": "Cut money and will needed to keep fighting",
-          "judgementSpoken": "Losing public backing at home stopped presidents from ever sending troops back.",
+          "judgementSpoken": "On point three, collapsing public backing left presidents unable to sustain the long fight.",
           "boost": [
             "High inflation & deficits",
             "Watergate hit White House",
@@ -2006,7 +2006,7 @@
         "winningNodeIndex": 0,
         "headline": "North's Resolve Beat US Stay Power",
         "sub": "Home protests ended aid — Hanoi refused to quit",
-        "introSpoken": "Verdict: North Vietnam's strengths and resolve were the biggest cause of US failure — here's why.",
+        "introSpoken": "Verdict: the North's resolve beat US stay power. Let's weigh all three.",
         "counter": "Opposition in the USA mattered most because Congress cut Saigon's aid and barred any US return."
       }
     }

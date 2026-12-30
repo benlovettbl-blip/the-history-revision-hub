@@ -231,6 +231,8 @@ function applyTtsPronunciations(text = '') {
     .replace(/£118,840\b/g, 'one hundred and eighteen thousand eight hundred and forty pounds')
     .replace(/\bminute\s+books\b/gi, 'minit books')
     .replace(/\bminute\s+book\b/gi, 'minit book')
+    .replace(/\bAske['’]s\b/g, 'Ask’s')
+    .replace(/\bAske\b/g, 'Ask')
     // Paper 1 Crime & Punishment confirmed override (Chirp 3 read German W -> "Vergild" on lesson_1_1 pilot listen)
     .replace(/\bWergild\b/g, 'Were-gild')
     .replace(/\bwergild\b/g, 'were-gild')
@@ -263,6 +265,11 @@ function applyTtsPronunciations(text = '') {
     // Wave 2 Book-First v2 comma-number overrides (crime_punishment)
     .replace(/\b13,319\b/g, 'thirteen thousand three hundred and nineteen')
     .replace(/\b1,200\b/g, 'twelve hundred')
+    // Wave 3 Book-First v2 comma-number overrides (ASN, American West, Henry VIII, USA)
+    .replace(/\b7,500\b/g, 'seven thousand five hundred')
+    .replace(/\b2,500\b/g, 'two thousand five hundred')
+    .replace(/\b118,840\b/g, 'one hundred and eighteen thousand eight hundred and forty')
+    .replace(/\b58,220\b/g, 'fifty-eight thousand two hundred and twenty')
     // Speak "c1850" as "circa 1850" instead of spelling "C"
     .replace(/\bc(\d{4})\b/g, 'circa $1');
 }
