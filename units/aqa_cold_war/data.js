@@ -3540,8 +3540,8 @@ export default {
           "question": "How did the Marshall Plan deepen the Cold War inside Germany by 1948?",
           "questionHeading": "How did the Marshall Plan deepen the Cold War inside Germany by 1948?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Nowhere did the Cold War clash between Marshall Aid and Soviet control cut sharper than inside divided Germany. Britain, France, and the USA merged their western zones economically and poured Marshall dollars into rebuilding West German factories, homes, and West Berlin’s devastated streets.</p>\n<p><span class=\"para-ref\">[5.2]</span> By spring 1948, shop windows in western Germany were beginning to refill while Soviet-occupied eastern Germany still endured rationing and dismantled railways. Alarmed by a booming capitalist magnet growing inside his zone, Stalin searched for a lever to halt Western unification—fixing his gaze directly on vulnerable West Berlin.</p>",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Nowhere did the Cold War clash between Marshall Aid and Soviet control cut sharper than inside divided Germany. Britain, France, and the USA merged their western zones economically and poured Marshall dollars into rebuilding West German factories, homes, and West Berlin’s devastated streets.</p>\n<p><span class=\"para-ref\">[5.2]</span> By spring 1948, shop windows in western Germany were beginning to refill while Soviet-occupied eastern Germany still endured rationing and dismantled railways. Alarmed by a booming capitalist magnet growing inside his zone, Stalin searched for a lever to halt Western unification—fixing his gaze directly on vulnerable West Berlin.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Nowhere did the Cold War clash between <strong>Marshall Aid</strong> and Soviet control cut sharper than inside divided Germany. Britain, France, and the USA united their western zones through Bizonia and later Trizonia. They poured Marshall dollars into rebuilding West German factories, homes, and West Berlin’s streets, then launched the new <strong>Deutschmark</strong> currency in June 1948.</p>\n<p><span class=\"para-ref\">[5.2]</span> By summer 1948, shop windows in western Germany refilled rapidly while Soviet-occupied eastern Germany endured harsh rationing and dismantled railways. Alarmed by a booming capitalist magnet growing inside his zone, Stalin condemned the currency reform as a hostile plot. Searching for leverage to halt Western unification, he fixed his gaze directly on vulnerable West Berlin.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Nowhere did the Cold War clash between <strong>Marshall Aid</strong> and Soviet control cut sharper than inside divided Germany. Britain, France, and the USA united their western zones through Bizonia and later Trizonia. They poured Marshall dollars into rebuilding West German factories, homes, and West Berlin’s streets, then launched the new <strong>Deutschmark</strong> currency in June 1948.</p>\n<p><span class=\"para-ref\">[5.2]</span> By summer 1948, shop windows in western Germany refilled rapidly while Soviet-occupied eastern Germany endured harsh rationing and dismantled railways. Alarmed by a booming capitalist magnet growing inside his zone, Stalin condemned the currency reform as a hostile plot. Searching for leverage to halt Western unification, he fixed his gaze directly on vulnerable West Berlin.</p>",
           "level_4": "By pouring Marshall Aid into western Germany while Stalin stripped machinery from his eastern zone, Western recovery contrasted starkly with Soviet rationing—pushing Stalin toward the June 1948 Berlin Blockade.",
           "prose_hash": "7cb49fdae7",
           "image": "/images/aqa_cold_war/l03_s3_marshall_plan_berlin_poster_1949.jpg",
@@ -3630,7 +3630,7 @@ export default {
           "trigger": "Marshall Aid poured into West Berlin and western zones, deepening Germany’s split.",
           "desc": "West German recovery • divided Europe • dollar diplomacy • Berlin flashpoint",
           "connective": "Set the stage for Stalin’s desperate attempt to choke West Berlin in June 1948.",
-          "prose_hash": "7cb49fdae7",
+          "prose_hash": "c800386302",
           "heading": "How did the Marshall Plan deepen the Cold War inside Germany by 1948?"
         }
       ],
@@ -3701,7 +3701,7 @@ export default {
             "desc": "West German recovery • divided Europe • dollar diplomacy • Berlin flashpoint",
             "connective": "Set the stage for Stalin’s desperate attempt to choke West Berlin in June 1948.",
             "question": "How did the Marshall Plan deepen the Cold War inside Germany by 1948?",
-            "prose_hash": "7cb49fdae7"
+            "prose_hash": "c800386302"
           }
         ]
       },
@@ -6405,8 +6405,8 @@ export default {
           "question": "Why did Korea’s split along the 38th Parallel spark tension by 1950?",
           "questionHeading": "Why did Korea’s split along the 38th Parallel spark tension by 1950?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Like Germany, Korea had been split temporarily along the 38th Parallel after Japan’s 1945 defeat. In the North, Moscow backed hardline communist ruler Kim Il-sung; in the South, Washington backed authoritarian anti-communist Syngman Rhee. Both leaders openly vowed to reunite Korea under their own rule.</p>\n<p><span class=\"para-ref\">[2.2]</span> By early 1950, Kim Il-sung begged Stalin for permission to attack. Secretary of State Dean Acheson had left Korea off America’s Pacific defence perimeter. Boosted by that signal and Mao’s victory in China, Stalin supplied North Korean tanks while warning Kim not to expect Soviet troops.</p>",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Like Germany, Korea had been split temporarily along the 38th Parallel after Japan’s 1945 defeat. In the North, Moscow backed hardline communist ruler Kim Il-sung; in the South, Washington backed authoritarian anti-communist Syngman Rhee. Both leaders openly vowed to reunite Korea under their own rule.</p>\n<p><span class=\"para-ref\">[2.2]</span> By early 1950, Kim Il-sung begged Stalin for permission to attack. Secretary of State Dean Acheson had left Korea off America’s Pacific defence perimeter. Boosted by that signal and Mao’s victory in China, Stalin supplied North Korean tanks while warning Kim not to expect Soviet troops.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Like Germany, Korea was divided along the <strong>38th Parallel</strong> after Japan’s 1945 defeat. Moscow backed communist ruler Kim Il-sung in the North, while Washington supported anti-communist Syngman Rhee in the South. Both leaders vowed to reunite Korea by force, and border raids multiplied after US and Soviet troops withdrew in 1949.</p>\n<p><span class=\"para-ref\">[2.2]</span> By early 1950, Kim Il-sung begged Stalin for permission to invade. Secretary of State Dean Acheson had omitted Korea from America’s <strong>Pacific defence perimeter</strong>. Encouraged by that speech and Mao’s victory in China, Stalin supplied weapons without Soviet troops. On <strong>25 June 1950</strong>, North Korean armies crossed south behind Soviet T-34 tanks.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Like Germany, Korea was divided along the <strong>38th Parallel</strong> after Japan’s 1945 defeat. Moscow backed communist ruler Kim Il-sung in the North, while Washington supported anti-communist Syngman Rhee in the South. Both leaders vowed to reunite Korea by force, and border raids multiplied after US and Soviet troops withdrew in 1949.</p>\n<p><span class=\"para-ref\">[2.2]</span> By early 1950, Kim Il-sung begged Stalin for permission to invade. Secretary of State Dean Acheson had omitted Korea from America’s <strong>Pacific defence perimeter</strong>. Encouraged by that speech and Mao’s victory in China, Stalin supplied weapons without Soviet troops. On <strong>25 June 1950</strong>, North Korean armies crossed south behind Soviet T-34 tanks.</p>",
           "level_4": "Temporary 1945 occupation lines left Kim Il-sung’s Soviet-backed communist North facing Syngman Rhee’s US-backed South across the 38th Parallel; when US Secretary Acheson omitted Korea from America’s defensive perimeter, Kim persuaded Stalin to back invasion.",
           "prose_hash": "90e869113d",
           "image": "/images/aqa_cold_war/atlas/aqa_cold_war_era_2_asia_korea_vietnam_1949_1960.svg",
@@ -6509,7 +6509,7 @@ export default {
               }
             ],
             "discussion_prompt": "Was Truman right to cross the 38th Parallel in October 1950, or should he have stopped at containment?",
-            "prose_hash": "a7104f566e15"
+            "prose_hash": "db68b61695ee"
           },
           "theme_heading": "The 1953 Armistice & Global Impact",
           "act_title": "The 1953 Armistice & Global Impact"
@@ -6545,7 +6545,7 @@ export default {
           "trigger": "Post-war Korea was split at the 38th Parallel between rival Soviet and US zones.",
           "desc": "38th Parallel • Kim Il-sung • Syngman Rhee • Asian Cold War map",
           "connective": "Created two armed Korean states determined to reunite the peninsula by force.",
-          "prose_hash": "90e869113d",
+          "prose_hash": "301ff003bd",
           "heading": "Why did Korea’s split along the 38th Parallel spark tension by 1950?"
         },
         {
@@ -6625,7 +6625,7 @@ export default {
             "desc": "38th Parallel • Kim Il-sung • Syngman Rhee • Asian Cold War map",
             "connective": "Created two armed Korean states determined to reunite the peninsula by force.",
             "question": "Why did Korea’s split along the 38th Parallel spark tension by 1950?",
-            "prose_hash": "90e869113d"
+            "prose_hash": "301ff003bd"
           },
           {
             "step": 3,
@@ -9361,8 +9361,8 @@ export default {
           "question": "How did ICBMs and Polaris submarines change the nuclear Arms Race?",
           "questionHeading": "How did ICBMs and Polaris submarines change the nuclear Arms Race?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Until the mid-1950s, nuclear weapons depended on slow bombers taking hours to cross oceans. Everything changed in August 1957 when Soviet engineers tested the first Intercontinental Ballistic Missile—<strong>ICBMs</strong> crossing the globe in thirty minutes. Warning times shrank overnight inside the <strong>nuclear Arms Race</strong>.</p>\n<p><span class=\"para-ref\">[3.2]</span> Washington fielded Minuteman land rockets alongside <strong>Polaris</strong> missiles launched from submerged nuclear submarines in 1960. Because submarines hid underwater, second-strike nuclear retaliation was guaranteed. Neither superpower could strike first without Mutually Assured Destruction (MAD), guaranteeing total destruction on both sides.</p>",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Until the mid-1950s, nuclear weapons depended on slow bombers taking hours to cross oceans. Everything changed in August 1957 when Soviet engineers tested the first Intercontinental Ballistic Missile—<strong>ICBMs</strong> crossing the globe in thirty minutes. Warning times shrank overnight inside the <strong>nuclear Arms Race</strong>.</p>\n<p><span class=\"para-ref\">[3.2]</span> Washington fielded Minuteman land rockets alongside <strong>Polaris</strong> missiles launched from submerged nuclear submarines in 1960. Because submarines hid underwater, second-strike nuclear retaliation was guaranteed. Neither superpower could strike first without Mutually Assured Destruction (MAD), guaranteeing total destruction on both sides.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Until the mid-1950s, nuclear delivery relied on slow bombers like America’s B-52 taking hours to cross oceans. Everything changed in August 1957 when Soviet engineers tested the first Intercontinental Ballistic Missile. These <strong>ICBMs</strong> crossed the globe in thirty minutes, shrinking warning times overnight inside the <strong>nuclear Arms Race</strong> and sparking fierce US missile gap fears.</p>\n<p><span class=\"para-ref\">[3.2]</span> Alarmed by Soviet rockets, Washington boosted defence spending sharply. It fielded Minuteman land missiles alongside <strong>Polaris</strong> rockets fired from submerged nuclear submarines in 1960. Hidden underwater, Polaris guaranteed second-strike nuclear retaliation. Neither superpower could strike first without triggering Mutually Assured Destruction (MAD), guaranteeing total ruin on both sides.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Until the mid-1950s, nuclear delivery relied on slow bombers like America’s B-52 taking hours to cross oceans. Everything changed in August 1957 when Soviet engineers tested the first Intercontinental Ballistic Missile. These <strong>ICBMs</strong> crossed the globe in thirty minutes, shrinking warning times overnight inside the <strong>nuclear Arms Race</strong> and sparking fierce US missile gap fears.</p>\n<p><span class=\"para-ref\">[3.2]</span> Alarmed by Soviet rockets, Washington boosted defence spending sharply. It fielded Minuteman land missiles alongside <strong>Polaris</strong> rockets fired from submerged nuclear submarines in 1960. Hidden underwater, Polaris guaranteed second-strike nuclear retaliation. Neither superpower could strike first without triggering Mutually Assured Destruction (MAD), guaranteeing total ruin on both sides.</p>",
           "level_4": "Intercontinental ballistic missiles (ICBMs) could strike across continents in thirty minutes, while US Polaris submarines hid nuclear missiles under Arctic ice—creating Mutually Assured Destruction (MAD), where neither side could survive launching first.",
           "prose_hash": "0396cbd602",
           "concept_widget": {
@@ -9389,7 +9389,7 @@ export default {
             "title": "From Slow Bombers to Mutually Assured Destruction",
             "placement": "stage",
             "continuity_anchor": "Despite faster missiles, nuclear deterrence held: neither side could strike first without Mutually Assured Destruction (MAD).",
-            "prose_hash": "0396cbd60273"
+            "prose_hash": "9f5d9dc39268"
           },
           "theme_heading": "ICBMs, Polaris & Mutually Assured Destruction",
           "act_title": "ICBMs, Polaris & Mutually Assured Destruction"
@@ -9404,8 +9404,8 @@ export default {
           "question": "Why did Sputnik (1957) and Yuri Gagarin (1961) shock the Western world?",
           "questionHeading": "Why did Sputnik (1957) and Yuri Gagarin (1961) shock the Western world?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Rocket science turned the skies into the Cold War’s brightest propaganda arena: the <strong>Space Race</strong>. On 4 October <strong>1957</strong>, Soviet designer Sergei Korolev launched <strong>Sputnik</strong>, a metal sphere broadcasting radio beeps every ninety-six minutes. Americans panicked because the rocket lifting Sputnik could also launch nuclear ICBMs at US cities.</p>\n<p><span class=\"para-ref\">[4.2]</span> Moscow pressed its lead relentlessly. On 12 April <strong>1961</strong>, Soviet pilot <strong>Yuri Gagarin</strong> became the first human in space aboard Vostok 1. In 1963, Valentina Tereshkova became the first woman in orbit, giving Khrushchev loud bragging rights.</p>",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Rocket science turned the skies into the Cold War’s brightest propaganda arena: the <strong>Space Race</strong>. On 4 October <strong>1957</strong>, Soviet designer Sergei Korolev launched <strong>Sputnik</strong>, a metal sphere broadcasting radio beeps every ninety-six minutes. Americans panicked because the rocket lifting Sputnik could also launch nuclear ICBMs at US cities.</p>\n<p><span class=\"para-ref\">[4.2]</span> Moscow pressed its lead relentlessly. On 12 April <strong>1961</strong>, Soviet pilot <strong>Yuri Gagarin</strong> became the first human in space aboard Vostok 1. In 1963, Valentina Tereshkova became the first woman in orbit, giving Khrushchev loud bragging rights.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Rocket science turned space into the Cold War’s brightest propaganda contest: the <strong>Space Race</strong>. On 4 October 1957, designer Sergei Korolev launched <strong>Sputnik</strong>, beeping every ninety-six minutes overhead. One month later, Sputnik 2 carried the dog <strong>Laika</strong> into orbit as Earth’s first living space traveller. Shocked Americans feared Soviet rockets could carry nuclear ICBMs, creating NASA in 1958.</p>\n<p><span class=\"para-ref\">[4.2]</span> Moscow pressed its advantage relentlessly for years. On 12 April 1961, Soviet pilot <strong>Yuri Gagarin</strong> became the first human in space aboard Vostok 1. Two years later in 1963, Valentina Tereshkova became the first woman in orbit, giving Khrushchev dramatic global bragging rights over rival American presidents.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Rocket science turned space into the Cold War’s brightest propaganda contest: the <strong>Space Race</strong>. On 4 October 1957, designer Sergei Korolev launched <strong>Sputnik</strong>, beeping every ninety-six minutes overhead. One month later, Sputnik 2 carried the dog <strong>Laika</strong> into orbit as Earth’s first living space traveller. Shocked Americans feared Soviet rockets could carry nuclear ICBMs, creating NASA in 1958.</p>\n<p><span class=\"para-ref\">[4.2]</span> Moscow pressed its advantage relentlessly for years. On 12 April 1961, Soviet pilot <strong>Yuri Gagarin</strong> became the first human in space aboard Vostok 1. Two years later in 1963, Valentina Tereshkova became the first woman in orbit, giving Khrushchev dramatic global bragging rights over rival American presidents.</p>",
           "level_4": "Launching Sputnik (1957) atop an ICBM rocket proved the USSR could reach American skies, while Yuri Gagarin (1961)—followed by Valentina Tereshkova in 1963—celebrated communist science worldwide and humiliated Washington.",
           "prose_hash": "9c04639a25",
           "image": "/images/aqa_cold_war/l07_b4_sputnik_1_1957.jpg",
@@ -9497,7 +9497,7 @@ export default {
           "trigger": "ICBMs and Polaris nuclear submarines cut warning times from hours to minutes.",
           "desc": "ICBMs • Polaris • nuclear Arms Race • Mutually Assured Destruction",
           "connective": "Made any nuclear first strike suicidal under Mutually Assured Destruction (MAD).",
-          "prose_hash": "0396cbd602",
+          "prose_hash": "9f5d9dc392",
           "heading": "How did ICBMs and Polaris submarines change the nuclear Arms Race?"
         },
         {
@@ -9513,7 +9513,7 @@ export default {
           "trigger": "Sputnik (1957) and Yuri Gagarin (1961) handed Moscow stunning early Space Race wins.",
           "desc": "Space Race • Sputnik (1957) • Yuri Gagarin (1961) • Valentina Tereshkova",
           "connective": "Proved Soviet rocket power in orbit and terrified Americans about missile superiority.",
-          "prose_hash": "9c04639a25",
+          "prose_hash": "33a22c3695",
           "heading": "Why did Sputnik (1957) and Yuri Gagarin (1961) shock the Western world?"
         },
         {
@@ -9574,7 +9574,7 @@ export default {
             "desc": "ICBMs • Polaris • nuclear Arms Race • Mutually Assured Destruction",
             "connective": "Made any nuclear first strike suicidal under Mutually Assured Destruction (MAD).",
             "question": "How did ICBMs and Polaris submarines change the nuclear Arms Race?",
-            "prose_hash": "0396cbd602"
+            "prose_hash": "9f5d9dc392"
           },
           {
             "step": 4,
@@ -9587,7 +9587,7 @@ export default {
             "desc": "Space Race • Sputnik (1957) • Yuri Gagarin (1961) • Valentina Tereshkova",
             "connective": "Proved Soviet rocket power in orbit and terrified Americans about missile superiority.",
             "question": "Why did Sputnik (1957) and Yuri Gagarin (1961) shock the Western world?",
-            "prose_hash": "9c04639a25"
+            "prose_hash": "33a22c3695"
           },
           {
             "step": 5,
@@ -10089,15 +10089,15 @@ export default {
           "tier": "schema",
           "question": "Why did early Soviet space breakthroughs trigger massive American scientific and financial mobilisation?",
           "options": [
-            "Soviet rockets able to launch capsules threatened cities, spurring the Apollo Moon race",
+            "Soviet rockets could carry nuclear ICBMs, creating NASA and the Apollo Moon race",
             "Soviet astronauts landed on the Moon in 1961 while American bombers stayed grounded",
             "Vostok flights cut NASA budgets as Congress preferred investing purely in submarine missiles",
             "Korolev’s death in 1966 persuaded Washington to cancel Apollo landings before 1970"
           ],
-          "answer": "Soviet rockets able to launch capsules threatened cities, spurring the Apollo Moon race",
+          "answer": "Soviet rockets could carry nuclear ICBMs, creating NASA and the Apollo Moon race",
           "explanation": "Sputnik and Yuri Gagarin exposed missile danger and humiliated Washington, spurring $25 billion for Apollo’s 1969 Moon landing.",
           "q": "Why did early Soviet space breakthroughs trigger massive American scientific and financial mobilisation?",
-          "a": "Soviet rockets able to launch capsules threatened cities, spurring the Apollo Moon race"
+          "a": "Soviet rockets could carry nuclear ICBMs, creating NASA and the Apollo Moon race"
         },
         {
           "id": "aqa_cold_war_l7_q15",
@@ -11330,7 +11330,7 @@ export default {
             "stage": 4,
             "tier": "schema",
             "question": "Why did early Soviet space breakthroughs trigger massive American scientific and financial mobilisation?",
-            "answer": "Soviet rockets able to launch capsules threatened cities, spurring the Apollo Moon race",
+            "answer": "Soviet rockets could carry nuclear ICBMs, creating NASA and the Apollo Moon race",
             "explanation": "Sputnik and Yuri Gagarin exposed missile danger and humiliated Washington, spurring $25 billion for Apollo’s 1969 Moon landing."
           }
         ]

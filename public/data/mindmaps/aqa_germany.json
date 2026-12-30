@@ -2308,6 +2308,15 @@
                         "stageIndex": 4,
                         "searchTerm": "White Rose group",
                         "gloss": "Stauffenberg’s July 1944 bomb missed Hitler, triggering 5,000 executions and keeping Hitler in power until 1945."
+                      },
+                      {
+                        "id": "kt3_4_s2_c3_t3",
+                        "tier": 5,
+                        "label": "Kreisau Circle & Beck: Post-Nazi plans",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "Kreisau Circle",
+                        "gloss": "Civilian and military resistance circle linked to Beck, Moltke, and July 1944 plotters."
                       }
                     ]
                   }

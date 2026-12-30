@@ -368,6 +368,15 @@
                         "stageIndex": 3,
                         "searchTerm": "HMS Dreadnought",
                         "gloss": "Turned battleship construction into a bitter public contest (29–17) that soured British opinion."
+                      },
+                      {
+                        "id": "kt1_2_s2_c2_t_2ps",
+                        "tier": 5,
+                        "label": "Two-Power Standard vs Tirpitz laws",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "Two-Power Standard",
+                        "gloss": "British naval policy aiming to exceed the next two rival fleets combined."
                       }
                     ]
                   },
@@ -977,6 +986,15 @@
                         "stageIndex": 4,
                         "searchTerm": "trench stalemate",
                         "gloss": "Ended mobile warfare and condemned Europe to nearly four years of trench deadlock."
+                      },
+                      {
+                        "id": "kt2_1_s2_c3_t_1ypres",
+                        "tier": 5,
+                        "label": "First Battle of Ypres (Oct–Nov 1914)",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "First Battle of Ypres",
+                        "gloss": "Autumn 1914 battle ending the Race to the Sea and locking the Western Front."
                       }
                     ]
                   }
@@ -1251,6 +1269,15 @@
                         "stageIndex": 1,
                         "searchTerm": "Battle of the Somme",
                         "gloss": "Exposed deadly flaws in British artillery planning and inexperienced volunteer tactics."
+                      },
+                      {
+                        "id": "kt2_3_s1_c2_t_bh",
+                        "tier": 5,
+                        "label": "1 Jul 1916: 57k losses & Beaumont-Hamel",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "Beaumont-Hamel",
+                        "gloss": "Opening day of the Somme with devastating losses including the Newfoundland Regiment."
                       }
                     ]
                   }

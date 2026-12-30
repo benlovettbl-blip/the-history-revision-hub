@@ -2113,8 +2113,8 @@
           "content": "“(39) No free man shall be seized or imprisoned, or stripped of his rights or possessions, or outlawed or exiled, except by the lawful judgement of his equals or by the law of the land. (40) To no one will we sell, to no one deny or delay right or justice. (61) The barons shall choose twenty-five barons of the kingdom to keep the peace and seize our castles if we offend.”",
           "question": "Why did Clauses 39 and 40 of Magna Carta endure for centuries as symbols of lawful justice, while Clause 61 almost guaranteed immediate civil war in 1215?",
           "model_answer": "Clauses 39 and 40 promised every free man lawful trial and justice free from royal bribery, laying a lasting check on arbitrary power. By contrast, Clause 61 empowered twenty-five barons to seize royal castles by force, pushing King John to seek papal annulment within weeks.",
-          "context": "In 1216 and 1225, William Marshal kept Clauses 39 and 40 almost word-for-word while permanently removing Clause 61.",
-          "source_context": "In 1216 and 1225, William Marshal kept Clauses 39 and 40 almost word-for-word while permanently removing Clause 61.",
+          "context": "In 1216 and 1225, William Marshal kept Clauses 39 and 40 almost word-for-word while permanently removing Clause 61. Clause 39’s ban on unlawful imprisonment later anchored the principle of habeas corpus in English law.",
+          "source_context": "In 1216 and 1225, William Marshal kept Clauses 39 and 40 almost word-for-word while permanently removing Clause 61. Clause 39’s ban on unlawful imprisonment later anchored the principle of habeas corpus in English law.",
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_2_sA.mp3",
@@ -6824,7 +6824,7 @@
           "heading": "Stage 4: Forging the New Model Army (1645)",
           "date": "Feb 1645",
           "title": "The New Model Army",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Three years of indecisive battles between amateur county militias frustrated energetic Parliamentarian commanders like <strong>Oliver Cromwell</strong>. Amateur aristocratic generals hesitated to crush their own king decisively. In February 1645, MPs passed the Self-Denying Ordinance removing peers and created a national, taxpayer-funded standing force: the <strong>New Model Army</strong>.</p><p><span class=\"para-ref\">[4.2]</span> Led by Captain-General <strong>Thomas Fairfax</strong> and cavalry chief Cromwell, the 22,000-strong army transformed warfare. Soldiers received regular red-coat pay and strict discipline against looting. Promotion followed merit rather than noble birth, creating \"plain russet-coated captains\" who fiercely debated politics around campfires.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Three years of indecisive clashes between amateur county militias frustrated energetic commanders like <strong>Oliver Cromwell</strong>. Wealthy aristocratic generals hesitated to crush their own king decisively. In February 1645, the <strong>Long Parliament</strong> passed the Self-Denying Ordinance removing peers and created a national standing army funded by regular taxation: the <strong>New Model Army</strong>.</p><p><span class=\"para-ref\">[4.2]</span> Led by Captain-General <strong>Thomas Fairfax</strong> and cavalry chief Cromwell, the 22,000-strong force transformed English warfare. Soldiers received strict military drill, regular red-coat pay, and tight bans against reckless looting. Promotion followed battle merit and ability rather than noble family birth, creating determined \"plain russet-coated captains\" who fiercely debated politics around campfires.</p>",
           "concept_widget": {
             "placement": "stage",
             "layout": "domino",
@@ -6855,7 +6855,7 @@
             "discussion_prompt": "Was Charles I’s failure in the Civil War caused more by his religious policies in Scotland or by the discipline of the New Model Army?"
           },
           "prose_hash": "952a9654bf",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Three years of indecisive battles between amateur county militias frustrated energetic Parliamentarian commanders like <strong>Oliver Cromwell</strong>. Amateur aristocratic generals hesitated to crush their own king decisively. In February 1645, MPs passed the Self-Denying Ordinance removing peers and created a national, taxpayer-funded standing force: the <strong>New Model Army</strong>.</p><p><span class=\"para-ref\">[4.2]</span> Led by Captain-General <strong>Thomas Fairfax</strong> and cavalry chief Cromwell, the 22,000-strong army transformed warfare. Soldiers received regular red-coat pay and strict discipline against looting. Promotion followed merit rather than noble birth, creating \"plain russet-coated captains\" who fiercely debated politics around campfires.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Three years of indecisive clashes between amateur county militias frustrated energetic commanders like <strong>Oliver Cromwell</strong>. Wealthy aristocratic generals hesitated to crush their own king decisively. In February 1645, the <strong>Long Parliament</strong> passed the Self-Denying Ordinance removing peers and created a national standing army funded by regular taxation: the <strong>New Model Army</strong>.</p><p><span class=\"para-ref\">[4.2]</span> Led by Captain-General <strong>Thomas Fairfax</strong> and cavalry chief Cromwell, the 22,000-strong force transformed English warfare. Soldiers received strict military drill, regular red-coat pay, and tight bans against reckless looting. Promotion followed battle merit and ability rather than noble family birth, creating determined \"plain russet-coated captains\" who fiercely debated politics around campfires.</p>",
           "pair_bridge": "Parliamentary tax ordinance vs Fairfax command portrait",
           "theme_heading": "The New Model Army",
           "act_title": "The New Model Army"
@@ -6866,12 +6866,12 @@
           "heading": "Stage 5: Triumph at Naseby (June 1645–1646)",
           "date": "1645–1646",
           "title": "Naseby Breaks Charles I",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Four months after formation, the New Model Army faced Charles I’s veteran Cavaliers at the <strong>Battle of Naseby</strong> on 14 June 1645. While Prince Rupert’s horse rode off plundering baggage wagons, Cromwell’s disciplined <strong>Ironside</strong> cavalry smashed the exposed royal infantry centre.</p><p><span class=\"para-ref\">[5.2]</span> Parliament captured secret royal papers plotting to hire Catholic Irish and foreign troops, ruining moderate sympathy overnight. By May 1646, Charles surrendered to the Scottish army rather than face Westminster. This left victorious MPs and their fiercely politicised red-coat army arguing over supreme power.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Four months after formation, the New Model Army faced Charles I’s veteran Cavaliers at the <strong>Battle of Naseby</strong> on 14 June 1645. While Prince Rupert’s horse chased baggage wagons recklessly, Cromwell’s disciplined <strong>Ironside</strong> cavalry smashed the exposed royal infantry centre, deciding the First Civil War decisively on the field.</p><p><span class=\"para-ref\">[5.2]</span> Parliament also captured secret royal papers plotting to hire Catholic Irish and foreign soldiers. Publishing these shocking letters as <em>The King’s Cabinet Opened</em> ruined moderate public sympathy for Charles overnight. By May 1646, Charles surrendered to the Scottish army rather than face Westminster, leaving victorious MPs and fiercely politicised soldiers debating supreme power.</p>",
           "image": "/images/aqa_power_people/l06_b5_naseby_battlefield.jpg",
           "image_alt": "Rolling open countryside ridge at Naseby, Northamptonshire, site of the New Model Army’s decisive June 1645 victory",
           "caption": "Naseby battlefield ridge in Northamptonshire—where Cromwell and Fairfax’s New Model Army broke Charles I’s main field army in June 1645 (CC BY-SA).",
           "prose_hash": "8a5c159259",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Four months after formation, the New Model Army faced Charles I’s veteran Cavaliers at the <strong>Battle of Naseby</strong> on 14 June 1645. While Prince Rupert’s horse rode off plundering baggage wagons, Cromwell’s disciplined <strong>Ironside</strong> cavalry smashed the exposed royal infantry centre.</p><p><span class=\"para-ref\">[5.2]</span> Parliament captured secret royal papers plotting to hire Catholic Irish and foreign troops, ruining moderate sympathy overnight. By May 1646, Charles surrendered to the Scottish army rather than face Westminster. This left victorious MPs and their fiercely politicised red-coat army arguing over supreme power.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Four months after formation, the New Model Army faced Charles I’s veteran Cavaliers at the <strong>Battle of Naseby</strong> on 14 June 1645. While Prince Rupert’s horse chased baggage wagons recklessly, Cromwell’s disciplined <strong>Ironside</strong> cavalry smashed the exposed royal infantry centre, deciding the First Civil War decisively on the field.</p><p><span class=\"para-ref\">[5.2]</span> Parliament also captured secret royal papers plotting to hire Catholic Irish and foreign soldiers. Publishing these shocking letters as <em>The King’s Cabinet Opened</em> ruined moderate public sympathy for Charles overnight. By May 1646, Charles surrendered to the Scottish army rather than face Westminster, leaving victorious MPs and fiercely politicised soldiers debating supreme power.</p>",
           "theme_heading": "Naseby Breaks Charles I",
           "act_title": "Naseby Breaks Charles I"
         }
@@ -6946,7 +6946,7 @@
           "connective": "Four months later",
           "level_4": "Passing the 1645 Self-Denying Ordinance forged Britain’s first merit-promoted national red-coat army under Fairfax and Cromwell.",
           "spec_focus": "Creation and ethos of the New Model Army.",
-          "prose_hash": "952a9654bf",
+          "prose_hash": "f91b0c9faf",
           "heading": "What made Parliament’s 1645 New Model Army revolutionary?"
         },
         {
@@ -6964,7 +6964,7 @@
           "connective": "With the King defeated",
           "level_4": "Naseby destroyed Charles’s military power while capturing secret letters seeking foreign armies, leaving an empowered New Model Army holding Britain’s fate.",
           "spec_focus": "Naseby victory and the New Model Army’s political rise (1645–46).",
-          "prose_hash": "8a5c159259",
+          "prose_hash": "3f972101be",
           "heading": "How did victory at Naseby (1645) reshape power by 1646?"
         }
       ],
@@ -7955,7 +7955,7 @@
             "summary": "Created in 1645 under Fairfax and Cromwell, the New Model Army combined regular red-coat pay, strict discipline, and merit promotion instead of noble titles.",
             "connective": "Four months later",
             "paraRef": "[4.1]–[4.2]",
-            "prose_hash": "952a9654bf"
+            "prose_hash": "f91b0c9faf"
           },
           {
             "step": 5,
@@ -7968,7 +7968,7 @@
             "summary": "Cromwell’s Ironsides crushed Charles I at Naseby (June 1645), capturing secret royal letters and forcing Charles to surrender to Scots by 1646.",
             "connective": "With the King defeated",
             "paraRef": "[5.1]–[5.2]",
-            "prose_hash": "8a5c159259"
+            "prose_hash": "3f972101be"
           }
         ]
       },
@@ -8025,12 +8025,12 @@
           "heading": "Stage 2: Diggers, Quakers & Crushed Radicals (1649)",
           "date": "1648–1649",
           "title": "Diggers & Radical Backlash",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Even bolder groups blossomed while war raged. In April 1649, former cloth merchant <strong>Gerrard Winstanley</strong> led peaceful <strong>Diggers</strong> onto common land at St George’s Hill, Surrey, farming crops without landlords or rent. Meanwhile, <strong>Quakers</strong> led by George Fox rejected priests, tithes, and removing hats before judges—inviting women and labourers to preach.</p><p><span class=\"para-ref\">[2.2]</span> Fearing anarchy across English property, Cromwell and Fairfax crushed radical challenges quickly. When Leveller regiments mutinied in May 1649, Cromwell shot three ringleaders at Burford churchyard, while local landowners burned Digger huts. Working-class democracy stalled yet left enduring egalitarian ideas.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Even bolder groups emerged while civil war raged. In April 1649, cloth merchant <strong>Gerrard Winstanley</strong> led peaceful <strong>Diggers</strong> onto St George’s Hill, Surrey, farming common land collectively without landlords or rent. Going further than political Levellers, they demanded shared ownership. Meanwhile, <strong>Quakers</strong> under George Fox rejected priests, tithes, and hats, inviting women and labourers to preach.</p><p><span class=\"para-ref\">[2.2]</span> Fearing social anarchy across English property, Cromwell and Fairfax crushed radical threats quickly. When Leveller regiments mutinied in May 1649, Cromwell executed three ringleaders at Burford churchyard, while local gentry burned Digger huts. Grassroots democracy stalled for generations yet left enduring ideas of equality and liberty.</p>",
           "image": "/images/aqa_power_people/l07_b2_levellers_manifesto_1649.jpg",
           "image_alt": "Printed 1649 title page of A Manifestation from Lieutenant Col. John Lilburne and others imprisoned in the Tower, styled Levellers",
           "caption": "1649 Levellers Manifestation issued by John Lilburne from the Tower of London—demanding accountable republican democracy (Public Domain).",
           "prose_hash": "d00949260c",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Even bolder groups blossomed while war raged. In April 1649, former cloth merchant <strong>Gerrard Winstanley</strong> led peaceful <strong>Diggers</strong> onto common land at St George’s Hill, Surrey, farming crops without landlords or rent. Meanwhile, <strong>Quakers</strong> led by George Fox rejected priests, tithes, and removing hats before judges—inviting women and labourers to preach.</p><p><span class=\"para-ref\">[2.2]</span> Fearing anarchy across English property, Cromwell and Fairfax crushed radical challenges quickly. When Leveller regiments mutinied in May 1649, Cromwell shot three ringleaders at Burford churchyard, while local landowners burned Digger huts. Working-class democracy stalled yet left enduring egalitarian ideas.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Even bolder groups emerged while civil war raged. In April 1649, cloth merchant <strong>Gerrard Winstanley</strong> led peaceful <strong>Diggers</strong> onto St George’s Hill, Surrey, farming common land collectively without landlords or rent. Going further than political Levellers, they demanded shared ownership. Meanwhile, <strong>Quakers</strong> under George Fox rejected priests, tithes, and hats, inviting women and labourers to preach.</p><p><span class=\"para-ref\">[2.2]</span> Fearing social anarchy across English property, Cromwell and Fairfax crushed radical threats quickly. When Leveller regiments mutinied in May 1649, Cromwell executed three ringleaders at Burford churchyard, while local gentry burned Digger huts. Grassroots democracy stalled for generations yet left enduring ideas of equality and liberty.</p>",
           "pair_bridge": "Digger common land vs women’s Leveller petition",
           "theme_heading": "Diggers & Radical Backlash",
           "act_title": "Diggers & Radical Backlash"
@@ -8085,12 +8085,12 @@
           "heading": "Stage 4: Cromwell & the Commonwealth (1649–1660)",
           "date": "1649–1660",
           "title": "Oliver Cromwell’s Republic",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Abolishing monarchy and the House of Lords, England became a <strong>Commonwealth</strong> republic under <strong>Oliver Cromwell</strong>. After crushing royalists ruthlessly in Ireland and Scotland, Cromwell dismissed corrupt Rump MPs at gunpoint in April 1653. He roared, \"You have sat too long for any good you have been doing!\"</p><p><span class=\"para-ref\">[4.2]</span> Named <strong>Lord Protector</strong> under Britain’s first written constitution, Cromwell allowed Protestant freedom and welcomed Jewish families back after 350 years. Yet unpopular Puritan <strong>Major-Generals</strong> who closed theatres and banned Christmas bred deep anger. When Cromwell died in 1658, MPs restored Charles II in 1660.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Abolishing monarchy and Lords, England became a <strong>Commonwealth</strong> republic under <strong>Oliver Cromwell</strong>. After crushing royalists in Ireland and Scotland, impatient Cromwell expelled corrupt Rump MPs at gunpoint in April 1653. He roared, \"You have sat too long for any good you have been doing!\" Named <strong>Lord Protector</strong> under Britain’s first written constitution, he welcomed Jewish families back after 350 years.</p><p><span class=\"para-ref\">[4.2]</span> Yet Puritan <strong>Major-Generals</strong> closing theatres and banning Christmas angered citizens deeply. After Cromwell died in 1658, MPs restored Charles II in 1660. Decades later, the 1688–89 Glorious Revolution brought William of Orange under the <strong>1689 Bill of Rights</strong>, firmly cementing constitutional monarchy beneath Parliament’s lasting authority.</p>",
           "image": "/images/aqa_power_people/l07_b4_execution_charles_i.jpg",
           "image_alt": "Contemporary 1649 Dutch engraving depicting the execution of King Charles I outside Whitehall Banqueting House",
           "caption": "Beheading of Charles I outside Whitehall on 30 January 1649—abolishing the monarchy for eleven years under the Commonwealth (Public Domain).",
           "prose_hash": "0d3858c55a",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Abolishing monarchy and the House of Lords, England became a <strong>Commonwealth</strong> republic under <strong>Oliver Cromwell</strong>. After crushing royalists ruthlessly in Ireland and Scotland, Cromwell dismissed corrupt Rump MPs at gunpoint in April 1653. He roared, \"You have sat too long for any good you have been doing!\"</p><p><span class=\"para-ref\">[4.2]</span> Named <strong>Lord Protector</strong> under Britain’s first written constitution, Cromwell allowed Protestant freedom and welcomed Jewish families back after 350 years. Yet unpopular Puritan <strong>Major-Generals</strong> who closed theatres and banned Christmas bred deep anger. When Cromwell died in 1658, MPs restored Charles II in 1660.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Abolishing monarchy and Lords, England became a <strong>Commonwealth</strong> republic under <strong>Oliver Cromwell</strong>. After crushing royalists in Ireland and Scotland, impatient Cromwell expelled corrupt Rump MPs at gunpoint in April 1653. He roared, \"You have sat too long for any good you have been doing!\" Named <strong>Lord Protector</strong> under Britain’s first written constitution, he welcomed Jewish families back after 350 years.</p><p><span class=\"para-ref\">[4.2]</span> Yet Puritan <strong>Major-Generals</strong> closing theatres and banning Christmas angered citizens deeply. After Cromwell died in 1658, MPs restored Charles II in 1660. Decades later, the 1688–89 Glorious Revolution brought William of Orange under the <strong>1689 Bill of Rights</strong>, firmly cementing constitutional monarchy beneath Parliament’s lasting authority.</p>",
           "plate_tabs": [
             {
               "label": "Cromwell",
@@ -8155,7 +8155,7 @@
           "connective": "Meanwhile with the King",
           "level_4": "While Diggers and Quakers challenged private property and class deference, Cromwell executed Leveller mutineers at Burford in May 1649 to prevent social anarchy.",
           "spec_focus": "Diggers, Quakers, and suppression of political radicalism.",
-          "prose_hash": "d00949260c",
+          "prose_hash": "ddc73c5e0f",
           "heading": "How far did Diggers go in 1649, and why did Cromwell crush them?"
         },
         {
@@ -8191,7 +8191,7 @@
           "connective": "Judging 1646 to 1689",
           "level_4": "Under Cromwell’s Commonwealth and Protectorate, Britain experimented with a written constitution yet disliked military Major-Generals, enabling 1660 Restoration.",
           "spec_focus": "Oliver Cromwell and the Commonwealth (1649–1660).",
-          "prose_hash": "0d3858c55a",
+          "prose_hash": "94944cea17",
           "heading": "How did Oliver Cromwell govern Britain during the Commonwealth?"
         },
         {
@@ -9174,7 +9174,7 @@
             "summary": "Winstanley’s Diggers farmed common Surrey land rent-free while Quakers rejected hierarchy, before Cromwell crushed Levellers at Burford to protect property.",
             "connective": "Meanwhile with the King",
             "paraRef": "[2.1]–[2.2]",
-            "prose_hash": "d00949260c"
+            "prose_hash": "ddc73c5e0f"
           },
           {
             "step": 3,
@@ -9200,7 +9200,7 @@
             "summary": "Abolishing kingship for a Commonwealth, Lord Protector Cromwell allowed Protestant tolerance yet alienated people under strict Puritan Major-Generals until 1660 Restoration.",
             "connective": "Judging 1646 to 1689",
             "paraRef": "[4.1]–[4.2]",
-            "prose_hash": "0d3858c55a"
+            "prose_hash": "94944cea17"
           },
           {
             "step": 5,
@@ -9285,12 +9285,12 @@
           "heading": "Stage 3: Lexington to Common Sense (1775–1776)",
           "date": "1775–1776",
           "title": "From Protest to War",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Fighting broke out in April 1775 at <strong>Lexington and Concord</strong> when redcoats marched to seize colonial gunpowder stores. Yet even then, most American leaders hoped to reconcile with George III while ditching Parliament’s taxes. Everything shifted thanks to immigrant English corset-maker and writer <strong>Thomas Paine</strong>.</p><p><span class=\"para-ref\">[3.2]</span> Published in January 1776, Paine’s pamphlet <em>Common Sense</em> sold 120,000 copies in three months in simple English. Mocking \"crowned ruffians\", Paine broke loyalty to George III and urged total independence. Meanwhile, enslaved Black poet <strong>Phillis Wheatley</strong> questioned Patriots preaching freedom while owning enslaved families.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Fighting erupted in April 1775 at <strong>Lexington and Concord</strong> when redcoats marched to seize colonial gunpowder stores. Yet most colonial leaders still hoped to reconcile with George III while ending Parliament’s taxes. When the king rejected their peaceful <strong>Olive Branch Petition</strong>, anger sharpened rapidly. Immigrant corset-maker and writer <strong>Thomas Paine</strong> turned hesitation into revolution.</p><p><span class=\"para-ref\">[3.2]</span> Published in January 1776, Paine’s pamphlet <em>Common Sense</em> sold 120,000 copies in three months using simple English. Mocking \"crowned ruffians\", Paine broke loyalty to George III and urged total independence. Meanwhile, enslaved Black poet <strong>Phillis Wheatley</strong> exposed Patriot hypocrisy for preaching liberty while holding enslaved families in chains.</p>",
           "image": "/images/aqa_power_people/l08_b3_boston_tea_party_1773.jpg",
           "image_alt": "1789 engraving showing American Patriots throwing chests of East India tea from British merchant ships into Boston Harbour",
           "caption": "The December 1773 Boston Tea Party—turning tea monopoly protests into direct confrontation with George III’s government (Public Domain).",
           "prose_hash": "554b931cff",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Fighting broke out in April 1775 at <strong>Lexington and Concord</strong> when redcoats marched to seize colonial gunpowder stores. Yet even then, most American leaders hoped to reconcile with George III while ditching Parliament’s taxes. Everything shifted thanks to immigrant English corset-maker and writer <strong>Thomas Paine</strong>.</p><p><span class=\"para-ref\">[3.2]</span> Published in January 1776, Paine’s pamphlet <em>Common Sense</em> sold 120,000 copies in three months in simple English. Mocking \"crowned ruffians\", Paine broke loyalty to George III and urged total independence. Meanwhile, enslaved Black poet <strong>Phillis Wheatley</strong> questioned Patriots preaching freedom while owning enslaved families.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Fighting erupted in April 1775 at <strong>Lexington and Concord</strong> when redcoats marched to seize colonial gunpowder stores. Yet most colonial leaders still hoped to reconcile with George III while ending Parliament’s taxes. When the king rejected their peaceful <strong>Olive Branch Petition</strong>, anger sharpened rapidly. Immigrant corset-maker and writer <strong>Thomas Paine</strong> turned hesitation into revolution.</p><p><span class=\"para-ref\">[3.2]</span> Published in January 1776, Paine’s pamphlet <em>Common Sense</em> sold 120,000 copies in three months using simple English. Mocking \"crowned ruffians\", Paine broke loyalty to George III and urged total independence. Meanwhile, enslaved Black poet <strong>Phillis Wheatley</strong> exposed Patriot hypocrisy for preaching liberty while holding enslaved families in chains.</p>",
           "theme_heading": "From Protest to War",
           "act_title": "From Protest to War"
         },
@@ -9300,12 +9300,12 @@
           "heading": "Stage 4: Declaration & Loss of America (1776–1783)",
           "date": "1776–1783",
           "title": "Independence & Paris Treaty",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> On <strong>4 July 1776</strong>, Congress adopted Thomas Jefferson’s <strong>Declaration of Independence</strong>. It proclaimed unalienable rights to \"Life, Liberty, and the Pursuit of Happiness\" even while southern slavery survived. General <strong>George Washington</strong> endured harsh winters until France and Spain joined America after Saratoga.</p><p><span class=\"para-ref\">[4.2]</span> Trapped between Washington’s Continental troops and French warships, Lord Cornwallis surrendered at <strong>Yorktown</strong> in October 1781. Britain officially recognised the thirteen independent United States under the <strong>1783 Treaty of Paris</strong>, delivering the greatest blow to British imperial pride and royal prestige in the eighteenth century.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> On <strong>4 July 1776</strong>, Congress adopted Thomas Jefferson’s <strong>Declaration of Independence</strong>. It proclaimed unalienable rights to \"Life, Liberty, and the Pursuit of Happiness\", though southern slavery remained untouched. General <strong>George Washington</strong> kept Continental troops fighting through bitter winters until victory at Saratoga in 1777 drew France and Spain into war, sending French and Spanish armies against Britain.</p><p><span class=\"para-ref\">[4.2]</span> Trapped between Washington’s army and French warships, Lord Cornwallis surrendered at <strong>Yorktown</strong> in October 1781. Prime Minister Lord North resigned in 1782, and Britain recognised thirteen independent states under the <strong>1783 Treaty of Paris</strong>. That humiliating defeat undermined royal prestige and inspired British parliamentary reformers demanding fairer representation.</p>",
           "image": "/images/aqa_power_people/l08_b5_thomas_paine_common_sense.jpg",
           "image_alt": "Title page of Thomas Paine’s 1776 political pamphlet Common Sense demanding American independence and republican rule",
           "caption": "Thomas Paine’s 1776 Common Sense—120,000 copies sold in three months, shattering colonial loyalty to King George III (Public Domain).",
           "prose_hash": "dc3f67ec72",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> On <strong>4 July 1776</strong>, Congress adopted Thomas Jefferson’s <strong>Declaration of Independence</strong>. It proclaimed unalienable rights to \"Life, Liberty, and the Pursuit of Happiness\" even while southern slavery survived. General <strong>George Washington</strong> endured harsh winters until France and Spain joined America after Saratoga.</p><p><span class=\"para-ref\">[4.2]</span> Trapped between Washington’s Continental troops and French warships, Lord Cornwallis surrendered at <strong>Yorktown</strong> in October 1781. Britain officially recognised the thirteen independent United States under the <strong>1783 Treaty of Paris</strong>, delivering the greatest blow to British imperial pride and royal prestige in the eighteenth century.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> On <strong>4 July 1776</strong>, Congress adopted Thomas Jefferson’s <strong>Declaration of Independence</strong>. It proclaimed unalienable rights to \"Life, Liberty, and the Pursuit of Happiness\", though southern slavery remained untouched. General <strong>George Washington</strong> kept Continental troops fighting through bitter winters until victory at Saratoga in 1777 drew France and Spain into war, sending French and Spanish armies against Britain.</p><p><span class=\"para-ref\">[4.2]</span> Trapped between Washington’s army and French warships, Lord Cornwallis surrendered at <strong>Yorktown</strong> in October 1781. Prime Minister Lord North resigned in 1782, and Britain recognised thirteen independent states under the <strong>1783 Treaty of Paris</strong>. That humiliating defeat undermined royal prestige and inspired British parliamentary reformers demanding fairer representation.</p>",
           "theme_heading": "Independence & Paris Treaty",
           "act_title": "Independence & Paris Treaty"
         },
@@ -9398,7 +9398,7 @@
           "connective": "Backed by Paine’s ideas",
           "level_4": "Lexington fighting paired with Thomas Paine’s bestselling 1776 Common Sense shattered loyalty to George III and justified full American independence.",
           "spec_focus": "Communication, ideas, and escalation to independence.",
-          "prose_hash": "554b931cff",
+          "prose_hash": "738bf80c52",
           "heading": "How did Lexington and Thomas Paine’s Common Sense spark independence?"
         },
         {
@@ -9416,7 +9416,7 @@
           "connective": "Back inside Britain",
           "level_4": "Proclaiming natural rights on 4 July 1776, Washington’s Continental Army and French intervention sealed Britain’s 1781 Yorktown defeat and 1783 peace.",
           "spec_focus": "War, alliance, and independence outcome (1776–83).",
-          "prose_hash": "dc3f67ec72",
+          "prose_hash": "ec810929a9",
           "heading": "How did the colonies win independence by the 1783 Treaty of Paris?"
         },
         {
@@ -10414,7 +10414,7 @@
             "summary": "After 1775 skirmishes at Lexington, English writer Thomas Paine’s Common Sense sold 120,000 copies in 1776 urging colonists to reject King George III completely.",
             "connective": "Backed by Paine’s ideas",
             "paraRef": "[3.1]–[3.2]",
-            "prose_hash": "554b931cff"
+            "prose_hash": "738bf80c52"
           },
           {
             "step": 4,
@@ -10427,7 +10427,7 @@
             "summary": "Following the 1776 Declaration of Independence, Washington’s troops plus French allies forced Cornwallis’s 1781 Yorktown surrender and 1783 Treaty of Paris.",
             "connective": "Back inside Britain",
             "paraRef": "[4.1]–[4.2]",
-            "prose_hash": "dc3f67ec72"
+            "prose_hash": "ec810929a9"
           },
           {
             "step": 5,
@@ -11743,7 +11743,7 @@
           "heading": "Stage 2: Six Points & Divided Tactics (1838–1842)",
           "date": "1838–1842",
           "title": "Moral vs Physical Force",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Mass support surged behind the Charter’s <strong>Six Points</strong>: universal male votes, secret ballots, ending MP property rules, paying MPs, equal seats, and annual Parliaments. Crucially, Chartist leaders split furiously over <strong>actions</strong>, fighting over strategy while governments braced quietly.</p><p><span class=\"para-ref\">[2.2]</span> William Lovett’s <strong>Moral Force</strong> wing relied strictly on orderly petitions and temperance halls to persuade MPs peacefully. By contrast, Irish orator <strong>Feargus O’Connor</strong> ran the 50,000-copy weekly <em>Northern Star</em> newspaper read aloud in pubs. He preached <strong>Physical Force</strong>, warning MPs \"peaceably if we may, forcibly if we must\" if petitions failed.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Chartism grew from the London Working Men’s Association of 1836. It demanded the <strong>Six Points</strong>: universal male votes, secret ballots, ending MP property rules, paying MPs, equal seats, and annual Parliaments. Yet Chartist leaders split bitterly over <strong>actions</strong> and tactics while nervous ministers watched growing crowds closely.</p><p><span class=\"para-ref\">[2.2]</span> William Lovett’s <strong>Moral Force</strong> wing relied strictly on orderly petitions and temperance halls to persuade MPs peacefully. By contrast, Irish orator <strong>Feargus O’Connor</strong> ran the 50,000-copy weekly <em>Northern Star</em> read aloud in pubs and torchlight rallies. He preached <strong>Physical Force</strong>, warning MPs \"peaceably if we may, forcibly if we must\" if petitions failed.</p>",
           "image": "/images/aqa_power_people/l10_b2_national_charter_assoc.jpg",
           "image_alt": "Original printed membership card of the National Charter Association listing all six points of the People’s Charter",
           "caption": "National Charter Association membership card setting out all Six Points of the Charter (\"Truth is our Guide\", Public Domain).",
@@ -11777,7 +11777,7 @@
             "discussion_prompt": "Did Chartism look more like a failure or a triumph by 1918 when five of its Six Points stood in British statute law?"
           },
           "prose_hash": "3acd097284",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Mass support surged behind the Charter’s <strong>Six Points</strong>: universal male votes, secret ballots, ending MP property rules, paying MPs, equal seats, and annual Parliaments. Crucially, Chartist leaders split furiously over <strong>actions</strong>, fighting over strategy while governments braced quietly.</p><p><span class=\"para-ref\">[2.2]</span> William Lovett’s <strong>Moral Force</strong> wing relied strictly on orderly petitions and temperance halls to persuade MPs peacefully. By contrast, Irish orator <strong>Feargus O’Connor</strong> ran the 50,000-copy weekly <em>Northern Star</em> newspaper read aloud in pubs. He preached <strong>Physical Force</strong>, warning MPs \"peaceably if we may, forcibly if we must\" if petitions failed.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Chartism grew from the London Working Men’s Association of 1836. It demanded the <strong>Six Points</strong>: universal male votes, secret ballots, ending MP property rules, paying MPs, equal seats, and annual Parliaments. Yet Chartist leaders split bitterly over <strong>actions</strong> and tactics while nervous ministers watched growing crowds closely.</p><p><span class=\"para-ref\">[2.2]</span> William Lovett’s <strong>Moral Force</strong> wing relied strictly on orderly petitions and temperance halls to persuade MPs peacefully. By contrast, Irish orator <strong>Feargus O’Connor</strong> ran the 50,000-copy weekly <em>Northern Star</em> read aloud in pubs and torchlight rallies. He preached <strong>Physical Force</strong>, warning MPs \"peaceably if we may, forcibly if we must\" if petitions failed.</p>",
           "theme_heading": "Moral vs Physical Force",
           "act_title": "Moral vs Physical Force"
         },
@@ -11815,9 +11815,9 @@
           "heading": "Stage 5: Short-Term Collapse & Lasting Impact (1850s–1918)",
           "date": "1850s–1918",
           "title": "Short & Long-Term Impact",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> In the short term, Chartism collapsed quickly after 1848. Divided tactics between Moral and Physical Force combined with 1850s Victorian prosperity and O’Connor’s failed Land Plan to sap energy. Peel and Russell’s rail-deployed troops defeated every petition without passing one point in the 1840s.</p><p><span class=\"para-ref\">[5.2]</span> Yet Chartism’s long-term <strong>impact</strong> was transformative. It united millions of working-class men and women nationwide across cheap newspapers and disciplined organising, teaching MPs that factory grievances would not vanish. Between 1858 and 1918, Parliament enacted <strong>five of the Six Points</strong>, including the 1872 secret ballot.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> In the short term, Chartism collapsed quickly after 1848. Bitter splits between Moral and Physical Force combined with 1850s Victorian prosperity and O’Connor’s failed Land Plan to drain momentum. Peel and Russell’s rail-deployed troops defeated every mass petition during the 1840s without granting a single Chartist demand immediately.</p><p><span class=\"para-ref\">[5.2]</span> Yet Chartism’s long-term <strong>impact</strong> proved transformative. Cheap newspapers and disciplined national organisation taught MPs that working-class grievances would not fade. Between 1858 and 1918, Parliament enacted <strong>five of the Six Points</strong>, including the 1867 and 1884 Reform Acts, the 1872 secret ballot, and 1911 payment of MPs. Only annual Parliaments was never adopted.</p>",
           "prose_hash": "73756a48eb",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> In the short term, Chartism collapsed quickly after 1848. Divided tactics between Moral and Physical Force combined with 1850s Victorian prosperity and O’Connor’s failed Land Plan to sap energy. Peel and Russell’s rail-deployed troops defeated every petition without passing one point in the 1840s.</p><p><span class=\"para-ref\">[5.2]</span> Yet Chartism’s long-term <strong>impact</strong> was transformative. It united millions of working-class men and women nationwide across cheap newspapers and disciplined organising, teaching MPs that factory grievances would not vanish. Between 1858 and 1918, Parliament enacted <strong>five of the Six Points</strong>, including the 1872 secret ballot.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> In the short term, Chartism collapsed quickly after 1848. Bitter splits between Moral and Physical Force combined with 1850s Victorian prosperity and O’Connor’s failed Land Plan to drain momentum. Peel and Russell’s rail-deployed troops defeated every mass petition during the 1840s without granting a single Chartist demand immediately.</p><p><span class=\"para-ref\">[5.2]</span> Yet Chartism’s long-term <strong>impact</strong> proved transformative. Cheap newspapers and disciplined national organisation taught MPs that working-class grievances would not fade. Between 1858 and 1918, Parliament enacted <strong>five of the Six Points</strong>, including the 1867 and 1884 Reform Acts, the 1872 secret ballot, and 1911 payment of MPs. Only annual Parliaments was never adopted.</p>",
           "theme_heading": "Short & Long-Term Impact",
           "act_title": "Short & Long-Term Impact"
         }
@@ -11856,7 +11856,7 @@
           "connective": "When petitions met mockery",
           "level_4": "United behind the 1838 Six Points, Chartists nevertheless weakened themselves by clashing over William Lovett’s peaceful Moral Force versus O’Connor’s Physical Force threats.",
           "spec_focus": "Chartist aims and tactical divisions.",
-          "prose_hash": "3acd097284",
+          "prose_hash": "ced22eb761",
           "heading": "What were the Six Points, and how did Chartists split on tactics?"
         },
         {
@@ -11910,7 +11910,7 @@
           "connective": "Over the next seventy years",
           "level_4": "Though defeated in the 1840s by tactical splits, state policing, and rising 1850s wages, five of Chartism’s Six Points became British law between 1858 and 1918.",
           "spec_focus": "Short and long-term impact of Chartism.",
-          "prose_hash": "73756a48eb",
+          "prose_hash": "3e847110a2",
           "heading": "Why did Chartism fail by 1850 yet win five of six points by 1918?"
         }
       ],
@@ -12874,7 +12874,7 @@
             "summary": "Chartists campaigned for Six Points (manhood vote, secret ballot, MP pay, equal seats, no property limit, annual polls) yet split between Moral and Physical Force.",
             "connective": "When petitions met mockery",
             "paraRef": "[2.1]–[2.2]",
-            "prose_hash": "3acd097284"
+            "prose_hash": "ced22eb761"
           },
           {
             "step": 3,
@@ -12913,7 +12913,7 @@
             "summary": "Short-term divisions and 1850s prosperity ended Chartist rallies, yet mass organising laid foundations for five of six Chartist Points becoming law by 1918.",
             "connective": "Over the next seventy years",
             "paraRef": "[5.1]–[5.2]",
-            "prose_hash": "73756a48eb"
+            "prose_hash": "3e847110a2"
           }
         ]
       },
@@ -16668,7 +16668,7 @@
           "heading": "Stage 5: Political Breakthroughs & Unfinished Gaps (1979–Present)",
           "date": "1979–Present",
           "title": "Top Offices & Remaining Gaps",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Political milestones accelerated rapidly after 1979. <strong>Margaret Thatcher</strong> became Britain’s first female Prime Minister in 1979, and <strong>Betty Boothroyd</strong> became the first female Commons Speaker in 1992. Hundreds of women MPs entered Westminster after 1997 while women reached fifty percent of university graduates.</p><p><span class=\"para-ref\">[5.2]</span> Yet historians caution progress remained uneven during the late second half of the 20th century and beyond. Employers re-labelled female care, retail, and cleaning jobs into lower grades to sidestep equal pay. Costly childcare also forced many mothers into part-time shifts, leaving pay and cultural gaps waiting to close.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Political milestones accelerated rapidly after 1979. <strong>Margaret Thatcher</strong> became Britain’s first female Prime Minister in 1979, and <strong>Betty Boothroyd</strong> became the first female Commons Speaker in 1992. Voters elected 120 women MPs to Westminster in 1997, while women soon reached fifty percent of university graduates nationwide.</p><p><span class=\"para-ref\">[5.2]</span> Yet historians judge progress uneven across the second half of the 20th century and beyond. Even after the <strong>2010 Equality Act</strong> strengthened legal rights, employers often graded female care, retail, and cleaning jobs lower to sidestep equal pay. Costly childcare also forced many mothers into part-time shifts, leaving senior corporate boardroom and pay gaps unresolved today.</p>",
           "image": "/images/aqa_power_people/l14_b4_betty_boothroyd.jpg",
           "caption": "Betty Boothroyd, who made history in 1992 as the first female Speaker of the House of Commons after 700 years of men holding the chair (CC BY 3.0).",
           "image_alt": "Portrait of former Speaker Baroness Betty Boothroyd smiling in Westminster",
@@ -16701,7 +16701,7 @@
             "discussion_prompt": "Did Parliament’s 1970–75 laws matter more for everyday women than famous \"firsts\" like Margaret Thatcher or Betty Boothroyd?"
           },
           "prose_hash": "a75869311d",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Political milestones accelerated rapidly after 1979. <strong>Margaret Thatcher</strong> became Britain’s first female Prime Minister in 1979, and <strong>Betty Boothroyd</strong> became the first female Commons Speaker in 1992. Hundreds of women MPs entered Westminster after 1997 while women reached fifty percent of university graduates.</p><p><span class=\"para-ref\">[5.2]</span> Yet historians caution progress remained uneven during the late second half of the 20th century and beyond. Employers re-labelled female care, retail, and cleaning jobs into lower grades to sidestep equal pay. Costly childcare also forced many mothers into part-time shifts, leaving pay and cultural gaps waiting to close.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Political milestones accelerated rapidly after 1979. <strong>Margaret Thatcher</strong> became Britain’s first female Prime Minister in 1979, and <strong>Betty Boothroyd</strong> became the first female Commons Speaker in 1992. Voters elected 120 women MPs to Westminster in 1997, while women soon reached fifty percent of university graduates nationwide.</p><p><span class=\"para-ref\">[5.2]</span> Yet historians judge progress uneven across the second half of the 20th century and beyond. Even after the <strong>2010 Equality Act</strong> strengthened legal rights, employers often graded female care, retail, and cleaning jobs lower to sidestep equal pay. Costly childcare also forced many mothers into part-time shifts, leaving senior corporate boardroom and pay gaps unresolved today.</p>",
           "theme_heading": "Top Offices & Remaining Gaps",
           "act_title": "Top Offices & Remaining Gaps"
         }
@@ -16794,7 +16794,7 @@
           "connective": "Looking overall at Part 4",
           "level_4": "Legal and constitutional ceilings broke decisively after 1970, yet unequal caring burdens and occupational segregation kept full economic parity incomplete.",
           "spec_focus": "Long-term impact and limits of gender equality by 2000.",
-          "prose_hash": "a75869311d",
+          "prose_hash": "9527ca8bad",
           "heading": "Why do historians judge female equality by 2000 as progress yet unfinished?"
         }
       ],
@@ -17751,7 +17751,7 @@
             "summary": "Women reached Downing Street, the Speaker’s chair, and universities, yet re-graded female care work and expensive childcare left genuine pay gaps.",
             "connective": "Looking overall at Part 4",
             "paraRef": "[5.1]–[5.2]",
-            "prose_hash": "a75869311d"
+            "prose_hash": "9527ca8bad"
           }
         ]
       },
@@ -18042,8 +18042,8 @@
           "question_type": "Cross-Referencing",
           "question": "How does Source A challenge Winston Churchill’s claims in The British Gazette during 1926?",
           "model_answer": "While Churchill’s British Gazette framed the strike as a revolutionary plot against Parliament, The British Worker insisted strikers strictly defended miners’ wages and peaceful order. Wilf Anderson’s grim account exposes the bitter human price once the TUC folded: six starving months ending in worse pay and longer underground shifts.",
-          "context": "Notice how peaceful TUC leaders worked hard to reassure middle-class readers—yet still lost the propaganda war.",
-          "source_context": "Notice how peaceful TUC leaders worked hard to reassure middle-class readers—yet still lost the propaganda war.",
+          "context": "Notice how peaceful TUC leaders worked hard to reassure middle-class readers—yet still lost the propaganda war. The strike followed the March 1926 Samuel Commission report, which recommended pay cuts and reorganisation rather than lasting subsidies.",
+          "source_context": "Notice how peaceful TUC leaders worked hard to reassure middle-class readers—yet still lost the propaganda war. The strike followed the March 1926 Samuel Commission report, which recommended pay cuts and reorganisation rather than lasting subsidies.",
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_15_sA.mp3",

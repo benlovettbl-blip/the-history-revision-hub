@@ -415,6 +415,21 @@ export default {
       "exam_distinction": "Keep focused on 1914–18 Eastern Front effects.",
       "entity_type": "person",
       "monogram": "NI"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ki_kemal",
+      "name": "Mustafa Kemal",
+      "role": "Ottoman Commander at Gallipoli",
+      "lifespan": "1881–1938",
+      "image": "/images/aqa_conflict_ww1/ki_mustafa_kemal.jpg",
+      "achievements": [
+        "Rallied the 57th Ottoman Infantry Regiment along the ridges above Anzac Cove in April 1915.",
+        "Directed decisive Ottoman counter-attacks containing British landings at Suvla Bay in August 1915."
+      ],
+      "significance": "His fierce leadership prevented Allied control of the Dardanelles and forged his later reputation as Atatürk.",
+      "exam_distinction": "Keep focused on his 1915 Gallipoli defence rather than post-1923 Turkish reforms.",
+      "entity_type": "person",
+      "monogram": "MK"
     }
   ],
   "lessons": [
@@ -10293,9 +10308,9 @@ export default {
           "question": "Why did Suvla Bay stall and force evacuation by January 1916?",
           "para_ref": "[5.1–5.2]",
           "text": "<p>[5.1] Determined commander <strong>Mustafa Kemal</strong> rallied Ottoman defence along the steep cliffs, ordering soldiers not to retreat a single step. Fresh British landings at <strong>Suvla Bay</strong> in August 1915 stalled rapidly through hesitant leadership, blistering heat, swarming flies, and outbreaks of dysentery, locking both armies inside cramped coastal trenches.</p><p>[5.2] Unable to climb Ottoman ridges as freezing winter storms lashed dugouts, British commanders quietly staged a skilful <strong>evacuation</strong> completed by January 1916—the cleanest phase of a failed campaign. Over 250,000 Allied and similar Ottoman casualties fell, ending Russia’s hope of easy Mediterranean supplies while forging lasting national pride.</p>",
-          "image": "/images/aqa_conflict_ww1/l02_b4_hms_neptune_1909.jpg",
-          "image_alt": "Launch of British Dreadnought battleship HMS Neptune down the Portsmouth slipway before watching crowds",
-          "caption": "Launch of British Dreadnought <em>HMS Neptune</em> at Portsmouth, 1909—symbolising the Royal Navy fleet guarding Atlantic convoys and North Sea lanes (Public Domain).",
+          "image": "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg",
+          "image_alt": "Allied and Anzac troops landing from rowing boats onto Anzac Cove beach beneath steep Gallipoli ridges, 25 April 1915",
+          "caption": "Allied and Anzac troops landing at Anzac Cove, Gallipoli, 25 April 1915—showing the exposed beaches and towering ridges that stalled the campaign (Public Domain, State Library of NSW).",
           "actor": "Mustafa Kemal & British Forces",
           "tag": "EVACUATION",
           "trigger": "Mustafa Kemal held the cliffs while heat, flies, dysentery, and winter storms trapped troops on narrow beaches.",
@@ -10534,28 +10549,28 @@ export default {
           "image": null,
           "image_alt": "",
           "caption": "",
-          "target_stage": 4,
+          "target_stage": 3,
           "studio_audio": "/audio/sources/igcse_edexcel_ww1/lesson_8_sD.mp3",
           "studio_voice_label": "German Admiral’s Argument for U-…"
         },
         {
           "id": "igcse_edexcel_ww1_l8_src_e",
           "letter": "E",
-          "title": "Merchant Ship Losses Table (1917)",
+          "title": "Mustafa Kemal’s Order at Chunuk Bair (25 April 1915)",
           "type": "text",
-          "provenance": "Compiled Allied shipping statistics showing monthly tons sunk before and after May 1917 convoys.",
-          "question_badge": "Source Inference",
-          "question": "What does Source E prove about the impact of the Allied convoy system?",
-          "model_answer": "Monthly losses plunged sharply from over 860,000 tons in April 1917 down to under 300,000 tons by autumn, proving armed escorts defeated the U-boat threat.",
-          "context": "Lloyd George personally pressed reluctant admirals to try escorted convoys.",
-          "class_discussion": "Why were some senior admirals slow to adopt convoys at first?",
-          "quote": "Feb 1917: 540,000 tons lost. April 1917: 860,000 tons lost. Oct 1917 (after convoys): 289,000 tons lost.",
+          "provenance": "Order issued by Lieutenant-Colonel Mustafa Kemal to the 57th Ottoman Infantry Regiment during the Anzac Cove landings, 25 April 1915.",
+          "question_badge": "Leadership & Turning Points",
+          "question": "Why did Mustafa Kemal’s order prove decisive on the first day of the Gallipoli landings?",
+          "model_answer": "Holding the steep ridges above Anzac Cove bought vital hours for Ottoman reinforcements to arrive, pinning Allied forces to narrow beaches for the entire campaign.",
+          "context": "Every soldier in the 57th Regiment was killed or wounded, yet their stand prevented Allied troops capturing the high ground overlooking the Dardanelles.",
+          "class_discussion": "Was Gallipoli lost mainly because of Ottoman determination or flawed Allied planning?",
+          "quote": "I do not order you to attack; I order you to die. In the time which passes until we die, other troops and commanders can come forward and take our places.",
           "image": null,
           "image_alt": "",
           "caption": "",
           "target_stage": 5,
           "studio_audio": "/audio/sources/igcse_edexcel_ww1/lesson_8_sE.mp3",
-          "studio_voice_label": "Merchant Ship Losses Table (1917)"
+          "studio_voice_label": "Mustafa Kemal’s Order at Chunuk…"
         }
       ],
       "vocab": [
@@ -11163,7 +11178,7 @@ export default {
               "Source A: 1916 German claim praising Jutland ship losses",
               "Source B: 1917 summary highlighting tight North Sea blockade"
             ],
-            "model": "<p>Extract C credits escorted convoys alone with securing Allied victory at sea during 1917–18. Evaluating that judgement through Sources A and B alongside wider naval history reveals convoys were essential in stopping British starvation—yet the war at sea was equally won by Jutland’s strategic grip and Britain’s crushing surface blockade.</p><p>Backing Extract C, unrestricted U-boat warfare nearly broke Britain in spring 1917, sinking over 860,000 tons during April alone until barely six weeks of grain remained. Prime Minister Lloyd George forced sceptical admirals to adopt escorted convoys backed by depth charges, aerial scouts, and incoming US destroyers. Monthly sinkings plunged rapidly, safeguarding two million American soldiers crossing safely to France in 1918.</p><p>However, Sources A and B expose the crucial second half of sea power missed by Extract C. Despite Germany’s propaganda boasting about Jutland’s tactical tally in Source A, Source B states the enduring outcome starkly: the High Seas Fleet remained bottled inside Wilhelmshaven, leaving “the North Sea blockade clamped tighter than ever”. Over four constant years, that blockade cut Germany off from Chilean nitrates, rubber, oil, and foreign grain—wrecking ammunition output and causing widespread civilian malnutrition.</p><p>Furthermore, German U-boat aggression itself backfired politically: sinking merchant vessels helped push the United States into war in April 1917, gifting Britain vast financial loans, shipbuilding muscle, and fresh Atlantic escorts.</p><p>Overall, I only partially agree with Extract C. Convoys saved Britain from losing the war at sea in 1917, yet Jutland’s strategic outcome and the suffocating surface blockade actively broke Germany’s capacity to keep fighting into late 1918. Together, blockade, convoys, and US naval entry formed a combined triumph. Together, surface command and escorted shipping achieved complementary dominance—starving Berlin’s war economy while keeping two million fresh Allied reinforcements flowing safely toward France. Evaluating both sources reveals Extract C captures half the triumph while overlooking the choking North Sea blockade crippling Germany continuously.</p>",
+            "model": "<p>Extract C credits escorted convoys alone with securing Allied victory at sea during 1917–18. Evaluating that judgement through Sources A and B alongside wider naval history reveals convoys were essential in stopping British starvation—yet the war at sea was equally won by Jutland’s strategic grip and Britain’s crushing surface blockade.</p><p>Backing Extract C, unrestricted U-boat warfare nearly broke Britain in spring 1917, sinking over 860,000 tons during April alone until barely six weeks of grain remained. Prime Minister Lloyd George forced sceptical admirals to adopt escorted convoys backed by depth charges, aerial scouts, and incoming US destroyers. Monthly sinkings plunged rapidly, safeguarding two million American soldiers crossing safely to France in 1918.</p><p>However, Sources A and B expose the crucial second half of sea power missed by Extract C. Despite Germany’s propaganda boasting about Jutland’s tactical tally in Source A, Source B states the enduring outcome starkly: Admiral Scheer’s High Seas Fleet fled Admiral Jellicoe and remained bottled inside Wilhelmshaven, leaving “the North Sea blockade clamped tighter than ever”. Over four constant years, that blockade cut Germany off from Chilean nitrates, rubber, oil, and foreign grain—wrecking ammunition output and causing widespread civilian malnutrition.</p><p>Furthermore, German U-boat aggression itself backfired politically: sinking merchant vessels helped push the United States into war in April 1917, gifting Britain vast financial loans, shipbuilding muscle, and fresh Atlantic escorts.</p><p>Overall, I only partially agree with Extract C. Convoys saved Britain from losing the war at sea in 1917, yet Jutland’s strategic outcome and the suffocating surface blockade actively broke Germany’s capacity to keep fighting into late 1918. Together, blockade, convoys, and US naval entry formed a combined triumph. Together, surface command and escorted shipping achieved complementary dominance—starving Berlin’s war economy while keeping two million fresh Allied reinforcements flowing safely toward France. Evaluating both sources reveals Extract C captures half the triumph while overlooking the choking North Sea blockade crippling Germany continuously.</p>",
             "model_tiers": {
               "tier_1": {
                 "title": "Level 1–2 Benchmark",
@@ -11178,7 +11193,7 @@ export default {
               "tier_3": {
                 "title": "Level 4 Top-Band Benchmark",
                 "score": "16/16",
-                "text": "<p>Extract C credits escorted convoys alone with securing Allied victory at sea during 1917–18. Evaluating that judgement through Sources A and B alongside wider naval history reveals convoys were essential in stopping British starvation—yet the war at sea was equally won by Jutland’s strategic grip and Britain’s crushing surface blockade.</p><p>Backing Extract C, unrestricted U-boat warfare nearly broke Britain in spring 1917, sinking over 860,000 tons during April alone until barely six weeks of grain remained. Prime Minister Lloyd George forced sceptical admirals to adopt escorted convoys backed by depth charges, aerial scouts, and incoming US destroyers. Monthly sinkings plunged rapidly, safeguarding two million American soldiers crossing safely to France in 1918.</p><p>However, Sources A and B expose the crucial second half of sea power missed by Extract C. Despite Germany’s propaganda boasting about Jutland’s tactical tally in Source A, Source B states the enduring outcome starkly: the High Seas Fleet remained bottled inside Wilhelmshaven, leaving “the North Sea blockade clamped tighter than ever”. Over four constant years, that blockade cut Germany off from Chilean nitrates, rubber, oil, and foreign grain—wrecking ammunition output and causing widespread civilian malnutrition.</p><p>Furthermore, German U-boat aggression itself backfired politically: sinking merchant vessels helped push the United States into war in April 1917, gifting Britain vast financial loans, shipbuilding muscle, and fresh Atlantic escorts.</p><p>Overall, I only partially agree with Extract C. Convoys saved Britain from losing the war at sea in 1917, yet Jutland’s strategic outcome and the suffocating surface blockade actively broke Germany’s capacity to keep fighting into late 1918. Together, blockade, convoys, and US naval entry formed a combined triumph. Together, surface command and escorted shipping achieved complementary dominance—starving Berlin’s war economy while keeping two million fresh Allied reinforcements flowing safely toward France. Evaluating both sources reveals Extract C captures half the triumph while overlooking the choking North Sea blockade crippling Germany continuously.</p>"
+                "text": "<p>Extract C credits escorted convoys alone with securing Allied victory at sea during 1917–18. Evaluating that judgement through Sources A and B alongside wider naval history reveals convoys were essential in stopping British starvation—yet the war at sea was equally won by Jutland’s strategic grip and Britain’s crushing surface blockade.</p><p>Backing Extract C, unrestricted U-boat warfare nearly broke Britain in spring 1917, sinking over 860,000 tons during April alone until barely six weeks of grain remained. Prime Minister Lloyd George forced sceptical admirals to adopt escorted convoys backed by depth charges, aerial scouts, and incoming US destroyers. Monthly sinkings plunged rapidly, safeguarding two million American soldiers crossing safely to France in 1918.</p><p>However, Sources A and B expose the crucial second half of sea power missed by Extract C. Despite Germany’s propaganda boasting about Jutland’s tactical tally in Source A, Source B states the enduring outcome starkly: Admiral Scheer’s High Seas Fleet fled Admiral Jellicoe and remained bottled inside Wilhelmshaven, leaving “the North Sea blockade clamped tighter than ever”. Over four constant years, that blockade cut Germany off from Chilean nitrates, rubber, oil, and foreign grain—wrecking ammunition output and causing widespread civilian malnutrition.</p><p>Furthermore, German U-boat aggression itself backfired politically: sinking merchant vessels helped push the United States into war in April 1917, gifting Britain vast financial loans, shipbuilding muscle, and fresh Atlantic escorts.</p><p>Overall, I only partially agree with Extract C. Convoys saved Britain from losing the war at sea in 1917, yet Jutland’s strategic outcome and the suffocating surface blockade actively broke Germany’s capacity to keep fighting into late 1918. Together, blockade, convoys, and US naval entry formed a combined triumph. Together, surface command and escorted shipping achieved complementary dominance—starving Berlin’s war economy while keeping two million fresh Allied reinforcements flowing safely toward France. Evaluating both sources reveals Extract C captures half the triumph while overlooking the choking North Sea blockade crippling Germany continuously.</p>"
               }
             },
             "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",

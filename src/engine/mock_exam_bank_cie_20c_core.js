@@ -1,8 +1,8 @@
-/**
- * Cambridge IGCSE History (0470/0977) — Option B Core (cie_20c_core)
- * Unseen Additional Practice Question Bank across Lessons 1–12.
- * Zero SPaG marks. Independent HistoryStep resource — not endorsed by Cambridge International Education.
- */
+/**
+ * Cambridge IGCSE History (0470/0977) — Option B Core (cie_20c_core)
+ * Unseen Additional Practice Question Bank across Lessons 1–12.
+ * Zero SPaG marks. Independent HistoryStep resource — not endorsed by Cambridge International Education.
+ */
 export const MOCK_BANK_CIE_20C_CORE = {
   "cie_20c_core": {
     "lesson_1": [
@@ -45,7 +45,7 @@ export const MOCK_BANK_CIE_20C_CORE = {
         },
         "pdfUrl": "/pdfs/mocks/cie_20c_core/cie_20c_core_mock_3_paper.pdf",
         "mockUrl": "/pdfs/mocks/cie_20c_core/cie_20c_core_mock_3_paper.pdf",
-        "examiner_tip": "Zero SPaG marks on Cambridge 0470/0977. Explain both sides clearly and finish with a direct, evidence-backed judgement."
+        "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 18 mins]: Explain BOTH sides (for and against “Clemenceau got most of what he wanted from the Treaty of Versailles”) and finish with a direct “how far” judgement weighing relative importance. Pair Versailles with the companion treaties of Saint-Germain, Neuilly, Trianon, Sèvres, and Lausanne when judging wider peace settlement fairness. One-sided answers cap at 6/10; zero SPaG."
       }
     ],
     "lesson_2": [
@@ -88,7 +88,7 @@ export const MOCK_BANK_CIE_20C_CORE = {
         },
         "pdfUrl": "/pdfs/mocks/cie_20c_core/cie_20c_core_mock_3_paper.pdf",
         "mockUrl": "/pdfs/mocks/cie_20c_core/cie_20c_core_mock_3_paper.pdf",
-        "examiner_tip": "Zero SPaG marks on Cambridge 0470/0977. Explain both sides clearly and finish with a direct, evidence-backed judgement."
+        "examiner_tip": "Cambridge 0470 Paper 2 Q5 [9m • 20 mins]: Explicitly sort sources by letter into those that SUPPORT and those that CHALLENGE the hypothesis, quoting briefly and testing reliability/context. Deploy the companion post-war treaties (Saint-Germain, Neuilly, Trianon, Sèvres, and Lausanne) alongside Brest-Litovsk when evaluating fairness. Zero SPaG."
       }
     ],
     "lesson_3": [
@@ -131,7 +131,7 @@ export const MOCK_BANK_CIE_20C_CORE = {
         },
         "pdfUrl": "/pdfs/mocks/cie_20c_core/cie_20c_core_mock_1_paper.pdf",
         "mockUrl": "/pdfs/mocks/cie_20c_core/cie_20c_core_mock_1_paper.pdf",
-        "examiner_tip": "Zero SPaG marks on Cambridge 0470/0977. Explain both sides clearly and finish with a direct, evidence-backed judgement."
+        "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 18 mins]: Explain BOTH sides (for and against “The League of Nations was mostly a success in the 1920s”) and finish with a direct “how far” judgement weighing relative importance. Cite Upper Silesia (1921) alongside Aaland and Bulgaria for peacekeeping successes, and distinguish Geneva’s work from wider diplomacy such as the Dawes Plan (1924), Locarno Pact (1925), and Kellogg-Briand Pact (1928). One-sided answers cap at 6/10; zero SPaG."
       }
     ],
     "lesson_4": [
@@ -174,7 +174,7 @@ export const MOCK_BANK_CIE_20C_CORE = {
         },
         "pdfUrl": "/pdfs/mocks/cie_20c_core/cie_20c_core_mock_1_paper.pdf",
         "mockUrl": "/pdfs/mocks/cie_20c_core/cie_20c_core_mock_1_paper.pdf",
-        "examiner_tip": "Zero SPaG marks on Cambridge 0470/0977. Explain both sides clearly and finish with a direct, evidence-backed judgement."
+        "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 18 mins]: Explain BOTH sides (for and against “The Manchurian crisis was the main reason the League of Nations failed in the 1930s”) and finish with a direct “how far” judgement weighing relative importance. Reference the Stresa Front (April 1935) to explain why Britain and France hesitated to ban oil or close the Suez Canal during Abyssinia. One-sided answers cap at 6/10; zero SPaG."
       }
     ],
     "lesson_5": [
@@ -185,31 +185,31 @@ export const MOCK_BANK_CIE_20C_CORE = {
         "mockTitle": "Cambridge IGCSE (0470/0977) Option B Practice Bank",
         "paperCode": "Paper 2 Document (0470/21–23)",
         "type": "cie_p2_source_7",
-        "marks": 7,
+        "marks": 8,
         "spag_marks": 0,
-        "targetMins": 14,
-        "questionText": "Study Source C. How useful is this ballot paper to a historian studying Austrian support for the Anschluss in 1938? Explain using Source C and your own knowledge. [7 marks]",
+        "targetMins": 15,
+        "questionText": "Study Source C. How useful is this ballot paper to a historian studying Austrian support for the Anschluss in 1938? Explain using Source C and your own knowledge. [8 marks]",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "<p>Source C is highly useful as evidence of Nazi propaganda and voter intimidation rather than genuine Austrian public opinion. Visually, the ballot heavily steers voters toward Hitler: the \"Yes\" circle is printed dramatically larger in the exact centre beside Adolf Hitler’s name, whereas the \"No\" circle is shrunk and pushed off to the side. This physical design proves the regime never intended to hold a fair, neutral election.</p>\n<p>However, Source C is unreliable as a measure of real Austrian support for Anschluss. By 10 April 1938, German soldiers had already occupied Vienna unopposed after Chancellor Schuschnigg was forced to resign and cancel his own fair plebiscite. Stormtroopers watched polling stations closely while opponents faced arrest, producing a heavily inflated 99.7 per cent result. Therefore, paired with contextual knowledge, Source C is extremely useful for exposing how Hitler faked democratic approval for conquest, even though it hides how many Austrians opposed Nazi rule.</p>",
         "model_tiers": {
           "tier_low": {
-            "title": "Level 1 (1–2/7)",
-            "score": "2/7",
+            "title": "Level 1–2 (1–2/8)",
+            "score": "2/8",
             "level": "Low Band",
             "text": "Source C shows Austrians could vote Yes or No on joining Germany in April 1938. It is clearly biased propaganda because the Yes circle is much bigger than the No circle. So it shows Nazi tricks better than how Austrians truly felt about joining Germany.",
             "verdict": "Assertion-led or descriptive; add explicit causal/source links."
           },
           "tier_mid": {
-            "title": "Level 2–3 (4–5/7)",
-            "score": "5/7",
+            "title": "Level 4 (4–5/8)",
+            "score": "5/8",
             "level": "Mid Band",
             "text": "Source C is very useful because it shows how the Nazis designed the April 1938 plebiscite ballot to pressure and intimidate voters. The \"Yes\" circle is huge in the exact centre next to Hitler’s name, while the \"No\" circle is tiny and off to the side. However, Source C is limited for measuring true Austrian support because German troops had already occupied Austria and critics faced arrest or violence. Therefore, paired with historical context, Source C is far stronger as evidence of Nazi intimidation than of genuine public opinion.",
             "verdict": "Solid explanation; sharpen balance and substantiated judgement."
           },
           "tier_top": {
-            "title": "Level 4 Full (7/7)",
-            "score": "7/7",
+            "title": "Level 6–7 Full (8/8)",
+            "score": "8/8",
             "level": "Top Band Benchmark",
             "text": "<p>Source C is highly useful as evidence of Nazi propaganda and voter intimidation rather than genuine Austrian public opinion. Visually, the ballot heavily steers voters toward Hitler: the \"Yes\" circle is printed dramatically larger in the exact centre beside Adolf Hitler’s name, whereas the \"No\" circle is shrunk and pushed off to the side. This physical design proves the regime never intended to hold a fair, neutral election.</p>\n<p>However, Source C is unreliable as a measure of real Austrian support for Anschluss. By 10 April 1938, German soldiers had already occupied Vienna unopposed after Chancellor Schuschnigg was forced to resign and cancel his own fair plebiscite. Stormtroopers watched polling stations closely while opponents faced arrest, producing a heavily inflated 99.7 per cent result. Therefore, paired with contextual knowledge, Source C is extremely useful for exposing how Hitler faked democratic approval for conquest, even though it hides how many Austrians opposed Nazi rule.</p>",
             "verdict": "Full top-band Cambridge IGCSE benchmark (Zero SPaG marks)."
@@ -217,7 +217,7 @@ export const MOCK_BANK_CIE_20C_CORE = {
         },
         "pdfUrl": "/pdfs/mocks/cie_20c_core/cie_20c_core_mock_1_paper.pdf",
         "mockUrl": "/pdfs/mocks/cie_20c_core/cie_20c_core_mock_1_paper.pdf",
-        "examiner_tip": "Zero SPaG marks on Cambridge 0470/0977. Explain both sides clearly and finish with a direct, evidence-backed judgement."
+        "examiner_tip": "Cambridge 0470 Paper 2 [8m • 15 mins]: Pair short quotes/details from Source C with specific provenance (author, date, audience, purpose), cross-reference against historical context of the April 1938 Anschluss plebiscite, and explain what the rigged design proves about Nazi intimidation — never generic “biased” claims. Zero SPaG."
       }
     ],
     "lesson_6": [
@@ -303,7 +303,7 @@ export const MOCK_BANK_CIE_20C_CORE = {
         },
         "pdfUrl": "/pdfs/mocks/cie_20c_core/cie_20c_core_mock_1_paper.pdf",
         "mockUrl": "/pdfs/mocks/cie_20c_core/cie_20c_core_mock_1_paper.pdf",
-        "examiner_tip": "Zero SPaG marks on Cambridge 0470/0977. Explain both sides clearly and finish with a direct, evidence-backed judgement."
+        "examiner_tip": "Cambridge 0470 Paper 2 [7m • 14 mins]: Compare Sources A and B directly rather than summarising each separately, pairing short quotes with provenance (author, date, audience, purpose) and contextual knowledge — cite the clash between the London Poles and pro-Soviet Lublin Poles at Yalta to test Stalin’s claims. Never make generic “biased” claims. Zero SPaG."
       }
     ],
     "lesson_8": [
@@ -443,31 +443,31 @@ export const MOCK_BANK_CIE_20C_CORE = {
         "mockTitle": "Cambridge IGCSE (0470/0977) Option B Practice Bank",
         "paperCode": "Paper 2 Document (0470/21–23)",
         "type": "cie_p2_source_7",
-        "marks": 7,
+        "marks": 8,
         "spag_marks": 0,
-        "targetMins": 14,
-        "questionText": "Study Source D. Why was this statement published in this Soviet newspaper in 1968? Explain using Source D and your own knowledge. [7 marks]",
+        "targetMins": 15,
+        "questionText": "Study Source D. Why was this statement published in this Soviet newspaper in 1968? Explain using Source D and your own knowledge. [8 marks]",
         "stimulus": [],
         "sourceExtract": "",
         "modelAnswer": "<p>Source D was published in Pravda, the official Soviet Communist Party newspaper, to justify the massive August 1968 Warsaw Pact invasion of Czechoslovakia and warn every other satellite state against copying reform. By describing Dubček’s Prague Spring as \"forces hostile to socialism\" threatening all allies, Moscow deliberately disguised a brutal military invasion as a shared defensive duty to protect the Eastern bloc.</p>\n<p>Its timing mattered directly. Worldwide, the invasion sparked fierce condemnation even from fellow communists such as Romania’s Nicolae Ceaușescu, while ordinary Czech citizens staged courageous peaceful protests against tanks. Printing the Brezhnev Doctrine sent an unmistakable warning to Poland, East Germany, and Hungary: no satellite state would ever be allowed to weaken single-party rule or restore free speech. Thus, the true purpose of Source D was propaganda justification and strict deterrence, concealing the reality that Soviet control rested on military force rather than popular consent. In short, Pravda masked raw imperial coercion behind lofty communist brotherhood.</p>",
         "model_tiers": {
           "tier_low": {
-            "title": "Level 1 (1–2/7)",
-            "score": "2/7",
+            "title": "Level 1–2 (1–2/8)",
+            "score": "2/8",
             "level": "Low Band",
             "text": "Source D was published in the Soviet newspaper Pravda to explain why Russian and allied troops invaded Czechoslovakia in August 1968 and stop Dubček’s reforms. Moscow also wanted to scare other countries like Poland and Hungary so they would not try similar reforms.",
             "verdict": "Assertion-led or descriptive; add explicit causal/source links."
           },
           "tier_mid": {
-            "title": "Level 2–3 (4–5/7)",
-            "score": "5/7",
+            "title": "Level 4 (4–5/8)",
+            "score": "5/8",
             "level": "Mid Band",
             "text": "Source D was published by the official Soviet Communist Party newspaper Pravda to defend invading Czechoslovakia with Warsaw Pact tanks in August 1968. It claims Dubček’s reforms threatened the future survival of all communist countries in Eastern Europe, so the USSR and its allies had a shared duty to step in and protect socialism from outside enemies. Above all, printing this statement warned Poland, Hungary, and East Germany that reform would always meet Soviet tanks and military intervention whenever any satellite’s single-party Communist rule was threatened.",
             "verdict": "Solid explanation; sharpen balance and substantiated judgement."
           },
           "tier_top": {
-            "title": "Level 4 Full (7/7)",
-            "score": "7/7",
+            "title": "Level 6–7 Full (8/8)",
+            "score": "8/8",
             "level": "Top Band Benchmark",
             "text": "<p>Source D was published in Pravda, the official Soviet Communist Party newspaper, to justify the massive August 1968 Warsaw Pact invasion of Czechoslovakia and warn every other satellite state against copying reform. By describing Dubček’s Prague Spring as \"forces hostile to socialism\" threatening all allies, Moscow deliberately disguised a brutal military invasion as a shared defensive duty to protect the Eastern bloc.</p>\n<p>Its timing mattered directly. Worldwide, the invasion sparked fierce condemnation even from fellow communists such as Romania’s Nicolae Ceaușescu, while ordinary Czech citizens staged courageous peaceful protests against tanks. Printing the Brezhnev Doctrine sent an unmistakable warning to Poland, East Germany, and Hungary: no satellite state would ever be allowed to weaken single-party rule or restore free speech. Thus, the true purpose of Source D was propaganda justification and strict deterrence, concealing the reality that Soviet control rested on military force rather than popular consent. In short, Pravda masked raw imperial coercion behind lofty communist brotherhood.</p>",
             "verdict": "Full top-band Cambridge IGCSE benchmark (Zero SPaG marks)."
@@ -475,7 +475,7 @@ export const MOCK_BANK_CIE_20C_CORE = {
         },
         "pdfUrl": "/pdfs/mocks/cie_20c_core/cie_20c_core_mock_2_paper.pdf",
         "mockUrl": "/pdfs/mocks/cie_20c_core/cie_20c_core_mock_2_paper.pdf",
-        "examiner_tip": "Zero SPaG marks on Cambridge 0470/0977. Explain both sides clearly and finish with a direct, evidence-backed judgement."
+        "examiner_tip": "Cambridge 0470 Paper 2 [8m • 15 mins]: Pair short quotes/details from Source D with Pravda’s provenance, audience, and deterrence purpose, and anchor context with satellite leaders Rákosi, Kádár, Ulbricht, and Husák alongside Nagy and Dubček — never generic “biased” claims. Zero SPaG."
       }
     ],
     "lesson_12": [
@@ -522,4 +522,4 @@ export const MOCK_BANK_CIE_20C_CORE = {
       }
     ]
   }
-};
+};

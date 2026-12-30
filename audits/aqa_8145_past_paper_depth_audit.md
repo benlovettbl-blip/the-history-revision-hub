@@ -636,3 +636,43 @@ Then close all 6 freshness surfaces (`concept_widget` `prose_hash`, `public/data
 | **Production Build (`npm run build`)** | **PASS** (`22.13s`, `13,538` files, `0` files ≥ 25 MiB, `1,052` sitemap URLs) |
 
 > **All 11 AQA 8145 units now carry `0` RED gaps, `100%` `[X.Y]` paragraph indexing, `100%` freshness parity, and live R2 audio/PDF syncs.** *(Optional future Wave 2 Tier C polish remains available for single-lesson `<95w` lifts in `aqa_america_opportunity`, `aqa_cold_war`, and `aqa_conflict_ww1` if desired.)*
+
+
+---
+
+## 7. Option C Re-Audit & Closeout (30 December 2026)
+
+> **Status: ✅ OPTION C COMPLETE — `0` RED, `0` `<95w` w/ref ACROSS ALL 11/11 AQA 8145 UNITS, `11/11` STEM-LOCK PASS, `27` DELTA STUDIO TTS CLIPS SYNCED TO R2**
+>
+> Executed inside isolated Git worktree `worktree/aqa-8145-option-c` (`base b048eee76`) so parallel board audits never collided.
+
+### 7.1 Option A `$0.00 TTS` Fixes Applied
+- **`aqa_conflict_ww1` `L2 Q2` [12m]:** Removed clunky `"causes and nature of"` double-noun wording from `question`; recompiled Pupil Workbook + Mark Scheme (`14/14` parity).
+- **`aqa_migration_empires` `L9 Q1` [8m] & `L5 Source A`:** Removed `"causes and nature of"` + tidied `"an historian"` → `"a historian"` across both `stem` and `question`; replaced `"stone bastions"` → `"stone walls"` across 6 fields in `L5 Source A` (`audit_readability.cjs --strict` now exits `0`); recompiled 4 Era Workbooks + Mark Schemes (`7/7` parity).
+- **`aqa_elizabethan_england` `L13 Q1–Q3`:** Stripped redundant `"Q4 (2027/2028/2029). "` prefix from Historic Environment prompts; recompiled 32p Pupil Workbook + 30p Mark Scheme (`5/5` parity).
+- **`aqa_germany` `L12 Source D` + Mind Map:** Added **Kreisau Circle** alongside General Ludwig Beck and Claus von Stauffenberg (plus mind-map pill mirrored to `public/data/mindmaps/`).
+- **`aqa_power_people` `L15 Source A`, `L2 Source A` + Mind Map:** Added explicit **Samuel Commission (1926)** and **`habeas corpus`** continuity links (plus mind-map pills including **Long Parliament** and **1689 Bill of Rights & William of Orange**).
+
+### 7.2 Option C 27-Block AMBER Prose Lift & Live Word Counts
+
+| Unit (`Option`) | L / B | Words w/ref (`Avg / B`, `Min–Max`) | `<95w` w/ref | Clean Words (`<95w`) | Delta TTS Clips |
+|---|---:|---:|---:|---:|---:|
+| `aqa_germany` (`1A/B`) | 12 / 60 | `7,091w` (`118.2w`, `101–149w`) | **0** | `6,971w` (`0`) | 0 |
+| `aqa_america_opportunity` (`1A/D`) | 12 / 60 | `6,876w` (`114.6w`, `99–138w`) | **0** | `6,756w` (`0`) | **2** (`L8B5`, `L12B3` · realtime) |
+| `aqa_conflict_ww1` (`1B/A`) | 12 / 60 | `6,315w` (`105.3w`, `95–120w`) | **0** | `6,195w` (`6`) | **7** (`L1B5, L2B4, L4B3, L5B5, L7B3, L10B2, L11B4` · Batch 50%) |
+| `aqa_conflict_interwar` (`1B/B`) | 12 / 60 | `7,227w` (`120.5w`, `96–135w`) | **0** | `7,107w` (`1`) | 0 |
+| `aqa_cold_war` (`1B/C`) | 12 / 60 | `6,481w` (`108.0w`, `95–129w`) | **0** | `6,361w` (`3`) | **4** (`L3B5, L5B2, L7B3, L7B4` · Batch 50%) |
+| `aqa_conflict_asia` (`1B/D`) | 12 / 60 | `6,147w` (`102.5w`, `98–107w`) | **0** | `6,027w` (`0`) | 0 |
+| `aqa_health_people` (`2A/A`) | 16 / 80 | `8,496w` (`106.2w`, `97–116w`) | **0** | `8,336w` (`0`) | **5** (`L5B1, L6B5, L8B2, L8B4, L12B3` · Batch 50%) |
+| `aqa_power_people` (`2A/B`) | 16 / 80 | `8,801w` (`110.0w`, `95–129w`) | **0** | `8,641w` (`2`) | **9** (`L6B4/5, L7B2/4, L8B3/4, L10B2/5, L14B5` · Batch 50%) |
+| `aqa_migration_empires` (`2A/C`) | 16 / 80 | `8,190w` (`102.4w`, `100–108w`) | **0** | `8,030w` (`0`) | 0 |
+| `aqa_elizabethan_england` (`2B/C`) | 13 / 65 | `7,328w` (`112.7w`, `96–135w`) | **0** | `7,198w` (`1`) | 0 |
+| `aqa_norman_england` (`2B/A`) | 13 / 65 | `7,097w` (`109.2w`, `96–138w`) | **0** | `6,967w` (`3`) | 0 |
+
+*(Also folded `War Production Board`, `war bonds`, `EO 9066` Japanese-American internment & `Zoot Suit Riots` into `aqa_america_opportunity L8B5`; `Laika (1957)` & `NASA (1958)` into `aqa_cold_war L7B4`; `Two-Power Standard` & `Beaumont-Hamel` into `aqa_conflict_ww1`; `Hooke/Micrographia`, `free dispensaries/Bedlam`, `1853 Compulsory Vaccination Act` & `Disraeli/Gladstone` into `aqa_health_people`; `Long Parliament`, `1689 Bill of Rights / William of Orange / constitutional monarchy`, `Olive Branch Petition` & `2010 Equality Act` into `aqa_power_people`; aligned `aqa_cold_war L7 Q14` and `aqa_health_people L6 Q18` quiz answers to updated prose.)*
+
+### 7.3 Final Gates, Textbooks, Workbooks & R2 Sync
+- **Pre-TTS & Freshness Gates:** `audit_gcse_spec_word_lock --strict --include-mindmap` (**8/8 PASS**), `audit_exam_question_spec_lock --strict --stem-strict` (**11/11 AQA PASS**), `audit_model_calibration --strict` (**8/8 PASS**), `audit_donow_grounding.cjs` (**PASS**), `audit_narrative_question_answerability --strict` (**8/8 PASS**), `audit_narrative_craft` (**8/8 PASS**), `audit_unit_hygiene` (**8/8 PASS**), `verify_unit_freshness.cjs` (**11/11 FRESH**). *(Pre-existing proper-noun false positive `"The Knights of Labor"` in `aqa_america_opportunity` quiz L3 Q4 intentionally untouched.)*
+- **Textbooks & Workbooks Recompiled (`0px` overflow, PNG-inspected):** 28p + 3×12p Master/Era Textbooks for `aqa_america_opportunity`, `aqa_cold_war`, `aqa_conflict_ww1`, plus 4-Era Textbooks for `aqa_health_people` & `aqa_power_people`; Pupil Workbooks + Mark Schemes for `aqa_conflict_ww1`, `aqa_migration_empires`, and `aqa_elizabethan_england` (`100%` workbook-app question parity).
+- **Cloudflare R2 Audio Sync (`npm run sync:audio:r2`):** **`117` uploaded (7.7 MB), `794` skipped, `0` failed**.
+- **Cloudflare R2 PDF Sync (`npm run sync:pdfs:r2`):** **`124` uploaded (174.4 MB), `6` skipped, `0` failed**.

@@ -3249,7 +3249,7 @@
           "heading": "1926–1929: Dependence on Short-Term Foreign Loans",
           "question": "Why did Stresemann warn that Germany was \"dancing on a volcano\"?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Even during good years, <strong>underlying weaknesses</strong> lingered underneath Germany’s recovery. Boom factories, roads, and housing relied almost entirely on short-term <strong>foreign loans</strong> from American banks. If Wall Street stopped lending or recalled cash, German businesses would collapse overnight.</p>\n<p><span class=\"para-ref\">[4.2]</span> Prosperity never reached everyone equally. Small farmers faced falling food prices and crushing debts, while older middle-class savers never forgave 1923’s wiped-out deposits. As Stresemann famously warned shortly before his death in October 1929, Germany was “dancing on a volcano”.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Even during golden years, <strong>underlying weaknesses</strong> lingered underneath Germany’s recovery. Boom factories, roads, and housing relied heavily on short-term <strong>foreign loans</strong> from American banks, many recallable within ninety days. Germany still imported more goods than it exported, leaving prosperity exposed. If Wall Street halted lending, German firms would collapse overnight.</p>\n<p><span class=\"para-ref\">[4.2]</span> Recovery never reached every citizen equally. Small farmers suffered falling food prices and farm foreclosures after 1927, while older middle-class savers never forgave 1923’s wiped-out deposits. As Stresemann famously warned shortly before his death in October 1929, Germany was “dancing on a volcano”.</p>",
           "image": "/images/aqa_germany/l04_b2_dawes_bond_1924.jpg",
           "image_alt": "Printed $1,000 gold bond certificate issued under the 1924 Dawes Loan",
           "caption": "A $1,000 US gold bond certificate financing the 1924 Dawes Loan to Germany (Public Domain).",
@@ -3258,8 +3258,8 @@
           "trigger": "Recovery depended dangerously on short-term US loans that could be recalled at 90 days’ notice.",
           "desc": "Recovery depended dangerously on short-term US loans that could be recalled at 90 days’ notice.",
           "connective": "Political fractures also survived throughout the calm years.",
-          "prose_hash": "85feb03827",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Even during good years, <strong>underlying weaknesses</strong> lingered underneath Germany’s recovery. Boom factories, roads, and housing relied almost entirely on short-term <strong>foreign loans</strong> from American banks. If Wall Street stopped lending or recalled cash, German businesses would collapse overnight.</p>\n<p><span class=\"para-ref\">[4.2]</span> Prosperity never reached everyone equally. Small farmers faced falling food prices and crushing debts, while older middle-class savers never forgave 1923’s wiped-out deposits. As Stresemann famously warned shortly before his death in October 1929, Germany was “dancing on a volcano”.</p>",
+          "prose_hash": "e1353d3ffd",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Even during golden years, <strong>underlying weaknesses</strong> lingered underneath Germany’s recovery. Boom factories, roads, and housing relied heavily on short-term <strong>foreign loans</strong> from American banks, many recallable within ninety days. Germany still imported more goods than it exported, leaving prosperity exposed. If Wall Street halted lending, German firms would collapse overnight.</p>\n<p><span class=\"para-ref\">[4.2]</span> Recovery never reached every citizen equally. Small farmers suffered falling food prices and farm foreclosures after 1927, while older middle-class savers never forgave 1923’s wiped-out deposits. As Stresemann famously warned shortly before his death in October 1929, Germany was “dancing on a volcano”.</p>",
           "theme_heading": "Dependence on Short-Term Foreign Loans",
           "act_title": "Dependence on Short-Term Foreign Loans"
         },
@@ -3358,7 +3358,7 @@
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "Why did Stresemann warn that Germany was \"dancing on a volcano\"?",
-          "prose_hash": "85feb03827"
+          "prose_hash": "e1353d3ffd"
         },
         {
           "stage_num": 5,
@@ -3422,7 +3422,7 @@
             "desc": "Even during good years, underlying weaknesses lingered underneath Germany’s recovery.",
             "connective": "Political fractures also survived throughout the calm years.",
             "step": 4,
-            "prose_hash": "85feb03827"
+            "prose_hash": "e1353d3ffd"
           },
           {
             "stage": 5,
@@ -4393,7 +4393,7 @@
             "html": "Free from the Kaiser’s strict censorship, Golden Twenties Weimar culture dazzled Europe.",
             "spoken": "Free from the Kaiser’s strict censorship, Golden Twenties Weimar culture dazzled Europe. Architects in the Bauhaus movement, led by Walter Gropius, designed bold glass-and-steel buildings, furniture, and public housing. Artists such as Otto Dix and George Grosz painted raw, honest scenes criticising war and greed. German cinema boomed with visionary silent films like Fritz Lang’s Metropolis and The Cabinet of Dr Caligari. Berlin’s glittering nightlife welcomed jazz bands, cabaret theatres, and newfound freedom for modern women. Yet many traditional Germans viewed this urban modernism as shocking moral decay.",
             "spokenText": "Free from the Kaiser’s strict censorship, Golden Twenties Weimar culture dazzled Europe. Architects in the Bauhaus movement, led by Walter Gropius, designed bold glass-and-steel buildings, furniture, and public housing. Artists such as Otto Dix and George Grosz painted raw, honest scenes criticising war and greed. German cinema boomed with visionary silent films like Fritz Lang’s Metropolis and The Cabinet of Dr Caligari. Berlin’s glittering nightlife welcomed jazz bands, cabaret theatres, and newfound freedom for modern women. Yet many traditional Germans viewed this urban modernism as shocking moral decay.",
-            "paired_prose_hash": "d59c1fbe9b",
+            "paired_prose_hash": "e1353d3ffd",
             "question": "What made Weimar culture and nightlife so pioneering during the Golden Twenties?",
             "img": "/images/aqa_germany/l04_b4_bauhaus_dessau_gropius.jpg",
             "image": "/images/aqa_germany/l04_b4_bauhaus_dessau_gropius.jpg",
@@ -11353,7 +11353,7 @@
           "heading": "1936–1939: 1939 Compulsion & Growing Tensions",
           "question": "Why did the regime enforce 1939 compulsion for youth groups?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Early excitement drew millions voluntarily, yet enthusiasm was declining as constant drills bored older teens. Many parents dragged their feet over missed weekends and strict rules. In March 1939, strict <strong>1939 compulsion</strong> ordered every eligible child into HJ or BDM under threat of fines or arrest for parents.</p>\n<p><span class=\"para-ref\">[2.2]</span> By 1939, membership reached roughly eight million. Still, forcing unwilling teenagers into uniforms deepened <strong>tensions between enthusiasm and resentment</strong>—feeding underground rebellions like the Edelweiss Pirates and Swing Youth.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Early excitement drew millions voluntarily, yet enthusiasm dropped as constant marches and drills bored older teens. Many parents disliked missed weekends and harsh discipline. Under Reich Youth Leader Baldur von Schirach, the 1936 Hitler Youth Law expanded state control. In March 1939, strict <strong>1939 compulsion</strong> ordered every eligible child into HJ or BDM, threatening defiant parents with fines or arrest.</p>\n<p><span class=\"para-ref\">[2.2]</span> By 1939, total membership approached eight million young Germans. Yet forcing unwilling teenagers into uniforms deepened <strong>tensions between enthusiasm and resentment</strong>, pushing rebellious youths towards underground groups like the Edelweiss Pirates and Swing Youth.</p>",
           "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l14_b2_jungvolk_bdm_compulsory_1937.jpg",
           "image_alt": "BDM and Deutsches Jungvolk youngsters assembled in Tübingen market square on May Day 1937",
           "caption": "BDM and Jungvolk members assembled on Tübingen Market Square on May Day 1937 (Public Domain).",
@@ -11362,8 +11362,8 @@
           "trigger": "Compulsion pushed membership to eight million yet sparked boredom, absenteeism, and youth resentment.",
           "desc": "Compulsion pushed membership to eight million yet sparked boredom, absenteeism, and youth resentment.",
           "connective": "Inside classrooms, lessons echoed the exact same political message.",
-          "prose_hash": "ec2dc8b865",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Early excitement drew millions voluntarily, yet enthusiasm was declining as constant drills bored older teens. Many parents dragged their feet over missed weekends and strict rules. In March 1939, strict <strong>1939 compulsion</strong> ordered every eligible child into HJ or BDM under threat of fines or arrest for parents.</p>\n<p><span class=\"para-ref\">[2.2]</span> By 1939, membership reached roughly eight million. Still, forcing unwilling teenagers into uniforms deepened <strong>tensions between enthusiasm and resentment</strong>—feeding underground rebellions like the Edelweiss Pirates and Swing Youth.</p>",
+          "prose_hash": "aff4892e22",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Early excitement drew millions voluntarily, yet enthusiasm dropped as constant marches and drills bored older teens. Many parents disliked missed weekends and harsh discipline. Under Reich Youth Leader Baldur von Schirach, the 1936 Hitler Youth Law expanded state control. In March 1939, strict <strong>1939 compulsion</strong> ordered every eligible child into HJ or BDM, threatening defiant parents with fines or arrest.</p>\n<p><span class=\"para-ref\">[2.2]</span> By 1939, total membership approached eight million young Germans. Yet forcing unwilling teenagers into uniforms deepened <strong>tensions between enthusiasm and resentment</strong>, pushing rebellious youths towards underground groups like the Edelweiss Pirates and Swing Youth.</p>",
           "theme_heading": "1939 Compulsion & Growing Tensions",
           "act_title": "1939 Compulsion & Growing Tensions"
         },
@@ -11375,7 +11375,7 @@
           "heading": "1933–1945: Curriculum Control: Eugenics, History & Maths",
           "question": "How did Nazi school curriculum control rewrite everyday lessons?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Nazis swiftly took tight <strong>school curriculum control</strong>. Biology taught pseudo-scientific <strong>eugenics</strong> and racial ranking, portraying Jewish and disabled citizens falsely as threats to German health. <strong>Nazi history</strong> glorified German kings and Hitler while teaching pupils to despise the Treaty of Versailles and the Weimar Republic.</p>\n<p><span class=\"para-ref\">[3.2]</span> <strong>Mathematics</strong> used word problems calculating bomber speeds or welfare costs. <strong>Physical fitness</strong> rose to 15 per cent of school timetables because Hitler prized tough bodies over books.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Nazis swiftly enforced total <strong>school curriculum control</strong>. Education Minister Bernhard Rust forced 97 per cent of teachers into the Nazi Teachers’ League, dismissing unreliable staff. Biology taught pseudo-scientific <strong>eugenics</strong> and racial ranking, portraying Jewish and disabled citizens falsely as threats. <strong>Nazi history</strong> glorified German kings and Hitler while attacking the Treaty of Versailles and Weimar democracy.</p>\n<p><span class=\"para-ref\">[3.2]</span> <strong>Mathematics</strong> turned into word problems calculating bomber speeds or the costs of caring for disabled citizens. <strong>Physical fitness</strong> climbed to 15 per cent of weekly timetables because Hitler prized tough, obedient soldiers over independent thinkers.</p>",
           "image": "/images/aqa_germany/l10_src_c_hj_exhibition_nara.jpg",
           "image_alt": "Hitler Youth ideological classroom and youth propaganda exhibition",
           "caption": "Hitler Youth ideological exhibition showcasing racial propaganda and youth craft displays (NARA / Public Domain).",
@@ -11384,8 +11384,8 @@
           "trigger": "Eugenics, biased history, military maths, and heavy PE rewrote normal schooling around Nazi ideology.",
           "desc": "Eugenics, biased history, military maths, and heavy PE rewrote normal schooling around Nazi ideology.",
           "connective": "Teachers had to enforce these ideas or risk losing their livelihoods.",
-          "prose_hash": "8e8aa50b3f",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Nazis swiftly took tight <strong>school curriculum control</strong>. Biology taught pseudo-scientific <strong>eugenics</strong> and racial ranking, portraying Jewish and disabled citizens falsely as threats to German health. <strong>Nazi history</strong> glorified German kings and Hitler while teaching pupils to despise the Treaty of Versailles and the Weimar Republic.</p>\n<p><span class=\"para-ref\">[3.2]</span> <strong>Mathematics</strong> used word problems calculating bomber speeds or welfare costs. <strong>Physical fitness</strong> rose to 15 per cent of school timetables because Hitler prized tough bodies over books.</p>",
+          "prose_hash": "7def13bb95",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Nazis swiftly enforced total <strong>school curriculum control</strong>. Education Minister Bernhard Rust forced 97 per cent of teachers into the Nazi Teachers’ League, dismissing unreliable staff. Biology taught pseudo-scientific <strong>eugenics</strong> and racial ranking, portraying Jewish and disabled citizens falsely as threats. <strong>Nazi history</strong> glorified German kings and Hitler while attacking the Treaty of Versailles and Weimar democracy.</p>\n<p><span class=\"para-ref\">[3.2]</span> <strong>Mathematics</strong> turned into word problems calculating bomber speeds or the costs of caring for disabled citizens. <strong>Physical fitness</strong> climbed to 15 per cent of weekly timetables because Hitler prized tough, obedient soldiers over independent thinkers.</p>",
           "theme_heading": "Curriculum Control: Eugenics, History & Maths",
           "act_title": "Curriculum Control: Eugenics, History & Maths"
         },
@@ -11419,7 +11419,7 @@
           "heading": "1936–1944: Enthusiasm vs. Resentment Among Youth",
           "question": "How deeply did Nazi education and youth groups win over German teenagers?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Many young Germans genuinely loved free HJ camps, sports trips, and classless uniforms. Wartime teen volunteers fought fanatically in Berlin’s final battles, showing how deeply indoctrination could grip children raised solely inside Nazi classrooms.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet historians caution against assuming every child believed eagerly. Overworked parents grumbled that camps disrupted family time, homework, and church attendance. Quiet truancy, Edelweiss Pirates, and Swing Youth prove young minds never marched in perfect lockstep.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Many young Germans genuinely loved free HJ camps, hiking trips, sports contests, and classless uniforms that offered real adventure. Wartime teenagers volunteered eagerly and even fought fanatically in Berlin’s final battles during 1945. Such devotion proved how powerfully indoctrination could shape children raised entirely inside Nazi classrooms and youth groups.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet historians warn against assuming every teenager believed willingly. Tired parents grumbled that weekly parades disrupted homework, family meals, and Sunday church. Quiet truancy, working-class Edelweiss Pirates, and jazz-loving Swing Youth reveal that German youth never marched in complete lockstep.</p>",
           "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l14_s2_bdm_sportfest_1937.jpg",
           "image_alt": "Mass synchronised callisthenics at a Hitler Youth District Sports Festival in Tübingen, July 1937",
           "caption": "Synchronised athletics display at the Hitler Youth District Sports Festival, Tübingen, July 1937 (Public Domain).",
@@ -11428,7 +11428,7 @@
           "trigger": "Genuine fun and fierce loyalty coexisted with bored truants, grumbling parents, and teen rebellion.",
           "desc": "Genuine fun and fierce loyalty coexisted with bored truants, grumbling parents, and teen rebellion.",
           "connective": "Outside schools, Nazi policy tried just as hard to reshape women and workers.",
-          "prose_hash": "66d781401b",
+          "prose_hash": "c3ca81da9a",
           "concept_widget": {
             "layout": "scale",
             "eyebrow": "Success vs. Limits",
@@ -11458,7 +11458,7 @@
             ],
             "discussion_prompt": "Did young Germans join the Hitler Youth mainly for fun, fear, or Nazi beliefs?"
           },
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Many young Germans genuinely loved free HJ camps, sports trips, and classless uniforms. Wartime teen volunteers fought fanatically in Berlin’s final battles, showing how deeply indoctrination could grip children raised solely inside Nazi classrooms.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet historians caution against assuming every child believed eagerly. Overworked parents grumbled that camps disrupted family time, homework, and church attendance. Quiet truancy, Edelweiss Pirates, and Swing Youth prove young minds never marched in perfect lockstep.</p>",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Many young Germans genuinely loved free HJ camps, hiking trips, sports contests, and classless uniforms that offered real adventure. Wartime teenagers volunteered eagerly and even fought fanatically in Berlin’s final battles during 1945. Such devotion proved how powerfully indoctrination could shape children raised entirely inside Nazi classrooms and youth groups.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet historians warn against assuming every teenager believed willingly. Tired parents grumbled that weekly parades disrupted homework, family meals, and Sunday church. Quiet truancy, working-class Edelweiss Pirates, and jazz-loving Swing Youth reveal that German youth never marched in complete lockstep.</p>",
           "theme_heading": "Enthusiasm vs. Resentment Among Youth",
           "act_title": "Enthusiasm vs. Resentment Among Youth"
         }
@@ -11484,7 +11484,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "Why did the regime enforce 1939 compulsion for youth groups?",
-          "prose_hash": "ec2dc8b865"
+          "prose_hash": "aff4892e22"
         },
         {
           "stage_num": 3,
@@ -11495,7 +11495,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How did Nazi school curriculum control rewrite everyday lessons?",
-          "prose_hash": "7ea53b987b"
+          "prose_hash": "7def13bb95"
         },
         {
           "stage_num": 4,
@@ -11517,7 +11517,7 @@
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "How deeply did Nazi education and youth groups win over German teenagers?",
-          "prose_hash": "66d781401b"
+          "prose_hash": "c3ca81da9a"
         }
       ],
       "causal_domino_spine": {
@@ -11546,7 +11546,7 @@
             "desc": "Early excitement drew millions voluntarily, yet enthusiasm was declining as constant drills bored older teens.",
             "connective": "Inside classrooms, lessons echoed the exact same political message.",
             "step": 2,
-            "prose_hash": "ec2dc8b865"
+            "prose_hash": "aff4892e22"
           },
           {
             "stage": 3,
@@ -11558,7 +11558,7 @@
             "desc": "Nazis swiftly took tight school curriculum control.",
             "connective": "Teachers had to enforce these ideas or risk losing their livelihoods.",
             "step": 3,
-            "prose_hash": "7ea53b987b"
+            "prose_hash": "7def13bb95"
           },
           {
             "stage": 4,
@@ -11582,7 +11582,7 @@
             "desc": "Many young Germans genuinely loved free HJ camps, sports trips, and classless uniforms.",
             "connective": "Outside schools, Nazi policy tried just as hard to reshape women and workers.",
             "step": 5,
-            "prose_hash": "66d781401b"
+            "prose_hash": "c3ca81da9a"
           }
         ]
       },
@@ -12505,7 +12505,7 @@
             "html": "Under Reich Youth Leader Baldur von Schirach, most Catholic and Protestant youth groups were closed down or forced into the HJ.",
             "spoken": "Under Reich Youth Leader Baldur von Schirach, most Catholic and Protestant youth groups were closed down or forced into the HJ. Boys aged 14–18 joined the Hitler Youth (HJ), enjoying camping, sports, and hiking—mixed with marching drills, map reading, and rifle practice preparing them as future soldiers. Girls joined the League of German Girls (BDM). Alongside athletics and gymnastics to stay fit, girls trained in cooking, sewing, childcare, and nursing to raise large “Aryan” families. Uniforms blurred class differences, creating exciting teamwork alongside steady political indoctrination.",
             "spokenText": "Under Reich Youth Leader Baldur von Schirach, most Catholic and Protestant youth groups were closed down or forced into the HJ. Boys aged 14–18 joined the Hitler Youth (HJ), enjoying camping, sports, and hiking—mixed with marching drills, map reading, and rifle practice preparing them as future soldiers. Girls joined the League of German Girls (BDM). Alongside athletics and gymnastics to stay fit, girls trained in cooking, sewing, childcare, and nursing to raise large “Aryan” families. Uniforms blurred class differences, creating exciting teamwork alongside steady political indoctrination.",
-            "paired_prose_hash": "d83d9af1ac",
+            "paired_prose_hash": "aff4892e22",
             "question": "How did the HJ and BDM train boys and girls differently?",
             "img": "/images/aqa_germany/l10_b2_hj_march_camp_1937.jpg",
             "image": "/images/aqa_germany/l10_b2_hj_march_camp_1937.jpg",
@@ -12523,7 +12523,7 @@
             "html": "Early excitement drew millions voluntarily, yet enthusiasm was declining as constant drills bored older teens.",
             "spoken": "Early excitement drew millions voluntarily, yet enthusiasm was declining as constant drills bored older teens. Many parents dragged their feet over missed weekends and strict rules. In March 1939, strict 1939 compulsion ordered every eligible child into HJ or BDM under threat of fines or arrest for parents. By 1939, membership reached roughly eight million. Still, forcing unwilling teenagers into uniforms deepened tensions between enthusiasm and resentment —feeding underground rebellions like the Edelweiss Pirates and Swing Youth.",
             "spokenText": "Early excitement drew millions voluntarily, yet enthusiasm was declining as constant drills bored older teens. Many parents dragged their feet over missed weekends and strict rules. In March 1939, strict 1939 compulsion ordered every eligible child into HJ or BDM under threat of fines or arrest for parents. By 1939, membership reached roughly eight million. Still, forcing unwilling teenagers into uniforms deepened tensions between enthusiasm and resentment —feeding underground rebellions like the Edelweiss Pirates and Swing Youth.",
-            "paired_prose_hash": "ec2dc8b865",
+            "paired_prose_hash": "7def13bb95",
             "question": "Why did the regime enforce 1939 compulsion for youth groups?",
             "img": "/images/weimar_nazi_germany/kt4/wng_kt4_l14_b2_jungvolk_bdm_compulsory_1937.jpg",
             "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l14_b2_jungvolk_bdm_compulsory_1937.jpg",
@@ -12559,7 +12559,7 @@
             "html": "Jewish and politically critical teachers were sacked immediately in 1933.",
             "spoken": "Jewish and politically critical teachers were sacked immediately in 1933. Remaining staff faced intense pressure to join the Nazi Teachers’ League. By 1937, 97 per cent belonged and attended racial training camps. University exam standards fell as loyalty and sport outranked scholarship. Pupils were even encouraged to report teachers who forgot the “Heil Hitler” salute. For promising future leaders, the regime opened elite boarding academies called Adolf Hitler Schools and Napolas. Entry prioritised racial purity, loyalty, and sport over exam results, producing fanatical officers for the SS and party.",
             "spokenText": "Jewish and politically critical teachers were sacked immediately in 1933. Remaining staff faced intense pressure to join the Nazi Teachers’ League. By 1937, 97 per cent belonged and attended racial training camps. University exam standards fell as loyalty and sport outranked scholarship. Pupils were even encouraged to report teachers who forgot the “Heil Hitler” salute. For promising future leaders, the regime opened elite boarding academies called Adolf Hitler Schools and Napolas. Entry prioritised racial purity, loyalty, and sport over exam results, producing fanatical officers for the SS and party.",
-            "paired_prose_hash": "9a35558332",
+            "paired_prose_hash": "c3ca81da9a",
             "question": "How did the Teachers’ League and elite schools reshape German teaching?",
             "img": "/images/weimar_nazi_germany/kt4/wng_kt4_l14_b1_bdm_danzig_1937.jpg",
             "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l14_b1_bdm_danzig_1937.jpg",
@@ -12704,7 +12704,7 @@
           "heading": "1933–1939: Reducing Unemployment: RAD, Autobahns & Rearmament",
           "question": "How did public works and rearmament slash official unemployment by 1939?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p>[2.1] Across the <strong>Nazi economy</strong>, official unemployment fell from six million in 1932 to under half a million by 1939. Men aged 18–25 served six months inside the <strong>RAD</strong> digging ditches, while public schemes built 3,500 km of autobahns, hospitals, and schools nationwide.</p><p>[2.2] Finance minister <strong>Hjalmar Schacht</strong> directed early recovery using his 1934 <strong>New Plan</strong> controlling imports and secret <strong>Mefo bills</strong> funding covert rearmament. From 1935, conscription absorbed over one million young men, while massive arms orders drove steelworks and aircraft lines relentlessly towards war.</p>",
+          "text": "<p>[2.1] Across the <strong>Nazi economy</strong>, official unemployment fell from six million in 1932 to under half a million by 1939. Men aged 18–25 served six months inside the <strong>RAD</strong> digging ditches, while public schemes built 3,500 km of autobahns, hospitals, and schools nationwide.</p><p>[2.2] Economics Minister <strong>Hjalmar Schacht</strong> directed early recovery using his 1934 <strong>New Plan</strong> controlling imports and secret <strong>Mefo bills</strong> funding covert rearmament. From 1935, conscription absorbed over one million young men, while massive arms orders drove steelworks and aircraft lines relentlessly towards war.</p>",
           "image": "/images/aqa_germany/l09_b2_autobahn_construction_1939.jpg",
           "image_alt": "Workers excavating a cutting along the Reichsautobahn near Berlin in 1939",
           "caption": "Construction along the Reichsautobahn at Berlin-Nikolassee, 1939 (Landesarchiv Baden-Württemberg / CC BY 4.0).",
@@ -12713,8 +12713,8 @@
           "trigger": "RAD, autobahns, 1935 conscription, and massive rearmament slashed official unemployment below 500,000.",
           "desc": "RAD, autobahns, 1935 conscription, and massive rearmament slashed official unemployment below 500,000.",
           "connective": "Yet official statistics deliberately left millions off the jobless register.",
-          "prose_hash": "b9e643ac5c",
-          "content": "<p>[2.1] Across the <strong>Nazi economy</strong>, official unemployment fell from six million in 1932 to under half a million by 1939. Men aged 18–25 served six months inside the <strong>RAD</strong> digging ditches, while public schemes built 3,500 km of autobahns, hospitals, and schools nationwide.</p><p>[2.2] Finance minister <strong>Hjalmar Schacht</strong> directed early recovery using his 1934 <strong>New Plan</strong> controlling imports and secret <strong>Mefo bills</strong> funding covert rearmament. From 1935, conscription absorbed over one million young men, while massive arms orders drove steelworks and aircraft lines relentlessly towards war.</p>",
+          "prose_hash": "b94dd7118b",
+          "content": "<p>[2.1] Across the <strong>Nazi economy</strong>, official unemployment fell from six million in 1932 to under half a million by 1939. Men aged 18–25 served six months inside the <strong>RAD</strong> digging ditches, while public schemes built 3,500 km of autobahns, hospitals, and schools nationwide.</p><p>[2.2] Economics Minister <strong>Hjalmar Schacht</strong> directed early recovery using his 1934 <strong>New Plan</strong> controlling imports and secret <strong>Mefo bills</strong> funding covert rearmament. From 1935, conscription absorbed over one million young men, while massive arms orders drove steelworks and aircraft lines relentlessly towards war.</p>",
           "theme_heading": "Reducing Unemployment: RAD, Autobahns & Rearmament",
           "act_title": "Reducing Unemployment: RAD, Autobahns & Rearmament"
         },
@@ -12726,7 +12726,7 @@
           "heading": "1933–1939: Invisible Unemployment Behind the Figures",
           "question": "Why did parts of the job miracle count as \"invisible unemployment\"?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Nazi statistics hid true joblessness through clever <strong>invisible unemployment</strong>. Jewish citizens sacked from shops, law, and universities were simply deleted from official registers. Women pushed out of jobs by marriage loans also disappeared from unemployed counts.</p>\n<p><span class=\"para-ref\">[3.2]</span> Likewise, part-time workers counting as fully employed, unpaid conscripts inside RAD labour camps, and political prisoners jailed in Dachau vanished from the figures. Real jobs did rise sharply—yet the miracle was far less dazzling than Goebbels boasted.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Nazi statistics disguised real joblessness through clever <strong>invisible unemployment</strong>. Jewish citizens sacked from shops, law firms, and universities after 1933 were simply erased from official jobless registers. Married women accepting 1,000-mark marriage loans to quit paid work also disappeared completely from unemployment counts.</p>\n<p><span class=\"para-ref\">[3.2]</span> Similarly, part-time workers counted as fully employed, unpaid conscripts inside RAD labour camps, and political prisoners locked inside Dachau vanished from national figures. Armed rearmament and building works did create genuine jobs, yet Hitler’s economic miracle was far narrower than Goebbels boasted.</p>",
           "image": "/images/aqa_germany/l09_b1_rad_appell_spades.jpg",
           "image_alt": "RAD labour conscripts standing at roll-call holding spades",
           "caption": "Reich Labour Service (RAD) conscripts lined up with spades at camp roll-call, c. 1935–1938 (Public Domain).",
@@ -12735,8 +12735,8 @@
           "trigger": "Jews, married women, part-time workers, prisoners, and RAD men were erased from official jobless totals.",
           "desc": "Jews, married women, part-time workers, prisoners, and RAD men were erased from official jobless totals.",
           "connective": "Workers who kept jobs gained rewards alongside stricter controls.",
-          "prose_hash": "76aa1d0e98",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Nazi statistics hid true joblessness through clever <strong>invisible unemployment</strong>. Jewish citizens sacked from shops, law, and universities were simply deleted from official registers. Women pushed out of jobs by marriage loans also disappeared from unemployed counts.</p>\n<p><span class=\"para-ref\">[3.2]</span> Likewise, part-time workers counting as fully employed, unpaid conscripts inside RAD labour camps, and political prisoners jailed in Dachau vanished from the figures. Real jobs did rise sharply—yet the miracle was far less dazzling than Goebbels boasted.</p>",
+          "prose_hash": "d8f5d32325",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Nazi statistics disguised real joblessness through clever <strong>invisible unemployment</strong>. Jewish citizens sacked from shops, law firms, and universities after 1933 were simply erased from official jobless registers. Married women accepting 1,000-mark marriage loans to quit paid work also disappeared completely from unemployment counts.</p>\n<p><span class=\"para-ref\">[3.2]</span> Similarly, part-time workers counted as fully employed, unpaid conscripts inside RAD labour camps, and political prisoners locked inside Dachau vanished from national figures. Armed rearmament and building works did create genuine jobs, yet Hitler’s economic miracle was far narrower than Goebbels boasted.</p>",
           "theme_heading": "Invisible Unemployment Behind the Figures",
           "act_title": "Invisible Unemployment Behind the Figures"
         },
@@ -12849,7 +12849,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did public works and rearmament slash official unemployment by 1939?",
-          "prose_hash": "43163f1cb7"
+          "prose_hash": "b94dd7118b"
         },
         {
           "stage_num": 3,
@@ -12860,7 +12860,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did parts of the job miracle count as \"invisible unemployment\"?",
-          "prose_hash": "6371f162b7"
+          "prose_hash": "d8f5d32325"
         },
         {
           "stage_num": 4,
@@ -12911,7 +12911,7 @@
             "desc": "Across the Nazi economy, official unemployment tumbled from six million (1932) to under half a million by 1939.",
             "connective": "Yet official statistics deliberately left millions off the jobless register.",
             "step": 2,
-            "prose_hash": "43163f1cb7"
+            "prose_hash": "b94dd7118b"
           },
           {
             "stage": 3,
@@ -12923,7 +12923,7 @@
             "desc": "Nazi statistics hid true joblessness through clever invisible unemployment.",
             "connective": "Workers who kept jobs gained rewards alongside stricter controls.",
             "step": 3,
-            "prose_hash": "6371f162b7"
+            "prose_hash": "d8f5d32325"
           },
           {
             "stage": 4,
@@ -13631,7 +13631,7 @@
               "Unemployment and rearmament",
               "Strength Through Joy (KdF) and the DAF"
             ],
-            "model": "<p>Deciding whether German workers truly benefited between 1933 and 1939 requires weighing two competing criteria: restored job security against workplace freedom and real living standards. Measured purely by falling joblessness compared with 1932, millions felt immediate relief; yet judged by independent rights, working hours, and purchasing power, most ordinary labourers faced tighter state control and strained household budgets.</p><p>First, rearmament and public works slashed visible unemployment sharply. Official jobless figures dropped from six million in 1932 to under 300,000 by 1939, powered by Autobahn projects, the National Labour Service, or RAD, and booming arms plants after 1935. Yet headline statistics masked sharp manipulation: Jews, political prisoners, and many married women were quietly removed from registers, while conscription absorbed young men—creating “invisible unemployment” rather than purely healthy peacetime economic growth.</p><p>Second, the German Labour Front, the DAF, and Strength Through Joy, known as KdF, exchanged lost freedom for tightly controlled perks. After banning independent trade unions and strikes in May 1933, Robert Ley’s DAF fixed wages low and barred workers from quitting freely or bargaining fairly. To soften resentment, KdF subsidised cinema tickets, sports clubs, and cruises while Beauty of Labour tidied factory canteens. Even so, only a small minority ever boarded prized cruise ships, and not one ordinary saver received a promised KdF Volkswagen car before war erupted in September 1939.</p><p>Third, real living standards tightened steadily inside ordinary households. Between 1933 and 1939, average weekly shifts lengthened from roughly 43 to 49 hours while rising food prices steadily eroded flat wages. Under Hermann Göring’s Four-Year Plan, munitions came strictly first—“guns before butter”—leaving families short of coffee, butter, tropical fruit, and good-quality clothes.</p><p>Overall, I largely disagree with the statement. Restoring steady jobs rescued millions from Great Depression ruin, creating genuine short-term relief across towns and villages. Yet stripped of trade unions, pushed into longer weeks, and facing mounting consumer shortages, ordinary German labourers paid a steep long-term price for Nazi rearmament and war preparation.</p>",
+            "model": "<p>Deciding whether German workers truly benefited between 1933 and 1939 requires weighing two competing criteria: restored job security against workplace freedom and real living standards. Measured purely by falling joblessness compared with 1932, millions felt immediate relief; yet judged by independent rights, working hours, and purchasing power, most ordinary labourers faced tighter state control and strained household budgets.</p><p>First, rearmament and public works slashed visible unemployment sharply. Official jobless figures dropped from six million in 1932 to under 300,000 by 1939, powered by Hjalmar Schacht’s New Plan and Mefo bills, Autobahn schemes, the RAD, and booming arms plants after 1935. Yet headline statistics masked sharp manipulation: Jews, political prisoners, and many married women were quietly removed from registers, while conscription absorbed young men—creating “invisible unemployment” rather than purely healthy peacetime economic growth.</p><p>Second, the German Labour Front, the DAF, and Strength Through Joy, known as KdF, exchanged lost freedom for tightly controlled perks. After banning independent trade unions and strikes in May 1933, Robert Ley’s DAF fixed wages low and barred workers from quitting freely or bargaining fairly. To soften resentment, KdF subsidised cinema tickets, sports clubs, and cruises while Beauty of Labour tidied factory canteens. Even so, only a small minority ever boarded prized cruise ships, and not one ordinary saver received a promised KdF Volkswagen car before war erupted in September 1939.</p><p>Third, real living standards tightened steadily inside ordinary households. Between 1933 and 1939, average weekly shifts lengthened from roughly 43 to 49 hours while rising food prices steadily eroded flat wages. Under Hermann Göring’s Four-Year Plan, munitions came strictly first—“guns before butter”—leaving families short of coffee, butter, tropical fruit, and good-quality clothes.</p><p>Overall, I largely disagree with the statement. Restoring steady jobs rescued millions from Great Depression ruin, creating genuine short-term relief across towns and villages. Yet stripped of trade unions, pushed into longer weeks, and facing mounting consumer shortages, ordinary German labourers paid a steep long-term price for Nazi rearmament and war preparation.</p>",
             "model_tiers": {
               "tier_1": {
                 "title": "Level 1–2 Benchmark",
@@ -13646,10 +13646,10 @@
               "tier_3": {
                 "title": "Level 4 Top-Band Benchmark",
                 "score": "16/16",
-                "text": "<p>Deciding whether German workers truly benefited between 1933 and 1939 requires weighing two competing criteria: restored job security against workplace freedom and real living standards. Measured purely by falling joblessness compared with 1932, millions felt immediate relief; yet judged by independent rights, working hours, and purchasing power, most ordinary labourers faced tighter state control and strained household budgets.</p><p>First, rearmament and public works slashed visible unemployment sharply. Official jobless figures dropped from six million in 1932 to under 300,000 by 1939, powered by Autobahn projects, the National Labour Service, or RAD, and booming arms plants after 1935. Yet headline statistics masked sharp manipulation: Jews, political prisoners, and many married women were quietly removed from registers, while conscription absorbed young men—creating “invisible unemployment” rather than purely healthy peacetime economic growth.</p><p>Second, the German Labour Front, the DAF, and Strength Through Joy, known as KdF, exchanged lost freedom for tightly controlled perks. After banning independent trade unions and strikes in May 1933, Robert Ley’s DAF fixed wages low and barred workers from quitting freely or bargaining fairly. To soften resentment, KdF subsidised cinema tickets, sports clubs, and cruises while Beauty of Labour tidied factory canteens. Even so, only a small minority ever boarded prized cruise ships, and not one ordinary saver received a promised KdF Volkswagen car before war erupted in September 1939.</p><p>Third, real living standards tightened steadily inside ordinary households. Between 1933 and 1939, average weekly shifts lengthened from roughly 43 to 49 hours while rising food prices steadily eroded flat wages. Under Hermann Göring’s Four-Year Plan, munitions came strictly first—“guns before butter”—leaving families short of coffee, butter, tropical fruit, and good-quality clothes.</p><p>Overall, I largely disagree with the statement. Restoring steady jobs rescued millions from Great Depression ruin, creating genuine short-term relief across towns and villages. Yet stripped of trade unions, pushed into longer weeks, and facing mounting consumer shortages, ordinary German labourers paid a steep long-term price for Nazi rearmament and war preparation.</p>"
+                "text": "<p>Deciding whether German workers truly benefited between 1933 and 1939 requires weighing two competing criteria: restored job security against workplace freedom and real living standards. Measured purely by falling joblessness compared with 1932, millions felt immediate relief; yet judged by independent rights, working hours, and purchasing power, most ordinary labourers faced tighter state control and strained household budgets.</p><p>First, rearmament and public works slashed visible unemployment sharply. Official jobless figures dropped from six million in 1932 to under 300,000 by 1939, powered by Hjalmar Schacht’s New Plan and Mefo bills, Autobahn schemes, the RAD, and booming arms plants after 1935. Yet headline statistics masked sharp manipulation: Jews, political prisoners, and many married women were quietly removed from registers, while conscription absorbed young men—creating “invisible unemployment” rather than purely healthy peacetime economic growth.</p><p>Second, the German Labour Front, the DAF, and Strength Through Joy, known as KdF, exchanged lost freedom for tightly controlled perks. After banning independent trade unions and strikes in May 1933, Robert Ley’s DAF fixed wages low and barred workers from quitting freely or bargaining fairly. To soften resentment, KdF subsidised cinema tickets, sports clubs, and cruises while Beauty of Labour tidied factory canteens. Even so, only a small minority ever boarded prized cruise ships, and not one ordinary saver received a promised KdF Volkswagen car before war erupted in September 1939.</p><p>Third, real living standards tightened steadily inside ordinary households. Between 1933 and 1939, average weekly shifts lengthened from roughly 43 to 49 hours while rising food prices steadily eroded flat wages. Under Hermann Göring’s Four-Year Plan, munitions came strictly first—“guns before butter”—leaving families short of coffee, butter, tropical fruit, and good-quality clothes.</p><p>Overall, I largely disagree with the statement. Restoring steady jobs rescued millions from Great Depression ruin, creating genuine short-term relief across towns and villages. Yet stripped of trade unions, pushed into longer weeks, and facing mounting consumer shortages, ordinary German labourers paid a steep long-term price for Nazi rearmament and war preparation.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks. Refer precisely to Economics Minister Hjalmar Schacht’s New Plan and Mefo bills alongside Four-Year Plan rearmament.",
             "scaffolding": {
               "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
               "button_label": "Starters & Connectives",
@@ -13870,7 +13870,7 @@
             "html": "Nazi propaganda restricted women to Kinder, Küche, Kirche (Children, Kitchen, Church).",
             "spoken": "Nazi propaganda restricted women to Kinder, Küche, Kirche (Children, Kitchen, Church). Female doctors, lawyers, and civil servants were pushed out of jobs to raise Germany’s birth rate. Newlyweds received marriage loans (cancelled by a quarter for each child born), while mothers of four, six, or eight children earned bronze, silver, or gold Mother’s Cross medals. Yet rearmament soon caused severe labour shortages. By 1937–1939, Hitler had to U-turn, quietly urging women back into factories and offices—often earning less than men while still expected to raise large families.",
             "spokenText": "Nazi propaganda restricted women to Kinder, Küche, Kirche (Children, Kitchen, Church). Female doctors, lawyers, and civil servants were pushed out of jobs to raise Germany’s birth rate. Newlyweds received marriage loans (cancelled by a quarter for each child born), while mothers of four, six, or eight children earned bronze, silver, or gold Mother’s Cross medals. Yet rearmament soon caused severe labour shortages. By 1937–1939, Hitler had to U-turn, quietly urging women back into factories and offices—often earning less than men while still expected to raise large families.",
-            "paired_prose_hash": "9d2377ad39",
+            "paired_prose_hash": "b94dd7118b",
             "question": "How did Nazi policies towards women clash with economic labour shortages by 1939?",
             "img": "/images/aqa_germany/l10_b1_mothers_cross_award.jpg",
             "image": "/images/aqa_germany/l10_b1_mothers_cross_award.jpg",
@@ -13888,7 +13888,7 @@
             "html": "Across the Nazi economy, official unemployment tumbled from six million (1932) to under half a million by 1939.",
             "spoken": "Across the Nazi economy, official unemployment tumbled from six million (1932) to under half a million by 1939. All men aged 18–25 served six months inside the RAD (National Labour Service), digging ditches and draining marshes for tiny pocket money. Huge public schemes built 3,500 km of sleek autobahns, hospitals, and schools. Even more decisive was illegal military spending. From 1935, conscription pulled over a million young men into the army. Meanwhile, massive rearmament poured billions into steelworks, tanks, and aircraft, driving Germany towards war.",
             "spokenText": "Across the Nazi economy, official unemployment tumbled from six million (1932) to under half a million by 1939. All men aged 18–25 served six months inside the RAD (National Labour Service), digging ditches and draining marshes for tiny pocket money. Huge public schemes built 3,500 km of sleek autobahns, hospitals, and schools. Even more decisive was illegal military spending. From 1935, conscription pulled over a million young men into the army. Meanwhile, massive rearmament poured billions into steelworks, tanks, and aircraft, driving Germany towards war.",
-            "paired_prose_hash": "b9e643ac5c",
+            "paired_prose_hash": "d8f5d32325",
             "question": "How did public works and rearmament slash official unemployment by 1939?",
             "img": "/images/aqa_germany/l09_b2_autobahn_construction_1939.jpg",
             "image": "/images/aqa_germany/l09_b2_autobahn_construction_1939.jpg",
@@ -14069,7 +14069,7 @@
           "heading": "1935–1945: Bishop Galen & Dietrich Bonhoeffer",
           "question": "Why did Bishop Galen and Dietrich Bonhoeffer challenge the regime’s crimes?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> In August 1941, Catholic <strong>Bishop Galen</strong> of Münster led fearless <strong>moral</strong> resistance with sermons condemning the secret T4 murder of disabled Germans. Because Galen was hugely popular among Catholics, Hitler hesitated to execute him during wartime and ordered the killings halted officially—though some continued secretly.</p>\n<p><span class=\"para-ref\">[2.2]</span> Protestant pastor <strong>Dietrich Bonhoeffer</strong> went further, running an underground seminary before joining military intelligence plotters against Hitler. Arrested in 1943, Bonhoeffer was hanged at Flossenbürg camp weeks before liberation in April 1945.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> In August 1941, Catholic <strong>Bishop Galen</strong> of Münster led fearless <strong>moral</strong> resistance through bold sermons condemning the secret T4 murder of over 70,000 disabled Germans. Because Galen enjoyed huge loyalty among Catholics, Hitler hesitated to arrest him during wartime. Public anger forced the regime to halt T4 killings officially, though quieter murders continued.</p>\n<p><span class=\"para-ref\">[2.2]</span> Protestant pastor <strong>Dietrich Bonhoeffer</strong> went further still, running an underground Confessing Church seminary before joining military intelligence plotters against Hitler. Arrested by the Gestapo in 1943, Bonhoeffer was hanged at Flossenbürg camp barely weeks before Allied liberation in April 1945.</p>",
           "image": "/images/weimar_nazi_germany/kt3/wng_l12_b4_galen_monument_muenster.jpg",
           "image_alt": "Bronze statue of Bishop Clemens August Graf von Galen beside Münster Cathedral",
           "caption": "Memorial statue of Bishop Clemens August von Galen in Münster, who publicly condemned the T4 murders (CC BY-SA 4.0).",
@@ -14078,8 +14078,8 @@
           "trigger": "Moral resistance from Galen slowed T4 killings; Bonhoeffer joined plots against Hitler and died in 1945.",
           "desc": "Moral resistance from Galen slowed T4 killings; Bonhoeffer joined plots against Hitler and died in 1945.",
           "connective": "Young university students in Munich risked their lives speaking plain truth.",
-          "prose_hash": "4264d629e5",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> In August 1941, Catholic <strong>Bishop Galen</strong> of Münster led fearless <strong>moral</strong> resistance with sermons condemning the secret T4 murder of disabled Germans. Because Galen was hugely popular among Catholics, Hitler hesitated to execute him during wartime and ordered the killings halted officially—though some continued secretly.</p>\n<p><span class=\"para-ref\">[2.2]</span> Protestant pastor <strong>Dietrich Bonhoeffer</strong> went further, running an underground seminary before joining military intelligence plotters against Hitler. Arrested in 1943, Bonhoeffer was hanged at Flossenbürg camp weeks before liberation in April 1945.</p>",
+          "prose_hash": "02154b3313",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> In August 1941, Catholic <strong>Bishop Galen</strong> of Münster led fearless <strong>moral</strong> resistance through bold sermons condemning the secret T4 murder of over 70,000 disabled Germans. Because Galen enjoyed huge loyalty among Catholics, Hitler hesitated to arrest him during wartime. Public anger forced the regime to halt T4 killings officially, though quieter murders continued.</p>\n<p><span class=\"para-ref\">[2.2]</span> Protestant pastor <strong>Dietrich Bonhoeffer</strong> went further still, running an underground Confessing Church seminary before joining military intelligence plotters against Hitler. Arrested by the Gestapo in 1943, Bonhoeffer was hanged at Flossenbürg camp barely weeks before Allied liberation in April 1945.</p>",
           "theme_heading": "Bishop Galen & Dietrich Bonhoeffer",
           "act_title": "Bishop Galen & Dietrich Bonhoeffer"
         },
@@ -14200,7 +14200,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "Why did Bishop Galen and Dietrich Bonhoeffer challenge the regime’s crimes?",
-          "prose_hash": "4264d629e5"
+          "prose_hash": "02154b3313"
         },
         {
           "stage_num": 3,
@@ -14262,7 +14262,7 @@
             "desc": "In August 1941, Catholic Bishop Galen of Münster led fearless moral resistance with sermons condemning the secret T4 murder of disabled Germans.",
             "connective": "Young university students in Munich risked their lives speaking plain truth.",
             "step": 2,
-            "prose_hash": "4264d629e5"
+            "prose_hash": "02154b3313"
           },
           {
             "stage": 3,
@@ -15221,7 +15221,7 @@
             "html": "Not every teenager embraced the Hitler Youth.",
             "spoken": "Not every teenager embraced the Hitler Youth. Working-class bands called the Edelweiss Pirates wore checked shirts, sang mocking songs, camped freely outside cities, and fought Hitler Youth patrols. Exiled opponents also smuggled Prague’s Neuer Vorwärts paper back inside. During wartime in Cologne, some Pirates sheltered army deserters and stole rations before the Gestapo hanged several teenage leaders publicly in 1944. Middle-class Swing Youth rebelled through American jazz such as Louis Armstrong, British hairstyles, and dance clubs banned as “un-German”. Most sought passive non-conformity rather than revolution. Ignoring rallies and telling quiet jokes stayed widespread, yet dancing to jazz still risked arrest.",
             "spokenText": "Not every teenager embraced the Hitler Youth. Working-class bands called the Edelweiss Pirates wore checked shirts, sang mocking songs, camped freely outside cities, and fought Hitler Youth patrols. Exiled opponents also smuggled Prague’s Neuer Vorwärts paper back inside. During wartime in Cologne, some Pirates sheltered army deserters and stole rations before the Gestapo hanged several teenage leaders publicly in 1944. Middle-class Swing Youth rebelled through American jazz such as Louis Armstrong, British hairstyles, and dance clubs banned as “un-German”. Most sought passive non-conformity rather than revolution. Ignoring rallies and telling quiet jokes stayed widespread, yet dancing to jazz still risked arrest.",
-            "paired_prose_hash": "fde2cccfff",
+            "paired_prose_hash": "02154b3313",
             "question": "How did the Edelweiss Pirates and Swing Youth practise youth non-conformity?",
             "img": "/images/aqa_germany/l12_src_c_edelweiss_pirates_cell_graffiti.jpg",
             "image": "/images/aqa_germany/l12_src_c_edelweiss_pirates_cell_graffiti.jpg",
@@ -15398,7 +15398,7 @@
           "heading": "1939–1942: Rationing, Black Market, Evacuations & Morale",
           "question": "How did rationing, shortages, and evacuations shift civilian morale from 1939?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Days before war began in September 1939, the regime launched strict <strong>rationing</strong> covering bread, meat, soap, and clothing. Early victories briefly raised <strong>shifting home front morale</strong>. Yet biting winters and worsening <strong>shortages</strong> emptied shelves, fuelling an illegal <strong>black market</strong> in coffee, butter, and coats.</p>\n<p><span class=\"para-ref\">[1.2]</span> To protect children from growing air raids, authorities organised mass <strong>evacuations</strong> from industrial cities into rural villages. Separated families struggled with resentment between city evacuees and stretched country hosts as the war dragged on.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Days before war opened in September 1939, the regime imposed strict <strong>rationing</strong> cards for bread, meat, soap, coal, and clothing. Early victories across Poland and France briefly lifted <strong>shifting home front morale</strong>. Yet freezing winters and growing <strong>shortages</strong> emptied ordinary shops, fuelling an illegal <strong>black market</strong> trading coffee, butter, and warm coats at steep prices.</p>\n<p><span class=\"para-ref\">[1.2]</span> As Allied air raids intensified, authorities arranged mass <strong>evacuations</strong> moving city children into rural villages. Separated families suffered acute distress, while cultural friction grew between urban evacuees and stretched country hosts throughout the long conflict.</p>",
           "image": "/images/aqa_germany/l09_src_d_german_ration_card_ww2.jpg",
           "image_alt": "German wartime meat ration card (Reichsfleischkarte) from Heilbronn valid September–October 1942",
           "caption": "German wartime meat ration card (<em>Reichsfleischkarte</em>, Heilbronn, September–October 1942) (Public Domain).",
@@ -15407,8 +15407,8 @@
           "trigger": "Early victory cheer faded fast as rationing, black-market bartering, and child evacuations reshaped family life.",
           "desc": "Early victory cheer faded fast as rationing, black-market bartering, and child evacuations reshaped family life.",
           "connective": "After defeats in Russia, the regime demanded total sacrifice.",
-          "prose_hash": "5b1f43e2cf",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Days before war began in September 1939, the regime launched strict <strong>rationing</strong> covering bread, meat, soap, and clothing. Early victories briefly raised <strong>shifting home front morale</strong>. Yet biting winters and worsening <strong>shortages</strong> emptied shelves, fuelling an illegal <strong>black market</strong> in coffee, butter, and coats.</p>\n<p><span class=\"para-ref\">[1.2]</span> To protect children from growing air raids, authorities organised mass <strong>evacuations</strong> from industrial cities into rural villages. Separated families struggled with resentment between city evacuees and stretched country hosts as the war dragged on.</p>",
+          "prose_hash": "e20db418c2",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Days before war opened in September 1939, the regime imposed strict <strong>rationing</strong> cards for bread, meat, soap, coal, and clothing. Early victories across Poland and France briefly lifted <strong>shifting home front morale</strong>. Yet freezing winters and growing <strong>shortages</strong> emptied ordinary shops, fuelling an illegal <strong>black market</strong> trading coffee, butter, and warm coats at steep prices.</p>\n<p><span class=\"para-ref\">[1.2]</span> As Allied air raids intensified, authorities arranged mass <strong>evacuations</strong> moving city children into rural villages. Separated families suffered acute distress, while cultural friction grew between urban evacuees and stretched country hosts throughout the long conflict.</p>",
           "theme_heading": "Rationing, Black Market, Evacuations & Morale",
           "act_title": "Rationing, Black Market, Evacuations & Morale"
         },
@@ -15420,7 +15420,7 @@
           "heading": "1942–1944: Albert Speer & Total War Mobilisation",
           "question": "How did Albert Speer and Goebbels push Germany into Total War after 1942?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> After Germany’s catastrophic defeat at Stalingrad (January 1943), Goebbels screamed “Do you want Total War?” at Berlin’s Sportpalast. Armaments Minister <strong>Albert Speer</strong> streamlined factories for ruthless <strong>Total War mobilisation</strong>—most cafés, theatres, and luxury shops were closed to save fuel and labour for tanks and aircraft.</p>\n<p><span class=\"para-ref\">[2.2]</span> Speer tripled German weapons output between 1942 and mid-1944 despite constant air raids. Yet extending working weeks to 60 hours exhausted civilians, leaving little food or energy across bombed industrial cities.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> After Germany’s catastrophic defeat at Stalingrad in January 1943, Goebbels demanded “Do you want Total War?” at Berlin’s Sportpalast. Armaments Minister <strong>Albert Speer</strong> centralised factories under ruthless <strong>Total War mobilisation</strong>. Most cafés, theatres, and luxury shops were closed to save fuel and labour for tanks, shells, and aircraft.</p>\n<p><span class=\"para-ref\">[2.2]</span> Speer tripled German weapons output between 1942 and mid-1944 despite relentless Allied bombing raids. Yet working weeks stretched up to 60 hours per week. Dwindling rations and long shifts exhausted ordinary civilians across shattered industrial cities.</p>",
           "image": "/images/interwar_ww2/l04_banner_stalingrad_ruins_1942.jpg",
           "image_alt": "Soviet soldiers fighting inside the shattered ruins of Stalingrad, September 1942",
           "caption": "Street fighting in the ruins of Stalingrad (September 1942)—the turning point that forced Goebbels’s Total War drive (Public Domain).",
@@ -15429,8 +15429,8 @@
           "trigger": "Speer shut non-essential businesses and drove 60-hour weeks, tripling weapons output even under air raids.",
           "desc": "Speer shut non-essential businesses and drove 60-hour weeks, tripling weapons output even under air raids.",
           "connective": "Filling those war factories forced Hitler to drop old rules on women and foreigners.",
-          "prose_hash": "c8c5a183c7",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> After Germany’s catastrophic defeat at Stalingrad (January 1943), Goebbels screamed “Do you want Total War?” at Berlin’s Sportpalast. Armaments Minister <strong>Albert Speer</strong> streamlined factories for ruthless <strong>Total War mobilisation</strong>—most cafés, theatres, and luxury shops were closed to save fuel and labour for tanks and aircraft.</p>\n<p><span class=\"para-ref\">[2.2]</span> Speer tripled German weapons output between 1942 and mid-1944 despite constant air raids. Yet extending working weeks to 60 hours exhausted civilians, leaving little food or energy across bombed industrial cities.</p>",
+          "prose_hash": "7ace4a2ed9",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> After Germany’s catastrophic defeat at Stalingrad in January 1943, Goebbels demanded “Do you want Total War?” at Berlin’s Sportpalast. Armaments Minister <strong>Albert Speer</strong> centralised factories under ruthless <strong>Total War mobilisation</strong>. Most cafés, theatres, and luxury shops were closed to save fuel and labour for tanks, shells, and aircraft.</p>\n<p><span class=\"para-ref\">[2.2]</span> Speer tripled German weapons output between 1942 and mid-1944 despite relentless Allied bombing raids. Yet working weeks stretched up to 60 hours per week. Dwindling rations and long shifts exhausted ordinary civilians across shattered industrial cities.</p>",
           "theme_heading": "Albert Speer & Total War Mobilisation",
           "act_title": "Albert Speer & Total War Mobilisation"
         },
@@ -15540,7 +15540,7 @@
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did rationing, shortages, and evacuations shift civilian morale from 1939?",
-          "prose_hash": "e768de2413"
+          "prose_hash": "e20db418c2"
         },
         {
           "stage_num": 2,
@@ -15551,7 +15551,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "How did Albert Speer and Goebbels push Germany into Total War after 1942?",
-          "prose_hash": "c8c5a183c7"
+          "prose_hash": "7ace4a2ed9"
         },
         {
           "stage_num": 3,
@@ -15601,7 +15601,7 @@
             "desc": "Days before war began in September 1939, the regime launched strict rationing covering bread, meat, soap, and clothing.",
             "connective": "After defeats in Russia, the regime demanded total sacrifice.",
             "step": 1,
-            "prose_hash": "e768de2413"
+            "prose_hash": "e20db418c2"
           },
           {
             "stage": 2,
@@ -15613,7 +15613,7 @@
             "desc": "After Germany’s catastrophic defeat at Stalingrad (January 1943), Goebbels screamed “Do you want Total War?” at Berlin’s Sportpalast.",
             "connective": "Filling those war factories forced Hitler to drop old rules on women and foreigners.",
             "step": 2,
-            "prose_hash": "c8c5a183c7"
+            "prose_hash": "7ace4a2ed9"
           },
           {
             "stage": 3,
@@ -16333,7 +16333,7 @@
               "Rationing and Total War",
               "Military defeat and terror"
             ],
-            "model": "<p>Between 1942 and May 1945, the German home front disintegrated steadily from nervous endurance into physical ruin and despair. Weighing urban destruction carefully against economic exhaustion and battlefield defeat shows that while bombing devastated everyday civilian life, overwhelming military advances sealed Germany’s final collapse.</p><p>First, Allied strategic bombing inflicted horrific casualties and crippled vital infrastructure. Area raids on Hamburg in 1943 and Dresden in February 1945 ignited terrifying firestorms killing around 400,000–500,000 German civilians across the entire Second World War, leaving millions homeless while disrupting railways, factories, and synthetic oil plants. Yet bombing alone failed to ignite mass rebellion against Hitler, partly because emergency relief and Goebbels’s propaganda stoked bitter fury toward Allied pilots rather than domestic revolt inside bombed neighbourhoods.</p><p>Second, severe rationing and Total War policies stretched home front morale past breaking point. Strict food, soap, and coal rations shrank relentlessly as Soviet forces liberated occupied farmland after 1943, fuelling thriving black markets and bitter resentment. Following Goebbels’s February 1943 Sportpalast speech, Albert Speer shuttered non-essential shops, dragged seven million starved forced labourers from occupied territories into factories, and mobilised women and teenage boys—pushing civilian exhaustion far past endurance even as arms output briefly peaked in 1944.</p><p>Third, catastrophic military defeats alongside desperate SS terror destroyed every lingering illusion of survival. Disaster at Stalingrad in 1943, Allied landings on D-Day in June 1944, and Soviet armies pouring into eastern Germany proved official victory slogans were lies. Only frantic SS flying courts executing thousands of deserters and the doomed Volkssturm militia kept fighting going until Hitler killed himself on 30 April and Germany surrendered unconditionally on 8 May 1945.</p><p>Overall, I agree only partially with the statement. Judged by civilian trauma and destroyed cities, bombing dealt shattering blows across the entire Reich; yet judged by decisive finality and unconditional regime surrender, simultaneous Allied military advances from East and West—compounded deeply by Total War exhaustion and acute starvation—ultimately destroyed Nazi Germany completely by May 1945.</p>",
+            "model": "<p>Between 1942 and May 1945, the German home front disintegrated steadily from nervous endurance into physical ruin and despair. Weighing urban destruction carefully against economic exhaustion and battlefield defeat shows that while bombing devastated everyday civilian life, overwhelming military advances sealed Germany’s final collapse.</p><p>First, Allied strategic bombing inflicted horrific casualties and crippled vital infrastructure. Area raids on Hamburg in 1943 and Dresden in February 1945 ignited terrifying firestorms killing around 400,000–500,000 German civilians across the entire Second World War, leaving millions homeless while disrupting railways, factories, and synthetic oil plants. Yet bombing alone failed to ignite mass rebellion against Hitler, partly because emergency relief and Goebbels’s propaganda stoked bitter fury toward Allied pilots rather than domestic revolt inside bombed neighbourhoods.</p><p>Second, severe rationing and Total War policies stretched home front morale past breaking point. Strict food, soap, and coal rations shrank relentlessly as Soviet forces liberated occupied farmland after 1943, fuelling thriving black markets and bitter resentment. Following Goebbels’s February 1943 Sportpalast speech, Albert Speer shuttered non-essential shops, exploited the brutal General Government in Poland and dragged seven million forced labourers from occupied territories into factories, and mobilised women and teenage boys—pushing civilian exhaustion far past endurance even as arms output briefly peaked in 1944.</p><p>Third, catastrophic military defeats alongside desperate SS terror destroyed every lingering illusion of survival. Disaster at Stalingrad in 1943, Allied landings on D-Day in June 1944, and Soviet armies pouring into eastern Germany proved official victory slogans were lies. Only frantic SS flying courts executing thousands of deserters and the doomed Volkssturm militia kept fighting going until Hitler killed himself on 30 April and Germany surrendered unconditionally on 8 May 1945.</p><p>Overall, I agree only partially with the statement. Judged by civilian trauma and destroyed cities, bombing dealt shattering blows across the entire Reich; yet judged by decisive finality and unconditional regime surrender, simultaneous Allied military advances from East and West—compounded deeply by Total War exhaustion and acute starvation—ultimately destroyed Nazi Germany completely by May 1945.</p>",
             "model_tiers": {
               "tier_1": {
                 "title": "Level 1–2 Benchmark",
@@ -16348,7 +16348,7 @@
               "tier_3": {
                 "title": "Level 4 Top-Band Benchmark",
                 "score": "16/16",
-                "text": "<p>Between 1942 and May 1945, the German home front disintegrated steadily from nervous endurance into physical ruin and despair. Weighing urban destruction carefully against economic exhaustion and battlefield defeat shows that while bombing devastated everyday civilian life, overwhelming military advances sealed Germany’s final collapse.</p><p>First, Allied strategic bombing inflicted horrific casualties and crippled vital infrastructure. Area raids on Hamburg in 1943 and Dresden in February 1945 ignited terrifying firestorms killing around 400,000–500,000 German civilians across the entire Second World War, leaving millions homeless while disrupting railways, factories, and synthetic oil plants. Yet bombing alone failed to ignite mass rebellion against Hitler, partly because emergency relief and Goebbels’s propaganda stoked bitter fury toward Allied pilots rather than domestic revolt inside bombed neighbourhoods.</p><p>Second, severe rationing and Total War policies stretched home front morale past breaking point. Strict food, soap, and coal rations shrank relentlessly as Soviet forces liberated occupied farmland after 1943, fuelling thriving black markets and bitter resentment. Following Goebbels’s February 1943 Sportpalast speech, Albert Speer shuttered non-essential shops, dragged seven million starved forced labourers from occupied territories into factories, and mobilised women and teenage boys—pushing civilian exhaustion far past endurance even as arms output briefly peaked in 1944.</p><p>Third, catastrophic military defeats alongside desperate SS terror destroyed every lingering illusion of survival. Disaster at Stalingrad in 1943, Allied landings on D-Day in June 1944, and Soviet armies pouring into eastern Germany proved official victory slogans were lies. Only frantic SS flying courts executing thousands of deserters and the doomed Volkssturm militia kept fighting going until Hitler killed himself on 30 April and Germany surrendered unconditionally on 8 May 1945.</p><p>Overall, I agree only partially with the statement. Judged by civilian trauma and destroyed cities, bombing dealt shattering blows across the entire Reich; yet judged by decisive finality and unconditional regime surrender, simultaneous Allied military advances from East and West—compounded deeply by Total War exhaustion and acute starvation—ultimately destroyed Nazi Germany completely by May 1945.</p>"
+                "text": "<p>Between 1942 and May 1945, the German home front disintegrated steadily from nervous endurance into physical ruin and despair. Weighing urban destruction carefully against economic exhaustion and battlefield defeat shows that while bombing devastated everyday civilian life, overwhelming military advances sealed Germany’s final collapse.</p><p>First, Allied strategic bombing inflicted horrific casualties and crippled vital infrastructure. Area raids on Hamburg in 1943 and Dresden in February 1945 ignited terrifying firestorms killing around 400,000–500,000 German civilians across the entire Second World War, leaving millions homeless while disrupting railways, factories, and synthetic oil plants. Yet bombing alone failed to ignite mass rebellion against Hitler, partly because emergency relief and Goebbels’s propaganda stoked bitter fury toward Allied pilots rather than domestic revolt inside bombed neighbourhoods.</p><p>Second, severe rationing and Total War policies stretched home front morale past breaking point. Strict food, soap, and coal rations shrank relentlessly as Soviet forces liberated occupied farmland after 1943, fuelling thriving black markets and bitter resentment. Following Goebbels’s February 1943 Sportpalast speech, Albert Speer shuttered non-essential shops, exploited the brutal General Government in Poland and dragged seven million forced labourers from occupied territories into factories, and mobilised women and teenage boys—pushing civilian exhaustion far past endurance even as arms output briefly peaked in 1944.</p><p>Third, catastrophic military defeats alongside desperate SS terror destroyed every lingering illusion of survival. Disaster at Stalingrad in 1943, Allied landings on D-Day in June 1944, and Soviet armies pouring into eastern Germany proved official victory slogans were lies. Only frantic SS flying courts executing thousands of deserters and the doomed Volkssturm militia kept fighting going until Hitler killed himself on 30 April and Germany surrendered unconditionally on 8 May 1945.</p><p>Overall, I agree only partially with the statement. Judged by civilian trauma and destroyed cities, bombing dealt shattering blows across the entire Reich; yet judged by decisive finality and unconditional regime surrender, simultaneous Allied military advances from East and West—compounded deeply by Total War exhaustion and acute starvation—ultimately destroyed Nazi Germany completely by May 1945.</p>"
               }
             },
             "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
@@ -16572,7 +16572,7 @@
             "html": "Days before war began in September 1939, the regime launched strict rationing covering bread, meat, soap, and clothing.",
             "spoken": "Days before war began in September 1939, the regime launched strict rationing covering bread, meat, soap, and clothing. Early victories briefly raised shifting home front morale. Yet biting winters and worsening shortages emptied shelves, fuelling an illegal black market in coffee, butter, and coats. To protect children from growing air raids, authorities organised mass evacuations from industrial cities into rural villages. Separated families struggled with resentment between city evacuees and stretched country hosts as the war dragged on.",
             "spokenText": "Days before war began in September 1939, the regime launched strict rationing covering bread, meat, soap, and clothing. Early victories briefly raised shifting home front morale. Yet biting winters and worsening shortages emptied shelves, fuelling an illegal black market in coffee, butter, and coats. To protect children from growing air raids, authorities organised mass evacuations from industrial cities into rural villages. Separated families struggled with resentment between city evacuees and stretched country hosts as the war dragged on.",
-            "paired_prose_hash": "5b1f43e2cf",
+            "paired_prose_hash": "7ace4a2ed9",
             "question": "How did rationing, shortages, and evacuations shift civilian morale from 1939?",
             "img": "/images/aqa_germany/l09_src_d_german_ration_card_ww2.jpg",
             "image": "/images/aqa_germany/l09_src_d_german_ration_card_ww2.jpg",

@@ -218,6 +218,15 @@
                         "stageIndex": 0,
                         "searchTerm": "John, Barons & Free",
                         "gloss": "Clauses 12 and 39 banned arbitrary scutage without counsel and promised free men lawful trial."
+                      },
+                      {
+                        "id": "kt1_t2_s1_c1_t_hc",
+                        "tier": 5,
+                        "label": "Habeas Corpus: Legacy of Clause 39",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "habeas corpus",
+                        "gloss": "Magna Carta Clause 39 protection against unlawful imprisonment without trial."
                       }
                     ]
                   }
@@ -793,6 +802,15 @@
                         "stageIndex": 0,
                         "searchTerm": "Charles I & English",
                         "gloss": "MPs forced Charles to sign the 1628 Petition of Right before he locked out Parliament in March 1629."
+                      },
+                      {
+                        "id": "kt2_t2_s1_c1_t_lp",
+                        "tier": 5,
+                        "label": "Long Parliament funded New Model Army",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "Long Parliament",
+                        "gloss": "Parliament sitting from 1640 that funded the New Model Army through regular taxation."
                       }
                     ]
                   }
@@ -1017,6 +1035,15 @@
                         "stageIndex": 2,
                         "searchTerm": "Charles I, Colonel P",
                         "gloss": "A loyal Rump Parliament tried Charles I for treason and executed him at Whitehall on 30 January 1649."
+                      },
+                      {
+                        "id": "kt2_t3_s3_c1_t_gr",
+                        "tier": 5,
+                        "label": "1689 Bill of Rights & William of Orange",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "William of Orange",
+                        "gloss": "1688–89 Glorious Revolution cemented constitutional monarchy under Parliament."
                       }
                     ]
                   }
@@ -2078,7 +2105,7 @@
                       {
                         "id": "kt4_t3_s1_c1_t2",
                         "tier": 5,
-                        "label": "Baldwin built OMS before 1926 Samuel crisis",
+                        "label": "OMS built before 1926 Samuel Commission",
                         "lessonIndex": 14,
                         "stageIndex": 0,
                         "searchTerm": "Miners Arthur Cook",

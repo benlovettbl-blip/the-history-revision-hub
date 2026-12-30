@@ -504,8 +504,8 @@ window.unitData = {
             "<span class=\"para-ref\">[2.1]</span> Open war broke out between **Cyrus** and **Astyages** between 553 and 550 BC. In **Herodotus’** dramatic story, Astyages foolishly gave command of his army to Harpagus—the very general whose son Astyages had once murdered at a royal feast. Mid-battle on the plain of Pasargadae, Harpagus switched sides to Cyrus.",
             "<span class=\"para-ref\">[2.2]</span> Remarkably, a contemporary Babylonian clay tablet—the **Nabonidus Chronicle**—backs up the core story of betrayal. When Astyages marched against **Anshan** in 550 BC, his own **Median army mutinied** and handed him over in chains. Cyrus took Ecbatana, spared Astyages’ life, and made Median nobles loyal partners."
           ],
-          "text": "<span class=\"para-ref\">[2.1]</span> Open war broke out between **Cyrus** and **Astyages** between 553 and 550 BC. In **Herodotus’** dramatic story, Astyages foolishly gave command of his army to Harpagus—the very general whose son Astyages had once murdered at a royal feast. Mid-battle on the plain of Pasargadae, Harpagus switched sides to Cyrus.\n\n<span class=\"para-ref\">[2.2]</span> Remarkably, a contemporary Babylonian clay tablet—the **Nabonidus Chronicle**—backs up the core story of betrayal. When Astyages marched against **Anshan** in 550 BC, his own **Median army mutinied** and handed him over in chains. Cyrus took Ecbatana, spared Astyages’ life, and made Median nobles loyal partners.",
-          "content": "<span class=\"para-ref\">[2.1]</span> Open war broke out between **Cyrus** and **Astyages** between 553 and 550 BC. In **Herodotus’** dramatic story, Astyages foolishly gave command of his army to Harpagus—the very general whose son Astyages had once murdered at a royal feast. Mid-battle on the plain of Pasargadae, Harpagus switched sides to Cyrus.\n\n<span class=\"para-ref\">[2.2]</span> Remarkably, a contemporary Babylonian clay tablet—the **Nabonidus Chronicle**—backs up the core story of betrayal. When Astyages marched against **Anshan** in 550 BC, his own **Median army mutinied** and handed him over in chains. Cyrus took Ecbatana, spared Astyages’ life, and made Median nobles loyal partners."
+          "text": "<span class=\"para-ref\">[2.1]</span> Open war broke out between **Cyrus** and **Astyages** between 553 and 550 BC. In **Herodotus’** dramatic story, Astyages foolishly gave command of his army to Harpagus—the very general whose murdered son Astyages had once fed to him at a royal feast. Mid-battle on the plain of Pasargadae, Harpagus switched sides to Cyrus.\n\n<span class=\"para-ref\">[2.2]</span> Remarkably, a contemporary Babylonian clay tablet—the **Nabonidus Chronicle**—backs up the core story of betrayal. When Astyages marched against **Anshan** in 550 BC, his own **Median army mutinied** and handed him over in chains. Cyrus captured Ecbatana, spared Astyages’ life, and made Median nobles trusted ruling partners.",
+          "content": "<span class=\"para-ref\">[2.1]</span> Open war broke out between **Cyrus** and **Astyages** between 553 and 550 BC. In **Herodotus’** dramatic story, Astyages foolishly gave command of his army to Harpagus—the very general whose murdered son Astyages had once fed to him at a royal feast. Mid-battle on the plain of Pasargadae, Harpagus switched sides to Cyrus.\n\n<span class=\"para-ref\">[2.2]</span> Remarkably, a contemporary Babylonian clay tablet—the **Nabonidus Chronicle**—backs up the core story of betrayal. When Astyages marched against **Anshan** in 550 BC, his own **Median army mutinied** and handed him over in chains. Cyrus captured Ecbatana, spared Astyages’ life, and made Median nobles trusted ruling partners."
         },
         {
           "act": 3,
@@ -651,7 +651,7 @@ window.unitData = {
           "summary": "The Nabonidus Chronicle records that Astyages’ own Median army mutinied, seized him in chains, and handed him to Cyrus, who captured Ecbatana and spared Astyages.",
           "step": 2,
           "heading": "Why did Astyages lose to Cyrus in 550 BC according to Babylonian clay records?",
-          "prose_hash": "bff2830ae4"
+          "prose_hash": "8df964b6c5"
         },
         {
           "stage": 3,
@@ -706,7 +706,7 @@ window.unitData = {
             "question": "Why did Astyages lose to Cyrus in 550 BC according to Babylonian clay records?",
             "answer": "Astyages’ own Median soldiers rebelled against him, put him in chains, and delivered him to Cyrus, who seized Ecbatana and co-opted Median nobles like Harpagus.",
             "step": 2,
-            "prose_hash": "bff2830ae4"
+            "prose_hash": "8df964b6c5"
           },
           {
             "stage": 3,
@@ -884,7 +884,7 @@ window.unitData = {
             "html": "When Median troops mutinied and handed over <strong>Astyages</strong> in chains, Cyrus took <strong>Ecbatana</strong> and promoted <strong>Median nobles</strong>.",
             "spoken": "When Median troops mutinied and handed over Astyages in chains, Cyrus captured Ecbatana and co-opted Median nobles.",
             "connective": "Then a sudden army mutiny handed Media to Cyrus.",
-            "paired_prose_hash": "bff2830ae4"
+            "paired_prose_hash": "8df964b6c5"
           },
           {
             "badge": "Stage 3",
@@ -3280,8 +3280,8 @@ window.unitData = {
             "<span class=\"para-ref\">[1.1]</span> High on the grassy Murghab plain in **Persis**—where Persian riders had defeated **Astyages**—Greek iron chisels rang out across southern Iran. Around 546 BC, **Cyrus** ordered the construction of Pasargadae as his homeland royal capital. Instead of a cramped mud-brick fortress, he built airy stone halls across open parkland.",
             "<span class=\"para-ref\">[1.2]</span> Every cut block showed off the reach of Cyrus’ empire. Skilled **Lydian** and **Ionian Greek** masons from conquered Sardis laid smooth ashlar masonry in black-and-white stone, locked together with iron-and-lead clamps. Working beside **Babylonian** and Elamite carvers, they turned conquered peoples’ talents into Persian royal pride."
           ],
-          "text": "<span class=\"para-ref\">[1.1]</span> High on the grassy Murghab plain in **Persis**—where Persian riders had defeated **Astyages**—Greek iron chisels rang out across southern Iran. Around 546 BC, **Cyrus** ordered the construction of Pasargadae as his homeland royal capital. Instead of a cramped mud-brick fortress, he built airy stone halls across open parkland.\n\n<span class=\"para-ref\">[1.2]</span> Every cut block showed off the reach of Cyrus’ empire. Skilled **Lydian** and **Ionian Greek** masons from conquered Sardis laid smooth ashlar masonry in black-and-white stone, locked together with iron-and-lead clamps. Working beside **Babylonian** and Elamite carvers, they turned conquered peoples’ talents into Persian royal pride.",
-          "content": "<span class=\"para-ref\">[1.1]</span> High on the grassy Murghab plain in **Persis**—where Persian riders had defeated **Astyages**—Greek iron chisels rang out across southern Iran. Around 546 BC, **Cyrus** ordered the construction of Pasargadae as his homeland royal capital. Instead of a cramped mud-brick fortress, he built airy stone halls across open parkland.\n\n<span class=\"para-ref\">[1.2]</span> Every cut block showed off the reach of Cyrus’ empire. Skilled **Lydian** and **Ionian Greek** masons from conquered Sardis laid smooth ashlar masonry in black-and-white stone, locked together with iron-and-lead clamps. Working beside **Babylonian** and Elamite carvers, they turned conquered peoples’ talents into Persian royal pride.",
+          "text": "<span class=\"para-ref\">[1.1]</span> High on the grassy Murghab plain in **Persis**—where Persian riders had defeated **Astyages**—Greek iron chisels rang out across southern Iran. Around 546 BC, **Cyrus** ordered the construction of Pasargadae as his homeland royal capital. Instead of a cramped mud-brick fortress, he built airy columned halls and irrigated gardens across open parkland.\n\n<span class=\"para-ref\">[1.2]</span> Every cut block showed off the reach of Cyrus’ vast new empire. Skilled **Lydian** and **Ionian Greek** masons from conquered Sardis laid smooth ashlar masonry in black-and-white stone, locked together with iron-and-lead clamps. Working beside **Babylonian** and Elamite carvers, they turned conquered peoples’ talents into Persian royal pride.",
+          "content": "<span class=\"para-ref\">[1.1]</span> High on the grassy Murghab plain in **Persis**—where Persian riders had defeated **Astyages**—Greek iron chisels rang out across southern Iran. Around 546 BC, **Cyrus** ordered the construction of Pasargadae as his homeland royal capital. Instead of a cramped mud-brick fortress, he built airy columned halls and irrigated gardens across open parkland.\n\n<span class=\"para-ref\">[1.2]</span> Every cut block showed off the reach of Cyrus’ vast new empire. Skilled **Lydian** and **Ionian Greek** masons from conquered Sardis laid smooth ashlar masonry in black-and-white stone, locked together with iron-and-lead clamps. Working beside **Babylonian** and Elamite carvers, they turned conquered peoples’ talents into Persian royal pride.",
           "image": "/images/ocr_ancient/persia_pasargadae_palace_p.jpg",
           "image_alt": "Tall white limestone columns and ashlar stone bases of Cyrus’ Palace P on the plain of Pasargadae",
           "caption": "Limestone columns and smooth black-and-white ashlar plinths of Palace P (Residential Palace) at Pasargadae in Persis, crafted with Lydian and Ionian masonry techniques.",
@@ -3427,8 +3427,8 @@ window.unitData = {
             "<span class=\"para-ref\">[5.1]</span> Years later, **Herodotus** (3.89) recorded a telling Persian saying: Persians called Darius a shopkeeper and Cambyses a harsh master, but remembered **Cyrus** warmly as a \"father\". In twenty-nine years since inheriting tiny Anshan in 559 BC, he had united Media, Lydia, Ionian Greece, Babylonia, and the Levant.",
             "<span class=\"para-ref\">[5.2]</span> When news of Cyrus’ death on the steppe frontier reached Iran in **530 BC**, the empire held firm. Trained in kingship at Babylon, **Cambyses II** took the throne smoothly while his younger brother **Bardiya** (Smerdis) governed eastern lands—though unconquered Egypt and fraternal rivalry still lay ahead."
           ],
-          "text": "<span class=\"para-ref\">[5.1]</span> Years later, **Herodotus** (3.89) recorded a telling Persian saying: Persians called Darius a shopkeeper and Cambyses a harsh master, but remembered **Cyrus** warmly as a \"father\". In twenty-nine years since inheriting tiny Anshan in 559 BC, he had united Media, Lydia, Ionian Greece, Babylonia, and the Levant.\n\n<span class=\"para-ref\">[5.2]</span> When news of Cyrus’ death on the steppe frontier reached Iran in **530 BC**, the empire held firm. Trained in kingship at Babylon, **Cambyses II** took the throne smoothly while his younger brother **Bardiya** (Smerdis) governed eastern lands—though unconquered Egypt and fraternal rivalry still lay ahead.",
-          "content": "<span class=\"para-ref\">[5.1]</span> Years later, **Herodotus** (3.89) recorded a telling Persian saying: Persians called Darius a shopkeeper and Cambyses a harsh master, but remembered **Cyrus** warmly as a \"father\". In twenty-nine years since inheriting tiny Anshan in 559 BC, he had united Media, Lydia, Ionian Greece, Babylonia, and the Levant.\n\n<span class=\"para-ref\">[5.2]</span> When news of Cyrus’ death on the steppe frontier reached Iran in **530 BC**, the empire held firm. Trained in kingship at Babylon, **Cambyses II** took the throne smoothly while his younger brother **Bardiya** (Smerdis) governed eastern lands—though unconquered Egypt and fraternal rivalry still lay ahead.",
+          "text": "<span class=\"para-ref\">[5.1]</span> Years later, **Herodotus** (3.89) recorded a telling Persian saying: Persians called Darius a shopkeeper and Cambyses a harsh master, but remembered **Cyrus** warmly as a \"father\". Mild tribute and respect for local gods earned that loyalty. In twenty-nine years since inheriting tiny Anshan in 559 BC, he had united Media, Lydia, Ionian Greece, Babylonia, and the Levant.\n\n<span class=\"para-ref\">[5.2]</span> When news of Cyrus’ death on the steppe frontier reached Iran in **530 BC**, the empire held firm. Trained in kingship at Babylon, **Cambyses II** took the throne smoothly while his younger brother **Bardiya** (Smerdis) governed eastern lands—though unconquered Egypt and fraternal rivalry still lay ahead.",
+          "content": "<span class=\"para-ref\">[5.1]</span> Years later, **Herodotus** (3.89) recorded a telling Persian saying: Persians called Darius a shopkeeper and Cambyses a harsh master, but remembered **Cyrus** warmly as a \"father\". Mild tribute and respect for local gods earned that loyalty. In twenty-nine years since inheriting tiny Anshan in 559 BC, he had united Media, Lydia, Ionian Greece, Babylonia, and the Levant.\n\n<span class=\"para-ref\">[5.2]</span> When news of Cyrus’ death on the steppe frontier reached Iran in **530 BC**, the empire held firm. Trained in kingship at Babylon, **Cambyses II** took the throne smoothly while his younger brother **Bardiya** (Smerdis) governed eastern lands—though unconquered Egypt and fraternal rivalry still lay ahead.",
           "concept_widget": {
             "discussion_prompt": "Why did Persians remember Cyrus as a ‘father’, whereas later kings were called a harsh master or shopkeeper?",
             "shift_nodes": [
@@ -3453,7 +3453,7 @@ window.unitData = {
             "title": "From Anshan Vassal to ‘Father’ of an Empire",
             "placement": "post_stage_5",
             "continuity_anchor": "Throughout these gains, co-opting elites kept provinces loyal—earning Cyrus the title ‘father’ in Herodotus (3.89), though unconquered Egypt and fraternal rivalry lay ahead.",
-            "prose_hash": "97768e9ec1fb"
+            "prose_hash": "ebf7f40e08d8"
           }
         }
       ],
@@ -3467,7 +3467,7 @@ window.unitData = {
           "summary": "Cyrus built a royal capital in Persis on the site of his victory over Astyages, employing Lydian, Ionian, Babylonian, and Elamite masons to showcase imperial unity.",
           "step": 1,
           "heading": "Why did Cyrus begin the construction of Pasargadae using foreign craftsmen?",
-          "prose_hash": "aa81b9079d"
+          "prose_hash": "7b8da4eb93"
         },
         {
           "stage": 2,
@@ -3511,7 +3511,7 @@ window.unitData = {
           "summary": "Cyrus united Media, Lydia, Ionia, and Babylonia and passed the crown smoothly to Cambyses II, though Egypt remained unconquered and rivalry with Bardiya lingered.",
           "step": 5,
           "heading": "How securely had Cyrus established the Persian Empire by his death in 530 BC?",
-          "prose_hash": "619db24b5c"
+          "prose_hash": "715e20e08f"
         }
       ],
       "causal_domino_spine": {
@@ -3524,7 +3524,7 @@ window.unitData = {
             "question": "Why did Cyrus begin the construction of Pasargadae using foreign craftsmen?",
             "answer": "To give highland Persis a ceremonial capital worthy of empire, blending Lydian-Ionian ashlar stonecutting with Babylonian and Elamite artistry.",
             "step": 1,
-            "prose_hash": "aa81b9079d"
+            "prose_hash": "7b8da4eb93"
           },
           {
             "stage": 2,
@@ -3560,7 +3560,7 @@ window.unitData = {
             "question": "How securely had Cyrus established the Persian Empire by his death in 530 BC?",
             "answer": "Cambyses II succeeded smoothly over an empire spanning the Aegean to Central Asia, leaving Egypt and frontier nomads as his main unfinished challenges.",
             "step": 5,
-            "prose_hash": "619db24b5c"
+            "prose_hash": "715e20e08f"
           }
         ]
       },
@@ -3699,7 +3699,7 @@ window.unitData = {
             "html": "High on the Murghab plain, Cyrus hired <strong>Ionian</strong> and <strong>Lydian</strong> stonemasons to lock black and white ashlar at <strong>Pasargadae</strong>.",
             "spoken": "On Iran’s Murghab plain, Cyrus hired Ionian and Lydian masons to craft Pasargadae in contrasting black and white stone.",
             "connective": "First, Pasargadae turned multi-ethnic craft into royal architecture.",
-            "paired_prose_hash": "aa81b9079d"
+            "paired_prose_hash": "7b8da4eb93"
           },
           {
             "badge": "Stage 2",
@@ -3751,7 +3751,7 @@ window.unitData = {
             "html": "Persians fondly called Cyrus a <strong>father</strong>, yet leaving crown prince <strong>Cambyses II</strong> beside popular <strong>Bardiya</strong> bred deadly court rivalry.",
             "spoken": "Persians remembered Cyrus as a father, yet leaving Cambyses beside popular brother Bardiya sowed dangerous court rivalry.",
             "connective": "Behind his gentle fame, succession tension simmered at court.",
-            "paired_prose_hash": "619db24b5c"
+            "paired_prose_hash": "715e20e08f"
           },
           {
             "badge": "⚡ Outcome",
@@ -11821,8 +11821,8 @@ window.unitData = {
             "<span class=\"para-ref\">[3.1]</span> Aged ex-tyrant **Hippias** guided Datis onto the flat cavalry plain of **Marathon**, dreaming of regaining Athens until a cough knocked out his loose tooth. Before leaving Athens, the generals sent long-distance runner **Pheidippides** (Philippides) 140 miles to Sparta in two days to beg urgent aid.",
             "<span class=\"para-ref\">[3.2]</span> Bound by their sacred **Carneia** festival, the **Spartans** promised help but refused to march before the full moon! On the hills above Marathon bay stood roughly **10,000 Athenian citizen hoplites** alongside 1,000 men from tiny Plataea. Inside camp, Athens’ ten generals split five-to-five over whether to risk battle."
           ],
-          "text": "<span class=\"para-ref\">[3.1]</span> Aged ex-tyrant **Hippias** guided Datis onto the flat cavalry plain of **Marathon**, dreaming of regaining Athens until a cough knocked out his loose tooth. Before leaving Athens, the generals sent long-distance runner Pheidippides (Philippides) 140 miles to Sparta in two days to beg urgent aid.\n\n<span class=\"para-ref\">[3.2]</span> Bound by their sacred Carneia festival, the **Spartans** promised help but refused to march before the full moon! On the hills above Marathon bay stood roughly **10,000 Athenian citizen hoplites** alongside 1,000 men from tiny Plataea. Inside camp, Athens’ ten generals split five-to-five over whether to risk battle.",
-          "content": "<span class=\"para-ref\">[3.1]</span> Aged ex-tyrant **Hippias** guided Datis onto the flat cavalry plain of **Marathon**, dreaming of regaining Athens until a cough knocked out his loose tooth. Before leaving Athens, the generals sent long-distance runner Pheidippides (Philippides) 140 miles to Sparta in two days to beg urgent aid.\n\n<span class=\"para-ref\">[3.2]</span> Bound by their sacred Carneia festival, the **Spartans** promised help but refused to march before the full moon! On the hills above Marathon bay stood roughly **10,000 Athenian citizen hoplites** alongside 1,000 men from tiny Plataea. Inside camp, Athens’ ten generals split five-to-five over whether to risk battle.",
+          "text": "<span class=\"para-ref\">[3.1]</span> Aged ex-tyrant **Hippias** guided Datis onto the flat coastal plain of **Marathon**, twenty-six miles north-east of Athens, dreaming of regaining power until a cough knocked out his loose tooth. Before leaving Athens, the generals sent long-distance runner Pheidippides (Philippides) 140 miles to Sparta in two days to beg urgent aid.\n\n<span class=\"para-ref\">[3.2]</span> Bound by their sacred Carneia festival, the **Spartans** promised help but refused to march before the full moon! Left outnumbered on the hills above Marathon bay stood roughly **10,000 Athenian citizen hoplites** alongside 1,000 men from tiny Plataea. Inside camp, Athens’ ten generals split five-to-five over whether to risk battle.",
+          "content": "<span class=\"para-ref\">[3.1]</span> Aged ex-tyrant **Hippias** guided Datis onto the flat coastal plain of **Marathon**, twenty-six miles north-east of Athens, dreaming of regaining power until a cough knocked out his loose tooth. Before leaving Athens, the generals sent long-distance runner Pheidippides (Philippides) 140 miles to Sparta in two days to beg urgent aid.\n\n<span class=\"para-ref\">[3.2]</span> Bound by their sacred Carneia festival, the **Spartans** promised help but refused to march before the full moon! Left outnumbered on the hills above Marathon bay stood roughly **10,000 Athenian citizen hoplites** alongside 1,000 men from tiny Plataea. Inside camp, Athens’ ten generals split five-to-five over whether to risk battle.",
           "image": "/images/ocr_ancient/persia_marathon_soros_tumulus.jpg",
           "image_alt": "Green grass-covered Soros earthen burial mound rising on the coastal plain of Marathon in Attica",
           "caption": "The nine-metre-high Soros (\"Mound\") on the plain of Marathon—where Athens broke its usual burial custom to entomb the ashes of its 192 fallen citizens right on the battlefield.",
@@ -11959,7 +11959,7 @@ window.unitData = {
           "summary": "Guided by aged ex-tyrant Hippias to flat cavalry ground at Marathon, the Persians faced 10,000 Athenians and 1,000 Plataeans alone because Sparta’s Carneia festival delayed marching until the full moon.",
           "step": 3,
           "heading": "Why did Datis land at Marathon and why could Sparta not fight in time?",
-          "prose_hash": "6600589aca"
+          "prose_hash": "6d38c5b77e"
         },
         {
           "stage": 4,
@@ -12012,7 +12012,7 @@ window.unitData = {
             "question": "Why did Datis land at Marathon and why could Sparta not fight in time?",
             "answer": "Hippias guided Datis to Marathon’s plain, while religious Carneia laws held Sparta back until the full moon despite Pheidippides’ run.",
             "step": 3,
-            "prose_hash": "6600589aca"
+            "prose_hash": "6d38c5b77e"
           },
           {
             "stage": 4,
@@ -12187,7 +12187,7 @@ window.unitData = {
             "html": "Ex-tyrant <strong>Hippias</strong> guided Datis onto <strong>Marathon</strong> while runner <strong>Pheidippides</strong> sought Sparta, leaving 9,000 Athenians and 1,000 <strong>Plataeans</strong>.",
             "spoken": "Hippias guided Datis ashore at Marathon while runner Pheidippides sought Sparta, leaving ten thousand Greeks facing Persia alone.",
             "connective": "At Marathon, outnumbered Athenians stood beside loyal Plataeans.",
-            "paired_prose_hash": "6600589aca"
+            "paired_prose_hash": "6d38c5b77e"
           },
           {
             "badge": "Stage 4",

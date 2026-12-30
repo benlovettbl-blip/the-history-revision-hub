@@ -1,7 +1,7 @@
 {
   "id": "igcse_edexcel_usa",
   "title": "The USA, 1918–41",
-  "subtitle": "Pearson Edexcel International GCSE History (4HI1/02) • Option A3",
+  "subtitle": "Pearson Edexcel International GCSE History (4HI1/02) • Option A3 (2027–2029)",
   "enquiry": "How did the United States move from 1920s boom and sharp social tensions to the Great Depression and New Deal by 1941?",
   "enquiry_question": "How did the United States move from 1920s boom and sharp social tensions to the Great Depression and New Deal by 1941?",
   "period": "1918–1941",
@@ -467,7 +467,7 @@
           "heading": "1914–1922: War Boost & Rich Raw Materials",
           "question": "How did the First World War and raw materials boost America?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> America emerged from the <strong>First World War</strong> without bombed towns or wrecked factories. Selling food, steel, and munitions to Britain and France brought huge profits and turned New York into the world’s top lender. European rivals lost global markets while US factories surged ahead.</p>\n<p><span class=\"para-ref\">[1.2]</span> Inside its own borders, America held vast <strong>raw materials</strong> including coal, iron, oil, and timber. Rapid new electric power lines helped factories run faster and cheaper than Europe’s older steam plants.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> America left the <strong>First World War</strong> with safe towns and intact plants. Selling food, steel, and guns to Britain and France brought huge profits. New York became the world’s top lender. European rivals lost global markets while US factories surged ahead.</p>\n<p><span class=\"para-ref\">[1.2]</span> Inside its wide borders, America held rich <strong>raw materials</strong> like coal, iron, oil, and wood. New power lines drove fast electric plants across every major city. They ran cleaner and cheaper than Europe’s old steam works, lifting output every year.</p>",
           "image": "/images/aqa_america_opportunity/l01_ex_stock_ticker_1920s.jpg",
           "image_alt": "Busy Wall Street financial district building in New York City during 1921",
           "caption": "Wall Street financial district, 1921—American banks gained global dominance supplying wartime Allied loans (Public Domain).",
@@ -476,8 +476,8 @@
           "trigger": "America emerged from the First World War without bombed towns or wrecked factories.",
           "desc": "America emerged from the First World War without bombed towns or wrecked factories.",
           "connective": "Three Republican presidents backed business even more strongly.",
-          "prose_hash": "ab72fc9095",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> America emerged from the <strong>First World War</strong> without bombed towns or wrecked factories. Selling food, steel, and munitions to Britain and France brought huge profits and turned New York into the world’s top lender. European rivals lost global markets while US factories surged ahead.</p>\n<p><span class=\"para-ref\">[1.2]</span> Inside its own borders, America held vast <strong>raw materials</strong> including coal, iron, oil, and timber. Rapid new electric power lines helped factories run faster and cheaper than Europe’s older steam plants.</p>",
+          "prose_hash": "bf67669f73",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> America left the <strong>First World War</strong> with safe towns and intact plants. Selling food, steel, and guns to Britain and France brought huge profits. New York became the world’s top lender. European rivals lost global markets while US factories surged ahead.</p>\n<p><span class=\"para-ref\">[1.2]</span> Inside its wide borders, America held rich <strong>raw materials</strong> like coal, iron, oil, and wood. New power lines drove fast electric plants across every major city. They ran cleaner and cheaper than Europe’s old steam works, lifting output every year.</p>",
           "theme_heading": "War Boost & Rich Raw Materials",
           "act_title": "War Boost & Rich Raw Materials"
         },
@@ -594,7 +594,7 @@
               }
             ],
             "discussion_prompt": "Which single pillar did most to power the 1920s boom, and why did hire purchase also create danger?",
-            "prose_hash": "e499988acc46"
+            "prose_hash": "4a7530da96cd"
           },
           "theme_heading": "Hire Purchase Credit & Consumer Spending",
           "act_title": "Hire Purchase Credit & Consumer Spending"
@@ -610,7 +610,7 @@
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did the First World War and raw materials boost America?",
-          "prose_hash": "ab72fc9095"
+          "prose_hash": "bf67669f73"
         },
         {
           "stage_num": 2,
@@ -671,7 +671,7 @@
             "desc": "America emerged from the First World War without bombed towns or wrecked factories.",
             "connective": "Three Republican presidents backed business even more strongly.",
             "step": 1,
-            "prose_hash": "ab72fc9095"
+            "prose_hash": "bf67669f73"
           },
           {
             "stage": 2,
@@ -1848,7 +1848,7 @@
           "heading": "1908–1927: Henry Ford & the Model T Car",
           "question": "How did Henry Ford make the Model T car affordable for ordinary families?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Before <strong>Henry Ford</strong>, cars were expensive luxury toys handmade for millionaires. Ford dreamed of one sturdy, simple vehicle ordinary families could afford: the <strong>Model T car</strong>. Every chassis used identical parts so repairs stayed quick and cheap.</p>\n<p><span class=\"para-ref\">[1.2]</span> Famous for saying customers could choose any colour as long as it was black, Ford relied on ruthless <strong>standardisation</strong>. By 1927, his factories had sold over fifteen million Model Ts, slashing the price from $850 down to under $300.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Before <strong>Henry Ford</strong>, cars were rare toys handmade for rich buyers. From 1908, Ford built one sturdy car families could afford: the <strong>Model T car</strong>. Every chassis used exact shared parts at Highland Park. As a result, repairs stayed quick and cheap.</p>\n<p><span class=\"para-ref\">[1.2]</span> Ford joked buyers could pick any shade if it was black. That ruthless <strong>standardisation</strong> sped up output massively. By 1927, his plants sold over fifteen million Model Ts, cutting the price from $850 to under $300.</p>",
           "image": "/images/aqa_america_opportunity/ki_henry_ford.jpg",
           "image_alt": "Portrait photograph of industrialist Henry Ford around 1919",
           "caption": "Henry Ford, c. 1919—founder of the Ford Motor Company and pioneer of mass-market motoring (Public Domain).",
@@ -1857,8 +1857,8 @@
           "trigger": "Before Henry Ford , cars were expensive luxury toys handmade for millionaires.",
           "desc": "Before Henry Ford , cars were expensive luxury toys handmade for millionaires.",
           "connective": "One moving factory belt made that astonishing speed possible.",
-          "prose_hash": "2394d8f437",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Before <strong>Henry Ford</strong>, cars were expensive luxury toys handmade for millionaires. Ford dreamed of one sturdy, simple vehicle ordinary families could afford: the <strong>Model T car</strong>. Every chassis used identical parts so repairs stayed quick and cheap.</p>\n<p><span class=\"para-ref\">[1.2]</span> Famous for saying customers could choose any colour as long as it was black, Ford relied on ruthless <strong>standardisation</strong>. By 1927, his factories had sold over fifteen million Model Ts, slashing the price from $850 down to under $300.</p>",
+          "prose_hash": "0e55cfc460",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Before <strong>Henry Ford</strong>, cars were rare toys handmade for rich buyers. From 1908, Ford built one sturdy car families could afford: the <strong>Model T car</strong>. Every chassis used exact shared parts at Highland Park. As a result, repairs stayed quick and cheap.</p>\n<p><span class=\"para-ref\">[1.2]</span> Ford joked buyers could pick any shade if it was black. That ruthless <strong>standardisation</strong> sped up output massively. By 1927, his plants sold over fifteen million Model Ts, cutting the price from $850 to under $300.</p>",
           "theme_heading": "Henry Ford & the Model T Car",
           "act_title": "Henry Ford & the Model T Car"
         },
@@ -1961,7 +1961,7 @@
           "heading": "1914–1929: Five-Dollar Day vs Strict Anti-Union Control",
           "question": "Why was Ford’s five-dollar day balanced by harsh factory rules?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Staring at the endless belt drove exhausted staff to quit quickly. In 1914, Ford shocked rivals by doubling pay to the famous <strong>five-dollar day</strong>—letting workers buy the very cars they built and slashing turnover.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet high wages stood <strong>versus</strong> brutal discipline. Endless <strong>repetitive work</strong> wore bodies down, while <strong>strict rules</strong> banned talking, sitting, or smoking on shift. Ford’s spies and thugs enforced ruthless <strong>anti-union control</strong>, beating organisers to keep trade unions out.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> The endless moving belt wore staff out and drove high turnover across plants. In 1914, Ford shocked rival bosses by doubling pay to the <strong>five-dollar day</strong>. Higher wages cut quits fast and let workers buy the very Model T cars they built.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet good pay sat <strong>versus</strong> harsh rules on the floor. Endless <strong>repetitive work</strong> wore bodies down. <strong>Strict rules</strong> banned talk, sitting, or smoking on shift. Ford’s spies watched homes, while violent thugs enforced <strong>anti-union control</strong> and beat union organisers.</p>",
           "image": "/images/aqa_america_opportunity/l01_b3_wall_street_1920s.jpg",
           "image_alt": "Busy American city workers and investors during 1920s industrial boom",
           "caption": "Behind booming 1920s headlines stood fierce clashes between high wages, repetitive belts, and anti-union discipline (Public Domain).",
@@ -1970,8 +1970,8 @@
           "trigger": "Staring at the endless belt drove exhausted staff to quit quickly.",
           "desc": "Staring at the endless belt drove exhausted staff to quit quickly.",
           "connective": "Even beyond Detroit, millions of Americans never saw a penny of the boom.",
-          "prose_hash": "049dc20f55",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Staring at the endless belt drove exhausted staff to quit quickly. In 1914, Ford shocked rivals by doubling pay to the famous <strong>five-dollar day</strong>—letting workers buy the very cars they built and slashing turnover.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet high wages stood <strong>versus</strong> brutal discipline. Endless <strong>repetitive work</strong> wore bodies down, while <strong>strict rules</strong> banned talking, sitting, or smoking on shift. Ford’s spies and thugs enforced ruthless <strong>anti-union control</strong>, beating organisers to keep trade unions out.</p>",
+          "prose_hash": "2455869e24",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> The endless moving belt wore staff out and drove high turnover across plants. In 1914, Ford shocked rival bosses by doubling pay to the <strong>five-dollar day</strong>. Higher wages cut quits fast and let workers buy the very Model T cars they built.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet good pay sat <strong>versus</strong> harsh rules on the floor. Endless <strong>repetitive work</strong> wore bodies down. <strong>Strict rules</strong> banned talk, sitting, or smoking on shift. Ford’s spies watched homes, while violent thugs enforced <strong>anti-union control</strong> and beat union organisers.</p>",
           "theme_heading": "Five-Dollar Day vs Strict Anti-Union Control",
           "act_title": "Five-Dollar Day vs Strict Anti-Union Control"
         }
@@ -1986,7 +1986,7 @@
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did Henry Ford make the Model T car affordable for ordinary families?",
-          "prose_hash": "819fed2091"
+          "prose_hash": "0e55cfc460"
         },
         {
           "stage_num": 2,
@@ -2030,7 +2030,7 @@
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "Why was Ford’s five-dollar day balanced by harsh factory rules?",
-          "prose_hash": "5c2cdb2a5c"
+          "prose_hash": "2455869e24"
         }
       ],
       "causal_domino_spine": {
@@ -2047,7 +2047,7 @@
             "desc": "Before Henry Ford, cars were expensive luxury toys handmade for millionaires.",
             "connective": "One moving factory belt made that astonishing speed possible.",
             "step": 1,
-            "prose_hash": "819fed2091"
+            "prose_hash": "0e55cfc460"
           },
           {
             "stage": 2,
@@ -2095,7 +2095,7 @@
             "desc": "Staring at the endless belt drove exhausted staff to quit quickly.",
             "connective": "Even beyond Detroit, millions of Americans never saw a penny of the boom.",
             "step": 5,
-            "prose_hash": "5c2cdb2a5c"
+            "prose_hash": "2455869e24"
           }
         ]
       },
@@ -3090,7 +3090,7 @@
             "html": "Muddy country tracks could not carry millions of cars, forcing huge federally aided road building projects across every state.",
             "spoken": "Muddy country tracks could not carry millions of cars, forcing huge federally aided road building projects across every state. Paved highways stretched nationwide, linking isolated farms to town shops and holiday resorts. Families no longer needed homes squeezed beside smoky city factories. Commuting by car fuelled fast-growing green suburbs lined with lawns, garages, and drive-in diners—while boosting house builders and brickmakers.",
             "spokenText": "Muddy country tracks could not carry millions of cars, forcing huge federally aided road building projects across every state. Paved highways stretched nationwide, linking isolated farms to town shops and holiday resorts. Families no longer needed homes squeezed beside smoky city factories. Commuting by car fuelled fast-growing green suburbs lined with lawns, garages, and drive-in diners—while boosting house builders and brickmakers.",
-            "paired_prose_hash": "377525dc88",
+            "paired_prose_hash": "bee9beb2a8",
             "question": "How did road building and cars create modern suburbs?",
             "img": "/images/aqa_america_opportunity/l01_src_a_appliance_advert.jpg",
             "image": "/images/aqa_america_opportunity/l01_src_a_appliance_advert.jpg",
@@ -3213,7 +3213,7 @@
           "heading": "1920–1929: The Jazz Age & Radio Revolution",
           "question": "How did the Jazz Age and radio unite American popular culture?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Black musicians migrating north brought vibrant new music that named the decade the <strong>Jazz Age</strong>. Blues and jazz legends like Bessie Smith and Louis Armstrong filled Harlem clubs and Chicago dance halls, captivating young audiences dancing the Charleston.</p>\n<p><span class=\"para-ref\">[1.2]</span> Cheap home <strong>radio</strong> spread that music nationwide overnight. Families owning over ten million sets by 1929 listened together to jazz, comedies, boxing matches, news, and adverts—building America’s first shared national culture.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Black musicians migrating north carried vibrant new rhythms that named the entire decade the <strong>Jazz Age</strong>. Blues and jazz legends like Bessie Smith and Louis Armstrong packed Harlem clubs and Chicago dance halls. Young city crowds danced wildly to the Charleston, shocking older conservative Americans across quiet towns.</p>\n<p><span class=\"para-ref\">[1.2]</span> Affordable home <strong>radio</strong> spread that excitement nationwide overnight after commercial broadcasts launched in 1920. Families owning over ten million sets by 1929 tuned in together to jazz, comedy, boxing matches, news, and adverts, forging America’s very first shared national popular culture.</p>",
           "image": "/images/aqa_america_opportunity/l02_cameo_radio_listeners_1920s.jpg",
           "image_alt": "1920s photograph of film star Anne Pennington listening to a home radio set, 1922",
           "caption": "Home radio listening, 1922—millions tuned into jazz, sport, and news across the country (Public Domain).",
@@ -3222,8 +3222,8 @@
           "trigger": "Black musicians migrating north brought vibrant new music that named the decade the Jazz Age .",
           "desc": "Black musicians migrating north brought vibrant new music that named the decade the Jazz Age .",
           "connective": "On dark theatre screens, Hollywood drew even bigger crowds.",
-          "prose_hash": "e0000c42b9",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Black musicians migrating north brought vibrant new music that named the decade the <strong>Jazz Age</strong>. Blues and jazz legends like Bessie Smith and Louis Armstrong filled Harlem clubs and Chicago dance halls, captivating young audiences dancing the Charleston.</p>\n<p><span class=\"para-ref\">[1.2]</span> Cheap home <strong>radio</strong> spread that music nationwide overnight. Families owning over ten million sets by 1929 listened together to jazz, comedies, boxing matches, news, and adverts—building America’s first shared national culture.</p>",
+          "prose_hash": "7db94da410",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Black musicians migrating north carried vibrant new rhythms that named the entire decade the <strong>Jazz Age</strong>. Blues and jazz legends like Bessie Smith and Louis Armstrong packed Harlem clubs and Chicago dance halls. Young city crowds danced wildly to the Charleston, shocking older conservative Americans across quiet towns.</p>\n<p><span class=\"para-ref\">[1.2]</span> Affordable home <strong>radio</strong> spread that excitement nationwide overnight after commercial broadcasts launched in 1920. Families owning over ten million sets by 1929 tuned in together to jazz, comedy, boxing matches, news, and adverts, forging America’s very first shared national popular culture.</p>",
           "theme_heading": "The Jazz Age & Radio Revolution",
           "act_title": "The Jazz Age & Radio Revolution"
         },
@@ -3257,7 +3257,7 @@
           "heading": "1920–1929: Women’s Vote, Jobs & Modern Appliances",
           "question": "How did the 1920 vote, jobs, and appliances open new freedom for women?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p>[3.1] In 1920, the <strong>Nineteenth Amendment</strong> finally secured the <strong>women’s vote</strong> nationwide. Expanding offices, department stores, and telephone exchanges opened millions of paid jobs, giving single women independent pay. Meanwhile, activist <strong>Margaret Sanger</strong> campaigned for birth-control access to help control family size.</p><p>[3.2] Inside wealthier urban homes, <strong>modern household appliances</strong> such as electric irons, washing machines, and vacuum cleaners dramatically cut hours of heavy housework. Easier divorce laws also let some women escape unhappy marriages more freely than before 1919.</p>",
+          "text": "<p>[3.1] In 1920, the <strong>Nineteenth Amendment</strong> won the <strong>women’s vote</strong> across America. Growing offices, department stores, and telephone exchanges opened millions of paid jobs. Single women earned their own cash and independence. Meanwhile, <strong>Margaret Sanger</strong> fought for birth control so women could plan family size.</p><p>[3.2] In richer city homes, <strong>modern household appliances</strong> like irons, washers, and vacuums cut heavy chores sharply. Easier divorce laws let some women leave bad marriages. Even so, rural and poor wives saw far slower change than young city flappers.</p>",
           "image": "/images/aqa_america_opportunity/l02_src_c_women_typists_1920s.jpg",
           "image_alt": "Row of female telephone switchboard operators working in April 1927",
           "caption": "Female telephone switchboard operators, April 1927—office and switchboard jobs expanded paid work for single women (Public Domain).",
@@ -3266,8 +3266,8 @@
           "trigger": "In 1920, the Nineteenth Amendment won women’s vote nationwide.",
           "desc": "In 1920, the Nineteenth Amendment won women’s vote nationwide.",
           "connective": "Bold young women soon shocked parents with a daring new style.",
-          "prose_hash": "c51bd29ab0",
-          "content": "<p>[3.1] In 1920, the <strong>Nineteenth Amendment</strong> finally secured the <strong>women’s vote</strong> nationwide. Expanding offices, department stores, and telephone exchanges opened millions of paid jobs, giving single women independent pay. Meanwhile, activist <strong>Margaret Sanger</strong> campaigned for birth-control access to help control family size.</p><p>[3.2] Inside wealthier urban homes, <strong>modern household appliances</strong> such as electric irons, washing machines, and vacuum cleaners dramatically cut hours of heavy housework. Easier divorce laws also let some women escape unhappy marriages more freely than before 1919.</p>",
+          "prose_hash": "7b0e1188ac",
+          "content": "<p>[3.1] In 1920, the <strong>Nineteenth Amendment</strong> won the <strong>women’s vote</strong> across America. Growing offices, department stores, and telephone exchanges opened millions of paid jobs. Single women earned their own cash and independence. Meanwhile, <strong>Margaret Sanger</strong> fought for birth control so women could plan family size.</p><p>[3.2] In richer city homes, <strong>modern household appliances</strong> like irons, washers, and vacuums cut heavy chores sharply. Easier divorce laws let some women leave bad marriages. Even so, rural and poor wives saw far slower change than young city flappers.</p>",
           "theme_heading": "Women’s Vote, Jobs & Modern Appliances",
           "act_title": "Women’s Vote, Jobs & Modern Appliances"
         },
@@ -3345,7 +3345,7 @@
             ],
             "outcome": "Flappers dominated magazines, yet 1920s freedom reached mainly young, white, wealthier city women rather than rural families.",
             "discussion_prompt": "Why did flappers capture 1920s headlines even though most American women still faced traditional rural or workplace limits?",
-            "prose_hash": "a1465604f876"
+            "prose_hash": "e2edff3b5834"
           },
           "theme_heading": "Limits of Change: Rural Views & Lower Pay",
           "act_title": "Limits of Change: Rural Views & Lower Pay"
@@ -3361,7 +3361,7 @@
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did the Jazz Age and radio unite American popular culture?",
-          "prose_hash": "03b1f9bae9"
+          "prose_hash": "7db94da410"
         },
         {
           "stage_num": 2,
@@ -3383,7 +3383,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How did the 1920 vote, jobs, and appliances open new freedom for women?",
-          "prose_hash": "13481d45eb"
+          "prose_hash": "7b0e1188ac"
         },
         {
           "stage_num": 4,
@@ -3422,7 +3422,7 @@
             "desc": "Black musicians migrating north brought vibrant new music that named the decade the Jazz Age.",
             "connective": "On dark theatre screens, Hollywood drew even bigger crowds.",
             "step": 1,
-            "prose_hash": "03b1f9bae9"
+            "prose_hash": "7db94da410"
           },
           {
             "stage": 2,
@@ -3446,7 +3446,7 @@
             "desc": "In 1920, the Nineteenth Amendment won women’s vote nationwide.",
             "connective": "Bold young women soon shocked parents with a daring new style.",
             "step": 3,
-            "prose_hash": "13481d45eb"
+            "prose_hash": "7b0e1188ac"
           },
           {
             "stage": 4,
@@ -4429,7 +4429,7 @@
             "html": "Over ninety million tickets sold weekly at glittering Hollywood cinema palaces.",
             "spoken": "Over ninety million tickets sold weekly at glittering Hollywood cinema palaces. Silent stars like Charlie Chaplin and Clara Bow dazzled crowds before 1927’s The Jazz Singer launched sound talkies, transforming film into a giant industry. Radio and cinema also turned sport heroes into household legends. Baseball slugger Babe Ruth filled packed stadiums across America, while boxers like Jack Dempsey turned prize fights into massive national spectacles.",
             "spokenText": "Over ninety million tickets sold weekly at glittering Hollywood cinema palaces. Silent stars like Charlie Chaplin and Clara Bow dazzled crowds before 1927’s The Jazz Singer launched sound talkies, transforming film into a giant industry. Radio and cinema also turned sport heroes into household legends. Baseball slugger Babe Ruth filled packed stadiums across America, while boxers like Jack Dempsey turned prize fights into massive national spectacles.",
-            "paired_prose_hash": "33a13e78d1",
+            "paired_prose_hash": "fce6b60552",
             "question": "Why did Hollywood cinema, talkies, and Babe Ruth captivate millions?",
             "img": "/images/aqa_america_opportunity/l02_b2_babe_ruth_baseball.jpg",
             "image": "/images/aqa_america_opportunity/l02_b2_babe_ruth_baseball.jpg",
@@ -6043,7 +6043,7 @@
           "heading": "1925–1929: Al Capone & Gang Warfare",
           "question": "How did Al Capone profit from violent gang warfare?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> In Chicago, ruthless gangster <strong>Al Capone</strong> built an empire worth $60 million a year controlling illegal breweries, speakeasies, gambling, and bribed city officials. Rival Italian and Irish gangs fought brutally in <strong>gang warfare</strong> over rich street territory.</p>\n<p><span class=\"para-ref\">[4.2]</span> Horror peaked at the <strong>St Valentine’s Day Massacre</strong> in February 1929, when gunmen disguised as police shot dead seven unarmed rival gang members against a garage wall. Juries stayed terrified while public disgust soared.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> In Chicago, mob boss <strong>Al Capone</strong> built a $60 million yearly empire. He controlled illegal breweries, bars, gambling, and bribed local police and city staff. Rival gangs killed hundreds in fierce <strong>gang warfare</strong> over rich bootleg routes and valuable city turf.</p>\n<p><span class=\"para-ref\">[4.2]</span> Public horror peaked in February 1929 with the <strong>St Valentine’s Day Massacre</strong>. Gunmen dressed as police officers shot seven unarmed rival gang members against a brick garage wall. Juries stayed too scared to convict, and public anger against Prohibition grew quickly nationwide.</p>",
           "image": "/images/aqa_america_opportunity/l03_b4_st_valentines_day_1929.jpg",
           "image_alt": "Front page of the New York Times reporting the St Valentine’s Day Massacre, 15 February 1929",
           "caption": "<em>New York Times</em> front page reporting the brutal St Valentine’s Day Massacre, February 1929 (Public Domain).",
@@ -6052,8 +6052,8 @@
           "trigger": "In Chicago, ruthless gangster Al Capone built an empire worth $60 million a year controlling illegal breweries, speakeasies, gambling, and bribed.",
           "desc": "In Chicago, ruthless gangster Al Capone built an empire worth $60 million a year controlling illegal breweries, speakeasies, gambling, and bribed.",
           "connective": "When Depression hit, Americans demanded their tax money back.",
-          "prose_hash": "44e291a359",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> In Chicago, ruthless gangster <strong>Al Capone</strong> built an empire worth $60 million a year controlling illegal breweries, speakeasies, gambling, and bribed city officials. Rival Italian and Irish gangs fought brutally in <strong>gang warfare</strong> over rich street territory.</p>\n<p><span class=\"para-ref\">[4.2]</span> Horror peaked at the <strong>St Valentine’s Day Massacre</strong> in February 1929, when gunmen disguised as police shot dead seven unarmed rival gang members against a garage wall. Juries stayed terrified while public disgust soared.</p>",
+          "prose_hash": "9f61931826",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> In Chicago, mob boss <strong>Al Capone</strong> built a $60 million yearly empire. He controlled illegal breweries, bars, gambling, and bribed local police and city staff. Rival gangs killed hundreds in fierce <strong>gang warfare</strong> over rich bootleg routes and valuable city turf.</p>\n<p><span class=\"para-ref\">[4.2]</span> Public horror peaked in February 1929 with the <strong>St Valentine’s Day Massacre</strong>. Gunmen dressed as police officers shot seven unarmed rival gang members against a brick garage wall. Juries stayed too scared to convict, and public anger against Prohibition grew quickly nationwide.</p>",
           "theme_heading": "Al Capone & Gang Warfare",
           "act_title": "Al Capone & Gang Warfare"
         },
@@ -6099,7 +6099,7 @@
               }
             ],
             "discussion_prompt": "Was Prohibition doomed mainly by widespread public demand for alcohol or by underfunded, corrupt law enforcement?",
-            "prose_hash": "e6dac17f249b"
+            "prose_hash": "be5a59ba55c6"
           },
           "theme_heading": "Capone Jailed & 1933 Repeal",
           "act_title": "Capone Jailed & 1933 Repeal"
@@ -6148,7 +6148,7 @@
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "How did Al Capone profit from violent gang warfare?",
-          "prose_hash": "44e291a359"
+          "prose_hash": "9f61931826"
         },
         {
           "stage_num": 5,
@@ -6212,7 +6212,7 @@
             "desc": "In Chicago, ruthless gangster Al Capone built an empire worth $60 million a year controlling illegal breweries, speakeasies, gambling, and bribed city officials.",
             "connective": "When Depression hit, Americans demanded their tax money back.",
             "step": 4,
-            "prose_hash": "44e291a359"
+            "prose_hash": "9f61931826"
           },
           {
             "stage": 5,
@@ -7201,7 +7201,7 @@
             "html": "The government hired barely 1,500–3,000 poorly paid Prohibition agents to patrol 18,000 miles of borders and millions of thirsty citizens.",
             "spoken": "The government hired barely 1,500–3,000 poorly paid Prohibition agents to patrol 18,000 miles of borders and millions of thirsty citizens. Smugglers outran old police boats using faster cars and speedboats. Huge illegal profits bought massive bribery. Corrupt police, judges, and mayors took cash to ignore speakeasies or warn gang bosses before raids—causing a sharp failure of Prohibition agents across major cities.",
             "spokenText": "The government hired barely 1,500–3,000 poorly paid Prohibition agents to patrol 18,000 miles of borders and millions of thirsty citizens. Smugglers outran old police boats using faster cars and speedboats. Huge illegal profits bought massive bribery. Corrupt police, judges, and mayors took cash to ignore speakeasies or warn gang bosses before raids—causing a sharp failure of Prohibition agents across major cities.",
-            "paired_prose_hash": "023c317bac",
+            "paired_prose_hash": "93015f267b",
             "question": "Why did corrupt police and Prohibition agents fail to enforce the ban?",
             "img": "/images/aqa_america_opportunity/l03_b1_dry_agents_barrels.jpg",
             "image": "/images/aqa_america_opportunity/l03_b1_dry_agents_barrels.jpg",
@@ -7342,7 +7342,7 @@
           "heading": "1919–1927: Red Scare, Palmer Raids & Sacco and Vanzetti",
           "question": "How did the Red Scare and Palmer Raids lead to injustice?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> After Russia’s 1917 revolution, fear of communism—the <strong>Red Scare</strong>—swept America during 1919 strikes and bombings. Attorney General Mitchell Palmer launched violent <strong>Palmer Raids</strong>, arresting thousands of suspected radicals without warrants and deporting hundreds abroad.</p>\n<p><span class=\"para-ref\">[1.2]</span> Anti-immigrant fear peaked in the unfair <strong>Sacco and Vanzetti trial</strong>. Two Italian anarchist workers faced murder charges on weak evidence before a biased judge. Despite global protests, both men were executed in 1927.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> After Russia’s 1917 revolt, fear of reds—the <strong>Red Scare</strong>—hit America during 1919 strikes and bombings. Attorney General Mitchell Palmer led harsh <strong>Palmer Raids</strong>. Agents jailed thousands of suspects without legal warrants and sent hundreds of foreign-born workers straight back abroad.</p>\n<p><span class=\"para-ref\">[1.2]</span> Fear of outsiders peaked in the unfair <strong>Sacco and Vanzetti trial</strong>. Two Italian anarchist workers faced murder charges resting on weak proof before a biased judge. Despite massive global protests saying they were framed, both men died in 1927.</p>",
           "image": "/images/aqa_america_opportunity/l04_b1_red_scare_cartoon_1919.jpg",
           "image_alt": "1919 cartoon depicting a European anarchist beside the Statue of Liberty",
           "caption": "1919 Red Scare cartoon stereotyping European immigrants as dangerous anarchists threatening American freedom (Public Domain).",
@@ -7351,8 +7351,8 @@
           "trigger": "After Russia’s 1917 revolution, fear of communism—the Red Scare —swept America during 1919 strikes and bombings.",
           "desc": "After Russia’s 1917 revolution, fear of communism—the Red Scare —swept America during 1919 strikes and bombings.",
           "connective": "Congress soon slammed the gates against newcomers.",
-          "prose_hash": "e296c21d57",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> After Russia’s 1917 revolution, fear of communism—the <strong>Red Scare</strong>—swept America during 1919 strikes and bombings. Attorney General Mitchell Palmer launched violent <strong>Palmer Raids</strong>, arresting thousands of suspected radicals without warrants and deporting hundreds abroad.</p>\n<p><span class=\"para-ref\">[1.2]</span> Anti-immigrant fear peaked in the unfair <strong>Sacco and Vanzetti trial</strong>. Two Italian anarchist workers faced murder charges on weak evidence before a biased judge. Despite global protests, both men were executed in 1927.</p>",
+          "prose_hash": "fd1fd7d560",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> After Russia’s 1917 revolt, fear of reds—the <strong>Red Scare</strong>—hit America during 1919 strikes and bombings. Attorney General Mitchell Palmer led harsh <strong>Palmer Raids</strong>. Agents jailed thousands of suspects without legal warrants and sent hundreds of foreign-born workers straight back abroad.</p>\n<p><span class=\"para-ref\">[1.2]</span> Fear of outsiders peaked in the unfair <strong>Sacco and Vanzetti trial</strong>. Two Italian anarchist workers faced murder charges resting on weak proof before a biased judge. Despite massive global protests saying they were framed, both men died in 1927.</p>",
           "plate_tabs": [
             {
               "label": "Red Scare",
@@ -7443,7 +7443,7 @@
           "heading": "Jul 1925: The Monkey Trial (Scopes 1925)",
           "question": "Why did the 1925 Monkey Trial divide religion versus science?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word. In the famous <strong>Monkey Trial</strong> (<strong>Scopes 1925</strong>), teacher John Scopes broke the law to test freedom of teaching, sparking a radio-broadcast clash of <strong>traditional religion versus modern science</strong>.</p>\n<p><span class=\"para-ref\">[5.2]</span> Famous lawyer Clarence Darrow humiliated William Jennings Bryan under questioning—yet the jury still fined Scopes $100. The trial exposed America’s deep split between modern cities and conservative rural belief.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> In 1925, Tennessee banned teaching Darwin’s ideas in public schools. Strict Christians read the Bible word for word. In the <strong>Monkey Trial</strong> (<strong>Scopes 1925</strong>), teacher John Scopes broke that law on purpose. Live radio carried the clash of <strong>traditional religion versus modern science</strong>.</p>\n<p><span class=\"para-ref\">[5.2]</span> Lawyer Clarence Darrow grilled William Jennings Bryan about Bible tales on the witness stand. Yet the rural jury still fined Scopes $100 for teaching evolution. The case showed the deep split between modern cities and strict small towns across America.</p>",
           "image": "/images/aqa_america_opportunity/l04_src_e_naacp_harlem_1920s.jpg",
           "image_alt": "Silent Protest Parade marching in New York City organised by the NAACP",
           "caption": "NAACP Silent Parade in New York—Black Americans actively resisted lynching, injustice, and racism throughout the era (Public Domain).",
@@ -7452,8 +7452,8 @@
           "trigger": "Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word.",
           "desc": "Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word.",
           "connective": "In October 1929, roaring prosperity crashed into sudden ruin.",
-          "prose_hash": "0c68d81b66",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word. In the famous <strong>Monkey Trial</strong> (<strong>Scopes 1925</strong>), teacher John Scopes broke the law to test freedom of teaching, sparking a radio-broadcast clash of <strong>traditional religion versus modern science</strong>.</p>\n<p><span class=\"para-ref\">[5.2]</span> Famous lawyer Clarence Darrow humiliated William Jennings Bryan under questioning—yet the jury still fined Scopes $100. The trial exposed America’s deep split between modern cities and conservative rural belief.</p>",
+          "prose_hash": "8ea9fa06d4",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> In 1925, Tennessee banned teaching Darwin’s ideas in public schools. Strict Christians read the Bible word for word. In the <strong>Monkey Trial</strong> (<strong>Scopes 1925</strong>), teacher John Scopes broke that law on purpose. Live radio carried the clash of <strong>traditional religion versus modern science</strong>.</p>\n<p><span class=\"para-ref\">[5.2]</span> Lawyer Clarence Darrow grilled William Jennings Bryan about Bible tales on the witness stand. Yet the rural jury still fined Scopes $100 for teaching evolution. The case showed the deep split between modern cities and strict small towns across America.</p>",
           "concept_widget": {
             "layout": "matrix",
             "placement": "post_stage_5",
@@ -7482,7 +7482,7 @@
               }
             ],
             "discussion_prompt": "What common fears linked the Red Scare, immigration quotas, the Ku Klux Klan, and the Monkey Trial in the 1920s?",
-            "prose_hash": "ebad4481019a"
+            "prose_hash": "c557b6c8eaa1"
           },
           "theme_heading": "The Monkey Trial (Scopes 1925)",
           "act_title": "The Monkey Trial (Scopes 1925)"
@@ -7498,7 +7498,7 @@
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did the Red Scare and Palmer Raids lead to injustice?",
-          "prose_hash": "19ff018d26"
+          "prose_hash": "fd1fd7d560"
         },
         {
           "stage_num": 2,
@@ -7542,7 +7542,7 @@
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "Why did the 1925 Monkey Trial divide religion versus science?",
-          "prose_hash": "0563692596"
+          "prose_hash": "8ea9fa06d4"
         }
       ],
       "causal_domino_spine": {
@@ -7559,7 +7559,7 @@
             "desc": "After Russia’s 1917 revolution, fear of communism—the Red Scare —swept America during 1919 strikes and bombings.",
             "connective": "Congress soon slammed the gates against newcomers.",
             "step": 1,
-            "prose_hash": "19ff018d26"
+            "prose_hash": "fd1fd7d560"
           },
           {
             "stage": 2,
@@ -7607,7 +7607,7 @@
             "desc": "Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word.",
             "connective": "In October 1929, roaring prosperity crashed into sudden ruin.",
             "step": 5,
-            "prose_hash": "0563692596"
+            "prose_hash": "8ea9fa06d4"
           }
         ]
       },
@@ -8309,7 +8309,7 @@
               "Source A: Congressional speech backing 1924 quotas",
               "Source B: Sacco–Vanzetti defence protest (1927)"
             ],
-            "model": "<p>Extract C argues that Red Scare panic over Bolshevik plots was the main driver behind both strict immigration quotas and the revived Ku Klux Klan. Examining Sources A and B alongside historical knowledge shows that while anti-radical fear genuinely ignited hostility in 1919–20, deeper racial prejudice, religious anxiety, and economic self-interest sustained intolerance far longer across the 1920s.</p><p>Supporting Extract C, both sources expose acute fear of political outsiders. Source A backs the 1924 Quota Act by warning against “foreign agitators”, while Source B reveals courtroom bias against Sacco and Vanzetti as “foreign anarchists”. Wider facts confirm that after 1917’s Russian Revolution, domestic mail bombs and post-war strikes triggered Attorney General Palmer’s raids arresting over 6,000 suspected radicals and deporting hundreds—creating an intense climate of suspicion.</p><p>However, Extract C simplifies the KKK dangerously by linking it solely to communism. Peaking near five million members by 1925, the Klan thrived primarily on deep-rooted white supremacy against Black Americans alongside hatred of Catholics, Jews, and changing urban morals like flappers and bootleggers. Its strongest growth occurred in conservative towns fearing rapid cultural change rather than communist armies.</p><p>Likewise, Source A itself hints at a powerful non-political motive: protecting “American wages”. Facing post-war unemployment scares, workers and Congress feared millions of impoverished southern and eastern European arrivals would depress pay—driving the 1921 and 1924 Quota Acts heavily through economic protectionism as well as racial theories claiming Northern Europeans were “superior”.</p><p>Overall, I only partially agree with Extract C. The Red Scare acted as the sharp opening spark linking immigrants to dangerous plots, yet deep racial prejudice, cultural backlash, and wage protectionism truly built the lasting foundations of both the 1920s Quota Acts and the Ku Klux Klan. Even after 1919’s bomb scares faded, racial prejudice, fear of changing cities, and worries over jobs kept strict immigration quotas in place throughout the decade.</p>",
+            "model": "<p>Extract C argues that Red Scare panic over Bolshevik plots was the main driver behind both strict immigration quotas and the revived Ku Klux Klan. Examining Sources A and B alongside historical knowledge shows that while anti-radical fear genuinely ignited hostility in 1919–20, deeper racial prejudice, religious anxiety, and economic self-interest sustained intolerance far longer across the 1920s.</p><p>Supporting Extract C, both sources expose acute fear of political outsiders. Source A backs the 1924 Quota Act by warning against “foreign agitators”, while Source B reveals courtroom bias against Sacco and Vanzetti as “foreign anarchists”. Wider facts confirm that after 1917’s Russian Revolution, domestic mail bombs and post-war strikes triggered Attorney General Palmer’s raids arresting over 6,000 suspected radicals and deporting hundreds—creating an intense climate of suspicion.</p><p>However, Extract C simplifies the KKK dangerously by linking it solely to communism. Peaking near five million members by 1925, the Klan thrived primarily on deep-rooted white supremacy against Black Americans alongside hatred of Catholics, Jews, and changing urban morals like flappers and bootleggers. Its strongest growth echoed the 1925 Scopes Monkey Trial clash, driven by rural fears of cultural change rather than communist armies.</p><p>Likewise, Source A itself hints at a powerful non-political motive: protecting “American wages”. Facing post-war unemployment scares, workers and Congress feared millions of impoverished southern and eastern European arrivals would depress pay—driving the 1921 and 1924 Quota Acts heavily through economic protectionism as well as racial theories claiming Northern Europeans were “superior”.</p><p>Overall, I only partially agree with Extract C. The Red Scare acted as the sharp opening spark linking immigrants to dangerous plots, yet deep racial prejudice, cultural backlash, and wage protectionism truly built the lasting foundations of both the 1920s Quota Acts and the Ku Klux Klan. Even after 1919’s bomb scares faded, racial prejudice, fear of changing cities, and worries over jobs kept strict immigration quotas in place throughout the decade.</p>",
             "model_tiers": {
               "tier_1": {
                 "title": "Level 1–2 Benchmark",
@@ -8324,10 +8324,10 @@
               "tier_3": {
                 "title": "Level 4 Top-Band Benchmark",
                 "score": "16/16",
-                "text": "<p>Extract C argues that Red Scare panic over Bolshevik plots was the main driver behind both strict immigration quotas and the revived Ku Klux Klan. Examining Sources A and B alongside historical knowledge shows that while anti-radical fear genuinely ignited hostility in 1919–20, deeper racial prejudice, religious anxiety, and economic self-interest sustained intolerance far longer across the 1920s.</p><p>Supporting Extract C, both sources expose acute fear of political outsiders. Source A backs the 1924 Quota Act by warning against “foreign agitators”, while Source B reveals courtroom bias against Sacco and Vanzetti as “foreign anarchists”. Wider facts confirm that after 1917’s Russian Revolution, domestic mail bombs and post-war strikes triggered Attorney General Palmer’s raids arresting over 6,000 suspected radicals and deporting hundreds—creating an intense climate of suspicion.</p><p>However, Extract C simplifies the KKK dangerously by linking it solely to communism. Peaking near five million members by 1925, the Klan thrived primarily on deep-rooted white supremacy against Black Americans alongside hatred of Catholics, Jews, and changing urban morals like flappers and bootleggers. Its strongest growth occurred in conservative towns fearing rapid cultural change rather than communist armies.</p><p>Likewise, Source A itself hints at a powerful non-political motive: protecting “American wages”. Facing post-war unemployment scares, workers and Congress feared millions of impoverished southern and eastern European arrivals would depress pay—driving the 1921 and 1924 Quota Acts heavily through economic protectionism as well as racial theories claiming Northern Europeans were “superior”.</p><p>Overall, I only partially agree with Extract C. The Red Scare acted as the sharp opening spark linking immigrants to dangerous plots, yet deep racial prejudice, cultural backlash, and wage protectionism truly built the lasting foundations of both the 1920s Quota Acts and the Ku Klux Klan. Even after 1919’s bomb scares faded, racial prejudice, fear of changing cities, and worries over jobs kept strict immigration quotas in place throughout the decade.</p>"
+                "text": "<p>Extract C argues that Red Scare panic over Bolshevik plots was the main driver behind both strict immigration quotas and the revived Ku Klux Klan. Examining Sources A and B alongside historical knowledge shows that while anti-radical fear genuinely ignited hostility in 1919–20, deeper racial prejudice, religious anxiety, and economic self-interest sustained intolerance far longer across the 1920s.</p><p>Supporting Extract C, both sources expose acute fear of political outsiders. Source A backs the 1924 Quota Act by warning against “foreign agitators”, while Source B reveals courtroom bias against Sacco and Vanzetti as “foreign anarchists”. Wider facts confirm that after 1917’s Russian Revolution, domestic mail bombs and post-war strikes triggered Attorney General Palmer’s raids arresting over 6,000 suspected radicals and deporting hundreds—creating an intense climate of suspicion.</p><p>However, Extract C simplifies the KKK dangerously by linking it solely to communism. Peaking near five million members by 1925, the Klan thrived primarily on deep-rooted white supremacy against Black Americans alongside hatred of Catholics, Jews, and changing urban morals like flappers and bootleggers. Its strongest growth echoed the 1925 Scopes Monkey Trial clash, driven by rural fears of cultural change rather than communist armies.</p><p>Likewise, Source A itself hints at a powerful non-political motive: protecting “American wages”. Facing post-war unemployment scares, workers and Congress feared millions of impoverished southern and eastern European arrivals would depress pay—driving the 1921 and 1924 Quota Acts heavily through economic protectionism as well as racial theories claiming Northern Europeans were “superior”.</p><p>Overall, I only partially agree with Extract C. The Red Scare acted as the sharp opening spark linking immigrants to dangerous plots, yet deep racial prejudice, cultural backlash, and wage protectionism truly built the lasting foundations of both the 1920s Quota Acts and the Ku Klux Klan. Even after 1919’s bomb scares faded, racial prejudice, fear of changing cities, and worries over jobs kept strict immigration quotas in place throughout the decade.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks. Mention cultural flashpoints such as the 1925 Scopes Monkey Trial alongside the Red Scare and immigration quotas.",
             "scaffolding": {
               "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
               "button_label": "Starters & Connectives",
@@ -8602,7 +8602,7 @@
             "html": "Southern Jim Crow laws forced Black families into separate, poorly funded schools, buses, and cafes while blocking votes.",
             "spoken": "Southern states enforced Jim Crow segregation, forcing Black families into separate, poorly funded schools, buses, cafes, and waiting rooms while blocking voting rights. Horrific mob murders known as lynching killed hundreds during the decade while white courts rarely punished killers. Escaping violence and low-paid sharecropping, over a million Black Americans joined the Great Migration north to Chicago, Detroit, and Harlem. Northern cities brought better wages and votes—yet still imposed housing segregation and fierce competition for jobs.",
             "spokenText": "Southern states enforced Jim Crow segregation, forcing Black families into separate, poorly funded schools, buses, cafes, and waiting rooms while blocking voting rights. Horrific mob murders known as lynching killed hundreds during the decade while white courts rarely punished killers. Escaping violence and low-paid sharecropping, over a million Black Americans joined the Great Migration north to Chicago, Detroit, and Harlem. Northern cities brought better wages and votes—yet still imposed housing segregation and fierce competition for jobs.",
-            "paired_prose_hash": "0d7e90453b",
+            "paired_prose_hash": "e63821b6fb",
             "question": "Why did Jim Crow and lynching push the Great Migration north?",
             "img": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_1_boom_1918_1929.svg",
             "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_1_boom_1918_1929.svg",
@@ -8725,7 +8725,7 @@
           "heading": "1925–1929: Overproduction & Falling Farm Incomes",
           "question": "How did overproduction and falling farm incomes weaken the US economy?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Long before October 1929, serious <strong>long-term weaknesses</strong> hid beneath America’s boom. Factories kept turning out more cars, radios, and fridges than ordinary families could afford to keep buying. That <strong>overproduction</strong> left unsold stock piling up inside warehouses by 1928.</p>\n<p><span class=\"para-ref\">[1.2]</span> At the same time, <strong>falling farm incomes</strong> pushed millions of rural families deeper into debt. Overseas sales shrank because angry <strong>European tariff walls</strong> struck back against American import duties, stopping US factories and farms from selling spare goods abroad.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Long before October 1929, dangerous <strong>long-term weaknesses</strong> lurked beneath America’s dazzling boom. Factory wages lagged far behind corporate profits, limiting what ordinary families could keep buying. That widening gap caused severe <strong>overproduction</strong>, leaving unsold cars, radios, and fridges piling inside warehouses by 1928.</p>\n<p><span class=\"para-ref\">[1.2]</span> Meanwhile, <strong>falling farm incomes</strong> pushed millions of rural families deeper into mortgage debt as crop prices stayed low. Overseas buyers vanished too, because angry <strong>European tariff walls</strong> struck back against American import duties, sealing foreign markets against spare US farm goods and factory products.</p>",
           "image": "/images/aqa_america_opportunity/l01_ex_stock_ticker_1920s.jpg",
           "image_alt": "Wall Street financial district building during the 1920s expansion",
           "caption": "Wall Street financial district, 1921—beneath soaring share trades hid deep weaknesses in farming and exports (Public Domain).",
@@ -8734,8 +8734,8 @@
           "trigger": "Long before October 1929, serious long-term weaknesses hid beneath America’s boom.",
           "desc": "Long before October 1929, serious long-term weaknesses hid beneath America’s boom.",
           "connective": "Yet stock prices kept climbing far above real company profits.",
-          "prose_hash": "efd908a9a2",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Long before October 1929, serious <strong>long-term weaknesses</strong> hid beneath America’s boom. Factories kept turning out more cars, radios, and fridges than ordinary families could afford to keep buying. That <strong>overproduction</strong> left unsold stock piling up inside warehouses by 1928.</p>\n<p><span class=\"para-ref\">[1.2]</span> At the same time, <strong>falling farm incomes</strong> pushed millions of rural families deeper into debt. Overseas sales shrank because angry <strong>European tariff walls</strong> struck back against American import duties, stopping US factories and farms from selling spare goods abroad.</p>",
+          "prose_hash": "d091e661e7",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Long before October 1929, dangerous <strong>long-term weaknesses</strong> lurked beneath America’s dazzling boom. Factory wages lagged far behind corporate profits, limiting what ordinary families could keep buying. That widening gap caused severe <strong>overproduction</strong>, leaving unsold cars, radios, and fridges piling inside warehouses by 1928.</p>\n<p><span class=\"para-ref\">[1.2]</span> Meanwhile, <strong>falling farm incomes</strong> pushed millions of rural families deeper into mortgage debt as crop prices stayed low. Overseas buyers vanished too, because angry <strong>European tariff walls</strong> struck back against American import duties, sealing foreign markets against spare US farm goods and factory products.</p>",
           "theme_heading": "Overproduction & Falling Farm Incomes",
           "act_title": "Overproduction & Falling Farm Incomes"
         },
@@ -8791,7 +8791,7 @@
           "heading": "24–29 Oct 1929: Black Thursday & Black Tuesday",
           "question": "What happened on Black Thursday and Black Tuesday in October 1929?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> On <strong>Black Thursday</strong>, 24 October 1929, frantic traders dumped nearly thirteen million shares on Wall Street. Major bankers briefly pooled cash to buy stocks and steady nerves, yet fear flared again once the weekend passed.</p>\n<p><span class=\"para-ref\">[4.2]</span> On <strong>Black Tuesday</strong>, 29 October 1929, unstoppable <strong>panic selling</strong> swamped the exchange as sixteen million shares crashed in value. Brokers frantically shouted orders nobody wanted to buy, sending ticker tapes hours behind reality.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> On <strong>Black Thursday</strong>, 24 October 1929, terrified traders dumped nearly thirteen million shares across the Wall Street floor. Leading New York bankers briefly pooled emergency cash to buy stocks and calm panicked crowds, yet investor nerves fractured again as soon as the weekend ended.</p>\n<p><span class=\"para-ref\">[4.2]</span> On <strong>Black Tuesday</strong>, 29 October 1929, unstoppable <strong>panic selling</strong> swamped the exchange as sixteen million shares crashed in a single day, wiping out billions in paper wealth. Shouting brokers collapsed beside ticker tapes running hours behind reality, sparking global financial ruin.</p>",
           "image": "/images/aqa_america_opportunity/l05_b2_bank_run_depression.jpg",
           "image_alt": "Anxious crowds queuing outside the American Union Bank in New York City",
           "caption": "Crowds queuing outside the American Union Bank in New York—stock panic swiftly spilled into terrified bank runs (Public Domain).",
@@ -8800,8 +8800,8 @@
           "trigger": "On Black Thursday , 24 October 1929, frantic traders dumped nearly thirteen million shares on Wall Street.",
           "desc": "On Black Thursday , 24 October 1929, frantic traders dumped nearly thirteen million shares on Wall Street.",
           "connective": "In seconds, paper fortunes vanished into crushing unpaid debts.",
-          "prose_hash": "8547411de2",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> On <strong>Black Thursday</strong>, 24 October 1929, frantic traders dumped nearly thirteen million shares on Wall Street. Major bankers briefly pooled cash to buy stocks and steady nerves, yet fear flared again once the weekend passed.</p>\n<p><span class=\"para-ref\">[4.2]</span> On <strong>Black Tuesday</strong>, 29 October 1929, unstoppable <strong>panic selling</strong> swamped the exchange as sixteen million shares crashed in value. Brokers frantically shouted orders nobody wanted to buy, sending ticker tapes hours behind reality.</p>",
+          "prose_hash": "9d01eefbaf",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> On <strong>Black Thursday</strong>, 24 October 1929, terrified traders dumped nearly thirteen million shares across the Wall Street floor. Leading New York bankers briefly pooled emergency cash to buy stocks and calm panicked crowds, yet investor nerves fractured again as soon as the weekend ended.</p>\n<p><span class=\"para-ref\">[4.2]</span> On <strong>Black Tuesday</strong>, 29 October 1929, unstoppable <strong>panic selling</strong> swamped the exchange as sixteen million shares crashed in a single day, wiping out billions in paper wealth. Shouting brokers collapsed beside ticker tapes running hours behind reality, sparking global financial ruin.</p>",
           "theme_heading": "Black Thursday & Black Tuesday",
           "act_title": "Black Thursday & Black Tuesday"
         },
@@ -8857,7 +8857,7 @@
               }
             ],
             "discussion_prompt": "Was the 1929 Crash caused more by long-term overproduction or by reckless buying on the margin?",
-            "prose_hash": "c983ad4f1582"
+            "prose_hash": "f5786460bf3c"
           },
           "theme_heading": "Instant Collapse of Fortunes",
           "act_title": "Instant Collapse of Fortunes"
@@ -8873,7 +8873,7 @@
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did overproduction and falling farm incomes weaken the US economy?",
-          "prose_hash": "efd908a9a2"
+          "prose_hash": "d091e661e7"
         },
         {
           "stage_num": 2,
@@ -8906,7 +8906,7 @@
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "What happened on Black Thursday and Black Tuesday in October 1929?",
-          "prose_hash": "04ff0b5635"
+          "prose_hash": "9d01eefbaf"
         },
         {
           "stage_num": 5,
@@ -8934,7 +8934,7 @@
             "desc": "Long before October 1929, serious long-term weaknesses hid beneath America’s boom.",
             "connective": "Yet stock prices kept climbing far above real company profits.",
             "step": 1,
-            "prose_hash": "efd908a9a2"
+            "prose_hash": "d091e661e7"
           },
           {
             "stage": 2,
@@ -8970,7 +8970,7 @@
             "desc": "On Black Thursday, 24 October 1929, frantic traders dumped nearly thirteen million shares on Wall Street.",
             "connective": "In seconds, paper fortunes vanished into crushing unpaid debts.",
             "step": 4,
-            "prose_hash": "04ff0b5635"
+            "prose_hash": "9d01eefbaf"
           },
           {
             "stage": 5,
@@ -9959,7 +9959,7 @@
             "html": "Car sales dipped in mid-1929 once most middle-class homes already owned a vehicle.",
             "spoken": "Car sales dipped in mid-1929 once most middle-class homes already owned a vehicle. Meanwhile, harsh European tariff walls blocked American grain and steel, leaving company profits much thinner than Wall Street tickers suggested. By September 1929, experienced financiers saw real profits falling and quietly sold shares. Ordinary margin buyers ignored those warnings, trusting the booming bull market could never lose money.",
             "spokenText": "Car sales dipped in mid-1929 once most middle-class homes already owned a vehicle. Meanwhile, harsh European tariff walls blocked American grain and steel, leaving company profits much thinner than Wall Street tickers suggested. By September 1929, experienced financiers saw real profits falling and quietly sold shares. Ordinary margin buyers ignored those warnings, trusting the booming bull market could never lose money.",
-            "paired_prose_hash": "d03a9cece3",
+            "paired_prose_hash": "9d01eefbaf",
             "question": "Why did weak exports and European tariff walls worry investors in 1929?",
             "img": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_2_depression_1929_1933.svg",
             "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_2_depression_1929_1933.svg",
@@ -10100,7 +10100,7 @@
           "heading": "1929–1933: Bank Collapses & Wiped-Out Savings",
           "question": "How did bank collapses and factory closures leave 12 million unemployed?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Between 1929 and 1933, over five thousand <strong>bank collapses</strong> swept America. With no government insurance guarding deposits, <strong>wiped-out savings</strong> left cautious pensioners and working families penniless overnight. Terrified crowds stopped spending, starving shops and factories of customers.</p>\n<p><span class=\"para-ref\">[1.2]</span> Brutal <strong>factory closures</strong> followed fast—car output tumbled by nearly three-quarters. By early 1933, more than <strong>12 million unemployed</strong> Americans—one worker in four—roamed streets searching for any shift, while pay for those still employed dropped sharply.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Between 1929 and 1933, over five thousand <strong>bank collapses</strong> battered towns across America. With zero federal deposit insurance guarding accounts, <strong>wiped-out savings</strong> left cautious pensioners and thrifty families penniless overnight. Frightened households stopped spending immediately, starving local shops, wholesalers, and factories of paying customers.</p>\n<p><span class=\"para-ref\">[1.2]</span> Severe <strong>factory closures</strong> followed swiftly, with American car production tumbling nearly three-quarters within three years. By early 1933, more than <strong>12 million unemployed</strong> workers—one citizen in four—roamed cities seeking any job, while those still working endured brutal wage cuts.</p>",
           "image": "/images/aqa_america_opportunity/l05_src_b_breadline_1931.jpg",
           "image_alt": "Long queue of unemployed men waiting outside a free soup, coffee, and doughnut kitchen in Chicago, 1931",
           "caption": "Unemployed men queuing outside a Chicago relief kitchen offering free soup, coffee, and doughnuts, 1931 (Public Domain).",
@@ -10109,8 +10109,8 @@
           "trigger": "Between 1929 and 1933, over five thousand bank collapses swept America.",
           "desc": "Between 1929 and 1933, over five thousand bank collapses swept America.",
           "connective": "Without national unemployment benefits, charity faced crushing crowds.",
-          "prose_hash": "fc165a141d",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Between 1929 and 1933, over five thousand <strong>bank collapses</strong> swept America. With no government insurance guarding deposits, <strong>wiped-out savings</strong> left cautious pensioners and working families penniless overnight. Terrified crowds stopped spending, starving shops and factories of customers.</p>\n<p><span class=\"para-ref\">[1.2]</span> Brutal <strong>factory closures</strong> followed fast—car output tumbled by nearly three-quarters. By early 1933, more than <strong>12 million unemployed</strong> Americans—one worker in four—roamed streets searching for any shift, while pay for those still employed dropped sharply.</p>",
+          "prose_hash": "e7df68d82b",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Between 1929 and 1933, over five thousand <strong>bank collapses</strong> battered towns across America. With zero federal deposit insurance guarding accounts, <strong>wiped-out savings</strong> left cautious pensioners and thrifty families penniless overnight. Frightened households stopped spending immediately, starving local shops, wholesalers, and factories of paying customers.</p>\n<p><span class=\"para-ref\">[1.2]</span> Severe <strong>factory closures</strong> followed swiftly, with American car production tumbling nearly three-quarters within three years. By early 1933, more than <strong>12 million unemployed</strong> workers—one citizen in four—roamed cities seeking any job, while those still working endured brutal wage cuts.</p>",
           "plate_tabs": [
             {
               "label": "Breadline",
@@ -10157,7 +10157,7 @@
           "heading": "1931–1935: Hardship for Black Workers & Women",
           "question": "Why did rising family poverty hit Black workers and women especially hard?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Discrimination sharpened every blow. Black workers were often “last hired, first fired,” pushing Black urban unemployment roughly double the white rate. In the South, plummeting cotton prices crushed sharecroppers already trapped by Jim Crow segregation.</p>\n<p><span class=\"para-ref\">[3.2]</span> Many married women faced angry pressure to give up jobs to men, even when their families desperately needed income. Still, thousands kept low-paid domestic, laundry, and clerical roles holding households together while fathers searched in vain.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Discrimination sharpened every blow of the Depression across America. Black workers were routinely “last hired, first fired”. Black urban joblessness hit roughly double the white rate. In the South, falling cotton prices crushed Black sharecroppers already trapped by harsh Jim Crow rules and poor schools.</p>\n<p><span class=\"para-ref\">[3.2]</span> Married women were pressured to quit jobs so unemployed men could take scarce shifts. That hurt families relying on a wife’s paycheque. Still, thousands kept low-paid maid, wash, and office jobs just to keep hungry homes fed.</p>",
           "image": "/images/aqa_america_opportunity/l07_ex_okie_migrants_highway.jpg",
           "image_alt": "Migrant mother and baby resting beside a heavily loaded truck on a Depression highway",
           "caption": "Migrant mother and infant paused beside their packed truck along an open highway—family life uprooted by poverty (Public Domain, FSA).",
@@ -10166,8 +10166,8 @@
           "trigger": "Discrimination sharpened every blow.",
           "desc": "Discrimination sharpened every blow.",
           "connective": "Meanwhile, nature dealt a shattering blow across the Great Plains.",
-          "prose_hash": "45ca43cee6",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Discrimination sharpened every blow. Black workers were often “last hired, first fired,” pushing Black urban unemployment roughly double the white rate. In the South, plummeting cotton prices crushed sharecroppers already trapped by Jim Crow segregation.</p>\n<p><span class=\"para-ref\">[3.2]</span> Many married women faced angry pressure to give up jobs to men, even when their families desperately needed income. Still, thousands kept low-paid domestic, laundry, and clerical roles holding households together while fathers searched in vain.</p>",
+          "prose_hash": "92a0ad9079",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Discrimination sharpened every blow of the Depression across America. Black workers were routinely “last hired, first fired”. Black urban joblessness hit roughly double the white rate. In the South, falling cotton prices crushed Black sharecroppers already trapped by harsh Jim Crow rules and poor schools.</p>\n<p><span class=\"para-ref\">[3.2]</span> Married women were pressured to quit jobs so unemployed men could take scarce shifts. That hurt families relying on a wife’s paycheque. Still, thousands kept low-paid maid, wash, and office jobs just to keep hungry homes fed.</p>",
           "theme_heading": "Hardship for Black Workers & Women",
           "act_title": "Hardship for Black Workers & Women"
         },
@@ -10238,7 +10238,7 @@
               }
             ],
             "discussion_prompt": "Why did unemployment and Dust Bowl displacement hit Black workers, women, and Plains farmers even harder than other Americans?",
-            "prose_hash": "46406e9e299c"
+            "prose_hash": "524ad803c208"
           },
           "theme_heading": "Okie Migration to California",
           "act_title": "Okie Migration to California"
@@ -10254,7 +10254,7 @@
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "How did bank collapses and factory closures leave 12 million unemployed?",
-          "prose_hash": "fc165a141d"
+          "prose_hash": "e7df68d82b"
         },
         {
           "stage_num": 2,
@@ -10276,7 +10276,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "Why did rising family poverty hit Black workers and women especially hard?",
-          "prose_hash": "45ca43cee6"
+          "prose_hash": "92a0ad9079"
         },
         {
           "stage_num": 4,
@@ -10315,7 +10315,7 @@
             "desc": "Between 1929 and 1933, over five thousand bank collapses swept America.",
             "connective": "Without national unemployment benefits, charity faced crushing crowds.",
             "step": 1,
-            "prose_hash": "fc165a141d"
+            "prose_hash": "e7df68d82b"
           },
           {
             "stage": 2,
@@ -10339,7 +10339,7 @@
             "desc": "Discrimination sharpened every blow.",
             "connective": "Meanwhile, nature dealt a shattering blow across the Great Plains.",
             "step": 3,
-            "prose_hash": "45ca43cee6"
+            "prose_hash": "92a0ad9079"
           },
           {
             "stage": 4,
@@ -11322,7 +11322,7 @@
             "html": "With federal welfare almost absent, desperate families queued in freezing breadlines run by churches and local charities.",
             "spoken": "With federal welfare almost absent, desperate families queued in freezing breadlines run by churches and local charities. Thousands lost mortgaged homes and packed into scrap-wood shanty towns called Hoovervilles —mockingly named after President Hoover—where tin roofs and cardboard walls barely held back rain. Across the nation, roughly two million homeless travellers called hobos hopped freight trains hunting seasonal labour. Deep rising family poverty forced children to skip school, split broken households, and left many too ashamed to ask neighbours for food.",
             "spokenText": "With federal welfare almost absent, desperate families queued in freezing breadlines run by churches and local charities. Thousands lost mortgaged homes and packed into scrap-wood shanty towns called Hoovervilles —mockingly named after President Hoover—where tin roofs and cardboard walls barely held back rain. Across the nation, roughly two million homeless travellers called hobos hopped freight trains hunting seasonal labour. Deep rising family poverty forced children to skip school, split broken households, and left many too ashamed to ask neighbours for food.",
-            "paired_prose_hash": "0ed5b5dd37",
+            "paired_prose_hash": "b54e31fb1b",
             "question": "Why did breadlines, Hoovervilles, and hobos appear across American cities?",
             "img": "/images/aqa_america_opportunity/l05_b3_hooverville_1933.jpg",
             "image": "/images/aqa_america_opportunity/l05_b3_hooverville_1933.jpg",
@@ -11481,7 +11481,7 @@
           "heading": "1929–1931: Rugged Individualism & Voluntary Relief",
           "question": "Why did Hoover’s rugged individualism limit voluntary relief early on?",
           "para_ref": "[1.1–1.2]",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> President <strong>Hoover’s rugged individualism</strong> argued that federal handouts destroyed self-reliance and weakened national character. Insisting prosperity sat “just around the corner,” he relied on <strong>voluntary relief</strong>—asking charities, cities, and wealthy owners to keep wages steady and feed hungry neighbours.</p>\n<p><span class=\"para-ref\">[1.2]</span> Those appeals failed as charities ran out of funds and companies slashed pay to survive. Critics attacked Hoover’s response as <strong>too-little-too-late actions</strong>, mocking empty slogans while families shivered inside Hoovervilles.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> President <strong>Hoover’s rugged individualism</strong> insisted direct federal handouts ruined self-reliance and weakened national character. Promising prosperity waited “just around the corner”, he depended on <strong>voluntary relief</strong>. He urged charities, cities, churches, and wealthy employers to keep wages steady and feed hungry neighbours.</p>\n<p><span class=\"para-ref\">[1.2]</span> Those appeals crumbled rapidly as private charities ran dry and desperate firms slashed pay simply to survive. Angry voters mocked Hoover’s belated loans as <strong>too-little-too-late actions</strong>, contrasting comforting presidential slogans against starving families shivering inside cardboard Hoovervilles across city parks.</p>",
           "image": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
           "image_alt": "Portrait of US President Herbert Hoover",
           "caption": "President Herbert Hoover—his belief in rugged individualism kept federal aid away from starving families (Public Domain).",
@@ -11490,8 +11490,8 @@
           "trigger": "President Hoover’s rugged individualism argued that federal handouts destroyed self-reliance and weakened national character.",
           "desc": "President Hoover’s rugged individualism argued that federal handouts destroyed self-reliance and weakened national character.",
           "connective": "Desperate, Hoover quietly tried bigger tools in 1930–32.",
-          "prose_hash": "c6a4196f0a",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> President <strong>Hoover’s rugged individualism</strong> argued that federal handouts destroyed self-reliance and weakened national character. Insisting prosperity sat “just around the corner,” he relied on <strong>voluntary relief</strong>—asking charities, cities, and wealthy owners to keep wages steady and feed hungry neighbours.</p>\n<p><span class=\"para-ref\">[1.2]</span> Those appeals failed as charities ran out of funds and companies slashed pay to survive. Critics attacked Hoover’s response as <strong>too-little-too-late actions</strong>, mocking empty slogans while families shivered inside Hoovervilles.</p>",
+          "prose_hash": "55325863cb",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> President <strong>Hoover’s rugged individualism</strong> insisted direct federal handouts ruined self-reliance and weakened national character. Promising prosperity waited “just around the corner”, he depended on <strong>voluntary relief</strong>. He urged charities, cities, churches, and wealthy employers to keep wages steady and feed hungry neighbours.</p>\n<p><span class=\"para-ref\">[1.2]</span> Those appeals crumbled rapidly as private charities ran dry and desperate firms slashed pay simply to survive. Angry voters mocked Hoover’s belated loans as <strong>too-little-too-late actions</strong>, contrasting comforting presidential slogans against starving families shivering inside cardboard Hoovervilles across city parks.</p>",
           "theme_heading": "Rugged Individualism & Voluntary Relief",
           "act_title": "Rugged Individualism & Voluntary Relief"
         },
@@ -11547,7 +11547,7 @@
           "heading": "Summer 1932: Bonus Army March & MacArthur Crackdown",
           "question": "Why did the Bonus Army march and MacArthur crackdown shock America?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> In summer 1932, twenty thousand First World War veterans staged the <strong>Bonus Army march</strong> on Washington D.C. Families camped peacefully demanding early payment of war bonuses promised for 1945. When Congress refused, thousands stayed in tent camps.</p>\n<p><span class=\"para-ref\">[4.2]</span> Ordering General Douglas MacArthur to clear one street, Hoover watched in shock as the <strong>MacArthur crackdown</strong> sent tanks, cavalry, and tear gas burning the Anacostia camp. Two veterans died and babies gasped from fumes—turning national sympathy completely against Hoover.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> In summer 1932, twenty thousand war veterans marched in the <strong>Bonus Army march</strong> to Washington. Poor families built tent camps beside the Anacostia River. They asked Congress to pay 1945 war bonuses thirteen years early. When senators voted no, thousands refused to leave.</p>\n<p><span class=\"para-ref\">[4.2]</span> Hoover told General Douglas MacArthur to clear one street. Instead, the <strong>MacArthur crackdown</strong> drove tanks, horses, and tear gas straight into the tents. Camps burned and two veterans died. Newsreels shocked voters and ruined Hoover’s name across America.</p>",
           "image": "/images/aqa_america_opportunity/l05_b4_bonus_army_1932.jpg",
           "image_alt": "1932 Mid-Week Pictorial spread showing Bonus Army veterans marching and camping in Washington D.C.",
           "caption": "Archival newspaper spread covering the 1932 Bonus Army march and Anacostia Flats veteran camp (Public Domain).",
@@ -11556,8 +11556,8 @@
           "trigger": "In summer 1932, twenty thousand First World War veterans staged the Bonus Army march on Washington D.C.",
           "desc": "In summer 1932, twenty thousand First World War veterans staged the Bonus Army march on Washington D.C.",
           "connective": "That November, voters delivered an unmistakable verdict.",
-          "prose_hash": "3efb1c7831",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> In summer 1932, twenty thousand First World War veterans staged the <strong>Bonus Army march</strong> on Washington D.C. Families camped peacefully demanding early payment of war bonuses promised for 1945. When Congress refused, thousands stayed in tent camps.</p>\n<p><span class=\"para-ref\">[4.2]</span> Ordering General Douglas MacArthur to clear one street, Hoover watched in shock as the <strong>MacArthur crackdown</strong> sent tanks, cavalry, and tear gas burning the Anacostia camp. Two veterans died and babies gasped from fumes—turning national sympathy completely against Hoover.</p>",
+          "prose_hash": "a2c892ea8e",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> In summer 1932, twenty thousand war veterans marched in the <strong>Bonus Army march</strong> to Washington. Poor families built tent camps beside the Anacostia River. They asked Congress to pay 1945 war bonuses thirteen years early. When senators voted no, thousands refused to leave.</p>\n<p><span class=\"para-ref\">[4.2]</span> Hoover told General Douglas MacArthur to clear one street. Instead, the <strong>MacArthur crackdown</strong> drove tanks, horses, and tear gas straight into the tents. Camps burned and two veterans died. Newsreels shocked voters and ruined Hoover’s name across America.</p>",
           "theme_heading": "Bonus Army March & MacArthur Crackdown",
           "act_title": "Bonus Army March & MacArthur Crackdown"
         },
@@ -11569,7 +11569,7 @@
           "heading": "November 1932: FDR’s Landslide Election Victory",
           "question": "Why did Franklin Roosevelt win a landslide victory in 1932?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Democrat Franklin D. Roosevelt promised a bold “New Deal” for the forgotten man in 1932—active federal help, jobs, and real regulation of banks. Warm, confident, and tireless on whistle-stop trains, he radiated hope despite polio leaving him unable to walk unaided.</p>\n<p><span class=\"para-ref\">[5.2]</span> Exhausted voters handed Hoover a crushing defeat. Winning forty-two of forty-eight states, <strong>FDR’s landslide victory</strong> gave Democrats overwhelming majorities across Congress—opening the door to America’s biggest peacetime shift in government power.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> In 1932, Democrat Franklin D. Roosevelt promised a bold “New Deal” for the forgotten man. He pledged active federal jobs, direct relief, and strict bank rules. Warm, confident, and tireless on whistle-stop railway tours, he radiated optimism despite polio limiting his walking.</p>\n<p><span class=\"para-ref\">[5.2]</span> Exhausted Americans handed Hoover a crushing rebuke that November. Winning forty-two of forty-eight states by over seven million votes, <strong>FDR’s landslide victory</strong> brought huge Democratic majorities across Congress. That mandate opened America’s largest peacetime expansion of federal government power and responsibility.</p>",
           "image": "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg",
           "image_alt": "Franklin D. Roosevelt taking the presidential oath of office at the US Capitol, March 1933",
           "caption": "Franklin D. Roosevelt’s inauguration, 4 March 1933—promising Americans a bold New Deal after his 1932 landslide (Public Domain).",
@@ -11578,8 +11578,8 @@
           "trigger": "Democrat Franklin D. Roosevelt promised a bold New Deal and won forty-two of forty-eight states.",
           "desc": "Democrat Franklin D. Roosevelt promised a bold New Deal and won forty-two of forty-eight states.",
           "connective": "On 4 March 1933, a hundred frantic days reshaped Washington forever.",
-          "prose_hash": "c5b361cd65",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Democrat Franklin D. Roosevelt promised a bold “New Deal” for the forgotten man in 1932—active federal help, jobs, and real regulation of banks. Warm, confident, and tireless on whistle-stop trains, he radiated hope despite polio leaving him unable to walk unaided.</p>\n<p><span class=\"para-ref\">[5.2]</span> Exhausted voters handed Hoover a crushing defeat. Winning forty-two of forty-eight states, <strong>FDR’s landslide victory</strong> gave Democrats overwhelming majorities across Congress—opening the door to America’s biggest peacetime shift in government power.</p>",
+          "prose_hash": "1dd62b5cb9",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> In 1932, Democrat Franklin D. Roosevelt promised a bold “New Deal” for the forgotten man. He pledged active federal jobs, direct relief, and strict bank rules. Warm, confident, and tireless on whistle-stop railway tours, he radiated optimism despite polio limiting his walking.</p>\n<p><span class=\"para-ref\">[5.2]</span> Exhausted Americans handed Hoover a crushing rebuke that November. Winning forty-two of forty-eight states by over seven million votes, <strong>FDR’s landslide victory</strong> brought huge Democratic majorities across Congress. That mandate opened America’s largest peacetime expansion of federal government power and responsibility.</p>",
           "concept_widget": {
             "layout": "clash",
             "placement": "post_stage_5",
@@ -11613,7 +11613,7 @@
             ],
             "outcome": "Roosevelt won forty-two of forty-eight states, gaining Democratic Congress majorities for America's biggest peacetime government shift.",
             "discussion_prompt": "Did Herbert Hoover lose the 1932 election mainly because of his economic beliefs or because of the Bonus Army crackdown?",
-            "prose_hash": "65de2c21f212"
+            "prose_hash": "014b97131170"
           },
           "theme_heading": "FDR’s Landslide Election Victory",
           "act_title": "FDR’s Landslide Election Victory"
@@ -11629,7 +11629,7 @@
           "para_ref": "[1.1–1.2]",
           "step": 1,
           "heading": "Why did Hoover’s rugged individualism limit voluntary relief early on?",
-          "prose_hash": "7a2b92fe58"
+          "prose_hash": "55325863cb"
         },
         {
           "stage_num": 2,
@@ -11662,7 +11662,7 @@
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "Why did the Bonus Army march and MacArthur crackdown shock America?",
-          "prose_hash": "3efb1c7831"
+          "prose_hash": "a2c892ea8e"
         },
         {
           "stage_num": 5,
@@ -11673,7 +11673,7 @@
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "Why did Franklin Roosevelt win a landslide victory in 1932?",
-          "prose_hash": "c5b361cd65"
+          "prose_hash": "1dd62b5cb9"
         }
       ],
       "causal_domino_spine": {
@@ -11690,7 +11690,7 @@
             "desc": "President Hoover’s rugged individualism argued that federal handouts destroyed self-reliance and weakened national character.",
             "connective": "Desperate, Hoover quietly tried bigger tools in 1930–32.",
             "step": 1,
-            "prose_hash": "7a2b92fe58"
+            "prose_hash": "55325863cb"
           },
           {
             "stage": 2,
@@ -11726,7 +11726,7 @@
             "desc": "In summer 1932, twenty thousand First World War veterans staged the Bonus Army march on Washington D.C.",
             "connective": "That November, voters delivered an unmistakable verdict.",
             "step": 4,
-            "prose_hash": "3efb1c7831"
+            "prose_hash": "a2c892ea8e"
           },
           {
             "stage": 5,
@@ -11738,7 +11738,7 @@
             "desc": "Democrat Franklin D.",
             "connective": "On 4 March 1933, a hundred frantic days reshaped Washington forever.",
             "step": 5,
-            "prose_hash": "c5b361cd65"
+            "prose_hash": "1dd62b5cb9"
           }
         ]
       },
@@ -12715,7 +12715,7 @@
             "html": "Late in his term, Hoover launched the Reconstruction Finance Corporation, lending $2 billion to failing banks and railroads.",
             "spoken": "Late in his term, Hoover launched the Reconstruction Finance Corporation (RFC), lending two billion dollars to rescue failing banks, railroads, and big businesses. He hoped helping firms at the top would trickle jobs downward. He also backed vast public works like the Hoover Dam on the Colorado River, creating thousands of construction jobs. Yet voters felt angry that Washington rescued giant banks while offering hungry families barely a dollar.",
             "spokenText": "Late in his term, Hoover launched the Reconstruction Finance Corporation (RFC), lending two billion dollars to rescue failing banks, railroads, and big businesses. He hoped helping firms at the top would trickle jobs downward. He also backed vast public works like the Hoover Dam on the Colorado River, creating thousands of construction jobs. Yet voters felt angry that Washington rescued giant banks while offering hungry families barely a dollar.",
-            "paired_prose_hash": "dc9b1d5f66",
+            "paired_prose_hash": "44da72c5df",
             "question": "What did the Reconstruction Finance Corporation and Hoover Dam attempt to achieve?",
             "img": "/images/aqa_america_opportunity/l05_b3_hooverville_1933.jpg",
             "image": "/images/aqa_america_opportunity/l05_b3_hooverville_1933.jpg",
@@ -12733,7 +12733,7 @@
             "html": "In summer 1932, twenty thousand First World War veterans staged the Bonus Army march on Washington D.C.",
             "spoken": "In summer 1932, twenty thousand First World War veterans staged the Bonus Army march on Washington D.C. Families camped peacefully demanding early payment of war bonuses promised for 1945. When Congress refused, thousands stayed in tent camps. Ordering General Douglas MacArthur to clear one street, Hoover watched in shock as the MacArthur crackdown sent tanks, cavalry, and tear gas burning the Anacostia camp. Two veterans died and babies gasped from fumes—turning national sympathy completely against Hoover.",
             "spokenText": "In summer 1932, twenty thousand First World War veterans staged the Bonus Army march on Washington D.C. Families camped peacefully demanding early payment of war bonuses promised for 1945. When Congress refused, thousands stayed in tent camps. Ordering General Douglas MacArthur to clear one street, Hoover watched in shock as the MacArthur crackdown sent tanks, cavalry, and tear gas burning the Anacostia camp. Two veterans died and babies gasped from fumes—turning national sympathy completely against Hoover.",
-            "paired_prose_hash": "3efb1c7831",
+            "paired_prose_hash": "1dd62b5cb9",
             "question": "Why did the Bonus Army march and MacArthur crackdown shock America?",
             "img": "/images/aqa_america_opportunity/l05_b4_bonus_army_1932.jpg",
             "image": "/images/aqa_america_opportunity/l05_b4_bonus_army_1932.jpg",
@@ -12913,7 +12913,7 @@
           "heading": "1933–1935: NRA Codes & PWA Public Building",
           "question": "How did the NRA and PWA aim to revive industry and construction?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p>[3.1] The <strong>National Recovery Administration (NRA)</strong> set fair prices, maximum hours, minimum wages, and outlawed child labour. Over two million firms obeying its codes proudly displayed a bright <strong>Blue Eagle</strong> emblem under the slogan “We Do Our Part” to win loyal shoppers.</p><p>[3.2] Simultaneously, relief agencies attacked desperation directly. <strong>FERA</strong> sent urgent grants to states for soup kitchens and jobs, while <strong>HOLC</strong> refinanced mortgages saving threatened family homes. Meanwhile, the <strong>PWA</strong> funded skilled crews building schools, hospitals, bridges, and ships.</p>",
+          "text": "<p>[3.1] The <strong>National Recovery Administration (NRA)</strong> set fair prices, maximum weekly hours, minimum wages, and outlawed child labour nationwide. Over two million firms obeying its voluntary codes proudly displayed a bright <strong>Blue Eagle</strong> emblem bearing the slogan “We Do Our Part” to attract loyal everyday shoppers.</p><p>[3.2] Simultaneously, emergency relief agencies fought desperation directly. <strong>FERA</strong> rushed $500 million in federal grants to states for soup kitchens and jobs, while <strong>HOLC</strong> refinanced shaky mortgages saving threatened family homes. Meanwhile, the <strong>PWA</strong> funded skilled crews building durable schools, hospitals, bridges, and naval ships.</p>",
           "image": "/images/aqa_america_opportunity/l06_ex_wpa_road_workers.jpg",
           "image_alt": "Workers clearing land beside a steel fire-lookout tower during New Deal conservation work",
           "caption": "New Deal crew clearing land beside a steel lookout tower—public projects created lasting rural infrastructure (Public Domain).",
@@ -12922,8 +12922,8 @@
           "trigger": "The National Recovery Administration ( NRA ) set fair prices, maximum hours, minimum wages, and banned child labour.",
           "desc": "The National Recovery Administration ( NRA ) set fair prices, maximum hours, minimum wages, and banned child labour.",
           "connective": "One bold regional scheme transformed America’s poorest river valley.",
-          "prose_hash": "c96e5cdd9a",
-          "content": "<p>[3.1] The <strong>National Recovery Administration (NRA)</strong> set fair prices, maximum hours, minimum wages, and outlawed child labour. Over two million firms obeying its codes proudly displayed a bright <strong>Blue Eagle</strong> emblem under the slogan “We Do Our Part” to win loyal shoppers.</p><p>[3.2] Simultaneously, relief agencies attacked desperation directly. <strong>FERA</strong> sent urgent grants to states for soup kitchens and jobs, while <strong>HOLC</strong> refinanced mortgages saving threatened family homes. Meanwhile, the <strong>PWA</strong> funded skilled crews building schools, hospitals, bridges, and ships.</p>",
+          "prose_hash": "1e92218450",
+          "content": "<p>[3.1] The <strong>National Recovery Administration (NRA)</strong> set fair prices, maximum weekly hours, minimum wages, and outlawed child labour nationwide. Over two million firms obeying its voluntary codes proudly displayed a bright <strong>Blue Eagle</strong> emblem bearing the slogan “We Do Our Part” to attract loyal everyday shoppers.</p><p>[3.2] Simultaneously, emergency relief agencies fought desperation directly. <strong>FERA</strong> rushed $500 million in federal grants to states for soup kitchens and jobs, while <strong>HOLC</strong> refinanced shaky mortgages saving threatened family homes. Meanwhile, the <strong>PWA</strong> funded skilled crews building durable schools, hospitals, bridges, and naval ships.</p>",
           "theme_heading": "NRA Codes & PWA Public Building",
           "act_title": "NRA Codes & PWA Public Building"
         },
@@ -12935,7 +12935,7 @@
           "heading": "May 1933: The Tennessee Valley Authority (TVA)",
           "question": "Why was the Tennessee Valley Authority (TVA) praised across seven states?",
           "para_ref": "[4.1–4.2]",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Covering seven poverty-stricken states ruined by floods and barren farms, the <strong>Tennessee Valley Authority (TVA)</strong> built twenty-one giant hydroelectric dams. Dams tamed deadly floods, stopped soil erosion, and strung cheap electricity lines into isolated rural cabins for the first time.</p>\n<p><span class=\"para-ref\">[4.2]</span> Affordable power drew aluminium and paper factories into the valley, creating thousands of steady jobs where bare survival had ruled. Critics warned government power undercut private utility firms, yet residents hailed the TVA as a miracle.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Spanning seven poverty-stricken southern states ruined by floods and barren soil, the <strong>Tennessee Valley Authority (TVA)</strong> constructed twenty-one giant hydroelectric dams. New dams tamed destructive river floods, stopped steep hillside erosion, replanted stripped forests, and strung cheap electric wires into isolated rural cabins for the very first time.</p>\n<p><span class=\"para-ref\">[4.2]</span> Low-cost electricity attracted aluminium, fertiliser, and paper factories directly into the valley, creating thousands of steady jobs where bare survival had ruled. Although private utility owners protested unfair federal competition, grateful local families hailed the TVA as a lasting miracle.</p>",
           "image": "/images/aqa_america_opportunity/l06_src_a_tva_norris_dam.jpg",
           "image_alt": "Heavy concrete construction underway on Norris Dam, Tennessee Valley Authority",
           "caption": "Concrete turbine foundations rising at Norris Dam, Tennessee—flagship engineering project of the TVA (Public Domain).",
@@ -12944,8 +12944,8 @@
           "trigger": "Covering seven poverty-stricken states ruined by floods and barren farms, the Tennessee Valley Authority (TVA) built twenty-one giant.",
           "desc": "Covering seven poverty-stricken states ruined by floods and barren farms, the Tennessee Valley Authority (TVA) built twenty-one giant.",
           "connective": "Every agency targeted three linked New Deal goals.",
-          "prose_hash": "1a5f8f1f1c",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Covering seven poverty-stricken states ruined by floods and barren farms, the <strong>Tennessee Valley Authority (TVA)</strong> built twenty-one giant hydroelectric dams. Dams tamed deadly floods, stopped soil erosion, and strung cheap electricity lines into isolated rural cabins for the first time.</p>\n<p><span class=\"para-ref\">[4.2]</span> Affordable power drew aluminium and paper factories into the valley, creating thousands of steady jobs where bare survival had ruled. Critics warned government power undercut private utility firms, yet residents hailed the TVA as a miracle.</p>",
+          "prose_hash": "37392ddc91",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Spanning seven poverty-stricken southern states ruined by floods and barren soil, the <strong>Tennessee Valley Authority (TVA)</strong> constructed twenty-one giant hydroelectric dams. New dams tamed destructive river floods, stopped steep hillside erosion, replanted stripped forests, and strung cheap electric wires into isolated rural cabins for the very first time.</p>\n<p><span class=\"para-ref\">[4.2]</span> Low-cost electricity attracted aluminium, fertiliser, and paper factories directly into the valley, creating thousands of steady jobs where bare survival had ruled. Although private utility owners protested unfair federal competition, grateful local families hailed the TVA as a lasting miracle.</p>",
           "concept_widget": {
             "layout": "matrix",
             "placement": "stage",
@@ -12974,7 +12974,7 @@
               }
             ],
             "discussion_prompt": "Which First New Deal agency did most to restore public confidence, and why did the AAA spark fierce criticism?",
-            "prose_hash": "1a5f8f1f1c27"
+            "prose_hash": "37392ddc91db"
           },
           "theme_heading": "The Tennessee Valley Authority (TVA)",
           "act_title": "The Tennessee Valley Authority (TVA)"
@@ -12987,7 +12987,7 @@
           "heading": "1933–1934: Relief, Recovery & Reform Aims",
           "question": "How did relief, recovery, and reform help millions find temporary work?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> Together, the Hundred Days balanced three aims: <strong>relief, recovery, and reform</strong>. Urgent relief fed the hungry while helping millions find temporary work quickly. Recovery pumped money into shops and farms. Reform guarded banks and stock markets so crashes could not repeat.</p>\n<p><span class=\"para-ref\">[5.2]</span> By late 1934, millions found <strong>temporary work</strong> through federal grants, stopping despair from turning into revolution. Still, ten million Americans remained idle—pushing Roosevelt towards an even bolder Second New Deal.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> Together, the Hundred Days juggled three bold aims: <strong>relief, recovery, and reform</strong>. Urgent relief fed starving families while helping millions find temporary work swiftly. Recovery aimed to pump fresh wages into local shops and farms. Reform policed banks and Wall Street shares so catastrophic crashes could never strike again.</p>\n<p><span class=\"para-ref\">[5.2]</span> By late 1934, millions earned vital <strong>temporary work</strong> through federal projects, halting despair and rebuilding trust in democracy. Even so, ten million Americans stayed unemployed, driving Roosevelt towards an even bolder Second New Deal in 1935.</p>",
           "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_3_new_deal_1933_1941.svg",
           "image_alt": "Reference map showing Tennessee Valley Authority dams, New Deal projects, and western works, 1933–1941",
           "caption": "Reference Map: TVA dams, western power projects, and federal Alphabet Agencies reshaped American geography (HistoryStep GIS).",
@@ -12996,8 +12996,8 @@
           "trigger": "Together, the Hundred Days balanced three aims: relief, recovery, and reform .",
           "desc": "Together, the Hundred Days balanced three aims: relief, recovery, and reform .",
           "connective": "Yet fierce critics from both left and right soon challenged Roosevelt.",
-          "prose_hash": "c995c4364d",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Together, the Hundred Days balanced three aims: <strong>relief, recovery, and reform</strong>. Urgent relief fed the hungry while helping millions find temporary work quickly. Recovery pumped money into shops and farms. Reform guarded banks and stock markets so crashes could not repeat.</p>\n<p><span class=\"para-ref\">[5.2]</span> By late 1934, millions found <strong>temporary work</strong> through federal grants, stopping despair from turning into revolution. Still, ten million Americans remained idle—pushing Roosevelt towards an even bolder Second New Deal.</p>",
+          "prose_hash": "dd951f1a19",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Together, the Hundred Days juggled three bold aims: <strong>relief, recovery, and reform</strong>. Urgent relief fed starving families while helping millions find temporary work swiftly. Recovery aimed to pump fresh wages into local shops and farms. Reform policed banks and Wall Street shares so catastrophic crashes could never strike again.</p>\n<p><span class=\"para-ref\">[5.2]</span> By late 1934, millions earned vital <strong>temporary work</strong> through federal projects, halting despair and rebuilding trust in democracy. Even so, ten million Americans stayed unemployed, driving Roosevelt towards an even bolder Second New Deal in 1935.</p>",
           "theme_heading": "Relief, Recovery & Reform Aims",
           "act_title": "Relief, Recovery & Reform Aims"
         }
@@ -13034,7 +13034,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How did the NRA and PWA aim to revive industry and construction?",
-          "prose_hash": "abaacf4c70"
+          "prose_hash": "1e92218450"
         },
         {
           "stage_num": 4,
@@ -13045,7 +13045,7 @@
           "para_ref": "[4.1–4.2]",
           "step": 4,
           "heading": "Why was the Tennessee Valley Authority (TVA) praised across seven states?",
-          "prose_hash": "1a5f8f1f1c"
+          "prose_hash": "37392ddc91"
         },
         {
           "stage_num": 5,
@@ -13056,7 +13056,7 @@
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "How did relief, recovery, and reform help millions find temporary work?",
-          "prose_hash": "dc35ac4e42"
+          "prose_hash": "dd951f1a19"
         }
       ],
       "causal_domino_spine": {
@@ -13097,7 +13097,7 @@
             "desc": "The National Recovery Administration (NRA) set fair prices, maximum hours, minimum wages, and banned child labour.",
             "connective": "One bold regional scheme transformed America’s poorest river valley.",
             "step": 3,
-            "prose_hash": "abaacf4c70"
+            "prose_hash": "1e92218450"
           },
           {
             "stage": 4,
@@ -13109,7 +13109,7 @@
             "desc": "Covering seven poverty-stricken states ruined by floods and barren farms, the Tennessee Valley Authority (TVA) built twenty-one giant hydroelectric dams.",
             "connective": "Every agency targeted three linked New Deal goals.",
             "step": 4,
-            "prose_hash": "1a5f8f1f1c"
+            "prose_hash": "37392ddc91"
           },
           {
             "stage": 5,
@@ -13121,7 +13121,7 @@
             "desc": "Together, the Hundred Days balanced three aims: relief, recovery, and reform.",
             "connective": "Yet fierce critics from both left and right soon challenged Roosevelt.",
             "step": 5,
-            "prose_hash": "dc35ac4e42"
+            "prose_hash": "dd951f1a19"
           }
         ]
       },
@@ -13536,7 +13536,7 @@
           "question": "What slogan summarised the First New Deal’s three goals?",
           "options": [
             "Tariffs, taxes, and trade",
-            "Thrift, saving, austerity",
+            "Thrift, saving, cuts",
             "Relief, recovery, reform",
             "Cash, carry, and credit"
           ],
@@ -13823,7 +13823,7 @@
               "Source A: New Deal report praising CCC and TVA",
               "Source B: Tenant farmer attacking AAA evictions"
             ],
-            "model": "<p>Extract C credits Roosevelt’s Hundred Days and First New Deal—including the AAA, CCC, NRA, and TVA—with ending panic and achieving “clear success” across America. Assessing Extract C beside Sources A and B and historical knowledge reveals a remarkable triumph in morale and practical relief—yet deeply uneven fairness for the poorest Americans and incomplete economic recovery.</p><p>Supporting Extract C, Source A highlights remarkable practical achievements: young men in CCC camps supporting “starving mothers”, and TVA hydroelectric dams bringing power inside poor southern cabins. Wider knowledge confirms Roosevelt’s Emergency Banking Act and Fireside Chats halted bank runs instantly—restoring fragile national confidence faster than anyone expected in spring 1933. Across seven states, the TVA also controlled floods and created lasting jobs.</p><p>However, Source B directly undermines Extract C’s claim that the First New Deal “rescued farmers and workers alike”. Paying landowners to cut production under the AAA inadvertently evicted thousands of tenant farmers and Black sharecroppers, while ploughing under crops and slaughtering pigs amid urban hunger sparked moral outrage. Furthermore, NRA Blue Eagle wage codes often favoured large corporations over small shops and left enforcement uneven—prompting the Supreme Court to strike down the NRA in 1935 and the AAA in 1936 as unconstitutional.</p><p>Finally, unemployment remained stubbornly high—hovering around 10 million in 1934–35—showing emergency alphabet agencies eased suffering far better than they ended the Great Depression outright.</p><p>Overall, I only partially agree with Extract C. Judged by restoring shattered confidence, rescuing banks, and delivering landmark regional projects like the CCC and TVA, the First New Deal succeeded boldly; yet judged by racial fairness and full employment, serious flaws demanded a more radical Second New Deal by 1935. Millions still waited desperately for permanent security and fair steady wages. Balanced against roughly 10 million still unemployed in 1934–35, the First New Deal clearly did well in boosting morale and emergency relief—yet severe unfairness for tenant farmers and Black workers forced Roosevelt toward a bolder Second New Deal.</p>",
+            "model": "<p>Extract C credits Roosevelt’s Hundred Days and First New Deal—including the AAA, CCC, NRA, and TVA—with ending panic and achieving “clear success” across America. Assessing Extract C beside Sources A and B and historical knowledge reveals a remarkable triumph in morale and practical relief—yet deeply uneven fairness for the poorest Americans and incomplete economic recovery.</p><p>Supporting Extract C, Source A highlights remarkable practical achievements: young men in CCC camps supporting “starving mothers”, and TVA hydroelectric dams bringing power inside poor southern cabins. Wider knowledge confirms Roosevelt’s Emergency Banking Act, FDIC deposit insurance, FERA grants, HOLC mortgages, and Fireside Chats halted panic rapidly in spring 1933. Across seven states, the TVA also controlled floods and created lasting jobs.</p><p>However, Source B directly undermines Extract C’s claim that the First New Deal “rescued farmers and workers alike”. Paying landowners to cut production under the AAA inadvertently evicted thousands of tenant farmers and Black sharecroppers, while ploughing under crops and slaughtering pigs amid urban hunger sparked moral outrage. Furthermore, NRA Blue Eagle wage codes often favoured large corporations over small shops and left enforcement uneven—prompting the Supreme Court to strike down the NRA in 1935 and the AAA in 1936 as unconstitutional.</p><p>Finally, unemployment remained stubbornly high—hovering around 10 million in 1934–35—showing emergency alphabet agencies eased suffering far better than they ended the Great Depression outright.</p><p>Overall, I only partially agree with Extract C. Judged by restoring shattered confidence, rescuing banks, and delivering landmark regional projects like the CCC and TVA, the First New Deal succeeded boldly; yet judged by racial fairness and full employment, serious flaws demanded a more radical Second New Deal by 1935. Millions still waited desperately for permanent security and fair steady wages. Balanced against roughly 10 million still unemployed in 1934–35, the First New Deal clearly did well in boosting morale and emergency relief—yet severe unfairness for tenant farmers and Black workers forced Roosevelt toward a bolder Second New Deal.</p>",
             "model_tiers": {
               "tier_1": {
                 "title": "Level 1–2 Benchmark",
@@ -13838,10 +13838,10 @@
               "tier_3": {
                 "title": "Level 4 Top-Band Benchmark",
                 "score": "16/16",
-                "text": "<p>Extract C credits Roosevelt’s Hundred Days and First New Deal—including the AAA, CCC, NRA, and TVA—with ending panic and achieving “clear success” across America. Assessing Extract C beside Sources A and B and historical knowledge reveals a remarkable triumph in morale and practical relief—yet deeply uneven fairness for the poorest Americans and incomplete economic recovery.</p><p>Supporting Extract C, Source A highlights remarkable practical achievements: young men in CCC camps supporting “starving mothers”, and TVA hydroelectric dams bringing power inside poor southern cabins. Wider knowledge confirms Roosevelt’s Emergency Banking Act and Fireside Chats halted bank runs instantly—restoring fragile national confidence faster than anyone expected in spring 1933. Across seven states, the TVA also controlled floods and created lasting jobs.</p><p>However, Source B directly undermines Extract C’s claim that the First New Deal “rescued farmers and workers alike”. Paying landowners to cut production under the AAA inadvertently evicted thousands of tenant farmers and Black sharecroppers, while ploughing under crops and slaughtering pigs amid urban hunger sparked moral outrage. Furthermore, NRA Blue Eagle wage codes often favoured large corporations over small shops and left enforcement uneven—prompting the Supreme Court to strike down the NRA in 1935 and the AAA in 1936 as unconstitutional.</p><p>Finally, unemployment remained stubbornly high—hovering around 10 million in 1934–35—showing emergency alphabet agencies eased suffering far better than they ended the Great Depression outright.</p><p>Overall, I only partially agree with Extract C. Judged by restoring shattered confidence, rescuing banks, and delivering landmark regional projects like the CCC and TVA, the First New Deal succeeded boldly; yet judged by racial fairness and full employment, serious flaws demanded a more radical Second New Deal by 1935. Millions still waited desperately for permanent security and fair steady wages. Balanced against roughly 10 million still unemployed in 1934–35, the First New Deal clearly did well in boosting morale and emergency relief—yet severe unfairness for tenant farmers and Black workers forced Roosevelt toward a bolder Second New Deal.</p>"
+                "text": "<p>Extract C credits Roosevelt’s Hundred Days and First New Deal—including the AAA, CCC, NRA, and TVA—with ending panic and achieving “clear success” across America. Assessing Extract C beside Sources A and B and historical knowledge reveals a remarkable triumph in morale and practical relief—yet deeply uneven fairness for the poorest Americans and incomplete economic recovery.</p><p>Supporting Extract C, Source A highlights remarkable practical achievements: young men in CCC camps supporting “starving mothers”, and TVA hydroelectric dams bringing power inside poor southern cabins. Wider knowledge confirms Roosevelt’s Emergency Banking Act, FDIC deposit insurance, FERA grants, HOLC mortgages, and Fireside Chats halted panic rapidly in spring 1933. Across seven states, the TVA also controlled floods and created lasting jobs.</p><p>However, Source B directly undermines Extract C’s claim that the First New Deal “rescued farmers and workers alike”. Paying landowners to cut production under the AAA inadvertently evicted thousands of tenant farmers and Black sharecroppers, while ploughing under crops and slaughtering pigs amid urban hunger sparked moral outrage. Furthermore, NRA Blue Eagle wage codes often favoured large corporations over small shops and left enforcement uneven—prompting the Supreme Court to strike down the NRA in 1935 and the AAA in 1936 as unconstitutional.</p><p>Finally, unemployment remained stubbornly high—hovering around 10 million in 1934–35—showing emergency alphabet agencies eased suffering far better than they ended the Great Depression outright.</p><p>Overall, I only partially agree with Extract C. Judged by restoring shattered confidence, rescuing banks, and delivering landmark regional projects like the CCC and TVA, the First New Deal succeeded boldly; yet judged by racial fairness and full employment, serious flaws demanded a more radical Second New Deal by 1935. Millions still waited desperately for permanent security and fair steady wages. Balanced against roughly 10 million still unemployed in 1934–35, the First New Deal clearly did well in boosting morale and emergency relief—yet severe unfairness for tenant farmers and Black workers forced Roosevelt toward a bolder Second New Deal.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks. Refer accurately to banking and relief reforms such as FDIC, FERA, and HOLC alongside the four headline agencies.",
             "scaffolding": {
               "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
               "button_label": "Starters & Connectives",
@@ -14080,7 +14080,7 @@
             "html": "To combat mass despair, FDR launched famous Alphabet Agencies.",
             "spoken": "To combat mass despair, FDR launched famous Alphabet Agencies. The Civilian Conservation Corps (CCC) gave three million jobless young men outdoor work planting trees, cutting fire trails, and building parks. Recruits sent most of their thirty-dollar monthly pay straight home. Meanwhile, the Agricultural Adjustment Act (AAA) paid farmers to plough up spare crops and cull excess livestock so scarcity lifted collapsed prices. Farm incomes doubled by 1937, yet critics slammed destroying food while hungry families queued outside soup kitchens.",
             "spokenText": "To combat mass despair, FDR launched famous Alphabet Agencies. The Civilian Conservation Corps (CCC) gave three million jobless young men outdoor work planting trees, cutting fire trails, and building parks. Recruits sent most of their thirty-dollar monthly pay straight home. Meanwhile, the Agricultural Adjustment Act (AAA) paid farmers to plough up spare crops and cull excess livestock so scarcity lifted collapsed prices. Farm incomes doubled by 1937, yet critics slammed destroying food while hungry families queued outside soup kitchens.",
-            "paired_prose_hash": "0431322260",
+            "paired_prose_hash": "1e92218450",
             "question": "How did the Alphabet Agencies CCC and AAA tackle youth and farm crisis?",
             "img": "/images/aqa_america_opportunity/l06_b2_ccc_workers.jpg",
             "image": "/images/aqa_america_opportunity/l06_b2_ccc_workers.jpg",
@@ -14098,7 +14098,7 @@
             "html": "The National Recovery Administration (NRA) set fair prices, maximum hours, minimum wages, and banned child labour.",
             "spoken": "The National Recovery Administration (NRA) set fair prices, maximum hours, minimum wages, and banned child labour. Firms obeying the codes proudly hung a bright Blue Eagle window badge under the slogan “We Do Our Part.” Over two million employers joined. Beside it, the Public Works Administration (PWA) spent billions funding skilled building crews to construct schools, hospitals, bridges, and aircraft carriers. Steady construction wages flowed directly back into local shops and steel mills.",
             "spokenText": "The National Recovery Administration (NRA) set fair prices, maximum hours, minimum wages, and banned child labour. Firms obeying the codes proudly hung a bright Blue Eagle window badge under the slogan “We Do Our Part.” Over two million employers joined. Beside it, the Public Works Administration (PWA) spent billions funding skilled building crews to construct schools, hospitals, bridges, and aircraft carriers. Steady construction wages flowed directly back into local shops and steel mills.",
-            "paired_prose_hash": "c96e5cdd9a",
+            "paired_prose_hash": "37392ddc91",
             "question": "How did the NRA and PWA aim to revive industry and construction?",
             "img": "/images/aqa_america_opportunity/l06_ex_wpa_road_workers.jpg",
             "image": "/images/aqa_america_opportunity/l06_ex_wpa_road_workers.jpg",
@@ -14116,7 +14116,7 @@
             "html": "Covering seven poverty-stricken states ruined by floods and barren farms, the Tennessee Valley Authority (TVA) built twenty-one giant hydroelectric dams.",
             "spoken": "Covering seven poverty-stricken states ruined by floods and barren farms, the Tennessee Valley Authority (TVA) built twenty-one giant hydroelectric dams. Dams tamed deadly floods, stopped soil erosion, and strung cheap electricity lines into isolated rural cabins for the first time. Affordable power drew aluminium and paper factories into the valley, creating thousands of steady jobs where bare survival had ruled. Critics warned government power undercut private utility firms, yet residents hailed the TVA as a miracle.",
             "spokenText": "Covering seven poverty-stricken states ruined by floods and barren farms, the Tennessee Valley Authority (TVA) built twenty-one giant hydroelectric dams. Dams tamed deadly floods, stopped soil erosion, and strung cheap electricity lines into isolated rural cabins for the first time. Affordable power drew aluminium and paper factories into the valley, creating thousands of steady jobs where bare survival had ruled. Critics warned government power undercut private utility firms, yet residents hailed the TVA as a miracle.",
-            "paired_prose_hash": "1a5f8f1f1c",
+            "paired_prose_hash": "dd951f1a19",
             "question": "Why was the Tennessee Valley Authority (TVA) praised across seven states?",
             "img": "/images/aqa_america_opportunity/l06_src_a_tva_norris_dam.jpg",
             "image": "/images/aqa_america_opportunity/l06_src_a_tva_norris_dam.jpg",
@@ -14274,7 +14274,7 @@
           "heading": "1933–1940: Women, Black Cabinet & African American Impact",
           "question": "What mixed impact did the New Deal have on women and African Americans?",
           "para_ref": "[2.1–2.2]",
-          "text": "<p>[2.1] For <strong>women</strong>, breakthroughs stood beside stubborn barriers. <strong>Frances Perkins</strong> became America’s first female Cabinet minister and Eleanor Roosevelt championed equal dignity, yet relief agencies hired men first and NRA codes often paid women lower wages than men.</p><p>[2.2] For <strong>African Americans</strong>, 200,000 gained CCC and WPA jobs, and advisor <strong>Mary McLeod Bethune</strong> led the “Black Cabinet” expanding youth support. Even so, fearing white southern Democrats in Congress, FDR refused anti-lynching laws, kept camps segregated, and excluded domestic and farm workers from initial Social Security.</p>",
+          "text": "<p>[2.1] For <strong>women</strong>, breakthroughs stood beside stubborn barriers. <strong>Frances Perkins</strong> became America’s first female Cabinet member, and Eleanor Roosevelt championed equal dignity. Yet relief agencies hired men first, and NRA codes often paid women lower wages than men.</p><p>[2.2] For <strong>African Americans</strong>, 200,000 gained CCC and WPA jobs, and advisor <strong>Mary McLeod Bethune</strong> led the “Black Cabinet” expanding youth support. Even so, fearing white southern Democrats in Congress, FDR refused anti-lynching laws, kept camps segregated, and excluded domestic and farm workers from initial Social Security.</p>",
           "image": "/images/aqa_america_opportunity/l07_b1_nya_black_youths.jpg",
           "image_alt": "Smiling African American woman welder wearing protective helmet and leather gloves in an American shipyard",
           "caption": "African American woman welder (OWI wartime photo, 1942–43, illustrating rapid factory expansion begun in 1941)—heavy industry opened wider only as rearmament replaced 1930s limits (Public Domain).",
@@ -14283,8 +14283,8 @@
           "trigger": "For women , breakthroughs stood beside stubborn barriers.",
           "desc": "For women , breakthroughs stood beside stubborn barriers.",
           "connective": "Meanwhile, federal policy towards Native Americans shifted sharply.",
-          "prose_hash": "1d10e7ba08",
-          "content": "<p>[2.1] For <strong>women</strong>, breakthroughs stood beside stubborn barriers. <strong>Frances Perkins</strong> became America’s first female Cabinet minister and Eleanor Roosevelt championed equal dignity, yet relief agencies hired men first and NRA codes often paid women lower wages than men.</p><p>[2.2] For <strong>African Americans</strong>, 200,000 gained CCC and WPA jobs, and advisor <strong>Mary McLeod Bethune</strong> led the “Black Cabinet” expanding youth support. Even so, fearing white southern Democrats in Congress, FDR refused anti-lynching laws, kept camps segregated, and excluded domestic and farm workers from initial Social Security.</p>",
+          "prose_hash": "6aad9b4ba5",
+          "content": "<p>[2.1] For <strong>women</strong>, breakthroughs stood beside stubborn barriers. <strong>Frances Perkins</strong> became America’s first female Cabinet member, and Eleanor Roosevelt championed equal dignity. Yet relief agencies hired men first, and NRA codes often paid women lower wages than men.</p><p>[2.2] For <strong>African Americans</strong>, 200,000 gained CCC and WPA jobs, and advisor <strong>Mary McLeod Bethune</strong> led the “Black Cabinet” expanding youth support. Even so, fearing white southern Democrats in Congress, FDR refused anti-lynching laws, kept camps segregated, and excluded domestic and farm workers from initial Social Security.</p>",
           "theme_heading": "Women & African Americans: Mixed Impact",
           "act_title": "Women & African Americans: Mixed Impact"
         },
@@ -14340,7 +14340,7 @@
           "heading": "December 1941: Second World War Ends the Depression",
           "question": "Why did the Second World War finally end the Great Depression?",
           "para_ref": "[5.1–5.2]",
-          "text": "<p><span class=\"para-ref\">[5.1]</span> On 7 December 1941, Japan bombed Pearl Harbor, pulling the United States directly into the <strong>Second World War</strong>. Total mobilisation erased every remaining trace of unemployment—absorbing idle workers into armed forces, shipyards, and bomber plants across every state.</p>\n<p><span class=\"para-ref\">[5.2]</span> In the end, war finally ended the Depression—not the New Deal alone. Yet Roosevelt’s relief, Social Security pensions, dams, and union laws reshaped America forever, proving government could cushion ordinary families when free markets collapsed.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> On 7 December 1941, Japan bombed Pearl Harbor, pulling the United States directly into the <strong>Second World War</strong>. Total wartime mobilisation swiftly wiped out every remaining pocket of unemployment, absorbing millions into armed forces, busy shipyards, aircraft lines, and bomber plants across every American state.</p>\n<p><span class=\"para-ref\">[5.2]</span> Ultimately, global war—not the New Deal alone—ended the Great Depression permanently. Even so, Roosevelt’s emergency relief, Social Security pensions, giant dams, and trade-union laws reshaped American society forever, proving federal government could protect ordinary families whenever free markets collapsed.</p>",
           "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_3_new_deal_1933_1941.svg",
           "image_alt": "Reference map of New Deal projects and industrial centres gearing up by 1941",
           "caption": "Reference Map: Federal dams and industrial corridors built during the 1930s powered America’s 1941 defence surge (HistoryStep GIS).",
@@ -14349,8 +14349,8 @@
           "trigger": "On 7 December 1941, Japan bombed Pearl Harbor, pulling the United States directly into the Second World War .",
           "desc": "On 7 December 1941, Japan bombed Pearl Harbor, pulling the United States directly into the Second World War .",
           "connective": "America stepped from Depression straight into superpower leadership.",
-          "prose_hash": "3757455a1c",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> On 7 December 1941, Japan bombed Pearl Harbor, pulling the United States directly into the <strong>Second World War</strong>. Total mobilisation erased every remaining trace of unemployment—absorbing idle workers into armed forces, shipyards, and bomber plants across every state.</p>\n<p><span class=\"para-ref\">[5.2]</span> In the end, war finally ended the Depression—not the New Deal alone. Yet Roosevelt’s relief, Social Security pensions, dams, and union laws reshaped America forever, proving government could cushion ordinary families when free markets collapsed.</p>",
+          "prose_hash": "4fd2ab188b",
+          "content": "<p><span class=\"para-ref\">[5.1]</span> On 7 December 1941, Japan bombed Pearl Harbor, pulling the United States directly into the <strong>Second World War</strong>. Total wartime mobilisation swiftly wiped out every remaining pocket of unemployment, absorbing millions into armed forces, busy shipyards, aircraft lines, and bomber plants across every American state.</p>\n<p><span class=\"para-ref\">[5.2]</span> Ultimately, global war—not the New Deal alone—ended the Great Depression permanently. Even so, Roosevelt’s emergency relief, Social Security pensions, giant dams, and trade-union laws reshaped American society forever, proving federal government could protect ordinary families whenever free markets collapsed.</p>",
           "concept_widget": {
             "layout": "continuity",
             "placement": "post_stage_5",
@@ -14380,7 +14380,7 @@
             ],
             "continuity_anchor": "Segregated camps, lower pay for women, excluded domestic workers, and reservation poverty persisted throughout New Deal reforms.",
             "discussion_prompt": "If the Second World War finally ended unemployment, why do historians still treat the New Deal as a permanent turning point?",
-            "prose_hash": "02dba5a30512"
+            "prose_hash": "b285025da6d7"
           },
           "theme_heading": "Second World War Ends the Depression",
           "act_title": "Second World War Ends the Depression"
@@ -14407,7 +14407,7 @@
           "para_ref": "[2.1–2.2]",
           "step": 2,
           "heading": "What mixed impact did relief agencies have on women and African Americans?",
-          "prose_hash": "b5001bc8dc"
+          "prose_hash": "6aad9b4ba5"
         },
         {
           "stage_num": 3,
@@ -14440,7 +14440,7 @@
           "para_ref": "[5.1–5.2]",
           "step": 5,
           "heading": "Why did the Second World War finally end the Great Depression?",
-          "prose_hash": "5d4609b65a"
+          "prose_hash": "4fd2ab188b"
         }
       ],
       "causal_domino_spine": {
@@ -14469,7 +14469,7 @@
             "desc": "For women, breakthroughs stood beside stubborn barriers.",
             "connective": "Meanwhile, federal policy towards Native Americans shifted sharply.",
             "step": 2,
-            "prose_hash": "b5001bc8dc"
+            "prose_hash": "6aad9b4ba5"
           },
           {
             "stage": 3,
@@ -14505,7 +14505,7 @@
             "desc": "On 7 December 1941, Japan bombed Pearl Harbor, pulling the United States directly into the Second World War.",
             "connective": "America stepped from Depression straight into superpower leadership.",
             "step": 5,
-            "prose_hash": "5d4609b65a"
+            "prose_hash": "4fd2ab188b"
           }
         ]
       },
@@ -14836,8 +14836,8 @@
           "question": "Which key civil rights bill did FDR refuse to back?",
           "options": [
             "Anti-lynching law",
-            "Wagner Labor Act",
-            "Fair Labor Standards",
+            "Wagner Act",
+            "Fair Pay Act",
             "Social Security Bill"
           ],
           "correct": 0,
@@ -15207,7 +15207,7 @@
               "Source A: Supporter pamphlet on WPA and Social Security",
               "Source B: Economic historian summary on 1937 slump and wartime orders"
             ],
-            "model": "<p>Extract C asserts that the Second New Deal—centred on the WPA and Social Security Act—“ended America’s fear of poverty” and secured “full economic recovery” before 1941. Weighing Extract C alongside Sources A and B and historical knowledge reveals an important distinction: Roosevelt achieved historic welfare and infrastructure breakthroughs, yet failed to deliver full peacetime employment before wartime orders transformed industry.</p><p>Strongly backing Extract C’s welfare claim, Source A points accurately to “new WPA schools and bridges” and dignified “Social Security cheques”. Historical facts confirm the WPA employed eight million citizens building roads, hospitals, and airports—restoring self-respect as well as public assets—while the 1935 Social Security Act permanently ended America’s complete lack of federal old-age pensions and unemployment insurance. Combined with the 1935 Wagner Act supporting unions, the Second New Deal reshaped American government permanently.</p><p>Nevertheless, Source B exposes a critical limit inside Extract C’s claim of “full economic recovery”. When Roosevelt nervously trimmed spending in 1937, the economy slid instantly into the harsh Roosevelt Recession—throwing millions back onto relief lines and pushing joblessness back above 10 million. Even in 1939, roughly nine million Americans remained unemployed. Only soaring Allied and US defence spending—exemplified by 1941 Lend-Lease tank and aircraft contracts—finally pulled unemployment down sharply.</p><p>Furthermore, Social Security initially excluded farm labourers and domestic servants, leaving large numbers of Black Americans and women unprotected while Jim Crow barriers persisted across federal projects.</p><p>Overall, I agree only partially with Extract C. Measured by building a lasting social safety net and public infrastructure, the WPA and Social Security Act succeeded remarkably; yet measured strictly by ending mass unemployment, peacetime recovery remained incomplete until rearmament and war arrived in 1939–41. Both welfare gains and war orders mattered. Separating welfare security from full employment clarifies Roosevelt’s record: the Second New Deal built America’s permanent social safety net, yet global rearmament and 1941 defence spending ultimately delivered the decisive final push toward full recovery.</p>",
+            "model": "<p>Extract C asserts that the Second New Deal—centred on the WPA and Social Security Act—“ended America’s fear of poverty” and secured “full economic recovery” before 1941. Weighing Extract C alongside Sources A and B and historical knowledge reveals an important distinction: Roosevelt achieved historic welfare and infrastructure breakthroughs, yet failed to deliver full peacetime employment before wartime orders transformed industry.</p><p>Strongly backing Extract C’s welfare claim, Source A points accurately to “new WPA schools and bridges” and dignified “Social Security cheques”. Historical facts confirm the WPA employed eight million citizens while the NYA funded student jobs, restoring self-respect alongside public assets,while the 1935 Social Security Act permanently ended America’s complete lack of federal old-age pensions and unemployment insurance. Combined with the 1935 Wagner Act supporting unions, the Second New Deal reshaped American government permanently.</p><p>Nevertheless, Source B exposes a critical limit inside Extract C’s claim of “full economic recovery”. When Roosevelt nervously trimmed spending in 1937, the economy slid instantly into the harsh Roosevelt Recession—throwing millions back onto relief lines and pushing joblessness back above 10 million. Even in 1939, roughly nine million Americans remained unemployed. Only soaring Allied and US defence spending—exemplified by 1941 Lend-Lease tank and aircraft contracts—finally pulled unemployment down sharply.</p><p>Furthermore, Social Security initially excluded farm labourers and domestic servants, leaving large numbers of Black Americans and women unprotected while Jim Crow barriers persisted across federal projects.</p><p>Overall, I agree only partially with Extract C. Measured by building a lasting social safety net and public infrastructure, the WPA and Social Security Act succeeded remarkably; yet measured strictly by ending mass unemployment, peacetime recovery remained incomplete until rearmament and war arrived in 1939–41. Both welfare gains and war orders mattered. Separating welfare security from full employment clarifies Roosevelt’s record: the Second New Deal built America’s permanent social safety net, yet global rearmament and 1941 defence spending ultimately delivered the decisive final push toward full recovery.</p>",
             "model_tiers": {
               "tier_1": {
                 "title": "Level 1–2 Benchmark",
@@ -15222,7 +15222,7 @@
               "tier_3": {
                 "title": "Level 4 Top-Band Benchmark",
                 "score": "16/16",
-                "text": "<p>Extract C asserts that the Second New Deal—centred on the WPA and Social Security Act—“ended America’s fear of poverty” and secured “full economic recovery” before 1941. Weighing Extract C alongside Sources A and B and historical knowledge reveals an important distinction: Roosevelt achieved historic welfare and infrastructure breakthroughs, yet failed to deliver full peacetime employment before wartime orders transformed industry.</p><p>Strongly backing Extract C’s welfare claim, Source A points accurately to “new WPA schools and bridges” and dignified “Social Security cheques”. Historical facts confirm the WPA employed eight million citizens building roads, hospitals, and airports—restoring self-respect as well as public assets—while the 1935 Social Security Act permanently ended America’s complete lack of federal old-age pensions and unemployment insurance. Combined with the 1935 Wagner Act supporting unions, the Second New Deal reshaped American government permanently.</p><p>Nevertheless, Source B exposes a critical limit inside Extract C’s claim of “full economic recovery”. When Roosevelt nervously trimmed spending in 1937, the economy slid instantly into the harsh Roosevelt Recession—throwing millions back onto relief lines and pushing joblessness back above 10 million. Even in 1939, roughly nine million Americans remained unemployed. Only soaring Allied and US defence spending—exemplified by 1941 Lend-Lease tank and aircraft contracts—finally pulled unemployment down sharply.</p><p>Furthermore, Social Security initially excluded farm labourers and domestic servants, leaving large numbers of Black Americans and women unprotected while Jim Crow barriers persisted across federal projects.</p><p>Overall, I agree only partially with Extract C. Measured by building a lasting social safety net and public infrastructure, the WPA and Social Security Act succeeded remarkably; yet measured strictly by ending mass unemployment, peacetime recovery remained incomplete until rearmament and war arrived in 1939–41. Both welfare gains and war orders mattered. Separating welfare security from full employment clarifies Roosevelt’s record: the Second New Deal built America’s permanent social safety net, yet global rearmament and 1941 defence spending ultimately delivered the decisive final push toward full recovery.</p>"
+                "text": "<p>Extract C asserts that the Second New Deal—centred on the WPA and Social Security Act—“ended America’s fear of poverty” and secured “full economic recovery” before 1941. Weighing Extract C alongside Sources A and B and historical knowledge reveals an important distinction: Roosevelt achieved historic welfare and infrastructure breakthroughs, yet failed to deliver full peacetime employment before wartime orders transformed industry.</p><p>Strongly backing Extract C’s welfare claim, Source A points accurately to “new WPA schools and bridges” and dignified “Social Security cheques”. Historical facts confirm the WPA employed eight million citizens while the NYA funded student jobs, restoring self-respect alongside public assets,while the 1935 Social Security Act permanently ended America’s complete lack of federal old-age pensions and unemployment insurance. Combined with the 1935 Wagner Act supporting unions, the Second New Deal reshaped American government permanently.</p><p>Nevertheless, Source B exposes a critical limit inside Extract C’s claim of “full economic recovery”. When Roosevelt nervously trimmed spending in 1937, the economy slid instantly into the harsh Roosevelt Recession—throwing millions back onto relief lines and pushing joblessness back above 10 million. Even in 1939, roughly nine million Americans remained unemployed. Only soaring Allied and US defence spending—exemplified by 1941 Lend-Lease tank and aircraft contracts—finally pulled unemployment down sharply.</p><p>Furthermore, Social Security initially excluded farm labourers and domestic servants, leaving large numbers of Black Americans and women unprotected while Jim Crow barriers persisted across federal projects.</p><p>Overall, I agree only partially with Extract C. Measured by building a lasting social safety net and public infrastructure, the WPA and Social Security Act succeeded remarkably; yet measured strictly by ending mass unemployment, peacetime recovery remained incomplete until rearmament and war arrived in 1939–41. Both welfare gains and war orders mattered. Separating welfare security from full employment clarifies Roosevelt’s record: the Second New Deal built America’s permanent social safety net, yet global rearmament and 1941 defence spending ultimately delivered the decisive final push toward full recovery.</p>"
               }
             },
             "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
@@ -15446,7 +15446,7 @@
             "html": "Pushing further left in 1935, Roosevelt’s Second New Deal launched the WPA (Works Progress Administration) hiring eight million workers.",
             "spoken": "Pushing further left in 1935, Roosevelt’s Second New Deal launched the WPA (Works Progress Administration) hiring eight million workers. It also passed the landmark Social Security Act creating federal pensions and unemployment insurance. Still, measuring job gains exposes clear limits: unemployment fell from twelve million in 1933 to seven million in 1937. When Roosevelt cut spending in 1937, a sharp recession struck again, while poor sharecroppers remained trapped by slow farm recovery.",
             "spokenText": "Pushing further left in 1935, Roosevelt’s Second New Deal launched the WPA (Works Progress Administration) hiring eight million workers. It also passed the landmark Social Security Act creating federal pensions and unemployment insurance. Still, measuring job gains exposes clear limits: unemployment fell from twelve million in 1933 to seven million in 1937. When Roosevelt cut spending in 1937, a sharp recession struck again, while poor sharecroppers remained trapped by slow farm recovery.",
-            "paired_prose_hash": "a56b088b95",
+            "paired_prose_hash": "6aad9b4ba5",
             "question": "Why did the 1937 recession and slow farm recovery limit job gains?",
             "img": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
             "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
@@ -15500,7 +15500,7 @@
             "html": "When war erupted in Europe in 1939, British and French orders immediately reopened idle US steel mills and aircraft lines.",
             "spoken": "When war erupted in Europe in 1939, British and French orders immediately reopened idle US steel mills and aircraft lines. By March 1941, Roosevelt’s Lend-Lease Act sent billions in ships, tanks, and food to Allies fighting Nazi Germany. Massive war production pumped far more cash into American factories than all New Deal agencies combined. Unemployment plummeted fast during 1940–41 as round-the-clock shifts hired millions of men, women, and Black workers into heavy industry. Far larger spending on wartime orders quickly dwarfed peacetime New Deal budgets.",
             "spokenText": "When war erupted in Europe in 1939, British and French orders immediately reopened idle US steel mills and aircraft lines. By March 1941, Roosevelt’s Lend-Lease Act sent billions in ships, tanks, and food to Allies fighting Nazi Germany. Massive war production pumped far more cash into American factories than all New Deal agencies combined. Unemployment plummeted fast during 1940–41 as round-the-clock shifts hired millions of men, women, and Black workers into heavy industry. Far larger spending on wartime orders quickly dwarfed peacetime New Deal budgets.",
-            "paired_prose_hash": "6f193d5a94",
+            "paired_prose_hash": "4fd2ab188b",
             "question": "How did Lend-Lease and war production transform US factories by 1941?",
             "img": "/images/aqa_america_opportunity/l08_src_c_lend_lease_cargo.jpg",
             "image": "/images/aqa_america_opportunity/l08_src_c_lend_lease_cargo.jpg",
@@ -15667,7 +15667,7 @@
           "heading": "1934–1936: Father Coughlin & Dr Francis Townsend",
           "question": "Why did Republicans and big business attack Roosevelt’s spending and taxes?",
           "para_ref": "[3.1–3.2]",
-          "text": "<p>[3.1] Equally forceful radio opposition came from Catholic priest <strong>Father Coughlin</strong>, broadcasting fiery weekly sermons to thirty million anxious listeners. Initially backing Roosevelt in 1933, Coughlin turned sharply hostile, blaming bankers and drifting steadily into bitter, dangerous antisemitism through his National Union for Social Justice.</p><p>[3.2] Meanwhile, <strong>Dr Francis Townsend</strong> rallied older voters behind <strong>$200 monthly</strong> pensions for citizens over sixty who spent it swiftly. His pressure helped force Roosevelt’s landmark 1935 Social Security Act.</p>",
+          "text": "<p>[3.1] Equally forceful radio opposition came from Catholic priest <strong>Father Coughlin</strong>, broadcasting fiery weekly sermons to thirty million anxious listeners nationwide. Backer of Roosevelt in 1933, Coughlin soon turned bitterly hostile, blaming international bankers and sliding into dangerous antisemitism through his National Union for Social Justice.</p><p>[3.2] Meanwhile, retired doctor <strong>Dr Francis Townsend</strong> organised thousands of Townsend Clubs demanding <strong>$200 monthly</strong> pensions for Americans over sixty, spent within thirty days to spark sales. Their surging pressure helped push Roosevelt into passing his landmark 1935 Social Security Act.</p>",
           "image": "/images/aqa_america_opportunity/l08_cameo_wpa_theatre_poster.jpg",
           "image_alt": "WPA Federal Theatre Project poster advertising Bassa Moona African dance drama in Brooklyn",
           "caption": "WPA Federal Theatre Project poster—critics mocked arts funding as waste while supporters hailed cultural jobs (Public Domain).",
@@ -15676,8 +15676,8 @@
           "trigger": "Conservative Republicans and the wealthy American Liberty League fiercely condemned higher taxes on high earners and corporations.",
           "desc": "Conservative Republicans and the wealthy American Liberty League fiercely condemned higher taxes on high earners and corporations.",
           "connective": "Meanwhile, louder populist voices attacked FDR for doing far too little.",
-          "prose_hash": "d126e1f0b7",
-          "content": "<p>[3.1] Equally forceful radio opposition came from Catholic priest <strong>Father Coughlin</strong>, broadcasting fiery weekly sermons to thirty million anxious listeners. Initially backing Roosevelt in 1933, Coughlin turned sharply hostile, blaming bankers and drifting steadily into bitter, dangerous antisemitism through his National Union for Social Justice.</p><p>[3.2] Meanwhile, <strong>Dr Francis Townsend</strong> rallied older voters behind <strong>$200 monthly</strong> pensions for citizens over sixty who spent it swiftly. His pressure helped force Roosevelt’s landmark 1935 Social Security Act.</p>",
+          "prose_hash": "54f894510d",
+          "content": "<p>[3.1] Equally forceful radio opposition came from Catholic priest <strong>Father Coughlin</strong>, broadcasting fiery weekly sermons to thirty million anxious listeners nationwide. Backer of Roosevelt in 1933, Coughlin soon turned bitterly hostile, blaming international bankers and sliding into dangerous antisemitism through his National Union for Social Justice.</p><p>[3.2] Meanwhile, retired doctor <strong>Dr Francis Townsend</strong> organised thousands of Townsend Clubs demanding <strong>$200 monthly</strong> pensions for Americans over sixty, spent within thirty days to spark sales. Their surging pressure helped push Roosevelt into passing his landmark 1935 Social Security Act.</p>",
           "theme_heading": "Opposition from Republicans & Big Business",
           "act_title": "Opposition from Republicans & Big Business"
         },
@@ -15750,7 +15750,7 @@
               }
             ],
             "discussion_prompt": "Why could conservative judges stop New Deal laws more effectively than wealthy Republicans or radical radio critics?",
-            "prose_hash": "c80cca3b8704"
+            "prose_hash": "ee292aa29541"
           },
           "theme_heading": "Supreme Court & Court-Packing Plan",
           "act_title": "Supreme Court & Court-Packing Plan"
@@ -15788,7 +15788,7 @@
           "para_ref": "[3.1–3.2]",
           "step": 3,
           "heading": "How did Father Coughlin and Dr Francis Townsend challenge Roosevelt?",
-          "prose_hash": "93ff49fffc"
+          "prose_hash": "54f894510d"
         },
         {
           "stage_num": 4,
@@ -15851,7 +15851,7 @@
             "desc": "Catholic priest Father Coughlin turned sharply hostile and antisemitic on radio, while Dr Francis Townsend’s pension plan helped force the 1935 Social Security Act.",
             "connective": "Meanwhile, louder populist voices attacked FDR for doing far too little.",
             "step": 3,
-            "prose_hash": "93ff49fffc"
+            "prose_hash": "54f894510d"
           },
           {
             "stage": 4,
@@ -16361,7 +16361,7 @@
           "options": [
             "1935 Social Security Act",
             "1933 Emergency Banking Act",
-            "1935 Wagner Labor Act",
+            "1935 Wagner Act",
             "1933 Glass-Steagall Act"
           ],
           "correct": 0,
@@ -16834,7 +16834,7 @@
             "html": "Backed by the Wagner Act, union membership surged past eight million by 1938.",
             "spoken": "Backed by the Wagner Act, union membership surged past eight million by 1938. At General Motors in Flint, Michigan, car workers pioneered the sit-down strike —occupying assembly halls peacefully so bosses could not sneak in strikebreakers. After forty-four days, giant GM surrendered and recognised the union. Still, harsh opposition from big business persisted: wealthy factory owners accused Roosevelt of trampling property rights and encouraging socialist unrest.",
             "spokenText": "Backed by the Wagner Act, union membership surged past eight million by 1938. At General Motors in Flint, Michigan, car workers pioneered the sit-down strike —occupying assembly halls peacefully so bosses could not sneak in strikebreakers. After forty-four days, giant GM surrendered and recognised the union. Still, harsh opposition from big business persisted: wealthy factory owners accused Roosevelt of trampling property rights and encouraging socialist unrest.",
-            "paired_prose_hash": "326d5b9df2",
+            "paired_prose_hash": "54f894510d",
             "question": "How did the Wagner Act encourage unions and spark resistance?",
             "img": "/images/aqa_america_opportunity/l07_cameo_flint_sit_down_strike.jpg",
             "image": "/images/aqa_america_opportunity/l07_cameo_flint_sit_down_strike.jpg",

@@ -15727,7 +15727,7 @@
               },
               {
                 "badge": "Sensational Myth",
-                "summary": "Sensationalists invented a sudden shriek over a \"cup of Heracles\" after Medius’ drinking party.",
+                "summary": "Cleitarchus’ dramatic Vulgate tradition invented a sudden shriek over a \"cup of Heracles\" after Medius’ drinking party.",
                 "title": "\"Cup of Heracles\""
               },
               {
@@ -15741,14 +15741,14 @@
             "eyebrow": "June 323 BC • Forensics",
             "title": "Differing Explanations of Alexander’s Death",
             "placement": "stage",
-            "prose_hash": "581283cf8831"
+            "prose_hash": "7c40023b68ca"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[4.1]</span> Companions consulted the healing god **Serapis** and asked dying Alexander to whom he left his kingdom, hearing him whisper ***\"kratisto\"***, \"to the strongest\". Alexander’s death in June 323 BC sparked differing explanations of the events surrounding it. Most credible is the **Royal Journals’** twelve-day fever, likely malaria or typhoid, striking a body weakened by wounds and wine.",
             "<span class=\"para-ref\">[4.2]</span> Rival rumours blamed murder. Sensationalists invented a sudden shriek over a \"cup of Heracles\". Five years later, **Olympias** accused Antipater and Aristotle of sending icy Styx poison in a mule’s hoof for cup-bearer **Iolaus** to pour (Plutarch 77). Both Plutarch and Arrian dismiss poison as Successor propaganda, noting Alexander’s corpse lay uncorrupted for days."
           ],
-          "text": "<span class=\"para-ref\">[4.1]</span> Companions consulted the healing god **Serapis** and asked dying Alexander to whom he left his kingdom, hearing him whisper ***\"kratisto\"***, \"to the strongest\". Alexander’s death in June 323 BC sparked differing explanations of the events surrounding it. Most credible is the **Royal Journals’** twelve-day fever in scorching Mesopotamia striking a body weakened by wounds and wine.\n\n<span class=\"para-ref\">[4.2]</span> Rival rumours blamed murder. Sensationalists invented a sudden shriek over a \"cup of Heracles\". Five years later, **Olympias** accused Antipater and Aristotle of sending icy Styx poison in a mule’s hoof for cup-bearer Iolaus to pour (Plutarch 77). Both Plutarch and Arrian dismiss poison as Successor propaganda, noting Alexander’s corpse lay uncorrupted for days.",
-          "content": "<span class=\"para-ref\">[4.1]</span> Companions consulted the healing god **Serapis** and asked dying Alexander to whom he left his kingdom, hearing him whisper ***\"kratisto\"***, \"to the strongest\". Alexander’s death in June 323 BC sparked differing explanations of the events surrounding it. Most credible is the **Royal Journals’** twelve-day fever in scorching Mesopotamia striking a body weakened by wounds and wine.\n\n<span class=\"para-ref\">[4.2]</span> Rival rumours blamed murder. Sensationalists invented a sudden shriek over a \"cup of Heracles\". Five years later, **Olympias** accused Antipater and Aristotle of sending icy Styx poison in a mule’s hoof for cup-bearer Iolaus to pour (Plutarch 77). Both Plutarch and Arrian dismiss poison as Successor propaganda, noting Alexander’s corpse lay uncorrupted for days.",
+          "text": "<span class=\"para-ref\">[4.1]</span> Companions consulted the healing god **Serapis** and asked dying Alexander to whom he left his kingdom, hearing him whisper ***\"kratisto\"***, \"to the strongest\". Alexander’s death in June 323 BC sparked differing explanations of the events surrounding it. Most credible is the **Royal Journals’** twelve-day fever in scorching Mesopotamia striking a body weakened by wounds and wine.\n\n<span class=\"para-ref\">[4.2]</span> Rival rumours blamed murder. The dramatic **Vulgate** tradition from **Cleitarchus** invented a sudden shriek over a \"cup of Heracles\". Five years later, **Olympias** accused Antipater and Aristotle of sending icy Styx poison in a mule’s hoof for cup-bearer Iolaus to pour (Plutarch 77). Both Plutarch and Arrian dismiss poison as Successor propaganda, noting Alexander’s corpse lay uncorrupted for days.",
+          "content": "<span class=\"para-ref\">[4.1]</span> Companions consulted the healing god **Serapis** and asked dying Alexander to whom he left his kingdom, hearing him whisper ***\"kratisto\"***, \"to the strongest\". Alexander’s death in June 323 BC sparked differing explanations of the events surrounding it. Most credible is the **Royal Journals’** twelve-day fever in scorching Mesopotamia striking a body weakened by wounds and wine.\n\n<span class=\"para-ref\">[4.2]</span> Rival rumours blamed murder. The dramatic **Vulgate** tradition from **Cleitarchus** invented a sudden shriek over a \"cup of Heracles\". Five years later, **Olympias** accused Antipater and Aristotle of sending icy Styx poison in a mule’s hoof for cup-bearer Iolaus to pour (Plutarch 77). Both Plutarch and Arrian dismiss poison as Successor propaganda, noting Alexander’s corpse lay uncorrupted for days.",
           "pair_bridge": "Plutarch's omen-framed biography vs Arrian's sceptical journal check"
         },
         {
@@ -15783,7 +15783,7 @@
                 "title": "Arrian’s Assessment (7.28–30)"
               }
             ],
-            "prose_hash": "621d01754a74"
+            "prose_hash": "3d063606394b"
           },
           "paragraphs": [
             "<span class=\"para-ref\">[5.1]</span> Dead in Babylon aged thirty-two years and eight months after reigning twelve years and eight months (Arrian 7.28), Alexander left **Roxane** pregnant and no adult heir. His prediction of \"great funeral games\" came true immediately. Rival generals carved up his empire, Olympias desecrated Iolaus’ grave, and **Ptolemy** hijacked Alexander’s embalmed corpse for **Alexandria**.",
@@ -15836,7 +15836,7 @@
           "summary": "Whispering \"to the strongest\", Alexander likely died of malarial/typhoid fever worsened by wounds and wine (Royal Journals), whereas Olympias later claimed Antipater, Aristotle, Cassander, and cup-bearer Iolaus poisoned him.",
           "step": 4,
           "heading": "What differing explanations surrounded Alexander’s death in June 323 BC?",
-          "prose_hash": "3c777b6f28"
+          "prose_hash": "c89c2dd159"
         },
         {
           "stage": 5,
@@ -15887,7 +15887,7 @@
             "question": "What differing explanations surrounded Alexander’s death in June 323 BC?",
             "answer": "The Royal Journals point to natural fever worsened by exhaustion and wine, whereas later political propaganda blamed Styx poison administered by Antipater’s son Iolaus.",
             "step": 4,
-            "prose_hash": "3c777b6f28"
+            "prose_hash": "c89c2dd159"
           },
           {
             "stage": 5,
@@ -16091,7 +16091,7 @@
             "html": "<strong>The differing explanations of the events surrounding it</strong> pit natural fever (plus wounds and wine) against Olympias’ late Antipater/Iolaus <strong>poison tale</strong>—rejected by <strong>Plutarch 77</strong> and <strong>Arrian</strong>.",
             "spoken": "Babylon's dated Astronomical Diary matches the Royal Journals' natural twelve-day fever—confirming Plutarch and Arrian's dismissal of Olympias' later Styx poison claim.",
             "connective": "Age thirty-two death immediately unleashed bitter poison rumours.",
-            "paired_prose_hash": "3c777b6f28"
+            "paired_prose_hash": "c89c2dd159"
           },
           {
             "badge": "Stage 5",
