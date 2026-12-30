@@ -11,7 +11,7 @@
 
 import './aqa_historic_environment.css';
 import { resolveAudioUrl, resolvePdfUrl } from './engine/assets.js';
-import { canAccessUnitPdfs } from './data/unit_resources_catalog.js';
+import { canAccessUnitPdfs, isStaffModeActive } from './data/unit_resources_catalog.js';
 import { tryConfigureIosPlaybackSession } from './engine/ios_audio_unlock.js';
 
 const siteCache = new Map();
@@ -142,6 +142,25 @@ function resolveInitialYear(unitId, sites) {
   return String(sites[0].year);
 }
 
+function hasExplicitOrSavedYear(unitId, sites) {
+  if (!Array.isArray(sites) || sites.length === 0) return false;
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const urlYear = params.get('site');
+    if (urlYear && sites.some((s) => String(s.year) === String(urlYear))) return true;
+    const stored = localStorage.getItem(`hh_aqa_he_year_${unitId || 'aqa'}`);
+    if (stored && sites.some((s) => String(s.year) === String(stored))) return true;
+  } catch (e) {}
+  return false;
+}
+
+function isTeacherStudioMode() {
+  if (typeof document !== 'undefined' && document.body?.classList.contains('staff-mode-active')) {
+    return true;
+  }
+  return isStaffModeActive();
+}
+
 function persistSelectedYear(unitId, year) {
   try {
     localStorage.setItem(`hh_aqa_he_year_${unitId || 'aqa'}`, String(year));
@@ -171,6 +190,8 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
 
   const studioState = {
     selectedYear: resolveInitialYear(unitId, sites),
+    cohortLocked: hasExplicitOrSavedYear(unitId, sites),
+    yearPickerOpen: false,
     siteData: null,
     loadError: null,
     mode: 'tour', // 'tour' | 'quiz' | 'context' | 'exam'
@@ -467,6 +488,37 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
         }
       }
     });
+
+    // Focus Lesson 13 headings & active sidebar item onto the locked exam year (hiding 2028/2029 clutter)
+    const focusedSiteName = data?.siteName || meta?.label || '';
+    const focusedShortLabel = meta?.shortLabel || focusedSiteName;
+    if (focusedSiteName) {
+      const multiSiteRx = /Kenilworth|Burghley|White Tower|Castle Acre|Studio Hub/i;
+      document.querySelectorAll('#lesson-view h1, .lesson-header h1, .lesson-hero-title').forEach((h) => {
+        if (h.closest('.aqa-he-studio')) return;
+        if (!h.dataset.heOrigText && multiSiteRx.test(h.textContent || '')) {
+          h.dataset.heOrigText = h.textContent;
+        }
+        if (h.dataset.heOrigText) {
+          h.textContent = showAll
+            ? h.dataset.heOrigText
+            : `Historic Environment (${yr}): ${focusedSiteName}`;
+        }
+      });
+      document
+        .querySelectorAll('[data-lesson-id="lesson_13"], .sidebar-lesson-link.active, .sidebar-lesson-item.active')
+        .forEach((navEl) => {
+          const labelTarget = navEl.querySelector('.lesson-nav-title, .sidebar-lesson-title, span:last-child') || navEl;
+          if (!labelTarget.dataset.heOrigText && multiSiteRx.test(labelTarget.textContent || '')) {
+            labelTarget.dataset.heOrigText = labelTarget.textContent;
+          }
+          if (labelTarget.dataset.heOrigText) {
+            labelTarget.textContent = showAll
+              ? labelTarget.dataset.heOrigText
+              : `KT 4.1: ${yr} Historic Environment — ${focusedShortLabel}`;
+          }
+        });
+    }
   }
 
   function syncStickyOffset() {
@@ -1263,6 +1315,8 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
         viewHtml = renderExamView();
       }
 
+      const teacherMode = isTeacherStudioMode();
+      const showAllToggleBtn = teacherMode || studioState.showAllLessonYears || !studioState.cohortLocked;
       mainBodyHtml = `
         ${modeBarHtml}
         ${renderMasterAudioStickyBar(data)}
@@ -1276,16 +1330,61 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
                 : `Lesson notes & primary sources below are focused on <strong>${esc(studioState.selectedYear)} (${esc(meta?.shortLabel || data.siteName)})</strong>.`
             }
           </span>
-          <button type="button" class="aqa-he-scope-btn" data-he-action="toggle-all-lesson-years">
-            ${studioState.showAllLessonYears ? `Focus on ${esc(studioState.selectedYear)} Only` : 'Show All 3 Exam Years'}
-          </button>
+          ${
+            showAllToggleBtn
+              ? `<button type="button" class="aqa-he-scope-btn" data-he-action="toggle-all-lesson-years">
+                  ${studioState.showAllLessonYears ? `Focus on ${esc(studioState.selectedYear)} Only` : 'Show All 3 Exam Years'}
+                </button>`
+              : ''
+          }
         </div>
       `;
     }
 
+    const teacherModeHeader = isTeacherStudioMode();
+    const useCompactCohortLock =
+      !teacherModeHeader && sites.length > 1 && studioState.cohortLocked && !studioState.yearPickerOpen;
+
+    let yearSwitcherHtml = '';
+    if (sites.length > 0) {
+      if (useCompactCohortLock) {
+        yearSwitcherHtml = `
+          <button
+            type="button"
+            class="aqa-he-cohort-chip"
+            data-he-action="toggle-year-picker"
+            aria-expanded="false"
+            title="Switch AQA exam year (2027, 2028 or 2029)"
+          >
+            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+            <span>${esc(studioState.selectedYear)} Exam</span>
+            <span class="aqa-he-cohort-sep" aria-hidden="true">&middot;</span>
+            <span class="aqa-he-cohort-change">Change <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></span>
+          </button>
+        `;
+      } else {
+        const promptRowHtml = !teacherModeHeader
+          ? `<div class="aqa-he-cohort-prompt">
+              <span>${studioState.cohortLocked ? 'Switch exam summer:' : 'Which exam summer are you sitting?'}</span>
+              ${
+                studioState.cohortLocked
+                  ? `<button type="button" class="aqa-he-cohort-close" data-he-action="toggle-year-picker" aria-label="Keep ${esc(studioState.selectedYear)}">Keep ${esc(studioState.selectedYear)} &times;</button>`
+                  : ''
+              }
+            </div>`
+          : '';
+        yearSwitcherHtml = `
+          <div class="aqa-he-year-picker-wrap">
+            ${promptRowHtml}
+            <div class="aqa-he-year-pills" role="tablist" aria-label="Exam Year Selector">${yearPillsHtml}</div>
+          </div>
+        `;
+      }
+    }
+
     container.innerHTML = `
       <section class="aqa-he-studio" aria-label="AQA Historic Environment Studio">
-        <div class="aqa-he-header">
+        <div class="aqa-he-header ${useCompactCohortLock ? 'is-cohort-locked' : ''}">
           <div class="aqa-he-header-top">
             <div>
               <div class="aqa-he-eyebrow">
@@ -1295,7 +1394,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
               <h2 class="aqa-he-title">${esc(data?.siteName || meta?.label || 'AQA Historic Environment Studio')}</h2>
               <p class="aqa-he-subtitle">${esc(data?.summary || 'Switch your exam year below to explore your specified site, link physical features to wider historical context, and practise 16-mark essays.')}</p>
             </div>
-            ${sites.length > 0 ? `<div class="aqa-he-year-pills" role="tablist" aria-label="Exam Year Selector">${yearPillsHtml}</div>` : ''}
+            ${yearSwitcherHtml}
           </div>
         </div>
         ${mainBodyHtml}
@@ -1544,12 +1643,25 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
           return;
         }
 
+        if (action === 'toggle-year-picker') {
+          studioState.yearPickerOpen = !studioState.yearPickerOpen;
+          render();
+          return;
+        }
+
         if (action === 'select-year') {
           const yr = el.getAttribute('data-year');
-          if (yr && yr !== studioState.selectedYear) {
-            studioState.selectedYear = yr;
-            persistSelectedYear(unitId, yr);
-            loadSelectedSite();
+          if (yr) {
+            studioState.cohortLocked = true;
+            studioState.yearPickerOpen = false;
+            if (yr !== String(studioState.selectedYear)) {
+              studioState.selectedYear = yr;
+              persistSelectedYear(unitId, yr);
+              loadSelectedSite();
+            } else {
+              persistSelectedYear(unitId, yr);
+              render();
+            }
           }
           return;
         }

@@ -73,6 +73,78 @@
   line-height: 1.4;
 }
 
+.aqa-he-year-picker-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.aqa-he-cohort-prompt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #e9d5ff;
+}
+
+.aqa-he-cohort-close {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(15, 23, 42, 0.28);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.aqa-he-cohort-chip {
+  appearance: none;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(15, 23, 42, 0.34);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 6px 11px;
+  min-height: 34px;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.aqa-he-cohort-chip:hover {
+  background: rgba(15, 23, 42, 0.54);
+  border-color: rgba(255, 255, 255, 0.48);
+}
+
+.aqa-he-cohort-chip:focus-visible,
+.aqa-he-cohort-close:focus-visible {
+  outline: 3px solid #fde68a;
+  outline-offset: 2px;
+}
+
+.aqa-he-cohort-sep {
+  opacity: 0.55;
+}
+
+.aqa-he-cohort-change {
+  color: #fde68a;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
 .aqa-he-year-pills {
   display: flex;
   flex-wrap: wrap;
@@ -1363,6 +1435,20 @@ dialog.aqa-he-modal-backdrop::backdrop {
   }
   .aqa-he-subtitle {
     display: none;
+  }
+  .aqa-he-header.is-cohort-locked {
+    padding: 9px 11px 10px;
+  }
+  .aqa-he-header.is-cohort-locked .aqa-he-header-top {
+    gap: 6px;
+  }
+  .aqa-he-cohort-chip {
+    min-height: 34px;
+    padding: 5px 10px;
+    font-size: 0.74rem;
+  }
+  .aqa-he-year-picker-wrap {
+    width: 100%;
   }
   .aqa-he-year-pills {
     width: 100%;
