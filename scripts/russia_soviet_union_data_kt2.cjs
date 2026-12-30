@@ -1217,7 +1217,7 @@ module.exports = [
         trigger: 'Bolshevik ideology promised full liberation from traditional patriarchy',
         desc: 'Easy divorce • Abortion legalised • Zhenotdel drives • Muslim Hujum clashes',
         connective: 'Reshaping marriage, work and tradition',
-        question: 'How far did Bolshevik social changes improve the lives of women by 1924?',
+        question: 'How far did early Bolshevik social changes improve women’s lives?',
         level_4:
           'Early Bolshevik laws gave women legal equality, easy divorce and abortion rights, while Aleksandra Kollontai’s Zhenotdel built literacy and crèches, though rising divorce left many urban women raising children alone.',
         paragraphs: [

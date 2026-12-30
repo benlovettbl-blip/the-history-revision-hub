@@ -11604,7 +11604,7 @@ window.unitData = {
           "heading": "How far did early Bolshevik social changes improve women’s lives?",
           "question": "How far did early Bolshevik social changes improve women’s lives?",
           "questionHeading": "How far did early Bolshevik social changes improve women’s lives?",
-          "focus_clue": "How far did Bolshevik social changes improve the lives of women by 1924?",
+          "focus_clue": "How far did early Bolshevik social changes improve women’s lives?",
           "bullets": [
             "Easy divorce",
             "Abortion legalised",
@@ -12880,9 +12880,9 @@ window.unitData = {
             "question": "What were the economic effects of the NEP on farms, shops and factories?"
           },
           {
-            "objective": "How far did Bolshevik social changes improve the lives of women by 1924?",
+            "objective": "How far did early Bolshevik social changes improve women’s lives?",
             "primer": "Guide students through [8.5–8.6] (1921 – 1924). Key evidence: Early Bolshevik laws gave women legal equality, easy divorce and abortion rights, while Aleksandra Kollontai’s Zhenotdel built literacy and crèches, though rising divorce left many urban women raising children alone.",
-            "question": "How far did Bolshevik social changes improve the lives of women by 1924?"
+            "question": "How far did early Bolshevik social changes improve women’s lives?"
           },
           {
             "objective": "How did Bolshevik education tackle illiteracy and win youth loyalty?",
