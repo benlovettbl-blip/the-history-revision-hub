@@ -860,7 +860,7 @@ function buildCatalogueHtml(inv, logoUri) {
     <div class="cta-banner">
       <div>
         <h3>Free Forever for Teachers, Departments &amp; Families</h3>
-        <p>All ${inv.totalCourses} courses (${inv.totalLessons} lessons), British studio audio, Teacher Guides, and the KS3 &rarr; GCSE Pathway Planner (<strong>historystep.co.uk/planner/</strong>) are free to use and share with zero subscriptions, zero student logins, and zero ads. Optional printed HistoryStep books are published on Amazon for pupils or departments who want bound physical copies.</p>
+        <p>All ${inv.totalCourses} courses (${inv.totalLessons} lessons), British studio audio, Teacher Guides, and the KS3 &rarr; GCSE Pathway Planner (<strong>historystep.co.uk/planner/</strong>) are free to use and share with zero subscriptions, zero student logins, and zero ads.</p>
       </div>
       <div class="cta-pill">contact@historystep.co.uk</div>
     </div>
@@ -1098,8 +1098,8 @@ function buildHodBriefHtml(inv, logoUri) {
         </tr>
         <tr>
           <td><strong>Step 3 (Ongoing)</strong></td>
-          <td>Use HistoryStep freely with zero subscriptions or lock-ins. Pupils or departments who want bound physical books can pick up optional printed <strong>HistoryStep</strong> paperbacks on Amazon.</td>
-          <td><strong>100% free online.</strong> Optional Amazon paperbacks keep the site free.</td>
+          <td>Use HistoryStep freely across KS1, KS2, KS3, GCSE, and IGCSE with zero subscriptions, zero student accounts, and zero lock-ins.</td>
+          <td><strong>100% free to use &amp; share.</strong> Built by a practising UK History teacher.</td>
         </tr>
       </tbody>
     </table>
@@ -1130,7 +1130,7 @@ function buildHodBriefHtml(inv, logoUri) {
     <div class="cta-banner">
       <div>
         <h3>100% free to share &mdash; feedback and topic requests welcome</h3>
-        <p>Email us anytime with typo reports, broken links, or a topic your department would love to see next. Optional printed HistoryStep companion books are published on Amazon, keeping every online lesson free for everyone.</p>
+        <p>Email us anytime with typo reports, broken links, or a topic your department would love to see next.</p>
       </div>
       <div class="cta-pill">contact@historystep.co.uk</div>
     </div>

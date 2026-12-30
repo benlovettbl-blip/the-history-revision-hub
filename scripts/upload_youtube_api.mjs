@@ -60,11 +60,7 @@ function buildAmazonDescriptionUpdates(video, books) {
   const haystack = `${title}\n${origDesc}`.toLowerCase();
 
   let nextDesc = origDesc
-    .split(/\r?\n/)
-    .filter((line) => !/https?:\/\/(?:www\.)?historystep\.co\.uk\/schools\b/i.test(line))
-    .join('\n');
-
-  nextDesc = nextDesc
+    .replace(/https?:\/\/(?:www\.)?historyrevisionhub\.co\.uk/gi, 'https://historystep.co.uk')
     .replace(/\bprintable workbooks\b/gi, 'interactive studio audio & quizzes')
     .replace(/\bprintable booklets\b/gi, 'interactive studio audio & quizzes')
     .replace(/\bprintable packs\b/gi, 'interactive studio audio & quizzes');
@@ -83,15 +79,25 @@ function buildAmazonDescriptionUpdates(video, books) {
   }
 
   let addedAmazonLink = false;
+  let removedAmazonLine = false;
   if (matchedBook && !nextDesc.includes(matchedBook.url)) {
     const bridgeLine = `📘 Matching A4 1-Min Knowledge & Blurt Revision Book (Amazon UK): ${matchedBook.url}`;
     nextDesc = `${bridgeLine}\n\n${nextDesc.trimStart()}`;
     addedAmazonLink = true;
+  } else if (!matchedBook) {
+    const beforeLines = nextDesc.split(/\r?\n/);
+    const afterLines = beforeLines.filter(
+      (line) => !/amazon\.co\.uk|Matching A4 1-Min Knowledge & Blurt|Amazon UK Revision Books/i.test(line)
+    );
+    if (afterLines.length !== beforeLines.length) {
+      removedAmazonLine = true;
+      nextDesc = afterLines.join('\n');
+    }
   }
 
   nextDesc = nextDesc.replace(/\n{3,}/g, '\n\n').trim();
   const changed = nextDesc !== origDesc.trim();
-  return { changed, addedAmazonLink, matchedBook, nextDesc };
+  return { changed, addedAmazonLink, removedAmazonLine, matchedBook, nextDesc };
 }
 const REDIRECT_URI = 'http://127.0.0.1:3456/oauth2callback';
 const SCOPES = [
@@ -1284,11 +1290,12 @@ async function main() {
     return;
   }
 
-  if (flags['sync-amazon-descriptions']) {
+  if (flags['sync-amazon-descriptions'] || flags['strip-amazon-descriptions']) {
+    const stripOnly = Boolean(flags['strip-amazon-descriptions']);
     const dryRun = Boolean(flags['dry-run']);
-    const books = loadAmazonBooksCatalog();
+    const books = stripOnly ? {} : loadAmazonBooksCatalog();
     const liveBooks = Object.values(books).filter((b) => b && b.status === 'live' && b.url);
-    console.log(`\n📚 Syncing YouTube descriptions with Amazon UK catalog (${liveBooks.length} live book(s), dryRun=${dryRun})...`);
+    console.log(`\n📚 ${stripOnly ? 'Stripping Amazon links from' : 'Syncing'} YouTube descriptions (${liveBooks.length} live book(s), dryRun=${dryRun})...`);
     const token = await getAccessToken();
     const playlistItems = await listChannelVideos(token, 200);
     const allIds = playlistItems
@@ -1299,6 +1306,7 @@ async function main() {
     let skippedPrivate = 0;
     let unchangedCount = 0;
     let amazonLinksAdded = 0;
+    let amazonLinesRemoved = 0;
 
     for (let i = 0; i < allIds.length; i += 50) {
       const chunk = allIds.slice(i, i + 50).join(',');
@@ -1313,22 +1321,23 @@ async function main() {
           skippedPrivate++;
           continue;
         }
-        const { changed, addedAmazonLink, matchedBook, nextDesc } = buildAmazonDescriptionUpdates(v, books);
+        const { changed, addedAmazonLink, removedAmazonLine, matchedBook, nextDesc } = buildAmazonDescriptionUpdates(v, books);
         if (!changed) {
           unchangedCount++;
           continue;
         }
         console.log(
-          `  ${dryRun ? '[DRY RUN] ' : ''}${v.id} [${v.status?.privacyStatus}${v.status?.publishAt ? `->${v.status.publishAt.slice(0, 10)}` : ''}] "${v.snippet?.title}"${matchedBook ? ` (+${matchedBook.asin})` : ' (copy cleanup)'}`
+          `  ${dryRun ? '[DRY RUN] ' : ''}${v.id} [${v.status?.privacyStatus}${v.status?.publishAt ? `->${v.status.publishAt.slice(0, 10)}` : ''}] "${v.snippet?.title}"${matchedBook ? ` (+${matchedBook.asin})` : removedAmazonLine ? ' (stripped Amazon)' : ' (copy cleanup)'}`
         );
         await updateVideoMetadata(token, v.id, { description: nextDesc, dryRun });
         updatedCount++;
         if (addedAmazonLink) amazonLinksAdded++;
+        if (removedAmazonLine) amazonLinesRemoved++;
       }
     }
 
     console.log(
-      `\n✅ Amazon description sync complete: ${updatedCount} ${dryRun ? 'would update' : 'updated'} (${amazonLinksAdded} Amazon links added), ${unchangedCount} unchanged, ${skippedPrivate} unscheduled private skipped.`
+      `\n✅ YouTube description sync complete: ${updatedCount} ${dryRun ? 'would update' : 'updated'} (+${amazonLinksAdded} added, -${amazonLinesRemoved} stripped), ${unchangedCount} unchanged, ${skippedPrivate} unscheduled private skipped.`
     );
     return;
   }

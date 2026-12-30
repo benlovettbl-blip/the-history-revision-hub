@@ -434,7 +434,7 @@ export function renderKs3PathwayPlanner() {
         </section>
 
         <aside class="planner-free-note no-print" aria-label="Free sharing notice">
-          <strong>Free to use and share — zero subscriptions, zero logins.</strong> Every KS3 unit and GCSE course on HistoryStep is free online for teachers, pupils, and families, alongside British studio audio, quizzes, and printable Lesson 1 sample sheets. If your department or pupils want bound physical copies, optional printed <strong>HistoryStep books</strong> are published on Amazon — helping keep the website free for everyone.
+          <strong>Free to use and share — zero subscriptions, zero logins.</strong> Every KS3 unit and GCSE course on HistoryStep is free online for teachers, pupils, and families, alongside British studio audio, quizzes, and printable Lesson 1 sample sheets.
         </aside>
 
         <!-- Native Swap Unit Dialog (<dialog closedby="any">) -->

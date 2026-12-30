@@ -5,10 +5,11 @@
  * Generates museum-grade 1080x1350 (4:5 portrait) native Facebook/Instagram
  * carousel slides + caption.txt bundles into exports/social_carousels/<id>/.
  *
- * Aligned to HistoryStep's Free Digital (historystep.co.uk) + Amazon UK Books model:
- *   - Zero /schools/ links, zero "free printable PDF/workbook" promises
- *   - Zero AI art: every slide composites verified archival plates or real
- *     HistoryStep Amazon A+ / mobile companion captures using sharp.
+ * Aligned to HistoryStep's Website-First Free Growth model (30 Dec 2026):
+ *   - ZERO Amazon links, pricing, or "coming soon" mentions until relaunch
+ *   - ZERO free full-workbook PDF claims (single-lesson sheets, Postcards, Planner print sheet & Study Mats ARE free)
+ *   - ZERO AI art: every slide composites verified archival plates, post-QA
+ *     Praise Postcard sheets, or live HistoryStep UI captures using sharp.
  */
 
 import fs from 'node:fs';
@@ -19,7 +20,8 @@ import sharp from 'sharp';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const OUT_ROOT = path.join(ROOT, 'exports', 'social_carousels');
-const MED_APLUS = 'G:\\My Drive\\HistoryStep Exports\\kdp\\edexcel_medicine\\a_plus';
+const CAPTURES_PC = path.join(ROOT, 'temp_backups', 'social_captures', 'postcards');
+const CAPTURES_UI = path.join(ROOT, 'temp_backups', 'social_captures', 'ui');
 
 const W = 1080;
 const H = 1350;
@@ -98,7 +100,7 @@ function buildTextLayerSvg({
   showTrustPill = false,
   ctaPill = '',
   ctaFontSize = 24,
-  footerLeft = 'HistoryStep • UK KS1–KS3 & GCSE History',
+  footerLeft = 'HistoryStep • UK KS1–KS3, GCSE & IGCSE History',
   footerRight = 'historystep.co.uk',
   titleStartY = 128,
   bodyStartY = 928,
@@ -146,7 +148,7 @@ function buildTextLayerSvg({
   <rect width="${W}" height="${H}" fill="url(#bg)"/>
   <rect x="28" y="28" width="${W - 56}" height="${H - 56}" rx="20" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-opacity="0.35"/>
 
-  <text x="64" y="78" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="2.4" fill="#fbbf24">${esc(eyebrow)}</text>
+  <text x="64" y="78" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="2.2" fill="#fbbf24">${esc(eyebrow)}</text>
   <rect x="928" y="50" width="88" height="38" rx="19" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
   <text x="972" y="76" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#fef08a">${slideNum}/${totalSlides}</text>
 
@@ -203,114 +205,16 @@ async function renderSlide(outPath, spec) {
   await sharp(baseSvg).composite(composites).png({ compressionLevel: 9 }).toFile(outPath);
 }
 
+const RETIRED_DIRS = [
+  'carousel_01_real_booklets_not_ai_slop',
+  'carousel_01_medicine_book_launch',
+  'carousel_04_free_site_plus_amazon_books',
+];
+
 const CAROUSELS = [
   {
-    id: 'carousel_01_medicine_book_launch',
-    caption: `Our first HistoryStep GCSE Revision Book is live on Amazon UK! 📚\n\nMedicine Through Time: The 1-Min Knowledge & Blurt Revision Book (for Edexcel GCSE 9–1 Paper 1, 1HI0/11 — c1250–present & Western Front).\n\nWhat’s inside this 104-page A4 paperback (£7.99):\n• 27 matched facing spreads: explained Notes on the Left, blank 8.5mm Blurt Sheet on the Right\n• Free QR on every topic → British Studio 1-Min Audio & interactive Hide & Blurt (zero logins)\n• 120 quick-fire quiz questions + full Answer Key\n• Full unseen 2026+ Practice Paper 1 + 8 ruled exam writing pages + annotated Grade 9 models\n• 100% Verified Museum Archives • Zero AI Art\n\nPaperback on Amazon UK: https://www.amazon.co.uk/dp/B0HXW6L6RT\nFree interactive audio & quizzes: https://historystep.co.uk/edexcel-medicine/\n\n#GCSEHistory #MedicineThroughTime #EdexcelHistory #GCSERevision #HistoryStep`,
-    slides: [
-      {
-        eyebrow: 'NEW RELEASE • AMAZON UK PAPERBACK (£7.99)',
-        titleLines: ['Our First GCSE Revision', 'Book Is Live on Amazon UK'],
-        titleSize: 49,
-        titleStartY: 132,
-        imagePanel: {
-          path: path.join(ROOT, 'public/images/edexcel_medicine/kt3/med_kt3_l3_b1_scutari_ward_simpson.jpg'),
-          x: 64,
-          y: 280,
-          w: 952,
-          h: 590,
-          frameColor: '#faf6ee',
-        },
-        bodyStartY: 926,
-        bodyLines: wrapLines(
-          'Medicine Through Time (for Edexcel GCSE 9–1 Paper 1, 1HI0/11): a calm 104-page A4 active-recall & blurt paperback built by a practising UK History teacher.',
-          47,
-        ),
-        showTrustPill: true,
-      },
-      {
-        eyebrow: 'INSIDE THE BOOK • 27 FACING SPREADS',
-        titleLines: ['Left Page: 1-Min Knowledge.', 'Right Page: Blurt Sheet.'],
-        titleSize: 48,
-        titleStartY: 132,
-        imagePanel: {
-          path: path.join(MED_APLUS, '01_aplus_facing_spread_970x600.png'),
-          x: 64,
-          y: 280,
-          w: 952,
-          h: 590,
-          frameColor: '#faf6ee',
-        },
-        bodyStartY: 926,
-        bodyLines: wrapLines(
-          'Study 3 clear pillars and 9 bolded specifics on the Left. Cover it, write from memory on 8.5mm ruled lines on the Right, then fix gaps in green pen.',
-          47,
-        ),
-      },
-      {
-        eyebrow: 'FREE QR DIGITAL COMPANION • ZERO LOGINS',
-        titleLines: ['Scan Any Page for Free', 'British Studio Audio'],
-        titleSize: 50,
-        titleStartY: 132,
-        imagePanel: {
-          path: path.join(MED_APLUS, '02_aplus_qr_audio_app_970x600.png'),
-          x: 64,
-          y: 280,
-          w: 952,
-          h: 590,
-          frameColor: '#faf6ee',
-        },
-        bodyStartY: 926,
-        bodyLines: wrapLines(
-          'No app installs, no accounts, no ads. Point a phone camera at any Left Page QR for synced 1-Min Studio narration, captions, and interactive Blurt mode.',
-          47,
-        ),
-      },
-      {
-        eyebrow: 'COMPLETE EXAM PREP • 104 PAGES (A4)',
-        titleLines: ['120 Quiz Qs, Unseen Mock', '& Grade 9 Models'],
-        titleSize: 49,
-        titleStartY: 132,
-        imagePanel: {
-          path: path.join(MED_APLUS, '03_aplus_inside_pages_970x600.png'),
-          x: 64,
-          y: 280,
-          w: 952,
-          h: 590,
-          frameColor: '#faf6ee',
-        },
-        bodyStartY: 926,
-        bodyLines: wrapLines(
-          'Includes 20 Who’s Who figures, 15 anchor dates, 120 quick-fire Qs with full Answer Key, a 52-mark unseen Paper 1 + 8 writing pages, and annotated models.',
-          47,
-        ),
-      },
-      {
-        eyebrow: 'FREE ONLINE REVISION • PRINT ON AMAZON UK',
-        titleLines: ['Free Online Revision.', 'Matching Books on Amazon.'],
-        titleSize: 48,
-        titleStartY: 136,
-        imagePanel: {
-          path: path.join(MED_APLUS, '04_aplus_comparison_series_970x600.png'),
-          x: 64,
-          y: 280,
-          w: 952,
-          h: 560,
-          frameColor: '#faf6ee',
-        },
-        bodyStartY: 896,
-        bodyLines: wrapLines(
-          'Weimar & Nazi Germany follows next, with Elizabeth, Cold War, Middle East, Crime & AQA 2027 Armada/Hastings rolling out weekly.',
-          47,
-        ),
-        ctaPill: "Amazon UK: Search 'HistoryStep Medicine' • historystep.co.uk",
-        ctaFontSize: 22,
-      },
-    ],
-  },
-  {
     id: 'carousel_02_armada_portrait_hidden_clues',
-    caption: `Look closely at the two windows behind Queen Elizabeth I in the Armada Portrait (c. 1588) — every detail was painted as royal propaganda.\n\nSwipe through 3 hidden visual clues inside this verified public-domain portrait (100% Verified Museum Archives • Zero AI Art).\n\nStudying Elizabethan England for KS3 or AQA/Edexcel GCSE? Hear the Two-Voice Guided Source Tour and explore the free interactive lessons & audio at https://historystep.co.uk — with our matching AQA 2027 Spanish Armada revision book coming soon on Amazon UK.\n\n#TudorHistory #ElizabethI #SpanishArmada #GCSEHistory #HistoryStep`,
+    caption: `Look closely at the two windows behind Queen Elizabeth I in the Armada Portrait (c. 1588) — every detail was painted as royal propaganda.\n\nSwipe through 3 hidden visual clues inside this verified public-domain portrait (100% Verified Museum Archives • Zero AI Art).\n\nStudying Elizabethan England for KS3 or AQA/Edexcel GCSE? Hear the free Two-Voice Masterpiece Gallery tour and explore interactive lessons, British Studio audio & quizzes at https://historystep.co.uk\n\n#TudorHistory #ElizabethI #SpanishArmada #GCSEHistory #HistoryStep`,
     slides: [
       {
         eyebrow: 'ARCHIVAL MYSTERY • c. 1588',
@@ -393,7 +297,7 @@ const CAROUSELS = [
         ),
       },
       {
-        eyebrow: 'GUIDED SOURCE TOUR & 2027 BOOK SERIES',
+        eyebrow: 'FREE TWO-VOICE GALLERY & INTERACTIVE LESSONS',
         titleLines: ['Hear the Full Two-Voice', 'Armada Source Tour'],
         titleSize: 50,
         titleStartY: 136,
@@ -407,7 +311,7 @@ const CAROUSELS = [
         },
         bodyStartY: 890,
         bodyLines: wrapLines(
-          'Free interactive Elizabethan lessons & British studio audio at historystep.co.uk — 2027 AQA Spanish Armada revision book coming soon on Amazon UK.',
+          'Free Elizabethan lessons, British Studio audio, primary-source zooms & quizzes — zero logins, zero ads, and 100% verified museum archives.',
           47,
         ),
         ctaPill: 'Explore Free Interactive Audio at historystep.co.uk',
@@ -416,7 +320,7 @@ const CAROUSELS = [
   },
   {
     id: 'carousel_03_bayeux_helmet_1066',
-    caption: `Look at the Latin stitched right above William’s head on the Bayeux Tapestry: "HIC EST WILLELMUS DVX" — Here is Duke William.\n\nWhy did the Norman leader tip his helmet back in the middle of the Battle of Hastings (1066)? Swipe through three primary-source details from the Tapestry (100% Verified Museum Archives • Zero AI Art).\n\nExplore free interactive 1066–1088 lessons, Bayeux source tours & quizzes at https://historystep.co.uk\n\n#1066 #BattleOfHastings #BayeuxTapestry #GCSEHistory #HistoryStep`,
+    caption: `Look at the Latin stitched right above William’s head on the Bayeux Tapestry: "HIC EST WILLELMUS DVX" — Here is Duke William.\n\nWhy did the Norman leader tip his helmet back in the middle of the Battle of Hastings (1066)? Swipe through three primary-source details from the Tapestry (100% Verified Museum Archives • Zero AI Art).\n\nExplore free interactive 1066–1088 lessons, Two-Voice Bayeux source tours & quizzes at https://historystep.co.uk\n\n#1066 #BattleOfHastings #BayeuxTapestry #GCSEHistory #HistoryStep`,
     slides: [
       {
         eyebrow: 'PRIMARY SOURCE • BAYEUX TAPESTRY (1066)',
@@ -512,7 +416,7 @@ const CAROUSELS = [
         },
         bodyStartY: 882,
         bodyLines: wrapLines(
-          'Free interactive 1066–1088 lessons, Bayeux source tours & quizzes at historystep.co.uk — matching AQA 2027 Battle of Hastings book coming soon on Amazon UK.',
+          'Explore free interactive 1066–1088 lessons, Bayeux source tours, Calm Read audio & quizzes — zero logins, zero ads, and zero AI imagery.',
           47,
         ),
         ctaPill: 'Open Free at historystep.co.uk',
@@ -520,12 +424,12 @@ const CAROUSELS = [
     ],
   },
   {
-    id: 'carousel_04_free_site_plus_amazon_books',
-    caption: `How HistoryStep works — simple, calm, and built by a practising UK History teacher:\n\n1. Free digital revision at historystep.co.uk — KS1 to GCSE lessons, British Studio read-aloud audio, verified museum sources & interactive quizzes (zero student logins, zero ads).\n2. Matching print books rolling out gradually on Amazon UK — A4 active-recall & blurt paperbacks paired with free QR audio.\n\n100% Verified Museum Archives • Zero AI Art.\n\nGCSE Revision Series (Medicine & Weimar live now): https://www.amazon.co.uk/dp/B0HXX81V6V\nExplore free online: https://historystep.co.uk\n\n#UKHistory #GCSEHistory #KS3History #HomeEducationUK #HistoryStep`,
+    id: 'carousel_04_everything_free_on_historystep',
+    caption: `100% free UK History — built by a practising teacher to share freely. Zero student logins, zero ads, zero AI art. 🏛️\n\nEverything live right now at historystep.co.uk:\n• 84 complete courses (841 lessons) across KS1, KS2, KS3, GCSE (Edexcel, AQA, OCR) & IGCSE\n• British Studio read-aloud audio (32-voice cast), Calm Read & Easy Read page tints\n• 256 museum Praise Postcards — every card carries an exact-artwork Audio Tour QR\n• Free KS3 → GCSE Spiral Mastery Pathway Planner (shareable link + 1-page SLT/Ofsted print sheet)\n• 9 tactile History Escape Rooms + 86 Two-Voice Masterpiece Gallery stories\n• 100% Verified Museum Archives • Zero AI Art\n\nStart exploring free: https://historystep.co.uk\n\n#UKHistory #HistoryTeacher #GCSEHistory #KS3History #HomeEducationUK #HistoryStep`,
     slides: [
       {
-        eyebrow: 'PINNED GUIDE • HOW HISTORYSTEP WORKS',
-        titleLines: ['Free Digital History.', 'Print Books on Amazon UK.'],
+        eyebrow: 'PINNED GUIDE • 100% FREE TO USE & SHARE',
+        titleLines: ['100% Free UK History —', 'KS1 to GCSE & IGCSE'],
         titleSize: 50,
         titleStartY: 132,
         imagePanel: {
@@ -538,15 +442,15 @@ const CAROUSELS = [
         },
         bodyStartY: 926,
         bodyLines: wrapLines(
-          'Built by a practising UK History teacher: everything interactive stays free online at historystep.co.uk, while physical A4 revision books roll out weekly on Amazon UK.',
+          '84 complete courses (841 lessons) built by a practising UK History teacher — zero student logins, zero tracking cookies, zero ads, and zero subscriptions.',
           47,
         ),
         showTrustPill: true,
       },
       {
-        eyebrow: 'PART 1 • 100% FREE ON ANY DEVICE',
-        titleLines: ['KS1–GCSE Lessons, Quizzes', '& British Studio Audio'],
-        titleSize: 48,
+        eyebrow: 'ACCESSIBILITY & AUDIO • 32-VOICE STUDIO CAST',
+        titleLines: ['British Studio Audio', '& Calm Read Built In'],
+        titleSize: 50,
         titleStartY: 132,
         dualPanels: [
           {
@@ -568,36 +472,17 @@ const CAROUSELS = [
         ],
         bodyStartY: 926,
         bodyLines: wrapLines(
-          'Zero student accounts, zero tracking cookies, zero ads. Includes Calm Read typography, coloured page tints, interactive Hide & Blurt, and narrated museum tours.',
+          'Every lesson plays crisp British Studio narration with sentence highlighting, Calm Read typography, Easy Read mode, gentle page tints, and interactive quizzes.',
           47,
         ),
       },
       {
-        eyebrow: 'PART 2 • VERIFIED PRIMARY SOURCES',
-        titleLines: ['Real Museum Archives.', 'Zero AI-Generated Art.'],
-        titleSize: 50,
+        eyebrow: 'FREE FOR TEACHERS • 256/256 AUDIO QRs',
+        titleLines: ['256 Museum Praise Postcards', 'With Audio Tour QRs'],
+        titleSize: 47,
         titleStartY: 132,
         imagePanel: {
-          path: path.join(ROOT, 'public/images/bayeux_william_hastings_wide.jpg'),
-          x: 64,
-          y: 280,
-          w: 952,
-          h: 590,
-          frameColor: '#e2e8f0',
-        },
-        bodyStartY: 926,
-        bodyLines: wrapLines(
-          'Every portrait, parchment, map, and engraving comes from genuine public-domain, CC0, or museum holdings — never AI-invented faces or garbled historical maps.',
-          47,
-        ),
-      },
-      {
-        eyebrow: 'PART 3 • PRINT EDITIONS ON AMAZON UK',
-        titleLines: ['Calm A4 Blurt Books', 'Paired With Free QR Audio'],
-        titleSize: 49,
-        titleStartY: 132,
-        imagePanel: {
-          path: path.join(MED_APLUS, '04_aplus_comparison_series_970x600.png'),
+          path: path.join(CAPTURES_PC, 'series1', 'series1_s1_front.png'),
           x: 64,
           y: 280,
           w: 952,
@@ -606,35 +491,64 @@ const CAROUSELS = [
         },
         bodyStartY: 926,
         bodyLines: wrapLines(
-          'Edexcel Medicine Through Time is live now (£7.99), followed gradually by Weimar Germany, Elizabeth, Cold War, Middle East, Crime & AQA 2027 site guides.',
+          'Series I + 30 KS2, KS3 & GCSE packs ready to print on A4 card. Every postcard back links families straight to a 2-minute spoken story about that exact artwork.',
           47,
         ),
       },
       {
-        eyebrow: 'START REVISING TODAY',
-        titleLines: ['Bookmark the Free Site.', 'Collect Books as They Launch.'],
-        titleSize: 47,
+        eyebrow: 'FREE PLANNING & PLAY • ZERO LOGINS',
+        titleLines: ['KS3 → GCSE Planner', '& 9 History Escape Rooms'],
+        titleSize: 49,
+        titleStartY: 132,
+        dualPanels: [
+          {
+            path: path.join(CAPTURES_UI, 'planner_ui_top.png'),
+            x: 64,
+            y: 274,
+            w: 952,
+            h: 292,
+            frameColor: '#0f172a',
+          },
+          {
+            path: path.join(CAPTURES_UI, 'escape_rooms_hub.png'),
+            x: 64,
+            y: 584,
+            w: 952,
+            h: 292,
+            frameColor: '#0f172a',
+          },
+        ],
+        bodyStartY: 926,
+        bodyLines: wrapLines(
+          'Map all 23 KS3 units to 32 GCSE specs with a 1-page SLT/Ofsted print sheet — or unlock 9 tactile museum Escape Rooms across KS2, KS3 & GCSE.',
+          47,
+        ),
+      },
+      {
+        eyebrow: 'BUILT BY A PRACTISING UK TEACHER • FREE TO SHARE',
+        titleLines: ['86 Gallery Stories & 84', 'Free Courses Waiting'],
+        titleSize: 49,
         titleStartY: 136,
         imagePanel: {
-          path: path.join(MED_APLUS, '01_aplus_facing_spread_970x600.png'),
+          path: path.join(CAPTURES_UI, 'masterpiece_gallery.png'),
           x: 64,
           y: 282,
           w: 952,
           h: 550,
-          frameColor: '#faf6ee',
+          frameColor: '#0f172a',
         },
         bodyStartY: 888,
         bodyLines: wrapLines(
-          'Free digital lessons & studio audio live 24/7 at historystep.co.uk. Physical 1-Min Knowledge & Blurt paperbacks on Amazon UK.',
+          'No paywalls, no accounts, no AI-generated historical art. Bookmark it, share it with your department, or explore tonight with your family.',
           47,
         ),
-        ctaPill: 'Free App: historystep.co.uk  •  Books: Amazon UK',
+        ctaPill: 'Explore All 84 Free Courses: historystep.co.uk',
       },
     ],
   },
   {
     id: 'carousel_05_praise_postcards_free',
-    caption: `Swap plastic stickers for real museum praise postcards — 100% free for UK History teachers! 🏛️✉️\n\nHistoryStep Praise Postcards Studio gives you 256 genuine Public Domain & CC0 museum artworks ready to print on standard A4 card:\n• Series I (16 universal museum cards) + 30 KS2, KS3 & GCSE curriculum packs (Medicine, Weimar, Elizabeth, Ancient Egypt, Romans, Benin, WW2 & more)\n• Pure B&W backs with 6 tick-box praise habits, curator’s historical note & an evergreen HistoryStep QR code linking families to free revision\n• Postal (Royal Mail compliant) OR Hand-Delivery backs — print A4 Landscape, Flip Short Edge\n• Zero logins, zero tracking, zero student data (everything stays in your browser)\n• 100% Verified Museum Archives • Zero AI Art\n\nOpen the free Praise Postcards Studio: https://historystep.co.uk/postcards\nMatching GCSE Revision & Blurt Books on Amazon UK: https://www.amazon.co.uk/dp/B0HXX81V6V\n\n#UKHistory #HistoryTeacher #GCSEHistory #KS3History #KS2History #HistoryStep`,
+    caption: `Swap plastic stickers for real museum praise postcards — 100% free for UK History teachers! 🏛️✉️\n\nHistoryStep Praise Postcards Studio now gives you 256 genuine Public Domain & CC0 museum artworks — and EVERY SINGLE CARD (256/256) carries its own exact-artwork spoken Audio Tour QR!\n• Series I (16 universal museum cards) + 30 KS2, KS3 & GCSE curriculum packs (Medicine, Weimar, Elizabeth, Ancient Egypt, Romans, Benin, WW2 & more)\n• Pure B&W backs with 6 tick-box praise habits, curator’s historical note & a dedicated QR code linking families to a 2-minute British Studio audio story about THAT exact artwork\n• 32-voice Studio cast with 0.85× / 1× / 1.15× playback speed — plus Postal (Royal Mail compliant) OR Hand-Delivery backs\n• Zero logins, zero tracking, zero student data — print A4 Landscape, Flip Short Edge\n• 100% Verified Museum Archives • Zero AI Art\n\nOpen the free Praise Postcards Studio: https://historystep.co.uk/postcards\n\n#UKHistory #HistoryTeacher #GCSEHistory #KS3History #KS2History #HistoryStep`,
     slides: [
       {
         eyebrow: 'FREE FOR UK HISTORY TEACHERS • 256 MUSEUM CARDS',
@@ -642,7 +556,7 @@ const CAROUSELS = [
         titleSize: 48,
         titleStartY: 132,
         imagePanel: {
-          path: path.join(ROOT, 'temp_backups/postcards_wave3_preview/series1/series1_s1_front.png'),
+          path: path.join(CAPTURES_PC, 'series1', 'series1_s1_front.png'),
           x: 64,
           y: 280,
           w: 952,
@@ -662,7 +576,7 @@ const CAROUSELS = [
         titleSize: 50,
         titleStartY: 132,
         imagePanel: {
-          path: path.join(ROOT, 'temp_backups/postcards_preview_v3/units/edexcel_medicine_s1_front.png'),
+          path: path.join(CAPTURES_PC, 'units', 'edexcel_medicine_s1_front.png'),
           x: 64,
           y: 280,
           w: 952,
@@ -671,17 +585,17 @@ const CAROUSELS = [
         },
         bodyStartY: 926,
         bodyLines: wrapLines(
-          'Medicine Through Time, Weimar Germany, Elizabeth I, Ancient Egypt, Romans, Norman England, Benin, WW2 & 22 more — 8 curated plates per unit.',
+          'Medicine Through Time, Weimar Germany, Elizabeth I, Ancient Egypt, Romans, Norman England, Benin, WW2 & 22 more — freshly framed post-QA plates.',
           47,
         ),
       },
       {
-        eyebrow: 'CRISP B&W BACKS • EVERGREEN REVISION QR',
-        titleLines: ['6 Praise Habits, Museum Note', '& Free Family Revision QR'],
-        titleSize: 47,
+        eyebrow: 'NEW • 256/256 EXACT-ARTWORK AUDIO QRs',
+        titleLines: ['Scan Any Card for a 2-Min', 'Spoken Curator Tour'],
+        titleSize: 48,
         titleStartY: 132,
         imagePanel: {
-          path: path.join(ROOT, 'temp_backups/postcards_wave3_preview/series1/series1_s1_back.png'),
+          path: path.join(CAPTURES_PC, 'series1', 'series1_s1_back.png'),
           x: 64,
           y: 280,
           w: 952,
@@ -691,17 +605,17 @@ const CAROUSELS = [
         },
         bodyStartY: 926,
         bodyLines: wrapLines(
-          'Every postcard back carries 6 tick-box historian habits, a short curator’s note, and an evergreen QR code linking home to free HistoryStep audio & quizzes.',
+          'Every postcard back carries 6 historian habits, a museum note, and a dedicated QR code — pupils & families scan it at home to hear a British Studio audio story about that exact artwork.',
           47,
         ),
       },
       {
-        eyebrow: 'ZERO LOGINS • ZERO TRACKING • ZERO STUDENT PII',
-        titleLines: ['Print in 60 Seconds —', 'Zero Data Leaves Your Device'],
+        eyebrow: 'ZERO LOGINS • ZERO TRACKING • ZERO COST',
+        titleLines: ['Print A4 Duplex in 60', 'Seconds — Browser Only'],
         titleSize: 48,
         titleStartY: 132,
         imagePanel: {
-          path: path.join(ROOT, 'temp_backups/postcards_preview_v3/ui/postcards_ui_fronts.png'),
+          path: path.join(CAPTURES_UI, 'postcards_ui.png'),
           x: 64,
           y: 280,
           w: 952,
@@ -710,13 +624,13 @@ const CAROUSELS = [
         },
         bodyStartY: 926,
         bodyLines: wrapLines(
-          'Download ready-to-print A4 duplex PDFs (Flip Short Edge) or mix any 4 plates in your browser. Switch between Royal Mail & Hand-Delivery backs in one click.',
+          'Download ready-to-print A4 duplex PDFs (Flip Short Edge) or mix any 4 museum cards in your browser. Switch Royal Mail & Hand-Delivery backs in one click.',
           47,
         ),
       },
       {
-        eyebrow: 'FREE FOREVER • NO ACCOUNT NEEDED',
-        titleLines: ['256 Free Museum Postcards', 'Ready for Next Term'],
+        eyebrow: '100% FREE FOREVER • ZERO AI ART',
+        titleLines: ['256 Museum Postcards', 'Ready for Next Term'],
         titleSize: 49,
         titleStartY: 136,
         imagePanel: {
@@ -729,10 +643,226 @@ const CAROUSELS = [
         },
         bodyStartY: 888,
         bodyLines: wrapLines(
-          'Explore all 30 curriculum packs & Series I free at historystep.co.uk/postcards. Matching GCSE Revision & Blurt paperbacks rolling out on Amazon UK.',
+          'Download ready-to-print A4 PDFs or mix any 4 museum cards in your browser — 100% free at historystep.co.uk/postcards.',
           47,
         ),
         ctaPill: 'Free Studio: historystep.co.uk/postcards',
+      },
+    ],
+  },
+  {
+    id: 'carousel_06_ks3_gcse_planner_free',
+    caption: `Planning next year’s KS3 History curriculum? Try our brand-new FREE KS3 → GCSE Spiral Mastery Pathway Planner! 🗺️📋\n\nZero logins, zero spreadsheets, zero subscriptions — everything runs in your browser:\n• Maps all 23 KS3 units across 32 UK GCSE courses (Edexcel 1HI0, AQA 8145 & OCR J198) + General KS3\n• 6 one-click exam presets + Spiral Mastery default (with optional Minimal Overlap & Depth-Twin swaps)\n• Instant 7/7 National Curriculum breadth & chronology checks\n• Shareable URL link to send straight to your department WhatsApp or SLT\n• Clean 1-page A4 landscape SLT/Ofsted print sheet included\n\nOpen the free planner: https://historystep.co.uk/planner/\n\n#HistoryTeacher #CurriculumPlanning #KS3History #GCSEHistory #Ofsted #HistoryStep`,
+    slides: [
+      {
+        eyebrow: 'NEW FREE TOOL • HEADS OF HISTORY & TEACHERS',
+        titleLines: ['Plan Your KS3 → GCSE', 'Pathway in 2 Minutes'],
+        titleSize: 50,
+        titleStartY: 132,
+        imagePanel: {
+          path: path.join(CAPTURES_UI, 'planner_ui_top.png'),
+          x: 64,
+          y: 280,
+          w: 952,
+          h: 590,
+          frameColor: '#0f172a',
+        },
+        bodyStartY: 926,
+        bodyLines: wrapLines(
+          'A calm, zero-login browser planner mapping all 23 KS3 History units to 32 UK GCSE courses across Edexcel 1HI0, AQA 8145 & OCR J198.',
+          47,
+        ),
+        showTrustPill: true,
+      },
+      {
+        eyebrow: '6 PRESETS • SPIRAL MASTERY BY DEFAULT',
+        titleLines: ['Pick Your GCSE Papers,', 'See Your Ideal 3-Year Map'],
+        titleSize: 48,
+        titleStartY: 132,
+        imagePanel: {
+          path: path.join(CAPTURES_UI, 'planner_ui_grid.png'),
+          x: 64,
+          y: 280,
+          w: 952,
+          h: 590,
+          frameColor: '#0f172a',
+        },
+        bodyStartY: 926,
+        bodyLines: wrapLines(
+          'Switch between Spiral Mastery and Minimal Overlap with one click, and test Depth-Twin unit swaps without losing chronological coherence.',
+          47,
+        ),
+      },
+      {
+        eyebrow: 'STATUTORY COVERAGE BUILT IN',
+        titleLines: ['Automatic 7/7 National', 'Curriculum Checks'],
+        titleSize: 50,
+        titleStartY: 132,
+        imagePanel: {
+          path: path.join(ROOT, 'public/images/magna_carta_1215.jpg'),
+          x: 64,
+          y: 280,
+          w: 952,
+          h: 590,
+          frameColor: '#faf6ee',
+        },
+        bodyStartY: 926,
+        bodyLines: wrapLines(
+          'Checks Medieval, Early Modern, Industrial, Modern, World Study, Local History & thematic breadth live as you build your KS3 sequence.',
+          47,
+        ),
+      },
+      {
+        eyebrow: 'SHAREABLE LINK & 1-PAGE SLT PRINT SHEET',
+        titleLines: ['Share With Your Team', 'or Print for SLT & Ofsted'],
+        titleSize: 48,
+        titleStartY: 132,
+        imagePanel: {
+          path: path.join(CAPTURES_UI, 'planner_ui_top.png'),
+          x: 64,
+          y: 280,
+          w: 952,
+          h: 590,
+          frameColor: '#0f172a',
+        },
+        bodyStartY: 926,
+        bodyLines: wrapLines(
+          'Your exact choices encode inside the URL — zero accounts, zero server data stored. Hit Print for a crisp 1-page A4 landscape department summary.',
+          47,
+        ),
+      },
+      {
+        eyebrow: '100% FREE FOREVER • ZERO LOGINS',
+        titleLines: ['Every KS3 & GCSE Course', 'Linked & Ready to Teach'],
+        titleSize: 48,
+        titleStartY: 136,
+        imagePanel: {
+          path: path.join(CAPTURES_UI, 'planner_ui_grid.png'),
+          x: 64,
+          y: 282,
+          w: 952,
+          h: 550,
+          frameColor: '#0f172a',
+        },
+        bodyStartY: 888,
+        bodyLines: wrapLines(
+          'Try it free in your browser tonight and send the link to your Head of Department — zero sign-ups, zero emails required.',
+          47,
+        ),
+        ctaPill: 'Free Planner: historystep.co.uk/planner/',
+      },
+    ],
+  },
+  {
+    id: 'carousel_07_escape_rooms_and_gallery_free',
+    caption: `Two genuinely free classroom showstoppers — zero logins, zero ads, 100% verified museum archives! 🔎🎨\n\n1. 9 Tactile History Escape Rooms (KS2, KS3 & GCSE)\nSolve real primary-source ciphers, archaeology clues & timed lockboxes across Must Farm, Vindolanda, Tutankhamun, Domesday, Fotheringhay, Medicine Quacks, Weimar, WW2 Home Front & the American West.\n\n2. 86 Two-Voice Masterpiece Gallery Stories\nBBC-style British Studio narration zooming deep inside Holbein, Hogarth, David, Sargent, the Bayeux Tapestry, Armada Portrait, Magna Carta & more — paired with printable 1-page A4 Study Mats.\n\n100% Verified Museum Archives • Zero AI Art.\n\nPlay Escape Rooms free: https://historystep.co.uk/escape-rooms/\nListen to The Gallery free: https://historystep.co.uk/?view=masterpiece\n\n#HistoryTeacher #KS2History #KS3History #GCSEHistory #ArtHistory #HistoryStep`,
+    slides: [
+      {
+        eyebrow: '9 FREE INTERACTIVE MISSIONS • KS2, KS3 & GCSE',
+        titleLines: ['History Escape Rooms', 'Built From Real Sources'],
+        titleSize: 50,
+        titleStartY: 132,
+        imagePanel: {
+          path: path.join(CAPTURES_UI, 'escape_rooms_hub.png'),
+          x: 64,
+          y: 280,
+          w: 952,
+          h: 590,
+          frameColor: '#0f172a',
+        },
+        bodyStartY: 926,
+        bodyLines: wrapLines(
+          '9 tactile, zero-login History Escape Rooms spanning Must Farm, Vindolanda, Tutankhamun, Domesday, Elizabeth, Weimar, Medicine, WW2 & Gold Rush.',
+          47,
+        ),
+        showTrustPill: true,
+      },
+      {
+        eyebrow: 'END-OF-TOPIC OR REVISION • ZERO PREP',
+        titleLines: ['Ciphers, Clues & Locks —', 'Straight in the Browser'],
+        titleSize: 49,
+        titleStartY: 132,
+        imagePanel: {
+          path: path.join(ROOT, 'public/images/battle_of_hastings_bayeux.jpg'),
+          x: 64,
+          y: 280,
+          w: 952,
+          h: 590,
+          frameColor: '#e2e8f0',
+        },
+        bodyStartY: 926,
+        bodyLines: wrapLines(
+          'Run whole-class on the board or solo on tablets with zero student accounts. Designed around genuine historical reasoning, never trivia gimmicks.',
+          47,
+        ),
+      },
+      {
+        eyebrow: '86 TWO-VOICE AUDIO STORIES • 66 UNITS MAPPED',
+        titleLines: ['The Masterpiece Gallery:', 'Zoom Into 86 Artworks'],
+        titleSize: 49,
+        titleStartY: 132,
+        imagePanel: {
+          path: path.join(CAPTURES_UI, 'masterpiece_gallery.png'),
+          x: 64,
+          y: 280,
+          w: 952,
+          h: 590,
+          frameColor: '#0f172a',
+        },
+        bodyStartY: 926,
+        bodyLines: wrapLines(
+          '86 Two-Voice British Studio documentaries guiding students inch by inch through Hogarth, Holbein, Sargent, David, Bayeux, Magna Carta & more.',
+          47,
+        ),
+      },
+      {
+        eyebrow: '100% VERIFIED MUSEUM ARCHIVES • ZERO AI ART',
+        titleLines: ['Real Primary Sources.', 'Real Historian Voices.'],
+        titleSize: 50,
+        titleStartY: 132,
+        imagePanel: {
+          path: path.join(ROOT, 'public/images/armada_portrait.jpg'),
+          x: 64,
+          y: 280,
+          w: 952,
+          h: 590,
+          frameColor: '#090e1c',
+        },
+        bodyStartY: 926,
+        bodyLines: wrapLines(
+          'Every Gallery artwork includes 0.85× / 1× / 1.15× playback speed, live captions, curator background & a free printable 1-page A4 Study Mat.',
+          47,
+        ),
+      },
+      {
+        eyebrow: '100% FREE TO PLAY & LISTEN • ZERO LOGINS',
+        titleLines: ['Try an Escape Room or', 'Gallery Story Tonight'],
+        titleSize: 49,
+        titleStartY: 136,
+        dualPanels: [
+          {
+            path: path.join(CAPTURES_UI, 'escape_rooms_hub.png'),
+            x: 64,
+            y: 274,
+            w: 952,
+            h: 274,
+            frameColor: '#0f172a',
+          },
+          {
+            path: path.join(CAPTURES_UI, 'masterpiece_gallery.png'),
+            x: 64,
+            y: 564,
+            w: 952,
+            h: 274,
+            frameColor: '#0f172a',
+          },
+        ],
+        bodyStartY: 888,
+        bodyLines: wrapLines(
+          'Open free on any classroom board, laptop, tablet, or phone — zero logins, zero ads, and zero cost.',
+          47,
+        ),
+        ctaPill: 'Play & Listen Free: historystep.co.uk/escape-rooms/',
       },
     ],
   },
@@ -740,10 +870,12 @@ const CAROUSELS = [
 
 async function main() {
   fs.mkdirSync(OUT_ROOT, { recursive: true });
-  const legacyDir = path.join(OUT_ROOT, 'carousel_01_real_booklets_not_ai_slop');
-  if (fs.existsSync(legacyDir)) {
-    fs.rmSync(legacyDir, { recursive: true, force: true });
-    console.log('🧹 Removed superseded carousel_01_real_booklets_not_ai_slop');
+  for (const oldName of RETIRED_DIRS) {
+    const oldDir = path.join(OUT_ROOT, oldName);
+    if (fs.existsSync(oldDir)) {
+      fs.rmSync(oldDir, { recursive: true, force: true });
+      console.log(`🧹 Removed retired carousel directory: ${oldName}`);
+    }
   }
   const onlyArg = process.argv.find((a) => a.startsWith('--only='));
   const onlyId = onlyArg ? onlyArg.slice(7).trim() : '';
