@@ -18,14 +18,44 @@
 export const CME_COLOUR_CONFIG = {
   unitId: 'cme_new',
   slug: 'conflict-in-the-middle-east',
-  editionId: 'HS-CRB-CME-COLOUR-80P-V8',
-  versionLabel: 'v8',
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_CME_COLOUR_80P_V8.md',
+  editionId: 'HS-CRB-CME-COLOUR-80P-V9',
+  versionLabel: 'v9',
+  designTheme: 'C',
+  interiorBleed: true,
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_CME_COLOUR_80P_V9.md',
   fileBase: 'HistoryStep-CME-Colour-Active-Recall-KDP',
+  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 60, 61, 62, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80],
+  p2Steps: [
+    [
+      'Part 1 — Visual Pages, 7 Full Maps & Active Studio (Pages 6–31)',
+      'Skim the <b>1915–39 Background Context</b> (p. 6, not examined directly), then master all <b>15 examined colour topic pages</b> — each with a top-right <b>Open Lesson QR</b>, <b>6 Key Terms</b>, <b>Active Revision Studio</b> scrap-paper tasks, <b>Source Audio QRs on every visual</b>, and <b>7 full-page Atlas maps beside their notes</b>. Finish with 14 Treaties (p. 29) &amp; Who&rsquo;s Who (pp. 30–31).',
+    ],
+    [
+      'Part 2 — 15 Facing Active Recall Spreads (Pages 32–61)',
+      'Every spread pairs a <b>Left-Hand 1-Min Recall Key</b> with a matching <b>Right-Hand 1-Min Recall Sheet</b>. Cover the left page (or fold it back), write 3 facts per pillar on the spacious 8.5&nbsp;mm lines — OR scan the top-right <b>1-MIN AUDIO QR</b> and <b>say them out loud</b> — then uncover immediately to check and fix every gap in <b>green pen</b>.',
+    ],
+    [
+      'Part 3 — 80 Quiz Qs, Exam Bank & Fillable Timeline (Pages 62–77)',
+      'Test all <b>80 Quick-Fire Retrieval Questions</b> (pp. 62–69), mark fast with the compact 2-page Answer Key (pp. 70–71), practise the <b>9 Paper 2P Knowledge Stems</b> (p. 73), and complete the <b>4-page Fillable Visual Knowledge Organiser Timeline</b> (pp. 74–77, with the 55-minute Paper 2P Exam Clock).',
+    ],
+  ],
+  backCoverBenefits: [
+    '<b>1. Visual Revision Guide + 7 Full-Page Maps:</b> 15 colour topic pages (+ 1915–39 context) with Open Lesson QRs, 6 Key Terms, Active Revision Studio tasks, Source Audio QRs on every visual, 7 giant maps, 14 key treaties &amp; 16 portraits.',
+    '<b>2. 15 Facing Write-In Recall Spreads:</b> Every left-hand 1-minute recall summary sits opposite a spacious 8.5&nbsp;mm write-in sheet. Cover the left page, write or say key facts aloud using free audio QR codes, then check and fix gaps immediately.',
+    '<b>3. 80 Quiz Questions, Answers &amp; Fillable Timeline:</b> Rapid non-MCQ retrieval questions with a compact 2-page Answer Key, 9 exam-style prompts for your exercise book, a 4-page fillable visual timeline, and a 55-minute exam clock.',
+  ],
   titleOverrides: {
     'images/ks3_cold_war/cw_l2_cameo_truman_portrait_1945.jpg': 'Portrait of President Harry S. Truman (1945)',
     'images/cme_new/hafez_al_assad_1977_nara.jpg': 'President Hafez al-Assad of Syria (1977)',
   },
+  extraCss: `
+body.theme-c .vr-page[data-topic="lesson_0"] .vr-fig img.hero-tall { max-height: 174px !important; }
+body.theme-c .vr-page[data-topic="lesson_0"] .vf-chain { margin-bottom: 7px; }
+body.theme-c .vr-page[data-topic="lesson_0"] .vr-main { margin-bottom: 7px; }
+body.theme-c .vr-page[data-topic="lesson_0"] .vr-col-l { gap: 6px; }
+body.theme-c .vr-page[data-topic="lesson_0"] .vr-sec li { margin-bottom: 2px; line-height: 1.29; }
+body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
+`,
 
   // Combined Title + ": " + Subtitle = 147 chars (strictly <= 148 char desktop-safe target)
   title: 'Conflict in the Middle East: Visual Revision Guide & Active Recall Book',
@@ -585,25 +615,25 @@ export const CME_COLOUR_CONFIG = {
         {
           h: '1 · 1915–1917 — Clashing Wartime Promises',
           b: [
-            '**McMahon–Hussein letters (1915):** Promised Sharif Hussein Arab independence for revolting against the **Ottoman Empire** — vague border wording left Palestine disputed.',
-            '**Sykes–Picot Agreement (May 1916):** Secret Anglo-French pact dividing Ottoman Arab lands into Allied zones; enraged Arabs when revolutionaries exposed it in 1917.',
-            '**Balfour Declaration (2 Nov 1917):** Foreign Secretary Balfour backed a **“national home for the Jewish people”** while Arabs made up over **90%** of Palestine’s population.',
+            '**McMahon–Hussein (1915):** Promised Arab independence vs the **Ottomans**; vague borders left Palestine disputed.',
+            '**Sykes–Picot (May 1916):** Secret UK–France pact carving up Ottoman lands; leaked in 1917, angering Arabs.',
+            '**Balfour Declaration (2 Nov 1917):** Backed a Jewish **“national home”** while Arabs formed **>90%** of Palestine.',
           ],
         },
         {
           h: '2 · 1922–1936 — Mandate & Rising Immigration',
           b: [
-            '**League of Nations Mandate (1922):** After **Allenby entered Jerusalem (Dec 1917)**, Britain governed Palestine with dual duties — preparing self-rule while backing Jewish settlement.',
-            '**Jewish share rose to ~30%:** Fleeing **Nazi persecution** after 1933, immigrants arrived under the **Jewish Agency** (Ben-Gurion), expanding farms, schools, and the **Haganah** militia.',
-            '**Jaffa & Jerusalem riots:** Land sales from **absentee landlords** pushed Arab tenant farmers off land, fuelling deadly communal clashes and Arab fears of becoming a minority.',
+            '**League Mandate (1922):** After **Allenby entered Jerusalem (1917)**, Britain balanced self-rule and Jewish settlement.',
+            '**Jewish share ~30%:** Fleeing **Nazi rule**, arrivals grew the **Jewish Agency** (Ben-Gurion) & **Haganah**.',
+            '**Jaffa & Jerusalem riots:** **Absentee landlord** sales displaced Arab tenants, fuelling deadly clashes.',
           ],
         },
         {
           h: '3 · 1936–1939 — Arab Revolt & 1939 White Paper',
           b: [
-            '**Arab Revolt (1936–39):** Led by **Haj Amin al-Husseini** — six-month strike and attacks on **IPC oil pipelines**; crushed by **20,000** British troops.',
-            '**Peel Commission (1937):** First British partition proposal — rejected by Palestinian Arab leaders who opposed dividing the country.',
-            '**1939 White Paper:** Fearing war with Germany, Britain capped Jewish entry at **75,000** over five years and promised Arab-majority statehood within ten — alienating **both sides**.',
+            '**Arab Revolt (1936–39):** **Haj Amin al-Husseini** led strikes & **IPC** attacks; crushed by **20,000** UK troops.',
+            '**Peel Commission (1937):** First partition plan — rejected by Arab leaders opposing division.',
+            '**1939 White Paper:** Capped Jewish entry at **75,000** over 5 yrs — alienating **both sides**.',
           ],
         },
       ],
@@ -624,8 +654,13 @@ export const CME_COLOUR_CONFIG = {
         'Britain lost trust of Arabs and Zionists alike, making its 1945–48 exit chaotic and violent (→ p. 7).',
       ],
       figures: [['Arthur Balfour', 'UK Foreign Sec.; 1917 letter'], ['Sharif Hussein', 'Led 1916 Arab Revolt'], ['Haj Amin al-Husseini', 'Grand Mufti; Revolt leader']],
-      terms: [['Mandate', 'League rule over ex-Ottoman land'], ['Zionism', 'Jewish homeland movement'], ['White Paper', 'Official UK policy limit'], ['Arab Revolt', '1936–39 strike & uprising']],
+      terms: [['Mandate', 'League rule over ex-Ottoman land'], ['Zionism', 'Jewish homeland movement'], ['White Paper', 'Official UK policy limit'], ['Arab Revolt', '1936–39 strike & uprising'], ['Balfour Dec.', '1917 Jewish homeland letter'], ['Sykes–Picot', '1916 UK–France land pact']],
       stats: [['3', 'clashing WW1 pledges'], ['~30%', 'Jewish share by 1939'], ['75,000', '1939 immigration cap']],
+      studio: [
+        ['1 · Sketch', 'pencil', '3 Clashing Pledges Map', 'Draw a quick triangle linking **McMahon (1915)**, **Sykes–Picot (1916)** & **Balfour (1917)** with one key promise per line.', '**Check:** >90% Arab pop. (1917)'],
+        ['2 · Speak Aloud', 'speech', 'Why Both Sides Clashed', 'Cover the page and explain aloud in 45 seconds why **1939’s White Paper** left both Zionist and Arab leaders angry.', '**Include:** 75,000 entry cap'],
+        ['3 · Judge', 'scale', 'Root of the Conflict', 'Write 2 sentences explaining how competing **wartime promises** made Britain’s post-1945 exit hard to resolve peacefully.', '**Check:** Peel Plan (1937)'],
+      ],
       imgs: [
         { src: 'images/cme_balfour_declaration_1917.jpg', cap: 'Balfour Declaration, **2 Nov 1917** (full original text)' },
       ],
@@ -649,25 +684,25 @@ export const CME_COLOUR_CONFIG = {
         {
           h: '1 · 1945–1946 — Clashing Demands & Militia Attacks',
           b: [
-            '**Conflicting demands:** Zionists urged immediate statehood for **250,000** Holocaust survivors; Palestinian Arabs rejected further migration while forming the **two-thirds majority**. Britain’s post-war government kept the **1,500/month** cap.',
-            '**100,000 British troops:** Haganah, **Irgun** (Begin) & **Lehi (Stern Gang)** formed a **United Resistance Movement** (Oct 1945), sabotaging railways and forts. **Operation Agatha (Jun 1946)** arrested ~2,700 Jews.',
-            '**King David Hotel bombing (22 Jul 1946):** Irgun bombed Britain’s Jerusalem HQ, killing **91 people** (Britons, Arabs & Jews) — drove officials into barbed-wire security compounds.',
+            '**Conflicting demands:** Zionists sought statehood for **250,000** Holocaust survivors; the **two-thirds Arab majority** opposed migration. Britain kept the **1,500/month** cap.',
+            '**100,000 British troops:** Haganah, **Irgun** (Begin) & **Lehi (Stern Gang)** attacked rails (**United Resistance**, Oct 45); **Op. Agatha (Jun 46)** arrested ~2,700.',
+            '**King David Hotel (22 Jul 1946):** Irgun bombed Britain’s Jerusalem HQ, killing **91** — forcing officials behind barbed-wire compounds.',
           ],
         },
         {
           h: '2 · JULY 1947 — Sergeants Affair & SS Exodus',
           b: [
-            '**2 sergeants hanged:** In July 1947, Irgun executed **Sergeants Clifford Martin & Mervyn Paice**, rigging one body with a mine — sparking fury across the British public.',
-            '**SS Exodus (Jul 1947):** Royal Navy intercepted **4,500** Holocaust survivors and forced them back to **Hamburg** in Germany, causing global outrage on film.',
-            '**Post-war debt crisis:** By 1947 Britain faced bread rationing and billions in war debt; Attlee’s cabinet decided policing Palestine was unaffordable.',
+            '**2 sergeants hanged:** Irgun executed **Martin & Paice** (booby-trapping a body), sparking UK public fury.',
+            '**SS Exodus (Jul 1947):** Royal Navy returned **4,500** survivors to **Hamburg** on film — global outrage.',
+            '**Post-war debt crisis:** Bread rationing & billions in debt convinced Attlee’s cabinet policing Palestine was unaffordable.',
           ],
         },
         {
           h: '3 · NOV 1947 — UN Partition Resolution 181',
           b: [
-            '**Handed to UN (Feb 1947):** Unable to reconcile rival demands, Britain referred Palestine to the UN; **UNSCOP** recommended partition into two states.',
-            '**Two-state UN plan (29 Nov 1947):** **Res. 181** passed **33–13** — **56%** Jewish state, **43%** Arab state, and **Jerusalem under international control**.',
-            '**Civil war broke out:** The Jewish Agency accepted; the **Arab Higher Committee** rejected giving over half the land to one-third of the people. Fighting erupted instantly.',
+            '**Handed to UN (Feb 1947):** Britain referred Palestine to the UN; **UNSCOP** proposed two-state partition.',
+            '**Res. 181 (29 Nov 1947):** Passed **33–13** — **56%** Jewish state, **43%** Arab state, **international Jerusalem**.',
+            '**Civil war broke out:** Jewish Agency accepted; **Arab Higher Committee** rejected giving >50% to one-third. Fighting began instantly.',
           ],
         },
       ],
@@ -688,8 +723,13 @@ export const CME_COLOUR_CONFIG = {
         'Res. 181 ended British rule in May 1948 but triggered immediate civil war and regional invasion (→ p. 9).',
       ],
       figures: [['Harry S. Truman', 'US Pres.; urged 100k visas'], ['Menachem Begin', 'Irgun leader (King David)'], ['David Ben-Gurion', 'Jewish Agency leader']],
-      terms: [['Irgun / Stern Gang', 'Radical Zionist militias (Lehi)'], ['UNSCOP', 'UN Palestine committee'], ['Partition', 'Dividing land into 2 states'], ['Jewish Agency', 'Main Zionist governing body']],
+      terms: [['Irgun / Stern Gang', 'Radical militias (Lehi)'], ['UNSCOP', 'UN Palestine committee'], ['Partition', 'Dividing land into 2 states'], ['Jewish Agency', 'Zionist governing body'], ['White Paper', '1939 1,500/month cap'], ['Res. 181', '1947 UN partition vote']],
       stats: [['91', 'killed, King David Hotel'], ['100,000', 'British troops tied down'], ['56%', 'Jewish share in Res. 181']],
+      studio: [
+        ['1 · Sketch', 'pencil', '1945–47 Exit Chain', 'Draw 4 arrow boxes showing **1,500 cap → King David (91) → SS Exodus & Sergeants → UN Res. 181** with exact dates.', '**Check:** 33–13 UN vote'],
+        ['2 · Speak Aloud', 'speech', 'Why Britain Left', 'Cover the page and give **3 separate reasons** aloud why Britain handed Palestine to the UN in February 1947.', '**Include:** UK war debt & troops'],
+        ['3 · Judge', 'scale', 'Weigh Partition Reactions', 'Write 2 balanced sentences comparing why the **Jewish Agency** accepted Res. 181 and the **Arab Higher Committee** rejected it.', '**Check:** 56% / 43% split'],
+      ],
       mapRef: { page: 8, label: 'UN Partition Plan (Res. 181)' },
       imgs: [
         { src: 'units/cme_new/assets/king_david_ruins.png', cap: 'King David Hotel ruins, **July 1946**' },
@@ -753,8 +793,13 @@ export const CME_COLOUR_CONFIG = {
         'Armistices ended fighting but locked in **unresolved borders and refugees** (→ p. 10).',
       ],
       figures: [['David Ben-Gurion', 'Declared state; unified IDF'], ['Count Bernadotte', 'UN mediator, killed Sep 48'], ['King Abdullah I', 'Arab Legion took Old City']],
-      terms: [['IDF', 'Unified Israeli army (1948)'], ['Armistice', 'Ceasefire line, not peace'], ['Arab Legion', 'Jordan’s trained army'], ['First Truce', 'June 48 ceasefire & rearm']],
+      terms: [['IDF', 'Unified Israeli army (1948)'], ['Armistice', 'Ceasefire line, not peace'], ['Arab Legion', 'Jordan’s trained army'], ['First Truce', 'June 48 ceasefire & rearm'], ['Haganah', 'Main Zionist defence force'], ['Burma Road', 'Bypass supplying W. Jerusalem']],
       stats: [['5', 'invading Arab armies'], ['4 wks', 'June 1948 UN truce'], ['4', '1949 armistice deals']],
+      studio: [
+        ['1 · Sketch', 'pencil', 'Truce Turning-Point Bar', 'Sketch a timeline split at **11 June 1948**. Note **2 Israeli shortages** before the truce and **2 gains** after it.', '**Check:** Czech arms & IDF'],
+        ['2 · Speak Aloud', 'speech', 'How the IDF Won', 'Cover the page and explain aloud in 45 seconds why **5 invading Arab armies** failed to defeat the newly declared state.', '**Include:** Unified command'],
+        ['3 · Judge', 'scale', 'Armistice vs Peace', 'Write 2 sentences explaining why the **4 armistice deals (1949)** halted fighting without resolving long-term disputes.', '**Check:** Green Line borders'],
+      ],
       imgs: [
         { src: 'images/cme_bengurion_declaration_1948.jpg', cap: 'Declaration of Israel, **14 May 1948**' },
       ],
@@ -817,8 +862,13 @@ export const CME_COLOUR_CONFIG = {
         'No peace treaties left Egypt’s **Suez blockade** and border raids pushing directly toward **1956** (→ p. 12).',
       ],
       figures: [['King Abdullah I', 'Annexed West Bank (1950)'], ['David Ben-Gurion', 'Passed Law of Return'], ['Gamal Abdel Nasser', '1952 Free Officers leader']],
-      terms: [['al-Nakba', '“Catastrophe” — 1948 flight'], ['UNRWA', 'UN refugee relief agency'], ['Green Line', '1949 ceasefire boundary'], ['Law of Return', '1950 Jewish immigration law']],
+      terms: [['al-Nakba', '“Catastrophe” — 1948 flight'], ['UNRWA', 'UN refugee relief agency'], ['Green Line', '1949 ceasefire boundary'], ['Law of Return', '1950 Jewish immigration law'], ['Res. 194', '1948 refugee return call'], ['Fedayeen', 'Cross-border Arab raiders']],
       stats: [['~700k', 'Palestinian refugees'], ['78%', 'Mandate land held by Israel'], ['$100m', 'early US Export-Import loan']],
+      studio: [
+        ['1 · Sketch', 'pencil', '1949 Land & People Split', 'Draw 3 columns on scrap paper: **Israel (78%)**, **Jordan (West Bank)** & **Egypt (Gaza)** with one key fact under each.', '**Check:** ~700k refugees'],
+        ['2 · Speak Aloud', 'speech', 'Two 1948 Experiences', 'Explain aloud why Israelis recall **growth & Law of Return** while Palestinians remember **al-Nakba & UNRWA camps**.', '**Include:** Res. 194 dispute'],
+        ['3 · Judge', 'scale', 'Link to 1955–56', 'Write 2 sentences explaining how **unresolved refugees** and the **Suez blockade** fed tension between Israel and Egypt.', '**Check:** Free Officers (1952)'],
+      ],
       mapRef: { page: 11, label: '1949 Armistice Lines (Green Line)' },
       imgs: [
         { src: 'images/cme_palestinian_refugees_1948.jpg', cap: 'Palestinian refugees, **1948**' },
@@ -882,8 +932,13 @@ export const CME_COLOUR_CONFIG = {
         '**UNEF removal & Tiran closure** eleven years later became the direct spark for **June 1967** (→ p. 15).',
       ],
       figures: [['Gamal Abdel Nasser', 'Pan-Arab hero; UAR 1958'], ['Sir Anthony Eden', 'UK PM; resigned Jan 1957'], ['Dwight Eisenhower', 'US Pres.; halted invasion']],
-      terms: [['Nationalise', 'State takes over a company'], ['UNEF', 'UN Sinai buffer force'], ['UAR', 'Egypt–Syria union (1958–61)'], ['Sèvres Protocol', 'Secret 1956 invasion pact']],
+      terms: [['Nationalise', 'State takes over a company'], ['UNEF', 'UN Sinai buffer force'], ['UAR', 'Egypt–Syria union (1958–61)'], ['Sèvres Protocol', 'Secret 1956 invasion pact'], ['Aswan Dam', 'Egyptian Nile power project'], ['Gaza Raid', '1955 Israeli strike on Egypt']],
       stats: [['38', 'killed in 1955 Gaza Raid'], ['10 yrs', 'UNEF buffer (1957–67)'], ['1958', 'UAR formed (Egypt–Syria)']],
+      studio: [
+        ['1 · Sketch', 'pencil', 'Suez Escalation Ladder', 'Sketch 4 rising rungs: **Gaza Raid (Feb 55) → Czech arms → Aswan cut → Canal seized (Jul 56)**, adding Sèvres at the top.', '**Check:** Port Said (Nov 56)'],
+        ['2 · Speak Aloud', 'speech', 'Military Loss, Political Win', 'Cover the page and explain aloud why **Nasser emerged stronger** even though Britain, France & Israel invaded Sinai.', '**Include:** US loan pressure'],
+        ['3 · Judge', 'scale', 'Winners & Losers (1956)', 'Write 2 sentences comparing Suez’s impact on **British/French power** versus **US, Soviet & Egyptian influence**.', '**Check:** UNEF & UAR (1958)'],
+      ],
       mapRef: { page: 13, label: 'Suez Crisis Campaign (1956)' },
       imgs: [
         { src: 'images/cme_port_said_british_troops_1956.jpg', cap: 'British troops in **Port Said, Nov 1956**' },
@@ -947,8 +1002,13 @@ export const CME_COLOUR_CONFIG = {
         '**7 April 1967** publicly shamed Syria and put **Nasser’s leadership** on trial across the Arab world (→ p. 15).',
       ],
       figures: [['Ahmad Shukeiri', 'First PLO Chairman (1964)'], ['Levi Eshkol', 'Israeli PM 1963–69'], ['King Hussein', 'Pressured after Samu (1966)']],
-      terms: [['PLO', 'Palestine Liberation Org.'], ['Fatah', 'Arafat’s armed movement'], ['DMZ', 'Demilitarised border zone'], ['Water Carrier', '1964 Jordan River pipeline']],
+      terms: [['PLO', 'Palestine Liberation Org.'], ['Fatah', 'Arafat’s armed movement'], ['DMZ', 'Demilitarised border zone'], ['Water Carrier', '1964 Jordan River pipeline'], ['Cairo Summit', 'Jan 1964 Arab League meet'], ['Samu Raid', 'Nov 1966 West Bank strike']],
       stats: [['1964', 'Cairo Summit & PLO'], ['100+', 'homes destroyed at Samu'], ['6', 'Syrian MiGs lost (7 Apr)']],
+      studio: [
+        ['1 · Sketch', 'pencil', '1964–67 Pressure Map', 'Sketch **Jordan River, West Bank & Golan** as 3 dots. Link **Water Carrier, Samu Raid & 7 Apr MiGs** to each dot.', '**Check:** 1966 Syria–Egypt pact'],
+        ['2 · Speak Aloud', 'speech', 'Fatah’s Strategy', 'Explain aloud in 40 seconds how **PLO founding (1964)** and **Fatah raids (1965)** shifted Arab politics before 1967.', '**Include:** Ahmad Shukeiri'],
+        ['3 · Judge', 'scale', 'Main 1964–67 Spark', 'Write 2 sentences judging whether **water disputes** or **border raids** raised tension more before May 1967.', '**Check:** 6 Syrian MiGs'],
+      ],
       imgs: [
         { src: 'images/cme_cairo_summit_1964.jpg', cap: 'Arab leaders at **Cairo Summit, Jan 1964**' },
       ],
@@ -1011,8 +1071,13 @@ export const CME_COLOUR_CONFIG = {
         'By **1 June 1967**, Israel’s cabinet believed waiting risked destruction and economic collapse (→ p. 16).',
       ],
       figures: [['Gamal Abdel Nasser', 'Closed Tiran; expelled UNEF'], ['Lyndon B. Johnson', 'US Pres.; naval plan stalled'], ['Moshe Dayan', 'Joined cabinet 1 June']],
-      terms: [['Straits of Tiran', 'Sea choke-point to Eilat'], ['Pre-emptive', 'Striking first to avert attack'], ['Brinkmanship', 'Pushing risk near war'], ['Chokepoint', 'Narrow vital sea lane']],
+      terms: [['Straits of Tiran', 'Sea choke-point to Eilat'], ['Pre-emptive', 'Striking first to avert attack'], ['Brinkmanship', 'Pushing risk near war'], ['Chokepoint', 'Narrow vital sea lane'], ['UNEF', 'UN Sinai buffer force'], ['Unity cabinet', '1967 Israeli war coalition']],
       stats: [['100k', 'Egyptian troops in Sinai'], ['~15 km', 'Israel’s narrowest waist'], ['22 May', 'Tiran red line crossed']],
+      studio: [
+        ['1 · Sketch', 'pencil', '19-Day May Spiral', 'Draw a 4-box chain across **13 May → 16 May → 22 May → 1 June 1967**, labelling the trigger inside each box.', '**Check:** False USSR report'],
+        ['2 · Speak Aloud', 'speech', 'Why Wait Felt Risky', 'Cover the page and explain aloud why **closing Tiran** and **Jordan’s 30 May pact** pushed Israel toward pre-emptive war.', '**Include:** Oil to Eilat'],
+        ['3 · Judge', 'scale', 'Deterrence or Gamble?', 'Write 2 balanced sentences weighing whether **Nasser** intended full war or got trapped by his own May brinkmanship.', '**Check:** Dayan (1 Jun 1967)'],
+      ],
       imgs: [
         { src: 'images/cme_lbj_eban_white_house_may_1967.jpg', cap: 'Johnson & Abba Eban, **White House, May 1967**' },
       ],
@@ -1075,8 +1140,13 @@ export const CME_COLOUR_CONFIG = {
         'Discredited Arab states, pushing Palestinians to take charge of their own movement (→ p. 19).',
       ],
       figures: [['Yitzhak Rabin', 'IDF Chief of Staff (1967)'], ['Ariel Sharon', 'Sinai armoured commander'], ['Abdel Hakim Amer', 'Egyptian military chief']],
-      terms: [['Air supremacy', 'Total control of the skies'], ['al-Naksa', '“Setback” — 1967 defeat'], ['Buffer zone', 'Land protecting borders'], ['Occupied areas', '5 regions held post-1967']],
+      terms: [['Air supremacy', 'Total control of the skies'], ['al-Naksa', '“Setback” — 1967 defeat'], ['Buffer zone', 'Land protecting borders'], ['Occupied areas', '5 regions held post-1967'], ['Operation Focus', '5 Jun 67 pre-emptive strike'], ['Khartoum 3 Nos', 'No peace, recog. or talks']],
       stats: [['300+', 'Arab jets lost, Day 1'], ['×3½', 'Israeli-held land area'], ['~20k', 'Arab dead (~800 Israeli)']],
+      studio: [
+        ['1 · Sketch', 'pencil', '5 Captured Areas Check', 'Draw a simple compass cross and label **Sinai, Gaza, West Bank, East Jerusalem & Golan** with the capture date.', '**Check:** 5–10 June 1967'],
+        ['2 · Speak Aloud', 'speech', 'Operation Focus Impact', 'Explain aloud in 40 seconds how Israel’s **Day 1 air strike** decided ground fighting across three separate fronts.', '**Include:** 300+ jets lost'],
+        ['3 · Judge', 'scale', 'Aftershock of Victory', 'Write 2 sentences explaining why **winning in six days** created both Israeli security confidence and **long-term occupation**.', '**Check:** Khartoum (Sept 67)'],
+      ],
       mapRef: { page: 17, label: 'Six-Day War Territory (June 1967)' },
       imgs: [
         { src: 'images/cme_paratroopers_western_wall_1967.jpg', cap: 'Paratroopers at the **Western Wall, 7 Jun 1967**' },
@@ -1140,8 +1210,13 @@ export const CME_COLOUR_CONFIG = {
         '**Settlements** steadily shrunk the land left for any future Palestinian state (→ pp. 26–27).',
       ],
       figures: [['Levi Eshkol', 'Israeli PM; East Jerusalem'], ['Yigal Allon', 'Security settlement plan'], ['Gamal Abdel Nasser', 'Khartoum “Three Nos”']],
-      terms: [['Land for peace', 'Core Res. 242 principle'], ['Settlement', 'Civilian town in OT'], ['Bar-Lev Line', 'Suez concrete/sand forts'], ['Khartoum “3 Nos”', 'No peace/recog./talks (67)']],
+      terms: [['Land for peace', 'Core Res. 242 principle'], ['Settlement', 'Civilian town in OT'], ['Bar-Lev Line', 'Suez concrete/sand forts'], ['Khartoum “3 Nos”', 'No peace/recog./talks (67)'], ['Allon Plan', 'Jordan Valley buffer map'], ['Gush Emunim', 'Religious settler movement']],
       stats: [['242', 'Nov 1967 UN Resolution'], ['20 m', 'Bar-Lev sand rampart'], ['1968', 'US Phantom jet sales']],
+      studio: [
+        ['1 · Sketch', 'pencil', 'Missing “The” Split Box', 'Draw 2 boxes side by side: **English (“from territories”)** vs **French (“des territoires”)** — note how each side read it.', '**Check:** 22 Nov 1967'],
+        ['2 · Speak Aloud', 'speech', 'Why Jarring Failed', 'Cover the page and give **3 reasons** aloud why Res. 242 could not bring a peace deal between 1967 and 1971.', '**Include:** PLO rejected 242'],
+        ['3 · Judge', 'scale', 'Facts on the Ground', 'Write 2 sentences explaining how **early settlements** and the **Bar-Lev Line** changed diplomatic choices after 1967.', '**Check:** Kfar Etzion (Sep 67)'],
+      ],
       imgs: [
         { src: 'images/cme_plate_kfar_etzion_settlement_1967.jpg', cap: '**Kfar Etzion** settlement, **Sept 1967**' },
       ],
@@ -1204,8 +1279,13 @@ export const CME_COLOUR_CONFIG = {
         '**Munich** gave global publicity at a steep cost — Western nations labelled the PLO terrorists until **1988**.',
       ],
       figures: [['Yasser Arafat', 'Fatah & PLO Chair (1969)'], ['George Habash', 'PFLP Marxist leader'], ['King Hussein', 'Expelled PLO (1970–71)']],
-      terms: [['PFLP', 'Radical Marxist faction'], ['Hijacking', 'Seizing aircraft for leverage'], ['Black Sept.', '1970 war; later terror cell'], ['Fatahland', 'PLO bases, south Lebanon']],
+      terms: [['PFLP', 'Radical Marxist faction'], ['Hijacking', 'Seizing aircraft for leverage'], ['Black Sept.', '1970 war; later terror cell'], ['Fatahland', 'PLO bases, south Lebanon'], ['Karameh', 'Mar 1968 Fatah clash'], ['Wrath of God', 'Israeli post-Munich reprisals']],
       stats: [['~3,000', 'killed, Black September'], ['11', 'Israelis killed at Munich'], ['900M', 'global TV audience (1972)']],
+      studio: [
+        ['1 · Sketch', 'pencil', 'PLO Route: 1968–72', 'Draw a 3-stop arrow line: **Karameh (Jordan, 68) → Black Sept (70) → Beirut & Munich (71–72)** with one result each.', '**Check:** State within state'],
+        ['2 · Speak Aloud', 'speech', 'Publicity vs Backlash', 'Cover the page and explain aloud how **hijacks and Munich** brought global attention while damaging Western backing.', '**Include:** 900M TV viewers'],
+        ['3 · Judge', 'scale', 'Consequence of Sept 1970', 'Write 2 sentences explaining why the **expulsion of the PLO from Jordan** changed Lebanon’s stability across the 1970s.', '**Check:** Fatahland bases'],
+      ],
       imgs: [
         { src: 'images/cme_karameh_battle_1968.jpg', cap: 'Aftermath of **Karameh, Mar 1968**' },
       ],
@@ -1268,8 +1348,13 @@ export const CME_COLOUR_CONFIG = {
         'Mobile SAMs and anti-tank weapons directly broke Israel’s **1967-era assumptions** in **October 1973** (→ p. 21).',
       ],
       figures: [['Anwar Sadat', 'Egypt Pres. from Sept 1970'], ['Golda Meir', 'Rejected 1971 pullback bid'], ['Leonid Brezhnev', 'Sent SAMs; urged caution']],
-      terms: [['Attrition', 'Wearing down an enemy'], ['SAM', 'Surface-to-air missile'], ['Détente', 'US–USSR tension easing'], ['Rogers Plan', '1970 US 90-day truce']],
+      terms: [['Attrition', 'Wearing down an enemy'], ['SAM', 'Surface-to-air missile'], ['Détente', 'US–USSR tension easing'], ['Rogers Plan', '1970 US 90-day truce'], ['Bar-Lev Line', 'Suez sand/bunker forts'], ['Khartoum aid', 'Gulf funds backing Egypt']],
       stats: [['17 mo', 'War of Attrition (69–70)'], ['15,000', 'Soviets expelled (1972)'], ['1971', 'rejected peace feeler']],
+      studio: [
+        ['1 · Sketch', 'pencil', 'Sadat’s 3-Step Pivot', 'Sketch 3 boxes: **1971 peace offer rejected → Jul 72 Soviets out → 1972–73 Arab pact**, adding one motive beneath each.', '**Check:** Limited war goal'],
+        ['2 · Speak Aloud', 'speech', 'Why Expel Moscow?', 'Cover the page and explain aloud why **Sadat sent 15,000 Soviet advisers home** before launching war in 1973.', '**Include:** Détente caution'],
+        ['3 · Judge', 'scale', 'Missed 1971 Opening?', 'Write 2 balanced sentences comparing **Golda Meir’s security caution** with **Sadat’s economic pressure** in 1971.', '**Check:** Lost canal tolls'],
+      ],
       imgs: [
         { src: 'units/cme_new/assets/cme_bar_lev_line_fortifications_1970.jpg', cap: 'Israeli **Bar-Lev Line** bunker, **1970**' },
       ],
@@ -1332,8 +1417,13 @@ export const CME_COLOUR_CONFIG = {
         'Superpower nuclear danger (**DEFCON 3**) and **×4 oil prices** forced the **USA** to take direct charge of mediation.',
       ],
       figures: [['Anwar Sadat', 'Launched limited war'], ['Henry Kissinger', 'Coordinated US airlift & truce'], ['Golda Meir', 'Resigned after 1974 report']],
-      terms: [['OAPEC', 'Arab oil export group'], ['DEFCON 3', 'High US nuclear readiness'], ['Kilometre 101', 'First direct Egypt–Israel talks'], ['Res. 338', '1973 ceasefire invoking 242']],
+      terms: [['OAPEC', 'Arab oil export group'], ['DEFCON 3', 'High US nuclear readiness'], ['Kilometre 101', 'First direct Egypt–Israel talks'], ['Res. 338', '1973 ceasefire invoking 242'], ['Nickel Grass', '1973 US arms airlift'], ['Agranat Report', 'Israeli 1973 war inquiry']],
       stats: [['22k t', 'US airlifted supplies'], ['×4', 'oil price surge (1973–74)'], ['~2,600', 'Israeli soldiers killed']],
+      studio: [
+        ['1 · Sketch', 'pencil', 'Dual-Front 1973 Sketch', 'Draw a quick T-sketch showing **Suez (80k crossing)** on the left and **Golan (1,400 tanks)** at the top, plus **US airlift**.', '**Check:** Water turbines'],
+        ['2 · Speak Aloud', 'speech', 'Why 1973 Unlocked Peace', 'Explain aloud in 45 seconds how **DEFCON 3**, **×4 oil prices** & **restored Arab pride** shifted both superpowers.', '**Include:** Res. 338 (22 Oct)'],
+        ['3 · Judge', 'scale', 'Biggest 1973 Impact', 'Write 2 sentences judging whether **military shock** or the **OAPEC oil weapon** mattered more for 1974–79 talks.', '**Check:** Agranat Report'],
+      ],
       mapRef: { page: 22, label: 'Yom Kippur War Fronts (Oct 1973)' },
       imgs: [
         { src: 'images/cme_egyptians_crossing_suez_1973.jpg', cap: 'Egyptian crossing of **Suez, 6 Oct 1973**' },
@@ -1397,8 +1487,13 @@ export const CME_COLOUR_CONFIG = {
         'Leaving the **Palestinian issue unresolved** fed anger in Lebanon and the occupied territories (→ pp. 24–26).',
       ],
       figures: [['Henry Kissinger', 'Step-by-step shuttle broker'], ['Jimmy Carter', 'Hosted 13-day summit'], ['Menachem Begin', 'Likud PM; gave back Sinai']],
-      terms: [['Shuttle diplomacy', 'Mediator flying between sides'], ['Knesset', 'Israeli parliament'], ['Autonomy', 'Limited local self-rule'], ['Sinai I & II', '1974–75 pullback deals']],
+      terms: [['Shuttle diplomacy', 'Mediator flying between sides'], ['Knesset', 'Israeli parliament'], ['Autonomy', 'Limited local self-rule'], ['Sinai I & II', '1974–75 pullback deals'], ['Camp David', '1978 US-hosted peace talks'], ['Yamit', 'Sinai town cleared in 1982']],
       stats: [['13 days', 'Camp David talks (1978)'], ['10 yrs', 'Egypt out of Arab League'], ['1979', 'Treaty of Washington']],
+      studio: [
+        ['1 · Sketch', 'pencil', '1974–79 Peace Staircase', 'Draw 4 steps up: **Sinai I/II (74–75) → Jerusalem (77) → Camp David (78) → Treaty (79)**, noting one key concession.', '**Check:** Suez reopened (75)'],
+        ['2 · Speak Aloud', 'speech', 'Why Sadat Took the Risk', 'Cover the page and list **2 reasons Sadat flew to Jerusalem** and **2 reactions** from Arab states and Palestinians.', '**Include:** Bread riots (Jan 77)'],
+        ['3 · Judge', 'scale', 'Success or Incomplete?', 'Write 2 balanced sentences judging how far **1979’s Treaty** succeeded given **Framework 2** stalled on autonomy.', '**Check:** Oct 1981 murder'],
+      ],
       imgs: [
         { src: 'images/cme_treaty_triple_handshake_1979.jpg', cap: 'Treaty handshake, **26 Mar 1979**' },
       ],
@@ -1461,8 +1556,13 @@ export const CME_COLOUR_CONFIG = {
         'Shattered Israeli unity over “wars of choice” and triggered the rise of **Hezbollah**.',
       ],
       figures: [['Ariel Sharon', 'Led 1982 invasion; quit 83'], ['Philip Habib', 'US envoy; Beirut evacuation'], ['Yasser Arafat', 'UN speech 74; Tunis 82']],
-      terms: [['UNIFIL', 'UN south Lebanon force'], ['Phalange', 'Christian Lebanese militia'], ['Hezbollah', 'Shia armed group (1982+)'], ['Kahan Report', '1983 Sabra/Shatila inquiry']],
+      terms: [['UNIFIL', 'UN south Lebanon force'], ['Phalange', 'Christian Lebanese militia'], ['Hezbollah', 'Shia armed group (1982+)'], ['Kahan Report', '1983 Sabra/Shatila inquiry'], ['Peace for Galilee', 'Jun 1982 Lebanon invasion'], ['Cairo Accord', '1969 pact allowing PLO bases']],
       stats: [['~14k', 'PLO sent to Tunis (1982)'], ['400k', 'Israeli protesters (1982)'], ['800–3.5k', 'Sabra & Shatila toll']],
+      studio: [
+        ['1 · Sketch', 'pencil', '1974–85 Cause Chain', 'Sketch **UN speech (74) → Fatahland → 1982 invasion → Tunis & Hezbollah** — circle the point Israel’s protest peaked.', '**Check:** 400,000 Tel Aviv'],
+        ['2 · Speak Aloud', 'speech', 'Did 1982 Meet Its Goals?', 'Cover the page and explain aloud one **short-term Israeli gain** and two **unintended outcomes** of entering Beirut.', '**Include:** Kahan Report (83)'],
+        ['3 · Judge', 'scale', 'Shift Inside the PLO', 'Write 2 sentences explaining how **exile in distant Tunis** changed the PLO’s options heading toward 1987–88.', '**Check:** ~14,000 evacuated'],
+      ],
       mapRef: { page: 25, label: 'Lebanon Invasion (June 1982)' },
       imgs: [
         { src: 'images/upgraded/gcse-cw-cme/cme_l10_us_marines_beirut_1983.jpg', cap: 'Peacekeepers in **Beirut, 1982–83**' },
@@ -1526,8 +1626,13 @@ export const CME_COLOUR_CONFIG = {
         '**Arafat’s Dec 1988 speech** directly unlocked US engagement and the **1990s peace process** (→ p. 27).',
       ],
       figures: [['Sheikh Ahmed Yassin', 'Founded Hamas (Dec 1987)'], ['Yitzhak Rabin', 'Directed “Iron Fist”'], ['King Hussein', 'Dropped West Bank claim']],
-      terms: [['Intifada', '“Shaking off” — uprising'], ['UNLU', 'Local protest leadership'], ['Hamas', 'Islamist PLO rival (1987)'], ['Iron Fist', 'Tough IDF riot policing']],
+      terms: [['Intifada', '“Shaking off” — uprising'], ['UNLU', 'Local protest leadership'], ['Hamas', 'Islamist PLO rival (1987)'], ['Iron Fist', 'Tough IDF riot policing'], ['Geneva 1988', 'Arafat backs Res. 242'], ['Two-state goal', 'Israel & Palestine side-by-side']],
       stats: [['~1,200', 'Palestinians killed'], ['~160', 'Israelis killed'], ['80+', 'states backed Palestine (89)']],
+      studio: [
+        ['1 · Sketch', 'pencil', 'Two-Track 1987–88 Split', 'Draw 2 branches from **Dec 1987**: top = **local protests & Hamas**, bottom = **Jordan exit → Geneva UN (Dec 88)**.', '**Check:** US–PLO talks open'],
+        ['2 · Speak Aloud', 'speech', 'Why TV Mattered', 'Cover the page and explain aloud how **nightly Intifada footage** changed attitudes inside Israel and the USA.', '**Include:** Strikes & boycotts'],
+        ['3 · Judge', 'scale', 'Most Important 1988 Shift', 'Write 2 sentences judging why **Arafat’s Geneva speech** mattered for moving from stalemate toward Madrid and Oslo.', '**Check:** Res. 242 accepted'],
+      ],
       imgs: [
         { src: 'units/cme_new/assets/cme_intifada_gaza_dec1987_sharir.jpg', cap: 'First Intifada in **Gaza, Dec 1987**' },
       ],
@@ -1590,8 +1695,13 @@ export const CME_COLOUR_CONFIG = {
         'Extremists on **both sides** destroyed trust, culminating in **Rabin’s murder** just weeks after Oslo II.',
       ],
       figures: [['Yitzhak Rabin', 'Signed Oslo; shot Nov 95'], ['Shimon Peres', 'Oslo architect (Nobel 94)'], ['Bill Clinton', 'Hosted 1993 & 1995 signings']],
-      terms: [['Mutual recog.', 'Each accepts the other’s right'], ['PNA', 'Palestinian Authority (1994)'], ['Final status', '4 deferred core issues'], ['Areas A, B & C', 'Oslo II West Bank split']],
+      terms: [['Mutual recog.', 'Each accepts the other’s right'], ['PNA', 'Palestinian Authority (1994)'], ['Final status', '4 deferred core issues'], ['Areas A, B & C', 'Oslo II West Bank split'], ['Wadi Araba', '1994 Israel–Jordan treaty'], ['Madrid (1991)', 'First public peace talks']],
       stats: [['14', 'secret Oslo rounds'], ['~60%', 'West Bank in Area C'], ['4 Nov 95', 'Rabin assassinated']],
+      studio: [
+        ['1 · Sketch', 'pencil', 'Areas A, B & C Diagram', 'Draw 3 quick boxes for **Area A (PA), B (shared) & C (~60% Israel)**, then list the **4 deferred final-status issues**.', '**Check:** Sep 1995 Oslo II'],
+        ['2 · Speak Aloud', 'speech', 'Why Both Sides Met (1993)', 'Cover the page and explain aloud how the **Cold War’s end** & **1991 Gulf War** pushed Israel and the PLO to Oslo.', '**Include:** Lost Gulf funding'],
+        ['3 · Judge', 'scale', 'Stop at Nov 1995 Verdict', 'Write 2 balanced sentences weighing **Oslo’s breakthroughs** against **extremist violence** (Hebron, Hamas, Rabin).', '**Check:** 4 Nov 1995 limit'],
+      ],
       mapRef: { page: 28, label: 'Oslo II Areas A, B & C (Sept 1995)' },
       imgs: [
         { src: 'images/cme_oslo_handshake_1993.jpg', cap: 'Rabin–Arafat handshake, **13 Sep 1993**' },

@@ -86,13 +86,13 @@ const UNIT_REGISTRY = {
   cme_new: {
     cfg: CME_COLOUR_CONFIG,
     meta: CME_META,
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cme_colour_80p_v8'),
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cme_colour_80p_v9'),
     buildQuiz: () => buildCmeQuizSections(ROOT, selectLessonRetrievalQuestions),
   },
   gcse_cold_war: {
     cfg: COLD_WAR_COLOUR_CONFIG,
     meta: COLD_WAR_META,
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cold_war_colour_80p_v1'),
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cold_war_colour_80p_v2'),
     buildQuiz: () => buildColdWarQuizSections(ROOT, selectLessonRetrievalQuestions),
   },
   edexcel_medicine: {
@@ -717,6 +717,15 @@ body.theme-c .vf-ch-cap { font-size: 9.3px; font-weight: 800; letter-spacing: 0.
 body.theme-c .vf-ch-body { flex: 1 1 auto; display: flex; align-items: center; justify-content: center; text-align: center; padding: 5.5px 7px 6px; font-size: 9.5px; line-height: 1.27; color: #1E293B; }
 body.theme-c .vf-ch-body strong { color: #0B1324; font-weight: 700; }
 body.theme-c .vf-ch-arr { display: flex; align-items: center; justify-content: center; }
+body.theme-c .vr-page .ctx-banner {
+  margin-top: 0; margin-bottom: 6px; padding: 4px 8px;
+  background: #F8FAFC; border: 1px solid #CBD5E1; border-left: 3.5px solid #475569;
+  border-radius: 0 5px 5px 0; gap: 10px;
+}
+body.theme-c .vr-page .ctx-banner > div > b { font-size: 7.9px; margin-bottom: 0.5px; }
+body.theme-c .vr-page .ctx-banner span { font-size: 8.2px; line-height: 1.24; }
+body.theme-c .vr-page .ctx-qr svg { width: 30px; height: 30px; }
+body.theme-c .vr-page .ctx-qr small { font-size: 5.8px; }
 
 /* Band 3: Refined 2-Column Notes + Design C Magazine Header Strips */
 body.theme-c .vr-page .vr-main { margin-top: 0; margin-bottom: 9px; column-gap: 20px; }
@@ -1892,10 +1901,11 @@ async function renderVisualTopicPage(t, pgNo, opts = {}) {
 
   if (IS_THEME_C) {
     const lessonQrHtml = await makeLessonQrHtml(t.id, { idSuffix: t.id });
+    const useWarmStep3 = t.ktNum > 2 || /^#(?:1[dDeE]4|1[eE]3)/i.test(String(k.main || ''));
     const stepThemes = [
       { cap: '#64748B', capTxt: '#FFFFFF', bg: '#F8FAFC', bdr: '#CBD5E1' },
       { cap: k.main, capTxt: '#FFFFFF', bg: k.wash, bdr: k.border },
-      { cap: t.ktNum <= 2 ? '#1E3A8A' : '#B45309', capTxt: '#FFFFFF', bg: t.ktNum <= 2 ? '#EFF6FF' : '#FDF4F0', bdr: t.ktNum <= 2 ? '#BFDBFE' : '#F0C7B5' },
+      { cap: useWarmStep3 ? '#B45309' : '#1E3A8A', capTxt: '#FFFFFF', bg: useWarmStep3 ? '#FDF4F0' : '#EFF6FF', bdr: useWarmStep3 ? '#F0C7B5' : '#BFDBFE' },
       { cap: '#14233C', capTxt: '#FDE68A', bg: k.wash, bdr: '#14233C' },
     ];
     const chainArrow = `<div class="vf-ch-arr" aria-hidden="true"><svg viewBox="0 0 12 12" width="10" height="10"><path d="M2 1.5 L10.5 6 L2 10.5 Z" fill="${esc(k.main)}"/></svg></div>`;
@@ -1906,7 +1916,8 @@ async function renderVisualTopicPage(t, pgNo, opts = {}) {
 
     const sigV5 = `<div class="vb vb-sig v5d-sig" data-mv="sig"><div class="vb-lbl v5d-sig-lbl">${THEME_C_ICONS.link}<span>Exam Link &middot; Why It Matters</span></div><ul>${t.sig.map((x) => `<li>${md(x)}</li>`).join('')}</ul></div>`;
     const monoBgs = ['#14233C', k.main, '#1E3A8A'];
-    const figsV5 = `<div class="vb vb-figs v5d-figs" data-mv="figs"><div class="kf-hdr"><span class="kf-pill">KEY FIGURES</span><span class="kf-sub">${t.figures.length} Named ${t.figures.length === 1 ? 'Figure' : 'Pioneers'}</span></div><div class="kf-list">${t.figures.map(([n, r], fi) => `<div class="kf-row"><span class="kf-mono" style="background:${monoBgs[fi % monoBgs.length]};">${esc(figureInitials(n))}</span><span class="kf-txt"><strong>${esc(n)}</strong> &mdash; ${esc(r)}</span></div>`).join('')}</div></div>`;
+    const figPlural = CFG.keyFiguresNoun || (CFG.unitId === 'edexcel_medicine' ? 'Pioneers' : 'Figures');
+    const figsV5 = `<div class="vb vb-figs v5d-figs" data-mv="figs"><div class="kf-hdr"><span class="kf-pill">KEY FIGURES</span><span class="kf-sub">${t.figures.length} Named ${t.figures.length === 1 ? 'Figure' : esc(figPlural)}</span></div><div class="kf-list">${t.figures.map(([n, r], fi) => `<div class="kf-row"><span class="kf-mono" style="background:${monoBgs[fi % monoBgs.length]};">${esc(figureInitials(n))}</span><span class="kf-txt"><strong>${esc(n)}</strong> &mdash; ${esc(r)}</span></div>`).join('')}</div></div>`;
     const termsV5 = `<div class="vb vb-terms v5c-kt" data-mv="terms"><div class="kt-hdr"><span class="kt-pill">KEY TERMS</span><span class="kt-sub">${t.terms.length} Exam Terms</span></div><div class="vb-dl kt-grid2">${t.terms.map(([tm, d]) => `<div><strong>${esc(tm)}:</strong> ${esc(d)}</div>`).join('')}</div></div>`;
 
     const [vjHeadTitle, vjHeadSub] = typeof CFG.getPerspectivesHeader === 'function'
@@ -2069,6 +2080,7 @@ async function renderAtlasMapPage(m, pgNo) {
       : `${stepsHtml ? `<div class="atlas-steps">${stepsHtml}</div>` : ''}${pinsHtml ? `<div class="atlas-pins"><h4>${esc(comp.pinsTitle || 'Key Map Locations to Read')}</h4><ul>${pinsHtml}</ul></div>` : ''}`;
     return `
     <section class="page ${c.sideCls}" data-page="${pgNo}" data-kind="atlas-map" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
+      ${edgeStripHtml()}
       ${c.hdr}
       <div class="page-body">
         <figure class="atlas-land-fig">
@@ -2094,6 +2106,7 @@ async function renderAtlasMapPage(m, pgNo) {
 
   return `
   <section class="page ${c.sideCls}" data-page="${pgNo}" data-kind="atlas-map" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
+    ${edgeStripHtml()}
     ${c.hdr}
     <div class="page-body">
       <figure class="atlas-fig">
@@ -2215,7 +2228,7 @@ async function renderRefSectionPages() {
     else if (slot.kind === 'whos-who') out.push(await renderWhosWhoSinglePage(slot.pIdx, slot.pgNo));
     else if (slot.kind === 'custom') {
       out.push(await CFG.renderCustomPage(slot, slot.pgNo, {
-        esc, md, loadImageUri, extractSvgRegionUri, makeQrSvg, makeSourceQrHtml, findSourceTour, runningChrome, P, CFG, TOTAL_PAGES, L, TOPIC_REV_PG, MAP_PG_BY_NUM,
+        esc, md, loadImageUri, extractSvgRegionUri, makeQrSvg, makeSourceQrHtml, makeLessonQrHtml, findSourceTour, runningChrome, P, CFG, TOTAL_PAGES, L, TOPIC_REV_PG, MAP_PG_BY_NUM,
       }));
     }
   }
