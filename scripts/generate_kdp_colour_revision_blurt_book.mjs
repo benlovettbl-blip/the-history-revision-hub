@@ -86,19 +86,19 @@ const UNIT_REGISTRY = {
   cme_new: {
     cfg: CME_COLOUR_CONFIG,
     meta: CME_META,
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cme_colour_80p_v9'),
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cme_colour_80p_v10'),
     buildQuiz: () => buildCmeQuizSections(ROOT, selectLessonRetrievalQuestions),
   },
   gcse_cold_war: {
     cfg: COLD_WAR_COLOUR_CONFIG,
     meta: COLD_WAR_META,
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cold_war_colour_80p_v2'),
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'cold_war_colour_80p_v3'),
     buildQuiz: () => buildColdWarQuizSections(ROOT, selectLessonRetrievalQuestions),
   },
   edexcel_medicine: {
     cfg: MEDICINE_COLOUR_CONFIG,
     meta: { unitId: 'edexcel_medicine', specCode: '1HI0/11', examPaper: 'Paper 1' },
-    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'medicine_colour_118p_v5'),
+    defaultOutDir: path.join('G:\\My Drive\\HistoryStep Exports\\kdp', 'medicine_colour_118p_v6'),
     buildQuiz: () => MEDICINE_COLOUR_CONFIG.buildQuizSections(),
   },
 };
@@ -137,9 +137,14 @@ const PAPER_PRESETS = {
     label: 'Paper 2P',
     commandIntro: 'Check what the question is actually asking before you put pen to paper in Paper 2P (55 mins, 32 marks, 0 sources).',
     commandWords: [
-      { badge: 'Q1a & Q1b', sub: '4 + 4 = 8 marks', html: '<b>&ldquo;Explain one consequence of&hellip;&rdquo;</b> Write strictly what happened <i>AFTER</i> the event (never causes!). Give one sharp outcome + 2 exact facts/dates + &ldquo;This meant that&hellip;&rdquo;.' },
-      { badge: 'Q2 Narrative', sub: '8 marks · ~15 mins', html: '<b>&ldquo;Write a narrative account analysing&hellip;&rdquo;</b> Link <b>3+ chronological stages</b> (beyond the 2 bullet prompts) using causal glue like &ldquo;As a result&hellip;&rdquo; and &ldquo;This triggered&hellip;&rdquo;.' },
-      { badge: 'Q3 Importance', sub: 'Pick 2 of 3 · 16m', html: '<b>&ldquo;Explain the importance of X for Y.&rdquo;</b> Never answer all 3 options. Focus every paragraph on <b>WHAT DIFFERENCE X made for Y</b> &mdash; not just describing what X was.' },
+      { badge: 'Q1a & Q1b', sub: '4 + 4 = 8 marks', html: '<b>&ldquo;Explain one consequence of&hellip;&rdquo;</b> Write strictly what happened <i>AFTER</i> the event (never causes!). Give one sharp outcome + 2 exact facts/dates + &ldquo;This meant that&hellip;&rdquo;.', watchOut: 'Never write causes or retell the event itself — marks are strictly for outcomes.' },
+      { badge: 'Q2 Narrative', sub: '8 marks · ~15 mins', html: '<b>&ldquo;Write a narrative account analysing&hellip;&rdquo;</b> Link <b>3+ chronological stages</b> (beyond the 2 bullet prompts) using causal glue like &ldquo;As a result&hellip;&rdquo; and &ldquo;This triggered&hellip;&rdquo;.', watchOut: 'Never write an unlinked diary of dates; add a 3rd aspect beyond the 2 bullets.' },
+      { badge: 'Q3 Importance', sub: 'Pick 2 of 3 · 16m', html: '<b>&ldquo;Explain the importance of X for Y.&rdquo;</b> Never answer all 3 options. Focus every paragraph on <b>WHAT DIFFERENCE X made for Y</b> &mdash; not just describing what X was.', watchOut: 'Never answer all 3 options; tie every paragraph directly to Y in the question.' },
+    ],
+    hallCheck: [
+      ['1 · Check Your Date Window', 'Stick strictly to the official spec years — cut out background drift or modern news outside the paper.'],
+      ['2 · Match Every Command', 'Q1 = consequence AFTER. Q2 = 3+ linked stages. Q3 = pick 2 of 3 and explain difference made.'],
+      ['3 · Nail Precision & Links', 'Name exact actors, treaties, and months/years; close every paragraph with “This meant that…”'],
     ],
     clockBars: [
       { w: '6%', bg: '#475569', txt: 'Plan' },
@@ -153,9 +158,14 @@ const PAPER_PRESETS = {
     label: 'Paper 2B',
     commandIntro: 'Check what the question is actually asking in Paper 2B British Depth Study (55 mins, 32 marks, 0 sources, 0 SPaG).',
     commandWords: [
-      { badge: 'Q1a & Q1b', sub: '2 + 2 = 4 marks', html: '<b>&ldquo;Describe one feature of&hellip;&rdquo;</b> Name one precise historical feature + one specific supporting detail.' },
-      { badge: 'Q2 Explain Why', sub: '12 marks · ~18 mins', html: '<b>&ldquo;Explain why&hellip;&rdquo;</b> Write 3 developed PEEL paragraphs (3+ aspects required past 8/12), linking back to the exact stem words.' },
-      { badge: 'Q3 OR Q4', sub: '16 marks · ~25 mins', html: '<b>&ldquo;How far do you agree?&rdquo;</b> Pick ONE statement. Balanced thesis, 3 distinct aspects, and a weighed conclusion.' },
+      { badge: 'Q1a & Q1b', sub: '2 + 2 = 4 marks', html: '<b>&ldquo;Describe one feature of&hellip;&rdquo;</b> Name one precise historical feature + one specific supporting detail.', watchOut: 'Give two completely separate features — never blend Q1a and Q1b.' },
+      { badge: 'Q2 Explain Why', sub: '12 marks · ~18 mins', html: '<b>&ldquo;Explain why&hellip;&rdquo;</b> Write 3 developed PEEL paragraphs (3+ aspects required past 8/12), linking back to the exact stem words.', watchOut: 'Sticking only to the 2 bullet prompts caps your mark at 8/12.' },
+      { badge: 'Q3 OR Q4', sub: '16 marks · ~25 mins', html: '<b>&ldquo;How far do you agree?&rdquo;</b> Pick ONE statement. Balanced thesis, 3 distinct aspects, and a weighed conclusion.', watchOut: 'Pick ONE essay only and reach a clear, weighed judgement.' },
+    ],
+    hallCheck: [
+      ['1 · Separate Q1a & Q1b', 'One sharp feature + one exact detail in each box; zero overlap.'],
+      ['2 · Beat the 2-Bullet Cap', 'Add your own 3rd aspect in Q2 and Q3/Q4 to unlock Level 4.'],
+      ['3 · Weigh Both Sides', 'Name exact actors, laws, and dates; end with a clear judgement on “how far”.'],
     ],
     clockBars: [
       { w: '6%', bg: '#475569', txt: 'Plan' },
@@ -169,9 +179,14 @@ const PAPER_PRESETS = {
     label: 'Paper 3',
     commandIntro: 'Check Paper 3 Modern Depth Study timings and stems (1 hr 30 mins, 52 marks + 4 SPaG on Q3d).',
     commandWords: [
-      { badge: 'Q1 Inference', sub: '4 marks · ~6 mins', html: '<b>&ldquo;Give two things you can infer&hellip;&rdquo;</b> Two distinct own-word inferences backed by Source A quotes only (zero own knowledge).' },
-      { badge: 'Q2a OR Q2b', sub: '12 marks · ~18 mins', html: '<b>&ldquo;Explain why&hellip;&rdquo;</b> Pick ONE of the two prompts. Three developed PEEL paragraphs with Bookend links.' },
-      { badge: 'Q3a–d', sub: '8+4+4+16(+4 SPaG)', html: '<b>Sources &amp; Interpretations:</b> Q3a utility (2 sources), Q3b how views differ, Q3c why views differ, Q3d how far do you agree (+4 SPaG).' },
+      { badge: 'Q1 Inference', sub: '4 marks · ~6 mins', html: '<b>&ldquo;Give two things you can infer&hellip;&rdquo;</b> Two distinct own-word inferences backed by Source A quotes only (zero own knowledge).', watchOut: 'Never copy the quote straight into the inference line — infer in your own words.' },
+      { badge: 'Q2a OR Q2b', sub: '12 marks · ~18 mins', html: '<b>&ldquo;Explain why&hellip;&rdquo;</b> Pick ONE of the two prompts. Three developed PEEL paragraphs with Bookend links.', watchOut: 'Pick ONE prompt only and include a 3rd aspect beyond the 2 bullets.' },
+      { badge: 'Q3a–d', sub: '8+4+4+16(+4 SPaG)', html: '<b>Sources &amp; Interpretations:</b> Q3a utility (2 sources), Q3b how views differ, Q3c why views differ, Q3d how far do you agree (+4 SPaG).', watchOut: 'Q3c explains WHY views differ via Sources B/C; Q3d checks SPaG (+4 marks).' },
+    ],
+    hallCheck: [
+      ['1 · Source Quotes Only in Q1', 'Pair two distinct inferences with exact details directly from Source A.'],
+      ['2 · Keep Q3b & Q3c Distinct', 'Q3b = WHAT differs; Q3c = WHY (link Interpretation 1 & 2 to Sources B & C).'],
+      ['3 · Guard +4 SPaG on Q3d', 'Proofread specialist terms, capitals, and clear criteria in your final 4 mins.'],
     ],
     clockBars: [
       { w: '7%', bg: '#475569', txt: 'Q1 · 6m' },
@@ -185,9 +200,14 @@ const PAPER_PRESETS = {
     label: 'Paper 1',
     commandIntro: 'Check Paper 1 Thematic Study & Historic Environment timings (1 hr 20 mins, 52 marks + 4 SPaG on Q5/Q6).',
     commandWords: [
-      { badge: 'Q1–Q2b', sub: '2+2+8+4 = 16m', html: '<b>Historic Environment:</b> Two features (Q1a+b), source utility (Q2a), and 4-step follow-up enquiry naming a real archive (Q2b).' },
-      { badge: 'Q3 & Q4', sub: '4 + 12 = 16 marks', html: '<b>Comparison &amp; Explain:</b> Q3 one explained similarity/difference across both periods; Q4 three PEEL paragraphs (3+ aspects).' },
-      { badge: 'Q5 OR Q6', sub: '16 (+4 SPaG) · ~25m', html: '<b>&ldquo;How far do you agree?&rdquo;</b> Pick ONE statement across 3+ distinct aspects with sustained criteria and weighed judgement.' },
+      { badge: 'Q1–Q2b', sub: '2+2+8+4 = 16m', html: '<b>Historic Environment:</b> Two features (Q1a+b), source utility (Q2a), and 4-step follow-up enquiry naming a real archive (Q2b).', watchOut: 'Name a specific real archive in Q2b — never “Google” or generic “diaries”.' },
+      { badge: 'Q3 & Q4', sub: '4 + 12 = 16 marks', html: '<b>Comparison &amp; Explain:</b> Q3 one explained similarity/difference across both periods; Q4 three PEEL paragraphs (3+ aspects).', watchOut: 'Q3 needs explicit comparison across BOTH periods; Q4 needs 3+ aspects past 8/12.' },
+      { badge: 'Q5 OR Q6', sub: '16 (+4 SPaG) · ~25m', html: '<b>&ldquo;How far do you agree?&rdquo;</b> Pick ONE statement across 3+ distinct aspects with sustained criteria and weighed judgement.', watchOut: 'Pick ONE essay only; keep +4 SPaG crisp with exact period names.' },
+    ],
+    hallCheck: [
+      ['1 · Lock Exact Eras', 'Keep c1250–1500, c1500–1700, c1700–1900 & c1900–present sharply separated.'],
+      ['2 · Section A Discipline', 'Q2a judges BOTH sources’ utility & limits; Q2b names a real WW1 archive & exact data.'],
+      ['3 · Factors & +4 SPaG', 'Weigh 3+ aspects/factors in Q4 & Q5/6; proofread specialist spellings in your final 5 mins.'],
     ],
     clockBars: [
       { w: '20%', bg: 'var(--kt1)', txt: 'Q1–2b · 16m' },
@@ -935,6 +955,7 @@ body.theme-c .st-mode-b .st-cue { margin-top: auto; background: #FAF5E8; border-
 body.theme-c .st-mode-b .st-cue strong { color: var(--sc, var(--c)); font-weight: 800; }
 
 body.theme-c .run-foot { border-top: 1px solid #E2E8F0; padding-top: 5px; margin-top: auto; }
+body.theme-c .cf-page:is([data-kind="copyright"],[data-kind="contents"],[data-kind="exam-quick-map"],[data-kind="exam-practice-bank"],[data-kind="digital-hub"],[data-kind="edition-details"]) .run-foot { margin-top: 10px !important; }
 body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding: 2px 8.5px; border-radius: 99px; font-size: 8.1px; }
 
 /* ---- 90°-Rotated Full-Page Atlas Map (p. 33) ---- */
@@ -1012,80 +1033,157 @@ body.theme-c .run-foot .rf-pg { background: var(--navy); color: #FFFFFF; padding
 }
 .chk-sq { display: inline-block; width: 11px; height: 11px; border: 1.25px solid var(--c, var(--navy)); border-radius: 1.5px; vertical-align: middle; background: #fff; }
 
-/* ---- p. 1 TITLE PAGE + OWNERSHIP NAMEPLATE ---- */
-.tp-page { justify-content: space-between; }
-.tp-top { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--navy); padding-bottom: 8px; }
-.tp-brand { display: inline-flex; align-items: center; gap: 8px; font-family: 'Cinzel', serif; font-size: 20px; font-weight: 900; letter-spacing: 0.15em; color: var(--navy); }
-.tp-brand em { font-style: normal; color: var(--gold); }
-.tp-pill { font-size: 8.6px; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: var(--navy); border: 1.2px solid var(--navy); padding: 4px 10px; border-radius: 2px; }
-.tp-head { text-align: center; padding: 12px 8px 6px; }
-.tp-eyebrow { font-size: 8.8px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--kt2); margin-bottom: 6px; }
-.tp-title { font-family: 'Cinzel', serif; font-size: 37px; font-weight: 900; line-height: 1.07; color: var(--navy); margin-bottom: 4px; }
-.tp-years { font-family: 'Cinzel', serif; font-size: 24px; font-weight: 700; color: var(--gold-bright); letter-spacing: 0.09em; margin-bottom: 5px; }
-.tp-sub { font-family: 'Inter', sans-serif; font-size: 11.2px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--kt1); }
-.tp-by { font-family: 'Lora', serif; font-style: italic; font-size: 13.5px; color: var(--navy); margin-top: 7px; }
+/* ---- p. 1 TITLE PAGE + OWNERSHIP NAMEPLATE (Theme C Museum Mat) ---- */
+.tp-page { justify-content: flex-start; gap: 9px; }
+.tp-top { display: flex; justify-content: space-between; align-items: center; background: var(--navy); color: #fff; padding: 9px 14px; border-radius: 6px; border-bottom: 3px solid var(--gold-bright); }
+.tp-brand { display: inline-flex; align-items: center; gap: 9px; font-family: 'Cinzel', serif; font-size: 19px; font-weight: 900; letter-spacing: 0.16em; color: #FFFFFF; }
+.tp-brand em { font-style: normal; color: #F6CF78; }
+.tp-pill { font-size: 8.3px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #FDE68A; border: 1.2px solid rgba(246,207,120,0.65); background: rgba(255,255,255,0.08); padding: 4px 10px; border-radius: 4px; white-space: nowrap; }
+.tp-head { text-align: center; padding: 10px 10px 6px; background: #F8FAFC; border: 1px solid #E2E8F0; border-top: 3px solid var(--cover-ac, var(--navy)); border-radius: 0 0 6px 6px; }
+.tp-eyebrow { font-size: 8.4px; font-weight: 800; letter-spacing: 0.13em; text-transform: uppercase; color: var(--cover-ac, var(--kt2)); margin-bottom: 5px; }
+.tp-title { font-family: 'Cinzel', serif; font-size: 35px; font-weight: 900; line-height: 1.07; color: var(--navy); margin-bottom: 4px; }
+.tp-years { font-family: 'Cinzel', serif; font-size: 23px; font-weight: 700; color: var(--gold-bright); letter-spacing: 0.09em; margin-bottom: 4px; }
+.tp-sub { font-family: 'Inter', sans-serif; font-size: 10.6px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--navy-soft); }
+.tp-by { font-family: 'Lora', serif; font-style: italic; font-size: 13px; color: var(--navy); margin-top: 5px; }
 .tp-by b { font-style: normal; font-weight: 700; }
-.tp-kt-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 6px 0 8px; }
-.tp-kt-chip { padding: 7px 6px 4px; text-align: center; border-top: 2px solid var(--c); background: #fff; font-size: 8.8px; line-height: 1.3; color: #334155; }
-.tp-kt-chip b { display: block; color: var(--c); font-size: 9.2px; letter-spacing: 0.07em; margin-bottom: 1px; }
-.tp-plate { width: 100%; margin: 2px auto 8px; border-top: 3px solid var(--gold-bright); border-bottom: 3px solid var(--gold-bright); line-height: 0; text-align: center; }
-.tp-plate img { width: auto; max-width: 100%; height: auto; max-height: 365px; display: block; margin: 0 auto; }
-.tp-pillars { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--ivory); border-top: 2px solid var(--gold-bright); border-bottom: 1px solid var(--rule); padding: 10px 0; margin-bottom: 8px; }
-.tp-pillars > div { text-align: center; padding: 0 8px; border-right: 1px solid var(--rule); }
-.tp-pillars > div:last-child { border-right: none; }
-.tp-pillars b { display: block; font-size: 9.8px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--navy); margin-bottom: 2px; }
-.tp-pillars span { font-size: 9px; color: var(--muted); }
-.tp-owner {
-  display: grid; grid-template-columns: 1.15fr 1fr 0.85fr; gap: 14px;
-  padding: 10px 14px 12px; background: var(--ivory); border-top: 2px solid var(--navy); border-bottom: 1px solid #cbd5e1; margin-bottom: 8px;
+.tp-kt-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.tp-kt-chip { padding: 7px 6px 6px; text-align: center; background: var(--w); border: 1px solid var(--b); border-top: 3px solid var(--c); border-radius: 0 0 6px 6px; font-size: 8.5px; line-height: 1.28; color: #334155; }
+.tp-kt-chip b { display: block; color: var(--c); font-size: 9.2px; font-weight: 800; letter-spacing: 0.06em; margin-bottom: 1.5px; }
+.tp-plate {
+  width: 100%; flex: 1 1 auto; min-height: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  background: var(--ivory); border: 1px solid #D6CEBE;
+  border-top: 3px solid var(--gold-bright); border-bottom: 3px solid var(--gold-bright);
+  border-radius: 6px; padding: 11px 16px 8px;
 }
-.tp-owner-lbl { grid-column: 1 / -1; font-size: 7.8px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--navy); margin-bottom: -4px; }
-.tp-owner-field { border-bottom: 1px dotted #64748b; padding-bottom: 2px; height: 22px; font-size: 9px; font-weight: 700; color: var(--muted); display: flex; align-items: flex-end; }
-.tp-foot { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid var(--rule); padding-top: 7px; font-size: 8.8px; color: var(--muted); }
-.tp-foot strong { color: var(--navy); letter-spacing: 0.07em; }
+.tp-plate-imgwrap { flex: 1 1 auto; min-height: 0; width: 100%; display: flex; align-items: center; justify-content: center; }
+.tp-plate img { width: auto; max-width: 100%; height: auto; max-height: 415px; display: block; border-radius: 3px; border: 1px solid #CBD5E1; box-shadow: 0 3px 10px rgba(15,23,42,0.14); background: #fff; }
+.tp-plate-cap { flex: 0 0 auto; font-family: 'Lora', serif; font-style: italic; font-size: 8.9px; color: #475569; margin-top: 7px; text-align: center; line-height: 1.25; }
+.tp-pillars { display: grid; grid-template-columns: repeat(3, 1fr); background: #F8FAFC; border: 1px solid #CBD5E1; border-top: 2.5px solid var(--navy); border-radius: 0 0 6px 6px; padding: 9px 4px; }
+.tp-pillars > div { text-align: center; padding: 0 8px; border-right: 1px solid #CBD5E1; }
+.tp-pillars > div:last-child { border-right: none; }
+.tp-pillars b { display: block; font-size: 9.4px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: var(--navy); margin-bottom: 2px; }
+.tp-pillars span { font-size: 8.8px; color: #475569; }
+.tp-owner {
+  display: grid; grid-template-columns: 1.2fr 1fr 0.8fr; gap: 14px;
+  padding: 10px 14px 12px; background: var(--ivory);
+  border: 1px solid #D6CEBE; border-left: 4px solid var(--navy); border-radius: 0 6px 6px 0;
+}
+.tp-owner-lbl { grid-column: 1 / -1; font-size: 7.9px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--navy); margin-bottom: -4px; }
+.tp-owner-field { border-bottom: 1.2px solid #64748B; padding-bottom: 2px; height: 22px; font-size: 8.8px; font-weight: 700; color: #475569; display: flex; align-items: flex-end; }
+.tp-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid #CBD5E1; padding-top: 6px; font-size: 8.5px; color: var(--muted); }
+.tp-foot strong { color: var(--navy); letter-spacing: 0.08em; }
 
-/* ---- p. 2 HOW TO USE (v5 unboxed editorial: Lora numerals, hairline rules) ---- */
-.p2-body { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: space-between; }
-.step-cards { display: flex; flex-direction: column; gap: 0; margin: 8px 0 6px; border-top: 2px solid var(--navy); }
-.step-card { display: grid; grid-template-columns: 42px 1fr; gap: 14px; align-items: start; padding: 15px 4px; background: #fff; border-bottom: 1px solid #cbd5e1; }
-.step-num { font-family: 'Lora', serif; font-size: 32px; font-weight: 700; line-height: 0.92; color: var(--c); padding-top: 2px; }
-.step-card h3 { font-family: 'Lora', serif; font-size: 13.5px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
-.step-card p { font-size: 10.4px; line-height: 1.48; color: #1e293b; }
-.habit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 20px; margin: 2px 0 6px; }
-.habit-card { display: grid; grid-template-columns: 24px 1fr; gap: 10px; align-items: start; background: #fff; border-top: 1.5px solid var(--c); padding: 10px 0 6px; }
-.habit-ico { font-family: 'Lora', serif; font-size: 18px; font-weight: 700; line-height: 1; color: var(--c); }
-.habit-card h4 { font-family: 'Lora', serif; font-size: 10.8px; font-weight: 700; color: var(--navy); margin-bottom: 3px; }
-.habit-card p { font-size: 9.6px; line-height: 1.42; color: #334155; }
-.impartial-rules { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 2px 0 6px; }
-.imp-pill { background: #fff; border-top: 1.5px solid var(--c); padding: 9px 0 4px; font-size: 9.1px; line-height: 1.42; color: #1e293b; }
-.imp-pill b { display: block; color: var(--c); font-size: 8.2px; margin-bottom: 3px; text-transform: uppercase; letter-spacing: 0.08em; }
-.imprint-box { border-top: 2px solid var(--navy); padding-top: 10px; font-size: 8.75px; line-height: 1.44; color: #334155; }
-.imprint-box p { margin-bottom: 5px; }
+/* ---- p. 2 HOW TO USE (Theme C cards, natural rhythm) ---- */
+.p2-inner { gap: 14px !important; }
+.step-cards { display: flex; flex-direction: column; gap: 11px; }
+.step-card {
+  display: grid; grid-template-columns: 32px 1fr; gap: 13px; align-items: start;
+  padding: 15px 15px; background: var(--w);
+  border: 1px solid var(--b); border-left: 4px solid var(--c); border-radius: 0 6px 6px 0;
+}
+.step-num {
+  width: 30px; height: 30px; border-radius: 6px; background: var(--c); color: #FFFFFF;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Lora', serif; font-size: 17px; font-weight: 700; line-height: 1; margin-top: 2px;
+}
+.step-card h3 { font-family: 'Lora', serif; font-size: 13.4px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+.step-card p { font-size: 10.1px; line-height: 1.48; color: #1e293b; }
+.p2-sec-lbl {
+  display: flex; justify-content: space-between; align-items: baseline;
+  font-size: 8.9px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--navy); border-bottom: 1.5px solid var(--navy); padding-bottom: 3.5px; margin-bottom: 8px;
+}
+.p2-sec-lbl small { font-family: 'Lora', serif; font-style: italic; font-weight: 600; font-size: 8.3px; text-transform: none; letter-spacing: 0.02em; color: var(--muted); }
+.habit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 11px 12px; }
+.habit-card {
+  display: grid; grid-template-columns: 24px 1fr; gap: 10px; align-items: start;
+  background: #F8FAFC; border: 1px solid #CBD5E1; border-top: 2.5px solid var(--c);
+  border-radius: 0 0 6px 6px; padding: 13px 13px;
+}
+.habit-ico {
+  width: 22px; height: 22px; border-radius: 50%; background: var(--c); color: #FFFFFF;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 800; line-height: 1; margin-top: 1px;
+}
+.habit-card h4 { font-family: 'Lora', serif; font-size: 11.2px; font-weight: 700; color: var(--navy); margin-bottom: 3px; }
+.habit-card p { font-size: 9.65px; line-height: 1.43; color: #334155; }
+.impartial-rules { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; }
+.imp-pill {
+  background: var(--ivory); border: 1px solid #DFD5C0; border-top: 2.5px solid var(--c);
+  border-radius: 0 0 6px 6px; padding: 12px 12px; font-size: 9.25px; line-height: 1.44; color: #1e293b;
+}
+.imp-pill b { display: block; color: var(--c); font-size: 8.4px; margin-bottom: 3.5px; text-transform: uppercase; letter-spacing: 0.07em; }
+.imprint-box {
+  margin-top: auto; background: #F8FAFC; border: 1px solid #CBD5E1; border-top: 2.5px solid var(--navy);
+  border-radius: 0 0 6px 6px; padding: 13px 15px; font-size: 8.85px; line-height: 1.46; color: #334155;
+}
+.imprint-box p { margin-bottom: 4.5px; }
+.imprint-box p:last-child { margin-bottom: 0; }
 .imprint-box b { color: var(--navy); }
-.imprint-note-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 6px; padding-top: 6px; border-top: 0.75px solid var(--rule); }
+.imprint-note-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 6px; padding-top: 6px; border-top: 0.8px solid #CBD5E1; }
 
-/* ---- p. 3 UNIFIED SINGLE-TABLE CONTENTS & TRACKER ---- */
-.toc-tbl { width: 100%; border-collapse: collapse; margin-top: 4px; flex: 1 1 auto; }
-.toc-tbl th { background: var(--navy); color: #fff; font-size: 7.8px; letter-spacing: 0.08em; text-transform: uppercase; padding: 6.5px 6px; text-align: left; }
-.toc-tbl th.c, .toc-tbl td.c { text-align: center; width: 42px; }
-.toc-tbl td { font-size: 9.45px; padding: 6.6px 6px; border-bottom: 0.75px solid #e2e8f0; vertical-align: middle; }
-.toc-tbl tr.ctx-row td { background: #f8fafc; color: #334155; font-style: italic; border-bottom: 1px solid #94a3b8; }
-.toc-tbl tr.meta-row td { background: #faf7f0; color: #1e293b; font-size: 9.15px; padding: 6.5px 6px; border-bottom: 0.75px solid #e2e8f0; }
-.toc-tbl tr.kt-sep td { background: #fff; color: var(--c); font-weight: 800; font-size: 8.2px; letter-spacing: 0.08em; text-transform: uppercase; padding: 7px 6px 4.5px; border-top: 2px solid var(--c); border-bottom: 1px solid var(--b); }
-.toc-code { font-weight: 800; color: var(--c); white-space: nowrap; width: 54px; }
-.toc-pg { font-weight: 700; color: var(--muted); white-space: nowrap; text-align: center; width: 64px; font-size: 8.8px; }
-.ctx-badge { display: inline-block; font-size: 6.8px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #475569; border: 1px solid #94a3b8; padding: 1px 5px; border-radius: 2px; margin-left: 4px; font-style: normal; }
-.score-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 6px; }
-.score-cell { border-top: 2px solid var(--c, var(--navy)); border-bottom: 1px solid var(--rule); padding: 10px 6px; text-align: center; background: #fff; }
-.score-cell span { display: block; font-size: 7.9px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
-.score-cell b { font-family: 'Lora', serif; font-size: 13px; color: var(--navy); }
+/* ---- p. 3 CLEAN 2-COLUMN MAGAZINE CONTENTS (Theme C · zero checkbox clutter) ---- */
+.toc2-inner { gap: 12px !important; }
+.toc2-grid { display: grid; grid-template-columns: 1.24fr 0.94fr; gap: 14px; align-items: start; flex: 1 1 auto; min-height: 0; }
+.toc2-grid.dense { grid-template-columns: 1fr 1fr; gap: 13px; }
+.toc2-col { display: flex; flex-direction: column; gap: 13px; min-width: 0; }
+.toc2-grid.dense .toc2-col { gap: 12px; }
+.toc2-card { border: 1px solid #CBD5E1; border-radius: 6px; overflow: hidden; background: #FFFFFF; }
+.toc2-card.tint { background: #F8FAFC; }
+.toc2-hd {
+  background: var(--w, #F1F5F9); border-left: 4px solid var(--c, var(--navy));
+  border-bottom: 1px solid var(--b, #CBD5E1);
+  padding: 6px 10px; display: flex; justify-content: space-between; align-items: baseline; gap: 6px;
+}
+.toc2-hd.navy { background: var(--navy); border-left-color: var(--gold-bright); border-bottom-color: var(--navy); }
+.toc2-hd b { font-size: 8.4px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--c, var(--navy)); line-height: 1.2; }
+.toc2-hd.navy b { color: #FFFFFF; }
+.toc2-hd span { font-size: 7.5px; font-weight: 700; color: #475569; white-space: nowrap; }
+.toc2-hd.navy span { color: #FDE68A; }
+.toc2-body { padding: 4px 10px 5px; }
+.toc2-row {
+  display: grid; grid-template-columns: auto 1fr auto; gap: 6px; align-items: baseline;
+  padding: 7.6px 0; border-bottom: 0.6px solid #E2E8F0; font-size: 9.6px; line-height: 1.28; color: #1E293B;
+}
+.toc2-row:last-child { border-bottom: none; }
+.toc2-row.compact { padding: 6.0px 0; font-size: 9.15px; line-height: 1.25; }
+.toc2-grid:not(.dense) .toc2-row.compact { padding: 6.4px 0; font-size: 9.1px; }
+.toc2-cd { font-weight: 800; color: var(--c, var(--navy)); font-size: 8.1px; white-space: nowrap; min-width: 31px; }
+.toc2-row.compact .toc2-cd { font-size: 7.8px; min-width: 24px; }
+.toc2-tt { min-width: 0; }
+.toc2-tt .tag { font-size: 7.5px; font-weight: 700; color: var(--c, var(--navy)); white-space: nowrap; margin-left: 3px; }
+.toc2-pgs { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; justify-self: end; }
+.toc2-pgs strong { font-size: 8.6px; color: var(--navy); font-weight: 800; }
+.toc2-rpill {
+  font-size: 7.0px; font-weight: 800; color: var(--c, #475569); background: var(--w, #F1F5F9);
+  border: 0.75px solid var(--b, #CBD5E1); border-radius: 99px; padding: 1.5px 5px; line-height: 1.1;
+}
+.toc2-subnote {
+  padding: 5px 10px 6px; background: #F8FAFC; border-top: 0.75px solid #E2E8F0;
+  font-size: 7.95px; line-height: 1.32; color: #475569;
+}
+.toc2-subnote b { color: var(--c, var(--navy)); }
+.toc2-tip {
+  background: var(--ivory); border: 1px solid #DFD5C0; border-left: 4px solid var(--kt1);
+  border-radius: 0 6px 6px 0; padding: 10px 12px; font-size: 8.5px; line-height: 1.4; color: #334155;
+}
+.toc2-tip > b:first-child { display: block; color: var(--navy); font-size: 8.1px; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 2.5px; }
+.toc2-sb {
+  margin-top: auto; background: var(--ivory); border: 1px solid #DFD5C0;
+  border-left: 4px solid var(--gold-bright); border-radius: 0 6px 6px 0;
+  padding: 11px 13px;
+}
+.toc2-sb-hd { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+.toc2-sb-hd b { font-size: 8.6px; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: var(--navy); }
+.toc2-sb-hd span { font-size: 8.1px; font-weight: 700; color: var(--muted); }
+.toc2-sb-hd em { font-style: normal; font-weight: 800; color: var(--navy); background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 4px; padding: 2px 8px; margin-left: 8px; }
+.score-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; }
+.score-cell { border: 1px solid #CBD5E1; border-top: 2.5px solid var(--c, var(--navy)); border-radius: 0 0 5px 5px; padding: 7px 6px; text-align: center; background: #FFFFFF; }
+.score-cell span { display: block; font-size: 7.6px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+.score-cell b { font-family: 'Lora', serif; font-size: 12.5px; color: var(--navy); }
 
-/* Compact TOC & Provenance modifiers (used only for high-topic-count units like 116p Medicine) */
-.toc-tbl.compact th { padding: 4.5px 5px; font-size: 7.3px; }
-.toc-tbl.compact td { font-size: 8.1px; padding: 2.55px 5px; line-height: 1.18; }
-.toc-tbl.compact tr.meta-row td { font-size: 7.85px; padding: 2.7px 5px; }
-.toc-tbl.compact tr.kt-sep td { font-size: 7.4px; padding: 4px 5px 2.4px; }
-.toc-tbl.compact .chk-sq { width: 9.5px; height: 9.5px; }
+/* Compact Provenance modifier (used only for high-topic-count units like 118p Medicine) */
 .prov2-tbl.compact { font-size: 6.45px; }
 .prov2-tbl.compact th { padding: 3.5px 3.5px; font-size: 6.3px; }
 .prov2-tbl.compact td { padding: 3.2px 3.5px; line-height: 1.2; }
@@ -1426,30 +1524,71 @@ ${CFG.extraCss || ''}
 .ak2-row b.n { font-weight: 800; color: var(--c); font-size: 9.3px; }
 .ak2-row strong { color: var(--navy); }
 
-/* ---- pp. 72–73 EXAM QUICK-MAP & PRACTICE BANK (v5 unboxed editorial) ---- */
-.eqm-card { border-top: 2px solid var(--c); background: #fff; padding: 14px 0 12px; margin-bottom: 10px; border-bottom: 1px solid #cbd5e1; }
-.eqm-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 5px; }
-.eqm-top h3 { font-family: 'Lora', serif; font-size: 15.5px; font-weight: 700; color: var(--navy); }
-.eqm-top span { font-size: 8.3px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--c); }
-.eqm-stem { font-family: 'Lora', serif; font-style: italic; font-size: 10.6px; color: #1e293b; margin-bottom: 7px; }
-.eqm-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 16px; font-size: 9.25px; line-height: 1.42; margin-bottom: 8px; }
+/* ---- pp. 72–73 EXAM QUICK-MAP & PRACTICE BANK (Theme C cards matching p. 115) ---- */
+.eqm-inner, .epb-inner { gap: 13px !important; }
+.eqm-card {
+  background: #F8FAFC; border: 1px solid #CBD5E1; border-left: 4px solid var(--c);
+  border-radius: 0 7px 7px 0; padding: 14px 15px;
+}
+.eqm-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; gap: 8px; }
+.eqm-top h3 { font-family: 'Lora', serif; font-size: 15.2px; font-weight: 700; color: var(--navy); }
+.eqm-top span {
+  font-size: 7.9px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase;
+  color: #FFFFFF; background: var(--c); padding: 2.5px 8px; border-radius: 99px; white-space: nowrap;
+}
+.eqm-stem { font-family: 'Lora', serif; font-style: italic; font-size: 10.4px; color: #334155; margin-bottom: 7px; }
+.eqm-grid { display: grid; grid-template-columns: 1.28fr 1fr; gap: 14px; font-size: 9.25px; line-height: 1.4; margin-bottom: 8px; color: #1E293B; }
 .eqm-grid b { color: var(--navy); }
-.eqm-starters { display: grid; grid-template-columns: 1fr 1fr; gap: 7px 14px; border-top: 0.85px dashed #cbd5e1; padding-top: 8px; font-size: 8.6px; line-height: 1.36; color: #334155; }
-.eqm-starters div { background: var(--ivory); padding: 5.5px 9px; }
+.eqm-starters { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; border-top: 1px solid #CBD5E1; padding-top: 7px; font-size: 8.65px; line-height: 1.34; color: #334155; }
+.eqm-starters div { background: #FFFFFF; border: 0.85px solid #E2E8F0; border-left: 2.5px solid var(--c); border-radius: 0 4px 4px 0; padding: 5px 8px; }
 .eqm-starters b { color: var(--c); }
-.caps-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; margin-top: 6px; }
-.cap-item { border-top: 1.5px solid #b45309; padding: 8px 0 4px; font-size: 9px; line-height: 1.4; color: #1e293b; }
-.cap-item b { display: block; color: #92400e; margin-bottom: 2px; }
+.caps-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 11px; }
+.cap-item {
+  background: #FFFBEB; border: 1px solid #FDE68A; border-left: 3.5px solid #B45309;
+  border-radius: 0 5px 5px 0; padding: 10px 11px; font-size: 9.2px; line-height: 1.38; color: #1e293b;
+}
+.cap-item b { display: block; color: #92400e; margin-bottom: 2px; font-size: 9.0px; }
 
-.epb-grp { margin-bottom: 16px; }
-.epb-gh { font-size: 8.9px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--navy); border-top: 2px solid var(--navy); border-bottom: 1px solid #cbd5e1; padding: 6px 0; margin-bottom: 4px; }
-.epb-row { display: grid; grid-template-columns: 74px 1fr 44px; gap: 10px; align-items: start; background: #fff; border-bottom: 0.75px solid #e2e8f0; padding: 12px 0; }
-.epb-tag { font-size: 8.2px; font-weight: 800; color: var(--c); text-transform: uppercase; letter-spacing: 0.05em; padding-top: 2px; }
-.epb-stem { font-family: 'Lora', serif; font-size: 11.4px; line-height: 1.42; color: var(--ink); }
-.epb-bul { margin-top: 5px; padding-left: 16px; font-family: 'Inter', sans-serif; font-size: 9.2px; line-height: 1.38; color: #334155; }
-.epb-mks { text-align: right; font-size: 9.4px; font-weight: 800; color: var(--navy); padding-top: 2px; }
-.epb-chk { display: flex; justify-content: flex-end; gap: 14px; font-size: 8.1px; font-weight: 700; color: var(--muted); margin: 4px 2px 6px; }
-.epb-callout { margin-top: auto; border-top: 2px solid var(--gold-bright); background: var(--ivory); padding: 13px 15px; font-size: 9.6px; line-height: 1.46; color: #1e293b; }
+.c-navy-bar {
+  margin-top: auto; background: #14233C; border-left: 4px solid #E5B246;
+  border-radius: 0 7px 7px 0; padding: 11px 14px; color: #F1F5F9;
+  display: flex; flex-direction: column; gap: 4px;
+}
+.c-navy-bar .cnb-k { font-size: 8.5px; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: #FDE68A; }
+.c-navy-bar .cnb-b { font-size: 9.45px; line-height: 1.42; color: #E2E8F0; }
+.c-navy-bar .cnb-b b, .c-navy-bar .cnb-b strong { color: #FFFFFF; }
+.c-navy-bar .cnb-b i { color: #FDE68A; }
+
+.epb-groups { display: flex; flex-direction: column; gap: 15px; flex: 1 1 auto; }
+.epb-grp { border: 1px solid #CBD5E1; border-radius: 6px; overflow: hidden; background: #FFFFFF; }
+.epb-gh {
+  font-size: 8.4px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em;
+  color: #FFFFFF; background: var(--navy); padding: 7.5px 12px;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.epb-row {
+  display: grid; grid-template-columns: 76px 1fr 48px; gap: 10px; align-items: start;
+  background: #FFFFFF; border-bottom: 0.75px solid #E2E8F0; padding: 16px 12px;
+}
+.epb-row:nth-of-type(even) { background: #F8FAFC; }
+.epb-row:last-of-type { border-bottom: none; }
+.epb-tag {
+  font-size: 7.5px; font-weight: 800; color: #FFFFFF; background: var(--c);
+  text-transform: uppercase; letter-spacing: 0.05em; padding: 2.5px 6px;
+  border-radius: 4px; text-align: center; white-space: nowrap; margin-top: 2px;
+}
+.epb-stem { font-family: 'Lora', serif; font-size: 11.2px; line-height: 1.38; color: var(--ink); }
+.epb-bul { margin-top: 4px; padding-left: 16px; font-family: 'Inter', sans-serif; font-size: 9.0px; line-height: 1.36; color: #334155; }
+.epb-mks {
+  text-align: center; font-size: 8.6px; font-weight: 800; color: var(--navy);
+  background: #F1F5F9; border: 1px solid #CBD5E1; border-radius: 4px; padding: 2px 4px; margin-top: 2px;
+}
+.epb-chk {
+  display: flex; justify-content: flex-end; gap: 14px; font-size: 8.0px; font-weight: 700;
+  color: #475569; background: #F8FAFC; border-top: 0.8px solid #E2E8F0; padding: 5px 12px;
+}
+.epb-callout { margin-top: auto; background: #14233C; border-left: 4px solid #E5B246; border-radius: 0 7px 7px 0; padding: 12px 15px; font-size: 9.4px; line-height: 1.44; color: #E2E8F0; }
+.epb-callout b { color: #FDE68A; }
 
 /* ---- pp. 74–77 4-PAGE FILLABLE VISUAL KNOWLEDGE ORGANISER TIMELINE + EXAM CLOCK (v6) ---- */
 .fto-stack { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 11px; margin-top: 6px; }
@@ -1492,26 +1631,91 @@ ${CFG.extraCss || ''}
 .prov2-tbl tr:nth-child(even) td { background: #fafbfd; }
 .prov2-tbl td.pp { white-space: nowrap; font-weight: 800; color: var(--navy); width: 28px; }
 
-/* ---- p. 79 HUB & p. 80 COMMAND WORDS + EDITION DETAILS (v5 unboxed editorial) ---- */
-.hub-hero { display: grid; grid-template-columns: 112px 1fr; gap: 18px; align-items: center; background: var(--navy); color: #fff; padding: 22px 24px; border-bottom: 3px solid var(--gold-bright); margin-bottom: 20px; }
-.hub-qr { background: #fff; padding: 6px; width: 106px; height: 106px; }
+/* ---- p. 79 DIGITAL HUB & p. 80 INSIDE BACK COVER (Theme C · zero space-between deserts) ---- */
+.hub-inner { gap: 25px !important; }
+.bk80-inner { gap: 17px !important; }
+.hub-qr-card {
+  display: grid; grid-template-columns: 108px 1fr; gap: 18px; align-items: center;
+  background: var(--ivory); border: 1px solid #DFD5C0; border-left: 4.5px solid var(--gold-bright);
+  border-radius: 0 7px 7px 0; padding: 22px 22px;
+}
+.hub-qr { background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 6px; padding: 5px; width: 102px; height: 102px; box-shadow: 0 1px 4px rgba(15,23,42,0.1); }
 .hub-qr svg { width: 100%; height: 100%; display: block; }
-.hub-hero h2 { font-family: 'Lora', serif; font-size: 20px; font-weight: 700; margin-bottom: 5px; }
-.hub-hero p { font-family: 'Lora', serif; font-size: 11.2px; line-height: 1.46; color: #e2e8f0; }
-.hub-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 20px; }
-.hub-card { border-top: 2px solid var(--c); background: #fff; padding: 14px 0; border-bottom: 1px solid #cbd5e1; }
-.hub-card h3 { font-family: 'Lora', serif; font-size: 13px; font-weight: 700; color: var(--navy); margin-bottom: 5px; }
-.hub-card p { font-size: 9.5px; line-height: 1.44; color: #334155; }
-.eco-box { background: var(--ivory); border-top: 2px solid var(--gold-bright); padding: 16px 18px; margin-bottom: 18px; }
-.eco-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 8px; font-size: 9.5px; line-height: 1.44; }
-.eco-grid div { border-top: 1.5px solid var(--c); padding-top: 7px; }
-.eco-grid b { display: block; font-family: 'Lora', serif; color: var(--navy); margin-bottom: 2px; font-size: 10.2px; }
+.hub-qr-card h2 { font-family: 'Lora', serif; font-size: 19px; font-weight: 700; color: var(--navy); margin-bottom: 6px; line-height: 1.15; }
+.hub-qr-card p { font-size: 10.1px; line-height: 1.46; color: #1E293B; margin-bottom: 9px; }
+.hub-url-pill {
+  display: inline-block; background: var(--navy); color: #FDE68A; font-family: 'Inter', sans-serif;
+  font-size: 9.5px; font-weight: 800; letter-spacing: 0.04em; padding: 4.5px 12px; border-radius: 99px;
+}
+.hub-ticks { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 9px; font-size: 8.7px; font-weight: 700; color: #334155; }
+.hub-ticks span b { color: var(--kt1); margin-right: 3px; }
+.hub-feat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
+.hub-fcard {
+  background: #F8FAFC; border: 1px solid #CBD5E1; border-top: 3px solid var(--c);
+  border-radius: 0 0 6px 6px; padding: 20px 15px 21px; display: flex; flex-direction: column; gap: 6px;
+}
+.hub-inner .st-mode-b .st-card { padding: 10px 11px; gap: 4.5px; }
+.hub-inner .st-mode-b .st-grid { padding: 9px 10px 10px; gap: 10px; }
+.hub-inner .st-mode-b .st-hdr { padding: 6px 11px; }
+.hub-fnum {
+  display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 19px;
+  border-radius: 4px; background: var(--c); color: #FFFFFF; font-size: 8.3px; font-weight: 800; letter-spacing: 0.04em;
+}
+.hub-fcard h3 { font-family: 'Lora', serif; font-size: 13.0px; font-weight: 700; color: var(--navy); line-height: 1.18; }
+.hub-fcard p { font-size: 9.8px; line-height: 1.46; color: #334155; }
+.hub-bot-grid { display: grid; grid-template-columns: 1.18fr 1fr; gap: 13px; margin-top: auto; }
+.hub-series-card {
+  background: var(--ivory); border: 1px solid #DFD5C0; border-left: 4px solid var(--kt1);
+  border-radius: 0 7px 7px 0; padding: 21px 19px;
+}
+.hub-series-card .k { font-size: 8.2px; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: var(--kt1); margin-bottom: 4px; display: block; }
+.hub-series-card h4 { font-family: 'Lora', serif; font-size: 12.8px; color: var(--navy); margin-bottom: 5px; }
+.hub-series-card p { font-size: 9.65px; line-height: 1.48; color: #334155; }
+.hub-school-card {
+  background: #14233C; border-left: 4px solid #E5B246;
+  border-radius: 0 7px 7px 0; padding: 21px 19px; color: #E2E8F0;
+}
+.hub-school-card .k { font-size: 8.2px; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: #FDE68A; margin-bottom: 4px; display: block; }
+.hub-school-card h4 { font-family: 'Lora', serif; font-size: 12.8px; color: #FFFFFF; margin-bottom: 5px; }
+.hub-school-card p { font-size: 9.65px; line-height: 1.48; color: #E2E8F0; }
+.hub-school-card b { color: #FFFFFF; }
 
-.cw-grid { display: flex; flex-direction: column; gap: 0; margin: 10px 0 12px; border-top: 2px solid var(--navy); }
-.cw-card { display: grid; grid-template-columns: 130px 1fr; gap: 14px; background: #fff; padding: 26px 0; border-bottom: 1px solid #cbd5e1; align-items: center; }
-.cw-badge { font-family: 'Lora', serif; font-size: 15.5px; font-weight: 700; color: var(--c); }
-.cw-badge small { display: block; font-family: 'Inter', sans-serif; font-size: 8px; font-weight: 700; color: var(--muted); margin-top: 3px; text-transform: uppercase; letter-spacing: 0.05em; }
-.cw-card p { font-size: 9.9px; line-height: 1.46; color: #1e293b; }
+.cw-grid { display: flex; flex-direction: column; gap: 12px; }
+.cw-card {
+  display: grid; grid-template-columns: 140px 1fr; gap: 15px; align-items: center;
+  background: var(--w); border: 1px solid var(--b); border-left: 4.5px solid var(--c);
+  border-radius: 0 7px 7px 0; padding: 19px 17px;
+}
+.cw-badge { font-family: 'Lora', serif; font-size: 16.4px; font-weight: 700; color: var(--c); line-height: 1.15; }
+.cw-badge small { display: block; font-family: 'Inter', sans-serif; font-size: 7.9px; font-weight: 800; color: #475569; margin-top: 4px; text-transform: uppercase; letter-spacing: 0.05em; }
+.cw-body p { font-size: 10.15px; line-height: 1.48; color: #1E293B; }
+.cw-watch {
+  margin-top: 7px; background: #FFFFFF; border: 0.85px solid var(--b); border-left: 2.5px solid #B45309;
+  border-radius: 0 4px 4px 0; padding: 5.5px 9px; font-size: 9.05px; line-height: 1.36; color: #334155;
+}
+.cw-watch b { color: #92400E; text-transform: uppercase; font-size: 7.9px; letter-spacing: 0.05em; margin-right: 4px; }
+.hall-chk-bar {
+  background: #14233C; border-left: 4px solid #E5B246; border-radius: 0 7px 7px 0;
+  padding: 16px 17px; color: #F1F5F9;
+}
+.hall-chk-k { font-size: 8.8px; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: #FDE68A; margin-bottom: 9px; }
+.hall-chk-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
+.hall-chk-item { background: rgba(255,255,255,0.08); border-top: 2px solid #E5B246; border-radius: 0 0 5px 5px; padding: 11px 11px; }
+.hall-chk-item b { display: block; font-size: 9.5px; color: #FFFFFF; margin-bottom: 3.5px; }
+.hall-chk-item span { font-size: 8.9px; line-height: 1.42; color: #E2E8F0; }
+.bk-stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; text-align: center; }
+.bk-stat-tile {
+  background: #FFFFFF; border: 1px solid #CBD5E1; border-top: 3px solid var(--c);
+  border-radius: 0 0 6px 6px; padding: 16px 8px;
+}
+.bk-stat-tile b { display: block; font-family: 'Lora', serif; font-size: 25px; color: var(--c); line-height: 1.05; }
+.bk-stat-tile span { display: block; font-size: 8.6px; font-weight: 600; color: #334155; margin-top: 3px; }
+.bk-pub-card {
+  margin-top: auto; background: #F8FAFC; border: 1px solid #CBD5E1; border-top: 2.5px solid var(--navy);
+  border-radius: 0 0 6px 6px; padding: 16px 17px; font-size: 9.35px; line-height: 1.54; color: #334155;
+}
+.bk-pub-card h4 { font-family: 'Lora', serif; font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+.bk-pub-card b { color: var(--navy); }
 `;
 
 // =========================================================================
@@ -1544,11 +1748,15 @@ async function renderPage1Title() {
     ['1964–1973', '1967 & 1973 Wars'],
     ['1974–1995', 'Peace Talks to 1995'],
   ];
-  const eraChips = eraList.map(([dates, lbl], idx) => `<div class="tp-kt-chip" style="--c:var(--kt${idx + 1});"><b>${esc(dates)}</b>${esc(lbl)}</div>`).join('');
+  const eraChips = eraList.map(([dates, lbl], idx) => {
+    const k = P.kt[idx + 1] || P.kt[1];
+    return `<div class="tp-kt-chip" style="--c:${k.main};--w:${k.wash};--b:${k.border};"><b>${esc(dates)}</b>${esc(lbl)}</div>`;
+  }).join('');
   return `
-  <section class="page recto tp-page" data-page="1" data-kind="title">
+  <section class="page recto tp-page" data-page="1" data-kind="title" style="--cover-ac:${COVER_ACCENT};">
+    ${edgeStripHtml(COVER_ACCENT)}
     <div class="tp-top">
-      <div class="tp-brand">${stepLogoSvg(20, P.goldBright, P.navy)}<span>HISTORY<em>STEP</em></span></div>
+      <div class="tp-brand">${stepLogoSvg(20, '#F6CF78', '#FFFFFF')}<span>HISTORY<em>STEP</em></span></div>
       <div class="tp-pill">${esc(CFG.boardPill)}</div>
     </div>
     <div class="tp-head">
@@ -1558,8 +1766,11 @@ async function renderPage1Title() {
       <div class="tp-sub">${esc(CFG.coverStrap)}</div>
       ${ARGS.author ? `<div class="tp-by">By <b>${esc(ARGS.author)}</b></div>` : ''}
     </div>
-    <div class="tp-kt-row" style="grid-template-columns:repeat(${eraList.length}, 1fr);gap:${eraList.length > 3 ? '8px' : '14px'};">${eraChips}</div>
-    <div class="tp-plate"><img src="${uri}" alt="${esc(CFG.frontCoverCaption)}"></div>
+    <div class="tp-kt-row" style="grid-template-columns:repeat(${eraList.length}, 1fr);gap:${eraList.length > 3 ? '7px' : '10px'};">${eraChips}</div>
+    <div class="tp-plate">
+      <div class="tp-plate-imgwrap"><img src="${uri}" alt="${esc(CFG.frontCoverCaption)}"></div>
+      <div class="tp-plate-cap">${esc(CFG.frontCoverCaption)}</div>
+    </div>
     <div class="tp-pillars">
       ${(CFG.p1Pillars || [
         ['Part 1 · Full Colour', '15 Visual Pages + 7 Full Maps'],
@@ -1583,127 +1794,225 @@ async function renderPage1Title() {
 function renderPage2CopyrightMethod() {
   const c = runningChrome(2, '<b>How to Use This Book</b>', 'Method &amp; Imprint');
   return `
-  <section class="page verso" data-page="2" data-kind="copyright">
-    ${c.hdr}
-    <div class="p2-body">
-      <div>
-        <div class="kicker" style="--c:var(--kt1);">One Simple Routine · Write or Speak Aloud</div>
-        <h1 class="h-serif" style="font-size:21.5px;margin-bottom:4px;">Three Steps That Lock Facts Into Memory</h1>
-        <p class="p-sub">Everything sits in one clear sequence with zero filler: revise visually alongside full-page maps, practise active recall on facing spreads (a method often called &lsquo;blurting&rsquo; in schools), and test yourself with 80 rapid questions.</p>
+  <section class="page verso cf-page" data-page="2" data-kind="copyright" style="--c:${P.navy};">
+    <header class="vh" style="--c:${P.navy};">
+      <div class="vh-main">
+        <div class="vh-kt">How to Use This Book &middot; One Simple Routine</div>
+        <h1>Three Steps That Lock Facts Into Memory</h1>
+        <div class="vh-q">Revise visually, practise active recall (often called &lsquo;blurting&rsquo; in schools), and test with 80 rapid questions.</div>
       </div>
-
-      <div class="step-cards">
-        <div class="step-card" style="--c:var(--kt1);--w:var(--kt1-w);--b:var(--kt1-b);">
-          <div class="step-num">1</div>
-          <div>
-            <h3>${esc(CFG.p2Steps?.[0]?.[0] || `Part 1 — Visual Pages & Interleaved Full-Page Maps (Pages 6–${L.part2Start - 1})`)}</h3>
-            <p>${CFG.p2Steps?.[0]?.[1] || `Skim the <b>1915–39 Background Context</b> page (p. 6, not examined directly), then work through all <b>15 examined colour topic pages</b> with uncropped archival photos, balanced perspectives, enriched Key Terms, and <b>7 giant full-page Atlas maps placed right beside their notes</b>. Finish with 14 Treaties (p. 29) and Who&rsquo;s Who (pp. 30–31).`}</p>
-          </div>
-        </div>
-        <div class="step-card" style="--c:var(--kt2);--w:var(--kt2-w);--b:var(--kt2-b);">
-          <div class="step-num">2</div>
-          <div>
-            <h3>${esc(CFG.p2Steps?.[1]?.[0] || `Part 2 — ${EXAMINED_TOPICS.length} Facing Active Recall Spreads (Pages ${L.part2Start}–${L.part2End})`)}</h3>
-            <p>${CFG.p2Steps?.[1]?.[1] || `Every spread pairs a <b>Left-Hand 1-Min Recall Key</b> with a matching <b>Right-Hand 1-Min Recall Sheet</b>. Cover the left page (or fold it back), write 3 facts per pillar on the spacious 8.5&nbsp;mm lines — OR scan the top-right <b>1-MIN AUDIO QR</b> and <b>say them out loud</b> — then uncover immediately to check and fix every gap in <b>green pen</b>.`}</p>
-          </div>
-        </div>
-        <div class="step-card" style="--c:var(--kt3);--w:var(--kt3-w);--b:var(--kt3-b);">
-          <div class="step-num">3</div>
-          <div>
-            <h3>${esc(CFG.p2Steps?.[2]?.[0] || `Part 3 — ${EXPECTED_QUIZ_QS} Quiz Qs, Exam Bank & Fillable Timeline (Pages ${L.quizStart}–${L.orgEnd})`)}</h3>
-            <p>${CFG.p2Steps?.[2]?.[1] || `Test all <b>80 Quick-Fire Retrieval Questions</b> (KT 1–3 plus a Synoptic Mixed Challenge, pp. 62–69), mark fast with the compact 2-page Answer Key (pp. 70–71), practise the <b>9 Paper 2P Knowledge Stems</b> (p. 73), and complete the <b>4-page Fillable Visual Knowledge Organiser Timeline</b> (pp. 74–77, with the 55-minute Paper 2P Exam Clock).`}</p>
-          </div>
-        </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>3</b><span>READ &middot; RECALL &middot; TEST</span></div>
       </div>
-
-      <div>
-        <div class="sec-band" style="--c:var(--navy);"><span>Four Proven Habits That Double Retention</span><small>Use these every week</small></div>
-        <div class="habit-grid">
-          <div class="habit-card" style="--c:var(--kt1);--w:var(--kt1-w);--b:var(--kt1-b);">
-            <div class="habit-ico">1</div>
-            <div><h4>12–15 Min Focused Bursts</h4><p>One Part 1 visual page + one facing Recall spread beats passive re-reading for an hour. Two topics a week locks in dates and links.</p></div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.navy)}
+      <div class="c-inner p2-inner">
+        <div class="step-cards">
+          <div class="step-card" style="--c:var(--kt1);--w:var(--kt1-w);--b:var(--kt1-b);">
+            <div class="step-num">1</div>
+            <div>
+              <h3>${esc(CFG.p2Steps?.[0]?.[0] || `Part 1 — Visual Pages & Interleaved Full-Page Maps (Pages 6–${L.part2Start - 1})`)}</h3>
+              <p>${CFG.p2Steps?.[0]?.[1] || `Skim the <b>1915–39 Background Context</b> page (p. 6, not examined directly), then work through all <b>15 examined colour topic pages</b> with uncropped archival photos, balanced perspectives, enriched Key Terms, and <b>7 giant full-page Atlas maps placed right beside their notes</b>. Finish with 14 Treaties (p. 29) and Who&rsquo;s Who (pp. 30–31).`}</p>
+            </div>
           </div>
-          <div class="habit-card" style="--c:var(--kt2);--w:var(--kt2-w);--b:var(--kt2-b);">
-            <div class="habit-ico">2</div>
-            <div><h4>Write Links, Not Just Dates</h4><p>Isolated dates earn few marks alone. Practise every &ldquo;This led to&hellip;&rdquo; column so cause and consequence stay connected.</p></div>
+          <div class="step-card" style="--c:var(--kt2);--w:var(--kt2-w);--b:var(--kt2-b);">
+            <div class="step-num">2</div>
+            <div>
+              <h3>${esc(CFG.p2Steps?.[1]?.[0] || `Part 2 — ${EXAMINED_TOPICS.length} Facing Active Recall Spreads (Pages ${L.part2Start}–${L.part2End})`)}</h3>
+              <p>${CFG.p2Steps?.[1]?.[1] || `Every spread pairs a <b>Left-Hand 1-Min Recall Key</b> with a matching <b>Right-Hand 1-Min Recall Sheet</b>. Cover the left page (or fold it back), write 3 facts per pillar on the spacious 8.5&nbsp;mm lines — OR scan the top-right <b>1-MIN AUDIO QR</b> and <b>say them out loud</b> — then uncover immediately to check and fix every gap in <b>green pen</b>.`}</p>
+            </div>
           </div>
-          <div class="habit-card" style="--c:var(--kt3);--w:var(--kt3-w);--b:var(--kt3-b);">
-            <div class="habit-ico">3</div>
-            <div><h4>Reuse Clean With Audio QRs</h4><p>Recall <i>out loud</i> using the QR codes (or write in your exercise book) to keep blank sheets ready for a sibling or class reuse.</p></div>
-          </div>
-          <div class="habit-card" style="--c:var(--gold);--w:var(--gold-wash);--b:#fcd34d;">
-            <div class="habit-ico">4</div>
-            <div><h4>Cover, Check &amp; Re-Test</h4><p>Write your top missed fact in the bottom box on each Recall sheet and revisit that single spread 3 days later until recalled cold.</p></div>
+          <div class="step-card" style="--c:var(--kt3);--w:var(--kt3-w);--b:var(--kt3-b);">
+            <div class="step-num">3</div>
+            <div>
+              <h3>${esc(CFG.p2Steps?.[2]?.[0] || `Part 3 — ${EXPECTED_QUIZ_QS} Quiz Qs, Exam Bank & Fillable Timeline (Pages ${L.quizStart}–${L.orgEnd})`)}</h3>
+              <p>${CFG.p2Steps?.[2]?.[1] || `Test all <b>80 Quick-Fire Retrieval Questions</b> (KT 1–3 plus a Synoptic Mixed Challenge, pp. 62–69), mark fast with the compact 2-page Answer Key (pp. 70–71), practise the <b>9 Paper 2P Knowledge Stems</b> (p. 73), and complete the <b>4-page Fillable Visual Knowledge Organiser Timeline</b> (pp. 74–77, with the 55-minute Paper 2P Exam Clock).`}</p>
+            </div>
           </div>
         </div>
-      </div>
 
-      <div>
-        <div class="sec-band" style="--c:var(--kt1);margin-top:4px;"><span>${esc(CFG.p2RulesHeading || 'Three Golden Rules for Calm, Impartial GCSE Writing')}</span></div>
-        <div class="impartial-rules">
-          ${(CFG.p2Rules || [
-            ['1. Name Exact Actors', 'Say <i>Irgun</i>, <i>Nasser&rsquo;s govt</i>, <i>Likud</i>, <i>PFLP</i>, or <i>Hamas</i> &mdash; never &ldquo;all Arabs&rdquo; or &ldquo;all Israelis&rdquo;.'],
-            ['2. Attribute Both Views', 'Explain <i>why</i> perspectives differed (e.g. <i>War of Independence / al-Nakba</i>) without taking sides.'],
-            ['3. Strictly 1945–1995', 'Exam questions start in 1945 and stop at Oslo II / Rabin&rsquo;s death (Nov 1995). Skip current news.'],
-          ]).map(([h, txt], i) => `<div class="imp-pill" style="--c:var(--kt${i + 1});"><b>${esc(h)}</b>${txt}</div>`).join('')}
+        <div>
+          <div class="p2-sec-lbl"><span>Four Proven Habits That Double Retention</span><small>Use these every week</small></div>
+          <div class="habit-grid">
+            <div class="habit-card" style="--c:var(--kt1);">
+              <div class="habit-ico">1</div>
+              <div><h4>12–15 Min Focused Bursts</h4><p>One Part 1 visual page + one facing Recall spread beats passive re-reading for an hour. Two topics a week locks in dates and links.</p></div>
+            </div>
+            <div class="habit-card" style="--c:var(--kt2);">
+              <div class="habit-ico">2</div>
+              <div><h4>Write Links, Not Just Dates</h4><p>Isolated dates earn few marks alone. Practise every &ldquo;This led to&hellip;&rdquo; column so cause and consequence stay connected.</p></div>
+            </div>
+            <div class="habit-card" style="--c:var(--kt3);">
+              <div class="habit-ico">3</div>
+              <div><h4>Say It Out Loud First</h4><p>Scan the 1-Min Audio QR before lifting your pen. Hearing and speaking each pillar aloud activates a second memory pathway before you write from memory.</p></div>
+            </div>
+            <div class="habit-card" style="--c:var(--gold);">
+              <div class="habit-ico">4</div>
+              <div><h4>Cover, Check &amp; Re-Test</h4><p>Write your top missed fact in the bottom box on each Recall sheet and revisit that single spread 3 days later until recalled cold.</p></div>
+            </div>
+          </div>
         </div>
-      </div>
 
-      <div class="imprint-box">
-        <p><b>Published by HistoryStep</b> (historystep.co.uk &middot; contact@historystep.co.uk). First Full-Colour Edition, 2027. Edition ID: <b>${esc(CFG.editionId)}</b>. Format: 8.5 &times; 11 in (215.9 &times; 279.4 mm), Standard Color, ${TOTAL_PAGES} pages.</p>
-        <p>${CFG.p2ImprintBoard || '<b>Independent Publication Notice (UK TMA 1994 s.11(2)(c)):</b> Aligned to Pearson Edexcel GCSE (9–1) History Paper 2 Period Study, Option P5 (1HI0/P5), 2026+ revised specification (55 mins, 32 marks, split Q1a/b 4+4m, 0 SPaG). Independent study guide; not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.'}</p>
-        ${CFG.p2ImprintImpartial === false || CFG.p2ImprintImpartial === '' ? '' : `<p>${CFG.p2ImprintImpartial || '<b>Statutory Impartiality Notice:</b> Written in strict compliance with Sections 406 and 407 of the Education Act 1996 and DfE <i>Political impartiality in schools</i> guidance (updated March 2025). Israeli, Palestinian, Arab state, British, US, and UN perspectives are presented factually and calmly.'}</p>`}
-        <div class="imprint-note-row">
-          <div><b>Commercial Asset Clearance:</b> Every photo, portrait, and GIS map is commercially cleared (PD, US Gov 17 U.S.C. &sect;105, UK Crown PD, CC0, CC BY 4.0, or HistoryStep Natural Earth IP &mdash; zero AI artwork, zero external raster maps). Credits on <b>p. ${L.provPg}</b>.</div>
-          <div><b>Companion Rights:</b> &copy; 2027 HistoryStep. All original text, layouts, quizzes, and GIS cartography reserved. School enquiries: contact@historystep.co.uk. Printed via Amazon KDP.</div>
+        <div>
+          <div class="p2-sec-lbl" style="border-bottom-color:var(--kt1);color:var(--kt1);"><span>${esc(CFG.p2RulesHeading || 'Three Golden Rules for Calm, Impartial GCSE Writing')}</span></div>
+          <div class="impartial-rules">
+            ${(CFG.p2Rules || [
+              ['1. Name Exact Actors', 'Say <i>Irgun</i>, <i>Nasser&rsquo;s govt</i>, <i>Likud</i>, <i>PFLP</i>, or <i>Hamas</i> &mdash; never &ldquo;all Arabs&rdquo; or &ldquo;all Israelis&rdquo;.'],
+              ['2. Attribute Both Views', 'Explain <i>why</i> perspectives differed (e.g. <i>War of Independence / al-Nakba</i>) without taking sides.'],
+              ['3. Strictly 1945–1995', 'Exam questions start in 1945 and stop at Oslo II / Rabin&rsquo;s death (Nov 1995). Skip current news.'],
+            ]).map(([h, txt], i) => `<div class="imp-pill" style="--c:var(--kt${i + 1});"><b>${esc(h)}</b>${txt}</div>`).join('')}
+          </div>
         </div>
+
+        <div class="imprint-box">
+          <p><b>Published by HistoryStep</b> (historystep.co.uk &middot; contact@historystep.co.uk). First Full-Colour Edition, 2027. Edition ID: <b>${esc(CFG.editionId)}</b>. Format: 8.5 &times; 11 in (215.9 &times; 279.4 mm), Standard Color, ${TOTAL_PAGES} pages.</p>
+          <p>${CFG.p2ImprintBoard || '<b>Independent Publication Notice (UK TMA 1994 s.11(2)(c)):</b> Aligned to Pearson Edexcel GCSE (9–1) History Paper 2 Period Study, Option P5 (1HI0/P5), 2026+ revised specification (55 mins, 32 marks, split Q1a/b 4+4m, 0 SPaG). Independent study guide; not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel.'}</p>
+          ${CFG.p2ImprintImpartial === false || CFG.p2ImprintImpartial === '' ? '' : `<p>${CFG.p2ImprintImpartial || '<b>Statutory Impartiality Notice:</b> Written in strict compliance with Sections 406 and 407 of the Education Act 1996 and DfE <i>Political impartiality in schools</i> guidance (updated March 2025). Israeli, Palestinian, Arab state, British, US, and UN perspectives are presented factually and calmly.'}</p>`}
+          <div class="imprint-note-row">
+            <div><b>Commercial Asset Clearance:</b> Every photo, portrait, and GIS map is commercially cleared (PD, US Gov 17 U.S.C. &sect;105, UK Crown PD, CC0, CC BY 4.0, or HistoryStep Natural Earth IP &mdash; zero AI artwork, zero external raster maps). Credits on <b>p. ${L.provPg}</b>.</div>
+            <div><b>Companion Rights:</b> &copy; 2027 HistoryStep. All original text, layouts, quizzes, and GIS cartography reserved. School enquiries: contact@historystep.co.uk. Printed via Amazon KDP.</div>
+          </div>
+        </div>
+        ${c.ftr}
       </div>
     </div>
-    ${c.ftr}
   </section>`;
 }
 
 function renderPage3Contents() {
   const c = runningChrome(3, '<b>Contents &amp; Mastery Tracker</b>', 'Complete Book Map');
+  const isDense = EXAMINED_TOPICS.length > 18;
+  const topicIndexMap = new Map(EXAMINED_TOPICS.map((t, idx) => [t.id, idx]));
 
-  const metaTop = CFG.p3MetaTop || `
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--navy);">INTRO</td><td>Master Timeline (1915–1995) &amp; 3-Key-Topic Coverage Roadmap</td><td class="toc-pg">pp. 4–5</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="ctx-row"><td class="toc-code" style="--c:#475569;">CTX</td><td>${esc(CTX_TOPIC.title)} <span class="ctx-badge">Background Only &middot; Not Examined</span></td><td class="toc-pg">p. 6</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:#64748b;"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>`;
-
-  let lastKt = 0;
-  const topicRows = EXAMINED_TOPICS.map((t, i) => {
+  const topicRow = (t, compact = false) => {
     const k = P.kt[t.ktNum];
-    const sep = t.ktNum !== lastKt
-      ? `<tr class="kt-sep" style="--c:${k.main};--w:${k.wash};--b:${k.border};"><td colspan="7">${esc(k.title)}</td></tr>`
-      : '';
-    lastKt = t.ktNum;
+    const i = topicIndexMap.get(t.id);
     const revP = TOPIC_REV_PG.get(t.id);
     const blL = L.part2Start + i * 2;
     const blR = blL + 1;
     const mapPg = t.mapRef ? (MAP_PG_BY_NUM.get(t.mapRef.num) || t.mapRef.page) : null;
-    const extraBadge = t.tocNote ? ` <span style="font-size:7.6px;color:${k.main};font-weight:700;">${esc(t.tocNote)}</span>` : (mapPg ? ` <span style="font-size:7.6px;color:${k.main};font-weight:700;">(Map p. ${mapPg})</span>` : '');
-    return `${sep}<tr>
-      <td class="toc-code" style="--c:${k.main};">${esc(t.ktCode)}</td>
-      <td>${esc(t.title)}${extraBadge}</td>
-      <td class="toc-pg">p. ${revP}</td>
-      <td class="toc-pg">pp. ${blL}–${blR}</td>
-      <td class="c" style="--c:${k.main};"><span class="chk-sq"></span></td>
-      <td class="c" style="--c:${k.main};"><span class="chk-sq"></span></td>
-      <td class="c" style="--c:${k.main};"><span class="chk-sq"></span></td>
-    </tr>`;
-  }).join('');
+    const shortTag = t.tocNote ? ` <span class="tag" style="--c:${k.main};">${esc(t.tocNote)}</span>` : (mapPg ? ` <span class="tag" style="--c:${k.main};">(Map p.&nbsp;${mapPg})</span>` : '');
+    const codeLabel = isDense ? esc(t.ktCode.replace(/^KT\s*/i, '')) : esc(t.ktCode);
+    return `<div class="toc2-row${compact ? ' compact' : ''}">
+      <span class="toc2-cd" style="--c:${k.main};">${codeLabel}</span>
+      <span class="toc2-tt">${esc(t.title)}${shortTag}</span>
+      <span class="toc2-pgs"><strong>p.&nbsp;${revP}</strong><span class="toc2-rpill" style="--c:${k.main};--w:${k.wash};--b:${k.border};">R&nbsp;${blL}&ndash;${blR}</span></span>
+    </div>`;
+  };
 
-  const metaBot = CFG.p3MetaBot || `
-    <tr class="kt-sep" style="--c:var(--navy);--w:#f1f5f9;--b:#cbd5e1;"><td colspan="7">Reference, Quizzes, Exam Skills &amp; Visual Knowledge Organiser</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--navy);">REF</td><td>14 Essential Treaties (p. 29) &amp; Colour Who&rsquo;s Who — 16 Leaders (pp. 30–31)</td><td class="toc-pg">pp. 29–31</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--navy);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt3);">QUIZ</td><td>80 Quick-Fire Retrieval Qs (pp. 62–69) &amp; Compact Answer Key (pp. 70–71)</td><td class="toc-pg">pp. 62–71</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c" style="--c:var(--kt3);"><span class="chk-sq"></span></td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--gold);">EXAM</td><td>Paper 2P Quick-Map (p. 72) &amp; 9 Exercise-Book Exam Stems (p. 73)</td><td class="toc-pg">pp. 72–73</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--gold);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt1);">ORG 1</td><td>Fillable Visual Knowledge Organiser Timeline: 1945–67 (KT 1–2A)</td><td class="toc-pg">pp. 74–75</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt1);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:var(--kt2);">ORG 2</td><td>Fillable Visual Knowledge Organiser Timeline: 1968–95 (KT 2B–3) + Exam Clock</td><td class="toc-pg">pp. 76–77</td><td class="toc-pg">&mdash;</td><td class="c" style="--c:var(--kt2);"><span class="chk-sq"></span></td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>
-    <tr class="meta-row"><td class="toc-code" style="--c:#475569;">BACK</td><td>Picture Credits (p. 78) &middot; Free Audio Hub (p. 79) &middot; Command Words &amp; Details (p. 80)</td><td class="toc-pg">pp. 78–80</td><td class="toc-pg">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td><td class="c">&mdash;</td></tr>`;
+  const renderEraCard = (ktNum, compact = false) => {
+    const k = P.kt[ktNum];
+    const list = EXAMINED_TOPICS.filter((t) => t.ktNum === ktNum);
+    if (!list.length) return '';
+    const firstIdx = topicIndexMap.get(list[0].id);
+    const lastIdx = topicIndexMap.get(list[list.length - 1].id);
+    const blRange = `Recall ${L.part2Start + firstIdx * 2}–${L.part2Start + lastIdx * 2 + 1}`;
+    const customExtras = isDense
+      ? PART1_SLOTS.filter((s) => (s.kind === 'custom' && s.spec?.ktNum === ktNum) || (s.kind === 'map' && s.map?.ktNum === ktNum))
+      : [];
+    const subNote = customExtras.length
+      ? `<div class="toc2-subnote" style="--c:${k.main};"><b>Visual Guides &amp; Maps:</b> ${customExtras.map((s) => {
+          const lbl = s.kind === 'map'
+            ? (s.map.shortLabel || `Atlas Map ${s.map.num}`)
+            : (CFG.customTocLabels?.[s.key] || s.spec?.runLeft || s.key.replace(/_/g, ' '));
+          return `${esc(lbl)} (p.&nbsp;${s.pgNo})`;
+        }).join(' &middot; ')}</div>`
+      : '';
+    return `<div class="toc2-card">
+      <div class="toc2-hd" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
+        <b>${esc(k.title.replace(/^Key Topic \d+\s*·\s*/, `${k.short} · `))}</b>
+        <span>${esc(blRange)}</span>
+      </div>
+      <div class="toc2-body">${list.map((t) => topicRow(t, compact)).join('')}</div>
+      ${subNote}
+    </div>`;
+  };
+
+  const frontCard = `<div class="toc2-card tint">
+    <div class="toc2-hd navy"><b>Start Here &middot; Big Picture</b><span>pp. 4&ndash;${CTX_TOPIC ? 6 : 5}</span></div>
+    <div class="toc2-body">
+      <div class="toc2-row${isDense ? ' compact' : ''}"><span class="toc2-cd">INTRO</span><span class="toc2-tt">${esc(CFG.p4Title || 'Master Timeline')} &amp; Course Roadmap</span><span class="toc2-pgs"><strong>pp.&nbsp;4&ndash;5</strong></span></div>
+      ${CTX_TOPIC ? `<div class="toc2-row${isDense ? ' compact' : ''}"><span class="toc2-cd" style="--c:#475569;">CTX</span><span class="toc2-tt">${esc(CTX_TOPIC.title)} <span class="tag" style="--c:#64748b;">(Setup Only)</span></span><span class="toc2-pgs"><strong>p.&nbsp;6</strong></span></div>` : ''}
+    </div>
+  </div>`;
+
+  let gridHtml = '';
+  if (!isDense) {
+    const customSlots = PART1_SLOTS.filter((s) => s.kind === 'custom');
+    const refRows = REF_SLOTS.map((s) => {
+      if (s.kind === 'treaties') return `<div class="toc2-row"><span class="toc2-cd">REF</span><span class="toc2-tt">${esc(CFG.treatiesHeading || 'Key Treaties & Resolutions')}</span><span class="toc2-pgs"><strong>p.&nbsp;${s.pgNo}</strong></span></div>`;
+      if (s.kind === 'custom') return `<div class="toc2-row"><span class="toc2-cd" style="--c:${P.kt[s.ktNum || 1].main};">FOCUS</span><span class="toc2-tt">${esc(s.runLeft || s.key)}</span><span class="toc2-pgs"><strong>p.&nbsp;${s.pgNo}</strong></span></div>`;
+      if (s.kind === 'whos-who' && s.pIdx === 0) {
+        const lastWw = REF_SLOTS.filter((r) => r.kind === 'whos-who').slice(-1)[0];
+        const pgTxt = lastWw && lastWw.pgNo !== s.pgNo ? `pp.&nbsp;${s.pgNo}&ndash;${lastWw.pgNo}` : `p.&nbsp;${s.pgNo}`;
+        return `<div class="toc2-row"><span class="toc2-cd" style="--c:var(--gold);">BIOS</span><span class="toc2-tt">Colour Who&rsquo;s Who &mdash; 16 Figures (Audio QRs)</span><span class="toc2-pgs"><strong>${pgTxt}</strong></span></div>`;
+      }
+      return '';
+    }).join('');
+
+    const mapsCard = `<div class="toc2-card">
+      <div class="toc2-hd" style="--c:${COVER_ACCENT};--w:#F8FAFC;--b:#CBD5E1;"><b>Atlas Maps${customSlots.length ? ' &amp; Deep Dives' : ''}</b><span>${CFG.atlasMaps.length} Original GIS Maps</span></div>
+      <div class="toc2-body">
+        ${CFG.atlasMaps.map((m) => {
+          const k = P.kt[m.ktNum];
+          const pg = MAP_PG_BY_NUM.get(m.num) || m.pageNo;
+          const shortTitle = m.shortLabel || String(m.title || '').replace(/\s*\([^)]*\)\s*$/, '');
+          return `<div class="toc2-row compact"><span class="toc2-cd" style="--c:${k.main};">MAP ${m.num}</span><span class="toc2-tt">${esc(shortTitle)}</span><span class="toc2-pgs"><strong>p.&nbsp;${pg}</strong></span></div>`;
+        }).join('')}
+        ${customSlots.map((s) => {
+          const k = P.kt[s.spec?.ktNum || 1];
+          const lbl = CFG.customTocLabels?.[s.key] || String(s.spec?.runLeft || '').replace(/^[^·]+·\s*/, '') || s.key;
+          return `<div class="toc2-row compact"><span class="toc2-cd" style="--c:${k.main};">FOCUS</span><span class="toc2-tt">${esc(lbl)}</span><span class="toc2-pgs"><strong>p.&nbsp;${s.pgNo}</strong></span></div>`;
+        }).join('')}
+      </div>
+    </div>`;
+
+    const refCard = `<div class="toc2-card">
+      <div class="toc2-hd" style="--c:var(--navy);--w:#F1F5F9;--b:#CBD5E1;"><b>Reference &amp; Who&rsquo;s Who</b><span>pp. ${REF_SLOTS[0].pgNo}&ndash;${REF_SLOTS[REF_SLOTS.length - 1].pgNo}</span></div>
+      <div class="toc2-body">${refRows}</div>
+    </div>`;
+
+    const part3Card = `<div class="toc2-card tint">
+      <div class="toc2-hd navy"><b>Part 3 &middot; Recall, Quizzes &amp; Exam Prep</b><span>pp. ${L.quizStart}&ndash;${TOTAL_PAGES}</span></div>
+      <div class="toc2-body">
+        <div class="toc2-row"><span class="toc2-cd" style="--c:var(--kt3);">QUIZ</span><span class="toc2-tt">${EXPECTED_QUIZ_QS} Quick-Fire Retrieval Questions</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.quizStart}&ndash;${L.quizEnd}</strong></span></div>
+        <div class="toc2-row"><span class="toc2-cd" style="--c:var(--kt3);">KEY</span><span class="toc2-tt">Compact 2-Page Answer Key (40/page)</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.ansStart}&ndash;${L.ansEnd}</strong></span></div>
+        <div class="toc2-row"><span class="toc2-cd" style="--c:var(--gold);">EXAM</span><span class="toc2-tt">${esc(PAPER_PRESET.label)} Quick-Map &amp; Practice Stems</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.examQuickMapPg}&ndash;${L.examPracticePg}</strong></span></div>
+        <div class="toc2-row"><span class="toc2-cd" style="--c:var(--kt1);">ORG</span><span class="toc2-tt">${L.orgCount}-Page Fillable Visual Timeline + Clock</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.orgStart}&ndash;${L.orgEnd}</strong></span></div>
+        <div class="toc2-row"><span class="toc2-cd" style="--c:#475569;">BACK</span><span class="toc2-tt">Credits, Audio Hub &amp; Cheat Sheet</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.provPg}&ndash;${L.backPg}</strong></span></div>
+      </div>
+    </div>`;
+
+    const tipCard = customSlots.length ? '' : `<div class="toc2-tip"><b>How to Use This Book Fast</b>Read one Part 1 visual page (+ adjacent map), flip to its matching <b>R</b> Recall spread, scan the 1-Min Audio QR, say key facts aloud, write from memory, then green-pen gaps!</div>`;
+
+    const ktNums = [...new Set(EXAMINED_TOPICS.map((t) => t.ktNum))];
+    gridHtml = `<div class="toc2-grid">
+      <div class="toc2-col">${frontCard}${ktNums.map((n) => renderEraCard(n, false)).join('')}</div>
+      <div class="toc2-col">${mapsCard}${refCard}${part3Card}${tipCard}</div>
+    </div>`;
+  } else {
+    const part3Card = `<div class="toc2-card tint">
+      <div class="toc2-hd navy"><b>Reference, Quizzes &amp; Exam Toolkit</b><span>pp. ${REF_SLOTS[0].pgNo}&ndash;${TOTAL_PAGES}</span></div>
+      <div class="toc2-body">
+        <div class="toc2-row compact"><span class="toc2-cd" style="--c:var(--navy);">REF</span><span class="toc2-tt">Key Laws (${REF_SLOTS[0].pgNo}) &amp; 16 Portraits (${REF_SLOTS[1].pgNo}&ndash;${REF_SLOTS[REF_SLOTS.length - 1].pgNo})</span><span class="toc2-pgs"><strong>pp.&nbsp;${REF_SLOTS[0].pgNo}&ndash;${REF_SLOTS[REF_SLOTS.length - 1].pgNo}</strong></span></div>
+        <div class="toc2-row compact"><span class="toc2-cd" style="--c:var(--kt4);">RECALL</span><span class="toc2-tt">Part 2: ${EXAMINED_TOPICS.length} Facing Active Recall Spreads</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.part2Start}&ndash;${L.part2End}</strong></span></div>
+        <div class="toc2-row compact"><span class="toc2-cd" style="--c:var(--kt4);">QUIZ</span><span class="toc2-tt">${EXPECTED_QUIZ_QS} Quick-Fire Qs &amp; Compact Answer Key</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.quizStart}&ndash;${L.ansEnd}</strong></span></div>
+        <div class="toc2-row compact"><span class="toc2-cd" style="--c:var(--gold);">EXAM</span><span class="toc2-tt">${esc(PAPER_PRESET.label)} Quick-Map &amp; 8 Fresh Practice Stems</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.examQuickMapPg}&ndash;${L.examPracticePg}</strong></span></div>
+        <div class="toc2-row compact"><span class="toc2-cd" style="--c:var(--kt3);">ORG</span><span class="toc2-tt">${L.orgCount}-Page Fillable Timeline + 80-Min Clock</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.orgStart}&ndash;${L.orgEnd}</strong></span></div>
+        ${L.postOrgCount ? `<div class="toc2-row compact"><span class="toc2-cd" style="--c:var(--kt5);">ARCH</span><span class="toc2-tt">Q2(b) Archives &amp; 7 Thematic Factors</span><span class="toc2-pgs"><strong>p.&nbsp;${L.postOrgStart}</strong></span></div>` : ''}
+        <div class="toc2-row compact"><span class="toc2-cd" style="--c:#475569;">BACK</span><span class="toc2-tt">Credits (${L.provPg}) &middot; Audio Hub (${L.hubPg}) &middot; Cheat Sheet (${L.backPg})</span><span class="toc2-pgs"><strong>pp.&nbsp;${L.provPg}&ndash;${L.backPg}</strong></span></div>
+      </div>
+    </div>`;
+
+    gridHtml = `<div class="toc2-grid dense">
+      <div class="toc2-col">${frontCard}${renderEraCard(1, true)}${renderEraCard(2, true)}${renderEraCard(3, true)}</div>
+      <div class="toc2-col">${renderEraCard(4, true)}${renderEraCard(5, true)}${part3Card}</div>
+    </div>`;
+  }
 
   const sbHtml = Array.isArray(CFG.quizScoreboard) && CFG.quizScoreboard.length === 4
-    ? CFG.quizScoreboard.map(([lbl, col]) => `<div class="score-cell" style="--c:${col};${CFG.p3Compact ? 'padding:6px 4px;' : ''}"><span>${esc(lbl)}</span><b>___ / 20</b></div>`).join('')
+    ? CFG.quizScoreboard.map(([lbl, col]) => `<div class="score-cell" style="--c:${col};"><span>${esc(lbl)}</span><b>___ / 20</b></div>`).join('')
     : `
         <div class="score-cell" style="--c:var(--kt1);"><span>KT 1 (pp. ${L.quizStart}–${L.quizStart + 1})</span><b>___ / 20</b></div>
         <div class="score-cell" style="--c:var(--kt2);"><span>KT 2 (pp. ${L.quizStart + 2}–${L.quizStart + 3})</span><b>___ / 20</b></div>
@@ -1711,24 +2020,31 @@ function renderPage3Contents() {
         <div class="score-cell" style="--c:var(--navy);"><span>Mixed (pp. ${L.quizStart + 6}–${L.quizEnd})</span><b>___ / 20</b></div>`;
 
   return `
-  <section class="page recto" data-page="3" data-kind="contents">
-    ${c.hdr}
-    <div class="page-body">
-      <div class="kicker" style="--c:var(--navy);">Single Unified Contents &amp; Mastery Tracker</div>
-      <h1 class="h-serif" style="font-size:${CFG.p3Compact ? '17.5px' : '19.5px'};margin-bottom:2px;">Complete Book Map (${esc(CFG.coverYears)})</h1>
-      <p style="font-size:${CFG.p3Compact ? '8.1px' : '8.9px'};color:var(--muted);margin-bottom:${CFG.p3Compact ? '3px' : '4px'};">${CFG.p3Subtitle || '<b>CTX (p. 6)</b> is background context only (no exam Qs). Tick off every stage as you go: <b>Rev</b> = Part 1 &middot; <b>Recall</b> = Facing Spread &middot; <b>Quiz</b> = Part 3.'}</p>
-
-      <table class="toc-tbl${CFG.p3Compact ? ' compact' : ''}">
-        <thead>
-          <tr><th>Code</th><th>Section / Topic</th><th style="text-align:center;">Pages</th><th style="text-align:center;">Spread</th><th class="c">Rev</th><th class="c">Recall</th><th class="c">Quiz</th></tr>
-        </thead>
-        <tbody>${metaTop}${topicRows}${metaBot}</tbody>
-      </table>
-
-      <div class="sec-band" style="--c:var(--gold);margin-top:${CFG.p3Compact ? '5px' : '8px'};"><span>My ${EXPECTED_QUIZ_QS}-Question Quiz Scoreboard</span><small>Log scores from pp. ${L.quizStart}–${L.quizEnd} (mark fast on pp. ${L.ansStart}–${L.ansEnd})</small></div>
-      <div class="score-grid-4"${CFG.p3Compact ? ' style="margin-top:4px;gap:8px;"' : ''}>${sbHtml}</div>
+  <section class="page recto cf-page" data-page="3" data-kind="contents" style="--c:${COVER_ACCENT};">
+    <header class="vh" style="--c:${COVER_ACCENT};">
+      <div class="vh-main">
+        <div class="vh-kt">Contents &middot; Complete Book Map</div>
+        <h1>Inside This Revision Guide (${esc(CFG.coverYears)})</h1>
+        <div class="vh-q">Every Part 1 topic pairs 1-to-1 with a Part 2 Active Recall spread (<b>R</b> pill) and free British Studio Audio.</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>${TOTAL_PAGES}p</b><span>3 PARTS</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(COVER_ACCENT)}
+      <div class="c-inner toc2-inner">
+        ${gridHtml}
+        <div class="toc2-sb">
+          <div class="toc2-sb-hd">
+            <b>My ${EXPECTED_QUIZ_QS}-Question Quiz Scoreboard</b>
+            <span>Log scores from pp. ${L.quizStart}&ndash;${L.quizEnd} (mark on pp. ${L.ansStart}&ndash;${L.ansEnd}) <em>Total: ___ / ${EXPECTED_QUIZ_QS}</em></span>
+          </div>
+          <div class="score-grid-4">${sbHtml}</div>
+        </div>
+        ${c.ftr}
+      </div>
     </div>
-    ${c.ftr}
   </section>`;
 }
 
@@ -1751,6 +2067,7 @@ function renderPage4Timeline() {
   const legendHtml = legend.map((lbl, i) => `<span><span class="tl-dot" style="background:var(--kt${i + 1});"></span>${esc(lbl)}</span>`).join('');
   return `
   <section class="page verso" data-page="4" data-kind="timeline">
+    ${edgeStripHtml(P.navy)}
     ${c.hdr}
     <div class="page-body">
       <div class="kicker" style="--c:var(--navy);">${esc(CFG.p4Kicker || 'Chronological Spine · Background to Oslo II')}</div>
@@ -1767,7 +2084,7 @@ function renderPage4Timeline() {
 
 function renderPage5Roadmap() {
   if (typeof CFG.renderPage5Roadmap === 'function') {
-    return CFG.renderPage5Roadmap({ esc, runningChrome, P, CFG, TOTAL_PAGES, L });
+    return CFG.renderPage5Roadmap({ esc, runningChrome, P, CFG, TOTAL_PAGES, L, edgeStripHtml });
   }
   const c = runningChrome(5, '<b>50-Year Big Picture</b>', '3 Key Topics &amp; Coverage Grid');
   const cards = [1, 2, 3].map((n) => {
@@ -1801,6 +2118,7 @@ function renderPage5Roadmap() {
 
   return `
   <section class="page recto" data-page="5" data-kind="roadmap">
+    ${edgeStripHtml(COVER_ACCENT)}
     ${c.hdr}
     <div class="page-body">
       <div class="kicker" style="--c:var(--gold);">Whole-Course Advance Organiser</div>
@@ -2155,7 +2473,7 @@ function renderTreatiesPage(pgNo) {
     ${edgeStripHtml(P.navy)}
     ${c.hdr}
     <div class="page-body">
-      <div class="kicker" style="--c:var(--navy);">Whole-Course Diplomatic Reference</div>
+      <div class="kicker" style="--c:var(--navy);">${esc(CFG.treatiesKicker || 'Whole-Course Diplomatic Reference')}</div>
       <h1 class="h-serif" style="font-size:19.5px;margin-bottom:3px;">${esc(CFG.treatiesHeading || '14 Essential Agreements, Treaties & UN Resolutions')}</h1>
       <p class="p-sub" style="margin-bottom:6px;">${esc(CFG.treatiesSub || 'Quote exact resolution numbers and years in Paper 2P answers to move straight into Grade 7–9 precision.')}</p>
       <table class="ref-tbl">
@@ -2480,6 +2798,7 @@ function renderQuizAndCompactKeys(quizSections4) {
 
       quizPages.push(`
       <section class="page ${c.sideCls}" data-page="${pgNo}" data-kind="quiz" style="--c:${k.main};--w:${k.wash};--b:${k.border};">
+        ${edgeStripHtml()}
         ${c.hdr}
         <div class="page-body">
           <div class="q-head-band">
@@ -2521,6 +2840,7 @@ function renderQuizAndCompactKeys(quizSections4) {
   const c70 = runningChrome(L.ansStart, '<b>Compact Quiz Answer Key (1/2)</b>', CFG.quizKeySub?.[0] || 'KT 1 &amp; KT 2 (40 Answers)');
   const p70 = `
   <section class="page ${c70.sideCls}" data-page="${L.ansStart}" data-kind="answer-key">
+    ${edgeStripHtml(P.navy)}
     ${c70.hdr}
     <div class="page-body">
       <div class="kicker" style="--c:var(--kt1);">Fast Green-Pen Checking · Zero Repeated Question Text</div>
@@ -2537,6 +2857,7 @@ function renderQuizAndCompactKeys(quizSections4) {
   const c71 = runningChrome(L.ansStart + 1, '<b>Compact Quiz Answer Key (2/2)</b>', CFG.quizKeySub?.[1] || 'KT 3 &amp; Mixed (40 Answers)');
   const p71 = `
   <section class="page ${c71.sideCls}" data-page="${L.ansStart + 1}" data-kind="answer-key">
+    ${edgeStripHtml(P.navy)}
     ${c71.hdr}
     <div class="page-body">
       <div class="kicker" style="--c:${P.kt[4] ? 'var(--kt4)' : 'var(--kt3)'};">Fast Green-Pen Checking · Zero Repeated Question Text</div>
@@ -2553,9 +2874,9 @@ function renderQuizAndCompactKeys(quizSections4) {
   return { quizPages, answerPages: [p70, p71] };
 }
 
-function renderPages72And73Exam() {
+async function renderPages72And73Exam() {
   if (typeof CFG.renderExamPages === 'function') {
-    return CFG.renderExamPages({ esc, md, runningChrome, P, CFG, TOTAL_PAGES, L, PAPER_PRESET });
+    return await CFG.renderExamPages({ esc, md, runningChrome, P, CFG, TOTAL_PAGES, L, PAPER_PRESET, edgeStripHtml, makeLessonQrHtml });
   }
   const eqm = CFG.examQuickMap;
   const startersByIdx = [
@@ -2580,6 +2901,7 @@ function renderPages72And73Exam() {
   ];
 
   const c72 = runningChrome(L.examQuickMapPg, `<b>${esc(PAPER_PRESET.label)} Exam Quick-Map</b>`, esc(CFG.examHeaderRight || 'For Edexcel 1HI0/P5 (2026+)'), P.kt[2].main);
+  const p72Qr = await makeLessonQrHtml('', { label: 'EXAM HUB', idSuffix: `p${L.examQuickMapPg}-hub` });
   const qCards = eqm.questions.map((q, i) => {
     const k = P.kt[i + 1];
     const st = startersByIdx[i] || [];
@@ -2589,7 +2911,7 @@ function renderPages72And73Exam() {
       <div class="eqm-stem">&ldquo;${esc(q.stem)}&rdquo;</div>
       <div class="eqm-grid">
         <div><b>Top-Band Structure:</b> ${esc(q.formula)}</div>
-        <div><b style="color:var(--kt2);">Avoid This Trap:</b> ${esc(q.avoid)}</div>
+        <div><b style="color:#991B1B;">Avoid This Trap:</b> ${esc(q.avoid)}</div>
       </div>
       <div class="eqm-starters">
         ${st.map(([lbl, txt]) => `<div><b>${esc(lbl)}:</b> ${esc(txt)}</div>`).join('')}
@@ -2598,28 +2920,42 @@ function renderPages72And73Exam() {
   }).join('');
 
   const p72 = `
-  <section class="page ${c72.sideCls}" data-page="${L.examQuickMapPg}" data-kind="exam-quick-map">
-    ${c72.hdr}
-    <div class="page-body">
-      <div class="kicker" style="--c:var(--kt2);">2026+ Revised Specification Snapshot</div>
-      <h1 class="h-serif" style="font-size:19.5px;margin-bottom:2px;">${esc(PAPER_PRESET.label)} Quick-Map, Sentence Starters &amp; Traps</h1>
-      <p class="p-sub" style="margin-bottom:8px;">${esc(eqm.duration)} &middot; <b>${esc(eqm.totalMarks)}</b></p>
-      ${qCards}
-      <div class="sec-band" style="--c:var(--gold);margin-top:4px;"><span>Top 6 Reasons Answers Drop Below Level 3</span><small>Check before writing any timed answer</small></div>
-      <div class="caps-grid">
-        ${eqm.markCaps.map(([h, d]) => `<div class="cap-item"><b>${esc(h)}</b>${esc(d)}</div>`).join('')}
+  <section class="page ${c72.sideCls} cf-page" data-page="${L.examQuickMapPg}" data-kind="exam-quick-map" style="--c:${P.kt[2].main};">
+    <header class="vh" style="--c:${P.kt[2].main};">
+      <div class="vh-main">
+        <div class="vh-kt">2026+ Revised Specification Snapshot &middot; ${esc(CFG.examHeaderRight || 'For Edexcel 1HI0/P5')}</div>
+        <h1>${esc(PAPER_PRESET.label)} Quick-Map, Starters &amp; Traps</h1>
+        <div class="vh-q">${esc(eqm.duration)} &middot; ${esc(eqm.totalMarks)}</div>
       </div>
-      <div class="impartial-bar" style="margin-top:auto;font-size:8.6px;">
-        ${CFG.examUpgradeHtml || '<b>MINI UPGRADE (KT 2.5b):</b> <i>Basic:</i> &ldquo;Oil prices rose in 1973.&rdquo; &rarr; <b>Grade 8–9:</b> &ldquo;By quadrupling crude oil prices after 17 Oct 1973, OAPEC&rsquo;s embargo sparked Western fuel queues and inflation. <b>This meant that</b> the USA faced urgent pressure to broker direct talks, unlocking Kissinger&rsquo;s shuttle diplomacy.&rdquo;'}
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>P2P</b><span>55 MINS</span></div>
+        ${p72Qr}
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.kt[2].main)}
+      <div class="c-inner eqm-inner">
+        ${qCards}
+        <div>
+          <div class="p2-sec-lbl" style="border-bottom-color:var(--gold);color:#92400E;"><span>Top 6 Reasons Answers Drop Below Level 3</span><small>Check before writing any timed answer</small></div>
+          <div class="caps-grid">
+            ${eqm.markCaps.map(([h, d]) => `<div class="cap-item"><b>${esc(h)}</b>${esc(d)}</div>`).join('')}
+          </div>
+        </div>
+        <div class="c-navy-bar">
+          <div class="cnb-k">&#9733; Mini Grade 8–9 Upgrade</div>
+          <div class="cnb-b">${CFG.examUpgradeHtml || '<b>KT 2.5b:</b> <i>Basic:</i> &ldquo;Oil prices rose in 1973.&rdquo; &rarr; <b>Grade 8–9:</b> &ldquo;By quadrupling crude oil prices after 17 Oct 1973, OAPEC&rsquo;s embargo sparked Western fuel queues and inflation. <b>This meant that</b> the USA faced urgent pressure to broker direct talks, unlocking Kissinger&rsquo;s shuttle diplomacy.&rdquo;'}</div>
+        </div>
+        ${c72.ftr}
       </div>
     </div>
-    ${c72.ftr}
   </section>`;
 
   const c73 = runningChrome(L.examPracticePg, '<b>Knowledge Exam Practice Bank</b>', 'Try in Your Exercise Book', P.kt[3].main);
+  const p73Qr = await makeLessonQrHtml('', { label: 'MOCK REVIEW', idSuffix: `p${L.examPracticePg}-hub` });
   const grps = CFG.examPracticeBank.map((g) => `
     <div class="epb-grp">
-      <div class="epb-gh">${esc(g.group)}</div>
+      <div class="epb-gh"><span>${esc(g.group)}</span><span>TIMED</span></div>
       ${g.items.map((it, ii) => {
         const k = P.kt[(ii % 3) + 1];
         return `
@@ -2636,19 +2972,29 @@ function renderPages72And73Exam() {
     </div>`).join('');
 
   const p73 = `
-  <section class="page ${c73.sideCls}" data-page="${L.examPracticePg}" data-kind="exam-practice-bank">
-    ${c73.hdr}
-    <div class="page-body">
-      <div class="kicker" style="--c:var(--kt3);">9 Spec-Aligned Practice Stems · Zero Blank Lines</div>
-      <h1 class="h-serif" style="font-size:19.5px;margin-bottom:2px;">Try These in Your Exercise Book</h1>
-      <p style="font-size:9.1px;color:var(--muted);margin-bottom:9px;">Write timed answers in your exercise book — never copy straight from Part 1. None of these 9 stems repeat our companion Mock Papers.</p>
-      ${grps}
-      <div class="epb-callout">
-        <b>Ready for Full Timed Mock Papers &amp; Grade 9 Feedback?</b><br>
-        ${esc(CFG.companionMockNote)}
+  <section class="page ${c73.sideCls} cf-page" data-page="${L.examPracticePg}" data-kind="exam-practice-bank" style="--c:${P.kt[3].main};">
+    <header class="vh" style="--c:${P.kt[3].main};">
+      <div class="vh-main">
+        <div class="vh-kt">9 Spec-Aligned Practice Stems &middot; Zero Blank Lines</div>
+        <h1>Try These in Your Exercise Book</h1>
+        <div class="vh-q">Write timed answers on lined paper without peeking at Part 1, then self-mark online.</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>9</b><span>STEMS</span></div>
+        ${p73Qr}
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.kt[3].main)}
+      <div class="c-inner epb-inner">
+        <div class="epb-groups">${grps}</div>
+        <div class="epb-callout">
+          <b>&#9733; Self-Marking &amp; Free Online Mock Review</b><br>
+          ${esc(CFG.companionMockNote)}
+        </div>
+        ${c73.ftr}
       </div>
     </div>
-    ${c73.ftr}
   </section>`;
 
   return [p72, p73];
@@ -2714,6 +3060,7 @@ function renderFillableTimelineOrganiserPages() {
 
     return `
     <section class="page ${c.sideCls}" data-page="${pgNo}" data-kind="knowledge-org">
+      ${edgeStripHtml(ak.main)}
       ${c.hdr}
       <div class="page-body">
         <div class="kicker" style="--c:${ak.main};">${esc(spec.ktBadge)}</div>
@@ -2830,6 +3177,7 @@ function renderPage78Provenance(verifiedImages) {
   const c = runningChrome(L.provPg, '<b>Commercial Picture Credits &amp; Provenance</b>', `${verifiedImages.length} Verified Assets`);
   return `
   <section class="page ${c.sideCls}" data-page="${L.provPg}" data-kind="provenance">
+    ${edgeStripHtml(P.navy)}
     ${c.hdr}
     <div class="page-body">
       <div class="kicker" style="--c:var(--kt1);">100% Genuine Archives &amp; Original HistoryStep Cartography</div>
@@ -2849,77 +3197,106 @@ function renderPage78Provenance(verifiedImages) {
 
 function renderPage79DigitalHub(hubQr) {
   const c = runningChrome(L.hubPg, '<b>Free Digital Companion Hub</b>', 'historystep.co.uk');
+  const features = [
+    ['01', P.kt[1].main, '1-Min Studio Audio', CFG.p79AudioText || `Stream all ${EXAMINED_TOPICS.length} British two-voice revision recaps — ideal for recalling key facts out loud without looking at the page.`],
+    ['02', P.kt[2].main, 'Hide & Recall Player', 'Hide cards one pillar at a time in Cued or Full Blank mode, plus tappable Going Deeper stretch notes.'],
+    ['03', P.kt[3].main, 'Guided Source Tours', 'Listen to British historians walk through primary photographs, speeches, maps, and archival museum plates.'],
+    ['04', P.navy, '5-Ring Mind Maps', 'Toggle layers to connect cause, key event, consequence, and historical debate visually across every topic.'],
+    ['05', P.gold, 'Online Mock Review', 'Practise exam stems, explore extra primary sources, and check browser-private Grade 8–9 model feedback.'],
+    ['06', P.kt[4]?.main || P.kt[1].main, 'Audio Pronunciation', `Hear tricky treaty, place, and leader names spoken clearly alongside all ${glossaryRaw.length} glossary terms.`],
+  ];
   return `
-  <section class="page ${c.sideCls}" data-page="${L.hubPg}" data-kind="digital-hub">
-    ${c.hdr}
-    <div class="page-body" style="justify-content:space-between;">
-      <div class="hub-hero" style="margin-bottom:0;">
-        <div class="hub-qr">${hubQr}</div>
+  <section class="page ${c.sideCls} cf-page" data-page="${L.hubPg}" data-kind="digital-hub" style="--c:${P.navy};">
+    <header class="vh" style="--c:${P.navy};">
+      <div class="vh-main">
+        <div class="vh-kt">Free Online Companion &middot; Zero Logins &middot; Zero Paywalls</div>
+        <h1>Your Free British Studio Audio &amp; Revision Hub</h1>
+        <div class="vh-q">Point any phone camera at the QR code below for instant browser access alongside this book.</div>
+      </div>
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>FREE</b><span>NO APP NEEDED</span></div>
+      </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.navy)}
+      <div class="c-inner hub-inner">
+        <div class="hub-qr-card">
+          <div class="hub-qr">${hubQr}</div>
+          <div>
+            <h2>Scan to Open Your Unit Hub Instantly</h2>
+            <p>Everything is matched directly to the pages in this guide — listen, hide and recall, and self-test straight from your phone or tablet browser.</p>
+            <span class="hub-url-pill">historystep.co.uk/?unit=${esc(CFG.unitId)}</span>
+            <div class="hub-ticks">
+              <span><b>&#10003;</b>Zero logins or accounts</span>
+              <span><b>&#10003;</b>Works on any phone or tablet</span>
+              <span><b>&#10003;</b>100% matched to every topic</span>
+            </div>
+          </div>
+        </div>
+
         <div>
-          <h2>Scan to Open Your Free Audio &amp; Revision Hub</h2>
-          <p>Point any phone camera at this QR code — or visit <b>historystep.co.uk/?unit=${esc(CFG.unitId)}</b>. Zero logins, zero paywalls, instant browser access alongside this book.</p>
-        </div>
-      </div>
-
-      <div class="hub-cards" style="margin-bottom:0;">
-        <div class="hub-card" style="--c:var(--kt1);--w:var(--kt1-w);padding:16px 0;">
-          <h3>1-Min Studio Audio</h3>
-          <p>${esc(CFG.p79AudioText || 'Stream all 16 British two-voice revision recaps — ideal for recalling key facts out loud without looking at the page.')}</p>
-        </div>
-        <div class="hub-card" style="--c:var(--kt2);--w:var(--kt2-w);padding:16px 0;">
-          <h3>Hide &amp; Recall Player</h3>
-          <p>Hide cards one pillar at a time in <i>Cued</i> or <i>Full Blank</i> mode, plus tappable <i>Going Deeper</i> stretch notes.</p>
-        </div>
-        <div class="hub-card" style="--c:var(--kt3);--w:var(--kt3-w);padding:16px 0;">
-          <h3>Online Mock Review</h3>
-          <p>Explore extra primary sources, 5-ring mind maps, flashcards, and free browser-private mock feedback tools.</p>
-        </div>
-      </div>
-
-      <div class="eco-box" style="margin-bottom:0;padding:19px 20px;">
-        <div style="font-size:8.6px;font-weight:800;letter-spacing:0.11em;text-transform:uppercase;color:var(--gold);">Build Your Complete ${esc(PAPER_PRESET.label)} Set</div>
-        <div class="eco-grid">
-          <div style="--c:var(--navy);">
-            <b>Companion B&amp;W Exam Practice &amp; Mocks</b>
-            ${esc(CFG.p79CompanionText || 'Full timed 32-mark unseen Paper 2P mock booklets, ruled exam paper, 4 annotated Grade 9 essays & self-marking guides — printed affordably in monochrome A4.')}
-          </div>
-          <div style="--c:var(--kt1);">
-            <b>More Units in This Series</b>
-            ${esc(CFG.p79SeriesList || 'Medicine Through Time (1HI0/11) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4) · The Cold War (1HI0/P4) · Crime & Punishment (1HI0/10).')}
+          <div class="p2-sec-lbl"><span>Six Free Digital Tools Included With This Book</span><small>Open directly in your browser</small></div>
+          <div class="hub-feat-grid">
+            ${features.map(([num, col, h, body]) => `<div class="hub-fcard" style="--c:${col};"><span class="hub-fnum">${num}</span><h3>${esc(h)}</h3><p>${esc(body)}</p></div>`).join('')}
           </div>
         </div>
-      </div>
 
-      <div>
-        <div class="sec-band" style="--c:var(--navy);margin-top:0;"><span>What Else Unlocks Free Online (No Account Needed)</span></div>
-        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:6px;font-size:9.3px;line-height:1.44;color:#334155;">
-          <div style="border-top:2px solid var(--kt1);padding:10px 0;"><b style="font-family:'Lora',serif;color:var(--navy);display:block;margin-bottom:3px;font-size:10.4px;">Guided Source Tours</b>Listen to British historians walk through primary photographs, speeches &amp; maps.</div>
-          <div style="border-top:2px solid var(--kt2);padding:10px 0;"><b style="font-family:'Lora',serif;color:var(--navy);display:block;margin-bottom:3px;font-size:10.4px;">5-Ring Mind Maps</b>Toggle layers to test cause, event, consequence &amp; historiography visually.</div>
-          <div style="border-top:2px solid var(--kt3);padding:10px 0;"><b style="font-family:'Lora',serif;color:var(--navy);display:block;margin-bottom:3px;font-size:10.4px;">Audio Pronunciation</b>Hear tricky treaty, place &amp; leader names spoken clearly alongside all ${glossaryRaw.length} glossary terms.</div>
+        <div class="v5c-studio st-mode-b" style="--c:${P.navy};margin-bottom:0;">
+          <div class="st-hdr">
+            <span class="st-hdr-l">Best 10-Minute Daily Routine With Phone + Book</span>
+            <span class="st-hdr-r">Two topics a week locks in every fact</span>
+          </div>
+          <div class="st-grid">
+            <div class="st-card" style="--sc:${P.kt[1].main};">
+              <div class="st-top-b"><span class="st-ico">${THEME_C_ICONS.pencil}</span><span class="st-tag-b">Min 1&ndash;3 &middot; Read</span></div>
+              <div class="st-title">Spot the Story Chain</div>
+              <div class="st-body">Open one Part 1 visual page (+ adjacent map or deep dive) and trace the 4-step chain across the top.</div>
+              <div class="st-cue"><strong>Focus:</strong> Dates &amp; links</div>
+            </div>
+            <div class="st-card" style="--sc:${P.kt[2].main};">
+              <div class="st-top-b"><span class="st-ico">${THEME_C_ICONS.speech}</span><span class="st-tag-b">Min 4&ndash;7 &middot; Recall</span></div>
+              <div class="st-title">Audio + Active Recall</div>
+              <div class="st-body">Flip to the Part 2 Recall spread, scan the 1-Min Audio QR, say key facts aloud, then write from memory.</div>
+              <div class="st-cue"><strong>No peeking</strong> left page!</div>
+            </div>
+            <div class="st-card" style="--sc:${P.kt[3].main};">
+              <div class="st-top-b"><span class="st-ico">${THEME_C_ICONS.scale}</span><span class="st-tag-b">Min 8&ndash;10 &middot; Fix</span></div>
+              <div class="st-title">Green-Pen &amp; Re-Test</div>
+              <div class="st-body">Uncover the left-hand Recall Key, add missing facts in green pen, and log your top gap for 3 days later.</div>
+              <div class="st-cue"><strong>Tick:</strong> Shaky / Locked!</div>
+            </div>
+          </div>
         </div>
-      </div>
 
-      <div style="background:var(--ivory);border-top:2px solid var(--kt1);border-bottom:1px solid #cbd5e1;padding:15px 17px;font-size:9.5px;line-height:1.46;color:#1e293b;">
-        <b style="color:var(--kt1);display:block;margin-bottom:3px;font-size:8.4px;letter-spacing:0.09em;text-transform:uppercase;">Best 10-Minute Daily Routine With Phone + Book</b>
-        <b>Minutes 1–3:</b> Read one Part 1 visual page (+ adjacent map). &nbsp;&middot;&nbsp; <b>Minutes 4–7:</b> Flip to its Part 2 Recall spread, scan the QR, and say key facts aloud. &nbsp;&middot;&nbsp; <b>Minutes 8–10:</b> Uncover the left page &amp; green-pen!
-      </div>
-
-      <div style="border-top:2px solid var(--navy);padding:14px 0 4px;">
-        <b style="font-family:'Lora',serif;color:var(--navy);font-size:11px;display:block;margin-bottom:3px;">Ordering Class Sets for a School or Department?</b>
-        <p style="font-size:9.4px;line-height:1.44;color:#334155;">Direct department pricing is available on bulk class orders (30+ copies). Email <b>contact@historystep.co.uk</b> quoting edition <b>${esc(CFG.editionId)}</b>.</p>
+        <div class="hub-bot-grid">
+          <div class="hub-series-card">
+            <span class="k">Explore More Editions</span>
+            <h4>More Full-Colour Guides in the Series</h4>
+            <p>${esc(CFG.p79SeriesList || 'Medicine in Britain (1HI0/11) · Superpower Relations & the Cold War (1HI0/P4) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4) · Crime & Punishment (1HI0/10).')}</p>
+          </div>
+          <div class="hub-school-card">
+            <span class="k">For Schools &amp; Departments</span>
+            <h4>Ordering Bulk Class Sets?</h4>
+            <p>Direct department pricing is available on bulk class orders (30+ copies). Email <b>contact@historystep.co.uk</b> quoting edition <b>${esc(CFG.editionId)}</b>.</p>
+          </div>
+        </div>
+        ${c.ftr}
       </div>
     </div>
-    ${c.ftr}
   </section>`;
 }
 
-function renderPage80BackGuide(hubQr, assetCount) {
+function renderPage80BackGuide(assetCount) {
   const c = runningChrome(L.backPg, '<b>Command Words &amp; Edition Details</b>', 'Inside Back Cover');
   const cwRows = (CFG.commandWords || PAPER_PRESET.commandWords).map((row, idx) => `
         <div class="cw-card" style="--c:var(--kt${(idx % 3) + 1});--w:var(--kt${(idx % 3) + 1}-w);--b:var(--kt${(idx % 3) + 1}-b);">
           <div class="cw-badge">${esc(row.badge)}<small>${esc(row.sub)}</small></div>
-          <p>${row.html}</p>
+          <div class="cw-body">
+            <p>${row.html}</p>
+            ${row.watchOut ? `<div class="cw-watch"><b>Watch-Out:</b>${esc(row.watchOut)}</div>` : ''}
+          </div>
         </div>`).join('');
+  const hallItems = CFG.p80HallCheck || PAPER_PRESET.hallCheck || [];
   const tiles = CFG.p80Tiles || [
     [String(EXAMINED_TOPICS.length), 'Examined Visual Pages'],
     [String(CFG.atlasMaps.length), 'Full-Page Atlas Maps'],
@@ -2927,43 +3304,49 @@ function renderPage80BackGuide(hubQr, assetCount) {
     [String(EXPECTED_QUIZ_QS), 'Quiz Qs + Organiser'],
   ];
   return `
-  <section class="page ${c.sideCls}" data-page="${L.backPg}" data-kind="edition-details">
-    ${c.hdr}
-    <div class="page-body" style="justify-content:space-between;">
-      <div>
-        <div class="kicker" style="--c:var(--gold);">Inside Back Cover · Last-Second Exam Check</div>
-        <h1 class="h-serif" style="font-size:20px;margin-bottom:4px;">Grade 7–9 Command-Word Cheat Sheet</h1>
-        <p style="font-size:9.3px;color:var(--muted);">${esc(CFG.p80CommandIntro || PAPER_PRESET.commandIntro)}</p>
+  <section class="page ${c.sideCls} cf-page" data-page="${L.backPg}" data-kind="edition-details" style="--c:${P.goldBright};">
+    <header class="vh" style="--c:${P.navy};">
+      <div class="vh-main">
+        <div class="vh-kt">Inside Back Cover &middot; Last-Second Exam-Hall Check</div>
+        <h1>Grade 7–9 Command-Word Cheat Sheet</h1>
+        <div class="vh-q">${esc(CFG.p80CommandIntro || PAPER_PRESET.commandIntro)}</div>
       </div>
-
-      <div class="cw-grid" style="margin:0;">${cwRows}</div>
-
-      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:center;">
-        ${tiles.map(([big, lbl], i) => {
-          const col = i < 3 ? `var(--kt${i + 1})` : 'var(--gold)';
-          return `<div style="border-top:2px solid ${col};border-bottom:1px solid #cbd5e1;padding:16px 4px;"><b style="display:block;font-family:'Lora',serif;font-size:24px;color:${col};">${esc(big)}</b><span style="font-size:8.4px;color:#334155;">${esc(lbl)}</span></div>`;
-        }).join('')}
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>${esc(PAPER_PRESET.label.replace(/^Paper\s+/i, 'P'))}</b><span>${TOTAL_PAGES} PAGES</span></div>
       </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml(P.goldBright)}
+      <div class="c-inner bk80-inner">
+        <div class="cw-grid">${cwRows}</div>
 
-      <div style="display:grid;grid-template-columns:86px 1fr;gap:16px;align-items:center;background:var(--navy);color:#f1f5f9;padding:20px 22px;border-bottom:3px solid var(--gold-bright);">
-        <div style="background:#fff;padding:5px;width:76px;height:76px;">${hubQr}</div>
-        <div style="font-size:9.8px;line-height:1.48;">
-          <b style="font-family:'Lora',serif;color:#fde68a;font-size:12.4px;display:block;margin-bottom:3px;">Free British Studio Audio &amp; Active Recall Companion</b>
-          Scan with any phone camera to open <b>historystep.co.uk/?unit=${esc(CFG.unitId)}</b> &mdash; free two-voice 1-minute audio recaps, interactive Hide &amp; Recall, flashcards, and ${glossaryRaw.length} audio glossary terms.
+        <div class="hall-chk-bar">
+          <div class="hall-chk-k">&#9733; 60-Second Exam-Hall Checklist</div>
+          <div class="hall-chk-grid">
+            ${hallItems.map(([h, txt]) => `<div class="hall-chk-item"><b>${esc(h)}</b><span>${esc(txt)}</span></div>`).join('')}
+          </div>
         </div>
-      </div>
 
-      <div style="border-top:2px solid var(--navy);padding-top:15px;font-size:9.45px;line-height:1.58;color:#334155;">
-        <h4 style="font-family:'Lora',serif;font-size:14.5px;font-weight:700;color:var(--navy);margin-bottom:7px;">Edition &amp; Publication Details</h4>
-        <p><b>Title:</b> ${esc(CFG.title)} &mdash; <i>${esc(CFG.subtitle)}</i></p>
-        <p><b>Publisher:</b> HistoryStep &middot; historystep.co.uk &middot; contact@historystep.co.uk</p>
-        <p><b>Edition:</b> ${esc(CFG.editionId)} (First Full-Colour Edition, 2027) &middot; ${TOTAL_PAGES} pages &middot; 8.5 &times; 11 in (215.9 &times; 279.4 mm) Standard Color, white paper, matte finish.</p>
-        <p><b>Typography:</b> Set in <i>Cinzel</i> (headings), <i>Lora</i> (editorial reading notes), and <i>Inter</i> (tables, labels, and quiz keys).</p>
-        <p style="margin-top:7px;">${CFG.p80Disclaimer || '<b>Board Disclaimer:</b> Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 2, Option P5 (1HI0/P5), 2026+ revised assessment model. Independent publication; not endorsed by or affiliated with Pearson Education Ltd.'}</p>
-        <p style="margin-top:5px;">${typeof CFG.p80RightsNote === 'function' ? CFG.p80RightsNote(assetCount, L.provPg) : (CFG.p80RightsNote || `<b>Impartiality &amp; Rights:</b> Education Act 1996 ss.406–407 compliant. Zero AI-generated artwork; zero external raster maps; ${assetCount} verified archive assets listed on p. ${L.provPg}.`)}</p>
+        <div class="bk-stat-grid">
+          ${tiles.map(([big, lbl], i) => {
+            const col = i < 3 ? `var(--kt${i + 1})` : 'var(--gold)';
+            return `<div class="bk-stat-tile" style="--c:${col};"><b>${esc(big)}</b><span>${esc(lbl)}</span></div>`;
+          }).join('')}
+        </div>
+
+        <div class="bk-pub-card">
+          <h4>Edition &amp; Publication Details</h4>
+          <p><b>Title:</b> ${esc(CFG.title)} &mdash; <i>${esc(CFG.subtitle)}</i></p>
+          <p><b>Publisher:</b> HistoryStep &middot; historystep.co.uk &middot; contact@historystep.co.uk</p>
+          <p><b>Free Audio &amp; Revision Hub:</b> historystep.co.uk/?unit=${esc(CFG.unitId)} (scan the QR code on <b>p. ${L.hubPg}</b>)</p>
+          <p><b>Edition:</b> ${esc(CFG.editionId)} (First Full-Colour Edition, 2027) &middot; ${TOTAL_PAGES} pages &middot; 8.5 &times; 11 in (215.9 &times; 279.4 mm) Standard Color, white paper, matte finish.</p>
+          <p><b>Typography:</b> Set in <i>Cinzel</i> (headings), <i>Lora</i> (editorial reading notes), and <i>Inter</i> (tables, labels, and quiz keys).</p>
+          <p style="margin-top:6px;">${CFG.p80Disclaimer || '<b>Board Disclaimer:</b> Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 2, Option P5 (1HI0/P5), 2026+ revised assessment model. Independent publication; not endorsed by or affiliated with Pearson Education Ltd.'}</p>
+          <p style="margin-top:4px;">${typeof CFG.p80RightsNote === 'function' ? CFG.p80RightsNote(assetCount, L.provPg) : (CFG.p80RightsNote || `<b>Impartiality &amp; Rights:</b> Education Act 1996 ss.406–407 compliant. Zero AI-generated artwork; zero external raster maps; ${assetCount} verified archive assets listed on p.&nbsp;${L.provPg}.`)}</p>
+        </div>
+        ${c.ftr}
       </div>
     </div>
-    ${c.ftr}
   </section>`;
 }
 
@@ -3150,7 +3533,7 @@ html, body { margin: 0; padding: 0; background: #fff; font-family: 'Inter', Aria
             `<b>3. 80 Quiz Questions, Answers &amp; Fillable Timeline:</b> Rapid non-MCQ retrieval questions with a compact 2-page Answer Key, 9 exam-style prompts for your exercise book, a 4-page fillable visual timeline, and a 55-minute exam clock.`,
           ]).map((b, i) => `<div class="bk-ben" style="--c:${P.kt[i + 1].main};">${b}</div>`).join('')}
         </div>
-        <div class="bk-series"><b>Also in the HistoryStep series:</b> ${esc(CFG.companionMockTitle)} &middot; School orders: <b>contact@historystep.co.uk</b></div>
+        <div class="bk-series"><b>Also in the HistoryStep series:</b> ${esc(CFG.backCoverSeriesText || 'Full-Colour GCSE Visual Revision & Active Recall Guides across Edexcel Papers 1, 2 & 3')} &middot; School orders: <b>contact@historystep.co.uk</b></div>
       </div>
 
       <div class="bk-zone4">
@@ -3273,7 +3656,7 @@ ${(CFG.uploadPrices || [[8.99, ''], [9.99, ' *(Recommended)*'], [10.99, '']]).ma
 2. **Interleaved map spreads:** Open the Atlas map pages beside their topic notes flat — verify both read effortlessly side by side.
 3. **Facing Recall spreads:** Open \`pp. ${L.part2Start}–${L.part2Start + 1}\` — confirm covering the left-hand 1-Min Recall Key lets you recall on the right and instantly uncover to green-pen.
 4. **Compact Answer Key & Fillable Timeline:** Check legibility of \`pp. ${L.quizStart}–${L.ansEnd}\` (larger quiz stems + 40 answers/page) and \`pp. ${L.orgStart}–${L.orgEnd}\` (${L.orgCount}-page Fillable Visual Knowledge Organiser Timeline + Exam Clock) in indoor light.
-5. **QR scans:** Scan \`p. 6\` (\`CTX\` audio QR if present), \`p. ${L.part2Start + 1}\` (\`KT 1.1\` audio QR), and \`p. ${L.hubPg}\` / \`p. ${L.backPg}\` (Digital Hub QR).
+5. **QR scans:** Scan \`p. 6\` (\`CTX\` audio QR if present), \`p. ${L.part2Start + 1}\` (\`KT 1.1\` audio QR), and \`p. ${L.hubPg}\` (Digital Hub QR).
 `;
 }
 
@@ -3306,7 +3689,6 @@ async function main() {
   if (totalQs !== EXPECTED_QUIZ_QS) throw new Error(`Expected ${EXPECTED_QUIZ_QS} quiz questions, got ${totalQs}`);
 
   const hubQr = await makeQrSvg(`https://historystep.co.uk/?unit=${CFG.unitId}`, P.navy, `p${L.hubPg}-hub`);
-  const backQr = await makeQrSvg(`https://historystep.co.uk/?unit=${CFG.unitId}`, P.navy, `p${L.backPg}-hub`);
 
   // Pre-render all image-bearing pages so USED_ASSETS collects EVERY single asset
   const p1 = await renderPage1Title();
@@ -3318,7 +3700,7 @@ async function main() {
   const refPages = await renderRefSectionPages();
   const part2Pages = await renderPart2FacingSpreads();
   const { quizPages, answerPages } = renderQuizAndCompactKeys(quizSections4);
-  const examPages = renderPages72And73Exam();
+  const examPages = await renderPages72And73Exam();
   const orgPages = renderFillableTimelineOrganiserPages();
   const postOrgPages = [];
   if (Array.isArray(CFG.extraPostOrgPages) && CFG.extraPostOrgPages.length) {
@@ -3360,7 +3742,7 @@ async function main() {
   }
 
   const provPage = renderPage78Provenance(rightsReport.images);
-  const backPage = renderPage80BackGuide(backQr, rightsReport.images.length);
+  const backPage = renderPage80BackGuide(rightsReport.images.length);
 
   const allPages = [
     p1, p2, p3, p4, p5,

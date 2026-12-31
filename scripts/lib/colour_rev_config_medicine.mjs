@@ -50,7 +50,7 @@ function stripBalancedGroup(svg, startMarker) {
 // =========================================================================
 // CUSTOM 5-ERA ROADMAP (p. 5)
 // =========================================================================
-function renderMedicinePage5Roadmap({ esc, runningChrome, P, CFG }) {
+function renderMedicinePage5Roadmap({ esc, runningChrome, P, CFG, edgeStripHtml }) {
   const c = runningChrome(5, '<b>5-Era Big Picture</b>', '5 Themes &amp; Spec Coverage Grid', P.coverAccent);
   const eraBands = [1, 2, 3, 4, 5].map((n) => {
     const k = P.kt[n];
@@ -83,6 +83,7 @@ function renderMedicinePage5Roadmap({ esc, runningChrome, P, CFG }) {
 
   return `
   <section class="page recto" data-page="5" data-kind="roadmap">
+    ${edgeStripHtml ? edgeStripHtml(P.coverAccent) : ''}
     ${c.hdr}
     <div class="page-body" style="justify-content:space-between;gap:8px;">
       <div>
@@ -110,8 +111,9 @@ function renderMedicinePage5Roadmap({ esc, runningChrome, P, CFG }) {
 // =========================================================================
 // CUSTOM PAPER 1 EXAM QUICK-MAP (p. 106) & FRESH PRACTICE STEMS (p. 107)
 // =========================================================================
-function renderMedicineExamPages({ esc, runningChrome, P, CFG, L }) {
+async function renderMedicineExamPages({ esc, runningChrome, P, CFG, L, edgeStripHtml, makeLessonQrHtml }) {
   const c106 = runningChrome(L.examQuickMapPg, '<b>Paper 1 Exam Quick-Map</b>', 'For Edexcel 1HI0/11 (2026+)', P.kt[3].main);
+  const p108Qr = makeLessonQrHtml ? await makeLessonQrHtml('', { label: 'EXAM HUB', idSuffix: `p${L.examQuickMapPg}-hub` }) : '';
   const qRows = [
     ['Q1(a) & Q1(b)', 'Sec A · 2 + 2 = 4m · ~5m', 5, 'Describe one feature of [topic A]. / Describe one feature of [topic B].', '1 valid feature + 1 specific supporting detail (date/fact/place) per item. Two completely separate features!', 'Never blend Q1a and Q1b into one essay or copy vague generalities.', '“One feature of… was… For example, …”'],
     ['Q2(a) Utility', 'Sec A · 8 marks · ~12m', 5, 'How useful are Sources A and B for an enquiry into…?', 'Judge BOTH sources: content quote + accurate own knowledge + NOP provenance (nature, origin, purpose) — what it shows AND its limits.', 'Do not say “biased = useless”. Every source has some utility.', '“Source A is useful because… However, its purpose as…”'],
@@ -122,42 +124,51 @@ function renderMedicineExamPages({ esc, runningChrome, P, CFG, L }) {
   ];
 
   const p106 = `
-  <section class="page ${c106.sideCls}" data-page="${L.examQuickMapPg}" data-kind="exam-quick-map">
-    ${c106.hdr}
-    <div class="page-body" style="justify-content:space-between;gap:8px;">
-      <div>
-        <div class="kicker" style="--c:var(--kt3);">2026+ Revised Specification Snapshot · Section A + Section B</div>
-        <h1 class="h-serif" style="font-size:19.5px;margin-bottom:2px;">Paper 1 Quick-Map, Formulas &amp; Top Traps</h1>
-        <p class="p-sub" style="font-size:10px;"><b>1 hr 20 mins (80 mins)</b> &middot; <b>52 marks + 4 SPaG on Q5/Q6 only</b> &middot; Section A Western Front (16m) + Section B Thematic (36m)</p>
+  <section class="page ${c106.sideCls} cf-page" data-page="${L.examQuickMapPg}" data-kind="exam-quick-map" style="--c:${P.kt[3].main};">
+    <header class="vh" style="--c:${P.kt[3].main};">
+      <div class="vh-main">
+        <div class="vh-kt">2026+ Revised Specification Snapshot &middot; Section A + Section B</div>
+        <h1>Paper 1 Quick-Map, Formulas &amp; Top Traps</h1>
+        <div class="vh-q">1 hr 20 mins (80 mins) &middot; 52 marks + 4 SPaG on Q5/Q6 only &middot; Western Front (16m) + Thematic (36m)</div>
       </div>
-
-      <div class="med-qmap-list">
-        ${qRows.map(([code, meta, ktN, stem, formula, trap, starter]) => {
-          const k = P.kt[ktN];
-          return `
-          <div class="med-qm-card" style="--c:${k.main};--b:${k.border};">
-            <div class="med-qm-top"><b>${esc(code)}</b><span>${esc(meta)}</span></div>
-            <div class="med-qm-stem">&ldquo;${esc(stem)}&rdquo;</div>
-            <div class="med-qm-grid">
-              <div><strong style="color:var(--navy);">Structure:</strong> ${esc(formula)}</div>
-              <div><strong style="color:#991B1B;">Avoid:</strong> ${esc(trap)}</div>
-            </div>
-            <div class="med-qm-st"><b>Sentence Starter:</b> <i>${esc(starter)}</i></div>
-          </div>`;
-        }).join('')}
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>P1</b><span>80 MINS</span></div>
+        ${p108Qr}
       </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml ? edgeStripHtml(P.kt[3].main) : ''}
+      <div class="c-inner" style="gap:9px;">
+        <div class="med-qmap-list">
+          ${qRows.map(([code, meta, ktN, stem, formula, trap, starter]) => {
+            const k = P.kt[ktN];
+            return `
+            <div class="med-qm-card" style="--c:${k.main};--b:${k.border};">
+              <div class="med-qm-top"><b>${esc(code)}</b><span>${esc(meta)}</span></div>
+              <div class="med-qm-stem">&ldquo;${esc(stem)}&rdquo;</div>
+              <div class="med-qm-grid">
+                <div><strong style="color:var(--navy);">Structure:</strong> ${esc(formula)}</div>
+                <div><strong style="color:#991B1B;">Avoid:</strong> ${esc(trap)}</div>
+              </div>
+              <div class="med-qm-st"><b>Sentence Starter:</b> <i>${esc(starter)}</i></div>
+            </div>`;
+          }).join('')}
+        </div>
 
-      <div class="impartial-bar" style="margin-top:0;border-top-color:var(--gold);font-size:9.35px;padding:9px 12px;">
-        <b>FAST SPaG CHECK (+4 MARKS ON Q5 OR Q6 ONLY):</b> Punctuate sentences cleanly, spell specialist terms right (<i>miasma, variolation, anaesthetic, antiseptic, sulphonamide, debridement, Thomas splint, phosgene</i>), and use named periods accurately (<b>c1250–c1500, c1500–c1700, c1700–c1900, c1900–present</b>).
+        <div class="c-navy-bar">
+          <div class="cnb-k">&#9733; Fast SPaG Check (+4 Marks on Q5 or Q6 Only)</div>
+          <div class="cnb-b">Punctuate sentences cleanly, spell specialist terms right (<i>miasma, variolation, anaesthetic, antiseptic, sulphonamide, debridement, Thomas splint, phosgene</i>), and name periods accurately: <b>c1250–c1500 &middot; c1500–c1700 &middot; c1700–c1900 &middot; c1900–present</b>.</div>
+        </div>
+        ${c106.ftr}
       </div>
     </div>
-    ${c106.ftr}
   </section>`;
 
   const c107 = runningChrome(L.examPracticePg, '<b>Fresh Paper 1 Practice Stems</b>', 'Try in Your Exercise Book', P.kt[4].main);
+  const p109Qr = makeLessonQrHtml ? await makeLessonQrHtml('', { label: 'MOCK REVIEW', idSuffix: `p${L.examPracticePg}-hub` }) : '';
   const grps = CFG.examPracticeBank.map((g) => `
     <div class="med-epb-grp">
-      <div class="med-epb-gh">${esc(g.group)}</div>
+      <div class="med-epb-gh"><span>${esc(g.group)}</span><span>TIMED</span></div>
       ${g.items.map((it, ii) => {
         const k = P.kt[it.ktNum || ((ii % 5) + 1)];
         return `
@@ -173,27 +184,34 @@ function renderMedicineExamPages({ esc, runningChrome, P, CFG, L }) {
     </div>`).join('');
 
   const p107 = `
-  <section class="page ${c107.sideCls}" data-page="${L.examPracticePg}" data-kind="exam-practice-bank">
-    ${c107.hdr}
-    <div class="page-body" style="justify-content:space-between;gap:8px;">
-      <div>
-        <div class="kicker" style="--c:var(--kt4);">8 Fresh Spec-Locked Stems · Zero Blank Lines · Zero Repeats of Mocks</div>
-        <h1 class="h-serif" style="font-size:19px;margin-bottom:2px;">Try These in Your Exercise Book</h1>
-        <p style="font-size:9.3px;color:var(--muted);">Write timed answers on lined paper without peeking at Part 1. These stems are kept completely fresh — zero overlap with HistoryStep&rsquo;s Companion B&amp;W Mock Paper or recent June 2024–26 series.</p>
+  <section class="page ${c107.sideCls} cf-page" data-page="${L.examPracticePg}" data-kind="exam-practice-bank" style="--c:${P.kt[4].main};">
+    <header class="vh" style="--c:${P.kt[4].main};">
+      <div class="vh-main">
+        <div class="vh-kt">8 Fresh Spec-Locked Stems &middot; Zero Blank Lines &middot; Zero Mock Repeats</div>
+        <h1>Try These in Your Exercise Book</h1>
+        <div class="vh-q">Write timed answers on lined paper without peeking at Part 1 — fresh stems with zero repeats of recent June 2024–26 papers.</div>
       </div>
-
-      <div style="display:flex;flex-direction:column;gap:22px;flex:0 0 auto;justify-content:flex-start;">
-        ${grps}
+      <div class="vh-hub">
+        <div class="vh-num-pill"><b>8</b><span>STEMS</span></div>
+        ${p109Qr}
       </div>
+    </header>
+    <div class="c-body-wrap">
+      ${edgeStripHtml ? edgeStripHtml(P.kt[4].main) : ''}
+      <div class="c-inner" style="gap:11px;">
+        <div style="display:flex;flex-direction:column;gap:14px;flex:1 1 auto;">
+          ${grps}
+        </div>
 
-      <div class="epb-chk" style="margin:0;font-size:9px;"><span>Self-check every essay:</span><span>&#9744; 3+ distinct aspects</span><span>&#9744; Exact date / name / stat</span><span>&#9744; Judgement tied to stem</span><span>&#9744; SPaG proofread</span></div>
+        <div class="epb-chk" style="margin:0;border:1px solid #CBD5E1;border-radius:5px;padding:7px 12px;justify-content:space-between;background:#F8FAFC;font-size:8.6px;"><span><b>Self-check every essay:</b></span><span>&#9744; 3+ distinct aspects</span><span>&#9744; Exact date / name / stat</span><span>&#9744; Judgement tied to stem</span><span>&#9744; SPaG proofread</span></div>
 
-      <div class="epb-callout" style="margin-top:0;padding:11px 14px;font-size:9.5px;">
-        <b>Want Full Timed Mock Writing Booklets, Loose Sources &amp; Grade 9 Model Essays?</b><br>
-        ${esc(CFG.companionMockNote)}
+        <div class="epb-callout">
+          <b>&#9733; Self-Marking &amp; Free Online Mock Review</b><br>
+          ${esc(CFG.companionMockNote)}
+        </div>
+        ${c107.ftr}
       </div>
     </div>
-    ${c107.ftr}
   </section>`;
 
   return [p106, p107];
@@ -1039,8 +1057,8 @@ async function renderMedicineCustomPage(slot, pgNo, { esc, loadImageUri, makeSou
 export const MEDICINE_COLOUR_CONFIG = {
   unitId: 'edexcel_medicine',
   slug: 'edexcel-medicine',
-  editionId: 'HS-CRB-MED-COLOUR-118P-V5',
-  versionLabel: 'v5',
+  editionId: 'HS-CRB-MED-COLOUR-118P-V6',
+  versionLabel: 'v6',
   designTheme: 'C',
   interiorBleed: true,
   allowHistoricalPdMaps: ['images/snow_cholera_map.jpg'],
@@ -1049,7 +1067,7 @@ export const MEDICINE_COLOUR_CONFIG = {
   expectedQuizQs: 80,
   quizPageCount: 8,
   answerKeyPageCount: 2,
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_MEDICINE_COLOUR_118P_V5.md',
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_MEDICINE_COLOUR_118P_V6.md',
   fileBase: 'HistoryStep-Medicine-Colour-Active-Recall-KDP',
   uploadPrices: [
     [9.99, ''],
@@ -1104,9 +1122,19 @@ export const MEDICINE_COLOUR_CONFIG = {
   backCoverQrText: 'Scan to hear all 27 British two-voice 1-minute audio recaps and explore extra quizzes free at',
   backCoverDisclaimer:
     'Independent publication by HistoryStep. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel. Cover: William Simpson, One of the Wards of the Hospital at Scutari (1856), Wellcome Collection / restored Public Domain scan.',
-  companionMockTitle: 'Companion B&W Workbook: Paper 1 Exam Practice & Unseen Mock',
+  backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Middle East · Cold War · Weimar · Elizabeth)',
+  companionMockTitle: 'HistoryStep Full-Colour GCSE Visual Revision & Active Recall Series',
   companionMockNote:
-    'Want full timed 52-mark Paper 1 Mock writing booklets, loose Western Front source sheets & annotated Grade 9 essays? Pair this colour guide with our affordable B&W A4 Exam Practice & Mock Workbook (or scan p. 117 for free online Mock Review).',
+    'Scan the free QR code on p. 117 — or visit historystep.co.uk/?unit=edexcel_medicine — for timed Paper 1 practice, Western Front source tours, and browser-private Grade 8–9 model feedback with zero logins.',
+  customTocLabels: {
+    medieval_mind: 'Medieval Mind',
+    plague_1348_vs_1665: '1348 vs 1665 Plague',
+    public_health_breakthrough: 'Public Health (1848–75)',
+    surgical_revolution: 'Surgical Revolution',
+    penicillin_chain: 'Penicillin 4-Factor Chain',
+    change_continuity_matrix: '775-Yr Matrix',
+    chain_of_evacuation: '4-Stage Evacuation',
+  },
 
   // 5 Distinct Era Colour Bands (ALL WCAG AA/AAA on white!)
   palette: {
@@ -1243,22 +1271,37 @@ export const MEDICINE_COLOUR_CONFIG = {
 .med-p1-bar { background: var(--ivory); color: var(--navy); padding: 9px 12px; display: flex; flex-direction: column; gap: 2px; font-size: 8.6px; border-top: 2px solid var(--gold-bright); border-bottom: 1px solid #cbd5e1; text-align: center; }
 .med-p1-bar b { color: var(--gold); }
 
-/* Paper 1 Quick-Map (p. 106) & Practice Bank (p. 107) */
-.med-qmap-list { display: flex; flex-direction: column; gap: 8px; flex: 1 1 auto; justify-content: space-between; }
-.med-qm-card { border-top: 2.2px solid var(--c); border-bottom: 0.8px solid #cbd5e1; padding: 7.5px 0 8px; background: #fff; }
-.med-qm-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px; }
-.med-qm-top b { font-family: 'Lora', serif; font-size: 13.5px; color: var(--navy); }
-.med-qm-top span { font-size: 8.3px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: var(--c); }
-.med-qm-stem { font-family: 'Lora', serif; font-style: italic; font-size: 9.6px; color: #334155; margin-bottom: 4px; }
-.med-qm-grid { display: grid; grid-template-columns: 1.32fr 1fr; gap: 14px; font-size: 9.35px; line-height: 1.35; color: #1e293b; margin-bottom: 4px; }
-.med-qm-st { background: var(--ivory); padding: 4px 8px; font-size: 9px; line-height: 1.3; color: #334155; border-left: 2.5px solid var(--c); }
+/* Paper 1 Quick-Map (p. 108) & Practice Bank (p. 109) — Theme C cards */
+.med-qmap-list { display: flex; flex-direction: column; gap: 7px; flex: 1 1 auto; }
+.med-qm-card {
+  background: #F8FAFC; border: 1px solid #CBD5E1; border-left: 4px solid var(--c);
+  border-radius: 0 6px 6px 0; padding: 8px 11px; flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center;
+}
+.med-qm-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px; gap: 8px; }
+.med-qm-top b { font-family: 'Lora', serif; font-size: 13.4px; color: var(--navy); }
+.med-qm-top span {
+  font-size: 7.4px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase;
+  color: #FFFFFF; background: var(--c); padding: 2px 7px; border-radius: 99px; white-space: nowrap;
+}
+.med-qm-stem { font-family: 'Lora', serif; font-style: italic; font-size: 9.4px; color: #334155; margin-bottom: 4px; }
+.med-qm-grid { display: grid; grid-template-columns: 1.32fr 1fr; gap: 12px; font-size: 9.15px; line-height: 1.33; color: #1e293b; margin-bottom: 4px; }
+.med-qm-st { background: #FFFFFF; border: 0.75px solid #E2E8F0; border-left: 2.5px solid var(--c); border-radius: 0 4px 4px 0; padding: 4px 8px; font-size: 8.8px; line-height: 1.28; color: #334155; }
 .med-qm-st b { color: var(--c); }
 
-.med-epb-grp { border-top: 2px solid var(--navy); padding-top: 6px; }
-.med-epb-gh { font-size: 8.8px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--navy); border-bottom: 1px solid #cbd5e1; padding-bottom: 5px; margin-bottom: 3px; }
-.med-epb-row { display: grid; grid-template-columns: 76px 1fr 56px; gap: 10px; align-items: start; border-bottom: 0.65px solid #e2e8f0; padding: 15px 0; }
-.med-epb-stem { font-family: 'Lora', serif; font-size: 11px; line-height: 1.42; color: var(--ink); }
-.med-epb-bul { margin-top: 5px; padding-left: 16px; font-size: 9.2px; line-height: 1.36; color: #334155; }
+.med-epb-grp { border: 1px solid #CBD5E1; border-radius: 6px; overflow: hidden; background: #FFFFFF; }
+.med-epb-gh {
+  font-size: 8.3px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em;
+  color: #FFFFFF; background: var(--navy); padding: 6.5px 12px;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.med-epb-row {
+  display: grid; grid-template-columns: 78px 1fr 56px; gap: 10px; align-items: start;
+  border-bottom: 0.7px solid #E2E8F0; padding: 19px 12px; background: #FFFFFF;
+}
+.med-epb-row:nth-of-type(even) { background: #F8FAFC; }
+.med-epb-row:last-of-type { border-bottom: none; }
+.med-epb-stem { font-family: 'Lora', serif; font-size: 11px; line-height: 1.4; color: var(--ink); }
+.med-epb-bul { margin-top: 5px; padding-left: 16px; font-size: 9.1px; line-height: 1.36; color: #334155; }
 
 /* p. 115 Western Front Q2b Archive & 7 Factors (v3 bumped typography: >=10.6–11.4px!) */
 .med-sec-lbl { font-size: 10.6px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: var(--navy); margin-bottom: 5px; }
@@ -1684,7 +1727,8 @@ export const MEDICINE_COLOUR_CONFIG = {
     },
   ],
 
-  // Ref 1 (p. 39): 16 Key Laws, Breakthroughs & Institutions (c1250–present)
+  // Ref 1 (p. 41): 16 Key Laws, Breakthroughs & Institutions (c1250–present)
+  treatiesKicker: 'Whole-Course Key Laws & Milestones',
   treatiesRunTitle: 'Key Laws, Breakthroughs & Institutions',
   treatiesRunSub: 'c1250–present Reference',
   treatiesHeading: '16 Essential Laws, Breakthroughs & Institutions',
@@ -3384,8 +3428,7 @@ export const MEDICINE_COLOUR_CONFIG = {
   provLegalNote:
     '<b>Cartographic &amp; Legal Note:</b> The 90&deg;-rotated Western Front Atlas (p. 33) and Four Humours vector diagram (p. 11) are original HistoryStep IP generated from Natural Earth public-domain coastlines. John Snow&rsquo;s 1854 Broad Street lithograph (p. 23) is a pre-1900 public-domain primary historical document. 2D faithful archival scans are verified under <i>THJ Systems Ltd v Sheridan</i> [2023] EWCA Civ 1354 &amp; applicable UK/US public-domain terms. Complete accession IDs &amp; URLs are held at <b>historystep.co.uk</b>.',
   p79AudioText: 'Stream all 27 British two-voice revision recaps plus every visual source tour — ideal for recalling key facts out loud without looking at the page.',
-  p79CompanionText: 'Full timed 52-mark unseen Paper 1 mock booklets, loose Western Front source sheets, ruled exam paper & annotated Grade 9 essays — printed affordably in monochrome A4.',
-  p79SeriesList: 'Conflict in the Middle East (1HI0/P5) · The Cold War (1HI0/P4) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4) · Crime & Punishment (1HI0/10).',
+  p79SeriesList: 'Conflict in the Middle East (1HI0/P5) · Superpower Relations & the Cold War (1HI0/P4) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4) · Crime & Punishment (1HI0/10).',
   p80CommandIntro: 'Check Paper 1 Thematic Study & Historic Environment timings before entering the exam hall (1 hr 20 mins, 52 marks + 4 SPaG on Q5/Q6 only).',
   p80Tiles: [
     ['27', 'Full-Colour Visual Pages'],
@@ -3394,7 +3437,7 @@ export const MEDICINE_COLOUR_CONFIG = {
     ['80', 'Quiz Qs + 5p Timeline'],
   ],
   p80RightsNote: (assetCount, provPg) =>
-    `<b>Archival Rights &amp; Provenance:</b> Zero AI-generated artwork; zero modern raster maps; ${assetCount} verified commercially cleared assets listed on p. ${provPg}.`,
+    `<b>Archival Rights &amp; Provenance:</b> Zero AI-generated artwork; zero modern raster maps; ${assetCount} verified commercially cleared assets listed on p.&nbsp;${provPg}.`,
   p80Disclaimer:
     '<b>Board Disclaimer:</b> Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 1, Option 11 (1HI0/11), 2026+ revised assessment model. Independent publication; not endorsed by or affiliated with Pearson Education Ltd.',
 
@@ -3412,5 +3455,5 @@ export const MEDICINE_COLOUR_CONFIG = {
   ],
 
   // Key pages exported to PNG previews for full Eyes-First visual inspection via read_file
-  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 14, 16, 17, 18, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 36, 37, 40, 41, 42, 43, 44, 45, 98, 106, 108, 110, 114, 115, 116, 117, 118],
+  previewShotPages: [1, 2, 3, 4, 5, 6, 7, 10, 11, 12, 14, 16, 17, 18, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 36, 37, 40, 41, 42, 43, 44, 45, 98, 106, 108, 109, 110, 114, 115, 116, 117, 118],
 };

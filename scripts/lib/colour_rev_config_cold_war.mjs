@@ -704,12 +704,12 @@ async function renderColdWarCustomPage(slot, pgNo, h) {
 export const COLD_WAR_COLOUR_CONFIG = {
   unitId: 'gcse_cold_war',
   slug: 'gcse-cold-war',
-  editionId: 'HS-CRB-CW-COLOUR-80P-V2',
-  versionLabel: 'v2',
+  editionId: 'HS-CRB-CW-COLOUR-80P-V3',
+  versionLabel: 'v3',
   designTheme: 'C',
   interiorBleed: true,
   fileBase: 'HistoryStep-Cold-War-Colour-Active-Recall-KDP',
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_COLD_WAR_COLOUR_80P_V2.md',
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_COLD_WAR_COLOUR_80P_V3.md',
   pageCount: 80,
   paperType: 'p2p',
   expectedQuizQs: 80,
@@ -754,9 +754,15 @@ export const COLD_WAR_COLOUR_CONFIG = {
     '<b>3. 80 Quiz Questions, Answers &amp; Fillable Timeline:</b> Rapid non-MCQ retrieval questions with a compact 2-page Answer Key, 9 exam-style prompts for your exercise book, a 4-page fillable visual timeline, and a 55-minute exam clock.',
   ],
   backCoverQrText: 'Scan to hear all 12 two-voice 1-minute audio recaps and explore extra quizzes free at',
-  companionMockTitle: 'Companion B&W Workbook: Exam Practice & 2 Unseen Paper 2P Mocks',
+  backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Medicine · Middle East · Weimar · Elizabeth)',
+  companionMockTitle: 'HistoryStep Full-Colour GCSE Visual Revision & Active Recall Series',
   companionMockNote:
-    'Want full timed Mock Paper writing booklets, 4 annotated Grade 9 essays, and self-marking guides? Pair this colour guide with our B&W A4 Exam Practice & Mock Workbook (or scan p. 79 for free online Mock Review).',
+    'Scan the free QR code on p. 79 — or visit historystep.co.uk/?unit=gcse_cold_war — for timed Paper 2P practice, extra primary sources, and browser-private Grade 8–9 model feedback with zero logins.',
+  p80HallCheck: [
+    ['1 · Strictly 1941–1991', 'Focus on Europe, Cuba, and Afghanistan. Skip Korean War, Vietnam War essays, and post-1991 news.'],
+    ['2 · Match Every Command', 'Q1 = consequence AFTER. Q2 = 3+ linked stages. Q3 = pick 2 of 3 and explain difference made.'],
+    ['3 · Exact Leaders & Links', 'Never mix Stalin (d. 1953) with 1956–62 or Nagy (1956) with Dubček (1968). Link every stage causally.'],
+  ],
 
   lookInsidePages: { v1: 7, map: 19, blurt: 39 },
   lookInsideLabels: ['Full-Colour Topic Page', '1962 Cuba Crisis Map', 'Active Recall Spread'],
@@ -1100,14 +1106,13 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
   examHeaderRight: 'For Edexcel 1HI0/P4 (2026+)',
   examSelfCheckScope: '1941–91 only (0 Korea/Vietnam)',
   examUpgradeHtml:
-    '<b>MINI UPGRADE (KT 3.2):</b> <i>Basic:</i> &ldquo;Reagan announced Star Wars in 1983.&rdquo; &rarr; <b>Grade 8–9:</b> &ldquo;Announcing SDI in March 1983 bypassed the 1972 ABM Treaty with proposed orbital lasers. <b>This meant that</b> the USSR, already spending 25% of GDP on defence and lagging in microchips, faced economic exhaustion that pushed Gorbachev toward arms cuts.&rdquo;',
+    '<b>KT 3.2:</b> <i>Basic:</i> &ldquo;Reagan announced Star Wars in 1983.&rdquo; &rarr; <b>Grade 8–9:</b> &ldquo;Announcing SDI in March 1983 bypassed the 1972 ABM Treaty with proposed orbital lasers. <b>This meant that</b> the USSR, already spending 25% of GDP on defence and lagging in microchips, faced economic exhaustion that pushed Gorbachev toward arms cuts.&rdquo;',
   examClockTitle: '55-Minute Paper 2P Exam Clock',
   examClockSub: 'Then switch straight to your British Depth paper (55 mins) · Stop at Dec 1991',
   provLegalNote:
     '<b>Cartographic &amp; Legal Note:</b> All 8 interleaved maps (pp. 8, 10, 12, 17, 19, 23, 27, 31), the extracted 1948–49 air-corridors inset (p. 13), and the three analytical data graphics (1941–49 Escalation Graph p. 13, Nuclear Stockpile Curve p. 29 &amp; Tension Wave p. 33) are original HistoryStep vector graphics generated from Natural Earth public-domain coastlines and verified historical data. 2D faithful archival scans are verified under <i>THJ Systems Ltd v Sheridan</i> [2023] EWCA Civ 1354 &amp; applicable UK/US public-domain terms. Complete accession IDs &amp; URLs are held in HistoryStep&rsquo;s digital rights register at <b>historystep.co.uk</b>.',
   p79AudioText: 'Stream all 12 British two-voice revision recaps — ideal for recalling key facts out loud without looking at the page.',
-  p79CompanionText: 'Full timed 32-mark unseen Paper 2P mock booklets, ruled exam paper, 4 annotated Grade 9 essays & self-marking guides — printed affordably in monochrome A4.',
-  p79SeriesList: 'Conflict in the Middle East (1HI0/P5) · Early Elizabethan England (1HI0/B4) · Weimar & Nazi Germany (1HI0/31) · Medicine Through Time (1HI0/11) · Crime & Punishment (1HI0/10).',
+  p79SeriesList: 'Conflict in the Middle East (1HI0/P5) · Medicine in Britain (1HI0/11) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4) · Crime & Punishment (1HI0/10).',
   p80Tiles: [
     ['12', 'Examined Visual Pages'],
     ['8', 'Full-Colour Atlas Maps'],
@@ -1115,7 +1120,7 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     ['80', 'Quiz Qs + Organiser'],
   ],
   p80RightsNote: (assetCount, provPg) =>
-    `<b>Archival Rights &amp; Provenance:</b> Zero AI-generated artwork; zero external raster maps; ${assetCount} verified archive assets listed on p. ${provPg}.`,
+    `<b>Archival Rights &amp; Provenance:</b> Zero AI-generated artwork; zero external raster maps; ${assetCount} verified archive assets listed on p.&nbsp;${provPg}.`,
   p80Disclaimer:
     '<b>Board Disclaimer:</b> Aligned nominatively to Pearson Edexcel GCSE (9–1) History Paper 2, Option P4 (1HI0/P4), 2026+ revised assessment model. Independent publication; not endorsed by or affiliated with Pearson Education Ltd.',
   bannedExtra: [

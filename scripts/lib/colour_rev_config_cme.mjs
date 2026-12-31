@@ -18,11 +18,11 @@
 export const CME_COLOUR_CONFIG = {
   unitId: 'cme_new',
   slug: 'conflict-in-the-middle-east',
-  editionId: 'HS-CRB-CME-COLOUR-80P-V9',
-  versionLabel: 'v9',
+  editionId: 'HS-CRB-CME-COLOUR-80P-V10',
+  versionLabel: 'v10',
   designTheme: 'C',
   interiorBleed: true,
-  uploadSheetFile: 'KDP_UPLOAD_SHEET_CME_COLOUR_80P_V9.md',
+  uploadSheetFile: 'KDP_UPLOAD_SHEET_CME_COLOUR_80P_V10.md',
   fileBase: 'HistoryStep-CME-Colour-Active-Recall-KDP',
   previewShotPages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 60, 61, 62, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80],
   p2Steps: [
@@ -90,9 +90,16 @@ body.theme-c .vr-page[data-topic="lesson_0"] .vj { margin-bottom: 7px; }
     'A clear, structured 80-page full-colour revision guide designed so every topic is easy to understand, test from memory, and review before exams — with zero clutter or filler.',
   backCoverDisclaimer:
     'Independent publication by HistoryStep. Not endorsed by, sponsored by, or affiliated with Pearson Education Ltd or Edexcel. Education Act 1996 ss.406–407. Cover: Camp David Accords signing, White House (17 Sep 1978), U.S. National Archives NAID 181393.',
-  companionMockTitle: 'Companion B&W Workbook: Exam Practice & 2 Unseen Paper 2P Mocks',
+  backCoverSeriesText: 'More Full-Colour GCSE Visual Revision & Active Recall Guides (Medicine · Cold War · Weimar · Elizabeth)',
+  companionMockTitle: 'HistoryStep Full-Colour GCSE Visual Revision & Active Recall Series',
   companionMockNote:
-    'Want full timed Mock Paper writing booklets and annotated Grade 9 essays? Pair this colour guide with our affordable B&W A4 Exam Practice & Mock Workbook (or scan p. 79 for free online Mock Review).',
+    'Scan the free QR code on p. 79 — or visit historystep.co.uk/?unit=cme_new — for timed exam practice, extra primary sources, and browser-private Grade 8–9 model feedback with zero logins.',
+  p79SeriesList: 'Medicine in Britain (1HI0/11) · Superpower Relations & the Cold War (1HI0/P4) · Weimar & Nazi Germany (1HI0/31) · Early Elizabethan England (1HI0/B4) · Crime & Punishment (1HI0/10).',
+  p80HallCheck: [
+    ['1 · Strictly 1945–1995', 'Start examined answers in 1945 and stop at Oslo II / Rabin’s death (Nov 1995). Skip current news.'],
+    ['2 · Match Every Command', 'Q1 = consequence AFTER. Q2 = 3+ linked stages. Q3 = pick 2 of 3 and explain difference made.'],
+    ['3 · Named Actors & Balance', 'Name exact groups (e.g. Irgun, PLO, Likud, Hamas) and attribute competing perspectives calmly.'],
+  ],
 
   // Standard Color Matte 80 gsm Editorial Palette (crisp white paper + 10–14% pastel washes)
   palette: {
