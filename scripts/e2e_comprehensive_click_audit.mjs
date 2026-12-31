@@ -659,34 +659,35 @@ async function runSuite() {
         const localFail = [];
         await page.goto(`${origin}/schools/`, { waitUntil: 'networkidle2', timeout: 30000 });
         await page.waitForSelector('.schools-showcase-wrap', { timeout: 15000 });
-        const roles = ['secondary', 'primary', 'teacher', 'international', 'home-ed'];
-        for (const role of roles) {
-          const r = await safeClick(page, `#role-tab-${role}`, `Schools Role ${role}`);
+        const sampleTabs = ['gallery', 'lesson', 'blurt'];
+        for (const tabId of sampleTabs) {
+          const sel = `#try-tab-${tabId}`;
+          const r = await safeClick(page, sel, `Schools Audio Sample ${tabId}`);
           if (!r.clicked) localFail.push(r.reason);
-          await wait(100);
-          const tgBtn = await page.$(`#role-panel-${role} [data-open-teacher-guide]`);
-          if (tgBtn && (await tgBtn.evaluate((n) => n.offsetParent !== null))) {
-            await tgBtn.click();
-            totalButtonsClicked++;
-            await wait(150);
-            const dlgOpen = await page.evaluate(() => Boolean(document.getElementById('schools-teacher-guide-dialog')?.open));
-            if (!dlgOpen) localFail.push(`Teacher guide dialog failed on role=${role}`);
-            await page.evaluate(() => document.getElementById('schools-teacher-guide-dialog')?.close());
-          }
+          await wait(80);
+          const isSelected = await page.evaluate((s) => document.querySelector(s)?.getAttribute('aria-selected') === 'true', sel);
+          if (!isSelected) localFail.push(`Audio sample tab ${sel} did not activate`);
         }
-        const demoBtns = await page.$$('[data-demo-tab], .schools-demo-tab');
-        for (const b of demoBtns) {
-          if (await b.evaluate((n) => n.offsetParent !== null)) { await b.click(); totalButtonsClicked++; await wait(80); }
-        }
+        const toolCount = await page.evaluate(() => document.querySelectorAll('.schools-tool-card').length);
+        if (toolCount < 9) localFail.push(`Expected >= 9 free tool cards, got ${toolCount}`);
+        const dirToggle = await safeClick(page, '#schools-directory summary', 'Schools Directory Toggle');
+        if (!dirToggle.clicked) localFail.push(dirToggle.reason);
+        await wait(80);
+        const dirOpen = await page.evaluate(() => Boolean(document.getElementById('schools-directory')?.open));
+        if (!dirOpen) localFail.push('Schools directory <details> did not expand');
         await safeClick(page, '[data-copy-email]', 'Schools Copy Email');
-        const scaleBtns = await page.$$('[data-wl-scale], .schools-wl-scale-btn');
-        for (const b of scaleBtns) {
-          if (await b.evaluate((n) => n.offsetParent !== null)) { await b.click(); totalButtonsClicked++; await wait(60); }
-        }
         const broken = await getBrokenVisibleImages(page);
-        if (broken.length) localFail.push(`Broken images: ${broken.slice(0, 5).join(', ')}`);
+        if (broken.length) localFail.push(`Broken images on /schools/: ${broken.slice(0, 5).join(', ')}`);
+
+        await page.goto(`${origin}/international/`, { waitUntil: 'networkidle2', timeout: 30000 });
+        await page.waitForSelector('.schools-intl-section', { timeout: 15000 });
+        const intlPills = await page.evaluate(() => document.querySelectorAll('.schools-intl-section .schools-course-pill').length);
+        if (intlPills < 11) localFail.push(`Expected >= 11 IGCSE course pills on /international/, got ${intlPills}`);
+        const brokenIntl = await getBrokenVisibleImages(page);
+        if (brokenIntl.length) localFail.push(`Broken images on /international/: ${brokenIntl.slice(0, 5).join(', ')}`);
+
         const issues = [...localFail, ...tracker.issues()];
-        record('2f. /schools/ Showcase (5 Roles, Modals, Demos & Customizer)', issues.length === 0, issues.length ? issues.join(' ; ') : `5 roles, ${demoBtns.length} demos, ${scaleBtns.length} customizer scales OK`);
+        record('2f. /schools/ & /international/ (Audio Tabs, Tools, Directory & IGCSE Strip)', issues.length === 0, issues.length ? issues.join(' ; ') : `3 audio tabs, ${toolCount} tool cards, dir toggle & ${intlPills} IGCSE pills OK`);
       }
 
       // 2g. /planner/ KS3 → GCSE Pathway Planner

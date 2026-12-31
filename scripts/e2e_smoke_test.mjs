@@ -288,7 +288,9 @@ async function runSuite() {
       await page.waitForSelector('.schools-showcase-wrap', { timeout: 15000 });
       const intlCheck = await page.evaluate(() => ({
         hasShowcase: Boolean(document.querySelector('.schools-showcase-wrap')),
-        intlSelected: document.getElementById('role-tab-international')?.getAttribute('aria-selected') === 'true',
+        intlSelected:
+          Boolean(document.querySelector('.schools-showcase-wrap[data-page-mode="international"]')) &&
+          document.querySelectorAll('.schools-intl-section .schools-course-pill').length >= 11,
       }));
 
       await page.goto(`${origin}/planner/?board=edexcel&papers=edexcel_medicine,eee,cme_new,usa`, { waitUntil: 'networkidle2', timeout: 30000 });
