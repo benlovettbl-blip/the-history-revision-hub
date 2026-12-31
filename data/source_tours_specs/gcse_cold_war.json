@@ -1502,6 +1502,565 @@
           "text": "Look at that tiny black wire snaking across the shiny mahogany table. Unlike earlier secret talks, this treaty was staged for television — and backed by mutual on-site weapons inspections."
         }
       ]
+    },
+    {
+      "id": "gcw_kdp_lenin_1920",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "gcw_kdp_lenin_1920"
+      ],
+      "matchImageSubstrings": [
+        "vladimir_lenin_speech_1920"
+      ],
+      "title": "Vladimir Lenin Addressing Red Army Troops (May 1920)",
+      "eyebrow": "Sverdlov Square, Moscow · Roots of Ideological Divide",
+      "image": "/images/cold_war/vladimir_lenin_speech_1920.jpg",
+      "credit": "Grigory Goldstein, Lenin speaking in Sverdlov Square, Moscow, 5 May 1920 (Public Domain).",
+      "styleSuffix": "speaking with crisp, engaging British BBC Radio 4 authority at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lenin on the Plank Podium",
+          "scale": 1.85,
+          "originX": 31,
+          "originY": 28,
+          "text": "Gripping a rough wooden lectern with his flat cap in hand, Vladimir Lenin urges Red Army troops heading to the Polish front in May nineteen twenty — preaching world communist revolution against capitalist powers."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Figure on the Steps",
+          "scale": 1.9,
+          "originX": 56,
+          "originY": 54,
+          "text": "Look right beside the wooden stairs: Leon Trotsky stands in uniform listening closely. Under Joseph Stalin, Soviet censors later airbrushed Trotsky completely out of reprints of this famous photograph."
+        },
+        {
+          "id": "b3",
+          "label": "3. Distrust Born Before 1945",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 56,
+          "text": "Western intervention in Russia’s Civil War and Bolshevik calls to overthrow capitalism planted ideological suspicion twenty-five years before the Cold War officially began."
+        }
+      ]
+    },
+    {
+      "id": "gcw_kdp_tehran_1943",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "gcw_kdp_tehran_1943"
+      ],
+      "matchImageSubstrings": [
+        "tehran_conference_1943"
+      ],
+      "title": "The Big Three at Tehran (November 1943)",
+      "eyebrow": "Soviet Embassy Portico, Tehran · First Big Three Summit",
+      "image": "/images/gcse_cold_war/tehran_conference_1943.jpg",
+      "credit": "US Signal Corps photograph of Stalin, Roosevelt, and Churchill at Tehran, November 1943 (Public Domain).",
+      "styleSuffix": "speaking with crisp, analytical British BBC Radio 4 clarity at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Roosevelt Between Two Giants",
+          "scale": 1.75,
+          "originX": 48,
+          "originY": 42,
+          "text": "Franklin Roosevelt sits squarely in the centre, intentionally positioning himself as the friendly mediator between Joseph Stalin on the left and Winston Churchill on the right at the first Big Three summit."
+        },
+        {
+          "id": "b2",
+          "label": "2. Churchill’s Sidelong Glance",
+          "scale": 1.85,
+          "originX": 80,
+          "originY": 44,
+          "text": "Notice Churchill’s guarded expression on the far right. Roosevelt sided with Stalin to launch the Second Front in France rather than the Balkans, leaving Soviet armies free to liberate — and dominate — Eastern Europe."
+        },
+        {
+          "id": "b3",
+          "label": "3. High Watermark of the Grand Alliance",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "In November nineteen forty-three, shared hatred of Nazi Germany still held the trio together. Yet the decisions struck on this portico quietly shaped Europe’s post-war divide."
+        }
+      ]
+    },
+    {
+      "id": "gcw_kdp_fulton_1946",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "gcw_kdp_fulton_1946"
+      ],
+      "matchImageSubstrings": [
+        "cw_l2_iconic_truman_churchill_fulton_1946"
+      ],
+      "title": "Churchill and Truman En Route to Fulton (March 1946)",
+      "eyebrow": "B&O Presidential Special Train · Iron Curtain Speech",
+      "image": "/images/gcse_cold_war/kt1/cw_l2_iconic_truman_churchill_fulton_1946.jpg",
+      "credit": "Harry S. Truman Library photograph of Churchill and Truman on the B&O Special train, March 1946 (Public Domain).",
+      "styleSuffix": "speaking with sharp, engaging British BBC Radio 4 authority at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Private Citizen, Presidential Platform",
+          "scale": 1.75,
+          "originX": 48,
+          "originY": 44,
+          "text": "Winston Churchill flashes his V-for-Victory sign beside President Harry Truman waving his hat. Although voted out as Prime Minister in nineteen forty-five, Churchill travelled aboard Truman’s own presidential train."
+        },
+        {
+          "id": "b2",
+          "label": "2. Capitol Crest on the Railings",
+          "scale": 1.85,
+          "originX": 50,
+          "originY": 78,
+          "text": "The Baltimore and Ohio Special badge bearing the US Capitol dome left Moscow in zero doubt: Truman had read Churchill’s script beforehand and quietly approved its tough tone."
+        },
+        {
+          "id": "b3",
+          "label": "3. Naming the Iron Curtain",
+          "scale": 1.15,
+          "originX": 52,
+          "originY": 50,
+          "text": "Hours later in Fulton, Missouri, Churchill warned that an Iron Curtain had descended across Europe. Stalin denounced the speech as a call to war, accelerating the shift from wartime alliance to Cold War."
+        }
+      ]
+    },
+    {
+      "id": "gcw_kdp_marshall_plan_1948",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "gcw_kdp_marshall_plan_1948"
+      ],
+      "matchImageSubstrings": [
+        "marshall_plan_aid_germany_1948"
+      ],
+      "title": "“Here the Marshall Plan Helps” — West Berlin",
+      "eyebrow": "European Recovery Program · West German Reconstruction",
+      "image": "/images/cold_war/marshall_plan_aid_germany_1948.jpg",
+      "credit": "German Federal Archives (Bundesarchiv Bild 183-20671-0013), West Berlin Marshall Plan construction signboard (CC BY-SA 3.0 DE).",
+      "styleSuffix": "speaking with clear, analytical British BBC Radio 4 authority at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Shield of the Free World",
+          "scale": 1.75,
+          "originX": 24,
+          "originY": 22,
+          "text": "High on the timber hoarding sits the stars-and-stripes shield reading \"For the Strengthening of the Free World\". American officials insisted every Marshall Plan building site advertise where the money came from."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bold Lettering at Eye Level",
+          "scale": 1.7,
+          "originX": 24,
+          "originY": 60,
+          "text": "Bold letters declare \"Here the Marshall Plan Helps\". Between nineteen forty-eight and fifty-one, thirteen billion dollars in American grants and loans revived factories, power stations, and jobs across Western Europe."
+        },
+        {
+          "id": "b3",
+          "label": "3. Economic Containment in Action",
+          "scale": 1.18,
+          "originX": 68,
+          "originY": 56,
+          "text": "Notice the mother and child walking past fresh rubble toward smoking factory chimneys behind. Prosperity starved Western communist parties of votes, while Stalin condemned the scheme as dollar imperialism and banned Eastern Europe from taking part."
+        }
+      ]
+    },
+    {
+      "id": "gcw_kdp_berlin_airlift_1948",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "gcw_kdp_berlin_airlift_1948"
+      ],
+      "matchImageSubstrings": [
+        "berlin_airlift_c54_tempelhof"
+      ],
+      "title": "Berliners Watching a C-54 Skymaster at Tempelhof (1948)",
+      "eyebrow": "Berlin Airlift · Operation Vittles, 1948–49",
+      "image": "/images/cold_war/berlin_airlift_c54_tempelhof.jpg",
+      "credit": "Henry Ries / US Air Force photograph, Berlin children watching a C-54 Skymaster land at Tempelhof, 1948 (Public Domain).",
+      "styleSuffix": "speaking with vivid, engaging British BBC Radio 4 authority at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Four Engines Over the Roofs",
+          "scale": 1.75,
+          "originX": 54,
+          "originY": 32,
+          "text": "With wheels locked down and four propellers roaring, an American C-54 Skymaster drops low over Berlin. After Stalin cut all road, rail, and canal links in June nineteen forty-eight, Western planes flew round-the-clock flights every ninety seconds."
+        },
+        {
+          "id": "b2",
+          "label": "2. Children on War Rubble",
+          "scale": 1.7,
+          "originX": 50,
+          "originY": 78,
+          "text": "Look beneath the children’s shoes: they are standing on a hill of smashed white wartime brick. Just three years after bombing Berlin, American and British pilots were hailed as saviours dropping coal, flour, and tiny parachute sweets."
+        },
+        {
+          "id": "b3",
+          "label": "3. Peaceful Defeat of the Blockade",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Stalin dared not shoot down unarmed supply aircraft for fear of triggering nuclear war. In May nineteen forty-nine he lifted the blockade — turning West Berlin into a proud symbol of Western resolve."
+        }
+      ]
+    },
+    {
+      "id": "gcw_kdp_truman_nato_1949",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "gcw_kdp_truman_nato_1949"
+      ],
+      "matchImageSubstrings": [
+        "truman_signing_nato_1949"
+      ],
+      "title": "President Truman Signing NATO into Force (1949)",
+      "eyebrow": "Oval Office, Washington · North Atlantic Treaty",
+      "image": "/images/gcse_cold_war/truman_signing_nato_1949.jpg",
+      "credit": "Abbie Rowe, National Park Service / Harry S. Truman Library, NATO signing ceremony, 1949 (Public Domain).",
+      "styleSuffix": "speaking with crisp, authoritative British BBC Radio 4 clarity at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pen on the Treaty",
+          "scale": 1.85,
+          "originX": 52,
+          "originY": 60,
+          "text": "Seated at the Oval Office desk, President Harry Truman puts his pen to the North Atlantic Treaty ratification. Shocked by the Berlin Blockade, twelve Western nations pledged that an attack on one meant an attack on all."
+        },
+        {
+          "id": "b2",
+          "label": "2. Acheson and Allied Officials",
+          "scale": 1.7,
+          "originX": 74,
+          "originY": 48,
+          "text": "Secretary of State Dean Acheson holds the treaty binder on the right as senior diplomats look on. For the first time in peacetime history, the United States locked itself into permanent European military defence."
+        },
+        {
+          "id": "b3",
+          "label": "3. Formalising Armed Blocs",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Moscow viewed NATO as an aggressive ring aimed directly at the Soviet Union. When West Germany joined six years later, Khrushchev answered by creating the Warsaw Pact, cementing Europe into two rival alliances."
+        }
+      ]
+    },
+    {
+      "id": "gcw_kdp_suez_port_said_1956",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "gcw_kdp_suez_port_said_1956"
+      ],
+      "matchImageSubstrings": [
+        "cw_l4_b4_suez_port_said_nov_1956"
+      ],
+      "title": "Smoke Over Port Said During the Suez Crisis (November 1956)",
+      "eyebrow": "Aerial View of Port Said · Simultaneous with Hungary",
+      "image": "/images/gcse_cold_war/kt1/cw_l4_b4_suez_port_said_nov_1956.jpg",
+      "credit": "Royal Air Force aerial reconnaissance photograph of burning oil depots at Port Said, November 1956 (Imperial War Museums / Public Domain).",
+      "styleSuffix": "speaking with sharp, analytical British BBC Radio 4 authority at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Oil Smoke Crossing the Harbour",
+          "scale": 1.75,
+          "originX": 46,
+          "originY": 58,
+          "text": "A towering black column of burning oil surges diagonally out of Port Said’s docks in early November nineteen fifty-six — the exact week Soviet tanks rolled into Budapest to crush the Hungarian Uprising."
+        },
+        {
+          "id": "b2",
+          "label": "2. Warships on the Horizon",
+          "scale": 1.75,
+          "originX": 36,
+          "originY": 22,
+          "text": "Spot the grey silhouettes of British and French invasion warships arrayed across the Mediterranean behind the smoke. President Eisenhower was furious that NATO allies attacked Egypt without consulting Washington."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why the West Stayed Out of Hungary",
+          "scale": 1.15,
+          "originX": 52,
+          "originY": 48,
+          "text": "Suez shattered Western unity and stole moral authority at the United Nations, leaving America distracted and unwilling to risk nuclear war over Hungary — proving Khrushchev could enforce Soviet control unchallenged."
+        }
+      ]
+    },
+    {
+      "id": "gcw_kdp_bay_of_pigs_1961",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "gcw_kdp_bay_of_pigs_1961"
+      ],
+      "matchImageSubstrings": [
+        "bay_of_pigs_captured_brigade_1961"
+      ],
+      "title": "Captured Brigade 2506 Exiles at the Bay of Pigs (April 1961)",
+      "eyebrow": "Playa Girón, Cuba · Failed CIA-Backed Invasion",
+      "image": "/images/gcse_cold_war/bay_of_pigs_captured_brigade_1961.jpg",
+      "credit": "Captured Brigade 2506 exiles under Cuban guard after the Bay of Pigs invasion, April 1961 (Public Domain).",
+      "styleSuffix": "speaking with crisp, incisive British BBC Radio 4 clarity at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bound Hands and Torn Fatigues",
+          "scale": 1.75,
+          "originX": 30,
+          "originY": 46,
+          "text": "Hands bound behind their backs, CIA-trained Cuban exiles stand exhausted in camouflage trousers, one still wearing his Brigade twenty-five-zero-six chest patch. Without promised American air cover, twenty thousand Cuban troops crushed the landing in seventy-two hours."
+        },
+        {
+          "id": "b2",
+          "label": "2. Under Armed Guard",
+          "scale": 1.8,
+          "originX": 88,
+          "originY": 48,
+          "text": "On the right, a young Cuban militiaman shoulders his rifle calmly beside the prisoners. Nearly twelve hundred exiles were paraded before television cameras, turning President Kennedy’s first major operation into a global humiliation."
+        },
+        {
+          "id": "b3",
+          "label": "3. Straight Into Moscow’s Arms",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Expecting another American invasion, Fidel Castro publicly declared himself a communist and requested Soviet protection — directly paving the way for Khrushchev’s secret nuclear missile deployment eighteen months later."
+        }
+      ]
+    },
+    {
+      "id": "gcw_kdp_jfk_berlin_1963",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "gcw_kdp_jfk_berlin_1963"
+      ],
+      "matchImageSubstrings": [
+        "kennedy_west_berlin_1963"
+      ],
+      "title": "President Kennedy Welcomed in West Berlin (26 June 1963)",
+      "eyebrow": "West Berlin Motorcade · “Ich bin ein Berliner”",
+      "image": "/images/gcse_cold_war/kennedy_west_berlin_1963.jpg",
+      "credit": "US Information Agency photograph of President John F. Kennedy’s motorcade in West Berlin, 26 June 1963 (JFK Library / Public Domain).",
+      "styleSuffix": "speaking with vivid, engaging British BBC Radio 4 authority at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Motorcycle Escort Under Confetti",
+          "scale": 1.75,
+          "originX": 38,
+          "originY": 66,
+          "text": "White-uniformed motorcycle outriders clear a path through swirling ticker-tape as President Kennedy’s open-top limousine rolls down West Berlin’s main avenue on the twenty-sixth of June, nineteen sixty-three."
+        },
+        {
+          "id": "b2",
+          "label": "2. Over a Million Cheering Spectators",
+          "scale": 1.75,
+          "originX": 78,
+          "originY": 62,
+          "text": "Crowds pack the pavement waving miniature American flags. Two years after the Berlin Wall sealed off the eastern half of the city, West Berliners craved proof that Washington would never abandon them."
+        },
+        {
+          "id": "b3",
+          "label": "3. Propaganda Triumph, Acceptance of the Wall",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 44,
+          "text": "That afternoon Kennedy declared \"Ich bin ein Berliner\" to deafening applause. Privately, though, he accepted the Wall would stay — preferring a permanent concrete barrier over a third world war."
+        }
+      ]
+    },
+    {
+      "id": "gcw_kdp_tito_1968",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "gcw_kdp_tito_1968"
+      ],
+      "matchImageSubstrings": [
+        "cw_l7_b4_josip_broz_tito_archival"
+      ],
+      "title": "Marshal Tito — Independent Communist Critic of 1968",
+      "eyebrow": "Josip Broz Tito of Yugoslavia · Cracking Communist Unity",
+      "image": "/images/gcse_cold_war/kt2/cw_l7_b4_josip_broz_tito_archival.jpg",
+      "credit": "Nationaal Archief / Anefo archival photograph of President Josip Broz Tito of Yugoslavia (CC0).",
+      "styleSuffix": "speaking with crisp, insightful British BBC Radio 4 authority at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stepped Out of the Official Saloon",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 44,
+          "text": "Stepping calmly from his black limousine in dark overcoat and glasses, Marshal Josip Broz Tito proved a communist state could survive outside Moscow’s control — having broken cleanly with Stalin back in nineteen forty-eight."
+        },
+        {
+          "id": "b2",
+          "label": "2. Backing Prague Against Moscow",
+          "scale": 1.75,
+          "originX": 60,
+          "originY": 46,
+          "text": "In August nineteen sixty-eight, Tito flew to Prague to cheer Alexander Dubček’s reforms — and days later fiercely condemned the Warsaw Pact invasion alongside Romania’s Nicolae Ceaușescu."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fracturing the Communist World",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "By imposing the Brezhnev Doctrine with tanks, Moscow held Czechoslovakia in line — yet horrified independent communists across Yugoslavia, Romania, and Western Europe, exposing deep cracks inside the socialist bloc."
+        }
+      ]
+    },
+    {
+      "id": "gcw_kdp_reagan_sdi_1983",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "gcw_kdp_reagan_sdi_1983"
+      ],
+      "matchImageSubstrings": [
+        "reagan_sdi_speech_1983"
+      ],
+      "title": "Reagan Announces SDI (“Star Wars”) — March 1983",
+      "eyebrow": "Oval Office Televised Address · 23 March 1983",
+      "image": "/images/gcse_cold_war/reagan_sdi_speech_1983.jpg",
+      "credit": "White House television broadcast of President Ronald Reagan announcing the Strategic Defense Initiative, 23 March 1983 (Ronald Reagan Library / Public Domain).",
+      "styleSuffix": "speaking with crisp, commanding British BBC Radio 4 authority at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Straight Into Millions of Homes",
+          "scale": 1.65,
+          "originX": 49,
+          "originY": 40,
+          "text": "Looking straight down the television lens from a darkened Oval Office on the twenty-third of March, nineteen eighty-three, Ronald Reagan unveiled a dramatic break from Cold War nuclear strategy."
+        },
+        {
+          "id": "b2",
+          "label": "2. Lasers in Orbit",
+          "scale": 1.4,
+          "originX": 50,
+          "originY": 50,
+          "text": "His Strategic Defense Initiative — nicknamed Star Wars by the press — proposed space-based lasers and satellites to intercept Soviet nuclear missiles mid-flight, directly undermining Mutually Assured Destruction."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pushing the Soviet Economy Past Breaking Point",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 52,
+          "text": "Even though the technology stayed unbuilt, Moscow panicked. Unable to afford a high-tech space race alongside its stagnant economy, the Kremlin faced unbearable pressure that pushed Mikhail Gorbachev toward real arms cuts."
+        }
+      ]
+    },
+    {
+      "id": "gcw_kdp_reykjavik_1986",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "gcw_kdp_reykjavik_1986"
+      ],
+      "matchImageSubstrings": [
+        "cw_l11_b2_reagan_gorbachev_hofdi_steps_1986"
+      ],
+      "title": "Reagan and Gorbachev at Höfði House, Reykjavik (October 1986)",
+      "eyebrow": "Reykjavik Summit · Near-Breakthrough on Nuclear Arms",
+      "image": "/images/gcse_cold_war/kt3/cw_l11_b2_reagan_gorbachev_hofdi_steps_1986.jpg",
+      "credit": "White House Photograph Office, Ronald Reagan and Mikhail Gorbachev inside Höfði House, Reykjavik, October 1986 (Ronald Reagan Library / Public Domain).",
+      "styleSuffix": "speaking with sharp, engaging British BBC Radio 4 clarity at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Reagan’s Urgent Gesture",
+          "scale": 1.75,
+          "originX": 34,
+          "originY": 44,
+          "text": "Wearing a pale trenchcoat beneath Höfði House’s chandelier, Ronald Reagan gestures earnestly with an open palm. In October nineteen eighty-six, both leaders shocked their own advisers by discussing scrapping all nuclear missiles."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gorbachev’s Sticking Point",
+          "scale": 1.8,
+          "originX": 68,
+          "originY": 44,
+          "text": "Mikhail Gorbachev listens intently across from him. Talks broke down at the final hour over one demand: Gorbachev insisted Reagan restrict Star Wars testing to laboratories, and Reagan refused."
+        },
+        {
+          "id": "b3",
+          "label": "3. Failure That Built Trust",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 46,
+          "text": "Tense officials watch from the doorway as both men leave empty-handed. Yet Reykjavik broke the psychological ice — paving the road straight to the landmark INF Treaty in Washington fourteen months later."
+        }
+      ]
+    },
+    {
+      "id": "gcw_kdp_malta_1989",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "gcw_kdp_malta_1989"
+      ],
+      "matchImageSubstrings": [
+        "cw_l11_b4_bush_gorbachev_malta_1989"
+      ],
+      "title": "Gorbachev and Bush at the Malta Summit (December 1989)",
+      "eyebrow": "Aboard the Maxim Gorky, Malta · End of the Cold War",
+      "image": "/images/gcse_cold_war/kt3/cw_l11_b4_bush_gorbachev_malta_1989.jpg",
+      "credit": "George H. W. Bush Presidential Library photograph, Malta Summit dinner aboard the Maxim Gorky, December 1989 (Public Domain).",
+      "styleSuffix": "speaking with crisp, reflective British BBC Radio 4 authority at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Across the Red-Clothed Table",
+          "scale": 1.75,
+          "originX": 84,
+          "originY": 56,
+          "text": "On the right, President George H. W. Bush gestures openly across a red-clothed dining table aboard the Soviet liner Maxim Gorky, where gale-force waves had forced both delegations indoors in December nineteen eighty-nine."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gorbachev Three Weeks After the Wall Fell",
+          "scale": 1.8,
+          "originX": 18,
+          "originY": 56,
+          "text": "Across the fruit bowls sits Mikhail Gorbachev just three weeks after crowds tore down the Berlin Wall. True to his Sinatra Doctrine, he had refused to send Soviet tanks to save Eastern European dictatorships."
+        },
+        {
+          "id": "b3",
+          "label": "3. Burying the Cold War at Sea",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 54,
+          "text": "No formal treaty was signed in this warm wood-panelled cabin, yet both leaders announced the superpower confrontation was over — closing forty-four years of ideological division across Europe."
+        }
+      ]
     }
   ]
 }

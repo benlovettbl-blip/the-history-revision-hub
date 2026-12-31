@@ -1741,6 +1741,610 @@
           "text": "Notice the unshaded gap around Jerusalem splitting north from south. Deferring borders, settlements, refugees, and Jerusalem left critics like Edward Said warning statehood was fragmented."
         }
       ]
+    },
+    {
+      "id": "cme_kdp_balfour_1917",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "cme_kdp_balfour_1917"
+      ],
+      "matchImageSubstrings": [
+        "cme_balfour_declaration_1917"
+      ],
+      "title": "The Balfour Declaration (2 November 1917)",
+      "eyebrow": "Foreign Office Letter to Lord Rothschild · 1917",
+      "image": "/images/cme_balfour_declaration_1917.jpg",
+      "credit": "Foreign Office typescript signed by Arthur James Balfour, 2 November 1917 (Public Domain).",
+      "styleSuffix": "speaking with crisp, analytical British BBC Radio 4 authority at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sixty-Seven Words on Plain Paper",
+          "scale": 1.55,
+          "originX": 52,
+          "originY": 36,
+          "text": "Sixty-seven typewritten words on a single Foreign Office sheet reshaped the Middle East. On the second of November, nineteen seventeen, Britain promised support for a Jewish national home in Palestine while wartime armies were still fighting Ottoman forces."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Built-In Contradiction",
+          "scale": 1.65,
+          "originX": 48,
+          "originY": 56,
+          "text": "Read the very next clause closely: nothing should prejudice the civil and religious rights of existing non-Jewish communities. Palestinian Arabs formed the vast majority yet were not even named as a people with political rights."
+        },
+        {
+          "id": "b3",
+          "label": "3. Balfour’s Signature & Legacy",
+          "scale": 1.4,
+          "originX": 58,
+          "originY": 84,
+          "text": "Arthur Balfour’s hurried ink signature locked Britain into competing wartime pledges, setting Zionist hopes for statehood against Arab demands for self-determination long before nineteen forty-five."
+        }
+      ]
+    },
+    {
+      "id": "cme_kdp_king_david_1946",
+      "mode": "source_tour",
+      "tone": "solemn",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "cme_kdp_king_david_1946"
+      ],
+      "matchImageSubstrings": [
+        "king_david_ruins"
+      ],
+      "title": "Aftermath of the King David Hotel Bombing (July 1946)",
+      "eyebrow": "Jerusalem · 22 July 1946",
+      "image": "/units/cme_new/assets/king_david_ruins.png",
+      "credit": "Damaged southern wing of the King David Hotel, Jerusalem, July 1946 (Public Domain).",
+      "styleSuffix": "speaking with measured, solemn British documentary gravity at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Six Storeys Sheared Away",
+          "scale": 1.7,
+          "originX": 54,
+          "originY": 42,
+          "text": "An entire corner wing of Jerusalem’s limestone King David Hotel has collapsed from roof to basement. On the twenty-second of July, nineteen forty-six, Irgun militants planted explosives disguised in milk churns inside the basement beneath British Mandate headquarters."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cranes Over the Rubble",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 82,
+          "text": "Rescue cranes and soldiers clear masonry in the street below. Ninety-one people were killed — British officials, Arab staff, and Jewish civilians alike — turning British public opinion sharply against remaining in Palestine."
+        },
+        {
+          "id": "b3",
+          "label": "3. Mandate Authority Broken",
+          "scale": 1.15,
+          "originX": 48,
+          "originY": 50,
+          "text": "Standing starkly between intact balconies and cypress trees, the ruined facade marks the moment London realised military rule could no longer hold the Mandate together, pushing Britain toward handing the crisis to the United Nations."
+        }
+      ]
+    },
+    {
+      "id": "cme_kdp_bengurion_1948",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "cme_kdp_bengurion_1948"
+      ],
+      "matchImageSubstrings": [
+        "cme_bengurion_declaration_1948"
+      ],
+      "title": "Declaration of the State of Israel (14 May 1948)",
+      "eyebrow": "Tel Aviv Museum Hall · 14 May 1948",
+      "image": "/images/cme_bengurion_declaration_1948.jpg",
+      "credit": "Rudi Weissenstein / Government Press Office, Tel Aviv, 14 May 1948 (Public Domain).",
+      "styleSuffix": "speaking with crisp, balanced British BBC Radio 4 authority at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Beneath Herzl’s Portrait",
+          "scale": 1.75,
+          "originX": 46,
+          "originY": 22,
+          "text": "Directly above the speakers hangs Theodor Herzl’s framed portrait, flanked by two Stars of David pinned onto simple pleated curtains. Organisers chose that backdrop to link the nineteenth-century Zionist dream straight to this afternoon."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ben-Gurion Reads the Scroll",
+          "scale": 1.8,
+          "originX": 48,
+          "originY": 57,
+          "text": "Standing at the centre table, David Ben-Gurion reads the proclamation establishing Israel just hours before Britain’s Mandate expired at midnight on the fourteenth of May, nineteen forty-eight."
+        },
+        {
+          "id": "b3",
+          "label": "3. Statehood on the Eve of War",
+          "scale": 1.15,
+          "originX": 52,
+          "originY": 65,
+          "text": "Notice how tightly packed and austere the room is. Every leader seated along the table knew that neighbouring Arab armies rejected partition and would invade the following morning, launching the first Arab-Israeli war."
+        }
+      ]
+    },
+    {
+      "id": "cme_kdp_palestinian_refugees_1948",
+      "mode": "source_tour",
+      "tone": "solemn",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "cme_kdp_palestinian_refugees_1948"
+      ],
+      "matchImageSubstrings": [
+        "cme_palestinian_refugees_1948"
+      ],
+      "title": "Palestinian Families Fleeing in 1948 (The Nakba)",
+      "eyebrow": "Galilee Road · Autumn 1948",
+      "image": "/images/cme_palestinian_refugees_1948.jpg",
+      "credit": "Palestinian refugees leaving the Galilee during the 1948 war (Public Domain).",
+      "styleSuffix": "speaking with measured, solemn British documentary dignity at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Carrying Whole Homes on Foot",
+          "scale": 1.75,
+          "originX": 76,
+          "originY": 54,
+          "text": "Women climb a stony hillside road balancing huge rolled bundles of bedding and clothes on their heads while a barefoot boy walks ahead. These families left expecting to return once the fighting stopped."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Wrecked Roadside Truck",
+          "scale": 1.7,
+          "originX": 28,
+          "originY": 56,
+          "text": "Beside them sits an abandoned, damaged pickup truck and a laden donkey, showing how abruptly flight unfolded across towns and villages during the nineteen forty-eight conflict."
+        },
+        {
+          "id": "b3",
+          "label": "3. Over 700,000 Displaced",
+          "scale": 1.15,
+          "originX": 52,
+          "originY": 42,
+          "text": "Across terraced hills stretching into the distance, more families trail behind. Palestinians remember nineteen forty-eight as the Nakba, or catastrophe — creating a refugee question that shaped every peace negotiation for decades."
+        }
+      ]
+    },
+    {
+      "id": "cme_kdp_port_said_1956",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "cme_kdp_port_said_1956"
+      ],
+      "matchImageSubstrings": [
+        "cme_port_said_british_troops_1956"
+      ],
+      "title": "British Landing Craft at Port Said (November 1956)",
+      "eyebrow": "Suez Crisis · Port Said Harbour, 1956",
+      "image": "/images/cme_port_said_british_troops_1956.jpg",
+      "credit": "British amphibious landing ship L4099 at Port Said during Operation Musketeer, November 1956 (Imperial War Museums / Public Domain).",
+      "styleSuffix": "speaking with crisp, authoritative British BBC Radio 4 clarity at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Landing Ship L4099 on the Quay",
+          "scale": 1.85,
+          "originX": 30,
+          "originY": 48,
+          "text": "Hull number L-four-zero-nine-nine rests right against the concrete harbour wall of Port Said. Following Nasser’s nationalisation of the Suez Canal and secret collusion with France and Israel, British forces landed to seize the waterway."
+        },
+        {
+          "id": "b2",
+          "label": "2. Black Smoke Over the Canal Zone",
+          "scale": 1.65,
+          "originX": 46,
+          "originY": 30,
+          "text": "Behind the ship, dense black smoke from bombed oil depots rolls across the sky, signalling heavy damage to Egyptian infrastructure and sparking furious international outrage."
+        },
+        {
+          "id": "b3",
+          "label": "3. Military Victory, Diplomatic Defeat",
+          "scale": 1.15,
+          "originX": 54,
+          "originY": 54,
+          "text": "Within days, intense American financial pressure and Soviet threats forced Britain and France into a humiliating retreat. Nasser kept the canal, emerging as the undisputed champion of Arab nationalism."
+        }
+      ]
+    },
+    {
+      "id": "cme_kdp_cairo_summit_1964",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "cme_kdp_cairo_summit_1964"
+      ],
+      "matchImageSubstrings": [
+        "cme_cairo_summit_1964"
+      ],
+      "title": "First Arab League Summit in Cairo (January 1964)",
+      "eyebrow": "Arab League Headquarters, Cairo · 1964",
+      "image": "/images/cme_cairo_summit_1964.jpg",
+      "credit": "Arab heads of state at the Cairo Summit, January 1964 (Public Domain).",
+      "styleSuffix": "speaking with clear, analytical British BBC Radio 4 authority at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Nasser Anchors the Table",
+          "scale": 1.85,
+          "originX": 22,
+          "originY": 48,
+          "text": "Seated prominently on the left, Egypt’s Gamal Abdel Nasser convened Arab rulers in January nineteen sixty-four to coordinate a united response to Israel’s Jordan River water diversion project."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rival Rulers Side by Side",
+          "scale": 1.75,
+          "originX": 44,
+          "originY": 40,
+          "text": "Look further down the polished table: secular republican presidents sit beside monarchies wearing traditional keffiyehs, including King Hussein of Jordan — uneasy allies papering over deep political rivalries."
+        },
+        {
+          "id": "b3",
+          "label": "3. Birth of the PLO",
+          "scale": 1.15,
+          "originX": 52,
+          "originY": 52,
+          "text": "Their most lasting decision happened right around these folders: authorising the Palestine Liberation Organization, initially intended by Nasser to keep Palestinian militancy under Arab state supervision."
+        }
+      ]
+    },
+    {
+      "id": "cme_kdp_lbj_eban_1967",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "cme_kdp_lbj_eban_1967"
+      ],
+      "matchImageSubstrings": [
+        "cme_lbj_eban_white_house_may_1967"
+      ],
+      "title": "President Johnson Meets Abba Eban (26 May 1967)",
+      "eyebrow": "White House Sitting Room · May 1967",
+      "image": "/images/cme_lbj_eban_white_house_may_1967.jpg",
+      "credit": "Yoichi Okamoto, White House Photograph Office, 26 May 1967 (LBJ Library / Public Domain).",
+      "styleSuffix": "speaking with sharp, incisive British BBC Radio 4 clarity at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Eban Leans In Across the Table",
+          "scale": 1.85,
+          "originX": 43,
+          "originY": 64,
+          "text": "On the left side of the low table, Israeli Foreign Minister Abba Eban leans intently forward. Four days earlier, Egypt had closed the Straits of Tiran to Israeli shipping, threatening economic strangulation."
+        },
+        {
+          "id": "b2",
+          "label": "2. Johnson’s Cautious Warning",
+          "scale": 1.85,
+          "originX": 58,
+          "originY": 64,
+          "text": "Opposite him, President Lyndon Johnson sinks back into the sofa beneath curling cigarette smoke. Bogged down in Vietnam, Johnson warned that Israel would not be alone unless it decided to go alone."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ten Days Before War",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 60,
+          "text": "Advisers scribble notes in the dim room, yet no international naval convoy ever materialised. Convinced Washington would not break the blockade, Israel’s cabinet launched its pre-emptive strike ten days later."
+        }
+      ]
+    },
+    {
+      "id": "cme_kdp_western_wall_1967",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "cme_kdp_western_wall_1967"
+      ],
+      "matchImageSubstrings": [
+        "cme_paratroopers_western_wall_1967"
+      ],
+      "title": "Israeli Paratroopers at the Western Wall (7 June 1967)",
+      "eyebrow": "Old City of Jerusalem · Six-Day War, 1967",
+      "image": "/images/cme_paratroopers_western_wall_1967.jpg",
+      "credit": "David Rubinger, Government Press Office, 7 June 1967 (Public Domain).",
+      "styleSuffix": "speaking with measured, balanced British BBC Radio 4 authority at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Three Exhausted Faces",
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 56,
+          "text": "Shot from a low angle minutes after fierce street fighting, three young paratroopers gaze upward in silence, the central soldier cradling his netted steel helmet in both hands."
+        },
+        {
+          "id": "b2",
+          "label": "2. Towering Herodian Stones",
+          "scale": 1.65,
+          "originX": 48,
+          "originY": 22,
+          "text": "Behind them rise the weathered limestone blocks of Judaism’s holiest accessible site, closed to Jewish worshippers since Jordan took East Jerusalem in nineteen forty-eight."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Transforming Victory",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "text": "For Israelis, the photograph symbolised miraculous survival and return. Yet capturing East Jerusalem, the West Bank, Gaza, Sinai, and the Golan Heights also placed over a million Palestinians under Israeli military occupation."
+        }
+      ]
+    },
+    {
+      "id": "cme_kdp_kfar_etzion_1967",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "cme_kdp_kfar_etzion_1967"
+      ],
+      "matchImageSubstrings": [
+        "cme_plate_kfar_etzion_settlement_1967"
+      ],
+      "title": "Re-establishing Kfar Etzion (September 1967)",
+      "eyebrow": "West Bank · First Post-1967 Settlement",
+      "image": "/images/cme_plate_kfar_etzion_settlement_1967.jpg",
+      "credit": "Kfar Etzion entrance sign and former Jordanian military base, September 1967 (Government Press Office / Public Domain).",
+      "styleSuffix": "speaking with sharp, impartial British BBC Radio 4 clarity at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hand-Painted Hebrew Nameplate",
+          "scale": 1.75,
+          "originX": 34,
+          "originY": 46,
+          "text": "Wired straight onto a stone pillar, this rough slab announces Kfar Etzion in black Hebrew letters. In September nineteen sixty-seven, children of settlers killed there in nineteen forty-eight returned to rebuild the first West Bank settlement."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mine Warnings & Arabic Signage",
+          "scale": 1.8,
+          "originX": 64,
+          "originY": 28,
+          "text": "Stencilled across the concrete lintel above is a stark Hebrew warning — caution, the camp is mined — while a tilted Arabic signpost still stands inside the former Jordanian military base beyond."
+        },
+        {
+          "id": "b3",
+          "label": "3. Facts on the Ground",
+          "scale": 1.18,
+          "originX": 48,
+          "originY": 64,
+          "text": "Coiled barbed wire cuts across the foreground. What began as one emotional return quickly grew into a wider settlement movement that Palestinians and international lawyers condemned as a lasting barrier to a two-state peace."
+        }
+      ]
+    },
+    {
+      "id": "cme_kdp_karameh_1968",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "cme_kdp_karameh_1968"
+      ],
+      "matchImageSubstrings": [
+        "cme_karameh_battle_1968"
+      ],
+      "title": "Aftermath of the Battle of Karameh (March 1968)",
+      "eyebrow": "Jordan Valley · 21 March 1968",
+      "image": "/images/cme_karameh_battle_1968.jpg",
+      "credit": "Jordanian troops inspecting a disabled Israeli Centurion tank after the Battle of Karameh, March 1968 (Public Domain).",
+      "styleSuffix": "speaking with crisp, analytical British BBC Radio 4 authority at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Scorched Centurion Armour",
+          "scale": 1.75,
+          "originX": 46,
+          "originY": 68,
+          "text": "Burn marks scar the heavy steel turret of a disabled Israeli Centurion tank left behind in the Jordan Valley. Israel had crossed the border in March nineteen sixty-eight to destroy Fatah’s base at Karameh."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stripping the Machine Gun",
+          "scale": 1.85,
+          "originX": 60,
+          "originY": 26,
+          "text": "Standing atop the turret, soldiers unbolt a heavy machine gun as a trophy. Alongside heavy Jordanian artillery, Palestinian guerrillas stood their ground instead of retreating, inflicting unexpected Israeli casualties."
+        },
+        {
+          "id": "b3",
+          "label": "3. Propaganda Turning Point",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Although Israeli forces levelled the camp, images of burnt Israeli tanks flooded Arab newspapers. Thousands of young recruits rushed to join Fatah, propelling Yasser Arafat to the leadership of the PLO."
+        }
+      ]
+    },
+    {
+      "id": "cme_kdp_bar_lev_line_1970",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "cme_kdp_bar_lev_line_1970"
+      ],
+      "matchImageSubstrings": [
+        "cme_bar_lev_line_fortifications_1970"
+      ],
+      "title": "Israeli Bar-Lev Line Fortifications (1970)",
+      "eyebrow": "East Bank of the Suez Canal · War of Attrition",
+      "image": "/units/cme_new/assets/cme_bar_lev_line_fortifications_1970.jpg",
+      "credit": "Israeli defensive embankment and bunkers along the Bar-Lev Line, 1970 (Government Press Office / Public Domain).",
+      "styleSuffix": "speaking with crisp, engaging British BBC Radio 4 clarity at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Steel Rails & Sand Ramparts",
+          "scale": 1.8,
+          "originX": 18,
+          "originY": 46,
+          "text": "Look closely at the top-left ridge: steel railway sleepers, sandbags, and coiled barbed wire cap a towering artificial sand wall built along the eastern bank of the Suez Canal."
+        },
+        {
+          "id": "b2",
+          "label": "2. Built Against Artillery Attrition",
+          "scale": 1.75,
+          "originX": 46,
+          "originY": 78,
+          "text": "Down in the sheltered hollow, supply trucks and armoured recovery vehicles service Israeli troops. Built during the nineteen sixty-nine to seventy War of Attrition, these forts were meant to hold off any Egyptian crossing until reserves arrived."
+        },
+        {
+          "id": "b3",
+          "label": "3. Overconfidence in Sand",
+          "scale": 1.15,
+          "originX": 55,
+          "originY": 54,
+          "text": "Yet this massive barrier bred dangerous Israeli complacency. Three years later, Egyptian engineers simply used high-pressure water cannons to wash sixty gaps straight through the sand wall in hours."
+        }
+      ]
+    },
+    {
+      "id": "cme_kdp_suez_crossing_1973",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "cme_kdp_suez_crossing_1973"
+      ],
+      "matchImageSubstrings": [
+        "cme_egyptians_crossing_suez_1973"
+      ],
+      "title": "Egyptian Forces Crossing the Suez Canal (October 1973)",
+      "eyebrow": "Yom Kippur / October War · 6–7 October 1973",
+      "image": "/images/cme_egyptians_crossing_suez_1973.jpg",
+      "credit": "Egyptian military convoy crossing a pontoon bridge through a breached sand berm on the Suez Canal, October 1973 (Public Domain).",
+      "styleSuffix": "speaking with vivid, authoritative British BBC Radio 4 clarity at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cut Straight Through the Berm",
+          "scale": 1.7,
+          "originX": 16,
+          "originY": 66,
+          "text": "Towering walls of freshly carved sand frame both edges of the photograph. On the sixth of October, nineteen seventy-three — Yom Kippur — Egyptian engineers blasted wide vehicle passages straight through Israel’s Bar-Lev rampart using water pumps."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pontoon Bridge Across the Canal",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 36,
+          "text": "Trucks roll bumper-to-bumper across floating Soviet-made pontoon bridges spanning the Suez Canal, protected overhead by dense surface-to-air missile batteries that neutralised Israeli warplanes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shattering the Myth of Invincibility",
+          "scale": 1.15,
+          "originX": 52,
+          "originY": 54,
+          "text": "Even though Israel later counter-attacked across the canal, this shock crossing restored Egyptian pride and shattered Israeli assumptions of effortless security — creating the political opening for peace talks."
+        }
+      ]
+    },
+    {
+      "id": "cme_kdp_treaty_handshake_1979",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "cme_kdp_treaty_handshake_1979"
+      ],
+      "matchImageSubstrings": [
+        "cme_treaty_triple_handshake_1979"
+      ],
+      "title": "Egypt–Israel Peace Treaty Handshake (26 March 1979)",
+      "eyebrow": "White House North Lawn · 26 March 1979",
+      "image": "/images/cme_treaty_triple_handshake_1979.jpg",
+      "credit": "President Jimmy Carter with Anwar Sadat and Menachem Begin on the White House lawn, 26 March 1979 (Jimmy Carter Library / Public Domain).",
+      "styleSuffix": "speaking with crisp, measured British BBC Radio 4 authority at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Three Clasped Hands",
+          "scale": 1.9,
+          "originX": 54,
+          "originY": 66,
+          "text": "Six pairs of hands lock tightly together at the centre of the frame: Egypt’s Anwar Sadat on the left, Israel’s Menachem Begin on the right, bridged physically and diplomatically by President Jimmy Carter."
+        },
+        {
+          "id": "b2",
+          "label": "2. Flags Side by Side",
+          "scale": 1.7,
+          "originX": 54,
+          "originY": 28,
+          "text": "Behind their smiles fly the Egyptian tricolour and the Israeli Star of David side by side — the first formal peace treaty between Israel and any Arab state, trading full Sinai withdrawal for diplomatic recognition."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Missing Fourth Chair",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Notice who is absent from the lawn: no Palestinian leader stood beside them. Arab states suspended Egypt from the Arab League, and Islamist extremists assassinated Sadat two years later."
+        }
+      ]
+    },
+    {
+      "id": "cme_kdp_oslo_handshake_1993",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Audio Guide",
+      "matchSourceIds": [
+        "cme_kdp_oslo_handshake_1993"
+      ],
+      "matchImageSubstrings": [
+        "cme_oslo_handshake_1993"
+      ],
+      "title": "Rabin–Arafat Oslo Handshake (13 September 1993)",
+      "eyebrow": "White House South Lawn · Oslo I Accords, 1993",
+      "image": "/images/cme_oslo_handshake_1993.jpg",
+      "credit": "Vince Musi / White House Photograph Office, 13 September 1993 (Public Domain).",
+      "styleSuffix": "speaking with sharp, balanced British BBC Radio 4 clarity at a clear, steady broadcast volume",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Body Language Across the Podium",
+          "scale": 1.75,
+          "originX": 48,
+          "originY": 60,
+          "text": "Watch the contrast in posture across the wooden lectern: Israeli Prime Minister Yitzhak Rabin leans forward stiffly, reluctant after decades of conflict, while PLO Chairman Yasser Arafat smiles openly in olive uniform and keffiyeh."
+        },
+        {
+          "id": "b2",
+          "label": "2. Clinton’s Outstretched Arms",
+          "scale": 1.7,
+          "originX": 48,
+          "originY": 36,
+          "text": "President Bill Clinton spreads both arms wide behind them like a referee guiding former enemies together, spotlighting America’s role after secret Norwegian back-channel talks had done the quiet groundwork."
+        },
+        {
+          "id": "b3",
+          "label": "3. Mutual Recognition, Unfinished Peace",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Oslo I created the Palestinian Authority and brought mutual recognition. Yet leaving Jerusalem, borders, refugees, and settlements for later left extremists on both sides room to derail the accord."
+        }
+      ]
     }
   ]
 }

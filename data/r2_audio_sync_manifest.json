@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-31T17:07:32.347Z",
+  "updatedAt": "2026-12-31T18:30:42.416Z",
   "files": {
     "audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/master_guide.mp3": {
       "sha256": "d28257c0eb78d058eacf3d79b49df08e5b6d71073884d35408408daa83080728",
@@ -295108,6 +295108,195 @@
       "bytes": 234093,
       "mtimeMs": 1798729711092,
       "uploadedAt": "2026-12-31T15:11:42.217Z"
+    },
+    "audio/source_tours/gcw_kdp_bay_of_pigs_1961.mp3": {
+      "sha256": "9b8d6dd5de4369ce6cf8dfdc34fe81827acac659a9b8ff7a4191dee55f14044f",
+      "md5": "55e75e06251f8592aff746c32966b25e",
+      "bytes": 295869,
+      "mtimeMs": 1798741821419,
+      "uploadedAt": "2026-12-31T18:30:42.174Z"
+    },
+    "audio/source_tours/cme_kdp_bar_lev_line_1970.mp3": {
+      "sha256": "d45fe332eac7738345dcd18746fe7e2bb01a81b321c07b45c9a88edd23de7550",
+      "md5": "c3bcd43965de45f66e49c8610540912f",
+      "bytes": 275709,
+      "mtimeMs": 1798741815471,
+      "uploadedAt": "2026-12-31T18:30:42.176Z"
+    },
+    "audio/source_tours/cme_kdp_port_said_1956.mp3": {
+      "sha256": "97f82f006b711d1b46fce9ce318afe9a2ce17f73d834bfca99e1c37880d5b09b",
+      "md5": "5c0bfb0604445baa2e783fd18f819eed",
+      "bytes": 284493,
+      "mtimeMs": 1798741814591,
+      "uploadedAt": "2026-12-31T18:30:42.181Z"
+    },
+    "audio/source_tours/cme_kdp_cairo_summit_1964.mp3": {
+      "sha256": "64da1e97aa9b6134d056f1d5d80691651a547f1e0d7913c461038a24c627a6db",
+      "md5": "342d1d315dd38bd5822bfd94b71ffc0b",
+      "bytes": 255261,
+      "mtimeMs": 1798741819048,
+      "uploadedAt": "2026-12-31T18:30:42.183Z"
+    },
+    "audio/source_tours/cme_kdp_western_wall_1967.mp3": {
+      "sha256": "c8b10bade9f6d5688ee8988e82f957a98211bd70c176c8e2e52ed712da538c06",
+      "md5": "8d503aaa73e5a9e4e5e9f8b95c824d5b",
+      "bytes": 258429,
+      "mtimeMs": 1798741819317,
+      "uploadedAt": "2026-12-31T18:30:42.187Z"
+    },
+    "audio/source_tours/cme_kdp_karameh_1968.mp3": {
+      "sha256": "5a7d67618e64e161140b354f509b704a6e1b3c8f41c5b147752703c11784401e",
+      "md5": "508bcaf5d86700c9abb641dc8fccdd8d",
+      "bytes": 283197,
+      "mtimeMs": 1798741819625,
+      "uploadedAt": "2026-12-31T18:30:42.191Z"
+    },
+    "audio/source_tours/cme_kdp_suez_crossing_1973.mp3": {
+      "sha256": "7dcc2133c6e92c6874fdd4a59646a09c47a171674be36433c1e514e3b318c9aa",
+      "md5": "53e98b216651944383e9639db05729f9",
+      "bytes": 281757,
+      "mtimeMs": 1798741819937,
+      "uploadedAt": "2026-12-31T18:30:42.197Z"
+    },
+    "audio/source_tours/cme_kdp_balfour_1917.mp3": {
+      "sha256": "a69bd024b14549a7145d967fcc085c628eaa460499eeb28c9fe06910226a7c76",
+      "md5": "b5219475350ee5284acd96aefcec0d47",
+      "bytes": 302349,
+      "mtimeMs": 1798741813894,
+      "uploadedAt": "2026-12-31T18:30:42.210Z"
+    },
+    "audio/source_tours/cme_kdp_treaty_handshake_1979.mp3": {
+      "sha256": "23402eeda679963f8f76f4e75c219e8cbc1f722edc7572e9ca038af7d3ac55ac",
+      "md5": "32642941d106a784173c447db660db7c",
+      "bytes": 278157,
+      "mtimeMs": 1798741815742,
+      "uploadedAt": "2026-12-31T18:30:42.212Z"
+    },
+    "audio/source_tours/cme_kdp_king_david_1946.mp3": {
+      "sha256": "2c4b6e5079c735aacb239c2b71dda717afd4198119c21cd0cc32e904afc67461",
+      "md5": "f86538ee4c121239d781363b1969f770",
+      "bytes": 319917,
+      "mtimeMs": 1798741818489,
+      "uploadedAt": "2026-12-31T18:30:42.224Z"
+    },
+    "audio/source_tours/cme_kdp_oslo_handshake_1993.mp3": {
+      "sha256": "38079f5f7dbed581485754d0806cfa4c054cc8da9decc5c662393aab70d36b17",
+      "md5": "646ba6791b235f526c67b7324a706827",
+      "bytes": 282765,
+      "mtimeMs": 1798741820243,
+      "uploadedAt": "2026-12-31T18:30:42.227Z"
+    },
+    "audio/source_tours/cme_kdp_lbj_eban_1967.mp3": {
+      "sha256": "75ff934262619ae8fe5e6c4fdc8fa16beb22e05b57627c0241db79a9e37f99bb",
+      "md5": "f6f694fdc142469eb4619e6903bc510d",
+      "bytes": 267645,
+      "mtimeMs": 1798741814880,
+      "uploadedAt": "2026-12-31T18:30:42.234Z"
+    },
+    "audio/source_tours/cme_kdp_palestinian_refugees_1948.mp3": {
+      "sha256": "10af8693ef4759e4a4febcc38327aa874409041aab7c4ee27828ee60e0bf0dac",
+      "md5": "e895e325b8d78a613a1e3eab08bbfcab",
+      "bytes": 274845,
+      "mtimeMs": 1798741818763,
+      "uploadedAt": "2026-12-31T18:30:42.237Z"
+    },
+    "audio/source_tours/cme_kdp_kfar_etzion_1967.mp3": {
+      "sha256": "b912325534609db7f30a6d331cab8c50a70fa8767d14b60d40d6fb5e1c75bf98",
+      "md5": "bfa5916a1f225a5cd2a88aabf4327a31",
+      "bytes": 308829,
+      "mtimeMs": 1798741815186,
+      "uploadedAt": "2026-12-31T18:30:42.246Z"
+    },
+    "audio/source_tours/cme_kdp_bengurion_1948.mp3": {
+      "sha256": "6a5c55500026e6d9182c59c36b9ef1eed80c0edfcc54be7238e34d9d63c2407c",
+      "md5": "6b0df5f3c7b1d5bfa13602cb957089fb",
+      "bytes": 372621,
+      "mtimeMs": 1798741814285,
+      "uploadedAt": "2026-12-31T18:30:42.304Z"
+    },
+    "audio/source_tours/gcw_kdp_lenin_1920.mp3": {
+      "sha256": "9e389c513bfc4b08b78f8ae31b2c3f10af5574b95a433d77ff0cf69b2592faa7",
+      "md5": "dfb031f1c71bc4b9e8fecb6a7c80e787",
+      "bytes": 259437,
+      "mtimeMs": 1798741816000,
+      "uploadedAt": "2026-12-31T18:30:42.345Z"
+    },
+    "audio/source_tours/gcw_kdp_marshall_plan_1948.mp3": {
+      "sha256": "85496b6ecb71f6352752643b643ab3ae30eb3ebbda453e3e6d58b65e8a37c42f",
+      "md5": "d7d335d58b825f25d473a8c9c610d44c",
+      "bytes": 294861,
+      "mtimeMs": 1798741820831,
+      "uploadedAt": "2026-12-31T18:30:42.346Z"
+    },
+    "audio/source_tours/gcw_kdp_reykjavik_1986.mp3": {
+      "sha256": "7205413830ad8296e4900827ad3c99d4de801dd94ac01ddf14701b267507a635",
+      "md5": "f4e620a4e694b486a2ca9d32ae616609",
+      "bytes": 268221,
+      "mtimeMs": 1798741822035,
+      "uploadedAt": "2026-12-31T18:30:42.362Z"
+    },
+    "audio/source_tours/gcw_kdp_suez_port_said_1956.mp3": {
+      "sha256": "7350bd9dca38a93f1e09b857ff1640abc6de7aaeefea3b2f505423a00aa187da",
+      "md5": "bb9dfc8d87b13b4248688d9224d41408",
+      "bytes": 272109,
+      "mtimeMs": 1798741816903,
+      "uploadedAt": "2026-12-31T18:30:42.374Z"
+    },
+    "audio/source_tours/gcw_kdp_berlin_airlift_1948.mp3": {
+      "sha256": "2e87324169d137f6b0a9f3b265e8cdc7d830ce06f569680292c1954e9a643b7a",
+      "md5": "d42b5390f2bd583e05f2ae904dbd7363",
+      "bytes": 332877,
+      "mtimeMs": 1798741816598,
+      "uploadedAt": "2026-12-31T18:30:42.384Z"
+    },
+    "audio/source_tours/gcw_kdp_reagan_sdi_1983.mp3": {
+      "sha256": "7f7666abd3ec504e101ea2459118ccc980367a5bfce16a87a5d0453149162518",
+      "md5": "cfd798b163b60b39fc09d095bc4b3da0",
+      "bytes": 271533,
+      "mtimeMs": 1798741817500,
+      "uploadedAt": "2026-12-31T18:30:42.384Z"
+    },
+    "audio/source_tours/gcw_kdp_truman_nato_1949.mp3": {
+      "sha256": "9dd9b37d4437f556b7bf4108e06cf3595abe7315c902203f50eeccc46bf03bf4",
+      "md5": "57021f169bd8ee0c5aa5c292ec05ad5b",
+      "bytes": 271821,
+      "mtimeMs": 1798741821120,
+      "uploadedAt": "2026-12-31T18:30:42.386Z"
+    },
+    "audio/source_tours/gcw_kdp_fulton_1946.mp3": {
+      "sha256": "7370fe4f3b71dfb0ec55b1dcb87255343360b6d28b1ff12ac2579f8b32a1449b",
+      "md5": "98b0bdeadabf8a0020ad395003082cb8",
+      "bytes": 266061,
+      "mtimeMs": 1798741816268,
+      "uploadedAt": "2026-12-31T18:30:42.388Z"
+    },
+    "audio/source_tours/gcw_kdp_malta_1989.mp3": {
+      "sha256": "bd233f380f04504ce19b13190bd58279988c4d1237d9663d1d6fdf59f6d4808f",
+      "md5": "fa98f20d5393ccae97291cb9c06803fa",
+      "bytes": 288093,
+      "mtimeMs": 1798741817815,
+      "uploadedAt": "2026-12-31T18:30:42.399Z"
+    },
+    "audio/source_tours/gcw_kdp_tehran_1943.mp3": {
+      "sha256": "8f48161aa8419fe80874d882dd62bbeda957aeacf06a8e0cd3a06ce081fca688",
+      "md5": "ba590d55adb5ad8ed509d4fb4e571595",
+      "bytes": 248925,
+      "mtimeMs": 1798741820531,
+      "uploadedAt": "2026-12-31T18:30:42.400Z"
+    },
+    "audio/source_tours/gcw_kdp_jfk_berlin_1963.mp3": {
+      "sha256": "256dec50de7a0f285b2d0984a62e00b93cefba7a4b47a1a3c89e7fe4cfce895f",
+      "md5": "4f69fd9dc81961e586fc7e41b1df80b0",
+      "bytes": 276141,
+      "mtimeMs": 1798741817202,
+      "uploadedAt": "2026-12-31T18:30:42.403Z"
+    },
+    "audio/source_tours/gcw_kdp_tito_1968.mp3": {
+      "sha256": "b9ba3b7bc780d3296488c91a0feaad78b935c2a88a60ef07380e9208c2ad0f89",
+      "md5": "195c87381b625b5f1516dfd5980017c4",
+      "bytes": 302493,
+      "mtimeMs": 1798741821730,
+      "uploadedAt": "2026-12-31T18:30:42.415Z"
     }
   }
 }
