@@ -56,7 +56,7 @@
       "eraBadge": "NORMANDY • 1196–98",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/richard_and_john/kt2_cover_chateau_gaillard_seine.jpg",
       "objectPosition": "44% 38%",
       "startScale": 2.05,
@@ -72,7 +72,7 @@
       "eraBadge": "1189–1216",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume",
       "image": "/images/richard_and_john/kt2_cover_chateau_gaillard_seine.jpg",
       "objectPosition": "50% 44%",
       "scale": 1.04,
@@ -88,7 +88,7 @@
       "eraBadge": "ENGLAND • 1189–1216",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas across medieval England, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas across medieval England, steady warm broadcast volume",
       "image": "/images/richard_and_john/l01_banner_canterbury_cathedral_quire.jpg",
       "objectPosition": "50% 46%",
       "startScale": 1.05,
@@ -106,7 +106,7 @@
       "eraBadge": "FEUDAL ORDER • 1189",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, incisive British female archivist testing an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "style": "crisp, incisive British female archivist testing an assumption at a brisk engaging pace, steady normal broadcast volume",
       "image": "/images/richard_and_john/l02_b3_richard_i_great_seal.jpg",
       "compareImages": [
         {
@@ -133,7 +133,7 @@
       "eraBadge": "CORONATION & POGROMS • 1189–90",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "measured, solemn British documentary narrator conveying rising tension, steady normal broadcast volume, zero whispering",
+      "style": "measured, solemn British documentary narrator conveying rising tension, steady normal broadcast volume",
       "image": "/images/richard_and_john/l02_b1_coronation_ritual_ms.jpg",
       "fit": "contain",
       "objectPosition": "50% 46%",
@@ -152,7 +152,7 @@
       "eraBadge": "EASTWARD • 1190–94",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, energetic British female archivist tracing Richard’s overseas campaign with brisk clarity, steady normal broadcast volume, zero whispering",
+      "style": "sharp, energetic British female archivist tracing Richard’s overseas campaign with brisk clarity, steady normal broadcast volume",
       "image": "/images/richard_and_john/l06_b4_chertsey_tiles_richard_saladin.jpg",
       "compareImages": [
         {
@@ -178,7 +178,7 @@
       "eraBadge": "NORMANDY • 1199–1204",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "urgent, dramatic British documentary narrator raising the pace, steady normal broadcast volume, zero whispering",
+      "style": "urgent, dramatic British documentary narrator raising the pace, steady normal broadcast volume",
       "image": "/images/richard_and_john/l08_banner_chateau_gaillard_bastion.jpg",
       "compareImages": [
         {
@@ -204,7 +204,7 @@
       "eraBadge": "INTERDICT • 1205–13",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "focused, insistent British female archivist contrasting defiance with public surrender, steady normal broadcast volume, zero whispering",
+      "style": "focused, insistent British female archivist contrasting defiance with public surrender, steady normal broadcast volume",
       "image": "/images/richard_and_john/l09_b4_john_crown_pandulf_1213.jpg",
       "compareImages": [
         {
@@ -231,7 +231,7 @@
       "eraBadge": "MAGNA CARTA • 1214–15",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, vivid British documentary narrator driving toward constitutional crisis, steady energetic broadcast volume, zero whispering",
+      "style": "commanding, vivid British documentary narrator driving toward constitutional crisis, steady energetic broadcast volume",
       "image": "/images/richard_and_john/kt3_cover_magna_carta_1215.jpg",
       "compareImages": [
         {
@@ -257,7 +257,7 @@
       "eraBadge": "SUCCESSION • 1215–17",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female archivist slowing down into the reckoning over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female archivist slowing down into the reckoning over near-silence, clear steady broadcast volume",
       "image": "/images/richard_and_john/ki_king_john_effigy.jpg",
       "fit": "contain",
       "objectPosition": "50% 46%",
@@ -277,7 +277,7 @@
       "eraBadge": "1189–1216 • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/richard_and_john/unit_cover_richard_john_ms.jpg",
       "fit": "contain",
       "objectPosition": "50% 46%",

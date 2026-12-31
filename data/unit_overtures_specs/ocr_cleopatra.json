@@ -61,7 +61,7 @@
       "eraBadge": "EGYPT • 69–51 BC",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/ocr_ancient/cleo_edfu_temple.jpg",
       "objectPosition": "30% 42%",
       "startScale": 2.02,
@@ -78,7 +78,7 @@
       "eraBadge": "SOURCE DEBATE",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady broadcast volume",
       "image": "/images/ocr_ancient/cleo_edfu_temple.jpg",
       "objectPosition": "50% 36%",
       "scale": 1.06,
@@ -95,7 +95,7 @@
       "eraBadge": "SUCCESSION • 51–48 BC",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas across Alexandria’s crisis, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas across Alexandria’s crisis, steady warm broadcast volume",
       "image": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
       "compareImages": [
         {
@@ -122,7 +122,7 @@
       "eraBadge": "NILE WAR • 48–47 BC",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, incisive British female archivist tracing Cleopatra’s bold gamble, brisk clarity, steady normal broadcast volume, zero whispering",
+      "style": "crisp, incisive British female archivist tracing Cleopatra’s bold gamble, brisk clarity, steady normal broadcast volume",
       "image": "/images/ocr_ancient/cleo_nile_mosaic.jpg",
       "compareImages": [
         {
@@ -149,7 +149,7 @@
       "eraBadge": "PERSONA • 47–44 BC",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, energetic British documentary narrator comparing Egyptian temple reliefs with Greek coins, steady normal broadcast volume, zero whispering",
+      "style": "crisp, energetic British documentary narrator comparing Egyptian temple reliefs with Greek coins, steady normal broadcast volume",
       "image": "/images/ocr_ancient/cleo_dendera_stone.jpg",
       "compareImages": [
         {
@@ -175,7 +175,7 @@
       "eraBadge": "ROME • 46–44 BC",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, probing British female archivist examining eyewitness reaction in Rome, steady normal broadcast volume, zero whispering",
+      "style": "sharp, probing British female archivist examining eyewitness reaction in Rome, steady normal broadcast volume",
       "image": "/images/ocr_ancient/cleo_eid_mar_coin.jpg",
       "compareImages": [
         {
@@ -202,7 +202,7 @@
       "eraBadge": "ANTONY • 44–35 BC",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "vivid, commanding British documentary narrator capturing Eastern diplomacy, steady normal broadcast volume, zero whispering",
+      "style": "vivid, commanding British documentary narrator capturing Eastern diplomacy, steady normal broadcast volume",
       "image": "/images/ocr_ancient/cleo_tarsus_gate.jpg",
       "compareImages": [
         {
@@ -228,7 +228,7 @@
       "eraBadge": "PROPAGANDA • 34–32 BC",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "focused, dramatic British female archivist exposing rival coins and propaganda, steady normal broadcast volume, zero whispering",
+      "style": "focused, dramatic British female archivist exposing rival coins and propaganda, steady normal broadcast volume",
       "image": "/images/ocr_cleopatra/cinema/c09_antony_cleo_denarius.jpg",
       "compareImages": [
         {
@@ -255,7 +255,7 @@
       "eraBadge": "ACTIUM • 32–31 BC",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "urgent, dramatic British documentary narrator tracing naval starvation and breakout, steady energetic broadcast volume, zero whispering",
+      "style": "urgent, dramatic British documentary narrator tracing naval starvation and breakout, steady energetic broadcast volume",
       "image": "/images/ocr_ancient/maps/ocr_cleo_map_med_48_30.webp",
       "cutMode": "hard",
       "pauseAfterSec": 0.78,
@@ -275,7 +275,7 @@
       "eraBadge": "ALEXANDRIA • 30 BC",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female archivist slowing down into the reckoning over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female archivist slowing down into the reckoning over near-silence, clear steady broadcast volume",
       "image": "/images/ocr_cleopatra/cinema/c04_greek_papyrus_met.jpg",
       "fit": "contain",
       "objectPosition": "50% 50%",
@@ -295,7 +295,7 @@
       "eraBadge": "69–30 BC • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/ocr_cleopatra/cinema/c11_castro_battle_of_actium.jpg",
       "objectPosition": "46% 56%",
       "startScale": 1.56,

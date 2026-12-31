@@ -61,7 +61,7 @@
       "eraBadge": "c1568–1603",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/aqa_elizabethan_england/cover_unit_elizabethan.jpg",
       "objectPosition": "16% 78%",
       "startScale": 2.04,
@@ -78,7 +78,7 @@
       "eraBadge": "TUDOR SURVIVAL • 1568–1603",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady broadcast volume",
       "image": "/images/aqa_elizabethan_england/cover_unit_elizabethan.jpg",
       "objectPosition": "50% 42%",
       "scale": 1.04,
@@ -94,7 +94,7 @@
       "eraBadge": "COURT & COUNCIL • c1568–85",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas across court and Parliament, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas across court and Parliament, steady warm broadcast volume",
       "image": "/images/aqa_elizabethan_england/l01_nonsuch_palace_1568.jpg",
       "compareImages": [
         {
@@ -120,7 +120,7 @@
       "eraBadge": "SUCCESSION & REBELLION • 1590–1601",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, incisive British female archivist tracing late court rivalries with brisk drama, steady normal broadcast volume, zero whispering",
+      "style": "crisp, incisive British female archivist tracing late court rivalries with brisk drama, steady normal broadcast volume",
       "image": "/images/aqa_elizabethan_england/ki_robert_cecil_salisbury.jpg",
       "compareImages": [
         {
@@ -147,7 +147,7 @@
       "eraBadge": "WEALTH & POVERTY • 1570–1601",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "measured, vivid British documentary narrator contrasting gentry splendour with rural hardship, steady normal broadcast volume, zero whispering",
+      "style": "measured, vivid British documentary narrator contrasting gentry splendour with rural hardship, steady normal broadcast volume",
       "image": "/images/aqa_elizabethan_england/l05_banner_hardwick_hall.jpg",
       "compareImages": [
         {
@@ -173,7 +173,7 @@
       "eraBadge": "THEATRE & VOYAGES • 1577–1600",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "energetic, probing British female archivist connecting Bankside playhouses with global voyages, clear steady broadcast volume, zero whispering",
+      "style": "energetic, probing British female archivist connecting Bankside playhouses with global voyages, clear steady broadcast volume",
       "image": "/images/aqa_elizabethan_england/l06_swan_theatre_drawing.jpg",
       "compareImages": [
         {
@@ -199,7 +199,7 @@
       "eraBadge": "RELIGIOUS THREAT • 1568–83",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "urgent, commanding British documentary narrator tracing religious conflict, steady normal broadcast volume, zero whispering",
+      "style": "urgent, commanding British documentary narrator tracing religious conflict, steady normal broadcast volume",
       "image": "/images/aqa_elizabethan_england/l09_bishops_bible_frontispiece.jpg",
       "compareImages": [
         {
@@ -226,7 +226,7 @@
       "eraBadge": "MARY STUART • 1568–87",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "focused, dramatic British female archivist examining Walsingham’s decoded evidence, brisk clarity, steady normal broadcast volume, zero whispering",
+      "style": "focused, dramatic British female archivist examining Walsingham’s decoded evidence, brisk clarity, steady normal broadcast volume",
       "image": "/images/aqa_elizabethan_england/ki_mary_queen_of_scots.jpg",
       "compareImages": [
         {
@@ -253,7 +253,7 @@
       "eraBadge": "WAR WITH SPAIN • 1588",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, vivid British documentary narrator surging through the Channel battle, steady energetic broadcast volume, zero whispering",
+      "style": "commanding, vivid British documentary narrator surging through the Channel battle, steady energetic broadcast volume",
       "image": "/images/aqa_elizabethan_england/l12_gravelines_broadsides.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.06,
@@ -271,7 +271,7 @@
       "eraBadge": "HISTORIC ENVIRONMENT • 1571–97",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume",
       "image": "/images/aqa_elizabethan_england/he_2028_kenilworth_leicesters_building.jpg",
       "compareImages": [
         {
@@ -296,7 +296,7 @@
       "eraBadge": "c1568–1603 • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/aqa_elizabethan_england/elizabeth_procession_1601.jpg",
       "objectPosition": "54% 38%",
       "startScale": 1.56,

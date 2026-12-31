@@ -61,7 +61,7 @@
       "eraBadge": "c790–PRESENT",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/aqa_migration_empires/l09_s2_shah_alam_diwani_1765.jpg",
       "objectPosition": "48% 54%",
       "startScale": 2.15,
@@ -77,7 +77,7 @@
       "eraBadge": "BENGAL • 1765",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume",
       "image": "/images/aqa_migration_empires/l09_s2_shah_alam_diwani_1765.jpg",
       "objectPosition": "50% 48%",
       "scale": 1.04,
@@ -94,7 +94,7 @@
       "eraBadge": "TWELVE CENTURIES • c790–PRESENT",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas across centuries, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas across centuries, steady warm broadcast volume",
       "image": "/images/aqa_migration_empires/maps/aqa_mig_map_global_empire.webp",
       "objectPosition": "50% 50%",
       "startScale": 1.08,
@@ -114,7 +114,7 @@
       "eraBadge": "PART 1 • c790–1453",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, inquisitive British female archivist tracing conquest and shifting identity, steady normal broadcast volume, zero whispering",
+      "style": "crisp, inquisitive British female archivist tracing conquest and shifting identity, steady normal broadcast volume",
       "image": "/images/aqa_migration_empires/l02_banner_bayeux_hastings.jpg",
       "compareImages": [
         {
@@ -140,7 +140,7 @@
       "eraBadge": "PART 2 • c1550–1750",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, urgent British documentary narrator spotlighting enslaved courage and Maroon resistance, steady normal broadcast volume, zero whispering",
+      "style": "crisp, urgent British documentary narrator spotlighting enslaved courage and Maroon resistance, steady normal broadcast volume",
       "image": "/images/aqa_migration_empires/l05_s4_olaudah_equiano_1789.jpg",
       "compareImages": [
         {
@@ -166,7 +166,7 @@
       "eraBadge": "PART 2 • 1584–1815",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, punchy British female archivist contrasting colonial loss with skilled migration, steady normal broadcast volume, zero whispering",
+      "style": "sharp, punchy British female archivist contrasting colonial loss with skilled migration, steady normal broadcast volume",
       "image": "/images/aqa_migration_empires/l08_b3_spitalfields_silk_1745.jpg",
       "compareImages": [
         {
@@ -192,7 +192,7 @@
       "eraBadge": "PART 3 • 1857–1902",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator contrasting armed resistance with imperial ambition, steady normal broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator contrasting armed resistance with imperial ambition, steady normal broadcast volume",
       "image": "/images/aqa_migration_empires/l10_b3_rani_lakshmibai_siege.jpg",
       "compareImages": [
         {
@@ -219,7 +219,7 @@
       "eraBadge": "PART 3 • c1800–1905",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "focused, insistent British female archivist tracing global human movement, brisk clarity, steady normal broadcast volume, zero whispering",
+      "style": "focused, insistent British female archivist tracing global human movement, brisk clarity, steady normal broadcast volume",
       "image": "/images/aqa_migration_empires/l12_b3_petticoat_lane_whitechapel.jpg",
       "objectPosition": "50% 56%",
       "startScale": 1.04,
@@ -236,7 +236,7 @@
       "eraBadge": "PART 4 • 1914–1965",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, vivid British documentary narrator honouring wartime sacrifice and anti-colonial leadership, steady energetic broadcast volume, zero whispering",
+      "style": "commanding, vivid British documentary narrator honouring wartime sacrifice and anti-colonial leadership, steady energetic broadcast volume",
       "image": "/images/aqa_migration_empires/l13_b1_indian_army_ww1_western_front.jpg",
       "compareImages": [
         {
@@ -262,7 +262,7 @@
       "eraBadge": "PART 4 • 1948–PRESENT",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume",
       "image": "/images/aqa_migration_empires/l14_b1_windrush_passenger_manifest.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.02,
@@ -281,7 +281,7 @@
       "eraBadge": "c790–PRESENT • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/aqa_migration_empires/l14_b5_belgrave_road_leicester.jpg",
       "objectPosition": "50% 52%",
       "startScale": 1.54,

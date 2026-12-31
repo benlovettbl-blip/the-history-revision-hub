@@ -6,7 +6,7 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (3:25)",
+      "ctaLabel": "Unit Trailer · The Big Story (3:29)",
       "matchSourceIds": [
         "ocr_alexander_unit_cover"
       ],
@@ -14,9 +14,11 @@
       "eyebrow": "OCR GCSE Ancient History J198/01 • 356–323 BC",
       "image": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
       "audio": "/audio/source_tours/ocr_alexander_unit_cover_voice.mp3",
+      "audioHash": "b4a24619c9ec",
       "scoreAudio": "/audio/source_tours/ocr_alexander_unit_cover_score.mp3",
+      "scoreHash": "b41e6fdff4d6",
       "credit": "Original Natural Earth GIS cartography (HistoryStep / Natural Earth Public Domain) & Archival plates & museum collections: Museo Archeologico Nazionale di Napoli (Pompeii Alexander Mosaic); Ny Carlsberg Glyptotek (Philip II portrait); Museum of the Royal Tombs at Aigai / Vergina (Golden Larnax); Istanbul Archaeology Museums (Alexander Sarcophagus); British Museum (Babylonian Astronomical Diary BM 36761, Porus decadrachm, Ptolemy tetradrachm, Darius cylinder seal); Metropolitan Museum of Art (Lysimachus tetradrachm); Musée du Louvre (Susa guard); Archaeological Museum of Pella (Lion Hunt Mosaic); Pergamon Museum (Ishtar Gate) & Persepolis / Makran sites",
-      "durationSec": 204.6,
+      "durationSec": 208.9,
       "openingTitle": {
         "eyebrow": "OCR GCSE ANCIENT HISTORY J198/01 • 356–323 BC",
         "title": "Alexander the Great, 356–323 BC",
@@ -68,8 +70,9 @@
           "startScale": 2.08,
           "startSec": 0,
           "speechStartSec": 2.6,
-          "speechEndSec": 19.45,
-          "durSec": 19.45,
+          "speechEndSec": 19.71,
+          "durSec": 19.71,
+          "isPullBack": false,
           "scale": 1.72,
           "originX": 22,
           "originY": 42,
@@ -84,10 +87,10 @@
           "image": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
           "pauseAfterSec": 0.14,
           "objectPosition": "50% 48%",
-          "startSec": 19.53,
-          "speechStartSec": 19.53,
-          "speechEndSec": 36.02,
-          "durSec": 16.49,
+          "startSec": 19.79,
+          "speechStartSec": 19.79,
+          "speechEndSec": 35.71,
+          "durSec": 15.92,
           "isPullBack": true,
           "scale": 1.04,
           "originX": 50,
@@ -117,10 +120,14 @@
           ],
           "cutMode": "crossfade",
           "pauseAfterSec": 0.72,
-          "startSec": 36.02,
-          "speechStartSec": 36.16,
-          "speechEndSec": 52.77,
-          "durSec": 16.75,
+          "startSec": 35.71,
+          "speechStartSec": 35.85,
+          "speechEndSec": 53.83,
+          "durSec": 18.12,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
           "subtitle": "Raised between King Philip II and fierce Queen Olympias, tutored by Aristotle, Alexander inherited an unmatched pike phalanx—and a blood-stained throne when Philip fell to an assassin at Aegae in 336 BC."
         },
         {
@@ -132,18 +139,18 @@
           "image": "/images/ocr_ancient/maps/ocr_alex_map_1_west_334_331.webp",
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "startSec": 53.43,
-          "speechStartSec": 53.49,
-          "speechEndSec": 68.67,
-          "durSec": 15.24,
+          "objectPosition": "50% 50%",
+          "fit": "contain",
+          "startScale": 1.08,
+          "startSec": 54.49,
+          "speechStartSec": 54.55,
+          "speechEndSec": 69.16,
+          "durSec": 14.67,
           "isPullBack": true,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Crossing the Hellespont in 334 BC, he smashed Persian satraps at the Granicus, severed the Gordian Knot, and routed Darius III at Issus—before a seven-month siege broke island Tyre and Siwah’s oracle hailed him son of Ammon.",
-          "fit": "contain",
-          "objectPosition": "50% 50%",
-          "startScale": 1.08
+          "subtitle": "Crossing the Hellespont in 334 BC, he smashed Persian satraps at the Granicus, severed the Gordian Knot, and routed Darius III at Issus—before a seven-month siege broke island Tyre and Siwah’s oracle hailed him son of Ammon."
         },
         {
           "id": "b5",
@@ -168,10 +175,14 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "startSec": 68.71,
-          "speechStartSec": 68.77,
-          "speechEndSec": 84.73,
-          "durSec": 16.02,
+          "startSec": 69.2,
+          "speechStartSec": 69.26,
+          "speechEndSec": 86.97,
+          "durSec": 17.77,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
           "subtitle": "In October 331 BC, a contemporary Babylonian diary recorded panic and rout as Darius’s host collapsed at Gaugamela. Days later, Babylon opened its gates—and Xerxes’ cedar halls at Persepolis went up in flames."
         },
         {
@@ -197,10 +208,14 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.1,
-          "startSec": 84.77,
-          "speechStartSec": 84.83,
-          "speechEndSec": 100.7,
-          "durSec": 15.93,
+          "startSec": 87.01,
+          "speechStartSec": 87.07,
+          "speechEndSec": 102.97,
+          "durSec": 15.96,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
           "subtitle": "Yet victory fractured his own camp. As Alexander adopted Persian dress and demanded proskynesis, Macedonian veterans bristled—erupting in Cleitus’s drunken spear-murder at Maracanda and Callisthenes’ arrest."
         },
         {
@@ -226,10 +241,14 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.12,
-          "startSec": 100.74,
-          "speechStartSec": 100.8,
-          "speechEndSec": 116.73,
-          "durSec": 15.99,
+          "startSec": 103.01,
+          "speechStartSec": 103.07,
+          "speechEndSec": 118.51,
+          "durSec": 15.5,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
           "subtitle": "Storming Aornus Rock into the Indus Valley, Alexander charged King Porus’s war elephants at the Hydaspes—until monsoon-drenched troops finally stood fast and refused to cross the River Hyphasis in 326 BC."
         },
         {
@@ -254,10 +273,14 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.12,
-          "startSec": 116.79,
-          "speechStartSec": 116.85,
-          "speechEndSec": 134.82,
-          "durSec": 18.03,
+          "startSec": 118.57,
+          "speechStartSec": 118.63,
+          "speechEndSec": 136.96,
+          "durSec": 18.39,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
           "subtitle": "Thirst in the Gedrosian Desert decimated his column. Back at Susa in 324 BC, Alexander staged ninety mass weddings with Persian noblewomen and paraded thirty thousand Iranian recruits—triggering mutiny at Opis."
         },
         {
@@ -282,10 +305,14 @@
           ],
           "cutMode": "hard",
           "pauseAfterSec": 0.78,
-          "startSec": 134.88,
-          "speechStartSec": 134.94,
-          "speechEndSec": 152.74,
-          "durSec": 17.86,
+          "startSec": 137.02,
+          "speechStartSec": 137.08,
+          "speechEndSec": 155.87,
+          "durSec": 18.85,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
           "subtitle": "When his lifelong companion Hephaestion died in 324 BC, Alexander’s grief boiled over—extinguishing sacred fires and demanding hero-cult honours before marching back to Babylon despite priests warning of death."
         },
         {
@@ -301,10 +328,11 @@
           "objectPosition": "50% 48%",
           "fit": "contain",
           "startScale": 0.96,
-          "startSec": 153.2,
-          "speechStartSec": 153.52,
-          "speechEndSec": 179.78,
-          "durSec": 26.58,
+          "startSec": 156.33,
+          "speechStartSec": 156.65,
+          "speechEndSec": 183.14,
+          "durSec": 26.81,
+          "isPullBack": false,
           "scale": 1.04,
           "originX": 50,
           "originY": 48,
@@ -320,21 +348,19 @@
           "cutMode": "crossfade",
           "scoreGain": 0.14,
           "objectPosition": "50% 50%",
+          "fit": "contain",
           "startScale": 1.08,
-          "startSec": 180.08,
-          "speechStartSec": 180.63,
-          "speechEndSec": 200.79,
-          "durSec": 20.71,
+          "startSec": 183.44,
+          "speechStartSec": 183.99,
+          "speechEndSec": 205.06,
+          "durSec": 21.62,
           "isPullBack": true,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "In thirteen relentless years, Alexander redrew the map from Macedon to India. Was he a brilliant commander undone by hubris—or a ruthless conqueror polished by later writers? Across four key topics, you decide.",
-          "fit": "contain"
+          "subtitle": "In thirteen relentless years, Alexander redrew the map from Macedon to India. Was he a brilliant commander undone by hubris—or a ruthless conqueror polished by later writers? Across four key topics, you decide."
         }
-      ],
-      "audioHash": "b800ca29ca67",
-      "scoreHash": "b41e6fdff4d6"
+      ]
     },
     "ocr_alex_l1_1_banner": {
       "mode": "banner_intro",
@@ -429,8 +455,10 @@
     "ocr_alex_l1_2_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
+      "voiceKey": "female_historian",
+      "voiceGender": "female",
+      "ctaLabel": "Enter the Scene (0:41)",
       "watchQuestion": "Why would Macedonian kings crown a royal tomb with youths spearing lions, and what might tempt a royal bodyguard to strike Philip down at a public wedding?",
-      "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "ocr_alexander_lesson_1_2_banner"
       ],
@@ -438,8 +466,9 @@
       "eyebrow": "LESSON SCENE SETTER • AEGAE, AUTUMN 336 BC",
       "image": "/images/ocr_alexander/cinema/c02_vergina_tomb_ii_facade.jpg",
       "audio": "/audio/source_tours/ocr_alex_l1_2_banner.mp3",
+      "audioHash": "abdaecd0da2ccb4b",
       "credit": "Facade of Royal Tomb II at Vergina (Ancient Aegae) • Photo: Panegyrics of Granovetter / Wikimedia Commons (Public Domain)",
-      "durationSec": 44.6,
+      "durationSec": 40.9,
       "beats": [
         {
           "id": "b1",
@@ -453,7 +482,7 @@
         {
           "id": "b2",
           "label": "2. The Royal Hunt Frieze",
-          "startSec": 12.6,
+          "startSec": 11.6,
           "scale": 2.1,
           "originX": 50,
           "originY": 26,
@@ -462,14 +491,13 @@
         {
           "id": "b3",
           "label": "3. Dagger in the Theatre",
-          "startSec": 26.5,
+          "startSec": 24.2,
           "scale": 1.95,
           "originX": 50,
           "originY": 66,
           "subtitle": "Behind those sealed double stone doors lay cremated royal bones placed there after bodyguard Pausanias stabbed Philip II at a wedding festival. Who stood to gain from Philip’s murder?"
         }
-      ],
-      "audioHash": "01bb78e3511a"
+      ]
     },
     "ocr_alex_l1_2_cameo": {
       "mode": "archived_cameo",
@@ -1329,8 +1357,10 @@
     "ocr_alex_l4_3_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "Chaldean priests warned Alexander against entering Babylon facing west, yet soon the young king lay dying. Why might ancient writers split so sharply over what killed him?",
+      "voiceKey": "female_historian",
+      "voiceGender": "female",
       "ctaLabel": "Enter the Scene (0:43)",
+      "watchQuestion": "Chaldean priests warned Alexander against entering Babylon facing west, yet soon the young king lay dying. Why might ancient writers split so sharply over what killed him?",
       "matchSourceIds": [
         "ocr_alexander_lesson_4_3_banner"
       ],
@@ -1338,8 +1368,9 @@
       "eyebrow": "LESSON SCENE SETTER • BABYLON, JUNE 323 BC",
       "image": "/images/ocr_ancient/q09_alex_babylon_palace_ruins_iraq.jpg",
       "audio": "/audio/source_tours/ocr_alex_l4_3_banner.mp3",
+      "audioHash": "db5e1a10972fe19b",
       "credit": "Brick Ruins of Nebuchadnezzar’s Palace at Babylon, Iraq • Wikimedia Commons (CC BY-SA 3.0)",
-      "durationSec": 42.8,
+      "durationSec": 43,
       "beats": [
         {
           "id": "b1",
@@ -1353,7 +1384,7 @@
         {
           "id": "b2",
           "label": "2. Sun-Baked Palace Walls",
-          "startSec": 14.4,
+          "startSec": 14.5,
           "scale": 2,
           "originX": 36,
           "originY": 46,
@@ -1362,14 +1393,13 @@
         {
           "id": "b3",
           "label": "3. Eleven Days of Fever",
-          "startSec": 27.2,
+          "startSec": 27.3,
           "scale": 1.85,
           "originX": 72,
           "originY": 52,
           "subtitle": "Then, after heavy banqueting, fierce fever struck the thirty-two-year-old king speechless. Did malaria or typhoid kill him, did conspirators poison his cup—and who would inherit “to the strongest”?"
         }
-      ],
-      "audioHash": "4cfcc7c97201"
+      ]
     },
     "ocr_alex_l4_3_cameo": {
       "mode": "archived_cameo",
@@ -1470,7 +1500,13 @@
     "ocr_alex_l1_2_vergina_larnax": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Guided Source Tour: Golden Larnax at Aegae (0:43)",
+      "voiceKey": "female_historian",
+      "voiceGender": "female",
+      "ctaLabel": "Guided Source Tour: Golden Larnax at Aegae (0:41)",
+      "watchQuestion": {
+        "watchCue": "Focus on the embossed sunburst across the casket lid beneath the delicate golden oak wreath.",
+        "question": "Why was staging an extravagant royal burial at Aegae politically essential for twenty-year-old Alexander in 336 BC?"
+      },
       "matchSourceIds": [
         "ocr_alexander_lesson_1_2_plate_1"
       ],
@@ -1481,8 +1517,9 @@
       "eyebrow": "ARCHAEOLOGICAL ROYAL BURIAL • ANCIENT AEGAE",
       "image": "/images/ocr_ancient/alex_vergina_larnax.jpg",
       "audio": "/audio/source_tours/ocr_alex_l1_2_vergina_larnax.mp3",
+      "audioHash": "054cbd35bed12b20",
       "credit": "Golden Larnax & Oak Wreath from Royal Tomb II, Museum of the Royal Tombs of Aigai, Vergina • Photo: Digitalphilologist, CC BY-SA 4.0",
-      "durationSec": 43.4,
+      "durationSec": 40.7,
       "beats": [
         {
           "id": "b1",
@@ -1496,7 +1533,7 @@
         {
           "id": "b2",
           "label": "2. Sixteen-Rayed Starburst",
-          "startSec": 14,
+          "startSec": 13.1,
           "scale": 2.4,
           "originX": 50,
           "originY": 68,
@@ -1505,18 +1542,13 @@
         {
           "id": "b3",
           "label": "3. Beaten Gold Oak Wreath",
-          "startSec": 28.6,
+          "startSec": 26.8,
           "scale": 2.35,
           "originX": 51,
           "originY": 46,
           "subtitle": "Above shines a fragile wreath of hammered gold oak leaves and acorns, buried when twenty-year-old Alexander staged pious funeral rites before marching against Persia."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Focus on the embossed sunburst across the casket lid beneath the delicate golden oak wreath.",
-        "question": "Why was staging an extravagant royal burial at Aegae politically essential for twenty-year-old Alexander in 336 BC?"
-      },
-      "audioHash": "2df6aa1f8773"
+      ]
     },
     "ocr_alex_l1_3_aristotle_bust": {
       "mode": "source_tour",

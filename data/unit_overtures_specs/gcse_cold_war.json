@@ -56,7 +56,7 @@
       "eraBadge": "POTSDAM • JUL 1945",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/cold_war/potsdam_conference_1945.jpg",
       "objectPosition": "64% 40%",
       "startScale": 2.04,
@@ -73,7 +73,7 @@
       "eraBadge": "GRAND ALLIANCE • 1941–45",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume",
       "image": "/images/cold_war/potsdam_conference_1945.jpg",
       "objectPosition": "50% 42%",
       "scale": 1.04,
@@ -89,7 +89,7 @@
       "eraBadge": "1945–1991",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas across five decades, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas across five decades, steady warm broadcast volume",
       "image": "/images/gcse_cold_war/kt1/cw_l1_b4_trinity_fireball_july_1945.jpg",
       "objectPosition": "50% 50%",
       "startScale": 1.05,
@@ -107,7 +107,7 @@
       "eraBadge": "CONTAINMENT • 1946–48",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, incisive British female archivist tracing superpower polarisation at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "style": "crisp, incisive British female archivist tracing superpower polarisation at a brisk engaging pace, steady normal broadcast volume",
       "image": "/images/gcse_cold_war/kt1/cw_l2_b2_truman_greek_turkish_aid_1947.jpg",
       "compareImages": [
         {
@@ -134,7 +134,7 @@
       "eraBadge": "BLOC TESTS • 1948–56",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
+      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume",
       "image": "/images/upgraded/gcse-cw-cme/cw_l3_berlin_airlift_tempelhof_runway_1948.jpg",
       "compareImages": [
         {
@@ -159,7 +159,7 @@
       "eraBadge": "CRISES • 1961–62",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, dramatic British female archivist highlighting cold confrontation and aerial proof, steady normal broadcast volume, zero whispering",
+      "style": "sharp, dramatic British female archivist highlighting cold confrontation and aerial proof, steady normal broadcast volume",
       "image": "/images/cold_war/u2_cuba_missile_site_1962.jpg",
       "compareImages": [
         {
@@ -185,7 +185,7 @@
       "eraBadge": "BRINK TO DOCTRINE • 1962–68",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "urgent, commanding British documentary narrator contrasting restraint at sea with tanks in Prague, steady normal broadcast volume, zero whispering",
+      "style": "urgent, commanding British documentary narrator contrasting restraint at sea with tanks in Prague, steady normal broadcast volume",
       "image": "/images/gcse_cold_war/prague_invasion_cia_photo_1968.jpg",
       "compareImages": [
         {
@@ -210,7 +210,7 @@
       "eraBadge": "DÉTENTE • 1970–79",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "focused, analytical British female archivist tracing cautious treaty-making with brisk clarity, steady normal broadcast volume, zero whispering",
+      "style": "focused, analytical British female archivist tracing cautious treaty-making with brisk clarity, steady normal broadcast volume",
       "image": "/images/gcse_cold_war/nixon_brezhnev_salt1_1972.jpg",
       "compareImages": [
         {
@@ -235,7 +235,7 @@
       "eraBadge": "AFGHANISTAN & SDI • 1979–85",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, vivid British documentary narrator charting renewed confrontation from Kabul to orbit, steady energetic broadcast volume, zero whispering",
+      "style": "commanding, vivid British documentary narrator charting renewed confrontation from Kabul to orbit, steady energetic broadcast volume",
       "image": "/images/gcse_cold_war/kt3/cw_l10_b4_sdi_laser_satellite_1984.jpg",
       "compareImages": [
         {
@@ -260,7 +260,7 @@
       "eraBadge": "DISARMAMENT • 1985–89",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female archivist slowing down into the reckoning over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female archivist slowing down into the reckoning over near-silence, clear steady broadcast volume",
       "image": "/images/gcse_cold_war/reagan_gorbachev_inf_treaty_1987.jpg",
       "fit": "contain",
       "objectPosition": "50% 42%",
@@ -280,7 +280,7 @@
       "eraBadge": "1941–1991 • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
       "objectPosition": "48% 50%",
       "startScale": 1.54,

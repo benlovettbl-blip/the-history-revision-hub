@@ -56,7 +56,7 @@
       "eraBadge": "SPAIN c1490 • RECONQUISTA",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/spain_new_world/l01_banner_granada_1492.jpg",
       "objectPosition": "66% 42%",
       "startScale": 2.02,
@@ -73,7 +73,7 @@
       "eraBadge": "TENOCHTITLAN & THE AMERICAS",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume",
       "image": "/images/spain_new_world/unit_cover_spain_new_world.jpg",
       "objectPosition": "58% 52%",
       "scale": 1.04,
@@ -89,12 +89,12 @@
       "eraBadge": "ATLANTIC & TORDESILLAS • 1492–94",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas across oceans and treaties, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas across oceans and treaties, steady warm broadcast volume",
       "image": "/images/spain_new_world/maps/spain_map_1_atlantic_1492_1519.webp",
       "objectPosition": "50% 50%",
       "fit": "contain",
       "startScale": 1.06,
-      "scale": 1.0,
+      "scale": 1,
       "originX": 50,
       "originY": 50,
       "isPullBack": true,
@@ -109,7 +109,7 @@
       "eraBadge": "MAINLAND PUSH • 1511–22",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, incisive British female archivist tracing early Caribbean conquest and Pacific daring at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "style": "crisp, incisive British female archivist tracing early Caribbean conquest and Pacific daring at a brisk engaging pace, steady normal broadcast volume",
       "image": "/images/spain_new_world/l06_p2_ortelius_victoria.jpg",
       "compareImages": [
         {
@@ -134,7 +134,7 @@
       "eraBadge": "AZTEC HEARTLAND • 1519",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
+      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume",
       "image": "/images/spain_new_world/l06_p2_lienzo_tlaxcala_alliance.jpg",
       "compareImages": [
         {
@@ -160,7 +160,7 @@
       "eraBadge": "FALL OF AN EMPIRE • 1520–21",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "urgent, commanding British female archivist narrating desperate lake warfare and epidemic collapse, steady normal broadcast volume, zero whispering",
+      "style": "urgent, commanding British female archivist narrating desperate lake warfare and epidemic collapse, steady normal broadcast volume",
       "image": "/images/spain_new_world/l07_banner_fall_tenochtitlan.jpg",
       "compareImages": [
         {
@@ -186,7 +186,7 @@
       "eraBadge": "INCA PERU • 1528–37",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "focused, tense British documentary narrator sweeping south into the Andes, steady normal broadcast volume, zero whispering",
+      "style": "focused, tense British documentary narrator sweeping south into the Andes, steady normal broadcast volume",
       "image": "/images/spain_new_world/l10_banner_cajamarca_1532.jpg",
       "compareImages": [
         {
@@ -212,7 +212,7 @@
       "eraBadge": "HUMAN COST • 1512–42",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sober, incisive British female archivist carrying quiet dignity and moral clarity, steady normal broadcast volume, zero whispering",
+      "style": "sober, incisive British female archivist carrying measured dignity and moral clarity, steady normal broadcast volume",
       "image": "/images/spain_new_world/l04_p2_smallpox_florentine_codex.jpg",
       "compareImages": [
         {
@@ -238,7 +238,7 @@
       "eraBadge": "POTOSÍ & SEVILLE • 1545–55",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, incisive British documentary narrator revealing global silver wealth and fragile royal power, steady energetic broadcast volume, zero whispering",
+      "style": "commanding, incisive British documentary narrator revealing global silver wealth and fragile royal power, steady energetic broadcast volume",
       "image": "/images/spain_new_world/l13_p1_potosi_woodcut_1553.jpg",
       "compareImages": [
         {
@@ -265,7 +265,7 @@
       "eraBadge": "1542 • MORAL RECKONING",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely solemn British female archivist slowing down over near-silence with quiet dignity, clear steady broadcast volume, zero whispering",
+      "style": "calm, measured, focused, intensely solemn British female archivist slowing down over near-silence with measured dignity, clear steady broadcast volume",
       "image": "/images/spain_new_world/l12_p1_new_laws_1542.jpg",
       "objectPosition": "50% 50%",
       "fit": "contain",
@@ -285,12 +285,12 @@
       "eraBadge": "c1490–c1555 • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/spain_new_world/maps/spain_map_2_empire_1519_55.webp",
       "objectPosition": "50% 50%",
       "fit": "contain",
       "startScale": 1.1,
-      "scale": 1.0,
+      "scale": 1,
       "originX": 50,
       "originY": 50,
       "cutMode": "crossfade",

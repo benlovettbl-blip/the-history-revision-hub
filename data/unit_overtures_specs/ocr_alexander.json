@@ -61,7 +61,7 @@
       "eraBadge": "ISSUS MOSAIC • c.100 BC",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet intensity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening directly with steady intensity, steady warm broadcast volume",
       "image": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
       "objectPosition": "22% 42%",
       "startScale": 2.08,
@@ -77,7 +77,7 @@
       "eraBadge": "THE SOURCES • 356–323 BC",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume",
       "image": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
       "objectPosition": "50% 48%",
       "scale": 1.04,
@@ -94,7 +94,7 @@
       "eraBadge": "MACEDON • 356–334 BC",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator setting the Macedonian court and succession crisis, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator setting the Macedonian court and succession crisis, steady warm broadcast volume",
       "image": "/images/ocr_ancient/alex_vergina_larnax.jpg",
       "compareImages": [
         {
@@ -121,7 +121,7 @@
       "eraBadge": "ASIA MINOR & TYRE • 334–332 BC",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, incisive British female archivist racing through the opening Persian victories, steady normal broadcast volume, zero whispering",
+      "style": "crisp, incisive British female archivist racing through the opening Persian victories, steady normal broadcast volume",
       "image": "/images/ocr_ancient/maps/ocr_alex_map_1_west_334_331.webp",
       "cutMode": "hard",
       "pauseAfterSec": 0.1,
@@ -141,7 +141,7 @@
       "eraBadge": "BABYLON & PERSEPOLIS • 331–330 BC",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "urgent, commanding British documentary narrator pairing cuneiform eyewitness clay with Persepolis’s reliefs, steady normal broadcast volume, zero whispering",
+      "style": "urgent, commanding British documentary narrator pairing cuneiform eyewitness clay with Persepolis’s reliefs, steady normal broadcast volume",
       "image": "/images/ocr_ancient/alex_babylon_diary_gaugamela.jpg",
       "compareImages": [
         {
@@ -168,7 +168,7 @@
       "eraBadge": "CENTRAL ASIA • 330–327 BC",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, dramatic British female archivist exposing bitter divisions inside Alexander’s court, steady normal broadcast volume, zero whispering",
+      "style": "sharp, dramatic British female archivist exposing bitter divisions inside Alexander’s court, steady normal broadcast volume",
       "image": "/images/ocr_ancient/alex_afrasiab_samarkand.jpg",
       "compareImages": [
         {
@@ -194,7 +194,7 @@
       "eraBadge": "INDIA • 327–325 BC",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, energetic British documentary narrator tracing the brutal Indus campaign and Hyphasis halt, steady normal broadcast volume, zero whispering",
+      "style": "crisp, energetic British documentary narrator tracing the brutal Indus campaign and Hyphasis halt, steady normal broadcast volume",
       "image": "/images/ocr_ancient/alex_porus_medallion.jpg",
       "compareImages": [
         {
@@ -221,7 +221,7 @@
       "eraBadge": "RETURN & OPIS • 325–324 BC",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "grave, incisive British female archivist contrasting desert losses with forced imperial integration, steady normal broadcast volume, zero whispering",
+      "style": "grave, incisive British female archivist contrasting desert losses with forced imperial integration, steady normal broadcast volume",
       "image": "/images/ocr_ancient/alex_makran_gedrosia.jpg",
       "compareImages": [
         {
@@ -247,7 +247,7 @@
       "eraBadge": "HEPHAESTION & BABYLON • 324–323 BC",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, vivid British documentary narrator charting grief, hero-cults, and dark prophecies, steady energetic broadcast volume, zero whispering",
+      "style": "commanding, vivid British documentary narrator charting grief, hero-cults, and dark prophecies, steady energetic broadcast volume",
       "image": "/images/ocr_ancient/persia_babylon_marduk_dragon.jpg",
       "compareImages": [
         {
@@ -273,7 +273,7 @@
       "eraBadge": "DEATH & LEGACY • 323 BC",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence to weigh ancient bias, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female archivist slowing down over near-silence to weigh ancient bias, clear steady broadcast volume",
       "image": "/images/ocr_ancient/alexander_lysimachus_tetradrachm.jpg",
       "fit": "contain",
       "objectPosition": "50% 48%",
@@ -293,7 +293,7 @@
       "eraBadge": "356–323 BC • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/ocr_ancient/maps/ocr_alex_map_2_empire_323.webp",
       "objectPosition": "50% 50%",
       "startScale": 1.08,

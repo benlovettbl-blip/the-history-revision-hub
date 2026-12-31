@@ -56,7 +56,7 @@
       "eraBadge": "1890–1945",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/aqa_germany/l01_b5_high_seas_fleet_line.jpg",
       "objectPosition": "30% 52%",
       "startScale": 2.04,
@@ -73,7 +73,7 @@
       "eraBadge": "KAISERREICH • 1890–1914",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume",
       "image": "/images/aqa_germany/l01_b5_high_seas_fleet_line.jpg",
       "objectPosition": "50% 50%",
       "scale": 1.04,
@@ -90,7 +90,7 @@
       "eraBadge": "DEFEAT • 1914–1919",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas with steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas with steady warm broadcast volume",
       "image": "/images/aqa_germany/l02_b1_german_trench_western_front.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.05,
@@ -108,7 +108,7 @@
       "eraBadge": "CRISIS • 1919–1923",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, inquisitive British female archivist linking diplomatic humiliation to economic ruin, steady normal broadcast volume, zero whispering",
+      "style": "crisp, inquisitive British female archivist linking diplomatic humiliation to economic ruin, steady normal broadcast volume",
       "image": "/images/aqa_germany/l03_src_d_hyperinflation_billion_note_1923.jpg",
       "compareImages": [
         {
@@ -135,7 +135,7 @@
       "eraBadge": "RECOVERY • 1924–1929",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, measured British documentary narrator tracing recovery alongside lingering vulnerability, steady normal broadcast volume, zero whispering",
+      "style": "crisp, measured British documentary narrator tracing recovery alongside lingering vulnerability, steady normal broadcast volume",
       "image": "/images/aqa_germany/l04_b3_stresemann_geneva_1926.jpg",
       "compareImages": [
         {
@@ -159,7 +159,7 @@
       "eraBadge": "DEPRESSION • 1929–1932",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "urgent, incisive British female archivist pairing mass unemployment queues with Nazi election propaganda, steady normal broadcast volume, zero whispering",
+      "style": "urgent, incisive British female archivist pairing mass unemployment queues with Nazi election propaganda, steady normal broadcast volume",
       "image": "/images/aqa_germany/l05_b2_unemployment_queue_berlin_1930.jpg",
       "compareImages": [
         {
@@ -185,7 +185,7 @@
       "eraBadge": "TAKEOVER • 1933–1934",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "sharp, probing British documentary narrator contrasting elite miscalculation with rapid dictatorship, steady warm broadcast volume, zero whispering",
+      "style": "sharp, probing British documentary narrator contrasting elite miscalculation with rapid dictatorship, steady warm broadcast volume",
       "image": "/images/aqa_germany/l08_b2_kroll_opera_enabling_act_1933.jpg",
       "compareImages": [
         {
@@ -211,7 +211,7 @@
       "eraBadge": "DAILY LIFE • 1933–1939",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "focused, analytical British female archivist tracing economic mobilisation and youth indoctrination, steady normal broadcast volume, zero whispering",
+      "style": "focused, analytical British female archivist tracing economic mobilisation and youth indoctrination, steady normal broadcast volume",
       "image": "/images/aqa_germany/l09_b2_autobahn_construction_1939.jpg",
       "compareImages": [
         {
@@ -235,7 +235,7 @@
       "eraBadge": "POLICE STATE • 1933–1944",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "grave, steady British documentary narrator contrasting towering rally spectacle with clandestine resistance leaflets, steady broadcast volume, zero whispering",
+      "style": "grave, steady British documentary narrator contrasting towering rally spectacle with clandestine resistance leaflets, steady broadcast volume",
       "image": "/images/aqa_germany/l12_b2_speer_cathedral_of_light_1937.jpg",
       "compareImages": [
         {
@@ -261,7 +261,7 @@
       "eraBadge": "PERSECUTION & SHOAH • 1933–1945",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely solemn British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "calm, measured, focused, intensely solemn British female archivist slowing down over near-silence, clear steady broadcast volume",
       "image": "/images/aqa_germany/l11_src_e_goering_heydrich_directive_1941.jpg",
       "fit": "contain",
       "objectPosition": "50% 48%",
@@ -281,7 +281,7 @@
       "eraBadge": "1890–1945 • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
       "objectPosition": "50% 50%",
       "startScale": 1.08,

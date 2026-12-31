@@ -66,7 +66,7 @@
       "eraBadge": "c1250–PRESENT",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/warfare_british_society/l18_b1_east_end_docks_ruins.jpg",
       "objectPosition": "24% 38%",
       "startScale": 2.05,
@@ -83,7 +83,7 @@
       "eraBadge": "LONDON • SEPT 1940",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume",
       "image": "/images/warfare_british_society/l18_b1_east_end_docks_ruins.jpg",
       "objectPosition": "50% 48%",
       "scale": 1.04,
@@ -100,7 +100,7 @@
       "eraBadge": "c1250–PRESENT",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas across centuries, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas across centuries, steady warm broadcast volume",
       "image": "/images/warfare_british_society/l04_banner_agincourt_battle.jpg",
       "fit": "contain",
       "objectPosition": "50% 50%",
@@ -119,7 +119,7 @@
       "eraBadge": "MEDIEVAL • c1250–1500",
       "speaker": "Evidence Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, sharp British female historian contrasting battlefield weapons with civilian burden, steady normal broadcast volume, zero whispering",
+      "style": "crisp, sharp British female historian contrasting battlefield weapons with civilian burden, steady normal broadcast volume",
       "image": "/images/warfare_british_society/l04_src_a_agincourt_archers.jpg",
       "compareImages": [
         {
@@ -146,7 +146,7 @@
       "eraBadge": "EARLY MODERN • c1500–1700",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
+      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume",
       "image": "/images/warfare_british_society/l05_b1_pike_and_shot.jpg",
       "compareImages": [
         {
@@ -173,7 +173,7 @@
       "eraBadge": "18th & 19th CENTURY • c1700–1860",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, punchy British female archivist tracing industrial firepower, steady normal broadcast volume, zero whispering",
+      "style": "sharp, punchy British female archivist tracing industrial firepower, steady normal broadcast volume",
       "image": "/images/warfare_british_society/l12_b1_thin_red_line.jpg",
       "objectPosition": "46% 50%",
       "startScale": 1.04,
@@ -191,7 +191,7 @@
       "eraBadge": "VICTORIAN BRITAIN • 1855–1881",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "urgent, dramatic British documentary narrator raising the pace, steady normal broadcast volume, zero whispering",
+      "style": "urgent, dramatic British documentary narrator raising the pace, steady normal broadcast volume",
       "image": "/images/warfare_british_society/l10_cameo_wh_russell.jpg",
       "compareImages": [
         {
@@ -217,7 +217,7 @@
       "eraBadge": "MODERN • 1914–1945",
       "speaker": "Evidence Lens",
       "voiceKey": "female_historian",
-      "style": "focused, insistent British female historian contrasting state mobilisation with industrial war, brisk clarity, steady normal broadcast volume, zero whispering",
+      "style": "focused, insistent British female historian contrasting state mobilisation with industrial war, brisk clarity, steady normal broadcast volume",
       "image": "/images/warfare_british_society/l14_b1_kitchener_poster.jpg",
       "compareImages": [
         {
@@ -244,7 +244,7 @@
       "eraBadge": "HISTORIC ENVIRONMENT • 1939–45",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, vivid British documentary narrator zooming into wartime London, steady energetic broadcast volume, zero whispering",
+      "style": "commanding, vivid British documentary narrator zooming into wartime London, steady energetic broadcast volume",
       "image": "/images/warfare_british_society/l19_banner_tube_shelter_1940.jpg",
       "compareImages": [
         {
@@ -268,7 +268,7 @@
       "eraBadge": "HOME FRONT • 1939–45",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume",
       "image": "/images/warfare_british_society/l17_banner_london_evacuation_1939.jpg",
       "fit": "contain",
       "objectPosition": "50% 50%",
@@ -288,7 +288,7 @@
       "eraBadge": "c1250–PRESENT • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/warfare_british_society/l13_b4_reaper_drone_uav.jpg",
       "objectPosition": "54% 55%",
       "startScale": 1.52,

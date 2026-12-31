@@ -56,7 +56,7 @@
       "eraBadge": "1924–1953",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg",
       "objectPosition": "50% 35%",
       "startScale": 1.96,
@@ -72,7 +72,7 @@
       "eraBadge": "POWER STRUGGLE • 1924–29",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume",
       "image": "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg",
       "objectPosition": "50% 42%",
       "scale": 1.04,
@@ -89,7 +89,7 @@
       "eraBadge": "POLITBURO • 1924–38",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "sharp, probing British documentary narrator spotlighting altered archival evidence, steady warm broadcast volume, zero whispering",
+      "style": "sharp, probing British documentary narrator spotlighting altered archival evidence, steady warm broadcast volume",
       "image": "/images/russia_soviet_union/l10_src_a_yezhov_erased_before.jpg",
       "compareImages": [
         {
@@ -114,7 +114,7 @@
       "eraBadge": "COUNTRYSIDE • 1928–33",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "grave, steady British female archivist contrasting propaganda posters with hidden famine reality, steady normal broadcast volume, zero whispering",
+      "style": "grave, steady British female archivist contrasting propaganda posters with hidden famine reality, steady normal broadcast volume",
       "image": "/images/russia_soviet_union/l13_b3_holodomor_kharkiv_1933.jpg",
       "compareImages": [
         {
@@ -140,7 +140,7 @@
       "eraBadge": "INDUSTRY • 1928–41",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, energetic British documentary narrator capturing relentless Soviet industrialisation, steady normal broadcast volume, zero whispering",
+      "style": "crisp, energetic British documentary narrator capturing relentless Soviet industrialisation, steady normal broadcast volume",
       "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
       "compareImages": [
         {
@@ -164,7 +164,7 @@
       "eraBadge": "GREAT TERROR • 1934–39",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "solemn, uncompromising British female archivist detailing the machinery of the Great Terror, steady normal broadcast volume, zero whispering",
+      "style": "solemn, uncompromising British female archivist detailing the machinery of the Great Terror, steady normal broadcast volume",
       "image": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
       "compareImages": [
         {
@@ -190,7 +190,7 @@
       "eraBadge": "SOVIET SOCIETY • 1930s",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "measured, vivid British documentary narrator contrasting showcase parades with everyday hardship, steady broadcast volume, zero whispering",
+      "style": "measured, vivid British documentary narrator contrasting showcase parades with everyday hardship, steady broadcast volume",
       "image": "/images/interwar_ww2/l01_b3_cult_of_stalin_parade.jpg",
       "compareImages": [
         {
@@ -214,7 +214,7 @@
       "eraBadge": "INVASION • JUNE 1941",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "urgent, dramatic British female archivist capturing sudden invasion and desperate evacuation, steady normal broadcast volume, zero whispering",
+      "style": "urgent, dramatic British female archivist capturing sudden invasion and desperate evacuation, steady normal broadcast volume",
       "image": "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.08,
@@ -232,7 +232,7 @@
       "eraBadge": "TOTAL WAR • 1942–45",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, sober British documentary narrator honouring enormous wartime endurance and sacrifice, steady broadcast volume, zero whispering",
+      "style": "commanding, sober British documentary narrator honouring enormous wartime endurance and sacrifice, steady broadcast volume",
       "image": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
       "compareImages": [
         {
@@ -258,7 +258,7 @@
       "eraBadge": "LATE STALINISM • 1945–53",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume",
       "image": "/images/cold_war/stalin_bolshoi_speech_1946.jpg",
       "fit": "contain",
       "objectPosition": "50% 48%",
@@ -278,7 +278,7 @@
       "eraBadge": "1924–1953 • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.52,

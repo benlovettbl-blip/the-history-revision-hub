@@ -224,25 +224,25 @@
     ]
   },
   "shoah_06": {
-    "hash": "46518f4002d64217",
+    "hash": "4ad494d491f5415d",
     "engine": "gemini_studio",
-    "durationSec": 60.19,
+    "durationSec": 73.88,
     "backdropStyle": "solemn_dark",
     "beatHashes": {
       "b1": {
-        "hash": "93941f8afa4e",
+        "hash": "869f3956b174",
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "86ae0fad3cca",
+        "hash": "42eaf86fd8ae",
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "c312ceb78c9d",
+        "hash": "8355b91568e6",
         "engine": "gemini_studio"
       },
       "b4": {
-        "hash": "225505c7407a",
+        "hash": "0003ea8812d6",
         "engine": "gemini_studio"
       }
     },
@@ -251,7 +251,7 @@
         "id": "b1",
         "label": "Kaunas · 22 August 1940",
         "startSec": 0,
-        "endSec": 12.47,
+        "endSec": 25.13,
         "scale": 1.95,
         "originX": 12,
         "originY": 38,
@@ -261,8 +261,8 @@
       {
         "id": "b2",
         "label": "The Curaçao Loophole",
-        "startSec": 14.27,
-        "endSec": 35.47,
+        "startSec": 26.93,
+        "endSec": 48.82,
         "scale": 2.15,
         "originX": 28,
         "originY": 22,
@@ -272,8 +272,8 @@
       {
         "id": "b3",
         "label": "Vladivostok & Japan · 1941",
-        "startSec": 37.67,
-        "endSec": 49.12,
+        "startSec": 51.02,
+        "endSec": 62.38,
         "scale": 2.05,
         "originX": 72,
         "originY": 54,
@@ -283,8 +283,8 @@
       {
         "id": "b4",
         "label": "Emil Jakubovič’s Passage",
-        "startSec": 49.72,
-        "endSec": 58.67,
+        "startSec": 62.98,
+        "endSec": 72.36,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -1147,25 +1147,25 @@
     ]
   },
   "iww2_06": {
-    "hash": "7b7300e7fce69265",
+    "hash": "6004b1281ac04a2d",
     "engine": "gemini_studio",
-    "durationSec": 58.98,
+    "durationSec": 61.33,
     "backdropStyle": "solemn_dark",
     "beatHashes": {
       "b1": {
-        "hash": "77b17f9b7a39",
+        "hash": "106abcd2a480",
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "70ac332b340d",
+        "hash": "e1460856ac5d",
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "826443c9a526",
+        "hash": "774dc1eb6059",
         "engine": "gemini_studio"
       },
       "b4": {
-        "hash": "ee83ee880907",
+        "hash": "18ad9b0887df",
         "engine": "gemini_studio"
       }
     },
@@ -1174,7 +1174,7 @@
         "id": "b1",
         "label": "Hiroshima · 8:15 am",
         "startSec": 0,
-        "endSec": 13.82,
+        "endSec": 15.89,
         "scale": 2.35,
         "originX": 50,
         "originY": 48,
@@ -1184,8 +1184,8 @@
       {
         "id": "b2",
         "label": "The Cracked Dial",
-        "startSec": 15.62,
-        "endSec": 34.67,
+        "startSec": 17.69,
+        "endSec": 37.82,
         "scale": 2.65,
         "originX": 50,
         "originY": 51,
@@ -1195,8 +1195,8 @@
       {
         "id": "b3",
         "label": "Shaped to a Wrist",
-        "startSec": 36.87,
-        "endSec": 47.77,
+        "startSec": 40.02,
+        "endSec": 49.94,
         "scale": 2.05,
         "originX": 50,
         "originY": 70,
@@ -1206,8 +1206,8 @@
       {
         "id": "b4",
         "label": "Eight-Fifteen",
-        "startSec": 48.97,
-        "endSec": 57.48,
+        "startSec": 51.14,
+        "endSec": 59.81,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -3244,25 +3244,25 @@
     ]
   },
   "wng_06": {
-    "hash": "8886e8cf0ab1b5d4",
+    "hash": "7a9bcbafbc1d27fe",
     "engine": "gemini_studio",
-    "durationSec": 64.73,
+    "durationSec": 63.9,
     "backdropStyle": "solemn_dark",
     "beatHashes": {
       "b1": {
-        "hash": "8bd08e191e8f",
+        "hash": "26925d0854ef",
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "d5178d0338f7",
+        "hash": "fdc880f326e8",
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "76dede275664",
+        "hash": "1d2f70a6d502",
         "engine": "gemini_studio"
       },
       "b4": {
-        "hash": "c28dbc475f57",
+        "hash": "96bdeabb0099",
         "engine": "gemini_studio"
       }
     },
@@ -3271,7 +3271,7 @@
         "id": "b1",
         "label": "Stettin · 3 April 1939",
         "startSec": 0,
-        "endSec": 12.82,
+        "endSec": 12.81,
         "scale": 2.25,
         "originX": 62,
         "originY": 38,
@@ -3281,8 +3281,8 @@
       {
         "id": "b2",
         "label": "An Added Name in the Margin",
-        "startSec": 14.62,
-        "endSec": 33.37,
+        "startSec": 14.61,
+        "endSec": 32.29,
         "scale": 2.2,
         "originX": 68,
         "originY": 52,
@@ -3292,8 +3292,8 @@
       {
         "id": "b3",
         "label": "Crossed-Out Family Lines",
-        "startSec": 35.57,
-        "endSec": 51.07,
+        "startSec": 34.49,
+        "endSec": 50.97,
         "scale": 2.1,
         "originX": 73,
         "originY": 65,
@@ -3303,8 +3303,8 @@
       {
         "id": "b4",
         "label": "Paper That Closed Most Doors",
-        "startSec": 52.27,
-        "endSec": 63.23,
+        "startSec": 52.17,
+        "endSec": 62.38,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -9782,25 +9782,25 @@
     ]
   },
   "shoah_01": {
-    "hash": "32c7c15a328d217e",
+    "hash": "f54081efc80e246c",
     "engine": "gemini_studio",
-    "durationSec": 58.31,
+    "durationSec": 55.11,
     "backdropStyle": "solemn_dark",
     "beatHashes": {
       "b1": {
-        "hash": "f2f938a7cdc0",
+        "hash": "43cece0842b3",
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "195da260ea36",
+        "hash": "25d9d97dea33",
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "36b555f745d6",
+        "hash": "b0dd1699a47b",
         "engine": "gemini_studio"
       },
       "b4": {
-        "hash": "921d4c12cf64",
+        "hash": "2fc57255de18",
         "engine": "gemini_studio"
       }
     },
@@ -9809,7 +9809,7 @@
         "id": "b1",
         "label": "Peaked Caps in Meadow Grass · 1926",
         "startSec": 0,
-        "endSec": 13.07,
+        "endSec": 11.99,
         "scale": 2.15,
         "originX": 72,
         "originY": 54,
@@ -9819,8 +9819,8 @@
       {
         "id": "b2",
         "label": "Bialik’s Lines & Giordano Bruno",
-        "startSec": 14.87,
-        "endSec": 27,
+        "startSec": 13.79,
+        "endSec": 25.91,
         "scale": 2.25,
         "originX": 24,
         "originY": 46,
@@ -9830,8 +9830,8 @@
       {
         "id": "b3",
         "label": "Jerusalem of Lithuania · 1941–1944",
-        "startSec": 28.8,
-        "endSec": 46.69,
+        "startSec": 27.71,
+        "endSec": 43.98,
         "scale": 2.2,
         "originX": 52,
         "originY": 86,
@@ -9841,8 +9841,8 @@
       {
         "id": "b4",
         "label": "Ordinary Young Readers",
-        "startSec": 48.69,
-        "endSec": 56.81,
+        "startSec": 45.98,
+        "endSec": 53.59,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -9852,25 +9852,25 @@
     ]
   },
   "shoah_02": {
-    "hash": "102c96e8c889665a",
+    "hash": "49f1f470d55132f7",
     "engine": "gemini_studio",
-    "durationSec": 55.74,
+    "durationSec": 58.19,
     "backdropStyle": "solemn_dark",
     "beatHashes": {
       "b1": {
-        "hash": "b6edc23e78bf",
+        "hash": "ccd5bd306d74",
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "286615d575b6",
+        "hash": "06bbfd9c18ad",
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "a7f62db1c295",
+        "hash": "12d981136aa0",
         "engine": "gemini_studio"
       },
       "b4": {
-        "hash": "bee917fb150f",
+        "hash": "700f80ccb0ee",
         "engine": "gemini_studio"
       }
     },
@@ -9879,7 +9879,7 @@
         "id": "b1",
         "label": "Creased Paper & Shaded Circles",
         "startSec": 0,
-        "endSec": 11.22,
+        "endSec": 11.49,
         "scale": 2.1,
         "originX": 50,
         "originY": 26,
@@ -9889,8 +9889,8 @@
       {
         "id": "b2",
         "label": "Grandparents Counted by Decree",
-        "startSec": 13.02,
-        "endSec": 28.19,
+        "startSec": 13.29,
+        "endSec": 28.88,
         "scale": 2.25,
         "originX": 74,
         "originY": 32,
@@ -9900,8 +9900,8 @@
       {
         "id": "b3",
         "label": "Statute Numbers at Lower Right",
-        "startSec": 30.09,
-        "endSec": 43.39,
+        "startSec": 30.78,
+        "endSec": 44.96,
         "scale": 2.3,
         "originX": 84,
         "originY": 82,
@@ -9911,8 +9911,8 @@
       {
         "id": "b4",
         "label": "Exclusion in Official Ink",
-        "startSec": 45.39,
-        "endSec": 54.24,
+        "startSec": 46.96,
+        "endSec": 56.67,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -9922,25 +9922,25 @@
     ]
   },
   "shoah_03": {
-    "hash": "d9546cb1db8a8b33",
+    "hash": "5b7d05fc29f22ae8",
     "engine": "gemini_studio",
-    "durationSec": 55.92,
+    "durationSec": 54.05,
     "backdropStyle": "solemn_dark",
     "beatHashes": {
       "b1": {
-        "hash": "b7d385c0c731",
+        "hash": "aec848043ce0",
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "c3771a211fc4",
+        "hash": "cba1989f811d",
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "9aed986d021e",
+        "hash": "eeb80726d4e0",
         "engine": "gemini_studio"
       },
       "b4": {
-        "hash": "b65d4954e8a3",
+        "hash": "c01c38f6e8fb",
         "engine": "gemini_studio"
       }
     },
@@ -9949,7 +9949,7 @@
         "id": "b1",
         "label": "Coarse Cotton & Broken Blue Ink",
         "startSec": 0,
-        "endSec": 10.85,
+        "endSec": 10.59,
         "scale": 2.15,
         "originX": 44,
         "originY": 48,
@@ -9959,8 +9959,8 @@
       {
         "id": "b2",
         "label": "23 November 1939 · Occupied Poland",
-        "startSec": 12.65,
-        "endSec": 28.64,
+        "startSec": 12.39,
+        "endSec": 28.02,
         "scale": 2.25,
         "originX": 54,
         "originY": 36,
@@ -9970,8 +9970,8 @@
       {
         "id": "b3",
         "label": "Isolation on Everyday Streets",
-        "startSec": 30.54,
-        "endSec": 43.92,
+        "startSec": 29.92,
+        "endSec": 42.5,
         "scale": 2.05,
         "originX": 38,
         "originY": 56,
@@ -9981,8 +9981,8 @@
       {
         "id": "b4",
         "label": "An Unrecorded Wearer",
-        "startSec": 45.92,
-        "endSec": 54.42,
+        "startSec": 44.5,
+        "endSec": 52.53,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -9992,25 +9992,25 @@
     ]
   },
   "shoah_04": {
-    "hash": "885fef9db4bf34ea",
+    "hash": "7a05054d902bf95e",
     "engine": "gemini_studio",
-    "durationSec": 57.18,
+    "durationSec": 56.92,
     "backdropStyle": "solemn_dark",
     "beatHashes": {
       "b1": {
-        "hash": "832ed3b43583",
+        "hash": "8131d4bf9356",
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "5c7b1d15fe30",
+        "hash": "2d31b95a2aa9",
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "fab5d2e936a5",
+        "hash": "9a95926f4705",
         "engine": "gemini_studio"
       },
       "b4": {
-        "hash": "469e921cf6d5",
+        "hash": "04fb8502c73c",
         "engine": "gemini_studio"
       }
     },
@@ -10019,7 +10019,7 @@
         "id": "b1",
         "label": "Open Lid & Warped Cases",
         "startSec": 0,
-        "endSec": 10.32,
+        "endSec": 10.08,
         "scale": 2.15,
         "originX": 56,
         "originY": 42,
@@ -10029,8 +10029,8 @@
       {
         "id": "b2",
         "label": "Writers & Teachers Under Siege",
-        "startSec": 12.12,
-        "endSec": 27.26,
+        "startSec": 11.88,
+        "endSec": 26.62,
         "scale": 2.2,
         "originX": 26,
         "originY": 58,
@@ -10040,8 +10040,8 @@
       {
         "id": "b3",
         "label": "Three Survivors · 1946 & 1950",
-        "startSec": 29.16,
-        "endSec": 46.96,
+        "startSec": 28.52,
+        "endSec": 47.06,
         "scale": 2.15,
         "originX": 78,
         "originY": 52,
@@ -10051,8 +10051,8 @@
       {
         "id": "b4",
         "label": "Testimony Outliving Ruins",
-        "startSec": 48.96,
-        "endSec": 55.68,
+        "startSec": 49.06,
+        "endSec": 55.4,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -10062,25 +10062,25 @@
     ]
   },
   "shoah_05": {
-    "hash": "89ff3afbf2e5b543",
+    "hash": "312ab9d7e9c2171d",
     "engine": "gemini_studio",
-    "durationSec": 56.27,
+    "durationSec": 53.88,
     "backdropStyle": "solemn_dark",
     "beatHashes": {
       "b1": {
-        "hash": "46bbb8675888",
+        "hash": "e89a6c14ba11",
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "032cb394df42",
+        "hash": "eb07f8994911",
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "a271747d4412",
+        "hash": "41ea8b3c1ce0",
         "engine": "gemini_studio"
       },
       "b4": {
-        "hash": "02ad8b0f777f",
+        "hash": "6521f41aa109",
         "engine": "gemini_studio"
       }
     },
@@ -10089,7 +10089,7 @@
         "id": "b1",
         "label": "Two Police Messages · 11 January 1943",
         "startSec": 0,
-        "endSec": 12.27,
+        "endSec": 12.38,
         "scale": 2.2,
         "originX": 52,
         "originY": 26,
@@ -10099,8 +10099,8 @@
       {
         "id": "b2",
         "label": "Fortnightly Tally · 31 December 1942",
-        "startSec": 14.07,
-        "endSec": 30.82,
+        "startSec": 14.18,
+        "endSec": 29.3,
         "scale": 2.35,
         "originX": 46,
         "originY": 82,
@@ -10110,8 +10110,8 @@
       {
         "id": "b3",
         "label": "Filed Unrecognised Until 2000",
-        "startSec": 32.82,
-        "endSec": 47.06,
+        "startSec": 31.3,
+        "endSec": 44.81,
         "scale": 2.15,
         "originX": 52,
         "originY": 56,
@@ -10121,8 +10121,8 @@
       {
         "id": "b4",
         "label": "Perpetrators’ Own Figures",
-        "startSec": 48.86,
-        "endSec": 54.77,
+        "startSec": 46.61,
+        "endSec": 52.36,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -14213,25 +14213,25 @@
     ]
   },
   "ks2lhd_05": {
-    "hash": "2748395196ae233e",
+    "hash": "df060f6f65153910",
     "engine": "gemini_studio",
-    "durationSec": 49.94,
+    "durationSec": 49.9,
     "backdropStyle": "solemn_dark",
     "beatHashes": {
       "b1": {
-        "hash": "73058653207e",
+        "hash": "f54b8f1957f9",
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "34ea33bc7815",
+        "hash": "5f3379298b14",
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "d5e6916745c5",
+        "hash": "72154b023217",
         "engine": "gemini_studio"
       },
       "b4": {
-        "hash": "f9c379eadfcc",
+        "hash": "507d171a151e",
         "engine": "gemini_studio"
       }
     },
@@ -14240,7 +14240,7 @@
         "id": "b1",
         "label": "Carved Timber · November 1916",
         "startSec": 0,
-        "endSec": 12.75,
+        "endSec": 12.73,
         "scale": 2.25,
         "originX": 54,
         "originY": 22,
@@ -14250,8 +14250,8 @@
       {
         "id": "b2",
         "label": "Words From Fellow Comrades",
-        "startSec": 14.35,
-        "endSec": 24.74,
+        "startSec": 14.33,
+        "endSec": 24.82,
         "scale": 2.25,
         "originX": 58,
         "originY": 75,
@@ -14261,8 +14261,8 @@
       {
         "id": "b3",
         "label": "Brought Home From France",
-        "startSec": 26.54,
-        "endSec": 38.78,
+        "startSec": 26.62,
+        "endSec": 38.71,
         "scale": 2.2,
         "originX": 54,
         "originY": 67,
@@ -14272,8 +14272,8 @@
       {
         "id": "b4",
         "label": "Every Name Has a Story",
-        "startSec": 40.48,
-        "endSec": 48.54,
+        "startSec": 40.41,
+        "endSec": 48.48,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -22925,21 +22925,21 @@
     ]
   },
   "ba_02": {
-    "hash": "ad2e86b88b443f9d",
+    "hash": "c5421af9f16c8c10",
     "engine": "gemini_studio",
-    "durationSec": 60.47,
+    "durationSec": 56.52,
     "backdropStyle": "parchment_blend",
     "beatHashes": {
       "b1": {
-        "hash": "42017f027456",
+        "hash": "240dbe3031dc",
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "e681f2450b8e",
+        "hash": "5e488f09ab1a",
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "a6332a0c740e",
+        "hash": "dab7bd6b8990",
         "engine": "gemini_studio"
       }
     },
@@ -22948,7 +22948,7 @@
         "id": "b1",
         "label": "African Banjo & Gourd Drum",
         "startSec": 0,
-        "endSec": 20.41,
+        "endSec": 18.76,
         "scale": 2.1,
         "originX": 83,
         "originY": 66,
@@ -22958,8 +22958,8 @@
       {
         "id": "b2",
         "label": "Headwraps & Community Dress",
-        "startSec": 21.31,
-        "endSec": 37.99,
+        "startSec": 19.66,
+        "endSec": 35.19,
         "scale": 1.85,
         "originX": 30,
         "originY": 50,
@@ -22969,8 +22969,8 @@
       {
         "id": "b3",
         "label": "Reading a Planter’s Gaze",
-        "startSec": 38.89,
-        "endSec": 59.55,
+        "startSec": 36.09,
+        "endSec": 55.6,
         "scale": 1.08,
         "originX": 50,
         "originY": 50,
@@ -23145,21 +23145,21 @@
     ]
   },
   "ba_06": {
-    "hash": "aad0bf5f019f5c9e",
+    "hash": "a4aeee16b1e3d482",
     "engine": "gemini_studio",
-    "durationSec": 58.44,
+    "durationSec": 59.48,
     "backdropStyle": "parchment_blend",
     "beatHashes": {
       "b1": {
-        "hash": "eaf02d281119",
+        "hash": "fd874f27b230",
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "9b3546c4291e",
+        "hash": "e5d81d3c3776",
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "d588c4d3bf00",
+        "hash": "9a4b6fa9da45",
         "engine": "gemini_studio"
       }
     },
@@ -23168,7 +23168,7 @@
         "id": "b1",
         "label": "One Name in Faded Ink",
         "startSec": 0,
-        "endSec": 20.03,
+        "endSec": 20.62,
         "scale": 1.95,
         "originX": 43,
         "originY": 33,
@@ -23178,8 +23178,8 @@
       {
         "id": "b2",
         "label": "Carleton’s Evacuation Order",
-        "startSec": 20.88,
-        "endSec": 37.61,
+        "startSec": 21.47,
+        "endSec": 37.82,
         "scale": 1.7,
         "originX": 50,
         "originY": 68,
@@ -23189,8 +23189,8 @@
       {
         "id": "b3",
         "label": "Freedom Beyond Treaties",
-        "startSec": 38.46,
-        "endSec": 57.57,
+        "startSec": 38.67,
+        "endSec": 58.61,
         "scale": 1.08,
         "originX": 50,
         "originY": 50,
@@ -23365,21 +23365,21 @@
     ]
   },
   "lhd_04": {
-    "hash": "7d947e9b3612b35e",
+    "hash": "6c337f4ee1d4658d",
     "engine": "gemini_studio",
-    "durationSec": 30.84,
+    "durationSec": 31.24,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
-        "hash": "344f3d5cd877",
+        "hash": "dc74ab6d1930",
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "cf33c7681c53",
+        "hash": "b62f47babbe8",
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "1eb4a2680d28",
+        "hash": "54ab573ef909",
         "engine": "gemini_studio"
       }
     },
@@ -23388,7 +23388,7 @@
         "id": "b1",
         "label": "Shattered Brick Terraces",
         "startSec": 0,
-        "endSec": 9.39,
+        "endSec": 9.49,
         "scale": 1.52,
         "originX": 50,
         "originY": 52,
@@ -23398,8 +23398,8 @@
       {
         "id": "b2",
         "label": "Civil Defence Crews",
-        "startSec": 10.14,
-        "endSec": 19.46,
+        "startSec": 10.24,
+        "endSec": 19.39,
         "scale": 1.48,
         "originX": 38,
         "originY": 62,
@@ -23409,8 +23409,8 @@
       {
         "id": "b3",
         "label": "Shared Survival",
-        "startSec": 20.21,
-        "endSec": 30.07,
+        "startSec": 20.14,
+        "endSec": 30.47,
         "scale": 1.05,
         "originX": 50,
         "originY": 50,

@@ -56,7 +56,7 @@
       "eraBadge": "1950–1975",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/aqa_conflict_asia/unit_cover_conflict_asia.jpg",
       "objectPosition": "44% 62%",
       "startScale": 2.02,
@@ -73,7 +73,7 @@
       "eraBadge": "EAST ASIA • 1950–1975",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume",
       "image": "/images/aqa_conflict_asia/unit_cover_conflict_asia.jpg",
       "objectPosition": "50% 48%",
       "scale": 1.04,
@@ -90,7 +90,7 @@
       "eraBadge": "KOREA • 1949–1950",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas across Asian Cold War alignments, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas across Asian Cold War alignments, steady warm broadcast volume",
       "image": "/images/aqa_conflict_asia/maps/aqa_asia_map_1_korea_1950_53.webp",
       "cutMode": "crossfade",
       "pauseAfterSec": 0.72,
@@ -110,7 +110,7 @@
       "eraBadge": "YALU TO DMZ • 1950–1953",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, inquisitive British female archivist tracing Chinese intervention and armistice stalemate, steady normal broadcast volume, zero whispering",
+      "style": "crisp, inquisitive British female archivist tracing Chinese intervention and armistice stalemate, steady normal broadcast volume",
       "image": "/images/aqa_conflict_asia/l03_banner_chosin_reservoir_1950.jpg",
       "compareImages": [
         {
@@ -136,7 +136,7 @@
       "eraBadge": "INDOCHINA • 1954–1960",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, measured British documentary narrator linking French defeat to American entanglement, steady normal broadcast volume, zero whispering",
+      "style": "crisp, measured British documentary narrator linking French defeat to American entanglement, steady normal broadcast volume",
       "image": "/images/aqa_conflict_asia/maps/aqa_asia_map_2_vietnam_1954_75.webp",
       "cutMode": "hard",
       "pauseAfterSec": 0.1,
@@ -156,7 +156,7 @@
       "eraBadge": "ESCALATION • 1963–1965",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "urgent, incisive British female archivist pairing Washington legislation with Da Nang beach landings, steady normal broadcast volume, zero whispering",
+      "style": "urgent, incisive British female archivist pairing Washington legislation with Da Nang beach landings, steady normal broadcast volume",
       "image": "/images/aqa_conflict_asia/l06_b5_marines_danang_1965.jpg",
       "compareImages": [
         {
@@ -182,7 +182,7 @@
       "eraBadge": "ATTRITION • 1965–1968",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "sharp, probing British documentary narrator contrasting subterranean guerrilla tactics with air mobility, steady warm broadcast volume, zero whispering",
+      "style": "sharp, probing British documentary narrator contrasting subterranean guerrilla tactics with air mobility, steady warm broadcast volume",
       "image": "/images/aqa_conflict_asia/l07_b3_huey_air_cavalry_1966.jpg",
       "compareImages": [
         {
@@ -207,7 +207,7 @@
       "eraBadge": "TURNING POINT • 1968",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "focused, analytical British female archivist tracing the shock of Tet 1968 on American public confidence, steady normal broadcast volume, zero whispering",
+      "style": "focused, analytical British female archivist tracing the shock of Tet 1968 on American public confidence, steady normal broadcast volume",
       "image": "/images/aqa_conflict_asia/l08_s1_tet_saigon_embassy_1968.jpg",
       "compareImages": [
         {
@@ -232,7 +232,7 @@
       "eraBadge": "ENDGAME • 1969–1972",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "grave, steady British documentary narrator weighing Nixon’s withdrawal strategy against widened bombing and diplomacy, steady broadcast volume, zero whispering",
+      "style": "grave, steady British documentary narrator weighing Nixon’s withdrawal strategy against widened bombing and diplomacy, steady broadcast volume",
       "image": "/images/aqa_conflict_asia/l09_b1_nixon_kissinger_strategy.jpg",
       "compareImages": [
         {
@@ -256,7 +256,7 @@
       "eraBadge": "HOME FRONT & COST • 1968–1971",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely solemn British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "calm, measured, focused, intensely solemn British female archivist slowing down over near-silence, clear steady broadcast volume",
       "image": "/images/aqa_conflict_asia/l10_b4_kent_state_scranton_map_1970.jpg",
       "fit": "contain",
       "objectPosition": "50% 50%",
@@ -276,7 +276,7 @@
       "eraBadge": "1950–1975 • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/aqa_conflict_asia/l12_b4_saigon_evacuation_1975.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.48,

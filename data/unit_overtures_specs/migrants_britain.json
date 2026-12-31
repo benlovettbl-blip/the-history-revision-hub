@@ -66,7 +66,7 @@
       "eraBadge": "c800–PRESENT",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg",
       "objectPosition": "86% 40%",
       "startScale": 2.05,
@@ -82,7 +82,7 @@
       "eraBadge": "LONDON • 1616",
       "speaker": "Evidence Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female historian jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "style": "warm, sharp British female historian jumping in with lively conviction, clear steady broadcast volume",
       "image": "/images/migrants_britain/l05_banner_visscher_london_bridge_1616.jpg",
       "objectPosition": "52% 48%",
       "scale": 1.04,
@@ -99,7 +99,7 @@
       "eraBadge": "MEDIEVAL TO MODERN • c800–PRESENT",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas across centuries, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas across centuries, steady warm broadcast volume",
       "image": "/images/migrants_britain/l01_banner_gokstad_viking_ship.jpg",
       "objectPosition": "46% 48%",
       "startScale": 1.06,
@@ -117,7 +117,7 @@
       "eraBadge": "MEDIEVAL • c800–1290",
       "speaker": "Evidence Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, inquisitive British female historian contrasting craftsmanship with medieval persecution, steady normal broadcast volume, zero whispering",
+      "style": "crisp, inquisitive British female historian contrasting craftsmanship with medieval persecution, steady normal broadcast volume",
       "image": "/images/migrants_britain/l02_src_b_cliffords_tower_york.jpg",
       "compareImages": [
         {
@@ -143,7 +143,7 @@
       "eraBadge": "EARLY MODERN • c1500–1700",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, urgent British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
+      "style": "crisp, urgent British documentary narrator with rising momentum, steady normal broadcast volume",
       "image": "/images/migrants_britain/l05_b1_st_bartholomew_massacre_dubois.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.06,
@@ -160,7 +160,7 @@
       "eraBadge": "EARLY MODERN • 1626–1745",
       "speaker": "Evidence Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, punchy British female historian highlighting skilled craftsmanship and land engineering, steady normal broadcast volume, zero whispering",
+      "style": "sharp, punchy British female historian highlighting skilled craftsmanship and land engineering, steady normal broadcast volume",
       "image": "/images/migrants_britain/l08_b4_spitalfields_rococo_silk_1745.jpg",
       "compareImages": [
         {
@@ -185,7 +185,7 @@
       "eraBadge": "18th & 19th CENTURY • c1700–1900",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator spotlighting overlooked human voices, steady normal broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator spotlighting overlooked human voices, steady normal broadcast volume",
       "image": "/images/migrants_britain/l09_b2_ignatius_sancho_letters_1784.jpg",
       "compareImages": [
         {
@@ -211,7 +211,7 @@
       "eraBadge": "MODERN BRITAIN • 1938–1948",
       "speaker": "Evidence Lens",
       "voiceKey": "female_historian",
-      "style": "focused, insistent British female historian contrasting wartime flight with post-war arrival, brisk clarity, steady normal broadcast volume, zero whispering",
+      "style": "focused, insistent British female historian contrasting wartime flight with post-war arrival, brisk clarity, steady normal broadcast volume",
       "image": "/images/migrants_britain/l13_src_c_empire_windrush_passenger_list_1948.jpg",
       "compareImages": [
         {
@@ -237,7 +237,7 @@
       "eraBadge": "POST-WAR BRITAIN • 1950s–1978",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, vivid British documentary narrator tracing public service and anti-racist struggle, steady energetic broadcast volume, zero whispering",
+      "style": "commanding, vivid British documentary narrator tracing public service and anti-racist struggle, steady energetic broadcast volume",
       "image": "/images/migrants_britain/l14_b1_london_transport_putney_garage_1966.jpg",
       "compareImages": [
         {
@@ -262,7 +262,7 @@
       "eraBadge": "NOTTING HILL • c1948–1970",
       "speaker": "Evidence Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female historian slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female historian slowing down over near-silence, clear steady broadcast volume",
       "image": "/images/migrants_britain/l20_src_a_mangrove_nine_tna_evidence_photo.jpg",
       "objectPosition": "50% 45%",
       "startScale": 1.02,
@@ -281,7 +281,7 @@
       "eraBadge": "c800–PRESENT • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/migrants_britain/l12_src_d_brick_lane_synagogue_mosque.jpg",
       "objectPosition": "45% 48%",
       "startScale": 1.58,

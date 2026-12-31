@@ -61,7 +61,7 @@
       "eraBadge": "753 BC • LEGEND",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/ocr_ancient/rome_cover_capitoline_wolf.jpg",
       "objectPosition": "34% 40%",
       "startScale": 2.04,
@@ -78,7 +78,7 @@
       "eraBadge": "EVIDENCE DEBATE",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady broadcast volume",
       "image": "/images/ocr_ancient/rome_cover_capitoline_wolf.jpg",
       "objectPosition": "50% 48%",
       "scale": 1.04,
@@ -94,7 +94,7 @@
       "eraBadge": "ORIGINS • c1000–616 BC",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas across early Latium, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas across early Latium, steady warm broadcast volume",
       "image": "/images/ocr_ancient/rome_palatine_huts.jpg",
       "compareImages": [
         {
@@ -120,7 +120,7 @@
       "eraBadge": "PRISCUS • 616–579 BC",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, incisive British female archivist tracing Rome’s urban leap, brisk clarity, steady normal broadcast volume, zero whispering",
+      "style": "crisp, incisive British female archivist tracing Rome’s urban leap, brisk clarity, steady normal broadcast volume",
       "image": "/images/ocr_ancient/rome_cloaca_maxima.jpg",
       "compareImages": [
         {
@@ -145,7 +145,7 @@
       "eraBadge": "REFORM • 578–535 BC",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, energetic British documentary narrator comparing legend with Etruscan frescoes, steady normal broadcast volume, zero whispering",
+      "style": "crisp, energetic British documentary narrator comparing legend with Etruscan frescoes, steady normal broadcast volume",
       "image": "/images/ocr_ancient/rome_servian_wall.jpg",
       "compareImages": [
         {
@@ -170,7 +170,7 @@
       "eraBadge": "SUPERBUS • 534–509 BC",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, probing British female archivist testing royal tyranny against archaic inscriptions, steady normal broadcast volume, zero whispering",
+      "style": "sharp, probing British female archivist testing royal tyranny against archaic inscriptions, steady normal broadcast volume",
       "image": "/images/ocr_foundations_of_rome/cinema/c06_lapis_niger_cippus.jpg",
       "compareImages": [
         {
@@ -197,7 +197,7 @@
       "eraBadge": "REPUBLIC • 509 BC",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "urgent, commanding British documentary narrator marking the fall of monarchy, steady normal broadcast volume, zero whispering",
+      "style": "urgent, commanding British documentary narrator marking the fall of monarchy, steady normal broadcast volume",
       "image": "/images/ocr_ancient/rome_temple_saturn.jpg",
       "compareImages": [
         {
@@ -223,7 +223,7 @@
       "eraBadge": "DEFENCE • 509–493 BC",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "focused, dramatic British female archivist pairing epic legend with stone proof, steady normal broadcast volume, zero whispering",
+      "style": "focused, dramatic British female archivist pairing epic legend with stone proof, steady normal broadcast volume",
       "image": "/images/ocr_ancient/rome_lapis_satricanus.jpg",
       "compareImages": [
         {
@@ -250,7 +250,7 @@
       "eraBadge": "SECESSION • 494–471 BC",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, vivid British documentary narrator capturing the plebeian strike, steady energetic broadcast volume, zero whispering",
+      "style": "commanding, vivid British documentary narrator capturing the plebeian strike, steady energetic broadcast volume",
       "image": "/images/ocr_foundations_of_rome/cinema/c10_secessio_plebis.jpg",
       "objectPosition": "50% 50%",
       "startScale": 1.04,
@@ -269,7 +269,7 @@
       "eraBadge": "LAW & CONFLICT • 462–440 BC",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female archivist slowing down into the reckoning over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female archivist slowing down into the reckoning over near-silence, clear steady broadcast volume",
       "image": "/images/ocr_foundations_of_rome/cinema/c12_bronze_law_tablet.jpg",
       "fit": "contain",
       "objectPosition": "50% 50%",
@@ -289,7 +289,7 @@
       "eraBadge": "753–440 BC • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/ocr_ancient/rome_rostra_forum.jpg",
       "objectPosition": "50% 54%",
       "startScale": 1.56,

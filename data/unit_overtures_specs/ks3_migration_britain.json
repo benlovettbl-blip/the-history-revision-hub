@@ -75,7 +75,7 @@
       "eraBadge": "ROMAN BRITAIN • AD 43–250",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator opening with quiet wonder, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with measured wonder, steady warm broadcast volume",
       "image": "/images/upgraded/ks2-ancient/romans_l4_banner_hadrians_wall_steel_rigg.jpg",
       "objectPosition": "38% 42%",
       "startScale": 1.48,
@@ -92,7 +92,7 @@
       "eraBadge": "AD 43–1066",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
-      "style": "bright, curious British female curator comparing clues across centuries, steady warm broadcast volume, zero whispering",
+      "style": "bright, curious British female curator comparing clues across centuries, steady warm broadcast volume",
       "image": "/images/upgraded/ks2-ancient/romans_l4_blk1_vindolanda_ruins.jpg",
       "compareImages": [
         {
@@ -116,7 +116,7 @@
       "eraBadge": "ROUTES INTO BRITAIN • AD 43–1905",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "sweeping, poised British documentary narrator widening the map clearly, steady warm broadcast volume, zero whispering",
+      "style": "sweeping, poised British documentary narrator widening the map clearly, steady warm broadcast volume",
       "image": "/images/ks3_migration_britain/maps/kmb_era_atlas_migration_britain_43_1905.svg",
       "objectPosition": "50% 50%",
       "fit": "contain",
@@ -133,7 +133,7 @@
       "eraBadge": "MEDIEVAL ENGLAND • 1066–1500",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, balanced British female curator highlighting stark medieval contrast, steady warm broadcast volume, zero whispering",
+      "style": "sharp, balanced British female curator highlighting stark medieval contrast, steady warm broadcast volume",
       "image": "/images/migrants_britain/l02_banner_jews_house_lincoln.jpg",
       "compareImages": [
         {
@@ -157,7 +157,7 @@
       "eraBadge": "TUDOR & STUART REFUGE • 1500–1700",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "measured, empathetic British documentary narrator marking persecution clearly, steady warm broadcast volume, zero whispering",
+      "style": "measured, empathetic British documentary narrator marking persecution clearly, steady warm broadcast volume",
       "image": "/images/migrants_britain/l08_b1_revocation_edict_nantes_1685.jpg",
       "objectPosition": "64% 52%",
       "startScale": 1.08,
@@ -174,7 +174,7 @@
       "eraBadge": "CRAFT & SKILL • 1565–1745",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
-      "style": "warm, appreciative British female curator spotlighting craft and beauty, steady warm broadcast volume, zero whispering",
+      "style": "warm, appreciative British female curator spotlighting craft and beauty, steady warm broadcast volume",
       "image": "/images/migrants_britain/l06_b1_strangers_hall_norwich.jpg",
       "compareImages": [
         {
@@ -198,7 +198,7 @@
       "eraBadge": "GEORGIAN BRITAIN • 1700–1850",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, clear British documentary narrator linking empire wealth and human voices, steady warm broadcast volume, zero whispering",
+      "style": "commanding, clear British documentary narrator linking empire wealth and human voices, steady warm broadcast volume",
       "image": "/images/migrants_britain/l05_b3_east_india_house_london.jpg",
       "objectPosition": "50% 50%",
       "startScale": 1.06,
@@ -216,7 +216,7 @@
       "eraBadge": "SANCHO & EQUIANO • 1772–1807",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
-      "style": "poised, resonant British female curator highlighting printed defiance, steady warm broadcast volume, zero whispering",
+      "style": "poised, resonant British female curator highlighting printed defiance, steady warm broadcast volume",
       "image": "/images/migrants_britain/l09_b2_ignatius_sancho_letters_1784.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.06,
@@ -233,7 +233,7 @@
       "eraBadge": "VICTORIAN BRITAIN • 1845–1902",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "urgent, dignified British documentary narrator balancing mass arrival and community aid, steady warm broadcast volume, zero whispering",
+      "style": "urgent, dignified British documentary narrator balancing mass arrival and community aid, steady warm broadcast volume",
       "image": "/images/aqa_migration_empires/l12_banner_albert_dock_liverpool.jpg",
       "compareImages": [
         {
@@ -257,7 +257,7 @@
       "eraBadge": "ALIENS ACT • 1905",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
-      "style": "quietly reflective, unhurried British female curator marking the Act III turn clearly, steady warm broadcast volume, zero whispering",
+      "style": "clearly reflective, unhurried British female curator marking the Act III turn clearly, steady warm broadcast volume",
       "image": "/images/migrants_britain/l12_banner_petticoat_lane_market_archival.jpg",
       "objectPosition": "52% 52%",
       "scale": 1.14,
@@ -274,7 +274,7 @@
       "eraBadge": "AD 43–1905 → 1948",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "warm, resonant British documentary narrator landing the final open debate question cleanly, steady warm broadcast volume, zero whispering",
+      "style": "warm, resonant British documentary narrator landing the final open debate question cleanly, steady warm broadcast volume",
       "image": "/images/migrants_britain/l12_src_d_brick_lane_synagogue_mosque.jpg",
       "objectPosition": "48% 46%",
       "scale": 1.04,

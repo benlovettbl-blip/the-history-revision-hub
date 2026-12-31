@@ -56,7 +56,7 @@
       "eraBadge": "THE FRONTIER MYTH • 1872",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/american_west/l02_banner_american_progress.jpg",
       "objectPosition": "64% 52%",
       "startScale": 2.06,
@@ -73,7 +73,7 @@
       "eraBadge": "PLAINS HOMELANDS • c1835–c1895",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume",
       "image": "/images/american_west/l02_banner_american_progress.jpg",
       "objectPosition": "50% 50%",
       "scale": 1.04,
@@ -89,7 +89,7 @@
       "eraBadge": "INDIGENOUS PLAINS • c1835",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas across grasslands and nations, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas across grasslands and nations, steady warm broadcast volume",
       "image": "/images/american_west/l04_p1_catlin_plains_council.jpg",
       "objectPosition": "50% 52%",
       "startScale": 1.05,
@@ -107,7 +107,7 @@
       "eraBadge": "MIGRATION • 1836–51",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, incisive British female archivist tracing early trails and treaty pressures at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "style": "crisp, incisive British female archivist tracing early trails and treaty pressures at a brisk engaging pace, steady normal broadcast volume",
       "image": "/images/american_west/l02_p3_mormon_wagon_train.png",
       "compareImages": [
         {
@@ -134,7 +134,7 @@
       "eraBadge": "DEVELOPMENT • 1862–69",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
+      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume",
       "image": "/images/american_west/l05_p1_chinese_railroad_workers.jpg",
       "compareImages": [
         {
@@ -160,7 +160,7 @@
       "eraBadge": "FARMING • 1865–84",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, punchy British female archivist contrasting stubborn survival with barbed-wire enclosure, steady normal broadcast volume, zero whispering",
+      "style": "sharp, punchy British female archivist contrasting stubborn survival with barbed-wire enclosure, steady normal broadcast volume",
       "image": "/images/american_west/l05_p3_windmill_sod_farm.jpg",
       "compareImages": [
         {
@@ -186,7 +186,7 @@
       "eraBadge": "RANCHING & ORDER • 1866–81",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "urgent, commanding British documentary narrator charting booming cow towns and contested frontier law, steady normal broadcast volume, zero whispering",
+      "style": "urgent, commanding British documentary narrator charting booming cow towns and contested frontier law, steady normal broadcast volume",
       "image": "/images/american_west/l06_banner_cowboys_roundup.jpg",
       "compareImages": [
         {
@@ -211,7 +211,7 @@
       "eraBadge": "PLAINS RESISTANCE • 1874–76",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "focused, resolute British female archivist juxtaposing Custer’s invasion column with Indigenous visual testimony, brisk clarity, steady normal broadcast volume, zero whispering",
+      "style": "focused, resolute British female archivist juxtaposing Custer’s invasion column with Indigenous visual testimony, brisk clarity, steady normal broadcast volume",
       "image": "/images/american_west/l11_banner_amos_bad_heart_bull_warriors.jpg",
       "compareImages": [
         {
@@ -237,7 +237,7 @@
       "eraBadge": "CONQUEST • 1878–87",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, sober British documentary narrator facing the industrial destruction of the herds and forced schooling, steady energetic broadcast volume, zero whispering",
+      "style": "commanding, sober British documentary narrator facing the industrial destruction of the herds and forced schooling, steady energetic broadcast volume",
       "image": "/images/american_west/l12_banner_buffalo_skulls_pile.jpg",
       "compareImages": [
         {
@@ -263,7 +263,7 @@
       "eraBadge": "ČHAŊKPÉ ÓPI • DEC 1890",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely solemn British female archivist slowing down over near-silence with quiet dignity, clear steady broadcast volume, zero whispering",
+      "style": "calm, measured, focused, intensely solemn British female archivist slowing down over near-silence with measured dignity, clear steady broadcast volume",
       "image": "/images/american_west/l11_p3_wounded_knee_site_church.jpg",
       "fit": "contain",
       "objectPosition": "50% 50%",
@@ -283,7 +283,7 @@
       "eraBadge": "c1835–c1895 • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/american_west/unit_cover_promontory_1869.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.56,

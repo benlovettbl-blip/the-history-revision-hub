@@ -56,7 +56,7 @@
       "eraBadge": "CALAIS • JUN 1520",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/henry_viii_ministers/unit_cover_field_of_cloth_of_gold_1520.jpg",
       "objectPosition": "25% 74%",
       "startScale": 2.08,
@@ -73,7 +73,7 @@
       "eraBadge": "TUDOR CROWN • 1509–40",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume",
       "image": "/images/henry_viii_ministers/unit_cover_field_of_cloth_of_gold_1520.jpg",
       "objectPosition": "50% 48%",
       "scale": 1.04,
@@ -89,7 +89,7 @@
       "eraBadge": "1509–1540",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas across three decades, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas across three decades, steady warm broadcast volume",
       "image": "/images/henry_viii_ministers/l03_banner_embarkation_dover_1520.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.05,
@@ -106,7 +106,7 @@
       "eraBadge": "ACCESSION • 1509–24",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, incisive British female archivist tracing early Tudor delegation at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "style": "crisp, incisive British female archivist tracing early Tudor delegation at a brisk engaging pace, steady normal broadcast volume",
       "image": "/images/henry_viii_ministers/ki_cardinal_wolsey_portrait.jpg",
       "compareImages": [
         {
@@ -133,7 +133,7 @@
       "eraBadge": "REFORM & CRISIS • 1515–25",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
+      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume",
       "image": "/images/henry_viii_ministers/l03_src_b_battle_of_pavia_1525.jpg",
       "compareImages": [
         {
@@ -160,7 +160,7 @@
       "eraBadge": "ANNULMENT • 1527–29",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, dramatic British female archivist highlighting the annulment trap, steady normal broadcast volume, zero whispering",
+      "style": "sharp, dramatic British female archivist highlighting the annulment trap, steady normal broadcast volume",
       "image": "/images/henry_viii_ministers/l04_b2_henry_love_letter_anne_boleyn.jpg",
       "compareImages": [
         {
@@ -187,7 +187,7 @@
       "eraBadge": "SUPREMACY • 1529–34",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "urgent, commanding British documentary narrator accelerating into constitutional revolution, steady normal broadcast volume, zero whispering",
+      "style": "urgent, commanding British documentary narrator accelerating into constitutional revolution, steady normal broadcast volume",
       "image": "/images/henry_viii_ministers/ki_thomas_cromwell_holbein_frick.jpg",
       "compareImages": [
         {
@@ -214,7 +214,7 @@
       "eraBadge": "REFORMATION • 1535–39",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "focused, insistent British female archivist contrasting administrative machinery with court bloodshed, brisk clarity, steady normal broadcast volume, zero whispering",
+      "style": "focused, insistent British female archivist contrasting administrative machinery with court bloodshed, brisk clarity, steady normal broadcast volume",
       "image": "/images/henry_viii_ministers/l10_b5_great_bible_frontispiece_1539.jpg",
       "compareImages": [
         {
@@ -241,7 +241,7 @@
       "eraBadge": "DISSOLUTION • 1536–40",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, vivid British documentary narrator sweeping across northern England, steady energetic broadcast volume, zero whispering",
+      "style": "commanding, vivid British documentary narrator sweeping across northern England, steady energetic broadcast volume",
       "image": "/images/henry_viii_ministers/l12_b3_pontefract_castle_keirincx.jpg",
       "compareImages": [
         {
@@ -266,7 +266,7 @@
       "eraBadge": "THE FALL • 1540",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female archivist slowing down into the reckoning over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female archivist slowing down into the reckoning over near-silence, clear steady broadcast volume",
       "image": "/images/henry_viii_ministers/ki_duke_of_norfolk_holbein.jpg",
       "fit": "contain",
       "objectPosition": "50% 28%",
@@ -286,7 +286,7 @@
       "eraBadge": "1509–1540 • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/henry_viii_ministers/ki_henry_viii_holbein_thyssen.jpg",
       "fit": "contain",
       "objectPosition": "50% 36%",

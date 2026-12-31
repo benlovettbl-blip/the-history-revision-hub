@@ -56,7 +56,7 @@
       "eraBadge": "c1848–c1948",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/edexcel_medicine/kt3/med_kt3_l4_banner_liston_ether_1846.jpg",
       "objectPosition": "58% 35%",
       "startScale": 2.08,
@@ -72,7 +72,7 @@
       "eraBadge": "SURGERY • 1847–1860",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume",
       "image": "/images/edexcel_medicine/kt3/med_kt3_l4_banner_liston_ether_1846.jpg",
       "objectPosition": "52% 38%",
       "scale": 1.04,
@@ -89,7 +89,7 @@
       "eraBadge": "NURSING • 1854–1860s",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas with steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas with steady warm broadcast volume",
       "image": "/images/edexcel_medicine/kt3/med_kt3_l3_banner_nightingale_scutari_arrival.jpg",
       "compareImages": [
         {
@@ -113,7 +113,7 @@
       "eraBadge": "PUBLIC HEALTH • 1848–1854",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, incisive British female archivist uncovering scientific detective work in Victorian Soho, steady normal broadcast volume, zero whispering",
+      "style": "crisp, incisive British female archivist uncovering scientific detective work in Victorian Soho, steady normal broadcast volume",
       "image": "/images/aqa_health_people/l11_b5_john_snow_map_1854.jpg",
       "compareImages": [
         {
@@ -140,7 +140,7 @@
       "eraBadge": "GERM THEORY • 1861–1883",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, energetic British documentary narrator conveying laboratory breakthroughs with rising momentum, steady normal broadcast volume, zero whispering",
+      "style": "crisp, energetic British documentary narrator conveying laboratory breakthroughs with rising momentum, steady normal broadcast volume",
       "image": "/images/aqa_health_people/l10_banner_pasteur_lab.jpg",
       "compareImages": [
         {
@@ -166,7 +166,7 @@
       "eraBadge": "LISTER • 1865–1890s",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, poised British female archivist tracing surgical cleanliness and early chemical cures, steady normal broadcast volume, zero whispering",
+      "style": "sharp, poised British female archivist tracing surgical cleanliness and early chemical cures, steady normal broadcast volume",
       "image": "/images/aqa_health_people/l09_banner_lister_antiseptic.jpg",
       "compareImages": [
         {
@@ -193,7 +193,7 @@
       "eraBadge": "REFORM • 1858–1914",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "measured, authoritative British documentary narrator linking Victorian engineering to government reform, steady warm broadcast volume, zero whispering",
+      "style": "measured, authoritative British documentary narrator linking Victorian engineering to government reform, steady warm broadcast volume",
       "image": "/images/aqa_health_people/l12_banner_thames_embankment_sewer.jpg",
       "compareImages": [
         {
@@ -218,7 +218,7 @@
       "eraBadge": "FIRST WORLD WAR • 1914–18",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "grave, focused British female archivist contrasting battlefield urgency with pioneering surgical care, steady normal broadcast volume, zero whispering",
+      "style": "grave, focused British female archivist contrasting battlefield urgency with pioneering surgical care, steady normal broadcast volume",
       "image": "/images/edexcel_medicine/kt5/med_kt5_l56_banner_queens_hospital_sidcup_iwm3767.jpg",
       "compareImages": [
         {
@@ -243,7 +243,7 @@
       "eraBadge": "ANTIBIOTICS • 1928–1945",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, vivid British documentary narrator charting wartime laboratory teamwork and mass production, steady energetic broadcast volume, zero whispering",
+      "style": "commanding, vivid British documentary narrator charting wartime laboratory teamwork and mass production, steady energetic broadcast volume",
       "image": "/images/med_banner_kt4_4_penicillin_mass_prod.jpg",
       "compareImages": [
         {
@@ -269,7 +269,7 @@
       "eraBadge": "THE NHS • 1948",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence with quiet warmth, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female archivist slowing down over near-silence with measured warmth, clear steady broadcast volume",
       "image": "/images/upgraded/gcse-med-eee/med_banner_kt4_3_st_barts_ward_nurses.jpg",
       "objectPosition": "50% 44%",
       "startScale": 1.04,
@@ -288,7 +288,7 @@
       "eraBadge": "c1848–c1948 • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/edexcel_medicine/kt3/med_kt3_l3_banner_nightingale_scutari_arrival.jpg",
       "objectPosition": "50% 45%",
       "startScale": 1.48,

@@ -61,7 +61,7 @@
       "eraBadge": "c1170–PRESENT",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/aqa_power_people/l09_s1_peterloo_dreadful_scene.jpg",
       "objectPosition": "22% 28%",
       "startScale": 2.05,
@@ -77,7 +77,7 @@
       "eraBadge": "MANCHESTER • 1819",
       "speaker": "Evidence Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female historian jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "style": "warm, sharp British female historian jumping in with lively conviction, clear steady broadcast volume",
       "image": "/images/aqa_power_people/l09_s1_peterloo_dreadful_scene.jpg",
       "objectPosition": "50% 48%",
       "scale": 1.04,
@@ -94,7 +94,7 @@
       "eraBadge": "EIGHT CENTURIES • c1170–PRESENT",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas across centuries, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas across centuries, steady warm broadcast volume",
       "image": "/images/aqa_power_people/l09_banner_house_of_commons_1833.jpg",
       "objectPosition": "54% 48%",
       "startScale": 1.06,
@@ -111,7 +111,7 @@
       "eraBadge": "PART 1 • c1170–1381",
       "speaker": "Evidence Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, inquisitive British female historian contrasting baronial charters with popular rebellion, steady normal broadcast volume, zero whispering",
+      "style": "crisp, inquisitive British female historian contrasting baronial charters with popular rebellion, steady normal broadcast volume",
       "image": "/images/aqa_power_people/l02_b1_magna_carta_manuscript.jpg",
       "compareImages": [
         {
@@ -137,7 +137,7 @@
       "eraBadge": "PART 2 • 1536–1642",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, urgent British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
+      "style": "crisp, urgent British documentary narrator with rising momentum, steady normal broadcast volume",
       "image": "/images/aqa_power_people/l06_b2_charles_five_members.jpg",
       "objectPosition": "45% 48%",
       "startScale": 1.06,
@@ -155,7 +155,7 @@
       "eraBadge": "PART 2 • 1649–1783",
       "speaker": "Evidence Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, punchy British female historian linking English regicide to colonial revolt, steady normal broadcast volume, zero whispering",
+      "style": "sharp, punchy British female historian linking English regicide to colonial revolt, steady normal broadcast volume",
       "image": "/images/aqa_power_people/l07_s2_death_warrant_1649.jpg",
       "compareImages": [
         {
@@ -182,7 +182,7 @@
       "eraBadge": "PART 3 • 1787–1848",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator spotlighting moral testimony and mass democracy, steady normal broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator spotlighting moral testimony and mass democracy, steady normal broadcast volume",
       "image": "/images/aqa_power_people/l11_b3_mary_prince_cover_1831.jpg",
       "compareImages": [
         {
@@ -208,7 +208,7 @@
       "eraBadge": "PART 3 • 1834–1889",
       "speaker": "Evidence Lens",
       "voiceKey": "female_historian",
-      "style": "focused, insistent British female historian highlighting working-class solidarity, brisk clarity, steady normal broadcast volume, zero whispering",
+      "style": "focused, insistent British female historian highlighting working-class solidarity, brisk clarity, steady normal broadcast volume",
       "image": "/images/aqa_power_people/l12_b3_matchgirls_committee_1888.jpg",
       "objectPosition": "50% 42%",
       "startScale": 1.04,
@@ -226,7 +226,7 @@
       "eraBadge": "PART 4 • 1897–1928",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, vivid British documentary narrator tracing suffrage campaigning and state repression, steady energetic broadcast volume, zero whispering",
+      "style": "commanding, vivid British documentary narrator tracing suffrage campaigning and state repression, steady energetic broadcast volume",
       "image": "/images/aqa_power_people/l13_banner_wspu_banners_1910.jpg",
       "compareImages": [
         {
@@ -252,7 +252,7 @@
       "eraBadge": "PART 4 • 1926–1981",
       "speaker": "Evidence Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female historian slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female historian slowing down over near-silence, clear steady broadcast volume",
       "image": "/images/aqa_power_people/l16_s2_mangrove_nine_photo.jpg",
       "objectPosition": "50% 42%",
       "startScale": 1.02,
@@ -271,7 +271,7 @@
       "eraBadge": "c1170–PRESENT • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/aqa_power_people/l15_b3_jayaben_desai_grunwick.jpg",
       "objectPosition": "30% 44%",
       "startScale": 1.56,

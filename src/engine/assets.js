@@ -137,6 +137,13 @@ export function resolveAudioUrl(path) {
     }
   }
 
+  if (
+    (normalized.startsWith('/audio/source_tours/') || normalized.startsWith('/audio/museum_tours/')) &&
+    !/[?&]v=/.test(normalized)
+  ) {
+    normalized = `${normalized}${normalized.includes('?') ? '&' : '?'}v=aw2`;
+  }
+
   if (IS_PROD && normalized.startsWith('/audio/')) {
     return `${AUDIO_CDN_ORIGIN}${normalized}`;
   }

@@ -56,7 +56,7 @@
       "eraBadge": "1914–1918",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
       "objectPosition": "48% 52%",
       "startScale": 2.02,
@@ -72,7 +72,7 @@
       "eraBadge": "STALEMATE • AUTUMN 1914",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume",
       "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
       "objectPosition": "50% 52%",
       "scale": 1.04,
@@ -89,7 +89,7 @@
       "eraBadge": "WESTERN FRONT • 1914–16",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, measured British documentary narrator contrasting invasion plans with mud and barbed wire, steady normal broadcast volume, zero whispering",
+      "style": "crisp, measured British documentary narrator contrasting invasion plans with mud and barbed wire, steady normal broadcast volume",
       "image": "/images/aqa_conflict_ww1/l06_b2_german_trench_1915.jpg",
       "compareImages": [
         {
@@ -114,7 +114,7 @@
       "eraBadge": "ATTRITION • 1916–17",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "grave, steady British female archivist honouring mass sacrifice in the mud, steady normal broadcast volume, zero whispering",
+      "style": "grave, steady British female archivist honouring mass sacrifice in the mud, steady normal broadcast volume",
       "image": "/images/aqa_conflict_ww1/l07_b4_flooded_trench_ypres_1917.jpg",
       "compareImages": [
         {
@@ -138,7 +138,7 @@
       "eraBadge": "GLOBAL FRONTS • 1914–18",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "warm, authoritative British documentary narrator widening the canvas globally, steady broadcast volume, zero whispering",
+      "style": "warm, authoritative British documentary narrator widening the canvas globally, steady broadcast volume",
       "image": "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg",
       "compareImages": [
         {
@@ -163,7 +163,7 @@
       "eraBadge": "AT SEA • 1914–18",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "commanding, clear British female archivist charting blockade and submarine warfare, steady broadcast volume, zero whispering",
+      "style": "commanding, clear British female archivist charting blockade and submarine warfare, steady broadcast volume",
       "image": "/images/aqa_conflict_ww1/l08_b4_battle_of_jutland_1916.jpg",
       "compareImages": [
         {
@@ -188,7 +188,7 @@
       "eraBadge": "TOTAL WAR • 1914–18",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, empathetic British documentary narrator conveying quiet civilian strain and mobilisation, steady broadcast volume, zero whispering",
+      "style": "clear, empathetic British documentary narrator conveying measured civilian strain and mobilisation, steady broadcast volume",
       "image": "/images/great_war_part2/gw2_l4_b1_ministry_of_munitions_shells_q30013.jpg",
       "compareImages": [
         {
@@ -214,7 +214,7 @@
       "eraBadge": "TURNING POINT • 1917",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, probing British female archivist contrasting revolution in Petrograd with coded diplomacy, steady normal broadcast volume, zero whispering",
+      "style": "sharp, probing British female archivist contrasting revolution in Petrograd with coded diplomacy, steady normal broadcast volume",
       "image": "/images/aqa_conflict_ww1/l09_b3_zimmermann_telegram_1917.jpg",
       "compareImages": [
         {
@@ -240,7 +240,7 @@
       "eraBadge": "1918 BREAKTHROUGH",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "taut, crisp British documentary narrator marking decisive battlefield momentum, steady broadcast volume, zero whispering",
+      "style": "taut, crisp British documentary narrator marking decisive battlefield momentum, steady broadcast volume",
       "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
       "compareImages": [
         {
@@ -266,7 +266,7 @@
       "eraBadge": "COLLAPSE • NOV 1918",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely solemn British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "calm, measured, focused, intensely solemn British female archivist slowing down over near-silence, clear steady broadcast volume",
       "image": "/images/aqa_conflict_ww1/l12_src_b_abdication_decree_1918.jpg",
       "fit": "contain",
       "objectPosition": "50% 48%",
@@ -286,7 +286,7 @@
       "eraBadge": "1914–1918 • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/aqa_conflict_ww1/l12_b5_compiegne_armistice_1918.jpg",
       "objectPosition": "52% 46%",
       "startScale": 1.56,

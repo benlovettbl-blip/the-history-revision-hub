@@ -299,13 +299,25 @@ async function synthesizeGeminiBatchClips(apiKey, jobs) {
 async function run() {
   const cliArgs = process.argv.slice(2);
   const onlyPrefix = (cliArgs.find((a) => a.startsWith('--prefix=')) || '').slice('--prefix='.length).trim();
+  const onlyIdsArg = (cliArgs.find((a) => a.startsWith('--only=')) || '').slice('--only='.length).trim();
+  const onlyIdSet = onlyIdsArg ? new Set(onlyIdsArg.split(',').map((s) => s.trim()).filter(Boolean)) : null;
   const useBatch = cliArgs.includes('--batch');
   const dryRun = cliArgs.includes('--dry-run');
+  const ANTI_WHISPER_RE = /\b(whisper\w*|hush\w*|speaking quietly|breathy|sotto|conspirator\w*)\b/i;
 
   const spec = JSON.parse(fs.readFileSync(SPEC_PATH, 'utf8'));
   const allTours = spec.tours || [];
-  const tours = onlyPrefix ? allTours.filter((t) => String(t.id || '').startsWith(onlyPrefix)) : allTours;
+  const tours = onlyIdSet
+    ? allTours.filter((t) => onlyIdSet.has(String(t.id || '')))
+    : onlyPrefix
+      ? allTours.filter((t) => String(t.id || '').startsWith(onlyPrefix))
+      : allTours;
   if (!tours.length) throw new Error('No tours found in museum_v2_tours_specs.json');
+  for (const t of tours) {
+    if (ANTI_WHISPER_RE.test(String(t.styleSuffix || ''))) {
+      throw new Error(`[Anti-Whisper Guard] Museum V2 ${t.id}: styleSuffix "${t.styleSuffix}" contains whisper trigger.`);
+    }
+  }
 
   fs.mkdirSync(AUDIO_DIR, { recursive: true });
   fs.mkdirSync(CACHE_DIR, { recursive: true });
@@ -332,7 +344,7 @@ async function run() {
   };
 
   const compiledMap = {};
-  if (onlyPrefix && fs.existsSync(OUT_JS_PATH)) {
+  if ((onlyPrefix || onlyIdSet) && fs.existsSync(OUT_JS_PATH)) {
     try {
       const prevMod = await import(`../src/data/museum_v2/audio_close_looks.js?t=${Date.now()}`);
       Object.assign(compiledMap, prevMod.MUSEUM_V2_AUDIO_CLOSE_LOOKS || {});

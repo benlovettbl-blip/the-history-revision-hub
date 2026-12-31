@@ -27,6 +27,8 @@ const ROOT = path.resolve(__dirname, '..');
 const AUDIO_DIR = path.join(ROOT, 'public', 'audio', 'source_tours');
 const BEAT_CACHE_DIR = path.join(ROOT, 'data', 'source_tours_hashes', 'overture_beat_wavs');
 const SCORE_CACHE_DIR = path.join(ROOT, 'data', 'source_tours_hashes', 'overture_scores');
+const VOICE_ONLY = process.argv.includes('--voice-only');
+const ANTI_WHISPER_STYLE_RE = /\b(whisper\w*|hush\w*|quietly|intimate|leaning in|leaning closely|breathy|sotto|conspirator\w*)\b/i;
 
 const BANNED_SPOKEN_PATTERNS = [
   new RegExp('\\b' + 'meon' + 'cross\\b', 'i'),
@@ -75,6 +77,9 @@ function validateOvertureSpec(unitId, spec) {
     }
     const text = String(b.text || '');
     const spokenCheck = String(b.ttsText || b.text || '');
+    if (ANTI_WHISPER_STYLE_RE.test(String(b.style || ''))) {
+      throw new Error(`[${unitId}] Beat ${b.id || i + 1} violates Anti-Whisper style rule: "${b.style}"`);
+    }
     for (const pat of BANNED_SPOKEN_PATTERNS) {
       if (pat.test(text) || pat.test(spokenCheck)) {
         throw new Error(`[${unitId}] Beat ${b.id} violates Evergreen/Sanitization rule (${pat}): "${text}"`);
@@ -528,11 +533,21 @@ async function compileUnitOverture(unitId) {
       .slice(0, 12);
     console.log(`   ✅ Voice stem built: ${voiceMp3Path} (${totalDur.toFixed(1)}s, hash=${audioHash})`);
 
-    // 3. Generate & shape instrumental score via Lyria 3.5 (skipped cleanly for zero-score solemn units)
+    // 3. Generate & shape instrumental score via Lyria 3.5 (skipped cleanly for zero-score solemn units or --voice-only)
+    const outJsonPath = path.join(ROOT, 'public', 'data', 'source_tours', `${unitId}.json`);
+    const existingDoc = fs.existsSync(outJsonPath)
+      ? JSON.parse(fs.readFileSync(outJsonPath, 'utf8'))
+      : { unitId, version: 1, tours: {} };
+    const prevTours = existingDoc.tours || {};
+    const prevOverture = prevTours[spec.id] || null;
+
     const hasScore = !spec.noScore && Boolean(String(spec.scorePrompt || '').trim());
     const scoreMp3Path = path.join(AUDIO_DIR, `${spec.id}_score.mp3`);
     let scoreHash = '';
-    if (hasScore) {
+    if (hasScore && VOICE_ONLY && prevOverture?.scoreAudio) {
+      scoreHash = prevOverture.scoreHash || '';
+      console.log(`   ⏭️  --voice-only: preserving existing R2 instrumental score (${prevOverture.scoreAudio}, $0.00 Lyria).`);
+    } else if (hasScore) {
       const promptHash = crypto
         .createHash('sha256')
         .update(spec.scorePrompt)
@@ -585,12 +600,7 @@ async function compileUnitOverture(unitId) {
       console.log(`   🕯️ Zero-score solemn mode (${spec.noScore ? 'noScore: true' : 'empty scorePrompt'}) — skipping Lyria 3.5.`);
     }
 
-    // 4. Merge into public/data/source_tours/<unit_id>.json
-    const outJsonPath = path.join(ROOT, 'public', 'data', 'source_tours', `${unitId}.json`);
-    const existingDoc = fs.existsSync(outJsonPath)
-      ? JSON.parse(fs.readFileSync(outJsonPath, 'utf8'))
-      : { unitId, version: 1, tours: {} };
-    const prevTours = existingDoc.tours || {};
+    // 4. Merge into public/data/source_tours/<unit_id>.json (existingDoc & prevTours loaded above)
 
     const mins = Math.floor(Math.round(totalDur) / 60);
     const secs = Math.round(totalDur) % 60;
@@ -674,11 +684,19 @@ async function prewarmMultiUnitOvertures(unitIds) {
 
   if (byVoice.size > 0) {
     const total = Array.from(byVoice.values()).reduce((sum, x) => sum + x.jobs.length, 0);
-    console.log(`🚀 Multi-Unit Overture Batch Pre-warm: ${total} beat(s) across ${byVoice.size} voice(s)...`);
+    console.log(`🚀 Multi-Unit Overture Batch Pre-warm: ${total} beat(s) across ${byVoice.size} voice(s) in <=15-beat chunks...`);
     await Promise.all(
-      Array.from(byVoice.entries()).map(([vId, entry]) =>
-        synthesizeBatchBeats(apiKey, vId, entry.jobs, `multi-${entry.voiceKey}`)
-      )
+      Array.from(byVoice.entries()).map(async ([vId, entry]) => {
+        const chunks = [];
+        for (let i = 0; i < entry.jobs.length; i += 15) chunks.push(entry.jobs.slice(i, i + 15));
+        for (let ci = 0; ci < chunks.length; ci += 2) {
+          await Promise.all(
+            chunks.slice(ci, ci + 2).map((ch, off) =>
+              synthesizeBatchBeats(apiKey, vId, ch, `multi-${entry.voiceKey}-${ci + off + 1}`)
+            )
+          );
+        }
+      })
     );
     console.log('✅ Multi-Unit Overture Batch Pre-warm complete!');
   }

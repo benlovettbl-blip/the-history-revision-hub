@@ -34,7 +34,14 @@ const PYTHON_EXE = fs.existsSync(path.join(ROOT, '.venv', 'Scripts', 'python.exe
 
 const BREATH_PAUSE_SEC = 0.2;
 const FINAL_LINGER_SEC = 1.85;
+const ANTI_WHISPER_STYLE_RE = /\b(whisper\w*|hush\w*|quietly|intimate|leaning in|leaning closely|breathy|sotto|conspirator\w*)\b/i;
 let realtimeExhausted = false;
+
+function assertBroadcastStyle(label, style) {
+  if (ANTI_WHISPER_STYLE_RE.test(String(style || ''))) {
+    throw new Error(`[Anti-Whisper Guard] ${label}: style "${style}" contains breathy/whisper trigger word. Use steady broadcast volume.`);
+  }
+}
 
 function synthesizeEdgeBeatWav(vKey, text, outWavPath) {
   const voice = vKey === 'male_historian' ? 'en-GB-RyanNeural' : 'en-GB-SoniaNeural';
@@ -212,9 +219,11 @@ async function compileBeatsToMp3({ apiKey, voiceIdMap, id, outMp3Name, beats, de
       const vKey = beat.voiceKey || defaultVoice || 'female_historian';
       const vId = voiceIdMap?.get(vKey) || voiceIdMap?.get('female_historian');
       const style = beat.style || defaultStyle || 'engaging British art critic';
+      assertBroadcastStyle(`${id}/b${idx}`, style);
+      const spokenText = String(beat.ttsText || beat.text || '');
       const beatHash = crypto
         .createHash('sha256')
-        .update(`${vKey}|${style}|${beat.text}`)
+        .update(`${vKey}|${style}|${spokenText}`)
         .digest('hex')
         .slice(0, 20);
       const cachedStudioWav = path.join(BEAT_CACHE_DIR, `${beatHash}.wav`);
@@ -225,11 +234,11 @@ async function compileBeatsToMp3({ apiKey, voiceIdMap, id, outMp3Name, beats, de
       if (USE_EDGE_FALLBACK) {
         usedEdgeFallback = true;
         if (!fs.existsSync(cachedEdgeWav) || fs.statSync(cachedEdgeWav).size < 4000) {
-          missingJobs.push({ idx, vKey, vId, style, text: beat.text, cachedRawWav: cachedEdgeWav, edge: true });
+          missingJobs.push({ idx, vKey, vId, style, text: spokenText, cachedRawWav: cachedEdgeWav, edge: true });
         }
         return { idx, cachedRawWav: cachedEdgeWav };
       }
-      missingJobs.push({ idx, vKey, vId, style, text: beat.text, cachedRawWav: cachedStudioWav, edge: false });
+      missingJobs.push({ idx, vKey, vId, style, text: spokenText, cachedRawWav: cachedStudioWav, edge: false });
       return { idx, cachedRawWav: cachedStudioWav };
     });
 
@@ -411,13 +420,15 @@ function collectBeatJob(beat, defaultVoice, defaultStyle, voiceIdMap) {
   }
   const vId = voiceIdMap.get(vKey);
   const style = beat.style || defaultStyle || 'engaging British art critic';
+  assertBroadcastStyle(`gallery/${beat.id || 'beat'}`, style);
+  const spokenText = String(beat.ttsText || beat.text || '');
   const beatHash = crypto
     .createHash('sha256')
-    .update(`${vKey}|${style}|${beat.text}`)
+    .update(`${vKey}|${style}|${spokenText}`)
     .digest('hex')
     .slice(0, 20);
   const cachedRawWav = path.join(BEAT_CACHE_DIR, `${beatHash}.wav`);
-  return { vKey, vId, style, text: beat.text, cachedRawWav };
+  return { vKey, vId, style, text: spokenText, cachedRawWav };
 }
 
 async function prewarmAllMissingBeatsViaBatch(apiKey, voiceIdMap, spec) {
@@ -444,9 +455,15 @@ async function prewarmAllMissingBeatsViaBatch(apiKey, voiceIdMap, spec) {
     console.log('✅ All gallery beat WAVs are already cached ($0.00).');
     return;
   }
-  console.log(`🚀 Global Batch Pre-warm: ${totalMissing} beats across ${byVoice.size} voice(s) in parallel batches...`);
+  console.log(`🚀 Global Batch Pre-warm: ${totalMissing} beats across ${byVoice.size} voice(s) in <=15-clip batches...`);
   await Promise.all(
-    [...byVoice.entries()].map(([vk, jobs]) => runBatchForBeats(apiKey, voiceIdMap.get(vk), jobs))
+    [...byVoice.entries()].map(async ([vk, jobs]) => {
+      const chunks = [];
+      for (let i = 0; i < jobs.length; i += 15) chunks.push(jobs.slice(i, i + 15));
+      for (let ci = 0; ci < chunks.length; ci += 2) {
+        await Promise.all(chunks.slice(ci, ci + 2).map((ch) => runBatchForBeats(apiKey, voiceIdMap.get(vk), ch)));
+      }
+    })
   );
   console.log('✅ Global Batch Pre-warm complete!');
 }

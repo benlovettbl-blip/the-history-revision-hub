@@ -61,7 +61,7 @@
       "eraBadge": "PASARGADAE • c.530 BC",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
       "objectPosition": "50% 62%",
       "startScale": 2.05,
@@ -78,7 +78,7 @@
       "eraBadge": "EVIDENCE • 559–465 BC",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume",
       "image": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
       "objectPosition": "50% 48%",
       "scale": 1.04,
@@ -95,7 +95,7 @@
       "eraBadge": "CYRUS • 559–530 BC",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas across Cyrus’s conquests, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas across Cyrus’s conquests, steady warm broadcast volume",
       "image": "/images/ocr_ancient/persia_cyrus_cylinder_closeup.jpg",
       "compareImages": [
         {
@@ -122,7 +122,7 @@
       "eraBadge": "EGYPT • 525–522 BC",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, incisive British female archivist contrasting Greek hostility with Egyptian temple evidence, steady normal broadcast volume, zero whispering",
+      "style": "crisp, incisive British female archivist contrasting Greek hostility with Egyptian temple evidence, steady normal broadcast volume",
       "image": "/images/ocr_ancient/persia_udjahorresnet_vatican.jpg",
       "compareImages": [
         {
@@ -149,7 +149,7 @@
       "eraBadge": "COUP & LEGITIMACY • 522–520 BC",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "urgent, commanding British documentary narrator examining Darius’s mountainside propaganda, steady normal broadcast volume, zero whispering",
+      "style": "urgent, commanding British documentary narrator examining Darius’s mountainside propaganda, steady normal broadcast volume",
       "image": "/images/ocr_ancient/persia_bisitun_relief_darius.jpg",
       "fit": "contain",
       "objectPosition": "50% 50%",
@@ -168,7 +168,7 @@
       "eraBadge": "CONSOLIDATION • 522–486 BC",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, dramatic British female archivist highlighting imperial administration and royal splendour, steady normal broadcast volume, zero whispering",
+      "style": "sharp, dramatic British female archivist highlighting imperial administration and royal splendour, steady normal broadcast volume",
       "image": "/images/ocr_ancient/maps/ocr_persia_map_1_empire_500.webp",
       "cutMode": "hard",
       "pauseAfterSec": 0.1,
@@ -188,7 +188,7 @@
       "eraBadge": "AEGEAN CLASH • 499–490 BC",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, energetic British documentary narrator with rising momentum as war reaches Greece, steady normal broadcast volume, zero whispering",
+      "style": "crisp, energetic British documentary narrator with rising momentum as war reaches Greece, steady normal broadcast volume",
       "image": "/images/ocr_ancient/maps/ocr_persia_map_2_aegean_490_480.webp",
       "cutMode": "hard",
       "pauseAfterSec": 0.12,
@@ -208,7 +208,7 @@
       "eraBadge": "INVASION • 480 BC",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "focused, dramatic British female archivist contrasting Herodotus’s vast numbers with excavated bronze weapons, steady normal broadcast volume, zero whispering",
+      "style": "focused, dramatic British female archivist contrasting Herodotus’s vast numbers with excavated bronze weapons, steady normal broadcast volume",
       "image": "/images/ocr_ancient/persia_thermopylae_arrowheads.jpg",
       "compareImages": [
         {
@@ -235,7 +235,7 @@
       "eraBadge": "TURNING TIDE • 480–465 BC",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, vivid British documentary narrator contrasting Greek naval victory with Persian monumental endurance, steady energetic broadcast volume, zero whispering",
+      "style": "commanding, vivid British documentary narrator contrasting Greek naval victory with Persian monumental endurance, steady energetic broadcast volume",
       "image": "/images/ocr_ancient/persia_persepolis_hundred_columns.jpg",
       "compareImages": [
         {
@@ -260,7 +260,7 @@
       "eraBadge": "HISTORIOGRAPHY • GREECE VS PERSIA",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female archivist slowing down into the evidentiary reckoning over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female archivist slowing down into the evidentiary reckoning over near-silence, clear steady broadcast volume",
       "image": "/images/ocr_ancient/persia_nabonidus_chronicle_bm.jpg",
       "fit": "contain",
       "objectPosition": "50% 48%",
@@ -279,7 +279,7 @@
       "eraBadge": "559–465 BC • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/ocr_ancient/persia_pasargadae_palace_p.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.56,

@@ -66,6 +66,7 @@ const R2_AUDIO_FILES = (() => {
 const FORCE_BATCH = process.argv.includes('--batch');
 const MULTI_BREATH_SEC = 0.18;
 const MULTI_FINAL_LINGER_SEC = 1.2;
+const ANTI_WHISPER_STYLE_RE = /\b(whisper\w*|hush\w*|speaking quietly|breathy|sotto|conspirator\w*|leaning in|leaning closely)\b/i;
 
 const BANNED_SPOKEN_PATTERNS = [
   new RegExp('\\b' + 'meon' + 'cross\\b', 'i'),
@@ -452,6 +453,9 @@ async function compileSingleUnit(unitId, apiKey, voiceIdMap, onlySet = null, dry
       }
     }
     if (!isCached && tour.mode !== 'written_utility_note') {
+      if (ANTI_WHISPER_STYLE_RE.test(stylePrompt)) {
+        throw new Error(`[${unitId}] ${tour.id}: Anti-Whisper Gate blocked style "${stylePrompt}" — remove hushed/whisper/speaking quietly triggers.`);
+      }
       const badLabels = (tour.beats || []).filter((b) => CRAFT_TEMPLATE_LABEL_RE.test(String(b.label || '').trim()));
       if (badLabels.length > 0) {
         throw new Error(

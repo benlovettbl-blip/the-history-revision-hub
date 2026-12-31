@@ -56,7 +56,7 @@
       "eraBadge": "1920–1973",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
       "objectPosition": "36% 42%",
       "startScale": 2.04,
@@ -72,7 +72,7 @@
       "eraBadge": "THE ‘BOOM’ • 1920–1929",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume",
       "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
       "objectPosition": "50% 48%",
       "scale": 1.04,
@@ -89,7 +89,7 @@
       "eraBadge": "DIVIDED SOCIETY • 1920–1929",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, solemn British documentary narrator contrasting Roaring Twenties nightlife with intolerance, steady warm broadcast volume, zero whispering",
+      "style": "engaged, solemn British documentary narrator contrasting Roaring Twenties nightlife with intolerance, steady warm broadcast volume",
       "image": "/images/aqa_america_opportunity/l03_b1_dry_agents_barrels.jpg",
       "compareImages": [
         {
@@ -115,7 +115,7 @@
       "eraBadge": "GREAT DEPRESSION • 1929–1932",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "grave, incisive British female archivist tracing financial collapse to human hardship, steady normal broadcast volume, zero whispering",
+      "style": "grave, incisive British female archivist tracing financial collapse to human hardship, steady normal broadcast volume",
       "image": "/images/aqa_america_opportunity/l05_b3_hooverville_1933.jpg",
       "compareImages": [
         {
@@ -141,7 +141,7 @@
       "eraBadge": "NEW DEAL • 1933–1939",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, energetic British documentary narrator pairing environmental crisis with federal action, steady normal broadcast volume, zero whispering",
+      "style": "crisp, energetic British documentary narrator pairing environmental crisis with federal action, steady normal broadcast volume",
       "image": "/images/aqa_america_opportunity/l05_src_c_dust_bowl_1935.jpg",
       "compareImages": [
         {
@@ -167,11 +167,11 @@
       "eraBadge": "VOICES ON THE MARGINS • 1936",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "compassionate, steady British female archivist highlighting human resilience without melodrama, steady normal broadcast volume, zero whispering",
+      "style": "compassionate, steady British female archivist highlighting human resilience without melodrama, steady normal broadcast volume",
       "image": "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg",
       "fit": "contain",
       "objectPosition": "50% 35%",
-      "startScale": 1.0,
+      "startScale": 1,
       "scale": 1.08,
       "originX": 50,
       "originY": 35,
@@ -186,7 +186,7 @@
       "eraBadge": "WORLD WAR TWO • 1941–1945",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, clear British documentary narrator charting wartime transformation and Double Victory, steady warm broadcast volume, zero whispering",
+      "style": "commanding, clear British documentary narrator charting wartime transformation and Double Victory, steady warm broadcast volume",
       "image": "/images/aqa_america_opportunity/l08_b3_willow_run_bombers.jpg",
       "compareImages": [
         {
@@ -211,7 +211,7 @@
       "eraBadge": "POST-WAR AMERICA • 1945–1960",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, probing British female archivist contrasting suburban consumer wealth with Cold War fear, steady normal broadcast volume, zero whispering",
+      "style": "sharp, probing British female archivist contrasting suburban consumer wealth with Cold War fear, steady normal broadcast volume",
       "image": "/images/aqa_america_opportunity/l09_banner_levittown_1950s.jpg",
       "compareImages": [
         {
@@ -236,7 +236,7 @@
       "eraBadge": "CIVIL RIGHTS • 1954–1965",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "focused, authoritative British documentary narrator linking grassroots courage to federal legislation, steady broadcast volume, zero whispering",
+      "style": "focused, authoritative British documentary narrator linking grassroots courage to federal legislation, steady broadcast volume",
       "image": "/images/aqa_america_opportunity/l10_src_e_civil_rights_act_1964.jpg",
       "compareImages": [
         {
@@ -261,7 +261,7 @@
       "eraBadge": "DIVIDE & REFORM • 1965–1973",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume",
       "image": "/images/aqa_america_opportunity/l12_banner_womens_strike_1970.jpg",
       "compareImages": [
         {
@@ -286,7 +286,7 @@
       "eraBadge": "1920–1973 • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/aqa_america_opportunity/unit_cover_america_opportunity.jpg",
       "objectPosition": "62% 28%",
       "startScale": 1.54,

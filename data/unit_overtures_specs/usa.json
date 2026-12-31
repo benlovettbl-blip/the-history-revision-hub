@@ -61,7 +61,7 @@
       "eraBadge": "1954–1975",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
       "objectPosition": "22% 45%",
       "startScale": 2.04,
@@ -77,7 +77,7 @@
       "eraBadge": "ARKANSAS • SEPT 1957",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume",
       "image": "/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg",
       "objectPosition": "50% 45%",
       "scale": 1.04,
@@ -94,7 +94,7 @@
       "eraBadge": "THE SOUTH • 1954–1955",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, solemn British documentary narrator widening the canvas with steady warm broadcast volume, zero whispering",
+      "style": "engaged, solemn British documentary narrator widening the canvas with steady warm broadcast volume",
       "image": "/images/usa/kt1/usa_l01_b1_colored_water_cooler_oklahoma_1939.jpg",
       "objectPosition": "52% 42%",
       "startScale": 1.05,
@@ -112,7 +112,7 @@
       "eraBadge": "MONTGOMERY • 1954–1956",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, inquisitive British female archivist contrasting legal work with street resolve, steady normal broadcast volume, zero whispering",
+      "style": "crisp, inquisitive British female archivist contrasting legal work with street resolve, steady normal broadcast volume",
       "image": "/images/upgraded/gcse-p3/usa_l03_b2_montgomery_bus_2857_exterior.jpg",
       "compareImages": [
         {
@@ -138,7 +138,7 @@
       "eraBadge": "DIRECT ACTION • 1960–1961",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
+      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume",
       "image": "/images/usa/kt2/usa_l2_1_b3_freedom_riders_attacked_1961.jpg",
       "compareImages": [
         {
@@ -164,7 +164,7 @@
       "eraBadge": "CIVIL RIGHTS LAWS • 1963–1965",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "focused, insistent British female archivist contrasting street violence with White House signings, steady normal broadcast volume, zero whispering",
+      "style": "focused, insistent British female archivist contrasting street violence with White House signings, steady normal broadcast volume",
       "image": "/units/usa/assets/sources/lbj-mlk-signing-1964.jpg",
       "compareImages": [
         {
@@ -188,7 +188,7 @@
       "eraBadge": "NORTHERN CITIES • 1965–1968",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "grave, urgent British documentary narrator conveying urban unrest with dignity, steady warm broadcast volume, zero whispering",
+      "style": "grave, urgent British documentary narrator conveying urban unrest with dignity, steady warm broadcast volume",
       "image": "/images/upgraded/gcse-p3/usa_l08_banner_washington_riots_troops_apr1968.jpg",
       "objectPosition": "45% 45%",
       "startScale": 1.05,
@@ -206,7 +206,7 @@
       "eraBadge": "VIETNAM • 1964–1965",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, probing British female archivist shifting the focus overseas, brisk clarity, steady normal broadcast volume, zero whispering",
+      "style": "sharp, probing British female archivist shifting the focus overseas, brisk clarity, steady normal broadcast volume",
       "image": "/images/usa/kt3/usa_l10_b4_marines_red_beach_danang_8mar1965.jpg",
       "compareImages": [
         {
@@ -232,7 +232,7 @@
       "eraBadge": "GUERRILLA WAR • 1965–1968",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, vivid British documentary narrator contrasting hidden resistance with aerial firepower, steady broadcast volume, zero whispering",
+      "style": "commanding, vivid British documentary narrator contrasting hidden resistance with aerial firepower, steady broadcast volume",
       "image": "/images/usa/kt3/usa_l11_b3_ranch_hand_c123_agent_orange_run.jpg",
       "compareImages": [
         {
@@ -257,7 +257,7 @@
       "eraBadge": "BACKLASH & SECRETS • 1968–1972",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume",
       "image": "/images/usa/kt4/usa_kt4_l13_b4_pentagon_papers_cover_1971.jpg",
       "fit": "contain",
       "objectPosition": "50% 50%",
@@ -276,7 +276,7 @@
       "eraBadge": "1954–1975 • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/upgraded/gcse-p3/usa_l15_banner_frequent_wind_uh1_overboard_1975.jpg",
       "objectPosition": "52% 46%",
       "startScale": 1.62,

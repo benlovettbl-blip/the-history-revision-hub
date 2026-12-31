@@ -167,7 +167,7 @@
       "tone": "solemn",
       "backdropStyle": "solemn_dark",
       "image": "/images/sugihara_visas_for_life_1940.jpg",
-      "styleSuffix": "speaking quietly, steadily, and with solemn archival dignity, zero theatrics, letting dates, names, and physical facts carry the weight",
+      "styleSuffix": "speaking clearly at a steady broadcast volume, and with solemn archival dignity, zero theatrics, letting dates, names, and physical facts carry the weight",
       "defaultPauseAfterSec": 0.6,
       "beats": [
         {
@@ -806,7 +806,7 @@
       "tone": "solemn",
       "backdropStyle": "solemn_dark",
       "image": "/images/interwar_ww2/museum_06_hiroshima_stopped_watch_1945.jpg",
-      "styleSuffix": "speaking quietly, steadily, and with solemn archival dignity, zero theatrics, letting the exact time and physical damage carry the silence",
+      "styleSuffix": "speaking clearly at a steady broadcast volume, and with solemn archival dignity, zero theatrics, letting the exact time and physical damage carry the silence",
       "defaultPauseAfterSec": 1.2,
       "beats": [
         {
@@ -2307,7 +2307,7 @@
       "tone": "solemn",
       "backdropStyle": "solemn_dark",
       "image": "/images/weimar_nazi_germany/museum/museum_06_passport_j_stamp_1939.jpg",
-      "styleSuffix": "speaking quietly, steadily, and with solemn archival dignity, zero theatrics, letting inked stamps, crossed-out lines, and a real person’s name carry the silence",
+      "styleSuffix": "speaking clearly at a steady broadcast volume, and with solemn archival dignity, zero theatrics, letting inked stamps, crossed-out lines, and a real person’s name carry the silence",
       "defaultPauseAfterSec": 1.2,
       "beats": [
         {
@@ -7006,7 +7006,7 @@
       "tone": "solemn",
       "backdropStyle": "solemn_dark",
       "image": "/images/the_shoah/shoah_gr0_vilna_yiddish_youth_journal_1926.jpg",
-      "styleSuffix": "speaking quietly, steadily, and with solemn archival dignity, zero theatrics, grounding pre-war Jewish life in specific names, places, and dates",
+      "styleSuffix": "speaking clearly at a steady broadcast volume, and with solemn archival dignity, zero theatrics, grounding pre-war Jewish life in specific names, places, and dates",
       "defaultPauseAfterSec": 0.6,
       "beats": [
         {
@@ -7059,7 +7059,7 @@
       "tone": "solemn",
       "backdropStyle": "solemn_dark",
       "image": "/images/nuremberg_laws_chart_1935.jpg",
-      "styleSuffix": "speaking quietly, steadily, and with solemn archival restraint, zero theatrics, letting legal dates and visual structure show how bureaucracy enforced persecution",
+      "styleSuffix": "speaking clearly at a steady broadcast volume, and with solemn archival restraint, zero theatrics, letting legal dates and visual structure show how bureaucracy enforced persecution",
       "defaultPauseAfterSec": 0.6,
       "beats": [
         {
@@ -7110,7 +7110,7 @@
       "tone": "solemn",
       "backdropStyle": "solemn_dark",
       "image": "/images/yellow_badge_armband_poland_1939.jpg",
-      "styleSuffix": "speaking quietly, gently, and with solemn archival dignity, zero theatrics, letting fabric, blue ink, and documented history carry the weight",
+      "styleSuffix": "speaking clearly at a steady broadcast volume, and with solemn archival dignity, zero theatrics, letting fabric, blue ink, and documented history carry the weight",
       "defaultPauseAfterSec": 0.6,
       "beats": [
         {
@@ -7161,7 +7161,7 @@
       "tone": "solemn",
       "backdropStyle": "solemn_dark",
       "image": "/images/oneg_shabbat_milk_can_1942.jpg",
-      "styleSuffix": "speaking quietly, steadily, and with deep solemn archival dignity, zero theatrics, honouring documented archival resistance in the Warsaw Ghetto",
+      "styleSuffix": "speaking clearly at a steady broadcast volume, and with deep solemn archival dignity, zero theatrics, honouring documented archival resistance in the Warsaw Ghetto",
       "defaultPauseAfterSec": 0.6,
       "beats": [
         {
@@ -7213,7 +7213,7 @@
       "tone": "solemn",
       "backdropStyle": "solemn_dark",
       "image": "/images/hofle_telegram_intercept_1943.jpg",
-      "styleSuffix": "speaking quietly, evenly, and with solemn archival gravity, zero theatrics, letting the exact decoded dates, initials, and verified count carry the weight",
+      "styleSuffix": "speaking clearly at a steady broadcast volume, and with solemn archival gravity, zero theatrics, letting the exact decoded dates, initials, and verified count carry the weight",
       "defaultPauseAfterSec": 0.6,
       "beats": [
         {
@@ -10219,7 +10219,7 @@
       "tone": "solemn",
       "backdropStyle": "solemn_dark",
       "image": "/images/ks2_local_history_detective/museum/museum_05_durham_battlefield_wooden_cross.jpg",
-      "styleSuffix": "speaking quietly, warmly, and with gentle solemn respect suitable for 7 to 11 year olds honouring remembrance without graphic detail",
+      "styleSuffix": "speaking clearly and warmly at a steady broadcast volume, and with gentle solemn respect suitable for 7 to 11 year olds honouring remembrance without graphic detail",
       "defaultPauseAfterSec": 0.75,
       "beats": [
         {
@@ -16305,7 +16305,7 @@
       "tone": "solemn",
       "backdropStyle": "parchment_blend",
       "image": "/images/british_america/plate_rice_plantation_sc.jpg",
-      "styleSuffix": "speaking quietly, warmly, and with solemn historical dignity for GCSE historians",
+      "styleSuffix": "speaking clearly and warmly at a steady broadcast volume, and with solemn historical dignity for GCSE historians",
       "defaultPauseAfterSec": 0.9,
       "beats": [
         {
@@ -16457,7 +16457,7 @@
       "tone": "solemn",
       "backdropStyle": "parchment_blend",
       "image": "/images/british_america/plate_book_of_negroes.jpg",
-      "styleSuffix": "speaking quietly, clearly, and with deep historical respect for GCSE historians",
+      "styleSuffix": "speaking clearly at a steady broadcast volume, and with deep historical respect for GCSE historians",
       "defaultPauseAfterSec": 0.85,
       "beats": [
         {
@@ -16609,7 +16609,7 @@
       "tone": "solemn",
       "backdropStyle": "dark",
       "image": "/images/ks3_local_history_detective/lhd_l3_belfast_blitz.jpg",
-      "styleSuffix": "speaking quietly, solemnly, and respectfully with measured documentary dignity",
+      "styleSuffix": "speaking clearly and solemnly at a steady broadcast volume, and respectfully with measured documentary dignity",
       "defaultPauseAfterSec": 0.75,
       "beats": [
         {

@@ -61,7 +61,7 @@
       "eraBadge": "1917–1941",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/russia_soviet_union/l01_scene_strikes_pitylov.jpg",
       "objectPosition": "36% 58%",
       "startScale": 2.02,
@@ -77,7 +77,7 @@
       "eraBadge": "PETROGRAD • FEB 1917",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume",
       "image": "/images/russia_soviet_union/l01_scene_strikes_pitylov.jpg",
       "objectPosition": "50% 50%",
       "scale": 1.04,
@@ -94,7 +94,7 @@
       "eraBadge": "SPRING–SUMMER 1917",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas with steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas with steady warm broadcast volume",
       "image": "/images/russia_soviet_union/l02_b2_petrograd_soviet_meeting.jpg",
       "objectPosition": "50% 45%",
       "startScale": 1.05,
@@ -111,7 +111,7 @@
       "eraBadge": "REVOLUTION • OCT 1917",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, inquisitive British female archivist linking military seizure to printed promises, steady normal broadcast volume, zero whispering",
+      "style": "crisp, inquisitive British female archivist linking military seizure to printed promises, steady normal broadcast volume",
       "image": "/images/russia_soviet_union/l04_b2_aurora_cruiser.jpg",
       "compareImages": [
         {
@@ -137,7 +137,7 @@
       "eraBadge": "CIVIL WAR • 1918–1921",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, urgent British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
+      "style": "crisp, urgent British documentary narrator with rising momentum, steady normal broadcast volume",
       "image": "/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg",
       "compareImages": [
         {
@@ -163,7 +163,7 @@
       "eraBadge": "SURVIVAL • 1921–1924",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "solemn, focused British female archivist contrasting famine distress with social change, steady normal broadcast volume, zero whispering",
+      "style": "solemn, focused British female archivist contrasting famine distress with social change, steady normal broadcast volume",
       "image": "/images/russia_soviet_union/l07_b2_war_communism_requisition.jpg",
       "compareImages": [
         {
@@ -189,7 +189,7 @@
       "eraBadge": "SUCCESSION • 1924–1929",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "sharp, probing British documentary narrator spotlighting altered archival evidence, steady warm broadcast volume, zero whispering",
+      "style": "sharp, probing British documentary narrator spotlighting altered archival evidence, steady warm broadcast volume",
       "image": "/images/russia_soviet_union/l09_b2_politburo_rivals_1920s.jpg",
       "compareImages": [
         {
@@ -215,7 +215,7 @@
       "eraBadge": "UKRAINE • 1928–1933",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "grave, steady British female archivist contrasting propaganda posters with hidden famine reality, steady normal broadcast volume, zero whispering",
+      "style": "grave, steady British female archivist contrasting propaganda posters with hidden famine reality, steady normal broadcast volume",
       "image": "/images/russia_soviet_union/l13_b3_holodomor_kharkiv_1933.jpg",
       "compareImages": [
         {
@@ -241,7 +241,7 @@
       "eraBadge": "URBAN LIFE • 1930s",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "measured, vivid British documentary narrator contrasting showcase monuments with everyday hardship, steady broadcast volume, zero whispering",
+      "style": "measured, vivid British documentary narrator contrasting showcase monuments with everyday hardship, steady broadcast volume",
       "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
       "compareImages": [
         {
@@ -265,7 +265,7 @@
       "eraBadge": "THE GREAT TERROR • 1937",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume",
       "image": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
       "fit": "contain",
       "objectPosition": "50% 50%",
@@ -285,7 +285,7 @@
       "eraBadge": "1917–1941 • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
       "objectPosition": "50% 52%",
       "startScale": 1.56,

@@ -454,6 +454,8 @@
     "mlw_l3_src_d": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "voiceKey": "female_historian",
+      "voiceGender": "female",
       "matchSourceIds": [
         "mlw_l3_src_d"
       ],
@@ -464,9 +466,9 @@
       "eyebrow": "STATE LETTER • SCOTLAND, 1320",
       "image": "/images/medieval_lives_and_wars/mlw_l3_src_d_arbroath_1320.jpg",
       "audio": "/audio/source_tours/mlw_l3_src_d.mp3",
-      "audioHash": "2c75ea8f3001e68b",
+      "audioHash": "98e12449e1228142",
       "credit": "Wikimedia Commons • National Records of Scotland (Public Domain)",
-      "durationSec": 41,
+      "durationSec": 39.6,
       "beats": [
         {
           "id": "b1",
@@ -480,7 +482,7 @@
         {
           "id": "b2",
           "label": "2. Row of Hanging Wax Seals",
-          "startSec": 15.4,
+          "startSec": 14.9,
           "scale": 1.66,
           "originX": 50,
           "originY": 80,
@@ -489,7 +491,7 @@
         {
           "id": "b3",
           "label": "3. Ink Backing Spears",
-          "startSec": 29.9,
+          "startSec": 28.8,
           "scale": 1.08,
           "originX": 50,
           "originY": 50,

@@ -61,7 +61,7 @@
       "eraBadge": "c1000–PRESENT",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/aqa_health_people/cover_unit_health_people.jpg",
       "objectPosition": "56% 58%",
       "startScale": 2.02,
@@ -78,7 +78,7 @@
       "eraBadge": "A MILLENNIUM OF HEALTH",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady broadcast volume",
       "image": "/images/aqa_health_people/cover_unit_health_people.jpg",
       "objectPosition": "50% 48%",
       "scale": 1.04,
@@ -94,7 +94,7 @@
       "eraBadge": "MEDIEVAL • c1000–1500",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas across medieval beliefs, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas across medieval beliefs, steady warm broadcast volume",
       "image": "/images/aqa_health_people/l01_b5_bloodletting_manuscript.jpg",
       "compareImages": [
         {
@@ -121,7 +121,7 @@
       "eraBadge": "RENAISSANCE • 1543–1628",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, incisive British female archivist tracing Renaissance anatomical discovery at an engaging pace, steady normal broadcast volume, zero whispering",
+      "style": "crisp, incisive British female archivist tracing Renaissance anatomical discovery at an engaging pace, steady normal broadcast volume",
       "image": "/images/aqa_health_people/l05_b2_vesalius_muscle_man.jpg",
       "compareImages": [
         {
@@ -148,7 +148,7 @@
       "eraBadge": "PREVENTION • 1796–1802",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "vivid, energetic British documentary narrator contrasting empirical testing with public ridicule, steady normal broadcast volume, zero whispering",
+      "style": "vivid, energetic British documentary narrator contrasting empirical testing with public ridicule, steady normal broadcast volume",
       "image": "/images/aqa_health_people/l08_b2_sarah_nelmes_cowpox.jpg",
       "compareImages": [
         {
@@ -175,7 +175,7 @@
       "eraBadge": "GERM THEORY • 1847–1909",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, dramatic British female archivist highlighting the laboratory revolution, steady normal broadcast volume, zero whispering",
+      "style": "sharp, dramatic British female archivist highlighting the laboratory revolution, steady normal broadcast volume",
       "image": "/images/aqa_health_people/l09_b3_lister_carbolic_spray.jpg",
       "compareImages": [
         {
@@ -202,7 +202,7 @@
       "eraBadge": "PUBLIC HEALTH • 1854–75",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "urgent, commanding British documentary narrator sweeping from Soho alleys to Victorian engineering, steady normal broadcast volume, zero whispering",
+      "style": "urgent, commanding British documentary narrator sweeping from Soho alleys to Victorian engineering, steady normal broadcast volume",
       "image": "/images/aqa_health_people/l11_b5_john_snow_map_1854.jpg",
       "compareImages": [
         {
@@ -229,7 +229,7 @@
       "eraBadge": "PENICILLIN • 1928–PRESENT",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "focused, insistent British female archivist tracing accidental mould to mass antibiotics, brisk clarity, steady normal broadcast volume, zero whispering",
+      "style": "focused, insistent British female archivist tracing accidental mould to mass antibiotics, brisk clarity, steady normal broadcast volume",
       "image": "/images/aqa_health_people/l13_s1_fleming_petri_dish.jpg",
       "compareImages": [
         {
@@ -256,7 +256,7 @@
       "eraBadge": "SURGERY & SCIENCE • 1914–PRESENT",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, vivid British documentary narrator linking battlefield surgery to molecular genetics, steady energetic broadcast volume, zero whispering",
+      "style": "commanding, vivid British documentary narrator linking battlefield surgery to molecular genetics, steady energetic broadcast volume",
       "image": "/images/aqa_health_people/l14_s3_mcindoe_east_grinstead.jpg",
       "compareImages": [
         {
@@ -283,7 +283,7 @@
       "eraBadge": "5 JULY 1948",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, warmly focused British female archivist slowing down into human history over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "calm, measured, focused, warmly focused British female archivist slowing down into human history over near-silence, clear steady broadcast volume",
       "image": "/images/aqa_health_people/l16_b1_bevan_first_day_nhs_1948.jpg",
       "objectPosition": "44% 40%",
       "startScale": 1.03,
@@ -302,7 +302,7 @@
       "eraBadge": "c1000–PRESENT • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/aqa_health_people/l16_b3_modern_mri_scanner.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.54,

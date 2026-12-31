@@ -66,7 +66,7 @@
       "eraBadge": "c1000–PRESENT",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/crime_punishment/kt3_tyburn_public_execution_hogarth.jpg",
       "objectPosition": "35% 40%",
       "startScale": 2.08,
@@ -82,7 +82,7 @@
       "eraBadge": "LONDON • 1747",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume",
       "image": "/images/crime_punishment/kt3_tyburn_public_execution_hogarth.jpg",
       "objectPosition": "52% 48%",
       "scale": 1.04,
@@ -99,7 +99,7 @@
       "eraBadge": "MEDIEVAL TO MODERN • c1000–PRESENT",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas across centuries, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas across centuries, steady warm broadcast volume",
       "image": "/units/ks2_crime_and_punishment/assets/banner_l2_winchester_anglo_saxon.jpg",
       "objectPosition": "50% 56%",
       "startScale": 1.06,
@@ -117,7 +117,7 @@
       "eraBadge": "MEDIEVAL • 1066–1500",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, inquisitive British female archivist challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "style": "crisp, inquisitive British female archivist challenging an assumption at a brisk engaging pace, steady normal broadcast volume",
       "image": "/units/ks2_crime_and_punishment/assets/durham_cathedral_sanctuary_knocker.jpg",
       "compareImages": [
         {
@@ -143,7 +143,7 @@
       "eraBadge": "EARLY MODERN • 1606",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
+      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume",
       "image": "/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg",
       "objectPosition": "42% 48%",
       "startScale": 1.06,
@@ -161,7 +161,7 @@
       "eraBadge": "EARLY MODERN • 1605–1647",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, punchy British female archivist contrasting physical evidence with panic, steady normal broadcast volume, zero whispering",
+      "style": "sharp, punchy British female archivist contrasting physical evidence with panic, steady normal broadcast volume",
       "image": "/units/ks2_crime_and_punishment/assets/guy_fawkes_lantern_ashmolean.jpg",
       "compareImages": [
         {
@@ -187,7 +187,7 @@
       "eraBadge": "18th & 19th CENTURY • c1700–1850",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "urgent, dramatic British documentary narrator raising the pace, steady normal broadcast volume, zero whispering",
+      "style": "urgent, dramatic British documentary narrator raising the pace, steady normal broadcast volume",
       "image": "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
       "compareImages": [
         {
@@ -213,7 +213,7 @@
       "eraBadge": "PRISON REFORM • 1817–1842",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "focused, insistent British female archivist contrasting compassion with cold stone, brisk clarity, steady normal broadcast volume, zero whispering",
+      "style": "focused, insistent British female archivist contrasting compassion with cold stone, brisk clarity, steady normal broadcast volume",
       "image": "/units/ks2_crime_and_punishment/assets/pentonville_prison_interior_1842.jpg",
       "compareImages": [
         {
@@ -238,7 +238,7 @@
       "eraBadge": "WHITECHAPEL • c1870–1900",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, vivid British documentary narrator stepping into foggy Victorian streets, steady energetic broadcast volume, zero whispering",
+      "style": "commanding, vivid British documentary narrator stepping into foggy Victorian streets, steady energetic broadcast volume",
       "image": "/images/crime_punishment/kt5_dorset_street_spitalfields_1900.jpg",
       "compareImages": [
         {
@@ -264,7 +264,7 @@
       "eraBadge": "MODERN BRITAIN • 1916–PRESENT",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume",
       "image": "/images/crime_punishment/kt4_white_feather_recruitment_ww1.jpg",
       "fit": "contain",
       "objectPosition": "50% 50%",
@@ -284,7 +284,7 @@
       "eraBadge": "c1000–PRESENT • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
       "objectPosition": "28% 40%",
       "startScale": 1.72,

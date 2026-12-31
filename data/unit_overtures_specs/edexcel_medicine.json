@@ -70,7 +70,7 @@
       "eraBadge": "c1250–PRESENT",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/edexcel_medicine/kt3/med_kt3_l4_banner_liston_ether_1846.jpg",
       "objectPosition": "58% 35%",
       "startScale": 2.08,
@@ -86,7 +86,7 @@
       "eraBadge": "LONDON • 1846",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female curator jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "style": "warm, sharp British female curator jumping in with lively conviction, clear steady broadcast volume",
       "image": "/images/edexcel_medicine/kt3/med_kt3_l4_banner_liston_ether_1846.jpg",
       "objectPosition": "52% 38%",
       "scale": 1.04,
@@ -103,7 +103,7 @@
       "eraBadge": "MEDIEVAL TO MODERN • c1250–PRESENT",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas across centuries, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas across centuries, steady warm broadcast volume",
       "image": "/images/med_banner_kt1_1_supernatural_belief.jpg",
       "objectPosition": "50% 42%",
       "startScale": 1.06,
@@ -121,7 +121,7 @@
       "eraBadge": "MEDIEVAL • c1250–1500",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, playful British female curator challenging an assumption at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "style": "crisp, playful British female curator challenging an assumption at a brisk engaging pace, steady normal broadcast volume",
       "image": "/images/edexcel_medicine/museum/museum_01_gothic_brass_mortar_1451.jpg",
       "compareImages": [
         {
@@ -146,7 +146,7 @@
       "eraBadge": "RENAISSANCE • c1500–1700",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
+      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume",
       "image": "/images/upgraded/gcse-med-eee/med_banner_kt2_3_vesalius_dissection.jpg",
       "objectPosition": "35% 44%",
       "startScale": 1.06,
@@ -164,7 +164,7 @@
       "eraBadge": "RENAISSANCE • c1670–1740",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal broadcast volume, zero whispering",
+      "style": "sharp, punchy British female curator dropping a quick intriguing clue, steady normal broadcast volume",
       "image": "/images/edexcel_medicine/museum/museum_02_english_delftware_poppy_jar.jpg",
       "fit": "contain",
       "objectPosition": "50% 50%",
@@ -183,7 +183,7 @@
       "eraBadge": "18th & 19th CENTURY • c1700–1900",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "urgent, dramatic British documentary narrator raising the pace, steady normal broadcast volume, zero whispering",
+      "style": "urgent, dramatic British documentary narrator raising the pace, steady normal broadcast volume",
       "image": "/images/edexcel_medicine/museum/museum_03_laennec_wooden_stethoscope.jpg",
       "compareImages": [
         {
@@ -208,7 +208,7 @@
       "eraBadge": "WESTERN FRONT • 1914–18",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
-      "style": "focused, insistent British female curator contrasting battle urgency with quiet clues, brisk clarity, steady normal broadcast volume, zero whispering",
+      "style": "focused, insistent British female curator contrasting battle urgency with measured clues, brisk clarity, steady normal broadcast volume",
       "image": "/images/edexcel_medicine/museum/museum_04_ww1_army_book_wound_tags.jpg",
       "compareImages": [
         {
@@ -234,7 +234,7 @@
       "eraBadge": "MODERN BRITAIN • c1900–PRESENT",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, vivid British documentary narrator widening into twentieth-century breakthroughs, steady energetic broadcast volume, zero whispering",
+      "style": "commanding, vivid British documentary narrator widening into twentieth-century breakthroughs, steady energetic broadcast volume",
       "image": "/images/edexcel_medicine/museum/museum_05_british_standard_penicillin_phial.jpg",
       "compareImages": [
         {
@@ -260,7 +260,7 @@
       "eraBadge": "NHS BRITAIN • 1950s",
       "speaker": "Curator Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female curator slowing down into a mystery over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female curator slowing down into a mystery over near-silence, clear steady broadcast volume",
       "image": "/images/edexcel_medicine/museum/museum_06_nhs_coil_spring_spectacles.jpg",
       "fit": "contain",
       "objectPosition": "50% 50%",
@@ -279,7 +279,7 @@
       "eraBadge": "c1250–PRESENT • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/edexcel_medicine/kt4/med_kt4_1_banner_dna_sequencing_nci.jpg",
       "objectPosition": "50% 34%",
       "startScale": 1.65,

@@ -56,7 +56,7 @@
       "eraBadge": "WESTMINSTER • JAN 1066",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/anglo_saxon_norman/l03_b1_bayeux_halley_comet.jpg",
       "objectPosition": "76% 52%",
       "startScale": 2.02,
@@ -73,7 +73,7 @@
       "eraBadge": "SPRING 1066",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume",
       "image": "/images/anglo_saxon_norman/l03_b1_bayeux_halley_comet.jpg",
       "fit": "contain",
       "objectPosition": "50% 50%",
@@ -91,7 +91,7 @@
       "eraBadge": "ANGLO-SAXON • c1060",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator revealing Anglo-Saxon sophistication, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator revealing Anglo-Saxon sophistication, steady warm broadcast volume",
       "image": "/images/anglo_saxon_norman/l01_src_a_edward_silver_penny.jpg",
       "compareImages": [
         {
@@ -118,7 +118,7 @@
       "eraBadge": "SUCCESSION • 1064–66",
       "speaker": "Evidence Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, sharp British female historian weighing competing claims, steady normal broadcast volume, zero whispering",
+      "style": "crisp, sharp British female historian weighing competing claims, steady normal broadcast volume",
       "image": "/images/anglo_saxon_norman/l02_src_a_bayeux_harold_oath.jpg",
       "compareImages": [
         {
@@ -145,7 +145,7 @@
       "eraBadge": "HASTINGS • 14 OCT 1066",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, energetic British documentary narrator with rising battle tension, steady normal broadcast volume, zero whispering",
+      "style": "crisp, energetic British documentary narrator with rising battle tension, steady normal broadcast volume",
       "image": "/images/anglo_saxon_norman/l04_b2_bayeux_infantry_cavalry_scene52.jpg",
       "fit": "contain",
       "objectPosition": "50% 50%",
@@ -163,7 +163,7 @@
       "eraBadge": "CASTLES • 1066–68",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, punchy British female archivist tracing Norman occupation, steady normal broadcast volume, zero whispering",
+      "style": "sharp, punchy British female archivist tracing Norman occupation, steady normal broadcast volume",
       "image": "/images/anglo_saxon_norman/l05_banner_bayeux_hastings_motte.jpg",
       "fit": "contain",
       "objectPosition": "50% 50%",
@@ -181,7 +181,7 @@
       "eraBadge": "RESISTANCE • 1068–86",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "urgent, grave British documentary narrator raising the stakes, steady normal broadcast volume, zero whispering",
+      "style": "urgent, grave British documentary narrator raising the stakes, steady normal broadcast volume",
       "image": "/images/anglo_saxon_norman/l06_b2_cliffords_tower_york.jpg",
       "compareImages": [
         {
@@ -207,7 +207,7 @@
       "eraBadge": "NORMANISATION • 1070–88",
       "speaker": "Evidence Lens",
       "voiceKey": "female_historian",
-      "style": "focused, insistent British female historian contrasting Saxon towers with Norman cathedrals, steady normal broadcast volume, zero whispering",
+      "style": "focused, insistent British female historian contrasting Saxon towers with Norman cathedrals, steady normal broadcast volume",
       "image": "/images/anglo_saxon_norman/l01_b5_earls_barton_saxon_tower.jpg",
       "compareImages": [
         {
@@ -231,7 +231,7 @@
       "eraBadge": "ROYAL POWER • 1078–87",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, vivid British documentary narrator examining Norman government, steady energetic broadcast volume, zero whispering",
+      "style": "commanding, vivid British documentary narrator examining Norman government, steady energetic broadcast volume",
       "image": "/images/anglo_saxon_norman/l09_banner_white_tower_thames.jpg",
       "compareImages": [
         {
@@ -256,7 +256,7 @@
       "eraBadge": "DOMESDAY • 1086",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume",
       "image": "/images/anglo_saxon_norman/l11_b4_domesday_chest_kew.jpg",
       "fit": "contain",
       "objectPosition": "50% 50%",
@@ -276,7 +276,7 @@
       "eraBadge": "c1060–88 • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/anglo_saxon_norman/l04_src_a_bayeux_harold_death.jpg",
       "fit": "contain",
       "objectPosition": "50% 45%",

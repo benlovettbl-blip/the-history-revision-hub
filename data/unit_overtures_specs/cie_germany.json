@@ -56,7 +56,7 @@
       "eraBadge": "1918–1945",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/aqa_germany/l02_banner_berlin_revolution_1918.jpg",
       "objectPosition": "50% 45%",
       "startScale": 2.02,
@@ -73,7 +73,7 @@
       "eraBadge": "WEIMAR • 1918–1923",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume",
       "image": "/images/aqa_germany/l02_banner_berlin_revolution_1918.jpg",
       "objectPosition": "50% 48%",
       "scale": 1.04,
@@ -89,7 +89,7 @@
       "eraBadge": "CRISIS • 1919–1923",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator linking diplomatic humiliation to economic ruin, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator linking diplomatic humiliation to economic ruin, steady warm broadcast volume",
       "image": "/images/shared_trailer_maps/eu_map_versailles_1919.webp",
       "cutMode": "crossfade",
       "pauseAfterSec": 0.14,
@@ -109,7 +109,7 @@
       "eraBadge": "GOLDEN TWENTIES • 1924–29",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, measured British female archivist tracing recovery alongside lingering vulnerability, steady normal broadcast volume, zero whispering",
+      "style": "crisp, measured British female archivist tracing recovery alongside lingering vulnerability, steady normal broadcast volume",
       "image": "/images/aqa_germany/l04_b3_stresemann_geneva_1926.jpg",
       "compareImages": [
         {
@@ -133,7 +133,7 @@
       "eraBadge": "DEPRESSION • 1929–32",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "urgent, incisive British documentary narrator pairing mass unemployment queues with Nazi election propaganda, steady normal broadcast volume, zero whispering",
+      "style": "urgent, incisive British documentary narrator pairing mass unemployment queues with Nazi election propaganda, steady normal broadcast volume",
       "image": "/images/aqa_germany/l05_b2_unemployment_queue_berlin_1930.jpg",
       "compareImages": [
         {
@@ -159,7 +159,7 @@
       "eraBadge": "TAKEOVER • 1933–34",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, probing British female archivist contrasting elite miscalculation with rapid dictatorship, steady warm broadcast volume, zero whispering",
+      "style": "sharp, probing British female archivist contrasting elite miscalculation with rapid dictatorship, steady warm broadcast volume",
       "image": "/images/aqa_germany/l08_b2_kroll_opera_enabling_act_1933.jpg",
       "compareImages": [
         {
@@ -185,7 +185,7 @@
       "eraBadge": "DAILY LIFE • 1933–39",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "focused, analytical British documentary narrator tracing economic mobilisation and youth indoctrination, steady normal broadcast volume, zero whispering",
+      "style": "focused, analytical British documentary narrator tracing economic mobilisation and youth indoctrination, steady normal broadcast volume",
       "image": "/images/aqa_germany/l09_b2_autobahn_construction_1939.jpg",
       "compareImages": [
         {
@@ -209,7 +209,7 @@
       "eraBadge": "CONTROL • 1933–39",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "grave, steady British female archivist contrasting towering rally spectacle with quiet defiance, steady broadcast volume, zero whispering",
+      "style": "grave, steady British female archivist contrasting towering rally spectacle with measured defiance, steady broadcast volume",
       "image": "/images/aqa_germany/l12_b2_speer_cathedral_of_light_1937.jpg",
       "compareImages": [
         {
@@ -234,7 +234,7 @@
       "eraBadge": "TERROR • 1933–45",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "solemn, deeply respectful British documentary narrator conveying moral gravity and dignity, steady broadcast volume, zero whispering",
+      "style": "solemn, deeply respectful British documentary narrator conveying moral gravity and dignity, steady broadcast volume",
       "image": "/images/aqa_germany/l11_banner_aachen_synagogue_1938.jpg",
       "compareImages": [
         {
@@ -260,7 +260,7 @@
       "eraBadge": "WAR & DEFEAT • 1939–45",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely solemn British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "calm, measured, focused, intensely solemn British female archivist slowing down over near-silence, clear steady broadcast volume",
       "image": "/images/aqa_germany/l12_src_d_white_rose_leaflet_1943.jpg",
       "cutMode": "dip-black",
       "scoreDrop": true,
@@ -280,7 +280,7 @@
       "eraBadge": "1918–1945 • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
       "objectPosition": "50% 42%",
       "startScale": 1.52,

@@ -56,7 +56,7 @@
       "eraBadge": "1894–1918",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/aqa_conflict_ww1/l01_b3_nine_sovereigns_1910.jpg",
       "objectPosition": "52% 40%",
       "startScale": 2.08,
@@ -72,7 +72,7 @@
       "eraBadge": "ALLIANCES & RIVALRY • 1894–1912",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume",
       "image": "/images/aqa_conflict_ww1/l01_b3_nine_sovereigns_1910.jpg",
       "objectPosition": "50% 45%",
       "scale": 1.04,
@@ -89,7 +89,7 @@
       "eraBadge": "CRISES • 1905–1913",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas with steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas with steady warm broadcast volume",
       "image": "/images/shared_trailer_maps/eu_map_ww1_alliances_1914.webp",
       "cutMode": "crossfade",
       "pauseAfterSec": 0.72,
@@ -108,7 +108,7 @@
       "eraBadge": "JULY CRISIS • SUMMER 1914",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "urgent, incisive British female archivist tracing the July Crisis chain reaction, steady normal broadcast volume, zero whispering",
+      "style": "urgent, incisive British female archivist tracing the July Crisis chain reaction, steady normal broadcast volume",
       "image": "/images/aqa_conflict_ww1/l04_banner_sarajevo_arrest_1914.jpg",
       "compareImages": [
         {
@@ -133,7 +133,7 @@
       "eraBadge": "STALEMATE • AUTUMN 1914",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, measured British documentary narrator contrasting bold invasion plans with mud and barbed wire, steady normal broadcast volume, zero whispering",
+      "style": "crisp, measured British documentary narrator contrasting bold invasion plans with mud and barbed wire, steady normal broadcast volume",
       "image": "/images/aqa_conflict_ww1/l06_b2_german_trench_1915.jpg",
       "compareImages": [
         {
@@ -158,7 +158,7 @@
       "eraBadge": "WESTERN FRONT • 1915–1917",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "grave, steady British female archivist pairing industrial weaponry with human endurance in the mud, steady normal broadcast volume, zero whispering",
+      "style": "grave, steady British female archivist pairing industrial weaponry with human endurance in the mud, steady normal broadcast volume",
       "image": "/images/aqa_conflict_ww1/l07_b4_flooded_trench_ypres_1917.jpg",
       "compareImages": [
         {
@@ -182,7 +182,7 @@
       "eraBadge": "GALLIPOLI & AT SEA • 1914–1917",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, clear British documentary narrator widening the scope to Gallipoli, empire troops, and the North Sea, steady broadcast volume, zero whispering",
+      "style": "commanding, clear British documentary narrator widening the scope to Gallipoli, empire troops, and the North Sea, steady broadcast volume",
       "image": "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg",
       "compareImages": [
         {
@@ -208,7 +208,7 @@
       "eraBadge": "TURNING POINT • 1917",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, probing British female archivist contrasting revolution in Petrograd with coded diplomacy, steady normal broadcast volume, zero whispering",
+      "style": "sharp, probing British female archivist contrasting revolution in Petrograd with coded diplomacy, steady normal broadcast volume",
       "image": "/images/aqa_conflict_ww1/l09_b3_zimmermann_telegram_1917.jpg",
       "compareImages": [
         {
@@ -234,7 +234,7 @@
       "eraBadge": "SPRING TO HUNDRED DAYS • 1918",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, energetic British documentary narrator tracing Germany’s last gamble and the Allied Hundred Days, steady broadcast volume, zero whispering",
+      "style": "crisp, energetic British documentary narrator tracing Germany’s last gamble and the Allied Hundred Days, steady broadcast volume",
       "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
       "compareImages": [
         {
@@ -260,7 +260,7 @@
       "eraBadge": "GERMAN REVOLUTION • NOV 1918",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely solemn British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "calm, measured, focused, intensely solemn British female archivist slowing down over near-silence, clear steady broadcast volume",
       "image": "/images/aqa_conflict_ww1/l12_src_b_abdication_decree_1918.jpg",
       "fit": "contain",
       "objectPosition": "50% 48%",
@@ -280,7 +280,7 @@
       "eraBadge": "1894–1918 • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/aqa_conflict_ww1/l12_b5_compiegne_armistice_1918.jpg",
       "objectPosition": "52% 46%",
       "startScale": 1.56,

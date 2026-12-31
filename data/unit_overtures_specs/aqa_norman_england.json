@@ -61,7 +61,7 @@
       "eraBadge": "c1066–c1100",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/aqa_norman_england/cover_unit_norman.jpg",
       "objectPosition": "28% 36%",
       "startScale": 2.05,
@@ -78,7 +78,7 @@
       "eraBadge": "OCTOBER 1066",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady broadcast volume",
       "image": "/images/aqa_norman_england/cover_unit_norman.jpg",
       "objectPosition": "50% 48%",
       "scale": 1.04,
@@ -94,7 +94,7 @@
       "eraBadge": "SUCCESSION & HASTINGS • 1066",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas across 1066, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas across 1066, steady warm broadcast volume",
       "image": "/images/aqa_norman_england/l02_bayeux_infantry_cavalry.jpg",
       "compareImages": [
         {
@@ -121,7 +121,7 @@
       "eraBadge": "REVOLTS & HARRYING • 1067–1075",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "grave, steady British female archivist speaking with quiet dignity over conquest and devastation, steady normal broadcast volume, zero whispering",
+      "style": "grave, steady British female archivist speaking with measured dignity over conquest and devastation, steady normal broadcast volume",
       "image": "/images/aqa_norman_england/l03_cliffords_tower_york.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.06,
@@ -138,7 +138,7 @@
       "eraBadge": "LORDSHIP & WHITE TOWER • c1070–1086",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
+      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume",
       "image": "/images/aqa_norman_england/he_2028_white_tower_thames.jpg",
       "compareImages": [
         {
@@ -164,7 +164,7 @@
       "eraBadge": "LAW & DOMESDAY • 1086",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "sharp, probing British female archivist examining primary records, steady normal broadcast volume, zero whispering",
+      "style": "sharp, probing British female archivist examining primary records, steady normal broadcast volume",
       "image": "/images/aqa_norman_england/l06_domesday_warwickshire.jpg",
       "compareImages": [
         {
@@ -191,7 +191,7 @@
       "eraBadge": "VILLAGES & TOWNS • c1066–c1100",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "measured, vivid British documentary narrator contrasting rural continuity with Norman change, steady warm broadcast volume, zero whispering",
+      "style": "measured, vivid British documentary narrator contrasting rural continuity with Norman change, steady warm broadcast volume",
       "image": "/images/aqa_norman_england/l07_saxon_ploughmen_ms.jpg",
       "compareImages": [
         {
@@ -217,7 +217,7 @@
       "eraBadge": "CHURCH & CATHEDRALS • 1070–1095",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "focused, incisive British female archivist contrasting Saxon towers with Romanesque cathedrals, brisk clarity, steady normal broadcast volume, zero whispering",
+      "style": "focused, incisive British female archivist contrasting Saxon towers with Romanesque cathedrals, brisk clarity, steady normal broadcast volume",
       "image": "/images/aqa_norman_england/l10_durham_cathedral_nave.jpg",
       "compareImages": [
         {
@@ -241,7 +241,7 @@
       "eraBadge": "CROWN & PAPACY • 1087–1100",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "commanding, vivid British documentary narrator tracing Crown–Church conflict, steady energetic broadcast volume, zero whispering",
+      "style": "commanding, vivid British documentary narrator tracing Crown–Church conflict, steady energetic broadcast volume",
       "image": "/images/aqa_norman_england/l04_rufus_stone.jpg",
       "objectPosition": "50% 54%",
       "startScale": 1.06,
@@ -259,7 +259,7 @@
       "eraBadge": "HISTORIC ENVIRONMENT • 1066–1100",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "measured, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume",
       "image": "/images/aqa_norman_england/he_2029_castle_acre_west_front.jpg",
       "objectPosition": "50% 48%",
       "startScale": 1.02,
@@ -277,7 +277,7 @@
       "eraBadge": "c1066–c1100 • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/aqa_norman_england/he_2027_battle_abbey_senlac_ridge.jpg",
       "objectPosition": "50% 46%",
       "startScale": 1.65,

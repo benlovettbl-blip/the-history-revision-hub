@@ -56,7 +56,7 @@
       "eraBadge": "1918–1939",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator opening with sharp, engaging curiosity, steady warm broadcast volume",
       "image": "/images/aqa_conflict_interwar/unit_cover_versailles_hall_of_mirrors_1919.jpg",
       "objectPosition": "52% 56%",
       "startScale": 2.02,
@@ -73,7 +73,7 @@
       "eraBadge": "INTER-WAR EUROPE • 1918–1939",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume",
       "image": "/images/aqa_conflict_interwar/unit_cover_versailles_hall_of_mirrors_1919.jpg",
       "objectPosition": "50% 48%",
       "scale": 1.04,
@@ -90,7 +90,7 @@
       "eraBadge": "PEACEMAKING • 1918–1919",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "engaged, vivid British documentary narrator widening the canvas across shattered Europe, steady warm broadcast volume, zero whispering",
+      "style": "engaged, vivid British documentary narrator widening the canvas across shattered Europe, steady warm broadcast volume",
       "image": "/images/aqa_conflict_interwar/l01_b1_compiegne_armistice_1918.jpg",
       "compareImages": [
         {
@@ -115,7 +115,7 @@
       "eraBadge": "DIKTAT & RUHR • 1919–1923",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "crisp, inquisitive British female archivist linking Versailles clauses to European outrage, steady normal broadcast volume, zero whispering",
+      "style": "crisp, inquisitive British female archivist linking Versailles clauses to European outrage, steady normal broadcast volume",
       "image": "/images/shared_trailer_maps/eu_map_versailles_1919.webp",
       "cutMode": "hard",
       "pauseAfterSec": 0.1,
@@ -135,7 +135,7 @@
       "eraBadge": "COLLECTIVE SECURITY • 1920",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "crisp, measured British documentary narrator contrasting lofty Geneva hopes with structural flaws, steady normal broadcast volume, zero whispering",
+      "style": "crisp, measured British documentary narrator contrasting lofty Geneva hopes with structural flaws, steady normal broadcast volume",
       "image": "/images/aqa_conflict_interwar/l05_b2_palais_wilson_geneva.jpg",
       "compareImages": [
         {
@@ -161,7 +161,7 @@
       "eraBadge": "HOPE & SLUMP • 1925–1932",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "urgent, incisive British female archivist contrasting 1920s pacts with the 1929 economic shock, steady normal broadcast volume, zero whispering",
+      "style": "urgent, incisive British female archivist contrasting 1920s pacts with the 1929 economic shock, steady normal broadcast volume",
       "image": "/images/aqa_conflict_interwar/l07_b2_kellogg_briand_1928.jpg",
       "compareImages": [
         {
@@ -188,7 +188,7 @@
       "eraBadge": "CRISIS • 1931–1936",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "sharp, probing British documentary narrator tracing the collapse of collective security, steady warm broadcast volume, zero whispering",
+      "style": "sharp, probing British documentary narrator tracing the collapse of collective security, steady warm broadcast volume",
       "image": "/images/aqa_conflict_interwar/l08_src_b_haile_selassie_geneva_1936.jpg",
       "compareImages": [
         {
@@ -214,7 +214,7 @@
       "eraBadge": "EXPANSION • 1933–1937",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "focused, analytical British female archivist tracing Nazi rearmament and fascist alliances, steady normal broadcast volume, zero whispering",
+      "style": "focused, analytical British female archivist tracing Nazi rearmament and fascist alliances, steady normal broadcast volume",
       "image": "/images/aqa_conflict_interwar/l10_b1_guernica_ruins_1937.jpg",
       "compareImages": [
         {
@@ -238,7 +238,7 @@
       "eraBadge": "APPEASEMENT • 1938–1939",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "grave, steady British documentary narrator contrasting Heston cheering with tanks in Prague, steady broadcast volume, zero whispering",
+      "style": "grave, steady British documentary narrator contrasting Heston cheering with tanks in Prague, steady broadcast volume",
       "image": "/images/shared_trailer_maps/eu_map_expansion_1936_39.webp",
       "cutMode": "hard",
       "pauseAfterSec": 0.8,
@@ -258,7 +258,7 @@
       "eraBadge": "OUTBREAK • AUGUST–SEPTEMBER 1939",
       "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "calm, hushed, intensely solemn British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "style": "calm, measured, focused, intensely solemn British female archivist slowing down over near-silence, clear steady broadcast volume",
       "image": "/images/aqa_conflict_interwar/l12_b3_invasion_of_poland_1939.jpg",
       "objectPosition": "50% 50%",
       "startScale": 1.03,
@@ -277,7 +277,7 @@
       "eraBadge": "1918–1939 • YOU DECIDE",
       "speaker": "The Big Enquiry",
       "voiceKey": "male_historian",
-      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with measured gravitas, steady warm broadcast volume",
       "image": "/images/aqa_conflict_interwar/l04_src_b_dyson_cannon_fodder_1919.jpg",
       "fit": "contain",
       "objectPosition": "50% 48%",
