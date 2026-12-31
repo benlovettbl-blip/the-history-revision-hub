@@ -4418,6 +4418,447 @@
           "subtitle": "Compare this sunlit lab with a medieval bedside. By eighteen eighty-five, finding cures meant microscopes, sterile glass, and measured experiments — not guesswork."
         }
       ]
+    },
+    "med_l1_5_tournai_burial": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "voiceKey": "male_historian",
+      "voiceGender": "male",
+      "tone": "solemn",
+      "matchSourceIds": [
+        "med_l1_5_tournai_burial"
+      ],
+      "matchImageSubstrings": [
+        "med_l1_5_b4_tournai_plague_coffin_burial_1349.jpg"
+      ],
+      "title": "Burying Plague Victims at Tournai, Chronicle of Gilles li Muisis (1349)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • FLANDERS, 1349",
+      "image": "/images/edexcel_medicine/kt12/med_l1_5_b4_tournai_plague_coffin_burial_1349.jpg",
+      "audio": "/audio/source_tours/med_l1_5_tournai_burial.mp3",
+      "audioHash": "af05e07df54c7dff",
+      "credit": "Gilles li Muisis, Burying Plague Victims at Tournai (1349) • Royal Library of Belgium, MS 13076–77 (Public Domain)",
+      "durationSec": 35.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Hooded Bearers",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 30,
+          "originY": 36,
+          "subtitle": "Two hooded bearers lower a bare wooden coffin straight into tall churchyard grass, with no carved stones or waiting mourners."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Open Grave and Spade",
+          "startSec": 9.9,
+          "scale": 2,
+          "originX": 52,
+          "originY": 22,
+          "subtitle": "Above the tilted lid, a gravedigger’s boot rests beside a spade. When plague hit Flanders in thirteen forty-nine, burials turned hurried and overflowing."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fear Without Medical Answers",
+          "startSec": 21.4,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "Abbot Gilles li Muisis recorded this scene the very year the epidemic struck Tournai — showing a terrified world blaming God’s anger and bad air, never fleas."
+        }
+      ]
+    },
+    "med_l3_4_st_barts_aseptic": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "voiceKey": "female_historian",
+      "voiceGender": "female",
+      "matchSourceIds": [
+        "med_l3_4_st_barts_aseptic"
+      ],
+      "matchImageSubstrings": [
+        "med_kt3_l4_b5_st_barts_aseptic_nurse_wellcome.jpg"
+      ],
+      "title": "Aseptic Operating Theatre at St Bartholomew’s Hospital (c.1895)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON, c.1895",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l4_b5_st_barts_aseptic_nurse_wellcome.jpg",
+      "audio": "/audio/source_tours/med_l3_4_st_barts_aseptic.mp3",
+      "audioHash": "229a850032ae2409",
+      "credit": "Operating Theatre at St Bartholomew’s Hospital, c.1895 • Wellcome Collection (CC BY 4.0 / Public Domain)",
+      "durationSec": 39.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Metal Trays and Clean Linen",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 30,
+          "originY": 66,
+          "subtitle": "Start at the wheeled tables in the foreground: gleaming metal frames draped in freshly laundered white cloths, built to replace blood-soaked wooden benches."
+        },
+        {
+          "id": "b2",
+          "label": "2. Glazed Tiles and Scrub Sinks",
+          "startSec": 11.8,
+          "scale": 1.9,
+          "originX": 66,
+          "originY": 52,
+          "subtitle": "Behind the nurse in her crisp white apron stand sealed glass sterilising jars, porcelain scrub basins, and wide opening windows flooding the tiled walls with daylight."
+        },
+        {
+          "id": "b3",
+          "label": "3. Keeping Microbes Out",
+          "startSec": 25.2,
+          "scale": 1.12,
+          "originX": 48,
+          "originY": 48,
+          "subtitle": "Just thirty years after Lister sprayed stinging carbolic acid, London hospitals switched to aseptic theatres. Keeping germs out entirely drove surgical deaths below five per cent."
+        }
+      ]
+    },
+    "med_l4_1_crick_sketch": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "voiceKey": "male_historian",
+      "voiceGender": "male",
+      "matchSourceIds": [
+        "med_l4_1_crick_sketch"
+      ],
+      "matchImageSubstrings": [
+        "med_kt4_1_b3_crick_1953_pencil_sketch.jpg"
+      ],
+      "title": "Francis Crick’s Original Pencil Sketch of the DNA Double Helix (1953)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CAMBRIDGE, 1953",
+      "image": "/images/edexcel_medicine/kt4/med_kt4_1_b3_crick_1953_pencil_sketch.jpg",
+      "audio": "/audio/source_tours/med_l4_1_crick_sketch.mp3",
+      "audioHash": "bd866657d1ee9d3c",
+      "credit": "Francis Crick, Pencil Sketch of DNA Double Helix (1953) • Wellcome Collection (CC BY 4.0)",
+      "durationSec": 35.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Spiralling Backbones",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 36,
+          "subtitle": "Two faint graphite ribbons twist around an invisible cylinder, sketched hurriedly in ordinary pencil on a blank Cambridge sheet."
+        },
+        {
+          "id": "b2",
+          "label": "2. Paired Rungs Across the Core",
+          "startSec": 8.9,
+          "scale": 2.1,
+          "originX": 54,
+          "originY": 50,
+          "subtitle": "Look between those spirals at the flattened oval rungs stacked down the centre. That pairing explains how every strand carries and copies hereditary instructions across living cells."
+        },
+        {
+          "id": "b3",
+          "label": "3. Built on Rosalind Franklin’s X-Ray",
+          "startSec": 21.4,
+          "scale": 1.14,
+          "originX": 52,
+          "originY": 46,
+          "subtitle": "Francis Crick drew this rough double helix in nineteen fifty-three using Rosalind Franklin’s X-ray diffraction evidence, Photo fifty-one. One scribbled outline unlocked modern genetic testing and targeted cancer research."
+        }
+      ]
+    },
+    "med_l5_4_etaples_train": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "voiceKey": "female_historian",
+      "voiceGender": "female",
+      "matchSourceIds": [
+        "med_l5_4_etaples_train"
+      ],
+      "matchImageSubstrings": [
+        "med_kt5_l54_b6_vad_ambulance_train_etaples_iwm3089.jpg"
+      ],
+      "title": "Olive Mudie-Cooke — VAD Ambulances Meeting a Hospital Train at Étaples (1919)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • ÉTAPLES, 1918–19",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l54_b6_vad_ambulance_train_etaples_iwm3089.jpg",
+      "audio": "/audio/source_tours/med_l5_4_etaples_train.mp3",
+      "audioHash": "35fcadab4bb51dd3",
+      "credit": "Olive Mudie-Cooke, VAD Ambulances Meeting a Train at Night, Étaples (1919) • IWM Art 3089 (Public Domain)",
+      "durationSec": 38.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Red-Cross Ambulances Under Lamps",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 54,
+          "subtitle": "Under yellow railway lamps, two dark motor ambulances marked with bold red crosses reverse right alongside green hospital train carriages, rear doors swung wide."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stretcher Cases Waiting at Night",
+          "startSec": 12.1,
+          "scale": 2,
+          "originX": 22,
+          "originY": 70,
+          "subtitle": "Out on the dim tarmac, bearers haul loaded stretchers past huddled wounded men wrapped in brown blankets, waiting to board before dawn."
+        },
+        {
+          "id": "b3",
+          "label": "3. Women Driving the Evacuation Chain",
+          "startSec": 23.3,
+          "scale": 1.15,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "Volunteer ambulance driver Olive Mudie-Cooke drew this pastel scene at Étaples after working night shifts herself. Women drivers and coastal trains turned chaotic battlefield rescues into a lifesaving relay."
+        }
+      ]
+    },
+    "med_l5_7_wound_tags": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "voiceKey": "male_historian",
+      "voiceGender": "male",
+      "matchSourceIds": [
+        "med_l5_7_wound_tags"
+      ],
+      "matchImageSubstrings": [
+        "museum_04_ww1_army_book_wound_tags.jpg"
+      ],
+      "title": "British Army Field Medical Wound-Tag Book (First World War, 1914–18)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BRITISH SECTOR, 1914–18",
+      "image": "/images/edexcel_medicine/museum/museum_04_ww1_army_book_wound_tags.jpg",
+      "audio": "/audio/source_tours/med_l5_7_wound_tags.mp3",
+      "audioHash": "fbe5ceabbb832647",
+      "credit": "British Army Field Medical Wound-Tag Book, 1914–18 • Science Museum Group / Wellcome Collection (CC BY 4.0)",
+      "durationSec": 39.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Red-Bordered Triage Cards",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 30,
+          "originY": 56,
+          "subtitle": "Red-bordered cards printed straight inside a leather pocket book demand five brutal facts: name, regiment, wound, treatment, and medical officer’s signature."
+        },
+        {
+          "id": "b2",
+          "label": "2. Punched Hole for the Tunic Button",
+          "startSec": 10.5,
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 70,
+          "subtitle": "That small circular hole punched near the left border held a tie-string so bearers could loop a waterproof slip directly onto a wounded soldier’s coat beneath shellfire."
+        },
+        {
+          "id": "b3",
+          "label": "3. Paperwork That Saved Lives",
+          "startSec": 24.1,
+          "scale": 1.14,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Tracking exact injections stopped deadly double doses of morphine further down the evacuation chain. Those same surviving tags now let historians count real casualty patterns instead of relying on guesswork."
+        }
+      ]
+    },
+    "med_l3_5_father_thames": {
+      "mode": "source_tour",
+      "kind": "cartoon",
+      "voice": "Two-Voice Studio Dialogue",
+      "ctaLabel": "Listen (1:31)",
+      "matchSourceIds": [
+        "med_l3_5_father_thames",
+        "cartoon_leech_father_thames_1858"
+      ],
+      "matchImageSubstrings": [
+        "med_kt3_l5_s3_father_thames_punch_1858.jpg"
+      ],
+      "title": "Father Thames Introducing His Offspring to the Fair City of London",
+      "eyebrow": "John Leech · Punch, 3 July 1858",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l5_s3_father_thames_punch_1858.jpg",
+      "audio": "/audio/source_tours/cartoon_leech_father_thames_1858_v8.mp3",
+      "credit": "John Leech, Father Thames Introducing His Offspring to the Fair City of London, Punch, Vol. XXXV, p. 5 (3 July 1858). British Library / Wikimedia Commons (Public Domain).",
+      "durationSec": 91,
+      "archivalPrompt": null,
+      "visualDare": {
+        "prompt": "Hidden Target: Tap the tiny italic subtitle at the very bottom mocking MPs inside Parliament — or press Listen.",
+        "targetX": 50,
+        "targetY": 96,
+        "radius": 14,
+        "hitText": "Dead on — A Design for a Fresco in the New Houses of Parliament! MPs sat inches from this stench.",
+        "missText": "Read the tiny italic line right underneath the bold black title at the very bottom..."
+      },
+      "painterTrack": null,
+      "classChallenge": {
+        "verbal": {
+          "title": "60-Second Turn & Talk",
+          "prompt": "Why did the summer 'Great Stink' of 1858 achieve in eighteen days what twenty years of cholera outbreaks and Edwin Chadwick reports had failed to do?",
+          "tip": "Look at the italic subtitle mocking Parliament — MPs only acted fast once the smell literally invaded their own riverside debating rooms."
+        },
+        "written": {
+          "title": "3-Sentence Curator Plaque",
+          "contextFacts": [
+            "During the hot summer of 1858, raw sewage baking on the tidal Thames — the Great Stink — forced MPs to soak Westminster curtains in chloride of lime.",
+            "Cholera had already killed tens of thousands across London in 1832, 1848, and 1854 before John Snow’s Broad Street proof.",
+            "On 2 August 1858 Parliament passed the Metropolis Management Amendment Act unlocking £3 million for Joseph Bazalgette’s intercepting sewers."
+          ],
+          "task": "Write 3 clear sentences explaining how Leech links Thames pollution to lethal disease AND why 1858 finally broke laissez-faire resistance."
+        },
+        "spotter": {
+          "title": "Cold-Call Prove It",
+          "prompt": "Drop 2 Spotter Pins: Pin 1 on the three named disease 'offspring' creeping out of the river, and Pin 2 on the detail linking Westminster’s MPs directly to the crisis."
+        }
+      },
+      "annotationHotspots": [
+        {
+          "num": 1,
+          "x": 70,
+          "y": 36,
+          "cue": "Father Thames monster",
+          "prompt": "Look at his matted hair and mud-caked beard: why show the river as a rotting giant?"
+        },
+        {
+          "num": 2,
+          "x": 58,
+          "y": 62,
+          "cue": "Diphtheria, Scrofula & Cholera",
+          "prompt": "Read the three labels under their feet: why name them Father Thames’s 'offspring'?"
+        },
+        {
+          "num": 3,
+          "x": 22,
+          "y": 46,
+          "cue": "Lady London & City shield",
+          "prompt": "Why does the crowned figure recoil in horror even before she knows about bacteria?"
+        },
+        {
+          "num": 4,
+          "x": 33,
+          "y": 84,
+          "cue": "Floating dead animals",
+          "prompt": "What everyday filth choked the tidal river in 1858 alongside factory smoke behind?"
+        },
+        {
+          "num": 5,
+          "x": 50,
+          "y": 96,
+          "cue": "Parliament fresco subtitle",
+          "prompt": "Why suggest hanging this horror inside the brand-new Houses of Parliament?"
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Lady London Recoils",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 0,
+          "durSec": 14.9,
+          "isPullBack": false,
+          "scale": 2.35,
+          "originX": 22,
+          "originY": 44,
+          "subtitle": "Beneath the distant dome of St Paul’s on the left, the Fair City of London wears a stone castle crown and grips the City’s red-cross shield — throwing a hand to her chest in shock at what climbs onto her banks."
+        },
+        {
+          "id": "b1",
+          "label": "2. Three Deadly Children",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 14.9,
+          "durSec": 19.96,
+          "isPullBack": false,
+          "scale": 2.2,
+          "originX": 64,
+          "originY": 50,
+          "subtitle": "Out of the swirling scum rises Father Thames, draped in river weeds and sewage. Tenderly, he leads forward three skeletal, wide-eyed children labelled right along the mud beneath their feet: Diphtheria, Scrofula, and crouching Cholera."
+        },
+        {
+          "id": "b2",
+          "label": "3. Filth & Miasma Fear",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 34.86,
+          "durSec": 18.64,
+          "isPullBack": false,
+          "scale": 2.25,
+          "originX": 52,
+          "originY": 78,
+          "subtitle": "Floating belly-up beside them are dead bloated dogs and pigs, while factory chimneys belch smoke across the far bank. Remember — in 1858, most doctors still blamed deadly smell, or miasma, rather than invisible germs."
+        },
+        {
+          "id": "b3",
+          "label": "4. Eighteen Days to Act",
+          "speaker": "Cartoonist’s Eye",
+          "voiceKey": "female_historian",
+          "startSec": 53.5,
+          "durSec": 21.53,
+          "isPullBack": false,
+          "scale": 2.6,
+          "originX": 50,
+          "originY": 96,
+          "subtitle": "Drop down to the sting in the bottom line: A Design for a Fresco in the New Houses of Parliament. Because the Great Stink choked MPs inside riverside Westminster, they soaked their curtains in lime — and passed a massive three-million-pound sewer loan in just eighteen days."
+        },
+        {
+          "id": "b4",
+          "label": "5. Bazalgette’s Sewers",
+          "speaker": "Historian",
+          "voiceKey": "male_historian",
+          "startSec": 75.03,
+          "durSec": 15.99,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "For decades, laissez-faire politicians ignored poor neighbourhoods dying of bad water. Only when the stink invaded Parliament itself did London finally build Joseph Bazalgette’s giant brick sewers."
+        }
+      ]
+    },
+    "med_l4_4_penicillin_poster": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour (0:47)",
+      "matchSourceIds": [
+        "med_l4_4_penicillin_poster"
+      ],
+      "title": "Allied Wartime Penicillin Motivational Poster: 'Penicillin Saves Soldiers' Lives!' (1944)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WWII, 1944",
+      "image": "/images/edexcel_medicine/kt4/med_kt4_4_s3_penicillin_saves_soldiers_poster.jpg",
+      "audio": "/audio/source_tours/ed4md_l11_src_d.mp3",
+      "audioHash": "af6ec0f5ac43b83f",
+      "credit": "World War II Industrial Production Poster: \"Penicillin — The New Life-Saving Drug Saves Soldiers’ Lives!\" (c. 1943–1944) • Science History Institute / National Library of Medicine (NLM ID 101454641) / Wikimedia Commons",
+      "durationSec": 46.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The New Life-Saving Drug",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 46,
+          "originY": 14,
+          "subtitle": "Read the bold wartime headline across the top: Penicillin, the new life-saving drug, saves soldiers’ lives! By 1944, Allied factories were racing to turn Howard Florey and Ernst Chain’s fragile mould into mass-produced medicine."
+        },
+        {
+          "id": "b2",
+          "label": "2. Smiling Back to Health",
+          "startSec": 15.5,
+          "scale": 2.05,
+          "originX": 40,
+          "originY": 46,
+          "subtitle": "Focus on the smiling wounded soldier propped against crisp hospital pillows with a red book in hand. Before penicillin, a single infected shell splinter could trigger fatal septicaemia or force amputation."
+        },
+        {
+          "id": "b3",
+          "label": "3. Factory Urgency Before D-Day",
+          "startSec": 29.7,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 80,
+          "subtitle": "Drop to the crimson banner below: Men who might have died will live if you give this job everything you’ve got! Backed by American deep-tank fermentation and wartime funding, penicillin saved tens of thousands after D-Day."
+        }
+      ],
+      "matchImageSubstrings": [
+        "med_kt4_4_s3_penicillin_saves_soldiers_poster.jpg"
+      ]
     }
   }
 }

@@ -3668,6 +3668,217 @@
           "text": "Compare this sunlit lab with a medieval bedside. By eighteen eighty-five, finding cures meant microscopes, sterile glass, and measured experiments — not guesswork."
         }
       ]
+    },
+    {
+      "id": "med_l1_5_tournai_burial",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "matchSourceIds": [
+        "med_l1_5_tournai_burial"
+      ],
+      "matchImageSubstrings": [
+        "med_l1_5_b4_tournai_plague_coffin_burial_1349.jpg"
+      ],
+      "title": "Burying Plague Victims at Tournai, Chronicle of Gilles li Muisis (1349)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • FLANDERS, 1349",
+      "image": "/images/edexcel_medicine/kt12/med_l1_5_b4_tournai_plague_coffin_burial_1349.jpg",
+      "credit": "Gilles li Muisis, Burying Plague Victims at Tournai (1349) • Royal Library of Belgium, MS 13076–77 (Public Domain)",
+      "styleSuffix": "speaking with quiet medieval solemnity and unhurried documentary weight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Hooded Bearers",
+          "scale": 1.9,
+          "originX": 30,
+          "originY": 36,
+          "text": "Two hooded bearers lower a bare wooden coffin straight into tall churchyard grass, with no carved stones or waiting mourners."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Open Grave and Spade",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 22,
+          "text": "Above the tilted lid, a gravedigger’s boot rests beside a spade. When plague hit Flanders in thirteen forty-nine, burials turned hurried and overflowing."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fear Without Medical Answers",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 54,
+          "text": "Abbot Gilles li Muisis recorded this scene the very year the epidemic struck Tournai — showing a terrified world blaming God’s anger and bad air, never fleas."
+        }
+      ]
+    },
+    {
+      "id": "med_l3_4_st_barts_aseptic",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "med_l3_4_st_barts_aseptic"
+      ],
+      "matchImageSubstrings": [
+        "med_kt3_l4_b5_st_barts_aseptic_nurse_wellcome.jpg"
+      ],
+      "title": "Aseptic Operating Theatre at St Bartholomew’s Hospital (c.1895)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON, c.1895",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l4_b5_st_barts_aseptic_nurse_wellcome.jpg",
+      "credit": "Operating Theatre at St Bartholomew’s Hospital, c.1895 • Wellcome Collection (CC BY 4.0 / Public Domain)",
+      "styleSuffix": "speaking with crisp analytical clarity and quiet wonder at surgical progress",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Metal Trays and Clean Linen",
+          "scale": 1.95,
+          "originX": 30,
+          "originY": 66,
+          "text": "Start at the wheeled tables in the foreground: gleaming metal frames draped in freshly laundered white cloths, built to replace blood-soaked wooden benches."
+        },
+        {
+          "id": "b2",
+          "label": "2. Glazed Tiles and Scrub Sinks",
+          "scale": 1.9,
+          "originX": 66,
+          "originY": 52,
+          "text": "Behind the nurse in her crisp white apron stand sealed glass sterilising jars, porcelain scrub basins, and wide opening windows flooding the tiled walls with daylight."
+        },
+        {
+          "id": "b3",
+          "label": "3. Keeping Microbes Out",
+          "scale": 1.12,
+          "originX": 48,
+          "originY": 48,
+          "text": "Just thirty years after Lister sprayed stinging carbolic acid, London hospitals switched to aseptic theatres. Keeping germs out entirely drove surgical deaths below five per cent."
+        }
+      ]
+    },
+    {
+      "id": "med_l4_1_crick_sketch",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "med_l4_1_crick_sketch"
+      ],
+      "matchImageSubstrings": [
+        "med_kt4_1_b3_crick_1953_pencil_sketch.jpg"
+      ],
+      "title": "Francis Crick’s Original Pencil Sketch of the DNA Double Helix (1953)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CAMBRIDGE, 1953",
+      "image": "/images/edexcel_medicine/kt4/med_kt4_1_b3_crick_1953_pencil_sketch.jpg",
+      "credit": "Francis Crick, Pencil Sketch of DNA Double Helix (1953) • Wellcome Collection (CC BY 4.0)",
+      "styleSuffix": "speaking with lively intellectual curiosity and sharp scientific storytelling",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Two Spiralling Backbones",
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 36,
+          "text": "Two faint graphite ribbons twist around an invisible cylinder, sketched hurriedly in ordinary pencil on a blank Cambridge sheet."
+        },
+        {
+          "id": "b2",
+          "label": "2. Paired Rungs Across the Core",
+          "scale": 2.1,
+          "originX": 54,
+          "originY": 50,
+          "text": "Look between those spirals at the flattened oval rungs stacked down the centre. That pairing explains how every strand carries and copies hereditary instructions across living cells."
+        },
+        {
+          "id": "b3",
+          "label": "3. Built on Rosalind Franklin’s X-Ray",
+          "scale": 1.14,
+          "originX": 52,
+          "originY": 46,
+          "text": "Francis Crick drew this rough double helix in nineteen fifty-three using Rosalind Franklin’s X-ray diffraction evidence, Photo fifty-one. One scribbled outline unlocked modern genetic testing and targeted cancer research."
+        }
+      ]
+    },
+    {
+      "id": "med_l5_4_etaples_train",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "med_l5_4_etaples_train"
+      ],
+      "matchImageSubstrings": [
+        "med_kt5_l54_b6_vad_ambulance_train_etaples_iwm3089.jpg"
+      ],
+      "title": "Olive Mudie-Cooke — VAD Ambulances Meeting a Hospital Train at Étaples (1919)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • ÉTAPLES, 1918–19",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l54_b6_vad_ambulance_train_etaples_iwm3089.jpg",
+      "credit": "Olive Mudie-Cooke, VAD Ambulances Meeting a Train at Night, Étaples (1919) • IWM Art 3089 (Public Domain)",
+      "styleSuffix": "speaking with atmospheric wartime restraint and vivid eyewitness empathy",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Red-Cross Ambulances Under Lamps",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 54,
+          "text": "Under yellow railway lamps, two dark motor ambulances marked with bold red crosses reverse right alongside green hospital train carriages, rear doors swung wide."
+        },
+        {
+          "id": "b2",
+          "label": "2. Stretcher Cases Waiting at Night",
+          "scale": 2.0,
+          "originX": 22,
+          "originY": 70,
+          "text": "Out on the dim tarmac, bearers haul loaded stretchers past huddled wounded men wrapped in brown blankets, waiting to board before dawn."
+        },
+        {
+          "id": "b3",
+          "label": "3. Women Driving the Evacuation Chain",
+          "scale": 1.15,
+          "originX": 52,
+          "originY": 48,
+          "text": "Volunteer ambulance driver Olive Mudie-Cooke drew this pastel scene at Étaples after working night shifts herself. Women drivers and coastal trains turned chaotic battlefield rescues into a lifesaving relay."
+        }
+      ]
+    },
+    {
+      "id": "med_l5_7_wound_tags",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "med_l5_7_wound_tags"
+      ],
+      "matchImageSubstrings": [
+        "museum_04_ww1_army_book_wound_tags.jpg"
+      ],
+      "title": "British Army Field Medical Wound-Tag Book (First World War, 1914–18)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BRITISH SECTOR, 1914–18",
+      "image": "/images/edexcel_medicine/museum/museum_04_ww1_army_book_wound_tags.jpg",
+      "credit": "British Army Field Medical Wound-Tag Book, 1914–18 • Science Museum Group / Wellcome Collection (CC BY 4.0)",
+      "styleSuffix": "speaking with sharp forensic precision about everyday wartime survival evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Red-Bordered Triage Cards",
+          "scale": 2.0,
+          "originX": 30,
+          "originY": 56,
+          "text": "Red-bordered cards printed straight inside a leather pocket book demand five brutal facts: name, regiment, wound, treatment, and medical officer’s signature."
+        },
+        {
+          "id": "b2",
+          "label": "2. Punched Hole for the Tunic Button",
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 70,
+          "text": "That small circular hole punched near the left border held a tie-string so bearers could loop a waterproof slip directly onto a wounded soldier’s coat beneath shellfire."
+        },
+        {
+          "id": "b3",
+          "label": "3. Paperwork That Saved Lives",
+          "scale": 1.14,
+          "originX": 50,
+          "originY": 50,
+          "text": "Tracking exact injections stopped deadly double doses of morphine further down the evacuation chain. Those same surviving tags now let historians count real casualty patterns instead of relying on guesswork."
+        }
+      ]
     }
   ]
 }

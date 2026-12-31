@@ -466,23 +466,46 @@ function buildExactLondonThamesGis() {
   }
   if (curK.length >= 2) kingThamesLines.push(curK);
 
-  // Smooth Twickenham–Richmond–Teddington bridge reach through Richmond borough (-0.320 -> -0.305 -> -0.308)
+  // Smooth Hammersmith–Chiswick bridge reach closing the Wandsworth/Hammersmith <-> Hounslow/Richmond borough seam
+  const hammersmithBridgeReach = [
+    [-0.2217, 51.4726],
+    [-0.2255, 51.4748],
+    [-0.2248, 51.4820],
+    [-0.2292, 51.4878],
+    [-0.2360, 51.4888],
+    [-0.2435, 51.4881],
+  ];
+
+  // Smooth Twickenham–Richmond–Teddington bridge reach through Richmond borough (-0.320 -> -0.305 -> -0.307)
   const richmondReach = [
-    [-0.3195, 51.4695],
+    [-0.3204, 51.4665],
     [-0.3125, 51.4620],
     [-0.3052, 51.4565],
     [-0.3075, 51.4485],
     [-0.3235, 51.4445],
     [-0.3270, 51.4360],
     [-0.3160, 51.4285],
-    [-0.3080, 51.4230],
+    [-0.3066, 51.4229],
+  ];
+
+  // Upstream Surrey Thames reach continuing from Thames Ditton past Hampton Court -> Hampton -> Sunbury -> Walton (exits Panel B west edge)
+  const surreyUpstreamReach = [
+    [-0.3104, 51.3838],
+    [-0.3180, 51.3865],
+    [-0.3270, 51.3895],
+    [-0.3340, 51.3910],
+    [-0.3400, 51.4018],
+    [-0.3560, 51.4050],
+    [-0.3760, 51.4048],
+    [-0.4050, 51.3965],
+    [-0.4400, 51.3890],
   ];
 
   return {
     tidalCenterline,
     upstreamFull: {
       type: 'MultiLineString',
-      coordinates: [...tidalCenterline.coordinates, ...hounRichThames, richmondReach, ...kingThamesLines],
+      coordinates: [...tidalCenterline.coordinates, hammersmithBridgeReach, ...hounRichThames, richmondReach, ...kingThamesLines, surreyUpstreamReach],
     },
   };
 }

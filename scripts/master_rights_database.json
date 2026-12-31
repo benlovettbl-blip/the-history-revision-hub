@@ -9107,7 +9107,7 @@
       "key_stage": "GCSE (Edexcel Paper 1)",
       "unit_title": "Medicine in Britain, c.1250–present & The Western Front",
       "total_lessons": 26,
-      "total_sources": 415,
+      "total_sources": 419,
       "sources": [
         {
           "lesson_num": 19,
@@ -11778,10 +11778,52 @@
           "creator": "HistoryStep Cartography & Graphics Studio",
           "repository": "HistoryStep Original Curriculum Asset",
           "accession_id": "HRH-SVG-MED-HUMOURS",
-          "rights_status": "Original Platform Educational Vector (All Rights Cleared)",
+          "rights_status": "HistoryStep IP — Original Educational Vector (All Rights Reserved)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/about/terms-of-use/",
           "asset_path": "/images/med_svg_four_humours_wheel.svg"
+        },
+        {
+          "lesson_num": 4,
+          "lesson_title": "KT3.4: Revolution in Surgery — Anaesthetics & Antiseptics",
+          "source_id": "Diagram 3.4A",
+          "artifact_title": "Original architectural cross-section diagram of an early-Victorian c.1840 operating theatre before anaesthesia and antiseptics.",
+          "date": "2026 (Curriculum Diagram)",
+          "creator": "HistoryStep Cartography & Graphics Studio",
+          "repository": "HistoryStep Original Curriculum Asset",
+          "accession_id": "HRH-SVG-MED-SURG-1840",
+          "rights_status": "HistoryStep IP — Original Educational Vector (All Rights Reserved)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+          "asset_path": "/images/med_svg_surgery_1840_terror.svg"
+        },
+        {
+          "lesson_num": 4,
+          "lesson_title": "KT3.4: Revolution in Surgery — Anaesthetics & Antiseptics",
+          "source_id": "Diagram 3.4B",
+          "artifact_title": "Original architectural cross-section diagram of a late-Victorian c.1895 aseptic operating theatre.",
+          "date": "2026 (Curriculum Diagram)",
+          "creator": "HistoryStep Cartography & Graphics Studio",
+          "repository": "HistoryStep Original Curriculum Asset",
+          "accession_id": "HRH-SVG-MED-SURG-1895",
+          "rights_status": "HistoryStep IP — Original Educational Vector (All Rights Reserved)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+          "asset_path": "/images/med_svg_surgery_1895_aseptic.svg"
+        },
+        {
+          "lesson_num": 5,
+          "lesson_title": "KT5.4: The Ypres Salient & Chain of Evacuation (1914–18)",
+          "source_id": "Atlas Map 3",
+          "artifact_title": "Zoomed-in GIS historical map of the Ypres Salient (1914–18): German-held ridge, flooded clay belt, Yser Canal barge route, and Brandhoek/Poperinghe/Lijssenthoek CCS railheads.",
+          "date": "2026 (Curriculum GIS Map)",
+          "creator": "HistoryStep Cartography & Graphics Studio",
+          "repository": "HistoryStep Original Cartographic Asset",
+          "accession_id": "HRH-GIS-MED-KT5-YPRES",
+          "rights_status": "Original Hub Cartographic IP (Public Domain Natural Earth 1:10m GIS Vectors)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+          "asset_path": "/images/edexcel_medicine/maps/med_map_kt5_ypres_salient_zoom_1914_18.svg"
         },
         {
           "lesson_num": 3,
@@ -12030,7 +12072,7 @@
           "creator": "HistoryStep Cartography & Graphics Studio",
           "repository": "HistoryStep Original Curriculum Asset",
           "accession_id": "HRH-SVG-MED-DNA",
-          "rights_status": "Original Platform Educational Vector (All Rights Cleared)",
+          "rights_status": "HistoryStep IP — Original Educational Vector (All Rights Reserved)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/about/terms-of-use/",
           "asset_path": "/images/med_svg_dna_to_genomics.svg"
@@ -12072,7 +12114,7 @@
           "creator": "HistoryStep Cartography & Graphics Studio",
           "repository": "HistoryStep Original Curriculum Asset",
           "accession_id": "HRH-SVG-MED-PENICILLIN",
-          "rights_status": "Original Platform Educational Vector (All Rights Cleared)",
+          "rights_status": "HistoryStep IP — Original Educational Vector (All Rights Reserved)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/about/terms-of-use/",
           "asset_path": "/images/med_svg_penicillin_mass_production.svg"
@@ -12100,7 +12142,7 @@
           "creator": "HistoryStep Cartography & Graphics Studio",
           "repository": "HistoryStep Original Curriculum Asset",
           "accession_id": "HRH-SVG-MED-WF-MAP",
-          "rights_status": "Original Platform Educational Vector (All Rights Cleared)",
+          "rights_status": "HistoryStep IP — Original Educational Vector (All Rights Reserved)",
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/about/terms-of-use/",
           "asset_path": "/images/med_svg_western_front_sector_map.svg"
@@ -14636,6 +14678,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/Category:World_War_I_gas_masks",
           "asset_path": "/images/edexcel_medicine/kt5/med_kt5_l53_b3_cotton_pad_mask_1915.jpg"
+        },
+        {
+          "lesson_num": 22,
+          "lesson_title": "KT5.1: British Sector of the Western Front & Terrain",
+          "source_id": "Rotated Atlas Map (p. 33)",
+          "artifact_title": "Original d3-geo GIS historical map of the British Sector of the Western Front (1914–18) with built-in Ypres Salient zoom inset, battle pins (Ypres, Arras, Somme, Cambrai), Channel base ports, and terrain strip.",
+          "date": "1914–1918 (2026 compilation)",
+          "creator": "HistoryStep Cartography & Graphics Studio",
+          "repository": "HistoryStep Original Cartographic Asset",
+          "accession_id": "HRH-GIS-MED-KT5-WF-ROT",
+          "rights_status": "Original Hub Cartographic IP (Public Domain Natural Earth 1:10m GIS Vectors)",
+          "commercial_use_permitted": true,
+          "source_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+          "asset_path": "/images/edexcel_medicine/maps/med_map_kt5_western_front_rotated_atlas_1914_18.svg"
         }
       ],
       "exam_board": "Pearson Edexcel GCSE (9–1) Option 11",
@@ -141346,11 +141402,11 @@
     }
   },
   "total_units": 91,
-  "total_sources": 9965,
+  "total_sources": 9969,
   "total_lessons": 805,
-  "total_registered_sources": 9965,
+  "total_registered_sources": 9969,
   "last_audit": "2026-12-24",
-  "total_verified_assets": 9721,
-  "total_sources_documented": 9965,
+  "total_verified_assets": 9725,
+  "total_sources_documented": 9969,
   "last_updated": "2026-12-26"
 }
